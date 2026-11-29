@@ -117,6 +117,23 @@ step "check-state-assignment.py: every listing belongs to its own state" \
 # with no card, a region the file does not declare, and order.
 step "check-regions.py: the hub is grouped by region, completely and in order" \
                                                python3 scripts/check-regions.py
+# The directory family's three gates, added 2026-11-28 after the full SEO report measured 952 town
+# pages that are 99% identical to their same-state siblings (0.7% unique text in Texas), 1,003
+# built directory URLs, and 6 of those URLs in Google's index with every gate green. Nothing asked
+# how many copies of one page the site published, so `check-directory-uniqueness.py` asks: the URL
+# ceiling, one full card per listing, and sibling uniqueness at 60% or more with 250 unique words.
+# The self-test runs first (repo rule) and proves the measurement separates a copied page from a
+# standalone one, in both directions, with chrome excluded.
+step "check-directory-uniqueness.py --self-test: the duplication gate can still catch a copy" \
+                                               python3 scripts/check-directory-uniqueness.py --self-test
+# REPORT mode on purpose: the gates fail on today's tree (measured: 1,003 URLs against a ceiling of
+# 250, 1,948 of 2,026 listings showing a full row on up to 110 URLs, 999 of 1,003 pages under 60%
+# unique) and clearing them is the restructure build, not a hand edit. A red gate cannot sit on
+# every push while that work is pending, so this step prints the worklist and exits 0. Flip it to
+# --strict in the same commit that lands the restructure: strict must fail here first, and pass
+# there, which is what makes the restructure's acceptance test mechanical.
+step "check-directory-uniqueness.py: the directory is not the same page 950 times" \
+                                               python3 scripts/check-directory-uniqueness.py
 # The parts hub is generated from _data/parts.json by scripts/build-parts-pages.py, the same
 # contract the manuals pages have: the page on disk has to be what the generator produces, or a
 # hand-edit has quietly forked it from its source.
