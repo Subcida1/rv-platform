@@ -398,8 +398,9 @@ def cmd_show(args):
             print("match         cannot check: no _data/listings file for %s here" % r.get("state"))
         elif not hits:
             near = closest_names(r.get("state"), r.get("listing_key"))
-            print("match         NO RECORD carries this key. The name as typed does not slug to "
-                  "an existing listing, so an approval would go nowhere.")
+            print("match         NOT IN DATA. No record carries this key: the name as typed "
+                  "does not slug to a listing in %s, so an approval would go nowhere."
+                  % (r.get("state") or "that state"))
             if near:
                 print("              closest records: %s" % "; ".join(near))
             print("              Ask them to resubmit the exact name, or approve the change by "
@@ -509,12 +510,12 @@ def cmd_approve(args):
                      "Name how you checked it (domain_email, callback) or pass --force.")
         return cmd_approve_new(claim, args)
     hits = record_owner_names(claim.get("state"), claim.get("listing_key"))
-    if hits == [] and not args.force:
+    if hits == [] and not (args.force or args.not_in_data):
         near = closest_names(claim.get("state"), claim.get("listing_key"))
-        sys.exit("claim %s is for listing key %s, which NO record carries. Approving it would "
-                 "write an override nothing reads.\n  closest records: %s\n  Fix the key "
-                 "(reject and ask them to resubmit the exact name), or --force if you are "
-                 "certain the record should be created first."
+        sys.exit("claim %s is for listing key %s, which is NOT IN DATA: no record carries it, "
+                 "so an approval would write an override nothing reads.\n  closest records: %s\n"
+                 "  Fix the key (reject and ask them to resubmit the exact name), or pass "
+                 "--not-in-data to publish anyway."
                  % (claim["id"][:8], claim.get("listing_key"), "; ".join(near) or "none"))
     phone = args.phone if args.phone is not None else claim.get("new_phone")
     website = args.website if args.website is not None else claim.get("new_website")
@@ -682,6 +683,8 @@ def main():
     p.add_argument("--proof", default="callback", choices=PROOFS)
     p.add_argument("--note", default="")
     p.add_argument("--force", action="store_true", help="record a decision the checks dislike")
+    p.add_argument("--not-in-data", action="store_true", dest="not_in_data",
+                   help="a claim whose listing key has no record: acknowledge it and publish anyway")
     p.add_argument("--region", default=None,
                    help="new listings: the region key the record files under (required)")
     p.add_argument("--desc", default=None, help="new listings: the description to publish")

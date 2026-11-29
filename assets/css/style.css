@@ -5321,6 +5321,18 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 #claim-form.as-new .only-new{display:block}
 .req.only-new{display:none}
 #claim-form.as-new .req.only-new{display:inline}
+/* THE PICKER IS THE MIRROR OF .only-new (2026-11-29). "Add my business" is the default now,
+   so the two fields the general case does NOT need are the claim ones: a state select and the
+   list of businesses already on file in it. .only-claim is shown by default and hidden by
+   .as-new, which is exactly .only-new read backwards, and the "choose from a list instead of
+   typing" rule cannot decay back into open text if the claim view has no text field of its own.
+   The city/state row is hidden whole in claim view and has to come back as the grid it is,
+   which is one rule more specific than the .as-new .only-new above. */
+.only-claim{display:block}
+#claim-form.as-new .only-claim{display:none}
+#claim-form.as-new .form-row-2.only-new{display:grid}
+.claim-linkbtn{display:inline-block;min-height:44px;padding:8px 0;border:0;background:none;color:var(--brand-deep);font:inherit;font-size:var(--fs-sm);text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.claim-linkbtn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 .claim-photos{border:1px solid var(--border);border-radius:var(--radius);padding:14px;margin:0;display:flex;flex-direction:column;gap:12px}
 .claim-photos legend{padding:0 6px;font-size:var(--fs-sm);font-weight:800}
 .claim-opt{font-weight:400;color:var(--text-3);font-size:var(--fs-xs)}

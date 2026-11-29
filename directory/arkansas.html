@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/directory/arkansas">
   <title>RV Repair in Arkansas: 32 Providers (13 Mobile)</title>
   <meta name="description" content="Find RV repair in Arkansas: mobile technicians who come to you, service centers you can drive to, and emergency roadside help for breakdowns.">
-  <link rel="stylesheet" href="assets/css/style.css?v=a89ccb41">
+  <link rel="stylesheet" href="assets/css/style.css?v=51506818">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -244,18 +244,31 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
             <p class="form-sub">Free, permanent, yours to control. A person checks every listing before it goes up.</p>
           </div>
         </div>
-        <div class="claim-tabs" role="group" aria-label="Is your business already listed">
-          <label class="claim-tab"><input type="radio" name="cl-kind" value="claim" checked><span>My business is already listed</span></label>
-          <label class="claim-tab"><input type="radio" name="cl-kind" value="new"><span>Add my business</span></label>
+        <div class="claim-tabs" role="group" aria-label="Add a business or claim a listing">
+          <label class="claim-tab"><input type="radio" name="cl-kind" value="new" checked><span>Add my business</span></label>
+          <label class="claim-tab"><input type="radio" name="cl-kind" value="claim"><span>My business is already listed</span></label>
         </div>
-        <form id="claim-form" class="form-stack sp-16" novalidate>
+        <form id="claim-form" class="form-stack sp-16 as-new" novalidate>
           <input type="hidden" id="cl-idem" value="">
-          <div class="fld">
+          <noscript><p class="hint">This form needs JavaScript turned on.</p></noscript>
+          <div class="fld only-claim">
+            <label for="cl-pick-st">State<span class="req">*</span></label>
+            <select id="cl-pick-st"><option value="">Choose your state</option></select>
+            <span class="err" id="cl-pick-st-err"></span>
+          </div>
+          <div class="fld only-claim">
+            <label for="cl-pick">Your business<span class="req">*</span></label>
+            <select id="cl-pick" disabled><option value="">Choose a state first</option></select>
+            <span class="err" id="cl-pick-err"></span>
+            <p class="hint" id="cl-pick-msg" role="status" aria-live="polite"></p>
+            <button type="button" class="claim-linkbtn" id="cl-pick-add">My business is not in this list. Add it instead.</button>
+          </div>
+          <div class="fld only-new">
             <label for="cl-name">Business name<span class="req">*</span></label>
-            <input id="cl-name" type="text" placeholder="e.g. Cascade Mobile RV Repair" autocomplete="organization" required>
+            <input id="cl-name" type="text" placeholder="e.g. Michigan RV Repair" autocomplete="organization" required>
             <span class="err" id="cl-name-err"></span>
           </div>
-          <div class="form-row-2">
+          <div class="form-row-2 only-new">
             <div class="fld">
               <label for="cl-city">City</label>
               <input id="cl-city" type="text" placeholder="e.g. Eugene" autocomplete="address-level2">
@@ -282,7 +295,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
           <div class="fld">
             <label for="cl-phone">Phone<span class="req only-new">*</span></label>
             <input id="cl-phone" type="tel" placeholder="(616) 555-0123" autocomplete="tel">
-            <span class="hint" id="cl-phone-hint">The number on the listing now, or the correct one. A change is confirmed before it goes live, so leave it blank if it is already right.</span>
+            <span class="hint" id="cl-phone-hint">The number customers should call. It is not published until a person confirms the business.</span>
             <span class="err" id="cl-phone-err"></span>
           </div>
           <div class="fld">
@@ -336,7 +349,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
           <div class="cf-turnstile" id="cl-turnstile" data-sitekey="" data-size="flexible" hidden></div>
           <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" aria-hidden="true">
           <p class="hint">We email you to confirm it is really you, then a person checks the listing before it goes live. Nothing appears on the site until that check is done. We keep your email and what you sent only for that; a claim we do not use is deleted after about 90 days. See <a href="/privacy">privacy</a>.</p>
-          <button class="btn btn-gb btn-block sp-4" type="submit" id="cl-submit">Claim my listing</button>
+          <button class="btn btn-gb btn-block sp-4" type="submit" id="cl-submit">Add my business</button>
         </form>
       </div>
 <!-- CLAIM:END -->
@@ -377,7 +390,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   <script src="assets/js/config.js?v=3af3c325"></script>
   <script src="assets/js/coords-ar.js?v=08d7d54a"></script>
   <script src="assets/js/listings/listings-ar.js?v=d914dd8e"></script>
-  <script src="assets/js/site.js?v=17ff1fbb"></script>
+  <script src="assets/js/site.js?v=8ada8d5b"></script>
   <script src="assets/js/places.js?v=794b2a03"></script>
   <script src="assets/js/location-data.js?v=395afcf3"></script>
   <script src="assets/js/towns.js?v=5a13e56a"></script>

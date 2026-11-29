@@ -1020,11 +1020,20 @@ function footLogoHTML() {
     form, so no JavaScript means the shorter version is what renders. */
  function kindNow() {
  var pick = claimCard(form).querySelector('input[name="cl-kind"]:checked');
- return pick && pick.value === 'new' ? 'new' : 'claim';
+ if (pick) return pick.value === 'claim' ? 'claim' : 'new';
+ /* A CARD WITH NO TAB GROUP IS NOT THE SAME CARD (2026-11-29). The town pages carry their
+    own older form - "Claim your listing", no tabs, no .only-new field set, no type field -
+    and it sits OUTSIDE every generated marker, so no builder rewrites it (measured: 952
+    pages, scripts/build-town-pages.py keeps an existing page as its own template). Reading
+    that card as "Add my business" would demand a field it does not have and file a claim on
+    an existing listing as a new business. It has one intent, and it shipped as a claim. The
+    tab-having card defaults to new in the markup and is read from the radio here. */
+ return 'claim';
  }
  function paintKind() {
  var isNew = kindNow() === 'new';
  if (form.classList) form.classList.toggle('as-new', isNew);
+ clSync(isNew);
  var btn = form.querySelector('#cl-submit');
  if (btn) btn.textContent = isNew ? 'Add my business' : 'Claim my listing';
  var hint = form.querySelector('#cl-phone-hint');
@@ -1035,6 +1044,181 @@ function footLogoHTML() {
  }
  var name = form.querySelector('#cl-name');
  if (name) name.placeholder = isNew ? 'e.g. Michigan RV Repair' : 'e.g. Cascade Mobile RV Repair';
+ }
+
+ /* ---------- the claim card's pick list (2026-11-29) ----------
+    "My business is already listed" used to ask the owner to type the name, town and state of
+    the record they wanted to correct. A typo in any of the three slugged to a key no record
+    carries, so the correction was filed against nothing and the desk saw a claim it had to
+    reject by hand. The claim view now asks for two choices instead: the state, then the
+    business, out of the records the site already publishes on that state's pages.
+
+    The list is read from window.RV_LISTINGS_<ST>, the same per-state file the directory
+    loads, so nothing new is fetched on a state or town page. On the hub, where the page is
+    about no particular state, the shard is injected on demand when a state is chosen.
+
+    The value of an option is the record's INDEX in the shard, not its name: an option value
+    is a page-local string and a name can carry a quote, an ampersand or a comma. What the
+    Worker receives is the record's own name, copied verbatim into #cl-name, because the
+    Worker slugs that exact string into the listing key - re-spacing or re-casing it here
+    would file the claim under a key no record carries, which is the bug this replaces. */
+ var CL_STATES = 'AL,Alabama;AK,Alaska;AZ,Arizona;AR,Arkansas;CA,California;CO,Colorado;'
+   + 'CT,Connecticut;DE,Delaware;FL,Florida;GA,Georgia;HI,Hawaii;ID,Idaho;IL,Illinois;'
+   + 'IN,Indiana;IA,Iowa;KS,Kansas;KY,Kentucky;LA,Louisiana;ME,Maine;MD,Maryland;'
+   + 'MA,Massachusetts;MI,Michigan;MN,Minnesota;MS,Mississippi;MO,Missouri;MT,Montana;'
+   + 'NE,Nebraska;NV,Nevada;NH,New Hampshire;NJ,New Jersey;NM,New Mexico;NY,New York;'
+   + 'NC,North Carolina;ND,North Dakota;OH,Ohio;OK,Oklahoma;OR,Oregon;PA,Pennsylvania;'
+   + 'RI,Rhode Island;SC,South Carolina;SD,South Dakota;TN,Tennessee;TX,Texas;UT,Utah;'
+   + 'VT,Vermont;VA,Virginia;WA,Washington;WV,West Virginia;WI,Wisconsin;WY,Wyoming';
+ var CL_NAMES = {}, CL_CODES = [];
+ (function () {
+ var p = CL_STATES.split(';'), i, kv;
+ for (i = 0; i < p.length; i++) { kv = p[i].split(','); CL_NAMES[kv[0]] = kv[1]; CL_CODES.push(kv[0]); }
+ })();
+
+ var clRows = null, clSt = '', clFilled = false, clReady = false, clLoading = {};
+
+ function clq(sel) { return form.querySelector(sel); }
+
+ /* The state this page is about: exactly one RV_LISTINGS_XX global on the page, or nothing
+    (the hub, or a page that ever loads two states). */
+ function clPageState() {
+ var k, found = [];
+ for (k in window) {
+ if (/^RV_LISTINGS_[A-Z]{2}$/.test(k) && window[k]) found.push(k.slice(-2));
+ }
+ return found.length === 1 ? found[0] : '';
+ }
+
+ /* The shard already on the page, or the same static file injected. One load per state. */
+ function clShard(st, cb) {
+ var key = 'RV_LISTINGS_' + st, q, s;
+ if (window[key]) { cb(window[key]); return; }
+ if (clLoading[st]) { clLoading[st].push(cb); return; }
+ q = clLoading[st] = [cb];
+ s = document.createElement('script');
+ s.async = true;
+ s.src = '/assets/js/listings/listings-' + st.toLowerCase() + '.js';
+ s.onload = s.onerror = function () {
+ var i, d = window[key] || null;
+ delete clLoading[st];
+ for (i = 0; i < q.length; i++) q[i](d);
+ };
+ document.head.appendChild(s);
+ }
+
+ function clOpt(sel, value, text) {
+ var o = document.createElement('option');
+ o.value = value;
+ o.textContent = text;
+ sel.appendChild(o);
+ }
+ function clClear(sel, firstText) {
+ while (sel.firstChild) sel.removeChild(sel.firstChild);
+ clOpt(sel, '', firstText);
+ }
+ /* Name, then the record's own city-or-coverage line and the last four digits of its phone.
+    The state is already chosen above, and the phone tail separates two businesses with the
+    same name in the same town. Everything is written with textContent: no name reaches the
+    markup as HTML, so an ampersand or a quote in a business name cannot break the option. */
+ function clLabel(r) {
+ var c = String(r.c || '').replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
+ var d = String(r.p || '').replace(/\D/g, '');
+ if (c.length > 40) c = c.slice(0, 40);
+ return r.n + (c ? ', ' + c : '') + (d.length >= 4 ? ' (phone ends ' + d.slice(-4) + ')' : '');
+ }
+
+ /* Copy the chosen record into the fields the payload is read from. The name goes in
+    untouched: the Worker slugs this exact string. */
+ function clPick() {
+ var sel = clq('#cl-pick'), msg = clq('#cl-pick-msg'), v = sel ? sel.value : '', r = null;
+ if (v !== '' && clRows) r = clRows[parseInt(v, 10)] || null;
+ clq('#cl-name').value = r ? r.n : '';
+ clq('#cl-city').value = r ? String(r.c || '').slice(0, 60) : '';
+ clq('#cl-st').value = clSt;
+ clFilled = !!r;
+ if (r) msg.textContent = 'You are claiming: ' + r.n + '.';
+ else if (clRows) msg.textContent = clRows.length + ' listings on file in ' + CL_NAMES[clSt] + '.';
+ }
+ function clPicked() { return !!(clRows && clFilled && clq('#cl-pick').value !== ''); }
+
+ function clFillPick(st) {
+ var sel = clq('#cl-pick'), msg = clq('#cl-pick-msg'), order = [], i;
+ clRows = null;
+ clSt = st;
+ if (!st) {
+ clClear(sel, 'Choose a state first');
+ sel.disabled = true;
+ msg.textContent = '';
+ clPick();
+ return;
+ }
+ clClear(sel, 'Loading listings');
+ sel.disabled = true;
+ msg.textContent = '';
+ clPick();
+ clShard(st, function (rows) {
+ if (clSt !== st) return;                       /* the state changed while this one loaded */
+ if (!rows || !rows.length) {
+ clClear(sel, 'No listings on file');
+ msg.textContent = 'We have no listings on file in ' + CL_NAMES[st] + ' yet. Use the link below to add yours.';
+ return;
+ }
+ clRows = rows;
+ for (i = 0; i < rows.length; i++) order.push(i);
+ order.sort(function (a, b) {
+ var x = String(rows[a].n).toLowerCase(), y = String(rows[b].n).toLowerCase();
+ return x < y ? -1 : (x > y ? 1 : 0);
+ });
+ clClear(sel, 'Choose your business');
+ for (i = 0; i < order.length; i++) clOpt(sel, String(order[i]), clLabel(rows[order[i]]));
+ sel.disabled = false;
+ clPick();                                      /* sets the "N listings on file" line */
+ });
+ }
+
+ function clInit() {
+ var s, i, ps;
+ if (clReady) return;
+ clReady = true;
+ s = clq('#cl-pick-st');
+ /* A CARD WITHOUT THE PICK LIST (2026-11-29). The town pages' own older form has none of
+    these fields, and nothing rewrites it, so this returns instead of throwing: an exception
+    here runs inside the page's init and takes the rest of site.js down with it. */
+ if (!s) return;
+ for (i = 0; i < CL_CODES.length; i++) clOpt(s, CL_CODES[i], CL_NAMES[CL_CODES[i]]);
+ s.onchange = function () { clFillPick(s.value); };
+ clq('#cl-pick').onchange = clPick;
+ /* The way out for a business that is not on the list: switch to the Add tab, keep the
+    state, empty the name, put the cursor where the typing goes. A switch to the other
+    intent, not a free-text field inside this one. */
+ clq('#cl-pick-add').onclick = function () {
+ var r = claimCard(form).querySelector('input[name="cl-kind"][value="new"]');
+ if (r) { r.checked = true; paintKind(); }
+ if (clq('#cl-name').focus) clq('#cl-name').focus();
+ };
+ ps = clq('#cl-st').value.toUpperCase();
+ if (!CL_NAMES[ps]) ps = clPageState();
+ if (ps) { s.value = ps; clFillPick(ps); }
+ }
+
+ /* Called from paintKind on every intent change, and once at load. */
+ function clSync(isNew) {
+ if (isNew) {
+ /* Leaving the claim view: a name picked for a record must not stay in the Add form,
+    or the next submission names a business the owner did not type. */
+ if (clFilled) {
+ clq('#cl-name').value = '';
+ clq('#cl-city').value = '';
+ clFilled = false;
+ clq('#cl-pick').selectedIndex = 0;
+ }
+ /* An owner on a Texas page is most likely adding a Texas business; the field stays
+    editable, this is only the starting value. */
+ if (!clq('#cl-st').value) clq('#cl-st').value = clSt || clPageState();
+ } else {
+ clInit();
+ }
  }
  var kinds = claimCard(form).querySelectorAll ? claimCard(form).querySelectorAll('input[name="cl-kind"]') : [];
  for (var ki = 0; ki < kinds.length; ki++) kinds[ki].addEventListener('change', paintKind);
@@ -1057,6 +1241,23 @@ function footLogoHTML() {
  if (busy) return;
  var business = val('cl-name'), state = val('cl-st').toUpperCase();
  var who = val('cl-who'), email = val('cl-email'), ok = true;
+ /* THE PICK IS WHAT MAKES A CLAIM A CLAIM (2026-11-29). In the claim view the name and the
+    state fields are hidden and filled from the chosen record, so a claim that was never
+    picked would travel naming whatever those fields happened to hold - empty, or left over
+    from a half-finished switch of tabs. Checked before the name check, because "I never
+    picked anything" is the true problem there, and the message names the way out: the link
+    under the list. Nothing is sent.
+    GUARDED ON THE PICK LIST EXISTING: the town pages' own older card is a claim-shaped form
+    with no picker, and its submitters are not the people this check is for. */
+ if (clq('#cl-pick')) {
+ if (kindNow() === 'claim' && !clPicked()) {
+ setErr('cl-pick-err', 'Choose your business from the list. If it is not there, use the link under it to add it instead.');
+ if (!val('cl-pick-st')) setErr('cl-pick-st-err', 'Choose your state');
+ return;
+ }
+ setErr('cl-pick-err', '');
+ setErr('cl-pick-st-err', '');
+ }
  if (business.length < 2) { setErr('cl-name-err', 'Add the business name'); ok = false; }
  else setErr('cl-name-err', '');
  if (!/^[A-Za-z]{2}$/.test(state)) { setErr('cl-st-err', 'Two-letter state, e.g. OR'); ok = false; }

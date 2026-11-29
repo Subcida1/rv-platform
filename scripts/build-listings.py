@@ -101,18 +101,31 @@ CLAIM_CARD = """      <div class="form-card  sp-34" id="claim">
             <p class="form-sub">Free, permanent, yours to control. A person checks every listing before it goes up.</p>
           </div>
         </div>
-        <div class="claim-tabs" role="group" aria-label="Is your business already listed">
-          <label class="claim-tab"><input type="radio" name="cl-kind" value="claim" checked><span>My business is already listed</span></label>
-          <label class="claim-tab"><input type="radio" name="cl-kind" value="new"><span>Add my business</span></label>
+        <div class="claim-tabs" role="group" aria-label="Add a business or claim a listing">
+          <label class="claim-tab"><input type="radio" name="cl-kind" value="new" checked><span>Add my business</span></label>
+          <label class="claim-tab"><input type="radio" name="cl-kind" value="claim"><span>My business is already listed</span></label>
         </div>
-        <form id="claim-form" class="form-stack sp-16" novalidate>
+        <form id="claim-form" class="form-stack sp-16 as-new" novalidate>
           <input type="hidden" id="cl-idem" value="">
-          <div class="fld">
+          <noscript><p class="hint">This form needs JavaScript turned on.</p></noscript>
+          <div class="fld only-claim">
+            <label for="cl-pick-st">State<span class="req">*</span></label>
+            <select id="cl-pick-st"><option value="">Choose your state</option></select>
+            <span class="err" id="cl-pick-st-err"></span>
+          </div>
+          <div class="fld only-claim">
+            <label for="cl-pick">Your business<span class="req">*</span></label>
+            <select id="cl-pick" disabled><option value="">Choose a state first</option></select>
+            <span class="err" id="cl-pick-err"></span>
+            <p class="hint" id="cl-pick-msg" role="status" aria-live="polite"></p>
+            <button type="button" class="claim-linkbtn" id="cl-pick-add">My business is not in this list. Add it instead.</button>
+          </div>
+          <div class="fld only-new">
             <label for="cl-name">Business name<span class="req">*</span></label>
-            <input id="cl-name" type="text" placeholder="e.g. Cascade Mobile RV Repair" autocomplete="organization" required>
+            <input id="cl-name" type="text" placeholder="e.g. Michigan RV Repair" autocomplete="organization" required>
             <span class="err" id="cl-name-err"></span>
           </div>
-          <div class="form-row-2">
+          <div class="form-row-2 only-new">
             <div class="fld">
               <label for="cl-city">City</label>
               <input id="cl-city" type="text" placeholder="e.g. Eugene" autocomplete="address-level2">
@@ -139,7 +152,7 @@ CLAIM_CARD = """      <div class="form-card  sp-34" id="claim">
           <div class="fld">
             <label for="cl-phone">Phone<span class="req only-new">*</span></label>
             <input id="cl-phone" type="tel" placeholder="(616) 555-0123" autocomplete="tel">
-            <span class="hint" id="cl-phone-hint">The number on the listing now, or the correct one. A change is confirmed before it goes live, so leave it blank if it is already right.</span>
+            <span class="hint" id="cl-phone-hint">The number customers should call. It is not published until a person confirms the business.</span>
             <span class="err" id="cl-phone-err"></span>
           </div>
           <div class="fld">
@@ -193,7 +206,7 @@ CLAIM_CARD = """      <div class="form-card  sp-34" id="claim">
           <div class="cf-turnstile" id="cl-turnstile" data-sitekey="" data-size="flexible" hidden></div>
           <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" aria-hidden="true">
           <p class="hint">We email you to confirm it is really you, then a person checks the listing before it goes live. Nothing appears on the site until that check is done. We keep your email and what you sent only for that; a claim we do not use is deleted after about 90 days. See <a href="/privacy">privacy</a>.</p>
-          <button class="btn btn-gb btn-block sp-4" type="submit" id="cl-submit">Claim my listing</button>
+          <button class="btn btn-gb btn-block sp-4" type="submit" id="cl-submit">Add my business</button>
         </form>
       </div>"""
 
@@ -212,6 +225,46 @@ def claim_slug(name):
     s = s.lower().replace("&", " and ").replace("'", "").replace("\u2019", "")
     s = re.sub(r"[^a-z0-9]+", "-", s)
     return s.strip("-")
+
+
+def assert_claim_card_default(card):
+    """The card's default intent is one fact written in two places. Prove they agree.
+
+    "Add my business" is the default because most owners who reach this card are not on it
+    yet. The template states that twice: a radio carries `checked`, and the form carries
+    `as-new` so a visitor with scripting off gets the longer set of fields. 1003 pages ship
+    this one string, and a mismatch between the two is invisible to every test that runs with
+    JavaScript, because paintKind() rewrites both from the radio at load. So both tokens are
+    read here, from the string itself."""
+    assert 'value="new" checked' in card, "CLAIM_CARD: the default intent must be 'new'"
+    assert re.search(r'<form id="claim-form" class="[^"]*\bas-new\b', card), \
+        "CLAIM_CARD: the form must ship as-new, or the no-JS render is the claim field set"
+    assert "\u2014" not in card, "CLAIM_CARD: no em dashes"
+    assert not re.search(r"\brig\b", card), (
+        "CLAIM_CARD: RV vocabulary only; the house rule bans the slang term for an RV")
+
+
+assert_claim_card_default(CLAIM_CARD)
+
+
+def assert_claim_keys_unique(state, rows):
+    """Every listing in a state has to slug to its own listing key.
+
+    The claim card now offers the state's own records as a pick list, and the value it sends
+    back is the record's own name, which the Worker slugs into the key an override is filed
+    under. Two names in one state that slug the same would make "the business you picked"
+    ambiguous: the owner who chose the second would be correcting the first one's record. A
+    collision is refused here rather than discovered by that owner, and it is fixed in the
+    data (rename the record), never in the picker."""
+    seen = {}
+    for row in rows:
+        key = claim_slug(row.get("n"))
+        if not key:
+            continue
+        if key in seen:
+            sys.exit("FAIL  %s: %r and %r share the listing key %r, so the claim picker "
+                     "cannot tell them apart" % (state, seen[key], row.get("n"), key))
+        seen[key] = row.get("n")
 
 
 def merge_claims(data):
@@ -856,6 +909,11 @@ def build(kind):
 
     for slug, st in sorted(PAGES.items()):
         data = read_state(slug)
+        # A PICKER VALUE MUST NAME EXACTLY ONE RECORD (2026-11-29). The card offers the
+        # state's own listings as a list, and the picked name is slugged into the listing key
+        # the Worker files the claim under. Two records in one state behind one key would make
+        # the chosen business ambiguous, so it is refused at build time.
+        assert_claim_keys_unique(st, data["listings"])
         # 1. the shard
         shard = SHARDS / ("listings-%s.js" % st.lower())
         put(shard, out[(slug, "shard")], read_or_empty(shard), "shard")
@@ -960,6 +1018,20 @@ def build(kind):
                 text, n = re.subn(r"\n( <p class=\"page-foot\">)", card + "\\1", text, count=1)
                 assert n == 1, "%s: no page-foot for the where-to-go-next card" % slug
         put(page, text, old, "page")
+
+    # THE TOWN PAGES CARRY THE SAME CARD (2026-11-29). A town page is cut from its state page, so
+    # a NEW town inherits the card -- but an existing page is its own template and is never re-cut,
+    # so the 952 live town pages sat on the pre-redesign card while the 51 state pages and the hub
+    # moved on, and the design's own "one card, one hash" check failed with 2 distinct strings.
+    # The card is injected here from the same one string, the same way the state pages and the hub
+    # take it, so there is no copy to keep in step. A town page with no card region (built before
+    # the card had markers) is left alone rather than half-edited.
+    for town_page in sorted(ROOT.glob("directory/*/*.html")):
+        text = old = town_page.read_text(encoding="utf-8")
+        if CLAIM_START not in text:
+            continue
+        text = replace_between(text, CLAIM_START, CLAIM_END, CLAIM_CARD, "town claim card")
+        put(town_page, text, old, "town claim card")
 
     # 3. the hub tiles and the homepage figure
     hub = ROOT / "directory" / "index.html"
