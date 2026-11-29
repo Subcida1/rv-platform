@@ -426,10 +426,10 @@
     "claims": "d001e7423ee174b8"
   },
   "guides/rv-12-volt-problems.html": {
-    "hash": "c9ee6c65137e709b",
+    "hash": "c25b22d8de17e277",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "2026-11-29: a sentence corrected, plus three related-links blurbs added. The corrected sentence is Progressive Dynamics' converter fault table. Read at source on 2026-11-29 in the PD9100/9200 manual, troubleshooting table problem 1: \"Unit has shutdown due to over voltage (Also see Item 4 below) (No over voltage protection for 230V units)\" and \"Converter will shut down if the input voltage exceeds 132 Volts\". The page had put the 132 volt shutdown on the 230 volt units, which is backwards. The file is published as PD9100-9200-10953E-owners-manual-english.pdf while the document's own header reads 110953F. Independent review by the Claude desktop lane (job hermes-20261129-120317) held the correction and flagged the revision label, which the document header settles; it could not fetch the sibling pages, so each new blurb was checked here against its own target page: four charge sources and the one meter, ten minute test (battery not charging), almost every number differing for a lithium bank (lithium page), and a charging path separate from the house bank (chassis page). Everything else on the page - prose, headings, tables, sources and existing links - is unchanged.",
+    "verified_at": "2026-11-29",
     "sources": [],
     "spec": "_specs/rv-12-volt-problems.md",
     "spec_waived": false,
