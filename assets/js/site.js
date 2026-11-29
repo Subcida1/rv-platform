@@ -308,7 +308,7 @@
  '<a class="drop-all" href="' + R(rt.parts) + '">Every RV part<span class="sm">By system, with what each one does</span></a></div></div>' +
  '<div class="nav-group"><a class="nav-link" href="' + R(rt.directory) + '">Directory</a>' +
  '<div class="drop"><a href="' + R(rt.directory) + '">Find RV service<span class="sm">Mobile techs and repair centers, all 50 states</span></a>' +
- '<a href="' + R(rt.directory) + '#claim">Claim your business<span class="sm">Free listing, you control it</span></a></div></div>' +
+ '<a href="' + R(rt.directory) + '#claim">Add your business<span class="sm">Free listing, you control it</span></a></div></div>' +
  '<div class="nav-group"><a class="nav-link" href="' + R(rt.manuals) + '">Manuals</a>' +
  '<div class="drop"><a href="' + R(rt.manualsPower) + '">Electrical<span class="sm">Converters, inverters, solar, generators</span></a>' +
  '<a href="' + R(rt.manualsTowing) + '">Towing and running gear<span class="sm">Hitches, axles, brakes, tires</span></a>' +
@@ -369,7 +369,7 @@
    ['Chassis and drivetrain', rt.parts + '#chassis-and-drivetrain'],
    ['Propane system', rt.parts + '#propane']]) +
  mmGroup('Directory', rt.directory, [['Find RV service', rt.directory],
-   ['Claim your business', rt.directory + '#claim']]) +
+   ['Add your business', rt.directory + '#claim']]) +
  mmGroup('Manuals', rt.manuals, [['Electrical', rt.manualsPower],
    ['Towing and running gear', rt.manualsTowing], ['Kitchen and appliances', rt.manualsKitchen],
    ['Owner manuals by brand', rt.manualsBrands],
@@ -508,7 +508,7 @@ function footLogoHTML() {
  '<a href="' + R(rt.guides) + '#heat-cool-and-appliances">Heating, cooling and appliances</a><a href="' + R(rt.guides) + '#water-and-plumbing">Water and plumbing</a>' +
  '<a href="' + R(rt.guides) + '#body-slides-and-jacks">Body, slides and jacks</a><a href="' + R(rt.guides) + '#tires-towing-and-weight">Tires, towing and weight</a>' +
  '<a href="' + R(rt.guides) + '#winter-storage">Winter storage</a></div>' +
- '<div class="foot-col foot-dir"><p class="foot-h">Directory</p><a href="' + R(rt.directory) + '">Find RV service</a><a href="' + R(rt.directory) + '#claim">Claim your business</a><a href="' + R(rt.directory) + '#seed">What a listing carries</a></div>' +
+ '<div class="foot-col foot-dir"><p class="foot-h">Directory</p><a href="' + R(rt.directory) + '">Find RV service</a><a href="' + R(rt.directory) + '#claim">Add your business</a><a href="' + R(rt.directory) + '#seed">What a listing carries</a></div>' +
  '<div class="foot-col"><p class="foot-h">Manuals</p><a href="' + R(rt.manuals) + '">All RV manuals</a><a href="' + R(rt.manualsBrands) + '">Owner manuals by brand</a><a href="' + R(rt.manualsRecalls) + '">Recalls and bulletins</a><a href="' + R(rt.manualsPower) + '">Electrical manuals</a><a href="' + R(rt.manualsTowing) + '">Towing manuals</a><a href="' + R(rt.manualsKitchen) + '">Kitchen manuals</a></div>' +
  '<div class="foot-col foot-co"><p class="foot-h">Company</p><a href="' + R(rt.about) + '">About</a><a href="' + R(rt.contact) + '">Contact</a><a href="' + R(rt.privacy) + '">Privacy</a></div>' +
  '</div></div>' +
