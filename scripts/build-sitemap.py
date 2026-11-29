@@ -60,6 +60,17 @@ UNLISTED = {
     "signin.html",
 }
 
+# RETIRED FROM THE SITEMAP, STILL LIVE (2026-11-28). The 952 town pages are the duplication the
+# 2026-11-28 SEO report measured: 99% identical to their same-state siblings, 6 of 952 in Google's
+# index, 0 clicks in 30 days, and each listing's full row rendered on up to 110 of them. Submitting
+# them asks Google to spend crawl on copies, so they stop being asked for here. They stay LIVE: a
+# page must never be deleted before its redirect rule is, and the restructure replaces this family
+# with state and region pages and 301s these old paths at the cutover.
+# THE PATTERN IS THE POINT. It matches directory/<state>/<town>.html and nothing else: a state page
+# (directory/<state>.html) and the hub (directory/index.html) have no second segment, so they stay
+# submitted. This constant goes when the restructure goes, in the commit that lands it.
+RETIRED_TOWN_PAGES = re.compile(r"^directory/[a-z0-9-]+/[a-z0-9-]+\.html$")
+
 
 def published_pages():
     """Every page on the site, as sitemap-relative paths."""
@@ -80,7 +91,7 @@ def published_pages():
         for name in filenames:
             if name.endswith(".html"):
                 rel = os.path.relpath(os.path.join(dirpath, name), ROOT).replace(os.sep, "/")
-                if rel not in UNLISTED:
+                if rel not in UNLISTED and not RETIRED_TOWN_PAGES.match(rel):
                     pages.append(rel)
     return sorted(pages)
 
