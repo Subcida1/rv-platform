@@ -145,7 +145,7 @@ def main():
     # required argument that had no effect on the page. An h1 carries the page's subject for a
     # reader, for a search engine and for a screen reader, so its absence is not cosmetic.
     intro = ('\n<div class="wrap page-intro w-820">\n'
-             '<a href="/" class="btn btn-ghost back">&#8592; All guides</a>\n'
+             '<a href="/guides/" class="btn btn-ghost back">&#8592; All guides</a>\n'
              '<h1>%s</h1>\n'
              '<p class="lede">%s</p>\n'
              '<p class="reviewed">By <a class="link" href="/about">OriginRV</a>. '
