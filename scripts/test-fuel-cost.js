@@ -33,6 +33,33 @@ function makeEl(id) {
   elements[id] = makeEl(id);
 });
 
+/* The price label is a REAL label: a leading text node followed by the
+   required star span as a CHILD ELEMENT. The stub has to model that, or a bug
+   that eats the star (writing the label with textContent) passes the tests.
+
+   `textNode.v` is the label's own words. The star is a separate child element
+   and is NOT derived from the text node: writing the whole label with
+   textContent is what destroys it, so `hasStar` flips false when that happens,
+   exactly as the star would vanish from the real markup. */
+const labelTextNode = { v: 'Fuel price, dollars per gallon' };
+const labelEl = elements['f-price-label'];
+let labelHasStar = true;
+labelEl.firstChild = {};
+Object.defineProperty(labelEl.firstChild, 'nodeType', { value: 3 });
+Object.defineProperty(labelEl.firstChild, 'nodeValue', {
+  get() { return labelTextNode.v; },
+  set(x) { labelTextNode.v = x; },
+});
+/* Reading textContent flattens the label: the words, then the star span if it
+   is still there. Writing textContent replaces the WHOLE label, so the star
+   child is gone. */
+Object.defineProperty(labelEl, 'textContent', {
+  get() { return labelTextNode.v + (labelHasStar ? '*' : ''); },
+  set(x) { labelTextNode.v = String(x).replace(/\*$/, ''); labelHasStar = false; },
+});
+function priceLabelText() { return labelTextNode.v; }
+function priceLabelStar() { return labelHasStar ? '*' : '(lost)'; }
+
 /* A storage stub that behaves, so the remember-the-RV-facts path can run. */
 const store = {};
 const localStorageStub = {
@@ -246,15 +273,20 @@ render(1200, 4.37, 9.5, '', null);
 check('own-only line names the figure',
   elements['f-mpg-note'].textContent.indexOf('Using your own figure of 9.5 MPG') !== -1);
 
-// The price label follows the fuel the type implies, and holds no price.
+// The price label follows the fuel the type implies, holds no price, and KEEPS
+// its required star through every swap (the star is a child element, not text).
 render(1200, 4.37, null, 'classa-diesel', null);
-check('diesel type names the diesel price', elements['f-price-label'].textContent === 'Diesel price, dollars per gallon');
+check('diesel type names the diesel price', priceLabelText() === 'Diesel price, dollars per gallon');
+check('diesel label keeps the required star', priceLabelStar() === '*');
 render(1200, 4.37, null, 'classc-gas', null);
-check('gas type names the gasoline price', elements['f-price-label'].textContent === 'Gasoline price, dollars per gallon');
+check('gas type names the gasoline price', priceLabelText() === 'Gasoline price, dollars per gallon');
+check('gas label keeps the required star', priceLabelStar() === '*');
 render(1200, 4.37, null, 'trailer', null);
-check('towed type names the tow vehicle', elements['f-price-label'].textContent === 'Fuel price for your tow vehicle, dollars per gallon');
+check('towed type names the tow vehicle', priceLabelText() === 'Fuel price for your tow vehicle, dollars per gallon');
+check('towed label keeps the required star', priceLabelStar() === '*');
 render(1200, 4.37, null, '', null);
-check('no type keeps the neutral label', elements['f-price-label'].textContent === 'Fuel price, dollars per gallon');
+check('no type keeps the neutral label', priceLabelText() === 'Fuel price, dollars per gallon');
+check('neutral label keeps the required star', priceLabelStar() === '*');
 
 // The towed hint appears only for the two towed types.
 render(1200, 4.37, null, 'trailer', null);

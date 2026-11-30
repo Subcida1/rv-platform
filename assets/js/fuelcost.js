@@ -223,7 +223,13 @@
    if (towed) towed.style.display = TOWED[type] ? '' : 'none';
 
    var priceLabel = $('f-price-label');
-   if (priceLabel) priceLabel.textContent = FUEL_LABEL[type] || NO_TYPE_LABEL;
+   /* The label carries the required star as a CHILD ELEMENT, so it must
+      never be rewritten with textContent: that would delete the star the
+      moment a type is chosen. Swap only the leading text node. */
+   if (priceLabel) {
+     var words = priceLabel.firstChild;
+     if (words && words.nodeType === 3) words.nodeValue = FUEL_LABEL[type] || NO_TYPE_LABEL;
+   }
 
    var note = $('f-mpg-note');
    if (!note) return;
