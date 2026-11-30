@@ -4,16 +4,16 @@
  <base href="/"> <!-- must stay first: every other URL on the page resolves against it -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/tools/fuel-cost">
-  <title>RV Fuel Cost Calculator: What the Trip Costs at the Pump</title>
-  <meta name="description" content="What a trip costs in fuel, for an RV or any vehicle: enter the miles, the MPG, and the price at the pump, and the estimate arrives with a planning cushion.">
+  <title>RV Fuel Cost Calculator: Gas or Diesel Cost for Your Trip</title>
+  <meta name="description" content="What a trip costs in fuel for an RV. Enter the miles, your MPG and the pump price, and the estimate is a real-world range, not a single invented figure.">
   <link rel="stylesheet" href="assets/css/style.css?v=51506818">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
   <link rel="manifest" href="site.webmanifest">
 <meta property="og:type" content="article">
-<meta property="og:title" content="RV Fuel Cost Calculator: What the Trip Costs at the Pump">
-<meta property="og:description" content="What a trip costs in fuel, for an RV or any vehicle: enter the miles, the MPG, and the price at the pump, and the estimate arrives with a planning cushion.">
+<meta property="og:title" content="RV Fuel Cost Calculator: Gas or Diesel Cost for Your Trip">
+<meta property="og:description" content="What a trip costs in fuel for an RV. Enter the miles, your MPG and the pump price, and the estimate is a real-world range, not a single invented figure.">
 <meta property="og:url" content="https://originrv.com/tools/fuel-cost">
 <meta property="og:site_name" content="OriginRV">
 <meta property="og:image" content="https://originrv.com/assets/img/brand/og-default.png">
@@ -23,8 +23,8 @@
 <meta name="twitter:image" content="https://originrv.com/assets/img/brand/og-default.png">
 <meta name="twitter:image:alt" content="OriginRV">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="RV Fuel Cost Calculator: What the Trip Costs at the Pump">
-<meta name="twitter:description" content="What a trip costs in fuel, for an RV or any vehicle: enter the miles, the MPG, and the price at the pump, and the estimate arrives with a planning cushion.">
+<meta name="twitter:title" content="RV Fuel Cost Calculator: Gas or Diesel Cost for Your Trip">
+<meta name="twitter:description" content="What a trip costs in fuel for an RV. Enter the miles, your MPG and the pump price, and the estimate is a real-world range, not a single invented figure.">
 <script type="application/ld+json">{"dateModified":"2026-11-28","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Fuel Cost Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/fuel-cost", "description": "Work out what a trip costs at the pump from the distance, your miles per gallon, and the price at your next fill.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
@@ -46,54 +46,58 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <main id="main">
  <div class="wrap page-intro">
   <h1 class="lg">RV fuel cost calculator</h1>
-  <p class="lede wide">The math is simple: miles divided by your miles per gallon, times the price of fuel. The hard part is knowing the numbers to put in. Any vehicle works, RV or car: the RV presets use real-world MPG ranges, the car presets use the average for that kind of vehicle on the road. Your own measured MPG beats every preset.</p>
+  <p class="lede wide">The math is simple: miles divided by miles per gallon, times the price of fuel. Choose your RV type to price the trip on the real-world range for that type, or enter the MPG you have measured for a single figure. Your own number always beats a preset.</p>
  </div>
 
  <div class="sec pad-30">
   <div class="wrap">
    <div class="wc-layout">
     <div class="wc-form">
-     <p class="note-sm mb-10">Fields marked with a star are required. The answer updates as you type.</p>
+     <p class="note-sm mb-10">A star marks a field the tool will not answer without. The answer updates as you type.</p>
+     <div class="panel panel-24">
+      <h2 class="form-legend">Your RV's fuel economy</h2>
+      <div class="field">
+       <p class="note-sm strong">Miles per gallon<span class="req">*</span></p>
+       <span class="hint">Fill in one. Your own figure gives the best answer.</span>
+      </div>
+      <div class="field">
+       <label for="f-mpg">Your own MPG</label>
+       <input id="f-mpg" type="text" inputmode="decimal" placeholder="9.5">
+       <span class="hint">Fill the tank, reset the trip odometer, and at the next fill divide the miles driven by the gallons added. A figure from your own RV beats any average.</span>
+      </div>
+      <p class="note-sm mb-10">Don't know it? Choose your RV type instead.</p>
+      <div class="field">
+       <label for="f-type">Typical MPG for your RV type</label>
+       <select id="f-type">
+        <option value="">Choose your RV type</option>
+        <option value="classa-gas">Class A, gasoline</option>
+        <option value="classa-diesel">Class A, diesel</option>
+        <option value="classc-gas">Class C, gasoline</option>
+        <option value="classc-diesel">Class C, diesel</option>
+        <option value="classb">Class B camper van</option>
+        <option value="trailer">Travel trailer, towed</option>
+        <option value="fifth">Fifth wheel, towed</option>
+       </select>
+       <span class="hint" id="f-towed-hint" style="display:none">This is the MPG of the vehicle pulling the RV.</span>
+      </div>
+      <p class="note-sm strong" id="f-mpg-note"></p>
+     </div>
      <div class="panel panel-24">
       <h2 class="form-legend">Your trip</h2>
       <div class="field">
        <label for="f-distance">Total miles you will drive<span class="req">*</span></label>
        <input id="f-distance" type="text" inputmode="decimal" placeholder="1200">
-       <span class="hint">How to get it: put your route into Google Maps and read the total, or add up the legs yourself. If the trip is there and back, enter the round-trip total, since that is the fuel you will buy.</span>
-      </div>
-      <div class="field">
-       <label for="f-type">Your vehicle<span class="req">*</span></label>
-       <select id="f-type">
-        <option value="classa-gas">Class A, gasoline</option>
-        <option value="classa-diesel">Class A, diesel</option>
-        <option value="classc-gas" selected>Class C, gasoline</option>
-        <option value="classc-diesel">Class C, diesel</option>
-        <option value="classb">Class B camper van</option>
-        <option value="trailer">Travel trailer, towed</option>
-        <option value="fifth">Fifth wheel, towed</option>
-        <option value="car">Car or crossover</option>
-        <option value="lighttruck">SUV, pickup or van</option>
-        <option value="motorcycle">Motorcycle</option>
-       </select>
-       <span class="hint">Sets a real-world MPG range for RV types. Car, SUV, pickup, van and motorcycle use the on-road average for that kind of vehicle, since the exact figure for a specific model is published at fueleconomy.gov. Your own measured MPG below always wins over any preset.</span>
-      </div>
-     </div>
-     <div class="panel panel-24">
-      <h2 class="form-legend">Your numbers</h2>
-      <div class="field">
-       <label for="f-mpg">Your own MPG, if you know it</label>
-       <input id="f-mpg" type="text" inputmode="decimal" placeholder="9.5">
-       <span class="hint">How to get it: fill the tank, note the odometer, drive a normal stretch, fill again. Miles driven divided by gallons on the second fill. One tank is a rough answer, three tanks is a good one, and the number moves with wind, weight, and mountains, so measure on roads like the trip you are pricing.</span>
+       <span class="hint">Count every mile of the trip, including side trips and the drive home.</span>
       </div>
       <div class="field">
        <label for="f-price">Fuel price, dollars per gallon<span class="req">*</span></label>
        <input id="f-price" type="text" inputmode="decimal" placeholder="4.37">
-       <span class="hint">How to get it: the price at your last fill is the best one. Otherwise AAA posts the daily national average for regular and diesel, and GasBuddy shows station prices along your route. If your vehicle burns diesel, use the diesel figure.</span>
+       <span class="hint">Use the pump price for your RV's fuel, gasoline or diesel. AAA, GasBuddy and the EIA publish current prices.</span>
       </div>
-      <div class="field">
+      <div class="field" id="f-gen-wrap">
        <label for="f-gen-hours">Generator hours, if the generator is part of the trip</label>
        <input id="f-gen-hours" type="text" inputmode="decimal" placeholder="10">
-       <span class="hint">Optional, RVs only. Most gasoline motorhome generators burn roughly half a gallon to one gallon per hour under load, so the total is shown as a range. The box only appears for RVs. Leave empty to skip.</span>
+       <span class="hint">Optional, RVs only. Gasoline motorhome generators burn about half a gallon to one gallon per hour under load, so the total is shown as a range. Leave empty to skip.</span>
       </div>
      </div>
     </div>
@@ -107,27 +111,23 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="wrap">
  <div class="prose">
   <h2>Where the MPG figures come from</h2>
-  <p>There are no official fuel economy ratings for RVs. The EPA does not test motorhomes, because their chassis exceed the weight limits of the EPA's fuel economy testing, and towable RVs have no MPG figure at all because the fuel economy belongs to the tow vehicle. So the ranges here come from trade sources that gathered owner reports and dealer figures: <b>Class A gasoline 6 to 8 MPG, Class A diesel 7 to 10, Class C gasoline 8 to 11, Class C diesel 12 to 16, Class B vans 14 to 20, travel trailers 8 to 14, and fifth wheels 8 to 12</b>.</p>
-  <p>The towable numbers are the tow vehicle's fuel economy while pulling, not a property of the trailer: a half-ton gasoline truck that does 18 MPG empty might do 12 to 14 pulling a travel trailer, and a three-quarter-ton diesel pulling a fifth wheel might do 8 to 12. And the Class B spread is wide because it spans gasoline and diesel vans, where a diesel Sprinter runs near the top of the range and a gasoline ProMaster near the bottom. Your own measured MPG, entered in the box, is better than any of it.</p>
-
-  <p>For cars, SUVs, pickups, vans and motorcycles the tool uses the on-road average for that kind of vehicle, from the US Department of Energy's fleet figures: <b>25.6 MPG for cars, 18.5 for light trucks and vans, and 44 for motorcycles</b>. Those are fleet averages across every age and model, not a promise about yours. The exact figure for any specific car, pickup or SUV is published at fueleconomy.gov, which lists the EPA estimate for every model year back to 1984, so one lookup beats the average every time.</p>
+  <p>There are no official fuel economy ratings for RVs. The EPA does not test motorhomes, because their chassis exceed the weight limits of the EPA's fuel economy testing, and a towable RV has no MPG figure of its own because the fuel economy belongs to the vehicle pulling it. The ranges here come from Camper Smarts, article updated September 2026: <b>Class A gasoline 6 to 8 MPG, Class A diesel 7 to 10, Class C gasoline 8 to 11, Class C diesel 12 to 16, Class B camper van 14 to 20, travel trailer 8 to 14 and fifth wheel 8 to 12</b>. Each is a range because RVs of one type differ in weight, engine and the speed they are driven. Choosing a type uses the whole range, and entering your own MPG replaces it with a single figure. For a pickup or SUV that tows, fueleconomy.gov lists the EPA rating for every model year back to 1984, and those ratings are for driving without a trailer.</p>
+  <p>The two towable numbers are the MPG of the vehicle doing the pulling, not a property of the trailer: a half-ton gasoline truck that does 18 MPG empty might do 12 to 14 pulling a travel trailer, and a three-quarter-ton diesel pulling a fifth wheel might do 8 to 12.</p>
 
   <h2>What the answer means</h2>
-  <p>The estimate is a midpoint, not a promise. Wind, elevation, speed, and how heavily the vehicle is loaded all move the real number, which is why the result shows what the trip costs at both ends of your MPG range as well as the middle. Camper Smarts, the same method this tool uses, recommends carrying a cushion of 10 to 15 percent over the estimate, and the result applies it for you as the planning figure. Its figures put the most efficient cruising band at 55 to 65 MPH, and a trip planned at 75 burns more than the same trip at 60.</p>
+  <p>The estimate is miles divided by MPG, times the price of a gallon, and it covers driving fuel only. Speed, wind, hills and the weight on board all move the real MPG, so the thirsty end of the range is the figure to budget for. When you enter your own MPG that end disappears, and the budget figure adds 15 percent to your single number instead, because one figure carries no spread of its own. A generator, if the trip runs one, is priced as its own row and shown again in the budget line that includes it.</p>
 
   <h2>Where to go next</h2>
-  <p><a href="/guides/rv-trip-planner">The trip planner guide</a> covers the whole job of planning a route: where to stop, where to book, and where to fill. <a href="/tools/weight-calculator">The weight calculator</a> answers the other question that decides what a trip costs: how heavy the load is.</p>
+  <p><a href="/guides/rv-trip-planner">The trip planner guide</a> covers the whole job of planning a route: where to stop, where to book, and where to fill. Towing? Check the load against your tow vehicle's rating with <a href="/tools/weight-calculator">the weight and towing calculator</a>.</p>
 
   <div class="card srcs">
-   <h3>Sources</h3>
+   <h3>Sources and data vintage</h3>
+   <p class="note-sm">MPG ranges: Camper Smarts, article updated September 2026. Generator burn band: same article. Fuel price pointers: AAA, GasBuddy and the EIA, checked at each pass.</p>
    <ul>
-    <li><a href="https://campersmarts.com/how-to-improve-rv-gas-mileage" target="_blank" rel="noopener">Camper Smarts, RV gas mileage (updated February 2026)</a>: the MPG ranges by RV type used for the presets, the distance divided by MPG times price method, the 10 to 15 percent cushion, the 0.5 to 1 gallon per hour generator figure, and the 55 to 65 MPH efficiency band.</li>
-    <li><a href="https://www.rvingknowhow.com/best-mpg-rvs/" target="_blank" rel="noopener">RVing Know How, best MPG RVs (updated September 2026)</a>: chassis-level MPG figures, which are the reason the Class B range spans gasoline and diesel vans.</li>
-    <li><a href="https://www.coumbsrv.com/blog/94875-motorhome-fuel-economy-guide-which-rv-chassis-gets-the-best-gas-mileage" target="_blank" rel="noopener">Coumbs RV, motorhome fuel economy guide</a>: the statement that motorhome chassis exceed EPA testing weight limits, and chassis MPG figures that corroborate the ranges above.</li>
-    <li><a href="https://afdc.energy.gov/data/10310" target="_blank" rel="noopener">US Department of Energy, Alternative Fuels Data Center: average fuel economy by vehicle category (updated May 2026)</a>: the on-road fleet averages used for the car, light truck and motorcycle presets.</li>
-    <li><a href="https://www.fueleconomy.gov/" target="_blank" rel="noopener">fueleconomy.gov</a>: the EPA fuel economy estimates for specific models, which is where the car presets send the reader who wants their own vehicle's exact figure.</li>
-    <li><a href="https://gasprices.aaa.com/" target="_blank" rel="noopener">AAA fuel prices</a>: the daily national average for regular and diesel, which is where the price box sends you.</li>
-    <li><a href="https://www.gasbuddy.com/gasprices" target="_blank" rel="noopener">GasBuddy</a>: station-level prices along a route, which is where the hint sends you for a price between fills.</li>
+    <li><a href="https://campersmarts.com/how-to-improve-rv-gas-mileage" target="_blank" rel="noopener">Camper Smarts, RV gas mileage (article updated September 2026)</a>: the MPG range for every RV type used here, the generator burn band, the distance divided by MPG times price method, and the reason the two towable figures belong to the tow vehicle.</li>
+    <li><a href="https://www.fueleconomy.gov/" target="_blank" rel="noopener">fueleconomy.gov</a>: the EPA rating for a specific tow vehicle, listed for every model year back to 1984, and those ratings are for driving without a trailer.</li>
+    <li><a href="https://gasprices.aaa.com/" target="_blank" rel="noopener">AAA fuel prices</a>: the daily national average for regular and diesel.</li>
+    <li><a href="https://www.gasbuddy.com/gasprices" target="_blank" rel="noopener">GasBuddy</a>: station-level prices along a route, for a price between fills.</li>
     <li><a href="https://www.eia.gov/petroleum/gasdiesel/" target="_blank" rel="noopener">US Energy Information Administration, gasoline and diesel fuel update</a>: the weekly national benchmark average.</li>
    </ul>
   </div>
@@ -144,6 +144,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=3af3c325"></script>
 <script src="assets/js/site.js?v=e867dddc"></script>
-<script src="assets/js/fuelcost.js?v=1b3a3607"></script>
+<script src="assets/js/fuelcost.js?v=3e4892be"></script>
 </body>
 </html>

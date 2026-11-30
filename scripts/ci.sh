@@ -220,6 +220,10 @@ step "brake laws data matches the record"      python3 scripts/build-brake-laws-
 # intended, and correct." It is negative-tested: moving the water constant, the fifth-wheel
 # tongue percentage, or the 80% band each makes it fail and name the cases.
 step "weight calculator, 100 real-world setups" node scripts/test-weight-calculator-cases.mjs
+# A range in gives a range out, no default invents an answer, and the ends of a
+# published range are named. The fuel tool's own honesty rules, pinned on the
+# rendered panel text for a single-point input.
+step "fuel cost calculator"                    node scripts/test-fuel-cost.js
 step "tire date decoder"                      node scripts/test-tire-date.js
 step "toilet valve finder"                    node scripts/test-toilet-valve.js
 step "recall lookup"                          node scripts/test-recall-lookup.js

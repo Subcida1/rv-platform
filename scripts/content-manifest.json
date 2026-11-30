@@ -1102,14 +1102,141 @@
     "claims": []
   },
   "tools/fuel-cost.html": {
-    "hash": "66c8a68018552020",
+    "hash": "8b0ac5a513d7240a",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
-    "sources": [],
-    "spec": null,
-    "spec_waived": true,
-    "claims": []
+    "verified_by": "fuel-tool fix pass: published-range estimate, named sources, the generator band now names Camper Smarts",
+    "verified_at": "2026-11-29",
+    "sources": [
+      "https://campersmarts.com/how-to-improve-rv-gas-mileage",
+      "https://www.fueleconomy.gov/",
+      "https://gasprices.aaa.com/",
+      "https://www.gasbuddy.com/gasprices",
+      "https://www.eia.gov/petroleum/gasdiesel/"
+    ],
+    "spec": "_specs/fuel-cost.md",
+    "spec_waived": false,
+    "claims": [
+      {
+        "id": "C1",
+        "text": "the EPA publishes no official fuel economy rating for motorhomes, and a towable has no MPG figure of its own",
+        "source": "fueleconomy.gov \"Which Vehicles Are Tested\": vehicles with GVWR over 8,500 lb are exempt from the test requirements, and a motorhome chassis",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C2",
+        "text": "the seven MPG ranges: Class A gas 6 to 8, Class A diesel 7 to 10, Class C gas 8 to 11, Class C diesel 12 to 16, Class B 14 to 20, travel trailer 8 to 14, fifth wheel 8 to 12",
+        "source": "Camper Smarts, \"Typical Real-World MPG by RV Type\", read 2026-11-29; all seven match the printed table",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C3",
+        "text": "Super C diesel, 8 to 12 MPG, stands in that same table and is NOT offered as a preset",
+        "source": "the same table; recorded here as a deliberate omission rather than an oversight",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C4",
+        "text": "a gasoline motorhome generator burns about 0.5 to 1 gallon per hour under load",
+        "source": "Camper Smarts, \"Don't Forget Generator Use (Motorhomes)\": \"Most gasoline motorhome generators consume approximately 0.5 to 1 gallon per hour",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C5",
+        "text": "the estimate is miles divided by MPG, times the price of a gallon",
+        "source": "Camper Smarts, \"The Basic Formula\", worked there with 1,200 miles, 8 MPG and $3.75",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C6",
+        "text": "the 10 to 15 percent cushion is the source's advice for an estimate",
+        "source": "Camper Smarts, \"Add a Buffer\". The tool applies the TOP of the band, 15 percent, and only to a single measured figure, which is the conserva",
+        "state": "READ",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C7",
+        "text": "the two towable figures are the MPG of the tow vehicle, not the trailer",
+        "source": "Camper Smarts, \"Towable RVs\": most tow vehicles lose 2 to 5 MPG when pulling a trailer",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C8",
+        "text": "fueleconomy.gov lists the EPA rating for every model year back to 1984",
+        "source": "fueleconomy.gov \"Download Fuel Economy Data\": \"Datasets for All Model Years (1984 to 2026)\"",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C9",
+        "text": "an EPA rating is a figure for the vehicle on its own, without a trailer",
+        "source": "the rating comes from the lab city and highway cycles over the vehicle alone (fueleconomy.gov, \"Detailed Test Information\"), and the towing ",
+        "state": "READ",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C10",
+        "text": "fuel price pointers: AAA daily national average, GasBuddy station prices, EIA weekly benchmark",
+        "source": "the three sites linked in the sources card, each read for what it publishes",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C11",
+        "text": "the tool refuses without an MPG source and names the thing that is missing",
+        "source": "its own behaviour; pinned in scripts/test-fuel-cost.js",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C12",
+        "text": "the type select opens on an empty option, so no preset is applied to a reader who never chose one",
+        "source": "its own markup; pinned in the test",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C13",
+        "text": "the ends of a published range are printed as the efficient end and the thirsty end, never as best and worst",
+        "source": "its own render; pinned on the literal panel text in the test",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C14",
+        "text": "no budget row is lower than the row printed above it: for a range the thirsty end IS the budget, and the 15 percent allowance applies only to a single figure",
+        "source": "its own render; pinned in the test",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C15",
+        "text": "\"Last reviewed on\" provenance line",
+        "source": "per T's fine-print ruling, the same line every page carries",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      }
+    ]
   },
   "tools/index.html": {
     "hash": "a2243787e6e511d6",
