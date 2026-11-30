@@ -168,13 +168,35 @@ ws.addEventListener('message', ev => {
   const m = JSON.parse(ev.data);
   if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); }
 });
-await new Promise(r => ws.addEventListener('open', r));
+
+// A SOCKET THAT DIES MID-RUN MUST NOT HANG THE STAGE (2026-11-29). An unguarded send() leaves
+// the top-level await pending forever: Node exits with only "Detected unsettled top-level
+// await", prints no verdict, and the gate goes red naming no site defect -- which reads exactly
+// like a page fault and cost a 30-minute wait before anyone read it. The death has two known
+// causes, both harness-side: a colliding flatpak Chrome (fixed by CHROME_BIN in ci.sh) and
+// cron's profile sweep killing this stage's browser (fixed in scripts/lib/chrome-profile.mjs).
+// This is the backstop: bound every call, and fail fast naming the pages that went unread.
+let socketDead = false;
+ws.addEventListener('close', () => { socketDead = true; });
+ws.addEventListener('error', () => { socketDead = true; });
+
 const send = (method, params = {}) => new Promise((res, rej) => {
   const id = ++msgId;
-  pending.set(id, m => (m.error ? rej(new Error(method + ': ' + m.error.message)) : res(m.result)));
-  ws.send(JSON.stringify({ id, method, params }));
+  const t = setTimeout(() => {
+    if (pending.has(id)) { pending.delete(id); rej(new Error(`CDP ${method} timed out`)); }
+  }, 8000);
+  pending.set(id, m => { clearTimeout(t); res(m); });
+  try { ws.send(JSON.stringify({ id, method, params })); }
+  catch (e) { clearTimeout(t); pending.delete(id); rej(e); }
 });
 
+const evaluate = async (expression) => {
+  const r = await send('Runtime.evaluate', { expression, returnByValue: true });
+  if (r?.error) throw new Error(r.error.message || 'Runtime.evaluate failed');
+  return r.result?.result?.value;
+};
+
+await new Promise(r => ws.addEventListener('open', r));
 await send('Page.enable');
 await send('Runtime.enable');
 await send('Network.setCacheDisabled', { cacheDisabled: true });
@@ -204,18 +226,31 @@ const PROBE = `(() => {
 
 let failing = 0;
 let total = 0;
+const unread = [];
 
 for (const page of pages) {
-  await send('Page.navigate', { url: `http://127.0.0.1:${HTTP}/${page}?cb=${Date.now()}` });
-  for (let i = 0; i < 60; i++) {
-    const s = await send('Runtime.evaluate', { expression: 'document.readyState', returnByValue: true });
-    if (s.result.value === 'complete') break;
-    await sleep(200);
-  }
-  await sleep(250);           // let the shell's injected nav/footer settle
+  // Retry the PAGE, not the whole run: a browser death costs one page, not the gate.
+  let found = null;
+  for (let attempt = 0; attempt < 3 && found === null; attempt++) {
+    try {
+      await send('Page.navigate', { url: `http://127.0.0.1:${HTTP}/${page}?cb=${Date.now()}` });
+      for (let i = 0; i < 60; i++) {
+        if ((await evaluate('document.readyState')) === 'complete') break;
+        await sleep(200);
+      }
+      await sleep(250);           // let the shell's injected nav/footer settle
 
-  const out = await send('Runtime.evaluate', { expression: PROBE, returnByValue: true });
-  const found = JSON.parse(out.result.value || '[]');
+      found = JSON.parse((await evaluate(PROBE)) || '[]');
+    } catch (e) {
+      if (socketDead) {
+        console.error(`  [linkvis] browser socket died on ${page}: cannot retry on this connection`);
+        break;
+      }
+      console.error(`  [linkvis] retry ${attempt + 1}/3 on ${page}: ${e.message}`);
+      await sleep(600);
+    }
+  }
+  if (found === null) { unread.push(page); continue; }   // no verdict for this page -- say so
   if (!found.length) continue;
 
   failing++;
@@ -226,8 +261,18 @@ for (const page of pages) {
     if (x.c) console.log(`          in: ${String(x.c).split(' ').slice(0, 2).join('.')}`);
   }
 }
+ws.close();
 
 console.log('');
+// A stage that could not READ its pages has no verdict to give. Say that, and name them: the
+// old behaviour here was an unsettled await and a red gate that named nothing at all.
+if (unread.length) {
+  console.error(`${unread.length} of ${pages.length} page(s) could not be read -- the browser socket died mid-run:`);
+  console.error(`  ${unread.join(', ')}`);
+  console.error('NO VERDICT for those pages. This is a harness failure, not a page defect.');
+  console.error('Re-run this stage on its own and read what it says:  node scripts/check-link-visibility.mjs');
+  process.exit(13);
+}
 if (failing) {
   console.log(`${total} link(s) on ${failing} page(s) render exactly like the text around them.`);
   console.log('A reader cannot tell there is anything to click. Give them the content-link');

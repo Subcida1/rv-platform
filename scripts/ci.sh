@@ -54,6 +54,13 @@ sweep_profiles() {
 }
 trap sweep_profiles EXIT INT TERM
 
+# THE SWEEP MUST NEVER KILL A STAGE THAT IS STILL RUNNING. It did on 2026-11-29 (cron swept
+# mid-gate, every browser stage became a socket death with no verdict at all) because it killed
+# any holder of a cdp-* profile, live or orphan. Pinned on the leaf formats the stages actually
+# write, so a stage that renames its profile in a way the sweep cannot parse fails here.
+step "profile sweep: reaps leftovers, spares live runs" \
+                                               node scripts/test-chrome-profile.mjs
+
 # ---------------------------------------------------------------- 1. our own gates
 step "verify.py: the site's own checks"        python3 scripts/verify.py
 step "verify-content.py: verdicts still match the pages they cover" \

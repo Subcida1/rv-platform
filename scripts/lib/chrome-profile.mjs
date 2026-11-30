@@ -126,6 +126,63 @@ export function orphanProfileDirs() {
   return out;
 }
 
+/* A SWEEP THAT KILLS THE LIVE RUN IT IS MEANT TO CLEAN UP AFTER (2026-11-29).
+
+ * The sweep reaped every process holding a cdp-* profile, live or orphan. The crontab runs it
+ * every 6 minutes OUTSIDE /tmp/rvci.lock:
+
+ *     (every 6 min) node scripts/lib/chrome-profile.mjs --sweep; flock -n /tmp/rvci.lock bash scripts/ci.sh
+
+ * so it fired in the MIDDLE of a gate, killed that gate's stage Chrome, and the stage died with
+ * `Detected unsettled top-level await` and exit 13 -- a red gate that names no site defect and
+ * reads exactly like a page defect. Measured that evening: two solo stage runs died 1s and 2s
+ * after a cron tick, and an instrumented third run logged `sweeps=2 lsof=2` at 06:36:01 and was
+ * dead by 06:36:03. The gate was a coin flip on whether a tick landed inside it.
+
+ * THE FIX IS HERE, NOT IN THE CRONTAB. Two things tell a live run from a leftover: the leaves of
+ * the browser stages embed the owning pid (`cdp-linkvis-<pid>`, `cdp-align-<pid>`, ...), and a
+ * Chrome writes to its profile constantly, so a fresh mtime means someone is using it. Kill only
+ * what is provably abandoned; leaving a live run alone costs one 6-minute tick, which the next
+ * one picks up. Do NOT "fix" this by making the sweep kill holders again: an abandoned profile
+ * is still reaped on the next tick, because its stage pid is gone by then.
+ */
+const STALE_AFTER_MS = 15 * 60 * 1000;
+
+/** The process a `cdp-<stage>-<pid>` leaf names, or null when the leaf carries no pid (the
+ *  one-shot audit scripts use fixed names like /tmp/cdp-audit). The pid is the FIRST
+ *  hyphen-preceded number in the leaf, not the last: check-heading-space appends its CDP port
+ *  (`cdp-heading-<pid>-<port>`), and reading the trailing number as a pid made the sweep kill a
+ *  live heading stage -- observed, not hypothetical. Two digits minimum, so the digit in a stage
+ *  name (`cdp-render2`) is not mistaken for one. A leaf this cannot parse is treated as pid-less,
+ *  which is safe: a live run still holds files in its profile, so the holders test protects it. */
+export function ownerPidOf(leaf) {
+  const m = /-(\d{2,})/.exec(leaf);
+  return m ? Number(m[1]) : null;
+}
+
+function pidAlive(pid) {
+  try { process.kill(pid, 0); return true; } catch { return false; }
+}
+
+/** How long since anything touched this profile. Infinity when it cannot be stat'd. */
+export function profileAgeMs(dir) {
+  try { return Date.now() - fs.statSync(dir).mtimeMs; } catch { return Infinity; }
+}
+
+/** True when a cdp-* profile belongs to a run that is still going, so the sweep must not touch
+ *  it. Two proofs, cheapest first: a leaf naming a live pid (`cdp-linkvis-1234`), or, for a
+ *  pid-less leaf (`cdp-audit`), somebody actually holding a file in the profile. Age is the
+ *  backstop -- anything untouched for STALE_AFTER_MS is abandoned whatever its leaf says.
+ *  `opts.pid` / `opts.holders` are what the caller already worked out; omit them and this
+ *  works them out itself. */
+export function profileInUse(dir, opts = {}) {
+  if (profileAgeMs(dir) > STALE_AFTER_MS) return false;
+  const pid = opts.pid !== undefined ? opts.pid : ownerPidOf(path.basename(dir));
+  if (pid !== null) return pidAlive(pid);
+  const holders = opts.holders || holdersOf(dir);
+  return holders.length > 0;
+}
+
 /** PIDs holding any open file inside `dir`, via `lsof +D`. Precise: argv is never consulted.
  *  `fuser <dir>` does NOT work here -- it matches only the directory inode, and a chrome child
  *  holds files *inside* the profile, not the dir itself. `lsof +D` walks the tree and names
@@ -140,26 +197,32 @@ function holdersOf(dir) {
   }
 }
 
-/** SIGKILL whatever holds a cdp-* profile open, then delete every cdp-* profile dir, then
- *  remove stale flatpak socket files. */
+/** SIGKILL whatever holds an ABANDONED cdp-* profile open, then delete it, then remove stale
+ *  flatpak socket files. A profile a live run is still using is left alone (profileInUse). */
 export function sweepOrphanProfiles({ quiet = false } = {}) {
   const killed = [];
   const removed = [];
+  const skipped = [];
   for (const dir of orphanProfileDirs()) {
-    // lsof finds the exact processes with a file open in the profile, INCLUDING the chrome
-    // children whose argv never carried --user-data-dir. No argv pattern, so it cannot kill a
-    // caller that merely names a profile, and cannot miss a child that a leaf-match would.
-    for (const pid of holdersOf(dir)) {
-      try { process.kill(pid, 'SIGKILL'); killed.push(pid); } catch {}
+    const leaf = path.basename(dir);
+    // NEVER TOUCH A PROFILE A RUN IS STILL USING. The pid leaf is checked first, so a live
+    // stage costs no lsof pass at all -- just a stat and a signal-0.
+    if (profileInUse(dir, { pid: ownerPidOf(leaf) })) { skipped.push(leaf); continue; }
+    // Nobody owns it. lsof finds the exact processes with a file open in the profile, INCLUDING
+    // the chrome children whose argv never carried --user-data-dir. No argv pattern, so it
+    // cannot kill a caller that merely names a profile, and cannot miss a child a leaf match would.
+    for (const p of holdersOf(dir)) {
+      try { process.kill(p, 'SIGKILL'); killed.push(p); } catch {}
     }
     try { fs.rmSync(dir, { recursive: true, force: true }); removed.push(dir); } catch {}
   }
   const sockets = sweepStaleSockets();
-  if (!quiet && (killed.length || removed.length || sockets))
+  if (!quiet && (killed.length || removed.length || sockets || skipped.length))
     console.error(`swept ${killed.length} orphan chrome process(es)` +
       (removed.length ? `, removed ${removed.length} cdp-* profile dir(s)` : '') +
-      (sockets ? `, cleared ${sockets} stale flatpak socket file(s)` : ''));
-  return { killed, removed, sockets };
+      (sockets ? `, cleared ${sockets} stale flatpak socket file(s)` : '') +
+      (skipped.length ? `, left ${skipped.length} profile(s) a live run is using` : ''));
+  return { killed, removed, sockets, skipped };
 }
 
 /** Flatpak Chrome leaves one singleton dir (`com.google.Chrome.<ID>`) per launch, holding only
@@ -205,7 +268,10 @@ export function sweepStaleSockets() {
 // Runnable as a CLI so ci.sh can sweep without importing:  node scripts/lib/chrome-profile.mjs --sweep
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)
     && process.argv.includes('--sweep')) {
-  const { killed, removed, sockets } = sweepOrphanProfiles();
-  if (!killed.length && !removed.length && !sockets) console.log('no orphan chrome profiles to sweep');
+  const { killed, removed, sockets, skipped } = sweepOrphanProfiles();
+  if (!killed.length && !removed.length && !sockets)
+    console.log(skipped.length
+      ? `no orphan chrome profiles to sweep (${skipped.length} left alone: a live run is using them)`
+      : 'no orphan chrome profiles to sweep');
   process.exit(0);
 }
