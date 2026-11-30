@@ -1,10 +1,10 @@
 /* Fuel cost calculator test. Runs the page JS in a vm sandbox with a DOM stub,
    then checks the engine against hand-worked arithmetic AND the rendered output
    against the site's tool-page honesty rules. The render checks are the point:
-   the defect class here ("126 to 126 gallons", a budget below the worst row it
-   sits under, a headline taken from a spread) is invisible in the source and
-   obvious in the string a reader sees, so every rule below is pinned on the
-   literal panel text for a single-point input. */
+   the defect class here (a headline taken from a spread, a budget row below the
+   figure it sits under, an invented tank, a padded budget on a measured figure)
+   is invisible in the source and obvious in the string a reader sees, so every
+   rule below is pinned on the literal panel text for a known input. */
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -28,13 +28,21 @@ function makeEl(id) {
     fire(ev) { (listeners[ev] || []).forEach(fn => fn()); },
   };
 }
-['f-distance', 'f-mpg', 'f-price', 'f-gen-hours', 'f-type',
- 'f-gen-wrap', 'f-towed-hint', 'f-mpg-note', 'fuel-result'].forEach(id => {
+['f-distance', 'f-mpg', 'f-price', 'f-tank', 'f-type',
+ 'f-towed-hint', 'f-mpg-note', 'f-price-label', 'fuel-result'].forEach(id => {
   elements[id] = makeEl(id);
 });
 
+/* A storage stub that behaves, so the remember-the-RV-facts path can run. */
+const store = {};
+const localStorageStub = {
+  getItem: k => (k in store ? store[k] : null),
+  setItem: (k, v) => { store[k] = String(v); },
+  removeItem: k => { delete store[k]; },
+};
+
 const sandbox = {
-  window: {},
+  window: { localStorage: localStorageStub },
   document: { getElementById: id => elements[id] || null },
   console,
 };
@@ -45,64 +53,99 @@ vm.runInContext(code, sandbox);
 const RV = sandbox.window.RVFuelCost;
 check('test hooks exported', !!RV && typeof RV.compute === 'function');
 
-function render(miles, price, own, type, gen) {
+function render(miles, price, own, type, tank) {
   elements['f-distance'].value = miles == null ? '' : String(miles);
   elements['f-price'].value = price == null ? '' : String(price);
   elements['f-mpg'].value = own == null ? '' : String(own);
   elements['f-type'].value = type == null ? '' : type;
-  elements['f-gen-hours'].value = gen == null ? '' : String(gen);
+  elements['f-tank'].value = tank == null ? '' : String(tank);
   elements['f-distance'].fire('input');
   elements['f-price'].fire('input');
   elements['f-mpg'].fire('input');
   elements['f-type'].fire('change');
-  elements['f-gen-hours'].fire('input');
+  elements['f-tank'].fire('input');
   return elements['fuel-result'].innerHTML;
 }
 
 /* ---------------------------------------------------------------- engine */
 
-// Range case. 1200 mi, $4.37, Class C gasoline (8-11). mid = 9.5.
-//   low  = 1200/11*4.37 = 476.73   high = 1200/8*4.37 = 655.50   midC = 552.00
+// Range case. 1200 mi, $4.37, Class C gasoline (8-11).
+//   low  = 1200/11*4.37 = 476.73   high = 1200/8*4.37 = 655.50
 let r = RV.compute(1200, 4.37, null, 'classc-gas', null);
 check('range case answers', r.ok === true && r.isRange === true);
 check('range low cost', near(r.low, 1200 / 11 * 4.37));
 check('range high cost', near(r.high, 1200 / 8 * 4.37));
-check('range mid figure', near(r.mid, 9.5) && near(r.midC, 1200 / 9.5 * 4.37));
 check('range gallons', near(r.galLow, 1200 / 11) && near(r.galHigh, 1200 / 8));
-check('no generator fields when gen null', r.genLow === undefined && r.genHigh === undefined);
 
-// THE BUDGETING RULE: with a range, the thirsty end IS the budget, and the
-// budget is never below the worst figure printed beside it.
-check('range budget equals the thirsty end', near(r.budget, r.high));
+// THE BUDGETING RULE. There is exactly one budget figure, and it is the top
+// of the printed range. It can never sit below the figure printed above it.
+check('budget is the high end, and nothing else', near(r.budget, r.high));
+check('no padded budget exists', r.budgetWithGen === undefined);
 Object.keys(RV.RANGES).forEach(t => {
   const q = RV.compute(1200, 4.37, null, t, null);
-  check('budget >= thirsty end for ' + t, q.budget >= q.high - 0.005);
+  check('budget equals the printed high end for ' + t, near(q.budget, q.high));
 });
 
-// Single-figure case: own MPG 9.5 collapses the range; budget = figure x 1.15.
+// Single-figure case: own MPG 9.5 gives ONE honest figure. The 15 percent
+// padding is gone, so the answer is the arithmetic itself.
 r = RV.compute(1200, 4.37, 9.5, 'classc-gas', null);
 check('own MPG collapses the range', r.isRange === false && near(r.low, r.high));
-check('own MPG mid figure', near(r.midC, 1200 / 9.5 * 4.37));
-check('single budget = figure x 1.15', near(r.budget, 1200 / 9.5 * 4.37 * 1.15));
-check('own MPG wins over the preset', near(r.mid, 9.5));
+check('own MPG answer is the plain arithmetic', near(r.high, 1200 / 9.5 * 4.37));
+check('own MPG is not padded by 15 percent', !near(r.high, 1200 / 9.5 * 4.37 * 1.15));
+check('own MPG wins over the preset', near(r.hi, 9.5));
 
 // Own MPG with no type at all is still answerable (the measured figure leads).
 r = RV.compute(1200, 4.37, 12, '', null);
 check('own MPG alone answers', r.ok === true && r.isRange === false);
 
-// Class A gas: 6-8, mid 7.
+// Class A gas: 6-8.
 r = RV.compute(1000, 5.0, null, 'classa-gas', null);
-check('classA gas mid = 7', near(r.mid, 7) && near(r.midC, 1000 / 7 * 5.0));
+check('classA gas range bounds', near(r.lo, 6) && near(r.hi, 8) && near(r.high, 1000 / 6 * 5.0));
+
+/* ------------------------------------------------------ fuel stops block */
+
+// Hand worked. Tank 80, own MPG 8, miles 1400, price 3.50.
+//   usable = 80 * 0.75 = 60 gallons
+//   perStop = 60 * 8 = 480 miles
+//   legs = ceil(1400/480) = 3, stops = 2
+//   one stop buys 60 gallons -> 60 * 3.50 = $210
+r = RV.compute(1400, 3.50, 8, '', 80);
+check('stops: usable gallons', near(r.usable, 60));
+check('stops: stop cost is exact arithmetic', near(r.stopCost, 60 * 3.50));
+check('stops: count for a single MPG', r.stopsLow === 2 && r.stopsHigh === 2);
+check('stops: not a range when the MPG is one figure', r.stopsIsRange === false);
+check('stops: miles between stops', near(r.rangeHigh, 480) && near(r.rangeLow, 480));
+
+// Range case. Class A diesel 7-10, tank 100, miles 1400.
+//   usable 75; perStop at 10 = 750, at 7 = 525
+//   legs at 750 = 2 -> 1 stop; legs at 525 = 3 -> 2 stops
+r = RV.compute(1400, 3.50, null, 'classa-diesel', 100);
+check('stops: range case usable gallons', near(r.usable, 75));
+check('stops: range case stop count is a range', r.stopsLow === 1 && r.stopsHigh === 2);
+check('stops: range case miles between stops', near(r.rangeHigh, 750) && near(r.rangeLow, 525));
+
+// A trip that fits in one tank needs no stop.
+r = RV.compute(400, 3.50, 8, '', 80);   // perStop 480 > 400
+check('stops: a trip inside one tank needs none', r.stopsLow === 0 && r.stopsHigh === 0);
+
+// No tank given: the block has nothing to say, and the engine does not guess.
+r = RV.compute(1400, 3.50, 8, '', null);
+check('stops: absent without a tank', r.stopCost === undefined && r.stopsLow === undefined);
 
 /* ------------------------------------------------------------- refusals */
 
 check('refuse with no miles', RV.compute(0, 4.37, null, 'classc-gas', null).reason === 'inputs');
 check('refuse with no price', RV.compute(1200, null, null, 'classc-gas', null).reason === 'inputs');
 check('refuse with no MPG source', RV.compute(1200, 4.37, null, '', null).reason === 'mpg');
-check('refuse own MPG below 2', RV.compute(1200, 4.37, 1.4, '', null).reason === 'bounds');
-check('refuse own MPG above 60', RV.compute(1200, 4.37, 75, 'classc-gas', null).reason === 'bounds');
-check('MPG of exactly 2 is allowed', RV.compute(1200, 4.37, 2, '', null).ok === true);
-check('MPG of exactly 60 is allowed', RV.compute(1200, 4.37, 60, '', null).ok === true);
+check('a tank alone does not unlock a trip with no MPG', RV.compute(1200, 4.37, null, '', 80).reason === 'mpg');
+check('refuse own MPG below 3', RV.compute(1200, 4.37, 2.4, '', null).reason === 'bounds');
+check('refuse own MPG above 40', RV.compute(1200, 4.37, 45, 'classc-gas', null).reason === 'bounds');
+check('MPG of exactly 3 is allowed', RV.compute(1200, 4.37, 3, '', null).ok === true);
+check('MPG of exactly 40 is allowed', RV.compute(1200, 4.37, 40, '', null).ok === true);
+check('refuse a tank below 5 gallons', RV.compute(1200, 4.37, 8, '', 4).reason === 'tank_bounds');
+check('refuse a tank above 300 gallons', RV.compute(1200, 4.37, 8, '', 400).reason === 'tank_bounds');
+check('a tank of exactly 5 is allowed', RV.compute(1200, 4.37, 8, '', 5).ok === true);
+check('a tank of exactly 300 is allowed', RV.compute(1200, 4.37, 8, '', 300).ok === true);
 
 /* -------------------------------------------- the car presets are gone */
 
@@ -111,17 +154,10 @@ check('MPG of exactly 60 is allowed', RV.compute(1200, 4.37, 60, '', null).ok ==
   check('car/light-truck/motorcycle no longer served: ' + t, q.ok === false && q.reason === 'mpg');
 });
 
-/* ------------------------------------------------------------ generator */
+/* -------------------------------------------- the generator is gone */
 
-// 10 hr at $4.37: low = 10*0.5*4.37 = 21.85, high = 10*1.0*4.37 = 43.70
-r = RV.compute(1200, 4.37, null, 'classc-gas', 10);
-check('gen low = hours*0.5*price', near(r.genLow, 10 * 0.5 * 4.37));
-check('gen high = hours*1.0*price', near(r.genHigh, 10 * 1.0 * 4.37));
-check('budget with gen = thirsty end + gen high', near(r.budgetWithGen, 1200 / 8 * 4.37 + 43.70));
-r = RV.compute(1200, 4.37, 9.5, 'classc-gas', 10);
-check('single-case budget with gen = figure x1.15 + gen high', near(r.budgetWithGen, 1200 / 9.5 * 4.37 * 1.15 + 43.70));
-r = RV.compute(1200, 4.37, 9.5, '', 10);
-check('gen ignored where there is no RV type', r.genLow === undefined && r.budgetWithGen === undefined);
+check('no generator constant on the hooks', RV.GEN_LOW === undefined && RV.GEN_HIGH === undefined);
+check('no cushion constant on the hooks', RV.CUSHION === undefined);
 
 /* --------------------------------------------------------------- render */
 
@@ -131,52 +167,66 @@ check('idle message on empty', html.indexOf('w-idle') !== -1);
 
 // Miles and price but no MPG source: the tool refuses and names what is missing.
 html = render(1200, 4.37, null, '', null);
-check('refuses without an MPG source', html.indexOf('Add your own MPG or choose an RV type') !== -1);
+check('refuses without an MPG source', html.indexOf('pick your RV type') !== -1);
 check('does not invent a figure when it refuses', html.indexOf('w-total') === -1);
+
+// Only one of the two required inputs present: the idle line names the one
+// that is actually absent.
+html = render(1200, null, 8, '', null);
+check('idle names the missing fuel price', html.indexOf('the fuel price') !== -1);
+check('idle does not blame the miles when miles are present', html.indexOf('the miles and') === -1);
 
 // Own MPG out of bounds.
 html = render(1200, 4.37, 1, '', null);
-check('refuses out-of-bounds MPG', html.indexOf('between 2 and 60') !== -1);
+check('refuses out-of-bounds MPG', html.indexOf('between 3 and 40') !== -1);
 
-// Range case render. Headline is the RANGE, the middle rides underneath.
+// Out-of-bounds tank.
+html = render(1200, 4.37, 8, '', 400);
+check('refuses out-of-bounds tank', html.indexOf('gallons between 5 and 300') !== -1);
+
+// Range case render. Headline is the RANGE.
 html = render(1200, 4.37, null, 'classc-gas', null);
 check('range headline is a range', html.indexOf('$477 to $656') !== -1);
-check('range second line names the middle', html.indexOf('the middle of the 8 to 11 MPG') !== -1);
+check('range second line names the typical range', html.indexOf('8 to 11 miles per gallon') !== -1);
 check('range miles reads with a comma', html.indexOf('1,200 miles at $4.37 a gallon') !== -1);
-check('efficient end row named, not "best case"', html.indexOf('Efficient end') !== -1 && html.indexOf('Best case') === -1);
-check('thirsty end row named, not "worst case"', html.indexOf('Thirsty end, the figure to budget for') !== -1 && html.indexOf('Worst case') === -1);
-check('thirsty end carries the budget value', html.indexOf('$656') !== -1);
-check('no planning figure in the range case', html.indexOf('Planning figure') === -1);
+check('high end row is the budget row', html.indexOf('High end of the range, the figure to budget for') !== -1);
+check('the obsolete efficient-end row is gone', html.indexOf('Efficient end') === -1);
+check('the obsolete thirsty-end wording is gone', html.indexOf('Thirsty end') === -1);
+check('no best/worst wording', html.indexOf('Best case') === -1 && html.indexOf('Worst case') === -1);
+check('high end carries the top of the range', html.indexOf('$656') !== -1);
+check('no budget row below the high end', html.indexOf('Budget figure') === -1);
 check('no invented planning cushion row', html.indexOf('15 percent') === -1);
-check('gallons render as a range with a middle', html.indexOf('109 to 150 gallons') !== -1 && html.indexOf('about 126 at the middle') !== -1);
+check('no planning figure', html.indexOf('Planning figure') === -1);
+check('gallons render as a range', html.indexOf('109 to 150 gallons') !== -1);
 check('disclaimer present', html.indexOf('w-disclaimer') !== -1);
 
-// Single-figure render. Headline is the single figure; the budget row explains
-// the 15 percent allowance rather than hiding it.
+// Single-figure render. One figure, no padding, no end rows.
 html = render(1200, 4.37, 9.5, 'classc-gas', null);
 check('single headline is one figure', html.indexOf('$552') !== -1);
-check('single second line names the own figure', html.indexOf('your own 9.5 MPG') !== -1);
+check('single second line names the own figure', html.indexOf('your 9.5 miles per gallon') !== -1);
 check('single gallons read as one figure', html.indexOf('126 gallons') !== -1);
 check('no "126 to 126" equal-end range', html.indexOf('126 to 126') === -1);
-check('budget figure row present', html.indexOf('Budget figure') !== -1);
-check('budget value is the cushioned figure', html.indexOf('$635') !== -1);
-check('budget row explains the allowance', html.indexOf('15 percent allowance') !== -1);
-check('single case prints no end rows', html.indexOf('Efficient end') === -1 && html.indexOf('Thirsty end') === -1);
+check('single case prints no end rows', html.indexOf('High end of the range') === -1);
+check('single case pads nothing', html.indexOf('$635') === -1);
+check('single case has no budget row', html.indexOf('Budget figure') === -1);
 
-// Generator rows, interim until the runtime tool ships. The row names the band
-// and its source, and the total budget row includes the generator.
-html = render(1200, 4.37, null, 'classc-gas', 10);
-check('generator row present', html.indexOf('Generator fuel') !== -1);
-check('generator band names its source',
-  html.indexOf('half a gallon to one gallon per hour under load (Camper Smarts)') !== -1);
-check('generator gallons span printed', html.indexOf('5.0 to 10.0 gallons') !== -1 && html.indexOf('$22 to $44') !== -1);
-check('budget row includes the generator (range)', html.indexOf('Budget figure, driving plus generator') !== -1 && html.indexOf('$699') !== -1);
-html = render(1200, 4.37, 9.5, 'classc-gas', 10);
-// $679 reconciles with the DISPLAYED figures ($635 budget + $44 generator high),
-// which is the site rule for a derived total. $678 came from a truncated middle.
-check('budget row includes the generator (single)', html.indexOf('$679') !== -1);
-check('total reconciles with the displayed rows', Math.round(634.8) + Math.round(43.7) === 679);
-check('single-case driving-only budget hidden when generator priced', html.indexOf('$635') === -1);
+// The fuel stop block renders only with a tank, and reads honestly.
+html = render(1400, 3.50, 8, '', 80);
+check('fuel stop row present with a tank', html.indexOf('Fuel stops on the way') !== -1);
+check('fuel stop row names the reserve', html.indexOf('quarter tank in reserve') !== -1);
+check('fuel stop row prices one stop', html.indexOf('about 60 gallons, about $210') !== -1);
+check('fuel stop count shown', html.indexOf('>2<') !== -1);
+check('miles between stops row present', html.indexOf('Miles between stops') !== -1);
+html = render(1400, 3.50, 8, '', null);
+check('no fuel stop rows without a tank', html.indexOf('Fuel stops on the way') === -1);
+check('no miles-between-stops row without a tank', html.indexOf('Miles between stops') === -1);
+
+// Range case: stops are a range, and the thirsty end is the higher count.
+html = render(1400, 3.50, null, 'classa-diesel', 100);
+
+// No generator anywhere in the output, ever.
+check('no generator row in the range render', html.indexOf('Generator') === -1);
+check('no generator row in a single render', render(1200, 4.37, 9.5, 'classc-gas', null).indexOf('Generator') === -1);
 
 // The live helper line: the number a preset substitutes, and where the own
 // figure sits against it.
@@ -196,14 +246,58 @@ render(1200, 4.37, 9.5, '', null);
 check('own-only line names the figure',
   elements['f-mpg-note'].textContent.indexOf('Using your own figure of 9.5 MPG') !== -1);
 
-// The towed hint appears only for the two towed types, and the generator field
-// only for RV types (it is never offered where it would do nothing).
+// The price label follows the fuel the type implies, and holds no price.
+render(1200, 4.37, null, 'classa-diesel', null);
+check('diesel type names the diesel price', elements['f-price-label'].textContent === 'Diesel price, dollars per gallon');
+render(1200, 4.37, null, 'classc-gas', null);
+check('gas type names the gasoline price', elements['f-price-label'].textContent === 'Gasoline price, dollars per gallon');
+render(1200, 4.37, null, 'trailer', null);
+check('towed type names the tow vehicle', elements['f-price-label'].textContent === 'Fuel price for your tow vehicle, dollars per gallon');
+render(1200, 4.37, null, '', null);
+check('no type keeps the neutral label', elements['f-price-label'].textContent === 'Fuel price, dollars per gallon');
+
+// The towed hint appears only for the two towed types.
 render(1200, 4.37, null, 'trailer', null);
 check('towed hint shown for a travel trailer', elements['f-towed-hint'].style.display === '');
-check('generator field shown for an RV type', elements['f-gen-wrap'].style.display === '');
 render(1200, 4.37, 9.5, '', null);
 check('towed hint hidden without a towed type', elements['f-towed-hint'].style.display === 'none');
-check('generator field hidden without an RV type', elements['f-gen-wrap'].style.display === 'none');
+
+/* ------------------------------------------------- remembered RV facts */
+
+// The three RV facts are written on change; the trip facts never are.
+render(1400, 3.50, 8.5, 'classc-diesel', 100);
+check('MPG remembered', store['rv-fuelcost'] && JSON.parse(store['rv-fuelcost'])['f-mpg'] === '8.5');
+check('type remembered', JSON.parse(store['rv-fuelcost'])['f-type'] === 'classc-diesel');
+check('tank remembered', JSON.parse(store['rv-fuelcost'])['f-tank'] === '100');
+check('miles never stored', !('f-distance' in JSON.parse(store['rv-fuelcost'])));
+check('price never stored', !('f-price' in JSON.parse(store['rv-fuelcost'])));
+
+// Clearing a field clears its key.
+elements['f-tank'].value = '';
+elements['f-tank'].fire('input');
+check('clearing a field clears its key', !('f-tank' in JSON.parse(store['rv-fuelcost'])));
+
+/* ------------------------------------------------- the page's own copy */
+
+const page = fs.readFileSync(path.join(ROOT, 'tools/fuel-cost.html'), 'utf8');
+check('page has the tank field', page.indexOf('id="f-tank"') !== -1);
+check('page has no generator field', page.indexOf('f-gen-hours') === -1 && page.indexOf('f-gen-wrap') === -1);
+check('page never links a generator runtime tool', page.indexOf('generator-runtime') === -1);
+/* The generator may still appear in the SHARED shell (the nav and footer carry
+   an appliance-board finder and an electrical manuals link that both name one).
+   What must never happen is a generator ROW or FIELD on this tool, so the check
+   is scoped to the calculator and to the page's own prose. */
+const bodyStart = page.indexOf('<main id="main">');
+const bodyEnd = page.indexOf('<div id="site-footer"');
+const body = page.slice(bodyStart, bodyEnd);
+const proseStart = body.indexOf('<div class="prose">');
+const forSprawl = body.indexOf('<div class="wc-layout">');
+const calculator = body.slice(forSprawl, body.indexOf('</div>', body.indexOf('tool-save')));
+check('the calculator carries no generator wording', calculator.toLowerCase().indexOf('generator') === -1);
+check('the page prose mentions no generator burn band', body.slice(proseStart).toLowerCase().indexOf('generator') === -1);
+check('page names the quarter tank reserve', page.indexOf('quarter tank as the reserve') !== -1);
+check('page does not claim a 15 percent cushion', page.indexOf('15 percent') === -1);
+check('page states the estimate caveat', page.indexOf('it covers driving fuel only') !== -1);
 
 console.log(`fuel-cost test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

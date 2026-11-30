@@ -1102,17 +1102,11 @@
     "claims": []
   },
   "tools/fuel-cost.html": {
-    "hash": "8b0ac5a513d7240a",
+    "hash": "1ccd82ee24fa57d1",
     "status": "verified",
-    "verified_by": "fuel-tool fix pass: published-range estimate, named sources, the generator band now names Camper Smarts",
-    "verified_at": "2026-11-29",
-    "sources": [
-      "https://campersmarts.com/how-to-improve-rv-gas-mileage",
-      "https://www.fueleconomy.gov/",
-      "https://gasprices.aaa.com/",
-      "https://www.gasbuddy.com/gasprices",
-      "https://www.eia.gov/petroleum/gasdiesel/"
-    ],
+    "verified_by": "fuel tool rebuild 2026-11-30: fuel stops from tank size, generator and car presets removed, padded budget cut, refusal copy named, RV facts remembered",
+    "verified_at": "2026-11-30",
+    "sources": [],
     "spec": "_specs/fuel-cost.md",
     "spec_waived": false,
     "claims": [
