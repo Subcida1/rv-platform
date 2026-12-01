@@ -162,8 +162,13 @@ CANARIES = [
     # in :root to be at least ten points bluer than it is red; #faf4f2 has red 250 against blue
     # 242, so it fails by that measure. Read from the rule before writing the fault, which is the
     # process correction after eight canaries needed their anchor looked up.
-    ("a warm surface token", "tinted surfaces are blue tinted",
-     "--surface-2:#f3f9ff", "--surface-2:#faf4f2", 1, None, "assets/css/style.css"),
+    # Anchor AND heading were both pinned to things the site moves. The anchor was the literal
+    # #f3f9ff, which the palette restamped (#eff9fa, then #eef8f8) -- reporting a healthy site as
+    # BROKEN. It is a pattern now, per the doctrine in canary() below. The heading was a paraphrase
+    # ("tinted surfaces are blue tinted") that is not a substring of the gate's real
+    # "=== the tinted surfaces are measurably cool, visibly ===" -- the same bug that comment names.
+    ("a warm surface token", "the tinted surfaces are measurably cool",
+     re.compile(r"--surface-2:#[0-9a-fA-F]{6}"), "--surface-2:#faf4f2", 1, None, "assets/css/style.css"),
 
     # The claim-form rule keeps two facts together: a page carrying the card must load the script
     # that wires it. The hub carries the card, so pointing its script tag elsewhere is the fault.
