@@ -225,21 +225,105 @@ export function sweepOrphanProfiles({ quiet = false } = {}) {
   return { killed, removed, sockets, skipped };
 }
 
+/* THE SWEEP DELETED A LIVE CHROME'S HANDOFF STATE, EVERY SIX MINUTES (2026-11-30).
+
+ * What this function cleans is not junk: it is how a RUNNING flatpak Chrome is found. Each launch
+ * writes `com.google.Chrome.<ID>/` into the sandbox tmp holding SingletonCookie and
+ * SingletonSocket. A later launch -- every PWA icon in the app launcher, every `--app-id` window --
+ * looks for that directory, connects to the socket, and hands the new window to the browser that is
+ * already running. Delete it and the running browser is invisible: the next PWA launch starts a
+ * SECOND browser, which cannot take the profile the first one holds, and dies in ~3.5 seconds.
+
+ * Measured that evening. Desktop Chrome (pid 5418) came up at 21:35:49 holding the profile; the
+ * 6-minute cron tick fired at 21:36:01 and the singleton dir was gone; the Qwen PWA click at
+ * 21:36:10 died with
+
+ *     app-flatpak-com.google.Chrome-<id>.scope: Consumed ... over 3.511s wall clock time
+ *     Unable to open the password store database
+ *     Failed to open UKM database: 0 database is locked
+
+ * and the window blinked out. Every PWA did that for as long as Chrome stayed open. The cron tick
+ * was breaking them, not the launchers: the desktop is untouched, and re-clicking after a restart
+ * worked only until the next tick.
+
+ * WHY THE OLD LIVENESS TEST COULD NOT SEE IT. It asked lsof. For a sandboxed Chrome, lsof is blind
+ * -- on a browser that was provably alive, with its own singleton dir on disk:
+
+ *     lsof -t +D <dir>                 -> (nothing)
+ *     lsof -t    <dir>                 -> (nothing)
+ *     lsof -t    <dir>/SingletonSocket -> (nothing)
+ *     lsof       <dir>                 -> (nothing, and "stat: Operation not permitted" elsewhere)
+
+ * No /proc/<pid>/fd entry names the socket either: the sandboxed browser's descriptors are not
+ * visible to host tools. So "no holder" proved nothing and the entry was deleted -- a live
+ * instance's own state, the one thing the comment above this function forbids.
+
+ * The proof that IS visible is the browser process itself: its argv holds /app/extra/chrome and no
+ * --type= (zygotes, gpu, utility and crashpad children all carry --type=). An entry belongs to a
+ * live browser when that browser STARTED no later than the entry was written, because the dir is
+ * written at launch. An entry older than every running browser belongs to a launch that is gone and
+ * is still reaped. Do not "simplify" this to "delete whenever argv mentions Chrome": entries
+ * accumulate with each launch, and reaping the leftovers is why this function exists.
+ */
+const SINGLETON_SLACK_MS = 2 * 60 * 1000;
+
+/** Live flatpak Chrome BROWSER processes, as { pid, startedMs }. Helpers are excluded: every
+ *  zygote, gpu-process, utility, network and crashpad child carries `--type=`, and only the browser
+ *  owns the singleton state a new launch has to find. `etimes` (elapsed seconds) avoids parsing
+ *  /proc/<pid>/stat clock ticks, whose HZ is not portable. */
+export function chromeBrowserProcesses() {
+  let out = '';
+  try {
+    out = execFileSync('ps', ['-eo', 'pid=,etimes=,args='],
+      { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+  } catch { return []; }
+  const now = Date.now();
+  const procs = [];
+  for (const line of out.split('\n')) {
+    const m = /^\s*(\d+)\s+(\d+)\s+(.*)$/.exec(line);
+    if (!m) continue;
+    const args = m[3];
+    // The browser binary, not its neighbours: `chrome_crashpad_handler` also starts with
+    // /app/extra/chrome and carries no --type=, so the trailing boundary is what keeps it out.
+    if (!/(^|\s)\/app\/extra\/chrome(\s|$)/.test(args) && !args.includes('/app/bin/chrome')) continue;
+    if (args.includes('--type=')) continue;
+    procs.push({ pid: Number(m[1]), startedMs: now - Number(m[2]) * 1000 });
+  }
+  return procs;
+}
+
+/** True when a singleton entry is the live handoff state of a browser that is still running. The
+ *  dir is written at launch, so its owner started at or before the dir's mtime; SLACK absorbs the
+ *  seconds between exec and that write, and an owner rewrites SingletonCookie when it accepts a
+ *  handoff, which only moves mtime later. An entry older than every running browser belongs to a
+ *  launch that is gone. Anything unreadable is treated as in use, so a permission surprise can
+ *  never delete a live instance's state. */
+export function singletonInUse(entry, procs = chromeBrowserProcesses()) {
+  let mtimeMs;
+  try { mtimeMs = fs.statSync(entry).mtimeMs; } catch { return true; }
+  return procs.some((p) => p.startedMs <= mtimeMs + SINGLETON_SLACK_MS);
+}
+
 /** Flatpak Chrome leaves one singleton dir (`com.google.Chrome.<ID>`) per launch, holding only
  *  SingletonCookie/SingletonLock symlinks, plus one socket file per launch, in its sandbox tmp.
- *  Nothing ever removes them: measured 2026-11-26, 308 dirs plus ~570 files and 57 MB, dating
+ *  Nothing else removes them: measured 2026-11-26, 308 dirs plus ~570 files and 57 MB, dating
  *  back a day. They are not a cdp- profile, so the profile sweep above never sees them. Remove
- *  ONLY entries with zero open references -- a live instance's own dir and socket must stay, and
- *  a running desktop Chrome's must stay too. Returns how many were removed. */
+ *  ONLY entries nothing is using -- a live instance's own dir and socket must stay, and a running
+ *  desktop Chrome's must stay too, which is the whole point of singletonInUse(). Returns how many
+ *  were removed. */
 export function sweepStaleSockets() {
   const sb = sandboxTmp();
   if (!sb) return 0;
   let entries = [];
   try { entries = fs.readdirSync(sb); } catch { return 0; }
+  const procs = chromeBrowserProcesses();   // one ps for the whole sweep
   let n = 0;
   for (const e of entries) {
     if (!e.startsWith('com.google.Chrome.') && !e.startsWith('.com.google.Chrome.')) continue;
     const full = path.join(sb, e);
+    // A running browser's handoff state, first proof. lsof below is the second, and it is the
+    // weaker one on this box -- it cannot see inside the sandbox at all.
+    if (singletonInUse(full, procs)) continue;
     const held = holdersOf(full);           // lsof +D walks a dir; for a file it names the holder
     // For a bare file, holdersOf's +D flag is wrong, so check directly too.
     let live = held.length > 0;

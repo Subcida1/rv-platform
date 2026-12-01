@@ -12,7 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { ownerPidOf, profileInUse, sweepOrphanProfiles } from './lib/chrome-profile.mjs';
+import { ownerPidOf, profileInUse, sweepOrphanProfiles, chromeBrowserProcesses, singletonInUse, sandboxTmp } from './lib/chrome-profile.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 let passed = 0, failed = 0;
@@ -108,6 +108,52 @@ try {
   check('...and says so', r.skipped.includes(path.basename(live2)));
   check('the sweep reaps the leftover', !fs.existsSync(dead2));
   check('...and says so', r.removed.some((d) => d.endsWith('cdp-test-sweep-999999')));
+  // ------------------------------------------- 4. a live Chrome's handoff state (2026-11-30)
+  // The singleton dir in the flatpak sandbox tmp is how a RUNNING Chrome is found: a later launch
+  // connects to its socket and hands the window over. The sweep deleted it anyway, because its
+  // liveness test asked lsof and lsof cannot see inside the sandbox -- `lsof -t +D <dir>` returned
+  // nothing for a browser that was provably alive with its entry on disk. Every PWA icon then
+  // became a second browser that lost the profile lock and died in ~3.5s. These pin the
+  // replacement rule: the browser PROCESS is the proof, and an entry older than every running
+  // browser is still a leftover.
+  const procs = chromeBrowserProcesses();
+  check('a "browser" is never a crashpad handler or a --type= child', procs.every((p) => {
+    let cmd = '';
+    try { cmd = fs.readFileSync(`/proc/${p.pid}/cmdline`, 'utf8').replace(/\0/g, ' '); } catch { return true; }
+    return !cmd.includes('crashpad_handler') && !cmd.includes('--type=');
+  }));
+
+  const sbTmp = sandboxTmp();
+  if (sbTmp) {
+    const sbEntry = path.join(sbTmp, `com.google.Chrome.sweeptest-${process.pid}`);
+    dirs.push(sbEntry);
+    fs.rmSync(sbEntry, { recursive: true, force: true });
+    fs.mkdirSync(sbEntry, { recursive: true });
+    fs.symlinkSync('13979973955896913778', path.join(sbEntry, 'SingletonCookie'));
+    fs.writeFileSync(path.join(sbEntry, 'SingletonSocket'), '');
+    const entryMtime = fs.statSync(sbEntry).mtimeMs;
+
+    // The rule, with the process list injected so the verdict cannot depend on this machine.
+    check('an entry written at launch, by a browser already running, is IN USE',
+      singletonInUse(sbEntry, [{ pid: 1, startedMs: entryMtime - 5000 }]) === true);
+    check('an entry older than every running browser is NOT in use',
+      singletonInUse(sbEntry, [{ pid: 1, startedMs: entryMtime + 60 * 60 * 1000 }]) === false);
+    check('no browser running at all: NOT in use', singletonInUse(sbEntry, []) === false);
+    check('an unreadable entry is left alone',
+      singletonInUse(path.join(sbTmp, `nothing-here-${process.pid}`), []) === true);
+
+    // End to end. Only meaningful with a real browser up, so say which case ran.
+    if (procs.length) {
+      sweepOrphanProfiles({ quiet: true });
+      check('the sweep leaves a live browser\'s singleton entry alone', fs.existsSync(sbEntry));
+    } else {
+      console.log('note: no flatpak chrome running -- the live-entry sweep check was skipped');
+    }
+    const old = new Date(Date.now() - 60 * 60 * 1000);
+    fs.utimesSync(sbEntry, old, old);
+    sweepOrphanProfiles({ quiet: true });
+    check('the sweep still reaps a leftover singleton entry', !fs.existsSync(sbEntry));
+  }
 } finally {
   for (const d of dirs) fs.rmSync(d, { recursive: true, force: true });
 }
