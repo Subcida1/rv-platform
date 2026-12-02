@@ -962,10 +962,10 @@
     "claims": "afdbfd340b1ab1f0"
   },
   "guides/trailer-brakes-required.html": {
-    "hash": "d1bea45549d8fc3c",
+    "hash": "4c80de5e19799a1d",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "muse Dec 1 tools-QA + Night 19 brakes findings: added CVC 26304(a) breakaway cite, Dexter E/H 1000/1600 psi + 5A controller + 30A circuit figures, breakaway battery 9 Ah / annual replacement figure; state-brake tool CA breakaway row filled from CVC 26304(a) and NC threshold lead changed to the 1,000 lb house-trailer line per NCGS 20-124(f). All claims re-checked against leginfo.legislature.ca.gov, ncleg.gov and Dexter's own E/H and breakaway manuals.",
+    "verified_at": "2026-12-01",
     "sources": [],
     "spec": "_specs/trailer-brakes-required.md",
     "spec_waived": false,
@@ -1333,10 +1333,10 @@
     "claims": []
   },
   "tools/state-trailer-brake-laws.html": {
-    "hash": "3fddf42fc31325fb",
+    "hash": "0966b1c7ae4e4257",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "muse Dec 1 tools-QA: CA row's breakaway line had been null, rendering as 'no breakaway requirement of its own'; CVC 26304(a) requires automatic application and a 15 minute hold, verified at leginfo.legislature.ca.gov. NC row's headline threshold moved from the general two-ton (4,000 lb) line to the RV-binding house-trailer line at 1,000 lb gross, verified at ncleg.gov GS_20-124(f). Generated data.js and the static rows re-run from the record; test-state-brake-laws.js passes.",
+    "verified_at": "2026-12-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,

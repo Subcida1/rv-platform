@@ -20,11 +20,11 @@
    "shape": "requirement",
    "appliesTo": "every trailer coach and camp trailer at or above that gross weight needs brakes on at least two wheels, adequate to let the combination meet the state's stopping distance",
    "extra": "General trailers have their own lines: 6,000 lb for trailers operated at 20 mph or over, and 3,000 lb on at least two wheels from 1966 on.",
-   "section": "California Vehicle Code 26303, and 26302 for general trailers",
+   "section": "California Vehicle Code 26303, 26304 for breakaway, and 26302 for general trailers",
    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=26303",
    "quote": null,
    "quoteNote": "The state's code site refuses automated reads, so the wording could not be quoted here. The section is named so it can be read directly.",
-   "breakaway": null
+   "breakaway": "Power brakes on a trailer or semitrailer built after December 31, 1955 and required to have brakes must be designed to apply automatically on breakaway from the tow vehicle, and must hold the trailer stationary for at least 15 minutes (CVC 26304(a))."
   },
   {
    "code": "CO",
@@ -309,13 +309,14 @@
   {
    "code": "NC",
    "name": "North Carolina",
-   "threshold": "4,000 lb gross",
+   "threshold": "1,000 lb gross (house trailer)",
    "shape": "requirement",
-   "appliesTo": "a semitrailer, trailer or separate vehicle attached by drawbar or coupling and having a gross weight of two tons needs brakes worked by the driver; a house trailer needs them at 1,000 lb gross",
+   "appliesTo": "a house trailer of 1,000 lb gross weight or more needs brakes controlled by the driver of the tow vehicle; a general trailer or semitrailer trips the rule at two tons (4,000 lb) gross",
    "section": "N.C. Gen. Stat. 20-124",
    "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_20/GS_20-124.pdf",
    "quote": "Every semitrailer, or trailer, or separate vehicle, attached by a drawbar or coupling to a towing vehicle, and having a gross weight of two tons, and all house trailers of 1,000 pounds gross weight or more, shall be equipped with brakes controlled or operated by the driver of the towing vehicle, which shall conform to the specifications set forth in subsection (e) of this section and shall be of a type approved by the Commissioner.",
-   "breakaway": null
+   "breakaway": null,
+   "extra": "A semitrailer, trailer or separate vehicle attached by a drawbar or coupling needs brakes at two tons (4,000 lb) gross; a house trailer needs them at 1,000 lb gross."
   },
   {
    "code": "SC",
