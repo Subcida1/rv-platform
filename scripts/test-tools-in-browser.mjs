@@ -53,8 +53,8 @@ const TOOLS = [
   'snow-result', '50 per cent'],
  ['solar',      'tools/solar-sizing.html',    {'#s-wh':'300'},
   's-result', '71 W'],                            // 300Wh / (0.77 derate x 5.5 peak sun hours)
- ['watts-amps', 'tools/watts-to-amps.html',   {'#e-volts':'120','#e-watts':'1800'},
-  'e-result', '15.00 amps'],                      // 1800 / 120
+ ['watts-amps', 'tools/watts-to-amps.html',   {'#e-watts':'1800'},
+  'e-result', '15.00 amps'],                      // 1800 / 120, first of the three voltage rows
  /* THE TWO FINDERS ARE CLICK-DRIVEN, NOT TYPED INTO, and that is the shape this suite could not
     see until 2026-10-11. The toilet valve finder and the anode rod finder both ask a sequence of
     questions and answer with buttons, so a renamed id or a listener attached to the wrong node

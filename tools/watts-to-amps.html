@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/tools/watts-to-amps">
   <title>Watts to Amps Calculator for RVs: Convert Either Way</title>
   <meta name="description" content="Convert watts to amps and amps to watts at 120, 240 or 12 volts, the three voltages an RV uses. A 1,500 watt space heater is 12.5 amps at 120 volts.">
-  <link rel="stylesheet" href="assets/css/style.css?v=2660a5ac">
+  <link rel="stylesheet" href="assets/css/style.css?v=86bed589">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -56,18 +56,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
      <p class="note-sm mb-10">The answer updates as you type. Nothing is sent anywhere.</p>
 
      <div class="panel panel-24">
-      <h2 class="form-legend">Convert either way</h2>
-      <div class="form-row">
-       <div class="field">
-        <label for="e-volts">Volts</label>
-        <select id="e-volts">
-         <option value="120" selected>120 V, shore power and outlets</option>
-         <option value="240">240 V, 50-amp service legs</option>
-         <option value="12">12 V, house batteries</option>
-        </select>
-        <span class="hint">RV side of things: outlets and most shore power are 120 V, a 50-amp cord carries two 120 V legs, and the house batteries are 12 V.</span>
-       </div>
-      </div>
+      <h2 class="form-legend">Type one figure, read all three voltages</h2>
       <div class="form-row">
        <div class="field">
         <label for="e-watts">Watts, if you know it</label>
@@ -80,9 +69,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <span class="hint">How to get it: printed beside the watts on the same label, or on the plug. A household outlet is 15 or 20 amps, and the breaker that feeds it says which.</span>
        </div>
       </div>
+      <p class="note-sm mb-10">Fill in one or the other. You do not need both: watts alone gives you amps, and amps alone gives you watts. When you type in one box, the other clears, so the figure you are converting is the one on the page.</p>
+      <p class="note-sm">A motor is the one case that catches people out. Watts divided by volts gives the current a motor really draws only roughly: an air conditioner that the maker rates at 1,250 watts can be labeled at 10.9 amps, which is more than 1,250 divided by 120 shows. Read amps off the appliance's own label when the appliance has a motor, such as an air conditioner, a refrigerator compressor or a furnace fan.</p>
      </div>
 
-     <p class="note-sm">12 volts is the battery side. Amps there are watts divided by volts, before inverter losses, which this page does not estimate. The real draw is higher.</p>
+     <p class="note-sm">Every voltage above is the voltage at the appliance, not a different appliance: the same load moved to a 240-volt circuit draws half the amps. 12 volts is the battery side, and amps there are watts divided by volts before inverter losses, which this page does not estimate. The real draw is higher.</p>
     </div>
 
     <div class="wc-out" id="e-result" aria-live="polite"></div>
@@ -121,6 +112,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=3af3c325"></script>
 <script src="assets/js/site.js?v=be2e7297"></script>
-<script src="assets/js/wattsamps.js?v=8f192173"></script>
+<script src="assets/js/wattsamps.js?v=505a60d1"></script>
 </body>
 </html>

@@ -1313,10 +1313,10 @@
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "f877f1344587648e",
+    "hash": "54bdb41bbf746c8f",
     "status": "verified",
-    "verified_by": "watts/amps split slice 2: meta and og descriptions lengthened from 131 to 154 characters so the page lands in the 140-160 range audit-pages.py requires. Wording only, no claim changed",
-    "verified_at": "2026-12-01",
+    "verified_by": "hookup hint pass: added one sentence naming the dogbone case (a 50-amp cord through an adapter into a 30-amp pedestal is a 30-amp service), because the cord the reader owns is the wrong answer when the pedestal is smaller. No links, counts, structure, sources or arithmetic changed.",
+    "verified_at": "2026-12-02",
     "sources": [],
     "spec": "_specs/shore-power-load.md",
     "spec_waived": false,
@@ -1436,10 +1436,10 @@
     "claims": "0236e49d3d18ccd8"
   },
   "tools/watts-to-amps.html": {
-    "hash": "27ac558868a8bcc2",
+    "hash": "52e3a32ce252baae",
     "status": "verified",
-    "verified_by": "watts/amps split slice 2: the converter keeps only the unit conversion and the 50-amp two-leg explanation; the campsite-service block, the appliance checklist and the starting-surge section moved to /tools/shore-power-load. H1, lede, title, description and sources updated to match, and a link to the new page added",
-    "verified_at": "2026-12-01",
+    "verified_by": "voltage rows pass, 2026-12-02: the voltage select is deleted and 120 V / 240 V / 12 V print together as three labelled rows, with the engine naming the figure it converted above them. The e-volts control and its selected default are gone. The amps figure now carries thousands separators; the both-boxes-filled case is refused by name, reached by the change event that a paste or a restored page fires. No claims, links, counts or arithmetic changed.",
+    "verified_at": "2026-12-02",
     "sources": [],
     "spec": "_specs/watts-to-amps.md",
     "spec_waived": false,

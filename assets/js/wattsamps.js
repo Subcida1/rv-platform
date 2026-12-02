@@ -1,8 +1,15 @@
 /* ============================================================
   Watts to amps converter. This page does ONE job: change units
-  either way at the voltage the reader picks, and show all three
-  voltages an RVer meets (120 at the outlets, 240 across the two
-  legs of a 50-amp cord, 12 on the house batteries).
+  either way, and show all three voltages an RVer meets (120 at
+  the outlets, 240 across the two legs of a 50-amp cord, 12 on
+  the house batteries) side by side, so the reader never picks a
+  voltage and never gets a row that is not theirs.
+
+  There is NO voltage control and NO default behind one. The old
+  e-volts select shipped 120 V `selected`, which is the exact
+  defect class the fuel tool had removed: a default that changes
+  the answer. Three rows at once remove the question instead of
+  guessing at it.
 
   The load check (tick appliances, compare against a hookup) used
   to live here too. It moved to tools/shore-power-load.html and
@@ -12,6 +19,27 @@
  ============================================================ */
 (function () {
   'use strict';
+
+  // The three voltages, and what each one is in an RV. Order is the
+  // order an RVer meets them: the outlet first, the 50-amp legs
+  // second, the battery third. Every row is always printed.
+  var VOLTS = [
+    [120, 'an RV outlet or a 30-amp hookup'],
+    [240, 'across both legs of a 50-amp hookup'],
+    [12, 'a battery or a 12-volt outlet']
+  ];
+
+  // Sanity bounds on what the reader typed. These are entry checks,
+  // not claims about RVs: a figure outside them is a typo, and the
+  // page refuses it by name rather than folding it into a row.
+  var MAX_WATTS = 20000;
+  var MAX_AMPS = 500;
+
+  var HINT = 'volts times amps is watts, so amps are watts divided by volts';
+
+  // Which box the reader typed in last. Only used to name the box to clear
+  // when both carry a figure; it never chooses which one gets converted.
+  var lastTyped = 'e-watts';
 
   function $(id) { return document.getElementById(id); }
   function num(id) {
@@ -24,43 +52,128 @@
     var d = (dp === undefined) ? 1 : dp;
     return Number(n).toFixed(d);
   }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  // Thousands separators for the integer part, and the decimals the caller
+  // asked for are kept as written: fmt() decides the decimal places and this
+  // only groups the digits in front of them. Going through Number() here would
+  // turn "12.50" back into "12.5", which reads as a different figure.
+  function grp(n) {
+    var s = String(n);
+    var parts = s.split('.');
+    var whole = parts[0], frac = parts.length > 1 ? '.' + parts[1] : '';
+    var neg = whole.charAt(0) === '-';
+    if (neg) whole = whole.slice(1);
+    try {
+      whole = Number(whole).toLocaleString('en-US');
+    } catch (e) { /* no separator support: the plain digits still print */ }
+    return (neg ? '-' : '') + whole + frac;
+  }
+
+  // A reader's own figure is never replaced: the panel names which
+  // one it converted, and only that one is converted. The two boxes
+  // are cleared against each other on input so the reader cannot
+  // leave two figures behind, and this is the backstop for the case
+  // where they arrive together anyway (paste, autofill, a browser
+  // that restored the page).
+  //
+  // The both-filled branch names the box to clear by the one most
+  // recently typed in, because that is the one the reader still has
+  // in mind. A page that says "clear one" while refusing an answer
+  // is guessing; this says which.
+  function refusal(watts, amps) {
+    if (watts !== null && amps !== null) {
+      var stale = (lastTyped === 'e-watts') ? 'the amps box' : 'the watts box';
+      return 'Both boxes have a number. Clear ' + stale + ', so the page knows which way to convert.';
+    }
+    if (watts !== null && !(Math.abs(watts) > 0)) {
+      return 'Watts has to be a number above zero.';
+    }
+    if (amps !== null && !(Math.abs(amps) > 0)) {
+      return 'Amps has to be a number above zero.';
+    }
+    if (watts !== null && watts > MAX_WATTS) {
+      return 'Check the watts. Enter ' + grp(MAX_WATTS) + ' or less.';
+    }
+    if (amps !== null && amps > MAX_AMPS) {
+      return 'Check the amps. Enter ' + MAX_AMPS + ' or less.';
+    }
+    return null;
+  }
+
+  function rowsFor(watts, amps) {
+    var out = '';
+    for (var i = 0; i < VOLTS.length; i++) {
+      var v = VOLTS[i][0];
+      var line, big;
+      if (watts !== null) {
+        big = grp(fmt(watts / v, 2)) + ' amps';
+        line = grp(watts) + ' watts at ' + v + ' volts';
+      } else {
+        big = grp(amps * v) + ' watts';
+        line = fmt(amps, 1) + ' amps at ' + v + ' volts';
+      }
+      out += '<div class="w-total"><span>' + line + '</span><b>' + big + '</b><small>' +
+        esc(HINT) + '</small></div>';
+    }
+    return out;
+  }
 
   function update() {
     var host = $('e-result');
     if (!host) return;
-    var volts = num('e-volts') || 120;
     var watts = num('e-watts');
     var amps = num('e-amps');
 
-    var rows = '';
-
-    if (watts !== null && watts > 0) {
-      rows += '<div class="w-total"><span>' + fmt(watts, 0) + ' watts at ' + fmt(volts, 0) + ' volts</span><b>' +
-        fmt(watts / volts, 2) + ' amps</b><small>volts times amps is watts, so amps are watts divided by volts</small></div>';
-    } else if (amps !== null && amps > 0) {
-      rows += '<div class="w-total"><span>' + fmt(amps, 1) + ' amps at ' + fmt(volts, 0) + ' volts</span><b>' +
-        fmt(amps * volts, 0) + ' watts</b><small>volts times amps is watts</small></div>';
-    }
-
-    if (!rows) {
-      host.innerHTML = '<div class="w-idle">Enter watts or amps to see the other at the voltage you pick.<br>' +
-        '<span>Everything updates as you type. No button.</span></div>';
+    var stop = refusal(watts, amps);
+    if (stop) {
+      host.innerHTML = '<div class="w-refuse">' + esc(stop) + '</div>';
       return;
     }
 
-    host.innerHTML = rows;
+    if (watts === null && amps === null) {
+      host.innerHTML = '<div class="w-idle">Type watts or amps and read the other at all three ' +
+        'voltages.<br><span>Everything updates as you type. No button.</span></div>';
+      return;
+    }
+
+    var naming = (watts !== null)
+      ? 'Converting ' + grp(watts) + ' watts.'
+      : 'Converting ' + fmt(amps, 1) + ' amps.';
+
+    host.innerHTML = '<p class="w-naming">' + esc(naming) + '</p>' + rowsFor(watts, amps);
+  }
+
+  // The two boxes are one answer, not two. Typing in one clears the
+  // other, so the panel never converts a figure the reader replaced
+  // and the page's own line ("when you type in one box, the other
+  // clears") stays true even when only this script is running.
+  function clearOther(id) {
+    var other = $(id === 'e-watts' ? 'e-amps' : 'e-watts');
+    if (other && other.value !== '') other.value = '';
+    lastTyped = id;
   }
 
   ['e-watts', 'e-amps'].forEach(function (id) {
     var el = $(id);
-    if (el) el.addEventListener('input', update);
+    if (!el) return;
+    // `input` is the reader typing: clear the other box, then answer.
+    el.addEventListener('input', function () { clearOther(id); update(); });
+    // `change` fires after a paste, an autofill or a restored page settles,
+    // and it does NOT clear the other box. If both boxes now carry a figure,
+    // update() refuses by name instead of converting a figure the reader
+    // never chose. This is the only path that can reach that state.
+    el.addEventListener('change', function () { update(); });
   });
-  var v = $('e-volts');
-  if (v) v.addEventListener('change', update);
   update();
 
   // test hooks
   window.RVWattsAmps = {
-    compute: function (watts, volts) { return watts / volts; }
+    compute: function (watts, volts) { return watts / volts; },
+    VOLTS: VOLTS,
+    MAX_WATTS: MAX_WATTS,
+    MAX_AMPS: MAX_AMPS
   };
 })();
