@@ -60,6 +60,7 @@ def card_photo(slug):
 ICONS = {
     "fuel-cost": "ic-fuel",
     "watts-to-amps": "ic-plug",
+    "shore-power-load": "ic-power-cord",
     "solar-sizing": "ic-panel-solar",
     "rv-loan": "ic-calculator",
     "weight-calculator": "ic-scale-balance",
@@ -83,6 +84,7 @@ CATEGORY = {
     "tire-date-code": ("tires-fuel", "Tires &amp; fuel"),
     "weight-calculator": ("towing", "Towing &amp; weight"),
     "watts-to-amps": ("electrical", "Electrical"),
+    "shore-power-load": ("electrical", "Electrical"),
     "solar-sizing": ("electrical", "Electrical"),
     "battery-runtime": ("electrical", "Electrical"),
     "rv-converter-finder": ("electrical", "Electrical"),
@@ -101,6 +103,7 @@ CATEGORY = {
 VERB = {
     "fuel-cost": "Open the calculator",
     "watts-to-amps": "Open the calculator",
+    "shore-power-load": "Open the calculator",
     "solar-sizing": "Open the calculator",
     "rv-loan": "Open the calculator",
     "weight-calculator": "Open the calculator",
@@ -250,7 +253,7 @@ def card_html(slug, title, href, copy, note, shots, id_prefix=""):
 def build():
     source = SOURCE.read_text(encoding="utf-8")
     cards = parse_cards(source)
-    assert len(cards) == 15, "expected 15 tool cards, found %d" % len(cards)
+    assert len(cards) == 16, "expected 16 tool cards, found %d" % len(cards)
     return "\n".join(card_html(*c) for c in cards), cards
 
 

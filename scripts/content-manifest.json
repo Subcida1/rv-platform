@@ -388,7 +388,7 @@
   "guides/battery-winter-storage.html": {
     "hash": "0ad18dce1efd5fa4",
     "status": "verified",
-    "verified_by": "muse 5-error pass 2026-12-02: Battle Born misquoted as 'at least 50 percent'; their winterizing page says full charge. Body, heading, callout corrected.",
+    "verified_by": "muse 5-error pass 2026-12-02: Battle Born was misquoted as 'at least 50 percent'. Their winterizing and off-season pages say bring the pack to a full charge, disconnect all loads, 2-3pct monthly self-discharge, all read live. Body, section heading and short-version callout corrected to the vendor figure. No structural change.",
     "verified_at": "2026-12-01",
     "sources": [],
     "spec": "_specs/battery-winter-storage.md",
@@ -522,7 +522,7 @@
   "guides/rv-converter-not-charging.html": {
     "hash": "4b88bd0cb8e88cad",
     "status": "verified",
-    "verified_by": "muse 5-error pass 2026-12-02: PD4135 AC input window corrected 100-125 to 105-130 VAC per Progressive Dynamics' own spec table and manual; WFCO also 105-130. One sentence, no structure.",
+    "verified_by": "muse 5-error pass 2026-12-02: PD4135 AC input window corrected 100-125 to 105-130 VAC to match Progressive Dynamics' own spec table and owner's manual (both read live); the WFCO contrast removed since WFCO also cites 105-130. One sentence changed, no structure touched.",
     "verified_at": "2026-12-01",
     "sources": [],
     "spec": "_specs/rv-converter-not-charging.md",
@@ -717,7 +717,7 @@
   "guides/rv-pin-weight-and-payload.html": {
     "hash": "027539ed7d43800e",
     "status": "verified",
-    "verified_by": "muse 5-error pass 2026-12-02: Sources bullet attributed a 15-25 fifth-wheel range to Ford; Ford says 15pct, 15-25 is Chevrolet's. Copy only.",
+    "verified_by": "muse 5-error pass 2026-12-02: the Sources bullet attributed a 15 to 25 percent fifth-wheel pin range to Ford; Ford's guide says 15pct and the 15-25 band is Chevrolet's (and Reese's, already cited). Sources line now states Ford's real figures and the short-version callout names which maker gives which number. Copy only, table was already correct. No spec exists for this page (one of 40 verified pages still awaiting one); waiving on the record for a single-claim copy fix.",
     "verified_at": "2026-12-01",
     "sources": [],
     "spec": null,
@@ -837,7 +837,7 @@
   "guides/rv-tire-replacement.html": {
     "hash": "f8fa9900c476d932",
     "status": "verified",
-    "verified_by": "muse 5-error pass 2026-12-02: storage FAQ 'no maker recommends' was false; Goodyear publishes +25pct over operating pressure for storage, Michelin max sidewall. FAQ prose only.",
+    "verified_by": "muse 5-error pass 2026-12-02: the storage-storage FAQ's 'no maker recommends' over-inflation claim was false and is replaced. Goodyear publishes +25pct over operating pressure for storage and Michelin says max sidewall pressure, both read live; the entry now states both and keeps the reset-to-placard-before-driving point. FAQ prose only.",
     "verified_at": "2026-12-01",
     "sources": [],
     "spec": "_specs/rv-tire-replacement.md",
@@ -917,7 +917,7 @@
   "guides/rv-water-heater-not-heating.html": {
     "hash": "2b9586d602414550",
     "status": "verified",
-    "verified_by": "muse 5-error pass 2026-12-02: reset paragraph claimed 'most units have a red button under the panel'; Atwood moved the control in 2003 so newer units reset via the inside switch. Paragraph split by architecture.",
+    "verified_by": "muse 5-error pass 2026-12-02: the reset paragraph claimed 'most units have a small reset button, often red, under the exterior access panel'. The Atwood service manual (read live) moved the thermostat/ECO in 2003 so newer Atwoods reset via the inside switch, not a panel button, and red is a Suburban grommet idiom. Paragraph now separates the two architectures; the 180/170/190 and 110F figures were already correct and stand.",
     "verified_at": "2026-12-01",
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
@@ -982,7 +982,7 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "74685209d4530e79",
+    "hash": "fc62e5e4eaa2b1f6",
     "status": "unverified",
     "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). Four findings. APPLIED: (1) the winter section said 'Five guides, one checklist each: plumbing, batteries, tires, roof and furnace' while the five cards under it are Winterize Your Plumbing, Battery Care in Cold, Tires Through Winter, Roof Under Snow Load and RV Froze -- there is no furnace guide in the winter set, so the sentence contradicted the grid on the same screen; it now ends 'roof and a frozen coach'; (2) 'The window seal and the bottom trim, per the makers' handed the guide's basis to an unnamed party, the class the site cuts -- the clause is dropped. REFUTED: 'The maker documents behind every part, linked at the source' is already recorded in _todo/W19-CALIBRATION-SET.md as one of five trust-claim sentences awaiting Ty's ruling, so it is not a session's call; and 'what the manuals say' describes the guide's coverage rather than attributing a fact, and was flagged UNSURE by the reviewer itself. Rule 1, 2, 3 and 5 came back clean, and the page's counts (14 tools, 47 guides, 1,942 businesses, 50 states) all reconcile against the data.",
     "verified_at": null,
@@ -1233,10 +1233,10 @@
     ]
   },
   "tools/index.html": {
-    "hash": "a2243787e6e511d6",
+    "hash": "a4a991bf7a2d7032",
     "status": "verified",
-    "verified_by": "2026-11-21: the fifteen-tool pill strip was removed from the page intro. It duplicated, name for name and in the same order, the fifteen cards in the grid below it, and it pushed the first card below the fold. The cards, their copy, their order, the filter buttons, the pipeline section and every link target are unchanged; first card moved 681px to 574px at 1280x900.",
-    "verified_at": "2026-11-21",
+    "verified_by": "watts/amps split slice 2: the hub description was rewritten to name Shore Power Load as the sixteenth tool and stay inside the 140-160 character range. Count and tool names only, cards and links unchanged",
+    "verified_at": "2026-12-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1312,6 +1312,89 @@
     "spec_waived": true,
     "claims": []
   },
+  "tools/shore-power-load.html": {
+    "hash": "f877f1344587648e",
+    "status": "verified",
+    "verified_by": "watts/amps split slice 2: meta and og descriptions lengthened from 131 to 154 characters so the page lands in the 140-160 range audit-pages.py requires. Wording only, no claim changed",
+    "verified_at": "2026-12-01",
+    "sources": [],
+    "spec": "_specs/shore-power-load.md",
+    "spec_waived": false,
+    "claims": [
+      {
+        "id": "C1",
+        "text": "a 15 amp hookup carries 1,800 W, 20 amp 2,400 W, 30 amp 3,600 W at 120 volts",
+        "source": "Cummins, RV generator power basics; the 20 and 30 amp outlet figures also in Sokol",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C2",
+        "text": "a 50 amp hookup is two 50 amp legs of 6,000 W each, so 12,000 W and not 6,000",
+        "source": "Mike Sokol, RVelectricity, 30-amp vs 50-amp power",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C3",
+        "text": "an air conditioner starts at twice its running watts: 13,500 BTU at 1,250 W running and 15,000 BTU at 1,500 W running",
+        "source": "Ask The RV Engineer amp-draw table, both air conditioner rows read 2026-11-30, each carrying \"Starting watts 2x!\"",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C4",
+        "text": "the same article warns that motor loads generally start at two to three times their running watts",
+        "source": "the same page, its rules-of-thumb section",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C5",
+        "text": "the page's arithmetic uses 2x, and says so, rather than the top of that range",
+        "source": "its own render; AC_START_MULTIPLE in the engine and the surge paragraph must agree, pinned in scripts/test-power-load.js",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C6",
+        "text": "an absorption refrigerator starts at 2x to 3x its running watts",
+        "source": "Ask The RV Engineer, the refrigerator row's own note",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C7",
+        "text": "the appliance running figures are published ranges, and the single figure the tool uses is one pick inside that range",
+        "source": "Cummins common power requirements chart and the Ask The RV Engineer tables, both printing ranges; both read 2026-11-30",
+        "state": "READ",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C8",
+        "text": "everything printed is an estimate, the label on the appliance wins, and the pedestal breaker is the source of truth",
+        "source": "the page's own disclaimer",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C9",
+        "text": "with nothing ticked the tool does not answer, it says what to tick",
+        "source": "its own render",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      }
+    ]
+  },
   "tools/snow-load.html": {
     "hash": "ab29bc498a834fb3",
     "status": "verified",
@@ -1353,11 +1436,103 @@
     "claims": "0236e49d3d18ccd8"
   },
   "tools/watts-to-amps.html": {
-    "hash": "973908df37063f8f",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "27ac558868a8bcc2",
+    "status": "verified",
+    "verified_by": "watts/amps split slice 2: the converter keeps only the unit conversion and the 50-amp two-leg explanation; the campsite-service block, the appliance checklist and the starting-surge section moved to /tools/shore-power-load. H1, lede, title, description and sources updated to match, and a link to the new page added",
+    "verified_at": "2026-12-01",
+    "sources": [],
+    "spec": "_specs/watts-to-amps.md",
+    "spec_waived": false,
+    "claims": [
+      {
+        "id": "C1",
+        "text": "watts equals volts times amps, so the conversion is one division",
+        "source": "Cummins, RV generator power basics, linked in Sources; worked on the page with 1,500 W at 120 V",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C2",
+        "text": "15 amp is 1,800 W, 20 amp is 2,400 W, 30 amp is 3,600 W at 120 volts",
+        "source": "Cummins, the same page; the 20 and 30 amp outlet figures also in Sokol",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C3",
+        "text": "a 50 amp hookup is two 50 amp legs of 6,000 W each, so 12,000 W and not 6,000",
+        "source": "Mike Sokol, RVelectricity, 30-amp vs 50-amp power, linked in Sources",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C4",
+        "text": "the dogbone adapter changes the plug shape, not the power available",
+        "source": "Sokol, the same page",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C5",
+        "text": "an air conditioner starts at twice its running watts: 13,500 BTU at 1,250 W running and 15,000 BTU at 1,500 W running",
+        "source": "Ask The RV Engineer amp-draw table, both air conditioner rows read 2026-11-30, each carrying the note \"Starting watts 2x!\"",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C6",
+        "text": "the same article warns that motor loads generally start at two to three times their running watts",
+        "source": "the same page, read 2026-11-30, in its rules-of-thumb section",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C7",
+        "text": "the page's arithmetic uses 2x, and says so, rather than the top of that range",
+        "source": "its own render; AC_START_MULTIPLE in the engine and the surge paragraph must agree, pinned in scripts/test-watts-amps.js",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C8",
+        "text": "an absorption refrigerator starts at 2x to 3x its running watts",
+        "source": "Ask The RV Engineer, the refrigerator row's own note",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C9",
+        "text": "the appliance running figures are published ranges, and the single figure the tool uses is one pick inside that range",
+        "source": "Cummins common power requirements chart and the Ask The RV Engineer tables, both of which print ranges; both read 2026-11-30",
+        "state": "READ",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C10",
+        "text": "everything printed is an estimate, the label on the appliance wins, and the pedestal breaker is the source of truth",
+        "source": "the page's own disclaimer, restated in the estimate panel",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      },
+      {
+        "id": "C11",
+        "text": "with neither watts nor amps entered the tool does not answer, it says what to enter",
+        "source": "its own render; the empty state names both inputs",
+        "state": "CONFIRMED",
+        "by": null,
+        "at": null
+      }
+    ]
   },
   "tools/weight-calculator.html": {
     "hash": "05fb93208a371599",

@@ -194,6 +194,7 @@ function breadcrumbFor(rel, html) {
   const TOOL_CRUMB = {
     'tools/fuel-cost.html': 'Fuel cost',
     'tools/watts-to-amps.html': 'Watts to amps',
+    'tools/shore-power-load.html': 'Shore power load',
     'tools/solar-sizing.html': 'Solar sizing',
     'tools/rv-loan.html': 'RV loan',
     'tools/weight-calculator.html': 'Weight and towing',

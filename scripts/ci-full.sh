@@ -85,11 +85,34 @@ step "linkinator: every internal link on the served site" linkreport
 #
 # Lab numbers, not field numbers. They catch a regression before it ships; the weekly report's
 # Cloudflare section is the real-user measurement and is the one to trust about actual visitors.
+# WHICH CHROME, AND WHY IT IS NOT ALWAYS THE FLATPAK ONE. Locally Chrome is the flatpak build;
+# a GitHub runner has neither flatpak nor that app id, so this block launched NOTHING there and
+# every step that needs port 9347 died on ECONNREFUSED -- lighthouse produced no output at all,
+# and audit-layout, audit-balance and test-tools-in-browser each failed to connect -- on every
+# scheduled run through 2026-12-01. check-a11y.mjs already solved this for its own Chrome, and
+# this mirrors that: honour $CHROME_BIN, and fall back to the flatpak build only when nothing is
+# named. full-checks.yml now sets it job-wide so all four steps see the same browser.
 LH_PORT=9347
-flatpak run com.google.Chrome --headless=new --remote-debugging-port=$LH_PORT \
+read -r -a LH_CHROME <<< "${CHROME_BIN:-flatpak run com.google.Chrome}"
+"${LH_CHROME[@]}" --headless=new --remote-debugging-port=$LH_PORT \
   --user-data-dir=/tmp/lh-ci-full --no-first-run --disable-gpu about:blank >/dev/null 2>&1 &
 LH_PID=$!
-sleep 8
+
+# IS IT ACTUALLY LISTENING? Without this the four steps below each fail with their own
+# ECONNREFUSED stack, and the reader is sent looking at layout code for a browser problem. This
+# names the cause once, above them, and the summary line already says to read the FIRST FAILED
+# line. The run still fails: a check that could not run is not a check that passed. /json/list is
+# the exact endpoint audit-layout.mjs fetches, so this asks the same question it will.
+for _ in $(seq 1 15); do
+  curl -s -o /dev/null --max-time 2 "http://127.0.0.1:$LH_PORT/json/list" && break
+  sleep 1
+done
+if ! curl -s -o /dev/null --max-time 2 "http://127.0.0.1:$LH_PORT/json/list"; then
+  printf '\n    FAILED: nothing listening on %s after 15s (%s), so every browser step below is\n' \
+    "$LH_PORT" "${CHROME_BIN:-flatpak run com.google.Chrome}"
+  printf '            UNKNOWN rather than passed. Point CHROME_BIN at a browser this box has.\n'
+  fail=1
+fi
 
 lighthouse() {
   timeout 400 npx --yes lighthouse "http://127.0.0.1:$PORT/index.html" --port=$LH_PORT --quiet \

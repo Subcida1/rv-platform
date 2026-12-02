@@ -1,5 +1,8 @@
-/* Watts-to-amps calculator test. vm sandbox with DOM stub, checks the exported
-   hooks plus the live render path. */
+/* Watts-to-amps converter test. The load-budget half of this tool moved to
+   tools/shore-power-load.html + assets/js/powerload.js on 2026-12-02; those
+   assertions now live in scripts/test-power-load.js. This file checks only the
+   conversion page: the math, the render path, and that the budget code and the
+   appliance list are really gone from this engine. */
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -22,15 +25,8 @@ function makeEl(id) {
     fire(ev) { (listeners[ev] || []).forEach(fn => fn()); },
   };
 }
-['e-volts', 'e-watts', 'e-amps', 'e-service', 'e-result', 'e-appliances'].forEach(id => {
-  elements[id] = makeEl(id);
-});
+['e-volts', 'e-watts', 'e-amps', 'e-result'].forEach(id => { elements[id] = makeEl(id); });
 elements['e-volts'].value = '120';
-elements['e-service'].value = '30';
-
-// checkbox stubs inside e-appliances
-const boxes = [];
-elements['e-appliances'].querySelectorAll = sel => sel === 'input[type="checkbox"]' ? boxes.slice() : [];
 
 const sandbox = { window: {}, console };
 sandbox.document = {
@@ -46,52 +42,41 @@ check('test hooks exported', !!RV && typeof RV.compute === 'function');
 
 // conversion math
 check('1500W at 120V = 12.5A', RV.compute(1500, 120) === 12.5);
-// reverse conversion on the page is amps x volts; compute() is watts/volts only
-check('12.5A at 120V = 1500W (inverse of compute)', Math.abs(RV.compute(1500, 120) - 12.5) < 1e-9);
+check('1500W at 240V = 6.25A', RV.compute(1500, 240) === 6.25);
+check('1500W at 12V = 125A', RV.compute(1500, 12) === 125);
 
-// service budgets
-check('15A = 1800W', RV.budgetFor(15) === 1800);
-check('20A = 2400W', RV.budgetFor(20) === 2400);
-check('30A = 3600W', RV.budgetFor(30) === 3600);
-check('50A = 12000W', RV.budgetFor(50) === 12000);
-
-// appliance sums: A/C 13.5k (1250/2500) + microwave (1200/1200) + water heater (1400/1400)
-let s = RV.sumChecked([0, 2, 4]);
-check('run sum 1250+1200+1400', s.run === 3850);
-check('start sum uses max(start,run)', s.start === 2500 + 1200 + 1400);
-
-// over-budget verdict: 3850 > 3600 on 30A
-elements['e-appliances'].innerHTML; // built by buildApplianceList
-// simulate: check boxes 0, 2, 4
-[0, 2, 4].forEach(i => {
-  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
-});
-// rebuild so listeners attach to our stubs? boxes were created after initial build; fire update manually via input event
+// render path: watts typed
 elements['e-watts'].value = '1500';
 elements['e-watts'].fire('input');
-const html = elements['e-result'].innerHTML;
+let html = elements['e-result'].innerHTML;
 check('renders conversion total', html.indexOf('12.5') !== -1 && html.indexOf('w-total') !== -1);
-check('renders service budget row', html.indexOf('3,600') !== -1);
-check('renders over-budget bad verdict', html.indexOf('v-row bad') !== -1);
-check('renders disclaimer', html.indexOf('w-disclaimer') !== -1);
+check('names the unit it converted', html.indexOf('1500 watts') !== -1);
 
-// 50A service: same load fits
-elements['e-service'].value = '50';
-elements['e-service'].fire('change');
-const html2 = elements['e-result'].innerHTML;
-check('50A shows 12,000 budget', html2.indexOf('12,000') !== -1);
-check('50A load fits (ok verdict)', html2.indexOf('v-row bad') === -1);
-
-// surge warning case: A/C start 2500 + space heater 1500 = 4000 > 3600 but run 2750 < 3600
-boxes.length = 0;
-[0, 5].forEach(i => {
-  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
-});
-elements['e-service'].value = '30';
+// render path: amps typed
 elements['e-watts'].value = '';
-elements['e-watts'].fire('input');
-const html3 = elements['e-result'].innerHTML;
-check('surge case renders warn verdict', html3.indexOf('v-row warn') !== -1);
+elements['e-amps'].value = '30';
+elements['e-amps'].fire('input');
+html = elements['e-result'].innerHTML;
+check('amps typed renders 3600 watts at 120V', html.indexOf('3600 watts') !== -1);
+
+// nothing typed -> idle, no verdict
+elements['e-amps'].value = '';
+elements['e-amps'].fire('input');
+html = elements['e-result'].innerHTML;
+check('empty renders the idle line', html.indexOf('w-idle') !== -1);
+check('converter never renders a verdict row', html.indexOf('v-row') === -1);
+
+/* The split is real: this engine and this page must carry no budget code.
+   If a future edit drags the appliance list or a service budget back in here,
+   the two pages stop answering one question each and these fail. */
+const engineSrc = fs.readFileSync(path.join(ROOT, 'assets/js/wattsamps.js'), 'utf8');
+const pageSrc = fs.readFileSync(path.join(ROOT, 'tools/watts-to-amps.html'), 'utf8');
+check('converter engine has no SERVICES budget', !/var\s+SERVICES\s*=/.test(engineSrc));
+check('converter engine has no APPLIANCES list', !/var\s+APPLIANCES\s*=/.test(engineSrc));
+check('converter engine names no AC_START_MULTIPLE', !/AC_START_MULTIPLE/.test(engineSrc));
+check('converter page has no appliance host', pageSrc.indexOf('id="e-appliances"') === -1);
+check('converter page has no hookup select', pageSrc.indexOf('id="e-service"') === -1);
+check('converter page links to the load page', pageSrc.indexOf('/tools/shore-power-load') !== -1);
 
 console.log(`watts-amps test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

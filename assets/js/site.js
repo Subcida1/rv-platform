@@ -254,7 +254,7 @@
  dropLink(rt.toolFilter, 'Water Filter', 'Cartridge by thread and housing') +
  dropLink(rt.toolBrakeLaws, 'State Brake Laws', 'Where trailer brakes are required') +
  '</div>' +
- '<a class="drop-all" href="' + R(rt.tools) + '">All 15 tools<span class="sm">Every calculator and finder, with what each one answers</span></a></div></div>' +
+ '<a class="drop-all" href="' + R(rt.tools) + '">All 16 tools<span class="sm">Every calculator and finder, with what each one answers</span></a></div></div>' +
  '<div class="nav-group"><a class="nav-link" href="' + R(rt.guides) + '">Guides</a>' +
  /* THE GUIDES MENU IS THE TOPICAL MAP, NOT THE SEASON (2026-11-02). It carried the four
     winter guides and nothing else, so 56 guides had no route from the header and the menu
@@ -342,7 +342,7 @@
     tools") is the panel's FIRST row, exactly as "All guides" and "Every RV part" lead
     their panels. */
  mmGroup('Tools', rt.tools,
-   [['All 15 tools', rt.tools]],
+   [['All 16 tools', rt.tools]],
    [['Calculators', [['Fuel cost', rt.toolFuel], ['Watts to amps', rt.toolWatts],
      ['Solar sizing', rt.toolSolar], ['RV loan', rt.toolLoan],
      ['Weight & towing', rt.calculator], ['Battery runtime', rt.toolBattery],
@@ -502,7 +502,7 @@ function footLogoHTML() {
  '<a href="' + R(rt.toolSolar) + '">Solar sizing</a><a href="' + R(rt.toolBattery) + '">Battery runtime</a>' +
  '<a href="' + R(rt.calculator) + '">Weight &amp; towing</a><a href="' + R(rt.toolLoan) + '">RV loan</a>' +
  '<a href="' + R(rt.toolRecall) + '">Recall lookup</a><a href="' + R(rt.toolTireAge) + '">Tire date code</a>' +
- '<a href="' + R(rt.tools) + '">All 15 tools</a></div>' +
+ '<a href="' + R(rt.tools) + '">All 16 tools</a></div>' +
  '<div class="foot-col"><p class="foot-h">Guides</p>' +
  '<a href="' + R(rt.guides) + '">All guides</a><a href="' + R(rt.guides) + '#electrical-and-charging">Electrical and charging</a>' +
  '<a href="' + R(rt.guides) + '#heat-cool-and-appliances">Heating, cooling and appliances</a><a href="' + R(rt.guides) + '#water-and-plumbing">Water and plumbing</a>' +

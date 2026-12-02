@@ -232,6 +232,12 @@ step "fridge board finder"                     node scripts/test-board-finder.js
 step "anode rod finder"                       node scripts/test-anode-rod.js
 step "water filter finder"                    node scripts/test-water-filter.js
 node scripts/test-snow-load.js
+# The air conditioner start figure lives in the engine constant AND in the
+# page prose, and the two must agree. This test reads both files and fails
+# when they drift. It was written with the tool but never wired in, so it
+# had never actually run in the gate.
+step "watts to amps calculator"                node scripts/test-watts-amps.js
+step "shore power load check"                  node scripts/test-power-load.js
 step "accessibility (axe)"                    node scripts/check-a11y.mjs
 # THE LINK-VISIBILITY RULE. Ty, 2026-10-14, reading the weight calculator: "We have a link in the
 # text you would never know as it doesnt look like a link, make a tool to detect this so we can

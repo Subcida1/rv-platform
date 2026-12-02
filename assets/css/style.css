@@ -5045,7 +5045,13 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .t-filter:hover{border-color:var(--b2);color:var(--text)}
 .t-filter:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 .t-filter[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--text-inv)}
-.t-filter[aria-pressed="true"] .t-filter-n{color:var(--text-inv);opacity:.85}
+/* NO OPACITY ON THIS COUNT, and that is a measurement rather than a taste call. The badge sits
+   on the brand fill: in the light theme --brand is #008080 and --text-inv on it measures 4.77:1,
+   only 0.27 above the 4.5:1 the axe sweep requires. An opacity of .85 renders it as #d9ecec,
+   which measures 3.90:1, and the weekly full-checks run failed tools/index.html on exactly that
+   pair (2026-11-23, and again 2026-12-01). No opacity de-emphasises the count and still passes:
+   .95 already measures 4.48:1. The count keeps its own weight, 800 against the label's 700. */
+.t-filter[aria-pressed="true"] .t-filter-n{color:var(--text-inv)}
 .t-filter-n{font-weight:800;color:var(--text-3)}
 .t-empty{margin:var(--space-5) 0 0;font-size:var(--fs-md);color:var(--text-2)}
 .t-trust{display:inline-flex;align-items:center;gap:var(--space-3);margin:0 0 var(--space-4);
