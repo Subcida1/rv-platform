@@ -386,10 +386,10 @@
     "sources": []
   },
   "guides/battery-winter-storage.html": {
-    "hash": "59081d26a31656ce",
+    "hash": "0ad18dce1efd5fa4",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "muse 5-error pass 2026-12-02: Battle Born misquoted as 'at least 50 percent'; their winterizing page says full charge. Body, heading, callout corrected.",
+    "verified_at": "2026-12-01",
     "sources": [],
     "spec": "_specs/battery-winter-storage.md",
     "spec_waived": false,
@@ -520,10 +520,10 @@
     "claims": "823655868cc02382"
   },
   "guides/rv-converter-not-charging.html": {
-    "hash": "4357f1d14e5fd984",
+    "hash": "4b88bd0cb8e88cad",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "muse 5-error pass 2026-12-02: PD4135 AC input window corrected 100-125 to 105-130 VAC per Progressive Dynamics' own spec table and manual; WFCO also 105-130. One sentence, no structure.",
+    "verified_at": "2026-12-01",
     "sources": [],
     "spec": "_specs/rv-converter-not-charging.md",
     "spec_waived": false,
@@ -715,10 +715,10 @@
     "claims": "1fe18dc8c794753f"
   },
   "guides/rv-pin-weight-and-payload.html": {
-    "hash": "e1f1ce47d9a8f2ec",
+    "hash": "027539ed7d43800e",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "muse 5-error pass 2026-12-02: Sources bullet attributed a 15-25 fifth-wheel range to Ford; Ford says 15pct, 15-25 is Chevrolet's. Copy only.",
+    "verified_at": "2026-12-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -835,10 +835,10 @@
     "claims": "7d8c50b92e428a6c"
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "c220775bc8d31369",
+    "hash": "f8fa9900c476d932",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "muse 5-error pass 2026-12-02: storage FAQ 'no maker recommends' was false; Goodyear publishes +25pct over operating pressure for storage, Michelin max sidewall. FAQ prose only.",
+    "verified_at": "2026-12-01",
     "sources": [],
     "spec": "_specs/rv-tire-replacement.md",
     "spec_waived": false,
@@ -915,10 +915,10 @@
     "claims": []
   },
   "guides/rv-water-heater-not-heating.html": {
-    "hash": "a9289347df2f2c8c",
+    "hash": "2b9586d602414550",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "muse 5-error pass 2026-12-02: reset paragraph claimed 'most units have a red button under the panel'; Atwood moved the control in 2003 so newer units reset via the inside switch. Paragraph split by architecture.",
+    "verified_at": "2026-12-01",
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
     "spec_waived": false,
