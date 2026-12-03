@@ -49,6 +49,9 @@
  var DERATE = 0.77;   // NREL PVWatts default
  var MARGIN = 0.25;    // Battle Born: add 20-30%
  var PANEL_SIZES = [200, 100];   // the two sizes these rows count in
+ /* Roof space: a common 200 W panel is about 11 sq ft, so 5.5 sq ft per 100 W.
+    Used by the optional roof-fit check, not by the wattage math. */
+ var SQFT_PER_100W = 5.5;
  var BANK = {
    lifepo4: { usable: 0.80, volts: 12.8 },
    lead:    { usable: 0.50, volts: 12.0 }
@@ -192,6 +195,35 @@
        '<div class="v-val">' + fmt(ownPsh, 1) + ' h</div></div>';
    }
 
+   /* Roof fit: only when the reader gave a roof area. Green row when the array fits.
+      When it does not, name the shortfall, the share of the day the panels that do fit
+      would cover, and the real next moves, rather than a second guess at a number. */
+   var roofBox = $('s-roof');
+   var roof = roofBox ? num('s-roof') : null;
+   if (roof !== null && roof > 0) {
+     var f = fit(margined, roof);
+     if (f.fits) {
+       rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Roof fit</b>' +
+         '<span>The array needs about ' + f.needSqft + ' sq ft at 5.5 sq ft per 100 W, and you have ' +
+         fmt(roof, 0) + ' sq ft. It fits with room to spare.</span></div>' +
+         '<div class="v-val">Fits</div></div>';
+     } else {
+       var short = Math.round(margined) - f.fitsWatts;
+       var cover = Math.min(100, Math.round((f.fitsWatts * DERATE * psh / wh) * 100));
+       rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt"><b>Roof fit</b>' +
+         '<span>The array needs about ' + f.needSqft + ' sq ft and you have ' + fmt(roof, 0) +
+         ' sq ft, so only ' + f.fitsPanels + (f.fitsPanels === 1 ? ' panel fits' : ' panels fit') +
+         ' (' + f.fitsWatts.toLocaleString('en-US') + ' W). That covers about ' + cover +
+         ' percent of this day at ' + fmt(psh, 1) + ' peak sun hours.</span></div>' +
+         '<div class="v-val">' + short.toLocaleString('en-US') + ' W short</div></div>';
+       rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt"><b>The honest next moves</b>' +
+         '<span>Charge while driving with a DC-DC charger on the alternator, add a portable panel you ' +
+         'set out in the sun, plan on partial coverage on gray days, or shrink the biggest load. ' +
+         'Cutting a load saves roughly three times its watts in panel.</span></div>' +
+         '<div class="v-val"></div></div>';
+     }
+   }
+
    rows += '<div class="w-disclaimer">A starting point for shopping, not a guarantee. Panels flat on a roof, winter sun, shade, and a battery that is not empty when the sun comes up all move the real figure. The daily watt-hours from your own use, over a week, beat any table.</div>';
 
    host.innerHTML = rows;
@@ -208,6 +240,8 @@
  });
  var ps = $('s-psh');
  if (ps) ps.addEventListener('input', update);
+ var rs = $('s-roof');
+ if (rs) rs.addEventListener('input', update);
 
  /* The appliance builder: rows of typical watts and reader-entered hours. Any hours typed
     produce a total that fills the daily watt-hours box, so the whole answer recomputes. */
@@ -240,11 +274,31 @@
  }
  update();
 
- // test hooks
- window.RVSolarSizing = {
+ /* Roof fit: how much roof the array needs, and how much of it fits. Panels that fit
+   are counted as 200 W first, then one 100 W in the leftover space. This is a check
+   on the answer above, not part of the wattage math. */
+function fit(watts, roofSqft) {
+  watts = Number(watts) || 0;
+  var roof = Number(roofSqft) || 0;
+  var needSqft = Math.round((watts / 100) * SQFT_PER_100W * 10) / 10;
+  var bigSqft = (PANEL_SIZES[0] / 100) * SQFT_PER_100W;
+  var n200 = Math.floor(roof / bigSqft);
+  var left = roof - n200 * bigSqft;
+  var n100 = left >= SQFT_PER_100W ? 1 : 0;
+  return {
+    needSqft: needSqft,
+    fitsPanels: n200 + n100,
+    fitsWatts: n200 * PANEL_SIZES[0] + n100 * PANEL_SIZES[1],
+    fits: needSqft <= roof + 1e-9
+  };
+}
+
+// test hooks
+window.RVSolarSizing = {
    DERATE: DERATE,
    MARGIN: MARGIN,
    PANEL_SIZES: PANEL_SIZES,
+   fit: fit,
    compute: function (wh, psh, days) {
      var raw = wh / psh;
      var d = (days === undefined || days === null || days < 1) ? 2 : days;

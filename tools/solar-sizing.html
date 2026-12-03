@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Solar Panel Calculator: How Many Watts You Need">
 <meta name="twitter:description" content="Daily watt-hours and peak sun hours give the solar panel watts you need, with the NREL derate applied, the maker margin, and the battery bank the day takes.">
-<script type="application/ld+json">{"dateModified":"2026-11-29","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Solar Sizing Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/solar-sizing", "description": "Size RV solar from your daily watt-hours and your location's peak sun hours.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
+<script type="application/ld+json">{"dateModified":"2026-12-02","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Solar Sizing Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/solar-sizing", "description": "Size RV solar from your daily watt-hours and your location's peak sun hours.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -88,6 +88,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
        <input id="s-psh" type="text" inputmode="decimal" placeholder="3.5">
        <span class="hint">Overrides the region when you fill it. The sun is lower in winter, so a winter trip needs the peak sun hours for the months you camp rather than the region's one figure; a solar map for your location and months gives it. Filling in 3 or less also warns you that the array comes out larger than the preset suggests.</span>
       </div>
+      <div class="field">
+       <label for="s-roof">Roof space for panels, square feet</label>
+       <input id="s-roof" type="text" inputmode="decimal" placeholder="40">
+       <span class="hint">Optional, but it is the check most people skip. Enter the flat area you could cover with panels, leaving out vents, the AC, and the skylight. A 200 W panel takes roughly 11 square feet, so about 5.5 square feet per 100 W. The answer then says whether the array fits, and if it does not, what the panels that do fit would cover.</span>
+      </div>
      </div>
 
      <div class="panel panel-24">
@@ -146,7 +151,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
    </ul>
   </div>
 
-  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Nov 29, 2026.</p>
+  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 2, 2026.</p>
 
  </div>
 </div>
@@ -158,6 +163,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=3af3c325"></script>
 <script src="assets/js/site.js?v=be2e7297"></script>
-<script src="assets/js/solarsizing.js?v=3a181435"></script>
+<script src="assets/js/solarsizing.js?v=3a0c7f41"></script>
 </body>
 </html>

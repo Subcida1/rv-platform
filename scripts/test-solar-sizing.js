@@ -20,7 +20,7 @@ function makeEl(id) {
     fire(ev) { (listeners[ev] || []).forEach(fn => fn()); },
   };
 }
-['s-wh', 's-region', 's-result', 's-chem', 's-builder', 's-days', 's-psh'].forEach(id => { elements[id] = makeEl(id); });
+['s-wh', 's-region', 's-result', 's-chem', 's-builder', 's-days', 's-psh', 's-roof'].forEach(id => { elements[id] = makeEl(id); });
 elements['s-region'].value = '5.5';
 elements['s-chem'].value = 'lifepo4';
 
@@ -111,6 +111,37 @@ const builderHtml = elements['s-builder'].innerHTML;
 check('the builder renders its appliance rows', builderHtml.indexOf('Furnace fan') !== -1);
 check('  with editable watts', builderHtml.indexOf('ldg-w') !== -1);
 check('  and an hours box per row', builderHtml.indexOf('ldg-h') !== -1);
+
+/* THE ROOF FIT (2026-12-02). fit() is exported and checks the array against roof space, and
+   the roof rows render only when a roof figure is present. 2400 Wh at 5.5 PSH, lithium, two
+   days: the margined figure is about 708 W, which needs about 39 sq ft at 5.5 sq ft per 100 W.
+   An 80 sq ft roof fits it; a 20 sq ft roof does not, and the shortfall is named. */
+check('fit() is exported', typeof RV.fit === 'function');
+const fitBig = RV.fit(708, 80);
+check('a big roof fits the array', fitBig.fits === true && fitBig.needSqft === 38.9);
+const fitSmall = RV.fit(708, 20);
+check('a small roof does not fit the array', fitSmall.fits === false && fitSmall.fitsWatts < 708);
+
+elements['s-wh'].value = '2400';
+elements['s-chem'].value = 'lifepo4';
+elements['s-days'].value = '2';
+elements['s-chem'].fire('change');
+
+elements['s-roof'].value = '80';
+elements['s-roof'].fire('input');
+let roofHtml = elements['s-result'].innerHTML;
+check('a fitting roof renders the green roof row', roofHtml.indexOf('Roof fit') !== -1 && roofHtml.indexOf('Fits') !== -1);
+
+elements['s-roof'].value = '20';
+elements['s-roof'].fire('input');
+roofHtml = elements['s-result'].innerHTML;
+check('a tight roof warns and names the shortfall', roofHtml.indexOf('W short') !== -1);
+check('  and points at the honest next moves', roofHtml.indexOf('The honest next moves') !== -1);
+
+/* With no roof figure the roof rows stay out, so the page does not nag an optional field. */
+elements['s-roof'].value = '';
+elements['s-roof'].fire('input');
+check('no roof figure means no roof row', elements['s-result'].innerHTML.indexOf('Roof fit') === -1);
 
 console.log(`solar-sizing test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);
