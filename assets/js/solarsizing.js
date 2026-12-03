@@ -53,8 +53,8 @@
     Used by the optional roof-fit check, not by the wattage math. */
  var SQFT_PER_100W = 5.5;
  var BANK = {
-   lifepo4: { usable: 0.80, volts: 12.8 },
-   lead:    { usable: 0.50, volts: 12.0 }
+   lifepo4: { usable: 0.80, volts: 12.8, label: 'lithium' },
+   lead:    { usable: 0.50, volts: 12.0, label: 'lead acid' }
  };
  /* The appliance builder's rows: typical running watts from the tables this page cites
     (Ask The RV Engineer's 12-volt draw table), each one editable. */
@@ -111,102 +111,50 @@
    var derated = raw / DERATE;        // nameplate watts that survive 0.77 losses
    var margined = derated * (1 + MARGIN);
 
-   var rows = '';
-   rows += '<div class="w-total"><span>Panel watts needed</span><b>' + Math.round(derated).toLocaleString('en-US') + ' W</b>' +
-     '<small>nameplate, after the 0.77 derate, at ' + fmt(psh, 1) + ' peak sun hours' +
-     (ownPsh !== null && ownPsh > 0 ? ', your own figure' : ', from the region') + '</small></div>';
+   /* THE ANSWER, THEN EVERYTHING ELSE BEHIND ONE TAP.
+      The reader came here to answer three questions: how many panels, how big a battery,
+      what charge controller. Those three print big and plain. The derivation, the makers'
+      sources, the winter note and the roof check all fold into one "How this is figured"
+      line, so the page is useful at a glance and still honest if you open it. */
 
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>The makers\' formula</b>' +
-     '<span>' + fmt(wh, 0) + ' Wh a day divided by ' + fmt(psh, 1) + ' peak sun hours is ' + Math.round(raw) + ' W at the battery</span></div>' +
-     '<div class="v-val">' + Math.round(raw) + ' W</div></div>';
-
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>After real-world losses</b>' +
-     '<span>NREL\'s PVWatts derate of 0.77 covers wiring, soiling, shading, and the rest; nameplate watts are what you shop for</span></div>' +
-     '<div class="v-val">' + Math.round(derated) + ' W</div></div>';
-
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>With margin for imperfect days</b>' +
-     '<span>Battle Born recommends 20 to 30 percent extra when roof space allows; this is the middle of that</span></div>' +
-     '<div class="v-val">' + Math.round(margined) + ' W</div></div>';
-
-   // the battery bank the same day needs, per Renogy's sizing method
+   var panels200 = Math.ceil(margined / PANEL_SIZES[0]);
+   var boughtW = panels200 * PANEL_SIZES[0];
    var chemEl = $('s-chem');
    var chem = chemEl && BANK[chemEl.value] ? chemEl.value : 'lifepo4';
    var b = BANK[chem];
-   var dailyAh = wh / b.volts;
-   var bankAh = dailyAh / b.usable;
-   var bankDays = bankAh * days;
-
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Battery bank to carry this day</b>' +
-     '<span>' + fmt(wh, 0) + ' Wh at ' + fmt(b.volts, 1) + ' V is ' + fmt(dailyAh, 0) + ' Ah a day; at ' +
-     Math.round(b.usable * 100) + '% usable that is a ' + Math.round(bankAh).toLocaleString('en-US') + ' Ah bank</span></div>' +
-     '<div class="v-val">' + Math.round(bankAh).toLocaleString('en-US') + ' Ah</div></div>';
-
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>For ' + days + (days === 1 ? ' day' : ' days') + ' of autonomy</b>' +
-     '<span>Renogy suggests sizing for 2 to 3 days without sun in sunny areas; ' + days +
-     (days === 1 ? ' day at this chemistry is ' : ' days at this chemistry is ') +
-     Math.round(bankDays).toLocaleString('en-US') + ' Ah</span></div>' +
-     '<div class="v-val">' + Math.round(bankDays).toLocaleString('en-US') + ' Ah</div></div>';
-
-   // What the figure is made of, at the two common panel sizes.
-   var panels200;
-   panels200 = Math.ceil(margined / PANEL_SIZES[0]);
-   var panels100 = Math.ceil(margined / PANEL_SIZES[1]);
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Panels to buy</b>' +
-     '<span>' + panels200 + ' panels of 200 W makes ' +
-     (panels200 * PANEL_SIZES[0]).toLocaleString('en-US') +
-     ' W, which covers the margin figure. Smaller panels: ' + panels100 +
-     ' of 100 W. Either count is rounded up to whole panels, so it lands at or above the number above.</span></div>' +
-     '<div class="v-val">' + panels200 + ' x 200 W</div></div>';
-
-   // The charge side, at battery voltage: what the controller has to pass. Sized on the array as
-   // BOUGHT (whole panels), not on the margined wattage, or this row undercuts the panel row.
-   var boughtW = panels200 * PANEL_SIZES[0];
-   var ampsLo = Math.ceil(derated / b.volts);
+   var bankAh = (wh * days) / b.usable / b.volts;
+   var bankAhR = Math.ceil(bankAh / 10) * 10;
    var ampsBought = Math.ceil(boughtW / b.volts);
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Charge controller, amps</b>' +
-     '<span>' + Math.round(derated).toLocaleString('en-US') + ' W into a ' + fmt(b.volts, 1) + '-volt bank is ' +
-     ampsLo + ' A. The array you would buy is ' + boughtW.toLocaleString('en-US') + ' W, which is ' + ampsBought +
-     ' A, so size the controller for that.</span></div>' +
-     '<div class="v-val">' + ampsBought + ' A</div></div>';
+   var ctrlA = 10;
+   [10, 20, 30, 40, 50, 60, 80, 100].forEach(function (a) { if (a >= ampsBought && ctrlA === 10) { ctrlA = a; } });
+   if (ctrlA < ampsBought) { ctrlA = Math.ceil(ampsBought / 10) * 10; }
 
-   // Sanity check against Battle Born's 200 W per 100 Ah lithium guideline, on the
-   // bank this answer just computed rather than a worked example.
-   var per100 = derated / (bankAh / 100);
-   var sane = '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Sanity check</b>';
-   if (chem === 'lifepo4') {
-     sane += '<span>Battle Born\'s guideline is roughly 200 W of solar per 100 Ah of lithium. This answer is ' +
-       Math.round(derated).toLocaleString('en-US') + ' W against a ' + Math.round(bankAh).toLocaleString('en-US') +
-       ' Ah bank, which is ' + Math.round(per100).toLocaleString('en-US') + ' W per 100 Ah. ' +
-       (per100 > 230 ? 'Above the guideline: either the bank is small for the daily use, or the array is large for it.'
-                     : per100 < 170 ? 'Below the guideline: either the bank is large for the daily use, or the load is light for the bank.'
-                     : 'On the guideline.') + '</span>';
-   } else {
-     sane += '<span>Battle Born\'s guideline is roughly 200 W of solar per 100 Ah of lithium, so it does not carry over ' +
-       'to the larger amp-hour number a lead-acid bank needs at the same usable energy. The ratio here is ' +
-       Math.round(per100).toLocaleString('en-US') + ' W per 100 Ah of lead-acid.</span>';
-   }
-   sane += '</div><div class="v-val">' + Math.round(per100).toLocaleString('en-US') + ' W</div></div>';
-   rows += sane;
+   var rows = '';
+   rows += '<div class="w-total"><span>You need about</span><b>' + Math.round(margined).toLocaleString('en-US') +
+     ' W</b><small>of solar, sized for the darkest month you picked</small></div>';
 
-   if (ownPsh !== null && ownPsh > 0 && ownPsh < 4) {
-     rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt"><b>Winter sun</b>' +
-       '<span>At ' + fmt(ownPsh, 1) + ' peak sun hours the array is larger than the same daily use needs at the region preset. ' +
-       'The sun is lower in winter, so a winter trip is sized on the peak sun hours for those months.</span></div>' +
-       '<div class="v-val">' + fmt(ownPsh, 1) + ' h</div></div>';
-   }
+   // The three answers. Labels lead, numbers are large, one short line each.
+   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt">' +
+     '<b>Solar panels</b><span>Buy ' + panels200 + (panels200 === 1 ? ' panel' : ' panels') + ' of 200 W (' +
+     boughtW.toLocaleString('en-US') + ' W total)</span></div>' +
+     '<div class="v-val">' + panels200 + ' x 200 W</div></div>';
+   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt">' +
+     '<b>Battery bank</b><span>' + Math.round(bankAhR).toLocaleString('en-US') + ' Ah of ' + b.label +
+     ' (' + days + (days === 1 ? ' day' : ' days') + ' with no sun)</span></div>' +
+     '<div class="v-val">' + Math.round(bankAhR).toLocaleString('en-US') + ' Ah</div></div>';
+   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt">' +
+     '<b>Charge controller</b><span>MPPT, ' + ctrlA + ' A or bigger</span></div>' +
+     '<div class="v-val">' + ctrlA + ' A</div></div>';
 
-   /* Roof fit: only when the reader gave a roof area. Green row when the array fits.
-      When it does not, name the shortfall, the share of the day the panels that do fit
-      would cover, and the real next moves, rather than a second guess at a number. */
+   // Roof check stays in view (it is an answer, not a derivation) but only when a roof was given.
    var roofBox = $('s-roof');
    var roof = roofBox ? num('s-roof') : null;
    if (roof !== null && roof > 0) {
      var f = fit(margined, roof);
      if (f.fits) {
        rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Roof fit</b>' +
-         '<span>The array needs about ' + f.needSqft + ' sq ft at 5.5 sq ft per 100 W, and you have ' +
-         fmt(roof, 0) + ' sq ft. It fits with room to spare.</span></div>' +
-         '<div class="v-val">Fits</div></div>';
+         '<span>The array needs about ' + f.needSqft + ' sq ft and you have ' + fmt(roof, 0) +
+         ' sq ft. It fits.</span></div><div class="v-val">Fits</div></div>';
      } else {
        var short = Math.round(margined) - f.fitsWatts;
        var cover = Math.min(100, Math.round((f.fitsWatts * DERATE * psh / wh) * 100));
@@ -214,15 +162,32 @@
          '<span>The array needs about ' + f.needSqft + ' sq ft and you have ' + fmt(roof, 0) +
          ' sq ft, so only ' + f.fitsPanels + (f.fitsPanels === 1 ? ' panel fits' : ' panels fit') +
          ' (' + f.fitsWatts.toLocaleString('en-US') + ' W). That covers about ' + cover +
-         ' percent of this day at ' + fmt(psh, 1) + ' peak sun hours.</span></div>' +
+         ' percent of this day.</span></div>' +
          '<div class="v-val">' + short.toLocaleString('en-US') + ' W short</div></div>';
-       rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt"><b>The honest next moves</b>' +
-         '<span>Charge while driving with a DC-DC charger on the alternator, add a portable panel you ' +
-         'set out in the sun, plan on partial coverage on gray days, or shrink the biggest load. ' +
-         'Cutting a load saves roughly three times its watts in panel.</span></div>' +
+       rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt"><b>What to do about it</b>' +
+         '<span>Charge while driving with a DC-DC charger, add a portable panel, plan on partial coverage ' +
+         'on gray days, or shrink the biggest load. Cutting a load saves about three times its watts in panel.</span></div>' +
          '<div class="v-val"></div></div>';
      }
    }
+
+   /* ONE derived line. Everything the rows used to say, in a sentence, folded away. */
+   rows += '<details class="w-how"><summary>How this is figured</summary>' +
+     '<p class="note-sm">' + fmt(wh, 0) + ' Wh a day divided by ' + fmt(psh, 1) + ' peak sun hours is ' +
+     Math.round(raw) + ' W. That is the makers\' formula (Renogy, Battle Born).</p>' +
+     '<p class="note-sm">Divide by the 0.77 derate from NREL PVWatts for wiring, heat, and dust: ' +
+     Math.round(derated) + ' W. Add the 25 percent margin Battle Born recommends: ' +
+     Math.round(margined) + ' W. That is the number above.</p>' +
+     '<p class="note-sm">Battery: ' + fmt(wh, 0) + ' Wh a day x ' + days + (days === 1 ? ' day' : ' days') +
+     ' / ' + Math.round(b.usable * 100) + '% usable at ' + fmt(b.volts, 1) +
+     ' V = ' + Math.round(bankAhR).toLocaleString('en-US') + ' Ah. Controller: ' + boughtW.toLocaleString('en-US') +
+     ' W of panel / ' + fmt(b.volts, 1) + ' V = ' + ampsBought + ' A, rounded up to ' + ctrlA + ' A.</p>' +
+     (ownPsh !== null && ownPsh > 0 && ownPsh < 4
+       ? '<p class="note-sm">You entered your own ' + fmt(ownPsh, 1) + ' peak sun hours; the sun is lower in winter, ' +
+         'so this array is sized for the months you camp.</p>' : '') +
+     '<p class="note-sm">The peak sun hours come from the region you picked. For your exact location, ' +
+     'NREL\'s free PVWatts calculator gives the number for the months you travel.</p>' +
+     '</details>';
 
    rows += '<div class="w-disclaimer">A starting point for shopping, not a guarantee. Panels flat on a roof, winter sun, shade, and a battery that is not empty when the sun comes up all move the real figure. The daily watt-hours from your own use, over a week, beat any table.</div>';
 
@@ -238,8 +203,6 @@
    var el = $(id);
    if (el) el.addEventListener('change', update);
  });
- var ps = $('s-psh');
- if (ps) ps.addEventListener('input', update);
  var rs = $('s-roof');
  if (rs) rs.addEventListener('input', update);
 
