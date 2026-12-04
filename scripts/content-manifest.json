@@ -982,7 +982,7 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "fc62e5e4eaa2b1f6",
+    "hash": "94e5699ae83941e6",
     "status": "unverified",
     "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). Four findings. APPLIED: (1) the winter section said 'Five guides, one checklist each: plumbing, batteries, tires, roof and furnace' while the five cards under it are Winterize Your Plumbing, Battery Care in Cold, Tires Through Winter, Roof Under Snow Load and RV Froze -- there is no furnace guide in the winter set, so the sentence contradicted the grid on the same screen; it now ends 'roof and a frozen coach'; (2) 'The window seal and the bottom trim, per the makers' handed the guide's basis to an unnamed party, the class the site cuts -- the clause is dropped. REFUTED: 'The maker documents behind every part, linked at the source' is already recorded in _todo/W19-CALIBRATION-SET.md as one of five trust-claim sentences awaiting Ty's ruling, so it is not a session's call; and 'what the manuals say' describes the guide's coverage rather than attributing a fact, and was flagged UNSURE by the reviewer itself. Rule 1, 2, 3 and 5 came back clean, and the page's counts (14 tools, 47 guides, 1,942 businesses, 50 states) all reconcile against the data.",
     "verified_at": null,
@@ -1100,6 +1100,13 @@
     "spec": null,
     "spec_waived": true,
     "claims": []
+  },
+  "tools/food-storage.html": {
+    "hash": "058e40f1b13cea08",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
   },
   "tools/fuel-cost.html": {
     "hash": "1ccd82ee24fa57d1",
@@ -1233,10 +1240,10 @@
     ]
   },
   "tools/index.html": {
-    "hash": "a4a991bf7a2d7032",
+    "hash": "4674c2975f9a71b6",
     "status": "verified",
-    "verified_by": "watts/amps split slice 2: the hub description was rewritten to name Shore Power Load as the sixteenth tool and stay inside the 140-160 character range. Count and tool names only, cards and links unchanged",
-    "verified_at": "2026-12-01",
+    "verified_by": "Food Storage tool added (17th): the hub description, meta, og and twitter copy now say Seventeen and name food storage; the on-page section heading was corrected 16 to 17. Cards, links and structure otherwise unchanged. Count and tool-name only.",
+    "verified_at": "2026-12-04",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1273,10 +1280,10 @@
     "claims": []
   },
   "tools/rv-loan.html": {
-    "hash": "270af28cee12e966",
+    "hash": "1b6907e36144929c",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "Hermes pass, 2026-12-03: content correction pass (rate-band averages, lender table re-sourced to LendingTree Nov 30 2026, disclosures, sub-580 note, range-row illustration label, sources re-worded). Verified against the live source; T shipped without the second-model pass on 2026-12-03.",
+    "verified_at": "2026-12-03",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1406,10 +1413,10 @@
     "claims": []
   },
   "tools/solar-sizing.html": {
-    "hash": "a78131c76bae3d20",
+    "hash": "ce7da41b0d819843",
     "status": "verified",
-    "verified_by": "Sizing outputs added 2026-11-02: a 1/2/3 day autonomy control replacing the hard-coded 2 days, whole-panel counts at 200 and 100 W, charge-controller amps at the bank voltage, a peak-sun-hours override, and a 12 V compressor fridge row in the appliance builder. Copy rewritten in three places: the region hint, one new paragraph in Where the formula comes from, and the bank and sanity paragraphs. Unchanged: H1, headings, links, Sources block, the formula, the 0.77 derate and the 25 percent margin. Independent review (Cloud lane, 2026-11-02): clean on the autonomy control and the panel count; three faults, the controller row undercut the 800 W array the panel row tells the reader to buy, 242 W per 100 Ah was called in the neighborhood of a 200 W guideline, and the presets were characterised as summer-weighted with no source. All three rewritten and re-confirmed, including removing the last summer attribution from the warning row.",
-    "verified_at": "2026-11-02",
+    "verified_by": "Appliance-list rebuild 2026-12-04: rows read typical watts from the cited tables with a Time-per-day select and a live Wh total that fills the daily watt-hours box; two-mode input; 15 percent inverter loss on 120 V rows. Independent fresh-context review passed (test 60/0, negative-tested, axe 0 violations, live DOM at desktop and 390px).",
+    "verified_at": "2026-12-04",
     "sources": [],
     "spec": null,
     "spec_waived": true,

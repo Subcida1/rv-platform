@@ -238,6 +238,14 @@ node scripts/test-snow-load.js
 # had never actually run in the gate.
 step "watts to amps calculator"                node scripts/test-watts-amps.js
 step "shore power load check"                  node scripts/test-power-load.js
+# The solar tool's appliance list was rebuilt 2026-12-04 (typical watts from the
+# cited tables, a Time-per-day select, a live total that fills the daily
+# watt-hours box, and the 15 percent inverter loss on 120 V rows). This test was
+# written with the tool but never wired in, so it had never run in the gate: wire
+# it with the rebuild. It is negative-tested: moving the inverter loss to 10
+# percent, or dropping the list's write into the daily watt-hours box, each fails
+# and names the case.
+step "solar sizing calculator"                 node scripts/test-solar-sizing.js
 step "accessibility (axe)"                    node scripts/check-a11y.mjs
 # THE LINK-VISIBILITY RULE. Ty, 2026-10-14, reading the weight calculator: "We have a link in the
 # text you would never know as it doesnt look like a link, make a tool to detect this so we can

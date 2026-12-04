@@ -74,6 +74,7 @@ ICONS = {
     "tire-date-code": "ic-tire",
     "snow-load": "ic-snow-shovel",
     "state-trailer-brake-laws": "ic-stop",
+    "food-storage": "ic-fridge",
 }
 
 # Category, for the filter bar. Measured demand put the calculators first, the
@@ -96,6 +97,7 @@ CATEGORY = {
     "state-trailer-brake-laws": ("towing", "Towing &amp; weight"),
     "rv-loan": ("planning", "Planning"),
     "rv-recall-lookup": ("finders", "Finders"),
+    "food-storage": ("planning", "Planning"),
 }
 
 # The action verb, which is the card's scent. Falls back to the tool page's own
@@ -117,6 +119,7 @@ VERB = {
     "rv-water-filter": "Find my filter",
     "rv-recall-lookup": "Check my unit",
     "state-trailer-brake-laws": "Look up my state",
+    "food-storage": "See where it goes",
 }
 
 
@@ -253,7 +256,7 @@ def card_html(slug, title, href, copy, note, shots, id_prefix=""):
 def build():
     source = SOURCE.read_text(encoding="utf-8")
     cards = parse_cards(source)
-    assert len(cards) == 16, "expected 16 tool cards, found %d" % len(cards)
+    assert len(cards) == 17, "expected 17 tool cards, found %d" % len(cards)
     return "\n".join(card_html(*c) for c in cards), cards
 
 

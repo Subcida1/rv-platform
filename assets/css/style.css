@@ -2639,16 +2639,45 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .bl-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid var(--tint-edge);border-radius:999px;background:var(--tint-bg);font-size: var(--fs-sm);color:var(--text)}
 .bl-chip button{border:0;background:none;color:var(--text-2);font:inherit;cursor:pointer;padding:0 2px}
 .bl-chip button:hover{color:var(--text)}
-/* Appliance load builder on the solar tool (quick wins #14, 2026-10-16): rows of typical
-   watts and reader-entered hours; the total fills the daily watt-hours box. */
-.ldg{display:grid;grid-template-columns:minmax(0,1fr) 76px 76px 40px;gap:6px 8px;align-items:center;margin:8px 0 6px}
+/* Appliance list on the solar tool (rebuilt 2026-12-04). A header row and four columns on a wide
+   screen; below 641 px each appliance stacks and the units ride inside the values ("100 W", "4 hours",
+   "120 Wh"), so nothing depends on a header that has scrolled away. The old rule hid the only unit
+   label under 640 px and left two unlabelled boxes. */
+.ldg{display:grid;grid-template-columns:minmax(0,1fr) 108px minmax(0,136px) 84px;gap:6px 10px;align-items:center;margin:6px 0 6px}
+.ldg-head{display:grid;grid-template-columns:minmax(0,1fr) 108px minmax(0,136px) 84px;gap:6px 10px;font-size: var(--fs-xs);color:var(--text-3);padding-bottom:4px;border-bottom:1px solid var(--border)}
 .ldg-row{display:contents}
+.ldg-g{grid-column:1/-1;font-size: var(--fs-sm);font-weight:700;color:var(--text);margin-top:12px}
+.ldg-note{grid-column:1/-1;margin:0 0 4px;font-size: var(--fs-xs);color:var(--text-3);line-height:1.55}
 .ldg-n{font-size: var(--fs-md);color:var(--text)}
-.ldg-w,.ldg-h{width:100%;padding:6px 8px;border:1px solid var(--border-2);border-radius:8px;font:inherit;font-size: var(--fs-md);color:var(--text);background:var(--surface)}
-.ldg-u{font-size: var(--fs-xs);color:var(--text-2);white-space:nowrap}
+.ldg-n small{display:block;font-size: var(--fs-xs);color:var(--text-3);line-height:1.5;font-weight:400}
+.ldg-name{display:block;width:100%;margin-top:4px;padding:6px 8px;border:1px solid var(--border-2);border-radius:8px;font:inherit;font-size: var(--fs-md);color:var(--text);background:var(--surface)}
+.ldg-wcell{display:flex;align-items:center;gap:4px}
+.ldg-w{font-size: var(--fs-md);color:var(--text);white-space:nowrap}
+.ldg-w-in{width:100%;min-width:0;padding:6px 8px;border:1px solid var(--border-2);border-radius:8px;font:inherit;font-size: var(--fs-md);color:var(--text);background:var(--surface)}
+.ldg-u{font-size: var(--fs-xs);color:var(--text-3);white-space:nowrap;font-style:normal}
+.ldg-s{width:100%;min-height:40px;padding:6px 8px;border:1px solid var(--border-2);border-radius:8px;font:inherit;font-size: var(--fs-md);color:var(--text);background:var(--surface);cursor:pointer}
+.ldg-wh{font-size: var(--fs-md);color:var(--text-2);text-align:right;white-space:nowrap}
+.ldg-edit{display:flex;align-items:center;gap:8px;font-size: var(--fs-sm);color:var(--text);font-weight:700;cursor:pointer;margin:6px 0 4px}
+.ldg-edit input{width:17px;height:17px;accent-color:var(--c-sky);cursor:pointer}
+.ldg-v{grid-column:1/-1;display:flex;align-items:center;gap:8px;margin-top:4px;font-size: var(--fs-xs);color:var(--text-3);font-weight:400}
+.ldg-v input{width:17px;height:17px;accent-color:var(--c-sky);cursor:pointer}
+.ldg-totals{margin-top:10px;border-top:1px solid var(--border);padding-top:8px}
+.ldg-line{display:flex;justify-content:space-between;gap:12px;font-size: var(--fs-sm);color:var(--text-2);padding:3px 0}
+.ldg-line b{color:var(--text)}
+.ldg-day b{font-size: var(--fs-md)}
+/* Two ways in, one at a time: only the chosen mode feeds the daily watt-hours that the answer reads. */
+.mode-switch{display:flex;flex-wrap:wrap;gap:8px}
+.mode-opt{flex:1 1 auto;min-height:44px;padding:8px 12px;border:1px solid var(--border-2);border-radius:10px;background:var(--surface);color:var(--text-2);font:inherit;font-size: var(--fs-sm);font-weight:700;cursor:pointer}
+.mode-opt:hover{border-color:var(--border-2);color:var(--text)}
+.mode-opt.is-on{border-color:var(--b1);color:var(--text);box-shadow:0 0 0 2px var(--glow)}
 @media(max-width:640px){
-  .ldg{grid-template-columns:minmax(0,1fr) 64px 64px}
-  .ldg-u{display:none}
+  .ldg{grid-template-columns:minmax(0,1fr);gap:4px}
+  .ldg-head{display:none}
+  .ldg-w,.ldg-w-in,.ldg-wh{text-align:left}
+  .ldg-wcell{margin-bottom:2px}
+  .ldg-s{max-width:230px}
+  .ldg-g{margin-top:16px}
+  .ldg-line{font-size: var(--fs-xs)}
 }
 .fld .hint, .field .hint{display:block;font-size: var(--fs-xs);color:var(--text-3);line-height:1.55;margin-top:4px}
 .field input, .field select{border:1px solid var(--border-2);border-radius:11px;padding:12px 14px;font-size: var(--fs-md);background:var(--surface);outline:none;width:100%;transition:border-color .15s,box-shadow .15s;color:var(--text)}

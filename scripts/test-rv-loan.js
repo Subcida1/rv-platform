@@ -23,8 +23,23 @@ function makeEl(id) {
 ['l-price', 'l-down', 'l-rate', 'l-term', 'l-result'].forEach(id => { elements[id] = makeEl(id); });
 elements['l-term'].value = '60';
 
+// stub the three "Use this" buttons so the wiring can run and be exercised
+const rateButtons = ['7.50', '7.68', '7.77'].map(rate => {
+  const listeners = {};
+  return {
+    attrs: { 'data-rate': rate },
+    listeners,
+    addEventListener(ev, fn) { (listeners[ev] = listeners[ev] || []).push(fn); },
+    fire(ev) { (listeners[ev] || []).forEach(fn => fn.call(this)); },
+    getAttribute(name) { return this.attrs[name] || null; },
+  };
+});
+
 const sandbox = { window: {}, console };
-sandbox.document = { getElementById: id => elements[id] || null };
+sandbox.document = {
+  getElementById: id => elements[id] || null,
+  querySelectorAll: sel => (sel === '.js-use-rate' ? rateButtons : []),
+};
 vm.createContext(sandbox);
 const code = fs.readFileSync(path.join(ROOT, 'assets/js/rvloan.js'), 'utf8');
 vm.runInContext(code, sandbox);
@@ -72,6 +87,23 @@ check('term change recomputes (20yr)', elements['l-result'].innerHTML.indexOf('2
 elements['l-down'].value = '50000';
 elements['l-down'].fire('input');
 check('down covers price shows no-loan message', elements['l-result'].innerHTML.indexOf('No loan needed') !== -1);
+
+// rate range row appears for a normal rate, and carries the illustration label
+elements['l-down'].value = '';
+elements['l-rate'].value = '9.99';
+elements['l-price'].fire('input');
+check('rate range row renders', elements['l-result'].innerHTML.indexOf('If your rate differs') !== -1);
+check('rate range row is labelled an illustration', elements['l-result'].innerHTML.indexOf('illustration only') !== -1);
+// and it still renders at the exact low-band button rate (the old boundary bug)
+elements['l-rate'].value = '7.50';
+elements['l-rate'].fire('input');
+check('rate range row renders at the 7.50 button rate', elements['l-result'].innerHTML.indexOf('If your rate differs') !== -1);
+
+// "Use this" button fills the APR field and recomputes
+elements['l-rate'].value = '';
+rateButtons[1].fire('click');           // 7.68
+check('use-rate button fills the APR field', elements['l-rate'].value === '7.68');
+check('use-rate button recomputes the result', elements['l-result'].innerHTML.indexOf('7.68') !== -1);
 
 console.log(`rv-loan test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

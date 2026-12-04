@@ -56,22 +56,66 @@
    lifepo4: { usable: 0.80, volts: 12.8, label: 'lithium' },
    lead:    { usable: 0.50, volts: 12.0, label: 'lead acid' }
  };
- /* The appliance builder's rows: typical running watts from the tables this page cites
-    (Ask The RV Engineer's 12-volt draw table), each one editable. */
- var APPLIANCES = [
-   ['LED lights (a few)', 30],
-   ['Furnace fan', 50],
-   ['Water pump', 80],
-   ['12-volt TV', 40],
-   ['Ceiling or vent fan', 30],
-   /* A compressor fridge is the biggest 12-volt load most RVs carry and the one row
-      that cannot be entered as running watts times hours, because it cycles. 60 W running
-      at about 40 percent duty is 24 hours x 0.4, so the hours box takes 9.6. */
-   ['Fridge, 12 V compressor (60 W, about 40 percent duty: enter 9.6 h)', 60],
-   ['Fridge on propane (controls and fans)', 18],
-   ['Stereo', 15],
-   ['Laptop charger (through the inverter)', 65],
-   ['Phone or USB charging', 25]
+ /* THE APPLIANCE LIST (rebuilt 2026-12-04). Every cell is read, not typed: the watts come from the
+    tables this page cites and the time in use is picked from a list, so no row ships with a guessed
+    number and no cell is empty. The old rows were an appliance name, a pre-filled watts box, an empty
+    hours box and the string "W x h", with no column header, and the stylesheet hid that one unit label
+    below 640 px, so a phone showed two unlabelled boxes.
+
+    WHERE THE WATTS COME FROM:
+      LED lights 30 W, vent fan 30 W, furnace fan 50 W, water pump 80 W, phone or USB 25 W,
+      laptop charger 65 W: Ask The RV Engineer's 12-volt appliance draw tables, the same source the
+      hint used to quote in prose.
+      Television 100 W: Cummins' common power requirements chart, the figure tools/shore-power-load.html
+      already prints, so two tools of one site cannot disagree about the same appliance. A 12 V television
+      is the exception, not the rule, so it is not a row; it goes in as the reader's own appliance.
+      Microwave 1,200 W and coffee maker 1,200 W: Cummins, as cited on tools/shore-power-load.html.
+      12 V compressor fridge: 24 W average, which is 60 W while the compressor runs at about 40 percent
+      duty, the duty figure the old row asked the reader to work out by hand. This class (Dometic CFX,
+      Norcold Polar) is the biggest 12 V load in a lot of boondocking setups.
+      Propane or 3-way fridge: up to 18 W, controls and fans only, no compressor, because on propane the
+      fridge draws almost nothing from the battery.
+      The 3-way fridge's 12 V heating element (10 to 15 A) is a while-you-drive mode, so it is refused
+      rather than offered: Ask The RV Engineer's own conclusion is that DC mode on a 3-way is not
+      practical for most RVers.
+
+    THE INVERTER LOSS: RV-class inverters run 85 to 94 percent efficient (Victron's MultiPlus 12/3000
+    lists 93 percent maximum; Magnum's MSH-RV 3000 VA lists 36 W inverting at no load, 10 W searching),
+    so 15 percent is applied to every 120 V row and printed as its own line. That is a leaning-safe
+    round figure, not a published one, and the page says "about" for that reason. The inverter's own
+    idle draw is a row the reader types, because no single sourced figure covers every inverter. */
+ var INVERTER_LOSS = 0.15;
+ var TIME_STEPS = [
+   ['Not used', 0], ['15 minutes', 0.25], ['30 minutes', 0.5], ['1 hour', 1], ['2 hours', 2],
+   ['3 hours', 3], ['4 hours', 4], ['6 hours', 6], ['8 hours', 8], ['12 hours', 12], ['All day', 24]
+ ];
+ var ALL_DAY_ONLY = [['Not used', 0], ['All day', 24]];   // fridge and inverter rows
+ /* One object per list item: g = a full-width group subhead (note = a line under it), n = the row's
+    name, w = typical running watts (null = the reader types them), wl = how the watts print when they
+    are not a plain number, s = the small line under the name, h = a restricted time list, v120 = runs
+    through the inverter so the loss applies, inverter = the inverter's own draw, own = the blank row. */
+ var ROWS = [
+   { g: '12 V, runs straight off the battery' },
+   { n: 'LED lights (a few)', w: 30 },
+   { n: 'Ceiling or vent fan', w: 30 },
+   { n: 'Furnace fan', w: 50 },
+   { n: 'Water pump', w: 80 },
+   { n: 'Phone or USB charging', w: 25 },
+   { g: 'Fridge (pick only the one you have)',
+     note: 'A 3-way fridge on 12 V uses an enormous amount of power and is not practical for most RVers, so it is not offered here. Run it on propane.' },
+   { n: '12 V compressor fridge', w: 24, wl: '24 W average', h: ALL_DAY_ONLY,
+     s: '60 W while the compressor runs, which is about 40 percent of the day.' },
+   { n: 'Propane or 3-way fridge', w: 18, wl: 'up to 18 W', h: ALL_DAY_ONLY,
+     s: 'No compressor. 12 V is used only for the controls and fans.' },
+   { g: '120 V, runs through the inverter' },
+   { n: 'Television', w: 100, v120: true,
+     s: 'Most RV televisions are 120 V. Cummins lists 43 to 600 W. A true 12 V set is the exception: add it under Your own appliance and leave the 120 V box unticked.' },
+   { n: 'Laptop charger', w: 65, v120: true },
+   { n: 'Microwave', w: 1200, v120: true },
+   { n: 'Coffee maker', w: 1200, v120: true },
+   { n: 'Inverter left switched on', w: null, inverter: true, h: ALL_DAY_ONLY,
+     s: 'An inverter draws power even with nothing plugged in. Type its no-load or standby watts from its spec sheet.' },
+   { n: 'Your own appliance', own: true }
  ];
 
  function $(id) { return document.getElementById(id); }
@@ -206,35 +250,141 @@
  var rs = $('s-roof');
  if (rs) rs.addEventListener('input', update);
 
- /* The appliance builder: rows of typical watts and reader-entered hours. Any hours typed
-    produce a total that fills the daily watt-hours box, so the whole answer recomputes. */
+ /* THE APPLIANCE LIST. The reader picks how long each appliance runs; the watts come from the tables
+    this page cites. Every cell holds something readable, the units ride inside the values ("100 W",
+    "4 hours", "120 Wh") so no stylesheet can hide them, and the total fills the daily watt-hours box
+    that the answer reads. */
  var builder = $('s-builder');
- if (builder) {
-   var bh = '';
-   for (var i = 0; i < APPLIANCES.length; i++) {
-     bh += '<div class="ldg-row">' +
-       '<span class="ldg-n">' + esc(APPLIANCES[i][0]) + '</span>' +
-       '<input class="ldg-w" type="text" inputmode="decimal" value="' + APPLIANCES[i][1] + '" aria-label="Watts for ' + esc(APPLIANCES[i][0]) + '">' +
-       '<input class="ldg-h" type="text" inputmode="decimal" placeholder="0" aria-label="Hours per day for ' + esc(APPLIANCES[i][0]) + '">' +
-       '<span class="ldg-u">W x h</span>' +
+ var editBox = $('s-editw');
+
+ /* Hours and watts in, the day's watt-hours out. Pure arithmetic, so the test can check the list
+    (including the inverter loss) without a DOM. */
+ function listWh(entries) {
+   var sum = 0, v120 = 0, v120any = false, inverterOn = false;
+   for (var i = 0; i < entries.length; i++) {
+     var e = entries[i];
+     if (!(e.hours > 0) || !(e.watts > 0)) continue;
+     var wh = e.watts * e.hours;
+     sum += wh;
+     if (e.v120) { v120 += wh; v120any = true; }
+     if (e.inverter) inverterOn = true;
+   }
+   var loss = v120 * INVERTER_LOSS;
+   return { sum: sum, v120: v120, loss: loss, total: sum + loss, v120any: v120any, inverterOn: inverterOn };
+ }
+
+ function timeSelect(r) {
+   var opts = r.h || TIME_STEPS;
+   var s = '<select class="ldg-s" aria-label="Time per day for ' + esc(r.n || 'your appliance') + '">';
+   for (var k = 0; k < opts.length; k++) {
+     s += '<option value="' + opts[k][1] + '">' + esc(opts[k][0]) + '</option>';
+   }
+   return s + '</select>';
+ }
+
+ function renderBuilder() {
+   if (!builder) return;
+   var editing = !!(editBox && editBox.checked);
+   var h = '<div class="ldg-head"><span>Appliance</span><span>Watts</span><span>Time per day</span><span>Watt-hours</span></div>';
+   for (var i = 0; i < ROWS.length; i++) {
+     var r = ROWS[i];
+     if (r.g) {
+       h += '<div class="ldg-g">' + esc(r.g) + '</div>';
+       if (r.note) h += '<p class="ldg-note">' + esc(r.note) + '</p>';
+       continue;
+     }
+     var cell;
+     /* r.w == null catches both the explicit null (the inverter row) and the own
+        row, which carries no w at all: both need a box for the reader's number,
+        never typical watts. Without the loose check the own row printed the
+        string "undefined W" when the edit toggle was off. */
+     if (r.w == null || editing) {
+       cell = '<input class="ldg-w-in" type="text" inputmode="decimal" value="' + (r.w == null ? '' : r.w) +
+         '" placeholder="watts" aria-label="Watts for ' + esc(r.n) + '"> <i class="ldg-u">W</i>';
+     } else {
+       cell = '<span class="ldg-w">' + esc(r.wl || (r.w + ' W')) + '</span>';
+     }
+     h += '<div class="ldg-row" data-i="' + i + '">' +
+       '<span class="ldg-n">' + esc(r.n) +
+       (r.own ? '<input class="ldg-name" type="text" placeholder="Name" aria-label="Name of your appliance">' : '') +
+       (r.s ? '<small>' + esc(r.s) + '</small>' : '') + '</span>' +
+       '<span class="ldg-wcell">' + cell + '</span>' + timeSelect(r) +
+       '<span class="ldg-wh">0 Wh</span>' +
+       (r.own ? '<label class="ldg-v"><input type="checkbox" class="ldg-120"> 120 V, through an inverter</label>' : '') +
        '</div>';
    }
-   builder.innerHTML = bh;
-   builder.addEventListener('input', function () {
-     var total = 0, any = false;
-     var rowsEls = builder.querySelectorAll('.ldg-row');
-     for (var j = 0; j < rowsEls.length; j++) {
-       var wv = parseFloat(String(rowsEls[j].querySelector('.ldg-w').value).replace(/[^0-9.]/g, ''));
-       var hv = parseFloat(String(rowsEls[j].querySelector('.ldg-h').value).replace(/[^0-9.]/g, ''));
-       if (!isNaN(wv) && !isNaN(hv) && hv > 0) { total += wv * hv; any = true; }
-     }
-     if (any) {
-       var whEl = $('s-wh');
-       if (whEl) whEl.value = String(Math.round(total));
-       update();
-     }
-   });
+   builder.innerHTML = h;
  }
+
+ /* Read the rows back out of the DOM. Hours are the select's own value, watts are either the typical
+    figure or the reader's own number when editing is on. */
+ function readList() {
+   var entries = [], rowsEls = builder.querySelectorAll('.ldg-row');
+   for (var j = 0; j < rowsEls.length; j++) {
+     var row = rowsEls[j];
+     var r = ROWS[parseInt(row.getAttribute('data-i'), 10)] || {};
+     var wIn = row.querySelector('.ldg-w-in');
+     var watts = wIn ? parseFloat(String(wIn.value).replace(/[^0-9.]/g, '')) : r.w;
+     var sel = row.querySelector('.ldg-s');
+     var hours = sel ? parseFloat(sel.value) : 0;
+     var box = row.querySelector('.ldg-120');
+     entries.push({
+       watts: watts,
+       hours: hours,
+       v120: !!r.v120 || !!(box && box.checked),
+       inverter: !!r.inverter
+     });
+     var whCell = row.querySelector('.ldg-wh');
+     if (whCell) {
+       whCell.textContent = (!isNaN(watts) && watts > 0 && hours > 0 ? Math.round(watts * hours) : 0) + ' Wh';
+     }
+   }
+   return entries;
+ }
+
+ function builderUpdate() {
+   if (!builder) return;
+   var t = listWh(readList());
+   var tot = $('s-totals');
+   if (tot) {
+     var h = '<div class="ldg-line"><span>Appliances added up</span><b>' + Math.round(t.sum).toLocaleString('en-US') + ' Wh</b></div>';
+     if (t.v120any) {
+       h += '<div class="ldg-line"><span>Inverter loss on 120 V items, about ' + Math.round(INVERTER_LOSS * 100) +
+         ' percent</span><b>' + Math.round(t.loss).toLocaleString('en-US') + ' Wh</b></div>';
+     }
+     h += '<div class="ldg-line ldg-day"><span>Your daily use</span><b>' + Math.round(t.total).toLocaleString('en-US') + ' Wh</b></div>';
+     if (t.v120any && !t.inverterOn) {
+       h += '<p class="note-sm">You are running 120 V items. If the inverter stays on, add its idle draw above, or switch it off when you are not using it.</p>';
+     }
+     tot.innerHTML = h;
+   }
+   var whEl = $('s-wh');
+   if (whEl) whEl.value = t.total > 0 ? String(Math.round(t.total)) : '';
+   update();
+ }
+
+ /* Two ways in, one at a time. Only the chosen mode feeds the answer, which is what stops the list and
+    the typed box fighting over the same number. */
+ function applyMode(next) {
+   var listWrap = $('s-list-wrap'), typedWrap = $('s-typed-wrap');
+   var bl = $('s-mode-list'), bt = $('s-mode-typed');
+   if (listWrap) listWrap.hidden = (next !== 'list');
+   if (typedWrap) typedWrap.hidden = (next !== 'typed');
+   if (bl) { bl.className = 'mode-opt' + (next === 'list' ? ' is-on' : ''); bl.setAttribute('aria-checked', String(next === 'list')); }
+   if (bt) { bt.className = 'mode-opt' + (next === 'typed' ? ' is-on' : ''); bt.setAttribute('aria-checked', String(next === 'typed')); }
+   if (next === 'list') builderUpdate(); else update();
+ }
+
+ var modeList = $('s-mode-list'), modeTyped = $('s-mode-typed');
+ if (modeList) modeList.addEventListener('click', function () { applyMode('list'); });
+ if (modeTyped) modeTyped.addEventListener('click', function () { applyMode('typed'); });
+ if (editBox) editBox.addEventListener('change', function () { renderBuilder(); builderUpdate(); });
+ if (builder) {
+   renderBuilder();
+   builder.addEventListener('change', builderUpdate);
+   builder.addEventListener('input', builderUpdate);
+ }
+ applyMode('list');
  update();
 
  /* Roof fit: how much roof the array needs, and how much of it fits. Panels that fit
@@ -260,8 +410,17 @@ function fit(watts, roofSqft) {
 window.RVSolarSizing = {
    DERATE: DERATE,
    MARGIN: MARGIN,
+   INVERTER_LOSS: INVERTER_LOSS,
    PANEL_SIZES: PANEL_SIZES,
    fit: fit,
+   listWh: listWh,
+   /* The list the page renders, in order, so the test can name a row instead of
+      hard-coding its index: reordering ROWS must not silently re-point a check. */
+   rows: function () { return ROWS.slice(); },
+   rowIndex: function (name) {
+     for (var i = 0; i < ROWS.length; i++) { if (ROWS[i].n === name) return i; }
+     return -1;
+   },
    compute: function (wh, psh, days) {
      var raw = wh / psh;
      var d = (days === undefined || days === null || days < 1) ? 2 : days;

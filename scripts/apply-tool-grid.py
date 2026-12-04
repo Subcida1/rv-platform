@@ -31,7 +31,7 @@ FILTERS = """    <div class="t-filters" role="group" aria-label="Filter tools by
     </div>"""
 
 
-def section(cards_fragment):
+def section(cards_fragment, n_tools):
     # THE PILL STRIP IS NOT BUILT ANY MORE (2026-11-21). It used to sit between the intro and
     # this grid: fifteen chips naming the same fifteen tools, pushing the first real card below
     # the fold on a page whose whole job is to reach a tool. See the note in tools/index.html.
@@ -39,7 +39,7 @@ def section(cards_fragment):
     return """<!-- THE HUB IS A GRID OF TILES, NOT A STACK OF ARTICLES. Ty, 2026-11-13: "the list has
      grown too long... put them into smaller cards at fitting multiple tools onto the screen at
      once". Measured before: ~1.2 tools per screen at 1280x900, page fifteen screens tall.
-     After: 9 tiles per screen, page under four. Same 15 tools, same copy, same 32 captured
+     After: 9 tiles per screen, page under four. Same tools, same copy, same captured
      examples, same order from scripts/keyword-demand.py. The long explanation for each tool is
      on the tool's own page, which already runs 1,600-2,000 words; the hub's job is to get a
      reader to the right one. Built by scripts/build-tool-cards.py -- do not hand-edit.
@@ -47,9 +47,9 @@ def section(cards_fragment):
      because a scanner reads a label's first two words (_todo/UX.md). -->
  <div class="sec pad-30">
    <div class="wrap">
-    <h2 class="t-sec-h">All 15 tools</h2>
+    <h2 class="t-sec-h">All %d tools</h2>
     <p class="t-trust">Every tool runs in your browser. No account, no paywall, nothing to install.</p>
-""" + FILTERS + """
+""" % n_tools + FILTERS + """
     <div class="t-grid">
 """ + cards_fragment + """
     </div>
@@ -66,7 +66,7 @@ def main():
     i = s.index(START)
     j = s.index(END_MARK, i)
     frag, cards = btc.build()
-    new = section(frag)
+    new = section(frag, len(cards))
     s2 = s[:i] + new + "\n" + s[j:]
     # The filter script rides with the page, after toolviz.js.
     if "toolfilter.js" not in s2:

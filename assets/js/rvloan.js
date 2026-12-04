@@ -65,6 +65,16 @@
    var interest = total - principal;
    var interestPct = (interest / principal) * 100;
 
+   // Rate range: show the payment at a low and a high planning rate, so the
+   // reader sees how much the answer moves with the rate they cannot know yet.
+   var loRate = 7.5;
+   var hiRate = 12.0;
+   var mLo = payment(principal, loRate, months);
+   var mHi = payment(principal, hiRate, months);
+   var rangeLine = '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>If your rate differs</b>' +
+     '<span>illustration only: the same loan at ' + fmt(loRate, 1) + '% pays ' + money2(mLo) + ' and at ' + fmt(hiRate, 1) + '% pays ' + money2(mHi) + ' a month. This shows how much the rate moves the payment, not what you will be offered.</span></div>' +
+     '<div class="v-val">' + money2(mHi - mLo) + '</div></div>';
+
    var rows = '';
    rows += '<div class="w-total"><span>Monthly payment</span><b>' + money2(m) + '</b>' +
      '<small>on ' + money(principal) + ' borrowed at ' + fmt(apr, 2) + '% APR for ' + (months / 12) + ' years</small></div>';
@@ -72,6 +82,8 @@
    rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Amount borrowed</b>' +
      '<span>' + money(price) + ' price minus ' + money(down) + ' down</span></div>' +
      '<div class="v-val">' + money(principal) + '</div></div>';
+
+   rows += rangeLine;
 
    rows += '<div class="v-row ' + (interestPct > 50 ? 'warn' : 'ok') + '"><div class="v-dot"></div><div class="v-txt"><b>Total interest</b>' +
      '<span>' + fmt(interestPct, 0) + ' percent of what you borrowed. Longer terms trade a smaller payment for more of this.</span></div>' +
@@ -92,6 +104,17 @@
  });
  var t = $('l-term');
  if (t) t.addEventListener('change', update);
+
+ // "Use this" buttons under the rate bands: fill the APR field and recompute.
+ var buttons = document.querySelectorAll('.js-use-rate');
+ for (var bi = 0; bi < buttons.length; bi++) {
+   buttons[bi].addEventListener('click', function () {
+     var rateEl = $('l-rate');
+     if (!rateEl) return;
+     rateEl.value = this.getAttribute('data-rate');
+     update();
+   });
+ }
  update();
 
  // test hooks
