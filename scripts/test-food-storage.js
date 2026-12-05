@@ -75,8 +75,13 @@ if (jsRef) {
     const longLines = lines.filter(l => l.length > 2000).length;
     check('the bundle is minified (long lines, not a source listing)',
           longLines >= 1 && lines.length < 200, lines.length + ' line(s), ' + longLines + ' long');
-    /* The site dash rule applies to anything published, and the bundle is published. */
-    check('the bundle carries no middot (site dash rule)', !src.includes('\u00b7'));
+    /* The site dash rule applies to anything published, and the bundle is published. verify.py
+       only knows em dash, en dash and middot; a bundle can also carry U+2212 MINUS SIGN (a typographic
+       minus in a temperature string) which verify.py does NOT catch. Check all four here. */
+    const dashHits = ['\u2014', '\u2013', '\u00b7', '\u2212'].filter(ch => src.includes(ch))
+      .map(ch => 'U+' + ch.charCodeAt(0).toString(16).toUpperCase().padStart(4, '0'));
+    check('the bundle carries no em/en dash, middot or minus (site dash rule)',
+          dashHits.length === 0, dashHits.join(' '));
     /* WHAT MUST NOT CROSS THE BOUNDARY. The AI Studio scaffold can bake a Gemini key into a build,
        and the standalone app loaded Google Fonts. Neither belongs on a published page. */
     check('the bundle carries no Google API key', !/AIza/.test(src));

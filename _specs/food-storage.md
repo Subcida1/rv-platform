@@ -67,6 +67,11 @@ Beyond the hosted entry and shell, the vendored build makes these corrections, a
 - **The estimates disclaimer** sits directly under the result heading, always visible: it is
   estimates, not food-safety advice; check your own refrigerator with a thermometer; senses can
   condemn a food but never clear one.
+- **The bundle carries no U+2212 minus.** The disclaimer's `-18` (degrees C) was written in the app as the JSX
+  entity `&#8722;` (U+2212 MINUS SIGN), which compiles into the bundle and is a site-dash-style
+  violation `verify.py` does not catch (it checks only em/en dash and middot). Fixed to a plain
+  hyphen in `RvWorkspace.tsx`, and `scripts/test-food-storage.js` now checks all four dash forms so
+  it cannot recur. See the vendored-bundle skill reference for the general lesson.
 - **Rigs → RVs** throughout the identifiers and copy.
 - Dashes and middots removed to meet the site dash rule.
 
