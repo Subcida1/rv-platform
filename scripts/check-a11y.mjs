@@ -57,7 +57,7 @@ const REPRESENTATIVE = [
   // does not, which is exactly why the contrast defect in .man-table th (fixed in fabf332) reached
   // production on manuals/start-here.html while every representative page passed. Added 2026-10-10.
   'manuals/power-and-electrical.html',
-  'tools/weight-calculator.html', 'about.html',
+  'tools/weight-calculator.html', 'tools/food-storage.html', 'about.html',
   // A manuals SECTION page carries the .no-body + .man-table template whose header threw the
   // start-here contrast defect (4.13:1). The hub alone cannot catch it: manuals/index.html has no
   // table. Name the template that actually regressed, so the gate closes the class. (W13.)

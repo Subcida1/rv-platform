@@ -47,6 +47,7 @@ const ROOT = path.resolve(__dirname, '..');
  * that changes on every rebuild, so the exemption is the pattern, not one filename. */
 const NOT_EXECUTED = new Set([
   /^assets\/towsafe\/hosted-[\w-]+\.js$/,
+  /^assets\/food-storage\/hosted-[\w-]+\.js$/,
 ]);
 
 /* The globals each script captures at parse time, and what must already exist.

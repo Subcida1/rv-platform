@@ -1420,7 +1420,7 @@ function applyMode(mode) {
     reason to have. */
  if (!root || typeof root.setAttribute !== 'function') { return; }
  root.setAttribute('data-mode', mode);
- var mounts = document.querySelectorAll('#towsafe-app');
+ var mounts = document.querySelectorAll('#towsafe-app, #food-storage-app');
  for (var i = 0; i < mounts.length; i++) {
   if (mode === 'dark') { mounts[i].classList.add('dark'); }
   else { mounts[i].classList.remove('dark'); }
@@ -1545,12 +1545,18 @@ function initTheme() {
 
  /* The calculator mounts after this script runs, so re-apply when it appears
     and whenever storage changes in another tab. */
- var mounts = document.querySelectorAll('#towsafe-app');
+ var mounts = document.querySelectorAll('#towsafe-app, #food-storage-app');
  if (mounts.length) {
   applyMode(currentMode());
- } else if (document.getElementById('towsafe-app') && typeof MutationObserver === 'function') {
-  var obs = new MutationObserver(function () { applyMode(currentMode()); obs.disconnect(); });
-  obs.observe(document.getElementById('towsafe-app'), { childList: true });
+ } else {
+  var mountIds = ['towsafe-app', 'food-storage-app'];
+  for (var m = 0; m < mountIds.length; m++) {
+   var node = document.getElementById(mountIds[m]);
+   if (node && typeof MutationObserver === 'function') {
+    var obs = new MutationObserver(function () { applyMode(currentMode()); obs.disconnect(); });
+    obs.observe(node, { childList: true });
+   }
+  }
  }
  if (typeof window.addEventListener === 'function') {
   window.addEventListener('storage', function (ev) {
