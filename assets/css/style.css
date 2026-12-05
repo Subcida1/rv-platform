@@ -2662,7 +2662,32 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .ldg-s{width:100%;min-height:40px;padding:6px 8px;border:1px solid var(--border-2);border-radius:8px;font:inherit;font-size: var(--fs-md);color:var(--text);background:var(--surface);cursor:pointer}
 .ldg-wh{font-size: var(--fs-md);color:var(--text-2);text-align:right;white-space:nowrap}
 .ldg-edit{display:flex;align-items:center;gap:8px;font-size: var(--fs-sm);color:var(--text);font-weight:700;cursor:pointer;margin:6px 0 4px}
-.ldg-v{grid-column:1/-1;display:flex;align-items:center;gap:8px;margin-top:4px;font-size: var(--fs-xs);color:var(--text-3);font-weight:400}
+/* The helper line under the own row's name (2026-12-05). Rides in the name cell like .ldg-n small, so it
+   stays attached to the row it explains rather than floating as a full-width note. */
+.ldg-n .ldg-helper{display:block;font-size: var(--fs-xs);color:var(--text-3);line-height:1.5;font-weight:400;margin-top:2px}
+/* THE PER-ROW 12 V SWITCH AND ITS RESULT (2026-12-05). The old design put a single "120 V, through an
+   inverter" checkbox on the free-form row only, which taught the reader no pattern and gave the named
+   120 V rows no way to say "mine is really 12 V". Now every wall-outlet row carries its own switch, and
+   the row states its own result underneath. Collapsed until the row has hours: below that there is no
+   number to change, so a live switch would be a control whose effect the reader cannot see. */
+.ldg-sub{grid-column:1/-1;margin:0 0 2px}
+.ldg-sub-in{max-height:0;overflow:hidden;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;gap:6px 12px;font-size: var(--fs-xs);color:var(--text-3);transition:max-height .18s ease}
+.ldg-sub.is-open .ldg-sub-in{max-height:4em;margin-top:2px}
+.ldg-subnote{font-weight:600;color:var(--text-2)}
+.ldg-subnote.ldg-incl{margin:4px 0 0;font-weight:600;color:var(--text-2)}
+/* nowrap: the switch's own label ("Television: Runs on 12 V") must never break across lines. Measured
+   without it at 1280: the 196px label wrapped to 70px tall and the box floated right of the note. */
+.ldg-sw{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;white-space:nowrap;font-weight:400;cursor:pointer}
+.ldg-hint{grid-column:1/-1;margin:2px 0 4px;font-size: var(--fs-xs);color:var(--text-3);line-height:1.55}
+/* One flash on the number the reader's own tap changed, so the effect lands where they acted. The colour
+   lives here, not in the script: a hex in a script is a colour a rebrand misses. Off under reduced
+   motion (the script also checks, this is the belt-and-braces). */
+@keyframes ldg-flash{0%{color:var(--tint-ink)}100%{color:inherit}}
+.ldg-flash{animation:ldg-flash .5s ease-out}
+@media(prefers-reduced-motion:reduce){.ldg-flash{animation:none}.ldg-sub-in{transition:none}}
+/* Screen-reader-only text: the live region the list announces through. Standard clip-rect hiding, not
+   display:none (a hidden node is not announced) and not visibility:hidden (same). */
+.sr-status{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 /* The two checkbox size resets live BELOW .field input, in the .check-field input group - see the note
    there. Declared here they lost the specificity tie to .field input and became stretched boxes. */
 .ldg-totals{margin-top:10px;border-top:1px solid var(--border);padding-top:8px}
@@ -2681,6 +2706,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
   .ldg-wcell{margin-bottom:2px}
   .ldg-s{max-width:230px}
   .ldg-g{margin-top:16px}
+  .ldg-sub-in{gap:4px 10px}
   .ldg-line{font-size: var(--fs-xs)}
 }
 .fld .hint, .field .hint{display:block;font-size: var(--fs-xs);color:var(--text-3);line-height:1.55;margin-top:4px}
@@ -2764,7 +2790,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    ABOVE .field input, and a specificity tie breaks on order, so a 17x17 rule lost to width:100% plus
    min-height:50px: the boxes rendered 381x50 and 452x50 at 1280 (162x50 and 208x50 at 390), which
    reads as one giant checkmark smeared across the row. A checkbox reset belongs BELOW .field input. */
-.check-field input,.ldg-edit input,.ldg-v input{width:18px;height:18px;min-height:0;margin:0;padding:0;border:0;background:none;box-shadow:none;flex:none;accent-color:var(--c-sky);cursor:pointer}
+.check-field input,.ldg-edit input,input.ldg-subbox{width:18px;height:18px;min-height:0;margin:0;padding:0;border:0;background:none;box-shadow:none;flex:none;accent-color:var(--c-sky);cursor:pointer}
 .check-field input:focus{box-shadow:0 0 0 3px var(--glow)}
 .waste-grid select{border:1px solid var(--border-2);border-radius:8px;padding:6px 8px;min-height:24px;font-size: var(--fs-xs);background:var(--surface);color:var(--text);cursor:pointer}
 /* THE SELECTOR IS .waste-grid AND NOT .waste-box, and that is a repair. On 2026-09-26 the <select>

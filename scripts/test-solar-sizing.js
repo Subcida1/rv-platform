@@ -8,12 +8,13 @@
  * fills the daily watt-hours box the answer reads.
  *
  * This test drives that code path for real. The stub models the pieces readList()
- * touches (the builder's rows, each row's .ldg-w-in / .ldg-s / .ldg-120 / .ldg-wh),
+ * touches (the builder's rows, each row's .ldg-w-in / .ldg-s / .ldg-subbox / .ldg-wh),
  * so a change to the list arithmetic or the row markup fails here.
  *
  * THE INPUTS THAT MUST AGREE (the fact this page owns):
  *   - the 0.77 NREL derate and the 25 percent Battle Born margin;
- *   - the 15 percent inverter loss applied to every 120 V row;
+ *   - the 15 percent inverter loss applied to every 120 V row (a row's src
+ *     is 'inv' unless the reader flips its own switch to 'bat');
  *   - TIME_STEPS and the restricted ALL_DAY_ONLY list for cycling loads.
  */
 'use strict';
@@ -62,7 +63,7 @@ function parseRows(html) {
     const sel = /<select class="ldg-s"[\s\S]*?<\/select>/.exec(block);
     const options = sel ? (sel[0].match(/<option value="([^"]*)"/g) || [])
       .map(o => ({ value: /"([^"]*)"/.exec(o)[1] })) : [];
-    const box = /<input type="checkbox" class="ldg-120"/.test(block);
+    const box = /<input type="checkbox" class="ldg-subbox"/.test(block);
     rows.push({
       getAttribute: k => (k === 'data-i' ? String(idx) : null),
       querySelector(sel) {
@@ -71,7 +72,9 @@ function parseRows(html) {
           value: options[0].value, tagName: 'SELECT',
           options, selectedIndex: 0,
         } : null;
-        if (sel === '.ldg-120') return box ? { checked: false, tagName: 'INPUT' } : null;
+        if (sel === '.ldg-subbox') return box ? { checked: false, tagName: 'INPUT' } : null;
+        if (sel === '.ldg-sub') return box ? { classList: { toggle() {} }, tagName: 'DIV' } : null;
+        if (sel === '.ldg-subnote') return box ? { textContent: '', tagName: 'SPAN' } : null;
         if (sel === '.ldg-wh') return { textContent: '', tagName: 'SPAN' };
         return null;
       },
@@ -124,21 +127,21 @@ check('raw matches Renogy example (~198W)', Math.abs(r.raw - 890 / 4.5) < 1e-9);
 /* THE LIST ARITHMETIC (pure, no DOM). 100 W for 4 h is 400 Wh; a 120 V row
    carries the 15 percent inverter loss; a 12 V row does not. */
 let t = RV.listWh([
-  { watts: 100, hours: 4, v120: false },                       // 400
-  { watts: 50, hours: 2, v120: false },                        // 100
+  { watts: 100, hours: 4, src: 'bat' },                        // 400
+  { watts: 50, hours: 2, src: 'bat' },                         // 100
 ]);
 check('list sum is watts x hours', t.sum === 500);
-check('12 V rows carry no inverter loss', t.loss === 0 && t.total === 500 && !t.v120any);
+check('12 V rows carry no inverter loss', t.loss === 0 && t.total === 500 && t.n === 0);
 
 t = RV.listWh([
-  { watts: 100, hours: 4, v120: true },                        // 400 + 60 loss
-  { watts: 24, hours: 24, v120: false },                       // 576
+  { watts: 100, hours: 4, src: 'inv' },                        // 400 + 60 loss
+  { watts: 24, hours: 24, src: 'bat' },                        // 576
 ]);
 check('120 V rows add the 15 percent inverter loss', Math.abs(t.loss - 60) < 1e-9);
 check('total is the sum plus the loss', Math.abs(t.total - (400 + 576 + 60)) < 1e-9);
-check('v120any flags a 120 V load', t.v120any === true);
+check('n flags how many rows carry the loss', t.n === 1);
 check('inverter row alone is not a 120 V load', RV.listWh([
-  { watts: 20, hours: 24, inverter: true }]).v120any === false);
+  { watts: 20, hours: 24, inverter: true }]).n === 0);
 
 /* THE ANSWER IS THREE LINES (2026-12-02). The page prints the hero number and
    three answers: panels, battery, controller. Everything the rows used to say
@@ -202,8 +205,13 @@ check('a true 12 V television is not a row; the 120 V set is', builderHtml.index
    the typical-watts branch and printed "undefined W". */
 check('the own-appliance row ships a watts box, not "undefined W"', builderHtml.indexOf('Your own appliance') !== -1 && builderHtml.indexOf('undefined') === -1);
 check('  and a name field', builderHtml.indexOf('ldg-name') !== -1);
-check('  and a 120 V opt-in', builderHtml.indexOf('ldg-120') !== -1);
 check('  the empty watts box carries a placeholder for narrow screens', builderHtml.indexOf('placeholder="watts"') !== -1);
+/* THE PER-ROW 12 V SWITCH (2026-12-05). Every wall-outlet row carries its own
+   "Runs on 12 V" switch, replacing the single checkbox that used to sit on the
+   free-form row alone. The old .ldg-120 box is gone from the markup. */
+check('the wall-outlet rows carry their own 12 V switch', builderHtml.indexOf('ldg-subbox') !== -1 && builderHtml.indexOf('Runs on 12 V') !== -1);
+check('the old single 120 V checkbox is gone', builderHtml.indexOf('ldg-120') === -1);
+check('the wall-outlet group teaches the rule once', builderHtml.indexOf('Wall-outlet items (120 V)') !== -1 && builderHtml.indexOf('wastes some as heat') !== -1);
 check('the row list is nameable (rowIndex finds Television)', RV.rowIndex('Television') > 0 && RV.rows().length === 16);
 
 /* The list total path is exercised through the pure helper plus the DOM write:
@@ -230,7 +238,7 @@ check('the row list is nameable (rowIndex finds Television)', RV.rowIndex('Telev
         querySelector(s) {
           if (s === '.ldg-w-in') return { value: '100' };
           if (s === '.ldg-s') return { value: '4' };
-          if (s === '.ldg-120') return null;
+          if (s === '.ldg-subbox') return null;
           if (s === '.ldg-wh') return { textContent: '' };
           return null;
         },
@@ -242,7 +250,7 @@ check('the row list is nameable (rowIndex finds Television)', RV.rowIndex('Telev
   check('the list total fills the daily watt-hours box (100 W x 4 h = 400)', elements['s-wh'].value === '400');
   const totals = elements['s-totals'].innerHTML;
   check('the totals block prints the daily use', totals.indexOf('ldg-day') !== -1 && totals.indexOf('400 Wh') !== -1);
-  check('no 120 V rows means no inverter-loss line', totals.indexOf('Inverter loss') === -1);
+  check('no 120 V rows means no inverter-loss line', totals.indexOf('inverter loss') === -1);
   builder.innerHTML = savedInner;
   Object.defineProperty(builder, 'querySelectorAll', orig);
 })();
@@ -258,7 +266,12 @@ check('the row list is nameable (rowIndex finds Television)', RV.rowIndex('Telev
         getAttribute: () => String(RV.rowIndex('Television')),     // named, not a hard-coded index
         querySelector(s) {
           if (s === '.ldg-s') return { value: '4' };
-          if (s === '.ldg-120') return { checked: true };
+          /* The switch is unchecked, which the engine reads as "still on the
+             inverter" for a row whose src is 'inv'. A checked box would mean
+             the reader told it the set is really 12 V, and the loss drops. */
+          if (s === '.ldg-subbox') return { checked: false };
+          if (s === '.ldg-sub') return { classList: { toggle() {} } };
+          if (s === '.ldg-subnote') return { textContent: '' };
           if (s === '.ldg-wh') return { textContent: '' };
           return null;
         },
@@ -269,8 +282,8 @@ check('the row list is nameable (rowIndex finds Television)', RV.rowIndex('Telev
   elements['s-editw'].checked = false;
   elements['s-editw'].fire('change');
   const totals = elements['s-totals'].innerHTML;
-  check('a 120 V row prints the inverter-loss line', totals.indexOf('Inverter loss') !== -1);
-  check('  the loss is about 15 percent of the 120 V watt-hours', totals.indexOf('15 percent') !== -1);
+  check('a 120 V row prints the inverter-loss line', totals.indexOf('inverter loss') !== -1);
+  check('  the loss line names the count of items', totals.indexOf('from 1 item') !== -1);
   // 100 W x 4 h = 400, loss 60, total 460
   check('  the daily use carries the loss (460 Wh)', totals.indexOf('460 Wh') !== -1);
 })();

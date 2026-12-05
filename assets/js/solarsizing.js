@@ -85,15 +85,19 @@
     round figure, not a published one, and the page says "about" for that reason. The inverter's own
     idle draw is a row the reader types, because no single sourced figure covers every inverter. */
  var INVERTER_LOSS = 0.15;
+ var INVERTER_HINT = 'Your inverter uses power just by being on. Enter its idle watts and the hours it stays on, or switch it off when nothing is plugged in.';
  var TIME_STEPS = [
    ['Not used', 0], ['15 minutes', 0.25], ['30 minutes', 0.5], ['1 hour', 1], ['2 hours', 2],
    ['3 hours', 3], ['4 hours', 4], ['6 hours', 6], ['8 hours', 8], ['12 hours', 12], ['All day', 24]
  ];
  var ALL_DAY_ONLY = [['Not used', 0], ['All day', 24]];   // fridge and inverter rows
- /* One object per list item: g = a full-width group subhead (note = a line under it), n = the row's
-    name, w = typical running watts (null = the reader types them), wl = how the watts print when they
-    are not a plain number, s = the small line under the name, h = a restricted time list, v120 = runs
-    through the inverter so the loss applies, inverter = the inverter's own draw, own = the blank row. */
+ /* One object per list item: g = a full-width group subhead (exp = the explainer under it, hint = the
+    line after that, note = a line further down), n = the row's name, w = typical running watts
+    (null = the reader types them), wl = how the watts print when they are not a plain number, s = the
+    small line under the name, h = a restricted time list, inverter = the inverter's own draw, own =
+    the blank row, helper = a static line under the own row's name, and src on a switchable row = where
+    that row's power comes from: 'inv' (it goes through the inverter, so the loss applies) or 'bat'
+    (12 V, straight off the battery, no loss). */
  var ROWS = [
    { g: '12 V, runs straight off the battery' },
    { n: 'LED lights (a few)', w: 30 },
@@ -107,15 +111,18 @@
      s: '60 W while the compressor runs, which is about 40 percent of the day.' },
    { n: 'Propane or 3-way fridge', w: 18, wl: 'up to 18 W', h: ALL_DAY_ONLY,
      s: 'No compressor. 12 V is used only for the controls and fans.' },
-   { g: '120 V, runs through the inverter' },
-   { n: 'Television', w: 100, v120: true,
-     s: 'Most RV televisions are 120 V. Cummins lists 43 to 600 W. A true 12 V set is the exception: add it under Your own appliance and leave the 120 V box unticked.' },
-   { n: 'Laptop charger', w: 65, v120: true },
-   { n: 'Microwave', w: 1200, v120: true },
-   { n: 'Coffee maker', w: 1200, v120: true },
+   { g: 'Wall-outlet items (120 V), run through the inverter',
+     exp: 'An inverter turns battery power into the 120 V power your outlets use, and wastes some as heat. We add 15% to each item here to cover that.',
+     hint: 'Is one of these really 12 V? Choose its hours, then flip its switch.' },
+   { n: 'Television', w: 100, src: 'inv',
+     s: 'Most RV televisions are 120 V. Cummins lists 43 to 600 W. A true 12 V set is the exception: add it under Your own appliance and flip its switch once you have.' },
+   { n: 'Laptop charger', w: 65, src: 'inv' },
+   { n: 'Microwave', w: 1200, src: 'inv' },
+   { n: 'Coffee maker', w: 1200, src: 'inv' },
    { n: 'Inverter left switched on', w: null, inverter: true, h: ALL_DAY_ONLY,
      s: 'An inverter draws power even with nothing plugged in. Type its no-load or standby watts from its spec sheet.' },
-   { n: 'Your own appliance', own: true }
+   { n: 'Your own appliance', own: true, src: 'inv',
+     helper: 'We assume a wall-outlet (120 V) item and add 15% for the inverter. If yours runs on 12 V, use the 12 V switch that appears once you add hours.' }
  ];
 
  function $(id) { return document.getElementById(id); }
@@ -257,20 +264,37 @@
  var builder = $('s-builder');
  var editBox = $('s-editw');
 
+ /* ONE function decides every number the list shows, so the cell, the line under it and the totals can
+    never disagree. The loss comes from the ROUNDED base on purpose: the reader multiplies watts x
+    hours, sees that figure, adds the loss the row prints, and gets the cell exactly. */
+ function calc(r) {
+   var base = Math.round((Number(r.watts) || 0) * (Number(r.hours) || 0));
+   var loss = (r.src === 'inv') ? Math.round(base * INVERTER_LOSS) : 0;
+   return { base: base, loss: loss, total: base + loss };
+ }
+
  /* Hours and watts in, the day's watt-hours out. Pure arithmetic, so the test can check the list
     (including the inverter loss) without a DOM. */
  function listWh(entries) {
-   var sum = 0, v120 = 0, v120any = false, inverterOn = false;
+   var sum = 0, loss = 0, n = 0, inverterOn = false;
    for (var i = 0; i < entries.length; i++) {
      var e = entries[i];
      if (!(e.hours > 0) || !(e.watts > 0)) continue;
-     var wh = e.watts * e.hours;
-     sum += wh;
-     if (e.v120) { v120 += wh; v120any = true; }
+     var c = calc(e);
+     sum += c.base;
+     loss += c.loss;
+     if (c.loss > 0) n++;
      if (e.inverter) inverterOn = true;
    }
-   var loss = v120 * INVERTER_LOSS;
-   return { sum: sum, v120: v120, loss: loss, total: sum + loss, v120any: v120any, inverterOn: inverterOn };
+   return { sum: sum, loss: loss, total: sum + loss, n: n, inverterOn: inverterOn };
+ }
+
+ /* The sub-row's one sentence, from the row's own numbers. It never restates the rule: the explainer
+    at the group head teaches the rule once, and this line only reports the result. */
+ function subNote(c, src) {
+   if (src === 'bat') return 'No inverter loss';
+   if (c.loss > 0) return 'Includes ' + c.loss.toLocaleString('en-US') + ' Wh inverter loss';
+   return 'Includes under 1 Wh inverter loss';
  }
 
  function timeSelect(r) {
@@ -290,6 +314,8 @@
      var r = ROWS[i];
      if (r.g) {
        h += '<div class="ldg-g">' + esc(r.g) + '</div>';
+       if (r.exp) h += '<p class="ldg-note">' + esc(r.exp) + '</p>';
+       if (r.hint) h += '<p class="ldg-note">' + esc(r.hint) + '</p>';
        if (r.note) h += '<p class="ldg-note">' + esc(r.note) + '</p>';
        continue;
      }
@@ -307,60 +333,121 @@
      h += '<div class="ldg-row" data-i="' + i + '">' +
        '<span class="ldg-n">' + esc(r.n) +
        (r.own ? '<input class="ldg-name" type="text" placeholder="Name" aria-label="Name of your appliance">' : '') +
-       (r.s ? '<small>' + esc(r.s) + '</small>' : '') + '</span>' +
+       (r.s ? '<small>' + esc(r.s) + '</small>' : '') +
+       (r.helper ? '<small class="ldg-helper">' + esc(r.helper) + '</small>' : '') + '</span>' +
        '<span class="ldg-wcell">' + cell + '</span>' + timeSelect(r) +
        '<span class="ldg-wh">0 Wh</span>' +
-       (r.own ? '<label class="ldg-v"><input type="checkbox" class="ldg-120"> 120 V, through an inverter</label>' : '') +
+       (r.src ? '<div class="ldg-sub"><div class="ldg-sub-in">' +
+         '<span class="ldg-subnote"></span>' +
+         '<label class="ldg-sw"><span class="ldg-vh">' + esc(r.n) + ': </span>' +
+         '<input type="checkbox" class="ldg-subbox"> Runs on 12 V</label>' +
+         '</div></div>' : '') +
+       (r.inverter ? '<p class="ldg-hint" hidden></p>' : '') +
        '</div>';
    }
    builder.innerHTML = h;
  }
 
+ /* One flash, on the number that changed, so the reader can see what their own tap did. The color
+    lives in the stylesheet's keyframes, not here: a hex in a script is a color a rebrand misses. */
+ function flash(el) {
+   if (!el || !el.classList) return;
+   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+   el.classList.remove('ldg-flash');
+   void el.offsetWidth;
+   el.classList.add('ldg-flash');
+ }
+
+ function announce(msg) {
+   var el = $('sr-status');
+   if (el) el.textContent = msg;
+ }
+
  /* Read the rows back out of the DOM. Hours are the select's own value, watts are either the typical
-    figure or the reader's own number when editing is on. */
+    figure or the reader's own number when editing is on, and the switch is the reader's own statement
+    about where the row's power comes from. Every figure the list shows comes from calc() on the way
+    through, so the cell, the line under it and the totals cannot disagree. */
  function readList() {
    var entries = [], rowsEls = builder.querySelectorAll('.ldg-row');
    for (var j = 0; j < rowsEls.length; j++) {
      var row = rowsEls[j];
-     var r = ROWS[parseInt(row.getAttribute('data-i'), 10)] || {};
+     var idx = parseInt(row.getAttribute('data-i'), 10);
+     var r = ROWS[idx] || {};
      var wIn = row.querySelector('.ldg-w-in');
      var watts = wIn ? parseFloat(String(wIn.value).replace(/[^0-9.]/g, '')) : r.w;
      var sel = row.querySelector('.ldg-s');
      var hours = sel ? parseFloat(sel.value) : 0;
-     var box = row.querySelector('.ldg-120');
-     entries.push({
-       watts: watts,
-       hours: hours,
-       v120: !!r.v120 || !!(box && box.checked),
-       inverter: !!r.inverter
-     });
+     /* Unchecked, the switch's default, means the inverter. Only a row that carries src can be
+        switched at all, so a 12 V row's answer cannot be changed by accident. */
+     var box = row.querySelector('.ldg-subbox');
+     var src = r.src ? ((box && box.checked) ? 'bat' : 'inv') : undefined;
+     var c = calc({ watts: watts, hours: hours, src: src });
+     entries.push({ i: idx, watts: watts, hours: hours, src: src, inverter: !!r.inverter });
+
      var whCell = row.querySelector('.ldg-wh');
      if (whCell) {
-       whCell.textContent = (!isNaN(watts) && watts > 0 && hours > 0 ? Math.round(watts * hours) : 0) + ' Wh';
+       var txt = c.base > 0 ? c.total.toLocaleString('en-US') + ' Wh' : '0 Wh';
+       if (whCell.textContent !== txt) flash(whCell);
+       whCell.textContent = txt;
+       if (whCell.setAttribute) {
+         whCell.setAttribute('aria-label', c.base > 0
+           ? c.total + ' Wh a day' + (c.loss > 0 ? ', including ' + c.loss + ' Wh inverter loss' : '')
+           : 'Nothing picked yet');
+       }
+     }
+
+     /* The sub-row appears only once the row has a number. Below that there is no line to read and no
+        tap that could produce a visible result, which is the defect this replaced. Its switch keeps
+        whatever the reader set even while the sub-row is hidden. */
+     var sub = row.querySelector('.ldg-sub');
+     if (sub && sub.classList) {
+       sub.classList.toggle('is-open', !!r.src && c.base > 0);
+       var note = row.querySelector('.ldg-subnote');
+       if (note) note.textContent = subNote(c, src);
      }
    }
    return entries;
  }
 
+ var lastDayWh = null;   // so the flash fires on a CHANGE, never on the first render
+
  function builderUpdate() {
    if (!builder) return;
-   var t = listWh(readList());
+   var entries = readList();
+   var t = listWh(entries);
    var tot = $('s-totals');
    if (tot) {
-     var h = '<div class="ldg-line"><span>Appliances added up</span><b>' + Math.round(t.sum).toLocaleString('en-US') + ' Wh</b></div>';
-     if (t.v120any) {
-       h += '<div class="ldg-line"><span>Inverter loss on 120 V items, about ' + Math.round(INVERTER_LOSS * 100) +
-         ' percent</span><b>' + Math.round(t.loss).toLocaleString('en-US') + ' Wh</b></div>';
-     }
-     h += '<div class="ldg-line ldg-day"><span>Your daily use</span><b>' + Math.round(t.total).toLocaleString('en-US') + ' Wh</b></div>';
-     if (t.v120any && !t.inverterOn) {
-       h += '<p class="note-sm">You are running 120 V items. If the inverter stays on, add its idle draw above, or switch it off when you are not using it.</p>';
+     var h = '<div class="ldg-line ldg-day"><span>Your daily use</span><b>' +
+       Math.round(t.total).toLocaleString('en-US') + ' Wh</b></div>';
+     /* The same sentence the rows carry, summed up. The reader has already met "Includes" beside a
+        row's own number, so the totals line reads as that idea added up rather than new vocabulary.
+        Hidden at zero: a "0 Wh" line is a line about nothing. */
+     if (t.loss > 0) {
+       h += '<p class="ldg-subnote ldg-incl">Includes ' + Math.round(t.loss).toLocaleString('en-US') +
+         ' Wh inverter loss from ' + t.n + (t.n === 1 ? ' item' : ' items') + '</p>';
      }
      tot.innerHTML = h;
+     var dayEl = tot.querySelector ? tot.querySelector('.ldg-day b') : null;
+     if (dayEl && lastDayWh !== null && lastDayWh !== t.total) flash(dayEl);
+     /* Sighted readers see the flash on the total; assistive tech hears the same change spoken,
+        so the list is not a silent control for a screen-reader user. */
+     if (lastDayWh !== null && lastDayWh !== t.total) {
+       announce('Daily use ' + Math.round(t.total).toLocaleString('en-US') + ' watt-hours');
+     }
+     lastDayWh = t.total;
+   }
+   /* The inverter's own idle draw is the one thing the list cannot see, so the line that asks for it
+      sits on that row and appears only when there is a loss for it to cover. */
+   var hintEl = builder.querySelector ? builder.querySelector('.ldg-hint') : null;
+   if (hintEl) {
+     var want = t.loss > 0 && !t.inverterOn;
+     hintEl.hidden = !want;
+     hintEl.textContent = want ? INVERTER_HINT : '';
    }
    var whEl = $('s-wh');
    if (whEl) whEl.value = t.total > 0 ? String(Math.round(t.total)) : '';
    update();
+   return { t: t, entries: entries };
  }
 
  /* Two ways in, one at a time. Only the chosen mode feeds the answer, which is what stops the list and
