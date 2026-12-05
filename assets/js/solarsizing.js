@@ -133,17 +133,17 @@
    { n: 'Propane or 3-way fridge', w: 18, wl: 'up to 18 W', h: ALL_DAY_ONLY,
      s: 'No compressor. 12 V is used only for the controls and fans.' },
    { g: 'Wall-outlet items (120 V), run through the inverter',
-     exp: 'An inverter turns battery power into the 120 V power your outlets use, and wastes some as heat. We add 15% to each item here to cover that.',
-     hint: 'Is one of these really 12 V? Choose its hours, then flip its switch.' },
+     exp: 'An inverter turns battery power into the 120 V power your outlets use, and wastes some as heat. We add 15 percent to each item here to cover that.',
+     hint: 'If one of these runs on 12 V instead of a wall outlet, pick its time per day, then tick "Runs on 12 V" on that row. That drops the 15 percent inverter loss.' },
    { n: 'Television', w: 100, src: 'inv',
-     s: 'Most RV televisions are 120 V. Cummins lists 43 to 600 W. A true 12 V set is the exception: add it under Your own appliance and flip its switch once you have.' },
+     s: 'Most RV televisions are 120 V. Cummins lists 43 to 600 W. A true 12 V set draws less than that, so add it under Your own appliance and tick "Runs on 12 V" there.' },
    { n: 'Laptop charger', w: 65, src: 'inv' },
    { n: 'Microwave', w: 1200, src: 'inv' },
    { n: 'Coffee maker', w: 1200, src: 'inv' },
    { n: 'Inverter left switched on', w: null, inverter: true, h: ALL_DAY_ONLY,
      s: 'An inverter draws power even with nothing plugged in. Type its no-load or standby watts from its spec sheet.' },
    { n: 'Your own appliance', own: true, src: 'inv',
-     helper: 'We assume a wall-outlet (120 V) item and add 15% for the inverter. If yours runs on 12 V, use the 12 V switch that appears once you add hours.' }
+     helper: 'We treat this as a wall-outlet (120 V) item and add 15 percent for the inverter. If it runs on 12 V, pick its time per day, then tick "Runs on 12 V" that appears below.' }
  ];
 
  function $(id) { return document.getElementById(id); }
