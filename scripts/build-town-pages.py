@@ -45,6 +45,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import site_constants as C  # noqa: E402
+import listing_row  # noqa: E402  the ONE row renderer shared with build-listings.py
 from place_names import canonical  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -168,35 +169,20 @@ def towns_of(state):
     return got
 
 
-def rep(row, st):
-    """One row, in the SAME markup the state page uses.
+def rep(row, st, town=None):
+    """One row for a town page, via the ONE shared row renderer.
 
-    Deliberately the same classes, so the town page cannot drift into a second visual
-    language, and the click counter's hooks are identical, so a call made from a town
-    page is counted the same way. The town column is dropped: on this page every row is
-    in the town named in the heading, so repeating it would be furniture.
+    This used to be a second hand-written copy of the state page's row markup, which is how
+    the town family once shipped 5,312 tel-non-breaking errors the state pages never had. It
+    now calls listing_row.row_html, so the two families cannot drift again. `is_local` is true
+    when the listing is based in the page's own town.
     """
-    bits = []
-    if row.get("r"):
-        bits.append('<span class="finder-flag roadside">Roadside and stuck</span>')
-    elif row.get("e"):
-        bits.append('<span class="finder-flag">Emergency mobile repair</span>')
-    flags = ('<span class="finder-region-flags">%s</span>' % "".join(bits)) if bits else \
-        '<span class="finder-region-flags"></span>'
-    attrs = 'data-lk="%s" data-lk-st="%s"' % (esc(row["n"]), esc(st))
-    name = ('<a href="%s" target="_blank" rel="noopener" %s data-lk-kind="site">%s</a>'
-            % (esc(row["u"]), attrs, esc(row["n"]))) if row.get("u") else esc(row["n"])
-    tel = re.sub(r"[^0-9+]", "", row["p"])
-    spec = ('<span class="finder-region-spec">%s</span>' % esc(row["spec"])) if row.get("spec") else ""
-    return ('<li class="finder-region-row">'
-            '<span class="finder-region-name">%s</span>'
-            '<span class="finder-region-town">%s</span>'
-            '<span class="finder-region-type">%s</span>'
-            '%s'
-            '<a class="finder-region-call" href="tel:%s" %s data-lk-kind="tel">%s</a>'
-            '%s'
-            '</li>' % (name, esc(row["c"]), TYPE_LABEL[row["t"]], flags, esc(tel),
-                       attrs, esc(row["p"]).replace("-", "&#8209;").replace(" ", "&nbsp;"), spec))
+    is_local = bool(town) and slug_of(row.get("base") or "") == slug_of(town)
+    return listing_row.row_html(
+        row, st,
+        type_label=TYPE_LABEL[row["t"]],
+        tags_html=listing_row.tags_html_for(row, local=is_local, town=town),
+        local=is_local)
 
 
 def lede(rows, town, state_name):
@@ -296,16 +282,37 @@ def build_page(slug, st, town, label, rows, state_name, neigh, coords, st_town_c
         sys.exit("FAIL  no description tail fits %s, %s at %d chars"
                  % (label, state_name, len(desc)))
 
+    # LOCALITY GROUPING (2026-12-05). The businesses BASED in this town are the ones a reader
+    # most wants, so they lead the page in their own labelled group; the rest, which only
+    # name this town among the places they cover, follow under the original heading. A group
+    # that would be empty is not rendered at all (no "Based in X" heading on a town with no
+    # local business), which is why this branches three ways rather than always printing two.
+    local_rows = [r for r in rows if slug_of(r.get("base") or "") == tslug]
+    other_rows = [r for r in rows if slug_of(r.get("base") or "") != tslug]
     body = ['<div class="wrap">',
             '<p class="crumbs"><a href="/directory/%s">%s</a> . %s</p>' % (slug, esc(state_name), esc(label)),
             '<h1 class="sp-14">RV repair in %s, %s</h1>' % (esc(label), esc(state_name)),
             '<p class="lede wide">%s</p>' % lede(rows, label, state_name),
-            '<div class="finder-regions sp-34">',
-            '<h2 class="finder-region-h sp-44">RV repair businesses covering %s</h2>' % esc(label),
-            '<ul class="finder-region-list">']
-    for r in rows:
-        body.append(rep(r, st))
-    body += ["</ul>", "</div>"]
+            '<div class="finder-regions sp-34">']
+    if local_rows and other_rows:
+        body.append('<section class="finder-group finder-group-local">')
+        body.append('<h2 class="finder-region-h sp-44">Based in %s</h2>' % esc(label))
+        body.append('<ul class="finder-region-list">')
+        for r in local_rows:
+            body.append(rep(r, st, label))
+        body += ["</ul>", "</section>"]
+        body.append('<h2 class="finder-region-h sp-44">Based elsewhere, covering %s</h2>' % esc(label))
+        body.append('<ul class="finder-region-list">')
+        for r in other_rows:
+            body.append(rep(r, st, label))
+        body += ["</ul>"]
+    else:
+        body.append('<h2 class="finder-region-h sp-44">RV repair businesses covering %s</h2>' % esc(label))
+        body.append('<ul class="finder-region-list">')
+        for r in rows:
+            body.append(rep(r, st, label))
+        body += ["</ul>"]
+    body += ["</div>"]
     if neigh:
         body.append('<h2 class="finder-region-h sp-44">Nearby towns with RV repair</h2>')
         body.append('<p class="sm">Each town keeps its own page, and the distance is '

@@ -88,6 +88,20 @@ step "check-brand-tokens.py: every colour is attached to a token" \
 # could not see, when one coordinate file served three pages.
 step "build-listings.py --check: generated blocks match _data/listings" \
                                                python3 scripts/build-listings.py --check
+# THE BUSINESS ROW HAS ONE WRITER (2026-12-05). The state builder and the town builder each
+# used to hand-write the business `<li>` (name, town, type, flags, call link), and the two
+# copies drifted: the town copy printed the phone a different way on 1,129 rows and once
+# shipped 5,312 tel-non-breaking errors the state pages never had. Both now call
+# scripts/listing_row.py. The property to assert is the BUSINESS row specifically, not the
+# class string: the nearby-towns list legitimately reuses `class="finder-region-row"` for a
+# simpler row (a town link with a distance, no call link, no counter hook). The tell for a
+# business row is `data-lk-kind="site"`, the click-counter hook only a business carries, so
+# that is what may appear in exactly one .py file. The marker finds it; the count is the check.
+step "one row renderer: the business row is emitted from a single .py file" \
+    bash -c 'n=$(grep -rl "data-lk-kind=" scripts --include="*.py" | wc -l); \
+             if [ "$n" -eq 1 ]; then echo "  one writer: $(grep -rl data-lk-kind= scripts --include=*.py)"; \
+             else echo "  data-lk-kind= appears in $n .py files (want 1):"; \
+                  grep -rl "data-lk-kind=" scripts --include="*.py"; exit 1; fi'
 # The state photograph band (2026-10-21): every state page carries its photograph
 # between the intro and the finder, and the alt text is the CREDITS.md record, the
 # same one verify.py gates the hub tiles against.

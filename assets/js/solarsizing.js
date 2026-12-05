@@ -54,7 +54,28 @@
  var SQFT_PER_100W = 5.5;
  var BANK = {
    lifepo4: { usable: 0.80, volts: 12.8, label: 'lithium' },
-   lead:    { usable: 0.50, volts: 12.0, label: 'lead acid' }
+   lead:    { usable: 0.50, volts: 12.0, label: 'lead-acid' },
+   /* "Not sure" is not a chemistry: it sizes the bank as lithium (the smaller, modern default)
+      and shows the lead-acid figure beside it so the reader can compare. */
+   unsure:  { usable: 0.80, volts: 12.8, label: 'lithium' }
+ };
+ /* The controller is sized at the battery's LOWEST voltage, the worst case for its output current,
+    which standard practice does at 12 V for every chemistry (Victron, Renogy). So the controller
+    amps do NOT depend on the chemistry the reader picks: chemistry and days move the bank only. */
+ var CTRL_VOLTS = 12.0;
+ /* The standard MPPT sizes on the shelf. The answer is the smallest one that covers the current the
+    array can push at CTRL_VOLTS; if the draw is past the top of the ladder, round up to the next ten. */
+ var CTRL_LADDER = [10, 20, 30, 40, 50, 60, 80, 100];
+ function ctrlFor(ampsBought) {
+   for (var i = 0; i < CTRL_LADDER.length; i++) {
+     if (CTRL_LADDER[i] >= ampsBought) return CTRL_LADDER[i];
+   }
+   return Math.ceil(ampsBought / 10) * 10;
+ }
+ var CHEM_HINT = {
+   lifepo4: 'Lithium (LiFePO4) gives you about 80% of its rating to use each day. Some makers allow more. This is the safe side.',
+   lead: 'Lead-acid, AGM and gel last longest if you use only about 50% of their rating. You can use more, but they wear out faster.',
+   unsure: 'We show lithium until you choose. Lead-acid is usually cheaper to buy, but you need a bigger bank.'
  };
  /* THE APPLIANCE LIST (rebuilt 2026-12-04). Every cell is read, not typed: the watts come from the
     tables this page cites and the time in use is picked from a list, so no row ships with a guessed
@@ -139,7 +160,24 @@
  function esc(s) {
    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-}
+ }
+
+ /* The battery bank, from one function so the live line under the control and the answer row can
+    never disagree. Wh x days / usable / volts = bank Ah, rounded up to the nearest 10. For the
+    "Not sure" answer we also compute the lead-acid figure, so the reader sees the comparison.
+    Pure: no DOM, so the test can exercise it directly. */
+ function bankFor(wh, days, chem) {
+   var key = BANK[chem] ? chem : 'unsure';
+   var b = BANK[key];
+   var ah = (wh * days) / b.usable / b.volts;
+   ah = Math.ceil(ah / 10) * 10;
+   var lithAh = (wh * days) / BANK.lifepo4.usable / BANK.lifepo4.volts;
+   lithAh = Math.ceil(lithAh / 10) * 10;
+   var leadAh = (wh * days) / BANK.lead.usable / BANK.lead.volts;
+   leadAh = Math.ceil(leadAh / 10) * 10;
+   return { ah: ah, lithAh: lithAh, leadAh: leadAh, label: b.label, usable: b.usable, volts: b.volts,
+     compare: key === 'unsure' };
+ }
 
  function update() {
    var host = $('s-result');
@@ -155,6 +193,8 @@
    if (wh === null || wh <= 0) {
      host.innerHTML = '<div class="w-idle">Enter your daily watt-hours and the panel watts appear here.<br>' +
        '<span>Everything recomputes as you type. No button.</span></div>';
+     var liveIdle = $('s-bank-live');
+     if (liveIdle) liveIdle.innerHTML = '';
      return;
    }
 
@@ -171,14 +211,10 @@
    var panels200 = Math.ceil(margined / PANEL_SIZES[0]);
    var boughtW = panels200 * PANEL_SIZES[0];
    var chemEl = $('s-chem');
-   var chem = chemEl && BANK[chemEl.value] ? chemEl.value : 'lifepo4';
-   var b = BANK[chem];
-   var bankAh = (wh * days) / b.usable / b.volts;
-   var bankAhR = Math.ceil(bankAh / 10) * 10;
-   var ampsBought = Math.ceil(boughtW / b.volts);
-   var ctrlA = 10;
-   [10, 20, 30, 40, 50, 60, 80, 100].forEach(function (a) { if (a >= ampsBought && ctrlA === 10) { ctrlA = a; } });
-   if (ctrlA < ampsBought) { ctrlA = Math.ceil(ampsBought / 10) * 10; }
+   var chem = chemEl && BANK[chemEl.value] ? chemEl.value : 'unsure';
+   var bk = bankFor(wh, days, chem);
+   var ampsBought = Math.ceil(boughtW / CTRL_VOLTS);
+   var ctrlA = ctrlFor(ampsBought);
 
    var rows = '';
    rows += '<div class="w-total"><span>You need about</span><b>' + Math.round(margined).toLocaleString('en-US') +
@@ -190,9 +226,11 @@
      boughtW.toLocaleString('en-US') + ' W total)</span></div>' +
      '<div class="v-val">' + panels200 + ' x 200 W</div></div>';
    rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt">' +
-     '<b>Battery bank</b><span>' + Math.round(bankAhR).toLocaleString('en-US') + ' Ah of ' + b.label +
-     ' (' + days + (days === 1 ? ' day' : ' days') + ' with no sun)</span></div>' +
-     '<div class="v-val">' + Math.round(bankAhR).toLocaleString('en-US') + ' Ah</div></div>';
+     '<b>Battery bank</b><span>' + Math.round(bk.ah).toLocaleString('en-US') + ' Ah of ' + bk.label +
+     ' (' + days + (days === 1 ? ' day' : ' days') + ' with no sun)' +
+     (bk.compare && bk.leadAh > bk.ah ? '. Lead-acid would need about ' + Math.round(bk.leadAh).toLocaleString('en-US') + ' Ah for the same power' : '') +
+     '</span></div>' +
+     '<div class="v-val">' + Math.round(bk.ah).toLocaleString('en-US') + ' Ah</div></div>';
    rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt">' +
      '<b>Charge controller</b><span>MPPT, ' + ctrlA + ' A or bigger</span></div>' +
      '<div class="v-val">' + ctrlA + ' A</div></div>';
@@ -230,9 +268,9 @@
      Math.round(derated) + ' W. Add the 25 percent margin Battle Born recommends: ' +
      Math.round(margined) + ' W. That is the number above.</p>' +
      '<p class="note-sm">Battery: ' + fmt(wh, 0) + ' Wh a day x ' + days + (days === 1 ? ' day' : ' days') +
-     ' / ' + Math.round(b.usable * 100) + '% usable at ' + fmt(b.volts, 1) +
-     ' V = ' + Math.round(bankAhR).toLocaleString('en-US') + ' Ah. Controller: ' + boughtW.toLocaleString('en-US') +
-     ' W of panel / ' + fmt(b.volts, 1) + ' V = ' + ampsBought + ' A, rounded up to ' + ctrlA + ' A.</p>' +
+     ' / ' + Math.round(bk.usable * 100) + '% usable at ' + fmt(bk.volts, 1) +
+     ' V = ' + Math.round(bk.ah).toLocaleString('en-US') + ' Ah. Controller: ' + boughtW.toLocaleString('en-US') +
+     ' W of panel / ' + fmt(CTRL_VOLTS, 1) + ' V = ' + ampsBought + ' A, rounded up to ' + ctrlA + ' A.</p>' +
      (ownPsh !== null && ownPsh > 0 && ownPsh < 4
        ? '<p class="note-sm">You entered your own ' + fmt(ownPsh, 1) + ' peak sun hours; the sun is lower in winter, ' +
          'so this array is sized for the months you camp.</p>' : '') +
@@ -243,6 +281,27 @@
    rows += '<div class="w-disclaimer">A starting point for shopping, not a guarantee. Panels flat on a roof, winter sun, shade, and a battery that is not empty when the sun comes up all move the real figure. The daily watt-hours from your own use, over a week, beat any table.</div>';
 
    host.innerHTML = rows;
+   /* The live line under the battery controls, from the same bankFor() the row uses, so the reader
+      sees the effect where they act without scrolling to the answers. */
+   var live = $('s-bank-live');
+   if (live) {
+     var dayWord = days + (days === 1 ? ' day' : ' days');
+     if (bk.compare) {
+       live.innerHTML = 'Your bank: about ' + Math.round(bk.ah).toLocaleString('en-US') +
+         ' Ah, sized for lithium.' +
+         (bk.leadAh > bk.ah
+           ? ' Lead-acid would need about ' + Math.round(bk.leadAh).toLocaleString('en-US') + ' Ah.'
+           : '');
+     } else if (bk.label === 'lead-acid') {
+       var ratio = bk.leadAh / bk.lithAh;
+       live.innerHTML = 'Your bank: about ' + Math.round(bk.ah).toLocaleString('en-US') + ' Ah of lead-acid for ' +
+         dayWord + ' without sun.' +
+         (ratio >= 1.2 ? ' That is about ' + ratio.toFixed(1) + ' times the lithium size.' : '');
+     } else {
+       live.innerHTML = 'Your bank: about ' + Math.round(bk.ah).toLocaleString('en-US') + ' Ah of ' + bk.label +
+         ' for ' + dayWord + ' without sun.';
+     }
+   }
    if (window.RV && window.RV.track) {
      window.RV.track('tool_result', { tool: 'solar-sizing', page: location.pathname });
    }
@@ -250,10 +309,37 @@
 
  var w = $('s-wh');
  if (w) w.addEventListener('input', update);
- ['s-region', 's-chem', 's-days'].forEach(function (id) {
+ ['s-region'].forEach(function (id) {
    var el = $(id);
    if (el) el.addEventListener('change', update);
  });
+ /* The two battery segmented controls. Each group drives a hidden input (which the math reads) and
+    marks the chosen button. The chemistry group also swaps the hint under it, so the reader gets the
+    one-line explanation for what they picked without leaving the block. */
+ function wireSeg(group, hiddenId, dataKey, onChange) {
+   var host = group;
+   var hidden = $(hiddenId);
+   if (!host || !hidden) return;
+   host.addEventListener('click', function (ev) {
+     var btn = ev.target && ev.target.closest ? ev.target.closest('.seg-opt') : null;
+     if (!btn || !host.contains(btn)) return;
+     var opts = host.querySelectorAll('.seg-opt');
+     for (var i = 0; i < opts.length; i++) {
+       var on = opts[i] === btn;
+       opts[i].className = 'seg-opt' + (on ? ' is-on' : '');
+       opts[i].setAttribute('aria-checked', String(on));
+     }
+     hidden.value = btn.getAttribute(dataKey);
+     if (onChange) onChange(hidden.value);
+     update();
+   });
+ }
+ var chemGroup = $('s-chem-seg');
+ wireSeg(chemGroup, 's-chem', 'data-chem', function (val) {
+   var hint = $('s-chem-hint');
+   if (hint) hint.textContent = CHEM_HINT[val] || CHEM_HINT.unsure;
+ });
+ wireSeg($('s-days-seg'), 's-days', 'data-days');
  var rs = $('s-roof');
  if (rs) rs.addEventListener('input', update);
 
@@ -498,8 +584,12 @@ window.RVSolarSizing = {
    DERATE: DERATE,
    MARGIN: MARGIN,
    INVERTER_LOSS: INVERTER_LOSS,
+   CTRL_VOLTS: CTRL_VOLTS,
+   ctrlFor: ctrlFor,
    PANEL_SIZES: PANEL_SIZES,
+   BANK: BANK,
    fit: fit,
+   bankFor: bankFor,
    listWh: listWh,
    /* The list the page renders, in order, so the test can name a row instead of
       hard-coding its index: reordering ROWS must not silently re-point a check. */

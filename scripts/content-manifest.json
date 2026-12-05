@@ -1413,9 +1413,9 @@
     "claims": []
   },
   "tools/solar-sizing.html": {
-    "hash": "ce7da41b0d819843",
+    "hash": "7b043dcbfbe79d40",
     "status": "verified",
-    "verified_by": "Appliance-list rebuild 2026-12-04: rows read typical watts from the cited tables with a Time-per-day select and a live Wh total that fills the daily watt-hours box; two-mode input; 15 percent inverter loss on 120 V rows. Independent fresh-context review passed (test 60/0, negative-tested, axe 0 violations, live DOM at desktop and 390px).",
+    "verified_by": "Battery-bank control rebuild 2026-12-05 (final): 'Battery chemistry' select replaced by a 3-button segmented group (Lithium / Lead-acid / Not sure, default Not sure) with a live bank line under it, so the control's effect shows where the reader acts; days rebuilt as segmented buttons; helper states these size the bank only. Controller sized at 12.0 V for every chemistry (CTRL_VOLTS), so chemistry and days move the bank only. Fresh-context review passed (test 81/0, page-scripts 1104 pages, live DOM at 390px, seg control drives the hidden input, controller stays 80 A across chemistries). Review found and I fixed: a controller-ladder boundary bug (now ctrlFor(), boundary-tested at 5/10/17/101 A); the lead/lithium 'times bigger' line now computed, not hardcoded; and both the lead comparison and the 'times bigger' line stay quiet at tiny inputs where both banks round to the same 10 Ah. Sources re-confirmed: Renogy and Battle Born for the 80/50 split; AGM and flooded share 50% (Ask The RV Engineer).",
     "verified_at": "2026-12-04",
     "sources": [],
     "spec": null,

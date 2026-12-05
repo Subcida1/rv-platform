@@ -156,6 +156,13 @@ const DECLARED = [
   // page body, this sits in a centred control block. The gate caught it as UNDECLARED, which is
   // what it is for: an undeclared flex row is an alignment nobody decided.
   { selector: 'div.parts-syschips',                align: 'center', why: 'parts index system filter chips, centred under the search line (added 2026-11-14)' },
+  // Declared 2026-12-05 with the directory row tag chips. LEFT, because the chips sit in a
+  // full-width grid row directly under the business name and phone, on the same left axis as
+  // the name column above them; centring would strand a lone chip mid-row under a left-aligned
+  // name. Same reasoning as div.t-filters (a scanned rail inside a page body), not the centred
+  // picker rows. The gate caught it UNDECLARED on its own, which is the point: an undeclared
+  // flex row is an alignment nobody decided.
+  { selector: 'span.finder-region-tags',           align: 'left',   why: 'directory listing business-tag chips, left under the name (added 2026-12-05)' },
 ];
 
 const HTTP = await freePort();

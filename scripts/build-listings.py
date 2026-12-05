@@ -37,6 +37,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import site_constants as C  # noqa: E402
+import listing_row as _lr  # noqa: E402  the ONE row renderer shared with build-town-pages.py
 from place_names import canonical  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -745,57 +746,17 @@ def regions_text(data, slug):
         out.append('<h2 class="finder-region-h sp-44">%s</h2>' % esc(region["label"]))
         out.append('<ul class="finder-region-list">')
         for r in rows:
-            bits = []
-            if r.get("r"):
-                bits.append('<span class="finder-flag roadside">Roadside and stuck</span>')
-            elif r.get("e"):
-                bits.append('<span class="finder-flag">Emergency mobile repair</span>')
-            # wrapped, so the row grid has a fixed number of children however many
-            # flags a listing carries
-            flags = ('<span class="finder-region-flags">%s</span>' % "".join(bits)) if bits else \
-                '<span class="finder-region-flags"></span>'
-            # THE SPEC IS NOT A FLAG, AND PUTTING IT IN THE FLAG COLUMN SQUEEZED NAMES TO ZERO.
-            # A spec is a full sentence ("Located in the eastern Upper Peninsula May through
-            # October annually; ..."), and the flags column is an `auto` grid track. Because
-            # display:grid is on the <li>, every row computes its own tracks -- so a long spec
-            # made that one row's flag track ~800px, the `minmax(0,1.5fr)` name track was
-            # allowed to shrink to nothing, and the name overflowed on top of the type column.
-            # It gets its own element and its own full-width line (grid-column:1/-1).
-            spec = ('<span class="finder-region-spec">%s</span>' % esc(r["spec"])) if r.get("spec") else ""
-            # THE CLICK COUNTER'S HOOK IS ON THE TWO LINKS THAT LEAVE THE PAGE, and it
-            # carries the listing's NAME and its STATE, never a pre-built key. The
-            # Worker slugs both and builds `<state>:<slugged name>` itself, so the
-            # client cannot name a row that is not the one clicked, and a visitor who
-            # edits the attribute in devtools changes nothing but their own request.
-            # `data-lk-kind` says which of the two counters to bump; the Worker refuses
-            # any other kind rather than storing it.
-            #
-            # The slug rule lives in two places (slug() in workers/counter.js and
-            # counter_proof.py) because Python and JavaScript cannot share one
-            # function. It is pinned from the outside instead: counter_proof.py
-            # asserts the rule over all 2,026 real listings and requires 2,026
-            # distinct keys with 0 collisions, so a divergence is a failed check
-            # rather than two businesses quietly sharing a counter.
-            #
-            # NO NUMBER IS RENDERED HERE. The page carries the hook; the count lives in
-            # D1 and is read on the owner's own page. Printing a figure in public HTML
-            # would be a claim about a business that anyone could scrape, which is the
-            # shape of evidence-production the revenue doctrine rules out.
-            attrs = 'data-lk="%s" data-lk-st="%s"' % (esc(r["n"]), esc(data["state"]))
-            name = ('<a href="%s" target="_blank" rel="noopener" %s data-lk-kind="site">%s</a>'
-                    % (esc(r["u"]), attrs, esc(r["n"]))
-                    if r.get("u") else esc(r["n"]))
-            tel = re.sub(r"[^0-9+]", "", r["p"])
-            out.append(
-                '<li class="finder-region-row">'
-                '<span class="finder-region-name">%s</span>'
-                '<span class="finder-region-town">%s</span>'
-                '<span class="finder-region-type">%s</span>'
-                '%s'
-                '<a class="finder-region-call" href="tel:%s" %s data-lk-kind="tel">%s</a>'
-                '%s'
-                '</li>' % (name, esc(r["c"]), TYPE_LABEL[r["t"]], flags, esc(tel),
-                           attrs, tel_text(r["p"]), spec))
+            # ONE ROW RENDERER (2026-12-05). This loop used to hand-write the row markup and
+            # its own boolean-flag assembly; it now calls listing_row.row_html, the same
+            # function the town pages use, so the two families cannot drift (they had drifted:
+            # 1,129 rows printed the phone two different ways across the two families). The
+            # spec line gains the first sentence of the listing's narrative, and the chips
+            # line carries the listing's own tags. State pages show no "Based in" pill: every
+            # row's town column already says where the business is based.
+            out.append(_lr.row_html(
+                r, data["state"],
+                type_label=TYPE_LABEL[r["t"]],
+                tags_html=_lr.tags_html_for(r)))
         out.append("</ul>")
     out.append("</div>")
     return "\n".join(out)

@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/tools/solar-sizing">
   <title>RV Solar Panel Calculator: How Many Watts You Need</title>
   <meta name="description" content="Daily watt-hours and peak sun hours give the solar panel watts you need, with the NREL derate applied, the maker margin, and the battery bank the day takes.">
-  <link rel="stylesheet" href="assets/css/style.css?v=722004aa">
+  <link rel="stylesheet" href="assets/css/style.css?v=8cf4801e">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Solar Panel Calculator: How Many Watts You Need">
 <meta name="twitter:description" content="Daily watt-hours and peak sun hours give the solar panel watts you need, with the NREL derate applied, the maker margin, and the battery bank the day takes.">
-<script type="application/ld+json">{"dateModified":"2026-12-02","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Solar Sizing Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/solar-sizing", "description": "Size RV solar from your daily watt-hours and your location's peak sun hours.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
+<script type="application/ld+json">{"dateModified":"2026-12-04","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Solar Sizing Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/solar-sizing", "description": "Size RV solar from your daily watt-hours and your location's peak sun hours.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -103,23 +103,28 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
      <div class="panel panel-24">
       <h2 class="form-legend">Your battery bank</h2>
+      <p class="note-sm">These two choices size the battery bank only. Your panel watts and controller amps do not change.</p>
       <div class="field">
-       <label for="s-chem">Battery chemistry</label>
-       <select id="s-chem">
-        <option value="lifepo4" selected>Lithium (LiFePO4)</option>
-        <option value="lead">Lead-acid (flooded or AGM)</option>
-       </select>
-       <span class="hint">Lithium is 80% usable; lead-acid is 50%, the recharge point the makers recommend for decent cycle life. The bank figure below uses whichever you pick.</span>
+       <span class="field-label" id="s-chem-label">What kind of battery will you use?</span>
+       <div class="seg" id="s-chem-seg" role="radiogroup" aria-labelledby="s-chem-label">
+        <button type="button" class="seg-opt" role="radio" aria-checked="false" data-chem="lifepo4">Lithium</button>
+        <button type="button" class="seg-opt" role="radio" aria-checked="false" data-chem="lead">Lead-acid</button>
+        <button type="button" class="seg-opt is-on" role="radio" aria-checked="true" data-chem="unsure">Not sure</button>
+       </div>
+       <input type="hidden" id="s-chem" value="unsure">
+       <span class="hint" id="s-chem-hint">We show lithium until you choose. Lead-acid is usually cheaper to buy, but you need a bigger bank.</span>
       </div>
       <div class="field">
-       <label for="s-days">Days without sun to plan for</label>
-       <select id="s-days">
-        <option value="1">One day, for a sunny summer trip</option>
-        <option value="2" selected>Two days</option>
-        <option value="3">Three days, the top of Renogy's range</option>
-       </select>
-       <span class="hint">Renogy suggests sizing for 2 to 3 days of autonomy in sunny areas. This sets how big the bank below has to be; it does not change the panel watts, which depend on the day you use, not on the days you store.</span>
+       <span class="field-label">Days without sun to plan for</span>
+       <div class="seg" id="s-days-seg" role="radiogroup" aria-label="Days without sun to plan for">
+        <button type="button" class="seg-opt" role="radio" aria-checked="false" data-days="1">One day</button>
+        <button type="button" class="seg-opt is-on" role="radio" aria-checked="true" data-days="2">Two days</button>
+        <button type="button" class="seg-opt" role="radio" aria-checked="false" data-days="3">Three days</button>
+       </div>
+       <input type="hidden" id="s-days" value="2">
+       <span class="hint">Renogy suggests sizing for 2 to 3 days without sun in sunny areas. This sets how big the bank has to be; it does not change the panel watts, which depend on the day you use, not on the days you store.</span>
       </div>
+      <p class="bank-live" id="s-bank-live" aria-live="polite"></p>
      </div>
     </div>
 
@@ -159,7 +164,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
    </ul>
   </div>
 
-  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 2, 2026.</p>
+  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 4, 2026.</p>
 
  </div>
 </div>
@@ -171,6 +176,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=0700cba4"></script>
 <script src="assets/js/site.js?v=d2222dab"></script>
-<script src="assets/js/solarsizing.js?v=8e90486d"></script>
+<script src="assets/js/solarsizing.js?v=c24c4dde"></script>
 </body>
 </html>

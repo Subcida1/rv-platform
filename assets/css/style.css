@@ -2699,6 +2699,19 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .mode-opt{flex:1 1 auto;min-height:44px;padding:8px 12px;border:1px solid var(--border-2);border-radius:10px;background:var(--surface);color:var(--text-2);font:inherit;font-size: var(--fs-sm);font-weight:700;cursor:pointer}
 .mode-opt:hover{border-color:var(--border-2);color:var(--text)}
 .mode-opt.is-on{border-color:var(--b1);color:var(--text);box-shadow:0 0 0 2px var(--glow)}
+/* The battery-block segmented controls (chemistry, days). Three short choices, all visible on a
+   phone without a tap, matching the .mode-opt look so the page has one segmented idiom, not two. */
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.seg-opt{flex:1 1 0;min-height:44px;padding:8px 12px;border:1px solid var(--border-2);border-radius:10px;background:var(--surface);color:var(--text-2);font:inherit;font-size: var(--fs-sm);font-weight:700;cursor:pointer;touch-action:manipulation}
+.seg-opt:hover{border-color:var(--b1);color:var(--text)}
+.seg-opt.is-on{border-color:var(--b1);color:var(--text);box-shadow:0 0 0 2px var(--glow)}
+.seg-opt:focus-visible{outline:3px solid var(--b1);outline-offset:2px}
+.field-label{display:block;font-size: var(--fs-sm);font-weight:700;color:var(--text);margin-bottom:2px}
+/* The live bank line under the two controls, so the reader sees the effect where they act, not
+   only after scrolling to the answers. */
+.bank-live{margin:10px 0 0;font-size: var(--fs-sm);color:var(--text-2);line-height:1.5;font-variant-numeric:tabular-nums}
+.bank-live:empty{display:none}
+@media(prefers-reduced-motion:reduce){.seg-opt{transition:none}}
 @media(max-width:640px){
   .ldg{grid-template-columns:minmax(0,1fr);gap:4px}
   .ldg-head{display:none}
@@ -3944,6 +3957,22 @@ body.is-embed .embed-credit a{font-weight:800;color:var(--b1)}
    longer than a couple of words in a fixed column would wrap into an unreadable ribbon, and
    in the `auto` flag column it starved the name column instead. */
 .finder-region-spec{grid-column:1/-1;margin-top:7px;padding:8px 12px;border:1px solid var(--border-2);border-radius:8px;background:var(--surface);color:var(--text-2);font-size: var(--fs-sm);line-height:1.45}
+/* THE TAG CHIPS LINE (2026-12-05). The listing's own services as chips, on a full-width grid
+   row of its own between the main row and the spec box. NOT in the flags track: that track is
+   168px and four chips would wrap and shove the call number off its line. A row with no chips
+   emits no element at all, so nothing here renders empty. */
+.finder-region-tags{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:5px 6px;margin-top:6px}
+/* The "Based in <town>" pill, the one chip that is a fact about place rather than a service:
+   the inverse of a normal chip (filled, not tinted) so it reads as a marker, not a tag. */
+.finder-flag.local{background:var(--b1,var(--brand));color:var(--bg);border-color:var(--b1,var(--brand))}
+/* THE LOCAL GROUP (2026-12-05). Businesses based in this town lead the page in their own
+   group, marked with a left accent on the GROUP rather than on each row: a per-row accent
+   would shift the columns row by row, while one indent on the group reads as deliberate. */
+.finder-group{margin-bottom:6px}
+.finder-group-local{border-left:3px solid var(--b1,var(--brand));padding-left:14px}
+/* The local modifier: local rows get a touch more weight in the name column so a lone local
+   business still reads as the page's own, without a second visual language. */
+.finder-region-row.is-local .finder-region-name{font-size: var(--fs-lg)}
 .finder-region-name{font-weight:700;color:var(--text)}
 .finder-region-name a{color:var(--b1,var(--brand));text-decoration:none}
 .finder-region-name a:hover{text-decoration:underline}
