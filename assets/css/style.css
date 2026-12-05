@@ -396,20 +396,20 @@ input,select,textarea{font-family:inherit}
    Two modes, one element:
      phone  (<1024px): edge to edge. No shell gutter, no cap, no centring. The tool IS the screen;
                        the app's own wrapper supplies the inset so there is one gutter, not two.
-     desktop(>=1024px): re-centre a readable column at the site width, matching the site's own tool
-                       pages, so it reads as a native web app in a window rather than a stretched
-                       mobile view.
+     desktop(>=1024px): the tool runs the FULL viewport width. The shell adds NO gutter here because
+                       the app supplies its own inset, so there is exactly one gutter, not two. The
+                       width follows the viewport as it grows; there is no fixed cap.
    Measured cause: .wrap put the app inside 24px gutters and a 1200px cap, and the app centred its
    own column inside that, which on a 390px phone left a 310px content column inside 80px of
-   gutter - the "web page nested in a web page" look. */
+   gutter - the "web page nested in a web page" look. The 1200px cap on desktop was a second, later
+   cause of the same look: an app built for a full screen was boxed into a narrow column. */
 .tool-fullbleed{width:100%}
-@media(min-width:1024px){.tool-fullbleed{max-width:var(--maxw);margin:0 auto;padding:0 24px}}
+@media(min-width:1024px){.tool-fullbleed{width:100%;max-width:none;margin:0;padding:0}}
 /* The tool page's intro is the header OF AN APP, not the top of a prose page: tighter top space so
-   the tool starts sooner, and it inherits the same full-bleed-to-centred behaviour as the mount so
-   the title and the tool share one column. Scoped to .tool-intro so the site's other page headings
-   are untouched. */
+   the tool starts sooner, and it shares the tool's full viewport width so the title and the tool
+   line up on one column. Scoped to .tool-intro so the site's other page headings are untouched. */
 .tool-intro{padding-top:28px;padding-bottom:12px}
-@media(min-width:1024px){.tool-intro{padding-top:44px;max-width:var(--maxw);margin:0 auto}}
+@media(min-width:1024px){.tool-intro{padding-top:44px;width:100%;max-width:none;margin:0;padding-left:24px;padding-right:24px}}
 .tool-intro h1.lg{font-size:clamp(24px,3vw,34px);margin-top:0}
 .tool-intro .lede{margin-top:10px}
 /* THE TOOL PAGE ON A PHONE: the app-like pass of 2026-11-27, the same one the towing calculator got
