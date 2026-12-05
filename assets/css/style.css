@@ -2644,7 +2644,11 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    "120 Wh"), so nothing depends on a header that has scrolled away. The old rule hid the only unit
    label under 640 px and left two unlabelled boxes. */
 .ldg{display:grid;grid-template-columns:minmax(0,1fr) 108px minmax(0,136px) 84px;gap:6px 10px;align-items:center;margin:6px 0 6px}
-.ldg-head{display:grid;grid-template-columns:minmax(0,1fr) 108px minmax(0,136px) 84px;gap:6px 10px;font-size: var(--fs-xs);color:var(--text-3);padding-bottom:4px;border-bottom:1px solid var(--border)}
+/* grid-column:1/-1 because .ldg-head is the FIRST CHILD OF .ldg. Without it the header is laid out as a
+   grid item inside column 1 and its own four columns are crushed into that 236 px cell: measured
+   2026-12-04 at 1280, "Appliance" collapsed to 0 px wide and "Time per day" to 15 px, so the header
+   wrapped to 63 px tall and the words collided. The header row spans the whole list. */
+.ldg-head{display:grid;grid-template-columns:minmax(0,1fr) 108px minmax(0,136px) 84px;gap:6px 10px;font-size: var(--fs-xs);color:var(--text-3);padding-bottom:4px;border-bottom:1px solid var(--border);grid-column:1/-1}
 .ldg-row{display:contents}
 .ldg-g{grid-column:1/-1;font-size: var(--fs-sm);font-weight:700;color:var(--text);margin-top:12px}
 .ldg-note{grid-column:1/-1;margin:0 0 4px;font-size: var(--fs-xs);color:var(--text-3);line-height:1.55}
@@ -2658,9 +2662,9 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .ldg-s{width:100%;min-height:40px;padding:6px 8px;border:1px solid var(--border-2);border-radius:8px;font:inherit;font-size: var(--fs-md);color:var(--text);background:var(--surface);cursor:pointer}
 .ldg-wh{font-size: var(--fs-md);color:var(--text-2);text-align:right;white-space:nowrap}
 .ldg-edit{display:flex;align-items:center;gap:8px;font-size: var(--fs-sm);color:var(--text);font-weight:700;cursor:pointer;margin:6px 0 4px}
-.ldg-edit input{width:17px;height:17px;accent-color:var(--c-sky);cursor:pointer}
 .ldg-v{grid-column:1/-1;display:flex;align-items:center;gap:8px;margin-top:4px;font-size: var(--fs-xs);color:var(--text-3);font-weight:400}
-.ldg-v input{width:17px;height:17px;accent-color:var(--c-sky);cursor:pointer}
+/* The two checkbox size resets live BELOW .field input, in the .check-field input group - see the note
+   there. Declared here they lost the specificity tie to .field input and became stretched boxes. */
 .ldg-totals{margin-top:10px;border-top:1px solid var(--border);padding-top:8px}
 .ldg-line{display:flex;justify-content:space-between;gap:12px;font-size: var(--fs-sm);color:var(--text-2);padding:3px 0}
 .ldg-line b{color:var(--text)}
@@ -2754,8 +2758,13 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .check-field{display:flex;align-items:center;gap:10px;font-weight:700;font-size: var(--fs-sm);color:var(--text);cursor:pointer;min-height:44px}
 /* .field input gives every input width:100%, a 50px min-height and 12px padding, which turns a
    checkbox into a stretched box beside its own label. Measured on the first render: the input
-   filled the whole row. Reset those four here, or the control reads as a text field. */
-.check-field input{width:18px;height:18px;min-height:0;margin:0;padding:0;border:0;background:none;box-shadow:none;flex:none;accent-color:var(--c-sky);cursor:pointer}
+   filled the whole row. Reset those four here, or the control reads as a text field.
+
+   The solar tool's two checkboxes learned this the hard way (2026-12-04). Their rules were written
+   ABOVE .field input, and a specificity tie breaks on order, so a 17x17 rule lost to width:100% plus
+   min-height:50px: the boxes rendered 381x50 and 452x50 at 1280 (162x50 and 208x50 at 390), which
+   reads as one giant checkmark smeared across the row. A checkbox reset belongs BELOW .field input. */
+.check-field input,.ldg-edit input,.ldg-v input{width:18px;height:18px;min-height:0;margin:0;padding:0;border:0;background:none;box-shadow:none;flex:none;accent-color:var(--c-sky);cursor:pointer}
 .check-field input:focus{box-shadow:0 0 0 3px var(--glow)}
 .waste-grid select{border:1px solid var(--border-2);border-radius:8px;padding:6px 8px;min-height:24px;font-size: var(--fs-xs);background:var(--surface);color:var(--text);cursor:pointer}
 /* THE SELECTOR IS .waste-grid AND NOT .waste-box, and that is a repair. On 2026-09-26 the <select>
