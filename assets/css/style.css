@@ -2158,6 +2158,15 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .w-remain b{color:var(--text)}
 .w-remain.muted{color:var(--text-3)}
 .w-disclaimer{font-size: var(--fs-xs);color:var(--text-3);padding-top:14px;border-top:1px solid var(--border);line-height:1.5}
+/* The folded "How this is figured" block. Built by script on the multi-answer tools
+   and written in markup on the one-answer ones, so the rule lives here once. */
+.w-how{margin-top:14px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:2px 18px}
+.w-how summary{cursor:pointer;font-weight:700;font-size: var(--fs-sm);color:var(--text-2);padding:13px 0;list-style:none;position:relative}
+.w-how summary::-webkit-details-marker{display:none}
+.w-how summary::after{content:"+";position:absolute;right:0;top:13px;color:var(--text-3);font-weight:700}
+.w-how[open] summary::after{content:"\2212"}
+.w-how summary:hover{color:var(--b1)}
+.w-how .note-sm{color:var(--text-2);padding-bottom:12px}
 
 /* ---------- review dates (doctrine: show freshness) ---------- */
 /* 12.5px, not 11.5px. The mobile audit flags anything under 12px, and it was
@@ -2754,10 +2763,11 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .seg-opt.is-on{border-color:var(--b1);color:var(--text);box-shadow:0 0 0 2px var(--glow)}
 .seg-opt:focus-visible{outline:3px solid var(--b1);outline-offset:2px}
 .field-label{display:block;font-size: var(--fs-sm);font-weight:700;color:var(--text);margin-bottom:2px}
-/* The live bank line under the two controls, so the reader sees the effect where they act, not
-   only after scrolling to the answers. */
-.bank-live{margin:10px 0 0;font-size: var(--fs-sm);color:var(--text-2);line-height:1.5;font-variant-numeric:tabular-nums}
-.bank-live:empty{display:none}
+/* The live echo line under a control group, so the reader sees the effect where they act, not
+   only after scrolling to the answers. One shared class: the solar tool's bank line and the
+   snow tool's two echoes all use it, so the look cannot drift between tools. */
+.live-echo,.bank-live{margin:10px 0 0;font-size: var(--fs-sm);color:var(--text-2);line-height:1.5;font-variant-numeric:tabular-nums}
+.live-echo:empty,.bank-live:empty{display:none}
 @media(prefers-reduced-motion:reduce){.seg-opt{transition:none}}
 @media(max-width:640px){
   .ldg{grid-template-columns:minmax(0,1fr);gap:4px}

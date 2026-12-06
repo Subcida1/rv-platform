@@ -1,14 +1,23 @@
 #!/usr/bin/env node
 /* ============================================================
    test-snow-load.js -- the snow load calculator's arithmetic.
+
    WHY THIS EXISTS. The tool turns two numbers into a weight a reader might act on by going up a
    ladder, and the only thing that makes it trustworthy is that it reproduces the Weather Service's
-   own method rather than a plausible-looking approximation of it.
+   own method and Keystone's stated equivalence rather than a plausible-looking approximation of it.
 
-   THE STRONGEST CASE IS THE SOURCE'S OWN WORKED EXAMPLE. The note does the sum itself:
-   a water equivalent of 2.0 inches on a flat roof is 10.4 pounds per square foot, and on a roof
-   pitched at 35 degrees it is that figure multiplied by the cosine of the pitch, which it states
-   as 8.5. If our code gives anything other than those two numbers, it is not their method.
+   TWO RULES THIS FILE FOLLOWS, BOTH LEARNED FROM A PASSING SUITE THAT HID A BUG:
+   1. CALL THE SHIPPED FUNCTION; never reimplement its logic in the test. Every number below comes
+      from the module's own compute()/echo functions, read off window.RVSnowLoad.
+   2. ASSERT A LABELED STRING, never a bare number. "70" appears inside "470", so a check for a lone
+      figure false-passes on a longer number elsewhere in the same HTML. Each check below names the
+      thing it means.
+
+   THE STRONGEST CASE IS THE SOURCE'S OWN WORKED EXAMPLE. The Weather Service note does the sum
+   itself: a water equivalent of 2.0 inches on a flat roof is 10.4 pounds per square foot. And
+   Keystone's own equivalence: 30 pounds per square foot is about two feet of snow, so 24 inches of
+   snow is 30 pounds per square foot. If our code gives anything other than those numbers, it is not
+   their method.
 
    Run: node scripts/test-snow-load.js
    ============================================================ */
@@ -26,66 +35,137 @@ function check(name, cond, detail) {
   console.log('  FAIL ' + name + (detail ? '  <- ' + detail : ''));
 }
 
-// A DOM just real enough for the module: it reads three inputs and writes one host.
-function run(vals) {
+/* Load the module into a sandbox just real enough for it: the init() path reads the input ids and
+   writes the result host plus the two echo hosts. Returns { api, html, echoSnow, echoRating } so a
+   check can name which one it is reading. */
+function load(vals) {
   const byId = {};
   const el = () => ({
-    value: '', innerHTML: '',
+    value: '', innerHTML: '', textContent: '', hidden: false,
     style: {}, classList: { add() {}, remove() {}, toggle() {}, contains: () => false },
-    addEventListener() {}, removeAttribute() {}, setAttribute() {},
+    addEventListener() {}, removeAttribute() {}, setAttribute() {}, getAttribute: () => null,
   });
   Object.keys(vals).forEach(k => { byId[k] = el(); byId[k].value = String(vals[k]); });
-  byId['snow-result'] = el();
+  ['snow-result', 'snow-live', 'rating-live'].forEach(k => { byId[k] = el(); });
   const doc = {
     getElementById: id => byId[id] || null,
     querySelector: () => null, querySelectorAll: () => [], addEventListener() {},
     readyState: 'complete',
   };
-  const sandbox = { console, document: doc, window: {}, setTimeout, clearTimeout, Date, Math, Number, parseFloat, isNaN, String };
+  const sandbox = { console, document: doc, window: {}, location: { pathname: '/' },
+    setTimeout, clearTimeout, Date, Math, Number, parseFloat, isNaN, String };
   sandbox.window = sandbox;
   sandbox.globalThis = sandbox;
+  sandbox.window.location = sandbox.location;
   vm.createContext(sandbox);
   vm.runInContext(SRC, sandbox, { filename: 'snowload.js' });
-  return byId['snow-result'].innerHTML;
+  return {
+    api: sandbox.window.RVSnowLoad,
+    html: byId['snow-result'].innerHTML,
+    echoSnow: byId['snow-live'].textContent,
+    echoRating: byId['rating-live'].textContent,
+  };
 }
 
 console.log('snow load calculator');
 
+/* THE MODULE EXPOSES ITS REAL FUNCTIONS. If it does not, the whole suite below is silently testing
+   a stub, so this is the first check. */
+{
+  const L = load({ depth: '12' });
+  check('the module exposes compute() and the constants', !!(L.api && L.api.compute &&
+    L.api.PER_IN_DEPTH === 1.25 && L.api.PER_IN_WE === 5.2 && L.api.REF_RATING === 30),
+    L.api ? JSON.stringify(Object.keys(L.api)) : 'no api');
+}
+
 /* THE PRIMARY PATH IS DEPTH, because that is the number a reader actually has. The bridge is
    Keystone's published equivalence: 30 pounds per square foot stated as about two feet of snow,
    which is 1.25 pounds per square foot per inch. */
-let html = run({ depth: '24' });
-check('two feet of snow reads 30, which is Keystone own rating for it', /30(\.0)? lb\/ft/.test(html), html.slice(0, 260));
-check('and it says where the bridge came from', /Keystone/.test(html));
+let L = load({ depth: '24' });
+check('two feet of snow reads 30, which is Keystone own rating for it',
+  /30(\.0)? lb\/ft/.test(L.html), L.html.slice(0, 200));
+check('and it says where the bridge came from', /Keystone/.test(L.html));
 
-html = run({ depth: '12' });
-check('one foot of snow reads 15, half of the two-foot figure', /15(\.0)? lb\/ft/.test(html));
+L = load({ depth: '12' });
+check('one foot of snow reads 15, half of the two-foot figure', /15(\.0)? lb\/ft/.test(L.html));
 
-/* NO PITCH INPUT, AND THAT IS THE POINT. At the angles an RV roof runs at the correction is a
-   couple of per cent, nobody knows their pitch in degrees, and the flat figure is the HIGHER of
-   the two, so leaving it out errs toward safety. */
-html = run({ depth: '24' });
-check('no pitch is asked for, and the flat figure is given', /30(\.0)? lb\/ft/.test(html));
-check('and the page says the flat figure is the safe direction', /errs toward safety|slightly less/.test(html));
+/* NO PITCH INPUT, AND THAT IS THE POINT. The flat figure is the higher of the two, so leaving the
+   pitch out errs toward safety. */
+check('the flat figure is called the safe direction',
+  /errs toward safety|slightly less/.test(L.html));
 
-/* THE WATER EQUIVALENT OVERRIDES THE DEPTH, and keeps the Weather Service figures intact. */
-html = run({ depth: '24', we: '2.0' });
-check('a water equivalent overrides the depth', /10\.4 lb\/ft/.test(html));
-check('and the override says it is measured rather than inferred', /Measured water equivalent|water equivalent/.test(html));
+/* THE WATER EQUIVALENT IS AN INPUT MODE NOW, not a hidden override, and it keeps the Weather
+   Service figures intact: 2.0 inches of water is 10.4 lb/sq ft. */
+L = load({ mode: 'water', depth: '24', we: '2.0' });
+check('water mode reads the source example: 2.0 inches of water is 10.4 lb/ft sq',
+  /10\.4 lb\/ft/.test(L.html), L.html.slice(0, 200));
+
+/* THE MODE IS EXCLUSIVE: the inactive field must not leak into the math even if it still holds a
+   number. Phase one of the old tool let the water equivalent win silently; this pins the fix. */
+L = load({ mode: 'depth', depth: '24', we: '9' });
+check('in depth mode a stale water value does not change the answer: 24 inches is still 30',
+  /30(\.0)? lb\/ft/.test(L.html) && !/46\.8/.test(L.html), L.html.slice(0, 200));
+{
+  const r = load({ mode: 'depth', depth: '24', we: '9' }).api.compute({ mode: 'depth', depth: '24', we: '9' });
+  check('compute() ignores the inactive field and names its basis as snow',
+    Math.abs(r.load - 30) < 1e-9 && r.mode === 'depth', 'load=' + r.load + ' mode=' + r.mode);
+}
 
 /* THE RATING COMPARISON, all three directions. 24 inches is 30 lb/ft2. */
-html = run({ depth: '24', rating: '40' });
-check('under a rating reads UNDER THE RATING', /UNDER THE RATING/.test(html), html.slice(0, 160));
-html = run({ depth: '22', rating: '30' });   // 27.5 against 30, the edge band
-check('at the rating reads AT THE RATING', /AT THE RATING/.test(html), html.slice(0, 160));
-html = run({ depth: '30', rating: '30' });
-check('over the rating reads OVER THE RATING', /OVER THE RATING/.test(html));
-check('and the over case tells the reader to clear it', /Clear the snow/.test(html));
+L = load({ depth: '24', rating: '40' });
+check('under a rating reads UNDER THE RATING', /UNDER THE RATING/.test(L.html), L.html.slice(0, 160));
+L = load({ depth: '22', rating: '30' });   // 27.5 against 30, the edge band (91.7 -> 92, AT)
+check('at the rating reads AT THE RATING', /AT THE RATING/.test(L.html), L.html.slice(0, 160));
+L = load({ depth: '30', rating: '30' });
+check('over the rating reads OVER THE RATING', /OVER THE RATING/.test(L.html));
+check('and the over case tells the reader to clear it', /Clear the snow/.test(L.html));
+
+/* ROUNDING vs VERDICT. The verdict is chosen from the SAME rounded number the reader sees, so the
+   page can never print "100 percent" next to OVER. 24.1 inches is 100.4 percent -> rounds to 100,
+   so it reads AT, not OVER. */
+L = load({ depth: '24.1', rating: '30' });
+check('24.1 inches against 30 reads AT, because the shown 100 rounds to 100 not over',
+  /AT THE RATING/.test(L.html) && !/OVER THE RATING/.test(L.html), L.html.slice(0, 160));
+check('and the shown percent is the rounded one', /100%/.test(L.html));
+/* Exactly 90 is the top of UNDER. 21.6 inches is 27 lb/ft2, which is 90.0 percent. */
+L = load({ depth: '21.6', rating: '30' });
+check('exactly 90 percent is still UNDER', /UNDER THE RATING/.test(L.html), L.html.slice(0, 160));
+
+/* THE LIVE ECHO LINES carry the same numbers as the answer panel, from the same pure function. */
+{
+  const l = load({ depth: '24', rating: '30' });
+  check('the snow echo states the load', /30(\.0)? lb\/ft/.test(l.echoSnow), l.echoSnow);
+  check('the rating echo states the percent and the verdict',
+    /100 percent/.test(l.echoRating) && /at the edge of it/.test(l.echoRating), l.echoRating);
+}
+{
+  const l = load({ depth: '24' });   // no rating
+  check('with no rating the rating echo compares against Keystone for scale',
+    /30 lb\/ft/.test(l.echoRating) && /Keystone/.test(l.echoRating), l.echoRating);
+  check('and the rating echo prints no verdict word when there is no rating',
+    !/UNDER|AT THE|OVER/.test(l.echoRating), l.echoRating);
+}
+{
+  const l = load({ depth: '' });
+  check('the snow echo is silent with no input', l.echoSnow === '', JSON.stringify(l.echoSnow));
+  check('the rating echo is silent with no input', l.echoRating === '', JSON.stringify(l.echoRating));
+}
 
 /* NOTHING ENTERED IS NOT AN ERROR. */
-html = run({ depth: '', we: '' });
-check('with nothing entered it asks for a depth rather than showing a number', /Enter how deep/.test(html));
-check('and it shows no load', !/lb\/ft/.test(html));
+L = load({ depth: '', we: '' });
+check('with nothing entered it asks for a depth rather than showing a number', /Enter how deep/.test(L.html));
+check('and it shows no load', !/lb\/ft/.test(L.html));
+
+/* BAD INPUT IS TREATED AS NO INPUT, not as zero or NaN leaking into a figure. */
+{
+  const r = load({ depth: 'abc' }).api.compute({ mode: 'depth', depth: 'abc' });
+  check('a non-number is treated as no input, not as zero', r.valid === false && r.load === 0,
+    JSON.stringify({ valid: r.valid, load: r.load }));
+  const z = load({ depth: '0' }).api.compute({ mode: 'depth', depth: '0' });
+  check('a zero depth gives no load and no verdict', z.valid === false && z.load === 0);
+  const n = load({ depth: '-5' }).api.compute({ mode: 'depth', depth: '-5' });
+  check('a negative depth gives no load', n.valid === false && n.load === 0);
+}
 
 console.log('\n' + (failed ? failed + ' failure(s)' : 'snow load calculator: all checks passed'));
 process.exit(failed ? 1 : 0);

@@ -53,9 +53,32 @@ check('a 2015 tire read in 2026 is about eleven years old', (function () {
   return age > 10.9 && age < 11.1;
 })(), String(T.ageInYears(T.decode('0115'), new Date(2026, 0, 1))));
 check('a tire from this year reads as under a year old',
-      T.ageInYears(T.decode('0100' + ''), new Date(2026, 5, 1)) === undefined ||
-      T.render(T.decode('0126'), new Date(2026, 5, 1)).indexOf('less than a year') !== -1,
+      T.render(T.decode('0126'), new Date(2026, 5, 1)).indexOf('under a year old') !== -1,
       T.render(T.decode('0126'), new Date(2026, 5, 1)));
+
+// The window row. Classified on the whole years the page displays, so the row and the
+// sentence can never disagree. The boundaries are pinned on both sides.
+check('the window row reads Under it below six years', T.windowFor(5).value === 'Under it');
+check('the window row reads Inside it at six years', T.windowFor(6).value === 'Inside it');
+check('the window row reads Inside it at ten years', T.windowFor(10).value === 'Inside it');
+check('the window row reads Past it past ten years', T.windowFor(11).value === 'Past it');
+check('the window row never marks a tire good or bad',
+      T.windowFor(5).cls === '' && T.windowFor(6).cls === 'warn' &&
+      T.windowFor(10).cls === 'warn' && T.windowFor(11).cls === 'warn');
+
+// The derived sentences must never print a hole, which is what a reader would see.
+check('the explanation carries no undefined or NaN', (function () {
+  const r = T.resultFor('0308', new Date(2026, 5, 1));
+  const lines = T.explain(r.decoded, r);
+  return lines.length === 2 && lines.join(' ').indexOf('undefined') === -1 &&
+    lines.join(' ').indexOf('NaN') === -1;
+})(), JSON.stringify(T.explain(T.resultFor('0308', new Date(2026, 5, 1)).decoded,
+  T.resultFor('0308', new Date(2026, 5, 1)))));
+
+// A year that has not happened yet is a typo, and gets told so rather than a negative age.
+check('a future year is refused, not aged backwards',
+      T.resultFor('0199', new Date(2026, 0, 1)).state === 'future');
+check('a valid code resolves to the ok state', T.resultFor('0308', new Date(2026, 0, 1)).state === 'ok');
 
 // Rejections. These are the cases where a wrong answer is worse than none.
 check('empty input is rejected', T.decode('') === null);

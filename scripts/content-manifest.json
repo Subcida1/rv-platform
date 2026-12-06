@@ -1403,10 +1403,10 @@
     ]
   },
   "tools/snow-load.html": {
-    "hash": "ab29bc498a834fb3",
+    "hash": "456fb50e9825a837",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "tools-standard redesign 2026-12-06 (Hermes): rebuilt tools/snow-load.html onto the .wc-layout form/answer pattern used by solar-sizing and battery-runtime. Added the Snow depth / Water equivalent segmented mode control and two live echo lines; the arithmetic is now in one pure compute() shared by the echoes and the answer rows. The sourced figures are unchanged and re-checked against the page's own Sources block: Keystone 30 lb/sq ft stated as about two feet of snow (30/24 = 1.25 lb/sq ft per inch) and the NWS 5.2 lb/sq ft per inch of water. Prose sections, both source links and the reviewed-byline kept. Proved in a real browser: depth 24 reads 30.0 lb/sq ft, water 2.0 reads 10.4, depth 24 with rating 30 reads AT THE RATING (100 percent), and the mode switch hides the inactive field without leaking its value; axe reports no violations.",
+    "verified_at": "2026-12-06",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1433,10 +1433,10 @@
     "claims": []
   },
   "tools/tire-date-code.html": {
-    "hash": "a30d9c052d1c986c",
+    "hash": "8dc66c86696ec0f2",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "tools-standard redesign 2026-12-06 (Hermes): rebuilt the tire date decoder onto .wc-layout with a wc-out answer panel (date headline, age row, NHTSA window row), a w-idle state set, and a folded w-how. Sourced NHTSA quotes unchanged.",
+    "verified_at": "2026-12-06",
     "sources": [],
     "spec": null,
     "spec_waived": true,

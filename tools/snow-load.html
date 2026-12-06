@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/tools/snow-load">
   <title>RV Roof Snow Load Calculator: Weight on Your Roof Right Now</title>
   <meta name="description" content="Work out the weight on your RV roof in pounds per square foot from how deep the snow is, or its water equivalent, and compare with your rating.">
-  <link rel="stylesheet" href="assets/css/style.css?v=917a4d3f">
+  <link rel="stylesheet" href="assets/css/style.css?v=38295dd6">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Roof Snow Load Calculator: Weight on Your Roof Right Now">
 <meta name="twitter:description" content="Work out the weight on your RV roof in pounds per square foot from how deep the snow is, or its water equivalent, and compare with your rating.">
-<script type="application/ld+json">{"dateModified":"2026-12-04","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Roof Snow Load Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/snow-load", "description": "Work out the weight sitting on your RV roof in pounds per square foot from how deep the snow is, using the National Weather Service snow load method.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
+<script type="application/ld+json">{"dateModified":"2026-12-05","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Roof Snow Load Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/snow-load", "description": "Work out the weight sitting on your RV roof in pounds per square foot from how deep the snow is, using the National Weather Service snow load method.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -50,36 +50,57 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   <p class="lede wide">Snow is mostly air, and what it weighs is the water inside it. Enter how deep it is on your roof and this gives you the load in pounds per square foot, and compares it with your maker&#8217;s rating if you have one.</p>
  </div>
 
- <div class="wrap">
-  <div class="prose">
+ <div class="sec pad-30">
+  <div class="wrap">
+   <div class="wc-layout">
+    <div class="wc-form">
+     <p class="note-sm mb-10">The answer updates as you type. No button, and nothing is sent anywhere.</p>
 
-   <form id="snow-form" class="card" autocomplete="off">
-    <div class="field">
-     <label for="depth">How deep is the snow on your roof, in inches<span class="req">*</span></label>
-     <input id="depth" name="depth" type="text" inputmode="decimal" placeholder="12" aria-describedby="depth-help snow-result">
-     <p id="depth-help" class="muted"><b>How to get it:</b> push a tape measure or a straight rod down to the roof surface at three or four points, and take the average. Snow depth varies a lot over a short distance, so one reading can be well off. If you cannot reach the roof safely, do not go up for this: use the deepest drift you can see and treat the answer as the high end.</p>
-    </div>
-    <div class="field">
-     <label for="rating">Your roof's rated load, in lb/ft&#178; (if your maker publishes one)</label>
-     <input id="rating" name="rating" type="text" inputmode="decimal" placeholder="30" aria-describedby="rating-help snow-result">
-     <p id="rating-help" class="muted"><b>How to get it:</b> it is in your owner's manual, usually under specifications or roof. <a href="/manuals/exterior-and-body">The exterior and body manuals</a> page links the official copies for roofs and sealants, and the <a href="/manuals/brands">brand index</a> covers the rest. Most makers publish nothing here, and that is normal rather than an omission. No maker is obliged to print a roof limit, and a silent manual is not a rating.</p>
-    </div>
-    <details class="faq">
-     <summary>If you know the water equivalent, use it instead</summary>
-     <div class="field">
-      <label for="we">Water equivalent of the snow, in inches</label>
-      <input id="we" name="we" type="text" inputmode="decimal" placeholder="" aria-describedby="we-help snow-result">
-      <p id="we-help" class="muted">This is the depth of water the snow would melt down to, and it is the more precise input because it is weighed rather than inferred. A weather office may have it for your area. Filling this in overrides the depth.</p>
+     <div class="panel panel-24">
+      <h2 class="form-legend">How much snow is on the roof</h2>
+      <p class="note-sm">Pick how you measured the snow. It sets the load the tool works out, and nothing else on this page.</p>
+
+      <div class="field">
+       <span class="field-label" id="mode-label">How did you measure the snow?</span>
+       <div class="seg" id="mode-seg" role="radiogroup" aria-labelledby="mode-label">
+        <button type="button" class="seg-opt is-on" role="radio" aria-checked="true" id="mode-depth">Snow depth</button>
+        <button type="button" class="seg-opt" role="radio" aria-checked="false" id="mode-we">Water equivalent</button>
+       </div>
+       <input type="hidden" id="mode" name="mode" value="depth">
+      </div>
+
+      <div class="field" id="depth-field">
+       <label for="depth">Snow depth on your roof, in inches<span class="req">*</span></label>
+       <input id="depth" name="depth" type="text" inputmode="decimal" placeholder="12" aria-describedby="depth-help snow-result">
+       <span class="hint" id="depth-help">Push a tape measure or rod down to the roof at three or four points and take the average. Never go up on a snowy roof for this: use the deepest drift you can see and read the answer as the high end. <a href="/tools/snow-load#measure">How to measure it</a>.</span>
+      </div>
+
+      <div class="field" id="we-field" hidden>
+       <label for="we">Water equivalent of the snow, in inches</label>
+       <input id="we" name="we" type="text" inputmode="decimal" placeholder="" aria-describedby="we-help snow-result">
+       <span class="hint" id="we-help">The depth of water the snow would melt down to. It is the more precise input because it is weighed rather than inferred, and a weather office may have it for your area. <a href="/tools/snow-load#measure">How to measure it yourself</a>.</span>
+      </div>
+
+      <p class="live-echo" id="snow-live" aria-live="polite"></p>
      </div>
-    </details>
-    <div class="flex gap sp-10">
-     <button class="btn btn-gb" type="submit">Work it out</button>
+
+     <div class="panel panel-24">
+      <h2 class="form-legend">Your roof&#8217;s rating (optional)</h2>
+      <p class="note-sm">This only sets what the load is compared against. It does not change the load itself.</p>
+
+      <div class="field">
+       <label for="rating">Maker&#8217;s rated roof load, in lb/ft&#178;</label>
+       <input id="rating" name="rating" type="text" inputmode="decimal" placeholder="30" aria-describedby="rating-help snow-result">
+       <span class="hint" id="rating-help"><b>How to get it:</b> it is in your owner&#8217;s manual, usually under specifications or roof. <a href="/manuals/exterior-and-body">The exterior and body manuals</a> page links the official copies for roofs and sealants, and the <a href="/manuals/brands">brand index</a> covers the rest. Most makers publish nothing here, and that is normal rather than an omission: a silent manual is not a rating. Leave it blank and the answer still gives the weight, with one maker&#8217;s figure for scale.</span>
+      </div>
+
+      <p class="live-echo" id="rating-live" aria-live="polite"></p>
+     </div>
     </div>
-   </form>
 
-   <div id="snow-result" aria-live="polite"></div>
+    <div class="wc-out" id="snow-result" aria-live="polite"></div>
+   </div>
 <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
-
   </div>
  </div>
 
@@ -105,7 +126,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   <p>Every figure this tool gives is for a flat roof. A sloped roof carries less, by the cosine of
   the pitch, and RV roofs are shallow or curved enough that most have no single pitch to enter.
   The flat figure is the higher one, which errs on the safe side.</p>
-  <h2>If you have to measure it yourself</h2>
+  <h2 id="measure">If you have to measure it yourself</h2>
   <p>The same note gives the method, and it needs one piece of gear: a long cylinder with a flat bottom and a cap, deep enough to hold the snow. A capped length of PVC pipe works. Push it down through the snow all the way to the roof, turn it over, and let the snow it caught melt indoors. The depth of the water left in the cylinder is your water equivalent in inches.</p>
   <p>Measure on the roof if you can rather than on the ground. Snow depth varies a great deal over a short distance, and the depth on your roof is the one that matters.</p>
 
@@ -123,7 +144,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
    </ul>
   </div>
 
-  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 4, 2026.</p>
+  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 5, 2026.</p>
 
  </div>
 </div>
@@ -135,6 +156,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=0700cba4"></script>
 <script src="assets/js/site.js?v=703e0148"></script>
-<script src="assets/js/snowload.js?v=a1dd9215"></script>
+<script src="assets/js/snowload.js?v=9475d4dc"></script>
 </body>
 </html>
