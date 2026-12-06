@@ -2111,6 +2111,22 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .wc-form .panel .field{margin-bottom:12px}
 .wc-form .panel .form-row .field{margin-bottom:12px}
 .wc-out{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:26px;min-height:520px;box-shadow:var(--shadow)}
+/* THE ANSWER STAYS IN VIEW WHILE THE FORM SCROLLS (T, 2026-12-05). "can we have
+   the output box dynamically scroll along the side when you're on desktop so its
+   always visible?" The form is the tall column; the answer sat at the top of its
+   own, so past the first screen it was gone. It is sticky now, in the same idiom
+   as .filters and .acct-nav (top:86px; nav.main is 85px tall, so it clears it),
+   and capped to the space left under the nav so a long answer scrolls inside the
+   box instead of running off the bottom. Sticky, not fixed: it travels only
+   inside its own grid row, so it can never sit over the prose below. Desktop
+   only -- at 1024px and under, .wc-layout is one column and the answer is already
+   directly under the form. */
+@media(min-width:1025px){
+  .wc-out{position:sticky;top:86px;min-height:min(520px,calc(100vh - 110px));max-height:calc(100vh - 110px);overflow-y:auto;overscroll-behavior:contain}
+}
+/* A capped, scrollable panel would print clipped, so on paper it is a plain,
+   whole block again. */
+@media print{.wc-out{position:static;max-height:none;overflow:visible}}
 .wc-out .w-idle{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:440px;color:var(--text-2);font-size: var(--fs-xl)}
 .wc-out .w-idle span{color:var(--text-3);font-size: var(--fs-md);margin-top:10px}
 .w-total{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:18px 20px;margin-bottom:18px}
