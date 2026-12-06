@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/tools/battery-runtime">
   <title>RV Battery Runtime Calculator: How Long It Lasts</title>
   <meta name="description" content="How long the house batteries last, from the amp-hours on the label, the chemistry, and the watts you draw. Lead-acid gives half, lithium most.">
-  <link rel="stylesheet" href="assets/css/style.css?v=917a4d3f">
+  <link rel="stylesheet" href="assets/css/style.css?v=f1df6b14">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Battery Runtime Calculator: How Long It Lasts">
 <meta name="twitter:description" content="How long the house batteries last, from the amp-hours on the label, the chemistry, and the watts you draw. Lead-acid gives half, lithium most.">
-<script type="application/ld+json">{"dateModified":"2026-12-04","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Battery Runtime Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/battery-runtime", "description": "Work out how long your RV house batteries will run your gear before they need charging.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
+<script type="application/ld+json">{"dateModified":"2026-12-05","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Battery Runtime Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/battery-runtime", "description": "Work out how long your RV house batteries will run your gear before they need charging.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -57,21 +57,21 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
      <div class="panel panel-24">
       <h2 class="form-legend">Your battery bank</h2>
-      <div class="form-row">
-       <div class="field">
-        <label for="b-ah">Amp-hours, from the battery label<span class="req">*</span></label>
-        <input id="b-ah" type="text" inputmode="decimal" placeholder="100">
-        <span class="hint">How to get it: printed on the battery label as Ah, for ONE battery. Two batteries in parallel add their amp-hours; two in series add volts, not amp-hours. The wiring control below does that arithmetic, so enter one battery's figure and say how they are wired.</span>
+      <p class="note-sm">These three choices describe the battery bank only (the group of batteries that runs your RV). The watts you draw, the hours, and the inverter box below are separate.</p>
+      <div class="field">
+       <label for="b-ah">Amp-hours, from the battery label<span class="req">*</span></label>
+       <input id="b-ah" type="text" inputmode="decimal" placeholder="100">
+       <span class="hint">How to get it: printed on the battery label as Ah, for ONE battery. Batteries wired side by side (parallel) add their amp-hours. Batteries wired positive to negative (series) add volts and keep the same amp-hours. The wiring control below does that arithmetic, so enter one battery's figure and say how they are wired.</span>
+      </div>
+      <div class="field">
+       <span class="field-label" id="b-chem-label">Battery type<span class="req">*</span></span>
+       <div class="seg" id="b-chem-seg" role="radiogroup" aria-labelledby="b-chem-label">
+        <button type="button" class="seg-opt" role="radio" aria-checked="false" data-chem="lifepo4">Lithium</button>
+        <button type="button" class="seg-opt" role="radio" aria-checked="false" data-chem="lead">Lead-acid</button>
+        <button type="button" class="seg-opt is-on" role="radio" aria-checked="true" data-chem="unsure">Not sure</button>
        </div>
-       <div class="field">
-        <label for="b-chem">Battery type<span class="req">*</span></label>
-        <select id="b-chem">
-         <option value="lifepo4" selected>Lithium, LiFePO4</option>
-         <option value="agm">AGM</option>
-         <option value="flooded">Flooded lead-acid</option>
-        </select>
-        <span class="hint">Sets how much of the amp-hours you can use. The label says the chemistry: LiFePO4, AGM, or nothing (flooded). Lead-acid chemistries give up about half their amp-hours before the recommended recharge point; lithium gives most of them, and 80 percent is the conservative default.</span>
-       </div>
+       <input type="hidden" id="b-chem" value="unsure">
+       <span class="hint" id="b-chem-hint">Sets how much of the amp-hours the estimate lets you use. The label says the chemistry: LiFePO4 means lithium; AGM means lead-acid. A battery with no label, choose Not sure. For this estimate, a lead-acid battery provides about 50 percent of its rated amp-hours before recharging is recommended; a lithium battery provides most of them, and 80 percent is the conservative default.</span>
       </div>
       <div class="form-row">
        <div class="field">
@@ -83,27 +83,36 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         </select>
         <span class="hint">Parallel batteries add their amp-hours. Batteries in series add volts and keep the amp-hours, so a pair of 225 Ah 6-volt batteries in series is a 225 Ah 12-volt bank, not 450.</span>
        </div>
-       <div class="field">
+       <div class="field" id="b-volts-field" hidden>
         <label for="b-volts">Bank voltage, for a series bank</label>
         <input id="b-volts" type="text" inputmode="decimal" placeholder="24">
         <span class="hint">Used only by the series option: 24 for two 12-volt batteries in series, 48 for four. Empty means a 12-volt bank.</span>
        </div>
       </div>
+      <p class="bank-live" id="b-bank-live" aria-live="polite"></p>
      </div>
 
      <div class="panel panel-24">
       <h2 class="form-legend">What you are running</h2>
-      <div class="field">
-       <label for="b-watts">Total watts the gear draws<span class="req">*</span></label>
+      <div class="field" id="b-watts-field">
+       <label for="b-watts">Total watts the gear draws<span class="req">*</span> <span class="from-tag" id="b-watts-from" hidden>from your list below</span></label>
        <input id="b-watts" type="text" inputmode="decimal" placeholder="60">
        <span class="hint">How to get it: add the watts printed on each item's label. The common 12-volt draws: an LED bulb is about 2, the furnace fan 45 to 60 while it runs, the water pump 50 to 110 while it runs, a 12-volt television 35 to 50. A 60-watt load is a few LED lights and the television, which is a normal evening.</span>
       </div>
-      <div class="field">
+      <details class="builder" id="b-builder-wrap">
+       <summary>Don't know your watts? Build it from your gear</summary>
+       <p class="note-sm strong">Pick how many hours a day you run each one. Leave a row blank if you do not run it.</p>
+       <div class="ldg" id="b-builder"></div>
+       <p class="bank-live" id="b-builder-total" aria-live="polite" data-empty></p>
+       <span class="hint">Watts are typical running draws, editable to match your own labels. Enter watts, not amps (the label shows both; watts is the bigger number, roughly amps times 120). The 12-volt figures come from Ask The RV Engineer's appliance tables; the 120-volt figures from Cummins. The tool answers in days of this routine, because a list of gear that runs for different lengths of time is a daily energy budget, not one steady draw.</span>
+       <span class="hint">Short high-power items (a microwave, a kettle, a hair dryer) are left out on purpose. They run for minutes, so their energy over a day is small, but their wattage is large. They matter for choosing the inverter, not for how long the bank lasts.</span>
+      </details>
+      <div class="field" id="b-hours-field">
        <label for="b-hours">Hours per day the gear runs</label>
        <input id="b-hours" type="text" inputmode="decimal" placeholder="5">
        <span class="hint">Optional. Leave empty to see hours of runtime directly. Fill it in to see how many days the bank carries that schedule.</span>
       </div>
-      <div class="field">
+      <div class="field" id="b-inverter-field">
        <label class="check-field"><input id="b-inverter" type="checkbox"> This gear is 120-volt and runs through an inverter</label>
        <span class="hint">Tick it when the load is household gear plugged into an inverter rather than 12-volt gear wired to the battery. The inverter keeps about 88 percent of what it draws, so the runtime comes out lower and the result shows both figures.</span>
       </div>
@@ -141,7 +150,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
    </ul>
   </div>
 
-  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 4, 2026.</p>
+  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 5, 2026.</p>
 
  </div>
 </div>
@@ -153,6 +162,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=0700cba4"></script>
 <script src="assets/js/site.js?v=703e0148"></script>
-<script src="assets/js/batteryruntime.js?v=049645a2"></script>
+<script src="assets/js/batteryruntime.js?v=7c62cc1e"></script>
 </body>
 </html>
