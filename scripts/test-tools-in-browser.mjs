@@ -43,8 +43,8 @@ let failures = 0;
 const TOOLS = [
  ['tire-date',  'tools/tire-date-code.html',  {'#dot-code':'0308'},
   'dot-result', 'third week of 2008'],            // NHTSA's own worked example
- ['battery',    'tools/battery-runtime.html', {'#b-ah':'200','#b-chem':'agm','#b-watts':'120'},
-  'b-result', '10.0 hours'],                      // 200Ah x 12V x 50% depth / 120W
+ ['battery',    'tools/battery-runtime.html', {'#b-ah':'200','#b-chem-seg .seg-opt[data-chem="lead"]':{click:true},'#b-watts':'120'},
+  'b-result', '10.0 hours'],                      // 200Ah x 12.0V x 50% (lead-acid) / 120W
  ['fuel-cost',  'tools/fuel-cost.html',       {'#f-distance':'300','#f-mpg':'10','#f-price':'4'},
   'fuel-result', '$120'],                         // 300mi / 10mpg x $4
  ['rv-loan',    'tools/rv-loan.html',         {'#l-price':'40000','#l-down':'8000','#l-rate':'7','#l-term':'120'},
@@ -52,7 +52,9 @@ const TOOLS = [
  ['snow-load',  'tools/snow-load.html',       {'#depth':'12','#rating':'30'},
   'snow-result', '50 per cent'],
  ['solar',      'tools/solar-sizing.html',    {'#s-wh':'300'},
-  's-result', '71 W'],                            // 300Wh / (0.77 derate x 5.5 peak sun hours)
+  's-result', '89 W'],                            // 300Wh / 0.77 derate / 5.5 sun x 1.25 margin = 88.5
+                                                  // (was 71 W: stale, written before the 25% margin landed;
+                                                  //  71 = 300/0.77/5.5 with no margin. solar's unit test pins the x1.25)
  ['watts-amps', 'tools/watts-to-amps.html',   {'#e-watts':'1800'},
   'e-result', '15.00 amps'],                      // 1800 / 120, first of the three voltage rows
  /* THE TWO FINDERS ARE CLICK-DRIVEN, NOT TYPED INTO, and that is the shape this suite could not
@@ -65,12 +67,12 @@ const TOOLS = [
   {'[data-ar="brand"][data-ar-value="suburban"]': {click:true}},
   'ar-result', '233514'],                         // Suburban's magnesium rod, from its own catalogue
  ['anode-rod-no-anode', 'tools/rv-anode-rod.html',
-  {'[data-ar="brand"][data-ar-value="aluminium"]': {click:true}},
-  'ar-result', 'ANODE ROD, AND YOU DO NOT WANT ONE'],
+  {'[data-ar="brand"][data-ar-value="aluminum"]': {click:true}},
+  'ar-result', 'no anode rod'],
  ['anode-rod-by-fitting', 'tools/rv-anode-rod.html',
   {'[data-ar="brand"][data-ar-value="unsure"]': {click:true},
    '[data-ar="fitting"][data-ar-value="plug"]': {click:true}},
-  'ar-result', 'ANODE ROD, AND YOU DO NOT WANT ONE'],
+  'ar-result', 'no anode rod'],
  ['toilet-valve-dometic', 'tools/rv-toilet-valve.html',
   {'[data-tv="flush"][data-tv-value="foot"]': {click:true},
    '[data-tv="brand"][data-tv-value="dometic"]': {click:true},

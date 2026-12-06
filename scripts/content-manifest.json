@@ -1252,8 +1252,8 @@
   "tools/rv-anode-rod.html": {
     "hash": "20d340935d6fb380",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "Hermes: bring onto reader-facing tool standard",
+    "verified_at": "2026-12-06",
     "sources": [],
     "spec": null,
     "spec_waived": true,
