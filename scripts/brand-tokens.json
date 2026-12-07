@@ -159,6 +159,11 @@
       "hex": "#ffffff",
       "role": "ink that sits ON the brand; the button label",
       "dark": "#04211f"
+    },
+    "--band-ink": {
+      "hex": "#006b6b",
+      "role": "band heading ink (.band-cta-t) - same value as the light --ink, but mode-aware because the heading sits on --surface, which flips",
+      "dark": "#7dd3c8"
     }
   },
   "map": {
@@ -184,8 +189,7 @@
     },
     "--ink": {
       "hex": "#006b6b",
-      "role": "band heading ink (.band-cta-t) AND the hero map's deep brand ink (hero-map.js ink())",
-      "dark": "#7dd3c8"
+      "role": "the hero map's deep brand ink (hero-map.js ink()) - do NOT give this a dark value: the map canvas is painted from it"
     },
     "--ocean": {
       "hex": "#007474",

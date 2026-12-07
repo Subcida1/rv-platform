@@ -75,6 +75,7 @@
   --text-2:#55627a;  /* secondary ink */
   --text-3:#67748e;  /* tertiary ink and captions */
   --text-inv:#ffffff;  /* ink that sits ON the brand; the button label */
+  --band-ink:#006b6b;  /* band heading ink (.band-cta-t) - same value as the light --ink, but mode-aware because the heading sits on --surface, which flips */
 
   /* ---- THE HERO MAP's highway layer. --mark reads from the brand, so it
      moved with the rebrand; it was the last blue left in the token block. ---- */
@@ -83,7 +84,7 @@
   --sign-text:#ffffff;  /* sign labelling */
   --mark:#008080;  /* mile markers, centreline and signage: brand ink on the hero map */
   --dash:#d0d5dd;  /* dashed lane markings */
-  --ink:#006b6b;  /* band heading ink (.band-cta-t) AND the hero map's deep brand ink (hero-map.js ink()) */
+  --ink:#006b6b;  /* the hero map's deep brand ink (hero-map.js ink()) - do NOT give this a dark value: the map canvas is painted from it */
   --ocean:#007474;  /* the hero map's mid brand wash */
   --route-body:#008080;  /* the driving route's ribbon: the signature teal, and the one colour on the map that moves */
   --map-fade:100%;  /* map fade fraction */
@@ -289,6 +290,7 @@
   --text-2:#b9c4d4;
   --text-3:#9aa8bd;
   --text-inv:#04211f;
+  --band-ink:#7dd3c8;
   --danger:#ff8b96;
   --danger-bg:#3a1620;
   --danger-edge:#6b2f3c;
@@ -298,7 +300,6 @@
   --warn-bg:#33280a;
   --warn-edge:#6b5518;
   --warn-soft:#e8b23c;
-  --ink:#7dd3c8;
 }
 @media (prefers-color-scheme: dark){
  :root:not([data-mode="light"]){
@@ -329,6 +330,7 @@
     --text-2:#b9c4d4;
     --text-3:#9aa8bd;
     --text-inv:#04211f;
+    --band-ink:#7dd3c8;
     --danger:#ff8b96;
     --danger-bg:#3a1620;
     --danger-edge:#6b2f3c;
@@ -338,7 +340,6 @@
     --warn-bg:#33280a;
     --warn-edge:#6b5518;
     --warn-soft:#e8b23c;
-    --ink:#7dd3c8;
  }
 }
 /* --- END GENERATED BRAND TOKENS, DARK --- */
@@ -5053,7 +5054,7 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
   background:var(--surface);border:1px solid var(--border-2);border-radius:var(--radius);
   box-shadow:var(--shadow)}
 .band-cta-body{flex:1;min-width:260px}
-.band-cta-t{font-size:var(--fs-xl);font-weight:800;color:var(--ink);line-height:1.25}
+.band-cta-t{font-size:var(--fs-xl);font-weight:800;color:var(--band-ink);line-height:1.25}
 .band-cta-p{margin-top:6px;color:var(--text-2);max-width:60ch}
 .band-cta-acts{display:flex;gap:var(--space-3);align-items:center;flex-wrap:wrap}
 @media (max-width:560px){
