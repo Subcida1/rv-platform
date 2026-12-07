@@ -6,7 +6,7 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/guides/rv-battery-disconnect">
  <title>RV battery disconnect: why it will not reconnect</title>
  <meta name="description" content="RV battery disconnect: the latching relay needs voltage to move, so a flat battery cannot throw the switch that would let it charge, and the lamp lies.">
- <link rel="stylesheet" href="assets/css/style.css?v=f61cc89c">
+ <link rel="stylesheet" href="assets/css/style.css?v=63f687c3">
  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -55,12 +55,12 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <div class="callout"><b>The short version:</b> Intellitec states that <b>below 10.5 volts the switch will not connect the battery</b>, and that the remedy is to recharge or jump the battery by direct connection, because the switch cannot do it. The panel lamp shows <b>voltage present on the system</b>, not that the relay is closed, so it can glow with the battery isolated. And on some coaches the <b>propane leak detector is on the switched leg</b>, so turning this switch off silences a safety device.</div>
 
-<h2>What the switch actually is</h2>
+<h2 id="what-the-switch-actually-is">What the switch actually is</h2>
 <p>It is not a switch in the ordinary sense. It is a relay in the battery cable, operated remotely, and Intellitec describes the mechanism plainly: <b>"The Battery Disconnect Relay is a mechanically latching switch. It operates by the momentary application of battery voltage to the coil terminals in one direction for latching (closed), or the other direction for unlatching (open)."</b></p>
 <p>Which means the panel button is not carrying the load, and it is not holding anything. Intellitec: <b>"it requires [no] power to stay open or closed. It only draws power during activation."</b></p>
 <p>That is good design, and it has one consequence that catches people. The relay holds its position without power, but it needs power to <b>change</b> position. There is no external lever and no mechanical override on the standard part, because the whole mechanism sits inside the sealed relay.</p>
 
-<h2>The catch-22, in the maker's troubleshooting table</h2>
+<h2 id="the-catch-22-in-the-maker-s-troubleshooting-table">The catch-22, in the maker's troubleshooting table</h2>
 <p>Intellitec's installation manual lists this among the symptoms and remedies, and it is the plainest sentence on the subject: <b>"Pressing 'USE/STORE' switch will not connect the battery. … Battery may be fully discharged. Recharge battery or 'jump' with direct connections."</b></p>
 <p>Their relay troubleshooting states the threshold: <b>"Relay won't connect/disconnect … Battery voltage below 10.5 Volts - recharge battery."</b> The service manual for the larger relay repeats it: <b>"Check battery voltage, must be greater than 10.5 volts."</b></p>
 <p>So a battery sitting at 10 volts cannot be reconnected by the switch that disconnected it until it has been charged by some other means. This is the loop owners fall into. The coach appears completely dead, the button does nothing, and the conclusion is that the switch or the relay has failed, when in fact the battery is too flat to move it.</p>
@@ -69,14 +69,14 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <b>A lead-acid battery being jumped or charged is off-gassing hydrogen.</b> One spark while it is gassing is an explosion, and Trojan's own rule for charging is blunt: <b>"Charge only in well-ventilated areas. Keep sparks or flames away from a charging battery."</b> Vent the compartment, take rings off, make the last clamp connection on the frame away from the battery rather than on the terminal, and never bridge the posts with a tool, a ring or a hand. If the battery casing is cracked, bulged or warm, do not jump it; replace it.</div>
 <p>Coaches with an automatic disconnect module have the same behavior for a different reason. One Intellitec module <b>"when it senses that the voltage on the battery is less than 12.0 volts… momentarily applies +12 volts to Battery Disconnect relay to disconnect the power"</b>, and then blinks an indicator. So a system designed to protect the battery from being flattened will itself disconnect at 12 volts and leave it there.</p>
 
-<h2>The light does not mean the battery is connected</h2>
+<h2 id="the-light-does-not-mean-the-battery-is-connected">The light does not mean the battery is connected</h2>
 <p>This is where owners are most often misled, and the maker is explicit about it. On the indicator: <b>"The indicator light for that battery will glow, indicating the presence of 12 Volts on the system."</b></p>
 <p>Voltage on the system. Not relay position.</p>
 <p>Intellitec then spells out when the light will lie to you. <b>"If you are plugged into any 120 Vac source, the 'IN USE' indicator light may remain lighted."</b> And the note that covers the rest: <b>"If there is another 12 Volt source on the coach other than the battery (some coaches have built in charger), the COACH LED [may] glow even when the battery is disconnected."</b></p>
 <p>Their own troubleshooting table treats the situation as normal rather than as a fault, asking only whether the coach is plugged in and whether the engine is running. A glowing panel lamp with the relay open is expected behavior, not a defect.</p>
 <p>So the practical rule is: <b>a lit lamp proves there is 12 volts somewhere, and nothing about the battery.</b> Shore power, a generator, the engine alternator or a built-in charger will all light it with the battery sitting isolated on the other side of an open relay.</p>
 
-<h2>What it disconnects, and what stays live</h2>
+<h2 id="what-it-disconnects-and-what-stays-live">What it disconnects, and what stays live</h2>
 <p>Where the relay sits decides the answer, and Intellitec places it in the battery cable itself: <b>"the relay will be inserted 'in-line' with the cable coming from the positive (+) terminal of the battery."</b></p>
 <p>So it isolates the bank rather than just a distribution panel. But Tiffin is careful with its wording, and the word it uses is <b>most</b>.</p>
 <p>Tiffin, on the house side: the switch <b>"can be used to disconnect the 'house' battery from most of the 12 VDC circuits in the motorhome."</b></p>
@@ -84,13 +84,13 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p>The same manual explains why that switch exists in the first place, and gives you the other half of the storage problem: <b>"Because the Propane Gas Leak Detector is connected to the house battery, it is always drawing a small amount of current. Even though this current draw is slight, it could drain the house battery during storage periods when the house battery will not be charged regularly by the engine or shoreline."</b></p>
 <p>So the two halves pull against each other, and both are documented. Leave the disconnect on and the detector quietly drains the battery it is protecting. Turn it off and the detector is silent. That is the actual decision in storage, and it is a decision rather than a default: either the battery stays charged and the alarm stays live, or the coach is buttoned up with propane shut off at the tank and the alarm down with it.</p>
 
-<h2>The switch is a documented reason a battery will not charge</h2>
+<h2 id="the-switch-is-a-documented-reason-a-battery-will-not-charge">The switch is a documented reason a battery will not charge</h2>
 <p>Check this before the converter, the charger or the wiring: the makers name it first. Intellitec: <b>"When the RV is plugged into 120 Vac (or the gen-set is running) and the COACH battery is in the 'USE' position, it is being charged."</b></p>
 
 <p>Airstream, for the manual version: <b>"If you have a manual battery disconnect switch, you'll need to turn the battery disconnect switch to 'on,' and allow it to charge."</b></p>
 <p>Intellitec and Airstream, one sentence between them: shore power does not charge a battery that is not in the circuit. A coach left in store mode with a cord plugged in will sit there indefinitely, keeping its lights on from the converter while the batteries go flat.</p>
 
-<h2 class="center">The label means different things on different coaches</h2>
+<h2 id="the-label-means-different-things-on-different-coaches" class="center">The label means different things on different coaches</h2>
 <p>There is no single convention, and the makers do not agree.</p>
 <table>
 <tbody>
@@ -104,16 +104,16 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p>Intellitec's own diagram puts USE at the <b>bottom</b> of a vertical rocker, while Airstream treats on as connected and required for charging, and Tiffin avoids the words entirely with a rotary master switch.</p>
 <p>So the position that lets your batteries charge depends on your coach, and the panel text is not enough to tell you. What the makers do agree on is which way the batteries charge: the position labeled use, on, or connected, whichever wording your coach uses. If the batteries are not charging and the switch is in store or off, that is the first thing to change.</p>
 
-<h2>What this costs</h2>
+<h2 id="what-this-costs">What this costs</h2>
 <p>Knowing the 10.5 volt threshold turns "the switch is broken" into "charge the battery directly", which is the difference between a tow to a shop and ten minutes with a charger.</p>
 <p>The order to work in when a coach is dead: measure the battery voltage at the terminals rather than trusting the panel lamp. If it is below 10.5 volts, charge or jump the battery directly, because the switch will not move until you do. Once it is above that, operate the switch and confirm the relay has actually changed state. If the batteries will not charge on shore power, check the switch position before the converter, because both makers who document this name the switch first.</p>
 <p>And if the coach is going into storage, know which way is off on your model, and remember that on some coaches that also switches off the propane leak detector.</p>
 
- <h2>Questions this page answers</h2>
+ <h2 id="questions-this-page-answers">Questions this page answers</h2>
 <details class="faq"><summary>Does the battery disconnect switch turn everything off?</summary><p>No, and the makers are careful with the word. Tiffin says the switch disconnects the house battery from most of the 12-volt circuits, and Intellitec places its relay in-line with the positive cable, so it isolates the bank rather than the whole coach. Some loads stay live by design.</p></details>
 <details class="faq"><summary>Does the light on the switch mean the battery is connected?</summary><p>No. Intellitec is explicit that the indicator light shows 12 volts on the system, not relay position, and it can stay lit while you are plugged into any 120-volt source or when another charging source is present.</p></details>
 <details class="faq"><summary>Why will my battery not charge with the switch off?</summary><p>Because the makers name it first. Intellitec: when the RV is on 120 volts and the coach battery is in USE, it is being charged. Airstream, for the manual switch: turn it on and allow it to charge. Check the switch before the converter, the charger or the wiring.</p></details>
-<h2>Related guides</h2>
+<h2 id="related-guides">Related guides</h2>
  <div class="card">
  <p>A disconnect switch left open is one reason a battery does not charge, and <a href="guides/rv-battery-not-charging">battery not charging</a> works through the rest of them. Before storage, <a href="guides/battery-winter-storage">battery care in cold</a> covers what the cold does to the bank. <a href="tools/battery-runtime">The battery runtime calculator</a> works out how long the bank lasts once the switch is doing its job.</p>
  </div>
@@ -124,7 +124,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  </div>
 
 
-<h3>Sources</h3>
+<h3 id="sources">Sources</h3>
 <ul>
 <li><a href="https://intellitec.com/wp-content/uploads/2022/02/53-00066-400-INSTALLATION-GUIDE.pdf" target="_blank" rel="noopener">Intellitec battery disconnect installation guide, 53-00066-400</a>, for what the system is, the remedy when the switch will not connect a discharged battery, the 10.5 volt threshold, the relay position in the battery cable, the charging statement about the USE position, and the indicator light behavior including the note about other 12 volt sources.</li>
 <li><a href="https://intellitec.com/wp-content/uploads/2022/02/53-00507-100-SERVICE-MANUAL.pdf" target="_blank" rel="noopener">Intellitec Battery Disconnect 200 Amp service manual, 53-00507-100</a>, for the latching relay description, the switch direction note, and the 10.5 volt check with the troubleshooting row for a panel light remaining on while the relay is off.</li>

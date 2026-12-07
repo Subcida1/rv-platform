@@ -55,6 +55,9 @@ python3 scripts/build-home-schema.py
 step "build-search-index.py: the site search index"
 python3 scripts/build-search-index.py
 
+step "stamp-heading-ids.py: stable ids on every guide H2/H3"
+python3 scripts/stamp-heading-ids.py --write
+
 step "stamp_assets.py: the asset cache-busters"
 python3 scripts/stamp_assets.py
 

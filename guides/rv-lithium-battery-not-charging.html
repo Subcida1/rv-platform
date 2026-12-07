@@ -6,7 +6,7 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/guides/rv-lithium-battery-not-charging">
  <title>RV Lithium Battery Not Charging: Why It Reads Wrong</title>
  <meta name="description" content="A lithium battery at full charge rests near 13.6 volts, not the 12.7 a lead-acid table shows. Why a healthy bank looks broken, and what the BMS cut-off does.">
- <link rel="stylesheet" href="assets/css/style.css?v=f61cc89c">
+ <link rel="stylesheet" href="assets/css/style.css?v=63f687c3">
  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -52,7 +52,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <div class="sec prose">
 <div class="wrap narrow">
-<h2>Why a lithium battery reads differently</h2>
+<h2 id="why-a-lithium-battery-reads-differently">Why a lithium battery reads differently</h2>
 <div class="card">
 <p>A lithium iron phosphate (LiFePO4) house battery does the same job as a lead-acid one and follows the same rules about charging one source at a time, but almost every number a lead-acid test relies on changes. Two of those differences make a healthy lithium bank look broken, and one makes a broken one look fine.</p>
 <p>The resting voltage is the first. Lead-acid sits near <b>12.7 volts</b> at full charge and the common tables are built around that figure. Battle Born's voltage table for its 12-volt lithium battery puts a rested full battery at <b>13.6 volts</b>, its own recharge threshold at <b>13.3 volts</b>, and 0 percent at about <b>10 volts</b>. So a full lithium battery reads where a lead-acid battery reads only while it is being charged, and a lithium battery reading 12.7 volts is roughly half empty.</p>
@@ -60,7 +60,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p>The third is the charger's voltage. The maker's charging figures for that battery are <b>14.2 to 14.6 volts for absorption and 13.4 to 13.8 for float</b>, with a BMS cut-off at <b>14.7 volts</b>, and Progressive Dynamics' lithium converter is nominally <b>14.6 volts</b> where its lead-acid unit is 13.6. A lithium coach whose shore power reads a steady 13.6 is being floated, not fully charged, and one whose converter is still set to a lead-acid profile never reaches the last part of the range.</p>
 </div>
 
-<h2>What the same test tells you on lithium</h2>
+<h2 id="what-the-same-test-tells-you-on-lithium">What the same test tells you on lithium</h2>
 <div class="card">
 <p>The test on the <a href="guides/rv-battery-not-charging">battery not charging guide</a> still works: rest the battery, read it, switch on one source, read again, turn it off before the next. Only the expectation changes.</p>
 <ul>
@@ -70,31 +70,31 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </ul>
 </div>
 
-<h2>The shutoff that looks like a dead battery</h2>
+<h2 id="the-shutoff-that-looks-like-a-dead-battery">The shutoff that looks like a dead battery</h2>
 <div class="card">
 <p>A lithium battery has a <b>built-in battery management system</b> (BMS) that disconnects the cells when it decides something is wrong: the voltage went too low, the current too high, or the cells got too hot or, on a heated model, too cold to charge. When it does that the whole coach goes dark at once and every source reads nothing at the terminals. It is not a flat battery and not a failed charger, and on a battery with a Bluetooth monitor you can often see the reason in the app.</p>
 <p>The maker's figures say where those limits sit: a recommended low voltage disconnect at <b>10.5 volts</b>, a discharge cut-off at <b>10 volts</b>, and a high voltage cut-off at <b>14.7 volts</b>. A bank that died overnight while the loads were small is more likely to have hit the low limit than to have been drained.</p>
 <p>The test that separates a shutoff from a flat battery is the same one the lead-acid page uses, run from the other end: <b>read the charger's output at its own terminals</b>, then read the battery. If the charger is producing 14-plus volts and the battery reads close to 10, the battery has disconnected itself. If the charger produces nothing either, the fault is upstream of the battery. Many BMS units reconnect by themselves once the condition clears, so a bank that comes back after an hour on a charger has told you which one it was.</p>
 </div>
 
-<h2>Where the lithium charging path is different</h2>
+<h2 id="where-the-lithium-charging-path-is-different">Where the lithium charging path is different</h2>
 <div class="card">
-<h3>Shore power and the converter</h3>
+<h3 id="shore-power-and-the-converter">Shore power and the converter</h3>
 <p>A converter built for lithium has a mode switch: Progressive Dynamics' unit selects either a constant <b>14.6 volts</b> for lithium or a three-stage profile for lead-acid. A converter left on the lead-acid profile still charges a lithium battery, slowly and incompletely, and the symptom is a bank that never gets past about 80 percent however long it stays plugged in.</p>
-<h3>The tow vehicle</h3>
+<h3 id="the-tow-vehicle">The tow vehicle</h3>
 <p>The charge line through the seven-way connector is unchanged, and it matters more here, because a lithium bank can be pulled down much further than a lead-acid one without damage and then wants a much larger charge to come back. Battle Born's own isolation manager, fitted between the tow vehicle and the coach, <b>connects for 15 minutes then disconnects for 20</b>, repeats until the bank is charged, and disconnects when the alternator exceeds <b>14.4 volts</b> or the coach bank rests above <b>13.4 volts</b>. A reading taken at an instant during that cycle can show no charge while the system is working, so watch it over a few minutes.</p>
-<h3>Solar</h3>
+<h3 id="solar">Solar</h3>
 <p>A solar controller needs a lithium profile for the same reason the converter does: the absorption voltage it has to reach is higher than a lead-acid setting provides. The same test applies, with the same expected reading of about 14.2 to 14.6.</p>
 </div>
 
-<h2>What it costs</h2>
+<h2 id="what-it-costs">What it costs</h2>
 <div class="card">
 <p>The cheap outcome here is a setting: a converter or controller switched from a lead-acid profile to its lithium profile, or a battery reconnected by its own BMS once the cause is cleared.</p>
 <p>The next step up is a part that is doing its job badly rather than failing: a converter without a lithium mode, or a controller that cannot reach 14.2 volts. Those are replaced rather than repaired.</p>
 <p>The expensive outcome is a battery replaced for a fault that was never in the battery. A lithium bank is the most costly component in the power system, so the readings above are worth taking before any part is bought.</p>
 </div>
 
-<h2>Related guides</h2>
+<h2 id="related-guides">Related guides</h2>
 <div class="card">
 <p>The isolation test and the lead-acid numbers are on <a href="guides/rv-battery-not-charging">the battery not charging guide</a>, and the converter's own modes are on <a href="guides/rv-converter-not-charging">the converter guide</a>. For a solar bank, <a href="guides/rv-solar-not-charging">the solar guide</a> covers the controller and the panels, and <a href="tools/solar-sizing">the solar sizing calculator</a> works out how many panel watts a day's use needs. <a href="tools/battery-runtime">The battery runtime calculator</a> shows how long a given bank carries a given load, and <a href="guides/battery-winter-storage">the battery storage guide</a> covers what a lithium bank needs across a season.</p>
 </div>
@@ -105,7 +105,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  </div>
 
 <div class="card srcs">
-<h3>Sources</h3>
+<h3 id="sources">Sources</h3>
 <ul>
  <li><a href="https://cdn.shopify.com/s/files/1/0981/3924/2777/files/BB10012_Data_Sheet.pdf" target="_blank" rel="noopener">Battle Born Batteries BB10012 100 Ah 12 V LiFePO4 data sheet: absorption, float, rebulk and BMS protection voltages (PDF)</a></li>
  <li><a href="https://battlebornbatteries.com/blogs/articles/faq-11-charger-accessories" target="_blank" rel="noopener">Battle Born Batteries, charger accessories: the AGM charger setting, and how the battery isolation manager cycles</a></li>

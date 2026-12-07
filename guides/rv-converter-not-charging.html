@@ -6,7 +6,7 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/guides/rv-converter-not-charging">
  <title>RV Converter Not Charging the Battery: Find the Break</title>
  <meta name="description" content="RV converter not charging the battery? Two voltage readings show whether the converter is fine or the wiring is open, plus the pass test makers publish.">
- <link rel="stylesheet" href="assets/css/style.css?v=f61cc89c">
+ <link rel="stylesheet" href="assets/css/style.css?v=63f687c3">
  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -93,7 +93,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <figcaption>The converter is only the first link. Up to four break points sit between it and the battery, depending on how yours is wired: the reverse polarity fuses, the battery branch fuse, the inline fuse, and the <a href="guides/rv-battery-disconnect">battery disconnect</a> switch. Every one of them leaves the converter testing perfectly. Original diagram, OriginRV.</figcaption>
  </figure>
 
- <h2>The whole path, in one diagram</h2>
+ <h2 id="the-whole-path-in-one-diagram">The whole path, in one diagram</h2>
  <p>Shore power feeds the outlets and the converter. The converter charges the battery, and the battery runs the 12 volt loads and, through an inverter, can run outlets when the coach is unplugged.</p>
  <figure>
  <svg viewBox="0 0 920 430" width="100%" role="img" aria-label="The whole 12 volt and 120 volt power path of an RV, from the shore pedestal through the converter to the battery and the twelve volt loads, and from the battery through the inverter to the 120 volt outlets">
@@ -152,106 +152,106 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <figcaption>The whole path, not just the charging half. Shore power feeds the outlets and the converter; the converter charges the battery; the battery runs the 12 volt loads and, through an inverter, can run 120 volt outlets when there is no shore power. The converter and the inverter are different devices doing opposite jobs, and the two 120 volt sources are kept apart by a transfer switch. Original diagram, OriginRV.</figcaption>
  </figure>
 
- <h2>Start here: What your symptom means</h2>
+ <h2 id="start-here-what-your-symptom-means">Start here: What your symptom means</h2>
  <div class="card">
- <h3>Everything 12-volt dies as soon as you unplug</h3>
+ <h3 id="everything-12-volt-dies-as-soon-as-you-unplug">Everything 12-volt dies as soon as you unplug</h3>
  <p>The converter is carrying the whole load and the battery is contributing nothing. Either the battery is finished, or it is not being charged.</p>
  <p><b>Lights are bright on shore power and normal on battery, but the battery never seems to gain.</b> Charging is partial or slow. Check the path, then check whether the converter is simply small for the bank.</p>
- <h3>The converter is completely dead, no output at all</h3>
+ <h3 id="the-converter-is-completely-dead-no-output-at-all">The converter is completely dead, no output at all</h3>
  <p>Check the reverse polarity fuses first, before anything else. WFCO's own troubleshooting procedure opens exactly there: <b>"If there is no DC output coming from the WF-9800 Series Converter-Charger output lugs, first check the reverse polarity fuses on the rear panel."</b> Progressive Dynamics starts one step earlier, with the converter's own output voltage, and only reaches the fuse when that reads zero. Same fault, two different first moves, so start with whichever your converter's manual puts first.</p>
- <h3>The converter hums or the lights flicker</h3>
+ <h3 id="the-converter-hums-or-the-lights-flicker">The converter hums or the lights flicker</h3>
  <p>Possible internal fault or an overheated unit. Progressive Dynamics lists thermal shutdown as a cause of no output and says to check airflow and let it cool.</p>
- <h3>It worked before you changed the battery</h3>
+ <h3 id="it-worked-before-you-changed-the-battery">It worked before you changed the battery</h3>
  <p>Stop and check the reverse polarity fuses. WFCO is explicit that a reversed connection, even for one second, blows them.</p>
- <h3>The battery charges on a long drive but not on shore power</h3>
+ <h3 id="the-battery-charges-on-a-long-drive-but-not-on-shore-power">The battery charges on a long drive but not on shore power</h3>
  <p>That points at the converter or its AC supply rather than the battery, because the alternator and the converter are charging the same bank by different routes.</p>
  </div>
 
- <h2>The charging path, and where it breaks</h2>
+ <h2 id="the-charging-path-and-where-it-breaks">The charging path, and where it breaks</h2>
  <div class="card">
  <p>Charging travels from the converter along a short chain to the battery. Understanding this chain is worth more than any amount of testing at random, because each link has a specific symptom.</p>
- <h3>First, the converter output itself</h3>
+ <h3 id="first-the-converter-output-itself">First, the converter output itself</h3>
  <p>It produces around 13.6 volts DC. One caveat belongs here: 13.6 volts is the figure for a lead-acid bank. A lithium bank runs a different profile entirely, 13.6 to 14.6 in two stages on the WFCO auto-detecting units, so a 13.6 volt reading on a lithium setup is not the same clean bill of health it is on a flooded or AGM one. A failed converter gives either nothing or a low reading.</p>
- <h3>Second, the reverse polarity fuses on the converter</h3>
+ <h3 id="second-the-reverse-polarity-fuses-on-the-converter">Second, the reverse polarity fuses on the converter</h3>
  <p>Their stated job is to protect the converter if the battery is connected backwards, but the manuals reveal something more important: they are also the main connection between the converter and the DC fuse board. That means when they blow, charging stops completely rather than merely being protected. WFCO warns that a reversed battery connection, even if only for a second, will blow them, and publishes the ratings per model, from a single 40 amp fuse up to two 40 amp fuses depending on output.</p>
- <h3>Third, the battery branch fuse on the DC board</h3>
+ <h3 id="third-the-battery-branch-fuse-on-the-dc-board">Third, the battery branch fuse on the DC board</h3>
  <p>The battery positive is a dedicated fused circuit on the panel. WFCO publishes these per model. On the 8700-AD series the battery circuit is 30 amps: circuit four on the WF-8725-AD, and circuit six on the WF-8735-AD and the WF-8740-AD. Check your panel rather than assuming.</p>
- <h3>Fourth, an inline fuse or breaker in the battery positive lead</h3>
+ <h3 id="fourth-an-inline-fuse-or-breaker-in-the-battery-positive-lead">Fourth, an inline fuse or breaker in the battery positive lead</h3>
  <p>This is installed by the RV maker rather than the converter maker, and WFCO notes it is often an auto-resetting thermal type located within about eighteen inches of the battery positive terminal. When it is open, charging stops but your 12-volt loads still work, which is a distinctive combination. WFCO's own instruction for a converter reading zero at the battery is to check for exactly this.</p>
- <h3>Fifth, the battery disconnect switch</h3>
+ <h3 id="fifth-the-battery-disconnect-switch">Fifth, the battery disconnect switch</h3>
  <p>This physically separates the battery from the coach 12-volt bus. WFCO names an open disconnect alongside an open fuse as a cause of no charge. Whether the converter is wired on the battery side or the coach side of the disconnect varies by RV, so the only reliable test on your own unit is to measure battery voltage with the switch on and again with it off and see whether the reading changes.</p>
  <p><b>And then the battery itself,</b> plus the wiring and grounds that carry the current. Loose, corroded or undersized battery wiring all limit charging, and a battery with a shorted cell cannot be charged no matter how good the converter is.</p>
  </div>
 
- <h2>The pass test, and the numbers to expect</h2>
+ <h2 id="the-pass-test-and-the-numbers-to-expect">The pass test, and the numbers to expect</h2>
  <div class="card">
  <p>WFCO and Progressive Dynamics both publish an output-voltage pass test, and the expected figures differ by series.</p>
- <h3>Where each maker puts the meter</h3>
+ <h3 id="where-each-maker-puts-the-meter">Where each maker puts the meter</h3>
  <p>The makers differ on where to read: WFCO has you meter at the disconnected battery cables, and Progressive Dynamics at the converter's own output terminals. The two-reading method does both.</p>
  <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>These pass tests run the converter live.</b> The makers' procedures connect shore power and meter at the terminals: a 120-volt-energized box with the cover off. Open the cover only with the coach unplugged from shore power, and when you do make a live reading, the probes go on the two meter points and touch nothing else: no bridge, no slip, no ring. If reading a live 120-volt circuit is not a job you are sure of, stop here and hand the meter to a technician.</div>
  <p><b>WFCO, 8900 series:</b> if the voltage reads 13.6 volts DC plus or minus 0.2 with no load, the converter is functioning properly. The 8700-AD series window is wider, 13.6 to 14.4, and the 9900 series shares the WF-9800 deckmount manual, which gives the same 13.6 to 14.4. On the lithium-capable 8900LiS, the lead-acid switch position should read 13.6 plus or minus 0.2, and the lithium position 13.6 to 14.6.</p>
  <p><b>Progressive Dynamics, current guidance:</b> loosen the screw and disconnect the negative battery wire, then read. The voltage should be 13.6 volts, or 14.6 for lithium models, plus or minus three tenths. If it is in that range, the converter is good. Their older PD4000 documents give normal as 13.6, boost as 14.4, and storage as 13.2, described as approximate rather than with a stated tolerance. The 9100 and 9200 series manuals describe the unit as working properly if the voltage is above 13 volts on 12-volt models.</p>
- <h3>What the failure looks like</h3>
+ <h3 id="what-the-failure-looks-like">What the failure looks like</h3>
  <p>Zero volts with AC present is a converter fault. Progressive Dynamics says to check the reverse battery protection fuses at that point, and if they are good, to move on to the AC input voltage. Their listed causes for no output are AC power not connected, blown external fuses usually through reverse polarity, a short circuit, a thermal shutdown, or an over-voltage shutdown which happens above 132 volts input. For low rather than absent output they list an excessive load, an AC input outside 105 to 130 volts, or a battery with a bad cell.</p>
  </div>
 
- <h2>Two readings that find the break</h2>
+ <h2 id="two-readings-that-find-the-break">Two readings that find the break</h2>
  <div class="card">
  <p>Two readings, and both come from the manufacturers' troubleshooting procedures.</p>
  <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>Both readings are taken on a live converter.</b> The makers' procedures connect shore power and meter at the terminals, so the box is 120-volt energized with the cover off, and the battery cables you are reading carry a stored charge. Unplug from shore power before the cover comes off, and when you make the live reading the probes go on the two meter points and touch nothing else. If a live reading is not a job you are sure of, stop here and hand the meter to a technician.</div>
- <h3>Reading one, at the converter</h3>
+ <h3 id="reading-one-at-the-converter">Reading one, at the converter</h3>
  <p>Disconnect the battery cables and measure across the converter output. You want the figure from the pass test, around 13.6 volts.</p>
- <h3>Reading two, at the battery cables</h3>
+ <h3 id="reading-two-at-the-battery-cables">Reading two, at the battery cables</h3>
  <p>Still with the cables disconnected from the battery, measure across the positive and negative leads themselves. You should see the same figure. This is the step that catches the fault, and Progressive Dynamics words it precisely: if the voltage is not there at the battery leads, there is a problem with the leads to the battery, so check the inline fuse in the positive lead near the battery.</p>
  <div class="callout flag flag-damage"><span class="flag-h">Can damage equipment</span>
 <b>Both readings run the converter with its battery load removed.</b> With the cables off the battery there is nothing to buffer the coach's 12 volt loads, so lights and fans can behave oddly and the converter carries the whole load on its own. Keep the meter on it for seconds rather than minutes, and reconnect the cables before anything else is switched on.</div>
- <h3>How to read the result</h3>
+ <h3 id="how-to-read-the-result">How to read the result</h3>
  <p>Correct at the converter and correct at the cables means the charging side is fine and your fault is the battery or its terminal connections. Correct at the converter and absent at the cables means the converter is fine and one of the break points on the diagram is open. Low at the converter, below the pass figure but not zero, points at the converter itself rather than at the path, because everything between it and the battery can only subtract voltage, not add it. In the first two cases, and this is the point, the converter is not the problem and should not be replaced.</p>
- <h3>Then check the AC side if both readings were dead</h3>
+ <h3 id="then-check-the-ac-side-if-both-readings-were-dead">Then check the AC side if both readings were dead</h3>
  <p>Progressive Dynamics gives the acceptable input window as 105 to 130 volts AC on the PD4135, and WFCO cites the same 105 to 130. Outside that range, or with no AC at all, the converter cannot work. A tripped breaker on the converter circuit is a cheap fault that looks like an expensive one.</p>
- <h3>The disconnect-switch reading</h3>
+ <h3 id="the-disconnect-switch-reading">The disconnect-switch reading</h3>
  <p>Measure battery voltage with the disconnect switch on and again with it off. If nothing changes, the converter is on the coach side of the switch and the switch is not your problem. If the reading disappears when you switch off, you have found the interruption.</p>
  </div>
 
- <h2>Why 13.6 volts is not a fault</h2>
+ <h2 id="why-13-6-volts-is-not-a-fault">Why 13.6 volts is not a fault</h2>
  <div class="card">
  <p>A healthy converter steps through a charging profile rather than holding one voltage.</p>
  <p>Both manufacturers publish the same three-stage behavior. WFCO runs bulk at 14.4 volts, absorption at 13.6, and float at 13.2. Progressive Dynamics runs boost at 14.4, normal at 13.6, and storage at 13.2, adding a 15 minute burst at 14.4 every 21 hours to stir the batteries. WFCO enters bulk when the output current reaches its maximum, which is what a deeply discharged battery asks for, and it holds bulk until the current falls to about five amps or four hours pass, whichever comes first. It reaches float, 13.2 volts, only after a long stretch at absorption with almost no load.</p>
  <p><b>In WFCO's own words:</b> even in normal absorption mode at 13.6 volts, your batteries are being charged, just at a slower rate. That is not a defect, it is the design. A deeply discharged bank on a converter spends most of its time in the slow stage, which can look like a converter that is not working.</p>
- <h3>How to tell the difference between slow and broken</h3>
+ <h3 id="how-to-tell-the-difference-between-slow-and-broken">How to tell the difference between slow and broken</h3>
  <p>Put a load on the system, or run the bank down, then watch whether the converter climbs into bulk at 14.4 volts and whether charge current appears at the battery. The current is the easier of the two to read: a clamp meter goes around the positive cable at the battery, so nothing is disconnected and nothing is interrupted. Expect a fraction of the converter's rating rather than all of it, because the stages taper as the bank fills, and read the two together: a bank that is well down and taking almost nothing while the voltage at the converter is right is the wiring, not the charger. If it goes into bulk under load, it is working. If it stays at 13.2 volts with a discharged battery and no load, it may be stuck in storage rather than broken.</p>
- <h3>Lithium changes the numbers</h3>
+ <h3 id="lithium-changes-the-numbers">Lithium changes the numbers</h3>
  <p>WFCO's auto-detecting units recognize the chemistry and adjust the profile without switches, running 13.2 to 14.4 for lead-acid in three stages and 13.6 to 14.6 for lithium in two, with a bulk target of 14.4 for lead-acid and 14.6 for lithium. Progressive Dynamics handles it with a switch position that holds a constant 14.6 volts and disables the staging. If your charger is set for the wrong chemistry, the battery will be chronically undercharged or overcharged and it will look like a fault.</p>
  </div>
 
- <h2>Bad battery, or failed charging?</h2>
+ <h2 id="bad-battery-or-failed-charging">Bad battery, or failed charging?</h2>
  <div class="card">
  <p>These two produce the same complaint and need opposite repairs.</p>
- <h3>The manufacturer's threshold</h3>
+ <h3 id="the-manufacturer-s-threshold">The manufacturer's threshold</h3>
  <p>WFCO states that any battery reading below 12 volts while disconnected is a possible indication of battery trouble. </p>
- <h3>Two things the makers tell you to check</h3>
+ <h3 id="two-things-the-makers-tell-you-to-check">Two things the makers tell you to check</h3>
  <p>Progressive Dynamics lists bad battery cells in its low-output table, with the action simply being to replace the battery, and WFCO's own troubleshooting checklist asks whether the battery has been tested for shorted cells before you call their support line. A battery that will not hold a charge after a proper rest is the one to test.</p>
- <h3>The resting voltage test</h3>
+ <h3 id="the-resting-voltage-test">The resting voltage test</h3>
  <p>Charge the battery, then disconnect it and leave it idle with nothing charging or discharging for at least six hours and preferably twenty four. Then read it against the maker's table. Trojan's runs in ten percent steps: <b>12.73 volts at full charge, 12.10 at half, 11.66 at a fifth</b>, down to 11.51 at ten percent. A battery that reads below 12 after a full charge and a proper rest has a problem of its own. The rest period is what makes the reading mean anything.</p>
- <h3>The hydrometer, for flooded batteries</h3>
+ <h3 id="the-hydrometer-for-flooded-batteries">The hydrometer, for flooded batteries</h3>
  <p>A fully charged cell should read a specific gravity around 1.277 with a tolerance of about seven thousandths. Voltage tells you the average of six cells; specific gravity tells you about each one, which is how you catch a single failing cell that the voltmeter averages away.</p>
- <h3>Decide with the resting voltage</h3>
+ <h3 id="decide-with-the-resting-voltage">Decide with the resting voltage</h3>
  <p>Converter passes its test and the cable reading matches, but the battery rests below about 12.1 volts, which is half charge on Trojan's table, or it fails a load test: the battery is the problem. Converter fails its test, or the path is open: the charging system is the problem and the battery may be fine. Both can be true at once.</p>
  </div>
 
- <h2>Is the converter simply too small?</h2>
+ <h2 id="is-the-converter-simply-too-small">Is the converter simply too small?</h2>
  <div class="card">
  <p>An overloaded converter produces the same low output as a failed one.</p>
  <p><b>Progressive Dynamics lists excessive load for the converter</b> as a cause of low output, with the action being to reduce the load or install a larger converter. They also give a practical floor for sizing: battery size should not be less than the converter size in amps. Xantrex publishes recommended maximum bank sizes for its units, 220 amp hours for the 40 and 60 amp models, and 400 amp hours for the 80 amp.</p>
- <h3>The recharge times</h3>
+ <h3 id="the-recharge-times">The recharge times</h3>
  <p>Progressive Dynamics documents a 125 amp hour battery discharged to 10.5 volts reaching full charge in about 70 hours on a 60 amp converter running at 13.6 volts without boost. With their boost function that becomes 90 percent in two to three hours and full in roughly fifteen. Cummins Onan gives the same shape of answer from the generator side: a 100 amp charger bringing a 600 amp hour bank from 60 percent takes about 4.2 hours.</p>
- <h3>The wiring matters as much as the rating</h3>
+ <h3 id="the-wiring-matters-as-much-as-the-rating">The wiring matters as much as the rating</h3>
  <p>The wire can be the limit rather than the rating. Before deciding you need a bigger converter, measure the actual charge current at the battery and see whether it matches what the unit is rated to deliver. If it does not, the fault is the wire, not the rating.</p>
  </div>
 
- <h2>What fails, and the order to check it</h2>
+ <h2 id="what-fails-and-the-order-to-check-it">What fails, and the order to check it</h2>
  <div class="card">
  <p><b>Documented failure points, in a workable order (your own manual may start elsewhere):</b></p>
  <p>One, blown reverse polarity fuses, caused by a battery connected backwards even momentarily. Two, the battery branch fuse on the DC board, which the panel's own labeling identifies per model. Three, an open inline fuse or breaker in the battery positive lead. Four, the battery disconnect switch open, or the charger wired on the wrong side of it. Five, a bad or shorted battery cell. Six, loose, corroded or undersized battery wiring and grounds. Seven, a failed converter with no output while AC is present. Eight, a converter that is undersized or loaded out. Nine, a problem with the AC supply, including a tripped breaker or an over-voltage shutdown, where your particular model has one and names its own threshold. Ten, converter overheating with poor ventilation. Eleven, storage mode being mistaken for a fault.</p>
@@ -263,7 +263,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <p>If you are being quoted a converter replacement without a two-reading test having been done, ask for the reading at the battery cables before agreeing to anything. It is one number, and it either confirms the diagnosis or replaces it with a two dollar fuse.</p>
  </div>
 
- <h2>Related guides</h2>
+ <h2 id="related-guides">Related guides</h2>
  <div class="card">
  <p>Start with the <a href="guides/rv-12-volt-problems">12-volt diagnostic guide</a> if you have not already, because it lays out the whole system and the voltage-drop method.</p>
  <p>If the generator runs but the batteries do not charge, that is a different path to the same symptom, covered in <a href="guides/rv-generator-not-charging">generator not charging</a>. If a fuse blows again as soon as you replace it, you have a short rather than a charging fault, and that is <a href="guides/rv-fuse-keeps-blowing">fuse keeps blowing</a>.</p>
@@ -280,7 +280,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <details class="faq"><summary>Is it worth replacing the converter or repairing it?</summary><p>Run the manufacturer checks first, because Progressive Dynamics states directly not to replace the converter unless those checks have been performed. labor and access drive the bill rather than parts: the converter is the one real part in the chain and the hardest to reach, while a reverse polarity fuse costs a few dollars and an open inline fuse is often less. Proving which one you have before buying anything decides the part you buy.</p></details>
  <details class="faq"><summary>Can a converter be too small to charge the battery?</summary><p>Yes, and Progressive Dynamics lists it as excessive load for the converter. There is a practical floor too: Progressive Dynamics advises that battery size should not be less than the converter size in amps, and Xantrex publishes maximum bank sizes for its units of 220 and 400 amp hours. A small converter on a large bank with the fridge running will charge very slowly or appear not to charge at all.</p></details>
  <div class="card srcs">
- <h3>Sources</h3>
+ <h3 id="sources">Sources</h3>
  <ul>
   <li><a href="https://www.wfcotech.com/support/faq/" target="_blank" rel="noopener">WFCO converter support FAQ</a>: the converter-first diagnostic rule, the AC-supply and reverse-polarity fault points, and the charging-profile figures.</li>
   <li><a href="https://www.progressivedyn.com/service/troubleshooting-guides/power-converters/" target="_blank" rel="noopener">Progressive Dynamics converter troubleshooting guide</a>: the two-step test order, output voltage first and AC input voltage second.</li>

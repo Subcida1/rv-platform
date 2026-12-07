@@ -770,6 +770,17 @@ input,select,textarea{font-family:inherit}
 .callout.flag-damage .flag-h{color:var(--warn)}
 .callout.flag-money{background:var(--tint-bg);border-color:var(--tint-edge);border-left-color:var(--b1)}
 .callout.flag-money .flag-h{color:var(--b1)}
+/* ON THIS PAGE: an in-page jump list for long reference guides. Only the mono/label typography and
+   the .link class are reused, so it reads as the same page and adds no second visual language. One
+   column on phones, two from 720px. The left rule is quieter than a callout: no fill, text-3 edge. */
+.page-toc{margin:22px 0 6px;padding:2px 0 2px 16px;border-left:2px solid var(--border-2)}
+.page-toc-h{display:block;font-weight:800;font-size:var(--fs-xs);letter-spacing:.06em;
+  text-transform:uppercase;color:var(--text-3);margin:0 0 8px}
+.page-toc ul{list-style:none;margin:0;padding:0;columns:1}
+.page-toc li{margin:0 0 4px;font-size:var(--fs-sm);color:var(--text-2)}
+.page-toc a{color:var(--text-2);text-decoration:none}
+.page-toc a:hover{text-decoration:underline}
+@media (min-width:720px){.page-toc ul{columns:2;column-gap:32px}}
 /* THE GUIDE'S TABLES FILL THE WIDTH AND READ LEFT TO RIGHT. Ty, 2026-10-08: "The table is still
    skinny AF it looks odd." Two screen rules written for other pages were doing it. .man-table is
    capped at max-width:520px, which is right for a narrow data table and wrong for a three-column

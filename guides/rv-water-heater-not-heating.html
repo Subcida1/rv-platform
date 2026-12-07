@@ -6,7 +6,7 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/guides/rv-water-heater-not-heating">
  <title>RV Water Heater Not Heating: Troubleshooting Guide</title>
  <meta name="description" content="RV water heater not heating? The ECO reset, gas and electric troubleshooting, Suburban vs Atwood, bypass valves, and when to call a technician.">
- <link rel="stylesheet" href="assets/css/style.css?v=f61cc89c">
+ <link rel="stylesheet" href="assets/css/style.css?v=63f687c3">
  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -57,7 +57,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p><b>If the furnace also stopped working on gas,</b> the shared part is the propane system rather than either appliance. See <a href="guides/rv-two-appliances-stopped">Two appliances stopped at once</a> for why the two largest gas consumers fail first.</p>
 
 
- <h2>Start here: Match your heater to its fault</h2>
+ <h2 id="start-here-match-your-heater-to-its-fault">Start here: Match your heater to its fault</h2>
  <div class="card">
  <p><b>No hot water at all.</b> It could be either side. Do the tank and valve checks first, they are free, then test each heat source in turn.</p>
  <p><b>Works on propane, not electric.</b> The fault is almost always electric-side: the element, a switch, or 120-volt power. The two systems share only the tank, so this split narrows the search fast.</p>
@@ -65,7 +65,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <p><b>Warm but never hot.</b> Usually a bypass valve left partially open, or cold water mixing into the hot line.</p>
  </div>
 
- <h2>What is inside one</h2>
+ <h2 id="what-is-inside-one">What is inside one</h2>
  <p>Almost every fault on this page sits in one of six parts, and a picture of them is worth more than the list.</p>
  <figure>
  <svg viewBox="0 0 880 400" width="100%" role="img" aria-label="A cutaway of a tank-style RV water heater, showing the tank, the electric heating element, the propane burner and flue, the thermostat and ECO, the temperature and pressure relief valve, the anode rod, and the winterization bypass valves">
@@ -112,27 +112,27 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <figcaption>A cutaway of a tank-style heater, with the winterization bypass on the left because it is part of the same plumbing. The electric element and the propane burner are two routes to one tank, each with its own thermostat, and the ECO is the over-temperature backup above them. The anode rod is a Suburban part that is meant to be consumed. The temperature and pressure relief valve is the safety outlet, and opening it by hand is not routine maintenance. Original diagram, OriginRV.</figcaption>
  </figure>
 
- <h2>The free checks: Tank, valves, and switches</h2>
+ <h2 id="the-free-checks-tank-valves-and-switches">The free checks: Tank, valves, and switches</h2>
  <div class="card">
- <h3>Is the tank actually full?</h3>
+ <h3 id="is-the-tank-actually-full">Is the tank actually full?</h3>
  <p>If the RV was winterized and the drain plug or anode was left out, the tank is empty, and an empty tank burns out the electric element in seconds. Suburban's manual states that running the heater without water "may result in damage to the tank and/or controls" and that "this type of damage is not covered by the limited warranty". <b>A hot faucet will not tell you the truth here:</b> if the bypass valves are still in winter mode, cold water crosses into the hot line and runs perfectly steady while the tank behind it is dry. So check the bypass setting first, then confirm the tank itself from the tank rather than the plumbing, by lifting the lever on the temperature and pressure relief valve on the heater's exterior face and letting water escape. Do that on a heater that has been off long enough to be cool: that lever discharges near-boiling water and steam right where your hand is, which is exactly why opening it is a safety test rather than routine maintenance. That is the one check that comes from the tank rather than from the plumbing around it.</p>
  <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>Two ways a water heater hurts.</b> Dry-fire: an empty tank burns out the electric element in seconds: confirm the tank is full from the tank, not from a hot faucet, before anything is switched on. And the relief valve: it discharges near-boiling water and steam at your hand, so it is lifted only on a heater that has been off long enough to be cool, and it is never removed or plugged.</div>
  </div>
  <div class="card">
- <h3>Is the bypass still in winter mode?</h3>
+ <h3 id="is-the-bypass-still-in-winter-mode">Is the bypass still in winter mode?</h3>
  <p>If the RV was winterized, the bypass valves may still be set to route water around the heater. In that mode the heater never fills and you get cold water even though everything runs. On the common three-valve setup, two valves on the water lines and one on the bypass loop, normal operation is the two line valves open and the center bypass valve closed. If they are set the other way, flip them and give the heater time to fill.</p>
  </div>
  <div class="card">
- <h3>Are the outside shower faucets off?</h3>
+ <h3 id="are-the-outside-shower-faucets-off">Are the outside shower faucets off?</h3>
  <p>An outdoor shower with both faucets open can let cold water cross into the hot line and dilute the heat. Close them fully, both handles, then re-test.</p>
  </div>
  <div class="card">
- <h3>Check both switches, including the hidden one</h3>
+ <h3 id="check-both-switches-including-the-hidden-one">Check both switches, including the hidden one</h3>
  <p>Many RV water heaters have an on-off rocker switch behind the exterior access door, on the face of the unit, separate from the indoor switch. It is easy to miss and a common reason a heater suddenly stops. Check the indoor switch and the one behind the access door before anything else.</p>
  </div>
 
- <h2>The ECO reset: The fix you check before parts</h2>
+ <h2 id="the-eco-reset-the-fix-you-check-before-parts">The ECO reset: The fix you check before parts</h2>
  <div class="card">
  <p>Behind the same exterior access panel sits the emergency cutoff, or ECO, a high-limit safety switch that trips at about 180&deg;F. It exists to shut the heat off when the thermostat fails closed and lets the water temperature climb unchecked. On a Suburban gas-electric unit there are two of them, one for the 120-volt element and one on the 12-volt side that feeds the gas valve, so a trip can kill either side or both. When one trips it stays tripped until somebody resets it, which is why a heater can simply stop working one day with no other symptom.</p>
  <p>The temperatures are published, and they differ by brand and by heat source, which is why the reset behaves inconsistently from one RV to the next. Suburban's service manual states that a temperature above <b>180&deg;F</b> trips a manual reset on both the gas burner and the electric element, and that the reset will not hold until the water is back below <b>110&deg;F</b>. Atwood's service manual puts the gas side ECO at above <b>180&deg;F</b> and the electric side at above <b>170&deg;F</b>, and gives a separate one-shot thermal cut-off that opens at <b>190&deg;F</b> when the flue or burner is blocked. That last one is a fuse, not a switch: it does not reset, it gets replaced. Dometic describes the consequence directly, that if the thermostat fails the ECO "will also lockout the Water Heater and a reset will be required."</p>
@@ -141,7 +141,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <b>Reaching the ECO means opening the exterior access panel, which is where the 120-volt element and its wiring sit.</b> Kill the 120-volt supply at the breaker before you open the cover, and confirm it is dead with the meter before you touch anything inside.</div>
  </div>
 
- <h2>If it will not light on propane</h2>
+ <h2 id="if-it-will-not-light-on-propane">If it will not light on propane</h2>
  <div class="card">
  <p><b>Propane on and not empty?</b> Open the tank valve fully. If the tank is low or just refilled, air in the line can stop ignition. A common trick: light a stove burner for a moment to bleed trapped air from the lines, then try the heater.</p>
  <p>If it sparks and does not light, check the electrode gap before anything else. All three specify the same figure: Dometic writes it as "0.125 in. (0.3175 cm)", and the Suburban and Atwood service manuals give it as <b>1/8 inch</b>. A gap widened by heat, or a porcelain cracked by a knock, produces a spark that looks healthy in the dark and will not reliably light the burner. The manuals also tell you to clean carbon from the electrode while you are in there.</p>
@@ -151,7 +151,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <p><b>Why the flame color matters that much.</b> Incomplete combustion produces <a href="guides/rv-furnace-carbon-monoxide">carbon monoxide</a>, and a water heater vents through the wall of the space you sleep in. A burner that is sooting, or a flue blocked by a nest or debris, sends that exhaust out beside whatever window or slideout is open. If you smell gas, shut it off at the tank, ventilate, and do not touch electrical switches or use a phone inside before you leave. If you find soot, stop using the propane side until somebody has looked at the flue.</p>
  </div>
 
- <h2>If it will not heat on electric</h2>
+ <h2 id="if-it-will-not-heat-on-electric">If it will not heat on electric</h2>
  <div class="card">
  <p><b>120-volt power.</b> Check the breaker and confirm you are on shore power or generator. No 120 volts, no heat.</p>
  <p><b>Both switches on, and the ECO reset done.</b> The indoor switch, the rocker behind the access door, and a reset high-limit covered all three quick fixes above.</p>
@@ -162,39 +162,39 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p><b>Gas works but electric does not</b> almost always means the electric element or its 120-volt supply. The two systems share only the tank, so this split narrows it to the element, its wiring, and the electric-side thermostat.</p>
  </div>
 
- <h2>Suburban vs Atwood: The two brands behave differently</h2>
+ <h2 id="suburban-vs-atwood-the-two-brands-behave-differently">Suburban vs Atwood: The two brands behave differently</h2>
  <div class="card">
  <p>The brand is on the heater's own data plate. On a unit whose label is gone, the anode is the tell, because the two are built differently: a Suburban drain fitting unscrews to reveal a sacrificial rod behind it, and an Atwood or Dometic has a plain drain plug with no rod at all. Which brand you have decides which parts exist and how the heater can fail. Suburban water heaters use a steel tank with a sacrificial anode rod. The rod protects the tank by corroding in its place, and it must be replaced as it wears, because an ignored anode leaves the steel tank exposed and the tank eventually corrodes. The anode screws into the tank and is a common leak point when cross-threaded or over-tightened, so install it cleanly with the correct tape. Atwood and Dometic heaters use an aluminum tank and a simple nylon drain plug, with no anode rod to maintain. The nylon plug can crack or wear over time, and these tanks take no anode rod: the tank is aluminum by design, so it drains through a plug rather than protecting itself with a sacrificial rod.</p>
  <p>The two brands also differ in control layout. Suburban gas-electric models often carry two separate thermostats, one for the propane side and one for the electric side. That is why a Suburban can work on one heat source and fail on the other, and why it can overheat if the electric thermostat fails closed. Atwood units use a different thermostat and ECO arrangement. Knowing whether you have a Suburban or an Atwood tells the technician, or you, what parts to test and where the reset button lives.</p> <p>Two things the makers say that are worth having exactly. Suburban's operation manual gives two ways to decide: the anode "will deteriorate and because of this, we recommend it be replaced yearly", and, separately, replacement is "recommended when consumption or weight loss is greater than 75%". The yearly one is the simpler of the two to follow, and it is the one to use if you are not going to weigh the rod, which is the only way to apply the other. Suburban also states plainly that "operating the Water Heater without the Anode voids Suburban's Limited Warranty". What it does to a claim for that season is a question only the maker can answer. And on the other side, adding an anode to an Atwood or Dometic tank is not merely unnecessary: Dometic writes that "replacing the Dometic drain plug with an Anode Rod will damage the coupling with cathodic action and product damage will result." That is the one to remember, because putting an anode in an aluminum tank is a common and well-meant mistake.</p>
  </div>
 
- <h2>Overheating or lukewarm water</h2>
+ <h2 id="overheating-or-lukewarm-water">Overheating or lukewarm water</h2>
  <div class="card">
  <p><b>Overheating or the heater will not shut off.</b> Usually a thermostat stuck closed, a build-up of sediment at the bottom of the tank, or the ECO not doing its job. The thermostat opens and shuts the element off at a setpoint the makers publish in their service literature, around 130&deg;F on Suburban's units and 140 on Atwood's; if it fails closed, the water keeps climbing until the ECO trip at roughly 180&deg;F catches it. Heavy sediment at the tank bottom also traps heat and can trip the ECO, which is why flushing the tank is part of the fix. An anode that is fully consumed leaves the tank unprotected against corrosion, another reason to replace it when it is worn.</p>
  <p><b>Warm but not hot.</b> Usually a bypass valve partially open, a mix valve added in line, or cold water crossing in. A single-handle faucet left in the middle can pull from both lines at once.</p>
  <p><b>Strange smells or soot.</b> Heavy soot, or a flame that is not burning cleanly, means a combustion problem: stop using the propane side and have it looked at, because a combustion problem can become a safety problem. A rotten-egg smell is a different thing and usually not a fault at all: hydrogen sulfide comes out of the water supply reacting with the tank, and Dometic's manual covers flushing it out.</p>
  </div>
 
- <h2>If you have a tankless heater</h2>
+ <h2 id="if-you-have-a-tankless-heater">If you have a tankless heater</h2>
 <p>Tankless units fail differently, and they report what they think is wrong rather than leaving you to guess. Furrion's service manual documents the two codes owners see most. <b>E1</b> is a flame sense fault during ignition, and the manual points first at fuel: confirm the gas valves are open, confirm there is fuel in the tank, and check the inlet pressure with the regulator. <b>E5</b> is the air pressure switch, and it points at exhaust rather than gas: an obstruction in the exhaust, or high wind blowing directly at the exhaust, which the manual answers by moving or re-orienting the RV before restarting.</p>
 <p>If a tankless unit runs but does not get hot, check the flow before the gas. These units need a minimum flow to fire at all, and Furrion publishes <b>0.32 gallons per minute</b> as its figure. A single low-flow tap, a faucet aerator clogged with scale, or a restrictive shower head can sit below that, and the unit will sit there not heating while working correctly.</p>
 <p>Winter is where they break. Furrion's instructions limit compressed air to <b>50 PSI</b> when blowing the system out, and call for non-toxic antifreeze in the heater. Water left in the heat exchanger freezes, expands, and can split the copper tube.</p>
 
-<h2>The pressure and temperature relief valve</h2>
+<h2 id="the-pressure-and-temperature-relief-valve">The pressure and temperature relief valve</h2>
 <p>This valve is a safety device and the manuals treat it as one. Suburban's service manual states it is designed to open if the water reaches <b>210&deg;F</b> or the pressure reaches <b>150 psi</b>. Atwood and Dometic states that it complies with ANSI Z21.22 and that the set pressure must not exceed <b>150 psi</b>, with Dometic recommending a relief valve set to open at <b>100 to 125 psi</b> on the cold inlet.</p>
 <p>It is also meant to be operated. Dometic's instruction is that it be manually operated "at least once a year", and its procedure for restoring the tank's air pocket is to pull the handle straight out, allow water to flow until it stops, and let the valve snap shut. Furrion's is more specific: rotate the handle three to five times counterclockwise, and water from the drain hose proves it works.</p>
 <p>What you must not do is remove it or plug it. Dometic is explicit: <b>"Do not tamper with the P/T relief valve"</b> and <b>"Do not place a valve, plug or reducing coupling on the outer part of the P/T relief valve."</b> It also warns against operating the valve while the water is still hot. A dripping relief valve is usually doing its job, not failing; the documented cause is a missing air pocket in the tank, and the fix is to re-establish it rather than to plug the valve. Water expands as it heats, and the air pocket is the cushion that absorbs that expansion: with no pocket the pressure has nowhere to go and pushes past the valve seat.</p>
 
-<h2>Owner-doable vs call a technician</h2>
+<h2 id="owner-doable-vs-call-a-technician">Owner-doable vs call a technician</h2>
  <div class="card">
  <p>You can reasonably replace the heating element, the thermostat, the ECO, the fuses, and the anode rod, and you can clean the burner. Tank level, bypass mode, both switches, the ECO reset and the element test are all within owner reach. You should hand off a tank leak, a failed gas valve, a bad circuit board, or anything inside the propane combustion chamber that you are not comfortable with. When a repair quote approaches the price of a new unit, ask what the labor is on its own, because most of that quote is the part and the access to reach it.</p>
  <div class="card tint">
- <h3 class="sm">The rule that saves most owners</h3>
+ <h3 id="the-rule-that-saves-most-owners" class="sm">The rule that saves most owners</h3>
  <p>Work the free checks before you spend money: fill the tank, open the valves, find both switches, press the ECO reset, and test the element before replacing anything. The order is the diagnostic, not a sequence of guesses. One careful afternoon of these checks beats a replacement you did not need.</p>
  </div>
  </div>
 
- <h2>Related guides</h2>
+ <h2 id="related-guides">Related guides</h2>
  <div class="card">
  <p>Before the first freeze, <a href="guides/winterize-plumbing">winterizing the plumbing</a> covers the system the heater sits in. The other appliance with a flame is the furnace, and <a href="guides/rv-furnace-not-working">furnace not working</a> works through it. If the appliance that has stopped is the fridge, that is <a href="guides/rv-refrigerator-not-cooling">refrigerator troubleshooting</a>. If the rod is the part you are replacing, <a href="/tools/rv-anode-rod">the anode rod finder</a> says whether your heater has one and which fits.</p>
  </div>
@@ -211,7 +211,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <details class="faq"><summary>Can I run the water heater on propane while on shore power?</summary><p>Yes, and on a combination gas-electric unit you can run both at once: Dometic's manual says the heater is designed to run on gas, electricity, or both, so running both is standard practice when you want hot water faster. The rule that matters either way is the same: never run the electric element with an empty tank.</p></details>
 
  <div class="card srcs">
- <h3>Sources</h3>
+ <h3 id="sources">Sources</h3>
  <ul>
   <li><a href="https://library.suburbanrv.com/wp-content/uploads/2023/04/206244_Suburban_Water_Heaters_RevA_03-22-2023.pdf" target="_blank" rel="noopener">Suburban tank water heaters operation and maintenance guide, part 206244 (PDF, Suburban's own document library)</a></li>
   <li>Suburban water heater service manual (technician literature, released to service centers)</li>

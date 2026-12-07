@@ -69,6 +69,10 @@ step "build-shell.mjs --check: nav and footer are in the HTML" \
                                                node scripts/build-shell.mjs --check
 step "stamp_assets.py --check: every asset hash is current" \
                                                python3 scripts/stamp_assets.py --check
+step "stamp-heading-ids.py --check: every guide heading carries a stable id" \
+                                               python3 scripts/stamp-heading-ids.py --check guides/'*.html'
+step "stamp-heading-ids.py --check-dupes: no page carries a duplicate id" \
+                                               python3 scripts/stamp-heading-ids.py --check-dupes '**/'*.html
 # THE COLOUR IS ATTACHED TO CODE, OR IT IS NOT. verify.py already forbids a palette
 # value appearing as a literal below the token layer, but on 2026-11-05 eighteen
 # brand-tinted rgba() values, three theme-color generators and verify.py's own

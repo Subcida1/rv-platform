@@ -6,7 +6,7 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/guides/rv-lights-not-working">
  <title>RV Lights Not Working: Finding the Fault</title>
  <meta name="description" content="RV lights not working? One fixture, one circuit or all of them tells you where to look. Work the path from fuse to switch to fixture to ground.">
- <link rel="stylesheet" href="assets/css/style.css?v=f61cc89c">
+ <link rel="stylesheet" href="assets/css/style.css?v=63f687c3">
  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -94,85 +94,85 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <figcaption>Test points 1 to 3 should read the supply voltage: the ITC fixture is rated 10 to 14 volts DC, and WFCO puts a healthy converter output at 13.6 to 14.4 volts with no load. Point 4 is the return: a healthy one reads close to zero volts, and a reading near supply voltage there means the ground is open. Original diagram, OriginRV.</figcaption>
  </figure>
 
- <h2>Count the lights first</h2>
+ <h2 id="count-the-lights-first">Count the lights first</h2>
  <div class="card">
  <p>Counting first costs nothing and it narrows the search before you touch a meter. </p>
- <h3>One fixture out, the rest on that switch working</h3>
+ <h3 id="one-fixture-out-the-rest-on-that-switch-working">One fixture out, the rest on that switch working</h3>
  <p>The fuse is good, the switch is good, and the wire run is good, because the other lights on it are working. Your fault is inside that fixture or at its own connection. This is the cheapest case and you should not be testing anything upstream.</p>
- <h3>A group of lights out together</h3>
+ <h3 id="a-group-of-lights-out-together">A group of lights out together</h3>
  <p>They share something: a branch fuse, a switch, or a ground point on that run. The power path in an RV runs from the battery or converter through the fuse, then the switch, then the fixture, then back through the ground bus to the frame. Anything shared by that group is a candidate.</p>
- <h3>Every light in the coach out</h3>
+ <h3 id="every-light-in-the-coach-out">Every light in the coach out</h3>
  <p>Nothing local is at fault. Go to the supply: a battery disconnect that is open, a main fuse, the converter, or the battery itself. Confirm by checking whether anything else 12-volt still works, such as the water pump, the fans or the fridge on gas.</p>
  </div>
 
- <h2>The causes</h2>
+ <h2 id="the-causes">The causes</h2>
  <div class="card">
  <p>These are the things to check once the count has told you it is a group of lights or the whole coach. If one fixture is out and its neighbours on the same switch work, the fault is in that fixture or its own ground, and none of this applies.</p>
- <h3>The branch fuse</h3>
+ <h3 id="the-branch-fuse">The branch fuse</h3>
  <p>Start here because it is free. A fuse that is not pushed fully home, or that has corrosion on its blades, behaves exactly like a blown one. Pull it, look at it, and refit it firmly.</p>
- <h3>The switch</h3>
+ <h3 id="the-switch">The switch</h3>
  <p>A switch is a cheap part. Test it rather than replacing it on suspicion. A wall switch rarely has a ground wire in its box, so test across the switch rather than to ground: with the meter probes on the two switch terminals and the switch turned on, a working switch reads close to zero volts across itself, and a switch reading the full supply voltage across it has failed open. The circuit is live while you do this, so keep the probes on those two terminals and off everything else.</p>
  <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>The circuit is live while you test it.</b> A 12-volt circuit will not shock you, but shorting a live terminal to the frame with a probe can arc and burn. Keep the probes on the two switch terminals and off everything else.</div>
- <h3>The ground at the fixture</h3>
+ <h3 id="the-ground-at-the-fixture">The ground at the fixture</h3>
  <p>If the fixture has voltage and still does not light, the ground is where the fault is.</p>
- <h3>The fixture itself</h3>
+ <h3 id="the-fixture-itself">The fixture itself</h3>
  <p>The ITC 3.5-inch Radiance ceiling light is typical of RV lighting: a small driver board converts the supply to what the LEDs need, and nothing inside the sealed assembly is serviceable, so the fixture is replaced rather than repaired. Aftermarket LED modules and bulbs are a different case: they fit older fixtures that have a removable bulb or module, not a sealed unit like this one.</p>
- <h3>Corrosion in the socket or the wiring connector</h3>
+ <h3 id="corrosion-in-the-socket-or-the-wiring-connector">Corrosion in the socket or the wiring connector</h3>
  <p>Particularly in bathrooms, near slides, and anywhere damp, where it shows before you test.</p>
- <h3>Water intrusion</h3>
+ <h3 id="water-intrusion">Water intrusion</h3>
  <p>A junction box holding standing water shows up as a circuit reading well below 12 volts, with every light on that run flickering. If the problem comes and goes with the weather, this is your answer.</p>
  </div>
 
- <h2>Why a light can test fine and still not work</h2>
+ <h2 id="why-a-light-can-test-fine-and-still-not-work">Why a light can test fine and still not work</h2>
  <div class="card">
  <p>The circuit is a loop. Current leaves the battery, goes through the fuse, the switch and the light, and then has to get back to the battery again. In an RV it gets back through the chassis, which is the return conductor. If you measure the supply voltage at the fixture against a known good ground and the light still does not come on, then the supply is proven and the return is the suspect.</p>
- <h3>Why the return fails</h3>
+ <h3 id="why-the-return-fails">Why the return fails</h3>
  <p>Corrosion. Any connection between two different metals is a corrosion site once moisture is present, and the resistance climbs until the connection effectively disappears. The fixture has voltage, the fixture has a good bulb, and no current flows.</p>
- <h3>How to test the return</h3>
+ <h3 id="how-to-test-the-return">How to test the return</h3>
  <p>Do not use an ohmmeter on its own. It pushes so little current through the connection that it cannot tell you whether that connection will carry a real load, and a ground can read a fraction of an ohm and still fail under a couple of amps. Test the ground under load instead: with the circuit switched on, measure between the fixture's ground point and a clean unpainted point on the chassis nearby, and any voltage appearing across that connection is volts being lost in the return. A small reading is normal. A reading near the supply voltage means the ground has failed completely rather than gone resistive.</p>
- <h3>What not to do</h3>
+ <h3 id="what-not-to-do">What not to do</h3>
  <p>Do not ground a live conductor or a switch terminal to the frame. Everything on the supply side of the light, the switch included, is carrying current that only the branch fuse limits, so touching it to the chassis is a dead short. WFCO describes what that does to the system. The converter drops its output to zero volts, and although it resumes normal operation once the short is cleared, the manual is explicit that a short-circuit condition is dangerous and the RV then needs <a href="directory/">inspection by a qualified technician</a>.</p>
  <p>Tapping the fixture's own ground lead to the frame is the other case, and it is how a suspect return gets tested: the light sits ahead of that connection, so the load limits the current and nothing shorts. Treat it as a test rather than a repair, because the return path is still the thing that needs fixing.</p>
  </div>
 
- <h2>LED versus incandescent</h2>
+ <h2 id="led-versus-incandescent">LED versus incandescent</h2>
  <div class="card">
  <p>RV lighting is LED now, and that changes how a light fails.</p>
  <p><b>An incandescent bulb fails abruptly</b> when the filament breaks. You change the bulb and you are done. Nothing else in the circuit has changed.</p>
- <h3>An LED fixture degrades first</h3>
+ <h3 id="an-led-fixture-degrades-first">An LED fixture degrades first</h3>
  <p>An LED fixture has no filament to break, and the driver electronics inside it are not serviceable. The practical symptom is that it dims, flickers or behaves oddly for a while before it dies outright, so a light that has been "a bit strange" for weeks is telling you something.</p>
- <h3>They cannot be repaired</h3>
+ <h3 id="they-cannot-be-repaired">They cannot be repaired</h3>
  <p>A fixture like this is a sealed assembly, and nothing inside it is serviceable: the whole fixture is the replacement part.</p>
- <h3>The voltage these fixtures want</h3>
+ <h3 id="the-voltage-these-fixtures-want">The voltage these fixtures want</h3>
  <p>ITC's installation instructions for its 3.5-inch Radiance light specify an operating range of 10 to 14 volts DC, and rate it for interior installation only. That upper figure matters, because WFCO puts a healthy converter's output at 13.6 to 14.4 volts with no load, and the top of that range is above the fixture's own 14 volt rating. If you are losing LED fixtures one after another, measure the supply voltage before replacing the next one. WFCO also gives the failed end: a converter that has failed reads 0.0 volts, which is a supply fault rather than a lighting fault.</p>
  </div>
 
- <h2>Dim or flickering lights</h2>
+ <h2 id="dim-or-flickering-lights">Dim or flickering lights</h2>
  <div class="card">
  <p>The pattern of the flicker tells you the cause, and one of these is not a fault at all.</p>
- <h3>Everything dims when a big load starts</h3>
+ <h3 id="everything-dims-when-a-big-load-starts">Everything dims when a big load starts</h3>
  <p>That is voltage drop under load, and it points at wiring and connections rather than any device. The water pump or the furnace blower starting should not visibly dim your lights. When it does, look for loose or corroded connections, particularly at the distribution panel.</p>
- <h3>One fixture flickers on its own</h3>
+ <h3 id="one-fixture-flickers-on-its-own">One fixture flickers on its own</h3>
  <p>The fixture or its driver is failing. That is the whole diagnosis.</p>
- <h3>Lights on a dimmer flicker or buzz</h3>
+ <h3 id="lights-on-a-dimmer-flicker-or-buzz">Lights on a dimmer flicker or buzz</h3>
  <p>A pulse-width dimmer and a driver that does not suit it. It is a compatibility problem rather than a fault, and the answer is a dimmer and a fixture that agree with each other.</p>
- <h3>Lights flicker when they are switched off</h3>
+ <h3 id="lights-flicker-when-they-are-switched-off">Lights flicker when they are switched off</h3>
  <p>On a multiplexed lighting system the control module can leak enough current to light an LED dimly, even with the switch off. It is the control system rather than a wiring fault, and the usual remedy involves a load resistor.</p>
- <h3>Brightness change with the charging stage</h3>
+ <h3 id="brightness-change-with-the-charging-stage">Brightness change with the charging stage</h3>
  <p>WFCO states in its own documentation that lights powered from the converter output may change brightness slightly when the converter changes charging stage. So a small shift in brightness when the converter moves between modes is the system working, not failing.</p>
  </div>
 
- <h2>What it costs</h2>
+ <h2 id="what-it-costs">What it costs</h2>
  <div class="card">
- <h3>Parts and diagnosis</h3>
+ <h3 id="parts-and-diagnosis">Parts and diagnosis</h3>
  <p>A replacement LED ceiling fixture is a cheap part, an aftermarket module to fit the existing fixture is cheaper still, and a fuse costs cents.</p>
  <p><b>Professional diagnosis, if it comes to that,</b> is charged as its own fee with labor by the hour, and on a lighting fault both come to more than the parts. </p>
- <h3>Where it stops being cheap</h3>
+ <h3 id="where-it-stops-being-cheap">Where it stops being cheap</h3>
  <p>If the fault turns out to be a damaged wire run rather than a fixture, rewiring a location is the expensive end of this, and water damage behind a wall goes beyond that. That is the point at which the diagnosis stops being a job for an afternoon.</p>
  </div>
 
- <h2>Related guides</h2>
+ <h2 id="related-guides">Related guides</h2>
  <div class="card">
  <p>If the lights are out because a fuse blew, that is <a href="guides/rv-fuse-keeps-blowing">fuse keeps blowing</a>. If every light is out and nothing else 12-volt works either, go to the <a href="guides/rv-12-volt-problems">12-volt diagnostic guide</a> and start at the battery. For the 120 volt side rather than 12-volt lighting, see <a href="guides/rv-outlets-not-working">outlets not working</a>.</p>
  </div>
@@ -190,7 +190,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <details class="faq"><summary>Why do my RV lights flicker or dim?</summary><p>Four different causes, and the pattern tells you which. If they dim when a big load starts, such as the water pump or furnace, that is voltage drop under load and it points at wiring or connections. If a single fixture flickers, the fixture or its driver is failing. If they flicker when switched off, and your RV has a multiplex control system, that can be leakage in the control module. And WFCO notes that lights on the converter output may change brightness slightly when the converter changes charging stage, which is normal.</p></details>
  <details class="faq"><summary>Are RV LED lights repairable?</summary><p>Mostly not. A modern LED fixture is a sealed assembly with nothing serviceable inside, so the fixture is replaced rather than repaired, and it is a cheap part. Aftermarket LED modules and bulbs only apply to older fixtures that have a removable bulb or module.</p></details>
  <div class="card srcs">
- <h3>Sources</h3>
+ <h3 id="sources">Sources</h3>
  <ul>
   <li><a href="https://www.itc-us.com/files/resources/69343_3.5_Recessed_Radiance_Light_Install_Instructions__1.pdf" target="_blank" rel="noopener">ITC 3.5 inch Radiance light installation instructions (PDF)</a></li>
   <li><a href="https://www.wfcotech.com/wp-content/uploads/2023/01/9800-Series-Manual.pdf" target="_blank" rel="noopener">WFCO WF-9800 series converter manual (PDF)</a></li>

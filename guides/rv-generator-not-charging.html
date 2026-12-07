@@ -6,7 +6,7 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/guides/rv-generator-not-charging">
  <title>RV Generator Not Charging the Batteries: Why Not</title>
  <meta name="description" content="RV generator not charging the batteries? The generator does not do the charging. Work the path from its breaker to the transfer switch and the charger.">
- <link rel="stylesheet" href="assets/css/style.css?v=f61cc89c">
+ <link rel="stylesheet" href="assets/css/style.css?v=63f687c3">
  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -55,7 +55,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <div class="wrap narrow">
  <div class="callout"><b>The short version:</b> a generator makes 120 volt AC. That AC goes through a transfer switch, reaches your converter or inverter charger, and only then does anything charge the battery. So the generator is rarely the fault. Cummins Onan's own troubleshooting guide starts at the generator's circuit breaker, then points at the transfer switch, which lives in the coach rather than in the generator.</div>
 
- <h2>Before you run it</h2>
+ <h2 id="before-you-run-it">Before you run it</h2>
  <div class="card">
  <p>A generator burns fuel a few feet from where you sleep, so these come first, before any diagnosis. The first five are Cummins Onan's own, from its RV generator handbook.</p>
 <ul class="ticks">
@@ -112,21 +112,21 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <figcaption>The generator's only job is to make AC. Charging happens three steps further along. Original diagram, OriginRV.</figcaption>
  </figure>
 
- <h2>Start here: What your symptom tells you</h2>
+ <h2 id="start-here-what-your-symptom-tells-you">Start here: What your symptom tells you</h2>
  <div class="card">
- <h3>Generator runs, nothing electrical works at all</h3>
+ <h3 id="generator-runs-nothing-electrical-works-at-all">Generator runs, nothing electrical works at all</h3>
  <p>Start at the breaker on the generator itself, then the transfer switch. If the 120 volt side is dead everywhere, the charger never sees any input and the batteries cannot charge.</p>
- <h3>Outlets work on the generator, batteries still flat</h3>
+ <h3 id="outlets-work-on-the-generator-batteries-still-flat">Outlets work on the generator, batteries still flat</h3>
  <p>The generator, its breaker and the transfer switch are all working. Your fault is now in the same place a shore power charging fault would be: the charger, the disconnect, the inline fuse near the battery, or the battery. Take them cheapest first, because two of the four cost nothing to rule out: the inline fuse is a visual check and the disconnect is a switch position, so both are settled before a meter comes out. If the fuse and the switch are sound, what is left needs a reading rather than a look, and <a href="guides/rv-converter-not-charging">the converter guide</a> works those two on the shore power side with the voltage figures for each.</p>
- <h3>Everything works but the generator labors or bogs</h3>
+ <h3 id="everything-works-but-the-generator-labors-or-bogs">Everything works but the generator labors or bogs</h3>
  <p>The load is too big for it. A battery charger can pull up to 3,000 watts and arrives uninvited, so adding it to air conditioning can tip a small generator over.</p>
- <h3>Charger barely runs, or refuses</h3>
+ <h3 id="charger-barely-runs-or-refuses">Charger barely runs, or refuses</h3>
  <p>If you have a newer inverter charger, check its AC input current limit. Victron publishes settings for exactly this: a generator that runs smoothly while the system still will not charge, with its Weak AC setting as the adjustment.</p>
- <h3>Portable generator, plugged in with a 12-volt cable</h3>
+ <h3 id="portable-generator-plugged-in-with-a-12-volt-cable">Portable generator, plugged in with a 12-volt cable</h3>
  <p>Stop, and read <a class="link" href="guides/rv-generator-not-charging#do-not-use-the-12-volt-outlet">the section below on the generator's 12-volt outlet</a>.</p>
  </div>
 
- <h2>The generator is not the charger</h2>
+ <h2 id="the-generator-is-not-the-charger">The generator is not the charger</h2>
  <div class="card">
  <p>Cummins Onan states it directly. Asked whether a generator can charge an RV house battery, the answer in the handbook is that it cannot, not directly, but that a generator provides power to operate your converter or charger, which charges the batteries.</p>
  <p>That single sentence explains a lot. It means the generator's job ends at producing 120 volts AC. It means the thing doing the charging is the same device that charges your batteries on shore power. And it means a generator that runs perfectly can be entirely innocent while your batteries sit flat.</p>
@@ -135,7 +135,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <p>Cummins states the relationship in its own handbook, in one exchange: asked whether a generator can charge an RV house battery, the answer is <b>"Not directly. But a generator does provide power to operate your converter / charger, which charges batteries."</b> The maker's load diagram then labels the order the power takes: generator, shore power, transfer switch, circuit breaker panel, charger or converter, coach batteries.</p>
 <p>Two words get used interchangeably and should not be. A converter takes AC power, from shore power or a generator, converts it to DC, and uses it to charge the RV batteries. An inverter does the opposite, turning battery DC into household AC. So the box that charges your batteries on a generator is a converter or a charger, and it is downstream of the transfer switch, which is why a generator fault and a charger fault can look identical from the driver's seat.</p>
-<h2>What each hop should read</h2>
+<h2 id="what-each-hop-should-read">What each hop should read</h2>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>These readings are taken on live equipment.</b> A generator or shore feed puts 120 volts inside the transfer switch and the converter, and the battery cables carry a stored charge. Unplug from shore power and stop the generator before a cover comes off, take the live reading with the probes on the two meter points and touching nothing else, and disconnect the negative battery cable before any work on the DC side. If a live reading is not a job you are sure of, stop and hand the meter to a technician.</div>
 <p>Read one hop at a time rather than across. Each figure comes from the maker of that box, and they describe different boxes.</p>
@@ -152,32 +152,32 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p>The order matters when you are hunting the fault. If the generator reads 120 volts and the transfer switch reads 120 volts on both sides, the generator and the switch are both doing their jobs and the fault is at the converter, the battery or the wiring between them. If the generator reads 120 and the switch reads nothing on the generator side, the switch never transferred. That single pair of readings splits the whole chain in half.</p>
 <p>Cummins publishes the nominal voltage and the regulation percentage for generator AC output. It publishes no 117-to-126-volt pass window; that one comes from aftermarket control-board vendors.</p>
 
-<h3>Frequency, which most owners never check</h3>
+<h3 id="frequency-which-most-owners-never-check">Frequency, which most owners never check</h3>
 <p>A generator can hold its voltage and still be running at the wrong speed, and the charger does not care about voltage alone. Cummins gives both cases their own fault codes: <b>code 14</b> is an overfrequency fault and <b>code 15</b> an underfrequency fault, and the operator manual describes both the same way, that the engine governor is unable to maintain rated frequency. If your generator is running but the charger is behaving oddly and nothing else explains it, the frequency is worth checking with a meter that reads it.</p>
 
- <h2>The causes</h2>
+ <h2 id="the-causes">The causes</h2>
  <div class="card">
- <h3>One, the generator's own breaker is off or tripped</h3>
+ <h3 id="one-the-generator-s-own-breaker-is-off-or-tripped">One, the generator's own breaker is off or tripped</h3>
  <p>On a 50 amp coach there may be a pair of them. This is Cummins Onan's first check and it costs nothing.</p>
- <h3>Two, a failed transfer switch</h3>
+ <h3 id="two-a-failed-transfer-switch">Two, a failed transfer switch</h3>
  <p>Stuck in the shore position, or with burnt contacts, it never lets generator power through. A transfer switch has to be tested rather than guessed at, and the part is cheaper than generator repair work.</p>
- <h3>Three, the charger itself failed or is current limited</h3>
+ <h3 id="three-the-charger-itself-failed-or-is-current-limited">Three, the charger itself failed or is current limited</h3>
  <p>An inverter charger engages its charging function automatically once it senses a qualified AC input, and the practical test is simply whether battery voltage climbs after it does. Where the inverter works but the charger does not, Xantrex's guidance is to check the AC input voltage at the inverter and confirm it is within the unit's range.</p>
- <h3>Four, the battery disconnect or the inline fuse near the battery</h3>
+ <h3 id="four-the-battery-disconnect-or-the-inline-fuse-near-the-battery">Four, the battery disconnect or the inline fuse near the battery</h3>
  <p>Exactly the same break points as a shore power fault, because it is the same wire. If the disconnect is open, no charger can help.</p>
- <h3>Five, an inverter charger's AC input limit set wrong for the generator</h3>
+ <h3 id="five-an-inverter-charger-s-ac-input-limit-set-wrong-for-the-generator">Five, an inverter charger's AC input limit set wrong for the generator</h3>
  <p>Victron publishes a starting point of 80 percent of the generator's capacity in watts. They also publish a setting called Weak AC, for a system that still will not charge while the generator runs smoothly, and its effect is to cut the charge current the inverter draws from the generator. This is a settings problem that looks exactly like a hardware failure.</p>
- <h3>Six, an undersized generator</h3>
+ <h3 id="six-an-undersized-generator">Six, an undersized generator</h3>
  <p>Covered in <a class="link" href="guides/rv-generator-not-charging#sizing">the sizing section</a>, where air conditioning is what tips it.</p>
  </div>
 
  <h2 id="sizing">Sizing: Can it run the charger and the <a href="guides/rv-air-conditioner-not-cooling">air conditioner</a>?</h2>
  <div class="card">
  <p>Cummins Onan calls battery chargers invisible loads, because the charger switches on when it wants to and it is not small.</p>
- <h3>What the loads draw</h3>
+ <h3 id="what-the-loads-draw">What the loads draw</h3>
  <p>Cummins Onan lists a battery charger as drawing up to 3,000 watts, and notes that chargers come on automatically and can draw a large load. A converter is smaller at 500 to 1,000 watts, about 4 to 8 amps <i>at 120 volts</i>, which is the AC input side rather than the DC output it feeds the batteries with. The two differ by roughly a factor of ten, so which one a figure refers to matters. An air conditioner running draws 1,400 to 2,400 watts, and its start-up surge is three to four times that. For scale, a 30 amp shore connection delivers about 3,600 watts and a 50 amp connection about 12,000.</p>
  <p><b>Cummins Onan's recommended generator sizes by RV type,</b> from Cummins' generator-sizing page, which is a useful sanity check on your own setup: a Class B with one air conditioner, 2,000 to 3,600 watts. A Class C with one, 2,800 to 4,000. A Class A with two 15,000 BTU units, 5,500 to 8,000. A Class A with three, 10,000 to 12,500. A fifth wheel with two, 5,500 to 7,000.</p>
- <h3>Adding the loads up</h3>
+ <h3 id="adding-the-loads-up">Adding the loads up</h3>
  <p>Add the running watts of everything you want on, add the start-up surge of the largest appliance, add the charger's draw, and compare against the generator and the RV's own breaker. If the total is over, either manage the loads or slow the charging down. Many inverter chargers let you reduce charge current precisely so the generator can cope, which is a settings change rather than a repair.</p>
  </div>
 
@@ -188,23 +188,23 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <h2 id="do-not-use-the-12-volt-outlet">Do not use the generator's 12-volt outlet</h2>
  <div class="card">
- <h3>That outlet is not a charger</h3>
+ <h3 id="that-outlet-is-not-a-charger">That outlet is not a charger</h3>
  <p>The 12-volt DC outlet is not voltage or current regulated, so it will not properly charge RV batteries directly without an external charge controller. Honda rates the outlet on an EU2000i at a maximum charging output of 8 amps, about 96 watts, and its manual warns that the output does not fall as the battery fills, so the voltage has to be watched. The same generator's 120 volt outlet is rated at 1,600 watts, with 2,000 watts available briefly, and feeding your existing 40 or 80 amp charger through the shore cord puts that behind the charger instead.</p>
- <h3>What to do instead</h3>
+ <h3 id="what-to-do-instead">What to do instead</h3>
  <p>Plug the generator into the RV's shore power inlet with the appropriate adapter and let the onboard charger do the work. That is how the system is designed to be fed, and it is why the onboard charging path matters even when you are boondocking.</p>
  <p><b>The same is true of an onboard generator's own DC circuit,</b> which is typically a much smaller regulated output, and not the path used to charge the house bank.</p>
  </div>
 
- <h2>What it costs</h2>
+ <h2 id="what-it-costs">What it costs</h2>
  <div class="card">
- <h3>A transfer switch is a modest part</h3>
+ <h3 id="a-transfer-switch-is-a-modest-part">A transfer switch is a modest part</h3>
  <p>A 50 amp unit is the common size, and a 100 amp unit steps up from there. The part is the smaller half of the job, so ask your shop for the installed price.</p>
  <p><b>Generator repair is where the money is,</b> and it is quoted by the job rather than by the part. A mobile service visit with oil, filter and plug sits at the low end, and a full service suite costs more. Authorized generator service labor is charged by the hour, and independent shops charge less than a dealer.</p>
- <h3>The order to spend in</h3>
+ <h3 id="the-order-to-spend-in">The order to spend in</h3>
  <p>A generator service visit and a transfer switch replacement land in the same range. Because Cummins Onan's priority list puts the breaker first and the transfer switch second, and because both are cheaper than generator work, insisting on those two checks before authorizing generator repair is the sensible order.</p>
  </div>
 
- <h2>Related guides</h2>
+ <h2 id="related-guides">Related guides</h2>
  <div class="card">
  <p>Because the generator's charging path runs through the charger, the <a href="guides/rv-converter-not-charging">converter not charging</a> guide covers the second half of this fault and is worth reading next. The <a href="guides/rv-12-volt-problems">12-volt diagnostic guide</a> has the whole system and the voltage-drop method. If the generator is being chosen rather than repaired, <a href="guides/rv-generator-sizing">the generator sizing guide</a> works the loads and the derates from the makers figures. If a fuse is blowing rather than a battery not charging, that is <a href="guides/rv-fuse-keeps-blowing">fuse keeps blowing</a>. <a href="tools/watts-to-amps">The watts to amps calculator</a> turns an appliance label into the draw the generator has to carry, and <a href="tools/rv-converter-finder">the converter finder</a> covers the charger end of the path.</p>
  </div>
@@ -223,7 +223,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <details class="faq"><summary>How do I know if my generator is too small to run the air conditioner and charge the batteries at once?</summary><p>Add up the loads. A battery charger can draw up to 3000 watts and comes on automatically, while a 15,000 BTU air conditioner draws roughly 1,400 to 2,400 watts running, and starting it draws three to four times that. Those two alone can exceed a small generator, which is why Cummins Onan publishes recommended wattages by RV type, from around 2,000 watts for a Class B with one air conditioner up to 10,000 to 12,500 for a Class A with three.</p></details>
  <details class="faq"><summary>Why does an inverter charger sometimes refuse to charge from a generator?</summary><p>Because many units limit how much AC current they draw in order to protect the generator, and if that limit is set wrong the charger barely runs or does not run at all. Victron suggests starting at 80 percent of the generator's capacity in watts. They also publish a WeakAC setting for exactly this symptom, described as being for when the charger is hardly charging or not charging at all.</p></details>
  <div class="card srcs">
- <h3>Sources</h3>
+ <h3 id="sources">Sources</h3>
  <ul>
   <li><a href="https://www.cummins.com/en-na/news/2021/04/12/what-size-generator-do-i-need-power-rv" target="_blank" rel="noopener">Cummins, what size generator do I need to power an RV</a>, for the recommended generator sizes by RV class.</li>
 <li><a href="https://mart.cummins.com/imagelibrary/data/assetfiles/0056746.pdf" target="_blank" rel="noopener">Cummins Onan RV generator handbook (PDF)</a></li>

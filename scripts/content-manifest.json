@@ -865,10 +865,10 @@
     "claims": "40a93ee5e783a93f"
   },
   "guides/rv-towing-trailer.html": {
-    "hash": "74b10ce175ad38eb",
+    "hash": "09ec8434d0d8e069",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "Night 35 cycle-2 rework, built to Claude desktop's design ruling. (1) Sway safety: replaced the muddled 'apply the trailer brakes gently / settle rather than straightening' text with a flag-injury stop-box 'If the trailer sways right now' carrying four steps (ease off throttle, do not brake the tow vehicle hard, no speeding up; hold steering straight; apply trailer brakes by hand with the controller manual lever, with a surge-brake caveat; slow smoothly and pull over, then find the cause). Removed the duplicate bullet list that repeated the same steps. (2) New H3 'Wind, and when not to tow' with NWS thresholds (Wind Advisory sustained 31-39 / gusts 46-57; High Wind Warning sustained 40+ / gusts 58+), each paired with a tow/hold decision; states no single safe wind speed; NWS added to Sources. (3) New 'On this page' nav (.page-toc) with 11 links, all resolving to stamped heading ids; H2/H3 ids added sitewide by scripts/stamp-heading-ids.py (idempotent, wired into build-all.sh and gated in ci.sh). Unchanged: all other prose, headings, tables, the eleven-step hitching procedure, all pre-existing sources. Independent review by a fresh-context model returned SOUND (sway steps correct incl. surge-brake caveat; NWS figures match the cited weather.gov source; 11/11 anchors resolve; no duplicate ids).",
+    "verified_at": "2026-12-06",
     "sources": [],
     "spec": null,
     "spec_waived": true,

@@ -6,7 +6,7 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/guides/rv-12-volt-problems">
  <title>RV Electrical Problems: How to Find the Fault</title>
  <meta name="description" content="RV electrical problems? Walk the 12-volt system in order with voltage tables, then use a voltage-drop test to find the failed link, not a guessed part.">
- <link rel="stylesheet" href="assets/css/style.css?v=f61cc89c">
+ <link rel="stylesheet" href="assets/css/style.css?v=63f687c3">
  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -124,21 +124,21 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <figcaption>The converter is <b>not</b> in line between the battery and the panel. It is a second source feeding the same DC bus, which is why WFCO states a battery is not required for converter operation.</figcaption>
  </figure>
 
- <h2>Start here: Match your symptom to the link</h2>
+ <h2 id="start-here-match-your-symptom-to-the-link">Start here: Match your symptom to the link</h2>
  <div class="card">
- <h3>Nothing works on 12 volts, plugged in or not</h3>
+ <h3 id="nothing-works-on-12-volts-plugged-in-or-not">Nothing works on 12 volts, plugged in or not</h3>
  <p>Look at the battery feed path: the disconnect, the main fuse, the battery terminals. If the converter is running, some 12-volt power should exist regardless of the battery.</p>
- <h3>Works plugged in, dies when you unplug</h3>
+ <h3 id="works-plugged-in-dies-when-you-unplug">Works plugged in, dies when you unplug</h3>
  <p>The converter is carrying everything and the battery is not contributing. Either the battery is finished, or it is not being charged. </p>
- <h3>Dim or weak even while plugged in</h3>
+ <h3 id="dim-or-weak-even-while-plugged-in">Dim or weak even while plugged in</h3>
  <p>The converter or its 120 volt feed. On shore power a healthy converter carries the normal 12-volt loads and keeps the battery charged, which is why the lights work with no battery fitted at all. The battery is not out of the picture, though: the two sit in parallel on the same DC bus, and the converter is current-limited, so a load that asks for more than it can deliver pulls the converter's voltage down and the battery supplies the difference. That is why the heavy intermittent loads, a slide or a jack, are where a weak converter shows itself first.</p>
- <h3>One circuit dead, everything else fine</h3>
+ <h3 id="one-circuit-dead-everything-else-fine">One circuit dead, everything else fine</h3>
  <p>That branch fuse, or the load at the end of it. Nothing upstream is at fault, because upstream feeds the circuits that still work.</p>
- <h3>Fuse blows again as soon as you replace it</h3>
+ <h3 id="fuse-blows-again-as-soon-as-you-replace-it">Fuse blows again as soon as you replace it</h3>
  <p>There is a short on that branch. Do not keep feeding it fuses. See the guide on chasing a short, because tracing one is its own skill.</p>
- <h3>Something tests fine but will not run</h3>
+ <h3 id="something-tests-fine-but-will-not-run">Something tests fine but will not run</h3>
  <p>Suspect the ground return. A bulb can have good power at the socket and still not light because the return path is corroded, which is why grounds deserve their own treatment.</p>
- <h3>Battery flat after sitting</h3>
+ <h3 id="battery-flat-after-sitting">Battery flat after sitting</h3>
  <p>Parasitic draw. Something is drawing with the RV switched off, and the <a href="guides/rv-battery-disconnect">battery disconnect</a> is the fix.</p>
  </div>
 
@@ -147,35 +147,35 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <figcaption>A fuse block holding ATO blade fuses, the same type an RV's 12-volt branch circuits use. The color is the rating, so a branch that keeps blowing tells you its size at a glance: red is 10 amps, blue 15, yellow 20, green 30. Image credit: project Kei, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</figcaption>
  </figure>
 
- <h2>The system, in order</h2>
+ <h2 id="the-system-in-order">The system, in order</h2>
  <div class="card">
- <h3>There are two sources, not one</h3>
+ <h3 id="there-are-two-sources-not-one">There are two sources, not one</h3>
  <p>The battery feeds the panel, and the converter feeds the same panel. They meet at the DC bus rather than sitting in a line, and the converter's charging path runs backwards up the battery's own wire. WFCO states this in its own manual: a battery is not required for converter operation, and the battery works in conjunction with the converter to supply DC power. That single fact explains why an RV with a completely dead battery still has working lights when it is plugged in.</p>
- <h3>Everything returns through the chassis</h3>
+ <h3 id="everything-returns-through-the-chassis">Everything returns through the chassis</h3>
  <p>The frame of the RV is the return path for many circuits. Anywhere that return path is corroded, painted, or loose, current cannot get back to the battery and the device behaves as though it has no power at all. This is the fault that gets mistaken for a dead battery or a failed device more often than any other, because a bad ground presents as a fault in whatever device happens to be at the end of the circuit.</p>
  <p><b>It is not the return path for all of them.</b> A trailer commonly runs a dedicated negative wire back to a bus for the house circuits, with the frame carrying the vehicle lighting and brakes, and Progressive Dynamics' own wiring diagram says the chassis may or may not carry the DC negative. So a circuit with its own negative wire has its own set of connections to check, and a fault there will not show up as a frame problem at all. Where the frame is used, its joints are the corrosion sites, and that is the half that catches people.</p>
- <h3>Working the chain</h3>
+ <h3 id="working-the-chain">Working the chain</h3>
  <p>Start at the source and move outward. Battery voltage at the terminals, then at the disconnect, then at the main fuse, then at the bus, then at the branch fuse, then at the load. The first point where the reading stops being correct is where the fault is. </p>
- <h3>Two things that differ between RVs</h3>
+ <h3 id="two-things-that-differ-between-rvs">Two things that differ between RVs</h3>
  <p>Not every RV has a battery disconnect, and many towables use a resettable breaker near the battery instead of a switch. Motorhomes add a second battery for the chassis and a device that decides which battery gets charged, so a motorhome can show a charging fault that is really that device not closing, not the converter.</p>
- <h3>One manufacturer warning worth taking literally</h3>
+ <h3 id="one-manufacturer-warning-worth-taking-literally">One manufacturer warning worth taking literally</h3>
  <p>Progressive Dynamics states in its manual that the chassis bonding wire must be a separate wire run directly from the grounding lug on the converter, and warns against connecting the output negative to the chassis using the same wire. It's labeled a fire risk. Do not improvise that one.</p>
  </div>
 
- <h2>What the numbers should be</h2>
+ <h2 id="what-the-numbers-should-be">What the numbers should be</h2>
  <div class="card">
  <p>Diagnosing an electrical fault means comparing what you measure against the baseline for your battery chemistry and your converter. Battery numbers are chemistry specific, so find yours first.</p>
- <h3>Flooded lead-acid, at rest, at 77 degrees</h3>
+ <h3 id="flooded-lead-acid-at-rest-at-77-degrees">Flooded lead-acid, at rest, at 77 degrees</h3>
  <p>These are Trojan's figures for a deep-cycle battery, and they are the classic shape: 100 percent reads 12.73 volts, 90 percent 12.62, 80 percent 12.50, 70 percent 12.37, 60 percent 12.24, 50 percent 12.10, 40 percent 11.96, 30 percent 11.81, 20 percent 11.66, and 10 percent 11.51. Charging set points from the same source are 14.7 volts absorption, 13.5 float, and 16.2 for equalization.</p>
  <p><b>AGM.</b> Lifeline publishes 14.3 volts plus or minus a tenth for absorption and 13.3 plus or minus a tenth for float, both at 77 degrees. Renogy's AGM manual sets a boost voltage of 14.4 and a float of 13.8, and states that the battery is considered fully charged when terminal voltage rises to 14.4 and fully discharged when it falls to 11.0. Note that AGM is not the same target as flooded, which is why a charger set for the wrong chemistry undercharges or cooks the bank over time.</p>
- <h3>Lithium, and the important caveat</h3>
+ <h3 id="lithium-and-the-important-caveat">Lithium, and the important caveat</h3>
  <p>A Renogy resting chart reads 100 percent at 13.6 volts, 90 at 13.4, 80 at 13.3, 70 at 13.2, 60 at 13.1, 50 at 13.0, 40 at 13.0, 30 at 12.9, 20 at 12.8, 10 at 12.0, and 0 at 10.0, with charging at 14.4 plus or minus a fifth. The caveat is theirs: the curve is much flatter for most of the usable range, so voltage alone tells you much less. Do not use a voltmeter as a fuel gauge on lithium. A shunt or a coulomb-counting monitor is the honest answer there.</p>
  <p><b>Before you take any of those readings,</b> Renogy states the battery must be disconnected from the system and allowed to rest for at least two hours. A reading taken while the charger is running, or minutes after you unplugged, is not a state of charge. This is why people conclude their battery is fine when it is not.</p>
- <h3>Now the converter</h3>
+ <h3 id="now-the-converter">Now the converter</h3>
  <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>The pass test runs the converter live.</b> The pass-test procedure connects shore power and meters at the terminals: a 120-volt-energized box with the cover off. Open the cover only with the coach unplugged from shore power.</div>
 <p>WFCO publishes an explicit pass test: if the voltage reads 13.6 to 14.4 volts DC, plus or minus a fifth, with no load, the converter is functioning properly. On the lithium setting, or on an auto-detecting unit that has switched for lithium, the target is higher at 13.6 to 14.6. Progressive Dynamics publishes a nominal 13.6 volts, a boost mode around 14.4, and a storage mode around 13.2. Progressive Dynamics names them boost at about 14.4, normal at 13.6, and storage at 13.2.</p>
- <h3>Why the mode matters for diagnosis</h3>
+ <h3 id="why-the-mode-matters-for-diagnosis">Why the mode matters for diagnosis</h3>
  <p>A converter sitting at 13.2 volts is not necessarily broken, it may simply be in float because the battery is full. If you measure during float and conclude the converter is weak, you will replace a healthy unit. Force a load, like switching on lights or a fan, and watch whether it climbs into bulk.</p>
  <div class="card note">
  <p class="flush"><b>The two-reading trick that solves most charging complaints.</b> Measure at the converter, then measure at the battery, and compare. If the converter is producing 13.7 volts and everything between it and the battery is sound, you should see approximately the same figure at the battery. If you see 13.7 at the converter and only the battery's own resting 12.6 at the battery, the converter is fine and the fault is in the path between them: a breaker, a fuse, the disconnect, or a loose connection. The gap is the diagnosis.</p>
@@ -184,93 +184,93 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
  <h2 id="voltage-drop">The voltage-drop test: Find the link, not the part</h2>
  <div class="card">
- <h3>The rule that makes it work</h3>
+ <h3 id="the-rule-that-makes-it-work">The rule that makes it work</h3>
  <p>Voltage drop only appears under load. Victron: the drop becomes larger when the current increases. A circuit that reads perfectly with everything switched off can fail badly the moment it has to carry real current. This is exactly why a light tests fine at the socket and still will not light.</p>
- <h3>How to measure it</h3>
+ <h3 id="how-to-measure-it">How to measure it</h3>
  <p>Put the circuit under its normal load, not idle. Measure the voltage at one end of the path, then at the other end, and subtract. Victron's own example is to load an inverter to maximum, measure across the DC connections at the inverter, measure across the battery terminals, and compare. The difference between the two readings is the voltage drop. The same method applies to any long run in the RV.</p>
- <h3>What counts as too much</h3>
+ <h3 id="what-counts-as-too-much">What counts as too much</h3>
  <p>Victron advises aiming for no more than 2.5 percent, and publishes the equivalent for a 12-volt system as 0.3 volts. That is a useful hard number to carry in your head: if you are losing more than about a third of a volt along a path at full load, something in that path is resisting.</p>
- <h3>Resistance hides in obvious places</h3>
+ <h3 id="resistance-hides-in-obvious-places">Resistance hides in obvious places</h3>
  <p>Victron lists the usual suspects: cable length and thickness, fuses, shunts, switches and breakers, loose connections, dirty or corroded contacts, and bad cable lug crimps. They also publish sample resistances, which is genuinely useful for calibrating your expectations. A single cable connection is about 0.06 milliohms. A 500 amp shunt is about 0.10. A 150 amp fuse is about 0.35. A two-meter 35-square-millimeter cable is about 1.08. Add enough of those and the total becomes visible as heat and as lost volts.</p>
- <h3>Testing the ground return specifically</h3>
+ <h3 id="testing-the-ground-return-specifically">Testing the ground return specifically</h3>
  <p>The method is a comparison rather than a single reading. You measure the voltage across the battery, then measure the voltage across a loaded test bulb or device, and the two should be virtually identical. If they are not, there is a drop somewhere in the ground path. The important detail is the word loaded: use an old-fashioned incandescent test light that actually draws a few watts, because an ohmmeter uses so little current that it cannot tell you whether a ground connection will carry any real load. A ground can read perfectly on a meter and still fail the moment it has to work.</p>
  </div>
 
- <h2>Get the words right before you spend money</h2>
+ <h2 id="get-the-words-right-before-you-spend-money">Get the words right before you spend money</h2>
  <div class="card">
  <p>Owners lose real money to these four words, because they sound alike and do opposite things.</p>
- <h3>Converter</h3>
+ <h3 id="converter">Converter</h3>
  <p>Takes 120 volt shore power and turns it into 12-volt DC. It runs your lights, fans, water pump and control boards.</p>
- <h3>Inverter</h3>
+ <h3 id="inverter">Inverter</h3>
  <p>Goes the other way. Takes 12 volts from the batteries and steps it up to 120 volts AC so household outlets work when you are not plugged in.</p>
- <h3>Converter/charger</h3>
+ <h3 id="converter-charger">Converter/charger</h3>
  <p>This is the technical name for the unit most RVs actually have, because it does both jobs: it runs the 12-volt system and it charges the battery. WFCO calls its unit a Converter-Charger and Progressive Dynamics calls theirs a Converter/Charger. If someone tells you to replace your converter when you have an inverter charger, you have been given the wrong advice, because there is no separate converter in that RV.</p>
- <h3>Inverter/charger</h3>
+ <h3 id="inverter-charger">Inverter/charger</h3>
  <p>One unit doing both jobs with an automatic switchover, and it replaces the converter in many mid-range and higher end RVs. When one of these is fitted, the old converter is disconnected and replaced.</p>
- <h3>The three battery-combining devices, which only matter on motorhomes</h3>
+ <h3 id="the-three-battery-combining-devices-which-only-matter-on-motorhomes">The three battery-combining devices, which only matter on motorhomes</h3>
  <p>An <b>isolator</b> uses diodes as one-way valves, with an inherent forward voltage drop of roughly 0.7 volts across the junction. An <b>ACR</b> combines the batteries while charging and separates them when charging stops, closing at around 13.0 volts and opening at around 12.75. A <b>BIRD</b> is the motorhome version that charges the coach battery from the alternator and the chassis battery from the converter, closing at about 13.3 volts and dropping out at about 12.8. That last part matters for diagnosis: if a BIRD is not closing, your chassis battery will not charge on shore power and it will look exactly like a failed converter.</p>
- <h3>Charge controller</h3>
+ <h3 id="charge-controller">Charge controller</h3>
  <p>Solar only. It regulates what the panels put into the battery and stops them overcharging. It is not part of the converter circuit at all, and a fault there will not affect shore power operation.</p>
  </div>
 
- <h2>Fuses, and what each one protects</h2>
+ <h2 id="fuses-and-what-each-one-protects">Fuses, and what each one protects</h2>
  <div class="card">
  <p>RV fuses are not mysterious once you know which is which.</p>
  <p><b>Branch circuits</b> use ordinary automotive blade fuses. WFCO specifies ATC or ATO types, naming Littelfuse type 257 and Bussmann type ATC as examples, so replace like for like rather than whatever fits the slot.</p>
  <p><b>High-current feeds</b> use bolt-on fuses. Mid-range feeders take MIDI style, and main battery feeds, alternator lines and inverter inputs take ANL style, which the maker rates from 35 to 750 amps. High-draw loads like slide-outs and <a href="guides/rv-leveling-jacks-not-working">leveling jacks</a> often use resettable breakers instead.</p>
  <p><b>The main fuse,</b> which protects the battery feed to the panel. Its rating is specific to your panel, so check rather than assume. WFCO publishes the battery circuit fuse per model, in one series it is a 30 amp fuse on a numbered circuit that differs by model.</p>
- <h3>Reverse polarity fuses</h3>
+ <h3 id="reverse-polarity-fuses">Reverse polarity fuses</h3>
  <p>These are on the converter itself, usually two of them, and their only job is to protect the converter if the battery is ever connected backwards. WFCO is blunt about the trigger: a reversed battery connection, even if only for a second, will cause these fuses to blow. That is a very common self-inflicted fault after battery replacement, and it presents as a converter with no DC output at all. Their published instruction is to check the reverse polarity fuses first, inspect for a break in the element, and if there is no visible break, check continuity. Ratings vary by model, in one series running from a single 40 amp fuse up to two 40s depending on output.</p>
- <h3>Telling a fuse from a breaker from an open circuit</h3>
+ <h3 id="telling-a-fuse-from-a-breaker-from-an-open-circuit">Telling a fuse from a breaker from an open circuit</h3>
  <p>Inspect the fuse element visually, then confirm with continuity. For voltage, measure both sides of the fuse under load, because a good fuse reads the same on both sides and a failed one does not. For an AC breaker, a tripped one sits in the off or middle position, and the reset is to push it fully off and then back on, not just to flick it. An open circuit is what remains when the fuse is good, the voltage is absent, and the continuity test does not explain it, which is when you go looking upstream.</p>
  </div>
 
- <h2>Grounds: The fault that pretends to be something else</h2>
+ <h2 id="grounds-the-fault-that-pretends-to-be-something-else">Grounds: The fault that pretends to be something else</h2>
  <div class="card">
  <p>In an RV, the chassis is bonded to the 12-volt negative and serves as the return path for many circuits, though not all of them. It's not a ground in the household sense and does not need to be. It is a local ground plane: the frame works as the return because it is the largest piece of metal in the vehicle, not because it is connected to the earth.</p>
- <h3>Why grounds fail</h3>
+ <h3 id="why-grounds-fail">Why grounds fail</h3>
  <p>Every connection point between two different metals is a corrosion site once moisture is involved, and corrosion raises resistance until the connection effectively disappears. The result is a device that has proper voltage at it and still will not run, which sends people looking at the device instead of the frame.</p>
- <h3>The clue that points at a ground rather than a supply</h3>
+ <h3 id="the-clue-that-points-at-a-ground-rather-than-a-supply">The clue that points at a ground rather than a supply</h3>
  <p>If the bulb or device tests correctly with an ohmmeter, and correct voltage is present in the socket, and it still does not work, the return path is the suspect. That specific combination is the signature.</p>
- <h3>How to test a ground</h3>
+ <h3 id="how-to-test-a-ground">How to test a ground</h3>
  <p>Use the loaded comparison described in <a class="link" href="guides/rv-12-volt-problems#voltage-drop">the voltage-drop test</a>. An ohmmeter pushes so little current through the connection that it cannot tell you whether that connection will carry a real load. A ground bond can read a fraction of an ohm and still fail under ten amps. Loaded testing is the only honest test.</p>
- <h3>A separate problem with the same name</h3>
+ <h3 id="a-separate-problem-with-the-same-name">A separate problem with the same name</h3>
  <p>On the 120 volt side, shore power grounding is a genuinely different issue with a safety dimension, including what is often called a hot skin condition where touching the RV gives a shock. That is not the 12-volt ground return and should not be treated as the same fault: NFPA 1192 sets out the bonding and grounding requirements that keep the bodywork from becoming a live conductor. If you feel a tingle from the vehicle body, stop and treat it as an AC grounding and bonding fault, not a 12-volt one.</p>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>Hot skin is a shock hazard to anyone touching the vehicle.</b> Unplug from shore power immediately, do not keep using the RV, and treat it as an AC grounding and bonding fault rather than a 12-volt one.</div>
  </div>
 
- <h2>Parasitic draw: What empties the battery in storage</h2>
+ <h2 id="parasitic-draw-what-empties-the-battery-in-storage">Parasitic draw: What empties the battery in storage</h2>
  <div class="card">
- <h3>Expected draw thresholds</h3>
+ <h3 id="expected-draw-thresholds">Expected draw thresholds</h3>
  <p>There is no published acceptable total draw figure for an RV. Winnebago's own service document declines to give one, stating that you must understand the electrical equipment on your specific vehicle to know what is normal, and that typical owner manuals do not share that detail. They list the usual culprits: slide-out control modules, electric step modules, radio memory, engine and transmission computers on the chassis side, and TVs, inverter chargers, the LP gas shut-off solenoid and illuminated touch panels on the house side. Their advice: use the installed battery disconnects.</p>
  <p><b>Individual components do publish their draws,</b> which lets you add up your own RV. A BIRD control module is under 2 milliamps at standby. A battery-combining relay draws tens of milliamps while it monitors and rather less once it has operated. A 1500 watt inverter can draw 500 to 600 milliamps at no load, and a 2000 watt inverter charger lists 25 watts idle in normal mode. Two or three of those together turn into a genuinely flat battery over a month.</p>
- <h3>The test</h3>
+ <h3 id="the-test">The test</h3>
  <p>Disconnect the negative battery cable, connect the meter between the battery post and the cable you just removed, so all current runs through the meter. This is the method Fluke publishes for automotive parasitic drain, and the order matters. Let the vehicle sit for ten to forty five minutes first, because modules need to go to sleep and an early reading includes things that will switch off. Then pull fuses one at a time and watch the current: when it drops significantly, you have found the circuit. If nothing much changes, use the battery disconnect and accept that this is what the disconnect is for.</p>
  <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>This test opens the battery's circuit, and the whole coach runs through the meter in your hand.</b> A meter rated for the full draw, probes that stay on the conductor, and no ring or tool on the metal are the difference between a reading and a weld. Never bridge the two posts with anything. The battery also off-gases hydrogen while it charges and for a while after, so keep sparks and flames out of the compartment and take rings off before you begin.</div>
  <p><b>What counts as normal,</b> with the caveat attached. The figure most often quoted in the trade, and it comes from general automotive guidance rather than from an RV source, is that below 50 milliamps after the vehicle is asleep is normal and above 100 milliamps is suspect. Treat it as a starting point rather than a rule: that figure is generic automotive guidance from a meter maker, not an RV figure. You can also work it backwards: if you lost 48 amp hours over 12 days, that is 4 amp hours a day, which is 166 milliamps, and that is a real and findable draw.</p>
  </div>
 
- <h2>What fails, and what the manuals cover</h2>
+ <h2 id="what-fails-and-what-the-manuals-cover">What fails, and what the manuals cover</h2>
  <div class="card">
- <h3>Converter faults in the factory table</h3>
+ <h3 id="converter-faults-in-the-factory-table">Converter faults in the factory table</h3>
  <p>Progressive Dynamics publishes a proper troubleshooting table, which is unusual and useful. On no output, their listed causes are that AC power is not connected, that external fuses are blown (typically through reverse polarity), a short circuit, a shutdown from overheating, or a shutdown from over voltage. The manual is specific on the last one: the converter shuts down if the input voltage exceeds 132 volts, and Progressive Dynamics notes there is no over-voltage protection at all on their 230-volt units. On low output, they list an excessive load for the converter, an input voltage outside 105 to 130 volts, or a battery with a bad cell. WFCO adds that on a short circuit the converter will drop its output to zero, and that under excessive load the current holds constant while the voltage falls. WFCO also notes that if the converter reads zero at the battery, you should check for an open inline fuse in the battery wire circuit.</p>
- <h3>Wear and environmental failures</h3>
+ <h3 id="wear-and-environmental-failures">Wear and environmental failures</h3>
  <p>Cooling fan failure leading to a slow heat-related death is widely described in the trade. Pitted contacts in a battery disconnect, corroded terminals and ground points, and converters wearing out from heat, vibration, moisture and surges are all the same category. They are wear and environment problems rather than faults with a listed cause, so treat them as strong suspicion until you have measured something.</p>
  </div>
 
- <h2>What a repair costs, and what drives it</h2>
+ <h2 id="what-a-repair-costs-and-what-drives-it">What a repair costs, and what drives it</h2>
  <div class="card">
  <p>What you pay comes down to three things: the part, the diagnosis, and how hard the fault is to reach. A diagnosis is its own charge at most shops, and some credit it against the repair if you go ahead.</p>
  <p><b>The part is rarely the expensive half.</b> A fuse, a breaker or a disconnect switch costs little. A converter or inverter charger is a far pricier part, and one with a bigger output costs more. Distribution panels are surprisingly cheap as parts: the labor is the cost there, not the panel.</p>
  <p><b>Labor is where the money goes, and it scales with access.</b> Shop rates run high and are charged by the hour, so a fault behind a panel or under a bed is a longer job than one at the battery. Large inverter chargers are quoted in hours as much as in parts, and the range is wide because the installation is.</p>
  <p><b>Ask before you authorize.</b> Two questions change the bill more than anything else: was the fault confirmed by measuring rather than assumed, and is the quote parts or parts and labor.</p>
- <h3>The comparison worth making</h3>
+ <h3 id="the-comparison-worth-making">The comparison worth making</h3>
  <p>If a shop quotes a converter replacement, ask whether the reverse polarity fuses were checked first, and whether the fault was confirmed by measuring at both the converter and the battery. Those two questions cost nothing, and they eliminate the most common false diagnosis in this system.</p>
  </div>
 
- <h2>Troubleshooting specific 12-volt circuits</h2>
+ <h2 id="troubleshooting-specific-12-volt-circuits">Troubleshooting specific 12-volt circuits</h2>
  <div class="card">
  <p>Once you know which link has failed, one of these goes deeper on that specific fault.</p>
  <p><b><a href="guides/rv-fuse-keeps-blowing">Fuse keeps blowing.</a></b> Tracing an actual short, which is its own skill and not the same as replacing a fuse. Four documented methods, including the test light trick that lets you hunt the fault live without blowing anything.</p>
@@ -282,11 +282,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <p><b><a href="guides/rv-battery-not-charging">Battery not charging.</a></b> Four different sources charge the house battery and all four fail with the same symptom. The test that separates them needs one meter and ten minutes.</p>
  <p><b><a href="guides/rv-lithium-battery-not-charging">Lithium battery not charging.</a></b> The same symptom on a lithium bank, where almost every number a lead-acid test relies on is different.</p>
  <p><b><a href="guides/rv-chassis-battery-and-charging">Chassis battery and charging.</a></b> The other battery in a motorhome, the one that starts the engine. Its charging path through the alternator and the isolator is separate from the house bank.</p>
- <h3>When the fault is a cold-weather one</h3>
+ <h3 id="when-the-fault-is-a-cold-weather-one">When the fault is a cold-weather one</h3>
  <p>If your symptom is specifically weak or lost 12-volt supply in cold weather, the low-voltage section of the <a href="guides/rv-furnace-not-working">furnace troubleshooting guide</a> covers how a sagging battery stops an appliance that needs current to start. And <a href="guides/battery-winter-storage">battery winter storage</a> covers what happens to a bank that sits, which is where a lot of these faults begin.</p>
  </div>
 
- <h2>Related guides</h2>
+ <h2 id="related-guides">Related guides</h2>
  <div class="card">
  <p>A furnace that will not light is a different fault with its own page, <a href="guides/rv-furnace-not-working">furnace not working</a>. A tank gauge that reads wrong rather than dead is <a href="guides/rv-tank-sensors-reading-wrong">tank sensors reading wrong</a>.</p>
  </div>
@@ -301,7 +301,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <details class="faq"><summary>Why does my RV battery go flat in storage when everything is switched off?</summary><p>Because things are not actually off. Control modules for slide-outs and steps, radio memory, the LP gas solenoid, and illuminated touch panels all draw current continuously. The practical answer is the battery disconnect, which is what the manufacturer recommends. To measure it, put a meter in series with the negative cable at the battery and pull fuses one at a time until the current drops.</p></details>
  <details class="faq"><summary>What is an acceptable parasitic draw on an RV battery?</summary><p>Winnebago's service bulletin states that the figure depends on the specific vehicle and declines to give a number. General automotive guidance is that under 50 milliamps after the vehicle has gone to sleep is normal and over 100 milliamps is suspect. Individual components do publish their own standby draws, so you can total those for your own RV.</p></details>
  <div class="card srcs">
- <h3>Sources</h3>
+ <h3 id="sources">Sources</h3>
  <ul>
   <li><a href="https://www.wfcotech.com/wp-content/uploads/2023/01/9800-Series-Manual.pdf" target="_blank" rel="noopener">WFCO WF-9800 series converter manual (PDF)</a></li>
   <li><a href="https://www.progressivedyn.com/wp-content/uploads/Support/manuals/PD9100-9200-10953E-owners-manual-english.pdf" target="_blank" rel="noopener">Progressive Dynamics PD9100 and PD9200 owner manual (PDF)</a></li>

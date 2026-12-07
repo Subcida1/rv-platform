@@ -6,7 +6,7 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/guides/rv-battery-not-charging">
  <title>RV Battery Not Charging: Test Each Source</title>
  <meta name="description" content="RV battery not charging? Four sources charge it and all four fail the same way. The ten-minute test that finds which one, with lead-acid and lithium readings.">
- <link rel="stylesheet" href="assets/css/style.css?v=f61cc89c">
+ <link rel="stylesheet" href="assets/css/style.css?v=63f687c3">
  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=aad9f751">
  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=a8459cee">
  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=a80bf3fd">
@@ -55,29 +55,29 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <div class="wrap narrow">
  <div class="callout"><b>The short version:</b> put a meter on the battery terminals and note the reading with everything switched off. Then enable one charging source at a time and watch. A working source lifts the reading by roughly a volt: a rested lead-acid battery sits near 12.7 and the source drives it to something near 13.6 or higher. A source that has failed changes nothing. That is the whole diagnosis.</div>
 
- <h2>The four things that charge it</h2>
+ <h2 id="the-four-things-that-charge-it">The four things that charge it</h2>
  <div class="card">
  <p>An RV's house battery is charged from four places, and they are not interchangeable: they connect at different points, they produce different voltages, and they fail in different ways.</p>
- <h3>Shore power, through the converter</h3>
+ <h3 id="shore-power-through-the-converter">Shore power, through the converter</h3>
  <p>Plugging in does not charge the battery directly. The converter takes 120 volts from the pedestal and produces a regulated 12-volt supply, and the battery sits on that supply. Progressive Dynamics describes its converter as having a <b>nominal voltage output of 13.6 VDC</b> and sensing the battery to pick one of three modes. That number, and the two other modes, are the ones to expect on a meter.</p>
- <h3>Solar, through its controller</h3>
+ <h3 id="solar-through-its-controller">Solar, through its controller</h3>
  <p>A panel on the roof produces whatever the sun gives it, and the controller between the panel and the battery decides what reaches the battery. A controller that has failed, or one that has been disconnected or shaded, leaves the battery exactly as it found it. The <a href="guides/rv-solar-not-charging">solar guide</a> starts with the two checks worth doing before anything is tested.</p>
- <h3>A generator, through the same converter</h3>
+ <h3 id="a-generator-through-the-same-converter">A generator, through the same converter</h3>
  <p>A generator does not charge the battery either. It supplies 120 volts to the coach, which means it feeds the same converter that shore power feeds, so a generator that runs perfectly and does not charge the battery is telling you the fault is downstream of both. The <a href="guides/rv-generator-not-charging">generator guide</a> calls that out as its own first point: the generator is not the charger.</p>
- <h3>The tow vehicle, through the alternator</h3>
+ <h3 id="the-tow-vehicle-through-the-alternator">The tow vehicle, through the alternator</h3>
  <p>The auxiliary, or 12-volt, pin of the seven-way trailer connector carries a charge line from the tow vehicle. Start the engine, let it idle, and put the meter on that pin at the trailer end of the connector with the trailer unplugged: a live pin reads at the tow vehicle's charging voltage, roughly 13.5 to 14.5 volts, and a dead one reads zero or only the tow battery's own resting voltage. Then plug in and read the trailer battery. A line that reads correctly at the pin and charges nothing at the battery is cut somewhere between them.</p>
  <p>Two things in the tow vehicle stop this line before the trailer ever sees it. Some factory tow packages leave <b>a fuse or a relay out of the box</b>, so the pin is dead until both go in, and many vehicles switch the pin through the key, so it is live only with the ignition on. Look both up in the vehicle's own towing section rather than at the connector. At the trailer end, the charge line usually has <b>its own fuse or breaker</b> near the battery, and a blown one looks exactly like a dead tow vehicle.</p>
  <p>Expect this to be the weakest of the four, and do not read a slow charge as a fault. It is a maintenance charge that keeps a healthy battery topped up, not a way to refill a bank that ran down overnight. The converter and the solar controller do the real charging.</p>
  <p><b>A DC-to-DC charger is not a fifth source.</b> It is a box fitted between the tow vehicle and the trailer that takes the charge line and turns it into a proper multi-stage charge, so it sits in the middle of the alternator path rather than beside it. It changes what to expect from that source, not which source it is: the charge line still feeds it, and the charger still feeds the battery. It is the thing to look at when the charge line tests fine and the battery still goes flat while you drive.</p>
  </div>
 
- <h2>The ten-minute test, one source at a time</h2>
+ <h2 id="the-ten-minute-test-one-source-at-a-time">The ten-minute test, one source at a time</h2>
  <div class="card">
- <h3>Two safety points before the meter comes out</h3>
+ <h3 id="two-safety-points-before-the-meter-comes-out">Two safety points before the meter comes out</h3>
  <p>A battery can deliver enough current to arc, melt a probe tip or crack a case. Touch the probes to the terminals and nothing else, and never bridge the two posts with a tool, a ring or a hand. And if the next step takes you into the converter rather than to the battery, <b>unplug the coach from shore power first</b>: a converter's cover comes off with 120 volts inside it, and the battery will still be there when you plug back in.</p>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>Two places on this page carry real risk.</b> A battery can arc hard enough to melt a probe tip or crack a case, so never bridge the two posts with a tool, a ring or a hand. And a converter's cover comes off with 120 volts inside it: unplug the coach from shore power before you open it, and plug back in when the work is done.</div>
- <h3>What a working source does to the reading</h3>
+ <h3 id="what-a-working-source-does-to-the-reading">What a working source does to the reading</h3>
  <p>This test works because a charging source raises the voltage at the terminals, and a failed one does not. Work through it in this order:</p>
  <ul>
   <li><b>Everything off, meter on the battery terminals.</b> Note the reading. A rested lead-acid battery at full charge sits near 12.7 volts, and the table further down gives the rest of the scale.</li>
@@ -86,18 +86,18 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   <li><b>Turn that source off before testing the next.</b> Otherwise you cannot tell which one moved the reading, and one working source will hide three dead ones.</li>
  </ul>
  <p><b>And expect a smaller lift on a battery that is nearly full.</b> A converter moves to its float or storage mode as the battery fills, so the reading may come up by half a volt rather than a full one, and that is the system working rather than a source failing. It is the reason to run this test on a battery that is actually low.</p>
- <h3>What the numbers should be</h3>
+ <h3 id="what-the-numbers-should-be">What the numbers should be</h3>
  <p>There is no single correct charging voltage, because the sources do not produce the same one and the battery makers ask for a range rather than a figure. What matters is the direction: <b>above the rested voltage means current is going in, and the rested voltage means nothing is</b>. East Penn's manual, for the battery side, gives a charge, absorption and equalize range of <b>13.80 to 14.60 volts at 77 F</b> and a float or standby voltage of <b>13.50 volts plus or minus 0.5 percent</b>. Trojan describes what a charger does with the same idea in three stages: <b>bulk, acceptance and float</b>.</p>
  <p>What is not normal is a source switched on and a meter that does not move.</p>
- <h3>A lithium bank reads differently</h3>
+ <h3 id="a-lithium-bank-reads-differently">A lithium bank reads differently</h3>
  <p>If the coach has a lithium iron phosphate battery instead of lead-acid, the same test works and the numbers do not. A lead-acid battery at full charge rests near 12.7 volts; a <b>lithium bank at full charge rests near 13.4 to 13.6 volts</b>, which is where a lead-acid battery sits only while it is being charged. So a lithium battery that reads 12.7 volts at rest is not full, and one that reads 13.4 with a source off is not overcharged.</p>
  <p>Two more differences change what the test tells you. A lithium battery <b>holds a nearly flat voltage across most of its range</b>, so the reading barely moves between 40 and 90 percent of charge and voltage cannot be read as a fuel gauge the way the table above reads for lead-acid. And a lithium converter <b>charges at a higher voltage</b>: Progressive Dynamics' lithium variant is nominally 14.6 volts where the lead-acid unit is 13.6, so a lithium coach whose shore power reads 13.6 is not being charged at full rate even though the reading looks normal for lead-acid. <a href="guides/rv-lithium-battery-not-charging">The lithium battery guide</a> works through both, including the shutoff that looks exactly like a flat battery.</p>
  </div>
 
- <h2>Is it the charging, or is it the battery</h2>
+ <h2 id="is-it-the-charging-or-is-it-the-battery">Is it the charging, or is it the battery</h2>
  <div class="card">
  <p>A battery that has reached the end of its life behaves exactly like a battery that is not being charged: it goes flat, it recovers slowly, and everything on it is slow. Nothing on the charging side will fix it, and this is the branch that saves you a converter.</p>
- <h3>A battery at rest, and what the voltage says about charge</h3>
+ <h3 id="a-battery-at-rest-and-what-the-voltage-says-about-charge">A battery at rest, and what the voltage says about charge</h3>
  <p>Let the surface charge go first, because a battery that was just charging reads high for a while. Trojan publishes the scale, from its own state-of-charge table, and these are the 12-volt figures:</p>
  <div class="table-scroll">
  <table class="man-table">
@@ -114,14 +114,14 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  </div>
  <p>The same page makes the point that matters for diagnosis: voltage and specific gravity checks <b>"will not only show the state of charge but also help spot signs of improper care, such as undercharging and over-watering"</b>. A reading that is low everywhere with water levels that are wrong is telling you about the charging, not the battery.</p>
  <p><b>If the battery is very deeply discharged, treat the reading as inconclusive.</b> Put it on a standalone charger first, then run the test again, because a battery that far down tells you nothing about whether the coach's charging works. Trojan's maintenance page makes the general point plainly: do not leave batteries deeply discharged for any length of time, and charge them after each period of use.</p>
- <h3>The load test that separates a flat battery from a finished one</h3>
+ <h3 id="the-load-test-that-separates-a-flat-battery-from-a-finished-one">The load test that separates a flat battery from a finished one</h3>
  <p>A battery at the end of its life can read perfectly well at rest and then collapse the moment a load arrives. That is what a load test shows and a voltmeter alone does not, and it is the reason a shop's test is worth more than a driveway reading. It is also the reason to look at the whole system before buying parts: a battery that was ruined by chronic undercharging will be ruined again by the next one if the charging fault is not found first.</p>
  <p>East Penn's manual states that <b>108 to 115 percent of the amp-hours taken out</b> should go back in after a discharge. Charging back exactly what you used is not quite enough, and a system whose source is marginally too small or too briefly connected will slowly lose ground without ever looking broken.</p>
  </div>
 
- <h2>What the converter should be doing</h2>
+ <h2 id="what-the-converter-should-be-doing">What the converter should be doing</h2>
  <div class="card">
- <h3>Three modes, and why 13.2 volts is not a fault</h3>
+ <h3 id="three-modes-and-why-13-2-volts-is-not-a-fault">Three modes, and why 13.2 volts is not a fault</h3>
  <p>Converters are not fixed-voltage power supplies; they change what they put out depending on what they think the battery needs, which is why a reading that looks wrong often is not. Progressive Dynamics' manual describes the three modes its converter selects by sensing the battery:</p>
  <ul>
   <li><b>Boost, about 14.4 VDC</b>, when the sensed battery voltage has dropped below a preset level, to recharge quickly.</li>
@@ -130,11 +130,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  </ul>
  <p><b>So a meter reading of 13.2 volts on a coach that has been sitting plugged in is the converter doing its job.</b> Reading 13.2 while the battery is being used heavily is not. The same manual gives the lithium variant different numbers again: a nominal output of <b>14.6 VDC</b>, with a mode switch that selects a constant 14.6 volts for a lithium battery or the three-stage profile for a lead-acid one, and its caution is worth repeating for a flooded bank, that the fluid levels matter.</p>
  <p>The converter maker's troubleshooting table lists two causes for a battery that does not charge while the rest of the coach has power, and both are worth checking before anything is condemned: <b>reverse battery fuses blown</b>, which means checking the battery polarity and replacing the fuses, and <b>no battery connection</b>, which means checking the wiring to the battery, including any inline fuse.</p>
- <h3>What the battery maker asks for instead</h3>
+ <h3 id="what-the-battery-maker-asks-for-instead">What the battery maker asks for instead</h3>
  <p> The converter maker says what its box will produce. The battery makers say what the battery wants to receive, and both publish ranges rather than a single figure, because the right voltage moves with temperature and with the stage of the charge. That is also why the converter's automatic modes exist at all, and why a fixed-output charger is a compromise rather than an equivalent.</p>
  </div>
 
- <h2>The three things that are not the charging system</h2>
+ <h2 id="the-three-things-that-are-not-the-charging-system">The three things that are not the charging system</h2>
  <div class="card">
  <p>Before any of the above, rule these out, because each one produces the same flat battery and none of them is a charging fault.</p>
  <ul>
@@ -144,7 +144,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  </ul>
  </div>
 
- <h2>What it costs</h2>
+ <h2 id="what-it-costs">What it costs</h2>
  <div class="card">
  <p>The cost of this fault is decided by which branch it lands on, and the two cheapest outcomes are the two most common.</p>
  <p><b>At the bottom</b> is the diagnosis itself, and the fixes it leads to: a disconnect left off, a terminal cleaned and tightened, a charge line plugged in, a converter that was switched off at its own breaker. None of that is a part.</p>
@@ -152,7 +152,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <p><b>At the top</b> is a battery bank, because that is a set of cells rather than a component, and it is the outcome nobody predicts. It is also the one that comes back if the charging fault is not fixed first.</p>
  </div>
 
- <h2>Related guides</h2>
+ <h2 id="related-guides">Related guides</h2>
  <div class="card">
  <p>Each of the four sources has its own page: <a href="guides/rv-converter-not-charging">the converter</a>, <a href="guides/rv-solar-not-charging">solar</a> and <a href="guides/rv-generator-not-charging">the generator</a>, and the battery side is in <a href="guides/battery-winter-storage">battery care and storage</a>. A lithium bank follows the same test with different numbers, and <a href="guides/rv-lithium-battery-not-charging">the lithium battery guide</a> works through what that changes. When the fault turns out not to be the charging at all, the <a href="guides/rv-12-volt-problems">12-volt diagnostic guide</a> is the hub for the rest of the system. If the converter is the part that has failed, <a href="tools/rv-converter-finder">the converter finder</a> matches a replacement to what is fitted, <a href="tools/battery-runtime">the battery runtime calculator</a> works out how long the bank lasts on what you have, and <a href="tools/solar-sizing">the solar sizing calculator</a> works out the panel watts a day's use needs.</p>
  </div>
@@ -169,7 +169,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <details class="faq"><summary>Why does my RV battery read 13.2 volts?</summary><p>That is likely the converter's storage mode rather than a fault. Progressive Dynamics' converter senses the battery and picks one of three modes: boost at about 14.4 volts, normal at about 13.6, and storage at about 13.2, which it drops to once there has been no significant battery usage for 30 hours so the battery uses less water. In storage mode it also raises the output periodically to about 14.4 volts to help prevent sulfation.</p></details>
  <details class="faq"><summary>How do I tell a discharged battery from a finished one?</summary><p>Voltage at rest tells you the state of charge rather than the health: Trojan's own table puts a full battery at 12.73 volts, 80 percent at 12.50, 70 percent at 12.37, 60 percent at 12.27 and 50 percent at 12.10. A finished battery can read perfectly well at rest and then collapse the moment a load arrives, which is what a load test shows. East Penn's manual also gives the charging figure: 108 to 115 percent of the amp-hours taken out should go back in.</p></details>
  <div class="card srcs">
- <h3>Sources</h3>
+ <h3 id="sources">Sources</h3>
  <ul>
   <li><a href="https://www.progressivedyn.com/wp-content/uploads/Support/manuals/PD4500-110030J-owners-manual-english.pdf" target="_blank" rel="noopener">Progressive Dynamics PD4500 converter owner's manual: the three modes and their voltages (PDF)</a></li>
   <li><a href="https://www.eastpennmanufacturing.com/wp-content/uploads/8A-8G-IO-Manual-1833.pdf" target="_blank" rel="noopener">East Penn / Deka 8A and 8G installation and operation manual: charge, absorption, equalize and float voltages (PDF)</a></li>
