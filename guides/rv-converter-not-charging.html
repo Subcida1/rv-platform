@@ -152,20 +152,21 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <figcaption>The whole path, not just the charging half. Shore power feeds the outlets and the converter; the converter charges the battery; the battery runs the 12 volt loads and, through an inverter, can run 120 volt outlets when there is no shore power. The converter and the inverter are different devices doing opposite jobs, and the two 120 volt sources are kept apart by a transfer switch. Original diagram, OriginRV.</figcaption>
  </figure>
 
- <h2 id="start-here-what-your-symptom-means">Start here: What your symptom means</h2>
- <div class="card">
- <h3 id="everything-12-volt-dies-as-soon-as-you-unplug">Everything 12-volt dies as soon as you unplug</h3>
- <p>The converter is carrying the whole load and the battery is contributing nothing. Either the battery is finished, or it is not being charged.</p>
- <p><b>Lights are bright on shore power and normal on battery, but the battery never seems to gain.</b> Charging is partial or slow. Check the path, then check whether the converter is simply small for the bank.</p>
- <h3 id="the-converter-is-completely-dead-no-output-at-all">The converter is completely dead, no output at all</h3>
- <p>Check the reverse polarity fuses first, before anything else. WFCO's own troubleshooting procedure opens exactly there: <b>"If there is no DC output coming from the WF-9800 Series Converter-Charger output lugs, first check the reverse polarity fuses on the rear panel."</b> Progressive Dynamics starts one step earlier, with the converter's own output voltage, and only reaches the fuse when that reads zero. Same fault, two different first moves, so start with whichever your converter's manual puts first.</p>
- <h3 id="the-converter-hums-or-the-lights-flicker">The converter hums or the lights flicker</h3>
- <p>Possible internal fault or an overheated unit. Progressive Dynamics lists thermal shutdown as a cause of no output and says to check airflow and let it cool.</p>
- <h3 id="it-worked-before-you-changed-the-battery">It worked before you changed the battery</h3>
- <p>Stop and check the reverse polarity fuses. WFCO is explicit that a reversed connection, even for one second, blows them.</p>
- <h3 id="the-battery-charges-on-a-long-drive-but-not-on-shore-power">The battery charges on a long drive but not on shore power</h3>
- <p>That points at the converter or its AC supply rather than the battery, because the alternator and the converter are charging the same bank by different routes.</p>
- </div>
+ <h2 id="start-here-what-you-see">Start here: What you see</h2>
+ <p class="table-note center">Match the symptom to the section that owns it.</p>
+ <table>
+ <tbody>
+ <tr><th>What you see</th><th>Most likely cause</th><th>Go to</th></tr>
+ <tr><td>Everything 12-volt dies as soon as you unplug</td><td>The battery is contributing nothing</td><td><a class="link" href="/guides/rv-converter-not-charging#bad-battery-or-failed-charging">Bad battery, or failed charging?</a></td></tr>
+ <tr><td>Bright on shore power, but the bank never gains</td><td>Charging is partial or slow</td><td><a class="link" href="/guides/rv-converter-not-charging#the-charging-path-and-where-it-breaks">The charging path, and where it breaks</a></td></tr>
+ <tr><td>The converter is completely dead, no output at all</td><td>The reverse polarity fuses, then the unit</td><td><a class="link" href="/guides/rv-converter-not-charging#what-fails-and-the-order-to-check-it">What fails, and the order to check it</a></td></tr>
+ <tr><td>It worked before you changed the battery</td><td>A reversed connection blew the reverse polarity fuses</td><td><a class="link" href="/guides/rv-converter-not-charging#what-fails-and-the-order-to-check-it">What fails, and the order to check it</a></td></tr>
+ <tr><td>The converter hums or the lights flicker</td><td>An internal fault or an overheated unit</td><td><a class="link" href="/guides/rv-converter-not-charging#what-fails-and-the-order-to-check-it">What fails, and the order to check it</a></td></tr>
+ <tr><td>The battery charges on a long drive but not on shore power</td><td>The converter or its AC supply, not the battery</td><td><a class="link" href="/guides/rv-converter-not-charging#the-pass-test-and-the-numbers-to-expect">The pass test, and the numbers to expect</a></td></tr>
+ <tr><td>It reads 13.6 volts and you think it is broken</td><td>That is the normal float voltage</td><td><a class="link" href="/guides/rv-converter-not-charging#why-13-6-volts-is-not-a-fault">Why 13.6 volts is not a fault</a></td></tr>
+ <tr><td>Two readings disagree and you cannot find the break</td><td>A voltage drop in the short path</td><td><a class="link" href="/guides/rv-converter-not-charging#two-readings-that-find-the-break">Two readings that find the break</a></td></tr>
+ </tbody>
+ </table>
 
  <h2 id="the-charging-path-and-where-it-breaks">The charging path, and where it breaks</h2>
  <div class="card">
