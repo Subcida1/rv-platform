@@ -83,7 +83,7 @@
   --sign-text:#ffffff;  /* sign labelling */
   --mark:#008080;  /* mile markers, centreline and signage: brand ink on the hero map */
   --dash:#d0d5dd;  /* dashed lane markings */
-  --ink:#006b6b;  /* the hero map's deep brand ink */
+  --ink:#006b6b;  /* band heading ink (.band-cta-t) AND the hero map's deep brand ink (hero-map.js ink()) */
   --ocean:#007474;  /* the hero map's mid brand wash */
   --route-body:#008080;  /* the driving route's ribbon: the signature teal, and the one colour on the map that moves */
   --map-fade:100%;  /* map fade fraction */
@@ -279,7 +279,6 @@
   --tint-bg:#14283a;
   --tint-edge:#25455c;
   --tint-ink:#7dd3c8;
-  --ink:#7dd3c8;  /* dark-theme band heading ink; the light --ink #006b6b is only 2.6:1 on --surface */
   --bg-2:#151f31;
   --bg-3:#1b2637;
   --surface-2:#1a2434;
@@ -299,6 +298,7 @@
   --warn-bg:#33280a;
   --warn-edge:#6b5518;
   --warn-soft:#e8b23c;
+  --ink:#7dd3c8;
 }
 @media (prefers-color-scheme: dark){
  :root:not([data-mode="light"]){
@@ -319,7 +319,6 @@
     --tint-bg:#14283a;
     --tint-edge:#25455c;
     --tint-ink:#7dd3c8;
-    --ink:#7dd3c8;
     --bg-2:#151f31;
     --bg-3:#1b2637;
     --surface-2:#1a2434;
@@ -339,6 +338,7 @@
     --warn-bg:#33280a;
     --warn-edge:#6b5518;
     --warn-soft:#e8b23c;
+    --ink:#7dd3c8;
  }
 }
 /* --- END GENERATED BRAND TOKENS, DARK --- */
@@ -3556,6 +3556,20 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
 
 /* Recalls page: a two-column count of filings. Small, factual, no decoration. */
 .man-table{width:100%;max-width:520px;border-collapse:collapse;margin:6px 0 14px;font-size: var(--fs-md)}
+/* THE TOOL-PAGE PROSE TABLES FILL THE COLUMN. T, 2026-12-06, on the brake-laws table: "on this page
+   all the states under 'Every state read so far' are in a column and make the page needlessly long
+   on desktop." Exactly the defect the guide tables hit on 2026-10-08 (see the .no-body/.no-sec
+   override above): .man-table is capped at max-width:520px, which is right for the narrow harvested
+   data table it was written for on the recalls page, and wrong for a four-column reference sitting in
+   a full prose column. .prose table sets width:100% but sets no max-width, so the 520px cap still
+   won: the table rendered at 520px inside a ~1100px column and every long cell wrapped to many
+   lines, which is what made the page tall. These tool pages are body.tool-page, so they never picked
+   up the .no-body/.no-sec override. Lifted here, scoped to the prose column so the recalls page and
+   the manual keep the data-table treatment. td:last-child is right-aligned bold because in a data
+   table the last column is a VALUE; here it is a source link, so it goes back to left-aligned prose
+   ink the same way the guide override does it. */
+.prose .man-table{max-width:none}
+.prose .man-table td:last-child{text-align:left;font-weight:400;color:var(--text-2)}
 /* --text-2, NOT --text-3. On .no-body / .no-sec this header sits on --tint-bg (#eaf1fa), where
    --text-3 (#67748e) measures 4.13:1 -- under the 4.5 AA floor. The full-site sweep of every page
    found it on manuals/start-here.html (15 header cells) and nowhere else, on 2026-10-10; the

@@ -249,7 +249,7 @@ def generated_dark_block(t):
     # ride the light block's value: --bg changes in this block, and a derived
     # token is only computed once, at the point it is declared.
     out.append('  --nav-glass:color-mix(in srgb,var(--bg) 86%,transparent);')
-    for grp in ("brand", "accent", "tint", "surface", "text", "status"):
+    for grp in ("brand", "accent", "tint", "surface", "text", "status", "map"):
         for name, d in t[grp].items():
             if isinstance(d, dict) and d.get("dark"):
                 out.append("  %s:%s;" % (name, d["dark"]))

@@ -184,7 +184,8 @@
     },
     "--ink": {
       "hex": "#006b6b",
-      "role": "the hero map's deep brand ink"
+      "role": "band heading ink (.band-cta-t) AND the hero map's deep brand ink (hero-map.js ink())",
+      "dark": "#7dd3c8"
     },
     "--ocean": {
       "hex": "#007474",
