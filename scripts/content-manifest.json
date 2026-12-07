@@ -483,20 +483,20 @@
     "sources": []
   },
   "guides/rv-black-tank-routine.html": {
-    "hash": "e9f1fce1c18fcb6f",
+    "hash": "ba3a04d0c343ce76",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "Copy fix for two confirmed defects. (1) The short-version callout claimed 'Jayco's manual calls for at least two gallons' - the Jayco 2027 Towable Owner's Manual (the source this page cites) contains no two-gallon figure; it says 'add up to 5 gallons'. Replaced with 'Jayco's manual calls for up to 5 gallons', and the unsourced '4 or 5 full bowls' phrase removed. (2) The diagnosis-table row 'Black tank does not dump, or is clogged' misrouted to the general guide; now links guides/rv-black-tank-clogged. Unchanged: structure, headings, all other sources, the dump order, the sensor content. Independent review by a fresh-context model that did not draft the change returned SOUND (both edits read cleanly, no two-gallon claim remains, sibling link exists, voice/mechanics hold).",
+    "verified_at": "2026-12-06",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "guides/rv-black-tank.html": {
-    "hash": "2322230f0bc5abef",
+    "hash": "194a8cbfd1b22279",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "Copy fix: the callout read 'Flush 4 or 5 full bowls of water into an empty tank', an unsourced figure that contradicted this same page's own line 68 ('Add up to 5 gallons... Five gallons is the figure Jayco's manual gives for this first fill'). The Jayco 2027 manual (cited here) gives no bowl count. Replaced with 'a few gallons', which asserts no precise figure and no longer contradicts the page's own sourced 5-gallon figure. Unchanged: structure, headings, all sources, every other figure. Independent review by a fresh-context model that did not draft the change returned SOUND (no bowl-count figure remains, line 56 now agrees with line 68).",
+    "verified_at": "2026-12-06",
     "sources": [],
     "spec": null,
     "spec_waived": true,
