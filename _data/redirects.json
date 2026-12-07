@@ -1,0 +1,38 @@
+{
+  "_comment": [
+    "Retired URLs and where they go now. ONE entry per slug we have ever published",
+    "and then stopped publishing. This is the standing map that stops a rename from",
+    "turning into a 404 that no gate can see: GitHub Pages cannot emit a redirect for",
+    "a path that is not a file, so the only thing a static site can do at the repo",
+    "layer is catch the miss on the 404 page and send the reader on to the live page.",
+    "scripts/stamp-redirects.py writes this map into 404.html; the ci.sh step",
+    "'stamp-redirects.py --check' fails the moment the two disagree.",
+    "",
+    "'from' is the RETIRED path with no .html and no trailing slash, exactly as",
+    "clean-urls.py publishes it (the .html form 301s to it at the Cloudflare edge,",
+    "so the reader and the crawler both land on the extensionless form first).",
+    "'to' is a path that exists today; the stamper proves that before it writes.",
+    "The 404-page hop is the fallback, not the fast path: a Cloudflare Redirect Rule",
+    "with the same pair is a real 301 and is still the first choice where one exists."
+  ],
+  "redirects": [
+    {
+      "from": "/tools/rv-fridge-board-finder",
+      "to": "/tools/rv-appliance-board-finder",
+      "why": "the appliance board finder was renamed: it covers fridges, ranges and water heaters, not just fridges (6b0d883ec, 2026-10-11)",
+      "since": "2026-10-11"
+    },
+    {
+      "from": "/directory/westtexas",
+      "to": "/directory/texas",
+      "why": "the regional directory was folded into the state page; no state reads as 'west texas' on its own",
+      "since": "2026-11-02"
+    },
+    {
+      "from": "/signin",
+      "to": "/directory/#claim",
+      "why": "the sign-in page was deleted by the design audit (294a56fd5) and never had anything behind it; a business that wants to claim a listing starts at the directory's claim block",
+      "since": "2026-10-15"
+    }
+  ]
+}

@@ -4,6 +4,27 @@
  <base href="/"> <!-- must stay first: every other URL on the page resolves against it -->
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- redirects:start (generated from _data/redirects.json by scripts/stamp-redirects.py) -->
+<script>
+/* Retired URLs. If this path was published once and is not published now, send the
+   reader to where that content lives today instead of dead-ending them here. Kept in
+   _data/redirects.json; scripts/stamp-redirects.py writes this copy and ci.sh fails if
+   the two disagree. A Cloudflare Redirect Rule for the same pair is a real 301 and
+   still preferred where one exists -- this is the layer that ships with the repo. */
+(function () {
+  var MAP = {
+    "/directory/westtexas": "/directory/texas",
+    "/signin": "/directory/#claim",
+    "/tools/rv-fridge-board-finder": "/tools/rv-appliance-board-finder"
+  };
+  try {
+    var here = location.pathname.replace(/\/+$/, "") || "/";
+    var to = MAP[here];
+    if (to) { location.replace(to); }
+  } catch (e) { /* a disabled script must still show the human 404 page */ }
+})();
+</script>
+<!-- redirects:end -->
  <title>Page not found | OriginRV</title>
  <meta name="description" content="That page is not on OriginRV. Head to the plain-English RV guides, the free weight calculator, the service directory, or the owner manuals for your unit.">
  <link rel="stylesheet" href="assets/css/style.css?v=63f687c3">

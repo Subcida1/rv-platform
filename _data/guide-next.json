@@ -515,6 +515,7 @@
    ],
    "why": "Battery charging diagnosis helps isolate solar system faults."
   },
+  "rv-solar-basics": {"links": [{"label": "RV solar not charging", "href": "guides/rv-solar-not-charging"}, {"label": "Power and electrical manuals", "href": "manuals/power-and-electrical"}], "why": "The design page pairs with the diagnosis page for a system that has stopped charging."},
   "rv-tank-sensors-reading-wrong": {
    "links": [
     {

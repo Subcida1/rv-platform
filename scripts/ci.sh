@@ -69,6 +69,20 @@ step "build-shell.mjs --check: nav and footer are in the HTML" \
                                                node scripts/build-shell.mjs --check
 step "stamp_assets.py --check: every asset hash is current" \
                                                python3 scripts/stamp_assets.py --check
+# A RETIRED URL IS A 404 NO OTHER GATE CAN SEE. On 2026-12-06 a Search Console email
+# reported /tools/rv-fridge-board-finder as "Not found (404)" -- the pre-rename slug of
+# the appliance board finder, renamed in 6b0d883ec and never redirected. verify.py
+# resolves paths against the filesystem, so it proves a file EXISTS and can never see a
+# 404 for one that was deleted; the .html twin 301s at the edge and then 404s one hop
+# later, which is exactly how the class stays invisible. _data/redirects.json is the
+# standing list of dead slugs and where each one lives now, and 404.html carries a copy
+# that sends the reader on instead of dead-ending them. This step fails the moment the
+# page and the list disagree, so a rename can never silently create a 404 again. The
+# self-test proves the check and the target/source assertions can actually fail.
+step "stamp-redirects.py --self-test: the retired-URL gate can still catch drift" \
+                                               python3 scripts/stamp-redirects.py --self-test
+step "stamp-redirects.py --check: 404.html carries every retired-URL redirect" \
+                                               python3 scripts/stamp-redirects.py --check
 step "stamp-heading-ids.py --check: every guide heading carries a stable id" \
                                                python3 scripts/stamp-heading-ids.py --check guides/'*.html'
 step "stamp-heading-ids.py --check-dupes: no page carries a duplicate id" \
