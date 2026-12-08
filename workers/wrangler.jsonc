@@ -41,11 +41,7 @@
   // written/day and 5 GB, so the realistic cost is $0 and 100k clicks a day is
   // the ceiling.
   //
-  // The id is a PLACEHOLDER on purpose. Create it once with
-  //   npx wrangler d1 create originrv-count
-  // and paste the printed database_id here. A deploy fails loudly until then,
-  // which is the behaviour we want: an empty id would deploy a counter that
-  // silently cannot write.
+  // database_id is the live originrv-count database.
   "d1_databases": [
     {
       "binding": "DB",

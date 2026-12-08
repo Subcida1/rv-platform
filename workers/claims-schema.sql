@@ -41,7 +41,7 @@ CREATE TABLE IF NOT EXISTS claims (
                      CHECK (status IN ('pending_email','email_confirmed','approved','rejected','revoked','expired')),
     token_hash       TEXT,                  -- SHA-256 of the confirm token; the token itself is only emailed
     token_expires_at INTEGER,
-    ip_hash          TEXT,                  -- HMAC with IP_SALT; purge > 30 days. No raw IP is stored.
+    ip_hash          TEXT,                  -- SHA-256 of IP_SALT + ip; not purged automatically. No raw IP is stored.
     created_at       INTEGER NOT NULL,
     confirmed_at     INTEGER,
     decided_at       INTEGER,
@@ -95,8 +95,8 @@ CREATE TABLE IF NOT EXISTS claim_events (
 );
 
 -- WHAT IS NOT HERE, on purpose:
---   * No raw IP. `ip_hash` is HMAC(IP_SALT, ip) so the rate-limit history is not a
---     visitor log, and it is purged after 30 days.
+--   * No raw IP. `ip_hash` is SHA-256(IP_SALT + ip) so the rate-limit history is not a
+--     visitor log. Nothing purges it yet.
 --   * No card, no bank, no document, no photo. Nothing a claim could ask for that
 --     would be a PII liability at this scale.
 --   * No password and no login. Phase 1 has no accounts; the owner confirms by an

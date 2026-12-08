@@ -35,7 +35,8 @@
    The page sends the listing's state code and its name; this file slugs both and
    builds `<state>:<slugged name>`. If the client sent the key directly, anyone
    could POST a key for a business that is not theirs. Rebuilding it here means
-   the worst a stranger can do is add a click to a listing that already exists.
+   a stranger cannot write an arbitrary key. The name is NOT checked against the
+   directory, so clicks for made-up names in a real state are still stored.
 
    THE SLUG RULE IS DUPLICATED IN PYTHON, AND THAT IS A KNOWN RISK WITH A CHECK.
    `slug()` below must match `slug()` in `_todo/proof-2026-10-27/counter_proof.py`,

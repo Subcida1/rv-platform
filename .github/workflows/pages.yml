@@ -5,8 +5,12 @@ name: Deploy to Pages
 # POST /pages/builds errored too. The site is prebuilt static HTML committed to the repo, so
 # there is nothing to compile here - this just publishes the tree.
 
+# A push publishes only after the `checks` workflow passes on it. workflow_dispatch is the
+# manual override.
 on:
-  push:
+  workflow_run:
+    workflows: [checks]
+    types: [completed]
     branches: [main]
   workflow_dispatch:
 
@@ -23,6 +27,10 @@ concurrency:
 
 jobs:
   deploy:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'push')
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -30,6 +38,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
 
       # The published site is the repo root, minus the source and bookkeeping dirs that are not
       # meant to be fetched by anyone. CNAME, 404.html, robots.txt and sitemap.xml all live at the
@@ -64,6 +74,18 @@ jobs:
           test -f _site/404.html
           test -f _site/CNAME
           test -f _site/.nojekyll
+
+      # Development comments stay in the source and are left out of the published copy.
+      # Whitespace and comments only: no renaming, so globals shared between scripts hold.
+      - name: Strip comments from published CSS and JS
+        run: |
+          set -euo pipefail
+          npm install --no-save --prefix "$RUNNER_TEMP/esbuild" esbuild@0.25.12
+          find _site/assets/js _site/assets/css -type f \( -name '*.js' -o -name '*.css' \) -print0 |
+          while IFS= read -r -d '' f; do
+            "$RUNNER_TEMP/esbuild/node_modules/.bin/esbuild" "$f" --minify-whitespace \
+              --charset=utf8 --legal-comments=none --log-level=warning --outfile="$f" --allow-overwrite
+          done
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

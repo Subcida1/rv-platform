@@ -258,6 +258,9 @@ step "weight calculator, 100 real-world setups" node scripts/test-weight-calcula
 # A range in gives a range out, no default invents an answer, and the ends of a
 # published range are named. The fuel tool's own honesty rules, pinned on the
 # rendered panel text for a single-point input.
+step "RV loan calculator"                     node scripts/test-rv-loan.js
+step "battery runtime calculator"             node scripts/test-battery-runtime.js
+step "claim store SQL and helpers"            python3 scripts/test-claims.py
 step "fuel cost calculator"                    node scripts/test-fuel-cost.js
 step "tire date decoder"                      node scripts/test-tire-date.js
 step "toilet valve finder"                    node scripts/test-toilet-valve.js
