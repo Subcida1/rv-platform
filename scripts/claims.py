@@ -576,7 +576,7 @@ def cmd_expire(args):
     left pending_email forever is a row the desk keeps listing as work."""
     cutoff = int(time.time()) - args.days * 86400
     sql = ("UPDATE claims SET status='expired',decided_at=%d WHERE "
-           "status IN ('pending_email','email_confirmed') AND created_at < %d;"
+           "status='pending_email' AND created_at < %d;"
            % (int(time.time()), cutoff))
     print("expire every claim still waiting on an email, older than %d day(s)" % args.days)
     run([sql], args.yes, "expire")

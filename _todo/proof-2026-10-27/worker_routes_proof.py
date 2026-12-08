@@ -4,8 +4,7 @@
 This is not a re-implementation. It reads workers/claim-form.js, extracts the
 functions that matter, and runs the actual code against a real SQLite file. The
 point is to prove the merged module's ROUTING and its COUNTING, because merging
-two Workers is exactly the change that can silently break a route: the claim
-form's POST is now the fallback, and a mistake there means claims stop arriving.
+two Workers is exactly the change that can silently break a route.
 
 Run:
     python3 worker_routes_proof.py
@@ -103,10 +102,9 @@ const cases = [
   ['rejects name that slugs empty ', '/c', 'POST', { st: 'CA', n: '!!!', k: 'tel' }, 400],
   ['rejects empty state with name ', '/c', 'POST', { st: '', n: 'Joes RV', k: 'tel' }, 400],
 
-  ['claim form still works        ', '/', 'POST', { Business: 'Acme RV', City: 'Eureka' }, 200],
-  ['claim form honeypot silent    ', '/', 'POST', { botcheck: 'x' }, 200],
-  ['claim form missing fields     ', '/', 'POST', { Business: '', City: '' }, 400],
-  ['claim form path also works    ', '/anything-else', 'POST', { Business: 'Acme RV', City: 'Eureka' }, 200],
+  // The bare-URL form is retired: it skipped Turnstile, so it must not send mail.
+  ['retired root POST is 404      ', '/', 'POST', { Business: 'Acme RV', City: 'Eureka' }, 404],
+  ['unknown POST is 404           ', '/anything-else', 'POST', { Business: 'Acme RV', City: 'Eureka' }, 404],
   ['unknown GET is 404            ', '/nope', 'GET', undefined, 404],
 ];
 

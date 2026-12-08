@@ -160,6 +160,24 @@ def main():
     check("revoke: deleting the new row removes it from the export",
           conn.execute(sql["EXPORT_NEW"]).fetchall() == [], "")
 
+    # --- 6c. a lapsed link releases the listing; live and confirmed claims stay ---
+    for idem, email, status in (("idem-eeeeeeee", "old@example.com", "pending_email"),
+                                ("idem-ffffffff", "live@example.com", "pending_email"),
+                                ("idem-gggggggg", "done@example.com", "email_confirmed")):
+        insert_claim(idem, key="mi:lapsed-shop", email=email, status=status)
+    conn.execute("UPDATE claims SET token_expires_at=100 WHERE idem_key IN "
+                 "('idem-eeeeeeee','idem-gggggggg')")
+    conn.execute(sql["EXPIRE_STALE"], (200, "mi:lapsed-shop", 200))
+    got_status = [r[0] for r in conn.execute(
+        "SELECT status FROM claims WHERE listing_key='mi:lapsed-shop' ORDER BY idem_key")]
+    check("expiry: only the lapsed unconfirmed claim is closed",
+          got_status == ["expired", "pending_email", "email_confirmed"], got_status)
+    try:
+        insert_claim("idem-hhhhhhhh", key="mi:lapsed-shop", email="old@example.com")
+        check("expiry: the same email can claim again", True)
+    except sqlite3.IntegrityError as e:
+        check("expiry: the same email can claim again", False, str(e))
+
     # --- 7. the pure helpers ---
     check("emailNorm strips +tag and lowercases",
           got["norm"] == ["bob@shop.com", "a@b.com"], repr(got["norm"]))

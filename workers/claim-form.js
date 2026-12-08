@@ -12,7 +12,10 @@
      POST    /c     -> record one click on a listing           (counter)
      GET     /count -> one listing's counts for one month      (counter)
      GET     /series-> one listing's counts across months      (counter)
-     POST    <any>  -> the claim form, emails the DESTINATION  (form)
+     GET     /where -> the visitor's US state                  (search)
+     POST    /claim -> claim intake, emails the DESTINATION    (form)
+     POST    /claim/confirm -> confirm the claimant's email    (form)
+     GET     /claim/export  -> approved records, token-gated   (form)
      anything else  -> 404
 
    The claim form keeps its own rate limits and honeypot. The counter has its own
@@ -55,9 +58,6 @@
 const SENDER = 'contact@originrv.com';
 const ALLOWED_ORIGINS = ['https://originrv.com', 'https://www.originrv.com'];
 
-/* Two different caps, deliberately not collapsed into one.
-   The form takes free text; the counter takes a listing name. */
-const FORM_MAX_FIELD = 300;
 const COUNT_MAX_NAME = 200;
 
 const KINDS = ['tel', 'site'];
@@ -236,6 +236,12 @@ export const CLAIM_SQL = {
     'status, token_hash, token_expires_at, ip_hash, created_at) ' +
     'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ' +
     'ON CONFLICT(idem_key) DO NOTHING',
+  // A confirmation link that has lapsed no longer holds the listing. Without this the
+  // row stays 'pending_email', so a fresh claim is answered "check your email" and
+  // nothing is sent. An expired claim can still be approved from the desk.
+  EXPIRE_STALE:
+    "UPDATE claims SET status = 'expired', decided_at = ? WHERE listing_key = ? " +
+    "AND status = 'pending_email' AND token_expires_at < ?",
   // One listing+email may have only one open claim; the partial index enforces it,
   // and this lets the handler tell "first insert" from "already open" without a
   // second read racing the write.
@@ -553,73 +559,6 @@ async function handleSeries(request, url, env, allowed) {
   if (months > MAX_MONTHS) months = MAX_MONTHS;
   const series = await readSeries(env, key, months);
   return json({ listing_key: key, series: series }, 200, allowed);
-}
-
-/* ---------- the claim form ---------- */
-async function handleClaim(request, env, allowed) {
-  let data;
-  try {
-    data = await request.json();
-  } catch (e) {
-    return json({ success: false, error: 'Bad request' }, 400, allowed);
-  }
-
-  // Honeypot: a person never fills this, so accept silently and send nothing.
-  if (data.botcheck) return json({ success: true }, 200, allowed);
-
-  // Two rate limits before any work is done. The per-IP one caps a script; the
-  // constant-key one caps total volume per Cloudflare location, which is the
-  // backstop if an attacker spreads across addresses. Limits live in
-  // wrangler.jsonc.
-  const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
-  const [perIp, global] = await Promise.all([
-    env.CLAIM_PER_IP.limit({ key: ip }),
-    env.CLAIM_GLOBAL.limit({ key: 'claim-form' }),
-  ]);
-  if (!perIp.success || !global.success) {
-    return json({ success: false, error: 'Too many requests' }, 429, allowed);
-  }
-
-  const clean = (v) =>
-    String(v == null ? '' : v).replace(/\s+/g, ' ').trim().slice(0, FORM_MAX_FIELD);
-  const business = clean(data.Business);
-  const city = clean(data.City);
-  if (business.length < 2 || city.length < 2) {
-    return json({ success: false, error: 'Missing fields' }, 400, allowed);
-  }
-
-  // The destination is a Worker secret rather than a constant, so a personal
-  // address never sits in this public repository. Set it once with:
-  //   npx wrangler secret put DESTINATION
-  // It must be a VERIFIED destination address on the account. A routing address
-  // like contact@originrv.com is not one, and sends to it fail with
-  // E_RECIPIENT_NOT_ALLOWED (tested 2026-09-21).
-  const to = (env.DESTINATION || '').trim();
-  if (!to) {
-    return json({ success: false, error: 'Destination not configured' }, 500, allowed);
-  }
-
-  const text = [
-    'Business: ' + business,
-    'City: ' + city,
-    'Phone: ' + clean(data.Phone),
-    'Website: ' + clean(data.Website),
-    '',
-    'Sent from the claim form at ' + allowed + '/directory/',
-    'Received ' + new Date().toISOString(),
-  ].join('\n');
-
-  try {
-    const sent = await env.EMAIL.send({
-      to,
-      from: { email: SENDER, name: 'OriginRV claim form' },
-      subject: 'Listing claim: ' + business,
-      text,
-    });
-    return json({ success: true, id: sent.messageId }, 200, allowed);
-  } catch (err) {
-    return json({ success: false, error: (err && err.code) || 'send failed' }, 500, allowed);
-  }
 }
 
 /* ---------- the claim store: helpers ----------
@@ -1028,6 +967,8 @@ async function handleNewClaim(request, env, allowed) {
       return json({ ok: false, error: 'Photo uploads are busy today. Link to your photos instead, or try tomorrow.' }, 429, allowed);
     }
   }
+  // Before the two open-claim checks, so a lapsed row cannot satisfy either one.
+  await env.DB.prepare(CLAIM_SQL.EXPIRE_STALE).bind(now, key, now).run();
   const openCount = await env.DB.prepare(CLAIM_SQL.SELECT_OPEN_COUNT_BY_LISTING).bind(key).first();
   if (openCount && openCount.n >= OPEN_CLAIMS_PER_LISTING) return generic();
   const existing = await env.DB.prepare(CLAIM_SQL.SELECT_OPEN_BY_LISTING_EMAIL).bind(key, en).first();
@@ -1155,8 +1096,7 @@ export default {
     }
 
     // ---- the claim store's routes (Phase 1, 2026-11-26) ----
-    // Matched BEFORE the legacy POST-any fallback so the old catch-all can never
-    // swallow /claim/confirm. The three routes share the generic-JSON shape.
+    // The three routes share the generic-JSON shape.
     if (url.pathname === '/claim' || url.pathname === '/claim/confirm' || url.pathname === '/claim/export') {
       if (url.pathname === '/claim/export') {
         if (request.method !== 'GET') return json({ error: 'method not allowed' }, 405, allowed);
@@ -1230,11 +1170,6 @@ export default {
           'Cache-Control': 'private, max-age=300',
         }, corsHeaders(allowed)),
       });
-    }
-
-    // ---- everything else POST is the claim form ----
-    if (request.method === 'POST') {
-      return handleClaim(request, env, allowed);
     }
 
     return json({ error: 'not found' }, 404, allowed);

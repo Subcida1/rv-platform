@@ -8,7 +8,9 @@
   //   npx wrangler deploy
   //
   // claim-form.js exports one fetch handler that dispatches by path:
-  //   POST /        -> claim form (emails the inbox in the DESTINATION secret)
+  //   POST /claim         -> claim intake (emails the inbox in the DESTINATION secret)
+  //   POST /claim/confirm -> confirm the claimant's email
+  //   GET  /claim/export  -> approved records, token-gated
   //   POST /c       -> record one click on a listing
   //   GET  /count   -> one listing's counts for one month
   //   GET  /series  -> one listing's counts across months
