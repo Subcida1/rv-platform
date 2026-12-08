@@ -10,7 +10,7 @@ conversation has no memory of the one that produced it.
 Continue OriginRV tool work. The last job rebuilt the fuel cost calculator; this one takes the same
 treatment to **`tools/watts-to-amps.html`** and its engine `assets/js/wattsamps.js`.
 
-Repo `/home/user/Documents/rv-platform`, branch `main`, live on GitHub Pages at originrv.com. Read the
+Repo `/home/user/Documents/OriginRV/rv-platform`, branch `main`, live on GitHub Pages at originrv.com. Read the
 `originrv-site-ops` skill before touching anything, and its `references/tool-pages.md`.
 
 ### Start with the offload gate, not with code

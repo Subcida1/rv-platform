@@ -92,7 +92,7 @@ H1  Trailer bearings: which type you have, and when they actually need grease
 ## 7. Claims list
 
 Every claim is tied to a maker document fetched and read, with the quotation copied character-for-character.
-**Full source file:** `/home/user/Documents/research/dexter-bearing-sourcing.md` (46 facts across 13 documents).
+**Full source file:** `/home/user/Documents/OriginRV/Research/dexter-bearing-sourcing.md` (46 facts across 13 documents).
 
 | # | Claim the page would make | Maker document | Status |
 |---|---|---|---|

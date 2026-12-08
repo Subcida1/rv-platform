@@ -22,7 +22,7 @@ The four, in this order (the authoritative list is any manifest note still conta
 
 ## Orient first
 
-    cd /home/user/Documents/rv-platform
+    cd /home/user/Documents/OriginRV/rv-platform
     git fetch -q origin && git rev-list --count HEAD..origin/main   # must be 0
     git status --short                                              # must be clean; if not, someone else is mid-edit
     python3 scripts/verify-content.py --status | head -1

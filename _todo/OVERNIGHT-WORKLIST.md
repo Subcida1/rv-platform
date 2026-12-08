@@ -1488,7 +1488,7 @@ a saved patch made that safe. Their commit also re-baselined 55 manifest entries
 **The finding that cost two attempts on the parts chip fix, and the one worth carrying forward.**
 
 The audit scripts default to `--base http://127.0.0.1:8130/`. The server holding 8130 had its **working
-directory in `/home/user/Documents/rv-platform/.letta/worktrees/mobile-align`** — another session's
+directory in `/home/user/Documents/OriginRV/rv-platform/.letta/worktrees/mobile-align`** — another session's
 worktree — and had been running for **36 hours**. So the audit was measuring a different checkout.
 
 The symptom: `audit-mobile.mjs` reported the parts hub's chips overflowing by 9px, and a direct DOM

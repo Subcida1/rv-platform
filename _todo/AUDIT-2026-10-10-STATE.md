@@ -1,7 +1,7 @@
 # OriginRV front-page/design audit — state at 2026-10-10 ~18:45 PDT
 
 Written by Cloud (agent-6f7c4b7f, conv-13e19ef9) during a long audit session with Ty. Read this
-first if you are the continuation session. Repo: `/home/user/Documents/rv-platform`.
+first if you are the continuation session. Repo: `/home/user/Documents/OriginRV/rv-platform`.
 Gate: **ALL CHECKS PASSED** (`python3 scripts/verify.py`) after the last rebuild. **Nothing is
 committed yet** — the working tree holds everything, no commits, nothing pushed.
 

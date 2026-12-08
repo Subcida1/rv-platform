@@ -5,7 +5,7 @@ up. Everything below is on disk already; nothing here needs a decision from Ty.
 
 ## Where to work
 
-    cd /home/user/Documents/rv-platform/.letta/worktrees/water-filter-tool
+    cd /home/user/Documents/OriginRV/rv-platform/.letta/worktrees/water-filter-tool
 
 That is a git worktree on branch `letta/water-filter-tool-<id>` based on origin/main, created for
 this build. Working there keeps the tool's generator runs off the shared checkout, where another

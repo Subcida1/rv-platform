@@ -101,8 +101,8 @@ H1  RV macerator toilet not flushing: the hum, the clog, and the power
 ## 7. Claims list
 
 Every claim below is tied to a maker document that was fetched and read, with the quotation copied
-character-for-character. **Sources:** `/home/user/Documents/research/macerator-toilet-sourcing.md` and
-`/home/user/Documents/research/vacuflush-sourcing.md`.
+character-for-character. **Sources:** `/home/user/Documents/OriginRV/Research/macerator-toilet-sourcing.md` and
+`/home/user/Documents/OriginRV/Research/vacuflush-sourcing.md`.
 
 | # | Claim the page would make | Maker document | Status |
 |---|---|---|---|

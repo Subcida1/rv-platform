@@ -23,7 +23,7 @@ uncovered hazards, (b) promote the already-sourced prose warnings to the standar
 **Verification rule for this pass:** a warning's claim must be sourced. Where the page already
 carries the maker quote/citation, the warning promotes that. Where a warning needs a fact the
 page does not cite, a deep-research dossier settles it first (per Ty's instruction), filed in
-`/home/user/Documents/research/` and passing the urlcheck gate.
+`/home/user/Documents/OriginRV/Research/` and passing the urlcheck gate.
 
 ---
 
@@ -160,7 +160,7 @@ is to surface it with the standard `flag-injury` / `flag-damage` callout at the 
 7. A7 fridge element burn (Dometic/Norcold) — may fold into the A2 session's sources.
 8. A8 roof fall (OSHA, Jayco).
 
-Each dossier -> `/home/user/Documents/research/safety-<slug>-<date>.md`, urlcheck-gated, then the
+Each dossier -> `/home/user/Documents/OriginRV/Research/safety-<slug>-<date>.md`, urlcheck-gated, then the
 warning is drafted from it and placed with the standard callout. B-items promote the page's own
 cited quotes. C-items fix wording. Verify: `verify.py`, `ci.sh` commit-level, fresh-context
 review of the changed pages before pushing.

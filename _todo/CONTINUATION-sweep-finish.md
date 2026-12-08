@@ -1,5 +1,5 @@
 You are continuing work on OriginRV (originrv.com), a static RV reference site in
-/home/user/Documents/rv-platform. Read this whole file first — it is the handoff, and it carries the
+/home/user/Documents/OriginRV/rv-platform. Read this whole file first — it is the handoff, and it carries the
 state you need so you do not have to reconstruct it.
 
 ## What is already running elsewhere (do not duplicate it)
@@ -16,8 +16,8 @@ dispatched.
 
 ## YOUR TASK: finish the sweep and consolidate
 
-`/home/user/Documents/research/teardowns/_batches.json` holds all 12 batches of four sites. Reports for
-batches 01 to 06 either exist or are arriving in `/home/user/Documents/research/teardowns/`.
+`/home/user/Documents/OriginRV/Research/teardowns/_batches.json` holds all 12 batches of four sites. Reports for
+batches 01 to 06 either exist or are arriving in `/home/user/Documents/OriginRV/Research/teardowns/`.
 
 **THE CONSTRAINT THAT MATTERS, learned the hard way tonight:** a headless conversation
 (`letta -p "..." --new`) runs exactly ONE turn and exits. The previous session dispatched a wave and
@@ -51,7 +51,7 @@ report file, and the previous session's context filled up partly on long returns
 ## THE DELIVERABLES, in this order
 
 1. Reports for batches 05 to 12, one file each, same format as batches 01 to 04.
-2. `/home/user/Documents/research/rv-sites-master-2026-10-10.json` and `.md` — one consolidated
+2. `/home/user/Documents/OriginRV/Research/rv-sites-master-2026-10-10.json` and `.md` — one consolidated
    catalogue: the 48 original sites plus every newly discovered site from all twelve batches, with the
    same fields (name, url, run_by, holds, structure, tools, depth, currency, takeable, not_takeable,
    build, evidence, loaded), and a separate list of discoveries worth their own teardown next round.

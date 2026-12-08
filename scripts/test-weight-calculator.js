@@ -9,7 +9,7 @@
 
    SO THE DEEP CHECKS MOVED TO WHERE THE SOURCE LIVES, and they got STRONGER, not weaker. The draft
    repo's own gate is the authority for the engine's behaviour:
-       cd ~/Documents/towing-calculator && npm test
+       cd ~/Documents/OriginRV/Webtools/towing-calculator && npm test
        ->  engine-equivalence 134/134 (100.0% agreement with the live corpus),
            reference cross-check 6/6, measured-tongue, sag, and copy-lint
    That covers every rule this file used to spot-check: the 80/90 bands, the sticker/propane flag,

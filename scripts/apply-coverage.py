@@ -17,7 +17,7 @@ Only the coverage fields move:
 Everything else is left exactly as it was, and a name in `updated` that matches no listing is
 reported rather than added -- this tool updates records, it does not create them.
 
-    python3 apply-coverage.py newyork /home/user/Documents/research/ny-coverage-2026-10-05.json
+    python3 apply-coverage.py newyork /home/user/Documents/OriginRV/Research/ny-coverage-2026-10-05.json
     python3 apply-coverage.py newyork <file> --dry-run
 """
 

@@ -1,7 +1,7 @@
 # SPEC — `guides/rv-towing-capacity.html`
 
 **Written:** 2026-09-23 · **Status:** awaiting Ty's approval · **Pilot page** of the content-engine programme
-**Doctrine:** `reference/projects/originrv-content-engine.md` · **Full research:** `/home/user/Documents/research/originrv-content-engine-2026-09-23.md`
+**Doctrine:** `reference/projects/originrv-content-engine.md` · **Full research:** `/home/user/Documents/OriginRV/Research/originrv-content-engine-2026-09-23.md`
 
 This is the per-page spec the project has needed since 2026-09-21 and never had. It says what the
 page IS, what it must claim, and where every claim comes from. **No prose gets written until this is

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Turn the model-axis research reports into the manifest's `models` collection.
 
-The reports in ../research/manuals/ are prose with pipe tables in them. This is
+The reports in ../Research/manuals/ are prose with pipe tables in them. This is
 the one place that prose becomes data, so it is deliberately strict:
 
   * a row whose columns do not line up is REPORTED AND SKIPPED, never guessed at

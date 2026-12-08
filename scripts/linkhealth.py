@@ -43,7 +43,7 @@ import time
 import urllib.error
 import urllib.request
 
-ROOT = pathlib.Path("/home/user/Documents/rv-platform")
+ROOT = pathlib.Path("/home/user/Documents/OriginRV/rv-platform")
 REPORT = ROOT / "_reports/link-health.md"
 REPORT_JSON = ROOT / "_reports/link-health.json"
 STATE = pathlib.Path.home() / ".local/state/linkhealth"

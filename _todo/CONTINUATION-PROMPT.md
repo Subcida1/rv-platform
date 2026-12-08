@@ -1,6 +1,6 @@
 # Continuation prompt — paste this into a fresh Letta chat
 
-You are continuing work on **originrv.com** (repo: `/home/user/Documents/rv-platform`, a static site
+You are continuing work on **originrv.com** (repo: `/home/user/Documents/OriginRV/rv-platform`, a static site
 deployed from `main` on GitHub Pages). Ty is the owner. Work autonomously; do not stop to ask
 questions unless you are genuinely blocked.
 

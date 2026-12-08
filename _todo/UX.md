@@ -3,7 +3,7 @@
 Written 2026-10-05. This is the standard for **how people use a site**, the behavioural
 sibling to `STYLE.md` (which governs how it looks). It exists because these are the
 measured findings, not opinions: every rule below cites a source, and the sources are
-collected in `/home/user/Documents/research/ux-how-people-use-websites-2026-10-05.md`.
+collected in `/home/user/Documents/OriginRV/Research/ux-how-people-use-websites-2026-10-05.md`.
 
 **Scope: it governs every page and every future thing we build** — guides, directory,
 tools, manuals, parts, and any new surface. Where a rule is machine-checkable it is
@@ -122,8 +122,8 @@ node scripts/check-a11y.mjs        # axe on the rendered page
 ```
 
 The fuller dossier and the page-by-page review playbook:
-`/home/user/Documents/research/ux-how-people-use-websites-2026-10-05.md` and
-`/home/user/Documents/research/originrv-ux-playbook-2026-10-05.md`.
+`/home/user/Documents/OriginRV/Research/ux-how-people-use-websites-2026-10-05.md` and
+`/home/user/Documents/OriginRV/Research/originrv-ux-playbook-2026-10-05.md`.
 
 
 ---

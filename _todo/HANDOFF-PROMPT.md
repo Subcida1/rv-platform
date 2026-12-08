@@ -9,7 +9,7 @@ your work. One page at a time: review, apply the findings, verify the commit, pu
 
 ## Orient before you touch anything
 
-    cd /home/user/Documents/rv-platform && git fetch -q origin
+    cd /home/user/Documents/OriginRV/rv-platform && git fetch -q origin
     git rev-list --count HEAD..origin/main   # must be 0
     git rev-list --count origin/main..HEAD   # should be 0
     git status --short
@@ -198,7 +198,7 @@ Three routes, in order of what actually works (all verified 2026-10-10):
        letta cron add --at "in 2m" --once \
          --computer "<the-grid deviceId from `letta computers list`>" \
          --conversation new --name "..." --description "..." --prompt "Read
-         /home/user/Documents/rv-platform/_todo/HANDOFF-PROMPT.md and execute it."
+         /home/user/Documents/OriginRV/rv-platform/_todo/HANDOFF-PROMPT.md and execute it."
    `--description` is REQUIRED and hidden from `--help`.
 3. **`letta -p "<prompt>" --new` works in the FOREGROUND** of a tool call but DIES when the call ends -
    `nohup`, `setsid` and `disown` all failed to keep it alive.

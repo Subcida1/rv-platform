@@ -2,8 +2,8 @@ Build the directory tooling for rv-platform, then fill out California.
 
 ## Context
 
-Site root: `/home/user/Documents/rv-platform/` (static, deployed to https://originrv.com).
-Read `/home/user/Documents/rv-platform/AGENTS.md` first if it exists, then your memory file
+Site root: `/home/user/Documents/OriginRV/rv-platform/` (static, deployed to https://originrv.com).
+Read `/home/user/Documents/OriginRV/rv-platform/AGENTS.md` first if it exists, then your memory file
 `reference/projects/rv-directory.md` — it is the destination doc for this directory and holds the locked
 decisions. Read it before proposing anything; several ideas have already been decided against.
 

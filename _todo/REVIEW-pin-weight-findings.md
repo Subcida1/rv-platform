@@ -1,7 +1,7 @@
 # Independent Review — rv-pin-weight-and-payload.html
 
 Reviewer: fresh-context independent pass (no memory of writing the page).
-Page read from disk: `/home/user/Documents/rv-platform/guides/rv-pin-weight-and-payload.html`.
+Page read from disk: `/home/user/Documents/OriginRV/rv-platform/guides/rv-pin-weight-and-payload.html`.
 Same-session pass verdict was "no defects"; this pass is the skeptical re-read.
 
 ## What I verified and the verdict on the heavy classes

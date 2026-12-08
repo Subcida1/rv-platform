@@ -38,7 +38,7 @@ waiting for the deploy.
 
 **1. Log in to Cloudflare. (T, or T watching while I type.)**
 ```
-cd /home/user/Documents/rv-platform/workers
+cd /home/user/Documents/OriginRV/rv-platform/workers
 npx wrangler login
 ```
 A browser opens. Approve the OAuth request. Success prints `Successfully logged in` and the account is

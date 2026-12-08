@@ -243,7 +243,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--self-test", action="store_true")
     ap.add_argument("--keys", action="store_true")
-    ap.add_argument("--repo", default="/home/user/Documents/rv-platform")
+    ap.add_argument("--repo", default="/home/user/Documents/OriginRV/rv-platform")
     ap.add_argument("--pages", action="store_true",
                     help="also read the built pages and require the two agree on every key")
     a = ap.parse_args()

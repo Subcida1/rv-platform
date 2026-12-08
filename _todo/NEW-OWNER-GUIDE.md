@@ -50,7 +50,7 @@ a section. This is a rewrite and an expansion, not a polish.
 ## How it gets built
 
 **1. Research first, three streams, running now.**
-`/home/user/Documents/research/rv-new-owner-{systems,tanks,maint}.md`, each with
+`/home/user/Documents/OriginRV/Research/rv-new-owner-{systems,tanks,maint}.md`, each with
 quote-first findings, per-URL provenance (fetch-confirmed vs seen-in-a-search-body), date stamps,
 and an explicit "what is contested or unverified" section. Synthesis happens at the end of the
 fan-out, never from the subagents' summaries.

@@ -48,10 +48,10 @@ Another session is routinely mid-build in the same checkout, and its in-flight e
 this pipeline rewrites. `build-shell.mjs` and `stamp_assets.py` rewrite the whole site, so
 running them in the shared tree folds that session's work into this session's commit.
 
-`EnterWorktree` with `repo_path=/home/user/Documents/rv-platform` gives an isolated branch.
+`EnterWorktree` with `repo_path=/home/user/Documents/OriginRV/rv-platform` gives an isolated branch.
 `_data/source/` is gitignored, so copy it in by hand after creating the worktree:
 
-    cp -r /home/user/Documents/rv-platform/_data/source _data/source
+    cp -r /home/user/Documents/OriginRV/rv-platform/_data/source _data/source
 
 ## The per-state loop, in order
 

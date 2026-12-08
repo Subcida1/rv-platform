@@ -22,8 +22,8 @@ THE OUTPUT SHAPE IS NOT COSMETIC. The research files are `{"candidates": [...], 
 [...]}`; verify-candidates.py and merge-candidates.py both read a PLAIN ARRAY and would report
 "2 candidates" for a region file. This writes the array.
 
-    python3 scripts/assign-candidates.py ../research/candidates-*.json --dry-run
-    python3 scripts/assign-candidates.py ../research/candidates-newengland-2026-10-04.json
+    python3 scripts/assign-candidates.py ../Research/candidates-*.json --dry-run
+    python3 scripts/assign-candidates.py ../Research/candidates-newengland-2026-10-04.json
 """
 
 import argparse
@@ -42,7 +42,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # candidate file is mostly QUOTED text copied from a business's own page, so it carries both.
 # Those files are research INPUTS, not published output, and the convention has always been
 # that research lives beside the repo
-# (~/Documents/research/) rather than in it. Kept there, the gates stay meaningful; dropped in
+# (~/Documents/OriginRV/Research/) rather than in it. Kept there, the gates stay meaningful; dropped in
 # _data/, they fail a build over a manufacturer's own punctuation.
 def _repo_home():
     """The main repository root, even from inside a worktree.

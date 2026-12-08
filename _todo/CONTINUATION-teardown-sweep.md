@@ -1,6 +1,6 @@
 You are continuing a research sweep for OriginRV (originrv.com). Read
-`/home/user/Documents/research/teardowns/_batches.json` first: 48 useful RV reference sites split into
-12 batches of four. Then read any finished report in `/home/user/Documents/research/teardowns/` to see
+`/home/user/Documents/OriginRV/Research/teardowns/_batches.json` first: 48 useful RV reference sites split into
+12 batches of four. Then read any finished report in `/home/user/Documents/OriginRV/Research/teardowns/` to see
 the established format and depth (batch-01, batch-02 and batch-03 are done).
 
 YOUR TASK: finish the sweep. Batches 04 onwards are outstanding (batch-04 may already be running from a
@@ -11,7 +11,7 @@ agent can lose its return while its file survives, so always check for the file 
 For each batch, dispatch one subagent with this brief (the same brief the finished batches used):
 
   Deep teardown of four RV reference sites for OriginRV. Do NOT edit anything in
-  /home/user/Documents/rv-platform; write only under /home/user/Documents/research/teardowns/.
+  /home/user/Documents/OriginRV/rv-platform; write only under /home/user/Documents/OriginRV/Research/teardowns/.
 
   FOR EACH SITE, in this order and detail:
   1. LOAD IT and crawl what is reachable from the entry URL: category pages, any finder or lookup tool,
@@ -35,7 +35,7 @@ For each batch, dispatch one subagent with this brief (the same brief the finish
   batch — outbound links, resources pages, cited sources, wikis, pinned threads, maker portals,
   someone's tool. Name, URL, one line on why it deserves a teardown.
 
-  DELIVERABLE: one detailed report at /home/user/Documents/research/teardowns/<batch>.md (a section per
+  DELIVERABLE: one detailed report at /home/user/Documents/OriginRV/Research/teardowns/<batch>.md (a section per
   site, the URLs loaded, and a final section of newly discovered sites), then a short structured summary
   as the final message with per-site fields (name, url, run_by, holds, structure, tools, depth,
   currency, takeable, not_takeable, build, evidence, loaded) and a new_sites list.
@@ -46,12 +46,12 @@ For each batch, dispatch one subagent with this brief (the same brief the finish
 
 WHEN ALL TWELVE BATCHES ARE DONE, do the consolidation and STOP, reporting:
 1. One combined catalogue: every teardown site (48) plus every newly discovered site, with the fields
-   above, written to `/home/user/Documents/research/rv-sites-master-2026-10-10.json` and summarised in
-   `/home/user/Documents/research/rv-sites-master-2026-10-10.md`.
+   above, written to `/home/user/Documents/OriginRV/Research/rv-sites-master-2026-10-10.json` and summarised in
+   `/home/user/Documents/OriginRV/Research/rv-sites-master-2026-10-10.md`.
 2. The ranked list of what OriginRV should build from all of it, ordered by evidenced demand times how
    much better we can do it, each line naming the source site and the specific data it unlocks. Append
    this to `_todo/CONTENT-PLAN.md` under a new heading rather than rewriting that file.
 3. The discoveries that are worth their own teardown, flagged as a next round.
 
 Do not build any site pages yourself — this session is research only. Do not edit anything in
-/home/user/Documents/rv-platform except appending the section to `_todo/CONTENT-PLAN.md`.
+/home/user/Documents/OriginRV/rv-platform except appending the section to `_todo/CONTENT-PLAN.md`.

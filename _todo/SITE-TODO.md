@@ -290,7 +290,7 @@ appearing in the page source.
 **Slice 1 is in: the data model and the verification layer. There is no page yet.**
 
 The plan lives in the agent's memory at `reference/projects/originrv-manuals.md`; the raw
-research is in `/home/user/Documents/research/manuals/`. Read those before touching this.
+research is in `/home/user/Documents/OriginRV/Research/manuals/`. Read those before touching this.
 
 ### What exists
 
@@ -831,7 +831,7 @@ so neither can be read directly.* That was true and the conclusion drawn from it
 **`https://lci-support-doc.s3.amazonaws.com/` answers an S3 list request.** No index page, no JavaScript, no
 scraping. One `?list-type=2` walk returned **5,758 keys, 5,154 of them PDFs**, in six pages of 1,000. The full
 key list is committed at
-`/home/user/Documents/research/lci-support-doc-bucket-keys-2026-09-26.txt` (outside the site repo, because it is
+`/home/user/Documents/OriginRV/Research/lci-support-doc-bucket-keys-2026-09-26.txt` (outside the site repo, because it is
 sourcing material rather than a site asset).
 
 ```

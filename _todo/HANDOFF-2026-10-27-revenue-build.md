@@ -31,7 +31,7 @@ sessions and a snapshot is stale by default.
 
 1. **Commit the decision docs on their own paths.** They are untracked and the tree is shared:
    ```
-   cd /home/user/Documents/rv-platform
+   cd /home/user/Documents/OriginRV/rv-platform
    git add _todo/REVENUE-DOCTRINE-2026-10-27.md _todo/INFRA-SCOPE-2026-10-27.md \
            _todo/VERIFICATION-FREE-ONLY-2026-10-27.md _todo/RESEARCH-claim-verification-2026-10-28.md \
            _todo/proof-2026-10-27/
@@ -50,7 +50,7 @@ sessions and a snapshot is stale by default.
 
 ## Orientation
 
-- **Repo:** `/home/user/Documents/rv-platform`, branch `main`, in sync with `origin/main` (checked this
+- **Repo:** `/home/user/Documents/OriginRV/rv-platform`, branch `main`, in sync with `origin/main` (checked this
   session), HEAD `4cabc839`. Live site originrv.com on GitHub Pages, public repo `Subcida1/rv-platform`.
 - **Gate:** `bash scripts/ci.sh`, success is the literal final line `every check passed`. Takes 25 to 30
   minutes with browser steps dominating; run it in the background and read the log file, do not pipe it

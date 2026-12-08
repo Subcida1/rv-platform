@@ -6,7 +6,7 @@ Load these before touching anything:
 - `skill_view(name='work-offload-router')` — the offload gate that fires BEFORE work starts
 - Then read `~/.hermes/knowledge/digest/originrv.md` for the project's distilled state
 
-Working tree: `/home/user/Documents/rv-platform` (public repo `Subcida1/rv-platform`, live on GitHub
+Working tree: `/home/user/Documents/OriginRV/rv-platform` (public repo `Subcida1/rv-platform`, live on GitHub
 Pages). **This tree is shared with other agent sessions.** Run `git fetch && git status` first — a
 snapshot even ten minutes old is stale. Do NOT `git commit -a` / `git add -A`.
 
@@ -67,7 +67,7 @@ Judge each against the rule rather than assuming; report which qualify and which
 measured item count and whether sizes are uniform.
 
 ## Constraints that get work rejected
-- **The gate.** `cd /home/user/Documents/rv-platform && bash scripts/ci.sh` — success is the literal
+- **The gate.** `cd /home/user/Documents/OriginRV/rv-platform && bash scripts/ci.sh` — success is the literal
   final line "every check passed". It takes **25-30 minutes** (the browser steps dominate). Judge it
   by the final line or a captured exit code, never by a piped `$?`. Start it in the background and
   read the log file. A red main emails T for every push.

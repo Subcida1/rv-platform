@@ -158,4 +158,4 @@ nothing links to a thing that does not work.
 - `_todo/SITE-TODO.md` — the site's own open list, by section
 - `_todo/NIGHT-QUEUE.md` — the long-form record of recent work
 - `reference/projects/originrv-voice.md` (memory) — the writing doctrine in full
-- `~/Documents/research/originrv-seo-report-2026-10-05.md` — the SEO picture
+- `~/Documents/OriginRV/Research/originrv-seo-report-2026-10-05.md` — the SEO picture

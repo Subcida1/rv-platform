@@ -6,7 +6,7 @@ finished, dont stop until its done." He is asleep. Work continues without him.
 
 ## Read this first
 
-    cd /home/user/Documents/rv-platform
+    cd /home/user/Documents/OriginRV/rv-platform
     git fetch -q origin
     git rev-list --count HEAD..origin/main      # must be 0 before you trust the tree
     git rev-list --count origin/main..HEAD      # should be 0 unless a commit is yours

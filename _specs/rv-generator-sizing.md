@@ -107,7 +107,7 @@ H1  What size generator for an RV: the loads, the derates, and why no maker give
 ## 7. Claims list
 
 Every claim tied to a maker document fetched and read, quotation character-for-character. **Full source file:**
-`/home/user/Documents/research/generator-sizing-sourcing.md` (19-source inventory, ~40 facts across 9 sections).
+`/home/user/Documents/OriginRV/Research/generator-sizing-sourcing.md` (19-source inventory, ~40 facts across 9 sections).
 
 | # | Claim the page would make | Maker document | Status |
 |---|---|---|---|
