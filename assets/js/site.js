@@ -121,16 +121,10 @@
  function logoHTML(h) {
  h = h || 56;
  var w = Math.round(h * 2018 / 568);
- /* THE LOCKUP IS THE PIN AS THE O (T, 2026-11-04). The chevron is gone from the
-    chrome: the wordmark is now the map pin standing in for the O of OriginRV, with
-    the RV cut by the mark's own diagonal. Composed by scripts/build-brand-lockup.py.
+ /* The 3D logo, with the map pin as the O, built by scripts/build-brand-assets.py.
     The alt text is the accessible name for the link, since there is no text in it.
-    width/height are the composed file's own 2018x568 aspect at 56px tall, so the box
-    is reserved before the image decodes and a slow connection does not shift the nav.
-    56 is a size, not a rule: the old chevron lockup was portrait and filled the bar at
-    72, this one is 3.55:1 landscape, so the same 72 would have been 256px wide. 56
-    gives the same optical weight at 199px. The footer asks for its own height, so the
-    size is still an argument. The width still comes from the file's own aspect. */
+    width/height are the served file's 3.55:1 box at 56px tall, so the space is
+    reserved before the image decodes and the nav does not shift. */
  return '<a class="logo" href="' + R(CFG.routes.home) + '">' +
   '<img class="logo-lockup" src="' + R('assets/img/brand/logo-lockup.png') + '"' +
   ' alt="OriginRV" width="' + w + '" height="' + h + '">' +
@@ -1434,7 +1428,7 @@ function applyMode(mode) {
 
    The lockup is a bitmap whose words sit in near-black ink. On the dark page the
    words vanish and only the gold pin and the two-tone "RV" survive, so
-   build-brand-lockup.py --variant dark writes a twin PNG: same geometry, same pin,
+   build-brand-assets.py writes a twin PNG: same geometry, same pin,
    same "RV", only the ink color changed.
 
    This is done here rather than in CSS. `content:url()` on an <img> that already

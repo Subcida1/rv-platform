@@ -1,52 +1,23 @@
 #!/usr/bin/env python3
-"""Install the OriginRV brand assets from T's supplied exports.
+"""Build every served OriginRV brand image from the three 3D masters.
 
-T delivered a sized set on 2026-11-02. The masters are kept verbatim in
-assets/img/brand/source/, because a generator that reads from a folder under
-someone's Pictures directory only runs on that one machine.
+Masters, in assets/img/brand/source/ (change the artwork there, then run this):
 
-THE ARTWORK IS NOT REDRAWN HERE. An earlier pass rebuilt the mark from its own
-geometry, on the argument that the supplied files are tight crops (apex cut at the
-top, arms running off the left and right) and would smear in a 16px tab. T
-rejected that: the supplied files are the brand, and the tab icon is his 16px
-export, cropped apex and all. This script therefore copies and derives. It never
-converges on a geometry of its own, and there is no favicon.svg any more: a vector
-would have to be redrawn, which is exactly what was rejected.
+  logo-3d.png       full logo, charcoal lettering, for light backgrounds
+  logo-3d-dark.png  full logo, silver lettering, for dark mode
+  pin-3d.png        the pin alone, square, transparent
 
-Derived files, and why each one is derived rather than copied:
+The masters are raster art, so there is no vector copy and nothing is redrawn.
 
-  favicon.ico            browsers ask for one file at /favicon.ico; the container
-                         is assembled from his 16, 32 and 48 exports so each
-                         frame keeps its own optical weight
-  icon-maskable-512.png  Android masks a maskable icon to a circle of 80% of the
-                         canvas. His plate export puts the arm tips 260px from
-                         centre against a 205px radius, so a mask would cut them.
-                         His plated icon is scaled to 78% and centred on his own
-                         plate colour: the artwork is untouched, only the tile
-                         around it grows
-  og-default.png         1200x630 share card: his plate icon at 104px, wordmark
-                         set in type, tagline, domain
+Outputs: favicon.ico, site.webmanifest, and in assets/img/brand/ the favicons,
+app icons, maskable icon, nav and footer logos (light and dark), the social card,
+and assets/towsafe/aistudio/originrv-logo.webp (the weight calculator's pin).
 
-Everything else is a byte copy of the file he supplied.
-
-Outputs:
-  favicon.ico                              site root
-  assets/img/brand/favicon-16.png
-  assets/img/brand/favicon-32.png
-  assets/img/brand/apple-touch-icon.png    180x180, iOS home screen
-  assets/img/brand/icon-192.png            PWA / Android
-  assets/img/brand/icon-512.png            PWA / Android
-  assets/img/brand/icon-maskable-512.png   full bleed, safe-zone artwork
-  assets/img/brand/logo-lockup.png         nav and footer wordmark
-  assets/img/brand/og-default.png          1200x630 social card
-  site.webmanifest
-
-Run: python3 scripts/build-brand-assets.py
+Run: python3 scripts/build-brand-assets.py && python3 scripts/stamp_assets.py
 """
 from pathlib import Path
 
 import io
-import shutil
 import struct
 
 import numpy as np
@@ -80,33 +51,31 @@ WHITE = (255, 255, 255)
 # maskable tile and the icons it sits beside are the same colour by construction.
 PLATE = (18, 19, 22)
 
-FONT_BLACK = "/usr/share/fonts/truetype/lato/Lato-Black.ttf"
 FONT_REGULAR = "/usr/share/fonts/truetype/lato/Lato-Regular.ttf"
 
-# Supplied file -> served file. A copy, not a render.
-COPIES = [
-    ("icon-cutout-16.png", "favicon-16.png"),
-    ("icon-cutout-32.png", "favicon-32.png"),
-    ("icon-plate-180.png", "apple-touch-icon.png"),
-    ("icon-plate-192.png", "icon-192.png"),
-    ("icon-plate-512.png", "icon-512.png"),
-    # The nav and footer wordmarks are now the LOCKUP -- the pin standing in for the O
-    # (T, 2026-11-04), composed by build-brand-lockup.py. The chevron lockup it replaced
-    # is what the word-cutout files above held.
-    ("lockup-480.png", "logo-lockup.png"),
-    ("lockup-960.png", "lockup-960.png"),
-    # The DARK colourway, for day/night mode. Same dimensions as the pair above, so
-    # the nav img's width/height attributes stay valid and nothing shifts. Swapped by
-    # CSS `content:`, not by markup: the nav is baked into 1,106 pages by
-    # build-shell.mjs, and a markup swap would cost a full regeneration.
-    ("lockup-480-dark.png", "logo-lockup-dark.png"),
-    ("lockup-960-dark.png", "lockup-960-dark.png"),
-]
+def pin(size, fill=0.92, plate=None):
+    """The pin centred on a square, covering `fill` of it."""
+    with Image.open(SRC / "pin-3d.png") as src:
+        art = src.convert("RGBA")
+    art = art.crop(art.getbbox())
+    k = size * fill / max(art.size)
+    art = art.resize((max(1, round(art.width * k)), max(1, round(art.height * k))),
+                     Image.LANCZOS)
+    tile = Image.new("RGBA", (size, size), plate + (255,) if plate else (0, 0, 0, 0))
+    tile.alpha_composite(art, ((size - art.width) // 2, (size - art.height) // 2))
+    return tile.convert("RGB") if plate else tile
 
-# Retired by this handover: the SVG favicon was a rebuild of the geometry, and
-# nothing else ever wrote one. Removed so a stale copy cannot be picked up by a
-# browser that still has the old link cached.
-RETIRED = ["favicon.svg"]
+
+def logo(name, w, h):
+    """A full logo fitted into w x h, so the img width/height attributes stay true."""
+    with Image.open(SRC / name) as src:
+        art = src.convert("RGBA")
+    art = art.crop(art.getbbox())
+    k = min(w / art.width, h / art.height)
+    art = art.resize((round(art.width * k), round(art.height * k)), Image.LANCZOS)
+    canvas = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    canvas.alpha_composite(art, ((w - art.width) // 2, (h - art.height) // 2))
+    return canvas
 
 
 def ramp(stops, n):
@@ -130,7 +99,7 @@ def diagonal_gradient(w, h, stops):
 
 
 def og_card(path, w=1200, h=630):
-    """White card, soft brand wash, his plate icon + wordmark + tagline + domain."""
+    """White card, soft brand wash, the logo, tagline and domain."""
     card = Image.new("RGB", (w, h), WHITE)
 
     # soft diagonal brand wash across the whole card
@@ -146,13 +115,9 @@ def og_card(path, w=1200, h=630):
                                  fill=STOPS[1][1] + (22,))
     card = Image.alpha_composite(card, blob.filter(ImageFilter.GaussianBlur(70)))
 
-    with Image.open(SRC / "icon-plate-512.png") as tile_src:
-        tile = tile_src.convert("RGBA").resize((104, 104), Image.LANCZOS)
-    card.alpha_composite(tile, (88, 92))
+    card.alpha_composite(logo("logo-3d.png", 780, 200), (88, 110))
 
     draw = ImageDraw.Draw(card)
-    draw.text((88, 250), "OriginRV", font=ImageFont.truetype(FONT_BLACK, 92),
-              fill=INK, anchor="la")
     draw.text((88, 372), "Every mile of the RV life, one toolkit.",
               font=ImageFont.truetype(FONT_REGULAR, 38), fill=INK_2, anchor="la")
     draw.text((88, 442), "Free RV tools, RV repair directory, and plain-English guides.",
@@ -166,25 +131,6 @@ def og_card(path, w=1200, h=630):
     bar = diagonal_gradient(w, 10, STOPS).convert("RGBA")
     card.alpha_composite(bar, (0, h - 10))
     card.convert("RGB").save(path, "PNG", optimize=True)
-
-
-def maskable(path, size=512, scale=0.78):
-    """His plated icon, scaled down and re-centred on his own plate colour.
-
-    Nothing is redrawn: the source pixels are resized as a whole. Android's
-    maskable safe zone is a circle of 80% of the canvas, and his export puts the
-    arm tips 260px from centre on a 512 canvas, so as supplied they sit outside
-    the 205px radius and a circular launcher mask would cut them.
-    """
-    with Image.open(SRC / "icon-plate-512.png") as src:
-        art = src.convert("RGBA")
-    inner = int(round(size * scale))
-    art = art.resize((inner, inner), Image.LANCZOS)
-    tile = Image.new("RGBA", (size, size), PLATE + (255,))
-    off = (size - inner) // 2
-    tile.alpha_composite(art, (off, off))
-    tile.convert("RGB").save(path, "PNG", optimize=True)
-    return scale
 
 
 def ico_bytes(frames):
@@ -210,19 +156,20 @@ def ico_bytes(frames):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    for name in RETIRED:
-        (OUT / name).unlink(missing_ok=True)
-        print("  removed assets/img/brand/%s" % name)
+    for name, n in (("favicon-16.png", 16), ("favicon-32.png", 32)):
+        pin(n).save(OUT / name, "PNG", optimize=True)
+    for name, n in (("apple-touch-icon.png", 180), ("icon-192.png", 192),
+                    ("icon-512.png", 512)):
+        pin(n, 0.78, PLATE).save(OUT / name, "PNG", optimize=True)
+    for tag in ("", "-dark"):
+        for name, w, h in (("logo-lockup", 480, 135), ("lockup-960", 960, 270)):
+            logo("logo-3d%s.png" % tag, w, h).save(OUT / (name + tag + ".png"),
+                                                   "PNG", optimize=True)
+    pin(512).save(ROOT / "assets" / "towsafe" / "aistudio" / "originrv-logo.webp",
+                  "WEBP", lossless=True)
+    print("  wrote  favicons, app icons, logos and the calculator pin")
 
-    for src, dst in COPIES:
-        shutil.copyfile(SRC / src, OUT / dst)
-        with Image.open(OUT / dst) as chk:
-            print("  copied %-24s -> %-24s %dx%d" % (src, dst, chk.width, chk.height))
-
-    frames = []
-    for n in (16, 32, 48):
-        with Image.open(SRC / ("icon-cutout-%d.png" % n)) as f:
-            frames.append(f.convert("RGBA").copy())
+    frames = [pin(n) for n in (16, 32, 48)]
     # legacy default lookup is /favicon.ico, so it lives at the site root
     (ROOT / "favicon.ico").write_bytes(ico_bytes(frames))
     with Image.open(ROOT / "favicon.ico") as check:
@@ -230,9 +177,9 @@ def main():
     assert sizes == [(16, 16), (32, 32), (48, 48)], "favicon.ico frames: %s" % sizes
     print("  wrote  favicon.ico (%s)" % ", ".join("%d" % s[0] for s in sizes))
 
-    scale = maskable(OUT / "icon-maskable-512.png")
-    print("  wrote  assets/img/brand/icon-maskable-512.png (icon at %d%% on the plate)"
-          % round(scale * 100))
+    # Android masks to a circle of 80% of the canvas, so the pin sits well inside it
+    pin(512, 0.64, PLATE).save(OUT / "icon-maskable-512.png", "PNG", optimize=True)
+    print("  wrote  assets/img/brand/icon-maskable-512.png")
 
     og_card(OUT / "og-default.png")
     print("  wrote  assets/img/brand/og-default.png (1200x630)")
