@@ -128,6 +128,12 @@ GRADIENT_OK = {
     # the scrim is the guarantee, drawn under the ink whatever the image does. It
     # has no colour of its own and is invisible until an image sits under it.
     '.guide-grid .guide-card .guide-ic::after, .sys-grid.parts-grid .sys-card .sys-head::after',
+    # The page header's full-bleed fill (2026-12-08, T: "make this whole area white up
+    # until the navbar"). Not a visible gradient: conic-gradient(var(--head-bg) 0 0) is
+    # ONE flat color, used as a border-image because a border-image outset is the only
+    # way to paint the header edge to edge from inside a .wrap without taking space or
+    # clipping the header's own dropdown (the directory search). Nothing fades.
+    '.page-intro',
 }
 
 # Ratchets - the count today, from `--discover`. Lower them by hand as the collapse lands.

@@ -54,19 +54,23 @@
   /* ---- SURFACES: white, and cool-tinted when something needs to sit apart.
      The tint has to be measurable or it reads as cream against a white card,
      so verify.py requires each to be at least ten points cooler than red. ---- */
-  --bg:#ffffff;
+  --bg:#f2f4f7;
   --bg-2:#ebf6f6;  /* 11 cooler than red */
   --bg-3:#e5f2f2;  /* 13 cooler than red */
   --surface-2:#eef8f8;  /* 10 cooler than red */
-  --border:#d3e7e7;  /* 20 cooler than red */
+  --border:#e5f2f2;  /* 13 cooler than red */
   --border-2:#c0dada;  /* 26 cooler than red */
-  --line:#d3e7e7;  /* 20 cooler than red */
+  --line:#e5f2f2;  /* 13 cooler than red */
+  --band:#f2f4f7;  /* the alternating section band (.sec-alt): the same neutral as the page by day, so white cards read the same in every section; night lifts it to the card shade */
+  --head-bg:var(--surface);  /* the page header (.page-intro, full bleed) from the nav down to the sticky bar: white by day like the cards, so the header reads as one white block over the grey page; night keeps the page color, unchanged */
+  --crumbs-bg:var(--surface);  /* the breadcrumb strip under the nav: white by day so it joins the header; night keeps its lifted strip */
+  --foot-bg:var(--surface);  /* the site footer (#site-footer, from Back to top down): white by day like the header and cards, so the grey page sits between two white ends; night keeps the page color, unchanged */
   --surface:#ffffff;
-  /* the sticky nav's glass: --bg at 86%, so the bar can never disagree with the
-     page it floats on. Derived rather than declared, because a separate
-     value is a second thing to keep in sync with --bg, and it went stale once:
-     the bar stayed light in night mode. */
-  --nav-glass:color-mix(in srgb,var(--bg) 86%,transparent);
+  /* the sticky nav's glass: by day it is --surface at 86%, a white bar over the
+     grey page, matching the white cards. Derived rather than declared, because a
+     separate value is a second thing to keep in sync, and it went stale once: the
+     bar stayed light in night mode. The dark block re-derives it from --bg. */
+  --nav-glass:color-mix(in srgb,var(--surface) 86%,transparent);
 
   /* ---- TEXT: the ink ramp. Fixed across a rebrand, but it lives here so the
      generated block declares EVERY token the site uses. It did not, once: --text-inv
@@ -76,6 +80,7 @@
   --text-3:#67748e;  /* tertiary ink and captions */
   --text-inv:#ffffff;  /* ink that sits ON the brand; the button label */
   --band-ink:#006b6b;  /* band heading ink (.band-cta-t) - same value as the light --ink, but mode-aware because the heading sits on --surface, which flips */
+  --foot-head-ink:#005f5f;  /* the footer column headings (Tools, Guides, Manuals...): dark teal by day, 7.49:1 on the white footer (the --brand-deep-2 value); night keeps the near-white heading ink, unchanged */
 
   /* ---- THE HERO MAP's highway layer. --mark reads from the brand, so it
      moved with the rebrand; it was the last blue left in the token block. ---- */
@@ -286,11 +291,16 @@
   --border:#2b3a52;
   --border-2:#35485f;
   --line:#2b3a52;
+  --band:#151f31;
+  --head-bg:#0f172a;
+  --crumbs-bg:#151f31;
+  --foot-bg:#0f172a;
   --text:#f1f5f9;
   --text-2:#b9c4d4;
   --text-3:#9aa8bd;
   --text-inv:#04211f;
   --band-ink:#7dd3c8;
+  --foot-head-ink:#f1f5f9;
   --danger:#ff8b96;
   --danger-bg:#3a1620;
   --danger-edge:#6b2f3c;
@@ -326,11 +336,16 @@
     --border:#2b3a52;
     --border-2:#35485f;
     --line:#2b3a52;
+    --band:#151f31;
+    --head-bg:#0f172a;
+    --crumbs-bg:#151f31;
+    --foot-bg:#0f172a;
     --text:#f1f5f9;
     --text-2:#b9c4d4;
     --text-3:#9aa8bd;
     --text-inv:#04211f;
     --band-ink:#7dd3c8;
+    --foot-head-ink:#f1f5f9;
     --danger:#ff8b96;
     --danger-bg:#3a1620;
     --danger-edge:#6b2f3c;
@@ -1359,7 +1374,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 
 /* ================= SECTIONS ================= */
 .sec{padding:88px 0}
-.sec-alt{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.sec-alt{background:var(--band);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
 /* Centred by DEFAULT, not by opt-in. Ty, 2026-10-05: "we should center all of
    these headings... make sure that everything is always centered... it looks
    equal across both sides of the website." It used to be opt-in via .center, and
@@ -1599,12 +1614,12 @@ div.page-foot{background:var(--surface);border:1px solid var(--border);border-ra
 .com-card .stat{margin-left:auto;font-size: var(--fs-sm);font-weight:800;white-space:nowrap;color:var(--brand-deep)}
 
 /* ================= PAGE HEADER ================= */
-.page-head{padding:56px 0 34px;position:relative;overflow:hidden;border-bottom:1px solid var(--border);background:linear-gradient(180deg,var(--paper-warm),var(--bg))}
+.page-head{padding:56px 0 34px;position:relative;overflow:hidden;border-bottom:1px solid var(--border);background:linear-gradient(180deg,var(--surface),var(--bg))}
 /* --text-2, NOT --text-3. The trail sits on the tinted band, and --text-2 is #55627a against
    #eef5fc for 5.6:1 while --text-3 is #67748e for 4.27:1, just under the 4.5 AA floor. axe
    flagged it as serious on every page that has a breadcrumb and on no page that does not.
    Found 2026-10-04, and it had been shipping because check-a11y is not in ci.sh. */
-.crumbs{font-size: var(--fs-sm);color:var(--text-2);background:var(--bg-2);border-bottom:1px solid var(--border)}
+.crumbs{font-size: var(--fs-sm);color:var(--text-2);background:var(--crumbs-bg);border-bottom:1px solid var(--border)}
 .crumbs .wrap{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
 /* The links need a finger-sized target. At 13px text they were 18px tall, which the mobile audit
    flagged 396 times across the three widths. Padding on the LINKS, not the row, so the band does
@@ -1720,9 +1735,13 @@ footer a:hover{color:var(--text-inv)}
    well? basically like amazon does it?" A band is easier to hit than a small circle and it
    reads as the end of the page rather than something sitting on top of it. The print
    stylesheet already lists .to-top among the chrome it hides. */
-.to-top{display:block;background:var(--surface-2);border-bottom:1px solid var(--border);color:var(--text-2);text-align:center;font-size: var(--fs-sm);font-weight:700;padding:18px 24px;transition:background .18s ease,color .18s ease}
-.to-top:hover,.to-top:focus-visible{background:var(--surface);color:var(--text)}
+.to-top{display:block;background:var(--surface);border-bottom:1px solid var(--border);color:var(--text-2);text-align:center;font-size: var(--fs-sm);font-weight:700;padding:18px 24px;transition:background .18s ease,color .18s ease}
+.to-top:hover,.to-top:focus-visible{background:var(--surface-2);color:var(--text)}
 .to-top::before{content:"\2191";margin-right:9px;font-weight:800}
+/* The footer is white by day, from Back to top down, matching the header; it had no
+   fill of its own, so the grey page showed through. Night's --foot-bg is the page
+   color, so night is unchanged. */
+#site-footer{background:var(--foot-bg)}
 .foot-top{padding:72px 0 20px}
 .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1.2fr 1fr 1fr;gap:40px}
 .foot-brand p{margin-top:16px;color:var(--text-2);font-size: var(--fs-md);max-width:300px}
@@ -2599,7 +2618,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .deck-card.live .deck-ic{background:var(--surface)}
 .svc .ic{background:var(--surface)}
 /* footer: headers near-black, links readable */
-.foot-col .foot-h{font-size: var(--fs-xs);font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--text)}
+.foot-col .foot-h{font-size: var(--fs-md);font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--foot-head-ink)}
 .foot-col a{color:var(--text-2)}
 .foot-col a:hover{color:var(--text)}
 .foot-bottom{color:var(--text-2)}
@@ -2989,6 +3008,19 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    putting every page's eyebrow, H1 and lede flush against the phone screen edge.
    Named sides are the fix; the shorthand is the bug. */
 .page-intro{padding-top:54px;padding-bottom:20px}
+/* The header is one white block by day, from the nav down to the sticky bar, over the
+   grey page. .page-intro sits inside a .wrap, so the fill is bled to the viewport edges
+   with a border-image outset: it paints sideways only, takes no space and clips
+   nothing, so a dropdown inside the header can still overflow it. Night's --head-bg is the page color, so
+   night is unchanged. */
+.page-intro{border-image:conic-gradient(var(--head-bg) 0 0) fill 0/0/0 100vmax}
+/* When the sticky jump bar follows, its top margin becomes header padding, so no strip
+   of grey page shows between the white header and the bar. */
+.page-intro:has(+ .hub-jump),
+.page-intro:has(+ .sec > .hub-jump:first-child){padding-bottom:46px}
+.page-intro + .hub-jump,
+.page-intro + .sec > .hub-jump:first-child{margin-top:0}
+.page-intro + .sec:has(> .hub-jump:first-child){padding-top:0}
 .page-intro.narrow{max-width:720px}
 /* :not(.dir-title) because .dir-title IS this site's page-title treatment (48px,
    uppercase, used on every directory and manuals page) and a type selector would
@@ -4173,7 +4205,7 @@ body.is-embed .embed-credit a{font-weight:800;color:var(--b1)}
   html,body{background:#ffffff !important;color:#0f172a !important;
     --bg:#ffffff;--surface:#ffffff;--bg-2:#ebf6f6;--bg-3:#e5f2f2;--surface-2:#eef8f8;
     --text:#0f172a;--text-2:#55627a;--text-3:#67748e;--text-inv:#ffffff;
-    --border:#d3e7e7;--border-2:#c0dada;--line:#d3e7e7;
+    --border:#e5f2f2;--border-2:#c0dada;--line:#e5f2f2;--band:#ffffff;
     --tint-bg:#e6f4f4;--tint-edge:#c9e4e4;--tint-ink:#006b6b;
     --brand:#008080;--brand-deep:#006b6b;
     --nav-glass:#ffffff}

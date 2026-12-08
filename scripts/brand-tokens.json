@@ -114,8 +114,8 @@
       "dark": "#1a2434"
     },
     "--border": {
-      "hex": "#d3e7e7",
-      "cooler_than_red": 20,
+      "hex": "#e5f2f2",
+      "cooler_than_red": 13,
       "dark": "#2b3a52"
     },
     "--border-2": {
@@ -124,14 +124,34 @@
       "dark": "#35485f"
     },
     "--line": {
-      "hex": "#d3e7e7",
-      "cooler_than_red": 20,
+      "hex": "#e5f2f2",
+      "cooler_than_red": 13,
       "role": "the rule above a page's byline",
       "dark": "#2b3a52"
     },
     "--nav-glass": {
       "value": "color-mix(in srgb,var(--bg) 86%,transparent)",
-      "role": "the sticky nav's translucent glass; derived from --bg per mode so the bar can never stay light in night mode"
+      "role": "the sticky nav's translucent glass; by day it is the white card color at 86% (a white bar, like the cards, over the grey page), by night --bg at 86%, so the bar can never stay light in night mode"
+    },
+    "--band": {
+      "hex": "#f2f4f7",
+      "role": "the alternating section band (.sec-alt): the same neutral as the page by day, so white cards read the same in every section; night lifts it to the card shade",
+      "dark": "#151f31"
+    },
+    "--head-bg": {
+      "value": "var(--surface)",
+      "role": "the page header (.page-intro, full bleed) from the nav down to the sticky bar: white by day like the cards, so the header reads as one white block over the grey page; night keeps the page color, unchanged",
+      "dark": "#0f172a"
+    },
+    "--crumbs-bg": {
+      "value": "var(--surface)",
+      "role": "the breadcrumb strip under the nav: white by day so it joins the header; night keeps its lifted strip",
+      "dark": "#151f31"
+    },
+    "--foot-bg": {
+      "value": "var(--surface)",
+      "role": "the site footer (#site-footer, from Back to top down): white by day like the header and cards, so the grey page sits between two white ends; night keeps the page color, unchanged",
+      "dark": "#0f172a"
     }
   },
   "unchanged": [
@@ -164,6 +184,11 @@
       "hex": "#006b6b",
       "role": "band heading ink (.band-cta-t) - same value as the light --ink, but mode-aware because the heading sits on --surface, which flips",
       "dark": "#7dd3c8"
+    },
+    "--foot-head-ink": {
+      "hex": "#005f5f",
+      "role": "the footer column headings (Tools, Guides, Manuals...): dark teal by day, 7.49:1 on the white footer (the --brand-deep-2 value); night keeps the near-white heading ink, unchanged",
+      "dark": "#f1f5f9"
     }
   },
   "map": {

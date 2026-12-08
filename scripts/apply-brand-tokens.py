@@ -119,24 +119,37 @@ def generated_block(t):
     out.append("  /* ---- SURFACES: white, and cool-tinted when something needs to sit apart.")
     out.append("     The tint has to be measurable or it reads as cream against a white card,")
     out.append("     so verify.py requires each to be at least ten points cooler than red. ---- */")
-    out.append("  --bg:#ffffff;")
+    # DAY SURFACES (2026-12-08): the page is a quiet neutral grey and cards stay
+    # pure white, so a card lifts off the page by tone the way night's #151f31 card
+    # lifts off #0f172a. With page and card both white, the border was the only
+    # thing framing every card, and that outline is what made day read rougher than
+    # night. Neutral rather than teal on purpose: a teal page competed with the
+    # brand. Not one of the five tint tokens verify.py holds to "measurably cool".
+    out.append("  --bg:#f2f4f7;")
     for name, d in t["surface"].items():
         # A token with no "hex" is a DERIVATION and is emitted by hand below, where
         # its expression can reference the tokens it derives from. Skipping it here
         # is what keeps it out of the literal scan too: the palette gate attributes
         # a literal to whichever token claims that hex, and a derivation claims none.
         if not d.get("hex"):
+            # A DAY-ONLY ALIAS (2026-12-08): a token whose light value is simply another
+            # token (--head-bg is var(--surface) by day) but which takes its OWN color at
+            # night. Emitted here as the reference, so it claims no hex and the palette
+            # gate never attributes a white literal to it; the dark block below writes its
+            # 'dark' hex as usual. --nav-glass is the one derivation still written by hand.
+            if d.get("value", "").startswith("var(--") and d.get("dark"):
+                out.append("  %s:%s;  /* %s */" % (name, d["value"], d.get("role", "")))
             continue
         if "cooler_than_red" in d:
             out.append("  %s:%s;  /* %d cooler than red */" % (name, d["hex"], d["cooler_than_red"]))
         else:
             out.append("  %s:%s;  /* %s */" % (name, d["hex"], d.get("role", "")))
     out.append("  --surface:#ffffff;")
-    out.append("  /* the sticky nav's glass: --bg at 86%, so the bar can never disagree with the")
-    out.append("     page it floats on. Derived rather than declared, because a separate")
-    out.append("     value is a second thing to keep in sync with --bg, and it went stale once:")
-    out.append("     the bar stayed light in night mode. */")
-    out.append("  --nav-glass:color-mix(in srgb,var(--bg) 86%,transparent);")
+    out.append("  /* the sticky nav's glass: by day it is --surface at 86%, a white bar over the")
+    out.append("     grey page, matching the white cards. Derived rather than declared, because a")
+    out.append("     separate value is a second thing to keep in sync, and it went stale once: the")
+    out.append("     bar stayed light in night mode. The dark block re-derives it from --bg. */")
+    out.append("  --nav-glass:color-mix(in srgb,var(--surface) 86%,transparent);")
     out.append("")
     out.append("  /* ---- TEXT: the ink ramp. Fixed across a rebrand, but it lives here so the")
     out.append("     generated block declares EVERY token the site uses. It did not, once: --text-inv")
