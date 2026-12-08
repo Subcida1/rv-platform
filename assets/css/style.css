@@ -63,14 +63,15 @@
   --line:#e5f2f2;  /* 13 cooler than red */
   --band:#f2f4f7;  /* the alternating section band (.sec-alt): the same neutral as the page by day, so white cards read the same in every section; night lifts it to the card shade */
   --head-bg:var(--surface);  /* the page header (.page-intro, full bleed) from the nav down to the sticky bar: white by day like the cards, so the header reads as one white block over the grey page; night keeps the page color, unchanged */
+  --util-bg:var(--surface-2);  /* the thin link strip above the nav: a light teal by day; night keeps the card shade */
   --crumbs-bg:var(--surface);  /* the breadcrumb strip under the nav: white by day so it joins the header; night keeps its lifted strip */
   --foot-bg:var(--surface);  /* the site footer (#site-footer, from Back to top down): white by day like the header and cards, so the grey page sits between two white ends; night keeps the page color, unchanged */
   --surface:#ffffff;
-  /* the sticky nav's glass: by day it is --surface at 86%, a white bar over the
-     grey page, matching the white cards. Derived rather than declared, because a
+  /* the sticky nav's fill: by day it is solid --surface, the same white as the
+     breadcrumb strip and page header. Derived rather than declared, because a
      separate value is a second thing to keep in sync, and it went stale once: the
      bar stayed light in night mode. The dark block re-derives it from --bg. */
-  --nav-glass:color-mix(in srgb,var(--surface) 86%,transparent);
+  --nav-glass:var(--surface);
 
   /* ---- TEXT: the ink ramp. Fixed across a rebrand, but it lives here so the
      generated block declares EVERY token the site uses. It did not, once: --text-inv
@@ -293,6 +294,7 @@
   --line:#2b3a52;
   --band:#151f31;
   --head-bg:#0f172a;
+  --util-bg:#151f31;
   --crumbs-bg:#151f31;
   --foot-bg:#0f172a;
   --text:#f1f5f9;
@@ -338,6 +340,7 @@
     --line:#2b3a52;
     --band:#151f31;
     --head-bg:#0f172a;
+    --util-bg:#151f31;
     --crumbs-bg:#151f31;
     --foot-bg:#0f172a;
     --text:#f1f5f9;
@@ -535,7 +538,7 @@ input,select,textarea{font-family:inherit}
 .badge-note{background:var(--tint-bg);color:var(--tint-ink)}
 
 /* ================= NAV ================= */
-.util{background:var(--surface);border-bottom:1px solid var(--border);font-size: var(--fs-xs);color:var(--text-2)}
+.util{background:var(--util-bg);border-bottom:1px solid var(--border);font-size: var(--fs-xs);color:var(--text-2)}
 .util .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:7px;padding-bottom:7px}
 .util-l,.util-r{display:flex;gap:22px;align-items:center}
 /* A STRIP LINK IS ONE LINE. Ty, 2026-10-11, mobile pass: "a lot of stuff still isn't centered or
@@ -1738,7 +1741,7 @@ footer a:hover{color:var(--text-inv)}
    well? basically like amazon does it?" A band is easier to hit than a small circle and it
    reads as the end of the page rather than something sitting on top of it. The print
    stylesheet already lists .to-top among the chrome it hides. */
-.to-top{display:block;background:var(--surface);border-bottom:1px solid var(--border);color:var(--text-2);text-align:center;font-size: var(--fs-sm);font-weight:700;padding:18px 24px;transition:background .18s ease,color .18s ease}
+.to-top{display:block;background:color-mix(in srgb,var(--bg) 50%,var(--surface));border-bottom:1px solid var(--border);color:var(--text-2);text-align:center;font-size: var(--fs-sm);font-weight:700;padding:18px 24px;transition:background .18s ease,color .18s ease}
 .to-top:hover,.to-top:focus-visible{background:var(--surface-2);color:var(--text)}
 .to-top::before{content:"\2191";margin-right:9px;font-weight:800}
 /* The footer is white by day, from Back to top down, matching the header; it had no
