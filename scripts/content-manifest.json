@@ -1099,9 +1099,9 @@
     "sources": []
   },
   "tools/battery-runtime.html": {
-    "hash": "47c7b96329390f09",
+    "hash": "ef2d09e9edb7d585",
     "status": "verified",
-    "verified_by": "Tools review 2026-12-08: accuracy and copy fixes (calculator logic, source links, form hints). Passed a separate read-only reviewer that did not make the edits, after two rounds of findings; sites that block automated fetches were not re-checked.",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
     "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
@@ -1116,10 +1116,10 @@
     "sources": []
   },
   "tools/fuel-cost.html": {
-    "hash": "1ccd82ee24fa57d1",
+    "hash": "8d968ca85e2fce0a",
     "status": "verified",
-    "verified_by": "fuel tool rebuild 2026-11-30: fuel stops from tank size, generator and car presets removed, padded budget cut, refusal copy named, RV facts remembered",
-    "verified_at": "2026-11-30",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": "_specs/fuel-cost.md",
     "spec_waived": false,
@@ -1257,39 +1257,39 @@
     "claims": []
   },
   "tools/rv-anode-rod.html": {
-    "hash": "20d340935d6fb380",
+    "hash": "31b684a65cf96262",
     "status": "verified",
-    "verified_by": "Hermes: bring onto reader-facing tool standard",
-    "verified_at": "2026-12-06",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/rv-appliance-board-finder.html": {
-    "hash": "d70cf854c9b87ec1",
+    "hash": "f81cc3e7ce2de6ab",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/rv-converter-finder.html": {
-    "hash": "5616de68b30dac77",
+    "hash": "8bffbc2b2f8a47fd",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/rv-loan.html": {
-    "hash": "648b024372f426e2",
+    "hash": "0dc6c10ccf6c1703",
     "status": "verified",
-    "verified_by": "Tools review 2026-12-08: accuracy and copy fixes (calculator logic, source links, form hints). Passed a separate read-only reviewer that did not make the edits, after two rounds of findings; sites that block automated fetches were not re-checked.",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
     "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
@@ -1297,9 +1297,9 @@
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "ba39efbe44d256a2",
+    "hash": "8b638fc9b0bc43f9",
     "status": "verified",
-    "verified_by": "Tools review 2026-12-08: accuracy and copy fixes (calculator logic, source links, form hints). Passed a separate read-only reviewer that did not make the edits, after two rounds of findings; sites that block automated fetches were not re-checked.",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
     "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
@@ -1307,9 +1307,9 @@
     "claims": []
   },
   "tools/rv-toilet-valve.html": {
-    "hash": "536b296902970d1c",
+    "hash": "e15060a3fa7a0669",
     "status": "verified",
-    "verified_by": "Tools review 2026-12-08: accuracy and copy fixes (calculator logic, source links, form hints). Passed a separate read-only reviewer that did not make the edits, after two rounds of findings; sites that block automated fetches were not re-checked.",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
     "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
@@ -1317,20 +1317,20 @@
     "claims": []
   },
   "tools/rv-water-filter.html": {
-    "hash": "42d207a50a742aad",
+    "hash": "ad050e1c92758ad2",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "54bdb41bbf746c8f",
+    "hash": "b49c99a79908005a",
     "status": "verified",
-    "verified_by": "hookup hint pass: added one sentence naming the dogbone case (a 50-amp cord through an adapter into a 30-amp pedestal is a 30-amp service), because the cord the reader owns is the wrong answer when the pedestal is smaller. No links, counts, structure, sources or arithmetic changed.",
-    "verified_at": "2026-12-02",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": "_specs/shore-power-load.md",
     "spec_waived": false,
@@ -1410,19 +1410,19 @@
     ]
   },
   "tools/snow-load.html": {
-    "hash": "456fb50e9825a837",
+    "hash": "84452260c2bc5350",
     "status": "verified",
-    "verified_by": "tools-standard redesign 2026-12-06 (Hermes): rebuilt tools/snow-load.html onto the .wc-layout form/answer pattern used by solar-sizing and battery-runtime. Added the Snow depth / Water equivalent segmented mode control and two live echo lines; the arithmetic is now in one pure compute() shared by the echoes and the answer rows. The sourced figures are unchanged and re-checked against the page's own Sources block: Keystone 30 lb/sq ft stated as about two feet of snow (30/24 = 1.25 lb/sq ft per inch) and the NWS 5.2 lb/sq ft per inch of water. Prose sections, both source links and the reviewed-byline kept. Proved in a real browser: depth 24 reads 30.0 lb/sq ft, water 2.0 reads 10.4, depth 24 with rating 30 reads AT THE RATING (100 percent), and the mode switch hides the inactive field without leaking its value; axe reports no violations.",
-    "verified_at": "2026-12-06",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/solar-sizing.html": {
-    "hash": "d44a8cd434c0ab3e",
+    "hash": "d5f93bc292d9f8b0",
     "status": "verified",
-    "verified_by": "Tools review 2026-12-08: accuracy and copy fixes (calculator logic, source links, form hints). Passed a separate read-only reviewer that did not make the edits, after two rounds of findings; sites that block automated fetches were not re-checked.",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
     "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
@@ -1430,30 +1430,30 @@
     "claims": []
   },
   "tools/state-trailer-brake-laws.html": {
-    "hash": "0966b1c7ae4e4257",
+    "hash": "6e7f6e1bb773b02a",
     "status": "verified",
-    "verified_by": "muse Dec 1 tools-QA: CA row's breakaway line had been null, rendering as 'no breakaway requirement of its own'; CVC 26304(a) requires automatic application and a 15 minute hold, verified at leginfo.legislature.ca.gov. NC row's headline threshold moved from the general two-ton (4,000 lb) line to the RV-binding house-trailer line at 1,000 lb gross, verified at ncleg.gov GS_20-124(f). Generated data.js and the static rows re-run from the record; test-state-brake-laws.js passes.",
-    "verified_at": "2026-12-01",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/tire-date-code.html": {
-    "hash": "8dc66c86696ec0f2",
+    "hash": "9f235ad46e485025",
     "status": "verified",
-    "verified_by": "tools-standard redesign 2026-12-06 (Hermes): rebuilt the tire date decoder onto .wc-layout with a wc-out answer panel (date headline, age row, NHTSA window row), a w-idle state set, and a folded w-how. Sourced NHTSA quotes unchanged.",
-    "verified_at": "2026-12-06",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": "0236e49d3d18ccd8"
   },
   "tools/watts-to-amps.html": {
-    "hash": "52e3a32ce252baae",
+    "hash": "5e9f22cebdf01c02",
     "status": "verified",
-    "verified_by": "voltage rows pass, 2026-12-02: the voltage select is deleted and 120 V / 240 V / 12 V print together as three labelled rows, with the engine naming the figure it converted above them. The e-volts control and its selected default are gone. The amps figure now carries thousands separators; the both-boxes-filled case is refused by name, reached by the change event that a paste or a restored page fires. No claims, links, counts or arithmetic changed.",
-    "verified_at": "2026-12-02",
+    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": "_specs/watts-to-amps.md",
     "spec_waived": false,

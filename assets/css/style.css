@@ -420,6 +420,9 @@ input,select,textarea{font-family:inherit}
    gutter - the "web page nested in a web page" look. */
 .tool-fullbleed{width:100%}
 @media(min-width:1024px){.tool-fullbleed{max-width:var(--maxw);margin:0 auto;padding:0 24px}}
+/* The food storage packer is a vendored bundle that draws its own logo bar, breadcrumb and
+   title. The page already has all three, so the bundle's copies are hidden. */
+#food-storage-app>div>header,#food-storage-app>div>header+div{display:none}
 /* The tool page's intro is the header OF AN APP, not the top of a prose page: tighter top space so
    the tool starts sooner, and it inherits the same full-bleed-to-centred behaviour as the mount so
    the title and the tool share one column. Scoped to .tool-intro so the site's other page headings

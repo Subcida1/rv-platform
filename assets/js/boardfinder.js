@@ -194,7 +194,7 @@
     }
 
     return '<div class="panel panel-24">'
-         + '<h2 class="form-legend">What appliance, or what board, do you have?</h2>'
+         + '<h2 class="form-legend">Your appliance or board</h2>'
          + '<div class="field">'
          + '<label for="bf-model">The model or part number you have'
          + '<span class="req">*</span></label>'
