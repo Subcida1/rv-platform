@@ -34,7 +34,7 @@
 #fs-app .fs-primary{border-color:var(--b1);color:var(--b1)}
 .fs-count b{min-width:24px;text-align:center}
 .fs-find{width:100%;box-sizing:border-box;min-height:46px;border-radius:14px;border:1px solid var(--border-2);background:none;padding:0 14px;margin-bottom:4px}
-#fs-app h3{font-size:13px;color:var(--text-2);margin:16px 0 8px}
+#fs-app h3{font-size:13px;color:var(--text-2);margin:24px 0 8px}
 .fs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
 #fs-app .fs-food{position:relative;min-height:68px;border:1px solid var(--border);border-radius:12px;padding:5px 3px;font-size:11px;line-height:1.2}
 .fs-food i{display:block;font-style:normal;font-size:25px}

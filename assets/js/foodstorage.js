@@ -301,7 +301,7 @@
   doc.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && sel) { sel = null; render(); } });
   root.matchMedia('(min-width: 960px)').addEventListener('change', render);
   /* The app takes the rest of the first screen, so its tabs are in reach without scrolling. */
-  function fit() { host.style.setProperty('--fs-top', Math.round(host.getBoundingClientRect().top + root.scrollY) + 'px'); }
+  function fit() { if (host.getBoundingClientRect && host.style.setProperty) host.style.setProperty('--fs-top', Math.round(host.getBoundingClientRect().top + root.scrollY) + 'px'); }
   host.className = 'fs-on';
   render();
   fit();
