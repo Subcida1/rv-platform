@@ -99,7 +99,7 @@ CLAIM_CARD = """      <div class="form-card  sp-34" id="claim">
         <div class="flex between gap">
           <div>
             <h3>List your RV business</h3>
-            <p class="form-sub">Free, permanent, yours to control. A person checks every listing before it goes up.</p>
+            <p class="form-sub">For RV repair technicians and mechanics only. Free, permanent, yours to control. A person checks every listing before it goes up.</p>
           </div>
         </div>
         <div class="claim-tabs" role="group" aria-label="Add a business or claim a listing">
