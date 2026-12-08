@@ -232,13 +232,13 @@ def self_test() -> int:
     # the block it describes can never ship, so a green gate would hide a real dead end.
     # Uses a TEMP map copy so the real _data/guide-next.json is never touched.
     import tempfile
+    before = load_blocks()
     with tempfile.TemporaryDirectory() as td:
         ghost = Path(td) / "map.json"
         ghost.write_text(json.dumps({"note": "", "blocks": {
             "no-such-guide-xyz": {"links": [{"label": "X", "href": "guides/other"}]}}}), encoding="utf-8")
         check("a phantom map entry fails the run", main(ghost, check=True) != 0)
-    _real = load_blocks()
-    check("the real map is untouched by that test", len(_real) == 50)
+    check("the real map is untouched by that test", load_blocks() == before)
 
     print("self-test:", "ok" if ok else "FAILED")
     return 0 if ok else 1
