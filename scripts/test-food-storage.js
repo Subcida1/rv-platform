@@ -38,6 +38,13 @@ check('order independent', JSON.stringify(E.plan(base, L('milk','raw-beef'))) ==
 check('unknown id ignored', E.plan(base, L('nope')).unplaced.length === 0);
 check('empty list', E.plan(base, []).problems.length === 0);
 
+const A = require('../assets/js/foodstorage.js');
+check('corrupt save starts clean', A.load('{oops').list.length === 0);
+check('old shape starts clean', A.load('[1,2]').setup.cuft === 7);
+check('nothing saved starts clean', A.load(null).list.length === 0);
+check('removed food dropped', A.load(JSON.stringify({ list: [{id:'gone',qty:1},{id:'eggs',qty:2}] })).list.map(i => i.id).join() === 'eggs');
+check('bad numbers repaired', (() => { const s = A.load(JSON.stringify({ setup: { cuft: -3, pantry: 99, days: 'x' }, list: [{id:'eggs',qty:9}] })); return s.setup.cuft === 7 && s.setup.pantry === 2 && s.setup.days === 7 && s.list[0].qty === 1; })());
+
 process.on('exit', () => {
   console.log(failed ? failed + ' check(s) failed' : 'all checks passed');
   if (failed) process.exitCode = 1;
