@@ -264,8 +264,7 @@ step_nocss "a reference to our own content carries a link" \
                                                python3 scripts/check-crossrefs.py
 # ---------------------------------------------------------------- 2. behaviour
 step "weight calculator"                       node scripts/test-weight-calculator.js
-# The food storage packer is the site's second vendored bundle, built in a partner's repo. This proves
-# what THIS repo publishes: the mount, the artifact, the hash, no source leak, no key, no font fetch.
+# The food storage app: its food data and sources, the placing rules, the saved list, and the page.
 step "food storage packer"                     node scripts/test-food-storage.js
 # The state brake table is a reference, and the thing that makes it worth having is that every
 # threshold is quoted from the state's own code with the section named. A guessed limit is the one

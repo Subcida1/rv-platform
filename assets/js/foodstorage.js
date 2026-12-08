@@ -27,8 +27,7 @@
         pantrySize: within(u.pantrySize, 0.5, 12, 2), days: whole(u.days, 1, 60, 7) },
       list: list,
       buy: Array.isArray(s.buy) ? s.buy.filter(byId) : [],
-      seen: s.seen === true,
-      mode: s.mode === 'light' || s.mode === 'dark' ? s.mode : null
+      seen: s.seen === true
     };
   }
 
@@ -61,7 +60,6 @@
   function btn(act, arg, label, cls, extra) { return '<button type="button" class="' + cls + '" data-act="' + act + '" data-arg="' + arg + '" data-key="' + act + '-' + arg + '"' + (extra || '') + '>' + label + '</button>'; }
   function pick(act, arg, label, on) { return btn(act, arg, label, 'fs-act' + (on ? ' on' : ''), ' aria-pressed="' + on + '"'); }
   function spotOf(r, id) { return r.spots.filter(function (s) { return s.items.some(function (i) { return i.id === id; }); }); }
-  function mode() { return S.mode || (root.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
   function cu(n) { return (Math.round(n * 10) / 10).toString(); }
 
   function due(r) {
@@ -160,13 +158,12 @@
       (chosen && chosen.estimated ? '<p class="fs-fine">The split between fridge and freezer for this size is our estimate. Change it if your manual says otherwise.</p>' : '') +
       '<h3>Pantry</h3><div class="fs-row">' + [[1, 'Small cabinets'], [2, 'Medium'], [4, 'Large']].map(function (a) { return pick('psize', a[0], a[1], u.pantrySize === a[0]); }).join('') + '</div>' +
       '<div class="fs-nums">' + num('pantry', 'Separate spots', 1) + num('days', 'Trip, days', 1) + '</div>' +
-      '<h3>Cooler</h3><div class="fs-row">' + [[0, 'None'], [25, '25 qt'], [45, '45 qt'], [65, '65 qt']].map(function (a) { return pick('cooler', a[0], a[1], u.cooler === a[0]); }).join('') + '</div>' +
-      '<h3>Screen</h3><div class="fs-row">' + pick('mode', 'light', 'Day', mode() === 'light') + pick('mode', 'dark', 'Night', mode() === 'dark') + '</div>';
+      '<h3>Cooler</h3><div class="fs-row">' + [[0, 'None'], [25, '25 qt'], [45, '45 qt'], [65, '65 qt']].map(function (a) { return pick('cooler', a[0], a[1], u.cooler === a[0]); }).join('') + '</div>';
   }
 
   var TABS = [['kitchen', '🧊', 'Kitchen', 'My RV kitchen'], ['add', '➕', 'Add', 'Add food'], ['eat', '⏳', 'Eat first', 'Eat first'], ['buy', '🛒', 'Buy again', 'Buy again'], ['rv', '🚐', 'My RV', 'My RV']];
 
-  host.innerHTML = '<nav class="fs-nav" id="fs-nav" aria-label="App"></nav><div class="fs-main"><header class="fs-bar"><h1 id="fs-title"></h1><a href="/tools/">OriginRV tools</a></header>' +
+  host.innerHTML = '<nav class="fs-nav" id="fs-nav" aria-label="App"></nav><div class="fs-main"><div class="fs-bar"><h2 id="fs-title"></h2></div>' +
     '<div class="fs-view" id="fs-view"></div></div><aside class="fs-side" id="fs-side" aria-label="Add food"><div id="fs-detail"></div>' +
     '<div id="fs-picker"><input class="fs-find" id="fs-q" type="search" autocomplete="off" aria-label="Find a food" placeholder="Find a food"><div id="fs-grid"></div></div></aside>' +
     '<div class="fs-toast" id="fs-toast" role="status"></div>';
@@ -176,7 +173,6 @@
     var r = E.plan(S.setup, S.list), v = $('fs-view'), side = $('fs-side'), y = v.scrollTop, sy = side.scrollTop;
     /* On a wide screen the food picker is always beside the kitchen, so there is no Add tab. */
     if (wide() && tab === 'add') tab = 'kitchen';
-    doc.documentElement.setAttribute('data-mode', mode());
     host.setAttribute('data-tab', tab);
     host.setAttribute('data-sel', sel ? '1' : '');
     var soon = due(r).filter(function (d) { return d.left <= 2; }).length;
@@ -222,7 +218,6 @@
     if (act === 'fridge') { S.setup.fridge = D.FRIDGES[arg].fridge; S.setup.freezer = D.FRIDGES[arg].freezer; }
     if (act === 'psize') S.setup.pantrySize = Number(arg);
     if (act === 'cooler') S.setup.cooler = Number(arg);
-    if (act === 'mode') S.mode = arg;
     save();
     render();
   });
@@ -241,5 +236,11 @@
   $('fs-q').addEventListener('input', function (ev) { query = ev.target.value; $('fs-grid').innerHTML = grid(); });
   doc.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && sel) { sel = null; render(); } });
   root.matchMedia('(min-width: 960px)').addEventListener('change', render);
+  /* The app takes the rest of the first screen, so its tabs are in reach without scrolling. */
+  function fit() { host.style.setProperty('--fs-top', Math.round(host.getBoundingClientRect().top + root.scrollY) + 'px'); }
+  host.className = 'fs-on';
   render();
+  fit();
+  root.addEventListener('resize', fit);
+  root.addEventListener('load', fit);
 })(this);

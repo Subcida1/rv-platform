@@ -53,12 +53,25 @@ check('removed food dropped', A.load(JSON.stringify({ list: [{id:'gone'},{id:'eg
 check('bad numbers repaired', (() => { const s = A.load(JSON.stringify({ setup: { fridge: -3, pantry: 99, days: 'x' }, list: [{id:'eggs',size:9,count:-1}] })); return s.setup.fridge === D.FRIDGES[1].fridge && s.setup.pantry === 2 && s.setup.days === 7 && s.list[0].size === 0 && s.list[0].count === 1; })());
 
 // Site copy rules: no long dashes, minus sign or middot, in characters or entities.
-['assets/js/foodstorage.js', 'assets/js/foodstorage-data.js', 'assets/js/foodstorage-engine.js', 'assets/css/foodstorage.css', '_todo/food-storage-app.html'].forEach(function (f) {
+['assets/js/foodstorage.js', 'assets/js/foodstorage-data.js', 'assets/js/foodstorage-engine.js', 'assets/css/foodstorage.css', 'tools/food-storage.html'].forEach(function (f) {
   var src = require('fs').readFileSync(require('path').join(__dirname, '..', f), 'utf8');
   var bad = src.match(/[\u2013\u2014\u2212\u00b7]|&#(8211|8212|8722|183);|&(ndash|mdash|minus|middot);|\\u(2013|2014|2212|00[bB]7)/);
   if (bad) { console.error('FAIL ' + f + ' has a forbidden character: ' + bad[0]); process.exit(1); }
 });
 console.log('copy characters ok');
+
+// The page: the native app is what ships, and the old bundle is gone.
+const fs = require('fs'), path = require('path'), rootDir = path.join(__dirname, '..');
+const page = fs.readFileSync(path.join(rootDir, 'tools/food-storage.html'), 'utf8');
+check('page mounts the app once', page.split('id="fs-app"').length === 2);
+const order = ['foodstorage-data.js', 'foodstorage-engine.js', 'foodstorage.js?'].map(n => page.indexOf('assets/js/' + n));
+check('page loads data, engine, app in order', order[0] > 0 && order[1] > order[0] && order[2] > order[1]);
+check('page loads the app styles', page.includes('assets/css/foodstorage.css'));
+check('no old bundle', !page.includes('assets/food-storage') && !fs.existsSync(path.join(rootDir, 'assets/food-storage')));
+check('page names every source', Object.keys(D.SOURCES).every(k => page.includes(D.SOURCES[k].url.replace(/&/g, '&amp;'))));
+const app = fs.readFileSync(path.join(rootDir, 'assets/js/foodstorage.js'), 'utf8');
+check('app leaves the page its one h1 and the site its day mode', !app.includes('<h1') && !app.includes("setAttribute('data-mode'"));
+check('app styles do not lock page scroll', !/(^|})\s*(html|body)\s*[,{]/m.test(fs.readFileSync(path.join(rootDir, 'assets/css/foodstorage.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '')));
 
 process.on('exit', () => {
   console.log(failed ? failed + ' check(s) failed' : 'all checks passed');
