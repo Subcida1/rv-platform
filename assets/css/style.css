@@ -913,13 +913,8 @@ input,select,textarea{font-family:inherit}
 nav.main{position:sticky;top:0;z-index:200;background:var(--nav-glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
 nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
 .logo{display:flex;align-items:center;gap:11px}
-/* The lockup is the PIN AS THE O (T, 2026-11-04), composed by
-   scripts/build-brand-lockup.py: the map pin standing in for the O of OriginRV,
-   with the RV cut by the mark's own diagonal. The chevron and its tile are gone.
-   Height-driven in an 84px bar. 56 replaced 72 because the artwork changed shape:
-   the chevron lockup was portrait (240x308) and filled the bar at 72, this one is
-   3.55:1 landscape, where 72 would have been 256px wide and crowded the links.
-   At 56 the wordmark is 199px and carries the same optical weight. */
+/* The 3D logo (pin as the O), built by scripts/build-brand-assets.py. Height-driven in
+   an 84px bar: the served file is 3.55:1, so 56 tall is 199px wide. */
 .logo-lockup{height:56px;width:auto;display:block}
 /* THE FOOTER MARK IS THE SAME ARTWORK, DRAWN LARGER (T, 2026-11-02). The footer's brand
    column is 301px tall and a 72px mark plus its tagline left 206px of it empty, so the
