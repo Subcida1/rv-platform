@@ -160,7 +160,9 @@ SIZE_CEILING = 30
 # clamp(14px,4.6vw,20px) - a fluid expression, not a fixed step, tracking the same
 # app-like card the towing calculator uses. 14px and 20px are its own bounds and land on
 # the space scale (--space-4 and --space-5), so this is one fluid value, not drift.
-SPACE_CEILING = 58
+# 58 -> 60, 2026-12-08: 272px clears the 240px parts sidebar plus its 32px gap, and 96px is the
+# scroll-margin that lands a jumped-to guide heading under the sticky nav. Both are layout offsets.
+SPACE_CEILING = 60
 
 
 def collect_centers():
