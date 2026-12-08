@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!-- THROWAWAY MOCKUP for T to react to. Not the real tool. -->
+<html lang="en" data-mode="dark"><head><base href="/"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RV Fridge (mockup)</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+html,body{height:100%;margin:0;overflow:hidden}
+.app{position:relative;height:100dvh;max-width:460px;margin:0 auto;display:flex;flex-direction:column;background:var(--surface);border-inline:1px solid var(--border)}
+header.bar{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--border)}
+header.bar b{font-size:20px}header.bar a{font-size:13px}
+.view{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:14px 14px 24px}
+nav.tabs{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--border);padding-bottom:env(safe-area-inset-bottom)}
+button{font:inherit;color:inherit;cursor:pointer}
+nav.tabs button{background:none;border:0;padding:9px 0 11px;font-size:12px;color:var(--text-2);position:relative}
+nav.tabs button span{display:block;font-size:22px}
+nav.tabs button.on{color:var(--b1);font-weight:700}
+.badge{position:absolute;top:6px;left:58%;font-style:normal;font-size:11px;font-weight:700;border:1px solid var(--b2);border-radius:99px;padding:0 6px;background:var(--surface)}
+.now{border:1px solid var(--b2);border-radius:16px;padding:12px 14px;margin-bottom:12px}
+.box{border:2px solid var(--border-2);border-radius:18px;margin-bottom:12px;overflow:hidden}
+.box h2{display:flex;justify-content:space-between;align-items:center;font-size:13px;margin:0;padding:8px 12px;border-bottom:1px solid var(--border)}
+.box h2 small{color:var(--text-2);font-weight:600}
+.fridge{display:grid;grid-template-columns:1fr 88px}
+.shelf{min-height:86px;border-bottom:3px solid var(--border-2);padding:6px}
+.shelf:last-child{border-bottom:0}
+.door{border-left:3px solid var(--border-2);padding:6px}
+.lab{font-size:11px;color:var(--text-2);display:block;margin-bottom:4px}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+.food{width:68px;min-height:62px;border:1px solid var(--border);border-radius:12px;background:none;padding:4px 2px;font-size:11px;line-height:1.2}
+.food i{display:block;font-style:normal;font-size:24px}
+.food.on{border-color:var(--b1);box-shadow:0 0 0 2px var(--glow)}
+.food.warn{border-color:var(--b1);border-width:2px}
+.add{border-style:dashed;color:var(--text-2);font-size:22px}
+.meter{display:block;height:5px;background:var(--border)}
+.meter i{display:block;height:100%;background:var(--b1)}
+.card{border:1px solid var(--border);border-radius:16px;padding:12px 14px;margin-bottom:10px}
+.card p{margin:4px 0}
+.act{min-height:44px;border:1px solid var(--border-2);border-radius:12px;background:none;padding:0 14px;font-weight:600}
+.act.on{border-color:var(--b1);color:var(--b1)}
+.line{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border)}
+.line i{font-style:normal;font-size:26px}.line span{flex:1}.line small{display:block;color:var(--text-2)}
+input.find{width:100%;box-sizing:border-box;min-height:46px;border-radius:14px;border:1px solid var(--border-2);background:none;color:inherit;font:inherit;padding:0 14px}
+h3.g{font-size:13px;color:var(--text-2);margin:16px 0 8px}
+.fsm-toast{z-index:5;box-sizing:border-box;position:absolute;left:50%;transform:translateX(-50%);bottom:84px;width:min(420px,calc(100% - 24px));border:1px solid var(--b1);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);padding:11px 14px}
+.fsm-toast:empty{display:none}
+</style></head>
+<body>
+<div class="app">
+ <header class="bar"><b id="title"></b><a href="/tools/">OriginRV tools</a></header>
+ <div class="view" id="view"></div>
+ <div class="fsm-toast" id="toast" role="status"></div>
+ <nav class="tabs" id="tabs"></nav>
+</div>
+<script src="/assets/js/foodstorage-data.js"></script>
+<script src="/assets/js/foodstorage-engine.js"></script>
+<script>
+var ICON={'raw-chicken':'🍗','raw-beef':'🥩','pork-chops':'🍖','fresh-fish':'🐟',bacon:'🥓','deli-meat':'🥪',leftovers:'🍲',milk:'🥛',eggs:'🥚',cheese:'🧀',butter:'🧈',yogurt:'🍶','cream-cheese':'🥯',mayo:'🫙',potatoes:'🥔',onions:'🧅',garlic:'🧄',tomatoes:'🍅',cucumbers:'🥒','bell-peppers':'🫑',bananas:'🍌',apples:'🍎',grapes:'🍇',lemons:'🍋','leafy-greens':'🥬',carrots:'🥕',celery:'🌿',avocados:'🥑',berries:'🫐',bread:'🍞',tortillas:'🫓','pasta-grains':'🍝','cooking-oil':'🫒','peanut-butter':'🥜',coffee:'☕',condiments:'🌭','crackers-chips':'🍿','canned-goods':'🥫'};
+var D=FS_DATA,KEY='originrv.fsmock',DAY=864e5;
+var S={setup:{cuft:7,freezer:true,cooler:false,pantry:2,days:7},list:[],buy:[]};
+try{S=JSON.parse(localStorage.getItem(KEY))||S}catch(e){}
+if(!S.list.length&&!S.seen){var now=Date.now();S.seen=1;S.list=[['raw-chicken',0],['milk',2],['eggs',6],['leftovers',3],['leafy-greens',1],['apples',1],['condiments',9],['onions',4],['potatoes',4],['bread',1]].map(function(a){return{id:a[0],qty:1,at:now-a[1]*DAY}})}
+var tab='fridge',sel=null,q='',timer;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function F(id){return D.FOODS.filter(function(f){return f.id===id})[0]}
+function item(id){return S.list.filter(function(i){return i.id===id})[0]}
+function age(i){return Math.floor((Date.now()-i.at)/DAY)}
+function plan(){return E_.plan(S.setup,S.list)}
+var E_=FS_ENGINE;
+function spotOf(r,id){var s=r.spots.filter(function(s){return s.items.some(function(i){return i.id===id})})[0];return s}
+function due(r){return S.list.map(function(i){var f=F(i.id),s=spotOf(r,i.id);if(!f.days||(s&&s.id==='freezer'))return null;return{i:i,f:f,left:f.days[1]-age(i)}}).filter(Boolean).sort(function(a,b){return a.left-b.left})}
+function leftText(d){return d.left<0?'Past its time, check it':d.left===0?'Last day':d.left+' day'+(d.left>1?'s':'')+' left at most'}
+function tile(r,id){var bad=r.problems.some(function(p){return p.ids.indexOf(id)>-1&&p.ids.length>1})||due(r).some(function(d){return d.i.id===id&&d.left<=1});
+ return '<button class="food'+(sel===id?' on':'')+(bad?' warn':'')+'" data-a="sel" data-v="'+id+'"><i>'+ICON[id]+'</i>'+F(id).name.replace(' (opened)','')+(bad?' ❗':'')+'</button>'}
+function spotHtml(r,id,label){var s=r.spots.filter(function(s){return s.id===id})[0];return '<span class="lab">'+label+'</span><div class="row">'+s.items.map(function(i){return tile(r,i.id)}).join('')+'<button class="food add" data-a="tab" data-v="add" aria-label="Add food">+</button></div>'}
+function meter(level){var w={room:35,filling:70,full:100}[level],t={room:'Room left',filling:'Filling up',full:'Too full'}[level];return{t:t,h:'<span class="meter"><i style="width:'+w+'%"></i></span>'}}
+function box(title,level,body){var m=meter(level);return '<section class="box"><h2>'+title+'<small>'+m.t+'</small></h2>'+m.h+body+'</section>'}
+function detail(r){if(!sel||!item(sel))return'';var f=F(sel),i=item(sel),s=spotOf(r,sel),d=due(r).filter(function(d){return d.i.id===sel})[0];
+ return '<div class="card"><p><b>'+ICON[sel]+' '+f.name+'</b>, '+(s?s.label:'no room')+'</p><p>'+(s?s.items.filter(function(x){return x.id===sel})[0].note:'')+'</p><p>In '+(age(i)?age(i)+' days':'today')+(d?', '+leftText(d):'')+'</p><div class="row"><button class="act on" data-a="used" data-v="'+sel+'">Used it up</button>'+['Little','Some','Lots'].map(function(l,n){return '<button class="act'+(i.qty===n+1?' on':'')+'" data-a="qty" data-v="'+(n+1)+'">'+l+'</button>'}).join('')+'</div></div>'}
+var VIEWS={
+ fridge:function(r){var d=due(r)[0],h='';
+  if(d&&d.left<=2)h+='<div class="now"><b>Eat next: '+ICON[d.i.id]+' '+d.f.name+'</b><br>'+leftText(d)+'</div>';
+  var out=r.problems.filter(function(p){return p.ids.length>1}).map(function(p){return p.text}).concat(r.unplaced.map(function(u){return F(u.id).name+': no room.'}));
+  if(out.length)h+='<div class="now">'+out.join('<br>')+'</div>';
+  h+=detail(r);
+  if(S.setup.freezer)h+=box('Freezer',r.fill.freezer,'<div class="shelf">'+spotHtml(r,'freezer','')+'</div>');
+  h+=box('Fridge',r.fill.fridge,'<div class="fridge"><div><div class="shelf">'+spotHtml(r,'top','Top, under the fins')+'</div><div class="shelf">'+spotHtml(r,'middle','Middle')+'</div><div class="shelf">'+spotHtml(r,'bottom','Bottom, raw meat')+'</div></div><div class="door">'+spotHtml(r,'door','Door')+'</div></div>');
+  var p='';for(var n=1;n<=S.setup.pantry;n++)p+='<div class="shelf">'+spotHtml(r,'pantry-'+n,'Spot '+n)+'</div>';
+  return h+box('Pantry',r.fill.pantry,p)},
+ add:function(){var g={meat:'Meat',dairy:'Dairy and cooked',produce:'Produce',dry:'Dry goods'};
+  return '<input class="find" id="find" type="search" aria-label="Find a food" placeholder="Find a food" value="'+q.replace(/"/g,'')+'"><div id="grid">'+grid()+'</div>'},
+ eat:function(r){var l=due(r);return l.length?l.map(function(d){return '<div class="line"><i>'+ICON[d.i.id]+'</i><span><b>'+d.f.name+'</b><small>'+leftText(d)+'</small></span><button class="act" data-a="used" data-v="'+d.i.id+'">Used</button></div>'}).join(''):'<p>Nothing with a clock on it right now.</p>'},
+ buy:function(){return S.buy.length?S.buy.map(function(id){return '<div class="line"><i>'+ICON[id]+'</i><span><b>'+F(id).name+'</b></span><button class="act on" data-a="add" data-v="'+id+'">Got it</button></div>'}).join(''):'<p>Things you use up land here, ready for the next store run.</p>'}
+};
+function grid(){var g={meat:'Meat',dairy:'Dairy and cooked',produce:'Produce',dry:'Dry goods'},n=q.toLowerCase();return Object.keys(g).map(function(k){var fs=D.FOODS.filter(function(f){return f.group===k&&f.name.toLowerCase().indexOf(n)>-1});return fs.length?'<h3 class="g">'+g[k]+'</h3><div class="row">'+fs.map(function(f){return '<button class="food'+(item(f.id)?' on':'')+'" data-a="add" data-v="'+f.id+'"><i>'+ICON[f.id]+'</i>'+f.name.replace(' (opened)','')+'</button>'}).join('')+'</div>':''}).join('')}
+function render(){var r=plan(),v=document.getElementById('view'),y=v.scrollTop;
+ document.getElementById('title').textContent={fridge:'My RV kitchen',add:'Add food',eat:'Eat first',buy:'Buy again'}[tab];
+ v.innerHTML=VIEWS[tab](r);v.scrollTop=y;
+ var soon=due(r).filter(function(d){return d.left<=2}).length;
+ document.getElementById('tabs').innerHTML=[['fridge','🧊','Kitchen',0],['add','➕','Add',0],['eat','⏳','Eat first',soon],['buy','🛒','Buy again',S.buy.length]].map(function(t){return '<button class="'+(tab===t[0]?'on':'')+'" data-a="tab" data-v="'+t[0]+'"><span>'+t[1]+'</span>'+t[2]+(t[3]?'<em class="badge">'+t[3]+'</em>':'')+'</button>'}).join('')}
+function toast(t){var e=document.getElementById('toast');e.textContent=t;clearTimeout(timer);timer=setTimeout(function(){e.textContent=''},2600)}
+document.addEventListener('click',function(ev){var b=ev.target.closest('[data-a]');if(!b)return;var a=b.dataset.a,v=b.dataset.v;
+ if(a==='tab'){tab=v;sel=null;document.getElementById('view').scrollTop=0}
+ if(a==='sel'){sel=sel===v?null:v;if(sel)setTimeout(function(){var c=document.querySelector('.card');if(c)c.scrollIntoView({block:'nearest'})},0)}
+ if(a==='add'){if(!item(v)){S.list.push({id:v,qty:1,at:Date.now()});S.buy=S.buy.filter(function(x){return x!==v})}var s=spotOf(plan(),v);toast(ICON[v]+' '+F(v).name+(s?' goes in: '+s.label:' does not fit'))}
+ if(a==='used'){S.list=S.list.filter(function(i){return i.id!==v});if(S.buy.indexOf(v)<0)S.buy.push(v);sel=null;toast(F(v).name+' moved to Buy again')}
+ if(a==='qty')item(sel).qty=+v;
+ save();render()});
+document.addEventListener('input',function(ev){if(ev.target.id==='find'){q=ev.target.value;document.getElementById('grid').innerHTML=grid()}});
+render();
+</script></body></html>
