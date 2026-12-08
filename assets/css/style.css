@@ -77,7 +77,7 @@
      went undeclared and every button label on the site fell back to black on teal. ---- */
   --text:#0f172a;  /* body ink */
   --text-2:#55627a;  /* secondary ink */
-  --text-3:#67748e;  /* tertiary ink and captions */
+  --text-3:#616d86;  /* tertiary ink and captions */
   --text-inv:#ffffff;  /* ink that sits ON the brand; the button label */
   --band-ink:#006b6b;  /* band heading ink (.band-cta-t) - same value as the light --ink, but mode-aware because the heading sits on --surface, which flips */
   --foot-head-ink:#005f5f;  /* the footer column headings (Tools, Guides, Manuals...): dark teal by day, 7.49:1 on the white footer (the --brand-deep-2 value); night keeps the near-white heading ink, unchanged */
@@ -4204,7 +4204,7 @@ body.is-embed .embed-credit a{font-weight:800;color:var(--b1)}
      reach print. The values are the light column of scripts/brand-tokens.json. */
   html,body{background:#ffffff !important;color:#0f172a !important;
     --bg:#ffffff;--surface:#ffffff;--bg-2:#ebf6f6;--bg-3:#e5f2f2;--surface-2:#eef8f8;
-    --text:#0f172a;--text-2:#55627a;--text-3:#67748e;--text-inv:#ffffff;
+    --text:#0f172a;--text-2:#55627a;--text-3:#616d86;--text-inv:#ffffff;
     --border:#e5f2f2;--border-2:#c0dada;--line:#e5f2f2;--band:#ffffff;
     --tint-bg:#e6f4f4;--tint-edge:#c9e4e4;--tint-ink:#006b6b;
     --brand:#008080;--brand-deep:#006b6b;
