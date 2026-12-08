@@ -131,7 +131,7 @@
     },
     "--nav-glass": {
       "value": "color-mix(in srgb,var(--bg) 86%,transparent)",
-      "role": "the sticky nav's translucent glass; by day it is the white card color at 86% (a white bar, like the cards, over the grey page), by night --bg at 86%, so the bar can never stay light in night mode"
+      "role": "the sticky nav's translucent glass; by day it is the solid white card color, the same as the breadcrumb strip and page header, by night --bg at 86%, so the bar can never stay light in night mode"
     },
     "--band": {
       "hex": "#f2f4f7",
@@ -142,6 +142,11 @@
       "value": "var(--surface)",
       "role": "the page header (.page-intro, full bleed) from the nav down to the sticky bar: white by day like the cards, so the header reads as one white block over the grey page; night keeps the page color, unchanged",
       "dark": "#0f172a"
+    },
+    "--util-bg": {
+      "value": "var(--surface-2)",
+      "role": "the thin link strip above the nav: a light teal by day; night keeps the card shade",
+      "dark": "#151f31"
     },
     "--crumbs-bg": {
       "value": "var(--surface)",

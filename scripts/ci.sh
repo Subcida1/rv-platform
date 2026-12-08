@@ -27,16 +27,41 @@ for _cb in /home/user/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome \
            /home/user/.hermes/tools/chromium-1208/chrome-linux64/chrome; do
   if [ -x "$_cb" ]; then export CHROME_BIN="$_cb --no-sandbox"; break; fi
 done
-step() {                        # step <label> <command...>
-  local label="$1"; shift
-  printf '\n=== %s\n' "$label"
-  if "$@"; then
-    printf '    ok\n'
+# A step that already passed on identical inputs is skipped, and a passing step prints one
+# line; its full output appears only when it fails. CI_FULL=1 reruns everything, CI_VERBOSE=1
+# prints everything. scripts/ci_cache.py says what each scope leaves out of the inputs.
+CACHE=.ci-cache; mkdir -p "$CACHE"
+MANIFEST=$(mktemp); python3 scripts/ci_cache.py manifest "$MANIFEST" || exit 1
+run_step() {                    # run_step <scope|always> <label> <command...>
+  local scope="$1" label="$2" key="" out rc start=$SECONDS; shift 2
+  # CI_SHARD=browser|pages|rest runs one slice, so the online jobs run side by side.
+  # Anything not named here lands in "rest", so a new step can never fall between slices.
+  local shard=rest
+  case "$*" in
+    *check-a11y*|*check-link-visibility*|*check-alignment*|*check-heading-space*|*check-word-spacing*) shard=browser ;;
+    *scripts/verify.py*|*vnu-jar*|*html-validate*|*build-coords*|*build-places*|csscheck) shard=pages ;;
+  esac
+  [ -n "${CI_SHARD:-}" ] && [ "$CI_SHARD" != "$shard" ] && return
+  if [ "$scope" != always ]; then
+    key=$(python3 scripts/ci_cache.py key "$MANIFEST" "$scope" "$@")
+    if [ -z "${CI_FULL:-}" ] && [ -n "$key" ] && [ -e "$CACHE/$key" ]; then
+      printf 'skip %s (passed before, inputs unchanged)\n' "$label"; return
+    fi
+  fi
+  out=$("$@" 2>&1); rc=$?
+  if [ "$rc" -eq 0 ]; then
+    [ -n "${CI_VERBOSE:-}" ] && printf '%s\n' "$out"
+    printf 'ok   %s (%ss)\n' "$label" $((SECONDS - start))
+    [ -n "$key" ] && : > "$CACHE/$key"
   else
-    printf '    FAILED: %s\n' "$label"
+    printf '\n=== %s\n%s\n    FAILED: %s (exit %s)\n' "$label" "$out" "$label" "$rc"
     fail=1
   fi
 }
+step()       { run_step full   "$@"; }   # reads anything: the safe default
+step_own()   { run_step own    "$@"; }   # unaffected by edits to other check scripts
+step_nocss() { run_step nocss  "$@"; }   # also never reads CSS
+step_always(){ run_step always "$@"; }   # depends on the date or the machine
 
 # --------------------------------------------------------------------------
 # SWEEP ORPHANED CHROME PROFILES ON THE WAY OUT, WHATEVER THE WAY OUT IS.
@@ -58,12 +83,13 @@ trap sweep_profiles EXIT INT TERM
 # mid-gate, every browser stage became a socket death with no verdict at all) because it killed
 # any holder of a cdp-* profile, live or orphan. Pinned on the leaf formats the stages actually
 # write, so a stage that renames its profile in a way the sweep cannot parse fails here.
-step "profile sweep: reaps leftovers, spares live runs" \
+step_always "ci cache: reruns whatever changed" python3 scripts/test-ci-cache.py
+step_always "profile sweep: reaps leftovers, spares live runs" \
                                                node scripts/test-chrome-profile.mjs
 
 # ---------------------------------------------------------------- 1. our own gates
 step "verify.py: the site's own checks"        python3 scripts/verify.py
-step "verify-content.py: verdicts still match the pages they cover" \
+step_always "verify-content.py: verdicts still match the pages they cover" \
                                                python3 scripts/verify-content.py --strict
 step "build-shell.mjs --check: nav and footer are in the HTML" \
                                                node scripts/build-shell.mjs --check
@@ -125,7 +151,7 @@ step "one row renderer: the business row is emitted from a single .py file" \
 # same one verify.py gates the hub tiles against.
 step "sync-state-bands.py --check: every state page carries its photograph band" \
                                                python3 scripts/sync-state-bands.py --check
-step "build-coords.py --check: every listing name resolves in its own state" \
+step_nocss "build-coords.py --check: every listing name resolves in its own state" \
                                                python3 scripts/build-coords.py --check
 step "build-search-index.py --check: the site search index is current" \
                                                python3 scripts/build-search-index.py --check
@@ -134,9 +160,9 @@ step "build-search-index.py --check: the site search index is current" \
 # Baton Rouge a city-county, all of Hawaii is CDPs, "Boise" is filed as "Boise City"), and the
 # builder refuses to write a file that has grown past its gzip budget without that being a
 # decision somebody made on purpose.
-step "build-places.py --selftest: the place table still carries every case it was built for" \
+step_nocss "build-places.py --selftest: the place table still carries every case it was built for" \
                                                python3 scripts/build-places.py --selftest
-step "build-places.py --check: the place table is current and within budget" \
+step_nocss "build-places.py --check: the place table is current and within budget" \
                                                python3 scripts/build-places.py --check
 # Every URL we publish is extensionless (2026-10-04). GitHub Pages serves /directory/montana
 # from montana.html, so the .html form was never required and naming it published the uglier
@@ -147,14 +173,14 @@ step "clean-urls.py --check: every published URL is extensionless" \
 # Does every record belong to the state whose file it is in? Nothing asked this before
 # 2026-10-04, when a Northeast harvest wrote its whole candidate pool into all 11 state files.
 # The gate reads the coverage text; build-coords.py --check covers the geography side.
-step "check-state-assignment.py: every listing belongs to its own state" \
+step_nocss "check-state-assignment.py: every listing belongs to its own state" \
                                                python3 scripts/check-state-assignment.py
 # The hub is grouped into the six regions in _data/regions.json (2026-10-04), so a reader who
 # knows their state can find it and a reader browsing a corridor can browse a region. The cards
 # stay hand-written because each carries a hand-picked state photo, alt text and a geography
 # line; this checks the things a hand edit gets wrong -- a card under the wrong heading, a state
 # with no card, a region the file does not declare, and order.
-step "check-regions.py: the hub is grouped by region, completely and in order" \
+step_nocss "check-regions.py: the hub is grouped by region, completely and in order" \
                                                python3 scripts/check-regions.py
 # The directory family's three gates, added 2026-11-28 after the full SEO report measured 952 town
 # pages that are 99% identical to their same-state siblings (0.7% unique text in Texas), 1,003
@@ -163,7 +189,7 @@ step "check-regions.py: the hub is grouped by region, completely and in order" \
 # ceiling, one full card per listing, and sibling uniqueness at 60% or more with 250 unique words.
 # The self-test runs first (repo rule) and proves the measurement separates a copied page from a
 # standalone one, in both directions, with chrome excluded.
-step "check-directory-uniqueness.py --self-test: the duplication gate can still catch a copy" \
+step_nocss "check-directory-uniqueness.py --self-test: the duplication gate can still catch a copy" \
                                                python3 scripts/check-directory-uniqueness.py --self-test
 # REPORT mode on purpose: the gates fail on today's tree (measured: 1,003 URLs against a ceiling of
 # 250, 1,948 of 2,026 listings showing a full row on up to 110 URLs, 999 of 1,003 pages under 60%
@@ -171,7 +197,7 @@ step "check-directory-uniqueness.py --self-test: the duplication gate can still 
 # every push while that work is pending, so this step prints the worklist and exits 0. Flip it to
 # --strict in the same commit that lands the restructure: strict must fail here first, and pass
 # there, which is what makes the restructure's acceptance test mechanical.
-step "check-directory-uniqueness.py: the directory is not the same page 950 times" \
+step_nocss "check-directory-uniqueness.py: the directory is not the same page 950 times" \
                                                python3 scripts/check-directory-uniqueness.py
 # The parts hub is generated from _data/parts.json by scripts/build-parts-pages.py, the same
 # contract the manuals pages have: the page on disk has to be what the generator produces, or a
@@ -213,7 +239,7 @@ step "check-style.py: centering, gradients, and the two scales" \
 # omits the layer passes check-generated.sh on BOTH sides of its own comparison, so this
 # is the only thing that catches it. The default run proves its own failure modes first,
 # so a structural check whose logic rotted cannot quietly report green.
-step "check-structure.py: guide wrapper and guide-go placement" \
+step_nocss "check-structure.py: guide wrapper and guide-go placement" \
                                                python3 scripts/check-structure.py
 # EVERY BLOCK SITS IN THE CONTENT COLUMN. check-structure.py above enforces the wrapper rule on
 # GUIDE pages only, so a hub or a tool page could put a block straight into <main> and pass every
@@ -221,9 +247,9 @@ step "check-structure.py: guide wrapper and guide-go placement" \
 # the way on the edge of the page, it looks wAY out of place like a CSS error or something."
 # A full-bleed element is a design decision, so the four that are deliberate are named in the
 # script with their reasons rather than the check being loosened.
-step "check-column.py: every block sits in the content column" \
+step_nocss "check-column.py: every block sits in the content column" \
                                                python3 scripts/check-column.py
-step "check-column.py still catches a bare block" \
+step_nocss "check-column.py still catches a bare block" \
                                                python3 scripts/check-column.py --self-test
 # A REFERENCE TO OUR OWN CONTENT CARRIES A LINK. Added 2026-10-13 at Ty's request: "We straight
 # up refer to another section, but don't link out to it? That's a huge huge no no we should
@@ -232,9 +258,9 @@ step "check-column.py still catches a bare block" \
 # were taught to it - a question is not a pointer, and a word buried in a long heading is a
 # collision rather than a named section. A gate that fails on correct prose teaches people to
 # ignore it, which is the failure this whole pipeline keeps having to guard against.
-step "cross-references still catch, and still do not over-catch" \
+step_nocss "cross-references still catch, and still do not over-catch" \
                                                python3 scripts/check-crossrefs.py --self-test
-step "a reference to our own content carries a link" \
+step_nocss "a reference to our own content carries a link" \
                                                python3 scripts/check-crossrefs.py
 # ---------------------------------------------------------------- 2. behaviour
 step "weight calculator"                       node scripts/test-weight-calculator.js
@@ -244,7 +270,7 @@ step "food storage packer"                     node scripts/test-food-storage.js
 # The state brake table is a reference, and the thing that makes it worth having is that every
 # threshold is quoted from the state's own code with the section named. A guessed limit is the one
 # failure it cannot afford, so the test is mostly about what the page is NOT allowed to print.
-step "state trailer brake laws"                node scripts/test-state-brake-laws.js
+step_nocss "state trailer brake laws"                node scripts/test-state-brake-laws.js
 step "brake laws data matches the record"      python3 scripts/build-brake-laws-data.py --check
 # A HUNDRED SETUPS, CHECKED AGAINST A SECOND IMPLEMENTATION. The suite above pins the
 # behaviour of individual rules; this one runs the whole calculator over 100 real-world
@@ -258,24 +284,24 @@ step "weight calculator, 100 real-world setups" node scripts/test-weight-calcula
 # A range in gives a range out, no default invents an answer, and the ends of a
 # published range are named. The fuel tool's own honesty rules, pinned on the
 # rendered panel text for a single-point input.
-step "RV loan calculator"                     node scripts/test-rv-loan.js
-step "battery runtime calculator"             node scripts/test-battery-runtime.js
-step "claim store SQL and helpers"            python3 scripts/test-claims.py
-step "fuel cost calculator"                    node scripts/test-fuel-cost.js
-step "tire date decoder"                      node scripts/test-tire-date.js
-step "toilet valve finder"                    node scripts/test-toilet-valve.js
-step "recall lookup"                          node scripts/test-recall-lookup.js
-step "converter finder"                        node scripts/test-converter-finder.js
-step "fridge board finder"                     node scripts/test-board-finder.js
-step "anode rod finder"                       node scripts/test-anode-rod.js
-step "water filter finder"                    node scripts/test-water-filter.js
-node scripts/test-snow-load.js
+step_nocss "RV loan calculator"                     node scripts/test-rv-loan.js
+step_nocss "battery runtime calculator"             node scripts/test-battery-runtime.js
+step_nocss "claim store SQL and helpers"            python3 scripts/test-claims.py
+step_nocss "fuel cost calculator"                    node scripts/test-fuel-cost.js
+step_nocss "tire date decoder"                      node scripts/test-tire-date.js
+step_nocss "toilet valve finder"                    node scripts/test-toilet-valve.js
+step_nocss "recall lookup"                          node scripts/test-recall-lookup.js
+step_nocss "converter finder"                        node scripts/test-converter-finder.js
+step_nocss "fridge board finder"                     node scripts/test-board-finder.js
+step_nocss "anode rod finder"                       node scripts/test-anode-rod.js
+step_nocss "water filter finder"                    node scripts/test-water-filter.js
+step_nocss "test-snow-load.js" node scripts/test-snow-load.js
 # The air conditioner start figure lives in the engine constant AND in the
 # page prose, and the two must agree. This test reads both files and fails
 # when they drift. It was written with the tool but never wired in, so it
 # had never actually run in the gate.
-step "watts to amps calculator"                node scripts/test-watts-amps.js
-step "shore power load check"                  node scripts/test-power-load.js
+step_nocss "watts to amps calculator"                node scripts/test-watts-amps.js
+step_nocss "shore power load check"                  node scripts/test-power-load.js
 # The solar tool's appliance list was rebuilt 2026-12-04 (typical watts from the
 # cited tables, a Time-per-day select, a live total that fills the daily
 # watt-hours box, and the 15 percent inverter loss on 120 V rows). This test was
@@ -283,8 +309,8 @@ step "shore power load check"                  node scripts/test-power-load.js
 # it with the rebuild. It is negative-tested: moving the inverter loss to 10
 # percent, or dropping the list's write into the daily watt-hours box, each fails
 # and names the case.
-step "solar sizing calculator"                 node scripts/test-solar-sizing.js
-step "accessibility (axe)"                    node scripts/check-a11y.mjs
+step_nocss "solar sizing calculator"                 node scripts/test-solar-sizing.js
+step_own "accessibility (axe)"                    node scripts/check-a11y.mjs
 # THE LINK-VISIBILITY RULE. Ty, 2026-10-14, reading the weight calculator: "We have a link in the
 # text you would never know as it doesnt look like a link, make a tool to detect this so we can
 # fix it." Renders every page and compares each content link against its own parent element: a
@@ -298,7 +324,7 @@ step "accessibility (axe)"                    node scripts/check-a11y.mjs
 # not "not in this run's sample". THE FULL SWEEP IS STILL A REAL GATE and must be run before a
 # release or when CSS touching link styling changes:
 #     node scripts/check-link-visibility.mjs        # every page, no flag
-step "link visibility"                        node scripts/check-link-visibility.mjs --sample
+step_own "link visibility"                        node scripts/check-link-visibility.mjs --sample
 # DOES EVERY PAGE NAME ITSELF AS THE ONE TO INDEX? (added 2026-11-01)
 # On 2026-11-01 all 950 generated town pages were found carrying the STATE page's canonical, so
 # every one was telling Google it was a duplicate of its state page and must not be indexed. The
@@ -308,7 +334,7 @@ step "link visibility"                        node scripts/check-link-visibility
 # the URL each path publishes and requires the canonical to be that URL. Negative-tested the same
 # day by pointing one town page's canonical back at its state (FAILED, named the page) and by
 # adding a stray noindex (FAILED), then restoring (clean again over 1,095 pages).
-step "indexability: every page names itself as canonical" \
+step_nocss "indexability: every page names itself as canonical" \
                                               python3 scripts/check-indexability.py --local
 # THE COMPONENT-CONSISTENCY RULE, and it is the gap the 2026-10-14 tools-hub bug fell through.
 # check-style.py's centring rule runs ONE WAY: it catches centring nobody approved, and can never
@@ -318,13 +344,13 @@ step "indexability: every page names itself as canonical" \
 # the pages it visits is declared centre, left, or any, and the first two are checked. Undeclared
 # and stale declarations fail too. It brings its own browser and server, like the steps around it.
 # Negative-tested: with the .tool-strip fix reverted it names the page and exits 1.
-step "row alignment"                          node scripts/check-alignment.mjs
+step_own "row alignment"                          node scripts/check-alignment.mjs
 # THE HEADING RULE, gated rather than remembered. Ty, 2026-10-10: "This should be a site wide
 # thing, we should probably make a rule and a tool to verify this." The tool found 669 headings
 # sitting flush against the paragraph above them, all of them from one rule with margin-bottom and
 # no margin-top, and one rule fixed all 669 -- which is exactly the kind of thing that creeps back
 # one page at a time. It brings its own browser and server, like the a11y step above.
-step "heading space"                          node scripts/check-heading-space.mjs
+step_own "heading space"                          node scripts/check-heading-space.mjs
 # THE SPACE IN THE MARKUP IS NOT THE SPACE ON THE SCREEN. Ty, 2026-11-24: "For the 'all 61 rv
 # guides grouped by system' button the all 61 RV appears like theres no spaces -- All61RV guides,
 # grouped by system." An inline-flex container STRIPS the whitespace at the edge of each text run,
@@ -333,14 +359,14 @@ step "heading space"                          node scripts/check-heading-space.m
 # against the markup. Negative-tested both ways: with gap:0 put back it names both homepage buttons
 # at both widths and exits 1, and a --self-test step of its own zeroes the gaps so a later edit to
 # the probe cannot quietly turn it into an instrument that agrees with a broken page.
-step "word spacing can still catch a swallowed space" node scripts/check-word-spacing.mjs --self-test
-step "word spacing: the space in the markup reaches the screen" node scripts/check-word-spacing.mjs
-python3 scripts/test-link-opportunities.py
-step "directory rendering"                     node scripts/test-directory.js
-step "every state page wires its own data"    node scripts/test-state-pages.js
-step "manuals"                                 python3 scripts/test-manuals.py
-step "parts hub"                               python3 scripts/test-parts.py
-step "parts RV filter"                         node scripts/test-parts-filter.js
+step_own "word spacing can still catch a swallowed space" node scripts/check-word-spacing.mjs --self-test
+step_own "word spacing: the space in the markup reaches the screen" node scripts/check-word-spacing.mjs
+step_nocss "test-link-opportunities.py" python3 scripts/test-link-opportunities.py
+step_nocss "directory rendering"                     node scripts/test-directory.js
+step_nocss "every state page wires its own data"    node scripts/test-state-pages.js
+step_nocss "manuals"                                 python3 scripts/test-manuals.py
+step_nocss "parts hub"                               python3 scripts/test-parts.py
+step_nocss "parts RV filter"                         node scripts/test-parts-filter.js
 # Prose that explains itself instead of informing the reader. Ty, 2026-10-06, on two real
 # sentences from the tools index: "the content is trying to sell the reasoning, instead of
 # understanding the user is already there and there's nothing left to sell, just provide the
@@ -348,8 +374,8 @@ step "parts RV filter"                         node scripts/test-parts-filter.js
 # subject, and each carries a must-not-catch case in --self-test -- a first pass with broad
 # patterns flagged 51 sentences of which nearly all were good prose. See the file header for
 # what was deliberately NOT included and the evidence for leaving it out.
-step "prose rules still catch, and still do not over-catch"  python3 scripts/check-prose.py --self-test
-step "prose that argues with the reader"        python3 scripts/check-prose.py
+step_nocss "prose rules still catch, and still do not over-catch"  python3 scripts/check-prose.py --self-test
+step_nocss "prose that argues with the reader"        python3 scripts/check-prose.py
 # GATING NOW, because it earned it. RESEARCH 2026-10-05 found no maintained tool does keyword
 # coverage, so this is our own, and the rule here is that a new check is proven before it is
 # allowed to gate. It was: --self-test passes, a page was deliberately broken to confirm it fails
@@ -357,7 +383,7 @@ step "prose that argues with the reader"        python3 scripts/check-prose.py
 # came out (a stemmer that missed plurals, a unique rule comparing head words, and a fourth slot
 # that penalised the site's own symptom-first opening style). Pages that declare no target are
 # still reported rather than failed, because deciding a query is a decision, not a fix.
-step "pages cover the query they target"    python3 scripts/check-keywords.py --strict
+step_nocss "pages cover the query they target"    python3 scripts/check-keywords.py --strict
 step "smoke test"                              node scripts/smoke-test.js
 # EVERY PAGE'S SCRIPTS, IN THE ORDER THE BROWSER RUNS THEM (2026-10-23). Site search answered
 # "Nothing matches" to every query in production while this suite was green, because
@@ -381,18 +407,18 @@ step "every page: scripts exist, execute, and find their dependencies" \
 # base town, run against the SHIPPED files in a second.
 # --self-test FIRST, and it rebuilds the defect as data: it empties the place table and requires
 # the run to FAIL and to name Los Angeles. A gate that cannot fail is not a gate.
-step "search: the gate can still catch the Los Angeles defect" \
+step_nocss "search: the gate can still catch the Los Angeles defect" \
                                                node scripts/check-search.js --selftest
-step "search: 110 real queries and every listing town resolve" \
+step_nocss "search: 110 real queries and every listing town resolve" \
                                                node scripts/check-search.js
 
 # ---------------------------------------------------------------- 3. structure
 # The W3C checker is the authority on whether the markup is valid, and the one that found
 # the fatal error on the homepage. It does not need installing: npx fetches the jar.
 pages=$(git ls-files '*.html' | grep -v '^_' | tr '\n' ' ')
-step "W3C Nu Html Checker, $(echo "$pages" | wc -w) pages" \
+step_nocss "W3C Nu Html Checker, $(echo "$pages" | wc -w) pages" \
      npx --yes vnu-jar --skip-non-html $pages
-step "html-validate (offline, adds the WCAG-technical rules)" \
+step_nocss "html-validate (offline, adds the WCAG-technical rules)" \
      npx --yes html-validate $pages
 
 # The same checker validates CSS with --css, so our stylesheet gets a parse check for no new
@@ -461,7 +487,7 @@ fi
 # has always detected an entry whose page is gone, and ci.sh never ran it, so nothing noticed when
 # dropping 1,863 town pages left every one of them still listed for Google. build-all.sh runs
 # --write, which now prunes; this step is what makes the drift fail a gate instead of shipping.
-step "build-sitemap.py --check: every published page listed, nothing listed that is gone" \
+step_always "build-sitemap.py --check: every published page listed, nothing listed that is gone" \
      python3 scripts/build-sitemap.py --check
 
 printf '\n================================================================\n'

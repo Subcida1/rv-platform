@@ -28,6 +28,10 @@ on:
 jobs:
   checks:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [browser, pages, rest]
     steps:
       - uses: actions/checkout@v4
 
@@ -52,5 +56,14 @@ jobs:
       - name: Census sources the gitignored gates read
         run: python3 scripts/build-coords.py --fetch
 
+      # Lets ci.sh skip steps that already passed on identical inputs.
+      - uses: actions/cache@v4
+        with:
+          path: .ci-cache
+          key: ci-cache-${{ matrix.shard }}-${{ github.run_id }}
+          restore-keys: ci-cache-${{ matrix.shard }}-
+
       - name: the site's own gates
+        env:
+          CI_SHARD: ${{ matrix.shard }}
         run: bash scripts/ci.sh
