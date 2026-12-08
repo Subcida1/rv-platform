@@ -81,11 +81,10 @@
   var sysChips = Array.prototype.slice.call(chipBox.querySelectorAll('.js-sys'));
   var allChip = chipBox.querySelector('.js-sys[data-system=""]');
 
-  /* WHICH LEAF CLASSES BELONG TO WHICH SIDE. A part with scope=motorhome or towable needs no list
-   * because the side itself is the answer; these are for the `specific` parts, which name the
-   * classes they fit and have to be matched against the class the reader picked. */
+  /* THE CLASSES ON EACH SIDE, for the scope=motorhome and scope=towable parts. A truck camper is on
+   * neither: it is carried, not towed, and has no engine. */
   var MOTORHOME_FITS = ['class-a', 'class-b', 'class-c'];
-  var TOWABLE_FITS = ['travel-trailer', 'fifth-wheel', 'pop-up', 'truck-camper'];
+  var TOWABLE_FITS = ['travel-trailer', 'fifth-wheel', 'pop-up'];
 
   /* STATE LIVES HERE, not read back off the DOM. The chips are toggles -- clicking the lit one
    * returns to All -- so "which is selected" is something this script owns rather than a value that
@@ -93,25 +92,17 @@
   var system = '';
   var rvPick = '';
 
-  /* A PART SURVIVES THE RV PICK unless its scope names a side the pick is not on.
-   *
-   * The three early `return true`s are the universal-parts rule at the top of this file. The third
-   * one covers a `specific` part with no fit list at all: the data has no class recorded for it, so
-   * there is nothing to hide it on, and a filter must not convert missing data into a claim. */
+  /* A PART SURVIVES THE RV PICK if it is universal (or nobody has checked it), if the pick is on the
+   * side its scope names, or if its fit list names that exact class. Matching "any class on the same
+   * side" is wrong: it put the ball coupler under Fifth wheel. */
   function fitsRv(el) {
     if (!rvPick) return true;
     var scope = el.getAttribute('data-scope') || 'unreviewed';
-    if (scope === 'all' || scope === 'unreviewed') return true;
+    if (scope === 'motorhome') return MOTORHOME_FITS.indexOf(rvPick) > -1;
+    if (scope === 'towable') return TOWABLE_FITS.indexOf(rvPick) > -1;
+    if (scope !== 'specific') return true;
     var fit = (el.getAttribute('data-fit') || '').split(/\s+/).filter(Boolean);
-    if (!fit.length) return true;
-    if (rvPick === 'class-a' || rvPick === 'class-b' || rvPick === 'class-c') {
-      return scope === 'motorhome' || fit.some(function (f) { return MOTORHOME_FITS.indexOf(f) > -1; });
-    }
-    if (rvPick === 'travel-trailer' || rvPick === 'fifth-wheel' ||
-        rvPick === 'pop-up' || rvPick === 'truck-camper') {
-      return scope === 'towable' || fit.some(function (f) { return TOWABLE_FITS.indexOf(f) > -1; });
-    }
-    return true;
+    return !fit.length || fit.indexOf(rvPick) > -1;
   }
 
   /* THE CHIP COUNTS ARE RECOMPUTED, NOT FROZEN. They are stamped at build time for the no-script

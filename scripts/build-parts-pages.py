@@ -54,6 +54,9 @@ TYPE_LABEL = {
     "skoolie": "Bus conversion",
 }
 
+# Running gear is on every RV except a truck camper, which rides on the truck's own.
+ALL_BUT_TRUCK_CAMPER = {"class-a", "class-b", "class-c", "travel-trailer", "fifth-wheel", "pop-up"}
+
 # AN OPTIONAL-FEATURE GATE READS AS PROSE, so the slug needs a phrase rather than a capitalised slug.
 # "Only if your RV has power cord reel" is not English. These are gates, not classes: a part with
 # `requires: ["garage"]` is not "a garage class RV", it is a part you only have if your RV has one.
@@ -222,7 +225,7 @@ def part_html(p):
               # Without it, searching "clamps" (a word from Hitch coupler's description) returned
               # nothing while the words sat on the page. Found by an independent review.
               esc(" ".join([p["n"]] + (p.get("aka") or "").split("|")
-                           + [p.get("does") or ""] + (p.get("types") or [])).lower()))]
+                           + [p.get("does") or ""] + [type_label(t) for t in p.get("fit") or []]).lower()))]
 
     # --- COLUMN 1: the name. The aliases ride directly under it, because a reader who searched
     # "ball coupler" and landed on "Hitch coupler" needs that match immediately, not after the
@@ -249,6 +252,8 @@ def part_html(p):
     if scope in ("motorhome", "towable"):
         out.append('<span class="note">%s only</span>'
                    % ("Motorhome" if scope == "motorhome" else "Towable"))
+    elif scope == "specific" and set(fit) == ALL_BUT_TRUCK_CAMPER:
+        out.append('<span class="note">Not on truck campers</span>')
     elif scope == "specific" and fit:
         # A NOTE, NOT A BUTTON (2026-11-14). These were <button class="chip js-part-fit"> and they
         # filtered, so a row carried bare controls that looked like tags. Ty, 2026-11-14: "the

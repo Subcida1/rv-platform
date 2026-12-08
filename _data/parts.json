@@ -150,7 +150,7 @@
           "id": "leveling-jacks-hydraulic",
           "n": "Leveling jacks (hydraulic)",
           "aka": "hydraulic levelers|HWH jacks|level-up system|jacks down light",
-          "does": "lift and level a motorhome on its own suspension",
+          "does": "powered jacks under the frame that lift and level the RV",
           "fails": [
             "won't retract",
             "jack down alarm",
@@ -179,7 +179,8 @@
           "scope": "specific",
           "fit": [
             "class-a",
-            "class-c"
+            "class-c",
+            "fifth-wheel"
           ],
           "requires": [
             "leveling-jacks"
@@ -483,8 +484,15 @@
               "url": "https://www.dextergroup.com/resources/information-center/resource-manuals"
             }
           ],
-          "scope": "all",
-          "fit": []
+          "scope": "specific",
+          "fit": [
+            "class-a",
+            "class-b",
+            "class-c",
+            "travel-trailer",
+            "fifth-wheel",
+            "pop-up"
+          ]
         },
         {
           "id": "leaf-springs-and-shackles",
@@ -580,8 +588,15 @@
             "rv_qualified": false
           },
           "makers": [],
-          "scope": "all",
-          "fit": []
+          "scope": "specific",
+          "fit": [
+            "class-a",
+            "class-b",
+            "class-c",
+            "travel-trailer",
+            "fifth-wheel",
+            "pop-up"
+          ]
         },
         {
           "id": "tires",
@@ -694,8 +709,15 @@
             "rv_qualified": false
           },
           "makers": [],
-          "scope": "all",
-          "fit": []
+          "scope": "specific",
+          "fit": [
+            "class-a",
+            "class-b",
+            "class-c",
+            "travel-trailer",
+            "fifth-wheel",
+            "pop-up"
+          ]
         },
         {
           "id": "spare-tire-and-carrier",
@@ -723,8 +745,15 @@
           ],
           "demand": null,
           "makers": [],
-          "scope": "all",
-          "fit": []
+          "scope": "specific",
+          "fit": [
+            "class-a",
+            "class-b",
+            "class-c",
+            "travel-trailer",
+            "fifth-wheel",
+            "pop-up"
+          ]
         },
         {
           "id": "fifth-wheel-landing-gear",
@@ -4953,8 +4982,15 @@
           ],
           "demand": null,
           "makers": [],
-          "scope": "all",
-          "fit": []
+          "scope": "specific",
+          "fit": [
+            "class-a",
+            "class-b",
+            "class-c",
+            "travel-trailer",
+            "fifth-wheel",
+            "pop-up"
+          ]
         },
         {
           "id": "bumper-and-rear-rack",

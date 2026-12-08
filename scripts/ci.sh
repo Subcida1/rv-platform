@@ -340,6 +340,7 @@ step "directory rendering"                     node scripts/test-directory.js
 step "every state page wires its own data"    node scripts/test-state-pages.js
 step "manuals"                                 python3 scripts/test-manuals.py
 step "parts hub"                               python3 scripts/test-parts.py
+step "parts RV filter"                         node scripts/test-parts-filter.js
 # Prose that explains itself instead of informing the reader. Ty, 2026-10-06, on two real
 # sentences from the tools index: "the content is trying to sell the reasoning, instead of
 # understanding the user is already there and there's nothing left to sell, just provide the

@@ -246,10 +246,17 @@
   "why": "Debris protection used on motorhomes and towables."
  },
  "tire-covers-and-wheel-covers": {
-  "scope": "all",
-  "fit": [],
+  "scope": "specific",
+  "fit": [
+   "class-a",
+   "class-b",
+   "class-c",
+   "travel-trailer",
+   "fifth-wheel",
+   "pop-up"
+  ],
   "requires": [],
-  "why": "Wheel dress and sun shade on any RV."
+  "why": "A truck camper has no axle or wheels of its own."
  },
  "bumper-and-rear-rack": {
   "scope": "all",
@@ -1061,12 +1068,13 @@
   "scope": "specific",
   "fit": [
    "class-a",
-   "class-c"
+   "class-c",
+   "fifth-wheel"
   ],
   "requires": [
    "leveling-jacks"
   ],
-  "why": "Lifts a motorhome; camper vans rarely have them."
+  "why": "Factory hydraulic leveling is fitted to motorhomes and fifth wheels."
  },
  "air-leveling": {
   "scope": "specific",
@@ -1142,10 +1150,17 @@
   "why": "Tells towed trailer brakes how hard to apply."
  },
  "axle": {
-  "scope": "all",
-  "fit": [],
+  "scope": "specific",
+  "fit": [
+   "class-a",
+   "class-b",
+   "class-c",
+   "travel-trailer",
+   "fifth-wheel",
+   "pop-up"
+  ],
   "requires": [],
-  "why": "Carries weight and holds wheels on every RV."
+  "why": "A truck camper has no axle or wheels of its own."
  },
  "leaf-springs-and-shackles": {
   "scope": "specific",
@@ -1168,10 +1183,17 @@
   "why": "Tongue only exists on a towed trailer."
  },
  "wheel-bearings": {
-  "scope": "all",
-  "fit": [],
+  "scope": "specific",
+  "fit": [
+   "class-a",
+   "class-b",
+   "class-c",
+   "travel-trailer",
+   "fifth-wheel",
+   "pop-up"
+  ],
   "requires": [],
-  "why": "Let wheels spin on any RV."
+  "why": "A truck camper has no axle or wheels of its own."
  },
  "tires": {
   "scope": "all",
@@ -1186,16 +1208,30 @@
   "why": "Warns of tire failure on any RV."
  },
  "lug-nuts-and-torque": {
-  "scope": "all",
-  "fit": [],
+  "scope": "specific",
+  "fit": [
+   "class-a",
+   "class-b",
+   "class-c",
+   "travel-trailer",
+   "fifth-wheel",
+   "pop-up"
+  ],
   "requires": [],
-  "why": "Clamp wheels to hubs on every RV."
+  "why": "A truck camper has no axle or wheels of its own."
  },
  "spare-tire-and-carrier": {
-  "scope": "all",
-  "fit": [],
+  "scope": "specific",
+  "fit": [
+   "class-a",
+   "class-b",
+   "class-c",
+   "travel-trailer",
+   "fifth-wheel",
+   "pop-up"
+  ],
   "requires": [],
-  "why": "Spare for the road on any RV."
+  "why": "A truck camper has no axle or wheels of its own."
  },
  "fifth-wheel-landing-gear": {
   "scope": "specific",
