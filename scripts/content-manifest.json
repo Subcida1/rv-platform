@@ -426,20 +426,20 @@
     "claims": "d001e7423ee174b8"
   },
   "guides/rv-12-volt-problems.html": {
-    "hash": "c25b22d8de17e277",
+    "hash": "3286e39a4f85d9fc",
     "status": "verified",
-    "verified_by": "2026-11-29: a sentence corrected, plus three related-links blurbs added. The corrected sentence is Progressive Dynamics' converter fault table. Read at source on 2026-11-29 in the PD9100/9200 manual, troubleshooting table problem 1: \"Unit has shutdown due to over voltage (Also see Item 4 below) (No over voltage protection for 230V units)\" and \"Converter will shut down if the input voltage exceeds 132 Volts\". The page had put the 132 volt shutdown on the 230 volt units, which is backwards. The file is published as PD9100-9200-10953E-owners-manual-english.pdf while the document's own header reads 110953F. Independent review by the Claude desktop lane (job hermes-20261129-120317) held the correction and flagged the revision label, which the document header settles; it could not fetch the sibling pages, so each new blurb was checked here against its own target page: four charge sources and the one meter, ten minute test (battery not charging), almost every number differing for a lithium bank (lithium page), and a charging path separate from the house bank (chassis page). Everything else on the page - prose, headings, tables, sources and existing links - is unchanged.",
-    "verified_at": "2026-11-29",
+    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": "_specs/rv-12-volt-problems.md",
     "spec_waived": false,
     "claims": "f82066e98fbddabb"
   },
   "guides/rv-air-conditioner-not-cooling.html": {
-    "hash": "717f766052bb66ef",
+    "hash": "4bef9c1b9de7d1b0",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -466,21 +466,24 @@
     "claims": "74f9b7b4567ac58a"
   },
   "guides/rv-battery-not-charging.html": {
-    "hash": "23aa0dcadf647af7",
+    "hash": "f4ff7a6475b95690",
     "status": "verified",
-    "verified_by": "Night 35 cycle-2, Claude's Q3 ruling: added the standard symptom router after the intro (5 rows, What you see | Most likely cause | Go to, all targets verified to existing h2 ids). No other copy changed.",
-    "verified_at": "2026-12-06",
+    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": "_specs/rv-battery-not-charging.md",
     "spec_waived": false,
     "claims": "f2c9a068f6c16e27"
   },
   "guides/rv-black-tank-clogged.html": {
-    "hash": "d76713581c8c290e",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "05b3c56d17121c46",
+    "status": "verified",
+    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
+    "verified_at": "2026-12-08",
+    "sources": [],
+    "spec": "_specs/rv-black-tank-clogged.md",
+    "spec_waived": false,
+    "claims": []
   },
   "guides/rv-black-tank-routine.html": {
     "hash": "ba3a04d0c343ce76",
@@ -520,10 +523,10 @@
     "claims": "823655868cc02382"
   },
   "guides/rv-converter-not-charging.html": {
-    "hash": "3d2bb27270e16683",
+    "hash": "a79dd2fea8efffca",
     "status": "verified",
-    "verified_by": "Night 35 cycle-2, Claude's Q3 ruling: added the standard symptom router after the intro (8 rows, What you see | Most likely cause | Go to, all targets verified to existing h2 ids). The old 'Start here: What your symptom means' H3-list was replaced by the router; its substance (the WFCO reverse-polarity detail, the Progressive Dynamics order and thermal shutdown, the drive-but-not-shore symptom) already lives in the 'What fails, and the order to check it' and 'Why 13.6 volts is not a fault' sections, so nothing was lost. No other copy changed.",
-    "verified_at": "2026-12-06",
+    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": "_specs/rv-converter-not-charging.md",
     "spec_waived": false,
@@ -604,10 +607,10 @@
     "claims": "029e24133bf31376"
   },
   "guides/rv-furnace-not-working.html": {
-    "hash": "878d1ed73ebb06f2",
+    "hash": "8621940d0a388792",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": "_specs/rv-furnace-not-working.md",
     "spec_waived": false,
@@ -745,10 +748,10 @@
     "claims": []
   },
   "guides/rv-propane-furnace-wont-light.html": {
-    "hash": "bcdfcc1a4a8d2069",
+    "hash": "7f64dc1de7e7992e",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -765,20 +768,20 @@
     "claims": []
   },
   "guides/rv-refrigerator-not-cooling.html": {
-    "hash": "416864e01f00d433",
+    "hash": "e748de542f8a5616",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": "_specs/rv-refrigerator-not-cooling.md",
     "spec_waived": false,
     "claims": "766d76473220c008"
   },
   "guides/rv-roof-leak-repair.html": {
-    "hash": "e798f086f80d1fcb",
+    "hash": "46eaec9e21dc2090",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": "_specs/rv-roof-leak-repair.md",
     "spec_waived": false,
@@ -805,10 +808,10 @@
     "claims": "c78a8031f12fba7c"
   },
   "guides/rv-slide-out-not-working.html": {
-    "hash": "c639cbf30f032bdb",
+    "hash": "26baeebb367bad46",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": "_specs/rv-slide-out-not-working.md",
     "spec_waived": false,
@@ -922,10 +925,10 @@
     "claims": []
   },
   "guides/rv-water-heater-not-heating.html": {
-    "hash": "2b9586d602414550",
+    "hash": "4b8e19ee662fff0e",
     "status": "verified",
-    "verified_by": "muse 5-error pass 2026-12-02: the reset paragraph claimed 'most units have a small reset button, often red, under the exterior access panel'. The Atwood service manual (read live) moved the thermostat/ECO in 2003 so newer Atwoods reset via the inside switch, not a panel button, and red is a Suburban grommet idiom. Paragraph now separates the two architectures; the 180/170/190 and 110F figures were already correct and stand.",
-    "verified_at": "2026-12-01",
+    "verified_by": "answer-first rewrite 2026-12-08, fact-checked by a second model (Opus); link added, sentence order",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
     "spec_waived": false,
@@ -939,10 +942,10 @@
     "sources": []
   },
   "guides/rv-water-pump-wont-prime.html": {
-    "hash": "98040aaa5b2a66a4",
+    "hash": "3de056f57ae8a9bc",
     "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,

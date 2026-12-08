@@ -47,79 +47,82 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <div class="wrap page-intro w-820">
  <a href="/guides/" class="btn btn-ghost back">← All guides</a>
     <h1>RV refrigerator not cooling: The complete troubleshooting guide</h1>
- <p class="lede">An RV fridge is not a house fridge. An absorption unit runs on heat, from propane or an electric element, and it behaves differently the moment the RV is tilted, the back of the unit is starved of air, or the day is hot. A 12-volt compressor unit works like the fridge at home and does not care about level. The two types fail in different ways, and knowing which one you have decides what you check first.</p>
+ <p class="lede">For an RV refrigerator not cooling on an absorption unit, level the RV first. On a 12-volt compressor fridge, check battery voltage under load.</p>
  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 8, 2026.</p>
  </div>
 
  <div class="sec prose">
  <div class="wrap narrow">
- <div class="callout"><b>Stop here if you smell ammonia or see yellow staining.</b> Either one means the sealed cooling unit has lost its charge, and a leaking absorption unit is a fire risk rather than a repair job. Turn the fridge off, shut the gas off at the tank, and have it inspected before you trust it again. Neither mode is safe to keep running, because the flame and the electric element heat the same boiler, and a boiler with no charge left in it is what overheats. No amount of leveling or vent clearing brings a leaked charge back.</div>
-<p><b>If the furnace stopped at the same time,</b> the fridge is probably not the fault. See <a href="guides/rv-two-appliances-stopped">Two appliances stopped at once</a>, because both need 12 volts for their control boards even while running on propane.</p>
+ <nav class="fix-pick" aria-label="What are you seeing?"><p><b>What are you seeing?</b></p>
+ <a href="/guides/rv-refrigerator-not-cooling#the-free-checks-for-an-rv-fridge-that-is-not-cooling">Not cooling or not cold enough</a>
+ <a href="/guides/rv-refrigerator-not-cooling#confirm-the-heat-source-is-actually-firing">Fails on propane or on electric</a>
+ <a href="/guides/rv-refrigerator-not-cooling#the-expensive-failure-the-ammonia-cooling-unit">Ammonia smell, yellow stain or hot boiler</a>
+ <a href="/guides/rv-refrigerator-not-cooling#s-12-volt-compressor-refrigerators-the-modern-alternative">12-volt compressor fridge</a>
+ <a href="/guides/rv-refrigerator-not-cooling#rv-fridge-power-draw-why-the-mode-matters">Draining the battery</a>
+ </nav>
 
+ <div class="callout"><b>Stop here if you smell ammonia or see yellow staining.</b> The sealed cooling unit has lost its charge, and a leaking absorption unit is a fire risk. Turn the fridge off, shut the gas off at the tank, and have it inspected before you trust it again. Do not run it on gas or electric: both heat the same boiler, and an empty boiler overheats.</div>
+ <p><b>If the furnace stopped at the same time,</b> the fridge is probably not the fault. Both need 12 volts for their control boards, even on propane. See <a href="guides/rv-two-appliances-stopped">Two appliances stopped at once</a>.</p>
 
- <div class="callout"><b>The short version:</b> first, which fridge do you have? An absorption unit runs on heat, so it must be level: level the RV, clear the rear vents, check the door seal, and confirm the burner or element is actually firing. A 12-volt compressor runs on the battery and does not care about level: check the battery voltage under load, not at rest. On an absorption unit, if the boiler at the back runs hot while the inside never cools, the charge is likely gone, and that is the expensive failure.</div>
-
- <h2 id="first-identify-your-rv-refrigerator-type">First, identify your RV refrigerator type</h2>
- <div class="card">
- <p>The door tag or the model number on the frame settles it, and so does the back of the unit. An absorption fridge has a visible rear vent on the outside wall and a sealed cooling unit behind it with no compressor. A 12-volt compressor fridge has a compressor, like the fridge at home, and no rear vent requirement. If you cannot tell, assume absorption first and work through the checks for it.</p>
- <h3 id="absorption-refrigerators-the-rv-classic">Absorption refrigerators: The RV classic</h3>
+ <h2 id="first-identify-your-rv-refrigerator-type">Which fridge do you have?</h2>
+ <p>Check the door tag or the model number on the frame. If you cannot tell, assume absorption first.</p>
+ <h3 id="absorption-refrigerators-the-rv-classic">Absorption</h3>
+ <p>Has a rear vent on the outside wall and no compressor. Runs on propane or 120-volt power (some models also 12-volt while driving). Must be level and well ventilated. Use the checks below.</p>
  <figure class="inline">
  <img src="assets/img/rv-absorption-fridge-interior.jpg?v=810fc859" alt="An open RV absorption refrigerator showing the interior shelves and control panel" loading="lazy" class="wide">
  <figcaption>An absorption RV refrigerator with the door open, showing the interior layout and control panel. Image credit: nicolas.boullosa, Flickr, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>.</figcaption>
  </figure>
- <p>The absorption fridge uses a sealed ammonia and water solution and a flame or heating element to drive a cycle with no moving parts in the cooling unit itself. It runs on propane, on 120-volt shore power, and on some models 12-volt while driving. It must be level, needs good rear ventilation, and it is the type in the recall history.</p>
- <h3 id="s-12-volt-compressor-refrigerators-the-modern-alternative">12-volt compressor refrigerators: The modern alternative</h3>
- <p>A compressor unit pumps refrigerant mechanically, like the kitchen fridge, and runs on the house battery through a 12-volt DC supply. It does not care about level, does not need the same venting, and its most common failure is electrical: a low or sagging battery voltage that stops the compressor. Many owners moving toward boondocking install these to replace an aging absorption unit.</p>
- <p>The troubleshooting and the power demand are different for each type, so identifying yours decides which set of checks applies.</p>
- </div>
+ <h3 id="s-12-volt-compressor-refrigerators-the-modern-alternative">12-volt compressor</h3>
+ <p>Works like a house fridge, off the house battery. Level barely matters and it has no rear vent requirement. The most common failure is low or sagging voltage: check the battery under load, not just at rest.</p>
 
- <h2 id="why-an-absorption-rv-fridge-must-stay-level">Why an absorption RV fridge must stay level</h2>
- <div class="card">
- <p>An absorption fridge works by gravity. The ammonia solution flows downhill through the loop, and the burner heat drives the cycle. Park the RV noticeably tilted, and the flow stalls, which does two things: the fridge stops cooling properly, and the heat keeps pouring into a system that can no longer circulate it. If the RV is allowed to run that way repeatedly, the repeated overheating destroys the cooling unit from the inside out.</p>
- <p>This is the safety angle that matters. Norcold publishes the working limit in its own manuals: an absorption unit is built to run within 3 degrees off level side to side and 6 degrees front to back, and past that the cooling system can be damaged. Dometic's instruction is to park the vehicle level whenever the fridge is running. The <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">National Highway Traffic Safety Administration</a> recalls on Dometic refrigerators trace fires back to cooling units that developed a fatigue crack in the boiler tube, releasing pressurized coolant solution. Norcold's recall is a different fault: those units already had a high-temperature sensor, and the campaign replaced it with a faster-response one. Dometic's recall covers two-door units built from April 1997 through September 2006, and Norcold's covers the 1200, 1201, 1210 and 1211 models built through October 2010, by serial number. They are two separate faults. The recall documents attribute the cracked boiler tubes to fatigue, not to leveling. What the makers' manuals say about leveling is a different warning: run an absorption unit outside its limits and the cooling unit is damaged, and the Norcold owner's manual lists the vehicle being level among the checks for its cooling-unit fault code. Keeping the fridge level is how you protect the cooling unit, and the recall remedy is what protects you once a boiler tube has cracked.</p>
- <p><b>Check your model against the recalls.</b> Find the exact brand and model number, usually on a tag inside the fridge door or on the frame, and search it against the current NHTSA recall list. Norcold's remedy for the 1200 series is a retrofit kit, part number 634737, fitted to the cooling unit. If your unit is on a recall list and was never reworked, that is the first thing to resolve, before any troubleshooting.</p>
- </div>
+ <h2 id="the-free-checks-for-an-rv-fridge-that-is-not-cooling">Free checks for an absorption fridge</h2>
+ <ol class="fix-steps">
+ <li id="level-the-rv"><b>Level the RV.</b> Norcold's limit is 3 degrees side to side and 6 degrees front to back. Then wait: Norcold says to cool eight hours before loading food. Dometic says the freezer should be cold in about an hour and the food compartment takes several.</li>
+ <li id="clear-the-rear-vents-and-the-cooling-fins"><b>Clear the rear vents and fins.</b> Vacuum dust and remove leaves and insect nests from the roof and wall vents. Debris near the burner is also a fire hazard.</li>
+ <li id="check-the-door-seal"><b>Check the door seal.</b> A bill shut in the door should hold when tugged, all the way around. Clean the gasket, and replace it if crushed or torn. Make sure the door latches.</li>
+ <li id="over-packed-or-door-left-open"><b>Unpack it a bit.</b> Leave room between items for air to circulate.</li>
+ <li id="the-thermistor-and-thermostat"><b>Check the thermostat setting and thermistor.</b> Some units just need turning up. A thermistor slipped off its fin makes the fridge run continuously and possibly freeze, so reposition it. Test a suspect one with a multimeter.</li>
+ <li id="defrost-when-the-frost-gets-thick"><b>Defrost heavy frost.</b> Dometic says defrost at about 3 mm. Fast frosting points to the door seal (Norcold). Use the <a href="/guides/rv-refrigerator-not-cooling#how-to-defrost">slow method</a>.</li>
+ <li id="high-ambient-heat"><b>Shade the RV on hot days.</b> Dometic rates its RM 85xx family for 10 to 32 &deg;C (about 50 to 90 &deg;F) and recommends an extra rear fan above that. Check your model's figure. Dometic also lists a sunlit window or closed-up RV in the sun, and says dial levels are not actual temperatures.</li>
+ </ol>
 
- <h2 id="the-free-checks-for-an-rv-fridge-that-is-not-cooling">The free checks for an RV fridge that is not cooling</h2>
- <div class="card">
- <h3 id="level-the-rv">Level the RV</h3>
- <p>For an absorption unit, leveling is not optional. Level side to side and front to back with the blocks or stabilizers, then give it hours, not minutes: Norcold's manuals say to let the unit cool for eight hours before loading food, and Dometic's say the freezer compartment should be cold about an hour after switching on while the food compartment takes several hours. For a compressor unit, leveling barely matters, though an extreme tilt is still bad for any RV's operation.</p>
- </div>
- <div class="card">
- <h3 id="clear-the-rear-vents-and-the-cooling-fins">Clear the rear vents and the cooling fins</h3>
- <p>The back of the fridge rejects heat through the roof and wall vents. If either is blocked by debris, or the fins are packed with dust, the unit cannot shed heat and never gets cold. Vacuum the fins and clear the outside vents of leaves, insect nests, and anything else that found its way in. Some of that debris is also a fire hazard if it collects near the burner.</p>
- </div>
- <div class="card">
- <h3 id="check-the-door-seal">Check the door seal</h3>
- <p>A weak seal lets warm air in continuously and makes the unit run harder than it should. The dollar-bill test works: close the door on a bill, tug it, it should hold, all the way around. Clean the gasket, and replace it if a corner is crushed or torn.</p>
- </div>
- <div class="card">
- <h3 id="defrost-when-the-frost-gets-thick">Defrost when the frost gets thick</h3>
- <p>Frost on the cooling fins is normal. They run below freezing, and the humidity always present in the air freezes onto them, which is why Norcold's manual says the fins "will naturally form frost from humidity". What is not normal is letting it build: <b>"Excess frost decreases the cooling performance of the refrigerator."</b> Dometic gives the number: when the layer reaches about 3 mm, a little over a tenth of an inch, the unit should be defrosted. Norcold ties excess frost to the door seal as well, because a door that does not seal correctly collects it, so a fridge that frosts up fast is telling you to check the gasket above.</p>
+ <h2 id="confirm-the-heat-source-is-actually-firing">Is the heat source working?</h2>
+ <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
+<b>Gas and heat.</b> Shut the gas off and put out any open flame before working at the burner. Never keep cycling a burner that will not light. Norcold warns that holding ignition past 30 seconds with no flame lets gas collect: "This could cause a fire or explosion and result in dangerous personal injury or death". So wait at least five minutes between attempts and stop after two or three. A flame that keeps sooting is incomplete combustion (see the <a href="guides/rv-furnace-carbon-monoxide">carbon monoxide guide</a>): stop using gas and have the burner serviced by a qualified technician. Never test the element or boiler by hand. Use an infrared thermometer or a meter.</div>
+ <ol class="fix-steps">
+ <li><b>On propane, listen and look.</b> You want a soft steady hiss and a steady blue flame at the lower vent. Yellow or flickering means the burner or orifice needs attention. The makers list orifice cleaning as technician work.</li>
+ <li><b>On electric, check for heat at the boiler.</b> If it stays cold, suspect the element. Dometic's fault table names a defective heating element for no cooling on 12-volt or mains.</li>
+ <li><b>Works on propane but not electric?</b> The fault is the electric element or its 120-volt supply, not the cooling unit.</li>
+ </ol>
+
+ <h2 id="the-expensive-failure-the-ammonia-cooling-unit">Is the ammonia cooling unit gone?</h2>
+ <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
+<b>The boiler can burn you and stays hot after switch-off.</b> Use an infrared thermometer and keep clear of the flue and boiler. If you smell ammonia or see yellow staining, switch off and shut the gas off at the tank rather than investigating by hand.</div>
+ <ol class="fix-steps">
+ <li><b>Look and smell.</b> Yellow sodium chromate residue or a sharp ammonia smell means the cooling unit has failed.</li>
+ <li><b>Run it several hours, then read the back.</b> The boiler (low, at the burner or element) should be hot, the absorber above it warm, and the evaporator inside the food compartment cold. Hot boiler with a box that never cools means the charge is likely gone.</li>
+ <li><b>Replace the cooling unit.</b> It is sealed with no serviceable parts, and this is the biggest bill the fridge can hand you. Do not run a leaking one.</li>
+ </ol>
+
+ <h2 id="why-an-absorption-rv-fridge-must-stay-level">Check recalls, and keep it level</h2>
+ <p>Find the model number (inside the door or on the frame) and search the <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA recall list</a>. If your unit is listed and was never reworked, fix that before any troubleshooting.</p>
+ <ul>
+ <li><b>Dometic:</b> two-door units built April 1997 through September 2006. Fatigue cracks in the boiler tube released pressurized coolant solution and led to fires.</li>
+ <li><b>Norcold:</b> 1200, 1201, 1210 and 1211 models built through October 2010, by serial number. A separate fault: the remedy swaps the high-temperature sensor for a faster one, in retrofit kit 634737.</li>
+ </ul>
+ <p>The recalls blame fatigue, not leveling. Leveling matters for a different reason: tilt stalls the gravity-fed ammonia flow while heat keeps pouring in, and repeated overheating destroys the cooling unit. Dometic says to park level whenever the fridge is running. Norcold's manual lists level among the checks for its cooling-unit fault code.</p>
+
+ <details class="fix-more">
+ <summary><h2 id="how-to-defrost">How to defrost</h2></summary>
+ <p>Some frost is normal, but excess cuts cooling. Shut the unit off, set pans of warm (not hot) water in the compartments, lay dry towels, and let the frost come off on its own. Norcold says no hot water, hair dryer or other high-temperature device. Dometic says never force the ice off or speed it with heat. Heat can warp or melt the liner.</p>
  <figure class="inline">
  <img src="assets/img/rv-fridge-frost.jpg?v=12e2c910" alt="Heavy frost built up on an RV refrigerator's evaporator fins" loading="lazy" class="wide">
  <figcaption>Frost built up on the evaporator fins. A layer is normal; the makers say to clear it before it gets thick, because it costs cooling.</figcaption>
  </figure>
- <p>Both makers are specific about how not to hurry it. Norcold: <b>"Do not use pans of HOT water, a hair dryer, or any other high temperature devices to defrost the refrigerator."</b> Dometic: <b>"The layer of ice must never be removed forcibly, nor may defrosting be accelerated using a heat source!"</b> The reason is the liner, which high temperatures can warp or melt. The makers' method is the slow one: shut the unit off, put pans of WARM water in the compartments, lay dry towels to catch the melt, and let the frost come off on its own. In a full-time coach a fridge down for the afternoon is a real cost, which is what makes the shortcut tempting; the caution is about the liner, though, and a warped liner is a bigger repair than a slow afternoon.</p>
- </div>
- <div class="card">
- <h3 id="confirm-the-heat-source-is-actually-firing">Confirm the heat source is actually firing</h3>
- <p>On propane, you should hear a steady soft hiss at the burner and see a steady blue flame through the lower vent. A yellow or flickering flame means the burner or the orifice needs attention, and the makers' manuals list cleaning the burner orifice as service work rather than owner work, so it goes to a qualified technician. On electric, the element at the back of the unit should be warm once it is running; if the boiler stays cold on a mode that should be heating it, the element is the suspect, and Dometic's own fault table points at a defective heating element for a unit that will not cool on 12-volt or mains power. On a compressor unit, check the battery voltage under load, because a battery that reads fine at rest but sags when the compressor starts is the first thing to rule out.</p>
- <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>Two hazards on one fridge: gas, and heat.</b> On propane, shut the gas off and extinguish any open flame before you work at the burner, and never keep cycling a burner that will not light. Norcold's warning is that holding the ignition past 30 seconds with no flame lets gas collect in the burner area: <b>"This could cause a fire or explosion and result in dangerous personal injury or death"</b>. So it is five minutes between attempts and a stop after two or three. A flame that keeps sooting is incomplete combustion, the same class the <a href="guides/rv-furnace-carbon-monoxide">carbon monoxide guide</a> covers: clear the burner, and if the flame still soots, stop using the gas side and have it serviced. On electric, never test the element with your hand: the boiler runs hot and stays hot, so check it with an infrared thermometer or a meter, not by touch.</div>
- </div>
-
- <h2 id="the-expensive-failure-the-ammonia-cooling-unit">The expensive failure: The ammonia cooling unit</h2>
- <div class="card">
- <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>An absorption boiler runs hot enough to burn you and stays hot after the unit is switched off.</b> Read the back of the unit with an infrared thermometer rather than your hand, and keep clear of the flue and the boiler itself. If you smell ammonia or see yellow staining, switch the unit off and shut the gas off at the tank rather than investigating by hand.</div>
- <p>Run the fridge for several hours, then check the back of the unit, but not with your hand. An absorption boiler runs hot enough to burn you and stays hot after the unit is switched off, so read it with an infrared thermometer rather than by touch, and keep hands clear of the flue and the boiler itself. The <b>boiler</b>, low on the back where the burner or the element applies heat, should be hot, and the <b>absorber</b> above it should be warm. The <b>evaporator</b>, inside behind the rear wall of the food compartment, should be cold. If the boiler runs hot but the compartments never cool, the ammonia charge is likely gone.</p>
- <p>A cracked or leaking cooling unit loses its ammonia, and no amount of leveling or vent clearing fixes it. The signs are the yellow sodium chromate residue that appears where the solution has leaked, or the sharp smell of ammonia near the unit. Either one means the cooling unit has failed, and a cooling unit is a sealed assembly with no serviceable parts inside, so it is replaced as a unit rather than repaired. That is the biggest bill this fridge can hand you. Do not leave a leaking absorption unit running; a leak is what turns a cooling unit failure into a fire.</p>
- </div>
-
- <h2 id="rv-fridge-power-draw-why-the-mode-matters">RV fridge power draw: Why the mode matters</h2>
- <div class="card">
- <p>If your fridge cools but you are fighting your battery bank, the mode it runs in is the whole story. The three modes of an absorption fridge are not equal, and neither is an absorption fridge against a compressor fridge.</p>
+ </details>
+ <details class="fix-more">
+ <summary><h2 id="rv-fridge-power-draw-why-the-mode-matters">Power draw by mode</h2></summary>
+ <p>If an absorption fridge is draining the house battery, switch it to propane or shore power. A bigger battery is not the fix.</p>
  <div class="table-scroll">
  <table class="man-table">
   <thead><tr><th>Mode</th><th>Draw while running</th><th>Over 24 hours</th><th>Use it when</th><th>The verdict</th></tr></thead>
@@ -131,29 +134,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   </tbody>
  </table>
  </div>
- <p>The running draw and the 24-hour figure can look like they disagree, and the difference between them is the duty cycle. A compressor unit rated at 5.6 amps does not draw 134 amp-hours a day, because the compressor runs part of the time and rests the rest. The daily figure is the running draw multiplied by the hours it actually runs, and how much it runs is set by the ambient temperature and how often the door opens, which is why the makers publish the running current rather than a daily total. The absorption element on shore power works the same way: a 135-watt element consuming 2.4 kilowatt-hours a day at 25 °C is running about three quarters of the time.</p>
- <p>Against the absorption unit it usually replaces, a 2.8 cubic foot Dometic compressor fridge is rated at 5.6 amps on 12 volts, about 67 watts while the compressor runs, against a 130-watt 12-volt element in a mid-size absorption unit, which is the element an absorption fridge draws on when it is running off the battery. The compressor is a smaller load, and it rests between cycles.</p>
- <p>If your fridge is an absorption unit and keeps draining the house battery, the fix is not a bigger battery, it is switching the fridge to propane or shore power, whichever fits where you are parked.</p>
- </div>
-
- <h2 id="the-other-suspects-in-order">The other suspects, in order</h2>
- <div class="card">
- <h3 id="the-thermistor-and-thermostat">The thermistor and thermostat</h3>
- <p>The thermistor is the sensor that tells the cooling unit how hard to run. A thermistor that has slipped off its fin is a classic fault, and the fix is to reposition it. Off the fin it reads the air in the cabinet rather than the plate, and that air is warmer than the evaporator, so the board calls for more cooling and the box runs continuously and can freeze. A faulty thermistor can be tested with a multimeter and replaced cheaply. On some units, the thermostat simply needs to be turned up before anything else.</p>
- </div>
- <div class="card">
- <h3 id="high-ambient-heat">High ambient heat</h3>
- <p>Absorption fridges are rated for a temperature band, and a hot day can push past it. In the manual for the RM 85xx family, Dometic rates the unit to hold its cooling performance between 10 and 32 °C, about 50 to 90 °F, and recommends an extra fan on the back when the ambient stays above 32 °C. That range is that family's, so check your own model's manual for its figure. Direct sun makes it worse: a fridge built in behind a sunlit window, or a closed-up RV parked in the sun, is on Dometic's own list of conditions where the unit will not hold perishable temperatures. Shade the RV and clear the vents. Do not judge the fridge by the thermostat number either, because Dometic's manuals say the temperature levels do not relate to absolute temperature values, so a box that reads warmer than the dial on a hot afternoon is not proof of a fault.</p>
- </div>
- <div class="card">
- <h3 id="over-packed-or-door-left-open">Over-packed or door left open</h3>
- <p>A packed fridge blocks the internal airflow that carries the cold around the box. Airflow inside matters as much as outside, so leave room between items for air to circulate, and check that the door is actually latching, not just swinging shut.</p>
- </div>
-
- <div class="card tint">
- <h3 id="the-rule-that-saves-most-owners" class="sm">The rule that saves most owners</h3>
- <p>Most "my RV fridge is not cooling" cases begin as a leveling, ventilation, seal, or burner problem, and those are afternoon jobs. The lost ammonia charge is the one failure that no amount of work brings back, so rule it out first. Keep the RV level, keep the back clear, and check the model against the recalls, and you have dealt with the common causes while ruling out the dangerous one.</p>
- </div>
+ <p>A compressor's daily total depends on how long it runs, which changes with air temperature and door openings.</p>
+ <p>Swapping a failed absorption unit for a compressor fridge suits off-grid owners with the battery or solar to feed it. The trade is cost, and installation often needs a heavier 12-volt wire run from the battery.</p>
+ </details>
 
  <h2 id="related-guides">Related guides</h2>
  <div class="card">
@@ -165,11 +148,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  </div>
 
 
- <details class="faq"><summary>Why does my RV refrigerator need to be level but my house fridge does not?</summary><p>An absorption RV fridge works on gravity, the ammonia solution flows downhill around a closed loop that the burner heat drives. Tilt the RV and the flow stalls, so the unit stops cooling and the heat keeps building. A compressor fridge pumps refrigerant mechanically and does not care about level.</p></details>
- <details class="faq"><summary>Is an RV absorption refrigerator a fire hazard?</summary><p>Operating one off-level for long periods damages the cooling unit, and continuing to run one with a leaking cooling unit is what turns a failure into a fire. The NHTSA recalls on Dometic units traced fires to boiler tube cracks releasing coolant solution, and attribute those cracks to fatigue rather than to leveling. This is why the safety steps matter: keep it level, check your model against the recalls, and shut the unit down if you smell ammonia or see yellow residue at the back.</p></details>
- <details class="faq"><summary>My RV fridge cools on propane but not electric. What does that mean?</summary><p>The heat source is the difference. On propane the burner heats the boiler; on electric a heating element warms the same boiler. If propane works but electric does not, the electric element or its 120-volt supply is the fault, not the cooling unit.</p></details>
- <details class="faq"><summary>Why does my RV fridge drain the house battery so fast?</summary><p>Check the mode. An absorption fridge on 12-volt draws about 11 amps, because its 12-volt element is rated around 130 watts, and it can take a 100 amp-hour battery down to half charge in about four and a half hours; it is meant only for driving. On propane it draws nothing beyond the control board. A compressor fridge draws 5 to 6 amps while the compressor runs, and its daily total is that draw times the hours it actually runs. That is what makes a compressor fridge the choice for an RV with a big battery bank or solar to feed it; propane is still the mode that draws nothing at all from the battery.</p></details>
- <details class="faq"><summary>Should I replace my RV absorption fridge with a compressor fridge?</summary><p>Many owners do, especially full-timers and boondockers, because a 12-volt compressor unit is a smaller electrical load than an absorption element and does not care about level. Dometic rates a 2.8 cubic foot compressor unit at 5.6 amps on 12 volts, about 67 watts while it runs, against a 130-watt 12-volt element in a mid-size absorption unit. The trade is cost, and the installation often needs a heavier 12-volt wire run from the battery. It is the right upgrade when the old absorption cooling unit is the failure and you live off-grid.</p></details>
 
  <div class="card srcs">
  <h3 id="sources">Sources</h3>

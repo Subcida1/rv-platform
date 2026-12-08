@@ -46,78 +46,64 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="wrap page-intro w-820">
 <a href="/guides/" class="btn btn-ghost back">&#8592; All guides</a>
 <h1>RV water pump won't prime: The order to check things</h1>
-<p class="lede">A water pump that runs but moves no water is usually a working pump pulling air rather than water, or pulling through an inlet that cannot supply it. Across the four makers who publish a troubleshooting list, the same few causes keep coming back, though the four lists are not identical, and none of them is a dead pump. Here is the order to work through, and what each maker actually specifies.</p>
+<p class="lede">If your RV water pump won't prime, check the valve positions first: a fill or winterizing valve left in the wrong position can stop a good pump.</p>
 <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 8, 2026.</p>
 </div>
 
 <div class="sec prose">
 <div class="wrap narrow">
 
-<div class="callout"><b>The short version:</b> check the valve position first, then whether water will <b>free flow</b> from the tank, then the strainer, then the suction side for air. Every maker puts <b>a leak on the suction side</b> at or near the top of their own no-prime list. A pump that runs is generally a pump that works, so resist replacing it until the inlet has been proven.</div>
+<nav class="fix-pick" aria-label="What are you seeing?"><p><b>What are you seeing?</b></p>
+<a href="/guides/rv-water-pump-wont-prime#the-order-to-check-and-why-it-is-this-order">Pump runs but no water</a>
+<a href="/guides/rv-water-pump-wont-prime#two-different-faults-that-get-called-the-same-thing">Pump cycles with no tap open</a>
+<a href="/guides/rv-water-pump-wont-prime#wont-shut-off">Pump will not shut off</a>
+</nav>
 
-<h2 id="what-won-t-prime-means">What "won't prime" means</h2>
-<p>These are demand pumps. They start when a tap opens and stop when pressure builds, and the makers rate them to lift water from a tank a stated distance below. When one runs and produces nothing, the pump is almost always doing its job against a supply it cannot draw from.</p>
-<p>SHURflo lists the symptom this page is about as two separate entries in their troubleshooting matrix: <b>"Pump Loses Prime"</b> and <b>"Pump Will Not Prime"</b>. Their documented causes across those rows include "Inlet Air Leak", "Kinked Inlet Hose", "Clogged Tank Outlet", "Clogged Tank Stainer", "Small I.D. Hose at Pump Inlet", "Collapsing/Non-Vacuum-Rated Hose", "Pump Too Far From Tank", "Dirt/Worn Check Valve", "Cracked Strainer", "Loose Pump Fittings" and "Low Voltage".</p>
-<p>Read that list once more, because only one entry on it is the pump itself.</p>
+<div class="callout"><b>Before you put a tool on it:</b> disconnect power (Flojet). The pump gets hot: SHURflo's industrial series manual says the motor surface may exceed 250&deg; F [120&deg; C], Aquatec says exterior surfaces may exceed 150&deg;F after 15 minutes, and REMCO says to disconnect power and wait 30 minutes before touching the pump. On city water, shut the supply off before working on the inlet side: Aquatec says its pump passes inlet pressure through even with the motor off.</div>
 
-<h2 id="the-order-to-check-and-why-it-is-this-order">The order to check, and why it is this order</h2>
-<p>The sequence runs from the cheapest and most likely to the most expensive and least likely, and it follows what the makers themselves list first.</p>
+<h2 id="the-order-to-check-and-why-it-is-this-order">Pump runs but no water</h2>
+<p>The pump is usually pulling air, or its inlet cannot supply it. Work down the list, cheapest and most likely first.</p>
+<ol class="fix-steps">
+<li><b>Check the valve positions.</b> Look at the city water and tank fill selector valve (SHURflo lists a bad one as a cause of low flow, and has a separate "Tank Fills on City Water" symptom). If you have a winterizing kit, close the valve that draws from the antifreeze jug. Left open, the pump draws air.</li>
+<li><b>Test free flow from the tank.</b> Close the tank outlet before you break the joint, then open it with a bucket under it. A full tank above an open inlet will empty onto the floor. REMCO says water should free flow at 2 GPM minimum. If it trickles, the restriction is upstream and no pump will fix it.</li>
+<li><b>Check the strainer.</b> Clear debris, then look for a cracked or unseated bowl. A crack passes air.</li>
+<li><b>Hunt for a suction-side air leak.</b> Check every fitting from the tank to the pump, including the tank end, and the valves on the inlet side. The leak draws air while the pump runs, but with the pump off and a full tank above it, a bad joint can weep. Look for a damp fitting.</li>
+<li><b>Check the inlet hose.</b> Look for kinks. SHURflo requires at least 1/2" [13mm] inner diameter and says smaller causes cavitation, high back pressure, low flow and noise. Flojet specifies 1/2" flexible hose, preferably braided or reinforced. The hose must be vacuum-rated (SHURflo says garden hose may collapse). SHURflo also says not to connect the pump ports or strainer to plastic or rigid pipe: pump motion can loosen or crack parts.</li>
+<li><b>Check the height and distance to the tank.</b> Compare with <a href="manuals/">your own manual</a> (<a href="/guides/rv-water-pump-wont-prime#suction-lift">limits by model</a>). Above the documented limit, no amount of bleeding will fix it.</li>
+<li><b>Bleed trapped air.</b> Open a cold tap. If the <a href="guides/rv-water-heater-not-heating">water heater</a> was drained for winter, make sure it has refilled. SHURflo names air in the water heater and pump head. Flojet says the discharge line must be open to let air escape (Duplex II), and its Triplex start-up is: fill the tank, open all faucets, switch the pump on. Aquatec says its pumps prime only with all pressure relieved from the outlet port.</li>
+<li><b>Measure voltage at the pump while it runs,</b> not at the battery. REMCO says at least 11 volts on a full battery or running generator (3200 series: 10.8 to 14.5 operational, 12.0 to 13.6 optimal). Aquatec rates performance at about 11 VDC at the pump. SHURflo checks for proper voltage (&plusmn;10%).</li>
+<li><b>Check the check valves.</b> Look for debris or a jammed valve. SHURflo also asks whether the rubber has swollen, which can stop a valve sealing with no debris at all.</li>
+<li><b>Only now suspect the pump head.</b> Look for a punctured diaphragm (the pump leaks), a cracked housing or loose pump screws. Replace the pump only once the inlet has been proven: a new pump on a bad inlet behaves like the old one.</li>
+</ol>
+<p><b>Do not force water or air into the system to make it prime.</b> Compressed air can burst a tank or blow a line off a fitting. Maximum inlet pressure is 30 PSI in SHURflo's industrial series manual and for Flojet Duplex II and 60 PSI for Aquatec. REMCO says never subject the pump to more than 90 PSI.</p>
 
-<h3 id="one-the-valve-position-before-anything-else">One: The valve position, before anything else</h3>
-<p>This is the one owners skip, and SHURflo documents it explicitly. Their troubleshooting matrix names <b>"Bad City Water/Tank Fill 3-way Valve"</b> as a cause of low flow, and carries a separate symptom row headed <b>"Tank Fills on City Water"</b>. A selector valve left in the wrong position, or a fill valve that no longer seats, breaks the prime path without anything being broken.</p>
-<p>If your RV has a winterizing kit, the same logic applies and it is the more common version. (For the wet-interior problem that follows a cold trip, see <a href="guides/rv-condensation-inside">condensation inside an RV</a>.) The valve that lets the pump draw from an antifreeze jug, left open, makes the pump draw air. Check both before touching a tool.</p>
+<h2 id="two-different-faults-that-get-called-the-same-thing">Pump cycles with no tap open</h2>
+<p>This is a different fault from not priming.</p>
+<ol class="fix-steps">
+<li><b>Look for a leak on the pressure side.</b> SHURflo says to check output plumbing for leaks and inspect for leaky valves or toilet. REMCO also lists an outlet-side leak.</li>
+<li><b>Check for restricted or undersized delivery lines.</b> That is how Flojet frames it.</li>
+</ol>
 
-<h3 id="two-will-water-free-flow-from-the-tank">Two: Will water free flow from the tank</h3>
-<p>REMCO publishes an actual number rather than a principle: when diagnosing a pump that does not prime, <b>"Water should free flow from tank at 2 GPM minimum."</b> That is a useful test because it separates the tank side from the pump side in a single step. Close the tank outlet before you break the joint, then open it with a bucket under it and see what the tank will deliver on its own: a full tank standing above an open inlet will empty itself onto the floor. If it trickles, the restriction is upstream and no pump will fix it.</p>
+<h2 id="wont-shut-off">Pump will not shut off</h2>
+<ol class="fix-steps">
+<li><b>Close any tank fill valve.</b> REMCO lists a diverter valve in fill mode: the pump runs indefinitely against it. Close or rotate any valve used for filling the tank.</li>
+<li><b>Bleed air from the outlet line and pump head</b> (SHURflo).</li>
+<li><b>Check the pump valves for debris or swelling</b> (SHURflo).</li>
+<li><b>Check voltage at the pump.</b> REMCO lists low voltage to the pump as a cause of a pump that keeps running.</li>
+<li><b>Check the pressure switch, but do not tune it by guesswork.</b> SHURflo lists a switch with by-pass set higher than shut-off. Aquatec warns that over-adjustment can cause low pressure and rapid cycling, shortens pump life and is not covered by warranty.</li>
+</ol>
 
-<h3 id="three-the-strainer">Three: The strainer</h3>
-<p>SHURflo lists a clogged strainer, and its list also carries a <b>cracked</b> one, which is the version people miss because a crack lets air in rather than blocking debris. Their Aqua King checklist opens with it: "Is the strainer clogged with debris?"</p>
-<p>On the same pass, look at the strainer housing for cracks and check that the bowl is seated. A cracked bowl passes air, and air is what stops a pump priming.</p>
-
-<h3 id="four-the-suction-side-for-air">Four: The suction side, for air</h3>
-<p>This is the cause the four lists name most often: three of the four put an air leak on the suction side at or near the top.</p>
+<details class="fix-more">
+<summary><h2 id="suction-lift">Suction lift limits by model</h2></summary>
 <ul>
-<li>SHURflo: <b>"Is the inlet tubing/plumbing sucking in air at plumbing connections (vacuum leak)?"</b> and, in the industrial series manual, <b>"Inlet tubing/plumbing for severe vacuum leak."</b></li>
-<li>Flojet, on failure to prime: <b>"Air leak in intake line."</b></li>
-<li>REMCO, on a pump that does not prime: <b>"Leak on inlet side of pump. Check tightness of hose connections at pump, filter, and tank. Check valves at inlet side."</b></li>
-<li>Aquatec approaches the same problem from the outlet side: <b>"prime only if all pressure is relieved from outlet port"</b>.</li>
+<li><b>SHURflo Lo-Flo 105:</b> self-priming up to 2.5 ft vertical.</li>
+<li><b>SHURflo Aqua King II:</b> self-priming up to 6 feet. Mount within 6 feet (max) of the tank.</li>
+<li><b>Flojet Triplex:</b> self-priming up to 9 feet suction lift. Mount within 6 ft (1.8 m) of the tank.</li>
+<li><b>Aquatec RV Aquajet II:</b> priming capability 13 feet.</li>
 </ul>
-<p>A suction leak draws air rather than weeping water while the pump is running, which is why it is hard to find. With the pump off and a full tank standing above it, a bad joint on that side can weep, and a damp fitting is one of the ordinary ways people find these. Check every fitting from the tank to the pump, and remember the tank end, which is the one nobody looks at.</p>
-
-<h3 id="five-the-hose-itself">Five: The hose itself</h3>
-<p>The makers are specific about this and it is where a well-meant repair goes wrong. SHURflo requires <b>"a minimum of 1/2" [13mm] Inner Diameter plumbing"</b> and state the consequence: <b>"Smaller ID plumbing will cause cavitation, high back pressure, low flow and noise."</b> Flojet specifies 1/2" flexible hose, "preferably braided or reinforced".</p>
-<p>Two further requirements matter and both are documented. The hose must be <b>vacuum-rated</b>, because the suction side is under vacuum and a hose that collapses under it stops the flow: SHURflo's own warning is that "Standard garden hose is not suitable as inlet tubing as it may collapse under vacuum, reducing water flow." And the inlet should be <b>flexible, not rigid</b>: "The pump ports and strainer should not be connected to plastic or rigid pipe, or the pump's normal motion will transmit through rigid plumbing causing noise, and possibly loosening or cracking components."</p>
-<p>That last line is the mechanism by which a rigid install creates the air leak in step four, which is why the two belong together.</p>
-
-<h3 id="six-how-far-the-pump-is-from-the-tank">Six: How far the pump is from the tank</h3>
-<p>Each maker publishes a hard suction-lift ceiling, and they differ by model, so the figure that applies is the one in <a href="manuals/">your own manual</a>:</p>
-<ul>
-<li>SHURflo Lo-Flo 105: self-priming <b>"up to 2.5 ft. vertical"</b>, and "can be located up to 2.5 feet above the water level"</li>
-<li>SHURflo Aqua King II: <b>"Self-priming up to 6 feet"</b> and "Mount the pump within 6 feet (Max) of the tank for best performance and pump life"</li>
-<li>Flojet Triplex: "self-priming up to <b>9 feet</b> suction lift", with the installation step adding "mount within 6ft (1.8m) of the water tank"</li>
-<li>Aquatec RV Aquajet II: <b>"PRIMING CAPABILITIES: 13 Feet"</b></li>
-</ul>
-<p>A pump installed above its documented ceiling is operating outside the manual, and no amount of bleeding will fix it.</p>
-
-<h3 id="seven-air-trapped-in-the-system-including-the-water-heater">Seven: air trapped in the system, including the <a href="guides/rv-water-heater-not-heating">water heater</a></h3>
-<p>SHURflo names this directly, twice, and it is the step owners never think of: <b>"Is there water in the tank, or has air collected in the hot water heater?"</b> and <b>"For air trapped in outlet side (water heater) or pump head."</b></p>
-<p>The related maker instruction is the one that explains bleed procedure. Flojet's Duplex II instructions say that to start and prime the pump <b>"the discharge line must be open allowing trapped air to escape thus avoiding the potential of airlock"</b>, and their triplex start-up step is to fill the tank, open all faucets and then switch the pump on. Aquatec puts the underlying rule plainly: these pumps <b>"prime only if all pressure is relieved from outlet port."</b></p>
-<p>Practically: open a cold tap, and if the water heater was drained for winter, make sure it has refilled, because a heater full of air is a heater that will not pass water.</p>
-
-<h3 id="eight-voltage-at-the-pump-while-it-is-running">Eight: Voltage at the pump, while it is running</h3>
-<p>Several makers list low voltage as a no-prime cause, and one gives a number. REMCO states that <b>"With either a fully charged battery or a running generator, you should be getting at least 11 volts at the pump"</b>, and publish the operating window for their 3200 series as <b>10.8 to 14.5 volts operational, 12.0 to 13.6 optimal</b>. Aquatec rate their pump's performance at approximately 11 VDC at the pump.</p>
-<p>SHURflo's own prime checklist includes <b>"Proper voltage with the pump operating (±10%)"</b>, though they publish no absolute floor. The test is the same either way: measure <b>at the pump while it runs</b>, not at the battery. A reading taken at rest tells you nothing about a motor under load.</p>
-
-<h3 id="nine-the-check-valve">Nine: The check valve</h3>
-<p>A stuck or debris-blocked check valve appears on three of the four makers' lists, and Flojet names both versions: <b>"Defective pump check valve"</b> and <b>"Debris in check valves"</b>, with the diagnostic wording "check for 'jammed' check valves". SHURflo's list adds the condition most people do not expect: <b>"Are the pump valves held open by debris or is the rubber swollen?"</b></p>
-<p>A swollen valve is a valve that no longer seals, and it can happen without any debris at all.</p>
-
-<h3 id="ten-the-pump-head-and-the-point-to-stop">Ten: The pump head, and the point to stop</h3>
-<p>Only now does the pump itself come into it. Documented causes at this end are a punctured diaphragm, a cracked housing, and loose drive assembly screws. Flojet lists <b>"Punctured pump diaphragm (pump leaks)"</b> and <b>"Crack in pump housing"</b>; SHURflo adds "Cracked Strainer" and "Loose Pump Screws".</p>
-<p>Before you replace anything, note what the makers say about pressure: SHURflo states the inlet <b>"must not exceed 30 PSI"</b> and give the metric equivalent as 2.1 bar, Flojet Duplex II gives the same 30-PSI ceiling, and Aquatec allows 60 PSI. REMCO's instruction is blunt: <b>"Never subject the pump to pressures above 90 PSI maximum."</b> If someone has been forcing water or air into the system to make it prime, that matters before you start: compressed air on a fresh-water system will burst a tank or blow a line off a fitting long before it damages the pump.</p>
-
-<h2 id="what-the-four-makers-list-side-by-side" class="center">What the four makers list, side by side</h2>
-<p>The makers list the same causes for a pump that runs but does not prime:</p>
+</details>
+<details class="fix-more">
+<summary><h2 id="what-the-four-makers-list-side-by-side">What the four makers list, side by side</h2></summary>
 <div class="table-scroll">
 <table>
 <tbody>
@@ -125,29 +111,21 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <tr><td>Air leak on the suction side</td><td>yes</td><td>yes</td><td>yes</td><td></td></tr>
 <tr><td>Restricted or kinked inlet or outlet</td><td>yes</td><td>yes</td><td>yes</td><td></td></tr>
 <tr><td>Clogged strainer</td><td>yes</td><td></td><td></td><td></td></tr>
-<tr><td>Check valve stuck or debris in it</td><td>yes</td><td>yes</td><td></td><td></td></tr>
+<tr><td>Check valve stuck or debris in it</td><td>yes</td><td>yes</td><td>yes</td><td></td></tr>
 <tr><td>Empty tank</td><td>yes</td><td></td><td>yes</td><td></td></tr>
 <tr><td>Low voltage</td><td>yes</td><td></td><td></td><td></td></tr>
 <tr><td>Punctured diaphragm</td><td>yes</td><td>yes</td><td>yes</td><td></td></tr>
 <tr><td>Crack in the housing or strainer</td><td>yes</td><td>yes</td><td></td><td></td></tr>
-<tr><td>Valve position, such as a fill or winterizing valve</td><td>yes</td><td></td><td>yes</td><td></td></tr>
+<tr><td>Valve position, such as a fill or winterizing valve</td><td>yes</td><td></td><td></td><td></td></tr>
 <tr><td>Outlet pressure not relieved</td><td></td><td>yes</td><td></td><td>yes</td></tr>
 </tbody>
 </table>
 </div>
-<p>One row deserves a note, because it is the pump equivalent of a mislabelled switch: REMCO lists a <b>"Diverter valve in 'fill' mode"</b> among the causes of a pump that keeps running, with the remedy "Close and/or rotate any valve used for filling water tank". A valve set to fill the tank bypasses the pressure side entirely, and the pump will run indefinitely against it.</p>
-
-<h2 id="two-different-faults-that-get-called-the-same-thing">Two different faults that get called the same thing</h2>
-<p><b>A pump that cycles on and off</b> with no tap open is a different failure from one that will not prime, and the makers split the causes. Flojet frames it as restricted or undersized discharge delivery. SHURflo and REMCO both put a real leak on the pressure side first: SHURflo instructs you to check "Output side (pressure) plumbing for leaks, and inspect for leaky valves or toilet", and REMCO's list adds a leak on the outlet side and low voltage.</p>
-<p><b>A pump that will not shut off</b> shares causes with both. SHURflo lists air trapped in the outlet line or pump head, valve debris or swelling, and a pressure switch with a by-pass set higher than the shut-off. Aquatec adds a specific warning about the switch itself: <b>"Excessive adjustment of the pressure switch could cause low system pressure, and rapid ON/OFF cycling, reducing pump and motor life"</b>, and note that the warranty does not cover improper adjustment. Do not tune the switch by guesswork.</p>
-
-<h2 id="before-you-put-a-tool-on-it">Before you put a tool on it</h2>
-<p>The makers are consistent about two things. Flojet's first caution is to <b>"Disconnect power from the system before working on the unit to avoid personal injury, damage to the surrounding environment and/or damage to the unit."</b> And the pump gets hot: SHURflo warns in their industrial series manual that "the surface temperature of the motor may exceed 250° F [120° C]", Aquatec that exterior surfaces "may exceed 150°F after only 15 minutes of operation", and REMCO's instruction is to <b>"disconnect electrical power and wait 30 minutes before touching pump."</b></p>
-<p>One more from Aquatec that matters when you are chasing a leak: <b>"As long as there is inlet water pressure, the pump will not stop forward flow of water even if the motor is turned off."</b> If you are working on the inlet side while connected to city water, the system needs a positive means of shutting the supply off, because the pump is not one.</p>
-
-<h2 id="what-this-costs">What this costs</h2>
-<p>The parts in this list cost very little: a strainer bowl, a length of vacuum-rated half-inch hose, a few fittings, a fuse. A replacement pump is a larger number, and the point of the order above is that the expensive step is the last one, not the first.</p>
-<p>Spend in this order: nothing until you have confirmed water free flows from the tank and the suction side holds vacuum. Then a hose and fittings if they are undersized or not vacuum-rated. Then a strainer if it is cracked. A pump only once the inlet has been proven, because a new pump on a restricted or leaking inlet behaves exactly like the old one.</p>
+</details>
+<details class="fix-more">
+<summary><h2 id="what-this-costs">What this costs</h2></summary>
+<p>A strainer bowl, vacuum-rated half-inch hose, fittings and a fuse cost very little. A pump costs more, so buy it last.</p>
+</details>
 
  <h2 id="related-guides">Related guides</h2>
  <div class="card">

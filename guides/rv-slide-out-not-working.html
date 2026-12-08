@@ -47,120 +47,64 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <div class="wrap page-intro w-820">
  <a href="/guides/" class="btn btn-ghost back">← All guides</a>
     <h1>RV <a href="guides/rv-slide-out-leaking">slide out</a> not working: Won't open or won't retract</h1>
- <p class="lede">A slide-out that will not move is a fault to work from the power inward, and the checks at the start cost nothing. However, if the room is out and the trip is over, diagnosis can wait: every mechanism has a published manual override.</p>
+ <p class="lede">For an RV slide-out not working, check for an obstruction, then coach battery voltage. If you have to leave now, go to the manual override.</p>
  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 8, 2026.</p>
  </div>
 
  <div class="sec prose">
  <div class="wrap narrow">
- <div class="callout"><b>The short version:</b> if the room is out and you have to move, stop and use the override for your mechanism, because the room is not held by anything once the motors are disengaged. If the room will not move at all, work the free checks in order: coach battery voltage, the interlock your system requires, the 30 amp breaker that feeds the slide circuit, then a controller reset and its fault code. A room that runs but moves badly is an adjustment rather than an electrical fault, and it gets worse with use. The adjustment is the travel limit that tells the controller where the room has seated: set it so the room comes in evenly around the opening and the seal compresses without the flange being pulled hard against the wall. A room left out of adjustment strains the mechanism on every run.</div>
+ <nav class="fix-pick" aria-label="What are you seeing?"><p><b>What are you seeing?</b></p>
+ <a href="/guides/rv-slide-out-not-working#if-the-room-is-out-and-you-need-to-move-it-now">Stuck out and I need to leave</a>
+ <a href="/guides/rv-slide-out-not-working#nothing-happens-at-all-and-there-is-no-sound">Nothing happens, no sound</a>
+ <a href="/guides/rv-slide-out-not-working#the-motor-runs-and-the-room-does-not-move">Motor runs, room does not move</a>
+ <a href="/guides/rv-slide-out-not-working#it-moves-in-one-direction-only">Moves one direction only</a>
+ <a href="/guides/rv-slide-out-not-working#it-moves-but-badly">Slow, jerky or crooked</a>
+ <a href="/guides/rv-slide-out-not-working#the-fault-codes-and-whose-they-are">Controller is flashing a code</a>
+ </nav>
 
- <h2 id="if-the-room-is-out-and-you-need-to-move-it-now">If the room is out and you need to move it now</h2>
- <div class="card">
- <p> Each override is the maker's procedure for that mechanism, and none of them is obvious from outside a coach.</p>
-
- <h3 id="what-every-override-has-in-common">What every override has in common</h3>
- <p><b>Both sides move together.</b> Lippert's wording for the manual override on its rack and pinion system: <b>"When manually retracting the slide-out room, make sure that both sides of the slide-out room move together. Damage to the slide-out room may result if movement is not uniform"</b>.</p>
- <p><b>Watch the room, not the tool.</b> The motors are not synchronized during an in-wall override, and Lippert says so plainly: if one side is moving significantly slower than the other, or not at all, stop and use the disengagement procedure instead.</p>
- <p><b>Keep clear of the mechanism.</b> The hydraulic manual carries Lippert's full safety line: <b>"Keep hands and other body parts away from slide-out mechanisms during actuation. Severe injury or death may result"</b>; the in-wall manual prints the first sentence alone. Its SlimRack manual states it as <b>"Moving parts can pinch, crush or cut. Keep clear and use caution"</b>, and warns specifically about the gear racks and the slide rails catching loose clothing.</p>
  <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>A slide-out mechanism can pinch, crush or cut.</b> Lippert's own line: <b>"Keep hands and other body parts away from slide-out mechanisms during actuation. Severe injury or death may result."</b> Keep every part of you clear while it moves, keep loose clothing out of the racks and rails, and never reach in to "help" a slide that is struggling; stop it and find the fault instead.</div>
- <p><b>Fit the transit bars</b> if the coach has them. Lippert names them for both storage and transportation.</p>
+<b>A slide-out mechanism can pinch, crush or cut.</b> Lippert: "Keep hands and other body parts away from slide-out mechanisms during actuation. Severe injury or death may result." Keep loose clothing out of the racks and rails, never reach into, under or through a gap in a room that can move, and never "help" a struggling slide.</div>
 
- <h3 id="in-wall-electric-the-button-sequence">In-wall electric: The button sequence</h3>
- <p>An in-wall electric room, the Schwintek type, does not need a tool for its first override. On controllers C-1, C-2 and D-0 Lippert's procedure is a sequence on the controller itself: <b>"Press the mode button on the controller six times and hold on the seventh for five seconds to enter electronic manual override mode"</b>, then <b>"Use the extend/retract switch to move both motors in or out"</b>. Over-current and short circuit detection stay enabled in that mode, and Lippert provides 12 volts directly to both motors.</p>
- <p>To leave the mode, hold the mode button until both LEDs blink together. That exit resets the motor positions, and the motors then have to be resynchronized.</p>
+ <h2 id="obstruction-and-debris-which-is-checked-first-for-a-reason">First, look for an obstruction</h2>
+ <p>Outside: a tree, post or car. Inside: luggage, furniture, an open cabinet door, or anything wedged under the floor or beside the room. Lippert says to remove obstructions before proceeding. Dirt or metal shavings on the rack can bind the spur gear: clear with a dry brush or compressed air before running it again.</p>
 
- <h3 id="in-wall-electric-if-there-is-no-power-disengage-the-motors-and-push">In-wall electric: If there is no power, disengage the motors and push</h3>
- <p>With a dead battery or a dead controller, the fallback is mechanical. Lippert's disengagement procedure:</p>
- <ul>
- <li>Remove the motor retention screws near the top of each vertical column, on the outside of the coach, under the bulb seal where one is fitted.</li>
- <li>Find the motor. On units built before 2011, bend the wipe seal back from the outside of the coach. On 2011 and later units, it is behind the slot in the H-column inside the coach.</li>
- <li>Pull the motor up until it disengages, roughly half an inch. A flat-head screwdriver can be used to pry it up, working gently against the housing rather than levering hard on the column: forced prying cracks the housing or dents the column, and the motor will not seat again.</li>
- <li>Reinstall the retention screw to hold the motor in place, or remove the motor.</li>
- </ul>
- <p><b>Block the room before you lift the second motor.</b> With both motors disengaged nothing is holding it, so on a coach that is not level the room can travel on its own before you are ready for it. Keep anyone out of the room's path, and put something solid under it before the second motor comes out. Then push the room in by hand. </p>
+ <h2 id="nothing-happens-at-all-and-there-is-no-sound">Nothing happens, no sound</h2>
+ <p>No current is reaching the motor: battery, interlock, breaker, switch or controller. BAL's list for its cable system is a dead battery, then an open circuit or faulty switch, then a bad motor or controller.</p>
 
- <h3 id="hydraulic-a-drill-on-the-pump">Hydraulic: A drill on the pump</h3>
- <p>A hydraulic room is moved by an electric or cordless drill turning the pump through a hex coupler, after its valves are opened. Lippert's procedure, in order:</p>
- <ul>
- <li>Identify the slide-out valves at the pump manifold. The leveling valves use specific wire colors, and the slide-out valves are the ones that are <b>not</b> those colors. On a fifth wheel with hydraulic leveling, the three leveling valves are gray, blue and purple. On a motorized unit with three-valve leveling they are green, red and blue, and with four-valve leveling they are green, purple, red and blue.</li>
- <li>Open the slide-out valve or valves with a 5/32 inch hex wrench, turning the manual override set screw clockwise two and a half to two and three quarter turns, or until resistance is felt. The manual carries a warning twice that turning the set screw too far damages the valves.</li>
- <li>Remove the protective label from the power unit motor to reveal the override coupler.</li>
- <li>Put a 1/4 inch hex bit in the drill and insert it into the coupler. Lippert's instruction for this system is that forward, clockwise, retracts the room and reverse extends it. Watch the room: if it moves the wrong way, reverse the drill.</li>
- <li>Afterwards turn the set screw back to the counterclockwise position. Leaving it open is what a reader forgets.</li>
- </ul>
- <p>Lippert gives the time to expect: a standard 38 inch room takes approximately 45 seconds to retract by this method.</p>
-
- <h3 id="cable-a-flexible-shaft-on-the-motor">Cable: A flexible shaft on the motor</h3>
- <p>On a cable system the override drives the motor directly. For the Accu-Slide the flexible shaft comes in the owner's packet, and it fits the 1/4 inch hex fitting on the end of the motor. Compact assembly motors 225007 and 225008 take a #3 square bit instead. A 1/4 inch socket and ratchet, or a drill, goes on the other end of the shaft, and you turn it in the direction that moves the room.</p>
- <p>The maker's warning is the part that matters: <b>"If the cables tighten, and the motor is difficult to turn, REVERSE THE DIRECTION"</b>. Over-torque it and you'll do severe damage. On the compact motors, if the drive shaft or the motor itself has failed, the override can be plugged directly into the gearbox.</p>
- <p>The EXACT-SLIDE cable system overrides the same way with a #3 square bit, and its service manual adds two instructions: alternate between the two motors so the room does not become wedged in the opening or catch on cabinets and fixtures, and <b>do not use an impact driver</b>.</p>
-
- <h3 id="rack-and-pinion-the-electrical-override-first-then-the-motors-out">Rack and pinion: The electrical override first, then the motors out</h3>
- <p>The SlimRack system has an electrical override on its touchpad and a manual override behind it. The manual override is the one to read before it is needed, because it means opening the wall.</p>
- <ul>
- <li>Get access to the vertical channel assembly by removing the trim and flange pieces, from inside or outside the coach. The motors sit at the top of the channel.</li>
- <li>Remove the top screw from the bulb seal, pull the bulb seal down, and take off the motor cover. It may stick to the bulb seal.</li>
- <li>If there is a retaining spring, use a pick tool to unhook its end from the motor spring clip. Do not remove the retaining spring screw. If there is no spring, loosen the motor retaining screw one to two rotations with a 5/16 inch wrench, and do not remove that screw.</li>
- <li>Unplug the motor from the harness and lift it up and out of the column, then repeat on the other side.</li>
- <li>Push the room in uniformly.</li>
- <li>Secure it: reinstall the motors, re-hook the retaining spring if there was one, and tighten the motor retaining screw until resistance is felt without overtightening. Lippert then says to check that <b>"motor is properly seated with no gap between the mounting bracket and block"</b>.</li>
- </ul>
- <p>If the motors will not come out, Lippert's alternate method is a ratcheting wrench with a three inch extension and a 5/8 inch deep well socket onto the coupler through the motor access opening, alternating side to side so the room stays even. The room moves roughly a quarter inch for every 30 to 40 degrees of turn of the wrench. That method takes one person per side to keep up.</p>
- <p>Lippert's manual override section ends with an instruction to have the room serviced by an authorized dealer before operating it again.</p>
-
- <h3 id="once-it-is-in-the-room-is-not-held">Once it is in: The room is not held</h3>
- <p> A room that was pushed in by hand, with its motors disengaged, is held by nothing, and the two Lippert procedures do not end in the same place. A rack and pinion override finishes by reinstalling the motors and checking each is <b>seated with no gap between the mounting bracket and block</b>, which is the maker's test that the room is held again. An in-wall override ends at the retention screw that holds the motor in its lifted position, and that is not where the job ends: <b>the motor has to go back down into its coupler and that screw be refitted before the mechanism holds the room at all.</b> Leaving it out is how a room moves on the road. Transit bars, where the coach has them, are the other half of it. If neither is available, the honest position is to have the system serviced before driving far, because a room that shifts on the road damages the room, the coach, and whatever it passes.</p>
- </div>
-
- <h2 id="start-here-the-free-checks-in-this-order">Start here: The free checks, in this order</h2>
- <div class="card">
- <p>With the room still out and no emergency, work the free checks first. They cost nothing, and they run from the power source inward.</p>
-
- <h3 id="is-the-coach-battery-up-to-it">Is the coach battery up to it</h3>
- <p>An in-wall controller can run the room on as little as 8 volts, and Lippert notes that at lower voltages the amperage requirement is greater. Its advice is to charge the battery, plug into shore power, or run the generator if the coach has one, and it allows a temporary jump of the RV battery to get the room in or out. One instruction matters more than the rest: <b>"Always connect directly to the battery and never to the controller power connections"</b>.</p>
+ <h2 id="start-here-the-free-checks-in-this-order">Free checks, in this order</h2>
  <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>Jumping a battery puts live leads in your hands.</b> Connect to the battery terminals directly and never to the controller power connections, keep the leads from touching each other or any metal, and disconnect in the reverse order you connected.</div>
- <p>A rack and pinion system is stricter about this. Lippert's SlimRack manual requires the engine or generator to be running, or the unit to be on shore power, before the room is moved at all, and its preparation step says why: ample voltage has to reach the slide-out controller. On a coach with that system, a tired battery is not a slow room, it is a room that does not move.</p>
- <p>Two of the in-wall fault codes are battery codes, which makes the voltage check worth doing with a meter rather than by ear: code 2 is a battery drop out, and code 3 is low battery at the start of a cycle.</p>
-
- <h3 id="the-interlock-which-differs-by-system">The interlock, which differs by system</h3>
- <p>Before assuming a fault, confirm the coach is in the state its system expects, because the two Lippert systems want opposite things. The in-wall manual repeats the same note three times, once for operating and once each for extending and retracting: <b>"In the case of a motorized unit, ignition MUST be off to operate the slide-out"</b>. The SlimRack manual wants <b>"the engine or generator is running"</b>, the parking brake set where applicable, and the transmission in park or neutral.</p>
- <p>That is not a contradiction in the documents, it is two different systems, and it is the reason a room can behave as though it is faulty when the coach is simply not in the state its maker specified. A towable unit can also carry a control system that locks the slide-out to the tow vehicle's brake signal, which is a third arrangement again.</p>
- <p>Both manuals also want the coach level and unable to move: the in-wall manual asks for the leveling or stabilizing system to be actuated so the coach does not move during operation.</p>
-
- <h3 id="the-30-amp-breaker-that-feeds-the-room">The 30 amp breaker that feeds the room</h3>
- <p>The in-wall system requires a minimum of a 30 amp circuit breaker, and Lippert's troubleshooting step is to check the 12-volt circuit breaker box for a blown breaker. It then defers the physical location to the RV manufacturer: the breaker box and the controller's own breaker are where the coach maker put them, so the reader has to find their own.</p>
- <p>At the controller itself, Lippert specifies a 30 amp resetting or blade fuse, and 10 gauge wire as the minimum. If that breaker blows immediately when it is replaced, the manual is direct about what it means: there is a problem with the wiring to the controller, and it needs qualified service personnel rather than another breaker.</p>
  <div class="callout flag flag-damage"><span class="flag-h">May cause damage</span>
-<b>Pull the power before you open the box.</b> The breaker box and the controller are fed live even when the room is idle. Disconnect the battery or the shore feed before you pull a fuse or a breaker, and replace it with one of the same rating.</div>
+<b>Pull the power before you open the box.</b> The breaker box and controller are live even when the room is idle. Disconnect the battery or shore feed before pulling a fuse or breaker, and replace it with the same rating.</div>
+ <ol class="fix-steps">
+ <li id="is-the-coach-battery-up-to-it"><b>Meter the coach battery.</b> Lippert's in-wall controller can run on as little as 8 volts, drawing more amps. Charge, plug into shore power or run the generator. A temporary jump is allowed: "Always connect directly to the battery and never to the controller power connections". Lippert's SlimRack manual requires the engine or generator running, or shore power, before the room is moved, so ample voltage reaches the controller.</li>
+ <li id="the-interlock-which-differs-by-system"><b>Set the coach the way your system wants it.</b> Lippert in-wall, motorized: ignition must be off. SlimRack: engine or generator running, parking brake set where applicable, transmission in park or neutral. Some towables lock the slide to the tow vehicle's brake signal. Have the coach level and unable to move.</li>
+ <li id="the-30-amp-breaker-that-feeds-the-room"><b>Check the 12-volt breaker.</b> The in-wall system needs at least a 30 amp breaker, and a 30 amp resetting or blade fuse at the controller, on 10 gauge wire minimum. Your RV maker chose the location. If a new breaker blows immediately, the controller wiring has a problem: get qualified service.</li>
+ <li id="reset-the-controller-then-read-the-code"><b>Read the code, then reset.</b> Resetting loses the code. On the in-wall system, energize the extend/retract switch once to reset, and again to run. On rack and pinion, read the touchpad (a slight delay before movement is normal).</li>
+ </ol>
 
- <h3 id="reset-the-controller-then-read-the-code">Reset the controller, then read the code</h3>
- <p>An error code has to be cleared before the room will run normally on an in-wall system, and the reset is the switch itself: energizing the extend and retract switch resets the board, and energizing it again is normal operation. Read the code before resetting, because clearing it loses it.</p>
- <p>On a rack and pinion system the touchpad shows the fault, and a slight delay between pressing the button and the room moving is normal rather than a symptom.</p>
- </div>
+ <h2 id="what-the-symptom-tells-you">It runs, but something is wrong</h2>
+ <p>Do not keep running a binding room. Each try can add a gear pack or motor to the bill.</p>
+ <h3 id="the-motor-runs-and-the-room-does-not-move">Motor runs, room does not move</h3>
+ <ul>
+ <li><b>In-wall:</b> debris in the rack (<a href="/guides/rv-slide-out-not-working#obstruction-and-debris-which-is-checked-first-for-a-reason">clear it first</a>), or a stripped gear pack.</li>
+ <li><b>Cable:</b> a detached cable or a chain caught on a bracket (BAL).</li>
+ <li><b>Hydraulic:</b> the pump side: motor, valve and fluid, not the ram.</li>
+ </ul>
+ <h3 id="it-moves-in-one-direction-only">Moves one direction only</h3>
+ <p>Suspect the switch, the controller's direction output or the wiring. On Lippert in-wall, one side going in while the other goes out is a wiring problem, corrected with the controller's motor direction switches. Read that manual section before touching the mechanism.</p>
 
- <h2 id="what-the-symptom-tells-you">What the symptom tells you</h2>
- <div class="card">
- <p>Four symptoms, four different parts of the system. </p>
+ <h2 id="it-moves-but-badly">Slow, jerky or crooked</h2>
+ <p id="it-moves-slowly-jerks-or-goes-crooked">This is alignment or drag, and it gets worse with use.</p>
+ <ol class="fix-steps">
+ <li><b>Clean the racks and seals.</b> A gripping wiper seal can mimic a failing mechanism. Lippert in-wall: mild soap and water in salt or ice, and "No grease or lubrication is necessary, and in some situations may be detrimental to the long-term dependability of the system". For a squeaking rack and pinion system, Lippert says apply a dry lubricant by hand.</li>
+ <li><b>Check cable slack (cable systems).</b> Full out, the outside cables should move about half an inch up or down (an inch total). Full in, the inside cables should. Half of each chain slightly slack, half tight.</li>
+ <li><b>Realign, do not just tighten.</b> Crooked points to cable tension or moved standoff brackets. For a kinked cable, loosen the standoff and realign the cable with its slot. Over-tight opposing cables overwork the motor.</li>
+ <li><b>Set the travel limit.</b> The room should come in evenly and compress the seal without pulling the flange hard against the wall.</li>
+ </ol>
 
- <h3 id="nothing-happens-at-all-and-there-is-no-sound">Nothing happens at all, and there is no sound</h3>
- <p>No sound means no current reaching the motor, so the fault is in the supply path: battery, the interlock, the breaker, the switch, the controller. The cable system's own troubleshooting list for this exact symptom gives three causes in order: a dead battery, an open circuit or faulty switch, then a bad motor or controller.</p>
-
- <h3 id="the-motor-runs-and-the-room-does-not-move">The motor runs and the room does not move</h3>
- <p>Running with no movement puts the fault past the motor, in the drive. On an in-wall system, that is dirt or metal shavings in the rack binding the spur gear, or a gear pack that has stripped. On a cable system, BAL's list is a detached cable, or a chain caught on a bracket. On a hydraulic system it is the pump side, and the maker's troubleshooting covers the motor, the valve and the fluid rather than the ram.</p>
-
- <h3 id="it-moves-in-one-direction-only">It moves in one direction only</h3>
- <p>A room that goes out but not in, or one side that goes in while the other goes out, points at the switch, the controller's direction output, or the wiring. Lippert's in-wall manual has a specific note for the second case: if one side goes in while the other goes out, there is a problem in the wiring, and the controller's motor direction switches are there to correct it. It is a wiring diagnosis rather than a mechanism one, so read the manual's own section before touching the mechanism.</p>
-
- <h3 id="it-moves-slowly-jerks-or-goes-crooked">It moves slowly, jerks, or goes crooked</h3>
- <p>This is the alignment group, and it is a service item rather than a fault: the rack needs cleaning, a cable has lost tension or kinked, the standoff brackets have moved, or a seal is dragging on the room. None of it is electrical, and all of it gets worse with use, because a mechanism that is fighting itself draws more current every time it runs.</p>
- </div>
-
- <h2 id="the-fault-codes-and-whose-they-are">The fault codes, and whose they are</h2>
- <div class="card">
- <p>On Lippert's in-wall controller the board reports through two LEDs: the red LED blinks two to nine times for the error code, and the green LED blinks once for motor 1 and twice for motor 2.</p>
+ <h2 id="the-fault-codes-and-whose-they-are">Fault codes: Lippert in-wall controller</h2>
+ <p>Red LED blinks 2 to 9 times for the code. Green blinks once for motor 1, twice for motor 2.</p>
  <table class="man-table">
   <thead><tr><th>Code</th><th>Name</th><th>What it means</th></tr></thead>
   <tbody>
@@ -173,19 +117,70 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
    <tr><td>9</td><td>Hall power short to ground</td><td>Power to the encoder has been shorted to ground, which is usually a wiring problem.</td></tr>
   </tbody>
  </table>
- <p>There is no code 7 in that table.</p>
- <p><b>Those codes belong to that controller.</b> A rack and pinion system reports its own faults on its touchpad and its own scheme, and the hydraulic and cable systems do not publish a code table at all. A code list taken from one system and read against another is worse than no list, because it points at a part that is not in the coach.</p>
- </div>
+ <p>There is no code 7. These codes apply to this controller only. Rack and pinion has its own scheme on the touchpad, and no code table is published for hydraulic or cable systems.</p>
 
- <h2 id="obstruction-and-debris-which-is-checked-first-for-a-reason">Obstruction and debris, which is checked first for a reason</h2>
- <div class="card">
- <p>Lippert's own troubleshooting includes this, and it costs nothing. Outside the coach: a tree, a post, a parked car. Inside: luggage, furniture, an open cabinet door. And the small ones, which are the ones people miss: anything wedged under the floor or into the sides of the room.</p>
- <p>The mechanism itself collects debris. Dirt clumps or metal shavings on the rack can cause the spur gear to bind and stop the room, and the maker's fix is a dry brush or compressed air before anything is actuated again.</p>
- </div>
+ <h2 id="if-the-room-is-out-and-you-need-to-move-it-now">Stuck out and you need to move it now</h2>
+ <p>Find your <a href="/guides/rv-slide-out-not-working#the-four-mechanisms-and-why-the-answer-differs">mechanism</a>, then use its override. <a href="/guides/rv-slide-out-not-working#obstruction-and-debris-which-is-checked-first-for-a-reason">Clear the room's path</a> first.</p>
+ <p id="what-every-override-has-in-common"><b>On any override, both sides must move together.</b> Lippert's SlimRack manual warns uneven movement may damage the room. In an in-wall override the motors are not synchronized: if one side lags badly or stops, switch to the disengagement procedure.</p>
 
- <h2 id="the-four-mechanisms-and-why-the-answer-differs">The four mechanisms, and why the answer differs</h2>
- <div class="card">
- <p>The override, the failure and the code all change with the hardware. Identify which of these four the coach has before doing anything else, and read that maker's manual for it.</p>
+ <h3 id="in-wall-electric-the-button-sequence">In-wall electric (Schwintek type): Button sequence</h3>
+ <p>Lippert controllers C-1, C-2 and D-0:</p>
+ <ol class="fix-steps">
+ <li><b>Press the mode button six times, then hold on the seventh for five seconds.</b> This enters electronic manual override.</li>
+ <li><b>Move the room with the extend/retract switch.</b> Over-current and short circuit detection stay on.</li>
+ <li><b>Exit by holding mode until both LEDs blink together.</b> This resets motor positions, so resynchronize the motors.</li>
+ </ol>
+
+ <h3 id="in-wall-electric-if-there-is-no-power-disengage-the-motors-and-push">In-wall electric, no power: Disengage and push</h3>
+ <div class="callout"><b>Block the room before you lift the second motor.</b> With both disengaged nothing holds it, and off level it can travel on its own. Keep people out of its path and put something solid under it.</div>
+ <ol class="fix-steps">
+ <li><b>Remove the motor retention screws.</b> Near the top of each vertical column, outside, under the bulb seal if fitted.</li>
+ <li><b>Find the motor.</b> Pre-2011: bend back the wipe seal from outside. 2011 and later: behind the slot in the H-column inside.</li>
+ <li><b>Pull the motor up about half an inch until it disengages.</b> Pry gently with a flat-head screwdriver against the housing. Forcing it cracks the housing or dents the column, and the motor will not seat again.</li>
+ <li><b>Refit the retention screw to hold the motor up, or remove the motor.</b></li>
+ <li><b>Push the room in by hand.</b> Then <a href="/guides/rv-slide-out-not-working#once-it-is-in-the-room-is-not-held">secure it</a>.</li>
+ </ol>
+
+ <h3 id="hydraulic-a-drill-on-the-pump">Hydraulic: Drill on the pump</h3>
+ <ol class="fix-steps">
+ <li><b>Find the slide-out valves at the pump manifold.</b> They are the ones <em>not</em> in the leveling colors: gray, blue, purple on a hydraulic-leveling fifth wheel; green, red, blue on motorized three-valve; green, purple, red, blue on four-valve.</li>
+ <li><b>Open with a 5/32 inch hex wrench.</b> Turn the override set screw clockwise 2-1/2 to 2-3/4 turns, or until you feel resistance. Lippert warns twice that going further damages the valves.</li>
+ <li><b>Peel the label off the pump motor</b> to expose the override coupler.</li>
+ <li><b>Drive the coupler with a drill and 1/4 inch hex bit.</b> Per Lippert, forward (clockwise) retracts and reverse extends. If the room goes the wrong way, reverse. A standard 38 inch room takes about 45 seconds to retract.</li>
+ <li><b>Turn the set screw back counterclockwise.</b> Easy to forget.</li>
+ </ol>
+
+ <h3 id="cable-a-flexible-shaft-on-the-motor">Cable: Flexible shaft on the motor</h3>
+ <div class="callout"><b>If the cables tighten and the motor gets hard to turn, reverse direction.</b> Over-torque does severe damage.</div>
+ <ul>
+ <li><b>BAL Accu-Slide:</b> the shaft is in the owner's packet and fits the 1/4 inch hex on the motor end. Turn it with a 1/4 inch socket and ratchet or a drill. Compact motors 225007 and 225008 take a #3 square bit, and if their drive shaft or motor has failed, the override plugs straight into the gearbox.</li>
+ <li><b>BAL EXACT-SLIDE:</b> use a #3 square bit, alternate between the two motors so the room does not wedge or catch on cabinets, and do not use an impact driver.</li>
+ </ul>
+
+ <h3 id="rack-and-pinion-the-electrical-override-first-then-the-motors-out">Rack and pinion (SlimRack): Touchpad override, then motors out</h3>
+ <p>Try the electrical override on the touchpad first. The manual override means opening the wall:</p>
+ <ol class="fix-steps">
+ <li><b>Remove trim and flange pieces</b> inside or outside to reach the vertical channel. The motors sit at the top.</li>
+ <li><b>Remove the top bulb seal screw,</b> pull the seal down and take off the motor cover (it may stick to the seal).</li>
+ <li><b>Release the motor.</b> With a retaining spring, unhook its end from the motor spring clip with a pick, leaving its screw in. Without one, loosen the motor retaining screw 1 to 2 turns with a 5/16 inch wrench, without removing it.</li>
+ <li><b>Unplug the motor and lift it out,</b> then do the other side.</li>
+ <li><b>Push the room in uniformly.</b></li>
+ <li><b>Reinstall the motors.</b> Re-hook the spring if there is one, then tighten the motor retaining screw until resistance is felt, without overtightening. Check that the "motor is properly seated with no gap between the mounting bracket and block".</li>
+ </ol>
+ <p>If none of these moves the room, Lippert's alternate method: with the motors out (steps 1 to 4), put a ratcheting wrench with a 3 inch extension and 5/8 inch deep well socket on the coupler through the motor access opening and turn, alternating side to side to stay even. One person per side speeds it up. About a quarter inch of travel per 30 to 40 degrees of turn.</p>
+ <p>Lippert says to have an authorized dealer service the room as soon as possible, and not to operate it until then.</p>
+
+ <h3 id="once-it-is-in-the-room-is-not-held">Before you drive: Secure the room</h3>
+ <p><b>A room with disengaged motors is held by nothing.</b></p>
+ <ul>
+ <li><b>Rack and pinion:</b> motors reinstalled and seated with no gap.</li>
+ <li><b>In-wall:</b> Lippert's procedure ends with the motor still lifted. The motor must go back down into its coupler and the screw be refitted before anything holds the room.</li>
+ <li><b>Transit bars:</b> fit them if the coach has them (Lippert names them for storage and transport).</li>
+ </ul>
+ <p>If you cannot secure it, have it serviced before driving far. A shifting room damages itself, the coach and whatever it passes.</p>
+
+ <details class="fix-more">
+ <summary><h2 id="the-four-mechanisms-and-why-the-answer-differs">Which mechanism do you have?</h2></summary>
  <div class="table-scroll">
  <table class="man-table">
   <thead><tr><th>Mechanism</th><th>How it moves the room</th><th>What fails on it</th><th>The override</th></tr></thead>
@@ -197,42 +192,12 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   </tbody>
  </table>
  </div>
- <p> The hydraulic system's own manual describes it as a rack and pinion guide system moved by a hydraulic cylinder, which is why the same room can be described two ways by two people and mean the same mechanism. And the override on a rack and pinion system is not the same kind of job as the other three: it involves opening the wall.</p>
- </div>
-
- <h2 id="it-moves-but-badly">It moves, but badly</h2>
- <div class="card">
- <p>A room that runs and still looks wrong is an adjustment. The cable system publishes the tolerances, and they are the ones to check against:</p>
- <ul>
- <li>With the room seated full out, the <b>outside</b> cables should be slack enough to move about half an inch up or down by hand, an inch in total. The holding power at that point is on the inside cables pulling the standoff brackets against the frame.</li>
- <li>With the room seated full in, the <b>inside</b> cables should have that same slack, and the outside cables hold it.</li>
- <li>The chains behave the same way: half of each chain slightly slack, half tight.</li>
- </ul>
- <p>Two things follow from that. A room that is crooked points at cable tension or standoff alignment rather than at the motor, and a cable that has kinked needs the standoff loosened and the cable realigned with its slot rather than pulled tighter. And over-tight opposing cables do not make a room more secure, they overwork the motor: the system is a balance between the cables, and a room adjusted tight in both directions leads to trouble later.</p>
- <p>A dragging seal can imitate all of this. A wiper seal that grips the room makes the mechanism sound and look like it is failing when it is simply working harder. Lippert's maintenance instruction for the in-wall system is to keep the gear racks and seals clean and free of debris in harsh conditions such as road salt and ice buildup, washing them with mild soap and water, and it carries an unusual warning with it: <b>"No grease or lubrication is necessary, and in some situations may be detrimental to the long-term dependability of the system"</b>. Its rack and pinion manual takes the opposite line for a different symptom: if the system squeaks or makes noise, apply a dry lubricant by hand.</p>
- </div>
-
- <h2 id="what-not-to-do">What not to do</h2>
- <div class="card">
- <p>Each of these is a way to turn a repair into a replacement.</p>
- <ul>
- <li><b>Do not reach into, under, or through a gap in a room that can be commanded to move.</b> Lippert's manuals name severe injury and death as the outcome, and the gear assembly can catch loose clothing even when the room looks slow.</li>
- <li><b>Do not move the coach with the room in but unsecured.</b> After a manual retraction the motors are what hold the room, and the maker's procedure ends by confirming they are seated with no gap.</li>
- <li><b>Do not keep turning a cable override when the cables tighten.</b> Reverse the direction. Over-torquing causes severe damage.</li>
- <li><b>Do not turn a hydraulic override set screw past resistance.</b> Two and a half to two and three quarter turns, or until it stops, and back to counterclockwise afterwards.</li>
- <li><b>Do not put an impact driver on an EXACT-SLIDE override.</b> The service manual names a cordless drill and says not to.</li>
- <li><b>Do not read one system's fault codes against another.</b> The in-wall codes above belong to the in-wall controller, and no table covers the hydraulic or cable systems.</li>
- <li><b>Do not run the room repeatedly while it is binding.</b> Every attempt draws current through a mechanism that is already stalling, which is how a gear pack or a motor gets added to the bill.</li>
- </ul>
- </div>
-
- <h2 id="what-it-costs">What it costs</h2>
- <div class="card">
- <p>Cost here is driven by access and by how long the fault was left running, more than by parts.</p>
- <p>At the bottom: a breaker, a switch, and the half hour spent finding them. A controller reset is free once the code is read. Above that sit the parts that are replaced rather than repaired, which climb in this order: a controller, a motor, a gear pack or a cable kit, then a hydraulic pump or valve. An alignment or adjustment is labor rather than parts, and on a cable system it is the work a room out of square asks for.</p>
- <p>The expensive shape of this fault is a room that was forced. Over-torquing a cable override, running a room while one side is stalled, or driving with a room held by nothing all convert a repair into a replacement, and the last of those takes the coach's bodywork with it.</p>
- <p>Access decides the rest. A room that fails at a campsite gets the override and travels home; the same fault in a workshop with the wall open is a different job again.</p>
- </div>
+ <p>Lippert's hydraulic manual calls its system a rack and pinion guide moved by a hydraulic cylinder, so check which one you mean.</p>
+ </details>
+ <details class="fix-more">
+ <summary><h2 id="what-it-costs">What it costs</h2></summary>
+ <p>Access and how long the fault ran matter more than parts. Breakers, switches and a reset are cheapest. Replaced parts climb from controller, to motor, to gear pack or cable kit, to hydraulic pump or valve. Alignment is mostly labor. Forcing a room is what turns a repair into a replacement.</p>
+ </details>
 
  <h2 id="related-guides">Related guides</h2>
  <div class="card">
@@ -246,11 +211,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 
 
- <details class="faq"><summary>How do I get a slide out in manually?</summary><p>Every mechanism has a published override, and they are three different procedures. An in-wall electric room uses a button sequence on the controller, and if the power is dead you disengage both motors and push the room. A hydraulic room takes a drill on a hex coupler at the pump after its valves are opened. A cable room takes a flexible shaft on the motor. Watch the room while it moves, keep both sides even, and keep clear of the mechanism.</p></details>
- <details class="faq"><summary>Why does my slide out not work at all, with no sound?</summary><p>With no sound there is no power reaching the motor, so the checks are electrical before they are mechanical: the coach battery and its voltage at the controller, the interlock your system requires, the 30 amp breaker that feeds the slide circuit, and a controller reset by energizing the extend and retract switch. A cable system's own troubleshooting list for this symptom is a dead battery, an open circuit or faulty switch, or a failed motor or controller.</p></details>
- <details class="faq"><summary>What do the red LED flashes on a slide out controller mean?</summary><p>On Lippert's in-wall controller the red LED blinks two to nine times to report a code, and the green LED blinks once for motor 1 or twice for motor 2. Code 2 is battery drop out below 6 volts while running, 3 is low battery below 8 volts at the start of a cycle, 4 is high battery above 18 volts, 5 is excessive motor current which also shows as one side continually stalling, 6 is a motor or motor wiring short, 8 is a wire short between the controller and the motor, and 9 is hall power shorted to ground. Energizing the extend and retract switch resets the board. These codes belong to that controller only.</p></details>
- <details class="faq"><summary>Can I drive with the slide out extended?</summary><p>No, and the risk is worse after a manual retraction. Lippert names transit bars for storage and transportation where a coach has them. On a rack and pinion system the manual override finishes by reinstalling the motors and checking each is seated with no gap between the mounting bracket and block, which is the maker's test that the room is held again. On an in-wall system the motors have to go back down into their couplers and their retention screws be refitted before anything is holding the room, and Lippert's own procedure stops before that step. A room that is in but not held can move on the road.</p></details>
- <details class="faq"><summary>Is a slide out fault usually the motor?</summary><p>No. Power and interlock problems come first on the list of causes, which is why the free checks are worth doing before any part is bought. A motor is a real failure, but so is a low battery, a tripped 30 amp breaker, an unsatisfied interlock, dirt in the rack, a detached cable, and a room that has simply gone out of adjustment.</p></details>
  <div class="card srcs">
  <h3 id="sources">Sources</h3>
  <ul>
