@@ -55,6 +55,8 @@ const PROBE = `(() => {
   const out = { url: location.pathname, findings: [], checked: 0 };
   const vis = (e) => { const s = getComputedStyle(e);
     if (s.display === 'none' || s.visibility === 'hidden' || parseFloat(s.opacity) === 0) return false;
+    // A hidden ANCESTOR leaves the element's own display alone; it just has no box.
+    if (!e.getClientRects().length) return false;
     return !e.closest('details:not([open])'); };
   // AN ATTACHED LABEL IS NOT "CONTENT ABOVE". The first sweep flagged 896 headings across 114
   // pages, and most of them were correct: a kicker (.sec-eyebrow) or a card icon sits 12-18px above
