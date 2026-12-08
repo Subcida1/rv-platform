@@ -6,14 +6,19 @@
     bottom: 'Fridge bottom shelf', door: 'Fridge door', cooler: 'Cooler' };
   var FRIDGE = ['top', 'middle', 'bottom', 'door'];
 
+  /* Cubic inches. Only part of any space is usable: air has to move and packages
+     never tile perfectly. These shares are our estimates. */
+  var FOOT = 1728, USABLE = 0.65;
   function makeSpots(setup) {
-    var cu = setup.cuft, spots = [];
-    function add(id, kind, label, cap) { spots.push({ id: id, kind: kind, label: label, cap: cap, used: 0, items: [], foods: [] }); }
-    if (setup.freezer) add('freezer', 'freezer', LABELS.freezer, Math.round(cu));
-    ['top', 'middle', 'bottom'].forEach(function (k) { add(k, k, LABELS[k], Math.round(cu * 0.8)); });
-    add('door', 'door', LABELS.door, Math.round(cu * 0.6));
-    if (setup.cooler) add('cooler', 'cooler', LABELS.cooler, 12);
-    for (var i = 1; i <= setup.pantry; i++) add('pantry-' + i, 'pantry', 'Pantry spot ' + i, 8);
+    var spots = [];
+    function add(id, kind, label, cuft) { spots.push({ id: id, kind: kind, label: label, cap: Math.round(cuft * FOOT), used: 0, items: [], foods: [] }); }
+    var f = setup.fridge * USABLE;
+    if (setup.freezer) add('freezer', 'freezer', LABELS.freezer, setup.freezer * USABLE);
+    ['top', 'middle', 'bottom'].forEach(function (k) { add(k, k, LABELS[k], f * 0.28); });
+    add('door', 'door', LABELS.door, f * 0.16);
+    /* A cooler gives about half its inside to ice. */
+    if (setup.cooler) add('cooler', 'cooler', LABELS.cooler, setup.cooler / 29.9 * 0.5);
+    for (var i = 1; i <= setup.pantry; i++) add('pantry-' + i, 'pantry', 'Pantry spot ' + i, setup.pantrySize * USABLE);
     return spots;
   }
 
@@ -37,46 +42,50 @@
   }
 
   function plan(setup, list) {
-    var qty = {};
-    (list || []).forEach(function (i) { if (!(i.id in qty)) qty[i.id] = i.qty; });
-    var chosen = D.FOODS.filter(function (f) { return f.id in qty; });
+    var wantedBy = {};
+    (list || []).forEach(function (i) { if (!(i.id in wantedBy)) wantedBy[i.id] = i; });
+    var chosen = D.FOODS.filter(function (f) { return f.id in wantedBy; });
     chosen.sort(function (a, b) { return (b.rawMeat ? 1 : 0) - (a.rawMeat ? 1 : 0); });
 
-    var spots = makeSpots(setup), unplaced = [], problems = [], wanted = {};
+    var spots = makeSpots(setup), unplaced = [], problems = [], told = {};
+    function problem(ids, text) { if (!told[text]) { told[text] = true; problems.push({ ids: ids, text: text }); } }
 
     chosen.forEach(function (food) {
+      var want = wantedBy[food.id];
+      var pack = food.sizes[want.size] || food.sizes[0];
       var short = !!food.days && food.days[1] < setup.days;
       var kinds = food.spots.slice();
       if (short && food.freezable) kinds = ['freezer'].concat(kinds.filter(function (k) { return k !== 'freezer'; }));
-      var size = food.units * qty[food.id];
-      var best = null, bestClashes = null, exists = false;
 
-      for (var k = 0; k < kinds.length && !(best && !bestClashes.length); k++) {
-        for (var s = 0; s < spots.length; s++) {
-          var spot = spots[s];
-          if (spot.kind !== kinds[k]) continue;
-          exists = true;
-          if (blocked(food, spot)) continue;
-          if (spot.used + size > spot.cap) { wanted[spot.kind] = true; continue; }
-          var clashes = spot.foods.filter(function (o) { return clash(food, o); });
-          if (!best || clashes.length < bestClashes.length) { best = spot; bestClashes = clashes; }
-          if (!clashes.length) break;
+      /* One package at a time, so six cans or three jugs can spread over shelves. */
+      for (var n = 0; n < want.count; n++) {
+        var best = null, bestClashes = null, exists = false;
+        for (var k = 0; k < kinds.length && !(best && !bestClashes.length); k++) {
+          for (var s = 0; s < spots.length; s++) {
+            var spot = spots[s];
+            if (spot.kind !== kinds[k]) continue;
+            exists = true;
+            if (blocked(food, spot) || spot.used + pack.cuin > spot.cap) continue;
+            var clashes = spot.foods.filter(function (o) { return o.id !== food.id && clash(food, o); });
+            if (!best || clashes.length < bestClashes.length) { best = spot; bestClashes = clashes; }
+            if (!clashes.length) break;
+          }
         }
+        if (!best) {
+          unplaced.push({ id: food.id, count: want.count - n, reason: exists ? 'No room' : 'Needs a freezer or cooler' });
+          break;
+        }
+        bestClashes.forEach(function (o) {
+          problem([o.id, food.id], o.name + ' and ' + food.name.toLowerCase() + ' ' + clash(food, o) + '. There was no separate spot with room.');
+        });
+        var note = food.note;
+        if (short && best.kind === 'freezer') note = 'Freeze it; thaw in the fridge.';
+        else if (short) problem([food.id], food.name + ' will not last the whole trip. Eat it early or leave it behind.');
+        best.used += pack.cuin;
+        var there = best.items.filter(function (i) { return i.id === food.id; })[0];
+        if (there) there.count++;
+        else { best.foods.push(food); best.items.push({ id: food.id, size: want.size, count: 1, note: note }); }
       }
-
-      if (!best) {
-        unplaced.push({ id: food.id, reason: exists ? 'No room' : 'Needs a freezer or cooler' });
-        return;
-      }
-      bestClashes.forEach(function (o) {
-        problems.push({ ids: [o.id, food.id], text: o.name + ' and ' + food.name.toLowerCase() + ' ' + clash(food, o) + '. There was no separate spot with room.' });
-      });
-      var note = food.note;
-      if (short && best.kind === 'freezer') note = 'Freeze it; thaw in the fridge.';
-      else if (short) problems.push({ ids: [food.id], text: food.name + ' will not last the whole trip. Eat it early or leave it behind.' });
-      best.used += size;
-      best.foods.push(food);
-      best.items.push({ id: food.id, qty: qty[food.id], note: note });
     });
 
     function level(kinds) {
@@ -89,7 +98,7 @@
         return u.reason === 'No room' && kinds.indexOf(f.spots[0]) > -1;
       });
       var ratio = used / cap;
-      return over || ratio > 0.85 ? 'full' : ratio > 0.6 ? 'filling' : 'room';
+      return { level: over || ratio > 0.85 ? 'full' : ratio > 0.6 ? 'filling' : 'room', used: used / FOOT, cap: cap / FOOT };
     }
 
     var eatFirst = [];
@@ -110,7 +119,7 @@
     if (spots.some(function (s) { return s.kind === 'freezer' && s.foods.some(function (f) { return f.rawMeat; }); })) tips.push('Chill meat in the fridge before it goes in the freezer.');
 
     return {
-      spots: spots.map(function (s) { return { id: s.id, label: s.label, items: s.items }; }),
+      spots: spots.map(function (s) { return { id: s.id, label: s.label, items: s.items, used: s.used, cap: s.cap }; }),
       unplaced: unplaced,
       problems: problems,
       fill: { fridge: level(FRIDGE), freezer: level(['freezer']), cooler: level(['cooler']), pantry: level(['pantry']) },

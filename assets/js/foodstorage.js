@@ -7,187 +7,239 @@
   var KEY = 'originrv.foodstorage.v1';
 
   function byId(id) { return D.FOODS.filter(function (f) { return f.id === id; })[0]; }
-  function whole(v, min, max, fallback) { return typeof v === 'number' && v >= min && v <= max && Math.floor(v) === v ? v : fallback; }
+  function within(v, min, max, fallback) { return typeof v === 'number' && v >= min && v <= max ? v : fallback; }
+  function whole(v, min, max, fallback) { return Math.floor(v) === v ? within(v, min, max, fallback) : fallback; }
 
-  /* Anything unreadable or out of range falls back rather than breaking the tool. */
+  /* Anything unreadable or out of range falls back rather than breaking the app. */
   function load(raw) {
     var s = null;
     try { s = JSON.parse(raw); } catch (e) { s = null; }
     s = s && typeof s === 'object' ? s : {};
-    var u = s.setup || {};
+    var u = s.setup || {}, std = D.FRIDGES[1];
     var list = (Array.isArray(s.list) ? s.list : []).filter(function (i) { return i && byId(i.id); })
-      .map(function (i) { return { id: i.id, qty: whole(i.qty, 1, 3, 1) }; });
+      .map(function (i) {
+        return { id: i.id, size: whole(i.size, 0, byId(i.id).sizes.length - 1, 0), count: whole(i.count, 1, 24, 1), at: within(i.at, 0, 4e12, Date.now()) };
+      });
     return {
-      setup: { cuft: whole(u.cuft, 2, 30, 7), freezer: u.freezer !== false, cooler: u.cooler === true,
-        pantry: whole(u.pantry, 1, 4, 2), days: whole(u.days, 1, 60, 7) },
+      setup: { type: ['absorption', 'compressor', 'residential'].indexOf(u.type) > -1 ? u.type : std.type,
+        fridge: within(u.fridge, 1, 30, std.fridge), freezer: within(u.freezer, 0, 12, std.freezer),
+        cooler: within(u.cooler, 0, 150, 0), pantry: whole(u.pantry, 1, 4, 2),
+        pantrySize: within(u.pantrySize, 0.5, 12, 2), days: whole(u.days, 1, 60, 7) },
       list: list,
-      packed: Array.isArray(s.packed) ? s.packed.filter(byId) : [],
-      ready: s.ready === true
+      buy: Array.isArray(s.buy) ? s.buy.filter(byId) : [],
+      seen: s.seen === true,
+      mode: s.mode === 'light' || s.mode === 'dark' ? s.mode : null
     };
   }
 
   if (node) { module.exports = { load: load }; return; }
-  var host = root.document.getElementById('fs-app');
+
+  var doc = root.document, host = doc.getElementById('fs-app');
   if (!host) return;
-  var doc = root.document;
+  var E = root.FS_ENGINE, DAY = 864e5;
+  var ICON = { 'raw-chicken': '🍗', 'raw-beef': '🥩', 'pork-chops': '🍖', 'fresh-fish': '🐟', bacon: '🥓', 'deli-meat': '🥪', leftovers: '🍲', milk: '🥛', eggs: '🥚', cheese: '🧀', butter: '🧈', yogurt: '🍶', 'cream-cheese': '🥯', mayo: '🫙', potatoes: '🥔', onions: '🧅', garlic: '🧄', tomatoes: '🍅', cucumbers: '🥒', 'bell-peppers': '🫑', bananas: '🍌', apples: '🍎', grapes: '🍇', lemons: '🍋', 'leafy-greens': '🥬', carrots: '🥕', celery: '🌿', avocados: '🥑', berries: '🫐', bread: '🍞', tortillas: '🫓', 'pasta-grains': '🍝', 'cooking-oil': '🫒', 'peanut-butter': '🥜', coffee: '☕', condiments: '🌭', 'crackers-chips': '🍿', 'canned-goods': '🥫' };
+  var TYPES = { absorption: 'RV gas absorption', compressor: 'RV 12V compressor', residential: 'Residential' };
+  var GROUPS = { meat: 'Meat', dairy: 'Dairy and cooked', produce: 'Produce', dry: 'Dry goods' };
 
   var raw = null;
   try { raw = root.localStorage.getItem(KEY); } catch (e) {}
-  var state = load(raw), open = null, query = '', editing = !state.ready;
+  var S = load(raw), tab = 'kitchen', sel = null, query = '', timer;
+  if (!S.seen) {
+    /* A sample kitchen, so the first visit shows what this does. */
+    var now = Date.now();
+    S.list = [['raw-chicken', 0, 1], ['milk', 0, 1], ['eggs', 0, 1], ['leftovers', 1, 2], ['leafy-greens', 0, 1], ['apples', 0, 1], ['condiments', 1, 1], ['onions', 0, 1], ['potatoes', 0, 1], ['bread', 0, 1], ['canned-goods', 1, 1]]
+      .map(function (a) { return { id: a[0], size: a[1], count: a[2], at: now - (a[0] === 'leftovers' ? 2 : 0) * DAY }; });
+    S.seen = true;
+  }
 
-  function save() { try { root.localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+  function save() { try { root.localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function $(id) { return doc.getElementById(id); }
-  function inList(id) { return state.list.filter(function (i) { return i.id === id; })[0]; }
-  function btn(act, arg, label, on, extra) {
-    return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-act="' + act + '" data-arg="' + arg + '" data-key="' + act + '-' + arg + '"' + (extra || '') + '>' + label + '</button>';
+  function item(id) { return S.list.filter(function (i) { return i.id === id; })[0]; }
+  function age(i) { return Math.floor((Date.now() - i.at) / DAY); }
+  function wide() { return root.matchMedia('(min-width: 960px)').matches; }
+  function btn(act, arg, label, cls, extra) { return '<button type="button" class="' + cls + '" data-act="' + act + '" data-arg="' + arg + '" data-key="' + act + '-' + arg + '"' + (extra || '') + '>' + label + '</button>'; }
+  function pick(act, arg, label, on) { return btn(act, arg, label, 'fs-act' + (on ? ' on' : ''), ' aria-pressed="' + on + '"'); }
+  function spotOf(r, id) { return r.spots.filter(function (s) { return s.items.some(function (i) { return i.id === id; }); }); }
+  function mode() { return S.mode || (root.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
+  function cu(n) { return (Math.round(n * 10) / 10).toString(); }
+
+  function due(r) {
+    return S.list.map(function (i) {
+      var f = byId(i.id), at = spotOf(r, i.id);
+      if (!f.days || (at.length && at.every(function (s) { return s.id === 'freezer'; }))) return null;
+      return { i: i, f: f, left: f.days[1] - age(i) };
+    }).filter(Boolean).sort(function (a, b) { return a.left - b.left; });
+  }
+  function leftText(d) { return d.left < 0 ? 'Past its time' : d.left === 0 ? 'Last day' : d.left + (d.left > 1 ? ' days' : ' day') + ' left at most'; }
+
+  function tile(r, id, count, soon) {
+    var f = byId(id);
+    var warn = soon[id] || r.problems.some(function (p) { return p.ids.length > 1 && p.ids.indexOf(id) > -1; });
+    return btn('sel', id, '<i aria-hidden="true">' + ICON[id] + '</i><span>' + esc(f.name.replace(' (opened)', '')) + '</span>' +
+      (count > 1 ? '<em>x' + count + '</em>' : '') + (warn ? '<u aria-label="needs attention">!</u>' : ''), 'fs-food' + (sel === id ? ' on' : '') + (warn ? ' warn' : ''));
+  }
+  function shelf(r, id, label, soon) {
+    var s = r.spots.filter(function (x) { return x.id === id; })[0];
+    return '<div class="fs-shelf fs-' + id.replace(/-\d/, '') + '"><span class="fs-lab">' + label + '</span><div class="fs-row">' +
+      s.items.map(function (i) { return tile(r, i.id, i.count, soon); }).join('') + '</div></div>';
+  }
+  function box(cls, title, m, body) {
+    var word = { room: 'Room left', filling: 'Filling up', full: 'Too full' }[m.level];
+    return '<section class="fs-box ' + cls + '"><h2><span>' + title + '</span><small><b>' + word + '</b> ' + cu(m.used) + ' of ' + cu(m.cap) + ' cu ft</small></h2>' +
+      '<span class="fs-meter" aria-hidden="true"><i style="width:' + Math.min(100, Math.round(m.used / m.cap * 100)) + '%"></i></span>' + body + '</section>';
   }
 
-  function setupHtml() {
-    var s = state.setup;
-    if (!editing) {
-      return '<p class="fs-summary"><span><b>' + s.cuft + ' cu ft fridge</b>, ' + (s.freezer ? 'freezer, ' : '') + (s.cooler ? 'cooler, ' : '') +
-        s.pantry + ' pantry spot' + (s.pantry > 1 ? 's' : '') + ', ' + s.days + ' day trip</span>' + btn('edit', '', 'Change', false) + '</p>';
-    }
-    function num(k, label, min, max) {
-      return '<div class="field"><label for="fs-' + k + '">' + label + '</label><input id="fs-' + k + '" data-num="' + k + '" type="number" inputmode="numeric" min="' + min + '" max="' + max + '" value="' + s[k] + '"></div>';
-    }
-    var sizes = Object.keys(D.SIZES).map(function (k) {
-      return btn('size', D.SIZES[k], k.charAt(0).toUpperCase() + k.slice(1), s.cuft === D.SIZES[k], ' aria-pressed="' + (s.cuft === D.SIZES[k]) + '"');
-    }).join('');
-    return '<h2 class="form-legend">My RV</h2><div class="fs-chips" role="group" aria-label="Fridge size">' + sizes + '</div>' +
-      '<div class="fs-nums">' + num('cuft', 'Fridge, cu ft', 2, 30) + num('pantry', 'Pantry spots', 1, 4) + num('days', 'Trip, days', 1, 60) + '</div>' +
-      '<div class="fs-chips">' + btn('toggle', 'freezer', 'Freezer', s.freezer, ' aria-pressed="' + s.freezer + '"') +
-      btn('toggle', 'cooler', 'Cooler', s.cooler, ' aria-pressed="' + s.cooler + '"') + '</div>' +
-      '<p><button type="button" class="btn btn-primary btn-sm" data-act="done" data-key="done-">Done</button></p>';
-  }
-
-  function chipsHtml() {
-    var q = query.trim().toLowerCase();
-    var names = { meat: 'Meat', dairy: 'Dairy and cooked', produce: 'Produce', dry: 'Dry goods' };
-    var html = Object.keys(names).map(function (g) {
-      var foods = D.FOODS.filter(function (f) { return f.group === g && f.name.toLowerCase().indexOf(q) > -1; });
-      if (!foods.length) return '';
-      return '<h3 class="fs-group">' + names[g] + '</h3><div class="fs-chips">' + foods.map(function (f) {
-        return btn('food', f.id, esc(f.name), !!inList(f.id), ' aria-pressed="' + !!inList(f.id) + '"');
-      }).join('') + '</div>';
-    }).join('');
-    return html || '<p class="note-sm">Not in the list yet.</p>';
-  }
-
-  /* The quick answer for one food: where, why, keep away from. */
-  function answerHtml() {
-    var f = open && byId(open), item = open && inList(open);
-    if (!f || !item) return '';
-    var away = [];
-    if (f.id === 'onions') away.push('potatoes');
-    if (f.id === 'potatoes') away.push('onions');
-    D.FOODS.forEach(function (o) { if ((f.gasMaker && o.gasSensitive) || (f.gasSensitive && o.gasMaker)) away.push(o.name.toLowerCase()); });
-    if (f.rawMeat) away.push('anything ready to eat');
-    /* Say where this plan actually put it, which may not be its first choice. */
-    var put = null;
-    E.plan(state.setup, state.list).spots.forEach(function (s) {
-      s.items.forEach(function (i) { if (i.id === f.id) put = { label: s.label, note: i.note }; });
-    });
-    return '<div class="fs-answer"><p><b>' + esc(f.name) + '</b>: ' + (put ? put.label + '. ' + esc(put.note) : 'no room in this plan.') + '</p>' +
-      (away.length ? '<p>Keep away from ' + away.join(', ') + '.</p>' : '') +
-      (f.days ? '<p>Keeps ' + days(f.days) + ' in the fridge (<a href="' + D.SOURCES[f.source].url + '" target="_blank" rel="noopener">source</a>).</p>' : '') +
-      '<div class="fs-chips" role="group" aria-label="How much">' + ['A little', 'Some', 'A lot'].map(function (l, i) {
-        return btn('qty', i + 1, l, item.qty === i + 1, ' aria-pressed="' + (item.qty === i + 1) + '"');
-      }).join('') + btn('remove', f.id, 'Remove', false) + '</div></div>';
-  }
-
-  function days(d) { return d[0] === d[1] ? 'about ' + d[0] + ' days' : d[0] + ' to ' + d[1] + ' days'; }
-
-  function planHtml() {
-    if (!state.list.length) return '<h2 class="form-legend">Your plan</h2><p class="fs-idle">Tap the food you are bringing. Each thing gets a spot here.</p>';
-    var r = E.plan(state.setup, state.list), h = '<h2 class="form-legend">Your plan</h2>';
-    var trouble = r.problems.map(function (p) { return '<li>' + esc(p.text) + '</li>'; })
-      .concat(r.unplaced.map(function (u) { return '<li><b>' + esc(byId(u.id).name) + '</b>: ' + u.reason.toLowerCase() + '.</li>'; }));
-    h += trouble.length ? '<div class="fs-trouble"><h3>Sort these out</h3><ul>' + trouble.join('') + '</ul></div>' : '<p class="fs-clear">No conflicts found</p>';
-    var words = { room: 'Room left', filling: 'Filling up', full: 'Too full' };
-    var names = { fridge: 'Fridge', freezer: 'Freezer', cooler: 'Cooler', pantry: 'Pantry' };
-    h += '<dl class="fs-fill">' + Object.keys(names).filter(function (k) { return r.fill[k]; }).map(function (k) {
-      return '<div class="fs-' + r.fill[k] + '"><dt>' + names[k] + '</dt><dd>' + words[r.fill[k]] + '</dd><span class="fs-bar" aria-hidden="true"><i></i></span></div>';
-    }).join('') + '</dl><p class="note-sm">Fill is a rough estimate from typical package sizes.</p>';
-    r.spots.forEach(function (s) {
-      if (!s.items.length) return;
-      h += '<h3 class="fs-spot">' + s.label + '</h3><ul class="fs-items">' + s.items.map(function (i) {
-        var done = state.packed.indexOf(i.id) > -1;
-        return '<li><label><input type="checkbox" data-pack="' + i.id + '" data-key="pack-' + i.id + '"' + (done ? ' checked' : '') + '><span><b>' +
-          esc(byId(i.id).name) + '</b>' + (i.note ? '<small>' + esc(i.note) + '</small>' : '') + '</span></label></li>';
-      }).join('') + '</ul>';
-    });
-    if (r.eatFirst.length) {
-      h += '<h3 class="fs-spot">Eat first</h3><ol class="fs-eat">' + r.eatFirst.map(function (e) {
-        return '<li>' + esc(byId(e.id).name) + ' <small>' + days(e.days) + '</small></li>';
-      }).join('') + '</ol>';
-    }
-    if (r.tips.length) h += '<h3 class="fs-spot">Loading the fridge</h3><ul class="fs-tips">' + r.tips.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul>';
-    var packed = state.list.filter(function (i) { return state.packed.indexOf(i.id) > -1; }).length;
-    h += '<p class="note-sm">' + packed + ' of ' + state.list.length + ' packed. Your list is saved in this browser for next time.</p>' +
-      '<div class="fs-chips">' + btn('unpack', '', 'New trip, untick all', false) + btn('clear', '', 'Clear my food', false) + '</div>';
-    h += '<p class="note-sm">Estimates, not food safety advice. Check your fridge with a thermometer; it should be 40&#176;F or below. If in doubt, throw it out.</p>';
+  function kitchen(r) {
+    var list = due(r), soon = {}, h = '';
+    list.forEach(function (d) { if (d.left <= 1) soon[d.i.id] = true; });
+    var out = r.problems.map(function (p) { return p.text; }).concat(r.unplaced.map(function (u) {
+      return byId(u.id).name + (u.count > 1 ? ' x' + u.count : '') + ': ' + u.reason.toLowerCase() + '.';
+    }));
+    if (list[0] && list[0].left <= 2) h += '<div class="fs-note"><b>Eat next: ' + ICON[list[0].i.id] + ' ' + esc(list[0].f.name) + '</b>, ' + leftText(list[0]).toLowerCase() + '.</div>';
+    if (out.length) h += '<div class="fs-note"><b>Sort these out</b><ul>' + out.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>';
+    h += '<div class="fs-boxes"><div>';
+    if (r.fill.freezer) h += box('', 'Freezer', r.fill.freezer, shelf(r, 'freezer', '', soon));
+    h += box('', 'Fridge', r.fill.fridge, '<div class="fs-fridge"><div>' + shelf(r, 'top', 'Top, under the fins', soon) + shelf(r, 'middle', 'Middle', soon) + shelf(r, 'bottom', 'Bottom, raw meat', soon) + '</div>' + shelf(r, 'door', 'Door', soon) + '</div>');
+    h += '</div><div>';
+    var p = '';
+    for (var n = 1; n <= S.setup.pantry; n++) p += shelf(r, 'pantry-' + n, 'Spot ' + n, soon);
+    h += box('', 'Pantry', r.fill.pantry, p);
+    if (r.fill.cooler) h += box('', 'Cooler', r.fill.cooler, shelf(r, 'cooler', '', soon));
+    if (r.tips.length) h += '<details class="fs-card"><summary>Loading tips</summary><ul>' + r.tips.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul></details>';
+    h += '<p class="fs-fine">Space used is an estimate. Not food safety advice: keep the fridge at 40&#176;F or below, and if in doubt, throw it out.</p></div></div>';
     return h;
   }
 
-  host.innerHTML = '<div class="wc-layout"><div class="wc-form"><div class="panel panel-24" id="fs-setup"></div>' +
-    '<div class="panel panel-24"><h2 class="form-legend">My food</h2><div class="field"><label for="fs-q">Find a food</label>' +
-    '<input id="fs-q" type="search" autocomplete="off" placeholder="eggs"></div><div id="fs-answer"></div><div id="fs-foods"></div><p class="fs-jump" id="fs-jump"></p></div></div>' +
-    '<div class="wc-out" id="fs-plan" aria-live="polite"></div></div>';
+  function detail(r) {
+    var i = sel && item(sel);
+    if (!i) return '';
+    var f = byId(sel), at = spotOf(r, sel), d = due(r).filter(function (x) { return x.i.id === sel; })[0];
+    var where = at.map(function (s) { return s.label; }).join(' and ') || 'No room';
+    var note = at.length ? at[0].items.filter(function (x) { return x.id === sel; })[0].note : '';
+    return '<div class="fs-card fs-detail"><div class="fs-head"><b>' + ICON[sel] + ' ' + esc(f.name) + '</b>' + btn('close', '', '&#10005;', 'fs-x', ' aria-label="Close"') + '</div>' +
+      '<p class="fs-where">' + where + '</p>' + (note ? '<p>' + esc(note) + '</p>' : '') +
+      '<p class="fs-fine">Added ' + (age(i) ? age(i) + (age(i) > 1 ? ' days ago' : ' day ago') : 'today') + (d ? '. ' + leftText(d) + ' (<a href="' + D.SOURCES[f.source].url + '" target="_blank" rel="noopener">source</a>)' : '') + '</p>' +
+      '<div class="fs-row" role="group" aria-label="Package size">' + f.sizes.map(function (z, n) { return pick('size', n, z.label, i.size === n); }).join('') + '</div>' +
+      '<div class="fs-row fs-count">' + btn('less', '', '-', 'fs-act', ' aria-label="One fewer"') + '<b>' + i.count + '</b>' + btn('more', '', '+', 'fs-act', ' aria-label="One more"') +
+      btn('used', sel, 'Used it up', 'fs-act fs-primary') + btn('drop', sel, 'Remove', 'fs-act') + '</div></div>';
+  }
+
+  function grid() {
+    var q = query.trim().toLowerCase();
+    var h = Object.keys(GROUPS).map(function (g) {
+      var foods = D.FOODS.filter(function (f) { return f.group === g && f.name.toLowerCase().indexOf(q) > -1; });
+      return foods.length ? '<h3>' + GROUPS[g] + '</h3><div class="fs-grid">' + foods.map(function (f) {
+        return btn('add', f.id, '<i aria-hidden="true">' + ICON[f.id] + '</i><span>' + esc(f.name.replace(' (opened)', '')) + '</span>', 'fs-food' + (item(f.id) ? ' on' : ''));
+      }).join('') + '</div>' : '';
+    }).join('');
+    return h || '<p>Not in the list yet.</p>';
+  }
+
+  function eat(r) {
+    var l = due(r);
+    return l.length ? l.map(function (d) {
+      return '<div class="fs-line"><i aria-hidden="true">' + ICON[d.i.id] + '</i><span><b>' + esc(d.f.name) + '</b><small>' + leftText(d) + '</small></span>' + btn('used', d.i.id, 'Used', 'fs-act') + '</div>';
+    }).join('') : '<p>Nothing with a clock on it right now.</p>';
+  }
+  function buy() {
+    return S.buy.length ? S.buy.map(function (id) {
+      return '<div class="fs-line"><i aria-hidden="true">' + ICON[id] + '</i><span><b>' + esc(byId(id).name) + '</b></span>' + btn('add', id, 'Got it', 'fs-act fs-primary') + '</div>';
+    }).join('') : '<p>Things you use up land here, ready for the next store run.</p>';
+  }
+
+  function rv() {
+    var u = S.setup;
+    function num(k, label, step) {
+      return '<label class="fs-num">' + label + '<input type="number" inputmode="decimal" step="' + step + '" data-num="' + k + '" data-key="num-' + k + '" value="' + u[k] + '"></label>';
+    }
+    var chosen = D.FRIDGES.filter(function (f) { return f.type === u.type && f.fridge === u.fridge && f.freezer === u.freezer; })[0];
+    return '<h3>Fridge type</h3><div class="fs-row">' + Object.keys(TYPES).map(function (t) { return pick('type', t, TYPES[t], u.type === t); }).join('') + '</div>' +
+      '<h3>Size</h3><div class="fs-row">' + D.FRIDGES.map(function (f, n) { return f.type === u.type ? pick('fridge', n, f.label, chosen === f) : ''; }).join('') + '</div>' +
+      '<div class="fs-nums">' + num('fridge', 'Fridge, cu ft', 0.1) + num('freezer', 'Freezer, cu ft', 0.1) + '</div>' +
+      (chosen && chosen.estimated ? '<p class="fs-fine">The split between fridge and freezer for this size is our estimate. Change it if your manual says otherwise.</p>' : '') +
+      '<h3>Pantry</h3><div class="fs-row">' + [[1, 'Small cabinets'], [2, 'Medium'], [4, 'Large']].map(function (a) { return pick('psize', a[0], a[1], u.pantrySize === a[0]); }).join('') + '</div>' +
+      '<div class="fs-nums">' + num('pantry', 'Separate spots', 1) + num('days', 'Trip, days', 1) + '</div>' +
+      '<h3>Cooler</h3><div class="fs-row">' + [[0, 'None'], [25, '25 qt'], [45, '45 qt'], [65, '65 qt']].map(function (a) { return pick('cooler', a[0], a[1], u.cooler === a[0]); }).join('') + '</div>' +
+      '<h3>Screen</h3><div class="fs-row">' + pick('mode', 'light', 'Day', mode() === 'light') + pick('mode', 'dark', 'Night', mode() === 'dark') + '</div>';
+  }
+
+  var TABS = [['kitchen', '🧊', 'Kitchen', 'My RV kitchen'], ['add', '➕', 'Add', 'Add food'], ['eat', '⏳', 'Eat first', 'Eat first'], ['buy', '🛒', 'Buy again', 'Buy again'], ['rv', '🚐', 'My RV', 'My RV']];
+
+  host.innerHTML = '<nav class="fs-nav" id="fs-nav" aria-label="App"></nav><div class="fs-main"><header class="fs-bar"><h1 id="fs-title"></h1><a href="/tools/">OriginRV tools</a></header>' +
+    '<div class="fs-view" id="fs-view"></div></div><aside class="fs-side" id="fs-side" aria-label="Add food"><div id="fs-detail"></div>' +
+    '<div id="fs-picker"><input class="fs-find" id="fs-q" type="search" autocomplete="off" aria-label="Find a food" placeholder="Find a food"><div id="fs-grid"></div></div></aside>' +
+    '<div class="fs-toast" id="fs-toast" role="status"></div>';
 
   function render() {
     var key = doc.activeElement && doc.activeElement.getAttribute('data-key');
-    $('fs-setup').innerHTML = setupHtml();
-    $('fs-answer').innerHTML = answerHtml();
-    $('fs-foods').innerHTML = chipsHtml();
-    $('fs-plan').innerHTML = planHtml();
-    $('fs-jump').innerHTML = state.list.length ? '<button type="button" class="btn btn-primary" data-act="jump" data-key="jump-">See my plan (' + state.list.length + ')</button>' : '';
+    var r = E.plan(S.setup, S.list), v = $('fs-view'), side = $('fs-side'), y = v.scrollTop, sy = side.scrollTop;
+    /* On a wide screen the food picker is always beside the kitchen, so there is no Add tab. */
+    if (wide() && tab === 'add') tab = 'kitchen';
+    doc.documentElement.setAttribute('data-mode', mode());
+    host.setAttribute('data-tab', tab);
+    host.setAttribute('data-sel', sel ? '1' : '');
+    var soon = due(r).filter(function (d) { return d.left <= 2; }).length;
+    $('fs-title').textContent = TABS.filter(function (t) { return t[0] === tab; })[0][3];
+    $('fs-nav').innerHTML = TABS.map(function (t) {
+      var n = t[0] === 'eat' ? soon : t[0] === 'buy' ? S.buy.length : 0;
+      return btn('tab', t[0], '<i aria-hidden="true">' + t[1] + '</i><span>' + t[2] + '</span>' + (n ? '<em>' + n + '</em>' : ''), 'fs-tab fs-tab-' + t[0] + (tab === t[0] ? ' on' : ''), tab === t[0] ? ' aria-current="page"' : '');
+    }).join('');
+    v.innerHTML = tab === 'eat' ? eat(r) : tab === 'buy' ? buy() : tab === 'rv' ? rv() : tab === 'add' ? '' : kitchen(r);
+    $('fs-detail').innerHTML = detail(r);
+    $('fs-grid').innerHTML = grid();
+    v.scrollTop = y;
+    side.scrollTop = sy;
     var back = key && host.querySelector('[data-key="' + key + '"]');
-    if (back) back.focus({ preventScroll: true });
+    if (back && back.offsetParent) back.focus({ preventScroll: true });
   }
+
+  function toast(t) { var e = $('fs-toast'); e.textContent = t; clearTimeout(timer); timer = setTimeout(function () { e.textContent = ''; }, 2600); }
+  function remove(id) { S.list = S.list.filter(function (i) { return i.id !== id; }); if (sel === id) sel = null; }
 
   host.addEventListener('click', function (ev) {
     var b = ev.target.closest('[data-act]');
     if (!b) return;
-    var act = b.getAttribute('data-act'), arg = b.getAttribute('data-arg');
-    if (act === 'jump') { $('fs-plan').scrollIntoView(); return; }
-    var before = b.getBoundingClientRect().top;
-    if (act === 'edit') editing = true;
-    if (act === 'done') { editing = false; state.ready = true; }
-    if (act === 'size') state.setup.cuft = Number(arg);
-    if (act === 'toggle') state.setup[arg] = !state.setup[arg];
-    if (act === 'food') {
-      /* First tap adds it and answers; tapping a chosen food shows its answer again. */
-      if (!inList(arg)) state.list.push({ id: arg, qty: 1 });
-      open = arg;
+    var act = b.getAttribute('data-act'), arg = b.getAttribute('data-arg'), i = sel && item(sel);
+    if (act === 'tab') { tab = arg; sel = null; $('fs-view').scrollTop = 0; }
+    if (act === 'sel') sel = sel === arg ? null : arg;
+    if (act === 'close') sel = null;
+    if (act === 'add') {
+      if (!item(arg)) {
+        S.list.push({ id: arg, size: 0, count: 1, at: Date.now() });
+        var at = spotOf(E.plan(S.setup, S.list), arg)[0];
+        toast(byId(arg).name + (at ? ' goes in: ' + at.label : ' does not fit'));
+      }
+      S.buy = S.buy.filter(function (x) { return x !== arg; });
+      sel = arg;
     }
-    if (act === 'qty' && inList(open)) inList(open).qty = Number(arg);
-    if (act === 'remove') {
-      state.list = state.list.filter(function (i) { return i.id !== arg; });
-      state.packed = state.packed.filter(function (i) { return i !== arg; });
-      open = null;
-    }
-    if (act === 'unpack') state.packed = [];
-    if (act === 'clear' && root.confirm('Clear your food list?')) { state.list = []; state.packed = []; open = null; }
+    if (act === 'size' && i) i.size = Number(arg);
+    if (act === 'more' && i) i.count = Math.min(24, i.count + 1);
+    if (act === 'less' && i) i.count = Math.max(1, i.count - 1);
+    if (act === 'used') { remove(arg); if (S.buy.indexOf(arg) < 0) S.buy.push(arg); toast(byId(arg).name + ' moved to Buy again'); }
+    if (act === 'drop') remove(arg);
+    if (act === 'type') { var first = D.FRIDGES.filter(function (f) { return f.type === arg; })[0]; S.setup.type = arg; S.setup.fridge = first.fridge; S.setup.freezer = first.freezer; }
+    if (act === 'fridge') { S.setup.fridge = D.FRIDGES[arg].fridge; S.setup.freezer = D.FRIDGES[arg].freezer; }
+    if (act === 'psize') S.setup.pantrySize = Number(arg);
+    if (act === 'cooler') S.setup.cooler = Number(arg);
+    if (act === 'mode') S.mode = arg;
     save();
     render();
-    /* The answer box above the list changes height; keep the tapped button under the thumb. */
-    var same = host.querySelector('[data-key="' + act + '-' + arg + '"]');
-    if (act === 'food' && same) root.scrollBy({ top: same.getBoundingClientRect().top - before, behavior: 'instant' });
   });
   host.addEventListener('change', function (ev) {
-    var pack = ev.target.getAttribute('data-pack'), num = ev.target.getAttribute('data-num');
-    if (pack) {
-      state.packed = state.packed.filter(function (i) { return i !== pack; });
-      if (ev.target.checked) state.packed.push(pack);
-    }
-    if (num) {
-      var v = Math.round(Number(ev.target.value)), min = Number(ev.target.min), max = Number(ev.target.max);
-      if (v) state.setup[num] = Math.min(max, Math.max(min, v));
-    }
-    if (pack || num) { save(); render(); }
+    var k = ev.target.getAttribute('data-num');
+    if (!k) return;
+    /* load() already knows every limit; anything outside it falls back. */
+    var next = {}, p;
+    for (p in S.setup) next[p] = S.setup[p];
+    if (ev.target.value !== '') next[k] = Number(ev.target.value);
+    var checked = load(JSON.stringify({ setup: next })).setup;
+    S.setup[k] = checked[k] === next[k] ? next[k] : S.setup[k];
+    save();
+    render();
   });
-  $('fs-q').addEventListener('input', function (ev) { query = ev.target.value; $('fs-foods').innerHTML = chipsHtml(); });
+  $('fs-q').addEventListener('input', function (ev) { query = ev.target.value; $('fs-grid').innerHTML = grid(); });
+  doc.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && sel) { sel = null; render(); } });
+  root.matchMedia('(min-width: 960px)').addEventListener('change', render);
   render();
 })(this);
