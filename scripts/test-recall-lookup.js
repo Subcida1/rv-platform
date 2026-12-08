@@ -249,7 +249,7 @@ if (fs.existsSync(CA)) {
   check('every tag has a label a reader can read',
         T.TAGS.every((t) => !!t.id && !!t.label
           && Object.prototype.toString.call(t.re) === '[object RegExp]'));
-  check('tagLine joins labels rather than ids', T.tagLine(['fire', 'propane']) === 'Fire risk \u00b7 Propane',
+  check('tagLine joins labels rather than ids', T.tagLine(['fire', 'propane']) === 'Fire risk, Propane',
         T.tagLine(['fire', 'propane']));
 })();
 

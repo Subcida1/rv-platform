@@ -31,13 +31,21 @@
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
 if(m!=='dark'&&m!=='light'){m=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
 document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
-<!-- Google tag (gtag.js) -->
+<script>
+    /* An older shared link carries ?vin=. Move it after # before analytics can read the address. */
+    (function () {
+      var m = /[?&]vin=([^&#]*)/.exec(location.search);
+      if (m && history.replaceState) history.replaceState(null, '', location.pathname + '#vin=' + m[1]);
+    })();
+  </script>
+  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-G8X4MQ0P3X"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-G8X4MQ0P3X');
+    /* a VIN can be in the address; it is not reported to analytics */
+    gtag('config', 'G-G8X4MQ0P3X', { page_location: location.origin + location.pathname });
   </script>
 </head>
 <body class="g-theme-mist tool-page">
@@ -65,11 +73,17 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
       </div>
       <button class="btn btn-primary" type="button" data-rl="decode">Look it up</button>
      </div>
+     <div class="panel panel-24"><h2 class="form-legend">Or search by year, make and model</h2><p class="muted">Use this for the coach on a motorhome, or when you do not have the VIN. The model year is on your registration or title, and the make and model are usually on those too.</p>
+      <div class="field"><label for="rl-year">Model year</label><input id="rl-year" type="text" inputmode="numeric" maxlength="4" placeholder="2021"></div>
+      <div class="field"><label for="rl-make">Make</label><input id="rl-make" type="text" list="rl-makes" autocomplete="off" placeholder="Winnebago"><datalist id="rl-makes"><option value="Airstream"></option><option value="Alliance RV"></option><option value="American Coach"></option><option value="Bigfoot"></option><option value="Brinkley RV"></option><option value="Coach House"></option><option value="Coachmen"></option><option value="CrossRoads"></option><option value="Cruiser RV"></option><option value="DRV"></option><option value="Dutchmen"></option><option value="Entegra Coach"></option><option value="Escape Trailer"></option><option value="Fleetwood"></option><option value="Forest River"></option><option value="Grand Design"></option><option value="Gulf Stream"></option><option value="Heartland"></option><option value="Highland Ridge"></option><option value="Host Campers"></option><option value="Jayco"></option><option value="Keystone RV"></option><option value="KZ RV"></option><option value="Lance Campers"></option><option value="Monaco"></option><option value="Newmar"></option><option value="Oliver Travel Trailers"></option><option value="Open Range"></option><option value="Outdoors RV"></option><option value="Palomino"></option><option value="Prime Time"></option><option value="Renegade RV"></option><option value="Shasta"></option><option value="Starcraft"></option><option value="Sunset Park RV"></option><option value="TAXA Outdoors"></option><option value="Thor Motor Coach"></option><option value="Tiffin"></option><option value="Triple E"></option><option value="Viking"></option><option value="Winnebago"></option></datalist></div>
+      <div class="field"><label for="rl-model">Model</label><input id="rl-model" type="text" list="rl-models" autocomplete="off" placeholder="View"><datalist id="rl-models"></datalist><p class="muted">Once the year and make are filled in, this box suggests some of the models NHTSA has recalls filed under.</p></div>
+      <p id="rl-search-msg" class="body-15" role="alert"></p>
+      <button class="btn btn-primary" type="button" data-rl="search">Search recalls</button></div>
     </div>
     <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
 
     <h2>What a recall lookup can and cannot tell you</h2>
-    <p>A recall is filed against a range of VINs, not against a model year. So a list for your make, model and year is a screen, and the only way to know whether your unit is inside the range is to check the VIN with the maker. This tool does that when the maker publishes a lookup, and it says so when the maker does not.</p>
+    <p>A recall is filed against a range of VINs, not against a model year. So a list for your make, model and year is a screen, and the only way to know whether your unit is inside the range is to check the VIN with the maker. When the maker publishes its own VIN lookup, the result links to it.</p>
     <p>The other half of the answer is the complaint file. A complaint is an owner's report rather than a finding by anyone, so a single one means little. A cluster of them on one component is sometimes what a recall is eventually made of, which is why they are shown beside the campaigns rather than hidden.</p>
 
     <h2>Why a motorhome's VIN is not the coach</h2>
@@ -82,7 +96,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     <h2>Reading a result</h2>
     <p>Each campaign comes with the hazard read out of its own wording, and the hazards are counted at the top of the list so you can see at a glance whether any of it is a fire or a brake before reading through the summaries. The counts are also the filter: pick one and the list shows only those campaigns.</p>
     <p>That reading is ours and not the agency's. NHTSA publishes the component and a consequence sentence and no hazard type, so the tags are derived from that text, which means they are a sorting aid rather than a verdict. The campaign's own words are always shown underneath the tag.</p>
-    <p>A result is also a link. Once a lookup has run, the address carries your VIN, so you can send somebody the exact list you are looking at, and a link you are sent runs the lookup by itself.</p>
+    <p>A VIN result is also a link. Once a VIN lookup has run, the address carries your VIN, so you can send somebody the exact list you are looking at, and a link you are sent runs the lookup by itself.</p>
 
     <h2>Where a campaign number leads</h2>
     <p>Every recall has a campaign number, and it is the thread that runs through everything else: the federal report, the maker's notice, and the repair instruction the dealer works from. The number NHTSA publishes looks like <b>21V685000</b>, and the first six characters identify the campaign: the year, the letter V for a vehicle campaign, and the sequence number.</p>
@@ -129,7 +143,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div id="site-footer" role="contentinfo"><!-- footer:start --><a class="to-top" href="/tools/rv-recall-lookup#top" onclick="return RV.toTop()">Back to top</a><div class="foot-top"><div class="wrap"><div class="foot-grid"><div class="foot-brand"><a class="logo foot-logo" href="/"><img class="logo-word" src="/assets/img/brand/lockup-960.png?v=668d5a2d" alt="OriginRV" width="960" height="270"></a><p>Every mile of the RV life, one toolkit.</p></div><div class="foot-col"><p class="foot-h">Tools</p><a href="/tools/fuel-cost">Fuel cost calculator</a><a href="/tools/watts-to-amps">Watts to amps</a><a href="/tools/solar-sizing">Solar sizing</a><a href="/tools/battery-runtime">Battery runtime</a><a href="/tools/weight-calculator">Weight &amp; towing</a><a href="/tools/rv-loan">RV loan</a><a href="/tools/rv-recall-lookup">Recall lookup</a><a href="/tools/tire-date-code">Tire date code</a><a href="/tools/food-storage">Food storage</a><a href="/tools/">All 17 tools</a></div><div class="foot-col"><p class="foot-h">Guides</p><a href="/guides/">All guides</a><a href="/guides/#electrical-and-charging">Electrical and charging</a><a href="/guides/#heat-cool-and-appliances">Heating, cooling and appliances</a><a href="/guides/#water-and-plumbing">Water and plumbing</a><a href="/guides/#body-slides-and-jacks">Body, slides and jacks</a><a href="/guides/#tires-towing-and-weight">Tires, towing and weight</a><a href="/guides/#winter-storage">Winter storage</a></div><div class="foot-col foot-dir"><p class="foot-h">Directory</p><a href="/directory/">Find RV service</a><a href="/directory/#claim">Add your business</a><a href="/directory/#seed">What a listing carries</a></div><div class="foot-col"><p class="foot-h">Manuals</p><a href="/manuals/">All RV manuals</a><a href="/manuals/brands">Owner manuals by brand</a><a href="/manuals/recalls">Recalls and bulletins</a><a href="/manuals/power-and-electrical">Electrical manuals</a><a href="/manuals/towing-and-running-gear">Towing manuals</a><a href="/manuals/kitchen-and-appliances">Kitchen manuals</a></div><div class="foot-col foot-co"><p class="foot-h">Company</p><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></div></div></div><div class="wrap foot-bottom"><span>© 2026 OriginRV. All rights reserved.</span><span class="foot-credit">Third-party photographs appear under the licenses credited beside each one, resized for display.</span><span class="legal"><a href="/">Home</a><a href="/directory/">Directory</a><a href="/guides/">Guides</a><a href="/privacy">Privacy</a></span></div></div><!-- footer:end --></div>
 <script src="assets/js/site.js?v=703e0148"></script>
 <script src="assets/js/recalls-ca.js?v=5b76eb44"></script>
-<script src="assets/js/recalllookup.js?v=01b81ca5"></script>
+<script src="assets/js/recalllookup.js?v=663eef08"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -92,7 +92,12 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <option value="4.5">Midwest and Northeast: OH, NY, MI (about 4.5)</option>
         <option value="4.0">Northwest: OR, WA (about 4.0)</option>
        </select>
-       <span class="hint">Peak sun hours are not hours of sunshine: they are the equivalent hours per day at full panel output, and the whole country runs from about 3 to 6.5 of them. The US average is about 5. If you want your exact location, NREL's PVWatts calculator gives it free.</span>
+       <span class="hint">Peak sun hours are not hours of sunshine: they are the equivalent hours per day at full panel output, and the whole country runs from about 3 to 6.5 of them. The US average is about 5. For your own spot, use the box below.</span>
+      </div>
+      <div class="field">
+       <label for="s-psh">Your own peak sun hours</label>
+       <input id="s-psh" type="text" inputmode="decimal" placeholder="4.2">
+       <span class="hint">Optional, and it replaces the region figure. Find it free in <a href="https://pvwatts.nlr.gov/" target="_blank" rel="noopener">NREL's PVWatts calculator</a>: enter where you camp, set the tilt to 0 under System Info because RV panels lie flat, then read the Solar Radiation column (kWh/m&#178;/day) for the months you travel. Use a number from 1 to 8; anything else is ignored.</span>
       </div>
       <div class="field">
        <label for="s-roof">Roof space for panels, square feet</label>
@@ -139,13 +144,13 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <div class="prose">
   <h2>Where the formula comes from</h2>
   <p>The sizing method is the one the panel and battery makers publish: daily watt-hours divided by peak sun hours gives the panel watts. Renogy states it as total solar wattage needed equals daily watt-hours divided by peak sun hours, and Battle Born states the same formula with a 2,400 watt-hour example that yields 600 watts at 4 peak sun hours. The derate factor, the share of nameplate power that actually reaches the batteries, comes from NREL: the PVWatts method defaults to 0.77, and this tool applies it.</p>
-  <p>On top of the derate, the makers recommend margin for imperfect days. Battle Born recommends adding 20 to 30 percent solar capacity when space allows, and Renogy rounds its worked example up from 200 to 250 or 300 watts. The tool shows the raw answer and the margined one, then turns the margined figure into whole panels at 200 and 100 watts and into the amps a charge controller has to pass at the bank's voltage.</p>
-  <p>Peak sun hours are the number that decides the answer, and the sun is lower in winter, so the same daily use needs a larger array in December than in July. The tool takes your own peak sun figure when you have one from a solar map for the months you camp, and warns below 3 that the array comes out larger than the region preset suggested.</p>
+  <p>On top of the derate, the makers recommend margin for imperfect days. Battle Born recommends adding 20 to 30 percent solar capacity when space allows, and Renogy rounds its worked example up from 200 to 250 or 300 watts. The tool shows the raw answer and the margined one, then turns the margined figure into whole 200 watt panels and into the amps a charge controller has to pass on a 12 volt bank.</p>
+  <p>Peak sun hours are the number that decides the answer, and the sun is lower in winter, so the same daily use needs a larger array in December than in July. The tool takes your own peak sun figure in place of the region preset when you have one for the months you camp.</p>
 
   <h2>What the answer means</h2>
   <p>The result is a starting point for shopping, not a guarantee. Panels flat on an RV roof face the sky rather than the sun, so winter and northern latitudes cut output below the rated hours. Shade, dirt on the panels, and a partially drained battery all cut it further. If the answer says 400 watts, buying 400 watts of panel and expecting a full recharge every day in Oregon in December will disappoint you; the same array in Arizona mostly won't.</p>
   <p>The bank figure is the other half of the same day. Renogy's sizing method is the one the tool follows: daily watt-hours become amp-hours at the bank's voltage, and the bank is then sized so that the day's use is only part of what it holds, because a battery discharged to empty every night does not last. The tool shows the one-day bank at the chemistry's usable share, then multiplies it by the days of autonomy you choose, which is the 2 to 3 days Renogy suggests for riding out a cloudy stretch in sunny areas.</p>
-  <p>Battle Born's rule of thumb: about 200 watts of solar per 100 amp-hours of lithium battery capacity, which is a sanity check on the sizing answer rather than a substitute for it. The tool applies it to the bank your own inputs produce and shows the watts per 100 amp-hours, so a figure far from 200 points at one of the inputs rather than at the formula. That guideline is a lithium figure; a lead-acid bank needs more amp-hours for the same usable energy, so the ratio sits lower and the tool says so instead of calling it a fault.</p>
+  <p>Battle Born's rule of thumb: about 200 watts of solar per 100 amp-hours of lithium battery capacity, which is a sanity check on the sizing answer rather than a substitute for it. Divide the panel watts above by the bank's amp-hours and multiply by 100 to check it yourself. A figure far from 200 is worth a second look at your inputs. The guideline is a lithium figure; a lead-acid bank needs more amp-hours for the same usable energy, so its ratio sits lower.</p>
 
   <h2>Where to go next</h2>
   <p><a href="/tools/battery-runtime">The battery runtime calculator</a> answers the other half: how long the bank carries you between charges. <a href="/tools/watts-to-amps">The watts to amps calculator</a> converts any appliance label into the draw it becomes on the battery. And when the array stops charging the bank, the <a href="/guides/rv-solar-not-charging">RV solar not charging guide</a> walks the panel, the controller and the battery in order. The parts page lists <a href="/parts/#part-solar-panels">the panels</a>, <a href="/parts/#part-solar-charge-controller">the controller</a> and <a href="/parts/#part-house-battery">the bank</a> as separate parts.</p>
@@ -176,6 +181,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=0700cba4"></script>
 <script src="assets/js/site.js?v=703e0148"></script>
-<script src="assets/js/solarsizing.js?v=179c2bd8"></script>
+<script src="assets/js/solarsizing.js?v=6a027b13"></script>
 </body>
 </html>

@@ -199,13 +199,14 @@
       var b = e.target.closest ? e.target.closest('button[data-cf]') : null;
       if (!b) return;
       if (b.getAttribute('data-cf') === 'reset') {
-        if (input) input.value = '';
         out.innerHTML = render({ step: 'idle' });
+        input = document.getElementById('cf-model');
         return;
       }
       if (b.getAttribute('data-cf') === 'find') run();
     });
-    if (input) input.addEventListener('keydown', function (e) {
+    out.addEventListener('keydown', function (e) {
+      if (e.target.id !== 'cf-model') return;
       if (e.key === 'Enter') { e.preventDefault(); run(); }
     });
 

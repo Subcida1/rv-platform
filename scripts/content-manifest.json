@@ -1099,10 +1099,10 @@
     "sources": []
   },
   "tools/battery-runtime.html": {
-    "hash": "13d74ad2ce72a15c",
+    "hash": "47c7b96329390f09",
     "status": "verified",
-    "verified_by": "Added the add-your-own appliance row: one '+ Add your own gear' button under the fixed daily-load rows that adds a custom row (name, a two-option connection choice between Wall outlet 120 V and 12 V / USB, watts, hours a day, and an X to remove), capped at five rows with the button disabling and a note explaining the cap. Rows are blank each visit (no persistence, matching the no-login posture). Also sharpened the builder hint to say watts not amps (the label shows both; watts is the bigger number, roughly amps times 120). Verified in real Chrome at 390px and 780px: the added row stacks cleanly (name and connection on one line, then watts, hours and remove aligned on the next), no overlap or overflow; a 50 W, 24 h wall-outlet row yields 1364 Wh (inverter loss applied), switching it to 12 V drops to 1200 Wh, and an 1800 W row trips the short-burst note. Tests 68/68; page-scripts, style and spelling gates green.",
-    "verified_at": "2026-12-06",
+    "verified_by": "Tools review 2026-12-08: accuracy and copy fixes (calculator logic, source links, form hints). Passed a separate read-only reviewer that did not make the edits, after two rounds of findings; sites that block automated fetches were not re-checked.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1287,30 +1287,30 @@
     "claims": []
   },
   "tools/rv-loan.html": {
-    "hash": "1b6907e36144929c",
+    "hash": "648b024372f426e2",
     "status": "verified",
-    "verified_by": "Hermes pass, 2026-12-03: content correction pass (rate-band averages, lender table re-sourced to LendingTree Nov 30 2026, disclosures, sub-580 note, range-row illustration label, sources re-worded). Verified against the live source; T shipped without the second-model pass on 2026-12-03.",
-    "verified_at": "2026-12-03",
+    "verified_by": "Tools review 2026-12-08: accuracy and copy fixes (calculator logic, source links, form hints). Passed a separate read-only reviewer that did not make the edits, after two rounds of findings; sites that block automated fetches were not re-checked.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "d80764afa6c16dcf",
+    "hash": "ba39efbe44d256a2",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "Tools review 2026-12-08: accuracy and copy fixes (calculator logic, source links, form hints). Passed a separate read-only reviewer that did not make the edits, after two rounds of findings; sites that block automated fetches were not re-checked.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/rv-toilet-valve.html": {
-    "hash": "0c9043bcb7980d38",
+    "hash": "536b296902970d1c",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "Tools review 2026-12-08: accuracy and copy fixes (calculator logic, source links, form hints). Passed a separate read-only reviewer that did not make the edits, after two rounds of findings; sites that block automated fetches were not re-checked.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1420,10 +1420,10 @@
     "claims": []
   },
   "tools/solar-sizing.html": {
-    "hash": "7b043dcbfbe79d40",
+    "hash": "d44a8cd434c0ab3e",
     "status": "verified",
-    "verified_by": "Battery-bank control rebuild 2026-12-05 (final): 'Battery chemistry' select replaced by a 3-button segmented group (Lithium / Lead-acid / Not sure, default Not sure) with a live bank line under it, so the control's effect shows where the reader acts; days rebuilt as segmented buttons; helper states these size the bank only. Controller sized at 12.0 V for every chemistry (CTRL_VOLTS), so chemistry and days move the bank only. Fresh-context review passed (test 81/0, page-scripts 1104 pages, live DOM at 390px, seg control drives the hidden input, controller stays 80 A across chemistries). Review found and I fixed: a controller-ladder boundary bug (now ctrlFor(), boundary-tested at 5/10/17/101 A); the lead/lithium 'times bigger' line now computed, not hardcoded; and both the lead comparison and the 'times bigger' line stay quiet at tiny inputs where both banks round to the same 10 Ah. Sources re-confirmed: Renogy and Battle Born for the 80/50 split; AGM and flooded share 50% (Ask The RV Engineer).",
-    "verified_at": "2026-12-04",
+    "verified_by": "Tools review 2026-12-08: accuracy and copy fixes (calculator logic, source links, form hints). Passed a separate read-only reviewer that did not make the edits, after two rounds of findings; sites that block automated fetches were not re-checked.",
+    "verified_at": "2026-12-08",
     "sources": [],
     "spec": null,
     "spec_waived": true,

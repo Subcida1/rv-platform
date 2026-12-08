@@ -46,7 +46,11 @@
    * kept intact first: "0308" must never pass through parseInt or Number, or the leading
    * zero is lost and it looks like a three-digit pre-2000 code. */
   function decode(raw) {
-    var s = String(raw == null ? '' : raw).replace(/\D/g, '');
+    var text = String(raw == null ? '' : raw).trim();
+    /* A whole code copied off the sidewall starts DOT, and its plant code can hold digits:
+       the date is the four digits at the very end. */
+    var whole = /^DOT\b.*?(\d{4})$/i.exec(text);
+    var s = whole ? whole[1] : text.replace(/\D/g, '');
     if (s.length !== 4) return null;
     var week = parseInt(s.slice(0, 2), 10);
     var yy = parseInt(s.slice(2, 4), 10);

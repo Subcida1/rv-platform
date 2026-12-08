@@ -144,7 +144,7 @@
       usable share, from the same amp-hours. The guard that decides whether it may be PRINTED lives
       in the render, because two figures that round the same read as broken. */
    if (chem === 'unsure') {
-     var leadWh = ah * VOLTS.lead;              // same amp-hours, lead-acid's 12.0 V
+     var leadWh = ah * (wiring === 'pair' || (wiring === 'series' && bankVolts > 0) ? b.volts : VOLTS.lead);   // same bank, lead-acid share
      out.hoursLead = (leadWh * USABLE.lead) / watts;
      out.hoursLeadInverter = out.hoursLead * INVERTER_EFF;
      out.compare = true;
@@ -427,13 +427,13 @@ function update() {
    if (wiring === 'pair') {
      rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Series keeps the amp-hours</b>' +
        '<span>Two 6-volt batteries in series add volts, not amp-hours: ' + fmt(ah, 0) + ' Ah at 12 volts, not ' +
-       fmt(ah * 2, 0) + '. The doubled figure is what the same pair gives in parallel, at 6 volts, which no 12-volt RV system runs on. Enter the amp-hours of ONE battery above.</span></div>' +
+       fmt(ah * 2, 0) + '. The doubled figure is what the same pair gives in parallel, at 6 volts, which no 12-volt RV system runs on. Enter the amp-hours of ONE battery of the pair above.</span></div>' +
        '<div class="v-val">' + fmt(ah, 0) + ' Ah</div></div>';
    }
    if (wiring === 'series') {
      rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Series bank voltage</b>' +
        '<span>Batteries in series add volts and keep amp-hours, so this is ' + fmt(ah, 0) + ' Ah at ' +
-       fmt(r.volts, 0) + ' volts. Enter the amp-hours of ONE battery and the voltage of the whole bank.</span></div>' +
+       fmt(r.volts, 1) + ' volts. Enter the amp-hours of ONE battery and the voltage of the whole bank.</span></div>' +
        '<div class="v-val">' + fmt(r.volts, 0) + ' V</div></div>';
    }
 
@@ -452,7 +452,7 @@ function update() {
    var cmp = comparison(r, shown, inverter);
    if (cmp) {
      rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>If it is lead-acid instead</b>' +
-       '<span>Same load on a lead-acid bank of the same watt-hours runs ' + cmp.text +
+       '<span>Same load on a lead-acid bank with the same amp-hours runs ' + cmp.text +
        '. For this estimate a lead-acid battery provides about 50 percent of its rated amp-hours before recharging is recommended, so it needs a bigger bank for the same runtime.</span></div>' +
        '<div class="v-val">' + cmp.hours + ' h</div></div>';
    }
@@ -478,7 +478,7 @@ function update() {
    // delivers less, which is the reader's business only when it bites them.
    if (sized !== 'lifepo4' && r.amps > r.bankAh / 10) {
      rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt"><b>This drains faster than the label is rated for</b>' +
-       '<span>' + fmt(r.amps, 1) + ' A out of a ' + fmt(r.bankAh, 0) + ' Ah lead-acid bank is a faster drain than the ten-hour rate the amp-hours on the label are measured at. A faster drain delivers less than the label figure, so expect fewer hours than the line above. The bank\'s own spec sheet lists its capacity at each rate.</span></div>' +
+       '<span>' + fmt(r.amps, 1) + ' A out of a ' + fmt(r.bankAh, 0) + ' Ah lead-acid bank is a much faster drain than the slow 20-hour rate lead-acid labels are usually measured at. A faster drain delivers less than the label figure, so expect fewer hours than the line above. The bank\'s own spec sheet lists its capacity at each rate.</span></div>' +
        '<div class="v-val">' + fmt(r.amps, 1) + ' A</div></div>';
    }
 
@@ -539,6 +539,11 @@ function update() {
      for (var i = 0; i < BUILDER_ROWS.length; i++) {
        var h = $('b-h-' + BUILDER_ROWS[i].id);
        if (h) h.value = '';
+     }
+     var customs = document.querySelectorAll ? document.querySelectorAll('#b-builder [data-custom]') : [];
+     for (var c = 0; c < customs.length; c++) {
+       var ch = $('b-h-' + customs[c].getAttribute('data-custom'));
+       if (ch) ch.value = '';
      }
      update();
    });

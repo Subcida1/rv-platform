@@ -88,10 +88,10 @@
       var stale = (lastTyped === 'e-watts') ? 'the amps box' : 'the watts box';
       return 'Both boxes have a number. Clear ' + stale + ', so the page knows which way to convert.';
     }
-    if (watts !== null && !(Math.abs(watts) > 0)) {
+    if (watts !== null && !(watts > 0)) {
       return 'Watts has to be a number above zero.';
     }
-    if (amps !== null && !(Math.abs(amps) > 0)) {
+    if (amps !== null && !(amps > 0)) {
       return 'Amps has to be a number above zero.';
     }
     if (watts !== null && watts > MAX_WATTS) {
@@ -112,7 +112,7 @@
         big = grp(fmt(watts / v, 2)) + ' amps';
         line = grp(watts) + ' watts at ' + v + ' volts';
       } else {
-        big = grp(amps * v) + ' watts';
+        big = grp(Math.round(amps * v * 100) / 100) + ' watts';
         line = fmt(amps, 1) + ' amps at ' + v + ' volts';
       }
       out += '<div class="w-total"><span>' + line + '</span><b>' + big + '</b><small>' +

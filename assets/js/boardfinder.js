@@ -229,13 +229,14 @@
       var b = e.target.closest ? e.target.closest('button[data-bf]') : null;
       if (!b) return;
       if (b.getAttribute('data-bf') === 'reset') {
-        if (input) input.value = '';
         out.innerHTML = render({ step: 'idle' });
+        input = document.getElementById('bf-model');
         return;
       }
       if (b.getAttribute('data-bf') === 'find') run();
     });
-    if (input) input.addEventListener('keydown', function (e) {
+    out.addEventListener('keydown', function (e) {
+      if (e.target.id !== 'bf-model') return;
       if (e.key === 'Enter') { e.preventDefault(); run(); }
     });
 

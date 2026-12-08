@@ -61,7 +61,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
       <div class="field">
        <label for="b-ah">Amp-hours, from the battery label<span class="req">*</span></label>
        <input id="b-ah" type="text" inputmode="decimal" placeholder="100">
-       <span class="hint">How to get it: printed on the battery label as Ah, for ONE battery. Batteries wired side by side (parallel) add their amp-hours. Batteries wired positive to negative (series) add volts and keep the same amp-hours. The wiring control below does that arithmetic, so enter one battery's figure and say how they are wired.</span>
+       <span class="hint">How to get it: printed on the battery label as Ah, for ONE battery. Batteries wired side by side (parallel) add their amp-hours. Batteries wired positive to negative (series) add volts and keep the same amp-hours. So for parallel batteries, add their amp-hours and enter the total. For batteries in series, enter one battery's figure and say how they are wired below.</span>
       </div>
       <div class="field">
        <span class="field-label" id="b-chem-label">Battery type<span class="req">*</span></span>
@@ -130,8 +130,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <div class="prose">
   <h2>Why chemistry decides the answer</h2>
   <p>The amp-hours on the label are the whole tank. How much of the tank you may use depends on the chemistry, because discharging a lead-acid battery deeply shortens its cycle life. Battle Born's comparison gives lead-acid chemistries roughly 50 percent usable capacity and lithium 80 to 100 percent, and Renogy states the same split as a sizing rule: for lead-acid, the standard depth of discharge is 50 percent, and for lithium it is 80 percent. This tool uses 50 percent for flooded and AGM, and 80 percent for lithium, which is the conservative end of the 80-to-100 range Battle Born publishes.</p>
-  <p>The other half of the math is the watt-hours. A 12-volt lithium battery is 12.8 volts nominal, so 100 amp-hours is 1,280 watt-hours, not 1,200. Dakota Lithium prints exactly that on its 100 amp-hour battery. The tool uses 12.8 volts for lithium and 12.0 for lead-acid, and says so in the result.</p>
-  <p>Batteries in series add volts and keep their amp-hours, and batteries in parallel add amp-hours and keep their volts. So two 225 amp-hour 6-volt golf-cart batteries in series make a 225 amp-hour 12-volt bank, 2,700 watt-hours, and not the 450 amp-hours that adding the two labels together suggests. The wiring control asks which shape the bank is and does that arithmetic, because a bank sized on the doubled figure plans for twice the runtime the bank has.</p>
+  <p>The other half of the math is the watt-hours. A 12-volt lithium battery is 12.8 volts nominal, so 100 amp-hours is 1,280 watt-hours, not 1,200. Dakota Lithium prints exactly that on its 100 amp-hour battery. For a 12-volt bank the tool uses 12.8 volts for lithium and 12.0 for lead-acid; a 6-volt pair counts as 12.0, and a series bank uses the voltage you enter. The result says which.</p>
+  <p>Batteries in series add volts and keep their amp-hours, and batteries in parallel add amp-hours and keep their volts. So two 225 amp-hour 6-volt golf-cart batteries in series make a 225 amp-hour 12-volt bank, 2,700 watt-hours, and not the 450 amp-hours that adding the two labels together suggests. The wiring control asks which shape the bank is so the volts come out right, because a bank sized on the doubled figure plans for twice the runtime the bank has.</p>
 
   <h2>What the answer means</h2>
   <p>The result is hours of runtime, not a promise. Cold weather cuts lead-acid capacity, high discharge rates cut it further, and an inverter running 120-volt gear from the batteries adds its own losses: Victron's datasheets put small 12-volt inverters at 87 to 92 percent at their best, and real-world average efficiency is lower than peak. Ticking the inverter box applies 88 percent, which sits inside that measured band, and the result still reads as optimistic because those figures are peak rather than average. The <a href="/tools/watts-to-amps">watts to amps calculator</a> converts any appliance label into the 12-volt draw it becomes through an inverter.</p>
@@ -147,6 +147,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     <li><a href="https://dakotalithium.com/product/dakota-lithium-12v-100ah-deep-cycle-lifepo4-marine-solar-battery/" target="_blank" rel="noopener">Dakota Lithium, 12V 100Ah battery</a>: the 12.8-volt nominal convention, 100 amp-hours as 1,280 watt-hours.</li>
     <li><a href="https://www.victronenergy.com/upload/documents/Datasheet-Inverter-180VA-1200VA-EN.pdf" target="_blank" rel="noopener">Victron Energy, Phoenix inverter datasheets (PDF)</a>: 12-volt inverter peak efficiencies of 87 to 92 percent, the basis for the inverter-loss caution.</li>
     <li><a href="https://askthervengineer.com/whats-my-rv-appliance-amp-draw/" target="_blank" rel="noopener">Ask The RV Engineer, RV appliance amp draw</a>: the 12-volt draws in the watts hint, LED, furnace, pump, television.</li>
+    <li><a href="https://www.cummins.com/en-na/generators/rv-generators/power-basics" target="_blank" rel="noopener">Cummins, RV generator power basics</a>: the 120-volt appliance wattages in the gear list.</li>
    </ul>
   </div>
 
@@ -162,6 +163,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=0700cba4"></script>
 <script src="assets/js/site.js?v=703e0148"></script>
-<script src="assets/js/batteryruntime.js?v=7c62cc1e"></script>
+<script src="assets/js/batteryruntime.js?v=3c0421f9"></script>
 </body>
 </html>

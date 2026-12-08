@@ -186,7 +186,9 @@
    var regionEl = $('s-region');
    var regionPsh = regionEl ? parseFloat(regionEl.value) : 5.0;
    var ownPsh = num('s-psh');
-   var psh = (ownPsh !== null && ownPsh > 0) ? ownPsh : regionPsh;
+   /* a decimal comma or a slipped point must not shrink the array tenfold */
+   if (ownPsh !== null && (ownPsh < 1 || ownPsh > 8)) ownPsh = null;
+   var psh = ownPsh !== null ? ownPsh : regionPsh;
    var days = num('s-days');
    if (days === null || days < 1) days = 2;
 
@@ -218,7 +220,7 @@
 
    var rows = '';
    rows += '<div class="w-total"><span>You need about</span><b>' + Math.round(margined).toLocaleString('en-US') +
-     ' W</b><small>of solar, sized for the darkest month you picked</small></div>';
+     ' W</b><small>of solar, for ' + fmt(psh, 1) + ' peak sun hours a day</small></div>';
 
    // The three answers. Labels lead, numbers are large, one short line each.
    rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt">' +
@@ -239,23 +241,25 @@
    var roofBox = $('s-roof');
    var roof = roofBox ? num('s-roof') : null;
    if (roof !== null && roof > 0) {
-     var f = fit(margined, roof);
+     /* the roof has to hold the panels on the shopping line, not the unrounded watts */
+     var f = fit(boughtW, roof);
      if (f.fits) {
        rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Roof fit</b>' +
          '<span>The array needs about ' + f.needSqft + ' sq ft and you have ' + fmt(roof, 0) +
          ' sq ft. It fits.</span></div><div class="v-val">Fits</div></div>';
      } else {
-       var short = Math.round(margined) - f.fitsWatts;
+       var short = boughtW - f.fitsWatts;
        var cover = Math.min(100, Math.round((f.fitsWatts * DERATE * psh / wh) * 100));
        rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt"><b>Roof fit</b>' +
          '<span>The array needs about ' + f.needSqft + ' sq ft and you have ' + fmt(roof, 0) +
          ' sq ft, so only ' + f.fitsPanels + (f.fitsPanels === 1 ? ' panel fits' : ' panels fit') +
-         ' (' + f.fitsWatts.toLocaleString('en-US') + ' W). That covers about ' + cover +
-         ' percent of this day.</span></div>' +
+         ' (' + f.fitsWatts.toLocaleString('en-US') + ' W). ' + (cover >= 100
+           ? 'That still covers this day, with less spare for poor weather.'
+           : 'That covers about ' + cover + ' percent of this day.') + '</span></div>' +
          '<div class="v-val">' + short.toLocaleString('en-US') + ' W short</div></div>';
        rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt"><b>What to do about it</b>' +
          '<span>Charge while driving with a DC-DC charger, add a portable panel, plan on partial coverage ' +
-         'on gray days, or shrink the biggest load. Cutting a load saves about three times its watts in panel.</span></div>' +
+         'on gray days, or shrink the biggest load. Every watt-hour you cut is panel you do not have to fit.</span></div>' +
          '<div class="v-val"></div></div>';
      }
    }
@@ -271,11 +275,10 @@
      ' / ' + Math.round(bk.usable * 100) + '% usable at ' + fmt(bk.volts, 1) +
      ' V = ' + Math.round(bk.ah).toLocaleString('en-US') + ' Ah. Controller: ' + boughtW.toLocaleString('en-US') +
      ' W of panel / ' + fmt(CTRL_VOLTS, 1) + ' V = ' + ampsBought + ' A, rounded up to ' + ctrlA + ' A.</p>' +
-     (ownPsh !== null && ownPsh > 0 && ownPsh < 4
-       ? '<p class="note-sm">You entered your own ' + fmt(ownPsh, 1) + ' peak sun hours; the sun is lower in winter, ' +
-         'so this array is sized for the months you camp.</p>' : '') +
-     '<p class="note-sm">The peak sun hours come from the region you picked. For your exact location, ' +
-     'NREL\'s free PVWatts calculator gives the number for the months you travel.</p>' +
+     (ownPsh !== null && ownPsh > 0
+       ? '<p class="note-sm">This uses your own ' + fmt(ownPsh, 1) + ' peak sun hours, not the region figure.</p>'
+       : '<p class="note-sm">The peak sun hours come from the region you picked. For your exact location, ' +
+         'enter your own figure under Where you camp.</p>') +
      '</details>';
 
    rows += '<div class="w-disclaimer">A starting point for shopping, not a guarantee. Panels flat on a roof, winter sun, shade, and a battery that is not empty when the sun comes up all move the real figure. The daily watt-hours from your own use, over a week, beat any table.</div>';
@@ -309,10 +312,10 @@
 
  var w = $('s-wh');
  if (w) w.addEventListener('input', update);
- ['s-region'].forEach(function (id) {
-   var el = $(id);
-   if (el) el.addEventListener('change', update);
- });
+ var regionSel = $('s-region');
+ if (regionSel) regionSel.addEventListener('change', update);
+ var pshBox = $('s-psh');
+ if (pshBox) pshBox.addEventListener('input', update);
  /* The two battery segmented controls. Each group drives a hidden input (which the math reads) and
     marks the chosen button. The chemistry group also swaps the hint under it, so the reader gets the
     one-line explanation for what they picked without leaving the block. */

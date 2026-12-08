@@ -41,9 +41,9 @@
       sourceTitle: 'Dometic VacuFlush 5000 Series operation manual',
       sourceUrl: 'https://media.dometic.com/externalassets/dometic-vacuflush-5006-_9108554828_64827.pdf',
       sourceNote: 'Dometic lists the water valve as a spare part held in the foot pedal, and names freeze damage and a leaking valve body as the reasons to replace it.',
-      routeTitle: "Dometic's parts pages",
-      routeUrl: 'https://www.dometic.com/en-us/category/boat/boat-toilets',
-      routeNote: 'Dometic publishes this family\u2019s valve number in its Sanitation Replacement Parts Guide, served from its parts pages.'
+      routeTitle: "Dometic support",
+      routeUrl: 'https://www.dometic.com/en-us/support',
+      routeNote: 'Dometic or one of its service partners can give you this family\u2019s valve number from the model label.'
     },
     'thetford-aqua-magic-v-vi': {
       maker: 'Thetford',
@@ -123,7 +123,7 @@
       /* The 300, 310, 320 and 400 series are all foot pedal, which the manuals state, so a
        * hand lever is not one of them. Thetford's hand lever is the Aqua-Magic V. */
       return a.brand === 'thetford' ? family('thetford-aqua-magic-v-vi')
-                                    : family('dometic-traveler-vacuflush');
+                                    : { result: 'dometic-hand' };
     }
 
     if (a.brand === 'thetford') {
@@ -152,7 +152,7 @@
     if (f.part) {
       rows += '<p class="body-15"><b>Part number ' + esc(f.part) + '</b>, the ' + esc(f.partName) + '.</p>';
     } else {
-      rows += '<p class="body-15"><b>The ' + esc(f.partName) + '</b>, whose number Dometic lists in its parts guide.</p>';
+      rows += '<p class="body-15"><b>The ' + esc(f.partName) + '</b>, whose number Dometic can confirm from your model label.</p>';
     }
     rows += '<p class="body-15"><b>' + esc(f.maker) + '</b>. ' + esc(f.name) + '.</p>';
     rows += '<p class="body-15"><b>Fits</b>: ' + esc(f.models) + '.</p>';
@@ -187,6 +187,14 @@
       return '<div class="panel panel-24">' + familyHtml(out.family)
            + '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" data-tv="reset">Start over</button></p>'
            + '</div>';
+    }
+
+    if (out.result === 'dometic-hand') {
+      return '<div class="panel panel-24"><p class="body-15"><b>This tool has no part number for a hand-lever Dometic.</b> '
+        + 'The Dometic families it covers flush with a foot pedal.</p>'
+        + '<p class="body-15">Read the model label on the toilet base and ask '
+        + '<a class="link" href="https://www.dometic.com/en-us/support" target="_blank" rel="noopener">Dometic support</a> for the valve that fits it.</p>'
+        + '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" data-tv="reset">Start over</button></p></div>';
     }
 
     if (out.result === 'two') {
