@@ -16,7 +16,7 @@ check('chicken', by('raw-chicken').days.join() === '1,2' && by('raw-chicken').sp
 check('eggs', by('eggs').days.join() === '21,35' && !by('eggs').freezable);
 check('no dairy figures', ['milk','cheese','butter','yogurt','cream-cheese'].every(i => by(i).days === null));
 check('cold food never in pantry', D.FOODS.filter(f => f.rawMeat || f.group === 'dairy').every(f => !f.spots.includes('pantry')));
-check('no banned characters or words', !/[–—·−]|\brigs?\b|\bsafe\b/i.test(JSON.stringify(D.FOODS)));
+check('no banned characters or words', !/[\u2013\u2014\u00b7\u2212]|\brigs?\b|\bsafe\b/i.test(JSON.stringify(D.FOODS)));
 
 check('every food has real package sizes', D.FOODS.every(f => f.sizes.length >= 2 && f.sizes.every(z => z.label && z.cuin > 0)));
 check('milk comes as a half gallon and a gallon', ['Half gallon','Gallon'].every(l => by('milk').sizes.some(z => z.label === l)));
