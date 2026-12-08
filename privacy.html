@@ -47,7 +47,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="wrap page-intro w-680">
 <a href="/" class="btn btn-ghost back">&#8592; Home</a>
 <h1>What this site collects, and what it does not</h1>
-<p class="lede">OriginRV tracks visits and reads the words people type into its search box. It does not have accounts, does not run advertising, and does not sell personal information. This page describes what is collected.</p>
+<p class="lede">OriginRV tracks visits, reads the words people type into its search box, and counts taps on a listing's phone number or website. It does not have accounts, does not run advertising, and does not sell personal information. This page describes what is collected.</p>
 </div>
 <div class="sec prose">
 <div class="wrap w-680">
@@ -57,12 +57,17 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p><b>Visits, through Google Analytics.</b> OriginRV loads Google Analytics, which sets cookies and records things like which pages were opened and roughly where the visit came from, what kind of device and browser was used, and which site linked here. Google processes that data as described in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites that use its services</a>.</p>
 <p><b>Visit counts, through Cloudflare Web Analytics.</b> Cloudflare records page views for this site without setting a cookie and without building a profile of you.</p>
 <p><b>The words you type into the site search.</b> The search box on this site sends the term you typed to Google Analytics, so we can see what people are looking for and what is missing. It is recorded with the visit rather than with any account, and it is not a record of who searched.</p>
-<p><b>What you send us.</b> If you use the <a href="/directory/#claim">claim form</a> or email us, we receive what you wrote, including your email address if you gave one. That is used to answer you and to correct the listing, and for nothing else.</p>
+<p><b>Taps on a listing.</b> Tapping a listed business's phone number or website link sends the business name, its state and which of the two you tapped. We keep a monthly total for each listing and store nothing about who tapped.</p>
+<p><b>Your state, for search.</b> Using a search box asks our server which US state your internet connection is in, so that a town name found in several states lists yours first. The answer is a state code, and we do not store it.</p>
+<p><b>A VIN you look up.</b> The <a href="/tools/rv-recall-lookup">recall lookup</a> sends the VIN you enter from your browser to the National Highway Traffic Safety Administration services that decode it and list recalls. We do not receive it.</p>
+<p><b>The claim form.</b> The <a href="/directory/#claim">claim form</a> takes the business name, city, state, your name and your email address, plus anything else you fill in: phone, website, type of business, services, service area, a note and photo links. Photos you attach are emailed to us and are not saved in the claim database. The claim is stored with Cloudflare, along with a scrambled (hashed) form of your IP address used to limit repeat submissions. Cloudflare Turnstile checks that the form is not being sent by a bot, and the confirmation email goes through Resend.</p>
+<p><b>Email you send us.</b> We receive what you wrote and your email address. What you send is used to answer you and to correct the listing, and for nothing else.</p>
 </div>
 
 <div class="card sp-14">
 <h2 class="card-h">What is not collected</h2>
 <p>There are no accounts and no logins on this site. Our own code sets no cookies; Google Analytics does, as described above. No advertising network runs here, no data is sold, and no profile of your browsing is built across other websites.</p>
+<p>The directory's "Use my location" button sorts listings inside your browser and does not send your position to us. Your day or night setting, and the vehicle figures you enter in the fuel cost calculator, are saved on your own device.</p>
 </div>
 
 <div class="card sp-14">
@@ -84,7 +89,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <div class="card sp-14">
 <h2 class="card-h">Asking about your own data</h2>
-<p>Write to the address on the <a href="/contact">contact page</a> and ask what information we have about you, or ask for it to be deleted. Because there is no account system, the personal data we hold is what you send us: a message and our reply, or a claim-form request (the business name, city, state, phone and website you enter). Requests are answered, and what we hold is deleted when you ask.</p>
+<p>Write to the address on the <a href="/contact">contact page</a> and ask what information we have about you, or ask for it to be deleted. Because there is no account system, the personal data we hold is what you send us: a message and our reply, or a claim-form request with the details listed above. Requests are answered, and what we hold is deleted when you ask.</p>
 <p>This policy describes what the site actually does; it isn't a template. If what it does changes, this page changes with it.</p>
 </div>
 
