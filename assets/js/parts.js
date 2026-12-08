@@ -124,6 +124,50 @@
     });
   }
 
+  /* BROWSE MODE. On a phone the page opens as nine system tiles and shows parts only once a
+   * system is picked or something is typed; each part is one row that opens on tap. Every part
+   * stays in the HTML, so no-script readers and crawlers still get the whole list. */
+  var host = document.getElementById('main');
+  var back = null;
+  if (host && host.classList) host.classList.add('parts-app');
+  if (chipBox.parentNode && chipBox.parentNode.insertBefore) {
+    back = document.createElement('button');
+    back.type = 'button';
+    back.className = 'parts-back';
+    back.textContent = 'All systems';
+    back.hidden = true;
+    chipBox.parentNode.insertBefore(back, chipBox);
+    back.addEventListener('click', function () { system = ''; q.value = ''; apply(); });
+  }
+  parts.forEach(function (el) {
+    var cell = el.querySelector ? el.querySelector('td.pn') : null;
+    var name = cell && cell.firstChild;
+    if (!name || name.nodeType !== 3) return;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'part-toggle';
+    b.textContent = name.textContent.trim();
+    b.setAttribute('aria-expanded', 'false');
+    cell.replaceChild(b, name);
+    b.addEventListener('click', function () {
+      b.setAttribute('aria-expanded', el.classList.toggle('open') ? 'true' : 'false');
+    });
+  });
+
+  /* A link to #a-system or #part-a-part picks that system, so menu and search links still land. */
+  function fromHash() {
+    var id = ((window.location && window.location.hash) || '').slice(1);
+    var el = id && document.getElementById(id);
+    if (!el) return;
+    var key = el.getAttribute('data-system') || id;
+    if (!sysChips.some(function (b) { return b.getAttribute('data-system') === key; })) return;
+    system = key;
+    var t = el.getAttribute('data-system') && el.querySelector && el.querySelector('.part-toggle');
+    if (t && !el.classList.contains('open')) t.click();
+    apply();
+    if (el.scrollIntoView) el.scrollIntoView();
+  }
+
   function apply() {
     var term = q.value.trim().toLowerCase();
     var n = 0;
@@ -141,6 +185,12 @@
     sections.forEach(function (sec) {
       sec.hidden = sec.querySelectorAll('.part:not([hidden])').length === 0;
     });
+
+    var browsing = !term && !system;
+    if (host && host.classList) {
+      host.classList.toggle('parts-browsing', browsing);
+    }
+    if (back) back.hidden = browsing;
 
     if (shown) shown.textContent = n;
     if (empty) empty.hidden = n > 0;
@@ -180,4 +230,6 @@
   });
   paintCounts();
   apply();
+  if (window.addEventListener) window.addEventListener('hashchange', fromHash);
+  fromHash();
 })();

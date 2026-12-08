@@ -321,6 +321,7 @@
     it is the only filled CTA in the header and the one thing that names what the
     site is for. */
  '<span class="nav-cta"><span class="nav-cta-cap">Free tools</span><a class="btn btn-primary btn-sm" href="' + R(rt.tools) + '">RV tools</a></span>' +
+ '<button type="button" class="nav-find" aria-label="Search" aria-expanded="false" onclick="RV.toggleSearch(this)"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="9" r="5.5"/><path d="M13.2 13.2L17 17"/></svg></button>' +
  '<button type="button" class="burger" aria-label="Menu" onclick="RV.toggleMenu()"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h12M4 10h12M4 14h12"/></svg></button></div>' +
  '</div>' +
  '<div class="mobile-menu">' + searchFieldHTML('mm-search', 'Search guides, tools, parts, or a ZIP', 'Site search, mobile menu') +
@@ -529,7 +530,25 @@ function footLogoHTML() {
  function toggleMenu() {
  var m = $('.mobile-menu');
  if (!m) return;
+ closeSearch();
  m.style.display = (m.style.display === 'flex') ? 'none' : 'flex';
+ }
+
+ /* The phone header's search button drops the nav's own field under the bar. */
+ function closeSearch() {
+ var nav = $('nav.main'), b = $('.nav-find');
+ if (nav && nav.classList) nav.classList.remove('find-open');
+ if (b) b.setAttribute('aria-expanded', 'false');
+ }
+ function toggleSearch(btn) {
+ var nav = $('nav.main'), m = $('.mobile-menu');
+ if (!nav) return;
+ var open = !nav.classList.contains('find-open');
+ if (m) m.style.display = 'none';
+ nav.classList.toggle('find-open', open);
+ btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+ var input = open && $('.nav-search input');
+ if (input) input.focus();
  }
 
  /* The Tools disclosure in the phone menu. Opens the panel in place; the button is not
@@ -1565,6 +1584,7 @@ function initTheme() {
  brand: CFG.brand,
  contactEmail: CFG.contact ? CFG.contact.email : '',
  toggleMenu: toggleMenu,
+ toggleSearch: toggleSearch,
  toggleMmGroup: toggleMmGroup,
  toTop: toTop,
  searchRoute: searchRoute,

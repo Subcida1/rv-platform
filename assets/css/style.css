@@ -1202,6 +1202,22 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 @media(min-width:900px){
   .nav-search{display:block}
 }
+/* PHONE HEADER: logo, RV tools, search, menu, all always visible. */
+.nav-find{display:none;background:none;border:1px solid var(--border-2);border-radius:10px;cursor:pointer}
+.nav-find svg{width:20px;height:20px;stroke:var(--text)}
+@media(max-width:899px){
+  .nav-find,.burger{display:inline-grid;place-items:center;width:44px;height:44px;padding:0}
+  nav.main .wrap{gap:8px;height:68px}
+  .logo-lockup{height:40px}
+  .nav-actions .nav-cta-cap{display:none}
+  .nav-actions .nav-cta .btn{min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+  nav.main.find-open .nav-search{display:block;position:absolute;top:100%;left:0;right:0;padding:10px 18px;background:var(--surface);border-bottom:1px solid var(--border)}
+  nav.main.find-open .nav-search .search-bar input{min-height:44px;font-size:16px}
+}
+@media(max-width:379px){
+  nav.main .wrap{padding-left:14px;padding-right:14px;gap:6px}
+  .logo-lockup{height:34px}
+}
 
 /* ================= HERO (HOME) ================= */
 .hero{position:relative;overflow:hidden;background:var(--bg)}
@@ -5565,3 +5581,69 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 #claim-form input[type=file]{width:100%;font-size:var(--fs-sm);color:var(--text-2)}
 #claim-form input[type=file]::file-selector-button{margin-right:10px;padding:8px 12px;border:1px solid var(--border-2);border-radius:999px;background:var(--surface);color:var(--text);font:inherit;font-size:var(--fs-xs);font-weight:700;cursor:pointer}
 #claim-form input[type=file]::file-selector-button:hover{border-color:var(--brand)}
+
+/* ================= PARTS: BROWSE MODE (set by parts.js) ================= */
+.parts-back{display:none}
+.part-toggle{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left}
+@media(max-width:720px){
+  .parts-app .parts-intro .lede{display:none}
+  .parts-app .parts-controls .parts-syschips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;overflow:visible;padding:0;margin-top:14px}
+  .parts-app .parts-controls .parts-syschips .chip{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:8px;min-height:96px;padding:14px;border-radius:14px;text-align:left;font-size:var(--fs-lg);font-weight:700;line-height:1.2;white-space:normal}
+  .parts-app .parts-controls .parts-syschips .chip i{font-size:var(--fs-sm)}
+  .parts-app .parts-controls .parts-syschips .chip[data-system=""]{display:none}
+  .parts-app.parts-browsing .parts-sys{display:none}
+  .parts-app:not(.parts-browsing) .parts-controls .parts-syschips{display:none}
+  .parts-app .parts-back:not([hidden]){display:inline-flex;align-items:center;min-height:44px;background:none;border:0;padding:0;font:inherit;font-weight:700;color:var(--tint-ink)}
+  .parts-app .parts-sys{margin-top:12px}
+  .parts-app .part-table tbody tr{padding-top:0;padding-bottom:0}
+  .parts-app .part-table td.pn .part-toggle{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:52px;font-weight:700}
+  .parts-app .part-table .part-toggle::after{content:"+";font-size:var(--fs-xl);color:var(--tint-ink)}
+  .parts-app .part-table tr.open .part-toggle::after{content:"\2212"}
+  .parts-app .part-table tr:not(.open) td.pn .part-aka,
+  .parts-app .part-table tr:not(.open) td:not(.pn),
+  .parts-app .part-table td.sys{display:none}
+  .parts-app .part-table tr.open{padding-bottom:14px}
+}
+@media(min-width:1000px){
+  .parts-app .parts-controls{display:contents}
+  .parts-app .parts-controls .parts-syschips{float:left;position:sticky;top:100px;width:240px;flex-direction:column;flex-wrap:nowrap;align-items:stretch;margin-top:20px}
+  .parts-app .parts-controls .parts-syschips .chip{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;border-radius:10px;text-align:left}
+  .parts-app .parts-sys,.parts-app #parts-count,.parts-app #parts-empty{margin-left:272px}
+  .parts-app .part-table th.sys,.parts-app .part-table td.sys{display:none}
+}
+@media(max-width:720px){
+  .parts-app .parts-intro{padding-top:16px}
+  .parts-app .parts-intro h1{margin-bottom:0}
+  .parts-app .parts-intro + .sec{padding-top:14px}
+  .parts-app .parts-top .search-bar,.parts-app .parts-top .rvpick{width:100%;max-width:none}
+  .parts-app .parts-sys h2{margin-top:0}
+  .parts-app #parts-count,.parts-app .parts-sys-count,.parts-app .parts-sys h2 + p{display:none}
+  .parts-app .parts-back{margin-top:6px}
+}
+
+/* ================= ANSWER-FIRST GUIDE: pick a symptom, follow the steps ================= */
+.fix-pick{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr));margin:0 0 20px}
+.fix-pick p{grid-column:1/-1;margin:0}
+.prose .fix-pick a{display:flex;align-items:center;min-height:56px;padding:10px 14px;border:1.5px solid var(--border-2);border-radius:12px;background:var(--surface);color:var(--text);font-weight:600;text-decoration:none}
+.prose .fix-pick a:hover{border-color:var(--tint-ink)}
+.prose h2[id]{scroll-margin-top:96px}
+.prose ol.fix-steps{list-style:none;padding:0;counter-reset:fix}
+.prose ol.fix-steps li{counter-increment:fix;position:relative;padding:14px 0 14px 48px;border-top:1px solid var(--border)}
+.prose ol.fix-steps li b{display:block}
+.prose ol.fix-steps li::before{content:counter(fix);position:absolute;left:0;top:14px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--tint-ink);color:var(--text-inv);font-weight:800}
+.fix-more{border-bottom:1px solid var(--border)}
+.fix-more summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;list-style:none}
+.fix-more summary::after{content:"+";font-size:var(--fs-xl);color:var(--tint-ink)}
+.fix-more[open] summary::after{content:"\2212"}
+.prose .fix-more summary h2{margin:0;font-size:var(--fs-lg);text-align:left}
+@media(max-width:560px){.fix-pick{grid-template-columns:minmax(0,1fr)}}
+/* PHONE PAGE TOPS: one short breadcrumb line, no duplicate back button, less air above the title.
+   The last crumb repeats the h1 just below it, and the back button repeats the crumb link. */
+@media(max-width:720px){
+  .crumbs .wrap{flex-wrap:nowrap;overflow:hidden;white-space:nowrap;padding-top:0;padding-bottom:0}
+  .crumbs .wrap > span:last-child,.crumbs .wrap > .sep:nth-last-child(2){display:none}
+  .page-intro .back{display:none}
+  .page-intro{padding-top:18px}
+  .page-intro h1:not(.dir-title),.page-intro h1.lg{margin-top:0}
+  .page-intro + .sec{padding-top:24px}
+}
