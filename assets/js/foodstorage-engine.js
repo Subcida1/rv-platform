@@ -1,5 +1,7 @@
 /* Food storage trip packer: decides where each food goes. No screen code here.
-   Same list, same plan, whatever order the food was tapped in. */
+   Same list, same plan, whatever order the food was tapped in.
+   A list entry may carry held and froze: of its first `held` packages, `froze` are already
+   frozen and stay in the freezer, and the rest have been out of it and stay out. */
 (function (root) {
   var D = typeof module !== 'undefined' && module.exports ? require('./foodstorage-data.js') : root.FS_DATA;
   var LABELS = { freezer: 'Freezer', top: 'Fridge top shelf', middle: 'Fridge middle shelf',
@@ -45,7 +47,9 @@
     var wantedBy = {};
     (list || []).forEach(function (i) { if (!(i.id in wantedBy)) wantedBy[i.id] = i; });
     var chosen = D.FOODS.filter(function (f) { return f.id in wantedBy; });
-    chosen.sort(function (a, b) { return (b.rawMeat ? 1 : 0) - (a.rawMeat ? 1 : 0); });
+    function froze(f) { return wantedBy[f.id].froze > 0 ? 1 : 0; }
+    /* Food already frozen keeps its room first, then raw meat. */
+    chosen.sort(function (a, b) { return froze(b) - froze(a) || (b.rawMeat ? 1 : 0) - (a.rawMeat ? 1 : 0); });
 
     var spots = makeSpots(setup), unplaced = [], problems = [], told = {};
     function problem(ids, text) { if (!told[text]) { told[text] = true; problems.push({ ids: ids, text: text }); } }
@@ -53,17 +57,19 @@
     chosen.forEach(function (food) {
       var want = wantedBy[food.id];
       var pack = food.sizes[want.size] || food.sizes[0];
-      var short = !!food.days && food.days[1] < setup.days;
+      var short = !!food.days && food.days[0] < setup.days;
       var kinds = food.spots.slice();
       if (short && food.freezable) kinds = ['freezer'].concat(kinds.filter(function (k) { return k !== 'freezer'; }));
 
       /* One package at a time, so six cans or three jugs can spread over shelves. */
       for (var n = 0; n < want.count; n++) {
         var best = null, bestClashes = null, exists = false;
-        for (var k = 0; k < kinds.length && !(best && !bestClashes.length); k++) {
+        var kept = n < (want.held || 0) ? (n < want.froze ? 'frozen' : 'out') : '';
+        var order = kept === 'frozen' ? ['freezer'] : kept === 'out' ? kinds.filter(function (x) { return x !== 'freezer'; }) : kinds;
+        for (var k = 0; k < order.length && !(best && !bestClashes.length); k++) {
           for (var s = 0; s < spots.length; s++) {
             var spot = spots[s];
-            if (spot.kind !== kinds[k]) continue;
+            if (spot.kind !== order[k]) continue;
             exists = true;
             if (blocked(food, spot) || spot.used + pack.cuin > spot.cap) continue;
             var clashes = spot.foods.filter(function (o) { return o.id !== food.id && clash(food, o); });
@@ -72,14 +78,17 @@
           }
         }
         if (!best) {
-          unplaced.push({ id: food.id, count: want.count - n, reason: exists ? 'No room' : 'Needs a freezer or cooler' });
-          break;
+          var reason = exists ? 'No room' : 'Needs a freezer or cooler';
+          var last = unplaced[unplaced.length - 1];
+          if (last && last.id === food.id) last.count++;
+          else unplaced.push({ id: food.id, count: 1, reason: reason });
+          continue;
         }
         bestClashes.forEach(function (o) {
           problem([o.id, food.id], o.name + ' and ' + food.name.toLowerCase() + ' ' + clash(food, o) + '. There was no separate spot with room.');
         });
         var note = food.note;
-        if (short && best.kind === 'freezer') note = 'Freeze it; thaw in the fridge.';
+        if (short && best.kind === 'freezer') note = food.rawMeat ? 'Freeze it. Thaw it in the fridge, low down, in a tray.' : 'Freeze it; thaw in the fridge.';
         else if (short) problem([food.id], food.name + ' will not last the whole trip. Eat it early or leave it behind.');
         best.used += pack.cuin;
         var there = best.items.filter(function (i) { return i.id === food.id; })[0];
@@ -112,11 +121,10 @@
     var tips = [];
     if (inFridge.length) {
       tips.push('Leave gaps so air can move. A stuffed fridge runs warmer.');
-      tips.push('Cool the fridge before you load it, and never put hot food in.');
+      tips.push('Cool the fridge before you load it. Cool leftovers quickly and get them in within two hours.');
       tips.push('The coldest spots are under the cooling fins and at the bottom.');
       if (inFridge.some(function (s) { return s.foods.some(function (f) { return f.group === 'produce'; }); })) tips.push('Cover vegetables so they stay crisp.');
     }
-    if (spots.some(function (s) { return s.kind === 'freezer' && s.foods.some(function (f) { return f.rawMeat; }); })) tips.push('Chill meat in the fridge before it goes in the freezer.');
 
     return {
       spots: spots.map(function (s) { return { id: s.id, label: s.label, items: s.items, used: s.used, cap: s.cap }; }),

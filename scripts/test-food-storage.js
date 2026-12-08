@@ -29,7 +29,7 @@ const L = (...ids) => ids.map(id => ({ id, size: 0, count: 1 }));
 const where = (r, id) => (r.spots.find(s => s.items.some(i => i.id === id)) || {}).id;
 const placed = (r, id) => r.spots.reduce((n, s) => n + s.items.filter(i => i.id === id).reduce((m, i) => m + i.count, 0), 0);
 const left = (r, id) => r.unplaced.filter(u => u.id === id).reduce((n, u) => n + u.count, 0);
-check('raw meat lowest', where(E.plan(base, L('raw-chicken','milk')), 'raw-chicken') === 'bottom');
+check('raw meat lowest', where(E.plan({...base, days: 1}, L('raw-chicken','milk')), 'raw-chicken') === 'bottom');
 check('ready food off the meat shelf', where(E.plan(base, L('raw-chicken','leftovers')), 'leftovers') !== 'bottom');
 check('long trip freezes chicken', where(E.plan({...base, days: 10}, L('raw-chicken')), 'raw-chicken') === 'freezer');
 check('long trip, no freezer, flagged', E.plan({...base, days: 10, freezer: 0}, L('raw-chicken')).problems.some(p => p.ids.includes('raw-chicken')));
@@ -51,6 +51,24 @@ check('corrupt save starts clean', A.load('{oops').list.length === 0);
 check('old shape starts clean', A.load('[1,2]').setup.fridge === D.FRIDGES[1].fridge);
 check('removed food dropped', A.load(JSON.stringify({ list: [{id:'gone'},{id:'eggs',size:1,count:2,at:5}] })).list.map(i => i.id).join() === 'eggs');
 check('bad numbers repaired', (() => { const s = A.load(JSON.stringify({ setup: { fridge: -3, pantry: 99, days: 'x' }, list: [{id:'eggs',size:9,count:-1}] })); return s.setup.fridge === D.FRIDGES[1].fridge && s.setup.pantry === 2 && s.setup.days === 7 && s.list[0].size === 0 && s.list[0].count === 1; })());
+
+// Review fixes: clocks, kept placement, one package at a time.
+const DAY = 864e5, rv = { fridge: 5.8, freezer: 2.2, cooler: 0, pantry: 2, pantrySize: 2, days: 3 };
+const at = (r, id) => r.spots.filter(s => s.items.some(i => i.id === id)).map(s => s.id);
+check('limit of 2 days reads last day at 47h', A.daysLeft(0, 2, 47 * DAY / 24) === 1);
+check('and is past at 48h', A.daysLeft(0, 2, 2 * DAY) === 0);
+check('pork freezes when the trip passes its shorter figure', at(E.plan(Object.assign({}, rv, { days: 5 }), [{ id: 'pork-chops', size: 0, count: 1 }]), 'pork-chops').join() === 'freezer');
+check('food kept fresh is never moved into the freezer', !at(E.plan(rv, [{ id: 'raw-chicken', size: 0, count: 1, froze: 0, held: 1 }]), 'raw-chicken').includes('freezer'));
+check('food kept frozen stays frozen on a short trip', at(E.plan(Object.assign({}, rv, { days: 1 }), [{ id: 'raw-beef', size: 0, count: 1, froze: 1, held: 1 }]), 'raw-beef').join() === 'freezer');
+check('frozen food keeps its room ahead of newer food', at(E.plan(Object.assign({}, rv, { freezer: 0.1 }), [{ id: 'raw-chicken', size: 0, count: 1 }, { id: 'raw-beef', size: 0, count: 1, froze: 1, held: 1 }]), 'raw-beef').join() === 'freezer');
+const two = { id: 'leftovers', size: 0, count: 2, froze: 1, held: 2 };
+check('using one leaves one, fresh first', (() => { const n = A.useOne(two); return n.count === 1 && n.held === 1 && n.froze === 1; })());
+check('using the last leaves nothing', A.useOne({ id: 'eggs', size: 0, count: 1 }) === null);
+check('saved placement survives reload', (() => { const i = A.load(JSON.stringify({ seen: true, list: [two] })).list[0]; return i.froze === 1 && i.held === 2; })());
+check('a future date is not trusted', A.load(JSON.stringify({ list: [{ id: 'eggs', at: 4e12 - 1 }] })).list[0].at <= Date.now());
+check('greens stay away from the fins', !by('leafy-greens').spots.includes('top'));
+check('page never calls food safe', !/keep (it|them) safe/i.test(fs0()));
+function fs0() { return require('fs').readFileSync(require('path').join(__dirname, '../tools/food-storage.html'), 'utf8'); }
 
 // Site copy rules: no long dashes, minus sign or middot, in characters or entities.
 ['assets/js/foodstorage.js', 'assets/js/foodstorage-data.js', 'assets/js/foodstorage-engine.js', 'assets/css/foodstorage.css', 'tools/food-storage.html'].forEach(function (f) {

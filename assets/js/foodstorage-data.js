@@ -67,7 +67,7 @@
     food('apples', 'Apples', 'produce', 'middle pantry cooler', { gasMaker: true }),
     food('grapes', 'Grapes', 'produce', 'middle top', r({ freezable: true })),
     food('lemons', 'Lemons and limes', 'produce', 'middle pantry top cooler', ready),
-    food('leafy-greens', 'Leafy greens', 'produce', 'middle top cooler', r({ gasSensitive: true, note: 'Covered, and clear of the cooling fins.' })),
+    food('leafy-greens', 'Leafy greens', 'produce', 'middle bottom cooler', r({ gasSensitive: true, note: 'Covered, and clear of the cooling fins.' })),
     food('carrots', 'Carrots', 'produce', 'middle cooler top', ready),
     food('celery', 'Celery', 'produce', 'middle top cooler', ready),
     food('avocados', 'Avocados', 'produce', 'pantry middle', { gasMaker: true }),
