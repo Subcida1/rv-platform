@@ -672,5 +672,18 @@ window.RV_LISTINGS_WA = [
    "sequim",
    "forks"
   ],  "region": "Kitsap and the Olympic Peninsula",  "spec": "Mobile RV repair",  "reg": "olympic-north"
+ },
+ {  "n": "Foundry RV Service & Storage",  "c": "Woodland, WA",  "p": "360-954-8581",  "u": "https://thervfoundry.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV repair shop in Woodland just off I-5 with three 90 foot service bays and outdoor storage. Work covers heating and cooling, plumbing, electrical, appliances, slide-outs, siding, roofing, inspections and winterization, with free estimates and diagnostics.",  "g": [
+   "rv repair shop",
+   "roofs",
+   "slide-outs",
+   "inspections"
+  ],  "base": null,  "areas": [
+   "kalama",
+   "la center",
+   "vancouver",
+   "longview",
+   "kelso"
+  ],  "region": "Southwest Washington",  "spec": "RV repair and storage shop",  "reg": "sw"
  }
 ];

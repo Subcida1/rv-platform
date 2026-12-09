@@ -347,7 +347,7 @@ try {
 // extensionless route as "[file missing]" the moment the site stopped naming .html.
 // Resolving through the real files, the same way verify.py now does.
 function pageExists(u) {
-  const rel = String(u).replace(/^https?:\/\/[^/]+\//, '').replace(/^\//, '');
+  const rel = String(u).split('#')[0].replace(/^https?:\/\/[^/]+\//, '').replace(/^\//, '');
   if (!rel) return fs.existsSync(path.join(ROOT, 'index.html'));
   if (fs.existsSync(path.join(ROOT, rel))) return true;
   if (fs.existsSync(path.join(ROOT, rel + '.html'))) return true;

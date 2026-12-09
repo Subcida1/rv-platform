@@ -77,6 +77,9 @@ def directories():
     return out
 
 
+from listing_row import anchor_for  # noqa: E402
+
+
 def businesses():
     """Every listing, so a search for a town or a business name finds it."""
     out = []
@@ -108,7 +111,7 @@ def businesses():
                             " ".join(r.get("areas") or [])]).lower().replace(",", " ")
             out.append({
                 "t": r["n"],
-                "u": "directory/%s.html" % state,
+                "u": "directory/%s.html#%s" % (state, anchor_for(r["n"], r.get("c", ""))),
                 "c": "Business",
                 "k": key,
                 "loc": " ".join(loc.split()),

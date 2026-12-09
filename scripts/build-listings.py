@@ -99,7 +99,7 @@ CLAIM_CARD = """      <div class="form-card  sp-34" id="claim">
         <div class="flex between gap">
           <div>
             <h3>List your RV business</h3>
-            <p class="form-sub">For RV repair technicians and mechanics only. Free, permanent, yours to control. A person checks every listing before it goes up.</p>
+            <p class="form-sub">We feature repair, mechanical, and technical RV services. Free, permanent, yours to control. A person checks every listing before it goes up.</p>
           </div>
         </div>
         <div class="claim-tabs" role="group" aria-label="Add a business or claim a listing">
@@ -739,6 +739,7 @@ def regions_text(data, slug):
     # "Southern Louisiana, LA", "Oregon Coast"), and a Statewide pill beside a Statewide town
     # printed the word twice. See the town fixes in `directory: sourced town labels...`.
     out = ['<div class="finder-regions">']
+    seen = set()  # a statewide business repeats per region; only its first row takes the id
     for region in data["regions"]:
         rows = by_region[region["key"]]
         if not rows:
@@ -756,7 +757,9 @@ def regions_text(data, slug):
             out.append(_lr.row_html(
                 r, data["state"],
                 type_label=TYPE_LABEL[r["t"]],
-                tags_html=_lr.tags_html_for(r)))
+                tags_html=_lr.tags_html_for(r),
+                anchored=_lr.anchor_for(r["n"], r["c"]) not in seen))
+            seen.add(_lr.anchor_for(r["n"], r["c"]))
         out.append("</ul>")
     out.append("</div>")
     return "\n".join(out)

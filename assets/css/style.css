@@ -3430,7 +3430,7 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
 .state-meta{font-size: var(--fs-sm);color:var(--text-3);line-height:1.55;flex:1;min-height:3.1em}
 .state-counts{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;font-size: var(--fs-xs);color:var(--text-3)}
 .state-counts b{color:var(--text);font-weight:800}
-.state-go{font-size: var(--fs-sm);font-weight:800;color:var(--indigo-deep);margin-top:2px}
+.state-go{font-size: var(--fs-sm);font-weight:800;color:var(--link-strong);margin-top:2px}
 .state-card:hover .state-go{text-decoration:underline}
 
 /* ============================================================
@@ -3825,7 +3825,7 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
   /* ---- touch targets. 44px is the Apple number and the one this site should
      hold itself to; WCAG 2.2's floor is 24px and the site already passed that,
      which is why the render audit stayed quiet about 32px rows. ---- */
-  .foot-col a{padding:12px 0}
+  .foot-col a{padding:6px 0}
   .foot-bottom .legal a{padding:11px 0}
   .foot-bottom .legal{gap:26px}
   .btn-sm{min-height:44px}
@@ -4086,6 +4086,8 @@ body.is-embed .embed-credit a{font-weight:800;color:var(--b1)}
    land in the same place every time. The widest badge is "Emergency mobile repair" (~150px at
    12px type) and the widest type label is "Mobile technician" (~110px at 13px), so 168px and
    124px hold them without wrapping. */
+/* a search result links to one row: mark it ([id] already clears the sticky header) */
+.finder-region-row:target{background:var(--band);box-shadow:-12px 0 0 var(--band),-15px 0 0 var(--b1),12px 0 0 var(--band)}
 .finder-region-row{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1.2fr) 124px 168px minmax(118px,1fr);align-items:baseline;gap:3px 14px;padding-top:11px;padding-bottom:11px;border-bottom:1px solid var(--border);font-size: var(--fs-md)}
 /* The spec is a sentence, not a badge, so it takes a full-width line of its own. Anything
    longer than a couple of words in a fixed column would wrap into an unreadable ribbon, and
@@ -5516,7 +5518,7 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
     width:44px;height:44px;min-width:44px;border-radius:var(--radius-pill);
     display:grid;place-items:center;
     border:1px solid rgba(255,255,255,.42);
-    background:rgba(15,23,42,.26);color:var(--text-inv);
+    background:rgba(15,23,42,.26);color:var(--text-on-dark-soft);
     -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
     text-decoration:none;opacity:.62;
     box-shadow:0 2px 8px rgba(15,23,42,.18);

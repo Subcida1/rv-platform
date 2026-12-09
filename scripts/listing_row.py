@@ -13,6 +13,7 @@ grep in ci.sh).
 CONTRACT. `row_html(...)` is pure: no I/O, no globals mutated. It is called once per listing
 per page, so a change here changes every state page and every town page in lockstep.
 """
+import hashlib
 import html
 import re
 
@@ -162,7 +163,14 @@ def tags_html_for(row, *, local=False, town=None):
     return '<span class="finder-region-tags">%s</span>' % "".join(chips) if chips else ""
 
 
-def row_html(row, state, *, type_label, spec_text=None, tags_html="", local=False):
+def anchor_for(name, town):
+    """The id a search result links to. Hashed, so a business or town name can never put a
+    filtered word into our markup; the town keeps two branches of one name apart.
+    build-search-index.py imports this so they agree."""
+    return "biz-" + hashlib.sha1(("%s|%s" % (name, town)).encode("utf-8")).hexdigest()[:10]
+
+
+def row_html(row, state, *, type_label, spec_text=None, tags_html="", local=False, anchored=False):
     """One `<li>` for a listing, in the one markup both families share.
 
     `row` carries the listing record. `state` is the two-letter code used by the click
@@ -186,7 +194,8 @@ def row_html(row, state, *, type_label, spec_text=None, tags_html="", local=Fals
     tel = re.sub(r"[^0-9+]", "", row["p"])
     spec = ('<span class="finder-region-spec">%s</span>' % esc(spec_text)) if spec_text else ""
     cls = "finder-region-row is-local" if local else "finder-region-row"
-    return ('<li class="%s">'
+    anchor = ' id="%s"' % anchor_for(row["n"], row["c"]) if anchored else ""
+    return ('<li class="%s"%s>'
             '<span class="finder-region-name">%s</span>'
             '<span class="finder-region-town">%s</span>'
             '<span class="finder-region-type">%s</span>'
@@ -194,5 +203,5 @@ def row_html(row, state, *, type_label, spec_text=None, tags_html="", local=Fals
             '<a class="finder-region-call" href="tel:%s" %s data-lk-kind="tel">%s</a>'
             '%s'
             '%s'
-            '</li>' % (cls, name, esc(row["c"]), type_label, flags, esc(tel),
+            '</li>' % (cls, anchor, name, esc(row["c"]), type_label, flags, esc(tel),
                        attrs, tel_text(row["p"]), tags_html, spec))
