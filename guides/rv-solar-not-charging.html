@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Solar Not Charging: Controller or Panel">
 <meta name="twitter:description" content="RV solar not charging the battery? Work the path from the panel to the controller to the battery, and know which readings should be there at each step.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RV Solar Not Charging: Controller or Panel","description":"How to diagnose RV solar that has stopped charging the battery. The path from panel through charge controller to battery, manufacturer documented causes ranked, expected meter readings at each stage, PWM versus MPPT, and why a solar system never replaces the converter.","datePublished":"2026-09-21","dateModified":"2026-12-08","publisher":{"@type":"Organization","name":"OriginRV"},"url":"https://originrv.com/guides/rv-solar-not-charging","author":{"@type":"Organization","name":"OriginRV"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RV Solar Not Charging: Controller or Panel","description":"How to diagnose RV solar that has stopped charging the battery. The path from panel through charge controller to battery, manufacturer documented causes, expected meter readings at each stage, PWM versus MPPT, and why a solar system never replaces the converter.","datePublished":"2026-09-21","dateModified":"2026-12-08","publisher":{"@type":"Organization","name":"OriginRV"},"url":"https://originrv.com/guides/rv-solar-not-charging","author":{"@type":"Organization","name":"OriginRV"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -47,15 +47,40 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <div class="wrap page-intro w-820">
  <a href="/guides/" class="btn btn-ghost back">← All guides</a>
     <h1>RV solar not charging: Panel or controller</h1>
- <p class="lede">Solar is three things in a row, and you can measure each one separately. Panel, controller, battery. Find which link is not passing power along and you are done. Two of the answers say nothing is broken at all.</p>
+ <p class="lede">RV solar not charging the battery? First check whether the battery is already full, then whether the controller is set for your battery chemistry.</p>
  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 8, 2026.</p>
  </div>
 
  <div class="sec prose">
  <div class="wrap narrow">
- <div class="callout"><b>The short version:</b> solar runs in parallel with your converter rather than replacing it, so it never touches the 120 volt side. The path is panel, then charge controller, then battery, and you can measure each one. Before hunting a fault, check two things that look like failures and are not: the battery may simply be full, and the controller may be set for the wrong battery chemistry.</div>
+<nav class="fix-pick" aria-label="What are you seeing?"><p><b>What are you seeing?</b></p>
+<a href="/guides/rv-solar-not-charging#testing-it-in-three-measurements">Nothing charges, in any sun</a>
+<a href="/guides/rv-solar-not-charging#the-causes-in-victron-s-order">Weak charging, never reaches full</a>
+<a href="/guides/rv-solar-not-charging#the-charging-stages-so-you-know-what-normal-looks-like">Charging stops by afternoon</a>
+<a href="/guides/rv-solar-not-charging#the-settings-that-decide-whether-it-charges">Wrong battery type, or a lithium bank</a>
+<a href="/guides/rv-solar-not-charging#what-a-battery-monitor-adds-and-where-it-goes">Monitor reads full, bank acts flat</a>
+</nav>
 
- <figure>
+<h2 id="check-these-two-things-before-you-test-anything">Check these two things before you test anything</h2>
+<p>Both look like "solar stopped charging," and neither is a broken part.</p>
+<ol class="fix-steps">
+<li><b>See if the battery is already full.</b> Victron and Go Power both say a controller stops or sharply reduces current on a full battery, and that is normal. Check the battery's actual state, not the controller display.</li>
+<li><b>Check the battery type setting.</b> Zamp says its controllers ship set to AGM, and warns that a wrong setting may damage your battery. On a lithium bank, a lead-acid profile runs equalization and temperature compensation, and the battery shuts the charge down. That looks exactly like a failing panel.</li>
+<li><b>On a cold morning, check the temperature.</b> Victron warns that lithium batteries are prone to damage when charged below about 5 C (41 F), and below 32 F charging does damage the cells. A battery refusing charge in the cold is protecting itself. Some controllers show an error, others just go quiet.</li>
+</ol>
+
+<h2 id="testing-it-in-three-measurements">Testing it in three measurements</h2>
+<p>The path is panel, charge controller, battery. Find the link that is not passing power along.</p>
+<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
+<b>A panel in sunlight is a live source you cannot switch off.</b> Cover the array with a blanket or a sheet of cardboard before you disconnect anything, keep your hands off the terminals, and never short a panel through a meter: breaking that connection draws an arc, and a larger array exceeds the 10 amp fuse most meters carry.</div>
+<ol class="fix-steps">
+<li><b>Measure the controller's solar input terminals.</b> Everything connected, sun on the array. The array's operating voltage there means the panel and wiring are delivering. Missing, or far below battery voltage, means the fault is upstream of the controller. On Victron's own MPPT chargers, charging begins when panel voltage is 5 volts above battery voltage and continues while it stays 1 volt above. A PWM controller starts as soon as the panel is above the battery at all. In poor light neither may be met, which is not a fault.</li>
+<li><b>Measure the controller's battery terminals.</b> Probe the terminals, not the lugs. In sun it should track the battery up through bulk and absorption. At or below resting battery voltage, with the array delivering into the controller, means the controller is not passing power.</li>
+<li><b>Compare with the voltage at the battery.</b> Good output at the controller but lower voltage at the bank means the wire between them, often fixed with a thicker or shorter cable. Victron's wiring guidance calls more than 2.5 percent voltage drop unacceptable anywhere in a system. On long runs it shows up as a system that works but never performs to its rating.</li>
+<li><b>Only if the input showed nothing, test the panel by itself.</b> Cover the panels with a blanket or cardboard first, then disconnect them. Uncover them once nothing is connected, then measure open circuit voltage in sun against the panel's label. Much lower than the label points to the panel, not the wiring. For short circuit current, use a DC clamp meter on a working circuit instead of shorting the panel.</li>
+<li><b>Reconnect battery first, panel second.</b> Take apart in reverse: panel off first. Renogy, Go Power and Zamp's current install guides all give this order. Renogy says a panel on a controller with no battery exposes it to full open-circuit voltage and can damage it. A unit that senses system voltage automatically can also end up set for the wrong one.</li>
+</ol>
+<figure>
  <svg viewBox="0 0 880 330" width="100%" role="img" aria-label="A solar charging path running from the panel through a charge controller to the battery, shown in parallel with the separate converter charging path from shore power" >
  <title>Solar runs alongside the converter, not instead of it</title>
  <desc>Two independent charging paths meet at the same battery. The solar path runs from the panel through the charge controller. The shore power path runs from the pedestal through the converter. Neither replaces the other, and a fault in one leaves the other still working.</desc>
@@ -104,133 +129,102 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <figcaption>Solar and the converter are parallel systems sharing a battery. Knowing that is what lets you isolate a fault to one of them. Original diagram, OriginRV.</figcaption>
  </figure>
 
- <h2 id="start-here-what-you-see">Start here: What you see</h2>
- <p class="table-note center">Match the symptom to the section that owns it.</p>
- <table>
- <tbody>
- <tr><th>What you see</th><th>Most likely cause</th><th>Go to</th></tr>
- <tr><td>Nothing charges, in any sun</td><td>An open connection or a dead controller</td><td><a class="link" href="/guides/rv-solar-not-charging#testing-it-in-three-measurements">Testing it in three measurements</a></td></tr>
- <tr><td>Charges weakly, never reaches full</td><td>Shading, a bad connection, or a worn panel</td><td><a class="link" href="/guides/rv-solar-not-charging#the-causes-in-victron-s-order">The causes, in Victron's order</a></td></tr>
- <tr><td>Charging stops by afternoon</td><td>The battery is full; the controller is in float</td><td><a class="link" href="/guides/rv-solar-not-charging#the-charging-stages-so-you-know-what-normal-looks-like">The charging stages</a></td></tr>
- <tr><td>The controller shows a fault or the wrong battery type</td><td>A setting, not a failure</td><td><a class="link" href="/guides/rv-solar-not-charging#the-settings-that-decide-whether-it-charges">The settings that decide whether it charges</a></td></tr>
- <tr><td>The bank reads full but behaves flat</td><td>A monitor wired on the battery side of the shunt</td><td><a class="link" href="/guides/rv-solar-not-charging#what-a-battery-monitor-adds-and-where-it-goes">What a battery monitor adds</a></td></tr>
- <tr><td>Panel output is fine, the controller output is not</td><td>A PWM/MPPT limit or a failed controller</td><td><a class="link" href="/guides/rv-solar-not-charging#pwm-and-mppt-and-why-it-matters-to-a-fault">PWM and MPPT</a></td></tr>
- </tbody>
- </table>
+<h2 id="the-causes-in-victron-s-order">The causes Victron lists</h2>
+<p>Victron's list, which it does not rank: battery full, reversed panel polarity, panel voltage too high, reversed battery polarity, controller cut off from the battery (cable, fuse or breaker), wrong charger configuration (such as low charge voltage or current), external control (such as an energy management feature), and temperature compensation misbehaving or misconfigured with a battery that is too hot. On your RV, check in this order:</p>
+<ol class="fix-steps">
+<li><b>Battery already full.</b> Free to check.</li>
+<li><b>Controller setting.</b> Also free, and a wrong one quietly undercharges the bank for months.</li>
+<li><b>Fuses and breakers.</b> There is often a fuse between controller and battery that is easy not to know about. Check it before calling the controller dead.</li>
+<li><b>Shading.</b> Go Power says an object as small as a broomstick across the module may reduce output. Look for a new antenna, a roof vent, a grown tree or a draped cable, especially if output dropped suddenly with no work done.</li>
+<li><b>Wiring.</b> Loose wires, loose connections and bad crimps. Hand-crimped solar connectors are a weak point.</li>
+<li><b>Reversed polarity.</b> Panel or battery side, especially if someone recently worked on the system.</li>
+</ol>
 
- <h2 id="check-these-two-things-before-you-test-anything">Check these two things before you test anything</h2>
- <div class="card">
- <p>Both of these produce the complaint "solar has stopped charging", and neither is a fault. </p>
- <h3 id="one-the-battery-is-full">One: The battery is full</h3>
- <p>Victron lists this first in its own troubleshooting order, and Go Power documents it too: once the battery is full, the controller will stop or significantly reduce its charge current, and that is normal rather than a fault. If your controller shows little or nothing in the afternoon after working all morning, that is the system doing its job. Check the battery's actual state rather than the controller display.</p>
- <h3 id="two-the-controller-is-set-for-the-wrong-battery-chemistry">Two: The controller is set for the wrong battery chemistry</h3>
- <p>Zamp's own manual states plainly that its controllers ship with the default setting on AGM, and carries the warning that an incorrect battery type setting may damage your battery. If you've installed lithium and left the controller on the lead-acid profile, the controller will run equalization and temperature compensation that a lithium bank must not see, and the battery will shut the charge down rather than accept it. That looks exactly like a failing panel. This is a setting rather than a fault, so check it before you test anything electrical.</p>
- <p><b>Related, and easy to miss:</b> Victron warns that lithium batteries are prone to damage when charged below about 5 degrees Celsius, which is 41 Fahrenheit. The physical limit underneath that is freezing point: below 32 Fahrenheit, charging does damage the cells. So a battery that stops accepting charge on a cold morning is protecting itself rather than failing. Controllers handle it differently, and some will show an error rather than simply going quiet.</p>
- </div>
+<h2 id="the-charging-stages-so-you-know-what-normal-looks-like">Normal charging stages</h2>
+<p>A controller sitting in float all afternoon on a charged battery is working.</p>
+<ul>
+<li><b>Bulk:</b> maximum available current, up to 80 percent state of charge in Victron's table.</li>
+<li><b>Absorption:</b> the slow last 20 percent, at a held voltage until current tapers off.</li>
+<li><b>Float:</b> a lower maintenance voltage at full charge.</li>
+</ul>
+<p><b>The real test:</b> does the battery reach full over a sunny day, with the controller going through bulk, absorption and then float? Go Power's GP-PWM-10 manual gives 14.4 volts bulk and absorption and 13.7 float for flooded and AGM, and that controller has no lithium setting.</p>
 
- <h2 id="the-causes-in-victron-s-order">The causes, in Victron's order</h2>
- <div class="card">
- <p>Victron publishes its own ranked list of why solar stops charging. The causes are: the battery is fully charged; reversed panel polarity; panel voltage too high; reversed battery polarity; the controller being disconnected from the battery through a cable, fuse or breaker problem; incorrect charger configuration such as a low charge voltage or current setting; the charger being externally controlled by a system such as an energy management feature; and the temperature compensation feature misbehaving or being misconfigured with a battery that is too hot.</p>
- <p><b>On your own RV, the order to check is:</b></p>
- <h3 id="the-battery-is-already-full">The battery is already full</h3>
- <p>First, because it is free, and because a full battery is the first thing Victron's list names.</p>
- <h3 id="the-controller-setting-is-wrong">The controller setting is wrong</h3>
- <p>Second, because it is also free and it will quietly undercharge your bank for months if you leave it.</p>
- <h3 id="a-fuse-or-breaker-in-the-solar-circuit">A fuse or breaker in the solar circuit</h3>
- <p>Victron's fifth cause is the charger disconnected from the battery through a cable, a fuse or a breaker. Controllers are often fitted with a fuse between the controller and the battery, and it is easy not to know it is there. Check it before concluding the controller is dead.</p>
- <h3 id="shading">Shading</h3>
- <p>Even a small shadow on part of a panel can greatly reduce its output. Go Power's own wording: an object as small as a broomstick held across the solar module may cause the power output to be reduced. A new antenna, a roof vent, a tree that grew, or even a cable draped across a panel can do it. If output dropped suddenly without any work being done, look up before you look at the wiring.</p>
- <p><b>Wiring faults come next:</b> loose wires, loose connections and badly crimped connectors. Solar connectors that were crimped by hand rather than with the right tool are a weak point worth checking on any system that has been worked on.</p>
- <p><b>Reversed polarity,</b> panel side or battery side. Worth checking specifically if someone has recently worked on the system, because reconnecting things is how it happens.</p>
- </div>
-
- <h2 id="testing-it-in-three-measurements">Testing it in three measurements</h2>
- <div class="card">
- <p>Solar is easy to test because there are only three points, and each one has an expected reading.</p>
- <h3 id="measurement-one-what-the-controller-is-receiving">Measurement one: What the controller is receiving</h3>
- <p>Start at the controller, with everything connected and the sun on the array. Measure the voltage at the controller's solar input terminals. If the array's operating voltage is there, the panel and its wiring are delivering and you can leave them alone. If it is missing, or far below the battery voltage, the fault is upstream of the controller: isolate the panel to test it. <b>Victron's 5 volt rule is the figure on its own MPPT chargers:</b> charging begins when the panel voltage is 5 volts above the battery voltage, and continues while it stays 1 volt above. A PWM controller needs far less than that and starts as soon as the panel is above the battery at all, which is why the two types behave differently on an overcast day. Either condition may simply not be met in poor light, and that is a reason for no charging rather than a fault.</p>
- <h3 id="measurement-two-what-the-controller-is-sending">Measurement two: What the controller is sending</h3>
- <p>Measure at the controller's battery terminals, on the terminals rather than on the lugs. That is what the controller is sending, and while the sun is out it should be tracking the battery up through bulk and absorption. A reading there at or below the resting battery voltage, with the array delivering into the controller, means the controller is not passing power along.</p>
- <h3 id="measurement-three-the-panel-isolated">Measurement three: The panel, isolated</h3>
- <p>Only if Measurement one showed nothing at the controller's input is this worth doing, because it means taking the array apart. <b>Cover the panels first</b>, with a blanket or a sheet of cardboard, because a panel in sunlight is a live source that cannot be switched off. Then disconnect them and measure open circuit voltage against the figures on the panel's label. A reading much lower than the value on the label means the panel is the suspect rather than the wiring. Short circuit current is the other figure on the label, and it is the one to be careful with: shorting a panel through a multimeter draws an arc when the connection is broken, and most meters are fused at 10 amps, which a larger array will exceed. A DC clamp meter on a working circuit measures current without any of that.</p>
-<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>A panel in sunlight is a live source you cannot switch off.</b> Cover the array with a blanket or a sheet of cardboard before you disconnect anything, keep your hands off the terminals, and never short a panel through a meter: breaking that connection draws an arc, and a larger array exceeds the 10 amp fuse most meters carry.</div>
- <p><b>Putting it back together is where controllers get damaged.</b> Renogy, Go Power and Zamp's current install guides all state the same order: the battery goes onto the controller first and the panel second, which means the panel comes off first when the system is taken apart. A panel connected to a controller with no battery on it exposes the controller to the panel's full open-circuit voltage instead of a battery-clamped input, which is the cause Renogy names for the damage, and on a unit that senses the system voltage automatically it can also leave the controller set for the wrong one. The battery is what powers the controller up, gives it the reference it regulates against, and tells it which system voltage it is working on.</p>
- <h3 id="what-the-combination-tells-you">What the combination tells you</h3>
- <p>Nothing at the controller's input means the fault is upstream: the panel, its wiring, or a connection. Input present but nothing coming out of the controller means the controller is the fault. Output present at the controller but a lower voltage at the bank means the wire between them, and the fix is often a thicker or shorter cable rather than a new part.</p>
- <p><b>Victron's wiring guidance puts a number on it:</b> an excessive voltage drop, more than 2.5 percent, is unacceptable anywhere in the system. That is a power-systems figure rather than a solar-specific one, but it applies directly. On long solar runs voltage drop is what to measure, and it shows up as a system that works but never performs to its rating.</p>
- </div>
-
- <figure class="tight">
+<h2 id="the-settings-that-decide-whether-it-charges">The settings that decide whether it charges</h2>
+<p>Match the controller to your battery maker's figures. A preset may not match.</p>
+<table>
+<tbody>
+<tr><th>Lithium maker</th><th>Absorption</th><th>Float</th><th>Absorption ends</th></tr>
+<tr><td>Victron (12.8 volt battery)</td><td>14.2 V (14.0 to 14.4 permitted)</td><td>13.5 V</td><td>Fixed 2 hours on its solar controllers' LiFePO4 setting, tail current set to 0 amps for cell balancing</td></tr>
+<tr><td>Battle Born</td><td>14.2 to 14.6 V</td><td>13.4 to 13.8 V</td><td>30 minutes per 100 amp hours of bank</td></tr>
+<tr><td>Epoch</td><td>14.2 to 14.4 V (bulk and absorption)</td><td>Disabled, or 13.3 to 13.6 V</td><td>Current falls to C/20, or 15 minutes, whichever comes first</td></tr>
+<tr><td>Renogy Rover Li preset</td><td>14.4 V boost</td><td>None</td><td>Single boost figure</td></tr>
+</tbody>
+</table>
+<ol class="fix-steps">
+<li><b>Turn equalization off.</b> Victron's controller manual says not to equalize gel, AGM, VRLA or lithium. Epoch says it must be disabled for LiFePO4, Battle Born lists it as disabled, and Renogy allows it only if the battery maker does.</li>
+<li><b>Turn temperature compensation off for lithium.</b> Victron asks for disabled or 0 mV per degree. Renogy says not to connect the temperature sensor to a LiFePO4 battery with its own battery management system (BMS).</li>
+<li><b>Respect the temperature limits.</b> Victron allows charging only from 5 to 50 C. Battle Born's BMS will not accept charge below 32 F, though it discharges down to minus 4. Epoch's battery cuts charging at 0 C, sends the current to heating pads and resumes at 5 C.</li>
+</ol>
+<figure class="tight">
  <img src="assets/img/rv-solar-charge-controller.jpg?v=b60f11dc" alt="A solar charge controller with a digital display and screw terminals" loading="lazy">
  <figcaption>A solar charge controller, the device that sits between the panel and the battery. Check that its battery type setting matches the battery it is charging. Image credit: Ranjithkumar Murugesan, Wikimedia Commons, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a>.</figcaption>
  </figure>
 
-<h2 id="pwm-and-mppt-and-why-it-matters-to-a-fault">PWM and MPPT, and why it matters to a fault</h2>
- <div class="card">
- <p>There are two types of charge controller and they behave differently enough that it affects what you should expect to see.</p>
- <p><b>MPPT</b> actively hunts for the array's maximum power point, which means it can harvest meaningfully more energy, particularly when the panel voltage is well above the battery voltage or in cooler conditions. It effectively decouples the array voltage from the battery voltage, which is why it keeps harvesting where a PWM controller cannot.</p>
- <p><b>PWM</b> is simpler and cheaper and effectively connects the panel closer to the battery, so some of the array's capability is simply not used. That makes it a good low cost choice for a small system and a poor one for a large array, which is where the two types stop being interchangeable.</p>
- <h3 id="how-this-matters-when-something-is-wrong">How this matters when something is wrong</h3>
- <p>If you have upgraded your panels but kept a PWM controller, you may have a system that is working correctly and still underperforming, which looks like a fault. Equally, if you have added panels in series to raise voltage without checking the controller's maximum input, you can exceed its rating. Panel voltage too high appears in Victron's own list of reasons charging stops, so check the rating against what your array actually produces.</p>
- <h3 id="two-chemistry-points-that-matter-here">Two chemistry points that matter here</h3>
- <p>Victron states that sealed batteries and lithium batteries do not require equalization and should not undergo the process, and that temperature compensation applies to lead-acid, so it should be disabled for lithium. If those two are set wrongly on a lithium bank, you are running a charge profile the battery was never meant to see.</p>
- </div>
+<h2 id="what-a-battery-monitor-adds-and-where-it-goes">Monitor reads full, bank acts flat</h2>
+<p>A load or charger is probably connected on the battery side of the shunt. Victron says its current is never counted, and the monitor shows more charge than the battery has.</p>
+<ol class="fix-steps">
+<li><b>Look for a negative cable that reaches the battery post without going through the shunt.</b> Victron says nothing else may connect on the battery side of the shunt or on the negative battery terminal.</li>
+<li><b>Confirm the shunt is on the negative circuit.</b> Renogy says it goes in series on the negative, not the positive.</li>
+<li><b>Check the monitor's settings.</b> Victron's defaults to a 200 amp hour battery. Enter your real capacity (20 hour rate for lead-acid). Peukert defaults to 1.25 lead-acid and 1.05 lithium, charge efficiency to 95 percent.</li>
+<li><b>Fully charge to resynchronize.</b> A monitor calculates state of charge and drifts without a reset. Maretron suggests about once a month for its monitor.</li>
+</ol>
 
- <h2 id="the-charging-stages-so-you-know-what-normal-looks-like">The charging stages, so you know what normal looks like</h2>
- <div class="card">
- <p>A lot of "solar has stopped working" is really a controller behaving correctly, so it helps to know the stages. A solar controller runs the same three stage pattern as a converter charger.</p>
- <p><b>Bulk</b> runs from empty up to 80 percent state of charge in Victron's own table, pushing maximum available current. <b>Absorption</b> covers the last 20 percent at a held voltage until the current tapers off, and this is the slow part. <b>Float</b> then holds a lower maintenance voltage at full charge.</p>
- <p><b>The numbers differ by chemistry,</b> which is why the setting matters. Go Power's GP-PWM-10 manual gives bulk and absorption at 14.4 volts and float at 13.7 for flooded and AGM batteries, and it has no lithium setting at all. That absence is the setting problem in one line: 14.4 volts is a sane absorption figure for a lithium battery, but a lead-acid profile also applies equalization and temperature compensation, and a lithium bank protects itself against both by refusing the charge. More panel capacity does not fix that.</p>
- <p><b>So the test of "is my solar working"</b> is not whether the controller is showing charge current at any given moment. It is whether the battery reaches full charge over a sunny day, and whether the controller goes through bulk, absorption and finally float. A system that sits in float all afternoon on a charged battery is working perfectly.</p>
- </div>
-
- <h2 id="the-settings-that-decide-whether-it-charges">The settings that decide whether it charges</h2>
- <div class="card">
- <p><b>A controller ships with a lead-acid profile.</b> Zamp's manual says its factory default is AGM, and an AGM profile applies equalization and temperature compensation that a lithium bank must not see. What follows is what the makers of lithium batteries actually ask a solar controller to be set to, and the one question readers ask most that has no setting behind it.</p>
- <h3 id="the-voltages">The voltages</h3>
- <p>The makers agree closely, and the small differences matter because a controller preset may not match your battery. <b>Victron</b> gives absorption at 14.2 volts for a 12.8 volt lithium battery and float at 13.5, with a permitted absorption range of 14.0 to 14.4. <b>Battle Born</b> gives absorption 14.2 to 14.6 and float 13.4 to 13.8. <b>Epoch</b> gives bulk and absorption 14.2 to 14.4 and states that float should be disabled, or set between 13.3 and 13.6. <b>Renogy's</b> Rover Li preset is a single boost figure of 14.4 volts with no float stage at all, which is the same idea: lithium does not need a maintenance voltage the way lead-acid does.</p>
- <p><b>Absorption time is where the makers differ most.</b> Victron's solar controller default is a fixed two hours, and it sets the tail current to zero amps so the full time is used for cell balancing. Battle Born asks for 30 minutes per 100 amp hours of bank. Epoch ends absorption on a current threshold instead of a clock: when the charge current falls to C/20, or after 15 minutes, whichever comes first.</p>
- <h3 id="what-to-switch-off">What to switch off</h3>
- <p><b>Equalization.</b> Victron's controller manual: do not equalize gel, AGM, VRLA or lithium batteries. Epoch calls equalization a lead-acid maintenance mode that must be disabled for LiFePO4. Renogy allows it only if the battery maker permits it, and Battle Born lists it as disabled.</p>
- <p><b>Temperature compensation.</b> Victron asks for it to be disabled or set to zero millivolts per degree on a lithium bank. Renogy goes further and says not to connect the temperature sensor at all to a LiFePO4 battery that has its own battery management system.</p>
- <p><b>Temperature itself is a hard limit rather than a setting.</b> Victron allows charging only between 5 and 50 degrees Celsius. Battle Born's management system will not accept charge below 32 degrees Fahrenheit, though it will still discharge down to minus 4. Epoch's battery cuts charging at zero Celsius and diverts the incoming current to internal heating pads, resuming at 5 degrees.</p>
- <h3 id="tail-current-charged-voltage-and-what-they-mean">Tail current, charged voltage, and what they mean</h3>
- <p>These appear in controller and monitor settings and read like jargon. Victron defines the tail current as the low current threshold below which the charger ends absorption and switches to float, and its solar controllers default to 1 amp. On its battery monitor the same idea decides when the monitor resets itself to full: the voltage must exceed the charged voltage setting while the current stays below the tail current for the charged detection time, which defaults to three minutes, with the tail current expressed as a percentage of capacity and defaulting to 4 percent.</p>
- <h3 id="the-80-percent-question">The 80 percent question</h3>
- <p>Readers ask how to set a controller to stop at 80 percent state of charge. <b>No controller or battery maker in the sources behind this page publishes a setting that lands there.</b> What they publish is voltage, time and current, and an 80 percent endpoint is not one of those. So the honest answer is that 80 percent is a practice rather than a setting.</p>
- <p>Victron states that a lithium iron phosphate battery does not need to be fully charged, and calls that a major advantage over lead-acid. Battle Born says LiFePO4 batteries do not need to be fully charged every cycle and can operate safely without reaching 100 percent, while recommending a full absorption charge about once a week. Relion states that the chemistry is not damaged by being left partly charged, and that a single-stage profile will reach about 95 percent, which it calls sufficient. LiTime publishes a 20 to 80 rule, keeping state of charge between 20 and 80 percent, and says that holding a lithium battery at 100 percent accelerates wear.</p>
- <p><b>One maker reads the same symptom the other way.</b> Epoch states that stopping short of 100 percent usually means the charger's absorption voltage is set below what the battery needs, or that the reading is the app's estimate drifting from the true state of charge. So a bank that will not reach full is either being deliberately held short, or it is being undercharged, and the voltage setting is what tells the two apart.</p>
- <p><b>What you can actually set</b> is the absorption voltage, the absorption time or its ending current, and float. If you want to hold a bank below full, the lever is the absorption voltage and the time, not a state-of-charge number, and the battery's own management system is the other place a limit can live.</p>
- </div>
-
- <h2 id="what-a-battery-monitor-adds-and-where-it-goes">What a battery monitor adds, and where it goes</h2>
- <div class="card">
- <p><b>A voltmeter cannot tell you how full a battery is.</b> Bogart Engineering states why: every chart relating voltage to state of charge uses the resting voltage, measured when the battery has not been charged or discharged for a few hours, and at a cell temperature of 25 degrees Celsius. Under load, it calls the voltage a very unreliable indicator of remaining capacity. Victron puts the same point shorter: how much energy is stored in the battery is something no one can tell by just looking at it.</p>
- <h3 id="what-a-shunt-is-and-where-it-goes">What a shunt is, and where it goes</h3>
- <p>A shunt is a very low resistance resistor wired into the negative cable, and the monitor reads the small voltage drop across it. Bogart describes it as an accurate, very low resistance power resistor wired in series with the wire carrying the current to be measured, almost always between the negative battery terminal and all the loads and charging sources. Xantrex gives the arithmetic on its own part: a 500 amp, 50 millivolt shunt generates 50 millivolts at 500 amps across its small screw terminals, and that is what the monitor measures.</p>
- <p><b>The installation rule is the one that decides whether the reading is worth anything.</b> Victron's instruction is that there should be no other connections on the battery side of the shunt or on the negative battery terminal, because any load or charger connected there is excluded from the state of charge calculation. Renogy states the same for its own monitor and adds the wiring warning: the shunt goes in series on the negative circuit, not the positive one.</p>
- <p><b>And the failure mode has a signature you can recognize.</b> Victron's troubleshooting section says that when a load or charge source is connected to the battery side, its current never passes through the monitor, and the monitor will display a state of charge higher than the battery actually has. So a bank that reads fuller than it behaves is a wiring fault rather than a dying battery, and the thing to look for is a negative cable that reaches the battery post without going through the shunt.</p>
- <h3 id="what-it-needs-in-order-to-be-right">What it needs in order to be right</h3>
- <p>A monitor does not measure state of charge, it calculates it, and the calculation needs numbers that are set rather than measured. Victron's monitor defaults to a 200 amp hour battery and asks for the real capacity, recommending the 20 hour rate for lead-acid. It needs a Peukert exponent, defaulting to 1.25 for lead-acid and 1.05 for lithium, and a charge efficiency factor, defaulting to 95 percent.</p>
- <p><b>It also has to be told when the battery is full.</b> Victron calls this synchronization: the monitor resets itself to 100 percent when the voltage is above the charged voltage setting while the current stays below the tail current for the charged detection time. Without that reset the reading drifts. Balmar states the problem bluntly for amp-hour counting generally: unless the monitor is regularly reset, by fully charging the battery or by the user, the error compounds, which it calls synchronization error. Maretron's guidance for its own monitor is to synchronize about once a month by fully charging.</p>
- <h3 id="shunt-against-hall-effect">Shunt against Hall effect</h3>
- <p>A Hall effect sensor measures the current in a cable without being wired into it. Maretron's sensor slips over the wire, which it describes as not having to break connections or install connectors the way an inline shunt requires. Its manual also gives the two things that arrangement needs: a calibration performed with no current flowing, and an awareness that the reading can drift slightly at zero current depending on temperature, which over a long period can make the monitor calculate that a battery is slowly discharging when it is not.</p>
- <p><b>The makers do not agree on which is better, and both of the ones with a position are selling something.</b> Bogart describes its shunt-based monitor as more accurate, stable and reliable than Hall effect based monitors. Balmar's no-shunt product argues the opposite way, that counting amp hours in and out is inherently inaccurate because state of charge is not necessarily linked to the energy a battery can deliver, and that the error compounds without a regular reset. What Balmar's shunt-based product says about its own method is the useful middle: it claims to be unaffected by the accuracy drift over multiple partial charge cycles that it says traditional shunt-based products suffer, because those need to reach 100 percent each cycle.</p>
- <p><b>Published accuracy figures, with the conditions attached where the maker states them:</b> Victron's monitor datasheet gives current to within 0.4 percent, voltage to within 0.3 percent and state of charge to within 0.1 percent, in a table headed as being with a 500 amp shunt. Bogart claims better than half a percent accuracy in amps. Renogy's monitor states 1.0 percent for voltage, current and capacity. Maretron states current to within 1 percent with its included sensor, and battery sense voltage to within 100 millivolts. Balmar's no-shunt monitor publishes three different figures in two documents, five percent in its manual, three percent after six months on its product page, and plus or minus ten percent charging and five percent discharging in that page's specification table. Where a maker publishes conflicting numbers, the honest thing is to say so rather than pick the flattering one.</p>
- </div>
-
-
- <p>Sizing a system, or adding a panel? <a class="link" href="/guides/rv-solar-basics">Adding solar to an RV</a> covers mixing panels, the controller limits, and mounting one on the roof.</p>
-
- <h2 id="what-it-costs">What it costs</h2>
- <div class="card">
- <h3 id="parts-and-labor">Parts and labor</h3>
- <p>A 100 watt panel kit with a 20 amp MPPT controller is a modest purchase, and a standalone MPPT controller such as a Victron 100/30 is cheaper than the kit it sits in. Individual panels cost less still. That matters because it means replacing a controller is often a better use of an afternoon than chasing a marginal fault in one.</p>
- <p><b>Professional diagnosis</b> is charged as its own fee, with labor by the hour. On a system whose main components cost about what a couple of hours of labor does, doing the three measurements yourself first is worth the afternoon.</p>
- <h3 id="counterfeit-controllers">Counterfeit controllers</h3>
- <p>Solar controllers are widely copied, so buy from a seller you can go back to rather than the cheapest listing.</p>
- </div>
+<details class="fix-more">
+<summary><h2 id="pwm-and-mppt-and-why-it-matters-to-a-fault">PWM and MPPT controllers</h2></summary>
+<p><b>MPPT</b> hunts for the array's maximum power point, so it can harvest meaningfully more, especially when panel voltage is well above battery voltage or in cooler conditions. <b>PWM</b> is simpler and cheaper and connects the panel closer to the battery, so some capability goes unused. Good for a small system, poor for a large array.</p>
+<ul>
+<li>Bigger panels on a kept PWM controller can work correctly and still underperform.</li>
+<li>Panels added in series can exceed the controller's maximum input. Victron lists panel voltage too high as a reason charging stops, so check the rating against what your array produces.</li>
+</ul>
+</details>
+<details class="fix-more">
+<summary><h2 id="the-80-percent-question">Stopping at 80 percent, and tail current</h2></summary>
+<p>No controller or battery maker among the sources below publishes a setting that stops at 80 percent state of charge. What you can set is absorption voltage, absorption time or ending current, and float. To hold a bank below full, lower the voltage and time, or use a limit in the battery's BMS if it has one.</p>
+<ul>
+<li>Victron says LiFePO4 does not need to be fully charged.</li>
+<li>Battle Born says it can operate safely without reaching 100 percent every cycle, but recommends a full absorption charge about once a week.</li>
+<li>Relion says being left partly charged does no damage, and a single-stage profile reaches about 95 percent, which it calls sufficient.</li>
+<li>LiTime says keep it between 20 and 80 percent, and that holding at 100 percent speeds wear.</li>
+<li>Epoch says stopping short of 100 percent usually means absorption voltage is set too low, or the app's estimate has drifted. Check the voltage setting to tell undercharging from a deliberate limit.</li>
+</ul>
+<p><b>Tail current</b> is the low current below which the charger ends absorption and switches to float. Victron's solar controllers default to 1 amp, and 0 amps on the LiFePO4 setting in the table above. Its battery monitor resets to full when voltage stays above the charged voltage setting and current below the tail current (default 4 percent of capacity) for the charged detection time (default 3 minutes).</p>
+</details>
+<details class="fix-more">
+<summary><h2 id="shunts-and-monitor-accuracy">Shunts, Hall sensors and monitor accuracy</h2></summary>
+<p><b>A voltmeter cannot tell you how full a battery is.</b> Bogart Engineering says voltage charts assume a battery rested for a few hours at 25 C, and that voltage under load is very unreliable.</p>
+<p>A shunt is a very low resistance resistor in the negative cable, usually between the battery and all loads and chargers. The monitor reads the voltage drop across it: Xantrex's 500 amp, 50 millivolt shunt makes 50 millivolts at 500 amps.</p>
+<p>A Hall effect sensor measures current without being wired in. Maretron's slips over the cable, needs calibrating with no current flowing, and can drift slightly at zero current with temperature, which over time can look like slow discharge.</p>
+<p>The makers disagree on which method is better, and each is selling something. Bogart says its shunt monitor is more accurate and stable than Hall effect ones. Balmar's no-shunt product argues amp-hour counting is inherently inaccurate and its error compounds without regular resets. Balmar says its shunt-based product avoids the drift over partial charge cycles that traditional shunt monitors have.</p>
+<table>
+<tbody>
+<tr><th>Monitor</th><th>Published accuracy</th></tr>
+<tr><td>Victron, with a 500 amp shunt</td><td>Current 0.4 percent, voltage 0.3 percent, state of charge 0.1 percent</td></tr>
+<tr><td>Bogart</td><td>Better than 0.5 percent in amps</td></tr>
+<tr><td>Renogy</td><td>1.0 percent for voltage, current and capacity</td></tr>
+<tr><td>Maretron, with included sensor</td><td>Current 1 percent, battery sense voltage 100 millivolts</td></tr>
+<tr><td>Balmar no-shunt</td><td>Conflicting: 5 percent (manual), 3 percent after six months (product page), plus or minus 10 percent charging and 5 percent discharging (spec table)</td></tr>
+</tbody>
+</table>
+</details>
+<details class="fix-more">
+<summary><h2 id="what-it-costs">What it costs</h2></summary>
+<p>A 100 watt panel kit with a 20 amp MPPT controller is a modest purchase, and a standalone MPPT controller such as a Victron 100/30 is cheaper than the kit. Replacing a controller is often a better use of an afternoon than chasing a marginal fault. Professional diagnosis is its own fee plus hourly labor, so do the measurements yourself first.</p>
+<p>Controllers are widely copied. Buy from a seller you can go back to.</p>
+</details>
+<details class="fix-more">
+<summary><h2 id="solar-and-your-converter">Solar and your converter</h2></summary>
+<p>Solar runs alongside the converter and never touches the 120 volt side. Do not remove the converter: you would have no charging when plugged in with the sun down. If one path fails, the other still charges. To add panels, see <a class="link" href="/guides/rv-solar-basics">adding solar to an RV</a>.</p>
+</details>
 
  <h2 id="related-guides">Related guides</h2>
  <div class="card">
@@ -244,14 +238,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 
 
- <details class="faq"><summary>Why has my RV solar stopped charging the battery?</summary><p>Work the path in order rather than guessing. Check the panel's own output first, then whether the controller is receiving it, then whether the controller is passing it to the battery. Victron lists the documented causes, and one of them is simply that the battery is full, which is normal behavior rather than a fault. Shading is another, and even a small shadow on part of a panel can greatly reduce its output.</p></details>
- <details class="faq"><summary>How do I know if my solar panel is faulty?</summary><p>Measure the voltage at the controller's solar input terminals first, with everything connected, because that tells you whether the panel is delivering at all without taking anything apart. If it is missing, cover the panels with a blanket or cardboard, disconnect them, and measure open circuit voltage against the figures on the label. If your readings are much lower than the values on the label, the panel is the suspect rather than the wiring. Short circuit current is the other figure on the label and the one to be careful with, since most meters are fused at 10 amps and a larger array will exceed that; a clamp meter on a working circuit measures it without shorting anything. When you reconnect, the battery goes on first and the panel second.</p></details>
- <details class="faq"><summary>What is the difference between a PWM and an MPPT charge controller?</summary><p>An MPPT controller actively hunts for the maximum power point of the array, which means it can harvest meaningfully more power, particularly in cooler conditions or when the panel voltage is well above the battery voltage. A PWM controller is simpler and cheaper and works by effectively connecting the panel closer to the battery. That makes PWM a good low cost choice for a small system and a poor one for a large array.</p></details>
- <details class="faq"><summary>Does adding solar mean I can remove my converter?</summary><p>No. They are separate systems that happen to charge the same battery. The solar system runs from the panel through its own charge controller to the battery. The converter runs from shore power and does its own charging. They operate in parallel, and removing the converter would leave you with no charging at all whenever you were plugged in and the sun was down.</p></details>
- <details class="faq"><summary>Why does my solar controller show charging in the morning but nothing by afternoon?</summary><p>Almost certainly because the battery has reached full and the controller has correctly moved into float, reducing or stopping the charge current. Victron says this explicitly: once the battery is full, the controller will stop or significantly reduce its current, and that behavior is normal rather than a fault. Check the battery's actual state rather than the controller display.</p></details>
- <details class="faq"><summary>Can the wrong battery setting on a solar controller damage my battery?</summary><p>Yes. Zamp's manual warns that an incorrect battery type setting may damage your battery, and states that the factory default is an AGM profile. If you have lithium and the controller is still set for lead acid, it will apply equalization and temperature compensation that lithium must not see, and the battery will shut the charge down to protect itself. That is worth checking before you look for a hardware fault, because it is a setting rather than a failure.</p></details>
- <details class="faq"><summary>Can I set my solar controller to stop charging at 80 percent?</summary><p>Not as a state-of-charge number. No controller or battery maker in the sources behind this page publishes a setting that lands at 80 percent; what they publish is voltage, time and current. The practice is real: Victron states that a lithium iron phosphate battery does not need to be fully charged, Battle Born says the chemistry can operate safely without reaching 100 percent each cycle while recommending a full absorption charge about once a week, and LiTime publishes a 20 to 80 rule. If you want to hold a bank below full, the lever is the absorption voltage and how long it is held, not a percentage.</p></details>
- <details class="faq"><summary>Do I need a shunt to know my battery's state of charge?</summary><p>A voltmeter cannot do it on its own. Bogart Engineering states that every voltage-to-state-of-charge chart uses the resting voltage, measured hours after any charge or discharge, at a cell temperature of 25 degrees Celsius, which makes voltage under load a very unreliable indicator of remaining capacity. A shunt is a very low resistance resistor wired into the negative cable, and the monitor reads the small voltage drop across it. The installation rule that decides whether the reading is worth anything is that nothing may connect on the battery side of the shunt: Victron states that a load or charger connected there is excluded from the calculation, and that the monitor will then display a state of charge higher than the battery actually has.</p></details>
  <div class="card srcs">
  <h3 id="sources">Sources</h3>
  <ul>

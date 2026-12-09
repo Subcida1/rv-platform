@@ -47,98 +47,47 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <div class="wrap page-intro w-820">
  <a href="/guides/" class="btn btn-ghost back">← All guides</a>
     <h1>RV fuse keeps blowing: How to trace it</h1>
- <p class="lede">A fuse that keeps blowing is not a fuse problem. Something on that circuit is drawing far more current than it should, and the fuse is the only part of the system doing its job correctly. Replacing it repeatedly is not diagnosis. </p>
+ <p class="lede">RV fuse keeps blowing? Stop replacing it: disconnect everything on that circuit, fit one new fuse of the same rating, and add loads back one at a time.</p>
  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 8, 2026.</p>
  </div>
 
  <div class="sec prose">
  <div class="wrap narrow">
- <div class="callout"><b>The short version:</b> pull the blown fuse and note how fast it died. Fit a fresh one with every switch on that circuit off. If it holds, bring the loads back one at a time until it blows, and you have found the load. If it dies instantly with everything off, the fault is in the wire run or in something that never switches off, which is a shorter list than it sounds: a detector, a refrigerator board, a clock memory. That costs one fuse and no tools, and it splits the problem in half before you buy anything.</div>
 
-<h2 id="first-tell-the-three-failures-apart">First, tell the three failures apart</h2>
- <div class="card">
- <p>"The fuse blew" covers three different problems, and knowing which one you have saves a lot of pointless searching.</p>
- <h3 id="a-short">A short</h3>
- <p>The fuse fails the instant you fit it, with the element vaporized or blackened. A short is a direct path to ground that does not need anything switched on.</p>
- <h3 id="an-overload">An overload</h3>
- <p>The fuse lasts seconds to minutes before failing, and the load is near the fuse rating. An overload is too much legitimate load on the circuit; a short circuit is a fault in the wire.</p>
- <p>Littelfuse publishes where the line between them sits. An overload is an overcurrent confined to the normal current paths, and happens "when too many devices are connected to the circuit, or when a device connected to the circuit malfunctions in a way that causes it to draw higher than normal current, usually in the range of one to six times normal current." A short circuit is current out of its normal path. Their overcurrent guide gives the threshold in numbers: "overcurrents less than 600% of the rated current of the device or application are termed as an overload fault current", and above that they are a short circuit fault current.</p>
- <p> A 15 amp fuse seeing 40 amps is an overload, roughly two and a half times its rating, and you are looking for a load or a device. The same fuse seeing 150 amps is at ten times its rating and you are looking for a fault in the wire.</p>
- <h3 id="an-old-fuse-in-a-bad-holder">An old fuse in a bad holder</h3>
- <p>It will have you chasing a fault that does not exist. A conductor that is too small generates heat, that heat is seen by the fuse, and the fuse opens before it should. Dirty or loose connections do the same thing. The signs are a fuse that fails below its rating, and a holder or clip that is discolored, loose or scored. The fuse is sized against the wire, not the load. OptiFuse's own guidance for a load that runs three hours or more is to target about 125 percent of the continuous current, which is what keeps nuisance openings down, so a circuit built right up to the fuse's rating will eat fuses for years without any fault at all.</p>
- </div>
-
-<h3 id="how-long-a-fuse-should-take-to-blow">How long a fuse should take to blow</h3>
-<p>Fuses are deliberately slow at low multiples and almost instant at high ones. Eaton publishes the curve for the ATC blade fuses used in most RVs, as a percentage of the fuse's rating:</p>
-<table>
-<tbody>
-<tr><th>Current as a percentage of the fuse rating</th><th>How long it may take to open</th></tr>
-<tr><td>110 percent</td><td>may hold for 100 hours or more, which is why a fuse slightly undersized for its circuit can last a whole trip</td></tr>
-<tr><td>135 percent</td><td>0.75 seconds to 2 minutes, and up to 4 minutes on fuses below 4 amps</td></tr>
-<tr><td>160 percent</td><td>0.25 to 50 seconds</td></tr>
-<tr><td>200 percent</td><td>0.15 to 5 seconds</td></tr>
-<tr><td>350 percent</td><td>0.04 to 0.5 seconds</td></tr>
-<tr><td>600 percent</td><td>0.02 to 0.1 seconds</td></tr>
-</tbody>
-</table>
-<p> A fuse that survives a minute of driving and then blows is seeing a modest multiple, which points at a load. One that blows the instant the circuit is switched on, or the instant you fit it, is seeing a multiple in the hundreds of percent and is looking at a dead short. OptiFuse publishes a comparable table.</p>
-<p><b>A caution about the numbers themselves.</b> The published ranges are wide on purpose, because they cover manufacturing tolerance and temperature, so they tell you which class of fault you are looking at rather than exactly when a fuse will go. Eaton also notes its fuses derate about 0.15 percent per degree of ambient temperature above 23&deg;C, which matters little in a cool climate and not much more in a hot one.</p>
-
-<h2 id="which-fuse-is-which" class="center">Which fuse is which</h2>
-<p>Most RV branch circuits use the blade fuse in the ATC or ATO size, and the color tells you the rating without reading the number. Two fuse makers publish the same mapping, which is why the color can be trusted on any brand:</p>
-<table>
-<tbody>
-<tr><th>Color</th><th>Rating</th></tr>
-<tr><td>Black</td><td>1 amp</td></tr>
-<tr><td>Gray</td><td>2 amp</td></tr>
-<tr><td>Violet</td><td>3 amp</td></tr>
-<tr><td>Pink</td><td>4 amp</td></tr>
-<tr><td>Tan</td><td>5 amp</td></tr>
-<tr><td>Brown</td><td>7.5 amp</td></tr>
-<tr><td>Red</td><td>10 amp</td></tr>
-<tr><td>Blue</td><td>15 amp</td></tr>
-<tr><td>Yellow</td><td>20 amp</td></tr>
-<tr><td>Clear</td><td>25 amp</td></tr>
-<tr><td>Green</td><td>30 amp</td></tr>
-<tr><td>Orange</td><td>40 amp</td></tr>
-</tbody>
-</table>
-<p>That also gives you a fast way to catch a mistake somebody else made. A 20 amp circuit carrying a blue fuse has been downrated and will nuisance-blow; a 15 amp circuit carrying a yellow one has been uprated, which is the dangerous direction and the thing the same-rating rule below exists to stop.</p>
-<p>Above the blade sizes the hardware changes. Heavier feeds use the bolt-down family, MIDI and larger. Littelfuse publishes a limit: MIDI fuses rated <b>150 to 200 amps</b> are for short circuit protection only, not overload protection. So a very large fuse on a battery feed is there to stop a catastrophic fault, not to protect the cable against a slow overload, and treating it as a general-purpose fuse misreads what it does.</p>
-
- <h2 id="four-ways-to-find-the-fault">Four ways to find the fault</h2>
- <div class="card">
- <p><b>Settle one thing first:</b> whether the fault is on a single branch circuit or the whole 12-volt system, because that changes which of these methods is worth starting with.</p>
- <p>The first needs no tools, and it tells you which of the other three is worth your time.</p>
+<nav class="fix-pick" aria-label="What are you seeing?"><p><b>What are you seeing?</b></p>
+<a href="/guides/rv-fuse-keeps-blowing#four-ways-to-find-the-fault">Blows again after a new fuse</a>
+<a href="/guides/rv-fuse-keeps-blowing#four-the-test-light-in-the-fuse-holder">Blows instantly</a>
+<a href="/guides/rv-fuse-keeps-blowing#intermittent-shorts">Blows only sometimes</a>
+<a href="/guides/rv-fuse-keeps-blowing#one-circuit-or-the-whole-system">Everything 12-volt is dead</a>
+<a href="/guides/rv-fuse-keeps-blowing#resettable-breakers-and-why-they-hide-faults">A breaker keeps tripping</a>
+<a href="/guides/rv-fuse-keeps-blowing#which-fuse-is-which">Which fuse goes in</a>
+</nav>
+<div class="callout"><b>Never fit a bigger fuse.</b> Winnebago says to replace fuses and breakers only with the same size and amperage rating, never higher. Tiffin's manuals say never use a higher rated fuse, and Progressive Dynamics warns of fire and shock and says same type and rating. The fuse protects the wire: oversize it and the wire can overheat inside a wall.</div>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>Every one of these methods works on a live 12-volt circuit.</b> Pull the fuse only with the load switched off, keep your fingers off the metal of the holder, and never bridge the holder with anything but the test light. A short to the frame at this stage can arc, and a lead that slips across the battery terminals can burn skin. Use fused test leads, keep one hand clear, and take off any jewelry.</div>
- <h3 id="one-isolate-by-pulling-loads">One: Isolate by pulling loads</h3>
- <p>The slowest of the four and the easiest to trust, and the only one that needs no tools. With every load on that circuit switched off or disconnected, fit a fresh fuse. If it holds, bring the loads back one at a time: the one that blows the fuse is where the problem is. If it blows with everything disconnected, the fault is in the wire run itself and nothing plugged into the circuit is responsible. The technique appears in a Volkswagen/Audi service bulletin on tracing excess current draw: disconnect the components from the circuit one by one, and if the values are now within the normal range, the component causing excess draw has been identified.</p>
- <p><b>Switched off is not disconnected, and that difference decides this test.</b> A propane or carbon monoxide detector is hardwired to a fused circuit with no switch of its own, deliberately, so it stays live even with the <a href="guides/rv-battery-disconnect">battery disconnect</a> open. A refrigerator control board, a thermostat, a radio's clock memory, an inverter's logic and a powered vent all keep a board energized while the appliance is off. Any one of those with an internal fault blows the fuse with every switch in the coach off, and the result then sends you into the wire run after a fault that is inside a device. To make the test mean what it says, disconnect the loads physically: pull the feed or the inline fuse at each one, or unplug it, and count the always-powered devices as loads rather than as background. Only a fuse that still blows with every load genuinely off the circuit puts the fault in the wire.</p>
-<h3 id="what-the-load-should-be-drawing">What the load should be drawing</h3>
-<p>Manufacturers publish the current their equipment draws, so a measured reading can be compared against a real number:</p>
-<table>
-<tbody>
-<tr><th>Load</th><th>Published current</th></tr>
-<tr><td>Water pump, Flojet RV series</td><td>2.2 amps at 30 psi, on a 5 amp fuse</td></tr>
-<tr><td>Water pump, SHURflo 4029</td><td>up to 2.8 amps, with a 5 amp fuse recommended</td></tr>
-<tr><td>Roof vent fan, Dometic Fan-Tastic 3350</td><td>36 watts, under 3 amps, on a 4 amp slo-blo fuse</td></tr>
-<tr><td>Roof vent fan, MaxxAir</td><td>on a circuit rated for at least 5 amps, which is the maker's minimum</td></tr>
-<tr><td>Power tongue jack, Lippert</td><td>30 amps, on a 30 amp ATO fuse</td></tr>
-<tr><td>Refrigerator on 12 volts, Norcold two-way compressor models</td><td>a 15 amp in-line fuse, with a compressor stall current of 15 amps</td></tr>
-<tr><td>LED clearance or marker lamp, Grote</td><td>0.055 to 0.060 amps</td></tr>
-</tbody>
-</table>
-<p>Two things follow. First, the spread is enormous: a lamp draws hundredths of an amp and a tongue jack draws thirty, so "the fuse is too small" is a different question on each circuit. Second, most of these loads come with a fuse size the maker specifies, so the correct fuse for a given appliance is usually written in its own manual rather than needing to be worked out.</p>
-
- <h3 id="two-measure-current-with-a-clamp-meter">Two: Measure current with a clamp meter</h3>
- <p>A DC clamp lets you read current without breaking the circuit, which is a real advantage. Two things matter here. The clamp has to be rated for DC as well as AC. Most clamp meters only read AC through their jaws, and one of those will read nothing useful on a 12-volt circuit. And you must clamp a single conductor, because clamping the whole cable clamps both directions and the fields cancel to zero. With every load switched off and current still showing, walk the clamp downstream along the wire: the fault sits just before the point where the reading disappears. It is a bracketing technique rather than a pinpoint one, and it has conditions. It finds a low-resistance fault to ground on a single, unbranched conductor. It will not find a short between two conductors you cannot separate, because there is no point at which the current leaves the wire; it will not find a high-resistance fault that draws too little to read; and if a load is still connected, the reading falls rather than disappears and tells you much less. Where the run branches, you are following one leg of it and the fault may be on another.</p>
- <h3 id="three-measure-voltage-drop-across-the-fuse">Three: Measure voltage drop across the fuse</h3>
- <p>The least invasive method and the least known. Set the meter to millivolts DC and touch the probes to the two small test tabs on top of the fuse, without pulling it and without disturbing anything. Any positive reading means current is flowing, and a larger reading means more current. This one is for an overload rather than a dead short: a fuse that blows the instant you fit it leaves no current to measure, and the meter reads supply voltage across the gap instead of a drop. You then convert millivolts to milliamps with a chart for that fuse size. This is the right method when the fault only appears under load, because it leaves the circuit exactly as it was.</p>
- <h3 id="four-the-test-light-in-the-fuse-holder">Four: The test light in the fuse holder</h3>
- <p>The one for a fault that only shows up under load, or comes and goes. It is the method Mike Sokol publishes at RVelectricity, and it needs a specific tool: an old-fashioned incandescent test light, because the bulb has to draw real current to limit the fault. Pull the blown fuse and bridge the holder's two terminals with the test light, so the bulb sits in the fuse's place and caps the fault current at under about one ampere.</p>
- <p>The readout is a comparison between the test light and the load, not a brightness on its own. <b>Bright test light with the load dead means the circuit is shorted. Dim test light with the load still working means there is no short.</b> The second half is the part that gets missed, because the test light sits in series with the load: a healthy circuit with a load switched on also drives the bulb bright, so brightness alone does not prove a fault. Watch both, then flex, twist and thump the wiring. Any change in brightness is you touching the fault.</p>
- <figure>
+<h2 id="first-tell-the-three-failures-apart">First, note how fast it blew</h2>
+<ul>
+<li><b>Instantly, element vaporized or blackened:</b> a short, a direct path to ground.</li>
+<li><b>After seconds to minutes, with the load near the fuse rating:</b> an overload, from too much load or a failing device.</li>
+<li><b>Below its rating, in a discolored, loose or scored holder:</b> an old fuse, bad holder, dirty connection or undersized wire making heat.</li>
+</ul>
+<h2 id="four-ways-to-find-the-fault">Find the fault: pull the loads</h2>
+<p>No tools needed. The same isolation method appears in a Volkswagen/Audi service bulletin on tracing excess current draw.</p>
+<ol class="fix-steps">
+<li><b>Disconnect every load on that circuit, not just switch it off.</b> Pull the feed or inline fuse at each one, or unplug it.</li>
+<li><b>Count the always-powered devices.</b> Propane and CO detectors (live even with the <a href="guides/rv-battery-disconnect">battery disconnect</a> open), the fridge control board, thermostat, radio memory, inverter logic and powered vents.</li>
+<li><b>Fit a fresh fuse of the same rating.</b> If it still blows with everything truly disconnected, the fault is in the wire run.</li>
+<li><b>If it holds, reconnect loads one at a time.</b> The one that blows it is the problem: the device itself or its own wiring. A fault in wiring that is live only while the load runs, such as a <a href="/guides/rv-fuse-keeps-blowing#where-shorts-actually-happen">slide-out harness</a>, shows up here, not with everything off.</li>
+</ol>
+<h2 id="four-the-test-light-in-the-fuse-holder">Blows instantly: use a test light</h2>
+<p>This is Mike Sokol's method (RVelectricity), also good for faults that come and go. Use an incandescent test light, not LED: the bulb limits fault current to under about one amp.</p>
+<ol class="fix-steps">
+<li><b>Pull the blown fuse.</b></li>
+<li><b>Bridge the holder's two terminals with the test light.</b></li>
+<li><b>Read the light and the load together.</b> Bright light with the load dead means a short. Dim light with the load working means no short. Bright alone proves nothing, because a healthy load that is on also lights it brightly.</li>
+<li><b>Flex, twist and thump the wiring.</b> A change in brightness means you are touching the fault.</li>
+</ol>
+<figure>
  <svg viewBox="0 0 880 320" width="100%" role="img" aria-label="A test light bridged across the two terminals of a fuse holder, standing in for the removed fuse: a bright test light with the load dead means a short, and a dim test light with the load still working means no short" >
  <title>The test light method for finding a short</title>
  <desc>Instead of fitting another fuse, an incandescent test light is bridged across the fuse holder's two terminals, so the bulb sits in the fuse's place and limits fault current to under about one ampere. Read it against the load: a bright test light with the load dead means the circuit is shorted, and a dim test light with the load still working means there is no short.</desc>
@@ -189,70 +138,114 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  </svg>
  <figcaption>The test light bridging the fuse holder's two terminals. Use an old-fashioned incandescent test light, not an LED one, because the bulb has to draw real current to work as a limiter. Original diagram, OriginRV.</figcaption>
  </figure>
- </div>
-
- <h2 id="where-shorts-actually-happen">Where shorts actually happen</h2>
- <div class="card">
- <h3 id="wire-chafing-on-a-sharp-sheet-metal-edge">Wire chafing on a sharp sheet metal edge</h3>
- <p>Usually a missing or perished grommet where a bundle passes through a frame member or bulkhead. A whole bundle of circuits can short this way at one point. When you have a mystery fault on wires that share a route, this is the first place to look, and it is often visible once you are under the RV with a flashlight.</p>
- <h3 id="a-pinched-or-chafed-harness-in-a-slide-out">A pinched or chafed harness in a slide-out</h3>
- <p>This one is manufacturer documented. Lippert's slide-out troubleshooting material gives one test for wiring: a circuit breaker that blows immediately when you replace it points at the wiring to the controller, and its fault table says to check the harness and the connections at both the controller and the motor. If the fuse blows only when the slide moves, the harness is where to look.</p>
- <h3 id="water-reaching-a-fixture-or-junction">Water reaching a fixture or junction</h3>
- <p>A junction box under a slide can hold standing water, which shows up as a circuit reading well below 12 volts with every light on it flickering. If the fault appears in rain, this is it.</p>
- <h3 id="rodent-damage">Rodent damage</h3>
- <p>Chewed insulation, often on a harness in a place you would not think to look. Look for droppings and nesting material as well as the damage itself.</p>
- <h3 id="a-failed-appliance-or-device">A failed appliance or device</h3>
- <p>An internal fault in something on that circuit, which is why the isolate-by-pulling-loads method works so well.</p>
- <h3 id="a-screw-or-nail-driven-through-a-cable">A screw or nail driven through a cable</h3>
- <p>A common cause of a direct short, and it happens whenever someone fits something to a wall without knowing what is behind it. Worth asking whether anyone has recently mounted anything.</p>
- </div>
-
- <h2 id="one-circuit-or-the-whole-system">One circuit, or the whole system?</h2>
- <div class="card">
- <p>These are different faults and need different approaches.</p>
- <h3 id="a-short-on-one-branch-circuit">A short on one branch circuit</h3>
- <p>One circuit is dead and its fuse blows, often instantly, while everything else in the RV works normally. Many panels light a small red LED next to the blown fuse. Work that one circuit using the test light method, and you are looking at a localized fault in that wire run or its loads.</p>
- <h3 id="a-dead-short-on-the-main-feed">A dead short on the main feed</h3>
- <p>Everything 12-volt is dead at once, while the 120 volt side still works on shore power. Here you are not looking at a branch fuse at all. The candidates are the main breaker or fuse on the positive battery cable, the battery disconnect, and the frame ground. Work along the battery-to-panel path measuring voltage at each point: around 12 volts on both sides of a component means it is passing, and voltage on one side only means you have found the open point. <b>Take the battery end of that path seriously before you probe it.</b> Low voltage is not low current: a test lead that slips between a battery terminal and ground, or across the two cables of a bank, carries enough current to weld itself in place and to burn skin. Use a fused test lead where you have one, keep the probe tip clear of anything grounded, and work with one hand so a slip cannot put a circuit through you.</p>
- <h3 id="a-note-on-main-feed-breakers">A note on main-feed breakers</h3>
- <p>Many RVs use a resettable or auto-resetting breaker on the battery feed, often mounted somewhere awkward near the A-frame or in a battery compartment. Before assuming a complex fault, find that breaker and confirm it is set.</p>
- </div>
-
- <h2 id="intermittent-shorts">Intermittent shorts</h2>
- <div class="card">
- <p>A fault that only appears sometimes is harder, but the method is the same with one addition: you have to reproduce the trigger.</p>
- <p><b>Set up the test light first,</b> so the circuit is live and the bulb is your indicator. Then work through the triggers in order.</p>
- <p><b>If it happens when a slide or jack moves,</b> operate it while watching the bulb, and flex the harness by hand along its length. The fault is in something that moves, which narrows it enormously.</p>
- <p><b>If it happens in rain or after washing,</b> you are looking for corrosion at a fixture, junction box or outlet. Inspect for staining and standing water rather than testing electrically first.</p>
- <p><b>If it happens when towing or over bumps,</b> suspect frame pass-throughs, axle wiring grommets, and anywhere the battery cables pass through metal. Wiggle testing with the bulb lit is the tool.</p>
- <p><b>The general technique</b> is to find the twist, thump or wiggle that changes the brightness, then keep halving the section of harness you are working on until you reach the fault. It sounds crude. It works.</p>
- </div>
-
- <h2 id="resettable-breakers-and-why-they-hide-faults">Resettable breakers, and why they hide faults</h2>
- <div class="card">
- <p>RVs use fuses on branch circuits and resettable breakers on the heavier things: slide and jack circuits, winches, and often the battery feed itself. Breakers reset after tripping, which is convenient. Frequent tripping, though, is a fault to find, not a button to press.</p>
- <h3 id="the-masking-problem">The masking problem</h3>
- <p>An auto-resetting breaker does not stop at one attempt. It resets and sends current back into the fault, over and over. A fuse blows once and forces you to find the cause. The breaker keeps feeding the damage, and the damage accumulates somewhere you cannot see.</p>
- <p> SAE J553 covers circuit breakers up to 200 amps on 12 and 24 volt DC systems and names them: <b>automatic reset</b>, <b>modified reset</b>, and <b>manually reset</b>. Knowing which one is on the circuit matters because only the automatic type keeps re-feeding the fault on its own. A manually reset breaker behaves much more like a fuse from a diagnostic point of view: it stops, and it stays stopped until somebody chooses to try again.</p>
- <h3 id="what-to-do-about-it">What to do about it</h3>
- <p>If a resettable breaker on a slide or jack circuit keeps tripping, treat that as a fault to find rather than a button to press. And if a circuit uses an auto-resetting type and something on it fails intermittently for no obvious reason, that breaker is a suspect rather than a cure.</p>
- </div>
-
- <h2 id="when-to-stop">When to stop</h2>
- <div class="card">
- <p>Winnebago states that fuses and circuit breakers must be replaced with those of the same size and amperage rating only, and that a higher rated fuse or breaker must never be used. Tiffin's manuals use the same never-use-a-higher-rated-fuse wording. Progressive Dynamics adds, in a fire and shock warning, that fuses should be replaced only with the same type and rating.</p>
- <h3 id="the-practical-stop-list">The practical stop list</h3>
- <p>A fuse that blows instantly on every replacement. A fuse that has blown repeatedly on the same circuit after you have tested the obvious loads. Evidence of heat or discoloration at the panel. Any sign of water at a live fixture or outlet. Rodent damage to a harness, because the damage is usually more extensive than the visible bite. Voltage on only one side of the main feed. And anything on the 120 volt side, which is a different discipline and a different risk.</p>
- <h3 id="why-the-same-rating-rule-matters">Why the same-rating rule matters</h3>
- <p>The fuse protects the wire, not the device on the end of it. Fitting a larger fuse means the wire becomes the weakest link, and a wire that fails does so by heating up inside a wall cavity where you cannot see or smell it until it is serious. </p>
- </div>
-
- <h2 id="what-it-costs">What it costs</h2>
- <div class="card">
- <p>Cost here depends almost entirely on access rather than parts, because the parts are trivial and the labor is not. A short at an exposed harness is a very different job from one behind a cabinet or inside a wall, and a coach-wide fault is different again from one damaged run.</p>
- <p>A stubborn intermittent fault is the expensive shape of this problem, because it can consume hours of diagnostic time before any repair starts. That is the practical argument for finding the trigger yourself and describing it precisely: a fault you can reproduce on demand is a fault a technician does not have to hunt for.</p>
- <p>Rodent-chewed harnesses sit at the top of the range, because the whole loom may have to be replaced rather than repaired.</p>
- </div>
+<h2 id="intermittent-shorts">Blows only sometimes</h2>
+<p>Set up the test light, then reproduce the trigger.</p>
+<ol class="fix-steps">
+<li><b>Slide or jack moving:</b> run it while watching the bulb and flex the harness along its length.</li>
+<li><b>Rain or washing:</b> look first for staining, standing water and corrosion at fixtures, junction boxes and outlets.</li>
+<li><b>Towing or bumps:</b> wiggle test frame pass-throughs, axle wiring grommets and anywhere battery cables pass through metal.</li>
+<li><b>Halve the harness section.</b> Keep going from the spot that changes the brightness until you reach the fault.</li>
+</ol>
+<h2 id="where-shorts-actually-happen">Where shorts happen</h2>
+<ul>
+<li><b>Sharp sheet metal edges:</b> a missing or perished grommet at a frame member or bulkhead. Look here first when circuits sharing a route fail.</li>
+<li><b>Slide-out harness:</b> Lippert says a breaker that blows immediately on replacement points at the wiring to the controller. Check the harness and connections at the controller and motor. If it blows only when the slide moves, look at the harness.</li>
+<li><b>Water in a fixture or junction box:</b> a box under a slide can hold water, giving a reading well below 12 volts and flickering lights.</li>
+<li><b>Rodent damage:</b> look for droppings and nests too.</li>
+<li><b>A screw or nail through a cable:</b> ask whether anything was mounted recently.</li>
+<li><b>A failed appliance or device</b> on the circuit.</li>
+</ul>
+<h2 id="one-circuit-or-the-whole-system">Everything 12-volt is dead</h2>
+<p>If 120 volts still works on shore power, this is the main feed, not a branch fuse. (One dead circuit, often with a red LED at its fuse, is a branch fault: use the steps above.)</p>
+<ol class="fix-steps">
+<li><b>If there is a resettable breaker on the battery feed, find it and confirm it is set.</b> Many RVs have one, often near the A-frame or in the battery compartment.</li>
+<li><b>Check the main fuse or breaker on the positive cable, the battery disconnect and the frame ground.</b></li>
+<li><b>Measure voltage along the battery-to-panel path.</b> About 12 volts on both sides of a part means it is passing. Voltage on one side only is the open point.</li>
+</ol>
+<div class="callout"><b>Careful at the battery:</b> a lead that slips from a terminal to ground, or across two cables, can weld itself in place and burn you. Use a fused test lead, keep the tip clear of grounded metal and work with one hand.</div>
+<h2 id="when-to-stop">When to stop and call a technician</h2>
+<ul>
+<li>It blows instantly on every replacement.</li>
+<li>It keeps blowing after you have tested the obvious loads.</li>
+<li>Heat or discoloration at the panel.</li>
+<li>Water at a live fixture or outlet.</li>
+<li>Rodent damage to a harness. It is usually worse than the visible bite.</li>
+<li>Voltage on only one side of the main feed.</li>
+<li>Anything on the 120 volt side.</li>
+</ul>
+<h2 id="resettable-breakers-and-why-they-hide-faults">A breaker keeps tripping</h2>
+<p>Slide, jack, winch and often battery feed circuits use breakers. Repeat tripping is a fault to find, not a button to press.</p>
+<ol class="fix-steps">
+<li><b>Identify the reset type.</b> SAE J553 (up to 200 amps, 12 and 24 volt DC) names automatic, modified and manual reset.</li>
+<li><b>Treat an automatic reset breaker as a suspect.</b> It keeps feeding current into the fault, and damage builds where you cannot see it. A manual reset breaker stays off, much like a fuse.</li>
+</ol>
+<h2 id="which-fuse-is-which">Which fuse is which</h2>
+<p>Most RV branch circuits use ATC or ATO blade fuses. Two fuse makers publish this color code. The right size for an appliance is usually in its manual.</p>
+<table>
+<tbody>
+<tr><th>Color</th><th>Rating</th></tr>
+<tr><td>Black</td><td>1 amp</td></tr>
+<tr><td>Gray</td><td>2 amp</td></tr>
+<tr><td>Violet</td><td>3 amp</td></tr>
+<tr><td>Pink</td><td>4 amp</td></tr>
+<tr><td>Tan</td><td>5 amp</td></tr>
+<tr><td>Brown</td><td>7.5 amp</td></tr>
+<tr><td>Red</td><td>10 amp</td></tr>
+<tr><td>Blue</td><td>15 amp</td></tr>
+<tr><td>Yellow</td><td>20 amp</td></tr>
+<tr><td>Clear</td><td>25 amp</td></tr>
+<tr><td>Green</td><td>30 amp</td></tr>
+<tr><td>Orange</td><td>40 amp</td></tr>
+</tbody>
+</table>
+<p>A yellow fuse on a 15 amp circuit is oversized, which is dangerous. A blue one on a 20 amp circuit is undersized and will nuisance-blow.</p>
+<details class="fix-more">
+<summary><h2 id="two-measure-current-with-a-clamp-meter">Trace it with a clamp meter</h2></summary>
+<p>The clamp must read DC (most read only AC), and must go around a single conductor, or the fields cancel to zero. With all loads off and current still showing, move the clamp downstream: the fault is just before where the reading disappears.</p>
+<p>This brackets a low-resistance short to ground on one unbranched wire. It will not find a short between two conductors you cannot separate or a high-resistance fault. A connected load makes the reading fall rather than disappear. On a branched run the fault may be on another leg.</p>
+</details>
+<details class="fix-more">
+<summary><h2 id="three-measure-voltage-drop-across-the-fuse">Measure voltage drop across the fuse</h2></summary>
+<p>For an overload, including one that appears only under load. Set the meter to millivolts DC and touch the two test tabs on top of the fitted fuse. Any positive reading means current is flowing, and more means more. Convert millivolts to milliamps with a chart for that fuse size. It does not work on a blown fuse, which reads supply voltage across the gap.</p>
+</details>
+<details class="fix-more">
+<summary><h2 id="what-the-load-should-be-drawing">What each load should draw</h2></summary>
+<table>
+<tbody>
+<tr><th>Load</th><th>Published current</th></tr>
+<tr><td>Water pump, Flojet RV series</td><td>2.2 amps at 30 psi, on a 5 amp fuse</td></tr>
+<tr><td>Water pump, SHURflo 4029</td><td>up to 2.8 amps, with a 5 amp fuse recommended</td></tr>
+<tr><td>Roof vent fan, Dometic Fan-Tastic 3350</td><td>36 watts, under 3 amps, on a 4 amp slo-blo fuse</td></tr>
+<tr><td>Roof vent fan, MaxxAir</td><td>on a circuit rated for at least 5 amps, which is the maker's minimum</td></tr>
+<tr><td>Power tongue jack, Lippert</td><td>30 amps, on a 30 amp ATO fuse</td></tr>
+<tr><td>Refrigerator on 12 volts, Norcold two-way compressor models</td><td>a 15 amp in-line fuse, with a compressor stall current of 15 amps</td></tr>
+<tr><td>LED clearance or marker lamp, Grote</td><td>0.055 to 0.060 amps</td></tr>
+</tbody>
+</table>
+</details>
+<details class="fix-more">
+<summary><h2 id="how-long-a-fuse-should-take-to-blow">How long a fuse takes to blow</h2></summary>
+<p>Eaton's figures for ATC blade fuses:</p>
+<table>
+<tbody>
+<tr><th>Current as a percentage of the fuse rating</th><th>How long it may take to open</th></tr>
+<tr><td>110 percent</td><td>may hold for 100 hours or more, which is why a fuse slightly undersized for its circuit can last a whole trip</td></tr>
+<tr><td>135 percent</td><td>0.75 seconds to 2 minutes, and up to 4 minutes on fuses below 4 amps</td></tr>
+<tr><td>160 percent</td><td>0.25 to 50 seconds</td></tr>
+<tr><td>200 percent</td><td>0.15 to 5 seconds</td></tr>
+<tr><td>350 percent</td><td>0.04 to 0.5 seconds</td></tr>
+<tr><td>600 percent</td><td>0.02 to 0.1 seconds</td></tr>
+</tbody>
+</table>
+<p>These wide ranges cover tolerance and temperature, so they show the class of fault, not the exact moment. Eaton notes derating of about 0.15 percent per degree above 23&deg;C. A fuse that lasts a minute of driving points at a load. One that blows the instant it is fitted or switched on points at a dead short.</p>
+<p>Littelfuse describes an overload as current in the normal path, usually one to six times normal, and puts the line to short circuit at 600 percent of rating. A 15 amp fuse at 40 amps is an overload; at 150 amps, a wiring fault.</p>
+<p>For a load running three hours or more, OptiFuse advises a target of about 125 percent of the continuous current to avoid nuisance openings.</p>
+<p>Littelfuse says MIDI bolt-down fuses rated 150 to 200 amps give short circuit protection only, not overload protection.</p>
+</details>
+<details class="fix-more">
+<summary><h2 id="what-it-costs">What it costs</h2></summary>
+<p>Parts are trivial and access is the cost: an exposed harness is far cheaper than a wall. Intermittent faults eat diagnostic hours, so find the trigger and describe it precisely. Rodent damage costs most, as the whole loom may need replacing.</p>
+</details>
 
  <h2 id="related-guides">Related guides</h2>
  <div class="card">
@@ -266,11 +259,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 
 
- <details class="faq"><summary>Why does my RV fuse blow as soon as I replace it?</summary><p>That is a dead short on that circuit, and the fuse is doing its job. The tell is the speed: a fuse that fails the instant you fit it has a direct path to ground that does not depend on any load being switched on. A fuse that lasts a few minutes before failing is an overload rather than a short, and a fuse that fails below its rating with no load change is often an old fuse in a dirty or loose holder. The three have different causes and the speed of failure is how you separate them.</p></details>
- <details class="faq"><summary>What is the test light trick for finding a short?</summary><p>You pull the blown fuse and bridge its holder with an incandescent 12-volt test light, so the bulb sits in the fuse's place and caps the fault current at under about one amp. Read it against the load rather than on its own: a bright test light with the load dead means the circuit is shorted, and a dim test light with the load still working means there is no short. Brightness by itself does not prove a fault, because a healthy circuit with a load switched on also drives the bulb bright. Then you wiggle, flex and thump the wiring while watching for a change.</p></details>
- <details class="faq"><summary>How do I measure voltage drop across a fuse?</summary><p>Put your meter on the millivolt DC range and touch the probes to the two small test tabs on top of the fuse. Do not pull the fuse, and do not disturb the circuit. Any positive reading means current is flowing, and a higher reading means more of it. You then convert the millivolts to milliamps using a chart for that fuse size. It is the one method that leaves the circuit completely intact, which makes it right for hunting a fault that only appears under load. It is not the method for a fuse that blows the instant you fit it, because a blown fuse leaves no current to measure.</p></details>
- <details class="faq"><summary>Can I just fit a bigger fuse to stop it blowing?</summary><p>No. Winnebago's wording is that fuses and circuit breakers must be replaced only with the same size and amperage rating, and never with a higher rated one. The fuse is sized to protect the wire, not the device. A bigger fuse means the wire becomes the weakest link, and a wire that fails heats up inside a wall where you cannot see it.</p></details>
- <details class="faq"><summary>Where do 12-volt shorts usually happen in an RV?</summary><p>The places to look are where a wire bundle passes over a sharp sheet metal edge without a grommet, inside a slide-out where the harness flexes every time the slide moves, and at any point where water has reached a fixture or a junction. Rodent damage is also common and often overlooked. Only the slide-out harness is documented by a manufacturer.</p></details>
  <div class="card srcs">
 <h3 id="sources">Sources</h3>
 <ul>

@@ -46,45 +46,74 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="wrap page-intro w-820">
 <a href="/guides/" class="btn btn-ghost back">&#8592; All guides</a>
 <h1>RV Entry Steps Not Working: The Test That Splits the Fault</h1>
-<p class="lede">An electric entry step is a motor, a controller and a door switch, and the controller decides when to run the motor by watching how much current it is drawing. That one fact is what makes the fault findable: the maker publishes a test that separates the step assembly from the vehicle wiring, and it takes a meter and about ten minutes.</p>
+<p class="lede">RV entry steps not working? Check the battery, fuses and ground first, then test the motor directly to separate the step from the coach wiring.</p>
 <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 8, 2026.</p>
 </div>
 
 <div class="sec prose">
 <div class="wrap narrow">
 
- <div class="sec pad-30">
-  <div class="wrap">
-   <div class="prose">
+<nav class="fix-pick" aria-label="What are you seeing?"><p><b>What are you seeing?</b></p>
+<a href="/guides/rv-entry-steps-not-working#ground-and-the-rule-about-the-circuit">Step does not move at all</a>
+<a href="/guides/rv-entry-steps-not-working#the-fault-splits-in-two-and-the-split-is-the-diagnosis">Some functions work, others do not</a>
+<a href="/guides/rv-entry-steps-not-working#erratic">Erratic, or stops part way</a>
+<a href="/guides/rv-entry-steps-not-working#testing-the-controller">Motor keeps running</a>
+<a href="/guides/rv-entry-steps-not-working#what-the-controller-actually-does">Retracts with the engine on</a>
+</nav>
 
-    <h2 id="what-the-controller-actually-does">What the controller actually does</h2>
-    <div class="card">
-    <p><b>The controller is a switch that watches current.</b> Lippert: the step shuts off at the end of an extension or retraction cycle by sensing the spike in motor current, and the same spike occurs, and the motor shuts off, if the step meets an obstruction. That is why a step stops when it hits a rock or a leg, and it is also why a step that stops part way is not necessarily broken.</p>
-    <p><b>It has four inputs.</b> Lippert lists them: a door proximity switch input, a hold or cycle step input, a porch light input, and an ignition on input. The outputs are the bidirectional motor drive and a 12 volt brake release.</p>
-    <p><b>The door is what starts it.</b> Each time the door opens, the door proximity input extends the step; when the door closes, the step retracts. Kwikee's installation guide adds the detail that matters for a switch that has drifted: the step assembly should begin to extend when the door is opened between one and four inches.</p>
-    <p><b>And the ignition overrides it.</b> Lippert states that when the ignition is turned on and the door is closed, an extended step will retract regardless of the position of the hold and cycle switch. That is the safety interlock, and it is the reason a step that will not stay out while the engine runs is behaving correctly.</p>
-    <p><b>The four wires at the connector are the whole system.</b> Kwikee's testing procedure names them: the red wire is the power supply, the brown wire is the door switch, the white wire is the step lockout switch, and the yellow wire is the ignition override. Every test below works on those four.</p>
-    </div>
+<div class="callout"><b>Before you drive:</b> Lippert warns that driving off with the step extended can cause death, serious injury or damage to the step and vehicle. Always make sure the step is fully retracted before traveling. <b>Testing the motor on a battery:</b> keep fingers, arms and legs clear of the step mechanism, and remove the test wires as soon as the step has cycled. Kwikee says leaving them connected will burn out the motor and void the warranty.</div>
 
-    <h2 id="the-fault-splits-in-two-and-the-split-is-the-diagnosis">The fault splits in two, and the split is the diagnosis</h2>
-    <div class="card">
-    <p>Kwikee's own procedure opens with the fork that saves the most time. If any of the step functions do not work, the source of the malfunction is either in the control unit or the motor, and the next step is to test the motor. If all of the step functions do work, the malfunction is either in the door switch, the step lockout switch, or the vehicle wiring.</p>
-    <p><b>In plain terms:</b> if the step will not move at all when you test it directly, the problem is in the step assembly. If the step moves correctly when you test it directly but not when you open the door, the problem is in the coach wiring or the switch, and the step itself is fine.</p>
-    <p><b>Erratic behavior points somewhere else again.</b> Kwikee states that if the step does not work or operates erratically, for example extending part way and shutting off, the first item to check is the vehicle battery, because low supply voltage may cause erratic operation, and poor ground connections may also cause it. A step that behaves differently every time is more often a supply problem than a mechanical one.</p>
-    <h3 id="testing-the-motor">Testing the motor</h3>
-    <p>Disconnect the two-way connector between the step motor and the control unit, connect the motor's red wire to the positive battery terminal, and touch the motor's yellow wire to the negative terminal to extend the step. Kwikee's verdict: if the step extends and retracts during this test, the condition of the step motor is good.</p>
-    <p><b>Two things about that test are easy to get wrong.</b> The maker warns not to leave the wires connected once the step has cycled either way, because failing to remove them will burn out the motor and void the warranty. And on steps fitted with a reverse polarity plug, the red and yellow connections are reversed to perform the test.</p>
-    <h3 id="testing-the-controller">Testing the controller</h3>
-    <p>A controller that will not shut off is the fault behind a step that runs continuously. Kwikee's test removes the four-way connector and the two-way connector, puts a voltmeter between the red and yellow motor wires on the control unit side, and reconnects the four-way. If any voltage registers for more than five seconds, the control unit is not shutting off and may be defective. The maker adds a warning worth following: disconnect the four-way connector to keep the step motor from overheating.</p>
-    <h3 id="testing-the-door-switch">Testing the door switch</h3>
-    <p>With a voltmeter between the red wire and the brown wire at the four-way connector, the reading should be a minimum of 12 volts DC when the door is closed and zero volts when it is open. If the readings are incorrect, the switch is the problem. Kwikee also publishes the lockout switch test, which reads a minimum of 12 volts in one position and zero in the other.</p>
-    <p><b>The switch comes in two electrical types and they are not interchangeable.</b> Lippert's door switch guide lists a white normally closed switch used for all color controls, and a black normally open switch used for black controls since February 1999. Fitting the wrong one makes the step operate backwards, which the installation guide states directly. The switch itself is one of three shapes, a rectangular switch, a round switch, or a plated plunger, and where a magnet is used, the maker notes that its vertical placement is critical.</p>
-    </div>
+<h2 id="ground-and-the-rule-about-the-circuit">Step does not move at all</h2>
+<p>Check supply and ground before parts.</p>
+<ol class="fix-steps">
+<li><b>Check the battery.</b> Under 12 volts DC with the switch on means charge it.</li>
+<li><b>Check the fuses.</b> Lippert publishes a 6 amp in-line fuse and a 20 to 25 amp fuse or circuit breaker.</li>
+<li><b>Check the ground.</b> Kwikee says the step will not function if the control unit loses ground, either on the long green wire to the chassis or between battery and ground.</li>
+<li><b>Test the motor.</b> See <a href="/guides/rv-entry-steps-not-working#testing-the-motor">the motor test</a>.</li>
+</ol>
 
-    <h2 id="the-fault-table">The fault table</h2>
-    <div class="card">
-    <p>Kwikee's Coachstep manual carries a symptom and cause table. What it lists, and what it points to:</p>
-    <table class="man-table">
+<h2 id="the-fault-splits-in-two-and-the-split-is-the-diagnosis">Split the fault: step or coach wiring</h2>
+<p>Kwikee's rule: if any step function does not work, suspect the control unit or motor and test the motor. If all step functions work, suspect the door switch, step lockout switch or vehicle wiring. A step that moves correctly when tested directly but not from the door has a coach wiring or switch problem.</p>
+
+<h3 id="testing-the-motor">Motor test (Kwikee)</h3>
+<ol class="fix-steps">
+<li><b>Disconnect the two-way connector between motor and control unit.</b></li>
+<li><b>Connect the motor's red wire to battery positive and touch the yellow wire to negative.</b> This extends the step. With a reverse polarity plug, swap red and yellow.</li>
+<li><b>Remove the wires once it has cycled.</b> If the step extends and retracts in this test, the motor is good.</li>
+</ol>
+
+<h3 id="testing-the-door-switch">Door switch test (Kwikee)</h3>
+<ol class="fix-steps">
+<li><b>Meter between the red and brown wires at the four-way connector.</b></li>
+<li><b>Read it.</b> At least 12 volts DC with the door closed, zero with it open. Anything else means the switch.</li>
+<li><b>Check the lockout switch.</b> Meter between the white wire at the four-way connector (vehicle half) and the terminal on the control unit's green ground wire. It should read at least 12 volts in one position and zero in the other.</li>
+</ol>
+<p>The step should start to extend when the door is open 1 to 4 inches. When replacing the switch, match the type: Lippert lists a white normally closed switch for all color controls and a black normally open switch for black controls since February 1999. The wrong one makes the step run backwards. Shapes are rectangular, round or plated plunger, and where a magnet is used its vertical placement is critical.</p>
+
+<h2 id="erratic">Erratic, or stops part way</h2>
+<p>The controller shuts the motor off when current spikes, at the end of travel or at an obstruction.</p>
+<ol class="fix-steps">
+<li><b>Check for an obstruction.</b> A rock or a leg in the way stops the motor.</li>
+<li><b>Check the battery first, then the grounds (Kwikee).</b> Low voltage or a poor ground can cause erratic operation.</li>
+<li><b>Look for added wiring.</b> Lippert requires an independent step circuit: no alarm, step well light or other device, and no splices or taps. Anything added can cause malfunction and voids the warranty.</li>
+<li><b>Inspect for bent arms or tight joints.</b></li>
+</ol>
+<p>Kwikee does not recommend adjusting step tightness in the field. Minor movement is normal. Excessive movement could mean a bigger problem: remove the bottom cover and inspect before anyone adjusts the cams.</p>
+
+<h2 id="testing-the-controller">Motor keeps running: test the controller (Kwikee)</h2>
+<p>The control unit may not be shutting off.</p>
+<ol class="fix-steps">
+<li><b>Remove the four-way and two-way connectors.</b></li>
+<li><b>Put a voltmeter between the red and yellow motor wires on the control unit side.</b></li>
+<li><b>Reconnect the four-way.</b> Voltage for more than five seconds means the control unit is not shutting off and may be defective.</li>
+<li><b>Disconnect the four-way connector</b> to keep the step motor from overheating.</li>
+</ol>
+
+<h2 id="what-the-controller-actually-does">Retracts with the engine on: normal</h2>
+<p>Lippert says that with the ignition on and the door closed, an extended step retracts regardless of the hold or cycle switch. That is a safety interlock.</p>
+
+<h2 id="the-fault-table">Kwikee Coachstep fault table</h2>
+<table class="man-table">
      <thead><tr><th>What you see</th><th>What the maker says it is</th></tr></thead>
      <tbody>
       <tr><td>No voltage at the switch, with the switch on</td><td>A break in the circuit. Check the circuit and the circuit protectors.</td></tr>
@@ -96,29 +125,25 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
       <tr><td>More than one ohm of resistance at the ground</td><td>The ground lug may be dirty or corroded. Clean or relocate it.</td></tr>
      </tbody>
     </table>
-    <p><b>Two symptoms the makers do not map.</b> No Lippert document ties a blown fuse to a specific cause; they publish the fuse ratings, a 6 amp in-line fuse and a 20 to 25 amp fuse or circuit breaker, and tell you to check them. And no maker document phrases the fault as working from the switch but not the door, or the other way round. The nearest published logic is the split above, plus the door switch voltage test.</p>
-    </div>
+<p>No Lippert document ties a blown fuse to a specific cause, and no maker document describes "works from the switch but not the door" or the reverse. Use the split and door switch test above.</p>
 
-    <h2 id="ground-and-the-rule-about-the-circuit">Ground, and the rule about the circuit</h2>
-    <div class="card">
-    <p><b>Losing the ground stops the step completely.</b> Kwikee states that the step will not function if the ground to the control unit is lost, either between the control unit and the vehicle chassis on the long green wire, or between the battery and the ground. A step that is dead with a good battery is worth a ground check before anything else.</p>
-    <p><b>And the step circuit has to be its own.</b> Lippert's note is in capitals: the step wiring circuit must be independent, no other device such as an alarm system or a step well light can be connected to it, and any device connected to the step wiring can cause the step to malfunction and will void the warranty. The same document says not to splice or tap into any of the step wiring. A step that misbehaves after somebody added a light to the circuit is answering a question the maker already answered.</p>
-    </div>
-
-    <h2 id="lubrication-where-the-makers-disagree-with-each-other">Lubrication, where the makers disagree with each other</h2>
-    <div class="card">
-    <p><b>Lippert's position is that the step needs none.</b> Its owner's manual and its own FAQ both state that the steps are equipped with self-lubricating bushings on the drive assembly and all step joints, and that no lubrication is necessary. It adds that if lubrication is deemed necessary in extreme conditions, a silicone based grease or spray will not harm the bushing material.</p>
-    <p><b>Its Tread Lite manual is more specific, and the specific part is the warning.</b> That document says to use a dry silicone lubricant on the hinge areas between the sheet metal portions, and then states the reason: do not use a wet lubricant, because wet lubricants will attract dirt and possibly cause damage to the hinge areas.</p>
-        <p><b>Where the two meet.</b> A dry silicone is the one product both of Lippert's own documents allow: the owner's manual says a silicone based grease or spray will not harm the bushing material, and the Tread Lite manual asks for a dry silicone and warns against a wet one. That is the safe choice if you lubricate at all.</p>
-    <p><b>What the documents do not support is the interval.</b> The maintenance schedule on this site carries a 30 to 60 day step lubrication, and that interval comes from a coach manual rather than from the step maker. Lippert's own position on its electric steps is that no lubrication is necessary at all. A reader following the schedule is not doing harm with a dry silicone, but the schedule is a coach practice rather than a step requirement.</p>
-    <p><b>One more thing the maker asks you not to do.</b> Kwikee states that adjusting the tightness of the step in the field is not recommended, that some minor movement is normal, and that excessive movement could indicate a more serious problem, in which case the bottom cover comes off for an inspection before anybody adjusts the cams.</p>
-    </div>
-
-    <h2 id="what-it-costs">What it costs</h2>
-    <div class="card">
-    <p><b>The parts are catalogued separately, which decides what you buy.</b> Lippert's parts guide lists the motor and the gearbox under separate part numbers, and notes that the gear and washers are not available separately from the gearbox, so a worn gear means the gearbox rather than a gear. The controller is sold as a replacement control unit, and Lippert's own product page for it carries a part number and no price, so the figure to work from is the dealer's rather than the factory's.</p>
-    <p><b>The labor is the reason to test first.</b> The split above is a ten minute test with a meter, and it decides between a switch, a ground, a motor and a controller. Replacing any of them at random costs more than the meter.</p>
-    </div>
+<details class="fix-more">
+<summary><h2 id="how-it-works">Wiring and how the controller works</h2></summary>
+<ul>
+<li><b>Four inputs (Lippert):</b> door proximity switch, hold or cycle step, porch light and ignition on. Outputs are the two-direction motor drive and a 12 volt brake release.</li>
+<li><b>Door:</b> opening it extends the step, closing it retracts.</li>
+<li><b>Four-way connector (Kwikee):</b> red is power, brown is door switch, white is step lockout switch, yellow is ignition override.</li>
+</ul>
+</details>
+<details class="fix-more">
+<summary><h2 id="lubrication-where-the-makers-disagree-with-each-other">Lubrication</h2></summary>
+<p>Lippert's owner's manual and FAQ say no lubrication is necessary because the bushings are self-lubricating, though silicone grease or spray will not harm them in extreme conditions. Its Tread Lite manual says to use dry silicone on the hinge areas between the sheet metal portions, never a wet lubricant, which attracts dirt and may damage the hinges. If you lubricate, use dry silicone.</p>
+<p>The 30 to 60 day interval on our maintenance schedule comes from a coach manual, not the step maker.</p>
+</details>
+<details class="fix-more">
+<summary><h2 id="what-it-costs">Parts and cost</h2></summary>
+<p>Test before buying. Lippert's parts guide numbers the motor and gearbox separately; the gear and washers come only with the gearbox. Lippert's product page for the replacement control unit shows a part number and no price, so get the price from a dealer.</p>
+</details>
 
     <h2 id="related-guides">Related guides</h2>
     <div class="card">
@@ -145,10 +170,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  </ul>
  </div>
 
-
-   </div>
-  </div>
- </div>
 </div>
 </div>
  <p class="page-foot">Something wrong here, or something missing? <a href="/contact">Tell us</a>.</p>

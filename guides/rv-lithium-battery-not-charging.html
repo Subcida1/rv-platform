@@ -46,53 +46,74 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="wrap page-intro w-820">
 <a href="/guides/" class="btn btn-ghost back">&#8592; All guides</a>
 <h1>RV Lithium Battery Not Charging: Why It Reads Wrong</h1>
-<p class="lede">A lithium house battery charges from the same four sources as a lead-acid one and fails the same way, but almost every voltage a lead-acid test relies on is different. A healthy bank reads like a broken one, a flat reading can be the battery&#x27;s own shut-off, and a charger set for lead-acid never fills it.</p>
+<p class="lede">RV lithium battery not charging? Check the charger is on a lithium profile and that the battery has not shut itself off, because lead-acid voltage tables do not apply.</p>
 <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 8, 2026.</p>
 </div>
 
 <div class="sec prose">
 <div class="wrap narrow">
-<h2 id="why-a-lithium-battery-reads-differently">Why a lithium battery reads differently</h2>
-<div class="card">
-<p>A lithium iron phosphate (LiFePO4) house battery does the same job as a lead-acid one and follows the same rules about charging one source at a time, but almost every number a lead-acid test relies on changes. Two of those differences make a healthy lithium bank look broken, and one makes a broken one look fine.</p>
-<p>The resting voltage is the first. Lead-acid sits near <b>12.7 volts</b> at full charge and the common tables are built around that figure. Battle Born's voltage table for its 12-volt lithium battery puts a rested full battery at <b>13.6 volts</b>, its own recharge threshold at <b>13.3 volts</b>, and 0 percent at about <b>10 volts</b>. So a full lithium battery reads where a lead-acid battery reads only while it is being charged, and a lithium battery reading 12.7 volts is roughly half empty.</p>
-<p>The second is the shape of the curve. A lithium battery <b>holds close to a flat voltage across the middle of its range</b> and drops steeply at both ends, so 13.3 and 13.1 volts can be anything from a third to nearly full. Voltage is a rough guide here and a poor fuel gauge. Battle Born's own table shows the same thing: most of the steps between 90 and 40 percent are a tenth of a volt.</p>
-<p>The third is the charger's voltage. The maker's charging figures for that battery are <b>14.2 to 14.6 volts for absorption and 13.4 to 13.8 for float</b>, with a BMS cut-off at <b>14.7 volts</b>, and Progressive Dynamics' lithium converter is nominally <b>14.6 volts</b> where its lead-acid unit is 13.6. A lithium coach whose shore power reads a steady 13.6 is being floated, not fully charged, and one whose converter is still set to a lead-acid profile never reaches the last part of the range.</p>
-</div>
+<nav class="fix-pick" aria-label="What are you seeing?"><p><b>What are you seeing?</b></p>
+<a href="/guides/rv-lithium-battery-not-charging#shutoff">Everything went dark, or the battery reads dead</a>
+<a href="/guides/rv-lithium-battery-not-charging#test">Not sure it is charging</a>
+<a href="/guides/rv-lithium-battery-not-charging#never-full">Never gets full on shore power or solar</a>
+<a href="/guides/rv-lithium-battery-not-charging#tow-vehicle">No charge from the tow vehicle</a>
+<a href="/guides/rv-lithium-battery-not-charging#readings">The voltage looks wrong</a>
+</nav>
 
-<h2 id="what-the-same-test-tells-you-on-lithium">What the same test tells you on lithium</h2>
-<div class="card">
-<p>The test on the <a href="guides/rv-battery-not-charging">battery not charging guide</a> still works: rest the battery, read it, switch on one source, read again, turn it off before the next. Only the expectation changes.</p>
+<h2 id="shutoff">Everything went dark, or the battery reads dead</h2>
+<p>The battery management system (BMS) may have disconnected the cells: voltage too low, current too high, cells too hot, or on a heated model, too cold to charge. Every source then reads nothing at the terminals.</p>
+<ol class="fix-steps">
+<li><b>Check the Bluetooth app,</b> if the battery has one. It often shows the reason.</li>
+<li><b>Read the charger's output at its own terminals, then read the battery.</b> Charger at 14 volts or more and battery reading near 10 volts or nothing means the battery disconnected itself. Charger producing nothing means the fault is upstream of the battery.</li>
+<li><b>Clear the cause and give it time on a charger.</b> Many BMS units reconnect by themselves. A bank that comes back after an hour on a charger was shut off.</li>
+</ol>
+<p>Battle Born's figures: recommended low voltage disconnect 10.5 volts, discharge cut-off 10 volts, high voltage cut-off 14.7 volts. A bank that died overnight on small loads more likely hit the low limit than was drained.</p>
+
+<h2 id="test">Test whether it is charging</h2>
+<p>Same method as <a href="guides/rv-battery-not-charging">battery not charging</a>, with different numbers.</p>
+<ol class="fix-steps">
+<li><b>Rest the battery and read it.</b> Do not judge this test on a full bank: charging stops when full, so one resting near 13.4 volts that does not move is fine.</li>
+<li><b>Switch on one source and read again.</b> A working converter or controller lifts it to about 14.2 to 14.6 volts, a volt or more above a rested 13.4 to 13.6. If it stops at about 13.6 on a bank that is not full, the charger is not on a lithium profile.</li>
+<li><b>Turn that source off before testing the next.</b> The reading drops back to its rested figure within an hour or so. That is not lost charge.</li>
+</ol>
+
+<h2 id="never-full">Never gets full on shore power or solar</h2>
+<p>The charger is probably on a lead-acid profile, or has no lithium one. A converter like that still charges, slowly and incompletely, and the bank never gets past about 80 percent.</p>
+<ol class="fix-steps">
+<li><b>Set the converter to lithium.</b> Progressive Dynamics' unit has a mode switch: constant 14.6 volts for lithium, or three-stage for lead-acid.</li>
+<li><b>Set the solar controller to lithium.</b> It should reach about 14.2 to 14.6 volts. See <a href="guides/rv-solar-not-charging">solar not charging</a>.</li>
+<li><b>Replace a charger that cannot do it.</b> A converter with no lithium mode, or a controller that cannot reach 14.2 volts, is replaced rather than repaired.</li>
+</ol>
+
+<h2 id="tow-vehicle">No charge from the tow vehicle</h2>
+<p>The seven-way charge line is the same as for lead-acid, but a deeply drawn lithium bank wants a much larger charge to come back.</p>
+<ol class="fix-steps">
+<li><b>Watch the reading for several minutes.</b> Battle Born's isolation manager connects for 15 minutes, disconnects for 20, and repeats until charged, so one instant reading can show nothing.</li>
+<li><b>Check the cut-off conditions.</b> It also disconnects when the alternator exceeds 14.4 volts or the coach bank rests above 13.4 volts.</li>
+</ol>
+
+<h2 id="readings">What the voltages mean</h2>
+<table>
+<tbody>
+<tr><th>12-volt LiFePO4 (Battle Born)</th><th>Volts</th></tr>
+<tr><td>Rested, full</td><td>13.6</td></tr>
+<tr><td>Recharge threshold</td><td>13.3</td></tr>
+<tr><td>0 percent</td><td>About 10</td></tr>
+<tr><td>Absorption (charging)</td><td>14.2 to 14.6</td></tr>
+<tr><td>Float</td><td>13.4 to 13.8</td></tr>
+<tr><td>BMS high cut-off</td><td>14.7</td></tr>
+</tbody>
+</table>
 <ul>
-<li><b>A working converter or controller lifts the reading to about 14.2 to 14.6 volts</b>, which is a rise of a volt or more from a rested 13.4 to 13.6. If it lifts to about 13.6 and stops, the charger is not on a lithium profile.</li>
-<li><b>A full battery will not rise much at all.</b> Charging stops when the battery is full, so a bank that rests near 13.4 with everything off and does not move when a source comes on is doing its job. Do not run this test on a full bank and read the flat reading as a fault.</li>
-<li><b>Expect the reading to fall back once the source is off.</b> A lithium battery sits at a higher voltage while it charges and drops back to its rested figure within an hour or so; a reading that fell is not a battery losing charge.</li>
+<li>A reading of 12.7 volts is full for lead-acid but below a third for lithium.</li>
+<li>The voltage curve is flat in the middle. 13.3 and 13.1 volts can be anything from a third to nearly full, so voltage is a poor fuel gauge.</li>
+<li>Shore power holding a steady 13.6 volts is floating the bank, not fully charging it. Progressive Dynamics' lithium converter is nominally 14.6 volts, its lead-acid unit 13.6.</li>
 </ul>
-</div>
 
-<h2 id="the-shutoff-that-looks-like-a-dead-battery">The shutoff that looks like a dead battery</h2>
-<div class="card">
-<p>A lithium battery has a <b>built-in battery management system</b> (BMS) that disconnects the cells when it decides something is wrong: the voltage went too low, the current too high, or the cells got too hot or, on a heated model, too cold to charge. When it does that the whole coach goes dark at once and every source reads nothing at the terminals. It is not a flat battery and not a failed charger, and on a battery with a Bluetooth monitor you can often see the reason in the app.</p>
-<p>The maker's figures say where those limits sit: a recommended low voltage disconnect at <b>10.5 volts</b>, a discharge cut-off at <b>10 volts</b>, and a high voltage cut-off at <b>14.7 volts</b>. A bank that died overnight while the loads were small is more likely to have hit the low limit than to have been drained.</p>
-<p>The test that separates a shutoff from a flat battery is the same one the lead-acid page uses, run from the other end: <b>read the charger's output at its own terminals</b>, then read the battery. If the charger is producing 14-plus volts and the battery reads close to 10, the battery has disconnected itself. If the charger produces nothing either, the fault is upstream of the battery. Many BMS units reconnect by themselves once the condition clears, so a bank that comes back after an hour on a charger has told you which one it was.</p>
-</div>
-
-<h2 id="where-the-lithium-charging-path-is-different">Where the lithium charging path is different</h2>
-<div class="card">
-<h3 id="shore-power-and-the-converter">Shore power and the converter</h3>
-<p>A converter built for lithium has a mode switch: Progressive Dynamics' unit selects either a constant <b>14.6 volts</b> for lithium or a three-stage profile for lead-acid. A converter left on the lead-acid profile still charges a lithium battery, slowly and incompletely, and the symptom is a bank that never gets past about 80 percent however long it stays plugged in.</p>
-<h3 id="the-tow-vehicle">The tow vehicle</h3>
-<p>The charge line through the seven-way connector is unchanged, and it matters more here, because a lithium bank can be pulled down much further than a lead-acid one without damage and then wants a much larger charge to come back. Battle Born's own isolation manager, fitted between the tow vehicle and the coach, <b>connects for 15 minutes then disconnects for 20</b>, repeats until the bank is charged, and disconnects when the alternator exceeds <b>14.4 volts</b> or the coach bank rests above <b>13.4 volts</b>. A reading taken at an instant during that cycle can show no charge while the system is working, so watch it over a few minutes.</p>
-<h3 id="solar">Solar</h3>
-<p>A solar controller needs a lithium profile for the same reason the converter does: the absorption voltage it has to reach is higher than a lead-acid setting provides. The same test applies, with the same expected reading of about 14.2 to 14.6.</p>
-</div>
-
-<h2 id="what-it-costs">What it costs</h2>
-<div class="card">
-<p>The cheap outcome here is a setting: a converter or controller switched from a lead-acid profile to its lithium profile, or a battery reconnected by its own BMS once the cause is cleared.</p>
-<p>The next step up is a part that is doing its job badly rather than failing: a converter without a lithium mode, or a controller that cannot reach 14.2 volts. Those are replaced rather than repaired.</p>
-<p>The expensive outcome is a battery replaced for a fault that was never in the battery. A lithium bank is the most costly component in the power system, so the readings above are worth taking before any part is bought.</p>
-</div>
+<details class="fix-more">
+<summary><h2 id="what-it-costs">What it costs</h2></summary>
+<p>Take the readings before buying anything: the lithium bank is the most costly part of the power system. The cheap outcome is a profile setting or a BMS reconnecting. The next step up is a converter or controller that cannot do lithium. The expensive one is replacing a battery that was never at fault.</p>
+</details>
 
 <h2 id="related-guides">Related guides</h2>
 <div class="card">

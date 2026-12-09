@@ -386,24 +386,28 @@
     "sources": []
   },
   "guides/battery-winter-storage.html": {
-    "hash": "0ad18dce1efd5fa4",
-    "status": "verified",
-    "verified_by": "muse 5-error pass 2026-12-02: Battle Born was misquoted as 'at least 50 percent'. Their winterizing and off-season pages say bring the pack to a full charge, disconnect all loads, 2-3pct monthly self-discharge, all read live. Body, section heading and short-version callout corrected to the vendor figure. No structural change.",
-    "verified_at": "2026-12-01",
+    "hash": "3a4400649597ebc5",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/battery-winter-storage.md",
     "spec_waived": false,
-    "claims": "178ec4da901263e8"
+    "claims": "178ec4da901263e8",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/freeze-damage-triage.html": {
-    "hash": "49e926bf6e580484",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "d6f4675d809be4d5",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/freeze-damage-triage.md",
     "spec_waived": false,
-    "claims": "ca780a6dbc99c4d8"
+    "claims": "ca780a6dbc99c4d8",
+    "invalidated_by": "answer-first rewrite 2026-12-08, plain-English edit 2026-12-09. Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
     "hash": "5d5bae251abafa82",
@@ -416,14 +420,16 @@
     "claims": "a0146313ebc9d955"
   },
   "guides/roof-snow-load.html": {
-    "hash": "ef99aec1327a7a9a",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "fab9310f1bb79e89",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/roof-snow-load.md",
     "spec_waived": false,
-    "claims": "d001e7423ee174b8"
+    "claims": "d001e7423ee174b8",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-12-volt-problems.html": {
     "hash": "3286e39a4f85d9fc",
@@ -446,24 +452,28 @@
     "claims": "e65464526c5af869"
   },
   "guides/rv-awning-not-working.html": {
-    "hash": "a641bdfb56e33301",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "2dc281b7ea1453d0",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-awning-not-working.md",
     "spec_waived": false,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-battery-disconnect.html": {
-    "hash": "e83ff7b11fabc3bc",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "0ab23566e9b1ae73",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "74f9b7b4567ac58a"
+    "claims": "74f9b7b4567ac58a",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-battery-not-charging.html": {
     "hash": "f4ff7a6475b95690",
@@ -486,41 +496,49 @@
     "claims": []
   },
   "guides/rv-black-tank-routine.html": {
-    "hash": "ba3a04d0c343ce76",
-    "status": "verified",
-    "verified_by": "Copy fix for two confirmed defects. (1) The short-version callout claimed 'Jayco's manual calls for at least two gallons' - the Jayco 2027 Towable Owner's Manual (the source this page cites) contains no two-gallon figure; it says 'add up to 5 gallons'. Replaced with 'Jayco's manual calls for up to 5 gallons', and the unsourced '4 or 5 full bowls' phrase removed. (2) The diagnosis-table row 'Black tank does not dump, or is clogged' misrouted to the general guide; now links guides/rv-black-tank-clogged. Unchanged: structure, headings, all other sources, the dump order, the sensor content. Independent review by a fresh-context model that did not draft the change returned SOUND (both edits read cleanly, no two-gallon claim remains, sibling link exists, voice/mechanics hold).",
-    "verified_at": "2026-12-06",
-    "sources": [],
-    "spec": null,
-    "spec_waived": true,
-    "claims": []
-  },
-  "guides/rv-black-tank.html": {
-    "hash": "194a8cbfd1b22279",
-    "status": "verified",
-    "verified_by": "Copy fix: the callout read 'Flush 4 or 5 full bowls of water into an empty tank', an unsourced figure that contradicted this same page's own line 68 ('Add up to 5 gallons... Five gallons is the figure Jayco's manual gives for this first fill'). The Jayco 2027 manual (cited here) gives no bowl count. Replaced with 'a few gallons', which asserts no precise figure and no longer contradicts the page's own sourced 5-gallon figure. Unchanged: structure, headings, all sources, every other figure. Independent review by a fresh-context model that did not draft the change returned SOUND (no bowl-count figure remains, line 56 now agrees with line 68).",
-    "verified_at": "2026-12-06",
-    "sources": [],
-    "spec": null,
-    "spec_waived": true,
-    "claims": []
-  },
-  "guides/rv-chassis-battery-and-charging.html": {
-    "hash": "850d98ecfb2252bc",
+    "hash": "785f9e5ce9a1a39f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
-    "sources": []
-  },
-  "guides/rv-condensation-inside.html": {
-    "hash": "7b5502732792bb57",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "823655868cc02382"
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
+  },
+  "guides/rv-black-tank.html": {
+    "hash": "96bfbefa19bc90d2",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
+  },
+  "guides/rv-chassis-battery-and-charging.html": {
+    "hash": "d27173006e2e711d",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
+  },
+  "guides/rv-condensation-inside.html": {
+    "hash": "a558343099da5191",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": "823655868cc02382",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-converter-not-charging.html": {
     "hash": "a79dd2fea8efffca",
@@ -533,78 +551,94 @@
     "claims": "9e753c5476a782bd"
   },
   "guides/rv-delamination.html": {
-    "hash": "14db53d18c9f9585",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "226c2e5082f1bcf8",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "d43bfcd7141b7c75"
+    "claims": "d43bfcd7141b7c75",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-driving-motorhome.html": {
-    "hash": "a868428b5b4e8cf4",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "e60f530c969dd975",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-engine-overheating.html": {
-    "hash": "4280af4d2b55f04b",
+    "hash": "5624c1ffadf65578",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
-    "sources": []
+    "sources": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-door-wont-latch.html": {
-    "hash": "82bc31cf0bb05f91",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
-    "sources": [],
-    "spec": null,
-    "spec_waived": true,
-    "claims": []
-  },
-  "guides/rv-entry-steps-not-working.html": {
-    "hash": "e05bef438eae849d",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
-    "sources": [],
-    "spec": null,
-    "spec_waived": true,
-    "claims": []
-  },
-  "guides/rv-frame-cracks.html": {
-    "hash": "5a8ecadfde3d330b",
+    "hash": "3dfbea29c983129b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
-    "sources": []
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
+  },
+  "guides/rv-entry-steps-not-working.html": {
+    "hash": "d3ac4b610a805004",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
+  },
+  "guides/rv-frame-cracks.html": {
+    "hash": "b82cc4ee2e2ffe8c",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-fridge-leveling.html": {
-    "hash": "ff760e5346af69e9",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "f9c052a25cf5f07d",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-furnace-carbon-monoxide.html": {
-    "hash": "7c19bbddb3677e57",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "c05bc48c701d6bfb",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "029e24133bf31376"
+    "claims": "029e24133bf31376",
+    "invalidated_by": "answer-first rewrite 2026-12-08, plain-English edit 2026-12-09; removed unsourced figures. Needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-furnace-not-working.html": {
     "hash": "8621940d0a388792",
@@ -617,135 +651,163 @@
     "claims": "89a67693ba48f388"
   },
   "guides/rv-fuse-keeps-blowing.html": {
-    "hash": "445e6562cc305f73",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "2a2c16f2ab70ddc6",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-fuse-keeps-blowing.md",
     "spec_waived": false,
-    "claims": "fdfcf4aee5a95536"
+    "claims": "fdfcf4aee5a95536",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-generator-not-charging.html": {
-    "hash": "b6969a9244ac773f",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "6932775ece234259",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-generator-not-charging.md",
     "spec_waived": false,
-    "claims": "ef934e187c559e6f"
+    "claims": "ef934e187c559e6f",
+    "invalidated_by": "answer-first rewrite 2026-12-08, plain-English edit 2026-12-09. Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-generator-sizing.html": {
-    "hash": "0314d8b2d8d7090f",
-    "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "hash": "fd2cb8faa992259c",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-generator-sizing.md",
     "spec_waived": false,
-    "claims": "f0d8106fa63a816a"
+    "claims": "f0d8106fa63a816a",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-heating-off-grid.html": {
-    "hash": "f9984804da8435a4",
+    "hash": "54a02f4a1e486f0d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
-    "sources": []
+    "sources": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-level-towing-setup.html": {
-    "hash": "fc08b136a75981cf",
+    "hash": "4b23e197626de560",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
-    "sources": []
+    "sources": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-leveling-jacks-not-working.html": {
-    "hash": "617c3d54c4fec53a",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "75cb461f773028ae",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-leveling-jacks-not-working.md",
     "spec_waived": false,
-    "claims": "1880dbae7019e467"
+    "claims": "1880dbae7019e467",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-lights-not-working.html": {
-    "hash": "7ce8bdc7dd9825a5",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
-    "sources": [],
-    "spec": "_specs/rv-lights-not-working.md",
-    "spec_waived": false,
-    "claims": "88a0fd90a5829273"
-  },
-  "guides/rv-lithium-battery-not-charging.html": {
-    "hash": "64f7e05df845e1f5",
+    "hash": "d8f734e4ad47c5f6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
-    "sources": []
+    "sources": [],
+    "spec": "_specs/rv-lights-not-working.md",
+    "spec_waived": false,
+    "claims": "88a0fd90a5829273",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
+  },
+  "guides/rv-lithium-battery-not-charging.html": {
+    "hash": "e18dd8412f8de54c",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-macerator-toilet.html": {
-    "hash": "b450eac49f788c71",
-    "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "hash": "5b21e1938093c8fc",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-macerator-toilet.md",
     "spec_waived": false,
-    "claims": "b42c5240ff3f3533"
+    "claims": "b42c5240ff3f3533",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-maintenance-schedule.html": {
-    "hash": "e061bb9a5992bc8b",
-    "status": "verified",
-    "verified_by": "2026-11-24: six additions to a page verified 2026-11-21 - a towable-vs-motorhome scope paragraph; the 12.7 V DC full-charge figure on the monthly battery row; a new generator-exercise row (50 percent load, two hours, every four weeks, per the Jayco 2027 towable manual); a generator paragraph linking guides/rv-generator-sizing and scoping the disable-autostart note to electrical work; a new printable-checklist H2 restating the same jobs as a write-in form; and the generator-sizing link. All prose, headings, tables, callouts, figures and every source line already on the page are unchanged, proved by the diff: the only additions are the six blocks above. No spec exists for this guide (waived, as on the 2026-11-21 verdict). Re-verified by an independent lane (qwen, job 20261124-233526) against the page's own table: the checklist restates every job and interval and nothing is missing. Three findings from earlier review passes were fixed before this verdict: the checklist dropped the two after-trip water jobs; the vent row omitted the refrigerator-and-tank-vent check; the bearing row omitted the Lippert 36,000-mile exception.",
-    "verified_at": "2026-11-24",
+    "hash": "cb99535a26b8909d",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-outlets-not-working.html": {
-    "hash": "e0c8bde879339c8f",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "8ede5dfc25f9c908",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-outlets-not-working.md",
     "spec_waived": false,
-    "claims": "1fe18dc8c794753f"
+    "claims": "1fe18dc8c794753f",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-pin-weight-and-payload.html": {
-    "hash": "027539ed7d43800e",
-    "status": "verified",
-    "verified_by": "muse 5-error pass 2026-12-02: the Sources bullet attributed a 15 to 25 percent fifth-wheel pin range to Ford; Ford's guide says 15pct and the 15-25 band is Chevrolet's (and Reese's, already cited). Sources line now states Ford's real figures and the short-version callout names which maker gives which number. Copy only, table was already correct. No spec exists for this page (one of 40 verified pages still awaiting one); waiving on the record for a single-claim copy fix.",
-    "verified_at": "2026-12-01",
+    "hash": "e9d1b69d5b9da610",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "a44bf4a3d9403aa0"
+    "claims": "a44bf4a3d9403aa0",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-pre-trip-walkaround.html": {
-    "hash": "f2aad6b6fcf17bbe",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "d131de19dcd5f739",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-detector-beeping.html": {
-    "hash": "2f10cc4e4af997ef",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "b796b662c0721a58",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-propane-detector-beeping.md",
     "spec_waived": false,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-furnace-wont-light.html": {
     "hash": "7f64dc1de7e7992e",
@@ -758,14 +820,16 @@
     "claims": "7633b08b24580839"
   },
   "guides/rv-propane-tank-wont-fill.html": {
-    "hash": "374d75cb78cd9953",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "11c6fceeda70522f",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-propane-tank-wont-fill.md",
     "spec_waived": false,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-refrigerator-not-cooling.html": {
     "hash": "e748de542f8a5616",
@@ -788,14 +852,16 @@
     "claims": "39cbfa3d61716c6a"
   },
   "guides/rv-sewer-smell.html": {
-    "hash": "108685a9c2cd3905",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "ee20ec794ac8ea22",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "ab37936352b3b705"
+    "claims": "ab37936352b3b705",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-slide-out-leaking.html": {
     "hash": "d14eeffbe7f40d5f",
@@ -818,111 +884,133 @@
     "claims": "8557baaf9b567d43"
   },
   "guides/rv-solar-basics.html": {
-    "hash": "7f2543c155dc23bb",
+    "hash": "84d504af433c9c67",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
-    "sources": []
+    "sources": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-solar-not-charging.html": {
-    "hash": "78b2da2daa7bc094",
-    "status": "verified",
-    "verified_by": "Night 35 cycle-2, Claude's Q2/Q3 ruling: solar page split by intent. This page keeps its URL and becomes the troubleshooting page: a Q3 symptom router added after the intro (6 rows, What you see | Most likely cause | Go to, all targets verified to existing h2 ids), and the 'Adding a panel, and mounting one' section moved out to the new guides/rv-solar-basics.html, with a one-line link-back where it stood. Also fixed a British spelling (equalise -> equalize). Content of the remaining sections is unchanged. Independent fresh-context review returned findings (authorisation, equalise, stale og/ld meta on the new page) which have all been fixed.",
-    "verified_at": "2026-12-06",
+    "hash": "a49a9f4858bad92c",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-solar-not-charging.md",
     "spec_waived": false,
-    "claims": "8bcd90bd498e17c5"
+    "claims": "8bcd90bd498e17c5",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-tank-sensors-reading-wrong.html": {
-    "hash": "4e5daf16d212f08f",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "a40667724247472e",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-tank-sensors-reading-wrong.md",
     "spec_waived": false,
-    "claims": "7d8c50b92e428a6c"
+    "claims": "7d8c50b92e428a6c",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "f8fa9900c476d932",
-    "status": "verified",
-    "verified_by": "muse 5-error pass 2026-12-02: the storage-storage FAQ's 'no maker recommends' over-inflation claim was false and is replaced. Goodyear publishes +25pct over operating pressure for storage and Michelin says max sidewall pressure, both read live; the entry now states both and keeps the reset-to-placard-before-driving point. FAQ prose only.",
-    "verified_at": "2026-12-01",
+    "hash": "a730ca14355020dd",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-tire-replacement.md",
     "spec_waived": false,
-    "claims": "12f7a8379a3ca6a4"
+    "claims": "12f7a8379a3ca6a4",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-toilet-not-flushing.html": {
-    "hash": "95a28c6f285f0240",
-    "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "hash": "f6afdbe6b02181cf",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-toilet-not-flushing.md",
     "spec_waived": false,
-    "claims": "503f760523fe0f1b"
+    "claims": "503f760523fe0f1b",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-capacity.html": {
-    "hash": "785926e9bb5ca38a",
-    "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "hash": "6be3509a988d812c",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-towing-capacity.md",
     "spec_waived": false,
-    "claims": "40a93ee5e783a93f"
+    "claims": "40a93ee5e783a93f",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-trailer.html": {
-    "hash": "09ec8434d0d8e069",
-    "status": "verified",
-    "verified_by": "Night 35 cycle-2 rework, built to Claude desktop's design ruling. (1) Sway safety: replaced the muddled 'apply the trailer brakes gently / settle rather than straightening' text with a flag-injury stop-box 'If the trailer sways right now' carrying four steps (ease off throttle, do not brake the tow vehicle hard, no speeding up; hold steering straight; apply trailer brakes by hand with the controller manual lever, with a surge-brake caveat; slow smoothly and pull over, then find the cause). Removed the duplicate bullet list that repeated the same steps. (2) New H3 'Wind, and when not to tow' with NWS thresholds (Wind Advisory sustained 31-39 / gusts 46-57; High Wind Warning sustained 40+ / gusts 58+), each paired with a tow/hold decision; states no single safe wind speed; NWS added to Sources. (3) New 'On this page' nav (.page-toc) with 11 links, all resolving to stamped heading ids; H2/H3 ids added sitewide by scripts/stamp-heading-ids.py (idempotent, wired into build-all.sh and gated in ci.sh). Unchanged: all other prose, headings, tables, the eleven-step hitching procedure, all pre-existing sources. Independent review by a fresh-context model returned SOUND (sway steps correct incl. surge-brake caveat; NWS figures match the cited weather.gov source; 11/11 anchors resolve; no duplicate ids).",
-    "verified_at": "2026-12-06",
+    "hash": "f0685a0d2ed3fdd1",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-trailer-wheel-bearings.html": {
-    "hash": "c9990a3bbe90843e",
-    "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "hash": "c8851f4de9110239",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-trailer-wheel-bearings.md",
     "spec_waived": false,
-    "claims": "c0dc7a196a84dde6"
+    "claims": "c0dc7a196a84dde6",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-trip-planner.html": {
-    "hash": "a508014a7096cc3e",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "4d61465983380f50",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-two-appliances-stopped.html": {
-    "hash": "095ddc3604f8dc54",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "5510f1c70d634405",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "31f22570b89ad0eb"
+    "claims": "31f22570b89ad0eb",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-anode-rod.html": {
-    "hash": "5a91e5409e4f10ce",
-    "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "hash": "1e07718ab93313df",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-not-heating.html": {
     "hash": "4b8e19ee662fff0e",
@@ -935,11 +1023,13 @@
     "claims": "18cbb61bba603005"
   },
   "guides/rv-water-pressure.html": {
-    "hash": "7659927ddb93b206",
+    "hash": "f2bf7febc3539efb",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
-    "sources": []
+    "sources": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-pump-wont-prime.html": {
     "hash": "3de056f57ae8a9bc",
@@ -952,44 +1042,52 @@
     "claims": "34c240b69b94c574"
   },
   "guides/rv-window-leaking.html": {
-    "hash": "b3c3f3f1fd7b057a",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "a1551f841289b10e",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/tires-winter.html": {
-    "hash": "614c4cbccf999d3d",
-    "status": "verified",
-    "verified_by": "2026-11-21: a related-links block was appended at the foot of the page (one or two buttons: a sibling guide and/or its manuals hub or the tool that answers the same question), and in most cases the reviewed date moved to Nov 19. Prose, headings, tables, callouts, figures and every source line are unchanged, which is proved by the diff: the only additions are the anchors and their wrapper. Nothing this page was verified for was edited.",
-    "verified_at": "2026-11-21",
+    "hash": "37b33d1d74f7e71a",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/tires-winter.md",
     "spec_waived": false,
-    "claims": "afdbfd340b1ab1f0"
+    "claims": "afdbfd340b1ab1f0",
+    "invalidated_by": "answer-first rewrite 2026-12-08, plain-English edit 2026-12-09; removed unsourced figures. Needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/trailer-brakes-required.html": {
-    "hash": "4c80de5e19799a1d",
-    "status": "verified",
-    "verified_by": "muse Dec 1 tools-QA + Night 19 brakes findings: added CVC 26304(a) breakaway cite, Dexter E/H 1000/1600 psi + 5A controller + 30A circuit figures, breakaway battery 9 Ah / annual replacement figure; state-brake tool CA breakaway row filled from CVC 26304(a) and NC threshold lead changed to the 1,000 lb house-trailer line per NCGS 20-124(f). All claims re-checked against leginfo.legislature.ca.gov, ncleg.gov and Dexter's own E/H and breakaway manuals.",
-    "verified_at": "2026-12-01",
+    "hash": "b492b18e55a98d64",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/trailer-brakes-required.md",
     "spec_waived": false,
-    "claims": "7475218f762ec723"
+    "claims": "7475218f762ec723",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "guides/winterize-plumbing.html": {
-    "hash": "9fd5c488530ad9e7",
-    "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "hash": "6ce9d46032c9f185",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/winterize-plumbing.md",
     "spec_waived": false,
-    "claims": "2c668bd9cf981fe7"
+    "claims": "2c668bd9cf981fe7",
+    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
+    "invalidated_at": "2026-12-09"
   },
   "index.html": {
     "hash": "09c0340876cf83e7",

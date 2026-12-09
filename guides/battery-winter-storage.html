@@ -47,104 +47,105 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <div class="wrap page-intro w-820">
  <a href="/guides/" class="btn btn-ghost back">← All guides</a>
     <h1>RV battery winter storage: Lead-acid and lithium rules</h1>
- <p class="lede">A dead battery bank in spring is almost never old age. It is a storage error from four months earlier: the wrong charge level for the chemistry, a parasitic load left running, or a sunny day charging a frozen lithium cell. Each has a specific fix, and all of them together take about twenty minutes in the fall.</p>
+ <p class="lede">For RV battery winter storage, charge to the right level for your chemistry (lead-acid to 100 percent), then disconnect the loads.</p>
  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 8, 2026.</p>
  </div>
 
  <div class="sec prose">
  <div class="wrap narrow">
- <div class="callout"><b>The short version:</b> lead-acid and lithium store at different charge levels, lead-acid at 100 percent and lithium per the maker's own number, which for most LiFePO4 brands is a full charge before a full disconnect. Both must be disconnected from the RV's loads, and lithium must never be charged below freezing. Solar left connected is a hidden hazard on a cold winter day, because a controller will try to charge a frozen battery.</div>
 
- <h2 id="how-to-store-rv-batteries-for-winter-by-chemistry">How to store RV batteries for winter, by chemistry</h2>
- <div class="card">
- <h3 id="flooded-lead-acid-batteries-charge-to-100-then-disconnect">Flooded lead-acid batteries: Charge to 100%, then disconnect</h3>
- <p>For lead-acid, your state of charge is your freeze protection. Trojan's storage guidance is simple: charge it fully, disconnect it, keep it cool and dry, and check the voltage partway through the winter. The electrolyte freezing point depends on how charged the battery is. A fully charged lead-acid cell does not freeze until roughly <b>-85°F</b>, and a fully discharged one freezes just below <b>+32°F</b>: those are the figures <a href="https://support.rollsbattery.com/en/support/solutions/articles/208147-how-does-temperature-impact-battery-efficiency-and-lifespan-" target="_blank" rel="noopener">Rolls Battery</a> publishes, Rolls adds that damage from freezing is typically not recoverable. So a flat battery is the one that cracks, at temperatures an unheated garage reaches easily. This is why a battery that survives a Colorado winter can die in a warm garage: it was stored half-empty, and the weak electrolyte froze.</p>
- <p><b>Charge first, then water.</b> Trojan is explicit about the order: "Charge the battery first and then add water if needed. Adding water to a battery before charging may result in overflow of the electrolyte." Add distilled water, never acid, and stop about an eighth of an inch below the bottom of the vent well, because an overfilled cell pushes electrolyte out as it charges.</p>
- <p><b>Charge fully before storage.</b> A partially charged lead-acid battery will sulfate, forming hard crystals on the plates that permanently reduce capacity. Charge to 100 percent, then disconnect the negative terminal so no parasitic load can drain it.</p>
- <p><b>Check voltage every 4 to 6 weeks.</b> Lead-acid self-discharges in storage, and how fast depends on the plates: <a href="https://www.victronenergy.com/upload/documents/Book-Energy-Unlimited-EN.pdf" target="_blank" rel="noopener">Victron</a> publishes 2 percent per month for gel, 3 for AGM, 4 for spiral-cell pure lead, and 6 to 12 for the antimony and traction types. Sealed batteries sit at the low end of that, which is why they hold their charge longer. Trojan's state-of-charge table puts a flooded cell at 12.50 volts at 80 percent charge and 12.10 volts at 50 percent, so treat anything below about 12.4 volts as a battery that wants charging before it sits. Clean the terminals before storage and coat them lightly with dielectric grease or petroleum jelly to keep corrosion out. (While the battery is out, the <a href="tools/battery-runtime">battery runtime calculator</a> answers how long the bank will carry you once it goes back in.)</p>
- </div>
- <div class="card">
- <h3 id="lifepo4-lithium-batteries-store-charged-per-the-maker-never-charge-near-freezing">LiFePO4 lithium batteries: Store charged per the maker, never charge near freezing</h3>
- <p>Lithium plays by the opposite rules, and getting them wrong is expensive because the damage is permanent and cumulative. Charging a lithium cell near freezing causes <b>lithium plating</b>, and the makers put the floor above the freezing point rather than at it: Victron specifies 5°C (41°F) as the lowest temperature its cells may be charged at, and says charging below that causes permanent damage. In Fahrenheit terms: the lithium ions cannot absorb into the anode quickly enough, so they deposit as solid metal on its surface instead. Each cold charge steals capacity that never returns, and repeated plating can eventually form internal structures that compromise the cell. A lithium bank with no low-temperature cutoff must not be connected to solar or a charger in winter.</p>
- <p><b>Store charged, and check the maker's number.</b> Battle Born's storage guidance is to bring the pack to a full charge before storage, disconnect every load and charging source, and expect a 2 to 3 percent monthly self-discharge, so a fully charged bank in good conditions can last a year. That is the vendor figure for these cells, and it is the one to follow. On lithium generally the storage band is usually quoted lower, around 40 to 60 percent, because a cell held at 100 percent for months ages slightly faster than one held mid-range; when your BMS or your battery's own manual gives a figure, that figure wins over the general advice. What is not in dispute is the low end: storing near zero risks the BMS entering a protection mode that is annoying to exit in spring.</p>
- <p><b>Disconnect the loads, and do not leave a trickle charger on the pack.</b> Lithium holds its charge far longer than lead-acid does, but a detector, monitor or inverter standby still drains it. A float charger left on a lithium pack all winter is the wrong tool. Unlike lead-acid, a lithium pack barely self-discharges and does not want to sit at float voltage, so there is nothing for the charger to do and it just holds the pack at a float voltage the pack doesn't want.</p>
- <p><b>Never charge below freezing.</b> If the bank stays where it can freeze, physically disconnect the solar panels, the charger, and shore power. If your BMS has a low-temperature charge cutoff, confirm it is actually enabled rather than assuming it is.</p>
- <figure class="inline">
- <img src="assets/img/battery-smart-charger.jpg?v=533de76d" alt="A 12-volt battery connected to a smart charger and maintainer" loading="lazy" class="wide">
- <figcaption>A 12-volt deep-cycle battery connected to a smart maintainer, the setup this guide describes for lead-acid batteries in winter storage. Image credit: flickr.com/photos/68139883@N00, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>.</figcaption>
- </figure>
- </div>
- <div class="card">
- <h3 id="agm-and-gel-batteries-the-lead-acid-rules-minus-the-watering">AGM and gel batteries: The lead-acid rules, minus the watering</h3>
- <p>Sealed lead-acid batteries follow the flooded rules: full charge, disconnect, re-check every 4 to 6 weeks, keep a smart maintainer on them if they sit connected. East Penn publishes a state-of-charge table for both AGM and gel types, with a column for each, and neither needs the watering a flooded cell does. They never need watering, and they tolerate cold the same way, with the same freeze protection from a full charge.</p>
- </div>
-<h2 id="rv-battery-parasitic-drain-what-quietly-empties-the-bank">RV battery parasitic drain: What quietly empties the bank</h2>
- <div class="card">
- <p>Disconnect the battery, and you assume the drain stops. It does not always. Many RVs keep some circuits live even when the coach disconnect is off, and the list of quiet consumers is longer than it looks. Recognizing them is the difference between a battery that greets spring at 80 percent and one that greets it at zero.</p>
- </div>
- <div class="card">
- <h3 id="safety-detectors-and-memory-drains">Safety detectors and memory drains</h3>
- <p>Propane and CO detectors draw continuously by design, and they usually stay wired directly to the battery because they are safety equipment. Stereo memory, clocks, and appliance control boards draw a trickle each. Small alone, and real in aggregate over a four-month season.</p>
- </div>
- <div class="card">
- <h3 id="inverter-standby-the-biggest-hidden-drain">Inverter standby: The biggest hidden drain</h3>
- <p>A pure sine inverter left on with nothing plugged into it still draws power, continuously, because it is holding an AC waveform ready for a load that never comes. This is often the surprise that explains a battery much flatter than the detectors and clocks would suggest. Turn the inverter fully off, not just the appliance that was plugged into it.</p>
- </div>
- <div class="card">
- <h3 id="charge-controllers-and-monitors-in-standby">Charge controllers and monitors in standby</h3>
- <p>The solar charge controller draws a little simply by being on, and a covered panel does not cancel what the controller consumes, which is why an RV with covered panels can still lose charge over a cloudy week. Battery monitors, tank monitors, and communication modules each add a small ongoing draw of their own.</p>
- </div>
- <div class="card">
- <h3 id="how-to-test-for-an-unexpected-draw">How to test for an unexpected draw</h3>
- <p>With the disconnect off, measure the current at the battery with a multimeter wired in series. A normal low standby draw reads in the tens of milliamps. If it reads in the hundreds of milliamps, something is pulling real current, and you should find it before storage, not after. If the drain is unexpected, unsafe, or excessive, fix it. If it is simply normal, isolate the loads that do not need to stay powered for the season.</p>
- <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>Wired in series, the meter carries the full drain, and the opening is where a slip can bridge the posts.</b> Use a meter rated for the current, keep the probes on the conductor and nothing else, and take rings off first. A lead-acid battery off-gases hydrogen as it charges and after, so keep sparks and flames away from the compartment. That is the same rule the battery maker states for charging.</div>
- </div>
-<h2 id="solar-panels-and-charge-controllers-in-winter">Solar panels and charge controllers in winter</h2>
- <div class="card">
- <p>The box between your solar panels and your battery, the component that turns raw panel voltage into a safe charging current, is the <b>solar charge controller</b>. It is the piece of the system that decides whether winter storage helps or hurts your battery.</p>
- </div>
- <div class="card">
- <h3 id="what-a-solar-charge-controller-does">What a solar charge controller does</h3>
- <p>A solar panel in full sun puts out far more voltage than a battery can accept, up to 18 to 22 volts from a panel labeled <a href="guides/rv-12-volt-problems">12 volt</a>. Feeding that straight into a battery would overcharge and damage it. The charge controller sits between them, regulates how much current reaches the battery, and stops charging entirely once the battery is full. It is the battery's traffic light, and every RV solar system needs one.</p>
- </div>
- <div class="card">
- <h3 id="mppt-vs-pwm-which-charge-controller-is-best-for-winter">MPPT vs PWM: Which charge controller is best for winter?</h3>
- <p>Two kinds of controllers exist, and the difference matters most in cold weather.</p>
- <p><b>PWM (pulse width modulation)</b> is a smart switch. It drags the panel voltage down to match the battery voltage, which wastes whatever the panel produces above that level. It is simple and cheap, and it works fine in warm climates with closely matched panels, but in cold weather it gives up meaningful harvest.</p>
- <p><b>MPPT (maximum power point tracking)</b> is a converter with a brain. It lets the panel run at its most efficient voltage, then converts the excess into extra charging current. That captures more power than PWM from the same panels, with the largest gains in winter, because cold panels produce higher voltage and MPPT is the only type that can use it. For an RV that sees winter at all, MPPT is the right choice.</p>
- </div>
- <div class="card">
- <h3 id="the-winter-hazard-a-sunny-day-can-charge-a-frozen-lithium-battery">The winter hazard: A sunny day can charge a frozen lithium battery</h3>
- <p>This is the trap that catches owners who leave solar connected for winter. The sun comes out on a cold morning, the panels light up, and the charge controller wakes up and starts charging. The battery is still below freezing from the night before. If the bank is lead-acid, that charging is a harmless maintenance top-up. If it is lithium, that single cold charge does permanent damage through lithium plating, and a whole season of sunny winter days repeats it, stealing capacity that never returns.</p>
- <p>The rule for a lithium bank in a freezing climate: disconnect the solar panels, disable the charge path, or confirm the BMS low-temperature charge cutoff is actually enabled rather than assuming it is. For lead-acid, solar through a working controller behaves like a smart maintainer, but only if the controller is rated for that chemistry.</p>
- </div>
- <div class="card">
- <h3 id="the-safe-shutdown-order-for-solar-in-storage">The safe shutdown order for solar in storage</h3>
- <p>The controller needs the battery connected to configure itself, and some units are damaged by connecting panels first. The correct order: connect the battery before the panels, and when shutting down for storage, disconnect the panels before the battery. Use a breaker or disconnect on the panel side so you can kill the PV input for service, and fuse both the panel and battery legs.</p>
- </div>
- <div class="card">
- <h3 id="the-converter-and-charger-chemistry-check">The converter and charger chemistry check</h3>
- <p>If the RV sits plugged into shore power, check what the converter or charger is programmed for. Many factory converters only know lead-acid charge profiles, and leaving a lithium bank on an incompatible converter all winter stresses the battery management system. The safe pattern for lithium is partial charge, disconnect, no maintainer. For lead-acid, a smart maintainer rated for the chemistry is the tool, and a dumb charger left on the bank is not.</p>
- </div>
+<nav class="fix-pick" aria-label="What do you need?"><p><b>What do you need?</b></p>
+<a href="/guides/battery-winter-storage#flooded-lead-acid-batteries-charge-to-100-then-disconnect">Store flooded lead-acid</a>
+<a href="/guides/battery-winter-storage#agm-and-gel-batteries-the-lead-acid-rules-minus-the-watering">Store AGM or gel</a>
+<a href="/guides/battery-winter-storage#lifepo4-lithium-batteries-store-charged-per-the-maker-never-charge-near-freezing">Store lithium (LiFePO4)</a>
+<a href="/guides/battery-winter-storage#rv-battery-parasitic-drain-what-quietly-empties-the-bank">Something drains the bank</a>
+<a href="/guides/battery-winter-storage#solar-panels-and-charge-controllers-in-winter">Solar or shore power left connected</a>
+</nav>
+
+<div class="callout"><b>Never charge a lithium battery in the cold.</b> Victron sets 41°F (5°C) as the lowest charging temperature for its cells and says charging below that causes permanent damage. Solar left connected will try on a sunny day.</div>
+
+<h2 id="how-to-store-rv-batteries-for-winter-by-chemistry">Storage by battery type</h2>
+<p>Batteries can stay in the RV if charged correctly, disconnected from loads, and the compartment stays dry.</p>
+
+<h3 id="flooded-lead-acid-batteries-charge-to-100-then-disconnect">Flooded lead-acid: Charge to 100%, then disconnect</h3>
+<p>A full charge is the freeze protection. <a href="https://support.rollsbattery.com/en/support/solutions/articles/208147-how-does-temperature-impact-battery-efficiency-and-lifespan-" target="_blank" rel="noopener">Rolls Battery</a> says a full cell freezes near -85°F and a flat one just below 32°F, and freeze damage is typically not recoverable. Partial charge also causes sulfation, which permanently cuts capacity.</p>
+<ol class="fix-steps">
+<li><b>Charge fully.</b></li>
+<li><b>Then add distilled water if needed,</b> never acid, to about 1/8 inch below the vent well. Trojan says water added before charging may overflow.</li>
+<li><b>Clean the terminals</b> and coat lightly with dielectric grease or petroleum jelly.</li>
+<li><b>Disconnect the negative terminal</b> and keep the battery cool and dry.</li>
+<li><b>Check voltage every 4 to 6 weeks.</b> Recharge below about 12.4 volts. Trojan's table: 12.50 volts is 80 percent, 12.10 volts is 50 percent.</li>
+</ol>
+
+<h3 id="agm-and-gel-batteries-the-lead-acid-rules-minus-the-watering">AGM and gel: Same rules, no watering</h3>
+<p>Charge fully, disconnect and re-check every 4 to 6 weeks. If they sit connected, keep a smart maintainer on them. East Penn publishes separate state-of-charge columns for AGM and gel.</p>
+
+<h3 id="lifepo4-lithium-batteries-store-charged-per-the-maker-never-charge-near-freezing">LiFePO4 lithium: Use your maker's charge level</h3>
+<ol class="fix-steps">
+<li><b>Set the storage charge from your battery's manual or BMS.</b> Battle Born recommends storing its packs fully charged, and its battery-life article says at least 50 percent. Some makers quote a lower band, since months at 100 percent can age a cell slightly faster, so your maker's figure wins. Do not store near zero: the BMS may enter a protection mode that is annoying to exit.</li>
+<li><b>Disconnect every load and charging source.</b> Detectors, monitors and inverter standby still drain it.</li>
+<li><b>Leave no float or trickle charger on it.</b></li>
+<li><b>If it can get cold, physically disconnect solar, charger and shore power,</b> or confirm the BMS low-temperature charge cutoff is actually enabled. With no cutoff, do not leave it connected to solar or a charger in winter.</li>
+<li><b>Check state of charge in the battery's app or manual.</b> Resting voltage alone misleads on lithium.</li>
+</ol>
+
 <h2 id="the-storage-checklist">The storage checklist</h2>
- <div class="card">
 <ul class="checks">
- <li>Charge to the target for your chemistry: lead-acid to 100%, lithium to 40 to 60 percent unless the battery's own manual says otherwise.</li>
- <li>Charge the bank, then top up flooded cells with distilled water to about an eighth of an inch below the vent well.</li>
- <li>Turn the inverter fully off, not just the appliances.</li>
- <li>Disconnect solar panels from the controller, and shore power from the converter.</li>
- <li>Disconnect the negative battery cable, and label the cables before you pull them.</li>
- <li>Clean the terminals and protect them with dielectric grease.</li>
- <li>Record the date. Re-check voltage every 4-6 weeks; lead-acid below about 12.4V gets recharged.</li>
- <li>If you use a maintainer on lead-acid, use a smart one. Never leave a float charger on a lithium pack.</li>
+<li>Charge to your target: lead-acid 100 percent; lithium to the maker's figure (Battle Born says full), never near empty.</li>
+<li>After charging, top up flooded cells with distilled water to about 1/8 inch below the vent well.</li>
+<li>Turn the inverter fully off, not just the appliances.</li>
+<li>Disconnect solar panels from the controller, and shore power from the converter.</li>
+<li>Label the cables, then disconnect the negative battery cable.</li>
+<li>Clean and protect the terminals.</li>
+<li>Record the date. Re-check every 4 to 6 weeks; recharge lead-acid below about 12.4 volts.</li>
+<li>On lead-acid, use only a smart maintainer. Never leave a float charger on lithium.</li>
 </ul>
- </div>
 
- <div class="card tint">
- <h3 id="what-actually-protects-a-battery" class="sm">What actually protects a battery</h3>
- <p>It is almost never the cold that kills the battery. It is one of three storage errors: a parasitic drain leaving lead-acid half-full in January, a float charger on a lithium pack, or a sunny day charging a frozen lithium cell. Match the charge level to the chemistry, disconnect the loads, and control the charging path. </p>
- </div>
+<h2 id="rv-battery-parasitic-drain-what-quietly-empties-the-bank">Parasitic drain: What empties the bank</h2>
+<p>Some circuits stay live with the coach disconnect off.</p>
+<ul>
+<li><b>Inverter standby,</b> often the biggest hidden drain. Turn the inverter itself off.</li>
+<li><b>Propane and CO detectors,</b> usually wired directly to the battery.</li>
+<li><b>Stereo memory, clocks and appliance control boards.</b></li>
+<li><b>Solar charge controller,</b> even with panels covered, plus battery monitors, tank monitors and communication modules.</li>
+</ul>
+<h3 id="how-to-test-for-an-unexpected-draw">Test for an unexpected draw</h3>
+<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
+<b>Wired in series, the meter carries the full drain, and opening the circuit is where a slip can bridge the posts.</b> Use a meter rated for the current, keep the probes on the conductor only, and take rings off first. A lead-acid battery gives off hydrogen during and after charging, so keep sparks and flames away.</div>
+<ol class="fix-steps">
+<li><b>Turn the disconnect off.</b></li>
+<li><b>Measure current at the battery with a multimeter in series.</b> Tens of milliamps is normal standby.</li>
+<li><b>Hundreds of milliamps: find the cause before storage.</b> If the draw is normal, isolate loads that need not stay powered.</li>
+</ol>
+
+<h2 id="solar-panels-and-charge-controllers-in-winter">Solar and shore power in winter</h2>
+<p>A cold sunny morning wakes the charge controller. On lead-acid, solar through a working controller rated for that chemistry acts as a smart maintainer. On lithium, a cold charge does permanent damage.</p>
+<ol class="fix-steps">
+<li><b>Lithium in a freezing climate: disconnect the panels or disable the charge path,</b> or confirm the BMS low-temperature cutoff is enabled.</li>
+<li><b>Shut down panels first, then the battery.</b> To reconnect, battery first, then panels. Some controllers are damaged by panels connected first.</li>
+<li><b>Check the converter or charger profile on shore power.</b> Many factory converters only know lead-acid, which stresses a lithium BMS over a winter.</li>
+</ol>
+<p>Use a breaker or disconnect on the panel side, and fuse both the panel and battery legs.</p>
+<figure class="inline">
+<img src="assets/img/battery-smart-charger.jpg?v=533de76d" alt="A 12-volt battery connected to a smart charger and maintainer" loading="lazy" class="wide">
+<figcaption>A 12-volt deep-cycle battery connected to a smart maintainer, a setup for lead-acid batteries in winter storage. Image credit: flickr.com/photos/68139883@N00, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>.</figcaption>
+</figure>
+<details class="fix-more">
+<summary><h2 id="why-is-cold-charging-lithium-harmful">Why cold charging harms lithium</h2></summary>
+<p>The lithium ions cannot absorb into the anode fast enough and deposit as metal on its surface (lithium plating). The loss is permanent and cumulative, and can eventually compromise the cell. Discharging below freezing is safe; charging is not.</p>
+</details>
+<details class="fix-more">
+<summary><h2 id="self-discharge-rates">Self-discharge rates</h2></summary>
+<p><a href="https://www.victronenergy.com/upload/documents/Book-Energy-Unlimited-EN.pdf" target="_blank" rel="noopener">Victron</a> publishes monthly rates of 2 percent for gel, 3 for AGM, 4 for spiral-cell pure lead, and 6 to 12 for antimony and traction types. Battle Born says to expect 2 to 3 percent a month from its lithium packs, so a full one in good conditions can last a year. While the bank is out, the <a href="tools/battery-runtime">battery runtime calculator</a> shows how long it will carry you.</p>
+</details>
+<details class="fix-more">
+<summary><h2 id="what-a-solar-charge-controller-does">Charge controllers: MPPT or PWM</h2></summary>
+<p>A 12 volt panel can put out 18 to 22 volts. The charge controller regulates that and stops charging when the battery is full. Every RV solar system needs one. See <a href="guides/rv-12-volt-problems">12 volt problems</a> for supply faults.</p>
+<ul>
+<li><b>PWM:</b> simple and cheap, pulls panel voltage down to battery voltage. Fine in warm climates with matched panels.</li>
+<li><b>MPPT:</b> converts the extra voltage into charging current, with the largest gain in winter. Choose it for an RV that sees winter.</li>
+</ul>
+</details>
 
  <h2 id="related-guides">Related guides</h2>
  <div class="card">
@@ -156,12 +157,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <a class="btn btn-secondary" href="manuals/power-and-electrical">Power and electrical manuals →</a>
  </div>
 
-
- <details class="faq"><summary>Can I leave my RV batteries in the RV all winter?</summary><p>Yes, leaving them in the RV is fine, as long as they are charged to the right level for their chemistry, disconnected from the loads, and the compartment stays dry. Disconnected is the requirement, removal is optional. Lithium batteries in particular store fine in the cold as long as nothing charges them below freezing.</p></details>
- <details class="faq"><summary>At what temperature does a lead-acid battery freeze?</summary><p>It depends entirely on state of charge. <a href="https://support.rollsbattery.com/en/support/solutions/articles/208147-how-does-temperature-impact-battery-efficiency-and-lifespan-" target="_blank" rel="noopener">Rolls Battery</a> publishes the two figures: a fully charged cell freezes near -85°F, and a fully discharged one freezes just below +32°F, which is why a flat battery is the one that cracks. A full charge is the freeze protection.</p></details>
- <details class="faq"><summary>Why is charging a lithium battery below freezing dangerous?</summary><p>Below roughly 41°F, the lithium ions cannot absorb into the anode fast enough and deposit as solid lithium metal on its surface instead, a process called lithium plating. The damage is permanent and cumulative, each cold charge reduces capacity that never returns. Discharging below freezing is safe; charging is not.</p></details>
- <details class="faq"><summary>Should I disconnect my solar panels for winter storage?</summary><p>For a lithium bank, yes, disconnect the panels or otherwise stop the charge path unless the BMS low-temperature cutoff is confirmed active, because a sunny winter day can trigger a charge on a battery still below freezing. For lead-acid, solar through a working controller behaves like a smart maintainer, but only if the controller is rated for that chemistry.</p></details>
- <details class="faq"><summary>What voltage means my lead-acid battery is still fine?</summary><p>Trojan's table puts 12.50 volts at 80 percent charge and 12.10 volts at 50 percent. A resting figure below about 12.4 volts wants charging before storage. For lithium, resting voltage alone misleads, so check the battery's own monitoring app or manual, which report state of charge directly from the BMS.</p></details>
  <div class="card srcs">
  <h3 id="sources">Sources</h3>
  <ul>

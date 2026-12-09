@@ -47,85 +47,99 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <div class="wrap page-intro w-820">
  <a href="/guides/" class="btn btn-ghost back">← All guides</a>
     <h1>RV leveling jacks not working: Auto level, landing gear, and stabilizers</h1>
- <p class="lede">A leveling system that will not move is usually a supply or a mode problem before it is a jack problem. The controller wants a battery at a particular voltage, ground it accepts as level, and a fault cleared before it will do anything. This is the order to work in, and the systems the words get confused between.</p>
+ <p class="lede">RV leveling jacks not working? Check the battery first, then that you are parked level enough and that no fault is stored on the display.</p>
  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 8, 2026.</p>
  </div>
 
  <div class="sec prose">
  <div class="wrap narrow">
- <div class="callout"><b>The short version:</b> before touching anything mechanical, check three things. The battery, because a leveling controller wants 12.75 volts DC or better and will simply refuse below it. The ground and the jack locations, because a system that thinks it is parked too far out of level will not start. And the display, because a stored fault has to be cleared before the system will do anything at all. If it moves but will not level, that is the zero point rather than the jacks.</div>
 
- <h2 id="first-which-of-the-three-is-it">First: Which of the three is it</h2>
- <div class="card">
- <p>Three different systems get called jacks, and they do three different jobs. Knowing which one is not working decides which half of the work you need.</p>
- <figure class="inline">
- <img src="assets/img/rv-tongue-jack.jpg?v=db64a330" alt="A tongue jack on a travel trailer's A-frame" loading="lazy" class="wide">
- <figcaption>A tongue jack on a travel trailer's A-frame. It lifts the tongue for hitching and for front to back leveling; it is not a stabilizer and not a leveling jack.</figcaption>
- </figure>
- <h3 id="a-leveling-jack-lifts-a-stabilizer-only-steadies">A leveling jack lifts, a stabilizer only steadies</h3>
- <p>A leveling jack takes weight: it lifts the coach off its suspension far enough to bring it level. A stabilizer touches the ground to stop the coach rocking once it is there, and it is not built to lift anything. Lippert's manual draws the line where it matters: <b>"Once the stabilizer legs have been extended, do not use the tongue jack on a travel trailer or the landing gear on a 5th Wheel. Damage to the stabilizer legs can occur when lifting or leveling the trailer after the stabilizer legs have been extended. Doing so will void the warranty of the stabilizers"</b>.</p>
- <p>There is a second tell, and it is in the hardware rather than the manual: <b>a stabilizer has circuit protection that trips rather than lifting.</b> The same document says the protection is included <b>"to prevent the stabilizer from lifting"</b>, and that if it trips, the legs should not be extended any further. So a stabilizer that stops and refuses to go further is doing its job, not failing.</p>
- <h3 id="landing-gear-is-the-front-pair-and-it-does-the-lifting-on-a-fifth-wheel">Landing gear is the front pair, and it does the lifting on a fifth wheel</h3>
- <p>On a fifth wheel, the front landing gear carries the <a href="guides/rv-pin-weight-and-payload">pin weight</a>, and it is what you use to raise and lower the front of the coach when hitching and unhitching. Lippert's unhitching instruction has the sequence in it, and both halves matter: park on a level surface and <b>chock the tires</b>, then <b>extend the inner legs of both landing gear to within 4 to 5 inches of the ground</b> by pulling on the leg and pinning it. Doing that before you take the weight lets the gear travel less on the motor, and it is the step people skip before complaining that the front jacks are slow.</p>
- </div>
+<nav class="fix-pick" aria-label="What are you seeing?"><p><b>What are you seeing?</b></p>
+<a href="/guides/rv-leveling-jacks-not-working#it-will-not-move-at-all">Nothing moves, or it starts and quits</a>
+<a href="/guides/rv-leveling-jacks-not-working#rear-jacks">Rear jack dead on its button but works in Auto Level</a>
+<a href="/guides/rv-leveling-jacks-not-working#it-moves-but-will-not-level">It moves but the coach is not level</a>
+<a href="/guides/rv-leveling-jacks-not-working#when-it-will-not-move-and-you-have-to-leave">Legs stuck down and you need to leave</a>
+<a href="/guides/rv-leveling-jacks-not-working#first-which-of-the-three-is-it">Not sure which kind of jack you have</a>
+</nav>
 
- <h2 id="it-will-not-move-at-all">It will not move at all</h2>
- <div class="card">
- <h3 id="the-battery-and-the-number-the-controller-wants">The battery, and the number the controller wants</h3>
- <p>A leveling system is one of the largest 12-volt loads on the coach, and the makers put a voltage floor under it. Lippert's own instruction for the Ground Control 3.0 is specific: <b>"Ground Control 3.0 requires a minimum of 12.75V DC from the battery for proper operation"</b>. For its other leveling systems the same manual asks for something else again: the battery should be <b>"fully charged and test at 12+V DC under load"</b>.</p>
- <p>Both of those are load figures, which is the part a simple voltage check misses. A rested battery that reads 12.8 volts can sag below the floor the moment the pump or the motors start, and the symptom is a system that begins to move and stops, or one that clicks and gives up. The manual asks for the battery to be <b>fully charged and load tested</b> before operation, and on a coach that has been sitting, charging it first is the cheapest of the three checks. The <a href="guides/rv-12-volt-problems">12-volt guide</a> covers measuring that properly.</p>
- <h3 id="ground-it-will-accept-and-the-legs-it-expects">Ground it will accept, and the legs it expects</h3>
- <p>The pre-operation list is short: park on solid, level ground, and make sure the jack locations are clear of obstructions and debris. A system that has to travel a long way to find level is slow, and one that is asked to work on a slope will refuse or fault. Keep people, pets and property clear while it runs.</p>
- <p>On landing gear there is one mechanical prerequisite that stops people cold: <b>the inner legs have to be down.</b> If the outer tube is touching the ground and the pinned inner leg was never dropped, the gear has no travel left.</p>
- <h3 id="a-fault-has-to-be-cleared-before-it-will-do-anything">A fault has to be cleared before it will do anything</h3>
- <p>These systems latch their faults. Once the controller has recorded one, it will not run a sequence until the fault is cleared, and the display is where it tells you which one it is. <b>The codes belong to your controller and its revision</b>, so a table assembled from somebody else's revision will point at the wrong thing. Read the code off your own pad, then look it up in your own controller's documentation, which is in the manuals section under <a href="manuals/towing-and-running-gear">towing and running gear</a>. Clearing a fault is usually a button rather than a repair: Lippert's Level-Up guide says an error code is cleared by pressing ENTER, and that if the fault is still there, the code comes back.</p>
- <h3 id="twist-prevention-which-locks-the-rear-jacks-on-purpose">Twist prevention, which locks the rear jacks on purpose</h3>
- <p>One symptom looks like a fault and is not. If a rear jack will not operate on its own button but works perfectly when Auto Level runs, the system has deliberately locked it out. Lippert's note: <b>"If the rear jacks will not operate individually using the method described above, but they operate properly when Auto Level is performed, the Twist Prevention Protection system has locked out the operation to prevent damage to the frame of the trailer"</b>. It is protecting the frame from being twisted by one corner, and the answer is to let the automatic sequence do the work.</p>
- </div>
+<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
+<b>Never get under a coach supported only by jacks or stabilizers.</b> Lippert warns that using its leveling system to hold the trailer for service "could result in damage to the 5th wheel and/or cause death or serious injury". Wheel and tire work goes on jack stands rated for the load, or a real lift.</div>
 
- <h2 id="it-moves-but-will-not-level">It moves, but will not level</h2>
- <div class="card">
- <h3 id="what-the-system-thinks-level-is">What the system thinks level is</h3>
- <p>A leveling controller does not measure the world; it measures against a reference stored in it. Lippert calls that the <b>zero point</b>, and describes it as <b>"the point that the trailer will return to each time the Auto Level feature is used"</b>, adding that it <b>"must be programmed prior to using the Auto Level feature to ensure the proper operation of the system"</b>.</p>
- <p>That gives the two ways this goes wrong. A coach that levels but sits visibly out of level has a zero point that was set while the coach was not actually level, and a coach that has just had work done on its suspension or its jacks is a candidate for the same thing. Neither is a mechanical fault, and no amount of checking the jacks will fix either.</p>
- <h3 id="setting-the-zero-point">Setting the zero point</h3>
- <p>The procedure is a short button sequence on the touch pad: level the coach <b>manually</b> with a spirit level placed in the middle of the floor, side to side and front to back, then put the pad into its calibration mode and confirm the point. <b>The sequence itself differs between controllers and revisions</b>: one revision of the automatic controller uses ten presses of the front button then ten of the rear and then Enter, while the OneControl touch panel and app have their own route through the menu. Follow the one for your own pad rather than the one that happens to be first in a search result.</p>
- <p>The coach has to be genuinely level by a level, not by eye, because that position is what every future Auto Level is measured against.</p>
- </div>
+<h2 id="it-will-not-move-at-all">It will not move at all</h2>
+<p>Usually power, parking or a stored fault, not the jack.</p>
+<ol class="fix-steps">
+<li><b>Charge the battery and load test it.</b> Lippert says Ground Control 3.0 requires at least 12.75 volts DC, and its other leveling systems want a fully charged battery testing 12 volts or more under load. A rested 12.8 volts can sag once the motors start, so it moves and stops, or clicks and quits. See the <a href="guides/rv-12-volt-problems">12-volt guide</a>.</li>
+<li><b>Check the ground and jack locations.</b> Park on solid, level ground with the jack spots clear of debris. On a slope it will refuse or fault. Keep people, pets and property clear while it runs.</li>
+<li><b>Drop the inner legs on landing gear.</b> If the pinned inner leg was never lowered, the gear has no travel left.</li>
+<li><b>Read the display and clear the fault.</b> The system will not run until you do. Codes differ by controller and revision, so look yours up in <a href="manuals/towing-and-running-gear">your controller's documentation</a>. Lippert's Level-Up guide clears a code with ENTER; if the fault remains, the code comes back.</li>
+<li><b>Hydraulic: check the fluid.</b> It should be within 1/4 inch of the fill spout lip with jacks and slide-outs fully retracted. Only fill in that position, or it overflows into its compartment on retract. For a jack time-out fault, check obstructions, leaks, fluid level and voltage to the power unit motor under load.</li>
+</ol>
 
- <h2 id="when-it-will-not-move-and-you-have-to-leave">When it will not move and you have to leave</h2>
- <div class="card">
- <h3 id="the-manual-override-per-system">The manual override, per system</h3>
- <p>Every one of these systems has a manual override, and they are not the same procedure. An electric jack normally has a drive point on the motor or a coupler at the end of the leg; a hydraulic system has a pump-side override instead, which is the same shape as the <a href="guides/rv-slide-out-not-working">slide-out override</a> and uses a drill on a valve-opened coupler. Because the drive point, the tool and the direction all differ per system, the sequence to follow is the one in your own system's manual rather than a generic one.</p>
- <p>The stabilizer overrides are short enough to state. One of Lippert's stabilizer systems is overridden with a <b>crank handle</b> on the end of the leg opposite the motor, after <b>disconnecting one of the motor's wire leads</b> so the motor cannot be backfed, and its other system takes a <b>5/16 inch socket on a ratchet</b>. On that second one the manual adds: <b>"Do not use a power tool to perform any of the override procedures since this may damage the motor"</b>.</p>
- <h3 id="the-electric-jack-overrides-in-the-manual-s-tools">The electric jack overrides, in the manual's tools</h3>
- <p>Where the jack is electric, the manual gives the override in full. <b>Unplug the power harness to the motor first</b>, which is the recommendation before any override.</p>
- <ul>
-  <li><b>A front jack</b> takes a <b>3/8 inch drive ratchet with an extension and no socket</b>, into the port on the top of the jack motor under its rubber plug. The same jack also has a <b>manual override nut</b> that a 3/4 inch socket wrench fits.</li>
-  <li><b>A rear jack</b> takes the same 3/8 inch ratchet and extension from the port on the top of its motor, or a <b>5/16 inch socket</b> from the port on the bottom.</li>
- </ul>
- <p><b>The jack rule is the opposite of the stabilizer rule:</b> for the jacks, a <b>12 to 18 volt cordless or pneumatic screw gun is acceptable</b>, and the manual only rules out an <b>impact</b> screw gun. For the stabilizers, <b>no power tool at all</b>. Two overrides on the same coach, two different answers, which is why the tool comes from your own system's manual rather than from a general rule.</p>
- <h3 id="if-it-is-hydraulic-check-the-fluid">If it is hydraulic, check the fluid</h3>
- <p>A hydraulic system that will not move is worth checking at the reservoir before anything else, and the maker gives both the figure and the trap. <b>Each month, check that the fluid level is within 1/4 inch of the fill spout lip while the jacks and slide-outs are fully retracted.</b> The note attached to it is the one people get wrong: <b>"always fill the reservoir with the jacks and slide-outs in the fully retracted position"</b>, because filling it while they are extended means it overflows into its own compartment when they retract. The manual's own advice for a jack time-out fault is the same list: check for obstructions, leaks, fluid level, and voltage to the power unit motor under load.</p>
- <h3 id="what-to-do-about-the-legs-before-you-drive">What to do about the legs before you drive</h3>
- <p>The instruction is blunt and it applies to every system here: <b>make sure the stabilizer legs are fully retracted before moving the trailer</b>, and the same is true of leveling jacks. A coach that will not retract is not a coach you drive. If the legs will not come up and the trip cannot wait, the honest sequence is: clear the fault and try again with a charged battery, use the manual override to retract each leg, and if that fails, get the legs up by whatever means your system's manual describes before the wheels turn. Driving with a leg down damages the leg, the mount and often the frame.</p>
- </div>
+<h2 id="rear-jacks">Rear jack works in Auto Level only</h2>
+<p>This is a deliberate lockout, not a fault. Lippert's Twist Prevention Protection blocks individual rear jack operation to prevent twisting the trailer frame.</p>
+<ol class="fix-steps">
+<li><b>Run Auto Level.</b> If the rear jacks operate properly there, let the automatic sequence do the work.</li>
+</ol>
 
- <h2 id="what-the-maker-says-not-to-do">What the maker says not to do</h2>
- <div class="card">
- <p> Lippert's manual carries it for every leveling system it builds, in almost the same words each time: <b>"The Lippert leveling system is designed as a "leveling" system only and should not be used to provide service for any reason under the trailer such as changing tires or servicing the leveling system"</b>. It then states the consequence plainly: <b>"Any attempts to change tires or perform other service while trailer is supported by the Ground Control 3.0 leveling system could result in damage to the 5th wheel and/or cause death or serious injury"</b>. One of its earlier systems adds the practical version of the same advice, recommending a trained professional be employed to change a tire on the unit.</p>
- <p><b>A jack that holds a coach level is not a jack stand.</b> The three other prohibitions are the same family: do not lift or level on extended stabilizers, do not put a power tool on a stabilizer override, and do not move the coach with a leg down.</p>
- <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>The leveling system holds the coach level; it is not a jack stand and not a place to work under the coach.</b> Lippert states the consequence outright: using the system to hold the trailer for service <b>"could result in damage to the 5th wheel and/or cause death or serious injury"</b>. Never get under a coach supported only by jacks or stabilizers. Wheel and tire work goes on jack stands rated for the load, or a real lift.</div>
- </div>
+<h2 id="it-moves-but-will-not-level">It moves but will not level</h2>
+<p>The zero point, the stored position Auto Level returns to, is probably wrong. It can be set off level, and recent suspension or jack work makes it a suspect.</p>
+<ol class="fix-steps">
+<li><b>Level the coach manually.</b> Use a spirit level in the middle of the floor, side to side and front to back. Not by eye.</li>
+<li><b>Put the touch pad in calibration mode and confirm the point.</b> The sequence differs by controller and revision: one automatic controller revision uses ten presses of Front, ten of Rear, then Enter, while the OneControl panel and app use a menu. Follow the one for your pad. Lippert says to program the zero point before using Auto Level.</li>
+</ol>
 
- <h2 id="what-it-costs">What it costs</h2>
- <div class="card">
- <p>Cost here is decided by which of the three systems has failed and how accessible it is, not by the size of the parts, and the range starts at nothing.</p>
- <p><b>At the bottom</b> are the faults that cost only time: a battery that needed charging, a coach parked where the system would not accept it, a fault that needed clearing, a zero point that needed setting. Those are the cheapest outcomes.</p>
- <p><b>In the middle</b> sit the parts that bolt on: a jack leg, a foot pad, a sensor, a switch, a controller. A jack is a component rather than a system, so the labor is mostly access, and access on a leveling system is generally better than on anything else under a coach.</p>
- <p><b>At the top</b> is anything hydraulic, where the pump, the manifold and the rams put the job beyond most driveways, and anything that has been damaged by moving the coach with a leg down, where the leg mount or the frame is now part of the repair. That last one is the expensive shape of this fault and it is entirely preventable.</p>
- </div>
+<h2 id="when-it-will-not-move-and-you-have-to-leave">Legs stuck down and you need to leave</h2>
+<div class="callout"><b>Do not drive with a leg down.</b> Fully retract stabilizers and leveling jacks first, or you damage the leg, the mount and often the frame.</div>
+<ol class="fix-steps">
+<li><b>Charge the battery, clear the fault and try again.</b></li>
+<li><b>Use the manual override on each leg.</b> Drive point, tool and direction differ by system, so follow your manual. Electric jacks and stabilizers are below. Hydraulic systems have a pump-side override, similar to the <a href="guides/rv-slide-out-not-working">slide-out override</a>, using a drill on a valve-opened coupler.</li>
+<li><b>If that fails, get the legs up however your system's manual describes before the wheels turn.</b></li>
+</ol>
+
+<h3 id="the-electric-jack-overrides-in-the-manual-s-tools">Electric jack override (Lippert)</h3>
+<ol class="fix-steps">
+<li><b>Unplug the motor's power harness first.</b></li>
+<li><b>Front jack:</b> 3/8 inch drive ratchet with an extension and no socket, in the port under the rubber plug on top of the motor. Or a 3/4 inch socket wrench on the manual override nut.</li>
+<li><b>Rear jack:</b> the same ratchet and extension in the top port, or a 5/16 inch socket in the bottom port.</li>
+</ol>
+<p>On these jacks a 12 to 18 volt cordless or pneumatic screw gun is acceptable. Never an impact screw gun.</p>
+
+<h3 id="the-manual-override-per-system">Stabilizer override (Lippert)</h3>
+<ul>
+<li><b>One system:</b> disconnect one of the motor's wire leads so it cannot be backfed, then use the crank handle on the end of the leg opposite the motor.</li>
+<li><b>The other:</b> a 5/16 inch socket on a ratchet. The manual says no power tool for any of its override procedures, since it may damage the motor.</li>
+</ul>
+<p><b>No power tools on Lippert stabilizers.</b> Each of its stabilizer override procedures says so, even though its electric jacks allow a screw gun.</p>
+
+<details class="fix-more">
+<summary><h2 id="first-which-of-the-three-is-it">Leveling jack, stabilizer or landing gear</h2></summary>
+<figure class="inline">
+<img src="assets/img/rv-tongue-jack.jpg?v=db64a330" alt="A tongue jack on a travel trailer's A-frame" loading="lazy" class="wide">
+<figcaption>A tongue jack on a travel trailer's A-frame. It lifts the tongue for hitching and for front to back leveling; it is not a stabilizer and not a leveling jack.</figcaption>
+</figure>
+<ul>
+<li><b>Leveling jack:</b> takes weight and lifts the coach off its suspension to level it.</li>
+<li><b>Stabilizer:</b> only stops rocking. Its circuit protection trips to prevent lifting; if it trips, do not extend further. Lippert says not to use the tongue jack or landing gear once stabilizers are extended: it can damage them and voids their warranty.</li>
+<li><b>Landing gear:</b> the front pair on a fifth wheel. It carries the <a href="guides/rv-pin-weight-and-payload">pin weight</a> and raises the front for hitching. To unhitch (Lippert), park level, chock the tires, then pull and pin both inner legs to within 4 to 5 inches of the ground, so the motor travels less.</li>
+</ul>
+</details>
+<details class="fix-more">
+<summary><h2 id="what-the-maker-says-not-to-do">What Lippert says not to do</h2></summary>
+<ul>
+<li>Do not change tires or service anything under the trailer while the leveling system supports it. One earlier system's manual recommends a trained professional for tire changes.</li>
+<li>Do not lift or level on extended stabilizers.</li>
+<li>Do not use a power tool on a stabilizer override.</li>
+<li>Do not move the coach with a leg down.</li>
+</ul>
+</details>
+<details class="fix-more">
+<summary><h2 id="what-it-costs">What it costs</h2></summary>
+<ul>
+<li><b>Nothing but time:</b> charging, reparking, clearing a fault, setting the zero point.</li>
+<li><b>Bolt-on parts:</b> jack leg, foot pad, sensor, switch, controller. Labor is mostly access, generally better than elsewhere under a coach.</li>
+<li><b>Most expensive:</b> hydraulic pump, manifold or ram work, beyond most driveways, and damage from moving with a leg down.</li>
+</ul>
+</details>
 
  <h2 id="related-guides">Related guides</h2>
  <div class="card">
@@ -139,10 +153,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 
 
- <details class="faq"><summary>Why will my RV leveling jacks not go down?</summary><p>Start with three things. Lippert's Ground Control 3.0 requires a minimum of 12.75 volts DC from the battery for proper operation, and its other systems want the battery fully charged and testing at 12 volts or more under load. The system also wants level ground and its jack locations clear. And a fault has to be cleared before it will do anything, which is what the controller's display is telling you.</p></details>
- <details class="faq"><summary>Can I use my RV stabilizers to lift the coach or change a tire?</summary><p>No, and the maker says so directly. Lippert's own wording is that its leveling systems are designed as leveling systems only and should not be used to provide service for any reason under the coach, such as changing tires or servicing the leveling system, with a warning that doing so could result in damage to the coach and cause death or serious injury. A stabilizer is not a leveling jack either: extend the stabilizers and then use the tongue jack or landing gear, and the warranty on the stabilizers is void.</p></details>
- <details class="faq"><summary>What is zero point calibration on an RV leveling system?</summary><p>The zero point is the position the system treats as level, and the position it returns the coach to every time the auto level feature runs. Lippert's manual says it has to be programmed before auto level is used, or the system levels the coach to the wrong reference. The procedure is a short button sequence on the touch pad, and it differs between revisions of the controller, so the sequence on your own pad is the one to follow.</p></details>
- <details class="faq"><summary>My rear jacks will not move but auto level works. Why?</summary><p>That is a deliberate lockout rather than a fault. Lippert calls it Twist Prevention Protection: when the system detects that operating one rear jack on its own would twist the frame, it blocks individual rear jack operation, and the same jacks still operate normally during auto level. The manual gives that as the explanation to check when a rear jack will not respond on its own button but works in the automatic sequence.</p></details>
  <div class="card srcs">
  <h3 id="sources">Sources</h3>
  <ul>

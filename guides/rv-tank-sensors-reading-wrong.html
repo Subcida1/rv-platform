@@ -47,15 +47,168 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <div class="wrap page-intro w-820">
  <a href="/guides/" class="btn btn-ghost back">← All guides</a>
     <h1>RV tank sensors reading wrong: The troubleshooting and fix guide</h1>
- <p class="lede">The panel says the black tank is full when you dumped it yesterday, or the gray tank shows a third when it is empty. That is usually not a broken sensor, though a clogged or leaking tank or a stuck valve can throw a reading off too. Most often it is residue inside the tank completing a circuit the sensor was never meant to complete, and knowing why it happens is what decides whether you clean, repair or replace.</p>
+ <p class="lede">RV tank sensors reading wrong? Residue on the probes is the usual cause, so clean the tank before you buy a part; a clogged or leaking tank or a stuck valve can also throw a reading off.</p>
  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 8, 2026.</p>
  </div>
 
  <div class="sec prose">
  <div class="wrap narrow">
- <div class="callout"><b>The short version:</b> factory tank sensors measure how well electricity passes through what is touching them. Anything conductive stuck to them, from sludge to soap film to toilet paper, gets read as liquid. So the fault is usually dirt, not electronics. The dry-and-wet test separates a fouled sensor from a dead circuit. Cleaning fixes residue; it usually cannot reach mineral scale, and no cleaner fixes a wiring fault. External sensors take the waste away from the sensing surface, but they have limits too.</div>
 
- <figure>
+<nav class="fix-pick" aria-label="What are you seeing?"><p><b>What are you seeing?</b></p>
+<a href="/guides/rv-tank-sensors-reading-wrong#always-reads-full-even-when-you-just-dumped">Reads full after dumping</a>
+<a href="/guides/rv-tank-sensors-reading-wrong#always-reads-empty-even-when-the-tank-is-full">Reads empty when full</a>
+<a href="/guides/rv-tank-sensors-reading-wrong#jumps-around-or-flickers">Jumps around or flickers</a>
+<a href="/guides/rv-tank-sensors-reading-wrong#reads-correctly-for-a-while-after-cleaning-then-drifts-back">Drifts back after cleaning</a>
+<a href="/guides/rv-tank-sensors-reading-wrong#one-tank-is-wrong-and-the-others-are-fine">Only one tank is wrong</a>
+</nav>
+
+<h2 id="always-reads-full-even-when-you-just-dumped">Reads full after dumping</h2>
+<p>Usually residue bridging the probes.</p>
+<ol class="fix-steps">
+<li><b>Clean the tank.</b> See <a class="link" href="guides/rv-tank-sensors-reading-wrong#cleaning">cleaning</a>.</li>
+<li><b>Run the <a class="link" href="guides/rv-tank-sensors-reading-wrong#the-test-that-separates-a-fouled-sensor-from-a-dead-circuit">dry test</a>.</b> A dry tank reading full does not prove a wiring or board fault, because dried residue does the same.</li>
+<li><b>Suspect wiring or the board only if a clean, dry tank still reads full.</b></li>
+</ol>
+
+<h2 id="always-reads-empty-even-when-the-tank-is-full">Reads empty when full</h2>
+<p>An open circuit, or residue so heavy the sensor cannot read through it.</p>
+<ol class="fix-steps">
+<li><b>Testing with fresh or soft water? Add a teaspoon of salt.</b> RV Probes says that water may not conduct enough to register.</li>
+<li><b>Run the <a class="link" href="guides/rv-tank-sensors-reading-wrong#the-test-that-separates-a-fouled-sensor-from-a-dead-circuit">dry and wet test</a>.</b></li>
+<li><b>With hard water, suspect scale.</b> It often cannot be cleaned off. See <a class="link" href="guides/rv-tank-sensors-reading-wrong#when-cleaning-cannot-help">when cleaning cannot help</a>.</li>
+</ol>
+
+<h2 id="jumps-around-or-flickers">Jumps around or flickers</h2>
+<p>Intermittent contact. On external capacitive sensors it is often interference, not fouling.</p>
+<ol class="fix-steps">
+<li><b>Check for a marginal probe connection, a weak ground or a loose wire.</b></li>
+</ol>
+
+<h2 id="reads-correctly-for-a-while-after-cleaning-then-drifts-back">Drifts back after cleaning</h2>
+<p>Residue is returning. The cause is how the tank is used, not a failed part: go to <a class="link" href="guides/rv-tank-sensors-reading-wrong#prevention">prevention</a>.</p>
+
+<h2 id="one-tank-is-wrong-and-the-others-are-fine">Only one tank is wrong</h2>
+<p>The panel and harness are shared, so suspect that tank's probes or wiring, not the display.</p>
+<ol class="fix-steps">
+<li><b>Clean that tank's probes</b> before assuming anything is dead.</li>
+<li><b>Check its probes and pigtail.</b></li>
+</ol>
+
+<h2 id="the-test-that-separates-a-fouled-sensor-from-a-dead-circuit">Test: fouled sensor or dead circuit</h2>
+<p>Run this before buying anything.</p>
+<ol class="fix-steps">
+<li><b>Dump the tank, let it dry properly and read the panel.</b> Full while dry can be residue or a fault: clean and descale, then retest. Sludge, mineral scale and struvite (hard black tank scale) stay on probes after the water is gone.</li>
+<li><b>Add liquid and read again.</b> Empty when dry but showing wrong levels once wet means fouled probes: clean them. Fresh or soft water may need a teaspoon of salt (RV Probes).</li>
+<li><b>Stays empty when wet?</b> Nothing is reaching the panel.</li>
+<li><b>Last resort, only if you are comfortable working at the panel: swap two wires.</b> For example, swap a good fresh tank's wire with the bad gray tank's. If the fault follows the wire, it is that tank's wiring or pigtail. If it stays on the same position, it is the panel board.</li>
+</ol>
+<figure>
+ <svg viewBox="0 0 880 470" width="100%" role="img" aria-label="A decision tree for a tank sensor reading wrong: dry the tank and read the panel, then add water and read it again, then, as a last resort, swap two tanks at the panel, leading to cleaning, wiring, or the panel board">
+ <title>Which side of the connector the fault is on</title>
+ <desc>The two tests, as a tree. Dry the tank and read the panel first. If it reads full while dry, that cannot tell residue from a fault, so clean the probes and retest. If it reads empty while dry and shows wrong levels once wet, the probes are fouled and cleaning is the first move. If it stays empty when wet, nothing is reaching the panel; the last resort is swapping two tanks at the panel, where a fault that follows the wire is in that tank's wiring or pigtail, and one that stays on the same position is the panel board.</desc>
+
+ <rect x="290" y="20" width="300" height="52" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+ <text x="440" y="52" font-family="Inter,sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">One tank reads wrong</text>
+
+ <line x1="440" y1="72" x2="440" y2="100" stroke="#94a3b8" stroke-width="3"/>
+ <rect x="270" y="100" width="340" height="56" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+ <text x="440" y="124" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Test one: dry the tank, then read the panel</text>
+ <text x="440" y="144" font-family="Inter,sans-serif" font-size="13.5" fill="#67748e" text-anchor="middle">run this one first</text>
+
+ <line x1="440" y1="156" x2="440" y2="180" stroke="#94a3b8" stroke-width="3"/>
+ <line x1="120" y1="180" x2="760" y2="180" stroke="#94a3b8" stroke-width="3"/>
+ <line x1="120" y1="180" x2="120" y2="206" stroke="#94a3b8" stroke-width="3"/>
+ <line x1="440" y1="180" x2="440" y2="206" stroke="#94a3b8" stroke-width="3"/>
+ <line x1="760" y1="180" x2="760" y2="206" stroke="#94a3b8" stroke-width="3"/>
+
+ <rect x="20" y="206" width="200" height="86" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5"/>
+ <text x="120" y="230" font-family="Inter,sans-serif" font-size="14.5" font-weight="700" fill="#b91c1c" text-anchor="middle">Reads full while dry</text>
+ <text x="120" y="252" font-family="Inter,sans-serif" font-size="13" fill="#dc2626" text-anchor="middle">cannot tell residue</text>
+ <text x="120" y="270" font-family="Inter,sans-serif" font-size="13" fill="#dc2626" text-anchor="middle">from a fault</text>
+
+ <rect x="340" y="206" width="200" height="86" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.5"/>
+ <text x="440" y="230" font-family="Inter,sans-serif" font-size="14.5" font-weight="700" fill="#15803d" text-anchor="middle">Reads empty while dry,</text>
+ <text x="440" y="252" font-family="Inter,sans-serif" font-size="13" fill="#16a34a" text-anchor="middle">levels wrong once wet</text>
+ <text x="440" y="270" font-family="Inter,sans-serif" font-size="13" fill="#16a34a" text-anchor="middle">probes are fouled</text>
+
+ <rect x="660" y="206" width="200" height="86" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="2.5"/>
+ <text x="760" y="230" font-family="Inter,sans-serif" font-size="14.5" font-weight="700" fill="#b45309" text-anchor="middle">Stays empty even when wet</text>
+ <text x="760" y="252" font-family="Inter,sans-serif" font-size="13" fill="#b45309" text-anchor="middle">nothing is reaching</text>
+ <text x="760" y="270" font-family="Inter,sans-serif" font-size="13" fill="#b45309" text-anchor="middle">the panel</text>
+
+ <line x1="120" y1="292" x2="120" y2="316" stroke="#94a3b8" stroke-width="3"/>
+ <line x1="440" y1="292" x2="440" y2="316" stroke="#94a3b8" stroke-width="3"/>
+ <line x1="760" y1="292" x2="760" y2="316" stroke="#94a3b8" stroke-width="3"/>
+
+ <rect x="20" y="316" width="200" height="74" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="2.5"/>
+ <text x="120" y="342" font-family="Inter,sans-serif" font-size="14.5" font-weight="700" fill="#334155" text-anchor="middle">Clean, then retest</text>
+ <text x="120" y="364" font-family="Inter,sans-serif" font-size="13" fill="#64748b" text-anchor="middle">before any part</text>
+
+ <rect x="340" y="316" width="200" height="74" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="2.5"/>
+ <text x="440" y="342" font-family="Inter,sans-serif" font-size="14.5" font-weight="700" fill="#334155" text-anchor="middle">Clean the probes</text>
+ <text x="440" y="364" font-family="Inter,sans-serif" font-size="13" fill="#64748b" text-anchor="middle">and retest</text>
+
+ <rect x="660" y="316" width="200" height="74" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="2.5"/>
+ <text x="760" y="342" font-family="Inter,sans-serif" font-size="14.5" font-weight="700" fill="#334155" text-anchor="middle">Last resort:</text>
+ <text x="760" y="364" font-family="Inter,sans-serif" font-size="13" fill="#64748b" text-anchor="middle">swap at the panel</text>
+
+ <line x1="760" y1="390" x2="760" y2="412" stroke="#94a3b8" stroke-width="3"/>
+ <text x="440" y="436" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Fault follows the wire: that tank's wiring. Stays on the same position: the panel board.</text>
+ <text x="440" y="458" font-family="Inter,sans-serif" font-size="14.5" fill="#67748e" text-anchor="middle">Nothing here needs a part bought to get an answer.</text>
+ </svg>
+ <figcaption>Both tests as one tree. The first test costs nothing, and only the third column points at hardware. A dry tank reading full is the one result that cannot decide on its own, which is why it routes to cleaning rather than to a part. Original diagram, OriginRV.</figcaption>
+ </figure>
+
+<h3 id="what-the-probes-should-read">What the probes should read</h3>
+<p>From the <a href="http://www.rvprobes.com/faq.html" target="_blank" rel="noopener">RV Probes FAQ</a>. RV Probes gives these to tell a probe fault from a monitor fault. Disconnect the wires from the tank first, and use an analog meter, not a digital one, as the maker's instructions require.</p>
+<table class="man-table">
+  <thead><tr><th>What you are measuring</th><th>What it should read</th></tr></thead>
+  <tbody>
+   <tr><td>Common (white) probe to any level probe, tank empty, wires off</td><td>infinity on the ohm meter</td></tr>
+   <tr><td>Any probe, submerged, wires off</td><td>about 10,000 to 100,000 ohms, depending on the water</td></tr>
+   <tr><td>Green to yellow, wires off the probes</td><td>about 120,000 ohms</td></tr>
+   <tr><td>Orange to green, wires off the probes</td><td>about 68,000 ohms</td></tr>
+   <tr><td>Orange to yellow, wires off the probes</td><td>about 188,000 ohms</td></tr>
+  </tbody>
+ </table>
+<p>A harness reading nowhere near these figures on a dry tank calls for a new harness or board, not more cleaner. Wire colors differ between panels (the orange wire here is RV Probes' color, not part of the layout under Wire colors below), so match them to your own panel's connector first.</p>
+
+<h2 id="cleaning">Cleaning</h2>
+<p>Cleaning fixes residue, not wiring.</p>
+<h3 id="thetford-s-cleaner-and-how-to-use-it">Thetford Level Gauge Cleaner</h3>
+<p>Thetford's <a href="https://www.thetford.com/us/thetford-support/level-gauge-cleaner/" target="_blank" rel="noopener">instructions</a>. Never put it in the fresh water tank.</p>
+<ol class="fix-steps">
+<li><b>Pick a day above 75F.</b> Thetford says effectiveness doubles between 75 and 85F.</li>
+<li><b>Pour half the bottle into a 40 gallon black tank through the toilet,</b> and half into the gray tank through a sink or shower drain.</li>
+<li><b>Flush the drain with running water and fill the tank.</b></li>
+<li><b>Drive to mix, then let it sit 24 hours.</b></li>
+<li><b>Drive again to loosen deposits, then empty and rinse.</b></li>
+</ol>
+<p>Thetford's <a href="https://www.thetford.com/us/faq/what-is-a-solution-for-holding-tank-sensors-always-reading-2-3-full/" target="_blank" rel="noopener">FAQ</a> says "Not all sensor issues can be corrected by using Level Gauge Cleaner"; it works on tissue and sludge buildup. Rinse out any cleaner thoroughly before using an enzyme treatment, because chemical residue kills the enzymes.</p>
+<h3 id="a-tank-wand">A tank wand</h3>
+<p>Leave the dump valve open, insert the rinser through the toilet, open the faucet fully and work it slowly around all sides. It cleans the walls, where residue does the damage, faster than a passive chemical.</p>
+<h3 id="garnet-s-advice-for-a-tank-that-is-already-fouled">For a badly fouled tank</h3>
+<p>Garnet's <a href="https://www.garnetinstruments.com/wp-content/uploads/2025/11/SeeLeveL-709-Series-Manual-v2.0.pdf" target="_blank" rel="noopener">SeeLevel manual</a> names chemicals it has used. It recommends leaving one in at high concentration with the tank about 30 percent full of fresh water, driving two or three days if you can, and letting the level rise past what the system reports when the tank is empty. It may take several treatments.</p>
+<h3 id="professional-hydro-cleaning">Professional hydro-cleaning</h3>
+<p>If a cleaner has not moved the reading, a shop can pressure-clean the tank. Ask the method and price first: a tank that is already clean will read the same afterward.</p>
+
+<h2 id="when-cleaning-cannot-help">When cleaning cannot help</h2>
+<p><b>Mineral scale is often permanent.</b> Thetford says its <a href="https://www.thetford.com/us/thetford-support/tank-blaster/" target="_blank" rel="noopener">Tank Blaster</a> additives "tackle hard water deposits on tank sensors". On hard water, try one treatment, then let the dry test decide.</p>
+<p><b>Replacing probes:</b> a probe in a rubber bushing will not seal again once pulled. Spin-welded probes cannot be removed: RV Probes' <a href="http://www.rvprobes.com/faq.html" target="_blank" rel="noopener">instructions</a> say to drill a 3/8 inch hole next to the existing probes and fit the new one there.</p>
+
+<h2 id="prevention">Prevention</h2>
+<ol class="fix-steps">
+<li><b>Never leave the black valve open, even on a sewer hookup.</b> <a href="https://www.thetford.com/us/faq/can-i-leave-my-dump-valves-open-when-i-have-sewer-hook-ups-at-my-camp-site/" target="_blank" rel="noopener">Thetford says</a> the liquid drains and leaves a pyramid of solids that smells and can plug the toilet and tank. It allows the gray valve open, but says the tank may need cleaning over time for grease and solids.</li>
+<li><b>Use more water.</b> A full bowl per flush, and after dumping put water back so solids are not resting on bare plastic.</li>
+<li><b>Flush the tank at every dump.</b> Run a built-in flush for a couple of minutes, or use a tank wand.</li>
+<li><b>Dump when nearly full, around three quarters.</b> A strong flow carries more out.</li>
+<li><b>Treat before storage.</b> Thetford says to use Tank Blaster "quarterly and most importantly at the end of season before placed into storage or winterize", and when odors are strong or solids have piled up.</li>
+</ol>
+
+<details class="fix-more">
+<summary><h2 id="why-the-reading-is-wrong-it-measures-conductivity-not-depth">Why they misread</h2></summary>
+<p>A factory sensor measures conductivity, not depth. A ground probe, usually at the bottom, and level probes at set heights pass a small current, and the panel sorts the voltage into a band. Sludge conducts more than water, so a film on the wall reads as liquid. Black tanks foul with solids and toilet paper; gray tanks with grease, soap scum and food residue.</p>
+<figure>
  <svg viewBox="0 0 880 380" width="100%" role="img" aria-label="Two RV holding tanks compared. The left tank uses factory probe sensors and reads full because conductive sludge bridges the probes. The right tank uses external sensors that read through the wall and never touch the waste." >
  <title>Why probe sensors misread, and what external sensors change</title>
  <desc>On the left, a tank with factory probe sensors. Sludge coating the inside walls connects the level probes to the ground probe, so the panel reports full when the tank is only partly full. On the right, a tank with external sensors stuck to the outside of the wall. They read the contents through the tank wall and never contact the waste, so the reading tracks the true level.</desc>
@@ -117,178 +270,38 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  </svg>
  <figcaption>The mechanism, side by side. On the left, the factory probe system: residue lining the tank carries current between the level probes and the ground probe, so the panel sees a level that is not there. On the right, external sensors read the contents through the wall and never touch waste, which removes that specific failure. Original diagram, OriginRV.</figcaption>
  </figure>
-
- <h2 id="start-here-match-your-symptom-to-its-cause">Start here: Match your symptom to its cause</h2>
- <div class="card">
- <h3 id="always-reads-full-even-when-you-just-dumped">Always reads full, even when you just dumped</h3>
- <p>The classic fouled-probe symptom. Residue is bridging the probes. <a class="link" href="guides/rv-tank-sensors-reading-wrong#cleaning">Cleaning</a> is the right first move. A dry tank that still reads full is not proof of wiring or a bad board, because dried residue on the probes can hold a false full reading too; clean and descale before you suspect a wiring fault.</p>
- <h3 id="always-reads-empty-even-when-the-tank-is-full">Always reads empty, even when the tank is full</h3>
- <p>Either the circuit is open somewhere, or the residue has built up so heavily that the sensor can no longer read through it. Heavy mineral scale can cause this, and scale often cannot be cleaned off. See <a class="link" href="guides/rv-tank-sensors-reading-wrong#when-cleaning-cannot-help">when cleaning cannot help</a>.</p>
- <h3 id="jumps-around-or-flickers">Jumps around or flickers</h3>
- <p>Intermittent contact. A probe whose connection is marginal, or a ground that is not solid, or a wire that is loose. On external capacitive sensors this is often interference rather than fouling.</p>
- <h3 id="reads-correctly-for-a-while-after-cleaning-then-drifts-back">Reads correctly for a while after cleaning, then drifts back</h3>
- <p>The residue is returning, which means the root cause is how the tank is being used rather than a failed part. Go to <a class="link" href="guides/rv-tank-sensors-reading-wrong#prevention">prevention</a>.</p>
- <h3 id="one-tank-is-wrong-and-the-others-are-fine">One tank is wrong and the others are fine</h3>
- <p> The panel and the wiring harness are common to all tanks, so a single bad tank points at that tank's probes or that tank's wiring, not at the display. Check that tank's probes and its pigtail first, and clean them before assuming either is dead.</p>
- </div>
-
- <h2 id="why-the-reading-is-wrong-it-measures-conductivity-not-depth">Why the reading is wrong: It measures conductivity, not depth</h2>
- <div class="card">
- <p> The failure is mechanical: the sludge acts like a conductor between the positive content level sensors down the tank to the negative probe located at the bottom, and that triggers the panel to show liquid even when there is none.</p>
- <p>So a factory sensor is not a float and not a depth gauge. There is a ground probe, usually at the bottom, and a series of level probes at fixed heights. The panel sends a small current out and looks for it coming back. Anything that conducts gets counted as liquid. Clean water conducts a little. Sludge conducts more. That difference is the entire problem.</p>
- <h3 id="what-the-wiring-looks-like">What the wiring looks like</h3>
- <p>One common wiring layout for a tank monitor: white is the ground connection at the empty level, yellow is the low or one third probe, green is the middle or two thirds probe, and red is the full probe. Color codes vary between monitor makers, so check the coach before trusting the colors. Once you know that, the panel is no longer a black box, it is four switches that should each be open until liquid or residue closes them.</p>
- <figure class="inline">
+</details>
+<details class="fix-more">
+<summary><h2 id="what-the-wiring-looks-like">Wire colors</h2></summary>
+<p>One common layout: white is ground at the empty level, yellow is one third, green is two thirds, red is full. Colors vary between monitor makers, so check the coach before trusting them.</p>
+<figure class="inline">
  <img src="assets/img/rv-tank-sensors.jpg?v=518dc8db" alt="The level sensors on a gray tank, each wired from outside the tank wall" loading="lazy" class="wide">
  <figcaption>The level sensors on a gray tank, each one wired from outside the tank wall. The colors are one maker's layout; check yours against the monitor's own diagram before trusting them.</figcaption>
  </figure>
- <h3 id="why-the-panel-is-fooled-so-easily">Why the panel is fooled so easily</h3>
- <p>The display is not measuring a level, it is comparing a voltage and deciding which band it falls in. A probe with residue on it does not conduct exactly like clean waste water, so it lands in the wrong band. That is why you get a confident wrong answer rather than an obvious error.</p>
- <h3 id="why-clean-water-can-fail-your-own-test">Why clean water can fail your own test</h3>
- <p>Because these sensors need the water to conduct, they can fail a test you set up yourself. RV Probes note that if you are testing the tank with fresh water or soft water, there may not be enough connectivity in the water to make a reading, because these are probes for waste tanks and waste water carries conductive elements. Their fix is a teaspoon of salt in the fresh water. If you have ever filled a tank with clean water to check the gauge and gotten nothing, that is why.</p>
- </div>
-
- <h2 id="the-test-that-separates-a-fouled-sensor-from-a-dead-circuit">The test that separates a fouled sensor from a dead circuit</h2>
- <div class="card">
- <p>Before buying anything, run the dry-and-wet test. It tells you whether you are cleaning or chasing a fault.</p>
- <figure>
- <svg viewBox="0 0 880 470" width="100%" role="img" aria-label="A decision tree for a tank sensor reading wrong: dry the tank and read the panel, then add water and read it again, then, as a last resort, swap two tanks at the panel, leading to cleaning, wiring, or the panel board">
- <title>Which side of the connector the fault is on</title>
- <desc>The two tests on this page, as a tree. Dry the tank and read the panel first. If it reads full while dry, that cannot tell residue from a fault, so clean the probes and retest. If it reads empty while dry and shows levels again once wet, the probes are fouled and cleaning is the first move. If it stays empty when wet, nothing is reaching the panel; the last resort is swapping two tanks at the panel, where a fault that follows the wire is in that tank's wiring or pigtail, and one that stays on the same position is the panel board.</desc>
-
- <rect x="290" y="20" width="300" height="52" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
- <text x="440" y="52" font-family="Inter,sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">One tank reads wrong</text>
-
- <line x1="440" y1="72" x2="440" y2="100" stroke="#94a3b8" stroke-width="3"/>
- <rect x="270" y="100" width="340" height="56" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
- <text x="440" y="124" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Test one: dry the tank, then read the panel</text>
- <text x="440" y="144" font-family="Inter,sans-serif" font-size="13.5" fill="#67748e" text-anchor="middle">run this one first</text>
-
- <line x1="440" y1="156" x2="440" y2="180" stroke="#94a3b8" stroke-width="3"/>
- <line x1="120" y1="180" x2="760" y2="180" stroke="#94a3b8" stroke-width="3"/>
- <line x1="120" y1="180" x2="120" y2="206" stroke="#94a3b8" stroke-width="3"/>
- <line x1="440" y1="180" x2="440" y2="206" stroke="#94a3b8" stroke-width="3"/>
- <line x1="760" y1="180" x2="760" y2="206" stroke="#94a3b8" stroke-width="3"/>
-
- <rect x="20" y="206" width="200" height="86" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5"/>
- <text x="120" y="230" font-family="Inter,sans-serif" font-size="14.5" font-weight="700" fill="#b91c1c" text-anchor="middle">Reads full while dry</text>
- <text x="120" y="252" font-family="Inter,sans-serif" font-size="13" fill="#dc2626" text-anchor="middle">cannot tell residue</text>
- <text x="120" y="270" font-family="Inter,sans-serif" font-size="13" fill="#dc2626" text-anchor="middle">from a fault</text>
-
- <rect x="340" y="206" width="200" height="86" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.5"/>
- <text x="440" y="230" font-family="Inter,sans-serif" font-size="14.5" font-weight="700" fill="#15803d" text-anchor="middle">Reads empty while dry,</text>
- <text x="440" y="252" font-family="Inter,sans-serif" font-size="13" fill="#16a34a" text-anchor="middle">levels return once wet</text>
- <text x="440" y="270" font-family="Inter,sans-serif" font-size="13" fill="#16a34a" text-anchor="middle">probes are fouled</text>
-
- <rect x="660" y="206" width="200" height="86" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="2.5"/>
- <text x="760" y="230" font-family="Inter,sans-serif" font-size="14.5" font-weight="700" fill="#b45309" text-anchor="middle">Stays empty even when wet</text>
- <text x="760" y="252" font-family="Inter,sans-serif" font-size="13" fill="#b45309" text-anchor="middle">nothing is reaching</text>
- <text x="760" y="270" font-family="Inter,sans-serif" font-size="13" fill="#b45309" text-anchor="middle">the panel</text>
-
- <line x1="120" y1="292" x2="120" y2="316" stroke="#94a3b8" stroke-width="3"/>
- <line x1="440" y1="292" x2="440" y2="316" stroke="#94a3b8" stroke-width="3"/>
- <line x1="760" y1="292" x2="760" y2="316" stroke="#94a3b8" stroke-width="3"/>
-
- <rect x="20" y="316" width="200" height="74" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="2.5"/>
- <text x="120" y="342" font-family="Inter,sans-serif" font-size="14.5" font-weight="700" fill="#334155" text-anchor="middle">Clean, then retest</text>
- <text x="120" y="364" font-family="Inter,sans-serif" font-size="13" fill="#64748b" text-anchor="middle">before any part</text>
-
- <rect x="340" y="316" width="200" height="74" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="2.5"/>
- <text x="440" y="342" font-family="Inter,sans-serif" font-size="14.5" font-weight="700" fill="#334155" text-anchor="middle">Clean the probes</text>
- <text x="440" y="364" font-family="Inter,sans-serif" font-size="13" fill="#64748b" text-anchor="middle">and retest</text>
-
- <rect x="660" y="316" width="200" height="74" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="2.5"/>
- <text x="760" y="342" font-family="Inter,sans-serif" font-size="14.5" font-weight="700" fill="#334155" text-anchor="middle">Last resort:</text>
- <text x="760" y="364" font-family="Inter,sans-serif" font-size="13" fill="#64748b" text-anchor="middle">swap at the panel</text>
-
- <line x1="760" y1="390" x2="760" y2="412" stroke="#94a3b8" stroke-width="3"/>
- <text x="440" y="436" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Fault follows the wire: that tank's wiring. Stays on the same position: the panel board.</text>
- <text x="440" y="458" font-family="Inter,sans-serif" font-size="14.5" fill="#67748e" text-anchor="middle">Nothing here needs a part bought to get an answer.</text>
- </svg>
- <figcaption>Both tests as one tree. The first test costs nothing, and only the third column points at hardware. A dry tank reading full is the one result that cannot decide on its own, which is why it routes to cleaning rather than to a part. Original diagram, OriginRV.</figcaption>
- </figure>
-
- <h3 id="test-one-the-dry-and-wet-test">Test one: The dry and wet test</h3>
- <p>This is the one to run first, and it is free. Dump the tank completely and let it dry out properly. Then check the panel. If it still reads full on a tank you know is dry, that points at wiring or the board, but it is not proof, and the reason is the mechanism this page is about: emptying a tank does not remove what is stuck to the probes. Dried sludge, struvite (the hard magnesium-ammonium-phosphate scale that forms in black tanks) and mineral scale stay on the probe surfaces after the water has gone, and scale is hard and crystalline rather than something a rinse carries away. A dry tank reading full is therefore consistent with residue as well as with a fault, so clean the probes before you buy a board. The other half of the test is the reverse, and it is the cleaner signal: if the panel reads empty when dry but shows levels again as soon as you add liquid, the probes are fouled, and cleaning is the right first move.</p>
- <h3 id="last-resort-swapping-wires-at-the-panel">Last resort: swapping wires at the panel</h3>
- <p>This is not a routine step. Sensors this old are what they are, and most owners decide between cleaning and the retrofit without ever opening the panel. If you want to know which side of the connector a fault is on and you are comfortable working at the panel: if the fresh tank reads correctly and the gray tank does not, swap those two wires at the panel. If the fault follows the wire, the problem is in that tank's wiring or its pigtail, not the display. If it stays on the same tank position regardless of which wire is in it, the panel board itself is the problem.</p>
- <h3 id="what-the-probes-should-read">What the probes should read</h3>
- <p>These figures come from the <a href="http://www.rvprobes.com/faq.html" target="_blank" rel="noopener">RV Probes FAQ</a>, and they are the check to run when the dry test points at the probes rather than at the panel. Disconnect the wires from the tank first, and use an analog meter rather than a digital one, which the maker's instructions require. </p>
- <table class="man-table">
-  <thead><tr><th>What you are measuring</th><th>What it should read</th></tr></thead>
-  <tbody>
-   <tr><td>Common (white) probe to any level probe, tank empty, wires off</td><td>infinity on the ohm meter</td></tr>
-   <tr><td>Any probe, submerged, wires off</td><td>about 10,000 to 100,000 ohms, depending on the water</td></tr>
-   <tr><td>Green to yellow, wires off the probes</td><td>about 120,000 ohms</td></tr>
-   <tr><td>Orange to green, wires off the probes</td><td>about 68,000 ohms</td></tr>
-   <tr><td>Orange to yellow, wires off the probes</td><td>about 188,000 ohms</td></tr>
-  </tbody>
- </table>
- <p>A harness reading that is nowhere near those figures, on a tank you know is dry, is the case for a new harness or a new board rather than another bottle of cleaner. Probe color codes differ between panels, so match the wire colors to your own panel's connector before trusting a pairing.</p>
- </div>
-
- <h2 id="cleaning">What the makers say to do</h2>
- <div class="card">
-  <h3 id="thetford-s-cleaner-and-how-to-use-it">Thetford's cleaner, and how to use it</h3>
- <p>Thetford sells a <a href="https://www.thetford.com/us/thetford-support/level-gauge-cleaner/" target="_blank" rel="noopener">Level Gauge Cleaner</a> for this exact problem, and its instructions are specific: work on a warm day, above 75F, because the product's effectiveness doubles between 75 and 85F; pour half the bottle into a 40 gallon black tank through the toilet opening and half into the gray tank through a sink or shower drain; flush the drain with running water and fill the tank; mix by driving around and let it sit for 24 hours; drive again to loosen deposits; then empty and rinse. It must not go in the fresh water tank. Thetford's <a href="https://www.thetford.com/us/faq/what-is-a-solution-for-holding-tank-sensors-always-reading-2-3-full/" target="_blank" rel="noopener">FAQ</a> states the limit: <b>"Not all sensor issues can be corrected by using Level Gauge Cleaner"</b>, and what it does work on is sensors that fail from tissue and sludge buildup. So cleaning is the right first move when the fault is residue, and it is not a candidate at all when the fault is wiring. Whichever cleaner you use, rinse it out thoroughly afterward: chemical residue kills the enzymes in a bacteria treatment, so the tank has to run clean before an enzyme product will work properly.</p>
- <h3 id="a-tank-wand">A tank wand</h3>
- <p>Leave the dump valve open, insert the rinser through the toilet, open the faucet to full flow, and work it around slowly to reach all sides of the tank. The rotary action dislodges deposits that a passive chemical takes much longer to shift, and it cleans the tank walls, which is where residue does its damage.</p>
- <h3 id="garnet-s-advice-for-a-tank-that-is-already-fouled">Garnet's advice for a tank that is already fouled</h3>
- <p>The <a href="https://www.garnetinstruments.com/wp-content/uploads/2025/11/SeeLeveL-709-Series-Manual-v2.0.pdf" target="_blank" rel="noopener">external-sensor manual</a> carries advice for tanks that are already fouled, alongside its installation limits. It names the chemicals it has used, and recommends leaving one in the tank at a high concentration with the tank <b>about 30 percent full of fresh water</b>, driving for two or three days if you can, and exceeding the level the system currently reports as empty. <b>The waste did not build up on the tank wall in one day, so it may not dissolve in one treatment.</b> It may take several.</p>
- <h3 id="professional-hydro-cleaning">Professional hydro-cleaning</h3>
- <p>A service shop can pressure-clean the inside of a holding tank, which is the step to take when a cleaner has been tried and the reading has not moved. Ask what the shop's method is and what it costs before it starts, because a tank that is already clean will read the same when they finish.</p>
- </div>
-
- <h2 id="what-does-not-work">What does not work</h2>
- <div class="card">
- <h3 id="bags-of-ice-cubes">Bags of ice cubes</h3>
- <p>Ice is the folk remedy, and the honest read is that it does something rather than nothing: cubes floating in the tank knock against the walls at the waterline, and owners who use it often find the reading improves for a while. What it will not do is strip a probe that is already coated, because the ice rides on top of the water instead of scrubbing the walls where the residue sits. One replacement-probe maker sells its product with the line <b>"No More Scrubbings and Ice Cubes to get Correct Monitor Panel Readings,"</b> which is marketing rather than a test result. Treat ice as a light scrub, not a cleaning: it may buy a season, and it will not fix a fouled probe.</p>
- <h3 id="water-softener-and-detergent">Water softener and detergent</h3>
- <p>This is a homebrew recipe rather than a published procedure: water softener and laundry detergent, left in the tank, on the theory that the softener keeps minerals from sticking to the walls. It is popular because it is cheap. If you try it, treat it as an experiment, and judge it by whether the panel reads correctly on a dry tank afterwards.</p>
- </div>
-
- <h2 id="when-cleaning-cannot-help">When cleaning cannot help</h2>
- <div class="card">
- <h3 id="some-probes-cannot-be-removed-and-put-back">Some probes cannot be removed and put back</h3>
- <p>Probes held in by a rubber bushing will not seal again once pulled, because the bushing does not return to its original shape. Probes spin-welded into the tank cannot be removed at all. RV Probes' <a href="http://www.rvprobes.com/faq.html" target="_blank" rel="noopener">instructions</a> cover the second case: instead of fighting the old fitting, <b>drill a 3/8 inch hole next to the existing probes</b> and fit the new probe there.</p>
- <h3 id="mineral-scale-is-often-permanent">Mineral scale is often permanent</h3>
- <p>Hard water and calcium deposits are a different problem from sludge. Sludge is organic and dissolves. Scale is mineral, and on a probe buried in it a cleaner has very little to work with. One maker does claim otherwise for its own product: Thetford's <a href="https://www.thetford.com/us/thetford-support/tank-blaster/" target="_blank" rel="noopener">Tank Blaster</a> page says its additives "tackle hard water deposits on tank sensors". On hard water, that is worth one treatment before you conclude the probes have to be replaced, and the dry test afterwards is what decides it.</p>
- <h3 id="external-sensors-are-not-reusable-either">External sensors are not reusable either</h3>
- <p>Garnet's manual is explicit: removing an adhered sender from the tank after it has been permanently installed <b>will damage it, and the damage is not covered under warranty.</b> Treat them as one-time fitments.</p>
- <h3 id="decide-with-the-dry-test">Decide with the dry test</h3>
- <p>Dump the tank and let it dry. If a dry tank still reads full, that is the weaker of the two signals, because dried residue on the probes produces it too: clean and descale first, and treat wiring or the board as the answer only if a clean, dry tank still misreads. If it reads empty when dry and wrong when wet, clean it. If it reads empty when the tank is full, and you have hard water, suspect scale, and weigh the cost of replacement against another round of cleaning.</p>
- </div>
-
- <h2 id="the-retrofit-and-what-it-does-not-fix">The retrofit, and what it does not fix</h2>
- <div class="card">
- <p>If cleaning has not fixed it and you are replacing hardware anyway, the retrofit to look at is external capacitive sensors. They are flexible printed circuit boards stuck to the outside of the tank wall, and they scan the water level through the tank wall using digital techniques in the sender's processor. They auto calibrate to a tank's height, and the same hardware covers fresh, gray, galley and black.</p>
- <h3 id="what-the-manual-says-it-will-not-do">What the manual says it will not do</h3>
- <p>The limits come from the manufacturer's <a href="https://www.garnetinstruments.com/wp-content/uploads/2025/11/SeeLeveL-709-Series-Manual-v2.0.pdf" target="_blank" rel="noopener">manual</a>. If sludge buildup in the tank becomes extreme, the gauge will cease to operate properly, so the company that makes it does not claim it is immune to a dirty tank. It is not compatible with <b>metal holding tanks</b>. The manual calls for <b>at least an inch</b> of clearance from anything metal on either side, the top and the bottom of a sender, and <b>at least two inches</b> from its face. Its testing ran on a tank wall three eighths of an inch thick; a thicker wall reads zero regardless of the real level. Every sender and the display must share one ground circuit, and 120 volt wiring near a sender can interfere with the readings.</p>
- <h3 id="replacing-the-probes-or-leaving-them-behind">Replacing the probes, or leaving them behind</h3>
- <p>If cleaning has not fixed it and you are replacing hardware anyway, there are two levels of fix, and the choice is about access and money rather than about which one works.</p>
- <p><b>Direct replacement probes.</b> <a href="https://valterra.com/product/horst-miracle-probes-black-water-tanks-bulk/" target="_blank" rel="noopener">Horst Miracle Probes</a> are built to resist the fouling that caused the problem: the stem is Teflon sleeved so sludge cannot stick to it, and the black tank probes carry a roof over the sensor so toilet paper cannot cover it. They fit the existing 3/8 inch holes and connect to the existing wiring and monitor, so this is a modest part cost and an afternoon's work rather than a system replacement. The inventor's newer product, the <a href="https://horstmiraclegauge.com" target="_blank" rel="noopener">Horst Miracle Gauge</a>, is built to measure three or four tanks to within an eighth of an inch and to need no maintenance. The catch that applies to any probe system still applies: the water has to conduct, so a fresh water test may read nothing until a teaspoon of salt goes in.</p>
- <p><b>External sensors.</b> The other path takes the sensing surface out of the tank entirely. <a href="https://www.garnetinstruments.com/wp-content/uploads/2025/11/SeeLeveL-709-Series-Manual-v2.0.pdf" target="_blank" rel="noopener">SeeLevel</a> senders are flexible circuit boards stuck to the outside of the tank wall: they read through the plastic, never touch waste, and report a percentage rather than thirds. The <a href="https://www.tankedge.com/" target="_blank" rel="noopener">iSeries</a> is the same idea with a Coast Guard approval and an NMMA certification behind it. Both need the tank sides to be reachable, both need a new display panel, and neither works on a metal tank or through a wall thicker than 3/8 inch. Expect a few hundred dollars in parts plus the install, and expect to re-use the existing wiring run.</p>
- <p>Which one is right depends on what you can reach. If the probes come out through the existing holes and the monitor still works, the direct replacement is the cheap fix that keeps everything else. If you can get to the sides of the tanks, the external system is the one that ends the problem rather than resetting it.</p>
- </div>
-
- <h2 id="prevention">Prevention, which is mostly about water</h2>
- <div class="card">
- <h3 id="never-leave-the-black-valve-open-even-with-full-hookups">Never leave the black valve open, even with full hookups</h3>
- <p>Thetford's <a href="https://www.thetford.com/us/faq/can-i-leave-my-dump-valves-open-when-i-have-sewer-hook-ups-at-my-camp-site/" target="_blank" rel="noopener">answer</a> to this question: <b>"Never leave the black tank dump valve open during use even if you have a sewer hookup at your campsite. If left open during use, the liquids will quickly drain leaving a pyramid of solids in the tank directly below the toilet. The solids are a source of odors and can plug the toilet as well as the entire tank when trying to remove the build up."</b> That pile sits at the low point where the level probes are, and it is the start of the whole problem. The same answer allows the gray valve to stay open with a hookup, since gray water is grease and soap rather than solids, with the caveat it attaches: <b>"a good rinsing and cleaning with Tank Blaster may needed overtime to remove any grease and solids built up in the tank."</b> Gray tanks foul with that same grease and soap film, which is why the gray valve being open is not a reason to stop cleaning the tank.</p>
- <h3 id="use-more-water-than-feels-necessary">Use more water than feels necessary</h3>
- <p>Water is what carries waste out and keeps it off the walls. An RV toilet uses very little water, so a tank can look well used while sitting mostly dry. After a dump, put water back in, enough that the solids are not resting on bare plastic, and use a full bowl per flush rather than a splash.</p>
- <h3 id="flush-the-tank-when-you-dump">Flush the tank when you dump</h3>
- <p>If you have a built-in tank flush, run it for a couple of minutes each time rather than occasionally. If you do not, a tank wand does the same job through the toilet.</p>
- <h3 id="dump-when-the-tank-is-nearly-full">Dump when the tank is nearly full</h3>
- <p>The flow is what does the cleaning. A nearly empty tank drains weakly and leaves more behind, which is why dumping at three quarters rather than at a quarter clears more out of it.</p>
- <h3 id="treat-before-storage-not-just-in-season">Treat before storage, not just in season</h3>
- <p>Thetford's Tank Blaster guidance names the timing: use it <b>"quarterly and most importantly at the end of season before placed into storage or winterize"</b>, and any time odors are strong or a solids pyramid is already in the tank. Whatever is left in there over winter has months to set.</p>
- </div>
-
- <h2 id="costs">What it costs</h2>
- <div class="card">
- <p>No price list exists for this job; the labor rate is what varies. The job comes down to one of three things: clean the probes, replace them, or call a technician. The dry test is what tells you which one you actually need. If a shop is quoting you a cleaning, ask what the probes cost if yours are the removable type and how that compares. On a tank with removable probes and hard water, replacement is sometimes the cheaper answer than a second round of cleaning. One thing to know before you call: not every technician takes this work. Black and gray tank jobs are what many mobile techs decline, because a service truck has no wash bay and the work is unpleasant, and some shops draw the line at anything that has come out of a holding tank. Ask when you call rather than after they arrive, and expect the ones who do take it to price it as the job it is.</p>
- </div>
+</details>
+<details class="fix-more">
+<summary><h2 id="what-does-not-work">Ice cubes and home recipes</h2></summary>
+<p><b>Ice cubes:</b> at most a light scrub at the waterline. Ice rides on the water instead of scouring the walls, so it will not strip a coated probe. RV Probes sells its replacement probes as the end of "Scrubbings and Ice Cubes", which is marketing, not a test result.</p>
+<p><b>Water softener and laundry detergent:</b> a homebrew recipe, not a published procedure. If you try it, judge it by whether a dry tank reads correctly afterward.</p>
+</details>
+<details class="fix-more">
+<summary><h2 id="the-retrofit-and-what-it-does-not-fix">Replacement probes and external sensors</h2></summary>
+<p><b>Replacement probes:</b> <a href="https://valterra.com/product/horst-miracle-probes-black-water-tanks-bulk/" target="_blank" rel="noopener">Horst Miracle Probes</a> have a Teflon-sleeved stem to resist sludge, and the black tank probes have a roof against toilet paper. They fit existing 3/8 inch holes and keep your wiring and monitor: a modest part cost and an afternoon. The water still has to conduct. The inventor's newer <a href="https://horstmiraclegauge.com" target="_blank" rel="noopener">Horst Miracle Gauge</a> is built to measure three or four tanks to within an eighth of an inch with no maintenance.</p>
+<p><b>External sensors:</b> <a href="https://www.garnetinstruments.com/wp-content/uploads/2025/11/SeeLeveL-709-Series-Manual-v2.0.pdf" target="_blank" rel="noopener">SeeLevel</a> senders stick to the outside of the tank wall, never touch waste, auto calibrate to tank height and report a percentage. The <a href="https://www.tankedge.com/" target="_blank" rel="noopener">iSeries</a> is the same idea with Coast Guard approval and NMMA certification. Both need reachable tank sides and a new display. Garnet says SeeLevel does not work on metal tanks and was tested on a 3/8 inch wall (limits below). Expect a few hundred dollars in parts plus install, re-using the existing wiring run.</p>
+<p>Garnet's limits for SeeLevel:</p>
+<ul>
+<li>Extreme sludge inside the tank will still stop it working properly.</li>
+<li>No metal holding tanks.</li>
+<li>At least an inch from metal at each side, top and bottom of a sender, and two inches from its face.</li>
+<li>Tested on a 3/8 inch wall; an excessively thick wall reads zero regardless of the real level.</li>
+<li>All senders and the display share one ground circuit, and nearby 120 volt wiring can interfere.</li>
+<li>Removing a permanently installed sender damages it, and warranty does not cover that.</li>
+</ul>
+</details>
+<details class="fix-more">
+<summary><h2 id="costs">What it costs</h2></summary>
+<p>No price list exists for cleaning or replacing probes; labor rates vary. With removable probes and hard water, replacement is sometimes cheaper than a second cleaning. Many mobile techs and some shops decline black and gray tank work, so ask when you call.</p>
+</details>
 
  <h2 id="related-guides">Related guides</h2>
  <div class="card">
@@ -301,12 +314,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  </div>
 
 
- <details class="faq"><summary>Why do my RV tank sensors read full when the tank is empty?</summary><p>Because the sensor circuit measures conductivity, and residue is conductive. A probe system sends a small current through one probe and looks for it at another. Sludge, toilet paper and soap film coating the inside of the tank carry that current between the level probes and the ground probe at the bottom of the tank, which the panel reports as a level.</p></details>
- <details class="faq"><summary>Does driving with ice cubes in the black tank clean the sensors?</summary><p>No. The probe maker's home page sells its replacement probes with the line "No More Scrubbings and Ice Cubes to get Correct Monitor Panel Readings." Ice floats in whatever liquid is in the tank rather than scouring the walls where the residue sits, and the volume you would need to change that is more than anyone wants to buy.</p></details>
- <details class="faq"><summary>How do I tell if my tank sensors need cleaning or replacing?</summary><p>Dump the tank completely and let it dry. If the panel still reads full on a verifiably dry tank, clean and descale first, because dried residue on the probes can produce the same reading; treat it as a wiring fault or a failed board only if a clean, dry tank still misreads. If the panel reads empty when dry but shows phantom levels as soon as you add liquid, the probes are fouled and cleaning is the right first move.</p></details>
- <details class="faq"><summary>Are external tank sensors better than the factory ones?</summary><p>External capacitive sensors avoid the main failure mode, because they stick to the outside of the tank and never touch waste. They are not perfect. Garnet's own manual concedes that extreme internal buildup can still defeat them, they are not compatible with metal holding tanks, and its testing ran on a tank wall three eighths of an inch thick.</p></details>
- <details class="faq"><summary>Which tanks have the worst sensor problems, black or gray?</summary><p>The two tanks fail by different mechanisms. Black tanks foul with solids and toilet paper bridging the probes. Gray tanks foul with grease, soap scum and food residue, which form a conductive film on the walls. Which one reports wrong first depends on how you use them.</p></details>
- <details class="faq"><summary>Is there a sensor that never needs cleaning?</summary><p>No. External sensors take the sensing surface out of the waste, but Garnet's own manual says extreme sludge buildup inside the tank will still stop the gauge working properly. Every system has a failure mode its maker documents.</p></details>
  <div class="card srcs">
  <h3 id="sources">Sources</h3>
  <ul>
@@ -315,7 +322,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   <li><a href="http://www.rvprobes.com/home.html" target="_blank" rel="noopener">RV Probes (Horst), home page</a></li>
 <li><a href="https://horstmiraclegauge.com" target="_blank" rel="noopener">Horst Miracle Gauge</a>: the inventor's newer product, measuring three or four tanks to within an eighth of an inch and built to need no maintenance</li>
 <li><a href="https://www.thetford.com/us/faq/can-i-leave-my-dump-valves-open-when-i-have-sewer-hook-ups-at-my-camp-site/" target="_blank" rel="noopener">Thetford, leaving dump valves open</a></li>
-  <li><a href="https://www.tankedge.com/" target="_blank" rel="noopener">Tank Edge, iSeries tank monitor</a>: external sensors with a Coast Guard approval and NMMA certification, and the custom rod probes for metal tanks</li>
+  <li><a href="https://www.tankedge.com/" target="_blank" rel="noopener">Tank Edge, iSeries tank monitor</a>: external sensors with a Coast Guard approval and NMMA certification</li>
   <li><a href="https://valterra.com/product/horst-miracle-probes-black-water-tanks-bulk/" target="_blank" rel="noopener">Valterra, Horst Miracle Probes product literature</a></li>
   <li><a href="https://www.thetford.com/us/thetford-support/level-gauge-cleaner/" target="_blank" rel="noopener">Thetford, Level Gauge Cleaner</a></li>
   <li><a href="https://www.thetford.com/us/thetford-support/tank-blaster/" target="_blank" rel="noopener">Thetford, Tank Blaster</a></li>
