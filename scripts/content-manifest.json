@@ -596,7 +596,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-steps-not-working.html": {
-    "hash": "b241ac49d1b998a8",
+    "hash": "829eb476f4b577ed",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -750,7 +750,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-maintenance-schedule.html": {
-    "hash": "cb99535a26b8909d",
+    "hash": "aa7bf23693138504",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1013,10 +1013,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-not-heating.html": {
-    "hash": "4b8e19ee662fff0e",
+    "hash": "58a7396d1b01d6be",
     "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked by a second model (Opus); link added, sentence order",
-    "verified_at": "2026-12-08",
+    "verified_by": "Atwood ECO, reset location and air pocket corrections; independently checked by a second model against the Atwood manual 2026-12-09",
+    "verified_at": "2026-12-09",
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
     "spec_waived": false,
