@@ -155,6 +155,7 @@ const DECLARED = [
   // and the difference is the surrounding surface, not the widget: t-filters is a rail inside a
   // page body, this sits in a centred control block. The gate caught it as UNDECLARED, which is
   // what it is for: an undeclared flex row is an alignment nobody decided.
+  { selector: 'span.part-tags', align: 'left', why: 'tags on a part card, on the same left edge as the name and description above them' },
   { selector: 'div.parts-rv', align: 'center', why: 'the RV type chips under the parts search, centred with it; a one-line scroller on phones' },
   // Declared 2026-12-05 with the directory row tag chips. LEFT, because the chips sit in a
   // full-width grid row directly under the business name and phone, on the same left axis as

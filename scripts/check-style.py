@@ -51,6 +51,7 @@ def sel_of(text, pos):
 # being made silently by whoever edited the stylesheet last.
 # ---------------------------------------------------------------------------------------------
 CENTER_OK = {
+    '.parts-empty',  # the no-match line, under the centred RV chips
     # ADDED 2026-10-10, at Ty's request, in one pass: the parts hub's system headings, the
     # note under them, and the count under that. "The headings for everything I feel should be
     # centered... We should center all of these titles." Centred headings are already this

@@ -389,10 +389,9 @@ def build():
     # Nine closed lists. Real HTML, so it opens and reads without script.
     out.append('  <div class="parts-list">\n')
     for s in systems:
-        note = '<span class="sys-note">%s</span>' % esc(s["note"]) if s.get("note") else ""
+        note = ' <span class="sys-note">%s</span>' % esc(s["note"]) if s.get("note") else ""
         out.append('  <details class="parts-sys" id="%s">\n' % esc(s["key"]))
-        out.append('    <summary><span class="sys-name"><h2>%s</h2>%s</span> '
-                   '<span class="sys-n"><span data-claim="parts-%s">%d</span></span></summary>\n'
+        out.append('    <summary><h2>%s</h2>%s <span class="parts-n"><span data-claim="parts-%s">%d</span></span></summary>\n'
                    % (esc(s["label"]), note, esc(s["key"]), len(s["parts"])))
         for p in s["parts"]:
             out.append(part_html(dict(p, _system=s["key"])) + "\n")

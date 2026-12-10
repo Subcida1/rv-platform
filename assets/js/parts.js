@@ -65,7 +65,7 @@
     });
     lists.forEach(function (list, i) {
       var n = list.querySelectorAll('.part:not([hidden])').length;
-      var count = list.querySelector('.sys-n span');
+      var count = list.querySelector('.parts-n span');
       if (count) count.textContent = n;
       list.hidden = !n;
       total += n;
