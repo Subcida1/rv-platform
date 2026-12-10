@@ -4450,7 +4450,6 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
 .az-list a:hover{background:var(--tint-bg);color:var(--text)}
 .az-list a:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:1px}
 @media(max-width:720px){.az-list{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:420px){.az-list{grid-template-columns:1fr}}
 
 /* ============================================================
    REGION SECTIONS ON THE DIRECTORY HUB (2026-10-04).
@@ -5410,7 +5409,24 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .dm-live.dm-nomap{display:block;height:auto;max-width:640px;margin:0 auto}
 .dm-nomap .dm-map{display:none}
 .dm-panel .search-bar{max-width:none}
-.dm-near{margin:10px 0 0}
+.dm-near{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.dm-near select{flex:1;min-width:140px;min-height:44px;font:inherit;font-size:var(--fs-sm);padding:0 10px;border-radius:var(--radius-pill);border:1px solid var(--border-2);background:var(--surface);color:var(--text)}
+.dm-group{margin:14px 0 8px;font-size:var(--fs-sm);font-weight:800;color:var(--text-2)}
+.dm-group:first-child{margin-top:0}
+.dm-card.dm-small{padding:0;cursor:auto}
+.dm-small summary{display:block;padding:10px 16px;cursor:pointer;list-style:none}
+.dm-small summary::-webkit-details-marker{display:none}
+.dm-small summary .dm-name{font-size:var(--fs-md)}
+.dm-small summary .dm-where{display:block}
+.dm-small summary .dm-mi::after{content:" +";color:var(--text-3)}
+.dm-small details[open] summary .dm-mi::after{content:" \2212"}
+.dm-small details>p,.dm-small details>img{margin-left:16px;margin-right:16px}
+.dm-small details>:last-child{margin-bottom:14px}
+.dm-where{font-size:var(--fs-sm);color:var(--text-2)}
+.dm-photo{display:block;max-width:100%;height:auto;margin-top:8px;border-radius:var(--radius)}
+.dm-count{min-width:34px;height:34px;padding:0 6px;border-radius:999px;border:2px solid var(--surface);background:var(--tint-ink);color:var(--text-inv);font:inherit;font-size:var(--fs-xs);font-weight:800;cursor:pointer;box-shadow:0 1px 4px var(--glow)}
+.dm-states{margin-top:20px}
+.dm-states .az-list li{margin:0}
 .dm-kind{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .dm-kind button{font:inherit;font-size:var(--fs-sm);font-weight:700;min-height:44px;padding:0 12px;border-radius:var(--radius-pill);border:1px solid var(--border-2);background:var(--surface);color:var(--text-2);cursor:pointer}
 .dm-kind button[aria-pressed=true]{background:var(--tint-ink);border-color:var(--tint-ink);color:var(--text-inv)}
@@ -5427,8 +5443,6 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .tg-ok{background:var(--tint-ink);border-color:var(--tint-ink);color:var(--text-inv)}
 .dm-spec{padding-left:10px;border-left:3px solid var(--border-2);font-size:var(--fs-sm);color:var(--text-2)}
 .dm-areas,.dm-desc{font-size:var(--fs-sm);color:var(--text-2)}
-.dm-desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-.dm-card.on .dm-desc{-webkit-line-clamp:unset}
 .dm-acts{display:flex;flex-wrap:wrap;gap:8px}
 .dm-acts .btn{min-height:44px}
 .dm-card .dm-seen{font-size:var(--fs-xs);color:var(--text-3)}

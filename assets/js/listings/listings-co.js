@@ -9,7 +9,7 @@ window.RV_LISTINGS_CO = [
    "we come to you"
   ],  "base": "colorado springs",  "areas": [
    "colorado springs"
-  ],  "region": null,  "reg": "front-range"
+  ],  "region": null,  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "SW Mobile RV Repair",  "c": "Colorado Springs & Southern Colorado",  "p": "720-588-3660",  "u": "https://swmrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "SW Mobile RV Repair is a mobile RV service that comes to the customer with no shop drop-off. The site says it serves Colorado Springs, Pueblo, Monument, Woodland Park, Castle Rock and surrounding areas across southern Colorado. It states it does not perform drivetrain or chassis mechanical work on Class A, B or C motorhomes and does not service black or gray tanks.",  "g": [
    "mobile RV repair",
@@ -24,7 +24,7 @@ window.RV_LISTINGS_CO = [
    "monument",
    "woodland park",
    "castle rock"
-  ],  "region": "Southern Colorado",  "spec": "Does not perform drivetrain or chassis mechanical work on Class A, B, or C motorhomes; does not service black or gray tanks.",  "reg": "front-range"
+  ],  "region": "Southern Colorado",  "spec": "Does not perform drivetrain or chassis mechanical work on Class A, B, or C motorhomes; does not service black or gray tanks.",  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "ASAP Mobile RV Tech",  "c": "Larkspur, Monument & Colorado Springs",  "p": "719-922-2151",  "u": "https://asapmobilervtech.com/",  "t": "both",  "e": false,  "r": false,  "d": "ASAP Mobile RV Tech is a family-owned mobile RV repair and maintenance business with a shop in Larkspur. The site says it provides mobile RV repair service to Monument and Colorado Springs as well as the Front Range and surrounding areas. Listed work includes maintenance, repairs, winterizing, spring wake-up and roof repair and re-coating.",  "g": [
    "mobile RV repair",
@@ -36,7 +36,7 @@ window.RV_LISTINGS_CO = [
    "monument",
    "colorado springs",
    "larkspur"
-  ],  "region": "Front Range",  "reg": "front-range"
+  ],  "region": "Front Range",  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "Caliber RV Inspection & Service LLC",  "c": "Fountain & Colorado Springs, CO",  "p": "719-726-2537",  "u": "https://www.caliberrvco.com/repairs-and-welding",  "t": "mobile",  "e": false,  "r": true,  "d": "Caliber RV Inspection & Service LLC is a veteran-owned mobile RV repair and welding business based in Fountain. The site says its technician comes directly to the customer in Fountain, Colorado Springs, Pueblo, Monument and Security-Widefield for interior, exterior, appliance and chassis work. It states the technician performs brake inspections, replaces pads and rotors and handles chassis, suspension and frame repairs.",  "g": [
    "mobile RV repair",
@@ -53,7 +53,7 @@ window.RV_LISTINGS_CO = [
    "castle rock",
    "peyton",
    "calhan"
-  ],  "region": "Southern Colorado",  "reg": "front-range"
+  ],  "region": "Southern Colorado",  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "Wright Choice RV",  "c": "Pueblo West, CO",  "p": "(719) 332-3289",  "u": "https://www.wrightchoicerv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Wright Choice RV is a veteran-owned mobile RV repair and service business in Pueblo West. The site says it travels to the customer at home, at a storage facility or at a campsite for electrical, plumbing, awning, appliance and LP work. It lists emergency services available after normal business hours and on weekends.",  "g": [
    "mobile RV repair",
@@ -65,7 +65,7 @@ window.RV_LISTINGS_CO = [
   ],  "base": "pueblo west",  "areas": [
    "pueblo west",
    "pueblo"
-  ],  "region": "Southern Colorado",  "reg": "front-range"
+  ],  "region": "Southern Colorado",  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "RV Remedy, LLC",  "c": "Pueblo, CO",  "p": "719-460-0991",  "u": "https://rvremedy.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV Remedy, LLC is an RV repair and parts shop at 2126 Unit B South Prairie Avenue in Pueblo. The site says it handles complete roof repairs, damaged walls, floors, windows, appliances, plumbing and electrical systems. It also runs a full-service detailing shop and buys damaged travel trailers.",  "g": [
    "RV repair",
@@ -75,7 +75,7 @@ window.RV_LISTINGS_CO = [
    "RV parts"
   ],  "base": "pueblo",  "areas": [
    "pueblo"
-  ],  "region": null,  "reg": "front-range"
+  ],  "region": null,  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "Jefe's RV Service",  "c": "Denver Metro (Commerce City), CO",  "p": "720-484-5816",  "u": "https://www.jefesrvservice.com/",  "t": "both",  "e": true,  "r": false,  "d": "Jefe's RV Service is an RV repair shop and mobile service based in Commerce City serving the Denver metro area. The site says it handles electrical, plumbing, appliance, structural and exterior repairs plus winterization and pre-purchase inspections. It publishes an emergency RV repair hotline and states it does not work on engines, transmissions or brakes.",  "g": [
    "RV repair shop",
@@ -95,7 +95,7 @@ window.RV_LISTINGS_CO = [
    "louisville",
    "lafayette",
    "superior"
-  ],  "region": "Denver Metro / Front Range",  "spec": "We do NOT work on engines, transmissions, brakes, or any other mechanical components.",  "reg": "front-range"
+  ],  "region": "Denver Metro / Front Range",  "spec": "We do NOT work on engines, transmissions, brakes, or any other mechanical components.",  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "RVFix Mobile Repair, LLC",  "c": "Arvada & Front Range, CO",  "p": "(303) 241-2290",  "u": "https://rvfixmobilerepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "RVFix Mobile Repair, LLC is a family-owned mobile RV repair business based in Arvada. The site says it travels to surrounding Front Range communities within a 60 mile radius, including Granby and Grand Lake in the summer. It says Sunday is reserved for emergencies and lists plumbing, electrical, appliance, roof and slide-out work. It repairs Class A, B and C motorhomes, vans, travel trailers, fifth wheels, truck campers and horse trailer living quarters.",  "g": [
    "mobile RV repair",
@@ -108,7 +108,7 @@ window.RV_LISTINGS_CO = [
    "arvada",
    "granby",
    "grand lake"
-  ],  "region": "Colorado Front Range",  "spec": "Travels to the Granby and Grand Lake areas in summer only.",  "reg": "front-range"
+  ],  "region": "Colorado Front Range",  "spec": "Travels to the Granby and Grand Lake areas in summer only.",  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "On the Road Mobile RV Repair",  "c": "Denver Foothills & Front Range, CO",  "p": "720-968-6205",  "u": "https://www.mobile-rv-repair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "On the Road Mobile RV Repair performs RV repair in the field for motorhomes, towables, campers and overland RVs. The site says it is located in the Denver foothills and serves across the Front Range, with a trip fee outside a 60 mile radius. It notes emergency rates apply outside of business hours.",  "g": [
    "mobile RV repair",
@@ -118,7 +118,7 @@ window.RV_LISTINGS_CO = [
    "emergency rates outside business hours"
   ],  "base": "denver",  "areas": [
    "denver"
-  ],  "region": "Front Range",  "reg": "front-range"
+  ],  "region": "Front Range",  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "Big Bear RV Repair NoCo",  "c": "Fort Collins & Northern Colorado",  "p": "720-260-7451",  "u": "https://www.bigbearrvrepairnoco.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "Big Bear RV Repair NoCo is a mobile RV repair service near Fort Collins with a yard for large projects. The site says it covers Fort Collins, Loveland, Windsor, Greeley, Johnstown and other northern Colorado towns up the I-25 corridor. Its listed work includes powertrain and drivetrain repairs, Onan generators, trailer bearings, brakes and axles and emergency roadside service.",  "g": [
    "mobile RV repair",
@@ -140,7 +140,7 @@ window.RV_LISTINGS_CO = [
    "thornton",
    "westminster",
    "broomfield"
-  ],  "region": "Northern Colorado / I-25 corridor",  "reg": "front-range"
+  ],  "region": "Northern Colorado / I-25 corridor",  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "High Road RV Repair",  "c": "Windsor & Northern Colorado",  "p": "970-217-1394",  "u": "https://highroadrvrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "High Road RV Repair is a mobile RV repair service in Northern Colorado with a shop for larger jobs or winter work. The site says the technician comes to the customer with a fully stocked mobile repair truck and can also do work at the shop. It lists electrical, plumbing, solar, appliance and maintenance work and states engine repair is not offered.",  "g": [
    "mobile RV repair",
@@ -149,7 +149,7 @@ window.RV_LISTINGS_CO = [
    "electrical",
    "plumbing",
    "solar"
-  ],  "base": "windsor",  "areas": [],  "region": "Northern Colorado",  "spec": "No engine repair.",  "reg": "front-range"
+  ],  "base": "windsor",  "areas": [],  "region": "Northern Colorado",  "spec": "No engine repair.",  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "L Triple C RV Services",  "c": "Fort Collins & Northern Colorado",  "p": "970 691 0464",  "u": "https://ltriplecrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "L Triple C RV Services is a certified mobile RV technician business based in Fort Collins. The site says it offers mobile RV maintenance and repair service in the Northern Colorado and Southern Wyoming area and comes to the customer's home or campsite. It lists annual maintenance, efficiency evaluations, solar installs and new owner orientations.",  "g": [
    "mobile RV maintenance",
@@ -157,7 +157,7 @@ window.RV_LISTINGS_CO = [
    "NRVTA certified",
    "solar installs",
    "annual maintenance"
-  ],  "base": "fort collins",  "areas": [],  "region": "Northern Colorado and Southern Wyoming",  "reg": "front-range"
+  ],  "base": "fort collins",  "areas": [],  "region": "Northern Colorado and Southern Wyoming",  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "Colorado RV Service",  "c": "Estes Park, Longmont & Boulder County",  "p": "303-525-7894",  "u": "https://www.coloradorvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Colorado RV Service is a mobile RV repair and maintenance business located in Estes Park. The site says it serves Estes Park, Longmont, Boulder and Boulder County, including campgrounds near Rocky Mountain National Park, and comes to the customer. It lists furnace, air conditioner, propane, water system, brake, bearing and roof work.",  "g": [
    "mobile RV repair",
@@ -175,7 +175,7 @@ window.RV_LISTINGS_CO = [
    "firestone",
    "frederick",
    "berthoud"
-  ],  "region": "Boulder County / Northern Colorado",  "reg": "mountains-co"
+  ],  "region": "Boulder County / Northern Colorado",  "reg": "mountains-co",  "seen": "Sep 2026"
  },
  {  "n": "Nathan's RV Service",  "c": "Weldona & Fort Morgan, CO",  "p": "(970) 232-9914",  "u": "https://www.nathansrvservice.com/",  "t": "both",  "e": false,  "r": false,  "d": "Nathan's RV Service is an RV repair and customization shop in Weldona that also runs a mobile service. The site says the shop is by appointment only and the mobile service range is 35 miles from the shop, with shop drop-off outside that range. Listed work includes cabinetry, electrical, plumbing, flooring, awnings, jacks, roof, slideouts, appliances, lithium conversions and solar.",  "g": [
    "RV repair shop",
@@ -186,7 +186,7 @@ window.RV_LISTINGS_CO = [
   ],  "base": "weldona",  "areas": [
    "weldona",
    "fort morgan"
-  ],  "region": "Fort Morgan area",  "reg": "plains-co"
+  ],  "region": "Fort Morgan area",  "reg": "plains-co",  "seen": "Sep 2026"
  },
  {  "n": "Onward RV Services",  "c": "Grand Junction & Western Colorado",  "p": "(970) 366-8559",  "u": "https://www.onwardrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Onward RV Services is a mobile RV repair business based in Grand Junction. The site says it provides mobile RV repair to Grand Junction and surrounding areas, including Mesa, Montrose, Delta and Garfield counties, and comes to the customer's location. It lists solar, air conditioning, awning, refrigerator, furnace, water heater, jack, slide, electrical, generator and waste system work.",  "g": [
    "mobile RV repair",
@@ -196,7 +196,7 @@ window.RV_LISTINGS_CO = [
    "electrical"
   ],  "base": "grand junction",  "areas": [
    "grand junction"
-  ],  "region": "Western Colorado",  "reg": "western-slope"
+  ],  "region": "Western Colorado",  "reg": "western-slope",  "seen": "Sep 2026"
  },
  {  "n": "Waypoint RV",  "c": "Fruita & Grand Junction, CO",  "p": "970.639.0353",  "u": "https://waypointrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Waypoint RV is an on-site and mobile RV repair business based in Fruita. The site says it handles water heaters, air conditioning, furnaces, refrigerators and roofs and offers mobile rescue visits to get an RV moving again. It charges a 75 dollar per hour travel fee for mobile service and also offers RV and camper detailing.",  "g": [
    "on-site RV repairs",
@@ -206,7 +206,7 @@ window.RV_LISTINGS_CO = [
    "roof repair"
   ],  "base": "fruita",  "areas": [
    "fruita"
-  ],  "region": null,  "reg": "western-slope"
+  ],  "region": null,  "reg": "western-slope",  "seen": "Sep 2026"
  },
  {  "n": "High Altitude RV Repair & Consulting",  "c": "Cortez, CO",  "p": "970-749-8311",  "u": "https://highaltitudervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "High Altitude RV Repair & Consulting is a mobile RV repair business in Cortez. The site says it serves Cortez, Dolores, Mancos, Dove Creek, Towaoc, Cahone, Yellow Jacket and Pleasant View and offers mobile service that comes to the customer. It says it handles everything from routine maintenance to complex repairs.",  "g": [
    "mobile RV repair",
@@ -222,7 +222,7 @@ window.RV_LISTINGS_CO = [
    "cahone",
    "yellow jacket",
    "pleasant view"
-  ],  "region": null,  "reg": "southwest-co"
+  ],  "region": null,  "reg": "southwest-co",  "seen": "Sep 2026"
  },
  {  "n": "Ark Valley RV Services",  "c": "Salida, Buena Vista & Gunnison, CO",  "p": "(719) 626-1046",  "u": "https://www.arkvalleyrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Ark Valley RV Services is a mobile RV repair business based in Salida. The site says it serves Salida, Buena Vista, Gunnison and Leadville in the Arkansas River Valley and that the technician comes to the customer. It lists RV repairs, diagnostics, maintenance, cleanings, upgrades and winterizing plans.",  "g": [
    "mobile RV repair",
@@ -235,7 +235,7 @@ window.RV_LISTINGS_CO = [
    "buena vista",
    "gunnison",
    "leadville"
-  ],  "region": "Arkansas River Valley / high country",  "reg": "mountains-co"
+  ],  "region": "Arkansas River Valley / high country",  "reg": "mountains-co",  "seen": "Sep 2026"
  },
  {  "n": "Selective RV Services",  "c": "Montrose & Ouray Counties, CO",  "p": "(970) 258-0179",  "u": "https://selectivervservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Selective RV Services is a mobile RV repair business based in Montrose. The site says it serves ranches, RV parks, Black Canyon National Park, state parks and public lands throughout Montrose and Ouray counties by appointment. Listed work includes preventative maintenance checks, emergency slide, awning and landing gear retract, generator repair, solar consultation and inspections.",  "g": [
    "mobile RV repair",
@@ -243,7 +243,7 @@ window.RV_LISTINGS_CO = [
    "generator repair",
    "solar consultation",
    "inspections"
-  ],  "base": "montrose",  "areas": [],  "region": "Montrose and Ouray counties",  "spec": "No slideouts or furnaces.",  "reg": "western-slope"
+  ],  "base": "montrose",  "areas": [],  "region": "Montrose and Ouray counties",  "spec": "No slideouts or furnaces.",  "reg": "western-slope",  "seen": "Sep 2026"
  },
  {  "n": "Moyes Mobile RV",  "c": "Loveland & Longmont, CO",  "p": "(970) 775-8661",  "u": "https://moyesrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Moyes Mobile RV is a mobile RV repair and appliance repair business in Loveland and Longmont. The site says it serves RV owners in Loveland and Longmont within a 30 mile radius and that as a mobile business it travels to the customer's home or campground. It offers tent trailer and lift system services and discounts for seniors and veterans.",  "g": [
    "mobile RV repair",
@@ -253,11 +253,11 @@ window.RV_LISTINGS_CO = [
   ],  "base": "loveland",  "areas": [
    "loveland",
    "longmont"
-  ],  "region": null,  "reg": "front-range"
+  ],  "region": null,  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "Four Seasons Mobile RV Repair",  "c": "Breckenridge",  "p": "(970) 471-8772",  "u": "https://fourseasonsmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Four Seasons Mobile RV Repair is a mobile RV repair business that services Summit County. It handles appliances, hydronic heating and water heaters, water systems, electrical and LP systems, plus winterization, custom skirting, annual inspections and interior remodels. It also offers RV and equipment storage and orders parts for customers.",  "g": [
    "mobile"
-  ],  "base": "breckenridge",  "areas": [],  "region": "Summit County",  "spec": "In-county repair diagnosis is $125. Service calls outside Summit County are billed at $2.50 per mile.",  "reg": "mountains-co"
+  ],  "base": "breckenridge",  "areas": [],  "region": "Summit County",  "spec": "In-county repair diagnosis is $125. Service calls outside Summit County are billed at $2.50 per mile.",  "reg": "mountains-co",  "seen": "Sep 2026"
  },
  {  "n": "DM RV Repair Mobile Service",  "c": "Weld County",  "p": "970.461.2424",  "u": "https://www.rvmobilerepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "DM RV Repair Mobile Service is a mobile-only RV repair business based in Weld County. It services all makes and models of RV, covering awnings, furnaces, water heaters, refrigerators, air conditioning, plumbing, electrical, hydraulic leveling systems, slide-out rooms and diesel heating systems. It bills insurance, extended warranty and component warranty claims directly.",  "g": [
    "mobile"
@@ -265,16 +265,16 @@ window.RV_LISTINGS_CO = [
    "loveland",
    "sterling",
    "brighton"
-  ],  "region": "Weld County",  "reg": "plains-co"
+  ],  "region": "Weld County",  "reg": "plains-co",  "seen": "Sep 2026"
  },
  {  "n": "Just Us Mobile RV Repair",  "c": "Pagosa Springs",  "p": "(970) 389-0276",  "u": "https://justusmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Just Us Mobile RV Repair is a mobile RV repair business based in Pagosa Springs. It comes to customers at home or at camp for routine maintenance and complex repairs, including electrical and plumbing work. Its stated service area is Southwest Colorado and Northern New Mexico.",  "g": [
    "mobile"
-  ],  "base": "pagosa springs",  "areas": [],  "region": "Southwest Colorado and Northern New Mexico",  "reg": "southwest-co"
+  ],  "base": "pagosa springs",  "areas": [],  "region": "Southwest Colorado and Northern New Mexico",  "reg": "southwest-co",  "seen": "Sep 2026"
  },
  {  "n": "RV Pro",  "c": "South Fork",  "p": "1-866-557-8776",  "u": "https://www.rvpro1.com/",  "t": "both",  "e": false,  "r": false,  "d": "RV Pro is an RV repair and maintenance business in South Fork with a mobile call-out service. It installs RV accessories such as satellite systems, surge protectors and solar systems, and it offers breakdown service. Larger repairs are referred to partner RV repair facilities.",  "g": [
    "mobile",
    "center"
-  ],  "base": "south fork",  "areas": [],  "region": null,  "spec": "Larger repairs are referred out to partner repair facilities.",  "reg": "southwest-co"
+  ],  "base": "south fork",  "areas": [],  "region": null,  "spec": "Larger repairs are referred out to partner repair facilities.",  "reg": "southwest-co",  "seen": "Sep 2026"
  },
  {  "n": "Kodiak RV Repair",  "c": "Mancos",  "p": "970-422-1222",  "u": "https://www.kodiakrental.com/mobile-rv-repair",  "t": "both",  "e": false,  "r": true,  "d": "Kodiak RV Repair is the mobile repair side of an RV business based in Mancos near Durango. It sends certified technicians to campers, RVs and travel trailers to repair air conditioners, appliances, electrical systems, plumbing, propane systems, slide-outs, solar systems and running gear. Among the places it lists serving are Ouray, Silverton, Telluride and Pagosa Springs.",  "g": [
    "mobile",
@@ -291,13 +291,13 @@ window.RV_LISTINGS_CO = [
    "dolores",
    "dove creek",
    "mancos"
-  ],  "region": null,  "reg": "southwest-co"
+  ],  "region": null,  "reg": "southwest-co",  "seen": "Sep 2026"
  },
  {  "n": "Hi-Tech RV Service & Solar Specialists",  "c": "Idaho Springs",  "p": "720-292-1499",  "u": "https://hitechrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Hi-Tech RV Service & Solar Specialists is a mobile RV repair business that works the Front Range and the Denver area. It provides mobile RV repairs, maintenance, solar installation and appliance work, plus NRVIA-certified RV inspections. It publishes a dedicated service area page for Idaho Springs.",  "g": [
    "mobile"
   ],  "base": "",  "areas": [
    "idaho springs"
-  ],  "region": "the Front Range / Denver area; Denver metro area",  "reg": "front-range"
+  ],  "region": "the Front Range / Denver area; Denver metro area",  "reg": "front-range",  "seen": "Sep 2026"
  },
  {  "n": "RV2GO",  "c": "Gypsum, CO",  "p": "(970) 431-0560",  "u": "https://www.rv2goservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV2GO is a mobile RV service working out of Gypsum with a 50 mile standard service area, which reaches the Roaring Fork Valley towns of Carbondale, Basalt and Glenwood Springs as well as Vail, Avon, Edwards, Eagle and New Castle. Its own site covers repairs, upgrades and consultation for motorhomes, travel trailers and camper vans, and its technicians hold training recognised by the RV Technical Institute. It also keeps workspace in Gypsum for work that cannot be done where the coach is parked.",  "g": [
    "Mobile only",

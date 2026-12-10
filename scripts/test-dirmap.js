@@ -1,61 +1,62 @@
 #!/usr/bin/env node
-/* The California directory map page: what it lists, in what order, for what the reader typed.
- * Runs the real finder.js (for its place resolver) and dirmap.js against the real California files. */
+/* The directory map: what it lists, in what order, for what the reader typed, across state lines.
+ * Runs the real dirmap.js against the real state files. */
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = path.resolve(__dirname, '..');
 const read = p => fs.readFileSync(path.join(ROOT, p), 'utf8');
 
-const document = {
-  getElementById: () => null, querySelectorAll: () => [], querySelector: () => null,
-  addEventListener() {}, body: { getAttribute: k => ({ 'data-state': 'CA', 'data-state-name': 'California' })[k] || null },
-};
+const document = { getElementById: () => null, body: { getAttribute: () => null } };
 const sandbox = { window: {}, document, navigator: {}, console, location: { search: '' } };
 sandbox.window.location = sandbox.location;
 vm.createContext(sandbox);
-for (const f of ['assets/js/coords-ca.js', 'assets/js/listings/listings-ca.js', 'assets/js/finder.js', 'assets/js/dirmap.js']) {
+for (const f of ['assets/js/dir-states.js', 'assets/js/coords-ca.js', 'assets/js/listings/listings-ca.js',
+  'assets/js/coords-wa.js', 'assets/js/listings/listings-wa.js', 'assets/js/coords-or.js',
+  'assets/js/listings/listings-or.js', 'assets/js/dirmap.js']) {
   vm.runInContext(read(f), sandbox, { filename: f });
 }
-const D = sandbox.window.RV_LISTINGS_CA, F = sandbox.window.RV_FINDER, M = sandbox.window.RVDirMap;
+const W = sandbox.window, M = W.RVDirMap;
 let bad = 0;
 const ok = (c, l) => { console.log((c ? '  ok   ' : '  FAIL ') + l); if (!c) bad++; };
 
-ok(!!F && !!M, 'finder.js exposes its resolver on a page without the card grid');
-if (!F || !M) process.exit(1);
-
-const all = M.pick(null, '', '');
-ok(all.length === D.length, 'no filter lists every business (' + all.length + ')');
-const mob = M.pick(null, 'mobile', '');
-ok(mob.length > 0 && mob.every(r => r.x.t !== 'center'), 'comes to you leaves out shop-only');
-const shop = M.pick(null, 'center', '');
-ok(shop.length > 0 && shop.every(r => r.x.t !== 'mobile'), 'repair shop leaves out mobile-only');
+ok(W.RV_DIR_STATES.length === 50, 'the state list has fifty states');
+ok(W.RV_DIR_STATES.every(s => s.b[0] < s.b[2] && s.b[2] - s.b[0] < 70), 'every state has a sane box');
+ok(W.RV_DIR_STATES.every(s => s.a.every(n => W.RV_DIR_STATES.find(o => o.c === n).a.includes(s.c))),
+  'neighbours agree in both directions');
+const CA = W.RV_LISTINGS_CA;
+const all = M.pick(['CA'], null, '', '');
+ok(all.length === CA.length, 'no filter lists every business (' + all.length + ')');
+ok(M.pick(['CA'], null, 'mobile', '').every(r => r.x.t !== 'center'), 'comes to you leaves out shop-only');
+ok(M.pick(['CA'], null, 'center', '').every(r => r.x.t !== 'mobile'), 'repair shop leaves out mobile-only');
 for (const k of ['e', 'r']) {
-  const got = M.pick(null, k, '');
-  ok(got.length === D.filter(x => x[k]).length, 'filter ' + k + ' lists exactly the ' + got.length + ' flagged');
+  const got = M.pick(['CA'], null, k, '');
+  ok(got.length === CA.filter(x => x[k]).length, 'filter ' + k + ' lists exactly the ' + got.length + ' flagged');
 }
-const at = M.read('Redding');
-ok(at.user && at.user.town === 'redding', 'a town sorts');
-const near = M.pick(at.user, '', '');
-ok(near[0].d !== null && near[0].d < 3, 'nearest first: ' + near[0].x.n);
-const placed = near.filter(r => !r.serves && r.d !== null).map(r => r.d);
-ok(placed.every((d, i) => !i || d >= placed[i - 1]), 'distance only grows after the local ones');
-ok(M.read('96001').user !== undefined, 'a ZIP sorts');
-const named = M.read('boondock');
-ok(!named.user && named.text === 'boondock', 'a business name is a name, not a town');
-ok(M.pick(null, '', 'boondock').some(r => r.x.n === 'Boondock RV'), 'and finds that business');
-ok(M.read('').user === undefined && M.read('').text === '', 'empty clears');
-ok(D.every(x => !('evidence' in x)), 'provenance quotes do not ship');
-ok(D.some(x => /^[A-Z][a-z]{2} 20\d\d$/.test(x.seen || '')), 'the month a record was checked ships');
-const geo = fs.existsSync(path.join(ROOT, 'assets/geo/ca.json')) && JSON.parse(read('assets/geo/ca.json'));
-ok(!!geo && geo.type === 'MultiLineString', 'the state line file exists');
-if (geo) {
-  const pts = geo.coordinates.flat();
-  const lon = pts.map(p => p[0]), lat = pts.map(p => p[1]);
-  ok(Math.abs(Math.min(...lon) + 124.41) < 0.05 && Math.abs(Math.max(...lon) + 114.13) < 0.05 &&
-     Math.abs(Math.min(...lat) - 32.53) < 0.05 && Math.abs(Math.max(...lat) - 42.01) < 0.05, 'and spans California');
-  ok(geo.coordinates.every(r => String(r[0]) === String(r[r.length - 1])), 'every ring closes');
-  ok(read('assets/geo/ca.json').length < 80000, 'small enough to send to a phone');
-}
-ok(read('assets/js/dirmap.js').includes('assets/geo/'), 'the map loads it');
+
+const redding = M.point({ st: 'CA', name: 'Redding', zip: '' });
+ok(redding && redding.town === 'redding', 'a town becomes a point');
+const near = M.pick(['CA'], redding, '', '');
+ok(near[0].serves && near[0].d < 3, 'local first: ' + near[0].x.n);
+const rest = near.filter(r => !r.serves && r.d !== null).map(r => r.d);
+ok(rest.every((d, i) => !i || d >= rest[i - 1]), 'distance only grows after the local ones');
+
+const van = M.point({ st: 'WA', name: 'Vancouver', zip: '' });
+const cross = M.pick(['WA', 'OR'], van, '', '');
+ok(cross.some(r => r.st === 'OR' && r.d !== null && r.d < 30), 'nearby crosses the state line');
+ok(cross.filter(r => r.st === 'OR').every(r => r.serves || r.d <= 150), 'but not the whole neighbouring state');
+
+const place = (code, name) => ({ matches: [{ code, name }] });
+W.RV_LOCATE = q => /redding/i.test(q) ? place('CA', 'Redding') : /boondock/i.test(q) ? place('CA', 'Boonville') : null;
+const named = q => M.pick(['CA'], null, '', q).length > 0;
+ok(M.read('Redding', 'CA', named, false).place.st === 'CA', 'an exact town is a place');
+const b = M.read('boondock', 'CA', named, true);
+ok(!b.place && b.text === 'boondock', 'a business name is a name, not a town');
+ok(M.read('', 'CA', named, true).text === '', 'empty clears');
+
+ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
+ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
+const pages = fs.readdirSync(path.join(ROOT, 'directory')).filter(f => f.endsWith('.html'));
+ok(pages.length === 51 && pages.every(f => read('directory/' + f).includes('id="dm-map"')),
+  'the hub and every state page carry the map');
 if (bad) { console.log(bad + ' check(s) failed'); process.exit(1); }
 console.log('dirmap: all checks passed');

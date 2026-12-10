@@ -1,195 +1,376 @@
-/* The map layout for a state directory page: a list and a map that point at each other.
+/* The directory map: one list and one map for the whole country, on the hub and on every state page.
  *
- * finder.js owns what a typed place means and how businesses rank against it (window.RV_FINDER);
- * this file owns the list, the filters and the map. The region list lower on the page is static
- * HTML, so a reader without script still has every business.
+ * A state page opens on its state, the hub on the country. Picking a state, or typing a town or ZIP,
+ * loads that state's files (and its neighbours', because "nearby" does not stop at a state line).
+ * Local businesses come first as full cards; everything else is a row that opens to the same detail.
+ * locate.js owns what a typed place means; finder.js owns the click counting. The region list lower
+ * on a state page is static HTML, so a reader without script still has every business.
  */
 (function () {
   'use strict';
-  var F = window.RV_FINDER;
-  if (!F) return;
-  var DATA = window['RV_LISTINGS_' + F.state] || [];
-  var CO = window['RV_COORDS_' + F.state] || { city: {}, zip: {} };
-  var PAGE = 20;
+  var STATES = window.RV_DIR_STATES || [];
+  var PAGE = 20, LOCAL_MILES = 3, ACROSS_MILES = 150;
+  var USA = [[-125, 24], [-66, 50]];
 
-  function pick(user, kind, text) {
+  function stateOf(code) {
+    return STATES.filter(function (s) { return s.c === code; })[0] || null;
+  }
+  // the same form scripts/build-coords.py keys its tables by
+  function canon(s) {
+    return String(s || '').trim().toLowerCase()
+      .normalize('NFKD').replace(/[̀-ͯ]/g, '')
+      .replace(/[.,']/g, '').replace(/^st\s+/, 'saint ').replace(/^mt\s+/, 'mount ')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function title(s) { return String(s).replace(/\b[a-z]/g, function (c) { return c.toUpperCase(); }); }
+  function miles(a, b) {
+    var rad = Math.PI / 180;
+    var s1 = Math.sin((b[0] - a[0]) * rad / 2), s2 = Math.sin((b[1] - a[1]) * rad / 2);
+    var h = s1 * s1 + Math.cos(a[0] * rad) * Math.cos(b[0] * rad) * s2 * s2;
+    return 7917.6 * Math.asin(Math.min(1, Math.sqrt(h)));
+  }
+  function listings(code) { return window['RV_LISTINGS_' + code] || []; }
+  function coords(code) { return window['RV_COORDS_' + code] || { city: {}, zip: {} }; }
+
+  /* Every business of the given states that passes the filters, best first. With a reader's point,
+     those in or serving their town lead, then the rest by distance; another state's business is
+     only listed within ACROSS_MILES of them or when it names their town. */
+  function pick(codes, user, kind, text) {
     var words = (text || '').toLowerCase().split(/\s+/).filter(Boolean);
-    var rows = DATA.map(function (x, i) { return F.rowFor(x, i, user); }).filter(function (r) {
-      var x = r.x;
-      if (kind === 'e' && !x.e) return false;
-      if (kind === 'r' && !x.r) return false;
-      if (kind === 'mobile' && x.t === 'center') return false;
-      if (kind === 'center' && x.t === 'mobile') return false;
-      if (!words.length) return true;
-      var hay = [x.n, x.c, (x.g || []).join(' '), x.spec || ''].join(' ').toLowerCase();
-      return words.every(function (w) { return hay.indexOf(w) > -1; });
+    var rows = [];
+    codes.forEach(function (code) {
+      var co = coords(code);
+      listings(code).forEach(function (x) {
+        if (kind === 'e' && !x.e) return;
+        if (kind === 'r' && !x.r) return;
+        if (kind === 'mobile' && x.t === 'center') return;
+        if (kind === 'center' && x.t === 'mobile') return;
+        if (words.length) {
+          var hay = [x.n, x.c, (x.g || []).join(' '), x.spec || ''].join(' ').toLowerCase();
+          if (!words.every(function (w) { return hay.indexOf(w) > -1; })) return;
+        }
+        var base = x.base ? co.city[x.base] || null : null;
+        var d = base && user ? miles(user.ll, base) : null;
+        var home = !!user && code === user.st;
+        var serves = home && (x.areas || []).indexOf(user.town) > -1;
+        if (d != null && (d < LOCAL_MILES || (x.radius && d <= x.radius))) serves = true;
+        if (user && !home && !serves && !(d != null && d <= ACROSS_MILES)) return;
+        rows.push({ x: x, st: code, base: base, d: d, serves: serves, i: rows.length });
+      });
     });
-    F.rowFor(DATA[0] || {}, 0, user); // compare() ranks against the same reader
-    return rows.sort(F.compare);
+    var far = function (r) { return r.d == null ? 1e9 : r.d; };
+    return rows.sort(function (a, b) {
+      if (!user) return (a.base ? 0 : 1) - (b.base ? 0 : 1) || a.i - b.i;
+      return (a.serves ? 0 : 1) - (b.serves ? 0 : 1) || far(a) - far(b) || a.i - b.i;
+    });
   }
 
   /* ONE BOX, THREE THINGS: a ZIP, a town, or a business. A ZIP or an exact town is a place. Then a
-     name or tag that matches is a filter, so "boondock" is not read as Boonville. Anything else
-     gets the resolver's best guess, including a town in another state. */
-  function read(raw) {
+     name or tag that matches is a filter, so "boondock" is not read as Boonville. Only a finished
+     entry that matches no business takes the resolver's best guess. */
+  function read(raw, current, named, final) {
     var q = String(raw || '').trim();
     if (!q) return { text: '' };
-    var c = F.canon(q);
-    var exact = /^\d{5}$/.test(q) || CO.city[c];
-    if (!exact && pick(null, '', q).length) return { text: q.toLowerCase() };
-    var got = F.resolve(q);
-    if (got.u) return { user: got.u, text: '' };
-    if (got.other) return { other: got.other, zip: got.r && got.r.zip, text: '', typed: got.typed };
-    return { text: q.toLowerCase(), unknown: true };
+    var got = window.RV_LOCATE ? window.RV_LOCATE(q, { prefer: current || '' }) : null;
+    var m = got && got.matches[0];
+    var place = m && { st: m.code, name: m.name, zip: got.zip || (/^\d{5}$/.test(q) ? q : '') };
+    var typed = canon(q.replace(/[, ]+[A-Za-z]{2}$/, ''));
+    if (place && (/^\d{5}$/.test(q) || canon(m.name) === typed)) return { place: place, text: '' };
+    if (named(q.toLowerCase())) return { text: q.toLowerCase() };
+    if (place && final) return { place: place, text: '' };
+    return { text: q.toLowerCase() };
   }
 
-  window.RVDirMap = { pick: pick, read: read };
+  /* The point a resolved place sorts from, once that state's coordinate table is in. */
+  function point(place) {
+    var co = coords(place.st), name = canon(place.name);
+    var ll = (place.zip && co.zip[place.zip]) || co.city[name];
+    if (!ll) {
+      var near = Object.keys(co.city).filter(function (k) { return k.indexOf(name) === 0; }).sort();
+      if (near.length) ll = co.city[near[0]];
+    }
+    return ll ? { st: place.st, ll: ll, town: name, label: (place.zip || place.name) + ', ' + place.st } : null;
+  }
+
+  window.RVDirMap = { pick: pick, read: read, point: point };
 
   var $ = function (id) { return document.getElementById(id); };
   var box = $('dm'), list = $('dm-res'), input = $('dm-q'), chips = $('dm-kind'),
-    more = $('dm-more'), line = $('dm-note'), mapEl = $('dm-map');
-  if (!box || !list || !input || !chips || !more || !line || !mapEl || !list.appendChild) return;
+    more = $('dm-more'), line = $('dm-note'), mapEl = $('dm-map'), sel = $('dm-state');
+  if (!box || !list || !input || !chips || !more || !line || !mapEl || !sel || !list.appendChild) return;
 
-  var kind = '', user = null, text = '', shown = PAGE, view = [], map = null, marks = [];
+  var home = (document.body.getAttribute('data-state') || '').toUpperCase();
+  var current = home, kind = '', user = null, text = '', shown = PAGE, seq = 0;
+  var view = [], cards = [], map = null, marks = [];
   var KINDS = { mobile: 'Comes to you', center: 'Repair shop', both: 'Shop and mobile' };
   // tags that only repeat the kind or the emergency flag
   var DULL = /^(shop|mobile|center|mobile service|mobile rv repair|rv repair|mobile only|shop only|emergency)$/i;
 
+  /* ---------- loading a state ---------- */
+  var asked = {};
+  function script(src) {
+    if (!asked[src]) {
+      asked[src] = new Promise(function (done) {
+        var s = document.createElement('script');
+        s.src = src;
+        s.onload = done;
+        s.onerror = function () { asked[src] = null; done(); };
+        document.head.appendChild(s);
+      });
+    }
+    return asked[src];
+  }
+  function load(codes) {
+    var jobs = [];
+    codes.forEach(function (c) {
+      var lc = c.toLowerCase();
+      if (!window['RV_COORDS_' + c]) jobs.push(script('assets/js/coords-' + lc + '.js'));
+      if (!window['RV_LISTINGS_' + c]) jobs.push(script('assets/js/listings/listings-' + lc + '.js'));
+    });
+    return Promise.all(jobs);
+  }
+  function around(code) {
+    var s = stateOf(code);
+    return code ? [code].concat(s ? s.a : []) : [];
+  }
+  // what the list covers: the reader's surroundings, one state, or (for a name search) all of them
+  function scope() {
+    if (user) return around(user.st);
+    if (current) return [current];
+    return text ? STATES.map(function (s) { return s.c; }) : [];
+  }
+
+  /* ---------- cards ---------- */
   function el(tag, cls, str) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
     if (str) n.textContent = str;
     return n;
   }
-  function out(a, x, kindName) {
-    a.setAttribute('data-lk', x.n);
-    a.setAttribute('data-lk-st', F.state);
+  function out(a, r, kindName) {
+    a.setAttribute('data-lk', r.x.n);
+    a.setAttribute('data-lk-st', r.st);
     a.setAttribute('data-lk-kind', kindName);
     return a;
   }
-  function areas(x) {
-    var a = (x.areas || []).map(F.title);
-    return a.length ? 'Also serves ' + a.slice(0, 4).join(', ') + (a.length > 4 ? ' and ' + (a.length - 4) + ' more' : '') : '';
-  }
+  function mileage(r) { return r.d == null ? '' : r.d < LOCAL_MILES ? 'In your town' : Math.round(r.d) + ' mi'; }
 
-  function card(r, i) {
-    var x = r.x, li = el('li', 'dm-card');
-    li.hidden = i >= shown;
-    var head = el('div', 'dm-head');
-    var name = el('button', 'dm-name', x.n);
-    name.type = 'button';
-    name.setAttribute('aria-pressed', 'false');
-    head.appendChild(name);
-    if (r.d != null) head.appendChild(el('span', 'dm-mi', r.d < 3 ? 'In your town' : Math.round(r.d) + ' mi'));
-    li.appendChild(head);
-    li.appendChild(el('p', 'dm-where', x.c));
+  // everything a business can tell us, in one order on every card
+  function detail(into, r) {
+    var x = r.x;
     var tags = el('p', 'dm-tags');
     tags.appendChild(el('i', 'tg tg-fix', KINDS[x.t] || ''));
-    if (user && r.serves && !(r.d != null && r.d < 3)) tags.appendChild(el('i', 'tg tg-ok', 'Serves your area'));
+    if (r.serves && !(r.d != null && r.d < LOCAL_MILES)) tags.appendChild(el('i', 'tg tg-ok', 'Serves your area'));
     if (x.e) tags.appendChild(el('i', 'tg tg-key', 'Emergency mobile repair'));
     if (x.r) tags.appendChild(el('i', 'tg tg-key', 'Roadside help'));
     (x.g || []).forEach(function (t) {
       if (!DULL.test(t)) tags.appendChild(el('i', 'tg', t.charAt(0).toUpperCase() + t.slice(1)));
     });
-    li.appendChild(tags);
-    if (x.spec) li.appendChild(el('p', 'dm-spec', x.spec));
-    if (areas(x)) li.appendChild(el('p', 'dm-areas', areas(x)));
-    li.appendChild(el('p', 'dm-desc', x.d));
+    into.appendChild(tags);
+    (x.ph || []).forEach(function (src) {
+      var img = el('img', 'dm-photo');
+      img.src = src;
+      img.alt = 'Photo supplied by ' + x.n;
+      img.loading = 'lazy';
+      img.width = 960;
+      img.height = 540;
+      into.appendChild(img);
+    });
+    if (x.spec) into.appendChild(el('p', 'dm-spec', x.spec));
+    into.appendChild(el('p', 'dm-desc', x.d));
+    if (x.areas && x.areas.length) into.appendChild(el('p', 'dm-areas', 'Also serves ' + x.areas.map(title).join(', ')));
     var acts = el('p', 'dm-acts');
     if (x.p) {
       var call = el('a', 'btn btn-primary btn-sm', 'Call ' + x.p);
       call.href = 'tel:' + String(x.p).replace(/[^0-9+]/g, '');
-      acts.appendChild(out(call, x, 'tel'));
+      acts.appendChild(out(call, r, 'tel'));
     }
     if (x.u) {
       var site = el('a', 'btn btn-gb btn-sm', 'Website');
       site.href = x.u; site.target = '_blank'; site.rel = 'noopener';
-      acts.appendChild(out(site, x, 'site'));
+      acts.appendChild(out(site, r, 'site'));
     }
-    li.appendChild(acts);
-    if (x.seen) li.appendChild(el('p', 'dm-seen', 'Details checked ' + x.seen));
-    li.addEventListener('click', function (e) {
-      if (!(e.target.closest && e.target.closest('a'))) select(i, false);
-    });
+    into.appendChild(acts);
+    if (x.seen) into.appendChild(el('p', 'dm-seen', 'Details checked ' + x.seen));
+  }
+
+  function card(r, i) {
+    var x = r.x, big = r.serves, li = el('li', 'dm-card ' + (big ? 'dm-big' : 'dm-small'));
+    var where = x.c + (user && r.st !== user.st ? ' (' + r.st + ')' : '');
+    if (big) {
+      var head = el('div', 'dm-head');
+      var name = el('button', 'dm-name', x.n);
+      name.type = 'button';
+      head.appendChild(name);
+      head.appendChild(el('span', 'dm-mi', mileage(r)));
+      li.appendChild(head);
+      li.appendChild(el('p', 'dm-where', where));
+      detail(li, r);
+      li.addEventListener('click', function (e) {
+        if (!(e.target.closest && e.target.closest('a'))) select(i, false);
+      });
+    } else {
+      var box_ = el('details', 'dm-more-info'), sum = el('summary');
+      var top = el('span', 'dm-head');
+      top.appendChild(el('span', 'dm-name', x.n));
+      top.appendChild(el('span', 'dm-mi', mileage(r)));
+      sum.appendChild(top);
+      sum.appendChild(el('span', 'dm-where', where));
+      box_.appendChild(sum);
+      detail(box_, r);
+      li.appendChild(box_);
+      sum.addEventListener('click', function () { if (!box_.open) select(i, false); });
+    }
     return li;
   }
 
-  function reveal(i) {
-    if (i < shown) return;
-    shown = i + 1;
-    Array.prototype.forEach.call(list.children, function (li, k) { li.hidden = k >= shown; });
+  function paged() {
+    cards.forEach(function (li, k) { li.hidden = k >= shown; });
     more.hidden = shown >= view.length;
   }
+  function reveal(i) { if (i >= shown) { shown = i + 1; paged(); } }
 
-  function select(i, scroll) {
+  function select(i, fromPin) {
     reveal(i);
-    Array.prototype.forEach.call(list.children, function (li, k) {
-      li.classList.toggle('on', k === i);
-      var b = li.querySelector('.dm-name');
-      if (b) b.setAttribute('aria-pressed', k === i ? 'true' : 'false');
-    });
+    cards.forEach(function (li, k) { li.classList.toggle('on', k === i); });
     marks.forEach(function (m) { m.getElement().classList.toggle('on', m.row === i); });
     var r = view[i];
     if (map && r.base) map.easeTo({ center: [r.base[1], r.base[0]], zoom: Math.max(map.getZoom(), 8) });
-    if (scroll) list.children[i].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    if (fromPin) {
+      var d = cards[i].querySelector('details');
+      if (d) d.open = true;
+      cards[i].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
   }
 
+  /* ---------- map ---------- */
   function pins() {
     marks.forEach(function (m) { m.remove(); });
     marks = [];
     if (!map) return;
+    function mark(dot, lnglat, offset) {
+      var m = new window.maplibregl.Marker({ element: dot, offset: offset || [0, 0] }).setLngLat(lnglat).addTo(map);
+      marks.push(m);
+      return m;
+    }
+    // the whole country: one count per state
+    if (!current && !user && !text) {
+      STATES.forEach(function (s) {
+        var b = el('button', 'dm-count', String(s.k));
+        b.type = 'button';
+        mark(b, [(s.b[0] + s.b[2]) / 2, (s.b[1] + s.b[3]) / 2]);
+        b.setAttribute('aria-label', s.n + ', ' + s.k + ' businesses');
+        b.title = s.n;
+        b.addEventListener('click', function (e) { e.stopPropagation(); choose(s.c); });
+      });
+      return;
+    }
     var taken = {};
     view.forEach(function (r, i) {
       if (!r.base) return;
       var key = r.base.join(), n = taken[key] = (taken[key] || 0) + 1, a = n * 2.4;
       var dot = el('button', 'dm-pin');
       dot.type = 'button';
-      var m = new window.maplibregl.Marker({ element: dot,
-        offset: n > 1 ? [Math.cos(a) * 14, Math.sin(a) * 14] : [0, 0] })
-        .setLngLat([r.base[1], r.base[0]]).addTo(map);
+      var m = mark(dot, [r.base[1], r.base[0]], n > 1 ? [Math.cos(a) * 14, Math.sin(a) * 14] : null);
       dot.setAttribute('aria-label', r.x.n);
       dot.title = r.x.n;
       m.row = i;
       dot.addEventListener('click', function (e) { e.stopPropagation(); select(i, true); });
-      marks.push(m);
     });
   }
 
+  function camera() {
+    if (!map) return;
+    var s = current && stateOf(current);
+    if (user) map.easeTo({ center: [user.ll[1], user.ll[0]], zoom: 8 });
+    else map.fitBounds(s ? [[s.b[0], s.b[1]], [s.b[2], s.b[3]]] : USA, { padding: 24 });
+    outline();
+  }
+
+  /* THE STATE LINE, so the reader can see which state they are looking at. A missing file only
+     means no line. */
+  function outline() {
+    if (!map || !map.getSource) return;
+    var src = map.getSource('state');
+    if (src) src.setData(current ? 'assets/geo/' + current.toLowerCase() + '.json'
+      : { type: 'FeatureCollection', features: [] });
+  }
+
+  /* ---------- drawing ---------- */
+  function group(label) { list.appendChild(el('li', 'dm-group', label)); }
+
   function say(msg) {
+    if (msg) { line.textContent = msg; return; }
+    if (!current && !user && !text) { line.textContent = 'Pick a state on the map, or type your town or ZIP.'; return; }
     var n = view.length + (view.length === 1 ? ' business' : ' businesses');
-    line.textContent = msg || n + (user ? ', nearest to ' + user.label + ' first' : '');
+    var s = current && stateOf(current);
+    line.textContent = n + (user ? ', nearest to ' + user.label + ' first' : s ? ' in ' + s.n : '');
   }
 
   function draw(msg) {
-    shown = PAGE;
-    view = pick(user, kind, text);
-    list.textContent = '';
-    view.forEach(function (r, i) { list.appendChild(card(r, i)); });
-    more.hidden = shown >= view.length;
-    say(msg);
-    pins();
+    var mine = ++seq, codes = scope();
+    line.textContent = 'Loading...';
+    return load(codes).then(function () {
+      if (mine !== seq) return;
+      view = pick(codes, user, kind, text);
+      shown = PAGE;
+      list.textContent = '';
+      cards = [];
+      var near = user && view.length && view[0].serves;
+      view.forEach(function (r, i) {
+        if (near && i === 0) group('Near ' + user.label);
+        if (near && !r.serves && view[i - 1].serves) group('Nearby');
+        cards.push(card(r, i));
+        list.appendChild(cards[i]);
+      });
+      paged();
+      say(msg);
+      pins();
+    });
   }
 
-  function fly() {
-    if (map && user) map.easeTo({ center: [user.ll[1], user.ll[0]], zoom: 8 });
+  function choose(code) {
+    current = code;
+    user = null;
+    text = '';
+    input.value = '';
+    sel.value = code;
+    camera();
+    draw();
+  }
+
+  function named(q) {
+    return pick(scope().length ? scope() : (current ? [current] : []), null, '', q).length > 0;
   }
 
   function search(final) {
-    var got = read(input.value);
-    if (got.other) {
-      // only a finished entry leaves the page; half a word must not
-      if (final) {
-        line.textContent = '"' + got.typed + '" is in ' + got.other.code + '. Opening that directory.';
-        window.location.href = window.RV_LOCATE_URL(got.other, got.zip);
-      }
+    var got = read(input.value, current, named, final);
+    if (got.place) {
+      var mine = ++seq;
+      load(around(got.place.st)).then(function () {
+        if (mine !== seq) return;
+        var u = point(got.place);
+        user = u; text = '';
+        current = got.place.st;
+        sel.value = current;
+        camera();
+        draw(u ? '' : 'We could not place that on the map. Showing the whole state.');
+      });
       return;
     }
-    user = got.user || null;
+    user = null;
     text = got.text;
-    draw(got.unknown && final ? 'We could not place that. Try a town, a 5-digit ZIP or a business name.' : '');
-    fly();
+    camera();
+    draw();
   }
 
+  STATES.forEach(function (s) {
+    var o = el('option', '', s.n);
+    o.value = s.c;
+    sel.appendChild(o);
+  });
+  sel.value = current;
+  sel.addEventListener('change', function () { choose(sel.value); });
   chips.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('button');
     if (!b) return;
@@ -197,15 +378,19 @@
     Array.prototype.forEach.call(chips.children, function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
     draw();
   });
-  input.addEventListener('input', function () { search(false); });
-  input.addEventListener('change', function () { search(true); });
-  input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); search(true); } });
+  var timer = 0;
+  input.addEventListener('input', function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () { search(false); }, 300);
+  });
+  function finish() { clearTimeout(timer); search(true); }
+  input.addEventListener('change', finish);
+  input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); finish(); } });
   more.addEventListener('click', function () {
     var from = shown;
     shown += PAGE;
-    Array.prototype.forEach.call(list.children, function (li, k) { li.hidden = k >= shown; });
-    more.hidden = shown >= view.length;
-    var next = list.children[from] && list.children[from].querySelector('.dm-name');
+    paged();
+    var next = cards[from] && cards[from].querySelector('summary, .dm-name');
     if (next) next.focus();
   });
   var use = $('dm-use');
@@ -213,11 +398,26 @@
     if (!navigator.geolocation) { say('This browser cannot share a location. Type a town or ZIP instead.'); return; }
     say('Asking your device for a location...');
     navigator.geolocation.getCurrentPosition(function (pos) {
-      var ll = [pos.coords.latitude, pos.coords.longitude], t = F.nearestTown(ll);
-      user = { ll: ll, label: t ? F.title(t) : 'you', town: t || '' };
-      text = ''; input.value = '';
-      draw();
-      fly();
+      var ll = [pos.coords.latitude, pos.coords.longitude];
+      // the states whose box holds the point; the nearest known town among them says which one
+      var codes = STATES.filter(function (s) {
+        return ll[1] >= s.b[0] && ll[1] <= s.b[2] && ll[0] >= s.b[1] && ll[0] <= s.b[3];
+      }).map(function (s) { return s.c; });
+      load(codes).then(function () {
+        var best = null;
+        codes.forEach(function (c) {
+          var city = coords(c).city;
+          Object.keys(city).forEach(function (t) {
+            var d = miles(ll, city[t]);
+            if (!best || d < best.d) best = { d: d, st: c, town: t };
+          });
+        });
+        if (!best) { say('We could not place you in the United States. Type a town or ZIP instead.'); return; }
+        user = { st: best.st, ll: ll, town: best.town, label: title(best.town) + ', ' + best.st };
+        current = best.st; sel.value = current; text = ''; input.value = '';
+        camera();
+        draw();
+      });
     }, function () { say('We could not get a location. Type a town or ZIP instead.'); },
     { timeout: 10000, maximumAge: 600000 });
   });
@@ -229,29 +429,28 @@
 
   /* THE MAP IS A GUEST. The list works before it arrives and without it. */
   function noMap() { box.classList.add('dm-nomap'); }
-  /* THE STATE LINE, so the reader can see where this page's listings stop. A missing file only
-     means no line. */
-  function outline() {
-    var ink = window.getComputedStyle(mapEl).getPropertyValue('--tint-ink').trim();
-    map.addSource('state', { type: 'geojson', data: 'assets/geo/' + F.state.toLowerCase() + '.json' });
-    map.addLayer({ id: 'state-line', type: 'line', source: 'state',
-      layout: { 'line-join': 'round' },
-      paint: { 'line-color': ink, 'line-width': 2 } });
-  }
   function startMap() {
     if (!window.maplibregl) return noMap();
+    var s = current && stateOf(current);
     try {
       map = new window.maplibregl.Map({
         container: mapEl, style: 'https://tiles.openfreemap.org/styles/positron',
-        bounds: [[-124.4, 32.6], [-114.2, 42]], fitBoundsOptions: { padding: 24 },
+        bounds: s ? [[s.b[0], s.b[1]], [s.b[2], s.b[3]]] : USA, fitBoundsOptions: { padding: 24 },
         attributionControl: { compact: true },
         cooperativeGestures: !!(window.matchMedia && window.matchMedia('(max-width:840px)').matches),
       });
     } catch (e) { return noMap(); }
     map.addControl(new window.maplibregl.NavigationControl({ showCompass: false }), 'top-right');
-    map.on('load', outline);
+    map.on('load', function () {
+      var ink = window.getComputedStyle(mapEl).getPropertyValue('--tint-ink').trim();
+      map.addSource('state', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+      map.addLayer({ id: 'state-line', type: 'line', source: 'state',
+        layout: { 'line-join': 'round' },
+        paint: { 'line-color': ink, 'line-width': 2 } });
+      outline();
+    });
     pins();
-    fly();
+    if (user) camera();
   }
   if (document.head && document.head.appendChild) {
     var LIB = 'https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.';

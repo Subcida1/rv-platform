@@ -22,6 +22,64 @@
   var body = document.body;
   var ST = (body && body.getAttribute && body.getAttribute('data-state')) || '';
   var STATE_NAME = (body && body.getAttribute && body.getAttribute('data-state-name')) || '';
+  /* ---------- click counting ----------
+     One delegated listener on the document, registered once. The browse rows
+     are static HTML and the finder cards are built later, so delegation is the
+     only shape that covers both without a listener per card (there can be
+     hundreds after "show more").
+
+     Counting must never cost the reader the click. The navigation is NOT
+     prevented and the request is fired in the background with keepalive, so a
+     tel: handoff or a new tab is never delayed or blocked by this. If the
+     request fails, nothing is shown and nothing is retried: a lost count is a
+     lost count, and a spinner over a phone call would be worse than a missing
+     number.
+
+     `data-lk-kind` is what makes this work without guessing from the href.
+     Only tel and site are counted; anything else is ignored here AND refused
+     by the Worker. */
+  function counted(ev) {
+    var el = ev.target;
+    while (el && el !== document.body && !(el.getAttribute && el.getAttribute('data-lk'))) {
+      el = el.parentNode;
+    }
+    if (!el || el === document.body || !el.getAttribute) return;
+    var kind = el.getAttribute('data-lk-kind');
+    if (kind !== 'tel' && kind !== 'site') return;
+    // data-lk is the business NAME (not the key) and data-lk-st is the state
+    // code. The Worker slugs both and builds the key itself, so the client
+    // never supplies a key and a forged attribute cannot write a count onto a
+    // listing that is not the one clicked.
+    var name = el.getAttribute('data-lk');
+    var st = el.getAttribute('data-lk-st');
+    if (!name || !st) return;
+    var url = (window.RV_CONFIG && window.RV_CONFIG.countEndpoint) || '';
+    if (!url) return;
+    try {
+      fetch(url, {
+        method: 'POST',
+        mode: 'cors',
+        keepalive: true,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ st: st, n: name, k: kind }),
+      }).catch(function () { /* a count is not worth an error in the reader's face */ });
+    } catch (e) { /* never break the click */ }
+  }
+  /* Registered defensively, because this file runs under a minimal DOM stub in
+     scripts/test-directory.js whose `document` has getElementById,
+     querySelectorAll, createElement, body and head but NO addEventListener. An
+     unguarded call at parse time threw "document.addEventListener is not a
+     function" and failed the directory-rendering gate on all 50 state pages,
+     which is the harness doing its job: it ran the file and the file broke.
+     The guard is not for the harness, it is for the real world too -- a
+     document without this method means nothing is clickable anyway, so there
+     is nothing to count. */
+  if (document && typeof document.addEventListener === 'function') {
+    document.addEventListener('click', counted, true);
+  }
+  // the directory hub covers every state: it takes the click counting and nothing else
+  if (!ST && document.getElementById('dm')) return;
+
   if (!ST || !STATE_NAME) {
     throw new Error('directory page is missing data-state / data-state-name on <body>');
   }
@@ -61,61 +119,6 @@
 
     function esc(s) {
       return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-    }
-    /* ---------- click counting ----------
-       One delegated listener on the document, registered once. The browse rows
-       are static HTML and the finder cards are built later, so delegation is the
-       only shape that covers both without a listener per card (there can be
-       hundreds after "show more").
-
-       Counting must never cost the reader the click. The navigation is NOT
-       prevented and the request is fired in the background with keepalive, so a
-       tel: handoff or a new tab is never delayed or blocked by this. If the
-       request fails, nothing is shown and nothing is retried: a lost count is a
-       lost count, and a spinner over a phone call would be worse than a missing
-       number.
-
-       `data-lk-kind` is what makes this work without guessing from the href.
-       Only tel and site are counted; anything else is ignored here AND refused
-       by the Worker. */
-    function counted(ev) {
-      var el = ev.target;
-      while (el && el !== document.body && !(el.getAttribute && el.getAttribute('data-lk'))) {
-        el = el.parentNode;
-      }
-      if (!el || el === document.body || !el.getAttribute) return;
-      var kind = el.getAttribute('data-lk-kind');
-      if (kind !== 'tel' && kind !== 'site') return;
-      // data-lk is the business NAME (not the key) and data-lk-st is the state
-      // code. The Worker slugs both and builds the key itself, so the client
-      // never supplies a key and a forged attribute cannot write a count onto a
-      // listing that is not the one clicked.
-      var name = el.getAttribute('data-lk');
-      var st = el.getAttribute('data-lk-st');
-      if (!name || !st) return;
-      var url = (window.RV_CONFIG && window.RV_CONFIG.countEndpoint) || '';
-      if (!url) return;
-      try {
-        fetch(url, {
-          method: 'POST',
-          mode: 'cors',
-          keepalive: true,
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ st: st, n: name, k: kind }),
-        }).catch(function () { /* a count is not worth an error in the reader's face */ });
-      } catch (e) { /* never break the click */ }
-    }
-    /* Registered defensively, because this file runs under a minimal DOM stub in
-       scripts/test-directory.js whose `document` has getElementById,
-       querySelectorAll, createElement, body and head but NO addEventListener. An
-       unguarded call at parse time threw "document.addEventListener is not a
-       function" and failed the directory-rendering gate on all 50 state pages,
-       which is the harness doing its job: it ran the file and the file broke.
-       The guard is not for the harness, it is for the real world too -- a
-       document without this method means nothing is clickable anyway, so there
-       is nothing to count. */
-    if (document && typeof document.addEventListener === 'function') {
-      document.addEventListener('click', counted, true);
     }
     function title(s) {
       return String(s).replace(/\b[a-z]/g, function (c) { return c.toUpperCase(); });

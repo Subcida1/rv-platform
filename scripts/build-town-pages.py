@@ -565,6 +565,8 @@ def main():
         # thing this file is trying not to be. So the back-to-top href is neutralised to the
         # bare "#top" site.js authors, and build-shell.mjs fills in the real prefix for each
         # page exactly as it does on every other page on the site.
+        # the state page's map section is the state page's alone
+        tpl = re.sub(r"<!-- DM:START -->.*?<!-- DM:END -->\n?", "", tpl, flags=re.S)
         tpl = re.sub(r'(class="to-top" href=")[^"]*(")', r'\g<1>#top\g<2>', tpl, count=1)
         templates[slug] = tpl
         return tpl
