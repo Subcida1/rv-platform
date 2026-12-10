@@ -46,5 +46,16 @@ ok(M.pick(null, '', 'boondock').some(r => r.x.n === 'Boondock RV'), 'and finds t
 ok(M.read('').user === undefined && M.read('').text === '', 'empty clears');
 ok(D.every(x => !('evidence' in x)), 'provenance quotes do not ship');
 ok(D.some(x => /^[A-Z][a-z]{2} 20\d\d$/.test(x.seen || '')), 'the month a record was checked ships');
+const geo = fs.existsSync(path.join(ROOT, 'assets/geo/ca.json')) && JSON.parse(read('assets/geo/ca.json'));
+ok(!!geo && geo.type === 'MultiLineString', 'the state line file exists');
+if (geo) {
+  const pts = geo.coordinates.flat();
+  const lon = pts.map(p => p[0]), lat = pts.map(p => p[1]);
+  ok(Math.abs(Math.min(...lon) + 124.41) < 0.05 && Math.abs(Math.max(...lon) + 114.13) < 0.05 &&
+     Math.abs(Math.min(...lat) - 32.53) < 0.05 && Math.abs(Math.max(...lat) - 42.01) < 0.05, 'and spans California');
+  ok(geo.coordinates.every(r => String(r[0]) === String(r[r.length - 1])), 'every ring closes');
+  ok(read('assets/geo/ca.json').length < 80000, 'small enough to send to a phone');
+}
+ok(read('assets/js/dirmap.js').includes('assets/geo/'), 'the map loads it');
 if (bad) { console.log(bad + ' check(s) failed'); process.exit(1); }
 console.log('dirmap: all checks passed');

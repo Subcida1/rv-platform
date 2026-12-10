@@ -229,6 +229,15 @@
 
   /* THE MAP IS A GUEST. The list works before it arrives and without it. */
   function noMap() { box.classList.add('dm-nomap'); }
+  /* THE STATE LINE, so the reader can see where this page's listings stop. A missing file only
+     means no line. */
+  function outline() {
+    var ink = window.getComputedStyle(mapEl).getPropertyValue('--tint-ink').trim();
+    map.addSource('state', { type: 'geojson', data: 'assets/geo/' + F.state.toLowerCase() + '.json' });
+    map.addLayer({ id: 'state-line', type: 'line', source: 'state',
+      layout: { 'line-join': 'round' },
+      paint: { 'line-color': ink, 'line-width': 2 } });
+  }
   function startMap() {
     if (!window.maplibregl) return noMap();
     try {
@@ -240,6 +249,7 @@
       });
     } catch (e) { return noMap(); }
     map.addControl(new window.maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+    map.on('load', outline);
     pins();
     fly();
   }

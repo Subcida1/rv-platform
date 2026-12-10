@@ -5436,7 +5436,7 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .dm-more[hidden],.dm-card[hidden]{display:none}
 .dm-foot{margin-top:16px;font-size:var(--fs-sm);color:var(--text-2)}
 .dm-pin{width:18px;height:18px;padding:0;border-radius:50%;border:3px solid var(--surface);background:var(--tint-ink);box-shadow:0 1px 4px var(--glow);cursor:pointer}
-.dm-pin.on{width:28px;height:28px;background:var(--b1);z-index:2}
+.dm-pin.on{width:28px;height:28px;background:var(--gold);box-shadow:0 0 0 2px var(--gold-deep),0 1px 4px var(--glow);z-index:2}
 @media(max-width:840px){
   .dm-live{display:flex;flex-direction:column;height:auto;min-height:0}
   .dm-live .dm-map{order:-1;height:36vh;min-height:220px;position:sticky;top:68px;z-index:5}
