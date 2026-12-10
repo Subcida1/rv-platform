@@ -1,4 +1,5 @@
-/* OriginRV . the phone app layout for /tools/ (T, 2026-12-09: "feel like some web app").
+/* OriginRV . the tool switcher along the bottom of every tool page (T, 2026-12-09: "the selector is
+   always visible"), and the phone app layout for /tools/ (T, 2026-12-09: "feel like some web app").
    Phones only, and only on top of the finished page: the cards, forms and article stay in the HTML
    for search engines, desktop and readers without script. Styles: assets/css/app.css, every rule of
    which is gated on html.app, the class this file sets. Loaded at the end of <main>, not deferred,
@@ -7,11 +8,6 @@
   'use strict';
   var phone = window.matchMedia('(max-width: 600px)');
   var body = document.body;
-  if (!phone.matches) {
-    // A window narrowed or a tablet rotated into phone width gets the app on reload.
-    if (phone.addEventListener) phone.addEventListener('change', function (e) { if (e.matches) location.reload(); });
-    return;
-  }
 
   // slug, group, name, the question it answers, icon
   var TOOLS = [
@@ -46,6 +42,35 @@
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
   function icon(n) { return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/img/icons/sprite.svg#ic-' + n + '"/></svg>'; }
 
+  if (tool) switcher();
+  if (!phone.matches) {
+    // A window narrowed or a tablet rotated into phone width gets the app on reload.
+    if (phone.addEventListener) phone.addEventListener('change', function (e) { if (e.matches) location.reload(); });
+    return;
+  }
+
+  /* ---------------- every tool, one tap away, at every width ---------------- */
+  function switcher() {
+    var dock = el('<nav class="app-dock" aria-label="Switch tool">' +
+      '<button type="button" class="app-dock-step" data-step="-1" aria-label="Scroll tools back">&lsaquo;</button>' +
+      '<div class="app-dock-track"><a href="/tools/"><i>' + icon('gears') + '</i>All tools</a>' + TOOLS.map(function (t) {
+        return '<a href="/tools/' + t[0] + '"' + (t[0] === slug ? ' aria-current="page"' : '') + '><i>' + icon(t[4]) + '</i>' + t[2] + '</a>';
+      }).join('') + '</div>' +
+      '<button type="button" class="app-dock-step" data-step="1" aria-label="Scroll tools forward">&rsaquo;</button></nav>');
+    document.documentElement.classList.add('has-dock');
+    body.appendChild(dock);
+    var track = $('.app-dock-track', dock);
+    // The current tool sits in the middle, so its neighbours are the next tap either way.
+    var on = $('[aria-current]', track);
+    function center() { track.scrollLeft = on.offsetLeft - (track.clientWidth - on.offsetWidth) / 2; }
+    center();
+    window.addEventListener('load', center);
+    dock.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (b) track.scrollBy({ left: b.getAttribute('data-step') * track.clientWidth * 0.7, behavior: 'smooth' });
+    });
+  }
+
   var profile = null;
   try { profile = JSON.parse(localStorage.getItem('orv-my-rv')); } catch (e) {}
   var rv = { ah: (profile && profile.ah) || '100', chem: (profile && profile.chem) || 'lifepo4', hook: (profile && profile.hook) || '30' };
@@ -65,7 +90,8 @@
   var tabbar = el('<nav class="app-tabs" aria-label="App">' + tabs.map(function (t) {
     return '<a href="' + t[0] + '" data-tab="' + t[3] + '"><i>' + icon(t[2]) + '</i>' + t[1] + '</a>';
   }).join('') + '</nav>');
-  body.appendChild(tabbar);
+  // On a tool the switcher takes the bottom of the screen; the tabs belong to the tools home.
+  if (!tool) body.appendChild(tabbar);
   function setTab(name) {
     $$('a', tabbar).forEach(function (a) {
       if (a.getAttribute('data-tab') === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');

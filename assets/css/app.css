@@ -1,6 +1,24 @@
 /* OriginRV . phone app layout for /tools/. Every rule is gated on html.app (set by assets/js/app.js
    on phones only), so nothing here reaches desktop, print, or a page without script. Colours are the
    style.css tokens, so night mode follows the site's own switch. */
+/* ---- the tool switcher, every width. The track is position:relative so the script can center the
+   current tool in it. ---- */
+html.has-dock body{padding-bottom:calc(82px + env(safe-area-inset-bottom))}
+html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;display:flex;align-items:center;gap:4px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--border-2)}
+.app-dock-track{position:relative;flex:1;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;overscroll-behavior:contain}
+.app-dock-track::-webkit-scrollbar{display:none}
+.app-dock-track a{flex:0 0 84px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:2px;border-radius:12px;color:var(--text-2);font-size:var(--fs-xs);line-height:1.2;text-align:center;text-decoration:none}
+.app-dock-track a:first-child{margin-left:auto}
+.app-dock-track a:last-child{margin-right:auto}
+.app-dock-track i{display:grid;place-items:center;width:52px;height:30px;border-radius:16px}
+.app-dock-track svg{width:22px;height:22px;fill:none;stroke:currentColor}
+.app-dock-track a:hover i{background:var(--bg-3)}
+.app-dock-track a[aria-current]{color:var(--link-strong);font-weight:700}
+.app-dock-track a[aria-current] i{background:var(--tint-bg)}
+.app-dock-step{flex:none;width:36px;height:48px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--text);font-size:var(--fs-xl);cursor:pointer}
+@media screen and (max-width:600px){.app-dock-step{display:none}}
+@media print{.app-dock{display:none}}
+
 @media screen and (max-width:600px){
   /* Page changes slide in place of a white flash, where the browser supports it. */
   @view-transition{navigation:auto}
