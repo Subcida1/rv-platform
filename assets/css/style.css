@@ -5572,6 +5572,14 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
   .guide-grid .guide-card:has(.shelf-photo){height:auto}  /* stretch, so a two-line title does not leave its neighbours short */
 }
 
+/* Manual tiles pad their children, so the photo slot takes the side margins out of its width,
+   and under 640px a photo tile stays a column instead of the icon row. */
+.guide-grid>.guide-card.man-tile .guide-ic:has(.shelf-photo){position:relative;width:auto;height:auto;aspect-ratio:4/3;overflow:hidden}
+@media (max-width: 640px){
+  .guide-grid>.guide-card.man-tile:has(.shelf-photo){flex-direction:column;align-items:stretch}
+  .guide-grid>.guide-card.man-tile:has(.shelf-photo) .guide-body{padding:0 16px 16px}
+}
+
 
 /* ---------- the claim card's two intents, photos, and a listing photo ----------
    2026-11-27. "My business is already listed" and "Add my business" share one form;

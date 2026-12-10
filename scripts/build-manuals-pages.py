@@ -78,40 +78,30 @@ SYSTEM_ICON = {
     "chassis-and-drivetrain": "gears",
 }
 SPRITE = "assets/img/icons/sprite.svg"
-# A card's photograph, in the same 1:1 slot the icon sits in. Relative on purpose: every page
-# carries <base href="/"> and verify.py's photo-credit check only reads src="assets/img/...",
-# so an absolute /assets/... path would render identically and hide from the gate.
-#
-# OFF (2026-11-20, T): the card photographs are reverted to line icons. The slots were mixed --
-# 30 slots carried a photo and the rest kept an icon, so one grid showed two visual languages.
-# T called it, the whole hub goes back to the icon family it had before the 2026-11-15 photo
-# pass, and card_photo() below is kept so the images can be switched back on in one place.
-# Flip this to True and re-run to restore the photographs.
-USE_CARD_PHOTOS = False
-SLOT_PHOTO = '<img class="slot-photo" src="%s" alt="" loading="lazy">'
-
-
 def icon(name, cls="ic"):
     return '<svg class="%s" aria-hidden="true"><use href="%s#ic-%s"/></svg>' % (cls, SPRITE, name)
 
 
-def card_photo(slug):
-    """The card photograph for a system tile, from the card imagery pass.
-
-    _data/card-images.json is the pass's single source of truth: one row per card
-    slot carrying the image, its licence and who to credit. The tile's 1:1 slot
-    already exists and the pairs, "one subject is not two pictures", so a photo is
-    an <img class="slot-photo"> in that same slot and the tile geometry does not
-    move. A system with no honest photograph keeps its icon: the chassis tile's
-    only candidate is the tire sidewall, which the tires card already uses.
-    """
-    path = ROOT / "_data" / "card-images.json"
-    if not USE_CARD_PHOTOS or not path.exists():
-        return None
-    for row in json.loads(path.read_text(encoding="utf-8")):
-        if row.get("page") == "manuals/index.html" and row.get("href", "").endswith("/" + slug):
-            return row.get("img")
-    return None
+# Photo shelf tiles (2026-12-09, T approved every picture): photo on top, title and text below,
+# the same slot and classes as the home page shelves. All eight systems or none, so photos and
+# line icons never sit side by side. The coupler and sewer hose are the home page's own files.
+SHELF_PHOTO = {
+    "power-and-electrical": "shelf-power-center",
+    "water-and-plumbing": "shelf-under-sink",
+    "heating-and-cooling": "shelf-thermostat-cool",
+    "kitchen-and-appliances": "shelf-van-kitchen",
+    "exterior-and-body": "shelf-airstream-window",
+    "towing-and-running-gear": "shelf-coupler",
+    "sanitation-and-tanks": "shelf-sewer-hose",
+    "chassis-and-drivetrain": "shelf-axles",
+}
+SHELF_IMG = ('<img class="shelf-photo" src="assets/img/shelf/%s.jpg" alt="" '
+             'width="4" height="3" loading="lazy">')
+SHELF_CREDITS = (
+    '<p class="shelf-credits">Photo credits, each cropped: kitchen by '
+    '<a href="https://unsplash.com/photos/LOahyuzzeK4">Leo_Visions</a> and exterior by '
+    '<a href="https://unsplash.com/photos/ZrEdxOAkWx0">Katie Mont</a>, '
+    '<a href="https://unsplash.com/license">Unsplash License</a>.</p>')
 
 
 # How many maker names a tile shows before it says "and N more". Three fits two lines at this
@@ -557,8 +547,7 @@ def hub(rows, oem_count, model_count=0):
             <div class="man-tile-makers">%s</div>
             <div class="guide-go">Open &#8594;</div>
           </div>
-        </a>""" % (slug, (SLOT_PHOTO % card_photo(slug)) if card_photo(slug)
-                    else icon(SYSTEM_ICON.get(slug, "wrench")),
+        </a>""" % (slug, SHELF_IMG % SHELF_PHOTO[slug] + icon(SYSTEM_ICON.get(slug, "wrench")),
                     esc(title), esc(BLURB[slug]), n, b, esc(shown)))
 
     collection = {
@@ -650,6 +639,7 @@ def hub(rows, oem_count, model_count=0):
       <div class="guide-grid man-grid">
 %s
       </div>
+      %s
     </div>
   </div>
 
@@ -709,7 +699,7 @@ def hub(rows, oem_count, model_count=0):
       </div>
     </div>
   </div>
-""" % (len(rows), n_brands, model_count, "\n".join(tiles), oem_count)
+""" % (len(rows), n_brands, model_count, "\n".join(tiles), SHELF_CREDITS, oem_count)
 
     # NO BREADCRUMBLIST HERE. build-shell.mjs emits the page's crumbs block, and that block
     # carries its own BreadcrumbList matching the trail a reader sees. This generator emitted a

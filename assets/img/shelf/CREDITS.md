@@ -1,6 +1,6 @@
-# Home page shelf photographs
+# Card shelf photographs
 
-4:3 crops for the phone card shelves on the homepage, approved 2026-12-09.
+4:3 crops for the card shelves on the homepage and the manuals hub, approved 2026-12-09.
 
 ## shelf-furnace
 The site owner's own photograph, so no credit line. Cropped 4:3, metadata removed.
@@ -115,3 +115,25 @@ Cropped 4:3 and the license plate blurred; this version carries the same licence
 
 ## shelf-propane
 The site owner's own photograph, so no credit line. Cropped 4:3, metadata removed.
+
+## shelf-power-center
+The site owner's own photograph, so no credit line. Cropped 4:3, metadata removed.
+
+## shelf-under-sink
+The site owner's own photograph, so no credit line. Cropped 4:3, metadata removed.
+
+## shelf-thermostat-cool
+The site owner's own photograph, so no credit line. Cropped 4:3, metadata removed.
+
+## shelf-axles
+The site owner's own photograph, so no credit line. Cropped 4:3, metadata removed.
+
+## shelf-van-kitchen
+Source: Leo_Visions on Unsplash, https://unsplash.com/photos/LOahyuzzeK4.
+Licence: Unsplash License, https://unsplash.com/license
+Cropped 4:3.
+
+## shelf-airstream-window
+Source: Katie Mont on Unsplash, https://unsplash.com/photos/ZrEdxOAkWx0.
+Licence: Unsplash License, https://unsplash.com/license
+Cropped 4:3.
