@@ -105,5 +105,12 @@ rateButtons[1].fire('click');           // 7.68
 check('use-rate button fills the APR field', elements['l-rate'].value === '7.68');
 check('use-rate button recomputes the result', elements['l-result'].innerHTML.indexOf('7.68') !== -1);
 
+// an entry the tool cannot use is named, not ignored
+[['l-price', '-100', 'RV price has to be'], ['l-down', 'abc', 'Down payment has to be'], ['l-rate', '-2', 'APR has to be']].forEach(c => {
+  elements['l-price'].value = '40000'; elements['l-down'].value = ''; elements['l-rate'].value = '7';
+  elements[c[0]].value = c[1]; elements[c[0]].fire('input');
+  check('bad entry named: ' + c[0], elements['l-result'].innerHTML.indexOf(c[2]) !== -1);
+});
+
 console.log(`rv-loan test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

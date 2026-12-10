@@ -277,7 +277,12 @@
        host.innerHTML = '<div class="w-idle">Enter your own miles per gallon, or pick your RV type, ' +
          'so there is a figure to price the trip with.</div>';
      } else {
-       /* Name whichever of the two is absent. */
+       /* A typed entry that cannot be used is named; otherwise name what is absent. */
+       var bad = '';
+       var typed = function (id) { var el = $(id); return !!el && String(el.value || '').trim() !== ''; };
+       if (typed('f-distance') && !(miles > 0)) bad = 'Total miles has to be a number above zero.';
+       else if (typed('f-price') && !(price > 0)) bad = 'Fuel price has to be a number above zero.';
+       if (bad) { host.innerHTML = '<div class="w-idle">' + bad + '</div>'; return; }
        var need = [];
        if (!(miles > 0)) need.push('the miles');
        if (!(price > 0)) need.push('the fuel price');

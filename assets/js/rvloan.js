@@ -47,6 +47,15 @@
    var termEl = $('l-term');
    var months = termEl ? parseInt(termEl.value, 10) : 60;
 
+   // A typed entry the tool cannot use is named, never ignored in silence.
+   var typed = function (id) { var el = $(id); return !!el && String(el.value || '').trim() !== ''; };
+   var downNum = num('l-down');
+   var bad = '';
+   if (typed('l-price') && !(price > 0)) bad = 'RV price has to be a number above zero.';
+   else if (typed('l-down') && !(downNum !== null && downNum >= 0)) bad = 'Down payment has to be a number, zero or higher.';
+   else if (typed('l-rate') && !(apr !== null && apr >= 0)) bad = 'APR has to be a number, zero or higher.';
+   if (bad) { host.innerHTML = '<div class="w-idle">' + bad + '</div>'; return; }
+
    if (price === null || price <= 0 || apr === null || apr < 0) {
      host.innerHTML = '<div class="w-idle">Enter the price and a rate, and the payment appears here.<br>' +
        '<span>Everything recomputes as you type. Nothing here is a loan offer.</span></div>';
@@ -72,8 +81,8 @@
    var mLo = payment(principal, loRate, months);
    var mHi = payment(principal, hiRate, months);
    var rangeLine = '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>If your rate differs</b>' +
-     '<span>illustration only: the same loan at ' + fmt(loRate, 1) + '% pays ' + money2(mLo) + ' and at ' + fmt(hiRate, 1) + '% pays ' + money2(mHi) + ' a month. This shows how much the rate moves the payment, not what you will be offered.</span></div>' +
-     '<div class="v-val">' + money2(mHi - mLo) + '</div></div>';
+     '<span>illustration only: the monthly payment for the same loan from ' + fmt(loRate, 1) + '% to ' + fmt(hiRate, 1) + '% APR. This shows how much the rate moves the payment, not what you will be offered.</span></div>' +
+     '<div class="v-val">' + money(mLo) + ' to ' + money(mHi) + '</div></div>';
 
    var rows = '';
    rows += '<div class="w-total"><span>Monthly payment</span><b>' + money2(m) + '</b>' +

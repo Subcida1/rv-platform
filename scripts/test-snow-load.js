@@ -167,5 +167,8 @@ check('and it shows no load', !/lb\/ft/.test(L.html));
   check('a negative depth gives no load', n.valid === false && n.load === 0);
 }
 
+check('a typed non-number depth is named', load({ depth: 'abc' }).html.indexOf('Snow depth has to be a number') !== -1);
+check('an empty depth keeps the prompt', load({ depth: '' }).html.indexOf('Enter how deep') !== -1);
+
 console.log('\n' + (failed ? failed + ' failure(s)' : 'snow load calculator: all checks passed'));
 process.exit(failed ? 1 : 0);

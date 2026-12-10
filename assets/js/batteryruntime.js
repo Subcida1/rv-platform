@@ -377,7 +377,11 @@ function update() {
    if (bdTag) bdTag.hidden = !usingBuilder;
 
    if (ah === null || ah <= 0 || (!usingBuilder && (watts === null || watts <= 0))) {
-     host.innerHTML = '<div class="w-idle">Enter the amp-hours on the battery label and the watts you draw, and the runtime appears here.<br>' +
+     var typed = function (id) { var el = $(id); return !!el && String(el.value || '').trim() !== ''; };
+     var bad = '';
+     if (typed('b-ah') && !(ah > 0)) bad = 'Amp-hours has to be a number above zero.';
+     else if (!usingBuilder && typed('b-watts') && !(watts > 0)) bad = 'Watts has to be a number above zero.';
+     host.innerHTML = bad ? '<div class="w-idle">' + bad + '</div>' : '<div class="w-idle">Enter the amp-hours on the battery label and the watts you draw, and the runtime appears here.<br>' +
        '<span>Everything recomputes as you type. No button.</span></div>';
      var liveIdle = $('b-bank-live');
      if (liveIdle) liveIdle.innerHTML = '';

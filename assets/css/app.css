@@ -1,0 +1,116 @@
+/* OriginRV . phone app layout for /tools/. Every rule is gated on html.app (set by assets/js/app.js
+   on phones only), so nothing here reaches desktop, print, or a page without script. Colours are the
+   style.css tokens, so night mode follows the site's own switch. */
+@media screen and (max-width:600px){
+  /* Page changes slide in place of a white flash, where the browser supports it. */
+  @view-transition{navigation:auto}
+
+  html.app body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+  html.app #site-nav,
+  html.app .app-gone{display:none}
+  html.app a,html.app button{-webkit-tap-highlight-color:transparent}
+
+  /* ---- title bar ---- */
+  html.app .app-bar{position:sticky;top:0;z-index:300;display:grid;grid-template-columns:84px 1fr 84px;align-items:center;min-height:56px;padding:env(safe-area-inset-top) 6px 0;background:var(--surface);border-bottom:1px solid var(--border)}
+  html.app .app-title{text-align:left;justify-self:center;font-weight:700;color:var(--text);white-space:nowrap}
+  html.app .app-back,
+  html.app .app-share{display:inline-flex;align-items:center;min-height:48px;border:0;background:none;color:var(--link-strong);font:inherit;font-weight:600}
+  html.app .app-share{justify-self:end;padding:0 10px}
+  html.app .app-back svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+  /* ---- bottom navigation ---- */
+  html.app .app-tabs{position:fixed;left:0;right:0;bottom:0;z-index:300;display:flex;padding:6px 0 calc(6px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--border)}
+  html.app .app-tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:52px;font-size:var(--fs-xs);color:var(--text-2);text-decoration:none}
+  html.app .app-tabs i{display:grid;place-items:center;width:60px;height:30px;border-radius:16px}
+  html.app .app-tabs svg{width:22px;height:22px;fill:none;stroke:currentColor}
+  html.app .app-tabs a[aria-current]{color:var(--link-strong);font-weight:700}
+  html.app .app-tabs a[aria-current] i{background:var(--tint-bg)}
+
+  html.app .app-toast{position:fixed;left:50%;bottom:92px;z-index:400;transform:translateX(-50%);max-width:92vw;padding:10px 16px;border-radius:20px;background:var(--text);color:var(--surface);font-size:var(--fs-sm);opacity:0;pointer-events:none;transition:opacity .2s}
+  html.app .app-toast.on{opacity:1}
+
+  /* ---- a tool: the title bar names it, so the page heading and breadcrumb strip step aside.
+     The heading stays in the page for screen readers. ---- */
+  html.app body.tool-page .wrap.page-intro{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  html.app body.tool-page main .sec.pad-30{padding-top:12px}
+  html.app body.tool-page main .wc-form input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+  html.app body.tool-page main .wc-form select{min-height:52px;font-size:var(--fs-base);border-radius:14px}
+  html.app body.tool-page main .seg-opt{min-height:48px}
+  html.app body.tool-page main .waste-grid{display:block}
+  html.app body.tool-page main .waste-box{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:center;gap:12px;min-height:56px;margin:0;padding:8px 0;border:0;border-bottom:1px solid var(--border);border-radius:0;background:none}
+  html.app body.tool-page main .waste-box input{appearance:none;-webkit-appearance:none;flex:none;width:50px;height:30px;margin:0;border-radius:16px;background:var(--border-2) radial-gradient(circle closest-side,var(--text-inv) 82%,transparent 85%) 2px 50%/26px 26px no-repeat;transition:background-position .2s,background-color .2s}
+  html.app body.tool-page main .waste-box input:checked{background-color:var(--brand);background-position:22px 50%}
+  html.app body.tool-page main .app-clamp{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+  html.app .app-more{display:block;width:100%;text-align:left;min-height:36px;padding:0;border:0;background:none;color:var(--link-strong);font:inherit;font-size:var(--fs-sm);font-weight:600}
+  html.app .app-peek{position:fixed;left:12px;right:12px;top:calc(62px + env(safe-area-inset-top));z-index:290;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:8px 16px;border:1px solid var(--tint-edge);border-radius:18px;background:var(--surface);color:var(--text-2);font:inherit;font-size:var(--fs-sm);box-shadow:var(--sh-md,0 8px 24px -12px rgba(0,0,0,.4))}
+  html.app .app-peek[hidden]{display:none}
+  html.app .app-peek b{color:var(--text);font-size:var(--fs-xl);font-variant-numeric:tabular-nums;white-space:nowrap}
+  html.app .app-peek.bad{border-color:var(--danger);background:var(--danger-bg)}
+  html.app .app-peek.bad b{color:var(--danger)}
+
+  /* ---- tools home: replaces the card grid, which stays in the page ---- */
+  html.app main > .app-home ~ .page-intro,
+  html.app main > .app-home ~ .sec{display:none}
+  html.app .app-home[hidden],html.app .app-myrv[hidden],html.app .app-home [hidden]{display:none}
+  html.app .app-top{display:flex;align-items:center;padding:calc(14px + env(safe-area-inset-top)) 20px 0}
+  html.app .app-brand{display:flex;align-items:center;gap:8px;color:var(--text);font-weight:800;font-size:var(--fs-lg);text-decoration:none}
+  html.app .app-brand img{border-radius:8px}
+  html.app .app-hello{margin:0;padding:18px 20px 8px;max-width:16ch;font-size:var(--fs-2xl);line-height:1.15;letter-spacing:-.02em}
+  html.app .app-searchwrap{position:sticky;top:0;z-index:250;padding:calc(8px + env(safe-area-inset-top)) 16px 8px;background:var(--bg)}
+  html.app .app-search{display:flex;align-items:center;gap:10px;height:54px;padding:0 18px;border-radius:28px;background:var(--surface);box-shadow:var(--sh-md,0 6px 18px -10px rgba(0,0,0,.3))}
+  html.app .app-search svg{flex:none;width:21px;height:21px;fill:none;stroke:var(--text-2);stroke-width:2;stroke-linecap:round}
+  html.app .app-search input{flex:1;min-width:0;height:100%;border:0;outline:0;background:none;color:var(--text);font:inherit;font-size:var(--fs-base);box-shadow:none}
+  html.app .app-search:focus-within{box-shadow:0 0 0 2px var(--brand)}
+  html.app .app-h{margin:0;padding:26px 20px 12px;font-size:var(--fs-xl);letter-spacing:-.015em}
+  html.app .app-mine-card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:336px;margin:8px 16px 0;overflow:hidden;border-radius:28px;background:var(--asphalt)}
+  html.app .app-mine-card > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+  html.app .app-mine-card-in{position:relative;padding:70px 12px 12px;background:var(--app-shade);color:white}
+  html.app .app-mine-card h3{margin:0;padding:0 6px;color:white;font-size:var(--fs-xl)}
+  html.app .app-mine-card p{margin:0;padding:0 6px;color:white;font-size:var(--fs-sm);opacity:.88}
+  html.app .app-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+  html.app .app-stats a{padding:11px 14px;border-radius:18px;background:color-mix(in srgb,white 17%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:white;text-decoration:none}
+  html.app .app-stats b{display:block;font-size:var(--fs-2xl);font-variant-numeric:tabular-nums}
+  html.app .app-stats span{display:block;font-size:var(--fs-xs);line-height:1.3}
+  html.app .app-rail{display:flex;gap:12px;overflow-x:auto;padding:0 16px 6px;scroll-snap-type:x mandatory;scroll-padding:0 16px;scrollbar-width:none}
+  html.app .app-tile{flex:0 0 168px;overflow:hidden;scroll-snap-align:start;border-radius:22px;background:var(--surface);color:var(--text);text-decoration:none;box-shadow:var(--sh-sm,0 1px 3px rgba(0,0,0,.1))}
+  html.app .app-tile img{display:block;width:100%;height:128px;object-fit:cover}
+  html.app .app-tile > span{display:block;padding:11px 13px 14px}
+  html.app .app-tile b,html.app .app-list b{display:block;line-height:1.25}
+  html.app .app-tile small,html.app .app-list small{display:block;margin-top:3px;color:var(--text-2);font-size:var(--fs-xs);line-height:1.35}
+  html.app .app-season{display:grid;grid-template-columns:1fr 120px;margin:20px 16px 0;overflow:hidden;border-radius:24px;background:var(--asphalt);color:white;text-decoration:none}
+  html.app .app-season > span{padding:18px}
+  html.app .app-season b{display:block;font-size:var(--fs-lg)}
+  html.app .app-season small{display:block;margin:6px 0 12px;font-size:var(--fs-sm);opacity:.85}
+  html.app .app-season em{display:inline-block;padding:8px 14px;border-radius:20px;background:white;color:var(--asphalt);font-style:normal;font-weight:700;font-size:var(--fs-sm)}
+  html.app .app-season img{width:100%;height:100%;object-fit:cover}
+  html.app .app-chips{display:flex;gap:8px;overflow-x:auto;padding:0 16px 12px;scrollbar-width:none}
+  html.app .app-chips button{flex:none;min-height:40px;padding:0 15px;border:1px solid var(--border-2);border-radius:12px;background:var(--surface);color:var(--text);font:inherit;font-size:var(--fs-sm);font-weight:600}
+  html.app .app-chips button[aria-pressed="true"]{border-color:var(--brand);background:var(--tint-bg);color:var(--tint-ink)}
+  html.app .app-list{margin:0 16px 24px;padding:0;overflow:hidden;list-style:none;border-radius:22px;background:var(--surface)}
+  html.app .app-list li{margin:0}
+  html.app .app-list a{display:flex;align-items:center;gap:14px;min-height:68px;padding:10px 14px;color:var(--text);text-decoration:none}
+  html.app .app-list a:active{background:var(--tint-bg)}
+  html.app .app-list i{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--tint-bg);color:var(--tint-ink)}
+  html.app .app-list .app-ic-power{background:var(--warn-bg);color:var(--warn)}
+  html.app .app-list .app-ic-part{background:color-mix(in srgb,var(--indigo) 14%,transparent);color:var(--indigo)}
+  html.app .app-list svg{width:23px;height:23px;fill:none;stroke:currentColor}
+  html.app .app-none{padding:20px;color:var(--text-2)}
+
+  /* ---- My RV ---- */
+  html.app .app-myrv{padding:calc(18px + env(safe-area-inset-top)) 16px 40px}
+  html.app .app-myrv h2{margin:0 4px 4px;font-size:var(--fs-2xl)}
+  html.app .app-myrv p{margin:0 4px;color:var(--text-2)}
+  html.app .app-myrv h3{margin:24px 4px 8px;font-size:var(--fs-base)}
+  html.app .app-seg{display:flex;gap:4px;padding:4px;border-radius:14px;background:var(--bg-3)}
+  html.app .app-seg button{flex:1;min-height:44px;border:0;border-radius:11px;background:none;color:var(--text);font:inherit;font-size:var(--fs-sm);font-weight:600}
+  html.app .app-seg button[aria-pressed="true"]{background:var(--surface);box-shadow:0 0 0 2px var(--brand)}
+  html.app .app-field{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;padding:4px 16px;border-radius:14px;background:var(--surface)}
+  html.app .app-field input{width:50%;min-height:48px;border:0;background:none;color:var(--text);font:inherit;font-size:var(--fs-lg);text-align:right;box-shadow:none}
+  html.app .app-save{width:100%;min-height:52px;margin-top:24px;border:0;border-radius:26px;background:var(--brand);color:var(--text-inv);font:inherit;font-weight:700}
+
+  :root{--app-shade:linear-gradient(180deg,transparent,color-mix(in srgb,var(--asphalt) 78%,transparent) 34%,var(--asphalt))}
+}
+@media (prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  html.app *{transition:none!important}
+}

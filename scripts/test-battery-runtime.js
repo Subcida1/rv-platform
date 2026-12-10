@@ -186,6 +186,13 @@ elements['b-ah'].value = '';
 elements['b-ah'].fire('input');
 check('live echo line is cleared when idle', elements['b-bank-live'].innerHTML === '');
 
+// a typed entry the tool cannot use is named, not ignored
+elements['b-ah'].value = '-5';
+elements['b-ah'].fire('input');
+check('negative amp-hours is named', elements['b-result'].innerHTML.indexOf('Amp-hours has to be') !== -1);
+elements['b-ah'].value = '';
+elements['b-ah'].fire('input');
+
 /* THE CHEMISTRY SEGMENTED CONTROL. Clicking a segment sets the hidden input and re-renders, so the
    reader's pick is what the math reads. Exercised through the group's own click listener. */
 elements['b-chem'].value = 'unsure';

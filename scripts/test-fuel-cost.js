@@ -331,5 +331,8 @@ check('page names the quarter tank reserve', page.indexOf('quarter tank as the r
 check('page does not claim a 15 percent cushion', page.indexOf('15 percent') === -1);
 check('page states the estimate caveat', page.indexOf('it covers driving fuel only') !== -1);
 
+check('a typed non-number distance is named', render('abc', '3.89', '10', '', '').indexOf('Total miles has to be') !== -1);
+check('a negative fuel price is named', render('1200', '-2', '10', '', '').indexOf('Fuel price has to be') !== -1);
+
 console.log(`fuel-cost test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

@@ -5683,3 +5683,10 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
   .page-intro h1:not(.dir-title),.page-intro h1.lg{margin-top:0}
   .page-intro + .sec{padding-top:24px}
 }
+
+/* TOOL PAGE FIXES (2026-12-09 review). A card's heading sat under a prose h2 margin, leaving an empty
+   band above every finder question. A two-column form row cut a select's text off on a phone, and left
+   a lone field at half width when its partner was hidden. */
+.panel > .form-legend:first-child{margin-top:0}
+.wc-form .form-row:has(> [hidden]) > .field{grid-column:1/-1}
+@media(max-width:480px){.wc-form .form-row{grid-template-columns:minmax(0,1fr)}}

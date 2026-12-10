@@ -6,7 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/tools/">
   <title>Free RV Tools: Towing Calculator, Weight Check and More</title>
   <meta name="description" content="Seventeen free RV tools: shore power load, weight and towing, solar, battery runtime, fuel cost, tire age, food storage, and finders for valves and recalls.">
-  <link rel="stylesheet" href="assets/css/style.css?v=55137974">
+  <link rel="stylesheet" href="assets/css/style.css?v=58bf7fc3">
+  <link rel="stylesheet" href="assets/css/app.css?v=0f542467">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -85,11 +86,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
           <span class="t-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/img/icons/sprite.svg#ic-fuel"/></svg></span>
           <div class="t-hd"><h3 class="t-name">Fuel Cost Calculator</h3><span class="t-verb">Open the calculator<span class="t-arrow" aria-hidden="true">&rsaquo;</span></span></div>
         </div>
-        <div class="t-copy">Miles, MPG, and the price at the pump give what the trip costs, with the planning cushion already added. Any vehicle works: RV types use their real-world MPG range, and cars, SUVs, pickups and motorcycles use the Energy Department average for that kind of vehicle. Your own measured MPG wins over every preset.</div>
+        <div class="t-copy">Miles, MPG and the price at the pump give what the trip costs. Pick your RV type for a typical MPG, or enter your own measured figure, which wins over every preset.</div>
         <div class="t-spec">
-        <p class="t-spec-l"><b>$552</b> trip fuel, middle</p>
-        <p class="t-spec-l">Best case: $477 at 11 MPG &middot; Worst case: $656 at 8 MPG</p>
-        <p class="t-spec-l">Your own figure: 10.0 MPG</p>
+        <p class="t-spec-l"><b>$552</b> trip fuel</p>
+        <p class="t-spec-l">1,500 miles at $3.68 a gallon and 10.0 MPG</p>
+        <p class="t-spec-l">Gallons the trip takes: 150</p>
         </div>
         <p class="t-note">An estimate for planning. The pump is the source of truth.</p>
         <div class="t-go" aria-hidden="true">Tires &amp; fuel<span class="t-chev">&rsaquo;</span></div>
@@ -99,13 +100,13 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
           <span class="t-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/img/icons/sprite.svg#ic-plug"/></svg></span>
           <div class="t-hd"><h3 class="t-name">Watts to Amps &amp; Shore Power</h3><span class="t-verb">Open the calculator<span class="t-arrow" aria-hidden="true">&rsaquo;</span></span></div>
         </div>
-        <div class="t-copy">Convert watts and amps either way at 120, 240, or 12 volts, and check the appliances you run at the same time against what your 30-amp or 50-amp hookup actually supplies. The 50-amp cord is 12,000 watts, not 6,000, and the tool shows why.</div>
+        <div class="t-copy">Convert watts and amps either way and read the answer at 120, 240 and 12 volts. The 50-amp cord is 12,000 watts, not 6,000, and the page shows why.</div>
         <div class="t-spec">
         <p class="t-spec-l"><b>12.5 A</b> 1,500 W at 120 volts</p>
-        <p class="t-spec-l">Volts: 120 V &middot; Watts: 1,500 W</p>
-        <p class="t-spec-l">30-amp service: 3,600 W</p>
+        <p class="t-spec-l">At 240 volts: 6.25 A</p>
+        <p class="t-spec-l">At 12 volts: 125 A</p>
         </div>
-        <p class="t-note">Typical figures from Cummins' own chart. Your appliance's label wins.</p>
+        <p class="t-note">Plain arithmetic. Your appliance's label wins.</p>
         <div class="t-go" aria-hidden="true">Electrical<span class="t-chev">&rsaquo;</span></div>
       </a>
       <a class="t-card" id="tool-shore-power-load" href="tools/shore-power-load" data-cat="electrical">
@@ -115,11 +116,12 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         </div>
         <div class="t-copy">Choose your hookup, tick what will run at the same time, and see how much of the service is left. A 15-amp outlet is 1,800 watts and a 30-amp hookup is 3,600, and the tool says what is left before the breaker trips.</div>
         <div class="t-spec">
-        <p class="t-spec-l"><b>3,600 W</b> a 30-amp hookup</p>
-        <p class="t-spec-l">Hookup: 30-amp, loads: 2,450 W</p>
-        <p class="t-spec-l">50-amp hookup: 12,000 W</p>
+        <p class="t-spec-l"><b>1,150 W</b> left on a 30-amp hookup</p>
+        <p class="t-spec-l">Starting surge: 3,700 W, so stagger the starts</p>
+        <p class="t-spec-l">13,500 BTU air conditioner and microwave: 2,450 W</p>
+        <p class="t-spec-l">Service supplies: 3,600 W</p>
         </div>
-        <p class="t-note">Typical figures from Cummins' own chart. Your appliance's label wins.</p>
+        <p class="t-note">Typical figures from Cummins and Ask The RV Engineer. Your appliance's label wins.</p>
         <div class="t-go" aria-hidden="true">Electrical<span class="t-chev">&rsaquo;</span></div>
       </a>
       <a class="t-card" id="tool-solar-sizing" href="tools/solar-sizing" data-cat="electrical">
@@ -127,11 +129,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
           <span class="t-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/img/icons/sprite.svg#ic-panel-solar"/></svg></span>
           <div class="t-hd"><h3 class="t-name">Solar Sizing Calculator</h3><span class="t-verb">Open the calculator<span class="t-arrow" aria-hidden="true">&rsaquo;</span></span></div>
         </div>
-        <div class="t-copy">Daily watt-hours divided by peak sun hours, with NREL's 0.77 derate applied and the maker-recommended margin shown alongside. The region presets use real peak-sun-hour figures for the country, from about 3 in the Northwest to 6.5 in the desert Southwest.</div>
+        <div class="t-copy">Add up what you use in a day, pick where you camp, and get panel, battery and charge controller sizes, with NREL's 0.77 derate and a 25 percent margin included. The region presets run from about 4 peak sun hours in the Northwest to 6.5 in the desert Southwest.</div>
         <div class="t-spec">
-        <p class="t-spec-l"><b>623 W</b> panels needed</p>
-        <p class="t-spec-l">Makers' formula: 2,400 Wh / 5.0 hr = 480 W &middot; After the 0.77 derate: 623 W nameplate</p>
-        <p class="t-spec-l"><b>480 W</b> panels needed</p>
+        <p class="t-spec-l"><b>779 W</b> of solar needed</p>
+        <p class="t-spec-l">2,400 Wh a day at 5.0 peak sun hours</p>
+        <p class="t-spec-l">4 x 200 W panels, 470 Ah lithium, MPPT 80 A</p>
         </div>
         <p class="t-note">A starting point for shopping. Winter sun and shade cut output below the rated hours.</p>
         <div class="t-go" aria-hidden="true">Electrical<span class="t-chev">&rsaquo;</span></div>
@@ -144,8 +146,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <div class="t-copy">The monthly payment and the total interest on an RV loan, from the price, down payment, rate, and term, by the standard amortization formula. The result shows what the loan really costs by the end, because a longer term spreads the interest out, hiding it inside a smaller payment.</div>
         <div class="t-spec">
         <p class="t-spec-l"><b>$633.64</b> monthly payment</p>
-        <p class="t-spec-l">Borrowed: $32,000 at 7.00% &middot; Total interest: $6,018 over 5 years</p>
-        <p class="t-spec-l"><b>$371.55</b> monthly payment</p>
+        <p class="t-spec-l">$32,000 borrowed at 7.00% for 5 years</p>
+        <p class="t-spec-l">Total interest: $6,018</p>
         </div>
         <p class="t-note">Not a loan offer.</p>
         <div class="t-go" aria-hidden="true">Planning<span class="t-chev">&rsaquo;</span></div>
@@ -157,9 +159,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         </div>
         <div class="t-copy">Towing capacity vs the 80% rule, door-sticker payload, tongue or pin load, trailer GVWR, per-axle estimates. Type once, everything recomputes, the answer to "can my truck actually tow this?" in three fields.</div>
         <div class="t-spec">
-        <p class="t-spec-l"><b>5,587 lb</b> loaded trailer</p>
-        <p class="t-spec-l">Towing capacity: 51% of 11,000 lb &middot; Truck payload: 1,070 / 2,200 lb</p>
-        <p class="t-spec-l">Trailer payload: 6,471 / 7,000 lb</p>
+        <p class="t-spec-l"><b>6,984 lb</b> loaded trailer</p>
+        <p class="t-spec-l">Tow rating used: 71%, hitch load: 838 lb</p>
+        <p class="t-spec-l">Truck gross weight: 95% of its limit</p>
         </div>
         <p class="t-note">Estimates only. Always confirm your real load at a certified scale.</p>
         <div class="t-go" aria-hidden="true">Towing &amp; weight<span class="t-chev">&rsaquo;</span></div>
@@ -172,7 +174,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <div class="t-copy">The toilet water valve is what fails when water is left in the line over a freeze, and it is bought with no part number in hand, because the model label is usually gone. Answer what you can see about your Dometic or Thetford toilet and get the maker's number, with the document it came from.</div>
         <div class="t-spec">
         <p class="t-spec-l"><b>385311641</b> water valve kit</p>
-        <p class="t-spec-l">Flush: Foot pedal &middot; Maker: Dometic</p>
+        <p class="t-spec-l">Flush: Foot pedal, maker: Dometic</p>
         </div>
         <p class="t-note">Not for macerator or cassette toilets.</p>
         <div class="t-go" aria-hidden="true">Water<span class="t-chev">&rsaquo;</span></div>
@@ -185,7 +187,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <div class="t-copy">A recall is filed against a range of VINs, not against a model year, and a motorhome's VIN belongs to the chassis rather than the coach. Put in a VIN and this reads the federal recall and complaint records, or search by year, make and model, and it hands you the maker's lookup where the maker runs one.</div>
         <div class="t-spec">
         <p class="t-spec-l"><b>21V685000</b> recall campaign</p>
-        <p class="t-spec-l">Make: Jayco &middot; Model: Jay Flight</p>
+        <p class="t-spec-l">Make: Jayco, model: Jay Flight</p>
         </div>
         <p class="t-note">The United States is live. Canada comes from a snapshot.</p>
         <div class="t-go" aria-hidden="true">Finders<span class="t-chev">&rsaquo;</span></div>
@@ -198,7 +200,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <div class="t-copy">Many water heaters have no anode rod, and must not be given one: a Suburban tank is porcelain-lined steel with a sacrificial rod, and an Atwood or Dometic tank is aluminum with a drain plug, which Dometic's own manual says a rod would damage. Answer what you can see and get the part number, or the answer that there is nothing to buy.</div>
         <div class="t-spec">
         <p class="t-spec-l"><b>233514</b> anode rod, magnesium</p>
-        <p class="t-spec-l">Brand: Suburban &middot; Tank: Porcelain-lined steel</p>
+        <p class="t-spec-l">Brand: Suburban, tank: Porcelain-lined steel</p>
         </div>
         <p class="t-note">Covers tank heaters, not tankless.</p>
         <div class="t-go" aria-hidden="true">Water<span class="t-chev">&rsaquo;</span></div>
@@ -211,7 +213,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <div class="t-copy">The converter in an older RV is usually a model nobody sells any more, and every maker's cross-reference chart is written from its own side. Type the model on the unit and this reads both parsed charts and shows what each maker publishes as the replacement, cited to the chart it came from.</div>
         <div class="t-spec">
         <p class="t-spec-l"><b>PD4060KV</b> replaces a Parallax 7355</p>
-        <p class="t-spec-l">Maker: Progressive Dynamics &middot; Fits: 30 amp wall mount</p>
+        <p class="t-spec-l">Maker: Progressive Dynamics, fits: 30 amp wall mount</p>
         </div>
         <p class="t-note">WFCO's wider chart is linked rather than read.</p>
         <div class="t-go" aria-hidden="true">Electrical<span class="t-chev">&rsaquo;</span></div>
@@ -224,7 +226,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <div class="t-copy">A fridge that stops cooling, a generator that will not start, a furnace that will not light: the board is a common cause, though check the simple things first. Dinosaur Electronics publishes the only public charts pairing a maker's model or part number with the board that replaces it, across four charts. Where a model was built with more than one board, every production range is shown rather than one being picked for you.</div>
         <div class="t-spec">
         <p class="t-spec-l"><b>Micro P-711</b> replaces a Dometic board</p>
-        <p class="t-spec-l">Fits: RM 2652, by range &middot; Norcold: control + eyebrow</p>
+        <p class="t-spec-l">Fits: RM 2652, by range, Norcold: control + eyebrow</p>
         </div>
         <p class="t-note">Fridges, generators and ignitors. All four charts read.</p>
         <div class="t-go" aria-hidden="true">Electrical<span class="t-chev">&rsaquo;</span></div>
@@ -237,7 +239,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <div class="t-copy">A water filter either screws onto the hose or sits in a housing, and which one you can use turns on the thread at the inlet and the size of the cartridge coming out of the housing. Answer what you can see and this lands on the maker's figures for an inline filter or a cartridge format, or says that the maker does not publish the figure you asked for.</div>
         <div class="t-spec">
         <p class="t-spec-l"><b>Slim Line</b> 10 inch by 2.5 inch</p>
-        <p class="t-spec-l">End cap: Double open end &middot; Big Blue: 4.5 inch, will not fit</p>
+        <p class="t-spec-l">End cap: Double open end, Big Blue: 4.5 inch, will not fit</p>
         </div>
         <p class="t-note">2.5 inch is not 4.5 inch, and 10 is not 20.</p>
         <div class="t-go" aria-hidden="true">Water<span class="t-chev">&rsaquo;</span></div>
@@ -250,8 +252,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <div class="t-copy">How long the house batteries carry your gear before they need charging. The amp-hours on the label, the chemistry, and the watts you draw: lead-acid gives half its amp-hours, lithium most of them, and the tool applies the right fraction.</div>
         <div class="t-spec">
         <p class="t-spec-l"><b>17.1 hr</b> runtime estimate</p>
-        <p class="t-spec-l">Label says: 100 Ah = 1,280 Wh &middot; Usable at 80%: 1,024 Wh</p>
-        <p class="t-spec-l">Usable at 50%: 1,200 Wh</p>
+        <p class="t-spec-l">100 Ah lithium running a 60 W load</p>
+        <p class="t-spec-l">The same load on lead-acid: 10.0 hr</p>
         </div>
         <p class="t-note">Label figures and maker-published fractions. A battery monitor is the source of truth.</p>
         <div class="t-go" aria-hidden="true">Electrical<span class="t-chev">&rsaquo;</span></div>
@@ -263,9 +265,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         </div>
         <div class="t-copy">A tire made since 2000 carries the week and year it was made in the last four digits of its DOT code. Type those four digits and get the date and your tire's age, with the six-to-10-year replacement window NHTSA cites.</div>
         <div class="t-spec">
-        <p class="t-spec-l"><b>1024</b> date digits</p>
-        <p class="t-spec-l">Built in the: tenth week &middot; Year: 2024</p>
-        <p class="t-spec-l"><b>2321</b> date digits</p>
+        <p class="t-spec-l"><b>1024</b> on the sidewall</p>
+        <p class="t-spec-l">Made in the tenth week of 2024</p>
         </div>
         <p class="t-note">Reads the date only. It cannot judge whether a tire is safe.</p>
         <div class="t-go" aria-hidden="true">Tires &amp; fuel<span class="t-chev">&rsaquo;</span></div>
@@ -278,8 +279,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <div class="t-copy">Snow's weight is just the weight of the water in it. Enter how deep it is on the roof, or its water equivalent if you have one, and this gives you the load in pounds per square foot, and compares it to your roof's rating.</div>
         <div class="t-spec">
         <p class="t-spec-l"><b>7.5 lb/ft&#178;</b> load carried</p>
-        <p class="t-spec-l">Against your rating: 25% of 30 lb/ft&#178; &middot; Snow on the roof: 6.0 inches</p>
-        <p class="t-spec-l"><b>15.0 lb/ft&#178;</b> load carried</p>
+        <p class="t-spec-l">6.0 inches of snow on the roof</p>
+        <p class="t-spec-l">25% of a 30 lb/ft&#178; rating</p>
         </div>
         <p class="t-note">Not a structural assessment.</p>
         <div class="t-go" aria-hidden="true">Towing &amp; weight<span class="t-chev">&rsaquo;</span></div>
@@ -292,10 +293,23 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <div class="t-copy">Whether a trailer has to have brakes is set by the state you tow in, not by a national rule. The 3,000 pound figure everyone repeats is a federal exception written for commercial vehicles. Pick a state and this shows the threshold its own vehicle code states, quoted, with the section named and linked to the state's site.</div>
         <div class="t-spec">
         <p class="t-spec-l"><b>3,000 lb</b> the number everyone repeats</p>
-        <p class="t-spec-l">California: 1,500 lb &middot; Idaho: 1,500 lb unladen</p>
+        <p class="t-spec-l">California: 1,500 lb, Idaho: 1,500 lb unladen</p>
         </div>
         <p class="t-note">Every state read so far, each from its own code.</p>
         <div class="t-go" aria-hidden="true">Towing &amp; weight<span class="t-chev">&rsaquo;</span></div>
+      </a>
+      <a class="t-card" id="tool-food-storage" href="tools/food-storage" data-cat="planning">
+        <div class="t-top">
+          <span class="t-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/img/icons/sprite.svg#ic-fridge"/></svg></span>
+          <div class="t-hd"><h3 class="t-name">RV Food Storage</h3><span class="t-verb">See where it goes<span class="t-arrow" aria-hidden="true">&rsaquo;</span></span></div>
+        </div>
+        <div class="t-copy">What goes where in an RV galley. Add your food and see it placed in the freezer, fridge or pantry, how much room is left, and what to eat first.</div>
+        <div class="t-spec">
+        <p class="t-spec-l"><b>40&#176;F</b> or below in the fridge</p>
+        <p class="t-spec-l">Freezer: 0&#176;F or below</p>
+        </div>
+        <p class="t-note">Space used is an estimate, not food safety advice.</p>
+        <div class="t-go" aria-hidden="true">Planning<span class="t-chev">&rsaquo;</span></div>
       </a>
     </div>
    </div>
@@ -346,6 +360,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   </div>
 
   </main>
+<script src="assets/js/app.js?v=93383511"></script>
 
  <div id="site-footer" role="contentinfo"><!-- footer:start --><a class="to-top" href="/tools/#top" onclick="return RV.toTop()">Back to top</a><div class="foot-top"><div class="wrap"><div class="foot-grid"><div class="foot-brand"><a class="logo foot-logo" href="/"><img class="logo-word" src="/assets/img/brand/lockup-960.png?v=66e21c21" alt="OriginRV" width="960" height="270"></a><p>Every mile of the RV life, one toolkit.</p></div><div class="foot-col"><p class="foot-h">Tools</p><a href="/tools/fuel-cost">Fuel cost calculator</a><a href="/tools/watts-to-amps">Watts to amps</a><a href="/tools/solar-sizing">Solar sizing</a><a href="/tools/battery-runtime">Battery runtime</a><a href="/tools/weight-calculator">Weight &amp; towing</a><a href="/tools/rv-loan">RV loan</a><a href="/tools/rv-recall-lookup">Recall lookup</a><a href="/tools/tire-date-code">Tire date code</a><a href="/tools/food-storage">Food storage</a><a href="/tools/">All 17 tools</a></div><div class="foot-col"><p class="foot-h">Guides</p><a href="/guides/">All guides</a><a href="/guides/#electrical-and-charging">Electrical and charging</a><a href="/guides/#heat-cool-and-appliances">Heating, cooling and appliances</a><a href="/guides/#water-and-plumbing">Water and plumbing</a><a href="/guides/#body-slides-and-jacks">Body, slides and jacks</a><a href="/guides/#tires-towing-and-weight">Tires, towing and weight</a><a href="/guides/#winter-storage">Winter storage</a></div><div class="foot-col foot-dir"><p class="foot-h">Directory</p><a href="/directory/">Find RV service</a><a href="/directory/#claim">Add your business</a><a href="/directory/#seed">What a listing carries</a></div><div class="foot-col"><p class="foot-h">Manuals</p><a href="/manuals/">All RV manuals</a><a href="/manuals/brands">Owner manuals by brand</a><a href="/manuals/recalls">Recalls and bulletins</a><a href="/manuals/power-and-electrical">Electrical manuals</a><a href="/manuals/towing-and-running-gear">Towing manuals</a><a href="/manuals/kitchen-and-appliances">Kitchen manuals</a></div><div class="foot-col foot-co"><p class="foot-h">Company</p><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></div></div></div><div class="wrap foot-bottom"><span>© 2026 OriginRV. All rights reserved.</span><span class="foot-credit">Third-party photographs appear under the licenses credited beside each one, resized for display.</span><span class="legal"><a href="/">Home</a><a href="/directory/">Directory</a><a href="/guides/">Guides</a><a href="/privacy">Privacy</a></span></div></div><!-- footer:end --></div>
   <script src="assets/js/config.js?v=0700cba4"></script>

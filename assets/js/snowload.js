@@ -151,6 +151,12 @@
    if (!host) return;
 
    if (!r.valid) {
+     var qtyEl = mode === 'water' ? weEl : depthEl;
+     if (qtyEl && String(qtyEl.value || '').trim() !== '') {
+       host.innerHTML = '<div class="w-idle">' + (mode === 'water' ? 'Water equivalent' : 'Snow depth') +
+         ' has to be a number of inches above zero.</div>';
+       return;
+     }
      host.innerHTML = '<div class="w-idle">Enter how deep the snow is on the roof and the load appears here.<br>' +
        '<span>Everything recomputes as you type. No button.</span></div>';
      return;

@@ -1348,10 +1348,10 @@
     ]
   },
   "tools/index.html": {
-    "hash": "4674c2975f9a71b6",
+    "hash": "3a628afea8d2fad8",
     "status": "verified",
-    "verified_by": "Food Storage tool added (17th): the hub description, meta, og and twitter copy now say Seventeen and name food storage; the on-page section heading was corrected 16 to 17. Cards, links and structure otherwise unchanged. Count and tool-name only.",
-    "verified_at": "2026-12-04",
+    "verified_by": "Independent second agent, not the author: recomputed the changed card examples against the tool scripts, pages and weight calculator source, checked card counts, local links and house style.",
+    "verified_at": "2026-12-09",
     "sources": [],
     "spec": null,
     "spec_waived": true,

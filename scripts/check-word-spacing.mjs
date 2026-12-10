@@ -72,6 +72,8 @@ const PROBE = `(() => {
   const out = { url: location.pathname, checked: 0, findings: [] };
   const vis = (e) => { const s = getComputedStyle(e);
     if (s.display === 'none' || s.visibility === 'hidden' || parseFloat(s.opacity) === 0) return false;
+    // A hidden ANCESTOR leaves the element's own display alone; it just has no box.
+    if (!e.getClientRects().length) return false;
     return !e.closest('details:not([open])'); };
   document.querySelectorAll('body *').forEach((el) => {
     const cs = getComputedStyle(el);
