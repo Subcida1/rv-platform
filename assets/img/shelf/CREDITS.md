@@ -90,7 +90,7 @@ Author: Flickr: iluvcocacola.
 Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0
 Cropped 4:3 from `rv-kitchen-sink-faucet.jpg`; the crop carries the same licence.
 
-## shelf-door-lock
+## shelf-window
 The site owner's own photograph, so no credit line. Cropped 4:3, metadata removed.
 
 ## shelf-kitchen
@@ -106,12 +106,12 @@ The site owner's own photograph, so no credit line. Cropped 4:3, metadata remove
 ## shelf-sewer-hose
 The site owner's own photograph, so no credit line. Cropped 4:3, metadata removed.
 
-## shelf-tire-tread
-Tire tread, the surface the wear guide judges; the date stamp is visible too.
-Source: Wikimedia Commons, `Tire_tread_.jpg`.
-Author: Jbobby.
-Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0
-Cropped 4:3 from `rv-tire-tread-wear.jpg`; the crop carries the same licence.
+## shelf-class-c
+A Class C motorhome with its Chevrolet cab chassis in view.
+Source: Wikimedia Commons, `1994 Four Winds Class C motorhome on a Chevrolet G30 Van chassis.jpg`.
+Author: Oleg Yunakov.
+Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Cropped 4:3 and the license plate blurred; this version carries the same licence.
 
 ## shelf-propane
 The site owner's own photograph, so no credit line. Cropped 4:3, metadata removed.
