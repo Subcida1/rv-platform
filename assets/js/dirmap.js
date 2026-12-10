@@ -102,6 +102,8 @@
   var home = (document.body.getAttribute('data-state') || '').toUpperCase();
   var current = home, kind = '', user = null, text = '', shown = PAGE, seq = 0;
   var view = [], cards = [], map = null, marks = [];
+  var CLUSTER_PX = 40;   // screen distance inside which pins merge into one count
+  var CLUSTER_OFF = 13;  // at this zoom and closer, every business keeps its own pin
   var KINDS = { mobile: 'Comes to you', center: 'Repair shop', both: 'Shop and mobile' };
   // tags that only repeat the kind or the emergency flag
   var DULL = /^(shop|mobile|center|mobile service|mobile rv repair|rv repair|mobile only|shop only|emergency)$/i;
@@ -265,17 +267,60 @@
       });
       return;
     }
-    var taken = {};
+    // ZOOMED IN (CLUSTER_OFF and closer) every business keeps its own pin. Duplicates at one
+    // address fan out in a ring so each one can be tapped.
+    if (map.getZoom() >= CLUSTER_OFF) {
+      var taken = {};
+      view.forEach(function (r, i) {
+        if (!r.base) return;
+        var key = r.base.join(), n = taken[key] = (taken[key] || 0) + 1, a = n * 2.4;
+        var dot = el('button', 'dm-pin');
+        dot.type = 'button';
+        var m = mark(dot, [r.base[1], r.base[0]], n > 1 ? [Math.cos(a) * 24, Math.sin(a) * 24] : null);
+        dot.setAttribute('aria-label', r.x.n);
+        dot.title = r.x.n;
+        m.row = i;
+        dot.addEventListener('click', function (e) { e.stopPropagation(); select(i, true); });
+      });
+      return;
+    }
+    // ZOOMED OUT, pins that would sit on top of each other become one counted bubble. Walk the
+    // businesses in order: each one still unplaced starts a group and takes every other unplaced
+    // business within CLUSTER_PX of it. Bubbles are CLUSTER_PX apart, so none of them overlap.
+    var pts = [];
     view.forEach(function (r, i) {
-      if (!r.base) return;
-      var key = r.base.join(), n = taken[key] = (taken[key] || 0) + 1, a = n * 2.4;
-      var dot = el('button', 'dm-pin');
-      dot.type = 'button';
-      var m = mark(dot, [r.base[1], r.base[0]], n > 1 ? [Math.cos(a) * 14, Math.sin(a) * 14] : null);
-      dot.setAttribute('aria-label', r.x.n);
-      dot.title = r.x.n;
-      m.row = i;
-      dot.addEventListener('click', function (e) { e.stopPropagation(); select(i, true); });
+      if (r.base) pts.push({ i: i, r: r, p: map.project([r.base[1], r.base[0]]) });
+    });
+    var placed = {};
+    pts.forEach(function (seed) {
+      if (placed[seed.i]) return;
+      var group = [];
+      pts.forEach(function (b) {
+        if (placed[b.i]) return;
+        var dx = b.p.x - seed.p.x, dy = b.p.y - seed.p.y;
+        if (dx * dx + dy * dy < CLUSTER_PX * CLUSTER_PX) { placed[b.i] = true; group.push(b); }
+      });
+      if (group.length === 1) {
+        var dot = el('button', 'dm-pin');
+        dot.type = 'button';
+        var m = mark(dot, [seed.r.base[1], seed.r.base[0]]);
+        dot.setAttribute('aria-label', seed.r.x.n);
+        dot.title = seed.r.x.n;
+        m.row = seed.i;
+        dot.addEventListener('click', function (e) { e.stopPropagation(); select(seed.i, true); });
+        return;
+      }
+      var b = el('button', 'dm-count', String(group.length));
+      b.type = 'button';
+      mark(b, [seed.r.base[1], seed.r.base[0]]);
+      b.setAttribute('aria-label', group.length + ' businesses here. Zoom in to see each one.');
+      b.title = group.length + ' businesses here';
+      b.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var lng = 0, lat = 0;
+        group.forEach(function (g) { lng += g.r.base[1]; lat += g.r.base[0]; });
+        map.easeTo({ center: [lng / group.length, lat / group.length], zoom: Math.min(CLUSTER_OFF, map.getZoom() + 2) });
+      });
     });
   }
 
@@ -441,6 +486,7 @@
       });
     } catch (e) { return noMap(); }
     map.addControl(new window.maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+    map.on('zoomend', function () { pins(); });
     map.on('load', function () {
       var ink = window.getComputedStyle(mapEl).getPropertyValue('--tint-ink').trim();
       map.addSource('state', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });

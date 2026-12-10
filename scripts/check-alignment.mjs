@@ -137,9 +137,17 @@ const DECLARED = [
   // as a row. Every other tool card carries a single button, and the embed offer is gone, so no
   // div.tool-btns has two children now and the discovery pass no longer sees a row. A row that
   // no longer exists must leave this list (the file's own rule, above).
-  { selector: 'div.guide-stats',                   align: 'left',   why: 'the finder stat row on a state page' },
-  { selector: 'div.loc-row',                       align: 'any',    why: 'listing rows vary with content length' },
-  { selector: 'div.listing-tags',                  align: 'any',    why: 'listing tag rows vary with content length' },
+  // RETIRED 2026-12-10 with the nationwide directory map: div.loc-row, div.listing-tags and
+  // div.guide-stats were the old per-state listing and finder markup. The map's rows are p.dm-*
+  // now, so none of these selectors matches a visited page and they leave the list (STALE rule).
+  // Declared 2026-12-10 with the directory map: the search row under the map (state picker and
+  // location button), the state-kind filter buttons, the card tag chips and the card action row.
+  // All LEFT: each is a working row that reads from the left edge of its card or panel, like
+  // div.t-filters and span.finder-region-tags. None is a centred picker row.
+  { selector: 'p.dm-near',                         align: 'left',   why: 'directory map search row: location button and state picker (added 2026-12-10)' },
+  { selector: 'div.dm-kind',                       align: 'left',   why: 'directory map kind filter buttons, left under the search row (added 2026-12-10)' },
+  { selector: 'p.dm-tags',                         align: 'left',   why: 'directory card tag chips, on the same left edge as the name (added 2026-12-10)' },
+  { selector: 'p.dm-acts',                         align: 'left',   why: 'directory card action buttons, left under the card text (added 2026-12-10)' },
   // Declared 2026-11-13 with the tools hub card grid. LEFT, not centered: this is a
   // filter rail that a reader scans in a fixed order, not a centred picker row. It
   // is the same shape as div.band-cta-acts above (a working row inside a page body),
