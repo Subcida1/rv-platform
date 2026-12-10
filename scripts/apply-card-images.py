@@ -62,6 +62,11 @@ def icon_tag(name):
 
 def slot_html(row):
     """What belongs in this card's slot: the photograph, or the row's icon."""
+    if row.get("shelf"):
+        # A phone shelf photograph rides beside the icon: CSS shows the photo on phones
+        # and the icon on desktop.
+        return ('<img class="shelf-photo" src="%s" alt="" width="4" height="3" loading="lazy">'
+                % row["shelf"]) + icon_tag(row["icon"]), "photo"
     if row.get("img") and str(row.get("status", "")).upper() not in NOT_A_PHOTO:
         src = str(row["img"])
         if not PHOTO_PATH.match(src):

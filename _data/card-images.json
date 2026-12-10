@@ -5,7 +5,8 @@
   "title": "RV Furnace Not Working",
   "status": "ICON",
   "seek": "no honest photograph of the subject exists yet",
-  "icon": "fire"
+  "icon": "fire",
+  "shelf": "assets/img/shelf/shelf-furnace.jpg"
  },
  {
   "page": "index.html",
@@ -15,7 +16,8 @@
   "kind": "SHIPPED_HOME",
   "img": "assets/img/rv-water-heater-truma.jpg",
   "why": "shipped 2026-11-14 on the homepage shelves (commit 38aa72b7)",
-  "icon": "water-heater"
+  "icon": "water-heater",
+  "shelf": "assets/img/shelf/shelf-water-heater.jpg"
  },
  {
   "page": "index.html",
@@ -25,7 +27,8 @@
   "kind": "SHIPPED_HOME",
   "img": "assets/img/rv-water-pressure-gauge.jpg",
   "why": "shipped 2026-11-14 on the homepage shelves (commit 38aa72b7)",
-  "icon": "droplet"
+  "icon": "droplet",
+  "shelf": "assets/img/shelf/shelf-water-inlet.jpg"
  },
  {
   "page": "index.html",
@@ -35,7 +38,8 @@
   "kind": "SHIPPED_HOME",
   "img": "assets/img/rv-fridge-frost-tile.jpg",
   "why": "shipped 2026-11-14 on the homepage shelves (commit 38aa72b7)",
-  "icon": "fridge"
+  "icon": "fridge",
+  "shelf": "assets/img/shelf/shelf-fridge.jpg"
  },
  {
   "page": "index.html",
@@ -45,7 +49,8 @@
   "kind": "SHIPPED_HOME",
   "img": "assets/img/rv-towing-tile.jpg",
   "why": "shipped 2026-11-14 on the homepage shelves (commit 38aa72b7)",
-  "icon": "truck"
+  "icon": "truck",
+  "shelf": "assets/img/shelf/shelf-towing.jpg"
  },
  {
   "page": "index.html",
@@ -53,7 +58,8 @@
   "title": "Maintenance Schedule",
   "status": "ICON",
   "seek": "no honest photograph of the subject exists yet",
-  "icon": "wrench"
+  "icon": "wrench",
+  "shelf": "assets/img/shelf/shelf-motorhome-camp.jpg"
  },
  {
   "page": "index.html",
@@ -63,7 +69,8 @@
   "kind": "SHIPPED_HOME",
   "img": "assets/img/tiles/tile-weight-towing.jpg",
   "why": "shipped 2026-11-14 on the homepage shelves (commit 38aa72b7)",
-  "icon": "hitch"
+  "icon": "hitch",
+  "shelf": "assets/img/shelf/shelf-coupler.jpg"
  },
  {
   "page": "index.html",
@@ -73,7 +80,8 @@
   "kind": "SHIPPED_HOME",
   "img": "assets/img/tiles/tile-fuel-cost.jpg",
   "why": "shipped 2026-11-14 on the homepage shelves (commit 38aa72b7)",
-  "icon": "fuel"
+  "icon": "fuel",
+  "shelf": "assets/img/shelf/shelf-fuel-station.jpg"
  },
  {
   "page": "index.html",
@@ -84,7 +92,8 @@
   "img": "assets/img/tiles/tile-solar-sizing.jpg",
   "why": "shipped 2026-11-14 on the homepage shelves (commit 38aa72b7)",
   "icon": "sun",
-  "seek": "sourced file was a rooftop array on a house, not an RV"
+  "seek": "sourced file was a rooftop array on a house, not an RV",
+  "shelf": "assets/img/shelf/shelf-ground-solar.jpg"
  },
  {
   "page": "index.html",
@@ -94,7 +103,8 @@
   "kind": "SHIPPED_HOME",
   "img": "assets/img/tiles/tile-battery-runtime.jpg",
   "why": "shipped 2026-11-14 on the homepage shelves (commit 38aa72b7)",
-  "icon": "battery"
+  "icon": "battery",
+  "shelf": "assets/img/shelf/shelf-deep-cycle.jpg"
  },
  {
   "page": "index.html",
@@ -102,7 +112,8 @@
   "title": "Watts to Amps",
   "status": "ICON",
   "seek": "no honest photograph of the subject exists yet",
-  "icon": "plug"
+  "icon": "plug",
+  "shelf": "assets/img/shelf/shelf-pedestal.jpg"
  },
  {
   "page": "index.html",
@@ -116,7 +127,8 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source": "Wikimedia Commons, File:DOT tire code.jpg",
   "why": "the same honest photo the tool's hub card carries, so one subject is not two pictures",
-  "icon": "tire"
+  "icon": "tire",
+  "shelf": "assets/img/shelf/shelf-tire-code.jpg"
  },
  {
   "page": "index.html",
@@ -124,7 +136,8 @@
   "title": "RV Recall Lookup",
   "status": "ICON",
   "seek": "no honest photograph of the subject exists yet",
-  "icon": "checklist"
+  "icon": "checklist",
+  "shelf": "assets/img/shelf/shelf-motorhome.jpg"
  },
  {
   "page": "index.html",
@@ -138,7 +151,8 @@
   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
   "source": "geograph.org.uk, File:Snow covered caravan - geograph.org.uk - 3320618.jpg",
   "why": "the same honest photo the tool's hub card carries, so one subject is not two pictures",
-  "icon": "mountain"
+  "icon": "mountain",
+  "shelf": "assets/img/shelf/shelf-snow.jpg"
  },
  {
   "page": "guides/index.html",
@@ -767,7 +781,7 @@
   "status": "PHOTO",
   "why": "verified against the Commons API and checked at thumbnail size 2026-11-15 (lane job 20261115-114312-b)",
   "img": "assets/img/rv-propane-furnace-unit.jpg",
-  "author": "Truma Ger\u00e4tetechnik",
+  "author": "Truma Gerätetechnik",
   "licence": "CC BY-SA 3.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Truma_heizung_trumatic_s_3002.jpg"
