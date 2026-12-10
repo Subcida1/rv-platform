@@ -23,13 +23,13 @@ window.RV_LISTINGS_MT = [
    "fort peck",
    "malta",
    "glasgow"
-  ],  "region": "Madison, Beaverhead, and Gallatin Counties; the High Line and Phillips, Valley, and Garfield Counties",  "spec": "Seasonal: southwest Montana counties in summer, and Fort Peck, Malta, Glasgow, and the High Line in spring and fall.",  "reg": "southwest-mt"
+  ],  "region": "Madison, Beaverhead, and Gallatin Counties; the High Line and Phillips, Valley, and Garfield Counties",  "spec": "Seasonal: southwest Montana counties in summer, and Fort Peck, Malta, Glasgow, and the High Line in spring and fall.",  "reg": "southwest-mt",  "pg": "/business/montana/montana-mobile-tech"
  },
  {  "n": "Anderson Mobile RV Service & Repair",  "c": "Missoula, MT",  "p": "406-493-4153",  "u": "https://www.andersonmobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV service working only on the house side of the coach, based in the Missoula area. It states it operates solely as a mobile service in the Missoula and Bitterroot areas and comes to your location. Repairs cover all house-side systems and appliances, and customers pay a service call fee plus an hourly labor rate.",  "g": [
    "mobile"
   ],  "base": "missoula",  "areas": [
    "missoula"
-  ],  "region": "Missoula & Bitterroot areas",  "reg": "northwest-mt"
+  ],  "region": "Missoula & Bitterroot areas",  "reg": "northwest-mt",  "pg": "/business/montana/anderson-mobile-rv-service-and-repair"
  },
  {  "n": "Star 5 Service",  "c": "Kalispell, MT",  "p": "(406) 607-2185",  "u": "https://star5service.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "A family owned mobile RV repair and roadside assistance business based in Kalispell. The site says technicians come to you for trailer, fifth wheel, and Class A motorhome work, and it advertises roadside assistance for light mechanical in the heavy-duty space, with reviews describing bearing and brake drum repair. Regular hours are 8am to 5pm and after-hours service is available.",  "g": [
    "mobile",
@@ -39,11 +39,11 @@ window.RV_LISTINGS_MT = [
    "columbia falls",
    "whitefish",
    "west glacier"
-  ],  "reg": "northwest-mt"
+  ],  "reg": "northwest-mt",  "pg": "/business/montana/star-5-service"
  },
  {  "n": "Panero Mobile RV Service",  "c": "Belgrade, MT",  "p": "(406) 589-2303",  "u": "https://paneromobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair service based out of Belgrade that serves the Gallatin Valley and surrounding areas within 60 miles. It runs a fully stocked trailer and the owners, Logan and Sienna Panero-Eley, take calls and do the work directly. The site is a mobile service that repairs your RV on site.",  "g": [
    "mobile"
-  ],  "base": "belgrade",  "areas": [],  "region": "Gallatin Valley within 60 miles",  "reg": "southwest-mt"
+  ],  "base": "belgrade",  "areas": [],  "region": "Gallatin Valley within 60 miles",  "reg": "southwest-mt",  "pg": "/business/montana/panero-mobile-rv-service"
  },
  {  "n": "CampEasy Mobile RV Service & Repair LLC",  "c": "Kalispell, MT",  "p": "(951) 546-6838",  "u": "https://www.campeasymobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "A mobile RV service based in Kalispell that serves the entire Flathead Valley. It does appliance diagnostics and repair, slide and awning repair, electrical, plumbing, winterization, and roof and seal inspections, all at your location. Emergency calls are available including weekends and holidays, with a stated emergency fee, and it names stuck slides, jacks, and awnings as the urgent cases.",  "g": [
    "mobile",
@@ -53,7 +53,7 @@ window.RV_LISTINGS_MT = [
    "whitefish",
    "columbia falls",
    "bigfork"
-  ],  "region": "Greater Flathead Valley",  "reg": "northwest-mt"
+  ],  "region": "Greater Flathead Valley",  "reg": "northwest-mt",  "pg": "/business/montana/campeasy-mobile-rv-service-and-repair-llc"
  },
  {  "n": "Road Runner RV",  "c": "Libby and Kalispell, MT",  "p": "406-303-9402",  "u": "https://www.roadrunnerrv406.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A locally owned mobile RV repair business covering Lincoln and Flathead Counties in northwestern Montana. Owner and technician Jason Fosgate comes to you with no shop drop-off, and the shop says it is factory authorized for Dometic, Suburban, and Lippert warranty work. For breakdowns and urgent repairs it says it will do its best to get to you the same day.",  "g": [
    "mobile"
@@ -62,15 +62,15 @@ window.RV_LISTINGS_MT = [
    "kalispell",
    "whitefish",
    "polson"
-  ],  "region": "Northwestern Montana; Lincoln & Flathead County",  "reg": "northwest-mt"
+  ],  "region": "Northwestern Montana; Lincoln & Flathead County",  "reg": "northwest-mt",  "pg": "/business/montana/road-runner-rv"
  },
  {  "n": "Mountain Peak Mobile RV Service",  "c": "Flathead Valley, MT",  "p": "409-349-6978",  "u": "https://mtnpeakrvs.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV service working anywhere in the greater Flathead Valley and surrounding areas. Founded by Dan Binder, a National RV Training Academy graduate, it comes to you for diagnostics, appliance repair, A/C service, electrical work, and exterior and awning repairs. The site states emergency services are available and lists hours of Monday through Friday, 8am to 5pm.",  "g": [
    "mobile"
-  ],  "base": "",  "areas": [],  "region": "Greater Flathead Valley; Flathead Valley",  "reg": "northwest-mt"
+  ],  "base": "",  "areas": [],  "region": "Greater Flathead Valley; Flathead Valley",  "reg": "northwest-mt",  "pg": "/business/montana/mountain-peak-mobile-rv-service"
  },
  {  "n": "Rocky Mountain Repair LLC",  "c": "Flathead Valley, MT",  "p": "(406) 253-9694",  "u": "https://www.rockymountainrepairllc.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair business in the Flathead Valley started by Brent Keller in 2003. It advertises itself as the Flathead's mobile RV repair and an authorized service center for Dometic, Norcold, Splendide, and Suburban. The work covers furnaces, refrigerators, water heaters, awnings, steps, electrical, roof reseals, slide outs, toilets, and air conditioners.",  "g": [
    "mobile"
-  ],  "base": "",  "areas": [],  "region": "Flathead Valley",  "reg": "northwest-mt"
+  ],  "base": "",  "areas": [],  "region": "Flathead Valley",  "reg": "northwest-mt",  "pg": "/business/montana/rocky-mountain-repair-llc"
  },
  {  "n": "Miller's Mobile RV Rescue",  "c": "Coram, MT",  "p": "406-407-5651",  "u": "https://millersmobilervrescue.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "A certified mobile RV repair service based in Coram and serving the West Glacier, Coram, and Columbia Falls area. It comes to your site for A/C and furnace issues, plumbing and water systems, water heaters, roof seals, awnings, landing gear, stabilizers, slides, and generator maintenance. The site states 24/7 availability for emergency calls.",  "g": [
    "mobile",
@@ -79,46 +79,46 @@ window.RV_LISTINGS_MT = [
    "coram",
    "west glacier",
    "columbia falls"
-  ],  "region": "West Glacier area",  "reg": "northwest-mt"
+  ],  "region": "West Glacier area",  "reg": "northwest-mt",  "pg": "/business/montana/millers-mobile-rv-rescue"
  },
  {  "n": "Montana RV Repair and Maintenance",  "c": "Billings, MT",  "p": "406-369-6398",  "u": "https://www.mtrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A Billings RV repair and maintenance business that works mobile and comes to you, with shop space available as needed. It says it specializes in RV repair and maintenance covering air conditioning, heat, plumbing, appliances, and slide repair, plus winterization and generator tune-ups. It aims to meet service needs within the first 24 to 48 hours.",  "g": [
    "mobile"
   ],  "base": "billings",  "areas": [
    "billings"
-  ],  "reg": "eastern-mt"
+  ],  "reg": "eastern-mt",  "pg": "/business/montana/montana-rv-repair-and-maintenance"
  },
  {  "n": "Martin's RV Service Center",  "c": "Great Falls, MT",  "p": "406-453-0527",  "u": "https://martinsrvservicecenter.com/",  "t": "center",  "e": false,  "r": true,  "d": "A full service RV and trailer repair center in Great Falls that has been operating since 1969. The shop does routine maintenance, roof repair and replacement, collision and structural repairs, and suspension repair, along with chassis, body, and window work. It is a drive-to facility at 1601 24th Ave S with weekday hours, closed weekends.",  "g": [
    "center",
    "roadside"
-  ],  "base": "great falls",  "areas": [],  "region": "central Montana",  "reg": "north-central-mt"
+  ],  "base": "great falls",  "areas": [],  "region": "central Montana",  "reg": "north-central-mt",  "pg": "/business/montana/martins-rv-service-center"
  },
  {  "n": "Decker Services Mobile RV Repair",  "c": "Dillon, MT",  "p": "406-660-7042",  "u": "https://mobilerepairsrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair and maintenance technician serving Dillon and the surrounding areas seven days a week. The service comes to your location and states regular hours of 9am to 5pm. Customers can call directly for after-hours appointments.",  "g": [
    "mobile"
   ],  "base": "dillon",  "areas": [
    "dillon"
-  ],  "reg": "southwest-mt"
+  ],  "reg": "southwest-mt",  "pg": "/business/montana/decker-services-mobile-rv-repair"
  },
  {  "n": "First Response Mobile RV Repair",  "c": "West Yellowstone, MT",  "p": "(214) 702-8191",  "u": "https://frmobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A veteran owned mobile RV service based in West Yellowstone that does on-site diagnostics, repairs, and preventive maintenance at campgrounds, RV parks, and private properties. It works on fifth wheels, travel trailers, motorhomes, and living-quarters horse trailers. The technician comes to your location and confirms availability, travel fees, and scheduling before the visit.",  "g": [
    "mobile"
   ],  "base": "west yellowstone",  "areas": [
    "west yellowstone"
-  ],  "reg": "southwest-mt"
+  ],  "reg": "southwest-mt",  "pg": "/business/montana/first-response-mobile-rv-repair"
  },
  {  "n": "Done Rite RV Mobile Repair LLC",  "c": "Mission Valley, MT",  "p": "406-565-1084",  "u": "https://www.doneritervmobilerepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair business serving the greater Mission Valley in Montana by appointment. It says it can repair or replace any item in your recreational vehicle, using new or used parts, with over 20 years of experience. The work covers appliances, electrical, roof and structural, winterization, and plumbing, and it is an authorized service center for Double D Trailers.",  "g": [
    "mobile"
-  ],  "base": "",  "areas": [],  "region": "greater Mission Valley; Mission Valley",  "reg": "northwest-mt"
+  ],  "base": "",  "areas": [],  "region": "greater Mission Valley; Mission Valley",  "reg": "northwest-mt",  "pg": "/business/montana/done-rite-rv-mobile-repair-llc"
  },
  {  "n": "Fish's Mobile RV Repair LLC",  "c": "Anaconda, MT",  "p": "(406) 490-3070",  "u": "https://fishsmobile.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair and maintenance business based in Anaconda, working as an RV service truck in western Montana. The site states it is NRVTA and RVTAA certified, licensed, and insured, and it performs repairs and maintenance on site. It is listed as serving within about 100 miles of Anaconda.",  "g": [
    "mobile"
   ],  "base": "anaconda",  "areas": [
    "anaconda"
-  ],  "region": "western Montana",  "reg": "southwest-mt"
+  ],  "region": "western Montana",  "reg": "southwest-mt",  "pg": "/business/montana/fishs-mobile-rv-repair-llc"
  },
  {  "n": "Amunrud's RV",  "c": "Sidney, MT",  "p": "(406) 433-2226",  "u": "https://amunrudsrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "A family owned RV business in Sidney, operating since 1969, that says it is best known for its service and repairs. It takes service work on a first-come, first-served basis and will try to squeeze in minor repairs, with a standard hourly labor rate and a separate rate for diesel engines and off-site labor. The shop is at 2656 South Central Ave in Sidney.",  "g": [
    "center"
   ],  "base": "sidney",  "areas": [
    "sidney"
-  ],  "reg": "eastern-mt"
+  ],  "reg": "eastern-mt",  "pg": "/business/montana/amunruds-rv"
  },
  {  "n": "D&D RV Center, LLC",  "c": "Helena, MT",  "p": "406-442-8542",  "u": "https://www.ddrvcenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "D&D RV Center is an RV sales and service center at 806 Stanley St in Helena. Its service department does everything from warranty work to large insurance and collision jobs, plus appliance repair, wheel bearing packing, and roof cleaning and treatment. Service department hours are Monday through Friday, 9 AM to 5:30 PM.",  "g": [
    "RV sales",
@@ -130,7 +130,7 @@ window.RV_LISTINGS_MT = [
    "great falls",
    "bozeman",
    "butte"
-  ],  "reg": "north-central-mt"
+  ],  "reg": "north-central-mt",  "pg": "/business/montana/d-and-d-rv-center-llc"
  },
  {  "n": "Hamilton RV Center",  "c": "Hamilton, MT",  "p": "406.802.7055",  "u": "https://www.hamiltonrvsales.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Hamilton RV Center runs an RV service department at 2000 N. 1st St in Hamilton. Its technicians work on travel trailers, fifth wheels, tent trailers and toy haulers with diagnostic and maintenance equipment and genuine parts. The service department serves Hamilton and its neighbors including Stevensville, Philipsburg, Missoula, Leesburg, Carmen and Cobalt.",  "g": [
    "RV service",
@@ -140,7 +140,7 @@ window.RV_LISTINGS_MT = [
    "stevensville",
    "philipsburg",
    "missoula"
-  ],  "reg": "northwest-mt"
+  ],  "reg": "northwest-mt",  "pg": "/business/montana/hamilton-rv-center"
  },
  {  "n": "Highway 93 RV",  "c": "Victor, MT",  "p": "406-961-8688",  "u": "https://highway93rv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Highway 93 RV is an RV parts and repair business in Victor serving the Bitterroot Valley. It carries RV parts for electrical, plumbing, propane, awning and towing systems, and it services and repairs electrical systems in most RVs including 15, 30 and 50 amp service. It serves Victor, Hamilton, Stevensville, Florence and Darby.",  "g": [
    "RV parts",
@@ -150,6 +150,6 @@ window.RV_LISTINGS_MT = [
    "stevensville",
    "florence",
    "darby"
-  ],  "region": "Bitterroot Valley",  "spec": "Primarily a parts and do it yourself help center; in-shop repair is limited to electrical systems in most RVs.",  "reg": "northwest-mt"
+  ],  "region": "Bitterroot Valley",  "spec": "Primarily a parts and do it yourself help center; in-shop repair is limited to electrical systems in most RVs.",  "reg": "northwest-mt",  "pg": "/business/montana/highway-93-rv"
  }
 ];

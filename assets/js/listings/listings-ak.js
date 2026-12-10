@@ -13,7 +13,7 @@ window.RV_LISTINGS_AK = [
    "palmer",
    "wasilla",
    "talkeetna"
-  ],  "region": "Anchorage area, Mat-Su Valley and the Kenai Peninsula",  "spec": null,  "reg": "anchorage-ak"
+  ],  "region": "Anchorage area, Mat-Su Valley and the Kenai Peninsula",  "spec": null,  "reg": "anchorage-ak",  "pg": "/business/alaska/earls-mobile-rv-service-llc"
  },
  {  "n": "GoNorth Alaska",  "c": "Anchorage and Fairbanks, AK",  "p": "+1 907 245 0182",  "u": "https://gonorth-alaska.com/rv-service-repair/rv-service-repair-anchorage/",  "t": "center",  "e": false,  "r": false,  "d": "GoNorth Alaska operates an RV service and parts branch in Anchorage and provides diagnostics, repair, seasonal service and inspections for recreational vehicles. The site describes diagnosing and repairing propane, heating, 12V and 120V electrical, water and sewage systems and appliances, plus winterizing, dewinterizing, seal and roof inspections, and trailer bearing and brake inspections. It also sells RV parts and prepares insurance damage estimates.",  "g": [
    "service center",
@@ -21,7 +21,7 @@ window.RV_LISTINGS_AK = [
    "maintenance"
   ],  "base": "anchorage",  "areas": [
    "fairbanks"
-  ],  "region": "Anchorage and Fairbanks, AK",  "spec": null,  "reg": "anchorage-ak"
+  ],  "region": "Anchorage and Fairbanks, AK",  "spec": null,  "reg": "anchorage-ak",  "pg": "/business/alaska/gonorth-alaska"
  },
  {  "n": "Alignment Center and Alaska Car & Truck",  "c": "Anchorage, AK",  "p": "(907) 563-3773",  "u": "https://www.alignmentcenterak.com/Services/RV-Repair-Anchorage-AK",  "t": "center",  "e": false,  "r": true,  "d": "Alignment Center and Alaska Car & Truck is an Anchorage repair shop that advertises RV repair and maintenance for all types of recreational vehicles. Its RV service list includes auto-electrical repairs, brake system repair, suspension repair, heating and cooling, water heater repair and wheel alignments. It is a fixed shop location in Anchorage rather than a mobile service.",  "g": [
    "service center",
@@ -30,7 +30,7 @@ window.RV_LISTINGS_AK = [
    "alignment"
   ],  "base": "anchorage",  "areas": [
    "anchorage"
-  ],  "region": "Anchorage",  "spec": null,  "reg": "anchorage-ak"
+  ],  "region": "Anchorage",  "spec": null,  "reg": "anchorage-ak",  "pg": "/business/alaska/alignment-center-and-alaska-car-and-truck"
  },
  {  "n": "Ma's Way RV Rentals",  "c": "Anchorage, AK",  "p": "(907) 884-5350",  "u": "https://masrvalaska.com/rv-maintenance-repairs/",  "t": "both",  "e": false,  "r": true,  "d": "Ma's Way RV Rentals offers RV maintenance and repair in Anchorage through a dedicated repair page, with both mobile and in-shop options. The listed services include fresh-water system service, leak and roof-seal inspection, fluid top-offs, house battery and generator service, propane appliance service, and gas-engine lube, oil and filter changes. The shop rate is $145 per hour with a one-hour minimum.",  "g": [
    "mobile tech",
@@ -38,7 +38,7 @@ window.RV_LISTINGS_AK = [
    "maintenance"
   ],  "base": "anchorage",  "areas": [
    "anchorage"
-  ],  "region": null,  "spec": "Mobile or in-shop RV maintenance and repair",  "reg": "anchorage-ak"
+  ],  "region": null,  "spec": "Mobile or in-shop RV maintenance and repair",  "reg": "anchorage-ak",  "pg": "/business/alaska/mas-way-rv-rentals"
  },
  {  "n": "Alaska Family Details",  "c": "Anchorage, AK",  "p": "907-602-6604",  "u": "https://www.alaskafamilydetails.com/",  "t": "center",  "e": false,  "r": true,  "d": "Alaska Family Details is a family-owned Anchorage business that services and repairs motorhomes, camper vans and travel trailers, working by appointment at its shop and storage lots. Beyond detailing and winterization, the site lists coach battery systems, appliances, generators, inverters/converters, 110VAC systems, plumbing, propane appliance diagnostics, chassis repairs and automotive systems diagnostics and repair. It explicitly advertises vehicle chassis repairs and maintenance.",  "g": [
    "service center",
@@ -47,7 +47,7 @@ window.RV_LISTINGS_AK = [
    "electrical"
   ],  "base": "anchorage",  "areas": [
    "anchorage"
-  ],  "region": null,  "spec": null,  "reg": "anchorage-ak"
+  ],  "region": null,  "spec": null,  "reg": "anchorage-ak",  "pg": "/business/alaska/alaska-family-details"
  },
  {  "n": "Alaska Performance RV & Marine",  "c": "Anchorage, AK",  "p": "(907) 522-8965",  "u": "https://alaskaperformancerv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Alaska Performance RV and Marine is an Anchorage RV service center that has served Alaskans since 1997. It provides RV repair and maintenance plus parts and accessories, and it is a preferred repair center for multiple insurance companies. The RV service list covers accessory installations, air bags, appliance repair, awnings, body repairs, custom work, de-winterize and winterize, electrical repairs, fresh water systems, heating and cooling, interior and exterior fit and finish repairs, jack and levelers, lighting, LP repairs, roof racks and ladders, roofing, RV electronics, sealants, slide outs, steps, toilet repairs, towing products, trailer bearings and brakes, trailer wiring and water heaters. It is also Alaska's only factory outlet for Bigfoot RV truck campers and trailers.",  "g": [
    "service center",
@@ -55,7 +55,7 @@ window.RV_LISTINGS_AK = [
    "maintenance"
   ],  "base": "anchorage",  "areas": [
    "anchorage"
-  ],  "region": "Anchorage",  "spec": null,  "reg": "anchorage-ak"
+  ],  "region": "Anchorage",  "spec": null,  "reg": "anchorage-ak",  "pg": "/business/alaska/alaska-performance-rv-and-marine"
  },
  {  "n": "Dependable RV",  "c": "Anchorage, AK",  "p": "(907) 344-4337",  "u": "https://www.dependableakrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Dependable RV is an Anchorage RV dealer with a service department that repairs and maintains motorhomes and travel trailers. The service page invites customers to bring an RV in for evaluation or request a service appointment, and the dealer also lists locations in Soldotna and Wasilla. It prioritizes service appointments for customers who purchased a motorhome or travel trailer from Dependable Used Cars LLC.",  "g": [
    "service center",
@@ -65,7 +65,7 @@ window.RV_LISTINGS_AK = [
    "anchorage",
    "soldotna",
    "wasilla"
-  ],  "region": "Anchorage with the Kenai Peninsula and the Mat-Su Valley",  "spec": null,  "reg": "anchorage-ak"
+  ],  "region": "Anchorage with the Kenai Peninsula and the Mat-Su Valley",  "spec": null,  "reg": "anchorage-ak",  "pg": "/business/alaska/dependable-rv"
  },
  {  "n": "Great Alaskan Holidays",  "c": "Anchorage, AK",  "p": "907-248-7777",  "u": "https://www.greatalaskanholidays.com/pages/rv-parts-service",  "t": "center",  "e": false,  "r": false,  "d": "Great Alaskan Holidays is an Anchorage motorhome dealership and rental company that also runs a large RV parts and service center. It describes itself as the only motorhome dealership and rental company in Alaska that is a certified Winnebago Warranty Center. The service department inspects and tests chassis and coach components, runs a preventive maintenance program, and prioritizes service appointments for customers who purchased a motorhome or trailer from the company.",  "g": [
    "service center",
@@ -74,7 +74,7 @@ window.RV_LISTINGS_AK = [
    "maintenance"
   ],  "base": "anchorage",  "areas": [
    "anchorage"
-  ],  "region": "Anchorage",  "spec": null,  "reg": "anchorage-ak"
+  ],  "region": "Anchorage",  "spec": null,  "reg": "anchorage-ak",  "pg": "/business/alaska/great-alaskan-holidays"
  },
  {  "n": "Valley RV Center",  "c": "Palmer, AK",  "p": "(907) 745-7747",  "u": "https://www.valleyrvcenter.com/service-department/",  "t": "center",  "e": false,  "r": false,  "d": "Valley RV Center is a Palmer RV dealer with a service department staffed by professional RV technicians who repair all makes and models of recreational vehicles. The shop performs warranty work on Keystone, Northwood and Forest River models and honors most extended service contracts. Services include winterization and de-winterization, wheel bearing repack and brake inspection, roof and seam inspections, battery service, major systems checks and appliance servicing.",  "g": [
    "service center",
@@ -83,7 +83,7 @@ window.RV_LISTINGS_AK = [
   ],  "base": "palmer",  "areas": [
    "palmer",
    "wasilla"
-  ],  "region": "Anchorage and the Mat-Su Valley",  "spec": null,  "reg": "anchorage-ak"
+  ],  "region": "Anchorage and the Mat-Su Valley",  "spec": null,  "reg": "anchorage-ak",  "pg": "/business/alaska/valley-rv-center"
  },
  {  "n": "Camper Valley RV",  "c": "Wasilla, AK",  "p": "(907) 376-8100",  "u": "https://campervalleyrv.com/parts-service/",  "t": "center",  "e": false,  "r": false,  "d": "Camper Valley RV is a Wasilla RV dealer with a five bay RV service and parts center staffed by certified RV technicians. It runs a winterization drive-through for customers and performs RV repair and maintenance work at its Wasilla location. It is also the Alaska dealer for Outdoors RV trailers.",  "g": [
    "service center",
@@ -92,7 +92,7 @@ window.RV_LISTINGS_AK = [
   ],  "base": "wasilla",  "areas": [
    "wasilla",
    "palmer"
-  ],  "region": "Anchorage and the Mat-Su Valley",  "spec": null,  "reg": "anchorage-ak"
+  ],  "region": "Anchorage and the Mat-Su Valley",  "spec": null,  "reg": "anchorage-ak",  "pg": "/business/alaska/camper-valley-rv"
  },
  {  "n": "Kenai Peninsula RV Parts",  "c": "Soldotna, AK",  "p": "907-262-2700",  "u": "https://www.kprvparts.com/",  "t": "center",  "e": false,  "r": false,  "d": "Kenai Peninsula RV Parts is a Soldotna RV parts and service business on the Kenai Peninsula. It sells RV parts including awnings, steps, water heaters, furnaces, toilets and appliances, and offers RV service performed by its master technician. It also works with a mobile RV repair service at the store and on the road.",  "g": [
    "parts",
@@ -101,7 +101,7 @@ window.RV_LISTINGS_AK = [
    "soldotna",
    "kenai",
    "sterling"
-  ],  "region": "The Kenai Peninsula",  "spec": "RV parts and repair",  "reg": "kenai-ak"
+  ],  "region": "The Kenai Peninsula",  "spec": "RV parts and repair",  "reg": "kenai-ak",  "pg": "/business/alaska/kenai-peninsula-rv-parts"
  },
  {  "n": "Arctic Mobile RV Service and Repair LLC",  "c": "Fairbanks, AK",  "p": "907-460-7888",  "u": "https://arctic-rv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Arctic Mobile RV Service and Repair LLC is a mobile RV repair business based in Fairbanks that comes to the customer for service. It specializes in affordable winterization, dewinterization, inspections and RV system repairs. Work includes battery testing, replacement and upgrades, solar panel installation, roof and vent sealing, water heater flush and anode replacement, appliance repair and replacement, and pre-purchase sale inspections.",  "g": [
    "mobile tech",
@@ -109,7 +109,7 @@ window.RV_LISTINGS_AK = [
   ],  "base": "fairbanks",  "areas": [
    "fairbanks",
    "north pole"
-  ],  "region": "Fairbanks and the Interior",  "spec": null,  "reg": "interior-ak"
+  ],  "region": "Fairbanks and the Interior",  "spec": null,  "reg": "interior-ak",  "pg": "/business/alaska/arctic-mobile-rv-service-and-repair-llc"
  },
  {  "n": "Campside RV Repair LLC",  "c": "Fairbanks, AK",  "p": "907-978-8700",  "u": "https://campside-rv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Campside RV Repair LLC is a mobile RV repair business in Fairbanks owned and operated by an NRVTA-trained, RVTAA-certified technician. It travels to the customer to perform RV maintenance and repair rather than requiring the RV to be brought to a shop. Services cover air conditioners, awnings, absorption refrigerators, battery service, brakes, bearings and suspension on towable RVs, DOT lighting, electrical systems 12vDC and 120vAC, exterior sealants, furnace, leveling systems and stabilizers, propane systems, roof membrane and sealants, slide seals, water heaters, and winterization and de-winterization. It also offers an emergency departure service for stuck slides or leveling systems.",  "g": [
    "mobile tech",
@@ -118,14 +118,14 @@ window.RV_LISTINGS_AK = [
   ],  "base": "fairbanks",  "areas": [
    "fairbanks",
    "north pole"
-  ],  "region": "Fairbanks and the Interior",  "spec": null,  "reg": "interior-ak"
+  ],  "region": "Fairbanks and the Interior",  "spec": null,  "reg": "interior-ak",  "pg": "/business/alaska/campside-rv-repair-llc"
  },
  {  "n": "H & H Service",  "c": "Fairbanks, AK",  "p": "(907) 479-0834",  "u": "https://h-hservice.com/rv-repair/",  "t": "center",  "e": false,  "r": false,  "d": "H & H Service is a Fairbanks shop with an RV department and is fully stocked for RV work. The RV department performs winterization and de-winterization, fresh water tank service and sanitation, full coach inspections, and coach electrical diagnosis and repair. It also does RV coach front rebuilds, flooring and furniture work and roof resealing.",  "g": [
    "service center",
    "maintenance"
   ],  "base": "fairbanks",  "areas": [
    "fairbanks"
-  ],  "region": "Fairbanks and the Interior",  "spec": "RV department",  "reg": "interior-ak"
+  ],  "region": "Fairbanks and the Interior",  "spec": "RV department",  "reg": "interior-ak",  "pg": "/business/alaska/h-and-h-service"
  },
  {  "n": "Freedom Adrift RV Tech",  "c": "Fairbanks, AK",  "p": "(907) 888-7370",  "u": "https://www.freedomadriftrvtech.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Freedom Adrift RV Tech is a mobile RV repair service run by an advanced certified RV technician and solar specialist who spends summers in Alaska. The business performs repairs on appliances, air conditioners, electrical systems, hydraulics and leveling, plumbing and water systems, propane systems and solar systems. It also offers tank cleaning, tank sensor restore, water heater flush, anode rod replacement and fresh water tank sanitation.",  "g": [
    "mobile tech",
@@ -133,7 +133,7 @@ window.RV_LISTINGS_AK = [
    "maintenance"
   ],  "base": "fairbanks",  "areas": [
    "fairbanks"
-  ],  "region": "Fairbanks and the Interior",  "spec": "Seasonal Alaska coverage",  "reg": "interior-ak"
+  ],  "region": "Fairbanks and the Interior",  "spec": "Seasonal Alaska coverage",  "reg": "interior-ak",  "pg": "/business/alaska/freedom-adrift-rv-tech"
  },
  {  "n": "Price RV Repair",  "c": "North Pole, AK",  "p": "907-651-6626",  "u": "https://www.pricervrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Price RV Repair is a dedicated RV repair business in North Pole near Badger. It performs appliance repairs on water heaters, refrigerators, furnaces and air conditioners, roof repairs from resealing to roof rebuilds, water system work including winterization, de-winterization, leaks and pump replacements, slide out diagnosis and repair, and full RV inspections. It also offers mobile callouts to come to the customer for diagnosis and repair.",  "g": [
    "mobile tech",
@@ -142,7 +142,7 @@ window.RV_LISTINGS_AK = [
   ],  "base": "north pole",  "areas": [
    "north pole",
    "fairbanks"
-  ],  "region": "Fairbanks and the Interior",  "spec": null,  "reg": "interior-ak"
+  ],  "region": "Fairbanks and the Interior",  "spec": null,  "reg": "interior-ak",  "pg": "/business/alaska/price-rv-repair"
  },
  {  "n": "Alcan Legends Auto & Towing",  "c": "Tok, AK",  "p": "(907) 883-5508",  "u": "https://www.alcanlegendsautoandtowing.com/RV-Repair",  "t": "center",  "e": true,  "r": true,  "d": "Alcan Legends Auto and Towing is an auto and towing shop in Tok that advertises motorhome and RV repair. Its RV repair services include leaf spring replacement, welding and general repair, and it serves Tok, Delta Junction and the surrounding area with 24 hour towing and roadside assistance.",  "g": [
    "service center",
@@ -151,7 +151,7 @@ window.RV_LISTINGS_AK = [
   ],  "base": "tok",  "areas": [
    "tok",
    "delta junction"
-  ],  "region": "Fairbanks and the Interior",  "spec": "RV repair at an auto and towing shop",  "reg": "interior-ak"
+  ],  "region": "Fairbanks and the Interior",  "spec": "RV repair at an auto and towing shop",  "reg": "interior-ak",  "pg": "/business/alaska/alcan-legends-auto-and-towing"
  },
  {  "n": "Cache Camper Manufacturing, Inc.",  "c": "Wasilla, AK",  "p": "(907) 745-4061",  "u": "https://cachecamper.com/repair/",  "t": "center",  "e": false,  "r": false,  "d": "Cache Camper Manufacturing is a Wasilla camper and RV builder with a repair and service department that also takes on work many shops turn away. The repair page lists technician and appliance diagnosis and repair for AC units, furnaces, water heaters, refrigerators, hydraulics, slide-outs, electrical diagnosis and component replacement, and landing gear, plus express work such as winterization and de-winterization, windows, jacks, awnings, batteries, bearing repack or replacement, and observation cameras. It also handles mid-sized to major repairs including water damage, framing, re-siding, roof membrane and complete roof replacement, class-C cabover rebuilds, rotted floors, and rafter replacement, and it does insurance collision repairs. The business works from its shop at 7593 E Ashmore Ave in Wasilla.",  "g": [
    "RV repair",
@@ -162,18 +162,18 @@ window.RV_LISTINGS_AK = [
   ],  "base": "wasilla",  "areas": [
    "wasilla",
    "palmer"
-  ],  "region": null,  "spec": "shop only, no mobile",  "reg": "anchorage-ak"
+  ],  "region": null,  "spec": "shop only, no mobile",  "reg": "anchorage-ak",  "pg": "/business/alaska/cache-camper-manufacturing-inc"
  },
  {  "n": "Adventure World",  "c": "Sterling, AK",  "p": "907-741-9294",  "u": "https://adventureworldalaska.com/",  "t": "center",  "e": false,  "r": false,  "d": "Adventure World is an RV parts and service business on the Kenai Peninsula in Sterling. The site describes a full service repair facility along with a well stocked RV parts store, and it installs the parts it sells. It is a fixed shop location rather than a mobile service.",  "g": [
    "RV repair",
    "service center",
    "parts"
-  ],  "base": "sterling",  "areas": [],  "region": "Kenai Peninsula",  "spec": "shop only, no mobile",  "reg": "kenai-ak"
+  ],  "base": "sterling",  "areas": [],  "region": "Kenai Peninsula",  "spec": "shop only, no mobile",  "reg": "kenai-ak",  "pg": "/business/alaska/adventure-world"
  },
  {  "n": "Kyllonen's RV Park",  "c": "Anchor Point, AK",  "p": "(877) 235-7762",  "u": "https://www.kyllonensrvpark.com/onsiteservices",  "t": "center",  "e": false,  "r": false,  "d": "Kyllonen's RV Park in Anchor Point offers on-site camper repair and upgrades at the park from May through September. The on-site services page lists general RV repair, lithium battery conversions, solar panel systems, DC to DC chargers, diesel heater installations, overall camper health inspection, and maintenance check up. The park also offers mobile service in the Lower 48 states October through April.",  "g": [
    "RV repair",
    "solar",
    "appliance repair"
-  ],  "base": "anchor point",  "areas": [],  "region": null,  "spec": "on site at the RV park, May through September",  "reg": "kenai-ak"
+  ],  "base": "anchor point",  "areas": [],  "region": null,  "spec": "on site at the RV park, May through September",  "reg": "kenai-ak",  "pg": "/business/alaska/kyllonens-rv-park"
  }
 ];

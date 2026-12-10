@@ -277,9 +277,7 @@
       // A couple of these businesses have lost their website (one domain is
       // parked, one was replaced by an unrelated template). Render the name as
       // plain text and drop the link rather than send someone to dead air.
-      var name = x.u
-        ? '<a href="' + esc(x.u) + '" target="_blank" rel="noopener" data-lk="' + lkn + '" data-lk-st="' + esc(ST) + '" data-lk-kind="site">' + esc(x.n) + '</a>'
-        : esc(x.n);
+      var name = '<a href="' + esc(x.pg) + '">' + esc(x.n) + '</a>';
       var site = x.u
         ? '<a class="listing-go" href="' + esc(x.u) + '" target="_blank" rel="noopener" data-lk="' + lkn + '" data-lk-st="' + esc(ST) + '" data-lk-kind="site">Visit site &rarr;</a>'
         : '';

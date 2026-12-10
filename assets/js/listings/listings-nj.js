@@ -7,47 +7,47 @@ window.RV_LISTINGS_NJ = [
    "emergency"
   ],  "base": "southampton",  "areas": [
    "southampton"
-  ],  "region": null,  "spec": null,  "reg": "south-jersey"
+  ],  "region": null,  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/shore-rv-repair"
  },
  {  "n": "RV Engineers",  "c": "Bordentown, NJ",  "p": "(609) 400-1123",  "u": "https://rvengineers.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Engineers is a mobile RV repair service for RV owners throughout New Jersey and eastern Pennsylvania. Backed by engineering degrees, it brings diagnostics and repairs from a fully equipped service van with a 30 amp hookup. It is based in Bordentown and generally travels up to 100 miles.",  "g": [
    "mobile tech"
   ],  "base": "bordentown",  "areas": [
    "bordentown"
-  ],  "region": null,  "spec": null,  "reg": "central-jersey"
+  ],  "region": null,  "spec": null,  "reg": "central-jersey",  "pg": "/business/newjersey/rv-engineers"
  },
  {  "n": "NJ RVing",  "c": "Flemington, NJ",  "p": "(908) 437-8679",  "u": "https://njrving.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "NJ RVing is an experienced mobile repair service based out of Flemington that comes to you. Its technicians repair and replace everything from your generator and A/C to your slide-out, hot water heater, awning and body work. It services Class A, Class C, fifth wheels, travel trailers and camping trailers, and typically works within 40 minutes of Flemington.",  "g": [
    "mobile tech"
   ],  "base": "flemington",  "areas": [
    "flemington"
-  ],  "region": "Central NJ",  "spec": null,  "reg": "central-jersey"
+  ],  "region": "Central NJ",  "spec": null,  "reg": "central-jersey",  "pg": "/business/newjersey/nj-rving"
  },
  {  "n": "Atlantic Mobile RV Repair Services",  "c": "Lincroft, NJ",  "p": "(908)948-8292",  "u": "https://www.atlanticmobilervrepairservices.com/services",  "t": "mobile",  "e": true,  "r": false,  "d": "Atlantic Mobile RV Repair Services is a mobile RV repair business based in Lincroft. It repairs AC, furnaces, traditional water heaters, refrigerators, slides, awnings, stabilizers and levelers, and offers seasonal maintenance, roof maintenance and resealing, fresh water winterizing and de-winterizing, and new RV orientation. It also offers an Emergency Departure Service to get you on the road fast.",  "g": [
    "mobile tech",
    "emergency"
   ],  "base": "lincroft",  "areas": [
    "lincroft"
-  ],  "region": null,  "spec": null,  "reg": "central-jersey"
+  ],  "region": null,  "spec": null,  "reg": "central-jersey",  "pg": "/business/newjersey/atlantic-mobile-rv-repair-services"
  },
  {  "n": "Jersey RV L.L.C.",  "c": "Monmouth County, NJ",  "p": "732-305-0539",  "u": "https://www.jerseyrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Jersey RV L.L.C. is a mobile RV repair business serving Monmouth County, New Jersey. It diagnoses and repairs RV electrical, plumbing, appliances and slide-outs right in your driveway, storage lot or campsite. It also does roof leak repair and reseals, winterizing and de-winterizing, and maintenance, repair and inspections of fresh water, wastewater, LP gas and electrical systems.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Monmouth County",  "spec": null,  "reg": "central-jersey"
+  ],  "base": null,  "areas": [],  "region": "Monmouth County",  "spec": null,  "reg": "central-jersey",  "pg": "/business/newjersey/jersey-rv-l-l-c"
  },
  {  "n": "SLK Mobile RV Service",  "c": "Barnegat, NJ",  "p": "(609) 607-7977",  "u": "https://slkrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "SLK Mobile RV Service provides on-location RV repair and maintenance across New Jersey. With more than 15 years of experience, it is enrolled in ongoing RVIA-approved training in all areas of repair and maintenance. It brings the quality of a full service shop to wherever you are, serving all of New Jersey from its base in Barnegat.",  "g": [
    "mobile tech"
   ],  "base": "barnegat",  "areas": [
    "barnegat"
-  ],  "region": null,  "spec": null,  "reg": "south-jersey"
+  ],  "region": null,  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/slk-mobile-rv-service"
  },
  {  "n": "South Jersey RV Repair",  "c": "Southern New Jersey",  "p": "856 723 2118",  "u": "https://southjerseyrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "South Jersey RV Repair is a full service on-site RV and mobile home repair and service company that has been servicing the South Jersey area for more than 25 years. It does everything from preparing your unit for the season to repairing slideouts, air conditioners, water heaters and roofs. It also offers emergency service, with all services performed on-site.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "Southern New Jersey",  "spec": null,  "reg": "south-jersey"
+  ],  "base": null,  "areas": [],  "region": "Southern New Jersey",  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/south-jersey-rv-repair"
  },
  {  "n": "Ken's RV Service",  "c": "Sicklerville, NJ",  "p": "856-740-0314",  "u": "http://www.kensrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Ken's RV Service offers RV repairs in the South Jersey area from Sicklerville, with over 40 years of experience fixing RVs. It handles major and minor RV repairs including air-conditioning units and electrical systems, and will come to your home, campground, or storage facility. It also offers RV winterization services and will work with warranties.",  "g": [
    "mobile tech"
   ],  "base": "sicklerville",  "areas": [
    "sicklerville"
-  ],  "region": "South Jersey",  "spec": null,  "reg": "south-jersey"
+  ],  "region": "South Jersey",  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/kens-rv-service"
  },
  {  "n": "Crossroads Trailers",  "c": "Newfield, NJ",  "p": "(856) 697-4497",  "u": "https://www.crossroadstrailers.com/mobile-rv-service",  "t": "both",  "e": false,  "r": false,  "d": "Crossroads Trailers is a dealer and service department in Newfield offering on-site or roadside RV repairs from certified technicians with decades of experience. Its mobile RV repair team handles fifth wheels, travel trailers, motorhomes and destination trailers, doing plumbing, air conditioning repairs, roof work, furnace repairs, hot water heater work, winterization, de-winterization, electrical work, body repair and awning repair. The mobile team travels anywhere in the South Jersey area.",  "g": [
    "service center",
@@ -64,116 +64,116 @@ window.RV_LISTINGS_NJ = [
    "galloway",
    "toms river",
    "cape may"
-  ],  "region": "South Jersey",  "spec": null,  "reg": "south-jersey"
+  ],  "region": "South Jersey",  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/crossroads-trailers"
  },
  {  "n": "Weldon Mobile RV Service",  "c": "NY-NJ-PA Tri-State Area",  "p": "(918) 649-7210",  "u": "https://weldonrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Weldon Mobile RV Service is a mobile RV repair business serving the NY-NJ-PA tri-state area. It charges an hourly rate plus a service fee that covers travel to your location inside of one hour drive, and offers a 90 day labor warranty. The site is new and is still being expanded.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "NY-NJ-PA Tri-State Area",  "spec": null,  "reg": "central-jersey"
+  ],  "base": null,  "areas": [],  "region": "NY-NJ-PA Tri-State Area",  "spec": null,  "reg": "central-jersey",  "pg": "/business/newjersey/weldon-mobile-rv-service"
  },
  {  "n": "Bordonaro's RV Life Service & Repair",  "c": "Morris, Warren, Hunterdon, Sussex and Somerset counties, NJ",  "p": "347-633-4407",  "u": "https://bordonarosrvlife.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Bordonaro's RV Life Service & Repair is a mobile RV repair and maintenance business that travels to the customer and works on Class A and Class C motorhomes, Class B camping vans, fifth wheels, tow-behind trailers and pop-up campers. It handles appliances, plumbing, electrical, heating and cooling, doors, roof vents, winterizing and de-winterizing, roof seal inspection and maintenance, and pre-delivery inspections. It is an insured, family- and veteran-owned business whose service area covers parts of Morris, Warren, Hunterdon, Sussex and Somerset counties.",  "g": [
    "mobile tech",
    "winterizing",
    "inspections"
-  ],  "base": null,  "areas": [],  "region": "Morris, Warren, Hunterdon, Sussex and Sommerset Counties",  "spec": null,  "reg": "north-jersey"
+  ],  "base": null,  "areas": [],  "region": "Morris, Warren, Hunterdon, Sussex and Sommerset Counties",  "spec": null,  "reg": "north-jersey",  "pg": "/business/newjersey/bordonaros-rv-life-service-and-repair"
  },
  {  "n": "84 RV Rentals & Service",  "c": "Sussex and Sussex County, NJ",  "p": "(973) 875-4961",  "u": "https://www.84rv.com/rv-service/",  "t": "center",  "e": false,  "r": false,  "d": "84 RV Rentals & Service is an RV dealer, rental and service business in Sussex, New Jersey, whose service department repairs and maintains RVs regardless of where they were bought. It is an approved warranty service center for Forest River, Thor and more than 30 other manufacturers and is authorized for Norcold and Dometic refrigerator recalls. Its RVDA-RVIA certified technicians pack wheel bearings, reseal and replace roofs, service propane systems, and repair slide-outs, hydraulic jacks and plumbing.",  "g": [
    "rv service center",
    "warranty",
    "parts"
-  ],  "base": "sussex",  "areas": [],  "region": "Sussex County",  "spec": "Approved warranty service center for Forest River, Thor and over 30 manufacturers",  "reg": "north-jersey"
+  ],  "base": "sussex",  "areas": [],  "region": "Sussex County",  "spec": "Approved warranty service center for Forest River, Thor and over 30 manufacturers",  "reg": "north-jersey",  "pg": "/business/newjersey/84-rv-rentals-and-service"
  },
  {  "n": "Hampton RV Trailer Sales & Service",  "c": "Newton and Sussex County, NJ",  "p": "(973) 300-0774",  "u": "https://www.hamptonrv.com/service/",  "t": "center",  "e": false,  "r": false,  "d": "Hampton RV Trailer Sales & Service is a trailer and RV sales and service business on Hampton House Road in Newton, New Jersey. Its service department works on roofs, appliances, slide-outs, awnings, bearings and roof leaks for trailers, campers and RVs, and does body work with more than 32 years in the auto body industry. It sells and services Diamond C, Maxx-D and Felling trailers and offers Fluid Film corrosion protection.",  "g": [
    "rv service center",
    "trailer",
    "body shop"
-  ],  "base": "newton",  "areas": [],  "region": "Newton, NJ",  "spec": null,  "reg": "north-jersey"
+  ],  "base": "newton",  "areas": [],  "region": "Newton, NJ",  "spec": null,  "reg": "north-jersey",  "pg": "/business/newjersey/hampton-rv-trailer-sales-and-service"
  },
  {  "n": "Hayden's Service Center",  "c": "Sparta and Sussex County, NJ",  "p": "(973) 729-3938",  "u": "https://www.haydensservicecenter.com/motorhome-services",  "t": "center",  "e": false,  "r": true,  "d": "Hayden's Service Center is a motorhome and RV repair shop on Demarest Road in Sparta, New Jersey. It does engine diagnostics and engine repair and rebuild for gas and diesel motorhomes, transmission repair, complete chassis inspection and repair, suspension and steering repair, brake service, drivetrain and axle repair and cooling system service. It also performs oil changes, tire rotations, radiator flushes and pre-trip checks.",  "g": [
    "rv service center",
    "chassis",
    "engine"
-  ],  "base": null,  "areas": [],  "region": "Sparta, NJ",  "spec": null,  "reg": "north-jersey"
+  ],  "base": null,  "areas": [],  "region": "Sparta, NJ",  "spec": null,  "reg": "north-jersey",  "pg": "/business/newjersey/haydens-service-center"
  },
  {  "n": "Gerber RV Truck & Bus",  "c": "Hackensack and Bergen County, NJ",  "p": "(201) 880-7124",  "u": "https://gerberrvtruckandbus.com/appliance",  "t": "center",  "e": false,  "r": true,  "d": "Gerber RV Truck & Bus is a family-owned RV, truck and bus repair business that has operated since 1973 at a 22,000-square-foot service center on Burlews Court in Hackensack, New Jersey. It repairs RV appliances including Dometic and Norcold refrigerators, Atwood water heaters and Onan generators, and it works on Ford and Spartan chassis. It also does RV body and collision repair, roof repair and hitch and tow-bar installation.",  "g": [
    "rv service center",
    "appliances",
    "body shop"
-  ],  "base": "hackensack",  "areas": [],  "region": "Hackensack, NJ",  "spec": null,  "reg": "north-jersey"
+  ],  "base": "hackensack",  "areas": [],  "region": "Hackensack, NJ",  "spec": null,  "reg": "north-jersey",  "pg": "/business/newjersey/gerber-rv-truck-and-bus"
  },
  {  "n": "Country Classic Auto Body",  "c": "Wantage and Sussex County, NJ",  "p": "(973)-702-3333",  "u": "https://www.countryclassicautobody.com/",  "t": "center",  "e": false,  "r": true,  "d": "Country Classic Auto Body is a collision and RV repair center on County Road 628 in Wantage, New Jersey, in business since 1981. It repairs all types of RV units from pop-up trailers to bus-style motorhomes, along with fire trucks, emergency service vehicles, DPW vehicles and buses. It operates a large-vehicle repair shop and is a registered New Jersey licensed truck repair facility.",  "g": [
    "body shop",
    "rv service center",
    "collision"
-  ],  "base": null,  "areas": [],  "region": "Sussex County, NJ",  "spec": null,  "reg": "north-jersey"
+  ],  "base": null,  "areas": [],  "region": "Sussex County, NJ",  "spec": null,  "reg": "north-jersey",  "pg": "/business/newjersey/country-classic-auto-body"
  },
  {  "n": "Keep Them Rolling Trailer Repair",  "c": "Morris, Sussex, Warren and Hunterdon counties, NJ",  "p": "973-651-1045",  "u": "https://keepthemrollingtrailer.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "Keep Them Rolling Trailer Repair is a mobile trailer repair business owned by Brad Smith that brings its service truck to the customer across Morris, Sussex, Warren and Hunterdon counties in New Jersey. It repairs brakes, wheel bearings, axles, suspension, electrical and lighting, frames and welding, hydraulics, doors and panels, wheels and tires, and couplers and hitches. On campers and travel trailers it works on the running gear and chassis only, not the living space.",  "g": [
    "mobile tech",
    "trailer",
    "roadside"
-  ],  "base": null,  "areas": [],  "region": "Morris County, NJ and Surrounding Areas",  "spec": null,  "reg": "north-jersey"
+  ],  "base": null,  "areas": [],  "region": "Morris County, NJ and Surrounding Areas",  "spec": null,  "reg": "north-jersey",  "pg": "/business/newjersey/keep-them-rolling-trailer-repair"
  },
  {  "n": "White Horse RV Center",  "c": "Williamstown and southern New Jersey, NJ",  "p": "856.262.1717",  "u": "https://www.whitehorserv.com/service",  "t": "center",  "e": false,  "r": true,  "d": "White Horse RV Center is an RV dealer with service departments in Williamstown and Galloway, New Jersey. Its Williamstown service department does complete roof replacements and repairs, exterior metal replacement, interior walls and ceilings, awnings and toppers, tow bars and wiring, fifth wheel hitches, winterization, slide-out repairs, LP and electrical systems, and wheel bearings, axles and electric brakes. It provides factory-trained warranty service for brands including Jayco, Forest River and Coachmen.",  "g": [
    "rv service center",
    "warranty",
    "parts"
-  ],  "base": "williamstown",  "areas": [],  "region": "NJ",  "spec": null,  "reg": "south-jersey"
+  ],  "base": "williamstown",  "areas": [],  "region": "NJ",  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/white-horse-rv-center"
  },
  {  "n": "JNS RV Service",  "c": "Sewell, NJ",  "p": "856-498-4605",  "u": "https://www.jnsrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "JNS RV Service is a mobile RV repair business that serves the South Jersey area. The site advertises mobile RV repair services and states the business does the work so the customer can do the camping.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "sewell",  "areas": [],  "region": "South Jersey",  "spec": null,  "reg": "south-jersey"
+  ],  "base": "sewell",  "areas": [],  "region": "South Jersey",  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/jns-rv-service"
  },
  {  "n": "Tbar RV Repair",  "c": "Port Monmouth, NJ",  "p": "732-495-1386",  "u": "https://tbarrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Tbar RV Repair is a mobile RV repair service run by Tony Baricevich, a certified RV service technician. The site lists AC and heating repair and maintenance, plumbing and electrical repair, RV exterior work, roof and slide maintenance, RV refrigerator and appliance repair, water heater service, awning and slide topper installation, black and gray tank cleaning and seasonal prep.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "port monmouth",  "areas": [],  "region": null,  "spec": null,  "reg": "central-jersey"
+  ],  "base": "port monmouth",  "areas": [],  "region": null,  "spec": null,  "reg": "central-jersey",  "pg": "/business/newjersey/tbar-rv-repair"
  },
  {  "n": "Advanced Generator and RV Service",  "c": "Monroe Township, NJ",  "p": "732-792-8333",  "u": "http://www.advancedgeneratorandrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Advanced Generator and RV Service is a family owned and operated business in Monroe Township, New Jersey, specializing in general RV repair and service. It works on appliances, generators, electrical systems and accessories, rebuilds starters and alternators for RV and other applications, and repairs air conditioning. Founded in 1994, it expanded into the RV industry in 2001 and employs RVDA/RVIA certified technicians.",  "g": [
    "RV repair",
    "generator service",
    "appliance repair"
-  ],  "base": "monroe township",  "areas": [],  "region": null,  "spec": null,  "reg": "central-jersey"
+  ],  "base": "monroe township",  "areas": [],  "region": null,  "spec": null,  "reg": "central-jersey",  "pg": "/business/newjersey/advanced-generator-and-rv-service"
  },
  {  "n": "Kadco Camping Center",  "c": "Robbinsville, NJ",  "p": "(609) 443-1133",  "u": "http://www.kadcorv.com/service.php",  "t": "center",  "e": false,  "r": false,  "d": "Kadco Camping Center is an RV dealer in Robbinsville, New Jersey, that services all types of RVs. Its service department works on waste systems, air conditioning, refrigerator and range components, LP gas systems, brakes, slide-out rooms, heating, ventilation, generators, fresh water systems, water heaters, leveling and suspension, and sells and installs hitches, tow bars, carriers, tires and wheels. It also services utility trailers and offers winterizing, de-winterizing and storage.",  "g": [
    "RV service center",
    "RV repair",
    "dealer service"
-  ],  "base": "robbinsville",  "areas": [],  "region": null,  "spec": null,  "reg": "central-jersey"
+  ],  "base": "robbinsville",  "areas": [],  "region": null,  "spec": null,  "reg": "central-jersey",  "pg": "/business/newjersey/kadco-camping-center"
  },
  {  "n": "EVO Upfitting",  "c": "Toms River, NJ",  "p": "(848) 238-7165",  "u": "https://evoupfitting.com/rv-repair-and-upgrades/",  "t": "center",  "e": false,  "r": false,  "d": "EVO Upfitting is an RV repair, customization and upgrade business in Toms River, New Jersey. Its repair services include electrical and plumbing systems, roof, slide-out and seal repairs, HVAC and appliance service, brake and suspension issues, and interior and exterior damage. It also performs custom RV builds and modifications such as solar power systems, battery upgrades and interior remodels, and offers vehicle wrap graphics.",  "g": [
    "RV repair",
    "upgrades",
    "body work"
-  ],  "base": "toms river",  "areas": [],  "region": null,  "spec": null,  "reg": "south-jersey"
+  ],  "base": "toms river",  "areas": [],  "region": null,  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/evo-upfitting"
  },
  {  "n": "Coastal Mobile RV Repair",  "c": "Villas, NJ",  "p": "609-602-4430",  "u": "https://coastalmobilervrepairnj.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Coastal Mobile RV Repair is a mobile RV repair business based in Villas, New Jersey, that brings repairs to the customer's campground, driveway or storage lot. It services appliances, winterization, 12V and 120V electrical systems, fresh water and waste plumbing, HVAC including air conditioners, heat pumps and furnaces, and slide-out mechanisms, seals, motors and alignment, and offers exterior trailer washing. The site states it is licensed and insured and serves Cape May County owners.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "villas",  "areas": [],  "region": "Cape May County",  "spec": null,  "reg": "south-jersey"
+  ],  "base": "villas",  "areas": [],  "region": "Cape May County",  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/coastal-mobile-rv-repair"
  },
  {  "n": "Happy Camper Mobile RV Repair",  "c": "Cape May, Atlantic and Cumberland counties, NJ",  "p": "(609) 827-7000",  "u": "https://www.happy-camper-mobile-rv-repair.net/",  "t": "mobile",  "e": false,  "r": false,  "d": "Happy Camper Mobile RV Repair is a mobile RV repair business serving Cape May, Atlantic and Cumberland counties in New Jersey. The site lists work on wheels and bearings, pop-outs, batteries and charging systems, air conditioning, tanks, pumps and plumbing, leaks, appliances, winterizing, shrink wrap, power washing and leveling gear.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": null,  "areas": [],  "region": "Cape May, Atlantic and Cumberland County",  "spec": null,  "reg": "south-jersey"
+  ],  "base": null,  "areas": [],  "region": "Cape May, Atlantic and Cumberland County",  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/happy-camper-mobile-rv-repair"
  },
  {  "n": "Jackson Auto Body",  "c": "Jackson, NJ",  "p": "732-928-9292",  "u": "http://www.rvcollisioncenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "Jackson Auto Body is a family owned and operated collision repair shop in Jackson, New Jersey, that has provided full-service RV collision repairs since 1987. Its RV division handles repairs from minor gel coat scratches to complete structural repairs and fabrication, including aluminum skin replacement, side wall and roof repair and replacement, heavy frame repairs, custom paint and color matching, glass replacement, and awning and step repairs.",  "g": [
    "collision",
    "body work",
    "RV repair"
-  ],  "base": "jackson",  "areas": [],  "region": null,  "spec": null,  "reg": "south-jersey"
+  ],  "base": "jackson",  "areas": [],  "region": null,  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/jackson-auto-body"
  },
  {  "n": "Ocean View Trailer Sales",  "c": "Ocean View, NJ",  "p": "(609) 624-0370",  "u": "https://www.oceanviewtrailersale.com/rv-park-model-service",  "t": "both",  "e": false,  "r": false,  "d": "Ocean View Trailer Sales is an RV and park model dealer in Ocean View, New Jersey, with a service department that handles RV and park model repair. It does system and mechanical repairs including air conditioning, furnace and heating, plumbing, water heaters, and electrical and gas and propane systems, and exterior work such as roof repair, body and siding repair, awning service, skirting, and leveling and re-blocking, plus winterization and de-winterization. It services campgrounds in Ocean View and surrounding areas.",  "g": [
    "RV service center",
    "RV repair",
    "dealer service"
-  ],  "base": "ocean view",  "areas": [],  "region": null,  "spec": null,  "reg": "south-jersey"
+  ],  "base": "ocean view",  "areas": [],  "region": null,  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/ocean-view-trailer-sales"
  },
  {  "n": "Offgrid Outlaws RV Repair",  "c": "West Deptford, NJ",  "p": "(609) 445-4603",  "u": "http://www.offgridoutlaws.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Offgrid Outlaws RV Repair is a mobile RV repair business based in West Deptford, New Jersey, that comes to the customer. It repairs electrical systems including batteries and 120/240 volt and 12/24 volt DC systems, appliances such as refrigerators, stoves, ovens and washer/dryers, air conditioners, water heaters and furnaces, water systems, TV and satellite, propane and awnings, and does slide and leveling work. The site states its technicians are NRVTA certified and Grand Design certified and that it services NJ, DE and PA.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "west deptford",  "areas": [],  "region": null,  "spec": null,  "reg": "south-jersey"
+  ],  "base": "west deptford",  "areas": [],  "region": null,  "spec": null,  "reg": "south-jersey",  "pg": "/business/newjersey/offgrid-outlaws-rv-repair"
  }
 ];

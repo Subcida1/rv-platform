@@ -17,12 +17,12 @@ window.RV_LISTINGS_AL = [
    "saraland",
    "theodore",
    "loxley"
-  ],  "region": "the surrounding Gulf Coast",  "spec": null,  "reg": "gulf-coast-al"
+  ],  "region": "the surrounding Gulf Coast",  "spec": null,  "reg": "gulf-coast-al",  "pg": "/business/alabama/rv-tech-services"
  },
  {  "n": "Quick Pro RV",  "c": "Birmingham, AL",  "p": "(205) 299-9423",  "u": "https://quickprorv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Quick Pro RV is a mobile RV repair company based in Birmingham that serves Central Alabama. Its certified technicians travel to campgrounds, driveways, and roadside spots so the RV does not have to be towed to a shop. The business repairs electrical, plumbing, HVAC, and appliances, and performs pre-trip and pre-purchase inspections plus winterization and de-winterization.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": "birmingham",  "areas": [],  "region": "Central Alabama",  "spec": null,  "reg": "birmingham-al"
+  ],  "base": "birmingham",  "areas": [],  "region": "Central Alabama",  "spec": null,  "reg": "birmingham-al",  "pg": "/business/alabama/quick-pro-rv"
  },
  {  "n": "D&N RV Service",  "c": "Guntersville, AL",  "p": "(256) 571-9399",  "u": "https://alabamarvservice.com/",  "t": "both",  "e": false,  "r": true,  "d": "D&N RV Service is a family-owned RV repair shop in Guntersville serving North Central Alabama since 1993. It is an Authorized Forest River Warranty Service Center and a Truma Service Partner with RVTI Master Certified technicians on staff. The shop repairs air conditioning, furnaces, hydronic heating, refrigeration, water heaters, propane systems, plumbing, electrical, generators, slide-outs, leveling systems, roof and structural work, and suspension and brakes on towables. Mobile RV service is available within Marshall County.",  "g": [
    "service center",
@@ -45,7 +45,7 @@ window.RV_LISTINGS_AL = [
    "new hope",
    "madison",
    "athens"
-  ],  "region": "North Central Alabama",  "spec": null,  "reg": "north-al"
+  ],  "region": "North Central Alabama",  "spec": null,  "reg": "north-al",  "pg": "/business/alabama/d-and-n-rv-service"
  },
  {  "n": "Birmingham Mobile RV Repair",  "c": "Birmingham, AL",  "p": "205-855-0510",  "u": "https://mobilervrepairbirmingham.com/",  "t": "mobile",  "e": true,  "r": true,  "d": "Birmingham Mobile RV Repair brings diagnostics and repairs to the customer across the Greater Birmingham Metro Area and Central Alabama. The owner has more than a decade of RV experience, including years as a lead tech at a major Alabama dealership. The business repairs brakes, axles, and suspension on site, and also handles AC, electrical, plumbing, appliances, generators, water heaters, awnings, and slide-outs. It advertises 24/7 emergency mobile service.",  "g": [
    "mobile tech",
@@ -71,15 +71,15 @@ window.RV_LISTINGS_AL = [
    "irondale",
    "center point",
    "pinson"
-  ],  "region": "Central Alabama",  "spec": null,  "reg": "birmingham-al"
+  ],  "region": "Central Alabama",  "spec": null,  "reg": "birmingham-al",  "pg": "/business/alabama/birmingham-mobile-rv-repair"
  },
  {  "n": "Ewing RV Enterprises, LLC",  "c": "South Baldwin, AL",  "p": "(251) 508-3102",  "u": "https://ewingrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Ewing RV Enterprises, LLC provides mobile RV repair and maintenance in South Baldwin, Alabama. Its technicians travel to the customer's home, campsite, or storage location. On-site work covers A/C units, water heaters, furnace diagnostics, refrigerators, propane systems, plumbing, electrical, roof repair and replacement, slide-outs, and hydraulic systems. The business also works with extended warranty and insurance companies.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "South Baldwin",  "spec": null,  "reg": "gulf-coast-al"
+  ],  "base": null,  "areas": [],  "region": "South Baldwin",  "spec": null,  "reg": "gulf-coast-al",  "pg": "/business/alabama/ewing-rv-enterprises-llc"
  },
  {  "n": "Hall's RV",  "c": "Albertville, AL",  "p": "256-894-6235",  "u": "https://www.hallsrvsales.com/",  "t": "center",  "e": false,  "r": false,  "d": "Hall's RV is a family owned and operated RV dealership on US Highway 431 in Albertville, Alabama. Its service department works on roofing, appliances, slide-outs, awnings, plumbing, and electrical systems, and it also runs a stocked parts and accessories department. The business says it will service a unit whether or not it was purchased there.",  "g": [
    "service center"
-  ],  "base": "albertville",  "areas": [],  "region": "Northern Alabama",  "spec": null,  "reg": "north-al"
+  ],  "base": "albertville",  "areas": [],  "region": "Northern Alabama",  "spec": null,  "reg": "north-al",  "pg": "/business/alabama/halls-rv"
  },
  {  "n": "RV Roadway",  "c": "Calera, AL",  "p": "205-663-0046",  "u": "https://www.rvroadway.com/rv-service",  "t": "center",  "e": false,  "r": true,  "d": "RV Roadway operates RV service centers in Calera and Opelika, Alabama. Its certified service department handles annual and pre-trip inspections, appliance repair, slide-out service, electrical systems, plumbing, roof and exterior work, and hitch and tow systems. The listing includes a Chassis and Towing category covering brakes, suspension, hitch setup, and alignment, and the department is open to all RV owners regardless of where they purchased.",  "g": [
    "service center",
@@ -87,7 +87,7 @@ window.RV_LISTINGS_AL = [
   ],  "base": "calera",  "areas": [
    "calera",
    "opelika"
-  ],  "region": null,  "spec": null,  "reg": "birmingham-al"
+  ],  "region": null,  "spec": null,  "reg": "birmingham-al",  "pg": "/business/alabama/rv-roadway"
  },
  {  "n": "Bama RV",  "c": "Dothan, AL",  "p": "(334) 784-0644",  "u": "https://www.bamarv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Bama RV has RV service locations in Dothan and Opelika, Alabama, with over 35 years of combined technician experience. The service teams handle roof repairs and replacements, plumbing and appliance service, collision and body work including fiberglass repairs, and slide-out and awning adjustments. It extends service to Ashford, Headland, Abbeville, Midland City, Fort Rucker, Enterprise, and Ozark. It does not offer on-site service calls.",  "g": [
    "service center",
@@ -101,17 +101,17 @@ window.RV_LISTINGS_AL = [
    "midland city",
    "enterprise",
    "ozark"
-  ],  "region": null,  "spec": "Q: Do you offer on-site service calls? A: No, we don't.",  "reg": "wiregrass-al"
+  ],  "region": null,  "spec": "Q: Do you offer on-site service calls? A: No, we don't.",  "reg": "wiregrass-al",  "pg": "/business/alabama/bama-rv"
  },
  {  "n": "Motor Home Specialist Alabama Service Center",  "c": "Montgomery, AL",  "p": "(334) 288-0331",  "u": "https://www.bluecompassrv.com/locations/alabama/montgomery/service",  "t": "center",  "e": false,  "r": true,  "d": "Motor Home Specialist Alabama Service Center is an RV service and repair center on Troy Highway in Montgomery, Alabama. It has diesel engine specialists on staff and a team that has worked on motorhomes since the dealership opened in 1982. Service includes engine and transmission diagnostics and repairs, chassis service, air suspension, shock absorbers, hitches and tow bars, electrical systems, plumbing, roof and exterior work, and collision repair and body work. It advertises Fast Lane service for select same-day jobs.",  "g": [
    "service center",
    "roadside / chassis",
    "body / collision"
-  ],  "base": "montgomery",  "areas": [],  "region": "Central Alabama",  "spec": null,  "reg": "montgomery-al"
+  ],  "base": "montgomery",  "areas": [],  "region": "Central Alabama",  "spec": null,  "reg": "montgomery-al",  "pg": "/business/alabama/motor-home-specialist-alabama-service-center"
  },
  {  "n": "Clark's RV Center",  "c": "Millbrook, AL",  "p": "(334) 290-2606",  "u": "https://www.clarksrvcenter.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Clark's RV Center runs an RV service department in Millbrook, Alabama, staffed with highly trained technicians. It works on roofs, appliances, slide-outs, and awnings to keep motorhomes and trailers in working order. Customers can call to make an appointment or get help over the phone.",  "g": [
    "service center"
-  ],  "base": "millbrook",  "areas": [],  "region": null,  "spec": null,  "reg": "montgomery-al"
+  ],  "base": "millbrook",  "areas": [],  "region": null,  "spec": null,  "reg": "montgomery-al",  "pg": "/business/alabama/clarks-rv-center"
  },
  {  "n": "Bankston Motor Homes",  "c": "Huntsville, AL",  "p": "256-533-3100",  "u": "https://www.bankstonmotorhomes.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Bankston Motor Homes has provided RV service in Alabama and Tennessee since 1970, with Alabama service locations in Huntsville and Gadsden. It services motorhomes, travel trailers, fifth wheels, and towable RVs, covering roof repair and leak repair, appliance repair, plumbing repair, and electrical repair. The company describes itself as a trusted RV body shop and RV collision repair center and a preferred repair center for most major RV insurance companies.",  "g": [
    "service center",
@@ -119,15 +119,15 @@ window.RV_LISTINGS_AL = [
   ],  "base": "huntsville",  "areas": [
    "huntsville",
    "gadsden"
-  ],  "region": null,  "spec": null,  "reg": "north-al"
+  ],  "region": null,  "spec": null,  "reg": "north-al",  "pg": "/business/alabama/bankston-motor-homes"
  },
  {  "n": "PDC Body Works",  "c": "Level Plains, AL",  "p": "334-598-1800",  "u": "https://www.pdcbodyworks.com/",  "t": "center",  "e": false,  "r": false,  "d": "PDC Body Works is a family-owned auto and RV collision repair shop in Level Plains, Alabama, with over 75 years of collective experience in the auto, RV, and motorhome repair industry. It handles RV body repair on all types of motorhomes, campers, and travel trailers, including fiberglass, gel coat, and structural repair, roof repair, custom painting, and paint matching. It also offers RV pressurized leak checks with Sealtech and handles insurance claims and customer pay repairs.",  "g": [
    "body / collision"
-  ],  "base": "level plains",  "areas": [],  "region": null,  "spec": null,  "reg": "wiregrass-al"
+  ],  "base": "level plains",  "areas": [],  "region": null,  "spec": null,  "reg": "wiregrass-al",  "pg": "/business/alabama/pdc-body-works"
  },
  {  "n": "Double-B RV",  "c": "Red Bay, AL",  "p": "1-(256)-412-0853",  "u": "https://doublebrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Double-B RV is an RV paint and body repair shop at 905 Gate Street NW in Red Bay, Alabama. It has over 27 years in paint and body repair and specializes in RV body, fender, and paint repair. Services include body, paint, buff, full body buff, wash, wax, and headlight refinishing. The shop offers free estimates and a veterans discount.",  "g": [
    "body / collision"
-  ],  "base": "red bay",  "areas": [],  "region": null,  "spec": null,  "reg": "north-al"
+  ],  "base": "red bay",  "areas": [],  "region": null,  "spec": null,  "reg": "north-al",  "pg": "/business/alabama/double-b-rv"
  },
  {  "n": "Kimbrough's RV Repair",  "c": "Muscle Shoals, AL",  "p": "256-381-0797",  "u": "https://www.kimbroughsrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Kimbrough's RV Repair is an RV service business with a centralized location in Muscle Shoals, Alabama, serving Northwestern Alabama. It says it is well equipped to handle the newest models of RV as well as the older generation. The business lists multiple bays so it can handle several projects at once and covers Florence, Decatur, Huntsville, Muscle Shoals, Tuscumbia, and Sheffield.",  "g": [
    "service center"
@@ -137,29 +137,29 @@ window.RV_LISTINGS_AL = [
    "huntsville",
    "tuscumbia",
    "sheffield"
-  ],  "region": "all of North Alabama",  "spec": null,  "reg": "north-al"
+  ],  "region": "all of North Alabama",  "spec": null,  "reg": "north-al",  "pg": "/business/alabama/kimbroughs-rv-repair"
  },
  {  "n": "Tennessee Valley RV",  "c": "Madison, AL",  "p": "(256) 257-0001",  "u": "https://www.tnvalleyrv.com/chassis-services",  "t": "center",  "e": false,  "r": true,  "d": "Tennessee Valley RV runs an RV service center off I-565 in Madison, Alabama, specializing in same-day and express RV service and repair as well as collision damage and custom upgrades. It offers a full range of chassis services for Class A, B, and C motorhomes, including oil changes and engine maintenance, suspension checks, axle and wheel maintenance, and brake inspections. It stocks and sources OEM parts and accepts major insurance and extended warranty policies.",  "g": [
    "service center",
    "roadside / chassis"
   ],  "base": "madison",  "areas": [
    "madison"
-  ],  "region": null,  "spec": null,  "reg": "north-al"
+  ],  "region": null,  "spec": null,  "reg": "north-al",  "pg": "/business/alabama/tennessee-valley-rv"
  },
  {  "n": "Prattville Auto & RV Repair Center LLC",  "c": "Prattville, AL",  "p": "334-365-5085",  "u": "https://www.prattvillerv.com/Prattville-chassis-coach-systems.html",  "t": "center",  "e": false,  "r": true,  "d": "Prattville Auto & RV Repair Center LLC is an auto and RV repair shop at 1259-C South Memorial Dr in Prattville, Alabama. Its chassis systems work includes brakes and brake controls, tires and alignments, tune ups, cooling system and radiator service, fuel injection service, and clutch service. Coach systems work covers electrical, plumbing, furnace, hydraulic, jack and leveling, refrigerator, roof-top air conditioning, roof repair and sealing, and slide-out repairs.",  "g": [
    "service center",
    "roadside / chassis"
-  ],  "base": "prattville",  "areas": [],  "region": null,  "spec": null,  "reg": "montgomery-al"
+  ],  "base": "prattville",  "areas": [],  "region": null,  "spec": null,  "reg": "montgomery-al",  "pg": "/business/alabama/prattville-auto-and-rv-repair-center-llc"
  },
  {  "n": "Vina RV Service Center",  "c": "Vina, AL",  "p": "(256) 668-0224",  "u": "https://www.vinarvservicecenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "Vina RV Service Center is an RV service business in Vina, Alabama. Its stated mission is to provide quality service to its customers, and it says it is ready to schedule an appointment. The business provides warranty work in addition to its other services.",  "g": [
    "service center"
-  ],  "base": "vina",  "areas": [],  "region": null,  "spec": null,  "reg": "north-al"
+  ],  "base": "vina",  "areas": [],  "region": null,  "spec": null,  "reg": "north-al",  "pg": "/business/alabama/vina-rv-service-center"
  },
  {  "n": "Wheels Up Mobile RV Repair LLC",  "c": "Cullman, AL",  "p": "(256) 636-7759",  "u": "https://wheelsupmobilervrepairllc.jobbersites.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Wheels Up Mobile RV Repair LLC is a veteran-owned mobile RV repair business serving Cullman, Alabama, and the surrounding area. Its services include mobile RV repair, furnace repair, water heater replacement and repair, awning repair, roof inspection and re-sealant, A/C replacement, plumbing repair, electrical work, and refrigerator repair. It also inspects used campers and offers a military and first responder discount.",  "g": [
    "mobile tech"
   ],  "base": "cullman",  "areas": [
    "cullman"
-  ],  "region": null,  "spec": null,  "reg": "north-al"
+  ],  "region": null,  "spec": null,  "reg": "north-al",  "pg": "/business/alabama/wheels-up-mobile-rv-repair-llc"
  },
  {  "n": "Certified RV Repair & Inspection",  "c": "Foley, AL",  "p": "850-320-8290",  "u": "https://www.certifiedrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Certified RV Repair & Inspection is a husband-and-wife mobile RV repair and inspection team serving Foley, Gulf Shores, Orange Beach, and Alabama's Gulf Coast. It provides mobile repair for common and urgent issues including AC, electrical, plumbing, appliances, cooling systems, refrigerators, roof repairs, water heaters, and slide-outs. The business also performs pre-purchase RV inspections and is NRVIA certified and insured.",  "g": [
    "mobile tech"
@@ -170,14 +170,14 @@ window.RV_LISTINGS_AL = [
    "summerdale",
    "robertsdale",
    "elberta"
-  ],  "region": "Alabama's Gulf Coast",  "spec": null,  "reg": "gulf-coast-al"
+  ],  "region": "Alabama's Gulf Coast",  "spec": null,  "reg": "gulf-coast-al",  "pg": "/business/alabama/certified-rv-repair-and-inspection"
  },
  {  "n": "Hacketts Mobile RV Repair",  "c": "Gulf Shores, AL",  "p": "251.504.0263",  "u": "https://hackettsmobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Hacketts Mobile RV Repair is a locally owned mobile RV repair business based in Gulf Shores, Alabama. It comes directly to the customer anywhere in Gulf Shores and Baldwin County. Services include comprehensive RV maintenance and repair, winterizing and de-winterizing, awning repairs, annual inspections, and roof sealant work. It advertises 24 hour emergency service.",  "g": [
    "mobile tech",
    "emergency"
   ],  "base": "gulf shores",  "areas": [
    "gulf shores"
-  ],  "region": "Baldwin County",  "spec": null,  "reg": "gulf-coast-al"
+  ],  "region": "Baldwin County",  "spec": null,  "reg": "gulf-coast-al",  "pg": "/business/alabama/hacketts-mobile-rv-repair"
  },
  {  "n": "Capt Pete's Mobile RV Repair",  "c": "Orange Beach, AL",  "p": "305-699-5199",  "u": "https://captpetesmobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Capt Pete's Mobile RV Repair provides mobile RV diagnostics and repair on electrical, plumbing, A/C, slides, awnings, water heaters, steps, leveling, and appliances. It is run by a Certified NRVTA RV Technician and is certified and insured. The business services Gulf Shores, Foley, Orange Beach, Fort Morgan, Perdido Key, and surrounding areas and works with manufacturer warranty departments and extended warranty companies.",  "g": [
    "mobile tech"
@@ -185,7 +185,7 @@ window.RV_LISTINGS_AL = [
    "gulf shores",
    "foley",
    "orange beach"
-  ],  "region": null,  "spec": null,  "reg": "gulf-coast-al"
+  ],  "region": null,  "spec": null,  "reg": "gulf-coast-al",  "pg": "/business/alabama/capt-petes-mobile-rv-repair"
  },
  {  "n": "Veteran RV Repair",  "c": "Birmingham, AL",  "p": "(205) 937-4689",  "u": "https://veteran-rv-repair.net/all-services",  "t": "both",  "e": false,  "r": true,  "d": "Veteran RV Repair is a veteran-owned RV repair business with both mobile and in-shop service based in Birmingham and covering Central Alabama. It is NRVTA certified, licensed, and insured and works on all makes and models of motorhomes, campers, and trailers. It specializes in Cummins and Cummins Onan generators as an authorized Cummins dealer, installs FlexArmor roof systems, and services Aqua-Hot hydronic heating. Its service list includes tires and brakes, hydraulic systems, and general electrical and plumbing repairs.",  "g": [
    "mobile tech",
@@ -201,17 +201,17 @@ window.RV_LISTINGS_AL = [
    "trussville",
    "springville",
    "tuscaloosa"
-  ],  "region": "Central Alabama",  "spec": null,  "reg": "birmingham-al"
+  ],  "region": "Central Alabama",  "spec": null,  "reg": "birmingham-al",  "pg": "/business/alabama/veteran-rv-repair"
  },
  {  "n": "Alabama Campers",  "c": "Tuscaloosa, AL",  "p": "205-409-9016",  "u": "https://www.alabamacampers.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Alabama Campers provides RV service and repair in Tuscaloosa, Alabama. It says it has experts at RV service outfitted to help fix any issue and invites customers to bring their RV by for a check. Sales and service hours are Monday through Saturday.",  "g": [
    "service center"
-  ],  "base": "tuscaloosa",  "areas": [],  "region": null,  "spec": null,  "reg": "birmingham-al"
+  ],  "base": "tuscaloosa",  "areas": [],  "region": null,  "spec": null,  "reg": "birmingham-al",  "pg": "/business/alabama/alabama-campers"
  },
  {  "n": "251 Solutions",  "c": "Irvington, AL",  "p": "1-866-832-6251",  "u": "https://www.251-solutions.com/services/slide-outs",  "t": "mobile",  "e": false,  "r": false,  "d": "251 Solutions provides RV slide-out maintenance and repair in the Mobile, Alabama area, operating from Irvington. Its technicians diagnose electrical and mechanical components, seals, and alignment issues. The business also handles RV electrical systems, plumbing, appliances, general maintenance, and non-structural roof repair.",  "g": [
    "mobile tech"
   ],  "base": "irvington",  "areas": [
    "mobile"
-  ],  "region": null,  "spec": null,  "reg": "gulf-coast-al"
+  ],  "region": null,  "spec": null,  "reg": "gulf-coast-al",  "pg": "/business/alabama/251-solutions"
  },
  {  "n": "South Eastern Campers LLC",  "c": "Thorsby, AL",  "p": "205-955-3054",  "u": "https://www.southeasterncampers.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "South Eastern Campers LLC is a fully mobile RV and camper repair business based in Thorsby, Alabama. It brings its workshop to the customer's driveway or campsite and handles routine fixes as well as insurance and warranty claims. Services include A/C repair and installation, refrigerator, water heater, and furnace service, preventative maintenance such as winterization and oil changes, roof and awning repair and replacement, interior upgrades, appliance repair, and plumbing and LP system work.",  "g": [
    "mobile tech"
@@ -221,55 +221,55 @@ window.RV_LISTINGS_AL = [
    "pelham",
    "chelsea",
    "jemison"
-  ],  "region": "Alabama",  "spec": null,  "reg": "birmingham-al"
+  ],  "region": "Alabama",  "spec": null,  "reg": "birmingham-al",  "pg": "/business/alabama/south-eastern-campers-llc"
  },
  {  "n": "RV Connections",  "c": "Dothan, AL",  "p": "(334) 678-5194",  "u": "https://www.rvconnections.com/rv-service-department-in-florida2",  "t": "center",  "e": false,  "r": false,  "d": "RV Connections operates an RV service department in Dothan, Alabama, with certified and master certified RV technicians. It provides routine maintenance, upgrades, and repairs and offers express RV service with a same-day inspection and repair plan during weekday business hours. The business also does collision work and states it provides outside service to the general drive-in public and non-warranty customers. It is a Cummins Onan Certified Warranty Repair Facility.",  "g": [
    "service center",
    "body / collision"
-  ],  "base": "dothan",  "areas": [],  "region": null,  "spec": "Express RV service is available for all customers other than for customer seeking warranty work that purchased outside the RV Connections group of dealers.",  "reg": "wiregrass-al"
+  ],  "base": "dothan",  "areas": [],  "region": null,  "spec": "Express RV service is available for all customers other than for customer seeking warranty work that purchased outside the RV Connections group of dealers.",  "reg": "wiregrass-al",  "pg": "/business/alabama/rv-connections"
  },
  {  "n": "Waymark RV Service",  "c": "Cullman, AL",  "p": "(659) 226-9811",  "u": "https://waymarkrvservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Waymark RV Service provides mobile RV repair in Cullman, Alabama and surrounding areas. With over 20 years of experience, it handles electrical, plumbing, roof, and appliance repairs. The business comes to the customer at home, a campground, or on the road, and offers 24-hour emergency calls.",  "g": [
    "mobile tech",
    "emergency"
   ],  "base": "cullman",  "areas": [
    "cullman"
-  ],  "region": "Surrounding Areas",  "spec": null,  "reg": "north-al"
+  ],  "region": "Surrounding Areas",  "spec": null,  "reg": "north-al",  "pg": "/business/alabama/waymark-rv-service"
  },
  {  "n": "Tony's RV Solutions",  "c": "Gadsden, AL",  "p": "(256) 312-5974",  "u": "https://tonysrvsolutions.com/northeast-alabama/mobile-rv-repair-cullman",  "t": "mobile",  "e": false,  "r": false,  "d": "Tony's RV Solutions offers convenient on-site mobile RV maintenance and repairs in the Northeast Alabama area, including Cullman, working out of Gadsden. The business operates daily from 8:00 AM to 8:00 PM.",  "g": [
    "mobile tech"
   ],  "base": "gadsden",  "areas": [
    "cullman"
-  ],  "region": "Northeast Alabama",  "spec": null,  "reg": "north-al"
+  ],  "region": "Northeast Alabama",  "spec": null,  "reg": "north-al",  "pg": "/business/alabama/tonys-rv-solutions"
  },
  {  "n": "Camping World of Anniston",  "c": "Anniston, AL",  "p": "(888) 473-0038",  "u": "https://rv.campingworld.com/dealer/anniston-alabama/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World of Anniston is the RV service and repair center at 2772 US Highway 78 E in Anniston, in Calhoun County. It handles annual maintenance, OEM and extended warranty work, RV repair, appliance repair for A/C, furnaces and refrigerators, multi-point diagnostics, winterization and de-winterization, performance installations and collision repair for motorhomes, travel trailers and fifth wheels. The location also runs an RV dealership and parts counter.",  "g": [
    "shop",
    "dealer service"
-  ],  "base": "anniston",  "areas": [],  "region": "Northeast Alabama",  "spec": "RV service center (national chain, local shop)",  "reg": "birmingham-al"
+  ],  "base": "anniston",  "areas": [],  "region": "Northeast Alabama",  "spec": "RV service center (national chain, local shop)",  "reg": "birmingham-al",  "pg": "/business/alabama/camping-world-of-anniston"
  },
  {  "n": "Campers Unlimited",  "c": "Gadsden, AL",  "p": "256-344-2084",  "u": "https://www.campersunlimited.net/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Campers Unlimited is an RV dealer with a full-service maintenance center at 4315 Old Pump Station Rd in Gadsden and a second Alabama location at 2029 Oxford Exchange Blvd in Oxford. Its mechanics handle routine maintenance, oil changes, appliance installation and complex RV repairs for motorhomes and towables, and the parts department stocks RV parts and components. It serves Gadsden, Oxford and the surrounding northeast Alabama area.",  "g": [
    "dealer service",
    "shop"
   ],  "base": "gadsden",  "areas": [
    "oxford"
-  ],  "region": "Northeast Alabama",  "spec": "RV dealer with full service department",  "reg": "north-al"
+  ],  "region": "Northeast Alabama",  "spec": "RV dealer with full service department",  "reg": "north-al",  "pg": "/business/alabama/campers-unlimited"
  },
  {  "n": "Daugherty Auto & RV",  "c": "Cullman, AL",  "p": "256-590-1884",  "u": "https://daughertyauto.com/rv-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Daugherty Auto & RV is a family-owned RV repair shop and dealer at 5158 US Highway 278 West in Cullman. Its certified, factory-trained technicians handle general RV repairs from brakes and electrical systems to leaks and appliance issues, preventative maintenance with inspections and oil changes, and specialized gooseneck and fifth-wheel hitch, brake and frame work. The business also sells RVs and propane and stocks parts.",  "g": [
    "shop",
    "dealer service"
-  ],  "base": "cullman",  "areas": [],  "region": "North Central Alabama",  "spec": "RV repair shop and dealer",  "reg": "north-al"
+  ],  "base": "cullman",  "areas": [],  "region": "North Central Alabama",  "spec": "RV repair shop and dealer",  "reg": "north-al",  "pg": "/business/alabama/daugherty-auto-and-rv"
  },
  {  "n": "New Paths RV Tech",  "c": "Coker, AL",  "p": "205-792-7242",  "u": "https://newpathsrvtech.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "New Paths RV Tech is a mobile RV repair business based at 14326 Bone Camp Rd in Coker, outside Tuscaloosa, owned and operated by RVTAA Certified Technician Stuart Malone. It brings repair and maintenance directly to the customer's campsite, home or storage location, covering water heater replacement, plumbing repairs, electrical and converter diagnosis, awning replacement, solar installation and general RV systems work. It serves Tuscaloosa, Fayette and Pickens counties.",  "g": [
    "mobile tech"
   ],  "base": "coker",  "areas": [
    "tuscaloosa",
    "northport"
-  ],  "region": "Central Alabama",  "spec": "Mobile RV repair and maintenance",  "reg": "birmingham-al"
+  ],  "region": "Central Alabama",  "spec": "Mobile RV repair and maintenance",  "reg": "birmingham-al",  "pg": "/business/alabama/new-paths-rv-tech"
  },
  {  "n": "Anytime Mobile RV Repair, LLC",  "c": "McCalla, AL",  "p": "(205) 421-0709",  "u": "https://www.anytimemobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Anytime Mobile RV Repair, LLC is a mobile RV repair business based in McCalla that serves West and Central Alabama and parts of East Mississippi, and will also take drop-offs by appointment. Its technicians handle roof sealant and full roof repairs, water heater replacements, leveling and landing jack work, propane and furnace repair, window replacement, slide-out repairs, remodeling and wall replacement, electrical rewiring, plumbing, flooring, A/C repair and replacement, awning repairs, weatherization and gas and diesel generator repair.",  "g": [
    "mobile tech"
   ],  "base": "mccalla",  "areas": [
    "birmingham",
    "tuscaloosa"
-  ],  "region": "Central Alabama",  "spec": "Mobile RV repair and remodeling",  "reg": "birmingham-al"
+  ],  "region": "Central Alabama",  "spec": "Mobile RV repair and remodeling",  "reg": "birmingham-al",  "pg": "/business/alabama/anytime-mobile-rv-repair-llc"
  }
 ];

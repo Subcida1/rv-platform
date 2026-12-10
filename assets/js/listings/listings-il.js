@@ -24,14 +24,14 @@ window.RV_LISTINGS_IL = [
    "huntley",
    "island lake",
    "wauconda"
-  ],  "region": "McHenry County",  "spec": null,  "reg": "chicago-il"
+  ],  "region": "McHenry County",  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/roamright-rv-service"
  },
  {  "n": "D&H RV and Trailer Repair",  "c": "Peoria, IL",  "p": "309-270-7110",  "u": "https://www.dnhrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "D&H RV and Trailer Repair is a family owned and operated RV service center in Peoria, more than 30 years in business. It has four full-time RV service technicians including an RVIA/RVDA master certified RV Technician, qualified on motorhomes, 5th wheels, travel trailers and utility trailers. The shop also makes service calls, bringing parts and service to a customer's campground. Hours are Monday to Friday 8:30am to 5pm, Saturday by appointment.",  "g": [
    "center",
    "mobile"
   ],  "base": "peoria",  "areas": [
    "peoria"
-  ],  "region": null,  "spec": null,  "reg": "north-il"
+  ],  "region": null,  "spec": null,  "reg": "north-il",  "pg": "/business/illinois/d-and-h-rv-and-trailer-repair"
  },
  {  "n": "Richards Rollin RV Repair",  "c": "Macomb, IL",  "p": "+1 417-380-8696",  "u": "https://www.richardsrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Richards Rollin RV Repair is a mobile RV repair service based in Macomb, IL, serving the surrounding area and traveling to the customer. The owner is a certified RV technician with over four years of hands-on experience diagnosing and repairing all types and models of RVs. Services include air conditioning, water heater and refrigerator repair, slide mechanism repair, roof resealing, furnace repair and general maintenance. Emergency call outs are offered, with an extra charge for after-hours service calls.",  "g": [
    "mobile",
@@ -57,21 +57,21 @@ window.RV_LISTINGS_IL = [
    "bushnell",
    "quincy",
    "keithsburg"
-  ],  "region": null,  "spec": "Sorry I do not work on motors or any other mechanism transmission brakes of that sort",  "reg": "north-il"
+  ],  "region": null,  "spec": "Sorry I do not work on motors or any other mechanism transmission brakes of that sort",  "reg": "north-il",  "pg": "/business/illinois/richards-rollin-rv-repair"
  },
  {  "n": "Walker RV Repair",  "c": "Yorkville, IL",  "p": "331-234-0407",  "u": "https://walkerrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Walker RV Repair is a mobile RV service based in Yorkville, IL, offering RVTI certified, insured technicians. The shop travels to the customer's campsite, driveway, or storage lot to service motorhomes, travel trailers, and fifth wheels. Work includes electrical diagnostics, appliance servicing, roof repairs, and seasonal maintenance. Hours are listed as 9:00am to 5:00pm.",  "g": [
    "mobile",
    "roof"
   ],  "base": "yorkville",  "areas": [
    "yorkville"
-  ],  "region": null,  "spec": null,  "reg": "chicago-il"
+  ],  "region": null,  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/walker-rv-repair"
  },
  {  "n": "Holt RV Service",  "c": "Marion, IL",  "p": "618-440-0022",  "u": "https://holtrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Holt RV Service is a mobile RV repair service out of Marion, Illinois, covering Southern Illinois, Southern Indiana and Western Kentucky. The business performs RV livability, function and safety checks and provides a 7-page checklist with pictures and video. It also inspects and reseals roofs and can add sealant product across an entire roof, and it represents owners in insurance claims on camper damage. Hours are Monday to Saturday 8AM to 6PM.",  "g": [
    "mobile",
    "roof"
   ],  "base": "marion",  "areas": [
    "marion"
-  ],  "region": "Southern Illinois",  "spec": null,  "reg": "south-il"
+  ],  "region": "Southern Illinois",  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/holt-rv-service"
  },
  {  "n": "Hale’s Automotive",  "c": "Marion, IL",  "p": "618-993-2287",  "u": "https://halesautomotive.com/rv-bus-repair-marion/",  "t": "center",  "e": false,  "r": true,  "d": "Hale’s Automotive in Marion, IL services RVs and buses with ASE master technicians, backed by a state-of-the-art facility. Engine, transmission and drivetrain work includes in-depth inspection and repair using digital vehicle inspection tools, plus drivetrain maintenance for long trips and heavy usage. The shop also handles brake overhauls, tire services and wheel alignments, and electrical, HVAC and plumbing work for RVs. It is AAA Approved and NAPA Auto Care Gold Certified and offers a 5-year, unlimited mileage nationwide warranty.",  "g": [
    "center",
@@ -80,7 +80,7 @@ window.RV_LISTINGS_IL = [
    "drivetrain"
   ],  "base": "marion",  "areas": [
    "marion"
-  ],  "region": null,  "spec": null,  "reg": "south-il"
+  ],  "region": null,  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/hales-automotive"
  },
  {  "n": "RM RV Service Inc.",  "c": "Glen Ellyn, IL",  "p": "(331) 642-0031",  "u": "https://rmrvservice.com/about-us/",  "t": "mobile",  "e": false,  "r": false,  "d": "RM RV Service Inc. is an Illinois based mobile RV repair company serving campground and private locations in Illinois, Indiana and Wisconsin. Its RVDA/RVIA Master technician works on all makes, years and models of RVs, along with authorized warranty work for most RV manufacturers. It handles awning, furnace and water heater installs and repairs, single and multi-axle trailer brakes, plumbing and electrical problems including hydraulic leveling systems and slide-out rooms, and roof leaks and rubber roof replacement.",  "g": [
    "mobile",
@@ -90,7 +90,7 @@ window.RV_LISTINGS_IL = [
    "joliet",
    "morris",
    "marengo"
-  ],  "region": null,  "spec": null,  "reg": "chicago-il"
+  ],  "region": null,  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/rm-rv-service-inc"
  },
  {  "n": "Camp-Land RV Repair",  "c": "Carmi, IL",  "p": "618-384-0173",  "u": "https://camp-landrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Camp-Land RV Repair is a mobile RV service with over 25 years in the RV industry and a team of Master RVIA-certified technicians, working within a 75-mile radius of Carmi, Illinois. It provides on-site diagnostics, repairs and maintenance throughout Southern Indiana, Southern Illinois and nearby Kentucky, naming Evansville, IN and Marion, IL. The service comes to the customer at home, a campground, storage lot, or on the road.",  "g": [
    "mobile",
@@ -98,20 +98,20 @@ window.RV_LISTINGS_IL = [
   ],  "base": "carmi",  "areas": [
    "carmi",
    "marion"
-  ],  "region": "Southern Illinois",  "spec": null,  "reg": "south-il"
+  ],  "region": "Southern Illinois",  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/camp-land-rv-repair"
  },
  {  "n": "TNT RV & Generator Services",  "c": "Greenville, IL",  "p": "(618) 664-4868",  "u": "https://www.tntrvandgenerator.com/index.html",  "t": "center",  "e": true,  "r": false,  "d": "TNT RV & Generator Services in Greenville, Illinois, offers non-automotive repairs and maintenance for all makes and models of motorized and towable RVs, by appointment or walk-in. The service repair facility sits at I-70 Exit 45 and is within a 30 mile radius of I-70, I-55, I-57 and I-64. It services RV, portable and whole house generators and stocks Honda engines and Cummins Onan brand generator parts. It welcomes walk-in customers with non-automotive emergencies.",  "g": [
    "center",
    "generator"
   ],  "base": "greenville",  "areas": [
    "greenville"
-  ],  "region": "Southern Illinois",  "spec": null,  "reg": "central-il"
+  ],  "region": "Southern Illinois",  "spec": null,  "reg": "central-il",  "pg": "/business/illinois/tnt-rv-and-generator-services"
  },
  {  "n": "RV & Camper Services, LLC",  "c": "Eldorado, IL",  "p": "(618) 591-1071",  "u": "https://rvandcamperservices.com/services/rv-repairs/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV & Camper Services, LLC is based in Eldorado, IL and offers mobile RV repair, driving up to an hour from its home base to assist. Repairs include awning repair, refrigerator repair, motorhome and RV plumbing services, flooring repair and RV air conditioning repair. Hours are Monday to Friday 9:00 AM to 5:00 PM.",  "g": [
    "mobile"
   ],  "base": "eldorado",  "areas": [
    "eldorado"
-  ],  "region": null,  "spec": null,  "reg": "south-il"
+  ],  "region": null,  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/rv-and-camper-services-llc"
  },
  {  "n": "Helmkamp Auto Service",  "c": "Bethalto, IL",  "p": "618-377-6821",  "u": "https://www.helmkampauto.com/rv-repair",  "t": "center",  "e": true,  "r": true,  "d": "Helmkamp Auto Service in Bethalto, IL repairs and maintains RVs and motorhomes, gas or diesel. Work covers brake systems, engines, transmissions, tires, suspensions, pumps and electronics, plus engine diagnostics and inspections, with chassis repair and maintenance for engines, transmissions, brakes and suspension. It also handles RV appliances, plumbing, electrical systems, HVAC, bodywork and collision repair, roof leaks, awnings and slide-outs. The site lists emergency repairs for issues while traveling.",  "g": [
    "center",
@@ -120,7 +120,7 @@ window.RV_LISTINGS_IL = [
    "body"
   ],  "base": "bethalto",  "areas": [
    "bethalto"
-  ],  "region": null,  "spec": null,  "reg": "central-il"
+  ],  "region": null,  "spec": null,  "reg": "central-il",  "pg": "/business/illinois/helmkamp-auto-service"
  },
  {  "n": "Wandering Star Mobile RV Services LLC",  "c": "Pierron, IL",  "p": "(618) 420-4273",  "u": "https://wanderingstar-rv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Wandering Star Mobile RV Services LLC is a family-owned mobile RV maintenance and repair business that comes to a customer's home, campground, or storage. Services include roof maintenance, sealant and repairs, air conditioner service and repair, generator service and repair, appliance service and repair, propane systems, wheel bearing and brake service, plumbing, awnings and slideouts. The owners have been RVTAA and NRVIA certified since 2024.",  "g": [
    "mobile",
@@ -128,7 +128,7 @@ window.RV_LISTINGS_IL = [
    "generator"
   ],  "base": "pierron",  "areas": [
    "pierron"
-  ],  "region": null,  "spec": null,  "reg": "central-il"
+  ],  "region": null,  "spec": null,  "reg": "central-il",  "pg": "/business/illinois/wandering-star-mobile-rv-services-llc"
  },
  {  "n": "Scott’s RV Truck and Auto Repair",  "c": "Rockford, IL",  "p": "(815) 874-0800",  "u": "https://www.scottstruckandauto.com/services/rv-repair-maintenance",  "t": "center",  "e": false,  "r": true,  "d": "Scott’s RV Truck and Auto Repair in Rockford, IL provides RV engine repairs, structural inspections, generator work, electrical systems and chassis maintenance. The shop is factory-authorized to repair Onan generators, using manufacturer-approved parts and diagnostic procedures, and performs wheel alignments for RVs. Work is performed at the Rockford facility on 3301 American Rd, serving South Beloit, Machesney Park and Belvidere. Hours are Monday to Friday 7:00 am to 5:00 pm.",  "g": [
    "center",
@@ -140,7 +140,7 @@ window.RV_LISTINGS_IL = [
    "south beloit",
    "machesney park",
    "belvidere"
-  ],  "region": null,  "spec": null,  "reg": "north-il"
+  ],  "region": null,  "spec": null,  "reg": "north-il",  "pg": "/business/illinois/scotts-rv-truck-and-auto-repair"
  },
  {  "n": "Sunny Island RV Sales & Service, LLC",  "c": "Rockford, IL",  "p": "(815) 874-7226",  "u": "https://www.sunnyislandrv.com/service-repair-rvs-dealership--service",  "t": "center",  "e": false,  "r": false,  "d": "Sunny Island RV Sales & Service, LLC in Rockford, IL provides professional RV service and repair for motorhomes, travel trailers and fifth wheels. Services include RV inspections and preventative maintenance, oil changes and engine service, tire replacement and wheel bearing service, brake inspections and repairs, collision repair and bodywork, roof repairs and sealant and leak inspections, slide-out service, water heater and furnace service, generator service and diagnostics, and winterization. The shop serves Rockford, Loves Park, Roscoe, Belvidere and the greater Chicago area.",  "g": [
    "center",
@@ -153,14 +153,14 @@ window.RV_LISTINGS_IL = [
    "loves park",
    "roscoe",
    "belvidere"
-  ],  "region": null,  "spec": null,  "reg": "north-il"
+  ],  "region": null,  "spec": null,  "reg": "north-il",  "pg": "/business/illinois/sunny-island-rv-sales-and-service-llc"
  },
  {  "n": "Winnebago Motor Homes",  "c": "Rockford, IL",  "p": "(866) 964-5591",  "u": "https://winnebagomotorhomes.com/",  "t": "center",  "e": false,  "r": false,  "d": "Winnebago Motor Homes is a family-owned Rockford, IL dealership, in business since 1967, that offers regular RV maintenance and repairs and body work. It has seven Winnebago-certified service technicians with 76 combined years of experience, certified in Air Conditioning, Furnace, Water Heater, Generator, Refrigerator and Body Repair, working from two service buildings with eight service bays. It specializes in Winnebago and Itasca but services other brands, including a full body shop for reskinning and fiberglass repair.",  "g": [
    "center",
    "body"
   ],  "base": "rockford",  "areas": [
    "rockford"
-  ],  "region": null,  "spec": null,  "reg": "north-il"
+  ],  "region": null,  "spec": null,  "reg": "north-il",  "pg": "/business/illinois/winnebago-motor-homes"
  },
  {  "n": "Fourwinds RV",  "c": "Maroa, IL",  "p": "(217) 794-2292",  "u": "https://www.fourwindsrv.com/rv-parts-service-in-illinois",  "t": "center",  "e": false,  "r": false,  "d": "Fourwinds RV operates an RV service department with Certified RV Technicians factory trained to service travel trailers, fifth wheels, motorhomes and toy haulers, with locations in Maroa and East Peoria, Illinois. The service department handles installations and repairs including hitches, power awnings, entrance steps and tow bar systems, and can take on major insurance repair jobs such as reskinning, rebuilding structure, and roof repair and replacement. Hours at both locations are Monday to Friday 9am to 5pm and Saturday 9am to 4pm.",  "g": [
    "center",
@@ -168,19 +168,19 @@ window.RV_LISTINGS_IL = [
   ],  "base": "maroa",  "areas": [
    "maroa",
    "east peoria"
-  ],  "region": null,  "spec": null,  "reg": "central-il"
+  ],  "region": null,  "spec": null,  "reg": "central-il",  "pg": "/business/illinois/fourwinds-rv"
  },
  {  "n": "Black Diamond RV",  "c": "Marion, IL",  "p": "(618) 899-5043",  "u": "https://www.blackdiamondrv.com/service-repair-rvs-dealership--service",  "t": "center",  "e": false,  "r": false,  "d": "Black Diamond RV in Marion, Illinois runs an RV service department staffed with highly-trained technicians to keep motorhomes and trailers in working order. It operates a 28 bay service department open Monday to Saturday, with the equipment and experience to service motorhomes and trailers. Service appointments are available by phone.",  "g": [
    "center"
   ],  "base": "marion",  "areas": [
    "marion"
-  ],  "region": null,  "spec": null,  "reg": "south-il"
+  ],  "region": null,  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/black-diamond-rv"
  },
  {  "n": "J & J Camper Sales",  "c": "East Moline, IL",  "p": "(309) 792-2795",  "u": "https://jjcamper.com/service-department/",  "t": "center",  "e": false,  "r": false,  "d": "J & J Camper Sales in East Moline, IL runs a full-service RV repair and maintenance department, working on campers regardless of where they were bought. Experienced technicians handle routine maintenance to full repairs, warranty work with manufacturers, maintenance and inspections, diagnostics and troubleshooting, part installation and restoration work. The service team is led by a service manager and service tech, and hours are Monday to Friday 8:30am to 5:00pm and Saturday 8:30am to 3:00pm.",  "g": [
    "center"
   ],  "base": "east moline",  "areas": [
    "east moline"
-  ],  "region": null,  "spec": null,  "reg": "north-il"
+  ],  "region": null,  "spec": null,  "reg": "north-il",  "pg": "/business/illinois/j-and-j-camper-sales"
  },
  {  "n": "Colman's RV",  "c": "Springfield, IL",  "p": "(217) 793-7300",  "u": "https://www.colmansrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Colman's RV in Springfield, Illinois runs an RV service department with six service bays, which the site calls the largest service facility between Chicago and St. Louis. Certified technicians bring an RV in for inspection and handle diagnostics and repairs, routine maintenance, winterization and spring startups, fiberglass and gel coat repairs, roof maintenance and repair, generator service and repair, tire work, electrical, slideouts, awning repair, propane refills, plumbing and window repairs. The shop also offers on-site calls at a customer's location and pickup and delivery for a fee.",  "g": [
    "center",
@@ -189,7 +189,7 @@ window.RV_LISTINGS_IL = [
    "generator"
   ],  "base": "springfield",  "areas": [
    "springfield"
-  ],  "region": null,  "spec": null,  "reg": "central-il"
+  ],  "region": null,  "spec": null,  "reg": "central-il",  "pg": "/business/illinois/colmans-rv"
  },
  {  "n": "Collier RV",  "c": "Rockford, IL",  "p": "(815) 317-3507",  "u": "https://www.collierrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Collier RV runs a service department from two Illinois locations in Rockford and Wadsworth, with over 60 years in the RV industry and a team of certified technicians. It has 24 combined service bays including a wash bay with a rain booth to test for leaks, and services any type of RV from pop-up campers to diesel pushers, even if it was not bought from them. Additional services include windshield replacement, body damage repairs, solar upgrades, tankless water heater upgrades, tire and suspension upgrades, hitch installation and weight distribution and sway control. The site states Collier RV does not offer mobile RV service.",  "g": [
    "center",
@@ -197,13 +197,13 @@ window.RV_LISTINGS_IL = [
   ],  "base": "rockford",  "areas": [
    "rockford",
    "wadsworth"
-  ],  "region": null,  "spec": "While we do not offer mobile RV service at Collier RV",  "reg": "north-il"
+  ],  "region": null,  "spec": "While we do not offer mobile RV service at Collier RV",  "reg": "north-il",  "pg": "/business/illinois/collier-rv"
  },
  {  "n": "Phillips RV Sales",  "c": "Bourbonnais, IL",  "p": "815-933-2251",  "u": "https://www.phillipsrvsales.com/rv-service-champaign",  "t": "center",  "e": false,  "r": false,  "d": "Phillips RV Sales, based in Bourbonnais, IL, runs a state-of-the-art RV service center that can house a recreational vehicle for repairs. Its factory trained and certified technicians service motorhomes and travel trailers, and the dealership also sells RV parts with online ordering. The service page targets RV owners in Champaign and the surrounding area.",  "g": [
    "center"
   ],  "base": "bourbonnais",  "areas": [
    "champaign"
-  ],  "region": null,  "spec": null,  "reg": "chicago-il"
+  ],  "region": null,  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/phillips-rv-sales"
  },
  {  "n": "Airstream of Chicago",  "c": "Naperville, IL",  "p": "815-726-1900",  "u": "https://www.airstreamchicago.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Airstream of Chicago, at 9740 South Route 59 in Naperville, runs an RV service department with factory trained technicians, many holding RVIA certification, and will service any make or model. Services include RV express items, roof inspections, cleaning, repair, sealing and replacement, a free courtesy inspection, a body shop with fiberglass and structure repair, metal fabricating and painting, and general RV service such as winterizations, generator service, A/C service, appliance service and LP inspection. The shop offers a shuttle service or RV pickup for customers who cannot wait.",  "g": [
    "center",
@@ -211,14 +211,14 @@ window.RV_LISTINGS_IL = [
    "roof"
   ],  "base": "naperville",  "areas": [
    "naperville"
-  ],  "region": null,  "spec": null,  "reg": "chicago-il"
+  ],  "region": null,  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/airstream-of-chicago"
  },
  {  "n": "Cliff's Auto Body & RV",  "c": "Maple Park, IL",  "p": "(630) 608-2712",  "u": "https://www.cliffsbodyshop.net/rv-repair",  "t": "center",  "e": true,  "r": false,  "d": "Cliff's Auto Body & RV in Maple Park, IL is a locally owned, family-run, women-owned business specializing in RV repair, boat repair and auto body repair. The team handles RV collision and fiberglass repair, gelcoat restoration and custom painting, and works with insurance companies on the paperwork. It offers a lifetime warranty on parts, labor and materials for the original owner and same-day service for emergencies. Hours are Monday to Friday 8:00 am to 5:00 pm.",  "g": [
    "body",
    "collision"
   ],  "base": "maple park",  "areas": [
    "maple park"
-  ],  "region": null,  "spec": null,  "reg": "chicago-il"
+  ],  "region": null,  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/cliffs-auto-body-and-rv"
  },
  {  "n": "Kelso Auto & RV Collision Center",  "c": "Belleville, IL",  "p": "618-277-0710",  "u": "https://kelsoautobody.com/",  "t": "center",  "e": false,  "r": false,  "d": "Kelso Auto & RV Collision Center in Belleville, IL is a collision repair shop with more than 75 years serving the Belleville area, offering full-service RV, auto body and boat repair. For RVs and campers it does body repair, water damage, roof replacement and blowout repairs. It handles auto body collision repair, paint repair, paintless dent removal and hail damage, and works as an insurance claims specialist. Hours are Monday to Friday 8AM to 5PM.",  "g": [
    "body",
@@ -226,7 +226,7 @@ window.RV_LISTINGS_IL = [
    "roof"
   ],  "base": "belleville",  "areas": [
    "belleville"
-  ],  "region": null,  "spec": null,  "reg": "south-il"
+  ],  "region": null,  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/kelso-auto-and-rv-collision-center"
  },
  {  "n": "Mid-State Camper Sales",  "c": "Vandalia, IL",  "p": "(618) 283-4396",  "u": "https://www.midstatecampersales.com/parts-rvs-dealership--parts",  "t": "center",  "e": false,  "r": false,  "d": "Mid-State Camper Sales is a family-owned RV dealer in Vandalia, Illinois, carrying new and used RVs with parts and service departments. It stocks a large selection of appliance repair parts and maintenance parts, and its service technicians provide professional installation of the parts and accessories it offers. The dealership serves Vandalia and nearby towns including St. Elmo, Centralia, Salem and Ramsey.",  "g": [
    "center"
@@ -236,7 +236,7 @@ window.RV_LISTINGS_IL = [
    "centralia",
    "salem",
    "ramsey"
-  ],  "region": null,  "spec": null,  "reg": "south-il"
+  ],  "region": null,  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/mid-state-camper-sales"
  },
  {  "n": "Meyers Auto Body",  "c": "Waukegan, IL",  "p": "1-847-263-6577",  "u": "https://www.meyersautobody.com/page-1",  "t": "center",  "e": false,  "r": false,  "d": "Meyers Auto Body, also called Meyers RV Body and Paint, is a local family-owned repair facility in Waukegan, IL serving Lake and surrounding counties for 35 years. Founded in 1984, it began taking in RVs for minor repairs and in 2010 decided to become an RV repair facility; today its work consists primarily of RVs and coach buses. Its primary service is body and paint repair on fiberglass, aluminum, steel and plastic, and it repairs, reseals and replaces EPDM, TPO, fiberglass and aluminum roofs, and works on awnings and air conditioners. It is Aquahot certified.",  "g": [
    "body",
@@ -244,51 +244,51 @@ window.RV_LISTINGS_IL = [
    "collision"
   ],  "base": "waukegan",  "areas": [
    "waukegan"
-  ],  "region": "Lake and surrounding counties",  "spec": null,  "reg": "chicago-il"
+  ],  "region": "Lake and surrounding counties",  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/meyers-auto-body"
  },
  {  "n": "The RV Doctor",  "c": "Sublette, IL",  "p": "(815) 849-5924",  "u": "http://rvdoctor.net/",  "t": "center",  "e": false,  "r": false,  "d": "The RV Doctor is an RV repair business at 1914 Tower Rd. in Sublette, IL, with a mailing address of P.O. Box 197. The site publishes its phone and fax numbers and email, and the business is listed as a warranty repair station offering mobile RV service. Hours are weekdays 9:00 a.m. to 6:00 p.m.",  "g": [
    "center",
    "mobile"
   ],  "base": "sublette",  "areas": [
    "sublette"
-  ],  "region": null,  "spec": null,  "reg": "north-il"
+  ],  "region": null,  "spec": null,  "reg": "north-il",  "pg": "/business/illinois/the-rv-doctor"
  },
  {  "n": "John's Paint & Body",  "c": "Lexington, IL",  "p": "309.365.2221",  "u": "https://www.johnsbodyshop.com/rv/",  "t": "center",  "e": false,  "r": false,  "d": "John's Paint & Body in Lexington, IL has over 40 years of experience providing repairs, maintenance and painting for fleets and individually owned RVs, buses and semis. It is an authorized warranty center for all makes and models and guarantees its work. RV repairs include complete refinishing, fiberglass repair, luan/filon replacements and re-seam sealing and caulking. RV painting uses one of the only factory replicated 50-foot paint booths in McLean County.",  "g": [
    "body",
    "roof"
   ],  "base": "lexington",  "areas": [
    "lexington"
-  ],  "region": null,  "spec": null,  "reg": "north-il"
+  ],  "region": null,  "spec": null,  "reg": "north-il",  "pg": "/business/illinois/johns-paint-and-body"
  },
  {  "n": "Commercial Collision of Champaign Inc",  "c": "Champaign and east-central Illinois, IL",  "p": "(217) 352-9074",  "u": "https://www.commercialcollisionchampaign.com/motorhomes-and-campers",  "t": "center",  "e": false,  "r": false,  "d": "Commercial Collision of Champaign Inc is a collision and body shop in Champaign, Illinois, that advertises motorhome and camper repair. It does exterior collision work in steel, aluminum or fiberglass, patches holes, reseals roofs and windows for waterproofing, and also does light mechanical work, auto glass repair and fabrication. It employs PPG Evolution-certified painters and ASE-certified mechanics and backs repairs with a one-year labor warranty.",  "g": [
    "rv body shop",
    "collision",
    "roof reseal"
-  ],  "base": "champaign",  "areas": [],  "region": "Champaign, IL",  "spec": null,  "reg": "central-il"
+  ],  "base": "champaign",  "areas": [],  "region": "Champaign, IL",  "spec": null,  "reg": "central-il",  "pg": "/business/illinois/commercial-collision-of-champaign-inc"
  },
  {  "n": "Sundog Mobile RV Inspection, Maintenance and Repair",  "c": "Mobile RV service, IL",  "p": "(217) 652-1722",  "u": "https://sundogmobilerv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Sundog Mobile RV Inspection, Maintenance and Repair is a mobile RV service that travels to the customer for inspections, repairs and maintenance. It handles electrical, plumbing and appliance work, slide-out systems and leveling, roof sealing and winterizing. It advertises emergency assistance and describes itself as keeping an RV road-ready, reliable and safe.",  "g": [
    "mobile tech",
    "emergency",
    "maintenance"
-  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "central-il"
+  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "central-il",  "pg": "/business/illinois/sundog-mobile-rv-inspection-maintenance-and-repair"
  },
  {  "n": "Pontiac RV",  "c": "Pontiac and the Illinois Valley, IL",  "p": "800-729-5419",  "u": "https://www.pontiacrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Pontiac RV is a family-owned RV dealership in Pontiac, Illinois, in business more than 40 years, with a service department of 38 bays. It says 17 bays are used for customer orientations and another 21 for service, staffed by factory-trained technicians. It sells travel trailers, fifth wheels and motorhomes and services them after the sale.",  "g": [
    "rv dealer",
    "rv service center"
-  ],  "base": "pontiac",  "areas": [],  "region": "the Midwest",  "spec": null,  "reg": "north-il"
+  ],  "base": "pontiac",  "areas": [],  "region": "the Midwest",  "spec": null,  "reg": "north-il",  "pg": "/business/illinois/pontiac-rv"
  },
  {  "n": "Pros On Point Services LLC",  "c": "Peoria and central Illinois, IL",  "p": "(309) 340-4334",  "u": "https://pros-on-point-services-llc.quoteiq.site/",  "t": "mobile",  "e": false,  "r": false,  "d": "Pros On Point Services LLC is a mobile RV repair and maintenance provider based in Peoria, Illinois. Its certified technicians do diagnosis, repair, inspection, fabrication and welding, plus winterization, hydronic heating and de-icing. It works on Class A motorhomes and tow-behinds and also offers snow removal.",  "g": [
    "mobile tech",
    "fabrication",
    "winterization"
-  ],  "base": "peoria",  "areas": [],  "region": "Peoria, IL and surrounding areas",  "spec": null,  "reg": "north-il"
+  ],  "base": "peoria",  "areas": [],  "region": "Peoria, IL and surrounding areas",  "spec": null,  "reg": "north-il",  "pg": "/business/illinois/pros-on-point-services-llc"
  },
  {  "n": "Bentley Mobile RV Repair",  "c": "Amboy and northern Illinois, IL",  "p": "630-247-7231",  "u": "https://bentleymobilervrepair.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "Bentley Mobile RV Repair is a mobile RV repair business run by an RVTAA-certified technician, working out of Amboy, Illinois. It comes to the customer for electrical work, slide-outs, plumbing, water systems, appliances, roof and sealant repairs and awning replacement. It also handles bolt-on hitch work, weight distribution, electrical and surge brakes, bearings, axles, suspension and leveling systems, along with horse and talent trailer repairs.",  "g": [
    "mobile tech",
    "brakes",
    "axles",
    "hitches"
-  ],  "base": "amboy",  "areas": [],  "region": null,  "spec": "electrical assembly and slide-outs",  "reg": "north-il"
+  ],  "base": "amboy",  "areas": [],  "region": null,  "spec": "electrical assembly and slide-outs",  "reg": "north-il",  "pg": "/business/illinois/bentley-mobile-rv-repair"
  },
  {  "n": "Kendall County Repair",  "c": "Newark and the I-80 corridor, IL",  "p": "(815) 695-5200",  "u": "https://kendallcountirepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Kendall County Repair is a full-service RV repair facility at 599 Fennel Rd in Newark, Illinois, in business since 2008. It handles routine maintenance and drivability concerns, electrical and plumbing diagnostics, generator repair, water damage and leak repair, body work, and custom remodelling and rebuilds. All work is done in-shop, and it serves the I-80 corridor including Ottawa, LaSalle and Peru.",  "g": [
    "rv service center",
@@ -309,54 +309,54 @@ window.RV_LISTINGS_IL = [
    "utica",
    "oglesby",
    "sandwich"
-  ],  "region": "northern Illinois and beyond",  "spec": null,  "reg": "north-il"
+  ],  "region": "northern Illinois and beyond",  "spec": null,  "reg": "north-il",  "pg": "/business/illinois/kendall-county-repair"
  },
  {  "n": "Art's RV Sales & Service",  "c": "Glen Ellyn, IL",  "p": "(630) 469-1936",  "u": "https://www.artsrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Art's RV Sales & Service is a family-owned RV dealership and service center on West North Avenue in Glen Ellyn, west of Chicago. It runs a service department that repairs RVs and gets them back on the road, alongside new and used RV sales, rentals and storage. The business dates to 1959 and trades as Art's RV.",  "g": [
    "rv dealer",
    "rv service center",
    "repair"
-  ],  "base": "glen ellyn",  "areas": [],  "region": "DuPage County",  "spec": null,  "reg": "chicago-il"
+  ],  "base": "glen ellyn",  "areas": [],  "region": "DuPage County",  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/arts-rv-sales-and-service"
  },
  {  "n": "Ehrhardt's Trailer Sales",  "c": "Des Plaines, IL",  "p": "847-437-3421",  "u": "https://etstrailers.com/service-repair",  "t": "center",  "e": true,  "r": false,  "d": "Ehrhardt's Trailer Sales is a full-service RV and utility trailer repair and service center on West Oakton Street in Des Plaines, minutes from O'Hare and the I-90/I-294 interchange. Its service department handles 50-point RV inspections, appraisals, winterizing, insurance work, roof repairs, water damage and awning repairs, staffed by RVIA master certified, factory-trained technicians. It also sells trailers, parts and snow plows.",  "g": [
    "rv service center",
    "trailer repair",
    "roof"
-  ],  "base": "des plaines",  "areas": [],  "region": "Cook County",  "spec": null,  "reg": "chicago-il"
+  ],  "base": "des plaines",  "areas": [],  "region": "Cook County",  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/ehrhardts-trailer-sales"
  },
  {  "n": "Solar Van Man",  "c": "Crystal Lake, IL",  "p": "(224) 310-9847",  "u": "https://solarvanman.com/",  "t": "center",  "e": false,  "r": false,  "d": "Solar Van Man is an RV electrical repair and energy-system specialist with a climate-controlled three-bay shop on State Route 31 in Crystal Lake. It repairs RV electrical wiring and generator problems and corrects failed inverter/charger, lithium, solar and DC-DC charging installations, handling RVs up to 50 feet. It serves the greater Chicago and Milwaukee areas and is an authorized Victron installer.",  "g": [
    "rv electrical",
    "generator",
    "solar"
-  ],  "base": "crystal lake",  "areas": [],  "region": "McHenry County",  "spec": null,  "reg": "chicago-il"
+  ],  "base": "crystal lake",  "areas": [],  "region": "McHenry County",  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/solar-van-man"
  },
  {  "n": "LandCraft Fiberglass",  "c": "Lockport, IL",  "p": "(708) 385-0717",  "u": "https://www.land-craft.com/rv-truck-fiberglass",  "t": "center",  "e": false,  "r": false,  "d": "LandCraft Fiberglass is a fiberglass repair and refinishing facility in Lockport, south of Chicago, that markets RV, motor coach, bus and trailer fiberglass and refinishing services. It specializes in structural fiberglass repair and custom gel coat color matching, with large bays and a semi-truck sized spray booth, and works with dealers and manufacturers. The company has operated since 1978.",  "g": [
    "fiberglass",
    "body shop",
    "gel coat"
-  ],  "base": "lockport",  "areas": [],  "region": "Will County",  "spec": null,  "reg": "chicago-il"
+  ],  "base": "lockport",  "areas": [],  "region": "Will County",  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/landcraft-fiberglass"
  },
  {  "n": "Camping World of Wauconda",  "c": "Wauconda, IL",  "p": "(866) 885-7621",  "u": "https://rv.campingworld.com/dealer/wauconda-illinois/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World of Wauconda is a full-service RV dealership and service center on North Darrell Road in Wauconda, in the northwest Chicago suburbs. Its service department handles annual maintenance, warranty work, general RV repair, appliance repair, multi-point diagnostics, winterization and collision repairs for motorhomes, travel trailers and fifth wheels. It also sells RVs, parts and camping supplies.",  "g": [
    "rv dealer",
    "rv service center",
    "collision"
-  ],  "base": "wauconda",  "areas": [],  "region": "Lake County",  "spec": null,  "reg": "chicago-il"
+  ],  "base": "wauconda",  "areas": [],  "region": "Lake County",  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/camping-world-of-wauconda"
  },
  {  "n": "Tommy The RV Medic",  "c": "Sugar Grove, IL",  "p": "(847) 226-3674",  "u": "https://tommythervmedic.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Tommy The RV Medic is a mobile RV repair service based in Sugar Grove, in Kane County west of Chicago. The technician travels to customers' homes, storage lots or RV parks so the RV does not have to be moved, repairing air conditioning, water heaters, furnaces, slide-outs, leveling and plumbing. It advertises seven-day service with after-hours availability.",  "g": [
    "mobile tech",
    "rv repair"
-  ],  "base": "sugar grove",  "areas": [],  "region": "Kane County",  "spec": null,  "reg": "chicago-il"
+  ],  "base": "sugar grove",  "areas": [],  "region": "Kane County",  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/tommy-the-rv-medic"
  },
  {  "n": "Cooper Service",  "c": "Orland Park, IL",  "p": "(708) 349-7455",  "u": "http://cooperservice.com/2023/10/30/visit-cooper-service-in-orland-park-il-for-services-on-your-rv-or-motor-home/",  "t": "center",  "e": false,  "r": false,  "d": "Cooper Service is a family-owned auto, truck and RV repair shop on South 104th Avenue in Orland Park, serving Chicago's southwest suburbs since 1956. It advertises RV and motor home repair alongside transmission, brake, engine, suspension and tire work, with advanced diagnostics for large vehicles. The shop also offers RV storage.",  "g": [
    "rv repair",
    "auto repair",
    "transmission"
-  ],  "base": "orland park",  "areas": [],  "region": "Cook County",  "spec": null,  "reg": "chicago-il"
+  ],  "base": "orland park",  "areas": [],  "region": "Cook County",  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/cooper-service"
  },
  {  "n": "Transomatic",  "c": "Des Plaines, IL",  "p": "(847) 868-3289",  "u": "https://www.transomatic-il.com/rv-repairs.html",  "t": "center",  "e": false,  "r": false,  "d": "Transomatic is a family-owned auto and RV repair shop on Rand Road in Des Plaines, northwest of Chicago, operating since 1965. It advertises comprehensive RV repair for all makes and models, specializing in RV transmission repair and rebuilding, with free diagnostics and a lift to the shop if needed. It serves Des Plaines, Chicago, Arlington Heights and Elk Grove Village.",  "g": [
    "rv repair",
    "transmission",
    "auto repair"
-  ],  "base": "des plaines",  "areas": [],  "region": "Cook County",  "spec": null,  "reg": "chicago-il"
+  ],  "base": "des plaines",  "areas": [],  "region": "Cook County",  "spec": null,  "reg": "chicago-il",  "pg": "/business/illinois/transomatic"
  },
  {  "n": "Edwards Trailers",  "c": "Belleville, IL",  "p": "618-233-2185",  "u": "https://edwardstrailers.com/service/",  "t": "center",  "e": false,  "r": false,  "d": "Edwards Trailers is a trailer and camper sales and service business on Mascoutah Avenue in Belleville, Illinois, trading locally as Edwards RV and Campers. Its service department does warranty and insurance work on any make or model RV, camper or trailer, covering inspections, slide-out repair, awning replacement, roof maintenance and replacement, electrical and plumbing repair, HVAC service and winterization. It also sells trailer parts and stock trailers, and is open Monday to Friday.",  "g": [
    "rv service center",
@@ -364,7 +364,7 @@ window.RV_LISTINGS_IL = [
    "roof"
   ],  "base": "belleville",  "areas": [
    "belleville"
-  ],  "region": "Metro East",  "spec": null,  "reg": "south-il"
+  ],  "region": "Metro East",  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/edwards-trailers"
  },
  {  "n": "Campers Inn RV of Collinsville",  "c": "Collinsville, IL",  "p": "618-491-5465",  "u": "https://www.campersinn.com/collinsville",  "t": "center",  "e": false,  "r": false,  "d": "Campers Inn RV of Collinsville is a full-service RV dealership on Mall Street in Collinsville, Illinois, in the Metro East part of the St. Louis region. Its RV Repair and Service Center is staffed by RVDA-RVIA certified technicians and handles oil changes for gas and diesel RVs, diesel generator service, axle bearing packs, rubber roof maintenance, complete winterization, 24-point inspections, and electrical, appliance, water, LP gas, air conditioner, water heater, furnace and refrigerator service. It also sells new and used RVs, parts and accessories.",  "g": [
    "rv dealer",
@@ -372,7 +372,7 @@ window.RV_LISTINGS_IL = [
    "maintenance"
   ],  "base": "collinsville",  "areas": [
    "collinsville"
-  ],  "region": "Metro East",  "spec": null,  "reg": "south-il"
+  ],  "region": "Metro East",  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/campers-inn-rv-of-collinsville"
  },
  {  "n": "618 Fix My RV",  "c": "Benton, IL",  "p": "618-349-6978",  "u": "https://618fixmyrv.com/",  "t": "both",  "e": true,  "r": false,  "d": "618 Fix My RV is an RV dealer and repair shop on Skylane Drive in Benton, Illinois, founded in 2019 and based in a 5,000 square foot, three-bay facility near Rend Lake. It repairs roofs, appliances, slide-outs, awnings, suspension, flooring and hydraulic and electric leveling systems, and it also runs a mobile service across southern Illinois. Mobile work is billed at $145 per hour plus parts and it prioritises campground and emergency calls during peak season.",  "g": [
    "rv dealer",
@@ -381,7 +381,7 @@ window.RV_LISTINGS_IL = [
   ],  "base": "benton",  "areas": [
    "benton",
    "mount vernon"
-  ],  "region": "Southern Illinois",  "spec": "Mobile work excludes black and gray tank repairs, window replacement, awning fabric, generator service, and chassis or drivetrain work on motorized units.",  "reg": "south-il"
+  ],  "region": "Southern Illinois",  "spec": "Mobile work excludes black and gray tank repairs, window replacement, awning fabric, generator service, and chassis or drivetrain work on motorized units.",  "reg": "south-il",  "pg": "/business/illinois/618-fix-my-rv"
  },
  {  "n": "Mobile RV Repair",  "c": "Effingham, IL",  "p": "(217) 821-5473",  "u": "https://mobile-rvrepair.com/",  "t": "both",  "e": true,  "r": false,  "d": "Mobile RV Repair is an RV parts, service and accessory business in Effingham, Illinois, offering on-site service. It provides RV repair, service and parts, and is on call on Sundays. It is open Monday to Friday 7:30am to 6pm and Saturday 8am to 3pm.",  "g": [
    "mobile tech",
@@ -389,7 +389,7 @@ window.RV_LISTINGS_IL = [
    "parts"
   ],  "base": "effingham",  "areas": [
    "effingham"
-  ],  "region": "Effingham County",  "spec": null,  "reg": "south-il"
+  ],  "region": "Effingham County",  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/mobile-rv-repair"
  },
  {  "n": "Mevert Automotive & Tire Center",  "c": "Steeleville, IL",  "p": "(618) 965-9609",  "u": "https://mevertauto.com/rv-service-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Mevert Automotive & Tire Center is an automotive and tire shop on West Broadway in Steeleville, Illinois, that advertises RV service and repair. It handles oil and filter changes, tune-ups, transmission and brake fluid flushes, batteries and charging systems, and checks tires, suspension, steering, cooling, air conditioning, brakes, belts and hoses. Its technicians are ASE certified and it offers a 5-year, unlimited mileage warranty on qualifying repairs. Its RV work is limited to the chassis and mechanical systems, not the coach portion.",  "g": [
    "rv chassis",
@@ -397,7 +397,7 @@ window.RV_LISTINGS_IL = [
    "tires"
   ],  "base": "steeleville",  "areas": [
    "steeleville"
-  ],  "region": "Randolph County",  "spec": "RV chassis and mechanical systems only; does not service the coach portion such as plumbing, HVAC, electrical house systems or slide-outs.",  "reg": "south-il"
+  ],  "region": "Randolph County",  "spec": "RV chassis and mechanical systems only; does not service the coach portion such as plumbing, HVAC, electrical house systems or slide-outs.",  "reg": "south-il",  "pg": "/business/illinois/mevert-automotive-and-tire-center"
  },
  {  "n": "Landers Towing & Collision",  "c": "Salem, IL",  "p": "1-888-526-3377",  "u": "https://landersauto.com/services/rv-collision-repair/",  "t": "both",  "e": true,  "r": true,  "d": "Landers Towing & Collision is a collision repair and towing business on Mills Cart Road in Salem, Illinois, that repairs RVs. It handles fiberglass and rubber roof repair, siding, side panels, floors, doors, slide-outs, lighting and wiring, plus seam re-caulking, repainting and glass repair and replacement. It works directly with insurance carriers and RV manufacturers, offers mobile RV repair for smaller jobs, and provides 24-hour roadside service for heavy-duty towing.",  "g": [
    "collision",
@@ -406,7 +406,7 @@ window.RV_LISTINGS_IL = [
    "mobile"
   ],  "base": "salem",  "areas": [
    "salem"
-  ],  "region": "Southern Illinois",  "spec": null,  "reg": "south-il"
+  ],  "region": "Southern Illinois",  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/landers-towing-and-collision"
  },
  {  "n": "Victory Lane Outdoors",  "c": "Litchfield, IL",  "p": "217.324.3965",  "u": "https://www.victorylaneoutdoors.com/pages/services",  "t": "center",  "e": false,  "r": false,  "d": "Victory Lane Outdoors is a locally owned recreational dealership on Old Route 66 North in Litchfield, Illinois. Its in-house service department is staffed by factory-certified technicians with more than 30 years of experience, and handles RV winterization, warranty repairs and custom installations, along with trailer axle and bearing service, brake inspection, lights and wiring, tires and hitch and coupler service. It sells Keystone and Dutchmen RVs, boats and trailers and keeps a stocked parts counter.",  "g": [
    "rv dealer",
@@ -414,7 +414,7 @@ window.RV_LISTINGS_IL = [
    "trailer repair"
   ],  "base": "litchfield",  "areas": [
    "litchfield"
-  ],  "region": "central Illinois",  "spec": null,  "reg": "south-il"
+  ],  "region": "central Illinois",  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/victory-lane-outdoors"
  },
  {  "n": "Fun Town RV Anna",  "c": "Anna, IL",  "p": "(833) 386-8696",  "u": "https://www.funtownrv.com/locations/anna",  "t": "center",  "e": false,  "r": false,  "d": "Fun Town RV Anna is a dealership on East Vienna Street in Anna, Illinois, with an on-site service department. Its certified RV technicians service all major makes and models, covering preventive maintenance and inspections, engine, transmission and powertrain work, electrical and solar systems, HVAC, plumbing and waste systems, exterior and roofing, appliances, safety checks, and tow and chassis work. It also sells new and used RVs and runs a paint booth for collision and custom work.",  "g": [
    "rv dealer",
@@ -422,6 +422,6 @@ window.RV_LISTINGS_IL = [
    "collision"
   ],  "base": "anna",  "areas": [
    "anna"
-  ],  "region": "Southern Illinois",  "spec": null,  "reg": "south-il"
+  ],  "region": "Southern Illinois",  "spec": null,  "reg": "south-il",  "pg": "/business/illinois/fun-town-rv-anna"
  }
 ];

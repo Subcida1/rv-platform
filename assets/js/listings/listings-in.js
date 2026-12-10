@@ -7,14 +7,14 @@ window.RV_LISTINGS_IN = [
    "mobile tech"
   ],  "base": "elkhart",  "areas": [
    "elkhart"
-  ],  "region": "Elkhart County",  "spec": null,  "reg": "northern-in"
+  ],  "region": "Elkhart County",  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/elkhart-sales-and-service-inc"
  },
  {  "n": "Master Tech RV",  "c": "Elkhart, IN",  "p": "866-895-4556",  "u": "https://mastertechrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Master Tech RV is based in Elkhart, Indiana and services RVs across America and Canada. It describes itself as a bumper to bumper service, collision and renovation center and a full service facility and warranty center for Newmar and Tiffin motorhomes. It handles insurance and warranty claims, full RV renovation and remodeling, and states it does any service to any RV.",  "g": [
    "service center",
    "collision"
   ],  "base": "elkhart",  "areas": [
    "elkhart"
-  ],  "region": "America",  "spec": null,  "reg": "northern-in"
+  ],  "region": "America",  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/master-tech-rv"
  },
  {  "n": "Rv Rescue",  "c": "Elkhart, IN",  "p": "574-612-2997",  "u": "https://www.myrvrescue.com/",  "t": "both",  "e": false,  "r": true,  "d": "RV Rescue is an RV service and repair shop in Elkhart, Indiana with over 25 years in RV service and manufacturing. It specializes in Cummins Onan generators and Cummins engines, and offers service and repair on gasoline and diesel engines, servicing all chassis including Spartan, Freightliner and Ford. It also does general RV service such as water heaters, refrigerators, awnings, slide outs, winterization and roof, window and door replacements, and offers both in-shop and mobile service.",  "g": [
    "service center",
@@ -22,26 +22,26 @@ window.RV_LISTINGS_IN = [
    "roadside/chassis"
   ],  "base": "elkhart",  "areas": [
    "elkhart"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/rv-rescue"
  },
  {  "n": "Hobson RV Service, Inc",  "c": "Elkhart, IN",  "p": "(574)295-5893",  "u": "https://hobsonrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Hobson RV Service is an authorized RV appliance sales and service center in Elkhart, Indiana, with a technician on site. It specializes in Dometic, Norcold, Suburban, Atwood, A&E Awnings and Coleman appliances and focuses on finding hard-to-find RV appliance parts. It also operates an RV parts and accessories store, and service work is by appointment.",  "g": [
    "service center"
   ],  "base": "elkhart",  "areas": [
    "elkhart"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/hobson-rv-service-inc"
  },
  {  "n": "Hoosier Custom Cruiser RV",  "c": "Elkhart, IN",  "p": "574-238-6909",  "u": "https://hoosiercruiserrv.com/dreams/rv-service/",  "t": "both",  "e": false,  "r": false,  "d": "Hoosier Custom Cruiser RV is a full-service RV repair and service facility in Elkhart, Indiana. It handles routine maintenance, major repairs and custom upgrades, with mobile service available for select repairs and larger jobs done at its Elkhart facility. Its on-site team includes cabinetmakers, electricians and RV craftsmen, and it services Class B and Class B+ motorhomes.",  "g": [
    "service center",
    "mobile tech"
   ],  "base": "elkhart",  "areas": [
    "elkhart"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/hoosier-custom-cruiser-rv"
  },
  {  "n": "Stuart's RV Leveling & Roofing",  "c": "Elkhart, IN",  "p": "(574) 262-0225",  "u": "https://rvleveling.com/pages/contact",  "t": "center",  "e": false,  "r": false,  "d": "Stuart's RV Leveling & Roofing is an HWH Master Service Center in Elkhart, Indiana, also trading as Stuarts Service. It works on RV leveling systems, including leveling cylinders, and on RV roofing.",  "g": [
    "service center"
   ],  "base": "elkhart",  "areas": [
    "elkhart"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/stuarts-rv-leveling-and-roofing"
  },
  {  "n": "RV Specialist",  "c": "Goshen, IN",  "p": "574-538-3700",  "u": "https://www.rvspecialistgoshen.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV Specialist is a full service RV dealership in Goshen, Indiana in the heart of the RV Capital of the world. It offers RV service and repairs, RV parts and general RV maintenance, and will work with your insurance company to get repairs done. Its facility has six full service bays and RV hookups available.",  "g": [
    "service center"
@@ -49,13 +49,13 @@ window.RV_LISTINGS_IN = [
    "goshen",
    "middlebury",
    "shipshewana"
-  ],  "region": "Elkhart County",  "spec": null,  "reg": "northern-in"
+  ],  "region": "Elkhart County",  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/rv-specialist"
  },
  {  "n": "Tiara RV Sales",  "c": "Elkhart, IN",  "p": "574-266-2136",  "u": "https://tiararvsales.com/service",  "t": "center",  "e": false,  "r": false,  "d": "Tiara RV Service Department provides professional RV service, maintenance and repairs in Elkhart, Indiana. It services all types of RV products and is an authorized warranty facility for Keystone RV, Forest River RV and DRV, covering travel trailers, fifth wheels and toy haulers. It welcomes retail, commercial and insurance repairs, and states it does not currently offer mobile service.",  "g": [
    "service center"
   ],  "base": "elkhart",  "areas": [
    "elkhart"
-  ],  "region": null,  "spec": "We do not currently offer a form of mobile service.",  "reg": "northern-in"
+  ],  "region": null,  "spec": "We do not currently offer a form of mobile service.",  "reg": "northern-in",  "pg": "/business/indiana/tiara-rv-sales"
  },
  {  "n": "S & S Automotive Restoration & Collision, LLC",  "c": "Wakarusa, IN",  "p": "(574)-862-7924",  "u": "https://ssautowaky.com/contact/",  "t": "center",  "e": false,  "r": false,  "d": "S & S Automotive is an automotive and RV repair facility in Wakarusa, Indiana, just miles outside of Elkhart. Its 12,000 square foot facility has multiple service bays and a down draft 60 ft paint booth, and it handles warranty, insurance and retail repairs. RV services include collision, paint, fiberglass, body, sidewall and cap repairs, roof replacements and welding.",  "g": [
    "collision",
@@ -63,46 +63,46 @@ window.RV_LISTINGS_IN = [
   ],  "base": "wakarusa",  "areas": [
    "wakarusa",
    "elkhart"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/s-and-s-automotive-restoration-and-collision-llc"
  },
  {  "n": "Collision Repair Systems",  "c": "Osceola, IN",  "p": "(574) 674-6821",  "u": "https://crscustom.com/professional-collision-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Collision Repair Systems (CRS Custom) is an auto body collision shop in Osceola, Indiana, nationally recognized for specialized services catering to RVs, buses and semi-trucks. It handles major collision repair and bodywork, fiberglass repair, MIG welding and custom paint and graphics, from minor dents to a million-dollar Prevost. Its 33,000 square foot facility has two dedicated RV and truck paint booths.",  "g": [
    "collision",
    "service center"
   ],  "base": "osceola",  "areas": [
    "osceola"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/collision-repair-systems"
  },
  {  "n": "Midwest Custom Painting & Service Center",  "c": "Elkhart, IN",  "p": "(574) 564-6506",  "u": "https://midwestcustompainting.com/",  "t": "center",  "e": false,  "r": false,  "d": "Midwest Custom Painting & Service Center is an RV restoration and paint shop in Elkhart, Indiana, the RV Capital of the World. It does complete RV transformation services including exterior paint, interior customization and full restorations, and offers RV collision repair with full restoration after accidents covering frame, panels and paint. It handles insurance claims and states all repairs come with a written warranty.",  "g": [
    "collision",
    "service center"
   ],  "base": "elkhart",  "areas": [
    "elkhart"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/midwest-custom-painting-and-service-center"
  },
  {  "n": "Allegiant RV Service & Sales",  "c": "Middlebury, IN",  "p": "574-825-3303",  "u": "https://allegiantrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Allegiant RV Service & Sales is an independent RV repair facility in Middlebury, Indiana, located on Indiana 13 south of Interstates 80 and 90. Founded in 2016, it services motor homes, fifth wheels, campers, travel trailers, toy haulers, horse trailers and Toterhomes. Its services include exterior RV paint and bodywork, collision repair, water damage repair, rodent proofing and brake adjustment.",  "g": [
    "service center",
    "collision"
   ],  "base": "middlebury",  "areas": [
    "middlebury"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/allegiant-rv-service-and-sales"
  },
  {  "n": "The Outpost RV",  "c": "Middlebury, IN",  "p": "574-825-4611",  "u": "https://www.theoutpostrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "The Outpost RV offers RV service and repair in Middlebury, Indiana. It invites customers to bring the RV in for an inspection or submit a service form. Parts and service reach 574-825-4611, with year-round service hours Monday to Friday.",  "g": [
    "service center"
   ],  "base": "middlebury",  "areas": [
    "middlebury"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/the-outpost-rv"
  },
  {  "n": "TriStar RV Service",  "c": "Shipshewana, IN",  "p": "260-768-7873",  "u": "https://tristarrvservice.com/",  "t": "center",  "e": false,  "r": false,  "d": "TriStar RV Service is an RV repair shop in Shipshewana, Indiana. It offers full-service repair and maintenance including pre-purchase RV inspection, annual maintenance programs, repairs, upgrades and rebuilds. Its work includes roof replacement, floor replacement, water damage repairs and wall repair, and it is an RVIA Master certified Technician Seal Tech leak testing facility.",  "g": [
    "service center"
   ],  "base": "shipshewana",  "areas": [
    "shipshewana"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/tristar-rv-service"
  },
  {  "n": "Adventure RV",  "c": "Shipshewana, IN",  "p": "260-336-0540",  "u": "https://adventure-rv.net/",  "t": "center",  "e": false,  "r": false,  "d": "Adventure RV is an RV repair and upgrade shop in Shipshewana, Indiana, in the heart of the RV capital of the world. It is a factory install site for JC Refrigeration cooling system replacements and Dutch Aire HVAC refrigerators, and specializes in high efficiency refrigerator cooling system replacements and full fridge replacements alongside battery bank and solar systems. It is a certified Lippert products dealer and offers additional repairs.",  "g": [
    "service center"
   ],  "base": "shipshewana",  "areas": [
    "shipshewana"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/adventure-rv"
  },
  {  "n": "Creech RV Service & Repair",  "c": "Plymouth, IN",  "p": "574-350-9249",  "u": "https://www.creechrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Creech RV Service and Repair is a family-owned RV repair shop in Plymouth, Indiana. It works on motorhomes, travel trailers, fifth wheels and campers across Plymouth and Marshall County. Its services include RV electrical repair, plumbing, appliance repair, slide out repair, solar installation, awning repair and inspections, and it provides mobile repair for certain repairs.",  "g": [
    "service center",
@@ -114,77 +114,77 @@ window.RV_LISTINGS_IN = [
    "argos",
    "warsaw",
    "south bend"
-  ],  "region": "Marshall County",  "spec": null,  "reg": "northern-in"
+  ],  "region": "Marshall County",  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/creech-rv-service-and-repair"
  },
  {  "n": "Joey's RV Service LLC",  "c": "Atwood, IN",  "p": "(574) 858-6067",  "u": "https://www.joeysrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Joey's RV Service LLC is a full service shop, supply store and mobile service facility in Atwood, Indiana. It specializes in RV trailers, motor homes, horse trailers, cargo trailers and food trucks, and welcomes warranty and insurance claim repairs. It is a generator specialist for all types and brands of generators and offers mobile service.",  "g": [
    "service center",
    "mobile tech"
   ],  "base": "atwood",  "areas": [
    "atwood"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/joeys-rv-service-llc"
  },
  {  "n": "Rick's Auto Body Shop",  "c": "Mishawaka, IN",  "p": "574-287-3955",  "u": "https://ricksautobodyshop.com/auto-body-services/estimates/",  "t": "center",  "e": false,  "r": false,  "d": "Rick's Auto Body Shop is an auto body shop in Mishawaka, Indiana that specializes in RV cosmetic and collision repair. It repairs Class A, B and C motorhomes, travel trailers, folding trailers and fifth wheels, using AkzoNobel refinish systems and a professional painting booth. It serves the Michiana area including South Bend, Mishawaka and Elkhart.",  "g": [
    "collision"
   ],  "base": "mishawaka",  "areas": [
    "mishawaka",
    "south bend"
-  ],  "region": "Michiana",  "spec": null,  "reg": "northern-in"
+  ],  "region": "Michiana",  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/ricks-auto-body-shop"
  },
  {  "n": "Midwest RV",  "c": "Terre Haute, IN",  "p": "(812) 299-5432",  "u": "https://www.midwestrvonline.com/repair-your-motorhome-travel-trailer-fifth-wheel-or-fold-out-with-certified-technicians--service",  "t": "center",  "e": false,  "r": false,  "d": "Midwest RV is an RV dealership with a service department in Terre Haute, Indiana. Its technicians service motorhomes, travel trailers, fifth wheels, toy haulers and fold-outs, from roofs and appliances to slide-outs and awnings. It honors most extended service contracts and schedules service work by phone.",  "g": [
    "service center"
   ],  "base": "terre haute",  "areas": [
    "terre haute"
-  ],  "region": null,  "spec": null,  "reg": "southern-in"
+  ],  "region": null,  "spec": null,  "reg": "southern-in",  "pg": "/business/indiana/midwest-rv"
  },
  {  "n": "Blackburn Collision Center",  "c": "Terre Haute, IN",  "p": "812-232-6258",  "u": "https://blackburncollisioncenter.com/services/rv-and-boat-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Blackburn Collision Center is a collision shop in Terre Haute, Indiana that services and repairs RVs and boats of all sizes. Its technicians specialize in fiberglass repair, paint repair and custom paint. It is open Monday to Friday.",  "g": [
    "collision"
   ],  "base": "terre haute",  "areas": [
    "terre haute"
-  ],  "region": null,  "spec": null,  "reg": "southern-in"
+  ],  "region": null,  "spec": null,  "reg": "southern-in",  "pg": "/business/indiana/blackburn-collision-center"
  },
  {  "n": "Dylon's Garage LLC",  "c": "Aurora, IN",  "p": "812-907-0243",  "u": "https://dylonsgarage.com/services/rv-service-repairs",  "t": "center",  "e": false,  "r": true,  "d": "Dylon's Garage LLC is a repair shop in Aurora, Indiana that services and maintains RVs and motorhomes. It repairs brake systems, engines, transmissions, tires, suspensions, pumps and electronics on all RVs, gas or diesel, and provides engine diagnostics and inspections. It also does heavy duty RV work including clutch repair and replacement, suspension adjustment and diesel engine repair and replacements.",  "g": [
    "service center",
    "roadside/chassis"
   ],  "base": "aurora",  "areas": [
    "aurora"
-  ],  "region": null,  "spec": null,  "reg": "southern-in"
+  ],  "region": null,  "spec": null,  "reg": "southern-in",  "pg": "/business/indiana/dylons-garage-llc"
  },
  {  "n": "American RV Service",  "c": "Evansville, IN",  "p": "812-867-5200",  "u": "https://www.americanrvcenter.com/tri-state-rv-service",  "t": "center",  "e": false,  "r": false,  "d": "American RV Service is a full-service RV repair center in Evansville, Indiana, part of American RV Center. Its climate-controlled 18-bay indoor facility handles collision repair and wreck rebuilds, roof repair and full replacements, slide room diagnostics and repair, and leak detection. It services what it does not sell and lets transient customers camp on-site for free during repairs.",  "g": [
    "service center",
    "collision"
   ],  "base": "evansville",  "areas": [
    "evansville"
-  ],  "region": "Tri-State",  "spec": null,  "reg": "southern-in"
+  ],  "region": "Tri-State",  "spec": null,  "reg": "southern-in",  "pg": "/business/indiana/american-rv-service"
  },
  {  "n": "Mobile RV Repair Solutions",  "c": "Southern Indiana",  "p": "(772) 788-3242",  "u": "https://www.mobilervrepairsolutions.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV Repair Solutions brings nationally certified mobile RV repair to campsites, driveways and roadside across Southern Indiana. It services air conditioners, furnaces, refrigerators, water heaters and generators. The owner is NRVTA trained and certified and has over 20 years in sales and service.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Southern Indiana",  "spec": null,  "reg": "southern-in"
+  ],  "base": null,  "areas": [],  "region": "Southern Indiana",  "spec": null,  "reg": "southern-in",  "pg": "/business/indiana/mobile-rv-repair-solutions"
  },
  {  "n": "SRT Mobile RV Repair",  "c": "Clinton, IN",  "p": "(812) 241-8369",  "u": "https://shaun1penland.wixsite.com/srtmobilervrepair",  "t": "mobile",  "e": false,  "r": false,  "d": "SRT Mobile RV Repair is an on-site RV repair company based in Clinton, Indiana, serving Wabash and surrounding areas. It specializes in RV slide out floor replacements, roofing repairs and replacements, and welding. Depending on the weather and time of year, almost every service it offers can be done at the customer's driveway.",  "g": [
    "mobile tech"
   ],  "base": "clinton",  "areas": [
    "clinton",
    "wabash"
-  ],  "region": null,  "spec": null,  "reg": "central-in"
+  ],  "region": null,  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/srt-mobile-rv-repair"
  },
  {  "n": "Rapid RV Repair",  "c": "Indianapolis, IN",  "p": "317-762-4454",  "u": "https://www.rapidrvrepairs.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Rapid RV Repair is a mobile RV repair company serving the greater Indianapolis, IN area and beyond. It comes to the customer's location for routine maintenance, major repairs or emergency service. Its RVTAA certified technician works on absorption refrigerators, water heaters, furnaces, AC units, slides, landing gear, 120 volt AC and 12 volt DC systems, plumbing and generators.",  "g": [
    "mobile tech"
   ],  "base": "indianapolis",  "areas": [
    "indianapolis"
-  ],  "region": "greater Indianapolis",  "spec": null,  "reg": "central-in"
+  ],  "region": "greater Indianapolis",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/rapid-rv-repair"
  },
  {  "n": "Ask Ms. Lynn, LLC",  "c": "Indianapolis, IN",  "p": "(317)879-9414",  "u": "https://askmslynn.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Ask Ms. Lynn, LLC is a mobile RV technician based in Indianapolis, Indiana, and certified by RVTAA and RVTI. She repairs anything in the house section of an RV, whether a motorhome, 5th wheel or travel trailer, and comes to the customer. She charges a small upcharge for Sunday and after hour emergency calls.",  "g": [
    "mobile tech",
    "emergency"
   ],  "base": "indianapolis",  "areas": [
    "indianapolis"
-  ],  "region": null,  "spec": null,  "reg": "central-in"
+  ],  "region": null,  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/ask-ms-lynn-llc"
  },
  {  "n": "Express RV Repair",  "c": "Indianapolis, IN",  "p": "317-991-4922",  "u": "https://expressrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Express RV Repair provides RV repair to residents of Indianapolis and its surrounding counties. Its RVDA and RVIA certified technicians have over 30 years of combined experience in heating, air-conditioning, plumbing and electrical repair. It also performs pre-purchase inspections, noting that transmissions and engines are not included in its inspection service.",  "g": [
    "service center"
   ],  "base": "indianapolis",  "areas": [
    "indianapolis"
-  ],  "region": null,  "spec": "Transmissions and engines are not included in our inspection service; therefore, you will need to have a mechanic take a closer look.",  "reg": "central-in"
+  ],  "region": null,  "spec": "Transmissions and engines are not included in our inspection service; therefore, you will need to have a mechanic take a closer look.",  "reg": "central-in",  "pg": "/business/indiana/express-rv-repair"
  },
  {  "n": "RV Geek",  "c": "Greenfield, IN",  "p": "(888) 385-3882",  "u": "https://www.rvgeek.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Geek provides mobile RV repair and maintenance, bringing technicians to the customer at home or at a campsite. It serves Greenfield and Central Indiana, including Indianapolis, Noblesville, Carmel and Fishers. Its services cover most RV repairs, maintenance, plumbing and electrical issues.",  "g": [
    "mobile tech"
@@ -206,7 +206,7 @@ window.RV_LISTINGS_IN = [
    "rushville",
    "shelbyville",
    "zionsville"
-  ],  "region": "Central Indiana",  "spec": null,  "reg": "central-in"
+  ],  "region": "Central Indiana",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/rv-geek"
  },
  {  "n": "Goodwin RV Repair and Service",  "c": "Bluffton, IN",  "p": "260-273-8007",  "u": "https://www.goodwinrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Goodwin RV provides professional mobile RV repair and RV service in Bluffton, Indiana and surrounding areas including Fort Wayne, Decatur, Huntington, Markle and Berne. It services travel trailers, fifth wheels, motorhomes, and horse trailers with living quarters. Lead technician Justin Goodwin is a Master RVTI Certified Technician, and the business offers after-hours and emergency service.",  "g": [
    "mobile tech",
@@ -218,26 +218,26 @@ window.RV_LISTINGS_IN = [
    "huntington",
    "markle",
    "berne"
-  ],  "region": null,  "spec": null,  "reg": "northeast-in"
+  ],  "region": null,  "spec": null,  "reg": "northeast-in",  "pg": "/business/indiana/goodwin-rv-repair-and-service"
  },
  {  "n": "Victory RV",  "c": "Anderson, IN",  "p": "765-201-0056",  "u": "https://www.victoryrvservicerepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Victory RV is a full-service RV repair company in Anderson, Indiana, working on all major brands of recreational vehicles. It provides in-shop repair at its Anderson location and mobile service, driving out to the customer's location and fixing the problem on the spot. It services motor homes, fifth wheels, toy haulers and travel trailers, everything except engine and chassis.",  "g": [
    "service center",
    "mobile tech"
   ],  "base": "anderson",  "areas": [
    "anderson"
-  ],  "region": null,  "spec": "We service all camper makes and models from small to large, everything except engine and chassis.",  "reg": "central-in"
+  ],  "region": null,  "spec": "We service all camper makes and models from small to large, everything except engine and chassis.",  "reg": "central-in",  "pg": "/business/indiana/victory-rv"
  },
  {  "n": "Stellhorn RV and Camping Center",  "c": "Kokomo, IN",  "p": "765-878-2267",  "u": "https://www.stellhornrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Stellhorn RV and Camping Center is an RV dealership and service center in Kokomo, Indiana. Its certified technicians handle routine maintenance and warranty work along with appliance repairs, roof service, electrical diagnostics and major RV repairs. It services most travel trailers, fifth wheels, toy haulers and motorhomes and works with insurance companies on claim repairs.",  "g": [
    "service center"
   ],  "base": "kokomo",  "areas": [
    "kokomo"
-  ],  "region": null,  "spec": null,  "reg": "central-in"
+  ],  "region": null,  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/stellhorn-rv-and-camping-center"
  },
  {  "n": "York RV Service",  "c": "Muncie, IN",  "p": "765-634-8652",  "u": "https://www.yorkrvservice.com",  "t": "center",  "e": false,  "r": false,  "d": "York RV Service is an RV parts and repair shop in Muncie, Indiana. It has the equipment and experience to locate, repair and replace camper problems, and offers preventative maintenance.",  "g": [
    "service center"
   ],  "base": "muncie",  "areas": [
    "muncie"
-  ],  "region": null,  "spec": null,  "reg": "central-in"
+  ],  "region": null,  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/york-rv-service"
  },
  {  "n": "Sunrise RV Service LLC",  "c": "Statewide",  "p": "765-393-5335",  "u": "https://www.sunriservindy.com/home",  "t": "both",  "e": false,  "r": false,  "d": "Sunrise RV Service LLC offers mobile appointments for quick service as well as its own property to bring a motorhome, 5th wheel or camper trailer for major repairs. Chad Agre brings over two decades in the auto and RV service industry and is certified by RVTI and trained by major appliance, mechanical and electrical manufacturers. It offers a winterization special and posts an hourly labor rate.",  "g": [
    "service center",
@@ -247,7 +247,7 @@ window.RV_LISTINGS_IN = [
    "northeast-in",
    "central-in",
    "southern-in"
-  ]
+  ],  "pg": "/business/indiana/sunrise-rv-service-llc"
  },
  {  "n": "Stagecoach RV Sales",  "c": "Peru, IN",  "p": "765-460-5635",  "u": "https://www.stagecoachrvsales.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Stagecoach RV Sales is an RV dealership and service center in Peru, Indiana, which it calls its Indiana RV service headquarters, serving Lafayette and Fort Wayne. Its service department handles small and large problems on all kinds of makes and models of RVs, both travel trailers and motorhomes. It performs inspections and seasonal maintenance and has plenty of service bays.",  "g": [
    "service center"
@@ -255,14 +255,14 @@ window.RV_LISTINGS_IN = [
    "peru",
    "lafayette",
    "fort wayne"
-  ],  "region": null,  "spec": null,  "reg": "northeast-in"
+  ],  "region": null,  "spec": null,  "reg": "northeast-in",  "pg": "/business/indiana/stagecoach-rv-sales"
  },
  {  "n": "Keiser and Son's",  "c": "Lafayette, IN",  "p": "765-447-6060",  "u": "https://keiserandsons.com/",  "t": "center",  "e": false,  "r": false,  "d": "Keiser and Son's, formerly JKB Campers, is a third-generation RV repair and service business in Lafayette, Indiana. It offers RV parts and service, awning installation and repair, appliance parts and service, RV collision and damage repair for campers, hitch and tow-bar installation, and trailer wheel bearing and brake service. It has been part of a family RV repair tradition since the early 1960s.",  "g": [
    "service center",
    "collision"
   ],  "base": "lafayette",  "areas": [
    "lafayette"
-  ],  "region": null,  "spec": null,  "reg": "central-in"
+  ],  "region": null,  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/keiser-and-sons"
  },
  {  "n": "Quick-N-Out RV Services",  "c": "Auburn, IN",  "p": "(260) 333-2084",  "u": "https://www.quicknoutrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Quick-N-Out RV Services is a mobile RV service company based in Auburn, Indiana. It brings professional RV service directly to the customer for on-site diagnostics, repairs and maintenance, specializing in RV electrical systems, appliances, slide-outs, leveling systems and general mechanical troubleshooting. Its technicians are licensed through NRVTAA and RVIA, and it works seven days a week.",  "g": [
    "mobile tech"
@@ -271,7 +271,7 @@ window.RV_LISTINGS_IN = [
    "fort wayne",
    "angola",
    "kendallville"
-  ],  "region": "Greater Northeast Indiana Area",  "spec": null,  "reg": "northeast-in"
+  ],  "region": "Greater Northeast Indiana Area",  "spec": null,  "reg": "northeast-in",  "pg": "/business/indiana/quick-n-out-rv-services"
  },
  {  "n": "Daves Mobile RV Repair",  "c": "Angola, IN",  "p": "260-316-6924",  "u": "http://www.daves-mobile-rv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Daves Mobile RV Repair is a mobile RV repair service based in Angola, Indiana, serving all of Steuben County and a 50-mile radius. It does on-site repairs and maintenance for motorhomes, travel trailers and campers, covering electrical, plumbing, appliance servicing, brake and tire work, bearing repacks, roof maintenance and roof replacement. It also offers emergency RV services across Angola and nearby areas.",  "g": [
    "mobile tech",
@@ -282,37 +282,37 @@ window.RV_LISTINGS_IN = [
    "orland",
    "hamilton",
    "clear lake"
-  ],  "region": "Steuben County",  "spec": null,  "reg": "northeast-in"
+  ],  "region": "Steuben County",  "spec": null,  "reg": "northeast-in",  "pg": "/business/indiana/daves-mobile-rv-repair"
  },
  {  "n": "Williamson RV",  "c": "Seymour, IN",  "p": "812-216-5640",  "u": "https://www.williamsonrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Williamson RV is a family owned and operated RV dealership in Seymour, Indiana, offering sales, service and rentals. Its service department handles general RV repair, bearing repack, brake inspection and replacement, AC and refrigerator repair, awning and roof repairs, and winterizing. It is an authorized service facility for Open Range and the Jayco family, Brinkley RVs, Keystone and Alliance, among others.",  "g": [
    "service center"
   ],  "base": "seymour",  "areas": [
    "seymour"
-  ],  "region": null,  "spec": null,  "reg": "southern-in"
+  ],  "region": null,  "spec": null,  "reg": "southern-in",  "pg": "/business/indiana/williamson-rv"
  },
  {  "n": "Showalter RV",  "c": "Nappanee, IN",  "p": "574.773.2670",  "u": "https://www.showalterrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Showalter RV is a family owned RV dealership in Nappanee, Indiana, offering sales, service, parts and rentals. Its service department helps get an RV back into working order and invites customers to bring the RV in for inspection. It is located at 2581 E Market Street.",  "g": [
    "service center"
   ],  "base": "nappanee",  "areas": [
    "nappanee"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/showalter-rv"
  },
  {  "n": "Five Star RV and Trailer Repair",  "c": "Wakarusa, IN",  "p": "+1 (574) 238-1456",  "u": "https://fivestarrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Five Star RV and Trailer Repair is an RV repair shop in Wakarusa, Indiana with over 35 years of experience. Its services include RV repair, Airstream RV repair, RV restoration and complete industrial truck bed welding. It offers free repair and welding estimates.",  "g": [
    "service center"
   ],  "base": "wakarusa",  "areas": [
    "wakarusa"
-  ],  "region": null,  "spec": null,  "reg": "northern-in"
+  ],  "region": null,  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/five-star-rv-and-trailer-repair"
  },
  {  "n": "G Man RV Service LLC",  "c": "Fort Wayne, IN",  "p": "(260) 557-6935",  "u": "https://gmanrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "G Man RV Service LLC is a mobile RV repair service based in Fort Wayne, Indiana, serving the Fort Wayne area. It comes to the customer at a campsite, house or storage facility, and repairs electrical and plumbing systems, appliances and air conditioners, reseals roofs and replaces vents and skylights. It states it does not service the chassis on motorhomes.",  "g": [
    "mobile tech"
   ],  "base": "fort wayne",  "areas": [
    "fort wayne"
-  ],  "region": null,  "spec": "We do not service the chassis's on motorhomes.",  "reg": "northeast-in"
+  ],  "region": null,  "spec": "We do not service the chassis's on motorhomes.",  "reg": "northeast-in",  "pg": "/business/indiana/g-man-rv-service-llc"
  },
  {  "n": "In-Motion RV Service",  "c": "Indianapolis, IN",  "p": "(317) 503-0844",  "u": "https://inmotionrvservice.com/",  "t": "center",  "e": false,  "r": false,  "d": "In-Motion RV Service is an RV repair and service shop in Indianapolis, Indiana run by Robbie and Valerie. It handles most RV repairs and also does new installs, paint protection, winterizing and de-winterizing, and RV washing at its facility.",  "g": [
    "service center"
   ],  "base": "indianapolis",  "areas": [
    "indianapolis"
-  ],  "region": "Marion County",  "spec": null,  "reg": "central-in"
+  ],  "region": "Marion County",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/in-motion-rv-service"
  },
  {  "n": "Smitty's Auto & RV",  "c": "Greenwood, IN",  "p": "317-881-1584",  "u": "https://www.smittys-autorv.com/rv-service-and-repair",  "t": "center",  "e": false,  "r": false,  "d": "Smitty's Auto & RV is an RV repair shop in Greenwood, Indiana serving Indianapolis and surrounding areas. It does roof replacement, re-sealing, winterizing and opening, collision fiberglass repairs, water intrusion repairs, HVAC and canvas replacement on RVs.",  "g": [
    "service center",
@@ -325,7 +325,7 @@ window.RV_LISTINGS_IN = [
    "columbus",
    "martinsville",
    "whiteland"
-  ],  "region": "Johnson County",  "spec": null,  "reg": "central-in"
+  ],  "region": "Johnson County",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/smittys-auto-and-rv"
  },
  {  "n": "Touchdown RV",  "c": "Zionsville, IN",  "p": "(317) 662-0414",  "u": "https://touchdownrv.com/rv-service-and-repair/",  "t": "both",  "e": false,  "r": false,  "d": "Touchdown RV is an RV service and repair shop in Zionsville, Indiana serving Indianapolis and Zionsville. It offers diagnostics, electrical and plumbing repairs, appliance repair, roof and body repairs, slide-out maintenance and annual inspections, with mobile service options.",  "g": [
    "service center",
@@ -333,19 +333,19 @@ window.RV_LISTINGS_IN = [
   ],  "base": "zionsville",  "areas": [
    "zionsville",
    "indianapolis"
-  ],  "region": "Boone County",  "spec": null,  "reg": "central-in"
+  ],  "region": "Boone County",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/touchdown-rv"
  },
  {  "n": "Matt in the Hat RV Inspection and Services",  "c": "Indianapolis, IN",  "p": "317-250-4347",  "u": "https://mattinthehatrv.com/rv-repair-services-2",  "t": "mobile",  "e": true,  "r": false,  "d": "Matt in the Hat RV Inspection and Services is a mobile RV repair business based in Indianapolis, Indiana. It brings certified technicians to the RV for appliance repair, electrical and plumbing work, roof and sealant repair, and emergency RV repairs across Central Indiana.",  "g": [
    "mobile tech"
   ],  "base": "indianapolis",  "areas": [
    "indianapolis"
-  ],  "region": "Central Indiana",  "spec": null,  "reg": "central-in"
+  ],  "region": "Central Indiana",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/matt-in-the-hat-rv-inspection-and-services"
  },
  {  "n": "Wild Hare RV Repair LLC",  "c": "Franklin, IN",  "p": "(812) 621-0872",  "u": "https://www.wildharervrepairllc.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Wild Hare RV Repair LLC is a family owned mobile RV repair business in Franklin, Indiana. Its NRVTA registered technician does plumbing, electrical and mechanical work plus winterizing, dewinterizing, towing and preventive maintenance on RVs.",  "g": [
    "mobile tech"
   ],  "base": "franklin",  "areas": [
    "franklin"
-  ],  "region": "Johnson County",  "spec": null,  "reg": "central-in"
+  ],  "region": "Johnson County",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/wild-hare-rv-repair-llc"
  },
  {  "n": "Cindy RV",  "c": "Whiteland, IN",  "p": "(317) 458-0120",  "u": "https://cindyrv.com/service/",  "t": "center",  "e": false,  "r": false,  "d": "Cindy RV is a full service RV repair and sales shop in Whiteland, Indiana serving Central Indiana. It repairs and replaces air conditioners, awnings, refrigerators, slide-outs, siding, jacks and leveling systems, and does roof repair and resealing, winterizing, water damage repair and insurance estimates on all RV makes and models.",  "g": [
    "service center",
@@ -356,20 +356,20 @@ window.RV_LISTINGS_IN = [
    "franklin",
    "martinsville",
    "indianapolis"
-  ],  "region": "Johnson County",  "spec": null,  "reg": "central-in"
+  ],  "region": "Johnson County",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/cindy-rv"
  },
  {  "n": "Alexander's RV & Trailer Parts & Service",  "c": "Bloomington, IN",  "p": "(812) 332-7442",  "u": "https://alexandersllc.com/",  "t": "center",  "e": false,  "r": false,  "d": "Alexander's RV & Trailer Parts & Service is a family owned RV and trailer repair shop in Bloomington, Indiana. It services motorhomes, fifth wheels, travel trailers and toy haulers with preventive maintenance, repair, troubleshooting, brake and electrical inspections, and upgrade installations.",  "g": [
    "service center"
   ],  "base": "bloomington",  "areas": [
    "bloomington"
-  ],  "region": "Monroe County",  "spec": null,  "reg": "central-in"
+  ],  "region": "Monroe County",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/alexanders-rv-and-trailer-parts-and-service"
  },
  {  "n": "Braun's Fun Time Campers",  "c": "Indianapolis, IN",  "p": "317-890-0791",  "u": "https://www.funtimecampers.com/service/",  "t": "center",  "e": false,  "r": false,  "d": "Braun's Fun Time Campers is an RV dealer in Indianapolis, Indiana with a service department. It services tent campers, hybrids, travel trailers and fifth wheels, handling major collision repairs, appliances, awnings, warranty repairs, electrical repairs, gas leaks and winterizing.",  "g": [
    "dealer",
    "service center"
   ],  "base": "indianapolis",  "areas": [
    "indianapolis"
-  ],  "region": "Marion County",  "spec": null,  "reg": "central-in"
+  ],  "region": "Marion County",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/brauns-fun-time-campers"
  },
  {  "n": "Blue Compass RV Indianapolis",  "c": "Indianapolis, IN",  "p": "(317) 786-6102",  "u": "https://www.bluecompassrv.com/locations/indiana/indianapolis/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Indianapolis is an RV dealer and service center in Indianapolis, Indiana. Its service department works on all major brands and does routine maintenance, warranty repairs, roof repair, appliance service, frame inspections and complex structural work.",  "g": [
    "dealer",
@@ -381,7 +381,7 @@ window.RV_LISTINGS_IN = [
    "greenwood",
    "franklin",
    "shelbyville"
-  ],  "region": "Marion County",  "spec": null,  "reg": "central-in"
+  ],  "region": "Marion County",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/blue-compass-rv-indianapolis"
  },
  {  "n": "S&H Campground RV Service",  "c": "Greenfield, IN",  "p": "(317) 326-3208",  "u": "https://www.sandhcampground.com/rv-service/",  "t": "both",  "e": true,  "r": false,  "d": "S&H Campground RV Service is an RV service center and campground in Greenfield, Indiana, near Indianapolis. Its fully insured master technicians perform mobile and on-site RV service, including preventative maintenance, emergency repairs, and inspections across central Indiana.",  "g": [
    "service center",
@@ -389,7 +389,7 @@ window.RV_LISTINGS_IN = [
   ],  "base": "greenfield",  "areas": [
    "greenfield",
    "indianapolis"
-  ],  "region": "Hancock County",  "spec": null,  "reg": "central-in"
+  ],  "region": "Hancock County",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/s-and-h-campground-rv-service"
  },
  {  "n": "Off Map RV Service",  "c": "LaGrange, IN",  "p": "(260) 350-1072",  "u": "https://www.offmaprv.com/services",  "t": "both",  "e": false,  "r": false,  "d": "Off Map RV Service is an RV repair shop in LaGrange, Indiana with both in-shop and mobile service. It handles electrical and power systems, roof restoration, fiberglass collision repair, brakes and bearings, leveling systems, slide-outs, appliances and comfort systems, plus insurance and warranty work.",  "g": [
    "service center",
@@ -397,19 +397,19 @@ window.RV_LISTINGS_IN = [
    "collision"
   ],  "base": "lagrange",  "areas": [
    "lagrange"
-  ],  "region": "LaGrange County",  "spec": null,  "reg": "northern-in"
+  ],  "region": "LaGrange County",  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/off-map-rv-service"
  },
  {  "n": "Affinity RV Group",  "c": "Goshen, IN",  "p": "574-971-5543",  "u": "https://affinityrvgroup.com/",  "t": "center",  "e": false,  "r": false,  "d": "Affinity RV Group is an RV and trailer repair business in Goshen, Indiana with over 60 years of RV experience. It does RV repair and restoration including sidewall replacements, floors and roofs, and sells RV parts and accessories.",  "g": [
    "service center"
   ],  "base": "goshen",  "areas": [
    "goshen"
-  ],  "region": "Elkhart County",  "spec": null,  "reg": "northern-in"
+  ],  "region": "Elkhart County",  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/affinity-rv-group"
  },
  {  "n": "Phoenix USA RV",  "c": "Elkhart, IN",  "p": "877-754-8535",  "u": "https://www.phoenixusarv.com/service-rvs-dealership--service",  "t": "center",  "e": false,  "r": false,  "d": "Phoenix USA RV operates an RV service center in Elkhart, Indiana. It provides factory trained maintenance and repair for Phoenix Cruiser and Phoenix TRX motorhomes and select Class B+ and Class C RVs, including preventative maintenance, roof and exterior service, leak detection and winterizing.",  "g": [
    "service center"
   ],  "base": "elkhart",  "areas": [
    "elkhart"
-  ],  "region": "Elkhart County",  "spec": "Phoenix Cruiser and Phoenix TRX motorhomes",  "reg": "northern-in"
+  ],  "region": "Elkhart County",  "spec": "Phoenix Cruiser and Phoenix TRX motorhomes",  "reg": "northern-in",  "pg": "/business/indiana/phoenix-usa-rv"
  },
  {  "n": "Ben Davis RV",  "c": "Auburn, IN",  "p": "800-425-2438",  "u": "https://www.bendavisrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Ben Davis RV is an RV dealer with a full service department in Auburn, Indiana. The service department is authorized for RV appliances, wiring, plumbing, carpentry, exterior repair and drivability on most makes and models, and it is an authorized Winnebago and Starcraft service center.",  "g": [
    "dealer",
@@ -421,7 +421,7 @@ window.RV_LISTINGS_IN = [
    "columbia city",
    "angola",
    "decatur"
-  ],  "region": "DeKalb County",  "spec": null,  "reg": "northeast-in"
+  ],  "region": "DeKalb County",  "spec": null,  "reg": "northeast-in",  "pg": "/business/indiana/ben-davis-rv"
  },
  {  "n": "4ZS RVS",  "c": "Peru, IN",  "p": "765-472-7156",  "u": "https://www.4zsrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "4ZS RVS is an RV dealer and service department in Peru, Indiana. Its technicians service travel trailers, fifth wheels, toy haulers, and Class A and Class C motorhomes, and it serves Northern and Central Indiana including Wabash, Fort Wayne, Kokomo and Indianapolis.",  "g": [
    "dealer",
@@ -432,20 +432,20 @@ window.RV_LISTINGS_IN = [
    "fort wayne",
    "kokomo",
    "indianapolis"
-  ],  "region": "Miami County",  "spec": null,  "reg": "northeast-in"
+  ],  "region": "Miami County",  "spec": null,  "reg": "northeast-in",  "pg": "/business/indiana/4zs-rvs"
  },
  {  "n": "Wild Harvest RV Sales, Service, and Rentals",  "c": "Ligonier, IN",  "p": "574-407-0835",  "u": "https://wildharvestrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Wild Harvest RV Sales, Service, and Rentals is a family owned RV repair, sales and rental shop in Ligonier, Indiana. It handles repairs, maintenance, warranty work, slide-out rebuilding and renovation, including awning repair, appliance service, plumbing, electrical and roof preventative maintenance on all makes and models.",  "g": [
    "service center",
    "dealer"
   ],  "base": "ligonier",  "areas": [
    "ligonier"
-  ],  "region": "Noble County",  "spec": null,  "reg": "northern-in"
+  ],  "region": "Noble County",  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/wild-harvest-rv-sales-service-and-rentals"
  },
  {  "n": "RV Renovations and Repairs",  "c": "Michigan City, IN",  "p": "(219) 262-4016",  "u": "https://rvrenovationsandrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV Renovations and Repairs is an RV repair and renovation shop in Michigan City, Indiana run by owner Michael Whalen. It does water rot, rubber roof, flooring, plumbing, electrical, cabinetry, appliance, reseal, winterizing and dewinterizing work along with interior renovations.",  "g": [
    "service center"
   ],  "base": "michigan city",  "areas": [
    "michigan city"
-  ],  "region": "LaPorte County",  "spec": null,  "reg": "northern-in"
+  ],  "region": "LaPorte County",  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/rv-renovations-and-repairs"
  },
  {  "n": "Lee's Country RV",  "c": "Batesville, IN",  "p": "812-934-3210",  "u": "https://www.leescountryrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Lee's Country RV is an RV dealer and service department in Batesville, Indiana. Its RVIA certified technicians service motorhomes, travel trailers, fifth wheels, toy haulers, truck campers and park trailers, from winterizing and LP tank filling to major rebuilds.",  "g": [
    "dealer",
@@ -454,7 +454,7 @@ window.RV_LISTINGS_IN = [
    "batesville",
    "madison",
    "indianapolis"
-  ],  "region": "Ripley County",  "spec": null,  "reg": "central-in"
+  ],  "region": "Ripley County",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/lees-country-rv"
  },
  {  "n": "Blue Compass RV Fort Wayne",  "c": "Columbia City, IN",  "p": "(260) 244-3414",  "u": "https://www.bluecompassrv.com/locations/indiana/fort-wayne/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Fort Wayne is an RV dealer and service center in Columbia City, Indiana serving Fort Wayne and Northeast Indiana. Its service department works on all major brands and does routine maintenance, complex repairs, warranty and recall work, winterization and collision repair.",  "g": [
    "dealer",
@@ -467,14 +467,14 @@ window.RV_LISTINGS_IN = [
    "huntington",
    "wabash",
    "warsaw"
-  ],  "region": "Whitley County",  "spec": null,  "reg": "northern-in"
+  ],  "region": "Whitley County",  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/blue-compass-rv-fort-wayne"
  },
  {  "n": "Ward's RV Service",  "c": "Indianapolis, IN",  "p": "317-412-4272",  "u": "https://www.wardsrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Ward's RV Service is a mobile RV repair business in Central Indiana serving the Indianapolis area within 100 miles. It makes on-site RV repairs at homes and campsites, covering air conditioning, water heaters, furnaces and other RV systems, with almost 25 years of experience on motor homes, travel trailers and fifth wheels.",  "g": [
    "mobile tech"
   ],  "base": "indianapolis",  "areas": [
    "indianapolis",
    "greenwood"
-  ],  "region": "Central Indiana",  "spec": null,  "reg": "central-in"
+  ],  "region": "Central Indiana",  "spec": null,  "reg": "central-in",  "pg": "/business/indiana/wards-rv-service"
  },
  {  "n": "The RV Tech",  "c": "Indianapolis, IN",  "p": "877-788-3241",  "u": "https://thervtech.com/services",  "t": "mobile",  "e": false,  "r": false,  "d": "The RV Tech is a mobile RV repair and maintenance business serving Indianapolis, Bloomington, Evansville and Central Indiana. It inspects and repairs fifth wheels, travel trailers and Class A, B and C RVs, covering appliances, electrical and plumbing systems, roof repair, Aqua-Hot hydronic heating, and custom installations.",  "g": [
    "mobile tech"
@@ -482,7 +482,7 @@ window.RV_LISTINGS_IN = [
    "indianapolis",
    "bloomington",
    "evansville"
-  ],  "region": "Indiana",  "spec": "Aqua-Hot hydronic heating",  "reg": "central-in"
+  ],  "region": "Indiana",  "spec": "Aqua-Hot hydronic heating",  "reg": "central-in",  "pg": "/business/indiana/the-rv-tech"
  },
  {  "n": "Great Lakes RV Service",  "c": "Michigan City, IN",  "p": "269-816-3507",  "u": "https://www.greatlakesrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Great Lakes RV Service is a licensed and insured mobile RV repair business serving Northwest Indiana and Southwest Michigan. Its certified technicians perform on-site RV repair and service on Class A, B and C motorhomes, fifth wheels and travel trailers.",  "g": [
    "mobile tech"
@@ -495,6 +495,6 @@ window.RV_LISTINGS_IN = [
    "michigan city",
    "valparaiso",
    "crown point"
-  ],  "region": "Northwest Indiana",  "spec": null,  "reg": "northern-in"
+  ],  "region": "Northwest Indiana",  "spec": null,  "reg": "northern-in",  "pg": "/business/indiana/great-lakes-rv-service"
  }
 ];

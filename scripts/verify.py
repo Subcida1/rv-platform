@@ -107,6 +107,8 @@ def without_provenance(p, txt):
     neutralised the same way here -- otherwise the name would trip the rule on the generated
     file even though the source JSON passed.
     """
+    # a profile page's address carries the business's own name too
+    txt = re.sub(r"/business/[a-z]+/[a-z0-9-]+", "/business/(page)", txt)
     if p.parent.name == "listings" and p.suffix == ".json":
         try:
             data = json.loads(txt)
@@ -153,6 +155,13 @@ def without_provenance(p, txt):
         for nm in set(names):
             if nm:
                 out = out.replace(nm, "(business name)")
+        return out
+    if p.parent.parent.name == "business" and p.suffix == ".html":
+        names = set(re.findall(r'data-lk="([^"]*)"', txt))
+        out = txt
+        # a profile page is almost entirely the business's own record: name and description
+        for nm in sorted((html.unescape(n) for n in names), key=len, reverse=True):
+            out = out.replace(html.escape(nm, quote=True), "(business name)").replace(nm, "(business name)")
         return out
     # THE TOWN PAGES, one level deeper (2026-10-31). A business name on
     # directory/florida/apopka.html is the same somebody-else's-copy case as on the state page,
@@ -705,6 +714,10 @@ for p in pages:
     for m in re.finditer(r'<img\b[^>]*src="(assets/img/[^"]+)"', txt):
         name = m.group(1).split("/")[-1].split("?")[0]
         if name in OWN_PHOTOS:
+            continue
+        # an owner's photo from the claim form (licence box ticked), captioned as theirs
+        if (m.group(1).startswith("assets/img/listings/")
+                and "<figcaption class=\"sm\">Photo supplied by " in txt[m.end():m.end() + 600]):
             continue
         fig = txt.rfind("<figure", 0, m.start())
         end_fig = txt.find("</figure>", fig) if fig != -1 else -1

@@ -16,6 +16,7 @@ per page, so a change here changes every state page and every town page in locks
 import hashlib
 import html
 import re
+import site_constants as _consts
 
 # THE TAG DISPLAY MAP (2026-12-05). The listing `g` field holds 654 distinct values across
 # the site, many of them the same fact in different words ("RV repair" vs "rv repair",
@@ -163,6 +164,36 @@ def tags_html_for(row, *, local=False, town=None):
     return '<span class="finder-region-tags">%s</span>' % "".join(chips) if chips else ""
 
 
+STATE_SLUGS = {code.upper(): slug for code, slug in _consts.state_shards().items()}
+
+
+def name_slug(name):
+    """The name half of a listing key, also the profile page's file name. MUST match slug()
+    in workers/claim-form.js."""
+    s = str(name or "")
+    for a, b in (("&amp;", "&"), ("&#39;", "'"), ("&#x27;", "'"), ("&quot;", '"'),
+                 ("&lt;", "<"), ("&gt;", ">")):
+        s = s.replace(a, b)
+    s = s.lower().replace("&", " and ").replace("'", "").replace("\u2019", "")
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def profile_url(row, state):
+    return "/business/%s/%s" % (STATE_SLUGS[state.upper()], name_slug(row["n"]))
+
+
+def contact_buttons(row, state):
+    """The profile page's two actions. Lives here so every counter hook has one writer."""
+    attrs = 'data-lk="%s" data-lk-st="%s"' % (esc(row["n"]), esc(state))
+    tel = re.sub(r"[^0-9+]", "", row["p"])
+    out = ['<a class="btn btn-primary btn-lg" href="tel:%s" %s data-lk-kind="tel">Call&nbsp;%s</a>'
+           % (esc(tel), attrs, tel_text(row["p"]))]
+    if row.get("u"):
+        out.append('<a class="btn btn-secondary btn-lg" href="%s" target="_blank" rel="noopener" '
+                   '%s data-lk-kind="site">Visit website</a>' % (esc(row["u"]), attrs))
+    return '<div class="biz-actions">%s</div>' % "".join(out)
+
+
 def anchor_for(name, town):
     """The id a search result links to. Hashed, so a business or town name can never put a
     filtered word into our markup; the town keeps two branches of one name apart.
@@ -189,8 +220,7 @@ def row_html(row, state, *, type_label, spec_text=None, tags_html="", local=Fals
     flags = ('<span class="finder-region-flags">%s</span>' % "".join(bits)) if bits else \
         '<span class="finder-region-flags"></span>'
     attrs = 'data-lk="%s" data-lk-st="%s"' % (esc(row["n"]), esc(state))
-    name = ('<a href="%s" target="_blank" rel="noopener" %s data-lk-kind="site">%s</a>'
-            % (esc(row["u"]), attrs, esc(row["n"]))) if row.get("u") else esc(row["n"])
+    name = '<a href="%s">%s</a>' % (profile_url(row, state), esc(row["n"]))
     tel = re.sub(r"[^0-9+]", "", row["p"])
     spec = ('<span class="finder-region-spec">%s</span>' % esc(spec_text)) if spec_text else ""
     cls = "finder-region-row is-local" if local else "finder-region-row"

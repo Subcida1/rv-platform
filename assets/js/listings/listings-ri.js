@@ -4,12 +4,12 @@
 window.RV_LISTINGS_RI = [
  {  "n": "Matt's Mobile RV Repair",  "c": "RI, Eastern CT and Southern MA",  "p": "401-443-6184",  "u": "https://mattsmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Matt's Mobile RV Repair is a certified and registered RV mechanic offering mobile RV repairs for all makes and models in Rhode Island, Eastern Connecticut and Southern Massachusetts. Repairs include electrical, plumbing, appliances, roofing, exteriors and air conditioning, and it also handles leveling jacks, emergency slideout repairs, battery replacements, doors and windows. The site states it is closed for the season and will reopen in June of 2026.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Rhode Island, Eastern Connecticut, and Southern Massachusetts",  "spec": "Closed for the season. Will Re-open in June of 2026",  "reg": "rhode-island-ri"
+  ],  "base": null,  "areas": [],  "region": "Rhode Island, Eastern Connecticut, and Southern Massachusetts",  "spec": "Closed for the season. Will Re-open in June of 2026",  "reg": "rhode-island-ri",  "pg": "/business/rhodeisland/matts-mobile-rv-repair"
  },
  {  "n": "Can Do RV Rescue, LLC",  "c": "Portsmouth, RI",  "p": "1(888) 694-8182",  "u": "https://candorvrescue.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Can Do RV Rescue, LLC is a mobile RV repair company based in Portsmouth, Rhode Island, run by U.S. Navy Seabees veterans who are RVTAA Advanced Certified Technicians and NRVIA Advanced Certified Inspectors. It offers a wide range of RV repairs on most systems, including air conditioner, furnace and refrigerator maintenance and repair, plumbing, electrical and awnings, plus inspection services for those planning to purchase an RV. It is available 24 hours for emergency service calls.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": "portsmouth",  "areas": [],  "region": null,  "spec": null,  "reg": "rhode-island-ri"
+  ],  "base": "portsmouth",  "areas": [],  "region": null,  "spec": null,  "reg": "rhode-island-ri",  "pg": "/business/rhodeisland/can-do-rv-rescue-llc"
  },
  {  "n": "Arlington RV Supercenter, Inc.",  "c": "East Greenwich, RI",  "p": "833-745-3622",  "u": "https://www.arlingtonrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Arlington RV Supercenter, Inc. is a family owned RV dealership and service center in East Greenwich, Rhode Island, and has been Rhode Island's leading RV dealer since 1948. Its service department handles body repair, carpentry, appliance repair, heating and air conditioning, major and minor engine and drive train repair, generator repair, electrical work and general RV maintenance, along with trailer hitch, fifth wheel and base plate installation and warranty work for 60 component manufacturers. The shop is factory trained, employs five service advisers and offers six day per week service availability.",  "g": [
    "RV repair",
@@ -18,7 +18,7 @@ window.RV_LISTINGS_RI = [
    "warranty work",
    "appliance repair",
    "generator repair"
-  ],  "base": null,  "areas": [],  "region": "Kent County",  "spec": null,  "reg": "rhode-island-ri"
+  ],  "base": null,  "areas": [],  "region": "Kent County",  "spec": null,  "reg": "rhode-island-ri",  "pg": "/business/rhodeisland/arlington-rv-supercenter-inc"
  },
  {  "n": "Open Road Mobile RV Repair",  "c": "Portsmouth, RI",  "p": "1-800-708-1976",  "u": "https://camper-repair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Open Road Mobile RV Repair is an RV repair company based in Portsmouth, Rhode Island, that brings professional mobile RV repair, inspection and maintenance to motorhomes, travel trailers, fifth wheels and campers. Its technicians handle RV air conditioning, LP and propane furnaces, hydronic heating, electrical systems, plumbing and water heaters, roof leaks and resealing, slide-outs, appliances, extended warranty repair, winterization and annual maintenance. The company is an authorized repair facility for Aqua-Hot and Oasis heating systems and for Splendide washer and dryer units, and serves Rhode Island and Southern New England.",  "g": [
    "RV repair",
@@ -27,7 +27,7 @@ window.RV_LISTINGS_RI = [
    "appliance repair",
    "roof repair",
    "slide-out repair"
-  ],  "base": null,  "areas": [],  "region": "Newport County and Aquidneck Island",  "spec": null,  "reg": "rhode-island-ri"
+  ],  "base": null,  "areas": [],  "region": "Newport County and Aquidneck Island",  "spec": null,  "reg": "rhode-island-ri",  "pg": "/business/rhodeisland/open-road-mobile-rv-repair"
  },
  {  "n": "SBerry RV Camper Restorations",  "c": "North Kingstown, RI",  "p": "401-667-2531",  "u": "https://www.sberryrvcamper.com/",  "t": "center",  "e": false,  "r": false,  "d": "SBerry RV Camper Restorations is a camper and RV repair and restoration shop in North Kingstown, Rhode Island, run by Stephen Berry, and has worked on campers since 2008. It focuses on camper roof repair, having repaired over 1,700 camper roofs, and also performs structural repair, insurance repairs, roof coatings, Dicor roof sealant replacement, vinyl flooring, custom builds and vintage camper restorations. The shop states that it does not service appliances.",  "g": [
    "RV repair",
@@ -35,7 +35,7 @@ window.RV_LISTINGS_RI = [
    "structural repair",
    "roof coating",
    "vintage restoration"
-  ],  "base": null,  "areas": [],  "region": "South County",  "spec": "Does not service appliances",  "reg": "rhode-island-ri"
+  ],  "base": null,  "areas": [],  "region": "South County",  "spec": "Does not service appliances",  "reg": "rhode-island-ri",  "pg": "/business/rhodeisland/sberry-rv-camper-restorations"
  },
  {  "n": "C & C Garage",  "c": "Chepachet, RI",  "p": "401-371-2791",  "u": "https://www.candcgarageri.com/motor-home-repair/4486048",  "t": "center",  "e": false,  "r": false,  "d": "C & C Garage is a family owned auto and motor home repair shop in Chepachet, Rhode Island, that describes itself as Rhode Island's leading motor home repair specialist. It repairs motor homes, campers, RVs and pop up campers, handling engine repair, suspension service, brake service and motor home inspection, and its work carries a one year warranty on all parts. The shop serves Rhode Island, Massachusetts and Connecticut, and its mechanics have 37 years of experience.",  "g": [
    "RV repair",
@@ -43,7 +43,7 @@ window.RV_LISTINGS_RI = [
    "engine repair",
    "brake service",
    "suspension repair"
-  ],  "base": null,  "areas": [],  "region": "Northwest Rhode Island",  "spec": null,  "reg": "rhode-island-ri"
+  ],  "base": null,  "areas": [],  "region": "Northwest Rhode Island",  "spec": null,  "reg": "rhode-island-ri",  "pg": "/business/rhodeisland/c-and-c-garage"
  },
  {  "n": "Carl's Collision Center",  "c": "Newport, RI",  "p": "(800) 624-4051",  "u": "https://carlscollision.com/locations/newport-ri",  "t": "center",  "e": false,  "r": false,  "d": "Carl's Collision Center is an auto body and collision repair shop at 166 JT Connell Highway in Newport, Rhode Island, and is the only body shop located within the city itself. Alongside collision repair, painting and color match, LINE-X coatings, and classic and custom restoration, it provides fleet, commercial and RV and camper repair. The shop holds more than 20 manufacturer certifications, is I-CAR Gold Class, offers a lifetime warranty on its repairs, and works with every insurance company from the first call to the final detail.",  "g": [
    "RV repair",
@@ -51,14 +51,14 @@ window.RV_LISTINGS_RI = [
    "RV body work",
    "camper repair",
    "insurance claims"
-  ],  "base": "newport",  "areas": [],  "region": "Newport County and Aquidneck Island",  "spec": null,  "reg": "rhode-island-ri"
+  ],  "base": "newport",  "areas": [],  "region": "Newport County and Aquidneck Island",  "spec": null,  "reg": "rhode-island-ri",  "pg": "/business/rhodeisland/carls-collision-center"
  },
  {  "n": "Fibrenew Ocean State",  "c": "Bristol, RI",  "p": "401.410.4599",  "u": "https://www.fibrenew.com/oceanstate-bristol-warwick/rv-motorhome-camper-interior-repair-restoration/",  "t": "mobile",  "e": false,  "r": false,  "d": "Fibrenew Ocean State is a mobile RV interior repair and restoration business in the Bristol area of Rhode Island, run by Bryan Tierney. It services the interiors of motorhomes, camping trailers, vans, fifth wheels, fold downs, expandables and toy haulers, specializing in the repair and restoration of leather furniture, vinyl lino floors, plastic molding and trim, and fabric instead of replacement. The business travels to homes and businesses, and also performs on-lot repairs and warranty work for RV dealers.",  "g": [
    "RV interior repair",
    "RV upholstery repair",
    "vinyl floor repair",
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "East Bay",  "spec": null,  "reg": "rhode-island-ri"
+  ],  "base": null,  "areas": [],  "region": "East Bay",  "spec": null,  "reg": "rhode-island-ri",  "pg": "/business/rhodeisland/fibrenew-ocean-state"
  },
  {  "n": "Atlas Auto Body, Inc.",  "c": "West Greenwich, RI",  "p": "(401) 236-6965",  "u": "https://www.atlasautobodyri.com/rv-camper-collision-repair-services",  "t": "center",  "e": false,  "r": false,  "d": "Atlas Auto Body, Inc. is a family owned auto body and collision repair shop in West Greenwich, Rhode Island, operating since 2014 with over 40 years of combined experience. Alongside standard collision and frame work it runs a dedicated RV and camper collision repair service covering structural repairs, paint matching and refinishing, interior restoration, electrical system repairs, chassis and frame straightening, and custom fabrication. The shop uses OEM parts, employs certified welders, offers estimates within 24 to 72 hours, honors manufacturer warranties, and provides insurance claim support.",  "g": [
    "RV collision repair",
@@ -66,7 +66,7 @@ window.RV_LISTINGS_RI = [
    "body work",
    "collision repair",
    "frame repair"
-  ],  "base": "west greenwich",  "areas": [],  "region": null,  "spec": null,  "reg": "rhode-island-ri"
+  ],  "base": "west greenwich",  "areas": [],  "region": null,  "spec": null,  "reg": "rhode-island-ri",  "pg": "/business/rhodeisland/atlas-auto-body-inc"
  },
  {  "n": "Grieco Collision Center",  "c": "Johnston, RI",  "p": "(401) 231-1118",  "u": "https://www.griecocollisionri.com/",  "t": "center",  "e": false,  "r": false,  "d": "Grieco Collision Center is an auto body and collision repair shop at 19 Industrial Lane in Johnston, Rhode Island, with ASE and I-CAR certified technicians. Its listed vehicle coverage includes recreational vehicles, campers and motorhomes alongside domestic, foreign and luxury cars, with collision repair, refinishing, paintless dent repair and glass work. The shop assists with insurance claims and uses waterborne paint technology.",  "g": [
    "RV collision repair",
@@ -77,14 +77,14 @@ window.RV_LISTINGS_RI = [
   ],  "base": "johnston",  "areas": [
    "providence",
    "cranston"
-  ],  "region": null,  "spec": null,  "reg": "rhode-island-ri"
+  ],  "region": null,  "spec": null,  "reg": "rhode-island-ri",  "pg": "/business/rhodeisland/grieco-collision-center"
  },
  {  "n": "My RV Guy",  "c": "Smithfield, RI",  "p": "(401) 949-6378",  "u": "https://myrvguy.shop/pages/schedule-service",  "t": "mobile",  "e": false,  "r": false,  "d": "My RV Guy is a mobile RV repair and maintenance business that comes to the RV at the customer's home, campground, or storage location rather than requiring the RV be brought to a shop. It performs RV inspections, orientations, insurance estimates, and repairs and maintenance on RV systems, and processes extended warranty repair claims. The brand was founded in 2018 after three decades in the parts and services industry and now operates through franchise locations, with a Smithfield, Rhode Island base named on its own site alongside locations in Anderson, South Carolina and Jupiter, Florida.",  "g": [
    "mobile tech",
    "RV repair",
    "RV inspection",
    "appliance repair"
-  ],  "base": "smithfield",  "areas": [],  "region": null,  "spec": null,  "reg": "rhode-island-ri"
+  ],  "base": "smithfield",  "areas": [],  "region": null,  "spec": null,  "reg": "rhode-island-ri",  "pg": "/business/rhodeisland/my-rv-guy"
  },
  {  "n": "S&D Auto & Truck",  "c": "Cumberland, RI",  "p": "(401) 312-0017",  "u": "https://www.sanddroadservice.com/services/rv-repair",  "t": "center",  "e": false,  "r": false,  "d": "S&D Auto & Truck is an auto and truck repair shop at 9 Whipple Street in Cumberland, Rhode Island, that runs a dedicated RV repair service. The site states it works on all types of RVs, from pop-up campers to motorhomes, covering tire maintenance, inspections and repairs, electrical fixes and HVAC system repairs. It lists service to Providence, Pawtucket, Central Falls, Woonsocket, Warwick, Newport, Greenville, Cranston and Pascoag, and describes itself as an automotive and fleet truck repair shop.",  "g": [
    "RV repair",
@@ -102,6 +102,6 @@ window.RV_LISTINGS_RI = [
    "greenville",
    "cranston",
    "pascoag"
-  ],  "region": null,  "spec": null,  "reg": "rhode-island-ri"
+  ],  "region": null,  "spec": null,  "reg": "rhode-island-ri",  "pg": "/business/rhodeisland/s-and-d-auto-and-truck"
  }
 ];

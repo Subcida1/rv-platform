@@ -5690,3 +5690,17 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .panel > .form-legend:first-child{margin-top:0}
 .wc-form .form-row:has(> [hidden]) > .field{grid-column:1/-1}
 @media(max-width:480px){.wc-form .form-row{grid-template-columns:minmax(0,1fr)}}
+
+/* BUSINESS PROFILE PAGES (business/<state>/<name>) */
+.biz-page{padding-top:24px;padding-bottom:44px}
+.biz-page h2{font-size: var(--fs-xl);font-weight:800;letter-spacing:-.01em;margin-top:34px;margin-bottom:8px}
+.biz-page p{max-width:680px}
+.biz-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.biz-page .finder-region-tags{display:flex;margin-top:14px}
+.biz-photo{margin-top:22px;max-width:680px}
+.biz-photo img{display:block;width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--border)}
+.biz-areas{display:flex;flex-wrap:wrap;gap:0 18px;list-style:none;margin:0;padding:0;max-width:680px}
+.biz-areas li{line-height:44px}
+.biz-areas a,.biz-page p a{color:var(--link-strong);text-decoration:underline;text-underline-offset:2px}
+.biz-areas a{display:inline-block}
+@media(max-width:600px){.biz-actions .btn{width:100%}}
