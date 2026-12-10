@@ -44,9 +44,126 @@
 
   if (tool) switcher();
   if (!phone.matches) {
+    if (!tool && !slug) desk();
     // A window narrowed or a tablet rotated into phone width gets the app on reload.
     if (phone.addEventListener) phone.addEventListener('change', function (e) { if (e.matches) location.reload(); });
     return;
+  }
+
+  /* ---------------- the desktop tools front page (T, 2026-12-09: "more like tools and less like
+     blog posts"): four calculators that answer on the spot, then every tool as a compact link. The
+     descriptive cards stay in the page, behind one button. Each calculator repeats the arithmetic of
+     its full tool (batteryruntime.js, powerload.js, tiredate.js, rvloan.js): change them together. ---- */
+  function desk() {
+    var main = $('main'), list = $('.t-grid', main);
+    if (!main || !list) return;
+    var full = list.closest('.sec');
+    function head(icn, name, href) {
+      return '<header><span class="desk-ic">' + icon(icn) + '</span><h3>' + name + '</h3><a href="/tools/' + href + '" aria-label="' + name + ', full tool">Full tool</a></header>' +
+        '<div class="desk-out" aria-live="polite"><b></b><span></span></div>';
+    }
+    function seg(name, label, opts, on) {
+      return '<div class="desk-seg" role="group" aria-label="' + label + '" data-name="' + name + '">' + opts.map(function (o) {
+        return '<button type="button" data-v="' + o[0] + '" aria-pressed="' + (o[0] === on) + '">' + o[1] + '</button>';
+      }).join('') + '</div>';
+    }
+    function field(name, label, value) {
+      return '<label>' + label + '<input inputmode="decimal" autocomplete="off" data-name="' + name + '" value="' + value + '"></label>';
+    }
+    // name, running watts, starting watts (the figures in powerload.js)
+    var LOADS = [['Air conditioner', 1250, 2500, true], ['Microwave', 1200, 1200, true], ['Coffee maker', 1200, 1200],
+      ['Water heater', 1400, 1400], ['Space heater', 1500, 1500], ['Hair dryer', 1500, 1500]];
+    var groups = [['Power', 'power'], ['Road and towing', 'road'], ['Parts, water and food', 'part']];
+    var home = el('<div class="desk"><div class="desk-top"><h2>RV tools</h2><input type="search" placeholder="Find a tool" aria-label="Find a tool"></div>' +
+      '<div class="desk-quick">' +
+      '<section class="desk-w" data-w="tire">' + head('tire', 'Tire date', 'tire-date-code') +
+        '<div class="desk-in"><label class="desk-dot">Last four digits of the DOT code<input inputmode="numeric" maxlength="4" autocomplete="off" data-name="dot" value="1024"></label></div></section>' +
+      '<section class="desk-w" data-w="battery">' + head('battery-charge', 'Battery runtime', 'battery-runtime') +
+        '<div class="desk-in">' + seg('chem', 'Battery type', [['li', 'Lithium'], ['la', 'Lead-acid']], 'li') + field('ah', 'Amp-hours', 100) + field('watts', 'Watts running', 60) + '</div></section>' +
+      '<section class="desk-w" data-w="shore">' + head('power-cord', 'Shore power', 'shore-power-load') +
+        '<div class="desk-in">' + seg('hook', 'Hookup', [['15', '15 A'], ['20', '20 A'], ['30', '30 A'], ['50', '50 A']], '30') +
+        '<div class="desk-loads">' + LOADS.map(function (l) {
+          return '<button type="button" data-run="' + l[1] + '" data-start="' + l[2] + '" aria-pressed="' + !!l[3] + '">' + l[0] + '</button>';
+        }).join('') + '</div></div></section>' +
+      '<section class="desk-w" data-w="loan">' + head('calculator', 'RV loan', 'rv-loan') +
+        '<div class="desk-in">' + field('price', 'Price', 45000) + field('down', 'Down payment', 9000) + field('apr', 'APR %', 8) +
+        seg('years', 'Term', [['5', '5 yr'], ['10', '10 yr'], ['15', '15 yr']], '5') + '</div></section>' +
+      '</div><div class="desk-all">' + groups.map(function (g) {
+        return '<div><h3>' + g[0] + '</h3>' + TOOLS.filter(function (t) { return t[1] === g[1]; }).map(function (t) {
+          return '<a href="/tools/' + t[0] + '"><span class="desk-ic">' + icon(t[4]) + '</span><span><b>' + t[2] + '</b><small>' + t[3] + '</small></span></a>';
+        }).join('') + '</div>';
+      }).join('') + '</div><p class="desk-none" hidden>No tool matches that. Try a part name, like "valve".</p>' +
+      '<button type="button" class="desk-more" aria-expanded="false">Show what each tool does</button></div>');
+
+    function card(name) { return $('[data-w="' + name + '"]', home); }
+    function val(name) { return $('[data-name="' + name + '"]', home).value; }
+    function num(name) { return parseFloat(val(name).replace(/[$,\s]/g, '')); }
+    function pick(name) { return $('[data-name="' + name + '"] [aria-pressed="true"]', home).getAttribute('data-v'); }
+    function say(w, big, small, state) {
+      var out = $('.desk-out', card(w));
+      $('b', out).textContent = big; $('span', out).textContent = small;
+      out.setAttribute('data-state', state || '');
+    }
+    function whole(n) { return Math.round(n).toLocaleString('en-US'); }
+    function dollars(n, places) { return '$' + n.toLocaleString('en-US', { minimumFractionDigits: places, maximumFractionDigits: places }); }
+
+    function tire() {
+      var d = val('dot').replace(/\D/g, ''), week = +d.slice(0, 2), year = 2000 + +d.slice(2);
+      if (d.length !== 4 || week < 1 || week > 53) return say('tire', 'No date yet', 'Week, then year: four digits');
+      var age = Math.floor((Date.now() - new Date(year, 0, 1 + (week - 1) * 7).getTime()) / (365.2425 * 864e5));
+      if (age < 0) return say('tire', 'Check the code', 'That week has not happened yet', 'bad');
+      say('tire', age < 1 ? 'Under a year' : age === 1 ? '1 year old' : age + ' years old', 'Made in week ' + week + ' of ' + year, age >= 6 ? 'warn' : '');
+    }
+    function battery() {
+      var wh = num('ah') * (pick('chem') === 'li' ? 12.8 * 0.8 : 12 * 0.5), load = num('watts');
+      if (!(wh > 0 && load > 0)) return say('battery', 'No answer yet', 'Amp-hours and watts, above zero');
+      say('battery', (wh / load).toFixed(1) + ' hours', whole(wh) + ' usable watt-hours');
+    }
+    function shore() {
+      var cap = HOOKUP[pick('hook')], run = 0, start = 0;
+      $$('.desk-loads [aria-pressed="true"]', home).forEach(function (b) { run += +b.getAttribute('data-run'); start += +b.getAttribute('data-start'); });
+      if (run > cap) return say('shore', whole(run - cap) + ' W over', 'The breaker trips. Turn something off.', 'bad');
+      if (start > cap) return say('shore', whole(cap - run) + ' W left', 'Starting surge is ' + whole(start) + ' W: stagger the starts', 'warn');
+      say('shore', whole(cap - run) + ' W left', whole(run) + ' of ' + whole(cap) + ' W running');
+    }
+    function loan() {
+      var price = num('price'), apr = num('apr'), down = num('down') || 0, months = +pick('years') * 12;
+      if (!(price > 0 && apr >= 0)) return say('loan', 'No answer yet', 'Enter a price and a rate');
+      var owed = price - down, r = apr / 1200;
+      if (owed <= 0) return say('loan', 'Nothing to borrow', 'The down payment covers the price');
+      var m = r > 0 ? owed * r * Math.pow(1 + r, months) / (Math.pow(1 + r, months) - 1) : owed / months;
+      say('loan', dollars(m, 2) + ' a month', dollars(m * months - owed, 0) + ' total interest');
+    }
+    function answer() { tire(); battery(); shore(); loan(); }
+
+    var search = $('.desk-top input', home);
+    home.addEventListener('input', function (e) {
+      if (e.target !== search) return answer();
+      var q = search.value.trim().toLowerCase(), n = 0;
+      $$('.desk-all a', home).forEach(function (a) { a.hidden = a.textContent.toLowerCase().indexOf(q) < 0; if (!a.hidden) n++; });
+      $('.desk-quick', home).hidden = !!q;
+      $('.desk-none', home).hidden = n > 0;
+    });
+    var more = $('.desk-more', home);
+    function showAll(open) {
+      full.classList.toggle('desk-folded', !open);
+      more.setAttribute('aria-expanded', String(open));
+      more.textContent = open ? 'Hide the descriptions' : 'Show what each tool does';
+    }
+    home.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      if (b === more) return showAll(more.getAttribute('aria-expanded') !== 'true');
+      var group = b.parentNode;
+      if (group.classList.contains('desk-loads')) b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true'));
+      else $$('button', group).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      answer();
+    });
+    document.documentElement.classList.add('has-desk');
+    main.insertBefore(home, main.firstChild);
+    // A link to one card (/tools/#tool-fuel-cost) still lands on it.
+    showAll(/^#tool-/.test(location.hash));
+    if (/^#tool-/.test(location.hash)) $(location.hash, main) && $(location.hash, main).scrollIntoView();
+    answer();
   }
 
   /* ---------------- every tool, one tap away, at every width ---------------- */

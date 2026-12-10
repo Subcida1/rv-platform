@@ -278,6 +278,9 @@ for (const p of PAGES) {
     try {
       await send('Page.navigate', { url: `http://127.0.0.1:${HTTP}/${p}` });
       await sleep(1400);
+      // The tools hub folds its card grid behind a button on desktop; open it so those rows are still judged.
+      await evaluate(`document.querySelector('.desk-more[aria-expanded="false"]')?.click()`);
+      await sleep(200);
       const r = await evaluate(FIND);
       for (const row of r.result?.result?.value || []) found.push({ page: p, ...row });
       done = true;

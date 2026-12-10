@@ -19,6 +19,53 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
 @media screen and (max-width:600px){.app-dock-step{display:none}}
 @media print{.app-dock{display:none}}
 
+/* ---- the desktop tools front page. The page heading stays for screen readers; the descriptive
+   cards fold behind the button. ---- */
+@media screen and (min-width:601px){
+  html.has-desk main > .page-intro{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  html.has-desk main > .desk-folded{display:none}
+  .desk{max-width:1200px;margin:0 auto;padding:22px 24px 48px}
+  .desk [hidden]{display:none}
+  .desk-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:18px}
+  .desk-top h2{margin:0;font-size:var(--fs-2xl);letter-spacing:-.02em}
+  .desk-top input{width:360px;max-width:100%;height:46px;padding:0 18px;border:1px solid var(--border-2);border-radius:23px;background:var(--surface);color:var(--text);font:inherit}
+  .desk-quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .desk-w{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border-2);border-radius:18px;background:var(--surface)}
+  .desk-w header{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--border)}
+  .desk-w h3{flex:1;margin:0;font-size:var(--fs-base)}
+  .desk-w header a{font-size:var(--fs-sm);font-weight:600;color:var(--link-strong)}
+  .desk-ic{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--tint-bg);color:var(--tint-ink)}
+  .desk-ic svg{width:19px;height:19px;fill:none;stroke:currentColor}
+  .desk-out{min-height:96px;padding:14px;background:var(--tint-bg)}
+  .desk-out b{display:block;font-size:var(--fs-2xl);line-height:1.2;color:var(--text);font-variant-numeric:tabular-nums}
+  .desk-out span{display:block;margin-top:4px;font-size:var(--fs-sm);color:var(--text-2)}
+  .desk-out[data-state="warn"]{background:var(--warn-bg)}
+  .desk-out[data-state="warn"] span{color:var(--warn)}
+  .desk-out[data-state="bad"]{background:var(--danger-bg)}
+  .desk-out[data-state="bad"] b,.desk-out[data-state="bad"] span{color:var(--danger)}
+  .desk-in{display:flex;flex-direction:column;gap:9px;padding:12px 14px 14px}
+  .desk-in label{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;font-size:var(--fs-sm);color:var(--text-2)}
+  .desk-in label input{width:110px;height:38px;padding:0 10px;border:1px solid var(--border-2);border-radius:9px;background:var(--surface);color:var(--text);font:inherit;text-align:right}
+  .desk-in label.desk-dot{flex-direction:column;align-items:stretch}
+  .desk-in label.desk-dot input{order:-1;width:100%;height:58px;text-align:center;font-size:var(--fs-2xl);font-weight:700;letter-spacing:.4em}
+  .desk-seg{display:flex;gap:3px;padding:3px;border-radius:10px;background:var(--bg-3)}
+  .desk-seg button{flex:1;height:32px;border:0;border-radius:8px;background:none;color:var(--text);font:inherit;font-size:var(--fs-sm);font-weight:600;cursor:pointer}
+  .desk-seg button[aria-pressed="true"]{background:var(--surface);box-shadow:0 0 0 2px var(--brand)}
+  .desk-loads{display:flex;flex-wrap:wrap;gap:6px}
+  .desk-loads button{padding:6px 10px;border:1px solid var(--border-2);border-radius:16px;background:var(--surface);color:var(--text);font:inherit;font-size:var(--fs-xs);cursor:pointer}
+  .desk-loads button[aria-pressed="true"]{border-color:var(--brand);background:var(--brand);color:var(--text-inv)}
+  .desk-all{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px;align-items:start}
+  .desk-all h3{margin:0 0 8px;font-size:var(--fs-base)}
+  .desk-all a{display:flex;align-items:center;gap:12px;margin-bottom:6px;padding:9px 12px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--text);text-decoration:none}
+  .desk-all a:hover{border-color:var(--brand);background:var(--tint-bg)}
+  .desk-all b{display:block;font-size:var(--fs-sm)}
+  .desk-all small{display:block;font-size:var(--fs-xs);color:var(--text-2)}
+  .desk-more{display:block;margin:22px 0 0;min-height:44px;padding:0 20px;border:1px solid var(--border-2);border-radius:22px;background:var(--surface);color:var(--link-strong);font:inherit;font-weight:600;cursor:pointer}
+  .desk-none{color:var(--text-2)}
+}
+@media screen and (min-width:601px) and (max-width:1100px){.desk-quick{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media screen and (min-width:601px) and (max-width:900px){.desk-all{grid-template-columns:minmax(0,1fr)}}
+
 @media screen and (max-width:600px){
   /* Page changes slide in place of a white flash, where the browser supports it. */
   @view-transition{navigation:auto}
