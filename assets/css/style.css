@@ -4820,6 +4820,12 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
    lighter than the emoji did, in the brand blue rather than flat ink. */
 .sys-ic{color:var(--b1)}
 .sys-ic .ic{width:1.5em;height:1.5em}
+/* Home page duotone icons (scripts/home_icons.py). Larger than the line icons so the detail reads;
+   the red pin is outlined here so the trailer inside it shows. */
+.hd-ic .ic.ic-duo,.hs-ic .ic.ic-duo{width:32px;height:32px;color:var(--b1);fill:none}
+.hs-ic-red .ic.ic-duo{color:var(--maps-red);fill:none}
+.sys-ic .ic.ic-duo{width:44px;height:44px}
+@media (max-width:600px){.hs-ic .ic.ic-duo{width:24px;height:24px}}
 
 /* Icon keeps its colour when its card is reached, without a second asset. */
 .card:hover .ic,.guide-card:hover .ic{stroke-width:1.9}
