@@ -1004,7 +1004,7 @@ for rel in anchors:
     for target, frag in anchor_link.findall((ROOT / rel).read_text(encoding="utf-8")):
         if target.startswith(("http", "//", "mailto:")):
             continue
-        if target.lower().endswith(NON_PAGE_FRAGMENT_TARGETS):
+        if target.split("?")[0].lower().endswith(NON_PAGE_FRAGMENT_TARGETS):  # ?v= asset stamp
             continue
         dest = rel if target == "" else target.lstrip("/")
         key = anchor_key(dest)
