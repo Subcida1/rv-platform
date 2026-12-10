@@ -4,44 +4,44 @@
 window.RV_LISTINGS_CT = [
  {  "n": "Beaulieu Mobile RV Repair & Inspections LLC",  "c": "Western MA, Northern CT and Southern NH",  "p": "413-426-4696",  "u": "https://davidjb73.wixsite.com/beaulieu-mobile-rv-1",  "t": "mobile",  "e": false,  "r": false,  "d": "Beaulieu Mobile RV Repair & Inspections LLC provides mobile RV services across Western Massachusetts, Northern Connecticut and Southern New Hampshire. It offers pre-purchase, safety and maintenance inspections, general internal repairs such as air conditioner, fridge and heater repair, and external repairs such as roof repairs.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Western MA, Northern CT, and Southern NH",  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/beaulieu-mobile-rv-repair-and-inspections-llc"
+  ],  "base": null,  "areas": [],  "region": "Western MA, Northern CT, and Southern NH",  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "In the Shade RV Repair",  "c": "Statewide",  "p": "+18606612241",  "u": "https://intheshadervrepairs.com/services-1",  "t": "mobile",  "e": false,  "r": false,  "d": "In the Shade RV Repair is a mobile RV repair service that comes to the customer's home, campground or storage location anywhere in Connecticut, with no shop visits and no towing. It handles a wide range of RV repairs and upgrades including furnaces, AC units, awnings, toilets, showers, plumbing and stuck slide outs. It also does RV awning repair and replacement, roof inspections, power washing and re-sealing, custom decks, and damage repair and restorations.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "all of Connecticut",  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/in-the-shade-rv-repair"
+  ],  "base": null,  "areas": [],  "region": "all of Connecticut",  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "Certified On-Site RV Service LLC",  "c": "Bolton, CT",  "p": "(860) 645-8233",  "u": "https://www.certifiedonsiterv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Certified On-Site RV Service LLC is a family-owned RV service business at 17 Howard Rd, Bolton, Connecticut, with over 20 years of experience and technicians certified by RVDA and RVIA. It offers RV diagnostics and repairs, on-site service and a facility customers can bring their RV into, plus rentals and storage under the Bolton Notch RV name. It handles routine maintenance, appliance and system repairs, lithium battery systems, generators and RV electronics.",  "g": [
    "mobile tech",
    "service center"
-  ],  "base": "bolton",  "areas": [],  "region": "Connecticut and New England",  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/certified-on-site-rv-service-llc"
+  ],  "base": "bolton",  "areas": [],  "region": "Connecticut and New England",  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "Leadfoot's Mobile RV Repair",  "c": "Sterling, CT",  "p": "860.373.2900",  "u": "https://leadfootsrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Leadfoot's Mobile RV Repair is a mobile RV repair and maintenance business that repairs RVs at the customer's location. It emphasizes keeping an RV running smoothly, scheduling repairs and maintenance to prevent bigger problems on the road, and letting owners spend more time camping. It asks customers to call to schedule camper maintenance.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/leadfoots-mobile-rv-repair"
+  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "MP RV Pros, LLC",  "c": "Statewide",  "p": "(860) 387-3285",  "u": "https://mprvpros.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "MP RV Pros, LLC is a mobile RV education, inspection and repair business in Connecticut whose team comes to the customer's location. It services and repairs RV air conditioners, absorption refrigerators, water heaters and furnaces, offers RV inspections, and provides seasonal maintenance packages. Its team has passed the practical and written examinations through the RVTAA and RVIA.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Connecticut",  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/mp-rv-pros-llc"
+  ],  "base": null,  "areas": [],  "region": "Connecticut",  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "RV Hitch and Go",  "c": "Somers, CT",  "p": "860-394-5746",  "u": "https://www.hitchandgorv.com/mobile-rv-repair.html",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Hitch and Go is a mobile RV repair and maintenance business at 37 Beverly Drive, Somers, Connecticut, serving CT, MA, NY, RI and the Northeast. It offers mobile repairs, maintenance, installations, upgrades and inspections. Work includes water systems such as toilets, Pex, sinks, showers, tubs, check valves and water pumps, HVAC including roof A/C units, water heaters and furnaces, pre-purchase inspections, and on-site winterization with roof inspection and sealing. It works with RV extended warranties and is an authorized dealer for a number of manufacturers.",  "g": [
    "mobile tech"
-  ],  "base": "somers",  "areas": [],  "region": "CT, MA, NY, RI and Northeast",  "spec": null,  "reg": "northeast-ct",  "pg": "/business/connecticut/rv-hitch-and-go"
+  ],  "base": "somers",  "areas": [],  "region": "CT, MA, NY, RI and Northeast",  "spec": null,  "reg": "northeast-ct"
  },
  {  "n": "Hemlock Hill RV",  "c": "Southington, CT",  "p": "860-300-1758",  "u": "https://www.hemlockhillrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Hemlock Hill RV runs a large RV service department at 2123 Meriden Waterbury Turnpike, Southington, Connecticut, with factory-trained, RVIA certified technicians and over 50 years in the RV servicing industry. It services motor homes, travel trailers, fifth wheels, toy haulers and destination trailers and states it accommodates RVs purchased elsewhere. Maintenance and repair includes propane system service, lube and seal service, winterization and de-winterization, roof maintenance, bearing re-pack, brake and wheel care, and appliance cleaning and testing.",  "g": [
    "service center"
-  ],  "base": "southington",  "areas": [],  "region": "CT, MA, RI & NY",  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/hemlock-hill-rv"
+  ],  "base": "southington",  "areas": [],  "region": "CT, MA, RI & NY",  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "Custom Camper Inc",  "c": "Southington, CT",  "p": "860-747-2473",  "u": "https://customcamperinc.com/services/",  "t": "center",  "e": false,  "r": false,  "d": "Custom Camper Inc is a family-owned RV dealership and service department at 1144 Queen St, Southington, Connecticut, in business since 1986. Its service department handles all makes and models and any type of repair, including electrical, plumbing, HVAC, structural, cosmetic and running gear, and guarantees its work and craftsmanship. It also designs and installs solar energy systems, generators, A/C units, power awnings and wireless remotes and specializes in hitches and towing systems.",  "g": [
    "service center"
-  ],  "base": "southington",  "areas": [],  "region": null,  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/custom-camper-inc"
+  ],  "base": "southington",  "areas": [],  "region": null,  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "CT Motor Cars & Coaches",  "c": "Plainville, CT",  "p": "860-747-8102",  "u": "https://www.ctmotorcars.com/",  "t": "center",  "e": false,  "r": true,  "d": "CT Motor Cars & Coaches is a family-owned collision, service and upgrade shop at 90 Town Line Road, Plainville, Connecticut, with a 20-bay facility, a downdraft RV paint booth and over 35 years of experience. Its RV service covers slide-out systems, roof repair and seal, Aqua Hot service, generator service, engine service, alignments, leveling systems, battery systems, chassis maintenance, lighting, plumbing, heating and cooling, and tire services. Its RV collision work includes body panel replacement, fiberglass and structural repairs, custom paint matching and windshield replacement.",  "g": [
    "service center"
-  ],  "base": "plainville",  "areas": [],  "region": null,  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/ct-motor-cars-and-coaches"
+  ],  "base": "plainville",  "areas": [],  "region": null,  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "Airstream of Southern New England",  "c": "Union, CT",  "p": "860-851-9133",  "u": "https://www.airstreamsouthernne.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Airstream of Southern New England runs an 8-bay RV service center at 2 Mashapaug Rd, Union, Connecticut, with RVIA certified technicians and Airstream rebuilders. It is a factory certified regional RV repair center with a body, collision and paint center. Services include RV Express checks and oil changes, roof inspections, cleaning, repair, sealing and replacement, fiberglass and structure repair, metal fabricating and painting, and general RV service such as winterizations, electrical and generator service, A/C service and wheel bearing packs.",  "g": [
    "service center"
-  ],  "base": "union",  "areas": [],  "region": null,  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/airstream-of-southern-new-england"
+  ],  "base": "union",  "areas": [],  "region": null,  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "Long View RV Superstores",  "c": "Windsor Locks, CT",  "p": "860-623-3326",  "u": "https://www.longviewrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Long View RV Superstores is a family RV dealership and service center in Windsor Locks, Connecticut, that has serviced RVs since 1959. Its service department handles routine maintenance and major repairs on all makes and models, including RVs bought elsewhere, and works on roof resealing, slide-out systems, appliances, plumbing and water systems, 12-volt and 120-volt electrical, solar, and winterization. The shop also does custom installs and upgrades and performs warranty and insurance work.",  "g": [
    "RV repair",
@@ -50,7 +50,7 @@ window.RV_LISTINGS_CT = [
    "roof repair",
    "slide-out repair",
    "RV dealer"
-  ],  "base": null,  "areas": [],  "region": "Hartford and the center",  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/long-view-rv-superstores"
+  ],  "base": null,  "areas": [],  "region": "Hartford and the center",  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "Pete's RV Center",  "c": "South Windsor, CT",  "p": "(860) 967-3663",  "u": "https://www.petesrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Pete's RV Center is an RV dealership with a Connecticut service department in South Windsor that services everything from a pop-up to a 40 foot diesel pusher. It performs maintenance, repairs and warranty work on all major brands, including campers bought elsewhere, and handles winterization, roof sealing and leak repair, hitch and braking system installation, and axle and bearing repair. The service department employs master certified technicians and factory trained service advisors.",  "g": [
    "RV repair",
@@ -59,7 +59,7 @@ window.RV_LISTINGS_CT = [
    "roof sealing",
    "axle and bearing repair",
    "RV dealer"
-  ],  "base": null,  "areas": [],  "region": "Hartford and the center",  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/petes-rv-center"
+  ],  "base": null,  "areas": [],  "region": "Hartford and the center",  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "Ray's Automotive Inc",  "c": "Waterbury, CT",  "p": "203-527-4116",  "u": "https://www.raysautoinc.com/rv-collision-repair-waterbury-ct",  "t": "center",  "e": false,  "r": false,  "d": "Ray's Automotive Inc is a family owned auto body and RV collision repair shop in the Hopeville section of Waterbury, Connecticut, operating since 1988. It repairs and replaces RV body panels, sidewall skins, rear caps and fiberglass on motorhomes, travel trailers and campers, performs structural repair, matches paint, replaces RV windshields in the shop, and handles insurance claims. The shop is I-CAR Gold Class and Platinum certified.",  "g": [
    "RV collision repair",
@@ -67,14 +67,14 @@ window.RV_LISTINGS_CT = [
    "fiberglass repair",
    "RV windshield replacement",
    "insurance claims"
-  ],  "base": "waterbury",  "areas": [],  "region": "Naugatuck Valley",  "spec": null,  "reg": "western-ct",  "pg": "/business/connecticut/rays-automotive-inc"
+  ],  "base": "waterbury",  "areas": [],  "region": "Naugatuck Valley",  "spec": null,  "reg": "western-ct"
  },
  {  "n": "Dave's RV Center",  "c": "Danbury, CT",  "p": "1-877-483-3866",  "u": "https://www.davesrvcenter.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Dave's RV Center is an RV dealership and service department in Danbury, Connecticut, that keeps motorhomes and trailers in working order. Its service department is staffed with trained technicians and works on Newmar RVs and other motorhomes and trailers, and customers can schedule service by phone or in person.",  "g": [
    "RV service",
    "RV repair",
    "RV dealer",
    "motorhome service"
-  ],  "base": "danbury",  "areas": [],  "region": "Fairfield County",  "spec": null,  "reg": "western-ct",  "pg": "/business/connecticut/daves-rv-center"
+  ],  "base": "danbury",  "areas": [],  "region": "Fairfield County",  "spec": null,  "reg": "western-ct"
  },
  {  "n": "Blue Compass RV Newtown",  "c": "Newtown, CT",  "p": "(475) 445-8600",  "u": "https://www.bluecompassrv.com/locations/connecticut/newtown/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Newtown is an RV dealership service center at 201 South Main Street in Newtown, Connecticut, and is the only Winnebago-authorized service dealer in the state. Its certified technicians perform routine maintenance and major repairs for all RV brands, including engine and transmission work, electrical and solar systems, plumbing, roof and exterior repair, appliances and collision work, and every RV gets a free multi-point inspection.",  "g": [
    "RV repair",
@@ -82,7 +82,7 @@ window.RV_LISTINGS_CT = [
    "warranty work",
    "collision repair",
    "RV dealer"
-  ],  "base": null,  "areas": [],  "region": "Fairfield County",  "spec": null,  "reg": "western-ct",  "pg": "/business/connecticut/blue-compass-rv-newtown"
+  ],  "base": null,  "areas": [],  "region": "Fairfield County",  "spec": null,  "reg": "western-ct"
  },
  {  "n": "Country Club Garage",  "c": "Wallingford, CT",  "p": "203-269-5403",  "u": "https://countryclubgarage.com/rv-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Country Club Garage is a repair shop at 1 Gaylord Farm Road in Wallingford, Connecticut, with more than 40 years of experience that handles RV repairs and servicing. It offers engine repair, wheel bearing re-packing for pre-1997 RVs, AC and DC repair and slide-out repairs, and has large grounds to store campers and motorhomes while they are repaired.",  "g": [
    "RV repair",
@@ -90,21 +90,21 @@ window.RV_LISTINGS_CT = [
    "engine repair",
    "slide-out repair",
    "AC and DC repair"
-  ],  "base": null,  "areas": [],  "region": "South Central Connecticut",  "spec": null,  "reg": "southern-ct",  "pg": "/business/connecticut/country-club-garage"
+  ],  "base": null,  "areas": [],  "region": "South Central Connecticut",  "spec": null,  "reg": "southern-ct"
  },
  {  "n": "Premier RV Inspections and Repair",  "c": "Thomaston, CT",  "p": "860-484-9731",  "u": "https://www.premierrvct.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Premier RV Inspections and Repair is a mobile RV inspection, maintenance and repair business based in Thomaston, Connecticut, serving all of New England. Its NRVTA-certified technician inspects and repairs all types of RVs, including Class A motorhomes, travel trailers and fifth wheels, and performs mechanical, electrical, plumbing and cosmetic repairs.",  "g": [
    "RV repair",
    "RV inspection",
    "RV maintenance",
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Litchfield County",  "spec": null,  "reg": "western-ct",  "pg": "/business/connecticut/premier-rv-inspections-and-repair"
+  ],  "base": null,  "areas": [],  "region": "Litchfield County",  "spec": null,  "reg": "western-ct"
  },
  {  "n": "A-1 Auto Center LLC",  "c": "Niantic, CT",  "p": "(860) 691-3090",  "u": "https://www.a1autollc.com/rv-repair-services.aspx",  "t": "center",  "e": false,  "r": false,  "d": "A-1 Auto Center LLC is an auto and RV repair shop at 208 Flanders Road in Niantic, Connecticut, with mechanics experienced in repairing and servicing recreational vehicles. Its RV mechanical repair services include engine maintenance, shocks, batteries, starters, and oil, lube and filter changes.",  "g": [
    "RV repair",
    "RV mechanical repair",
    "engine maintenance",
    "battery service"
-  ],  "base": "niantic",  "areas": [],  "region": "Southeastern Connecticut",  "spec": null,  "reg": "eastern-ct",  "pg": "/business/connecticut/a-1-auto-center-llc"
+  ],  "base": "niantic",  "areas": [],  "region": "Southeastern Connecticut",  "spec": null,  "reg": "eastern-ct"
  },
  {  "n": "TRIC Mobile RV Repair",  "c": "Central MA, Northern RI and Northern CT",  "p": "(508) 479-1144",  "u": "https://tricmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "TRIC Mobile RV Repair is a family owned mobile RV repair and maintenance business that serves Central Massachusetts, Northern Rhode Island and Northern Connecticut. Its RVTI-certified technicians come to the customer's location and handle appliance repair, roof repair, awning repair, plumbing, winterizing, bearing and brake service, leak detection, inspections and emergency RV repair.",  "g": [
    "mobile tech",
@@ -112,14 +112,14 @@ window.RV_LISTINGS_CT = [
    "appliance repair",
    "roof repair",
    "winterization"
-  ],  "base": null,  "areas": [],  "region": "Northern Connecticut",  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/tric-mobile-rv-repair"
+  ],  "base": null,  "areas": [],  "region": "Northern Connecticut",  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "Rick's RV Care Center, LLC",  "c": "Columbia, CT",  "p": "(860) 228-2298",  "u": "http://www.ricksrvcarecenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "Rick's RV Care Center, LLC is a licensed RV repair shop at 103 Route 6 in Columbia, Connecticut, with more than 35 years of experience. It offers full service and repairs for travel trailers, Class A and Class C motorhomes, fifth wheels and horse trailers, and also provides campground services by appointment.",  "g": [
    "RV repair",
    "RV service",
    "travel trailer repair",
    "motorhome repair"
-  ],  "base": null,  "areas": [],  "region": "Northeast Connecticut",  "spec": null,  "reg": "eastern-ct",  "pg": "/business/connecticut/ricks-rv-care-center-llc"
+  ],  "base": null,  "areas": [],  "region": "Northeast Connecticut",  "spec": null,  "reg": "eastern-ct"
  },
  {  "n": "R & R General Repair, Inc.",  "c": "Canterbury, CT",  "p": "(860) 546-6305",  "u": "https://www.randrgeneralrepair.com/Auto-Repairs/RV-Repairs",  "t": "center",  "e": false,  "r": false,  "d": "R & R General Repair, Inc. is a one-stop RV repair shop at 16 Old Plainfield Road in Canterbury, Connecticut, with more than 35 years of service. It repairs Class A and Class C motorhomes, RVs, campers and horse trailers, covering drivetrain, engines, transmissions, brakes, tires, air conditioning, appliances, generators, electrical, plumbing, holding tanks, body work, windshield and window replacement, floor and roof replacement and custom paint.",  "g": [
    "RV repair",
@@ -127,34 +127,34 @@ window.RV_LISTINGS_CT = [
    "body work",
    "appliance repair",
    "insurance claims"
-  ],  "base": null,  "areas": [],  "region": "Northeast Connecticut",  "spec": null,  "reg": "eastern-ct",  "pg": "/business/connecticut/r-and-r-general-repair-inc"
+  ],  "base": null,  "areas": [],  "region": "Northeast Connecticut",  "spec": null,  "reg": "eastern-ct"
  },
  {  "n": "ERV Service LLC",  "c": "Ashford, CT",  "p": "860-414-0088",  "u": "https://ervservice.net/",  "t": "center",  "e": false,  "r": false,  "d": "ERV Service LLC is a family owned RV and trailer repair shop at 121 Chatey Road in Ashford, Connecticut. It offers general maintenance, insurance work, extended warranty repairs and manufacturer warranty repairs for all types of RVs, and offers a discount for military and first responders.",  "g": [
    "RV repair",
    "RV service",
    "warranty work",
    "insurance work"
-  ],  "base": null,  "areas": [],  "region": "Northeast Connecticut",  "spec": null,  "reg": "eastern-ct",  "pg": "/business/connecticut/erv-service-llc"
+  ],  "base": null,  "areas": [],  "region": "Northeast Connecticut",  "spec": null,  "reg": "eastern-ct"
  },
  {  "n": "P&B Auto Body",  "c": "Bristol, CT",  "p": "860-584-8115",  "u": "http://www.pbautobody.com/",  "t": "center",  "e": false,  "r": false,  "d": "P&B Auto Body is an auto and RV body shop in Bristol, Connecticut, serving the area since 1979. It provides automotive and RV body shop repair, including RV collision repair, in a facility with modern collision repair equipment.",  "g": [
    "RV body work",
    "RV collision repair",
    "auto body"
-  ],  "base": "bristol",  "areas": [],  "region": "Hartford and the center",  "spec": null,  "reg": "western-ct",  "pg": "/business/connecticut/p-and-b-auto-body"
+  ],  "base": "bristol",  "areas": [],  "region": "Hartford and the center",  "spec": null,  "reg": "western-ct"
  },
  {  "n": "Top of the Hill RV",  "c": "Wolcott, CT",  "p": "(203) 879-4533",  "u": "https://topofthehillrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Top of the Hill RV is a family run, full service RV dealership at 1623 Wolcott Road in Wolcott, Connecticut, established in 1987. It sells new and used campers and travel trailers and also works on them, servicing units without age restrictions.",  "g": [
    "RV service",
    "RV repair",
    "RV dealer",
    "camper repair"
-  ],  "base": null,  "areas": [],  "region": "Naugatuck Valley",  "spec": null,  "reg": "western-ct",  "pg": "/business/connecticut/top-of-the-hill-rv"
+  ],  "base": null,  "areas": [],  "region": "Naugatuck Valley",  "spec": null,  "reg": "western-ct"
  },
  {  "n": "Hi-Way Campers",  "c": "Plainfield, CT",  "p": "860-932-2474",  "u": "https://www.hiwaycampers.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Hi-Way Campers is a family owned RV dealership at 992 Norwich Road in Plainfield, Connecticut, with a service department for fifth wheels, travel trailers, toy haulers and destination trailers. Its trained technicians keep RVs in working order and it offers service appointments for the Connecticut area.",  "g": [
    "RV service",
    "RV repair",
    "RV dealer",
    "travel trailer repair"
-  ],  "base": null,  "areas": [],  "region": "Northeast Connecticut",  "spec": null,  "reg": "eastern-ct",  "pg": "/business/connecticut/hi-way-campers"
+  ],  "base": null,  "areas": [],  "region": "Northeast Connecticut",  "spec": null,  "reg": "eastern-ct"
  },
  {  "n": "Hudson Valley RV Medic",  "c": "Danbury, CT",  "p": "914-406-6791",  "u": "https://www.hvrvmedic.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Hudson Valley RV Medic is a mobile RV repair business that serves Danbury, Connecticut and Patterson, New York. Its RVTAA-certified technician handles RV electrical, plumbing and appliance work and preventive maintenance, services all RV makes and models, handles domestic warranties and is available 24 hours a day.",  "g": [
    "mobile tech",
@@ -162,7 +162,7 @@ window.RV_LISTINGS_CT = [
    "RV electrical",
    "RV plumbing",
    "preventive maintenance"
-  ],  "base": "danbury",  "areas": [],  "region": "Fairfield County",  "spec": null,  "reg": "western-ct",  "pg": "/business/connecticut/hudson-valley-rv-medic"
+  ],  "base": "danbury",  "areas": [],  "region": "Fairfield County",  "spec": null,  "reg": "western-ct"
  },
  {  "n": "Matt's Mobile RV Repair",  "c": "RI, Eastern CT and Southern MA",  "p": "401-443-6184",  "u": "https://mattsmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "Matt's Mobile RV Repair is a certified and registered mobile RV mechanic serving Rhode Island, Eastern Connecticut and Southern Massachusetts. It repairs all makes and models and handles electrical, plumbing, appliance, air conditioning, water heater and roofing work, plus leveling jacks, emergency slideout repairs, roadside assistance, battery replacements, doors and windows.",  "g": [
    "mobile tech",
@@ -170,7 +170,7 @@ window.RV_LISTINGS_CT = [
    "RV electrical",
    "RV plumbing",
    "roadside assistance"
-  ],  "base": null,  "areas": [],  "region": "Eastern Connecticut",  "spec": null,  "reg": "eastern-ct",  "pg": "/business/connecticut/matts-mobile-rv-repair"
+  ],  "base": null,  "areas": [],  "region": "Eastern Connecticut",  "spec": null,  "reg": "eastern-ct"
  },
  {  "n": "Hudson Automotive Repair & Service",  "c": "Danbury, CT",  "p": "(845) 834-2118",  "u": "https://hudson-automotive.com/danbury/",  "t": "mobile",  "e": false,  "r": false,  "d": "Hudson Automotive Repair & Service is a mobile RV repair and restoration business that serves Danbury, Connecticut. It handles RV repairs inside and outside the coach, water damage repair, subfloor replacement, trailer repairs and van conversions, with more than 10 years of experience in RV repair, restoration and custom modifications.",  "g": [
    "mobile tech",
@@ -178,7 +178,7 @@ window.RV_LISTINGS_CT = [
    "water damage repair",
    "subfloor replacement",
    "trailer repair"
-  ],  "base": "danbury",  "areas": [],  "region": "Fairfield County",  "spec": null,  "reg": "western-ct",  "pg": "/business/connecticut/hudson-automotive-repair-and-service"
+  ],  "base": "danbury",  "areas": [],  "region": "Fairfield County",  "spec": null,  "reg": "western-ct"
  },
  {  "n": "Lee's Auto and RV Ranch",  "c": "Ellington, CT",  "p": "(833) 429-9397",  "u": "https://www.leesautoandrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Lee's Auto and RV Ranch is an RV dealership and service department in Ellington, Connecticut, that services trailers and RVs. It handles RV parts, hitches, air conditioning installation, generators, awning repair, body work and fiberglass repair, leak and floor repair, roof coating and sealing, remodeling, refrigeration, electrical and warranty work, and insurance claims.",  "g": [
    "RV repair",
@@ -187,13 +187,13 @@ window.RV_LISTINGS_CT = [
    "awning repair",
    "warranty work",
    "RV dealer"
-  ],  "base": null,  "areas": [],  "region": "Northeast Connecticut",  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/lees-auto-and-rv-ranch"
+  ],  "base": null,  "areas": [],  "region": "Northeast Connecticut",  "spec": null,  "reg": "hartford-ct"
  },
  {  "n": "Turnpike Motors Auto Body",  "c": "Newington, CT",  "p": "860-666-3319",  "u": "https://turnpikemotors.com/rv-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Turnpike Motors Auto Body is a collision repair center at 2550 Berlin Turnpike in Newington, Connecticut, that repairs luxury coaches, Class A, B and C motorhomes, fifth wheels and travel trailers. It performs RV interior and exterior repairs and painting in a downdraft paint booth, works on generators, window seals and slide-outs, and handles insurance claims with free estimates and a lifetime warranty.",  "g": [
    "RV collision repair",
    "RV body work",
    "painting",
    "insurance claims"
-  ],  "base": null,  "areas": [],  "region": "Hartford and the center",  "spec": null,  "reg": "hartford-ct",  "pg": "/business/connecticut/turnpike-motors-auto-body"
+  ],  "base": null,  "areas": [],  "region": "Hartford and the center",  "spec": null,  "reg": "hartford-ct"
  }
 ];

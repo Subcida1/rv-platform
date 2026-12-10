@@ -9,19 +9,19 @@ window.RV_LISTINGS_OH = [
   ],  "base": null,  "areas": [
    "cincinnati",
    "dayton"
-  ],  "region": "Tri-State Metro",  "spec": null,  "reg": "southwest-oh",  "pg": "/business/ohio/protech-mobile-rv-services"
+  ],  "region": "Tri-State Metro",  "spec": null,  "reg": "southwest-oh"
  },
  {  "n": "RV Wings Mobile Services",  "c": "Salem, OH",  "p": "330.271.0545",  "u": "https://rvwingsmobileservices.com/contact",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Wings Mobile Services is a 100% mobile RV diagnostics, maintenance, and repair business operating an approximate 75 mile radius from its base in Salem, Ohio. It services travel trailers, fifth wheels, Class A through Super C motorhomes, park models, and similar units at the customer's house, campground, or storage unit. The owner is a certified RV technician who also handles generators, Aqua-Hot systems, and Truma systems.",  "g": [
    "mobile"
   ],  "base": "salem",  "areas": [
    "salem"
-  ],  "region": "Northeast Ohio and Western Pennsylvania",  "spec": "Approximate 75 mile radius from Salem, Ohio.",  "reg": "northeast-oh",  "pg": "/business/ohio/rv-wings-mobile-services"
+  ],  "region": "Northeast Ohio and Western Pennsylvania",  "spec": "Approximate 75 mile radius from Salem, Ohio.",  "reg": "northeast-oh"
  },
  {  "n": "Mighty M",  "c": "Alliance, OH",  "p": "234-334-8056",  "u": "https://www.mightymrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mighty M is a family-run mobile RV repair service based out of Alliance, Ohio, serving Northeastern Ohio and Western Pennsylvania. Its master certified technicians come to the customer's home, storage facility, or campground to service RVs, fifth wheels, trailers, motor homes, and campers. Work includes roof repair and reseals, body repair, appliances, electrical systems, water damage, and monthly and seasonal maintenance inspections.",  "g": [
    "mobile"
   ],  "base": "alliance",  "areas": [
    "alliance"
-  ],  "region": "Northeastern Ohio and Western Pennsylvania",  "spec": "Counties served: Stark, Summit, Portage, Mahoning, Carroll and Tuscarawas.",  "reg": "northeast-oh",  "pg": "/business/ohio/mighty-m"
+  ],  "region": "Northeastern Ohio and Western Pennsylvania",  "spec": "Counties served: Stark, Summit, Portage, Mahoning, Carroll and Tuscarawas.",  "reg": "northeast-oh"
  },
  {  "n": "Elite RV Repair",  "c": "Norton, OH",  "p": "(234) 217-8167",  "u": "https://www.elitervrepairohio.com/",  "t": "both",  "e": true,  "r": false,  "d": "Elite RV Repair offers mobile RV repair in Norton, Ohio, with repairs done at the customer's location or at its Norton repair facility. It handles electrical and plumbing repairs, appliances, roof and slide-out service, and winterizing, and takes on roof, structural, and collision work at the Norton shop. It serves Norton and the surrounding counties of Summit, Medina, Wayne, and Stark.",  "g": [
    "mobile",
@@ -29,46 +29,46 @@ window.RV_LISTINGS_OH = [
    "collision"
   ],  "base": "norton",  "areas": [
    "norton"
-  ],  "region": null,  "spec": null,  "reg": "northeast-oh",  "pg": "/business/ohio/elite-rv-repair"
+  ],  "region": null,  "spec": null,  "reg": "northeast-oh"
  },
  {  "n": "Fractured RV",  "c": "Mount Vernon, OH",  "p": "330-529-9925",  "u": "https://www.fracturedrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Fractured RV is a mobile RV service company based out of Mount Vernon, Ohio, serving Knox, Richland and Ashland counties, Mohican and surrounding areas. It offers brakes and bearings, rubber roof repairs and maintenance, 12 volt and 110 volt electrical repair, LP repairs and installations, awnings, appliance repair, plumbing repairs, winterization, and pre and post purchase inspections.",  "g": [
    "mobile"
   ],  "base": "mount vernon",  "areas": [
    "mount vernon"
-  ],  "region": null,  "spec": null,  "reg": "central-oh",  "pg": "/business/ohio/fractured-rv"
+  ],  "region": null,  "spec": null,  "reg": "central-oh"
  },
  {  "n": "RV There Yet?",  "c": "Statewide",  "p": "907-416-0313",  "u": "https://rvthereyetmobilerv.wixsite.com/rvthereyet",  "t": "mobile",  "e": true,  "r": false,  "d": "RV There Yet? is a mobile RV service and educational archive providing mobile RV repair services in the greater Ohio area, founded in 2022. The owner-operator is a mobile technician with over 10 years in the industry, and technicians train through RVTI, Lippert, Suburban and Aqua-Hot. It advertises 24/7 availability with emergency callouts, scheduled appointments, generator service, slide maintenance, and braking systems.",  "g": [
    "mobile",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "greater Ohio area",  "spec": null,  "reg": "central-oh",  "pg": "/business/ohio/rv-there-yet"
+  ],  "base": null,  "areas": [],  "region": "greater Ohio area",  "spec": null,  "reg": "central-oh"
  },
  {  "n": "JWK RV Repair & Maintenance",  "c": "Van Buren, OH",  "p": "419-890-9441",  "u": "https://www.jwkrvrepair.com/",  "t": "both",  "e": true,  "r": false,  "d": "JWK RV Repair & Maintenance is a mobile RV repair and maintenance business based in Van Buren, Ohio, performing work at the customer's campsite or wherever the RV is parked, plus more extensive repairs at its shop. Services include general maintenance, winterization and de-winterization, electrical, generator, refrigeration, plumbing, gas line repair, roof repairs, slide out repairs, and awning repairs. It was founded in 2024 by Wayne Karhoff and Jennifer Trumpy.",  "g": [
    "mobile",
    "service center"
   ],  "base": "van buren",  "areas": [
    "van buren"
-  ],  "region": null,  "spec": null,  "reg": "northwest-oh",  "pg": "/business/ohio/jwk-rv-repair-and-maintenance"
+  ],  "region": null,  "spec": null,  "reg": "northwest-oh"
  },
  {  "n": "Midwest Camper Repair Co",  "c": "Edgerton, OH",  "p": "+ 1 419-799-1171",  "u": "https://midwestcamperrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Midwest Camper Repair Co. is a mobile RV repair business based in Edgerton, Ohio, serving a 30-mile radius from the Tri-State corner covering Northwest Ohio, Northeast Indiana, and Southern Michigan. It performs on-site repair to roofs and seals, 12V DC and 120V AC electrical systems, RV air conditioners and furnaces, plumbing, and slide-outs, and offers mobile winterization. It advertises that it performs 90% of repairs on-site at the customer's location.",  "g": [
    "mobile"
   ],  "base": "edgerton",  "areas": [
    "edgerton",
    "bryan"
-  ],  "region": "Northwest Ohio, Northeast Indiana, and Southern Michigan",  "spec": "30-mile radius from the Tri-State corner.",  "reg": "northwest-oh",  "pg": "/business/ohio/midwest-camper-repair-co"
+  ],  "region": "Northwest Ohio, Northeast Indiana, and Southern Michigan",  "spec": "30-mile radius from the Tri-State corner.",  "reg": "northwest-oh"
  },
  {  "n": "Stoneys RV",  "c": "Cambridge, OH",  "p": "740-421-4059",  "u": "https://www.stoneysrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Stoney's RV is an RV sales, service, and parts business located on State Route 40 just east of Cambridge, Ohio. It services travel trailers, fifth wheels, truck campers, hybrid expandable trailers, toy haulers, tent campers, utility trailers, and cargo trailers. It also runs a mobile service for local area campgrounds, and customers may drop units off at the dealership.",  "g": [
    "mobile",
    "service center"
   ],  "base": "cambridge",  "areas": [
    "cambridge"
-  ],  "region": null,  "spec": null,  "reg": "southeast-oh",  "pg": "/business/ohio/stoneys-rv"
+  ],  "region": null,  "spec": null,  "reg": "southeast-oh"
  },
  {  "n": "Craig Smith RV",  "c": "Galion, OH",  "p": "419-462-1746",  "u": "https://www.craigsmithrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Craig Smith RV Center is an RV dealership in Galion, Ohio with a full-service service department, genuine RV parts, and a body shop. Its site lists certified RV service and repairs by master mechanics and notes a state-of-the-art 10-bay service facility. It is centrally located for Columbus, Dayton, Cincinnati, Cleveland, and Toledo.",  "g": [
    "service center",
    "body"
   ],  "base": "galion",  "areas": [
    "galion"
-  ],  "region": null,  "spec": null,  "reg": "central-oh",  "pg": "/business/ohio/craig-smith-rv"
+  ],  "region": null,  "spec": null,  "reg": "central-oh"
  },
  {  "n": "Craig Smith Body Shop",  "c": "Galion, OH",  "p": "(419) 462-1746",  "u": "https://craigsmithbodyshop.com/rv-collision-body-shop/",  "t": "center",  "e": false,  "r": false,  "d": "Craig Smith Body Shop in Galion, Ohio specializes in RV collision repair, fiberglass repair, aluminum siding repair, roof repair, paint restoration, and complete RV body reconstruction. It can repair everything from minor dents to major collision damage and has a heavy-duty lift capable of handling a 40,000-pound Class A motorhome. It serves RV owners throughout Galion, Mansfield, Bucyrus, Crestline, Marion, Delaware, Columbus, and all of Central Ohio.",  "g": [
    "service center",
@@ -84,7 +84,7 @@ window.RV_LISTINGS_OH = [
    "columbus",
    "ashland",
    "mount gilead"
-  ],  "region": "Central Ohio",  "spec": null,  "reg": "central-oh",  "pg": "/business/ohio/craig-smith-body-shop"
+  ],  "region": "Central Ohio",  "spec": null,  "reg": "central-oh"
  },
  {  "n": "RCD RV",  "c": "Sunbury, OH",  "p": "(740) 362-1441",  "u": "https://www.rcdrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "RCD RV is an RV dealership with service centers in Sunbury, Heath, Pataskala, Medina, and North Ridgeville, Ohio. Its service departments offer packages for both motorized and towable RVs and advertise RV Technical Institute Certified Technicians across 88 service bays. Collision and body shop repairs are available at its Medina and Pataskala locations.",  "g": [
    "service center"
@@ -94,7 +94,7 @@ window.RV_LISTINGS_OH = [
    "pataskala",
    "medina",
    "north ridgeville"
-  ],  "region": null,  "spec": null,  "reg": "central-oh",  "pg": "/business/ohio/rcd-rv"
+  ],  "region": null,  "spec": null,  "reg": "central-oh"
  },
  {  "n": "All Seasons RV",  "c": "Streetsboro, OH",  "p": "330-564-0222",  "u": "https://www.asrvs.com/rv-services-in-ohio",  "t": "center",  "e": false,  "r": false,  "d": "All Seasons RV Center is an RV dealer in Streetsboro, Ohio, with a service center staffed by certified and factory trained technicians. Its 13-bay service facility handles major and minor mechanical, plumbing, electrical, heating, air conditioning, body, roofing, and accessory work, and it honors all extended service contracts. It serves RV owners across Akron, Cleveland, Canton, and northeast Ohio.",  "g": [
    "service center",
@@ -105,7 +105,7 @@ window.RV_LISTINGS_OH = [
    "cleveland",
    "canton",
    "youngstown"
-  ],  "region": "Northeast Ohio",  "spec": null,  "reg": "northeast-oh",  "pg": "/business/ohio/all-seasons-rv"
+  ],  "region": "Northeast Ohio",  "spec": null,  "reg": "northeast-oh"
  },
  {  "n": "Homestead RV Center",  "c": "Girard, OH",  "p": "330-534-4044",  "u": "https://www.homesteadrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Homestead RV Center is a full-service RV facility in Girard, Ohio with a factory trained service department that employs 10 factory-trained technicians. Its team can strip campers to the framing and rebuild them, and it is approved by major RV insurance carriers for collision repair, water damage mitigation, and full structural rebuilds. It is located near Youngstown, Akron, and Cleveland in Ohio, and serves Western Pennsylvania.",  "g": [
    "service center",
@@ -116,14 +116,14 @@ window.RV_LISTINGS_OH = [
    "youngstown",
    "akron",
    "cleveland"
-  ],  "region": "North East Ohio, and All of Western Pennsylvania",  "spec": null,  "reg": "northeast-oh",  "pg": "/business/ohio/homestead-rv-center"
+  ],  "region": "North East Ohio, and All of Western Pennsylvania",  "spec": null,  "reg": "northeast-oh"
  },
  {  "n": "Hartville RV Center",  "c": "Hartville, OH",  "p": "330-877-3500",  "u": "https://www.hartvillerv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Hartville RV Center is an RV dealer in Hartville, Ohio whose service staff handles camper service needs. Its certified technicians can work on most appliances as well as body work, electrical, plumbing, heating, and air conditioning. It is a certified warranty center for most major brands of camper appliances and RV accessories.",  "g": [
    "service center",
    "body"
   ],  "base": "hartville",  "areas": [
    "hartville"
-  ],  "region": null,  "spec": null,  "reg": "northeast-oh",  "pg": "/business/ohio/hartville-rv-center"
+  ],  "region": null,  "spec": null,  "reg": "northeast-oh"
  },
  {  "n": "Moore's RV",  "c": "North Ridgeville, OH",  "p": "440-327-6911",  "u": "https://www.mooresrv.com/service.html",  "t": "center",  "e": false,  "r": false,  "d": "Moore's RV in North Ridgeville, Ohio is a full-service RV department for motorhomes, travel trailers, fifth wheels, toy haulers, and cargo trailers. It has 18 service bays, four factory-trained service technicians, and one master body repair technician, and specializes in plumbing, heating and cooling, electrical, appliances, generators, roofing, water damage, and leak prevention. Its service department features a 2-bay body shop equipped to handle collision or water damage.",  "g": [
    "service center",
@@ -131,13 +131,13 @@ window.RV_LISTINGS_OH = [
    "collision"
   ],  "base": "north ridgeville",  "areas": [
    "north ridgeville"
-  ],  "region": null,  "spec": null,  "reg": "northeast-oh",  "pg": "/business/ohio/moores-rv"
+  ],  "region": null,  "spec": null,  "reg": "northeast-oh"
  },
  {  "n": "Keplinger Campers",  "c": "Piqua, OH",  "p": "(937) 751-6567",  "u": "https://keplingercampers.com/service-parts/",  "t": "center",  "e": false,  "r": false,  "d": "Keplinger Campers provides professional RV repair, service, and maintenance at its service center in Piqua, Ohio. Its technicians diagnose and repair issues from routine maintenance to major repairs like water damage, slide-outs, roofs, and A/C systems, and all work is backed by a 90-day workmanship guarantee. It also sells RV parts and accessories and offers new and used RV sales and rentals.",  "g": [
    "service center"
   ],  "base": "piqua",  "areas": [
    "piqua"
-  ],  "region": null,  "spec": null,  "reg": "southwest-oh",  "pg": "/business/ohio/keplinger-campers"
+  ],  "region": null,  "spec": null,  "reg": "southwest-oh"
  },
  {  "n": "JTS RV Super Center",  "c": "Grafton, OH",  "p": "800-394-5467",  "u": "https://www.jtsrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "JTS RV Super Center is an RV dealership in Grafton, Ohio with an 8,000+ square foot service department. Its RV service and repair team members average 15 years of experience and handle everything from basic full-service checks to exterior body and internal structure repairs, wiring and electrical work, appliance repair and replacement, and plumbing. It serves Cleveland, Akron, and Canton, Ohio.",  "g": [
    "service center",
@@ -147,28 +147,28 @@ window.RV_LISTINGS_OH = [
    "cleveland",
    "akron",
    "canton"
-  ],  "region": null,  "spec": null,  "reg": "northeast-oh",  "pg": "/business/ohio/jts-rv-super-center"
+  ],  "region": null,  "spec": null,  "reg": "northeast-oh"
  },
  {  "n": "Trusted RV Solutions",  "c": "Fairfield Township, OH",  "p": "513-200-1313",  "u": "https://trustedrvs.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Trusted RV Solutions is a mobile RV repair and inspection business based in Fairfield Township, Ohio, serving Southwest Ohio, Northern Kentucky, and Central Indiana. It provides new and used pre-purchase and ownership inspections, on-site repair for leaks, electrical, appliances, and seals, dealer warranty support, and tech installs. The owner, Paul Schmidt, is an NRVTA-trained, NRVIA-certified recreational vehicle inspector and an RVTAA Registered RV Service Technician.",  "g": [
    "mobile"
-  ],  "base": null,  "areas": [],  "region": "SW Ohio / N. Kentucky / Central Indiana",  "spec": null,  "reg": "southwest-oh",  "pg": "/business/ohio/trusted-rv-solutions"
+  ],  "base": null,  "areas": [],  "region": "SW Ohio / N. Kentucky / Central Indiana",  "spec": null,  "reg": "southwest-oh"
  },
  {  "n": "Four Wide Storage",  "c": "Copley, OH",  "p": "(330) 730-7074",  "u": "https://www.fourwidestorage.com/rv-repair-shop/",  "t": "center",  "e": false,  "r": false,  "d": "Four Wide Storage runs an RV repair shop in Copley, Ohio, and is Forest River Preferred, one of the few independent shops in Summit County authorized to handle Forest River warranty repairs. Its services include slide-out diagnostics and repair, roof repair and resealing, axle services, brakes, air conditioning, plumbing, solar power installation, suspension upgrades, appliance repair, and leveling systems. RV owners from Akron, Copley, and across northeast Ohio have trusted the shop for over 10 years.",  "g": [
    "service center"
   ],  "base": null,  "areas": [
    "akron"
-  ],  "region": "northeast Ohio",  "spec": null,  "reg": "northeast-oh",  "pg": "/business/ohio/four-wide-storage"
+  ],  "region": "northeast Ohio",  "spec": null,  "reg": "northeast-oh"
  },
  {  "n": "Dude's RV Services",  "c": "Statewide",  "p": "(740) 915-1719",  "u": "https://www.dudesrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Dude's RV Services is an on-site mobile RV repair business run by Dave Hofer, an NRVTA certified technician, who brings RV repairs to the customer's driveway, campground, or storage lot. It covers Licking, Franklin, Knox, Delaware, Coshocton, Muskingum, Perry, and Fairfield counties in Ohio. It advertises service at the customer's location with no towing required and nationally certified work.",  "g": [
    "mobile"
-  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "central-oh",  "pg": "/business/ohio/dudes-rv-services"
+  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "central-oh"
  },
  {  "n": "Epling Rv Repair",  "c": "Zanesville, OH",  "p": "(304) 377-7805",  "u": "https://www.eplingrvrepair.com/contact",  "t": "both",  "e": false,  "r": false,  "d": "Epling RV Repair is a family-owned RV repair business with a shop off Route 40 in Zanesville, Ohio. It handles repairs from electrical to plumbing, annual maintenance checks on roof and slide seals, furnace and AC, and independent pre-purchase inspections. It serves central Ohio within an hour of Zanesville year-round and runs mobile jobs from its shop.",  "g": [
    "mobile",
    "service center"
   ],  "base": "zanesville",  "areas": [
    "zanesville"
-  ],  "region": "central Ohio",  "spec": "We serve central Ohio within an hour of Zanesville year-round.",  "reg": "southeast-oh",  "pg": "/business/ohio/epling-rv-repair"
+  ],  "region": "central Ohio",  "spec": "We serve central Ohio within an hour of Zanesville year-round.",  "reg": "southeast-oh"
  },
  {  "n": "Premier Auto & RV Service",  "c": "Seville, OH",  "p": "330-723-9800",  "u": "https://www.premierautorv.com/",  "t": "center",  "e": false,  "r": true,  "d": "Premier Auto & RV Service is an RV and auto repair shop at 280 Center St in Seville, Ohio. It advertises complete RV repair along with drive train, electrical, engine work, front end services, heavy-duty services, internal engine services, suspension work, and trailer work. It handles RV engine trouble and drivetrain repair on domestic and import vehicles.",  "g": [
    "service center",
@@ -176,25 +176,25 @@ window.RV_LISTINGS_OH = [
    "drivetrain"
   ],  "base": "seville",  "areas": [
    "seville"
-  ],  "region": null,  "spec": null,  "reg": "northeast-oh",  "pg": "/business/ohio/premier-auto-and-rv-service"
+  ],  "region": null,  "spec": null,  "reg": "northeast-oh"
  },
  {  "n": "RVisions RV",  "c": "Logan, OH",  "p": "+1-740-823-0132",  "u": "https://www.rvisionsrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RVisions RV provides mobile repairs for all types and sizes of campers and RVs in the Hocking Hills area of Ohio. Its services include mechanical diagnostics, electrical system repair, interior and appliance repairs, and preventative maintenance. It is described as a family-owned small business serving Central Ohio on-site.",  "g": [
    "mobile"
-  ],  "base": "logan",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-oh",  "pg": "/business/ohio/rvisions-rv"
+  ],  "base": "logan",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-oh"
  },
  {  "n": "David's Mobile RV Repairs & Inspections",  "c": "Delaware, OH",  "p": "804-919-4938",  "u": "http://www.mobile-rv-repairs-inspections.com",  "t": "mobile",  "e": true,  "r": false,  "d": "David's Mobile RV Repairs & Inspections is a Central Ohio mobile RV repair, winterization, and inspection business based in Delaware, Ohio. It comes to the customer's location for appliance, awning, brake, exterior, interior, roof, and suspension work, plus general maintenance and seal and roof service. It advertises mobile AC service with no towing required and Saturday and Sunday emergency hours when not scheduled.",  "g": [
    "mobile",
    "emergency"
   ],  "base": "delaware",  "areas": [
    "delaware"
-  ],  "region": "Central Ohio",  "spec": null,  "reg": "central-oh",  "pg": "/business/ohio/davids-mobile-rv-repairs-and-inspections"
+  ],  "region": "Central Ohio",  "spec": null,  "reg": "central-oh"
  },
  {  "n": "Kill RV Service",  "c": "Celina, OH",  "p": "567-890-7800",  "u": "https://killrv.com/parts-service-repair/",  "t": "both",  "e": false,  "r": false,  "d": "Kill RV Service is an RV service, parts, and sales business at 7199 Havemann Road in Celina, Ohio. It offers on-site and in-shop service work and will come to the customer if they do not want to bring the RV into the shop. Its services include full unit inspections, roof inspection, slide out maintenance, wheel bearing service, water heater service, air conditioner service, and all repairs including plumbing, electrical, heating and air, roofs, and slide rooms.",  "g": [
    "mobile",
    "service center"
   ],  "base": "celina",  "areas": [
    "celina"
-  ],  "region": "western Ohio",  "spec": null,  "reg": "southwest-oh",  "pg": "/business/ohio/kill-rv-service"
+  ],  "region": "western Ohio",  "spec": null,  "reg": "southwest-oh"
  },
  {  "n": "RoamWrench RV",  "c": "Springfield, OH",  "p": "(844) 440-ROAM",  "u": "https://roamwrench.com/",  "t": "center",  "e": false,  "r": false,  "d": "RoamWrench RV is a family-owned, full-service RV dealership and repair shop in Springfield, Ohio, offering RV sales, service, and rentals in one place. Its in-house shop handles roof leak repairs, electrical diagnostics, plumbing systems, and AC and heating service. It serves Springfield and Central Ohio and is a Gulf Stream Authorized Dealer.",  "g": [
    "service center"
@@ -217,13 +217,13 @@ window.RV_LISTINGS_OH = [
    "yellow springs",
    "kettering",
    "hilliard"
-  ],  "region": null,  "spec": null,  "reg": "southwest-oh",  "pg": "/business/ohio/roamwrench-rv"
+  ],  "region": null,  "spec": null,  "reg": "southwest-oh"
  },
  {  "n": "Camper Care",  "c": "Edinburg, OH",  "p": "(330) 947-3210",  "u": "https://campercareohio.com/",  "t": "center",  "e": false,  "r": false,  "d": "Camper Care is a family-owned and operated RV dealership and service business at 3143 OH-14 in Edinburg, Ohio, between Akron and Youngstown. Its team of RV technicians handles service and maintenance from minor appliance repairs to major structural rebuilds. It carries Keystone Hideout and Dutchmen Kodiak RVs and was founded in 1981.",  "g": [
    "service center"
   ],  "base": null,  "areas": [
    "edinburg"
-  ],  "region": null,  "spec": null,  "reg": "northeast-oh",  "pg": "/business/ohio/camper-care"
+  ],  "region": null,  "spec": null,  "reg": "northeast-oh"
  },
  {  "n": "Murph's RV",  "c": "Richmond, OH",  "p": "(740) 765-9000",  "u": "https://murphsrv.com/camper-repair-service/",  "t": "center",  "e": false,  "r": false,  "d": "Murph's RV operates a regional camper and RV service center in Richmond, Ohio, serving customers from Steubenville and St. Clairsville to East Liverpool and Weirton. Its shop handles motor home, travel trailer, and fifth wheel needs including diagnostics, interiors, and appliances, plus brakes, bearings and hitches, awning repair, break and sway controls, and winterizing. It does not offer mobile service and does not service motorhome engines.",  "g": [
    "service center"
@@ -232,19 +232,19 @@ window.RV_LISTINGS_OH = [
    "steubenville",
    "saint clairsville",
    "east liverpool"
-  ],  "region": null,  "spec": "We do not offer mobile service.",  "reg": "southeast-oh",  "pg": "/business/ohio/murphs-rv"
+  ],  "region": null,  "spec": "We do not offer mobile service.",  "reg": "southeast-oh"
  },
  {  "n": "Youngs RV Centers",  "c": "Fremont, OH",  "p": "419-333-1955",  "u": "https://www.youngsrvcenters.com/",  "t": "center",  "e": false,  "r": false,  "d": "Youngs RV Centers is one of the oldest RV dealerships in Ohio, located at 1450 Dickinson Street in Fremont. Its complete Parts and Service Departments serve customers with all their camping needs regardless of where they purchased their RV. It sits between Toledo and Cleveland, near Sandusky's Cedar Point, Columbus, and the North Coast of Lake Erie.",  "g": [
    "service center"
   ],  "base": "fremont",  "areas": [
    "fremont"
-  ],  "region": null,  "spec": null,  "reg": "northwest-oh",  "pg": "/business/ohio/youngs-rv-centers"
+  ],  "region": null,  "spec": null,  "reg": "northwest-oh"
  },
  {  "n": "Couch's RV Nation",  "c": "Trenton, OH",  "p": "(888) 417-8299",  "u": "https://couchsrvnationparts.com/pages/about-us",  "t": "center",  "e": false,  "r": false,  "d": "Couch's RV Nation is an Ohio RV wholesaler located in Trenton, about half an hour north of Cincinnati. It provides RV sales, RV service, and RV parts and says it operates two large RV service centers staffed with RV service technicians. It specializes in travel trailers, fifth wheels, toy haulers, park models, and teardrop trailers.",  "g": [
    "service center"
   ],  "base": "trenton",  "areas": [
    "trenton"
-  ],  "region": null,  "spec": null,  "reg": "southwest-oh",  "pg": "/business/ohio/couchs-rv-nation"
+  ],  "region": null,  "spec": null,  "reg": "southwest-oh"
  },
  {  "n": "Mark Wahlberg Airstream & RV",  "c": "Columbus, OH",  "p": "614-784-4700",  "u": "https://www.markwahlbergrv.com/rv-collision-repair--collision-repair",  "t": "center",  "e": false,  "r": false,  "d": "Mark Wahlberg Airstream & RV is an Airstream and RV dealership in Columbus, Ohio, with a second location in Lorain, that operates a dedicated RV Collision Repair Center. Its services include collision repair, paint, roof and rubber roof replacement and repair, side wall and aluminum skin replacement, windshield replacement, fiberglass front and rear cap replacement, fabrication, and interior remodels. It works directly with insurance companies and provides free insurance estimates.",  "g": [
    "service center",
@@ -253,14 +253,14 @@ window.RV_LISTINGS_OH = [
   ],  "base": "columbus",  "areas": [
    "columbus",
    "lorain"
-  ],  "region": "central Ohio",  "spec": null,  "reg": "central-oh",  "pg": "/business/ohio/mark-wahlberg-airstream-and-rv"
+  ],  "region": "central Ohio",  "spec": null,  "reg": "central-oh"
  },
  {  "n": "Toledo Mobile RV Repair",  "c": "Toledo, OH",  "p": "(419) 386-8491",  "u": "http://www.toledomobilervrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Toledo Mobile RV Repair offers on-site mobile repair services to coaches and RV owners, dealers, and campgrounds within a 100-mile radius of Toledo, Ohio. Its technicians provide repairs to the industry's top manufacturers, with most parts carried on hand, and it also operates a large service center in South Toledo. Roof renewal and preventative maintenance are among its offerings.",  "g": [
    "mobile",
    "service center"
   ],  "base": "toledo",  "areas": [
    "toledo"
-  ],  "region": null,  "spec": "Within a 100-mile radius of Toledo.",  "reg": "northwest-oh",  "pg": "/business/ohio/toledo-mobile-rv-repair"
+  ],  "region": null,  "spec": "Within a 100-mile radius of Toledo.",  "reg": "northwest-oh"
  },
  {  "n": "Reineke RV",  "c": "Toledo, OH",  "p": "419-476-4478",  "u": "https://www.reinekerv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Reineke RV is a family-owned RV dealership with full-service facilities in Toledo, Tiffin, and Lima, Ohio. Its service departments offer installations and repairs including A/C and awning installation, wheel bearing service, electric brake service, power converter repair, LP and plumbing repair, lift system repair, body damage, and winterizing. It sells new and used folding trailers, expandable trailers, travel trailers, and fifth wheels.",  "g": [
    "service center",
@@ -269,68 +269,68 @@ window.RV_LISTINGS_OH = [
    "toledo",
    "tiffin",
    "lima"
-  ],  "region": null,  "spec": null,  "reg": "northwest-oh",  "pg": "/business/ohio/reineke-rv"
+  ],  "region": null,  "spec": null,  "reg": "northwest-oh"
  },
  {  "n": "Blue Compass RV Cincinnati",  "c": "Cincinnati, OH",  "p": "(513) 923-3600",  "u": "https://www.bluecompassrv.com/locations/ohio/cincinnati/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Cincinnati is an RV dealership with an on-site service center at 3491 Struble Rd in Cincinnati. The service page says certified technicians handle routine maintenance and major repairs, including engine/transmission, electrical, plumbing, roof and exterior, HVAC, appliances, slide-outs and collision/body work, and every vehicle gets a free multi-point inspection. It also runs a collision center and body shop on the same property and serves the Tri-State area.",  "g": [
    "rv service center",
    "parts",
    "collision",
    "warranty work"
-  ],  "base": "cincinnati",  "areas": [],  "region": "Cincinnati, OH",  "spec": "RV service & repair",  "reg": "southwest-oh",  "pg": "/business/ohio/blue-compass-rv-cincinnati"
+  ],  "base": "cincinnati",  "areas": [],  "region": "Cincinnati, OH",  "spec": "RV service & repair",  "reg": "southwest-oh"
  },
  {  "n": "Southwest RV Service & Storage",  "c": "Fairfield, OH",  "p": "513-738-4588",  "u": "https://www.southwestrvservice.com/",  "t": "center",  "e": false,  "r": false,  "d": "Southwest RV Service & Storage is an RV service, parts and storage shop at 4287 Wade Mill Road in Fairfield, Ohio. The site says it has served the Cincinnati area since 1998 and is owned and operated by certified RV technicians, doing engine and generator oil changes, bodywork, customization, and electrical and appliance repairs, and honoring extended warranties from many manufacturers.",  "g": [
    "rv service center",
    "parts",
    "storage"
-  ],  "base": "fairfield",  "areas": [],  "region": "Cincinnati, OH",  "spec": "RV service & repair",  "reg": "southwest-oh",  "pg": "/business/ohio/southwest-rv-service-and-storage"
+  ],  "base": "fairfield",  "areas": [],  "region": "Cincinnati, OH",  "spec": "RV service & repair",  "reg": "southwest-oh"
  },
  {  "n": "North to South Mobile RV Repair LLC",  "c": "Cincinnati, OH",  "p": "(513)309-7271",  "u": "https://northtosouthmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "North to South Mobile RV Repair LLC is a mobile RV repair business whose own site says it comes to the customer. The single-page site lists only the business name, the promise of reliable service at a fair price, and the direct phone number for John.",  "g": [
    "mobile tech",
    "rv repair"
-  ],  "base": null,  "areas": [],  "region": "Cincinnati, OH",  "spec": "mobile RV repair",  "reg": "southwest-oh",  "pg": "/business/ohio/north-to-south-mobile-rv-repair-llc"
+  ],  "base": null,  "areas": [],  "region": "Cincinnati, OH",  "spec": "mobile RV repair",  "reg": "southwest-oh"
  },
  {  "n": "RVs R Us",  "c": "Higginsport, OH",  "p": "937-375-1116",  "u": "https://rvsrusohio.com/mobile-rv-and-boat-repair/",  "t": "both",  "e": false,  "r": false,  "d": "RV's \"R\" Us is a family-owned RV sales and service business at 608 Columbia Street in Higginsport, Ohio, off US 52. It runs a mobile RV service unit across southwestern Ohio and northern Kentucky and, for larger jobs, a full service repair and maintenance center in Higginsport handling body panels, major interior work, water damage, rubber roof repair, collision repair and overhauls.",  "g": [
    "mobile tech",
    "rv service center",
    "collision",
    "roof"
-  ],  "base": "higginsport",  "areas": [],  "region": "Southwest Ohio",  "spec": "mobile RV & boat repair",  "reg": "southwest-oh",  "pg": "/business/ohio/rvs-r-us"
+  ],  "base": "higginsport",  "areas": [],  "region": "Southwest Ohio",  "spec": "mobile RV & boat repair",  "reg": "southwest-oh"
  },
  {  "n": "Holman RV",  "c": "Batavia, OH",  "p": "513-401-8073",  "u": "https://www.holmanrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Holman RV is an RV dealership at 4387 Elick Ln in Batavia, Ohio, with a dedicated service department. The service page says its trained technicians keep RVs in working order and get them in and out of the shop efficiently; the service department phone is separate from sales.",  "g": [
    "rv service center",
    "rv dealer"
-  ],  "base": "batavia",  "areas": [],  "region": "Cincinnati, OH",  "spec": "RV sales & service",  "reg": "southwest-oh",  "pg": "/business/ohio/holman-rv"
+  ],  "base": "batavia",  "areas": [],  "region": "Cincinnati, OH",  "spec": "RV sales & service",  "reg": "southwest-oh"
  },
  {  "n": "Campers Inn RV of Troy",  "c": "Troy, OH",  "p": "937-440-5821",  "u": "https://www.campersinn.com/troy",  "t": "center",  "e": false,  "r": false,  "d": "Campers Inn RV of Troy is an RV dealership at 3500 S Co Rd 25A in Troy, Ohio, with a full RV service and parts center. The site says its RVDA-RVIA certified technicians handle the full range of RV service including roofs, brakes, inspections, warranty work and wheel and tire maintenance, plus gas, diesel and generator services and system and appliance checks.",  "g": [
    "rv service center",
    "rv dealer",
    "parts"
-  ],  "base": "troy",  "areas": [],  "region": "Dayton, OH",  "spec": "RV sales & service",  "reg": "southwest-oh",  "pg": "/business/ohio/campers-inn-rv-of-troy"
+  ],  "base": "troy",  "areas": [],  "region": "Dayton, OH",  "spec": "RV sales & service",  "reg": "southwest-oh"
  },
  {  "n": "The RV Clinic",  "c": "Franklin, OH",  "p": "937.550.0078",  "u": "https://thervclinic.com/",  "t": "center",  "e": false,  "r": false,  "d": "The RV Clinic is a full-service RV repair shop in the Cincinnati-Dayton corridor (Franklin/Springboro area). Its site lists heat and air, floor repair, paint and body, satellite systems, hail damage, vintage rehab, roof replacement and repair, basic maintenance, appliance and plumbing repair, jack systems, awning replacement, and trailer/fifth-wheel/gooseneck hitches, and says it is RVDA and RVIA certified with 15+ years of experience.",  "g": [
    "rv service center",
    "body shop",
    "appliances"
-  ],  "base": "franklin",  "areas": [],  "region": "Cincinnati-Dayton, OH",  "spec": "RV service & repair",  "reg": "southwest-oh",  "pg": "/business/ohio/the-rv-clinic"
+  ],  "base": "franklin",  "areas": [],  "region": "Cincinnati-Dayton, OH",  "spec": "RV service & repair",  "reg": "southwest-oh"
  },
  {  "n": "Dick Lumpkin's Auto Body",  "c": "Piqua, OH",  "p": "(937) 778-9792",  "u": "https://dicklumpkinsautobody.com/auto-body-paint/rv-repair-and-towing/",  "t": "center",  "e": true,  "r": true,  "d": "Dick Lumpkin's Auto Body Inc. is an auto body, collision and mechanical shop at 150 Robert M Davis Pkwy in Piqua, Ohio, with a dedicated RV repair and towing page. It says it does complete RV collision repair, bodywork, painting and towing across the Western and North-Western Miami Valley, with extended bays, advanced lifts and industrial paint systems for large-frame RVs, plus 24/7 emergency towing and heavy-duty transport.",  "g": [
    "collision",
    "body shop",
    "towing",
    "rv repair"
-  ],  "base": "piqua",  "areas": [],  "region": "Dayton, OH",  "spec": "RV collision repair & towing",  "reg": "southwest-oh",  "pg": "/business/ohio/dick-lumpkins-auto-body"
+  ],  "base": "piqua",  "areas": [],  "region": "Dayton, OH",  "spec": "RV collision repair & towing",  "reg": "southwest-oh"
  },
  {  "n": "Camping World RV Service - Piqua",  "c": "Piqua, OH",  "p": "(833) 924-2577",  "u": "https://rv.campingworld.com/dealer/forestriver-piqua-ohio/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World RV Service - Piqua (Forest River RV Dayton) is an RV service location at 8793 N County Road 25a in Piqua, Ohio. The site says it provides complete service and repair for all RV types, including diagnostics, routine maintenance, OEM and extended warranty work, preventative maintenance, and RV detailing.",  "g": [
    "rv service center",
    "warranty work",
    "parts"
-  ],  "base": "piqua",  "areas": [],  "region": "Dayton, OH",  "spec": "RV service & repair",  "reg": "southwest-oh",  "pg": "/business/ohio/camping-world-rv-service-piqua"
+  ],  "base": "piqua",  "areas": [],  "region": "Dayton, OH",  "spec": "RV service & repair",  "reg": "southwest-oh"
  },
  {  "n": "Camping World RV Service - Huber Heights",  "c": "Huber Heights, OH",  "p": "(833) 231-8340",  "u": "https://rv.campingworld.com/dealer/huber-heights-ohio/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World RV Service - Huber Heights is an RV service location at 8001 Old Troy Pike in Huber Heights, Ohio. The location page lists RV service and repair plus amenities including overnight parking, parts and accessories, propane/LP gas, a dump station, RV sales, and a winterization/de-winterization program.",  "g": [
    "rv service center",
    "parts",
    "winterization"
-  ],  "base": "huber heights",  "areas": [],  "region": "Dayton, OH",  "spec": "RV service & repair",  "reg": "southwest-oh",  "pg": "/business/ohio/camping-world-rv-service-huber-heights"
+  ],  "base": "huber heights",  "areas": [],  "region": "Dayton, OH",  "spec": "RV service & repair",  "reg": "southwest-oh"
  },
  {  "n": "Mainline RV & Truck Service",  "c": "Cleveland, OH",  "p": "440-439-7777",  "u": "https://www.mainlinetruck.com/rv-motorhome-repair",  "t": "both",  "e": false,  "r": false,  "d": "Mainline RV & Truck Service is a Cleveland repair shop at 360 Solon Road that has served RV and motorhome owners since 1982 and also works on trucks and trailers. The RV page describes a shop equipped for motorhomes, travel trailers, fifth wheels, toy haulers and cargo trailers, with ASE- and MSSI-certified, factory-trained technicians. Work covers engine and chassis repair, brakes, steering and suspension upgrades, computerized wheel alignment, electrical troubleshooting, Onan generator service, slide-out adjustment and winterizing, and the shop is a certified service center for brands including Spartan, Tiffin, Newmar, Entegra and Lippert. It serves Cleveland, Akron and the surrounding counties and also offers mobile on-site repair.",  "g": [
    "rv service center",
@@ -338,7 +338,7 @@ window.RV_LISTINGS_OH = [
    "alignment",
    "generators",
    "mobile tech"
-  ],  "base": "cleveland",  "areas": [],  "region": "Cleveland, OH",  "spec": "RV & motorhome repair",  "reg": "northeast-oh",  "pg": "/business/ohio/mainline-rv-and-truck-service"
+  ],  "base": "cleveland",  "areas": [],  "region": "Cleveland, OH",  "spec": "RV & motorhome repair",  "reg": "northeast-oh"
  },
  {  "n": "Mark Wahlberg Airstream & RV of Cleveland",  "c": "Lorain, OH",  "p": "440-282-5600",  "u": "https://www.markwahlbergrvcleveland.com/service-repair-rvs-dealership--service",  "t": "both",  "e": false,  "r": false,  "d": "Mark Wahlberg Airstream & RV of Cleveland is an Airstream and RV dealership with a full service department at 4500 Grove Ave. in Lorain, the former Neff Bros. RV location. The service department handles routine maintenance, tune-ups, accessory installation, winterization, collision repair (windshield, aluminum skin, roof and fiberglass caps) and a fully stocked parts department, staffed by RV-system specialists. It also runs a mobile RV service and supports owners in Lorain, Elyria and Cleveland.",  "g": [
    "rv service center",
@@ -346,55 +346,55 @@ window.RV_LISTINGS_OH = [
    "collision",
    "parts",
    "warranty work"
-  ],  "base": "lorain",  "areas": [],  "region": "Lorain, OH",  "spec": "RV service & repair",  "reg": "northeast-oh",  "pg": "/business/ohio/mark-wahlberg-airstream-and-rv-of-cleveland"
+  ],  "base": "lorain",  "areas": [],  "region": "Lorain, OH",  "spec": "RV service & repair",  "reg": "northeast-oh"
  },
  {  "n": "VanDevere Truck & RV Service Center",  "c": "Akron, OH",  "p": "330-476-2034",  "u": "https://www.chevyvandevere.com/rv-service-akron-oh.html",  "t": "center",  "e": false,  "r": false,  "d": "VanDevere Truck & RV Service Center is an RV and medium-duty truck service center at 1490 Vernon Odom Blvd in Akron. Staffed by ASE-certified gas and diesel mechanics, it services all major RV brands including Airstream, Winnebago, Tiffin, Fleetwood and Newmar, doing motorhome maintenance, brake repair, engine diagnostics, oil changes and complete overhauls. It serves Akron plus Cleveland, Canton, Medina, Strongsville and Barberton.",  "g": [
    "rv service center",
    "chassis",
    "medium duty truck"
-  ],  "base": "akron",  "areas": [],  "region": "Akron, OH",  "spec": "RV & medium-duty truck service",  "reg": "northeast-oh",  "pg": "/business/ohio/vandevere-truck-and-rv-service-center"
+  ],  "base": "akron",  "areas": [],  "region": "Akron, OH",  "spec": "RV & medium-duty truck service",  "reg": "northeast-oh"
  },
  {  "n": "The B Shop Complete Automotive Repair",  "c": "Elyria, OH",  "p": "(440) 822-3855",  "u": "https://www.elyriaautoshop.com/rv_repair",  "t": "center",  "e": false,  "r": false,  "d": "The B Shop Complete Automotive Repair is a repair shop at 411 Huron St in Elyria that runs a dedicated RV repair line alongside automotive, truck and trailer work. Its RV page positions it as an RV repair center offering maintenance programs and repair, and its service area is Elyria.",  "g": [
    "rv repair",
    "trailer repair",
    "auto repair"
-  ],  "base": "elyria",  "areas": [],  "region": "Elyria, OH",  "spec": "RV repair",  "reg": "northeast-oh",  "pg": "/business/ohio/the-b-shop-complete-automotive-repair"
+  ],  "base": "elyria",  "areas": [],  "region": "Elyria, OH",  "spec": "RV repair",  "reg": "northeast-oh"
  },
  {  "n": "10Yes RV Solutions",  "c": "Medina, OH",  "p": "216-372-3744",  "u": "https://10yesrvsolutions.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "10Yes RV Solutions is a mobile RV service based in Medina, Ohio, running a roughly 100-mile radius that includes Cleveland and Akron. It handles Schwintek slides, hydraulic and electric leveling systems, AC units, furnaces, water heaters and RV refrigerators, plus electrical upgrades, solar, inverters, battery systems and accurate tank level systems. It also does spring wheel bearing and brake service and suspension upgrades, and is an authorized SeeLevel Tank Sensors dealer and installer.",  "g": [
    "mobile tech",
    "solar",
    "tank sensors"
-  ],  "base": "medina",  "areas": [],  "region": "Medina, OH",  "spec": "mobile RV service",  "reg": "northeast-oh",  "pg": "/business/ohio/10yes-rv-solutions"
+  ],  "base": "medina",  "areas": [],  "region": "Medina, OH",  "spec": "mobile RV service",  "reg": "northeast-oh"
  },
  {  "n": "Switching Lane's RV Services",  "c": "Northeast Ohio, OH",  "p": "(330) 329-5638",  "u": "https://switchinglanesrv.com/services",  "t": "mobile",  "e": true,  "r": false,  "d": "Switching Lane's RV Services is a one-man mobile RV repair business based on the northeast side of Ohio. The owner is a certified RV technician (National RV Training Academy) who comes to the customer's home or campsite to diagnose and repair RV systems, covering Summit, Stark, Wayne, Medina, Portage, Geauga, Cuyahoga, Mahoning and Trumbull counties. He does campsite temporary emergency repairs and orders special-order parts with pre-payment.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "Northeast Ohio",  "spec": "mobile RV repair",  "reg": "northeast-oh",  "pg": "/business/ohio/switching-lanes-rv-services"
+  ],  "base": null,  "areas": [],  "region": "Northeast Ohio",  "spec": "mobile RV repair",  "reg": "northeast-oh"
  },
  {  "n": "Northern Mobile Electric",  "c": "Canton, OH",  "p": "330-477-9009",  "u": "https://www.northernmobile.com/rv-motor-home-camper---bus-services",  "t": "center",  "e": false,  "r": false,  "d": "Northern Mobile Electric is a Canton shop at 1818 Hopple Ave. SW that does camper, motorhome, RV and bus repair on both the house side and the chassis. House-side work includes rooftop and other air conditioning, heaters, appliances, lights, transfer switches, power centers, solar panels, inverters, batteries, steps, awnings, slide toppers and generators. Chassis work includes engine service and repair, brakes, lighting and charging-system repair. The business has operated since 1980 and is a member of the Electrical Rebuilders Association.",  "g": [
    "rv repair",
    "electrical",
    "generators",
    "chassis"
-  ],  "base": "canton",  "areas": [],  "region": "Canton, OH",  "spec": "RV & camper repair",  "reg": "northeast-oh",  "pg": "/business/ohio/northern-mobile-electric"
+  ],  "base": "canton",  "areas": [],  "region": "Canton, OH",  "spec": "RV & camper repair",  "reg": "northeast-oh"
  },
  {  "n": "A&M Mobile Repair",  "c": "Youngstown, OH",  "p": "+1 (330) 503-1372",  "u": "https://www.ammobilerepair.com/services/rv-repair",  "t": "mobile",  "e": true,  "r": true,  "d": "A&M Mobile Repair is a mobile-only RV and motorhome repair service based in Youngstown, Ohio, working within a 120-mile radius that reaches Akron, Cleveland and Canton. It handles roof, plumbing and seal leaks, electrical failures with batteries, alternators and wiring, brake and suspension problems, engine performance and overheating, and exterior or body repair. The owner holds a Master ASE certification and speaks with customers directly.",  "g": [
    "mobile tech",
    "roadside",
    "emergency",
    "body"
-  ],  "base": "youngstown",  "areas": [],  "region": "Youngstown, OH",  "spec": "mobile RV repair",  "reg": "northeast-oh",  "pg": "/business/ohio/a-and-m-mobile-repair"
+  ],  "base": "youngstown",  "areas": [],  "region": "Youngstown, OH",  "spec": "mobile RV repair",  "reg": "northeast-oh"
  },
  {  "n": "Sabetti Body Shop",  "c": "Kent, OH",  "p": "(330) 678-3443",  "u": "https://www.sabettibodyshop.com/",  "t": "center",  "e": false,  "r": false,  "d": "Sabetti Body Shop is a collision and body repair facility at 358 North Francis Street in Kent that has operated for over 45 years. Alongside auto collision work it lists truck and RV/motorhome damage among its services, and it does computerized wheel alignment and frame correction. It serves Kent and the surrounding Summit and Portage County communities of Stow, Hudson, Cuyahoga Falls, Munroe Falls, Tallmadge, Streetsboro and Ravenna.",  "g": [
    "collision",
    "body"
-  ],  "base": "kent",  "areas": [],  "region": "Kent, OH",  "spec": "RV & motorhome collision repair",  "reg": "northeast-oh",  "pg": "/business/ohio/sabetti-body-shop"
+  ],  "base": "kent",  "areas": [],  "region": "Kent, OH",  "spec": "RV & motorhome collision repair",  "reg": "northeast-oh"
  },
  {  "n": "Ruff's RV Center",  "c": "Painesville, OH",  "p": "(216) 812-3820",  "u": "https://www.ruffsrvcenter.com/learn-more-about-us--info",  "t": "center",  "e": false,  "r": false,  "d": "Ruff's RV Center is an RV dealership with full sales, service and parts departments located at 140 Blackbrook Rd in Painesville Township. It carries new and pre-owned motorhomes and trailers from brands including Heritage Glen, Wildwood, Rockwood, Wildwood X-Lite and Roo, and its service department handles ongoing maintenance and customization. It serves the Cleveland area, including Euclid, Willoughby, Mentor and surrounding Lake County communities.",  "g": [
    "rv dealer",
    "service center",
    "parts"
-  ],  "base": "painesville",  "areas": [],  "region": "Painesville, OH",  "spec": "RV dealer service",  "reg": "northeast-oh",  "pg": "/business/ohio/ruffs-rv-center"
+  ],  "base": "painesville",  "areas": [],  "region": "Painesville, OH",  "spec": "RV dealer service",  "reg": "northeast-oh"
  },
  {  "n": "Camping World RV Service - Akron",  "c": "Akron, OH",  "p": "(888) 586-5558",  "u": "https://rv.campingworld.com/dealer/akron-ohio/rv-service-repair",  "t": "both",  "e": false,  "r": false,  "d": "Camping World RV Service - Akron is the service center of the Camping World dealership at 1005 Interstate Pkwy in Akron. It performs annual maintenance and multi-point inspections, OE and extended warranty work, appliance service (AC, furnaces, water heaters, refrigerators), electrical and plumbing diagnostics, roof inspection/resealing/replacement, winterization and de-winterization, plus performance installations and collision repair. It also offers a mobile service that travels to the customer's location for diagnostics and on-site repairs.",  "g": [
    "rv service center",
@@ -402,19 +402,19 @@ window.RV_LISTINGS_OH = [
    "collision",
    "mobile tech",
    "warranty work"
-  ],  "base": "akron",  "areas": [],  "region": "Akron, OH",  "spec": "RV service & repair",  "reg": "northeast-oh",  "pg": "/business/ohio/camping-world-rv-service-akron"
+  ],  "base": "akron",  "areas": [],  "region": "Akron, OH",  "spec": "RV service & repair",  "reg": "northeast-oh"
  },
  {  "n": "General RV Center North Canton",  "c": "North Canton, OH",  "p": "330-896-6657",  "u": "https://generalrv.com/rv-dealer/north-canton-ohio",  "t": "center",  "e": false,  "r": false,  "d": "General RV Center North Canton is an RV dealership at 3063 Greensburg Rd in North Canton with a dedicated service department (Service: 330-896-6657) in addition to sales and a parts and accessories department. The service department operates six days a week, including Saturdays, for RV repair and maintenance.",  "g": [
    "rv dealer",
    "service center",
    "parts"
-  ],  "base": "north canton",  "areas": [],  "region": "North Canton, OH",  "spec": "RV dealer service",  "reg": "northeast-oh",  "pg": "/business/ohio/general-rv-center-north-canton"
+  ],  "base": "north canton",  "areas": [],  "region": "North Canton, OH",  "spec": "RV dealer service",  "reg": "northeast-oh"
  },
  {  "n": "Post's Traveland",  "c": "Columbus, OH",  "p": "614-471-0550",  "u": "https://www.postrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Post's Traveland is an RV service, parts and storage shop at 4145 Westerville Road in Columbus, family-run in Central Ohio since 1956. Its staff work on vintage trailers, fifth wheels and Class A motorhomes, and the shop keeps a parts inventory that includes hard-to-find and vintage items. Service, parts and storage are all handled in one location.",  "g": [
    "rv service center",
    "parts",
    "storage"
-  ],  "base": "columbus",  "areas": [],  "region": "Columbus, OH",  "spec": "RV repair, parts & storage",  "reg": "central-oh",  "pg": "/business/ohio/posts-traveland"
+  ],  "base": "columbus",  "areas": [],  "region": "Columbus, OH",  "spec": "RV repair, parts & storage",  "reg": "central-oh"
  },
  {  "n": "Blue Compass RV Columbus",  "c": "Delaware, OH",  "p": "(740) 548-4068",  "u": "https://www.bluecompassrv.com/locations/ohio/columbus/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Columbus is an RV dealership and service center at 5742 OH-37 in Delaware, at the north end of the Columbus metro. The service center handles routine maintenance and major repairs including engine/transmission and chassis, electrical and solar, plumbing and water systems, HVAC, appliances, roof and exterior, slide-outs, collision/body work and warranty/recall assistance, and every vehicle gets a free multi-point inspection. It serves Columbus, Delaware County and surrounding Central Ohio.",  "g": [
    "rv service center",
@@ -423,48 +423,48 @@ window.RV_LISTINGS_OH = [
    "warranty work"
   ],  "base": "delaware",  "areas": [
    "columbus"
-  ],  "region": "Columbus, OH",  "spec": "RV service & repair",  "reg": "central-oh",  "pg": "/business/ohio/blue-compass-rv-columbus"
+  ],  "region": "Columbus, OH",  "spec": "RV service & repair",  "reg": "central-oh"
  },
  {  "n": "Wendell's Garage",  "c": "Delaware, OH",  "p": "740-362-0818",  "u": "https://wendellsgarage.com/rv-service/",  "t": "center",  "e": false,  "r": false,  "d": "Wendell's Garage is a motorhome and RV repair shop in Delaware, Ohio, staffed by ASE-certified technicians. It offers bumper-to-bumper motorhome repairs including chassis and house systems, engine and transmission work, cooling system repairs and suspensions, along with winterization and computer diagnostics. It serves motorhome owners throughout Delaware and surrounding counties.",  "g": [
    "motorhome repair",
    "chassis",
    "diagnostics"
-  ],  "base": "delaware",  "areas": [],  "region": "Columbus, OH",  "spec": "Motorhome & RV repair",  "reg": "central-oh",  "pg": "/business/ohio/wendells-garage"
+  ],  "base": "delaware",  "areas": [],  "region": "Columbus, OH",  "spec": "Motorhome & RV repair",  "reg": "central-oh"
  },
  {  "n": "All State RV Repair",  "c": "Columbus, OH",  "p": "(304) 276-8887",  "u": "https://www.allstatervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "All State RV Repair is a mobile RV repair business operating out of Columbus, Ohio, bringing repairs and maintenance to the customer's location. It services air conditioning, furnace, refrigerator, water heater, roof, plumbing, propane and electrical systems, and works with most insurance companies for insurance claims. It also sells a selection of camping and outdoor products.",  "g": [
    "mobile rv repair",
    "appliances",
    "roof"
-  ],  "base": "columbus",  "areas": [],  "region": "Columbus, OH",  "spec": "Mobile RV repair",  "reg": "central-oh",  "pg": "/business/ohio/all-state-rv-repair"
+  ],  "base": "columbus",  "areas": [],  "region": "Columbus, OH",  "spec": "Mobile RV repair",  "reg": "central-oh"
  },
  {  "n": "Specialty RV Sales",  "c": "Lancaster, OH",  "p": "(740) 652-1918",  "u": "https://specialtyrvsales.com/service",  "t": "center",  "e": false,  "r": false,  "d": "Specialty RV Sales is a family-owned RV dealer and service center at 509 South Broad Street in Lancaster, Ohio. Its service department is staffed by RVIA-certified technicians and handles all RV repair types plus parts and accessory installation, including roof seal, appliances and HVAC, electrical and plumbing, awnings, levelers and towing, plus warranty and insurance work.",  "g": [
    "rv service center",
    "parts",
    "warranty work"
-  ],  "base": "lancaster",  "areas": [],  "region": "Columbus, OH",  "spec": "RV service & repair",  "reg": "central-oh",  "pg": "/business/ohio/specialty-rv-sales"
+  ],  "base": "lancaster",  "areas": [],  "region": "Columbus, OH",  "spec": "RV service & repair",  "reg": "central-oh"
  },
  {  "n": "Suburban RV Center",  "c": "Mansfield, OH",  "p": "419-525-0000",  "u": "https://suburbanrvcenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "Suburban RV Center is a family-owned RV dealership at 1878 Ashland Rd. in Mansfield, established in 1964. It has assisted customers with sales, service, parts and accessories, carrying Rockwood and Cherokee travel trailers and fifth wheels and backing them with a service department and parts department.",  "g": [
    "rv dealer service",
    "parts"
-  ],  "base": "mansfield",  "areas": [],  "region": "North Central Ohio",  "spec": "RV sales & service",  "reg": "central-oh",  "pg": "/business/ohio/suburban-rv-center"
+  ],  "base": "mansfield",  "areas": [],  "region": "North Central Ohio",  "spec": "RV sales & service",  "reg": "central-oh"
  },
  {  "n": "Sparks Auto and RV",  "c": "Findlay, OH",  "p": "(419) 423-8322",  "u": "https://www.sparksarv.com/Automotive-Services/RV-Service",  "t": "center",  "e": false,  "r": false,  "d": "Sparks Auto and RV is a full RV service center at 16764 State Rt 12 East in Findlay, Ohio. It handles work from flat tires to complete engine and transmission replacement, including alignment and drivability issues, towing systems, generator repair, inverters, tank repair/replacement, hot water heaters, awnings, jacks, refrigerator repair and A/C repair. It also performs motorhome alignment, truck repair and trailer repair.",  "g": [
    "rv service center",
    "alignment",
    "generators",
    "tires"
-  ],  "base": "findlay",  "areas": [],  "region": "Northwest Ohio",  "spec": "RV & auto service",  "reg": "northwest-oh",  "pg": "/business/ohio/sparks-auto-and-rv"
+  ],  "base": "findlay",  "areas": [],  "region": "Northwest Ohio",  "spec": "RV & auto service",  "reg": "northwest-oh"
  },
  {  "n": "Bayshore RV Sales LLC",  "c": "Port Clinton, OH",  "p": "419-967-5847",  "u": "https://bayshorervsales.com/service",  "t": "center",  "e": false,  "r": false,  "d": "Bayshore RV Sales LLC is an RV dealership in Port Clinton, Ohio, with a service department that takes online appointment requests. The service department is equipped with current diagnostic and repair equipment and staffed by technicians delivering vehicle care for RV owners in the Port Clinton area.",  "g": [
    "rv dealer service"
-  ],  "base": "port clinton",  "areas": [],  "region": "Northwest Ohio",  "spec": "RV service",  "reg": "northwest-oh",  "pg": "/business/ohio/bayshore-rv-sales-llc"
+  ],  "base": "port clinton",  "areas": [],  "region": "Northwest Ohio",  "spec": "RV service",  "reg": "northwest-oh"
  },
  {  "n": "Cruising America RV Service Co.",  "c": "Celina, OH",  "p": "419-852-0791",  "u": "https://cruisingamericarvservices.com/",  "t": "both",  "e": false,  "r": false,  "d": "Cruising America RV Service Co. is a motor coach repair shop at 715 South Sugar Street in Celina, Ohio, in business since 2002. Work includes roof repair and replacement, residential refrigerator installs, AC work, electrical, plumbing and some chassis work, and the shop also does insurance work. It travels to local campgrounds for work and offers spaces to stay for full-timers.",  "g": [
    "rv service shop",
    "mobile rv repair",
    "roof",
    "refrigerator"
-  ],  "base": "celina",  "areas": [],  "region": "Northwest Ohio",  "spec": "RV repair & service",  "reg": "southwest-oh",  "pg": "/business/ohio/cruising-america-rv-service-co"
+  ],  "base": "celina",  "areas": [],  "region": "Northwest Ohio",  "spec": "RV repair & service",  "reg": "southwest-oh"
  },
  {  "n": "Longship RV",  "c": "Sandusky, OH",  "p": "(865) 304-2247",  "u": "https://longshiprv.com/areas-we-serve",  "t": "mobile",  "e": false,  "r": false,  "d": "Longship RV is a locally owned mobile RV repair business serving Ohio's Vacationland, prioritizing the greater Sandusky/Erie County area. Its certified technicians bring diagnostic tools and common replacement parts directly to the campsite or driveway, handling appliance fixes, hydronic system diagnostics, seasonal A/C tune-ups, slide-out maintenance and exterior/HVAC care suited to the Lake Erie shore climate.",  "g": [
    "mobile rv repair",
@@ -474,6 +474,6 @@ window.RV_LISTINGS_OH = [
    "sandusky",
    "port clinton",
    "marblehead"
-  ],  "region": "Erie County, OH",  "spec": "Mobile RV repair",  "reg": "northwest-oh",  "pg": "/business/ohio/longship-rv"
+  ],  "region": "Erie County, OH",  "spec": "Mobile RV repair",  "reg": "northwest-oh"
  }
 ];

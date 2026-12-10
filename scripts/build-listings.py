@@ -215,8 +215,17 @@ CLAIM_CARD = """      <div class="form-card  sp-34" id="claim">
 CLAIMS = ROOT / "_data" / "claims.json"
 
 
-# The one slug rule, shared with the profile pages' file names (listing_row.name_slug).
-claim_slug = _lr.name_slug
+def claim_slug(name):
+    """The name half of a listing key. MUST match slug() in workers/claim-form.js: a
+    mismatch does not raise, it quietly files an owner's correction under a key no
+    record carries, so the override silently never renders."""
+    s = str(name or "")
+    for a, b in (("&amp;", "&"), ("&#39;", "'"), ("&#x27;", "'"), ("&quot;", '"'),
+                 ("&lt;", "<"), ("&gt;", ">")):
+        s = s.replace(a, b)
+    s = s.lower().replace("&", " and ").replace("'", "").replace("\u2019", "")
+    s = re.sub(r"[^a-z0-9]+", "-", s)
+    return s.strip("-")
 
 
 def assert_claim_card_default(card):
@@ -504,7 +513,6 @@ def shard_text(data):
         if seen and data["state"] in MAP_STATES:
             r["seen"] = seen
         r.pop("_", None)
-        r["pg"] = _lr.profile_url(r, data["state"])
         rows.append(r)
     st = data["state"]
     body = json.dumps(rows, indent=1, ensure_ascii=False)

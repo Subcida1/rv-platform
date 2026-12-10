@@ -83,7 +83,6 @@ const PAGES = [
   'guides/index.html',
   'directory/index.html',
   'directory/oregon.html',
-  'business/washington/foundry-rv-service-and-storage.html',
 ];
 
 // THE DECLARATION. centre and left are ASSERTED; any is a deliberate "this one
@@ -164,7 +163,6 @@ const DECLARED = [
   // name. Same reasoning as div.t-filters (a scanned rail inside a page body), not the centred
   // picker rows. The gate caught it UNDECLARED on its own, which is the point: an undeclared
   // flex row is an alignment nobody decided.
-  { selector: 'div.biz-actions',                   align: 'left',   why: 'call and website buttons on a business profile page' },
   { selector: 'span.finder-region-tags',           align: 'left',   why: 'directory listing business-tag chips, left under the name (added 2026-12-05)' },
 ];
 

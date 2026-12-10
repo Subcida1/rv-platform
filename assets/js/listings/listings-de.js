@@ -4,7 +4,7 @@
 window.RV_LISTINGS_DE = [
  {  "n": "Papa's RV Service",  "c": "Saint Georges, DE",  "p": "302-834-3400",  "u": "https://papasrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Papa's RV Service is a one-man mobile RV service business that travels to the customer. It states it is dedicated to providing top-notch service for all RV needs and can get the RV fixed whether it is warranty work or not. It serves the top half of Delaware, northeastern Maryland and southern New Jersey. It is based at 1697 South Dupont Highway, Saint Georges, DE.",  "g": [
    "mobile tech"
-  ],  "base": "saint georges",  "areas": [],  "region": "Top Half of Delaware, North Eastern Maryland, and Southern New Jersey",  "spec": null,  "reg": "northern-de",  "pg": "/business/delaware/papas-rv-service"
+  ],  "base": "saint georges",  "areas": [],  "region": "Top Half of Delaware, North Eastern Maryland, and Southern New Jersey",  "spec": null,  "reg": "northern-de"
  },
  {  "n": "The RV Shop",  "c": "New Castle, DE",  "p": "(302) 656-5535",  "u": "https://thervshop.com/",  "t": "both",  "e": false,  "r": false,  "d": "The RV Shop is an RV repair center in New Castle, Delaware, in business more than 30 years, with a second facility opened in Laurel, DE in 2026. It offers both in-shop and mobile RV repair across Delaware, Pennsylvania, Maryland and New Jersey. Its services include A/C and appliance repair, awning and roof repair, electrical and plumbing work, generator service, suspension repair, collision and paint services and warranty repairs. It runs an 80,000-square-foot facility staffed by certified technicians.",  "g": [
    "service center",
@@ -13,16 +13,16 @@ window.RV_LISTINGS_DE = [
   ],  "base": "new castle",  "areas": [
    "new castle",
    "laurel"
-  ],  "region": null,  "spec": null,  "reg": "northern-de",  "pg": "/business/delaware/the-rv-shop"
+  ],  "region": null,  "spec": null,  "reg": "northern-de"
  },
  {  "n": "East Coast Campers & More",  "c": "Frankford, DE",  "p": "302-927-0541",  "u": "https://eastcoastcampers.com/service-parts/",  "t": "both",  "e": false,  "r": false,  "d": "East Coast Campers & More is an RV dealer with a service center and parts department in Frankford, Delaware, at the corner of Rt. 113 and Parker Road. Its service team repairs and restores RVs, campers and trailers and covers mechanical adjustments, electrical systems, plumbing, roof repair and slide-out troubleshooting. It runs three Mobile RV Medic service vehicles that come to the customer's location anywhere on the Eastern Shore. It states it has the largest RV parts inventory on the Eastern Shore.",  "g": [
    "service center",
    "mobile tech"
-  ],  "base": "frankford",  "areas": [],  "region": "the Eastern Shore",  "spec": null,  "reg": "southern-de",  "pg": "/business/delaware/east-coast-campers-and-more"
+  ],  "base": "frankford",  "areas": [],  "region": "the Eastern Shore",  "spec": null,  "reg": "southern-de"
  },
  {  "n": "Parkview RV Center",  "c": "Smyrna, DE",  "p": "800-433-1348",  "u": "https://www.parkviewrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Parkview RV Center is an RV dealer in Smyrna, Delaware, providing RV service since 1968. Its service department has 10 full-service bays, each staffed by a certified technician, and offers after-hours drop-off. Its technicians are factory-trained and certified to work on all makes and models, and it handles factory-certified warranty work, extended service contracts and insurance work. It has earned recognition awards from Winnebago and RVIA.",  "g": [
    "service center"
-  ],  "base": "smyrna",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-de",  "pg": "/business/delaware/parkview-rv-center"
+  ],  "base": "smyrna",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-de"
  },
  {  "n": "Delmarva RV Center",  "c": "Milford, DE",  "p": "302-212-4299",  "u": "https://www.delmarvarvcenter.com/rv-service-dover-de",  "t": "center",  "e": false,  "r": false,  "d": "Delmarva RV Center is an RV dealer service operation with two Delaware locations and a 12,000-square-foot service center. It provides RV service and repair near Dover with factory-trained technicians and advanced diagnostics. It handles preventive maintenance, appliance diagnostics and repair, plumbing and water systems, exterior sealant maintenance, walkaround inspections and insurance repairs and rebuilds. It services travel trailers, fifth wheels and motorhomes of any make or model.",  "g": [
    "service center"
@@ -30,13 +30,13 @@ window.RV_LISTINGS_DE = [
    "dover",
    "milford",
    "smyrna"
-  ],  "region": "Delaware, Maryland, and Pennsylvania",  "spec": null,  "reg": "southern-de",  "pg": "/business/delaware/delmarva-rv-center"
+  ],  "region": "Delaware, Maryland, and Pennsylvania",  "spec": null,  "reg": "southern-de"
  },
  {  "n": "Alexander RV Center",  "c": "Clayton, DE",  "p": "(302) 653-1234",  "u": "https://www.alexanderrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Family-owned RV dealership in Clayton, Delaware, offering RV sales, parts and service since 1995. The site describes a highly trained and experienced RV service team and lists RV Parts & Service hours at the Clayton location. Repair work is done at their shop and no mobile service is claimed.",  "g": [
    "RV repair",
    "RV service",
    "dealer service"
-  ],  "base": "clayton",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-de",  "pg": "/business/delaware/alexander-rv-center"
+  ],  "base": "clayton",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-de"
  },
  {  "n": "Double Deuces RV Roofing, Inc",  "c": "Newark, DE",  "p": "(302) 455-2937",  "u": "https://rvroof.com/locations/double-deuces-rv-roofing-newark/",  "t": "center",  "e": false,  "r": false,  "d": "RV roof repair and replacement shop in Newark, Delaware, using the FlexArmor polyurea roof system. Services listed include full RV roof replacement, leak detection and repair, camper roof sealant applications and preventative roof coatings. The page states the Newark location serves Wilmington, Middletown and northern Delaware.",  "g": [
    "RV repair",
@@ -44,14 +44,14 @@ window.RV_LISTINGS_DE = [
   ],  "base": "newark",  "areas": [
    "wilmington",
    "middletown"
-  ],  "region": null,  "spec": null,  "reg": "northern-de",  "pg": "/business/delaware/double-deuces-rv-roofing-inc"
+  ],  "region": null,  "spec": null,  "reg": "northern-de"
  },
  {  "n": "Forest River RV Delaware by Camping World",  "c": "Milford, DE",  "p": "(877) 351-8161",  "u": "https://rv.campingworld.com/dealer/forestriver-milford-delaware/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "RV dealership service department in Milford, Delaware, at 2210 Bay Road on Route 1. The service page states the shop provides complete service and repair for all RV types: diagnostics, repairs, routine maintenance and warranty work, including OEM and extended warranty coverage. RV performance and installation is listed as its own department at the location.",  "g": [
    "RV repair",
    "RV service",
    "dealer service",
    "warranty work"
-  ],  "base": "milford",  "areas": [],  "region": null,  "spec": null,  "reg": "southern-de",  "pg": "/business/delaware/forest-river-rv-delaware-by-camping-world"
+  ],  "base": "milford",  "areas": [],  "region": null,  "spec": null,  "reg": "southern-de"
  },
  {  "n": "Boyd's Welding, Inc.",  "c": "Camden, DE",  "p": "(302) 697-9000",  "u": "http://www.boydswelding.com/mobile/trailer-hitches-for-sale.html",  "t": "center",  "e": false,  "r": false,  "d": "Boyd's Welding, Inc. is a welding and fabrication shop in Camden, Delaware, in business since 1973. Alongside crane service, trailer hitches and residential excavating it performs trailer repairs on utility, construction and RV trailers and handles trailer wiring. It stocks more than 300 trailer hitches and installs tow bars, fifth wheels and goosenecks. It lists Camden, Dover, Milford, Georgetown, Middletown, Seaford, Rehoboth and Smyrna among the areas it serves.",  "g": [
    "trailer repair",
@@ -66,7 +66,7 @@ window.RV_LISTINGS_DE = [
    "seaford",
    "rehoboth",
    "smyrna"
-  ],  "region": null,  "spec": null,  "reg": "northern-de",  "pg": "/business/delaware/boyds-welding-inc"
+  ],  "region": null,  "spec": null,  "reg": "northern-de"
  },
  {  "n": "Hidden Hitch and Trailer Parts Inc",  "c": "Bear, DE",  "p": "(302) 834-6700",  "u": "https://hitchandtrailerpartsbear.com/",  "t": "center",  "e": false,  "r": false,  "d": "Hidden Hitch and Trailer Parts Inc is a trailer hitch and trailer parts business in Bear, Delaware, in business more than 45 years. The site lists trailer repair, trailer hydraulic and electric brake installations and repairs, electric brake controller installations and vehicle and trailer wiring among its services. It states it serves a 100-mile area in Castle County and names Newark, Glasgow, Wilmington, New Castle, Townsend, Middletown, Hockessin and Smyrna among the areas it serves.",  "g": [
    "trailer repair",
@@ -81,6 +81,6 @@ window.RV_LISTINGS_DE = [
    "middletown",
    "hockessin",
    "smyrna"
-  ],  "region": null,  "spec": null,  "reg": "northern-de",  "pg": "/business/delaware/hidden-hitch-and-trailer-parts-inc"
+  ],  "region": null,  "spec": null,  "reg": "northern-de"
  }
 ];

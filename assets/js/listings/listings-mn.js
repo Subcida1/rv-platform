@@ -22,7 +22,7 @@ window.RV_LISTINGS_MN = [
    "central-mn",
    "north-mn",
    "lakes-mn"
-  ],  "pg": "/business/minnesota/ry-the-rv-guy"
+  ]
  },
  {  "n": "Markham RV Services",  "c": "Forest Lake, MN",  "p": "651-416-0965",  "u": "https://markhamrvservices.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Veteran-owned, family-operated mobile RV repair business offering repairs, maintenance and diagnostics that come to the customer. Service area covers the Scandia area including Forest Lake, Stillwater and Blaine. Winter months are spent in Texas, so Minnesota availability runs roughly June into October.",  "g": [
    "mobile",
@@ -41,7 +41,7 @@ window.RV_LISTINGS_MN = [
    "stillwater",
    "white bear lake",
    "blaine"
-  ],  "region": null,  "spec": "Seasonal: 6/8 - 10/15 Scandia, MN",  "reg": "twin-cities-mn",  "pg": "/business/minnesota/markham-rv-services"
+  ],  "region": null,  "spec": "Seasonal: 6/8 - 10/15 Scandia, MN",  "reg": "twin-cities-mn"
  },
  {  "n": "AdventureLund Total RV",  "c": "lakes country of Minnesota",  "p": "701-610-1499",  "u": "https://www.adventurelundtotalrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RVTI-certified mobile RV repair business serving the lakes country of Minnesota, North and South Dakota. The technician travels to the customer for maintenance, appliance repair, inspections and winterization. Veteran owned family operation.",  "g": [
    "mobile",
@@ -49,7 +49,7 @@ window.RV_LISTINGS_MN = [
    "appliance repair",
    "inspections",
    "winterization"
-  ],  "base": null,  "areas": [],  "region": "lakes country of Minnesota",  "spec": null,  "reg": "lakes-mn",  "pg": "/business/minnesota/adventurelund-total-rv"
+  ],  "base": null,  "areas": [],  "region": "lakes country of Minnesota",  "spec": null,  "reg": "lakes-mn"
  },
  {  "n": "Manson RV Service",  "c": "Warsaw, MN",  "p": "507-838-8994",  "u": "https://mansonrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Family-run mobile RV repair business based in Warsaw, MN, owned by a husband-and-wife team. Services permanent and seasonal campers, 5th wheels, travel trailers, park models, motor homes and more on site. Mobile service area is a 100 mile radius around Warsaw.",  "g": [
    "mobile",
@@ -61,7 +61,7 @@ window.RV_LISTINGS_MN = [
    "heating",
    "cooling",
    "winterization"
-  ],  "base": "warsaw",  "areas": [],  "region": null,  "spec": "100 mile radius around Warsaw, MN",  "reg": "lakes-mn",  "pg": "/business/minnesota/manson-rv-service"
+  ],  "base": "warsaw",  "areas": [],  "region": null,  "spec": "100 mile radius around Warsaw, MN",  "reg": "lakes-mn"
  },
  {  "n": "Happy Camper Mobile RV Service",  "c": "Ham Lake, MN",  "p": "(763) 329-7252",  "u": "https://www.happycamperonsiterepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV, trailer and camper repair business based in Ham Lake, MN. Offers maintenance, installations, solar work and transport for RVs and campers, with a 90-day labor warranty. BBB-accredited and Victron Installer Certified.",  "g": [
    "mobile",
@@ -70,7 +70,7 @@ window.RV_LISTINGS_MN = [
    "solar"
   ],  "base": "ham lake",  "areas": [
    "circle pines"
-  ],  "region": null,  "spec": null,  "reg": "twin-cities-mn",  "pg": "/business/minnesota/happy-camper-mobile-rv-service"
+  ],  "region": null,  "spec": null,  "reg": "twin-cities-mn"
  },
  {  "n": "True MN Handyman",  "c": "Statewide",  "p": "(763) 567-2699",  "u": "https://truemnhandyman.com/services",  "t": "mobile",  "e": false,  "r": false,  "d": "On-site mobile RV and camper service providing bumper-to-bumper repair and maintenance across Minnesota. Handles inspections, extended warranty and insurance repairs, winterization, water damage repair and roof reseal. Works on travel trailers, fifth wheels, toy haulers, park models, motorhomes, pop-ups and truck campers.",  "g": [
    "mobile",
@@ -85,7 +85,7 @@ window.RV_LISTINGS_MN = [
    "central-mn",
    "north-mn",
    "lakes-mn"
-  ],  "pg": "/business/minnesota/true-mn-handyman"
+  ]
  },
  {  "n": "Hilltop Camper & RV",  "c": "Alexandria, MN",  "p": "320-763-7701",  "u": "https://www.hilltopcamper.com/rv-service/rv-service",  "t": "both",  "e": false,  "r": false,  "d": "Family-owned RV dealership providing RV repair, maintenance, diagnostics and warranty support across Alexandria, Brainerd, Rochester and Twin Cities locations. Certified technicians handle water systems, electrical, propane, appliances, solar and structural components. Mobile RV service is offered from select locations including Alexandria and Brainerd.",  "g": [
    "center",
@@ -100,7 +100,7 @@ window.RV_LISTINGS_MN = [
    "brainerd",
    "oronoco",
    "fridley"
-  ],  "region": null,  "spec": null,  "reg": "lakes-mn",  "pg": "/business/minnesota/hilltop-camper-and-rv"
+  ],  "region": null,  "spec": null,  "reg": "lakes-mn"
  },
  {  "n": "Bullyan RV Center",  "c": "Duluth, MN",  "p": "(218) 729-9111",  "u": "https://www.bullyanrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Family-owned RV dealership with a 24-bay service center in Duluth serving northern Minnesota. Performs seasonal maintenance, appliance and systems repair, roof and seal work, plumbing and electrical, tire, brake and suspension service, and body and collision repair. Authorized warranty center for several RV brands and welcomes walk-ins for estimates.",  "g": [
    "center",
@@ -110,7 +110,7 @@ window.RV_LISTINGS_MN = [
    "appliances",
    "maintenance",
    "warranty"
-  ],  "base": "duluth",  "areas": [],  "region": null,  "spec": null,  "reg": "north-mn",  "pg": "/business/minnesota/bullyan-rv-center"
+  ],  "base": "duluth",  "areas": [],  "region": null,  "spec": null,  "reg": "north-mn"
  },
  {  "n": "Lazydays RV of Minneapolis",  "c": "Ramsey, MN",  "p": "763-421-2505",  "u": "https://www.lazydays.com/minnesota/ramsey/rv-service",  "t": "center",  "e": false,  "r": true,  "d": "RV dealership service center in Ramsey offering maintenance, complex repairs, body work, glass replacement and motorhome repairs. Provides chassis repair including motorhome engine and related systems, drive shaft, rear-end differential, brakes and suspension. Authorized for collision repair with several major insurance carriers.",  "g": [
    "center",
@@ -121,7 +121,7 @@ window.RV_LISTINGS_MN = [
    "collision",
    "roof",
    "maintenance"
-  ],  "base": "ramsey",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn",  "pg": "/business/minnesota/lazydays-rv-of-minneapolis"
+  ],  "base": "ramsey",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn"
  },
  {  "n": "Markquart RV - Ramsey",  "c": "Ramsey, MN",  "p": "(763) 712-1393",  "u": "https://www.markquartrvramsey.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "RV dealership service department in Ramsey that performs RV service and repairs, including warranty work. Emphasizes fitting customer work into the schedule quickly rather than booking months out. Scheduling is online or by phone.",  "g": [
    "center",
@@ -130,14 +130,14 @@ window.RV_LISTINGS_MN = [
    "maintenance"
   ],  "base": "ramsey",  "areas": [
    "ham lake"
-  ],  "region": null,  "spec": null,  "reg": "twin-cities-mn",  "pg": "/business/minnesota/markquart-rv-ramsey"
+  ],  "region": null,  "spec": null,  "reg": "twin-cities-mn"
  },
  {  "n": "Wold's RV Sales",  "c": "Detroit Lakes, MN",  "p": "218-847-5471",  "u": "https://www.woldsrvsales.com/rv-service",  "t": "both",  "e": false,  "r": false,  "d": "RV dealership service department in Detroit Lakes that services and repairs all brands, makes and models. Work is performed either in their shop or on the customer's site. Service is scheduled by phone or email.",  "g": [
    "center",
    "mobile",
    "repairs",
    "maintenance"
-  ],  "base": "detroit lakes",  "areas": [],  "region": null,  "spec": null,  "reg": "lakes-mn",  "pg": "/business/minnesota/wolds-rv-sales"
+  ],  "base": "detroit lakes",  "areas": [],  "region": null,  "spec": null,  "reg": "lakes-mn"
  },
  {  "n": "PleasureLand RV",  "c": "Brainerd, MN",  "p": "1-800-862-8603",  "u": "https://www.pleasurelandrv.com/rv-parts-and-service",  "t": "both",  "e": false,  "r": false,  "d": "RV dealership service operation with a large service facility, 32 service bays and 30 technicians across Minnesota locations including Brainerd, St. Cloud, Bemidji and Ramsey. Offers maintenance, warranty and repair work, electrical and appliance servicing and a complete body shop. Mobile off-site service is also provided by appointment.",  "g": [
    "center",
@@ -151,7 +151,7 @@ window.RV_LISTINGS_MN = [
    "saint cloud",
    "bemidji",
    "ramsey"
-  ],  "region": null,  "spec": null,  "reg": "north-mn",  "pg": "/business/minnesota/pleasureland-rv"
+  ],  "region": null,  "spec": null,  "reg": "north-mn"
  },
  {  "n": "Kunes RV Mobile Service",  "c": "La Crescent, MN",  "p": "507-209-2810",  "u": "https://kunesrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV service serving La Crescent and the Mississippi River Valley area. Handles awning and slide topper repairs, slide-out maintenance, roof and exterior repairs, plumbing, electrical systems and appliance repairs. Technicians come to the customer's campsite, residence or roadside.",  "g": [
    "mobile",
@@ -161,7 +161,7 @@ window.RV_LISTINGS_MN = [
    "plumbing",
    "electrical",
    "appliances"
-  ],  "base": "la crescent",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-mn",  "pg": "/business/minnesota/kunes-rv-mobile-service"
+  ],  "base": "la crescent",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-mn"
  },
  {  "n": "All Campers",  "c": "St. Cloud, MN",  "p": "(320) 443-0163",  "u": "https://allcamper.com/rv-body-repair-in-st-cloud-mn/",  "t": "both",  "e": false,  "r": false,  "d": "RV dealer and repair business in St. Cloud providing RV body repair for campers and motorhomes, including collision damage, fiberglass, sidewall, roof and water damage repair. Also offers in-store and mobile RV service, plus customization. Serves Central Minnesota towns including St. Cloud, Waite Park, Sartell and Alexandria.",  "g": [
    "center",
@@ -188,7 +188,7 @@ window.RV_LISTINGS_MN = [
    "buffalo",
    "rice",
    "foley"
-  ],  "region": null,  "spec": null,  "reg": "central-mn",  "pg": "/business/minnesota/all-campers"
+  ],  "region": null,  "spec": null,  "reg": "central-mn"
  },
  {  "n": "RV Solutions",  "c": "Alexandria, MN",  "p": "(320) 760-1201",  "u": "https://www.rvsolutionsmn.com/services",  "t": "mobile",  "e": false,  "r": false,  "d": "Locally owned mobile RV service based in Alexandria with over 20 years of industry experience. Handles service and maintenance, plumbing and electrical, slide-outs and roofs, furnace and A/C, appliances and warranty work. Comes to the customer rather than requiring a dealership visit.",  "g": [
    "mobile",
@@ -199,7 +199,7 @@ window.RV_LISTINGS_MN = [
    "roof",
    "appliances",
    "warranty"
-  ],  "base": "alexandria",  "areas": [],  "region": null,  "spec": null,  "reg": "lakes-mn",  "pg": "/business/minnesota/rv-solutions"
+  ],  "base": "alexandria",  "areas": [],  "region": null,  "spec": null,  "reg": "lakes-mn"
  },
  {  "n": "Shoreline RV",  "c": "Alexandria, MN",  "p": "(320) 634-6167",  "u": "https://www.shorelinerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV service and repair business in Alexandria with 20+ years of technician experience, serving the lakes area and Central Minnesota. Handles electrical, plumbing, appliance repair, propane, insurance estimates and structural damage. RV roof repair is offered under the MN RV Roofing specialty.",  "g": [
    "mobile",
@@ -209,7 +209,7 @@ window.RV_LISTINGS_MN = [
    "propane",
    "roof",
    "structural"
-  ],  "base": "alexandria",  "areas": [],  "region": null,  "spec": "Winterizing limited to 20 miles from Alexandria",  "reg": "lakes-mn",  "pg": "/business/minnesota/shoreline-rv"
+  ],  "base": "alexandria",  "areas": [],  "region": null,  "spec": "Winterizing limited to 20 miles from Alexandria",  "reg": "lakes-mn"
  },
  {  "n": "RV Roof Renewal",  "c": "Statewide",  "p": "(612) 516-5130",  "u": "https://rvroofrenewal.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Statewide mobile RV roofing contractor that repairs, reseals and replaces RV roofs at the customer's home, storage lot or campground. Uses commercial-grade TPO, EPDM and silicone systems with up to a 20-year warranty. Serves motorhomes, travel trailers, fifth wheels, toy haulers, campers and fish houses.",  "g": [
    "mobile",
@@ -221,7 +221,7 @@ window.RV_LISTINGS_MN = [
    "central-mn",
    "north-mn",
    "lakes-mn"
-  ],  "pg": "/business/minnesota/rv-roof-renewal"
+  ]
  },
  {  "n": "Owatonna RV Services",  "c": "Owatonna, MN",  "p": "507-451-4479",  "u": "https://owatonnarvservices.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV service shop in Owatonna owned and operated by the same family since 1986. Services most motorhomes, 5th wheels and travel trailers and welcomes insurance work, all done on site in their shop. Also runs a fully stocked retail store of RV parts, appliances and accessories.",  "g": [
    "center",
@@ -244,7 +244,7 @@ window.RV_LISTINGS_MN = [
    "ellendale",
    "clarks grove",
    "blooming prairie"
-  ],  "region": null,  "spec": "Sorry, we do not service motorhome engines, chassis, and generators, or install 5th wheel hitches.",  "reg": "southeast-mn",  "pg": "/business/minnesota/owatonna-rv-services"
+  ],  "region": null,  "spec": "Sorry, we do not service motorhome engines, chassis, and generators, or install 5th wheel hitches.",  "reg": "southeast-mn"
  },
  {  "n": "Supreme RV Repair",  "c": "Farmington, MN",  "p": "651-560-6305",  "u": "https://www.supremervrepairmn.com/",  "t": "center",  "e": false,  "r": false,  "d": "Full-service RV repair shop in Farmington offering full RV maintenance and repair, interior and exterior customization, winterizing and storage. Provides diagnostic, maintenance and repair services including insurance claim repairs. By appointment only.",  "g": [
    "center",
@@ -252,7 +252,7 @@ window.RV_LISTINGS_MN = [
    "repairs",
    "customization",
    "winterization"
-  ],  "base": "farmington",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn",  "pg": "/business/minnesota/supreme-rv-repair"
+  ],  "base": "farmington",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn"
  },
  {  "n": "RV Repair MN",  "c": "Belle Plaine, MN",  "p": "952-261-2088",  "u": "https://rvrepairmn.com/",  "t": "center",  "e": false,  "r": false,  "d": "Independently owned RV repair shop in Belle Plaine founded in 2023. Handles general RV repairs for all makes and models including electrical, plumbing, heating and air conditioning, roof maintenance and full roof replacement, slide-out and leveling repair and body work. Also specializes in water damage restoration.",  "g": [
    "center",
@@ -263,7 +263,7 @@ window.RV_LISTINGS_MN = [
    "slide out",
    "body",
    "water damage"
-  ],  "base": "belle plaine",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn",  "pg": "/business/minnesota/rv-repair-mn"
+  ],  "base": "belle plaine",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn"
  },
  {  "n": "RV Repair & Renovation",  "c": "Medford, MN",  "p": "(507) 475-1574",  "u": "https://www.rvrepairrenovation.com/",  "t": "center",  "e": false,  "r": false,  "d": "Specialty RV repair and renovation business in Medford serving Southern Minnesota and the Midwest since 2018. Focuses on water intrusion repair, structural restoration, and flooring and interior rebuilds for Class A motorhomes, motorcoaches and institutional fleet vehicles.",  "g": [
    "center",
@@ -271,19 +271,19 @@ window.RV_LISTINGS_MN = [
    "water damage",
    "flooring",
    "interior rebuild"
-  ],  "base": "medford",  "areas": [],  "region": null,  "spec": "Focuses on Class A motorhomes, motorcoaches and institutional fleet vehicles",  "reg": "twin-cities-mn",  "pg": "/business/minnesota/rv-repair-and-renovation"
+  ],  "base": "medford",  "areas": [],  "region": null,  "spec": "Focuses on Class A motorhomes, motorcoaches and institutional fleet vehicles",  "reg": "twin-cities-mn"
  },
  {  "n": "Busy B’s Mobile RV Services LLC",  "c": "Rochester, MN",  "p": "507-701-9277",  "u": "https://www.busybsmobilervservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Fully mobile RV maintenance and repair business based in Rochester. Brings its services directly to the customer across southeast, south central and central Minnesota. Work includes freezer repair, AC service and tank reattachment according to customer reviews.",  "g": [
    "mobile",
    "maintenance",
    "repairs"
-  ],  "base": "rochester",  "areas": [],  "region": "southeast, south central and central Minnesota",  "spec": null,  "reg": "southeast-mn",  "pg": "/business/minnesota/busy-bs-mobile-rv-services-llc"
+  ],  "base": "rochester",  "areas": [],  "region": "southeast, south central and central Minnesota",  "spec": null,  "reg": "southeast-mn"
  },
  {  "n": "Boondockers RV Service",  "c": "East Bethel, MN",  "p": "(763) 464-2425",  "u": "https://www.boondockersrvservice.com/contact",  "t": "center",  "e": false,  "r": false,  "d": "RV service business located about 30 minutes north of the Twin Cities. Described as offering affordable professional RV service. Contact is by call or text.",  "g": [
    "center",
    "repairs",
    "maintenance"
-  ],  "base": "east bethel",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn",  "pg": "/business/minnesota/boondockers-rv-service"
+  ],  "base": "east bethel",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn"
  },
  {  "n": "Midwest RV Repair",  "c": "Rochester, MN",  "p": "(507) 990-9594",  "u": "https://midwestrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair business that travels to the customer in Rochester, Stewartville, Grand Meadow and the surrounding area. Handles appliance damage, water heater and electrical issues and other RV repairs and maintenance. Technicians are certified by the RV Technician Association of America.",  "g": [
    "mobile",
@@ -295,7 +295,7 @@ window.RV_LISTINGS_MN = [
    "rochester",
    "stewartville",
    "grand meadow"
-  ],  "region": null,  "spec": null,  "reg": "southeast-mn",  "pg": "/business/minnesota/midwest-rv-repair"
+  ],  "region": null,  "spec": null,  "reg": "southeast-mn"
  },
  {  "n": "4 Seasons Mobile RV Service and Repair LLC",  "c": "Rochester, MN",  "p": "(910) 650-1922",  "u": "https://fourseasonsrvrepair.wixsite.com/home",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV service and repair business based in Rochester. Handles air conditioners, furnaces, water heaters, refrigerators, plumbing, electrical, slide-outs, awnings, converter replacement, solar installation and winterization. Available 7 days a week.",  "g": [
    "mobile",
@@ -305,7 +305,7 @@ window.RV_LISTINGS_MN = [
    "slide out",
    "solar",
    "winterization"
-  ],  "base": "rochester",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-mn",  "pg": "/business/minnesota/4-seasons-mobile-rv-service-and-repair-llc"
+  ],  "base": "rochester",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-mn"
  },
  {  "n": "Southside Tire & Auto, LLC",  "c": "Grand Rapids, MN",  "p": "218-326-0363",  "u": "https://www.southsidetireandauto.com/",  "t": "center",  "e": false,  "r": true,  "d": "Auto and tire service business in Grand Rapids whose RV service department specializes in chassis work for motorhomes and fifth wheels. Offers drivetrain, engine and transmission diagnosis and repair, brakes, suspension, exhaust and electrical work, plus complete interior and exterior RV repair. The facility can accommodate large motor homes and fifth wheels.",  "g": [
    "center",
@@ -316,7 +316,7 @@ window.RV_LISTINGS_MN = [
    "brakes",
    "suspension",
    "repairs"
-  ],  "base": "grand rapids",  "areas": [],  "region": null,  "spec": null,  "reg": "north-mn",  "pg": "/business/minnesota/southside-tire-and-auto-llc"
+  ],  "base": "grand rapids",  "areas": [],  "region": null,  "spec": null,  "reg": "north-mn"
  },
  {  "n": "Jerry's Transmission Service, Inc",  "c": "Lester Prairie, MN",  "p": "(320) 395-2529",  "u": "https://www.jerrystransmissions.com/index.php/services/rv-service-repairs",  "t": "center",  "e": false,  "r": true,  "d": "Transmission and auto service shop in Lester Prairie that repairs and maintains RVs and motorhomes. Services brake systems, engines, transmissions, tires, suspensions, pumps and electronics on all RVs, gas or diesel, and provides engine diagnostics and inspections. Heavy-duty RV service includes clutch, suspension, pump, valve and piston work and diesel engine repair.",  "g": [
    "center",
@@ -326,7 +326,7 @@ window.RV_LISTINGS_MN = [
    "brakes",
    "suspension",
    "diesel"
-  ],  "base": "lester prairie",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn",  "pg": "/business/minnesota/jerrys-transmission-service-inc"
+  ],  "base": "lester prairie",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn"
  },
  {  "n": "Keck's Repair Inc",  "c": "Owatonna, MN",  "p": "(507) 455-2679",  "u": "https://www.kecksrepair.com/services/rv-service-in-owatonna-mn",  "t": "center",  "e": false,  "r": true,  "d": "Family-owned auto repair shop in Owatonna that also services RVs. ASE Master Certified technicians handle brake repair, suspension and alignments, engine and drivetrain repairs, cooling systems, electrical diagnostics, A/C and RV tires. An AAA Approved Auto Repair facility.",  "g": [
    "center",
@@ -335,7 +335,7 @@ window.RV_LISTINGS_MN = [
    "brakes",
    "suspension",
    "electrical"
-  ],  "base": "owatonna",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-mn",  "pg": "/business/minnesota/kecks-repair-inc"
+  ],  "base": "owatonna",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-mn"
  },
  {  "n": "Kremer Services",  "c": "Inver Grove Heights, MN",  "p": "651 - 455 - 1604",  "u": "https://kremerservices.net/contact/",  "t": "center",  "e": false,  "r": true,  "d": "Five-generation auto and truck repair business in Inver Grove Heights with a shop purpose-built for RVs. Offers engine diagnostics and repair on gas and diesel motorhomes, air ride and leaf spring suspensions, front and rear alignments, wheel bearing service, brakes, exhaust and steering. Also does collision repair, frame straightening and painting.",  "g": [
    "center",
@@ -345,7 +345,7 @@ window.RV_LISTINGS_MN = [
    "suspension",
    "collision",
    "frame"
-  ],  "base": "inver grove heights",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn",  "pg": "/business/minnesota/kremer-services"
+  ],  "base": "inver grove heights",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn"
  },
  {  "n": "Kullot, Trailer Parts & Service LLC",  "c": "Rochester, MN",  "p": "507-252-9373",  "u": "https://www.kullottrailer.com/",  "t": "center",  "e": false,  "r": false,  "d": "Trailer parts and service business in Rochester serving Southern Minnesota, handling RV and trailer parts, accessories and repair. Performs emergency trailer service and regular maintenance with trained truck and trailer technicians and offers onsite service if required. Known locally for axle, bearing and brake work on campers.",  "g": [
    "center",
@@ -354,20 +354,20 @@ window.RV_LISTINGS_MN = [
    "axle",
    "brakes",
    "maintenance"
-  ],  "base": "rochester",  "areas": [],  "region": null,  "spec": "Trailer parts and service; specializes in axle and undercarriage work",  "reg": "southeast-mn",  "pg": "/business/minnesota/kullot-trailer-parts-and-service-llc"
+  ],  "base": "rochester",  "areas": [],  "region": null,  "spec": "Trailer parts and service; specializes in axle and undercarriage work",  "reg": "southeast-mn"
  },
  {  "n": "Upright RV LLC",  "c": "Pine River, MN",  "p": "320-630-7470",  "u": "https://www.uprightrvllc.com/contact",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV professional based in Pine River offering NRVIA certified inspections and RVTAA registered maintenance and repair. Provides mobile technical support and works with most roadside and warranty companies. Also offers fluid analysis services.",  "g": [
    "mobile",
    "inspections",
    "repairs",
    "maintenance"
-  ],  "base": "pine river",  "areas": [],  "region": null,  "spec": null,  "reg": "north-mn",  "pg": "/business/minnesota/upright-rv-llc"
+  ],  "base": "pine river",  "areas": [],  "region": null,  "spec": null,  "reg": "north-mn"
  },
  {  "n": "Campsite RV Repair",  "c": "Princeton, MN",  "p": "763-245-6570",  "u": "https://brand.site/campsitervrepair/contact",  "t": "center",  "e": false,  "r": false,  "d": "RV repair business based out of Princeton, MN. Provides repair services for recreational vehicles, including regular maintenance check-ups and quick solutions for unexpected on-road issues, using high-quality parts.",  "g": [
    "center",
    "repairs",
    "maintenance"
-  ],  "base": "princeton",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn",  "pg": "/business/minnesota/campsite-rv-repair"
+  ],  "base": "princeton",  "areas": [],  "region": null,  "spec": null,  "reg": "twin-cities-mn"
  },
  {  "n": "Expert Truck and RV Service",  "c": "Oronoco, MN",  "p": "507-367-2333",  "u": "https://www.experttruckandrv.com/",  "t": "center",  "e": false,  "r": true,  "d": "RV service business located at Buy RV Sell RV in Oronoco offering full RV service and repair inside and out. Provides RV chassis repair and service, full preventative maintenance, travel trailer and fifth wheel service, RV appliances and systems, and certified Onan generator repair. Also installs flat towing setups.",  "g": [
    "center",
@@ -376,18 +376,18 @@ window.RV_LISTINGS_MN = [
    "generator",
    "maintenance",
    "appliances"
-  ],  "base": "oronoco",  "areas": [],  "region": null,  "spec": null,  "reg": "central-mn",  "pg": "/business/minnesota/expert-truck-and-rv-service"
+  ],  "base": "oronoco",  "areas": [],  "region": null,  "spec": null,  "reg": "central-mn"
  },
  {  "n": "Riverside Mobile RV",  "c": "Duluth, MN",  "p": "(218) 221-1055",  "u": "https://www.riversidemobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV maintenance and repair business owned and operated out of Duluth. The owner is a certified RV technician from the National RV Training Academy. Charges an on-site trip fee and an hourly shop rate for work at the customer's location.",  "g": [
    "mobile",
    "repairs",
    "maintenance"
-  ],  "base": "duluth",  "areas": [],  "region": null,  "spec": null,  "reg": "north-mn",  "pg": "/business/minnesota/riverside-mobile-rv"
+  ],  "base": "duluth",  "areas": [],  "region": null,  "spec": null,  "reg": "north-mn"
  },
  {  "n": "Suite Wheels RV Inspections & Services",  "c": "Twin Cities Metro Area, MN",  "p": "(612) 968-2698",  "u": "https://www.suitewheelsrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Fully mobile RV repair and inspection business established in 2021 serving the Twin Cities Metro Area and beyond. Provides RV repairs and inspections and also services food trucks, mobile labs, ice houses and horse trailers. Booking is by phone, text or email.",  "g": [
    "mobile",
    "repairs",
    "inspections"
-  ],  "base": null,  "areas": [],  "region": "Twin Cities Metro Area",  "spec": null,  "reg": "twin-cities-mn",  "pg": "/business/minnesota/suite-wheels-rv-inspections-and-services"
+  ],  "base": null,  "areas": [],  "region": "Twin Cities Metro Area",  "spec": null,  "reg": "twin-cities-mn"
  }
 ];

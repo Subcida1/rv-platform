@@ -204,9 +204,6 @@ def main():
                 continue
             if str(rel) in EXEMPT:
                 continue
-            # unclaimed business profiles are noindex by design (_todo/BUSINESS-PROFILE-PAGES.md)
-            if rel.parts[0] == "business" and 'content="noindex' in p.read_text(encoding="utf-8"):
-                continue
             rels.append(rel)
         if not rels:
             print("no built pages found under %s -- refusing to report success on an empty list" % ROOT)

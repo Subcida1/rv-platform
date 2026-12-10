@@ -96,11 +96,6 @@
     if (areas(x)) li.appendChild(el('p', 'dm-areas', areas(x)));
     li.appendChild(el('p', 'dm-desc', x.d));
     var acts = el('p', 'dm-acts');
-    if (x.pg) {
-      var profile = el('a', 'btn btn-secondary btn-sm', 'Profile');
-      profile.href = x.pg;
-      acts.appendChild(profile);
-    }
     if (x.p) {
       var call = el('a', 'btn btn-primary btn-sm', 'Call ' + x.p);
       call.href = 'tel:' + String(x.p).replace(/[^0-9+]/g, '');

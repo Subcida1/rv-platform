@@ -12,77 +12,77 @@ window.RV_LISTINGS_VT = [
    "white river jct",
    "claremont",
    "lebanon"
-  ],  "region": "Vermont, NH & MA",  "spec": "Currently serving New Braunfels, Texas until March 31st",  "reg": "central-vt",  "pg": "/business/vermont/rv-tech-adventures"
+  ],  "region": "Vermont, NH & MA",  "spec": "Currently serving New Braunfels, Texas until March 31st",  "reg": "central-vt"
  },
  {  "n": "Better Call Paul RV Repair",  "c": "Irasburg, VT",  "p": "802-487-7046",  "u": "https://bettercallpaulrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Better Call Paul RV Repair is a mobile RV repair business run by Paul and Korena Poirier, former campground owners, serving a 50 mile radius around Irasburg, Vermont. Paul is a certified RV Technician and a Master Plumber in the State of Vermont. It specializes in onsite RV repairs, including roofing repair and sealing, water heaters, refrigerators, air conditioning and furnace repairs, electrical issues, awning replacement and repair, deep cleaning of black and gray water tanks, and plumbing repair. It is NRVTA certified and fully insured and will perform warranty repairs for RV dealers.",  "g": [
    "mobile tech"
-  ],  "base": "irasburg",  "areas": [],  "region": "50 mile radius around Irasburg, Vermont",  "spec": null,  "reg": "northern-vt",  "pg": "/business/vermont/better-call-paul-rv-repair"
+  ],  "base": "irasburg",  "areas": [],  "region": "50 mile radius around Irasburg, Vermont",  "spec": null,  "reg": "northern-vt"
  },
  {  "n": "Vermont Road and Home",  "c": "Chittenden, Grand Isle and Franklin counties, VT",  "p": "(802)-578-4595",  "u": "https://www.vtroadandhome.com/",  "t": "both",  "e": false,  "r": false,  "d": "Vermont Road and Home is a mobile RV maintenance and repair service serving Chittenden, Grand Isle and Franklin counties, Vermont, with a heated workshop for year-round work. It is fully insured and Master Certified by RVDA and RVIA and is a factory authorized service center for major appliances and accessories, including warranty repair. Owner Peter Juenker has repaired RVs for over 30 years and was one of the first RV Master Certified Technicians in New England. Repairs cover refrigerators, furnaces, air conditioners, solar and electrical systems, plumbing, structural, fiberglass, sheet metal, leveling systems, hydraulics, slide outs and roof seal maintenance.",  "g": [
    "mobile tech",
    "service center"
-  ],  "base": null,  "areas": [],  "region": "Chittenden, Grand Isle and Franklin counties",  "spec": null,  "reg": "northern-vt",  "pg": "/business/vermont/vermont-road-and-home"
+  ],  "base": null,  "areas": [],  "region": "Chittenden, Grand Isle and Franklin counties",  "spec": null,  "reg": "northern-vt"
  },
  {  "n": "Jims RV Service",  "c": "Northern Vermont and New Hampshire, VT",  "p": "802-535-5683",  "u": "http://jimsrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Jim's RV Service is a mobile RV repair business serving Northern Vermont and New Hampshire. It provides onsite service for all makes and models, with complete RV repair top to bottom, awning repair and replacement, and RV appliance repair and replacement, along with spring and winter prep programs. It also sells RV parts through an online catalog.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Northern Vermont and New Hampshire",  "spec": null,  "reg": "northern-vt",  "pg": "/business/vermont/jims-rv-service"
+  ],  "base": null,  "areas": [],  "region": "Northern Vermont and New Hampshire",  "spec": null,  "reg": "northern-vt"
  },
  {  "n": "Danny's RV Service & Inspection, LLC",  "c": "White River Junction, VT",  "p": "802-505-7272",  "u": "https://www.dannysrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Danny's RV Service & Inspection, LLC is a fully insured mobile and garage RV service company serving the extended White River Junction and Upper Valley, Vermont area. It provides repairs, preventive maintenance, pre-purchase inspections and new owner orientations. Its technician holds certifications from both the RVTAA and NRVIA. Its services list includes RV orientation, water pressure and leaks, appliances, preventive maintenance and tank cleaning.",  "g": [
    "mobile tech"
-  ],  "base": "white river junction",  "areas": [],  "region": "White River Junction / Upper Valley, Vermont",  "spec": null,  "reg": "central-vt",  "pg": "/business/vermont/dannys-rv-service-and-inspection-llc"
+  ],  "base": "white river junction",  "areas": [],  "region": "White River Junction / Upper Valley, Vermont",  "spec": null,  "reg": "central-vt"
  },
  {  "n": "Onsite RV Repair",  "c": "Burlington, VT",  "p": "(802)-922-8491",  "u": "https://onsite-rv-repairvermont.square.site/",  "t": "mobile",  "e": false,  "r": false,  "d": "Onsite RV Repair is a fully certified and insured mobile RV repair and maintenance service based in Burlington, Vermont, bringing care directly to the customer's location. It specializes in a wide range of services including roof repair and replacement, slide-out repair and replacement, furnaces, air conditioning, refrigeration, plumbing and electrical work.",  "g": [
    "mobile tech"
-  ],  "base": "burlington",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-vt",  "pg": "/business/vermont/onsite-rv-repair"
+  ],  "base": "burlington",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-vt"
  },
  {  "n": "Pete's RV Center",  "c": "South Burlington, VT",  "p": "(802) 204-7220",  "u": "https://www.petesrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Pete's RV Center runs a year-round RV service department at 4016 Williston Road, South Burlington, Vermont, with master certified and factory trained technicians and state-of-the-art service bays. It services everything from a pop-up to a 40 foot diesel pusher and is authorized for regular maintenance and warranty work on Forest River, Keystone, Crossroads, Jayco and NuCamp RV products. It states it provides service and warranty work for all brands and models, including campers bought from another dealer or private sale. Services include winterization, hitch and braking system installation, roof sealing and leak repair, and axle and bearing repair.",  "g": [
    "service center"
-  ],  "base": "south burlington",  "areas": [],  "region": "New England",  "spec": null,  "reg": "northern-vt",  "pg": "/business/vermont/petes-rv-center"
+  ],  "base": "south burlington",  "areas": [],  "region": "New England",  "spec": null,  "reg": "northern-vt"
  },
  {  "n": "Exit 1 RV",  "c": "Fair Haven, VT",  "p": "(802) 265-3400",  "u": "https://exit1rv.com/exit-1-rv-service/",  "t": "center",  "e": false,  "r": false,  "d": "Exit 1 RV runs a multi-bay RV service center at 1210 Prospect St, Fair Haven, Vermont, with a vehicle lift and wash bay. Its staff have a combined 110 years of experience working on campers. Services include conventional and fifth wheel hitch installations, tow bar and base plate installations, Sealtech leak detection, awning installation and repair, LP gas filling, refrigerator, furnace and water heater service and repair, rooftop air conditioner installation and service, 12VDC converter and inverter repair, major coach repairs and rebuilds, siding and roof repairs, and trailer brake inspection and bearing re-packs.",  "g": [
    "service center"
-  ],  "base": "fair haven",  "areas": [],  "region": null,  "spec": null,  "reg": "southern-vt",  "pg": "/business/vermont/exit-1-rv"
+  ],  "base": "fair haven",  "areas": [],  "region": null,  "spec": null,  "reg": "southern-vt"
  },
  {  "n": "Mekkelsen RV",  "c": "East Montpelier, VT",  "p": "(802) 779-0897",  "u": "https://www.vtrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Mekkelsen RV operates an 8-bay RV service center in the East Montpelier, Vermont area. Its technicians are factory trained, one holding RVDA-RVIA Certification, and it is a factory-authorized warranty station for several brands. It handles any size job from changing a light bulb to replacing an entire sidewall, does hitch and brake control installation, and installs aftermarket accessories including awnings, air conditioners, solar panels, weight distribution bars and sway control.",  "g": [
    "service center"
-  ],  "base": "east montpelier",  "areas": [],  "region": null,  "spec": null,  "reg": "central-vt",  "pg": "/business/vermont/mekkelsen-rv"
+  ],  "base": "east montpelier",  "areas": [],  "region": null,  "spec": null,  "reg": "central-vt"
  },
  {  "n": "Airstream of Vermont",  "c": "South Burlington; Burlington and Chittenden County, VT",  "p": "(802) 213-2947",  "u": "https://www.airstreamvermont.com/",  "t": "center",  "e": false,  "r": true,  "d": "Airstream of Vermont has a full-service RV department in South Burlington and explicitly services both Airstream and non-Airstream RVs.",  "g": [
    "RV service center"
-  ],  "base": "south burlington",  "areas": [],  "region": "South Burlington, Burlington and Chittenden County",  "spec": null,  "reg": "northern-vt",  "pg": "/business/vermont/airstream-of-vermont"
+  ],  "base": "south burlington",  "areas": [],  "region": "South Burlington, Burlington and Chittenden County",  "spec": null,  "reg": "northern-vt"
  },
  {  "n": "Camping World - Saint Albans",  "c": "St. Albans; Franklin County and northwestern Vermont, VT",  "p": "(888) 802-1541",  "u": "https://rv.campingworld.com/dealer/saint-albans-vermont",  "t": "center",  "e": false,  "r": true,  "d": "Camping World operates an RV dealership and service department at 457 Swanton Road in St. Albans.",  "g": [
    "RV service center"
-  ],  "base": null,  "areas": [],  "region": "Franklin County and northwestern Vermont",  "spec": null,  "reg": "northern-vt",  "pg": "/business/vermont/camping-world-saint-albans"
+  ],  "base": null,  "areas": [],  "region": "Franklin County and northwestern Vermont",  "spec": null,  "reg": "northern-vt"
  },
  {  "n": "Blue Compass RV Vermont",  "c": "East Montpelier, VT",  "p": "(802) 223-6417",  "u": "https://www.bluecompassrv.com/locations/vermont/east-montpelier/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Vermont operates a full service and repair department at 1498 US Rte 2 in East Montpelier. The site lists routine maintenance, engine and transmission work, electrical systems, plumbing and water systems, roof and exterior, HVAC, appliances and collision repair and body work. It states every RV gets a free multi-point inspection and that it carries OEM and aftermarket parts for major brands.",  "g": [
    "RV repair",
    "dealer service",
    "collision",
    "body work"
-  ],  "base": "east montpelier",  "areas": [],  "region": null,  "spec": null,  "reg": "central-vt",  "pg": "/business/vermont/blue-compass-rv-vermont"
+  ],  "base": "east montpelier",  "areas": [],  "region": null,  "spec": null,  "reg": "central-vt"
  },
  {  "n": "Silver Lining RV & Property Maintenance LLC",  "c": "Milton, VT",  "p": "(802) 559-2816",  "u": "https://www.silverliningrvproperty.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Silver Lining RV & Property Maintenance LLC is a mobile RV maintenance and repair business located in Milton. The site states it comes to the customer and lists RV maintenance, slider repairs, water issues, refrigerator repair and AC issues. The contact page states the business will go to where the RV is parked, whether at a campground or a home.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "milton",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-vt",  "pg": "/business/vermont/silver-lining-rv-and-property-maintenance-llc"
+  ],  "base": "milton",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-vt"
  },
  {  "n": "Crossroads Mobile RV Services",  "c": "Northeast Kingdom, VT",  "p": "(802) 323-6282",  "u": "https://www.crossroadsmobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Crossroads Mobile RV Services is a mobile RV repair and maintenance business run by Jon and Naomi Badger. It travels to the customer's location and lists work on appliances including air conditioning, refrigeration, furnaces and water heaters, along with maintenance such as awnings, slideout seal treatments and replacements, leveling and roof sealant inspection. The site states the business provides services in the Northeast Kingdom of Vermont and New Hampshire and the surrounding areas.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": null,  "areas": [],  "region": "Northeast Kingdom of Vermont",  "spec": null,  "reg": "northern-vt",  "pg": "/business/vermont/crossroads-mobile-rv-services"
+  ],  "base": null,  "areas": [],  "region": "Northeast Kingdom of Vermont",  "spec": null,  "reg": "northern-vt"
  },
  {  "n": "R.V. Medic",  "c": "West Rutland, VT",  "p": "(802) 855-4559",  "u": "http://rvmedic.net",  "t": "mobile",  "e": false,  "r": false,  "d": "R.V. Medic is a mobile RV repair business based in West Rutland. The site states it offers on-site service with over 30 years of experience and that it is a veteran owned and family operated business. Listed work includes roof reseals and replacements, awning repairs and installations, slideroom repairs and adjustments, plumbing and electrical, air conditioning and heating, and structural diagnosing and repairs, and it states it is factory trained on Dometic, Lippert, Norcold, Atwood, Coleman and Suburban.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "west rutland",  "areas": [],  "region": null,  "spec": null,  "reg": "southern-vt",  "pg": "/business/vermont/r-v-medic"
+  ],  "base": "west rutland",  "areas": [],  "region": null,  "spec": null,  "reg": "southern-vt"
  },
  {  "n": "Upstate RV Service & Inspector LLC",  "c": "Swanton, VT",  "p": "(802) 416-4009",  "u": "https://upstatervvt.mobileservicepro.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Upstate RV Service & Inspector LLC is a mobile RV service and inspection business based in Swanton. The site states it comes to the customer at the dealership, private seller, storage lot or home, and lists mobile RV repair of roofs, brakes, awnings, exterior, interior, appliances, maintenance and towable chassis service, along with inspections and generator and solar work. It states it serves Swanton within a 50 mile radius.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "swanton",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-vt",  "pg": "/business/vermont/upstate-rv-service-and-inspector-llc"
+  ],  "base": "swanton",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-vt"
  }
 ];

@@ -132,8 +132,6 @@ step "check-brand-tokens.py: every colour is attached to a token" \
 # could not see, when one coordinate file served three pages.
 step "build-listings.py --check: generated blocks match _data/listings" \
                                                python3 scripts/build-listings.py --check
-step "build-business-pages.py --check: profile pages match _data/listings" \
-                                               python3 scripts/build-business-pages.py --check
 # THE BUSINESS ROW HAS ONE WRITER (2026-12-05). The state builder and the town builder each
 # used to hand-write the business `<li>` (name, town, type, flags, call link), and the two
 # copies drifted: the town copy printed the phone a different way on 1,129 rows and once

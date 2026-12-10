@@ -5,38 +5,38 @@ window.RV_LISTINGS_PA = [
  {  "n": "Fretz RV",  "c": "Souderton, PA",  "p": "215-660-3732",  "u": "https://www.fretzrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Fretz RV runs a service department in Souderton with 25 fully equipped bays and RVIA-certified technicians. It repairs motorhome and towable RVs, handles appliance repairs, plumbing and electrical work, roof maintenance and structural rebuilds, generator service, slide topper installation, and collision repair for all makes and models. It also does state inspections and insurance estimates and is an authorized warranty center.",  "g": [
    "service center",
    "body"
-  ],  "base": "souderton",  "areas": [],  "region": "Pennsylvania",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/fretz-rv"
+  ],  "base": "souderton",  "areas": [],  "region": "Pennsylvania",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Lerch RV",  "c": "Milroy, PA",  "p": "717.667.1400",  "u": "https://lerchrv.com/parts-service/rv-service/",  "t": "center",  "e": false,  "r": false,  "d": "Lerch RV is Central PA's premier RV service center in Milroy. Its service team has 32 large service bays and does leak damage rebuilds, major insurance repairs and free insurance estimates, plus regular routine maintenance. It serves Lerch RV customers and RV owners across the state and the Mid-Atlantic area.",  "g": [
    "service center"
-  ],  "base": "milroy",  "areas": [],  "region": "Central PA; across the state and the Mid-Atlantic area",  "spec": null,  "reg": "northeast-pa",  "pg": "/business/pennsylvania/lerch-rv"
+  ],  "base": "milroy",  "areas": [],  "region": "Central PA; across the state and the Mid-Atlantic area",  "spec": null,  "reg": "northeast-pa"
  },
  {  "n": "Keystone RV Center",  "c": "Greencastle, PA",  "p": "717-550-8946",  "u": "https://www.keystonervcenter.com/rv-service",  "t": "center",  "e": false,  "r": true,  "d": "Keystone RV Center in Greencastle runs a 12 bay service department that accommodates motor homes or buses up to 45 feet. It does service and repair on all types of RVs, trailer chassis repair, body work including fiberglass, metal and plastic body refinishing, towing setup and hitch installation, and custom metal work. It is a PA State Inspection station for all motorhomes and towables and honors warranties regardless of where the RV was purchased.",  "g": [
    "service center",
    "body",
    "chassis"
-  ],  "base": "greencastle",  "areas": [],  "region": null,  "spec": null,  "reg": "southcentral-pa",  "pg": "/business/pennsylvania/keystone-rv-center"
+  ],  "base": "greencastle",  "areas": [],  "region": null,  "spec": null,  "reg": "southcentral-pa"
  },
  {  "n": "Stoltzfus RV",  "c": "Adamstown, PA",  "p": "(717) 484-4344",  "u": "https://www.stoltzfusrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Stoltzfus RV runs an RV Service Center in Adamstown. Its full line RV Service Department handles routine RV maintenance and repair, warranty work, winterizing, state inspections and insurance estimates. A parts department helps with manufacturer and aftermarket parts, and there is a customer lounge for waiting.",  "g": [
    "service center"
-  ],  "base": "adamstown",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/stoltzfus-rv"
+  ],  "base": "adamstown",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Juniata Valley RV",  "c": "Mifflintown, PA",  "p": "(877) 714-0415",  "u": "https://www.juniatavalleyrv.com/rv-service",  "t": "both",  "e": false,  "r": true,  "d": "Juniata Valley RV is a Central Pennsylvania RV service provider in Mifflintown, serving since 2000 with RVIA-certified technicians. It offers full-service RV repair, maintenance and upgrades including structural repairs, fiberglass repair, collision repair, paint and body work, and mechanical and automotive work such as brakes, bearings, axles and suspension. A mobile service van travels to campgrounds in Juniata and surrounding counties.",  "g": [
    "service center",
    "mobile tech",
    "body",
    "chassis"
-  ],  "base": "mifflintown",  "areas": [],  "region": "Central Pennsylvania; Juniata and surrounding counties",  "spec": null,  "reg": "southcentral-pa",  "pg": "/business/pennsylvania/juniata-valley-rv"
+  ],  "base": "mifflintown",  "areas": [],  "region": "Central Pennsylvania; Juniata and surrounding counties",  "spec": null,  "reg": "southcentral-pa"
  },
  {  "n": "John's RV & Trailer Center",  "c": "Jacobus, PA",  "p": "717-428-0328",  "u": "https://www.johnsrvtc.com/",  "t": "both",  "e": false,  "r": true,  "d": "John's RV & Trailer Center in Jacobus is a full-service station that does all repairs on utility trailers, motor homes and travel trailers. From Class A motorhomes to utility trailers it handles electrical, solar, plumbing and structural issues, roof repairs and resealing, water systems, appliance maintenance, and chassis and running gear. It is an authorized State Inspection station and offers storage for motor homes and trailers.",  "g": [
    "service center",
    "chassis"
-  ],  "base": "jacobus",  "areas": [],  "region": "York County",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/johns-rv-and-trailer-center"
+  ],  "base": "jacobus",  "areas": [],  "region": "York County",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "RV EMTS",  "c": "Reading, PA",  "p": "484-978-3687",  "u": "https://www.rvemts.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "RV EMTS is a mobile RV repair business based out of Reading, run by a Master Certified RV Technician with 40+ years in the RV industry. It does appliance, plumbing, electrical and propane system repairs, general repairs, upgrades and custom installs, and also offers brake and suspension service. It provides RV education covering maintenance from roof seals to bearings and towing and hitch procedures.",  "g": [
    "mobile tech",
    "chassis"
-  ],  "base": "reading",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/rv-emts"
+  ],  "base": "reading",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Kerola's Campers",  "c": "Transfer, PA",  "p": "(724) 962-4561",  "u": "https://www.kerola.com/services/repair-services",  "t": "both",  "e": false,  "r": true,  "d": "Kerola's Campers provides camper and RV repair from a full-service garage in Transfer, Pennsylvania. It serves camper owners throughout Hermitage, Greenville, Sharon, Mercer County and surrounding Western Pennsylvania communities, and offers mobile repair within a 30 mile distance for an additional fee. Services include PA state inspection, brakes, bearings and tires, system checks, seal and roof inspection, appliance diagnostics, winterizing and leak repair.",  "g": [
    "service center",
@@ -46,7 +46,7 @@ window.RV_LISTINGS_PA = [
    "hermitage",
    "greenville",
    "sharon"
-  ],  "region": "Mercer County and surrounding Western Pennsylvania communities",  "spec": "Mobile repair available within a 30 mile distance for an additional fee.",  "reg": "pittsburgh-pa",  "pg": "/business/pennsylvania/kerolas-campers"
+  ],  "region": "Mercer County and surrounding Western Pennsylvania communities",  "spec": "Mobile repair available within a 30 mile distance for an additional fee.",  "reg": "pittsburgh-pa"
  },
  {  "n": "Wenner RV Service & Claims LLC",  "c": "Tyrone, PA",  "p": "(814) 937-0814",  "u": "https://www.wennerrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Wenner RV Service and Claims is located in Bellwood and Tyrone, PA and keeps all types of RVs adventure-ready. It offers a wide range of services from winterizing to roof replacement, sells parts and accessories, and is a Pennsylvania State DoT Inspection Station for all vehicles. It offers mobile service throughout central and western Pennsylvania for a service fee and serves Bellwood, Tyrone, Altoona, Holidaysburg, State College and beyond.",  "g": [
    "service center",
@@ -56,11 +56,11 @@ window.RV_LISTINGS_PA = [
    "altoona",
    "state college",
    "hollidaysburg"
-  ],  "region": "central and western Pennsylvania",  "spec": null,  "reg": "northeast-pa",  "pg": "/business/pennsylvania/wenner-rv-service-and-claims-llc"
+  ],  "region": "central and western Pennsylvania",  "spec": null,  "reg": "northeast-pa"
  },
  {  "n": "Valleybrook RV",  "c": "Oxford, PA",  "p": "610-908-7124",  "u": "https://valleybrookrv.com/collision-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Valleybrook RV Body & Paint has provided professional collision repair and paint services for motorhomes, fifth wheels, travel trailers and campers for over 30 years, located in Oxford, PA. Repairs include front and rear cap repairs, sidewall repairs, fiberglass repairs, compartment door repairs, roof damage repairs, structural repairs, paint refinishing and color matching, and decal and graphics replacement. It works directly with insurance companies and assists throughout the claims process.",  "g": [
    "body"
-  ],  "base": "oxford",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/valleybrook-rv"
+  ],  "base": "oxford",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Precision RV Care",  "c": "Leesport, PA",  "p": "610-750-9929",  "u": "https://www.precisionrvcare.com/Harrisburg-Lancaster-York.htm",  "t": "center",  "e": false,  "r": true,  "d": "Precision RV Care is an RV repair and maintenance shop in Leesport that serves RV owners from Lancaster, Harrisburg, York and surrounding Central Pennsylvania communities. It handles tire and brake replacements, PA state inspections, oil changes and lubrication, battery replacements, electrical and plumbing repairs, heating and AC repairs, slide and awning repairs, appliance upgrades and repairs, water heater repairs, solar installations and leveling system repairs. It works on motorhomes and trailers for both full-time and seasonal campers.",  "g": [
    "service center",
@@ -69,11 +69,11 @@ window.RV_LISTINGS_PA = [
    "lancaster",
    "harrisburg",
    "york"
-  ],  "region": "Central Pennsylvania",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/precision-rv-care"
+  ],  "region": "Central Pennsylvania",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Ziegler's RV, Inc.",  "c": "Allentown, PA",  "p": "610-435-8100",  "u": "https://zieglersrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Ziegler's RV, Inc. is an RV service and repair shop in Allentown. Its service department handles plumbing system repairs, awning repair and replacement, RV appliances, electrical system troubleshooting, propane system repairs, roof sealant maintenance, trailer tires, winterization, propane tank filling, and brake control sales and installation. It is an authorized service center for Forest River, Thor Motor Coach, Norcold, Dometic, Suburban and others, and states it does not do chassis work or state inspections.",  "g": [
    "service center"
-  ],  "base": "allentown",  "areas": [],  "region": null,  "spec": "Please note at this time we do not do any chassis work or state inspections.",  "reg": "southeast-pa",  "pg": "/business/pennsylvania/zieglers-rv-inc"
+  ],  "base": "allentown",  "areas": [],  "region": null,  "spec": "Please note at this time we do not do any chassis work or state inspections.",  "reg": "southeast-pa"
  },
  {  "n": "Faith Adventure RV",  "c": "Ronks, PA",  "p": "717-778-4826",  "u": "https://www.faithadventurerv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Faith Adventure RV offers RV repair, rental and service in Lancaster County, with shop locations in Ronks and Gordonville. Its experienced techs work on all kinds of RVs including motorhomes and travel trailers, doing AC repair, furnace repair, bodywork, RV generator repair, appliance repair and solar panel repair. Its repair facility can assist with more involved repairs after an accident and it works with most insurance companies, and it offers mobile RV repair within a one-hour radius of its shop.",  "g": [
    "service center",
@@ -81,12 +81,12 @@ window.RV_LISTINGS_PA = [
   ],  "base": "ronks",  "areas": [
    "gordonville",
    "lancaster"
-  ],  "region": "Lancaster County",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/faith-adventure-rv"
+  ],  "region": "Lancaster County",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Pop's Mobile RV Service",  "c": "York, PA",  "p": "(717) 553-4550",  "u": "https://popsmobilervservice.com/",  "t": "both",  "e": true,  "r": false,  "d": "Pop's Mobile RV Service is an on-site RV repair provider based in York, Pennsylvania. It services all of South-Central PA and Northern Maryland within a 75 mile radius of York, offering A/C services, tank cleaning, slide out and awning repair, leveling systems and jacks, and electrical repairs. In addition to on-site mobile service it also has a permanent shop, and it offers on-site emergency services.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": "york",  "areas": [],  "region": "South-Central PA; 75 mile radius of York",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/pops-mobile-rv-service"
+  ],  "base": "york",  "areas": [],  "region": "South-Central PA; 75 mile radius of York",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "One Call RV Repair",  "c": "Nanticoke, PA",  "p": "(570) 331-6391",  "u": "https://onecallrv570.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "One Call RV Repair is a mobile, on-site RV repair service serving Luzerne County and surrounding areas from Nanticoke. Certified by the RV Technical Institute, it covers a 50-mile radius of Wilkes-Barre including Luzerne, Lackawanna, Wyoming, Wayne, Schuylkill, Carbon, and parts of Pike County. It focuses on roofing, heating and electrical repairs, warranty repairs, maintenance and upgrades, and offers emergency RV repairs. It does not service chassis, drivetrains and motors, body or paint, or select water heaters.",  "g": [
    "mobile tech",
@@ -96,38 +96,38 @@ window.RV_LISTINGS_PA = [
    "hop bottom",
    "tunkhannock",
    "honesdale"
-  ],  "region": "Luzerne County and surrounding areas; 50-mile radius of Wilkes-Barre covering Luzerne, Lackawanna, Wyoming, Wayne, Schuylkill, Carbon, and parts of Pike County",  "spec": "Covers many aspects of RV care except chassis, drivetrains and motors, body or paint, and select water heaters.",  "reg": "northeast-pa",  "pg": "/business/pennsylvania/one-call-rv-repair"
+  ],  "region": "Luzerne County and surrounding areas; 50-mile radius of Wilkes-Barre covering Luzerne, Lackawanna, Wyoming, Wayne, Schuylkill, Carbon, and parts of Pike County",  "spec": "Covers many aspects of RV care except chassis, drivetrains and motors, body or paint, and select water heaters.",  "reg": "northeast-pa"
  },
  {  "n": "KRV",  "c": "Western Pennsylvania, PA",  "p": "724-523-0545",  "u": "https://krvmedic.com/",  "t": "center",  "e": false,  "r": false,  "d": "KRV is an RV repair shop and parts supplier in Western Pennsylvania. Camping trailer repairs are performed by certified technicians with years of experience working on RVs and motor homes, using parts from the industry's best manufacturers. It also runs the largest RV part stocking dealer in Western Pennsylvania with quick delivery on special orders, sells pre-owned RVs, and offers an outdoor RV storage facility with 24-hour access.",  "g": [
    "service center"
-  ],  "base": null,  "areas": [],  "region": "Western Pennsylvania",  "spec": null,  "reg": "pittsburgh-pa",  "pg": "/business/pennsylvania/krv"
+  ],  "base": null,  "areas": [],  "region": "Western Pennsylvania",  "spec": null,  "reg": "pittsburgh-pa"
  },
  {  "n": "Becker RV Service",  "c": "Pittsburgh, PA",  "p": "412-882-6800",  "u": "https://beckerrvservice.com/",  "t": "center",  "e": false,  "r": false,  "d": "Becker RV Service is an RV repair and upgrade center in the Pleasant Hills / West Mifflin area of Pittsburgh, with over 15 years in the RV industry. Its services include generator service, winterization, water heater service, plumbing and water system repair, air conditioning repair and maintenance, inverter and converter repair, battery testing, and roof maintenance. It repairs, upgrades and services food trucks and states it does not perform chassis repair or maintenance, does not do state inspections, and performs all repairs on site by appointment only.",  "g": [
    "service center"
-  ],  "base": "pittsburgh",  "areas": [],  "region": "Pleasant Hills / West Mifflin area",  "spec": "We do not perform chassis repair or maintenance. All repairs and services are performed on site at Becker RV Service.",  "reg": "pittsburgh-pa",  "pg": "/business/pennsylvania/becker-rv-service"
+  ],  "base": "pittsburgh",  "areas": [],  "region": "Pleasant Hills / West Mifflin area",  "spec": "We do not perform chassis repair or maintenance. All repairs and services are performed on site at Becker RV Service.",  "reg": "pittsburgh-pa"
  },
  {  "n": "Butler RV Center",  "c": "Butler, PA",  "p": "724-282-4161",  "u": "https://www.butlerrvcenter.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Butler RV Center's service department near Pittsburgh is staffed by certified RV technicians and services all types of RVs whether you bought it there or not. From seasonal tune-ups to roof replacements it works on travel trailers, fifth wheels, toy haulers and motorhomes, doing structural, mechanical and electrical repairs, maintenance, roof sealing, slide-out service, winterization, appliance and systems work, and plumbing. It has been serving RV owners since 1992 as a two-generation, family-owned dealership.",  "g": [
    "service center"
-  ],  "base": "butler",  "areas": [],  "region": "Near Pittsburgh, PA",  "spec": null,  "reg": "pittsburgh-pa",  "pg": "/business/pennsylvania/butler-rv-center"
+  ],  "base": "butler",  "areas": [],  "region": "Near Pittsburgh, PA",  "spec": null,  "reg": "pittsburgh-pa"
  },
  {  "n": "Hanover Truck & RV Collision & Repair Center",  "c": "Hanover, PA",  "p": "717.637.4990",  "u": "https://www.hanovertruckrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Hanover Truck & RV Collision & Repair Center in Hanover is a collision repair and maintenance shop with over 30 years of experience. Its collision repair work covers fiberglass, body panel, roll-up door, awning, and roof repair and replacement, and it does painting and refinishing with precise color-matching, fleet painting and custom striping. It also does basic maintenance including oil and filter changes, ceramic coatings, detailing services and state inspections for trucks, RVs and trailers.",  "g": [
    "body"
-  ],  "base": "hanover",  "areas": [],  "region": null,  "spec": null,  "reg": "southcentral-pa",  "pg": "/business/pennsylvania/hanover-truck-and-rv-collision-and-repair-center"
+  ],  "base": "hanover",  "areas": [],  "region": null,  "spec": null,  "reg": "southcentral-pa"
  },
  {  "n": "Gerber's Repair Service",  "c": "Bedford County, PA",  "p": "814-285-0309",  "u": "https://www.gerbersrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Gerber's Repair Service provides RV and camper repairs at your campsite or in your driveway, with the business coming to you. Its services include awning repair and replacements, slide topper installs, electrical service, plumbing repairs, furnace repairs, A/C repairs, refrigerator repairs, water heater repairs, roof sealing and patching, winterization, and interior wall and floor repairs. It also sells parts and accessories and serves Bedford County, the Raystown Lake Area and Altoona.",  "g": [
    "mobile tech"
   ],  "base": null,  "areas": [
    "altoona"
-  ],  "region": "Bedford County, PA; Raystown Lake Area; others by appointment",  "spec": null,  "reg": "southcentral-pa",  "pg": "/business/pennsylvania/gerbers-repair-service"
+  ],  "region": "Bedford County, PA; Raystown Lake Area; others by appointment",  "spec": null,  "reg": "southcentral-pa"
  },
  {  "n": "Nick's RV Service LLC",  "c": "Western Pennsylvania, PA",  "p": "724-900-6274",  "u": "https://www.nicksrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Nick's RV Service LLC is a mobile RV repair shop serving the greater Pittsburgh region and Western Pennsylvania. It provides expert mobile RV repairs, maintenance and service, coming to your camper so issues do not derail your travel plans. Hours are by appointment only.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "greater Pittsburgh region; Western Pennsylvania",  "spec": null,  "reg": "pittsburgh-pa",  "pg": "/business/pennsylvania/nicks-rv-service-llc"
+  ],  "base": null,  "areas": [],  "region": "greater Pittsburgh region; Western Pennsylvania",  "spec": null,  "reg": "pittsburgh-pa"
  },
  {  "n": "RV Leaders",  "c": "Adamsburg, PA",  "p": "724-523-0405",  "u": "https://www.rvleaders.com/rv-service-and-repairs",  "t": "center",  "e": false,  "r": true,  "d": "RV Leaders in Adamsburg offers RV service and repairs by appointment only. It repairs and services manufacturers such as Forest River, Keystone, Lance, nuCamp, Outdoors RV, Palomino and Soaring Eagle, covering winterizing, sealant maintenance, state inspection, undercarriage inspection and maintenance, roof repair and replacement, appliance repair, plumbing, hydraulic repairs, brake repair and replacement, and generator repair and replacement. It also installs fifth wheel and gooseneck hitches, weight distribution hitches and pin boxes.",  "g": [
    "service center",
    "chassis"
-  ],  "base": "adamsburg",  "areas": [],  "region": null,  "spec": "SERVICE BY APPOINTMENT ONLY",  "reg": "pittsburgh-pa",  "pg": "/business/pennsylvania/rv-leaders"
+  ],  "base": "adamsburg",  "areas": [],  "region": null,  "spec": "SERVICE BY APPOINTMENT ONLY",  "reg": "pittsburgh-pa"
  },
  {  "n": "BWT Repair",  "c": "St. Benedict, Cambria County and the Johnstown area, PA",  "p": "(814) 344-8500",  "u": "https://bwtrepair.com/",  "t": "center",  "e": false,  "r": true,  "d": "BWT Repair is a general auto, truck and trailer repair shop on Route 219 at St. Benedict in Cambria County. It performs Pennsylvania state inspections, air conditioning repair and general auto repair, and states its mechanics can fix motorhomes, travel trailers and camping trailers as well as medium- and heavy-duty trucks. It lists Cambria, Blair, Somerset, Clearfield and Indiana county towns in its service area.",  "g": [
    "service center",
@@ -148,14 +148,14 @@ window.RV_LISTINGS_PA = [
    "central city",
    "clearfield",
    "indiana"
-  ],  "region": "Cambria County and surrounding counties",  "spec": null,  "reg": "pittsburgh-pa",  "pg": "/business/pennsylvania/bwt-repair"
+  ],  "region": "Cambria County and surrounding counties",  "spec": null,  "reg": "pittsburgh-pa"
  },
  {  "n": "Happy Camp Enterprises",  "c": "Rockwood and Somerset County, PA",  "p": "814-352-3778",  "u": "http://www.happycampenterprises.com/",  "t": "both",  "e": false,  "r": false,  "d": "Happy Camp Enterprises is a full RV service center based in Somerset County that offers camping trailer repairs and custom projects of almost any size. Its work includes all minor and major RV repairs done onsite or off, roof inspection and conditioning, insurance jobs and quotes, state inspections, indoor and outdoor storage, and rebuilding weather-damaged units. It also upgrades flooring, appliances, awnings and slide toppers and can custom-build RVs.",  "g": [
    "service center",
    "mobile tech",
    "body",
    "roof"
-  ],  "base": "rockwood",  "areas": [],  "region": "Somerset County",  "spec": null,  "reg": "pittsburgh-pa",  "pg": "/business/pennsylvania/happy-camp-enterprises"
+  ],  "base": "rockwood",  "areas": [],  "region": "Somerset County",  "spec": null,  "reg": "pittsburgh-pa"
  },
  {  "n": "Laurel Highlands RV Services",  "c": "Hopwood and the Laurel Highlands, PA",  "p": "+17242133514",  "u": "https://rvwaterdamagehopwood.com/",  "t": "both",  "e": true,  "r": true,  "d": "Laurel Highlands RV Services is an RV repair shop at Hopwood in Fayette County that also runs a truck repair shop and fleet service. It advertises RV water damage repair, mechanical repair, electrical repair and brake repair, along with remodeling and RV or boat storage, and says it services all classes, makes and models of motorcoaches for complete powertrain care. It publishes a $125/hour mobile repair rate and 24/7 customer support.",  "g": [
    "service center",
@@ -165,7 +165,7 @@ window.RV_LISTINGS_PA = [
    "emergency"
   ],  "base": "hopwood",  "areas": [
    "lemont furnace"
-  ],  "region": null,  "spec": null,  "reg": "pittsburgh-pa",  "pg": "/business/pennsylvania/laurel-highlands-rv-services"
+  ],  "region": null,  "spec": null,  "reg": "pittsburgh-pa"
  },
  {  "n": "Susquehanna RV",  "c": "Selinsgrove, Bloomsburg and the Susquehanna Valley, PA",  "p": "570-374-2267",  "u": "https://www.susqrv.com/rv-service-1/service-information",  "t": "center",  "e": false,  "r": true,  "d": "Susquehanna RV runs full-service RV service departments at its Selinsgrove and Bloomsburg dealership locations. Its listed services include PA state RV inspections, appliance repair, roof and sealant inspection and full roof replacement, water damage repair, metal siding replacement, brake and axle service, bearing repack, tire replacement, electrical repair and hitch installation. It states it services both towable and motorized RVs.",  "g": [
    "service center",
@@ -174,85 +174,85 @@ window.RV_LISTINGS_PA = [
    "roof"
   ],  "base": "selinsgrove",  "areas": [
    "bloomsburg"
-  ],  "region": "Serving PA and the Northeast",  "spec": null,  "reg": "southcentral-pa",  "pg": "/business/pennsylvania/susquehanna-rv"
+  ],  "region": "Serving PA and the Northeast",  "spec": null,  "reg": "southcentral-pa"
  },
  {  "n": "Farnsworth Camping Center",  "c": "Elysburg and Northumberland County, PA",  "p": "570-672-2332",  "u": "https://www.farnsworthrv.com/we-repair-your-class-a",  "t": "center",  "e": false,  "r": false,  "d": "Farnsworth Camping Center's service department is on North Market Street in Elysburg. Its factory-trained technicians do PA trailer inspections, awning installation, base plates and tow bars, appliance repair, body work and painting, and major collision repairs, and it is an authorized warranty center for Fleetwood, Palomino Travel Trailers and Coleman Folding Trailers. It works on Class A and Class C motorhomes, fifth wheels, destination trailers and travel trailers.",  "g": [
    "service center",
    "body",
    "parts"
-  ],  "base": "elysburg",  "areas": [],  "region": "Northumberland County",  "spec": null,  "reg": "southcentral-pa",  "pg": "/business/pennsylvania/farnsworth-camping-center"
+  ],  "base": "elysburg",  "areas": [],  "region": "Northumberland County",  "spec": null,  "reg": "southcentral-pa"
  },
  {  "n": "Bloomsburg Truck & Trailer",  "c": "Bloomsburg and Columbia County, PA",  "p": "570-784-1514",  "u": "https://bloomsburgtruck.com/rv-service-repair-bloomsburg-pa/",  "t": "center",  "e": false,  "r": true,  "d": "Bloomsburg Truck & Trailer is a truck, trailer, RV and motorhome repair facility on Hock Road in Bloomsburg. Its RV services cover engine maintenance and repair, tires and brake systems, transmission and drivetrain, electrical and generator repair, suspension and steering, HVAC, and travel trailer lighting, brake and suspension work. It also offers PA state inspections and preventive maintenance programs.",  "g": [
    "service center",
    "chassis",
    "trailer repair"
-  ],  "base": "bloomsburg",  "areas": [],  "region": null,  "spec": null,  "reg": "northeast-pa",  "pg": "/business/pennsylvania/bloomsburg-truck-and-trailer"
+  ],  "base": "bloomsburg",  "areas": [],  "region": null,  "spec": null,  "reg": "northeast-pa"
  },
  {  "n": "Immaculate Kinetics",  "c": "Danville and Montour County, PA",  "p": "(570) 293-1966",  "u": "https://immaculatekinetics.com/Services/RV-and-Motorhome-Repair-and-Maintenance",  "t": "center",  "e": false,  "r": true,  "d": "Immaculate Kinetics is a locally owned Danville shop with ASE-certified technicians that advertises RV and motorhome repair across Central Pennsylvania. Its RV service covers engine, transmission, brake, cooling and suspension work on motorhome chassis and drivetrains, and it says its RV offering is growing with demand. The company also specializes in Roush CleanTech alternative fuel systems and Safety Vision surveillance for commercial vehicles.",  "g": [
    "service center",
    "chassis",
    "drivetrain"
-  ],  "base": "danville",  "areas": [],  "region": "Central Pennsylvania",  "spec": "Roush CleanTech alternative fuel systems and Safety Vision surveillance",  "reg": "southcentral-pa",  "pg": "/business/pennsylvania/immaculate-kinetics"
+  ],  "base": "danville",  "areas": [],  "region": "Central Pennsylvania",  "spec": "Roush CleanTech alternative fuel systems and Safety Vision surveillance",  "reg": "southcentral-pa"
  },
  {  "n": "Ritz-Trans Corporation of PA, Inc.",  "c": "Mifflinburg and Union County, PA",  "p": "570-966-5140",  "u": "https://ritz-transperformance.com/rvs-and-campers/",  "t": "center",  "e": false,  "r": true,  "d": "Ritz-Trans Corporation of PA runs a trucking and auto service shop on Chestnut Street in Mifflinburg. Its RV and camper service includes brake inspection and replacement, tire mounting, balancing and inspection, PA state inspections, oil changes for gas and diesel motorhomes, and diagnostics. It advertises keeping RVs serviced rather than stranded.",  "g": [
    "service center",
    "chassis",
    "tires"
-  ],  "base": "mifflinburg",  "areas": [],  "region": "Union County",  "spec": null,  "reg": "southcentral-pa",  "pg": "/business/pennsylvania/ritz-trans-corporation-of-pa-inc"
+  ],  "base": "mifflinburg",  "areas": [],  "region": "Union County",  "spec": null,  "reg": "southcentral-pa"
  },
  {  "n": "Indian Valley Camping Center",  "c": "Souderton, PA",  "p": "800-774-8330",  "u": "https://www.ivccrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Indian Valley Camping Center is a family-owned RV dealer and service center in Souderton with nine service bays. Its technicians repair all types of RVs and handle PA state inspections of trailers and motorhomes, insurance estimates and repairs, collision repairs, roof replacements and conditioning, awning and slide topper work, slide-out repairs, generator service, appliance repairs, winterizing, wheel bearing packing, solar and lithium installs, and hitch installation. It offers manufacturer warranty work for Keystone, Alliance, NuCamp and Travel Lite plus extended service contract repairs.",  "g": [
    "service center",
    "body",
    "roof",
    "chassis"
-  ],  "base": "souderton",  "areas": [],  "region": "Souderton and the Philadelphia region",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/indian-valley-camping-center"
+  ],  "base": "souderton",  "areas": [],  "region": "Souderton and the Philadelphia region",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Venture On Mobile RV Repair",  "c": "Ambler, PA",  "p": "215-470-5300",  "u": "https://ventureonrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Venture On Mobile RV Repair is a mobile RV repair service based in Ambler that travels to the customer with a fully equipped service truck. It covers a large service area within Eastern Pennsylvania, central and Southern New Jersey, and Northern Delaware, running to any driveway, parking lot, or campground within a two hour radius of Ambler. The owner is an RVTI technician trainer and the team performs mobile repairs, parts and accessory installation and RV service on site.",  "g": [
    "mobile tech"
-  ],  "base": "ambler",  "areas": [],  "region": "Eastern Pennsylvania within about 50 miles of the Philadelphia region",  "spec": "RVTI certified technicians",  "reg": "southeast-pa",  "pg": "/business/pennsylvania/venture-on-mobile-rv-repair"
+  ],  "base": "ambler",  "areas": [],  "region": "Eastern Pennsylvania within about 50 miles of the Philadelphia region",  "spec": "RVTI certified technicians",  "reg": "southeast-pa"
  },
  {  "n": "RV House Calls",  "c": "Southeastern Pennsylvania, PA",  "p": "610-890-8090",  "u": "https://www.rvhousecalls.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV House Calls is a mobile RV repair service centrally located in southeastern Pennsylvania. It comes to the customer so they can remain in their RV during repairs and performs mobile RV repair and preventive maintenance, plus on-site RV owner education such as complete walk-arounds and setup demonstrations. Within roughly a 90-minute radius it services Berks, Lancaster, Lebanon, Lehigh, Schuylkill, Montgomery, Chester, Bucks, Northampton and York counties.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Southeastern Pennsylvania",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/rv-house-calls"
+  ],  "base": null,  "areas": [],  "region": "Southeastern Pennsylvania",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Carefree RV",  "c": "Exton, PA",  "p": "(610) 890-7007",  "u": "https://justgorv.com/rv-service-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Carefree RV runs an RV service department at its Exton location that provides maintenance and repairs on all types of RVs, travel trailers and motorhomes. It offers three levels of RV maintenance, including oil changes, generator service, routine roof maintenance, winterizing and de-winterizing, and repairs to meet Pennsylvania State RV Inspection requirements, plus parts replacement and internal system repairs. It has served Philadelphia and Chester County since 2017 and works within a two-hour radius covering nearby areas and states.",  "g": [
    "service center"
-  ],  "base": "exton",  "areas": [],  "region": "Philadelphia and Chester County",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/carefree-rv"
+  ],  "base": "exton",  "areas": [],  "region": "Philadelphia and Chester County",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Pineforge RV",  "c": "Boyertown, PA",  "p": "445-306-0002",  "u": "https://www.pineforgerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Pineforge RV is a mobile RV repair and service business based in the Boyertown and Pottstown area. Its technicians come to the campsite, storage lot or home to handle RV water systems and plumbing, appliances and propane, electrical systems, and preventative maintenance and upgrades such as sealant inspection, Starlink installation, tankless water heater upgrades and backup cameras. It provides RV repair and service throughout Montgomery, Berks, Bucks, Chester and Lehigh Counties.",  "g": [
    "mobile tech"
-  ],  "base": "boyertown",  "areas": [],  "region": "Montgomery, Berks, Bucks, Chester and Lehigh Counties",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/pineforge-rv"
+  ],  "base": "boyertown",  "areas": [],  "region": "Montgomery, Berks, Bucks, Chester and Lehigh Counties",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Campers Inn RV of Philadelphia",  "c": "Hatfield, PA",  "p": "215-822-1345",  "u": "https://www.campersinn.com/philadelphia",  "t": "center",  "e": false,  "r": false,  "d": "Campers Inn RV of Philadelphia is a full-service RV dealership at Hatfield with an RV Repair and Service Center staffed by certified technicians. It supports maintenance and repair needs, carries a stocked parts and accessories store, and operates as part of the Priority RV Network, which provides priority emergency service and nationwide support. Sales, parts and service hours run Monday through Saturday.",  "g": [
    "service center"
-  ],  "base": "hatfield",  "areas": [],  "region": "Philadelphia and the Lehigh Valley",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/campers-inn-rv-of-philadelphia"
+  ],  "base": "hatfield",  "areas": [],  "region": "Philadelphia and the Lehigh Valley",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Readinger Mobile RV Services",  "c": "Reading, PA",  "p": "484-245-0578",  "u": "https://www.readingerrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Readinger Mobile RV Services is a mobile RV repair, maintenance and upgrade service that comes to the customer. It specializes in the systems that make an RV function and is located in the Reading area, working mostly in Berks, Lancaster, Lebanon, Schuylkill, Montgomery and Chester Counties. Services include repairs, upgrades and routine maintenance performed at the customer's location.",  "g": [
    "mobile tech"
-  ],  "base": "reading",  "areas": [],  "region": "Berks and the surrounding southeastern Pennsylvania counties",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/readinger-mobile-rv-services"
+  ],  "base": "reading",  "areas": [],  "region": "Berks and the surrounding southeastern Pennsylvania counties",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "All Seasons Family RV",  "c": "Easton, PA",  "p": "610-253-7700",  "u": "https://www.allseasonsfamilyrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "All Seasons Family RV is an RV dealer and service center in Easton in the Lehigh Valley. It offers complete service ranging from routine maintenance and repair work to winterizing, PA State Inspections and hitch installations, and its parts department can order aftermarket and most manufacturer parts and accessories. The site also has an LP gas and propane filling station for bottles and RVs.",  "g": [
    "service center"
-  ],  "base": "easton",  "areas": [],  "region": "Lehigh Valley",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/all-seasons-family-rv"
+  ],  "base": "easton",  "areas": [],  "region": "Lehigh Valley",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "PMR Mobile RV Service",  "c": "Nazareth, PA",  "p": "610-440-0160",  "u": "https://rvrepairprolv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "PMR Mobile RV Service, trading as rvrepairprolv.com, is a mobile RV repair business in the Lehigh Valley based in Nazareth. It brings the repair shop to the customer at their location and repairs all makes and models of RVs, with over 28 years of RV service and parts experience. Services include RV awning repair, appliance repair, electrical repairs, solar panel installation, hitch installation, pre-purchase inspections, roof repairs, generator service, yearly maintenance and body repairs, plus on-site trailer axle service.",  "g": [
    "mobile tech",
    "body",
    "roof"
-  ],  "base": "nazareth",  "areas": [],  "region": "Lehigh Valley",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/pmr-mobile-rv-service"
+  ],  "base": "nazareth",  "areas": [],  "region": "Lehigh Valley",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Luke's Mobile RV",  "c": "Nazareth, PA",  "p": "(610) 730-2770",  "u": "http://www.lukesmobilervpa.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Luke's Mobile RV is an on-site RV and travel trailer service and repair business based in Nazareth with more than 15 years of professional experience. It works on motor homes and coaches, travel trailers and fifth wheels, truck campers and tent trailers, handling hitches, brake controls and towing accessories, appliances, awnings, converters and electrical problems, and interior and exterior water damage repair. It is onsite factory authorized for Dometic, Duo Therm, A&E and Norcold Draw-tite and does warrantied repairs for several component brands.",  "g": [
    "mobile tech",
    "roof"
-  ],  "base": "nazareth",  "areas": [],  "region": "Lehigh Valley",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/lukes-mobile-rv"
+  ],  "base": "nazareth",  "areas": [],  "region": "Lehigh Valley",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "RV Value Mart",  "c": "Bethlehem, PA",  "p": "(610) 837-9880",  "u": "https://rvvaluemart.net/rv-service/",  "t": "center",  "e": false,  "r": false,  "d": "RV Value Mart operates an RV service department at its Bethlehem location, one of three service locations. It specializes in travel trailers and fifth wheels and can also service Class A, B and C motorhomes, pop-ups, destination trailers and truck campers. Work includes winterizing, sealant maintenance, state and undercarriage inspection, tire replacement, awning and roof work, appliance and fresh water system repairs, slide-out and hydraulic repairs, hitch installs, solar upgrades and propane filling, plus warranty and extended service contract repairs.",  "g": [
    "service center"
-  ],  "base": "bethlehem",  "areas": [],  "region": "Lehigh Valley",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/rv-value-mart"
+  ],  "base": "bethlehem",  "areas": [],  "region": "Lehigh Valley",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Colton RV",  "c": "Wind Gap, PA",  "p": "(610) 863-5239",  "u": "https://www.coltonrv.com/locations/lehigh-valley",  "t": "center",  "e": false,  "r": false,  "d": "Colton RV & Marine operates an RV sales and service location in the Lehigh Valley at Wind Gap. The dealership, part of a family business of more than 60 years, sells new and used motorhomes, fifth wheels and travel trailers and provides RV service alongside sales. Sales and service at the Lehigh Valley location share the same phone line and are open Monday through Saturday.",  "g": [
    "service center"
-  ],  "base": "wind gap",  "areas": [],  "region": "Lehigh Valley and the Poconos",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/colton-rv"
+  ],  "base": "wind gap",  "areas": [],  "region": "Lehigh Valley and the Poconos",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Lehigh Gorge RV Center",  "c": "White Haven, PA",  "p": "(570) 443-9876",  "u": "https://www.lehighgorgerv.com/service-center",  "t": "center",  "e": false,  "r": false,  "d": "Lehigh Gorge RV Center runs an 8,500-square-foot RV service facility in White Haven with five drive-through service bays, lift systems including a motorhome lift, and a fully stocked parts department. Certified technicians service travel trailers, fifth wheels, toy haulers and motorhomes of all major brands and perform full RV repairs, maintenance, full winterizing, PA state inspections, accessory installation and propane refills. The family-owned business has served the Poconos since 1985 and serves customers throughout the region including Hazleton and Jim Thorpe.",  "g": [
    "service center",
@@ -260,7 +260,7 @@ window.RV_LISTINGS_PA = [
   ],  "base": "white haven",  "areas": [
    "hazleton",
    "jim thorpe"
-  ],  "region": "Poconos and the Lehigh Valley",  "spec": null,  "reg": "southeast-pa",  "pg": "/business/pennsylvania/lehigh-gorge-rv-center"
+  ],  "region": "Poconos and the Lehigh Valley",  "spec": null,  "reg": "southeast-pa"
  },
  {  "n": "Kresgeville Auto & RV Repair",  "c": "Kresgeville, PA",  "p": "(610) 681-7898",  "u": "https://kresgevilleautoservice.com/services/",  "t": "center",  "e": false,  "r": false,  "d": "Kresgeville Auto & RV Repair provides complete RV repair and service for Carbon County and Monroe County in the Poconos. Its technicians perform routine maintenance including oil changes, tire checks and brake services, engine repair for motorhomes, electrical system service for batteries, wiring and lighting, plumbing repairs for leaks, water heaters and pumps, and interior and exterior repairs to flooring, cabinetry, appliances, siding, roofs and awnings. It is licensed to perform PA state inspections for Class C motorhomes up to 17,000 pounds and pull-behind trailers up to 10,000 pounds.",  "g": [
    "service center",
@@ -274,11 +274,11 @@ window.RV_LISTINGS_PA = [
    "jim thorpe",
    "palmerton",
    "lehighton"
-  ],  "region": "Poconos, Carbon and Monroe Counties",  "spec": null,  "reg": "northeast-pa",  "pg": "/business/pennsylvania/kresgeville-auto-and-rv-repair"
+  ],  "region": "Poconos, Carbon and Monroe Counties",  "spec": null,  "reg": "northeast-pa"
  },
  {  "n": "HDP Mobile RV Tech",  "c": "East Stroudsburg, PA",  "p": "267.271.8600",  "u": "https://hdpmobilerv.tech/",  "t": "mobile",  "e": false,  "r": false,  "d": "HDP Mobile RV Tech is an RVIA-certified, insured and bonded mobile RV repair and maintenance business serving the Pocono Mountains and surrounding area. It delivers repair and maintenance to the customer's door or campsite, covering electrical, plumbing, HVAC, roofing, tank cleaning, winterization, seasonal maintenance and RV orientations and setup. The business does not perform mobile body or chassis work, engine or transmission work, oil changes, or Class A, B and C tire or brake services.",  "g": [
    "mobile tech",
    "roof"
-  ],  "base": "east stroudsburg",  "areas": [],  "region": "Pocono Mountains and the Poconos",  "spec": "RVIA certified technician",  "reg": "northeast-pa",  "pg": "/business/pennsylvania/hdp-mobile-rv-tech"
+  ],  "base": "east stroudsburg",  "areas": [],  "region": "Pocono Mountains and the Poconos",  "spec": "RVIA certified technician",  "reg": "northeast-pa"
  }
 ];

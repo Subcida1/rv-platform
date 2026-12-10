@@ -214,7 +214,6 @@ function breadcrumbFor(rel, html) {
   if (isGuide) crumbs.push({ name: 'Guides', href: '/guides/' });
   else if (rel.startsWith('manuals/') && rel !== 'manuals/index.html') crumbs.push({ name: 'Manuals', href: '/manuals/' });
   else if (rel.startsWith('directory/') && rel !== 'directory/index.html') crumbs.push({ name: 'Directory', href: '/directory/' });
-  else if (rel.startsWith('business/')) crumbs.push({ name: 'Directory', href: '/directory/' });
   else if (rel.startsWith('tools/') && rel !== 'tools/index.html') crumbs.push({ name: 'Tools', href: '/tools/' });
   else if (rel.startsWith('parts/') && rel !== 'parts/index.html') crumbs.push({ name: 'Parts', href: '/parts/' });
   else if (SECTION_INDEX[rel]) crumbs.push({ name: SECTION_INDEX[rel], href: null });
@@ -244,16 +243,7 @@ function breadcrumbFor(rel, html) {
   const townName = townMatch
     ? (headingOf(fs.readFileSync(path.join(ROOT, rel), 'utf8')) || '').replace(/^RV repair in /, '')
     : null;
-  const bizMatch = rel.match(/^business\/([^/]+)\/[^/]+\.html$/);
-  if (bizMatch) {
-    const lj = JSON.parse(fs.readFileSync(path.join(ROOT, '_data', 'listings', bizMatch[1] + '.json'), 'utf8'));
-    crumbs.push({ name: lj.name, href: '/directory/' + bizMatch[1] });
-    // the H1 is already escaped and the trail escapes again, so decode it first
-    const biz = (headingOf(fs.readFileSync(path.join(ROOT, rel), 'utf8')) || '')
-      .replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
-      .replace(/&amp;/g, '&');
-    if (biz) crumbs.push({ name: biz, href: null });
-  } else if (townMatch) {
+  if (townMatch) {
     const stateFile = townMatch[1];
     let stateName = null;
     try {

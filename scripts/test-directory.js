@@ -262,8 +262,8 @@ check('every card either has a call button or says where the number is',
 check('call buttons are present', withPhone.length > 0, withPhone.length + ' of ' + cards().length);
 check('call buttons are real tel: links', withPhone.length > 0 && withPhone.every(c => /href="tel:\+?[0-9]+"/.test(c)),
   (withPhone[0] && (withPhone[0].match(/href="tel:[^"]*"/) || [])[0]) || '');
-check('every business name opens its profile page on this site',
-  cards().every(c => /listing-name"><a href="\/business\/[a-z]+\/[a-z0-9-]+"/.test(c)));
+check('businesses with a site link to it, and ones without do not',
+  cards().every(c => /listing-name"><a href="https?:\/\//.test(c) || /listing-name">[^<]/.test(c)));
 check('cards are not wrapped in a single link', gridHtml().trim().indexOf('<a ') !== 0);
 
 console.log('\n10. Listings whose website is gone');
@@ -277,7 +277,7 @@ NOSITE.forEach(n => {
   if (i > -1) {
     const c = cards()[i];
     check('  still offers a way to call', /href="tel:/.test(c), (c.match(/href="tel:[^"]*"/) || [])[0]);
-    check('  no link to a dead site', !/listing-go/.test(c) && !/href="https?:/.test(c));
+    check('  no link to a dead site', !/listing-go/.test(c) && !/listing-name"><a/.test(c));
   }
 });
 search('');

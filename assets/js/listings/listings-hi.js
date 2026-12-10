@@ -4,7 +4,7 @@
 window.RV_LISTINGS_HI = [
  {  "n": "Maui Mobile RV Service LLC",  "c": "Maui, HI",  "p": "(772) 242-8383",  "u": "https://mauimobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Maui Mobile RV Service LLC is a mobile RV service that comes to the customer's location on Maui. The site lists 12-volt and 120-volt electric work, plumbing, batteries, dash and roof air conditioners, all appliances, accessory upgrades, solar panels, leveling systems, slide-outs, Aqua Hot and Truma service. It states the technician is RVDA-RVIA certified as an RV service technician and certified service advisor.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Maui",  "spec": "RVDA - RVIA Certified RV Service Technician and Certified Service Advisor",  "reg": "maui-hi",  "pg": "/business/hawaii/maui-mobile-rv-service-llc"
+  ],  "base": null,  "areas": [],  "region": "Maui",  "spec": "RVDA - RVIA Certified RV Service Technician and Certified Service Advisor",  "reg": "maui-hi"
  },
  {  "n": "Colors on Parade",  "c": "Oahu, HI",  "p": "(808) 478-3382",  "u": "https://colorsonparade.com/locations/oahu/oahu-hi-scratch-rv-paint-and-fiberglass-repair/",  "t": "mobile",  "e": false,  "r": false,  "d": "Colors on Parade provides mobile RV body repair on Oahu, focusing on fiberglass repair, gel coat and paint restoration, and scratch and chip repair for RVs, campers, travel trailers and motorhomes. Technicians come to the customer's location with a stocked mobile unit and use the company's EcoSMART small-to-medium area repair technique. It names Kailua, Honolulu, Pearl City, Waipahu, Kapolei, Kaneohe, Haleiwa and the rest of Honolulu County as its service area.",  "g": [
    "mobile tech",
@@ -17,18 +17,18 @@ window.RV_LISTINGS_HI = [
    "kapolei",
    "kaneohe",
    "haleiwa"
-  ],  "region": "Oahu",  "spec": "Mobile RV paint, gel coat and fiberglass repair",  "reg": "oahu-hi",  "pg": "/business/hawaii/colors-on-parade"
+  ],  "region": "Oahu",  "spec": "Mobile RV paint, gel coat and fiberglass repair",  "reg": "oahu-hi"
  },
  {  "n": "Hawaii Surf Campers",  "c": "Wahiawa, HI",  "p": "(808) 797-2808",  "u": "https://www.hawaiisurfcampers.com/automotive",  "t": "center",  "e": false,  "r": false,  "d": "Custom camper van builder and conversion shop on the North Shore of Oahu, working from a shop in Wahiawa. It builds full van conversions from a bare cargo van and upgrades existing builds, covering layout, carpentry, electrical, plumbing, and finishing. It also services and repairs Volkswagen vans, including the camper portion of Westfalia models.",  "g": [
    "van conversion",
    "camper repair",
    "RV service"
-  ],  "base": "wahiawa",  "areas": [],  "region": null,  "spec": "shop only, no mobile; main work is van builds and conversions",  "reg": "oahu-hi",  "pg": "/business/hawaii/hawaii-surf-campers"
+  ],  "base": "wahiawa",  "areas": [],  "region": null,  "spec": "shop only, no mobile; main work is van builds and conversions",  "reg": "oahu-hi"
  },
  {  "n": "Fibrenew Hawaii",  "c": "Honolulu, HI",  "p": "(808) 302-0113",  "u": "https://www.fibrenew.com/hawaii/rv-motorhome-camper-interior-repair-restoration/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile restoration service that repairs RV interiors, covering motorhomes, camping trailers, vans, fifth wheels, fold downs, expandables, and toy haulers. It specializes in repair and restoration of interior components such as leather furniture, vinyl lino floors, plastic molding and trim, and fabric. It also performs on-lot repairs and warranty work for RV dealers.",  "g": [
    "RV interior repair",
    "mobile tech",
    "upholstery"
-  ],  "base": "honolulu",  "areas": [],  "region": null,  "spec": null,  "reg": "oahu-hi",  "pg": "/business/hawaii/fibrenew-hawaii"
+  ],  "base": "honolulu",  "areas": [],  "region": null,  "spec": null,  "reg": "oahu-hi"
  }
 ];

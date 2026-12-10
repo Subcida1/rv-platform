@@ -91,11 +91,6 @@ def published_pages():
         for name in filenames:
             if name.endswith(".html"):
                 rel = os.path.relpath(os.path.join(dirpath, name), ROOT).replace(os.sep, "/")
-                if rel.startswith("business/"):
-                    # a profile is submitted only once its owner has claimed it
-                    with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
-                        if 'content="noindex' in fh.read():
-                            continue
                 if rel not in UNLISTED and not RETIRED_TOWN_PAGES.match(rel):
                     pages.append(rel)
     return sorted(pages)

@@ -16,26 +16,26 @@ window.RV_LISTINGS_NC = [
    "four oaks",
    "clayton",
    "zebulon"
-  ],  "region": "Eastern North Carolina",  "spec": null,  "reg": "coast-nc",  "pg": "/business/northcarolina/links-rv-services-llc"
+  ],  "region": "Eastern North Carolina",  "spec": null,  "reg": "coast-nc"
  },
  {  "n": "Select RV Service",  "c": "Fayetteville, NC",  "p": "910-304-5665",  "u": "https://selectrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Select RV Service is a Fayetteville mobile RV repair and service business. Its site says it offers mobile RV repair and mobile RV service, coming directly to the customer. It is based in Fayetteville, North Carolina.",  "g": [
    "mobile tech"
   ],  "base": "fayetteville",  "areas": [
    "fayetteville"
-  ],  "region": null,  "spec": null,  "reg": "sandhills-nc",  "pg": "/business/northcarolina/select-rv-service"
+  ],  "region": null,  "spec": null,  "reg": "sandhills-nc"
  },
  {  "n": "Harrell's Tire & Auto Service",  "c": "Fayetteville, NC",  "p": "(910) 483-7074",  "u": "https://harrellsauto.com/rv-repair-and-tires/",  "t": "center",  "e": false,  "r": true,  "d": "Harrell's Tire & Auto Service provides RV maintenance, repairs and tire service at its Gillespie Street facility in Fayetteville. The site lists RV and trailer repair including engines, transmission services, brakes and electrical systems. It also offers RV winterization and de-winterization.",  "g": [
    "service center",
    "roadside / chassis"
   ],  "base": "fayetteville",  "areas": [
    "fayetteville"
-  ],  "region": null,  "spec": null,  "reg": "sandhills-nc",  "pg": "/business/northcarolina/harrells-tire-and-auto-service"
+  ],  "region": null,  "spec": null,  "reg": "sandhills-nc"
  },
  {  "n": "RV & Camper Refrigeration, Inc.",  "c": "Monroe, NC",  "p": "(704) 821-9119",  "u": "https://rvcrcarolina.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV & Camper Refrigeration, Inc. is a family owned and operated RV repair shop in Monroe with over 40 years of experience. Its site says it repairs camper-oriented systems including air conditioners, awnings, furnaces, plumbing, refrigerators and roofs. It is a certified Dometic and Norcold warranty center.",  "g": [
    "service center"
   ],  "base": "monroe",  "areas": [
    "monroe"
-  ],  "region": null,  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/rv-and-camper-refrigeration-inc"
+  ],  "region": null,  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Guardians of the Journey",  "c": "Indian Trail, NC",  "p": "(980) 399-4375",  "u": "https://www.guardiansofthejourney.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Guardians of the Journey is a veteran-owned, certified mobile RV repair service based in Indian Trail. It brings repairs to the customer's home, campground or storage facility with no towing. The site lists service across the greater Charlotte region in North Carolina and South Carolina.",  "g": [
    "mobile tech"
@@ -50,7 +50,7 @@ window.RV_LISTINGS_NC = [
    "huntersville",
    "waxhaw",
    "kannapolis"
-  ],  "region": null,  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/guardians-of-the-journey"
+  ],  "region": null,  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Mobile RV Repair of Charlotte",  "c": "Charlotte, NC",  "p": "704-970-6275",  "u": "https://mobilervrepaircharlotte.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile RV Repair of Charlotte is a mobile RV repair company serving North Carolina and South Carolina. Technicians travel to the customer's location and handle systems such as air conditioning, electrical, plumbing, appliances and slide-outs. The site offers emergency RV repair for problems such as electrical failures and stuck slide-outs.",  "g": [
    "mobile tech",
@@ -63,13 +63,13 @@ window.RV_LISTINGS_NC = [
    "concord",
    "indian trail",
    "gastonia"
-  ],  "region": null,  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/mobile-rv-repair-of-charlotte"
+  ],  "region": null,  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Quality RV",  "c": "Belmont, NC",  "p": "704-827-9299",  "u": "https://qualityrvnc.com/",  "t": "center",  "e": false,  "r": false,  "d": "Quality RV is a family owned and operated RV service and repair business in Belmont, serving the Charlotte area since 1995. The site says it offers complete repair and maintenance for all RV types, including roof repair, plumbing, electrical and appliances. It is located off I-85 between Charlotte and Gastonia.",  "g": [
    "service center"
   ],  "base": "belmont",  "areas": [
    "belmont"
-  ],  "region": null,  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/quality-rv"
+  ],  "region": null,  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Robert's RV Repair",  "c": "Chapel Hill, NC",  "p": "(919) 704 6082",  "u": "https://www.robertsrvrepairnc.com/",  "t": "both",  "e": true,  "r": false,  "d": "Robert's RV Repair runs a drop-off RV repair shop in Chapel Hill and also charges a mobile service fee to come to the customer. The site lists repairs and maintenance including roof, flooring, plumbing, refrigerators, A/C, electrical, slide-outs and axles and bearings. It states that all weekend calls are subject to unscheduled emergency service rates.",  "g": [
    "service center",
@@ -77,7 +77,7 @@ window.RV_LISTINGS_NC = [
    "emergency"
   ],  "base": "chapel hill",  "areas": [
    "chapel hill"
-  ],  "region": null,  "spec": "our shop operates on a drop-off only basis",  "reg": "triangle-nc",  "pg": "/business/northcarolina/roberts-rv-repair"
+  ],  "region": null,  "spec": "our shop operates on a drop-off only basis",  "reg": "triangle-nc"
  },
  {  "n": "Tarheel Mobile RV Service, LLC",  "c": "Pilot Mountain, NC",  "p": "336-368-0190",  "u": "https://tarheelmobilervservice.com/",  "t": "both",  "e": true,  "r": false,  "d": "Tarheel Mobile RV Service, LLC brings RV repair and maintenance to the customer or works from its Pilot Mountain service center. The site says it provides all types of RV repair and lists air conditioning, heating, electrical, plumbing, appliances, LP systems, generators and inverters. It offers 24-hour emergency service and has served owners since 1996.",  "g": [
    "mobile tech",
@@ -93,47 +93,47 @@ window.RV_LISTINGS_NC = [
    "pinnacle",
    "rural hall",
    "tobaccoville"
-  ],  "region": null,  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/tarheel-mobile-rv-service-llc"
+  ],  "region": null,  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "CentralNCRV",  "c": "Salisbury, NC",  "p": "(704) 798-3474",  "u": "https://www.centralncrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "CentralNCRV specializes in mobile RV repair designed for the customer's convenience. It lists interior and exterior repairs, electrical and plumbing services, pre and post-trip inspections, winterizing and general maintenance. The site states it services areas within a 50 mile radius of Salisbury.",  "g": [
    "mobile tech"
-  ],  "base": "salisbury",  "areas": [],  "region": "areas within a 50 mile radius from Salisbury, NC",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/centralncrv"
+  ],  "base": "salisbury",  "areas": [],  "region": "areas within a 50 mile radius from Salisbury, NC",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Piedmont RV Center",  "c": "Salisbury, NC",  "p": "+1 704-286-6985",  "u": "https://piedmontrvcenter.com/mobile/",  "t": "both",  "e": true,  "r": true,  "d": "Piedmont RV Center runs a Salisbury shop and a mobile RV service that comes to the customer's home, campsite or storage facility. Its site offers electrical, plumbing, appliance and slide-out work on the road, and a dedicated chassis service covering engine, drivetrain, brake and suspension systems on Freightliner, Spartan, Ford, Workhorse and Mercedes chassis. Mobile service is available for scheduled maintenance and emergency repairs.",  "g": [
    "service center",
    "mobile tech",
    "roadside / chassis",
    "emergency"
-  ],  "base": "salisbury",  "areas": [],  "region": "Piedmont region of North Carolina",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/piedmont-rv-center"
+  ],  "base": "salisbury",  "areas": [],  "region": "Piedmont region of North Carolina",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "RRR Custom RV Services",  "c": "Salisbury, NC",  "p": "(704) 267-3330",  "u": "https://www.triple-r-rv.com/mobile-service",  "t": "mobile",  "e": true,  "r": false,  "d": "RRR Custom RV Services is a mobile RV service based in Salisbury. The site describes it as the most affordable mobile RV service in the area and says appointments must be scheduled in advance unless paying the Emergency/After-Hours Labor Rate. It carries common electrical, plumbing and hardware parts on the service call.",  "g": [
    "mobile tech",
    "emergency"
   ],  "base": "salisbury",  "areas": [
    "salisbury"
-  ],  "region": null,  "spec": "there are instances where the specific part needed for your service may not be immediately available",  "reg": "piedmont-nc",  "pg": "/business/northcarolina/rrr-custom-rv-services"
+  ],  "region": null,  "spec": "there are instances where the specific part needed for your service may not be immediately available",  "reg": "piedmont-nc"
  },
  {  "n": "Reliant RV Services LLC",  "c": "Winston-Salem, NC",  "p": "336-257-4180",  "u": "http://reliantrvservices.net/",  "t": "center",  "e": false,  "r": false,  "d": "Reliant RV Services LLC provides RV repair and maintenance in Winston-Salem and surrounding areas. Its site says it specializes in repair and maintenance services for all types of RVs. Listed work includes hydraulic leveling and slide systems repair and A/C maintenance.",  "g": [
    "service center"
   ],  "base": "winston-salem",  "areas": [
    "winston-salem"
-  ],  "region": null,  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/reliant-rv-services-llc"
+  ],  "region": null,  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Worldwide Auto Body 2",  "c": "Winston-Salem, NC",  "p": "336.992.5678",  "u": "https://www.worldwideautobodync.com/recreational-vehicles/",  "t": "center",  "e": false,  "r": false,  "d": "Worldwide Auto Body 2 provides collision repair and restoration for recreational vehicles including RVs, campers, buses and motorcoaches. The site lists painting, panel replacements, decals and striping, roof replacements, fiberglass repairs and detailing. It works with all insurance claims from its Winston Salem location.",  "g": [
    "service center"
   ],  "base": "winston-salem",  "areas": [
    "winston-salem"
-  ],  "region": null,  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/worldwide-auto-body-2"
+  ],  "region": null,  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Nomad Mobile RV Services",  "c": "Sanford, NC",  "p": "(919-285-1403)",  "u": "https://www.nomadmobilervservices.com/sanford-nc",  "t": "mobile",  "e": false,  "r": false,  "d": "Nomad Mobile RV Services is a veteran-owned mobile RV repair service that travels to the customer instead of the customer towing to a shop. The Sanford page says it takes care of campers in and around the Sanford area. Its listed services include RV warranty inspections, pre-trip inspections, AC repair, appliance repair, accessory installation, battery change and winterization.",  "g": [
    "mobile tech"
   ],  "base": "sanford",  "areas": [
    "sanford"
-  ],  "region": null,  "spec": null,  "reg": "triangle-nc",  "pg": "/business/northcarolina/nomad-mobile-rv-services"
+  ],  "region": null,  "spec": null,  "reg": "triangle-nc"
  },
  {  "n": "Pathway RV Services",  "c": "Durham, NC",  "p": "919-899-5578",  "u": "https://pathwayrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Pathway RV Services is a fully mobile RV repair, inspection and maintenance business working from Durham. Its site says the master certified technician comes to the customer's location within a 30 mile service radius of Durham, with extended service available for a fee. It handles diagnostics and repairs of electrical, plumbing, appliances and LP/propane systems.",  "g": [
    "mobile tech"
-  ],  "base": "durham",  "areas": [],  "region": "30-mile service radius of Durham",  "spec": null,  "reg": "triangle-nc",  "pg": "/business/northcarolina/pathway-rv-services"
+  ],  "base": "durham",  "areas": [],  "region": "30-mile service radius of Durham",  "spec": null,  "reg": "triangle-nc"
  },
  {  "n": "Stream RV",  "c": "Creedmoor, NC",  "p": "919-891-9577",  "u": "https://www.streamrv.com/service/rv-roof-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Stream RV is an RV repair shop in Creedmoor that inspects, reseals, repairs and replaces RV roofs of every type, including rubber, fiberglass and aluminum. The site says its shop is about 25 minutes north of Raleigh and Durham and that most roof work comes from Raleigh, Durham, Wake Forest, Cary and Chapel Hill. It works on motorhomes, travel trailers, fifth wheels and camper vans.",  "g": [
    "service center"
@@ -148,49 +148,49 @@ window.RV_LISTINGS_NC = [
    "butner",
    "youngsville",
    "louisburg"
-  ],  "region": null,  "spec": null,  "reg": "triangle-nc",  "pg": "/business/northcarolina/stream-rv"
+  ],  "region": null,  "spec": null,  "reg": "triangle-nc"
  },
  {  "n": "Brisbon Automotive",  "c": "Raleigh, NC",  "p": "(984) 209-4595",  "u": "https://www.brisbonauto.com/airstream-repair-raleigh/",  "t": "center",  "e": false,  "r": true,  "d": "Brisbon Automotive provides expert chassis repair and maintenance for motorized RVs in North Raleigh. The site says it handles drivetrain, suspension, braking and chassis electrical systems on platforms including Mercedes-Benz Sprinter, Ram ProMaster, Ford and Chevrolet/Workhorse. It states that its services cover the chassis only and it does not service the house components.",  "g": [
    "roadside / chassis"
   ],  "base": "raleigh",  "areas": [
    "raleigh"
-  ],  "region": null,  "spec": "Our services cover the chassis only; we do not service the “house” components (appliances, plumbing, living quarters, etc.).",  "reg": "triangle-nc",  "pg": "/business/northcarolina/brisbon-automotive"
+  ],  "region": null,  "spec": "Our services cover the chassis only; we do not service the “house” components (appliances, plumbing, living quarters, etc.).",  "reg": "triangle-nc"
  },
  {  "n": "RV SERVICES",  "c": "Asheville, NC",  "p": "(828) 553-7111",  "u": "https://rvservices.net/",  "t": "center",  "e": false,  "r": false,  "d": "RV SERVICES is an RV repair and maintenance business in Asheville that says it services rather than sells RVs. The site says it offers a full range of services for Class A, B and C motorhomes, slide-ins, travel trailers, horse trailers and fifth wheels. It operates by appointment and offers pre-trip inspections and special-order parts.",  "g": [
    "service center"
   ],  "base": "asheville",  "areas": [
    "asheville"
-  ],  "region": null,  "spec": "We do operate by appointment",  "reg": "mountains-nc",  "pg": "/business/northcarolina/rv-services"
+  ],  "region": null,  "spec": "We do operate by appointment",  "reg": "mountains-nc"
  },
  {  "n": "Carolina RV Sales and Service",  "c": "Asheville, NC",  "p": "(828) 778-0000",  "u": "https://www.carolinarvnc.com/service.aspx",  "t": "center",  "e": false,  "r": false,  "d": "Carolina RV Sales and Service is a family owned and operated RV repair shop on Brevard Road in Asheville. The site says it is a one-stop RV repair specialist for Hendersonville, Asheville and all of Western North Carolina. Listed work includes roof replacement, storm and collision damage repair, appliance repair, winterization, water damage repair and roof reseal.",  "g": [
    "service center"
   ],  "base": "asheville",  "areas": [
    "hendersonville",
    "asheville"
-  ],  "region": "Western North Carolina",  "spec": null,  "reg": "mountains-nc",  "pg": "/business/northcarolina/carolina-rv-sales-and-service"
+  ],  "region": "Western North Carolina",  "spec": null,  "reg": "mountains-nc"
  },
  {  "n": "On Site RV Repair LLC",  "c": "Hendersonville, NC",  "p": "(828) 337-9236",  "u": "https://www.onsitervrepairllc.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "On Site RV Repair LLC is a mobile RV repair service based in Hendersonville. Its site says the repair comes to the customer's campsite, driveway or storage lot across Western North Carolina. Listed work includes roof, seals and leak repair, plumbing and tanks, electrical and power systems, appliances and climate control.",  "g": [
    "mobile tech"
-  ],  "base": "hendersonville",  "areas": [],  "region": "Western North Carolina",  "spec": "Some jobs need a lift or specialty equipment.",  "reg": "mountains-nc",  "pg": "/business/northcarolina/on-site-rv-repair-llc"
+  ],  "base": "hendersonville",  "areas": [],  "region": "Western North Carolina",  "spec": "Some jobs need a lift or specialty equipment.",  "reg": "mountains-nc"
  },
  {  "n": "M & R RV Repair",  "c": "Hickory, NC",  "p": "(828) 855-1037",  "u": "https://www.mandrrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "M & R RV Repair is a family owned and operated shop in Hickory, serving the community since 1991. The site says it is a one-stop shop for RV repair and that it services campers, RVs, boats, ATVs and other recreational vehicles. It is licensed and insured.",  "g": [
    "service center"
   ],  "base": "hickory",  "areas": [
    "hickory"
-  ],  "region": null,  "spec": null,  "reg": "mountains-nc",  "pg": "/business/northcarolina/m-and-r-rv-repair"
+  ],  "region": null,  "spec": null,  "reg": "mountains-nc"
  },
  {  "n": "Sunrise Camping Center",  "c": "Hickory, NC",  "p": "828-855-9446",  "u": "https://www.sunrisecampingcenter.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Sunrise Camping Center is an RV dealership and service center in Hickory. The site says it specializes in all types of RV maintenance, including RV trailer and travel trailer repair. It provides service in the greater Hickory area and accepts service appointments by phone.",  "g": [
    "service center"
   ],  "base": "hickory",  "areas": [
    "hickory"
-  ],  "region": null,  "spec": null,  "reg": "mountains-nc",  "pg": "/business/northcarolina/sunrise-camping-center"
+  ],  "region": null,  "spec": null,  "reg": "mountains-nc"
  },
  {  "n": "Jason Templin RV Service",  "c": "Statesville, NC",  "p": "980-253-1721",  "u": "https://jasontemplinrvservice.com/",  "t": "both",  "e": false,  "r": false,  "d": "Jason Templin RV Service offers mobile and in-shop RV repair and maintenance at the crossroads of I-40 and I-77 in Statesville. The site says it provides expert repair and maintenance services to keep every RV system working. It is an authorized Aqua-Hot dealer offering Aqua-Hot and Oasis heating system service and warranty repair.",  "g": [
    "mobile tech",
    "service center"
   ],  "base": "statesville",  "areas": [
    "statesville"
-  ],  "region": null,  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/jason-templin-rv-service"
+  ],  "region": null,  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "BPL RV Service & Repairs",  "c": "Candler, NC",  "p": "(910) 465-2119",  "u": "https://bplrv.services/",  "t": "mobile",  "e": false,  "r": false,  "d": "BPL RV Service & Repairs is a mobile RV tech business based in Candler. The site says it is mobile only with no store front or shop and that it comes to the customer. It lists solar installations, electronic repairs, inverters, converters and power centers, and serves Waynesville, Maggie Valley, Canton, Candler, Franklin and Asheville.",  "g": [
    "mobile tech"
@@ -201,7 +201,7 @@ window.RV_LISTINGS_NC = [
    "candler",
    "franklin",
    "asheville"
-  ],  "region": null,  "spec": "Local and trusted! RV Mobile only, no store front, or shop!",  "reg": "mountains-nc",  "pg": "/business/northcarolina/bpl-rv-service-and-repairs"
+  ],  "region": null,  "spec": "Local and trusted! RV Mobile only, no store front, or shop!",  "reg": "mountains-nc"
  },
  {  "n": "Owens Mobile RV Repair & Maintenance",  "c": "Maggie Valley, NC",  "p": "828-332-1523",  "u": "https://www.owensrvandmarine.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Owens Mobile RV Repair & Maintenance is a mobile RV repair service run by Master RV Technician Randy Owens. The site says it serves Maggie Valley, Cherokee, Whittier, Sylva, Franklin, Bryson City and Waynesville. It states it does not do awnings, drive train or engine work, tires or axles, or structural repairs.",  "g": [
    "mobile tech"
@@ -213,28 +213,28 @@ window.RV_LISTINGS_NC = [
    "franklin",
    "bryson city",
    "waynesville"
-  ],  "region": null,  "spec": "I do not do awnings, drive train/engine work, tires/axels or structural repairs.",  "reg": "mountains-nc",  "pg": "/business/northcarolina/owens-mobile-rv-repair-and-maintenance"
+  ],  "region": null,  "spec": "I do not do awnings, drive train/engine work, tires/axels or structural repairs.",  "reg": "mountains-nc"
  },
  {  "n": "Travel Tech Mobile RV Repair & Campground",  "c": "Murphy, NC",  "p": "(833) 434-9787",  "u": "https://www.traveltechrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Travel Tech Mobile RV Repair & Campground is an RV repair business and campground in Murphy. The site says it is mobile and can do repairs at the customer's site, or the customer can stay at its campground while repairs are done. It states all repairs are performed by an RVDA/RVIA certified technician.",  "g": [
    "mobile tech",
    "service center"
   ],  "base": "murphy",  "areas": [
    "murphy"
-  ],  "region": null,  "spec": null,  "reg": "mountains-nc",  "pg": "/business/northcarolina/travel-tech-mobile-rv-repair-and-campground"
+  ],  "region": null,  "spec": null,  "reg": "mountains-nc"
  },
  {  "n": "Leonard's RV",  "c": "Canton, NC",  "p": "(828) 548-1933",  "u": "https://www.leonardsrv.com/rv-roof-repairs",  "t": "both",  "e": false,  "r": false,  "d": "Leonard's RV in Canton specializes in RV roof repairs and other RV repair, storage, rentals and supplies. The site says it offers on-site repairs with its mobile service and can repair an RV at the customer's campsite or home. Listed roof work includes fixing leaks, applying coatings and sealants, replacing rubber roofs and repairing fiberglass roofs.",  "g": [
    "service center",
    "mobile tech"
   ],  "base": "canton",  "areas": [
    "canton"
-  ],  "region": null,  "spec": null,  "reg": "mountains-nc",  "pg": "/business/northcarolina/leonards-rv"
+  ],  "region": null,  "spec": null,  "reg": "mountains-nc"
  },
  {  "n": "New River Tire",  "c": "Boone, NC",  "p": "(828) 262-3700",  "u": "https://www.newrivertire.com/Auto-Repair/RV-Services",  "t": "center",  "e": false,  "r": true,  "d": "New River Tire is an RV service center in Boone. The site says its RV and motorhome technicians keep the vehicle rolling as the manufacturer intended and lists tire repair, A/C service, alignments, brake repair, engine diagnostics and repairs, oil change, preventive maintenance and suspension work. It serves Boone, Rutherwood and Bamboo.",  "g": [
    "service center",
    "roadside / chassis"
   ],  "base": "boone",  "areas": [
    "boone"
-  ],  "region": null,  "spec": null,  "reg": "mountains-nc",  "pg": "/business/northcarolina/new-river-tire"
+  ],  "region": null,  "spec": null,  "reg": "mountains-nc"
  },
  {  "n": "OBX RV Repair",  "c": "Kitty Hawk, NC",  "p": "(252) 573-5556",  "u": "https://obxrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "OBX RV Repair is a mobile RV repair business based in Kitty Hawk serving the northern Outer Banks. The site says it comes to the RV and fixes appliances, slides, water, electrical, roof and tires on-site. It serves Kitty Hawk, Nags Head, Kill Devil Hills, Manteo, Wanchese, Manns Harbor and Rodanthe, and welcomes emergency calls.",  "g": [
    "mobile tech",
@@ -247,7 +247,7 @@ window.RV_LISTINGS_NC = [
    "wanchese",
    "manns harbor",
    "rodanthe"
-  ],  "region": null,  "spec": null,  "reg": "outer-banks-nc",  "pg": "/business/northcarolina/obx-rv-repair"
+  ],  "region": null,  "spec": null,  "reg": "outer-banks-nc"
  },
  {  "n": "Route 12 Mobile RV Repair",  "c": "Kitty Hawk, NC",  "p": "252-599-0808",  "u": "https://www.route12rvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Route 12 Mobile RV Repair is a mobile RV, camper and travel trailer service on the Outer Banks. The site says it is mobile and comes to the customer and that its technician is a Master Certified Technician. It lists annual maintenance, winterizing, pre-trip inspections, water heater, refrigerator, air conditioner, electrical, furnace and water system repairs.",  "g": [
    "mobile tech"
@@ -257,7 +257,7 @@ window.RV_LISTINGS_NC = [
    "rodanthe",
    "waves",
    "buxton"
-  ],  "region": "the Outer Banks",  "spec": null,  "reg": "outer-banks-nc",  "pg": "/business/northcarolina/route-12-mobile-rv-repair"
+  ],  "region": "the Outer Banks",  "spec": null,  "reg": "outer-banks-nc"
  },
  {  "n": "RVRX Mobile RV Repair LLC",  "c": "Holden Beach, NC",  "p": "(910) 712-6623",  "u": "https://rvrx.net/",  "t": "mobile",  "e": false,  "r": false,  "d": "RVRX Mobile RV Repair LLC is a mobile RV repair business serving coastal Brunswick County. The site says the repair comes to the customer at campgrounds, RV resorts, vacation rentals and homes with no towing. Listed services include electrical diagnostics, plumbing repairs, air conditioning, water heaters, refrigerators, generator service and roof leak diagnostics.",  "g": [
    "mobile tech"
@@ -269,44 +269,44 @@ window.RV_LISTINGS_NC = [
    "calabash",
    "oak island",
    "southport"
-  ],  "region": "Coastal Brunswick County",  "spec": null,  "reg": "coast-nc",  "pg": "/business/northcarolina/rvrx-mobile-rv-repair-llc"
+  ],  "region": "Coastal Brunswick County",  "spec": null,  "reg": "coast-nc"
  },
  {  "n": "Rex & Sons RVs",  "c": "Castle Hayne, NC",  "p": "910-793-2894",  "u": "https://www.rexandsonsrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Rex & Sons RVs is a family owned and operated RV dealer and service center in Castle Hayne. The site says certified technicians keep the RV road-ready and lists service packages for roof inspection, A/C, generator, slide-out, wheel bearings, water heater, furnace and black and gray tank service. It is a member of the Route 66 RV Network.",  "g": [
    "service center"
   ],  "base": "castle hayne",  "areas": [
    "castle hayne"
-  ],  "region": null,  "spec": null,  "reg": "coast-nc",  "pg": "/business/northcarolina/rex-and-sons-rvs"
+  ],  "region": null,  "spec": null,  "reg": "coast-nc"
  },
  {  "n": "Howard RV Center",  "c": "Wilmington, NC",  "p": "910-791-5371",  "u": "https://www.hrvc.com/",  "t": "center",  "e": false,  "r": false,  "d": "Howard RV Center is an RV dealership in Wilmington with a large RV service center. The site says its service center can service any type of RV, even large high-end luxury bus style RVs, and that most technicians are RVIA/RVDA certified and factory trained. It has a stocked RV parts and accessories store.",  "g": [
    "service center"
   ],  "base": "wilmington",  "areas": [
    "wilmington"
-  ],  "region": "SE North Carolina",  "spec": null,  "reg": "coast-nc",  "pg": "/business/northcarolina/howard-rv-center"
+  ],  "region": "SE North Carolina",  "spec": null,  "reg": "coast-nc"
  },
  {  "n": "Daly RV",  "c": "Goldsboro, NC",  "p": "919-734-4616",  "u": "https://dalyrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Daly RV is an RV dealer in Goldsboro opened in 1997 by Alan and Marie Daly. The site says the dealership is backed by a fully equipped Service Department with experienced technicians. It offers travel trailers, fifth wheels and destination trailers supported by a parts and accessories department.",  "g": [
    "service center"
   ],  "base": "goldsboro",  "areas": [
    "goldsboro"
-  ],  "region": null,  "spec": null,  "reg": "coast-nc",  "pg": "/business/northcarolina/daly-rv"
+  ],  "region": null,  "spec": null,  "reg": "coast-nc"
  },
  {  "n": "SunlitMobileRV",  "c": "Edenton, NC",  "p": "919-670-5505",  "u": "https://sunlitmobilerv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "SunlitMobileRV is an RVTAA certified mobile RV repair and solar installation business serving Edenton and surrounding areas. The site says it has the technical knowledge and skills to build, test, inspect, repair, service and maintain recreational vehicles and their systems. It handles RV propane, electrical, water systems, water heaters and furnaces, air conditioning and refrigerators.",  "g": [
    "mobile tech",
    "emergency"
   ],  "base": "edenton",  "areas": [
    "edenton"
-  ],  "region": null,  "spec": null,  "reg": "outer-banks-nc",  "pg": "/business/northcarolina/sunlitmobilerv"
+  ],  "region": null,  "spec": null,  "reg": "outer-banks-nc"
  },
  {  "n": "KG'S MOBILE RV SERVICE AND REPAIR LLC",  "c": "Lilesville, NC",  "p": "(843) 910-2162",  "u": "https://www.kgmobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "KG'S Mobile RV Service and Repair LLC is a mobile RV service based in Lilesville. The site says it offers a wide range of mobile services and comes to the customer with no long waits at a dealership. Listed work includes air conditioning, refrigerators, electrical, generators, furnaces, water heaters, plumbing and wheel bearings.",  "g": [
    "mobile tech"
   ],  "base": "lilesville",  "areas": [
    "lilesville"
-  ],  "region": null,  "spec": null,  "reg": "sandhills-nc",  "pg": "/business/northcarolina/kgs-mobile-rv-service-and-repair-llc"
+  ],  "region": null,  "spec": null,  "reg": "sandhills-nc"
  },
  {  "n": "TJs Quality RV Storage & Repair, Inc.",  "c": "Concord, NC",  "p": "(704) 960-4399",  "u": "https://www.tjsrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "TJs Quality RV Storage & Repair, Inc. is an RV storage and repair business in Concord, founded in 2015 by Thomas Chapman. The site says its technicians have extensive knowledge in motorhomes, fifth wheels and travel trailers and will handle anything from a light bulb change to a complete RV renovation. It also offers indoor and outdoor RV storage.",  "g": [
    "service center"
   ],  "base": "concord",  "areas": [
    "concord"
-  ],  "region": null,  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/tjs-quality-rv-storage-and-repair-inc"
+  ],  "region": null,  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "GSO Mobile RV Repair",  "c": "Greensboro, NC",  "p": "336-736-4480",  "u": "https://gsorv.repair/",  "t": "mobile",  "e": false,  "r": false,  "d": "GSO Mobile RV Repair is a fully mobile RV repair service that comes to the customer's house, campsite, parking lot or storage center. It provides on-site trailer, horse trailer, RV, fifth wheel and camper repair by a Master Certified technician. The site names Alamance and Guilford counties and the stretch from Greensboro to Mebane and Siler City.",  "g": [
    "mobile tech"
@@ -314,7 +314,7 @@ window.RV_LISTINGS_NC = [
    "greensboro",
    "mebane",
    "siler city"
-  ],  "region": "Alamance, Guilford counties",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/gso-mobile-rv-repair"
+  ],  "region": "Alamance, Guilford counties",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Triad RV Repair LLC",  "c": "Lexington, NC",  "p": "(336) 619-0034",  "u": "https://triadrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Triad RV Repair LLC is an RV repair, maintenance, customization and restoration shop in Lexington, serving the region since 2009. The site offers full-service RV repair and states that the shop is conveniently located in Lexington. Its listed service area runs a 50 to 60 mile radius around Lexington.",  "g": [
    "service center"
@@ -337,14 +337,14 @@ window.RV_LISTINGS_NC = [
    "advance",
    "bermuda run",
    "madison"
-  ],  "region": "50-60 miles radius of Lexington, NC",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/triad-rv-repair-llc"
+  ],  "region": "50-60 miles radius of Lexington, NC",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Blue Compass RV",  "c": "Greensboro, NC",  "p": "(336) 993-4518",  "u": "https://www.bluecompassrv.com/locations/north-carolina/greensboro/service",  "t": "center",  "e": false,  "r": true,  "d": "Blue Compass RV runs an RV service center in Greensboro, described as one of the few Airstream-authorized service facilities in central Carolina. The site offers routine maintenance, engine and transmission work, chassis service, electrical systems, plumbing, roof and exterior, and collision repair and body work. It states it is open Monday through Saturday.",  "g": [
    "service center",
    "roadside / chassis"
   ],  "base": "greensboro",  "areas": [
    "greensboro"
-  ],  "region": null,  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/blue-compass-rv"
+  ],  "region": null,  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Complete RV",  "c": "Denver, NC",  "p": "704-489-1515",  "u": "https://completervnc.com/",  "t": "center",  "e": false,  "r": false,  "d": "Complete RV is a family owned and operated RV repair shop in Denver, on the Lake Norman side of the Charlotte metro. The site says the shop works exclusively on RVs and offers full-service interior and exterior maintenance, routine service, repair, paint and refurbishing as well as renovations and custom upgrades. It has 35-plus years of experience and serves Charlotte, Huntersville, Mooresville, Gastonia, Lincolnton and Hickory.",  "g": [
    "service center"
@@ -355,7 +355,7 @@ window.RV_LISTINGS_NC = [
    "gastonia",
    "lincolnton",
    "hickory"
-  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/complete-rv"
+  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Airstream Charlotte",  "c": "Monroe, NC",  "p": "704-764-1643",  "u": "https://www.airstreamcharlotte.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Airstream Charlotte is an RV dealership in Monroe with a service department that works on Airstream and non-Airstream RVs. The site says its service staff and Airstream Certified Technicians can diagnose and repair any RV issue, and it also specializes in hitch work, lift kits, solar and battery upgrades. It offers an inspection package plus propane fill, winterization and generator service.",  "g": [
    "dealer",
@@ -363,7 +363,7 @@ window.RV_LISTINGS_NC = [
   ],  "base": "monroe",  "areas": [
    "monroe",
    "charlotte"
-  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/airstream-charlotte"
+  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Temple RV Repair",  "c": "Rockwell, NC",  "p": "704-471-4949",  "u": "https://templervrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Temple RV Repair is a full-service RV repair business in Rockwell, near Salisbury, that serves the Concord and Charlotte area with a shop and a mobile service that comes to the customer. The site lists solar install and repair, 12V electric, brake and hub service, slide-out and slide topper work, awning fabric, Aqua-Hot and winterization for campers, fifth wheels and motorhomes.",  "g": [
    "service center",
@@ -372,47 +372,47 @@ window.RV_LISTINGS_NC = [
    "rockwell",
    "concord",
    "charlotte"
-  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/temple-rv-repair"
+  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Lake Norman Tire & Auto Center",  "c": "Mooresville, NC",  "p": "(704) 664-8473",  "u": "https://lakenormantire.com/rv-service-repair.php",  "t": "center",  "e": false,  "r": false,  "d": "Lake Norman Tire & Auto Center is a Mooresville repair shop that specializes in RV and trailer repairs alongside truck service. The site says it is certified to perform RV state inspections and handles RV maintenance, engine, hydraulic and brake work, using parts from makers like Lippert Components. It is on River Highway in Mooresville.",  "g": [
    "service center"
   ],  "base": "mooresville",  "areas": [
    "mooresville"
-  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/lake-norman-tire-and-auto-center"
+  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Martin RV Specialists",  "c": "Hudson, NC",  "p": "(828) 759-9500",  "u": "https://www.martinrvspecialists.com/",  "t": "center",  "e": false,  "r": false,  "d": "Martin RV Specialists is an RV repair shop on Hickory Boulevard in Hudson, in the Catawba Valley near Hickory. The site presents the business as RV repair specialists that also hire and train RV repair technicians. It is open Monday through Thursday and Friday mornings.",  "g": [
    "service center"
   ],  "base": "hudson",  "areas": [
    "hudson",
    "hickory"
-  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/martin-rv-specialists"
+  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Country Camping Corner",  "c": "Kings Mountain, NC",  "p": "704-734-0595",  "u": "https://www.countrycamping.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Country Camping Corner is an RV dealer in Kings Mountain with a service department. The site says certified and factory trained technicians handle everything from routine maintenance to major RV repairs on travel trailers, fifth wheels and pop-up campers. It keeps separate store and service hours.",  "g": [
    "dealer",
    "service center"
   ],  "base": "kings mountain",  "areas": [
    "kings mountain"
-  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/country-camping-corner"
+  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Campers Inn RV of Kings Mountain",  "c": "Kings Mountain, NC",  "p": "704-750-7295",  "u": "https://www.campersinn.com/kings-mountain",  "t": "center",  "e": false,  "r": false,  "d": "Campers Inn RV of Kings Mountain is an RV dealership and service center near I-85 in Kings Mountain. The site says its RV Repair and Service Center is staffed by professionally certified technicians, and its RVDA-RVIA certified techs perform the full range of RV service including roofs, brakes, inspections, warranty work and wheel and tire maintenance. Service hours run Monday through Saturday.",  "g": [
    "dealer",
    "service center"
   ],  "base": "kings mountain",  "areas": [
    "kings mountain"
-  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/campers-inn-rv-of-kings-mountain"
+  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Mr. Nobody Tire & Auto",  "c": "Gastonia, NC",  "p": "704-866-9441",  "u": "https://www.mrnobodystire.com/services/rv-services/",  "t": "center",  "e": false,  "r": false,  "d": "Mr. Nobody is a Gastonia tire and auto repair business with a dedicated RV services page. The site says it performs RV repairs and maintenance such as oil changes, tire rotations, brake checks and tune-ups, and diagnoses engine and radiator problems. It has two Gastonia locations, on Long Avenue and Union Road.",  "g": [
    "service center"
   ],  "base": "gastonia",  "areas": [
    "gastonia"
-  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/mr-nobody-tire-and-auto"
+  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Camping World Concord",  "c": "Concord, NC",  "p": "(877) 784-9173",  "u": "https://rv.campingworld.com/dealer/concord-north-carolina",  "t": "center",  "e": false,  "r": false,  "d": "Camping World Concord is an RV dealership and service center next to Charlotte Motor Speedway, formerly Tom Johnson Camping. The site says the location provides full camper service including RV service and maintenance plus a collision and renovation center. It also offers parts, propane, tire installation, inspections and mobile service.",  "g": [
    "dealer",
    "service center"
   ],  "base": "concord",  "areas": [
    "concord"
-  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/camping-world-concord"
+  ],  "region": "Charlotte metro",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Camping World Garner",  "c": "Garner, NC",  "p": "(888) 795-3805",  "u": "https://rv.campingworld.com/dealer/garner-north-carolina/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World Garner is an RV dealership and service center on U.S. Highway 70 in Garner, just off I-40 near Raleigh. The site says it provides complete service and repair for all RV types, including diagnostics, routine maintenance and warranty work. It also handles winterization, appliances, roof repairs and propane.",  "g": [
    "dealer",
@@ -420,7 +420,7 @@ window.RV_LISTINGS_NC = [
   ],  "base": "garner",  "areas": [
    "garner",
    "raleigh"
-  ],  "region": "Triangle",  "spec": null,  "reg": "triangle-nc",  "pg": "/business/northcarolina/camping-world-garner"
+  ],  "region": "Triangle",  "spec": null,  "reg": "triangle-nc"
  },
  {  "n": "Advance RV Service",  "c": "Advance, NC",  "p": "336-203-9055",  "u": "https://www.advancervservice.com/",  "t": "both",  "e": true,  "r": false,  "d": "Advance RV Service is a locally owned RV and trailer repair shop in Advance, in the Winston-Salem area, serving central and western North Carolina. The site says it handles complete RV repair and maintenance from everyday issues to complex mechanical, electrical, plumbing and appliance work, plus roof replacement, solar and lithium upgrades. It offers emergency and mobile service.",  "g": [
    "service center",
@@ -428,13 +428,13 @@ window.RV_LISTINGS_NC = [
    "emergency"
   ],  "base": "advance",  "areas": [
    "advance"
-  ],  "region": "Piedmont Triad",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/advance-rv-service"
+  ],  "region": "Piedmont Triad",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Fatherree & Sons Mobile RV Repair",  "c": "Winston-Salem, NC",  "p": "336-777-6911",  "u": "https://www.fatherreeandsonsrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Fatherree & Sons Mobile RV Repair is a mobile RV repair business covering 30 miles around Winston-Salem and the Piedmont Triad. The site says the business comes to the customer and also operates in Nashville, Tennessee. It lists a Winston-Salem phone number and a Nashville number.",  "g": [
    "mobile tech"
   ],  "base": "winston-salem",  "areas": [
    "winston-salem"
-  ],  "region": "Piedmont Triad",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/fatherree-and-sons-mobile-rv-repair"
+  ],  "region": "Piedmont Triad",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "First Response RV Service",  "c": "Trinity, NC",  "p": "336-685-1514",  "u": "https://firstresponserv.com/about",  "t": "mobile",  "e": false,  "r": false,  "d": "First Response RV Service is a mobile RV repair and inspection business based in Trinity, serving the Piedmont Triad. The site says it is a totally mobile service for RV repair, maintenance and pre-buy inspections, with certified technicians and NRVIA-certified inspectors. Its service list covers furnaces, refrigerators, air conditioners, slide-outs, awnings, hydraulics, water heaters, electrical and plumbing.",  "g": [
    "mobile tech"
@@ -446,7 +446,7 @@ window.RV_LISTINGS_NC = [
    "winston-salem",
    "asheboro",
    "burlington"
-  ],  "region": "Piedmont Triad",  "spec": null,  "reg": "piedmont-nc",  "pg": "/business/northcarolina/first-response-rv-service"
+  ],  "region": "Piedmont Triad",  "spec": null,  "reg": "piedmont-nc"
  },
  {  "n": "Pit Stop Trailers",  "c": "Cary, NC",  "p": "+1 (916) 582 2144",  "u": "https://pitstoptrailers.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Pit Stop Trailers is a mobile RV and trailer repair business based in Cary, serving a 20-mile radius. The site says it services or repairs RVs and trailers and carries out preventative maintenance inspections using a mobile servicing vehicle. Its service area covers Cary, Raleigh, Durham, Chapel Hill, Apex, Garner, Holly Springs and Wake Forest.",  "g": [
    "mobile tech"
@@ -458,6 +458,6 @@ window.RV_LISTINGS_NC = [
    "apex",
    "garner",
    "wake forest"
-  ],  "region": "Triangle",  "spec": null,  "reg": "triangle-nc",  "pg": "/business/northcarolina/pit-stop-trailers"
+  ],  "region": "Triangle",  "spec": null,  "reg": "triangle-nc"
  }
 ];

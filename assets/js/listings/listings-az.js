@@ -16,7 +16,7 @@ window.RV_LISTINGS_AZ = [
    "surprise",
    "goodyear",
    "avondale"
-  ],  "region": "Phoenix metro area",  "reg": "phoenix-valley",  "pg": "/business/arizona/on-the-road-again-rv-service-and-repair"
+  ],  "region": "Phoenix metro area",  "reg": "phoenix-valley"
  },
  {  "n": "PHX Mobile RV Repair",  "c": "Phoenix, AZ",  "p": "602-731-3106",  "u": "https://mobilervrepairofphoenix.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "PHX Mobile RV Repair is a mobile RV repair service based in Phoenix at 4104 S 3rd Ave. Technicians come to your RV at home, at an RV resort or roadside across Phoenix, Scottsdale, Tempe, Mesa, Chandler, Gilbert, Glendale, Peoria, Paradise Valley, Avondale and Goodyear. The site lists the business hours as open 24/7 with emergency service available.",  "g": [
    "mobile",
@@ -33,7 +33,7 @@ window.RV_LISTINGS_AZ = [
    "paradise valley",
    "avondale",
    "goodyear"
-  ],  "region": "the Valley",  "reg": "phoenix-valley",  "pg": "/business/arizona/phx-mobile-rv-repair"
+  ],  "region": "the Valley",  "reg": "phoenix-valley"
  },
  {  "n": "Lucky Luke RV",  "c": "Phoenix, AZ",  "p": "480-433-6776",  "u": "https://luckylukerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Lucky Luke RV is a mobile RV repair service based in the Phoenix metro area that works where your RV sits at your home, campground, storage lot or RV park. It lists coverage of Phoenix, Scottsdale, Mesa, Chandler, Gilbert, Tempe, Peoria, Glendale, Surprise, Queen Creek, Goodyear and Avondale. Service calls start at $79 with labor at $169 per hour.",  "g": [
    "mobile"
@@ -50,7 +50,7 @@ window.RV_LISTINGS_AZ = [
    "queen creek",
    "goodyear",
    "avondale"
-  ],  "region": "Phoenix metro area",  "reg": "phoenix-valley",  "pg": "/business/arizona/lucky-luke-rv"
+  ],  "region": "Phoenix metro area",  "reg": "phoenix-valley"
  },
  {  "n": "Highroad Mobile RV Repair",  "c": "New River, AZ",  "p": "602-892-8925",  "u": "https://azrv.repair/",  "t": "both",  "e": false,  "r": false,  "d": "Highroad Mobile RV Repair runs a mobile unit for on-site AC work and a steel shop in New River for larger projects. The mobile unit serves Anthem, New River, Desert Hills, Cave Creek and North Scottsdale, and the site welcomes clients from all over the valley to the shop. The owner is a former Air Force aircraft mechanic certified through the National RV Technician Training Academy.",  "g": [
    "both"
@@ -59,7 +59,7 @@ window.RV_LISTINGS_AZ = [
    "new river",
    "desert hills",
    "cave creek"
-  ],  "region": "North Phoenix region; North Scottsdale",  "reg": "phoenix-valley",  "pg": "/business/arizona/highroad-mobile-rv-repair"
+  ],  "region": "North Phoenix region; North Scottsdale",  "reg": "phoenix-valley"
  },
  {  "n": "Big's RV Service",  "c": "Flagstaff, AZ",  "p": "928-326-3195",  "u": "https://bigsrvs.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Big's RV Service is a mobile RV repair business based in Northern Arizona that sends technicians to your campsite, driveway or RV park. It serves Flagstaff, Williams, Parks, Bellemont, Munds Park, Camp Verde, Cottonwood and Kachina Village, and a second service area covering Peoria, Glendale, Surprise, Litchfield Park, Goodyear, Buckeye and Sun City. The site states it services RV systems and components, not vehicle engines, chassis or roadside breakdowns.",  "g": [
    "mobile",
@@ -80,7 +80,7 @@ window.RV_LISTINGS_AZ = [
    "goodyear",
    "buckeye",
    "sun city"
-  ],  "region": "Northern Arizona and the Phoenix Valley",  "spec": "Services RV systems and components only, not vehicle engines, chassis, or roadside emergencies/breakdowns.",  "reg": "northern-az",  "pg": "/business/arizona/bigs-rv-service"
+  ],  "region": "Northern Arizona and the Phoenix Valley",  "spec": "Services RV systems and components only, not vehicle engines, chassis, or roadside emergencies/breakdowns.",  "reg": "northern-az"
  },
  {  "n": "T&A Mobile RV Repair",  "c": "Tucson, AZ",  "p": "520.800.3554",  "u": "https://azrv.tech/",  "t": "mobile",  "e": true,  "r": false,  "d": "T&A Mobile RV Repair is a mobile RV repair service based in Tucson that comes to your location instead of a shop. It covers Tucson, Benson and Willcox and lists Pima, Pinal, Cochise and Santa Cruz Counties in Southern Arizona. The site states emergency service is available.",  "g": [
    "mobile",
@@ -89,7 +89,7 @@ window.RV_LISTINGS_AZ = [
    "tucson",
    "benson",
    "willcox"
-  ],  "region": "Pima, Pinal, Cochise and Santa Cruz Counties, Southern Arizona",  "reg": "tucson-south",  "pg": "/business/arizona/t-and-a-mobile-rv-repair"
+  ],  "region": "Pima, Pinal, Cochise and Santa Cruz Counties, Southern Arizona",  "reg": "tucson-south"
  },
  {  "n": "All RV",  "c": "Tucson, AZ",  "p": "520-622-1578",  "u": "https://allrvtucson.com/",  "t": "both",  "e": false,  "r": true,  "d": "All RV is an RV service center at 537 W Grant Road in Tucson with five service bays and mobile service in Pima County. Mobile coverage includes Tucson, Marana, Green Valley, Catalina, Oracle and Vail. The shop lists complete engine and generator service, transmission and oil changes, and complete brake service.",  "g": [
    "both",
@@ -101,32 +101,32 @@ window.RV_LISTINGS_AZ = [
    "catalina",
    "oracle",
    "vail"
-  ],  "region": "Pima County",  "reg": "tucson-south",  "pg": "/business/arizona/all-rv"
+  ],  "region": "Pima County",  "reg": "tucson-south"
  },
  {  "n": "Holmes Tuttle RV Service Center",  "c": "Tucson, AZ",  "p": "(520) 292-3675",  "u": "https://holmestuttlerv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Holmes Tuttle RV Service Center is an RV repair and service shop at 660 W Automall Drive in Tucson. The site states it has the specialized tools, equipment and training for RV repair and service and has served Tucson and Southern Arizona for more than 50 years. Work is drop-off at the shop.",  "g": [
    "center"
   ],  "base": "tucson",  "areas": [
    "tucson"
-  ],  "region": "Southern Arizona",  "reg": "tucson-south",  "pg": "/business/arizona/holmes-tuttle-rv-service-center"
+  ],  "region": "Southern Arizona",  "reg": "tucson-south"
  },
  {  "n": "Carl's RV",  "c": "Tucson, AZ",  "p": "520-889-9900",  "u": "https://carlsrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Carl's RV is a family-owned RV parts and service shop at 3435 E Pennsylvania St in Tucson, in business since 1985. It services motorhomes, coaches, travel trailers, fifth wheels and tent trailers. Work is done at the shop on Monday through Thursday.",  "g": [
    "center"
   ],  "base": "tucson",  "areas": [
    "tucson"
-  ],  "region": null,  "reg": "tucson-south",  "pg": "/business/arizona/carls-rv"
+  ],  "region": null,  "reg": "tucson-south"
  },
  {  "n": "Truck, Coach & Bus of Tucson LLC",  "c": "Tucson, AZ",  "p": "(520) 244-9193",  "u": "https://rvrepairtucson.com/",  "t": "center",  "e": false,  "r": true,  "d": "Truck, Coach & Bus of Tucson LLC is an RV paint, body and mechanic shop at 5255 S Swan Road in Tucson. The site lists diesel and gas engines, brake and suspension work and generator service along with fiberglass and collision repair. It states it is open 24 hours.",  "g": [
    "center",
    "roadside"
   ],  "base": "tucson",  "areas": [
    "tucson"
-  ],  "region": null,  "reg": "tucson-south",  "pg": "/business/arizona/truck-coach-and-bus-of-tucson-llc"
+  ],  "region": null,  "reg": "tucson-south"
  },
  {  "n": "Mobil Tech RV Repair",  "c": "Quartzsite, AZ",  "p": "928-916-3687",  "u": "https://www.mobilervrepairquartzsite.com/",  "t": "both",  "e": false,  "r": false,  "d": "Mobil Tech RV Repair is an RV repair business with a shop at 46147 Hwy 60 in Salome that also sends a mobile unit to customers in Quartzsite and the surrounding area. Services include RV refrigeration, air conditioning, heating, roof restoration and awning repair. Some repairs, such as awning and body damage, are done in the shop.",  "g": [
    "both"
   ],  "base": "salome",  "areas": [
    "quartzsite"
-  ],  "region": "Quartzsite region",  "reg": "colorado-river",  "pg": "/business/arizona/mobil-tech-rv-repair"
+  ],  "region": "Quartzsite region",  "reg": "colorado-river"
  },
  {  "n": "BlackSheep RV LLC",  "c": "Lake Havasu City, AZ",  "p": "928-566-2834",  "u": "https://blacksheeprv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "BlackSheep RV LLC is a mobile RV repair business based in Lake Havasu that comes to your RV. It covers Lake Havasu, Parker and Needles and is available seven days a week from 7:00 AM to 9:30 PM. Services include AC repair, battery systems, refrigerator repair, electrical troubleshooting and water heater service.",  "g": [
    "mobile"
@@ -134,7 +134,7 @@ window.RV_LISTINGS_AZ = [
    "lake havasu city",
    "parker",
    "needles"
-  ],  "region": null,  "reg": "colorado-river",  "pg": "/business/arizona/blacksheep-rv-llc"
+  ],  "region": null,  "reg": "colorado-river"
  },
  {  "n": "Byrd's RV & Marine Repair Center",  "c": "Lake Havasu City, AZ",  "p": "928-412-0450",  "u": "https://byrdsmobile.net/rv-repair/",  "t": "both",  "e": false,  "r": true,  "d": "Byrd's RV & Marine Repair Center is based in Lake Havasu with a shop and mobile service covering up to a 250-mile radius. Onsite mobile repair covers Mohave Valley, Kingman, Bullhead City, Lake Havasu, Parker, Dolan, Lake Mead, Meadview, Needles, Laughlin and Golden Valley. The site states its licensed mechanics do full diagnostics and work on gas and diesel engines, and it offers chassis service with axle welding and frame repair.",  "g": [
    "both",
@@ -150,14 +150,14 @@ window.RV_LISTINGS_AZ = [
    "needles",
    "laughlin",
    "golden valley"
-  ],  "region": "Lake Mead",  "reg": "colorado-river",  "pg": "/business/arizona/byrds-rv-and-marine-repair-center"
+  ],  "region": "Lake Mead",  "reg": "colorado-river"
  },
  {  "n": "ProTech RV Service & Solar",  "c": "Lake Havasu City, AZ",  "p": "(928) 733-8850",  "u": "https://www.ptrvserviceandsolar.com/",  "t": "center",  "e": false,  "r": false,  "d": "ProTech RV Service & Solar is an RV repair and solar shop at 1595 Dover Ave Suite B in Lake Havasu City. It specializes in coach systems, RV electrical diagnostics, Victron solar installations, lithium battery upgrades and RV body repair. It also lists service in Mesa, Arizona and Colorado Springs.",  "g": [
    "center"
   ],  "base": "lake havasu city",  "areas": [
    "lake havasu city",
    "mesa"
-  ],  "region": null,  "reg": "colorado-river",  "pg": "/business/arizona/protech-rv-service-and-solar"
+  ],  "region": null,  "reg": "colorado-river"
  },
  {  "n": "RV Tank Specialist, LLC",  "c": "Cottonwood, AZ",  "p": "(928) 295-0358",  "u": "https://www.rvtankspecialist.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Tank Specialist is a 100% mobile RV repair service based in Cottonwood that comes to your campsite, driveway or storage facility. It serves the Verde Valley including Cottonwood, Camp Verde, Cornville, Jerome, Clarkdale and Rimrock, plus Sedona, Prescott, Flagstaff, Williams, Kingman, Lake Havasu, Peach Springs and Seligman. The technician is diesel certified and the business also does black and gray tank cleaning.",  "g": [
    "mobile"
@@ -181,7 +181,7 @@ window.RV_LISTINGS_AZ = [
    "kingman",
    "peach springs",
    "seligman"
-  ],  "region": "Verde Valley and Northern Arizona; Lake Havasu",  "reg": "northern-az",  "pg": "/business/arizona/rv-tank-specialist-llc"
+  ],  "region": "Verde Valley and Northern Arizona; Lake Havasu",  "reg": "northern-az"
  },
  {  "n": "Aspen RV Mobile RV Repair",  "c": "Camp Verde, AZ",  "p": "928-683-5522",  "u": "https://www.aspenrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Aspen RV is a mobile RV repair and maintenance business serving the Verde Valley. It covers Camp Verde, Cottonwood and Sedona, plus Prescott Valley, Prescott, Flagstaff, Payson, Happy Jack and Mormon Lake. The owner is a Certified Technician through the RVI and RVDA industry associations.",  "g": [
    "mobile"
@@ -195,7 +195,7 @@ window.RV_LISTINGS_AZ = [
    "payson",
    "happy jack",
    "mormon lake"
-  ],  "region": "Verde Valley",  "reg": "northern-az",  "pg": "/business/arizona/aspen-rv-mobile-rv-repair"
+  ],  "region": "Verde Valley",  "reg": "northern-az"
  },
  {  "n": "Verde RV Solutions",  "c": "Camp Verde, AZ",  "p": "480-389-7063",  "u": "https://www.verdervsolutions.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Verde RV Solutions is a mobile RV repair service based out of the Cottonwood and Camp Verde area that comes to you. It handles routine maintenance, indoor and outdoor repairs and emergency services such as slide problems and roof leaks. The site lists Saturday and Sunday as emergency only.",  "g": [
    "mobile",
@@ -203,7 +203,7 @@ window.RV_LISTINGS_AZ = [
   ],  "base": "camp verde",  "areas": [
    "camp verde",
    "cottonwood"
-  ],  "region": null,  "reg": "northern-az",  "pg": "/business/arizona/verde-rv-solutions"
+  ],  "region": null,  "reg": "northern-az"
  },
  {  "n": "MILTECH RV",  "c": "Yuma, AZ",  "p": "515-257-6021",  "u": "https://www.miltechrv.net/yuma-rv-repair",  "t": "mobile",  "e": false,  "r": false,  "d": "MILTECH RV is a certified mobile RV repair, diagnostics and inspection business that comes to your RV park, resort or campground in the Yuma area. It covers Yuma, Fortuna Foothills, Wellton, Somerton and San Luis. It operates in Yuma seasonally from November 12, 2026 to April 15, 2027.",  "g": [
    "mobile"
@@ -213,13 +213,13 @@ window.RV_LISTINGS_AZ = [
    "wellton",
    "somerton",
    "san luis"
-  ],  "region": null,  "spec": "Yuma service is seasonal only: November 12, 2026 to April 15, 2027.",  "reg": "colorado-river",  "pg": "/business/arizona/miltech-rv"
+  ],  "region": null,  "spec": "Yuma service is seasonal only: November 12, 2026 to April 15, 2027.",  "reg": "colorado-river"
  },
  {  "n": "RV Connection and Satellite Electronics, Inc.",  "c": "Yuma, AZ",  "p": "(480) 288-1111",  "u": "https://www.rvconnect.co/rv-service",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Connection and Satellite Electronics, Inc. offers on-site RV repair in Yuma and surrounding areas. Services include RV diagnostics, AC repair, refrigerator, water heater and furnace repairs, roof and awning repair and electrical repair. The business is based at 4475 East 32nd Street in Yuma.",  "g": [
    "mobile"
   ],  "base": "yuma",  "areas": [
    "yuma"
-  ],  "region": null,  "reg": "colorado-river",  "pg": "/business/arizona/rv-connection-and-satellite-electronics-inc"
+  ],  "region": null,  "reg": "colorado-river"
  },
  {  "n": "On The Road Again RV",  "c": "Payson, AZ",  "p": "928-492-6439",  "u": "http://www.ontheroadagainaz.com/",  "t": "both",  "e": false,  "r": false,  "d": "On The Road Again RV is an RV parts, service and repair business in Payson with both a shop and a mobile service covering a 30 mile radius. It works on newer coaches and older ones, does collision repair and restoration, takes warranty and insurance work, and is an authorized dealer and service center for Dometic, Carefree of Colorado, Thetford, Norcold and Zip Dee Awnings. Its own site names the Rim Country towns it serves: Payson, Pine, Strawberry, Star Valley, Tonto Basin, Ox Bow, Forest Lakes, Roosevelt Lake and Happy Jack.",  "g": [
    "Shop and mobile",
@@ -235,7 +235,7 @@ window.RV_LISTINGS_AZ = [
    "tonto basin",
    "forest lakes",
    "happy jack"
-  ],  "region": "Northern Arizona and the I-40 corridor",  "reg": "northern-az",  "pg": "/business/arizona/on-the-road-again-rv"
+  ],  "region": "Northern Arizona and the I-40 corridor",  "reg": "northern-az"
  },
  {  "n": "RV Wise Mobile RV Services",  "c": "Sun City, Peoria and the West Valley, AZ",  "p": "623-301-3423",  "u": "https://www.rvwisemobileservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Wise Mobile RV Services is a mobile RV and camper repair business based in Sun City, Arizona, owned by Master Certified RV Technician and solar installer Melvin Haynes. The site says it comes to the customer at their home, RV resort, driveway or storage lot so the coach never has to be moved, and it repairs air conditioners, Aqua-Hot systems, water heaters, refrigerators, plumbing, slide-outs, leveling systems and roof leaks. It also offers pre-trip, seasonal and pre-purchase inspections.",  "g": [
    "mobile tech",
@@ -244,20 +244,20 @@ window.RV_LISTINGS_AZ = [
   ],  "base": "sun city",  "areas": [
    "surprise",
    "peoria"
-  ],  "region": "Sun City, AZ",  "spec": "mobile RV service",  "reg": "phoenix-valley",  "pg": "/business/arizona/rv-wise-mobile-rv-services"
+  ],  "region": "Sun City, AZ",  "spec": "mobile RV service",  "reg": "phoenix-valley"
  },
  {  "n": "Streamline Mobile RV Repair",  "c": "the East and West Valley, AZ",  "p": "(480) 424-5385",  "u": "https://www.streamlinemobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Streamline Mobile RV Repair is a mobile RV repair business in the Phoenix area that brings service and repairs to wherever the RV is parked. The site says it handles RV maintenance, appliance repair and system repairs, covering electrical diagnostics and rewiring, water leaks, fresh/gray/black tank repair, leveling jacks, roof resealing, AC, furnace and water heater work. It lists emergency RV leveling assistance among its services.",  "g": [
    "mobile tech",
    "rv repair",
    "electrical",
    "appliances"
-  ],  "base": null,  "areas": [],  "region": "the East & West Valley",  "spec": "mobile RV electrical & appliance repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/streamline-mobile-rv-repair"
+  ],  "base": null,  "areas": [],  "region": "the East & West Valley",  "spec": "mobile RV electrical & appliance repair",  "reg": "phoenix-valley"
  },
  {  "n": "Top Notch RV",  "c": "the greater Phoenix metro area, AZ",  "p": "602-831-7475",  "u": "https://topnotchrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Top Notch RV Repairs & Inspections is a mobile RV repair business serving the Phoenix metro area. The site lists technicians with RTVI, Aqua Hot, Spartan Chassis and Winegard certifications plus factory training from Winnebago, Fleetwood, Tiffin, Thor, Jayco/Entegra and others, and says it works on everything from travel trailers to Class A diesel motorhomes. It gives a straight-forward assessment and an accurate estimate before any work begins, with a service call/trip charge starting at $100.",  "g": [
    "mobile tech",
    "rv repair",
    "inspections"
-  ],  "base": null,  "areas": [],  "region": "the Great Phoenix Metro Area",  "spec": "mobile RV repairs & inspections",  "reg": "phoenix-valley",  "pg": "/business/arizona/top-notch-rv"
+  ],  "base": null,  "areas": [],  "region": "the Great Phoenix Metro Area",  "spec": "mobile RV repairs & inspections",  "reg": "phoenix-valley"
  },
  {  "n": "Auto Boss RV",  "c": "Mesa, Gilbert and Chandler, AZ",  "p": "(480) 986-1049",  "u": "https://autobossrv.com/rv-service-mesa-az/",  "t": "center",  "e": false,  "r": true,  "d": "Auto Boss RV is a family-owned RV repair shop on East Main Street in Mesa, Arizona, in business since 1996. The site says it services coach, chassis and comfort systems and specializes in flat tow installations, solar and lithium, roof A/C, Onan generator repair, suspension upgrades and leveling jacks, and it also performs brake service, wheel bearings, pre-trip safety inspections and fluid services. It is shop-based for full diagnostics and tooling.",  "g": [
    "rv service center",
@@ -267,7 +267,7 @@ window.RV_LISTINGS_AZ = [
   ],  "base": "mesa",  "areas": [
    "gilbert",
    "chandler"
-  ],  "region": "Mesa, AZ",  "spec": "RV service & repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/auto-boss-rv"
+  ],  "region": "Mesa, AZ",  "spec": "RV service & repair",  "reg": "phoenix-valley"
  },
  {  "n": "Autobird Mobile RV Repair",  "c": "Gilbert and the greater Phoenix metro area, AZ",  "p": "720-432-5588",  "u": "https://goautobirdrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Autobird Mobile RV Repair is a veteran-owned, family-operated mobile RV repair service based in Gilbert, Arizona. The site says its certified and insured technicians diagnose and repair RVs on site and handle repair, installation, routine service, winterization, warranty repair and recall and service bulletins. It lists Mesa, Gilbert, Apache Junction, Gold Canyon, Chandler, Tempe, Casa Grande, Arizona City and the greater Phoenix metro area as its service area.",  "g": [
    "mobile tech",
@@ -278,32 +278,32 @@ window.RV_LISTINGS_AZ = [
    "apache junction",
    "chandler",
    "tempe"
-  ],  "region": "the greater Phoenix Metro area",  "spec": "mobile RV repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/autobird-mobile-rv-repair"
+  ],  "region": "the greater Phoenix Metro area",  "spec": "mobile RV repair",  "reg": "phoenix-valley"
  },
  {  "n": "Gene's RV",  "c": "Mesa and the Valley of the Sun, AZ",  "p": "480-833-7210",  "u": "https://www.genesrv.com/workstuf/",  "t": "both",  "e": false,  "r": true,  "d": "Gene's RV is a full-service RV repair shop, body shop and parts store at 9624 E. Main St. in Mesa, Arizona. The site says its Master Certified technicians handle regular, warranty, extended warranty and insurance repairs and provide collision repair, paint and body work and limited engine repairs at the shop. It also lists RV air conditioning, furnaces, refrigerators, LP systems, plumbing, electrical, lithium conversions, solar, slide-outs, leveling jacks and generators.",  "g": [
    "rv service center",
    "body shop",
    "collision",
    "mobile tech"
-  ],  "base": "mesa",  "areas": [],  "region": "the valley",  "spec": "RV repair & body shop",  "reg": "phoenix-valley",  "pg": "/business/arizona/genes-rv"
+  ],  "base": "mesa",  "areas": [],  "region": "the valley",  "spec": "RV repair & body shop",  "reg": "phoenix-valley"
  },
  {  "n": "Cassone's RV",  "c": "Mesa and the Phoenix metro, AZ",  "p": "480-357-5200",  "u": "https://cassonesrv.com/service/",  "t": "center",  "e": false,  "r": true,  "d": "Cassone's RV is a full-service RV dealership and repair center in Mesa, Arizona, with a service department for diesel motorhomes and towables. The site says its certified technicians handle roof repair and replacement, slide-out repairs, solar installations, HVAC, plumbing, electrical, leveling systems, generator maintenance and brakes, and that warranty work and insurance claims can be handled. It also does collision and bodywork.",  "g": [
    "rv dealer",
    "service center",
    "collision"
-  ],  "base": "mesa",  "areas": [],  "region": "Mesa, AZ",  "spec": "RV dealer service center",  "reg": "phoenix-valley",  "pg": "/business/arizona/cassones-rv"
+  ],  "base": "mesa",  "areas": [],  "region": "Mesa, AZ",  "spec": "RV dealer service center",  "reg": "phoenix-valley"
  },
  {  "n": "World Wide RV",  "c": "Mesa and the East Valley, AZ",  "p": "480-418-8400",  "u": "https://www.worldwiderv.com/rv-service",  "t": "center",  "e": false,  "r": true,  "d": "World Wide RV is an RV dealership in Mesa, Arizona, whose service and repair facility is staffed with RVDA/RVIA Certified and Master Certified technicians. The site says it handles rubber roof repair and replacement, trailer axle brakes, repairs and alignments, electrical and appliance repairs, bodywork and custom installations, and it performs motorhome chassis service including dash A/C, belts and hoses, jack systems, air bags and steering stabilizers. It is a factory-authorized warranty facility for Jayco, Starcraft and Onan generators.",  "g": [
    "rv dealer",
    "service center",
    "chassis"
-  ],  "base": "mesa",  "areas": [],  "region": "Mesa, AZ",  "spec": "RV dealer service center",  "reg": "phoenix-valley",  "pg": "/business/arizona/world-wide-rv"
+  ],  "base": "mesa",  "areas": [],  "region": "Mesa, AZ",  "spec": "RV dealer service center",  "reg": "phoenix-valley"
  },
  {  "n": "RV Renovators",  "c": "Mesa and the Phoenix metro, AZ",  "p": "480-962-6789",  "u": "https://rvrenovators.com/",  "t": "center",  "e": false,  "r": true,  "d": "RV Renovators is a dedicated RV collision, body paint and repair facility on a 3-acre campus at 2145 E Main St in Mesa, Arizona, in business since 1978. The site says its technicians handle fiberglass reconstruction, metal fabrication, frame straightening, body panel replacement and structural restoration, plus roof and awning repair, water damage restoration and generator service. It works directly with insurance companies as a preferred RV collision repair facility.",  "g": [
    "collision",
    "body shop",
    "rv repair"
-  ],  "base": "mesa",  "areas": [],  "region": "Mesa, AZ",  "spec": "RV collision & body",  "reg": "phoenix-valley",  "pg": "/business/arizona/rv-renovators"
+  ],  "base": "mesa",  "areas": [],  "region": "Mesa, AZ",  "spec": "RV collision & body",  "reg": "phoenix-valley"
  },
  {  "n": "Unlimited Collision & RV",  "c": "Glendale, Peoria and the Phoenix Valley, AZ",  "p": "(623) 979-7565",  "u": "https://www.unlimitedcollisionaz.com/rv-collision-repair/",  "t": "center",  "e": false,  "r": true,  "d": "Unlimited Collision & RV is an RV collision repair and body shop at 6030 N Litchfield Rd in Glendale, Arizona, repairing RV collision damage since 2012. The site says it does full RV collision damage, structural and siding repair, fiberglass and gel-coat repair, roof and slide-out repair, custom paint and interiors, and DOT-certified RV air conditioning repair. It also sets up complimentary towing arrangements and works directly with insurance companies.",  "g": [
    "collision",
@@ -312,14 +312,14 @@ window.RV_LISTINGS_AZ = [
   ],  "base": "glendale",  "areas": [
    "peoria",
    "scottsdale"
-  ],  "region": "Glendale, AZ",  "spec": "RV collision & body",  "reg": "phoenix-valley",  "pg": "/business/arizona/unlimited-collision-and-rv"
+  ],  "region": "Glendale, AZ",  "spec": "RV collision & body",  "reg": "phoenix-valley"
  },
  {  "n": "All Pro Truck Body Shop",  "c": "Glendale and the Phoenix Valley, AZ",  "p": "602.544.4444",  "u": "https://allprotruck.com/truck-body-work/rv-repair/",  "t": "center",  "e": false,  "r": false,  "d": "All Pro Truck Body Shop is an auto body and paint shop at 6502 W Myrtle Ave in Glendale, Arizona, with a dedicated RV division. The site says it is a one-stop RV collision, RV body shop and RV paint shop handling insurance claim repair, fiberglass repair, complete RV paint jobs, custom coach painting, decal removal and replacement and vehicle wraps. It also does aluminum repair and welding, cap repair, siding replacement and sidewall delamination repair.",  "g": [
    "collision",
    "body shop",
    "paint",
    "rv repair"
-  ],  "base": "glendale",  "areas": [],  "region": "Glendale, AZ",  "spec": "RV collision & paint",  "reg": "phoenix-valley",  "pg": "/business/arizona/all-pro-truck-body-shop"
+  ],  "base": "glendale",  "areas": [],  "region": "Glendale, AZ",  "spec": "RV collision & paint",  "reg": "phoenix-valley"
  },
  {  "n": "JC Mobile RV Service",  "c": "Peoria and the Phoenix metro, AZ",  "p": "602-284-8492",  "u": "https://www.jcmobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "JC Mobile RV Service is a mobile RV repair business based in Peoria, Arizona, that comes to the customer in a 16-foot box truck stocked with parts. The site says it specializes in electrical, plumbing and appliance repairs plus routine maintenance and upgrades, and that most calls are fixed in one trip. It serves Peoria, Anthem, Goodyear, Glendale, Surprise, Scottsdale, Cave Creek, Wittman and Wickenburg.",  "g": [
    "mobile tech",
@@ -332,7 +332,7 @@ window.RV_LISTINGS_AZ = [
    "surprise",
    "scottsdale",
    "cave creek"
-  ],  "region": "the Phoenix metro area",  "spec": "mobile RV repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/jc-mobile-rv-service"
+  ],  "region": "the Phoenix metro area",  "spec": "mobile RV repair",  "reg": "phoenix-valley"
  },
  {  "n": "Holt Brothers Certified RV Technicians",  "c": "Glendale, Surprise and the Phoenix metro, AZ",  "p": "623-738-9771",  "u": "https://www.azrvtechs.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Holt Brothers Certified RV Technicians is a family-owned, RVTAA-certified mobile RV repair business serving the Phoenix metro area. The site says the technicians drive to the customer and provide certified repair and maintenance including RV AC, electrical, furnace, generator, plumbing, propane system and rooftop replacement/sealing work. It advertises service to cities including Goodyear, Surprise, Buckeye, Avondale and Glendale.",  "g": [
    "mobile tech",
@@ -344,19 +344,19 @@ window.RV_LISTINGS_AZ = [
    "goodyear",
    "buckeye",
    "avondale"
-  ],  "region": "Arizona",  "spec": "mobile certified RV repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/holt-brothers-certified-rv-technicians"
+  ],  "region": "Arizona",  "spec": "mobile certified RV repair",  "reg": "phoenix-valley"
  },
  {  "n": "RV Mobile Tek LLC",  "c": "Surprise and the West Valley, AZ",  "p": "(623) 244-2232",  "u": "https://www.rvmobiletek.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "RV Mobile Tek LLC is a locally owned mobile RV repair business based in Surprise, Arizona, serving a 35-mile radius since 1993. The site says it is fully mobile and comes to the customer at home, a campground or roadside, handling electrical, plumbing, appliance, roof leak, HVAC and generator repairs plus maintenance. It advertises 24/7 emergency service including weekends and holidays.",  "g": [
    "mobile tech",
    "rv repair",
    "emergency"
-  ],  "base": "surprise",  "areas": [],  "region": "Surprise, AZ",  "spec": "mobile RV repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/rv-mobile-tek-llc"
+  ],  "base": "surprise",  "areas": [],  "region": "Surprise, AZ",  "spec": "mobile RV repair",  "reg": "phoenix-valley"
  },
  {  "n": "Happy Camper RV Repair",  "c": "Buckeye and the West Valley, AZ",  "p": "(619) 550-9293",  "u": "https://happycamperrvaz.com/",  "t": "both",  "e": false,  "r": false,  "d": "Happy Camper RV Repair is an RV service and repair business at 22342 W Hilton Avenue in Buckeye, Arizona, run by an NRVTA/RVTAA Certified Advanced RV Technician who is a local Buckeye resident. The site says it works at the customer's place or its own and handles air conditioning, refrigerator, water heater/furnace and slide-out repair, electrical and plumbing repair/installation, trailer wiring and battery/converter/inverter work. It also does roof repair/maintenance and tank cleaning and sanitization.",  "g": [
    "rv repair",
    "mobile tech",
    "tanks"
-  ],  "base": "buckeye",  "areas": [],  "region": "Buckeye, AZ",  "spec": "mobile RV repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/happy-camper-rv-repair"
+  ],  "base": "buckeye",  "areas": [],  "region": "Buckeye, AZ",  "spec": "mobile RV repair",  "reg": "phoenix-valley"
  },
  {  "n": "Desert RV Parts & Service LLC",  "c": "Apache Junction and the East Valley, AZ",  "p": "(480) 986-5140",  "u": "https://www.desertrvaz.com/recreational-vehicle-services",  "t": "both",  "e": false,  "r": true,  "d": "Desert RV Parts & Service LLC is an RVIA and RVAA-certified RV parts and service business at 11325 E Apache Trail in Apache Junction, Arizona, in business since 1986. The site says it offers both mobile and in-house service with a 90-day labor guarantee, covering travel trailer and fifth-wheel brakes and suspensions, refrigerators, plumbing, generators, appliances, 12V/120V electrical, heating, roof air conditioning and holding tanks. It works with all major extended warranty companies and also opened a Mesa location.",  "g": [
    "rv service center",
@@ -365,19 +365,19 @@ window.RV_LISTINGS_AZ = [
    "parts"
   ],  "base": "apache junction",  "areas": [
    "mesa"
-  ],  "region": "Apache Junction, AZ",  "spec": "RV parts & service",  "reg": "phoenix-valley",  "pg": "/business/arizona/desert-rv-parts-and-service-llc"
+  ],  "region": "Apache Junction, AZ",  "spec": "RV parts & service",  "reg": "phoenix-valley"
  },
  {  "n": "ASAP Mobile RV Service LLC",  "c": "Apache Junction and the East Valley, AZ",  "p": "(480) 703-6571",  "u": "https://asapmobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "ASAP Mobile RV Service LLC is a mobile RV repair business serving Apache Junction and the East Valley since 2008. The site says its fully mobile technicians provide on-site service and handle heating and air conditioning, electrical, plumbing, appliances, LP systems, generators, inverters, storage preparation, start-up service and winterizing. It also works with extended manufacturer's warranties and aftermarket warranties.",  "g": [
    "mobile tech",
    "rv repair",
    "warranty work"
-  ],  "base": "apache junction",  "areas": [],  "region": "the East Valley",  "spec": "mobile RV repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/asap-mobile-rv-service-llc"
+  ],  "base": "apache junction",  "areas": [],  "region": "the East Valley",  "spec": "mobile RV repair",  "reg": "phoenix-valley"
  },
  {  "n": "Cruz RV",  "c": "Apache Junction and the East Valley, AZ",  "p": "(480) 295-5612",  "u": "https://cruzrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Cruz RV is an RV repair and maintenance business at 11503 E. 6th Avenue in Apache Junction, Arizona, that positions itself as a cost-effective alternative to traditional RV dealerships. The site says its technicians provide on-site repair for a wide range of vehicles including Class A, B and C motorhomes, fifth wheels, travel trailers, toy haulers, pop-up campers, van conversions, horse trailers and cargo and flatbed trailers. It comes to the customer's location to diagnose and repair.",  "g": [
    "mobile tech",
    "rv repair",
    "specialty vehicles"
-  ],  "base": "apache junction",  "areas": [],  "region": "Apache Junction, AZ",  "spec": "mobile RV repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/cruz-rv"
+  ],  "base": "apache junction",  "areas": [],  "region": "Apache Junction, AZ",  "spec": "mobile RV repair",  "reg": "phoenix-valley"
  },
  {  "n": "Five Star RV & Trailer Services LLC",  "c": "Phoenix and the Valley of the Sun, AZ",  "p": "(602) 596-2399",  "u": "https://fivestarrvservices.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "Five Star RV & Trailer Services LLC is a mobile RV and trailer repair business serving the greater Phoenix area with fully equipped mobile units. The site says its RVIA-certified technicians handle diagnostics, roof leak repair and EPDM/TPO roof replacement, electrical systems, appliance and plumbing work, brake and hub service, axle and bearing service and generator service. It advertises same-day scheduling and a 100% satisfaction guarantee.",  "g": [
    "mobile tech",
@@ -394,7 +394,7 @@ window.RV_LISTINGS_AZ = [
    "peoria",
    "surprise",
    "avondale"
-  ],  "region": "the Valley of the Sun",  "spec": "mobile RV & trailer repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/five-star-rv-and-trailer-services-llc"
+  ],  "region": "the Valley of the Sun",  "spec": "mobile RV & trailer repair",  "reg": "phoenix-valley"
  },
  {  "n": "Champs Family Automotive",  "c": "Surprise and Goodyear, AZ",  "p": "(623) 376-6791",  "u": "https://champsfamilyautomotive.com/rv-trailer-repair/",  "t": "center",  "e": false,  "r": true,  "d": "Champs Family Automotive is a family-owned auto and RV repair shop with locations at 17141 N Dysart Road in Surprise and 14030 W Van Buren St in Goodyear, Arizona. The site says it is a full-service RV and motorhome repair and maintenance shop that handles oil and filter changes, brake inspection and repair, transmission service and rebuilds, generator maintenance, RV air conditioner inspection and repair, batteries and fuel systems. For fifth wheels it also services generators, air conditioners, bearings, brakes and suspension, fuel stations, hydraulic lines and pumps and lighting.",  "g": [
    "auto repair",
@@ -403,14 +403,14 @@ window.RV_LISTINGS_AZ = [
    "diesel"
   ],  "base": "surprise",  "areas": [
    "goodyear"
-  ],  "region": "Surprise & Goodyear, AZ",  "spec": "auto & RV repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/champs-family-automotive"
+  ],  "region": "Surprise & Goodyear, AZ",  "spec": "auto & RV repair",  "reg": "phoenix-valley"
  },
  {  "n": "Straight Line RV & Boat",  "c": "Buckeye and the West Valley, AZ",  "p": "(541) 505-9732",  "u": "https://www.straightline-rv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Straight Line RV & Boat is an RV and boat body shop with an Arizona location at 431 N. 1st St. in Buckeye and headquarters in Springfield, Oregon. The site says it does fiberglass, gel coat and aluminum repair, roof replacements, full wall replacements, delamination repair, awning and structural repairs and paint matching for motorhomes, travel trailers and toy haulers. It has over 30 years of experience and helps customers through the insurance process.",  "g": [
    "collision",
    "body shop",
    "fiberglass",
    "rv repair"
-  ],  "base": "buckeye",  "areas": [],  "region": "Buckeye, AZ",  "spec": "RV collision & body",  "reg": "phoenix-valley",  "pg": "/business/arizona/straight-line-rv-and-boat"
+  ],  "base": "buckeye",  "areas": [],  "region": "Buckeye, AZ",  "spec": "RV collision & body",  "reg": "phoenix-valley"
  },
  {  "n": "Blue Compass RV Mesa",  "c": "Mesa and the East Valley, AZ",  "p": "(480) 894-1267",  "u": "https://www.bluecompassrv.com/locations/arizona/mesa/service",  "t": "center",  "e": false,  "r": true,  "d": "Blue Compass RV Mesa is the service center of the Blue Compass RV dealership at 1301 W Broadway Rd in Mesa, Arizona. The site says its certified technicians handle cooling system maintenance, roof reseals, full electrical diagnostics, generator work and slide-out repairs, and that every RV gets a free multi-point inspection. It is open Monday through Saturday with same-day Fast Lane service on select jobs and also offers chassis service, brakes, engine and transmission diagnostics, plumbing, HVAC and collision/body work.",  "g": [
    "rv dealer",
@@ -423,7 +423,7 @@ window.RV_LISTINGS_AZ = [
    "tempe",
    "chandler",
    "gilbert"
-  ],  "region": "Mesa, AZ",  "spec": "RV dealer service center",  "reg": "phoenix-valley",  "pg": "/business/arizona/blue-compass-rv-mesa"
+  ],  "region": "Mesa, AZ",  "spec": "RV dealer service center",  "reg": "phoenix-valley"
  },
  {  "n": "Blue Compass RV Avondale",  "c": "Avondale and the West Valley, AZ",  "p": "(602) 258-3663",  "u": "https://www.bluecompassrv.com/locations/arizona/avondale/service",  "t": "center",  "e": false,  "r": true,  "d": "Blue Compass RV Avondale is the service center of the Blue Compass RV dealership at 10501 Papago Fwy in Avondale, Arizona. The site says its certified technicians handle cooling system maintenance, roof reseals, full electrical diagnostics, generator work and slide-out repairs, and that every RV gets a free multi-point inspection. It is open Monday through Saturday with same-day Fast Lane service on select jobs and also offers chassis service, brakes, engine and transmission diagnostics, plumbing, HVAC and collision/body work.",  "g": [
    "rv dealer",
@@ -435,20 +435,20 @@ window.RV_LISTINGS_AZ = [
    "goodyear",
    "litchfield park",
    "tolleson"
-  ],  "region": "Avondale, AZ",  "spec": "RV dealer service center",  "reg": "phoenix-valley",  "pg": "/business/arizona/blue-compass-rv-avondale"
+  ],  "region": "Avondale, AZ",  "spec": "RV dealer service center",  "reg": "phoenix-valley"
  },
  {  "n": "Merrigan's Arizona RoadRunner RV Repair & Solar Specialists",  "c": "Tucson, AZ",  "p": "1-520-887-2992",  "u": "https://azroadrunnerrv.com/",  "t": "both",  "e": false,  "r": true,  "d": "Merrigan's Arizona RoadRunner RV is a family-owned RV service shop at 4324 Flowing Wells Road in Tucson that has operated since 1967. The site says it diagnoses and repairs RV needs and offers both in-shop and mobile service for Tucson and the surrounding area, specializing in bus conversions, tow vehicles, toy haulers, race car haulers, motor homes and campers. It is an authorized service center for many RV and appliance manufacturers, insurance companies and extended warranties, and also does RV solar.",  "g": [
    "rv service center",
    "mobile tech",
    "warranty work",
    "solar"
-  ],  "base": "tucson",  "areas": [],  "region": "Tucson, AZ",  "spec": "RV service & repair",  "reg": "tucson-south",  "pg": "/business/arizona/merrigans-arizona-roadrunner-rv-repair-and-solar-specialists"
+  ],  "base": "tucson",  "areas": [],  "region": "Tucson, AZ",  "spec": "RV service & repair",  "reg": "tucson-south"
  },
  {  "n": "Sandy's West RV Center",  "c": "Tucson, AZ",  "p": "(520) 884-8866",  "u": "https://rvservicetucson.com/",  "t": "center",  "e": false,  "r": true,  "d": "Sandy's West RV Center is an RV parts and repair shop at 1451 W Miracle Mile in Tucson, just off the freeway. The site says it does exterior, interior, drivetrain and electrical service and repair, carries new, NOS and used parts from 35 years of stock, and handles maintenance, winterizing and long-term storage. It also advises on manufacturer and extended warranties and RV insurance claims.",  "g": [
    "rv service center",
    "parts",
    "chassis"
-  ],  "base": "tucson",  "areas": [],  "region": "Tucson, AZ",  "spec": "RV parts & service",  "reg": "tucson-south",  "pg": "/business/arizona/sandys-west-rv-center"
+  ],  "base": "tucson",  "areas": [],  "region": "Tucson, AZ",  "spec": "RV parts & service",  "reg": "tucson-south"
  },
  {  "n": "RVMD LLC",  "c": "Tucson and Southern Arizona, AZ",  "p": "520-270-9922",  "u": "https://www.rvmdarizona.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RVMD LLC is a mobile RV repair business based in Tucson whose technicians come to the customer's location. The site says it repairs RV appliances, plumbing, fresh/gray/black water tanks, 110V and 12V electrical systems, inverters and converters, and does maintenance on awnings, slide-outs, roofs and batteries; it does not work on the engine, drive shaft or transmission. It is a Magnum Authorized Service Center and lists Tucson, Show Low, Benson and Safford as its covered areas.",  "g": [
    "mobile tech",
@@ -459,7 +459,7 @@ window.RV_LISTINGS_AZ = [
    "benson",
    "safford",
    "show low"
-  ],  "region": "Tucson, AZ",  "spec": "mobile RV repair",  "reg": "tucson-south",  "pg": "/business/arizona/rvmd-llc"
+  ],  "region": "Tucson, AZ",  "spec": "mobile RV repair",  "reg": "tucson-south"
  },
  {  "n": "Rolling Homes RV Repair",  "c": "Tucson and Southern Arizona, AZ",  "p": "520-222-6541",  "u": "https://rollinghomesrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Rolling Homes RV Repair is a mobile RV repair business based at 3600 W Orange Grove Rd in Tucson, run by full-time RVers. The site says it comes to the customer for on-site mobile RV repair and offers general RV repair of the AC, furnace, water heater, refrigeration, generator, awnings and roofs, plus annual preventative maintenance packages, basic inspections and new-owner walk-throughs. It also advertises mobile service in Oro Valley, Marana and Sahuarita.",  "g": [
    "mobile tech",
@@ -469,21 +469,21 @@ window.RV_LISTINGS_AZ = [
    "oro valley",
    "marana",
    "sahuarita"
-  ],  "region": "Tucson, AZ",  "spec": "mobile RV repair",  "reg": "tucson-south",  "pg": "/business/arizona/rolling-homes-rv-repair"
+  ],  "region": "Tucson, AZ",  "spec": "mobile RV repair",  "reg": "tucson-south"
  },
  {  "n": "RV Repair Hero",  "c": "Tucson and Southern Arizona, AZ",  "p": "520-779-7333",  "u": "https://rvrepairhero.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "RV Repair Hero is a Tucson-based mobile RV repair business staffed by RVTI Certified Technicians. The site says it brings the shop to the customer and handles RV appliance repair, propane system repair, water systems, electrical systems, chassis repair (brakes, suspension and structural components) and general maintenance, including oil changes and system inspections. It serves Tucson and the surrounding area and markets city pages for Marana, Oro Valley, Sahuarita, Vail, Picture Rocks and Catalina Foothills.",  "g": [
    "mobile tech",
    "rv repair",
    "chassis",
    "appliances"
-  ],  "base": "tucson",  "areas": [],  "region": "Tucson, AZ",  "spec": "mobile RV repair",  "reg": "tucson-south",  "pg": "/business/arizona/rv-repair-hero"
+  ],  "base": "tucson",  "areas": [],  "region": "Tucson, AZ",  "spec": "mobile RV repair",  "reg": "tucson-south"
  },
  {  "n": "Old Pueblo RV LLC",  "c": "Southern Arizona, AZ",  "p": "(520) 481-8883",  "u": "https://www.oldpueblorvmobile.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Old Pueblo RV LLC is a 100% mobile RV repair business serving Southern Arizona. The site says its technicians bring a fully equipped service center to the customer's location for first-time-owner inspections, general maintenance, roof care and RV HVAC and appliance repair, and that it handles everything from routine maintenance to complex repairs wherever the RV is parked. It advertises an emergency call line.",  "g": [
    "mobile tech",
    "rv repair",
    "inspections",
    "appliances"
-  ],  "base": null,  "areas": [],  "region": "Southern Arizona",  "spec": "mobile RV repair",  "reg": "tucson-south",  "pg": "/business/arizona/old-pueblo-rv-llc"
+  ],  "base": null,  "areas": [],  "region": "Southern Arizona",  "spec": "mobile RV repair",  "reg": "tucson-south"
  },
  {  "n": "Tucson Mobile RV Repair Pros",  "c": "Tucson and Southern Arizona, AZ",  "p": "520-448-4277",  "u": "https://tucsonmobilervrepairpros.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Tucson Mobile RV Repair Pros is a locally owned mobile RV repair business that brings service to the customer's location across Tucson and Southern Arizona. The site says it handles AC repair, plumbing, water heaters, winterization, awning and slide-out repair, roof leak repair, electrical system and generator repair, appliance repair, and pre-trip and pre-purchase inspections. It lists coverage including Marana, Oro Valley, Vail, Sahuarita, Green Valley, Catalina Foothills, Drexel Heights, Casa Grande and Sierra Vista, with emergency service available after hours.",  "g": [
    "mobile tech",
@@ -500,46 +500,46 @@ window.RV_LISTINGS_AZ = [
    "drexel heights",
    "casa grande",
    "sierra vista"
-  ],  "region": "Tucson, AZ",  "spec": "mobile RV repair",  "reg": "tucson-south",  "pg": "/business/arizona/tucson-mobile-rv-repair-pros"
+  ],  "region": "Tucson, AZ",  "spec": "mobile RV repair",  "reg": "tucson-south"
  },
  {  "n": "Precision RV",  "c": "Tucson, AZ",  "p": "520-500-6692",  "u": "https://www.prvtucson.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "Precision RV is a mobile RV diagnostics and repair business serving NW Tucson and the surrounding area. The site says it provides general maintenance, roof care and seamless roof coating, wheel bearing repack service, repair and upgrades of appliances, electrical components, plumbing, axles and suspension (plus solar and lithium upgrades), and comprehensive inspections of systems and chassis. Appointments, estimates and invoices are handled through its online hub.",  "g": [
    "mobile tech",
    "rv repair",
    "chassis",
    "solar"
-  ],  "base": "tucson",  "areas": [],  "region": "Tucson, AZ",  "spec": "mobile RV diagnostics & repair",  "reg": "tucson-south",  "pg": "/business/arizona/precision-rv"
+  ],  "base": "tucson",  "areas": [],  "region": "Tucson, AZ",  "spec": "mobile RV diagnostics & repair",  "reg": "tucson-south"
  },
  {  "n": "Blue Compass RV Tucson",  "c": "Tucson, AZ",  "p": "(520) 408-5000",  "u": "https://www.bluecompassrv.com/locations/arizona/tucson/service",  "t": "center",  "e": false,  "r": true,  "d": "Blue Compass RV Tucson is the service center of the Blue Compass RV dealership at 5101 N La Cañada Dr in Tucson, open Monday through Saturday. The site says its certified technicians handle routine maintenance, engine and transmission diagnostics and repairs, chassis service, electrical systems including batteries, inverters and solar, plumbing and water systems, roof and exterior work, HVAC, appliances and collision/body work, and that every RV gets a free multi-point inspection.",  "g": [
    "rv dealer",
    "service center",
    "chassis",
    "collision"
-  ],  "base": "tucson",  "areas": [],  "region": "Tucson, AZ",  "spec": "RV dealer service center",  "reg": "tucson-south",  "pg": "/business/arizona/blue-compass-rv-tucson"
+  ],  "base": "tucson",  "areas": [],  "region": "Tucson, AZ",  "spec": "RV dealer service center",  "reg": "tucson-south"
  },
  {  "n": "Norris RV",  "c": "Casa Grande, AZ",  "p": "(520) 836-7921",  "u": "https://www.norrisrv.com/service",  "t": "both",  "e": false,  "r": true,  "d": "Norris RV is a family RV repair and service business at 973 W Gila Bend Hwy in Casa Grande, in the same location for over 50 years. The site says its technicians specialize in electrical, A/C, plumbing, water heaters, awnings and most mechanical RV systems, with an 1800 sq ft parts store, a 6650 sq ft shop and warehouse and a 25,000 lb lift for motorhome and trailer undercarriage work, and it also offers mobile service to the customer's door.",  "g": [
    "rv service center",
    "mobile tech",
    "parts",
    "brakes"
-  ],  "base": "casa grande",  "areas": [],  "region": "Casa Grande, AZ",  "spec": "RV parts & service",  "reg": "tucson-south",  "pg": "/business/arizona/norris-rv"
+  ],  "base": "casa grande",  "areas": [],  "region": "Casa Grande, AZ",  "spec": "RV parts & service",  "reg": "tucson-south"
  },
  {  "n": "Hwy 238 Auto Repair",  "c": "Maricopa, AZ",  "p": "(520) 424-1271",  "u": "https://hwy238autorepair.com/rv-services-maricopa-az/",  "t": "center",  "e": false,  "r": true,  "d": "Hwy 238 Auto Repair is a family-owned shop at 22111 N White Rd in Maricopa, in business since 2019, that services RVs alongside cars and trucks. The site says it handles RV engine diagnostics and repairs, transmission service, brake, suspension and steering repairs, electrical system diagnostics, AC service, exhaust and fuel system work, drive train inspections and trailer axle and bearing service, and it works with most extended warranty providers and does direct insurance billing.",  "g": [
    "auto repair",
    "rv repair",
    "chassis",
    "brakes"
-  ],  "base": "maricopa",  "areas": [],  "region": "Maricopa, AZ",  "spec": "auto & RV repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/hwy-238-auto-repair"
+  ],  "base": "maricopa",  "areas": [],  "region": "Maricopa, AZ",  "spec": "auto & RV repair",  "reg": "phoenix-valley"
  },
  {  "n": "Casa Grande RV Sales",  "c": "Casa Grande, AZ",  "p": "520-423-0404",  "u": "https://www.casagranderv.com/rv-service-appointments",  "t": "center",  "e": false,  "r": false,  "d": "Casa Grande RV Sales is an RV dealership at 5944 North Pinal Avenue in Casa Grande with an open service department. The site says its RV service experts are outfitted to fix any issue and that customers can request service through its form or bring the RV by the shop to be checked out, selling and servicing travel trailers, fifth wheels, toy haulers, motorhomes and campers.",  "g": [
    "rv dealer",
    "service center"
-  ],  "base": "casa grande",  "areas": [],  "region": "Casa Grande, AZ",  "spec": "RV dealer service center",  "reg": "tucson-south",  "pg": "/business/arizona/casa-grande-rv-sales"
+  ],  "base": "casa grande",  "areas": [],  "region": "Casa Grande, AZ",  "spec": "RV dealer service center",  "reg": "tucson-south"
  },
  {  "n": "Arizona Mobile Pro Service",  "c": "Maricopa, AZ",  "p": "(520) 705-2683",  "u": "http://arizonamobileproservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Arizona Mobile Pro Service LLC is a mobile RV repair business based in Maricopa that sends a Master Certified Technician to the customer's location. The site says it does installations such as solar, inverters, satellites and batteries, diagnostics including pre-purchase inspections, AC/DC voltage, CAN BUS, converters/inverters, air conditioning, LP components and plumbing, and repair of RV components with manufacturer parts. It charges a statewide road call fee and a mobile labor rate.",  "g": [
    "mobile tech",
    "rv repair",
    "solar",
    "inspections"
-  ],  "base": "maricopa",  "areas": [],  "region": "Maricopa, AZ",  "spec": "mobile RV repair",  "reg": "phoenix-valley",  "pg": "/business/arizona/arizona-mobile-pro-service"
+  ],  "base": "maricopa",  "areas": [],  "region": "Maricopa, AZ",  "spec": "mobile RV repair",  "reg": "phoenix-valley"
  }
 ];

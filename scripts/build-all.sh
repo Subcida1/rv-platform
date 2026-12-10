@@ -34,9 +34,6 @@ step() { printf '\n=== %s\n' "$1"; }
 step "build-listings.py: the directory pages and their derived blocks"
 python3 scripts/build-listings.py
 
-step "build-business-pages.py: one profile page per listing"
-python3 scripts/build-business-pages.py
-
 step "sync-state-bands.py: the state photograph bands"
 python3 scripts/sync-state-bands.py
 

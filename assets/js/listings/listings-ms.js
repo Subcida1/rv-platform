@@ -9,7 +9,7 @@ window.RV_LISTINGS_MS = [
    "jackson",
    "meridian",
    "gulfport"
-  ],  "region": null,  "spec": "RV Refrigerators repair and service (no residential refrigerators)",  "reg": "south-ms",  "pg": "/business/mississippi/mobile-rv-repair-tech-l-l-c"
+  ],  "region": null,  "spec": "RV Refrigerators repair and service (no residential refrigerators)",  "reg": "south-ms"
  },
  {  "n": "Fixin’ to RV LLC",  "c": "Gulfport, MS",  "p": "228-234-1775",  "u": "https://fixintorv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Fixin' to RV LLC is a certified, insured, veteran-owned mobile RV technician service based in Gulfport. It provides RV repairs, inspections, maintenance and training for all types of recreational vehicles, including motor homes and travel trailers, and reports having access to all military bases and campgrounds in the area. It lists Gulfport, D'Iberville, Biloxi, Ocean Springs, Long Beach, Pass Christian, Bay St Louis, Waveland, Diamondhead and Wortham as its coverage towns.",  "g": [
    "mobile tech"
@@ -24,7 +24,7 @@ window.RV_LISTINGS_MS = [
    "waveland",
    "diamondhead",
    "wortham"
-  ],  "region": "Gulf Coast",  "spec": null,  "reg": "coast-ms",  "pg": "/business/mississippi/fixin-to-rv-llc"
+  ],  "region": "Gulf Coast",  "spec": null,  "reg": "coast-ms"
  },
  {  "n": "Nomad Mobile RV Repair",  "c": "Ocean Springs, MS",  "p": "228-327-1489",  "u": "https://www.nomadmobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Nomad Mobile RV Repair brings service to the customer's location rather than a shop. It specializes in troubleshooting and repairing air conditioners, refrigerators, slide-outs, awnings, leveling gear, water heaters and AC/DC electrical systems, using an NRVTA-certified technician. It charges a $75 service call, $150 per hour, and a $300 per hour after-hours emergency rate. It serves Ocean Springs, Biloxi and Gulfport and surrounding areas.",  "g": [
    "mobile tech",
@@ -33,57 +33,57 @@ window.RV_LISTINGS_MS = [
    "ocean springs",
    "biloxi",
    "gulfport"
-  ],  "region": null,  "spec": null,  "reg": "coast-ms",  "pg": "/business/mississippi/nomad-mobile-rv-repair"
+  ],  "region": null,  "spec": null,  "reg": "coast-ms"
  },
  {  "n": "Anthony's Mobile RV Repair Service",  "c": "Jackson, MS",  "p": "225-328-9329",  "u": "https://www.anthonysrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Anthony's Mobile RV Repair Service is an independent mobile RV repair business serving Jackson and the surrounding area. It comes to the customer and handles mechanics, oil and filter service, breakdown service, tire and battery changes, electrical, hydraulics, slides, satellite, A/C and heating, water pumps, plumbing, sanitation, fresh and hot water, faucets and showers. It describes itself as locally owned and operated, carrying liability insurance, workers comp and bonding.",  "g": [
    "mobile tech"
   ],  "base": "jackson",  "areas": [
    "jackson"
-  ],  "region": null,  "spec": null,  "reg": "central-ms",  "pg": "/business/mississippi/anthonys-mobile-rv-repair-service"
+  ],  "region": null,  "spec": null,  "reg": "central-ms"
  },
  {  "n": "Town and Country Mobile RV Service",  "c": "Olive Branch, MS",  "p": "662-890-1623",  "u": "https://townandcountryrvservice.com/about-us/",  "t": "mobile",  "e": false,  "r": false,  "d": "Town and Country Mobile RV Service has been operating since 2004 out of Olive Branch and brings mobile RV service to the customer's doorstep with no shop visits required. Founders Barry and Claudia Smith have over 40 years of hands-on RV experience, and the business uses RVIA/RVDA certified technicians factory-trained on Dometic, Norcold, Coleman and Atwood. It is fully licensed and insured in Mississippi and serves Northern Mississippi.",  "g": [
    "mobile tech"
-  ],  "base": "olive branch",  "areas": [],  "region": "Northern Mississippi",  "spec": null,  "reg": "north-ms",  "pg": "/business/mississippi/town-and-country-mobile-rv-service"
+  ],  "base": "olive branch",  "areas": [],  "region": "Northern Mississippi",  "spec": null,  "reg": "north-ms"
  },
  {  "n": "Paw Paw's",  "c": "Picayune, MS",  "p": "800-728-2267",  "u": "https://www.pawpawsrvs.com/rv-service",  "t": "center",  "e": false,  "r": true,  "d": "Paw Paw's runs an RV service center in Picayune with 8 RV service bays, computerized diagnostic equipment and the Sealtech 430R rain leak detection system. It offers a wide variety of RV chassis and coach service work, including exterior and interior repair and replacement, mechanical, warranty and collision repairs, routine maintenance, electrical and plumbing, and warranty service for most major RV manufacturers. It explicitly serves customers regardless of where they bought their RV.",  "g": [
    "service center",
    "chassis"
-  ],  "base": "picayune",  "areas": [],  "region": "Mississippi",  "spec": null,  "reg": "south-ms",  "pg": "/business/mississippi/paw-paws"
+  ],  "base": "picayune",  "areas": [],  "region": "Mississippi",  "spec": null,  "reg": "south-ms"
  },
  {  "n": "County Line Campers",  "c": "Gulfport, MS",  "p": "(228) 299-8898",  "u": "https://www.countylinecampers.com/service-department",  "t": "center",  "e": false,  "r": true,  "d": "County Line Campers operates an RV service center in Gulfport that works on motorhomes, travel trailers, fifth wheels and campers of all major brands. Its listed services include routine maintenance and inspections, brake inspection and repair, wheel bearings, system diagnostics, generator service, appliance repair, 12V and 120V electrical, plumbing and tanks, LP systems, slide-outs and awnings, roof repairs and sealing, and roof and exterior body repairs. It offers same-day service when available, accepts multi-brand warranty work, and says walk-ins are welcome.",  "g": [
    "service center",
    "chassis"
-  ],  "base": "gulfport",  "areas": [],  "region": null,  "spec": null,  "reg": "coast-ms",  "pg": "/business/mississippi/county-line-campers"
+  ],  "base": "gulfport",  "areas": [],  "region": null,  "spec": null,  "reg": "coast-ms"
  },
  {  "n": "S&S Apache",  "c": "Jackson, MS",  "p": "601-372-6426",  "u": "https://www.ssapache.com/service-department/",  "t": "center",  "e": false,  "r": false,  "d": "S&S Apache is an RV dealership in Jackson whose service department works on any style of RV and specializes in baseplate and towbar installation, fifth wheel hitches and major collision damage. It has a full-service paint and body shop and 20 service bays, and lists RV maintenance, collision repair, custom paint, roof repair, slide-out repair and awning repair and installation. It reports customers from all over Mississippi and into neighbouring states.",  "g": [
    "service center",
    "body"
-  ],  "base": "jackson",  "areas": [],  "region": null,  "spec": null,  "reg": "central-ms",  "pg": "/business/mississippi/s-and-s-apache"
+  ],  "base": "jackson",  "areas": [],  "region": null,  "spec": null,  "reg": "central-ms"
  },
  {  "n": "Lakeshore Custom RV",  "c": "Iuka, MS",  "p": "662-273-1003",  "u": "https://lakeshorecustomrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Lakeshore Custom RV is a customization and repair shop in Iuka working on RVs. Its services page lists RV maintenance and service at $75 an hour, on-site pickup and return from Short Coleman Storage, and spring cleanup packages for campers and motorhomes that include electrical, battery, A/C, water and tire-pressure checks. It is an authorized Tiffin Motorhomes supplier and an authorized Safe-T-Plus and Sumo Springs dealer.",  "g": [
    "service center"
-  ],  "base": "iuka",  "areas": [],  "region": null,  "spec": null,  "reg": "northeast-ms",  "pg": "/business/mississippi/lakeshore-custom-rv"
+  ],  "base": "iuka",  "areas": [],  "region": null,  "spec": null,  "reg": "northeast-ms"
  },
  {  "n": "Pro Finishes",  "c": "Belmont, MS",  "p": "256.224.8447",  "u": "https://rvprofinishes.com/",  "t": "center",  "e": false,  "r": false,  "d": "Pro Finishes is an RV body shop in Belmont owned by Ricky McGee, with 15 or more years of experience. It specializes in RV collision repair, paint repair and scratch removal, plus paint correction, paint upgrades and ceramic coating, and it paints the topside of the roof and stripes inside slideout endwalls. It is an authorized True Toppers installer and a Bob Moses Ceramic Coating franchise location.",  "g": [
    "body"
-  ],  "base": "belmont",  "areas": [],  "region": null,  "spec": null,  "reg": "northeast-ms",  "pg": "/business/mississippi/pro-finishes"
+  ],  "base": "belmont",  "areas": [],  "region": null,  "spec": null,  "reg": "northeast-ms"
  },
  {  "n": "Raper RV Shop, LLC",  "c": "Golden, MS",  "p": "256-668-6070",  "u": "https://www.raperrvshop.com/",  "t": "center",  "e": false,  "r": false,  "d": "Raper RV Shop is an RV repair and customization shop in Golden with over 17 years of experience, serving the Golden, Red Bay and Tennessee Valley area. It specializes in custom modifications and repairs on Class A motorhomes such as Tiffin, Newmar, Thor and Damon coaches, and also works on trailers. Its listed work includes paint and body work, full body paint, awning installation and repair, window and ladder replacement, roof resealing and coating, and insurance claims.",  "g": [
    "body"
-  ],  "base": "golden",  "areas": [],  "region": "Tennessee Valley",  "spec": null,  "reg": "northeast-ms",  "pg": "/business/mississippi/raper-rv-shop-llc"
+  ],  "base": "golden",  "areas": [],  "region": "Tennessee Valley",  "spec": null,  "reg": "northeast-ms"
  },
  {  "n": "Davidson RV",  "c": "Belmont, MS",  "p": "256-436-7858",  "u": "https://davidsonrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Davidson RV is an RV repair and customization business in Belmont whose staff have over 30 years of combined RV experience. It offers both a shop to bring the RV to and a mobile repair service that comes to the customer. Its listed work includes exterior, flooring, plumbing, awning, bathroom, appliance, electronics and electrical repairs, plus custom lighting, woodworking and interior design.",  "g": [
    "mobile tech",
    "service center"
-  ],  "base": "belmont",  "areas": [],  "region": null,  "spec": null,  "reg": "northeast-ms",  "pg": "/business/mississippi/davidson-rv"
+  ],  "base": "belmont",  "areas": [],  "region": null,  "spec": null,  "reg": "northeast-ms"
  },
  {  "n": "Freedom Mobile RV Service LLC.",  "c": "Belmont, MS",  "p": "662-424-0792",  "u": "https://www.freedomrvpower.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Freedom Mobile RV Service is a mobile RV service based in Belmont that comes to the customer. It works on AC and DC electrical systems, electrical upgrades, solar panels, lithium batteries, water heaters and furnaces, and reports vast knowledge of the Spyder Multiplex System with design, implementation and troubleshooting experience on Tiffin and Vanleigh product lines. It lists its service focus as Red Bay, Alabama, the RV capital of the South.",  "g": [
    "mobile tech"
-  ],  "base": "belmont",  "areas": [],  "region": null,  "spec": null,  "reg": "northeast-ms",  "pg": "/business/mississippi/freedom-mobile-rv-service-llc"
+  ],  "base": "belmont",  "areas": [],  "region": null,  "spec": null,  "reg": "northeast-ms"
  },
  {  "n": "MICHAEL'S RV CENTER, INC",  "c": "Columbia, MS",  "p": "601-736-0468",  "u": "https://michaelsrvcenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "Michael's RV Center has operated at the same location in Columbia since 2001 and describes itself as having top notch service technicians and a full line of parts. It began as mobile service from the owner's home and grew into a full service RV facility. It invites customers to come see the facility for RV service and to check out its used RVs.",  "g": [
    "service center"
-  ],  "base": "columbia",  "areas": [],  "region": null,  "spec": null,  "reg": "south-ms",  "pg": "/business/mississippi/michaels-rv-center-inc"
+  ],  "base": "columbia",  "areas": [],  "region": null,  "spec": null,  "reg": "south-ms"
  },
  {  "n": "Gray-Daniels Chevrolet",  "c": "Jackson, MS",  "p": "601-500-7521",  "u": "https://www.graydanielschevy.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Gray-Daniels Chevrolet runs a dedicated RV repair and service center at its Jackson dealership on I-55 North. The RV service department handles roof, appliance, mechanical, autobody, suspension, electrical and generator repairs, oil changes, refrigerator replacement, battery service, slide-outs, leveling systems and window repair, plus under-the-hood work such as diesel service, fuel injection, transmissions, cooling-system service and factory-scheduled maintenance.",  "g": [
    "service center",
@@ -93,7 +93,7 @@ window.RV_LISTINGS_MS = [
    "maintenance"
   ],  "base": "jackson",  "areas": [
    "jackson"
-  ],  "region": "Jackson Metro",  "spec": "Auto dealership with a dedicated RV repair and service center.",  "reg": "central-ms",  "pg": "/business/mississippi/gray-daniels-chevrolet"
+  ],  "region": "Jackson Metro",  "spec": "Auto dealership with a dedicated RV repair and service center.",  "reg": "central-ms"
  },
  {  "n": "Camping World RV Service - Jackson",  "c": "Jackson, MS",  "p": "(888) 627-2952",  "u": "https://rv.campingworld.com/dealer/jackson-mississippi/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World's Jackson location on the I-55 South Frontage Road is a full RV service and repair center handling all RV types. It offers diagnostics, repairs, routine maintenance, warranty work, leak checks, oil and lube changes, winterization, a collision center and mobile service.",  "g": [
    "service center",
@@ -102,7 +102,7 @@ window.RV_LISTINGS_MS = [
    "maintenance"
   ],  "base": "jackson",  "areas": [
    "jackson"
-  ],  "region": "Jackson Metro",  "spec": "National RV retailer with a local Jackson service center.",  "reg": "central-ms",  "pg": "/business/mississippi/camping-world-rv-service-jackson"
+  ],  "region": "Jackson Metro",  "spec": "National RV retailer with a local Jackson service center.",  "reg": "central-ms"
  },
  {  "n": "Foley RV Center & Airstream of Mississippi",  "c": "Gulfport, MS",  "p": "228-832-7544",  "u": "https://www.airstreamofmississippi.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Foley RV Center & Airstream of Mississippi is an RV dealership in Gulfport whose service and body shop is staffed by factory-trained technicians. It specializes in Airstream service, honors all warranty work, favors recalls and handles motorhome and trailer problems, with a dedicated service phone line.",  "g": [
    "service center",
@@ -111,7 +111,7 @@ window.RV_LISTINGS_MS = [
    "warranty work"
   ],  "base": "gulfport",  "areas": [
    "gulfport"
-  ],  "region": "Gulf Coast",  "spec": "Airstream-focused RV dealer service and body shop.",  "reg": "coast-ms",  "pg": "/business/mississippi/foley-rv-center-and-airstream-of-mississippi"
+  ],  "region": "Gulf Coast",  "spec": "Airstream-focused RV dealer service and body shop.",  "reg": "coast-ms"
  },
  {  "n": "Tanked Services",  "c": "Biloxi, MS",  "p": "(228) 334-1248",  "u": "https://www.tankedservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Tanked Services is a fully mobile RV service on the Mississippi Gulf Coast run by Patrick, providing on-site RV repair alongside washes and holding-tank cleaning. It advertises certified, insured mobile RV repair with extended-warranty support and diagnostics-to-full-system repairs, and travels across the coast including Biloxi, Gulfport, Ocean Springs, D'Iberville, Pascagoula, Bay St. Louis and Waveland.",  "g": [
    "mobile tech",
@@ -127,7 +127,7 @@ window.RV_LISTINGS_MS = [
    "waveland",
    "long beach",
    "pass christian"
-  ],  "region": "Gulf Coast",  "spec": "Mobile RV repair plus RV wash and holding-tank cleaning.",  "reg": "coast-ms",  "pg": "/business/mississippi/tanked-services"
+  ],  "region": "Gulf Coast",  "spec": "Mobile RV repair plus RV wash and holding-tank cleaning.",  "reg": "coast-ms"
  },
  {  "n": "Magnolia State RV Services",  "c": "Quitman, MS",  "p": "601-678-6395",  "u": "https://magnoliastrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Magnolia State RV Services is a mobile RV service based in Quitman, owned by Andy Smith, a NRVIA-certified RV inspector and RVTAA-registered RV technician. It serves East Central and South Mississippi, coming to the customer for RV inspections, RV service and holding-tank cleaning, and is fully insured.",  "g": [
    "mobile tech",
@@ -138,7 +138,7 @@ window.RV_LISTINGS_MS = [
    "quitman",
    "meridian",
    "laurel"
-  ],  "region": "East Central Mississippi",  "spec": "Mobile RV technician offering inspections, holding-tank cleaning and RV service.",  "reg": "south-ms",  "pg": "/business/mississippi/magnolia-state-rv-services"
+  ],  "region": "East Central Mississippi",  "spec": "Mobile RV technician offering inspections, holding-tank cleaning and RV service.",  "reg": "south-ms"
  },
  {  "n": "Great American RV SuperStores - Hattiesburg",  "c": "Hattiesburg, MS",  "p": "(844) 231-9992",  "u": "https://greatamericanrv.com/locations/hattiesburg-ms",  "t": "center",  "e": false,  "r": false,  "d": "Great American RV SuperStores' Hattiesburg location off I-59 is a family-owned RV dealer with a 16-bay service center staffed by RVTI-certified technicians. The service department handles warranty work, routine service and major repairs for all makes, and the dealership serves South Mississippi, the Gulf Coast and the Pine Belt.",  "g": [
    "service center",
@@ -146,7 +146,7 @@ window.RV_LISTINGS_MS = [
    "warranty work"
   ],  "base": "hattiesburg",  "areas": [
    "hattiesburg"
-  ],  "region": "Pine Belt",  "spec": null,  "reg": "south-ms",  "pg": "/business/mississippi/great-american-rv-superstores-hattiesburg"
+  ],  "region": "Pine Belt",  "spec": null,  "reg": "south-ms"
  },
  {  "n": "Great American RV SuperStores - Tupelo",  "c": "Tupelo, MS",  "p": "(844) 270-3204",  "u": "https://greatamericanrv.com/locations/tupelo-ms",  "t": "center",  "e": false,  "r": false,  "d": "Great American RV SuperStores' Tupelo-area location at Belden off I-22 is a family-owned RV dealer with a 10-bay RVTI-certified service center. Its service department handles warranty work, routine service and major repairs, and it serves North and Northeast Mississippi.",  "g": [
    "service center",
@@ -154,7 +154,7 @@ window.RV_LISTINGS_MS = [
    "warranty work"
   ],  "base": null,  "areas": [
    "tupelo"
-  ],  "region": "North Mississippi",  "spec": null,  "reg": "north-ms",  "pg": "/business/mississippi/great-american-rv-superstores-tupelo"
+  ],  "region": "North Mississippi",  "spec": null,  "reg": "north-ms"
  },
  {  "n": "Corinth RV Center",  "c": "Corinth, MS",  "p": "662-284-9996",  "u": "https://www.corinthrv.com/call-make-appointment-department-certified-rv-technician--service",  "t": "center",  "e": false,  "r": false,  "d": "Corinth RV Center is a family-owned full-service RV dealership in Corinth with more than 65 years in the RV business. Its service department is staffed by factory-trained technicians who handle class A, B and C motorhomes, fifth wheels, travel trailers, toy haulers, pop-ups and destination trailers, with services from batteries, winterizing and towing systems to plumbing, electrical, appliance and LP systems, insurance repairs and estimates.",  "g": [
    "service center",
@@ -162,7 +162,7 @@ window.RV_LISTINGS_MS = [
    "warranty work"
   ],  "base": "corinth",  "areas": [
    "corinth"
-  ],  "region": "Northeast Mississippi",  "spec": null,  "reg": "northeast-ms",  "pg": "/business/mississippi/corinth-rv-center"
+  ],  "region": "Northeast Mississippi",  "spec": null,  "reg": "northeast-ms"
  },
  {  "n": "Camper Kingdom",  "c": "Meridian, MS",  "p": "601-693-3356",  "u": "https://www.camperkingdom.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Camper Kingdom is an RV dealer in Meridian with a service department staffed by highly trained technicians. It services Forest River, Gulf Stream, Keystone RV, Palomino and Prime Time vehicles and takes appointments for maintenance and repair at its two Meridian locations on South Frontage Road and Highway 45 North.",  "g": [
    "service center",
@@ -170,6 +170,6 @@ window.RV_LISTINGS_MS = [
    "warranty work"
   ],  "base": "meridian",  "areas": [
    "meridian"
-  ],  "region": "East Mississippi",  "spec": null,  "reg": "south-ms",  "pg": "/business/mississippi/camper-kingdom"
+  ],  "region": "East Mississippi",  "spec": null,  "reg": "south-ms"
  }
 ];

@@ -19,13 +19,13 @@ window.RV_LISTINGS_MO = [
    "lake st louis",
    "wildwood",
    "eureka"
-  ],  "region": null,  "spec": null,  "reg": "st-louis-mo",  "pg": "/business/missouri/stl-mobile-rv-repair"
+  ],  "region": null,  "spec": null,  "reg": "st-louis-mo"
  },
  {  "n": "Prime RV Services",  "c": "Festus, MO",  "p": "314-714-8308",  "u": "https://primervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Prime RV Services is a licensed and insured mobile RV repair business based in Festus. Its NRVIA-certified mechanics travel up to 50 miles for on-site repair in the Greater St. Louis area. Services include A/C, refrigerators, furnaces, water heaters, slide-outs, plumbing, electrical, roofs, hydraulics and generator service. It also performs NRVIA-certified RV inspections.",  "g": [
    "mobile"
   ],  "base": "festus",  "areas": [
    "festus"
-  ],  "region": "Greater St. Louis",  "spec": "Brake and Axle Service (Travel Trailer and 5th Wheels Only)",  "reg": "st-louis-mo",  "pg": "/business/missouri/prime-rv-services"
+  ],  "region": "Greater St. Louis",  "spec": "Brake and Axle Service (Travel Trailer and 5th Wheels Only)",  "reg": "st-louis-mo"
  },
  {  "n": "Midwest Mobile RV Repair",  "c": "St. Louis, MO",  "p": "314-974-0299",  "u": "https://www.midwestmobilerv.com/",  "t": "mobile",  "e": true,  "r": true,  "d": "Midwest Mobile RV Repair provides exclusively mobile RV and motor home repair, servicing and parts in St. Louis and surrounding communities, bringing the work to the customer's location instead of the RV going to a shop. It states its technicians handle engine repairs as well as electrical system fixes, plus routine checks, fluid replacements and brake inspections. It advertises 24/7 emergency services for roadside crises.",  "g": [
    "mobile",
@@ -33,14 +33,14 @@ window.RV_LISTINGS_MO = [
    "chassis"
   ],  "base": "saint louis",  "areas": [
    "saint louis"
-  ],  "region": null,  "spec": null,  "reg": "st-louis-mo",  "pg": "/business/missouri/midwest-mobile-rv-repair"
+  ],  "region": null,  "spec": null,  "reg": "st-louis-mo"
  },
  {  "n": "Bloods Mobile RV & Boat Services",  "c": "Branson, MO",  "p": "417.337.4292",  "u": "https://bloodsmobilervservices.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Bloods Mobile RV & Boat Services is a mobile repair business run by full-time RVers, bringing service to wherever the RV is parked rather than having it hauled to a shop. It serves Taney and Stone County in Missouri and handles RV electrical and plumbing work, full-system checks, wash and wax and exterior detailing. It advertises emergency service availability and certified technicians.",  "g": [
    "mobile",
    "emergency"
   ],  "base": "branson",  "areas": [
    "branson"
-  ],  "region": "Taney & Stone County Missouri",  "spec": null,  "reg": "ozarks-mo",  "pg": "/business/missouri/bloods-mobile-rv-and-boat-services"
+  ],  "region": "Taney & Stone County Missouri",  "spec": null,  "reg": "ozarks-mo"
  },
  {  "n": "Hope Home Services",  "c": "Wentzville, MO",  "p": "(636) 445-4511",  "u": "https://hopehomerv.com/services/mobile-rv-repair-maintenance",  "t": "mobile",  "e": true,  "r": false,  "d": "Hope Home Services provides mobile RV repair and maintenance delivered to the customer's driveway in Wentzville and throughout Missouri, without the RV being hauled anywhere. It handles electrical, plumbing, appliance service, roof work and structural repairs on site. It states its mobile setup is equipped for everything except major engine overhauls, which it can arrange with partners, and it prioritises emergency calls for roof leaks and electrical problems.",  "g": [
    "mobile",
@@ -51,7 +51,7 @@ window.RV_LISTINGS_MO = [
    "ofallon",
    "chesterfield",
    "saint charles"
-  ],  "region": null,  "spec": "Our mobile setup is equipped for everything except major engine overhauls, which we can arrange with trusted partners.",  "reg": "st-louis-mo",  "pg": "/business/missouri/hope-home-services"
+  ],  "region": null,  "spec": "Our mobile setup is equipped for everything except major engine overhauls, which we can arrange with trusted partners.",  "reg": "st-louis-mo"
  },
  {  "n": "Weekender RV",  "c": "Warsaw, MO",  "p": "(660) 723-3534",  "u": "https://weekenders-rv.com/services",  "t": "both",  "e": true,  "r": false,  "d": "Weekender RV offers two modes of service in Missouri: mobile campsite repair that comes to the customer, and in-shop full service for major repairs and overhauls at its Warsaw facility. It handles electrical systems, plumbing, HVAC and heating, appliances, slide-outs, leveling systems, roof and sealing, and winterization. It advertises emergency service availability and handles warranty and insurance claims.",  "g": [
    "mobile",
@@ -59,37 +59,37 @@ window.RV_LISTINGS_MO = [
    "emergency"
   ],  "base": "warsaw",  "areas": [
    "warsaw"
-  ],  "region": null,  "spec": null,  "reg": "lake-ozarks-mo",  "pg": "/business/missouri/weekender-rv"
+  ],  "region": null,  "spec": null,  "reg": "lake-ozarks-mo"
  },
  {  "n": "On The Trail Again LLC",  "c": "Lake of the Ozarks, MO",  "p": "913-710-8688",  "u": "https://onthetrailagainllc.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "On The Trail Again LLC is a mobile certified RV technician serving the Lake of the Ozarks. It handles maintenance and repair such as winterization, wheel bearing repacks, roof sealant, inspections and propane leak tests, plus water systems, plumbing, furnace and AC work. It offers off-hour emergency service for slide extraction or retraction, water leaks and power outages, with a surcharge and limited availability. The site lists what it cannot do, including generators, Aqua-Hot, roof replacements, body damage and large multi-day projects.",  "g": [
    "mobile",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "Lake of the Ozarks",  "spec": "As a mobile RV technician, there are some things that I cannot help with or don't have training on. List includes: generators, Aqua-Hot, replacing floors/carpentry, rebuilding slides, roof replacements, body damage, insurance quotes, any large multi-day projects.",  "reg": "lake-ozarks-mo",  "pg": "/business/missouri/on-the-trail-again-llc"
+  ],  "base": null,  "areas": [],  "region": "Lake of the Ozarks",  "spec": "As a mobile RV technician, there are some things that I cannot help with or don't have training on. List includes: generators, Aqua-Hot, replacing floors/carpentry, rebuilding slides, roof replacements, body damage, insurance quotes, any large multi-day projects.",  "reg": "lake-ozarks-mo"
  },
  {  "n": "RV Mobile Repair LLC",  "c": "Raytown, MO",  "p": "816-699-9825",  "u": "https://rv-mobilerepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Mobile Repair LLC is a mobile RV repair business based in Raytown. Its technicians are trained as Registered Technicians through the National RV Academy and endorsed by the RV Technicians Association of America. Services include preventive maintenance, winterization and de-winterization, black and gray tank cleaning, A/C, furnace and water heater servicing, plumbing, weather sealing and awning replacement.",  "g": [
    "mobile"
   ],  "base": "raytown",  "areas": [
    "raytown"
-  ],  "region": null,  "spec": null,  "reg": "kansas-city-mo",  "pg": "/business/missouri/rv-mobile-repair-llc"
+  ],  "region": null,  "spec": null,  "reg": "kansas-city-mo"
  },
  {  "n": "RV Repair Near Me",  "c": "Phillipsburg, MO",  "p": "(417) 533-7530",  "u": "https://rvrepairgroup.com/mobile-repair/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Repair Near Me runs a mobile RV repair service from Phillipsburg, bringing certified technicians to the customer's driveway, campsite, storage lot or wherever the RV is parked. On-site work covers air conditioners, furnaces, water heaters, plumbing, electrical systems, batteries, converters, lighting, refrigerators, stoves, slide-outs, awnings, jacks, leveling systems and roof inspections. It states it serves RV owners throughout Missouri and is RVDA/RVIA certified.",  "g": [
    "mobile"
   ],  "base": "phillipsburg",  "areas": [
    "phillipsburg"
-  ],  "region": "Missouri",  "spec": null,  "reg": "ozarks-mo",  "pg": "/business/missouri/rv-repair-near-me"
+  ],  "region": "Missouri",  "spec": null,  "reg": "ozarks-mo"
  },
  {  "n": "Reliable RV",  "c": "Springfield, MO",  "p": "866-589-8582",  "u": "https://www.reliablerv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Reliable RV runs an RV service and repair center in Springfield with factory-trained, ASE and I-CAR certified technicians. Its service center handles motorhomes, campers and fifth wheels, including RV glass repair, battery replacement, brake repair, AC repair and air filter replacement. It also operates Reliable Imports & RV Collision Center, a body shop with 20 service bays, a frame machine and a paint booth, factory authorized for Airstream, Coachmen, Fleetwood, Winnebago, Itasca and Forest River repairs.",  "g": [
    "center",
    "collision"
   ],  "base": "springfield",  "areas": [
    "springfield"
-  ],  "region": null,  "spec": null,  "reg": "ozarks-mo",  "pg": "/business/missouri/reliable-rv"
+  ],  "region": null,  "spec": null,  "reg": "ozarks-mo"
  },
  {  "n": "Thomas and Sons RV Sales and Service",  "c": "Springfield, MO",  "p": "417-865-6125",  "u": "https://www.thomassonsrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Thomas and Sons RV Sales and Service is an RV sales and service business on North Glenstone Avenue in Springfield. It publishes separate service hours and a parts department covering awnings and coverings, electrical, fresh water and plumbing, LP gas, hardware and maintenance, jacks and levelers, sanitation, and towing and hitches.",  "g": [
    "center"
   ],  "base": "springfield",  "areas": [
    "springfield"
-  ],  "region": null,  "spec": null,  "reg": "ozarks-mo",  "pg": "/business/missouri/thomas-and-sons-rv-sales-and-service"
+  ],  "region": null,  "spec": null,  "reg": "ozarks-mo"
  },
  {  "n": "Royal RV Repair",  "c": "Blue Springs, MO",  "p": "816-255-8905",  "u": "https://royalrvkc.com/",  "t": "both",  "e": false,  "r": false,  "d": "Royal RV Repair provides full-service RV repair for the Kansas City metro from a secure facility in Blue Springs and also travels to the customer for most repairs. Its services include chassis maintenance, slide-out repairs, hydraulics, hitch installation, hail and storm damage, roof replacement, winterization, insurance estimates and collision repair. It states its technicians are RVIA certified with over 20 years of experience. It also advertises towing and delivery for extensive jobs.",  "g": [
    "mobile",
@@ -106,7 +106,7 @@ window.RV_LISTINGS_MO = [
    "belton",
    "gladstone",
    "raymore"
-  ],  "region": "Kansas City metro",  "spec": null,  "reg": "kansas-city-mo",  "pg": "/business/missouri/royal-rv-repair"
+  ],  "region": "Kansas City metro",  "spec": null,  "reg": "kansas-city-mo"
  },
  {  "n": "KC RV There Yet, LLC",  "c": "Rocky Mount, MO",  "p": "(816) 745-9618",  "u": "https://kcrvthereyet.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "KC RV There Yet is located in Rocky Mount and services the north side of the Lake of the Ozarks, including Rocky Mount, Versailles and Osage Beach. It offers winterization, heating and air repair, roof sealing and general RV service. The site states emergency service is available and publishes a business license number.",  "g": [
    "mobile",
@@ -114,14 +114,14 @@ window.RV_LISTINGS_MO = [
   ],  "base": null,  "areas": [
    "versailles",
    "osage beach"
-  ],  "region": "Lake of the Ozarks",  "spec": null,  "reg": "lake-ozarks-mo",  "pg": "/business/missouri/kc-rv-there-yet-llc"
+  ],  "region": "Lake of the Ozarks",  "spec": null,  "reg": "lake-ozarks-mo"
  },
  {  "n": "Abe Thompson RV Service Center",  "c": "Oak Grove, MO",  "p": "816-690-2163",  "u": "https://www.abesrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Abe Thompson RV Service Center is a family-owned RV service and repair business on North Broadway in Oak Grove, along I-70 in the Kansas City metro. It specializes in RV collision repair, roof and slide floor replacement, insurance work and preventative maintenance for RVs, fifth wheels, travel trailers and motorhomes.",  "g": [
    "center",
    "collision"
   ],  "base": "oak grove",  "areas": [
    "oak grove"
-  ],  "region": "Kansas City metro",  "spec": null,  "reg": "kansas-city-mo",  "pg": "/business/missouri/abe-thompson-rv-service-center"
+  ],  "region": "Kansas City metro",  "spec": null,  "reg": "kansas-city-mo"
  },
  {  "n": "Shoreline Boat & RV",  "c": "Smithville, MO",  "p": "(816) 532-8670",  "u": "https://shorelineboatandrv.com/kansas-city/",  "t": "center",  "e": false,  "r": false,  "d": "Shoreline Boat & RV provides boat, RV and trailer repair for the Kansas City area from its Smithville facility. Its technicians handle RV collision and roof repair, electrical and plumbing service, slide-outs and awnings, generator repair and trailer repair, and it works with insurance and warranty companies. It states it does not have in-house mechanics for boat or RV engine repairs.",  "g": [
    "center",
@@ -129,14 +129,14 @@ window.RV_LISTINGS_MO = [
   ],  "base": "smithville",  "areas": [
    "smithville",
    "liberty"
-  ],  "region": "Kansas City area",  "spec": "No. Shoreline does not have in-house mechanics for boat or RV engine repairs.",  "reg": "kansas-city-mo",  "pg": "/business/missouri/shoreline-boat-and-rv"
+  ],  "region": "Kansas City area",  "spec": "No. Shoreline does not have in-house mechanics for boat or RV engine repairs.",  "reg": "kansas-city-mo"
  },
  {  "n": "Central Body Company",  "c": "Kansas City, MO",  "p": "(816) 455-7852",  "u": "https://centralbody.com/rv-repair-in-kansas-city/",  "t": "center",  "e": false,  "r": false,  "d": "Central Body Company, formerly KC Custom Coach, offers RV repair, painting and customization for recreational and commercial vehicles at its Kansas City location. It handles complete body work, fiberglass repair, paint and refinishing, roof repair and water intrusion, windshield and window replacement, cosmetic and collision restoration, and sliding and awning repair. It is a Coach-Net partner and works with all insurance carriers.",  "g": [
    "center",
    "collision"
   ],  "base": "kansas city",  "areas": [
    "kansas city"
-  ],  "region": null,  "spec": null,  "reg": "kansas-city-mo",  "pg": "/business/missouri/central-body-company"
+  ],  "region": null,  "spec": null,  "reg": "kansas-city-mo"
  },
  {  "n": "Complete RV Service & Body Shop",  "c": "St. Charles, MO",  "p": "636-724-2232",  "u": "https://www.stlouisrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Complete RV Service & Body Shop is a family-owned RV repair and collision center in St. Charles, in business since 1975. Its shop has 15 service bays and two oversized paint booths that fit motorhomes up to 45 feet, and it handles body work, collision repair, interior restoration, maintenance, storage and parts. It works directly with major insurance carriers on RV collision claims and serves St. Charles, St. Peters, O'Fallon and the greater St. Louis area.",  "g": [
    "center",
@@ -148,7 +148,7 @@ window.RV_LISTINGS_MO = [
    "ofallon",
    "wentzville",
    "lake st louis"
-  ],  "region": "Greater St. Louis",  "spec": null,  "reg": "st-louis-mo",  "pg": "/business/missouri/complete-rv-service-and-body-shop"
+  ],  "region": "Greater St. Louis",  "spec": null,  "reg": "st-louis-mo"
  },
  {  "n": "Byerly RV",  "c": "Troy, MO",  "p": "(636) 938-2002",  "u": "https://www.byerlyrv.com/rv-body-shop/",  "t": "center",  "e": false,  "r": false,  "d": "Byerly RV operates an RV body shop and collision repair facility in Troy, serving St. Louis, Eureka, Troy and RV owners across Missouri. Its technicians handle collision repair, storm and weather damage, cosmetic and exterior repairs, body panel repair and replacement, and routine maintenance while the RV is in the shop. It works directly with insurance providers and helps guide customers through the claims process.",  "g": [
    "center",
@@ -157,28 +157,28 @@ window.RV_LISTINGS_MO = [
    "saint louis",
    "eureka",
    "troy"
-  ],  "region": null,  "spec": null,  "reg": "st-louis-mo",  "pg": "/business/missouri/byerly-rv"
+  ],  "region": null,  "spec": null,  "reg": "st-louis-mo"
  },
  {  "n": "RV Incidents",  "c": "Nixa, MO",  "p": "(417) 725-2900",  "u": "https://rvincidents.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV Incidents is an RV body shop serving the Springfield and Branson area since 2003 from its Nixa facility. It specializes in collision repairs, complete renovations, systems diagnostics and repairs, and general RV maintenance, with a 16,000 square foot shop and a 55 foot self-contained paint booth. Its technicians repair motorhomes, fifth wheels and travel trailers and work with insurance companies on claims.",  "g": [
    "center",
    "collision"
   ],  "base": "nixa",  "areas": [
    "nixa"
-  ],  "region": "Springfield/Branson area",  "spec": null,  "reg": "ozarks-mo",  "pg": "/business/missouri/rv-incidents"
+  ],  "region": "Springfield/Branson area",  "spec": null,  "reg": "ozarks-mo"
  },
  {  "n": "Travers STL RV Service",  "c": "O'Fallon, MO",  "p": "(636) 542-4567",  "u": "https://stlouisrvservice.com/services/rv-collision-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Travers STL RV Service in O'Fallon handles RV collision repair for Class A, B and C motorhomes, travel trailers, fifth wheels and toy haulers. Its master technicians run diagnostics and inspections, draft repair plans, and handle fiberglass and aluminum body repair, roof and door repair, glass repair and replacement, appliance repair and exterior painting. It works on brands including Dutchmen, Heartland, Lance, Starcraft and Winnebago.",  "g": [
    "center",
    "collision"
   ],  "base": "ofallon",  "areas": [
    "ofallon"
-  ],  "region": null,  "spec": null,  "reg": "st-louis-mo",  "pg": "/business/missouri/travers-stl-rv-service"
+  ],  "region": null,  "spec": null,  "reg": "st-louis-mo"
  },
  {  "n": "Perry Legend Collision Repair Center",  "c": "Columbia, MO",  "p": "573-442-7883",  "u": "https://perrylegendcollision.com/general/perry-legend-collision-repair-center-your-go-to-destination-for-top-quality-rv-repairs",  "t": "center",  "e": false,  "r": false,  "d": "Perry Legend Collision Repair Center in Columbia specializes in repairing recreational vehicles including motorhomes, campers and travel trailers. Its technicians handle body repairs and paint jobs, frame straightening, and repairs from minor scratches to major collision damage. It serves central Missouri and can arrange towing services to haul in an RV that cannot drive.",  "g": [
    "center",
    "collision"
   ],  "base": "columbia",  "areas": [
    "columbia"
-  ],  "region": "central Missouri",  "spec": null,  "reg": "central-mo",  "pg": "/business/missouri/perry-legend-collision-repair-center"
+  ],  "region": "central Missouri",  "spec": null,  "reg": "central-mo"
  },
  {  "n": "Carefree RV Service LLC",  "c": "Forsyth, MO",  "p": "936.707.9977",  "u": "https://www.carefreervservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Carefree RV Service LLC is a certified mobile RV technician service based in the Branson and Forsyth areas, coming to the customer's location rather than the RV going to a shop. It diagnoses, adjusts and repairs recreational vehicles and lists RV absorption refrigerators and RV air conditioners and heat pumps among its specialties. It advertises 24-hour service availability.",  "g": [
    "mobile",
@@ -186,62 +186,62 @@ window.RV_LISTINGS_MO = [
   ],  "base": "forsyth",  "areas": [
    "branson",
    "forsyth"
-  ],  "region": "Branson and Forsyth areas",  "spec": null,  "reg": "ozarks-mo",  "pg": "/business/missouri/carefree-rv-service-llc"
+  ],  "region": "Branson and Forsyth areas",  "spec": null,  "reg": "ozarks-mo"
  },
  {  "n": "417RVService",  "c": "Ozark, MO",  "p": "(417) 840-0194",  "u": "https://www.417rvservice.com/contact",  "t": "center",  "e": false,  "r": false,  "d": "417RVService provides motorhome and RV services and repair in Ozark, serving Southwest Missouri. It offers a broad range of services and specialties for campers, with common services including windshield repair, furniture upgrades and air conditioning repair. The business takes service requests and quotes through its contact page.",  "g": [
    "center"
   ],  "base": "ozark",  "areas": [
    "ozark"
-  ],  "region": "Southwest Missouri",  "spec": null,  "reg": "ozarks-mo",  "pg": "/business/missouri/417rvservice"
+  ],  "region": "Southwest Missouri",  "spec": null,  "reg": "ozarks-mo"
  },
  {  "n": "Columbia RV Service Center and Small Engine Repair",  "c": "Columbia, MO",  "p": "573-442-1654",  "u": "https://columbiarvservicecenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "Columbia RV Service Center and Small Engine Repair repairs and services all types of RVs and small engines in Columbia. Roy Klenke has over 30 years of RV and small engine experience and holds RVIA Master Certification. Appointments are required for all service work and the business asks customers to request a bid on all service work.",  "g": [
    "center"
   ],  "base": "columbia",  "areas": [
    "columbia"
-  ],  "region": null,  "spec": null,  "reg": "central-mo",  "pg": "/business/missouri/columbia-rv-service-center-and-small-engine-repair"
+  ],  "region": null,  "spec": null,  "reg": "central-mo"
  },
  {  "n": "Good News RV",  "c": "Labadie, MO",  "p": "636-221-0507",  "u": "https://goodnewsrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Good News RV is a family-owned mobile RV repair business serving the Greater St. Louis area, bringing service to the customer within 25 miles of Labadie. Services include brake service and repair, maintenance and inspection, suspension on fifth wheels and travel trailers, tire service, HVAC, awnings and slide toppers, water heater repairs, plumbing, sealants, slide-out repairs and winterizing. It states it does not perform chassis-side work but can refer customers to someone.",  "g": [
    "mobile",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "Greater St. Louis",  "spec": "Diagnostic to RV Systems (we do not perform chassis side work but can refer you to someone)",  "reg": "st-louis-mo",  "pg": "/business/missouri/good-news-rv"
+  ],  "base": null,  "areas": [],  "region": "Greater St. Louis",  "spec": "Diagnostic to RV Systems (we do not perform chassis side work but can refer you to someone)",  "reg": "st-louis-mo"
  },
  {  "n": "Pull Through Sites Mobile RV",  "c": "St. Louis, MO",  "p": "(314) 907-0937",  "u": "https://pullthroughsites.com/services/",  "t": "mobile",  "e": false,  "r": false,  "d": "Pull Through Sites Mobile RV offers mobile RV service within a 60 mile radius of St. Louis, coming to wherever the RV is. It offers packaged services such as a spring spruce up, brakes and bearings, and roof care, plus customized work covering electrical, plumbing, water, frame, slides and jacks, and general maintenance. It states all its technicians are RVTI trained.",  "g": [
    "mobile"
   ],  "base": "saint louis",  "areas": [
    "saint louis"
-  ],  "region": "St. Louis",  "spec": null,  "reg": "st-louis-mo",  "pg": "/business/missouri/pull-through-sites-mobile-rv"
+  ],  "region": "St. Louis",  "spec": null,  "reg": "st-louis-mo"
  },
  {  "n": "Hawk Engineering",  "c": "Jackson, MO",  "p": "(573) 579-8295",  "u": "https://hawkengineering.com/",  "t": "center",  "e": false,  "r": false,  "d": "Hawk Engineering is a family-owned camper and RV repair shop in Jackson, serving Southeast Missouri. It services all types of campers and RVs including towables, Class A and Class C, handling water damage repair, fiberglass and paint repair, roof repairs and replacements, floor repairs, awning installation, plumbing repairs, electrical troubleshooting and appliance repair. It offers free quotes and can assist with warranty and insurance claims.",  "g": [
    "center",
    "collision"
   ],  "base": "jackson",  "areas": [
    "jackson"
-  ],  "region": "Southeast Missouri",  "spec": null,  "reg": "southeast-mo",  "pg": "/business/missouri/hawk-engineering"
+  ],  "region": "Southeast Missouri",  "spec": null,  "reg": "southeast-mo"
  },
  {  "n": "Joplin RV & Marine",  "c": "Joplin, MO",  "p": "417-768-4440",  "u": "https://www.joplinrvmarine.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Joplin RV & Marine is a family-operated RV dealership in Joplin with a service department that serves any brand, stating it will never turn a customer away because they did not buy from it. Service hours run Monday to Friday and Saturday. It advertises a large service facility with factory-trained technicians and a parts department.",  "g": [
    "center"
   ],  "base": "joplin",  "areas": [
    "joplin"
-  ],  "region": null,  "spec": null,  "reg": "southwest-mo",  "pg": "/business/missouri/joplin-rv-and-marine"
+  ],  "region": null,  "spec": null,  "reg": "southwest-mo"
  },
  {  "n": "Griffon’s RV Repair",  "c": "Fredericktown, MO",  "p": "573-760-5909",  "u": "https://griffonsrvrepair.com/contact/",  "t": "both",  "e": false,  "r": false,  "d": "Griffon's RV Repair offers in-shop and mobile RV repair and maintenance for travel trailers and fifth wheels, based in Fredericktown. It provides comprehensive repair and inspection services, routine maintenance and emergency repairs, and can bring its services to the customer. The site lists its service area as Bollinger, Iron, Madison, Reynolds, St. Francois and Wayne counties.",  "g": [
    "mobile",
    "center"
   ],  "base": "fredericktown",  "areas": [
    "fredericktown"
-  ],  "region": null,  "spec": null,  "reg": "southeast-mo",  "pg": "/business/missouri/griffons-rv-repair"
+  ],  "region": null,  "spec": null,  "reg": "southeast-mo"
  },
  {  "n": "72 West Motors & RVs",  "c": "Fredericktown, MO",  "p": "573-783-6500",  "u": "https://www.72westmotorsandrvs.com/rv-repair-maintenance",  "t": "center",  "e": false,  "r": false,  "d": "72 West Motors & RVs runs an RV service center in Fredericktown. Its full-service shop handles appliance repairs, electrical issues, trailer wiring, awning installation and repair, winterizing and de-winterizing, metal and sidewall replacement, rubber roof replacement, resealing roofs and windows, and plumbing leaks. It also performs insurance repair and honours warranty work for the products it sells.",  "g": [
    "center"
   ],  "base": "fredericktown",  "areas": [
    "fredericktown"
-  ],  "region": null,  "spec": null,  "reg": "southeast-mo",  "pg": "/business/missouri/72-west-motors-and-rvs"
+  ],  "region": null,  "spec": null,  "reg": "southeast-mo"
  },
  {  "n": "Route 66 Mobile RV Repair",  "c": "Lebanon, MO",  "p": "(417) 322-2707",  "u": "https://route66mobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Route 66 Mobile RV Repair is a mobile RV repair service based in Lebanon, servicing a 65 mile radius from Lebanon and Bennett Spring. Its technician has 20 years of experience as an RV technician and 12 years specializing in RV mobile repair, and it provides RV repairs and upgrades on site with quotes given for price and availability.",  "g": [
    "mobile"
   ],  "base": "lebanon",  "areas": [
    "lebanon"
-  ],  "region": null,  "spec": null,  "reg": "ozarks-mo",  "pg": "/business/missouri/route-66-mobile-rv-repair"
+  ],  "region": null,  "spec": null,  "reg": "ozarks-mo"
  },
  {  "n": "Checkpoint RV",  "c": "Waynesville, MO",  "p": "(573) 433-0747",  "u": "https://checkpointrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Checkpoint RV is an NRVTA-certified, veteran-owned mobile RV technician serving Waynesville and a 100 mile radius. It handles routine maintenance and complex repair, inspections, electrical and plumbing repair, winterization, roof repair, AC repair, slide-out repair, battery installation and water heater repair. It also offers roadside assistance including jump starts, tire changes and fuel delivery, and states it is open 24 hours.",  "g": [
    "mobile",
@@ -250,24 +250,24 @@ window.RV_LISTINGS_MO = [
    "waynesville",
    "fort leonard wood",
    "bennett springs"
-  ],  "region": null,  "spec": null,  "reg": "ozarks-mo",  "pg": "/business/missouri/checkpoint-rv"
+  ],  "region": null,  "spec": null,  "reg": "ozarks-mo"
  },
  {  "n": "That RV Guy",  "c": "Southwest Missouri",  "p": "(417) 413-4326",  "u": "https://thatrvguy.repair/",  "t": "mobile",  "e": false,  "r": false,  "d": "That RV Guy is a mobile RV repair service company serving Southwest Missouri, bringing the workshop to the customer. It is RVIA certified and handles a wide range of RV repair and maintenance, from minor tweaks to major overhauls, and specializes in solar power systems and coach batteries including LiFePO4 lithium. It also inspects for water leaks and seals existing leaks.",  "g": [
    "mobile"
-  ],  "base": null,  "areas": [],  "region": "Southwest Missouri",  "spec": null,  "reg": "southwest-mo",  "pg": "/business/missouri/that-rv-guy"
+  ],  "base": null,  "areas": [],  "region": "Southwest Missouri",  "spec": null,  "reg": "southwest-mo"
  },
  {  "n": "Victory RV",  "c": "St. Louis, MO",  "p": "314-856-8590",  "u": "https://victoryrvrepair.wixsite.com/victory-rv/about-us",  "t": "mobile",  "e": true,  "r": false,  "d": "Victory RV is a mobile RV repair business based in St. Louis, offering interior and exterior repair services for all types of RVs, including extended and manufacturer warranty work. Its RVTI certified technician comes to the customer's location to provide on-the-go repairs. The site states the technician is dealership trained, Level 3 RVTI certified and Lippert certified, and lists 24 hour, 7 day availability.",  "g": [
    "mobile",
    "emergency"
   ],  "base": "saint louis",  "areas": [
    "saint louis"
-  ],  "region": null,  "spec": null,  "reg": "st-louis-mo",  "pg": "/business/missouri/victory-rv"
+  ],  "region": null,  "spec": null,  "reg": "st-louis-mo"
  },
  {  "n": "RV Support Services",  "c": "St. Louis, MO",  "p": "314-369-2751",  "u": "http://rvsupport.net/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Support Services provides mobile service and repair of most RVs, focusing on the St. Louis area with year-round service. It works on Class A and C motorhomes and Class B van conversions, plus fifth wheels, travel trailers, toy haulers, horse trailers, cargo trailers and pop-up campers. The business states it has been servicing recreational vehicles since 1988.",  "g": [
    "mobile"
   ],  "base": "saint louis",  "areas": [
    "saint louis"
-  ],  "region": "St. Louis",  "spec": null,  "reg": "st-louis-mo",  "pg": "/business/missouri/rv-support-services"
+  ],  "region": "St. Louis",  "spec": null,  "reg": "st-louis-mo"
  },
  {  "n": "Blue Compass RV Springfield Service Center",  "c": "Strafford, MO",  "p": "(417) 512-7595",  "u": "https://www.bluecompassrv.com/locations/missouri/Springfield/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Springfield Service Center is an RV service and repair facility in Strafford, at the edge of Springfield along I-44. Its certified technicians handle routine maintenance, roof repairs and resealing, collision and body work, electrical and plumbing, appliance and HVAC service, winterization, solar installation and warranty work. Every unit gets a free multi-point inspection.",  "g": [
    "center",
@@ -278,7 +278,7 @@ window.RV_LISTINGS_MO = [
    "branson",
    "joplin",
    "nixa"
-  ],  "region": "Southwest Missouri",  "spec": null,  "reg": "ozarks-mo",  "pg": "/business/missouri/blue-compass-rv-springfield-service-center"
+  ],  "region": "Southwest Missouri",  "spec": null,  "reg": "ozarks-mo"
  },
  {  "n": "Blue Compass RV Kansas City",  "c": "Grain Valley, MO",  "p": "(816) 847-1699",  "u": "https://www.bluecompassrv.com/locations/missouri/Kansas-City",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Kansas City is an RV dealership, service center and parts store in Grain Valley, off I-70. Its certified technicians handle routine maintenance and complex repairs for campers and motorhomes, including collision work and body repairs, appliance service, oil and lube changes, roof repairs, electrical and plumbing repairs, generator maintenance, slide-out repairs and winterization. It includes a free multi-point inspection with every visit.",  "g": [
    "center",
@@ -289,13 +289,13 @@ window.RV_LISTINGS_MO = [
    "lees summit",
    "blue springs",
    "odessa"
-  ],  "region": "Greater Kansas City",  "spec": null,  "reg": "kansas-city-mo",  "pg": "/business/missouri/blue-compass-rv-kansas-city"
+  ],  "region": "Greater Kansas City",  "spec": null,  "reg": "kansas-city-mo"
  },
  {  "n": "Airstream of Springfield",  "c": "Springfield, MO",  "p": "833-851-5990",  "u": "https://www.airstreamofspringfield.com/",  "t": "center",  "e": false,  "r": false,  "d": "Airstream of Springfield is an RV dealership on South Ingram Mill Road in Springfield with a service department. Its store hours run Monday to Saturday for sales and Monday to Friday plus Saturday morning for service. It services Airstream and non-Airstream RVs alike.",  "g": [
    "center"
   ],  "base": "springfield",  "areas": [
    "springfield"
-  ],  "region": null,  "spec": null,  "reg": "ozarks-mo",  "pg": "/business/missouri/airstream-of-springfield"
+  ],  "region": null,  "spec": null,  "reg": "ozarks-mo"
  },
  {  "n": "Unlimited RV",  "c": "Independence, MO",  "p": "816-579-0463",  "u": "https://www.unlimitedrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Unlimited RV is a family-owned dealership offering RV service in Independence and Eldon, also serving Kansas City and Osage Beach. Its mechanics specialize in campers including Forest River models and handle warranty work and non-warranty repairs, and it is a Grand Design and Forest River preferred service partner. Routine maintenance includes roof preventive maintenance, slide and sidewall care, refrigerator maintenance, furnace service, water system checks and winterization.",  "g": [
    "center"
@@ -304,19 +304,19 @@ window.RV_LISTINGS_MO = [
    "eldon",
    "kansas city",
    "osage beach"
-  ],  "region": null,  "spec": null,  "reg": "kansas-city-mo",  "pg": "/business/missouri/unlimited-rv"
+  ],  "region": null,  "spec": null,  "reg": "kansas-city-mo"
  },
  {  "n": "Trailside RV",  "c": "Grain Valley, MO",  "p": "(816) 229-2257",  "u": "https://www.trailsiderv.com/service",  "t": "center",  "e": false,  "r": false,  "d": "Trailside RV operates an RV service department in Grain Valley, serving Missouri and Kansas with RVIA-certified technicians and 12 modern service bays. It works on roof and seal maintenance, slide-out repair, electrical systems, plumbing and water, appliances and HVAC, axles, brakes and hitches, awnings and exterior, and warranty and insurance work. It provides itemised estimates before starting work.",  "g": [
    "center"
   ],  "base": "grain valley",  "areas": [
    "grain valley"
-  ],  "region": "East Metro Kansas City",  "spec": null,  "reg": "kansas-city-mo",  "pg": "/business/missouri/trailside-rv"
+  ],  "region": "East Metro Kansas City",  "spec": null,  "reg": "kansas-city-mo"
  },
  {  "n": "St Peters RV Service",  "c": "St. Peters, MO",  "p": "1-314-384-2755",  "u": "https://www.stprvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "St Peters RV Service is a mobile RV repair business based in St. Peters, Missouri, that comes to the customer's location instead of the RV going to a shop. Its crew works on towable, fifth wheel, gooseneck and toy hauler units plus Class A, B and C motorhomes, handling maintenance and repair of RV systems. Staff have worked in the RV repair industry for more than seven years and continue to pursue training and certifications.",  "g": [
    "mobile tech",
    "repair",
    "maintenance"
-  ],  "base": "saint peters",  "areas": [],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo",  "pg": "/business/missouri/st-peters-rv-service"
+  ],  "base": "saint peters",  "areas": [],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo"
  },
  {  "n": "Adventure Ready Services",  "c": "Wentzville, MO",  "p": "314.325.4805",  "u": "https://www.advreadyservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Adventure Ready Services is a mobile RV service based in Wentzville, Missouri, whose technicians bring repairs and maintenance to the customer's campsite or driveway rather than requiring a trip to a shop or dealer. It markets clear communication, transparency and a 60 day guarantee, and works on RV systems on location. It serves St. Charles, Lincoln and Warren counties in Missouri.",  "g": [
    "mobile tech",
@@ -327,7 +327,7 @@ window.RV_LISTINGS_MO = [
    "saint charles",
    "saint peters",
    "ofallon"
-  ],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo",  "pg": "/business/missouri/adventure-ready-services"
+  ],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo"
  },
  {  "n": "Sparkle Travel & RV Services",  "c": "St. Louis, MO",  "p": "314-319-1533",  "u": "https://sparkle-adventures.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Sparkle Travel & RV Services is a family-owned St. Louis business led by Teresa Willis, a certified RV inspector and registered mobile RV technician who travels to where the RV is located. Alongside inspections, consulting and training it offers RV maintenance and repair performed on site, and it is Aqua-Hot certified. Its territory centers on the St. Louis area and surrounding Missouri and Midwest communities.",  "g": [
    "mobile tech",
@@ -339,20 +339,20 @@ window.RV_LISTINGS_MO = [
    "ofallon",
    "wentzville",
    "eureka"
-  ],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo",  "pg": "/business/missouri/sparkle-travel-and-rv-services"
+  ],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo"
  },
  {  "n": "Camping World RV Service - Wentzville",  "c": "Wentzville, MO",  "p": "(888) 892-2439",  "u": "https://rv.campingworld.com/dealer/wentzville-missouri/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World RV Service - Wentzville is the service center of the Camping World dealership at 2200 E Pitman Ave in Wentzville, Missouri, and is equipped as a collision center. It provides diagnostics, repairs, routine maintenance, warranty and recall assistance, and winterization/de-winterization for all RV types, along with a parts and accessories store. The location also performs oil and lube changes and leak checks.",  "g": [
    "rv service center",
    "dealer service dept",
    "maintenance",
    "collision"
-  ],  "base": "wentzville",  "areas": [],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo",  "pg": "/business/missouri/camping-world-rv-service-wentzville"
+  ],  "base": "wentzville",  "areas": [],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo"
  },
  {  "n": "A1 RV Services",  "c": "Raytown, MO",  "p": "816-694-6254",  "u": "https://a1rvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A1 RV Services is an RV repair and maintenance business at 6204b Raytown Road in Raytown, Missouri, offering mobile service in addition to its shop. It repairs and services RV air conditioning, furnaces, water heaters, appliances, electrical and plumbing systems, holding tanks, awnings and slide-out toppers, and also performs exterior caulking and sealing and preventative maintenance. After-hours calls are handled by message.",  "g": [
    "mobile tech",
    "repair shop",
    "maintenance"
-  ],  "base": "raytown",  "areas": [],  "region": "Kansas City metro",  "spec": null,  "reg": "kansas-city-mo",  "pg": "/business/missouri/a1-rv-services"
+  ],  "base": "raytown",  "areas": [],  "region": "Kansas City metro",  "spec": null,  "reg": "kansas-city-mo"
  },
  {  "n": "Bucks Mobile RV Services",  "c": "Harrisonville, MO",  "p": "(816) 955-2280",  "u": "http://www.bucksmobilervservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Bucks Mobile RV Services is an RVTI-certified mobile RV and horse trailer repair business at 26605 South Brush College Road in Harrisonville, Missouri, that comes to the customer. It fixes RV air conditioning and furnaces, plumbing leaks, tank replacements, appliance faults, roof leaks and electrical problems, and performs winterizing/de-winterizing plus brake and bearing service. It advertises a 200 mile service coverage area around Harrisonville.",  "g": [
    "mobile tech",
@@ -361,21 +361,21 @@ window.RV_LISTINGS_MO = [
   ],  "base": "harrisonville",  "areas": [
    "harrisonville",
    "kansas city"
-  ],  "region": "Kansas City metro",  "spec": null,  "reg": "kansas-city-mo",  "pg": "/business/missouri/bucks-mobile-rv-services"
+  ],  "region": "Kansas City metro",  "spec": null,  "reg": "kansas-city-mo"
  },
  {  "n": "Camping World RV Service - Columbia",  "c": "Columbia, MO",  "p": "(866) 405-0786",  "u": "https://rv.campingworld.com/dealer/columbia-missouri/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World RV Service - Columbia is the service center of the Camping World location at 8877 Interstate 70 Dr Ne in Columbia, Missouri. It offers complete service and repair for all RV types, including diagnostics, routine maintenance, oil and lube changes, winterization/de-winterization, and warranty and extended-warranty work. The location also runs a collision center and provides parts and accessories.",  "g": [
    "rv service center",
    "dealer service dept",
    "maintenance",
    "collision"
-  ],  "base": "columbia",  "areas": [],  "region": "Kansas City metro",  "spec": null,  "reg": "central-mo",  "pg": "/business/missouri/camping-world-rv-service-columbia"
+  ],  "base": "columbia",  "areas": [],  "region": "Kansas City metro",  "spec": null,  "reg": "central-mo"
  },
  {  "n": "RV RenoVations",  "c": "Springfield, MO",  "p": "(417) 986-6562",  "u": "https://rvrenovationsllc.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV RenoVations is a family-owned RV repair business in Springfield, Missouri, run by owner Jason Randles, a technician certified by RVIA-RVDA with 14 years in the RV industry. The shop handles body and collision work, water damage repair, roof replacement, slide diagnosis and repair, plumbing, wiring, awning and appliance work, and works with major insurance companies and extended warranty policies. It positions itself against large corporate dealerships by promising personal service and quick turnaround on damaged RVs.",  "g": [
    "rv repair shop",
    "collision",
    "roofing",
    "warranty work"
-  ],  "base": "springfield",  "areas": [],  "region": "Southwest Missouri",  "spec": "RV repair & collision",  "reg": "ozarks-mo",  "pg": "/business/missouri/rv-renovations"
+  ],  "base": "springfield",  "areas": [],  "region": "Southwest Missouri",  "spec": "RV repair & collision",  "reg": "ozarks-mo"
  },
  {  "n": "Coachlight RV Sales & Service",  "c": "Carthage, MO",  "p": "(800) 799-7444",  "u": "https://www.coachlightrv.com/service",  "t": "center",  "e": false,  "r": false,  "d": "Coachlight RV Sales & Service is an award-winning RV dealership and service center at 5327 S Garrison Ave in Carthage, Missouri, at the intersection of Interstate 44 and Interstate 49 in the Joplin area. Its service department employs RVIA Master Certified and RVIA Certified technicians and performs minor and major repairs on Class A and B motorhomes, travel trailers, fifth wheels and toy haulers, and it is a Newmar Platinum Service Dealer. Service appointments are scheduled through the service manager.",  "g": [
    "rv service center",
@@ -385,13 +385,13 @@ window.RV_LISTINGS_MO = [
    "joplin",
    "neosho",
    "webb city"
-  ],  "region": "Southwest Missouri / I-44 & I-49",  "spec": "RV sales, service & repair",  "reg": "southwest-mo",  "pg": "/business/missouri/coachlight-rv-sales-and-service"
+  ],  "region": "Southwest Missouri / I-44 & I-49",  "spec": "RV sales, service & repair",  "reg": "southwest-mo"
  },
  {  "n": "Happy Camper Mobile RV Repair",  "c": "Mountain Grove, MO",  "p": "(417) 349-0183",  "u": "https://happycampermobilervrepairmo.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Happy Camper Mobile RV Repair is a mobile RV repair and maintenance business based in Mountain Grove, Missouri, run by Brad Rhodes, a veteran and retired law enforcement officer who is an NRVTA Certified RV Technician. He holds certifications in air conditioners and heat pumps, water heaters and furnaces, refrigerators, exteriors including slide-outs, roofs, awnings and leveling systems, plus solar and generators. The business travels to the customer, charges no mileage fees within 50 miles, and does not add after-hours or emergency fees.",  "g": [
    "mobile tech",
    "repair",
    "maintenance"
-  ],  "base": "mountain grove",  "areas": [],  "region": "South Central Missouri",  "spec": null,  "reg": "ozarks-mo",  "pg": "/business/missouri/happy-camper-mobile-rv-repair"
+  ],  "base": "mountain grove",  "areas": [],  "region": "South Central Missouri",  "spec": null,  "reg": "ozarks-mo"
  },
  {  "n": "The RV Roof Guys",  "c": "Carthage, MO",  "p": "(417) 310-9162",  "u": "https://rvroofguysmo.com/",  "t": "center",  "e": false,  "r": false,  "d": "The RV Roof Guys is a locally owned FlexArmor RV roofing shop at 16520 CR 138 in Carthage, Missouri, operated by Darren Adams. It spray-applies a seamless polyurea FlexArmor roof encapsulation to travel trailers, fifth wheels and Class A, B and C motorhomes, backed by a lifetime no-leak guarantee, and also performs roof replacement and repair. The shop covers Southwest Missouri and Northwest Arkansas within roughly a 100-mile radius, including Joplin, Springfield, Neosho and Webb City.",  "g": [
    "rv roof repair",
@@ -401,7 +401,7 @@ window.RV_LISTINGS_MO = [
    "springfield",
    "neosho",
    "webb city"
-  ],  "region": "Southwest Missouri",  "spec": "RV roof repair & replacement",  "reg": "southwest-mo",  "pg": "/business/missouri/the-rv-roof-guys"
+  ],  "region": "Southwest Missouri",  "spec": "RV roof repair & replacement",  "reg": "southwest-mo"
  },
  {  "n": "RV P.I.",  "c": "Joplin, MO",  "p": "833-246-3350",  "u": "https://rvpillc.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "RV P.I. (Missouri RV Inspections) is a mobile RV repair and inspection business located near Joplin, Missouri, that comes to the customer's home, campground or wherever the RV is parked. Alongside its inspection reports it specializes in mobile RV repair covering roofing, electrical, furnaces, air conditioners, RV refrigerators, exterior systems and plumbing, and it offers annual maintenance plans. It serves the four-state area of Missouri, Arkansas, Oklahoma and Kansas, and charges extra for after-hours and emergency calls.",  "g": [
    "mobile tech",
@@ -412,19 +412,19 @@ window.RV_LISTINGS_MO = [
    "joplin",
    "carthage",
    "neosho"
-  ],  "region": "Four-state area / Southwest Missouri",  "spec": "Mobile RV repair & inspections",  "reg": "southwest-mo",  "pg": "/business/missouri/rv-p-i"
+  ],  "region": "Four-state area / Southwest Missouri",  "spec": "Mobile RV repair & inspections",  "reg": "southwest-mo"
  },
  {  "n": "Wehr RV",  "c": "Springfield, MO",  "p": "888-587-9344",  "u": "https://www.wehrrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Wehr RV is an RV dealership with a service department at 2765 S. Kansas Expressway in Springfield, Missouri. Its service team repairs, services and tunes up RVs, and customers can submit an online form describing the problem to schedule work. The dealership also has a second location in Mountain Grove, Missouri, and the Springfield service department is open Monday through Friday.",  "g": [
    "rv dealer with service",
    "rv service center"
   ],  "base": "springfield",  "areas": [
    "mountain grove"
-  ],  "region": "Southwest Missouri",  "spec": "RV sales & service",  "reg": "ozarks-mo",  "pg": "/business/missouri/wehr-rv"
+  ],  "region": "Southwest Missouri",  "spec": "RV sales & service",  "reg": "ozarks-mo"
  },
  {  "n": "EJ's RV Sales",  "c": "West Plains, MO",  "p": "417-256-8444",  "u": "https://www.ejsrvsales.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "EJ's RV Sales is an RV dealership with a service department at 3852 N US Highway 63 in West Plains, Missouri, serving the south-central Missouri Ozarks. Its RV service department handles repair work for customers and will check out a RV brought in, with service offered Monday through Friday and Saturday mornings. The dealership also sells new and used RVs, parts and accessories.",  "g": [
    "rv dealer with service",
    "rv service center"
-  ],  "base": "west plains",  "areas": [],  "region": "South Central Missouri / West Plains",  "spec": "RV sales, service & repair",  "reg": "ozarks-mo",  "pg": "/business/missouri/ejs-rv-sales"
+  ],  "base": "west plains",  "areas": [],  "region": "South Central Missouri / West Plains",  "spec": "RV sales, service & repair",  "reg": "ozarks-mo"
  },
  {  "n": "Keith Harp's RV and Mobile Home Service, LLC",  "c": "Nixa, MO",  "p": "417-849-8485",  "u": "https://harpsrvmh.com/",  "t": "center",  "e": false,  "r": false,  "d": "Keith Harp's RV and Mobile Home Service, LLC is an RV repair business at 607 E. Mt. Vernon in Nixa, Missouri, just south of Springfield. Owner Keith Harp holds an Associate of Applied Science degree in heating, air conditioning and refrigeration and has 26 years of experience in the RV industry, handling HVAC, plumbing, electrical, leak repair, slides and other non-chassis repairs. The business has been owned and operated by Harp for 17 years and also does mobile home repair work.",  "g": [
    "rv repair shop",
@@ -434,7 +434,7 @@ window.RV_LISTINGS_MO = [
   ],  "base": "nixa",  "areas": [
    "springfield",
    "ozark"
-  ],  "region": "Southwest Missouri / Nixa",  "spec": "RV service & repair",  "reg": "ozarks-mo",  "pg": "/business/missouri/keith-harps-rv-and-mobile-home-service-llc"
+  ],  "region": "Southwest Missouri / Nixa",  "spec": "RV service & repair",  "reg": "ozarks-mo"
  },
  {  "n": "Wade's RV Joplin",  "c": "Joplin, MO",  "p": "417-623-3110",  "u": "https://www.wadesrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Wade's RV Joplin is an RV dealership with a full-service repair department at 4301 S Range Line Rd in Joplin, Missouri, in the southwest corner of the state where I-44 meets the Kansas and Oklahoma borders. The company's service department does roof replacement and repairs, interior reconstruction and remodeling, exterior body work and paint, plus air conditioning and heating, warranty repairs, hitch installation, flooring, structural and frame repair, plumbing, electrical and appliance work. It services Forest River, Coachmen and Dutchmen RVs among others.",  "g": [
    "rv dealer with service",
@@ -445,6 +445,6 @@ window.RV_LISTINGS_MO = [
    "carthage",
    "neosho",
    "webb city"
-  ],  "region": "Southwest Missouri / Joplin",  "spec": "RV sales, service & repair",  "reg": "southwest-mo",  "pg": "/business/missouri/wades-rv-joplin"
+  ],  "region": "Southwest Missouri / Joplin",  "spec": "RV sales, service & repair",  "reg": "southwest-mo"
  }
 ];
