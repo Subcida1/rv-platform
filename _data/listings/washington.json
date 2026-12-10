@@ -2224,7 +2224,10 @@
           "Woodland, Kalama, La Center"
         ]
       },
-      "reg": "sw"
+      "reg": "sw",
+      "ph": [
+        "assets/img/listings/foundry-rv-service-and-storage/photo-1.jpg"
+      ]
     }
   ]
 }

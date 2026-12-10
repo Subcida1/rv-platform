@@ -684,6 +684,8 @@ window.RV_LISTINGS_WA = [
    "vancouver",
    "longview",
    "kelso"
-  ],  "region": "Southwest Washington",  "spec": "RV repair and storage shop",  "reg": "sw"
+  ],  "region": "Southwest Washington",  "spec": "RV repair and storage shop",  "reg": "sw",  "ph": [
+   "assets/img/listings/foundry-rv-service-and-storage/photo-1.jpg"
+  ]
  }
 ];
