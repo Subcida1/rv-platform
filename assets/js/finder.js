@@ -338,6 +338,18 @@
       return shown.length;
     }
 
+    /* ---------- the map page ---------- */
+    // A page with no card grid (the map layout, assets/js/dirmap.js) takes the resolver and the
+    // click counting from here and draws its own list.
+    if (!document.getElementById('d-grid')) {
+      window.RV_FINDER = { state: ST, miles: miles, canon: canon, title: title, resolve: resolve,
+        nearestTown: nearestTown, rowFor: function (x, i, user) {
+          state.user = user;
+          return rowFor(x, i);
+        }, compare: compare };
+      return;
+    }
+
     /* ---------- route buttons ---------- */
     // ONE place writes the route's pressed state, so the three route cards and the
     // stat strip below them can never disagree about what is filtered.
@@ -384,10 +396,10 @@
        THE RESOLVER ANSWERS WITH PLACES, so this page keeps the job it is good at: turning a
        town into a point and sorting by distance. `prefer` is this page's own state, because
        a reader on the California page typing "Klamath" almost never means Oregon. */
-    function fromInput() {
-      var raw = $('loc').value;
-      if (!raw.trim()) { applyUser(null); note('A city or ZIP is enough. We use it to sort by how close they are, nothing else.'); return; }
-      /* TWO RESOLVERS, ONE ANSWER, because the place table is not always there. On a state page
+    /* What a typed place means, with no page behind it, so the map page asks the same question
+       the same way: { u } is a point to sort from, { other } is a place in another state. */
+    function resolve(raw) {
+    /* TWO RESOLVERS, ONE ANSWER, because the place table is not always there. On a state page
          it is loaded (build-listings.py adds the tag), and RV_LOCATE knows every town in the
          country, so a reader who types a town in ANOTHER state gets sent to the page that can
          help. In a harness, and on any page where the table failed to load, RV_LOCATE reports
@@ -408,18 +420,25 @@
         if (ll) u = { ll: ll, label: own.name + ', ' + ST, town: canon(town), near: '' };
       }
       if (!u) u = locate(raw);        // this state's own table, or null
+      if (u) return { u: u, r: r };
+      return { r: r, typed: (r && r.name) || raw.trim(),
+        other: r && r.matches.filter(function (m) { return m.code !== ST; })[0] };
+    }
+    function fromInput() {
+      var raw = $('loc').value;
+      if (!raw.trim()) { applyUser(null); note('A city or ZIP is enough. We use it to sort by how close they are, nothing else.'); return; }
+        var got = resolve(raw);
+      var u = got.u, r = got.r;
       if (!u) {
-        var typed = (r && r.name) || raw.trim();
         // A place in ANOTHER state, or one this page's table cannot place. Sending the
         // reader to the page that CAN answer beats telling them this page has nothing.
-        var other = r && r.matches.filter(function (m) { return m.code !== ST; })[0];
-        if (other) {
-          note('"' + typed + '" is in ' + other.code + '. Opening the ' + other.code +
+        if (got.other) {
+          note('"' + got.typed + '" is in ' + got.other.code + '. Opening the ' + got.other.code +
                ' directory, which has the shops near it.', true);
-          window.location.href = window.RV_LOCATE_URL(other, r.zip);
+          window.location.href = window.RV_LOCATE_URL(got.other, r.zip);
           return;
         }
-        note('We could not place "' + typed + '". Try a town name, a 5-digit ZIP, or the button to use your location.', true);
+        note('We could not place "' + got.typed + '". Try a town name, a 5-digit ZIP, or the button to use your location.', true);
         return;
       }
       applyUser(u);
