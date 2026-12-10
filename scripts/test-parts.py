@@ -41,19 +41,19 @@ def main():
     total = len(parts)
 
     # 1. every part present, once
-    # THE NAME IS NOW IN A TABLE CELL (2026-11-14). It was <h3 class="part-h"> inside a card; the
-    # page is a table now, so the name is <td class="pn">. The check moved with the markup rather
-    # than being loosened -- it still demands exactly one entry per part and still names any part
-    # that is missing.
-    names = [n.strip() for n in re.findall(r'<td class="pn">(.*?)(?:<em|</td>)', html, re.S)]
+    # THE PAGE IS NESTED <details> LISTS (2026-12-09): a system opens to its parts and a part opens
+    # to its card. The name is <b class="part-n"> in the part's <summary>. Same demand as every
+    # layout before it: exactly one entry per part, and any missing part is named.
+    names = [n.strip() for n in re.findall(r'<b class="part-n">(.*?)</b>', html, re.S)]
     check(len(names) == total, "one entry per part (%d parts, %d entries)" % (total, len(names)))
     missing = [p["n"] for _, p in parts if p["n"] not in names]
     check(not missing, "no part missing from the page" + (": %s" % missing[:5] if missing else ""))
 
-    # the section a part sits in must be the system the index puts it in
+    # the list a part sits in must be the system the index puts it in
     listed = [(k, n.strip()) for k, n in
-              re.findall(r'<tr class="part"[^>]*data-system="([a-z-]+)"[^>]*>\s*'
-                         r'<td class="pn">(.*?)(?:<em|</td>)', html, re.S)]
+              re.findall(r'<details class="part" id="[^"]*" data-system="([a-z-]+)"[^>]*>\s*'
+                         r'<summary><b class="part-n">(.*?)</b>', html, re.S)]
+    check(len(listed) == total, "every part card names its system (%d)" % len(listed))
     by_name = {p["n"]: k for k, p in parts}
     wrong = [(n, k, by_name.get(n)) for k, n in listed if by_name.get(n) != k]
     check(not wrong, "every part carries its own system" + (": %s" % wrong[:3] if wrong else ""))
@@ -67,13 +67,18 @@ def main():
     def slug(pid):
         return "part-" + re.sub(r"[^a-z0-9]+", "-", str(pid).lower()).strip("-")
 
-    ids = re.findall(r'<tr class="part" id="([^"]*)"', html)
+    ids = re.findall(r'<details class="part" id="([^"]*)"', html)
     want_ids = [slug(p["id"]) for _, p in parts]
     check(len(ids) == total, "every row carries an id (%d rows, %d ids)" % (total, len(ids)))
     check(sorted(ids) == sorted(want_ids),
           "every id is the row's own anchor" +
           (": %s" % sorted(set(want_ids) - set(ids))[:3] if set(want_ids) - set(ids) else ""))
     check(len(set(ids)) == len(ids), "no duplicate row id")
+
+    # 1c. nothing starts open: the page's job is to show nine names, not 210 cards.
+    check(not re.search(r'<details(?:\s+[\w-]+="[^"]*")*\s+open[\s>=]', html), "every list starts closed")
+    sys_ids = re.findall(r'<details class="parts-sys" id="([a-z-]+)"', html)
+    check(sys_ids == [s["key"] for s in systems], "one closed list per system, in the index's order")
 
     # 2. links
     guide_parts = [(s["key"], p) for s in systems for p in s["parts"] if p.get("guide")]
@@ -88,15 +93,14 @@ def main():
           + (": missing %s" % missing_guide[:5] if missing_guide else ""))
 
     # 2b. A ROW WITH NOTHING TO LINK SAYS SO (quick wins #13, 2026-10-16).
-    # THE MARKUP MOVED TO THE TABLE (2026-11-14). A row was <li class="part">...</li> carrying
-    # <p class="part-links">; it is now <tr class="part">...</tr> carrying <td class="read">. The
-    # rule is unchanged and still checked in both directions: a row with no link must say "No guide
-    # yet", and a row WITH a link must not carry the dead-end line. Both forms are accepted for the
-    # link cell so this cannot pass merely because the selector was retargeted wrongly.
-    rows = re.findall(r'<tr class="part".*?</tr>', html, re.S)
+    # A card with no link must say "No guide yet" and a card with one must not. A part card holds no
+    # nested <details>, so the first </details> after it is its own.
+    rows = re.findall(r'<details class="part".*?</details>', html, re.S)
     check(len(rows) == total, "found every row for the dead-end check (%d rows)" % len(rows))
-    has_guide_like = [r for r in rows if 'class="tlink"' in r or 'class="doc-link"' in r]
-    no_links = [r for r in rows if 'class="tlink"' not in r and 'class="doc-link"' not in r]
+    def linked_card(r):
+        return 'class="part-go"' in r or 'class="doc-link"' in r
+    has_guide_like = [r for r in rows if linked_card(r)]
+    no_links = [r for r in rows if not linked_card(r)]
     check(all('class="none"' in r for r in no_links),
           "every row with no link says so (%d rows)" % len(no_links))
     check(all('class="none"' not in r for r in has_guide_like),
@@ -166,6 +170,8 @@ def main():
         [p["n"] for _, p in parts]
         + [(p.get("aka") or "").replace("|", " ") for _, p in parts]
         + [(p.get("does") or "") for _, p in parts]
+        # a card names each linked guide by that guide's own title, which is published already
+        + re.findall(r'<ul class="part-go">(.*?)</ul>', html, re.S)
     ).lower()
     distinctive = [f.strip() for _, p in parts for f in (p.get("fails") or [])
                    if len(f.split()) >= 3]

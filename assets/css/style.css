@@ -1557,12 +1557,6 @@ div.page-foot{background:var(--surface);border:1px solid var(--border);border-ra
    and the rule that styled them is deleted rather than left as dead weight. The tint contrast
    note that lived here is in git history if a count ever comes back. */
 .guide-group{scroll-margin-top:168px}
-/* The parts hub's bar carries nine systems, so it wraps to two rows (126px) where the
-   guides bar's six fit on one (81px). Measured in the browser: with a 150px offset the
-   propane heading landed 43px UNDERNEATH the bar. 228 clears 85px of header plus 126px
-   of bar plus 17px of air. The bar is static below 900px, and at every width where it
-   sticks it is two rows, so one fixed value is correct throughout. */
-.parts-sys{scroll-margin-top:228px}
 @media(max-width:900px){
   /* A sticky bar on a phone eats a third of the screen, and its chips would have to
      scroll sideways, which is the pattern Ty rejected for the tool chips. So on a
@@ -2386,73 +2380,6 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
      under a left-aligned name. The base rule's `flex-start` now stands at every width; only the
      wrapping behaviour is restated. */
   .part-types{overflow-x:visible;flex-wrap:wrap}
-  /* THE CONTROL LINE STACKS ON A PHONE. The search and the RV picker share one line at every wider
-     width (Ty, 2026-11-14), but at 390px the pair cannot fit without shrinking the search past
-     usefulness, so they stack and each takes the full measure. */
-  .parts-top{flex-wrap:wrap;flex-direction:column;align-items:stretch;gap:9px}
-  .parts-top .search-bar{max-width:none}
-  .rvpick{justify-content:space-between}
-  .rvpick select{max-width:none;flex:1}
-  /* THE CHIPS GO SIDEWAYS ON A PHONE, NOT ONE PER ROW. Measured at 390px: `.parts-syschips` is a
-     wrapped flex row, but each chip's label plus count ("Towing and running gear 32") is wider than
-     half the 328px content box, so they were stacking single-column and pushing nine systems down
-     the page. The block becomes a horizontal scroller at this width instead: same nine chips in one
-     band, one swipe deep. This is the one place a scroller is right and it is the reason the base
-     rule wraps -- a wrapped row of full-width chips is the "staircase" that made the section long.
-     `overflow-x:auto` on the box, not on the page, so the document itself never scrolls sideways.
-
-     `.parts-controls` IS PREFIXED IN, AND IT IS LOAD-BEARING. This block sits at line ~1830 and the
-     base `.parts-syschips` rule sits at ~3790. A media query grants no priority, so with equal
-     specificity the LATER rule wins and the base `flex-wrap:wrap` / `max-width:920px` beat these
-     declarations -- measured, not assumed: the computed style came back `wrap` while this block said
-     `nowrap`. The extra class in the selector raises it above the base rule regardless of order, so
-     these rules hold wherever either one moves to. */
-  .parts-controls .parts-syschips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;
-    -webkit-overflow-scrolling:touch;padding-bottom:14px;max-width:none;
-    scrollbar-width:none}
-  .parts-controls .parts-syschips::-webkit-scrollbar{display:none}
-  .parts-controls .parts-syschips .chip{flex:0 0 auto}
-  /* The placeholder is cut to fit on purpose: the full sentence does not fit at 390px and a clipped
-     word ("Search a part or a sym") reads as a bug. `text-overflow` cannot help an input's
-     placeholder, so the HTML emitter ships a short variant below 720px via the `data-ph-short`
-     attribute and parts.js swaps it. Keeping the swap in script means a no-script phone still gets
-     the full sentence, which is the better failure. */
-  /* THE FOUR-COLUMN TABLE FOLDS INTO ONE ROW OF BLOCKS ON A PHONE. The approved v2 mockup
-     (`~/.hermes/cache/scratch/parts-mockups/recommendation-v2.html`, its own @media block) collapses
-     the table this way; the port to style.css missed it, so the built page kept a four-across table
-     and, measured at a 390px viewport, `table.part-table` held a 524px minimum width -- the columns
-     cannot shrink past their content (the Guide column alone is a 90px maker link plus a 108px guide
-     link), so the document itself scrolled sideways by 158px. The page must never scroll sideways.
-
-     THE BOTTOM LINE IS TWO FULL-WIDTH LINES, NOT TWO COLUMNS, AND THAT IS A DEVIATION FROM THE MOCKUP.
-     The mockup's `grid-template-columns:1fr auto` for sys + read never carried a row with two links,
-     so it was never stress-tested: it renders one "Repair guide" link and stops. The live data puts a
-     guide link AND a maker link on 102 rows, and `1fr auto` sizes each track to that row's own
-     content, so on a two-link row the `1fr` track collapses onto `sys` and squeezes "Towing and
-     running gear" into a 79px column, wrapping it to three lines hard against the links (measured at
-     390px; the boxes keep a 10px gutter but the wrapped label reads as collided). `minmax(0,1fr) auto`
-     with `gap` was tried and still squeezes, because the read column's content is what sets the width.
-     Instead each bottom cell takes its own line: the system label first (full width, one line at
-     normal wrap), the links under it, left-aligned. No track races, so no row can squeeze another.
-
-     `thead` IS HIDDEN, not restyled: a header row is meaningless once the cells stop being a row, and
-     the mockup hides it for the same reason. Each cell keeps its own label by position -- name on the
-     top line, description across the full width, then the system, then the links.
-
-     THE ROW BECOMES A GRID, NOT A FLEX BOX, AND THAT IS DELIBERATE. A leftover selector is a live
-     selector: `.part{display:flex}` from the deleted card list still matched `tr.part` once and
-     stacked every row (418px rows, 92,839px page). `display:grid` here is scoped to `.part-table
-     tbody tr` so it out-specifies the base `.part-table tbody tr` rule ~2,000 lines below, and the
-     desktop rule stays `table-row`. Verify with `getComputedStyle(tr).display` -- `table-row` above
-     720px, `grid` below. */
-  .part-table thead{display:none}
-  .part-table tbody tr{display:grid;grid-template-columns:minmax(0,1fr);
-    gap:3px 0;padding:12px 0}
-  .part-table td{border:0;padding:0}
-  .part-table td.pn{grid-column:1}
-  .part-table td.pd{grid-column:1;max-width:none;margin-top:2px}
-  .part-table td.sys{grid-column:1;border-left:0;padding-left:0;white-space:normal;margin-top:5px}
-  .part-table td.read{grid-column:1;text-align:left;margin-top:2px}
   .cat-grid{grid-template-columns:minmax(0,1fr)}
   .deck-card{padding:14px 12px}
   .wc-out{min-height:auto}
@@ -4433,223 +4360,72 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
 }
 
 /* ============================================================
-   THE PARTS HUB  (parts/index.html, generated by
-   scripts/build-parts-pages.py)
-
-   A 157-item reference, so the layout is deliberately plain: a
-   column of bordered blocks the eye can run down until it stops
-   on the name it is looking for. Every part is real HTML, so the
-   page reads and prints without script; assets/js/parts.js only
-   hides what the reader has filtered out.
-
-   Two house rules are load-bearing here. Every `1fr` track is
-   written minmax(0,1fr), because a bare 1fr is floored at
-   min-content and one long part name would drag the column wider
-   than its container. And the vertical rhythm is named side by
-   side (padding-top/bottom), never the shorthand, which would
-   zero the horizontal padding and put text flush to the screen
-   edge on a phone.
+   THE PARTS HUB  (parts/index.html, built by scripts/build-parts-pages.py)
+   Nine closed lists, a closed card per part. Everything is real HTML, so it
+   opens and reads without script; assets/js/parts.js only filters.
    ============================================================ */
-.parts-controls{margin-bottom:6px}
-/* THE PARTS HUB LIFTS ITS CONTROLS TOWARD THE FOLD (2026-11-21). At 1280x900 the page opened with
-   54px of intro padding, a four-line lede, 20px more, then 88px of section padding before the
-   search field: the first part row sat below the fold on a page whose job is to answer "what is
-   this thing called" and "where do I get one". Claude's ruling on /parts/: pull the search and the
-   filter up to where the intro ends. Both numbers are the site's own scale, just less of it: 54px
-   to 30px on the intro, and the section's own 88px top to 26px here, scoped to .parts-intro's
-   sibling so the directory and guides hubs keep their air. Nothing moves horizontally. */
 .parts-intro{padding-top:30px;padding-bottom:6px}
-.parts-intro + .sec{padding-top:26px}
-/* LINE 1: SEARCH LEFT, THE RV PICKER RIGHT, THE PAIR CENTRED AS ONE GROUP.
-   Ty, 2026-11-14: "Put the search bar and the show parts for dropdown on the same area" and
-   "center the buttons up top". nowrap so the two never split across lines on a desktop, and
-   max-width so the group stays a readable measure rather than stretching the full 1080px. */
-.parts-top{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:nowrap;
-  max-width:860px;margin:0 auto}
-.parts-top .search-bar{flex:1 1 auto;min-width:0;max-width:420px}
-/* THE RV PICKER IS A DROPDOWN IN THE SEARCH PILL'S FAMILY, not a bare select. It borrows the
-   .search-bar shape (pill, surface, 1px cool border) so the two controls on this line read as one
-   strip. It replaced three "My RV" toggle chips (Any/Motorhome/Towable): three buttons could only
-   ask a three-answer question, and "which RV do you have" has seven answers. */
-/* MATCHED TO THE SEARCH PILL (2026-11-14). A design critique of the rebuilt page: the search is
-   taller than this control, so the one line reads as two unrelated widgets rather than one strip.
-   The search is 44 (input min-height) + 8+8 (its padding) + 2 (its border) = 62px, so this matches
-   that rather than being nudged toward it. `box-sizing` is border-box site-wide, so 62 includes the
-   border here too. If the search's padding ever changes, this number has to move with it. */
-.rvpick{display:flex;align-items:center;gap:7px;background:var(--surface);flex:0 0 auto;
-  border:1px solid var(--border-2);border-radius:999px;padding:0 8px 0 13px;min-height:62px;
-  transition:.18s}
-.rvpick:focus-within{border-color:var(--b1);box-shadow:0 0 0 3px var(--glow)}
-.rvlab{font-size: var(--fs-xs);font-weight:700;color:var(--text-3);white-space:nowrap;
-  text-transform:uppercase;letter-spacing:.06em}
-.rvpick select{font:inherit;font-size: var(--fs-sm);font-weight:700;color:var(--b1);
-  background:transparent;border:0;padding:9px 2px;min-height:40px;cursor:pointer;max-width:132px}
-.rvpick select:focus{outline:0}
-/* LINE 2 ONWARD: THE NINE SYSTEMS AS CHIPS, CENTRED, WRAPPING OVER AS MANY LINES AS THEY NEED. */
-.parts-syschips{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;
-  margin-top:12px;padding-top:12px;border-top:1px solid var(--border);max-width:920px;
-  margin-left:auto;margin-right:auto}
-.parts-syschips .chip{font-family:inherit;font-size: var(--fs-sm);font-weight:600;line-height:1;
-  padding:0 15px;min-height:40px;display:inline-flex;align-items:center;gap:7px;cursor:pointer;
-  background:var(--surface);border-color:var(--border-2);color:var(--text-2)}
-.parts-syschips .chip:hover{background:var(--tint-bg);border-color:var(--tint-edge);color:var(--tint-ink)}
-/* THE COUNT IS ON THE CHIP BECAUSE IT MOVES. Ty, 2026-11-14, asked directly: "a count on each
-   filter chip is fine - it changes when I pick an RV type so it's information." That clause is the
-   distinction from the JUMP BAR below, whose counts were removed on 2026-10-10 ("don't really need
-   any numbers next to the different categories") because they never varied. These recompute in
-   parts.js against the chosen RV, so a chip cannot advertise 210 over a list showing 189. */
-.parts-syschips .chip i{font-style:normal;font-weight:600;color:var(--text-3);
-  font-variant-numeric:tabular-nums}
-/* The default All chip must NOT read as an applied filter, so it stays neutral rather than taking
-   the filled treatment below. */
-.parts-syschips .chip.on,
-.parts-syschips .chip.js-sys[data-system=""].on{background:var(--tint-ink);border-color:var(--tint-ink);color:var(--text-inv)}
-.parts-syschips .chip.on i,
-.parts-syschips .chip.js-sys[data-system=""].on i{color:var(--text-inv)}
-.parts-syschips .chip.js-sys[data-system=""]:not(.on){background:var(--surface);color:var(--text-2)}
-.parts-count{margin-top:12px;font-size: var(--fs-sm);color:var(--text-3);text-align:center}
-
-/* THE PART TABLE (2026-11-14). Replaces a two-column list of cards.
-   Ty compared the built page against the approved v2 mockup -- a table with the headers Part /
-   What it does / System / Guide -- and said the two looked nothing alike, then chose "Rebuild it
-   as the v2 table." The card cost ~216px per part and this costs ~90px, so 210 parts go from a
-   ~26,000px page to roughly 12,000px.
-
-   A TABLE IS THE HONEST ELEMENT HERE and that is the reason to use it rather than a grid of divs:
-   every row has the same four fields in the same order, which is exactly what a table means. It
-   also gives each cell a column header, and that is load-bearing for the Guide column -- see the
-   .tlink note below.
-   `border-collapse` so the hairlines between rows do not double. */
-.part-table{width:100%;border-collapse:collapse;margin:14px 0 34px}
-/* The header is uppercase micro-caps in muted ink, the same treatment the site's other column
-   heads use. It is NOT sticky: the section heading and the system's own count sit directly above
-   it, and a header that pinned to the viewport while a reader scrolled 12,000px of table would
-   detach from the system it names. The mockup made it sticky because the mockup was one long
-   table; here it repeats per system instead, which does the same job per section. */
-.part-table thead th{text-align:left;font-size: var(--fs-xs);text-transform:uppercase;
-  letter-spacing:.085em;color:var(--text-3);font-weight:800;padding:9px 12px;
-  border-bottom:2px solid var(--border-2)}
-.part-table tbody tr{border-bottom:1px solid var(--border)}
-/* ZEBRA STRIPING, because a 12,000px table of similar rows loses the eye between rows. Kept very
-   light: the row is a reading aid, not a card, and a strong band would undo the compaction. */
-.part-table tbody tr:nth-child(even){background:var(--surface-2)}
-.part-table tbody tr:hover{background:var(--tint-bg)}
-.part-table td{padding:11px 12px;vertical-align:top}
-/* The name cell is the row's heading, so it carries the weight. The alias line under it is the
-   second thing a reader needs (see part_html): a reader who searched "ball coupler" and landed on
-   "Hitch coupler" has to see the match before they read anything else. */
-.part-table td.pn{font-weight:700;color:var(--text);letter-spacing:-.008em}
-.part-table td.pn .part-aka{display:block;font-size: var(--fs-xs);color:var(--text-2);
-  font-weight:400;letter-spacing:0;margin-top:4px;line-height:1.45}
-/* ^ --text-2, NOT --text-3, and the axe run in the gate is why (2026-11-14). The alias line is 12px
-   tertiary ink on a zebra-striped row. --text-3 (#67748e) measures 4.35:1 on the even-row stripe
-   --surface-2 (#eef8f8), under the 4.5:1 threshold, so /parts/ failed the gate with 349 serious
-   color-contrast violations the moment the rebuild put the alias on a striped table row (the old
-   card had a plain background, where the same ink cleared 4.7:1). --text-2 (#55627a) measures 5.69:1
-   on the stripe and 6.15:1 on white and 5.72:1 on the hover tint, so it holds on every row state.
-   The alias keeps its meaning and its place -- only the ink moves. */
-.part-table td.pn .part-aka-l{font-weight:700}
-/* The description column takes the slack, so it is capped at a readable measure rather than being
-   allowed to run the width of the table. */
-.part-table td.pd{color:var(--text-2);max-width:46ch}
-/* The scope note and the gate note sit UNDER the description, at the same size, because they
-   qualify it. `display:block` so they take their own lines inside the cell rather than running on
-   from the sentence. */
-.part-table td.pd .note{margin-top:5px}
-.part-table td.pd .part-req{display:block;margin-top:4px}
-/* The system cell is quiet and does not wrap, with a hairline on its left to read as a separate
-   column from the description. `white-space:nowrap` because "Heating and cooling" breaking over two
-   lines makes one row taller than its neighbours for no reason. --text-2, NOT --text-3, for the same
-   reason the alias above moved: this sits on the zebra stripe on every even row, and --text-3 is
-   4.35:1 there against the 4.5:1 floor. axe flagged it (143 violations) immediately after the alias
-   was fixed; --text-2 is 5.69:1 on the stripe. */
-.part-table td.sys{font-size: var(--fs-sm);color:var(--text-2);white-space:nowrap;
-  border-left:1px solid var(--border)}
-/* THE GUIDE LINK IS A TEXT LINK, NOT A BUTTON, AND THAT IS A REVERSAL.
-   It was a filled gradient button ("How to fix it") from Ty's 2026-10-05 request. He asked for the
-   mockup's version on 2026-11-14: "Match the mockup: a quiet 'Repair guide' text link, not a
-   button." The 2026-10-05 worry was that a bare text blank reads as prose rather than something
-   pressable, and the table answers that structurally -- the column is headed "Guide", so the reader
-   is told what the link is before reading it. Neither change works without the other: a quiet link
-   with no column header would be the "text blank" he rejected in 2026-10-05. */
-.tlink{font-size: var(--fs-sm);font-weight:700;color:var(--brand-deep);text-decoration:none}
-.tlink:hover{text-decoration:underline}
-/* A SECOND GUIDE is subordinate to the primary, so it is lighter and sits on its own line. */
-.part-table td.read .tlink-2{display:block;margin-top:5px;font-weight:600}
-/* THE READ CELL IS A COLUMN: the guide links on their own line, then the maker group below.
-   `display:flex;flex-direction:column` so the guide and the wrapped maker group are siblings that
-   never interleave, and `align-items:flex-start` so every child hugs the left edge rather than
-   stretching to the cell width (a stretched maker group would still wrap, but the guide link would
-   stretch too and its underline would run the full column). */
-.part-table td.read{display:flex;flex-direction:column;align-items:flex-start}
-/* A maker's manual leaves the site for somebody else's document, so it never takes the guide's
-   shape: .doc-link is squared, flat and smaller, with its own off-site arrow.
-   THE GROUP WRAPS, AND THAT IS THE WHOLE POINT OF THIS CHANGE (Ty, 2026-11-14). These were
-   display:block one-per-line, so Inverter's 8 makers stacked into a 454px row beside a 52-character
-   description. As a wrapped flex row they flow like a chip group, which is how Google presents a set
-   of secondary links (Search, Workspace, Drive).
-   FIVE RULES HERE, EACH ONE MEASURED, NOT GUESSED:
-   - `flex-direction:row` is EXPLICIT. `.man-list` is an existing manuals-page <ul> with
-     `flex-direction:column`; when this group first shipped with that name the column won and the
-     wrap never fired. Renamed .maker-links AND set the direction, so neither can bite again.
-   - `width:100%` on the group: td.read is `align-items:flex-start`, which shrink-wraps children to
-     their max-content, so the group was 179px and wrapped at 179px even though the cell is 256px.
-     Measure the CONTAINER width, not just the children, when a wrap does nothing.
-   - `flex:0 0 auto;width:max-content` on each button: blockified inline-flex items otherwise all
-     report the widest sibling's width ("Renogy" laid out at 179px, the width of "Progressive
-     Dynamics"), so nothing could pair. This pins each button to its own label.
-   - `max-width:100%` so a brand longer than the column truncates instead of overflowing the cell.
-   - `gap:5px` and `min-width:0` so long labels shrink rather than forcing the row wider.
-   Result, measured at 1430px: the eight Inverter makers pair into 4 lines instead of 8. */
-.part-table td.read .maker-links{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;
-  margin-top:5px;min-width:0;width:100%;align-self:stretch}
-/* THE BUTTONS SIZE TO THEIR OWN LABEL, NOT TO THE WIDEST ONE. */
-.part-table td.read .doc-link{flex:0 0 auto;width:max-content;max-width:100%;margin-top:0}
-.part-table td.read .none{font-size: var(--fs-sm);color:var(--text-2)}
-
-/* THE CARD LIST IS GONE FROM THIS PAGE, and these rules are kept ONLY because the mockups and the
-   archived recommendation still reference them; nothing on /parts/ emits .part-list, .part-h,
-   .part-does, .part-links or .part-none any more (the generator now emits <table class="part-table">).
-   They are marked so the next person does not spend time styling a card that no page renders. */
-/* A SCOPE TAG IS A TAG, NOT A BUTTON (redesign, 2026-11-13). "Motorhome only" and "Towable only"
-   state a fact about the part, so they take the site's tag treatment -- soft tint, no border, micro
-   caps -- rather than the button shape the clickable fit pills use. If they looked like the pills
-   the reader would try to click them, and there is nothing for them to do: the side control above
-   already answers that question. */
-.part-scope{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;
-  border-radius:999px;background:var(--tint-bg);border:1px solid var(--tint-edge);
-  color:var(--tint-ink);font-size: var(--fs-xs);font-weight:800;
-  letter-spacing:.085em;text-transform:uppercase;line-height:1}
-/* AN OPTIONAL-FEATURE GATE IS PROSE, so it is set as a quiet line of text and not as a tag at all:
-   "Only if your RV has a generator" is a conditional the reader has to read and evaluate, which a
-   pill cannot carry. --text-2, NOT --text-3: it renders inside td.pd on the zebra stripe, where
-   --text-3 is 4.35:1 (axe flagged 10 of these last, after the alias, the system cell and .none). */
-.part-req{margin-top:6px;font-size: var(--fs-sm);color:var(--text-2)}
-.parts-sys{margin-top:46px}
-.parts-sys-count{margin-top:-12px;margin-bottom:20px;font-size: var(--fs-sm);color:var(--text-3);text-align:center}
-/* TWO COLUMNS OF COMPACT ENTRIES, NOT A GRID OF CARDS.
-   Ty, 2026-10-05: "I'm going to agree with the two column ... let's go with your
-   recommendation." Measured BEFORE this change, so the number is real rather than a guess:
-   157 entries in three card columns, page 17821px, average card 254px for four short fields.
-   Almost all of that was chrome -- 36px of padding, 32px of gaps inside the card, and a
-   border-top pushed to the bottom of every card by margin-top:auto, which meant every card
-   in a row was as tall as the tallest one in it.
-   An entry is a ROW now: no box, no shadow, a hairline between entries, and the links sit
-   under their own content rather than at the foot of somebody else's. */
-/* THE PART LIST IS A TABLE NOW (2026-11-14), so every rule that shaped the two-column CARD list is
-   gone from here: .part-list (the column-count box), .part (the card face), .part-h (the card
-   heading), .part-does, .part-links and .part-none. They are DELETED rather than left in place
-   because a dead rule is not inert on this page -- `.part{display:flex}` still matched the new
-   `tr.part` and laid every table row out as a stacked flex column, which measured as a 418px row
-   and a 92,839px page instead of ~90px and ~12,000px. A leftover selector is a live selector.
-   The styles that replaced them are in THE PART TABLE block above, next to .parts-count.
-
-   WHAT IS KEPT IS THE HIDING CONTRACT, because the filter depends on it. The `hidden` attribute
-   loses to ANY display rule, and the table row now carries a display of its own, so the filter
-   needs an explicit `[hidden]` rule for each thing it hides or it would appear to do nothing.
-   `.part-aka` is kept and re-scoped inside the name cell: the alias line is still on the row. */
-.part[hidden],.parts-sys[hidden],.parts-empty[hidden],.part-table[hidden],.parts-count[hidden]{display:none}
-.parts-empty{margin-top:20px;font-size: var(--fs-md);color:var(--text-2)}
+.parts-intro + .sec{padding-top:20px}
+.parts-controls{margin-bottom:20px}
+.parts-controls .search-bar{max-width:none}
+.parts-rv{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}
+.parts-rv button{font:inherit;font-size:var(--fs-sm);font-weight:700;min-height:44px;padding:0 12px;border-radius:var(--radius-pill);border:1px solid var(--border-2);background:var(--surface);color:var(--text-2);cursor:pointer}
+.parts-rv button[aria-pressed=true]{background:var(--tint-ink);border-color:var(--tint-ink);color:var(--text-inv)}
+.parts-empty{margin-top:16px;text-align:center;color:var(--text-2)}
+.parts-list{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)}
+.parts-sys,.part{scroll-margin-top:96px}
+.parts-sys + .parts-sys{border-top:1px solid var(--border)}
+.parts-sys > summary,.part > summary{display:flex;align-items:center;gap:12px;list-style:none;cursor:pointer}
+.parts-sys > summary::-webkit-details-marker,.part > summary::-webkit-details-marker{display:none}
+.parts-sys > summary{min-height:64px;padding:12px 20px}
+.sys-name{flex:1;min-width:0}
+.parts-sys > summary h2{margin:0;font-size:var(--fs-xl);font-weight:800;text-align:left;color:var(--text)}
+.sys-note{display:block;font-size:var(--fs-sm);color:var(--text-2)}
+.sys-n{font-size:var(--fs-sm);font-weight:700;color:var(--text-2);font-variant-numeric:tabular-nums}
+.parts-sys > summary::after,.part > summary::after{content:"";flex:0 0 auto;width:8px;height:8px;margin:0 4px 4px;border-right:2px solid var(--text-3);border-bottom:2px solid var(--text-3);transform:rotate(45deg);transition:transform .16s}
+.parts-sys[open] > summary::after,.part[open] > summary::after{transform:rotate(225deg);margin-bottom:-4px}
+.parts-sys[open] > summary{border-bottom:1px solid var(--border)}
+.parts-sys > summary:hover,.part > summary:hover{background:var(--tint-bg)}
+.part + .part{border-top:1px solid var(--border)}
+.part > summary{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:0;min-height:52px;padding:12px 20px 12px 32px}
+.part > summary::after{grid-column:2;grid-row:1 / span 3;align-self:center}
+.part-n{font-size:var(--fs-lg);color:var(--text)}
+.part-line{grid-column:1;font-size:var(--fs-sm);color:var(--text-2);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.part[open] > summary .part-line{white-space:normal;font-size:var(--fs-md);max-width:62ch}
+.part-tags{grid-column:1;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tg{display:inline-block;font-style:normal;font-size:var(--fs-xs);font-weight:600;line-height:1;padding:4px 8px;border-radius:var(--radius-pill);border:1px solid var(--border-2);background:var(--surface);color:var(--text-2)}
+.tg-key{font-weight:700;color:var(--text)}
+.tg-fix{background:var(--tint-bg);border-color:var(--tint-edge);color:var(--tint-ink)}
+.part[open]{background:var(--surface-2)}
+.part-body{padding:0 20px 20px 32px}
+.part-body dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;margin:8px 0 0;font-size:var(--fs-sm)}
+.part-body dt{font-weight:700;color:var(--text-2)}
+.part-body dd{margin:0;color:var(--text)}
+.part-akas{display:flex;flex-wrap:wrap;gap:6px}
+.part-akas span{padding:2px 8px;border-radius:8px;border:1px solid var(--border);background:var(--surface)}
+.part-h{margin:20px 0 8px;font-size:var(--fs-sm);font-weight:800;color:var(--text)}
+.part-go{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.part-go a{display:block;padding:10px 14px;border-radius:var(--radius-sm);border:1px solid var(--border-2);background:var(--surface);font-weight:700;color:var(--brand-deep);text-decoration:none}
+.part-go a:hover{border-color:var(--tint-ink)}
+.part-go small{display:block;font-size:var(--fs-xs);font-weight:600;color:var(--text-2)}
+.part-mans{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.part-body .none{margin:20px 0 0;font-size:var(--fs-sm);color:var(--text-2)}
+.part-find{margin:20px 0 0}
+.part-find .btn{display:flex;justify-content:center}
+.parts-controls [hidden],.parts-list [hidden]{display:none}
+@media(max-width:720px){
+  .parts-intro{padding-top:16px}
+  .parts-intro .lede{display:none}
+  .parts-rv{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none}
+  .parts-rv button{flex:0 0 auto}
+  .parts-sys > summary{padding:12px 16px}
+  .part > summary{padding:12px 16px 12px 24px}
+  .part-body{padding:0 16px 20px 24px}
+}
+@media print{
+  .parts-sys::details-content,.part::details-content{content-visibility:visible;height:auto}
+  .part-line{white-space:normal}
+}
 
 /* ============================================================
    THE FLAT A-Z LIST ON THE DIRECTORY HUB (2026-10-26).
@@ -5622,45 +5398,6 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 #claim-form input[type=file]{width:100%;font-size:var(--fs-sm);color:var(--text-2)}
 #claim-form input[type=file]::file-selector-button{margin-right:10px;padding:8px 12px;border:1px solid var(--border-2);border-radius:999px;background:var(--surface);color:var(--text);font:inherit;font-size:var(--fs-xs);font-weight:700;cursor:pointer}
 #claim-form input[type=file]::file-selector-button:hover{border-color:var(--brand)}
-
-/* ================= PARTS: BROWSE MODE (set by parts.js) ================= */
-.parts-back{display:none}
-.part-toggle{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left}
-@media(max-width:720px){
-  .parts-app .parts-intro .lede{display:none}
-  .parts-app .parts-controls .parts-syschips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;overflow:visible;padding:0;margin-top:14px}
-  .parts-app .parts-controls .parts-syschips .chip{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:8px;min-height:96px;padding:14px;border-radius:14px;text-align:left;font-size:var(--fs-lg);font-weight:700;line-height:1.2;white-space:normal}
-  .parts-app .parts-controls .parts-syschips .chip i{font-size:var(--fs-sm)}
-  .parts-app .parts-controls .parts-syschips .chip[data-system=""]{display:none}
-  .parts-app.parts-browsing .parts-sys{display:none}
-  .parts-app:not(.parts-browsing) .parts-controls .parts-syschips{display:none}
-  .parts-app .parts-back:not([hidden]){display:inline-flex;align-items:center;min-height:44px;background:none;border:0;padding:0;font:inherit;font-weight:700;color:var(--tint-ink)}
-  .parts-app .parts-sys{margin-top:12px}
-  .parts-app .part-table tbody tr{padding-top:0;padding-bottom:0}
-  .parts-app .part-table td.pn .part-toggle{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:52px;font-weight:700}
-  .parts-app .part-table .part-toggle::after{content:"+";font-size:var(--fs-xl);color:var(--tint-ink)}
-  .parts-app .part-table tr.open .part-toggle::after{content:"\2212"}
-  .parts-app .part-table tr:not(.open) td.pn .part-aka,
-  .parts-app .part-table tr:not(.open) td:not(.pn),
-  .parts-app .part-table td.sys{display:none}
-  .parts-app .part-table tr.open{padding-bottom:14px}
-}
-@media(min-width:1000px){
-  .parts-app .parts-controls{display:contents}
-  .parts-app .parts-controls .parts-syschips{float:left;position:sticky;top:100px;width:240px;flex-direction:column;flex-wrap:nowrap;align-items:stretch;margin-top:20px}
-  .parts-app .parts-controls .parts-syschips .chip{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;border-radius:10px;text-align:left}
-  .parts-app .parts-sys,.parts-app #parts-count,.parts-app #parts-empty{margin-left:272px}
-  .parts-app .part-table th.sys,.parts-app .part-table td.sys{display:none}
-}
-@media(max-width:720px){
-  .parts-app .parts-intro{padding-top:16px}
-  .parts-app .parts-intro h1{margin-bottom:0}
-  .parts-app .parts-intro + .sec{padding-top:14px}
-  .parts-app .parts-top .search-bar,.parts-app .parts-top .rvpick{width:100%;max-width:none}
-  .parts-app .parts-sys h2{margin-top:0}
-  .parts-app #parts-count,.parts-app .parts-sys-count,.parts-app .parts-sys h2 + p{display:none}
-  .parts-app .parts-back{margin-top:6px}
-}
 
 /* ================= ANSWER-FIRST GUIDE: pick a symptom, follow the steps ================= */
 .fix-pick{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr));margin:0 0 20px}
