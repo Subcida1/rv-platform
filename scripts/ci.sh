@@ -366,6 +366,7 @@ step_nocss "test-link-opportunities.py" python3 scripts/test-link-opportunities.
 step_nocss "directory rendering"                     node scripts/test-directory.js
 step_nocss "every state page wires its own data"    node scripts/test-state-pages.js
 step_nocss "manuals"                                 python3 scripts/test-manuals.py
+step_nocss "directory map page"                      node scripts/test-dirmap.js
 step_nocss "parts hub"                               python3 scripts/test-parts.py
 step_nocss "parts RV filter"                         node scripts/test-parts-filter.js
 # Prose that explains itself instead of informing the reader. Ty, 2026-10-06, on two real

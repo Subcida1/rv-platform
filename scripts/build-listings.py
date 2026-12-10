@@ -475,6 +475,17 @@ def lede_text(data):
             "a service center has the bays and parts for bigger jobs. " + close + ".")
 
 
+# States whose page uses the map layout (assets/js/dirmap.js) in place of the card finder.
+MAP_STATES = {"CA"}
+MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+
+
+def checked_month(evidence):
+    """"Sep 2026" from the audit note, so a card can say when its record was last read."""
+    m = re.match(r"(\d{4})-(\d\d)", str((evidence or {}).get("audited") or ""))
+    return "%s %s" % (MONTHS[int(m.group(2)) - 1], m.group(1)) if m else ""
+
+
 def shard_text(data):
     rows = []
     for row in data["listings"]:
@@ -489,7 +500,9 @@ def shard_text(data):
             r["base"] = canonical(r["base"])
         if r.get("areas"):
             r["areas"] = [canonical(a) for a in r["areas"]]
-        r.pop("evidence", None)     # provenance, kept in the JSON, not sent to the browser
+        seen = checked_month(r.pop("evidence", None))   # the quotes stay in the JSON
+        if seen and data["state"] in MAP_STATES:
+            r["seen"] = seen
         r.pop("_", None)
         r["pg"] = _lr.profile_url(r, data["state"])
         rows.append(r)
@@ -815,6 +828,11 @@ def fix_script_tags(block, st, slug):
                           lines[at + 1:])
     if "assets/js/towns-near.js" not in block:
         sys.exit("FAIL  %s: could not place towns-near.js after locate.js" % slug)
+    if st in MAP_STATES and "assets/js/dirmap.js" not in block:
+        block, n = re.subn(r'([ \t]*<script src="assets/js/finder\.js[^"]*"></script>)',
+                           r'\g<1>\n  <script src="assets/js/dirmap.js"></script>', block, count=1)
+        if n != 1:
+            sys.exit("FAIL  %s: could not place dirmap.js after finder.js" % slug)
     return block.strip("\n")
 
 
@@ -909,6 +927,8 @@ def build(kind):
         for elem, value in (("stat-total", c["total"]), ("stat-mobile", c["mobile"]),
                             ("stat-center", c["center"]), ("stat-road", c["road"]),
                             ("stat-emerg", c["emerg"]), ("d-count", c["total"])):
+            if st in MAP_STATES:
+                break   # the map layout has no stat buttons; its list counts itself
             text, n = re.subn(r'(<b id="%s">)\d+(</b>)' % elem, r"\g<1>%d\g<2>" % value, text)
             assert n == 1, "%s: %s marker not found exactly once" % (slug, elem)
         # THE MONEY QUERY, ON EVERY STATE PAGE. "mobile rv repair near me" is the site's

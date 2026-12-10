@@ -209,6 +209,8 @@ for (const w of WIDTHS) {
   await send('Emulation.setDeviceMetricsOverride', { width: w, height: 1000, deviceScaleFactor: 1, mobile: false });
   for (const p of pages) {
     await load(BASE + p + '?cb=' + Date.now());
+    // The tools hub folds its card grid behind a button on desktop; open it so those rows are still judged.
+    await evalJs(`document.querySelector('.desk-more[aria-expanded="false"]')?.click()`).catch(() => null);
     if (SELF_TEST) {
       /* THE NEGATIVE TEST. Repairing a fault is not proof the instrument can see it: this puts
          back the fault the fix removed -- gap:0 on the flex containers -- and requires a finding.

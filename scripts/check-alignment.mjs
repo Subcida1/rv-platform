@@ -156,8 +156,8 @@ const DECLARED = [
   // and the difference is the surrounding surface, not the widget: t-filters is a rail inside a
   // page body, this sits in a centred control block. The gate caught it as UNDECLARED, which is
   // what it is for: an undeclared flex row is an alignment nobody decided.
-  // div.parts-syschips is no longer a centred pill row (2026-12-08): a sidebar column on desktop,
-  // a tile grid on phones.
+  { selector: 'span.part-tags', align: 'left', why: 'tags on a part card, on the same left edge as the name and description above them' },
+  { selector: 'div.parts-rv', align: 'center', why: 'the RV type chips under the parts search, centred with it; a one-line scroller on phones' },
   // Declared 2026-12-05 with the directory row tag chips. LEFT, because the chips sit in a
   // full-width grid row directly under the business name and phone, on the same left axis as
   // the name column above them; centring would strand a lone chip mid-row under a left-aligned
@@ -280,6 +280,9 @@ for (const p of PAGES) {
     try {
       await send('Page.navigate', { url: `http://127.0.0.1:${HTTP}/${p}` });
       await sleep(1400);
+      // The tools hub folds its card grid behind a button on desktop; open it so those rows are still judged.
+      await evaluate(`document.querySelector('.desk-more[aria-expanded="false"]')?.click()`);
+      await sleep(200);
       const r = await evaluate(FIND);
       for (const row of r.result?.result?.value || []) found.push({ page: p, ...row });
       done = true;
