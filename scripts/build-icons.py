@@ -12,6 +12,9 @@ import json
 import re
 from pathlib import Path
 
+from guide_icons import GUIDE_ICONS
+from tool_icons import TOOL_ICONS
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "assets" / "img" / "icons"
 
@@ -192,6 +195,9 @@ ICONS = {
     "pin-location": '<path d="M12 2.6c-3.6 0-6.5 2.9-6.5 6.5 0 4.6 6.5 12.3 6.5 12.3s6.5-7.7 6.5-12.3c0-3.6-2.9-6.5-6.5-6.5z"/><circle cx="12" cy="9.1" r="2.4"/>',
     "umbrella": '<path d="M12 3.5a9 9 0 0 1 9 9H3a9 9 0 0 1 9-9z"/><path d="M12 12.5v6a2.5 2.5 0 0 1-5 0"/>',
 }
+
+ICONS.update(TOOL_ICONS)
+ICONS.update(GUIDE_ICONS)
 
 
 def build():

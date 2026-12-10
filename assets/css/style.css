@@ -2976,6 +2976,8 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    circle. Squares are for pictures. */
 .guide-ic{width:44px;height:44px;border-radius:50%;background:var(--grad-soft);border:1px solid var(--border-2);display:grid;place-items:center;font-size: var(--fs-2xl);flex-shrink:0;transition:border-color .18s ease}
 .guide-card:hover .guide-ic{border-color:var(--b1)}
+.guide-card .guide-ic{width:52px;height:52px;color:var(--brand-deep)}
+.guide-card .guide-ic .ic{width:28px;height:28px}
 .guide-body{display:flex;flex-direction:column;gap:8px;flex:1}
 .guide-title{font-size: var(--fs-lg);font-weight:800;letter-spacing:-.01em;line-height:1.3;color:var(--text)}
 .guide-meta{font-size: var(--fs-sm);color:var(--text-3);line-height:1.55;flex:1}
@@ -5190,12 +5192,15 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 /* CIRCULAR, per the house shape rule above icon slots (squares are for
    pictures). Real sprite icons, not emoji: 73 symbols already exist and a
    drawn glyph reads sharper than an emoji at 22px. */
-.t-ic{flex:0 0 auto;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+.t-ic{flex:0 0 auto;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;
   background:var(--grad-soft-2);border:1px solid var(--border);color:var(--brand-deep);
   transition:border-color .18s ease,background .18s ease}
 .t-card:hover .t-ic,.t-card:focus-visible .t-ic{border-color:var(--b2)}
-.t-ic .ic{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.75;
+.t-ic .ic{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.75;
   stroke-linecap:round;stroke-linejoin:round}
+/* The coming-soon cards wear the same slot as the live tool tiles. */
+.tool-pipe .cat-ic{width:52px;height:52px;background:var(--tint-bg);border:1px solid var(--border);color:var(--brand-deep)}
+.tool-pipe .cat-ic .ic{width:28px;height:28px}
 .t-hd{display:flex;flex-direction:column;min-width:0}
 /* Two lines, fixed. A one-line title and a two-line title must leave the card's
    body at the same y, or the row reads ragged. The clamp also retires the risk of a
