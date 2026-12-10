@@ -5549,21 +5549,27 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 
 /* Photo shelf tiles (2026-12-09): photo on top, title and text below. Only a shelf
    whose every card has a photograph carries these, so photos and line icons never
-   sit side by side. Desktop keeps the icon and never loads the photograph. The
-   arrow boxes are one PHOTO tall: tile width x 3/4, so 82 -> 61.5 and 66 -> 49.5. */
-.shelf-photo,.shelf-credits{display:none}
+   sit side by side. Phones and desktop both show the photo; each size has its own
+   block below. The phone arrow boxes are one PHOTO tall: tile width x 3/4, so
+   82 -> 61.5 and 66 -> 49.5. The credit line shows wherever the photos do. */
+.shelf-credits{display:block;margin:var(--space-3) 0;font-size:var(--fs-xs);color:var(--text-3)}
 .shelf-credits a{text-decoration:underline}
+.guide-ic .shelf-photo,
+.sys-head .shelf-photo{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.guide-ic .shelf-photo ~ .ic,
+.sys-head .shelf-photo ~ .sys-ic{display:none}
+@media (min-width: 721px){
+  .guide-grid .guide-card .guide-ic:has(.shelf-photo),
+  .sys-grid.parts-grid .sys-card .sys-head:has(.shelf-photo){
+    position:relative;width:100%;height:auto;aspect-ratio:4/3;overflow:hidden;
+    border-radius:var(--radius-sm)}
+}
 @media (max-width: 720px){
   .guide-grid .guide-card .guide-ic:has(.shelf-photo),
   .sys-grid.parts-grid .sys-card .sys-head:has(.shelf-photo){aspect-ratio:4/3;overflow:hidden}
-  .guide-ic .shelf-photo,
-  .sys-head .shelf-photo{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .guide-ic .shelf-photo ~ .ic,
-  .sys-head .shelf-photo ~ .sys-ic{display:none}
   .bandwrap:has(.shelf-photo) .bandnavbox{aspect-ratio:200/123}
   .bandwrap:has(.shelf-photo) .band--compare + .bandnavbox{aspect-ratio:200/99}
   .guide-grid .guide-card:has(.shelf-photo){height:auto}  /* stretch, so a two-line title does not leave its neighbours short */
-  .shelf-credits{display:block;margin:var(--space-3) 0;font-size:var(--fs-xs);color:var(--text-3)}
 }
 
 
