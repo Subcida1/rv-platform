@@ -61,15 +61,36 @@
       [Math.max.apply(null, lng), Math.max.apply(null, lat)]];
   }
 
-  // overlapping see-through circles darken, so a town several businesses cover is drawn once
-  function unique(pts) {
-    var seen = {};
-    return pts.filter(function (p) {
-      var k = p.join();
-      if (seen[k]) return false;
-      seen[k] = true;
-      return true;
+  /* HOW FAR THEY GO, as one circle: the distance their own text gives, else out to the farthest
+     town they name. Held under a ceiling so one distant town cannot cover the map. */
+  var STATED = [/\b(\d{2,3})[- ]miles?\s+(?:standard\s+)?(?:radius|service area)/i,
+    /\b(?:within|up to)\s+(?:a\s+)?(\d{2,3})\s+miles/i, /\b(\d{2,3})\s+miles in any direction/i];
+  var ALONE_MILES = 8, FAR_MILES = 75;
+  function reach(x, co) {
+    if (x.t === 'center') return null;
+    var text = (x.spec || '') + ' ' + (x.d || ''), said = x.radius || 0;
+    STATED.forEach(function (re) {
+      var m = !said && re.exec(text);
+      if (m) said = +m[1];
     });
+    if (said) return { miles: said, stated: true };
+    var home = x.base && co.city[x.base], out = ALONE_MILES;
+    if (home) served(x, co).forEach(function (p) { out = Math.max(out, miles(home, p)); });
+    return { miles: Math.min(Math.round(out), FAR_MILES), stated: false };
+  }
+  // a circle on the ground as [lng, lat] points, so it stays true to size at every zoom
+  function ring(ll, radius) {
+    var pts = [], dLat = radius / 69.1, dLng = dLat / Math.cos(ll[0] * Math.PI / 180);
+    for (var i = 0; i <= 64; i++) {
+      var a = (i % 64) / 64 * 2 * Math.PI;
+      pts.push([ll[1] + dLng * Math.sin(a), ll[0] + dLat * Math.cos(a)]);
+    }
+    return pts;
+  }
+  // the open business's circle, centred on where it works from
+  function circleOf(r) {
+    var got = r.base && reach(r.x, coords(r.st));
+    return got ? ring(r.base, got.miles) : null;
   }
 
   /* Points close enough on screen share a bubble: shops with shops, mobile with mobile, so a
@@ -188,7 +209,7 @@
   }
 
   window.RVDirMap = { pick: pick, read: read, point: point, within: within, boxed: boxed,
-    markerKind: markerKind, directions: directions, served: served, bounds: bounds, unique: unique,
+    markerKind: markerKind, directions: directions, served: served, bounds: bounds, reach: reach, ring: ring,
     cluster: cluster, icon: icon };
 
   var $ = function (id) { return document.getElementById(id); };
@@ -352,6 +373,11 @@
       info.appendChild(el('h3', 'dm-sub', 'Service area'));
       info.appendChild(el('p', 'dm-areas', x.areas.map(title).join(', ')));
     }
+    var far = reach(x, coords(r.st));
+    if (far) {
+      info.appendChild(el('p', 'dm-areas', 'Map circle: about ' + far.miles + ' miles, '
+        + (far.stated ? 'the distance they give.' : 'estimated from the towns they name. Call to confirm.')));
+    }
     var foot = el('p', 'dm-seen');
     if (x.seen) foot.appendChild(el('span', '', 'Details checked ' + x.seen));
     if (x.id && navigator.clipboard) {
@@ -425,9 +451,11 @@
     cards.forEach(function (li, k) { li.classList.toggle('on', k === i); });
     marks.forEach(function (m) { m.getElement().classList.toggle('on', m.row === i); });
     address(opened);
-    // a business that travels: fit the towns it serves; anything else: go to its marker
-    var reach = r.x.t === 'mobile' ? bounds(served(r.x, coords(r.st))) : null;
-    if (map && reach) map.fitBounds(reach, { padding: 40, maxZoom: 9 });
+    // a business that travels: fit its circle; anything else: go to its marker
+    var line = circleOf(r);
+    if (map && line) {
+      map.fitBounds(bounds(line.map(function (p) { return [p[1], p[0]]; })), { padding: 24, maxZoom: 10 });
+    }
     else if (map && r.base) map.easeTo({ center: [r.base[1], r.base[0]], zoom: Math.max(map.getZoom(), 8) });
     // a click on the card itself only scrolls if the opened profile would sit off screen
     if (cards[i].scrollIntoView) cards[i].scrollIntoView({ block: fromPin ? 'start' : 'nearest', behavior: 'smooth' });
@@ -508,16 +536,14 @@
     });
   }
 
-  /* WHERE THEY COME TO: the open profile's served towns, when it travels. */
+  /* WHERE THEY COME TO: one circle for the open profile, when it travels. */
   function cover() {
     var src = map && map.getSource && map.getSource('coverage');
     if (!src) return;
     var open = view.filter(function (r) { return opened && r.x.id === opened; })[0];
-    var pts = [];
-    if (open && open.x.t !== 'center') pts = served(open.x, coords(open.st));
-    src.setData({ type: 'FeatureCollection', features: unique(pts).map(function (p) {
-      return { type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: [p[1], p[0]] } };
-    }) });
+    var line = open && circleOf(open);
+    src.setData({ type: 'FeatureCollection', features: line
+      ? [{ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [line] } }] : [] });
   }
 
   function camera() {
@@ -800,12 +826,11 @@
         layout: { 'line-join': 'round' },
         paint: { 'line-color': ink, 'line-width': 2 } });
       map.addSource('coverage', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
-      map.addLayer({ id: 'coverage', type: 'circle', source: 'coverage',
-        // an indication, not a boundary: about 8 miles around the town, held between 26px zoomed
-        // out and 105px zoomed in. --ink stays dark at night, as the map under it stays light.
-        paint: { 'circle-color': deep, 'circle-opacity': 0.1,
-          'circle-radius': ['interpolate', ['exponential', 2], ['zoom'], 6.5, 26, 9, 105],
-          'circle-stroke-color': deep, 'circle-stroke-width': 2, 'circle-stroke-opacity': 0.75 } });
+      // --ink stays dark at night, as the map under it stays light
+      map.addLayer({ id: 'coverage', type: 'fill', source: 'coverage',
+        paint: { 'fill-color': deep, 'fill-opacity': 0.08 } });
+      map.addLayer({ id: 'coverage-edge', type: 'line', source: 'coverage',
+        paint: { 'line-color': deep, 'line-width': 2, 'line-opacity': 0.75 } });
       outline();
       cover();
     });

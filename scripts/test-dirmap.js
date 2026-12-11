@@ -83,7 +83,6 @@ ok(JSON.stringify(M.bounds([[40, -122], [41, -123], [39, -121]])) === '[[-123,39
   'the map fits every shaded town');
 ok(M.bounds([[40, -122]]) === null && M.bounds([]) === null, 'one town or none is nothing to fit');
 
-ok(M.unique([[40, -122], [40, -122], [41, -122]]).length === 2, 'one shaded circle per town, however many cover it');
 
 const at = (id, t, x) => ({ r: { x: { id, t } }, p: { x, y: 0 } });
 const shape = g => g.map(c => c.map(b => b.r.x.id).join('+')).join(' ');
@@ -95,6 +94,26 @@ ok(/dm-building/.test(M.icon('shop')) && !/dasharray/.test(M.icon('shop')), 'a s
 ok(/dm-building/.test(M.icon('approx')) && /dasharray/.test(M.icon('approx')), 'an unconfirmed shop is a dotted building');
 ok(/dm-van/.test(M.icon('mobile')), 'a mobile business is a van');
 
+const rco = { city: { 'san jose': [37.30, -121.85], novato: [38.08, -122.56], gilroy: [37.01, -121.58], fresno: [36.75, -119.77] } };
+const sj = { t: 'mobile', base: 'san jose', areas: ['gilroy', 'novato'] };
+const far = M.reach(sj, rco);
+ok(!far.stated && far.miles > 60 && far.miles < 70, 'with no stated distance the circle reaches the farthest named town');
+for (const d of ['Covers a 50-mile radius of town.', 'Mobile repair within 50 miles.', 'Travels up to 50 miles.',
+  'A 50 mile standard service area.', 'Provides mobile service 50 miles in any direction from Waverly.']) {
+  const got = M.reach(Object.assign({ d }, sj), rco);
+  ok(got.stated && got.miles === 50, 'a stated distance wins: ' + d);
+}
+ok(!M.reach(Object.assign({ d: 'Winterizing limited to 20 miles from Alexandria.' }, sj), rco).stated,
+  'a limit on one job is not their service radius');
+ok(M.reach({ t: 'mobile', base: 'san jose', areas: ['fresno'] }, rco).miles === 75, 'a far town does not swamp the map');
+ok(M.reach({ t: 'mobile', base: 'san jose' }, rco).miles === 8, 'a town alone gets a small circle');
+ok(M.reach(Object.assign({}, sj, { t: 'center' }), rco) === null, 'a shop that does not travel has none');
+const ring = M.ring([37.30, -121.85], 50);
+ok(ring.length === 65 && String(ring[0]) === String(ring[64]), 'the circle is closed');
+ok(Math.abs((ring[0][1] - 37.30) * 69.1 - 50) < 0.5, 'and as wide as it says');
+
+ok(Math.abs(W.RV_COORDS_CA.city['mountain view'][0] - 37.4) < 0.1,
+  'two places share a name: the city wins over the small one');
 ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
 ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
 const pages = fs.readdirSync(path.join(ROOT, 'directory')).filter(f => f.endsWith('.html'));
