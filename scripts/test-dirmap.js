@@ -119,6 +119,13 @@ ok(String(M.badges({ t: 'center', ll: [1, 1] })) === 'shop' && String(M.badges({
 ok(String(M.badges({ t: 'mobile' })) === 'mobile', 'a mobile listing carries the van');
 ok(String(M.badges({ t: 'both' })) === 'approx,mobile', 'a shop that also travels carries both');
 
+const clash = (a, b) => Math.abs(a.x - b.x) < 40 && Math.abs(a.y - b.y) < 36;
+const spots = [];
+const at2 = (x, y, want) => { const o = M.clearSpot({ x, y }, spots, want); spots.push({ x: x + o[0], y: y + o[1] }); return o; };
+ok(String(at2(0, 0, [0, 0])) === '0,0', 'a marker with room stays where it is');
+at2(0, 0, [16, 14]); at2(10, 5, [0, 0]); at2(45, 20, [16, 14]); at2(-20, 30, [16, 14]);
+ok(spots.every((s, i) => spots.every((q, j) => i === j || !clash(s, q))), 'no two markers cover each other');
+
 ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
 ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
 const pages = fs.readdirSync(path.join(ROOT, 'directory')).filter(f => f.endsWith('.html'));

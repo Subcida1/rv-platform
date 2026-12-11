@@ -131,6 +131,22 @@
   // what a listing is, in the map's own symbols; a shop that also travels is both
   function badges(x) { return x.t === 'both' ? [markerKind(x), 'mobile'] : [markerKind(x)]; }
 
+  // the nearest nudge from where a marker wants to sit to where it covers no other one
+  function clearSpot(p, placed, want) {
+    var free = function (o) {
+      return !placed.some(function (q) { return Math.abs(p.x + o[0] - q.x) < 40 && Math.abs(p.y + o[1] - q.y) < 36; });
+    };
+    if (free(want)) return want;
+    for (var r = 36; r <= 144; r += 18) {
+      for (var i = 0; i < 12; i++) {
+        var a = Math.PI / 4 + i / 12 * 2 * Math.PI;
+        var o = [Math.round(Math.cos(a) * r), Math.round(Math.sin(a) * r)];
+        if (free(o)) return o;
+      }
+    }
+    return want;
+  }
+
   /* Every business of the given states that passes the filters, best first. With a reader's point,
      those in or serving their town lead, then the rest by distance; another state's business is
      only listed within ACROSS_MILES of them or when it names their town. */
@@ -213,7 +229,7 @@
 
   window.RVDirMap = { pick: pick, read: read, point: point, within: within, boxed: boxed,
     markerKind: markerKind, directions: directions, served: served, bounds: bounds, reach: reach, ring: ring,
-    cluster: cluster, icon: icon, badges: badges };
+    cluster: cluster, icon: icon, badges: badges, clearSpot: clearSpot };
 
   var $ = function (id) { return document.getElementById(id); };
   var box = $('dm'), list = $('dm-res'), input = $('dm-q'), chips = $('dm-kind'),
@@ -519,14 +535,18 @@
     view.forEach(function (r, i) {
       if (r.base) pts.push({ i: i, r: r, p: map.project([r.base[1], r.base[0]]) });
     });
-    cluster(pts, opened).forEach(function (group) {
+    var away = function (group) { return group.every(function (g) { return markerKind(g.r.x) === 'mobile'; }); };
+    var rank = function (group) { return group[0].r.x.id === opened ? 0 : away(group) ? 2 : 1; };
+    var placed = [];
+    // the open business is placed first, then shops, then vans, which move aside for them
+    cluster(pts, opened).sort(function (a, b) { return rank(a) - rank(b); }).forEach(function (group) {
       var seed = group[0];
-      // a mobile marker sits a little aside, so a shop at the same town does not cover it
-      var aside = markerKind(seed.r.x) === 'mobile' ? [16, 14] : null;
+      var aside = clearSpot(seed.p, placed, away(group) ? [16, 14] : [0, 0]);
+      placed.push({ x: seed.p.x + aside[0], y: seed.p.y + aside[1] });
       if (group.length === 1) { pin(seed.r, seed.i, aside); return; }
-      var away = group.every(function (g) { return markerKind(g.r.x) === 'mobile'; });
-      var b = el('button', away ? 'dm-count mobile' : 'dm-count', String(group.length));
-      if (away) b.insertAdjacentHTML('afterbegin', icon('mobile'));
+      var vans = away(group);
+      var b = el('button', vans ? 'dm-count mobile' : 'dm-count', String(group.length));
+      if (vans) b.insertAdjacentHTML('afterbegin', icon('mobile'));
       b.type = 'button';
       mark(b, [seed.r.base[1], seed.r.base[0]], aside);
       b.setAttribute('aria-label', group.length + ' businesses here. Zoom in to see each one.');
