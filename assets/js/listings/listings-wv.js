@@ -6,37 +6,37 @@ window.RV_LISTINGS_WV = [
    "mobile tech"
   ],  "base": "martinsburg",  "areas": [
    "martinsburg"
-  ],  "region": null,  "spec": "No warranty repairs, and no residential refrigerators or AquaHot.",  "reg": "eastern-panhandle-wv"
+  ],  "region": null,  "spec": "No warranty repairs, and no residential refrigerators or AquaHot.",  "reg": "eastern-panhandle-wv",  "id": "biz-daa13ad167"
  },
  {  "n": "Roy's RV Supercenter",  "c": "Elkins, WV",  "p": "304-636-1690",  "u": "https://www.roysrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Roy's RV Supercenter runs a full-service recreational vehicle service center in Elkins. Its service department covers maintenance and repair from roofs and appliances to slide-outs and awnings, and it offers complete removal and replacement of RV slideout floors. The 10,000 square foot facility is staffed with at least 12 full-time Master Service Technicians. It serves Morgantown, Fairmont and surrounding areas.",  "g": [
    "service center"
   ],  "base": "elkins",  "areas": [
    "morgantown",
    "fairmont"
-  ],  "region": null,  "spec": null,  "reg": "highlands-wv"
+  ],  "region": null,  "spec": null,  "reg": "highlands-wv",  "id": "biz-391483a647"
  },
  {  "n": "Mountaineer RV & Outdoor Center",  "c": "Jane Lew, WV",  "p": "(304) 997-8533",  "u": "https://www.mymountaineerrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Mountaineer RV & Outdoor Center offers professional RV service at both its Jane Lew and Mt. Nebo locations. Its service centers handle routine maintenance and major repairs with Level 1 Certified RV Technicians, and every unit serviced receives a free 27-Point Multi-Inspection. It also runs a dedicated RV collision center for fiberglass, metal, sidewall and body-panel work.",  "g": [
    "service center"
   ],  "base": "jane lew",  "areas": [
    "jane lew"
-  ],  "region": null,  "spec": null,  "reg": "highlands-wv"
+  ],  "region": null,  "spec": null,  "reg": "highlands-wv",  "id": "biz-d9312e4d79"
  },
  {  "n": "Setzer's RV",  "c": "Huntington, WV",  "p": "(304) 736-5287",  "u": "https://www.setzersrv.com/service-department",  "t": "center",  "e": false,  "r": false,  "d": "Setzer's RV Service Department in Huntington has certified RV service technicians with over 30 years of industry experience. It handles routine RV maintenance and seasonal inspections through to major repairs, appliance service, electrical work, plumbing repairs, roof maintenance and custom upgrades, with a fully stocked parts department on site. It services travel trailers, fifth wheels, toy haulers and motorhomes.",  "g": [
    "service center"
   ],  "base": "huntington",  "areas": [
    "huntington"
-  ],  "region": null,  "spec": null,  "reg": "central-wv"
+  ],  "region": null,  "spec": null,  "reg": "central-wv",  "id": "biz-f6dff6546a"
  },
  {  "n": "Wagner's Outdoor Express RV",  "c": "Falling Waters, WV",  "p": "304-274-9114",  "u": "https://www.oerv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Wagner's Outdoor Express RV runs a service department in Falling Waters staffed with trained technicians. Its work covers AC service, awning repair, LP inspections and refilling, wheel bearing repack with brake and tire inspection, roof spot reseal and complete roof reseal, de-winterization, winterization and water heater service. It services Forest River, Keystone, Lance, Sunset and Palomino RVs.",  "g": [
    "service center"
   ],  "base": "falling waters",  "areas": [
    "falling waters"
-  ],  "region": null,  "spec": null,  "reg": "eastern-panhandle-wv"
+  ],  "region": null,  "spec": null,  "reg": "eastern-panhandle-wv",  "id": "biz-60492591c4"
  },
  {  "n": "Just Plane Adventures",  "c": "Medley, WV",  "p": "304.703.4477",  "u": "https://justplaneadventures.com/rv-repairs",  "t": "both",  "e": false,  "r": false,  "d": "Just Plane Adventures runs RV service and repairs from its campground and shop in Medley. It services travel trailers, fifth wheels, motor homes and toy haulers, repairing and replacing air conditioners, roofs, slide outs, furnaces, refrigerators, plumbing, hot water heaters, inverters and converters, awnings and batteries. It will come to the customer for mobile RV repair or take the camper in at its own park.",  "g": [
    "mobile tech",
    "service center"
-  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "highlands-wv"
+  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "highlands-wv",  "id": "biz-60f490d7ee"
  },
  {  "n": "Mountain High RV Shine and Repair LLC",  "c": "Morgantown, WV",  "p": "1-681-327-4463",  "u": "https://www.mountainhighrvshineandrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mountain High RV Shine and Repair LLC is a 100 percent mobile RV service based in Morgantown. It travels to the customer's driveway or campsite to provide mobile RV detailing and maintenance, roof sealing and essential repairs. It works throughout Morgantown, Star City, Westover and Cheat Lake.",  "g": [
    "mobile tech"
@@ -45,19 +45,19 @@ window.RV_LISTINGS_WV = [
    "star city",
    "westover",
    "cheat lake"
-  ],  "region": null,  "spec": null,  "reg": "north-central-wv"
+  ],  "region": null,  "spec": null,  "reg": "north-central-wv",  "id": "biz-e0240507cc"
  },
  {  "n": "Camping World RV Service - Fairmont",  "c": "Fairmont, WV",  "p": "(855) 695-0704",  "u": "https://rv.campingworld.com/dealer/fairmont-west-virginia/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World RV Service in Fairmont provides complete service and repair for all RV types. Its shop handles diagnostics, repairs, routine maintenance and warranty work, plus preventative maintenance such as oil and fluid changes and winterization. A 45-point inspection checks the inverter and converter, electrical outlets, generators, plumbing, LP systems and appliances.",  "g": [
    "service center"
   ],  "base": "fairmont",  "areas": [
    "fairmont"
-  ],  "region": null,  "spec": null,  "reg": "north-central-wv"
+  ],  "region": null,  "spec": null,  "reg": "north-central-wv",  "id": "biz-afaf5712df"
  },
  {  "n": "Weimer Camper Sales",  "c": "Moorefield, WV",  "p": "(888) 757-1805",  "u": "https://www.weimeroutdoors.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Weimer Camper Sales runs an RV service department in Moorefield staffed with highly trained technicians. It keeps motorhomes and trailers in working order, offering service for all makes and models with certified technicians, genuine parts and diagnostic equipment. It services Jayco RVs and takes appointments for motorhomes and trailers.",  "g": [
    "service center"
   ],  "base": "moorefield",  "areas": [
    "moorefield"
-  ],  "region": null,  "spec": null,  "reg": "highlands-wv"
+  ],  "region": null,  "spec": null,  "reg": "highlands-wv",  "id": "biz-e089d53790"
  },
  {  "n": "Steve & Stacy's Servicenter",  "c": "Charleston and the Kanawha Valley, WV",  "p": "(304) 343-4611",  "u": "https://www.steveandstacysservicenter.com/services/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Steve & Stacy's Servicenter is a Charleston automotive servicenter that also runs a dedicated RV service bay, and it advertises RV pre-trip inspection, preventative maintenance, oil and filter changes, suspension and steering repair, and electrical service and repair. It tells RV owners they can call or visit the shop at 130 Virginia Street W in Charleston to book RV maintenance and repair.",  "g": [
    "service center",
@@ -69,7 +69,7 @@ window.RV_LISTINGS_WV = [
    "dunbar",
    "nitro",
    "saint albans"
-  ],  "region": "Kanawha Valley",  "spec": "General automotive servicenter that also services RVs.",  "reg": "central-wv"
+  ],  "region": "Kanawha Valley",  "spec": "General automotive servicenter that also services RVs.",  "reg": "central-wv",  "id": "biz-fda2ad7820"
  },
  {  "n": "Burdette Camping Center",  "c": "Winfield and the Teays Valley, WV",  "p": "304-586-3084",  "u": "https://www.burdettecamping.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Burdette Camping Center is a family-owned RV dealer in Winfield with an RV service department that takes in fifth wheels, travel trailers, cargo trailers and horse trailers. It says it honors most service plans, favors recalls on its units, does manufacturer warranty work on units it sold, and is an authorized service center for Suburban, Dometic, A&E, Carefree, Norcold and Thetford.",  "g": [
    "service center",
@@ -79,7 +79,7 @@ window.RV_LISTINGS_WV = [
    "hurricane",
    "teays valley",
    "nitro"
-  ],  "region": "Putnam County / Teays Valley",  "spec": null,  "reg": "central-wv"
+  ],  "region": "Putnam County / Teays Valley",  "spec": null,  "reg": "central-wv",  "id": "biz-bfe20fc1b5"
  },
  {  "n": "Jennings RV Sales",  "c": "Princeton and the southern coalfields, WV",  "p": "(304) 487-0495",  "u": "https://www.jenningsrvsales.com/service-repair-rvs-dealership--service",  "t": "center",  "e": false,  "r": false,  "d": "Jennings RV Sales is an RV and motorhome dealership in Princeton with a service department that handles parts and warranty claims, ordering parts and submitting Forest River or component-manufacturer warranty claims for units it has sold. It states normal hours are Tuesday through Friday 9 to 6 and Saturday 9 to 4.",  "g": [
    "service center",
@@ -90,7 +90,7 @@ window.RV_LISTINGS_WV = [
    "athens",
    "bluewell",
    "brush fork"
-  ],  "region": "Southern coalfields / Mercer County",  "spec": null,  "reg": "south-wv"
+  ],  "region": "Southern coalfields / Mercer County",  "spec": null,  "reg": "south-wv",  "id": "biz-657fe87775"
  },
  {  "n": "Tom's Family Fun, LLC",  "c": "Weirton and the northern panhandle, WV",  "p": "(304)-723-0052",  "u": "http://www.tomsfamilyfunrv.com/home.html",  "t": "center",  "e": false,  "r": false,  "d": "Tom's Family Fun, LLC is a family-owned RV sales and service business in Weirton that has operated since 1971. It completely installs and repairs RV roofs, RV AC units and awnings, welcomes insurance repairs, and also fills propane and rents RV storage.",  "g": [
    "service center",
@@ -99,7 +99,7 @@ window.RV_LISTINGS_WV = [
   ],  "base": "weirton",  "areas": [
    "wheeling",
    "moundsville"
-  ],  "region": "Northern Panhandle",  "spec": null,  "reg": "north-central-wv"
+  ],  "region": "Northern Panhandle",  "spec": null,  "reg": "north-central-wv",  "id": "biz-f0e7f2a996"
  },
  {  "n": "Mission RV Mobile Services",  "c": "Harpers Ferry and the eastern panhandle, WV",  "p": "(304) 616-9830",  "u": "https://www.mission-rv.com/contact",  "t": "mobile",  "e": true,  "r": false,  "d": "Mission RV Mobile Services is a mobile RV service based in Harpers Ferry, owned by a Registered RV Technician and Certified RV Inspector. It travels to homes, storage facilities, RV parks and state parks to perform mobile RV repair, maintenance and NRVIA-level inspections, and it offers emergency service for traveling RVers at an after-hours call-out rate.",  "g": [
    "mobile tech",
@@ -111,7 +111,7 @@ window.RV_LISTINGS_WV = [
    "ranson",
    "martinsburg",
    "bolivar"
-  ],  "region": "Eastern Panhandle",  "spec": "NRVIA inspections and mobile RV repair; serves WV, MD, PA and VA.",  "reg": "eastern-panhandle-wv"
+  ],  "region": "Eastern Panhandle",  "spec": "NRVIA inspections and mobile RV repair; serves WV, MD, PA and VA.",  "reg": "eastern-panhandle-wv",  "id": "biz-29802a62f9"
  },
  {  "n": "Meyer's RV Superstores",  "c": "Ripley and the mid-Ohio Valley, WV",  "p": "(304) 372-1323",  "u": "https://www.meyersrvsuperstores.com/ripley-wv",  "t": "center",  "e": false,  "r": false,  "d": "Meyer's RV Superstores runs a full-service RV dealership in Ripley with both a sales lot and a service department. Its RV service arm handles engine repairs, routine maintenance, towing setups, generator issues, roof inspections and appliance installations, and the Ripley location lists a dedicated service phone number.",  "g": [
    "service center",
@@ -122,13 +122,13 @@ window.RV_LISTINGS_WV = [
    "ravenswood",
    "spencer",
    "point pleasant"
-  ],  "region": "Mid-Ohio Valley",  "spec": null,  "reg": "central-wv"
+  ],  "region": "Mid-Ohio Valley",  "spec": null,  "reg": "central-wv",  "id": "biz-5d7e0de85d"
  },
  {  "n": "Mountaineer RV and Trailer Sales",  "c": "Vienna, WV",  "p": "(304) 917-4443",  "u": "https://www.mountaineertrailers.com/services/",  "t": "center",  "e": false,  "r": false,  "d": "Mountaineer RV and Trailer Sales is an RV and trailer dealer in Vienna with a service center. The site says the service technicians have over 25 years of experience and that the center handles repairs and maintenance for RVs and trailers. It also sells parts.",  "g": [
    "service center",
    "dealer",
    "trailer repair"
-  ],  "base": "vienna",  "areas": [],  "region": null,  "spec": null,  "reg": "central-wv"
+  ],  "base": "vienna",  "areas": [],  "region": null,  "spec": null,  "reg": "central-wv",  "id": "biz-346fe521e0"
  },
  {  "n": "Cherokee RV Superstore",  "c": "Parkersburg, WV",  "p": "304-489-1206",  "u": "https://cherokeervsuperstore.com/service-parts-repair-shop-hours-open-parkersburg/",  "t": "center",  "e": false,  "r": false,  "d": "Cherokee RV Superstore is an RV dealership in the Parkersburg area with a service shop and parts department. The service shop at 500 Rayon Drive takes drop-offs and pickups, and the site says it keeps surplus, scratch and dent and opened-box parts to make RV repairs cheaper. It sells travel trailers, fifth wheels and toy haulers.",  "g": [
    "service center",
@@ -136,36 +136,36 @@ window.RV_LISTINGS_WV = [
    "parts"
   ],  "base": "parkersburg",  "areas": [
    "mineral wells"
-  ],  "region": null,  "spec": null,  "reg": "central-wv"
+  ],  "region": null,  "spec": null,  "reg": "central-wv",  "id": "biz-3315376d33"
  },
  {  "n": "G's Mobile RV Service",  "c": "Burnsville, WV",  "p": "1-304-678-9505",  "u": "https://gmobilervservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "G's Mobile RV Service is a mobile RV repair and inspection business that works from a vehicle and comes to the customer. The site says it brings the shop to the doorstep for on-site repairs and maintenance at a home, a storage facility or a campsite, and the technician is certified through the National RV Training Academy. It offers RV inspections, seasonal checks and on-the-spot diagnostics.",  "g": [
    "mobile tech",
    "RV repair",
    "inspection"
-  ],  "base": "burnsville",  "areas": [],  "region": "Central West Virginia",  "spec": null,  "reg": "central-wv"
+  ],  "base": "burnsville",  "areas": [],  "region": "Central West Virginia",  "spec": null,  "reg": "central-wv",  "id": "biz-030680bc09"
  },
  {  "n": "Fort Ashby Camper Sales",  "c": "Fort Ashby, WV",  "p": "304-298-3636",  "u": "https://fortashbycampers.com/",  "t": "both",  "e": false,  "r": false,  "d": "Fort Ashby Camper Sales is an RV dealership and service shop on Frankfort Highway in Fort Ashby, West Virginia. The site states it offers an array of services to help equip, maintain and repair campers, and that customers can visit the shop or have the business come to them for a service call. It also sells parts and rents U-Hauls.",  "g": [
    "RV repair",
    "RV service",
    "dealer service",
    "parts"
-  ],  "base": "fort ashby",  "areas": [],  "region": null,  "spec": null,  "reg": "highlands-wv"
+  ],  "base": "fort ashby",  "areas": [],  "region": null,  "spec": null,  "reg": "highlands-wv",  "id": "biz-ddaef2259d"
  },
  {  "n": "Uncharted Adventures",  "c": "Bluefield, WV",  "p": "(304) 878-5878",  "u": "https://ua-outdoors.com/service",  "t": "center",  "e": false,  "r": false,  "d": "Uncharted Adventures is an RV and trailer dealer with a service department in Bluefield, West Virginia. The service page states the department handles trailer needs from wiring issues to bearing maintenance, and lists furnace repair, soft floor repair and roof repair among the work it takes on. A second location in Beckley is listed on the page.",  "g": [
    "RV repair",
    "trailer repair",
    "dealer service"
-  ],  "base": "bluefield",  "areas": [],  "region": null,  "spec": null,  "reg": "south-wv"
+  ],  "base": "bluefield",  "areas": [],  "region": null,  "spec": null,  "reg": "south-wv",  "id": "biz-0c83c29a97"
  },
  {  "n": "Road Trippers RV",  "c": "Petersburg, WV",  "p": "304-668-9121",  "u": "https://fixedmyrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Road Trippers RV is a mobile RV repair business based in Petersburg, West Virginia, run by a technician who works by appointment and comes to the customer. The site states it stands behind its work with a 90-day warranty and lists services that keep an RV in peak condition.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "petersburg",  "areas": [],  "region": null,  "spec": "by appointment",  "reg": "highlands-wv"
+  ],  "base": "petersburg",  "areas": [],  "region": null,  "spec": "by appointment",  "reg": "highlands-wv",  "id": "biz-f0a9dc5828"
  },
  {  "n": "Jjs Services Llc",  "c": "Hedgesville, WV",  "p": "(304) 754-6537",  "u": "https://wgorganics.com/",  "t": "center",  "e": true,  "r": false,  "d": "Jjs Services Llc is an RV and camper repair shop in Hedgesville, West Virginia. The site lists generator diagnostics and repair, air conditioning diagnostics and repair, and plumbing repair among its services, and advertises 24/7 emergency support.",  "g": [
    "RV repair",
    "generator repair",
    "appliance repair"
-  ],  "base": "hedgesville",  "areas": [],  "region": null,  "spec": null,  "reg": "eastern-panhandle-wv"
+  ],  "base": "hedgesville",  "areas": [],  "region": null,  "spec": null,  "reg": "eastern-panhandle-wv",  "id": "biz-1f9353e48a"
  }
 ];

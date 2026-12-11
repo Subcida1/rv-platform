@@ -2,14 +2,15 @@
  *
  * A state page opens on its state, the hub on the country. Picking a state, or typing a town or ZIP,
  * loads that state's files (and its neighbours', because "nearby" does not stop at a state line).
- * Local businesses come first as full cards; everything else is a row that opens to the same detail.
+ * The businesses sit in a card grid under the map, local ones first. Moving the map by hand lists
+ * what is in view.
  * locate.js owns what a typed place means; finder.js owns the click counting. The region list lower
  * on a state page is static HTML, so a reader without script still has every business.
  */
 (function () {
   'use strict';
   var STATES = window.RV_DIR_STATES || [];
-  var PAGE = 20, LOCAL_MILES = 3, ACROSS_MILES = 150;
+  var MAX_PHOTOS = 5, PAGE = 12, MAX_VIEW_STATES = 12, LOCAL_MILES = 3, ACROSS_MILES = 150;
   var USA = [[-125, 24], [-66, 50]];
 
   function stateOf(code) {
@@ -92,7 +93,27 @@
     return ll ? { st: place.st, ll: ll, town: name, label: (place.zip || place.name) + ', ' + place.st } : null;
   }
 
-  window.RVDirMap = { pick: pick, read: read, point: point };
+  /* What the map is showing: the businesses inside its box, nearest to the reader (or else to the
+     middle of the map) first. A business with no home town has no place on a map. */
+  function within(codes, box, user, kind, text) {
+    var mid = [(box[1] + box[3]) / 2, (box[0] + box[2]) / 2];
+    var rows = pick(codes, null, kind, text).filter(function (r) {
+      return r.base && r.base[1] >= box[0] && r.base[1] <= box[2] && r.base[0] >= box[1] && r.base[0] <= box[3];
+    });
+    rows.forEach(function (r) {
+      r.d = user ? miles(user.ll, r.base) : null;
+      r.serves = !!user && r.d < LOCAL_MILES;
+      r.from = miles(user ? user.ll : mid, r.base);
+    });
+    return rows.sort(function (a, b) { return a.from - b.from || a.i - b.i; });
+  }
+  function boxed(box) {
+    return STATES.filter(function (s) {
+      return s.b[0] <= box[2] && s.b[2] >= box[0] && s.b[1] <= box[3] && s.b[3] >= box[1];
+    }).map(function (s) { return s.c; });
+  }
+
+  window.RVDirMap = { pick: pick, read: read, point: point, within: within, boxed: boxed };
 
   var $ = function (id) { return document.getElementById(id); };
   var box = $('dm'), list = $('dm-res'), input = $('dm-q'), chips = $('dm-kind'),
@@ -102,11 +123,13 @@
   var home = (document.body.getAttribute('data-state') || '').toUpperCase();
   var current = home, kind = '', user = null, text = '', shown = PAGE, seq = 0;
   var view = [], cards = [], map = null, marks = [];
+  var area = null, touched = false;   // the map box being listed; whether the reader has acted
+  var opened = '', linked = '';       // the profile showing; a search result to put first
   var CLUSTER_PX = 40;   // screen distance inside which pins merge into one count
   var CLUSTER_OFF = 13;  // at this zoom and closer, every business keeps its own pin
   var KINDS = { mobile: 'Comes to you', center: 'Repair shop', both: 'Shop and mobile' };
   // tags that only repeat the kind or the emergency flag
-  var DULL = /^(shop|mobile|center|mobile service|mobile rv repair|rv repair|mobile only|shop only|emergency)$/i;
+  var DULL = /^(shop|mobile|center|mobile service|mobile rv repair|rv repair|rv repair shop|mobile only|shop only|emergency)$/i;
 
   /* ---------- loading a state ---------- */
   var asked = {};
@@ -157,30 +180,31 @@
   }
   function mileage(r) { return r.d == null ? '' : r.d < LOCAL_MILES ? 'In your town' : Math.round(r.d) + ' mi'; }
 
-  // everything a business can tell us, in one order on every card
-  function detail(into, r) {
-    var x = r.x;
+  // a short card that opens in place into the business's whole profile
+  function card(r, i) {
+    var x = r.x, li = el('li', 'dm-card');
+    var where = x.c + (user && r.st !== user.st ? ' (' + r.st + ')' : '');
+    var head = el('div', 'dm-head');
+    var name = el('button', 'dm-name', x.n);
+    name.type = 'button';
+    name.setAttribute('aria-expanded', 'false');
+    var who = el('div', 'dm-who');
+    who.appendChild(name);
+    who.appendChild(el('p', 'dm-where', [KINDS[x.t], where, mileage(r)].filter(Boolean).join(' \u00b7 ')));
+    head.appendChild(who);
+    if (x.ph && x.ph.length) head.appendChild(photo(x, x.ph[0], 'dm-thumb'));
+    li.appendChild(head);
+
     var tags = el('p', 'dm-tags');
-    tags.appendChild(el('i', 'tg tg-fix', KINDS[x.t] || ''));
     if (r.serves && !(r.d != null && r.d < LOCAL_MILES)) tags.appendChild(el('i', 'tg tg-ok', 'Serves your area'));
     if (x.e) tags.appendChild(el('i', 'tg tg-key', 'Emergency mobile repair'));
     if (x.r) tags.appendChild(el('i', 'tg tg-key', 'Roadside help'));
     (x.g || []).forEach(function (t) {
       if (!DULL.test(t)) tags.appendChild(el('i', 'tg', t.charAt(0).toUpperCase() + t.slice(1)));
     });
-    into.appendChild(tags);
-    (x.ph || []).forEach(function (src) {
-      var img = el('img', 'dm-photo');
-      img.src = src;
-      img.alt = 'Photo supplied by ' + x.n;
-      img.loading = 'lazy';
-      img.width = 960;
-      img.height = 540;
-      into.appendChild(img);
-    });
-    if (x.spec) into.appendChild(el('p', 'dm-spec', x.spec));
-    into.appendChild(el('p', 'dm-desc', x.d));
-    if (x.areas && x.areas.length) into.appendChild(el('p', 'dm-areas', 'Also serves ' + x.areas.map(title).join(', ')));
+    if (tags.firstChild) li.appendChild(tags);
+    li.appendChild(el('p', 'dm-desc', about(x)));
+
     var acts = el('p', 'dm-acts');
     if (x.p) {
       var call = el('a', 'btn btn-primary btn-sm', 'Call ' + x.p);
@@ -192,38 +216,113 @@
       site.href = x.u; site.target = '_blank'; site.rel = 'noopener';
       acts.appendChild(out(site, r, 'site'));
     }
-    into.appendChild(acts);
-    if (x.seen) into.appendChild(el('p', 'dm-seen', 'Details checked ' + x.seen));
+    li.appendChild(acts);
+    li.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('a, .dm-profile, .dm-close')) return;
+      if (li.classList.contains('open') && e.target.closest && e.target.closest('.dm-name')) return shut();
+      if (!li.classList.contains('open')) select(i, false);
+    });
+    return li;
+  }
+  function about(x) {
+    var lead = x.spec ? String(x.spec).replace(/\.?$/, '. ') : '';
+    return lead + (x.d || '');
+  }
+  function photo(x, src, cls) {
+    var img = el('img', cls);
+    img.src = src;
+    img.alt = 'Photo supplied by ' + x.n;
+    img.loading = 'lazy';
+    img.width = 960;
+    img.height = 540;
+    return img;
   }
 
-  function card(r, i) {
-    var x = r.x, big = r.serves, li = el('li', 'dm-card ' + (big ? 'dm-big' : 'dm-small'));
-    var where = x.c + (user && r.st !== user.st ? ' (' + r.st + ')' : '');
-    if (big) {
-      var head = el('div', 'dm-head');
-      var name = el('button', 'dm-name', x.n);
-      name.type = 'button';
-      head.appendChild(name);
-      head.appendChild(el('span', 'dm-mi', mileage(r)));
-      li.appendChild(head);
-      li.appendChild(el('p', 'dm-where', where));
-      detail(li, r);
-      li.addEventListener('click', function (e) {
-        if (!(e.target.closest && e.target.closest('a'))) select(i, false);
-      });
-    } else {
-      var box_ = el('details', 'dm-more-info'), sum = el('summary');
-      var top = el('span', 'dm-head');
-      top.appendChild(el('span', 'dm-name', x.n));
-      top.appendChild(el('span', 'dm-mi', mileage(r)));
-      sum.appendChild(top);
-      sum.appendChild(el('span', 'dm-where', where));
-      box_.appendChild(sum);
-      detail(box_, r);
-      li.appendChild(box_);
-      sum.addEventListener('click', function () { if (!box_.open) select(i, false); });
+  /* ---------- the open profile ---------- */
+  function profile(r) {
+    var x = r.x, box_ = el('div', 'dm-profile');
+    var shots = (x.ph || []).slice(0, MAX_PHOTOS);
+    if (shots.length) {
+      var gallery = el('div', 'dm-gallery');
+      var main = photo(x, shots[0], 'dm-photo');
+      gallery.appendChild(main);
+      if (shots.length > 1) {
+        var strip = el('div', 'dm-strip');
+        shots.forEach(function (src, k) {
+          var b = el('button', 'dm-shot');
+          b.type = 'button';
+          b.setAttribute('aria-label', 'Photo ' + (k + 1) + ' of ' + shots.length);
+          b.setAttribute('aria-pressed', k ? 'false' : 'true');
+          b.appendChild(photo(x, src, ''));
+          b.addEventListener('click', function () {
+            main.src = src;
+            Array.prototype.forEach.call(strip.children, function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+          });
+          strip.appendChild(b);
+        });
+        gallery.appendChild(strip);
+      }
+      box_.appendChild(gallery);
     }
-    return li;
+    var info = el('div', 'dm-about');
+    info.appendChild(el('p', 'dm-full', about(x)));
+    if (x.areas && x.areas.length) {
+      info.appendChild(el('h3', 'dm-sub', 'Service area'));
+      info.appendChild(el('p', 'dm-areas', x.areas.map(title).join(', ')));
+    }
+    var foot = el('p', 'dm-seen');
+    if (x.seen) foot.appendChild(el('span', '', 'Details checked ' + x.seen));
+    if (x.id && navigator.clipboard) {
+      var share = el('button', 'claim-linkbtn dm-share', 'Copy link');
+      share.type = 'button';
+      share.addEventListener('click', function () {
+        var url = window.location.origin + '/directory/' + slugOf(r.st) + '#' + x.id;
+        navigator.clipboard.writeText(url).then(function () { share.textContent = 'Link copied'; });
+      });
+      foot.appendChild(share);
+    }
+    info.appendChild(foot);
+    box_.appendChild(info);
+    return box_;
+  }
+  function slugOf(code) { var s = stateOf(code); return s ? s.n.toLowerCase().replace(/ /g, '') : ''; }
+
+  // one profile at a time; its card takes the whole row
+  function expand(i) {
+    cards.forEach(function (li, k) {
+      var was = li.querySelector('.dm-profile');
+      if (was && k !== i) {
+        li.removeChild(was);
+        li.removeChild(li.querySelector('.dm-close'));
+        li.classList.remove('open');
+        li.querySelector('.dm-name').setAttribute('aria-expanded', 'false');
+      }
+    });
+    var li = cards[i];
+    if (!li || li.querySelector('.dm-profile')) return;
+    var close = el('button', 'dm-close', '\u00d7');
+    close.type = 'button';
+    close.setAttribute('aria-label', 'Close ' + view[i].x.n);
+    close.addEventListener('click', function (e) { e.stopPropagation(); shut(); });
+    li.appendChild(close);
+    li.appendChild(profile(view[i]));
+    li.classList.add('open');
+    li.querySelector('.dm-name').setAttribute('aria-expanded', 'true');
+  }
+  function address(id) {
+    if (window.history && window.history.replaceState) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search + (id ? '#' + id : ''));
+    }
+  }
+  function shut() {
+    var k = -1;
+    cards.forEach(function (li, n) { if (li.classList.contains('open')) k = n; });
+    opened = '';
+    expand(-1);
+    marks.forEach(function (m) { m.getElement().classList.remove('on'); });
+    cards.forEach(function (li) { li.classList.remove('on'); });
+    address('');
+    if (cards[k]) cards[k].querySelector('.dm-name').focus();
   }
 
   function paged() {
@@ -234,15 +333,15 @@
 
   function select(i, fromPin) {
     reveal(i);
+    var r = view[i];
+    opened = r.x.id || '';
+    expand(i);
     cards.forEach(function (li, k) { li.classList.toggle('on', k === i); });
     marks.forEach(function (m) { m.getElement().classList.toggle('on', m.row === i); });
-    var r = view[i];
+    address(opened);
     if (map && r.base) map.easeTo({ center: [r.base[1], r.base[0]], zoom: Math.max(map.getZoom(), 8) });
-    if (fromPin) {
-      var d = cards[i].querySelector('details');
-      if (d) d.open = true;
-      cards[i].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-    }
+    // a click on the card itself only scrolls if the opened profile would sit off screen
+    if (cards[i].scrollIntoView) cards[i].scrollIntoView({ block: fromPin ? 'start' : 'nearest', behavior: 'smooth' });
   }
 
   /* ---------- map ---------- */
@@ -256,7 +355,7 @@
       return m;
     }
     // the whole country: one count per state
-    if (!current && !user && !text) {
+    if (!current && !user && !text && !area) {
       STATES.forEach(function (s) {
         var b = el('button', 'dm-count', String(s.k));
         b.type = 'button';
@@ -319,7 +418,8 @@
         e.stopPropagation();
         var lng = 0, lat = 0;
         group.forEach(function (g) { lng += g.r.base[1]; lat += g.r.base[0]; });
-        map.easeTo({ center: [lng / group.length, lat / group.length], zoom: Math.min(CLUSTER_OFF, map.getZoom() + 2) });
+        map.easeTo({ center: [lng / group.length, lat / group.length], zoom: Math.min(CLUSTER_OFF, map.getZoom() + 2) },
+          { originalEvent: e });
       });
     });
   }
@@ -344,24 +444,45 @@
   /* ---------- drawing ---------- */
   function group(label) { list.appendChild(el('li', 'dm-group', label)); }
 
+  function nationwide() { return !current && !user && !text && !area; }
+
   function say(msg) {
     if (msg) { line.textContent = msg; return; }
-    if (!current && !user && !text) { line.textContent = 'Pick a state on the map, or type your town or ZIP.'; return; }
+    if (nationwide()) { line.textContent = 'Pick a state, zoom the map, or type your town or ZIP.'; return; }
     var n = view.length + (view.length === 1 ? ' business' : ' businesses');
     var s = current && stateOf(current);
-    line.textContent = n + (user ? ', nearest to ' + user.label + ' first' : s ? ' in ' + s.n : '');
+    line.textContent = area ? n + ' in this map area'
+      : n + (user ? ', nearest to ' + user.label + ' first' : s ? ' in ' + s.n : '');
+  }
+
+  // with no place chosen the grid offers the states, so the space under the map is never empty
+  function tiles() {
+    STATES.forEach(function (s) {
+      var li = el('li', 'dm-tile'), b = el('button');
+      b.type = 'button';
+      b.appendChild(el('span', 'dm-tile-n', s.n));
+      b.appendChild(el('span', 'dm-tile-k', s.k + ' businesses'));
+      b.addEventListener('click', function () { choose(s.c); });
+      li.appendChild(b);
+      list.appendChild(li);
+    });
   }
 
   function draw(msg) {
-    var mine = ++seq, codes = scope();
+    var mine = ++seq, codes = area ? boxed(area) : scope();
     line.textContent = 'Loading...';
     return load(codes).then(function () {
       if (mine !== seq) return;
-      view = pick(codes, user, kind, text);
+      view = area ? within(codes, area, user, kind, text) : pick(codes, user, kind, text);
+      // a business reached from search leads the list
+      var at = -1;
+      view.forEach(function (r, i) { if (linked && r.x.id === linked) at = i; });
+      if (at > 0) view.unshift(view.splice(at, 1)[0]);
       shown = PAGE;
       list.textContent = '';
       cards = [];
-      var near = user && view.length && view[0].serves;
+      if (nationwide()) tiles();
+      var near = !area && user && view.length && view[0].serves;
       view.forEach(function (r, i) {
         if (near && i === 0) group('Near ' + user.label);
         if (near && !r.serves && view[i - 1].serves) group('Nearby');
@@ -371,10 +492,32 @@
       paged();
       say(msg);
       pins();
+      var show = -1;
+      view.forEach(function (r, i) { if (opened && r.x.id === opened) show = i; });
+      if (show > -1) { reveal(show); expand(show); cards[show].classList.add('on'); }
     });
   }
 
+  /* THE LIST FOLLOWS THE MAP, but only a move the reader made: our own camera moves already have
+     the right list. Zoomed out past a region it goes back to the whole country. */
+  function follow() {
+    linked = '';
+    var b = map.getBounds();
+    var box = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()];
+    var wide = boxed(box).length > MAX_VIEW_STATES;
+    touched = true;
+    area = wide ? null : box;
+    current = '';
+    sel.value = '';
+    if (wide) { user = null; text = ''; input.value = ''; }
+    outline();
+    draw();
+  }
+
   function choose(code) {
+    opened = linked = '';
+    touched = true;
+    area = null;
     current = code;
     user = null;
     text = '';
@@ -389,6 +532,9 @@
   }
 
   function search(final) {
+    opened = linked = '';
+    touched = true;
+    area = null;
     var got = read(input.value, current, named, final);
     if (got.place) {
       var mine = ++seq;
@@ -442,7 +588,9 @@
   if (use) use.addEventListener('click', function () {
     if (!navigator.geolocation) { say('This browser cannot share a location. Type a town or ZIP instead.'); return; }
     say('Asking your device for a location...');
+    touched = true;
     navigator.geolocation.getCurrentPosition(function (pos) {
+      area = null;
       var ll = [pos.coords.latitude, pos.coords.longitude];
       // the states whose box holds the point; the nearest known town among them says which one
       var codes = STATES.filter(function (s) {
@@ -470,7 +618,56 @@
   box.classList.add('dm-live');
   var pre = null;
   try { pre = new URLSearchParams(window.location.search).get('loc'); } catch (e) { pre = null; }
-  if (pre) { input.value = pre; search(true); } else draw();
+  /* A SEARCH RESULT lands as #biz-...: put that business first with its profile open. The static
+     list lower down carries the same id for readers without script, so it gives the id up. */
+  function wanted() {
+    var m = /^#(biz-[0-9a-f]+)$/.exec((window.location && window.location.hash) || '');
+    return m ? m[1] : '';
+  }
+  function showLinked() {
+    var twin = $(linked);
+    if (twin && twin.removeAttribute) twin.removeAttribute('id');
+    return draw().then(function () {
+      var first = cards[0];
+      if (!first || view[0].x.id !== linked) return;
+      if (map && view[0].base) map.easeTo({ center: [view[0].base[1], view[0].base[0]], zoom: 9 });
+      if (first.scrollIntoView) first.scrollIntoView({ block: 'start', behavior: 'instant' });
+    });
+  }
+  function go(id) {
+    choose(home);
+    opened = linked = id;
+    showLinked();
+  }
+  if (window.addEventListener) window.addEventListener('hashchange', function () {
+    var id = wanted();
+    if (id && id !== opened) go(id);
+  });
+  // a business named lower on this same page opens up top, even when its address is already showing
+  if (document.addEventListener) document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="#biz-"]');
+    if (!a || a.pathname !== window.location.pathname || a.search || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    var id = a.hash.slice(1);
+    address(id);
+    go(id);
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && opened) shut(); });
+
+  if (pre) { input.value = pre; search(true); }
+  else if (home && wanted()) {
+    opened = linked = wanted();
+    // after load, so the browser's own jump to the fragment cannot undo ours
+    if (document.readyState === 'complete') showLinked();
+    else window.addEventListener('load', showLinked);
+  } else draw();
+
+  // the hub opens on the reader's own state, when the edge can say which and they have not acted
+  if (!home && !pre && window.RV_LOCATE_HOME) {
+    window.RV_LOCATE_HOME(function (code) {
+      if (!touched && stateOf(code)) choose(code);
+    });
+  }
 
   /* THE MAP IS A GUEST. The list works before it arrives and without it. */
   function noMap() { box.classList.add('dm-nomap'); }
@@ -486,7 +683,10 @@
       });
     } catch (e) { return noMap(); }
     map.addControl(new window.maplibregl.NavigationControl({ showCompass: false }), 'top-right');
-    map.on('zoomend', function () { pins(); });
+    map.on('moveend', function (e) {
+      if (e.originalEvent) follow();
+      else pins();
+    });
     map.on('load', function () {
       var ink = window.getComputedStyle(mapEl).getPropertyValue('--tint-ink').trim();
       map.addSource('state', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });

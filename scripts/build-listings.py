@@ -362,6 +362,9 @@ def validate(data, slug):
         if name in seen:
             bad.append("%s appears twice" % name)
         seen.add(name)
+        # a profile shows five photos at most
+        if len(row.get("ph") or []) > 5:
+            bad.append("%s: more than 5 photos" % name)
         for f in REQUIRED:
             if not str(row.get(f, "")).strip():
                 bad.append("%s: no %s" % (name, f))
@@ -537,13 +540,15 @@ def map_text(h1, browse):
         </div>
         <p class="dm-near"><button class="btn btn-gb btn-sm" type="button" id="dm-use">Use my location</button><select id="dm-state" aria-label="State"><option value="">All states</option></select></p>
         <div class="dm-kind" id="dm-kind" role="group" aria-label="Kind of help">%s</div>
-        <p class="dm-note" id="dm-note" role="status"></p>
-        <ol class="dm-res" id="dm-res"></ol>
-        <button class="btn btn-gb dm-more" type="button" id="dm-more" hidden>Show more</button>
-        <p class="dm-foot">Distance is to each business's home town. <a class="link" href="%s">%s</a></p>
       </div>
     </div>
     <div class="dm-map" id="dm-map" role="region" aria-label="Map of repair businesses"></div>
+    <div class="dm-list">
+      <p class="dm-note" id="dm-note" role="status"></p>
+      <ol class="dm-res" id="dm-res"></ol>
+      <button class="btn btn-gb dm-more" type="button" id="dm-more" hidden>Show more</button>
+      <p class="dm-foot">Distance is to each business's home town. <a class="link" href="%s">%s</a></p>
+    </div>
   </section>""" % (h1, chips, browse[0], browse[1])
 
 
@@ -574,6 +579,8 @@ def shard_text(data):
         if seen:
             r["seen"] = seen
         r.pop("_", None)
+        # the same id a search result links to, so the map list can open that business
+        r["id"] = _lr.anchor_for(row["n"], row["c"])
         rows.append(r)
     st = data["state"]
     body = json.dumps(rows, indent=1, ensure_ascii=False)

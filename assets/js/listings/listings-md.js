@@ -6,15 +6,15 @@ window.RV_LISTINGS_MD = [
    "mobile tech"
   ],  "base": null,  "areas": [
    "dover"
-  ],  "region": "the Eastern Shore",  "spec": null,  "reg": "eastern-shore-md"
+  ],  "region": "the Eastern Shore",  "spec": null,  "reg": "eastern-shore-md",  "id": "biz-240d1b20a2"
  },
  {  "n": "ARC Mobile RV Service & Repair LLC",  "c": "Delmarva Peninsula, MD",  "p": "(667) 266-0547",  "u": "https://arcmobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "ARC Mobile RV Service & Repair LLC is a mobile RV service and repair business now servicing the Delmarva Peninsula. Its technician is registered and certified through NRVTA with over 10 years of electrical experience. It works on propane, water systems, heating, A/C, electrical, mechanical and solar systems and everyday maintenance. It offers a 90-day labor guarantee and sources parts only from reputable brands.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Delmarva Peninsula",  "spec": null,  "reg": "eastern-shore-md"
+  ],  "base": null,  "areas": [],  "region": "Delmarva Peninsula",  "spec": null,  "reg": "eastern-shore-md",  "id": "biz-7e7081847b"
  },
  {  "n": "Jim Donnies RV Service Center",  "c": "Glen Burnie, MD",  "p": "(410) 766-5509",  "u": "http://www.jimdonnies.com/",  "t": "center",  "e": false,  "r": false,  "d": "Jim Donnies RV Service Center is an RV and trailer service shop at 1223 Dorsey Rd, Glen Burnie, Maryland, in business over 40 years. It provides trailer and RV service, quality installation, van customization and snow plow sales and service. It performs Maryland State Trailer Inspection and custom commercial conversions and custom RV work. It is also an El Monte RV Rental Center.",  "g": [
    "service center"
-  ],  "base": "glen burnie",  "areas": [],  "region": null,  "spec": null,  "reg": "baltimore-md"
+  ],  "base": "glen burnie",  "areas": [],  "region": null,  "spec": null,  "reg": "baltimore-md",  "id": "biz-864e6dc17e"
  },
  {  "n": "Annapolis RV Center",  "c": "Grasonville, MD",  "p": "(410) 280-0800",  "u": "https://www.annapolisrv.com/rv-parts/",  "t": "center",  "e": false,  "r": true,  "d": "Annapolis RV Center is an RV repair and parts business at 117 Rental Lane in Grasonville, Maryland. It has mechanics and technicians who perform routine RV maintenance through to complete RV repairs. Its service list includes servicing a coach chassis, repairing engines, working on brakes and wheel bearings, body repairs, propane system testing and air conditioning, heating, plumbing and electrical work. It serves the Washington DC, Annapolis and Baltimore areas.",  "g": [
    "service center",
@@ -22,12 +22,12 @@ window.RV_LISTINGS_MD = [
   ],  "base": "grasonville",  "areas": [
    "annapolis",
    "baltimore"
-  ],  "region": null,  "spec": null,  "reg": "eastern-shore-md"
+  ],  "region": null,  "spec": null,  "reg": "eastern-shore-md",  "id": "biz-1362772a3a"
  },
  {  "n": "Leo's Vacation Center",  "c": "Gambrills, MD",  "p": "(800) 559-4793",  "u": "https://www.leosrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Leo's Vacation Center is an RV dealer service and repair facility at 729 State Route 3 N, Gambrills, Maryland, serving as a service-minded dealer for over 40 years. Its service department offers full service on all RVs, travel trailers and campers, including Maryland State RV inspections, and it services most major brand appliances. It does full body work and works directly with insurance companies, from general maintenance to major repairs including reconstructive work for accident, water and wind damage. Its 20,000-square-foot service and prep area handles parts and accessories installation, hitches, tow bars, wiring, LP systems, electrical, plumbing, brakes and winterizing.",  "g": [
    "service center",
    "body shop"
-  ],  "base": "gambrills",  "areas": [],  "region": null,  "spec": null,  "reg": "baltimore-md"
+  ],  "base": "gambrills",  "areas": [],  "region": null,  "spec": null,  "reg": "baltimore-md",  "id": "biz-ef6f63663d"
  },
  {  "n": "Eyre Heavy Duty",  "c": "Glenelg, MD",  "p": "410-442-7418",  "u": "https://eyrehd.com/rv-motorhome-repair/",  "t": "center",  "e": false,  "r": true,  "d": "Eyre Heavy Duty provides RV and motorhome repair from its facility at 13600 Triadelphia Rd, Glenelg, Maryland, serving all of Maryland and Washington DC. It offers routine maintenance, mechanical repairs, paint and dent repair, exterior restoration and upgrades. Its service list includes full engine diagnostics, RV brake repair and transmission services for diesel and gasoline engines, chassis problems, and generator repair including Onan and Cummins. It is a SuperSteer installer for RV suspension upgrades and does fiberglass and body repairs. Its RV work is performed at the Glenelg shop, not mobile.",  "g": [
    "service center",
@@ -39,26 +39,26 @@ window.RV_LISTINGS_MD = [
    "glen burnie",
    "frederick",
    "bel air"
-  ],  "region": "Maryland",  "spec": "No. Currently, our primary RV repair services are performed at our state-of-the-art facility in Glenelg, MD.",  "reg": "baltimore-md"
+  ],  "region": "Maryland",  "spec": "No. Currently, our primary RV repair services are performed at our state-of-the-art facility in Glenelg, MD.",  "reg": "baltimore-md",  "id": "biz-c3b7963408"
  },
  {  "n": "IC Services LLC",  "c": "Huntingtown, MD",  "p": "443-432-0323",  "u": "https://www.icsrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "IC Services LLC is a full-service Maryland RV, camper and trailer maintenance and repair business at 2055 Solomons Island Road, Huntingtown, Maryland. Its owner, Rusty Helwig, started the company to meet a need for quality RV, camper, truck and trailer maintenance in the Southern Maryland area. It offers full-service RV and camper maintenance and repair and full-service trailer maintenance and repair.",  "g": [
    "service center"
-  ],  "base": "huntingtown",  "areas": [],  "region": "Southern Maryland",  "spec": null,  "reg": "southern-md"
+  ],  "base": "huntingtown",  "areas": [],  "region": "Southern Maryland",  "spec": null,  "reg": "southern-md",  "id": "biz-d219536a4d"
  },
  {  "n": "Ken-Do's RV Repair Service",  "c": "Pocomoke City, MD",  "p": "410-957-2500",  "u": "https://www.kendosrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Ken-Do's RV Repair Service is a family-owned RV and camper repair, restoration and parts business at 513 Ocean Highway, Pocomoke City, Maryland. It works at its location or the customer's and describes itself as the leading RV roof and fiberglass delamination repair company for the Eastern Shore and surrounding area. With more than 50 years of experience, its certified tech crew handles anything from a lightbulb replacement to a full roof replacement, and it is certified with warranty and insurance companies.",  "g": [
    "service center",
    "body shop"
-  ],  "base": "pocomoke city",  "areas": [],  "region": "the Eastern Shore",  "spec": null,  "reg": "eastern-shore-md"
+  ],  "base": "pocomoke city",  "areas": [],  "region": "the Eastern Shore",  "spec": null,  "reg": "eastern-shore-md",  "id": "biz-a231a10f92"
  },
  {  "n": "Potomac Mobile RV Services LLC",  "c": "La Plata, MD",  "p": "(301) 246-2082",  "u": "https://www.potomacmobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Potomac Mobile RV Services LLC is a mobile RV repair and maintenance business based in La Plata, Maryland. Its mobile RV technicians come to the customer instead of the customer bringing the RV to a service center. Its service menu includes annual RV check-ups, AC/DC electrical system service, jacks and leveling systems, refrigerator service, air conditioner service, exterior service, LPG and propane systems, roof inspection, water heaters, batteries, furnaces and plumbing systems. It states its technicians are certified and that pricing is honest with no hidden fees.",  "g": [
    "mobile tech"
-  ],  "base": "la plata",  "areas": [],  "region": null,  "spec": null,  "reg": "southern-md"
+  ],  "base": "la plata",  "areas": [],  "region": null,  "spec": null,  "reg": "southern-md",  "id": "biz-0d470e3398"
  },
  {  "n": "Fixed It! Mobile RV Services LLC",  "c": "Frederick, MD",  "p": "301-471-2254",  "u": "https://fixeditrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Fixed It! Mobile RV Services LLC is a mobile RV repair business owned and managed by lead repair technician Matt Young, serving Frederick, Maryland and the surrounding area within a 35-mile radius. It specializes in repairing most housing components for campers and RVs, including HVAC, plumbing, electrical, furnace, propane, roof, awning, slide out, lighting and appliances. It also provides winterization, de-winterization and general maintenance, and it is licensed and insured. It offers 24/7 emergency services and is on call on major holidays.",  "g": [
    "mobile tech"
   ],  "base": "frederick",  "areas": [
    "frederick"
-  ],  "region": null,  "spec": null,  "reg": "western-md"
+  ],  "region": null,  "spec": null,  "reg": "western-md",  "id": "biz-0acd49a0d1"
  },
  {  "n": "Wayfare Mobile RV Repair",  "c": "Harford County, MD",  "p": "(443) 222-1141",  "u": "https://wayfaremobile.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Wayfare Mobile RV Repair provides on-site RV diagnostics, repair and maintenance throughout Harford County, Maryland, coming to the RV at a home, campground, storage lot or job site. It diagnoses and repairs common RV problems including roof leaks, electrical issues, water heaters, furnaces, air conditioners and plumbing systems. It uses flat-rate pricing for most diagnostic, maintenance and repair services, with a written quote showing what the flat rate includes. Its normal hours are Monday to Friday, 9:00 AM to 5:00 PM, and the phone is not monitored after 5:00 PM on weekdays or on weekends.",  "g": [
    "mobile tech"
@@ -71,30 +71,30 @@ window.RV_LISTINGS_MD = [
    "edgewood",
    "abingdon",
    "churchville"
-  ],  "region": "Harford County",  "spec": "Phone is not monitored After 5:00pm on weekdays On weekends or Major Holidays",  "reg": "baltimore-md"
+  ],  "region": "Harford County",  "spec": "Phone is not monitored After 5:00pm on weekdays On weekends or Major Holidays",  "reg": "baltimore-md",  "id": "biz-8310832634"
  },
  {  "n": "On the Spot RV Service",  "c": "Statewide",  "p": "(301) 710-7366",  "u": "https://onthespotrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "On the Spot RV Service is a mobile RV repair business whose tagline is Service where you need it. It comes to the customer with mobile RV repair and services all makes and models. It offers mobile RV service to the Maryland, Delaware and Southern Pennsylvania areas. It advises customers to contact their manufacturer for warranty repair options.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Maryland, Delaware and Southern Pennsylvania",  "spec": null,  "reg": "baltimore-md"
+  ],  "base": null,  "areas": [],  "region": "Maryland, Delaware and Southern Pennsylvania",  "spec": null,  "reg": "baltimore-md",  "id": "biz-e43a0907e6"
  },
  {  "n": "Avenue Mobile Services",  "c": "Avenue, MD",  "p": "301-768-4511",  "u": "https://amsrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Avenue Mobile Services is a family-owned and operated RV and camper maintenance and repair business in St. Mary's County, Maryland. It offers on-site service within its service area and describes itself as a one-stop shop for RV maintenance needs, using state-of-the-art tools and equipment. It handles RV or camper service and repairs including air conditioning, water heating and leaks, and has experience with most makes and models. It serves Maryland, Virginia and Washington DC.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Maryland, Virginia, and Washington DC",  "spec": null,  "reg": "southern-md"
+  ],  "base": null,  "areas": [],  "region": "Maryland, Virginia, and Washington DC",  "spec": null,  "reg": "southern-md",  "id": "biz-753bdce855"
  },
  {  "n": "RV Repair Solutions, LLC",  "c": "Aberdeen, MD",  "p": "(443) 316-0028",  "u": "http://www.rvrepairsolutionsllc.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "RV Repair Solutions, LLC is a locally owned RV and van repair business in Aberdeen, Maryland, founded in 2024. It offers mobile repair so it can come to the customer or transport the RV if necessary, and provides comprehensive repair and maintenance from routine check-ups to major repairs. Its listed specialties include water heaters, plumbing, air conditioners and heat pumps, furnaces, van life solutions and RV and van solar services. It offers free estimates, a 10% discount, price matching and emergency services.",  "g": [
    "mobile tech"
   ],  "base": "aberdeen",  "areas": [
    "aberdeen"
-  ],  "region": "Maryland",  "spec": null,  "reg": "baltimore-md"
+  ],  "region": "Maryland",  "spec": null,  "reg": "baltimore-md",  "id": "biz-3becd71753"
  },
  {  "n": "Glenn's Camper & RV Service",  "c": "Port Deposit, MD",  "p": "410-378-5556",  "u": "https://www.glennscamper.com/",  "t": "center",  "e": false,  "r": false,  "d": "Glenn's Camper & RV Service is a locally veteran-owned Camper and RV maintenance and repair business at 100 Waibel Road, Port Deposit, Maryland, off I-95 exit 93. It is a collision repair specialist that works with all insurance companies and handles accident and collision repairs including frame repairs and laser axle alignment, with carpentry, fabrication, welding, plumbing and electrical shops on site. Its service list also covers air conditioning, generators, solar, water heaters, slide-outs, roofs, brakes and suspension. It states it does not offer mobile RV service and does not perform engine, transmission or chassis repairs.",  "g": [
    "service center",
    "body shop"
-  ],  "base": "port deposit",  "areas": [],  "region": "Maryland & Delaware",  "spec": "We do not offer mobile RV service. We do not perform engine, transmission or chassis repairs.",  "reg": "baltimore-md"
+  ],  "base": "port deposit",  "areas": [],  "region": "Maryland & Delaware",  "spec": "We do not offer mobile RV service. We do not perform engine, transmission or chassis repairs.",  "reg": "baltimore-md",  "id": "biz-4b9cb68770"
  },
  {  "n": "Ray's Body Works, Inc.",  "c": "Joppa, MD",  "p": "410-679-2442",  "u": "https://www.raysbodyworks.com/about_rays_body_works.html",  "t": "center",  "e": false,  "r": false,  "d": "Ray's Body Works, Inc. is a collision repair facility at 1113 S. Mountain Rd. in Joppa, Maryland, in Harford County, in business since 1990. It performs quality collision and mechanical repairs to late model automobiles, commercial vehicles and RVs, and can repair any size recreational vehicle from pop-up and travel trailers and fifth wheels to Class A, B and C motor homes and luxury coaches. It specializes in insurance collision repairs, handles factory warranty repairs and offers free written estimates. Its shop has a 40-foot semi downdraft paint booth and a computerized paint spectrometer.",  "g": [
    "body shop"
-  ],  "base": null,  "areas": [],  "region": "Harford County",  "spec": null,  "reg": "baltimore-md"
+  ],  "base": null,  "areas": [],  "region": "Harford County",  "spec": null,  "reg": "baltimore-md",  "id": "biz-ee136001e3"
  },
  {  "n": "Chesaco RV",  "c": "Joppa, MD",  "p": "(410) 679-0000",  "u": "https://www.chesacorv.com/locations/joppa",  "t": "center",  "e": false,  "r": false,  "d": "Chesaco RV is a family-owned RV dealer at 911 Pulaski Hwy, Joppa, Maryland, with additional Maryland locations in Frederick and Gambrills. Its service departments handle RV repairs, winterization, roof repairs, interior renovations, plumbing, HVAC, electrical, collision repairs, painting and accessory installation. It is factory-authorized to service nearly 50 RV brands including Jayco, Forest River, Coachmen and Winnebago, and works with all major insurance companies. Its parts and service departments are open Monday to Friday from 8:30 AM to 5:00 PM.",  "g": [
    "service center",
@@ -102,7 +102,7 @@ window.RV_LISTINGS_MD = [
   ],  "base": null,  "areas": [
    "frederick",
    "gambrills"
-  ],  "region": null,  "spec": null,  "reg": "baltimore-md"
+  ],  "region": null,  "spec": null,  "reg": "baltimore-md",  "id": "biz-4dcb9649df"
  },
  {  "n": "Beckley's RVs",  "c": "Thurmont, MD",  "p": "800-424-2267",  "u": "https://www.beckleysrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Beckley's RVs is an RV dealer with a service department at 11110 Angleberger Rd, Thurmont, Maryland, and a second location in New Oxford, Pennsylvania. Its service team handles routine maintenance and inspections, appliance repairs, roof care, electrical diagnostics, plumbing, hitch installations and seasonal winterization. It performs warranty work on the RV brands it sells and welcomes out-of-warranty service for all makes and models. Its service options also include RV prep, reconstructive bodywork, automotive repair, specialized accessory installation and RV customization. Its Maryland service department hours are Monday to Friday 9am to 7pm and Saturday 9am to 12pm.",  "g": [
    "service center",
@@ -110,7 +110,7 @@ window.RV_LISTINGS_MD = [
   ],  "base": "thurmont",  "areas": [
    "thurmont",
    "frederick"
-  ],  "region": "Maryland & Pennsylvania",  "spec": null,  "reg": "western-md"
+  ],  "region": "Maryland & Pennsylvania",  "spec": null,  "reg": "western-md",  "id": "biz-c4f190ccee"
  },
  {  "n": "Custom Coach Company",  "c": "Rosedale, MD",  "p": "(410) 687-7200",  "u": "https://www.customcoachonline.com/",  "t": "center",  "e": false,  "r": false,  "d": "Custom Coach Company is an RV service and repair shop at 8332 Pulaski Hwy in Rosedale, Maryland, in business since 1946. It provides RV service and repair, customization and parts, and also rents out trailers. Its parts department stocks over 3,500 items from appliance parts to camping supplies.",  "g": [
    "service center",
@@ -119,46 +119,46 @@ window.RV_LISTINGS_MD = [
   ],  "base": "rosedale",  "areas": [
    "rosedale",
    "baltimore"
-  ],  "region": "Baltimore and the northeast",  "spec": null,  "reg": "baltimore-md"
+  ],  "region": "Baltimore and the northeast",  "spec": null,  "reg": "baltimore-md",  "id": "biz-ec320766cd"
  },
  {  "n": "Maryland Auto & Truck Repair",  "c": "Glen Burnie, MD",  "p": "(410) 760-8123",  "u": "https://www.mdauto.com/glen-burnie-auto-services/rv-repair-and-services-in-glen-burnie-md",  "t": "center",  "e": false,  "r": false,  "d": "Maryland Auto & Truck Repair is a repair shop at 512 Crain Hwy #B in Glen Burnie, Maryland, fixing RVs, trucks and diesel engines since the 1970s. It services all RV types and trailers and lists RV air conditioning repair, RV electrical and diagnostic work and RV safety inspections. It can issue a Maryland Vehicle Inspection certificate and handle title transfers at the Glen Burnie location.",  "g": [
    "service center",
    "diesel"
   ],  "base": "glen burnie",  "areas": [
    "glen burnie"
-  ],  "region": "Baltimore and the northeast",  "spec": null,  "reg": "baltimore-md"
+  ],  "region": "Baltimore and the northeast",  "spec": null,  "reg": "baltimore-md",  "id": "biz-a2e2ba3258"
  },
  {  "n": "Linthicum-Ferndale Truck Repair",  "c": "Linthicum Heights, MD",  "p": "(443) 524-3100",  "u": "https://lftruckrepair.com/services/rv-motor-home-repair/baltimore-md/",  "t": "center",  "e": false,  "r": false,  "d": "Linthicum-Ferndale Truck Repair is a family-owned shop at 703 Nursery Rd in Linthicum Heights, Maryland, established in 1979. It focuses on RV and motorhome body and collision repair, including fiberglass and aluminum body damage, roof and leak repair, sidewall replacement and paint work. It works with major insurers through the Nationwide On Your Side network.",  "g": [
    "body shop",
    "collision repair"
   ],  "base": "linthicum",  "areas": [
    "baltimore"
-  ],  "region": "Baltimore and the northeast",  "spec": null,  "reg": "baltimore-md"
+  ],  "region": "Baltimore and the northeast",  "spec": null,  "reg": "baltimore-md",  "id": "biz-ebd0e0807b"
  },
  {  "n": "Wastler Auto Service",  "c": "Westminster, MD",  "p": "410-635-8375",  "u": "https://wastlerautoservice.com/services/motorhome-repair",  "t": "center",  "e": false,  "r": false,  "d": "Wastler Auto Service is a family shop at 4174 Ridge Road in Westminster, Maryland, led by Dave Wastler and serving Carroll County since 1999. It handles Class A, B and C motorhome repairs including engine and transmission service, brakes, suspension, roof and seal checks, generators, slide-outs, plumbing and exterior lighting.",  "g": [
    "service center"
   ],  "base": "westminster",  "areas": [
    "westminster"
-  ],  "region": "Central Maryland",  "spec": null,  "reg": "baltimore-md"
+  ],  "region": "Central Maryland",  "spec": null,  "reg": "baltimore-md",  "id": "biz-6829e9729a"
  },
  {  "n": "Cranberry Auto Service Center",  "c": "Westminster, MD",  "p": "(443) 487-4058",  "u": "https://cranberryautoservice.com/rv-repair",  "t": "center",  "e": false,  "r": false,  "d": "Cranberry Auto Service Center is an auto and RV repair shop at 404 Lucabaugh Mill Road in Westminster, Maryland. Its ASE certified technicians provide comprehensive RV repair, including water leak and electrical system work.",  "g": [
    "service center"
   ],  "base": "westminster",  "areas": [
    "westminster"
-  ],  "region": "Central Maryland",  "spec": null,  "reg": "baltimore-md"
+  ],  "region": "Central Maryland",  "spec": null,  "reg": "baltimore-md",  "id": "biz-3ba1dd530b"
  },
  {  "n": "John Kent Auto and Truck Service",  "c": "Annapolis, MD",  "p": "(410) 841-5579",  "u": "https://johnkentautoandtruck.com/services/rv-service-repairs",  "t": "center",  "e": true,  "r": false,  "d": "John Kent Auto and Truck Service is a family-owned full-service auto and truck shop at 1861 Crownsville Rd in Annapolis, Maryland, since 1981. It repairs and maintains gas and diesel RVs, covering brakes, engines, transmissions, tires, suspensions, pumps and electronics, and offers engine diagnostics and inspections.",  "g": [
    "service center",
    "chassis"
   ],  "base": "annapolis",  "areas": [
    "annapolis"
-  ],  "region": "Annapolis and Anne Arundel County",  "spec": null,  "reg": "baltimore-md"
+  ],  "region": "Annapolis and Anne Arundel County",  "spec": null,  "reg": "baltimore-md",  "id": "biz-197f6e0f22"
  },
  {  "n": "ATEL",  "c": "Beltsville, MD",  "p": "(301) 210-5100",  "u": "https://atelbus.com/vehicles/rv-motorhome-repair",  "t": "center",  "e": false,  "r": false,  "d": "ATEL is a heavy-duty collision, body and paint repair facility at 12120 Conway Rd in Beltsville, Maryland. It handles Class A, B, C and Super C motorhomes, diesel pusher coaches and high-end RVs up to 45 feet, with collision repair, body work, full refinish, custom paint, decal restoration and chassis service in a facility built for coach-length vehicles.",  "g": [
    "body shop",
    "collision repair",
    "chassis"
-  ],  "base": "beltsville",  "areas": [],  "region": "Washington suburbs",  "spec": null,  "reg": "baltimore-md"
+  ],  "base": "beltsville",  "areas": [],  "region": "Washington suburbs",  "spec": null,  "reg": "baltimore-md",  "id": "biz-a1061aeffc"
  },
  {  "n": "Butler Collision Center",  "c": "Rockville, MD",  "p": "(301) 637-9793",  "u": "https://butler-collisioncenter.com/services/",  "t": "center",  "e": false,  "r": false,  "d": "Butler Collision Center is a large body and collision repair shop at 14720-A Southlawn Lane in Rockville, Maryland. It repairs trucks, buses and RVs and is an authorized Maryland State Inspection Station for heavy trucks, RVs and buses. It also does motorhome body work, painting, glass repair and ADAS calibration.",  "g": [
    "body shop",
@@ -183,19 +183,19 @@ window.RV_LISTINGS_MD = [
    "aspen hill",
    "olney",
    "potomac"
-  ],  "region": "Washington suburbs",  "spec": null,  "reg": "baltimore-md"
+  ],  "region": "Washington suburbs",  "spec": null,  "reg": "baltimore-md",  "id": "biz-e0b856a2df"
  },
  {  "n": "Miller Automotive Services",  "c": "Beltsville, MD",  "p": "(301) 937-8101",  "u": "https://millerfleetservice.com/services/rv-service-repairs",  "t": "center",  "e": false,  "r": false,  "d": "Miller Automotive Services is a repair shop at 12300 Old Baltimore Pike in Beltsville, Maryland. It repairs and maintains gas and diesel RVs of all sizes, covering brakes, engines, transmissions, tires, suspensions, pumps and electronics, plus engine diagnostics and inspections, and it handles winterizing.",  "g": [
    "service center"
   ],  "base": "beltsville",  "areas": [
    "beltsville"
-  ],  "region": "Washington suburbs",  "spec": null,  "reg": "baltimore-md"
+  ],  "region": "Washington suburbs",  "spec": null,  "reg": "baltimore-md",  "id": "biz-56c1096a26"
  },
  {  "n": "K & K Automotive",  "c": "Frederick, MD",  "p": "301-663-5258",  "u": "https://www.knkauto.com/rv-repair",  "t": "center",  "e": false,  "r": false,  "d": "K & K Automotive is a family repair shop at 5850 Urbana Pike in Frederick, Maryland, serving drivers since 1970. It provides RV repair and service for eligible RVs, including brake and tire service, battery testing, charging and starting system checks, engine diagnostics and general maintenance.",  "g": [
    "service center"
   ],  "base": "frederick",  "areas": [
    "frederick"
-  ],  "region": "Frederick and western Maryland",  "spec": "K & K Automotive does not service 5th wheels and does not work on vehicles with air brakes.",  "reg": "western-md"
+  ],  "region": "Frederick and western Maryland",  "spec": "K & K Automotive does not service 5th wheels and does not work on vehicles with air brakes.",  "reg": "western-md",  "id": "biz-ca0049706c"
  },
  {  "n": "Fountaindale Auto Center",  "c": "Middletown, MD",  "p": "301-371-5080",  "u": "https://www.fountaindaleautocenter.com/recreational-vehicle-rv-repair-frederick-md/",  "t": "center",  "e": false,  "r": false,  "d": "Fountaindale Auto Center is an auto and RV repair shop at 19 East Green Street in Middletown, Maryland. It offers comprehensive RV repair and inspection including RV Maryland inspection, brake, engine, transmission, heating, radiator, electrical and steering repairs and wheel alignments.",  "g": [
    "service center"
@@ -209,18 +209,18 @@ window.RV_LISTINGS_MD = [
    "urbana",
    "new market",
    "brunswick"
-  ],  "region": "Frederick and western Maryland",  "spec": null,  "reg": "western-md"
+  ],  "region": "Frederick and western Maryland",  "spec": null,  "reg": "western-md",  "id": "biz-ada6d8f147"
  },
  {  "n": "Big Red's RV Repair",  "c": "Southern Maryland, MD",  "p": "240-496-4754",  "u": "https://www.bigredsrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Big Red's RV Repair is a Southern Maryland RV repair business. It describes itself as an honest and transparent source for RV repairs for the Southern Maryland area and takes appointments.",  "g": [
    "RV repair"
-  ],  "base": null,  "areas": [],  "region": "La Plata and southern Maryland",  "spec": null,  "reg": "southern-md"
+  ],  "base": null,  "areas": [],  "region": "La Plata and southern Maryland",  "spec": null,  "reg": "southern-md",  "id": "biz-257c4c6b13"
  },
  {  "n": "Economy RVs",  "c": "Mechanicsville, MD",  "p": "301-241-7596",  "u": "https://www.economyrvs.com/service",  "t": "center",  "e": false,  "r": false,  "d": "Economy RVs is an RV dealer and service center at 29020 Three Notch Rd (Route 5) in Mechanicsville, Maryland, in business over 13 years. Its service department handles plumbing, heating, electrical, appliance repair, hitches and tow bars, and insurance estimates and repairs, and it includes a roof inspection on all service.",  "g": [
    "service center",
    "dealer with service"
   ],  "base": "mechanicsville",  "areas": [
    "mechanicsville"
-  ],  "region": "La Plata and southern Maryland",  "spec": null,  "reg": "southern-md"
+  ],  "region": "La Plata and southern Maryland",  "spec": null,  "reg": "southern-md",  "id": "biz-f7d3560e54"
  },
  {  "n": "Beltway Truck and Tire, Inc.",  "c": "Waldorf, MD",  "p": "301-870-5115",  "u": "http://www.beltwaytruckandtire.biz/motor-home---rv-repair-services.html",  "t": "both",  "e": false,  "r": true,  "d": "Beltway Truck and Tire, Inc. is a repair shop at 12099 Action Lane in Waldorf, Maryland, established in 1996. It specializes in motor home, fifth wheel, RV and travel trailer maintenance and repair, from engine and transmission repair to welding and fabrication, and it offers 24hr roadside assistance.",  "g": [
    "service center",
@@ -240,13 +240,13 @@ window.RV_LISTINGS_MD = [
    "lusby",
    "mechanicsville",
    "hughesville"
-  ],  "region": "La Plata and southern Maryland",  "spec": null,  "reg": "southern-md"
+  ],  "region": "La Plata and southern Maryland",  "spec": null,  "reg": "southern-md",  "id": "biz-342314a249"
  },
  {  "n": "Ashten's Total Auto Care",  "c": "Waldorf, MD",  "p": "(240) 518-8937",  "u": "https://www.ashtentotalauto.com/services/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Ashten's Total Auto Care is an auto and RV repair shop at 11725 Bad Dog Alley in Waldorf, Maryland. It services and repairs RVs in Waldorf and the surrounding area, including pre-trip inspections, preventative maintenance, oil and filter changes, suspension and steering repair and electrical service and repair.",  "g": [
    "service center"
   ],  "base": "waldorf",  "areas": [
    "waldorf"
-  ],  "region": "La Plata and southern Maryland",  "spec": null,  "reg": "southern-md"
+  ],  "region": "La Plata and southern Maryland",  "spec": null,  "reg": "southern-md",  "id": "biz-7e8365ca74"
  },
  {  "n": "Q3 Car and Truck Repair",  "c": "Capitol Heights, MD",  "p": "888-320-0766",  "u": "https://q3repair.com/services/rv-repair",  "t": "center",  "e": false,  "r": false,  "d": "Q3 Car and Truck Repair is an auto, truck and RV repair shop in Capitol Heights, Maryland, in business since 2020. Its certified technicians handle engine rebuilds and replacements, transmission rebuilding and RV repair including winterization, water system work, toilet repairs and tire inspections and replacements.",  "g": [
    "service center"
@@ -256,7 +256,7 @@ window.RV_LISTINGS_MD = [
    "upper marlboro",
    "kettering",
    "district heights"
-  ],  "region": "Washington suburbs",  "spec": null,  "reg": "baltimore-md"
+  ],  "region": "Washington suburbs",  "spec": null,  "reg": "baltimore-md",  "id": "biz-66a7d82b49"
  },
  {  "n": "Century RV Repair",  "c": "Bishopville, MD",  "p": "(443) 235-5664",  "u": "https://centuryrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Century RV Repair is an RV repair shop at 12747 Old Stage Road in Bishopville, Maryland, about 10 minutes from Ocean City. It repairs all types of RVs, from roof repair and reseals to steps, fridges, gas and electrical systems, tires, brakes and suspension, and it stays open late.",  "g": [
    "service center"
@@ -264,6 +264,6 @@ window.RV_LISTINGS_MD = [
    "bishopville",
    "ocean city",
    "berlin"
-  ],  "region": "The Eastern Shore",  "spec": null,  "reg": "eastern-shore-md"
+  ],  "region": "The Eastern Shore",  "spec": null,  "reg": "eastern-shore-md",  "id": "biz-ac47776526"
  }
 ];

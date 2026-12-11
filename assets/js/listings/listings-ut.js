@@ -37,7 +37,7 @@ window.RV_LISTINGS_UT = [
    "sandy",
    "draper",
    "west jordan"
-  ],  "region": "Central and Northern Utah; Sanpete County",  "reg": "wasatch"
+  ],  "region": "Central and Northern Utah; Sanpete County",  "reg": "wasatch",  "id": "biz-7b2f0705f5"
  },
  {  "n": "Expedition Mobile RV Services",  "c": "Hurricane, UT",  "p": "626-687-2557",  "u": "https://expeditionrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A husband and wife mobile RV service working out of Hurricane and St. George in Southwestern Utah. The team travels to the RV at a resort, campsite, or roadside location with no towing. Repairs cover air conditioners, furnaces, water heaters, electrical and converter diagnostics, slide-outs, roof resealing, and awnings.",  "g": [
    "mobile"
@@ -52,16 +52,16 @@ window.RV_LISTINGS_UT = [
    "ivins",
    "cedar city",
    "kanab"
-  ],  "region": "Southwestern Utah",  "reg": "st-george",  "seen": "Sep 2026"
+  ],  "region": "Southwestern Utah",  "reg": "st-george",  "seen": "Sep 2026",  "id": "biz-44c9d3f0d1"
  },
  {  "n": "Basecamp RV Services LLC",  "c": "Layton, UT",  "p": "801-609-8522",  "u": "https://www.basecamprvutah.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV maintenance and repair business based in Layton, Utah, serving Northern Utah. Diagnostics, repairs, maintenance, and upgrades are performed at the RV rather than in a shop. The focus is seasonal services, inspections, and system care delivered on-site.",  "g": [
    "mobile"
-  ],  "base": "layton",  "areas": [],  "region": "Northern Utah",  "reg": "wasatch",  "seen": "Sep 2026"
+  ],  "base": "layton",  "areas": [],  "region": "Northern Utah",  "reg": "wasatch",  "seen": "Sep 2026",  "id": "biz-e1fc9e228c"
  },
  {  "n": "Outback RV Repairs",  "c": "South Jordan, UT",  "p": "385.707.6102",  "u": "https://www.outbackrvrepairs.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "A mobile RV repair shop based in South Jordan, Utah, serving northern Utah and surrounding areas with a technician who brings over 20 years of experience. The shop comes to the customer and handles maintenance, exterior, and interior work including bearings, brakes and axles, roofing, slide-outs, plumbing, appliances, and electrical. Because the site lists brake and axle repair, the vehicle itself can be serviced.",  "g": [
    "mobile",
    "roadside"
-  ],  "base": "south jordan",  "areas": [],  "region": "northern Utah",  "reg": "wasatch",  "seen": "Sep 2026"
+  ],  "base": "south jordan",  "areas": [],  "region": "northern Utah",  "reg": "wasatch",  "seen": "Sep 2026",  "id": "biz-28f339124e"
  },
  {  "n": "DIG-It Mobile RV Service & Repair",  "c": "Taylorsville, UT",  "p": "(801) 259-3588",  "u": "https://dig-itrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "A master RV technician based in Taylorsville, Utah, providing mobile RV service and repair along the Wasatch Front. The technician comes to the RV with no towing required and handles inspections, slide-outs and leveling, roof leaks, 12V and 120V electrical, plumbing and tanks, and appliances. The site states the technician is available 24/7 for emergencies.",  "g": [
    "mobile",
@@ -71,16 +71,16 @@ window.RV_LISTINGS_UT = [
    "salt lake city",
    "ogden",
    "provo"
-  ],  "region": "the entire Wasatch Front",  "reg": "wasatch",  "seen": "Sep 2026"
+  ],  "region": "the entire Wasatch Front",  "reg": "wasatch",  "seen": "Sep 2026",  "id": "biz-6a4e06f4bc"
  },
  {  "n": "CP Mobile RV Repair",  "c": "West Valley City, UT",  "p": "801-638-7036",  "u": "https://www.cpmobilerv.com/",  "t": "both",  "e": false,  "r": false,  "d": "A mobile RV repair business working out of West Valley City, Utah, serving Salt Lake County and surrounding areas within a 30 mile radius. The company offers both mobile on-site service and in-shop work, along with battery, solar, and inverter installations. Customers can call or text to schedule.",  "g": [
    "mobile",
    "center"
-  ],  "base": "west valley city",  "areas": [],  "region": "Salt Lake County",  "reg": "wasatch",  "seen": "Sep 2026"
+  ],  "base": "west valley city",  "areas": [],  "region": "Salt Lake County",  "reg": "wasatch",  "seen": "Sep 2026",  "id": "biz-c0d2c5dea0"
  },
  {  "n": "Quick & Easy Mobile RV Repair",  "c": "Salt Lake City, UT",  "p": "(801) 866-4880",  "u": "https://www.quickeasymobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair service run by two brothers from Salt Lake City, Utah, with over 20 years of hands-on RV experience. The team travels to the RV whether it is at home or on the road, and offers mobile service and installs throughout Utah. The business positions itself as an alternative to dealership lots.",  "g": [
    "mobile"
-  ],  "base": "salt lake city",  "areas": [],  "region": "Utah",  "reg": "wasatch",  "seen": "Sep 2026"
+  ],  "base": "salt lake city",  "areas": [],  "region": "Utah",  "reg": "wasatch",  "seen": "Sep 2026",  "id": "biz-d17f2912d5"
  },
  {  "n": "Trailer Brothers",  "c": "Saratoga Springs, UT",  "p": "(801) 503-2561",  "u": "https://www.trailer-brothers.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A family-run mobile RV and trailer repair business based in Saratoga Springs, Utah, serving Salt Lake City and surrounding areas. The team performs repairs and installations at the customer's location, including roof repair, electrical, water heaters, solar and inverters, airbags and compressors, air conditioning and heating, and plumbing. Appointments are booked by phone or text.",  "g": [
    "mobile"
@@ -103,7 +103,7 @@ window.RV_LISTINGS_UT = [
    "payson",
    "saratoga springs",
    "eagle mountain"
-  ],  "reg": "wasatch",  "seen": "Sep 2026"
+  ],  "reg": "wasatch",  "seen": "Sep 2026",  "id": "biz-7debd1bde3"
  },
  {  "n": "Dixie RV Doctor",  "c": "St. George, UT",  "p": "(435) 817-8283",  "u": "https://www.rvdoctor.org/",  "t": "both",  "e": false,  "r": false,  "d": "A locally owned mobile and in-shop RV repair company based in St. George, Utah, with additional locations in Hurricane. The team comes to the customer's campground, RV park, or driveway and also runs a shop, handling roof sealing, awnings, electrical and solar including lithium and Victron upgrades, plumbing, heating, and appliances. The business says it is licensed, certified, and insured.",  "g": [
    "mobile",
@@ -124,7 +124,7 @@ window.RV_LISTINGS_UT = [
    "virgin",
    "springdale",
    "hildale"
-  ],  "region": "Southern Utah",  "reg": "st-george",  "seen": "Sep 2026"
+  ],  "region": "Southern Utah",  "reg": "st-george",  "seen": "Sep 2026",  "id": "biz-3a812d5f1d"
  },
  {  "n": "In The Sticks Mobile RV Service, LLC",  "c": "Cedar City, UT",  "p": "(435) 572-5187",  "u": "https://inthesticksmobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair business based in Cedar City, Utah, working the surrounding towns and all points between. The owner comes to the customer's campsite or home for routine checks, diagnostics, and repairs, and has Cummins Onan training for RV generator service. The service area includes Cedar City, Panguitch, and Bryce Canyon National Park.",  "g": [
    "mobile"
@@ -139,24 +139,24 @@ window.RV_LISTINGS_UT = [
    "tropic",
    "duck creek village",
    "bryce canyon"
-  ],  "reg": "st-george",  "seen": "Sep 2026"
+  ],  "reg": "st-george",  "seen": "Sep 2026",  "id": "biz-2e8e4b5529"
  },
  {  "n": "High Desert RV Mobile Service",  "c": "Washington, UT",  "p": "435-229-1835",  "u": "https://hdrvmobile.com/",  "t": "both",  "e": false,  "r": false,  "d": "A family-owned RV service in Washington, Utah, serving Southern Utah since 2015 with more than 25 years of experience. The business runs a service shop and also offers mobile service to the RV. Work covers appliances, hydraulics, solar, electrical systems, Onan generators, satellite systems, and RV parts, with warranty service for Suburban, Lippert, Carefree of Colorado, and Dometic.",  "g": [
    "mobile",
    "center"
-  ],  "base": "washington",  "areas": [],  "region": "Southern Utah",  "reg": "st-george",  "seen": "Sep 2026"
+  ],  "base": "washington",  "areas": [],  "region": "Southern Utah",  "reg": "st-george",  "seen": "Sep 2026",  "id": "biz-ff5be2bfb4"
  },
  {  "n": "Red Rock Mobile RV Repair",  "c": "St. George, UT",  "p": "435-218-8930",  "u": "https://redrockmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair service based in St. George, Utah, that comes to the customer so the RV does not need to go to a shop. The owner has 12 years in the RV repair industry and is Onan and Aqua Hot certified, LCI trained, and Dometic certified. Repairs include electrical, plumbing, air conditioning, furnaces, and water heaters.",  "g": [
    "mobile"
   ],  "base": "saint george",  "areas": [
    "saint george"
-  ],  "region": "St. George and surrounding areas",  "reg": "st-george",  "seen": "Sep 2026"
+  ],  "region": "St. George and surrounding areas",  "reg": "st-george",  "seen": "Sep 2026",  "id": "biz-e6c0e5f302"
  },
  {  "n": "A.R.M.S. American RV Mobile Services, LLC",  "c": "Ogden, UT",  "p": "801-725-8044",  "u": "https://www.armsrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A family-owned mobile RV repair business located in Ogden, Utah, with over 20 years of RV repair experience. The technician comes to the customer's home so the RV does not need to be towed or dropped at a shop. The site notes that not all repairs can be done in a mobile setting, particularly in poor weather.",  "g": [
    "mobile"
   ],  "base": "ogden",  "areas": [
    "ogden"
-  ],  "reg": "wasatch",  "seen": "Sep 2026"
+  ],  "reg": "wasatch",  "seen": "Sep 2026",  "id": "biz-4705fc18d5"
  },
  {  "n": "Rocky Mountain RV & Service",  "c": "Layton, UT",  "p": "(801) 295-3741",  "u": "https://rmrvut.com/",  "t": "center",  "e": false,  "r": true,  "d": "An RV and UTV repair shop on Fairfield Road in Layton, Utah, minutes from I-15, serving the Wasatch Front. The shop handles appliances, electrical diagnostics and rewiring, plumbing, roof resealing, slide-outs, suspension and chassis work, brakes, lighting, batteries, solar, and seasonal prep. The site states it does not offer RV engine repair, but it does list suspension and chassis work.",  "g": [
    "center",
@@ -173,12 +173,12 @@ window.RV_LISTINGS_UT = [
    "bountiful",
    "centerville",
    "north salt lake"
-  ],  "region": "Northern Utah / Wasatch Front",  "spec": "No RV engine repair: \"Do you work on RV engines? No, we do not offer engine repair services for RVs.\"",  "reg": "wasatch",  "seen": "Sep 2026"
+  ],  "region": "Northern Utah / Wasatch Front",  "spec": "No RV engine repair: \"Do you work on RV engines? No, we do not offer engine repair services for RVs.\"",  "reg": "wasatch",  "seen": "Sep 2026",  "id": "biz-8f50c52107"
  },
  {  "n": "RV Upgraders",  "c": "Salt Lake City, UT",  "p": "(385) 261-2649",  "u": "https://www.rvupgradersut.com/",  "t": "both",  "e": false,  "r": false,  "d": "An RV and trailer service, repair, and customization shop on West 900 South in Salt Lake City, Utah, with over 19 years of experience and ASE certification. Most jobs are handled in-shop, covering exterior, interior, fifth wheel installations, collision care, and metal fabrication. The site says mobile service is available for special situations.",  "g": [
    "center",
    "mobile"
-  ],  "base": "salt lake city",  "areas": [],  "region": "Salt Lake City and the valley",  "reg": "wasatch",  "seen": "Sep 2026"
+  ],  "base": "salt lake city",  "areas": [],  "region": "Salt Lake City and the valley",  "reg": "wasatch",  "seen": "Sep 2026",  "id": "biz-ff35e7ca12"
  },
  {  "n": "Done Right Mobile Repair",  "c": "Hurricane, UT",  "p": "435-668-3943",  "u": "https://www.donerightmr.com/services/rv-repair/",  "t": "mobile",  "e": false,  "r": true,  "d": "A mobile repair business based at North 520 West in Hurricane, Utah, that comes to the RV wherever it is parked in Southern Utah. The site is built around the vehicle itself, offering engine diagnosis and repair, chassis inspection and service, suspension and steering, brake service, cooling system repair, and A/C recharge. It also meets customers at Zion, Bryce, and other Southern Utah campsites.",  "g": [
    "mobile",
@@ -192,18 +192,18 @@ window.RV_LISTINGS_UT = [
    "cedar city",
    "kanab",
    "springdale"
-  ],  "region": "Southern Utah",  "reg": "st-george",  "seen": "Sep 2026"
+  ],  "region": "Southern Utah",  "reg": "st-george",  "seen": "Sep 2026",  "id": "biz-3404502f72"
  },
  {  "n": "Kennys Mobile RV Repair",  "c": "Price, UT",  "p": "435-630-2938",  "u": "https://www.kennysmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair business at South 200 West in Price, Utah, with over 30 years of experience. The owner comes to the customer's location rather than having the RV taken to a dealership. Office hours are Monday through Friday, with an after-hours line for calls or texts.",  "g": [
    "mobile",
    "emergency"
   ],  "base": "price",  "areas": [
    "price"
-  ],  "reg": "southeast-parks",  "seen": "Sep 2026"
+  ],  "reg": "southeast-parks",  "seen": "Sep 2026",  "id": "biz-74adf9a66f"
  },
  {  "n": "Desert Monkey Mobile RV and Van Repair",  "c": "La Verkin, UT",  "p": "(435) 817-6535",  "u": "https://www.desertmonkeyrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV and travel trailer repair business at North 470 West in La Verkin, Utah. The company performs full-service RV repair at the customer's location, with no towing, and advertises transparent pricing. Hours are Monday through Friday, with weekends by availability.",  "g": [
    "mobile"
-  ],  "base": "la verkin",  "areas": [],  "reg": "st-george",  "seen": "Sep 2026"
+  ],  "base": "la verkin",  "areas": [],  "reg": "st-george",  "seen": "Sep 2026",  "id": "biz-273e301f15"
  },
  {  "n": "Semper Fi RV",  "c": "Layton, UT",  "p": "(385) 590-9922",  "u": "https://www.semperfirv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A Marine veteran-owned mobile RV inspection and repair business based in Layton, Utah, working within a 50 mile radius. The owner is an NRVTA certified RV inspector and certified RV technician, and the service comes to the customer's location. Offerings include buyer and seller inspections, new RV orientation, mobile maintenance and repair, and fluid analysis.",  "g": [
    "mobile"
@@ -214,7 +214,7 @@ window.RV_LISTINGS_UT = [
    "ogden",
    "provo",
    "logan"
-  ],  "region": "Northern Utah",  "reg": "wasatch",  "seen": "Sep 2026"
+  ],  "region": "Northern Utah",  "reg": "wasatch",  "seen": "Sep 2026",  "id": "biz-fcfda77686"
  },
  {  "n": "Blue Fox RV",  "c": "North Logan, UT",  "p": "(435) 317-3625",  "u": "https://foxrv.com/rv-service/",  "t": "both",  "e": false,  "r": false,  "d": "Blue Fox RV is an RV dealer in North Logan with a service department behind the sales floor, serving Cache Valley. Its own site lists annual inspections, dewinterizations, axle and wheel bearing service, solar upgrades, roof and seal repair, appliance and electrical work, and slide-out, awning and suspension repair, and says its certified technicians work on the major classes and brands it sells and plenty it does not.",  "g": [
    "Shop",
@@ -227,7 +227,7 @@ window.RV_LISTINGS_UT = [
    "hyrum",
    "providence",
    "richmond"
-  ],  "region": "The Wasatch Front",  "reg": "wasatch"
+  ],  "region": "The Wasatch Front",  "reg": "wasatch",  "id": "biz-7d27ef5cb4"
  },
  {  "n": "Mountainland RV",  "c": "North Logan, UT",  "p": "435-752-0054",  "u": "https://www.mountainlandrv.com/service-repair-rvs-dealership--service",  "t": "center",  "e": false,  "r": false,  "d": "Mountainland RV is an RV dealer in North Logan with a service department that its own site says is staffed with RV trained technicians, and it takes warranty work as well as general repair. It names the Cache Valley towns it serves, including Smithfield, Providence and Tremonton.",  "g": [
    "Shop",
@@ -241,6 +241,6 @@ window.RV_LISTINGS_UT = [
    "providence",
    "hyrum",
    "richmond"
-  ],  "region": "The Wasatch Front",  "reg": "wasatch"
+  ],  "region": "The Wasatch Front",  "reg": "wasatch",  "id": "biz-7d9d597576"
  }
 ];

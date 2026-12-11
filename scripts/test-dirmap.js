@@ -53,6 +53,13 @@ const b = M.read('boondock', 'CA', named, true);
 ok(!b.place && b.text === 'boondock', 'a business name is a name, not a town');
 ok(M.read('', 'CA', named, true).text === '', 'empty clears');
 
+const box = [-123, 40, -122, 41];
+const inBox = M.within(['CA'], box, null, '', '');
+ok(inBox.length > 0 && inBox.every(r => r.base[1] >= box[0] && r.base[1] <= box[2] && r.base[0] >= box[1] && r.base[0] <= box[3]),
+  'a map area lists only what is inside it (' + inBox.length + ')');
+ok(M.within(['CA'], box, redding, '', '')[0].d < 3, 'inside an area the nearest to the reader leads');
+ok(M.boxed(box).join() === 'CA', 'a map box names the states it touches');
+
 ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
 ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
 const pages = fs.readdirSync(path.join(ROOT, 'directory')).filter(f => f.endsWith('.html'));

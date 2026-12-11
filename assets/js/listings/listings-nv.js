@@ -9,7 +9,7 @@ window.RV_LISTINGS_NV = [
   ],  "base": "reno",  "areas": [
    "reno",
    "sparks"
-  ],  "region": null,  "spec": "No RV engine repair, roadside service, axle or chassis service",  "reg": "reno-north",  "seen": "Sep 2026"
+  ],  "region": null,  "spec": "No RV engine repair, roadside service, axle or chassis service",  "reg": "reno-north",  "seen": "Sep 2026",  "id": "biz-0d6aac269e"
  },
  {  "n": "American Mobile RV Service",  "c": "Reno / Sparks / Carson City, NV",  "p": "775 315-1870",  "u": "https://www.americanmobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "American Mobile RV Service provides mobile repair for Class A, B and C RVs and all trailer models. It serves Reno, Sparks, Carson City, most of Northwestern Nevada and Lake Tahoe. Listed work covers refrigerators, air conditioning, furnaces, water heaters, electrical, converters, inverters, plumbing, awnings and wheel bearings, plus off-grid solar and used-RV inspections.",  "g": [
    "mobile"
@@ -17,7 +17,7 @@ window.RV_LISTINGS_NV = [
    "reno",
    "sparks",
    "carson city"
-  ],  "region": "Northwestern Nevada; Lake Tahoe",  "reg": "reno-north",  "seen": "Sep 2026"
+  ],  "region": "Northwestern Nevada; Lake Tahoe",  "reg": "reno-north",  "seen": "Sep 2026",  "id": "biz-8fbbd17b49"
  },
  {  "n": "Great Basin Mobile RV Repair",  "c": "Sparks, NV",  "p": "775-220-5065",  "u": "https://www.greatbasinmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Great Basin Mobile RV Repair is a family-owned mobile service based in Sparks, Nevada that brings repair to your campground, storage facility or driveway. It advertises certified technicians for appliances, electrical, plumbing, water tanks, body and trim, and venting or roofing work. The site lists Sparks, Reno, Carson City and surrounding Northern Nevada towns.",  "g": [
    "mobile"
@@ -29,14 +29,14 @@ window.RV_LISTINGS_NV = [
    "sun valley",
    "spanish springs",
    "washoe city"
-  ],  "region": "Northern Nevada; Lake Tahoe",  "reg": "reno-north",  "seen": "Sep 2026"
+  ],  "region": "Northern Nevada; Lake Tahoe",  "reg": "reno-north",  "seen": "Sep 2026",  "id": "biz-bf22022d38"
  },
  {  "n": "On-Site RV",  "c": "Reno, NV",  "p": "775-437-2525",  "u": "https://onsitervreno.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "On-Site RV is a mobile RV repair service that brings the shop to you in Reno and the surrounding areas of Northern Nevada. It says technicians have over 30 years of experience and handle electrical diagnostics, air conditioning and heating, plumbing, winterization, appliance repair, slide-out and leveling systems, and roof sealing. The site states it comes directly to you to avoid towing.",  "g": [
    "mobile"
   ],  "base": "reno",  "areas": [
    "reno",
    "sparks"
-  ],  "region": "Northern Nevada",  "reg": "reno-north",  "seen": "Sep 2026"
+  ],  "region": "Northern Nevada",  "reg": "reno-north",  "seen": "Sep 2026",  "id": "biz-c91ccc4235"
  },
  {  "n": "Reno-Tahoe Mobile RV Repair",  "c": "Stateline / Lake Tahoe, NV",  "p": "(800) 712-0616",  "u": "https://www.rtmrr.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Reno-Tahoe Mobile RV Repair is owned and operated by Miles MacArthur and based in Stateline, Nevada in the Lake Tahoe Basin. The mobile service covers winterization, plumbing and appliance repair, custom solar installation, slide-outs and battery charging problems. It serves Lake Tahoe, Truckee, Carson City, Gardnerville and surrounding areas and says it is licensed and insured in Nevada.",  "g": [
    "mobile",
@@ -47,7 +47,7 @@ window.RV_LISTINGS_NV = [
    "carson city",
    "gardnerville",
    "reno"
-  ],  "region": "Lake Tahoe Basin; Lake Tahoe",  "reg": "reno-north",  "seen": "Sep 2026"
+  ],  "region": "Lake Tahoe Basin; Lake Tahoe",  "reg": "reno-north",  "seen": "Sep 2026",  "id": "biz-4a87486d9a"
  },
  {  "n": "Big Sky Mobile RV Services",  "c": "Elko, NV",  "p": "775-340-1125",  "u": "https://bigskymobilervservices.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "Big Sky Mobile RV Services is a family-owned mobile repair business serving North Eastern Nevada from Elko, including Spring Creek and Wells. It comes to your campsite, home or the road and covers AC and furnaces, refrigerators, water heaters, plumbing and tanks, electrical, and brake and suspension work. Owner Manny LeProvost is described as a certified RV technician with over 25 years of RVing experience.",  "g": [
    "mobile",
@@ -58,7 +58,7 @@ window.RV_LISTINGS_NV = [
    "elko",
    "spring creek",
    "wells"
-  ],  "region": "North Eastern Nevada",  "reg": "i80-east",  "seen": "Sep 2026"
+  ],  "region": "North Eastern Nevada",  "reg": "i80-east",  "seen": "Sep 2026",  "id": "biz-78c654de5a"
  },
  {  "n": "Open Roads RV",  "c": "Elko, NV",  "p": "775-388-7445",  "u": "https://www.openroads-rv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Open Roads RV is a mobile RV repair and maintenance service started by John and Angela Starman and based in Elko, Nevada. It travels to the RV for repairs, solar upgrades, winterizing and installations. It lists coverage across Elko, Wells, Crescent Valley, Winnemucca, Battle Mountain, Eureka, Wendover, Spring Creek and Ryndon. The site says its mission is to bring quality mobile RV service to Northern Nevada.",  "g": [
    "mobile service",
@@ -77,7 +77,7 @@ window.RV_LISTINGS_NV = [
    "wendover",
    "spring creek",
    "ryndon"
-  ],  "region": "Northern Nevada",  "reg": "i80-east",  "seen": "Sep 2026"
+  ],  "region": "Northern Nevada",  "reg": "i80-east",  "seen": "Sep 2026",  "id": "biz-95bda1b89a"
  },
  {  "n": "Round Up Mobile RV",  "c": "Yerington, NV",  "p": "(775) 434-5088",  "u": "https://www.roundupmobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Round Up Mobile RV is a veteran-owned, NRVTA-certified mobile service based in Yerington, Nevada. It provides on-site repair at your campsite or home across Lyon, Douglas and Mineral counties, covering AC, water heaters, furnaces, refrigerators, slide-outs, electrical, plumbing and roof coatings. The site publishes a $75 service fee that covers the first 30 miles and a 90-day workmanship warranty.",  "g": [
    "mobile",
@@ -85,7 +85,7 @@ window.RV_LISTINGS_NV = [
    "warranty"
   ],  "base": "yerington",  "areas": [
    "yerington"
-  ],  "region": "Lyon County, Douglas County, Mineral County",  "reg": "reno-north",  "seen": "Sep 2026"
+  ],  "region": "Lyon County, Douglas County, Mineral County",  "reg": "reno-north",  "seen": "Sep 2026",  "id": "biz-787b27d2f0"
  },
  {  "n": "Ridgeback RV Services",  "c": "Gardnerville, NV",  "p": "(775) 525-9505",  "u": "https://ridgebackrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Ridgeback RV Services is a mobile RV service based in Douglas County, Nevada and operated by certified RV tech John Vanek. It serves Gardnerville, Minden, Carson City, Zephyr Cove and the South Lake Tahoe area, coming to your home, campground or storage facility. The site says it is licensed by the State of Nevada Board for the Regulation of Liquefied Petroleum Gas to install or repair LP-Gas systems on RVs.",  "g": [
    "mobile",
@@ -98,7 +98,7 @@ window.RV_LISTINGS_NV = [
    "carson city",
    "zephyr cove",
    "south lake tahoe"
-  ],  "region": "Douglas County, Highway 395 corridor",  "reg": "reno-north",  "seen": "Sep 2026"
+  ],  "region": "Douglas County, Highway 395 corridor",  "reg": "reno-north",  "seen": "Sep 2026",  "id": "biz-10960c676b"
  },
  {  "n": "Horizon Equipment Repair",  "c": "Fernley, NV",  "p": "775-741-1690",  "u": "https://horizonequipmentrepair.com/services/rv-repair/",  "t": "both",  "e": false,  "r": true,  "d": "Horizon Equipment Repair is based in Fernley, Nevada and says it has provided RV repair there and across Northern Nevada for more than 23 years. It offers both in-shop and mobile service and specializes in engine diagnostics and repairs, transmission, drive train, brakes and electrical work on Class A and C motorhomes and motor coaches. It says emergency service is on call 24/7.",  "g": [
    "mobile",
@@ -109,7 +109,7 @@ window.RV_LISTINGS_NV = [
    "fernley",
    "fallon",
    "tonopah"
-  ],  "region": "Northern Nevada",  "spec": "Primarily a heavy equipment repair company; RV repair is one of its service lines",  "reg": "reno-north",  "seen": "Sep 2026"
+  ],  "region": "Northern Nevada",  "spec": "Primarily a heavy equipment repair company; RV repair is one of its service lines",  "reg": "reno-north",  "seen": "Sep 2026",  "id": "biz-e39bb40dfc"
  },
  {  "n": "TekRV",  "c": "Las Vegas, NV",  "p": "725-221-3390",  "u": "https://tekrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "TekRV is a fully mobile RV repair service covering Las Vegas, Summerlin, Henderson, North Las Vegas and Boulder City. It works only on the house side of the RV, such as A/C, refrigerators, water heaters, furnaces, plumbing, electrical, slides, leveling and propane, and states it does not do engine or chassis work. Technician Steve is a Truma Level III Certified Technician and Dealer and an Aqua-Hot Certified Technician.",  "g": [
    "mobile",
@@ -121,7 +121,7 @@ window.RV_LISTINGS_NV = [
    "henderson",
    "north las vegas",
    "boulder city"
-  ],  "region": null,  "spec": "No engine, transmission, brake, suspension or tire work; house side only",  "reg": "las-vegas",  "seen": "Sep 2026"
+  ],  "region": null,  "spec": "No engine, transmission, brake, suspension or tire work; house side only",  "reg": "las-vegas",  "seen": "Sep 2026",  "id": "biz-2c0eff43a6"
  },
  {  "n": "Happy Hals",  "c": "Henderson / Las Vegas, NV",  "p": "(702) 280-0320",  "u": "https://hals-rv.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "Happy Hals provides mobile RV, generator, marine and fleet repair across Henderson, Las Vegas and the surrounding valley. It diagnoses and repairs at your site, covering residential systems and chassis work, generator service and installation, solar and power systems, and pre-purchase and pre-trip inspections. It is Cummins Onan, RVMP and Duromax warranty and repair certified.",  "g": [
    "mobile",
@@ -132,7 +132,7 @@ window.RV_LISTINGS_NV = [
    "henderson",
    "las vegas",
    "boulder city"
-  ],  "region": "greater Las Vegas area; Lake Mead",  "reg": "las-vegas",  "seen": "Sep 2026"
+  ],  "region": "greater Las Vegas area; Lake Mead",  "reg": "las-vegas",  "seen": "Sep 2026",  "id": "biz-44329bddb4"
  },
  {  "n": "24/7 MotorCoach",  "c": "Las Vegas, NV",  "p": "702-757-2471",  "u": "https://24-7motorcoach.com/",  "t": "center",  "e": false,  "r": false,  "d": "24/7 MotorCoach is an RV dealership and repair center at 3930 W Windmill Ln in Las Vegas with indoor service bays. It services all makes and models and states that every brand on its site is one it services, including diesel engine repair, brakes, generator service, collision, tires and glass. The site publishes its Nevada repair garage license GAR000046449 and body shop license BD0000048448.",  "g": [
    "center",
@@ -152,14 +152,14 @@ window.RV_LISTINGS_NV = [
    "spring valley",
    "paradise",
    "whitney"
-  ],  "region": "Las Vegas Valley / Clark County",  "spec": "Shop only; indoor bays, no roadside or chassis work",  "reg": "las-vegas",  "seen": "Sep 2026"
+  ],  "region": "Las Vegas Valley / Clark County",  "spec": "Shop only; indoor bays, no roadside or chassis work",  "reg": "las-vegas",  "seen": "Sep 2026",  "id": "biz-4b976a833d"
  },
  {  "n": "Henderson RV",  "c": "Las Vegas, NV",  "p": "702-407-1222",  "u": "https://www.hendersonrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Henderson RV is a full-service RV shop at 13001 S. Las Vegas Blvd in Las Vegas offering repair, service, parts, storage, propane and dump. It works on motorhomes, travel trailers, fifth wheels and utility trailers and handles collision and body repair as well as general service. The site says it works with insurance and honors all extended warranties.",  "g": [
    "center",
    "collision",
    "storage",
    "parts"
-  ],  "base": "las vegas",  "areas": [],  "region": "Las Vegas Valley",  "reg": "las-vegas",  "seen": "Sep 2026"
+  ],  "base": "las vegas",  "areas": [],  "region": "Las Vegas Valley",  "reg": "las-vegas",  "seen": "Sep 2026",  "id": "biz-1cb5a19ded"
  },
  {  "n": "On The Spot Mobile RV Repair",  "c": "Mesquite, NV",  "p": "801-643-9573",  "u": "https://www.onthespotmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "On The Spot Mobile RV Repair is run by Rob Deleyser, a nationally certified RV technician based in Mesquite, Nevada. He is licensed, bonded and insured and is a US military veteran. The mobile service covers water heaters, plumbing, air conditioning, refrigerators, heaters, electrical and exterior and interior repairs in Mesquite and the surrounding areas.",  "g": [
    "mobile",
@@ -167,7 +167,7 @@ window.RV_LISTINGS_NV = [
    "licensed and insured"
   ],  "base": "mesquite",  "areas": [
    "mesquite"
-  ],  "region": null,  "reg": "las-vegas",  "seen": "Sep 2026"
+  ],  "region": null,  "reg": "las-vegas",  "seen": "Sep 2026",  "id": "biz-066cf69fc0"
  },
  {  "n": "RVQC (At Your RV)",  "c": "Winnemucca",  "p": "(407) 476-0505",  "u": "https://rvqc.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "RVQC is a locally owned mobile RV repair and inspection service based in Winnemucca. The owner is a warranty repair certified RVTAA technician and an NRVIA certified inspector who comes to the RV with no tow and no shop. It repairs air conditioners, refrigerators, water heaters, furnaces, slide-outs, leveling systems, electrical, plumbing and propane systems.",  "g": [
    "mobile service",
@@ -186,7 +186,7 @@ window.RV_LISTINGS_NV = [
    "imlay",
    "fernley",
    "sparks"
-  ],  "region": "Northern Nevada",  "reg": "i80-east"
+  ],  "region": "Northern Nevada",  "reg": "i80-east",  "id": "biz-bf32a68b3e"
  },
  {  "n": "Destinations Mobile RV Services",  "c": "Northern Nevada",  "p": "775-895-6515",  "u": "https://www.destinationsmobilervservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Destinations Mobile is a mobile RV repair, inspection and maintenance company serving Northern Nevada and Lake Tahoe. Its technicians are Certified Advanced RVTAA Technicians, Advanced NRVIA Inspectors and Nevada LP Board Certified. It performs on-site repairs and inspections on new and used RVs.",  "g": [
    "mobile service",
@@ -195,14 +195,14 @@ window.RV_LISTINGS_NV = [
    "Advanced NRVIA inspector",
    "Nevada LP Board Certified",
    "RV inspections"
-  ],  "base": "",  "areas": [],  "region": "Northern Nevada and Lake Tahoe",  "reg": "reno-north"
+  ],  "base": "",  "areas": [],  "region": "Northern Nevada and Lake Tahoe",  "reg": "reno-north",  "id": "biz-554a516820"
  },
  {  "n": "Fix It Rick Mobile RV Repair",  "c": "Northern Nevada",  "p": "(775) 342-5826",  "u": "https://fixitrickmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Fix It Rick Mobile RV Repair is a family owned mobile RV repair business based in Northern Nevada. Owner and operator Rick Fuller is a Certified RV Technician who trained at the National RV Training Academy after 10 years as an HVAC technician. It brings the repair shop to the RV rather than requiring the RV to be brought in.",  "g": [
    "mobile service",
    "on-site repairs",
    "Certified RV Technician",
    "NRVTA trained"
-  ],  "base": "",  "areas": [],  "region": "Northern Nevada",  "reg": "reno-north"
+  ],  "base": "",  "areas": [],  "region": "Northern Nevada",  "reg": "reno-north",  "id": "biz-aee8094f97"
  },
  {  "n": "Elite Mobile RV Service & Repair",  "c": "Las Vegas",  "p": "(702) 592-4529",  "u": "https://www.eliterv.vegas/",  "t": "mobile",  "e": true,  "r": false,  "d": "Elite Mobile RV Service & Repair is a mobile RV repair business based in Las Vegas that serves Southern Nevada. It diagnoses, repairs and replaces RV and travel trailer systems including air conditioning, electrical, plumbing, solar, hydraulics and appliances in one visit. The site states it is open 24/7 and offers same day emergency repairs.",  "g": [
    "mobile service",
@@ -218,7 +218,7 @@ window.RV_LISTINGS_NV = [
    "boulder city",
    "laughlin",
    "pahrump"
-  ],  "region": "Southern Nevada",  "reg": "las-vegas"
+  ],  "region": "Southern Nevada",  "reg": "las-vegas",  "id": "biz-82c312f9c4"
  },
  {  "n": "TNT RV Repair",  "c": "Henderson",  "p": "702-682-2936",  "u": "https://tntrvrepairs.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "TNT RV Repair is a mobile RV service and repair business serving Southern Nevada from Henderson. It travels to the RV at parks, storage facilities, homes and Nellis Air Force Base for electrical, appliance, plumbing and generator repair, plus awning and slide-out topper replacement. It works with extended warranty and insurance claims and offers military discounts.",  "g": [
    "mobile service",
@@ -233,7 +233,7 @@ window.RV_LISTINGS_NV = [
    "las vegas",
    "henderson",
    "boulder city"
-  ],  "region": "Southern Nevada; Lake Mead",  "reg": "las-vegas"
+  ],  "region": "Southern Nevada; Lake Mead",  "reg": "las-vegas",  "id": "biz-96f287de30"
  },
  {  "n": "Busted Knuckle Mechanics",  "c": "Henderson",  "p": "(702) 767-7125",  "u": "https://www.bustedknucklemobile.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Busted Knuckle Mechanics is a veteran and family owned mobile RV repair business working out of Henderson. It has fully mobile service trucks and offers repairs, custom work, custom fabrication, solar installation and accessory installation to the greater Las Vegas area and Boulder City. It was started in 2013 to meet a need for mobile RV repair in Las Vegas.",  "g": [
    "mobile service",
@@ -247,7 +247,7 @@ window.RV_LISTINGS_NV = [
    "henderson",
    "las vegas",
    "boulder city"
-  ],  "region": "greater Las Vegas area",  "reg": "las-vegas"
+  ],  "region": "greater Las Vegas area",  "reg": "las-vegas",  "id": "biz-97e3fa670f"
  },
  {  "n": "Nevada Mobile RV Service",  "c": "Statewide",  "p": "(775) 267-9876",  "u": "https://nvmobilerv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Nevada Mobile RV Service is run by John Larson, an RVTI Master Certified RV Technician who started the business in 1989. It rebuilds and reconditions gas absorption refrigerators, designs and builds 12 volt solar systems, and repairs LP appliances, electrical, plumbing and awnings. The site states some repairs, rebuilds and installations are done at the shop and the rest are mobile.",  "g": [
    "mobile service",
@@ -256,6 +256,6 @@ window.RV_LISTINGS_NV = [
    "Norcold and Dometic certified",
    "solar design and build",
    "refrigerator rebuilding"
-  ],  "base": "",  "areas": [],  "region": "",  "reg": "reno-north"
+  ],  "base": "",  "areas": [],  "region": "",  "reg": "reno-north",  "id": "biz-1b5369d777"
  }
 ];

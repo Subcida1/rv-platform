@@ -6,15 +6,15 @@ window.RV_LISTINGS_KY = [
    "service center"
   ],  "base": "louisville",  "areas": [
    "louisville"
-  ],  "region": null,  "spec": null,  "reg": "louisville-ky"
+  ],  "region": null,  "spec": null,  "reg": "louisville-ky",  "id": "biz-74eb2d8870"
  },
  {  "n": "Trusted RV Services, LLC",  "c": "Louisville, KY",  "p": "502-386-9754",  "u": "https://www.trustedrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Trusted RV Services is run by Perry and Lynn Thomas and describes itself as a mobile, certified technician RV resource. It lists RV repairs, RV maintenance and warranty work, gray and black tank cleaning, slide-out repair, and appliance repair and service. The site asks customers to text 502-386-9754 for immediate help and offers a service request form.",  "g": [
    "mobile tech"
-  ],  "base": "louisville",  "areas": [],  "region": null,  "spec": null,  "reg": "louisville-ky"
+  ],  "base": "louisville",  "areas": [],  "region": null,  "spec": null,  "reg": "louisville-ky",  "id": "biz-b4a11e6101"
  },
  {  "n": "Bluegrass Mobile RV Service",  "c": "Taylor County, KY",  "p": "270-405-6017",  "u": "https://www.mobilervserviceky.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Bluegrass Mobile RV Service provides on-site mobile RV repair and service in Central Kentucky, based near Green River Lake in Taylor County. It markets itself as professional, on-site and on-time mobile service and asks customers to text 270-405-6017 for the fastest response. The site's stated aim is to keep a traveller's trip uninterrupted.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Central Kentucky",  "spec": null,  "reg": "bluegrass-ky"
+  ],  "base": null,  "areas": [],  "region": "Central Kentucky",  "spec": null,  "reg": "bluegrass-ky",  "id": "biz-7f55fe7902"
  },
  {  "n": "Baxter Pro Services",  "c": "Central City, KY",  "p": "270-883-1265",  "u": "https://www.baxterproservices.com/services/rv-repairs",  "t": "mobile",  "e": false,  "r": false,  "d": "Baxter Pro Services is based in Central City and offers mobile RV, camper and fifth wheel repairs, traveling to the customer's location rather than requiring the unit to be transported. The owner is a registered RV technician through the RVTAA and trained at the National RV Training Academy in Athens, Texas. It repairs and maintains air conditioning and heating, electrical components, water pumps and plumbing, window and awning replacement, roof coating and sealing and appliances, and also offers mobile pressure washing and soft washing. It lists Bowling Green, Central City, Eddyville, Greenville, Henderson, Hopkinsville, Madisonville, Owensboro, Princeton and Russellville as service areas.",  "g": [
    "mobile tech"
@@ -29,7 +29,7 @@ window.RV_LISTINGS_KY = [
    "owensboro",
    "princeton",
    "russellville"
-  ],  "region": null,  "spec": null,  "reg": "western-ky"
+  ],  "region": null,  "spec": null,  "reg": "western-ky",  "id": "biz-ea135bb78b"
  },
  {  "n": "Camper Bill's RV Repair",  "c": "Lexington, KY",  "p": "(859) 592-2677",  "u": "https://www.camperbills.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Camper Bill's RV Repair is a mobile RV service run by Bill, a Master Certified RV Technician with over 25 years of hands-on experience, serving Central and Eastern Kentucky. It specializes in advanced diagnostics and repairs of electrical and plumbing systems, HVAC and LP systems, and offers upgrades and modifications such as solar and Starlink installations, food truck, horse trailer and van conversions. It brings repairs to the customer and says there is no need to tow, and lists Lexington, Georgetown, Winchester, Paris, Mount Sterling, Camargo, Frenchburg, Owingsville, Stanton and Means among its areas.",  "g": [
    "mobile tech"
@@ -43,33 +43,33 @@ window.RV_LISTINGS_KY = [
    "frenchburg",
    "owingsville",
    "stanton"
-  ],  "region": "Central and Eastern Kentucky",  "spec": null,  "reg": "bluegrass-ky"
+  ],  "region": "Central and Eastern Kentucky",  "spec": null,  "reg": "bluegrass-ky",  "id": "biz-9171f58a00"
  },
  {  "n": "Premier Mobile RV Service & Repair",  "c": "Walton, KY",  "p": "(859) 380-4513",  "u": "https://www.premierrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Premier Mobile RV Service & Repair is based in Walton and its RVTAA-certified technicians come to the customer at home, on the road or at the campground. It specializes in troubleshooting and repairing air conditioners, water heaters, furnaces and refrigerators, and also offers winterization and de-winterization, A/C coil cleaning, A/C soft start installation and RV roof sealant inspection and repair. It serves the Cincinnati Tri-State area, naming Cincinnati, Ohio, Florence, Kentucky and Lawrenceburg, Indiana.",  "g": [
    "mobile tech"
   ],  "base": "walton",  "areas": [
    "florence"
-  ],  "region": "Cincinnati Tri-State Area",  "spec": null,  "reg": "louisville-ky"
+  ],  "region": "Cincinnati Tri-State Area",  "spec": null,  "reg": "louisville-ky",  "id": "biz-490327500c"
  },
  {  "n": "Redline Mobile RV Service",  "c": "Cadiz, KY",  "p": "270-206-1468",  "u": "https://redlinemobilerv.wixsite.com/redlinemobilervservi",  "t": "mobile",  "e": true,  "r": false,  "d": "Redline Mobile RV Service provides mobile RV repairs and maintenance, traveling to the customer around Cadiz and the surrounding area, including campgrounds in and around the Land Between the Lakes. It offers seasonal maintenance and minor to major repairs and says it is open Sunday through Saturday from 7:00am to 9:00pm, with emergency after-hours service available.",  "g": [
    "mobile tech",
    "emergency"
   ],  "base": "cadiz",  "areas": [
    "cadiz"
-  ],  "region": "Land Between the Lakes",  "spec": null,  "reg": "caves-ky"
+  ],  "region": "Land Between the Lakes",  "spec": null,  "reg": "caves-ky",  "id": "biz-b6a9d16541"
  },
  {  "n": "Open Roads RV Center",  "c": "Paducah, KY",  "p": "(270) 442-6477",  "u": "https://openroadsrvcenter.com/rv-service/",  "t": "center",  "e": false,  "r": false,  "d": "Open Roads RV Center is an RV dealership and service center at 7020 Benton Road in Paducah, near Exit 16 off I-24. Its RVTI-trained technicians service motorhomes, fifth wheels, travel trailers, campers and utility trailers whether or not the RV was bought there. Services include roof repair, air conditioning and heating, appliance repair, electrical systems, plumbing and water heaters, slides and leveling, awnings, hitching and towing, brakes, bearings and suspension, solar and lithium systems and annual maintenance.",  "g": [
    "service center"
   ],  "base": "paducah",  "areas": [
    "paducah"
-  ],  "region": "Western Kentucky",  "spec": null,  "reg": "western-ky"
+  ],  "region": "Western Kentucky",  "spec": null,  "reg": "western-ky",  "id": "biz-e281e1cac0"
  },
  {  "n": "Skaggs Family RV",  "c": "Elizabethtown, KY",  "p": "270-765-7245",  "u": "https://www.skaggsrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Skaggs Family RV is an RV dealership with service departments in Elizabethtown and Corbin. Its service department states it services all RVs and is an authorized repair center for brands including Forest River, Keystone, Coachmen, Flagstaff, Ford, Gulfstream, Heartland, Dometic, Norcold, Cummins Onan, LCI/Lippert and Dexter. It offers roof inspections and leak repairs with PVC, TPO and EPDM roof replacements, and a full-service body shop doing fiberglass repair, custom paint matching and full-body paint restoration, and works with insurance companies on estimates and claims.",  "g": [
    "service center"
   ],  "base": "elizabethtown",  "areas": [
    "elizabethtown",
    "corbin"
-  ],  "region": null,  "spec": null,  "reg": "caves-ky"
+  ],  "region": null,  "spec": null,  "reg": "caves-ky",  "id": "biz-3306223f4d"
  },
  {  "n": "Youngblood's RV & Outdoor",  "c": "Paducah, KY",  "p": "270-247-8591",  "u": "https://www.youngbloodrv.com/rv-service",  "t": "both",  "e": false,  "r": false,  "d": "Youngblood's RV & Outdoor has RV service departments and parts departments in Paducah and Mayfield. Its factory-trained technicians handle everything from small fixes to a major rebuild of a damaged unit, covering Class A and Class C motorhomes, fifth wheels, toy haulers and travel trailers, and it honours warranty work and recalls. It offers both a full-service center and mobile service to local parks, and customers can call or text 270-247-8591.",  "g": [
    "service center",
@@ -77,39 +77,39 @@ window.RV_LISTINGS_KY = [
   ],  "base": "paducah",  "areas": [
    "paducah",
    "mayfield"
-  ],  "region": null,  "spec": null,  "reg": "western-ky"
+  ],  "region": null,  "spec": null,  "reg": "western-ky",  "id": "biz-859a217273"
  },
  {  "n": "Owensboro RV",  "c": "Owensboro, KY",  "p": "270-316-0661",  "u": "https://www.owensbororv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Owensboro RV is an RV dealership at 3810 W Parrish Ave. in Owensboro with a full-time service department handling basic to major repairs. It services fifth wheels, toy haulers and travel trailers and describes itself as providing quality service to Southern Indiana and Western Kentucky.",  "g": [
    "service center"
-  ],  "base": "owensboro",  "areas": [],  "region": "Western Kentucky",  "spec": null,  "reg": "western-ky"
+  ],  "base": "owensboro",  "areas": [],  "region": "Western Kentucky",  "spec": null,  "reg": "western-ky",  "id": "biz-30b58e3b59"
  },
  {  "n": "Cambron Body Shop",  "c": "Owensboro, KY",  "p": "270-684-1465",  "u": "https://www.cambronbodyshop.com/rv-body-repair",  "t": "center",  "e": false,  "r": false,  "d": "Cambron Body Shop is a fifth-generation, family-owned body shop in Owensboro that has operated since 1922 and specializes in RV body repair. It handles post-collision and bodywork needs including repairs, dent removal, repainting and refinishing, and works on RV-specific materials such as fiberglass and sheet metal. Its mechanics are certified by Automotive Service Excellence and I-CAR, and it offers free estimates.",  "g": [
    "service center"
-  ],  "base": "owensboro",  "areas": [],  "region": null,  "spec": null,  "reg": "western-ky"
+  ],  "base": "owensboro",  "areas": [],  "region": null,  "spec": null,  "reg": "western-ky",  "id": "biz-844a8c703d"
  },
  {  "n": "i75 RV",  "c": "Florence, KY",  "p": "859-392-0439",  "u": "http://www.i75rv.com/",  "t": "center",  "e": false,  "r": false,  "d": "i75 RV is a full-service RV repair shop in Florence. It offers roof repair and resealing, brakes and bearing replacement, all 12-volt and 120-volt electrical repair, awning hardware repair and replacement, LP repairs and installations, appliance repair and replacement, window and windshield replacement and RV air conditioning repair, and works with insurance companies on repairs.",  "g": [
    "service center"
-  ],  "base": "florence",  "areas": [],  "region": null,  "spec": null,  "reg": "louisville-ky"
+  ],  "base": "florence",  "areas": [],  "region": null,  "spec": null,  "reg": "louisville-ky",  "id": "biz-9321312887"
  },
  {  "n": "RV PhD Mobile RV Services LLC",  "c": "Richmond, KY",  "p": "(859) 582-9702",  "u": "https://www.rvphd.com/contact",  "t": "mobile",  "e": false,  "r": false,  "d": "RV PhD Mobile RV Services is a mobile RV service based in Richmond that comes to the customer's location and also offers on-site service by appointment. It lists inspections, leak detection and repair, roof sealing and preventative maintenance, winterization and de-winterization, electrical diagnostics and repair, plumbing services, generator service and repair, jack systems and leveling, slide repair, flooring repair, air conditioners and warranty and insurance jobs.",  "g": [
    "mobile tech"
-  ],  "base": "richmond",  "areas": [],  "region": null,  "spec": null,  "reg": "bluegrass-ky"
+  ],  "base": "richmond",  "areas": [],  "region": null,  "spec": null,  "reg": "bluegrass-ky",  "id": "biz-22ea52bce0"
  },
  {  "n": "Blue Compass RV Lexington",  "c": "Georgetown, KY",  "p": "(859) 299-8386",  "u": "https://www.bluecompassrv.com/locations/kentucky/lexington/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Lexington is a full-service RV dealership and service center at 3034 Paris Pike in Georgetown, just north of Lexington off I-75. Its certified technicians handle cooling system maintenance, roof reseals, full electrical diagnostics, generator work and slide-out repairs, and offer engine and transmission diagnostics, chassis service and collision repair and body work. Every RV that comes through the service bay gets a free multi-point inspection, and the shop serves customers whether or not they bought the RV there.",  "g": [
    "service center"
-  ],  "base": "georgetown",  "areas": [],  "region": "Central Kentucky",  "spec": null,  "reg": "bluegrass-ky"
+  ],  "base": "georgetown",  "areas": [],  "region": "Central Kentucky",  "spec": null,  "reg": "bluegrass-ky",  "id": "biz-f2d795d4ce"
  },
  {  "n": "Camping World RV Service - Bowling Green",  "c": "Bowling Green, KY",  "p": "(855) 666-4472",  "u": "https://rv.campingworld.com/dealer/bowling-green-kentucky/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World of Bowling Green is a full-service RV dealership and service center at 725 Bluegrass Farms Blvd, off Exit 22 on I-65. Its service location provides complete service and repair for all RV types, including diagnostics, routine maintenance, warranty repairs, leak checks, roof repairs, appliance service, oil and lube changes and winterization and de-winterization, and it offers mobile service as well as a collision center and a parts and accessories store.",  "g": [
    "service center"
-  ],  "base": "bowling green",  "areas": [],  "region": null,  "spec": null,  "reg": "caves-ky"
+  ],  "base": "bowling green",  "areas": [],  "region": null,  "spec": null,  "reg": "caves-ky",  "id": "biz-136f8521fc"
  },
  {  "n": "BluCat RV Services",  "c": "Louisville, KY",  "p": "(502) 689-9582",  "u": "https://www.blucatrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "BluCat RV Services is a mobile RV repair, maintenance and inspection business run by David and Cindy Gahafer, founded in Louisville. David is an RVTAA-certified RV service technician and an NRVIA-certified RV inspector, and the business works on all RVs from small towables to Class A diesel pushers, offering mobile repair, maintenance and inspections including 150-point inspections with 90-100 photos. It says it is based wherever it is parked.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "louisville-ky"
+  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "louisville-ky",  "id": "biz-ea6a7ed2ec"
  },
  {  "n": "Elkins Mobile RV",  "c": "Land Between the Lakes, KY",  "p": "(270) 703-5434",  "u": "https://www.elkinsmobilerv.com/about",  "t": "mobile",  "e": false,  "r": false,  "d": "Elkins Mobile RV is a mobile RV repair and maintenance company that travels to customers' locations and handles routine servicing, electrical repairs, plumbing issues and mechanical troubleshooting for all types of RVs. It has operated since December 2023 and during the spring, summer and fall can be found near Land Between the Lakes at the Kentucky/Tennessee border. Its phone is 270-703-5434.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Land Between the Lakes",  "spec": null,  "reg": "western-ky"
+  ],  "base": null,  "areas": [],  "region": "Land Between the Lakes",  "spec": null,  "reg": "western-ky",  "id": "biz-7e26b4e536"
  },
  {  "n": "Day Bros RV",  "c": "London, KY",  "p": "606-877-1530",  "u": "https://www.daybrosrvsales.com/mobile-rv-service/",  "t": "both",  "e": false,  "r": false,  "d": "Day Bros RV is a family-owned dealership that has operated since 1995 and offers mobile RV service with technicians who come to the customer. It works on all RV makes and models and stocks parts for common repairs, covering 12-volt and 120-volt electrical systems, awnings, roof, window, plumbing and slide leaks, LP gas, appliances, axle bearings and brakes, converters and inverters, levelers, slide rooms and jacks, air conditioning and furnaces, water heaters, refrigerators and winterizing and de-winterizing. It serves the London and Somerset areas from locations in London and Monticello, and notes that large repairs may require the unit to be brought to the shop.",  "g": [
    "mobile tech",
@@ -118,11 +118,11 @@ window.RV_LISTINGS_KY = [
    "london",
    "monticello",
    "somerset"
-  ],  "region": null,  "spec": "Large Repairs may require the unit to be brought to the shop.",  "reg": "eastern-ky"
+  ],  "region": null,  "spec": "Large Repairs may require the unit to be brought to the shop.",  "reg": "eastern-ky",  "id": "biz-36beb94e3d"
  },
  {  "n": "Summit RV",  "c": "Ashland, KY",  "p": "(606) 928-6795",  "u": "https://www.summitrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Summit RV is an RV dealership at 6611 US-60 in Ashland with RVIA and RVDA certified technicians and 20 service bays. It is authorized to perform warranty repairs on travel trailers, fifth wheels, motorhomes, campers and toy haulers from Jayco, Keystone, Coachmen and Winnebago, and is certified to repair and install major RV appliances, awnings and satellites.",  "g": [
    "service center"
-  ],  "base": "ashland",  "areas": [],  "region": null,  "spec": null,  "reg": "eastern-ky"
+  ],  "base": "ashland",  "areas": [],  "region": null,  "spec": null,  "reg": "eastern-ky",  "id": "biz-876a693ae4"
  },
  {  "n": "Riley's RV World",  "c": "Mayfield, KY",  "p": "(270) 247-0333",  "u": "https://www.rileysrvworld.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Riley's RV World is an RV dealership at 2093 KY 121 in Mayfield with an RV service department staffed by factory-trained technicians. It services travel trailers, destination trailers, fifth wheels, camping trailers, toy haulers and motorhomes, and lists Paducah, Hopkinsville, Owensboro and Jackson, Tennessee as the areas it serves.",  "g": [
    "service center"
@@ -130,43 +130,43 @@ window.RV_LISTINGS_KY = [
    "paducah",
    "hopkinsville",
    "owensboro"
-  ],  "region": null,  "spec": null,  "reg": "western-ky"
+  ],  "region": null,  "spec": null,  "reg": "western-ky",  "id": "biz-2c9caf491b"
  },
  {  "n": "Rivertown RV",  "c": "La Grange, KY",  "p": "(502) 269-1301",  "u": "https://rivertownrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Rivertown RV is a locally owned RV salvage and repair business in La Grange. It carries a large supply of new, used and salvage RV parts and repairable trailers, and offers service and repairs for camper components including roof coatings, awnings, bearings, window replacements, appliance repairs and A/C installation. Its phone is 502-269-1301.",  "g": [
    "service center"
-  ],  "base": "la grange",  "areas": [],  "region": null,  "spec": null,  "reg": "louisville-ky"
+  ],  "base": "la grange",  "areas": [],  "region": null,  "spec": null,  "reg": "louisville-ky",  "id": "biz-405c9c4763"
  },
  {  "n": "CountrySide RV Sales",  "c": "Corbin, KY",  "p": "(606) 280-4333",  "u": "https://countrysiderv.us/",  "t": "center",  "e": false,  "r": false,  "d": "CountrySide RV Sales is a family-owned dealership in Corbin selling quality used RVs and travel trailers with low-pressure sales. It also lists RV maintenance as one of its services to keep an RV road-ready.",  "g": [
    "service center"
-  ],  "base": "corbin",  "areas": [],  "region": null,  "spec": null,  "reg": "eastern-ky"
+  ],  "base": "corbin",  "areas": [],  "region": null,  "spec": null,  "reg": "eastern-ky",  "id": "biz-962acac352"
  },
  {  "n": "Take a Journey RV Inspections & Services",  "c": "Georgetown, KY",  "p": "(502) 735-8034",  "u": "https://www.takeajourneyrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Take a Journey RV Inspections & Services is a mobile RV business based at 115 Citation Ct in Georgetown, Kentucky, run by Lance Franklin (mobile inspector and technician) with Maureen Franklin handling office and administrative work. It performs mobile RV inspections, walkthroughs, repairs, generator service and other on-site work, traveling to the customer's location, and markets quick, high-integrity service to full-time RVers, weekenders and seasonal campers.",  "g": [
    "mobile tech",
    "inspections",
    "repair"
-  ],  "base": "georgetown",  "areas": [],  "region": "Bluegrass",  "spec": "Mobile RV repair, inspections and maintenance",  "reg": "bluegrass-ky"
+  ],  "base": "georgetown",  "areas": [],  "region": "Bluegrass",  "spec": "Mobile RV repair, inspections and maintenance",  "reg": "bluegrass-ky",  "id": "biz-3edc0952f0"
  },
  {  "n": "Asher Luxury RV Repair & Detailing",  "c": "Danville, KY",  "p": "859-325-5868",  "u": "https://www.asherluxuryrv.com/blank",  "t": "center",  "e": false,  "r": false,  "d": "Asher Luxury RV Repair & Detailing is an RV repair shop at 1921 Quirks Run Road in Danville, Kentucky. It offers diagnostics and repair, motorhome inspections, engine service, mobile oil changes, Oasis/AquaHot/HydroHot service, tire replacement, roof inspection and winterizing/de-winterizing, and describes itself as a repair shop delivering transparent, fairly priced work to RVers across Kentucky.",  "g": [
    "repair shop",
    "detailing",
    "chassis"
-  ],  "base": "danville",  "areas": [],  "region": "Bluegrass",  "spec": "RV repair shop (engine, appliances, roof, winterizing)",  "reg": "bluegrass-ky"
+  ],  "base": "danville",  "areas": [],  "region": "Bluegrass",  "spec": "RV repair shop (engine, appliances, roof, winterizing)",  "reg": "bluegrass-ky",  "id": "biz-cab2597abd"
  },
  {  "n": "Camping World RV Service - Georgetown",  "c": "Georgetown, KY",  "p": "(877) 870-0342",  "u": "https://rv.campingworld.com/dealer/georgetown-kentucky/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World RV Service - Georgetown is the service location of the national Camping World chain at 151 Wahland Hall Path in Georgetown, Kentucky. It provides diagnostics, repairs, routine maintenance, OE and extended warranty work, oil and fluid changes, winterization and de-winterization, roof repairs, propane/LP service and inspections for all RV types, with a parts and accessories store on site.",  "g": [
    "service center",
    "chain"
-  ],  "base": "georgetown",  "areas": [],  "region": "Bluegrass",  "spec": "RV service center (national chain, local shop)",  "reg": "bluegrass-ky"
+  ],  "base": "georgetown",  "areas": [],  "region": "Bluegrass",  "spec": "RV service center (national chain, local shop)",  "reg": "bluegrass-ky",  "id": "biz-6999f6251e"
  },
  {  "n": "Midwest Campside RV Repair",  "c": "Louisville, KY",  "p": "216-219-6659",  "u": "https://www.midwestcampsidervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Midwest Campside RV Repair is a mobile RV repair, inspection and maintenance outfit whose current location is listed as Louisville, Kentucky (Shepherdsville). It performs RV repairs, certified pre-purchase inspections, seal lubrication, winterization and roof cleaning, and travels to customers at campgrounds, rest stops and other locations; it lists an emergency-only contact number.",  "g": [
    "mobile tech",
    "inspections"
   ],  "base": "louisville",  "areas": [
    "shepherdsville"
-  ],  "region": "Louisville Metro",  "spec": "Mobile RV repair, inspection and maintenance",  "reg": "louisville-ky"
+  ],  "region": "Louisville Metro",  "spec": "Mobile RV repair, inspection and maintenance",  "reg": "louisville-ky",  "id": "biz-37b4f3b63f"
  },
  {  "n": "A May Services LLC",  "c": "Elizabethtown, KY",  "p": "(270) 401-1920",  "u": "https://www.amayservicesllc.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A May Service LLC is a veteran-owned and operated mobile RV maintenance company based in Elizabethtown, Kentucky, that comes to the customer. It offers RV winterization (with a free spring dewinterization) and mobile preventive maintenance for all types of RVs.",  "g": [
    "mobile tech",
    "maintenance"
-  ],  "base": "elizabethtown",  "areas": [],  "region": "Louisville Metro",  "spec": "Mobile RV maintenance and winterization",  "reg": "caves-ky"
+  ],  "base": "elizabethtown",  "areas": [],  "region": "Louisville Metro",  "spec": "Mobile RV maintenance and winterization",  "reg": "caves-ky",  "id": "biz-b50f2ff7a4"
  }
 ];

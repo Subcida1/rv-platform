@@ -10,12 +10,12 @@ window.RV_LISTINGS_ID = [
    "meridian",
    "nampa",
    "caldwell"
-  ],  "region": "Treasure Valley",  "reg": "treasure-valley",  "seen": "Sep 2026"
+  ],  "region": "Treasure Valley",  "reg": "treasure-valley",  "seen": "Sep 2026",  "id": "biz-b594001384"
  },
  {  "n": "All Around Mobile RV",  "c": "Boise, ID",  "p": "(208) 740-8239",  "u": "https://allaroundrvidaho.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "All Around Mobile RV is a mobile repair service based in Boise that covers Idaho's greater Treasure Valley. It comes to campgrounds, RV parks and driveways instead of asking owners to tow an RV to a shop, and it handles appliances, plumbing, propane, electrical, routine maintenance and inspections. The business lists 24hr Emergency Service and can be reached at (208) 740-8239.",  "g": [
    "mobile",
    "emergency"
-  ],  "base": "boise",  "areas": [],  "region": "Idaho's greater Treasure Valley",  "reg": "treasure-valley",  "seen": "Sep 2026"
+  ],  "base": "boise",  "areas": [],  "region": "Idaho's greater Treasure Valley",  "reg": "treasure-valley",  "seen": "Sep 2026",  "id": "biz-e4262e94f7"
  },
  {  "n": "Base Camp Mobile RV Services",  "c": "Boise, ID",  "p": "(208) 859-9642",  "u": "https://www.bc-rv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Base Camp Mobile RV Services is a family-run, veteran-owned mobile RV repair business based in Boise. It comes to customers across southern Idaho and names Boise, Nampa, Meridian, Kuna, Star, Eagle, Middleton, Caldwell, Emmett, Mountain Home, Cascade, McCall and Stanley among the places it serves. Darin Wilson can be reached at (208) 859-9642.",  "g": [
    "mobile"
@@ -33,7 +33,7 @@ window.RV_LISTINGS_ID = [
    "cascade",
    "mccall",
    "stanley"
-  ],  "region": "southern Idaho",  "reg": "treasure-valley",  "seen": "Sep 2026"
+  ],  "region": "southern Idaho",  "reg": "treasure-valley",  "seen": "Sep 2026",  "id": "biz-c017ae6b86"
  },
  {  "n": "L&L Mobile RV Tech Services",  "c": "Nampa, ID",  "p": "(208) 899-9019",  "u": "https://www.llrvtech.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "L&L Mobile RV Tech Services is a mobile RV repair business based in Nampa serving the Treasure Valley. It offers winterizing and de-winterizing, appliance repairs, and RV repairs such as awnings, brakes and wheel bearings, generators and slide-outs, and it says it is NRVTA certified and insured. The business serves Boise, Meridian, Nampa, Kuna, Caldwell and surrounding areas and can be reached at (208) 899-9019.",  "g": [
    "mobile"
@@ -43,7 +43,7 @@ window.RV_LISTINGS_ID = [
    "nampa",
    "kuna",
    "caldwell"
-  ],  "region": "Treasure Valley",  "reg": "treasure-valley",  "seen": "Sep 2026"
+  ],  "region": "Treasure Valley",  "reg": "treasure-valley",  "seen": "Sep 2026",  "id": "biz-2a1bb68378"
  },
  {  "n": "1A Mobile RV Repair",  "c": "Star, ID",  "p": "(208) 391-3176",  "u": "https://www.1amobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "1A Mobile RV Repair is a mobile RV appliance repair service based in Star. It comes to driveways, RV parks and storage lots within about 40 minutes of Star, covering Eagle, Meridian, Middleton, Emmett, Boise, Nampa, Caldwell and Garden City. The father and son team is NRVTA certified and can be reached at (208) 391-3176.",  "g": [
    "mobile"
@@ -57,7 +57,7 @@ window.RV_LISTINGS_ID = [
    "nampa",
    "caldwell",
    "garden city"
-  ],  "region": "Treasure Valley",  "spec": "Does not offer engine/mechanical, solar installs, full roof replacement, windshields, slide-outs, awnings, brakes, tires or generators.",  "reg": "treasure-valley",  "seen": "Sep 2026"
+  ],  "region": "Treasure Valley",  "spec": "Does not offer engine/mechanical, solar installs, full roof replacement, windshields, slide-outs, awnings, brakes, tires or generators.",  "reg": "treasure-valley",  "seen": "Sep 2026",  "id": "biz-5b8fd0a28e"
  },
  {  "n": "Mobile RV Repair of Boise",  "c": "Boise, ID",  "p": "208-803-0016",  "u": "https://mobilervrepairofboise.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile RV Repair of Boise is a mobile service that comes to homes, storage lots, campgrounds and roadside locations across the Treasure Valley. It works on air conditioners, electrical systems, plumbing, appliances, roofs, water heaters, awnings, slide-outs, generators and winterization, and states that it does not perform major engine, drivetrain or body repairs. The business serves Boise, Meridian, Nampa, Caldwell, Eagle, Kuna, Garden City, Star, Middleton and Hidden Springs and can be reached at 208-803-0016.",  "g": [
    "mobile",
@@ -73,7 +73,7 @@ window.RV_LISTINGS_ID = [
    "star",
    "middleton",
    "hidden springs"
-  ],  "region": "Treasure Valley",  "spec": "Does not perform major engine, drivetrain or body repairs.",  "reg": "treasure-valley",  "seen": "Sep 2026"
+  ],  "region": "Treasure Valley",  "spec": "Does not perform major engine, drivetrain or body repairs.",  "reg": "treasure-valley",  "seen": "Sep 2026",  "id": "biz-93bea7633f"
  },
  {  "n": "Boise Valley RV",  "c": "Garden City, ID",  "p": "(208) 375-4701",  "u": "https://www.boisevalleyrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Boise Valley RV is an RV repair shop in Garden City that has been fixing RVs in the Treasure Valley since 1984. Dave and Debi Duncan's team works on all makes and models of motorhomes and travel trailers and also sells parts. Customers drive to the shop at 100 E 43rd, Garden City, and can call (208) 375-4701.",  "g": [
    "center"
@@ -87,7 +87,7 @@ window.RV_LISTINGS_ID = [
    "nampa",
    "caldwell",
    "emmett"
-  ],  "region": "Treasure Valley",  "reg": "treasure-valley",  "seen": "Sep 2026"
+  ],  "region": "Treasure Valley",  "reg": "treasure-valley",  "seen": "Sep 2026",  "id": "biz-c7a61dc9f5"
  },
  {  "n": "Total Trailer Solutions, LLC",  "c": "Kimberly / Twin Falls, ID",  "p": "(208) 425-0388",  "u": "https://www.totaltraileridaho.com/",  "t": "both",  "e": false,  "r": true,  "d": "Total Trailer Solutions is an RVTI Master Certified trailer and RV repair shop in Kimberly that also runs a mobile service. It handles brakes, axles, suspension, bearings, electrical, plumbing, appliances, solar and off-grid builds, and offers emergency roadside assistance throughout Southern Idaho. The shop serves Twin Falls, Kimberly, Jerome, Filer, Gooding, Buhl, Wendell, Burley, Rupert and nearby towns and can be reached at (208) 425-0388.",  "g": [
    "mobile",
@@ -110,7 +110,7 @@ window.RV_LISTINGS_ID = [
    "rupert",
    "heyburn",
    "declo"
-  ],  "region": "Southern Idaho",  "reg": "magic-valley",  "seen": "Sep 2026"
+  ],  "region": "Southern Idaho",  "reg": "magic-valley",  "seen": "Sep 2026",  "id": "biz-a766242d98"
  },
  {  "n": "Snake River RV",  "c": "Twin Falls, ID",  "p": "(208) 886-0397",  "u": "https://snakerv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Snake River RV is an RV repair shop in Twin Falls that also offers a mobile winterizing service and comes to the customer's location for it. Its work includes diagnostics and repairs, re-flooring, roof repair, resealing, re-striping, leak repair and winterizing for RVs and campers. The shop is at 3087 Highland Ave. East, Twin Falls, and can be reached at (208) 886-0397.",  "g": [
    "mobile",
@@ -118,7 +118,7 @@ window.RV_LISTINGS_ID = [
   ],  "base": "twin falls",  "areas": [
    "twin falls",
    "kimberly"
-  ],  "reg": "magic-valley",  "seen": "Sep 2026"
+  ],  "reg": "magic-valley",  "seen": "Sep 2026",  "id": "biz-4cccaa014d"
  },
  {  "n": "DT Services",  "c": "Jerome, ID",  "p": "(208) 207-9420",  "u": "https://www.dtservicesid.co/rv-repair",  "t": "both",  "e": false,  "r": true,  "d": "DT Services repairs RVs across Southeast Idaho from its shop in Jerome and also sends mobile service to customers. It works on engine diagnostics and repairs, transmissions and power train, brakes and suspension, HVAC and electrical systems. The business serves Jerome, Twin Falls, Pocatello, Blackfoot, Rigby, Declo, Malad City, Lava Hot Springs and nearby towns, and can be reached at (208) 207-9420.",  "g": [
    "mobile",
@@ -138,7 +138,7 @@ window.RV_LISTINGS_ID = [
    "ririe",
    "rigby",
    "garfield"
-  ],  "region": "Southeast Idaho",  "reg": "magic-valley",  "seen": "Sep 2026"
+  ],  "region": "Southeast Idaho",  "reg": "magic-valley",  "seen": "Sep 2026",  "id": "biz-d17fdd36be"
  },
  {  "n": "K&M Mobile RV Repair, LLC",  "c": "Rigby, ID",  "p": "208-534-1557",  "u": "https://kmmobilervrepairid.wixsite.com/website",  "t": "mobile",  "e": false,  "r": false,  "d": "K&M Mobile RV Repair is a trailer and RV repair business based in Rigby serving Eastern Idaho. It works on refrigerators, heaters, slide-outs, generators and more, and names Rigby, Idaho Falls, Rexburg, Pocatello and Blackfoot as areas it serves. The business can be reached at 208-534-1557 and lists Sunday as emergency only.",  "g": [
    "mobile"
@@ -148,7 +148,7 @@ window.RV_LISTINGS_ID = [
    "rexburg",
    "pocatello",
    "blackfoot"
-  ],  "region": "Eastern Idaho",  "reg": "eastern-id",  "seen": "Sep 2026"
+  ],  "region": "Eastern Idaho",  "reg": "eastern-id",  "seen": "Sep 2026",  "id": "biz-4bc5be547a"
  },
  {  "n": "Eagle Rock RV Service",  "c": "Idaho Falls, ID",  "p": "(208) 228-5131",  "u": "https://www.eaglerockrvservice.com/rv-maintenance-and-repair",  "t": "both",  "e": false,  "r": true,  "d": "Eagle Rock RV Service is an RV repair and maintenance business in Idaho Falls. Its work includes engine and transmission repairs, engine diagnostics, brakes, alignments, wheel bearings, frames, welding, bodywork and plumbing, and it offers mobile repair at a few Idaho Falls RV parks. The shop can be reached at (208) 228-5131.",  "g": [
    "mobile",
@@ -156,39 +156,39 @@ window.RV_LISTINGS_ID = [
    "roadside"
   ],  "base": "idaho falls",  "areas": [
    "idaho falls"
-  ],  "reg": "eastern-id",  "seen": "Sep 2026"
+  ],  "reg": "eastern-id",  "seen": "Sep 2026",  "id": "biz-4a038638f7"
  },
  {  "n": "No Limit RV Repair and Fabrication",  "c": "Idaho Falls, ID",  "p": "(208) 522-1131",  "u": "https://nolimitrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "No Limit RV Repair and Fabrication is an RV repair and fabrication shop in Idaho Falls with more than 23 years in the RV industry. The locally owned team repairs all makes and models of RVs and trailers and also handles fleet maintenance and remodels. It is located at 6724 W Overland Dr. Suite A and can be reached at (208) 522-1131.",  "g": [
    "center"
   ],  "base": "idaho falls",  "areas": [
    "idaho falls"
-  ],  "reg": "eastern-id",  "seen": "Sep 2026"
+  ],  "reg": "eastern-id",  "seen": "Sep 2026",  "id": "biz-6f72009cbc"
  },
  {  "n": "Ergon RV Services LLC",  "c": "Coeur d'Alene, ID",  "p": "(208) 500-2383",  "u": "https://www.ergonrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Ergon RV Services is a certified and insured mobile RV repair business based in Coeur d'Alene. It comes to the customer's location for diagnostics and repairs and covers Coeur d'Alene and Spokane, handling issues such as AC failures, refrigerator problems and unexpected breakdowns. The business offers after-hours emergency service and can be reached at (208) 500-2383.",  "g": [
    "mobile",
    "emergency"
   ],  "base": "coeur dalene",  "areas": [
    "coeur dalene"
-  ],  "region": "Northern Idaho",  "reg": "north-id",  "seen": "Sep 2026"
+  ],  "region": "Northern Idaho",  "reg": "north-id",  "seen": "Sep 2026",  "id": "biz-cd8ee4ebab"
  },
  {  "n": "All Seasons RV, LLC",  "c": "Hayden, ID",  "p": "208-772-6581",  "u": "https://allseasonsrvllc.com/",  "t": "center",  "e": false,  "r": false,  "d": "All Seasons RV is a family owned, full-service RV repair facility in Hayden. It has been in the RV industry over 20 years, repairs and modifies RVs, and is a local authorized Onan dealer for generator repairs and maintenance. The shop is at 10191 N Government Way, Hayden, and can be reached at 208-772-6581.",  "g": [
    "center"
   ],  "base": "hayden",  "areas": [
    "hayden",
    "coeur dalene"
-  ],  "region": "North Idaho",  "reg": "north-id",  "seen": "Sep 2026"
+  ],  "region": "North Idaho",  "reg": "north-id",  "seen": "Sep 2026",  "id": "biz-d043517711"
  },
  {  "n": "Lake RV Inc",  "c": "Ponderay / Sandpoint, ID",  "p": "208-263-3922",  "u": "https://www.lakervinc.com/",  "t": "center",  "e": false,  "r": false,  "d": "Lake RV is an RV and trailer service and repair facility with a large parts store in Ponderay, north of Sandpoint. Its work includes roof repairs, furnaces, plumbing, electrical, wire harnesses, brakes, bearing packs and trailer hitches, and it is an authorized service center for Atwood, Dometic, Norcold, Suburban and Thetford. The shop is at 498 Fontaine Dr, Ponderay, and can be reached at 208-263-3922.",  "g": [
    "center"
   ],  "base": "ponderay",  "areas": [
    "ponderay",
    "sandpoint"
-  ],  "region": "North Idaho",  "reg": "north-id",  "seen": "Sep 2026"
+  ],  "region": "North Idaho",  "reg": "north-id",  "seen": "Sep 2026",  "id": "biz-51a3e07368"
  },
  {  "n": "Thunder Heart RV",  "c": "Pierce, ID",  "p": "208-400-0356",  "u": "https://www.thunderheartrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Thunder Heart RV is a mobile RV repair business based in Pierce that services Northern Idaho and Eastern Washington. It comes to the customer's location and works on air conditioning, refrigerators, furnaces, electrical, plumbing, tanks, LP systems, awnings and slide-outs. The business tells customers to call or text for an emergency and can be reached at 208-400-0356.",  "g": [
    "mobile",
    "emergency"
-  ],  "base": "pierce",  "areas": [],  "region": "Northern Idaho and Eastern Washington",  "reg": "north-id",  "seen": "Sep 2026"
+  ],  "base": "pierce",  "areas": [],  "region": "Northern Idaho and Eastern Washington",  "reg": "north-id",  "seen": "Sep 2026",  "id": "biz-4dd2817292"
  },
  {  "n": "Mobile One Roadside Services",  "c": "Priest River, ID",  "p": "(208) 610-1440",  "u": "http://mobileoneroadside.com/rv-roadside-service.html",  "t": "mobile",  "e": false,  "r": true,  "d": "Mobile One Roadside Services is a 24 hour RV and motorhome roadside repair business based in Priest River. It comes to the RV park, home or breakdown site and works on diesel pushers and gasoline engines, with specialists in electrical, driveability, air brakes and cooling systems, and it does not provide towing. It serves Sandpoint, Sagle, Rathdrum, Priest River, Post Falls, Ponderay, Hayden, Coeur d'Alene, Bonners Ferry, Athol and Moscow and can be reached at (208) 610-1440.",  "g": [
    "mobile",
@@ -206,7 +206,7 @@ window.RV_LISTINGS_ID = [
    "athol",
    "moscow",
    "kellogg"
-  ],  "region": "North Idaho, Eastern Washington, and Western Montana",  "spec": "We Do Not Provide Towing Service.",  "reg": "north-id",  "seen": "Sep 2026"
+  ],  "region": "North Idaho, Eastern Washington, and Western Montana",  "spec": "We Do Not Provide Towing Service.",  "reg": "north-id",  "seen": "Sep 2026",  "id": "biz-6d0e0a7a14"
  },
  {  "n": "Wilson's RV Repair & Parts",  "c": "Boise, ID",  "p": "(208) 336-9122",  "u": "https://wilsonsrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Wilson's RV Repair & Parts is an RV repair and parts business in Boise with additional locations in Caldwell and Wendell. The site lists RV collision repair, water damage repair and work on RV systems including electrical, plumbing, appliances, air conditioners and furnaces, along with maintenance and inspections. Repair work is done at its southern Idaho shops and no mobile service is claimed.",  "g": [
    "RV repair",
@@ -217,14 +217,14 @@ window.RV_LISTINGS_ID = [
    "boise",
    "caldwell",
    "wendell"
-  ],  "region": "southern Idaho",  "spec": "shop only, no mobile",  "reg": "treasure-valley"
+  ],  "region": "southern Idaho",  "spec": "shop only, no mobile",  "reg": "treasure-valley",  "id": "biz-69c9ccd3e2"
  },
  {  "n": "MNM Unlimited",  "c": "Idaho Falls, ID",  "p": "(208) 241-3425",  "u": "https://www.mnmunlimited.com/",  "t": "center",  "e": false,  "r": false,  "d": "MNM Unlimited is an RV service and repair shop in Idaho Falls. The site lists plumbing and electrical work, collision damage repair, heating and air conditioning, winterizing and de-winterizing, leak and roof repair, appliance repair and replacement, fiberglass, gel coat and paint, and solar and satellite work. Repairs are done at the Idaho Falls shop on West 33rd North.",  "g": [
    "RV repair",
    "collision",
    "body work",
    "appliance repair"
-  ],  "base": "idaho falls",  "areas": [],  "region": null,  "spec": "shop only, no mobile",  "reg": "eastern-id"
+  ],  "base": "idaho falls",  "areas": [],  "region": null,  "spec": "shop only, no mobile",  "reg": "eastern-id",  "id": "biz-cfa48113ed"
  },
  {  "n": "Austin RV, LLC",  "c": "Blackfoot, ID",  "p": "(208) 680-1524",  "u": "https://www.austinrvrepairs.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Austin RV, LLC is a mobile RV repair and inspection business based in Blackfoot serving southeastern Idaho. It comes to the customer's location for repairs and offers certified warranty repairs, and its technicians hold RVTAA and NRVIA certifications. The site names Blackfoot, Idaho Falls, Pocatello, Shelley, Rigby, Rexburg, Driggs, Salmon, Twin Falls, Boise and many other Idaho towns, and the business also works RV rallies and winters in Arizona.",  "g": [
    "mobile tech",
@@ -247,12 +247,12 @@ window.RV_LISTINGS_ID = [
    "twin falls",
    "boise",
    "meridian"
-  ],  "region": "SE Idaho",  "spec": null,  "reg": "eastern-id"
+  ],  "region": "SE Idaho",  "spec": null,  "reg": "eastern-id",  "id": "biz-830e1f9a61"
  },
  {  "n": "RV Tech Idaho",  "c": "Pocatello, ID",  "p": "(208) 709-6226",  "u": "https://rvtechidaho.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Tech Idaho is a mobile RV repair business based in Pocatello. It comes to the customer's location and, as an authorized service center, also helps submit warranty claims. The site states the technician has over 15 years of experience repairing all types of RVs.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "pocatello",  "areas": [],  "region": null,  "spec": "by appointment only",  "reg": "eastern-id"
+  ],  "base": "pocatello",  "areas": [],  "region": null,  "spec": "by appointment only",  "reg": "eastern-id",  "id": "biz-3b291a5e1e"
  },
  {  "n": "RV'S Rescue, LLC",  "c": "Post Falls, ID",  "p": "(208) 964-1909",  "u": "https://www.rvsrescue.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV'S Rescue, LLC is a mobile RV repair and maintenance business based in Post Falls. It travels to the customer's location for repairs and states it is available seven days a week for emergency service. The site lists Hauser, Rathdrum, Hayden, Athol, Coeur d'Alene, Post Falls, Spirit Lake, Sandpoint, Blanchard and Bayview within its 40 mile service area.",  "g": [
    "mobile tech",
@@ -266,18 +266,18 @@ window.RV_LISTINGS_ID = [
    "post falls",
    "spirit lake",
    "sandpoint"
-  ],  "region": null,  "spec": null,  "reg": "north-id"
+  ],  "region": null,  "spec": null,  "reg": "north-id",  "id": "biz-6a83e2a3b7"
  },
  {  "n": "On Site RV Tech",  "c": "Coeur d'Alene, ID",  "p": "(605) 391-2711",  "u": "https://www.onsitervtech.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "On Site RV Tech is a mobile RV repair business based in Coeur d'Alene, Idaho. It repairs RVs at the customer's location and on the customer's schedule. Contact is by phone, email or a service request form.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "coeur dalene",  "areas": [],  "region": null,  "spec": null,  "reg": "north-id"
+  ],  "base": "coeur dalene",  "areas": [],  "region": null,  "spec": null,  "reg": "north-id",  "id": "biz-6c126f68ef"
  },
  {  "n": "All-Star RV & Trailer Repair",  "c": "Sagle, ID",  "p": "(208) 263-7462",  "u": "https://allstarrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "All-Star RV & Trailer Repair is a mobile RV and trailer repair business in northern Idaho, in business since 1992. It diagnoses and repairs appliances, electrical systems and plumbing, and it also writes insurance and warranty claims. The owner is Todd Converse.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "sagle",  "areas": [],  "region": null,  "spec": null,  "reg": "north-id"
+  ],  "base": "sagle",  "areas": [],  "region": null,  "spec": null,  "reg": "north-id",  "id": "biz-701f61da30"
  },
  {  "n": "P&B Mobile RV Repair",  "c": "North Idaho, ID",  "p": "(986) 205-0443",  "u": "https://pbmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "P&B Mobile RV Repair is a mobile RV repair and maintenance business that works across northern Idaho and the greater Spokane area. Its technicians bring tools and equipment to the customer's location, such as a campground, RV park or home, and handle mechanical, electrical, plumbing and appliance repairs. The site names Hayden, Sandpoint and Wallace among the places its customers are.",  "g": [
    "mobile tech",
@@ -287,12 +287,12 @@ window.RV_LISTINGS_ID = [
    "hayden",
    "sandpoint",
    "wallace"
-  ],  "region": "north Idaho",  "spec": null,  "reg": "north-id"
+  ],  "region": "north Idaho",  "spec": null,  "reg": "north-id",  "id": "biz-4c5f6637f7"
  },
  {  "n": "Idaho Life Mobile RV Repair, LLC",  "c": "Nampa, ID",  "p": "(208) 800-1065",  "u": "https://idaholifemobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Idaho Life Mobile RV Repair, LLC is a mobile RV repair business based in Nampa serving the Treasure Valley. It performs mobile, on-site diagnosis and repair of RV systems. The site lists emergency service and mobile convenience among its features.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "nampa",  "areas": [],  "region": "Treasure Valley",  "spec": null,  "reg": "treasure-valley"
+  ],  "base": "nampa",  "areas": [],  "region": "Treasure Valley",  "spec": null,  "reg": "treasure-valley",  "id": "biz-3061377576"
  },
  {  "n": "Local's Mobile RV Repair LLC",  "c": "Meridian, ID",  "p": "(208) 410-8900",  "u": "https://localsmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Local's Mobile RV Repair LLC is a mobile RV repair and service business based in Meridian. It travels to the RV for repairs and covers the Treasure Valley, naming Boise, Meridian, Star, Eagle, Kuna, Nampa and Caldwell. Weekends are by appointment.",  "g": [
    "mobile tech",
@@ -305,18 +305,18 @@ window.RV_LISTINGS_ID = [
    "kuna",
    "nampa",
    "caldwell"
-  ],  "region": "Treasure Valley",  "spec": null,  "reg": "treasure-valley"
+  ],  "region": "Treasure Valley",  "spec": null,  "reg": "treasure-valley",  "id": "biz-9fa95ce681"
  },
  {  "n": "Scotty's Mobile RV Repair",  "c": "Emmett, ID",  "p": "(208) 999-0695",  "u": "https://scottysrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Scotty's Mobile RV Repair is a veteran-owned, family-operated mobile RV service based in the Treasure Valley. It provides on-site RV repair and maintenance including slide-out repairs, leveling systems, roof sealing, appliance repair, awning service, wheel bearings, brakes, furnaces, water heaters and air conditioning repairs.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "emmett",  "areas": [],  "region": "southwestern Idaho",  "spec": null,  "reg": "treasure-valley"
+  ],  "base": "emmett",  "areas": [],  "region": "southwestern Idaho",  "spec": null,  "reg": "treasure-valley",  "id": "biz-166638b81b"
  },
  {  "n": "Mobile RV Repair",  "c": "Meridian, ID",  "p": "(208) 861-5519",  "u": "http://mobilervrepair.co/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV Repair is a mobile RV repair and maintenance business in Meridian serving the Treasure Valley. The site states it provides repairs and maintenance for all RVs and comes to the customer.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "meridian",  "areas": [],  "region": "Treasure Valley",  "spec": null,  "reg": "treasure-valley"
+  ],  "base": "meridian",  "areas": [],  "region": "Treasure Valley",  "spec": null,  "reg": "treasure-valley",  "id": "biz-8210146167"
  },
  {  "n": "Uncharted Recreation",  "c": "Meridian, ID",  "p": "(208) 376-0451",  "u": "https://www.unchartedrec.com/mobile-rv-service",  "t": "both",  "e": false,  "r": false,  "d": "Uncharted Recreation is an RV dealer in Meridian with a mobile RV service. The mobile team comes to the customer's campsite, driveway, storage lot or home for repairs, maintenance, inspections, appliance issues and electrical troubleshooting, and the business also runs a service department at its Meridian and Garden City locations.",  "g": [
    "mobile tech",
@@ -326,24 +326,24 @@ window.RV_LISTINGS_ID = [
    "meridian",
    "garden city",
    "boise"
-  ],  "region": null,  "spec": null,  "reg": "treasure-valley"
+  ],  "region": null,  "spec": null,  "reg": "treasure-valley",  "id": "biz-6d6905d909"
  },
  {  "n": "Goodtimes RV Mobile Service and Repair",  "c": "Nampa, ID",  "p": "(208) 891-2480",  "u": "http://thegoodtimesrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Goodtimes RV Mobile Service and Repair is a mobile RV service and repair business based in Nampa. It specializes in slide-out system repairs, electrical diagnosis, roof repair, sealants and hydraulic systems, and also does hitch work and trailer work. The site states the technician has 10 years of experience.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "nampa",  "areas": [],  "region": null,  "spec": null,  "reg": "treasure-valley"
+  ],  "base": "nampa",  "areas": [],  "region": null,  "spec": null,  "reg": "treasure-valley",  "id": "biz-78a246e827"
  },
  {  "n": "Pierce Mobile RV Repair",  "c": "Hazelton, ID",  "p": "(208) 969-1507",  "u": "https://piercemobilervrepair.godaddysites.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Pierce Mobile RV Repair is a mobile RV repair business based in Hazelton serving the Magic Valley. Its certified technician handles maintenance, diagnostics, winterizing and de-winterizing, and repairs to air conditioners, electrical systems, furnaces, hydraulics, plumbing, roof seals, solar, generators, water heaters, windows, stoves, refrigerators and awnings.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "hazelton",  "areas": [],  "region": "Magic Valley",  "spec": null,  "reg": "magic-valley"
+  ],  "base": "hazelton",  "areas": [],  "region": "Magic Valley",  "spec": null,  "reg": "magic-valley",  "id": "biz-56878a3802"
  },
  {  "n": "Bish's RV Idaho Falls",  "c": "Idaho Falls, ID",  "p": "(208) 529-4386",  "u": "https://www.bishs.com/idaho-falls-idaho/rv-body-shop",  "t": "center",  "e": false,  "r": false,  "d": "Bish's RV of Idaho Falls runs an RV collision and body shop center. The shop repairs RV and trailer body damage including fiberglass and body work, paint, fabrication and welding, roof and siding replacement, slide-out repairs and frame repairs, and works directly with insurers. It offers free same-day estimates.",  "g": [
    "RV repair",
    "collision",
    "body work"
-  ],  "base": "idaho falls",  "areas": [],  "region": null,  "spec": null,  "reg": "eastern-id"
+  ],  "base": "idaho falls",  "areas": [],  "region": null,  "spec": null,  "reg": "eastern-id",  "id": "biz-dd40386265"
  },
  {  "n": "RVs and Boats For Less",  "c": "Chubbuck, ID",  "p": "(208) 238-5857",  "u": "https://www.rvsandboatsforless.com/body-shop-&-paint",  "t": "center",  "e": false,  "r": false,  "d": "RVs and Boats For Less runs an RV and boat paint and body shop in Chubbuck, near Pocatello. The shop handles paint and body repairs, fiberglass and gelcoat work, and states it can repair an RV or boat from start to finish. It has a large downdraft paint booth that can take units up to sixty-five feet.",  "g": [
    "RV repair",
@@ -351,7 +351,7 @@ window.RV_LISTINGS_ID = [
    "body work"
   ],  "base": "chubbuck",  "areas": [
    "pocatello"
-  ],  "region": null,  "spec": null,  "reg": "eastern-id"
+  ],  "region": null,  "spec": null,  "reg": "eastern-id",  "id": "biz-1675652354"
  },
  {  "n": "Cripple Creek Enterprises",  "c": "Idaho Falls, ID",  "p": "(208) 534-1030",  "u": "https://cripplecreek-enterprises.com/rv-mobile-trailer-repair/",  "t": "mobile",  "e": false,  "r": false,  "d": "Cripple Creek Enterprises is a mobile RV and camper trailer repair business in Idaho Falls. Its technicians travel to the customer for on-site evaluation and repair, and often carry common replacement parts such as springs, brakes and lights. It serves the Idaho Falls, Rigby and Blackfoot area.",  "g": [
    "mobile tech",
@@ -361,7 +361,7 @@ window.RV_LISTINGS_ID = [
    "idaho falls",
    "rigby",
    "blackfoot"
-  ],  "region": null,  "spec": null,  "reg": "eastern-id"
+  ],  "region": null,  "spec": null,  "reg": "eastern-id",  "id": "biz-4c9664f09a"
  },
  {  "n": "Xtreme RV",  "c": "Eden, ID",  "p": "(208) 825-9876",  "u": "https://www.xtremerv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Xtreme RV is an RV dealer near Twin Falls with a service department. The site states the department is staffed with factory-trained technicians who work on travel trailers, fifth wheels and toy haulers, and it lists service and parts at its location off I-84 at exit 182 in Eden. Repairs are done at the shop.",  "g": [
    "RV repair",
@@ -369,19 +369,19 @@ window.RV_LISTINGS_ID = [
    "dealer service"
   ],  "base": "eden",  "areas": [
    "twin falls"
-  ],  "region": null,  "spec": "shop only, no mobile",  "reg": "magic-valley"
+  ],  "region": null,  "spec": "shop only, no mobile",  "reg": "magic-valley",  "id": "biz-a37e2d0a27"
  },
  {  "n": "Travelland RV Sales & Service",  "c": "Lewiston, ID",  "p": "(208) 746-0559",  "u": "https://www.travelland-rv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Travelland RV Sales & Service is a family-owned RV dealer and service center in Lewiston, in business since 1983. Its service department repairs plumbing, electrical systems, roofing, walls, flooring, slide outs, awnings and generators, installs solar and battery systems, and handles insurance and warranty claims. The business also advertises mobile service.",  "g": [
    "RV repair",
    "RV service",
    "dealer service",
    "mobile tech"
-  ],  "base": "lewiston",  "areas": [],  "region": "LC Valley",  "spec": null,  "reg": "north-id"
+  ],  "base": "lewiston",  "areas": [],  "region": "LC Valley",  "spec": null,  "reg": "north-id",  "id": "biz-cd6bf098f4"
  },
  {  "n": "Burlys",  "c": "Grangeville, ID",  "p": "(208) 983-9999",  "u": "https://allburly.com/",  "t": "both",  "e": false,  "r": false,  "d": "Burlys is an RV service and repair business in Grangeville that also does mobile welding and fabrication. The site states it serves Grangeville, Idaho and the surrounding area.",  "g": [
    "RV repair",
    "welding",
    "fabrication"
-  ],  "base": "grangeville",  "areas": [],  "region": null,  "spec": null,  "reg": "north-id"
+  ],  "base": "grangeville",  "areas": [],  "region": null,  "spec": null,  "reg": "north-id",  "id": "biz-611c33c1b4"
  }
 ];

@@ -14,7 +14,7 @@ window.RV_LISTINGS_CA = [
    "mccloud",
    "red bluff",
    "weaverville"
-  ],  "region": "Northern California",  "reg": "shasta-i5",  "seen": "Sep 2026"
+  ],  "region": "Northern California",  "reg": "shasta-i5",  "seen": "Sep 2026",  "id": "biz-97536433cd"
  },
  {  "n": "BossBros RV",  "c": "Redding and the I-5 corridor north",  "p": "530-917-2361",  "u": "https://www.bossbrosrv.com/",  "t": "mobile",  "e": false,  "d": "Mobile RV repair dispatched from Redding across Northern California. On-site diagnostics, repairs and maintenance at your campsite, driveway, or roadside, seven days a week. Their coverage names the northern I-5 corridor including Mount Shasta and Weed.",  "g": [
    "Mobile only",
@@ -26,7 +26,7 @@ window.RV_LISTINGS_CA = [
    "shasta lake",
    "red bluff",
    "corning"
-  ],  "region": "Northern California",  "reg": "shasta-i5",  "seen": "Sep 2026"
+  ],  "region": "Northern California",  "reg": "shasta-i5",  "seen": "Sep 2026",  "id": "biz-3dadb7774c"
  },
  {  "n": "David's Mobile RV Service",  "c": "Crescent City and Del Norte County",  "p": "855-434-9787",  "u": "https://davidnanney.com/",  "t": "mobile",  "e": false,  "d": "Mobile RV service in Crescent City, run by an insured RVSA-certified master RV technician who specializes in electrical work. Carpentry, plumbing, and general renovation too. He is a full-time RVer and takes calls Monday through Friday.",  "g": [
    "RVSA certified",
@@ -36,7 +36,7 @@ window.RV_LISTINGS_CA = [
    "smith river",
    "fort dick",
    "klamath"
-  ],  "region": "Del Norte County",  "reg": "north-coast",  "seen": "Sep 2026"
+  ],  "region": "Del Norte County",  "reg": "north-coast",  "seen": "Sep 2026",  "id": "biz-a8b4f284ba"
  },
  {  "n": "Century Mobile Homes and RV Service Center",  "base": "eureka",  "c": "Eureka",  "region": "Humboldt County",  "p": "707-445-8411",  "u": "https://centurymobilehomesandrvs.com/",  "t": "center",  "e": false,  "areas": [
    "eureka"
@@ -44,7 +44,7 @@ window.RV_LISTINGS_CA = [
    "Shop only",
    "Mobile homes too",
    "Licensed contractor"
-  ],  "d": "RV and mobile home repair and remodels. State plainly on their own site that they do not offer mobile RV service, so the RV comes to their Eureka shop. RV and mobile home licensed contractor. Monday to Friday 8 to 4:30.",  "reg": "north-coast",  "seen": "Sep 2026"
+  ],  "d": "RV and mobile home repair and remodels. State plainly on their own site that they do not offer mobile RV service, so the RV comes to their Eureka shop. RV and mobile home licensed contractor. Monday to Friday 8 to 4:30.",  "reg": "north-coast",  "seen": "Sep 2026",  "id": "biz-834ed9b1c0"
  },
  {  "n": "Johnson Automotive & Electric",  "base": "eureka",  "c": "Eureka",  "region": "Humboldt County",  "p": "707-444-8195",  "u": "https://johnsonautomotive.net/service-RVRepair.html",  "t": "center",  "e": false,  "areas": [
    "eureka"
@@ -52,7 +52,7 @@ window.RV_LISTINGS_CA = [
    "ASE certified",
    "Winterizing",
    "Tire service"
-  ],  "d": "RV automotive repair and preventative maintenance, plumbing, toilet repair, tire inspection and replacement, and winterizing. ASE-certified technicians. Monday to Saturday 8 to 5.",  "reg": "north-coast",  "seen": "Sep 2026"
+  ],  "d": "RV automotive repair and preventative maintenance, plumbing, toilet repair, tire inspection and replacement, and winterizing. ASE-certified technicians. Monday to Saturday 8 to 5.",  "reg": "north-coast",  "seen": "Sep 2026",  "id": "biz-27b5953218"
  },
  {  "n": "Jefferson's Overland and RV Services",  "base": "yreka",  "c": "Yreka and the I-5 corridor",  "region": "Siskiyou County",  "p": "530-598-3078",  "u": "https://overlandandrv.com/contact-us",  "t": "center",  "e": false,  "areas": [
    "yreka"
@@ -60,7 +60,7 @@ window.RV_LISTINGS_CA = [
    "Mobile for travellers",
    "Appliances",
    "Body repair"
-  ],  "d": "Locally owned RV repair shop off I-5. Appliance repair, electrical diagnostics, body repair, plumbing, structural repairs and interior remodeling. Also offers mobile repairs for travellers broken down. Monday to Friday 9 to 5, Saturday by appointment.",  "reg": "shasta-i5",  "seen": "Sep 2026"
+  ],  "d": "Locally owned RV repair shop off I-5. Appliance repair, electrical diagnostics, body repair, plumbing, structural repairs and interior remodeling. Also offers mobile repairs for travellers broken down. Monday to Friday 9 to 5, Saturday by appointment.",  "reg": "shasta-i5",  "seen": "Sep 2026",  "id": "biz-21d71955e3"
  },
  {  "n": "TowTally Camping",  "base": "redding",  "c": "Redding",  "region": "Shasta County",  "p": "530-241-7848",  "u": "https://www.towtallycamping.com/service-repair-rv/",  "t": "center",  "e": false,  "areas": [
    "redding"
@@ -68,7 +68,7 @@ window.RV_LISTINGS_CA = [
    "Shop only",
    "Trailers and motorhomes",
    "Propane"
-  ],  "d": "Repairs, installs and maintenance on travel trailers, fifth wheels, truck campers, pop-ups and Class A, B and C motorhomes. Propane, electrical and wiring, plumbing, leak detection, winterizing, air conditioning, furnace, water heaters, refrigerators, roofs, trailer brakes, wheel bearings, awnings and slide-outs. Work is done on their lot.",  "reg": "shasta-i5",  "seen": "Sep 2026"
+  ],  "d": "Repairs, installs and maintenance on travel trailers, fifth wheels, truck campers, pop-ups and Class A, B and C motorhomes. Propane, electrical and wiring, plumbing, leak detection, winterizing, air conditioning, furnace, water heaters, refrigerators, roofs, trailer brakes, wheel bearings, awnings and slide-outs. Work is done on their lot.",  "reg": "shasta-i5",  "seen": "Sep 2026",  "id": "biz-70c0c12169"
  },
  {  "n": "All Wheel Auto, Truck & RV Repair",  "base": "redding",  "c": "Redding",  "region": "Shasta County",  "p": "530-241-1010",  "u": "https://allwheelinc.com/MotorhomeRV.html",  "t": "center",  "e": false,  "areas": [
    "redding"
@@ -76,14 +76,14 @@ window.RV_LISTINGS_CA = [
    "Chassis work",
    "Generators",
    "TPMS"
-  ],  "d": "Motorhome and RV services including generator service, wheel alignment, brakes and suspension, gas and diesel oil changes, fluid service, roof repair, tires and TPMS, Workhorse warranty and recalls, and pre-trip and pre-purchase safety inspections. Monday to Friday 7:30 to 5:30.",  "reg": "shasta-i5",  "seen": "Sep 2026"
+  ],  "d": "Motorhome and RV services including generator service, wheel alignment, brakes and suspension, gas and diesel oil changes, fluid service, roof repair, tires and TPMS, Workhorse warranty and recalls, and pre-trip and pre-purchase safety inspections. Monday to Friday 7:30 to 5:30.",  "reg": "shasta-i5",  "seen": "Sep 2026",  "id": "biz-327f0958eb"
  },
  {  "n": "Andrew's Automotive Repair",  "base": "redding",  "c": "Redding",  "region": "Shasta County",  "p": "530-768-1047",  "u": "https://www.andrewsautoredding.com/services/rv-service",  "t": "center",  "e": false,  "areas": [
    "redding"
   ],  "g": [
    "Chassis work",
    "Inspections"
-  ],  "d": "RV pre-trip inspection, preventative maintenance, oil and filter change, suspension and steering repair, and electrical service and repair.",  "reg": "shasta-i5",  "seen": "Sep 2026"
+  ],  "d": "RV pre-trip inspection, preventative maintenance, oil and filter change, suspension and steering repair, and electrical service and repair.",  "reg": "shasta-i5",  "seen": "Sep 2026",  "id": "biz-2705e215f8"
  },
  {  "n": "MR RV Mobile Repairs",  "base": "chico",  "c": "Chico and the upper Sacramento Valley",  "region": "Butte County",  "p": "530-678-6778",  "u": "https://mrrvrepairs.com/",  "t": "mobile",  "e": false,  "areas": [
    "chico",
@@ -96,7 +96,7 @@ window.RV_LISTINGS_CA = [
    "Mobile only",
    "Forest River authorized",
    "Keystone authorized"
-  ],  "d": "Mobile RV and trailer repairs, and an authorized mobile repair service for Forest River and Keystone, handling dealer recalls and most warranty companies. Do not work on bearings, brakes, chassis, engines or fiberglass. Monday to Friday 8:30 to 5.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Mobile RV and trailer repairs, and an authorized mobile repair service for Forest River and Keystone, handling dealer recalls and most warranty companies. Do not work on bearings, brakes, chassis, engines or fiberglass. Monday to Friday 8:30 to 5.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-e35901a115"
  },
  {  "n": "Ron's R.V. Service",  "base": "chico",  "c": "Chico",  "region": "Butte County",  "p": "530-345-3007",  "u": "https://ronsrvservice.com/",  "t": "center",  "e": false,  "areas": [
    "chico"
@@ -104,7 +104,7 @@ window.RV_LISTINGS_CA = [
    "Roof air conditioning",
    "Warranty facility",
    "Collision repair"
-  ],  "d": "Roof air conditioning service and sales, appliance repair as an authorized warranty facility, awnings, extended warranty work, collision repair and structural maintenance on metal siding, rubber roofing, and satellite installation. Monday to Thursday 8 to 5, Friday 8 to 3.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Roof air conditioning service and sales, appliance repair as an authorized warranty facility, awnings, extended warranty work, collision repair and structural maintenance on metal siding, rubber roofing, and satellite installation. Monday to Thursday 8 to 5, Friday 8 to 3.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-c620bb4144"
  },
  {  "n": "Chico Truck & RV",  "base": "chico",  "c": "Chico and the northern Sacramento Valley",  "region": "Butte County",  "p": "530-891-9225",  "u": "https://www.chicotruckandrv.com/service-and-repair/",  "t": "center",  "e": false,  "areas": [
    "chico",
@@ -121,7 +121,7 @@ window.RV_LISTINGS_CA = [
    "Chassis and coach",
    "Inspections",
    "Solar"
-  ],  "d": "RV repair and service including 150-point pre-purchase inspections, roofing, electrical and solar, plumbing, and chassis work on engine, transmission, brakes and suspension. Monday to Friday 8 to 5:30.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "RV repair and service including 150-point pre-purchase inspections, roofing, electrical and solar, plumbing, and chassis work on engine, transmission, brakes and suspension. Monday to Friday 8 to 5:30.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-85a732655b"
  },
  {  "n": "Corey's RV Repair",  "base": "ukiah",  "c": "Ukiah and Mendocino and Lake counties",  "region": "Mendocino County",  "p": "707-621-2654",  "u": "https://www.coreysrv.com/",  "t": "center",  "e": false,  "areas": [
    "ukiah",
@@ -131,7 +131,7 @@ window.RV_LISTINGS_CA = [
    "Mobile in two counties",
    "Rebuilds",
    "Parts"
-  ],  "d": "Inspection and preventative maintenance for coaches, travel trailers, fifth wheels and trailer chassis. Complete repair and replacement of slide-outs, appliances, roof, chassis, awnings, and ground-up rebuilds. RV parts. Mobile service offered for Lake and Mendocino counties. Monday to Friday 9 to 5.",  "reg": "north-coast",  "seen": "Sep 2026"
+  ],  "d": "Inspection and preventative maintenance for coaches, travel trailers, fifth wheels and trailer chassis. Complete repair and replacement of slide-outs, appliances, roof, chassis, awnings, and ground-up rebuilds. RV parts. Mobile service offered for Lake and Mendocino counties. Monday to Friday 9 to 5.",  "reg": "north-coast",  "seen": "Sep 2026",  "id": "biz-e2306de69d"
  },
  {  "n": "Redwood Empire RVs",  "base": "ukiah",  "c": "Ukiah and inland Mendocino County",  "region": "Mendocino County",  "p": "707-462-8222",  "u": "https://www.rvukiahca.com/",  "t": "center",  "e": false,  "areas": [
    "ukiah",
@@ -142,7 +142,7 @@ window.RV_LISTINGS_CA = [
   ],  "g": [
    "Dealer with service",
    "Under-hood work"
-  ],  "d": "RV dealer offering service and maintenance including inspections, tune-ups, electrical, plumbing and appliance systems, and repairs to roof, siding and under-hood. Monday to Saturday 9 to 5:30.",  "reg": "north-coast",  "seen": "Sep 2026"
+  ],  "d": "RV dealer offering service and maintenance including inspections, tune-ups, electrical, plumbing and appliance systems, and repairs to roof, siding and under-hood. Monday to Saturday 9 to 5:30.",  "reg": "north-coast",  "seen": "Sep 2026",  "id": "biz-0baac63a41"
  },
  {  "n": "Ocean View RV",  "base": "fort bragg",  "c": "Fort Bragg and the Mendocino coast",  "region": "Mendocino County",  "p": "707-964-2202",  "u": "https://www.ocean-view-rv.com/",  "t": "center",  "e": false,  "areas": [
    "fort bragg"
@@ -150,7 +150,7 @@ window.RV_LISTINGS_CA = [
    "Trailers",
    "Service calls",
    "Tires"
-  ],  "d": "Trailer service and repair on travel trailers, motorhomes, cab-over campers, boat and horse trailers. General trailer repair, custom modifications and routine maintenance. Offers service calls for RVs that cannot come in. Vehicle accessories and tires.",  "reg": "north-coast",  "seen": "Sep 2026"
+  ],  "d": "Trailer service and repair on travel trailers, motorhomes, cab-over campers, boat and horse trailers. General trailer repair, custom modifications and routine maintenance. Offers service calls for RVs that cannot come in. Vehicle accessories and tires.",  "reg": "north-coast",  "seen": "Sep 2026",  "id": "biz-ebe746ce08"
  },
  {  "n": "RV Repair Connection",  "base": "santa rosa",  "c": "Santa Rosa and Sonoma County",  "region": "Sonoma County",  "p": "707-495-2693",  "u": "https://rvrepairconnection.com/",  "t": "mobile",  "e": false,  "areas": [
    "santa rosa"
@@ -158,7 +158,7 @@ window.RV_LISTINGS_CA = [
    "RVIA certified",
    "Mobile only",
    "LP systems"
-  ],  "d": "RVIA-certified mobile RV maintenance and repair: installations, appliances, heating and air conditioning, electrical, slide-outs and leveling jacks, audio and video, plumbing, LP systems, roofs, interiors and exteriors including siding, windows, doors and awnings. Excludes engine and tire work.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "RVIA-certified mobile RV maintenance and repair: installations, appliances, heating and air conditioning, electrical, slide-outs and leveling jacks, audio and video, plumbing, LP systems, roofs, interiors and exteriors including siding, windows, doors and awnings. Excludes engine and tire work.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-bd6046cd34"
  },
  {  "n": "FIN Coachworks",  "base": "petaluma",  "c": "Petaluma, Santa Rosa and Marin",  "region": "Sonoma County",  "p": "707-789-6370",  "u": "https://www.fincoachworks.com/",  "t": "center",  "e": false,  "areas": [
    "petaluma",
@@ -167,7 +167,7 @@ window.RV_LISTINGS_CA = [
    "Interior and exterior",
    "Propane",
    "Upholstery"
-  ],  "d": "Family-owned RV interior and exterior repair: roof and seam repair, awnings, satellite, fresh and waste water, propane connections and sensors, flooring, cabinet and trim work, furniture and upholstery, and inspection. Class A, B and C.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Family-owned RV interior and exterior repair: roof and seam repair, awnings, satellite, fresh and waste water, propane connections and sensors, flooring, cabinet and trim work, furniture and upholstery, and inspection. Class A, B and C.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-1aeed39b2b"
  },
  {  "n": "West Coast RV Repair",  "base": "sonoma",  "c": "Sonoma, Marin, Lake and Mendocino counties",  "region": "Sonoma County",  "p": "707-526-9278",  "u": "https://www.westcoastrvrepair.com/services.html",  "t": "mobile",  "e": false,  "areas": [
    "sonoma",
@@ -176,14 +176,14 @@ window.RV_LISTINGS_CA = [
    "Mobile only",
    "Sealtech leak testing",
    "Insurance work"
-  ],  "d": "Mobile service covering appliance repair and replacement including refrigerators, furnaces, water heaters, air conditioning and heat pumps, roof and seal repair and coating, Sealtech pressure leak testing, plumbing, satellite systems, flooring, insurance and collision work, jack repair, slide-out repair excluding in-wall and cable systems, Onan generator installation, and 12 and 120 volt electrical.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Mobile service covering appliance repair and replacement including refrigerators, furnaces, water heaters, air conditioning and heat pumps, roof and seal repair and coating, Sealtech pressure leak testing, plumbing, satellite systems, flooring, insurance and collision work, jack repair, slide-out repair excluding in-wall and cable systems, Onan generator installation, and 12 and 120 volt electrical.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-5258417f19"
  },
  {  "n": "Jared's Mobile RV Services",  "base": "santa rosa",  "c": "Santa Rosa",  "region": "Sonoma County",  "p": "707-303-0512",  "u": "https://jaredsmobilerv.com/",  "t": "mobile",  "e": false,  "areas": [
    "santa rosa"
   ],  "g": [
    "Mobile only",
    "By appointment"
-  ],  "d": "Mobile RV service by appointment, describing themselves as a factory trained and certified technician. Their site publishes little beyond the phone number and the city.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Mobile RV service by appointment, describing themselves as a factory trained and certified technician. Their site publishes little beyond the phone number and the city.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-34056b0870"
  },
  {  "n": "Dan Shavlik's RV Service",  "base": "napa",  "c": "Napa",  "region": "Napa County",  "p": "707-265-6769",  "u": "https://dansrvrepair.com/",  "t": "center",  "e": false,  "areas": [
    "napa"
@@ -191,7 +191,7 @@ window.RV_LISTINGS_CA = [
    "Towing systems",
    "BAR registered",
    "Since 1999"
-  ],  "d": "RV repairs, maintenance and upgrades: towing systems, hitch installation, brake controller wiring, electrical appliances, satellite tune-ups, suspension, roofing, fuel tank plumbing, collision and leak repair, and axles. BAR registered and in business since 1999. Monday to Friday 8:30 to 5:30.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "RV repairs, maintenance and upgrades: towing systems, hitch installation, brake controller wiring, electrical appliances, satellite tune-ups, suspension, roofing, fuel tank plumbing, collision and leak repair, and axles. BAR registered and in business since 1999. Monday to Friday 8:30 to 5:30.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-d41476f9fc"
  },
  {  "n": "RV & Yacht Repair",  "base": "napa",  "c": "Napa Valley",  "region": "Napa County",  "p": "707-356-9623",  "u": "https://calirvrepair.com/napa-valley/",  "t": "mobile",  "e": false,  "areas": [
    "napa"
@@ -199,7 +199,7 @@ window.RV_LISTINGS_CA = [
    "Mobile only",
    "Seven days",
    "Pre-purchase inspections"
-  ],  "d": "On-site repair and maintenance: air conditioning, diagnostics, annual roof resealing, 12 and 120 volt electrical, solar and inverters, plumbing, slides, roofing and awnings, leveling, axles and bearings, gas absorption refrigeration, furnace, cabinetry, and pre-purchase inspections. Open seven days 7 to 7.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "On-site repair and maintenance: air conditioning, diagnostics, annual roof resealing, 12 and 120 volt electrical, solar and inverters, plumbing, slides, roofing and awnings, leveling, axles and bearings, gas absorption refrigeration, furnace, cabinetry, and pre-purchase inspections. Open seven days 7 to 7.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-0ed78797c9"
  },
  {  "n": "Norcal Mobile RV Services",  "base": "fairfield",  "c": "Fairfield, Sacramento and the Bay Area edge",  "region": "Solano County",  "p": "707-207-9600",  "u": "https://norcalmobilervservices.com/",  "t": "mobile",  "e": false,  "areas": [
    "fairfield",
@@ -210,7 +210,7 @@ window.RV_LISTINGS_CA = [
   ],  "g": [
    "Mobile only",
    "Same day usually"
-  ],  "d": "Full-service mobile RV maintenance and repair for all makes and models: electrical, plumbing and appliance repairs. Comes to your home, storage yard or campsite, usually the same day.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Full-service mobile RV maintenance and repair for all makes and models: electrical, plumbing and appliance repairs. Comes to your home, storage yard or campsite, usually the same day.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-b01d3a63ee"
  },
  {  "n": "Along for the Ride RV Repair",  "base": "vacaville",  "c": "Vacaville",  "region": "Solano County",  "p": "707-384-3608",  "u": "https://www.alongfortheridervrepairs.com/",  "t": "mobile",  "e": false,  "areas": [
    "vacaville"
@@ -218,7 +218,7 @@ window.RV_LISTINGS_CA = [
    "NRVIA inspector",
    "RVTAA certified",
    "Mobile only"
-  ],  "d": "NRVIA-certified inspector and RVTAA-certified advanced RV technician. RV repairs, appliance repair, water heater and furnace work, and remodels and upgrades. Offers NRVIA pre-purchase inspections with a written report.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "NRVIA-certified inspector and RVTAA-certified advanced RV technician. RV repairs, appliance repair, water heater and furnace work, and remodels and upgrades. Offers NRVIA pre-purchase inspections with a written report.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-fc59c9038a"
  },
  {  "n": "Unplug RV",  "base": "lincoln",  "c": "Sacramento and south Placer",  "region": "Placer County",  "p": "916-836-8602",  "u": "https://unplugrv.com/",  "t": "mobile",  "e": false,  "areas": [
    "lincoln",
@@ -228,7 +228,7 @@ window.RV_LISTINGS_CA = [
    "Mobile and shop",
    "Solar",
    "Chassis work"
-  ],  "d": "Mobile RV repairs plus a shop: roof repair and replacement, appliances, slide-outs, awnings, plumbing, electrical, mechanical, generator, and chassis, suspension and brake work. Maintenance, inspections and upgrades including solar, inverters and air conditioning.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Mobile RV repairs plus a shop: roof repair and replacement, appliances, slide-outs, awnings, plumbing, electrical, mechanical, generator, and chassis, suspension and brake work. Maintenance, inspections and upgrades including solar, inverters and air conditioning.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-3236b1646e"
  },
  {  "n": "Ryan's Mobile RV",  "base": "west sacramento",  "c": "Sacramento",  "region": "Yolo County",  "p": "916-538-5568",  "u": "https://ryansmobilerv.com/",  "t": "mobile",  "e": false,  "areas": [
    "west sacramento",
@@ -237,7 +237,7 @@ window.RV_LISTINGS_CA = [
    "Mobile only",
    "Seven days",
    "Pre-purchase inspections"
-  ],  "d": "Mobile RV repair and maintenance: air conditioning, diagnostics, annual roof resealing and UV treatment, 12 and 115 volt electrical diagnosis and repair, solar and inverters, black, gray and fresh water plumbing, slides, roofing and awnings, leveling, axles and bearings, gas absorption refrigeration, furnace, cabinetry, and pre-purchase inspections. Open seven days 7 to 7.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Mobile RV repair and maintenance: air conditioning, diagnostics, annual roof resealing and UV treatment, 12 and 115 volt electrical diagnosis and repair, solar and inverters, black, gray and fresh water plumbing, slides, roofing and awnings, leveling, axles and bearings, gas absorption refrigeration, furnace, cabinetry, and pre-purchase inspections. Open seven days 7 to 7.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-37b861cb42"
  },
  {  "n": "McColloch's RV Repair",  "base": "sacramento",  "c": "Sacramento, Rocklin and Woodland",  "region": "Sacramento County",  "p": "916-929-3510",  "u": "https://sacramentotrailerrepair.com/rv-repair-rocklin-ca/",  "t": "center",  "e": false,  "areas": [
    "sacramento",
@@ -247,7 +247,7 @@ window.RV_LISTINGS_CA = [
    "30 plus years",
    "Mobile often available",
    "Wheel bearings"
-  ],  "d": "Thirty years and more in RV repair: engine diagnostics, electrical repairs, appliance servicing, roof repairs, de-winterizing, plumbing, hitch installation, wheel bearing repacks, air conditioning repair and replacement, roof resealing, and slide-out and awning repair. Mobile service is often offered. Most makes and models of fifth wheels and travel trailers.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Thirty years and more in RV repair: engine diagnostics, electrical repairs, appliance servicing, roof repairs, de-winterizing, plumbing, hitch installation, wheel bearing repacks, air conditioning repair and replacement, roof resealing, and slide-out and awning repair. Mobile service is often offered. Most makes and models of fifth wheels and travel trailers.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-a649672278"
  },
  {  "n": "Rehorn RV Collision Center",  "base": "sacramento",  "c": "Sacramento",  "region": "Sacramento County",  "p": "916-925-1000",  "u": "https://www.rehornrv.com/contact",  "t": "center",  "e": false,  "areas": [
    "sacramento"
@@ -255,7 +255,7 @@ window.RV_LISTINGS_CA = [
    "Collision specialist",
    "Insurance network",
    "Adventure vans"
-  ],  "d": "RV and motorhome repair, travel trailers, fifth wheels and adventure vans, with collision repair, service and maintenance and parts. In the direct repair network for Nationwide, Progressive and National General.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "RV and motorhome repair, travel trailers, fifth wheels and adventure vans, with collision repair, service and maintenance and parts. In the direct repair network for Nationwide, Progressive and National General.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-9eda40db23"
  },
  {  "n": "Sacramento Motorhome Service Center",  "base": "sacramento",  "c": "Sacramento",  "region": "Sacramento County",  "p": "916-286-2075",  "u": "https://www.californiatruckcenters.com/maintenance-and-repair-your-motorhome--sacramento-motorhomes",  "t": "center",  "e": false,  "areas": [
    "sacramento"
@@ -263,13 +263,13 @@ window.RV_LISTINGS_CA = [
    "Chassis specialist",
    "Six bay shop",
    "OEM dealer"
-  ],  "d": "Motorhome and coach maintenance and repair, with OEM dealer status for Freightliner Custom Chassis, Detroit, Cummins and Cat. Six-bay motorhome shop. Monday to Friday 7 to 3:30.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Motorhome and coach maintenance and repair, with OEM dealer status for Freightliner Custom Chassis, Detroit, Cummins and Cat. Six-bay motorhome shop. Monday to Friday 7 to 3:30.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-77193b20cf"
  },
  {  "n": "RV Lad",  "base": "wilton",  "c": "Wilton",  "region": "Sacramento County",  "p": "530-783-4937",  "u": "https://www.rvlad.com/",  "t": "mobile",  "e": false,  "areas": [
    "wilton"
   ],  "g": [
    "Mobile only"
-  ],  "d": "On-site mobile RV repair. Their site publishes the phone number and the phrase onsite mobile RV repair, and nothing further.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "On-site mobile RV repair. Their site publishes the phone number and the phrase onsite mobile RV repair, and nothing further.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-ca9cd78407"
  },
  {  "n": "The RV Academy",  "base": "roseville",  "c": "Roseville and greater Sacramento",  "region": "Placer County",  "p": "916-714-3765",  "u": "https://thervacademy.com/",  "t": "mobile",  "e": false,  "areas": [
    "roseville"
@@ -277,7 +277,7 @@ window.RV_LISTINGS_CA = [
    "Mobile only",
    "Photo inspection report",
    "Training"
-  ],  "d": "Mobile RV repair and instructional service working on Dometic, Suburban, Coleman-Airxcel, Thetford, Norcold, Lippert and Aquahot equipment. Electrical, appliances, leveling jacks, slides and plumbing. Inspections with a photo report, windshield chip and crack repair, and driving and safety training.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Mobile RV repair and instructional service working on Dometic, Suburban, Coleman-Airxcel, Thetford, Norcold, Lippert and Aquahot equipment. Electrical, appliances, leveling jacks, slides and plumbing. Inspections with a photo report, windshield chip and crack repair, and driving and safety training.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-e13180a136"
  },
  {  "n": "American RV Service Center",  "base": "rocklin",  "c": "Rocklin, Roseville and greater Sacramento",  "region": "Placer County",  "p": "916-543-0220",  "u": "https://www.americanrvservicecenter.com/",  "t": "center",  "e": false,  "areas": [
    "rocklin",
@@ -286,7 +286,7 @@ window.RV_LISTINGS_CA = [
    "AAA repair facility",
    "RVDA certified",
    "Collision"
-  ],  "d": "Complete RV repairs and collision services, RV appliances and RV plumbing. authorized AAA repair facility with Onan, Dometic, Norcold and RVDA-certified technicians.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Complete RV repairs and collision services, RV appliances and RV plumbing. authorized AAA repair facility with Onan, Dometic, Norcold and RVDA-certified technicians.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-ed8ef9fa70"
  },
  {  "n": "Blue Mountain Mobile RV Service and Repair",  "base": "placerville",  "c": "Placerville, El Dorado and Amador counties",  "region": "El Dorado County",  "p": "530-748-8337",  "u": "https://www.bluemountainrvrepair.com/",  "t": "mobile",  "e": false,  "areas": [
    "placerville",
@@ -295,7 +295,7 @@ window.RV_LISTINGS_CA = [
    "RVIA certified",
    "Mobile only",
    "Warranty work"
-  ],  "d": "Dealer-trained RVIA technician, mobile to your site, servicing every RV system except automotive and chassis: electrical including 12 and 120 volt, inverter, converter, transfer switches, generators and solar, electronics, appliances, plumbing, HVAC, roofing, awnings, slide toppers and interiors. Accepts insurance and extended warranty work. Dealer representative for Dometic, Norcold, Suburban, Thetford, Lippert and Coleman.",  "reg": "valley-north-bay",  "seen": "Sep 2026"
+  ],  "d": "Dealer-trained RVIA technician, mobile to your site, servicing every RV system except automotive and chassis: electrical including 12 and 120 volt, inverter, converter, transfer switches, generators and solar, electronics, appliances, plumbing, HVAC, roofing, awnings, slide toppers and interiors. Accepts insurance and extended warranty work. Dealer representative for Dometic, Norcold, Suburban, Thetford, Lippert and Coleman.",  "reg": "valley-north-bay",  "seen": "Sep 2026",  "id": "biz-dcfe318ecb"
  },
  {  "n": "On-Site Mobile RV Repair",  "c": "Stockton and San Joaquin County",  "p": "(209) 901-7667",  "u": "https://www.on-site-rv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Veteran-owned mobile RV repair business based in Stockton that comes to the RV at a driveway, storage lot, campground, marina, or roadside. It works only on the house side of the coach, covering generators, air conditioners, appliances, electrical, plumbing, propane, slide-outs, leveling jacks, awnings, and roof resealing. Owner Rob Leal is a certified Lippert landing gear and slide-out technician and offers same-day appointments.",  "g": [
    "mobile RV repair",
@@ -317,7 +317,7 @@ window.RV_LISTINGS_CA = [
    "brentwood",
    "discovery bay",
    "livermore"
-  ],  "region": "San Joaquin Valley",  "spec": "Mobile only, no shop; house-side RV systems only, no engines, drivetrain, or chassis",  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "region": "San Joaquin Valley",  "spec": "Mobile only, no shop; house-side RV systems only, no engines, drivetrain, or chassis",  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-5a4b73e7ec"
  },
  {  "n": "California RV Specialists",  "c": "Lodi and San Joaquin County",  "p": "209-263-7040",  "u": "https://calrvspecialists.com/",  "t": "center",  "e": false,  "r": false,  "d": "Independent RV repair facility in Lodi that has served Northern California since 2003 and repairs RVs rather than selling them. It handles general repair, preventive maintenance, diagnostics, inspections, roof repair and replacement, suspension and brake work, slide-outs, appliances, electrical and solar, and insurance or warranty repairs. The shop states it does not offer mobile service and does not do engine, transmission, or chassis repairs.",  "g": [
    "independent RV repair",
@@ -347,7 +347,7 @@ window.RV_LISTINGS_CA = [
    "roseville",
    "folsom",
    "auburn"
-  ],  "region": "Northern California",  "spec": "Shop only, no mobile; no engine, transmission, or chassis repairs",  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "region": "Northern California",  "spec": "Shop only, no mobile; no engine, transmission, or chassis repairs",  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-cadbb1a4ad"
  },
  {  "n": "Geweke's Lodi RV Collision Center",  "c": "Lodi and San Joaquin County",  "p": "(209) 368-0561",  "u": "https://www.lodirvcollision.com/",  "t": "center",  "e": false,  "r": true,  "d": "RV collision and service shop in Lodi that has served the San Joaquin region for over 35 years, working on motorhomes, fifth wheels, travel trailers, toy haulers, and trailers. It performs RV body and collision repair, roof and exterior work, interior comfort systems, electrical, plumbing, and tank service, and installs upgrades such as solar and satellite. The shop also advertises 24/7 light towing and handles insurance and extended warranty claims.",  "g": [
    "RV collision repair",
@@ -358,7 +358,7 @@ window.RV_LISTINGS_CA = [
    "towing",
    "insurance claims",
    "warranty support"
-  ],  "base": "lodi",  "areas": [],  "region": "San Joaquin region",  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "base": "lodi",  "areas": [],  "region": "San Joaquin region",  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-92826ec145"
  },
  {  "n": "Tracy Mobile RV Service",  "c": "Tracy and San Joaquin County",  "p": "(510) 812-1420",  "u": "https://www.tracymobilervservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile RV repair business based in Tracy that brings maintenance and repair to the RV's location. It specializes in RV-specific electrical repairs, air conditioning service, alignment, flooring, and general repairs for RVs and trailers. The site states that the team handles emergency repairs alongside routine maintenance.",  "g": [
    "mobile RV repair",
@@ -369,7 +369,7 @@ window.RV_LISTINGS_CA = [
    "emergency repairs"
   ],  "base": "tracy",  "areas": [
    "tracy"
-  ],  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-da034afb91"
  },
  {  "n": "Roger's Camping Trailers Inc.",  "c": "Tracy and San Joaquin County",  "p": "(510) 657-5218",  "u": "https://www.rogerscampingtrailers.com/",  "t": "center",  "e": false,  "r": false,  "d": "Family-run RV and trailer repair shop in Tracy that has been in business since 1965. It provides roof maintenance and repair, plumbing repairs, trailer undercarriage service for brakes, springs, wheel bearings, and axles, and appliance repair and replacement. The shop also sells RVs and lists customers across the Central Valley and nearby Bay Area cities.",  "g": [
    "RV repair",
@@ -389,7 +389,7 @@ window.RV_LISTINGS_CA = [
    "modesto",
    "tracy",
    "stockton"
-  ],  "region": "Central Valley",  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "region": "Central Valley",  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-abe38a2817"
  },
  {  "n": "Toscano RV",  "c": "Los Banos and Merced County",  "p": "(209) 826-2488",  "u": "https://www.toscanorv.com/we-repair-your-rv-motorhome-or-trailer--service",  "t": "center",  "e": false,  "r": false,  "d": "RV dealership and service department in Los Banos that has been in business since 1965, with a repair shop serving Class A, B, and C motorhomes, fifth wheels, toy haulers, travel trailers, tent trailers, folding campers, and truck campers. Its factory-trained technicians specialize in Airstream, Redwood RV, Eclipse, Forest River, KZ RV, and Lance and perform warranty and recall work. The site says it serves the surrounding Central Valley and Bay Area and that customers bring their RV to the dealership.",  "g": [
    "RV service department",
@@ -398,7 +398,7 @@ window.RV_LISTINGS_CA = [
    "travel trailers",
    "warranty work",
    "Airstream"
-  ],  "base": "los banos",  "areas": [],  "region": "Central Valley and the Bay Area",  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "base": "los banos",  "areas": [],  "region": "Central Valley and the Bay Area",  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-01d5fad9b0"
  },
  {  "n": "Century Club RV and Solar",  "c": "Bakersfield",  "p": "(661) 412-2277",  "u": "https://www.centuryclubrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile-only RV repair and renovation business based out of Bakersfield, CA. They handle anything from small fixes to full renovations, custom carpentry, flooring replacement, roof and slide leak inspections, winterization, and off-grid solar systems. They state they come to you as a mobile service company, so there is no shop to drive to.",  "g": [
    "mobile service",
@@ -406,7 +406,7 @@ window.RV_LISTINGS_CA = [
    "renovations",
    "solar",
    "boondocking"
-  ],  "base": "bakersfield",  "areas": [],  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "base": "bakersfield",  "areas": [],  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-3ec46b1307"
  },
  {  "n": "Bakersfield RV Center, Inc.",  "c": "Bakersfield",  "p": "661-480-1900",  "u": "https://www.bakersfieldrvcenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV-only repair and collision shop in East Bakersfield with more than 30 years in business. They run an 8500 square foot service center for motorhome and travel trailer collision repair, fiberglass and metal body work, paint and restoration, electrical, plumbing, appliances, generators and roof sealants. Customers bring their RV to the shop for service and free estimates, and they also welcome extended service contracts.",  "g": [
    "RV collision repair",
@@ -414,7 +414,7 @@ window.RV_LISTINGS_CA = [
    "RV paint",
    "RV appliances",
    "shop"
-  ],  "base": "bakersfield",  "areas": [],  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "base": "bakersfield",  "areas": [],  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-55db7a0371"
  },
  {  "n": "Rosedale RV",  "c": "Bakersfield",  "p": "661-588-0277",  "u": "https://www.rosedalerv.net/",  "t": "both",  "e": false,  "r": false,  "d": "Bakersfield RV service center and parts store that also offers mobile service, established in 1982 as Advanced RV Mobile. They do complete RV repairs plus collision repair, hitches, holding tanks, A/C, refrigerators, furnaces, awnings, generators, water heaters, plumbing, electrical diagnostics and restorations. Customers can bring the RV to the shop or use their mobile and on-site service, and they accept insurance and extended warranties.",  "g": [
    "mobile service",
@@ -422,7 +422,7 @@ window.RV_LISTINGS_CA = [
    "parts",
    "collision repair",
    "appliances"
-  ],  "base": "bakersfield",  "areas": [],  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "base": "bakersfield",  "areas": [],  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-246e21b2c4"
  },
  {  "n": "Compass RV Fresno",  "c": "Fresno and the Central Valley",  "p": "(559)614-6545",  "u": "https://compassrvfresno.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Locally owned mobile RV repair service working across the Central Valley since 2023. They come to your location and work on Lippert leveling, slide-out and awning systems, Dometic toilets, refrigerators, awnings, air conditioners and water heaters, and Norcold refrigerators. You book by phone or email and they provide quotes on request.",  "g": [
    "mobile service",
@@ -430,7 +430,7 @@ window.RV_LISTINGS_CA = [
    "Dometic",
    "Norcold",
    "slide-outs"
-  ],  "base": "fresno",  "areas": [],  "region": "Central Valley",  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "base": "fresno",  "areas": [],  "region": "Central Valley",  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-8a4d080b22"
  },
  {  "n": "CTS RV Repair",  "c": "Fresno, Clovis, Sanger and Fowler",  "p": "(559) 246-5125",  "u": "https://ctsrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Fresno RV repair shop with 30 years of experience serving the local RV community, focused on the inside systems of motorhomes and trailers. They handle appliances, air conditioning, plumbing, refrigeration, awnings, roofing, wheels and brakes, plus RV water heaters and solar panel installation, and they stock and source parts. They are a shop you bring the RV to and they state they perform any RV repair except engine service.",  "g": [
    "shop",
@@ -447,7 +447,7 @@ window.RV_LISTINGS_CA = [
    "fresno",
    "coarsegold",
    "fowler"
-  ],  "spec": "Shop only, no mobile; no engine service",  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "spec": "Shop only, no mobile; no engine service",  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-2174c295e2"
  },
  {  "n": "Mikes RV Center",  "c": "Madera and surrounding areas",  "p": "559-822-4860",  "u": "https://mikesrvcenter.net/",  "t": "both",  "e": false,  "r": true,  "d": "Locally owned RV repair shop in Madera, in business since 1995, that works on RV repairs at the shop or comes to you. They service electrical, plumbing, appliances, air conditioning and heating, brakes, suspension and steering, lighting, generators, slide-outs, roofs, windows, doors and water heaters, and they stock RV parts and accessories. They also state they offer mobile RV repair and 24/7 roadside assistance for breakdowns on the road or repairs at your campsite.",  "g": [
    "shop",
@@ -457,7 +457,7 @@ window.RV_LISTINGS_CA = [
    "appliances"
   ],  "base": "madera",  "areas": [
    "madera"
-  ],  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-96c23c87c6"
  },
  {  "n": "RV Express",  "c": "Visalia and surrounding areas",  "p": "(559) 651-8080",  "u": "https://rvexpressca.com/",  "t": "center",  "e": false,  "r": false,  "d": "Family-owned RV repair and service shop in Visalia that has served the area for over 35 years. They repair motorhomes, travel trailers, 5th wheels and toy haulers, handling collision repairs, roof repairs, appliance repairs, and accessory or hitch installation, and they also sell parts and offer RV storage. Customers visit their full-service shop on West Goshen Avenue.",  "g": [
    "shop",
@@ -467,7 +467,7 @@ window.RV_LISTINGS_CA = [
    "storage"
   ],  "base": "visalia",  "areas": [
    "visalia"
-  ],  "reg": "central-valley",  "seen": "Sep 2026"
+  ],  "reg": "central-valley",  "seen": "Sep 2026",  "id": "biz-b6ceb0e68e"
  },
  {  "n": "The Mobile RV Repair Company",  "c": "Paso Robles and San Luis Obispo County",  "p": "(805) 423-8242",  "u": "https://themobilervrepaircompany.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "A mobile RV repair company serving San Luis Obispo County, including Paso Robles, San Luis Obispo, and Pismo Beach. Technicians come to the customer at home, at a campground, or on the road. It handles roof inspections and repairs, appliance repairs and replacements, battery upgrades, slide out repairs, and hitch installations.",  "g": [
    "mobile service",
@@ -480,7 +480,7 @@ window.RV_LISTINGS_CA = [
    "san luis obispo",
    "pismo beach",
    "san luis obispo county"
-  ],  "region": "San Luis Obispo County",  "reg": "central-coast",  "seen": "Sep 2026"
+  ],  "region": "San Luis Obispo County",  "reg": "central-coast",  "seen": "Sep 2026",  "id": "biz-f7a63a3d88"
  },
  {  "n": "Mike's Mobile RV Repair and Service",  "c": "Arroyo Grande and San Luis Obispo County",  "p": "(805) 710-3985",  "u": "https://mobilemikesrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A family owned mobile RV repair and service business based in Arroyo Grande. It serves San Luis Obispo County and Northern Santa Barbara County and works on RVs inside and out with an RV technician and mechanic who has over 25 years of experience.",  "g": [
    "mobile service",
@@ -490,7 +490,7 @@ window.RV_LISTINGS_CA = [
   ],  "base": "arroyo grande",  "areas": [
    "san luis obispo county",
    "northern santa barbara county"
-  ],  "reg": "central-coast",  "seen": "Sep 2026"
+  ],  "reg": "central-coast",  "seen": "Sep 2026",  "id": "biz-e288c93232"
  },
  {  "n": "Freedom RV Repair",  "c": "Paso Robles and the Central Coast",  "p": "805-975-5936",  "u": "https://www.frvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair service based in Paso Robles that comes to the customer at home or at a campsite. It handles roof repairs, air conditioning, brakes, bearings, electrical, plumbing, and seals. It does not do chassis work.",  "g": [
    "mobile service",
@@ -513,7 +513,7 @@ window.RV_LISTINGS_CA = [
    "king city",
    "lockwood",
    "bradley"
-  ],  "spec": "Mobile only, no chassis work",  "reg": "central-coast",  "seen": "Sep 2026"
+  ],  "spec": "Mobile only, no chassis work",  "reg": "central-coast",  "seen": "Sep 2026",  "id": "biz-0e262cad0c"
  },
  {  "n": "RV101 Repair",  "c": "Paso Robles to Pismo Beach",  "p": "(805) 835-1584",  "u": "https://rv101repair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair unit serving San Luis Obispo County from Paso Robles to Pismo Beach. It does general repairs and maintenance including electrical, plumbing, roof leaks, water pumps, trailer brakes, and air conditioning.",  "g": [
    "mobile service",
@@ -524,7 +524,7 @@ window.RV_LISTINGS_CA = [
   ],  "base": "",  "areas": [
    "paso robles",
    "pismo beach"
-  ],  "region": "San Luis Obispo County",  "reg": "central-coast",  "seen": "Sep 2026"
+  ],  "region": "San Luis Obispo County",  "reg": "central-coast",  "seen": "Sep 2026",  "id": "biz-c23a275307"
  },
  {  "n": "Alan O'Neill RV Repairs",  "c": "Paso Robles and the Central Coast",  "p": "805 610 9394",  "u": "https://ifixrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair business working out of Paso Robles that travels to nearby towns. It handles RV repairs and installations including furnace repair and rearview camera installs.",  "g": [
    "mobile service",
@@ -540,7 +540,7 @@ window.RV_LISTINGS_CA = [
    "arroyo grande",
    "cambria",
    "cayucos"
-  ],  "reg": "central-coast",  "seen": "Sep 2026"
+  ],  "reg": "central-coast",  "seen": "Sep 2026",  "id": "biz-93234a8447"
  },
  {  "n": "Cal Coast RV LLC",  "c": "San Luis Obispo County",  "p": "805-369-9675",  "u": "https://calcoastrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "An RV repair and maintenance company serving San Luis Obispo County. It works on travel trailers, fifth wheels, Class A, B, and C motorhomes, and pop ups, doing roof reseals, appliance repair, satellite installs, and solar installs.",  "g": [
    "RV repairs",
@@ -555,7 +555,7 @@ window.RV_LISTINGS_CA = [
    "pismo beach",
    "san luis obispo",
    "cambria"
-  ],  "region": "San Luis Obispo County",  "reg": "central-coast",  "seen": "Sep 2026"
+  ],  "region": "San Luis Obispo County",  "reg": "central-coast",  "seen": "Sep 2026",  "id": "biz-48da1e9816"
  },
  {  "n": "Monterey Mobile RV Repair",  "c": "Monterey and the Monterey Bay",  "p": "831.760.1898",  "u": "https://montereymobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "A mobile RV repair service based in Pacific Grove that comes to customers in Monterey County. It offers emergency RV repairs and handles electrical, mechanical, heating, and cooling issues at a campground or roadside.",  "g": [
    "mobile service",
@@ -575,7 +575,7 @@ window.RV_LISTINGS_CA = [
    "castroville",
    "prunedale",
    "aromas"
-  ],  "region": "Monterey County",  "reg": "central-coast",  "seen": "Sep 2026"
+  ],  "region": "Monterey County",  "reg": "central-coast",  "seen": "Sep 2026",  "id": "biz-858c1be1a7"
  },
  {  "n": "Lavender Mobile RV Solutions",  "c": "Lompoc and the Santa Barbara County coast",  "p": "833-788-3244",  "u": "https://lavendermobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A fully mobile RV repair service covering Santa Barbara and Ventura Counties from Lompoc to Ventura. It repairs household systems and appliances such as air conditioning, refrigeration, furnaces, water heaters, plumbing, electrical, and slide outs. It does not perform chassis, engine, or mechanical work.",  "g": [
    "mobile service",
@@ -593,7 +593,7 @@ window.RV_LISTINGS_CA = [
    "carpinteria",
    "summerland",
    "ventura"
-  ],  "region": "Santa Barbara & Ventura Counties",  "spec": "Mobile only, no chassis, engine, or mechanical work",  "reg": "central-coast",  "seen": "Sep 2026"
+  ],  "region": "Santa Barbara & Ventura Counties",  "spec": "Mobile only, no chassis, engine, or mechanical work",  "reg": "central-coast",  "seen": "Sep 2026",  "id": "biz-f0c2a5845d"
  },
  {  "n": "Myers Mobile RV Repair",  "c": "the California Central Coast",  "p": "(805) 459-5991",  "u": "https://myersrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "A mobile RV and trailer repair business founded by Harry Myers that serves the California Central Coast. It handles diagnostics and inspections, awnings, air conditioning, furnaces, heaters, water heaters, refrigerators, leak detection, electrical work, and roof maintenance.",  "g": [
    "mobile service",
@@ -601,7 +601,7 @@ window.RV_LISTINGS_CA = [
    "RV appliances",
    "leak detection",
    "after hours"
-  ],  "base": "",  "areas": [],  "region": "California Central Coast",  "reg": "central-coast",  "seen": "Sep 2026"
+  ],  "base": "",  "areas": [],  "region": "California Central Coast",  "reg": "central-coast",  "seen": "Sep 2026",  "id": "biz-25b611d87d"
  },
  {  "n": "Gleason's Salinas RV",  "c": "Salinas and Monterey County",  "p": "831-758-1344",  "u": "https://www.salinasrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "An RV repair, parts, and custom fabrication shop in Salinas that has served Monterey County since 1986. It handles warranty repairs, body and frame repair, electrical work, generators, suspension upgrades, and trailer repairs.",  "g": [
    "RV repair shop",
@@ -612,7 +612,7 @@ window.RV_LISTINGS_CA = [
   ],  "base": "salinas",  "areas": [
    "salinas",
    "monterey county"
-  ],  "region": "Monterey County",  "reg": "central-coast",  "seen": "Sep 2026"
+  ],  "region": "Monterey County",  "reg": "central-coast",  "seen": "Sep 2026",  "id": "biz-b949c1f286"
  },
  {  "n": "RV Service Center of Santa Cruz",  "c": "Santa Cruz and the Monterey Bay",  "p": "(831) 427-0881",  "u": "https://www.rvservicerepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "An RV repair and collision shop in Santa Cruz that has served the area since the 1970s. It works on motor homes, campers, and trailers with fiberglass and aluminum body work, roof replacements, and appliance and AC repairs.",  "g": [
    "RV repair shop",
@@ -624,7 +624,7 @@ window.RV_LISTINGS_CA = [
    "santa cruz",
    "monterey",
    "monterey county"
-  ],  "region": "Santa Cruz County",  "reg": "central-coast",  "seen": "Sep 2026"
+  ],  "region": "Santa Cruz County",  "reg": "central-coast",  "seen": "Sep 2026",  "id": "biz-0530f37afd"
  },
  {  "n": "Paso RV",  "c": "Paso Robles and the Central Coast",  "p": "805-800-2990",  "u": "https://www.pasorv.com/",  "t": "center",  "e": false,  "r": false,  "d": "A full service RV repair center in Paso Robles that has served the Central Coast for more than 40 years. It provides in house repair, maintenance, upgrades, and collision services for motorhomes, travel trailers, fifth wheels, toy haulers, and pop up campers.",  "g": [
    "RV repair center",
@@ -634,7 +634,7 @@ window.RV_LISTINGS_CA = [
    "roof repair"
   ],  "base": "paso robles",  "areas": [
    "paso robles"
-  ],  "region": "California's Central Coast",  "reg": "central-coast",  "seen": "Sep 2026"
+  ],  "region": "California's Central Coast",  "reg": "central-coast",  "seen": "Sep 2026",  "id": "biz-2a805eacb1"
  },
  {  "n": "CRG Mobile RV Repair",  "c": "Coachella Valley, CA",  "p": "(951) 445-8842",  "u": "https://www.crgmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Certified mobile RV repair service that comes to you, on site, in the Coachella Valley. Based in Hemet and serving Palm Springs, Palm Desert, La Quinta, Desert Hot Springs, Indio and Rancho Mirage for well over 35 years. Work covers plumbing, heating and air, water leaks, electronics, roof repair, generators and appliances on RVs, fifth wheels, travel trailers and campers.",  "g": [
    "mobile RV repair",
@@ -661,7 +661,7 @@ window.RV_LISTINGS_CA = [
    "lake elsinore",
    "san bernardino",
    "banning"
-  ],  "region": "Coachella Valley",  "reg": "inland-empire",  "seen": "Sep 2026"
+  ],  "region": "Coachella Valley",  "reg": "inland-empire",  "seen": "Sep 2026",  "id": "biz-1dc40ac23d"
  },
  {  "n": "Avery's RV Service And Repair",  "c": "Hesperia, CA",  "p": "(760) 910-0079",  "u": "https://averyrvserviceandrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV maintenance and repair business in Hesperia, established in 2019 with technicians who have worked on RVs since 2001. Work covers electrical, roof repairs, plumbing and solar installations. They also offer mobile service that brings the work to your location.",  "g": [
    "mobile RV repair",
@@ -669,7 +669,7 @@ window.RV_LISTINGS_CA = [
    "electrical",
    "roof repair",
    "solar installation"
-  ],  "base": "hesperia",  "areas": [],  "reg": "desert-high",  "seen": "Sep 2026"
+  ],  "base": "hesperia",  "areas": [],  "reg": "desert-high",  "seen": "Sep 2026",  "id": "biz-c4d072c8f6"
  },
  {  "n": "American Mobile RV Repair",  "c": "Hesperia, CA",  "p": "(760) 261-8751",  "u": "https://www.rvrepairinhesperiaca.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV, boat and fiberglass repair business in Hesperia with certified RV technicians. Most repairs can be done mobile at your home, and they also sell RV appliances and accessories. Mobile service covers San Bernardino County, Orange County, the Inland Empire, the San Gabriel Valley, all Los Angeles County and the High Desert.",  "g": [
    "mobile RV repair",
@@ -678,14 +678,14 @@ window.RV_LISTINGS_CA = [
    "paint stripe touch-up"
   ],  "base": "hesperia",  "areas": [
    "san bernardino county"
-  ],  "region": "Orange County; Inland Empire; San Gabriel Valley; High Desert; Los Angeles County",  "reg": "desert-high",  "seen": "Sep 2026"
+  ],  "region": "Orange County; Inland Empire; San Gabriel Valley; High Desert; Los Angeles County",  "reg": "desert-high",  "seen": "Sep 2026",  "id": "biz-720f381839"
  },
  {  "n": "High Desert Mobile RV Service",  "c": "Victorville, CA",  "p": "(760) 563-6019",  "u": "https://highdesertmobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair service based in Victorville that travels to customers across the San Bernardino and High Desert area. Handles a wide range of recreational vehicle and mobile home problems. Also handles emergency motorhome repairs and travels to you for emergency roadside work on RVs.",  "g": [
    "mobile RV repair",
    "emergency RV repair"
   ],  "base": "victorville",  "areas": [
    "san bernardino"
-  ],  "region": "High Desert",  "reg": "desert-high",  "seen": "Sep 2026"
+  ],  "region": "High Desert",  "reg": "desert-high",  "seen": "Sep 2026",  "id": "biz-3c4769c3f3"
  },
  {  "n": "The Reliable RV",  "c": "Yucca Valley, CA",  "p": "760-974-7715",  "u": "https://www.thereliablerv.net/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair company in Yucca Valley that works at your home or campsite. Handles roofing (including Crazy Seal roof coating), maintenance, troubleshooting, electrical, plumbing, heating and air and awning installs. Service area lists Yucca Valley, Joshua Tree, Palm Springs, Palm Desert, La Quinta, Indio and Desert Hot Springs.",  "g": [
    "mobile RV repair",
@@ -704,7 +704,7 @@ window.RV_LISTINGS_CA = [
    "big bear lake",
    "banning",
    "beaumont"
-  ],  "reg": "desert-high",  "seen": "Sep 2026"
+  ],  "reg": "desert-high",  "seen": "Sep 2026",  "id": "biz-080056ba7f"
  },
  {  "n": "Overland RV LLC",  "c": "Riverside, CA",  "p": "951-223-1726",  "u": "https://overlandrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "RV and trailer service business in Riverside that has served the Inland Empire for over four years. Services include roof repairs, diesel engine maintenance, routine maintenance and complex repairs. They now offer mobile repair services that come to you, alongside their shop at 4979 La Sierra Ave.",  "g": [
    "mobile RV repair",
@@ -712,7 +712,7 @@ window.RV_LISTINGS_CA = [
    "diesel engine service",
    "RV & trailer service",
    "Inland Empire"
-  ],  "base": "riverside",  "areas": [],  "region": "Inland Empire",  "reg": "inland-empire",  "seen": "Sep 2026"
+  ],  "base": "riverside",  "areas": [],  "region": "Inland Empire",  "reg": "inland-empire",  "seen": "Sep 2026",  "id": "biz-e67eb38122"
  },
  {  "n": "McBride's RV Service & Paint",  "c": "Chino, CA (serving Corona and Rancho Cucamonga)",  "p": "(909) 627-7566",  "u": "https://mcbridesrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Family-owned RV repair, collision and paint shop in Chino, serving Southern California and the Inland Empire since 1967. Services include chassis service, engine repair, brake and transmission work, slide-out repair, generators, awnings and full-body paint. There is no mobile service; all work is done at the shop.",  "g": [
    "RV repair",
@@ -730,7 +730,7 @@ window.RV_LISTINGS_CA = [
    "pomona",
    "walnut",
    "yorba linda"
-  ],  "spec": "No mobile service, no house calls; all work is performed in shop.",  "region": "Inland Empire",  "reg": "inland-empire",  "seen": "Sep 2026"
+  ],  "spec": "No mobile service, no house calls; all work is performed in shop.",  "region": "Inland Empire",  "reg": "inland-empire",  "seen": "Sep 2026",  "id": "biz-bb80388da1"
  },
  {  "n": "Foothill RV",  "c": "Moreno Valley, CA",  "p": "840-228-9562",  "u": "https://www.foothillrvcenterinc.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV service and upgrade shop in Moreno Valley serving the Inland Empire, Riverside, Corona, Perris and Murrieta. Services include repairs, maintenance, remodels and collision repair, and they also service large RV fleets. They are a Winnebago specialist but service all models and sizes.",  "g": [
    "RV repair",
@@ -743,14 +743,14 @@ window.RV_LISTINGS_CA = [
    "corona",
    "perris",
    "murrieta"
-  ],  "region": "Inland Empire",  "reg": "inland-empire",  "seen": "Sep 2026"
+  ],  "region": "Inland Empire",  "reg": "inland-empire",  "seen": "Sep 2026",  "id": "biz-bbc631573e"
  },
  {  "n": "Hemet Valley RV Siding & Storage",  "c": "Hemet, CA",  "p": "(951) 765-5075",  "u": "https://www.hemetvalleyrv.net/",  "t": "center",  "e": false,  "r": false,  "d": "RV siding and storage company in Hemet, in business since 2005. Specializes in aluminum and fiberglass RV siding and aluminum travel trailer siding for repair and restoration projects. They also store RVs on a secured, gated lot; customers bring units to the Hemet location.",  "g": [
    "RV siding",
    "travel trailer siding",
    "RV restoration parts",
    "RV storage"
-  ],  "base": "hemet",  "areas": [],  "spec": "Specializes in RV siding supply and storage rather than full-service mechanical repair.",  "reg": "inland-empire",  "seen": "Sep 2026"
+  ],  "base": "hemet",  "areas": [],  "spec": "Specializes in RV siding supply and storage rather than full-service mechanical repair.",  "reg": "inland-empire",  "seen": "Sep 2026",  "id": "biz-7737b9975e"
  },
  {  "n": "Wagner RV Repair",  "c": "Indio, CA",  "p": "760-972-5191",  "u": "https://dwagner347.wixsite.com/wagnerrvrepair",  "t": "both",  "e": true,  "r": false,  "d": "Family-owned RV repair business with two complete service and repair shops, in Indio and Morongo Valley, plus four mobile service vans. Warranty approved for all major brands and in the repair industry for well over 30 years. The site lists a dedicated emergency services line for RV repairs.",  "g": [
    "RV repair",
@@ -760,7 +760,7 @@ window.RV_LISTINGS_CA = [
    "two shops"
   ],  "base": "indio",  "areas": [
    "morongo valley"
-  ],  "region": "Coachella Valley",  "reg": "coachella",  "seen": "Sep 2026"
+  ],  "region": "Coachella Valley",  "reg": "coachella",  "seen": "Sep 2026",  "id": "biz-3e28a5d5ec"
  },
  {  "n": "Reno-Tahoe Mobile RV Repair",  "c": "Truckee and the Lake Tahoe Basin",  "p": "(800) 712-0616",  "u": "https://www.rtmrr.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair business based in the Lake Tahoe Basin at Stateline, Nevada. It says it serves Lake Tahoe, Truckee, Carson City, Gardnerville and surrounding areas, and comes to the customer's location. Work covers slide rooms, leveling systems, electrical troubleshooting, batteries, chargers and inverters, plumbing, winterizing, water heaters, refrigerators, air conditioners and furnaces, with weekend and after-hours rates available.",  "g": [
    "mobile service",
@@ -771,7 +771,7 @@ window.RV_LISTINGS_CA = [
   ],  "base": "stateline",  "areas": [
    "truckee",
    "gardnerville"
-  ],  "region": "Lake Tahoe Basin; Carson City",  "reg": "sierra-east",  "seen": "Sep 2026"
+  ],  "region": "Lake Tahoe Basin; Carson City",  "reg": "sierra-east",  "seen": "Sep 2026",  "id": "biz-2969e3059a"
  },
  {  "n": "A1 RV Repairs & Services",  "c": "Lemon Grove, CA",  "p": "(619) 259-0372",  "u": "https://a1rvrepairsandservices.com/",  "t": "both",  "e": true,  "r": false,  "d": "A1 RV Repairs & Services handles RV electrical, plumbing, solar, generator, roof and appliance work for motorhomes, travel trailers and fifth wheels. The business runs a mobile service across San Diego County and an appointment only shop at 7655 Lemon Avenue in Lemon Grove. It advertises emergency repairs including awning storm damage.",  "g": [
    "mobile",
@@ -784,7 +784,7 @@ window.RV_LISTINGS_CA = [
    "roof"
   ],  "base": "lemon grove",  "areas": [
    "san diego county"
-  ],  "region": "San Diego County",  "spec": "Sewer tank flush requires sewer hookups and no pump truck service is offered.",  "reg": "san-diego",  "seen": "Sep 2026"
+  ],  "region": "San Diego County",  "spec": "Sewer tank flush requires sewer hookups and no pump truck service is offered.",  "reg": "san-diego",  "seen": "Sep 2026",  "id": "biz-afbcc91eb6"
  },
  {  "n": "RV Pro Mobile Inc",  "c": "Chula Vista, CA",  "p": "(619) 975-5795",  "u": "https://www.rvpromobileincca.com/",  "t": "both",  "e": true,  "r": false,  "d": "RV Pro Mobile Inc is a family operated RV repair business in Chula Vista that says it has served San Diego County since 2002. It offers 24-hour emergency service, mobile on-site repairs and free in-shop estimates for electrical, plumbing, appliance, roof and slide-out work. RVIA-certified technicians list North County and East County as part of the service area.",  "g": [
    "mobile",
@@ -798,7 +798,7 @@ window.RV_LISTINGS_CA = [
    "san diego county",
    "north county",
    "east county"
-  ],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026"
+  ],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026",  "id": "biz-6d4dd81761"
  },
  {  "n": "SOS Services USA",  "c": "Chula Vista, CA",  "p": "(619) 784-1331",  "u": "https://sosmobilerepairs.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "SOS Services USA is a veteran owned mobile RV repair business based at 195 Mace Street in Chula Vista. It works on RV air conditioners, refrigerators, stoves, water heaters, furnaces and generators at the customer's location and advertises emergency and preventive maintenance. It describes itself as a local small business serving San Diego.",  "g": [
    "mobile",
@@ -806,7 +806,7 @@ window.RV_LISTINGS_CA = [
    "appliances",
    "hvac",
    "generator"
-  ],  "base": "chula vista",  "areas": [],  "region": "San Diego",  "reg": "san-diego",  "seen": "Sep 2026"
+  ],  "base": "chula vista",  "areas": [],  "region": "San Diego",  "reg": "san-diego",  "seen": "Sep 2026",  "id": "biz-595de3f2fb"
  },
  {  "n": "EWT Mobile RV Service",  "c": "San Marcos, CA",  "p": "(760) 218-9293",  "u": "https://www.ewtmobilerv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "EWT Mobile RV Service is a mobile RV and trailer repair and inspection business based in San Marcos. It advertises 24/7 emergency service and handles electrical, HVAC, plumbing, slide and appliance repairs at the customer's location across San Diego County. It also offers RV and trailer inspections and is locally owned and operated.",  "g": [
    "mobile",
@@ -819,7 +819,7 @@ window.RV_LISTINGS_CA = [
   ],  "base": "san marcos",  "areas": [
    "san diego",
    "san diego county"
-  ],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026"
+  ],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026",  "id": "biz-4c166dba5c"
  },
  {  "n": "760 RV",  "c": "San Marcos, CA",  "p": "(760) 421-6889",  "u": "https://www.760rv.com/",  "t": "center",  "e": false,  "r": false,  "d": "760 RV is an RV body, paint and systems repair shop at 999 Linda Vista Unit B in San Marcos. It repairs fiberglass, collision damage, roofs and RV systems for Class A, B and C motorhomes, trailers and RecVans. The shop says it serves San Diego County and works with local dealerships and insurance carriers.",  "g": [
    "shop",
@@ -835,7 +835,7 @@ window.RV_LISTINGS_CA = [
    "oceanside",
    "vista",
    "san clemente"
-  ],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026"
+  ],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026",  "id": "biz-8b019d7f14"
  },
  {  "n": "Sonrise RV Parts and Body Repair",  "c": "Escondido, CA",  "p": "(760) 745-2444",  "u": "https://www.sonriserv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Sonrise RV Parts and Body Repair is a family owned RV shop at 1931 Don Lee Pl in Escondido that has operated since 1987. It handles RV collision, bodywork, painting, appliance, plumbing, AC and roofing repairs and also sells RV parts and accessories. It serves Escondido and North County San Diego and offers military, police and firefighter discounts.",  "g": [
    "shop",
@@ -849,7 +849,7 @@ window.RV_LISTINGS_CA = [
    "poway",
    "valley center",
    "oceanside"
-  ],  "region": "North County San Diego",  "reg": "san-diego",  "seen": "Sep 2026"
+  ],  "region": "North County San Diego",  "reg": "san-diego",  "seen": "Sep 2026",  "id": "biz-22ac485fa3"
  },
  {  "n": "County RV Service Center",  "c": "Santee, CA",  "p": "619-440-6688",  "u": "https://www.countyrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "County RV Service Center is an RV repair shop at 10229 Prospect Ave in Santee. It provides RV repairs, RV mechanical service and RV body shop work with free estimates and insurance support. The shop states that it serves all of San Diego County.",  "g": [
    "shop",
@@ -858,7 +858,7 @@ window.RV_LISTINGS_CA = [
    "insurance"
   ],  "base": "santee",  "areas": [
    "san diego county"
-  ],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026"
+  ],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026",  "id": "biz-6435754981"
  },
  {  "n": "San Diego RV Center",  "c": "El Cajon, CA",  "p": "(619) 561-3531",  "u": "https://www.sandiegorvcenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "San Diego RV Center is a full service RV repair shop at 9398 Bond Avenue in El Cajon that says it has specialized in RVs since 1990. It handles roof repair and replacement, collision repair, solar installation, CARB testing, A/C and mechanical work for motorhomes, trailers and toy haulers. It lists San Diego, El Cajon, La Mesa, Santee, Lakeside, Spring Valley and Lemon Grove in its service area.",  "g": [
    "shop",
@@ -875,7 +875,7 @@ window.RV_LISTINGS_CA = [
    "lakeside",
    "spring valley",
    "lemon grove"
-  ],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026"
+  ],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026",  "id": "biz-c4000181a8"
  },
  {  "n": "RV Fun Center",  "c": "Oceanside, CA",  "p": "(858)723-0139",  "u": "https://rvfuncenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV Fun Center is a family owned RV service and repair shop at 1555 S Coast Hwy Suite 1/2 in Oceanside. It handles RV repair, remodeling, collision and structure repair, coach and chassis repair, solar and accessories for motorhomes, campers and trailers. It describes itself as a San Diego County RV service destination and supports warranty and insurance work.",  "g": [
    "shop",
@@ -884,7 +884,7 @@ window.RV_LISTINGS_CA = [
    "remodeling",
    "solar",
    "insurance"
-  ],  "base": "oceanside",  "areas": [],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026"
+  ],  "base": "oceanside",  "areas": [],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026",  "id": "biz-fcefb6fdad"
  },
  {  "n": "RV Specialists",  "c": "San Diego, CA",  "p": "(858) 455-9898",  "u": "https://myrvspecialists.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV Specialists is a family owned RV service center at 8616 Miramar Place in San Diego that has operated since 1987. It performs RV service, repair, slide repair, collision repair and bodywork, and sells propane on site. It states that all repairs are done at its Miramar facility and that it does not offer mobile RV repair.",  "g": [
    "shop",
@@ -893,7 +893,7 @@ window.RV_LISTINGS_CA = [
    "bodywork",
    "slides",
    "propane"
-  ],  "base": "san diego",  "areas": [],  "region": "San Diego",  "spec": "Does not offer mobile RV repair services; all repairs must be done at the Miramar facility.",  "reg": "san-diego",  "seen": "Sep 2026"
+  ],  "base": "san diego",  "areas": [],  "region": "San Diego",  "spec": "Does not offer mobile RV repair services; all repairs must be done at the Miramar facility.",  "reg": "san-diego",  "seen": "Sep 2026",  "id": "biz-1a1295f3fd"
  },
  {  "n": "4G RV Services",  "c": "Poway, CA",  "p": "858-231-5020",  "u": "https://www.4grvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "4G RV Services is a mobile RV repair and maintenance business owned by Tom Graham in Poway. It works on refrigerators, plumbing, electrical, water heaters, air conditioners and sealants for Class A, B and C RVs, travel trailers and fifth wheels around San Diego County. Graham is an NRVTA Certified RV Technician.",  "g": [
    "mobile",
@@ -904,7 +904,7 @@ window.RV_LISTINGS_CA = [
    "hvac"
   ],  "base": "poway",  "areas": [
    "san diego county"
-  ],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026"
+  ],  "region": "San Diego County",  "reg": "san-diego",  "seen": "Sep 2026",  "id": "biz-5a67bd11ca"
  },
  {  "n": "RV Express Mobile Service LLC",  "c": "Los Angeles, CA",  "p": "(714) 880-0303",  "u": "https://www.rvexpressmobileservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Express Mobile Service LLC is a mobile RV repair and maintenance company that drives a service truck to wherever the RV is parked, so the unit does not have to be taken to a shop. It services travel trailers, fifth wheels, toy haulers and Class A, B and C motorhomes, covering roof resealing, appliance repair, slide-outs, electrical and plumbing diagnostics, generators and awnings. The site lists Los Angeles and Orange County among its service regions.",  "g": [
    "mobile"
@@ -941,16 +941,16 @@ window.RV_LISTINGS_CA = [
    "costa mesa",
    "mission viejo",
    "san clemente"
-  ],  "region": "Inland Empire, Los Angeles, and Orange County regions",  "reg": "la-county",  "seen": "Sep 2026"
+  ],  "region": "Inland Empire, Los Angeles, and Orange County regions",  "reg": "la-county",  "seen": "Sep 2026",  "id": "biz-e988b38d8a"
  },
  {  "n": "Steven's Mobile RV Repair",  "c": "Orange County, CA",  "p": "(949) 683-0893",  "u": "https://stevensmobilerv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Steven's Mobile RV Repair is a family-run mobile service based in Orange County that travels to the RV, with free travel up to 30 miles and a per-mile charge beyond that. The site says the owner is a certified RV technician who arrives prepared to fix the problem on site. It states the business operates 24/7 for emergency services at an emergency hourly rate.",  "g": [
    "mobile",
    "emergency"
-  ],  "base": "",  "areas": [],  "region": "Orange County, CA; Orange County",  "reg": "la-county",  "seen": "Sep 2026"
+  ],  "base": "",  "areas": [],  "region": "Orange County, CA; Orange County",  "reg": "la-county",  "seen": "Sep 2026",  "id": "biz-e5ebb9c187"
  },
  {  "n": "EXO-RV",  "c": "Orange, CA",  "p": "(714) 334-4459",  "u": "https://exomobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "EXO-RV is a family-owned mobile RV repair service based in Orange that comes to the RV at the owner's home, storage facility or campground. It provides diagnostics, repairs, maintenance and generator service, including electrical, roof and awning, plumbing, appliance and HVAC work. The site says the father-and-son team has served Orange County for more than 20 years and is an authorized service provider for Cummins/Onan, Dometic, Lippert, Coleman Mach, Suburban and Carefree.",  "g": [
    "mobile"
-  ],  "base": "orange",  "areas": [],  "region": "Orange County, CA",  "reg": "la-county",  "seen": "Sep 2026"
+  ],  "base": "orange",  "areas": [],  "region": "Orange County, CA",  "reg": "la-county",  "seen": "Sep 2026",  "id": "biz-ed6b1bdb93"
  },
  {  "n": "Magic Wand RV Services",  "c": "Laguna Niguel, CA",  "p": "612-787-7283",  "u": "https://magicwandrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Magic Wand RV Services is a small family-owned mobile RV repair shop based in Laguna Niguel that travels to the customer's location. It services Class A motorhomes, fifth wheels, travel trailers, vans and mobile homes, working on water heaters, roofs, slide seals, air conditioners and batteries. The site says it is on call for emergencies such as a stuck slide, steps that will not retract, or levelers not working, and lists cities across south Orange County and beyond.",  "g": [
    "mobile",
@@ -968,13 +968,13 @@ window.RV_LISTINGS_CA = [
    "oceanside",
    "huntington beach",
    "lake forest"
-  ],  "region": "Orange County, San Diego, Southern California",  "reg": "la-county",  "seen": "Sep 2026"
+  ],  "region": "Orange County, San Diego, Southern California",  "reg": "la-county",  "seen": "Sep 2026",  "id": "biz-bdc5f2a5c2"
  },
  {  "n": "Class A Mobile RV Services LLC",  "c": "Huntington Beach, CA",  "p": "(949) 659-6938",  "u": "https://classamobilervservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Class A Mobile RV Services LLC is a mobile RV repair company based in Huntington Beach that performs repairs at the RV's location instead of at a shop. It offers electrical, roofing and leak, solar, plumbing and diagnostic services for motorhomes. The site states the business specializes only in Class A motorhomes and serves Orange County RV owners and nearby communities.",  "g": [
    "mobile"
   ],  "base": "huntington beach",  "areas": [
    "huntington beach"
-  ],  "region": "Orange County",  "spec": "Specializes only in Class A motorhomes.",  "reg": "la-county",  "seen": "Sep 2026"
+  ],  "region": "Orange County",  "spec": "Specializes only in Class A motorhomes.",  "reg": "la-county",  "seen": "Sep 2026",  "id": "biz-42427e7828"
  },
  {  "n": "Santa Clarita RV",  "c": "Santa Clarita, CA",  "p": "(661) 618-1886",  "u": "http://santaclaritarv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Santa Clarita RV provides mobile RV repair, maintenance, electrical work, plumbing and installations and brings the service directly to the RV's location. The site says it does not handle chassis or engine work, keeping its scope to the coach. It states it serves the Santa Clarita Valley and lists Saugus, Valencia, Newhall, Canyon Country, Castaic, San Fernando, Burbank and Northridge.",  "g": [
    "mobile"
@@ -987,7 +987,7 @@ window.RV_LISTINGS_CA = [
    "san fernando",
    "burbank",
    "northridge"
-  ],  "region": "Santa Clarita Valley",  "spec": "Please Note: We do not handle chassis or engine work.",  "reg": "la-county",  "seen": "Sep 2026"
+  ],  "region": "Santa Clarita Valley",  "spec": "Please Note: We do not handle chassis or engine work.",  "reg": "la-county",  "seen": "Sep 2026",  "id": "biz-7f9ccf2367"
  },
  {  "n": "OCRV Center",  "c": "Yorba Linda, CA",  "p": "714-909-1444",  "u": "https://ocrvcenter.com/",  "t": "center",  "e": false,  "r": true,  "d": "OCRV Center is an RV collision, body and paint shop in Yorba Linda with a 35,000 square foot facility, working on RVs, trailers, campers, vans and motorhomes. It performs RV collision repair, body and paint, fiberglass and frame repair, roof repair, slide-out work, remodeling and upgrades. The site states the shop does not provide mobile service, though a dedicated mobile technician can come to the location to perform on-site evaluations, and it lists customers across Orange, Los Angeles and Riverside counties.",  "g": [
    "center",
@@ -1037,7 +1037,7 @@ window.RV_LISTINGS_CA = [
    "stanton",
    "san juan capistrano",
    "seal beach"
-  ],  "region": "Southern California",  "spec": "We do not provide mobile service. However we do have a dedicated mobile technician who is able to come directly to your location and perform on-site evaluations.",  "reg": "la-county",  "seen": "Sep 2026"
+  ],  "region": "Southern California",  "spec": "We do not provide mobile service. However we do have a dedicated mobile technician who is able to come directly to your location and perform on-site evaluations.",  "reg": "la-county",  "seen": "Sep 2026",  "id": "biz-422b5d131d"
  },
  {  "n": "Benchmark RV Center",  "c": "Sun Valley, CA",  "p": "818-504-4813",  "u": "https://benchmarkrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Benchmark RV Center is a family-owned RV service center and storage facility in Sun Valley with a complete maintenance and repair facility under one roof. It offers RV service and repair, a full paint and body shop for fiberglass and aluminum, parts and accessories, on-site dump and propane, and RV storage. The site says its RVIA/RVDA certified technicians maintain RVs and lists the Los Angeles and San Fernando Valley communities it serves.",  "g": [
    "center"
@@ -1056,11 +1056,11 @@ window.RV_LISTINGS_CA = [
    "sunland",
    "tujunga",
    "la crescenta"
-  ],  "region": "East San Fernando Valley",  "reg": "la-county",  "seen": "Sep 2026"
+  ],  "region": "East San Fernando Valley",  "reg": "la-county",  "seen": "Sep 2026",  "id": "biz-2412a22e4f"
  },
  {  "n": "Coast RV Center",  "c": "Agoura Hills, CA",  "p": "(818) 889-8889",  "u": "https://coastrvcenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "Coast RV Center is an RV repair, maintenance and parts business in Agoura Hills that has served Ventura and LA counties for over 43 years. It provides repair and maintenance for major motorhome and trailer brands, from routine maintenance to mechanical and body repairs, with multiple service bays and a retail store for hard-to-find RV parts. The site says customers schedule service by phone and visit the shop just off Highway 101.",  "g": [
    "center"
-  ],  "base": "agoura hills",  "areas": [],  "region": "Ventura & LA Counties",  "reg": "la-county",  "seen": "Sep 2026"
+  ],  "base": "agoura hills",  "areas": [],  "region": "Ventura & LA Counties",  "reg": "la-county",  "seen": "Sep 2026",  "id": "biz-b8e6a8123b"
  },
  {  "n": "Elite Coach Works RV",  "c": "Valencia, CA",  "p": "(661) 775-8375",  "u": "https://elitecoachrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Elite Coach Works RV is a full-service RV body, paint and collision facility with locations in Valencia and Castaic. It handles paint, body and collision work, permanent roofs, repair and service, brake repairs, and appliance and system repairs on Class A, B and C motorhomes, travel trailers, fifth wheels and Living Vehicles. The site says it offers emergency and same-day service with a mobile service team that provides on-site repairs at the customer's location and serves Valencia, Ventura and the San Fernando Valley.",  "g": [
    "mobile",
@@ -1070,7 +1070,7 @@ window.RV_LISTINGS_CA = [
    "valencia",
    "castaic",
    "santa clarita"
-  ],  "region": "Valencia, Ventura, and the San Fernando Valley",  "spec": "Body, paint and collision only",  "reg": "la-county",  "seen": "Sep 2026"
+  ],  "region": "Valencia, Ventura, and the San Fernando Valley",  "spec": "Body, paint and collision only",  "reg": "la-county",  "seen": "Sep 2026",  "id": "biz-f7280eac76"
  },
  {  "n": "El Toro RV Service",  "c": "Orange, CA",  "p": "(949) 830-1996",  "u": "https://www.eltororvservice.com/",  "t": "center",  "e": false,  "r": true,  "d": "El Toro RV Service is an RV repair and collision center in Orange that says it has served Orange County since 1989. It offers RV collision repair, paint and body work, maintenance, parts, plumbing, electrical, water damage, frame, suspension, tire and brake work, and appliance service, working on motorhomes, travel trailers, campervans and fifth wheels. The site lists Long Beach and a wide set of Orange County cities among the areas it serves.",  "g": [
    "center",
@@ -1104,11 +1104,11 @@ window.RV_LISTINGS_CA = [
    "santa ana",
    "tustin",
    "yorba linda"
-  ],  "region": "Orange County",  "reg": "la-county",  "seen": "Sep 2026"
+  ],  "region": "Orange County",  "reg": "la-county",  "seen": "Sep 2026",  "id": "biz-9573f98127"
  },
  {  "n": "Airstream Los Angeles",  "c": "San Gabriel, CA",  "p": "626-285-2222",  "u": "https://www.airstreamlosangeles.com/collision-center",  "t": "center",  "e": false,  "r": false,  "d": "Airstream Los Angeles operates a factory certified body shop and collision center in San Gabriel for Airstream travel trailers. It performs collision repair, aluminum panel replacement, hail and dent repair, polishing, and full body restoration using genuine Airstream OEM parts. The site says it accepts all insurance companies and offers free estimates, and holds Airstream's Five Rivet service designation.",  "g": [
    "center"
-  ],  "base": "san gabriel",  "areas": [],  "region": "",  "spec": "Airstream travel trailers only.",  "reg": "la-county",  "seen": "Sep 2026"
+  ],  "base": "san gabriel",  "areas": [],  "region": "",  "spec": "Airstream travel trailers only.",  "reg": "la-county",  "seen": "Sep 2026",  "id": "biz-5d062a7831"
  },
  {  "n": "Almaden RV Service & Repairs",  "c": "San Jose, CA",  "p": "408-289-9442",  "u": "https://almadenrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Almaden RV Service and Repairs is an RV and coach service shop on Phelan Avenue in San Jose, working on motorhomes, fifth wheels, travel trailers and camper vans. Its own site says the work is done by factory-trained and certified technicians, and it offers body and paint alongside mechanical and coach service. It names the South Bay and the Peninsula towns it covers, including Redwood City, San Mateo and Palo Alto.",  "g": [
    "Shop",
@@ -1123,7 +1123,7 @@ window.RV_LISTINGS_CA = [
    "palo alto",
    "redwood city",
    "san mateo"
-  ],  "region": "San Francisco, San Jose and the Bay Area",  "reg": "bay-area",  "seen": "Sep 2026"
+  ],  "region": "San Francisco, San Jose and the Bay Area",  "reg": "bay-area",  "seen": "Sep 2026",  "id": "biz-c28b0e8d88"
  },
  {  "n": "San Jose Mobile RV Repair",  "c": "San Jose, CA",  "p": "408-833-7037",  "u": "https://sanjosemobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "San Jose Mobile RV Repair is a mobile service covering San Jose and the greater South Bay, including Santa Clara, Sunnyvale, Cupertino, Mountain View, Milpitas, Campbell, Los Gatos, Saratoga and Fremont. Its own site lists air conditioning, plumbing, water heaters, awnings, slide-outs, roof, electrical, generator and appliance work, and says it comes to your driveway, campground or the roadside.",  "g": [
    "Mobile only",
@@ -1139,7 +1139,7 @@ window.RV_LISTINGS_CA = [
    "los gatos",
    "saratoga",
    "fremont"
-  ],  "region": "San Francisco, San Jose and the Bay Area",  "reg": "bay-area",  "seen": "Sep 2026"
+  ],  "region": "San Francisco, San Jose and the Bay Area",  "reg": "bay-area",  "seen": "Sep 2026",  "id": "biz-54780493b8"
  },
  {  "n": "California Camper Repair",  "c": "San Jose, CA",  "p": "510-793-8157",  "u": "https://www.californiacamperrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "California Camper Repair is an RV collision and coach repair facility in San Jose that describes itself as serving Northern California for over 36 years. Its own site covers body work and coach repairs, chassis, maintenance and parts, and it names Alameda County and the East Bay and South Bay cities it serves.",  "g": [
    "Shop",
@@ -1152,7 +1152,7 @@ window.RV_LISTINGS_CA = [
    "oakland",
    "hayward",
    "fremont"
-  ],  "region": "San Francisco, San Jose and the Bay Area",  "reg": "bay-area",  "seen": "Sep 2026"
+  ],  "region": "San Francisco, San Jose and the Bay Area",  "reg": "bay-area",  "seen": "Sep 2026",  "id": "biz-e7c3b3e791"
  },
  {  "n": "Leale's RV Experts",  "c": "San Jose, CA",  "p": "408-286-5353",  "u": "https://leales.com/",  "t": "center",  "e": false,  "r": false,  "d": "Leale's RV Experts is a full-service RV repair shop in San Jose covering mechanical work, coach systems, collision and body work, upgrades and storage. Its own site says it has served San Jose and the Bay Area for over 15 years, and it also takes fleet service work.",  "g": [
    "Shop",
@@ -1164,7 +1164,7 @@ window.RV_LISTINGS_CA = [
    "campbell",
    "milpitas",
    "fremont"
-  ],  "region": "San Francisco, San Jose and the Bay Area",  "reg": "bay-area",  "seen": "Sep 2026"
+  ],  "region": "San Francisco, San Jose and the Bay Area",  "reg": "bay-area",  "seen": "Sep 2026",  "id": "biz-f9a2e7688e"
  },
  {  "n": "Artspeed RV Mobile Service",  "c": "Fremont, CA",  "p": "(408) 590-5850",  "u": "https://artspeeds.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Artspeed RV Mobile Service is a mobile RV repair business working out of Fremont, covering leveling, air conditioning and furnace work, awnings, leak detection, electrical and generators. Its own site says the work is done at your location, whether that is home or a campground.",  "g": [
    "Mobile only",
@@ -1175,7 +1175,7 @@ window.RV_LISTINGS_CA = [
    "union city",
    "milpitas",
    "hayward"
-  ],  "region": "San Francisco, San Jose and the Bay Area",  "reg": "bay-area",  "seen": "Sep 2026"
+  ],  "region": "San Francisco, San Jose and the Bay Area",  "reg": "bay-area",  "seen": "Sep 2026",  "id": "biz-20e1aae183"
  },
  {  "n": "V&V Bros RVs and Trailers",  "c": "Redwood City, CA",  "p": "650-556-1096",  "u": "https://vvrvtrailers.com/",  "t": "center",  "e": false,  "r": false,  "d": "V&V Bros RVs and Trailers is an RV and trailer parts and service business on Hansen Way in Redwood City, the town with the largest coverage gap on the Peninsula. Its own site advertises RV parts and service and takes repair appointments on Saturday mornings, and it carries parts for emergency and disaster preparedness.",  "g": [
    "Shop",
@@ -1186,7 +1186,7 @@ window.RV_LISTINGS_CA = [
    "san mateo",
    "menlo park",
    "palo alto"
-  ],  "region": "San Francisco, San Jose and the Bay Area",  "reg": "bay-area",  "seen": "Sep 2026"
+  ],  "region": "San Francisco, San Jose and the Bay Area",  "reg": "bay-area",  "seen": "Sep 2026",  "id": "biz-3491c8d47d"
  },
  {  "n": "Sierra Heavy Duty RV Center",  "c": "Sonora, CA",  "p": "(209) 532-7994",  "u": "https://sierraheavyduty.com/",  "t": "both",  "e": false,  "r": false,  "d": "Sierra Heavy Duty RV Center is an RV service shop on Waylon Way in Sonora, working on repairs, service, hitches, solar, batteries and collision repair, and it also carries parts and accessories in a showroom. Its own site advertises mobile repair as well as shop work, listing general maintenance, emergency mobile repairs excluding roadside, suspension repair, exterior and cosmetic repair, and interior appliance repair and replacement.",  "g": [
    "Shop and mobile",
@@ -1200,198 +1200,198 @@ window.RV_LISTINGS_CA = [
    "columbia",
    "twain harte",
    "groveland"
-  ],  "region": "The Sierra and the Eastern Sierra",  "reg": "sierra-east"
+  ],  "region": "The Sierra and the Eastern Sierra",  "reg": "sierra-east",  "id": "biz-9db99c9c93"
  },
  {  "n": "Tru-Line Automotive",  "c": "Los Angeles, CA",  "p": "818-780-1288",  "u": "https://trulineautomotive.com/rv-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Tru-Line Automotive is an RV repair, maintenance and restoration shop at 14920 Delano Street in Van Nuys. It performs chassis-related repairs on motorhomes, travel trailers, truck campers and tent trailers, plus wheel alignment, collision repair, frame repair, brakes, paint and body, A/C, generators, oil changes and van/RV conversions. It works with all major insurers and handles extended factory maintenance.",  "g": [
    "shop"
   ],  "base": "los angeles",  "areas": [
    "van nuys"
-  ],  "region": "Los Angeles and Orange County",  "spec": "RV repair, collision and frame shop",  "reg": "la-county"
+  ],  "region": "Los Angeles and Orange County",  "spec": "RV repair, collision and frame shop",  "reg": "la-county",  "id": "biz-9efd2b0517"
  },
  {  "n": "Snells RV",  "c": "El Monte, CA",  "p": "909-300-5409",  "u": "https://snellsrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Snells RV Repair is an RV collision repair, service and maintenance shop in El Monte (91731). It handles frame straightening, bodywork and paint, fiberglass patching, RV electrical (12V/120V), HVAC, plumbing, roof repair, slide-out repair and preventive maintenance, and offers free no-obligation estimates for RVs, motorhomes and trailers.",  "g": [
    "shop"
-  ],  "base": "el monte",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "RV collision and service shop",  "reg": "la-county"
+  ],  "base": "el monte",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "RV collision and service shop",  "reg": "la-county",  "id": "biz-be844f2abd"
  },
  {  "n": "Liebsack Auto Services",  "c": "Gardena, CA",  "p": "(310) 324-0463",  "u": "https://www.liebsackautogardena.com/auto-services-gardena/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Liebsack Auto Services is an auto and RV repair shop at 1928 Redondo Beach Blvd in Gardena. It provides RV pre-trip inspections, preventive maintenance, oil and filter changes, suspension and steering repair, and RV electrical service and repair for RVs in Gardena and the surrounding South Bay area.",  "g": [
    "shop"
-  ],  "base": "gardena",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Auto and RV service shop",  "reg": "la-county"
+  ],  "base": "gardena",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Auto and RV service shop",  "reg": "la-county",  "id": "biz-ce23a2210f"
  },
  {  "n": "Penske RV & Truck Service Center",  "c": "Cerritos, CA",  "p": "877-772-3022",  "u": "https://www.penskechevroletofcerritos.com/Penske-RV-and-Truck-Service-Center",  "t": "center",  "e": false,  "r": false,  "d": "Penske RV & Truck Service Center is the RV service department at Penske Chevrolet of Cerritos, 18605 Studebaker Rd in the Cerritos Auto Square. It is the official RV Workhorse warranty dealer and services all makes and models of motorhomes, including diesel pusher coaches, with appliance and refrigeration repair, motorhome reseals, roof and water heater service, generator service, chassis, brakes and shocks, and RV alignments. The location is also a Chevrolet dealership.",  "g": [
    "dealer service",
    "shop"
-  ],  "base": "cerritos",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "RV dealer with service department",  "reg": "la-county"
+  ],  "base": "cerritos",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "RV dealer with service department",  "reg": "la-county",  "id": "biz-d88512abf7"
  },
  {  "n": "Nick's Mobile RV & Trailer Repair",  "c": "West Covina, CA",  "p": "(800) 577-6110",  "u": "https://nicksmobilerepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Nick's Mobile RV & Trailer Repair is a mobile RV and trailer repair service based in West Covina covering the San Gabriel Valley and greater Los Angeles and Orange County. Its certified technician handles electrical and generators, plumbing and water systems, appliance repair, awnings and slide-outs, roof and sealant repair, and trailer brakes and axles, with same-day and emergency service available.",  "g": [
    "mobile"
-  ],  "base": "west covina",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV and trailer repair",  "reg": "la-county"
+  ],  "base": "west covina",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV and trailer repair",  "reg": "la-county",  "id": "biz-20ad89f719"
  },
  {  "n": "Exclusive RV Services",  "c": "Pomona, CA",  "p": "(909) 465-9492",  "u": "https://indoorrvstorage.com/rv-repair-pomona/",  "t": "center",  "e": false,  "r": false,  "d": "Exclusive RV Services, Inc. is a full-service RV repair, maintenance and remodeling facility at 1353 Philadelphia Street, Unit 100 in Pomona. It services Class A, B and C motorhomes, fifth wheels and travel trailers with general RV repair, engine and transmission service, oil and lube, body work and collision repair, exterior painting and interior remodeling, alongside on-site indoor storage and detailing.",  "g": [
    "shop"
-  ],  "base": "pomona",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Full-service RV repair and storage facility",  "reg": "inland-empire"
+  ],  "base": "pomona",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Full-service RV repair and storage facility",  "reg": "inland-empire",  "id": "biz-65e5446572"
  },
  {  "n": "Rich's RV Care and Inspection",  "c": "Palmdale, CA",  "p": "(661) 499-4746",  "u": "https://rv-pdi.com/services",  "t": "mobile",  "e": false,  "r": false,  "d": "Rich's RV Care and Inspection LLC is a mobile RV repair and preventative maintenance service based in Palmdale serving the Antelope Valley. It performs appliance and system service, generator diagnostics and tune-ups, roof and exterior caulking, suspension, wheel bearing repack and brake inspection, slide-out adjustment and plumbing work at the customer's location.",  "g": [
    "mobile"
-  ],  "base": "palmdale",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair and maintenance",  "reg": "la-county"
+  ],  "base": "palmdale",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair and maintenance",  "reg": "la-county",  "id": "biz-1086053245"
  },
  {  "n": "RV Rescue",  "c": "Santa Clarita, CA",  "p": "(858) 255-4464",  "u": "https://rvrescue.org/",  "t": "mobile",  "e": true,  "r": false,  "d": "RV Rescue is a mobile RV repair service based at 24307 Magic Mountain Parkway, #324 in Valencia (Santa Clarita), serving Los Angeles and Ventura Counties. Its certified mobile RV technicians handle A/C, furnaces, electrical systems, generators, leveling systems, water heaters, refrigerators, appliances, slideouts, awnings and solar, with emergency service available.",  "g": [
    "mobile"
   ],  "base": "santa clarita",  "areas": [
    "valencia"
-  ],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair service",  "reg": "la-county"
+  ],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair service",  "reg": "la-county",  "id": "biz-d63af75046"
  },
  {  "n": "Conner Auto Inc.",  "c": "Santa Clarita, CA",  "p": "661-290-2596",  "u": "https://www.connerautoinc.com/Santa-Clarita-rv-repair.html",  "t": "center",  "e": false,  "r": false,  "d": "Conner Auto Inc. is an auto and RV repair shop at 25835 Railroad Avenue #24-25 in Santa Clarita that has served the area since 1999. Its qualified mechanics service and repair RVs in the Santa Clarita area alongside general automotive work, including brakes, A/C, electrical, engine and transmission service, and it offers a 2-year/24,000-mile warranty with roadside assistance.",  "g": [
    "shop"
-  ],  "base": "santa clarita",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Auto and RV repair shop",  "reg": "la-county"
+  ],  "base": "santa clarita",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Auto and RV repair shop",  "reg": "la-county",  "id": "biz-ba937b648b"
  },
  {  "n": "Giant RV Downey",  "c": "Downey, CA",  "p": "(562) 516-1773",  "u": "https://giantrv.com/locations/downey-ca",  "t": "center",  "e": false,  "r": false,  "d": "Giant RV Downey is an RV dealership with a full service and parts department at 11111 Florence Ave in Downey, serving Downey, Long Beach, Los Angeles and Orange County. Its service department handles RV repair, maintenance and warranty repair, roof repair and inspection, electrical and plumbing repair, A/C repair, generator service, water leak repair and slide-out repair.",  "g": [
    "dealer service",
    "shop"
-  ],  "base": "downey",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "RV dealer with service department",  "reg": "la-county"
+  ],  "base": "downey",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "RV dealer with service department",  "reg": "la-county",  "id": "biz-039f6c7e4c"
  },
  {  "n": "Malibu Mobile Mechanic",  "c": "Culver City, CA",  "p": "310-651-8020",  "u": "https://malibumobilemechanic.com/rv-repairs-in-culver-city/",  "t": "mobile",  "e": false,  "r": false,  "d": "Malibu Mobile Mechanic provides mobile RV mechanical repair in Culver City and nearby areas, coming to the customer's driveway, campground or storage facility. Its mobile RV team handles engine diagnostics and repair, cooling systems, brakes, suspension, electrical troubleshooting and wiring, generator tune-ups and exhaust repair, plus preventive maintenance.",  "g": [
    "mobile"
-  ],  "base": "culver city",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV mechanical repair",  "reg": "la-county"
+  ],  "base": "culver city",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV mechanical repair",  "reg": "la-county",  "id": "biz-ccf851e723"
  },
  {  "n": "Infinite RV Mobile Service & Repair",  "c": "Anaheim, CA",  "p": "(714) 248-7855",  "u": "https://infinitervserviceandrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Infinite RV Mobile Service & Repair is a mobile RV repair business in Anaheim serving Orange County. It specializes in motorhome and trailer mobile service and repair, covering electrical systems, water heater and plumbing repairs, roof and leak repair, tank services, battery and solar upgrades, and routine maintenance like roof reseals, and works with warranties and extended service contracts.",  "g": [
    "mobile"
-  ],  "base": "anaheim",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair service",  "reg": "la-county"
+  ],  "base": "anaheim",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair service",  "reg": "la-county",  "id": "biz-1dec93d928"
  },
  {  "n": "Premier Motorcoach Innovations",  "c": "Santa Ana, CA",  "p": "714-252-4455",  "u": "https://www.premiermotorcoach.com/contact",  "t": "center",  "e": false,  "r": false,  "d": "Premier Motorcoach Innovations is an RV and commercial truck collision repair shop at 1946 E. Occidental Street in Santa Ana. It handles RV collision repair, RV house and RV interior work and remodels, and positions itself as an alternative to big RV dealers for Orange County owners. It is open 7am to 4pm Monday through Friday near John Wayne Airport.",  "g": [
    "shop"
-  ],  "base": "santa ana",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "RV and truck collision repair shop",  "reg": "la-county"
+  ],  "base": "santa ana",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "RV and truck collision repair shop",  "reg": "la-county",  "id": "biz-144db44eea"
  },
  {  "n": "Farace's Automotive",  "c": "Huntington Beach, CA",  "p": "(714) 847-0352",  "u": "https://faracerv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Farace's Automotive (Farace RV) is a veteran-family-owned RV repair and restoration shop at 18262 Gothard St. in Huntington Beach, serving Orange County since 1976. It handles mechanical and systems work, exterior and collision repair, interior repair and upgrades, trailer and fifth wheel repair, generator and electrical systems, and windshield, awning and topper service, and coordinates with insurers and extended warranties.",  "g": [
    "shop"
-  ],  "base": "huntington beach",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "RV repair and restoration shop",  "reg": "la-county"
+  ],  "base": "huntington beach",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "RV repair and restoration shop",  "reg": "la-county",  "id": "biz-b93d1d686d"
  },
  {  "n": "We Go 2 U Mobile Mechanic",  "c": "Irvine, CA",  "p": "(949) 288-3506",  "u": "https://wego2umobilemechanic.com/rv-repair-in-irvine/",  "t": "mobile",  "e": false,  "r": false,  "d": "We Go 2 U Mobile Mechanic is a mobile RV repair service based in Irvine covering Orange County. It provides on-site RV repair and maintenance at the customer's home, storage facility, campground or approved location, covering engine diagnostics, electrical systems, batteries, brakes, cooling systems, generators, suspension, plumbing and appliances.",  "g": [
    "mobile"
-  ],  "base": "irvine",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair service",  "reg": "la-county"
+  ],  "base": "irvine",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair service",  "reg": "la-county",  "id": "biz-d76cfbb702"
  },
  {  "n": "RV Repair Huntington Beach",  "c": "Huntington Beach, CA",  "p": "714-465-5199",  "u": "https://www.rvrepairshuntingtonbeach.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV Repair Huntington Beach is a family-owned and operated RV repair shop at 7662 Slater Ave., Unit A in Huntington Beach, in the same location for over 25 years. Its ASE Master Certified technicians handle A/C, brakes, diagnostics, driveline, electrical, suspension and transmission repair, scheduled and seasonal maintenance and oil changes for Class A, B and C motorhomes, with a 3-Year/36,000 Mile warranty on many repairs.",  "g": [
    "shop"
-  ],  "base": "huntington beach",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "RV repair shop",  "reg": "la-county"
+  ],  "base": "huntington beach",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "RV repair shop",  "reg": "la-county",  "id": "biz-409b84ffb2"
  },
  {  "n": "Jack's Mobile Mastery",  "c": "Garden Grove, CA",  "p": "714-394-1084",  "u": "https://www.jacksmobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Jack's Mobile Mastery (Jacks Mobile RV Services) is a locally owned and operated mobile RV repair business in Garden Grove, operating for over 9 years. Owner-operator Jack handles electrical, slideouts, propane/LP systems, leveling, appliance repairs, heating and air conditioning, towing, plumbing, roofing, preventative maintenance, awnings and slide toppers, and warranty and insurance repair support.",  "g": [
    "mobile"
-  ],  "base": "garden grove",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair service",  "reg": "la-county"
+  ],  "base": "garden grove",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair service",  "reg": "la-county",  "id": "biz-af1e8f296d"
  },
  {  "n": "Orange County Mobile Auto Repair",  "c": "Anaheim, CA",  "p": "714-709-4594",  "u": "https://orangecountymobileautorepair.com/rv-repairs-in-anaheim/",  "t": "mobile",  "e": false,  "r": false,  "d": "Orange County Mobile Auto Repair is a mobile mechanic service that provides on-site RV repairs in Anaheim and across Orange County. Its mobile technicians handle HVAC and cooling diagnostics, brake maintenance, exterior lighting, roof and side panel sealant repairs, electrical troubleshooting and fuse replacement, batteries and charging systems, generator diagnostics and repair, and water system leaks and pump replacements for Class A, B and C motorhomes, travel trailers and fifth wheels.",  "g": [
    "mobile"
-  ],  "base": "anaheim",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair service",  "reg": "la-county"
+  ],  "base": "anaheim",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair service",  "reg": "la-county",  "id": "biz-da0ba92dad"
  },
  {  "n": "Airstream Orange County",  "c": "Midway City, CA",  "p": "714-650-8595",  "u": "https://www.airstreamorangecounty.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Airstream Orange County is a family-owned Airstream dealership with an authorized service department at 15086 Beach Boulevard in Midway City, near Westminster. Its factory-trained master technicians service and repair all Airstream models as well as all makes and models of recreational vehicles, and the dealership also sells new and pre-owned units and offers RV storage.",  "g": [
    "dealer service",
    "shop"
   ],  "base": "midway city",  "areas": [
    "westminster"
-  ],  "region": "Los Angeles and Orange County",  "spec": "RV dealer with authorized service department",  "reg": "la-county"
+  ],  "region": "Los Angeles and Orange County",  "spec": "RV dealer with authorized service department",  "reg": "la-county",  "id": "biz-c1f762c78b"
  },
  {  "n": "South Coast RV",  "c": "Chula Vista, CA",  "p": "(619) 476-7195",  "u": "https://www.scrv.com/service",  "t": "center",  "e": false,  "r": false,  "d": "South Coast RV is an RV sales and service business at 801 Broadway & K Street in Chula Vista, operating since 1995. Its service department repairs RVs and trailers and handles body and collision work, appliance repair, brakes, electrical, oil changes, tune-ups, plumbing, toilets, shocks and springs, air conditioning, Onan generator service, welding, awnings, solar panels, hitches, tow bars and propane, and works with most extended warranty and insurance companies.",  "g": [
    "shop"
-  ],  "base": "chula vista",  "areas": [],  "region": "San Diego County",  "spec": "RV service and repair shop",  "reg": "san-diego"
+  ],  "base": "chula vista",  "areas": [],  "region": "San Diego County",  "spec": "RV service and repair shop",  "reg": "san-diego",  "id": "biz-c558d692ca"
  },
  {  "n": "San Diego Trailer Supply",  "c": "San Diego, CA",  "p": "(619) 466-1337",  "u": "https://sandiegotrailer.com/",  "t": "center",  "e": false,  "r": false,  "d": "San Diego Trailer Supply is an RV parts, accessories and service business at 6881 El Cajon Blvd in San Diego, locally owned since 1948. Its RV Service Department repairs motor homes and trailers and does parts and accessory installation, appliance repair and warranty work, towing equipment, awnings, electrical and plumbing repair and leveling jacks.",  "g": [
    "shop"
-  ],  "base": "san diego",  "areas": [],  "region": "San Diego County",  "spec": "RV parts and service center",  "reg": "san-diego"
+  ],  "base": "san diego",  "areas": [],  "region": "San Diego County",  "spec": "RV parts and service center",  "reg": "san-diego",  "id": "biz-7af9159249"
  },
  {  "n": "Holt Brothers Mobile RV",  "c": "Oceanside, CA",  "p": "(760) 715-1637",  "u": "https://holtbrothersmobilerv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Holt Brothers Mobile RV is a family-run mobile RV service based in Oceanside that travels to campers across Southern California. It performs AC and furnace, water heater, exterior, slide-out and roof repair, propane system and electrical and generator work, refrigerator repair, solar and lithium upgrades, warranty work, roof repair and replacement and emergency recovery for stuck slides and landing gear.",  "g": [
    "mobile"
-  ],  "base": "oceanside",  "areas": [],  "region": "San Diego County",  "spec": "Mobile RV repair and service",  "reg": "san-diego"
+  ],  "base": "oceanside",  "areas": [],  "region": "San Diego County",  "spec": "Mobile RV repair and service",  "reg": "san-diego",  "id": "biz-a5ef772218"
  },
  {  "n": "Gary's Auto, RV and Brake Inc.",  "c": "Oceanside, CA",  "p": "760-722-4800",  "u": "https://www.garysautoandbrake.com/",  "t": "center",  "e": false,  "r": false,  "d": "Gary's Auto, RV Service & Brake Inc. is an auto and RV repair shop at 1540 S Coast Hwy Ste B in Oceanside with a 12-bay shop large enough for big RVs. It performs general auto and RV repairs including brakes, A/C, engine diagnostics, oil changes, suspension and shock and strut repair, exhaust and radiator repair for cars, trucks and RVs.",  "g": [
    "shop"
-  ],  "base": "oceanside",  "areas": [],  "region": "San Diego County",  "spec": "Auto and RV repair shop",  "reg": "san-diego"
+  ],  "base": "oceanside",  "areas": [],  "region": "San Diego County",  "spec": "Auto and RV repair shop",  "reg": "san-diego",  "id": "biz-4bb38a3cc5"
  },
  {  "n": "RV Revivals",  "c": "Alpine, CA",  "p": "(619)784-4631",  "u": "https://rvrevivals.com/services-1",  "t": "both",  "e": false,  "r": false,  "d": "RV Revivals is a family-run RV repair, installation and remodeling business based near Alpine in San Diego County. It repairs and remodels campers, motorhomes, trailers, fifth wheels, toy haulers and van conversions, handling air conditioning, appliances, awnings, bodywork and exterior paint, brakes, plumbing, flooring, gray and black water systems, HVAC, leveling jacks and lighting, and offers mobile service and same-day while-you-wait repair.",  "g": [
    "shop",
    "mobile"
-  ],  "base": "alpine",  "areas": [],  "region": "San Diego County",  "spec": "RV repair and remodeling shop",  "reg": "san-diego"
+  ],  "base": "alpine",  "areas": [],  "region": "San Diego County",  "spec": "RV repair and remodeling shop",  "reg": "san-diego",  "id": "biz-d1512b38d7"
  },
  {  "n": "Blue Compass RV San Marcos",  "c": "San Marcos, CA",  "p": "(800) 961-4464",  "u": "https://www.bluecompassrv.com/locations/california/san-marcos/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV San Marcos is the RV service center at 251 Travelers Way in San Marcos. It performs routine maintenance and major repairs, chassis and engine and transmission service, electrical, plumbing and water systems, roof and exterior repair, HVAC, appliances and collision repair and body work, and handles warranty work for all major brands regardless of where the RV was purchased.",  "g": [
    "shop"
-  ],  "base": "san marcos",  "areas": [],  "region": "San Diego County",  "spec": "RV dealer service center",  "reg": "san-diego"
+  ],  "base": "san marcos",  "areas": [],  "region": "San Diego County",  "spec": "RV dealer service center",  "reg": "san-diego",  "id": "biz-7565c749bd"
  },
  {  "n": "911 RV Repair",  "c": "Riverside, CA",  "p": "(951) 299-9924",  "u": "https://www.911rvrepair.com/",  "t": "both",  "e": true,  "r": false,  "d": "911 RV Repair is an RV repair business serving the Inland Empire from Riverside, offering both mobile and drop-off service. It handles electrical, wiring and battery issues, generator diagnostics and repair, A/C repair and replacement, water leaks, solar system installation, fridge repair, trailer wheels and brakes, roof leak repair and resealing, and extended and factory warranty claims.",  "g": [
    "shop",
    "mobile"
-  ],  "base": "riverside",  "areas": [],  "region": "The Inland Empire",  "spec": "RV repair and mobile RV service",  "reg": "inland-empire"
+  ],  "base": "riverside",  "areas": [],  "region": "The Inland Empire",  "spec": "RV repair and mobile RV service",  "reg": "inland-empire",  "id": "biz-00593d7451"
  },
  {  "n": "Crest RV & Trailer Supply",  "c": "Riverside, CA",  "p": "951-776-4776",  "u": "https://www.crestrvriverside.com/",  "t": "center",  "e": false,  "r": false,  "d": "Crest RV & Trailer Supply is a family-owned RV and trailer parts and repair business at 2822 Main St. in Riverside, in business since 1999. It performs RV and trailer repairs, installations and routine maintenance including appliance service, roof treatments and resealing, weatherproofing, axle and brake service and inspections, and offers free estimates.",  "g": [
    "shop"
-  ],  "base": "riverside",  "areas": [],  "region": "The Inland Empire",  "spec": "RV and trailer parts and repair shop",  "reg": "inland-empire"
+  ],  "base": "riverside",  "areas": [],  "region": "The Inland Empire",  "spec": "RV and trailer parts and repair shop",  "reg": "inland-empire",  "id": "biz-86e667ab81"
  },
  {  "n": "Five Rivers RV",  "c": "Hemet, CA",  "p": "(626)663-0057",  "u": "https://www.fiveriversrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Five Rivers RV Repair is a mobile RV repair business based in Hemet serving Riverside County and surrounding Southern California areas. It performs on-site electrical, plumbing and appliance repairs, RV oil changes, body and collision repair, trailer bearing repacking, and pre-trip and pre-purchase inspections.",  "g": [
    "mobile"
-  ],  "base": "hemet",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile RV repair service",  "reg": "inland-empire"
+  ],  "base": "hemet",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile RV repair service",  "reg": "inland-empire",  "id": "biz-9a3d666da6"
  },
  {  "n": "Riverside RV Repair",  "c": "Corona, CA",  "p": "714-791-4338",  "u": "https://www.riversidervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Riverside RV Repair is an RV repair and restoration business at 1492 W 6th St in Corona, serving Riverside County. It handles roof resealing and coating, roof dry rot repair, new roof installation, front cap delamination repair, flooring replacement and siding delamination repair, and offers mobile service and free estimates.",  "g": [
    "mobile"
-  ],  "base": "corona",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile RV repair and restoration",  "reg": "inland-empire"
+  ],  "base": "corona",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile RV repair and restoration",  "reg": "inland-empire",  "id": "biz-b008faee29"
  },
  {  "n": "Blue Compass RV Palm Desert",  "c": "Palm Desert, CA",  "p": "(800) 610-3934",  "u": "https://www.bluecompassrv.com/locations/california/palm-desert/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Palm Desert is the RV service center at 77840 Varner Road in Palm Desert. It handles routine maintenance and major repairs and warranty work for all major brands, with Fast Lane same-day turnaround on select jobs, serving Coachella Valley RV owners including snowbirds, full-timers and travelers on I-10.",  "g": [
    "shop"
-  ],  "base": "palm desert",  "areas": [],  "region": "The Coachella Valley",  "spec": "RV dealer service center",  "reg": "coachella"
+  ],  "base": "palm desert",  "areas": [],  "region": "The Coachella Valley",  "spec": "RV dealer service center",  "reg": "coachella",  "id": "biz-ca04482451"
  },
  {  "n": "EZ RV Repair",  "c": "Redlands, CA",  "p": "(909) 307-4754",  "u": "https://www.ezrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "EZ RV Repair is a mobile RV repair business serving the San Bernardino Mountains and Inland Empire regions from Redlands. It brings the repair shop to the customer's location for RV and trailer repairs and maintenance with transparent pricing and fast service.",  "g": [
    "mobile"
-  ],  "base": "redlands",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile RV repair service",  "reg": "inland-empire"
+  ],  "base": "redlands",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile RV repair service",  "reg": "inland-empire",  "id": "biz-a066d22db9"
  },
  {  "n": "Eze Mobile RV Service",  "c": "Hesperia, CA",  "p": "(909) 641-2467",  "u": "http://www.ezemobilerv.com",  "t": "mobile",  "e": false,  "r": false,  "d": "EZE Mobile RV Service is a family-run mobile RV repair and maintenance business in Hesperia serving the High Desert, Inland Empire and Big Bear area. It works on RVs and trailers 1995 or newer, handling awnings, generators, satellites, trailer hitches, roofing, slide-out toppers, hydraulics, brakes, electrical, plumbing, A/C and heating, inverters and converters and appliances.",  "g": [
    "mobile"
-  ],  "base": "hesperia",  "areas": [],  "region": "The high desert",  "spec": "Mobile RV repair and maintenance",  "reg": "desert-high"
+  ],  "base": "hesperia",  "areas": [],  "region": "The high desert",  "spec": "Mobile RV repair and maintenance",  "reg": "desert-high",  "id": "biz-bc3d95279c"
  },
  {  "n": "RV Collision Center of Redlands",  "c": "Redlands, CA",  "p": "(909) 747-0441",  "u": "https://rvccr.com/rv-repair/",  "t": "center",  "e": false,  "r": false,  "d": "RV Collision Center of Redlands (RVCCR) is an RVDA-certified RV repair and collision shop at 1976 Essex Court, Suite B in Redlands with 21 years of RV-specific experience. It repairs Class A, B and C motorhomes, fifth wheels, travel trailers, toy haulers, popups and truck campers, handling collision repair, full repaints, overlays and graphics, awnings, roof and sidewall and molding repair and interior repair and upholstery, and works with major RV insurance carriers.",  "g": [
    "shop"
-  ],  "base": "redlands",  "areas": [],  "region": "The Inland Empire",  "spec": "RV collision and repair shop",  "reg": "inland-empire"
+  ],  "base": "redlands",  "areas": [],  "region": "The Inland Empire",  "spec": "RV collision and repair shop",  "reg": "inland-empire",  "id": "biz-a61842aea6"
  },
  {  "n": "J & L RV Repair",  "c": "Fontana, CA",  "p": "909-429-2194",  "u": "https://www.jandlrvrepair.com/index.htm",  "t": "center",  "e": false,  "r": false,  "d": "J & L RV Repair is a family-owned and operated full-service RV and motor coach repair business at 8364 Sultana Ave in Fontana, in business since 1984. It performs full-service RV and motor coach repairs and maintenance, body and collision repair and paint, fiberglass and cap work, interior remodeling, electrical, slide maintenance and roof repair, and works with most major manufacturers for warranty work.",  "g": [
    "shop"
-  ],  "base": "fontana",  "areas": [],  "region": "The Inland Empire",  "spec": "RV and motor coach repair shop",  "reg": "inland-empire"
+  ],  "base": "fontana",  "areas": [],  "region": "The Inland Empire",  "spec": "RV and motor coach repair shop",  "reg": "inland-empire",  "id": "biz-4a41230165"
  },
  {  "n": "Inland Valley RV",  "c": "Rancho Cucamonga, CA",  "p": "(909) 980-1746",  "u": "https://inlandvalleyrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Inland Valley RV is a family-owned RV collision, body and roof repair shop at 9211 Charles Smith Ave in Rancho Cucamonga, in business since 1992. It services travel trailers, fifth wheels, motorhomes, toy haulers and campers, handling collision and body repair, roof repair and replacement, paint and refinishing, generators, A/C, awnings, plumbing, electrical and hitches, with 12 enclosed service bays and manufacturer authorization.",  "g": [
    "shop"
-  ],  "base": "rancho cucamonga",  "areas": [],  "region": "The Inland Empire",  "spec": "RV collision, body and roof repair shop",  "reg": "inland-empire"
+  ],  "base": "rancho cucamonga",  "areas": [],  "region": "The Inland Empire",  "spec": "RV collision, body and roof repair shop",  "reg": "inland-empire",  "id": "biz-20cc1e5d2e"
  },
  {  "n": "CD Mobile RV",  "c": "Murrieta, CA",  "p": "(951) 837-8982",  "u": "https://cdmobilerv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "CD Mobile RV is a mobile RV repair business based in Murrieta, founded in 2010, serving the Inland Empire. It performs on-site electrical repair, plumbing and water systems repair, appliance and climate control repair, exterior repairs including roof leak detection and resealing and awning and slide-out work, holding tank cleaning and HVAC service, and offers emergency RV repair.",  "g": [
    "mobile"
-  ],  "base": "murrieta",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile RV repair service",  "reg": "inland-empire"
+  ],  "base": "murrieta",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile RV repair service",  "reg": "inland-empire",  "id": "biz-aa6b058b11"
  },
  {  "n": "Miller Mobile RV Service",  "c": "Temecula, CA",  "p": "(951) 816-1190",  "u": "https://millersmobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Miller Mobile RV Service is a mobile RV and motorhome repair business serving Temecula, Murrieta, Canyon Lake, Lake Elsinore and surrounding areas. It performs motorhome and RV repairs, rubber roof installation and insurance claim work for travel trailers, fifth wheels and toy haulers.",  "g": [
    "mobile"
-  ],  "base": "temecula",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile motorhome and RV repair",  "reg": "inland-empire"
+  ],  "base": "temecula",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile motorhome and RV repair",  "reg": "inland-empire",  "id": "biz-0ad2ae66ed"
  },
  {  "n": "Temecula Valley RV",  "c": "Murrieta, CA",  "p": "(951) 894-2347",  "u": "http://temeculavalleyrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Temecula Valley RV is an RV remodel, repair, service and parts business at 26240 Jackson Ave in Murrieta. It services Class A, B and C gas and diesel motorhomes, fifth wheels, travel trailers, toy haulers, horse trailers, pop-up trailers, truck campers and specialty vehicles, welcomes warranty, extended warranty and insurance work, and has a large retail RV parts department.",  "g": [
    "shop"
-  ],  "base": "murrieta",  "areas": [],  "region": "The Inland Empire",  "spec": "RV service, parts and repair shop",  "reg": "inland-empire"
+  ],  "base": "murrieta",  "areas": [],  "region": "The Inland Empire",  "spec": "RV service, parts and repair shop",  "reg": "inland-empire",  "id": "biz-001389790f"
  },
  {  "n": "Jason Junge's Mobile RV Service",  "c": "San Jacinto, CA",  "p": "(951) 492-8982",  "u": "https://www.jjmrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Jason Junge's Mobile RV Service is a family-owned mobile RV repair business serving San Jacinto and surrounding areas from a base in Winchester. It handles roof maintenance, RV appliances, solar systems, awning repairs, slide-out service, hydraulics, leak repairs, exterior sealing, Onan generator service and extended warranty services, and also offers in-shop work.",  "g": [
    "shop",
    "mobile"
-  ],  "base": "san jacinto",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile and in-shop RV repair",  "reg": "inland-empire"
+  ],  "base": "san jacinto",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile and in-shop RV repair",  "reg": "inland-empire",  "id": "biz-d86d8706fb"
  },
  {  "n": "Black Cactus RV Services",  "c": "Temecula, CA",  "p": "951-587-5807",  "u": "https://www.blackcactusrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Black Cactus RV Services is a veteran-owned and operated mobile RV repair and maintenance business serving Temecula, Murrieta and Menifee. It provides on-site repairs and diagnostics covering electrical systems including 12V and 110V and solar, HVAC and appliances, plumbing and water systems and annual inspections.",  "g": [
    "mobile"
-  ],  "base": "temecula",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile RV repair and maintenance",  "reg": "inland-empire"
+  ],  "base": "temecula",  "areas": [],  "region": "The Inland Empire",  "spec": "Mobile RV repair and maintenance",  "reg": "inland-empire",  "id": "biz-3a92610d4f"
  },
  {  "n": "Quality Auto Body & Paint",  "c": "Hesperia, CA",  "p": "(760) 947-8777",  "u": "https://quality-autobody.com/rv-repair-shop/",  "t": "center",  "e": false,  "r": false,  "d": "Quality Auto Body & Paint is a family-owned auto body and collision repair shop at 16701 Walnut St #G in Hesperia that also runs a dedicated RV repair shop serving the High Desert. It performs RV collision repair, motorhome body repair, fiberglass repair, frame and unibody repair, color matching, painting, suspension and alignment work and dent removal, and works with all insurance companies.",  "g": [
    "shop"
-  ],  "base": "hesperia",  "areas": [],  "region": "The high desert",  "spec": "RV collision and body repair shop",  "reg": "desert-high"
+  ],  "base": "hesperia",  "areas": [],  "region": "The high desert",  "spec": "RV collision and body repair shop",  "reg": "desert-high",  "id": "biz-a7bef6cca2"
  },
  {  "n": "I 15 RV",  "c": "Hesperia, CA",  "p": "760-947-8200",  "u": "https://www.i15rv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "I 15 RV is an RV dealership at 11854 Mariposa Road in Hesperia with an RV service department. It delivers maintenance and repair for travel trailers, fifth wheels, toy haulers and motorhomes, including oil changes, inspections, electrical and tire repairs and diagnostics, with factory-certified service and pickup and delivery within 25 to 50 miles.",  "g": [
    "shop"
-  ],  "base": "hesperia",  "areas": [],  "region": "The high desert",  "spec": "RV dealer service department",  "reg": "desert-high"
+  ],  "base": "hesperia",  "areas": [],  "region": "The high desert",  "spec": "RV dealer service department",  "reg": "desert-high",  "id": "biz-e1170af051"
  },
  {  "n": "SoCal RV Doctor",  "c": "Lake Elsinore, CA",  "p": "(951) 471-3840",  "u": "https://socalrvdoctor.com/",  "t": "center",  "e": false,  "r": false,  "d": "SoCal RV Doctor is an RV service, parts and storage business at 29910 Ohana Circle in Lake Elsinore, off the 15 freeway at Main Street. Factory-trained technicians handle everything from oil changes to full roof replacements on all brands, makes and models, including body and paint repairs and renovations, along with an on-site parts store.",  "g": [
    "shop"
-  ],  "base": "lake elsinore",  "areas": [],  "region": "The Inland Empire",  "spec": "RV service, parts and repair shop",  "reg": "inland-empire"
+  ],  "base": "lake elsinore",  "areas": [],  "region": "The Inland Empire",  "spec": "RV service, parts and repair shop",  "reg": "inland-empire",  "id": "biz-064a1c6b05"
  },
  {  "n": "RV Ready",  "c": "Lake Elsinore, CA",  "p": "866-383-1409",  "u": "https://www.rvready4u.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "RV Ready is an RV dealership at 17999 Collier Ave in Lake Elsinore with a state-of-the-art service department. Its experienced technicians handle motorhome and towable trailer maintenance and repairs including coach and chassis equipment, wiring, awning repair, plumbing, solar panels, satellite systems, roof repair, slide-out repair and appliances, and work with RV insurance providers and manufacturer warranties.",  "g": [
    "shop"
-  ],  "base": "lake elsinore",  "areas": [],  "region": "The Inland Empire",  "spec": "RV dealer service center",  "reg": "inland-empire"
+  ],  "base": "lake elsinore",  "areas": [],  "region": "The Inland Empire",  "spec": "RV dealer service center",  "reg": "inland-empire",  "id": "biz-006c963618"
  },
  {  "n": "Redlands Truck & RV",  "c": "Redlands, CA",  "p": "909-792-0314",  "u": "https://www.redlandstruckservice.com/",  "t": "center",  "e": false,  "r": false,  "d": "Redlands Truck & RV is a family-owned and operated RV service center at 510 Amigos Drive in Redlands, in business since 1972. It performs chassis services, engine and generator services, tires and Hunter laser alignment, batteries, inverters and solar, ride and handling upgrades, paint and body, roof and vent work, awnings and slide toppers, appliances and tow car setup on all RV makes and models, and is a Spartan and Tiffin Powerglide chassis service center.",  "g": [
    "shop"
-  ],  "base": "redlands",  "areas": [],  "region": "The Inland Empire",  "spec": "RV chassis and coach service center",  "reg": "inland-empire"
+  ],  "base": "redlands",  "areas": [],  "region": "The Inland Empire",  "spec": "RV chassis and coach service center",  "reg": "inland-empire",  "id": "biz-589a332359"
  }
 ];
