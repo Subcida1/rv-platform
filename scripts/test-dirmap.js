@@ -73,6 +73,11 @@ W.RV_LISTINGS_CA = [{ n: 'Z', c: 'Redding', t: 'center', base: 'redding', addr: 
 ok(M.pick(['CA'], null, '', '')[0].base[0] === 40.5, 'a confirmed shop sits at its own coordinates');
 W.RV_LISTINGS_CA = CA;
 
+const co = { city: { redding: [40.6, -122.4], weed: [41.4, -122.4] } };
+const got = M.served({ base: 'redding', areas: ['weed', 'redding', 'nowhere'] }, co);
+ok(got.length === 2 && got[0][0] === 40.6, 'coverage is each known town once, home first');
+ok(M.served({ areas: ['nowhere'] }, co).length === 0, 'unknown towns are skipped');
+
 ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
 ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
 const pages = fs.readdirSync(path.join(ROOT, 'directory')).filter(f => f.endsWith('.html'));

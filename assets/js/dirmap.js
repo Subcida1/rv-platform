@@ -41,6 +41,16 @@
       : 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(x.n + ', ' + x.addr);
   }
 
+  // the towns a business that travels works in: home first, then each it names, as far as we know them
+  function served(x, co) {
+    var seen = {};
+    return [x.base].concat(x.areas || []).filter(function (t) {
+      if (!t || !co.city[t] || seen[t]) return false;
+      seen[t] = true;
+      return true;
+    }).map(function (t) { return co.city[t]; });
+  }
+
   /* Every business of the given states that passes the filters, best first. With a reader's point,
      those in or serving their town lead, then the rest by distance; another state's business is
      only listed within ACROSS_MILES of them or when it names their town. */
@@ -122,7 +132,7 @@
   }
 
   window.RVDirMap = { pick: pick, read: read, point: point, within: within, boxed: boxed,
-    markerKind: markerKind, directions: directions };
+    markerKind: markerKind, directions: directions, served: served };
 
   var $ = function (id) { return document.getElementById(id); };
   var box = $('dm'), list = $('dm-res'), input = $('dm-q'), chips = $('dm-kind'),
@@ -335,6 +345,7 @@
     cards.forEach(function (li, n) { if (li.classList.contains('open')) k = n; });
     opened = '';
     expand(-1);
+    cover();
     marks.forEach(function (m) { m.getElement().classList.remove('on'); });
     cards.forEach(function (li) { li.classList.remove('on'); });
     address('');
@@ -352,6 +363,7 @@
     var r = view[i];
     opened = r.x.id || '';
     expand(i);
+    cover();
     cards.forEach(function (li, k) { li.classList.toggle('on', k === i); });
     marks.forEach(function (m) { m.getElement().classList.toggle('on', m.row === i); });
     address(opened);
@@ -435,6 +447,22 @@
     });
   }
 
+  /* WHERE THEY COME TO. The open profile's served towns, when it travels; else, under "Comes to
+     you", the home town of every business listed, so that map is not blank. Never a pin. */
+  function cover() {
+    var src = map && map.getSource && map.getSource('coverage');
+    if (!src) return;
+    var open = view.filter(function (r) { return opened && r.x.id === opened; })[0];
+    var pts = [];
+    if (open && open.x.t !== 'center') pts = served(open.x, coords(open.st));
+    else if (!open && kind === 'mobile') {
+      view.forEach(function (r) { if (r.base) pts.push(r.base); });
+    }
+    src.setData({ type: 'FeatureCollection', features: pts.map(function (p) {
+      return { type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: [p[1], p[0]] } };
+    }) });
+  }
+
   function camera() {
     if (!map) return;
     var s = current && stateOf(current);
@@ -506,6 +534,7 @@
       var show = -1;
       view.forEach(function (r, i) { if (opened && r.x.id === opened) show = i; });
       if (show > -1) { reveal(show); expand(show); cards[show].classList.add('on'); }
+      cover();
     });
   }
 
@@ -696,6 +725,7 @@
     var key = el('p', 'dm-key');
     key.appendChild(el('span', 'dm-key-shop', 'Shop address'));
     key.appendChild(el('span', 'dm-key-approx', 'Somewhere in town'));
+    key.appendChild(el('span', 'dm-key-area', 'Area served'));
     mapEl.appendChild(key);
     map.addControl(new window.maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     map.on('moveend', function (e) {
@@ -708,7 +738,12 @@
       map.addLayer({ id: 'state-line', type: 'line', source: 'state',
         layout: { 'line-join': 'round' },
         paint: { 'line-color': ink, 'line-width': 2 } });
+      map.addSource('coverage', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+      map.addLayer({ id: 'coverage', type: 'circle', source: 'coverage',
+        paint: { 'circle-color': ink, 'circle-opacity': 0.18, 'circle-radius': 18,
+          'circle-stroke-color': ink, 'circle-stroke-width': 1, 'circle-stroke-opacity': 0.45 } });
       outline();
+      cover();
     });
     pins();
     if (user) camera();
