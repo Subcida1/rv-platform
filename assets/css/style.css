@@ -5552,17 +5552,15 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
   }
 }
 
-/* Photo shelf tiles (2026-12-09): photo on top, title and text below. Only a shelf
-   whose every card has a photograph carries these, so photos and line icons never
-   sit side by side. Phones and desktop both show the photo; each size has its own
-   block below. The phone arrow boxes are one PHOTO tall: tile width x 3/4, so
-   82 -> 61.5 and 66 -> 49.5. The credit line shows wherever the photos do. */
+/* Photo shelf tiles (2026-12-09): photo on top, title and text below. Phones and
+   desktop both show the photo; each size has its own block below. The phone arrow
+   boxes are one PHOTO tall: tile width x 3/4, so 82 -> 61.5 and 66 -> 49.5. The
+   credit line shows wherever the photos do. The icon sits in the open space at the
+   right of the title (2026-12-11): see the block at the end of this section. */
 .shelf-credits{display:block;margin:var(--space-3) 0;font-size:var(--fs-xs);color:var(--text-3)}
 .shelf-credits a{text-decoration:underline}
 .guide-ic .shelf-photo,
 .sys-head .shelf-photo{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.guide-ic .shelf-photo ~ .ic,
-.sys-head .shelf-photo ~ .sys-ic{display:none}
 @media (min-width: 721px){
   .guide-grid .guide-card .guide-ic:has(.shelf-photo),
   .sys-grid.parts-grid .sys-card .sys-head:has(.shelf-photo){
@@ -5583,6 +5581,62 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 @media (max-width: 640px){
   .guide-grid>.guide-card.man-tile:has(.shelf-photo){flex-direction:column;align-items:stretch}
   .guide-grid>.guide-card.man-tile:has(.shelf-photo) .guide-body{padding:0 16px 16px}
+}
+
+/* The icon in the open space (2026-12-11). A photo tile keeps its photograph on top and
+   its icon at the right of the title and text, where the tile had room. The photo slot
+   (.guide-ic on a guide or manual tile, .sys-head on a system card) is taken out of the
+   box model with display:contents, so its photograph, icon and count become cells of the
+   tile's own grid: photo across the top, text in the left column, icon in the right. The
+   markup is unchanged, so the card-images generator and the manuals builder still write
+   the same slot, and a tile without a photograph keeps its icon at the top-left. Its
+   wash is a flat tint, not a gradient, because the gradient allowlist in
+   scripts/check-style.py is frozen. */
+.guide-grid .guide-card:has(.shelf-photo){display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto 1fr;align-items:stretch}
+.guide-grid .guide-card:has(.shelf-photo) .guide-ic{display:contents}
+.guide-grid .guide-card:has(.shelf-photo) .guide-ic .shelf-photo{
+  grid-column:1 / -1;grid-row:1;position:static;width:100%;height:auto;aspect-ratio:4/3;
+  object-fit:cover;border-radius:var(--radius-sm)}
+.guide-grid .guide-card:has(.shelf-photo) .guide-body{grid-column:1;grid-row:2;align-self:stretch}
+.guide-grid .guide-card:has(.shelf-photo) .guide-ic>.ic{
+  grid-column:2;grid-row:2;justify-self:end;align-self:start;display:block;
+  box-sizing:border-box;width:52px;height:52px;padding:var(--space-3);
+  border:1px solid var(--border-2);border-radius:50%;background:var(--tint-bg);
+  color:var(--brand-deep);transition:border-color .18s ease}
+.guide-grid .guide-card:has(.shelf-photo):hover .guide-ic>.ic{border-color:var(--b1)}
+/* A manual tile pads its children, not its card, so its photo, text and icon all sit 22px in. */
+.guide-grid .man-tile.guide-card:has(.shelf-photo) .shelf-photo{width:calc(100% - 44px);margin:22px 0 0 22px}
+.guide-grid .man-tile.guide-card:has(.shelf-photo) .guide-body{padding:22px 0 22px 22px}
+.guide-grid .man-tile.guide-card:has(.shelf-photo) .guide-ic>.ic{margin:22px 22px 0 0}
+@media (max-width: 640px){
+  .guide-grid .guide-card:has(.shelf-photo) .guide-ic>.ic{width:40px;height:40px;padding:var(--space-2)}
+  .guide-grid .man-tile.guide-card:has(.shelf-photo) .shelf-photo{width:100%;margin:0}
+  .guide-grid .man-tile.guide-card:has(.shelf-photo) .guide-body{padding:0 0 16px 16px}
+  .guide-grid .man-tile.guide-card:has(.shelf-photo) .guide-ic>.ic{margin:0}
+  /* the icon takes the text's right edge, so the text is narrower here: four lines, not a clipped third */
+  .guide-grid .man-tile.guide-card:has(.shelf-photo) .guide-meta{-webkit-line-clamp:4}
+}
+.sys-grid.parts-grid .sys-card:has(.shelf-photo){
+  position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto 1fr;
+  column-gap:var(--space-2);align-items:stretch}
+.sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-head{display:contents}
+.sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-head .shelf-photo{
+  grid-column:1 / -1;grid-row:1;position:static;width:100%;height:auto;aspect-ratio:4/3;
+  object-fit:cover;border-radius:var(--radius-sm)}
+.sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-t{grid-column:1;grid-row:2;align-self:start}
+.sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-p{grid-column:1 / -1;grid-row:3}
+.sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-head .sys-ic{
+  grid-column:2;grid-row:2;justify-self:end;align-self:start;display:block}
+.sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-head .sys-ic .ic{
+  display:block;width:44px;height:44px;padding:0;border:0;border-radius:0;background:none;box-sizing:border-box}
+@media (min-width: 721px){
+  /* the count pill sat under the photograph on desktop, so it stays out of sight and
+     stays readable to a screen reader, as before */
+  .sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-n{
+    position:absolute;width:1px;height:1px;margin:0;padding:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+@media (max-width: 720px){
+  .sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-ic{margin-right:var(--space-4)}  /* the phone title is inset 16px */
 }
 
 
