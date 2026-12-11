@@ -569,7 +569,7 @@ def map_text(h1, browse):
       <p class="dm-note" id="dm-note" role="status"></p>
       <ol class="dm-res" id="dm-res"></ol>
       <button class="btn btn-gb dm-more" type="button" id="dm-more" hidden>Show more</button>
-      <p class="dm-foot">Distance is to each business's home town. <a class="link" href="%s">%s</a></p>
+      <p class="dm-foot">Distance is to the shop, or to the business's home town. <a class="link" href="%s">%s</a></p>
     </div>
   </section>""" % (h1, chips, browse[0], browse[1])
 

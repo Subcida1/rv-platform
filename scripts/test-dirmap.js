@@ -60,6 +60,19 @@ ok(inBox.length > 0 && inBox.every(r => r.base[1] >= box[0] && r.base[1] <= box[
 ok(M.within(['CA'], box, redding, '', '')[0].d < 3, 'inside an area the nearest to the reader leads');
 ok(M.boxed(box).join() === 'CA', 'a map box names the states it touches');
 
+ok(M.markerKind({ t: 'center', ll: [36, -121], addr: 'a' }) === 'shop', 'a confirmed shop gets a solid pin');
+ok(M.markerKind({ t: 'both' }) === 'approx', 'an unconfirmed shop is hollow');
+ok(M.markerKind({ t: 'center', addr: 'a' }) === 'approx', 'an address the geocoder could not place stays hollow');
+ok(M.markerKind({ t: 'mobile' }) === null, 'a mobile business has no shop marker');
+ok(M.directions({ t: 'center', n: 'A & B', addr: '1 Elm St, Chico, CA 95926' }) ===
+  'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent('A & B, 1 Elm St, Chico, CA 95926'),
+  'directions name the business and its address');
+ok(M.directions({ t: 'center', n: 'A' }) === '', 'no address, no directions');
+ok(M.directions({ t: 'mobile', n: 'A', addr: 'x' }) === '', 'nor for a mobile business');
+W.RV_LISTINGS_CA = [{ n: 'Z', c: 'Redding', t: 'center', base: 'redding', addr: 'a', ll: [40.5, -122.3] }];
+ok(M.pick(['CA'], null, '', '')[0].base[0] === 40.5, 'a confirmed shop sits at its own coordinates');
+W.RV_LISTINGS_CA = CA;
+
 ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
 ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
 const pages = fs.readdirSync(path.join(ROOT, 'directory')).filter(f => f.endsWith('.html'));

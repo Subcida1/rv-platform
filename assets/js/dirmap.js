@@ -33,6 +33,14 @@
   function listings(code) { return window['RV_LISTINGS_' + code] || []; }
   function coords(code) { return window['RV_COORDS_' + code] || { city: {}, zip: {} }; }
 
+  /* WHAT THE MAP MAY CLAIM. A solid pin only for a shop we have coordinates for; any other shop is
+     "somewhere in town"; a mobile business comes to the reader, so it has no shop to mark. */
+  function markerKind(x) { return x.t === 'mobile' ? null : x.ll ? 'shop' : 'approx'; }
+  function directions(x) {
+    return x.t === 'mobile' || !x.addr ? ''
+      : 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(x.n + ', ' + x.addr);
+  }
+
   /* Every business of the given states that passes the filters, best first. With a reader's point,
      those in or serving their town lead, then the rest by distance; another state's business is
      only listed within ACROSS_MILES of them or when it names their town. */
@@ -50,7 +58,7 @@
           var hay = [x.n, x.c, (x.g || []).join(' '), x.spec || ''].join(' ').toLowerCase();
           if (!words.every(function (w) { return hay.indexOf(w) > -1; })) return;
         }
-        var base = x.base ? co.city[x.base] || null : null;
+        var base = x.ll || (x.base ? co.city[x.base] || null : null);
         var d = base && user ? miles(user.ll, base) : null;
         var home = !!user && code === user.st;
         var serves = home && (x.areas || []).indexOf(user.town) > -1;
@@ -113,7 +121,8 @@
     }).map(function (s) { return s.c; });
   }
 
-  window.RVDirMap = { pick: pick, read: read, point: point, within: within, boxed: boxed };
+  window.RVDirMap = { pick: pick, read: read, point: point, within: within, boxed: boxed,
+    markerKind: markerKind, directions: directions };
 
   var $ = function (id) { return document.getElementById(id); };
   var box = $('dm'), list = $('dm-res'), input = $('dm-q'), chips = $('dm-kind'),
@@ -191,6 +200,7 @@
     var who = el('div', 'dm-who');
     who.appendChild(name);
     who.appendChild(el('p', 'dm-where', [KINDS[x.t], where, mileage(r)].filter(Boolean).join(' \u00b7 ')));
+    if (x.addr) who.appendChild(el('p', 'dm-where dm-addr', x.addr));
     head.appendChild(who);
     if (x.ph && x.ph.length) head.appendChild(photo(x, x.ph[0], 'dm-thumb'));
     li.appendChild(head);
@@ -206,8 +216,14 @@
     li.appendChild(el('p', 'dm-desc', about(x)));
 
     var acts = el('p', 'dm-acts');
+    var route = directions(x);
+    if (route) {
+      var go_ = el('a', 'btn btn-primary btn-sm', 'Directions');
+      go_.href = route; go_.target = '_blank'; go_.rel = 'noopener';
+      acts.appendChild(go_);
+    }
     if (x.p) {
-      var call = el('a', 'btn btn-primary btn-sm', 'Call ' + x.p);
+      var call = el('a', 'btn ' + (route ? 'btn-gb' : 'btn-primary') + ' btn-sm', 'Call ' + x.p);
       call.href = 'tel:' + String(x.p).replace(/[^0-9+]/g, '');
       acts.appendChild(out(call, r, 'tel'));
     }
@@ -366,20 +382,24 @@
       });
       return;
     }
+    function pin(r, i, offset) {
+      var hollow = markerKind(r.x) === 'approx';
+      var dot = el('button', hollow ? 'dm-pin approx' : 'dm-pin');
+      dot.type = 'button';
+      var label = r.x.n + (hollow ? ', somewhere in ' + title(r.x.base || r.x.c) : '');
+      dot.setAttribute('aria-label', label);
+      dot.title = label;
+      mark(dot, [r.base[1], r.base[0]], offset).row = i;
+      dot.addEventListener('click', function (e) { e.stopPropagation(); select(i, true); });
+    }
     // ZOOMED IN (CLUSTER_OFF and closer) every business keeps its own pin. Duplicates at one
     // address fan out in a ring so each one can be tapped.
     if (map.getZoom() >= CLUSTER_OFF) {
       var taken = {};
       view.forEach(function (r, i) {
-        if (!r.base) return;
+        if (!r.base || !markerKind(r.x)) return;
         var key = r.base.join(), n = taken[key] = (taken[key] || 0) + 1, a = n * 2.4;
-        var dot = el('button', 'dm-pin');
-        dot.type = 'button';
-        var m = mark(dot, [r.base[1], r.base[0]], n > 1 ? [Math.cos(a) * 24, Math.sin(a) * 24] : null);
-        dot.setAttribute('aria-label', r.x.n);
-        dot.title = r.x.n;
-        m.row = i;
-        dot.addEventListener('click', function (e) { e.stopPropagation(); select(i, true); });
+        pin(r, i, n > 1 ? [Math.cos(a) * 24, Math.sin(a) * 24] : null);
       });
       return;
     }
@@ -388,7 +408,7 @@
     // business within CLUSTER_PX of it. Bubbles are CLUSTER_PX apart, so none of them overlap.
     var pts = [];
     view.forEach(function (r, i) {
-      if (r.base) pts.push({ i: i, r: r, p: map.project([r.base[1], r.base[0]]) });
+      if (r.base && markerKind(r.x)) pts.push({ i: i, r: r, p: map.project([r.base[1], r.base[0]]) });
     });
     var placed = {};
     pts.forEach(function (seed) {
@@ -399,16 +419,7 @@
         var dx = b.p.x - seed.p.x, dy = b.p.y - seed.p.y;
         if (dx * dx + dy * dy < CLUSTER_PX * CLUSTER_PX) { placed[b.i] = true; group.push(b); }
       });
-      if (group.length === 1) {
-        var dot = el('button', 'dm-pin');
-        dot.type = 'button';
-        var m = mark(dot, [seed.r.base[1], seed.r.base[0]]);
-        dot.setAttribute('aria-label', seed.r.x.n);
-        dot.title = seed.r.x.n;
-        m.row = seed.i;
-        dot.addEventListener('click', function (e) { e.stopPropagation(); select(seed.i, true); });
-        return;
-      }
+      if (group.length === 1) { pin(seed.r, seed.i); return; }
       var b = el('button', 'dm-count', String(group.length));
       b.type = 'button';
       mark(b, [seed.r.base[1], seed.r.base[0]]);
@@ -682,6 +693,10 @@
         cooperativeGestures: !!(window.matchMedia && window.matchMedia('(max-width:840px)').matches),
       });
     } catch (e) { return noMap(); }
+    var key = el('p', 'dm-key');
+    key.appendChild(el('span', 'dm-key-shop', 'Shop address'));
+    key.appendChild(el('span', 'dm-key-approx', 'Somewhere in town'));
+    mapEl.appendChild(key);
     map.addControl(new window.maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     map.on('moveend', function (e) {
       if (e.originalEvent) follow();

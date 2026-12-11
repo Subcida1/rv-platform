@@ -5472,6 +5472,13 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 /* The tap target is 24px (axe target-size minimum); the visible dot is still the 18px ring it was. */
 .dm-pin{width:24px;height:24px;box-sizing:border-box;padding:0;border:3px solid transparent;border-radius:50%;background:var(--tint-ink) padding-box;box-shadow:inset 0 0 0 3px var(--surface);filter:drop-shadow(0 1px 2px var(--glow));cursor:pointer}
 .dm-pin.on{width:28px;height:28px;background:var(--gold) padding-box;box-shadow:inset 0 0 0 3px var(--surface),0 0 0 2px var(--gold-deep);z-index:2}
+/* a shop we cannot place yet: a ring, not a dot */
+.dm-pin.approx{background:var(--surface) padding-box;box-shadow:inset 0 0 0 4px var(--tint-ink)}
+.dm-pin.approx.on{background:var(--surface) padding-box;box-shadow:inset 0 0 0 4px var(--gold-deep),0 0 0 2px var(--gold)}
+.dm-key{position:absolute;left:8px;bottom:8px;z-index:3;display:flex;flex-wrap:wrap;gap:4px 12px;max-width:calc(100% - 56px);margin:0;padding:6px 10px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);font-size:var(--fs-xs);color:var(--text)}
+.dm-key span{display:flex;align-items:center;gap:6px}
+.dm-key span::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--tint-ink)}
+.dm-key .dm-key-approx::before{background:var(--surface);box-shadow:inset 0 0 0 3px var(--tint-ink)}
 @media(max-width:840px){
   .dm-live .dm-map{height:40vh;min-height:240px}
 }
