@@ -26,6 +26,7 @@ WHAT T RUNS, in order, when a claim arrives:
     python3 scripts/claims.py list                     what is waiting
     python3 scripts/claims.py show <id>                everything the claimant sent
     python3 scripts/claims.py approve <id> --proof callback --phone 541-555-0123 --yes
+    (--desc "..." publishes your edit of their description instead of theirs)
     python3 scripts/claims.py reject <id> --note "not the owner" --yes
     python3 scripts/claims.py revoke <id> --yes        undo an approval
 
@@ -39,9 +40,11 @@ Run: python3 scripts/claims.py --self-test    prove the SQL builder before using
 
 import argparse
 import glob
+import importlib.util
 import json
 import os
 import re
+import shlex
 import subprocess
 import sys
 import time
@@ -111,7 +114,35 @@ def weak_email(addr):
 
 # ---------------------------------------------------------------- SQL builders
 
-def sql_approve(claim, phone, website, tier, proof, note, now):
+def house_copy(text):
+    """(fixed_text, problems). An owner's words are published as our page, so they meet the
+    same hard rules or the build refuses them: no long dashes or middots, "RV" for the
+    vehicle, American spelling. Caught here, where a person can still choose the wording,
+    instead of twenty minutes into the site check."""
+    spec = importlib.util.spec_from_file_location(
+        "check_spelling", os.path.join(os.path.dirname(os.path.abspath(__file__)), "check-spelling.py"))
+    spelling = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(spelling)
+    rules = [(r"\s*[\u2014\u2013\u00b7]\s*", ", ", "long dash or middot"),
+             (r"\br" r"ig(s?)\b", r"RV\1", "slang for RV")]
+    rules += [(r"\b%s\b" % re.escape(uk), us, '"%s"' % uk) for uk, us in spelling.WORD_LIST.items()]
+    problems = []
+    for pattern, repl, label in rules:
+        text, hits = re.subn(pattern, repl, text, flags=re.I)
+        if hits:
+            problems.append(label)
+    return text, problems
+
+
+def require_house_copy(desc):
+    fixed, problems = house_copy(desc)
+    if problems:
+        sys.exit("the description breaks the site's copy rules (%s), so the build would refuse "
+                 "it.\n  Publish an edited version with --desc. Suggested:\n  --desc %s"
+                 % (", ".join(problems), shlex.quote(fixed)))
+
+
+def sql_approve(claim, phone, website, tier, proof, note, now, desc=None):
     """The one function that puts a value where a page can see it.
 
     Three statements, in this order on purpose: the audit line is written before the
@@ -128,18 +159,20 @@ def sql_approve(claim, phone, website, tier, proof, note, now):
         "UPDATE claims SET status='approved',decided_at=%d,decision_note=%s WHERE id=%s;"
         % (now, q(note), sid),
         "INSERT INTO listing_record "
-        "(listing_key,tier,phone,website,proof,source_claim_id,version,updated_at) VALUES "
-        "(%s,%s,%s,%s,%s,%s,1,%d) "
+        "(listing_key,tier,phone,website,proof,source_claim_id,version,updated_at,description) VALUES "
+        "(%s,%s,%s,%s,%s,%s,1,%d,%s) "
         "ON CONFLICT(listing_key) DO UPDATE SET "
         "tier=excluded.tier,"
         "phone=COALESCE(excluded.phone,listing_record.phone),"
         "website=COALESCE(excluded.website,listing_record.website),"
+        "description=COALESCE(excluded.description,listing_record.description),"
         "proof=excluded.proof,"
         "source_claim_id=excluded.source_claim_id,"
         "version=listing_record.version+1,"
         "updated_at=excluded.updated_at;"
         % (q(claim["listing_key"]), q(tier), q(phone) if phone else "NULL",
-           q(website) if website else "NULL", q(proof), sid, now),
+           q(website) if website else "NULL", q(proof), sid, now,
+           q(desc) if desc else "NULL"),
     ]
     return stmts
 
@@ -256,7 +289,7 @@ def sql_revoke_override(claim_id):
 def sql_select_claim(claim_id):
     return ("SELECT id,listing_key,business,city,state,email,email_norm,email_domain,"
             "claimant_name,new_phone,new_website,note,status,created_at,confirmed_at,"
-            "decided_at,decision_note,kind,type,services,areas,photo_urls,photos_n,license_ok "
+            "decided_at,decision_note,kind,type,services,areas,photo_urls,photos_n,license_ok,new_desc "
             "FROM claims WHERE id LIKE %s ORDER BY created_at DESC LIMIT 5;"
             % q(str(claim_id) + "%"))
 
@@ -267,7 +300,7 @@ def sql_list(status, limit):
         if status not in STATUSES:
             sys.exit("unknown status: %s (one of %s)" % (status, ", ".join(STATUSES)))
         where = " WHERE status=%s" % q(status)
-    return ("SELECT id,listing_key,business,city,state,email,status,kind,new_phone,new_website,"
+    return ("SELECT id,listing_key,business,city,state,email,status,kind,new_phone,new_website,new_desc,"
             "created_at FROM claims%s ORDER BY created_at DESC LIMIT %d;" % (where, int(limit)))
 
 
@@ -359,6 +392,8 @@ def cmd_list(args):
             pend.append("phone " + str(r["new_phone"]))
         if r.get("new_website"):
             pend.append("site " + str(r["new_website"]))
+        if r.get("new_desc"):
+            pend.append("description")
         weak = " !weak-email" if weak_email(r.get("email")) else ""
         print("%-9s %-8s %-6s %-46s %-24s %s" % (
             str(r.get("id"))[:8], r.get("status"), ago(r.get("created_at")),
@@ -407,6 +442,7 @@ def cmd_show(args):
                   "hand on the right record.")
     print("new phone     %s" % (r.get("new_phone") or "(none)"))
     print("new website   %s" % (r.get("new_website") or "(none)"))
+    print("new text      %s" % (r.get("new_desc") or "(none)"))
     if r.get("photo_urls"):
         print("photo links   %s" % r.get("photo_urls"))
     if r.get("photos_n"):
@@ -444,9 +480,11 @@ def build_new_payload(claim, args, data):
     if args.region not in regions:
         sys.exit("region %r is not declared in the state page. One of: %s"
                  % (args.region, ", ".join(sorted(regions))))
-    if not args.desc or len(args.desc.strip()) < 40:
+    desc = (args.desc if args.desc is not None else claim.get("new_desc") or "").strip()
+    if len(desc) < 40:
         sys.exit("a new listing needs --desc: a description is a required field on every "
                  "record and an empty one would trip validate()")
+    require_house_copy(desc)
     areas = [city]
     for a in (claim.get("areas") or "").split(","):
         a = a.strip()
@@ -461,7 +499,7 @@ def build_new_payload(claim, args, data):
         "c": city + (", " + st if st else ""),
         "p": args.phone or claim.get("new_phone") or "",
         "t": claim.get("type") or "mobile",
-        "d": args.desc.strip(),
+        "d": desc,
         "g": tags,
         "base": city,
         "areas": areas,
@@ -519,9 +557,12 @@ def cmd_approve(args):
                  % (claim["id"][:8], claim.get("listing_key"), "; ".join(near) or "none"))
     phone = args.phone if args.phone is not None else claim.get("new_phone")
     website = args.website if args.website is not None else claim.get("new_website")
-    if not phone and not website:
-        sys.exit("nothing to publish: the claim asks for no phone or website change. "
+    desc = (args.desc if args.desc is not None else claim.get("new_desc") or "").strip()
+    if not phone and not website and not desc:
+        sys.exit("nothing to publish: the claim asks for no phone, website or description change. "
                  "Use `reject --note ...` if that is what you decided.")
+    if desc:
+        require_house_copy(desc)
     if args.tier == "verified" and args.proof == "manual" and not args.force:
         sys.exit("tier=verified with proof=manual is a claim of verification with no evidence. "
                  "Use --proof domain_email (their mailbox is on the listing's domain) or "
@@ -536,9 +577,11 @@ def cmd_approve(args):
         print("phone     %s   << goes live on the next publish" % phone)
     if website:
         print("website   %s   << goes live on the next publish" % website)
+    if desc:
+        print("text      %s   << goes live on the next publish" % desc)
     print("tier      %s   proof %s" % (args.tier, args.proof))
     print("")
-    run(sql_approve(claim, phone, website, args.tier, args.proof, args.note, int(time.time())),
+    run(sql_approve(claim, phone, website, args.tier, args.proof, args.note, int(time.time()), desc),
         args.yes, "approve %s" % claim["id"][:8])
     return 0
 
@@ -657,6 +700,14 @@ def self_test():
     ok(parsed and parsed[0]["id"] == "x", "wrangler's list-of-results JSON parses")
     ok(parse_d1_json('{"results":[{"id":"y"}]}') == [{"id": "y"}], "the older single-object shape parses")
 
+    ok(house_copy("Colour matched r" "igs \u2014 fast.")[0] == "color matched RVs, fast.",
+       "a description that breaks the copy rules comes back with a fixed version")
+    ok(house_copy("Mobile RV repair in Woodland.") == ("Mobile RV repair in Woodland.", []),
+       "a clean description is left alone")
+    ok("description=COALESCE(excluded.description,listing_record.description)" in
+       "\n".join(sql_approve(claim, None, None, "claimed", "callback", "", 1750000000, "New text")),
+       "approving a description writes it to the override")
+
     print("\n%d failure(s)" % failed)
     return 1 if failed else 0
 
@@ -675,7 +726,7 @@ def main():
     p.add_argument("claim")
     p.set_defaults(func=cmd_show)
 
-    p = sub.add_parser("approve", help="publish a phone/website override")
+    p = sub.add_parser("approve", help="publish a phone/website/description override")
     p.add_argument("claim")
     p.add_argument("--phone", default=None, help="defaults to the pending value")
     p.add_argument("--website", default=None, help="defaults to the pending value")
@@ -687,7 +738,7 @@ def main():
                    help="a claim whose listing key has no record: acknowledge it and publish anyway")
     p.add_argument("--region", default=None,
                    help="new listings: the region key the record files under (required)")
-    p.add_argument("--desc", default=None, help="new listings: the description to publish")
+    p.add_argument("--desc", default=None, help="the description to publish; defaults to the pending one")
     p.add_argument("--tags", default=None, help="new listings: comma-separated service tags")
     p.add_argument("--photo", action="append", default=[],
                    help="new listings: a repo-relative photo path, repeatable")

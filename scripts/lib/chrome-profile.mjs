@@ -197,8 +197,8 @@ function holdersOf(dir) {
   }
 }
 
-/** SIGKILL whatever holds an ABANDONED cdp-* profile open, then delete it, then remove stale
- *  flatpak socket files. A profile a live run is still using is left alone (profileInUse). */
+/** SIGKILL whatever holds an ABANDONED cdp-* profile open, then delete it, then remove stray
+ *  flatpak temp files. A profile a live run is still using is left alone (profileInUse). */
 export function sweepOrphanProfiles({ quiet = false } = {}) {
   const killed = [];
   const removed = [];
@@ -304,13 +304,14 @@ export function singletonInUse(entry, procs = chromeBrowserProcesses()) {
   return procs.some((p) => p.startedMs <= mtimeMs + SINGLETON_SLACK_MS);
 }
 
-/** Flatpak Chrome leaves one singleton dir (`com.google.Chrome.<ID>`) per launch, holding only
- *  SingletonCookie/SingletonLock symlinks, plus one socket file per launch, in its sandbox tmp.
- *  Nothing else removes them: measured 2026-11-26, 308 dirs plus ~570 files and 57 MB, dating
- *  back a day. They are not a cdp- profile, so the profile sweep above never sees them. Remove
- *  ONLY entries nothing is using -- a live instance's own dir and socket must stay, and a running
- *  desktop Chrome's must stay too, which is the whole point of singletonInUse(). Returns how many
- *  were removed. */
+/** Remove stray `.com.google.Chrome.*` FILES from the flatpak sandbox tmp, and never a directory.
+ *
+ *  The directories (`com.google.Chrome.<ID>/`) are how a running Chrome is found. Delete the live
+ *  one and the next launch cannot hand over to it: it either dies, or starts a SECOND browser on
+ *  the same profile, which shows the Google account as paused (seen 2026-12-09). No test here can
+ *  prove from outside the sandbox that a directory is dead, and a leftover one holds only a socket
+ *  and a symlink or two, so they are left for the next reboot to clear. Returns how many files were
+ *  removed. */
 export function sweepStaleSockets() {
   const sb = sandboxTmp();
   if (!sb) return 0;
@@ -321,30 +322,14 @@ export function sweepStaleSockets() {
   for (const e of entries) {
     if (!e.startsWith('com.google.Chrome.') && !e.startsWith('.com.google.Chrome.')) continue;
     const full = path.join(sb, e);
-    // A running browser's handoff state, first proof. lsof below is the second, and it is the
-    // weaker one on this box -- it cannot see inside the sandbox at all.
+    try { if (fs.lstatSync(full).isDirectory()) continue; } catch { continue; }
+    // A file a running browser may have written is left alone, as is one lsof can name a holder for.
     if (singletonInUse(full, procs)) continue;
-    const held = holdersOf(full);           // lsof +D walks a dir; for a file it names the holder
-    // For a bare file, holdersOf's +D flag is wrong, so check directly too.
-    let live = held.length > 0;
-    if (!live) {
-      try {
-        const out = execFileSync('lsof', ['-t', full], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
-        live = out.trim().length > 0;
-      } catch { /* nothing holds it -- removable */ }
-    }
-    if (live) continue;                     // a live chrome owns it; leave it alone
-    // Never remove anything substantial: a real profile has content. These singleton dirs hold
-    // only the Singleton* symlinks, so cap the whole thing at a few KB as a second guard beyond
-    // the liveness check -- if it is bigger, it is not ours to delete.
     try {
-      const st = fs.lstatSync(full);
-      if (st.isDirectory()) {
-        const inner = fs.readdirSync(full);
-        if (inner.length > 8 || inner.some((f) => !/^Singleton/.test(f))) continue;
-      }
-    } catch { continue; }
-    try { fs.rmSync(full, { recursive: true, force: true }); n += 1; } catch {}
+      const out = execFileSync('lsof', ['-t', full], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+      if (out.trim().length > 0) continue;
+    } catch { /* nothing holds it -- removable */ }
+    try { fs.rmSync(full, { force: true }); n += 1; } catch {}
   }
   return n;
 }

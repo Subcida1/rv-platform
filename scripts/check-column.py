@@ -44,6 +44,7 @@ ALLOW = {
     "page-foot": "the closing line, centred by its own rule, bare on 61 pages by design",
     "hub-jump": "the sticky jump bar, which has to span the viewport to stay stuck",
     "hero": "the homepage hero, full-bleed by design",
+    "dm": "the state directory list and map, edge to edge so the map gets the width",
     "phone-bar": "the mobile action bar",
     "tool-fullbleed": "the calculator mount. A tool is an app, not a block of prose, so on a phone "
                       "it must run to the viewport edge rather than sit inside the 24px-gutter "

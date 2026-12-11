@@ -5,11 +5,11 @@ window.RV_LISTINGS_NY = [
  {  "n": "NYCRV",  "c": "New York City, Nassau and part of Suffolk counties",  "p": "(347) 549-9877",  "u": "https://nycrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "NYCRV is a mobile RV repair service based in Brooklyn with no shop that comes to you. It services New York City, Nassau and part of Suffolk counties, doing RV appliance repair, electrical troubleshooting and upgrades of 12V and 120V components, and plumbing repairs. It offers same-day (4-hour) or next day (24-hour) emergency service and specializes in custom solar power solutions for RVs. It does not work on engine or auto mechanics, generators, body work, windows or glass, awnings, full roof replacements, slide rooms, or leveler systems and hydraulics.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "New York City, Nassau and part of Suffolk counties",  "spec": "Does not work on engine or auto mechanics, generators, body work, windows or glass, awnings, full roof replacements, slide rooms, or leveler systems and hydraulics.",  "reg": "new-york-city-ny"
+  ],  "base": null,  "areas": [],  "region": "New York City, Nassau and part of Suffolk counties",  "spec": "Does not work on engine or auto mechanics, generators, body work, windows or glass, awnings, full roof replacements, slide rooms, or leveler systems and hydraulics.",  "reg": "new-york-city-ny",  "id": "biz-1902f480ec"
  },
  {  "n": "Linny's Mobile RV Repair",  "c": "Lake George, NY",  "p": "518-538-3674",  "u": "https://www.linnysmobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Linny's Mobile RV Repair is a family-owned mobile RV repair service that comes to your campground, driveway, or RV park. It offers A/C cleaning, repairs and full replacements, refrigerator, furnace and water heater service, and awning, slide topper and slide system repairs. It also does electrical and battery system diagnostics and general RV maintenance and troubleshooting. It is based in Lake George and books the 2026 season from May.",  "g": [
    "mobile tech"
-  ],  "base": "lake george",  "areas": [],  "region": null,  "spec": "No towing.",  "reg": "north-country-ny"
+  ],  "base": "lake george",  "areas": [],  "region": null,  "spec": "No towing.",  "reg": "north-country-ny",  "id": "biz-a615ecc16c"
  },
  {  "n": "That RV Guy Craig",  "c": "Lake George + 25 mi (Queensbury, Glens Falls, Warrensburg)",  "p": "903-681-4718",  "u": "https://thatrvguycraig.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "That RV Guy Craig is a mobile RV repair service run by Craig Cobb, an RVDA / RVIA certified mobile RV tech with more than 15 years of RV repair experience. He comes directly to your campground, seasonal site, home, or storage location, and diagnoses and repairs RV air conditioners, furnaces, water heaters, refrigerators, electrical systems, plumbing, awnings, slide-outs and appliances. He is based in Lake George and works within a 25 mile radius, including Queensbury, Glens Falls and Warrensburg. He is mobile only and does not work on generators, anything under the hood, tires or wheels, black tanks, windshields, suspension, or oil changes.",  "g": [
    "mobile tech"
@@ -17,97 +17,97 @@ window.RV_LISTINGS_NY = [
    "queensbury",
    "glens falls",
    "warrensburg"
-  ],  "region": "Adirondack region; 25 mile radius",  "spec": "Mobile only; does not work on generators, anything under the hood (motorhomes), tires/wheels, black tanks, windshields, suspension, or oil changes.",  "reg": "north-country-ny"
+  ],  "region": "Adirondack region; 25 mile radius",  "spec": "Mobile only; does not work on generators, anything under the hood (motorhomes), tires/wheels, black tanks, windshields, suspension, or oil changes.",  "reg": "north-country-ny",  "id": "biz-f2ffe2ddf6"
  },
  {  "n": "518 Mobile RV Repair",  "c": "North Country, NY",  "p": "(518) 420-7358",  "u": "https://www.518mobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "518 Mobile RV Repair is a mobile RV repair business serving the North Country. Its technicians diagnose and repair RV appliances, heating and air conditioning, hot water heaters and slide outs, and service 12V and 120V electrical and plumbing. It also handles roof repairs and body sealing, awnings and slide toppers, spring opening, winterizing and Aqua-Hot service. Hours are Monday to Friday 8:00am to 5:00pm.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "North Country",  "spec": null,  "reg": "north-country-ny"
+  ],  "base": null,  "areas": [],  "region": "North Country",  "spec": null,  "reg": "north-country-ny",  "id": "biz-1ab6a6bb62"
  },
  {  "n": "RV Care Mobile Repair",  "c": "Port Crane, NY",  "p": "607-349-3486",  "u": "https://rvcaremobilerepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Care Mobile Repair is a family-owned mobile RV repair business based in Port Crane. Jason started in the RV industry in Denver teaching new owners how each system worked, went to a technical school for RV repair and roof replacement in 2015, and after ten years on the road settled back home in Port Crane. The business works at the customer's pace to teach each step of RV ownership and lets customers source their own parts.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "southern-tier-ny"
+  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "southern-tier-ny",  "id": "biz-7c9491e129"
  },
  {  "n": "RV There Yet Mobile Camper Repair",  "c": "Sullivan, Orange and Ulster Counties",  "p": "(845) 239-9746",  "u": "https://www.rvthereyetmobilecamperrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV There Yet Mobile Camper Repair is a mobile camper and RV repair service that comes to you. It serves the greater Sullivan County area and will also go to Orange and Ulster Counties, and travels outside those areas for added fees. It services RV air conditioner units and water heaters, performs winterization, and does general repair of appliances like refrigerators and furnaces, plus broken slides, slide motors and landing gear.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "greater Sullivan County; Orange and Ulster Counties",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "base": null,  "areas": [],  "region": "greater Sullivan County; Orange and Ulster Counties",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-30d4437603"
  },
  {  "n": "River Mobile RV Repair",  "c": "Glen Spey, NY",  "p": "(845) 807- 3443",  "u": "https://www.riverrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "River Mobile RV Repair is a mobile RV service and repair business based along the Delaware River where the tri-states meet. Its technician comes to your home, on the road, or at a campsite, and handles RV emergency services, repairs and maintenance including AC, heat, hot water, slides and wiring. It is certified at the National Recreational Vehicle Training Academy and offers 24 hour emergency services.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "Along The Delaware, Where NY, NJ & PA Meet",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "base": null,  "areas": [],  "region": "Along The Delaware, Where NY, NJ & PA Meet",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-f4a9560dfa"
  },
  {  "n": "Capital Area RV LLC",  "c": "Upstate New York & Southern Vermont",  "p": "518-698-5329",  "u": "https://capitalarearv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Capital Area RV LLC is a mobile RV repair business serving Upstate New York and Southern Vermont. Owned and operated by a certified RV technician, it diagnoses and repairs RV issues on-site. Services include appliance repair, heating and A/C service, awning replacement, ceiling and roof repair, roof vent replacement, plumbing repair, and routine maintenance.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Upstate New York; Southern Vermont",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "base": null,  "areas": [],  "region": "Upstate New York; Southern Vermont",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-6eaca223e0"
  },
  {  "n": "DPOC Repair",  "c": "Western New York",  "p": "(716) 339-7374",  "u": "https://dpocrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "DPOC Repair is an expert mobile RV repair service working across all of Western New York, founded in 2022. It offers repair, customization, warranty and insurance work and keeps a full stock of new parts and a rotating stock of used parts for older units. It has been a trusted service and RV parts supplier in several local campgrounds.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Western New York",  "spec": null,  "reg": "western-ny"
+  ],  "base": null,  "areas": [],  "region": "Western New York",  "spec": null,  "reg": "western-ny",  "id": "biz-c60d392715"
  },
  {  "n": "Jeff's RV Service",  "c": "Waverly, NY + 50 miles",  "p": "(607) 565-4590",  "u": "https://jeffsrvservice.com/",  "t": "both",  "e": false,  "r": false,  "d": "Jeff's RV Service is an RV repair, sales and parts business in Waverly. Its mobile service came first and it provides mobile service 50 miles in any direction from Waverly, NY, with a shop you can also visit. Its technicians have more than 35 years of experience in the industry and it aims for quick response and on-time delivery.",  "g": [
    "service center",
    "mobile tech"
-  ],  "base": "waverly",  "areas": [],  "region": "50 miles in any direction from Waverly, NY",  "spec": null,  "reg": "southern-tier-ny"
+  ],  "base": "waverly",  "areas": [],  "region": "50 miles in any direction from Waverly, NY",  "spec": null,  "reg": "southern-tier-ny",  "id": "biz-cf379dbfbd"
  },
  {  "n": "Right There RV Repair",  "c": "Upstate New York",  "p": "607-244-1989",  "u": "https://www.rightthererv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Right There RV Repair provides mobile RV repair and maintenance delivered directly to your RV in Upstate New York. With over 20 years of hands-on repair and maintenance experience, Kory is NRVTA-trained, RVTAA certified and fully insured. It comes to you so there is no need for towing, and repairs your RV where it sits.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Upstate NY",  "spec": "No need for towing.",  "reg": "north-country-ny"
+  ],  "base": null,  "areas": [],  "region": "Upstate NY",  "spec": "No need for towing.",  "reg": "north-country-ny",  "id": "biz-05b0f45148"
  },
  {  "n": "RV Unlimited",  "c": "Buffalo + Erie & Niagara County (Tonawanda)",  "p": "716-218-4033",  "u": "https://www.rv-unlimited.com/services-rv-repairs/rv-generator-repair-buffalo-ny/",  "t": "both",  "e": false,  "r": false,  "d": "RV Unlimited does mobile Onan and Cummins generator repair across Buffalo and surrounding areas. It offers two options, sending a mobile technician to your location or having you bring the generator or coach to its Buffalo shop. A fully stocked service van comes to your driveway, storage lot, or campsite, and most diagnostics and repairs are handled on-site with no towing and no shop queue. It is based in Buffalo and rolls across Erie and Niagara County and the surrounding communities.",  "g": [
    "mobile tech",
    "generator"
   ],  "base": "buffalo",  "areas": [
    "tonawanda"
-  ],  "region": "Erie & Niagara County; Western New York",  "spec": "Onan & Cummins RV generator repair.",  "reg": "western-ny"
+  ],  "region": "Erie & Niagara County; Western New York",  "spec": "Onan & Cummins RV generator repair.",  "reg": "western-ny",  "id": "biz-50a5935890"
  },
  {  "n": "Plattsburgh Trailer Sales",  "c": "Plattsburgh, NY",  "p": "518-563-1983",  "u": "https://www.plattsburghrvstore.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Plattsburgh Trailer Sales runs an RV Service Center in Plattsburgh. Its service department handles inspection and safety, maintenance, and roof, seal and structural work, plus detailing and accessory installation. Listed work includes advanced roof inspection with moisture readings, wheel bearing repack, de-winterization, furnace, water heater and refrigerator service, LP gas pressure testing and slide-out inspection.",  "g": [
    "service center"
-  ],  "base": "plattsburgh",  "areas": [],  "region": null,  "spec": null,  "reg": "north-country-ny"
+  ],  "base": "plattsburgh",  "areas": [],  "region": null,  "spec": null,  "reg": "north-country-ny",  "id": "biz-bfab3ce358"
  },
  {  "n": "Hudson Valley RV",  "c": "Kingston, NY",  "p": "(845) 532-0800",  "u": "https://hudsonvalleyrvrepairs.com/",  "t": "mobile",  "e": true,  "r": true,  "d": "Hudson Valley RV is a recreational vehicle repair business nestled in the heart of the Hudson Valley, based in Kingston. It offers appliance repair, plumbing, electrical, heating and A/C unit service, brakes, slide outs, awnings, satellite systems, leveling systems, roof repair and maintenance, all chassis issues, LP systems, emergency repairs and winterizations. It aims to resolve customer issues in a timely fashion with quality work at a fair price.",  "g": [
    "mobile tech",
    "chassis",
    "emergency"
-  ],  "base": "kingston",  "areas": [],  "region": "Hudson Valley",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "base": "kingston",  "areas": [],  "region": "Hudson Valley",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-bf3f0ba3ef"
  },
  {  "n": "Tristate RV Repair",  "c": "Copiague and western Suffolk County, NY",  "p": "516-826-4040",  "u": "https://www.tristatervrepair.com/",  "t": "center",  "e": false,  "r": true,  "d": "Tristate RV Repair is an RV service center on Lambert Avenue in Copiague, New York, operating a full repair facility and body shop for motorhomes and travel trailers. Work includes warranty and insurance repairs, fiberglass and body repair, windshield replacement, electrical and structural repairs including frame damage, and generator repair. The shop lists chassis and suspension work, engine and transmission electronic diagnostics, and 24-hour roadside assistance.",  "g": [
    "rv service center",
    "body shop",
    "roadside assistance"
-  ],  "base": "copiague",  "areas": [],  "region": "Long Island",  "spec": null,  "reg": "long-island-ny"
+  ],  "base": "copiague",  "areas": [],  "region": "Long Island",  "spec": null,  "reg": "long-island-ny",  "id": "biz-0b90baf27e"
  },
  {  "n": "Long Island RVs (LIRVs)",  "c": "Coram and central Suffolk County, NY",  "p": "(516) 350-1353",  "u": "https://lirvs.com/repairs",  "t": "mobile",  "e": false,  "r": false,  "d": "Long Island RVs (LIRVs) is a mobile RV repair, maintenance and upgrade business based in Coram, New York, whose NRVTA-certified technicians travel to the customer on Long Island. It handles maintenance and winterizing, roof resealing, slide-out, window and vent, awning and exterior trim repairs, plus interior work such as flooring, appliances, cabinetry and upholstery. It also does systems work on plumbing, electrical and water heaters, along with interior and exterior upgrades and exterior detailing.",  "g": [
    "mobile tech",
    "maintenance",
    "upgrades"
-  ],  "base": "coram",  "areas": [],  "region": "Long Island",  "spec": null,  "reg": "long-island-ny"
+  ],  "base": "coram",  "areas": [],  "region": "Long Island",  "spec": null,  "reg": "long-island-ny",  "id": "biz-1dab3e5f43"
  },
  {  "n": "Grand AM Recreational Vehicles",  "c": "Mastic Beach and eastern Suffolk County, NY",  "p": "(631) 395-3377",  "u": "https://grandamrv.com/service/",  "t": "center",  "e": false,  "r": false,  "d": "Grand AM Recreational Vehicles is a family-run RV service and parts department at 147 Mastic Road in Mastic Beach, New York, in business since 1978. The service department handles jobs from interior plumbing leaks to full roof replacement and offers courtesy inspections during New York state safety inspections. It recommends and performs regular roof inspection and resealing.",  "g": [
    "rv service center",
    "roof service",
    "parts"
-  ],  "base": "mastic beach",  "areas": [],  "region": "Long Island",  "spec": null,  "reg": "long-island-ny"
+  ],  "base": "mastic beach",  "areas": [],  "region": "Long Island",  "spec": null,  "reg": "long-island-ny",  "id": "biz-0e52bbde17"
  },
  {  "n": "RV Roof Doctor",  "c": "Mastic and eastern Long Island, NY",  "p": "(631) 504-8618",  "u": "https://www.thervroofdoctor.net/",  "t": "mobile",  "e": true,  "r": false,  "d": "RV Roof Doctor is a mobile RV repair service based in Mastic, New York, that covers eastern Long Island. It offers air conditioning service, electrical troubleshooting and rewiring, plumbing, furnace installation and roof replacement, along with pre-purchase inspections. It advertises 24/7 emergency availability.",  "g": [
    "mobile tech",
    "emergency",
    "roof"
-  ],  "base": "mastic",  "areas": [],  "region": "Eastern Long Island",  "spec": null,  "reg": "long-island-ny"
+  ],  "base": "mastic",  "areas": [],  "region": "Eastern Long Island",  "spec": null,  "reg": "long-island-ny",  "id": "biz-bce50056bd"
  },
  {  "n": "Blue Line Mobile RV Repair",  "c": "Islip and across Nassau and Suffolk counties, NY",  "p": "631 233-9733",  "u": "https://sites.google.com/view/www-bluelinemobilervrepair-com/home",  "t": "mobile",  "e": false,  "r": false,  "d": "Blue Line Mobile RV Repair is a mobile RV repair business based in Islip, New York, that travels to customers across Nassau and Suffolk counties. It describes itself as certified, licensed and insured.",  "g": [
    "mobile tech"
-  ],  "base": "islip",  "areas": [],  "region": "Nassau & Suffolk Counties",  "spec": null,  "reg": "long-island-ny"
+  ],  "base": "islip",  "areas": [],  "region": "Nassau & Suffolk Counties",  "spec": null,  "reg": "long-island-ny",  "id": "biz-221d9670da"
  },
  {  "n": "Deangelis Equipment Rentals",  "c": "Sayville and central Suffolk County, NY",  "p": "(631) 563-1311",  "u": "https://deangelisrentals.com/repairs-and-service",  "t": "both",  "e": false,  "r": true,  "d": "Deangelis Equipment Rentals, at 5260 Sunrise Highway in Sayville, New York, runs an RV and camper parts, service and repair department alongside its equipment rental business. It offers in-shop and now mobile service and stocks and installs undercarriage parts such as bearings, seals, electric brakes and drums, plus hitches and weight distribution. It also repairs roofs, floors, furnaces, air conditioners, refrigerators, water heaters, generators and electrical systems.",  "g": [
    "rv service center",
    "mobile tech",
    "parts"
-  ],  "base": "sayville",  "areas": [],  "region": "Long Island",  "spec": null,  "reg": "long-island-ny"
+  ],  "base": "sayville",  "areas": [],  "region": "Long Island",  "spec": null,  "reg": "long-island-ny",  "id": "biz-78d08d9fa1"
  },
  {  "n": "Stallion Bus & Transit",  "c": "Huntington and western Suffolk County, NY",  "p": "(631) 270-3800",  "u": "https://stallionbus.com/parts-service/rv-services-departments",  "t": "center",  "e": false,  "r": false,  "d": "Stallion Bus & Transit, based in Huntington, New York, runs a parts and service department that includes an RV and motorhome service line. Its RV service covers cooling and heating, electrical and wiring diagnostics, appliances, water heater service, oil changes, roof resealing and leak checks, door and window repairs, winterization, annual inspections and holding tank service.",  "g": [
    "rv service center",
    "bus dealer"
-  ],  "base": "huntington",  "areas": [],  "region": "Huntington, NY",  "spec": null,  "reg": "long-island-ny"
+  ],  "base": "huntington",  "areas": [],  "region": "Huntington, NY",  "spec": null,  "reg": "long-island-ny",  "id": "biz-882dc48458"
  },
  {  "n": "Hudson Valley RV Medic",  "c": "Patterson and the lower Hudson Valley, NY",  "p": "914-406-6791",  "u": "https://www.hvrvmedic.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Hudson Valley RV Medic is a mobile RV repair business based in Patterson, New York, whose RVTAA-certified technician travels to the customer. It does electrical troubleshooting and repair, plumbing, appliance service and preventive maintenance, and handles domestic warranties on all makes and models. It advertises 24/7 availability.",  "g": [
    "mobile tech",
@@ -115,7 +115,7 @@ window.RV_LISTINGS_NY = [
   ],  "base": "patterson",  "areas": [
    "white plains",
    "middletown"
-  ],  "region": "Putnam, Westchester, Dutchess counties and surrounding areas",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "region": "Putnam, Westchester, Dutchess counties and surrounding areas",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-58dabe1b5a"
  },
  {  "n": "Hudson Automotive Repair & Service",  "c": "Highland and the Hudson Valley, NY",  "p": "(845) 834-2118",  "u": "https://hudson-automotive.com/",  "t": "both",  "e": true,  "r": true,  "d": "Hudson Automotive Repair & Service is an RV, Airstream and conversion van shop at 3441 US-9W in Highland, New York, that also runs a 24/7 mobile service. It offers mechanical and electrical repairs, SealTech leak testing, four-wheel alignment, road-force tire balancing, bodywork and paint, and frame and subfloor structural repair. It advertises structural repair service throughout Westchester.",  "g": [
    "rv service center",
@@ -127,19 +127,19 @@ window.RV_LISTINGS_NY = [
    "saugerties",
    "woodstock",
    "middletown"
-  ],  "region": "Hudson Valley",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "region": "Hudson Valley",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-3d9dfd7cc4"
  },
  {  "n": "Classic RV Repair & Restorations, LLC",  "c": "Fishkill and the Hudson Valley, NY",  "p": "(914) 523 - 8310",  "u": "http://www.classicrvrepairrestorations.com/",  "t": "center",  "e": false,  "r": false,  "d": "Classic RV Repair & Restorations LLC is an RV repair and restoration shop at 73 Route 9 in Fishkill, New York, specializing in vintage Airstreams. Owner and master technician George Hernandez has more than 30 years on Airstreams and does aluminum body repair, electrical, plumbing, interior repair, fabrication and solar installation. It also works on other brands of RV and trailer.",  "g": [
    "rv service center",
    "airstream",
    "restoration"
-  ],  "base": "fishkill",  "areas": [],  "region": "Hudson Valley",  "spec": "vintage Airstream repair and restoration",  "reg": "hudson-valley-ny"
+  ],  "base": "fishkill",  "areas": [],  "region": "Hudson Valley",  "spec": "vintage Airstream repair and restoration",  "reg": "hudson-valley-ny",  "id": "biz-70b847322b"
  },
  {  "n": "TransAtlantic Auto & RV Center",  "c": "Peekskill and northern Westchester County, NY",  "p": "914-739-8314",  "u": "http://www.transatlantic-rv.com/en/parts-and-services",  "t": "center",  "e": false,  "r": false,  "d": "TransAtlantic Auto & RV Center at 1245 Park Street in Peekskill, New York, has operated as an RV sales, rental and service center since 1975. Its parts and service department repairs RVs regardless of make and model and services LP gas, electrical and plumbing components, and it is authorized to perform Dometic and Norcold refrigerator recalls. It also does RV bodywork, restoration, winterizing, NYS inspections and Onan generator service.",  "g": [
    "rv service center",
    "parts",
    "body shop"
-  ],  "base": "peekskill",  "areas": [],  "region": "Peekskill, New York",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "base": "peekskill",  "areas": [],  "region": "Peekskill, New York",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-ade1775ce7"
  },
  {  "n": "Alpin Haus RV",  "c": "Amsterdam, NY",  "p": "518-655-1621",  "u": "https://www.alpinhausrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Alpin Haus RV runs a full RV service and repair department at its Amsterdam, New York location, servicing Class A and Class C motorhomes, travel trailers, fifth wheels, camper vans and toy haulers of all major brands. Work includes roofs, appliances, slide-outs, awnings, engine and chassis service, generators, LP gas systems, water systems and annual maintenance inspections.",  "g": [
    "dealer service dept",
@@ -150,7 +150,7 @@ window.RV_LISTINGS_NY = [
    "schenectady",
    "troy",
    "saratoga springs"
-  ],  "region": "the Greater Capital District of New York",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "region": "the Greater Capital District of New York",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-eb8c790e5c"
  },
  {  "n": "Rowland Street Garage",  "c": "Ballston Spa, NY",  "p": "(518) 885-9882",  "u": "https://www.rowlandstreetgarage.com/Auto-Repair/RV-Repairs",  "t": "center",  "e": false,  "r": false,  "d": "Rowland Street Garage at 325 Rowland St. in Ballston Spa, New York operates an RV repair service for Class A and Class C motorhomes, campers, travel trailers and coaches, and is a one-stop RV tire shop. It handles exhaust, engine, cooling system and driveshaft repairs, dashboard lights and engine electrical components, wheel alignments and tire repairs.",  "g": [
    "rv repair shop",
@@ -159,7 +159,7 @@ window.RV_LISTINGS_NY = [
   ],  "base": "ballston spa",  "areas": [
    "saratoga springs",
    "clifton park"
-  ],  "region": "Ballston Spa, Saratoga Springs and Clifton Park",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "region": "Ballston Spa, Saratoga Springs and Clifton Park",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-fa4cce8497"
  },
  {  "n": "Brian's RV Repair & Service",  "c": "Fultonville, NY",  "p": "(518) 922-6990",  "u": "https://briansrvrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Brian's RV Repair & Service is a certified RV repair business based in Fultonville, New York with more than 25 years in the industry, working on-site or mobile. It handles comprehensive RV repair from roof repairs to appliance fixes, including furnace, refrigerator, plumbing, heating and flooring service, and provides free estimates before work begins.",  "g": [
    "rv repair shop",
@@ -171,7 +171,7 @@ window.RV_LISTINGS_NY = [
    "schenectady",
    "otsego",
    "rensselaer"
-  ],  "region": "a 40-mile radius of Fultonville",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "region": "a 40-mile radius of Fultonville",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-f115dcc8c6"
  },
  {  "n": "Blue Compass RV Albany",  "c": "Latham, NY",  "p": "(518) 459-4695",  "u": "https://www.bluecompassrv.com/locations/new-york/albany/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Albany operates a service center at 48 Rensselaer Ave in Latham, New York, serving the Capital Region. Certified technicians work on all major brands and cover routine oil changes, roof resealing, warranty repairs, appliance service, slide-out adjustments, full electrical diagnostics, engine and transmission work, plumbing, HVAC and collision/body work. Every RV gets a free multi-point inspection.",  "g": [
    "dealer service dept",
@@ -182,30 +182,30 @@ window.RV_LISTINGS_NY = [
    "troy",
    "schenectady",
    "saratoga springs"
-  ],  "region": "the Capital Region",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "region": "the Capital Region",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-a6c39329f0"
  },
  {  "n": "Albany Light Truck & Car Repair",  "c": "Albany, NY",  "p": "518-437-0304",  "u": "https://www.autorepairalbany.com/Albany-rv-repair-service.html",  "t": "center",  "e": false,  "r": false,  "d": "Albany Light Truck & Car Repair runs an RV repair and service center at 6 Anderson Drive in Albany, New York, just off I-90 at the Everett Road Exit 5. It is equipped to repair most makes and models of motorhome or travel trailer and specializes in OEM service, oil changes, tires, emission, electronic and electrical systems, engines, transmissions, chassis, brakes, steering, suspension, exhaust, air conditioning and tow hitches.",  "g": [
    "rv chassis repair",
    "tires",
    "engine and transmission"
-  ],  "base": "albany",  "areas": [],  "region": "Albany",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "base": "albany",  "areas": [],  "region": "Albany",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-ecc4191171"
  },
  {  "n": "Diederich's RV Mart",  "c": "West Coxsackie, NY",  "p": "(518) 731-6492",  "u": "https://thervmart.com/",  "t": "both",  "e": false,  "r": false,  "d": "Diederich's RV Mart is a family-owned RV dealer at 12319 Rt. 9W in West Coxsackie, New York, in business since 1981, offering RV sales, parts and services. It runs a mobile repair service that comes to the customer's campsite or home, and keeps a full parts and accessories store with a propane filling station.",  "g": [
    "dealer service dept",
    "mobile tech",
    "parts and propane"
-  ],  "base": null,  "areas": [],  "region": "Greene County and the upper Hudson Valley",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "base": null,  "areas": [],  "region": "Greene County and the upper Hudson Valley",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-4676aafe4e"
  },
  {  "n": "Camping World - West Coxsackie",  "c": "West Coxsackie, NY",  "p": "(833) 583-1660",  "u": "https://rv.campingworld.com/dealer/west-coxsackie-new-york/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World of West Coxsackie operates an RV service and repair center at 12634 State Route 9W in West Coxsackie, New York, just off the New York State Thruway south of Albany. Services include annual maintenance, OE and extended warranty work, RV repair, appliance repair, multi-point diagnostics, winterization and de-winterization, and performance installation of upgrades such as power and leveling systems.",  "g": [
    "dealer service dept",
    "rv service center",
    "warranty work"
-  ],  "base": null,  "areas": [],  "region": "the Hudson Valley and the I-87 corridor",  "spec": null,  "reg": "hudson-valley-ny"
+  ],  "base": null,  "areas": [],  "region": "the Hudson Valley and the I-87 corridor",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-db0cddebcb"
  },
  {  "n": "Leatherstocking RV",  "c": "Oneonta, NY",  "p": "607-433-2366",  "u": "https://www.leatherstockingrv.org/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Leatherstocking RV is an RV dealership at 5244 State Highway 23 in Oneonta, New York with a service department staffed by RV service experts. Customers can bring an RV in for inspection and repair or submit a service request for work to get the RV back on the road.",  "g": [
    "dealer service dept",
    "rv service center"
-  ],  "base": "oneonta",  "areas": [],  "region": "Oneonta and the Leatherstocking region",  "spec": null,  "reg": "southern-tier-ny"
+  ],  "base": "oneonta",  "areas": [],  "region": "Oneonta and the Leatherstocking region",  "spec": null,  "reg": "southern-tier-ny",  "id": "biz-7dba01d622"
  },
  {  "n": "Oliver's Campers",  "c": "Norwich, NY",  "p": "607-334-3400",  "u": "https://www.oliverscampers.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Oliver's Campers operates an RV service department at 6460 State Highway 12 in Norwich, New York, staffed with trained technicians who service motorhomes and trailers, and is a Winnebago dealer. A second service location operates at 2843 US Route 11 in LaFayette near Syracuse.",  "g": [
    "dealer service dept",
@@ -213,31 +213,31 @@ window.RV_LISTINGS_NY = [
   ],  "base": "norwich",  "areas": [
    "lafayette",
    "syracuse"
-  ],  "region": "Norwich and the Syracuse area",  "spec": null,  "reg": "southern-tier-ny"
+  ],  "region": "Norwich and the Syracuse area",  "spec": null,  "reg": "southern-tier-ny",  "id": "biz-c71db84dfc"
  },
  {  "n": "Hartleys Auto & RV Center",  "c": "Munsons Corners, NY",  "p": "(607) 756-5302",  "u": "https://www.cortlandrv.com/rv-dealer/service",  "t": "center",  "e": false,  "r": false,  "d": "Hartleys Auto & RV Center (Cortland RV) operates an RV service department at 882 NY-13 in Munsons Corners, New York, servicing all makes and models of RVs. It handles RV roofs, appliances, slide-outs and awnings plus manufacturer recalls and warranty work, along with suspension, wheel bearing, axle and brake service.",  "g": [
    "dealer service dept",
    "rv service center",
    "warranty work"
-  ],  "base": "munsons corners",  "areas": [],  "region": "Cortland and central New York",  "spec": null,  "reg": "southern-tier-ny"
+  ],  "base": "munsons corners",  "areas": [],  "region": "Cortland and central New York",  "spec": null,  "reg": "southern-tier-ny",  "id": "biz-1530814e75"
  },
  {  "n": "Autoworks",  "c": "Ithaca, NY",  "p": "(607) 277-9989",  "u": "https://autoworksithaca.com/services/rv-service-repairs",  "t": "center",  "e": true,  "r": false,  "d": "Autoworks in Ithaca, New York, at 1278 Dryden Rd, repairs and maintains gas and diesel RVs and motorhomes of any size. It handles brake systems, engines, transmissions, tires, suspensions, pumps and electronics, provides engine diagnostics and inspections, and offers emergency repairs for travellers.",  "g": [
    "rv repair shop",
    "engine and chassis",
    "emergency"
-  ],  "base": "ithaca",  "areas": [],  "region": "Ithaca and the Finger Lakes",  "spec": null,  "reg": "southern-tier-ny"
+  ],  "base": "ithaca",  "areas": [],  "region": "Ithaca and the Finger Lakes",  "spec": null,  "reg": "southern-tier-ny",  "id": "biz-29a860aa81"
  },
  {  "n": "JB's RV Service Plus",  "c": "Bath, NY",  "p": "(607) 794-0110",  "u": "https://www.t-rexyrvcustoms.com/",  "t": "both",  "e": false,  "r": false,  "d": "JB's RV Service Plus is based in Bath, New York and offers mobile RV service across a large portion of New York State, plus limited shop scheduling for larger jobs and transportation/towing services. It accommodates fifth wheels, motorhomes, travel trailers, pop-ups, truck campers, toy haulers and park models, and specializes in AC/DC electrical, plumbing, LP and natural gas, HVAC, appliances, solar, hydraulics, roof repairs and replacements, flooring and axles, bearings and brakes.",  "g": [
    "mobile tech",
    "rv repair shop",
    "roof service"
-  ],  "base": "bath",  "areas": [],  "region": "Western NY, Finger Lakes, Southern Tier and Central NY",  "spec": null,  "reg": "southern-tier-ny"
+  ],  "base": "bath",  "areas": [],  "region": "Western NY, Finger Lakes, Southern Tier and Central NY",  "spec": null,  "reg": "southern-tier-ny",  "id": "biz-a4162ac4e6"
  },
  {  "n": "All Points Mobile RV Repair",  "c": "Auburn, NY",  "p": "315-729-6974",  "u": "https://allpointsrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "All Points Mobile RV Repair LLC is a small family-owned mobile RV repair business located in Auburn, New York, serving Syracuse and the surrounding areas since 2021. Its RVSA-certified technicians handle maintenance and repair of appliances, roof inspection and sealing, LP inspections, stabilizers and jacks, air conditioners, furnaces, water heaters, electrical, plumbing, winterization and de-winterization.",  "g": [
    "mobile tech",
    "maintenance",
    "appliance repair"
-  ],  "base": "auburn",  "areas": [],  "region": "Syracuse and the surrounding areas",  "spec": null,  "reg": "north-country-ny"
+  ],  "base": "auburn",  "areas": [],  "region": "Syracuse and the surrounding areas",  "spec": null,  "reg": "north-country-ny",  "id": "biz-4682ca4b5a"
  },
  {  "n": "Seven O's RV",  "c": "Kirkville, NY",  "p": "315-687-7777",  "u": "https://www.sevenos.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Seven O's RV operates an RV service department with two central New York locations in Kirkville and Cicero, near Syracuse. Its technicians service fifth wheels, motorhomes, folding campers, park models and travel trailers, keeping them in working order and providing parts and accessories.",  "g": [
    "dealer service dept",
@@ -245,7 +245,7 @@ window.RV_LISTINGS_NY = [
   ],  "base": null,  "areas": [
    "cicero",
    "syracuse"
-  ],  "region": "central New York",  "spec": null,  "reg": "north-country-ny"
+  ],  "region": "central New York",  "spec": null,  "reg": "north-country-ny",  "id": "biz-f37a904c56"
  },
  {  "n": "Camping World - Cicero",  "c": "Cicero, NY",  "p": "(855) 917-0869",  "u": "https://rv.campingworld.com/dealer/cicero-new-york/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World of Cicero operates an RV service and repair center at 5864 Carmenica Dr in Cicero, New York, serving Onondaga County and the Syracuse area. Certified technicians handle annual maintenance, OE and extended warranty work, RV repair, appliance repair, multi-point diagnostics, and winterization and de-winterization, with free 22-point inspections and 45-point inspections.",  "g": [
    "dealer service dept",
@@ -253,7 +253,7 @@ window.RV_LISTINGS_NY = [
    "warranty work"
   ],  "base": "cicero",  "areas": [
    "syracuse"
-  ],  "region": "Central New York and the Syracuse area",  "spec": null,  "reg": "north-country-ny"
+  ],  "region": "Central New York and the Syracuse area",  "spec": null,  "reg": "north-country-ny",  "id": "biz-79181590ea"
  },
  {  "n": "Wilkins RV - Syracuse",  "c": "Cicero, NY",  "p": "315-695-1130",  "u": "https://www.wilkinsrv.com/new-york/syracuse",  "t": "center",  "e": false,  "r": false,  "d": "Wilkins RV operates an RV dealership and service center at 8010 Brewerton Road in Cicero, New York, serving Syracuse. Trained RV technicians provide routine maintenance and complex repairs as well as paint and body work, covering body work, fiberglass repair, paint, electrical systems, winterization, LP inspections, refrigerator and A/C service, generators, water heaters, oil changes and rubber roof maintenance, with an RV collision repair center that works with all major insurance carriers.",  "g": [
    "dealer service dept",
@@ -261,13 +261,13 @@ window.RV_LISTINGS_NY = [
    "rv service center"
   ],  "base": "cicero",  "areas": [
    "syracuse"
-  ],  "region": "Syracuse and central New York",  "spec": null,  "reg": "north-country-ny"
+  ],  "region": "Syracuse and central New York",  "spec": null,  "reg": "north-country-ny",  "id": "biz-55a4966d1a"
  },
  {  "n": "Twin Tech Auto & RV",  "c": "Oswego, NY",  "p": "(315) 289-3057",  "u": "http://www.twintechautorv.com/services-products.html",  "t": "center",  "e": false,  "r": false,  "d": "Twin Tech Auto & RV at 21 Leavitt Road in Oswego, New York provides RV repair alongside auto and truck service. RV work includes refrigerators, furnaces, water heaters, awnings, roof repair and reseal, converters, winterizations, preventative maintenance, hitches and air conditioners.",  "g": [
    "rv repair shop",
    "appliance repair",
    "roof and awning"
-  ],  "base": "oswego",  "areas": [],  "region": "Oswego",  "spec": null,  "reg": "north-country-ny"
+  ],  "base": "oswego",  "areas": [],  "region": "Oswego",  "spec": null,  "reg": "north-country-ny",  "id": "biz-39e99986e8"
  },
  {  "n": "Premier RV Services and Inspections, LLC",  "c": "Syracuse, NY",  "p": "315-525-5737",  "u": "https://premierrvservicesandinspections.com/services/",  "t": "mobile",  "e": false,  "r": false,  "d": "Premier RV Services and Inspections, LLC is a mobile RV repair and diagnostics business serving the Syracuse, Utica and Rome area, run by co-owner Patrick with more than 30 years of RV and automotive repair experience. It offers on-site electrical, mechanical and plumbing diagnostics, warranty work, roof and seal repairs including full roof replacement, appliance repair, preventative maintenance and RV towing, plus pre- and post-purchase inspections.",  "g": [
    "mobile tech",
@@ -276,13 +276,13 @@ window.RV_LISTINGS_NY = [
   ],  "base": null,  "areas": [
    "utica",
    "rome"
-  ],  "region": "Syracuse, Utica and Rome",  "spec": null,  "reg": "north-country-ny"
+  ],  "region": "Syracuse, Utica and Rome",  "spec": null,  "reg": "north-country-ny",  "id": "biz-610e9fdaa7"
  },
  {  "n": "Dr. Dave's RV & Trailer Repair",  "c": "Southern Tier, NY",  "p": "607-373-0262",  "u": "https://drdavesrvrepair.wixsite.com/mysite-2",  "t": "mobile",  "e": true,  "r": false,  "d": "Dr. Dave's RV & Trailer Repair is a mobile RV and camper repair service that comes to the customer, doing preventative, scheduled and emergency services from the roof to the floor. It specializes in RV appliances, refrigerators, air conditioners, furnaces and water heaters, pre-purchase inspections, walk-throughs, roof repair and roof coats, and is available from 8:00AM to 7PM.",  "g": [
    "mobile tech",
    "appliance repair",
    "roof service"
-  ],  "base": null,  "areas": [],  "region": "the Southern Tier",  "spec": null,  "reg": "southern-tier-ny"
+  ],  "base": null,  "areas": [],  "region": "the Southern Tier",  "spec": null,  "reg": "southern-tier-ny",  "id": "biz-cbeccd682f"
  },
  {  "n": "G-Fab Mechanical",  "c": "North Tonawanda, NY",  "p": "(716) 262-8445",  "u": "https://www.gfabmechanicalwny.com/rv-repair",  "t": "center",  "e": true,  "r": true,  "d": "G-Fab Mechanical is an RV repair and maintenance shop at 35 Industrial Drive in North Tonawanda, New York, near Buffalo. It services all types of RVs, including Class A, B and C motorhomes, travel trailers, fifth wheels, toy haulers and camper vans, doing engine and transmission diagnostics, brake and suspension work, electrical and wiring, plumbing and water systems, roof and exterior sealing, and air conditioning, heating and appliance repair. It also does generator maintenance, repairs and replacements and offers emergency and after-hours service, plus on-site mobile repair for major issues depending on the size of the job.",  "g": [
    "rv repair shop",
@@ -293,7 +293,7 @@ window.RV_LISTINGS_NY = [
    "grand island",
    "amherst",
    "north tonawanda"
-  ],  "region": "Buffalo and western New York",  "spec": null,  "reg": "western-ny"
+  ],  "region": "Buffalo and western New York",  "spec": null,  "reg": "western-ny",  "id": "biz-8ccccb0109"
  },
  {  "n": "Colton RV & Marine",  "c": "North Tonawanda, NY",  "p": "(716) 694-0188",  "u": "https://www.coltonrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Colton RV & Marine is an RV and marine dealer with a full service department at 3122 Niagara Falls Boulevard in North Tonawanda, New York, plus a southtowns service location in Blasdell and a dealership in Orchard Park. Certified RV technicians do a full range of maintenance and repair, from motorhome work to tire and axle service, and collision repair is handled through a dedicated body shop. The shop works on travel trailers, fifth wheels, toy haulers, motorhomes and boats.",  "g": [
    "dealer service dept",
@@ -304,7 +304,7 @@ window.RV_LISTINGS_NY = [
    "orchard park",
    "blasdell",
    "north tonawanda"
-  ],  "region": "Buffalo and western New York",  "spec": null,  "reg": "western-ny"
+  ],  "region": "Buffalo and western New York",  "spec": null,  "reg": "western-ny",  "id": "biz-e360ae701b"
  },
  {  "n": "Blue Compass RV Buffalo",  "c": "West Seneca, NY",  "p": "(716) 652-4500",  "u": "https://www.bluecompassrv.com/locations/new-york/buffalo/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Buffalo operates an RV service center at 1200 Southwestern Blvd in West Seneca, New York, south of Buffalo. Certified technicians work on all major brands and handle warranty repairs, slide-out adjustments, electrical diagnostics, appliance service, plumbing and water systems, roof and exterior work, HVAC, engine and transmission service and collision repair. It serves RVers from across Western New York including Niagara Falls, Rochester, Jamestown and Batavia.",  "g": [
    "dealer service dept",
@@ -316,7 +316,7 @@ window.RV_LISTINGS_NY = [
    "rochester",
    "jamestown",
    "batavia"
-  ],  "region": "Buffalo and western New York",  "spec": null,  "reg": "western-ny"
+  ],  "region": "Buffalo and western New York",  "spec": null,  "reg": "western-ny",  "id": "biz-3d595f47be"
  },
  {  "n": "All Cars and Recreation",  "c": "Lockport, NY",  "p": "716-389-0146",  "u": "https://www.allcarsandrecreationwny.com/services/rv-collision",  "t": "center",  "e": false,  "r": false,  "d": "All Cars and Recreation runs an RV collision and fiberglass repair shop in Lockport, New York. It handles major collision work from frame damage to complete exterior repair, minor collision work such as scrapes, dents and bumper damage, and fiberglass RV repair that restores both appearance and structural integrity. It works with all insurance companies and serves Lockport, Niagara Falls, Buffalo and all of Western New York.",  "g": [
    "collision",
@@ -326,7 +326,7 @@ window.RV_LISTINGS_NY = [
    "lockport",
    "niagara falls",
    "buffalo"
-  ],  "region": "Buffalo and western New York",  "spec": null,  "reg": "western-ny"
+  ],  "region": "Buffalo and western New York",  "spec": null,  "reg": "western-ny",  "id": "biz-b1bc4e6013"
  },
  {  "n": "Mantelli RV",  "c": "Lockport, NY",  "p": "716-625-8877",  "u": "https://www.mantellirv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Mantelli RV (Mantelli Trailer Sales, Inc.) is an RV dealership with a service department at 6865 South Transit Road in Lockport, New York, between Buffalo and Niagara Falls. Its trained technicians do electrical systems, appliance and accessory checks, refrigerator service, A/C service, furnace and water heater service, LP inspections, water system checks, winterization and de-winterization, annual maintenance inspections, wheel bearing packs and rubber roof preventative service. The family-owned dealership was founded in 1965 and focuses primarily on towables.",  "g": [
    "dealer service dept",
@@ -336,7 +336,7 @@ window.RV_LISTINGS_NY = [
    "lockport",
    "buffalo",
    "niagara falls"
-  ],  "region": "Buffalo and western New York",  "spec": null,  "reg": "western-ny"
+  ],  "region": "Buffalo and western New York",  "spec": null,  "reg": "western-ny",  "id": "biz-af79c5bc79"
  },
  {  "n": "FLX RV Group",  "c": "Canandaigua, NY",  "p": "585-394-1985",  "u": "https://www.flxrvgroup.com/rv-service",  "t": "both",  "e": false,  "r": false,  "d": "FLX RV Group is an RV dealer and full-service repair shop at 3452 State Route 247 in Canandaigua, New York, in the Finger Lakes. The shop does chassis and diesel RV maintenance, trailer frame and axle repair, appliance diagnosis and repair, solar and lithium battery upgrades, electrical and plumbing repairs, furnace and air conditioning service, roof repair and replacement, water damage, tires, hitch and base plate installation and NYS inspections. It also offers mobile RV repair to Canandaigua, Geneva, Penn Yan, Victor and Waterloo with technicians traveling up to an hour from the shop.",  "g": [
    "dealer service dept",
@@ -348,7 +348,7 @@ window.RV_LISTINGS_NY = [
    "penn yan",
    "victor",
    "waterloo"
-  ],  "region": "the Finger Lakes",  "spec": null,  "reg": "western-ny"
+  ],  "region": "the Finger Lakes",  "spec": null,  "reg": "western-ny",  "id": "biz-f663fec221"
  },
  {  "n": "Finger Lakes Mobile RV Repair",  "c": "Penn Yan, NY",  "p": "585-877-2131",  "u": "https://www.flmobilerv.com/about",  "t": "mobile",  "e": false,  "r": false,  "d": "Finger Lakes Mobile RV Repair is a mobile RV repair business based in Penn Yan, New York, owned by Phil Vollmer, that comes to the customer for repairs, upgrades and general maintenance. It specializes in diagnosing and repairing water leaks, the biggest threat to an RV, and serves the Finger Lakes region. Standard service-call rates cover Penn Yan, Geneva, Waterloo, Seneca Falls, Phelps, Canandaigua, Gorham, Potter, Dundee, Dresden, Reading, Watkins Glen, Hector, Ovid, Lodi, Burdette and Odessa.",  "g": [
    "mobile tech",
@@ -360,7 +360,7 @@ window.RV_LISTINGS_NY = [
    "canandaigua",
    "seneca falls",
    "watkins glen"
-  ],  "region": "the Finger Lakes",  "spec": null,  "reg": "western-ny"
+  ],  "region": "the Finger Lakes",  "spec": null,  "reg": "western-ny",  "id": "biz-e996b56759"
  },
  {  "n": "RV Specialist Group LLC",  "c": "Avon, NY",  "p": "(585) 294-3023",  "u": "https://www.rvspecialistgroup.com/",  "t": "both",  "e": false,  "r": false,  "d": "RV Specialist Group LLC is an RV repair service center with mobile repair available, located at 5665 Tec Dr. Bldg 4 Suite 5 in Avon, New York, near Rochester. The family-owned shop offers general repair and maintenance, yearly maintenance and system checks, water damage repair of floors, walls and roofs, roof repair and replacement, remodeling and winterizing. It was founded after ten years in the RV industry to ease the service overload on dealerships.",  "g": [
    "rv repair shop",
@@ -370,7 +370,7 @@ window.RV_LISTINGS_NY = [
    "avon",
    "rochester",
    "geneseo"
-  ],  "region": "the Finger Lakes",  "spec": null,  "reg": "western-ny"
+  ],  "region": "the Finger Lakes",  "spec": null,  "reg": "western-ny",  "id": "biz-3b527a4aa9"
  },
  {  "n": "Wilkins RV - Churchville",  "c": "Churchville, NY",  "p": "855-713-3396",  "u": "https://www.wilkinsrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Wilkins RV operates a 40,000-square-foot RV service center with 16 service bays at 111 S. Main St. in Churchville, New York, near Rochester and the Finger Lakes. Certified technicians do electrical system repairs, refrigerator and appliance service, seasonal winterization and de-winterization, annual and 45-point inspections, water heater, furnace and water system service, LP inspections, generator service and oil changes, rubber roof maintenance and full roof replacements, A/C and oven service and wheel bearing packs. It prioritizes same-day service for urgent issues such as air conditioning, generator, electrical and refrigerator failures.",  "g": [
    "dealer service dept",
@@ -380,7 +380,7 @@ window.RV_LISTINGS_NY = [
    "churchville",
    "rochester",
    "brockport"
-  ],  "region": "Rochester and the Finger Lakes",  "spec": null,  "reg": "western-ny"
+  ],  "region": "Rochester and the Finger Lakes",  "spec": null,  "reg": "western-ny",  "id": "biz-5ee5769409"
  },
  {  "n": "Wilkins RV - Bath",  "c": "Bath, NY",  "p": "800-724-2105",  "u": "https://www.wilkinsrv.com/rv-service-bath-ny",  "t": "center",  "e": false,  "r": false,  "d": "Wilkins RV operates a 50,000-square-foot RV service facility with 20 service bays at 7520 State Route 415 in Bath, New York, just off Interstate 86 in the Southern Tier. The dealership's service shop does inspections, repairs and replacements including gas and diesel oil changes, A/C service, oven and range service, gas generator service, refrigerator service, appliance checks, winterization and summer preparation, annual maintenance and 45-point inspections, water heater and furnace checks, propane system inspections, rubber roof preventative treatment and wheel bearing replacement. It serves Bath, Elmira, Corning, Hornell and the surrounding Southern Tier.",  "g": [
    "dealer service dept",
@@ -391,7 +391,7 @@ window.RV_LISTINGS_NY = [
    "corning",
    "elmira",
    "hornell"
-  ],  "region": "the Southern Tier",  "spec": null,  "reg": "southern-tier-ny"
+  ],  "region": "the Southern Tier",  "spec": null,  "reg": "southern-tier-ny",  "id": "biz-ecec2d8220"
  },
  {  "n": "Meyer's RV of Rochester",  "c": "Caledonia, NY",  "p": "(585) 293-3000",  "u": "https://www.meyersrvsuperstores.com/rochester-ny",  "t": "center",  "e": false,  "r": false,  "d": "Meyer's RV of Rochester is a large RV dealership and service center at 3342 State Rd. in Caledonia, New York, south of Rochester toward Avon. Its service department has 10 service bays and handles roof repairs, engine repairs, routine maintenance, towing setups, generator issues and more on RVs and campers. The Caledonia location also carries hundreds of new and used RVs and a large parts and accessories retail shop.",  "g": [
    "dealer service dept",
@@ -401,7 +401,7 @@ window.RV_LISTINGS_NY = [
    "caledonia",
    "rochester",
    "avon"
-  ],  "region": "Rochester and the Finger Lakes",  "spec": null,  "reg": "western-ny"
+  ],  "region": "Rochester and the Finger Lakes",  "spec": null,  "reg": "western-ny",  "id": "biz-331649b8a6"
  },
  {  "n": "Family RV Center",  "c": "Newark, NY",  "p": "315-331-0800",  "u": "https://www.familyrvnewark.com/service-department",  "t": "center",  "e": false,  "r": false,  "d": "Family RV Center is a family-owned RV dealership and full-service repair shop at 5140 Route 31 West in Newark, New York, east of Rochester in the Finger Lakes. Its service department is staffed with trained technicians who keep motorhomes and trailers in working order, and it carries an extensive inventory of parts and accessories and can order items not in stock. It has been family owned and operated since 1986.",  "g": [
    "dealer service dept",
@@ -412,7 +412,7 @@ window.RV_LISTINGS_NY = [
    "rochester",
    "webster",
    "palmyra"
-  ],  "region": "the Finger Lakes",  "spec": null,  "reg": "western-ny"
+  ],  "region": "the Finger Lakes",  "spec": null,  "reg": "western-ny",  "id": "biz-c410f79830"
  },
  {  "n": "Camping World - Churchville",  "c": "Churchville, NY",  "p": "(844) 739-2117",  "u": "https://rv.campingworld.com/dealer/churchville-new-york",  "t": "center",  "e": false,  "r": false,  "d": "Camping World - Churchville is an RV dealership with an on-site service center and RV collision repair at 1000 Sanford Road North in Churchville, New York, just off Interstate 490 about 15 miles from Rochester. The SuperCenter has 10 service bays and offers RV maintenance, repair and collision work, along with a retail location for camping supplies and RV parts. It is a full-service facility serving the greater Rochester market.",  "g": [
    "dealer service dept",
@@ -421,7 +421,7 @@ window.RV_LISTINGS_NY = [
   ],  "base": "churchville",  "areas": [
    "churchville",
    "rochester"
-  ],  "region": "Rochester and the Finger Lakes",  "spec": null,  "reg": "western-ny"
+  ],  "region": "Rochester and the Finger Lakes",  "spec": null,  "reg": "western-ny",  "id": "biz-f10c6b420e"
  },
  {  "n": "Accurate Repair Center",  "c": "Rochester, NY",  "p": "585-507-9200",  "u": "https://arcroc.com/services/rv-and-bus-repair/",  "t": "center",  "e": true,  "r": false,  "d": "Accurate Repair Center (ARC) is an RV and bus repair shop at 35 Deep Rock Rd in Rochester, New York. It provides comprehensive diagnostics, maintenance and repairs for RVs as well as school, shuttle and charter buses, with advanced tools and heavy-duty bays for work from engine overhauls to brake system diagnostics and air conditioning repair. It offers emergency and same-day repair for critical issues and free estimates with clear pricing before any work begins.",  "g": [
    "rv repair shop",
@@ -431,6 +431,6 @@ window.RV_LISTINGS_NY = [
    "rochester",
    "henrietta",
    "greece"
-  ],  "region": "Rochester and the Finger Lakes",  "spec": null,  "reg": "western-ny"
+  ],  "region": "Rochester and the Finger Lakes",  "spec": null,  "reg": "western-ny",  "id": "biz-cc67684491"
  }
 ];

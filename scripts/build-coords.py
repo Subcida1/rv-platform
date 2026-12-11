@@ -170,12 +170,18 @@ def load_sources():
         sys.exit("no ZIP areas were assigned to a state")
 
     places = defaultdict(dict)
+    # two places in a state can share a name (Mountain View the city, and a CDP near Martinez).
+    # The larger one is the one a listing or a reader means. Only the point changes: the table
+    # keeps its order, which the neighbouring-state belt depends on.
+    land = {}
     for r in rows(SRC / need[0]):
         if r["USPS"] not in STATES:
             continue
         ll = [round(float(r["INTPTLAT"]), 3), round(float(r["INTPTLONG"]), 3)]
         for key in census_keys(r["NAME"], r["LSAD"]):
-            places[r["USPS"]].setdefault(key, ll)
+            if int(r["ALAND"]) > land.get((r["USPS"], key), -1):
+                land[(r["USPS"], key)] = int(r["ALAND"])
+                places[r["USPS"]][key] = ll
 
     zips = defaultdict(dict)
     for r in rows(SRC / need[1]):

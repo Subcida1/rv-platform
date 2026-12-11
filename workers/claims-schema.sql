@@ -45,7 +45,8 @@ CREATE TABLE IF NOT EXISTS claims (
     created_at       INTEGER NOT NULL,
     confirmed_at     INTEGER,
     decided_at       INTEGER,
-    decision_note    TEXT
+    decision_note    TEXT,
+    new_desc         TEXT                   -- PENDING description, never rendered
 );
 
 CREATE INDEX IF NOT EXISTS claims_listing ON claims(listing_key, status);
@@ -66,7 +67,8 @@ CREATE TABLE IF NOT EXISTS listing_record (
     proof           TEXT NOT NULL,          -- 'domain_email' | 'callback' | 'manual'
     source_claim_id TEXT NOT NULL,
     version         INTEGER NOT NULL,
-    updated_at      INTEGER NOT NULL
+    updated_at      INTEGER NOT NULL,
+    description     TEXT                    -- NULL = no override, keep the public-data text
 );
 
 -- APPROVED NEW LISTINGS. The same freeze rule as listing_record: a row exists here

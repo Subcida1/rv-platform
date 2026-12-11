@@ -24,7 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CHECK = '--check' in sys.argv
 
-REF = re.compile(r'(?P<attr>\b(?:href|src)=")(?P<path>(?:/)?assets/[^"?#]+)(?:\?v=[0-9a-f]+)?(?P<rest>")')
+REF = re.compile(r'(?P<attr>\b(?:href|src)=")(?P<path>(?:/)?assets/[^"?#]+)(?:\?v=[0-9a-f]+)?(?P<rest>(?:#[^"]*)?")')
 
 
 def digest(rel):
@@ -76,6 +76,26 @@ BUILT_REF = re.compile(r"('assets/js/(%s)\.js)(?:\?v=[0-9a-f]+)?'".replace(
     '%s', '|'.join(re.escape(n) for names in BUILT_URLS.values() for n in names)))
 
 
+def stamp_sprite_url(stats):
+    """The icon sprite URL that app.js builds. A cached sprite lacks newly added ids, so the
+    icons render blank until it expires (seen 2026-12-10: the CDN holds it for four hours)."""
+    path = ROOT / 'assets' / 'js' / 'app.js'
+    text = path.read_text(encoding='utf-8')
+    want = "'/assets/img/icons/sprite.svg?v=%s'" % digest('assets/img/icons/sprite.svg')
+    new, n = re.subn(r"'/assets/img/icons/sprite\.svg(?:\?v=[0-9a-f]+)?'", want, text)
+    if n != 1:
+        raise SystemExit("FAIL  app.js: expected exactly one sprite URL string, found %d" % n)
+    if stats is not None:
+        stats['refs'] += 1
+    if new == text:
+        return 0
+    if stats is not None:
+        stats['stale'] += 1
+    if not CHECK:
+        path.write_text(new, encoding='utf-8')
+    return 1
+
+
 def stamp_built_urls(stats):
     """Put the current hash into every asset URL a script builds as a string.
 
@@ -87,7 +107,7 @@ def stamp_built_urls(stats):
     silent no-op here is indistinguishable from a stamp that worked. A missing file fails
     the build rather than shipping a URL that 404s.
     """
-    total = 0
+    total = stamp_sprite_url(stats)
     for rel_file, assets in sorted(BUILT_URLS.items()):
         path = ROOT / rel_file
         if not path.is_file():

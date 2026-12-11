@@ -4,23 +4,23 @@
 window.RV_LISTINGS_MA = [
  {  "n": "MASS MOBILE RV SERVICE LLC.",  "c": "Eastern Massachusetts, MA",  "p": "781-413-1288",  "u": "https://massmobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "MASS MOBILE RV SERVICE LLC. is a female and veteran owned mobile RV repair business servicing Eastern Massachusetts east of I-495 and Cape Cod. It brings the shop to the RV and handles electrical, plumbing, propane diagnostics and repair, heat and A/C repairs, refrigeration, winterizing and de-winterizing, routine maintenance, pre-delivery inspections, new owner orientations and roof damage repair. It is a certified distributor and installer for Blaze Cut automatic fire suppression systems, is fully licensed and insured, and states it does not perform exterior body damage repairs or interior cleaning.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Eastern Massachusetts (East of 495) and Cape Cod",  "spec": null,  "reg": "greater-boston-ma"
+  ],  "base": null,  "areas": [],  "region": "Eastern Massachusetts (East of 495) and Cape Cod",  "spec": null,  "reg": "greater-boston-ma",  "id": "biz-845ff55109"
  },
  {  "n": "TRIC Mobile RV Repair",  "c": "Central Massachusetts, MA",  "p": "(508) 479-1144",  "u": "https://tricmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "TRIC Mobile RV Repair is a family-owned on-site RV service serving Central Massachusetts, Northern Rhode Island and Northern Connecticut. Owner and lead technician Ryan Hadley is an RVTI Certified Technician and an RV PRO Top 40 Under 40 recipient. Repairs cover water heaters, furnaces, trailer brakes and wheel bearings, appliances, roof leaks, awnings and plumbing, along with winterization, maintenance and Sealtech leak detection. It is the official on-site service provider for Dreamhaven RV and does warranty work for major RV warranty companies.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Central MA, Northern RI & CT",  "spec": null,  "reg": "central-ma"
+  ],  "base": null,  "areas": [],  "region": "Central MA, Northern RI & CT",  "spec": null,  "reg": "central-ma",  "id": "biz-b56a6e084f"
  },
  {  "n": "Mobile RV Repair Now, Inc.",  "c": "New Bedford, MA",  "p": "508-933-0425",  "u": "https://mobilervrepairnow.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV Repair Now, Inc. is an owner-operated mobile RV repair business based in New Bedford, Massachusetts, serving South Coast Massachusetts, Plymouth County, the Upper Cape and nearby Rhode Island. It focuses on roof leaks, roof repair and replacement, insurance damage documentation, plumbing, winterization and appliance service, along with water heater, furnace and refrigerator work. It states it does not offer major engine, chassis, transmission, generator rebuild, or hydraulic leveling jack repair.",  "g": [
    "mobile tech"
-  ],  "base": "new bedford",  "areas": [],  "region": "South Coast Massachusetts, Plymouth County, the Upper Cape and nearby Rhode Island",  "spec": "We do not offer major engine, chassis, transmission, generator rebuild, or hydraulic leveling jack repair.",  "reg": "southeastern-ma"
+  ],  "base": "new bedford",  "areas": [],  "region": "South Coast Massachusetts, Plymouth County, the Upper Cape and nearby Rhode Island",  "spec": "We do not offer major engine, chassis, transmission, generator rebuild, or hydraulic leveling jack repair.",  "reg": "southeastern-ma",  "id": "biz-5e50961220"
  },
  {  "n": "RV Master Tech",  "c": "South Yarmouth, MA",  "p": "508-456-9515",  "u": "https://www.rvmastertech.net/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Master Tech is a Cape Cod-based mobile RV service owned and operated by Jason Fitzgerald, an RVTI Level 4 Master Certified Technician and RVTAA Master Certified Technician with over nine years of experience. It brings repair, maintenance and upgrades to the customer's home, campsite or storage lot, from winterizations, appliance repairs and system troubleshooting to full roof replacements and interior renovations. It also handles hydraulic and electronic leveling systems, slide room repair, solar, awnings, and hitch and base plate installation, and offers winter watch inspections.",  "g": [
    "mobile tech"
-  ],  "base": "south yarmouth",  "areas": [],  "region": "Cape Cod",  "spec": null,  "reg": "cape-cod-ma"
+  ],  "base": "south yarmouth",  "areas": [],  "region": "Cape Cod",  "spec": null,  "reg": "cape-cod-ma",  "id": "biz-3ff0499eb2"
  },
  {  "n": "On-Site Mobile RV Repair",  "c": "Massachusetts and Rhode Island, MA",  "p": "(774) 219-3363",  "u": "https://on-sitemobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "On-Site Mobile RV Repair is a mobile RV repair service covering Massachusetts and Rhode Island, driving a fully equipped service vehicle to the customer's campsite, storage lot or driveway. It handles rooftop AC units, furnaces, heat pumps and thermostats, fresh water systems, water heaters, pumps, holding tanks and winterization, roof and leak repair, inverters, converters, batteries and 12V/120V troubleshooting, and RV appliance repair. It also does hitching and tow setup, including fifth wheel hitches and brake controller installation, and fiberglass and body work.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Massachusetts and Rhode Island",  "spec": null,  "reg": "southeastern-ma"
+  ],  "base": null,  "areas": [],  "region": "Massachusetts and Rhode Island",  "spec": null,  "reg": "southeastern-ma",  "id": "biz-f4ca3b1ef9"
  },
  {  "n": "Clean Slate RV Repair",  "c": "Carver, MA",  "p": "(508) 333-3302",  "u": "https://cleanslatervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Clean Slate RV Repair is a mobile RV repair business based in Carver, Massachusetts, bringing on-site service across the South Shore, South Coast and Cape Cod. It handles furnace repair and upgrades, water heater service, absorption refrigerator repair, A/C cleaning and replacement, roof sealing, RV plumbing repair, 12V and 120V electrical work, and slideout servicing and repair. It is based in Carver and covers Plymouth, Bristol and Barnstable counties including Middleborough, Bourne, New Bedford, Fall River, Yarmouth and Sandwich.",  "g": [
    "mobile tech"
@@ -34,11 +34,11 @@ window.RV_LISTINGS_MA = [
    "fall river",
    "yarmouth",
    "sandwich"
-  ],  "region": "South Shore, South Coast & Cape Cod",  "spec": null,  "reg": "southeastern-ma"
+  ],  "region": "South Shore, South Coast & Cape Cod",  "spec": null,  "reg": "southeastern-ma",  "id": "biz-d54e803251"
  },
  {  "n": "Route 44 RV Collision Center",  "c": "Lakeville, MA",  "p": "(508) 946-6026",  "u": "https://www.route44rvcollision.com/repairs-n-services",  "t": "center",  "e": false,  "r": false,  "d": "Route 44 RV Collision Center in Lakeville, Massachusetts is an RV collision repair and RV services shop with large, well-lit service bays and a spray booth for body and paint work. RV services include oil changes, wheel balancing, brake work, air-conditioning services, windshield replacement, reconditioning, generator repair and winterizing. It offers free insurance estimates after a collision and licensed collision and fiberglass repair with paint matching.",  "g": [
    "service center"
-  ],  "base": "lakeville",  "areas": [],  "region": null,  "spec": null,  "reg": "southeastern-ma"
+  ],  "base": "lakeville",  "areas": [],  "region": null,  "spec": null,  "reg": "southeastern-ma",  "id": "biz-8e7f4d1ea2"
  },
  {  "n": "Majors RV",  "c": "Bourne, MA",  "p": "(508) 759-2833",  "u": "https://www.majorsrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Major's RV is an RV parts, accessories and service center on MacArthur Boulevard in Bourne that has operated since 1974. Master certified technicians service most makes and models, including Class A, B and C motorhomes, and the shop accepts most RV insurance and extended warranty service plans. Its showroom stocks manufacturer-specific and special-order parts, hitches, lights, covers, plumbing, HVAC, electrical, bath, awnings and generators.",  "g": [
    "service center",
@@ -48,7 +48,7 @@ window.RV_LISTINGS_MA = [
    "sandwich",
    "falmouth",
    "wareham"
-  ],  "region": "Cape Cod / Upper Cape",  "spec": null,  "reg": "cape-cod-ma"
+  ],  "region": "Cape Cod / Upper Cape",  "spec": null,  "reg": "cape-cod-ma",  "id": "biz-e87d5075e3"
  },
  {  "n": "Camping USA RV Service Center",  "c": "East Bridgewater, MA",  "p": "(508) 378-3640",  "u": "https://campingusasuperstore.com/",  "t": "center",  "e": false,  "r": false,  "d": "Camping USA RV Service Center is a family-owned RV repair shop in East Bridgewater with more than 25 years in business. Seasoned technicians handle maintenance, upgrades and repairs, including slide-out motors and roof patching, and the shop works with warranty companies. It was named the Best of 2026 Plymouth County winner in the RV repair shop category.",  "g": [
    "service center",
@@ -57,7 +57,7 @@ window.RV_LISTINGS_MA = [
   ],  "base": "east bridgewater",  "areas": [
    "brockton",
    "bridgewater"
-  ],  "region": "Southeast Massachusetts / Plymouth County",  "spec": null,  "reg": "southeastern-ma"
+  ],  "region": "Southeast Massachusetts / Plymouth County",  "spec": null,  "reg": "southeastern-ma",  "id": "biz-bf2f8beca2"
  },
  {  "n": "Pete's RV Center",  "c": "Foxborough, MA",  "p": "(508) 936-5763",  "u": "https://www.petesrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Pete's RV Center is a New England RV dealership whose Massachusetts service operation is based in Foxborough, with master certified and factory trained technicians and state of the art service bays. The department services everything from pop-ups to 40-foot diesel pushers, performs regular maintenance and warranty work for major brands, and will service campers bought elsewhere. Listed work includes winterization, hitch and braking system installation, state inspection, roof sealing and leak repair, and axle and bearing repair.",  "g": [
    "service center",
@@ -67,13 +67,13 @@ window.RV_LISTINGS_MA = [
    "plainville",
    "wrentham",
    "mansfield"
-  ],  "region": "Greater Boston / Foxborough area",  "spec": null,  "reg": "southeastern-ma"
+  ],  "region": "Greater Boston / Foxborough area",  "spec": null,  "reg": "southeastern-ma",  "id": "biz-465b15b595"
  },
  {  "n": "Rousseau's RV Center",  "c": "Lakeville, MA",  "p": "508-947-7700",  "u": "https://www.rousseausrv.com/service-department",  "t": "center",  "e": false,  "r": false,  "d": "Rousseau's RV Center Service Department is an RV dealership service shop on Bedford Street in Lakeville serving the Lakeville-Middleboro area. Work includes 5th wheel hitch and weight distribution installation, brake control installation, winterizations, wheel bearings, air conditioner installs, roof reseal and coat, awning repair and replacement, slideroom adjustment, appliance installation, LP testing and tires. The lot also offers propane refills, a dump station and secure storage.",  "g": [
    "service center",
    "dealer",
    "parts"
-  ],  "base": null,  "areas": [],  "region": "Southeast Massachusetts / Plymouth County",  "spec": null,  "reg": "southeastern-ma"
+  ],  "base": null,  "areas": [],  "region": "Southeast Massachusetts / Plymouth County",  "spec": null,  "reg": "southeastern-ma",  "id": "biz-77ec01736d"
  },
  {  "n": "Timbucktu RV",  "c": "Worcester, MA",  "p": "(508) 459-1132",  "u": "https://timbuckturv.com/repairs/",  "t": "center",  "e": false,  "r": false,  "d": "Timbucktu RV is a locally owned RV dealership and repair shop on Southbridge Street in Worcester that offers a full range of RV repair backed by an on-site parts inventory. It services motorhomes, travel trailers, pop-up tent trailers, toy haulers and generators, and handles tires, brakes, appliance repair, roof replacement and winterizing. The shop says it offers year-round service with staff who have more than 25 years of experience.",  "g": [
    "service center",
@@ -83,7 +83,7 @@ window.RV_LISTINGS_MA = [
    "auburn",
    "shrewsbury",
    "millbury"
-  ],  "region": "Central Massachusetts / Worcester",  "spec": null,  "reg": "central-ma"
+  ],  "region": "Central Massachusetts / Worcester",  "spec": null,  "reg": "central-ma",  "id": "biz-b8c10efb3b"
  },
  {  "n": "Cape Cod RV Medic",  "c": "Marstons Mills (Barnstable), MA",  "p": "508-776-6109",  "u": "https://www.ccrvmedic.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Cape Cod RV Medic is a veteran-owned, fully mobile RV repair service based in Marstons Mills, a village within Barnstable. It brings on-site repair and maintenance to the customer's home, campground or storage unit, and services all 15 towns on Cape Cod. The company says its technician is certified, licensed and insured, and that it never charges more for emergencies, weekends, nights or holidays.",  "g": [
    "mobile tech",
@@ -92,7 +92,7 @@ window.RV_LISTINGS_MA = [
    "yarmouth",
    "falmouth",
    "dennis"
-  ],  "region": "Cape Cod",  "spec": null,  "reg": "cape-cod-ma"
+  ],  "region": "Cape Cod",  "spec": null,  "reg": "cape-cod-ma",  "id": "biz-46c4e20e78"
  },
  {  "n": "ALLSHOW RV Services",  "c": "Rochester, MA",  "p": "904-922-4711",  "u": "https://allshowrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "ALLSHOW RV Services LLC is a family-run mobile RV repair and inspection business. Its service call fee includes the first 20 miles and it charges a published hourly labor rate, performing repairs and inspections on site and following NRVIA standards of practice. Listed work includes clearing tank clogs, build-up, sediment and odors, restoring tank sensor function, cabinetry and trim work, and spring and winter preparation.",  "g": [
    "mobile tech",
@@ -101,7 +101,7 @@ window.RV_LISTINGS_MA = [
    "wareham",
    "marion",
    "mattapoisett"
-  ],  "region": "South Coast / Wareham area",  "spec": "NRVIA-aligned inspections",  "reg": "southeastern-ma"
+  ],  "region": "South Coast / Wareham area",  "spec": "NRVIA-aligned inspections",  "reg": "southeastern-ma",  "id": "biz-fc3efe45b9"
  },
  {  "n": "Beaulieu Mobile RV Repair & Inspections LLC",  "c": "Springfield, MA",  "p": "413-426-4696",  "u": "https://davidjb73.wixsite.com/beaulieu-mobile-rv-1",  "t": "mobile",  "e": false,  "r": false,  "d": "Beaulieu Mobile RV Repair & Inspections LLC is a Springfield-based mobile RV service that performs pre-purchase, safety and maintenance inspections along with repairs at the customer's location. Its listed work covers internal repairs such as AC, refrigerator and heater repair, and external repairs including roof repair. The company states it services Western Massachusetts, Northern Connecticut and Southern New Hampshire.",  "g": [
    "mobile tech",
@@ -110,33 +110,33 @@ window.RV_LISTINGS_MA = [
    "chicopee",
    "holyoke",
    "west springfield"
-  ],  "region": "Pioneer Valley / Western Massachusetts",  "spec": null,  "reg": "western-ma"
+  ],  "region": "Pioneer Valley / Western Massachusetts",  "spec": null,  "reg": "western-ma",  "id": "biz-c5e3717c99"
  },
  {  "n": "Wandering Days Mobile RV Maintenance & Repair",  "c": "Haverhill, MA",  "p": "603-583-1584",  "u": "https://wanderingdaysmobilervmaintenance-repair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Wandering Days Mobile RV Maintenance & Repair is a mobile RV service owned and operated by Aaron Day, an NRVTA-trained certified mobile RV technician based in Haverhill, Massachusetts. The business lists repair and maintenance work on axles, bearings and drums, flooring, leaf springs, water heaters, air conditioners, generators, heaters, leveling systems, refrigerators, roofs, slides and winter preparation. It publishes a service fee, an hourly rate and a winterizing flat rate and travels to the customer's location.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "haverhill",  "areas": [],  "region": null,  "spec": null,  "reg": "greater-boston-ma"
+  ],  "base": "haverhill",  "areas": [],  "region": null,  "spec": null,  "reg": "greater-boston-ma",  "id": "biz-e51d2160ed"
  },
  {  "n": "Freedom Rolls RV",  "c": "Palmer, MA",  "p": "855-305-3737",  "u": "https://freedomrollsrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Freedom Rolls RV is a mobile RV repair business owned by Ryan Baldyga and based in Palmer, Massachusetts. It describes itself as NRVTA/RVTAA certified and insured and brings on-site repairs to the customer's location. Its permanent spring, summer and fall service area is Western Massachusetts and Northern Connecticut.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "palmer",  "areas": [],  "region": "Western MA, Northern CT",  "spec": null,  "reg": "western-ma"
+  ],  "base": "palmer",  "areas": [],  "region": "Western MA, Northern CT",  "spec": null,  "reg": "western-ma",  "id": "biz-be35c173aa"
  },
  {  "n": "Leano RV, LLC",  "c": "Phillipston, MA",  "p": "978-895-6141",  "u": "https://www.leanorvllc.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Leano RV, LLC is a family-owned mobile RV service and repair business on Royalston Road in Phillipston, Massachusetts with more than 15 years in the camping industry. It lists maintenance, service and repair work covering roof maintenance, winterization and de-winterization, sanitation, slide-out service, sealing, appliances, electrical, plumbing, HVAC, LP systems and awnings. The site names an RVTI Level 2 RV Technician and RVTI Level 3 RV Slide Specialist.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "phillipston",  "areas": [],  "region": null,  "spec": null,  "reg": "central-ma"
+  ],  "base": "phillipston",  "areas": [],  "region": null,  "spec": null,  "reg": "central-ma",  "id": "biz-999883cc4e"
  },
  {  "n": "Dr. Fiberglass RV Repair & Collision",  "c": "Uxbridge, MA",  "p": "(508) 779-0834",  "u": "http://drfiberglass.net/",  "t": "center",  "e": false,  "r": false,  "d": "Dr. Fiberglass is an RV and camper repair and collision shop on Quaker Highway in Uxbridge, Massachusetts. Its site presents it as a one-stop shop for camper and RV repairs. Another listed Massachusetts mobile RV business, MASS MOBILE RV SERVICE LLC., refers customers to Dr. Fiberglass in Uxbridge for body damage repair.",  "g": [
    "RV repair",
    "collision",
    "body work"
-  ],  "base": "uxbridge",  "areas": [],  "region": null,  "spec": null,  "reg": "central-ma"
+  ],  "base": "uxbridge",  "areas": [],  "region": null,  "spec": null,  "reg": "central-ma",  "id": "biz-b8060c768a"
  },
  {  "n": "Bob's Camper & RV",  "c": "Williamstown, MA",  "p": "(413) 458-3093",  "u": "https://bobscamper.com/service/",  "t": "center",  "e": false,  "r": false,  "d": "Bob's Camper & RV is a family-run RV dealership and service department on Hancock Road in Williamstown, Massachusetts. The service page takes appointment requests for RV maintenance and repairs, and the business sells new and pre-owned travel trailers, fifth wheels and toy haulers.",  "g": [
    "RV repair",
    "RV service",
    "dealer service"
-  ],  "base": "williamstown",  "areas": [],  "region": null,  "spec": null,  "reg": "western-ma"
+  ],  "base": "williamstown",  "areas": [],  "region": null,  "spec": null,  "reg": "western-ma",  "id": "biz-3e7852bf21"
  }
 ];

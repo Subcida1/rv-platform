@@ -22,6 +22,64 @@
   var body = document.body;
   var ST = (body && body.getAttribute && body.getAttribute('data-state')) || '';
   var STATE_NAME = (body && body.getAttribute && body.getAttribute('data-state-name')) || '';
+  /* ---------- click counting ----------
+     One delegated listener on the document, registered once. The browse rows
+     are static HTML and the finder cards are built later, so delegation is the
+     only shape that covers both without a listener per card (there can be
+     hundreds after "show more").
+
+     Counting must never cost the reader the click. The navigation is NOT
+     prevented and the request is fired in the background with keepalive, so a
+     tel: handoff or a new tab is never delayed or blocked by this. If the
+     request fails, nothing is shown and nothing is retried: a lost count is a
+     lost count, and a spinner over a phone call would be worse than a missing
+     number.
+
+     `data-lk-kind` is what makes this work without guessing from the href.
+     Only tel and site are counted; anything else is ignored here AND refused
+     by the Worker. */
+  function counted(ev) {
+    var el = ev.target;
+    while (el && el !== document.body && !(el.getAttribute && el.getAttribute('data-lk'))) {
+      el = el.parentNode;
+    }
+    if (!el || el === document.body || !el.getAttribute) return;
+    var kind = el.getAttribute('data-lk-kind');
+    if (kind !== 'tel' && kind !== 'site') return;
+    // data-lk is the business NAME (not the key) and data-lk-st is the state
+    // code. The Worker slugs both and builds the key itself, so the client
+    // never supplies a key and a forged attribute cannot write a count onto a
+    // listing that is not the one clicked.
+    var name = el.getAttribute('data-lk');
+    var st = el.getAttribute('data-lk-st');
+    if (!name || !st) return;
+    var url = (window.RV_CONFIG && window.RV_CONFIG.countEndpoint) || '';
+    if (!url) return;
+    try {
+      fetch(url, {
+        method: 'POST',
+        mode: 'cors',
+        keepalive: true,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ st: st, n: name, k: kind }),
+      }).catch(function () { /* a count is not worth an error in the reader's face */ });
+    } catch (e) { /* never break the click */ }
+  }
+  /* Registered defensively, because this file runs under a minimal DOM stub in
+     scripts/test-directory.js whose `document` has getElementById,
+     querySelectorAll, createElement, body and head but NO addEventListener. An
+     unguarded call at parse time threw "document.addEventListener is not a
+     function" and failed the directory-rendering gate on all 50 state pages,
+     which is the harness doing its job: it ran the file and the file broke.
+     The guard is not for the harness, it is for the real world too -- a
+     document without this method means nothing is clickable anyway, so there
+     is nothing to count. */
+  if (document && typeof document.addEventListener === 'function') {
+    document.addEventListener('click', counted, true);
+  }
+  // the directory hub covers every state: it takes the click counting and nothing else
+  if (!ST && document.getElementById('dm')) return;
+
   if (!ST || !STATE_NAME) {
     throw new Error('directory page is missing data-state / data-state-name on <body>');
   }
@@ -61,61 +119,6 @@
 
     function esc(s) {
       return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-    }
-    /* ---------- click counting ----------
-       One delegated listener on the document, registered once. The browse rows
-       are static HTML and the finder cards are built later, so delegation is the
-       only shape that covers both without a listener per card (there can be
-       hundreds after "show more").
-
-       Counting must never cost the reader the click. The navigation is NOT
-       prevented and the request is fired in the background with keepalive, so a
-       tel: handoff or a new tab is never delayed or blocked by this. If the
-       request fails, nothing is shown and nothing is retried: a lost count is a
-       lost count, and a spinner over a phone call would be worse than a missing
-       number.
-
-       `data-lk-kind` is what makes this work without guessing from the href.
-       Only tel and site are counted; anything else is ignored here AND refused
-       by the Worker. */
-    function counted(ev) {
-      var el = ev.target;
-      while (el && el !== document.body && !(el.getAttribute && el.getAttribute('data-lk'))) {
-        el = el.parentNode;
-      }
-      if (!el || el === document.body || !el.getAttribute) return;
-      var kind = el.getAttribute('data-lk-kind');
-      if (kind !== 'tel' && kind !== 'site') return;
-      // data-lk is the business NAME (not the key) and data-lk-st is the state
-      // code. The Worker slugs both and builds the key itself, so the client
-      // never supplies a key and a forged attribute cannot write a count onto a
-      // listing that is not the one clicked.
-      var name = el.getAttribute('data-lk');
-      var st = el.getAttribute('data-lk-st');
-      if (!name || !st) return;
-      var url = (window.RV_CONFIG && window.RV_CONFIG.countEndpoint) || '';
-      if (!url) return;
-      try {
-        fetch(url, {
-          method: 'POST',
-          mode: 'cors',
-          keepalive: true,
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ st: st, n: name, k: kind }),
-        }).catch(function () { /* a count is not worth an error in the reader's face */ });
-      } catch (e) { /* never break the click */ }
-    }
-    /* Registered defensively, because this file runs under a minimal DOM stub in
-       scripts/test-directory.js whose `document` has getElementById,
-       querySelectorAll, createElement, body and head but NO addEventListener. An
-       unguarded call at parse time threw "document.addEventListener is not a
-       function" and failed the directory-rendering gate on all 50 state pages,
-       which is the harness doing its job: it ran the file and the file broke.
-       The guard is not for the harness, it is for the real world too -- a
-       document without this method means nothing is clickable anyway, so there
-       is nothing to count. */
-    if (document && typeof document.addEventListener === 'function') {
-      document.addEventListener('click', counted, true);
     }
     function title(s) {
       return String(s).replace(/\b[a-z]/g, function (c) { return c.toUpperCase(); });
@@ -338,6 +341,18 @@
       return shown.length;
     }
 
+    /* ---------- the map page ---------- */
+    // A page with no card grid (the map layout, assets/js/dirmap.js) takes the resolver and the
+    // click counting from here and draws its own list.
+    if (!document.getElementById('d-grid')) {
+      window.RV_FINDER = { state: ST, miles: miles, canon: canon, title: title, resolve: resolve,
+        nearestTown: nearestTown, rowFor: function (x, i, user) {
+          state.user = user;
+          return rowFor(x, i);
+        }, compare: compare };
+      return;
+    }
+
     /* ---------- route buttons ---------- */
     // ONE place writes the route's pressed state, so the three route cards and the
     // stat strip below them can never disagree about what is filtered.
@@ -384,10 +399,10 @@
        THE RESOLVER ANSWERS WITH PLACES, so this page keeps the job it is good at: turning a
        town into a point and sorting by distance. `prefer` is this page's own state, because
        a reader on the California page typing "Klamath" almost never means Oregon. */
-    function fromInput() {
-      var raw = $('loc').value;
-      if (!raw.trim()) { applyUser(null); note('A city or ZIP is enough. We use it to sort by how close they are, nothing else.'); return; }
-      /* TWO RESOLVERS, ONE ANSWER, because the place table is not always there. On a state page
+    /* What a typed place means, with no page behind it, so the map page asks the same question
+       the same way: { u } is a point to sort from, { other } is a place in another state. */
+    function resolve(raw) {
+    /* TWO RESOLVERS, ONE ANSWER, because the place table is not always there. On a state page
          it is loaded (build-listings.py adds the tag), and RV_LOCATE knows every town in the
          country, so a reader who types a town in ANOTHER state gets sent to the page that can
          help. In a harness, and on any page where the table failed to load, RV_LOCATE reports
@@ -408,18 +423,25 @@
         if (ll) u = { ll: ll, label: own.name + ', ' + ST, town: canon(town), near: '' };
       }
       if (!u) u = locate(raw);        // this state's own table, or null
+      if (u) return { u: u, r: r };
+      return { r: r, typed: (r && r.name) || raw.trim(),
+        other: r && r.matches.filter(function (m) { return m.code !== ST; })[0] };
+    }
+    function fromInput() {
+      var raw = $('loc').value;
+      if (!raw.trim()) { applyUser(null); note('A city or ZIP is enough. We use it to sort by how close they are, nothing else.'); return; }
+        var got = resolve(raw);
+      var u = got.u, r = got.r;
       if (!u) {
-        var typed = (r && r.name) || raw.trim();
         // A place in ANOTHER state, or one this page's table cannot place. Sending the
         // reader to the page that CAN answer beats telling them this page has nothing.
-        var other = r && r.matches.filter(function (m) { return m.code !== ST; })[0];
-        if (other) {
-          note('"' + typed + '" is in ' + other.code + '. Opening the ' + other.code +
+        if (got.other) {
+          note('"' + got.typed + '" is in ' + got.other.code + '. Opening the ' + got.other.code +
                ' directory, which has the shops near it.', true);
-          window.location.href = window.RV_LOCATE_URL(other, r.zip);
+          window.location.href = window.RV_LOCATE_URL(got.other, r.zip);
           return;
         }
-        note('We could not place "' + typed + '". Try a town name, a 5-digit ZIP, or the button to use your location.', true);
+        note('We could not place "' + got.typed + '". Try a town name, a 5-digit ZIP, or the button to use your location.', true);
         return;
       }
       applyUser(u);

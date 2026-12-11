@@ -11,23 +11,23 @@
 
   // slug, group, name, the question it answers, icon
   var TOOLS = [
-    ['battery-runtime', 'power', 'Battery runtime', 'How long will my battery last?', 'battery-charge'],
-    ['shore-power-load', 'power', 'Shore power', 'What can I run at once?', 'power-cord'],
-    ['solar-sizing', 'power', 'Solar sizing', 'How many panels do I need?', 'panel-solar'],
-    ['watts-to-amps', 'power', 'Watts to amps', 'Convert an appliance label', 'plug'],
-    ['weight-calculator', 'road', 'Weight and towing', 'Can my truck pull it?', 'hitch'],
-    ['tire-date-code', 'road', 'Tire date', 'How old are my tires?', 'tire'],
-    ['fuel-cost', 'road', 'Fuel cost', 'What will the trip cost?', 'fuel'],
-    ['state-trailer-brake-laws', 'road', 'Brake laws', 'Do I need trailer brakes?', 'stop'],
-    ['snow-load', 'road', 'Snow load', 'Is my roof carrying too much?', 'mountain'],
-    ['rv-loan', 'road', 'RV loan', 'What is the monthly payment?', 'calculator'],
-    ['rv-recall-lookup', 'part', 'Recall check', 'Is my RV recalled?', 'checklist'],
-    ['rv-anode-rod', 'part', 'Anode rod', 'Does my water heater take one?', 'water-heater'],
-    ['rv-toilet-valve', 'part', 'Toilet valve', 'Find the replacement valve', 'toilet'],
-    ['rv-water-filter', 'part', 'Water filter', 'Which filter fits?', 'faucet'],
-    ['rv-converter-finder', 'part', 'Converter', 'Replace an old model', 'power-cord'],
-    ['rv-appliance-board-finder', 'part', 'Control board', 'Fridge or generator board', 'gears'],
-    ['food-storage', 'part', 'Food storage', 'Where food goes in the galley', 'fridge']
+    ['battery-runtime', 'power', 'Battery runtime', 'How long will my battery last?', 'tool-battery-runtime'],
+    ['shore-power-load', 'power', 'Shore power', 'What can I run at once?', 'tool-shore-power-load'],
+    ['solar-sizing', 'power', 'Solar sizing', 'How many panels do I need?', 'tool-solar-sizing'],
+    ['watts-to-amps', 'power', 'Watts to amps', 'Convert an appliance label', 'tool-watts-to-amps'],
+    ['weight-calculator', 'road', 'Weight and towing', 'Can my truck pull it?', 'tool-weight-calculator'],
+    ['tire-date-code', 'road', 'Tire date', 'How old are my tires?', 'tool-tire-date-code'],
+    ['fuel-cost', 'road', 'Fuel cost', 'What will the trip cost?', 'tool-fuel-cost'],
+    ['state-trailer-brake-laws', 'road', 'Brake laws', 'Do I need trailer brakes?', 'tool-state-trailer-brake-laws'],
+    ['snow-load', 'road', 'Snow load', 'Is my roof carrying too much?', 'tool-snow-load'],
+    ['rv-loan', 'road', 'RV loan', 'What is the monthly payment?', 'tool-rv-loan'],
+    ['rv-recall-lookup', 'part', 'Recall check', 'Is my RV recalled?', 'tool-rv-recall-lookup'],
+    ['rv-anode-rod', 'part', 'Anode rod', 'Does my water heater take one?', 'tool-rv-anode-rod'],
+    ['rv-toilet-valve', 'part', 'Toilet valve', 'Find the replacement valve', 'tool-rv-toilet-valve'],
+    ['rv-water-filter', 'part', 'Water filter', 'Which filter fits?', 'tool-rv-water-filter'],
+    ['rv-converter-finder', 'part', 'Converter', 'Replace an old model', 'tool-rv-converter-finder'],
+    ['rv-appliance-board-finder', 'part', 'Control board', 'Fridge or generator board', 'tool-rv-appliance-board-finder'],
+    ['food-storage', 'part', 'Food storage', 'Where food goes in the galley', 'tool-food-storage']
   ];
   var HOOKUP = { 15: 1800, 20: 2400, 30: 3600, 50: 12000 };
 
@@ -40,7 +40,8 @@
   function el(html) { var d = document.createElement('div'); d.innerHTML = html; return d.firstElementChild; }
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
-  function icon(n) { return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/img/icons/sprite.svg#ic-' + n + '"/></svg>'; }
+  var SPRITE = '/assets/img/icons/sprite.svg?v=7eebb22f';
+  function icon(n) { return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="' + SPRITE + '#ic-' + n + '"/></svg>'; }
 
   if (tool) switcher();
   if (!phone.matches) {
@@ -76,16 +77,16 @@
     var groups = [['Power', 'power'], ['Road and towing', 'road'], ['Parts, water and food', 'part']];
     var home = el('<div class="desk"><div class="desk-top"><h2>RV tools</h2><input type="search" placeholder="Find a tool" aria-label="Find a tool"></div>' +
       '<div class="desk-quick">' +
-      '<section class="desk-w" data-w="tire">' + head('tire', 'Tire date', 'tire-date-code') +
+      '<section class="desk-w" data-w="tire">' + head('tool-tire-date-code', 'Tire date', 'tire-date-code') +
         '<div class="desk-in"><label class="desk-dot">Last four digits of the DOT code<input inputmode="numeric" maxlength="4" autocomplete="off" data-name="dot" value="1024"></label></div></section>' +
-      '<section class="desk-w" data-w="battery">' + head('battery-charge', 'Battery runtime', 'battery-runtime') +
+      '<section class="desk-w" data-w="battery">' + head('tool-battery-runtime', 'Battery runtime', 'battery-runtime') +
         '<div class="desk-in">' + seg('chem', 'Battery type', [['li', 'Lithium'], ['la', 'Lead-acid']], 'li') + field('ah', 'Amp-hours', 100) + field('watts', 'Watts running', 60) + '</div></section>' +
-      '<section class="desk-w" data-w="shore">' + head('power-cord', 'Shore power', 'shore-power-load') +
+      '<section class="desk-w" data-w="shore">' + head('tool-shore-power-load', 'Shore power', 'shore-power-load') +
         '<div class="desk-in">' + seg('hook', 'Hookup', [['15', '15 A'], ['20', '20 A'], ['30', '30 A'], ['50', '50 A']], '30') +
         '<div class="desk-loads">' + LOADS.map(function (l) {
           return '<button type="button" data-run="' + l[1] + '" data-start="' + l[2] + '" aria-pressed="' + !!l[3] + '">' + l[0] + '</button>';
         }).join('') + '</div></div></section>' +
-      '<section class="desk-w" data-w="loan">' + head('calculator', 'RV loan', 'rv-loan') +
+      '<section class="desk-w" data-w="loan">' + head('tool-rv-loan', 'RV loan', 'rv-loan') +
         '<div class="desk-in">' + field('price', 'Price', 45000) + field('down', 'Down payment', 9000) + field('apr', 'APR %', 8) +
         seg('years', 'Term', [['5', '5 yr'], ['10', '10 yr'], ['15', '15 yr']], '5') + '</div></section>' +
       '</div><div class="desk-all">' + groups.map(function (g) {
@@ -225,7 +226,10 @@
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Tools</a>' +
       '<span class="app-title"></span><button type="button" class="app-share">Share</button></div>');
     $('.app-title', bar).textContent = tool[2];
-    body.insertBefore(bar, body.firstChild);
+    // The site's own top bar (logo and menu) comes first; the app bar sits under it.
+    var siteNav = $('#site-nav');
+    if (siteNav) siteNav.parentNode.insertBefore(bar, siteNav.nextSibling);
+    else body.insertBefore(bar, body.firstChild);
     $('.app-share', bar).addEventListener('click', function () {
       var data = { title: document.title, url: location.href };
       if (navigator.share) { navigator.share(data).catch(function () {}); return; }

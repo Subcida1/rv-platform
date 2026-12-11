@@ -8,58 +8,58 @@ window.RV_LISTINGS_ND = [
    "bismarck",
    "minot",
    "williston"
-  ],  "region": "ND & Surrounding Areas",  "spec": "Travel mileage applies for long-distance service.",  "reg": "central-nd"
+  ],  "region": "ND & Surrounding Areas",  "spec": "Travel mileage applies for long-distance service.",  "reg": "central-nd",  "id": "biz-1b726a4a16"
  },
  {  "n": "Dakota Recreation Repair",  "c": "Bismarck, ND",  "p": "701-319-1280",  "u": "https://www.dakotarecreationrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Dakota Recreation Repair is a boat, camper and trailer repair center in Bismarck, North Dakota. The site describes restoring boats, pontoons, personal watercraft, campers, RVs and trailers, and it lists collision repair, storm damage, warranty work and restoration projects.",  "g": [
    "body and collision",
    "service center"
   ],  "base": "bismarck",  "areas": [
    "bismarck"
-  ],  "region": null,  "spec": null,  "reg": "central-nd"
+  ],  "region": null,  "spec": null,  "reg": "central-nd",  "id": "biz-7d955e97aa"
  },
  {  "n": "Roaming Rassier's RV Services",  "c": "Williston, ND",  "p": "(218) 242-1863",  "u": "https://roamingrassiersrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Roaming Rassier's RV Services is a mobile RV service that works in Williston, North Dakota and brings assistance to the customer's location. The site lists roof reseal and inspection, AC cleaning and inspection, tank cleaning, and awning repair and replacement, and it offers evening and weekend appointments.",  "g": [
    "mobile tech"
   ],  "base": "williston",  "areas": [
    "williston"
-  ],  "region": null,  "spec": null,  "reg": "west-nd"
+  ],  "region": null,  "spec": null,  "reg": "west-nd",  "id": "biz-2eee0a3938"
  },
  {  "n": "Rugby Homes & RV Center",  "c": "Rugby, ND",  "p": "(701) 776-5878",  "u": "https://www.rugbyhomesandrvcenter.com/rv-repair-rugby-williston-fargo-north-dakota-service/",  "t": "center",  "e": false,  "r": false,  "d": "Rugby Homes & RV Center has an RV service department in Rugby, North Dakota, with a second service location in Williston. The site says its factory-trained technicians work on all makes and models regardless of where they were purchased and lists appliance repair, rubber roof installation, fiberglass repair, electrical diagnosis, metal replacement and hitch installation.",  "g": [
    "service center"
   ],  "base": "rugby",  "areas": [
    "rugby",
    "williston"
-  ],  "region": null,  "spec": "Will honor all manufacturer warranties with manufacturer approval.",  "reg": "central-nd"
+  ],  "region": null,  "spec": "Will honor all manufacturer warranties with manufacturer approval.",  "reg": "central-nd",  "id": "biz-76ea1bec2f"
  },
  {  "n": "Thurn's Sales",  "c": "Bismarck, ND",  "p": "(701) 240-3030",  "u": "https://www.thurns.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Thurn's Sales is a family-owned dealership in Bismarck, North Dakota that runs a certified RV service center. The site says the service team works on travel trailers, fifth wheels and motorhomes and handles pre-season inspections, appliance repairs and warranty work for most RV brands.",  "g": [
    "service center"
   ],  "base": "bismarck",  "areas": [
    "bismarck"
-  ],  "region": "central North Dakota",  "spec": null,  "reg": "central-nd"
+  ],  "region": "central North Dakota",  "spec": null,  "reg": "central-nd",  "id": "biz-f520cf07c7"
  },
  {  "n": "Capital RV",  "c": "Bismarck, ND",  "p": "800.930.2267",  "u": "https://www.capitalrv.com/bismarck/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Capital RV is a full-service RV dealership with service locations in Bismarck and Minot, North Dakota. The site says its RVDA-RVIA certified technicians handle complete RV service and maintenance and lists generator service, axle bearing packs, rubber roof maintenance, winterization and appliance checks.",  "g": [
    "service center"
   ],  "base": "bismarck",  "areas": [
    "bismarck",
    "minot"
-  ],  "region": null,  "spec": null,  "reg": "central-nd"
+  ],  "region": null,  "spec": null,  "reg": "central-nd",  "id": "biz-55fb0352c0"
  },
  {  "n": "Corral Sales RV Superstore",  "c": "Mandan, ND",  "p": "1-800-578-2267",  "u": "https://corralsales.com/service/",  "t": "center",  "e": false,  "r": false,  "d": "Corral Sales RV Superstore is a family-owned RV dealership in Mandan, North Dakota with a dedicated RV service center. The service page says its factory-trained experts work only on RV maintenance and repair, and it says the shop can raise an RV on one of its two specially designed hoists.",  "g": [
    "service center"
   ],  "base": "mandan",  "areas": [
    "mandan"
-  ],  "region": null,  "spec": null,  "reg": "central-nd"
+  ],  "region": null,  "spec": null,  "reg": "central-nd",  "id": "biz-83c37ecde9"
  },
  {  "n": "Riverwood RV",  "c": "Mandan, ND",  "p": "701-663-0050",  "u": "https://www.riverwoodrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Riverwood RV is an RV dealership in Mandan, North Dakota with an RV service department. The service page says it has experts at RV service and invites owners to bring their RV by so the shop can check it.",  "g": [
    "service center"
   ],  "base": "mandan",  "areas": [
    "mandan"
-  ],  "region": null,  "spec": null,  "reg": "central-nd"
+  ],  "region": null,  "spec": null,  "reg": "central-nd",  "id": "biz-328cbef6b9"
  },
  {  "n": "Budget RV, Inc.",  "c": "Grand Forks, ND",  "p": "701-772-7233",  "u": "https://www.budgetrvgf.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Budget RV, Inc. is an RV dealership in Grand Forks, North Dakota whose service department repairs travel trailers and fifth wheels. The site says service is by appointment only and warns that the North Dakota camping season is very short.",  "g": [
    "service center"
   ],  "base": "grand forks",  "areas": [
    "grand forks"
-  ],  "region": null,  "spec": "Service is available by appointment only.",  "reg": "east-nd"
+  ],  "region": null,  "spec": "Service is available by appointment only.",  "reg": "east-nd",  "id": "biz-c453e25505"
  },
  {  "n": "Lake Region RV",  "c": "Devils Lake, ND",  "p": "(701) 662-4000",  "u": "https://www.lakeregionrv.com/rv-service-repair-grand-forks-nd-service/",  "t": "both",  "e": false,  "r": false,  "d": "Lake Region RV is a family-owned RV dealership in Devils Lake, North Dakota whose service department also runs a mobile service that drives to the customer. The site says the team services all makes and models and lists appliance repair, fiberglass repair, window replacement, rubber roof installation and electrical diagnosis.",  "g": [
    "mobile tech",
@@ -70,66 +70,66 @@ window.RV_LISTINGS_ND = [
    "fargo",
    "bismarck",
    "minot"
-  ],  "region": "all of North Dakota",  "spec": null,  "reg": "central-nd"
+  ],  "region": "all of North Dakota",  "spec": null,  "reg": "central-nd",  "id": "biz-6cfb82f33d"
  },
  {  "n": "Roughrider RVs",  "c": "Dickinson, ND",  "p": "(701) 483-9844",  "u": "https://www.roughriderrvs.net/rv-sales-service-parts",  "t": "center",  "e": false,  "r": false,  "d": "Roughrider RVs is a towable RV dealership in Dickinson, North Dakota with an in-house service department of three service bays. The site says it handles Forest River warranties, component warranties and customer-pay repairs on most towable RV brands.",  "g": [
    "service center"
   ],  "base": "dickinson",  "areas": [
    "dickinson"
-  ],  "region": null,  "spec": "We can submit factory warranty claims only for Forest River brands we represent.",  "reg": "west-nd"
+  ],  "region": null,  "spec": "We can submit factory warranty claims only for Forest River brands we represent.",  "reg": "west-nd",  "id": "biz-daaa59afa1"
  },
  {  "n": "Country Side RV",  "c": "Jamestown, ND",  "p": "701-252-3444",  "u": "https://www.countrysidervnd.com/home",  "t": "center",  "e": false,  "r": false,  "d": "Country Side RV is a family-owned and operated RV dealership in Jamestown, North Dakota. The site says its facility has a six-bay shop and a showroom, and it lists service technician and parts department roles.",  "g": [
    "service center"
   ],  "base": "jamestown",  "areas": [
    "jamestown"
-  ],  "region": null,  "spec": null,  "reg": "central-nd"
+  ],  "region": null,  "spec": null,  "reg": "central-nd",  "id": "biz-8d11dd80d2"
  },
  {  "n": "Adventure RV Center",  "c": "West Fargo, ND",  "p": "(701) 277-1165",  "u": "https://adventurervsales.com/rv-service/",  "t": "center",  "e": false,  "r": false,  "d": "Adventure RV Center is an RV dealership in West Fargo, North Dakota with a certified service department. The site says its registered technicians service all makes and models and lists full body repair, suspension systems, wheel bearing packs, rubber roof maintenance, appliance service and an RV insurance repair shop.",  "g": [
    "service center",
    "body and collision"
   ],  "base": "west fargo",  "areas": [
    "west fargo"
-  ],  "region": null,  "spec": null,  "reg": "east-nd"
+  ],  "region": null,  "spec": null,  "reg": "east-nd",  "id": "biz-70c9d9ec50"
  },
  {  "n": "Outlet Recreation",  "c": "Fargo, ND",  "p": "(701) 532-2120",  "u": "https://outletrecreation.com/",  "t": "center",  "e": false,  "r": false,  "d": "Outlet Recreation is a locally owned RV, boat and fish house dealership in Fargo, North Dakota. The site says its 32-bay service facility welcomes all makes and models and provides maintenance, repairs, winterization, warranty work and parts installation.",  "g": [
    "service center"
   ],  "base": "fargo",  "areas": [
    "fargo"
-  ],  "region": null,  "spec": null,  "reg": "east-nd"
+  ],  "region": null,  "spec": null,  "reg": "east-nd",  "id": "biz-d9d63b5df4"
  },
  {  "n": "Camping World RV Service",  "c": "West Fargo, ND",  "p": "(844) 964-3100",  "u": "https://rv.campingworld.com/dealer/west-fargo-north-dakota/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World runs an RV service and repair center in West Fargo, North Dakota. The site says it provides complete service and repair for all RV types, including diagnostics, repairs, routine maintenance and warranty work.",  "g": [
    "service center"
   ],  "base": "west fargo",  "areas": [
    "west fargo"
-  ],  "region": null,  "spec": null,  "reg": "east-nd"
+  ],  "region": null,  "spec": null,  "reg": "east-nd",  "id": "biz-2aa8090daf"
  },
  {  "n": "McLaughlin's RV & Marine",  "c": "Fargo, ND",  "p": "(701) 237-6046",  "u": "https://www.fundealer.com/about-us",  "t": "center",  "e": false,  "r": false,  "d": "McLaughlin's RV & Marine is a family-owned camper and boat dealership in Fargo, North Dakota. The site invites service, parts and how-to questions and offers winterization and storage arrangements for campers.",  "g": [
    "service center"
   ],  "base": "fargo",  "areas": [
    "fargo"
-  ],  "region": null,  "spec": null,  "reg": "east-nd"
+  ],  "region": null,  "spec": null,  "reg": "east-nd",  "id": "biz-6b60e44ea6"
  },
  {  "n": "Jay R's Auto Body",  "c": "Dickinson, ND",  "p": "(701) 483-6778",  "u": "https://www.jayrsautobody.com/trailer-and-rv-restoration",  "t": "center",  "e": false,  "r": false,  "d": "Jay R's Auto Body & Truck Collision is a body and collision shop in Dickinson, North Dakota that advertises trailer and RV restoration. The site says its technicians handle structural, cosmetic and water damage and lists fiberglass repair, aluminum panel repair, siding and trim repair and window and seal replacement.",  "g": [
    "body and collision"
   ],  "base": "dickinson",  "areas": [
    "dickinson"
-  ],  "region": null,  "spec": null,  "reg": "west-nd"
+  ],  "region": null,  "spec": null,  "reg": "west-nd",  "id": "biz-3801867e6d"
  },
  {  "n": "Jerome's Collision Center",  "c": "Minot, ND",  "p": "(701) 852-5126",  "u": "https://www.jeromescollision.com/boat-rv-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Jerome's Collision Center is a collision repair shop in Minot, North Dakota with a boat, fiberglass and RV section. The site says it repairs cracks and holes in fiberglass and RV and specializes in gel coat.",  "g": [
    "body and collision"
   ],  "base": "minot",  "areas": [
    "minot"
-  ],  "region": null,  "spec": null,  "reg": "west-nd"
+  ],  "region": null,  "spec": null,  "reg": "west-nd",  "id": "biz-8e31e3a587"
  },
  {  "n": "Lakeside Mobile RV Repair LLC",  "c": "Davenport, ND",  "p": "701.566.1067",  "u": "https://lakesidemobilervrepairllc.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Lakeside Mobile RV Repair LLC is a mobile RV and camper repair business based in Davenport, North Dakota that serves the Fargo-Moorhead area within a 100-mile radius. The site lists heating and cooling service, appliance repair, plumbing and electrical repairs and complete camper system inspections.",  "g": [
    "mobile tech"
   ],  "base": "davenport",  "areas": [
    "fargo"
-  ],  "region": "Fargo-Moorhead area",  "spec": null,  "reg": "east-nd"
+  ],  "region": "Fargo-Moorhead area",  "spec": null,  "reg": "east-nd",  "id": "biz-3e8488ffa7"
  },
  {  "n": "5 Star Mobile RV & Trailer Repair",  "c": "Fargo, ND",  "p": "(701) 866-4524",  "u": "https://www.5starrvandtrailer.com/",  "t": "both",  "e": true,  "r": true,  "d": "5 Star Mobile RV & Trailer Repair is a family-owned RV and trailer repair business in Fargo, North Dakota that does both mobile calls and shop work. The site lists slide out repair, electrical systems, plumbing, HVAC and climate, axle and suspension, roof and sealing, pre-purchase inspections and liquid propane systems. It says it serves a 100 mile radius of Fargo and also operates a shop in Fargo.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "fargo",  "areas": [],  "region": "Fargo-Moorhead area",  "spec": null,  "reg": "east-nd"
+  ],  "base": "fargo",  "areas": [],  "region": "Fargo-Moorhead area",  "spec": null,  "reg": "east-nd",  "id": "biz-4f14978f75"
  }
 ];

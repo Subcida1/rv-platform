@@ -84,7 +84,7 @@ def main():
             kind, "mobile" if kind == "new" else None, None, None,
             None, 0, 0,
             status, "tokhash-" + idem, 9_999_999_999_999, "iphash-" + idem,
-            1_700_000_000_000,
+            1_700_000_000_000, None,
         ))
 
     # --- 2. idempotency ---
@@ -118,15 +118,29 @@ def main():
     # --- 6. upsert increments version ---
     conn.execute(sql["UPSERT_RECORD"], ("mi:michigan-rv-repair", "verified",
                                         "(231) 555-0142", None, "domain_email",
-                                        "id-cccccccc", 1_700_000_100_000))
+                                        "id-cccccccc", 1_700_000_100_000, None))
     conn.execute(sql["UPSERT_RECORD"], ("mi:michigan-rv-repair", "verified",
                                         "(231) 555-0199", None, "callback",
-                                        "id-cccccccc", 1_700_000_200_000))
+                                        "id-cccccccc", 1_700_000_200_000, "Owner text"))
     row = conn.execute("SELECT phone, version FROM listing_record").fetchone()
     check("upsert: version increments and value updates",
           row == ("(231) 555-0199", 2), "got %r" % (row,))
     rows = conn.execute(sql["EXPORT_RECORDS"]).fetchall()
     check("freeze: an approved record IS exported", len(rows) == 1, "export rows=%d" % len(rows))
+
+    text = conn.execute("SELECT description FROM listing_record").fetchone()[0]
+    check("description: an approved text is stored and exported",
+          text == "Owner text" and "description" in sql["EXPORT_RECORDS"], repr(text))
+
+    # --- 6a. a database from before descriptions gains both columns ---
+    old = sqlite3.connect(":memory:")
+    old.execute(sql["CREATE_CLAIMS"].replace(", new_desc TEXT", ""))
+    old.execute(sql["CREATE_LISTING_RECORD"].replace(", description TEXT", ""))
+    old.execute(sql["ADD_CLAIMS_DESC"])
+    old.execute(sql["ADD_RECORD_DESC"])
+    check("migration: old tables gain the description columns",
+          "new_desc" in [c[1] for c in old.execute("PRAGMA table_info(claims)")]
+          and "description" in [c[1] for c in old.execute("PRAGMA table_info(listing_record)")])
 
     # --- 6b. NEW LISTS: listing_new is the only table a new business reaches ---
     payload = json.dumps({"n": "Test Only Mobile RV", "c": "Grand Rapids, MI",

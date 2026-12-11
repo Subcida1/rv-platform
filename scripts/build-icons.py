@@ -13,6 +13,7 @@ import re
 from pathlib import Path
 
 from guide_icons import GUIDE_ICONS
+from home_icons import HOME_ICONS
 from tool_icons import TOOL_ICONS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -198,6 +199,7 @@ ICONS = {
 
 ICONS.update(TOOL_ICONS)
 ICONS.update(GUIDE_ICONS)
+ICONS.update(HOME_ICONS)
 
 
 def build():

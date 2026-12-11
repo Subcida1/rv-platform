@@ -11,7 +11,7 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
 .app-dock-track a:first-child{margin-left:auto}
 .app-dock-track a:last-child{margin-right:auto}
 .app-dock-track i{display:grid;place-items:center;width:52px;height:30px;border-radius:16px}
-.app-dock-track svg{width:22px;height:22px;fill:none;stroke:currentColor}
+.app-dock-track svg{width:26px;height:26px;fill:none;stroke:currentColor}
 .app-dock-track a:hover i{background:var(--bg-3)}
 .app-dock-track a[aria-current]{color:var(--link-strong);font-weight:700}
 .app-dock-track a[aria-current] i{background:var(--tint-bg)}
@@ -34,8 +34,8 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
   .desk-w header{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--border)}
   .desk-w h3{flex:1;margin:0;font-size:var(--fs-base)}
   .desk-w header a{font-size:var(--fs-sm);font-weight:600;color:var(--link-strong)}
-  .desk-ic{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--tint-bg);color:var(--tint-ink)}
-  .desk-ic svg{width:19px;height:19px;fill:none;stroke:currentColor}
+  .desk-ic{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--tint-bg);color:var(--tint-ink)}
+  .desk-ic svg{width:28px;height:28px;fill:none;stroke:currentColor}
   .desk-out{min-height:96px;padding:14px;background:var(--tint-bg)}
   .desk-out b{display:block;font-size:var(--fs-2xl);line-height:1.2;color:var(--text);font-variant-numeric:tabular-nums}
   .desk-out span{display:block;margin-top:4px;font-size:var(--fs-sm);color:var(--text-2)}
@@ -73,6 +73,13 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
   html.app body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   html.app #site-nav,
   html.app .app-gone{display:none}
+  /* A tool keeps the site's own top bar (logo and menu) above its app bar. The utility strip and
+     breadcrumb stay hidden, and the bar scrolls away so the app bar is the one that sticks. */
+  html.app body.tool-page #site-nav{display:block}
+  html.app body.tool-page #site-nav .util,
+  html.app body.tool-page #site-nav .crumbs{display:none}
+  html.app body.tool-page #site-nav nav.main{position:static}
+  html.app body.tool-page .app-top{display:none}
   html.app a,html.app button{-webkit-tap-highlight-color:transparent}
 
   /* ---- title bar ---- */
@@ -158,7 +165,7 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
   html.app .app-list i{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--tint-bg);color:var(--tint-ink)}
   html.app .app-list .app-ic-power{background:var(--warn-bg);color:var(--warn)}
   html.app .app-list .app-ic-part{background:color-mix(in srgb,var(--indigo) 14%,transparent);color:var(--indigo)}
-  html.app .app-list svg{width:23px;height:23px;fill:none;stroke:currentColor}
+  html.app .app-list svg{width:28px;height:28px;fill:none;stroke:currentColor}
   html.app .app-none{padding:20px;color:var(--text-2)}
 
   /* ---- My RV ---- */

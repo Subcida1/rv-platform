@@ -61,6 +61,8 @@ OPTIONAL = ("u", "e", "r", "g", "base", "areas", "radius", "region", "spec", "re
             # was approved by a person, `ph` is its rehosted photo(s). Both are written by
             # scripts/apply-claims.py, never by hand.
             "own", "ph",
+            # a confirmed shop address, where it was read and when, and its coordinates
+            "addr", "addr_src", "addr_on", "ll",
             # provenance: what the finder recorded as evidence for this record. Not
             # shipped, see shard_text.
             "evidence")
@@ -181,6 +183,11 @@ CLAIM_CARD = """      <div class="form-card  sp-34" id="claim">
             <input id="cl-areas" type="text" placeholder="e.g. Grand Rapids, Wyoming, Kentwood">
           </div>
           <div class="fld">
+            <label for="cl-desc">Your description</label>
+            <textarea id="cl-desc" rows="5" maxlength="1000"></textarea>
+            <span class="hint">Shown on your listing after a person approves it. Up to 1,000 characters.</span>
+          </div>
+          <div class="fld">
             <label for="cl-note">Anything we should know</label>
             <textarea id="cl-note" rows="3" maxlength="500" placeholder="Optional. Never shown on the site."></textarea>
           </div>
@@ -296,6 +303,11 @@ def merge_claims(data):
             row["p"] = o["phone"]
         if o.get("website"):
             row["u"] = o["website"]
+        if o.get("description"):
+            # What the owner wrote is the whole text: keeping our `spec` line in front
+            # of it would show words they did not write and cannot edit.
+            row["d"] = o["description"]
+            row.pop("spec", None)
         row["own"] = True
         applied += 1
     fresh = (claims.get("new_listings") or {}).get(st, [])
@@ -362,6 +374,9 @@ def validate(data, slug):
         if name in seen:
             bad.append("%s appears twice" % name)
         seen.add(name)
+        # a profile shows five photos at most
+        if len(row.get("ph") or []) > 5:
+            bad.append("%s: more than 5 photos" % name)
         for f in REQUIRED:
             if not str(row.get(f, "")).strip():
                 bad.append("%s: no %s" % (name, f))
@@ -369,6 +384,16 @@ def validate(data, slug):
             bad.append("%s: type %r must be mobile, center or both" % (name, row.get("t")))
         # e and r are independent, and a business may hold both. The rule used to forbid it;
         # the 2026-09-28 New Mexico pass showed why that was wrong (see below).
+        if row.get("addr"):
+            if row.get("t") == "mobile":
+                bad.append("%s: a mobile business has no shop address" % name)
+            if not _lr.split_addr(row["addr"]):
+                bad.append("%s: addr must read 'street, city, ST 12345' and not be a PO box" % name)
+            for f in ("addr_src", "addr_on"):
+                if not row.get(f):
+                    bad.append("%s: addr without %s" % (name, f))
+        elif row.get("ll"):
+            bad.append("%s: ll without addr" % name)
         unknown = set(row) - set(REQUIRED) - set(OPTIONAL)
         if unknown:
             bad.append("%s: unknown field(s) %s" % (name, ", ".join(sorted(unknown))))
@@ -484,6 +509,80 @@ def lede_text(data):
             "a service center has the bays and parts for bigger jobs. " + close + ".")
 
 
+# THE MAP LAYOUT (assets/js/dirmap.js) is on every state page and on the hub (2026-12-10).
+NEIGHBOURS = {
+    "AL": "FL GA MS TN", "AK": "", "AZ": "CA CO NV NM UT", "AR": "LA MO MS OK TN TX",
+    "CA": "AZ NV OR", "CO": "AZ KS NE NM OK UT WY", "CT": "MA NY RI", "DE": "MD NJ PA",
+    "FL": "AL GA", "GA": "AL FL NC SC TN", "HI": "", "ID": "MT NV OR UT WA WY",
+    "IL": "IN IA KY MO WI", "IN": "IL KY MI OH", "IA": "IL MN MO NE SD WI", "KS": "CO MO NE OK",
+    "KY": "IL IN MO OH TN VA WV", "LA": "AR MS TX", "ME": "NH", "MD": "DE PA VA WV",
+    "MA": "CT NH NY RI VT", "MI": "IN OH WI", "MN": "IA ND SD WI", "MS": "AL AR LA TN",
+    "MO": "AR IL IA KS KY NE OK TN", "MT": "ID ND SD WY", "NE": "CO IA KS MO SD WY",
+    "NV": "AZ CA ID OR UT", "NH": "MA ME VT", "NJ": "DE NY PA", "NM": "AZ CO OK TX UT",
+    "NY": "CT MA NJ PA VT", "NC": "GA SC TN VA", "ND": "MN MT SD", "OH": "IN KY MI PA WV",
+    "OK": "AR CO KS MO NM TX", "OR": "CA ID NV WA", "PA": "DE MD NJ NY OH WV", "RI": "CT MA",
+    "SC": "GA NC", "SD": "IA MN MT ND NE WY", "TN": "AL AR GA KY MO MS NC VA",
+    "TX": "AR LA NM OK", "UT": "AZ CO ID NV NM WY", "VT": "MA NH NY", "VA": "KY MD NC TN WV",
+    "WA": "ID OR", "WV": "KY MD OH PA VA", "WI": "IL IA MI MN", "WY": "CO ID MT NE SD UT",
+}
+DM_START, DM_END = "<!-- DM:START -->", "<!-- DM:END -->"
+
+
+def state_box(st):
+    """[west, south, east, north] from the state's outline file."""
+    geo = json.loads((ROOT / "assets" / "geo" / ("%s.json" % st.lower())).read_text(encoding="utf-8"))
+    pts = [p for line in geo["coordinates"] for p in line]
+    # Alaska's Aleutians cross the date line; they would stretch its box around the world
+    pts = [p for p in pts if p[0] < 0] or pts
+    return [min(p[0] for p in pts), min(p[1] for p in pts),
+            max(p[0] for p in pts), max(p[1] for p in pts)]
+
+
+def dir_states_text(names, totals):
+    rows = [{"c": st, "n": names[slug], "k": totals[st], "b": state_box(st),
+             "a": NEIGHBOURS[st].split()} for slug, st in sorted(PAGES.items())]
+    return ("/* Generated by scripts/build-listings.py. Do not hand-edit. */\n"
+            "window.RV_DIR_STATES = "
+            + json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + ";\n")
+
+
+def map_text(h1, browse):
+    """The map section, one markup for the hub and every state page."""
+    chips = "".join(
+        '<button type="button" data-k="%s" aria-pressed="%s">%s</button>'
+        % (k, "true" if not k else "false", label)
+        for k, label in (("", "All"), ("mobile", "Comes to you"), ("center", "Repair shop"),
+                         ("e", "Emergency"), ("r", "Roadside")))
+    return """  <section class="dm" id="dm">
+    <div class="dm-panel">
+      %s
+      <div class="dm-tools">
+        <div class="search-bar">
+          <input id="dm-q" type="search" autocomplete="off" aria-label="Your town, ZIP or a business name" placeholder="Town, ZIP or business">
+        </div>
+        <p class="dm-near"><button class="btn btn-gb btn-sm" type="button" id="dm-use">Use my location</button><select id="dm-state" aria-label="State"><option value="">All states</option></select></p>
+        <div class="dm-kind" id="dm-kind" role="group" aria-label="Kind of help">%s</div>
+      </div>
+    </div>
+    <div class="dm-map" id="dm-map" role="region" aria-label="Map of repair businesses"></div>
+    <div class="dm-list">
+      <p class="dm-note" id="dm-note" role="status"></p>
+      <ol class="dm-res" id="dm-res"></ol>
+      <button class="btn btn-gb dm-more" type="button" id="dm-more" hidden>Show more</button>
+      <p class="dm-foot">Distance is to the shop, or to the business's home town. <a class="link" href="%s">%s</a></p>
+    </div>
+  </section>""" % (h1, chips, browse[0], browse[1])
+
+
+MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+
+
+def checked_month(evidence):
+    """"Sep 2026" from the audit note, so a card can say when its record was last read."""
+    m = re.match(r"(\d{4})-(\d\d)", str((evidence or {}).get("audited") or ""))
+    return "%s %s" % (MONTHS[int(m.group(2)) - 1], m.group(1)) if m else ""
+
+
 def shard_text(data):
     rows = []
     for row in data["listings"]:
@@ -498,8 +597,14 @@ def shard_text(data):
             r["base"] = canonical(r["base"])
         if r.get("areas"):
             r["areas"] = [canonical(a) for a in r["areas"]]
-        r.pop("evidence", None)     # provenance, kept in the JSON, not sent to the browser
+        seen = checked_month(r.pop("evidence", None))   # the quotes stay in the JSON
+        if seen:
+            r["seen"] = seen
         r.pop("_", None)
+        r.pop("addr_src", None)
+        r.pop("addr_on", None)
+        # the same id a search result links to, so the map list can open that business
+        r["id"] = _lr.anchor_for(row["n"], row["c"])
         rows.append(r)
     st = data["state"]
     body = json.dumps(rows, indent=1, ensure_ascii=False)
@@ -527,7 +632,12 @@ def schema_text(data, slug):
         if r.get("u"):
             biz["url"] = r["u"]
         town = re.split(r",| serving ", (r.get("c") or "").strip())[0].strip()
-        if town:
+        shop = _lr.split_addr(r.get("addr"))
+        if shop:
+            biz["address"] = {"@type": "PostalAddress", "streetAddress": shop[0],
+                              "addressLocality": shop[1], "addressRegion": shop[2],
+                              "postalCode": shop[3]}
+        elif town:
             biz["address"] = {"@type": "PostalAddress", "addressLocality": town,
                               "addressRegion": data["state"]}
         if r.get("d"):
@@ -823,6 +933,16 @@ def fix_script_tags(block, st, slug):
                           lines[at + 1:])
     if "assets/js/towns-near.js" not in block:
         sys.exit("FAIL  %s: could not place towns-near.js after locate.js" % slug)
+    if "assets/js/dir-states.js" not in block:
+        block, n = re.subn(r'([ \t]*)(<script src="assets/js/finder\.js)',
+                           r'\g<1><script src="assets/js/dir-states.js"></script>\n\g<1>\g<2>', block, count=1)
+        if n != 1:
+            sys.exit("FAIL  %s: could not place dir-states.js" % slug)
+    if "assets/js/dirmap.js" not in block:
+        block, n = re.subn(r'([ \t]*<script src="assets/js/finder\.js[^"]*"></script>)',
+                           r'\g<1>\n  <script src="assets/js/dirmap.js"></script>', block, count=1)
+        if n != 1:
+            sys.exit("FAIL  %s: could not place dirmap.js after finder.js" % slug)
     return block.strip("\n")
 
 
@@ -908,17 +1028,15 @@ def build(kind):
                               text, count=1)
             assert n == 1, "%s: no regions marker to seed the town index before" % slug
         text = replace_between(text, TOWNS_START, TOWNS_END, out[(slug, "towns")], "towns")
+        text = replace_between(text, DM_START, DM_END, map_text(
+            '<h1 class="dir-title">RV REPAIR DIRECTORY<span class="dir-title-sub">Mobile technicians '
+            'and service centers in %s</span></h1>' % data["name"],
+            ("/directory/%s#dm-all" % slug, "Browse all by region")), "map")
         text = replace_between(text, START, END, out[(slug, "regions")], "regions")
         text = replace_between(text, CLAIM_START, CLAIM_END, CLAIM_CARD, "claim card")
         text = replace_between(text, LEDE_START, LEDE_END,
                                '    <p class="lede wide">%s</p>' % out[(slug, "lede")], "lede")
 
-        c = out[(slug, "counts")]
-        for elem, value in (("stat-total", c["total"]), ("stat-mobile", c["mobile"]),
-                            ("stat-center", c["center"]), ("stat-road", c["road"]),
-                            ("stat-emerg", c["emerg"]), ("d-count", c["total"])):
-            text, n = re.subn(r'(<b id="%s">)\d+(</b>)' % elem, r"\g<1>%d\g<2>" % value, text)
-            assert n == 1, "%s: %s marker not found exactly once" % (slug, elem)
         # THE MONEY QUERY, ON EVERY STATE PAGE. "mobile rv repair near me" is the site's
         # nearest page-one ranking (position 13.2) and the state pages are where a local
         # search lands. The heading is search-shaped on purpose -- Ty's own rule is that a
@@ -1044,6 +1162,13 @@ def build(kind):
         changed.append("%s: hub structured data" % hub.relative_to(ROOT))
         if kind == "write":
             hub.write_text(hub_new, encoding="utf-8")
+
+    states_js = ROOT / "assets" / "js" / "dir-states.js"
+    put(states_js, dir_states_text(state_name, totals), read_or_empty(states_js), "state list")
+    hub_text = hub.read_text(encoding="utf-8")
+    put(hub, replace_between(hub_text, DM_START, DM_END, map_text(
+        "<h1>RV Repair Directory</h1>", ("/directory/#all-states", "All fifty states")), "map"),
+        hub_text, "map")
 
     home = ROOT / "index.html"
     text = old = home.read_text(encoding="utf-8")

@@ -142,24 +142,18 @@ try {
     check('an unreadable entry is left alone',
       singletonInUse(path.join(sbTmp, `nothing-here-${process.pid}`), []) === true);
 
-    // End to end. Only meaningful with a real browser up, so say which case ran.
-    if (procs.length) {
-      sweepOrphanProfiles({ quiet: true });
-      check('the sweep leaves a live browser\'s singleton entry alone', fs.existsSync(sbEntry));
-    } else {
-      console.log('note: no flatpak chrome running -- the live-entry sweep check was skipped');
-    }
-    // Age the probe OLDER THAN EVERY LIVE BROWSER, not merely an hour. The sweep's rule is
-    // "an entry older than every running browser is a leftover" (see singletonInUse): aging it
-    // a flat 1h only makes it reapable when no browser on the box has been up for more than an
-    // hour. On a machine with a long-lived browser -- the exact handoff case the code supports --
-    // a 1h-old probe is still "newer than a running browser" and is correctly left alone, which
-    // reported a healthy sweep as broken. Anchor the age to the process list instead.
+    // End to end. Age both probes older than every running browser, which is the case the sweep
+    // used to reap: the directory must survive anyway, the stray file must not.
+    const sbFile = path.join(sbTmp, `.com.google.Chrome.sweeptest-${process.pid}`);
+    dirs.push(sbFile);
+    fs.writeFileSync(sbFile, 'x');
     const oldestStart = procs.length ? Math.min(...procs.map((p) => p.startedMs)) : Date.now();
     const old = new Date(oldestStart - 60 * 60 * 1000);
     fs.utimesSync(sbEntry, old, old);
+    fs.utimesSync(sbFile, old, old);
     sweepOrphanProfiles({ quiet: true });
-    check('the sweep still reaps a leftover singleton entry', !fs.existsSync(sbEntry));
+    check('the sweep never removes a handoff directory, however old', fs.existsSync(sbEntry));
+    check('the sweep still reaps a stray temp file', !fs.existsSync(sbFile));
   }
 } finally {
   for (const d of dirs) fs.rmSync(d, { recursive: true, force: true });

@@ -17,6 +17,8 @@ import hashlib
 import html
 import re
 
+import site_constants as C
+
 # THE TAG DISPLAY MAP (2026-12-05). The listing `g` field holds 654 distinct values across
 # the site, many of them the same fact in different words ("RV repair" vs "rv repair",
 # "mobile tech" vs "mobile"). Rendering the raw values would print a dozen spellings of one
@@ -84,6 +86,17 @@ def format_phone(p):
     if len(digits) != 10:
         return p or ""
     return "(%s) %s-%s" % (digits[:3], digits[3:6], digits[6:])
+
+
+ADDR_RE = re.compile(r"^(.+), ([^,]+), ([A-Z]{2}) (\d{5})$")
+PO_BOX_RE = re.compile(r"\bP\.? ?O\.? ?Box\b", re.I)
+
+
+def split_addr(addr):
+    """(street, city, state, zip) of a shop's address, or None. A PO box is not a place a
+    reader can drive to."""
+    m = ADDR_RE.match(addr or "")
+    return None if not m or PO_BOX_RE.search(addr) else m.groups()
 
 
 def tel_text(p):
@@ -163,6 +176,9 @@ def tags_html_for(row, *, local=False, town=None):
     return '<span class="finder-region-tags">%s</span>' % "".join(chips) if chips else ""
 
 
+STATE_SLUG = {code.upper(): slug for code, slug in C.state_shards().items()}
+
+
 def anchor_for(name, town):
     """The id a search result links to. Hashed, so a business or town name can never put a
     filtered word into our markup; the town keeps two branches of one name apart.
@@ -189,11 +205,18 @@ def row_html(row, state, *, type_label, spec_text=None, tags_html="", local=Fals
     flags = ('<span class="finder-region-flags">%s</span>' % "".join(bits)) if bits else \
         '<span class="finder-region-flags"></span>'
     attrs = 'data-lk="%s" data-lk-st="%s"' % (esc(row["n"]), esc(state))
-    name = ('<a href="%s" target="_blank" rel="noopener" %s data-lk-kind="site">%s</a>'
-            % (esc(row["u"]), attrs, esc(row["n"]))) if row.get("u") else esc(row["n"])
+    # the name opens the business's profile in the map list; its own site sits beside it
+    name = '<a href="/directory/%s#%s">%s</a>' % (STATE_SLUG[state], anchor_for(row["n"], row["c"]),
+                                                   esc(row["n"]))
+    if row.get("u"):
+        name += (' <a class="finder-region-site" href="%s" target="_blank" rel="noopener" %s '
+                 'data-lk-kind="site">Website</a>' % (esc(row["u"]), attrs))
     tel = re.sub(r"[^0-9+]", "", row["p"])
     spec = ('<span class="finder-region-spec">%s</span>' % esc(spec_text)) if spec_text else ""
     cls = "finder-region-row is-local" if local else "finder-region-row"
+    town = esc(row["c"])
+    if row.get("addr"):
+        town += '<span class="finder-region-addr">%s</span>' % esc(row["addr"])
     anchor = ' id="%s"' % anchor_for(row["n"], row["c"]) if anchored else ""
     return ('<li class="%s"%s>'
             '<span class="finder-region-name">%s</span>'
@@ -203,5 +226,5 @@ def row_html(row, state, *, type_label, spec_text=None, tags_html="", local=Fals
             '<a class="finder-region-call" href="tel:%s" %s data-lk-kind="tel">%s</a>'
             '%s'
             '%s'
-            '</li>' % (cls, anchor, name, esc(row["c"]), type_label, flags, esc(tel),
+            '</li>' % (cls, anchor, name, town, type_label, flags, esc(tel),
                        attrs, tel_text(row["p"]), tags_html, spec))

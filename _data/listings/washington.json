@@ -24,6 +24,7 @@
     }
   ],
   "region_of": {
+  "Woodland": "sw",
     "Airway Heights": "eastern-wa",
     "Anacortes": "olympic-north",
     "Auburn": "puget-sound",
@@ -2204,7 +2205,7 @@
         "slide-outs",
         "inspections"
       ],
-      "base": null,
+      "base": "Woodland",
       "areas": [
         "Kalama",
         "La Center",

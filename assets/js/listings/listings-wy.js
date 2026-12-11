@@ -15,7 +15,7 @@ window.RV_LISTINGS_WY = [
    "wheatland",
    "guernsey",
    "glendo"
-  ],  "region": "southeastern Wyoming and western Nebraska",  "spec": "We do not perform engine or transmission repairs",  "reg": "southeast-wy"
+  ],  "region": "southeastern Wyoming and western Nebraska",  "spec": "We do not perform engine or transmission repairs",  "reg": "southeast-wy",  "id": "biz-a8fc1ff336"
  },
  {  "n": "Jack's RV Revival",  "c": "Rock Springs, WY",  "p": "307.522.8484",  "u": "https://www.jacksrvrevival.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Jack's RV Revival is a veteran-owned mobile RV renovation and repair service serving Sweetwater County, Wyoming. It is NRVTA and RVTAA certified and works on RVs from leveling systems to rooftops, along with tune-ups, winterization, and spring preparation. The business is based in Rock Springs and takes appointments by phone.",  "g": [
    "mobile",
@@ -26,7 +26,7 @@ window.RV_LISTINGS_WY = [
    "solar"
   ],  "base": "rock springs",  "areas": [
    "rock springs"
-  ],  "region": "Sweetwater County, Wyoming",  "reg": "southwest-wy"
+  ],  "region": "Sweetwater County, Wyoming",  "reg": "southwest-wy",  "id": "biz-f079332364"
  },
  {  "n": "Young's Camper Repair",  "c": "Worland, WY",  "p": "(307) 431-8110",  "u": "https://youngscamperrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Young's Camper Repair is a mobile RV, camper, and trailer repair and maintenance service based in Worland, Wyoming. The site states that technicians travel to the customer, so the unit does not have to be taken anywhere for service. It advertises a 10 percent discount on any service or repair.",  "g": [
    "mobile",
@@ -35,7 +35,7 @@ window.RV_LISTINGS_WY = [
    "preventative maintenance"
   ],  "base": "worland",  "areas": [
    "worland"
-  ],  "reg": "central-wy"
+  ],  "reg": "central-wy",  "id": "biz-253cfd228b"
  },
  {  "n": "Adventure Ready RV Solutions",  "c": "Casper, WY",  "p": "(307) 259-7168",  "u": "https://www.adventurereadyrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Adventure Ready RV Solutions is a family and veteran-owned RV shop in Casper, Wyoming, staffed by RVTI-trained technicians and certified FlexArmor roof installers. It handles maintenance, diagnostics, electrical, plumbing, HVAC, appliance work, awnings, and roof repairs either at its Casper shop or on-site at the customer's location. The site lists Casper, Cheyenne, Sheridan, Laramie, Gillette, and Riverton among the areas it serves.",  "g": [
    "shop",
@@ -50,7 +50,7 @@ window.RV_LISTINGS_WY = [
    "laramie",
    "gillette",
    "riverton"
-  ],  "region": "all of Wyoming and bordering states",  "reg": "central-wy"
+  ],  "region": "all of Wyoming and bordering states",  "reg": "central-wy",  "id": "biz-8a25986a72"
  },
  {  "n": "Dalton's RV Center",  "c": "Sheridan, WY",  "p": "(307) 673-5553",  "u": "https://www.daltons-rv.com/services",  "t": "center",  "e": false,  "r": false,  "d": "Dalton's RV Center is an RV parts and service center in Sheridan, Wyoming, serving toy haulers, fifth wheels, travel trailers, and motorhomes. Its service department handles furnaces, water heaters, rubber roof replacement, re-siding, linoleum, slide-outs, and awnings. Service is by appointment at 2744 Heartland Dr, Monday to Friday 8am to 4pm.",  "g": [
    "shop",
@@ -59,7 +59,7 @@ window.RV_LISTINGS_WY = [
    "roof replacement"
   ],  "base": "sheridan",  "areas": [
    "sheridan"
-  ],  "reg": "north-wy"
+  ],  "reg": "north-wy",  "id": "biz-c22bc0de33"
  },
  {  "n": "Gillette RV Tech",  "c": "Gillette, WY",  "p": "307-363-7374",  "u": "https://www.gillettervtech.com/",  "t": "center",  "e": false,  "r": false,  "d": "Gillette RV Tech is an RV repair shop in Gillette, Wyoming, and an authorized service center for RVs, enclosed trailers, race trailers, and LQHT trailers. Its services include furnace and air conditioning, plumbing and tanks, propane and fuel systems, electrical, slide-outs, awnings, roofing, and interior work. It is located at 1507 Metz Drive and is open Monday to Friday, 8am to 5pm.",  "g": [
    "shop",
@@ -67,7 +67,7 @@ window.RV_LISTINGS_WY = [
    "RV repair"
   ],  "base": "gillette",  "areas": [
    "gillette"
-  ],  "reg": "north-wy"
+  ],  "reg": "north-wy",  "id": "biz-ae6334996c"
  },
  {  "n": "Wallace Family RV",  "c": "Cody, WY",  "p": "(307) 213-0655",  "u": "https://wfrvcody.com/",  "t": "center",  "e": false,  "r": false,  "d": "Wallace Family RV is an RV service and repair business in Cody, Wyoming, founded in 2016. It offers repairs, customizations, and insurance work and describes itself as serving the Eastern Yellowstone and Bighorn Basin area. It is located at 3202 Bighorn Avenue in Cody.",  "g": [
    "shop",
@@ -76,7 +76,7 @@ window.RV_LISTINGS_WY = [
    "insurance work"
   ],  "base": "cody",  "areas": [
    "cody"
-  ],  "region": "Eastern Yellowstone & Bighorn Basin Area",  "reg": "north-wy"
+  ],  "region": "Eastern Yellowstone & Bighorn Basin Area",  "reg": "north-wy",  "id": "biz-72555ff91b"
  },
  {  "n": "RV Vacation Savers LLC",  "c": "Powell, WY",  "p": "307-250-2021",  "u": "https://rvvacationsavers.godaddysites.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Vacation Savers LLC is a mobile RV repair business based in Powell, Wyoming, owned by Gordon Grubbs. It specializes in house items, electrical, plumbing, appliances, and LP gas systems, and also does pre-purchase inspections and RV system orientations. The site lists Cody, Powell, and Lovell as the areas served and notes that the service is seasonal.",  "g": [
    "mobile",
@@ -87,7 +87,7 @@ window.RV_LISTINGS_WY = [
    "cody",
    "powell",
    "lovell"
-  ],  "spec": "Seasonal",  "reg": "north-wy"
+  ],  "spec": "Seasonal",  "reg": "north-wy",  "id": "biz-727a2e7877"
  },
  {  "n": "TVR Trailerworx",  "c": "Lander, WY",  "p": "307-438-9882",  "u": "https://www.tvrtrailerworx.com/",  "t": "center",  "e": false,  "r": false,  "d": "TVR Trailerworx is a camper and RV shop in Lander, Wyoming, that builds, remodels, and upgrades campers, campervans, truck slide-ins, pop-up A-liners, and RVs. It installs solar and electrical systems, heaters, and air conditioning, and remodels interiors. The site lists 307-438-9882 and an email address as contact.",  "g": [
    "shop",
@@ -97,47 +97,47 @@ window.RV_LISTINGS_WY = [
    "upgrades"
   ],  "base": "lander",  "areas": [
    "lander"
-  ],  "spec": "Speciality is custom off grid cargo trailers",  "reg": "central-wy"
+  ],  "spec": "Speciality is custom off grid cargo trailers",  "reg": "central-wy",  "id": "biz-16c4954785"
  },
  {  "n": "Big Sky RV Service & Collision Repair",  "c": "Cheyenne, WY",  "p": "(307) 287-9605",  "u": "https://bigskymobilerv.com/",  "t": "center",  "e": false,  "r": false,  "d": "A locally owned RV service and repair facility in Cheyenne. Services include insurance claims, air conditioning and heating systems, water heaters, plumbing and tanks, electrical wiring, preventative upkeep, and solar energy solutions. Also does RV collision repair. Works on all makes and models of RVs, trailers, motorhomes, fifth wheels, and campers.",  "g": [
    "RV repair",
    "collision"
-  ],  "base": "cheyenne",  "areas": [],  "region": null,  "spec": "shop only, mobile service no longer offered",  "reg": "southeast-wy"
+  ],  "base": "cheyenne",  "areas": [],  "region": null,  "spec": "shop only, mobile service no longer offered",  "reg": "southeast-wy",  "id": "biz-2cb19d77ef"
  },
  {  "n": "Eastside RVs",  "c": "Gillette, WY",  "p": "307-296-0396",  "u": "https://www.eastsidervs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "An RV dealer in Gillette with a full service department and over 22 years in the RV business. Services include appliance, water heaters and refrigeration, furnace and air conditioning, plumbing and tank management, propane systems, window seals, interior repairs and woodwork, awning and slide topper installation and repair, slide outs, landing gear, leveling components, suspension, axles, hubs and brakes, hitches, electrical troubleshooting, power converter and inverter, solar charging, and impact, collision, wind and hail damage.",  "g": [
    "RV repair",
    "collision"
-  ],  "base": "gillette",  "areas": [],  "region": null,  "spec": "no chassis or engine work on motorhomes",  "reg": "north-wy"
+  ],  "base": "gillette",  "areas": [],  "region": null,  "spec": "no chassis or engine work on motorhomes",  "reg": "north-wy",  "id": "biz-29910fbc67"
  },
  {  "n": "Roadrunner Mobile RV Tech",  "c": "Rock Springs, WY",  "p": "(307) 689-2659",  "u": "https://roadrunnerrvtech.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair business based in Rock Springs that brings service to the RV's location. Works on travel trailers, fifth wheels, campers, and motorhomes, focused on interior systems. Services include slide-out repair, plumbing and water systems, electrical diagnostics, appliance repair, roof inspection and sealing, generator repair and maintenance, brake and tire maintenance, tank cleaning, and new owner orientation.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "rock springs",  "areas": [],  "region": null,  "spec": "interior systems only, no drivetrain or chassis",  "reg": "southwest-wy"
+  ],  "base": "rock springs",  "areas": [],  "region": null,  "spec": "interior systems only, no drivetrain or chassis",  "reg": "southwest-wy",  "id": "biz-1cf559d09c"
  },
  {  "n": "First Choice RV",  "c": "Rock Springs, WY",  "p": "307-212-6199",  "u": "https://www.firstchoicerving.com/parts-service",  "t": "center",  "e": false,  "r": false,  "d": "An RV dealer in Rock Springs with a parts store and a service department. The service team includes Forest River and Jayco factory trained technicians with 25 years of combined experience on non-motorized trailers. Offers routine maintenance work and hitch installation.",  "g": [
    "RV repair"
-  ],  "base": "rock springs",  "areas": [],  "region": null,  "spec": "non-motorized trailers",  "reg": "southwest-wy"
+  ],  "base": "rock springs",  "areas": [],  "region": null,  "spec": "non-motorized trailers",  "reg": "southwest-wy",  "id": "biz-c5c212876c"
  },
  {  "n": "Outlaw Mobile RV Repair",  "c": "Casper, WY",  "p": "(307) 237-0999",  "u": "https://outlawmobilervrepaircasper.wordpress.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair and maintenance service for Casper and the surrounding region. Work is done on site at the RV. The service covers mobile RV repair and maintenance.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "casper",  "areas": [],  "region": null,  "spec": null,  "reg": "central-wy"
+  ],  "base": "casper",  "areas": [],  "region": null,  "spec": null,  "reg": "central-wy",  "id": "biz-ac153ed7da"
  },
  {  "n": "Whitlock Motors & RV",  "c": "Cody, WY",  "p": "(307) 587-5776",  "u": "https://whitlockmotors.com/rv-service.html",  "t": "both",  "e": false,  "r": false,  "d": "An RV service provider in Cody for travel trailers, motorhomes, and fifth wheels. Services include winterization, wheel bearing pack, hitch installation, battery upgrade, solar service, electrical service, slide repair, air conditioning repair, furnace repair, and fridge repair, plus routine maintenance, inspections, and repairs. Emergency mobile repair is also listed.",  "g": [
    "RV repair",
    "appliance repair"
-  ],  "base": "cody",  "areas": [],  "region": null,  "spec": null,  "reg": "north-wy"
+  ],  "base": "cody",  "areas": [],  "region": null,  "spec": null,  "reg": "north-wy",  "id": "biz-1e1c1f31d6"
  },
  {  "n": "Smith RV Sales & Service",  "c": "Evansville, WY",  "p": "307-234-5617",  "u": "https://smithrv.com/service/",  "t": "center",  "e": false,  "r": false,  "d": "A family owned RV dealer in Evansville, near Casper, operating since 1948. It runs a full service RV repair facility and one of Central Wyoming's largest RV parts departments. The service department handles routine maintenance, winterizations, and emergency repairs, and offers priority service to customers who buy from the dealership.",  "g": [
    "RV repair"
   ],  "base": "evansville",  "areas": [
    "casper"
-  ],  "region": null,  "spec": null,  "reg": "central-wy"
+  ],  "region": null,  "spec": null,  "reg": "central-wy",  "id": "biz-875fcbd6df"
  },
  {  "n": "Sonny's RVs",  "c": "Evansville, WY",  "p": "(307) 237-5000",  "u": "https://www.sonnysrvs.com/rv-services-in-wyoming",  "t": "center",  "e": false,  "r": false,  "d": "An RV dealership in Evansville with a service center staffed by Master Certified RV Technicians. The service center has 6 indoor RV service bays and 2 indoor truck bays and services any manufactured RV brand. It also runs an RV parts store and is a member of the Route 66 RV Network.",  "g": [
    "RV repair"
-  ],  "base": "evansville",  "areas": [],  "region": null,  "spec": null,  "reg": "central-wy"
+  ],  "base": "evansville",  "areas": [],  "region": null,  "spec": null,  "reg": "central-wy",  "id": "biz-26a3f6c9d1"
  },
  {  "n": "307 RV Repair",  "c": "Alpine, WY",  "p": "307-376-0316",  "u": "https://307rvrepair.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "A certified mobile RV repair business based in Alpine. Technicians travel to the RV and handle furnace, A/C, and heating fixes, plumbing repairs, brake and bearing repacks, roof leak seals, slide-out adjustments, and emergency roadside repairs. Travels within a 250-mile radius across Western Wyoming and Eastern Idaho. Also offers pre-purchase RV inspections.",  "g": [
    "mobile tech",
@@ -151,17 +151,17 @@ window.RV_LISTINGS_WY = [
    "wilson",
    "moose",
    "hoback"
-  ],  "region": "Western Wyoming and Eastern Idaho",  "spec": null,  "reg": "southwest-wy"
+  ],  "region": "Western Wyoming and Eastern Idaho",  "spec": null,  "reg": "southwest-wy",  "id": "biz-71b91fbe95"
  },
  {  "n": "The Roaming Wrench",  "c": "Moran, WY",  "p": "(726) 261-1253",  "u": "https://theroamingwrench.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair business based in Moran. Technicians travel to the RV's location for diagnostics, repair, and upgrades. Services include roofing and coatings, slide, suspension, and leveling work, heating, cooling, and appliance repairs, seasonal winterization and de-winterization, and maintenance such as tank cleaning, lubrication, and brake checks. Works within a 100-mile radius of Moran.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "moran",  "areas": [],  "region": null,  "spec": null,  "reg": "southwest-wy"
+  ],  "base": "moran",  "areas": [],  "region": null,  "spec": null,  "reg": "southwest-wy",  "id": "biz-32cf767d17"
  },
  {  "n": "Meadowlark Trailer LLC",  "c": "Sundance, WY",  "p": "(307) 281-2336",  "u": "https://meadowlarktrailer.com/",  "t": "center",  "e": false,  "r": false,  "d": "A family owned trailer and RV sales and repair business serving the Sundance area since 2021. It is an authorized service center and works on flatbeds, goosenecks, stock and cargo trailers, campers, and RVs. It also offers consignment and rental options.",  "g": [
    "RV repair",
    "trailer repair"
-  ],  "base": "sundance",  "areas": [],  "region": null,  "spec": null,  "reg": "north-wy"
+  ],  "base": "sundance",  "areas": [],  "region": null,  "spec": null,  "reg": "north-wy",  "id": "biz-20bf7eef19"
  }
 ];

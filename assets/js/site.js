@@ -750,6 +750,16 @@ function footLogoHTML() {
  return (form.closest && form.closest('#claim')) || form;
  }
 
+ // The description box is filled with the listing's current text so an owner edits it
+ // instead of retyping it. Only a changed text is sent: an untouched box is not a request.
+ function descChanged(form) {
+ var el = form.querySelector('#cl-desc');
+ if (!el) return '';
+ var now = el.value.replace(/\s+/g, ' ').trim();
+ var was = String(el.defaultValue || '').replace(/\s+/g, ' ').trim();
+ return now === was ? '' : now;
+ }
+
  function claimFields(form) {
  function v(id) { var el = form.querySelector('#' + id); return el ? el.value.trim() : ''; }
  var st = v('cl-st').toUpperCase();
@@ -774,6 +784,7 @@ function footLogoHTML() {
  services: v('cl-services'),
  areas: v('cl-areas'),
  note: v('cl-note'),
+ description: descChanged(form),
  photoUrls: v('cl-photos-url'),
  license: !!(lic && lic.checked)
  };
@@ -877,6 +888,7 @@ function footLogoHTML() {
  if (f.email) lines.push('Email: ' + f.email);
  if (f.phone) lines.push('Correct phone: ' + f.phone);
  if (f.website) lines.push('Website: ' + f.website);
+ if (f.description) lines.push('Description: ' + f.description);
  if (f.photoUrls) lines.push('Photo links: ' + f.photoUrls);
  if (f.license) lines.push('Photos: claimant says they own them or have permission to publish');
  if (f.note) lines.push('Note: ' + f.note);
@@ -916,6 +928,7 @@ function footLogoHTML() {
  services: f.services,
  areas: f.areas,
  note: f.note,
+ new_description: f.description,
  photo_urls: f.photoUrls,
  license: f.license ? 'true' : '',
  idem_key: claimIdem(form),
@@ -1152,9 +1165,19 @@ function footLogoHTML() {
  clq('#cl-name').value = r ? r.n : '';
  clq('#cl-city').value = r ? String(r.c || '').slice(0, 60) : '';
  clq('#cl-st').value = clSt;
+ clDesc(r);
  clFilled = !!r;
  if (r) msg.textContent = 'You are claiming: ' + r.n + '.';
  else if (clRows) msg.textContent = clRows.length + ' listings on file in ' + CL_NAMES[clSt] + '.';
+ }
+ /* defaultValue and value together, so form.reset() and descChanged() both treat the
+    listing's own text as the starting point. */
+ function clDesc(r) {
+ var box = clq('#cl-desc'), lead;
+ if (!box) return;
+ lead = r && r.spec ? String(r.spec).replace(/\.?$/, '. ') : '';
+ box.defaultValue = r ? lead + (r.d || '') : '';
+ box.value = box.defaultValue;
  }
  function clPicked() { return !!(clRows && clFilled && clq('#cl-pick').value !== ''); }
 
@@ -1227,6 +1250,7 @@ function footLogoHTML() {
  clq('#cl-name').value = '';
  clq('#cl-city').value = '';
  clFilled = false;
+ clDesc(null);
  clq('#cl-pick').selectedIndex = 0;
  }
  /* An owner on a Texas page is most likely adding a Texas business; the field stays
