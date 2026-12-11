@@ -252,6 +252,16 @@ def _split_phrase(rows):
     return "all working from a shop"
 
 
+def _address(r, label, st):
+    """The shop's own address when it is confirmed, else the town it works from."""
+    shop = listing_row.split_addr(r.get("addr"))
+    if shop:
+        return {"@type": "PostalAddress", "streetAddress": shop[0], "addressLocality": shop[1],
+                "addressRegion": shop[2], "postalCode": shop[3], "addressCountry": "US"}
+    return {"@type": "PostalAddress", "addressLocality": r.get("base") or label,
+            "addressRegion": st, "addressCountry": "US"}
+
+
 def build_page(slug, st, town, label, rows, state_name, neigh, coords, st_town_count):
     """The whole page. The chrome is the state page's, so nav, footer and base are shared."""
     tslug = slug_of(label)
@@ -353,10 +363,7 @@ def build_page(slug, st, town, label, rows, state_name, neigh, coords, st_town_c
                  "item": {"@type": "LocalBusiness", "name": r["n"],
                           "telephone": r["p"],
                           **({"url": r["u"]} if r.get("u") else {}),
-                          "address": {"@type": "PostalAddress",
-                                      "addressLocality": r.get("base") or label,
-                                      "addressRegion": st,
-                                      "addressCountry": "US"}}}
+                          "address": _address(r, label, st)}}
                 for i, r in enumerate(rows)],
         },
     }

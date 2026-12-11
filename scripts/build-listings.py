@@ -61,6 +61,8 @@ OPTIONAL = ("u", "e", "r", "g", "base", "areas", "radius", "region", "spec", "re
             # was approved by a person, `ph` is its rehosted photo(s). Both are written by
             # scripts/apply-claims.py, never by hand.
             "own", "ph",
+            # a confirmed shop address, where it was read and when, and its coordinates
+            "addr", "addr_src", "addr_on", "ll",
             # provenance: what the finder recorded as evidence for this record. Not
             # shipped, see shard_text.
             "evidence")
@@ -382,6 +384,16 @@ def validate(data, slug):
             bad.append("%s: type %r must be mobile, center or both" % (name, row.get("t")))
         # e and r are independent, and a business may hold both. The rule used to forbid it;
         # the 2026-09-28 New Mexico pass showed why that was wrong (see below).
+        if row.get("addr"):
+            if row.get("t") == "mobile":
+                bad.append("%s: a mobile business has no shop address" % name)
+            if not _lr.split_addr(row["addr"]):
+                bad.append("%s: addr must read 'street, city, ST 12345' and not be a PO box" % name)
+            for f in ("addr_src", "addr_on"):
+                if not row.get(f):
+                    bad.append("%s: addr without %s" % (name, f))
+        elif row.get("ll"):
+            bad.append("%s: ll without addr" % name)
         unknown = set(row) - set(REQUIRED) - set(OPTIONAL)
         if unknown:
             bad.append("%s: unknown field(s) %s" % (name, ", ".join(sorted(unknown))))
@@ -589,6 +601,8 @@ def shard_text(data):
         if seen:
             r["seen"] = seen
         r.pop("_", None)
+        r.pop("addr_src", None)
+        r.pop("addr_on", None)
         # the same id a search result links to, so the map list can open that business
         r["id"] = _lr.anchor_for(row["n"], row["c"])
         rows.append(r)
@@ -618,7 +632,12 @@ def schema_text(data, slug):
         if r.get("u"):
             biz["url"] = r["u"]
         town = re.split(r",| serving ", (r.get("c") or "").strip())[0].strip()
-        if town:
+        shop = _lr.split_addr(r.get("addr"))
+        if shop:
+            biz["address"] = {"@type": "PostalAddress", "streetAddress": shop[0],
+                              "addressLocality": shop[1], "addressRegion": shop[2],
+                              "postalCode": shop[3]}
+        elif town:
             biz["address"] = {"@type": "PostalAddress", "addressLocality": town,
                               "addressRegion": data["state"]}
         if r.get("d"):

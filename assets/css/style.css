@@ -4044,6 +4044,7 @@ body.is-embed .embed-credit a{font-weight:800;color:var(--b1)}
 .finder-region-name a:hover{text-decoration:underline}
 .finder-region-name a.finder-region-site{display:inline-block;min-height:24px;margin-left:8px;font-size:var(--fs-sm);font-weight:600;text-decoration:underline}
 .finder-region-town{color:var(--text-2)}
+.finder-region-addr{display:block;font-size:var(--fs-sm)}
 .finder-region-type{color:var(--text-2);font-size: var(--fs-sm);white-space:nowrap}
 .finder-region-flags{display:inline-flex;flex-wrap:wrap;gap:6px}
 .finder-region-call{font-weight:700;color:var(--text);white-space:nowrap;text-decoration:none;text-align:right}
