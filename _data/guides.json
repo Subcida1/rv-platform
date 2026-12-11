@@ -65,7 +65,8 @@
       "rv-chassis-battery-and-charging",
       "rv-black-tank-clogged",
       "rv-level-towing-setup",
-      "rv-lithium-battery-not-charging"
+      "rv-lithium-battery-not-charging",
+      "food-storage"
     ]
   }
 }

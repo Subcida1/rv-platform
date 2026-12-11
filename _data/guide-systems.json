@@ -71,6 +71,7 @@
     "rv-chassis-battery-and-charging": "chassis-and-drivetrain",
     "rv-black-tank-clogged": "sanitation-and-tanks",
     "rv-level-towing-setup": "towing-and-running-gear",
-    "rv-lithium-battery-not-charging": "power-and-electrical"
+    "rv-lithium-battery-not-charging": "power-and-electrical",
+    "food-storage": "kitchen-and-appliances"
   }
 }

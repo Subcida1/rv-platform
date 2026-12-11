@@ -207,8 +207,7 @@ function breadcrumbFor(rel, html) {
     'tools/rv-water-filter.html': 'Water filter',
     'tools/tire-date-code.html': 'Tire date code',
     'tools/snow-load.html': 'Roof snow load',
-    'tools/state-trailer-brake-laws.html': 'State brake laws',
-    'tools/food-storage.html': 'Food storage'
+    'tools/state-trailer-brake-laws.html': 'State brake laws'
   };
 
   if (isGuide) crumbs.push({ name: 'Guides', href: '/guides/' });
