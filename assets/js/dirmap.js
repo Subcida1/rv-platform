@@ -756,17 +756,18 @@
     });
     map.on('load', function () {
       var ink = window.getComputedStyle(mapEl).getPropertyValue('--tint-ink').trim();
+      var deep = window.getComputedStyle(mapEl).getPropertyValue('--ink').trim() || ink;
       map.addSource('state', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'state-line', type: 'line', source: 'state',
         layout: { 'line-join': 'round' },
         paint: { 'line-color': ink, 'line-width': 2 } });
       map.addSource('coverage', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'coverage', type: 'circle', source: 'coverage',
-        // a region, not a street: the circle grows with the map (about 12 miles around the town),
-        // held between 34px zoomed out and 170px zoomed in so it never swamps the map
-        paint: { 'circle-color': ink, 'circle-opacity': 0.16, 'circle-blur': 0.15,
-          'circle-radius': ['interpolate', ['exponential', 2], ['zoom'], 6.5, 34, 9, 170],
-          'circle-stroke-color': ink, 'circle-stroke-width': 1, 'circle-stroke-opacity': 0.35 } });
+        // an indication, not a boundary: about 8 miles around the town, held between 26px zoomed
+        // out and 105px zoomed in. --ink stays dark at night, as the map under it stays light.
+        paint: { 'circle-color': deep, 'circle-opacity': 0.1,
+          'circle-radius': ['interpolate', ['exponential', 2], ['zoom'], 6.5, 26, 9, 105],
+          'circle-stroke-color': deep, 'circle-stroke-width': 2, 'circle-stroke-opacity': 0.75 } });
       outline();
       cover();
     });

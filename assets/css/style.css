@@ -5478,7 +5478,7 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .dm-key{position:absolute;left:8px;top:8px;z-index:3;display:flex;flex-wrap:wrap;gap:4px 12px;max-width:calc(100% - 56px);margin:0;padding:6px 10px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);font-size:var(--fs-xs);color:var(--text)}
 .dm-key span{display:flex;align-items:center;gap:6px}
 .dm-key span::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--tint-ink)}
-.dm-key .dm-key-area::before{background:var(--tint-ink);opacity:.3}
+.dm-key .dm-key-area::before{box-sizing:border-box;background:transparent;border:2px solid var(--tint-ink)}
 .dm-key .dm-key-approx::before{box-sizing:border-box;background:transparent;border:2px dashed var(--tint-ink)}
 @media(max-width:840px){
   .dm-live .dm-map{height:40vh;min-height:240px}
