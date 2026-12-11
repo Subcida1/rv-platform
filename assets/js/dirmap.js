@@ -51,6 +51,14 @@
     }).map(function (t) { return co.city[t]; });
   }
 
+  // [[west, south], [east, north]] around [lat, lon] points, when there is more than one to show
+  function bounds(pts) {
+    if (pts.length < 2) return null;
+    var lat = pts.map(function (p) { return p[0]; }), lng = pts.map(function (p) { return p[1]; });
+    return [[Math.min.apply(null, lng), Math.min.apply(null, lat)],
+      [Math.max.apply(null, lng), Math.max.apply(null, lat)]];
+  }
+
   /* Every business of the given states that passes the filters, best first. With a reader's point,
      those in or serving their town lead, then the rest by distance; another state's business is
      only listed within ACROSS_MILES of them or when it names their town. */
@@ -132,7 +140,7 @@
   }
 
   window.RVDirMap = { pick: pick, read: read, point: point, within: within, boxed: boxed,
-    markerKind: markerKind, directions: directions, served: served };
+    markerKind: markerKind, directions: directions, served: served, bounds: bounds };
 
   var $ = function (id) { return document.getElementById(id); };
   var box = $('dm'), list = $('dm-res'), input = $('dm-q'), chips = $('dm-kind'),
@@ -367,7 +375,10 @@
     cards.forEach(function (li, k) { li.classList.toggle('on', k === i); });
     marks.forEach(function (m) { m.getElement().classList.toggle('on', m.row === i); });
     address(opened);
-    if (map && r.base) map.easeTo({ center: [r.base[1], r.base[0]], zoom: Math.max(map.getZoom(), 8) });
+    // a business that travels: fit the towns it serves; anything else: go to its marker
+    var reach = r.x.t === 'mobile' ? bounds(served(r.x, coords(r.st))) : null;
+    if (map && reach) map.fitBounds(reach, { padding: 40, maxZoom: 9 });
+    else if (map && r.base) map.easeTo({ center: [r.base[1], r.base[0]], zoom: Math.max(map.getZoom(), 8) });
     // a click on the card itself only scrolls if the opened profile would sit off screen
     if (cards[i].scrollIntoView) cards[i].scrollIntoView({ block: fromPin ? 'start' : 'nearest', behavior: 'smooth' });
   }
@@ -740,8 +751,8 @@
         paint: { 'line-color': ink, 'line-width': 2 } });
       map.addSource('coverage', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'coverage', type: 'circle', source: 'coverage',
-        paint: { 'circle-color': ink, 'circle-opacity': 0.18, 'circle-radius': 18,
-          'circle-stroke-color': ink, 'circle-stroke-width': 1, 'circle-stroke-opacity': 0.45 } });
+        paint: { 'circle-color': ink, 'circle-opacity': 0.3, 'circle-radius': 22,
+          'circle-stroke-color': ink, 'circle-stroke-width': 1, 'circle-stroke-opacity': 0.8 } });
       outline();
       cover();
     });

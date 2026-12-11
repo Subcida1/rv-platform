@@ -78,6 +78,10 @@ const got = M.served({ base: 'redding', areas: ['weed', 'redding', 'nowhere'] },
 ok(got.length === 2 && got[0][0] === 40.6, 'coverage is each known town once, home first');
 ok(M.served({ areas: ['nowhere'] }, co).length === 0, 'unknown towns are skipped');
 
+ok(JSON.stringify(M.bounds([[40, -122], [41, -123], [39, -121]])) === '[[-123,39],[-121,41]]',
+  'the map fits every shaded town');
+ok(M.bounds([[40, -122]]) === null && M.bounds([]) === null, 'one town or none is nothing to fit');
+
 ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
 ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
 const pages = fs.readdirSync(path.join(ROOT, 'directory')).filter(f => f.endsWith('.html'));
