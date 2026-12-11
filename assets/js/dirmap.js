@@ -59,6 +59,17 @@
       [Math.max.apply(null, lng), Math.max.apply(null, lat)]];
   }
 
+  // overlapping see-through circles darken, so a town several businesses cover is drawn once
+  function unique(pts) {
+    var seen = {};
+    return pts.filter(function (p) {
+      var k = p.join();
+      if (seen[k]) return false;
+      seen[k] = true;
+      return true;
+    });
+  }
+
   /* Every business of the given states that passes the filters, best first. With a reader's point,
      those in or serving their town lead, then the rest by distance; another state's business is
      only listed within ACROSS_MILES of them or when it names their town. */
@@ -140,7 +151,7 @@
   }
 
   window.RVDirMap = { pick: pick, read: read, point: point, within: within, boxed: boxed,
-    markerKind: markerKind, directions: directions, served: served, bounds: bounds };
+    markerKind: markerKind, directions: directions, served: served, bounds: bounds, unique: unique };
 
   var $ = function (id) { return document.getElementById(id); };
   var box = $('dm'), list = $('dm-res'), input = $('dm-q'), chips = $('dm-kind'),
@@ -469,7 +480,7 @@
     else if (!open && kind === 'mobile') {
       view.forEach(function (r) { if (r.base) pts.push(r.base); });
     }
-    src.setData({ type: 'FeatureCollection', features: pts.map(function (p) {
+    src.setData({ type: 'FeatureCollection', features: unique(pts).map(function (p) {
       return { type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: [p[1], p[0]] } };
     }) });
   }
@@ -751,8 +762,11 @@
         paint: { 'line-color': ink, 'line-width': 2 } });
       map.addSource('coverage', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'coverage', type: 'circle', source: 'coverage',
-        paint: { 'circle-color': ink, 'circle-opacity': 0.3, 'circle-radius': 22,
-          'circle-stroke-color': ink, 'circle-stroke-width': 1, 'circle-stroke-opacity': 0.8 } });
+        // a region, not a street: the circle grows with the map (about 12 miles around the town),
+        // held between 34px zoomed out and 170px zoomed in so it never swamps the map
+        paint: { 'circle-color': ink, 'circle-opacity': 0.16, 'circle-blur': 0.15,
+          'circle-radius': ['interpolate', ['exponential', 2], ['zoom'], 6.5, 34, 9, 170],
+          'circle-stroke-color': ink, 'circle-stroke-width': 1, 'circle-stroke-opacity': 0.35 } });
       outline();
       cover();
     });

@@ -82,6 +82,8 @@ ok(JSON.stringify(M.bounds([[40, -122], [41, -123], [39, -121]])) === '[[-123,39
   'the map fits every shaded town');
 ok(M.bounds([[40, -122]]) === null && M.bounds([]) === null, 'one town or none is nothing to fit');
 
+ok(M.unique([[40, -122], [40, -122], [41, -122]]).length === 2, 'one shaded circle per town, however many cover it');
+
 ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
 ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
 const pages = fs.readdirSync(path.join(ROOT, 'directory')).filter(f => f.endsWith('.html'));
