@@ -91,6 +91,10 @@ const pts = [at('s1', 'center', 0), at('m1', 'mobile', 1), at('s2', 'both', 2), 
 ok(shape(M.cluster(pts, '')) === 's1+s2 m1+m2 s3', 'mobile businesses never vanish into a bubble of shops');
 ok(shape(M.cluster(pts, 'm1')) === 's1+s2 m1 m2 s3', 'the open business keeps its own marker');
 
+ok(/dm-building/.test(M.icon('shop')) && !/dasharray/.test(M.icon('shop')), 'a shop is a building');
+ok(/dm-building/.test(M.icon('approx')) && /dasharray/.test(M.icon('approx')), 'an unconfirmed shop is a dotted building');
+ok(/dm-van/.test(M.icon('mobile')), 'a mobile business is a van');
+
 ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
 ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
 const pages = fs.readdirSync(path.join(ROOT, 'directory')).filter(f => f.endsWith('.html'));

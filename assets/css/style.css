@@ -5469,22 +5469,21 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .dm-more{display:block;width:100%;max-width:320px;margin:16px auto 0}
 .dm-more[hidden],.dm-card[hidden]{display:none}
 .dm-foot{margin-top:16px;font-size:var(--fs-sm);color:var(--text-2)}
-/* The tap target is 24px (axe target-size minimum); the visible dot is still the 18px ring it was. */
-.dm-pin{width:24px;height:24px;box-sizing:border-box;padding:0;border:3px solid transparent;border-radius:50%;background:var(--tint-ink) padding-box;box-shadow:inset 0 0 0 3px var(--surface);filter:drop-shadow(0 1px 2px var(--glow));cursor:pointer}
-.dm-pin.on{width:28px;height:28px;background:var(--gold) padding-box;box-shadow:inset 0 0 0 3px var(--surface),0 0 0 2px var(--gold-deep);z-index:2}
-/* a shop we cannot place yet: a ring, not a dot */
-.dm-pin.approx{background:transparent;border:3px dashed var(--ink);box-shadow:none}
-.dm-pin.approx.on{background:var(--gold);border-color:var(--ink);box-shadow:none}
-/* comes to you: a faded square, solid once chosen. filter, because MapLibre sets opacity itself */
-.dm-pin.mobile{border-radius:7px;background:var(--ink) padding-box;filter:opacity(.45)}
-.dm-pin.mobile.on{background:var(--gold) padding-box;filter:none}
-.dm-count.mobile{border-radius:11px;filter:opacity(.6)}
+/* Markers sit on the map, which stays light at night, so they use --ink and not --tint-ink. */
+.dm-pin{width:34px;height:34px;box-sizing:border-box;padding:2px;border:0;border-radius:50%;background:none;color:var(--ink);filter:drop-shadow(0 1px 2px var(--glow));cursor:pointer}
+.dm-pin svg{display:block;width:100%;height:100%;fill:currentColor}
+/* the unconfirmed shop: the same building, pale inside with a dotted outline */
+.dm-pin .dm-dotted{fill-opacity:.22;stroke:currentColor;stroke-width:2.4}
+/* comes to you: faded until chosen. filter, because MapLibre sets opacity itself */
+.dm-pin.mobile{filter:opacity(.5)}
+.dm-pin.on{width:40px;height:40px;padding:5px;background:var(--gold);filter:none;z-index:2}
+.dm-count.mobile{display:inline-flex;align-items:center;gap:3px;filter:opacity(.65)}
+.dm-count svg{width:14px;height:14px;fill:currentColor}
 .dm-key{position:absolute;left:8px;top:8px;z-index:3;display:flex;flex-wrap:wrap;gap:4px 12px;max-width:calc(100% - 56px);margin:0;padding:6px 10px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);font-size:var(--fs-xs);color:var(--text)}
 .dm-key span{display:flex;align-items:center;gap:6px}
-.dm-key span::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--tint-ink)}
-.dm-key .dm-key-mobile::before{border-radius:3px;opacity:.55}
-.dm-key .dm-key-area::before{box-sizing:border-box;background:transparent;border:2px solid var(--tint-ink)}
-.dm-key .dm-key-approx::before{box-sizing:border-box;background:transparent;border:2px dashed var(--tint-ink)}
+.dm-key svg{width:14px;height:14px;fill:var(--tint-ink)}
+.dm-key .dm-dotted{fill:none;stroke:var(--tint-ink)}
+.dm-key .dm-key-area::before{content:"";box-sizing:border-box;width:12px;height:12px;border-radius:50%;border:2px solid var(--tint-ink)}
 @media(max-width:840px){
   .dm-live .dm-map{height:40vh;min-height:240px}
 }

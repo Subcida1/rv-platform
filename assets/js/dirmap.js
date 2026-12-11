@@ -12,6 +12,7 @@
   var STATES = window.RV_DIR_STATES || [];
   var MAX_PHOTOS = 5, PAGE = 12, MAX_VIEW_STATES = 12, LOCAL_MILES = 3, ACROSS_MILES = 150;
   var USA = [[-125, 24], [-66, 50]];
+  var CLUSTER_PX = 40;   // screen distance inside which pins merge into one count
 
   function stateOf(code) {
     return STATES.filter(function (s) { return s.c === code; })[0] || null;
@@ -90,6 +91,20 @@
       groups.push(group);
     });
     return groups;
+  }
+
+  // two shapes: a building (dotted when we do not know which one) and a van
+  var HOUSE = 'M3 22V7l9-5 9 5v15h-6.5v-5h-5v5z';
+  function icon(what) {
+    var open = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="';
+    if (what === 'mobile') {
+      return open + 'dm-van"><path d="M1 5h13.5l5.5 5.5 3 1V18h-2.6a3 3 0 0 0-5.8 0H9.4a3 3 0 0 0-5.8 0H1zm13.5 2.5v4h4z" fill-rule="evenodd"/>'
+        + '<circle cx="6.5" cy="18.5" r="2.2"/><circle cx="17.5" cy="18.5" r="2.2"/></svg>';
+    }
+    if (what === 'approx') {
+      return open + 'dm-building dm-dotted"><path d="' + HOUSE + '" stroke-width="2" stroke-dasharray="3 2"/></svg>';
+    }
+    return open + 'dm-building"><path d="' + HOUSE + 'M7 9v3h3V9zm7 0v3h3V9z" fill-rule="evenodd"/></svg>';
   }
 
   /* Every business of the given states that passes the filters, best first. With a reader's point,
@@ -174,7 +189,7 @@
 
   window.RVDirMap = { pick: pick, read: read, point: point, within: within, boxed: boxed,
     markerKind: markerKind, directions: directions, served: served, bounds: bounds, unique: unique,
-    cluster: cluster };
+    cluster: cluster, icon: icon };
 
   var $ = function (id) { return document.getElementById(id); };
   var box = $('dm'), list = $('dm-res'), input = $('dm-q'), chips = $('dm-kind'),
@@ -186,7 +201,6 @@
   var view = [], cards = [], map = null, marks = [];
   var area = null, touched = false;   // the map box being listed; whether the reader has acted
   var opened = '', linked = '';       // the profile showing; a search result to put first
-  var CLUSTER_PX = 40;   // screen distance inside which pins merge into one count
   var CLUSTER_OFF = 13;  // at this zoom and closer, every business keeps its own pin
   var KINDS = { mobile: 'Comes to you', center: 'Repair shop', both: 'Shop and mobile' };
   // tags that only repeat the kind or the emergency flag
@@ -445,6 +459,7 @@
       var what = markerKind(r.x), town = title(r.x.base || r.x.c);
       var dot = el('button', what === 'shop' ? 'dm-pin' : 'dm-pin ' + what);
       dot.type = 'button';
+      dot.innerHTML = icon(what);
       var label = r.x.n + (what === 'approx' ? ', somewhere in ' + town
         : what === 'mobile' ? ', comes to you from ' + town : '');
       dot.setAttribute('aria-label', label);
@@ -478,6 +493,7 @@
       if (group.length === 1) { pin(seed.r, seed.i, aside); return; }
       var away = group.every(function (g) { return markerKind(g.r.x) === 'mobile'; });
       var b = el('button', away ? 'dm-count mobile' : 'dm-count', String(group.length));
+      if (away) b.insertAdjacentHTML('afterbegin', icon('mobile'));
       b.type = 'button';
       mark(b, [seed.r.base[1], seed.r.base[0]], aside);
       b.setAttribute('aria-label', group.length + ' businesses here. Zoom in to see each one.');
@@ -764,9 +780,11 @@
       });
     } catch (e) { return noMap(); }
     var key = el('p', 'dm-key');
-    key.appendChild(el('span', 'dm-key-shop', 'Shop address'));
-    key.appendChild(el('span', 'dm-key-approx', 'Somewhere in town'));
-    key.appendChild(el('span', 'dm-key-mobile', 'Comes to you'));
+    [['shop', 'Shop'], ['approx', 'Shop, address not confirmed'], ['mobile', 'Comes to you']].forEach(function (k) {
+      var item = el('span', '', k[1]);
+      item.insertAdjacentHTML('afterbegin', icon(k[0]));
+      key.appendChild(item);
+    });
     key.appendChild(el('span', 'dm-key-area', 'Area served'));
     mapEl.appendChild(key);
     map.addControl(new window.maplibregl.NavigationControl({ showCompass: false }), 'top-right');
