@@ -181,6 +181,11 @@ CLAIM_CARD = """      <div class="form-card  sp-34" id="claim">
             <input id="cl-areas" type="text" placeholder="e.g. Grand Rapids, Wyoming, Kentwood">
           </div>
           <div class="fld">
+            <label for="cl-desc">Your description</label>
+            <textarea id="cl-desc" rows="5" maxlength="1000"></textarea>
+            <span class="hint">Shown on your listing after a person approves it. Up to 1,000 characters.</span>
+          </div>
+          <div class="fld">
             <label for="cl-note">Anything we should know</label>
             <textarea id="cl-note" rows="3" maxlength="500" placeholder="Optional. Never shown on the site."></textarea>
           </div>
@@ -296,6 +301,11 @@ def merge_claims(data):
             row["p"] = o["phone"]
         if o.get("website"):
             row["u"] = o["website"]
+        if o.get("description"):
+            # What the owner wrote is the whole text: keeping our `spec` line in front
+            # of it would show words they did not write and cannot edit.
+            row["d"] = o["description"]
+            row.pop("spec", None)
         row["own"] = True
         applied += 1
     fresh = (claims.get("new_listings") or {}).get(st, [])

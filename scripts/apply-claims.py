@@ -244,6 +244,7 @@ def main():
         overrides[key] = {
             "phone": r.get("phone") or "",
             "website": r.get("website") or "",
+            "description": r.get("description") or "",
             "tier": r.get("tier") or "claimed",
             "proof": r.get("proof") or "",
             "updated_at": r.get("updated_at"),
@@ -289,6 +290,8 @@ def main():
     print("overrides  %d" % len(overrides))
     for k, v in sorted(overrides.items()):
         print("  %-44s phone=%s website=%s tier=%s" % (k, v["phone"] or "-", v["website"] or "-", v["tier"]))
+        if v["description"]:
+            print("       text %s" % v["description"])
     total_new = sum(len(v) for v in new_by_state.values())
     print("new        %d" % total_new)
     for st, rows in sorted(new_by_state.items()):

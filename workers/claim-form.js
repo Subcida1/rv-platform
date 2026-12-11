@@ -80,6 +80,9 @@ const MAX_BODY = 2048;
 const CLAIM_MAX_EMAIL = 254;
 const CLAIM_MAX_NAME = 120;
 const CLAIM_MAX_NOTE = 500;
+// The business description an owner writes. It is public once approved, so it is
+// one paragraph; the longest description already on file is under this.
+const CLAIM_MAX_DESC = 1000;
 const CLAIM_MAX_FIELD_300 = 300;
 // A confirmation link is good for 48h and is used once.
 const TOKEN_TTL_MS = 48 * 60 * 60 * 1000;
@@ -194,14 +197,19 @@ export const CLAIM_SQL = {
     "CHECK (status IN ('pending_email','email_confirmed','approved','rejected','revoked','expired')), " +
     'token_hash TEXT, token_expires_at INTEGER, ' +
     'ip_hash TEXT, created_at INTEGER NOT NULL, confirmed_at INTEGER, ' +
-    'decided_at INTEGER, decision_note TEXT)',
+    'decided_at INTEGER, decision_note TEXT, new_desc TEXT)',
   CREATE_LISTING_RECORD:
     'CREATE TABLE IF NOT EXISTS listing_record (' +
     'listing_key TEXT PRIMARY KEY, ' +
     "tier TEXT NOT NULL CHECK (tier IN ('claimed','verified')), " +
     'phone TEXT, website TEXT, ' +
     "proof TEXT NOT NULL, " +
-    'source_claim_id TEXT NOT NULL, version INTEGER NOT NULL, updated_at INTEGER NOT NULL)',
+    'source_claim_id TEXT NOT NULL, version INTEGER NOT NULL, updated_at INTEGER NOT NULL, ' +
+    'description TEXT)',
+  // A database made before descriptions has both tables already, and CREATE IF NOT
+  // EXISTS leaves them as they were. These add the two columns once.
+  ADD_CLAIMS_DESC: 'ALTER TABLE claims ADD COLUMN new_desc TEXT',
+  ADD_RECORD_DESC: 'ALTER TABLE listing_record ADD COLUMN description TEXT',
   // APPROVED NEW LISTINGS. Same freeze rule as listing_record: a row only exists
   // here after a human approved it, so the builder can read this table and nothing
   // in `claims`. `payload` is the listing record the builder merges, as JSON, with
@@ -234,8 +242,8 @@ export const CLAIM_SQL = {
     'INSERT INTO claims (id, idem_key, listing_key, business, city, state, email, ' +
     'email_norm, email_domain, claimant_name, new_phone, new_website, note, ' +
     'kind, type, services, areas, photo_urls, photos_n, license_ok, ' +
-    'status, token_hash, token_expires_at, ip_hash, created_at) ' +
-    'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ' +
+    'status, token_hash, token_expires_at, ip_hash, created_at, new_desc) ' +
+    'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ' +
     'ON CONFLICT(idem_key) DO NOTHING',
   // A confirmation link that has lapsed no longer holds the listing. Without this the
   // row stays 'pending_email', so a fresh claim is answered "check your email" and
@@ -261,7 +269,7 @@ export const CLAIM_SQL = {
   SELECT_BY_TOKEN:
     'SELECT id, listing_key, business, city, state, email, email_norm, email_domain, claimant_name, ' +
     'new_phone, new_website, note, kind, type, services, areas, photo_urls, photos_n, license_ok, ' +
-    'status, token_expires_at ' +
+    'status, token_expires_at, new_desc ' +
     'FROM claims WHERE token_hash = ?',
   // A DURABLE per-IP cap. The Rate Limiting binding is per-location and eventually
   // consistent, which is why three submissions got through it in ten minutes; the
@@ -277,15 +285,15 @@ export const CLAIM_SQL = {
     "token_expires_at = NULL WHERE id = ? AND status = 'pending_email'",
   UPSERT_RECORD:
     'INSERT INTO listing_record (listing_key, tier, phone, website, proof, ' +
-    'source_claim_id, version, updated_at) VALUES (?, ?, ?, ?, ?, ?, 1, ?) ' +
+    'source_claim_id, version, updated_at, description) VALUES (?, ?, ?, ?, ?, ?, 1, ?, ?) ' +
     'ON CONFLICT(listing_key) DO UPDATE SET tier = excluded.tier, phone = excluded.phone, ' +
     'website = excluded.website, proof = excluded.proof, ' +
     'source_claim_id = excluded.source_claim_id, version = listing_record.version + 1, ' +
-    'updated_at = excluded.updated_at',
+    'updated_at = excluded.updated_at, description = excluded.description',
   // The builder's ONLY claim read: rows that are already approved. There is no
   // status column to filter because there is no unapproved row in this table.
   EXPORT_RECORDS:
-    'SELECT listing_key, tier, phone, website, proof, updated_at FROM listing_record',
+    'SELECT listing_key, tier, phone, website, description, proof, updated_at FROM listing_record',
   EXPORT_NEW:
     'SELECT listing_key, state, payload, tier, proof, updated_at FROM listing_new',
   UPSERT_NEW:
@@ -644,6 +652,13 @@ async function ensureClaimSchema(env) {
     env.DB.prepare(CLAIM_SQL.CREATE_IDX_DEDUP),
     env.DB.prepare(CLAIM_SQL.CREATE_IDX_TOKEN),
   ]);
+  for (const sql of [CLAIM_SQL.ADD_CLAIMS_DESC, CLAIM_SQL.ADD_RECORD_DESC]) {
+    try {
+      await env.DB.prepare(sql).run();
+    } catch (e) {
+      if (!/duplicate column/i.test(String((e && e.message) || e))) throw e;
+    }
+  }
   return true;
 }
 
@@ -684,6 +699,7 @@ async function notifyOwner(env, business, detail) {
   if (detail.email) lines.push('Email: ' + detail.email + (detail.domain ? '  (domain ' + detail.domain + ')' : ''));
   if (detail.newPhone) lines.push('Correct phone: ' + detail.newPhone);
   if (detail.newWebsite) lines.push('Website: ' + detail.newWebsite);
+  if (detail.newDesc) lines.push('Description (public if approved): ' + detail.newDesc);
   if (detail.kind === 'new') {
     lines.push('Kind: NEW business (not in the directory yet)');
     if (detail.type) lines.push('Type: ' + detail.type);
@@ -777,7 +793,7 @@ async function readSubmission(request) {
     };
     const fields = {};
     ['business', 'city', 'state', 'email', 'claimant_name', 'new_phone', 'new_website',
-      'note', 'idem_key', 'turnstile', 'botcheck', 'kind', 'type', 'services', 'areas',
+      'note', 'new_description', 'idem_key', 'turnstile', 'botcheck', 'kind', 'type', 'services', 'areas',
       'photo_urls', 'license'].forEach((k) => { fields[k] = str(k); });
     const files = [];
     for (const k of ['photo1', 'photo2']) {
@@ -871,6 +887,7 @@ async function handleNewClaim(request, env, allowed) {
   const newPhone = clean(data.new_phone, 40);
   const newWebsite = clean(data.new_website, CLAIM_MAX_FIELD_300);
   const note = String(data.note == null ? '' : data.note).trim().slice(0, CLAIM_MAX_NOTE);
+  const newDesc = clean(data.new_description, CLAIM_MAX_DESC);
   const idem = String(data.idem_key == null ? '' : data.idem_key).trim().slice(0, 80);
   const type = String(data.type == null ? '' : data.type).trim().toLowerCase();
   const services = clean(data.services, 200);
@@ -985,7 +1002,7 @@ async function handleNewClaim(request, env, allowed) {
       newPhone || null, newWebsite || null, note || null,
       kind, type || null, services || null, areas || null,
       links.length ? JSON.stringify(links) : null, attachments.length, licence ? 1 : 0,
-      'pending_email', tokenHash, now + TOKEN_TTL_MS, ipHash, now
+      'pending_email', tokenHash, now + TOKEN_TTL_MS, ipHash, now, newDesc || null
     ).run();
   } catch (e) {
     // A unique-index hit here is the same listing+email racing itself: still generic.
@@ -993,7 +1010,7 @@ async function handleNewClaim(request, env, allowed) {
   }
 
   await notifyOwner(env, business, {
-    key, city, state, email, claimant, domain, newPhone, newWebsite, note,
+    key, city, state, email, claimant, domain, newPhone, newWebsite, newDesc, note,
     kind, type, services, areas, photoUrls: links, photos: attachments, license: licence,
   });
 
@@ -1048,7 +1065,7 @@ async function handleConfirm(request, env, allowed) {
   } catch (e) { /* audit line only */ }
   await notifyOwner(env, row.business, {
     key: row.listing_key, email: row.email, claimant: row.claimant_name, domain: row.email_domain,
-    newPhone: row.new_phone, newWebsite: row.new_website, note: row.note, confirmed: true,
+    newPhone: row.new_phone, newWebsite: row.new_website, newDesc: row.new_desc, note: row.note, confirmed: true,
     kind: row.kind, type: row.type, services: row.services, areas: row.areas,
     photoUrls: row.photo_urls ? JSON.parse(row.photo_urls) : [], license: !!row.license_ok,
   });
