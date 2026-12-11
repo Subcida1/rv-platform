@@ -2,6 +2,7 @@
 """A shop's street address: how it is parsed, validated, shipped and shown."""
 import importlib.util
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -85,6 +86,16 @@ try:
     ok(out["p"] == "831-555-0199" and out["addr"] == ADDR, "a phone override keeps the address")
 finally:
     B.CLAIMS.unlink()
+
+# a card must not name one street address in its text and send the reader to another
+STREET = re.compile(r"\b(\d{3,5}) (?:[NSEW]\.? )?[A-Z]\w+(?: \w+){0,2} (?:Street|St|Road|Rd|Avenue|Ave|"
+                    r"Boulevard|Blvd|Drive|Dr|Way|Lane|Highway)\b")
+split = []
+for f in sorted((HERE.parent / "_data" / "listings").glob("*.json")):
+    for l in json.loads(f.read_text(encoding="utf-8"))["listings"]:
+        if l.get("addr"):
+            split += [l["n"] for m in STREET.finditer(l.get("d", "")) if m.group(1) not in l["addr"]]
+ok(not split, "no description names a different street address %s" % split)
 
 if bad:
     print("%d check(s) failed" % bad)

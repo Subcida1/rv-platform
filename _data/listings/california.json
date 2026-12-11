@@ -4592,20 +4592,20 @@
     },
     {
       "n": "Airstream Orange County",
-      "c": "Midway City, CA",
+      "c": "Westminster, CA",
       "p": "714-650-8595",
       "u": "https://www.airstreamorangecounty.com/rv-service",
       "t": "center",
       "e": false,
       "r": false,
-      "d": "Airstream Orange County is a family-owned Airstream dealership with an authorized service department at 15086 Beach Boulevard in Midway City, near Westminster. Its factory-trained master technicians service and repair all Airstream models as well as all makes and models of recreational vehicles, and the dealership also sells new and pre-owned units and offers RV storage.",
+      "d": "Airstream Orange County is a family-owned Airstream dealership with an authorized service department at 8084 W McFadden Ave in Westminster. Its factory-trained master technicians service and repair all Airstream models as well as all makes and models of recreational vehicles, and the dealership also sells new and pre-owned units and offers RV storage.",
       "g": [
         "dealer service",
         "shop"
       ],
-      "base": "Midway City",
+      "base": "Westminster",
       "areas": [
-        "Westminster"
+        "Midway City"
       ],
       "region": "Los Angeles and Orange County",
       "spec": "RV dealer with authorized service department",

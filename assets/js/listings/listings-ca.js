@@ -1386,12 +1386,12 @@ window.RV_LISTINGS_CA = [
    "mobile"
   ],  "base": "anaheim",  "areas": [],  "region": "Los Angeles and Orange County",  "spec": "Mobile RV repair service",  "reg": "la-county",  "id": "biz-da0ba92dad"
  },
- {  "n": "Airstream Orange County",  "c": "Midway City, CA",  "p": "714-650-8595",  "u": "https://www.airstreamorangecounty.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Airstream Orange County is a family-owned Airstream dealership with an authorized service department at 15086 Beach Boulevard in Midway City, near Westminster. Its factory-trained master technicians service and repair all Airstream models as well as all makes and models of recreational vehicles, and the dealership also sells new and pre-owned units and offers RV storage.",  "g": [
+ {  "n": "Airstream Orange County",  "c": "Westminster, CA",  "p": "714-650-8595",  "u": "https://www.airstreamorangecounty.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Airstream Orange County is a family-owned Airstream dealership with an authorized service department at 8084 W McFadden Ave in Westminster. Its factory-trained master technicians service and repair all Airstream models as well as all makes and models of recreational vehicles, and the dealership also sells new and pre-owned units and offers RV storage.",  "g": [
    "dealer service",
    "shop"
-  ],  "base": "midway city",  "areas": [
-   "westminster"
-  ],  "region": "Los Angeles and Orange County",  "spec": "RV dealer with authorized service department",  "addr": "8084 W McFadden Ave, Westminster, CA 92683",  "reg": "la-county",  "id": "biz-c1f762c78b"
+  ],  "base": "westminster",  "areas": [
+   "midway city"
+  ],  "region": "Los Angeles and Orange County",  "spec": "RV dealer with authorized service department",  "addr": "8084 W McFadden Ave, Westminster, CA 92683",  "reg": "la-county",  "id": "biz-e1b131bb78"
  },
  {  "n": "South Coast RV",  "c": "Chula Vista, CA",  "p": "(619) 476-7195",  "u": "https://www.scrv.com/service",  "t": "center",  "e": false,  "r": false,  "d": "South Coast RV is an RV sales and service business at 801 Broadway & K Street in Chula Vista, operating since 1995. Its service department repairs RVs and trailers and handles body and collision work, appliance repair, brakes, electrical, oil changes, tune-ups, plumbing, toilets, shocks and springs, air conditioning, Onan generator service, welding, awnings, solar panels, hitches, tow bars and propane, and works with most extended warranty and insurance companies.",  "g": [
    "shop"
