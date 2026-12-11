@@ -5475,9 +5475,14 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 /* a shop we cannot place yet: a ring, not a dot */
 .dm-pin.approx{background:transparent;border:3px dashed var(--ink);box-shadow:none}
 .dm-pin.approx.on{background:var(--gold);border-color:var(--ink);box-shadow:none}
+/* comes to you: a faded square, solid once chosen. filter, because MapLibre sets opacity itself */
+.dm-pin.mobile{border-radius:7px;background:var(--ink) padding-box;filter:opacity(.45)}
+.dm-pin.mobile.on{background:var(--gold) padding-box;filter:none}
+.dm-count.mobile{border-radius:11px;filter:opacity(.6)}
 .dm-key{position:absolute;left:8px;top:8px;z-index:3;display:flex;flex-wrap:wrap;gap:4px 12px;max-width:calc(100% - 56px);margin:0;padding:6px 10px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);font-size:var(--fs-xs);color:var(--text)}
 .dm-key span{display:flex;align-items:center;gap:6px}
 .dm-key span::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--tint-ink)}
+.dm-key .dm-key-mobile::before{border-radius:3px;opacity:.55}
 .dm-key .dm-key-area::before{box-sizing:border-box;background:transparent;border:2px solid var(--tint-ink)}
 .dm-key .dm-key-approx::before{box-sizing:border-box;background:transparent;border:2px dashed var(--tint-ink)}
 @media(max-width:840px){

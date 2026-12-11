@@ -34,8 +34,9 @@
   function coords(code) { return window['RV_COORDS_' + code] || { city: {}, zip: {} }; }
 
   /* WHAT THE MAP MAY CLAIM. A solid pin only for a shop we have coordinates for; any other shop is
-     "somewhere in town"; a mobile business comes to the reader, so it has no shop to mark. */
-  function markerKind(x) { return x.t === 'mobile' ? null : x.ll ? 'shop' : 'approx'; }
+     "somewhere in town"; a mobile business comes to the reader, so it gets a faded square at its
+     home town, there to be found and never mistaken for a shop. */
+  function markerKind(x) { return x.t === 'mobile' ? 'mobile' : x.ll ? 'shop' : 'approx'; }
   function directions(x) {
     return x.t === 'mobile' || !x.addr ? ''
       : 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(x.n + ', ' + x.addr);
@@ -68,6 +69,27 @@
       seen[k] = true;
       return true;
     });
+  }
+
+  /* Points close enough on screen share a bubble: shops with shops, mobile with mobile, so a
+     mobile business is never hidden in a shop count. The open business always stands alone. */
+  function cluster(pts, openId) {
+    var placed = {}, groups = [];
+    var away = function (b) { return markerKind(b.r.x) === 'mobile'; };
+    var alone = function (b) { return !!openId && b.r.x.id === openId; };
+    pts.forEach(function (seed, s) {
+      if (placed[s]) return;
+      var group = [];
+      pts.forEach(function (b, k) {
+        if (placed[k]) return;
+        var dx = b.p.x - seed.p.x, dy = b.p.y - seed.p.y;
+        var joins = k === s || (!alone(seed) && !alone(b) && away(b) === away(seed)
+          && dx * dx + dy * dy < CLUSTER_PX * CLUSTER_PX);
+        if (joins) { placed[k] = true; group.push(b); }
+      });
+      groups.push(group);
+    });
+    return groups;
   }
 
   /* Every business of the given states that passes the filters, best first. With a reader's point,
@@ -151,7 +173,8 @@
   }
 
   window.RVDirMap = { pick: pick, read: read, point: point, within: within, boxed: boxed,
-    markerKind: markerKind, directions: directions, served: served, bounds: bounds, unique: unique };
+    markerKind: markerKind, directions: directions, served: served, bounds: bounds, unique: unique,
+    cluster: cluster };
 
   var $ = function (id) { return document.getElementById(id); };
   var box = $('dm'), list = $('dm-res'), input = $('dm-q'), chips = $('dm-kind'),
@@ -365,6 +388,7 @@
     opened = '';
     expand(-1);
     cover();
+    pins();
     marks.forEach(function (m) { m.getElement().classList.remove('on'); });
     cards.forEach(function (li) { li.classList.remove('on'); });
     address('');
@@ -383,6 +407,7 @@
     opened = r.x.id || '';
     expand(i);
     cover();
+    pins();
     cards.forEach(function (li, k) { li.classList.toggle('on', k === i); });
     marks.forEach(function (m) { m.getElement().classList.toggle('on', m.row === i); });
     address(opened);
@@ -417,12 +442,14 @@
       return;
     }
     function pin(r, i, offset) {
-      var hollow = markerKind(r.x) === 'approx';
-      var dot = el('button', hollow ? 'dm-pin approx' : 'dm-pin');
+      var what = markerKind(r.x), town = title(r.x.base || r.x.c);
+      var dot = el('button', what === 'shop' ? 'dm-pin' : 'dm-pin ' + what);
       dot.type = 'button';
-      var label = r.x.n + (hollow ? ', somewhere in ' + title(r.x.base || r.x.c) : '');
+      var label = r.x.n + (what === 'approx' ? ', somewhere in ' + town
+        : what === 'mobile' ? ', comes to you from ' + town : '');
       dot.setAttribute('aria-label', label);
       dot.title = label;
+      if (opened && r.x.id === opened) dot.className += ' on';
       mark(dot, [r.base[1], r.base[0]], offset).row = i;
       dot.addEventListener('click', function (e) { e.stopPropagation(); select(i, true); });
     }
@@ -431,7 +458,7 @@
     if (map.getZoom() >= CLUSTER_OFF) {
       var taken = {};
       view.forEach(function (r, i) {
-        if (!r.base || !markerKind(r.x)) return;
+        if (!r.base) return;
         var key = r.base.join(), n = taken[key] = (taken[key] || 0) + 1, a = n * 2.4;
         pin(r, i, n > 1 ? [Math.cos(a) * 24, Math.sin(a) * 24] : null);
       });
@@ -442,21 +469,17 @@
     // business within CLUSTER_PX of it. Bubbles are CLUSTER_PX apart, so none of them overlap.
     var pts = [];
     view.forEach(function (r, i) {
-      if (r.base && markerKind(r.x)) pts.push({ i: i, r: r, p: map.project([r.base[1], r.base[0]]) });
+      if (r.base) pts.push({ i: i, r: r, p: map.project([r.base[1], r.base[0]]) });
     });
-    var placed = {};
-    pts.forEach(function (seed) {
-      if (placed[seed.i]) return;
-      var group = [];
-      pts.forEach(function (b) {
-        if (placed[b.i]) return;
-        var dx = b.p.x - seed.p.x, dy = b.p.y - seed.p.y;
-        if (dx * dx + dy * dy < CLUSTER_PX * CLUSTER_PX) { placed[b.i] = true; group.push(b); }
-      });
-      if (group.length === 1) { pin(seed.r, seed.i); return; }
-      var b = el('button', 'dm-count', String(group.length));
+    cluster(pts, opened).forEach(function (group) {
+      var seed = group[0];
+      // a mobile marker sits a little aside, so a shop at the same town does not cover it
+      var aside = markerKind(seed.r.x) === 'mobile' ? [16, 14] : null;
+      if (group.length === 1) { pin(seed.r, seed.i, aside); return; }
+      var away = group.every(function (g) { return markerKind(g.r.x) === 'mobile'; });
+      var b = el('button', away ? 'dm-count mobile' : 'dm-count', String(group.length));
       b.type = 'button';
-      mark(b, [seed.r.base[1], seed.r.base[0]]);
+      mark(b, [seed.r.base[1], seed.r.base[0]], aside);
       b.setAttribute('aria-label', group.length + ' businesses here. Zoom in to see each one.');
       b.title = group.length + ' businesses here';
       b.addEventListener('click', function (e) {
@@ -469,17 +492,13 @@
     });
   }
 
-  /* WHERE THEY COME TO. The open profile's served towns, when it travels; else, under "Comes to
-     you", the home town of every business listed, so that map is not blank. Never a pin. */
+  /* WHERE THEY COME TO: the open profile's served towns, when it travels. */
   function cover() {
     var src = map && map.getSource && map.getSource('coverage');
     if (!src) return;
     var open = view.filter(function (r) { return opened && r.x.id === opened; })[0];
     var pts = [];
     if (open && open.x.t !== 'center') pts = served(open.x, coords(open.st));
-    else if (!open && kind === 'mobile') {
-      view.forEach(function (r) { if (r.base) pts.push(r.base); });
-    }
     src.setData({ type: 'FeatureCollection', features: unique(pts).map(function (p) {
       return { type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: [p[1], p[0]] } };
     }) });
@@ -747,6 +766,7 @@
     var key = el('p', 'dm-key');
     key.appendChild(el('span', 'dm-key-shop', 'Shop address'));
     key.appendChild(el('span', 'dm-key-approx', 'Somewhere in town'));
+    key.appendChild(el('span', 'dm-key-mobile', 'Comes to you'));
     key.appendChild(el('span', 'dm-key-area', 'Area served'));
     mapEl.appendChild(key);
     map.addControl(new window.maplibregl.NavigationControl({ showCompass: false }), 'top-right');

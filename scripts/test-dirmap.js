@@ -63,7 +63,8 @@ ok(M.boxed(box).join() === 'CA', 'a map box names the states it touches');
 ok(M.markerKind({ t: 'center', ll: [36, -121], addr: 'a' }) === 'shop', 'a confirmed shop gets a solid pin');
 ok(M.markerKind({ t: 'both' }) === 'approx', 'an unconfirmed shop is hollow');
 ok(M.markerKind({ t: 'center', addr: 'a' }) === 'approx', 'an address the geocoder could not place stays hollow');
-ok(M.markerKind({ t: 'mobile' }) === null, 'a mobile business has no shop marker');
+ok(M.markerKind({ t: 'mobile' }) === 'mobile', 'a mobile business has its own marker, not a shop one');
+ok(M.markerKind({ t: 'mobile', ll: [36, -121], addr: 'a' }) === 'mobile', 'even if a record carried an address');
 ok(M.directions({ t: 'center', n: 'A & B', addr: '1 Elm St, Chico, CA 95926' }) ===
   'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent('A & B, 1 Elm St, Chico, CA 95926'),
   'directions name the business and its address');
@@ -83,6 +84,12 @@ ok(JSON.stringify(M.bounds([[40, -122], [41, -123], [39, -121]])) === '[[-123,39
 ok(M.bounds([[40, -122]]) === null && M.bounds([]) === null, 'one town or none is nothing to fit');
 
 ok(M.unique([[40, -122], [40, -122], [41, -122]]).length === 2, 'one shaded circle per town, however many cover it');
+
+const at = (id, t, x) => ({ r: { x: { id, t } }, p: { x, y: 0 } });
+const shape = g => g.map(c => c.map(b => b.r.x.id).join('+')).join(' ');
+const pts = [at('s1', 'center', 0), at('m1', 'mobile', 1), at('s2', 'both', 2), at('m2', 'mobile', 3), at('s3', 'center', 500)];
+ok(shape(M.cluster(pts, '')) === 's1+s2 m1+m2 s3', 'mobile businesses never vanish into a bubble of shops');
+ok(shape(M.cluster(pts, 'm1')) === 's1+s2 m1 m2 s3', 'the open business keeps its own marker');
 
 ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
 ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
