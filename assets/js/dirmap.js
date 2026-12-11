@@ -115,7 +115,7 @@
   }
 
   // two shapes: a building (dotted when we do not know which one) and a van
-  var HOUSE = 'M3 22V7l9-5 9 5v15h-6.5v-5h-5v5z';
+  var BLOCK = 'M3 22V3h18v19h-6v-5H9v5z';   // flat roof: a business, not a house
   function icon(what) {
     var open = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="';
     if (what === 'mobile') {
@@ -123,10 +123,13 @@
         + '<circle cx="6.5" cy="18.5" r="2.2"/><circle cx="17.5" cy="18.5" r="2.2"/></svg>';
     }
     if (what === 'approx') {
-      return open + 'dm-building dm-dotted"><path d="' + HOUSE + '" stroke-width="2" stroke-dasharray="3 2"/></svg>';
+      return open + 'dm-building dm-dotted"><path d="' + BLOCK + '" stroke-width="2" stroke-dasharray="3 2"/></svg>';
     }
-    return open + 'dm-building"><path d="' + HOUSE + 'M7 9v3h3V9zm7 0v3h3V9z" fill-rule="evenodd"/></svg>';
+    return open + 'dm-building"><path d="' + BLOCK + 'M7 6v3h3V6zm7 0v3h3V6zM7 11v3h3v-3zm7 0v3h3v-3z" fill-rule="evenodd"/></svg>';
   }
+
+  // what a listing is, in the map's own symbols; a shop that also travels is both
+  function badges(x) { return x.t === 'both' ? [markerKind(x), 'mobile'] : [markerKind(x)]; }
 
   /* Every business of the given states that passes the filters, best first. With a reader's point,
      those in or serving their town lead, then the rest by distance; another state's business is
@@ -210,7 +213,7 @@
 
   window.RVDirMap = { pick: pick, read: read, point: point, within: within, boxed: boxed,
     markerKind: markerKind, directions: directions, served: served, bounds: bounds, reach: reach, ring: ring,
-    cluster: cluster, icon: icon };
+    cluster: cluster, icon: icon, badges: badges };
 
   var $ = function (id) { return document.getElementById(id); };
   var box = $('dm'), list = $('dm-res'), input = $('dm-q'), chips = $('dm-kind'),
@@ -286,7 +289,9 @@
     name.setAttribute('aria-expanded', 'false');
     var who = el('div', 'dm-who');
     who.appendChild(name);
-    who.appendChild(el('p', 'dm-where', [KINDS[x.t], where, mileage(r)].filter(Boolean).join(' \u00b7 ')));
+    var line = el('p', 'dm-where', [KINDS[x.t], where, mileage(r)].filter(Boolean).join(' \u00b7 '));
+    line.insertAdjacentHTML('afterbegin', badges(x).map(icon).join(''));
+    who.appendChild(line);
     if (x.addr) who.appendChild(el('p', 'dm-where dm-addr', x.addr));
     head.appendChild(who);
     if (x.ph && x.ph.length) head.appendChild(photo(x, x.ph[0], 'dm-thumb'));
@@ -806,7 +811,7 @@
       });
     } catch (e) { return noMap(); }
     var key = el('p', 'dm-key');
-    [['shop', 'Shop'], ['approx', 'Shop, address not confirmed'], ['mobile', 'Comes to you']].forEach(function (k) {
+    [['shop', 'Shop'], ['approx', 'Shop, exact spot unknown'], ['mobile', 'Comes to you']].forEach(function (k) {
       var item = el('span', '', k[1]);
       item.insertAdjacentHTML('afterbegin', icon(k[0]));
       key.appendChild(item);

@@ -5454,6 +5454,8 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .dm-name{font:inherit;font-size:var(--fs-lg);font-weight:800;color:var(--text);background:none;border:0;padding:0;text-align:left;cursor:pointer;min-height:24px}
 .dm-mi{flex:0 0 auto;font-size:var(--fs-sm);font-weight:700;color:var(--tint-ink)}
 .dm-card .dm-where{margin-top:2px;font-size:var(--fs-sm);color:var(--text-2)}
+.dm-where svg{width:16px;height:16px;margin-right:6px;vertical-align:-3px;fill:var(--tint-ink)}
+.dm-where .dm-dotted{fill-opacity:.22;stroke:var(--tint-ink);stroke-width:2.4}
 .dm-tags{display:flex;flex-wrap:wrap;gap:6px}
 .tg-ok{background:var(--tint-ink);border-color:var(--tint-ink);color:var(--text-inv)}
 .dm-spec{padding-left:10px;border-left:3px solid var(--border-2);font-size:var(--fs-sm);color:var(--text-2)}

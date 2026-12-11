@@ -114,6 +114,11 @@ ok(Math.abs((ring[0][1] - 37.30) * 69.1 - 50) < 0.5, 'and as wide as it says');
 
 ok(Math.abs(W.RV_COORDS_CA.city['mountain view'][0] - 37.4) < 0.1,
   'two places share a name: the city wins over the small one');
+ok(/M3 22V3h18v19/.test(M.icon('shop')), 'the building has a flat roof, not a house gable');
+ok(String(M.badges({ t: 'center', ll: [1, 1] })) === 'shop' && String(M.badges({ t: 'center' })) === 'approx', 'a listing carries its marker');
+ok(String(M.badges({ t: 'mobile' })) === 'mobile', 'a mobile listing carries the van');
+ok(String(M.badges({ t: 'both' })) === 'approx,mobile', 'a shop that also travels carries both');
+
 ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
 ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
 const pages = fs.readdirSync(path.join(ROOT, 'directory')).filter(f => f.endsWith('.html'));
