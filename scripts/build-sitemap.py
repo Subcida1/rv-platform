@@ -84,7 +84,7 @@ def published_pages():
     # intent. _data was in NEITHER, which is why _data/new-owner-sections.html was reported as
     # published but not in the sitemap: it is a fragment of page content, not a page. The same
     # omission was found in twelve other scripts on 2026-09-24 and this one was missed.
-    SKIP_DIRS = {".git", ".letta", "node_modules", "workers", "_todo", "_log", "_data", "_review",
+    SKIP_DIRS = {".git", ".letta", ".claude", "node_modules", "workers", "_todo", "_log", "_data", "_review",
                  "assets", "scripts"}
     for dirpath, dirnames, filenames in os.walk(ROOT):
         dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]

@@ -49,7 +49,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # The path parts that are never published source. Copied from scripts/verify.py on purpose;
 # .letta holds agent worktrees that are full copies of this repo and walking into one scans
 # the worktree's pages as if they were the site.
-SKIP_PARTS = {".git", ".letta", ".canary.lock", "node_modules", "_log", "_data"}
+SKIP_PARTS = {".git", ".letta", ".claude", ".canary.lock", "node_modules", "_log", "_data"}
 
 # Words that carry no subject. A reference made only of these names nothing we can point at.
 STOP = {
