@@ -609,7 +609,7 @@ window.RV_LISTINGS_TX = [
    "port lavaca"
   ],  "region": "South Texas",  "reg": "coastal-bend",  "seen": "Sep 2026",  "id": "biz-be5a8c7abc"
  },
- {  "n": "The RV Pro",  "c": "Port Lavaca, TX",  "p": "361-333-1002",  "u": "https://thervpro.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "The RV Pro is owned and operated by Russell, who brings mobile RV repair and diagnostics to campsites, storage lots, and driveways across Port Lavaca, Victoria, Palacios, Seadrift, Port O'Connor, Edna, and Bloomington. They specialize in RV air conditioning repair, electrical and power systems, plumbing and water systems, roof repair, appliances, and solar and Victron systems. They are factory-certified by several major RV manufacturers, carry full liability insurance, and offer same-day repairs when possible.",  "g": [
+ {  "n": "The RV Pro",  "c": "Port Lavaca, TX",  "p": "361-333-1002",  "u": "https://thervpro.com",  "t": "mobile",  "e": false,  "r": false,  "d": "The RV Pro is owned and operated by Russell, who brings mobile RV repair and diagnostics to campsites, storage lots, and driveways across Port Lavaca, Victoria, Palacios, Seadrift, Port O'Connor, Edna, and Bloomington. They specialize in RV air conditioning repair, electrical and power systems, plumbing and water systems, roof repair, appliances, and solar and Victron systems. They are factory-certified by several major RV manufacturers, carry full liability insurance, and offer same-day repairs when possible.",  "g": [
    "t: mobile"
   ],  "base": "port lavaca",  "areas": [
    "port lavaca",
@@ -619,7 +619,7 @@ window.RV_LISTINGS_TX = [
    "port oconnor",
    "edna",
    "bloomington"
-  ],  "region": "Texas Gulf Coast",  "reg": "coastal-bend",  "seen": "Sep 2026",  "id": "biz-ac43a6773e"
+  ],  "region": "Texas Gulf Coast",  "own": true,  "reg": "coastal-bend",  "seen": "Sep 2026",  "id": "biz-ac43a6773e"
  },
  {  "n": "Roaming Bears RV",  "c": "Houston",  "p": "281-872-9200",  "u": "https://roamingbearsrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Roaming Bears RV repairs trailers, fifth wheels, motorhomes, camper vans and toy haulers at its shop at 16712 N Freeway in Houston, and also sends technicians out for on-site service on many jobs. The site lists roof replacement, generator service, air conditioning, appliances, flooring, brakes and drivetrain work along with body, fiberglass and paint repair. They advertise financing and can bill insurance.",  "g": [
    "RV repair",
