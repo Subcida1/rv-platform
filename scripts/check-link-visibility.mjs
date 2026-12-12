@@ -53,7 +53,7 @@ import { fileURLToPath } from 'node:url';
 // .letta IS A CHECKOUT BOUNDARY. Letta keeps agent worktrees under .letta/worktrees/, each a
 // full copy of this repository, so a recursive read of ROOT audits another agent's checkout as
 // if it were the site. Same filter as every other instrument that walks the tree.
-const SKIP_PARTS = ['.git', '.letta', 'node_modules', '_data'];
+const SKIP_PARTS = ['.git', '.letta', '.claude', 'node_modules', '_data'];
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));

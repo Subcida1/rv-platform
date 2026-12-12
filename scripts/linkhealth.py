@@ -231,7 +231,7 @@ def shipped_pages() -> list[pathlib.Path]:
     out = []
     for p in ROOT.rglob("*.html"):
         rel = p.relative_to(ROOT)
-        if rel.parts and rel.parts[0] in (".letta", "_data", "_todo", "_reports", "node_modules", ".git"):
+        if rel.parts and rel.parts[0] in (".letta", ".claude", "_data", "_todo", "_reports", "node_modules", ".git"):
             continue
         out.append(p)
     return out

@@ -39,7 +39,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKIP_PARTS = {".git", ".letta", "node_modules"}
+SKIP_PARTS = {".git", ".letta", ".claude", "node_modules"}
 ALLOW = {
     "page-foot": "the closing line, centred by its own rule, bare on 61 pages by design",
     "hub-jump": "the sticky jump bar, which has to span the viewport to stay stuck",

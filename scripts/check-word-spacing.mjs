@@ -181,7 +181,7 @@ await send('Network.setCacheDisabled', { cacheDisabled: true });
    every page that states a count in prose (a data-claim marker), plus the homepage. --all takes
    the whole sitemap, which is the honest reading of "site wide" and takes about as long as the
    heading-space step already does. */
-const SKIP = new Set(['.git', '.letta', 'node_modules', '_data']);
+const SKIP = new Set(['.git', '.letta', '.claude', 'node_modules', '_data']);
 function walk(dir, out = []) {
   for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
     if (SKIP.has(ent.name)) continue;

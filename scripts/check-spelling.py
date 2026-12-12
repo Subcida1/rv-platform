@@ -40,7 +40,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import site_constants  # noqa: F401,E402  (kept for parity with verify.py's sys.path setup)
 
-SKIP_PARTS = {".git", ".letta", ".canary.lock", "node_modules", "_log", "_data"}
+SKIP_PARTS = {".git", ".letta", ".claude", ".canary.lock", "node_modules", "_log", "_data"}
 
 # SCOPE, AND WHY IT IS NOT "every published file". The first run of this check flagged 360 lines
 # and most were correct English, which is the failure that makes a gate worthless:

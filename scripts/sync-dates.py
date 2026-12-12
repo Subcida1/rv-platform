@@ -36,7 +36,7 @@ import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SKIP_PARTS = {".git", ".letta", "node_modules"}
+SKIP_PARTS = {".git", ".letta", ".claude", "node_modules"}
 
 # The date derivation is shared with build-sitemap.py so the visible date, dateModified and the
 # sitemap lastmod cannot disagree. See scripts/pagedates.py for why it is the LOCAL date.
