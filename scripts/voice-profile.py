@@ -42,7 +42,7 @@ import statistics
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SKIP = {".git", ".letta", "node_modules", "_data", "_log"}
+SKIP = {".git", ".letta", ".claude", "node_modules", "_data", "_log"}
 
 SUBORDINATORS = r"\b(if|when|which|that|because|although|while|since|unless|whereas|though)\b"
 LEADING = r"(If|When|While|Although|Because|Since|Before|After|Once|Unless)\b"

@@ -37,7 +37,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SKIP = {'.git', '.letta', 'node_modules', '_data'};
+SKIP = {'.git', '.letta', '.claude', 'node_modules', '_data'};
 # ---- rules that FAIL the run ------------------------------------------------
 # Each is a construction about how the page is being told, not about the subject.
 STRICT = (

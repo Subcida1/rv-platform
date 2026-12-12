@@ -185,7 +185,7 @@ def main():
         # Every built page, minus the same trees the rest of the gate walks past. A nested agent
         # worktree under .letta/ is a FULL COPY of this repo, so sweeping it would check every
         # page twice and report the copies.
-        SKIP = {".letta", "_data", "_todo", "_reports", "_log", ".git", "node_modules",
+        SKIP = {".letta", ".claude", "_data", "_todo", "_reports", "_log", ".git", "node_modules",
                 "dist", "_specs", "_review", "_source"}
         # 404.html is exempt BY DESIGN, not by oversight. It is served for every missing URL, so
         # it must carry noindex (it does) and its own address is not a published URL anyone should

@@ -40,7 +40,7 @@ END = "/* --- END GENERATED BRAND TOKENS --- */"
 # _data/ holds unpublished source fragments: they 404 live and carry no head block,
 # so they are working files, not pages. Counting them would make this check report a
 # defect in something no reader can reach.
-UNPUBLISHED = {"_data", ".letta", ".git", "node_modules"}
+UNPUBLISHED = {"_data", ".letta", ".claude", ".git", "node_modules"}
 
 
 def shipped_pages():

@@ -37,7 +37,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SKIP = {"_data", "_log", "_review", "_specs", "_todo", "assets", "scripts", "workers", ".git", ".letta"}
+SKIP = {"_data", "_log", "_review", "_specs", "_todo", "assets", "scripts", "workers", ".git", ".letta", ".claude"}
 
 
 def text_of(t):
