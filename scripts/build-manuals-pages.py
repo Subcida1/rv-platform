@@ -709,7 +709,7 @@ def hub(rows, oem_count, model_count=0):
             + body + foot("assets/js/manuals/hub.js"))
 
 
-START_TITLE = "New RV Owner: The Things to Get Right First"
+START_TITLE = "New RV Owner Starter Guide"
 
 # The page that turns the guides into a curriculum. It is deliberately not a list of links:
 # its argument is the order, and the order is the thing nobody publishes. Every safety step
