@@ -1348,10 +1348,10 @@
     ]
   },
   "tools/index.html": {
-    "hash": "a00694b251a6c87b",
+    "hash": "25e809884d34c8d2",
     "status": "verified",
-    "verified_by": "Claude Code, author re-check after the rebase onto origin/main 53c7f5fec. Changes: the RV Food Storage card is removed (its tool page is gone, and /tools/food-storage redirects to the guide), and the count moves from 17 to 16 in the lede and the heading. Diffed the main section against origin/main: only those changes. The other cards are unchanged. Not an independent review: the author checked it, which replaces the 2026-12-09 independent verdict on the 17-tool version of this page.",
-    "verified_at": "2026-12-11",
+    "verified_by": "Claude Sonnet 5.5, review of a Haiku 5.5 draft. Changed: the four captured examples (tire date, battery runtime, shore power, watts to amps) now say what to enter; no figures changed, sums rechecked against the tool pages. Links, card count and structure unchanged.",
+    "verified_at": "2026-12-12",
     "sources": [],
     "spec": null,
     "spec_waived": true,
