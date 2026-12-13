@@ -11,6 +11,7 @@
   var ticks = {};
   var shown = 0;
   var current = -1;
+  var lastY = scrollY;
   try { ticks = JSON.parse(localStorage.getItem('rv-first-steps') || '{}'); } catch (e) {}
 
   box.querySelectorAll('input[data-tick]').forEach(function (input) {
@@ -43,9 +44,22 @@
     if (head) nav.style.top = (head.offsetHeight - 1) + 'px';
   }
 
+  /* A jump to something further down must not add steps above it while the page is still
+     scrolling, or it lands short. Open them all first. */
+  function openFor(hash) {
+    var target = hash && document.getElementById(hash.slice(1));
+    if (!target || box.contains(target) || !(box.compareDocumentPosition(target) & 4)) return null;
+    show(cards.length);
+    return target;
+  }
+
   function fromHash() {
     var m = /^#step-([1-6])$/.exec(location.hash);
-    if (!m) return;
+    if (!m) {
+      var target = openFor(location.hash);
+      if (target) target.scrollIntoView();
+      return;
+    }
     show(+m[1]);
     cards[+m[1] - 1].scrollIntoView();
   }
@@ -57,7 +71,10 @@
   show(1);
 
   addEventListener('scroll', function () {
-    if (!more.hidden && more.getBoundingClientRect().top < innerHeight + 200 && scrollY > 0) show(shown + 1);
+    /* Only while reading downward: adding a step when scrolling back up would move the page. */
+    var top = more.getBoundingClientRect().top;
+    if (!more.hidden && scrollY > lastY && top > 0 && top < innerHeight + 200) show(shown + 1);
+    lastY = scrollY;
     mark();
   }, { passive: true });
   more.addEventListener('click', function () { show(shown + 1); });
@@ -71,6 +88,10 @@
     });
   });
   addEventListener('hashchange', fromHash);
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('a[href*="#"]');
+    if (link && link.pathname === location.pathname) openFor(link.hash);
+  }, true);
   addEventListener('beforeprint', function () { show(cards.length); });
   addEventListener('resize', pin);
   pin();
