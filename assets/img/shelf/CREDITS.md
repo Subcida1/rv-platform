@@ -137,3 +137,8 @@ Cropped 4:3.
 Source: Katie Mont on Unsplash, https://unsplash.com/photos/ZrEdxOAkWx0.
 Licence: Unsplash License, https://unsplash.com/license
 Cropped 4:3.
+
+## shelf-food-storage
+Source: Ello on Unsplash, https://unsplash.com/photos/AEU9UZstCfs.
+Licence: Unsplash License, https://unsplash.com/license
+Cropped 4:3, metadata removed.
