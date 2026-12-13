@@ -5576,3 +5576,22 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .panel > .form-legend:first-child{margin-top:0}
 .wc-form .form-row:has(> [hidden]) > .field{grid-column:1/-1}
 @media(max-width:480px){.wc-form .form-row{grid-template-columns:minmax(0,1fr)}}
+
+/* ---- The first six steps on the new owner guide (assets/js/start-steps.js) ---- */
+.steps{max-width:760px;margin:0 auto 32px}
+.step-nav{position:sticky;top:68px;z-index:120;display:flex;gap:8px;overflow-x:auto;padding:8px 2px;background:var(--bg)}
+.step-nav{scrollbar-width:none}
+.step-nav a{flex:none;min-height:44px;display:inline-flex;align-items:center}
+.step-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin:16px 0;scroll-margin-top:136px}
+.step-card[hidden]{margin:0;border:0}
+.step-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.step-in{padding:4px 16px 16px}
+.step-in ul{list-style:none;margin:0;padding:0}
+.step-in li{margin:8px 0}
+.step-in label{display:flex;gap:12px;padding:12px;border-radius:var(--radius-sm);background:var(--surface-2);cursor:pointer}
+.step-in input{flex:none;width:22px;height:22px;accent-color:var(--brand)}
+.step-in b{display:block}
+.step-in label:has(:checked) b{text-decoration:line-through;color:var(--text-2)}
+.step-more{display:flex;width:100%;min-height:44px;align-items:center;justify-content:center;cursor:pointer}
+.step-more[hidden]{display:none}
+@media print{.step-card[hidden]{display:block;content-visibility:visible;margin:16px 0;border:1px solid var(--border)}.step-nav,.step-more{display:none}}

@@ -1030,6 +1030,22 @@
    "label": "Dometic gas water heater owner's manual (P/T relief valve)",
    "url": "https://media.dometic.com/externalassets/dometic-water-heater-6-gallon-gas_93842.pdf",
    "provenance": "fetch-confirmed"
+  },
+  {
+   "url": "https://usfa.fema.gov/prevention/vehicle-fires/recreational-vehicles",
+   "label": "US Fire Administration, recreational vehicle fire safety"
+  },
+  {
+   "url": "https://www.nps.gov/articles/p52-rv-fire-safety-101.htm",
+   "label": "National Park Service, RV fire safety"
+  },
+  {
+   "url": "https://www.tdi.texas.gov/tips/rv-fire-safety.html",
+   "label": "Texas Department of Insurance, RV fire safety"
+  },
+  {
+   "url": "https://www.keystonerv.com/keystone-life/a-comprehensive-pre-delivery-walkthrough-guide-for-your-new-rv",
+   "label": "Keystone RV, pre-delivery walkthrough"
   }
  ]
 }
