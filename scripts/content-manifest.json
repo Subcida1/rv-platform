@@ -1521,10 +1521,10 @@
     "claims": []
   },
   "tools/solar-sizing.html": {
-    "hash": "d5f93bc292d9f8b0",
+    "hash": "d46074cbcac85701",
     "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "verified_by": "Claude Opus review of a Claude Sonnet 5.5 draft: solar region menu labels shortened for phones. Opus failed two labels; its replacement wording is applied verbatim. Values, calculator logic and all other copy unchanged.",
+    "verified_at": "2026-12-12",
     "sources": [],
     "spec": null,
     "spec_waived": true,

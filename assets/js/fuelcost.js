@@ -274,8 +274,11 @@
        host.innerHTML = '<div class="w-idle">Check the fuel tank size. ' +
          'Enter gallons between ' + TANK_MIN + ' and ' + TANK_MAX + '.</div>';
      } else if (r.reason === 'mpg') {
-       host.innerHTML = '<div class="w-idle">Enter your own miles per gallon, or pick your RV type, ' +
-         'so there is a figure to price the trip with.</div>';
+       var mpgEl = $('f-mpg');
+       host.innerHTML = mpgEl && String(mpgEl.value || '').trim() !== ''
+         ? '<div class="w-idle">Miles per gallon has to be a number above zero.</div>'
+         : '<div class="w-idle">Enter your own miles per gallon, or pick your RV type, ' +
+           'so there is a figure to price the trip with.</div>';
      } else {
        /* A typed entry that cannot be used is named; otherwise name what is absent. */
        var bad = '';
