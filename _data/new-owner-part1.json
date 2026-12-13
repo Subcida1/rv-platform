@@ -98,9 +98,10 @@
         "Inspect the pedestal outlet, and do not use one that is scorched, cracked or loose. Report it.",
         "Plug your surge protector or EMS into the pedestal outlet, then turn the pedestal breaker on.",
         "Let the EMS run its check and show a pass before the RV is connected to anything. If it does not pass, do not connect.",
-        "Connect the RV end of the shore cord to the RV first, so the live end is the last thing in your hand.",
+        "<b>Turn the pedestal breaker off again.</b> Never plug the cord into a live outlet.",
+        "Connect the RV end of the shore cord to the RV first.",
         "Plug the other end into the EMS, not into the pedestal.",
-        "Switch the RV's main breaker on, then bring appliances on one at a time.",
+        "Turn the pedestal breaker on, then the RV's main breaker, and bring appliances on one at a time.",
         "Running off a generator instead of a pedestal: start the generator first and check the breaker on the generator itself, then switch the RV over to it."
        ]
       },
