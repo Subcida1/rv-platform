@@ -1008,7 +1008,7 @@ def render_guide(data):
             body.append('<div class="g-deeper"><p>Go deeper</p>%s</div>'
                         % "".join('<a class="chip" href="%s">%s</a>' % d for d in deeper))
         chapters.append(
-            '<section class="g-ch" data-ch="%s"><p class="g-part">Part %d of %d</p>'
+            '<section class="g-ch" data-ch="%s"><p class="sec-eyebrow">Part %d of %d</p>'
             '<h2 class="man-h2" id="%s">%s</h2>\n%s%s\n%s</section>'
             % (cid, n, total, cid, title, guide_photo(*photo) if photo else "", intro, "\n".join(body)))
     return (start, '<nav class="g-index" aria-label="Contents"><p>Contents</p><ol>%s</ol></nav>' % "".join(index),

@@ -9,6 +9,7 @@
   var index = $('.g-index'), search = $('.g-search');
   var chapters = all('.g-ch');
   var heads = all('.g-sec > h3, .g-sec > summary');
+  if (!bar || !rail || !sheet || !top || !index || !search) return;
   var KEY = 'rv-guide-saved';
   var saved = [];
   try { saved = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) {}
@@ -56,7 +57,7 @@
     b.type = 'button';
     b.setAttribute('data-id', h.id);
     b.setAttribute('aria-label', 'Save ' + h.textContent);
-    h.parentNode.insertBefore(b, h);
+    h.parentNode.appendChild(b);
     b.addEventListener('click', function () {
       var at = saved.indexOf(h.id);
       if (at > -1) saved.splice(at, 1); else saved.push(h.id);
@@ -85,7 +86,7 @@
     if (key === current) return;
     current = key;
     var title = ch ? ch.querySelector('h2').textContent : 'New RV Owner Starter Guide';
-    bar.querySelector('small').textContent = ch ? ch.querySelector('.g-part').textContent + ': ' + title : 'You are at the top';
+    bar.querySelector('small').textContent = ch ? ch.querySelector('.sec-eyebrow').textContent + ': ' + title : 'You are at the top';
     bar.querySelector('b').textContent = sec ? sec.textContent : title;
     all('.g-rail .g-copy li[data-ch], .g-sheet .g-copy li[data-ch]').forEach(function (li) {
       li.classList.toggle('on', !!ch && li.getAttribute('data-ch') === ch.getAttribute('data-ch'));
