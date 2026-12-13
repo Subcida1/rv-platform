@@ -1,0 +1,178 @@
+{
+ "parts": [
+  {
+   "id": "blowout-part",
+   "title": "On the road",
+   "sections": [
+    {
+     "id": "blowout",
+     "title": "A tire blows while you are driving",
+     "blocks": [
+      {
+       "kind": "steps",
+       "items": [
+        "<b>Do not brake hard.</b>",
+        "Hold the wheel firmly and keep going straight.",
+        "Let speed fall on its own.",
+        "Once slow, brake gently and pull well off the road."
+       ]
+      },
+      {
+       "kind": "callout",
+       "html": "<b>Towing:</b> the same rule. If the trailer starts to sway, use the trailer brake lever on the controller."
+      },
+      {
+       "kind": "src",
+       "label": "Michelin, tire blowout",
+       "url": "https://www.michelinman.com/auto/auto-tips-and-advice/car-emergencies/tire-blowout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "before-delivery",
+   "title": "Before you take delivery",
+   "sections": [
+    {
+     "id": "delivery",
+     "title": "The delivery inspection: test it before you sign",
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "<b>Problems are easiest to get fixed before you sign.</b> Allow several hours, bring a flashlight and outlet tester, and film the walkthrough. A paid independent inspector is worth considering."
+      },
+      {
+       "kind": "list",
+       "items": [
+        "<b>Outside:</b> roof sealant, sidewalls for bubbles, windows, doors, tires and their date codes.",
+        "<b>Power:</b> on shore power, test every outlet, light, fan, slide and jack.",
+        "<b>Water:</b> fill, run the pump and every tap, flush, and look under sinks for drips.",
+        "<b>Propane:</b> ask to see the leak test, then light the furnace, stove, water heater and fridge.",
+        "<b>Cooling:</b> run the air conditioner and fridge.",
+        "<b>Papers:</b> manuals, warranties and the weight labels."
+       ]
+      },
+      {
+       "kind": "callout",
+       "html": "<b>Faults found?</b> Get them fixed first, or get the list in writing."
+      },
+      {
+       "kind": "src",
+       "label": "Keystone, delivery walkthrough guide",
+       "url": "https://www.keystonerv.com/keystone-life/a-comprehensive-pre-delivery-walkthrough-guide-for-your-new-rv"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gear",
+   "title": "Gear to carry",
+   "sections": [
+    {
+     "id": "gear-list",
+     "title": "What to have before the first trip",
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "<b>Before you plug in or fill up</b>"
+      },
+      {
+       "kind": "list",
+       "items": [
+        "EMS surge protector matched to 30 or 50 amp",
+        "Water pressure regulator",
+        "Drinking-water hose"
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "<b>Before you dump</b>"
+      },
+      {
+       "kind": "list",
+       "items": [
+        "Sewer hose, clear elbow, gloves",
+        "A separate flush hose"
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "<b>Before you drive or park</b>"
+      },
+      {
+       "kind": "list",
+       "items": [
+        "Wheel chocks and leveling blocks",
+        "Tire pressure gauge",
+        "Fire extinguishers and working alarms"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "costs",
+   "title": "Costs and paperwork",
+   "sections": [
+    {
+     "id": "q-insurance-cost",
+     "title": "How much does RV insurance cost?",
+     "open": false,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "Insurance is priced on the RV rather than on the market: the class and what it is worth, whether it is towed or driven, whether you use it full time or occasionally, the state you keep it in and the deductible you choose. A motorhome carries its own liability, while a trailer's usually sits with the tow vehicle, and that is part of why the two cost different amounts. An independent agent will quote several carriers at once, and your state insurance department publishes consumer guidance."
+      }
+     ]
+    },
+    {
+     "id": "q-registration-cost",
+     "title": "What does it cost to register and title an RV?",
+     "open": false,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "It is set state by state, and it is usually the smallest of the numbers an RV costs you in a year. Your state's motor vehicle agency publishes its own fee schedule, and that schedule is the only thing that will give you your own figure: expect a title fee and a registration fee, and in some states a one-off initial registration charge on top of them."
+      }
+     ]
+    },
+    {
+     "id": "q-driver-license",
+     "title": "Do I need a special license to drive or tow an RV?",
+     "open": false,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "Usually not. An ordinary license covers most RVs. The RV Industry Association lists the states that require a non-commercial Class A or Class B license, or an endorsement, above roughly 26,000 lb gross vehicle weight, and the ones that set lower thresholds for towing, so the answer depends on the weight of what you are buying and the state you live in. Federal rules let a state require a commercial license for recreational vehicles, but do not impose one for non-business use. Check your own state's requirement before you buy something heavy, rather than after. See <a href=\"#driving-motorhome\">driving a motorhome</a>."
+      }
+     ]
+    },
+    {
+     "id": "q-storage-cost",
+     "title": "How much does it cost to store an RV?",
+     "open": false,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "Storage is priced per facility, per metro and per space: an open lot, a covered bay, an enclosed unit, or a climate-controlled one, in that order of cost. The rate depends on the local market and on how much protection you want, so ring two or three facilities near you and ask for the open-lot rate. See <a href=\"#storage\">storing an RV</a>."
+      }
+     ]
+    },
+    {
+     "id": "q-propane-cost",
+     "title": "How much does it cost to fill the propane tank?",
+     "open": false,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "Propane at a refill station is sold by the gallon, so the price is local and moves with the market. What is fixed is the size of the tank: a 20 lb cylinder holds a little under five gallons (published figures put it at 4.6 to 4.7), and a 30 lb cylinder, the common RV size, about 7.1. Those are the numbers that turn a price per gallon into a cost to fill. See <a href=\"#propane-system\">propane</a>."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

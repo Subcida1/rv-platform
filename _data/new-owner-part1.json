@@ -91,18 +91,14 @@
        "html": "<b>Power.</b> The RV end of the cord goes in first and comes out last, so the live end is always the one in your hand. Between the pedestal and the cord there is one more device, and it is yours: a surge protector or EMS goes into the pedestal outlet first, and the RV's cord goes into it."
       },
       {
-       "kind": "list",
+       "kind": "steps",
        "items": [
-        "Switch off the air conditioner, the water heater and other heavy loads, and switch off the RV's main breaker.",
-        "Turn the pedestal breaker off.",
-        "Inspect the pedestal outlet, and do not use one that is scorched, cracked or loose. Report it.",
-        "Plug your surge protector or EMS into the pedestal outlet, then turn the pedestal breaker on.",
-        "Let the EMS run its check and show a pass before the RV is connected to anything. If it does not pass, do not connect.",
+        "Switch off the heavy loads and the RV's main breaker.",
+        "Turn the pedestal breaker off and look at the outlet. Scorched, cracked or loose: report it and do not use it.",
+        "Plug in your EMS (a protector that tests the power), turn the breaker on and wait for a pass.",
         "<b>Turn the pedestal breaker off again.</b> Never plug the cord into a live outlet.",
-        "Connect the RV end of the shore cord to the RV first.",
-        "Plug the other end into the EMS, not into the pedestal.",
-        "Turn the pedestal breaker on, then the RV's main breaker, and bring appliances on one at a time.",
-        "Running off a generator instead of a pedestal: start the generator first and check the breaker on the generator itself, then switch the RV over to it."
+        "Connect the cord to the RV, then to the EMS.",
+        "Turn the pedestal breaker on, then the RV's main breaker. Add appliances one at a time."
        ]
       },
       {
@@ -249,13 +245,8 @@
        "html": "When something stops working, check it in a fixed order: name the failed load, identify whether it needs AC, DC or both, confirm the source, check the protection, and inspect the wiring and the device last."
       },
       {
-       "kind": "p",
-       "html": "<b>Battery sizing is the one electrical question with no published universal answer.</b> The amp-hour capacity an RV needs depends on its loads and how it is used, and no manufacturer gives a formula. The sizing calculators that circulate are practitioner tools rather than specifications, so they can guide a choice but cannot settle one."
-      },
-      {
        "kind": "callout",
-       "html": "<b>More than one source can be live at once.</b> An RV may be energized by shore power, an inverter and the batteries at the same time, so every source has to be found before any wiring is touched. Shore power and the generator are the exception: those two are never run together. <b>De-energize before you open anything, and do not trust a switch.</b> A correct shutdown works through every source: turn the pedestal breaker off before the cord comes out, unplug the shore cord, shut the generator down, disconnect the negative battery cable, and then deal with the inverter. The inverter is the one that matters most, because it is the source that stays live after everything else is off: it turns battery power back into 120 volts, and it can keep selected outlets energized with no shore power and no generator running. Switching it off at the unit is not enough. Xantrex warns that <b>\"Turning off controls will not reduce this risk\"</b> and that the switch on an inverter/charger does not turn off the charger section. Disconnect the inverter's AC and DC inputs, which is what Xantrex calls for, and allow the several minutes its manual may ask for before the capacitors are safe to touch. Before working on anything, confirm the circuit is dead with a meter rather than by looking at a switch position, because an inverter usually feeds only the outlets that were wired to it, and you cannot guess which outlets those are. To work out what any one appliance draws on either system, the <a href=\"tools/watts-to-amps\">watts to amps calculator</a> does the arithmetic.",
-       "flag": "injury"
+       "html": "<b>Danger:</b> unplugging does not make an RV dead. An inverter can keep outlets live from the battery. Leave wiring work to a technician."
       }
      ]
     },
@@ -354,12 +345,7 @@
       },
       {
        "kind": "callout",
-       "html": "<b>One hazard no consumer device detects.</b> A reverse polarity bootleg ground is not discoverable by a standard meter test, a three-light outlet tester, or the most expensive EMS units on the market. Whether current protection units have closed that gap is not established.",
-       "flag": "injury"
-      },
-      {
-       "kind": "callout",
-       "html": "<b>Where the numbers get soft: the 80 percent rule.</b> The usual guidance is to keep a continuous draw under 80 percent of the breaker, which on a 30-amp circuit means about 24 amps. That is the electrical code's own continuous-load rule, which limits a continuous draw to 80 percent of the breaker, applied here to a 30-amp service."
+       "html": "<b>The 80% rule:</b> keep a steady load under 80% of the breaker, about 24 amps on 30-amp service."
       }
      ]
     },
@@ -381,7 +367,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>The pressure regulator is not optional.</b> When connected to any pressurized water source, such as a city-water connection at a campground, using a water pressure regulator is essential. RV manufacturers generally recommend that the pressure supplied to an RV not exceed 60 psi, with a comfortable recommended pressure of around 40 to 50 psi, and the regulator itself is usually designed to hold pressure between 40 and 50 psi. Always use a pressure regulator when connecting to city water, especially when traveling or camping, because the pressure at some campgrounds can be significantly higher than recommended. Standard RV plumbing is designed to operate between 40 and 60 PSI, so a regulator is an absolute must-carry."
+       "html": "<b>Always use a water pressure regulator on city water.</b> Aim for 40 to 50 psi and never go above 60. Fit it at the spigot, so it protects the hose too."
       },
       {
        "kind": "list",
@@ -548,7 +534,7 @@
       },
       {
        "kind": "callout",
-       "html": "Where sources conflict: level first or slide first. Winnebago's manual for a motorhome says to level the RV and then extend the slide. Lippert's hydraulic slide-out manual says the leveling or stabilizing system should be actuated first, <b>\"to ensure unit will not move during operation of slide-out system.\"</b> Other makers have reportedly reversed their own published order between model years. There is no universal rule, so the only defensible instruction is to follow the manual for your own make and model."
+       "html": "<b>Level first or slide first?</b> Makers differ. Follow the manual for your RV."
       },
       {
        "kind": "p",
@@ -591,24 +577,18 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "The television is the easy part. Most RV televisions are a 120-volt load, so they work on shore power or a generator, and over-the-air reception comes from an amplified antenna on the roof. The harder part is connectivity, and this is the area with the most marketing and the least honesty, so the useful material is the material that argues against buying something."
+       "html": "<b>TV:</b> most run on 120 volts, so they need shore power or a generator."
       },
       {
        "kind": "p",
-       "html": "A cellular booster does one thing: it amplifies a signal that already exists. It cannot create one. Boosters are often promoted online as a game changer that every RV and boat should have onboard, but in many situations they make no difference to your internet performance, and they can slow data down. The technical reason is that a booster uses a single exterior antenna: it cannot take advantage of MIMO, because it can only work with a single signal at a time. It is the equivalent of plugging one of your ears: you can still hear, but not as well."
+       "html": "<b>Internet:</b> first work out which problem you have."
       },
       {
        "kind": "list",
        "items": [
-        "A booster helps with distance to the tower, with obstacles, and with a metal-bodied RV. It does not help when there is no signal, when the tower is congested, or when you are being throttled.",
-        "It boosts cellular frequencies only. It cannot help with getting a better Wi-Fi signal.",
-        "The bands a legal consumer booster may use are limited: the bands legally approved for mobile consumer boosters include Bands 2, 4, 5, 12, 13, and 25, but many cellular carriers use and depend on several bands that are not on this list. Some boosters sold online boost bands that are not permitted, and using them can result in a knock on your door by the FCC.",
-        "Placement does as much work as the device: exterior pickup, interior router location, and cable runs can make or break real-world Wi-Fi performance."
+        "<b>Weak cell signal:</b> a booster can amplify a weak signal. It cannot create one.",
+        "<b>Weak campground Wi-Fi:</b> a cell booster will not help. You need a Wi-Fi extender, or use cellular."
        ]
-      },
-      {
-       "kind": "callout",
-       "html": "The three tools people call a booster are not the same tool. RV WiFi booster is a broad, often imprecise term: depending on the product, it may mean a cellular signal booster, an RV WiFi extender, or a router that creates WiFi inside the RV from a cellular connection. These are different tools, and choosing the wrong one will not solve the connectivity problem you actually have. Start by deciding whether the problem is weak cellular or weak campground Wi-Fi, because the two need different gear. And distrust the headline numbers: marketing materials often cite up to 50 dB gain, or coverage of 5,000 square feet, or working with all carriers, but these are laboratory or ideal-case numbers."
       }
      ]
     }

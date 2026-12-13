@@ -7,7 +7,7 @@
   "items": [
    {
     "n": "1. Never plug into a pedestal you have not tested",
-    "html": "<b>Test the pedestal before your cord goes anywhere near it.</b> Use a ground monitor, or a surge protector with one built in. If it shows reverse polarity or an open ground, do not connect. Do not plug into a receptacle that shows outward signs of heat damage, either: report it rather than use it. A ground monitor is the cheapest thing you will ever buy for an RV, and it is the only thing standing between a bad pedestal and your converter. The <a href=\"guides/rv-outlets-not-working.html\">outlets and GFCI guide</a> covers what to do when the damage is already done."
+    "html": "<p><b>Test the pedestal before your cord goes near it.</b> Use an EMS: a protector that checks for bad wiring and bad voltage and blocks them. A plain surge protector does not. If it reports a fault, or the outlet looks scorched, do not connect. Report it and ask for another site.</p>"
    },
    {
     "n": "2. Never run the generator while you are plugged in",
@@ -23,7 +23,7 @@
    },
    {
     "n": "5. Fit a water pressure regulator before you hook up",
-    "html": "<b>Campground water pressure varies, and some of it is high enough to split a line.</b> A regulator screws onto the tap end of your drinking-water hose and holds the pressure down. It costs very little and it is the difference between a quiet weekend and finding water running out from under the cabinets. If the park runs above about 60 psi you want one, and you cannot tell by looking at the tap."
+    "html": "<p><b>Use a water pressure regulator on every city water hookup.</b> Park pressure can be high enough to split a line, and you cannot tell by looking at the tap. Aim for 40 to 50 psi.</p>"
    },
    {
     "n": "6. Never leave the RV while filling the fresh water tank",

@@ -120,38 +120,11 @@
       },
       {
        "kind": "p",
-       "html": "So the practical window is from two thirds of a tank upwards, plus a wet start. The exact number is a habit, not a specification."
+       "html": "<b>The pyramid:</b> if the valve is left open, liquid runs out and solids pile up and harden under the toilet. Closed valve, plenty of water, no pyramid."
       },
       {
        "kind": "callout",
-       "html": "There is no standard gallon figure for the black-tank pre-charge. Published figures are depths or descriptions: at least one inch of solution under the toilet, or enough water to cover the bottom of the tank so waste residue cannot harden. Wait until the tank is at least two thirds full before dumping it. Keep an inch of water in the bowl to stop tank odor entering the living space.<br><br>The widely repeated figure of five gallons is a starting rule, not a specification. A common method is to run the flush until it clears, close the black tank dump valve, then add at least five gallons of fresh water back into the tank. Some treatments are marketed at three to five gallons, and owners report anything from about five to ten gallons. The right number depends on the size of the tank."
-      }
-     ]
-    },
-    {
-     "id": "black-tank-pyramid",
-     "title": "The RV poop pyramid: how it forms and how to avoid it",
-     "open": false,
-     "blocks": [
-      {
-       "kind": "p",
-       "html": "The pyramid is a cone of solids and paper that builds up under the toilet drop and hardens. It forms because liquid leaves the tank while solids stay. Each flush adds a little more solid on top, and the pile grows."
-      },
-      {
-       "kind": "p",
-       "html": "The usual cause is leaving the black valve open at a full-hookup site. With the valve open, liquid drains away continuously. The solids have nothing to float in, so they settle and dry. Keep the gate valve shut and the swirling liquid carries the solids out."
-      },
-      {
-       "kind": "p",
-       "html": "Keep the valve closed and dump when the tank is at least two thirds full, because a low-volume dump will not flush solids."
-      },
-      {
-       "kind": "p",
-       "html": "A leaky gate valve causes the same result more slowly: waste water leaks out and leaves solids behind to build up and solidify on the floor of the tank, which can block the tank outlet."
-      },
-      {
-       "kind": "callout",
-       "html": "The single habit that prevents a pyramid is keeping the black valve shut. A tank that always holds liquid cannot stack solids, because waste that lands in water spreads out instead of stacking on dry plastic."
+       "html": "<b>Start wet:</b> after dumping, put at least an inch of water back under the toilet. Five gallons is a good rule of thumb."
       }
      ]
     },
@@ -190,7 +163,7 @@
       },
       {
        "kind": "callout",
-       "html": "Whether enzyme and bacterial treatments help or hurt is disputed. Some recommend them; others argue digesters turn the tank into a septic tank and create the sludge that fouls sensors. The question is not settled. What is settled is that water, a closed valve, and correct dumping matter more than any bottle.<br><br>Whether coffee grounds, cooking grease, or septic-treatment packets are formally banned by manufacturers is not established. The rule language is general, covering only normal drain water, body waste, and biodegradable products."
+       "html": "<b>Treatments are optional.</b> Water, a closed valve and a full dump matter more than any bottle."
       }
      ]
     },
@@ -291,11 +264,29 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "Filling the fresh tank may have no automatic shut-off. Watch the monitor panel while filling. Excess water vents from an overflow in the vent pipe onto the ground when the tank is full, which prevents the tank from rupturing if it is overfilled. An overfilled fresh tank runs onto the ground through the vent rather than bursting. It will not flood the inside on its own, but you should not walk away from a fill. Some high-end RVs have auto-fill, so check your own manual."
+       "html": "<b>Never walk away from a filling tank.</b> Stop when the monitor panel reads full. A full tank drains from its overflow, so never cap or block that tube."
       },
       {
        "kind": "p",
-       "html": "Sanitizing means putting a measured dose of chlorine into the fresh system, letting it sit, then flushing. The target is 50 parts per million. Mix a quarter cup of plain unscented household bleach (5% to 6% sodium hypochlorite) into a gallon of water for every 15 gallons of tank capacity. Stronger bleach needs less, so read the percentage on the jug. Pour it in, fill the tank, and run every tap until you smell chlorine. Let it stand for at least four hours, then drain and flush. To remove the chlorine taste, use a solution of one quart of vinegar to five gallons of water. Tiffin warns: <b>\"Concentrations greater than 50 ppm might damage the water lines and/or the tank.\"</b>"
+       "html": "<b>Sanitize once a year and after storage.</b>"
+      },
+      {
+       "kind": "steps",
+       "items": [
+        "Take out the water filter.",
+        "For every 15 gallons of tank, mix <b>1/4 cup</b> of plain 5% to 6% household bleach into a gallon of water. A stronger jug needs less.",
+        "Pour it in, fill the tank, and run every tap, hot and cold, until you smell bleach.",
+        "Wait at least four hours. Drain, then flush until the smell is gone."
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "That makes about 50 parts per million. More than that can damage the lines and tank."
+      },
+      {
+       "kind": "src",
+       "label": "National RV Training Academy, sanitizing with bleach",
+       "url": "https://nrvta.com/is-using-bleach-water-safe-to-sanitize-your-rv-water-system-lets-set-the-record-straight/"
       },
       {
        "kind": "p",
@@ -315,15 +306,7 @@
       },
       {
        "kind": "p",
-       "html": "City water arrives at whatever pressure the park supplies, and that varies. Use a water pressure regulator on city water; 50 psi is a safe target (Tiffin's manual puts the point where it becomes necessary at 60 psi). A regulator screws onto the supply and holds the pressure down."
-      },
-      {
-       "kind": "p",
-       "html": "Plumbing systems are usually tested to about 100 to 125 psi, but the RV Technician Library puts the safe working cap at 60 to 65 psi and notes that a warranty can depend on staying at 40 to 50 psi. Follow your own manual's limit. Park pressure varies for real reasons: wells, booster pumps, elevation, and demand change through the day. Owners report anything from the mid-30s to 60 psi and higher, which is why a regulator is worth carrying."
-      },
-      {
-       "kind": "callout",
-       "html": "Fit the regulator at the spigot or pedestal end rather than at the RV inlet, so the hose is protected too."
+       "html": "<b>Always use a water pressure regulator on city water.</b> Aim for 40 to 50 psi and never go above 60. Fit it at the spigot, so it protects the hose too."
       },
       {
        "kind": "p",
@@ -440,16 +423,8 @@
       },
       {
        "kind": "callout",
-       "html": "Half-jobs that still freeze:",
+       "html": "Half-jobs that still freeze:<ul><li><b>Blow-out without antifreeze in the P-traps.</b> Compressed air flows through pipes but does not lift standing water out of a trap. Skipping this is a common cause of freeze damage in supposedly winterized RVs. Even blow-out advocates add antifreeze to the traps, because blowing out the supply lines removes most of the water but antifreeze still protects the P-traps and toilet.</li><li><b>Bypassing the water heater without draining it.</b> Bypass keeps antifreeze out, but water left inside still freezes and can crack the tank. Bypassing the water heater without draining it first is a common mistake. Draining the water heater during winterizing is a must.</li><li><b>Forgetting the exposed fixtures.</b> The outside shower, outdoor kitchen, black-tank flush line, city-water check valve, and washer or ice-maker lines each hold water that can freeze.</li></ul>",
        "flag": "damage"
-      },
-      {
-       "kind": "list",
-       "items": [
-        "<b>Blow-out without antifreeze in the P-traps.</b> Compressed air flows through pipes but does not lift standing water out of a trap. Skipping this is a common cause of freeze damage in supposedly winterized RVs. Even blow-out advocates add antifreeze to the traps, because blowing out the supply lines removes most of the water but antifreeze still protects the P-traps and toilet.",
-        "<b>Bypassing the water heater without draining it.</b> Bypass keeps antifreeze out, but water left inside still freezes and can crack the tank. Bypassing the water heater without draining it first is a common mistake. Draining the water heater during winterizing is a must.",
-        "<b>Forgetting the exposed fixtures.</b> The outside shower, outdoor kitchen, black-tank flush line, city-water check valve, and washer or ice-maker lines each hold water that can freeze."
-       ]
       }
      ]
     },
@@ -460,23 +435,16 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "Four-season is a marketing term. No standards body defines or tests it. The fire and life safety standard for RVs, NFPA 1192, does not define four-season or all-season. Its scope is fire and life safety criteria for recreational vehicles, and its purpose is to provide protection from loss of life from fire and explosion. Its chapters cover administration, referenced publications, definitions, general requirements, fuel systems, fire and life safety, plumbing, and vehicular requirements. There is no climate, insulation, or season chapter."
+       "html": "<b>\"Four-season\" is a sales label. No industry standard defines it.</b> Ask what the RV actually has:"
       },
       {
-       "kind": "p",
-       "html": "The industry association RVIA does not define it either. A certification run by the parts maker Truma claims to add credibility to a four-season label, but it is Truma's own single test, using a cold chamber at minus 15 degrees Celsius and measuring how long the RV takes to warm to 20 degrees, and it is not a general industry standard. ANSI defines no four-season standard either; its RV-related standards cover park model RVs, low-voltage systems, and exterior ladders."
-      },
-      {
-       "kind": "p",
-       "html": "Manufacturers rarely test RVs in freezing conditions, and a four-season sticker on an RV may not mean much. There is no RV industry standard that sets apart extreme-weather RVs from competitors; how a manufacturer defines four-season is entirely up to the company."
-      },
-      {
-       "kind": "p",
-       "html": "Manufacturers use their own names for their own feature bundles: terms such as four-season, Arctic Protection, Climate Shield, and Polar Package. Four-season capability is not just about staying warm; these RVs should also handle the extremes of a mid-summer heatwave. Not many manufacturers will confidently stand behind a single R-value for their entire RV. Because there is no test, read features, not labels. A useful tell is whether the maker itself claims four-season or something weaker. One maker, Lance, describes its package as being for the shoulder seasons, which is not a deep-winter claim."
-      },
-      {
-       "kind": "callout",
-       "html": "There is no published pass or fail test a buyer can cite. If a seller says an RV is four-season, the question to ask is what the features are: an enclosed and heated underbelly, ducted furnace heat to the tanks, dual-pane windows, and insulation values for the roof, floor, and walls. A label is not a measurement."
+       "kind": "list",
+       "items": [
+        "An enclosed, heated underbelly",
+        "Furnace ducts to the tanks",
+        "Dual-pane windows",
+        "Insulation values for roof, floor and walls"
+       ]
       }
      ]
     },
