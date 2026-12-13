@@ -807,6 +807,7 @@ def render_new_owner(data):
         # heading in _data/new-owner-sections.html feeds the body, so the two have to say the
         # same thing. Ty's rule for a title with a colon: "Title Here : Descriptive words are
         # here too."
+        ("safety", "Fire and gas safety: what to check before your first night"),
         ("troubleshooting", "RV troubleshooting: What to check when something stops working"),
         ("system-order", "Which RV system to learn first, and why"),
         ("systems-connect", "How the 12-volt and 120-volt systems connect"),
