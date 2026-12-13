@@ -95,7 +95,6 @@
         "Mounting or demounting a tire, and any puncture repair. Michelin's own guide puts it as <b>\"A qualified tire technician should demount the tire to conduct a thorough tire and wheel inspection before returning them to service.\"</b> A puncture is repaired from the inside for the same reason: <b>\"A tire must be repaired from the inside so that a careful inspection can be made to the inner liner.\"</b>",
         "Wheel alignment, wheel bearings and brake service.",
         "The propane pressure test.",
-        "Winterizing the water system if the RV will see freezing temperatures.",
         "Any water leak that is hidden inside a wall or close to wiring."
        ]
       },
@@ -152,41 +151,41 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "Rubber ages whether or not the tread wears. That is why tire makers give an age, not just a tread depth, and why the tread can look new on a tire that should be replaced."
+       "html": "<b>Replace tires by age, even if the tread looks new: at 6 to 10 years, depending on the maker.</b>"
       },
       {
-       "kind": "p",
-       "html": "The sources do not agree on the number. Each maker publishes its own figure, and the range is wide."
+       "kind": "table",
+       "head": [
+        "Maker",
+        "Its limit"
+       ],
+       "rows": [
+        [
+         "Goodyear",
+         "Replace at 6 years"
+        ],
+        [
+         "Michelin",
+         "Inspect from 5, replace at 10"
+        ],
+        [
+         "Hankook",
+         "Replace at 10"
+        ]
+       ]
       },
       {
        "kind": "list",
        "items": [
-        "<b>Goodyear says 6 years.</b> <b>\"Goodyear recommends that any tire in service (meaning inflated and mounted on a rim of your vehicle, including your spare tire regardless of whether that tire is in contact with the roadway) 6 years or more be replaced even if such tire appears serviceable and even if it has not reached the legal treadwear limit.\"</b> Goodyear also says a tire's replacement period should not exceed 6 years.",
-        "<b>Michelin says inspect from 5 years and replace at 10.</b> <b>\"Tires that have been in use for 5 years or more should continue to be inspected by a specialist at least annually.\"</b> and <b>\"any tires in service 10 years or more from the date of manufacture, including spare tires, be replaced with new tires as a simple precaution even if such tires appear serviceable and even if they have not reached the legal wear limit.\"</b>",
-        "<b>Hankook, in its trailer tire guide, gives 10 years.</b> <b>\"It is recommended that tires in service 10 years or more from the date of manufacture must be replaced even if it was never used.\"</b>",
-        "<b>NHTSA reports the range, not one number.</b> Winnebago repeats it: <b>\"Some vehicle and tire manufacturers recommend replacing tires that are six to ten years old, regardless of treadwear.\"</b> The range is attributed to the manufacturers, not set as a federal rule.",
-        "<b>The tire makers' trade body says no single service life exists.</b> The USTMA states: <b>\"USTMA is not aware of scientific or technical data that establishes or identifies a specific minimum or maximum service life for passenger and light truck tires.\"</b>"
+        "<b>Read the age:</b> the last four digits of the DOT code. 0923 is the 9th week of 2023. It may be on the inner sidewall.",
+        "<b>Check every tire and the spare.</b> From year 5, have them inspected yearly.",
+        "<b>Replace sooner</b> for bulges, deep cracks or tread at 2/32 inch.",
+        "<b>Never buy used tires.</b>"
        ]
       },
       {
        "kind": "p",
-       "html": "<b>The popular 5-7-10 rule is not published by RVIA or NHTSA.</b> A common rule of thumb on the internet says to inspect at 5 years, replace at 7 and never go past 10, and attributes it to a consensus of NHTSA, RVIA and the Tire Industry Association. RVIA publishes construction and inspection standards, not a consumer tire age rule, and NHTSA has never issued one. NHTSA's own research explains that it chose not to add an aging requirement to its tire standard: <b>\"At this time, the agency does not believe it is necessary for motor vehicle safety to add a tire aging requirement to its light vehicle tire standard due to the following reasons:\"</b> Treat the 7 year figure in particular as unverified."
-      },
-      {
-       "kind": "callout",
-       "html": "<b>What to do with the disagreement.</b> Read the DOT date code on each tire. Replace any tire that reaches your tire maker's own number. Have the tires inspected by a specialist every year from year 5. Do not use tread depth alone as the test, and do not leave the spare out of the count."
-      },
-      {
-       "kind": "p",
-       "html": "Age matters because of what happens inside the tire. An underinflated or overloaded tire builds up more heat that can go beyond the endurance limits of the rubber and radial cords, which can cause sudden tire failure. The visible version, cracking in the sidewall from ozone and sunlight, is a separate age mechanism. Shallow cracking is normal. Cracking deeper than about 2/32 inch means the tire should be replaced. The dangerous part is that internal damage can be invisible: the cords and the rubber can degrade while the outside looks fine."
-      },
-      {
-       "kind": "p",
-       "html": "Tread still matters, and the legal minimum is low. Remove a tire from service when the tread wears down to 2/32 of an inch. Federal regulations also require removing tires on the front axle of vehicles with a GVWR over 10,000 pounds when worn to 4/32 inch tread depth."
-      },
-      {
-       "kind": "p",
-       "html": "Used tires are not a shortcut. Never buy or install a used tire of any age on your RV, because its service, maintenance and storage history is largely unknown. The arithmetic is easy to get wrong by hand, so the <a href=\"tools/tire-date-code\">tire date decoder</a> takes the four digits and gives you the week and the year."
+       "html": "<a href=\"tools/tire-date-code\">Decode your tire date</a>"
       }
      ]
     },
@@ -370,7 +369,7 @@
       },
       {
        "kind": "p",
-       "html": "Not every RV can delaminate. Units built with corrugated aluminum siding over a framed wall, sometimes called hung wall construction, do not use laminated fiberglass panels. If your RV has that kind of siding, this particular failure mode does not apply. To see what a given depth of snow is actually putting on the roof, the <a href=\"tools/snow-load\">snow load calculator</a> does the arithmetic."
+       "html": "Not every RV can delaminate. Units built with corrugated aluminum siding over a framed wall, sometimes called hung wall construction, do not use laminated fiberglass panels. If your RV has that kind of siding, this particular failure mode does not apply."
       }
      ]
     },
@@ -427,6 +426,42 @@
    "title": "Part 6: Driving and towing",
    "summary": "Driving a motorhome, towing a travel trailer, fifth wheel specifics, backing up and pop-up campers.",
    "sections": [
+    {
+     "id": "weights",
+     "title": "How much can your RV carry?",
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "<b>Overloading wrecks tires, brakes and frames.</b> Check the real number before you pack."
+      },
+      {
+       "kind": "list",
+       "items": [
+        "<b>GVWR:</b> the most the RV may ever weigh, loaded.",
+        "<b>GAWR:</b> the most one axle may carry.",
+        "<b>Cargo label:</b> what you may add. Motorhomes list \"occupant and cargo carrying capacity\"; trailers list \"cargo carrying capacity\"."
+       ]
+      },
+      {
+       "kind": "steps",
+       "items": [
+        "Find the yellow label inside the front-most door on the passenger side.",
+        "Load for a real trip. Water weighs about 8.3 lb a gallon.",
+        "Weigh on a truck scale, each axle.",
+        "Compare with GVWR and each GAWR. If over, take weight out."
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "<a href=\"tools/weight-calculator\">Work out your towing weights</a>"
+      },
+      {
+       "kind": "src",
+       "label": "Federal cargo capacity label rule, 49 CFR 571.120",
+       "url": "https://www.law.cornell.edu/cfr/text/49/571.120"
+      }
+     ]
+    },
     {
      "id": "driving-motorhome",
      "title": "How to drive a motorhome",
@@ -562,7 +597,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Hitch height and clearance.</b> The hitch and pin box are set so the trailer rides about level. Allow approximately 6 inches of clearance between the top of the pickup walls and the underside of the front of the trailer, for pitch and roll of the trailer. For hitch placement, the distance from the back of the truck cab to the center of the rear axle should be approximately 4 inches greater than one-half the trailer width."
+       "html": "<b>Hitch height:</b> set it so the trailer rides level, with about 6 inches between the bed walls and the trailer."
       },
       {
        "kind": "p",
@@ -598,45 +633,6 @@
       {
        "kind": "p",
        "html": "<b>Where to go next.</b> The <a href=\"guides/rv-towing-trailer.html\">towing guide</a> treats hitching, sway and reversing as one job, and the <a href=\"guides/rv-pre-trip-walkaround.html\">pre-trip walkaround</a> is the checklist for the moment before you pull out."
-      }
-     ]
-    },
-    {
-     "id": "pop-ups",
-     "title": "Pop-up campers and hybrids: setup and care",
-     "open": false,
-     "blocks": [
-      {
-       "kind": "p",
-       "html": "A pop-up camper is a box with a lifting roof and folding beds. Setup runs in a fixed order, and the order protects the mechanism: level first, then lift, then stabilize. Leveling happens before anything is raised, because a tilted camper loads the lift arms unevenly. Stabilizers go down after the roof is up, and they only steady the camper, they do not lift it."
-      },
-      {
-       "kind": "p",
-       "html": "The roof is raised with a crank or a power lift. Never raise or lower the roof if there is anything on top of it: the system was not designed to raise or hold any additional weight. When cranking by hand, make sure the crank is pushed forward into the spur gear. If the crank gears become free, the roof will fall. Never raise or lower the roof with the stabilizers down, and never go inside before the stabilizers are down. Model manuals vary, so check yours."
-      },
-      {
-       "kind": "p",
-       "html": "<b>Canvas care.</b> The cardinal rule is that a pop-up must never be closed wet. Make sure the canvas is dry before packing down: a wet or damp canvas will develop mildew and mold very quickly and damage the canvas permanently. If you have to close up in the rain, open it again and dry it out as soon as you can."
-      },
-      {
-       "kind": "p",
-       "html": "Cleaning the canvas is where the advice conflicts, so follow the canvas maker's own manual. One tent maker forbids all cleaners: the tent can be cleaned only with fresh water and a damp cloth, and detergents or chemical cleaners must never be used. Other sources forbid bleach specifically: household bleach degrades canvas fibers and causes permanent discoloration. A dish soap, bleach and water mix is also recommended in some places, which directly contradicts the canvas makers, so follow the manual for your specific canvas. New canvas can seep at the seams the first few times it is wetted. AIR OPUS sews its tent with a thread that expands as it gets wet, so a little seep early on is normal and it stops. Drying can take three to five hours in strong sun and six to eight hours on a cloudy day."
-      },
-      {
-       "kind": "p",
-       "html": "<b>The lift system.</b> The roof rides on telescoping posts and cables routed over pulleys. Clean and recoat the lifter posts externally with a rust prohibitive, non-drying lubricant. Annually grease the zerks on the front, bottom and top of the master tube. Lubricate the springs annually by raising the roof and oiling each segment of the post, and immediately remove any excess oil on the external portion of the post to avoid tent damage."
-      },
-      {
-       "kind": "p",
-       "html": "The system's weak point is the pulleys and cables. The pulley separator package is the first routing point of all four individual lift arm main cables, and it is the most crucial pivot point, carrying the most strain when the top assembly is raised. A typical system has 24 steel bearing pulleys. A binding roof when raising or lowering usually points to a camper that is not level, worn bushings, seized or broken pulleys, a bent lift arm or twisted cables. After any lift system part is replaced, raise and lower the unit 4 or 5 times to make sure it is operating properly."
-      },
-      {
-       "kind": "callout",
-       "html": "<b>Tank capacity is the honest gap.</b> Pop-ups are built lightly enough that some are exempt from trailer brake rules by weight, and small towables typically carry a cassette toilet or a porta-potty instead of a true black tank. No manufacturer owner's manual for a soft-sided tent trailer states its fresh, gray and black tank sizes, so check that model's own manual. The practical effect is that pop-ups lean on campground bathhouses, dump stations and water spigots."
-      },
-      {
-       "kind": "p",
-       "html": "<b>Where to go next.</b> A pop-up is towed and stored like any other trailer, so the <a href=\"guides/rv-towing-trailer.html\">towing guide</a> and <a href=\"guides/trailer-brakes-required.html\">when trailer brakes are required</a> both apply. Its short season makes <a href=\"guides/winterize-plumbing.html\">winterizing</a> and <a href=\"guides/battery-winter-storage.html\">battery storage</a> the two jobs that decide whether it survives the off-season."
       }
      ]
     }

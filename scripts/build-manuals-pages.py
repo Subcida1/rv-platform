@@ -730,6 +730,11 @@ def render_new_owner_blocks(blocks):
         k = b.get("kind")
         if k == "p":
             out.append("<p>%s</p>" % b["html"])
+        elif k == "steps":
+            out.append("<ol>%s</ol>" % "".join("<li>%s</li>" % i for i in b["items"]))
+        elif k == "src":
+            out.append('<p class="g-src">Source: <a href="%s" rel="nofollow noopener">%s</a></p>'
+                       % (b["url"], b["label"]))
         elif k == "list":
             out.append("<ul>%s</ul>" % "".join("<li>%s</li>" % i for i in b["items"]))
         elif k == "callout":
@@ -756,8 +761,10 @@ def render_new_owner_blocks(blocks):
                 out.append('<div class="callout">%s</div>' % b["html"])
         elif k == "table":
             head = "".join("<th>%s</th>" % h for h in b["head"])
-            rows = "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % c for c in r)
-                           for r in b["rows"])
+            # data-h carries the column name to the phone layout, where each row stacks as a card.
+            rows = "".join("<tr>%s</tr>" % "".join(
+                '<td data-h="%s">%s</td>' % (esc(re.sub(r"<[^>]+>", "", h)), c) for h, c in zip(b["head"], r))
+                for r in b["rows"])
             # A TABLE DECLARES ITS OWN COLUMN PROPORTIONS. Left to auto layout the browser sizes each
             # column to its content, which measured 78px for a "System" heading and 92px for "Who",
             # and gave the symptom table's "what to do" column the least room of the three even
@@ -777,95 +784,6 @@ def render_new_owner_blocks(blocks):
         else:
             raise SystemExit("FAIL  new-owner content: unknown block kind %r" % k)
     return "\n".join(out)
-
-
-def render_new_owner(data):
-    """The whole guide, plus the jump nav Ty asked for.
-
-    THE NAV IS GENERATED FROM THE SECTIONS, not written by hand, so it cannot drift from the page
-    it navigates. It is a plain list of anchors and it works with JavaScript off, because a guide
-    this size gets printed and read offline.
-
-    Sections render as <details> and the content file decides which start open: the site already
-    styles that element well and it needs no script, so the whole thing degrades to a page of
-    headings with everything visible if a browser does not honour it.
-    """
-    # THE NAV IS AT THE TOP AND IT IS THE EIGHT PARTS. Ty, 2026-10-08: "the navigation is on the left
-    # ... it's crunching the entire page and making it needlessly longer than it needs to be ...
-    # that part basically at the top of the page." It was a 250px sticky rail holding 53 links, which
-    # cost the prose its full width and its line length, and 53 links is a wall wherever it stands.
-    # The parts sit at the top as chips; the sections are one disclosure below them instead of always
-    # in the way, and every section is already a <details> in the body with its own anchor.
-    nav, sections, body = [], [], []
-    # START HERE IS A PART, AND IT WAS NOT ONE. These four sections live in
-    # _data/new-owner-sections.html rather than in the parts model, so they had no heading above
-    # them and no entry in this nav at all, which left the troubleshooting table, the page's front
-    # door for anyone arriving with a problem, unreachable from it. Ty, 2026-10-08: "give them a
-    # part of their own." The ids match the headings in that file.
-    START_HERE = [
-        # Capitalised after the colon, 2026-10-13: this string feeds the section nav AND the
-        # heading in _data/new-owner-sections.html feeds the body, so the two have to say the
-        # same thing. Ty's rule for a title with a colon: "Title Here : Descriptive words are
-        # here too."
-        ("safety", "Fire and gas safety: what to check before your first night"),
-        ("troubleshooting", "RV troubleshooting: What to check when something stops working"),
-        ("system-order", "Which RV system to learn first, and why"),
-        ("systems-connect", "How the 12-volt and 120-volt systems connect"),
-        ("find-your-manual", "Finding your RV owner's manual and your appliance manuals"),
-    ]
-    nav.append('<a class="no-nav-part" href="#start-here">Start here</a>')
-    sections.append('<li class="no-nav-grp">Start here</li>')
-    sections.extend('<li><a href="#%s">%s</a></li>' % (sid, title) for sid, title in START_HERE)
-    for part in data["parts"]:
-        nav.append('<a class="no-nav-part" href="#%s">%s</a>' % (part["id"], part["title"]))
-        sections.append('<li class="no-nav-grp">%s</li>' % part["title"])
-        sections.extend('<li><a href="#%s">%s</a></li>' % (sec["id"], sec["title"])
-                        for sec in part["sections"])
-        body.append('<h2 class="man-h2" id="%s">%s</h2>' % (part["id"], part["title"]))
-        if part.get("summary"):
-            body.append('<p class="man-lede">%s</p>' % part["summary"])
-        for sec in part["sections"]:
-            body.append('<details class="no-sec"%s><summary id="%s">%s</summary>%s</details>'
-                        % (" open" if sec.get("open") else "", sec["id"], sec["title"],
-                           render_new_owner_blocks(sec["blocks"])))
-    # THE SOURCES BLOCK, WITHOUT WHICH THE QUOTATIONS ARE UNVERIFIABLE.
-    # check-quotes.py reads the hrefs on a page and tests every quotation against all of them. Two
-    # of the three drafting agents independently reported that the content schema had nowhere to
-    # put a URL, which meant the guide would have been the one page on this site whose quotes the
-    # checker could not see -- the same defect the page had before the rewrite, relocated. Only
-    # fetch-confirmed sources are listed: a URL that merely appeared in a search result has not
-    # been read, and cannot verify anything.
-    src = ROOT / "_data" / "new-owner-sources.json"
-    sources_link = False
-    if src.exists():
-        items = json.loads(src.read_text(encoding="utf-8")).get("sources", [])
-        if items:
-            sources_link = True
-            body.append('<h2 class="man-h2" id="sources">Sources</h2>')
-            body.append('<p>The documents behind the figures and quotations in this guide.</p>')
-            # COLLAPSED. The list is long because a guide this size rests on a lot of
-            # documents, and a reader does not need 187 links in their face. It is still in the
-            # HTML, which is what matters: check-quotes.py reads the hrefs from the page, so
-            # hiding it behind a disclosure keeps it checkable without making it furniture.
-            body.append('<details class="no-src-wrap"><summary>%d documents</summary>'
-                        '<ul class="no-sources">%s</ul></details>'
-                        % (len(items), "".join(
-                            '<li><a href="%s" rel="nofollow noopener">%s</a></li>'
-                            % (i["url"], i["label"]) for i in items)))
-
-    # SOURCES IS NOT A PART, and as a ninth chip it wrapped onto a line of its own. Ty, 2026-10-08:
-    # "sources just adds an extra line and I feel like maybe we should just organize those buttons up
-    # top somehow better." It sits at the right of the disclosure row instead, which costs no line.
-    src_link = '<a class="no-nav-src" href="#sources">Sources</a>' if sources_link else ""
-    return ('<nav class="no-nav" aria-label="On this page"><p class="no-nav-h">On this page</p>'
-            '<div class="no-nav-parts">%s</div>'
-            '<div class="no-nav-foot">'
-            '<details class="no-nav-all"><summary>All %d sections</summary><ul>%s</ul></details>'
-            '%s</div></nav>'
-            % ("\n".join(nav),
-               sum(len(p["sections"]) for p in data["parts"]) + len(START_HERE),
-               "".join(sections), src_link),
-            "\n".join(body))
 
 
 def new_owner_sections():
@@ -908,102 +826,232 @@ def new_owner_content():
     return d
 
 
-def render_steps():
-    """The six first steps, with tick boxes, from _data/new-owner-steps.json.
+# THE GUIDE IS ONE CONTINUOUS PAGE OF CHAPTERS. An index at the top, a side rail on a wide screen,
+# every topic open and every heading a stable anchor. Everything is in the HTML; assets/js/
+# start-guide.js adds search, bookmarks and the "where am I" bar on top of it.
+GUIDE_URL = "manuals/start-here"
 
-    Every step is in the HTML, so search engines, printing and a reader with scripts off get all
-    of it. assets/js/start-steps.js shows one at first and adds the next on scroll.
-    """
-    steps = json.loads((ROOT / "_data" / "new-owner-steps.json").read_text(encoding="utf-8"))["steps"]
-    chips, cards = [], []
-    for n, st in enumerate(steps, 1):
-        chips.append('<a class="chip" href="manuals/start-here#step-%d">%d. %s</a>' % (n, n, st["title"]))
-        items = "".join(
-            '<li><label><input type="checkbox" data-tick="%d-%d"><span><b>%s</b> %s</span></label></li>'
-            % (n, i, label, detail) for i, (label, detail) in enumerate(st["items"], 1))
-        cards.append(
-            '<section class="step-card" id="step-%d">'
-            '<img src="assets/img/shelf/shelf-%s.jpg" alt="%s" width="900" height="675"%s>'
-            '<div class="step-in"><h3>%d. %s</h3><p>%s</p><ul>%s</ul>'
-            '<p><a href="manuals/start-here#%s">%s</a></p></div></section>'
-            % (n, st["img"], esc(st["alt"]), "" if n == 1 else ' loading="lazy"', n, st["title"],
-               st["lede"], items, st["more"], st["more_label"]))
-    return ('<div class="steps"><h2 class="man-h2" id="first-steps">Your first six steps</h2>'
-            '<nav class="step-nav" aria-label="First six steps">%s</nav>%s'
-            '<button type="button" class="chip step-more" hidden></button></div>'
-            % ("".join(chips), "".join(cards)))
+# (anchor, title, photograph). The anchors are the ids the guide has always used for these subjects,
+# so links made to the earlier layout still land.
+GUIDE_CHAPTERS = [
+    ("safety", "Stay safe", None),
+    ("troubleshooting", "Fix a problem", None),
+    ("mistakes", "13 costly mistakes", None),
+    ("before-delivery", "Before you take delivery", None),
+    ("first-days", "Your first days", ("guide-pine-campsite", "A travel trailer camped among tall pines")),
+    ("gear", "Gear to carry", None),
+    ("systems", "How your RV works", None),
+    ("water-and-waste", "Water, waste and tanks", None),
+    ("seasons", "Cold, heat and storage", ("guide-snow-fifth-wheel", "A fifth wheel and pickup in falling snow")),
+    ("maintenance", "Maintenance and wear", ("guide-trailer-tires", "The two axles and tires of a travel trailer")),
+    ("driving-and-towing", "Driving and towing", ("guide-highway-towing", "A car towing a silver travel trailer on a highway")),
+    ("costs", "Costs and paperwork", None),
+    ("questions", "Quick answers", None),
+    ("find-your-manual", "Manuals, terms and sources", None),
+]
+
+GUIDE_FIRST = [
+    ("Check your tire age", "tires-age"),
+    ("Test the pedestal before you plug in", "hookup-sequence"),
+    ("Know two ways out and test the alarms", "know-two-ways-out"),
+    ("Fill the water heater before you switch it on", r"water heater"),
+    ("Use a water pressure regulator", r"regulator"),
+    ("Know your height", r"height"),
+    ("Keep the black tank valve closed", r"black (tank )?valve"),
+]
+
+GUIDE_NOW = [
+    ("Just bought it", "Safety and checks", "safety"),
+    ("First trip soon", "Walk around the RV", "pre-trip-walkaround"),
+    ("At the campsite", "Hookup, in order", "hookup-sequence"),
+    ("Something is wrong", "Symptoms and causes", "troubleshooting"),
+    ("Cold is coming", "Winterize and store", "seasons"),
+    ("Buying gear", "What to carry", "gear"),
+]
+
+GUIDE_DEEPER = {
+    "safety": [("guides/rv-furnace-carbon-monoxide", "Furnace and carbon monoxide"),
+               ("guides/rv-propane-detector-beeping", "Propane detector beeping")],
+    "first-days": [("guides/rv-pre-trip-walkaround", "Pre-trip walkaround"),
+                   ("tools/shore-power-load", "Shore power load tool")],
+    "systems": [("guides/rv-12-volt-problems", "12-volt problems"), ("guides/rv-generator-sizing", "Generator sizing"),
+                ("guides/rv-solar-basics", "Solar basics"), ("tools/watts-to-amps", "Watts to amps tool"),
+                ("tools/battery-runtime", "Battery runtime tool"), ("tools/solar-sizing", "Solar sizing tool")],
+    "water-and-waste": [("guides/rv-black-tank", "Black tank care"), ("guides/rv-black-tank-clogged", "Clogged black tank"),
+                        ("guides/rv-sewer-smell", "Sewer smell"), ("guides/rv-water-pressure", "Water pressure"),
+                        ("tools/rv-water-filter", "Water filter tool")],
+    "seasons": [("guides/winterize-plumbing", "Winterize the plumbing"), ("guides/freeze-damage-triage", "Freeze damage"),
+                ("guides/battery-winter-storage", "Winter battery storage"), ("tools/snow-load", "Snow load tool")],
+    "maintenance": [("guides/rv-maintenance-schedule", "Maintenance schedule"), ("guides/rv-roof-leak-repair", "Roof leaks"),
+                    ("guides/rv-tire-replacement", "Tire replacement"), ("tools/tire-date-code", "Tire date code tool"),
+                    ("tools/rv-recall-lookup", "Recall lookup")],
+    "driving-and-towing": [("guides/rv-towing-capacity", "Towing capacity"), ("guides/rv-towing-trailer", "Towing a trailer"),
+                           ("tools/weight-calculator", "Weight calculator"), ("tools/fuel-cost", "Fuel cost tool"),
+                           ("tools/state-trailer-brake-laws", "Trailer brake laws")],
+    "costs": [("tools/rv-loan", "RV loan tool")],
+    "find-your-manual": [("manuals/", "All RV manuals"), ("manuals/recalls", "Recalls"), ("directory/", "Find a technician")],
+}
+
+GUIDE_WORDS = [
+    ("Black tank", "Holds toilet waste."), ("Gray tank", "Holds sink and shower water."),
+    ("Shore power", "Electricity from a campground pedestal."), ("Pedestal", "The campground post with the power outlet."),
+    ("Converter", "Turns 120-volt power into 12 volts and charges the battery."),
+    ("Inverter", "Turns 12-volt battery power into 120 volts."),
+    ("EMS", "A protector that checks campground power before letting it in."),
+    ("Boondocking", "Camping with no hookups."), ("Full hookup", "A site with water, power and sewer."),
+    ("GVWR", "The most the RV may weigh, loaded."), ("Tongue weight", "How hard a trailer presses down on the hitch."),
+    ("Pin weight", "The same for a fifth wheel, on its pin."), ("Slide-out", "A room section that extends when parked."),
+    ("Winterize", "Protect the water system from freezing."),
+]
+
+
+def slug(text):
+    return re.sub(r"[^a-z0-9]+", "-", re.sub(r"<[^>]+>", "", text).lower()).strip("-")
+
+
+def guide_photo(stem, alt, hero=False):
+    w, h = (1600, 800) if hero else (1200, 675)
+    return ('<img class="g-photo" src="assets/img/guide/%s.jpg" alt="%s" width="%d" height="%d"%s>'
+            % (stem, esc(alt), w, h, "" if hero else ' loading="lazy"'))
+
+
+def guide_topics(data):
+    """{chapter anchor: (intro html, [(topic id, title, html)])}, from every content source."""
+    out = {cid: ["", []] for cid, _, _ in GUIDE_CHAPTERS}
+
+    def topic(cid, tid, title, html):
+        out[cid][1].append((tid, title, html))
+
+    # The hand-written middle: one group per h2.
+    bits = re.split(r'<h2 class="man-h2" id="([^"]+)">(.*?)</h2>', new_owner_sections())
+    groups = {bits[i]: (bits[i + 1], bits[i + 2].strip()) for i in range(1, len(bits), 3)}
+    safety = re.split(r"<h3>(.*?)</h3>", groups["safety"][1])
+    out["safety"][0] = safety[0].strip()
+    for i in range(1, len(safety), 2):
+        topic("safety", slug(safety[i]), safety[i], safety[i + 1].strip())
+
+    parts = {p["id"]: p for p in data["parts"]}
+
+    def part_topics(cid, pid):
+        for sec in parts[pid]["sections"]:
+            topic(cid, sec["id"], sec["title"], render_new_owner_blocks(sec["blocks"]))
+
+    topic("troubleshooting", "troubleshooting-table", "What to check when something stops working",
+          groups["troubleshooting"][1])
+    part_topics("troubleshooting", "blowout-part")
+    for n, it in enumerate(data["opener"]["items"], 1):
+        topic("mistakes", "mistake-%d" % n, "%d. %s" % (n, re.sub(r"^\d+\.\s*", "", it["n"])), it["html"])
+    for cid, pid in (("before-delivery", "before-delivery"), ("first-days", "first-days"), ("gear", "gear"),
+                     ("water-and-waste", "water-and-waste"), ("seasons", "seasons"),
+                     ("maintenance", "maintenance"), ("driving-and-towing", "driving-and-towing"),
+                     ("costs", "costs"), ("questions", "questions")):
+        part_topics(cid, pid)
+    for gid in ("system-order", "systems-connect"):
+        title, html = groups[gid]
+        topic("systems", gid, title, re.sub(r"<(/?)h3>", r"<\1h4>", html))
+    part_topics("systems", "systems")
+    topic("find-your-manual", "manuals-by-brand", groups["find-your-manual"][0], groups["find-your-manual"][1])
+    topic("find-your-manual", "glossary", "RV words explained",
+          "<dl>%s</dl>" % "".join("<dt>%s</dt><dd>%s</dd>" % w for w in GUIDE_WORDS))
+    items = json.loads((ROOT / "_data" / "new-owner-sources.json").read_text(encoding="utf-8"))["sources"]
+    topic("find-your-manual", "sources", "Sources",
+          "<p>The documents behind the figures and quotations in this guide.</p>"
+          '<details class="no-src-wrap"><summary>%d documents</summary><ul class="no-sources">%s</ul></details>'
+          % (len(items), "".join('<li><a href="%s" rel="nofollow noopener">%s</a></li>'
+                                 % (i["url"], i["label"]) for i in items)))
+    for pid in ("first-days", "systems", "water-and-waste", "seasons", "maintenance",
+                "driving-and-towing", "questions"):
+        if parts[pid].get("summary"):
+            out[pid][0] = "<p>%s</p>" % parts[pid]["summary"]
+    return out
+
+
+def render_guide(data):
+    """(check-first box, index, chapters) as HTML."""
+    topics = guide_topics(data)
+    every = [(tid, title) for _, ts in topics.values() for tid, title, _ in ts]
+    ids = [t for t, _ in every] + [c for c, _, _ in GUIDE_CHAPTERS]
+    dupes = sorted({i for i in ids if ids.count(i) > 1})
+    if dupes:
+        raise SystemExit("FAIL  new-owner guide: two headings share an id: %s" % ", ".join(dupes))
+
+    def find(key):
+        if key in ids:
+            return key
+        hit = [tid for tid, title in every if re.search(key, title, re.I)]
+        if not hit:
+            raise SystemExit("FAIL  new-owner guide: a shortcut names nothing: %s" % key)
+        return hit[0]
+
+    link = lambda tid, label: '<a href="%s#%s">%s</a>' % (GUIDE_URL, tid, label)
+    first = "".join("<li>%s</li>" % link(find(k), t) for t, k in GUIDE_FIRST)
+    now = "".join('<a href="%s#%s">%s <small>%s</small></a>' % (GUIDE_URL, find(k), t, s)
+                  for t, s, k in GUIDE_NOW)
+    start = ('<div class="g-now" id="start-here">%s</div>'
+             '<div class="g-first"><h2 id="first-steps">Check these first</h2><ol>%s</ol></div>' % (now, first))
+
+    index, chapters = [], []
+    total = len(GUIDE_CHAPTERS)
+    for n, (cid, title, photo) in enumerate(GUIDE_CHAPTERS, 1):
+        intro, ts = topics[cid]
+        index.append('<li data-ch="%s">%s<ul>%s</ul></li>'
+                     % (cid, link(cid, title), "".join("<li>%s</li>" % link(t, name) for t, name, _ in ts)))
+        body = []
+        for tid, name, html in ts:
+            if cid == "questions":
+                body.append('<details class="no-sec g-sec"><summary id="%s">%s</summary>%s</details>'
+                            % (tid, name, html))
+            else:
+                body.append('<div class="g-sec"><h3 id="%s">%s</h3>\n%s</div>' % (tid, name, html))
+        deeper = GUIDE_DEEPER.get(cid)
+        if deeper:
+            body.append('<div class="g-deeper"><p>Go deeper</p>%s</div>'
+                        % "".join('<a class="chip" href="%s">%s</a>' % d for d in deeper))
+        chapters.append(
+            '<section class="g-ch" data-ch="%s"><p class="sec-eyebrow">Part %d of %d</p>'
+            '<h2 class="man-h2" id="%s">%s</h2>\n%s%s\n%s</section>'
+            % (cid, n, total, cid, title, guide_photo(*photo) if photo else "", intro, "\n".join(body)))
+    return (start, '<nav class="g-index" aria-label="Contents"><p>Contents</p><ol>%s</ol></nav>' % "".join(index),
+            "\n".join(chapters))
 
 
 def start_here_page():
-    """The new-owner guide.
-
-    THE BODY IS DATA NOW. This function was 331 lines of hand-authored HTML; the guide Ty asked
-    for is several times that, and prose of that size cannot be reviewed or corrected inside a
-    Python function. The content lives in _data/new-owner.json and _data/new-owner-part*.json,
-    rendered by render_new_owner(), and this function is only the shell around it.
-
-    The guide is long enough that it is navigated rather than read end to end, so it carries a
-    generated jump-nav and collapsible sections. Both are anchors and <details>, so the whole thing
-    works with JavaScript off.
-    """
+    """The new-owner guide: the shell around render_guide(). The content lives in _data/new-owner*."""
     desc = meta_desc("New to RVing? What a first-time RV owner needs to know: the mistakes that "
                      "cost money, how every system works, tanks and water, maintenance and towing")
     crumb_bar = ('<a href="manuals/index.html">RV Manuals</a> &rsaquo; New RV owner')
-    crumb = breadcrumbs([("OriginRV", SITE + "/"),
-                         ("RV Manuals", SITE + "/manuals/index.html"),
-                         ("New RV owner", SITE + "/manuals/start-here.html")])
-
     content = new_owner_content()
-    nav, body = render_new_owner(content)
-    op = content["opener"]
+    start, index, chapters = render_guide(content)
 
     page = """
   <div class="wrap page-intro">
     <div class="man-crumb">%s</div>
-    <h1 class="dir-title man-title">%s</h1>
+    <h1 class="dir-title man-title">New RV Owner Starter Guide</h1>
     <p class="man-lede">%s</p>
     <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Jan 1, 2026.</p>
   </div>
 
-  <div class="sec prose">
+  <div class="sec prose g-guide">
     <div class="wrap">
-      %s
-      <div class="no-layout">
-        %s
+      <div class="g-bar" hidden><p><small></small><b></b></p><button type="button" class="chip">Contents</button><i></i></div>
+      <div class="g-layout">
+        <aside class="g-rail" aria-label="Contents"></aside>
         <div class="no-body">
-          <h2 class="man-h2">%s</h2>
+          %s
+          <div class="g-search" hidden><input type="search" aria-label="Search this guide and OriginRV" placeholder="Ask anything: fridge warm, tire age, sewer smell"><ul></ul></div>
+          %s
           %s
           %s
         </div>
       </div>
+      <button type="button" class="chip g-top" hidden>Back to contents</button>
+      <dialog class="g-sheet" aria-label="Contents"><button type="button" class="chip">Close</button><div></div></dialog>
     </div>
   </div>
+""" % (crumb_bar, content["opener"]["lede"],
+       guide_photo("guide-night-camp", "A travel trailer lit up at dusk with its awning out", hero=True),
+       start, index, chapters)
 
-  <div class="sec pb-60">
-    <div class="wrap">
-      <div class="page-foot">
-        <h2 class="sm">Where to go next</h2>
-        <p class="sm">The <a href="/parts/">parts</a> page names every component an RV is made of,
-        by system, with what each one does. The <a href="/directory/">directory</a> finds a mobile
-        technician or a shop by state when a job is past what you want to tackle yourself. The
-        <a href="/tools/">tools</a> do the arithmetic: weight, load, tire age, battery runtime.
-        And <a href="/contact">the contact page</a> is where a correction or a missing topic.</p>
-      </div>
-    </div>
-  </div>
-""" % (crumb_bar, START_TITLE, op["lede"], render_steps(), nav, op["title"],
-       '<div class="no-mistakes">%s</div>' % "\n".join(
-          '<article class="no-mistake"><h3>%s</h3><p>%s</p></article>'
-          # The counter draws the number, so the number must come out of the heading text
-          # or it prints twice, which is what the first render of this did.
-          % (re.sub(r'^\d+\.\s*', '', it["n"]), it["html"])
-          for it in op["items"]),
-       new_owner_sections() + "\n" + body)
-
-    # ARTICLE JSON-LD. This page carried only a BreadcrumbList, so the one long-form guide in the
-    # manuals section declared no article at all -- no headline, no date, no publisher -- while
-    # every guide on the site carries one. Same shape as the guides; dateModified is seeded here
-    # and owned by sync-dates.py, which now recognises Article.
     article = {
         "@context": "https://schema.org", "@type": "Article",
         "headline": START_TITLE, "description": desc,
@@ -1014,7 +1062,7 @@ def start_here_page():
         "author": {"@type": "Organization", "name": "OriginRV"},
     }
     return (head(START_TITLE, desc, SITE + "/manuals/start-here.html", [article])
-            + page + foot("assets/js/start-steps.js"))
+            + page + foot("assets/js/start-guide.js"))
 
 def system_page(slug, title, desc, rows):
     n_brands = len({r["brand"] for r in rows})

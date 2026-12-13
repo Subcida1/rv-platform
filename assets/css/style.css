@@ -614,61 +614,6 @@ input,select,textarea{font-family:inherit}
 
    top:86px matches .filters and .acct-nav, the two other sticky sidebars on this site, so the
    header offset is one number in one place rather than three. */
-/* AT THE TOP, NOT BESIDE THE PROSE. Ty, 2026-10-08: "the navigation is on the left ... it's
-   crunching the entire page and making it needlessly longer than it needs to be." It was a 250px
-   sticky rail, so the body paid for it in width and the page paid a full column of height for a
-   list nobody reads end to end. The parts are chips at the top; the 45 section links live behind
-   one disclosure instead of standing in the way of the first screen. */
-.no-nav{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
-  padding:14px 16px;font-size: var(--fs-sm);line-height:1.5;margin-bottom:30px}
-.no-nav-parts{display:flex;flex-wrap:wrap;gap:8px}
-/* The disclosure and the Sources link share one row, so Sources stops costing a line of its own. */
-.no-nav-foot{display:flex;align-items:baseline;justify-content:space-between;gap:16px;
-  flex-wrap:wrap;margin-top:12px}
-/* .no-nav a IS MORE SPECIFIC THAN .no-nav-src, the same collision documented above for
-   .no-nav-part: one class plus one element beats one class, so the padding here was losing and the
-   link measured 27px against the 44px floor. Written as .no-nav a.no-nav-src to win. */
-.no-nav a.no-nav-src{font-weight:600;font-size: var(--fs-sm);color:var(--text-2);padding:13px 0;
-  text-decoration:none;display:inline-block}
-.no-nav a.no-nav-src:hover{color:var(--b1)}
-/* 12px of padding on the disclosure and on each section link, same reason as the chips: this site
-   holds itself to a 44px touch target and the first pass here measured 32px and 34px. Most of this
-   guide's readers are on a phone. */
-.no-nav-all>summary{cursor:pointer;font-weight:600;font-size: var(--fs-sm);color:var(--text-2);padding:13px 0}
-.no-nav-all>summary:hover{color:var(--b1)}
-.no-nav-all ul{list-style:none;margin:0;padding:0}
-.no-nav-all li a{display:block;padding:13px 0}
-.no-nav-grp{font-weight:800;color:var(--text);margin-top:14px;font-size: var(--fs-xs);
-  text-transform:uppercase;letter-spacing:.05em}
-.no-nav-grp:first-child{margin-top:0}
-.no-nav-h{font-weight:800;font-size: var(--fs-xs);text-transform:uppercase;letter-spacing:.06em;
-  color:var(--text-3);margin-bottom:10px}
-.no-nav a{color:var(--text-2);display:block;padding:3px 0}
-.no-nav a:hover{color:var(--b1)}
-/* THE PART LINKS ARE TOUCH TARGETS, NOT DECORATION. At 28px tall they failed the audit's 32px
-   floor; the site holds itself to 44px on touch, which is what a thumb actually needs. */
-/* .no-nav a IS MORE SPECIFIC THAN .no-nav-part -- one class and one element beats one class -- so
-   the padding:3px 0 in that rule was winning and these links measured 28px tall. Same cascade shape
-   as the selected part-type chip fixed earlier the same day: the rule existed, it just lost. */
-/* 12px of vertical padding, not 9, so each chip clears the 44px touch floor this site holds itself
-   to: 13.5px at 1.5 line-height is 20.25px of text, plus 24px of padding. */
-.no-nav a.no-nav-part{font-weight:700;color:var(--text);display:inline-block;margin:0;
-  padding:12px 14px;border:1px solid var(--border);border-radius:999px;background:var(--bg)}
-.no-nav a.no-nav-part:hover{border-color:var(--b1);color:var(--b1)}
-.no-nav ul{list-style:none;margin:0 0 0 2px;padding:0}
-.no-nav ul li a{padding-left:10px}
-/* THE DISCLOSURE NEEDS THE WHOLE ROW ON A PHONE, OR IT IS A COLUMN OF BROKEN WORDS. Measured at
-   360px on manuals/start-here.html, from the instrument added the same day (audit-balance.mjs,
-   the SQUEEZE check): .no-nav-foot is a flex row holding the "All 80 sections" disclosure and the
-   Sources link, so the disclosure was squeezed to 105px, its list to 103px, and every section
-   link inside it to 83px, which is narrower than the word "maintenance". Opening it produced a
-   list 11,703px tall whose links broke mid-word. Below 720px the two stack instead, the
-   disclosure takes the full width, and the list reads as a list. */
-@media(max-width:720px){
-  .no-nav-foot{flex-direction:column;align-items:flex-start}
-  .no-nav-all{width:100%}
-}
-
 /* The guide's own sections. <details> is already styled for .faq and .man-models; this is the
    same idea at a size that suits a long read, and it needs no script. */
 /* THE GUIDE READS AS A WALL OF TEXT WITHOUT THESE. Ty, 2026-10-07: "i feel we should make it more
@@ -730,43 +675,10 @@ input,select,textarea{font-family:inherit}
 .no-body b,.no-sec b{font-weight:600;background:var(--tint-bg);box-shadow:0 0 0 1px var(--tint-edge);
   border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 
-/* THE THIRTEEN, AS CARDS. They are the most important thing on the page and they were the least
-   separated. The number is a counter rather than part of the heading text, so the heading can be
-   scanned by its words. */
-.no-mistakes{counter-reset:mistake;display:grid;gap:14px;margin:22px 0 8px}
-/* Two columns once there is room for two. Thirteen cards stacked in one column at 1152px would be
-   thirteen very wide boxes with very wide lines; two columns use the width and keep each card's text
-   near 75 characters. minmax(0,1fr) rather than 1fr, because a 1fr track is floored at min-content
-   and one wide nowrap child drags the whole track wider than its container.
-   CARD ORDER: auto-flow is row-major, so the numbers pair across rather than down. Measured on the
-   built page: 1 and 2 share the first row, 3 and 4 the second. The counter reads DOM order, so
-   every number matches the heading it sits beside. */
-@media(min-width:1080px){
-  .no-mistakes{grid-template-columns:repeat(2,minmax(0,1fr))}
-  /* AN ODD LAST CARD IS STRANDED IN THE LEFT COLUMN. Ty, 2026-10-09: the thirteenth card sat alone
-     in the left track and "it's just center off to the left ... it will be nicer to be visually
-     balancing stuff still." A two-column grid with thirteen items leaves the last row half empty.
-     The last card spans both tracks and is centred at one column's width, so the odd card reads as
-     the bottom of the list rather than as a mistake in the layout. Kept to one column's width
-     (half the grid minus half the gap) so its lines stay near 75 characters, not 150. */
-  .no-mistake:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 7px);margin-inline:auto}
-}
-.no-mistake{counter-increment:mistake;position:relative;background:var(--surface);
-  border:1px solid var(--border);border-left:4px solid var(--b2);border-radius:var(--radius);
-  padding:18px 22px 18px 62px}
-.no-mistake h3{font-size: var(--fs-lg);font-weight:800;margin:0 0 8px;color:var(--text)}
-.no-mistake h3::before{content:counter(mistake);position:absolute;left:20px;top:17px;
-  width:26px;height:26px;border-radius:50%;background:var(--tint-bg);color:var(--b1);
-  font-size: var(--fs-sm);font-weight:800;display:flex;align-items:center;justify-content:center}
-.no-mistake p{margin:0;color:var(--text-2);line-height:1.7}
-
-/* Collapsible sections get room to breathe, and a body indent so an open section reads as
-   belonging to its own heading rather than floating between two rules. */
 .no-sec{margin:0}
 .no-sec>summary{font-size: var(--fs-xl);padding:18px 0 18px 30px}
 .no-sec[open]>summary{border-bottom:1px solid var(--border);margin-bottom:6px}
 .no-sec>summary::before{font-size: var(--fs-xl);left:2px}
-.no-sec .no-mistakes{margin-top:14px}
 
 /* The callouts and tables inside the guide. */
 .no-body .callout,.no-sec .callout{margin:20px 0;padding:16px 20px;border-radius:var(--radius);
@@ -812,11 +724,6 @@ input,select,textarea{font-family:inherit}
 .no-body .man-table td:last-child,.no-sec .man-table td:last-child{
   text-align:left;font-weight:400;color:var(--text-2)}
 .no-body .man-table th,.no-sec .man-table th{background:var(--tint-bg);text-align:left}
-
-/* The nav, with room for the longer section names. */
-.no-nav{width:100%;max-width:none;padding:18px 20px}
-.no-nav ul{margin-bottom:6px}
-.no-nav a{line-height:1.45;padding:4px 0}
 
 .no-src-wrap{margin:18px 0 8px;border:1px solid var(--border);border-radius:var(--radius);padding:14px 18px}
 .no-src-wrap>summary{cursor:pointer;font-weight:700;font-size: var(--fs-md);list-style:none;padding:11px 0}
@@ -888,11 +795,6 @@ input,select,textarea{font-family:inherit}
   font-weight:800;font-size: var(--fs-xl)}
 .no-sec[open]>summary::before{content:"\2212"}
 .no-sec>summary:hover{color:var(--b1)}
-
-/* THE NAV IS ABOVE THE CONTENT AT EVERY WIDTH, so .no-layout is not a grid any more and the prose
-   column takes the full measure (still capped by .no-body's 74ch, which is what keeps a line
-   readable). The two media queries that switched between a rail and a stacked list are gone with
-   the rail. Verified at 393px and 1280px 2026-10-08. */
 
 /* AN ANCHOR JUMP LANDED UNDER THE STICKY NAV, SITE-WIDE, UNTIL 2026-10-07.
 
@@ -5577,21 +5479,79 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .wc-form .form-row:has(> [hidden]) > .field{grid-column:1/-1}
 @media(max-width:480px){.wc-form .form-row{grid-template-columns:minmax(0,1fr)}}
 
-/* ---- The first six steps on the new owner guide (assets/js/start-steps.js) ---- */
-.steps{max-width:760px;margin:0 auto 32px}
-.step-nav{position:sticky;top:68px;z-index:120;display:flex;gap:8px;overflow-x:auto;padding:8px 2px;background:var(--bg)}
-.step-nav{scrollbar-width:none}
-.step-nav a{flex:none;min-height:44px;display:inline-flex;align-items:center}
-.step-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin:16px 0;scroll-margin-top:136px}
-.step-card[hidden]{margin:0;border:0}
-.step-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.step-in{padding:4px 16px 16px}
-.step-in ul{list-style:none;margin:0;padding:0}
-.step-in li{margin:8px 0}
-.step-in label{display:flex;gap:12px;padding:12px;border-radius:var(--radius-sm);background:var(--surface-2);cursor:pointer}
-.step-in input{flex:none;width:22px;height:22px;accent-color:var(--brand)}
-.step-in b{display:block}
-.step-in label:has(:checked) b{text-decoration:line-through;color:var(--text-2)}
-.step-more{display:flex;width:100%;min-height:44px;align-items:center;justify-content:center;cursor:pointer}
-.step-more[hidden]{display:none}
-@media print{.step-card[hidden]{display:block;content-visibility:visible;margin:16px 0;border:1px solid var(--border)}.step-nav,.step-more{display:none}}
+/* ---- The new owner guide: one page of chapters, with an index, a side rail and a
+   "where you are" bar (assets/js/start-guide.js). ---- */
+body:has(.g-guide){overflow-x:clip}
+.g-guide{--g-top:0px}
+.g-guide .no-body{max-width:720px;margin:0 auto;overflow-wrap:break-word}
+.g-photo{width:100%;height:auto;border-radius:var(--radius);margin:16px 0}
+.g-search{margin:16px 0}
+.g-search input{width:100%;min-height:52px;padding:0 16px;border:2px solid var(--b1);border-radius:var(--radius);background:var(--surface);color:var(--text);font:inherit}
+.g-search ul{list-style:none;margin:8px 0;padding:0}
+.no-body .g-search li{margin:0;border-bottom:1px solid var(--border)}
+.g-search li a{display:block;padding:12px}
+.g-search small{display:block;color:var(--text-3);font-size:var(--fs-sm)}
+.g-now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0}
+.g-now a{display:block;min-height:52px;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);color:var(--text);font-weight:700;text-decoration:none;line-height:1.3}
+.g-now small{display:block;font-weight:400;color:var(--text-2);font-size:var(--fs-sm)}
+.g-first{border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);padding:14px 16px;margin:16px 0}
+.g-first h2{margin:0 0 8px;font-size:var(--fs-xl)}
+.no-body .g-first ol{margin:0;padding-left:24px}
+.no-body .g-first li{margin:0;border-top:1px solid var(--border)}
+.g-first a{display:block;padding:12px 0;font-weight:600;color:var(--b1)}
+.g-index{margin:24px 0}
+.g-index>p,.g-saved>p{margin:0 0 4px;font-size:var(--fs-xs);font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--text-3)}
+.g-index ol,.no-body .g-index ol{margin:0;padding-left:24px}
+.g-index ul{list-style:none;margin:0;padding:0}
+.g-index li,.no-body .g-index li{margin:0;line-height:1.4}
+.g-index>ol>li{border-bottom:1px solid var(--border)}
+.g-index>ol>li>a{display:block;padding:14px 0;font-weight:700;color:var(--text);text-decoration:none}
+.g-index ul a{display:block;padding:12px 0;color:var(--b1);text-decoration:none;font-size:var(--fs-sm)}
+/* The page's own index lists the chapters; the topics open in the rail and the sheet. */
+.g-on .no-body .g-index ul{display:none}
+.g-copy li.on>ul{display:block}
+.g-copy ul{display:none}
+.g-copy li.on>a,.g-copy ul a.on{color:var(--b1);font-weight:700}
+.g-saved{margin-bottom:16px}
+.g-saved a{display:block;padding:12px 0;color:var(--b1);font-size:var(--fs-sm)}
+.g-saved span{display:block;color:var(--text-3);font-size:var(--fs-sm)}
+.no-body .g-ch>p.sec-eyebrow{margin:44px 0 0;border-top:3px solid var(--b1);padding-top:14px;font-size:var(--fs-xs);font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--b1)}
+.no-body .g-ch h2.man-h2{margin:4px 0 8px;padding:0;border:0}
+.g-sec{position:relative;margin:30px 0}
+.g-sec h3{margin:0 0 8px;padding-right:48px;font-size:var(--fs-xl);line-height:1.3}
+.g-sec h4{margin:20px 0 4px;font-size:var(--fs-lg)}
+.no-body .g-sec p,.no-body .g-ch>p{color:var(--text-2);line-height:1.75;margin:14px 0}
+.no-body .g-sec .g-src{font-size:var(--fs-sm);color:var(--text-3)}
+.g-sec dt{font-weight:700;margin-top:12px}
+.g-sec dd{margin:0;color:var(--text-2)}
+details.g-sec{margin:0}
+.g-save{position:absolute;top:-8px;right:0;width:44px;height:44px;border:0;background:none;color:var(--text-3);font-size:var(--fs-xl);cursor:pointer}
+.g-save[aria-pressed="true"]{color:var(--b1)}
+.g-deeper{border:1px solid var(--border);border-radius:var(--radius);padding:12px 14px;margin:24px 0;display:flex;flex-wrap:wrap;gap:8px}
+.no-body .g-deeper p{flex:0 0 100%;margin:0;font-weight:700;color:var(--text)}
+.g-deeper a{min-height:44px;display:inline-flex;align-items:center}
+.g-bar{position:sticky;top:var(--g-top,0);z-index:120;display:flex;align-items:center;gap:12px;padding:8px 0;background:var(--bg);border-bottom:1px solid var(--border)}
+.g-bar[hidden]{display:none}
+.g-bar p{flex:1;min-width:0;margin:0;line-height:1.3}
+.g-bar small,.g-bar b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.g-bar small{color:var(--text-3);font-size:var(--fs-xs)}
+.g-bar button{min-height:44px;cursor:pointer}
+.g-bar i{position:absolute;left:0;bottom:-1px;height:3px;background:var(--b1);width:0}
+.g-rail{display:none}
+.g-top{position:fixed;right:14px;bottom:14px;z-index:120;min-height:44px;cursor:pointer}
+.g-top[hidden]{display:none}
+.g-sheet{width:100%;max-width:640px;height:100%;max-height:100%;padding:12px 18px 40px;border:0;background:var(--bg);color:var(--text)}
+.g-sheet>button{float:right;min-height:44px;cursor:pointer}
+@media(max-width:600px){
+  .g-sec .man-table,.g-sec .man-table tbody,.g-sec .man-table tr,.g-sec .man-table td{display:block;width:100%}
+  .g-sec .man-table thead,.g-sec .man-table colgroup{display:none}
+  .g-sec .man-table tr{border:1px solid var(--border);border-radius:var(--radius);padding:10px 12px;margin:0 0 10px}
+  .g-sec .man-table td{border:0;padding:4px 0}
+  .g-sec .man-table td::before{content:attr(data-h);display:block;font-size:var(--fs-xs);font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--b1)}
+}
+@media(min-width:1040px){
+  .g-on .g-layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:40px}
+  .g-on .g-rail{display:block;position:sticky;top:calc(var(--g-top,0px) + 12px);align-self:start;max-height:calc(100vh - var(--g-top,0px) - 24px);overflow:auto}
+  .g-on .g-bar button,.g-on .no-body>.g-index{display:none}
+}
+@media print{.g-bar,.g-rail,.g-search,.g-save,.g-top,.g-sheet{display:none}}
