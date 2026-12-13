@@ -908,6 +908,32 @@ def new_owner_content():
     return d
 
 
+def render_steps():
+    """The six first steps, with tick boxes, from _data/new-owner-steps.json.
+
+    Every step is in the HTML, so search engines, printing and a reader with scripts off get all
+    of it. assets/js/start-steps.js shows one at first and adds the next on scroll.
+    """
+    steps = json.loads((ROOT / "_data" / "new-owner-steps.json").read_text(encoding="utf-8"))["steps"]
+    chips, cards = [], []
+    for n, st in enumerate(steps, 1):
+        chips.append('<a class="chip" href="manuals/start-here#step-%d">%d. %s</a>' % (n, n, st["title"]))
+        items = "".join(
+            '<li><label><input type="checkbox" data-tick="%d-%d"><span><b>%s</b> %s</span></label></li>'
+            % (n, i, label, detail) for i, (label, detail) in enumerate(st["items"], 1))
+        cards.append(
+            '<section class="step-card" id="step-%d">'
+            '<img src="assets/img/shelf/shelf-%s.jpg" alt="%s" width="900" height="675"%s>'
+            '<div class="step-in"><h3>%d. %s</h3><p>%s</p><ul>%s</ul>'
+            '<p><a href="manuals/start-here#%s">%s</a></p></div></section>'
+            % (n, st["img"], esc(st["alt"]), "" if n == 1 else ' loading="lazy"', n, st["title"],
+               st["lede"], items, st["more"], st["more_label"]))
+    return ('<div class="steps"><h2 class="man-h2" id="first-steps">Your first six steps</h2>'
+            '<nav class="step-nav" aria-label="First six steps">%s</nav>%s'
+            '<button type="button" class="chip step-more" hidden></button></div>'
+            % ("".join(chips), "".join(cards)))
+
+
 def start_here_page():
     """The new-owner guide.
 
@@ -941,6 +967,7 @@ def start_here_page():
 
   <div class="sec prose">
     <div class="wrap">
+      %s
       <div class="no-layout">
         %s
         <div class="no-body">
@@ -964,7 +991,7 @@ def start_here_page():
       </div>
     </div>
   </div>
-""" % (crumb_bar, START_TITLE, op["lede"], nav, op["title"],
+""" % (crumb_bar, START_TITLE, op["lede"], render_steps(), nav, op["title"],
        '<div class="no-mistakes">%s</div>' % "\n".join(
           '<article class="no-mistake"><h3>%s</h3><p>%s</p></article>'
           # The counter draws the number, so the number must come out of the heading text
@@ -987,7 +1014,7 @@ def start_here_page():
         "author": {"@type": "Organization", "name": "OriginRV"},
     }
     return (head(START_TITLE, desc, SITE + "/manuals/start-here.html", [article])
-            + page + foot(""))
+            + page + foot("assets/js/start-steps.js"))
 
 def system_page(slug, title, desc, rows):
     n_brands = len({r["brand"] for r in rows})
