@@ -115,19 +115,16 @@ ICONS = {
     "tire": '<circle cx="12" cy="12" r="9.2"/><circle cx="12" cy="12" r="6.1"/><circle cx="12" cy="12" r="2.3"/>'
             '<path d="M12 2.8v3.3M12 17.9v3.3M2.8 12h3.3M17.9 12h3.3"/>'
             '<path d="M5.5 5.5l2.3 2.3M16.2 16.2l2.3 2.3M18.5 5.5l-2.3 2.3M7.8 16.2l-2.3 2.3"/>',
-    # TOWING AND RUNNING GEAR, drawn as the travel trailer that gets towed (T,
-    # 2026-12-13: unrecognizable). The rounded body, the drawbar and the ball
-    # coupler read as "towed unit" at a glance, and the axle bar between the two
-    # wheels is the running gear the card lists. Every stroke stays inside 0.9 to
-    # 23.1 of the 24 grid, so nothing is clipped at 44 pixels. The key stays
-    # "hitch" because the homepage parts card and the manuals card both reference
-    # #ic-hitch.
-    "hitch": '<path d="M7.9 14V8a3.4 3.4 0 0 1 3.4-3.4h7a3.4 3.4 0 0 1 3.4 3.4v6z"/>'
-             '<path d="M7.9 12H5.1"/>'
-             '<circle cx="3.7" cy="12" r="1.4"/>'
-             '<circle cx="11.7" cy="17.3" r="2.5"/>'
-             '<circle cx="17.9" cy="17.3" r="2.5"/>'
-             '<path d="M11.7 17.3H17.9"/>',
+    # TOWING: a ball hitch on a receiver, with the ball mount drawn as a box
+    # rather than a line (T, 2026-12-13: asked for the box in place of the line).
+    # The ball sits on a short shank above the mount, and the receiver is the box
+    # on the right. Every stroke stays inside 0.9 to 23.1 of the 24 grid, so
+    # nothing is clipped at 44 pixels. The key stays "hitch" because the homepage
+    # parts card and the manuals card both reference #ic-hitch.
+    "hitch": '<path d="M13.5 11.5h8v6h-8z"/>'
+             '<path d="M3 12.8h10.5v3.4H3z"/>'
+             '<path d="M7.4 12.8v-1.6"/>'
+             '<circle cx="7.4" cy="8.9" r="2.3"/>',
     # Balance scale: the emblem for weight and towing. Centre post, a crossbeam
     # with a pointer, and one pan hanging from each end. Drawn after the old
     # scale-weight glyph read as a birthday cake (T, 2026-10-31): three tiers
