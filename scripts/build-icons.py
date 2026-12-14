@@ -115,22 +115,16 @@ ICONS = {
     "tire": '<circle cx="12" cy="12" r="9.2"/><circle cx="12" cy="12" r="6.1"/><circle cx="12" cy="12" r="2.3"/>'
             '<path d="M12 2.8v3.3M12 17.9v3.3M2.8 12h3.3M17.9 12h3.3"/>'
             '<path d="M5.5 5.5l2.3 2.3M16.2 16.2l2.3 2.3M18.5 5.5l-2.3 2.3M7.8 16.2l-2.3 2.3"/>',
-    # A TOW HITCH, sixth version, and the first drawn WIDE rather than tall.
-    # Version five stacked the ball on top of the coupler body on top of a base
-    # bar. At the 30px it actually ships at, that stack reads as a post on a
-    # stand, and its head sat off centre over a body that reached further left,
-    # so it looked unfinished even large (T, 2026-11-04: improve it). The object
-    # is wider than it is tall, so this drawing is: a drawbar in from the left,
-    # a coupler body, the BALL seated inside its throat rather than floating
-    # above it, the latch hook closing over the ball, and a drop to the mount.
-    # Everything sits on one horizontal axis, which is the only way the parts
-    # stay distinct once the whole thing is 30 pixels.
-    "hitch": '<path d="M2.4 10.2h6.6"/>'
-             '<path d="M9 7.2h7.2a1.6 1.6 0 0 1 1.6 1.6v6.4a1.6 1.6 0 0 1-1.6 1.6H9z"/>'
-             '<circle cx="13.2" cy="9.4" r="2.6"/>'
-             '<path d="M18.2 9.2a2.9 2.9 0 0 1 0 4.8"/>'
-             '<path d="M9 13.4H4.8v3.6"/>'
-             '<path d="M2.8 15h2"/>',
+    # TOWING: a ball hitch on a receiver, with the ball mount drawn as a box
+    # rather than a line (T, 2026-12-13: asked for the box in place of the line).
+    # The ball sits on a short shank above the mount, and the receiver is the box
+    # on the right. Every stroke stays inside 0.9 to 23.1 of the 24 grid, so
+    # nothing is clipped at 44 pixels. The key stays "hitch" because the homepage
+    # parts card and the manuals card both reference #ic-hitch.
+    "hitch": '<path d="M13.5 11.5h8v6h-8z"/>'
+             '<path d="M3 12.8h10.5v3.4H3z"/>'
+             '<path d="M7.4 12.8v-1.6"/>'
+             '<circle cx="7.4" cy="8.9" r="2.3"/>',
     # Balance scale: the emblem for weight and towing. Centre post, a crossbeam
     # with a pointer, and one pan hanging from each end. Drawn after the old
     # scale-weight glyph read as a birthday cake (T, 2026-10-31): three tiers
