@@ -424,10 +424,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "b98796683e131c32",
+    "hash": "18ec3caec2fd7f97",
     "status": "verified",
-    "verified_by": "Claude Code, author re-check after the rebase onto origin/main 53c7f5fec. Change: one card added, Food Storage: What Goes Where, in the Heating, cooling, and appliances group. Diffed the main section against origin/main: that card is the only change. Every other card, heading and link is unchanged. Not an independent review: the author checked it.",
-    "verified_at": "2026-12-11",
+    "verified_by": "independent Opus review, 2026-12-15, round 1: hub PASS. Changes since the 2026-12-11 author check: the Spring startup section (its note, five guide cards, and five JSON-LD entries for the guides in it), the jump-list item for it, and restamps of the stylesheet and the icon sprite. No other card or text changed. The JSON-LD list names rv-solar-basics, which has no card on the hub; that gap predates this change and is on origin/main. The claim record is a digest, so no per-claim rows were added.",
+    "verified_at": "2026-12-15",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -701,11 +701,183 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-hail-and-storm-safety.html": {
-    "hash": "190d267dcc654d70",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "ef32552a54e2ac53",
+    "status": "verified",
+    "verified_by": "independent Sonnet review, 2026-12-15, sixth round: PASS on the page. Changed since the fifth round: the step 2 heading and closing sentence, the watch paragraph, the vehicle and flood lead sentences, the flood warning sentence, two Sources entries, the walkable-roof lead (now limited to Keystone), and the vehicle sentence (now the brochure's wording, unable to make it to a safe shelter). The same reviewer re-checked the last two edits: PASS. Unchanged: the meta description, the links and the layout. Known and kept: the Keystone label keeps the year in the manual's title (2023); its printed date reads 7.1.2022.",
+    "verified_at": "2026-12-15",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": [
+      {
+        "id": "hail-01",
+        "text": "Keystone's limited base and structural warranties do not apply to damage caused by extreme weather, including hail",
+        "source": "keystone-om.txt 785-792",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-02",
+        "text": "Keystone's manual says to inspect the roof at least every 90 days, paying close attention to all seams and joints",
+        "source": "keystone-om.txt 5619",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-03",
+        "text": "Keystone's manual says to look for cracks, shrinkage and gaps in the sealant",
+        "source": "keystone-om.txt 5620",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-04",
+        "text": "Not every Keystone roof is built to be walked on: Keystone says some units have walkable roofs, some have walkable roofs but no ladder, and others have neither; check roof specifications on keystonerv.com or contact Owner Relations",
+        "source": "keystone-om.txt 5585-5596",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-05",
+        "text": "Dicor: 'Use caution when working on top of your vehicle. The wet membrane may be extremely slippery.'",
+        "source": "dicor-roof-care.txt 20-21",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-06",
+        "text": "Jayco Alante manual: retract the awning if wind or extended rain is expected or if the RV is left unattended; wind and rain can cause severe damage to the awning or the RV",
+        "source": "jayco-om.txt 2325-2329",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-07",
+        "text": "NWS one-pager: no manufactured home is a safe place to take shelter during a severe weather event",
+        "source": "nws-mobile.txt 82-86",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-08",
+        "text": "NWS one-pager: if a tornado watch is issued and storms are headed toward your area, evacuate to a sturdier shelter",
+        "source": "nws-mobile.txt 11-15",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-09",
+        "text": "NWS brochure watch advice: review plans, be ready to act quickly if a warning is issued; acting early helps save lives",
+        "source": "nws-brochure.txt 7-12",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-10",
+        "text": "NWS brochure: in a tornado warning, in a mobile home, vehicle or outdoors, move to the closest substantial shelter and cover your head",
+        "source": "nws-brochure.txt 18, 33-36",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-11",
+        "text": "NWS brochure: being in a vehicle during a tornado is not safe; best course is to drive to the closest shelter",
+        "source": "nws-brochure.txt 78-80",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-12",
+        "text": "NWS brochure: if you are unable to make it to a safe shelter, get down in the car and cover your head, or leave (abandon) the car and seek shelter in a low lying area such as a ditch or ravine",
+        "source": "nws-brochure.txt 79-84",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-13",
+        "text": "Ready.gov: go to a public shelter if you can't stay at home",
+        "source": "ready-tornado.html 1434, 1461",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-14",
+        "text": "Ready.gov before a tornado: identify and practice going to a safe shelter (FEMA safe room or ICC 500 storm shelter); next best is a small interior windowless room or basement on the lowest level of a sturdy building",
+        "source": "ready-tornado.html 1479, 1518",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-15",
+        "text": "Ready.gov during a tornado: immediately go to a safe location that you have identified",
+        "source": "ready-tornado.html 1536, 1559",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-16",
+        "text": "NWS one-pager: a warning before you evacuate may make it too dangerous to evacuate; last resort options include driving away seatbelt on to a sturdy structure or moving to a protected area outside shielded from debris or flooding",
+        "source": "nws-mobile.txt 37-51",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-17",
+        "text": "Ready.gov: avoid seeking shelter under bridges, which create deadly traffic hazards and offer little protection from flying debris",
+        "source": "ready-tornado.html 1581",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-18",
+        "text": "Ready.gov: do not walk, swim or drive through flood waters",
+        "source": "ready-floods.html 1456",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-19",
+        "text": "Ready.gov: six inches of moving water can knock you down; one foot can sweep your vehicle away",
+        "source": "ready-floods.html 1460",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-20",
+        "text": "Ready.gov: under a flood warning, find safe shelter right away",
+        "source": "ready-floods.html 1434, 1452",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "hail-21",
+        "text": "Ready.gov: depending on the type of flooding, evacuate if told, move to higher ground or a higher floor, or stay where you are",
+        "source": "ready-floods.html 1467-1478",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, sixth round",
+        "at": "2026-12-15"
+      }
+    ]
   },
   "guides/rv-heating-off-grid.html": {
     "hash": "54a02f4a1e486f0d",
@@ -841,11 +1013,111 @@
     "claims": "7633b08b24580839"
   },
   "guides/rv-propane-leak-test.html": {
-    "hash": "d9f6876f85ea1e59",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "344ff460e049693f",
+    "status": "verified",
+    "verified_by": "independent Sonnet review, 2026-12-15, fourth round: PASS. Changed this round: the lede now attributes the bubble test and the valve shut-off to the Jayco Alante manual. Unchanged: the steps, the callouts and the links.",
+    "verified_at": "2026-12-15",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": [
+      {
+        "id": "prop-01",
+        "text": "soapy water on the outside of the gas piping fittings",
+        "source": "jayco-om.txt:4398,4401-4402",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "prop-02",
+        "text": "a bubble at the leak point marks a leak",
+        "source": "jayco-om.txt:4402,4408",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "prop-03",
+        "text": "shut off valve(s); contact the dealer or a qualified representative immediately",
+        "source": "jayco-om.txt:4408-4409",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "prop-04",
+        "text": "no ammonia or chlorine solution",
+        "source": "jayco-om.txt:4399-4400",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "prop-05",
+        "text": "never use an open flame to test",
+        "source": "jayco-om.txt:4412",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "prop-06",
+        "text": "ammonia and chlorine deteriorate copper and brass",
+        "source": "jayco-om.txt:4400-4401",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "prop-07",
+        "text": "check every 5,000 miles or yearly by a qualified representative",
+        "source": "jayco-om.txt:4269-4270",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "prop-08",
+        "text": "if you smell propane, follow the label procedure",
+        "source": "jayco-om.txt:4387-4388",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "prop-09",
+        "text": "label is near the range on propane models",
+        "source": "jayco-om.txt:4389-4390",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "prop-10",
+        "text": "maintenance schedule lists the leak test as a professional job",
+        "source": "guide rv-maintenance-schedule",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "prop-11",
+        "text": "detector guide explains each signal",
+        "source": "guide rv-propane-detector-beeping",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "prop-12",
+        "text": "furnace guide starts with the gas side",
+        "source": "guide rv-propane-furnace-wont-light",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      }
+    ]
   },
   "guides/rv-propane-tank-wont-fill.html": {
     "hash": "11c6fceeda70522f",
@@ -870,11 +1142,215 @@
     "claims": "766d76473220c008"
   },
   "guides/rv-roof-inspection.html": {
-    "hash": "5821ee174daffea5",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "58293c89d0333ad0",
+    "status": "verified",
+    "verified_by": "independent Sonnet review, 2026-12-15, fourth round: PASS on the current text. Changed this round: the description (four places), the heading and the schedule line now attribute the four-times cleaning figure to Dicor; the mineral-spirits callout is attributed to Dicor; two body sentences that repeated the leak-repair and snow-load links were removed, and the Related card still links both guides. Unchanged: the Keystone claims, the service table readings, the Dicor reseal and protectant steps, and the other links.",
+    "verified_at": "2026-12-15",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": [
+      {
+        "id": "roof-01",
+        "text": "inspect roof at least every 90 days",
+        "source": "keystone-om.txt:5619",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-02",
+        "text": "sealants deteriorate; sun and cold accelerate",
+        "source": "keystone-om.txt:5615-5616",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-03",
+        "text": "walkable roof note, keystonerv.com, Owner Relations",
+        "source": "keystone-om.txt:5585-5596",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-04",
+        "text": "Dicor wet membrane slippery quote",
+        "source": "dicor-roof-care.txt:20-21",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-05",
+        "text": "cracks, shrinkage, gaps cleaned and resealed",
+        "source": "keystone-om.txt:5620",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-06",
+        "text": "seams and joints inspect and reseal every 3 months",
+        "source": "keystone-om.txt:5839,5877",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-07",
+        "text": "roof vents inspect every 6 months",
+        "source": "keystone-om.txt:5839,5879",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-08",
+        "text": "Dicor: clean at least four times a year",
+        "source": "dicor-roof-care.txt:5",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-09",
+        "text": "close attention to attachments with sealant",
+        "source": "keystone-om.txt:5619-5620",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-10",
+        "text": "asterisk means maker instructions apply",
+        "source": "keystone-om.txt:5879,5893",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-11",
+        "text": "use Dicor Rubber Roof Cleaner",
+        "source": "dicor-roof-care.txt:8-9",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-12",
+        "text": "refer to maker instructions supplied with the RV",
+        "source": "keystone-om.txt:5625",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-13",
+        "text": "rinse, scrub with 2-3 gallons of mix, rinse",
+        "source": "dicor-roof-care.txt:11-14",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-14",
+        "text": "no petroleum solvents, abrasives or citric cleaners; warranty",
+        "source": "dicor-roof-care.txt:19-20",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-15",
+        "text": "mineral spirits for stubborn stains",
+        "source": "dicor-roof-care.txt:16-17",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-16",
+        "text": "no mineral spirits over a large area or soaking",
+        "source": "dicor-roof-care.txt:17-18",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-17",
+        "text": "same sealant; brands may not bond",
+        "source": "keystone-om.txt:5621-5622",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-18",
+        "text": "no silicone on the roof material",
+        "source": "keystone-om.txt:5622-5623",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-19",
+        "text": "Dicor reseal: clean, 15 minutes, lap sealant",
+        "source": "dicor-roof-care.txt:35-38",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-20",
+        "text": "RP-RG-320S after cleaning for UV",
+        "source": "dicor-roof-care.txt:39-40",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-21",
+        "text": "Alpha TPO: periodic washing, no coatings",
+        "source": "keystone-om.txt:5572-5575",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-22",
+        "text": "401-PR and 402-PR repair kits",
+        "source": "dicor-roof-care.txt:28-30",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-23",
+        "text": "any doubt: local dealer does the work",
+        "source": "keystone-om.txt:5624-5625",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-24",
+        "text": "leak repair guide: finding and sealing",
+        "source": "guide rv-roof-leak-repair",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "roof-25",
+        "text": "snow load guide: roof under snow",
+        "source": "guide roof-snow-load",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      }
+    ]
   },
   "guides/rv-roof-leak-repair.html": {
     "hash": "46eaec9e21dc2090",
@@ -1089,11 +1565,279 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/spring-rv-checklist.html": {
-    "hash": "7ad287937a5a88f5",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "3170b50c633281f6",
+    "status": "verified",
+    "verified_by": "independent Sonnet review, 2026-12-15, fourth round: PASS on the current text. No link description changed in this round, and each description was checked against its target guide. The working copy has uncommitted edits relative to HEAD, and the reviewer could not match the text to the earlier round-2 review from git.",
+    "verified_at": "2026-12-15",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": [
+      {
+        "id": "check-01",
+        "text": "de-winterize order: look, water, batteries, propane, tires, trip",
+        "source": "guide de-winterize-rv",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-02",
+        "text": "roof inspection: seams, vents, sealant",
+        "source": "guide rv-roof-inspection",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-03",
+        "text": "roof leak repair: finding and sealing",
+        "source": "guide rv-roof-leak-repair",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-04",
+        "text": "awning: close a stuck awning by hand",
+        "source": "guide rv-awning-not-working",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-05",
+        "text": "slide-out: where water gets in",
+        "source": "guide rv-slide-out-leaking",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-06",
+        "text": "window: seal under the flange",
+        "source": "guide rv-window-leaking",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-07",
+        "text": "plumbing spring section de-winterizes",
+        "source": "guide winterize-plumbing#spring-how-to-de-winterize-rv-plumbing",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-08",
+        "text": "anode rod: which heaters, tank flush",
+        "source": "guide rv-water-heater-anode-rod",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-09",
+        "text": "pump will not prime: check order",
+        "source": "guide rv-water-pump-wont-prime",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-10",
+        "text": "black tank: dump, add, store",
+        "source": "guide rv-black-tank-routine",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-11",
+        "text": "water filter finder: which filter fits",
+        "source": "tool rv-water-filter",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-12",
+        "text": "battery storage: charge levels",
+        "source": "guide battery-winter-storage",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-13",
+        "text": "propane leak test: soapy water check",
+        "source": "guide rv-propane-leak-test",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-14",
+        "text": "detector: each signal",
+        "source": "guide rv-propane-detector-beeping",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-15",
+        "text": "furnace will not light",
+        "source": "guide rv-propane-furnace-wont-light",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-16",
+        "text": "converter not charging",
+        "source": "guide rv-converter-not-charging",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-17",
+        "text": "120 volt outlets dead",
+        "source": "guide rv-outlets-not-working",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-18",
+        "text": "solar: panels, wiring, mounting",
+        "source": "guide rv-solar-basics",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-19",
+        "text": "fridge not cooling",
+        "source": "guide rv-refrigerator-not-cooling",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-20",
+        "text": "AC not cooling",
+        "source": "guide rv-air-conditioner-not-cooling",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-21",
+        "text": "generator not charging batteries",
+        "source": "guide rv-generator-not-charging",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-22",
+        "text": "engine overheating: cooling check order",
+        "source": "guide rv-engine-overheating",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-23",
+        "text": "maintenance schedule: items and intervals",
+        "source": "guide rv-maintenance-schedule",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-24",
+        "text": "tires spring check section",
+        "source": "guide tires-winter#the-spring-check",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-25",
+        "text": "tire date code decoder reads age",
+        "source": "tool tire-date-code",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-26",
+        "text": "tire replacement: age rule",
+        "source": "guide rv-tire-replacement",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-27",
+        "text": "bearings: type and when to grease",
+        "source": "guide rv-trailer-wheel-bearings",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-28",
+        "text": "trailer brakes: weight rules, breakaway",
+        "source": "guide trailer-brakes-required",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-29",
+        "text": "level towing: hitch and weight setup",
+        "source": "guide rv-level-towing-setup",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-30",
+        "text": "storm guide: hail warranty, roof, tornado, flood",
+        "source": "guide rv-hail-and-storm-safety",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-31",
+        "text": "walkaround: inside, outside, roof, hitch, final lap",
+        "source": "guide rv-pre-trip-walkaround",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-32",
+        "text": "trip planner: routing, campsites, fuel, overnight",
+        "source": "guide rv-trip-planner",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "check-33",
+        "text": "drive a motorhome and tow a travel trailer",
+        "source": "guides rv-driving-motorhome, rv-towing-trailer",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, fourth round",
+        "at": "2026-12-15"
+      }
+    ]
   },
   "guides/tires-winter.html": {
     "hash": "37b33d1d74f7e71a",
