@@ -46,6 +46,9 @@ python3 scripts/build-manuals-pages.py
 step "build-shell.mjs: nav, footer and breadcrumbs into every page"
 node scripts/build-shell.mjs
 
+step "build-guide-next.py: end-of-content link blocks after the Related guides card"
+python3 scripts/build-guide-next.py
+
 step "sync-counts.py: the counts stated in site copy"
 python3 scripts/sync-counts.py
 
