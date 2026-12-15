@@ -1,13 +1,19 @@
 {
   "note": "The guide catalog. Every stated guide count on the site derives from this file, so adding a guide means adding its slug to a group here and running scripts/sync-counts.py. verify.py checks both directions: every page in guides/ must be listed here, and every slug here must have a page. Group keys are the ones the copy names: 'winter' is the winter-season set the homepage shows as a grid, 'fix' is the second homepage grid (fault-finding plus the two numbers guides).",
   "groups": {
+    "spring": [
+      "spring-rv-checklist",
+      "de-winterize-rv",
+      "rv-roof-inspection",
+      "rv-propane-leak-test",
+      "rv-hail-and-storm-safety"
+    ],
     "winter": [
       "winterize-plumbing",
       "battery-winter-storage",
       "tires-winter",
       "roof-snow-load",
-      "freeze-damage-triage",
-      "de-winterize-rv"
+      "freeze-damage-triage"
     ],
     "fix": [
       "rv-12-volt-problems",

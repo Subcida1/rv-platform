@@ -120,7 +120,7 @@ def sync_itemlist():
     page = ROOT / "guides" / "index.html"
     html = page.read_text(encoding="utf-8")
     groups = C.guides()
-    order = [slug for g in ("winter", "fix") for slug in groups[g]]
+    order = [slug for g in ("spring", "winter", "fix") for slug in groups[g]]
 
     items = []
     for i, slug in enumerate(order, 1):
