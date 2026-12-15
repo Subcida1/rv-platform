@@ -189,7 +189,7 @@ season.
 
 | Page | Slug | Target | Why now | Status |
 |---|---|---|---|---|
-| De-winterize Your RV | `de-winterize-rv` | de-winterize rv (320) | The spring order. The biggest spring query. | Committed in `c847a89e2`; placed in the spring section on the hub. Unverified, not yet independently reviewed |
+| De-winterize Your RV | `de-winterize-rv` | de-winterize rv (320) | The spring order. The biggest spring query. | Verified after independent review (17 claims recorded). Committed on the branch; not published |
 | RV Roof Inspection | `rv-roof-inspection` | rv roof inspection (210) | May peak. Roof damage is the first spring cost. | Verified after independent review (25 claims recorded). Committed on the branch; not published |
 | RV Hail Damage and Storm Safety | `rv-hail-and-storm-safety` | rv hail damage (140) | May peak. The only storm safety on the site. | Verified after independent review (21 claims recorded). Committed on the branch; not published |
 | RV Propane Leak Test | `rv-propane-leak-test` | rv propane leak test (20) | A safety check every spring. Sourced from maker manuals. | Verified after independent review (12 claims recorded). Committed on the branch; not published |
@@ -222,16 +222,15 @@ season.
   - `build-home-schema.py --check`: our miss. Fixed in `bf1b72005`, which regenerates the homepage ItemList at 80 items (16 tools, 64 guides).
   - `verify.py` and `verify-content.py`: `guides/index.html` drifted when the spring card was added. Its earlier verdict was an author re-check, not an independent pass. An independent review passed (Opus, round 1), and the hub's verification note lists every change since the author check.
 - **Four spring pages reviewed independently.** Roof, hail, propane and the spring checklist each went through several rounds: Opus for the first two rounds, Sonnet after that, at T's instruction. Each sourced claim has a record with its source, and each page is verified against its current text. Nothing was self-certified.
-- **Not yet reviewed: `de-winterize-rv`.** It is committed on the branch and unverified, with no claim records. It is the lead spring guide. A new page cannot publish until a stronger model has reviewed it.
+- **Reviewed: `de-winterize-rv`.** Independent Sonnet review in seven rounds, 2026-12-15; round 7 passed the final text. Each of the 17 sourced statements has a claim record with its source, and the page is verified against its final text. It is the lead spring guide. A new page cannot publish until a stronger model has reviewed it.
 - **Pre-existing mismatch, for the homepage pass.** The homepage "Winter storage" block showed five guides against six in the catalogue group. The difference is `winterize-plumbing`, which that block does not list. `roof-snow-load` is on the block; an earlier note saying otherwise was wrong. After the move of `de-winterize-rv`, the block lists four guides and its counter reads four.
 
 ## 9. Decisions for T, recommendation first
 
-1. **Review `de-winterize-rv`.** It is the lead spring guide, unverified, with no independent review. Recommend yes, before any publish. The hub and the four spring pages are already reviewed.
-2. **Add a Spring startup section above Winter storage** on the hub, and move `de-winterize-rv` into it. Built on the branch in this commit. T to confirm.
-3. **Make the winter copy season-neutral on 2027-02-15.** That means the nav label "Winter guides" on 151 pages, the homepage winter door, the hub title, and the 28 directory state sentences that the generator writes. Recommend yes, on that date.
-4. **"rv storage" (49,500 a month).** Recommend that the maintenance site does not target it. Flag it as a directory question.
-5. **Publish wave 1 and the hub on 2027-02-01,** after review. Recommend yes.
+1. **Add a Spring startup section above Winter storage** on the hub, and move `de-winterize-rv` into it. Built on the branch. T to confirm.
+2. **Make the winter copy season-neutral on 2027-02-15.** That means the nav label "Winter guides" on 151 pages, the homepage winter door, the hub title, and the 28 directory state sentences that the generator writes. Recommend yes, on that date.
+3. **"rv storage" (49,500 a month).** Recommend that the maintenance site does not target it. Flag it as a directory question.
+4. **Publish wave 1 and the hub on 2027-02-01,** after review. Recommend yes.
 
 ## 10. Risks
 
@@ -241,3 +240,4 @@ season.
 - **Hail sourcing is thin.** The only hail-specific source is Keystone's warranty exclusion, which names hail. The rest of the hail page is roof, awning, storm and flood guidance from Keystone, Jayco, the NWS and Ready.gov, and the RV extension of the NWS guidance is labelled as OriginRV's view.
 - **Source copies sit outside the repo.** The reviews read the source copies from the session's scratch folder. A re-review after that folder is cleared needs those sources fetched again.
 - **Keystone manual year.** The page keeps the year in the manual's title, 2023. Its printed date reads 7.1.2022.
+- **Sibling guide with an unsourced sentence.** `battery-winter-storage` says to reconnect the battery before the panels, and that some controllers are damaged by panels connected first. The sentence on that line has no source beside it. The de-winterize page labels its order as OriginRV's view and drops the damage claim. That guide needs a source or a rewrite before its next review.

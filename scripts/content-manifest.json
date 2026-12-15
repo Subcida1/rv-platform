@@ -398,11 +398,151 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/de-winterize-rv.html": {
-    "hash": "e7b8de7521273070",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "c471625cf6661613",
+    "status": "verified",
+    "verified_by": "Independent Sonnet review, seven rounds, 2026-12-15. Round 5 checked the three cuts and all 17 claims. Rounds 6 and 7 checked the wording fixes made after it and a line-by-line sweep of the body; round 7 passed the final text. Links, anchors and cited URLs checked; the CPSC link returns 403 to scripted requests and loads in a browser. No spec exists for this page, so the spec is waived on the record.",
+    "verified_at": "2026-12-15",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": [
+      {
+        "id": "dwr-01",
+        "text": "Suburban: refill the water heater with water and remove all air from the tank and lines before its electrical power is turned on. Appears in the water intro, the water heater callout and the propane bullet.",
+        "source": "Suburban part 206244 PDF, text extract lines 400-402",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-02",
+        "text": "Suburban: the anode rod is stored for winter and a drain plug fitted in its place.",
+        "source": "Suburban part 206244 PDF, text extract lines 373-375",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-03",
+        "text": "Keystone: if the coach was winterized before storage, fill the tank by hose; with the pump on, open the cold side of each faucet and shower until the water runs clear, then the hot side; flush the toilet until clear water runs into the bowl; dump the tanks again; close the drains.",
+        "source": "Keystone owners manual PDF, section 10, lines 4573-4574 (condition) and 4576-4581 (steps)",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-04",
+        "text": "Keystone: RV antifreeze is generally pink.",
+        "source": "Keystone owners manual PDF, section 10, lines 4525 and 4549 (winterizing methods)",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-05",
+        "text": "Keystone: a system winterized before winter storage must be flushed and sanitized before use.",
+        "source": "Keystone owners manual PDF, section 10, lines 4573-4574",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-06",
+        "text": "Keystone: turn the by-pass valve open when ready to use the water heater, which lets water enter the tank; do not turn the heater on while the system is still winterized.",
+        "source": "Keystone owners manual PDF, section 10, lines 4584-4585 and 4574-4575",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-07",
+        "text": "Trojan: the open-circuit table puts 70 percent at 12.37 V for a 12-volt battery; Trojan says to charge a battery that registers 70 percent or less.",
+        "source": "Trojan battery maintenance web page, lines 123 and 108",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-08",
+        "text": "Trojan: disconnect all loads and leave the battery idle at least 6 hours, preferably 24, before reading it.",
+        "source": "Trojan battery maintenance web page, lines 104-105",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-09",
+        "text": "Trojan: a 3-stage charger, also called a smart charger.",
+        "source": "Trojan battery maintenance web page, line 218",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-10",
+        "text": "Victron: for its 12.8-volt lithium batteries, the manual recommends 14.2 volts absorption and 13.5 volts float.",
+        "source": "Victron Lithium Smart battery manual PDF, lines 1219-1220 and 1328-1333",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-11",
+        "text": "Victron: a lithium cell sustains permanent damage when charged below 5°C.",
+        "source": "Victron Lithium Smart battery manual PDF, line 1183",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-12",
+        "text": "Goodyear: replace a tire that has been in service six years or more, even if it appears serviceable.",
+        "source": "Goodyear product service bulletin 2022-16 PDF, lines 80-84",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-13",
+        "text": "Jayco: lugs should be checked after winter storage.",
+        "source": "Jayco Alante owner's manual 2022 PDF, lines 2200-2201",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-14",
+        "text": "Jayco: the vehicle operation section says to check and re-torque after the first 10, 25 and 50 miles.",
+        "source": "Jayco Alante owner's manual 2022 PDF, lines 2207-2208",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-15",
+        "text": "Jayco: water from the P-traps may spill during travel and permit odors into the RV.",
+        "source": "Jayco Alante owner's manual 2022 PDF, lines 5557-5558",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-16",
+        "text": "CPSC: carbon monoxide is odorless.",
+        "source": "CPSC carbon monoxide fact sheet, lines 84 and 88",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      },
+      {
+        "id": "dwr-17",
+        "text": "CPSC: do not try to find the source of a CO alarm; move everyone outside to fresh air; call 911; do not reenter until responders permit it.",
+        "source": "CPSC carbon monoxide fact sheet, lines 125-128",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-15, de-winterize review (rounds 5 to 7)",
+        "at": "2026-12-15"
+      }
+    ]
   },
   "guides/food-storage.html": {
     "hash": "ba3a030b8903f638",
