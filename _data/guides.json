@@ -6,7 +6,8 @@
       "battery-winter-storage",
       "tires-winter",
       "roof-snow-load",
-      "freeze-damage-triage"
+      "freeze-damage-triage",
+      "de-winterize-rv"
     ],
     "fix": [
       "rv-12-volt-problems",
