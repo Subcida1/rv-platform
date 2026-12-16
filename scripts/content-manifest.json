@@ -1153,10 +1153,10 @@
     "claims": "7633b08b24580839"
   },
   "guides/rv-propane-leak-test.html": {
-    "hash": "344ff460e049693f",
+    "hash": "567ae43bbb4d0f7f",
     "status": "verified",
-    "verified_by": "independent Sonnet review, 2026-12-15, fourth round: PASS. Changed this round: the lede now attributes the bubble test and the valve shut-off to the Jayco Alante manual. Unchanged: the steps, the callouts and the links.",
-    "verified_at": "2026-12-15",
+    "verified_by": "independent Sonnet review, 2026-12-16: full re-review PASS, then delta PASS on the moved label step (read-only reviewer). Recorded by Claude on Ares with the site owner's approval. The after-leaving label order is the owner's decision and is not a sourced claim. Jayco's manual (lines 4387-4388) says to do the label procedure within the vehicle, quickly and carefully; the page keeps the after-leaving order by owner choice.",
+    "verified_at": "2026-12-16",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1256,6 +1256,54 @@
         "state": "READ",
         "by": "independent Sonnet review, 2026-12-15, fourth round",
         "at": "2026-12-15"
+      },
+      {
+        "id": "prop-13",
+        "text": "put out all flames and smoking materials; do not operate lights, switches, appliances, telephones or cell phones",
+        "source": "propane.com, What To Do If You Smell Gas (NO FLAMES OR SPARKS); Connecticut PURA, What To Do If You Smell Propane Gas (don't flip light switches)",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-16, full re-review PASS",
+        "at": "2026-12-16"
+      },
+      {
+        "id": "prop-14",
+        "text": "leave the area right away and get everyone out",
+        "source": "propane.com, What To Do If You Smell Gas (LEAVE THE AREA IMMEDIATELY)",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-16, full re-review PASS",
+        "at": "2026-12-16"
+      },
+      {
+        "id": "prop-15",
+        "text": "if it is safe to do so, turn off the main gas supply valve on the propane tank, turning it clockwise to close",
+        "source": "propane.com, What To Do If You Smell Gas (SHUT OFF THE GAS: turn the valve to the right, clockwise)",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-16, full re-review PASS",
+        "at": "2026-12-16"
+      },
+      {
+        "id": "prop-16",
+        "text": "from a neighbor's home or other nearby building away from the leak, call the propane retailer; if you cannot reach them, call 911 or the local fire department",
+        "source": "propane.com, What To Do If You Smell Gas (REPORT THE LEAK); Connecticut PURA (call from a neighbor's home)",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-16, full re-review PASS",
+        "at": "2026-12-16"
+      },
+      {
+        "id": "prop-17",
+        "text": "do not go back in until the propane retailer, an emergency responder or a qualified service technician says it is safe",
+        "source": "propane.com, What To Do If You Smell Gas (DO NOT RETURN); Connecticut PURA (do not go back in until the company says it is safe)",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-16, full re-review PASS",
+        "at": "2026-12-16"
+      },
+      {
+        "id": "prop-18",
+        "text": "before any propane appliance is used again, a propane retailer or qualified service technician checks the whole system for leaks",
+        "source": "propane.com, What To Do If You Smell Gas (GET YOUR SYSTEM CHECKED)",
+        "state": "READ",
+        "by": "independent Sonnet review, 2026-12-16, full re-review PASS",
+        "at": "2026-12-16"
       }
     ]
   },
