@@ -7,10 +7,10 @@
     "sources": []
   },
   "about.html": {
-    "hash": "f09e68b566163f0f",
+    "hash": "d4f9cfd75af59820",
     "status": "verified",
-    "verified_by": "eyebrow/kicker removal, site-wide craft pass 2026-10-29: the small uppercase label above each heading was deleted. Proved text-identical by re-parsing both revisions with tags stripped and the eyebrow element removed from the old copy; links, headings and copy unchanged.",
-    "verified_at": "2026-10-29",
+    "verified_by": "independent Sonnet review, 2026-12-16: for free changed to at no cost in one sentence, meaning unchanged, no new claim, PASS",
+    "verified_at": "2026-12-16",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1167,7 +1167,7 @@
     "sources": []
   },
   "manuals/start-here.html": {
-    "hash": "2f72c1b66d2a06b0",
+    "hash": "235fdfc29417be13",
     "status": "unverified",
     "verified_by": " CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed.",
     "verified_at": null,
