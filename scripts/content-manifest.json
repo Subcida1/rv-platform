@@ -1348,10 +1348,10 @@
     ]
   },
   "tools/index.html": {
-    "hash": "25e809884d34c8d2",
+    "hash": "4ae87e0739556475",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.5, review of a Haiku 5.5 draft. Changed: the four captured examples (tire date, battery runtime, shore power, watts to amps) now say what to enter; no figures changed, sums rechecked against the tool pages. Links, card count and structure unchanged.",
-    "verified_at": "2026-12-12",
+    "verified_by": "Claude Sonnet 5.5, independent review of the sentence removal",
+    "verified_at": "2026-12-16",
     "sources": [],
     "spec": null,
     "spec_waived": true,
