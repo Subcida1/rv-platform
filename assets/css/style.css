@@ -540,6 +540,7 @@ input,select,textarea{font-family:inherit}
 .util{background:var(--util-bg);border-bottom:1px solid var(--border);font-size: var(--fs-xs);color:var(--text-2)}
 .util .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:7px;padding-bottom:7px}
 .util-l,.util-r{display:flex;gap:22px;align-items:center}
+.util-l{flex-wrap:wrap}
 /* A STRIP LINK IS ONE LINE. Ty, 2026-10-11, mobile pass: "a lot of stuff still isn't centered or
    visually balanced when it should be on mobile." Measured at 360px before this rule, on every
    page of the site: "Find RV service" rendered 43px wide and THREE lines tall, and "Winter
