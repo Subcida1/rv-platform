@@ -386,7 +386,7 @@
     "sources": []
   },
   "guides/battery-winter-storage.html": {
-    "hash": "3a4400649597ebc5",
+    "hash": "c6dbd4ab2cfc305e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -527,7 +527,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-chassis-battery-and-charging.html": {
-    "hash": "d27173006e2e711d",
+    "hash": "04f8c79d052a9ceb",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -558,7 +558,7 @@
     "claims": "9e753c5476a782bd"
   },
   "guides/rv-delamination.html": {
-    "hash": "226c2e5082f1bcf8",
+    "hash": "8021d3e17f06828b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -591,7 +591,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-door-wont-latch.html": {
-    "hash": "3dfbea29c983129b",
+    "hash": "b22b9e11eef57962",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -682,7 +682,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-generator-sizing.html": {
-    "hash": "fd2cb8faa992259c",
+    "hash": "b8fdf247b5a7ff29",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -694,7 +694,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-heating-off-grid.html": {
-    "hash": "54a02f4a1e486f0d",
+    "hash": "2b2cdd2c67fc8b1f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -736,7 +736,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-lithium-battery-not-charging.html": {
-    "hash": "e18dd8412f8de54c",
+    "hash": "9aa58fbe25414981",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -745,7 +745,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-macerator-toilet.html": {
-    "hash": "5b21e1938093c8fc",
+    "hash": "c749e591374ba7e5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -781,7 +781,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pin-weight-and-payload.html": {
-    "hash": "e9d1b69d5b9da610",
+    "hash": "edfa0c1944929396",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -871,14 +871,16 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-slide-out-leaking.html": {
-    "hash": "d14eeffbe7f40d5f",
-    "status": "verified",
-    "verified_by": "Rewritten answer-first (symptom picker, numbered steps, collapsed detail); independent Opus fact check against the old text and live sources returned FAIL with 10 fixes, all applied by the author. Sources list kept.",
-    "verified_at": "2026-12-08",
+    "hash": "5d31ad7d8e6e866a",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "c78a8031f12fba7c"
+    "claims": "c78a8031f12fba7c",
+    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
+    "invalidated_at": "2026-12-17"
   },
   "guides/rv-slide-out-not-working.html": {
     "hash": "26baeebb367bad46",
@@ -891,7 +893,7 @@
     "claims": "8557baaf9b567d43"
   },
   "guides/rv-solar-basics.html": {
-    "hash": "84d504af433c9c67",
+    "hash": "fdbbccff11bf4360",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -924,7 +926,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "a730ca14355020dd",
+    "hash": "0c86560c6333a933",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -948,7 +950,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-capacity.html": {
-    "hash": "6be3509a988d812c",
+    "hash": "32fe10b1131d7ede",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -996,7 +998,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-two-appliances-stopped.html": {
-    "hash": "5510f1c70d634405",
+    "hash": "da500946c6cf7efc",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1008,7 +1010,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-anode-rod.html": {
-    "hash": "1e07718ab93313df",
+    "hash": "b8f99e88a2306b69",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1097,7 +1099,7 @@
     "invalidated_at": "2026-12-09"
   },
   "index.html": {
-    "hash": "de0de4c8a46845d0",
+    "hash": "21a0bafc78985990",
     "status": "unverified",
     "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). Four findings. APPLIED: (1) the winter section said 'Five guides, one checklist each: plumbing, batteries, tires, roof and furnace' while the five cards under it are Winterize Your Plumbing, Battery Care in Cold, Tires Through Winter, Roof Under Snow Load and RV Froze -- there is no furnace guide in the winter set, so the sentence contradicted the grid on the same screen; it now ends 'roof and a frozen coach'; (2) 'The window seal and the bottom trim, per the makers' handed the guide's basis to an unnamed party, the class the site cuts -- the clause is dropped. REFUTED: 'The maker documents behind every part, linked at the source' is already recorded in _todo/W19-CALIBRATION-SET.md as one of five trust-claim sentences awaiting Ty's ruling, so it is not a session's call; and 'what the manuals say' describes the guide's coverage rather than attributing a fact, and was flagged UNSURE by the reviewer itself. Rule 1, 2, 3 and 5 came back clean, and the page's counts (14 tools, 47 guides, 1,942 businesses, 50 states) all reconcile against the data.",
     "verified_at": null,
@@ -1139,7 +1141,7 @@
     "sources": []
   },
   "manuals/kitchen-and-appliances.html": {
-    "hash": "38042abdebae664f",
+    "hash": "c3b30b4a1cc4bd3c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1167,7 +1169,7 @@
     "sources": []
   },
   "manuals/start-here.html": {
-    "hash": "235fdfc29417be13",
+    "hash": "82c8a0038db7c124",
     "status": "unverified",
     "verified_by": " CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed.",
     "verified_at": null,
@@ -1193,7 +1195,7 @@
     "sources": []
   },
   "parts/index.html": {
-    "hash": "7f0ff33ff2babad7",
+    "hash": "8869e9fc89226e56",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1358,34 +1360,40 @@
     "claims": []
   },
   "tools/rv-anode-rod.html": {
-    "hash": "31b684a65cf96262",
-    "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "hash": "5d46842567e6640a",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
+    "invalidated_at": "2026-12-17"
   },
   "tools/rv-appliance-board-finder.html": {
-    "hash": "f81cc3e7ce2de6ab",
-    "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "hash": "5825f7570e0eb4ed",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
+    "invalidated_at": "2026-12-17"
   },
   "tools/rv-converter-finder.html": {
-    "hash": "8bffbc2b2f8a47fd",
-    "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "hash": "06671a9c24a6deca",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
+    "invalidated_at": "2026-12-17"
   },
   "tools/rv-loan.html": {
     "hash": "0dc6c10ccf6c1703",
@@ -1428,10 +1436,10 @@
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "b49c99a79908005a",
-    "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "hash": "816875c5e7f05252",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/shore-power-load.md",
     "spec_waived": false,
@@ -1508,17 +1516,21 @@
         "by": null,
         "at": null
       }
-    ]
+    ],
+    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
+    "invalidated_at": "2026-12-17"
   },
   "tools/snow-load.html": {
-    "hash": "84452260c2bc5350",
-    "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "hash": "839fa111d8170edf",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
+    "invalidated_at": "2026-12-17"
   },
   "tools/solar-sizing.html": {
     "hash": "d46074cbcac85701",
@@ -1531,30 +1543,34 @@
     "claims": []
   },
   "tools/state-trailer-brake-laws.html": {
-    "hash": "6e7f6e1bb773b02a",
-    "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "hash": "21ae46828acff9b9",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
+    "invalidated_at": "2026-12-17"
   },
   "tools/tire-date-code.html": {
-    "hash": "9f235ad46e485025",
-    "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "hash": "2d177c3a2fc8a882",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "0236e49d3d18ccd8"
+    "claims": "0236e49d3d18ccd8",
+    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
+    "invalidated_at": "2026-12-17"
   },
   "tools/watts-to-amps.html": {
-    "hash": "5e9f22cebdf01c02",
-    "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "hash": "0ce8f5efd6d35bbc",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/watts-to-amps.md",
     "spec_waived": false,
@@ -1647,7 +1663,9 @@
         "by": null,
         "at": null
       }
-    ]
+    ],
+    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
+    "invalidated_at": "2026-12-17"
   },
   "tools/weight-calculator.html": {
     "hash": "05fb93208a371599",

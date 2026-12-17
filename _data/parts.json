@@ -684,7 +684,7 @@
           "id": "lug-nuts-and-torque",
           "n": "Lug nuts and torque",
           "aka": "wheel torque|lug pattern",
-          "does": "clamp the wheel to the hub, and their torque is what keeps it there",
+          "does": "clamp the wheel to the hub. Torque to your axle or wheel maker's spec in a star pattern, and recheck after the first short drive",
           "fails": [
             "loosened by heat cycling",
             "over-torqued and stretched",
@@ -2709,7 +2709,7 @@
           "id": "water-system-winterizing",
           "n": "Water system winterizing",
           "aka": "antifreeze|blow out|winterize",
-          "does": "the antifreeze fill or air blow-out that pushes water out of every line before a freeze",
+          "does": "the antifreeze fill or air blow-out that pushes water out of every line before a freeze. Use only non-toxic RV antifreeze, never automotive antifreeze",
           "fails": [
             "antifreeze left in the fresh tank",
             "air blow-out missed a line",
@@ -3283,7 +3283,7 @@
           "id": "macerator-pump",
           "n": "Macerator pump",
           "aka": "macerator|sewage pump",
-          "does": "grinds toilet waste into slurry and pushes it through a garden hose to a dump station",
+          "does": "grinds toilet waste into slurry and pushes it through a dedicated discharge hose to a dump station, never a drinking-water hose",
           "fails": [
             "jammed impeller",
             "worn blades",
@@ -3677,7 +3677,7 @@
           "id": "diesel-air-heater",
           "n": "Diesel air heater",
           "aka": "diesel heater|Espar|Webasto|Chinese diesel heater|parking heater",
-          "does": "burns diesel from the fuel tank to heat the coach",
+          "does": "burns diesel from the fuel tank to heat the coach. Vent it outside, away from windows and doors, and keep a working CO alarm",
           "fails": [
             "will not ignite",
             "coked combustion chamber",
@@ -4080,7 +4080,7 @@
           "id": "portable-and-auxiliary-heat",
           "n": "Portable and auxiliary heat",
           "aka": "space heater|electric heater|buddy heater|propane heater",
-          "does": "a freestanding electric or propane heater brought in to warm a spot the furnace does not reach",
+          "does": "a freestanding electric or propane heater brought in to warm a spot the furnace does not reach. Never run an unvented propane model while you sleep",
           "fails": [
             "overloads the circuit",
             "tip-over switch",
@@ -7076,7 +7076,7 @@
           "id": "extend-a-stay-and-external-supply",
           "n": "Extend-a-stay and external supply",
           "aka": "extend a stay|portable tank kit|stay longer|fire pit|BBQ hookup",
-          "does": "a tee and hose that let you feed the coach's propane system from a portable tank or outside appliance",
+          "does": "a tee and hose to feed propane from a portable tank or outside appliance, never an indoor one, with listed fittings and leak-tested joints",
           "fails": [
             "leaking tee",
             "left connected while driving",

@@ -108,7 +108,7 @@
     "does": "the folding or powered stair treads that let you climb from the ground up through the entry door"
   },
   "extend-a-stay-and-external-supply": {
-    "does": "a tee and hose that let you feed the coach's propane system from a portable tank or outside appliance"
+    "does": "a tee and hose to feed propane from a portable tank or outside appliance, never an indoor one, with listed fittings and leak-tested joints"
   },
   "exterior-lighting": {
     "does": "the porch, scare and marker lamps on the outside walls and roof that light the ground and mark the coach's edges"
@@ -183,7 +183,7 @@
     "does": "valves at the lowest points of the water lines that open to dump the plumbing for winter"
   },
   "macerator-pump": {
-    "does": "grinds toilet waste into slurry and pushes it through a garden hose to a dump station"
+    "does": "grinds toilet waste into slurry and pushes it through a dedicated discharge hose to a dump station, never a drinking-water hose"
   },
   "microwave-and-convection": {
     "does": "a microwave that also runs a convection fan, browning and baking like an oven when set to that mode"
@@ -204,7 +204,7 @@
     "does": "the cable and winch mechanism in a pop-up that cranks the roof and bed ends up for camping"
   },
   "portable-and-auxiliary-heat": {
-    "does": "a freestanding electric or propane heater brought in to warm a spot the furnace does not reach"
+    "does": "a freestanding electric or propane heater brought in to warm a spot the furnace does not reach. Never run an unvented propane model while you sleep"
   },
   "propane-leak-detector": {
     "does": "a sensor mounted low inside the coach that sounds an alarm when propane vapor builds in the air"
@@ -360,7 +360,7 @@
     "does": "a cartridge or resin bed that pulls hardness minerals and taste out of the park water before it enters the tank"
   },
   "water-system-winterizing": {
-    "does": "the antifreeze fill or air blow-out that pushes water out of every line before a freeze"
+    "does": "the antifreeze fill or air blow-out that pushes water out of every line before a freeze. Use only non-toxic RV antifreeze, never automotive antifreeze"
   },
   "wheel-bearings": {
     "does": "the rollers and races pressed into the hub, letting the wheel turn on the spindle without grinding"

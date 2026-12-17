@@ -72,7 +72,13 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <li><b>Check the controller's limits before you pick a wiring layout.</b> Renogy states that however the panels are connected, the result must not exceed the controller's maximum input power, input voltage range or maximum input current. Victron warns that open circuit voltage rises at temperatures below 25 degrees Celsius, so the cold-weather figure is the one to check against the controller's ceiling, and says panels with optimizers must not be used at all, because in the worst case they cause irreparable damage to the charger.</li>
  <li><b>Check the cable size.</b> Renogy notes that the MC4 cables sold for this are typically 12 or 10 AWG with a 20 amp rating. Past that, a larger array needs a combiner rather than another Y branch.</li>
  </ol>
- <h2 id="a-portable-panel">A portable panel</h2>
+ <h2 id="fuses-and-wire">Fuses and wire</h2>
+<ol class="fix-steps">
+<li><b>Fuse the battery leg.</b> Put a DC-rated fuse or breaker on the wire between the controller and the battery, as close to the battery as you can mount it, sized to the controller manual.</li>
+<li><b>Fuse each string.</b> When three or more strings run in parallel, each string should have its own fuse. Check the panel manual for the rating.</li>
+<li><b>Size the battery cable to the controller.</b> Use cable rated for the controller's maximum output current.</li>
+</ol>
+<h2 id="a-portable-panel">A portable panel</h2>
  <ol class="fix-steps">
  <li><b>A folding suitcase panel is the simplest addition.</b> It comes with its own controller. Renogy's manual shows the connection: the included cable ends in alligator clips that attach directly to the battery terminals.</li>
  <li><b>Check the expansion rules before buying a second.</b> You can parallel a 100 watt suitcase with another of the same model on the controller it ships with. A 200 watt unit cannot be paralleled directly unless you replace that controller.</li>
