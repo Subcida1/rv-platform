@@ -166,7 +166,8 @@
     if (addSel && addBtn && chips) {
       addSel.innerHTML = '<option value="">Choose a state</option>' +
         DATA.allStates.map(function (pair) {
-          return '<option value="' + pair[0] + '">' + esc(pair[1]) + '</option>';
+          return '<option value="' + pair[0] + '">' + esc(pair[1]) +
+                 (byCode[pair[0]] ? '' : ' (not covered yet)') + '</option>';
         }).join('');
       var paintChips = function () {
         chips.innerHTML = route.map(function (code) {
