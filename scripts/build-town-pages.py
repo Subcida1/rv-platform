@@ -166,6 +166,14 @@ def towns_of(state):
             if key not in got:
                 got[key] = {"label": raw.strip(), "rows": []}
             got[key]["rows"].append(row)
+    # "n" is the count from `areas` alone. It decides whether a town gets a page, so adding
+    # based-here businesses below fills existing pages and never publishes new ones.
+    for t in got.values():
+        t["n"] = len(t["rows"])
+    for row in state["listings"]:
+        key = canonical(row.get("base") or "")
+        if key in got and not any(r is row for r in got[key]["rows"]):
+            got[key]["rows"].append(row)
     return got
 
 
@@ -201,7 +209,7 @@ def lede(rows, town, state_name):
         return ("%s has %s listed as covering it. %s works out of %s and names %s in the "
                 "towns it reaches." % (esc(town), what, esc(r["n"]), esc(r["base"]),
                                        esc(town)))
-    bits = ["%d RV repair businesses list %s among the towns they cover." % (n, esc(town))]
+    bits = ["%d RV repair businesses are based in %s or list it among the towns they cover." % (n, esc(town))]
     # THE SENTENCE HAS TO AGREE WITH ITS NUMBER (2026-11-01). "%d of them come to the RV or do
     # both, and %d work from a shop" reads correctly at "2 of them come" and wrong at "1 of them
     # come", which is what it said on 255 of the 950 town pages: a town with one mobile tech was
@@ -477,7 +485,7 @@ def plan(states):
             # THE SLICE. A town below the publishing threshold is not a page, and it is also
             # not a neighbour: linking to a page that does not exist would be a dead end, so
             # the filter is applied before the neighbour lists are built.
-            if len(t["rows"]) < MIN_LISTINGS:
+            if t["n"] < MIN_LISTINGS:
                 continue
             neigh = []
             if key in pts:
@@ -486,7 +494,7 @@ def plan(states):
                           len(towns[k]["rows"]))
                          for miles, k in d
                          if miles <= NEIGHBOUR_MILES
-                         and len(towns[k]["rows"]) >= MIN_LISTINGS][:NEIGHBOURS]
+                         and towns[k]["n"] >= MIN_LISTINGS][:NEIGHBOURS]
             jobs.append({"state_slug": slug, "state": st, "town_key": key,
                          "town": t["label"], "rows": t["rows"], "state_name": name,
                          "neigh": neigh, "coords": coords, "town_count": len(towns)})
