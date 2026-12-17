@@ -274,7 +274,7 @@
    "name": "Texas",
    "threshold": "4,500 lb gross",
    "shape": "exception",
-   "appliesTo": "a trailer, semitrailer or pole trailer of 4,500 lb gross or less need not have brakes; between 4,500 and 15,000 lb it still need not, if it is towed at no more than 30 mph",
+   "appliesTo": "a trailer, semitrailer or pole trailer of 4,500 lb gross or less need not have brakes; between 4,500 and 15,000 lb it still need not, if it is towed at no more than 30 mph. That is not a highway speed, so at normal speeds a trailer over 4,500 lb needs brakes",
    "section": "Texas Transportation Code 547.401",
    "url": "https://www.dps.texas.gov/section/commercial-vehicle-enforcement/brakes-required",
    "quote": "A trailer, semitrailer, or pole trailer is not required to have brakes if: its gross weight is 4,500 pounds or less; or its gross weight is heavier than 4,500 pounds but not heavier than 15,000 pounds, and it is drawn at a speed of not more than 30 miles per hour.",
