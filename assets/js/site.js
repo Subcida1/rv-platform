@@ -319,7 +319,7 @@
     still one click away in the menu beside it, but the button earns its place:
     it is the only filled CTA in the header and the one thing that names what the
     site is for. */
- '<span class="nav-cta"><span class="nav-cta-cap">Free tools</span><a class="btn btn-primary btn-sm" href="' + R(rt.tools) + '">RV tools</a></span>' +
+ '<span class="nav-cta"><a class="btn btn-primary btn-sm" href="' + R(rt.tools) + '">RV tools</a></span>' +
  '<button type="button" class="nav-find" aria-label="Search" aria-expanded="false" onclick="RV.toggleSearch(this)"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="9" r="5.5"/><path d="M13.2 13.2L17 17"/></svg></button>' +
  '<button type="button" class="burger" aria-label="Menu" onclick="RV.toggleMenu()"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h12M4 10h12M4 14h12"/></svg></button></div>' +
  '</div>' +
