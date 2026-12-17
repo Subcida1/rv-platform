@@ -55,6 +55,11 @@ OUT = ROOT / "assets" / "js" / "places.js"
 
 PLACE_FILE = "2024_Gaz_place_national.txt"
 MCD_FILE = "2024_Gaz_cousubs_national.txt"
+# The ZIP-code and county files. load() requires all five: a build without the ZIP files used
+# to write a table with zero ZIP areas and say nothing about it.
+ZCTA_FILE = "2024_Gaz_zcta_national.txt"
+COUNTY_FILE = "2024_Gaz_counties_national.txt"
+TAB20_FILE = "tab20_zcta520_county20_natl.txt"
 
 SOURCE_NOTE = "US Census Bureau 2024 Gazetteer files (public domain)"
 
@@ -116,7 +121,8 @@ def load():
     Returns places (key -> set of state codes), area (key, state -> square metres on land),
     and the counts of keys each source contributed.
     """
-    missing = [n for n in (PLACE_FILE, MCD_FILE) if not (SRC / n).exists()]
+    required = (PLACE_FILE, MCD_FILE, ZCTA_FILE, COUNTY_FILE, TAB20_FILE)
+    missing = [n for n in required if not (SRC / n).exists()]
     if missing:
         sys.exit("missing source files: %s\nrun: python3 scripts/build-coords.py --fetch"
                  % ", ".join(missing))
@@ -280,9 +286,7 @@ def zip_codes():
     Not the same question as zip_states(): that maps each to a STATE, this is only the set
     of numbers that exist. A number outside it is refused rather than answered by its prefix.
     """
-    f = SRC / "2024_Gaz_zcta_national.txt"
-    if not f.exists():
-        return set()
+    f = SRC / ZCTA_FILE
     return {r["GEOID"] for r in rows(f) if re.fullmatch(r"\d{5}", r["GEOID"])}
 
 
@@ -292,10 +296,8 @@ def zip_states():
     The same rule as that file: a ZIP area belongs to the state of the county it overlaps
     most on land. Only needed here to place a ZIP-only alias, so one entry per ZIP.
     """
-    co = SRC / "2024_Gaz_counties_national.txt"
-    rel = SRC / "tab20_zcta520_county20_natl.txt"
-    if not (co.exists() and rel.exists()):
-        return {}
+    co = SRC / COUNTY_FILE
+    rel = SRC / TAB20_FILE
     full, prefix = {}, {}
     for r in rows(co):
         full[r["GEOID"]] = r["USPS"]
