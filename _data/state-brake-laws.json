@@ -157,7 +157,7 @@
    "name": "Nevada",
    "threshold": "1,500 lb gross",
    "shape": "exception",
-   "appliesTo": "a trailer, semitrailer, house trailer or pole trailer of 3,000 lb gross or less is excepted, and below 1,500 lb gross no brakes are needed at all",
+   "appliesTo": "under 1,500 lb gross, no brakes are needed; over 3,000 lb, brakes on all wheels plus breakaway; from 1,500 to 3,000 lb the statute does not say plainly, because subsection 2 excepts trailers of 3,000 lb or less while subsection 9 requires service brakes on all wheels of trailers built after July 1, 1975 and excepts only those under 1,500 lb, so treat brakes as required from 1,500 lb",
    "extra": "Trailers built before July 1, 1975 also trigger on a ratio: 3,000 lb or more, or more than 40 percent of the towing vehicle.",
    "section": "Nevada Revised Statutes 484D.250",
    "url": "https://www.leg.state.nv.us/NRS/NRS-484D.html",
