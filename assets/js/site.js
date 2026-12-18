@@ -1386,6 +1386,37 @@ function initPrint() {
   window.addEventListener('afterprint', restore);
 }
 
+/* ---------- a #link opens the <details> it points at ----------
+   The guides hub (T, 2026-12-18) and the parts hub are closed <details> lists, and the header
+   menus link straight to a group: /guides/#water-and-plumbing. A fragment that lands on a closed
+   group shows a heading with nothing under it, so the target, and any closed <details> it sits
+   inside, is opened. Same-page links are caught on click too, because clicking the link you are
+   already on fires no hashchange. Closing a group by hand is left alone. */
+function initHashDetails() {
+  if (typeof window.addEventListener !== 'function' || !document.getElementById) return;
+  function openTarget() {
+    var id = ((window.location && window.location.hash) || '').slice(1);
+    if (!id) return;
+    try { id = decodeURIComponent(id); } catch (e) {}
+    var el = document.getElementById(id), d = el, opened = false;
+    while (d && d.nodeType === 1) {
+      if (d.tagName === 'DETAILS' && !d.open) { d.open = true; opened = true; }
+      d = d.parentNode;
+    }
+    if (opened && el.scrollIntoView) el.scrollIntoView();
+  }
+  window.addEventListener('hashchange', openTarget);
+  /* On the links themselves, not delegated from document: the page's one delegated click
+     handler belongs to initTracking, and the smoke test holds it to that. */
+  var links = document.querySelectorAll ? document.querySelectorAll('a[href*="#"]') : [];
+  for (var i = 0; i < links.length; i++) {
+    if (links[i].hash && links[i].pathname === window.location.pathname) {
+      links[i].addEventListener('click', function () { setTimeout(openTarget, 0); });
+    }
+  }
+  openTarget();
+}
+
 /* ---------- the video facade ----------
    Nothing from YouTube loads until the reader asks for it. The still frame is an
    image; the player is built here, on the click, so no YouTube script runs and no
@@ -1630,5 +1661,6 @@ function initTheme() {
  initTracking();
  initClaimForm();
  initPrint();
+ initHashDetails();
  initTheme();
 })();

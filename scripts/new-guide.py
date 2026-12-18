@@ -207,19 +207,21 @@ def main():
         # built were the only six that had it.
         if a.hub_section:
             # THE ARGUMENT MAY BE THE HEADING TEXT OR THE SECTION id. The markup is
-            # <h2 class="guide-group" id="heat-cool-and-appliances">Heating, cooling, and
-            # appliances</h2>, and the first version matched the text only -- so passing the id,
+            # <details class="parts-sys guide-sys" id="heat-cool-and-appliances"><summary><h2>Heating,
+            # cooling, and appliances</h2> since the hub's groups became closed lists (2026-12-18);
+            # it was a bare <h2 class="guide-group" id=...> before. The first version matched the
+            # text only -- so passing the id,
             # which is what the page's own anchors and every other tool use, reported NOT FOUND
             # and the tile had to be added by hand. Found 2026-10-15 on the three entry guides.
             m = None
-            for c in re.finditer(r'<h2 class="guide-group"(?: id="([^"]*)")?>([^<]*)</h2>', h):
+            for c in re.finditer(r'<details class="parts-sys guide-sys" id="([^"]*)">\s*<summary><h2>([^<]*)</h2>', h):
                 if a.hub_section in (c.group(1), c.group(2).strip()):
                     m = c
                     break
             if not m:
                 known = "; ".join(
                     "%s (id: %s)" % (c.group(2).strip(), c.group(1))
-                    for c in re.finditer(r'<h2 class="guide-group"(?: id="([^"]*)")?>([^<]*)</h2>', h))
+                    for c in re.finditer(r'<details class="parts-sys guide-sys" id="([^"]*)">\s*<summary><h2>([^<]*)</h2>', h))
                 print(f"  hub: section '{a.hub_section}' NOT FOUND -- add the tile by hand")
                 print(f"       sections on the hub: {known}")
             else:

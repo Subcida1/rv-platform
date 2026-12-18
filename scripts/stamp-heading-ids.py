@@ -36,12 +36,17 @@ def find_dupe_ids(path):
 
 def stamp_file(path, write):
     src = open(path, encoding='utf-8').read()
-    seen = {}
+    # every id already on the page counts, not only heading ids: a <details id="x">
+    # holding <h2>X</h2> must not end up with a second id="x"
+    seen = {k: True for k in re.findall(r'\bid\s*=\s*"([^"]+)"', src)}
     changed = 0
 
     def repl(m):
         nonlocal changed
         whole, tag, attrs, inner = m.group(0), m.group(1), m.group(2) or '', m.group(3)
+        if src[:m.start()].rstrip().endswith('<summary>'):
+            # the label of a <details> toggle: the <details> carries the id
+            return whole
         if re.search(r'\bid\s*=', attrs):
             # already has an id: record it for collision tracking, leave as-is
             existing = re.search(r'\bid\s*=\s*"([^"]*)"', attrs)
