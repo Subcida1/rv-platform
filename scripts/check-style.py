@@ -88,6 +88,10 @@ CENTER_OK = {
     # pointing at the guide that owns the detail. Same reason as .page-foot above -- he asked
     # for it centred, and a centred line is a decision that belongs in this list.
     '.crossref-note',
+    # ADDED 2026-12-18, at T's request, walking the hubs: "Basically, the headers you're putting at
+    # the top of the pages should be centered." The page header that carries the H1, and the
+    # directory map panel's H1 on the hub and every state page.
+    '.page-intro:has(> h1)', '.dm-panel h1',
 }
 
 # FROZEN, NOT ENDORSED. The rule (STYLE.md) is that a gradient marks something that leads

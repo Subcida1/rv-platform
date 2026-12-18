@@ -2871,6 +2871,15 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .lede{color:var(--text-2);font-size: var(--fs-lg);margin-top:16px}
 .lede.wide{font-size: var(--fs-lg);max-width:680px}
 .page-intro .back{font-size: var(--fs-sm)}
+/* PAGE HEADERS ARE CENTERED. T, 2026-12-18, walking the hubs one by one: "Basically, the headers
+   you're putting at the top of the pages should be centered." One rule on the shared header, so
+   every page that opens on a .page-intro with its title in it (the hubs, guides, manuals, tools,
+   about) gets the same treatment, and a new page cannot forget it. :has(> h1) keeps it to the
+   page's own header: a state page reuses .page-intro lower down for a paragraph of prose with no
+   title, and that stays left-aligned. A capped lede needs auto side margins, or it centers its
+   text inside a box that still hugs the left edge. */
+.page-intro:has(> h1){text-align:center}
+.page-intro:has(> h1) .lede,.page-intro:has(> h1) .man-lede{margin-left:auto;margin-right:auto}
 /* THE STATE PAGE'S PHOTOGRAPH. Ty, 2026-10-21: "i feel like the website is very text
    heavy ... id just like more imagery." Every state page carried no image at all while
    the photograph for it already existed for the hub tiles, recorded in
@@ -4318,6 +4327,8 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
 .guides-list{margin-top:26px}
 .guide-sys{scroll-margin-top:168px}
 .guide-sys > .guide-grid{padding:20px}
+/* The manuals hub's groups end on the system page, which carries what the cards leave out. */
+.guide-sys > .sys-more{margin:0;padding:0 20px 20px;font-size:var(--fs-sm)}
 @media(max-width:720px){
   .parts-intro{padding-top:16px}
   .parts-intro .lede{display:none}
@@ -5366,8 +5377,9 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 
 /* ================= STATE DIRECTORY: MAP WITH THE BUSINESSES UNDER IT (assets/js/dirmap.js) ================= */
 .dm{width:calc(100% - 32px);max-width:var(--maxw);margin:20px auto}
-.dm-panel .dir-title{margin:0 0 14px;font-size:var(--fs-xl);text-align:left}
-.dm-panel h1{margin-top:0}
+.dm-panel .dir-title{margin:0 0 14px;font-size:var(--fs-xl)}
+/* Centered with every other page header (T, 2026-12-18), the hub's and each state page's. */
+.dm-panel h1{margin-top:0;text-align:center}
 .dm-panel .dir-title-sub{font-size:var(--fs-sm)}
 .dm:not(.dm-live){max-width:640px}
 .dm:not(.dm-live) .dm-tools,.dm:not(.dm-live) .dm-map,.dm:not(.dm-live) .dm-list{display:none}
