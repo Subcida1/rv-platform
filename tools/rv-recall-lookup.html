@@ -88,9 +88,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     <p>The other half of the answer is the complaint file. A complaint is an owner's report rather than a finding by anyone, so a single one means little. A cluster of them on one component is sometimes what a recall is eventually made of, which is why they are shown beside the campaigns rather than hidden.</p>
 
     <h2>Why a motorhome's VIN is not the coach</h2>
-    <p>This is the fact that makes a plain RV VIN lookup unreliable, and it is worth two minutes before you use the tool. A motorhome is built on a chassis somebody else made, and the VIN belongs to that chassis. A Winnebago on a Ford E-450 decodes as a Ford, with a body class the federal service calls <em>Incomplete - Cutaway</em>. The recalls attached to that VIN are Ford's recalls, not Winnebago's.</p>
+    <p>A motorhome is built on a chassis somebody else made, and the VIN belongs to that chassis. A Winnebago on a Ford E-450 decodes as a Ford, with a body class the federal service calls <em>Incomplete - Cutaway</em>. The recalls attached to that VIN are Ford's recalls, not Winnebago's.</p>
     <p>The coach builder files its own campaigns under the coach make, and those are found by a make-and-model search rather than by the VIN. So a motorhome owner has two checks to make, and a trailer owner has one: a trailer's VIN is its own, assigned by the maker that built it.</p>
-    <p>Winnebago says this on its own recall page, which states plainly that it does not cover towables and does not cover the chassis. Forest River says the same thing about motorized units. The independent RV VIN decoders describe the split too. It is not a fringe concern.</p>
+    <p>Winnebago says this on its own recall page, which states plainly that it does not cover towables and does not cover the chassis. Forest River says the same thing about motorized units. The independent RV VIN decoders describe the split too.</p>
 
     <div id="rl-canada"></div>
 
@@ -103,12 +103,21 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     <p>Every recall has a campaign number, and it is the thread that runs through everything else: the federal report, the maker's notice, and the repair instruction the dealer works from. The number NHTSA publishes looks like <b>21V685000</b>, and the first six characters identify the campaign: the year, the letter V for a vehicle campaign, and the sequence number.</p>
     <p>The deepest federal document is the Part 573 report, which the manufacturer files within five working days of deciding a defect exists. It carries the defect description, the chronology, the production dates, the VIN range and the remedy. It is a PDF, it is public, and the campaign number is how you find it.</p>
 
+    <h2>If a recall applies</h2>
+    <ul>
+     <li>The repair is free. NHTSA monitors each recall so owners get a free remedy.</li>
+     <li>Take the campaign number to a dealer for that maker, or contact the maker, to book the repair.</li>
+     <li>The maker notifies registered owners by first-class mail within 60 days of telling NHTSA, so keep your registration and address current with them.</li>
+     <li>Until it is fixed, follow any interim safety instructions in the notice.</li>
+    </ul>
+
     <h2 id="find-vin">How to find your VIN</h2>
-    <p>On a motorhome it is on a sticker in the driver's door jamb, and on the chassis frame rail under the hood or the front of the cab. On a travel trailer or a fifth wheel it is on the front of the frame, on the road side, near the tongue. Every one of them is also on the certification label, which is the sticker carrying the weight ratings.</p>
+    <p>On a motorhome it is on a sticker in the driver's door jamb, and on the chassis frame rail under the hood or the front of the cab. On a travel trailer or a fifth wheel it is on the front of the frame, near the tongue. Every one of them is also on the certification label, which is the sticker carrying the weight ratings.</p>
     <p>The label is worth photographing while you are there. It is what a dealer, an insurer and a parts counter will all ask for.</p>
 
     <h2>What this does not cover</h2>
-    <p>Appliances. A refrigerator, a water heater, a generator and a portable heater are consumer products before they are RV parts, so their recalls are filed with the Consumer Product Safety Commission rather than with NHTSA. The <a class="link" href="/manuals/recalls">recalls and bulletins page</a> links that register alongside this tool.</p>
+    <p>Appliances. Appliance recalls are split. Some are filed with NHTSA as equipment recalls, with an E in the campaign number (Dometic's refrigerator recalls 06E-076 and 08E-032 are two), and a VIN search does not show those; others are filed with the Consumer Product Safety Commission. Search both by the appliance's brand and model. The <a class="link" href="/manuals/recalls">recalls and bulletins page</a> links that register alongside this tool.</p>
+    <p>Tires. NHTSA searches tires separately from vehicles, so a VIN search does not cover them. Use the tire search on NHTSA's recall site with the tire's brand and model.</p>
     <p>Service bulletins, too. A recall is a safety defect; a service bulletin is the maker telling its dealers how to handle something, and the federal government collects those alongside the recalls. They are indexed on the same page.</p>
     <p>And the Canadian database is a snapshot rather than a live query.</p>
 
@@ -119,14 +128,15 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
      <h3>Sources</h3>
      <ul>
       <li><a href="https://api.nhtsa.gov/" target="_blank" rel="noopener">NHTSA, the recalls API and its use policy</a>: the endpoint this tool asks, and the rule that the API is not to be used for bulk VIN lookups, which is why it checks one unit per request</li>
-      <li><a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA, Check for Recalls</a>: the federal lookup itself, where a campaign number finds the full report</li>
+      <li><a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA, Check for Recalls</a>: the federal lookup itself, where a campaign number finds the full report; what a VIN search does and does not show, the separate tire and equipment searches, the free remedy, first-class mail to registered owners within 60 days, and following interim safety guidance</li>
       <li><a href="https://vpic.nhtsa.dot.gov/decoder/" target="_blank" rel="noopener">NHTSA, vPIC VIN decoder</a>: the service that decodes the VIN, and the source of the body class that tells a cutaway chassis from a complete vehicle</li>
       <li><a href="https://vpic.nhtsa.dot.gov/downloads/" target="_blank" rel="noopener">NHTSA, vPIC standalone databases</a>: the monthly full catalogue, which is where the make and model lists come from</li>
       <li><a href="https://vinrcl.safercar.gov/vin/faq.jsp" target="_blank" rel="noopener">NHTSA, the SaferCar VIN lookup and its questions</a>: the VIN-specific surface, and what it says about a VIN that returns nothing</li>
       <li><a href="https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V826-4432.PDF" target="_blank" rel="noopener">NHTSA, a Part 573 safety recall report, campaign 24V826</a>: an example of the deepest federal document, carrying the defect, the chronology and the VIN range</li>
       <li><a href="https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/menu.aspx?lang=eng" target="_blank" rel="noopener">Transport Canada, Motor Vehicle Safety Recalls Database</a>: the Canadian system, searched by make, model or year</li>
-      <li><a href="https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/rss.aspx?lang=eng" target="_blank" rel="noopener">Transport Canada, the recalls feed</a>: the only machine-readable surface Canada publishes, and the source of the snapshot below</li>
+      <li><a href="https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/rss.aspx?lang=eng" target="_blank" rel="noopener">Transport Canada, the recalls feed</a>: the only machine-readable surface Canada publishes, and the source of the Canadian snapshot above</li>
       <li><a href="https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&amp;rn=2026460" target="_blank" rel="noopener">Transport Canada, recall record 2026-460</a>: a Canadian record in full, carrying the motor vehicle safety standard the recall is filed against</li>
+      <li><a href="https://www.dometic.com/en-us/lp/refrigerator-recall" target="_blank" rel="noopener">Dometic refrigerator recall notice, 06E-076 and 08E-032</a>: two appliance recalls filed with NHTSA as equipment campaigns</li>
       <li><a href="https://www.winnebago.com/owners/recall-vin-lookup" target="_blank" rel="noopener">Winnebago, recall VIN lookup</a>: a maker lookup covering recalls from 2004, and the clearest statement that it excludes towables and the chassis</li>
       <li><a href="https://www.newmarcorp.com/owners/safety-recalls" target="_blank" rel="noopener">Newmar, safety recalls and VIN lookup</a>: a lookup by VIN or by a six-digit coach number</li>
       <li><a href="https://www.brinkleyrv.com/service-campaigns/" target="_blank" rel="noopener">Brinkley RV, service campaign history</a>: the three campaign types named separately, which is what tells an owner whether a notice is a recall at all</li>
