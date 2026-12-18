@@ -493,14 +493,16 @@
     "claims": "f2c9a068f6c16e27"
   },
   "guides/rv-black-tank-clogged.html": {
-    "hash": "9a83a8ebba0ccc00",
-    "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "hash": "ee62ca5f23577ba7",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-black-tank-clogged.md",
     "spec_waived": false,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "guide standard pass part 1, Dec 18 2026: content edits, needs a fresh re-verify",
+    "invalidated_at": "2026-12-18"
   },
   "guides/rv-black-tank-routine.html": {
     "hash": "785f9e5ce9a1a39f",
