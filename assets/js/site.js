@@ -232,6 +232,7 @@
  '<div class="drop-col">' + dropHead('Calculators') +
  dropLink(rt.toolFuel, 'Fuel Cost', 'What a trip burns') +
  dropLink(rt.toolWatts, 'Watts to Amps', 'Any appliance label') +
+ dropLink(rt.toolShorePower, 'Shore Power Load', 'What the hookup can run') +
  dropLink(rt.toolSolar, 'Solar Sizing', 'Panels and battery bank') +
  dropLink(rt.toolLoan, 'RV Loan', 'Payments and APR') +
  dropLink(rt.calculator, 'Weight & Towing', 'Capacity against the 80% rule') +
@@ -340,6 +341,7 @@
  mmGroup('Tools', rt.tools,
    [['All 17 tools', rt.tools]],
    [['Calculators', [['Fuel cost', rt.toolFuel], ['Watts to amps', rt.toolWatts],
+     ['Shore power load', rt.toolShorePower],
      ['Solar sizing', rt.toolSolar], ['RV loan', rt.toolLoan],
      ['Weight & towing', rt.calculator], ['Battery runtime', rt.toolBattery],
      ['Roof snow load', rt.toolSnow], ['Tire date code', rt.toolTireAge],
