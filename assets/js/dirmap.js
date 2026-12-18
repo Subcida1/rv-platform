@@ -12,7 +12,7 @@
   var STATES = window.RV_DIR_STATES || [];
   var MAX_PHOTOS = 5, PAGE = 12, MAX_VIEW_STATES = 12, LOCAL_MILES = 3, ACROSS_MILES = 150;
   var USA = [[-125, 24], [-66, 50]];
-  var CLUSTER_PX = 48;   // screen distance inside which pins merge into one count; wider than any bubble
+  var CLUSTER_PX = 48;   // screen distance inside which pins merge into one count; wider than a pin or a 2-digit bubble
 
   function stateOf(code) {
     return STATES.filter(function (s) { return s.c === code; })[0] || null;
@@ -533,7 +533,7 @@
       if (v) b.insertAdjacentHTML('afterbegin', icon('mobile'));
       b.type = 'button';
       mark(b, [seed.r.base[1], seed.r.base[0]]);
-      var said = n + ' businesses here' + (v === n ? ', all come to you' : v ? ', ' + v + ' come to you' : '');
+      var said = n + ' businesses here' + (v === n ? ', all come to you' : v === 1 ? ', 1 comes to you' : v ? ', ' + v + ' come to you' : '');
       b.setAttribute('aria-label', said + '. Zoom in to see each one.');
       b.title = said;
       b.addEventListener('click', function (e) {
