@@ -158,7 +158,20 @@ ok(W.RV_DIR_STATES.length === 50 && off.length === 0,
   'every state count sits inside its state' + (off.length ? ': not ' + off.map(st => st.c).join(' ') : ''));
 
 ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
-ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
+ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).filter(f => f !== 'states.json').length === 50,
+  'every state has an outline');
+
+// The map outlines the state under its middle and opens the state tapped (states.json).
+const shapes = JSON.parse(read('assets/geo/states.json')).features;
+const codesIn = shapes.map(f => f.properties.c).sort().join(' ');
+ok(codesIn === W.RV_DIR_STATES.map(st => st.c).sort().join(' '), 'the country map has one shape per state');
+const ringsOf = f => [].concat(...f.geometry.coordinates);
+const owner = pt => shapes.filter(f => inside(pt, ringsOf(f))).map(f => f.properties.c);
+const wrong = W.RV_DIR_STATES.filter(st => owner(st.p).join() !== st.c);
+ok(wrong.length === 0, 'a point inside each state is found in that state\'s shape and no other (the outlined state)'
+  + (wrong.length ? ': not ' + wrong.map(st => st.c + '=' + owner(st.p).join('/')).join(' ') : ''));
+ok(shapes.every(f => ringsOf(f).every(r => r.every(p => p[0] < -60 && p[0] > -180 && p[1] > 15 && p[1] < 72))),
+  'no shape crosses the date line or leaves North America and Hawaii');
 const pages = fs.readdirSync(path.join(ROOT, 'directory')).filter(f => f.endsWith('.html'));
 ok(pages.length === 51 && pages.every(f => read('directory/' + f).includes('id="dm-map"')),
   'the hub and every state page carry the map');

@@ -1,6 +1,19 @@
 {
  "note": "End-of-content link block for each guide page (the flex/gap/spread button strip). Emitted by scripts/build-guide-next.py in the shared shell step. Rule: one TOOL link when a tool is the natural next step; otherwise a sibling GUIDE plus a MANUALS section. Every href must resolve (checked by check-ux.py).",
  "blocks": {
+  "food-storage": {
+   "links": [
+    {
+     "label": "RV refrigerator not cooling",
+     "href": "guides/rv-refrigerator-not-cooling"
+    },
+    {
+     "label": "Kitchen and appliance manuals",
+     "href": "manuals/kitchen-and-appliances"
+    }
+   ],
+   "why": "A warm fridge and the fridge makers' manuals are the next step after food storage."
+  },
   "battery-winter-storage": {
    "links": [
     {

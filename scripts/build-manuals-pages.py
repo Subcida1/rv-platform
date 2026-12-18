@@ -82,31 +82,8 @@ def icon(name, cls="ic"):
     return '<svg class="%s" aria-hidden="true"><use href="%s#ic-%s"/></svg>' % (cls, SPRITE, name)
 
 
-# Photo shelf tiles (2026-12-09, T approved every picture): photo on top, title and text below,
-# the same slot and classes as the home page shelves. All eight systems or none, so photos and
-# line icons never sit side by side. The coupler and sewer hose are the home page's own files.
-SHELF_PHOTO = {
-    "power-and-electrical": "shelf-power-center",
-    "water-and-plumbing": "shelf-under-sink",
-    "heating-and-cooling": "shelf-thermostat-cool",
-    "kitchen-and-appliances": "shelf-van-kitchen",
-    "exterior-and-body": "shelf-airstream-window",
-    "towing-and-running-gear": "shelf-coupler",
-    "sanitation-and-tanks": "shelf-sewer-hose",
-    "chassis-and-drivetrain": "shelf-axles",
-}
-SHELF_IMG = ('<img class="shelf-photo" src="assets/img/shelf/%s.jpg" alt="" '
-             'width="4" height="3" loading="lazy">')
-SHELF_CREDITS = (
-    '<p class="shelf-credits">Photo credits, each cropped: kitchen by '
-    '<a href="https://unsplash.com/photos/LOahyuzzeK4">Leo_Visions</a> and exterior by '
-    '<a href="https://unsplash.com/photos/ZrEdxOAkWx0">Katie Mont</a>, '
-    '<a href="https://unsplash.com/license">Unsplash License</a>.</p>')
-
-
 # How many maker names a tile shows before it says "and N more". Three fits two lines at this
 # width and is enough to answer "does this system have the thing in my coach".
-MAKERS_SHOWN = 3
 
 
 def sentence(t):
@@ -520,35 +497,105 @@ def row_html(r):
        types, esc(r["brand"]), host, esc(r["key"]), esc(r["covers"]), "".join(bits))
 
 
+# ONE GLYPH PER DOCUMENT, from the same sprite the guides hub draws its cards with, picked by what
+# the document covers. Eight cards in a row carrying one system glyph read as a list of the same
+# thing; the first match below wins, and a document that matches none carries its system's glyph.
+DOC_ICON = [
+    # Most specific first, with word boundaries, so "heat pumps" on an air conditioner, "fifth
+    # wheel" on a hitch and "weight distribution" on a hitch do not fall to a generic pattern.
+    (r"air condition|\bac\b|heat pump|zero breeze", "ac"),
+    (r"demand pump|water pump", "faucet"), (r"toilet|macerat", "toilet"),
+    (r"refrigerat|fridge|cooler", "fridge"), (r"water heater|tankless", "water-heater"),
+    (r"microwave", "microwave"), (r"generator|genset", "generator"), (r"solar", "panel-solar"),
+    (r"camera|satellite|antenna|booster|radio|\btv\b|tracvision", "plug"),
+    (r"tire pressure|tireminder|\btires?\b|load and inflation|load limits|load and pressure", "tire"),
+    (r"stabi-?lizer|smart-level|level-lite", "jack"),
+    (r"fifth wheel hitch|weight distribution|sway|tow bar|baseplate|coupler|\bhitch", "hitch"),
+    (r"helper spring|suspension|axle|running gear|\bchassis\b", "chassis"),
+    (r"\btow", "hitch"), (r"stabiliz|leveling|\bjacks?\b", "jack"),
+    (r"batter|power station", "battery"),
+    (r"inverter|converter|charger|power cent|distribution panel|surge|transfer switch", "plug"),
+    (r"furnace|hydronic|heater", "thermometer"),
+    (r"\brange\b|cooktop|stove|oven|griddle|grill", "stove"), (r"wash|laundry|dryer", "washer"),
+    (r"awning", "awning"), (r"slide-out|slideout|slide room|\bslides?\b", "slide-out"),
+    (r"\broof|ladder|\bracks?\b|carrier", "roof"), (r"window", "window"),
+    (r"\bdoors?\b|\blocks?\b", "door"), (r"\bwheels?\b", "tire"), (r"brake", "stop"),
+    (r"sewer|hose|waste valve", "sewer-hose"), (r"\bpumps?\b|faucet|fitting|plumbing", "faucet"),
+    (r"filter|fresh-water|fresh water", "droplet"), (r"\btanks?\b", "water-tank"),
+    (r"engine|transmission|drivetrain", "gears"), (r"propane|lp gas", "propane"),
+]
+
+
+def doc_icon(r):
+    # A shared document center (Lippert's covers six systems) names every category it holds, so
+    # its card takes the system's own icon rather than whichever category the text names first.
+    if "one document center" in r["covers"]:
+        return SYSTEM_ICON.get(r["system"], "wrench")
+    text = (r["covers"] + " " + r["title"]).lower()
+    for pattern, name in DOC_ICON:
+        if re.search(pattern, text):
+            return name
+    return SYSTEM_ICON.get(r["system"], "wrench")
+
+
+def check_hub_once(rows, groups):
+    """Every document in the corpus is on the hub exactly once: a row missing from its system's group
+    is a manual a reader browsing cannot reach, and a row listed twice is a group built wrong. Counted
+    per system, because one maker's document center can be a row in several systems (Lippert's is
+    six), each a different category of the same library."""
+    total = sum(g.count('<a class="card guide-card"') for g in groups.values())
+    if total != len(rows):
+        raise SystemExit("manuals hub: %d cards for %d documents" % (total, len(rows)))
+    for r in rows:
+        n = groups[r["system"]].count('href="%s"' % esc(r["url"]))
+        if n != 1:
+            raise SystemExit("manuals hub: %s appears %d times in %s, expected once"
+                             % (r["url"], n, r["system"]))
+
+
 def hub(rows, oem_count, model_count=0):
     n_brands = len({r["brand"] for r in rows})
     desc = meta_desc("RV owner's manuals, service manuals, parts lists and wiring diagrams "
                      "from the makers themselves. %d sources across %d equipment makers"
                      % (len(rows), n_brands))
-    counts = Counter(r["system"] for r in rows)
 
-    tiles = []
+    # THE HUB IS LAID OUT LIKE THE GUIDES HUB. T, 2026-12-18, on this page: "take the images off of
+    # the manuals cards and make it lay the manuals index layout similar to the tools or directory or
+    # guides indexes ... keep it with icons and cards instead of trying to put images on there,
+    # because the images just crowd it too much." So the eight photo tiles are gone and each system is
+    # a closed group, the same <details> the guides and parts hubs use, holding one icon card per
+    # document. Every document appears exactly once (check_hub_once below proves it), each card goes
+    # straight to the maker's page, and each group ends on its system page, which keeps the document
+    # types, what each one is keyed by and the gate notes the cards leave out.
+    by_system = {slug: [r for r in rows if r["system"] == slug] for slug, _ in R.SYSTEMS}
+    groups, jump = {}, []
     for slug, title in R.SYSTEMS:
-        n = counts.get(slug, 0)
-        makers = sorted({r["brand"] for r in rows if r["system"] == slug})
-        b = len(makers)
-        # WHAT IS ACTUALLY IN IT, NAMED. The count says how many; the names say which, and
-        # "does this system have the thing in my coach" is the question a reader is asking.
-        shown = ", ".join(makers[:MAKERS_SHOWN])
-        rest = b - min(MAKERS_SHOWN, b)
-        if rest:
-            shown += " and %d more" % rest
-        tiles.append("""        <a class="card guide-card man-tile" href="manuals/%s.html">
-          <div class="guide-ic">%s</div>
-          <div class="guide-body">
-            <div class="guide-title">%s</div>
-            <div class="guide-meta">%s</div>
-            <div class="man-tile-count">%d documents from %d makers</div>
-            <div class="man-tile-makers">%s</div>
-            <div class="guide-go">Open &#8594;</div>
-          </div>
-        </a>""" % (slug, SHELF_IMG % SHELF_PHOTO[slug] + icon(SYSTEM_ICON.get(slug, "wrench")),
-                    esc(title), esc(BLURB[slug]), n, b, esc(shown)))
+        docs = by_system[slug]
+        makers = Counter(r["brand"] for r in docs)
+        cards = []
+        for r in docs:
+            # A maker with two documents in one system is named by the document, so the two cards
+            # cannot read as one listed twice.
+            name = r["title"] if makers[r["brand"]] > 1 else r["brand"]
+            cards.append("""<a class="card guide-card" href="%s" target="_blank" rel="noopener">
+  <div class="guide-ic" aria-hidden="true">%s</div>
+  <div class="guide-body">
+  <div class="guide-title">%s</div>
+  <div class="guide-meta">%s</div>
+  </div>
+  </a>""" % (esc(r["url"]), icon(doc_icon(r)), esc(name), esc(r["covers"])))
+        n, b = len(docs), len(makers)
+        jump.append('   <li><a href="manuals/#%s">%s</a></li>' % (slug, esc(title)))
+        groups[slug] = ("""<details class="parts-sys guide-sys" id="%s">
+<summary><h2>%s</h2> <span class="sys-note">%s</span> <span class="parts-n">%d</span></summary>
+<div class="guide-grid">
+%s
+</div>
+<p class="sys-more"><a class="link" href="manuals/%s.html">All %d %s documents from %d %s, with what each covers</a></p>
+</details>""" % (slug, esc(title), esc(BLURB[slug]), n, "\n".join(cards), slug, n,
+                 esc(title.lower()), b, "maker" if b == 1 else "makers"))
+    check_hub_once(rows, groups)
+    groups = [groups[slug] for slug, _ in R.SYSTEMS]
 
     collection = {
         "@context": "https://schema.org", "@type": "CollectionPage",
@@ -575,6 +622,14 @@ def hub(rows, oem_count, model_count=0):
     document.</p>
     <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Jan 1, 2026.</p>
   </div>
+
+ <nav class="hub-jump" aria-label="Jump to a system">
+ <div class="wrap">
+  <ul>
+%s
+  </ul>
+ </div>
+ </nav>
 
   <div class="sec pad-10-0">
     <div class="wrap">
@@ -635,11 +690,9 @@ def hub(rows, oem_count, model_count=0):
 
   <div class="sec pad-26">
     <div class="wrap">
-      <h2 class="man-h2">Browse by system</h2>
-      <div class="guide-grid man-grid">
+<div class="parts-list guides-list">
 %s
-      </div>
-      %s
+</div>
     </div>
   </div>
 
@@ -698,7 +751,7 @@ def hub(rows, oem_count, model_count=0):
       </div>
     </div>
   </div>
-""" % (len(rows), n_brands, model_count, "\n".join(tiles), SHELF_CREDITS, oem_count)
+""" % ("\n".join(jump), len(rows), n_brands, model_count, "\n".join(groups), oem_count)
 
     # NO BREADCRUMBLIST HERE. build-shell.mjs emits the page's crumbs block, and that block
     # carries its own BreadcrumbList matching the trail a reader sees. This generator emitted a

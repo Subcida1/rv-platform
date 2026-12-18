@@ -398,7 +398,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/food-storage.html": {
-    "hash": "7a6ca38e9bc36054",
+    "hash": "1c51cb9e2bb51fd8",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -636,7 +636,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-furnace-carbon-monoxide.html": {
-    "hash": "ebacdb82d5bf0b61",
+    "hash": "269f55878b7bd7ed",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -769,7 +769,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-outlets-not-working.html": {
-    "hash": "d456c3250a5505df",
+    "hash": "943541aa1801e32f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -893,7 +893,7 @@
     "claims": "8557baaf9b567d43"
   },
   "guides/rv-solar-basics.html": {
-    "hash": "7071f74b79aa068d",
+    "hash": "80ea00858ec495d4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -926,7 +926,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "4776532faf98f241",
+    "hash": "dc46541e0f1e8e68",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -950,7 +950,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-capacity.html": {
-    "hash": "0db9866cf79fd054",
+    "hash": "4c130d6ce48a7e5f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -962,7 +962,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-trailer.html": {
-    "hash": "d47d901aaca63498",
+    "hash": "1109b4c26f332ca5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1032,7 +1032,7 @@
     "claims": "18cbb61bba603005"
   },
   "guides/rv-water-pressure.html": {
-    "hash": "c78faeec64746b9e",
+    "hash": "f0f93c43d7b3c8c2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1063,7 +1063,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/tires-winter.html": {
-    "hash": "df1198a2cff4fe17",
+    "hash": "d75bbbd4337c7765",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1134,7 +1134,7 @@
     "sources": []
   },
   "manuals/index.html": {
-    "hash": "4ab75c127393979a",
+    "hash": "a6f10aa21c7ced09",
     "status": "unverified",
     "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). FIVE findings, none applied. Four are the 'linked at the source' family that _todo/W19-CALIBRATION-SET.md already records as ONE decision awaiting Ty's ruling ('Every row links the maker's own page or document.', its repeat in the 'need an account or a fee' card, 'The maker documents behind each part' in the nav, and 'Every system, linked at the maker' in the nav) -- a session does not rule on that cluster. The fifth, 'the federal file of manufacturer communications', is a source named without being named and is a candidate when that cluster is ruled on. Rules 1, 2, 3, 5 and 6 came back clean, and the reviewer verified every count against the data: 110 documents and libraries across 94 makers and 654 model lines, the eight tile sums (34+7+8+13+7+27+6+8 = 110), each 'and N more', 44 manufacturers from 1973 to 2027, numberOfItems 8, and the parts nav's 157.",
     "verified_at": null,
@@ -1436,7 +1436,7 @@
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "92c176a29a04c851",
+    "hash": "e35fb0aa4bb0cfed",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1546,7 +1546,7 @@
     "claims": []
   },
   "tools/state-trailer-brake-laws.html": {
-    "hash": "21fe480dba86a176",
+    "hash": "d71d0befa6da84d7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1586,7 +1586,7 @@
     "claims": []
   },
   "tools/watts-to-amps.html": {
-    "hash": "98ae77a7bf7148a9",
+    "hash": "4b1dae0092344eb0",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
