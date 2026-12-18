@@ -840,15 +840,13 @@
   },
   "guides/rv-refrigerator-not-cooling.html": {
     "hash": "646d4bda316360aa",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "status": "verified",
+    "verified_by": "Claude Duet (Opus 5.5), independent re-verify in a fresh context on Ty's standing approval of 2026-12-18; whole page read, the part 2 batch 3 edits (FoodSafety.gov targets, defrost thickness, CO line, leveling link) checked against the opened sources",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": "_specs/rv-refrigerator-not-cooling.md",
     "spec_waived": false,
-    "claims": "766d76473220c008",
-    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 3): content edited, needs re-verify by a fresh session",
-    "invalidated_at": "2026-12-18"
+    "claims": "766d76473220c008"
   },
   "guides/rv-roof-leak-repair.html": {
     "hash": "a8633bbc6832327e",
