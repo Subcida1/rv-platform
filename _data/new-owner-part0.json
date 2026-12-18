@@ -42,7 +42,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "The manufacturers disagree, and anybody who tells you there is one answer is repeating a rule nobody publishes. Goodyear's service bulletin says <b>\"6 years\"</b> from the date of manufacture. Michelin says inspect from five years and replace by ten. NHTSA describes manufacturer practice as six to ten."
+       "html": "The tire makers give different limits. Goodyear's service bulletin says to replace a tire after <b>6 years</b> in service, counted from the DOT date when you do not know when it went on. Michelin says inspect from five years and replace by ten. NHTSA describes manufacturer practice as six to ten."
       },
       {
        "kind": "callout",
