@@ -640,7 +640,7 @@
      "href": "manuals/exterior-and-body"
     }
    ],
-   "why": "Once the walk finds water, the leak repair guide takes over."
+   "why": "Once the inspection finds water, the leak repair guide takes over."
   },
   "rv-hail-and-storm-safety": {
    "links": [
@@ -653,7 +653,7 @@
      "href": "manuals/exterior-and-body"
     }
    ],
-   "why": "After a storm, the roof walk is the next check."
+   "why": "After a storm, the roof check comes next."
   },
   "rv-propane-leak-test": {
    "links": [
@@ -666,7 +666,20 @@
      "href": "manuals/heating-and-cooling"
     }
    ],
-   "why": "A leak check leads to the detector signals and the furnace guides."
+   "why": "A leak check leads to the detector signals and the heating manuals."
+  },
+  "de-winterize-rv": {
+   "links": [
+    {
+     "label": "RV propane leak test",
+     "href": "guides/rv-propane-leak-test"
+    },
+    {
+     "label": "RV roof inspection",
+     "href": "guides/rv-roof-inspection"
+    }
+   ],
+   "why": "Once the water and power are back, leak test the propane, then check the roof."
   },
   "spring-rv-checklist": {
    "links": [
