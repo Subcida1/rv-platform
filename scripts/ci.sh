@@ -27,6 +27,12 @@ for _cb in /home/user/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome \
            /home/user/.hermes/tools/chromium-1208/chrome-linux64/chrome; do
   if [ -x "$_cb" ]; then export CHROME_BIN="$_cb --no-sandbox"; break; fi
 done
+# Laptop (Ares) has a normal system Chrome and no flatpak. Use it when none of the paths above
+# exist, never on CI (GitHub's runner has its own Chrome and its own settings) and never over a
+# CHROME_BIN the caller already set.
+if [ -z "${CHROME_BIN:-}" ] && [ -z "${CI:-}" ] && [ -x /usr/bin/google-chrome ]; then
+  export CHROME_BIN="/usr/bin/google-chrome --no-sandbox"
+fi
 # A step that already passed on identical inputs is skipped, and a passing step prints one
 # line; its full output appears only when it fails. CI_FULL=1 reruns everything, CI_VERBOSE=1
 # prints everything. scripts/ci_cache.py says what each scope leaves out of the inputs.
