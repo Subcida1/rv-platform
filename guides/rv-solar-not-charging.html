@@ -6,7 +6,7 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/guides/rv-solar-not-charging">
  <title>RV Solar Not Charging: Controller or Panel</title>
  <meta name="description" content="RV solar not charging the battery? Work the path from the panel to the controller to the battery, and know which readings should be there at each step.">
- <link rel="stylesheet" href="assets/css/style.css?v=88a1e470">
+ <link rel="stylesheet" href="assets/css/style.css?v=43bf50bb">
  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -151,7 +151,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <h2 id="the-settings-that-decide-whether-it-charges">The settings that decide whether it charges</h2>
 <p>Match the controller to your battery maker's figures. A preset may not match.</p>
-<table>
+<div class="table-scroll"><table>
 <tbody>
 <tr><th>Lithium maker</th><th>Absorption</th><th>Float</th><th>Absorption ends</th></tr>
 <tr><td>Victron (12.8 volt battery)</td><td>14.2 V (14.0 to 14.4 permitted)</td><td>13.5 V</td><td>Fixed 2 hours on its solar controllers' LiFePO4 setting, tail current set to 0 amps for cell balancing</td></tr>
@@ -159,7 +159,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <tr><td>Epoch</td><td>14.2 to 14.4 V (bulk and absorption)</td><td>Disabled, or 13.3 to 13.6 V</td><td>Current falls to C/20, or 15 minutes, whichever comes first</td></tr>
 <tr><td>Renogy Rover Li preset</td><td>14.4 V boost</td><td>None</td><td>Single boost figure</td></tr>
 </tbody>
-</table>
+</table></div>
 <ol class="fix-steps">
 <li><b>Turn equalization off.</b> Victron's controller manual says not to equalize gel, AGM, VRLA or lithium. Epoch says it must be disabled for LiFePO4, Battle Born lists it as disabled, and Renogy allows it only if the battery maker does.</li>
 <li><b>Turn temperature compensation off for lithium.</b> Victron asks for disabled or 0 mV per degree. Renogy says not to connect the temperature sensor to a LiFePO4 battery with its own battery management system (BMS).</li>
@@ -205,7 +205,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p>A shunt is a very low resistance resistor in the negative cable, usually between the battery and all loads and chargers. The monitor reads the voltage drop across it: Xantrex's 500 amp, 50 millivolt shunt makes 50 millivolts at 500 amps.</p>
 <p>A Hall effect sensor measures current without being wired in. Maretron's slips over the cable, needs calibrating with no current flowing, and can drift slightly at zero current with temperature, which over time can look like slow discharge.</p>
 <p>The makers disagree on which method is better, and each is selling something. Bogart says its shunt monitor is more accurate and stable than Hall effect ones. Balmar's no-shunt product argues amp-hour counting is inherently inaccurate and its error compounds without regular resets. Balmar says its shunt-based product avoids the drift over partial charge cycles that traditional shunt monitors have.</p>
-<table>
+<div class="table-scroll"><table>
 <tbody>
 <tr><th>Monitor</th><th>Published accuracy</th></tr>
 <tr><td>Victron, with a 500 amp shunt</td><td>Current 0.4 percent, voltage 0.3 percent, state of charge 0.1 percent</td></tr>
@@ -214,7 +214,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <tr><td>Maretron, with included sensor</td><td>Current 1 percent, battery sense voltage 100 millivolts</td></tr>
 <tr><td>Balmar no-shunt</td><td>Conflicting: 5 percent (manual), 3 percent after six months (product page), plus or minus 10 percent charging and 5 percent discharging (spec table)</td></tr>
 </tbody>
-</table>
+</table></div>
 </details>
 <h2 id="parts-for-this-job">Parts for this job</h2>
 <p>The parts page lists <a href="/parts/#part-solar-panels">solar panels</a>, <a href="/parts/#part-solar-charge-controller">the charge controller</a>, <a href="/parts/#part-house-battery">the house battery</a>, <a href="/parts/#part-battery-monitor-and-shunt">battery monitors and shunts</a> and <a href="/parts/#part-fuses">fuses</a>, each with the makers, maker manuals and the guides that cover it.</p>

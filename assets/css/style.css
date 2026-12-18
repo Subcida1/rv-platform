@@ -1788,7 +1788,7 @@ footer a:hover{color:var(--text-inv)}
      padding so the icon is not a 14px sliver on a 360px row. It is a button, so the
      .util a rule above does not reach it. */
   .util .mode-toggle{padding:12px 0;min-height:44px}
-  .util .mode-toggle::after{inset:-2px -10px}
+  .util .mode-toggle::after{inset:-2px -15px}
 }
 @media(max-width:520px){
   .cat-grid,.camp-grid,.part-grid{grid-template-columns:minmax(0,1fr)}
@@ -2713,7 +2713,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 /* TWO ROWS, ONE TANK EACH. Ty, 2026-10-14: "Put the Grey and Black tanks check boxes / drop
    downs on two seperate rows." As a wrapping flex row the two tanks sat side by side wherever
    there was width; as a two-column grid each tank owns its row and the selects line up. */
-.waste-grid{display:grid;grid-template-columns:max-content max-content;gap:12px;align-items:center}
+.waste-grid{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:12px;align-items:center}
 .waste-box{display:flex;align-items:center;gap:8px;font-size: var(--fs-sm);color:var(--text);font-weight:700;cursor:pointer;padding:8px 12px;min-height:44px;border:1px solid var(--border);border-radius:9px;background:var(--surface)}
 .waste-box:hover{border-color:var(--border-2)}
 .waste-box input{width:17px;height:17px;accent-color:var(--c-sky);cursor:pointer}
@@ -5556,3 +5556,39 @@ details.g-sec{margin:0}
   .g-on .g-bar button,.g-on .no-body>.g-index{display:none}
 }
 @media print{.g-bar,.g-rail,.g-search,.g-save,.g-top,.g-sheet{display:none}}
+
+/* ============================================================
+   MOBILE PASS (2026-12-18). Every page type measured at 360, 390 and 414 portrait and
+   740 landscape, plus lab speed runs. Each rule below fixes one measured problem.
+   ============================================================ */
+
+/* The directory map, its search and its list are built by dirmap.js after the first paint,
+   so the lede and the state photograph painted first and were then pushed a full screen
+   down. Lab layout shift on /directory/ and a state page was 0.85 (0.1 is the good line).
+   Holding one screen for the block while the script runs keeps what paints first in place.
+   Only where script runs: without it the block stays one heading tall. */
+@media (scripting:enabled){.dm{min-height:100vh;min-height:100svh}}
+
+/* iOS zooms the whole page into any text field set under 16px, and does not zoom back out.
+   These fields were 13 to 14.5px: the add-your-business form, the directory state picker,
+   the manuals search and the battery tool's custom rows. Touch screens only, so the desktop
+   type scale is unchanged. */
+@media (pointer:coarse){
+  .fld input:not([type=checkbox]):not([type=radio]):not([type=file]),.fld select,.fld textarea,
+  .dm-near select,.man-search .search-bar input,.man-search input,
+  input.ldg-w-in,input.ldg-h-in{font-size:var(--fs-lg)}
+}
+
+/* Tap targets that measured under 24px tall on a phone. */
+@media (pointer:coarse){
+  /* The manual and parts links on each model row of the brand list were 19px tall, with the
+     next row's links a few pixels below. */
+  .mm-links a{display:inline-block;padding:10px 2px}
+  /* "22 model lines" opened the list from a 21px strip. */
+  .man-models>summary{padding:12px 0}
+  /* Checkboxes drawn at 13 to 18px. Each sits in its label, which also toggles it. */
+  .claim-license input,input.ldg-subbox,.check-field input,.ldg-edit input{width:24px;height:24px}
+}
+/* Weight calculator: the app mounts into an empty box after its script loads, which pushed the
+   footer down a full screen (layout shift 0.6 on phones). Hold a screen of space until it mounts. */
+#towsafe-app:empty{min-height:100vh;min-height:100svh}
