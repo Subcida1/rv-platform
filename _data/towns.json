@@ -43,7 +43,7 @@
    "slug": "cullman",
    "town": "Cullman",
    "url": "/directory/alabama/cullman",
-   "count": 4
+   "count": 5
   },
   {
    "state": "AL",
@@ -64,7 +64,7 @@
    "slug": "gadsden",
    "town": "Gadsden",
    "url": "/directory/alabama/gadsden",
-   "count": 2
+   "count": 4
   },
   {
    "state": "AL",
@@ -78,7 +78,7 @@
    "slug": "birmingham",
    "town": "Birmingham",
    "url": "/directory/alabama/birmingham",
-   "count": 2
+   "count": 4
   },
   {
    "state": "AL",
@@ -141,14 +141,14 @@
    "slug": "tuscaloosa",
    "town": "Tuscaloosa",
    "url": "/directory/alabama/tuscaloosa",
-   "count": 3
+   "count": 4
   },
   {
    "state": "AK",
    "slug": "anchorage",
    "town": "Anchorage",
    "url": "/directory/alaska/anchorage",
-   "count": 7
+   "count": 8
   },
   {
    "state": "AK",
@@ -197,7 +197,7 @@
    "slug": "phoenix",
    "town": "Phoenix",
    "url": "/directory/arizona/phoenix",
-   "count": 6
+   "count": 7
   },
   {
    "state": "AZ",
@@ -211,7 +211,7 @@
    "slug": "mesa",
    "town": "Mesa",
    "url": "/directory/arizona/mesa",
-   "count": 7
+   "count": 13
   },
   {
    "state": "AZ",
@@ -225,7 +225,7 @@
    "slug": "gilbert",
    "town": "Gilbert",
    "url": "/directory/arizona/gilbert",
-   "count": 6
+   "count": 7
   },
   {
    "state": "AZ",
@@ -239,14 +239,14 @@
    "slug": "peoria",
    "town": "Peoria",
    "url": "/directory/arizona/peoria",
-   "count": 7
+   "count": 8
   },
   {
    "state": "AZ",
    "slug": "surprise",
    "town": "Surprise",
    "url": "/directory/arizona/surprise",
-   "count": 7
+   "count": 9
   },
   {
    "state": "AZ",
@@ -260,14 +260,14 @@
    "slug": "avondale",
    "town": "Avondale",
    "url": "/directory/arizona/avondale",
-   "count": 5
+   "count": 6
   },
   {
    "state": "AZ",
    "slug": "glendale",
    "town": "Glendale",
    "url": "/directory/arizona/glendale",
-   "count": 5
+   "count": 8
   },
   {
    "state": "AZ",
@@ -330,14 +330,14 @@
    "slug": "buckeye",
    "town": "Buckeye",
    "url": "/directory/arizona/buckeye",
-   "count": 2
+   "count": 4
   },
   {
    "state": "AZ",
    "slug": "tucson",
    "town": "Tucson",
    "url": "/directory/arizona/tucson",
-   "count": 5
+   "count": 13
   },
   {
    "state": "AZ",
@@ -456,7 +456,7 @@
    "slug": "springdale",
    "town": "Springdale",
    "url": "/directory/arkansas/springdale",
-   "count": 4
+   "count": 6
   },
   {
    "state": "AR",
@@ -491,21 +491,21 @@
    "slug": "hot-springs",
    "town": "Hot Springs",
    "url": "/directory/arkansas/hot-springs",
-   "count": 4
+   "count": 5
   },
   {
    "state": "AR",
    "slug": "little-rock",
    "town": "Little Rock",
    "url": "/directory/arkansas/little-rock",
-   "count": 3
+   "count": 5
   },
   {
    "state": "AR",
    "slug": "texarkana",
    "town": "Texarkana",
    "url": "/directory/arkansas/texarkana",
-   "count": 3
+   "count": 4
   },
   {
    "state": "AR",
@@ -540,14 +540,14 @@
    "slug": "conway",
    "town": "Conway",
    "url": "/directory/arkansas/conway",
-   "count": 3
+   "count": 6
   },
   {
    "state": "AR",
    "slug": "cabot",
    "town": "Cabot",
    "url": "/directory/arkansas/cabot",
-   "count": 2
+   "count": 3
   },
   {
    "state": "AR",
@@ -568,7 +568,7 @@
    "slug": "searcy",
    "town": "Searcy",
    "url": "/directory/arkansas/searcy",
-   "count": 2
+   "count": 3
   },
   {
    "state": "AR",
@@ -638,7 +638,7 @@
    "slug": "redding",
    "town": "Redding",
    "url": "/directory/california/redding",
-   "count": 4
+   "count": 6
   },
   {
    "state": "CA",
@@ -771,7 +771,7 @@
    "slug": "lodi",
    "town": "Lodi",
    "url": "/directory/california/lodi",
-   "count": 2
+   "count": 3
   },
   {
    "state": "CA",
@@ -890,21 +890,21 @@
    "slug": "palm-desert",
    "town": "Palm Desert",
    "url": "/directory/california/palm-desert",
-   "count": 2
+   "count": 3
   },
   {
    "state": "CA",
    "slug": "murrieta",
    "town": "Murrieta",
    "url": "/directory/california/murrieta",
-   "count": 2
+   "count": 4
   },
   {
    "state": "CA",
    "slug": "riverside",
    "town": "Riverside",
    "url": "/directory/california/riverside",
-   "count": 2
+   "count": 5
   },
   {
    "state": "CA",
@@ -918,7 +918,7 @@
    "slug": "escondido",
    "town": "Escondido",
    "url": "/directory/california/escondido",
-   "count": 2
+   "count": 3
   },
   {
    "state": "CA",
@@ -939,14 +939,14 @@
    "slug": "indio",
    "town": "Indio",
    "url": "/directory/california/indio",
-   "count": 2
+   "count": 3
   },
   {
    "state": "CA",
    "slug": "temecula",
    "town": "Temecula",
    "url": "/directory/california/temecula",
-   "count": 2
+   "count": 4
   },
   {
    "state": "CA",
@@ -967,14 +967,14 @@
    "slug": "corona",
    "town": "Corona",
    "url": "/directory/california/corona",
-   "count": 2
+   "count": 3
   },
   {
    "state": "CA",
    "slug": "pomona",
    "town": "Pomona",
    "url": "/directory/california/pomona",
-   "count": 2
+   "count": 3
   },
   {
    "state": "CA",
@@ -995,14 +995,14 @@
    "slug": "san-diego",
    "town": "San Diego",
    "url": "/directory/california/san-diego",
-   "count": 3
+   "count": 5
   },
   {
    "state": "CA",
    "slug": "oceanside",
    "town": "Oceanside",
    "url": "/directory/california/oceanside",
-   "count": 3
+   "count": 6
   },
   {
    "state": "CA",
@@ -1016,7 +1016,7 @@
    "slug": "los-angeles",
    "town": "Los Angeles",
    "url": "/directory/california/los-angeles",
-   "count": 3
+   "count": 4
   },
   {
    "state": "CA",
@@ -1079,14 +1079,14 @@
    "slug": "santa-clarita",
    "town": "Santa Clarita",
    "url": "/directory/california/santa-clarita",
-   "count": 4
+   "count": 7
   },
   {
    "state": "CA",
    "slug": "orange",
    "town": "Orange",
    "url": "/directory/california/orange",
-   "count": 3
+   "count": 4
   },
   {
    "state": "CA",
@@ -1100,7 +1100,7 @@
    "slug": "huntington-beach",
    "town": "Huntington Beach",
    "url": "/directory/california/huntington-beach",
-   "count": 5
+   "count": 7
   },
   {
    "state": "CA",
@@ -1114,14 +1114,14 @@
    "slug": "santa-ana",
    "town": "Santa Ana",
    "url": "/directory/california/santa-ana",
-   "count": 3
+   "count": 4
   },
   {
    "state": "CA",
    "slug": "garden-grove",
    "town": "Garden Grove",
    "url": "/directory/california/garden-grove",
-   "count": 3
+   "count": 4
   },
   {
    "state": "CA",
@@ -1142,7 +1142,7 @@
    "slug": "irvine",
    "town": "Irvine",
    "url": "/directory/california/irvine",
-   "count": 4
+   "count": 5
   },
   {
    "state": "CA",
@@ -1163,14 +1163,14 @@
    "slug": "westminster",
    "town": "Westminster",
    "url": "/directory/california/westminster",
-   "count": 2
+   "count": 3
   },
   {
    "state": "CA",
    "slug": "anaheim",
    "town": "Anaheim",
    "url": "/directory/california/anaheim",
-   "count": 3
+   "count": 5
   },
   {
    "state": "CA",
@@ -1394,7 +1394,7 @@
    "slug": "denver",
    "town": "Denver",
    "url": "/directory/colorado/denver",
-   "count": 14
+   "count": 15
   },
   {
    "state": "CO",
@@ -1457,7 +1457,7 @@
    "slug": "fort-collins",
    "town": "Fort Collins",
    "url": "/directory/colorado/fort-collins",
-   "count": 7
+   "count": 8
   },
   {
    "state": "CO",
@@ -1478,7 +1478,7 @@
    "slug": "windsor",
    "town": "Windsor",
    "url": "/directory/colorado/windsor",
-   "count": 3
+   "count": 4
   },
   {
    "state": "CO",
@@ -1681,14 +1681,14 @@
    "slug": "milford",
    "town": "Milford",
    "url": "/directory/delaware/milford",
-   "count": 2
+   "count": 3
   },
   {
    "state": "DE",
    "slug": "smyrna",
    "town": "Smyrna",
    "url": "/directory/delaware/smyrna",
-   "count": 3
+   "count": 4
   },
   {
    "state": "DE",
@@ -1744,7 +1744,7 @@
    "slug": "apopka",
    "town": "Apopka",
    "url": "/directory/florida/apopka",
-   "count": 2
+   "count": 3
   },
   {
    "state": "FL",
@@ -1828,7 +1828,7 @@
    "slug": "ocala",
    "town": "Ocala",
    "url": "/directory/florida/ocala",
-   "count": 4
+   "count": 6
   },
   {
    "state": "FL",
@@ -1877,7 +1877,7 @@
    "slug": "eustis",
    "town": "Eustis",
    "url": "/directory/florida/eustis",
-   "count": 2
+   "count": 3
   },
   {
    "state": "FL",
@@ -1912,7 +1912,7 @@
    "slug": "tavares",
    "town": "Tavares",
    "url": "/directory/florida/tavares",
-   "count": 2
+   "count": 3
   },
   {
    "state": "FL",
@@ -1926,7 +1926,7 @@
    "slug": "pensacola",
    "town": "Pensacola",
    "url": "/directory/florida/pensacola",
-   "count": 2
+   "count": 3
   },
   {
    "state": "FL",
@@ -1954,28 +1954,28 @@
    "slug": "orlando",
    "town": "Orlando",
    "url": "/directory/florida/orlando",
-   "count": 2
+   "count": 4
   },
   {
    "state": "FL",
    "slug": "daytona-beach",
    "town": "Daytona Beach",
    "url": "/directory/florida/daytona-beach",
-   "count": 2
+   "count": 3
   },
   {
    "state": "FL",
    "slug": "tampa",
    "town": "Tampa",
    "url": "/directory/florida/tampa",
-   "count": 3
+   "count": 4
   },
   {
    "state": "FL",
    "slug": "st-petersburg",
    "town": "St. Petersburg",
    "url": "/directory/florida/st-petersburg",
-   "count": 3
+   "count": 4
   },
   {
    "state": "FL",
@@ -1996,49 +1996,49 @@
    "slug": "bradenton",
    "town": "Bradenton",
    "url": "/directory/florida/bradenton",
-   "count": 2
+   "count": 3
   },
   {
    "state": "FL",
    "slug": "sarasota",
    "town": "Sarasota",
    "url": "/directory/florida/sarasota",
-   "count": 2
+   "count": 5
   },
   {
    "state": "FL",
    "slug": "venice",
    "town": "Venice",
    "url": "/directory/florida/venice",
-   "count": 2
+   "count": 3
   },
   {
    "state": "FL",
    "slug": "port-charlotte",
    "town": "Port Charlotte",
    "url": "/directory/florida/port-charlotte",
-   "count": 2
+   "count": 3
   },
   {
    "state": "FL",
    "slug": "fort-myers",
    "town": "Fort Myers",
    "url": "/directory/florida/fort-myers",
-   "count": 2
+   "count": 5
   },
   {
    "state": "FL",
    "slug": "clearwater",
    "town": "Clearwater",
    "url": "/directory/florida/clearwater",
-   "count": 2
+   "count": 6
   },
   {
    "state": "FL",
    "slug": "lakeland",
    "town": "Lakeland",
    "url": "/directory/florida/lakeland",
-   "count": 2
+   "count": 4
   },
   {
    "state": "FL",
@@ -2059,7 +2059,7 @@
    "slug": "zephyrhills",
    "town": "Zephyrhills",
    "url": "/directory/florida/zephyrhills",
-   "count": 2
+   "count": 3
   },
   {
    "state": "FL",
@@ -2094,14 +2094,14 @@
    "slug": "buford",
    "town": "Buford",
    "url": "/directory/georgia/buford",
-   "count": 3
+   "count": 4
   },
   {
    "state": "GA",
    "slug": "cumming",
    "town": "Cumming",
    "url": "/directory/georgia/cumming",
-   "count": 3
+   "count": 5
   },
   {
    "state": "GA",
@@ -2115,7 +2115,7 @@
    "slug": "gainesville",
    "town": "Gainesville",
    "url": "/directory/georgia/gainesville",
-   "count": 3
+   "count": 4
   },
   {
    "state": "GA",
@@ -2129,7 +2129,7 @@
    "slug": "marietta",
    "town": "Marietta",
    "url": "/directory/georgia/marietta",
-   "count": 4
+   "count": 6
   },
   {
    "state": "GA",
@@ -2150,7 +2150,7 @@
    "slug": "atlanta",
    "town": "Atlanta",
    "url": "/directory/georgia/atlanta",
-   "count": 2
+   "count": 4
   },
   {
    "state": "GA",
@@ -2171,7 +2171,7 @@
    "slug": "savannah",
    "town": "Savannah",
    "url": "/directory/georgia/savannah",
-   "count": 3
+   "count": 4
   },
   {
    "state": "GA",
@@ -2206,21 +2206,21 @@
    "slug": "boise",
    "town": "Boise",
    "url": "/directory/idaho/boise",
-   "count": 10
+   "count": 11
   },
   {
    "state": "ID",
    "slug": "meridian",
    "town": "Meridian",
    "url": "/directory/idaho/meridian",
-   "count": 9
+   "count": 10
   },
   {
    "state": "ID",
    "slug": "nampa",
    "town": "Nampa",
    "url": "/directory/idaho/nampa",
-   "count": 7
+   "count": 9
   },
   {
    "state": "ID",
@@ -2255,14 +2255,14 @@
    "slug": "emmett",
    "town": "Emmett",
    "url": "/directory/idaho/emmett",
-   "count": 3
+   "count": 4
   },
   {
    "state": "ID",
    "slug": "garden-city",
    "town": "Garden City",
    "url": "/directory/idaho/garden-city",
-   "count": 3
+   "count": 4
   },
   {
    "state": "ID",
@@ -2311,7 +2311,7 @@
    "slug": "pocatello",
    "town": "Pocatello",
    "url": "/directory/idaho/pocatello",
-   "count": 4
+   "count": 5
   },
   {
    "state": "ID",
@@ -2332,7 +2332,7 @@
    "slug": "idaho-falls",
    "town": "Idaho Falls",
    "url": "/directory/idaho/idaho-falls",
-   "count": 5
+   "count": 7
   },
   {
    "state": "ID",
@@ -2346,7 +2346,7 @@
    "slug": "coeur-d-alene",
    "town": "Coeur d'Alene",
    "url": "/directory/idaho/coeur-d-alene",
-   "count": 4
+   "count": 5
   },
   {
    "state": "ID",
@@ -2815,7 +2815,7 @@
    "slug": "owensboro",
    "town": "Owensboro",
    "url": "/directory/kentucky/owensboro",
-   "count": 2
+   "count": 4
   },
   {
    "state": "KY",
@@ -2843,28 +2843,28 @@
    "slug": "baton-rouge",
    "town": "Baton Rouge",
    "url": "/directory/louisiana/baton-rouge",
-   "count": 3
+   "count": 4
   },
   {
    "state": "LA",
    "slug": "lake-charles",
    "town": "Lake Charles",
    "url": "/directory/louisiana/lake-charles",
-   "count": 3
+   "count": 4
   },
   {
    "state": "LA",
    "slug": "lafayette",
    "town": "Lafayette",
    "url": "/directory/louisiana/lafayette",
-   "count": 2
+   "count": 3
   },
   {
    "state": "LA",
    "slug": "opelousas",
    "town": "Opelousas",
    "url": "/directory/louisiana/opelousas",
-   "count": 2
+   "count": 3
   },
   {
    "state": "LA",
@@ -2878,7 +2878,7 @@
    "slug": "augusta",
    "town": "Augusta",
    "url": "/directory/maine/augusta",
-   "count": 2
+   "count": 3
   },
   {
    "state": "MD",
@@ -2899,7 +2899,7 @@
    "slug": "glen-burnie",
    "town": "Glen Burnie",
    "url": "/directory/maryland/glen-burnie",
-   "count": 2
+   "count": 3
   },
   {
    "state": "MD",
@@ -3074,7 +3074,7 @@
    "slug": "brighton",
    "town": "Brighton",
    "url": "/directory/michigan/brighton",
-   "count": 2
+   "count": 3
   },
   {
    "state": "MI",
@@ -3249,7 +3249,7 @@
    "slug": "alexandria",
    "town": "Alexandria",
    "url": "/directory/minnesota/alexandria",
-   "count": 2
+   "count": 4
   },
   {
    "state": "MN",
@@ -3270,7 +3270,7 @@
    "slug": "rochester",
    "town": "Rochester",
    "url": "/directory/minnesota/rochester",
-   "count": 2
+   "count": 5
   },
   {
    "state": "MS",
@@ -3284,7 +3284,7 @@
    "slug": "jackson",
    "town": "Jackson",
    "url": "/directory/mississippi/jackson",
-   "count": 4
+   "count": 5
   },
   {
    "state": "MS",
@@ -3298,7 +3298,7 @@
    "slug": "gulfport",
    "town": "Gulfport",
    "url": "/directory/mississippi/gulfport",
-   "count": 5
+   "count": 6
   },
   {
    "state": "MS",
@@ -3382,7 +3382,7 @@
    "slug": "wentzville",
    "town": "Wentzville",
    "url": "/directory/missouri/wentzville",
-   "count": 5
+   "count": 6
   },
   {
    "state": "MO",
@@ -3410,21 +3410,21 @@
    "slug": "st-peters",
    "town": "St. Peters",
    "url": "/directory/missouri/st-peters",
-   "count": 3
+   "count": 4
   },
   {
    "state": "MO",
    "slug": "raytown",
    "town": "Raytown",
    "url": "/directory/missouri/raytown",
-   "count": 2
+   "count": 3
   },
   {
    "state": "MO",
    "slug": "springfield",
    "town": "Springfield",
    "url": "/directory/missouri/springfield",
-   "count": 6
+   "count": 8
   },
   {
    "state": "MO",
@@ -3473,14 +3473,14 @@
    "slug": "nixa",
    "town": "Nixa",
    "url": "/directory/missouri/nixa",
-   "count": 2
+   "count": 3
   },
   {
    "state": "MO",
    "slug": "columbia",
    "town": "Columbia",
    "url": "/directory/missouri/columbia",
-   "count": 2
+   "count": 3
   },
   {
    "state": "MO",
@@ -3494,7 +3494,7 @@
    "slug": "joplin",
    "town": "Joplin",
    "url": "/directory/missouri/joplin",
-   "count": 5
+   "count": 6
   },
   {
    "state": "MO",
@@ -3529,7 +3529,7 @@
    "slug": "carthage",
    "town": "Carthage",
    "url": "/directory/missouri/carthage",
-   "count": 2
+   "count": 4
   },
   {
    "state": "MT",
@@ -3627,7 +3627,7 @@
    "slug": "grand-island",
    "town": "Grand Island",
    "url": "/directory/nebraska/grand-island",
-   "count": 2
+   "count": 3
   },
   {
    "state": "NE",
@@ -3718,7 +3718,7 @@
    "slug": "las-vegas",
    "town": "Las Vegas",
    "url": "/directory/nevada/las-vegas",
-   "count": 6
+   "count": 7
   },
   {
    "state": "NV",
@@ -3753,7 +3753,7 @@
    "slug": "nashua",
    "town": "Nashua",
    "url": "/directory/newhampshire/nashua",
-   "count": 3
+   "count": 4
   },
   {
    "state": "NH",
@@ -3781,7 +3781,7 @@
    "slug": "concord",
    "town": "Concord",
    "url": "/directory/newhampshire/concord",
-   "count": 6
+   "count": 7
   },
   {
    "state": "NH",
@@ -3879,7 +3879,7 @@
    "slug": "albuquerque",
    "town": "Albuquerque",
    "url": "/directory/newmexico/albuquerque",
-   "count": 9
+   "count": 11
   },
   {
    "state": "NM",
@@ -3970,7 +3970,7 @@
    "slug": "farmington",
    "town": "Farmington",
    "url": "/directory/newmexico/farmington",
-   "count": 2
+   "count": 3
   },
   {
    "state": "NY",
@@ -3984,7 +3984,7 @@
    "slug": "albany",
    "town": "Albany",
    "url": "/directory/newyork/albany",
-   "count": 2
+   "count": 3
   },
   {
    "state": "NY",
@@ -4019,7 +4019,7 @@
    "slug": "buffalo",
    "town": "Buffalo",
    "url": "/directory/newyork/buffalo",
-   "count": 5
+   "count": 6
   },
   {
    "state": "NY",
@@ -4117,7 +4117,7 @@
    "slug": "charlotte",
    "town": "Charlotte",
    "url": "/directory/northcarolina/charlotte",
-   "count": 4
+   "count": 5
   },
   {
    "state": "NC",
@@ -4187,7 +4187,7 @@
    "slug": "salisbury",
    "town": "Salisbury",
    "url": "/directory/northcarolina/salisbury",
-   "count": 2
+   "count": 4
   },
   {
    "state": "NC",
@@ -4208,7 +4208,7 @@
    "slug": "durham",
    "town": "Durham",
    "url": "/directory/northcarolina/durham",
-   "count": 2
+   "count": 3
   },
   {
    "state": "NC",
@@ -4383,7 +4383,7 @@
    "slug": "fargo",
    "town": "Fargo",
    "url": "/directory/northdakota/fargo",
-   "count": 4
+   "count": 5
   },
   {
    "state": "ND",
@@ -4404,7 +4404,7 @@
    "slug": "cincinnati",
    "town": "Cincinnati",
    "url": "/directory/ohio/cincinnati",
-   "count": 2
+   "count": 3
   },
   {
    "state": "OH",
@@ -4425,14 +4425,14 @@
    "slug": "delaware",
    "town": "Delaware",
    "url": "/directory/ohio/delaware",
-   "count": 3
+   "count": 5
   },
   {
    "state": "OH",
    "slug": "columbus",
    "town": "Columbus",
    "url": "/directory/ohio/columbus",
-   "count": 4
+   "count": 6
   },
   {
    "state": "OH",
@@ -4446,28 +4446,28 @@
    "slug": "akron",
    "town": "Akron",
    "url": "/directory/ohio/akron",
-   "count": 4
+   "count": 6
   },
   {
    "state": "OH",
    "slug": "cleveland",
    "town": "Cleveland",
    "url": "/directory/ohio/cleveland",
-   "count": 3
+   "count": 4
   },
   {
    "state": "OH",
    "slug": "canton",
    "town": "Canton",
    "url": "/directory/ohio/canton",
-   "count": 2
+   "count": 3
   },
   {
    "state": "OH",
    "slug": "youngstown",
    "town": "Youngstown",
    "url": "/directory/ohio/youngstown",
-   "count": 2
+   "count": 3
   },
   {
    "state": "OH",
@@ -4481,7 +4481,7 @@
    "slug": "oklahoma-city",
    "town": "Oklahoma City",
    "url": "/directory/oklahoma/oklahoma-city",
-   "count": 8
+   "count": 10
   },
   {
    "state": "OK",
@@ -4544,7 +4544,7 @@
    "slug": "tulsa",
    "town": "Tulsa",
    "url": "/directory/oklahoma/tulsa",
-   "count": 7
+   "count": 8
   },
   {
    "state": "OK",
@@ -4642,21 +4642,21 @@
    "slug": "bend",
    "town": "Bend",
    "url": "/directory/oregon/bend",
-   "count": 2
+   "count": 8
   },
   {
    "state": "OR",
    "slug": "medford",
    "town": "Medford",
    "url": "/directory/oregon/medford",
-   "count": 2
+   "count": 4
   },
   {
    "state": "OR",
    "slug": "grants-pass",
    "town": "Grants Pass",
    "url": "/directory/oregon/grants-pass",
-   "count": 2
+   "count": 3
   },
   {
    "state": "OR",
@@ -4677,21 +4677,21 @@
    "slug": "prineville",
    "town": "Prineville",
    "url": "/directory/oregon/prineville",
-   "count": 2
+   "count": 3
   },
   {
    "state": "OR",
    "slug": "la-pine",
    "town": "La Pine",
    "url": "/directory/oregon/la-pine",
-   "count": 2
+   "count": 3
   },
   {
    "state": "OR",
    "slug": "albany",
    "town": "Albany",
    "url": "/directory/oregon/albany",
-   "count": 2
+   "count": 3
   },
   {
    "state": "OR",
@@ -4705,14 +4705,14 @@
    "slug": "salem",
    "town": "Salem",
    "url": "/directory/oregon/salem",
-   "count": 2
+   "count": 4
   },
   {
    "state": "OR",
    "slug": "eugene",
    "town": "Eugene",
    "url": "/directory/oregon/eugene",
-   "count": 4
+   "count": 6
   },
   {
    "state": "OR",
@@ -4726,7 +4726,7 @@
    "slug": "florence",
    "town": "Florence",
    "url": "/directory/oregon/florence",
-   "count": 2
+   "count": 3
   },
   {
    "state": "OR",
@@ -4775,14 +4775,14 @@
    "slug": "springfield",
    "town": "Springfield",
    "url": "/directory/oregon/springfield",
-   "count": 2
+   "count": 3
   },
   {
    "state": "OR",
    "slug": "corvallis",
    "town": "Corvallis",
    "url": "/directory/oregon/corvallis",
-   "count": 2
+   "count": 4
   },
   {
    "state": "PA",
@@ -4831,21 +4831,21 @@
    "slug": "north-myrtle-beach",
    "town": "North Myrtle Beach",
    "url": "/directory/southcarolina/north-myrtle-beach",
-   "count": 3
+   "count": 4
   },
   {
    "state": "SC",
    "slug": "myrtle-beach",
    "town": "Myrtle Beach",
    "url": "/directory/southcarolina/myrtle-beach",
-   "count": 2
+   "count": 4
   },
   {
    "state": "SC",
    "slug": "murrells-inlet",
    "town": "Murrells Inlet",
    "url": "/directory/southcarolina/murrells-inlet",
-   "count": 2
+   "count": 3
   },
   {
    "state": "SC",
@@ -4880,7 +4880,7 @@
    "slug": "greenville",
    "town": "Greenville",
    "url": "/directory/southcarolina/greenville",
-   "count": 3
+   "count": 6
   },
   {
    "state": "SD",
@@ -4985,35 +4985,35 @@
    "slug": "crossville",
    "town": "Crossville",
    "url": "/directory/tennessee/crossville",
-   "count": 2
+   "count": 3
   },
   {
    "state": "TN",
    "slug": "nashville",
    "town": "Nashville",
    "url": "/directory/tennessee/nashville",
-   "count": 7
+   "count": 10
   },
   {
    "state": "TN",
    "slug": "knoxville",
    "town": "Knoxville",
    "url": "/directory/tennessee/knoxville",
-   "count": 6
+   "count": 8
   },
   {
    "state": "TN",
    "slug": "sevierville",
    "town": "Sevierville",
    "url": "/directory/tennessee/sevierville",
-   "count": 5
+   "count": 7
   },
   {
    "state": "TN",
    "slug": "pigeon-forge",
    "town": "Pigeon Forge",
    "url": "/directory/tennessee/pigeon-forge",
-   "count": 3
+   "count": 4
   },
   {
    "state": "TN",
@@ -5041,7 +5041,7 @@
    "slug": "dandridge",
    "town": "Dandridge",
    "url": "/directory/tennessee/dandridge",
-   "count": 3
+   "count": 4
   },
   {
    "state": "TN",
@@ -5055,7 +5055,7 @@
    "slug": "murfreesboro",
    "town": "Murfreesboro",
    "url": "/directory/tennessee/murfreesboro",
-   "count": 4
+   "count": 5
   },
   {
    "state": "TN",
@@ -5069,7 +5069,7 @@
    "slug": "clarksville",
    "town": "Clarksville",
    "url": "/directory/tennessee/clarksville",
-   "count": 2
+   "count": 3
   },
   {
    "state": "TN",
@@ -5097,14 +5097,14 @@
    "slug": "johnson-city",
    "town": "Johnson City",
    "url": "/directory/tennessee/johnson-city",
-   "count": 2
+   "count": 3
   },
   {
    "state": "TN",
    "slug": "kingsport",
    "town": "Kingsport",
    "url": "/directory/tennessee/kingsport",
-   "count": 2
+   "count": 3
   },
   {
    "state": "TN",
@@ -5118,7 +5118,7 @@
    "slug": "lebanon",
    "town": "Lebanon",
    "url": "/directory/tennessee/lebanon",
-   "count": 4
+   "count": 5
   },
   {
    "state": "TN",
@@ -5139,7 +5139,7 @@
    "slug": "cookeville",
    "town": "Cookeville",
    "url": "/directory/tennessee/cookeville",
-   "count": 2
+   "count": 3
   },
   {
    "state": "TN",
@@ -5153,7 +5153,7 @@
    "slug": "franklin",
    "town": "Franklin",
    "url": "/directory/tennessee/franklin",
-   "count": 3
+   "count": 4
   },
   {
    "state": "TN",
@@ -5174,7 +5174,7 @@
    "slug": "el-paso",
    "town": "El Paso",
    "url": "/directory/texas/el-paso",
-   "count": 3
+   "count": 4
   },
   {
    "state": "TX",
@@ -5209,7 +5209,7 @@
    "slug": "amarillo",
    "town": "Amarillo",
    "url": "/directory/texas/amarillo",
-   "count": 2
+   "count": 4
   },
   {
    "state": "TX",
@@ -5230,14 +5230,14 @@
    "slug": "dallas",
    "town": "Dallas",
    "url": "/directory/texas/dallas",
-   "count": 5
+   "count": 6
   },
   {
    "state": "TX",
    "slug": "fort-worth",
    "town": "Fort Worth",
    "url": "/directory/texas/fort-worth",
-   "count": 8
+   "count": 11
   },
   {
    "state": "TX",
@@ -5251,7 +5251,7 @@
    "slug": "denton",
    "town": "Denton",
    "url": "/directory/texas/denton",
-   "count": 6
+   "count": 7
   },
   {
    "state": "TX",
@@ -5286,7 +5286,7 @@
    "slug": "mckinney",
    "town": "McKinney",
    "url": "/directory/texas/mckinney",
-   "count": 3
+   "count": 4
   },
   {
    "state": "TX",
@@ -5328,21 +5328,21 @@
    "slug": "krum",
    "town": "Krum",
    "url": "/directory/texas/krum",
-   "count": 3
+   "count": 4
   },
   {
    "state": "TX",
    "slug": "roanoke",
    "town": "Roanoke",
    "url": "/directory/texas/roanoke",
-   "count": 2
+   "count": 3
   },
   {
    "state": "TX",
    "slug": "haslet",
    "town": "Haslet",
    "url": "/directory/texas/haslet",
-   "count": 2
+   "count": 3
   },
   {
    "state": "TX",
@@ -5384,14 +5384,14 @@
    "slug": "mansfield",
    "town": "Mansfield",
    "url": "/directory/texas/mansfield",
-   "count": 3
+   "count": 4
   },
   {
    "state": "TX",
    "slug": "burleson",
    "town": "Burleson",
    "url": "/directory/texas/burleson",
-   "count": 2
+   "count": 3
   },
   {
    "state": "TX",
@@ -5426,21 +5426,21 @@
    "slug": "austin",
    "town": "Austin",
    "url": "/directory/texas/austin",
-   "count": 4
+   "count": 6
   },
   {
    "state": "TX",
    "slug": "round-rock",
    "town": "Round Rock",
    "url": "/directory/texas/round-rock",
-   "count": 3
+   "count": 5
   },
   {
    "state": "TX",
    "slug": "georgetown",
    "town": "Georgetown",
    "url": "/directory/texas/georgetown",
-   "count": 4
+   "count": 6
   },
   {
    "state": "TX",
@@ -5468,7 +5468,7 @@
    "slug": "kyle",
    "town": "Kyle",
    "url": "/directory/texas/kyle",
-   "count": 2
+   "count": 5
   },
   {
    "state": "TX",
@@ -5482,7 +5482,7 @@
    "slug": "san-marcos",
    "town": "San Marcos",
    "url": "/directory/texas/san-marcos",
-   "count": 2
+   "count": 3
   },
   {
    "state": "TX",
@@ -5517,7 +5517,7 @@
    "slug": "bastrop",
    "town": "Bastrop",
    "url": "/directory/texas/bastrop",
-   "count": 2
+   "count": 4
   },
   {
    "state": "TX",
@@ -5531,35 +5531,35 @@
    "slug": "seguin",
    "town": "Seguin",
    "url": "/directory/texas/seguin",
-   "count": 5
+   "count": 8
   },
   {
    "state": "TX",
    "slug": "new-braunfels",
    "town": "New Braunfels",
    "url": "/directory/texas/new-braunfels",
-   "count": 6
+   "count": 9
   },
   {
    "state": "TX",
    "slug": "liberty-hill",
    "town": "Liberty Hill",
    "url": "/directory/texas/liberty-hill",
-   "count": 2
+   "count": 3
   },
   {
    "state": "TX",
    "slug": "san-antonio",
    "town": "San Antonio",
    "url": "/directory/texas/san-antonio",
-   "count": 7
+   "count": 8
   },
   {
    "state": "TX",
    "slug": "boerne",
    "town": "Boerne",
    "url": "/directory/texas/boerne",
-   "count": 7
+   "count": 9
   },
   {
    "state": "TX",
@@ -5573,7 +5573,7 @@
    "slug": "kerrville",
    "town": "Kerrville",
    "url": "/directory/texas/kerrville",
-   "count": 6
+   "count": 7
   },
   {
    "state": "TX",
@@ -5601,14 +5601,14 @@
    "slug": "canyon-lake",
    "town": "Canyon Lake",
    "url": "/directory/texas/canyon-lake",
-   "count": 3
+   "count": 4
   },
   {
    "state": "TX",
    "slug": "fredericksburg",
    "town": "Fredericksburg",
    "url": "/directory/texas/fredericksburg",
-   "count": 4
+   "count": 7
   },
   {
    "state": "TX",
@@ -5657,7 +5657,7 @@
    "slug": "rockport",
    "town": "Rockport",
    "url": "/directory/texas/rockport",
-   "count": 2
+   "count": 3
   },
   {
    "state": "TX",
@@ -5692,7 +5692,7 @@
    "slug": "houston",
    "town": "Houston",
    "url": "/directory/texas/houston",
-   "count": 6
+   "count": 11
   },
   {
    "state": "TX",
@@ -5713,14 +5713,14 @@
    "slug": "pasadena",
    "town": "Pasadena",
    "url": "/directory/texas/pasadena",
-   "count": 2
+   "count": 3
   },
   {
    "state": "TX",
    "slug": "katy",
    "town": "Katy",
    "url": "/directory/texas/katy",
-   "count": 3
+   "count": 4
   },
   {
    "state": "TX",
@@ -5797,7 +5797,7 @@
    "slug": "temple",
    "town": "Temple",
    "url": "/directory/texas/temple",
-   "count": 2
+   "count": 5
   },
   {
    "state": "TX",
@@ -5944,7 +5944,7 @@
    "slug": "salt-lake-city",
    "town": "Salt Lake City",
    "url": "/directory/utah/salt-lake-city",
-   "count": 4
+   "count": 6
   },
   {
    "state": "UT",
@@ -6000,7 +6000,7 @@
    "slug": "washington",
    "town": "Washington",
    "url": "/directory/utah/washington",
-   "count": 3
+   "count": 4
   },
   {
    "state": "UT",
@@ -6063,7 +6063,7 @@
    "slug": "layton",
    "town": "Layton",
    "url": "/directory/utah/layton",
-   "count": 2
+   "count": 3
   },
   {
    "state": "UT",
@@ -6119,7 +6119,7 @@
    "slug": "roanoke",
    "town": "Roanoke",
    "url": "/directory/virginia/roanoke",
-   "count": 2
+   "count": 3
   },
   {
    "state": "VA",
@@ -6133,7 +6133,7 @@
    "slug": "virginia-beach",
    "town": "Virginia Beach",
    "url": "/directory/virginia/virginia-beach",
-   "count": 2
+   "count": 4
   },
   {
    "state": "VA",
@@ -6147,7 +6147,7 @@
    "slug": "portsmouth",
    "town": "Portsmouth",
    "url": "/directory/virginia/portsmouth",
-   "count": 2
+   "count": 3
   },
   {
    "state": "VA",
@@ -6161,7 +6161,7 @@
    "slug": "fredericksburg",
    "town": "Fredericksburg",
    "url": "/directory/virginia/fredericksburg",
-   "count": 2
+   "count": 3
   },
   {
    "state": "WA",
@@ -6175,28 +6175,28 @@
    "slug": "woodland",
    "town": "Woodland",
    "url": "/directory/washington/woodland",
-   "count": 3
+   "count": 4
   },
   {
    "state": "WA",
    "slug": "longview",
    "town": "Longview",
    "url": "/directory/washington/longview",
-   "count": 3
+   "count": 4
   },
   {
    "state": "WA",
    "slug": "pasco",
    "town": "Pasco",
    "url": "/directory/washington/pasco",
-   "count": 2
+   "count": 3
   },
   {
    "state": "WA",
    "slug": "richland",
    "town": "Richland",
    "url": "/directory/washington/richland",
-   "count": 2
+   "count": 3
   },
   {
    "state": "WA",
@@ -6217,7 +6217,7 @@
    "slug": "kennewick",
    "town": "Kennewick",
    "url": "/directory/washington/kennewick",
-   "count": 2
+   "count": 3
   },
   {
    "state": "WA",
@@ -6434,7 +6434,7 @@
    "slug": "monroe",
    "town": "Monroe",
    "url": "/directory/washington/monroe",
-   "count": 3
+   "count": 4
   },
   {
    "state": "WA",
@@ -6581,7 +6581,7 @@
    "slug": "wisconsin-rapids",
    "town": "Wisconsin Rapids",
    "url": "/directory/wisconsin/wisconsin-rapids",
-   "count": 2
+   "count": 3
   },
   {
    "state": "WI",
@@ -6602,7 +6602,7 @@
    "slug": "chippewa-falls",
    "town": "Chippewa Falls",
    "url": "/directory/wisconsin/chippewa-falls",
-   "count": 2
+   "count": 4
   },
   {
    "state": "WI",
@@ -6630,7 +6630,7 @@
    "slug": "cheyenne",
    "town": "Cheyenne",
    "url": "/directory/wyoming/cheyenne",
-   "count": 2
+   "count": 3
   },
   {
    "state": "WY",
@@ -6644,7 +6644,7 @@
    "slug": "casper",
    "town": "Casper",
    "url": "/directory/wyoming/casper",
-   "count": 2
+   "count": 3
   },
   {
    "state": "WY",
@@ -6658,14 +6658,14 @@
    "slug": "gillette",
    "town": "Gillette",
    "url": "/directory/wyoming/gillette",
-   "count": 2
+   "count": 3
   },
   {
    "state": "WY",
    "slug": "cody",
    "town": "Cody",
    "url": "/directory/wyoming/cody",
-   "count": 2
+   "count": 3
   }
  ]
 }
