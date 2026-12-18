@@ -449,14 +449,16 @@
     "claims": "f82066e98fbddabb"
   },
   "guides/rv-air-conditioner-not-cooling.html": {
-    "hash": "d8a380a2905e7d1c",
-    "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "hash": "3eb7f9c6782267c6",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "e65464526c5af869"
+    "claims": "e65464526c5af869",
+    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 2): content edited, needs re-verify by a fresh session",
+    "invalidated_at": "2026-12-18"
   },
   "guides/rv-awning-not-working.html": {
     "hash": "b776529bdee2ee23",
@@ -648,14 +650,16 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-furnace-not-working.html": {
-    "hash": "8621940d0a388792",
-    "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
-    "verified_at": "2026-12-08",
+    "hash": "876fc0175db00857",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-furnace-not-working.md",
     "spec_waived": false,
-    "claims": "89a67693ba48f388"
+    "claims": "89a67693ba48f388",
+    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 2): content edited, needs re-verify by a fresh session",
+    "invalidated_at": "2026-12-18"
   },
   "guides/rv-fuse-keeps-blowing.html": {
     "hash": "a59100acdb6e0db6",
@@ -883,14 +887,16 @@
     "invalidated_at": "2026-12-17"
   },
   "guides/rv-slide-out-not-working.html": {
-    "hash": "230fd1e14d1c400b",
-    "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "hash": "cde3637c41789bfc",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-slide-out-not-working.md",
     "spec_waived": false,
-    "claims": "8557baaf9b567d43"
+    "claims": "8557baaf9b567d43",
+    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 2): content edited, needs re-verify by a fresh session",
+    "invalidated_at": "2026-12-18"
   },
   "guides/rv-solar-basics.html": {
     "hash": "fc29eefb0b2f3863",
@@ -1022,14 +1028,16 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-not-heating.html": {
-    "hash": "e1d377a2cc161564",
-    "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "hash": "f77c7830ebeca16a",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
     "spec_waived": false,
-    "claims": "18cbb61bba603005"
+    "claims": "18cbb61bba603005",
+    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 2): content edited, needs re-verify by a fresh session",
+    "invalidated_at": "2026-12-18"
   },
   "guides/rv-water-pressure.html": {
     "hash": "a0cb54b938f34fff",

@@ -81,7 +81,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </ol>
 <h2 id="the-sail-switch-where-to-look-first">The sail switch</h2>
 <p>A paddle in the blower airstream that closes when enough air moves, so the board knows it is safe to add gas.</p>
-<p><b>Steps 2 to 4 are technician work.</b> They are made inside the furnace with power on, and the makers leave furnace repair to a qualified technician (see <a href="/guides/rv-furnace-not-working#owner-doable-vs-call-a-technician">owner work vs technician</a>). A probe that slips off a board pin can short the board, weld the tip and burn you.</p>
+<p><b>The last three checks below are technician work.</b> They are made inside the furnace with power on, and the makers leave furnace repair to a qualified technician (see <a href="/guides/rv-furnace-not-working#owner-doable-vs-call-a-technician">owner work vs technician</a>). A probe that slips off a board pin can short the board, weld the tip and burn you.</p>
 <ol class="fix-steps">
 <li><b>Confirm the ducts and return air are clear first.</b> The board only sees the whole safety circuit, so it cannot test the switch by itself.</li>
 <li><b>Look for debris, a bent paddle or loose connections.</b> Suburban puts the switch in the blower airstream. Atwood puts it between the gas valve and ignition control, just above the limit switch, but the limit and sail switches are reversed on its 79 and 80 series, and Suburban diagrams show the order varying by model.</li>
@@ -95,7 +95,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <ol class="fix-steps">
 <li><b>Confirm the sensor is over the burner slots.</b> Clean the sensor and electrode with power and gas off.</li>
 <li><b>Check the sensor wire connections, then wire continuity.</b></li>
-<li><b>Measure microamps in series with the flame sensor.</b> Suburban wants at least 7 within seven seconds of ignition; below that, it says to adjust the sensor and check the probe for carbon. Fenwal direct spark controls specify 0.7 as the least that keeps them from locking out, so a burner the board keeps lit is being sensed. Atwood publishes no number.</li>
+<li><b>Measure microamps in series with the flame sensor.</b> Suburban wants at least 7 microamps within seven seconds of ignition; below that, it says to adjust the sensor and check the probe for carbon. Fenwal direct spark controls specify 0.7 microamps as the least that keeps them from locking out, so if the board keeps the burner lit, it is sensing the flame. Atwood publishes no number.</li>
 </ol>
 <p><b>Suburban alignment specs:</b> spark gap 1/8 inch; electrode tip 3/16 inch from the back of the burner lance and over the burner ports; on remote flame sense, about 1/4 inch from ground probe to sensor. Dimensions are given per drawing for local and remote sense.</p>
 <p><b>Suburban warns:</b> never run the furnace with the electrode wire disconnected or the assembly removed, and never let the spark reach the flame sensor portion. That damages the module board.</p>
@@ -120,20 +120,23 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p>The furnace is the highest-demand gas appliance, so it fails first on a marginal supply.</p>
 <ol class="fix-steps">
 <li><b>Open the tank valve slowly and fully.</b> A fast opening can close the surge-sensitive excess flow valve in the pigtail. After a refill or tank change, close the valve, wait, and reopen slowly.</li>
-<li><b>Think about cold.</b> Truma lists a butane-heavy cylinder among causes of its flame-not-detected fault.</li>
+<li><b>In cold weather, think about the gas itself.</b> Truma lists a butane-heavy cylinder among causes of its flame-not-detected fault.</li>
 <li><b>Have a technician check line pressure with a manometer.</b> Suburban specifies 11 inches of water column minimum, 14 maximum.</li>
 <li><b>Have the pressure drop watched as the furnace cycles.</b> Suburban allows no more than half an inch. More points to a faulty regulator, a restricted or kinked line, or moisture, any of which Suburban says can cause lockout.</li>
 </ol>
 <p>Gas supply checks in full: <a href="guides/rv-propane-furnace-wont-light">furnace will not light</a>.</p>
+<h2 id="parts-for-this-job">Parts for this job</h2>
+<p>The parts page lists <a href="/parts/#part-furnace">the furnace</a>, <a href="/parts/#part-furnace-sail-switch">the sail switch</a>, <a href="/parts/#part-furnace-control-board-and-igniter">the control board and igniter</a>, <a href="/parts/#part-furnace-ducting-and-floor-registers">the ducts and registers</a>, <a href="/parts/#part-thermostat">the thermostat</a> and <a href="/parts/#part-smoke-and-co-detectors">the carbon monoxide alarm</a>, each with the makers, maker manuals and the guides that cover it.</p>
+
 <h2 id="carbon-monoxide-the-hard-stop">Carbon monoxide: the hard stop</h2>
 <p><b>Stop and evacuate if</b> you smell gas, the flame is yellow or lazy rather than steady blue, you see soot at the vent, or the alarm sounds.</p>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>Get everyone out first.</b> Furrion's gas-smell protocol: evacuate everyone, shut off the gas at the container, do not touch electrical switches or use a phone inside, and do not start the engine or generator. Then call a gas supplier or a qualified technician.</div>
 <p>Carbon monoxide is odorless and colorless. The CDC lists headache, dizziness, weakness, upset stomach, vomiting, chest pain and confusion, often described as flu-like, and sleepers can die before having symptoms. More than 400 Americans die each year from unintentional poisoning not linked to fires.</p>
 <p>Suburban says soot means incomplete combustion and an unsafe furnace: shut it down immediately and contact a qualified service person. Furrion says the same and adds a monthly vent inspection in heating season.</p>
-<h2 id="owner-doable-vs-call-a-technician">Owner work vs <a href="directory/">call a technician</a></h2>
+<h2 id="owner-doable-vs-call-a-technician">Owner work vs call a technician</h2>
 <p><b>Reasonable owner work:</b> visual inspection, clearing vents and return air, removing debris from the exterior intake, and checking the battery, fuse and 12-volt supply.</p>
-<p><b>Stop and hand off:</b> cleaning or adjusting the flame sensor and electrode, testing or replacing a sail or limit switch, gas pressure and manometer tests, gas piping or the gas valve, the sealed combustion chamber, the heat exchanger, and board diagnosis once airflow and the safeties are ruled out. Suburban says the board is not field repairable: replace it.</p>
+<p><b>Stop and hand off:</b> cleaning or adjusting the flame sensor and electrode, testing or replacing a sail or limit switch, gas pressure and manometer tests, gas piping or the gas valve, the sealed combustion chamber, the heat exchanger, and board diagnosis once airflow and the safeties are ruled out. Suburban says the board is not field repairable: replace it. Find a technician in the <a href="/directory/">directory</a>.</p>
 <p>That line follows the makers. Furrion and Atwood both say never to repair the furnace yourself. Truma says only a qualified technician may clean and maintain the unit, and must inspect it after any misfire.</p>
 <details class="fix-more">
 <summary><h2 id="the-ignition-sequence-where-your-unit-is-stopping">The ignition sequence, step by step</h2></summary>
