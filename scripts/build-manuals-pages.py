@@ -84,7 +84,6 @@ def icon(name, cls="ic"):
 
 # How many maker names a tile shows before it says "and N more". Three fits two lines at this
 # width and is enough to answer "does this system have the thing in my coach".
-MAKERS_SHOWN = 3
 
 
 def sentence(t):
@@ -502,25 +501,36 @@ def row_html(r):
 # the document covers. Eight cards in a row carrying one system glyph read as a list of the same
 # thing; the first match below wins, and a document that matches none carries its system's glyph.
 DOC_ICON = [
-    (r"solar", "panel-solar"), (r"generator", "generator"),
-    (r"batter", "battery"), (r"inverter|converter|charger|power cent|distribution|surge|transfer switch|monitor",
-                             "plug"),
-    (r"water heater|tankless", "water-heater"), (r"pump|faucet|fitting|plumbing", "faucet"),
-    (r"filter|fresh-water|fresh water", "droplet"),
-    (r"furnace|hydronic", "thermometer"), (r"air condition|\bac\b|heat pump", "ac"),
-    (r"refrigerat|fridge|cooler", "fridge"), (r"microwave", "microwave"),
-    (r"range|cooktop|stove|oven|griddle|grill", "stove"), (r"wash|laundry|dryer", "washer"),
-    (r"awning", "awning"), (r"slide", "slide-out"), (r"roof|ladder|rack", "roof"),
-    (r"window", "window"), (r"door|lock", "door"),
-    (r"tire|wheel", "tire"), (r"level|jack|stabiliz", "jack"),
-    (r"brake", "stop"), (r"axle|suspension|running gear", "chassis"),
-    (r"hitch|weight distribution|sway|coupler|tow", "hitch"),
-    (r"toilet", "toilet"), (r"sewer|hose|macerat", "sewer-hose"), (r"tank", "water-tank"),
-    (r"engine|transmission|drivetrain", "gears"), (r"chassis", "chassis"), (r"propane|lp gas", "propane"),
+    # Most specific first, with word boundaries, so "heat pumps" on an air conditioner, "fifth
+    # wheel" on a hitch and "weight distribution" on a hitch do not fall to a generic pattern.
+    (r"air condition|\bac\b|heat pump|zero breeze", "ac"),
+    (r"demand pump|water pump", "faucet"), (r"toilet|macerat", "toilet"),
+    (r"refrigerat|fridge|cooler", "fridge"), (r"water heater|tankless", "water-heater"),
+    (r"microwave", "microwave"), (r"generator|genset", "generator"), (r"solar", "panel-solar"),
+    (r"camera|satellite|antenna|booster|radio|\btv\b|tracvision", "plug"),
+    (r"tire pressure|tireminder|\btires?\b|load and inflation|load limits|load and pressure", "tire"),
+    (r"stabi-?lizer|smart-level|level-lite", "jack"),
+    (r"fifth wheel hitch|weight distribution|sway|tow bar|baseplate|coupler|\bhitch", "hitch"),
+    (r"helper spring|suspension|axle|running gear|\bchassis\b", "chassis"),
+    (r"\btow", "hitch"), (r"stabiliz|leveling|\bjacks?\b", "jack"),
+    (r"batter|power station", "battery"),
+    (r"inverter|converter|charger|power cent|distribution panel|surge|transfer switch", "plug"),
+    (r"furnace|hydronic|heater", "thermometer"),
+    (r"\brange\b|cooktop|stove|oven|griddle|grill", "stove"), (r"wash|laundry|dryer", "washer"),
+    (r"awning", "awning"), (r"slide-out|slideout|slide room|\bslides?\b", "slide-out"),
+    (r"\broof|ladder|\bracks?\b|carrier", "roof"), (r"window", "window"),
+    (r"\bdoors?\b|\blocks?\b", "door"), (r"\bwheels?\b", "tire"), (r"brake", "stop"),
+    (r"sewer|hose|waste valve", "sewer-hose"), (r"\bpumps?\b|faucet|fitting|plumbing", "faucet"),
+    (r"filter|fresh-water|fresh water", "droplet"), (r"\btanks?\b", "water-tank"),
+    (r"engine|transmission|drivetrain", "gears"), (r"propane|lp gas", "propane"),
 ]
 
 
 def doc_icon(r):
+    # A shared document center (Lippert's covers six systems) names every category it holds, so
+    # its card takes the system's own icon rather than whichever category the text names first.
+    if "one document center" in r["covers"]:
+        return SYSTEM_ICON.get(r["system"], "wrench")
     text = (r["covers"] + " " + r["title"]).lower()
     for pattern, name in DOC_ICON:
         if re.search(pattern, text):
@@ -548,7 +558,6 @@ def hub(rows, oem_count, model_count=0):
     desc = meta_desc("RV owner's manuals, service manuals, parts lists and wiring diagrams "
                      "from the makers themselves. %d sources across %d equipment makers"
                      % (len(rows), n_brands))
-    counts = Counter(r["system"] for r in rows)
 
     # THE HUB IS LAID OUT LIKE THE GUIDES HUB. T, 2026-12-18, on this page: "take the images off of
     # the manuals cards and make it lay the manuals index layout similar to the tools or directory or
