@@ -473,11 +473,11 @@
   {
    "code": "PA",
    "name": "Pennsylvania",
-   "threshold": null,
-   "shape": "none",
-   "appliesTo": "no weight threshold in the statute: every vehicle and combination must have a service brake system adequate to stop and hold it, whatever it weighs",
-   "extra": "The 3,000 lb figure appears twice, and neither is a brake requirement: it is the weight above which a breakaway system is required, and a trailer of 3,000 lb or less is excepted from brakes on all wheels by the state's inspection regulation, only if it stays within 40 percent of the towing vehicle's weight.",
-   "section": "75 Pa.C.S. 4502, and 67 Pa. Code 175.123",
+   "threshold": "over 3,000 lb gross",
+   "shape": "inspection",
+   "appliesTo": "a trailer over 3,000 lb gross must have service brakes on all wheels under the state's inspection regulation, and a trailer of 3,000 lb or less is exempt only while its gross weight is no more than 40 percent of the towing vehicle's gross weight. The statute itself sets no weight line: every vehicle and combination must be able to stop and hold on any grade.",
+   "extra": "The same regulation requires a breakaway system on a trailer over 3,000 lb gross or on any trailer that has brakes.",
+   "section": "67 Pa. Code 175.123, and 75 Pa.C.S. 4502",
    "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/75/00.045.002.000..HTM",
    "quote": "Every vehicle and combination operated on a highway shall be equipped with a service brake system adequate to control the movement of and to stop and hold the vehicle or combination on any grade on which it is operated, under all conditions of loading, and adequate to meet the braking performance standards established by regulation of the department.",
    "breakaway": "Required where the towed vehicle has brakes or exceeds 3,000 lb gross: it must be stopped and held automatically on breakaway. No retention time is stated."
