@@ -72,7 +72,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <h2 id="testing-it-in-three-measurements">Testing it in three measurements</h2>
 <p>The path is panel, charge controller, battery. Find the link that is not passing power along.</p>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>A panel in sunlight is a live source you cannot switch off.</b> Cover the array with a blanket or a sheet of cardboard before you disconnect anything, keep your hands off the terminals, and never short a panel through a meter: breaking that connection draws an arc, and a larger array exceeds the 10 amp fuse most meters carry.</div>
+<b>A panel in sunlight is a live source you cannot switch off.</b> Cover the array with a blanket or a sheet of cardboard before you disconnect anything, keep your hands off the terminals, and never short a panel through a meter: breaking that connection draws an arc, and a larger array exceeds the 10 amp fuse most meters carry. Panels wired in series carry higher voltage, and Victron warns that high DC voltage reaches the controller whenever the array is exposed to light, so treat any series array as a shock hazard, not only an arc risk. Many RV roofs are not built to walk on: follow your maker's guidance and work from a ladder where you can.</div>
 <ol class="fix-steps">
 <li><b>Measure the controller's solar input terminals.</b> Everything connected, sun on the array. The array's operating voltage there means the panel and wiring are delivering. Missing, or far below battery voltage, means the fault is upstream of the controller. On Victron's own MPPT chargers, charging begins when panel voltage is 5 volts above battery voltage and continues while it stays 1 volt above. A PWM controller starts as soon as the panel is above the battery at all. In poor light neither may be met, which is not a fault.</li>
 <li><b>Measure the controller's battery terminals.</b> Probe the terminals, not the lugs. In sun it should track the battery up through bulk and absorption. At or below resting battery voltage, with the array delivering into the controller, means the controller is not passing power.</li>
@@ -244,6 +244,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <div class="card srcs">
  <h3 id="sources">Sources</h3>
  <ul>
+  <li><a href="https://www.victronenergy.com/media/pg/Manual_BlueSolar_150-60__150-70/en/safety-precautions.html" target="_blank" rel="noopener">Victron Energy, BlueSolar MPPT 150/60 and 150/70 safety precautions, on high DC voltage while the array is lit</a></li>
   <li><a href="https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_100-30__100-50/en/troubleshooting.html" target="_blank" rel="noopener">Victron Energy, SmartSolar MPPT troubleshooting</a></li>
   <li><a href="https://www.zampsolar.com/pages/support" target="_blank" rel="noopener">Zamp Solar, charge controller manuals (AGM default and battery-type warning)</a></li>
   <li><a href="https://www.renogy.com/blogs/learn-center/connecting-the-battery-before-solar-panels" target="_blank" rel="noopener">Renogy, connecting the battery before the solar panels, for the open-circuit-voltage damage and the controller's need for a battery reference</a></li>
