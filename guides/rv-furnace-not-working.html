@@ -81,7 +81,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </ol>
 <h2 id="the-sail-switch-where-to-look-first">The sail switch</h2>
 <p>A paddle in the blower airstream that closes when enough air moves, so the board knows it is safe to add gas.</p>
-<p><b>Steps 2 to 4 are technician work.</b> They are made inside the furnace with power on, and the makers leave furnace repair to a qualified technician (see <a href="/guides/rv-furnace-not-working#owner-doable-vs-call-a-technician">owner work vs technician</a>). A probe that slips off a board pin can short the board, weld the tip and burn you.</p>
+<p><b>Inspecting, measuring and bench testing the switch (steps 2 to 4 below) is technician work.</b> These checks are made inside the furnace, the measurement with power on, and the makers leave furnace repair to a qualified technician (see <a href="/guides/rv-furnace-not-working#owner-doable-vs-call-a-technician">owner work vs technician</a>). A probe that slips off a board pin can short the board, weld the tip and burn you.</p>
 <ol class="fix-steps">
 <li><b>Confirm the ducts and return air are clear first.</b> The board only sees the whole safety circuit, so it cannot test the switch by itself.</li>
 <li><b>Look for debris, a bent paddle or loose connections.</b> Suburban puts the switch in the blower airstream. Atwood puts it between the gas valve and ignition control, just above the limit switch, but the limit and sail switches are reversed on its 79 and 80 series, and Suburban diagrams show the order varying by model.</li>
@@ -95,7 +95,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <ol class="fix-steps">
 <li><b>Confirm the sensor is over the burner slots.</b> Clean the sensor and electrode with power and gas off.</li>
 <li><b>Check the sensor wire connections, then wire continuity.</b></li>
-<li><b>Measure microamps in series with the flame sensor.</b> Suburban wants at least 7 within seven seconds of ignition; below that, it says to adjust the sensor and check the probe for carbon. Fenwal direct spark controls specify 0.7 as the least that keeps them from locking out, so a burner the board keeps lit is being sensed. Atwood publishes no number.</li>
+<li><b>Measure microamps in series with the flame sensor.</b> Suburban wants at least 7 microamps within seven seconds of ignition; below that, it says to adjust the sensor and check the probe for carbon. Fenwal direct spark controls specify 0.7 microamps as the least that keeps them from locking out, so if the board keeps the burner lit, it is sensing the flame. Atwood publishes no number.</li>
 </ol>
 <p><b>Suburban alignment specs:</b> spark gap 1/8 inch; electrode tip 3/16 inch from the back of the burner lance and over the burner ports; on remote flame sense, about 1/4 inch from ground probe to sensor. Dimensions are given per drawing for local and remote sense.</p>
 <p><b>Suburban warns:</b> never run the furnace with the electrode wire disconnected or the assembly removed, and never let the spark reach the flame sensor portion. That damages the module board.</p>
@@ -120,7 +120,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p>The furnace is the highest-demand gas appliance, so it fails first on a marginal supply.</p>
 <ol class="fix-steps">
 <li><b>Open the tank valve slowly and fully.</b> A fast opening can close the surge-sensitive excess flow valve in the pigtail. After a refill or tank change, close the valve, wait, and reopen slowly.</li>
-<li><b>Think about cold.</b> Truma lists a butane-heavy cylinder among causes of its flame-not-detected fault.</li>
+<li><b>Think about cold.</b> In cold weather a nearly empty tank may not turn enough liquid into gas for the furnace even though the stove lights: Flame Engineering's propane notes say the vaporization rate drops when it is colder or the tank holds less liquid. Truma lists a butane-heavy cylinder among causes of its flame-not-detected fault.</li>
 <li><b>Have a technician check line pressure with a manometer.</b> Suburban specifies 11 inches of water column minimum, 14 maximum.</li>
 <li><b>Have the pressure drop watched as the furnace cycles.</b> Suburban allows no more than half an inch. More points to a faulty regulator, a restricted or kinked line, or moisture, any of which Suburban says can cause lockout.</li>
 </ol>
@@ -216,7 +216,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <h3 id="s-1-power-check">1. Power check</h3>
 <p>Suburban boards need at least 9.5 volts and sit in standby below that.</p>
 <h3 id="s-2-thermostat-calls-for-heat">2. Thermostat calls for heat</h3>
-<p>The board confirms the sail switch circuit is open, then starts the blower. Atwood has a relay delay of 1 to 25 seconds, or 1 to 2 if the relay is on the board.</p>
+<p>The board confirms the sail switch circuit is open, then starts the blower.</p>
 <h3 id="s-3-airflow-is-proven">3. Airflow is proven</h3>
 <p>Suburban's older time-delay models want about 75 percent of normal blower rpm at 12 volts; if the sail switch never closes, the blower runs until the thermostat is satisfied or off. Fan control module boards lock out and stop the blower if the circuit is still open 30 seconds after it starts.</p>
 <h3 id="s-4-purge">4. Purge</h3>
@@ -270,6 +270,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   <li>Atwood Hydro Flame furnace service manual, now Dometic, 2004 edition (Dometic publishes operating instructions for these units, not the service manual; no maker copy to link)</li>
   <li>Fenwal 35-60 series direct spark ignition controls, flame sensor current check (control maker's literature; no maker-hosted copy to link)</li>
   <li><a href="https://www.rego-europe.de/fileadmin/user_upload/literature/catalogues/LPG-Products/REGO_Catalogue_LPG-Products_L-500.pdf" target="_blank" rel="noopener">RegO, L-500 LP-Gas and NH3 equipment catalog</a>: how the spring-loaded excess flow valve closes on a flow surge, and why it does not provide a complete shut-off</li>
+  <li><a href="https://flameengineering.com/pages/propane-information" target="_blank" rel="noopener">Flame Engineering, propane information</a>: the vaporization rate is lower when it is colder or the tank holds less liquid.</li>
   <li><a href="https://www.truma.com/us/download/truma-varioheat-operating-instructions/" target="_blank" rel="noopener">Truma VarioHeat operating instructions (PDF)</a></li>
   <li><a href="https://forestriverinc.com/files/component-manuals/Heating%20-%20Air%20Conditioning/Truma%20-%20Furnace%20Model%20Combi%20Troubleshooting.pdf" target="_blank" rel="noopener">Truma Combi troubleshooting chart (PDF)</a></li>
   <li><a href="https://www.truma.com/us/truma-tech-tip-common-varioheat-error-codes/" target="_blank" rel="noopener">Truma, common VarioHeat error codes</a></li>
