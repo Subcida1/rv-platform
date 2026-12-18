@@ -108,7 +108,7 @@
     "does": "the folding or powered stair treads that let you climb from the ground up through the entry door"
   },
   "extend-a-stay-and-external-supply": {
-    "does": "a tee and hose to feed propane from a portable tank or outside appliance, never an indoor one, with listed fittings and leak-tested joints"
+    "does": "a tee and hose running propane to outdoor appliances or from a portable tank. Use listed fittings, keep the cylinder upright outside, and soap-test joints"
   },
   "exterior-lighting": {
     "does": "the porch, scare and marker lamps on the outside walls and roof that light the ground and mark the coach's edges"
@@ -204,7 +204,7 @@
     "does": "the cable and winch mechanism in a pop-up that cranks the roof and bed ends up for camping"
   },
   "portable-and-auxiliary-heat": {
-    "does": "a freestanding electric or propane heater brought in to warm a spot the furnace does not reach. Never run an unvented propane model while you sleep"
+    "does": "a freestanding heater for a spot the furnace misses. Never sleep with an unvented propane one running, and keep a working carbon monoxide alarm on"
   },
   "propane-leak-detector": {
     "does": "a sensor mounted low inside the coach that sounds an alarm when propane vapor builds in the air"
