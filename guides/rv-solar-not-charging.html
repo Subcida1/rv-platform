@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Solar Not Charging: Controller or Panel">
 <meta name="twitter:description" content="RV solar not charging the battery? Work the path from the panel to the controller to the battery, and know which readings should be there at each step.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RV Solar Not Charging: Controller or Panel","description":"How to diagnose RV solar that has stopped charging the battery. The path from panel through charge controller to battery, manufacturer documented causes, expected meter readings at each stage, PWM versus MPPT, and why a solar system never replaces the converter.","datePublished":"2026-09-21","dateModified":"2026-12-11","publisher":{"@type":"Organization","name":"OriginRV"},"url":"https://originrv.com/guides/rv-solar-not-charging","author":{"@type":"Organization","name":"OriginRV"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RV Solar Not Charging: Controller or Panel","description":"How to diagnose RV solar that has stopped charging the battery. The path from panel through charge controller to battery, manufacturer documented causes, expected meter readings at each stage, PWM versus MPPT, and why a solar system never replaces the converter.","datePublished":"2026-09-21","dateModified":"2026-12-18","publisher":{"@type":"Organization","name":"OriginRV"},"url":"https://originrv.com/guides/rv-solar-not-charging","author":{"@type":"Organization","name":"OriginRV"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -48,7 +48,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <a href="/guides/" class="btn btn-ghost back">← All guides</a>
     <h1>RV solar not charging: Panel or controller</h1>
  <p class="lede">RV solar not charging the battery? First check whether the battery is already full, then whether the controller is set for your battery chemistry.</p>
- <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 11, 2026.</p>
+ <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 18, 2026.</p>
  </div>
 
  <div class="sec prose">
@@ -72,7 +72,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <h2 id="testing-it-in-three-measurements">Testing it in three measurements</h2>
 <p>The path is panel, charge controller, battery. Find the link that is not passing power along.</p>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>A panel in sunlight is a live source you cannot switch off.</b> Cover the array with a blanket or a sheet of cardboard before you disconnect anything, keep your hands off the terminals, and never short a panel through a meter: breaking that connection draws an arc, and a larger array exceeds the 10 amp fuse most meters carry. Panels wired in series carry higher voltage, and Victron warns that high DC voltage reaches the controller whenever the array is exposed to light, so treat any series array as a shock hazard, not only an arc risk. Many RV roofs are not built to walk on: follow your maker's guidance and work from a ladder where you can.</div>
+<b>A panel in sunlight is a live source you cannot switch off.</b> Cover the array with a blanket or a sheet of cardboard before you disconnect anything, keep your hands off the terminals, and never short a panel through a meter: breaking that connection draws an arc, and a larger array exceeds the 10 amp fuse most meters carry. Panels wired in series carry higher voltage, and Victron warns that high DC voltage reaches the controller whenever the array is exposed to light, so treat any series array as a shock hazard, not only an arc risk. Some RV roofs are not built to carry a person, and the owner's manual settles it. Work from a stepladder set alongside the coach where you can.</div>
 <ol class="fix-steps">
 <li><b>Measure the controller's solar input terminals.</b> Everything connected, sun on the array. The array's operating voltage there means the panel and wiring are delivering. Missing, or far below battery voltage, means the fault is upstream of the controller. On Victron's own MPPT chargers, charging begins when panel voltage is 5 volts above battery voltage and continues while it stays 1 volt above. A PWM controller starts as soon as the panel is above the battery at all. In poor light neither may be met, which is not a fault.</li>
 <li><b>Measure the controller's battery terminals.</b> Probe the terminals, not the lugs. In sun it should track the battery up through bulk and absorption. At or below resting battery voltage, with the array delivering into the controller, means the controller is not passing power.</li>
@@ -271,6 +271,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   <li><a href="https://www.maretron.com/support/manuals/DCM100UM_1.5.html" target="_blank" rel="noopener">Maretron, DCM100 manual, for the Hall effect sensor, its calibration and its zero-current drift</a></li>
   <li><a href="https://battlebornbatteries.com/cdn/shop/files/BB10012_BB1002H_Manual.pdf" target="_blank" rel="noopener">Battle Born Batteries, BB10012 manual, for the absorption and float range, the absorption time and the charging temperature limit (PDF)</a></li>
   <li><a href="https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12300A-H_User_Manual_Letter-3-1.pdf" target="_blank" rel="noopener">Epoch Batteries, 12V 300Ah manual, for the absorption range, the absorption end condition, the cold cut-off and the equalization warning (PDF)</a></li>
+  <li><a href="https://www.jayco.com/uploads/rvs/manuals/555-2022-Jayco-Alante-OM.pdf" target="_blank" rel="noopener">Jayco 2022 owner's manual, section 13 Exterior, for the ladder and roof warning (PDF)</a></li>
 </ul>
  </div>
  </div>
