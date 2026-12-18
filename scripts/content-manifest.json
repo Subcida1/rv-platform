@@ -1350,9 +1350,9 @@
     ]
   },
   "tools/index.html": {
-    "hash": "1eda435c565ce854",
+    "hash": "33dd5f933f03a2f2",
     "status": "verified",
-    "verified_by": "independent Claude Duet fresh-context review, 2026-12-18, not the author: only change vs main is the new Tire Pressure by Load card and the count 16 to 17; card figures recomputed from Goodyear doc 052097 (ST225/75R15 E, 2,300 lb plus 10 percent gives 65 psi; 2,700 lb gives 80 psi with 5 percent left); fixed the CollectionPage ItemList, which still said 16 and left the new tool out. PASS",
+    "verified_by": "independent fresh-context review, 2026-12-18, not the author: only change is the heading All 16 tools to All 17 tools, matching the 17 tool cards (all files exist), the Seventeen description, the tools-live 17 claim and the ItemList count of 17. PASS",
     "verified_at": "2026-12-18",
     "sources": [],
     "spec": null,
