@@ -12,7 +12,7 @@
   var STATES = window.RV_DIR_STATES || [];
   var MAX_PHOTOS = 5, PAGE = 12, MAX_VIEW_STATES = 12, LOCAL_MILES = 3, ACROSS_MILES = 150;
   var USA = [[-125, 24], [-66, 50]];
-  var CLUSTER_PX = 40;   // screen distance inside which pins merge into one count
+  var CLUSTER_PX = 48;   // screen distance inside which pins merge into one count; wider than any bubble
 
   function stateOf(code) {
     return STATES.filter(function (s) { return s.c === code; })[0] || null;
@@ -93,11 +93,15 @@
     return got ? ring(r.base, got.miles) : null;
   }
 
-  /* Points close enough on screen share a bubble: shops with shops, mobile with mobile, so a
-     mobile business is never hidden in a shop count. The open business always stands alone. */
+  /* Points close enough on screen share a bubble, whatever kind they are; a bubble that holds a
+     mobile business carries the van, so none is hidden in a shop count. Every seed is at least
+     CLUSTER_PX from every other, so bubbles never cover each other and nothing has to be pushed
+     aside: each marker sits on its own place at every zoom. The open business always stands alone.
+     (Markers used to be split by kind and then shoved up to 144 pixels clear of each other. Pixels
+     do not scale with the map, so at a whole-state zoom a shop on the coast was drawn 60 miles out
+     in the Pacific, and every marker slid while the map zoomed.) */
   function cluster(pts, openId) {
     var placed = {}, groups = [];
-    var away = function (b) { return markerKind(b.r.x) === 'mobile'; };
     var alone = function (b) { return !!openId && b.r.x.id === openId; };
     pts.forEach(function (seed, s) {
       if (placed[s]) return;
@@ -105,8 +109,7 @@
       pts.forEach(function (b, k) {
         if (placed[k]) return;
         var dx = b.p.x - seed.p.x, dy = b.p.y - seed.p.y;
-        var joins = k === s || (!alone(seed) && !alone(b) && away(b) === away(seed)
-          && dx * dx + dy * dy < CLUSTER_PX * CLUSTER_PX);
+        var joins = k === s || (!alone(seed) && !alone(b) && dx * dx + dy * dy < CLUSTER_PX * CLUSTER_PX);
         if (joins) { placed[k] = true; group.push(b); }
       });
       groups.push(group);
@@ -130,22 +133,6 @@
 
   // what a listing is, in the map's own symbols; a shop that also travels is both
   function badges(x) { return x.t === 'both' ? [markerKind(x), 'mobile'] : [markerKind(x)]; }
-
-  // the nearest nudge from where a marker wants to sit to where it covers no other one
-  function clearSpot(p, placed, want) {
-    var free = function (o) {
-      return !placed.some(function (q) { return Math.abs(p.x + o[0] - q.x) < 40 && Math.abs(p.y + o[1] - q.y) < 36; });
-    };
-    if (free(want)) return want;
-    for (var r = 36; r <= 144; r += 18) {
-      for (var i = 0; i < 12; i++) {
-        var a = Math.PI / 4 + i / 12 * 2 * Math.PI;
-        var o = [Math.round(Math.cos(a) * r), Math.round(Math.sin(a) * r)];
-        if (free(o)) return o;
-      }
-    }
-    return want;
-  }
 
   /* Every business of the given states that passes the filters, best first. With a reader's point,
      those in or serving their town lead, then the rest by distance; another state's business is
@@ -229,7 +216,7 @@
 
   window.RVDirMap = { pick: pick, read: read, point: point, within: within, boxed: boxed,
     markerKind: markerKind, directions: directions, served: served, bounds: bounds, reach: reach, ring: ring,
-    cluster: cluster, icon: icon, badges: badges, clearSpot: clearSpot };
+    cluster: cluster, icon: icon, badges: badges, CLUSTER_PX: CLUSTER_PX };
 
   var $ = function (id) { return document.getElementById(id); };
   var box = $('dm'), list = $('dm-res'), input = $('dm-q'), chips = $('dm-kind'),
@@ -497,7 +484,8 @@
       STATES.forEach(function (s) {
         var b = el('button', 'dm-count', String(s.k));
         b.type = 'button';
-        mark(b, [(s.b[0] + s.b[2]) / 2, (s.b[1] + s.b[3]) / 2]);
+        // a point inside the state (build-listings.py); the middle of its box can be in a lake or the sea
+        mark(b, s.p || [(s.b[0] + s.b[2]) / 2, (s.b[1] + s.b[3]) / 2]);
         b.setAttribute('aria-label', s.n + ', ' + s.k + ' businesses');
         b.title = s.n;
         b.addEventListener('click', function (e) { e.stopPropagation(); choose(s.c); });
@@ -528,34 +516,31 @@
       });
       return;
     }
-    // ZOOMED OUT, pins that would sit on top of each other become one counted bubble. Walk the
-    // businesses in order: each one still unplaced starts a group and takes every other unplaced
-    // business within CLUSTER_PX of it. Bubbles are CLUSTER_PX apart, so none of them overlap.
+    // ZOOMED OUT, pins that would sit on top of each other become one counted bubble, drawn at its
+    // first business's own place. No marker is ever nudged off its place (see cluster).
     var pts = [];
     view.forEach(function (r, i) {
       if (r.base) pts.push({ i: i, r: r, p: map.project([r.base[1], r.base[0]]) });
     });
-    var away = function (group) { return group.every(function (g) { return markerKind(g.r.x) === 'mobile'; }); };
-    var rank = function (group) { return group[0].r.x.id === opened ? 0 : away(group) ? 2 : 1; };
-    var placed = [];
-    // the open business is placed first, then shops, then vans, which move aside for them
-    cluster(pts, opened).sort(function (a, b) { return rank(a) - rank(b); }).forEach(function (group) {
+    var vans = function (group) {
+      return group.filter(function (g) { return markerKind(g.r.x) === 'mobile'; }).length;
+    };
+    cluster(pts, opened).forEach(function (group) {
       var seed = group[0];
-      var aside = clearSpot(seed.p, placed, away(group) ? [16, 14] : [0, 0]);
-      placed.push({ x: seed.p.x + aside[0], y: seed.p.y + aside[1] });
-      if (group.length === 1) { pin(seed.r, seed.i, aside); return; }
-      var vans = away(group);
-      var b = el('button', vans ? 'dm-count mobile' : 'dm-count', String(group.length));
-      if (vans) b.insertAdjacentHTML('afterbegin', icon('mobile'));
+      if (group.length === 1) { pin(seed.r, seed.i); return; }
+      var n = group.length, v = vans(group);
+      var b = el('button', v ? 'dm-count mobile' : 'dm-count', String(n));
+      if (v) b.insertAdjacentHTML('afterbegin', icon('mobile'));
       b.type = 'button';
-      mark(b, [seed.r.base[1], seed.r.base[0]], aside);
-      b.setAttribute('aria-label', group.length + ' businesses here. Zoom in to see each one.');
-      b.title = group.length + ' businesses here';
+      mark(b, [seed.r.base[1], seed.r.base[0]]);
+      var said = n + ' businesses here' + (v === n ? ', all come to you' : v ? ', ' + v + ' come to you' : '');
+      b.setAttribute('aria-label', said + '. Zoom in to see each one.');
+      b.title = said;
       b.addEventListener('click', function (e) {
         e.stopPropagation();
         var lng = 0, lat = 0;
         group.forEach(function (g) { lng += g.r.base[1]; lat += g.r.base[0]; });
-        map.easeTo({ center: [lng / group.length, lat / group.length], zoom: Math.min(CLUSTER_OFF, map.getZoom() + 2) },
+        map.easeTo({ center: [lng / n, lat / n], zoom: Math.min(CLUSTER_OFF, map.getZoom() + 2) },
           { originalEvent: e });
       });
     });

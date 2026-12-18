@@ -87,8 +87,8 @@ ok(M.bounds([[40, -122]]) === null && M.bounds([]) === null, 'one town or none i
 const at = (id, t, x) => ({ r: { x: { id, t } }, p: { x, y: 0 } });
 const shape = g => g.map(c => c.map(b => b.r.x.id).join('+')).join(' ');
 const pts = [at('s1', 'center', 0), at('m1', 'mobile', 1), at('s2', 'both', 2), at('m2', 'mobile', 3), at('s3', 'center', 500)];
-ok(shape(M.cluster(pts, '')) === 's1+s2 m1+m2 s3', 'mobile businesses never vanish into a bubble of shops');
-ok(shape(M.cluster(pts, 'm1')) === 's1+s2 m1 m2 s3', 'the open business keeps its own marker');
+ok(shape(M.cluster(pts, '')) === 's1+m1+s2+m2 s3', 'markers close on screen share one bubble, whatever their kind');
+ok(shape(M.cluster(pts, 'm1')) === 's1+s2+m2 m1 s3', 'the open business keeps its own marker');
 
 ok(/dm-building/.test(M.icon('shop')) && !/dasharray/.test(M.icon('shop')), 'a shop is a building');
 ok(/dm-building/.test(M.icon('approx')) && /dasharray/.test(M.icon('approx')), 'an unconfirmed shop is a dotted building');
@@ -119,12 +119,43 @@ ok(String(M.badges({ t: 'center', ll: [1, 1] })) === 'shop' && String(M.badges({
 ok(String(M.badges({ t: 'mobile' })) === 'mobile', 'a mobile listing carries the van');
 ok(String(M.badges({ t: 'both' })) === 'approx,mobile', 'a shop that also travels carries both');
 
-const clash = (a, b) => Math.abs(a.x - b.x) < 40 && Math.abs(a.y - b.y) < 36;
-const spots = [];
-const at2 = (x, y, want) => { const o = M.clearSpot({ x, y }, spots, want); spots.push({ x: x + o[0], y: y + o[1] }); return o; };
-ok(String(at2(0, 0, [0, 0])) === '0,0', 'a marker with room stays where it is');
-at2(0, 0, [16, 14]); at2(10, 5, [0, 0]); at2(45, 20, [16, 14]); at2(-20, 30, [16, 14]);
-ok(spots.every((s, i) => spots.every((q, j) => i === j || !clash(s, q))), 'no two markers cover each other');
+// MARKERS STAY ON THEIR PLACES. Replays the zoomed-out map for California at every zoom from the
+// whole state down to street level, in Web Mercator pixels as MapLibre draws them. Each bubble is
+// drawn at its first business's own place with no pixel offset (dirmap.js passes none), so the
+// check is that the bubbles never cover each other without being moved.
+ok(!('clearSpot' in M), 'no marker is nudged off its place');
+const merc = (lat, lon, z) => {
+  const size = 512 * Math.pow(2, z), sin = Math.sin(lat * Math.PI / 180);
+  return { x: (lon + 180) / 360 * size, y: (0.5 - Math.log((1 + sin) / (1 - sin)) / (4 * Math.PI)) * size };
+};
+const caRows = CA.map((x, i) => ({ x: Object.assign({ id: 'r' + i }, x), base: x.ll || (x.base ? W.RV_COORDS_CA.city[x.base] : null) }))
+  .filter(r => r.base);
+let crowded = 0, merged = 0;
+for (let z = 5; z <= 12; z++) {
+  const groups = M.cluster(caRows.map((r, i) => ({ i, r, p: merc(r.base[0], r.base[1], z) })), '');
+  const seeds = groups.map(g => g[0].p);
+  merged += caRows.length - groups.length;
+  seeds.forEach((a, i) => seeds.forEach((b, j) => {
+    if (i < j && Math.hypot(a.x - b.x, a.y - b.y) < M.CLUSTER_PX) crowded++;
+  }));
+}
+ok(merged > 0 && crowded === 0, 'at every zoom from 5 to 12 no two markers cover each other, and none had to move');
+
+// the count for each state on the country map sits inside that state, not in a lake or the sea
+const inside = (pt, rings) => {
+  let hit = false;
+  rings.forEach(r => {
+    for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+      if ((r[i][1] > pt[1]) !== (r[j][1] > pt[1])
+        && pt[0] < (r[j][0] - r[i][0]) * (pt[1] - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) hit = !hit;
+    }
+  });
+  return hit;
+};
+const off = W.RV_DIR_STATES.filter(st => !st.p
+  || !inside(st.p, JSON.parse(read('assets/geo/' + st.c.toLowerCase() + '.json')).coordinates));
+ok(W.RV_DIR_STATES.length === 50 && off.length === 0,
+  'every state count sits inside its state' + (off.length ? ': not ' + off.map(st => st.c).join(' ') : ''));
 
 ok(CA.every(x => !('evidence' in x)), 'provenance quotes do not ship');
 ok(fs.readdirSync(path.join(ROOT, 'assets/geo')).length === 50, 'every state has an outline');
