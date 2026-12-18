@@ -959,6 +959,26 @@ def replace_between(text, start, end, body, label):
                   lambda m: start + "\n" + body + "\n" + end, text, flags=re.S)
 
 
+# NEIGHBORING STATES ON EVERY STATE PAGE (2026-12-18). The Dec 18 SEO check found each state page
+# had exactly one in-body link into it, from the hub. After PR 32 the state page is the home of every
+# listing, so it is the page that should rank, and a reader parked near a state line is the reader
+# most likely to need the next state's list: a mobile technician across the line can be the closer
+# call. The links come from NEIGHBOURS (the same adjacency the map uses), so they are borders that
+# exist, not a link list for its own sake. Alaska and Hawaii have none and get no sentence.
+NEARBY_LEAD = "Near a state line? A shop or mobile technician across it may be closer: "
+
+
+def nearby_sentence(st, state_name):
+    slug_of = {code: slug for slug, code in PAGES.items()}
+    codes = [c for c in NEIGHBOURS[st].split() if c in slug_of]
+    if not codes:
+        return None
+    codes.sort(key=lambda c: state_name[slug_of[c]])
+    links = ['<a href="/directory/%s">%s</a>' % (slug_of[c], esc(state_name[slug_of[c]]))
+             for c in codes]
+    return NEARBY_LEAD + _join(links) + "."
+
+
 def build(kind):
     """kind: 'check' builds everything in memory, 'write' writes it."""
     out, changed = {}, []
@@ -1099,6 +1119,16 @@ def build(kind):
                         '      </div>\n    </div>\n  </div>\n')
                 text, n = re.subn(r"\n( <p class=\"page-foot\">)", card + "\\1", text, count=1)
                 assert n == 1, "%s: no page-foot for the where-to-go-next card" % slug
+        nearby = nearby_sentence(st, state_name)
+        if nearby and nearby not in text:
+            line = '        <p class="sm">' + nearby + '</p>\n'
+            if NEARBY_LEAD in text:
+                text, n = re.subn(r'        <p class="sm">' + re.escape(NEARBY_LEAD) + r'.*?</p>\n',
+                                  lambda m: line, text, count=1)
+            else:
+                text, n = re.subn(r'(        <p class="sm">' + re.escape(topic) + r'</p>\n)',
+                                  lambda m: m.group(1) + line, text, count=1)
+            assert n == 1, "%s: no place for the neighboring states sentence" % slug
         put(page, text, old, "page")
 
     # THE TOWN PAGES CARRY THE SAME CARD (2026-11-29). A town page is cut from its state page, so

@@ -239,6 +239,27 @@ def prune_stale(text, pages):
     return text, gone
 
 
+def page_date_modified(rel):
+    """The JSON-LD dateModified a page states, or None when it states none.
+
+    THE DATE THE CHECK NEVER COMPARED (2026-12-18). --check only asked that a lastmod exist and
+    not be in the future, so after the Dec 17 safety merges 45 pages showed lastmod 2026-12-12
+    while the pages themselves said otherwise, and the sitemap stopped telling search engines
+    which pages had just changed. sync-dates.py and --write derive both from the same git date
+    (pagedates.py), so the two can only disagree when one ran without the other, which is the
+    case this catches. Comparing the files needs no git history, so it runs on CI's shallow
+    checkout too.
+    """
+    if not rel:
+        return None
+    path = os.path.join(ROOT, rel)
+    if not os.path.isfile(path):
+        return None
+    with open(path, encoding="utf-8") as fh:
+        found = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})', fh.read())
+    return found.group(1) if found else None
+
+
 def check(text):
     problems = []
     pages = set(published_pages())
@@ -270,6 +291,11 @@ def check(text):
             problems.append("lastmod is not a plain date: %s (%s)" % (loc, mod))
         elif mod > today:
             problems.append("lastmod is in the future: %s (%s)" % (loc, mod))
+        else:
+            modified = page_date_modified(page_for_loc(loc))
+            if modified and modified != mod:
+                problems.append("lastmod %s does not match the page's dateModified %s: %s"
+                                % (mod, modified, loc))
 
     try:
         root = ET.fromstring(text)
