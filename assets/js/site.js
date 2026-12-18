@@ -1394,8 +1394,8 @@ function initPrint() {
    already on fires no hashchange. Closing a group by hand is left alone. */
 function initHashDetails() {
   if (typeof window.addEventListener !== 'function' || !document.getElementById) return;
-  function openTarget() {
-    var id = ((window.location && window.location.hash) || '').slice(1);
+  function openTarget(hash) {
+    var id = ((typeof hash === 'string' ? hash : (window.location && window.location.hash)) || '').slice(1);
     if (!id) return;
     try { id = decodeURIComponent(id); } catch (e) {}
     var el = document.getElementById(id), d = el, opened = false;
@@ -1411,7 +1411,11 @@ function initHashDetails() {
   var links = document.querySelectorAll ? document.querySelectorAll('a[href*="#"]') : [];
   for (var i = 0; i < links.length; i++) {
     if (links[i].hash && links[i].pathname === window.location.pathname) {
-      links[i].addEventListener('click', function () { setTimeout(openTarget, 0); });
+      /* the link's own hash, and only if nothing (Back to top) cancelled the click */
+      links[i].addEventListener('click', function (e) {
+        var h = this.hash;
+        setTimeout(function () { if (!e.defaultPrevented) openTarget(h); }, 0);
+      });
     }
   }
   openTarget();
