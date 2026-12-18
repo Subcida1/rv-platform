@@ -163,7 +163,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <ol class="fix-steps">
 <li><b>Turn equalization off.</b> Victron's controller manual says not to equalize gel, AGM, VRLA or lithium. Epoch says it must be disabled for LiFePO4, Battle Born lists it as disabled, and Renogy allows it only if the battery maker does.</li>
 <li><b>Turn temperature compensation off for lithium.</b> Victron asks for disabled or 0 mV per degree. Renogy says not to connect the temperature sensor to a LiFePO4 battery with its own battery management system (BMS).</li>
-<li><b>Respect the temperature limits.</b> Victron allows charging only from 5 to 50 C. Battle Born's BMS will not accept charge below 32 F, though it discharges down to minus 4. Epoch's battery cuts charging at 0 C, sends the current to heating pads and resumes at 5 C.</li>
+<li><b>Respect the temperature limits.</b> Victron allows charging only from 5°C to 50°C (41°F to 122°F). Battle Born's BMS will not accept charge below 32°F, though it discharges down to -4°F. Epoch's battery cuts charging at 0°C (32°F), sends the current to heating pads and resumes at 5°C (41°F).</li>
 </ol>
 <figure class="tight">
  <img src="assets/img/rv-solar-charge-controller.jpg?v=b60f11dc" alt="A solar charge controller with a digital display and screw terminals" loading="lazy">
@@ -216,6 +216,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </tbody>
 </table>
 </details>
+<h2 id="parts-for-this-job">Parts for this job</h2>
+<p>The parts page lists <a href="/parts/#part-solar-panels">solar panels</a>, <a href="/parts/#part-solar-charge-controller">the charge controller</a>, <a href="/parts/#part-house-battery">the house battery</a>, <a href="/parts/#part-battery-monitor-and-shunt">battery monitors and shunts</a> and <a href="/parts/#part-fuses">fuses</a>, each with the makers, maker manuals and the guides that cover it.</p>
+
 <h2 id="when-to-stop-and-call-for-help">When to stop and call for help</h2>
 <p>Stop and get an electrician or solar installer if a wire or connector is hot, melted or smells burned, if the controller or a battery is hot to the touch, or if a fuse keeps blowing.</p>
 
@@ -226,7 +229,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </details>
 <details class="fix-more">
 <summary><h2 id="solar-and-your-converter">Solar and your converter</h2></summary>
-<p>Solar runs alongside the converter and never touches the 120 volt side. Do not remove the converter: you would have no charging when plugged in with the sun down. If one path fails, the other still charges. To add panels, see <a class="link" href="/guides/rv-solar-basics">adding solar to an RV</a>.</p>
+<p>Solar charges the battery directly on the 12-volt side, alongside the converter. Do not remove the converter: you would have no charging when plugged in with the sun down. If one path fails, the other still charges. To add panels, see <a class="link" href="/guides/rv-solar-basics">adding solar to an RV</a>.</p>
 </details>
 
  <h2 id="related-guides">Related guides</h2>

@@ -68,6 +68,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p>Look upstream: the pedestal, shore cord or main breaker. If the 12-volt things still work, the fault is on the 120 volt side.</p>
 <ol class="fix-steps">
 <li><b>Check the breaker at the pedestal.</b> At a campground, a pedestal fault is the park's to fix.</li>
+<li><b>Try another outlet, and check any adapter.</b> Plug into the other outlet on the pedestal or a different pedestal, and look over any adapter between the cord and the pedestal for burn marks or a loose fit.</li>
+<li><b>On a coach with a generator, think about the transfer switch.</b> Shore power passes through it before the panel, and one stuck on the generator side leaves the outlets dead. <a href="guides/rv-generator-not-charging">Generator not charging</a> covers testing it.</li>
 <li><b>Check your surge protector or electrical management system.</b> A unit with a built-in tester blocks power on an open ground, open neutral, reversed polarity or out-of-range voltage. Not every surge protector does. Those that disconnect wait a minute or two before reconnecting.</li>
 <li><b>Reset the main breaker.</b> It is the largest switch on the panel. Push it firmly off, then firmly on. A tripped breaker may not look tripped. If it will not stay on, stop: there is a real fault.</li>
 </ol>
@@ -81,7 +83,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <ol class="fix-steps">
 <li><b>Press reset on every GFCI outlet in the coach.</b> They are usually near sinks or wet spots, and one in another room can feed the dead outlet.</li>
 <li><b>Reset the branch breaker.</b> Firmly off, then on. The panel label says which circuit it is. If it will not stay on, stop.</li>
-<li><b>Still dead? Call a technician for a loose connection.</b> RV outlets are self-contained, with no junction box, and connect when the back is closed, so a loose feed-through is a real failure here.</li>
+<li><b>Still dead? Call a technician for a loose connection.</b> RV outlets have no junction box: the wires press into the back of each outlet and pass through it to the next one, so a loose connection at one outlet can kill every outlet after it.</li>
 </ol>
 <figure>
  <svg viewBox="0 0 880 320" width="100%" role="img" aria-label="The 120 volt outlet chain in an RV, running from the shore pedestal through the main breaker and a branch breaker to a GFCI outlet that protects the outlets downstream of it" >
@@ -156,7 +158,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <h2 id="hot-skin">Hot skin: a shock or tingle from the RV</h2>
 <p>Voltage is on the chassis. You may feel it touching the body or a metal part, especially on wet ground.</p>
 <div class="callout flag flag-injury"><span class="flag-h">Can kill you</span>
-<b>HOT SKIN IS A SHOCK HAZARD TO ANYONE TOUCHING THE VEHICLE, AND IT CAN KILL.</b> <b>Turn off the main breaker at the pedestal first, then unplug the cord, with dry hands and without touching the body of the RV.</b> If you cannot do that safely, stay off the coach and call the park's staff or an electrician. Do not keep using the RV while it is doing this, and do not treat it as something to tolerate. It has to be found and fixed before the RV gets plugged into shore power, or generator power, again. If you are not certain what you are doing, this is the point to stop and call a certified RV technician.</div>
+<b>Hot skin is a shock hazard to anyone touching the RV, and it can kill.</b> <b>Turn off the main breaker at the pedestal first, then unplug the cord, with dry hands and without touching the body of the RV.</b> If you cannot do that safely, stay off the coach and call the park's staff or an electrician. Do not keep using the RV while it is doing this, and do not treat it as something to tolerate. It has to be found and fixed before the RV gets plugged into shore power, or generator power, again. If you are not certain what you are doing, this is the point to stop and call a certified RV technician.</div>
 <p>Causes are a broken, loose or corroded safety ground (shore cord, adapter, pedestal outlet or a ground screw in the coach) and current leaking to the frame: a failed water heater element, converter filter capacitors, a screw or staple through a wire, or any hot conductor touching the frame. A cheap multimeter cannot meaningfully test the grounding and bonding path, so hand this to someone with the right instrument.</p>
 <h2 id="testing-an-outlet">Testing an outlet</h2>
 <p>Use a known good outlet first so you know what a good result looks like.</p>
@@ -176,7 +178,10 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </ul>
 </details>
 <details class="fix-more">
-<summary><h2 id="the-power-path-pedestal-breakers-gfci">How the outlet chain and GFCI work</h2></summary>
+<summary><h2 id="parts-for-this-job">Parts for this job</h2>
+<p>The parts page lists <a href="/parts/#part-shore-power-cord">the shore power cord</a>, <a href="/parts/#part-shore-power-inlet">the shore power inlet</a>, <a href="/parts/#part-surge-protector-and-ems">surge protectors and EMS units</a>, <a href="/parts/#part-transfer-switch">the transfer switch</a>, <a href="/parts/#part-breaker-panel-and-120v-breakers">the breaker panel</a> and <a href="/parts/#part-inverter-charger">inverter chargers</a>, each with the makers, maker manuals and the guides that cover it.</p>
+
+<h2 id="the-power-path-pedestal-breakers-gfci">How the outlet chain and GFCI work</h2></summary>
 <p>Outlets on a chain are fed one from the next but wired in parallel. A dead outlet in the middle of a chain does not kill the rest unless the connection through it has come loose. A tripped GFCI at the head of the chain also does.</p>
 <p>A GFCI compares current on the hot with current returning on the neutral and trips when they differ, as when current goes through water or a person.</p>
 </details>
