@@ -76,6 +76,7 @@ window.RV_CONFIG = {
     still the entry that carries the rest. */
  toolFuel: 'tools/fuel-cost',
  toolWatts: 'tools/watts-to-amps',
+ toolShorePower: 'tools/shore-power-load',
  toolSolar: 'tools/solar-sizing',
  toolTireAge: 'tools/tire-date-code',
  toolTirePressure: 'tools/tire-pressure-by-load',

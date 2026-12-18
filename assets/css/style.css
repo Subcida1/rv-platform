@@ -4311,6 +4311,13 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
 .part-find{margin:20px 0 0}
 .part-find .btn{display:flex;justify-content:center}
 .parts-controls [hidden],.parts-list [hidden]{display:none}
+/* THE GUIDES HUB USES THE SAME CLOSED LISTS (T, 2026-12-18): "on the guides index we should have
+   these guides kind of collapsing into separate categories, similar to how we have the parts index".
+   Same <details> markup and the same summary rules; only the inside differs, a card grid instead
+   of part rows. 168px is the offset .guide-group already used to clear the sticky jump bar. */
+.guides-list{margin-top:26px}
+.guide-sys{scroll-margin-top:168px}
+.guide-sys > .guide-grid{padding:20px}
 @media(max-width:720px){
   .parts-intro{padding-top:16px}
   .parts-intro .lede{display:none}
@@ -4319,6 +4326,7 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
   .parts-sys > summary{padding:12px 16px}
   .part > summary{padding:12px 16px 12px 24px}
   .part-body{padding:0 16px 20px 24px}
+  .guide-sys > .guide-grid{padding:16px}
 }
 @media print{
   .parts-sys::details-content,.part::details-content{content-visibility:visible;height:auto}

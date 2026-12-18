@@ -496,6 +496,30 @@ if catalogue != on_disk:
         bad.append("_data/guides.json lists pages that do not exist: %s"
                    % ", ".join(sorted(catalogue - on_disk)))
 
+# 2b. the guides hub groups every guide once (2026-12-18). The hub became closed <details>
+#    groups like the parts hub, each showing a count, and rv-solar-basics had been on no group
+#    at all. Every catalogue guide must sit in exactly one group, and each count must be the
+#    cards under it.
+hub_html = (ROOT / "guides" / "index.html").read_text(encoding="utf-8")
+hub_groups = re.findall(r'<details class="parts-sys guide-sys" id="([^"]+)">.*?'
+                        r'<span class="parts-n">(\d+)</span>(.*?)</details>', hub_html, re.S)
+if not hub_groups:
+    bad.append("guides/index.html: no closed guide groups found")
+hub_seen = {}
+for gid, shown, body in hub_groups:
+    slugs = re.findall(r'class="card guide-card" href="(?:/)?guides/([a-z0-9-]+?)(?:\.html)?"', body)
+    if int(shown) != len(slugs):
+        bad.append("guides/index.html: group %s says %s and holds %d (run scripts/sync-counts.py)"
+                   % (gid, shown, len(slugs)))
+    for slug in slugs:
+        hub_seen.setdefault(slug, []).append(gid)
+for slug in sorted(catalogue):
+    if slug not in hub_seen:
+        bad.append("guides/index.html: %s is in no group on the guides hub" % slug)
+    elif len(hub_seen[slug]) > 1:
+        bad.append("guides/index.html: %s is in %d groups (%s)"
+                   % (slug, len(hub_seen[slug]), ", ".join(hub_seen[slug])))
+
 # 3. every guide reachable from the homepage
 linked = set(re.findall(r'href="(?:/)?guides/([a-z0-9-]+?)(?:\.html)?"', idx_html))
 missing = sorted(on_disk - linked)

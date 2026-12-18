@@ -232,6 +232,7 @@
  '<div class="drop-col">' + dropHead('Calculators') +
  dropLink(rt.toolFuel, 'Fuel Cost', 'What a trip burns') +
  dropLink(rt.toolWatts, 'Watts to Amps', 'Any appliance label') +
+ dropLink(rt.toolShorePower, 'Shore Power Load', 'What the hookup can run') +
  dropLink(rt.toolSolar, 'Solar Sizing', 'Panels and battery bank') +
  dropLink(rt.toolLoan, 'RV Loan', 'Payments and APR') +
  dropLink(rt.calculator, 'Weight & Towing', 'Capacity against the 80% rule') +
@@ -340,6 +341,7 @@
  mmGroup('Tools', rt.tools,
    [['All 17 tools', rt.tools]],
    [['Calculators', [['Fuel cost', rt.toolFuel], ['Watts to amps', rt.toolWatts],
+     ['Shore power load', rt.toolShorePower],
      ['Solar sizing', rt.toolSolar], ['RV loan', rt.toolLoan],
      ['Weight & towing', rt.calculator], ['Battery runtime', rt.toolBattery],
      ['Roof snow load', rt.toolSnow], ['Tire date code', rt.toolTireAge],
@@ -1384,6 +1386,41 @@ function initPrint() {
   window.addEventListener('afterprint', restore);
 }
 
+/* ---------- a #link opens the <details> it points at ----------
+   The guides hub (T, 2026-12-18) and the parts hub are closed <details> lists, and the header
+   menus link straight to a group: /guides/#water-and-plumbing. A fragment that lands on a closed
+   group shows a heading with nothing under it, so the target, and any closed <details> it sits
+   inside, is opened. Same-page links are caught on click too, because clicking the link you are
+   already on fires no hashchange. Closing a group by hand is left alone. */
+function initHashDetails() {
+  if (typeof window.addEventListener !== 'function' || !document.getElementById) return;
+  function openTarget(hash) {
+    var id = ((typeof hash === 'string' ? hash : (window.location && window.location.hash)) || '').slice(1);
+    if (!id) return;
+    try { id = decodeURIComponent(id); } catch (e) {}
+    var el = document.getElementById(id), d = el, opened = false;
+    while (d && d.nodeType === 1) {
+      if (d.tagName === 'DETAILS' && !d.open) { d.open = true; opened = true; }
+      d = d.parentNode;
+    }
+    if (opened && el.scrollIntoView) el.scrollIntoView();
+  }
+  window.addEventListener('hashchange', openTarget);
+  /* On the links themselves, not delegated from document: the page's one delegated click
+     handler belongs to initTracking, and the smoke test holds it to that. */
+  var links = document.querySelectorAll ? document.querySelectorAll('a[href*="#"]') : [];
+  for (var i = 0; i < links.length; i++) {
+    if (links[i].hash && links[i].pathname === window.location.pathname) {
+      /* the link's own hash, and only if nothing (Back to top) cancelled the click */
+      links[i].addEventListener('click', function (e) {
+        var h = this.hash;
+        setTimeout(function () { if (!e.defaultPrevented) openTarget(h); }, 0);
+      });
+    }
+  }
+  openTarget();
+}
+
 /* ---------- the video facade ----------
    Nothing from YouTube loads until the reader asks for it. The still frame is an
    image; the player is built here, on the click, so no YouTube script runs and no
@@ -1628,5 +1665,6 @@ function initTheme() {
  initTracking();
  initClaimForm();
  initPrint();
+ initHashDetails();
  initTheme();
 })();
