@@ -1688,6 +1688,17 @@ function initTheme() {
    for (var j = 0; j < boxes.length; j++) ro.observe(boxes[j]);
   }
  }
+ /* A card tabbed to inside a phone swipe row can sit mostly off the edge of the row.
+    Scroll the row just enough to show it. Rows only exist under 720px. */
+ function initShelfFocus() {
+  if (!window.matchMedia) return;
+  var mq = window.matchMedia('(max-width: 720px)');
+  document.addEventListener('focusin', function (e) {
+   if (!mq.matches || !e.target.closest) return;
+   if (!e.target.closest('.guide-grid, .sys-grid')) return;
+   try { e.target.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (err) {}
+  });
+ }
  injectShell();
  initReveal();
  initSearch();
@@ -1699,4 +1710,5 @@ function initTheme() {
  initHashDetails();
  initTheme();
  initStickyCenter();
+ initShelfFocus();
 })();

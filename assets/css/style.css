@@ -5125,7 +5125,6 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
   }
   /* MUST come after the base flex rule: same specificity, so later wins. */
   .band--scan > *{flex-basis:82%}   /* scan rows: one card per screen */
-  .sys-grid.band--scan:not(.parts-grid) .sys-card{height:100%}
   .band--compare > *{flex-basis:66%}/* compare rows: the next card peeks */
 
   /* every tile is the same height so the row reads as a shelf, not a wave */
