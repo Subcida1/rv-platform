@@ -70,7 +70,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <h2 id="series-parallel-and-the-controller-limits">Series, parallel and the controller limits</h2>
  <ol class="fix-steps">
  <li><b>Check the controller's limits before you pick a wiring layout.</b> Renogy states that however the panels are connected, the result must not exceed the controller's maximum input power, input voltage range or maximum input current. Victron warns that open circuit voltage rises at temperatures below 25 degrees Celsius, so the cold-weather figure is the one to check against the controller's ceiling, and says panels with optimizers must not be used at all, because in the worst case they cause irreparable damage to the charger.</li>
- <li><b>Check the cable size.</b> Renogy notes that the MC4 cables sold for this are typically 12 or 10 AWG with a 20 amp rating. Past that, a larger array needs a combiner rather than another Y branch.</li>
+ <li><b>Check the cable size.</b> Renogy notes that the MC4 cables sold for this are typically 12 or 10 AWG wire, rated to carry 20 amps. Past that current, a larger array needs a combiner rather than another Y branch.</li>
  </ol>
  <h2 id="fuses-and-wire">Fuses and wire</h2>
 <ol class="fix-steps">
@@ -98,12 +98,23 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <p>No maker publishes a separate procedure. Renogy's RV section covers RV roofs in general and assumes a roof thin enough to need a well nut instead of a screw into framing. Go Power asks for a mounting surface at least half an inch thick and does not say what it must be made of. What differs on a fiberglass roof is what the fastener has to bite into, which is why the well nut matters on a thin skin, and what the roof is covered with, which decides the sealant. So on fiberglass, check the thickness and check the covering. There is no separate fiberglass rule.</p>
  </details>
 
- <details class="fix-more">
+ <h2 id="when-to-stop-and-call-a-pro">When to stop and call a pro</h2>
+<p>If you are not sure what your roof is made of, the roof feels soft where you would mount, or you are wiring panels in series, have an RV technician or solar installer do the mounting and wiring. Every screw through the membrane is a possible leak, and <a href="guides/rv-roof-leak-repair">roof leak repair</a> covers sealing one. Find a technician in the <a href="/directory/">directory</a>.</p>
+
+<h2 id="parts-for-this-job">Parts for this job</h2>
+<p>The parts page lists <a href="/parts/#part-solar-panels">solar panels</a>, <a href="/parts/#part-solar-charge-controller">the charge controller</a>, <a href="/parts/#part-fuses">fuses</a>, <a href="/parts/#part-house-battery">the house battery</a>, <a href="/parts/#part-roof-membrane">the roof membrane</a> and <a href="/parts/#part-roof-sealant-and-lap-sealant">roof and lap sealant</a>, each with the makers, maker manuals and the guides that cover it.</p>
+
+<details class="fix-more">
  <summary><h2 id="read-the-warranty-before-you-drill">Read the warranty before you drill</h2></summary>
  <p>Renogy's manual states that installation must be performed by a licensed professional and that non-professional installation voids the warranty. Dicor's membrane warranty excludes alterations made on or through the completed roof, including fixtures and equipment attached to it, without the maker's written authorization first. Alpha Systems states that its membrane warranty is void if any component in the membrane system is not an Alpha product. None of that stops an owner from mounting a panel, but it is the reason to check what your roof is made of and what its warranty says before the first hole.</p>
  </details>
 
  <details class="faq"><summary>Can I add a third panel that is a different size or brand from the ones I have?</summary><p>Renogy strongly recommends panels of the same specification and same batch, and states that mixing different brands, power ratings or ages will significantly reduce generation efficiency and increase safety risks. Victron says different panels can share one controller, but advises using the same size and wattage where you can. Where a mismatch is unavoidable, the arrangement decides the cost: in series the voltages add and the lowest current of the two panels sets the system maximum, while in parallel the currents add and the lowest voltage sets the array voltage. Either way the result must stay inside the controller's maximum input power, input voltage range and maximum input current, and the open circuit voltage figure to check is the cold-weather one, because it rises below 25 degrees Celsius.</p></details>
+
+<h2 id="related-guides">Related guides</h2>
+ <div class="card">
+ <p>Once the panels are up and the battery still is not charging, <a href="guides/rv-solar-not-charging">solar not charging</a> works through the controller and wiring. Every roof penetration is a leak point, and <a href="guides/rv-roof-leak-repair">roof leak repair</a> covers finding and sealing one.</p>
+ </div>
 
  <div class="card srcs">
  <h3 id="sources">Sources</h3>
