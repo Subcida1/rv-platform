@@ -185,7 +185,7 @@
     rows += '<div class="w-disclaimer">This reads the date and nothing else. It does not judge the tire: tread depth, ' +
       'cracking, bulges, repairs and how it was stored all matter as much as the number, and none of them are in four ' +
       'digits. The age limits are Goodyear&#8217;s and Michelin&#8217;s, quoted in &#8220;What the age is for&#8221; below.</div>' +
-      '<p class="note-sm"><a href="/guides/rv-tire-replacement">When to replace RV tires</a> &middot; <a href="/directory/">Find a tire shop</a></p>';
+      '<p class="note-sm">See <a href="/guides/rv-tire-replacement">when to replace RV tires</a>, or <a href="/directory/">find a tire shop</a>.</p>';
 
     host.innerHTML = rows;
     paintHow(r);
