@@ -200,3 +200,26 @@ on this page.
 **Not yet done on this page:** the independent review round, and therefore the verdict. Per-claim
 provenance is recorded here and in the ledger, but the manifest still records a page-level verdict,
 which is still the wrong shape.
+
+## Re-verify, 2026-12-18 (PR 31, fuel stop line)
+
+Independent pass by Claude Duet (Opus 5.5) in a fresh context, on Ty's standing approval of
+2026-12-18 that Claude Duet re-verifies verified pages. Whole page checked against the opened
+sources, not only the diff. Ty named Claude Duet as the verifier in place of a stronger model.
+
+| # | Claim | Source opened | Status |
+|---|---|---|---|
+| C27 | switch the fridge off gas before a fuel pump; gasoline fumes can reach the burner flame and ignite | Dometic DM/RM/DMA installation manual (RM2351 and others), section 1.4; RM 85xx manual also prohibits gas operation at petrol stations | READ |
+| C28 | some models wired to the alternator (D+) lock out gas for 15 minutes after the engine stops | Dometic DM/RM/DMA installation manual, section 6.6; RM 85xx manual, AES | READ |
+| C29 | ~~"tunnels and ferries often ban open propane"~~ cut: no official source found (Washington State Ferries' own pages are silent on it) | claim removed | CONFIRMED |
+| C30 | Dometic recall: a fatigue crack in the boiler tube can release pressurized coolant solution, which can start a vehicle fire (was "led to fires") | NHTSA Part 573 report for 06E-076 (07V-075) | READ |
+| C31 | Norcold remedy "fits" a faster-responding high-temperature sensor (was "swaps"); "Neither recall names leveling as the cause" (was "the recalls blame fatigue", which the Norcold notice does not say) | NHTSA 10V-584 | READ |
+| C32 | Dometic says park level "particularly when starting up the refrigerator and filling with food before starting a journey" (was "whenever the fridge is running") | Dometic RM 85xx operating manual | READ |
+| C33 | the 135 W and 125 to 190 W element figures are scoped to the Dometic RM 85xx family they come from | Dometic RM 85xx technical data | READ |
+
+Rechecked and unchanged: C3 to C5, C8 to C10, C13, C16 to C19, C21 to C23, the 30 second ignition
+warning quote and the "two or three attempts" limit (Norcold N400/N510), 3 mm defrost and no forced
+or heated defrost (Dometic), no hot water or hair dryer (Norcold), and 12 V control power in every
+mode (Norcold N6/N8). Open note for a later pass: the RM 85xx is a 230 V family, so the shore power
+row quotes its element rating, not a 120 V model's; no US two-door rating was found in the opened
+US manual.
