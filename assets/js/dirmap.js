@@ -572,7 +572,7 @@
      it pans. Faint lines mark every other state. A tap on a dot zooms in there and lists what is
      near it; a tap anywhere else in a state, with the whole country showing, opens that state.
      A missing data file only means no dots or no shapes. */
-  var shapes = [], focus = '', tag = null, moving = 0;
+  var shapes = [], focus = '', tag = null, moving = 0, dragging = false;
   function inShape(pt, f) {
     var hit = false;
     f.geometry.coordinates.forEach(function (poly) {
@@ -592,7 +592,7 @@
   function centered() {
     moving = 0;
     if (!map || !map.getLayer || !map.getLayer('states-focus')) return;
-    var c = map.getCenter(), code = current || under([c.lng, c.lat]), s = code && stateOf(code);
+    var c = map.getCenter(), code = (!dragging && current) || under([c.lng, c.lat]) || current, s = code && stateOf(code);
     if (code !== focus) {
       focus = code;
       var only = ['==', ['get', 'c'], code || ''];
@@ -614,14 +614,18 @@
   function states(deep) {
     var none = { type: 'FeatureCollection', features: [] };
     map.addSource('states', { type: 'geojson', data: none });
+    // under the base map's place names, so a town name is never hidden by a state's shading
+    var style = map.getStyle && map.getStyle(), under1 = style && (style.layers || []).filter(function (l) {
+      return l.type === 'symbol';
+    })[0], before = under1 ? under1.id : undefined;
     map.addLayer({ id: 'states-fill', type: 'fill', source: 'states',
-      paint: { 'fill-color': deep, 'fill-opacity': 0 } });   // invisible, but it answers a tap
+      paint: { 'fill-color': deep, 'fill-opacity': 0 } }, before);   // invisible, but it answers a tap
     map.addLayer({ id: 'states-focus', type: 'fill', source: 'states', filter: ['==', ['get', 'c'], ''],
-      paint: { 'fill-color': deep, 'fill-opacity': 0.07 } });
+      paint: { 'fill-color': deep, 'fill-opacity': 0.07 } }, before);
     map.addLayer({ id: 'states-edge', type: 'line', source: 'states',
-      paint: { 'line-color': deep, 'line-width': 1, 'line-opacity': 0.25 } });
+      paint: { 'line-color': deep, 'line-width': 1, 'line-opacity': 0.25 } }, before);
     map.addLayer({ id: 'states-focus-line', type: 'line', source: 'states', filter: ['==', ['get', 'c'], ''],
-      layout: { 'line-join': 'round' }, paint: { 'line-color': deep, 'line-width': 2.5, 'line-opacity': 0.85 } });
+      layout: { 'line-join': 'round' }, paint: { 'line-color': deep, 'line-width': 2.5, 'line-opacity': 0.85 } }, before);
     tag = el('p', 'dm-focus');
     tag.hidden = true;
     tag.appendChild(el('span', '', ''));
@@ -631,6 +635,8 @@
     tag.appendChild(go);
     mapEl.appendChild(tag);
     map.on('move', onMove);
+    map.on('dragstart', function () { dragging = true; });
+    map.on('dragend', function () { dragging = false; });
     if (window.fetch) window.fetch('assets/geo/states.json').then(function (r) { return r.json(); }).then(function (fc) {
       shapes = fc.features;
       map.getSource('states').setData(fc);
@@ -654,7 +660,14 @@
       }) });
     });
     map.on('click', function (e) {
-      var hit = map.queryRenderedFeatures(e.point, { layers: ['dots'] })[0];
+      // a finger is wider than a dot: look in a box around the tap and take the nearest dot
+      var R = 14, near = map.queryRenderedFeatures([[e.point.x - R, e.point.y - R], [e.point.x + R, e.point.y + R]],
+        { layers: ['dots'] });
+      var hit = null, best = Infinity;
+      near.forEach(function (f) {
+        var p = map.project(f.geometry.coordinates), d = Math.pow(p.x - e.point.x, 2) + Math.pow(p.y - e.point.y, 2);
+        if (d < best) { best = d; hit = f; }
+      });
       if (hit) {
         var at = hit.geometry.coordinates;
         map.once('moveend', follow);
@@ -925,6 +938,10 @@
     map.on('load', function () {
       var ink = window.getComputedStyle(mapEl).getPropertyValue('--tint-ink').trim();
       var deep = window.getComputedStyle(mapEl).getPropertyValue('--ink').trim() || ink;
+      // the map credit starts open and folds only after a drag, which a phone's two-finger
+      // gestures rarely make; fold it now so it does not sit under the state label
+      var credit = mapEl.querySelector && mapEl.querySelector('.maplibregl-ctrl-attrib.maplibregl-compact-show');
+      if (credit) credit.classList.remove('maplibregl-compact-show');
       states(deep);
       map.addSource('state', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'state-line', type: 'line', source: 'state',

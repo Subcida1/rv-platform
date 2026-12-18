@@ -3,10 +3,10 @@
 assets/geo/states.json.
 
 T, 2026-12-18, on the directory map: "once you zoom out, it like kind of has like one circle for
-each state ... it's not very intuitive that this is representative of the entire state." So the
-nationwide view fills each state's own shape, darker where more businesses are listed, and a tap
-anywhere inside a state opens it. This file holds only the shapes; the counts are joined in the
-browser from dir-states.js, so a new listing never needs this file rebuilt.
+each state ... it's not very intuitive that this is representative of the entire state." So the map
+draws every state's own line, outlines the state under the middle of the map, and a tap anywhere
+inside a state (with the whole country showing) opens it. This file holds only the shapes; names
+and counts come from dir-states.js, so a new listing never needs this file rebuilt.
 
 Source: US Census Bureau cartographic boundary file (public domain), as redistributed in the
 us-atlas package (ISC license), unprojected states-10m.json. The package is not kept in the
