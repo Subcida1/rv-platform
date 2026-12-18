@@ -4,7 +4,7 @@
 # Rule name: Retired town pages to their state page
 # If incoming requests match: Custom filter expression
 #   Expression:
-(http.host in {"originrv.com" "www.originrv.com"} and http.request.uri.path wildcard r"/directory/*/*" and not ends_with(http.request.uri.path, "/"))
+(http.host in {"originrv.com" "www.originrv.com"} and http.request.uri.path wildcard r"/directory/*/*" and not (http.request.uri.path in {"/directory/alabama/" "/directory/alaska/" "/directory/arizona/" "/directory/arkansas/" "/directory/california/" "/directory/colorado/" "/directory/connecticut/" "/directory/delaware/" "/directory/florida/" "/directory/georgia/" "/directory/hawaii/" "/directory/idaho/" "/directory/illinois/" "/directory/indiana/" "/directory/iowa/" "/directory/kansas/" "/directory/kentucky/" "/directory/louisiana/" "/directory/maine/" "/directory/maryland/" "/directory/massachusetts/" "/directory/michigan/" "/directory/minnesota/" "/directory/mississippi/" "/directory/missouri/" "/directory/montana/" "/directory/nebraska/" "/directory/nevada/" "/directory/newhampshire/" "/directory/newjersey/" "/directory/newmexico/" "/directory/newyork/" "/directory/northcarolina/" "/directory/northdakota/" "/directory/ohio/" "/directory/oklahoma/" "/directory/oregon/" "/directory/pennsylvania/" "/directory/rhodeisland/" "/directory/southcarolina/" "/directory/southdakota/" "/directory/tennessee/" "/directory/texas/" "/directory/utah/" "/directory/vermont/" "/directory/virginia/" "/directory/washington/" "/directory/westvirginia/" "/directory/wisconsin/" "/directory/wyoming/"}))
 # Then: URL redirect, Type: Dynamic
 #   Expression:
 wildcard_replace(http.request.uri.path, r"/directory/*/*", r"https://originrv.com/directory/${1}")
@@ -14,5 +14,6 @@ wildcard_replace(http.request.uri.path, r"/directory/*/*", r"https://originrv.co
 # Covers 952 retired URLs, and their .html forms. Nothing else lives at /directory/<a>/<b>:
 # state pages are /directory/<state> and the hub is /directory/, and no state folder ever
 # held an index.html or an asset. Cloudflare's * matches zero characters too, so without the
-# ends_with() guard /directory/<state>/ would match with an empty town and be redirected;
-# the guard leaves any path ending in / alone. Regex matching is not on the Free plan.
+# exclusion /directory/<state>/ would match with an empty town; the set lists exactly those
+# 50 paths, so a town still redirects in every form: /directory/<state>/<town>, with a
+# trailing slash, and /<town>/index.html. Regex matching is not on the Free plan.
