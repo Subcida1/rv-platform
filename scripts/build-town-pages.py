@@ -576,7 +576,8 @@ def edge_files():
         "# If incoming requests match: Custom filter expression\n"
         "#   Expression:\n"
         "(http.host in {\"originrv.com\" \"www.originrv.com\"} and "
-        "http.request.uri.path wildcard r\"/directory/*/*\")\n"
+        "http.request.uri.path wildcard r\"/directory/*/*\" and "
+        "not ends_with(http.request.uri.path, \"/\"))\n"
         "# Then: URL redirect, Type: Dynamic\n"
         "#   Expression:\n"
         "wildcard_replace(http.request.uri.path, r\"/directory/*/*\", "
@@ -585,7 +586,10 @@ def edge_files():
         "#   Preserve query string: on\n"
         "#\n"
         "# Covers %d retired URLs, and their .html forms. Nothing else lives at /directory/<a>/<b>:\n"
-        "# state pages are /directory/<state> and the hub is /directory/.\n" % len(urls))
+        "# state pages are /directory/<state> and the hub is /directory/, and no state folder ever\n"
+        "# held an index.html or an asset. Cloudflare's * matches zero characters too, so without the\n"
+        "# ends_with() guard /directory/<state>/ would match with an empty town and be redirected;\n"
+        "# the guard leaves any path ending in / alone. Regex matching is not on the Free plan.\n" % len(urls))
     rows = ["source_url,target_url,status_code,preserve_query_string"]
     for u in urls:
         state = u.split("/")[2]
