@@ -78,6 +78,7 @@ window.RV_CONFIG = {
  toolWatts: 'tools/watts-to-amps',
  toolSolar: 'tools/solar-sizing',
  toolTireAge: 'tools/tire-date-code',
+ toolTirePressure: 'tools/tire-pressure-by-load',
  toolLoan: 'tools/rv-loan',
  toolBattery: 'tools/battery-runtime',
  toolBrakeLaws: 'tools/state-trailer-brake-laws',

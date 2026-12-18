@@ -43,6 +43,8 @@ let failures = 0;
 const TOOLS = [
  ['tire-date',  'tools/tire-date-code.html',  {'#dot-code':'0308'},
   'dot-result', 'third week of 2008'],            // NHTSA's own worked example
+ ['tire-psi',   'tools/tire-pressure-by-load.html', {'#tpl-size':'st225-75r15','#tpl-range':'E','#tpl-axles':'1','#tpl-l0':'2300','#tpl-r0':'2150'},
+  'tpl-results', '65 psi'],                       // Goodyear table: 2,300 lb + 10% = 2,530, first row at or above is 2,540 lb at 65 psi
  ['battery',    'tools/battery-runtime.html', {'#b-ah':'200','#b-chem-seg .seg-opt[data-chem="lead"]':{click:true},'#b-watts':'120'},
   'b-result', '10.0 hours'],                      // 200Ah x 12.0V x 50% (lead-acid) / 120W
  ['fuel-cost',  'tools/fuel-cost.html',       {'#f-distance':'300','#f-mpg':'10','#f-price':'4'},
