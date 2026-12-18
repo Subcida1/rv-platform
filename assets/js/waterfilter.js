@@ -354,10 +354,15 @@
       if (!host) return;
       var answers = {};
       host.addEventListener('click', function (e) {
+        var reset = e.target.closest ? e.target.closest('[data-wf-reset]') : null;
+        if (reset) { answers = {}; run(host, answers); return; }
         var btn = e.target.closest ? e.target.closest('[data-wf]') : null;
         if (!btn) return;
         answers[btn.getAttribute('data-wf')] = btn.getAttribute('data-wf-value');
         run(host, answers);
+        /* Dec 18, 2026: a way back to the first question from any later step. */
+        host.insertAdjacentHTML('beforeend', '<p class="tool-save"><button class="btn btn-secondary btn-sm" ' +
+          'type="button" data-wf-reset="1">Start over</button></p>');
       });
     });
   }

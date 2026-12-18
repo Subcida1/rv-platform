@@ -36,6 +36,11 @@
  var PER_IN_DEPTH = 1.25;   // Keystone's 30 lb/sq ft stated as about two feet of snow: 30 / 24
  var PER_IN_WE = 5.2;       // the Weather Service's 62.4 lb/cu ft divided by 12
  var REF_RATING = 30;       // Keystone's stated roof figure, used for scale when no rating is entered
+ /* Dec 18, 2026: FEMA P-957 (Snow Load Safety Guide, 2013): one foot of fresh snow weighs from
+    3 lb/ft2 when light and dry to 21 lb/ft2 when wet and heavy. 21 / 12 = 1.75 per inch, the top of
+    the range the depth result now shows next to Keystone's settled figure. */
+ var PER_IN_WET = 21 / 12;
+ var MAX_DEPTH = 120;       // inches: an entry check, a deeper figure is a typo
  var UNDER_MAX = 90;        // percent: at or under this, the load is safely inside the rating
  var AT_MAX = 100;          // percent: at or under this, it is at the edge of it
 
@@ -70,7 +75,7 @@
    // The active input only: the mode the reader picked, and never the other field even if it
    // still holds a stale number. This is the fix for the old tool's silent "water wins" rule.
    var qty = (mode === 'water') ? we : depth;
-   var valid = (qty !== null && qty > 0);
+   var valid = (qty !== null && qty > 0 && (mode === 'water' || qty <= MAX_DEPTH));
 
    var perIn = (mode === 'water') ? PER_IN_WE : PER_IN_DEPTH;
    var load = valid ? qty * perIn : 0;
@@ -81,7 +86,8 @@
      valid: valid, mode: mode, qty: qty, perIn: perIn, load: load, unit: unit,
      rating: (rating !== null && rating > 0) ? rating : null,
      pct: null, verdict: null, cls: 'ok',
-     ref: null, refPct: null, showRef: false
+     ref: null, refPct: null, showRef: false,
+     wetLoad: (valid && mode === 'depth') ? qty * PER_IN_WET : null, wetShown: null
    };
 
    // The comparison, against the reader's own rating when they gave one, else for scale against
@@ -95,6 +101,7 @@
        out.cls = shown <= UNDER_MAX ? 'ok' : (shown <= AT_MAX ? 'warn' : 'bad');
        out.verdict = shown <= UNDER_MAX ? 'UNDER THE RATING' : (shown <= AT_MAX ? 'AT THE RATING' : 'OVER THE RATING');
        out.shown = shown;
+       if (out.wetLoad !== null) out.wetShown = Math.round(out.wetLoad / out.rating * 100);
      } else {
        out.showRef = true;
        out.ref = REF_RATING;
@@ -153,8 +160,10 @@
    if (!r.valid) {
      var qtyEl = mode === 'water' ? weEl : depthEl;
      if (qtyEl && String(qtyEl.value || '').trim() !== '') {
-       host.innerHTML = '<div class="w-idle">' + (mode === 'water' ? 'Water equivalent' : 'Snow depth') +
-         ' has to be a number of inches above zero.</div>';
+       var tooDeep = mode === 'depth' && r.qty !== null && r.qty > MAX_DEPTH;
+       host.innerHTML = '<div class="w-idle">' + (tooDeep
+         ? 'Check the depth. Enter ' + MAX_DEPTH + ' inches or less.'
+         : (mode === 'water' ? 'Water equivalent' : 'Snow depth') + ' has to be a number of inches above zero.') + '</div>';
        return;
      }
      host.innerHTML = '<div class="w-idle">Enter how deep the snow is on the roof and the load appears here.<br>' +
@@ -167,10 +176,10 @@
    // The headline: the load, then the verdict against a rating if one was given.
    if (r.rating !== null) {
      var note = r.cls === 'ok'
-       ? 'That is ' + r.shown + ' per cent of the ' + fmt(r.rating) + ' lb/ft\u00b2 you entered. Watch it if more snow is forecast.'
+       ? 'That is ' + r.shown + ' percent of the ' + fmt(r.rating) + ' lb/ft\u00b2 you entered. Watch it if more snow is forecast.'
        : r.cls === 'warn'
-         ? 'That is ' + r.shown + ' per cent of the rating you entered, at the edge of it rather than safely inside it.'
-         : 'That is ' + r.shown + ' per cent of the ' + fmt(r.rating) + ' lb/ft\u00b2 you entered. Clear the snow.';
+         ? 'That is ' + r.shown + ' percent of the rating you entered, at the edge of it rather than safely inside it.'
+         : 'That is ' + r.shown + ' percent of the ' + fmt(r.rating) + ' lb/ft\u00b2 you entered. Clear the snow.';
      rows += '<div class="w-overall ' + r.cls + '"><span>What is on your roof</span><b>' + esc(r.verdict) + '</b>' +
        '<small>' + esc(note) + '</small></div>';
    } else {
@@ -180,6 +189,19 @@
 
    rows += '<div class="w-total"><span>Load carried</span><b>' + fmt(r.load) + ' lb/ft&#178;</b>' +
      '<small>' + esc(fmt(r.qty, 1) + ' ' + r.unit) + ', on the flat figure</small></div>';
+
+   // Dec 18, 2026: the wet-snow end of the range, in depth mode, so one settled figure never
+   // reads as the whole answer. Marked warn when wet snow would put the roof at or over the rating.
+   if (r.wetLoad !== null) {
+     var wetCls = (r.wetShown !== null && r.wetShown > UNDER_MAX) ? 'warn' : 'ok';
+     var wetTxt = 'If the snow is wet and heavy, or rain fell on it, the same depth can weigh about ' + fmt(r.wetLoad) +
+       ' lb/ft\u00b2, the top of FEMA\'s range for fresh snow.' +
+       (r.wetShown !== null ? ' That is ' + r.wetShown + ' percent of your rating' +
+         (r.wetShown > AT_MAX ? ': over it, so clear the roof.' : (r.wetShown > UNDER_MAX ? ': at the edge of it.' : '.')) : '');
+     rows += '<div class="v-row ' + wetCls + '"><div class="v-dot"></div><div class="v-txt"><b>If it is wet snow</b>' +
+       '<span>' + esc(wetTxt) + '</span></div>' +
+       '<div class="v-val">' + fmt(r.wetLoad) + ' lb/ft&#178;</div></div>';
+   }
 
    // The reader's own rating, when there is one.
    if (r.rating !== null) {
@@ -252,7 +274,7 @@
    window.RVSnowLoad = {
      PER_IN_DEPTH: PER_IN_DEPTH, PER_IN_WE: PER_IN_WE, REF_RATING: REF_RATING,
      UNDER_MAX: UNDER_MAX, AT_MAX: AT_MAX,
-     num: num, compute: compute, echoSnow: echoSnow, echoRating: echoRating
+     num: num, compute: compute, PER_IN_WET: PER_IN_WET, MAX_DEPTH: MAX_DEPTH, echoSnow: echoSnow, echoRating: echoRating
    };
    // Back-compat alias: anything still reading window.RVSnow keeps working.
    window.RVSnow = window.RVSnowLoad;

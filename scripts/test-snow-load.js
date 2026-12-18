@@ -170,5 +170,20 @@ check('and it shows no load', !/lb\/ft/.test(L.html));
 check('a typed non-number depth is named', load({ depth: 'abc' }).html.indexOf('Snow depth has to be a number') !== -1);
 check('an empty depth keeps the prompt', load({ depth: '' }).html.indexOf('Enter how deep') !== -1);
 
+// Dec 18, 2026: the wet-snow end of the range (FEMA P-957: 21 lb/ft2 per foot when wet and heavy).
+(function () {
+  const api = load({ depth: '18', rating: '30' }).api;
+  const r = api.compute({ mode: 'depth', depth: '18', rating: '30' });
+  check('18 inches: settled 22.5, wet about 31.5', Math.abs(r.load - 22.5) < 1e-9 && Math.abs(r.wetLoad - 31.5) < 1e-9);
+  check('18 inches wet is 105 percent of a 30 rating', r.wetShown === 105);
+  const html = load({ depth: '18', rating: '30' }).html;
+  check('the wet-snow row is on the page', /If it is wet snow/.test(html) && /over it, so clear the roof/.test(html));
+  const w = api.compute({ mode: 'water', we: '2' });
+  check('water mode shows no wet row (the water figure is already exact)', w.wetLoad === null);
+  const big = api.compute({ mode: 'depth', depth: '500' });
+  check('500 inches is refused as a typo', big.valid === false);
+  check('the refusal names the limit', /120 inches or less/.test(load({ depth: '500' }).html));
+})();
+
 console.log('\n' + (failed ? failed + ' failure(s)' : 'snow load calculator: all checks passed'));
 process.exit(failed ? 1 : 0);

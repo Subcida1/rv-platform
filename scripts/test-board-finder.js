@@ -183,5 +183,18 @@ if (fs.existsSync(PAGE)) {
   }
 })();
 
+// Dec 18, 2026: a near match says so, and every result carries the power and propane callout.
+(function () {
+  const r = T.find('DM2652');
+  check('DM2652 is matched by number, and tagged that way', r.matches.length > 0 && r.matches[0].match === 'number');
+  const h = T.render({ step: 'found', matches: r.matches, query: 'DM2652' });
+  check('a number-only match tells the reader to check the letters', /Check the letters/.test(h));
+  check('every result carries the power-off and propane callout', /shut the propane off at the tank/.test(h));
+  check('a refrigerator result points to the recall lookup and the ammonia warning', /rv-recall-lookup/.test(h) && /ammonia/.test(h));
+  const e = T.find('RM 2652');
+  const he = T.render({ step: 'found', matches: e.matches.filter(m => m.match === 'exact'), query: 'RM 2652' });
+  check('an exact match carries no check-the-letters line', !/Check the letters/.test(he));
+})();
+
 console.log(failed ? '\n' + failed + ' failure(s)' : '\nBoard finder: all checks passed');
 process.exit(failed ? 1 : 0);

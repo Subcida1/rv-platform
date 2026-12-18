@@ -62,6 +62,8 @@
       }
     }
     var out = exact.concat(exactModel, prefix, byCore);
+    /* Dec 18, 2026: count the exact matches, so the page can say the first one is exact. */
+    var exactN = exact.length + exactModel.length;
     /* De-duplicate, because one record can qualify twice. */
     var seen = {}, uniq = [];
     for (var k = 0; k < out.length; k++) {
@@ -69,7 +71,7 @@
       if (seen[key]) continue;
       seen[key] = 1; uniq.push(out[k]);
     }
-    return { matches: uniq, query: query };
+    return { matches: uniq, exact: Math.min(exactN, uniq.length), query: query };
   }
 
   /* The replacements for one record, grouped by the maker that publishes them, so the answer reads as
@@ -108,12 +110,22 @@
     for (var i = 0; i < g.length; i++) {
       h += '<p class="body-15"><b>' + esc(g[i].maker) + '</b> publishes '
          + (g[i].items.length === 1 ? 'this replacement' : 'these replacements') + ':</p><ul>';
+      /* Dec 18, 2026: one line per part. When the lead-acid and the lithium part are the same
+         number (PD4060KV), the chart lists it twice; say once that it covers both. */
+      var parts = [], byPart = {};
       for (var j = 0; j < g[i].items.length; j++) {
         var x = g[i].items[j];
-        h += '<li><b>' + esc(x.part || '(no part number in the chart)') + '</b>'
-           + (x.battery ? ', for ' + esc(x.battery) + ' batteries' : '')
-           + (x.note ? ' \u2014 ' + esc(x.note) : '')
-           + ' <span class="note-sm">(' + srcLink(x.source) + ')</span></li>';
+        var pn = String(x.part || '').replace(/^Pm(?=\d)/, 'PM');
+        var pk = pn + '|' + (x.note || '') + '|' + (x.source || '');
+        if (!byPart[pk]) { byPart[pk] = { part: pn, note: x.note, source: x.source, batteries: [] }; parts.push(byPart[pk]); }
+        if (x.battery && byPart[pk].batteries.indexOf(x.battery) === -1) byPart[pk].batteries.push(x.battery);
+      }
+      for (var k = 0; k < parts.length; k++) {
+        var y = parts[k];
+        h += '<li><b>' + esc(y.part || '(no part number in the chart)') + '</b>'
+           + (y.batteries.length ? ', for ' + esc(y.batteries.join(' and ')) + ' batteries' : '')
+           + (y.note ? ': ' + esc(y.note) : '')
+           + ' <span class="note-sm">(' + srcLink(y.source) + ')</span></li>';
       }
       h += '</ul>';
     }
@@ -134,7 +146,7 @@
          + '</b>. That is not the same as there being no replacement, and the difference matters:</p>';
       h += '<ul>';
       h += '<li>WFCO publishes a crossover chart covering ' + String(covers.length) + ' other brands'
-         + (covers.length ? ' \u2014 ' + esc(covers.join(', ')) + ' \u2014 ' : ' ')
+         + (covers.length ? ' (' + esc(covers.join(', ')) + '), ' : ', ')
          + 'and its Magnetek column and 6300, 7300 and 8300 series rows are read into this tool by '
          + 'hand. The rest of that chart is a link rather than a lookup, because its layout cannot be '
          + 'read automatically without risking a wrong part number. ' + srcLink('wfco') + '</li>';
@@ -149,9 +161,17 @@
     if (state.step === 'found') {
       var many = state.matches.length > 1;
       var out = '';
+      /* Dec 18, 2026: the power-off warning the tools check found missing. A power center holds the
+         120-volt breakers as well as the 12-volt fuses. */
+      out += '<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span><p class="body-15">'
+           + '<b>Before you open the panel:</b> unplug shore power, switch off the generator and the inverter, and '
+           + 'disconnect the battery. A converter or power center carries 120 volts behind its cover even when '
+           + 'the lights are off. If you are not sure, a mobile technician from the '
+           + '<a href="/directory/">directory</a> can swap it.</p></div>';
       if (many) {
         out += '<div class="panel panel-24"><h2 class="form-legend">'
-             + String(state.matches.length) + ' models match that</h2>'
+             + (state.exact ? (state.exact === 1 ? 'The exact model is first' : 'The ' + state.exact + ' exact models are first') + ', then ' + String(state.matches.length - state.exact)
+                 + ' similar' : String(state.matches.length) + ' models match that') + '</h2>'
              + '<p class="body-15">They take different parts, so check which one is on your unit '
              + 'before using the numbers below. The model is printed on the converter itself, usually '
              + 'on a label on the case.</p></div>';
@@ -190,7 +210,7 @@
       if (!q) { out.innerHTML = render({ step: 'idle' }); return; }
       var res = find(q);
       out.innerHTML = res.matches.length
-        ? render({ step: 'found', matches: res.matches })
+        ? render({ step: 'found', matches: res.matches, exact: res.exact })
         : render({ step: 'none', query: q });
       out.scrollIntoView({ block: 'nearest' });
     }
