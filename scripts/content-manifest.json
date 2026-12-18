@@ -439,14 +439,16 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-12-volt-problems.html": {
-    "hash": "a280403913df21f2",
-    "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "hash": "8e5b8459f723e6b0",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-12-volt-problems.md",
     "spec_waived": false,
-    "claims": "f82066e98fbddabb"
+    "claims": "f82066e98fbddabb",
+    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 1): content edited, needs re-verify by a fresh session",
+    "invalidated_at": "2026-12-18"
   },
   "guides/rv-air-conditioner-not-cooling.html": {
     "hash": "d8a380a2905e7d1c",
@@ -483,14 +485,16 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-battery-not-charging.html": {
-    "hash": "86a8c3ba4dd5f47c",
-    "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "hash": "efe9c5ab0af0dd23",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-battery-not-charging.md",
     "spec_waived": false,
-    "claims": "f2c9a068f6c16e27"
+    "claims": "f2c9a068f6c16e27",
+    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 1): content edited, needs re-verify by a fresh session",
+    "invalidated_at": "2026-12-18"
   },
   "guides/rv-black-tank-clogged.html": {
     "hash": "9a83a8ebba0ccc00",
@@ -548,14 +552,16 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-converter-not-charging.html": {
-    "hash": "8cfabdf45243c87e",
-    "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "hash": "ef479700f520b159",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-converter-not-charging.md",
     "spec_waived": false,
-    "claims": "9e753c5476a782bd"
+    "claims": "9e753c5476a782bd",
+    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 1): content edited, needs re-verify by a fresh session",
+    "invalidated_at": "2026-12-18"
   },
   "guides/rv-delamination.html": {
     "hash": "8021d3e17f06828b",
@@ -817,14 +823,16 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-furnace-wont-light.html": {
-    "hash": "7f64dc1de7e7992e",
-    "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
-    "verified_at": "2026-12-08",
+    "hash": "4b3da7e97fbe8ac4",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "7633b08b24580839"
+    "claims": "7633b08b24580839",
+    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 1): content edited, needs re-verify by a fresh session",
+    "invalidated_at": "2026-12-18"
   },
   "guides/rv-propane-tank-wont-fill.html": {
     "hash": "11c6fceeda70522f",
@@ -849,14 +857,16 @@
     "claims": "766d76473220c008"
   },
   "guides/rv-roof-leak-repair.html": {
-    "hash": "15d6e40a22981ddb",
-    "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "hash": "a8633bbc6832327e",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-roof-leak-repair.md",
     "spec_waived": false,
-    "claims": "39cbfa3d61716c6a"
+    "claims": "39cbfa3d61716c6a",
+    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 1): content edited, needs re-verify by a fresh session",
+    "invalidated_at": "2026-12-18"
   },
   "guides/rv-sewer-smell.html": {
     "hash": "ee20ec794ac8ea22",
@@ -1041,14 +1051,16 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-pump-wont-prime.html": {
-    "hash": "01270746ac26c11f",
-    "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "hash": "1f17fcdbe70a3e34",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "34c240b69b94c574"
+    "claims": "34c240b69b94c574",
+    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 1): content edited, needs re-verify by a fresh session",
+    "invalidated_at": "2026-12-18"
   },
   "guides/rv-window-leaking.html": {
     "hash": "a1551f841289b10e",
