@@ -479,19 +479,9 @@
       marks.push(m);
       return m;
     }
-    // the whole country: one count per state
-    if (!current && !user && !text && !area) {
-      STATES.forEach(function (s) {
-        var b = el('button', 'dm-count', String(s.k));
-        b.type = 'button';
-        // a point inside the state (build-listings.py); the middle of its box can be in a lake or the sea
-        mark(b, s.p || [(s.b[0] + s.b[2]) / 2, (s.b[1] + s.b[3]) / 2]);
-        b.setAttribute('aria-label', s.n + ', ' + s.k + ' businesses');
-        b.title = s.n;
-        b.addEventListener('click', function (e) { e.stopPropagation(); choose(s.c); });
-      });
-      return;
-    }
+    // THE WHOLE COUNTRY draws no DOM pins: every business is already a dot on the canvas layer
+    // (dots()), and the state under the middle of the map is outlined with its name and count.
+    if (nationwide()) return;
     function pin(r, i, offset) {
       var what = markerKind(r.x), town = title(r.x.base || r.x.c);
       var dot = el('button', what === 'shop' ? 'dm-pin' : 'dm-pin ' + what);
@@ -571,6 +561,109 @@
     var src = map.getSource('state');
     if (src) src.setData(current ? 'assets/geo/' + current.toLowerCase() + '.json'
       : { type: 'FeatureCollection', features: [] });
+    centered();
+  }
+
+  /* EVERY BUSINESS, AT EVERY ZOOM, AND THE STATE YOU ARE OVER. T, 2026-12-18: "I want all
+     locations visible all at once and whatever state your centered over to be outlined." Every
+     listed business is a dot on one canvas layer (cheap on a phone, two thousand dots), drawn at
+     the spot its own pin uses. The state under the middle of the map gets its outline, a light
+     fill and a label with its name, its count and a button that opens it; this follows the map as
+     it pans. Faint lines mark every other state. A tap on a dot zooms in there and lists what is
+     near it; a tap anywhere else in a state, with the whole country showing, opens that state.
+     A missing data file only means no dots or no shapes. */
+  var shapes = [], focus = '', tag = null, moving = 0;
+  function inShape(pt, f) {
+    var hit = false;
+    f.geometry.coordinates.forEach(function (poly) {
+      poly.forEach(function (r) {
+        for (var i = 0, j = r.length - 1; i < r.length; j = i++) {
+          if ((r[i][1] > pt[1]) !== (r[j][1] > pt[1])
+            && pt[0] < (r[j][0] - r[i][0]) * (pt[1] - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) hit = !hit;
+        }
+      });
+    });
+    return hit;
+  }
+  function under(pt) {
+    for (var i = 0; i < shapes.length; i++) if (inShape(pt, shapes[i])) return shapes[i].properties.c;
+    return '';
+  }
+  function centered() {
+    moving = 0;
+    if (!map || !map.getLayer || !map.getLayer('states-focus')) return;
+    var c = map.getCenter(), code = current || under([c.lng, c.lat]), s = code && stateOf(code);
+    if (code !== focus) {
+      focus = code;
+      var only = ['==', ['get', 'c'], code || ''];
+      map.setFilter('states-focus', only);
+      map.setFilter('states-focus-line', only);
+    }
+    // a chosen state already has its own finer outline (outline())
+    map.setLayoutProperty('states-focus-line', 'visibility', current ? 'none' : 'visible');
+    if (!tag) return;
+    tag.hidden = !s;
+    if (!s) return;
+    tag.firstChild.textContent = s.n + ': ' + s.k + (s.k === 1 ? ' business' : ' businesses');
+    var go = tag.lastChild;
+    go.hidden = current === s.c;
+    go.textContent = 'List ' + s.n;
+    go.setAttribute('data-st', s.c);
+  }
+  function onMove() { if (!moving) moving = window.requestAnimationFrame(centered); }
+  function states(deep) {
+    var none = { type: 'FeatureCollection', features: [] };
+    map.addSource('states', { type: 'geojson', data: none });
+    map.addLayer({ id: 'states-fill', type: 'fill', source: 'states',
+      paint: { 'fill-color': deep, 'fill-opacity': 0 } });   // invisible, but it answers a tap
+    map.addLayer({ id: 'states-focus', type: 'fill', source: 'states', filter: ['==', ['get', 'c'], ''],
+      paint: { 'fill-color': deep, 'fill-opacity': 0.07 } });
+    map.addLayer({ id: 'states-edge', type: 'line', source: 'states',
+      paint: { 'line-color': deep, 'line-width': 1, 'line-opacity': 0.25 } });
+    map.addLayer({ id: 'states-focus-line', type: 'line', source: 'states', filter: ['==', ['get', 'c'], ''],
+      layout: { 'line-join': 'round' }, paint: { 'line-color': deep, 'line-width': 2.5, 'line-opacity': 0.85 } });
+    tag = el('p', 'dm-focus');
+    tag.hidden = true;
+    tag.appendChild(el('span', '', ''));
+    var go = el('button', 'btn btn-gb btn-sm', '');
+    go.type = 'button';
+    go.addEventListener('click', function (e) { e.stopPropagation(); choose(go.getAttribute('data-st')); });
+    tag.appendChild(go);
+    mapEl.appendChild(tag);
+    map.on('move', onMove);
+    if (window.fetch) window.fetch('assets/geo/states.json').then(function (r) { return r.json(); }).then(function (fc) {
+      shapes = fc.features;
+      map.getSource('states').setData(fc);
+      centered();
+    }).catch(function () {});
+  }
+  function dots(deep) {
+    map.addSource('dots', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    map.addLayer({ id: 'dots', type: 'circle', source: 'dots', paint: {
+      'circle-color': deep,
+      'circle-radius': ['interpolate', ['linear'], ['zoom'], 3, 2.5, 8, 4.5, 12, 6],
+      // a shop placed at its town, not its door, is drawn fainter, as its pin is
+      'circle-opacity': ['case', ['==', ['get', 'k'], 1], 0.45, 0.85],
+      'circle-stroke-color': '#ffffff', 'circle-stroke-width': 1, 'circle-stroke-opacity': 0.9 } });
+    map.on('mouseenter', 'dots', function () { map.getCanvas().style.cursor = 'pointer'; });
+    map.on('mouseleave', 'dots', function () { map.getCanvas().style.cursor = ''; });
+    script('assets/js/dir-points.js').then(function () {
+      var pts = window.RV_DIR_POINTS || [];
+      map.getSource('dots').setData({ type: 'FeatureCollection', features: pts.map(function (p) {
+        return { type: 'Feature', properties: { k: p[2], st: p[3] }, geometry: { type: 'Point', coordinates: [p[0], p[1]] } };
+      }) });
+    });
+    map.on('click', function (e) {
+      var hit = map.queryRenderedFeatures(e.point, { layers: ['dots'] })[0];
+      if (hit) {
+        var at = hit.geometry.coordinates;
+        map.once('moveend', follow);
+        map.easeTo({ center: at, zoom: Math.max(map.getZoom() + 2, 9) });
+        return;
+      }
+      var st = nationwide() && map.queryRenderedFeatures(e.point, { layers: ['states-fill'] })[0];
+      if (st) choose(st.properties.c);
+    });
   }
 
   /* ---------- drawing ---------- */
@@ -580,7 +673,7 @@
 
   function say(msg) {
     if (msg) { line.textContent = msg; return; }
-    if (nationwide()) { line.textContent = 'Pick a state, zoom the map, or type your town or ZIP.'; return; }
+    if (nationwide()) { line.textContent = 'Tap a state or a dot, move the map, or type your town or ZIP.'; return; }
     var n = view.length + (view.length === 1 ? ' business' : ' businesses');
     var s = current && stateOf(current);
     line.textContent = area ? n + ' in this map area'
@@ -821,6 +914,7 @@
       item.insertAdjacentHTML('afterbegin', icon(k[0]));
       key.appendChild(item);
     });
+    key.appendChild(el('span', 'dm-key-dot', 'One business'));
     key.appendChild(el('span', 'dm-key-area', 'Area served'));
     mapEl.appendChild(key);
     map.addControl(new window.maplibregl.NavigationControl({ showCompass: false }), 'top-right');
@@ -831,6 +925,7 @@
     map.on('load', function () {
       var ink = window.getComputedStyle(mapEl).getPropertyValue('--tint-ink').trim();
       var deep = window.getComputedStyle(mapEl).getPropertyValue('--ink').trim() || ink;
+      states(deep);
       map.addSource('state', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'state-line', type: 'line', source: 'state',
         layout: { 'line-join': 'round' },
@@ -841,6 +936,7 @@
         paint: { 'fill-color': deep, 'fill-opacity': 0.08 } });
       map.addLayer({ id: 'coverage-edge', type: 'line', source: 'coverage',
         paint: { 'line-color': deep, 'line-width': 2, 'line-opacity': 0.75 } });
+      dots(deep);
       outline();
       cover();
     });

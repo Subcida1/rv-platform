@@ -49,6 +49,7 @@ run() {
 
 echo "generated pages vs their sources"
 run "listings pages  <- _data/listings/*.json"  "_data/listings/<state>.json"  python3 scripts/build-listings.py --check
+run "map dots        <- listings and towns"     "_data/listings/<state>.json"  python3 scripts/build-dir-points.py --check
 run "parts hub       <- _data/parts.json"       "_data/parts.json"             python3 scripts/build-parts-pages.py --check
 # THE PARTS INDEX IS DERIVED TWICE NOW (2026-11-13): _data/parts.json itself is written by the scope
 # merge, which folds the reviewed classification in. Without this line a hand-edit of a `scope` or

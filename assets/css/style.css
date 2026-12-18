@@ -5453,6 +5453,12 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .dm-key svg{width:14px;height:14px;fill:var(--tint-ink)}
 .dm-key .dm-dotted{fill:none;stroke:var(--tint-ink)}
 .dm-key .dm-key-area::before{content:"";box-sizing:border-box;width:12px;height:12px;border-radius:50%;border:2px solid var(--tint-ink)}
+.dm-key .dm-key-dot::before{content:"";box-sizing:border-box;width:9px;height:9px;border-radius:50%;background:var(--tint-ink);border:1px solid var(--surface)}
+/* The state under the middle of the map: its name, its count and a button that lists it
+   (T, 2026-12-18: "whatever state your centered over to be outlined"). Bottom left, clear of
+   the key at the top and the attribution at the bottom right. */
+.dm-focus{position:absolute;left:8px;bottom:8px;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;max-width:calc(100% - 64px);margin:0;padding:6px 6px 6px 10px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);font-size:var(--fs-sm);font-weight:700;color:var(--text)}
+.dm-focus[hidden],.dm-focus button[hidden]{display:none}
 @media(max-width:840px){
   .dm-live .dm-map{height:40vh;min-height:240px}
 }
