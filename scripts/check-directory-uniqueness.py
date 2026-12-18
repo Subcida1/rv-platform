@@ -43,6 +43,15 @@ strict must fail here first, and pass there.
 
     python3 scripts/check-directory-uniqueness.py             report the worklist, exit 0
     python3 scripts/check-directory-uniqueness.py --strict    fail on any gate, exit 1
+    python3 scripts/check-directory-uniqueness.py --strict-structure
+                        fail on gates 1 and 2 (ceiling, one full card), report gate 3
+
+THE 2026-12-18 CUTOVER. The town pages are gone and gates 1 and 2 pass (51 URLs, every full card on
+exactly one URL), so ci.sh runs --strict-structure: a town page or a second copy of a card is a
+failure again. Gate 3 still fails on the state pages themselves (30 of 51 under 60% unique,
+measured that day), because every state page carries the same two blocks: the technician
+checklist plus the claim form, and the generated FAQ answers in build-listings.py. Moving that
+shared copy to one page is the next piece of the restructure; when it lands, ci.sh goes --strict.
     python3 scripts/check-directory-uniqueness.py --state texas --top 20   one cohort, one look
     python3 scripts/check-directory-uniqueness.py --self-test prove the measurement still bites
 """
@@ -68,7 +77,7 @@ MAX_DIRECTORY_URLS = 250
 # report mode. It passes today at exactly 1,003 and only bites on growth, which is what makes it
 # safe to wire while the restructure is pending. Lower it to MAX_DIRECTORY_URLS in the commit that
 # lands the restructure.
-FREEZE_DIRECTORY_URLS = 1003
+FREEZE_DIRECTORY_URLS = 51   # lowered at the 2026-12-18 cutover: hub + 50 states, 0 towns
 
 # The gate the restructure is built to clear, from the plan that ordered it. Stated here rather
 # than inline because it is a decision, and the number belongs where the decision is read.
@@ -85,8 +94,9 @@ CARD_RE = re.compile(r'data-lk="([^"]+)"\s+data-lk-st="([^"]+)"')
 
 # A gate that measures nothing passes, and reads exactly like a gate that found nothing. If the
 # globs stop matching (a rename, a moved output dir) then gates 1 and 3 would pass vacuously, so
-# the page list is a precondition, not an assumption.
-MIN_TOWN_FILES = 100
+# the page list is a precondition, not an assumption. Since the 2026-12-18 cutover there are no
+# town pages (the state page is each listing's home), so the precondition is on the state pages.
+MIN_STATE_FILES = 47
 
 
 def content_tokens_from_text(text):
@@ -203,6 +213,7 @@ def self_test():
 def main():
     argv = sys.argv[1:]
     strict = "--strict" in argv
+    strict_structure = "--strict-structure" in argv
     top = 8
     if "--top" in argv:
         top = int(argv[argv.index("--top") + 1])
@@ -213,10 +224,10 @@ def main():
     if "--self-test" in argv:
         return self_test()
 
-    if len(TOWN_FILES) < MIN_TOWN_FILES:
-        print("FAILED: %d town pages found, expected at least %d. The globs are not looking at the "
+    if len(STATE_FILES) < MIN_STATE_FILES:
+        print("FAILED: %d state pages found, expected at least %d. The globs are not looking at the "
               "family this gate measures, so nothing below it is a verdict."
-              % (len(TOWN_FILES), MIN_TOWN_FILES))
+              % (len(STATE_FILES), MIN_STATE_FILES))
         return 1
 
     failures = []
@@ -292,6 +303,11 @@ def main():
         say("     %.2f%% unique, %d unique words  %s" % (share * 100, words, rel(p)))
 
     # ---------------------------------------------------------------- verdict
+    if strict_structure and structure_failed(failures):
+        for f in structure_failed(failures):
+            say("\nFAILED: %s" % f)
+        say("\nFAILED: a town page or a second copy of a listing's card is back")
+        return 1
     if failures:
         if strict:
             for f in failures:
@@ -302,11 +318,15 @@ def main():
         for f in failures:
             say("  - %s" % f)
         say("RESULT: %d of 3 gates would fail. Report mode, exit 0. "
-            "This step becomes `--strict` in ci.sh in the commit that lands the restructure."
+            "Gate 3 goes `--strict` in ci.sh when the shared state-page copy moves to one page."
             % len(failures))
         return 0
     say("\nPASS: ceiling, one full card per listing, and sibling uniqueness")
     return 0
+
+
+def structure_failed(failures):
+    return [f for f in failures if f.startswith(("ceiling:", "one-card:"))]
 
 
 if __name__ == "__main__":

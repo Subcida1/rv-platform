@@ -203,8 +203,11 @@ step_nocss "check-directory-uniqueness.py --self-test: the duplication gate can 
 # every push while that work is pending, so this step prints the worklist and exits 0. Flip it to
 # --strict in the same commit that lands the restructure: strict must fail here first, and pass
 # there, which is what makes the restructure's acceptance test mechanical.
-step_nocss "check-directory-uniqueness.py: the directory is not the same page 950 times" \
-                                               python3 scripts/check-directory-uniqueness.py
+# 2026-12-18, THE TOWN CUTOVER: the 952 town pages are gone, gates 1 and 2 pass, and this step now
+# FAILS on them (--strict-structure). Gate 3 still reports: the state pages share the technician
+# checklist, the claim form and the FAQ answers, and moving that copy to one page is the next step.
+step_nocss "check-directory-uniqueness.py: no town copies, every listing's card on one URL" \
+                                               python3 scripts/check-directory-uniqueness.py --strict-structure
 # The parts hub is generated from _data/parts.json by scripts/build-parts-pages.py, the same
 # contract the manuals pages have: the page on disk has to be what the generator produces, or a
 # hand-edit has quietly forked it from its source.

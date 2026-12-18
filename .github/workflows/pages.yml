@@ -55,6 +55,7 @@ jobs:
             --exclude '.wrangler' \
             --exclude '.vale' \
             --exclude '_data' \
+            --exclude '_edge' \
             --exclude '_log' \
             --exclude '_reports' \
             --exclude '_review' \
