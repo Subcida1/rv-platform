@@ -839,10 +839,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-refrigerator-not-cooling.html": {
-    "hash": "3c6821d15bf3ef81",
+    "hash": "499c5697f6658abb",
     "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "verified_by": "Claude Duet (Opus 5.5), independent re-verify in a fresh context on Ty's standing approval of 2026-12-18; whole page checked against the opened maker manuals and NHTSA notices; 6 fixes, see spec C27 to C33",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": "_specs/rv-refrigerator-not-cooling.md",
     "spec_waived": false,
