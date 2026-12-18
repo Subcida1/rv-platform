@@ -417,10 +417,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "b98796683e131c32",
+    "hash": "8fe7ba1667ee4f7a",
     "status": "verified",
-    "verified_by": "Claude Code, author re-check after the rebase onto origin/main 53c7f5fec. Change: one card added, Food Storage: What Goes Where, in the Heating, cooling, and appliances group. Diffed the main section against origin/main: that card is the only change. Every other card, heading and link is unchanged. Not an independent review: the author checked it.",
-    "verified_at": "2026-12-11",
+    "verified_by": "Independent fresh-context review of 3a546cc9c and c8b4962d8: the six guide groups collapse in the parts index markup; all 63 guides listed once (Adding Solar added to Electrical and charging); counts, links, ids and the open-by-link script checked, Back to top no longer reopens a group; card titles and blurbs otherwise unchanged.",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": null,
     "spec_waived": true,
