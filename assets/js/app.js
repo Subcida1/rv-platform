@@ -317,7 +317,7 @@
       '<div class="app-searchwrap"><label class="app-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>' +
       '<input type="search" placeholder="Try &quot;battery&quot; or &quot;toilet&quot;" aria-label="Search the tools" autocomplete="off"></label></div>' +
       '<div class="app-feature">' +
-      '<div class="app-mine-card"><img src="' + photo + 'motorhome-camp.jpg" alt=""><div class="app-mine-card-in"><h3>Your RV</h3><p></p><div class="app-stats">' +
+      '<div class="app-mine-card"><img src="' + photo + 'motorhome-camp.jpg" alt="" fetchpriority="high"><div class="app-mine-card-in"><h3>Your RV</h3><p></p><div class="app-stats">' +
       '<a href="/tools/battery-runtime"><b class="app-run"></b><span>battery runtime at 60 W</span></a>' +
       '<a href="/tools/shore-power-load"><b class="app-watts"></b><span class="app-watts-of"></span></a></div></div></div>' +
       '<h3 class="app-h">Before you roll out</h3><div class="app-rail">' +
