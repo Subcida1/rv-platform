@@ -82,7 +82,7 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
   /* On a tool page the head of the page sets html.app before the first paint (2026-12-18), so the
      phone layout is there from the start and nothing jumps when this file's script arrives. The
      title bar is the one piece the script still adds, so its 57px is held open until it exists. */
-  html.app body.tool-page:not(:has(.app-bar)) #site-nav{margin-bottom:57px}
+  html.app body.tool-page:not(:has(.app-bar)) #site-nav{margin-bottom:56px}
   html.app body.tool-page .app-top{display:none}
   html.app a,html.app button{-webkit-tap-highlight-color:transparent}
 

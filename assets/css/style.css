@@ -5568,6 +5568,10 @@ details.g-sec{margin:0}
    Holding one screen for the block while the script runs keeps what paints first in place.
    Only where script runs: without it the block stays one heading tall. */
 @media (scripting:enabled){.dm{min-height:100vh;min-height:100svh}}
+/* A scroll wrapper keeps a table's own margins from merging with the text around it, which
+   left a wider gap above and below. Put the spacing on the wrapper instead. */
+.prose .table-scroll{margin:22px 0 30px}
+.prose .table-scroll>table{margin:0}
 
 /* iOS zooms the whole page into any text field set under 16px, and does not zoom back out.
    These fields were 13 to 14.5px: the add-your-business form, the directory state picker,
@@ -5576,14 +5580,15 @@ details.g-sec{margin:0}
 @media (pointer:coarse){
   .fld input:not([type=checkbox]):not([type=radio]):not([type=file]),.fld select,.fld textarea,
   .dm-near select,.man-search .search-bar input,.man-search input,
-  input.ldg-w-in,input.ldg-h-in{font-size:var(--fs-lg)}
+  input.ldg-w-in,.builder .ldg-h-in,input.ldg-h-in{font-size:var(--fs-lg)}
 }
 
 /* Tap targets that measured under 24px tall on a phone. */
 @media (pointer:coarse){
   /* The manual and parts links on each model row of the brand list were 19px tall, with the
-     next row's links a few pixels below. */
-  .mm-links a{display:inline-block;padding:10px 2px}
+     next row's links a few pixels below. The negative margin grows the tap area without
+     moving the rows. */
+  .mm-links a{display:inline-block;padding:6px 2px;margin:-6px 0}
   /* "22 model lines" opened the list from a 21px strip. */
   .man-models>summary{padding:12px 0}
   /* Checkboxes drawn at 13 to 18px. Each sits in its label, which also toggles it. */
@@ -5591,4 +5596,4 @@ details.g-sec{margin:0}
 }
 /* Weight calculator: the app mounts into an empty box after its script loads, which pushed the
    footer down a full screen (layout shift 0.6 on phones). Hold a screen of space until it mounts. */
-#towsafe-app:empty{min-height:100vh;min-height:100svh}
+@media (scripting:enabled){#towsafe-app:empty{min-height:100vh;min-height:100svh}}
