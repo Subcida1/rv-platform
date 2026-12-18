@@ -386,7 +386,7 @@
     "sources": []
   },
   "guides/battery-winter-storage.html": {
-    "hash": "bd54203035a85132",
+    "hash": "4b8161ee01386c69",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -405,7 +405,7 @@
     "sources": []
   },
   "guides/freeze-damage-triage.html": {
-    "hash": "6a28390a4176771b",
+    "hash": "ca23b14495420cf5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -427,7 +427,7 @@
     "claims": "a0146313ebc9d955"
   },
   "guides/roof-snow-load.html": {
-    "hash": "4b509553c968ede1",
+    "hash": "9baedddf290475da",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -439,10 +439,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-12-volt-problems.html": {
-    "hash": "a280403913df21f2",
+    "hash": "8e5b8459f723e6b0",
     "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": "_specs/rv-12-volt-problems.md",
     "spec_waived": false,
@@ -461,7 +461,7 @@
     "invalidated_at": "2026-12-18"
   },
   "guides/rv-awning-not-working.html": {
-    "hash": "b776529bdee2ee23",
+    "hash": "7e3ec33b9cff96fd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -473,7 +473,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-battery-disconnect.html": {
-    "hash": "af339dc2d9c46815",
+    "hash": "736609fcb33759be",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -485,10 +485,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-battery-not-charging.html": {
-    "hash": "86a8c3ba4dd5f47c",
+    "hash": "efe9c5ab0af0dd23",
     "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": "_specs/rv-battery-not-charging.md",
     "spec_waived": false,
@@ -505,7 +505,7 @@
     "claims": []
   },
   "guides/rv-black-tank-routine.html": {
-    "hash": "fc9f4529060b2a5d",
+    "hash": "54fc3e7997c22a7d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -517,7 +517,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-black-tank.html": {
-    "hash": "6e756014547baf3e",
+    "hash": "533d87b2a9e72073",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -529,7 +529,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-chassis-battery-and-charging.html": {
-    "hash": "752f12b1a7b628d1",
+    "hash": "fc8148bba78aa326",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -550,17 +550,17 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-converter-not-charging.html": {
-    "hash": "8cfabdf45243c87e",
+    "hash": "c09fe782e23ca316",
     "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": "_specs/rv-converter-not-charging.md",
     "spec_waived": false,
     "claims": "9e753c5476a782bd"
   },
   "guides/rv-delamination.html": {
-    "hash": "2cf1899865eba4f8",
+    "hash": "27db363166125595",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -572,7 +572,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-driving-motorhome.html": {
-    "hash": "ceb894c5581fe064",
+    "hash": "03da35f4112aefa6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -584,7 +584,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-engine-overheating.html": {
-    "hash": "fcc2c2cba2097bf7",
+    "hash": "e06cdddce882418f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -593,7 +593,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-door-wont-latch.html": {
-    "hash": "79a86079339e27d1",
+    "hash": "72600825e94673bb",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -605,7 +605,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-steps-not-working.html": {
-    "hash": "53302aeb22afd33c",
+    "hash": "6dd727c1f35fa97d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -638,7 +638,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-furnace-carbon-monoxide.html": {
-    "hash": "a7a5b9c8d3c38805",
+    "hash": "77c5c87dd01363b7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -662,7 +662,7 @@
     "invalidated_at": "2026-12-18"
   },
   "guides/rv-fuse-keeps-blowing.html": {
-    "hash": "a59100acdb6e0db6",
+    "hash": "adbc1a4adf37c67b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -674,7 +674,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-generator-not-charging.html": {
-    "hash": "019f024167413f59",
+    "hash": "ec5441780d06e56d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -698,7 +698,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-heating-off-grid.html": {
-    "hash": "05ee1931d114e383",
+    "hash": "8350c8cb149f01dc",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -707,7 +707,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-level-towing-setup.html": {
-    "hash": "ed7899e7f2593dae",
+    "hash": "e2534b681984b9df",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -716,7 +716,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-leveling-jacks-not-working.html": {
-    "hash": "fee2e922f035b34a",
+    "hash": "5d8ffbe21dbae022",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -740,7 +740,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-lithium-battery-not-charging.html": {
-    "hash": "4656413570c7c0f1",
+    "hash": "284e9c850e8d43b5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -749,7 +749,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-macerator-toilet.html": {
-    "hash": "d63845519c0cadbe",
+    "hash": "003a78f891273063",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -773,7 +773,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-outlets-not-working.html": {
-    "hash": "b8d1345bff39c764",
+    "hash": "6e6dfa76121956e9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -809,7 +809,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-detector-beeping.html": {
-    "hash": "72cc6f1b2fbfbb25",
+    "hash": "b39cbccba094d5b5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -821,10 +821,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-furnace-wont-light.html": {
-    "hash": "7f64dc1de7e7992e",
+    "hash": "ddc11f643bef144d",
     "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
-    "verified_at": "2026-12-08",
+    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -853,10 +853,10 @@
     "claims": "766d76473220c008"
   },
   "guides/rv-roof-leak-repair.html": {
-    "hash": "15d6e40a22981ddb",
+    "hash": "a8633bbc6832327e",
     "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": "_specs/rv-roof-leak-repair.md",
     "spec_waived": false,
@@ -875,7 +875,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-slide-out-leaking.html": {
-    "hash": "5d31ad7d8e6e866a",
+    "hash": "09bfbbeaf133148f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -899,7 +899,7 @@
     "invalidated_at": "2026-12-18"
   },
   "guides/rv-solar-basics.html": {
-    "hash": "fc29eefb0b2f3863",
+    "hash": "994ab74c19f9690c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -908,7 +908,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-solar-not-charging.html": {
-    "hash": "5d4d0a7163680d66",
+    "hash": "0e44ffa36785fbc6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -932,7 +932,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "3ce3d5dd4e32189f",
+    "hash": "afecc6b90a8c15ec",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -944,7 +944,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-toilet-not-flushing.html": {
-    "hash": "5843b6ba351f90a9",
+    "hash": "62976aca55fffaf2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -968,7 +968,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-trailer.html": {
-    "hash": "bdadba8bcd72482c",
+    "hash": "890980d4a1bc9742",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1004,7 +1004,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-two-appliances-stopped.html": {
-    "hash": "4855d7f216b7f1f0",
+    "hash": "2d248fcbd1f3190c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1016,7 +1016,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-anode-rod.html": {
-    "hash": "2d64a18e18be758e",
+    "hash": "29c5485098ee7438",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1040,7 +1040,7 @@
     "invalidated_at": "2026-12-18"
   },
   "guides/rv-water-pressure.html": {
-    "hash": "a0cb54b938f34fff",
+    "hash": "c78faeec64746b9e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1049,17 +1049,17 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-pump-wont-prime.html": {
-    "hash": "01270746ac26c11f",
+    "hash": "52f8711be98fcd64",
     "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": "34c240b69b94c574"
   },
   "guides/rv-window-leaking.html": {
-    "hash": "3538faaccb7a98d9",
+    "hash": "1f93f869cfbfa989",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1083,7 +1083,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/trailer-brakes-required.html": {
-    "hash": "a0d2f9e806380f36",
+    "hash": "27f3ce258c15f792",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1095,7 +1095,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/winterize-plumbing.html": {
-    "hash": "48de02c8af2ef21e",
+    "hash": "68794c358a2ce010",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1107,7 +1107,7 @@
     "invalidated_at": "2026-12-09"
   },
   "index.html": {
-    "hash": "f4fd6232036bda49",
+    "hash": "240f03c52d4e1d84",
     "status": "unverified",
     "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). Four findings. APPLIED: (1) the winter section said 'Five guides, one checklist each: plumbing, batteries, tires, roof and furnace' while the five cards under it are Winterize Your Plumbing, Battery Care in Cold, Tires Through Winter, Roof Under Snow Load and RV Froze -- there is no furnace guide in the winter set, so the sentence contradicted the grid on the same screen; it now ends 'roof and a frozen coach'; (2) 'The window seal and the bottom trim, per the makers' handed the guide's basis to an unnamed party, the class the site cuts -- the clause is dropped. REFUTED: 'The maker documents behind every part, linked at the source' is already recorded in _todo/W19-CALIBRATION-SET.md as one of five trust-claim sentences awaiting Ty's ruling, so it is not a session's call; and 'what the manuals say' describes the guide's coverage rather than attributing a fact, and was flagged UNSURE by the reviewer itself. Rule 1, 2, 3 and 5 came back clean, and the page's counts (14 tools, 47 guides, 1,942 businesses, 50 states) all reconcile against the data.",
     "verified_at": null,
@@ -1177,7 +1177,7 @@
     "sources": []
   },
   "manuals/start-here.html": {
-    "hash": "7c0428a2143b6f9b",
+    "hash": "0d6b794e1ac9ff05",
     "status": "unverified",
     "verified_by": " CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed.",
     "verified_at": null,
@@ -1210,7 +1210,7 @@
     "sources": []
   },
   "privacy.html": {
-    "hash": "c42157b6933dc776",
+    "hash": "d11829b6d388a85f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1358,17 +1358,17 @@
     ]
   },
   "tools/index.html": {
-    "hash": "4ae87e0739556475",
+    "hash": "1eda435c565ce854",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.5, independent review of the sentence removal",
-    "verified_at": "2026-12-16",
+    "verified_by": "independent Claude Duet fresh-context review, 2026-12-18, not the author: only change vs main is the new Tire Pressure by Load card and the count 16 to 17; card figures recomputed from Goodyear doc 052097 (ST225/75R15 E, 2,300 lb plus 10 percent gives 65 psi; 2,700 lb gives 80 psi with 5 percent left); fixed the CollectionPage ItemList, which still said 16 and left the new tool out. PASS",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/rv-anode-rod.html": {
-    "hash": "f113fa52ad3f77ed",
+    "hash": "892e616ddd3494cc",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1380,7 +1380,7 @@
     "invalidated_at": "2026-12-17"
   },
   "tools/rv-appliance-board-finder.html": {
-    "hash": "8bb9b4f837d598da",
+    "hash": "ea657ab5738203ee",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1392,7 +1392,7 @@
     "invalidated_at": "2026-12-17"
   },
   "tools/rv-converter-finder.html": {
-    "hash": "f0885784eff2431e",
+    "hash": "f572b2e9e7cb7193",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1529,7 +1529,7 @@
     "invalidated_at": "2026-12-17"
   },
   "tools/snow-load.html": {
-    "hash": "a0e5b673877e1368",
+    "hash": "3ace37bfd2d4fb4f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1554,7 +1554,7 @@
     "claims": []
   },
   "tools/state-trailer-brake-laws.html": {
-    "hash": "fa272d47604d57b4",
+    "hash": "21fe480dba86a176",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1566,7 +1566,7 @@
     "invalidated_at": "2026-12-17"
   },
   "tools/tire-date-code.html": {
-    "hash": "45fff84a785e1a59",
+    "hash": "b18aefc0173272b2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1577,8 +1577,24 @@
     "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
     "invalidated_at": "2026-12-17"
   },
+  "tools/tire-pressure-by-load.html": {
+    "hash": "f4d54a0acc893fc5",
+    "status": "verified",
+    "verified_by": "independent Claude Duet fresh-context review, 2026-12-18, not the author: all 8 sizes checked row by row against Goodyear doc 052097 (every pressure and load matches, plus load range marks D, E, G on LT235/85R16 single and dual); Goodyear PSB 2014-01 quotes on 65 mph, 10 psi for 66 to 75 mph, no added capacity, wheel and valve limit read and match; Michelin heaviest end and same pressure across axle quotes match; Bridgestone duals half, axle end overload, wheel rating and never below placard read and match; Discount Tire load range max psi C 50 to G 110 match; 26 math tests pass; hub card examples recomputed (65 psi, 80 psi with 5 percent left). PASS",
+    "verified_at": "2026-12-18",
+    "sources": [
+      "Goodyear Load/Inflation Information doc 052097 (2017)",
+      "Goodyear PSB 2014-01",
+      "https://business.michelinman.com/people-transportation/rv/load-and-inflation-tables",
+      "https://bridgestoneamericas.com/en/company/safety/choosing-tires/rv-tires",
+      "https://www.discounttire.com/blog/trailer-tire-load-range"
+    ],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
   "tools/watts-to-amps.html": {
-    "hash": "975287fd944ec6ff",
+    "hash": "98ae77a7bf7148a9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
