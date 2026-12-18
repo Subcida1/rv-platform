@@ -295,6 +295,7 @@ step_nocss "battery runtime calculator"             node scripts/test-battery-ru
 step_nocss "claim store SQL and helpers"            python3 scripts/test-claims.py
 step_nocss "fuel cost calculator"                    node scripts/test-fuel-cost.js
 step_nocss "tire date decoder"                      node scripts/test-tire-date.js
+step_nocss "tire pressure by load"                  node scripts/test-tire-pressure.js
 step_nocss "toilet valve finder"                    node scripts/test-toilet-valve.js
 step_nocss "recall lookup"                          node scripts/test-recall-lookup.js
 step_nocss "converter finder"                        node scripts/test-converter-finder.js
