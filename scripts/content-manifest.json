@@ -493,10 +493,10 @@
     "claims": "f2c9a068f6c16e27"
   },
   "guides/rv-black-tank-clogged.html": {
-    "hash": "9a83a8ebba0ccc00",
+    "hash": "7652e2b85c7f49ee",
     "status": "verified",
-    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
-    "verified_at": "2026-12-17",
+    "verified_by": "Claude Duet (Opus 5.5), independent re-verify in a fresh context on Ty's standing approval of 2026-12-18; PR 38 changes checked against Thetford's enzyme page, rest of page carried from the 2026-12-17 verdict; 1 wording fix",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": "_specs/rv-black-tank-clogged.md",
     "spec_waived": false,
@@ -615,7 +615,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-frame-cracks.html": {
-    "hash": "4e78c6ef40d5aa51",
+    "hash": "71c3c4494fd239ad",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -624,7 +624,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-fridge-leveling.html": {
-    "hash": "f9c052a25cf5f07d",
+    "hash": "3ceb6204930e4b5b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -682,7 +682,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-generator-sizing.html": {
-    "hash": "be896d81f6a6221b",
+    "hash": "9ad5321866e76925",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -757,7 +757,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-maintenance-schedule.html": {
-    "hash": "cd577890eb346fdd",
+    "hash": "98598e93694c77f1",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -793,7 +793,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pre-trip-walkaround.html": {
-    "hash": "1875a66d3bcb3ffd",
+    "hash": "4029182314bf5ee5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -827,7 +827,7 @@
     "claims": "7633b08b24580839"
   },
   "guides/rv-propane-tank-wont-fill.html": {
-    "hash": "263967de546e0f08",
+    "hash": "9d725c3697f8453d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -986,7 +986,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-trip-planner.html": {
-    "hash": "a8f3a34af8a54fad",
+    "hash": "026ad86466911d20",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
