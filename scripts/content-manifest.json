@@ -440,15 +440,13 @@
   },
   "guides/rv-12-volt-problems.html": {
     "hash": "8e5b8459f723e6b0",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "status": "verified",
+    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": "_specs/rv-12-volt-problems.md",
     "spec_waived": false,
-    "claims": "f82066e98fbddabb",
-    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 1): content edited, needs re-verify by a fresh session",
-    "invalidated_at": "2026-12-18"
+    "claims": "f82066e98fbddabb"
   },
   "guides/rv-air-conditioner-not-cooling.html": {
     "hash": "d8a380a2905e7d1c",
@@ -486,15 +484,13 @@
   },
   "guides/rv-battery-not-charging.html": {
     "hash": "efe9c5ab0af0dd23",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "status": "verified",
+    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": "_specs/rv-battery-not-charging.md",
     "spec_waived": false,
-    "claims": "f2c9a068f6c16e27",
-    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 1): content edited, needs re-verify by a fresh session",
-    "invalidated_at": "2026-12-18"
+    "claims": "f2c9a068f6c16e27"
   },
   "guides/rv-black-tank-clogged.html": {
     "hash": "9a83a8ebba0ccc00",
@@ -552,16 +548,14 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-converter-not-charging.html": {
-    "hash": "ef479700f520b159",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "c09fe782e23ca316",
+    "status": "verified",
+    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": "_specs/rv-converter-not-charging.md",
     "spec_waived": false,
-    "claims": "9e753c5476a782bd",
-    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 1): content edited, needs re-verify by a fresh session",
-    "invalidated_at": "2026-12-18"
+    "claims": "9e753c5476a782bd"
   },
   "guides/rv-delamination.html": {
     "hash": "8021d3e17f06828b",
@@ -823,16 +817,14 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-furnace-wont-light.html": {
-    "hash": "4b3da7e97fbe8ac4",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "ddc11f643bef144d",
+    "status": "verified",
+    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "7633b08b24580839",
-    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 1): content edited, needs re-verify by a fresh session",
-    "invalidated_at": "2026-12-18"
+    "claims": "7633b08b24580839"
   },
   "guides/rv-propane-tank-wont-fill.html": {
     "hash": "11c6fceeda70522f",
@@ -858,15 +850,13 @@
   },
   "guides/rv-roof-leak-repair.html": {
     "hash": "a8633bbc6832327e",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "status": "verified",
+    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": "_specs/rv-roof-leak-repair.md",
     "spec_waived": false,
-    "claims": "39cbfa3d61716c6a",
-    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 1): content edited, needs re-verify by a fresh session",
-    "invalidated_at": "2026-12-18"
+    "claims": "39cbfa3d61716c6a"
   },
   "guides/rv-sewer-smell.html": {
     "hash": "ee20ec794ac8ea22",
@@ -1051,16 +1041,14 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-pump-wont-prime.html": {
-    "hash": "1f17fcdbe70a3e34",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "52f8711be98fcd64",
+    "status": "verified",
+    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "34c240b69b94c574",
-    "invalidated_by": "guide standard pass 2026-12-18 (part 2, batch 1): content edited, needs re-verify by a fresh session",
-    "invalidated_at": "2026-12-18"
+    "claims": "34c240b69b94c574"
   },
   "guides/rv-window-leaking.html": {
     "hash": "a1551f841289b10e",
