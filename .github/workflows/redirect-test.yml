@@ -1,0 +1,13 @@
+name: redirect-test (one-off)
+on:
+  push:
+    branches: [claude/project-thread-mf1dkt]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools-tmp/redirect_test.py
