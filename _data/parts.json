@@ -576,7 +576,7 @@
             "fifth-wheel",
             "pop-up"
           ],
-          "guide": "rv-trailer-wheel-bearings",
+          "guide": "rv-maintenance-schedule",
           "kw": [
             "trailer wheel bearing repack",
             "bearing replacement rv",
@@ -684,7 +684,7 @@
           "id": "lug-nuts-and-torque",
           "n": "Lug nuts and torque",
           "aka": "wheel torque|lug pattern",
-          "does": "clamp the wheel to the hub. Torque to your axle or wheel maker's spec in a star pattern, and recheck after the first short drive",
+          "does": "clamp the wheel to the hub. Torque to your axle or wheel maker's spec in a star pattern, and recheck after the first 10, 25 and 50 miles on a new wheel, the schedule Jayco and Keystone give",
           "fails": [
             "loosened by heat cycling",
             "over-torqued and stretched",
@@ -697,7 +697,7 @@
             "class-a",
             "class-c"
           ],
-          "guide": "rv-tire-replacement",
+          "guide": "rv-maintenance-schedule",
           "kw": [
             "rv lug nut torque",
             "trailer wheel torque spec",
@@ -4080,7 +4080,7 @@
           "id": "portable-and-auxiliary-heat",
           "n": "Portable and auxiliary heat",
           "aka": "space heater|electric heater|buddy heater|propane heater",
-          "does": "a freestanding electric or propane heater brought in to warm a spot the furnace does not reach. Never run an unvented propane model while you sleep",
+          "does": "a freestanding electric or propane heater brought in to warm a spot the furnace does not reach. Never run an unvented propane model while you sleep, and run a working carbon monoxide alarm whenever any portable heater is on",
           "fails": [
             "overloads the circuit",
             "tip-over switch",
@@ -7076,7 +7076,7 @@
           "id": "extend-a-stay-and-external-supply",
           "n": "Extend-a-stay and external supply",
           "aka": "extend a stay|portable tank kit|stay longer|fire pit|BBQ hookup",
-          "does": "a tee and hose to feed propane from a portable tank or outside appliance, never an indoor one, with listed fittings and leak-tested joints",
+          "does": "a tee and hose to feed propane from a portable tank or outside appliance, never an indoor one, with listed fittings and joints leak-tested with soapy water, and the cylinder upright and outside",
           "fails": [
             "leaking tee",
             "left connected while driving",

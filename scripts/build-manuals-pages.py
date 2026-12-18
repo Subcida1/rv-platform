@@ -1078,7 +1078,9 @@ def system_page(slug, title, desc, rows):
 
     links = []
     if slug == "kitchen-and-appliances":
-        links.append('<li>Check your fridge model and serial number with the <a href="/tools/rv-recall-lookup">recall lookup</a> before you rely on an absorption unit, including Norcold and Dometic models.</li>')
+        links.append('<li>Check your fridge model and serial number with the <a href="/tools/rv-recall-lookup">recall lookup</a> before you rely on an absorption unit, including Norcold and Dometic models. A recalled refrigerator can be a fire risk.</li>')
+    else:
+        links.append('<li>Check your RV&#39;s make and model with the <a href="/tools/rv-recall-lookup">recall lookup</a> for open safety recalls.</li>')
     for stem in related_for(slug):
         t = guide_title(stem)
         if t:
