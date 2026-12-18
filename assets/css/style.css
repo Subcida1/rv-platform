@@ -2058,7 +2058,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    only -- at 1024px and under, .wc-layout is one column and the answer is already
    directly under the form. */
 @media(min-width:1025px){
-  .wc-out{position:sticky;top:var(--wc-top,86px);min-height:min(520px,calc(100vh - 110px));max-height:calc(100vh - 110px);overflow-y:auto;overscroll-behavior:contain}
+  .wc-out{--wc-top:86px;position:sticky;top:var(--wc-top);min-height:min(520px,calc(100vh - 110px));max-height:calc(100vh - 110px);overflow-y:auto;overscroll-behavior:contain}
 }
 /* A capped, scrollable panel would print clipped, so on paper it is a plain,
    whole block again. */
