@@ -1657,6 +1657,48 @@ function initTheme() {
  setMode: setMode,
  toggleMode: toggleMode
  };
+ /* THE ANSWER BOX SITS MID-SCREEN (T, 2026-12-18). On desktop the tools' answer box is
+    sticky beside the form. It used to pin itself right under the nav, riding the top of
+    the screen. T: "make it so that sliding output box is kind of like centered". So the
+    sticky offset is worked out from the box's own height: it settles in the middle of the
+    space under the nav, and a box too tall for that falls back to just under the nav. It
+    is measured again whenever the answer changes size or the window is resized. Desktop
+    only, the same 1025px line the CSS uses; phones keep the answer under the form. */
+ function initStickyCenter() {
+  var boxes = document.querySelectorAll('.wc-out');
+  if (!boxes.length || !window.matchMedia) return;
+  var mq = window.matchMedia('(min-width: 1025px)');
+  function place() {
+   var nav = document.querySelector('nav.main');
+   var navH = nav ? Math.round(nav.getBoundingClientRect().height) : 85;
+   var floor = Math.max(86, navH + 1);
+   for (var i = 0; i < boxes.length; i++) {
+    var b = boxes[i];
+    if (!mq.matches) { b.style.removeProperty('--wc-top'); continue; }
+    var room = window.innerHeight - navH;
+    var t = navH + Math.round((room - b.offsetHeight) / 2);
+    b.style.setProperty('--wc-top', Math.max(floor, t) + 'px');
+   }
+  }
+  place();
+  window.addEventListener('resize', place);
+  if (mq.addEventListener) mq.addEventListener('change', place);
+  if (window.ResizeObserver) {
+   var ro = new ResizeObserver(place);
+   for (var j = 0; j < boxes.length; j++) ro.observe(boxes[j]);
+  }
+ }
+ /* A card tabbed to inside a phone swipe row can sit mostly off the edge of the row.
+    Scroll the row just enough to show it. Rows only exist under 720px. */
+ function initShelfFocus() {
+  if (!window.matchMedia) return;
+  var mq = window.matchMedia('(max-width: 720px)');
+  document.addEventListener('focusin', function (e) {
+   if (!mq.matches || !e.target.closest) return;
+   if (!e.target.closest('.guide-grid, .sys-grid')) return;
+   try { e.target.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (err) {}
+  });
+ }
  injectShell();
  initReveal();
  initSearch();
@@ -1667,4 +1709,6 @@ function initTheme() {
  initPrint();
  initHashDetails();
  initTheme();
+ initStickyCenter();
+ initShelfFocus();
 })();

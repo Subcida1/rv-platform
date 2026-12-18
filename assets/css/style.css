@@ -1788,7 +1788,7 @@ footer a:hover{color:var(--text-inv)}
      padding so the icon is not a 14px sliver on a 360px row. It is a button, so the
      .util a rule above does not reach it. */
   .util .mode-toggle{padding:12px 0;min-height:44px}
-  .util .mode-toggle::after{inset:-2px -10px}
+  .util .mode-toggle::after{inset:-2px -15px}
 }
 @media(max-width:520px){
   .cat-grid,.camp-grid,.part-grid{grid-template-columns:minmax(0,1fr)}
@@ -2058,11 +2058,14 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    only -- at 1024px and under, .wc-layout is one column and the answer is already
    directly under the form. */
 @media(min-width:1025px){
-  .wc-out{position:sticky;top:86px;min-height:min(520px,calc(100vh - 110px));max-height:calc(100vh - 110px);overflow-y:auto;overscroll-behavior:contain}
+  .wc-out{--wc-top:86px;position:sticky;top:var(--wc-top);min-height:min(520px,calc(100vh - 110px));max-height:calc(100vh - 110px);overflow-y:auto;overscroll-behavior:contain}
 }
 /* A capped, scrollable panel would print clipped, so on paper it is a plain,
    whole block again. */
 @media print{.wc-out{position:static;max-height:none;overflow:visible}}
+/* The sticky offset is set from script so the box sits mid-screen (see initStickyCenter in
+   site.js). When the answer changes size, ease the box to its new spot instead of jumping. */
+@media(min-width:1025px) and (prefers-reduced-motion:no-preference){.wc-out{transition:top .25s ease}}
 .wc-out .w-idle{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:440px;color:var(--text-2);font-size: var(--fs-xl)}
 .wc-out .w-idle span{color:var(--text-3);font-size: var(--fs-md);margin-top:10px}
 .w-total{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:18px 20px;margin-bottom:18px}
@@ -2713,7 +2716,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 /* TWO ROWS, ONE TANK EACH. Ty, 2026-10-14: "Put the Grey and Black tanks check boxes / drop
    downs on two seperate rows." As a wrapping flex row the two tanks sat side by side wherever
    there was width; as a two-column grid each tank owns its row and the selects line up. */
-.waste-grid{display:grid;grid-template-columns:max-content max-content;gap:12px;align-items:center}
+.waste-grid{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:12px;align-items:center}
 .waste-box{display:flex;align-items:center;gap:8px;font-size: var(--fs-sm);color:var(--text);font-weight:700;cursor:pointer;padding:8px 12px;min-height:44px;border:1px solid var(--border);border-radius:9px;background:var(--surface)}
 .waste-box:hover{border-color:var(--border-2)}
 .waste-box input{width:17px;height:17px;accent-color:var(--c-sky);cursor:pointer}
@@ -5052,9 +5055,11 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
      - .guide-grid @ "problems owners hit first"  -> BAND, scan task, 6 cards
      - .guide-grid @ "work out the numbers"       -> BAND, compare task, 8 cards
      - .sys-grid.parts-grid @ "every part"        -> BAND, scan task, 9 cards
-     - .sys-grid @ "what is your RV doing"        -> STAYS VERTICAL: hierarchical
-       navigation into the six systems, and each card carries a symptom line, so it
-       is a "where do I start" map, not a row to scan. Unchanged on mobile too.
+     - .sys-grid @ "what is your RV doing"        -> BAND, scan task, 6 cards (2026-12-18).
+       It was vertical, six tall cards in a row down the phone. T: "If it fits in an
+       area, I think we should be using sideways scrolling so it's not just one long
+       vertical scroll." The cards keep their own look (no image slot), sized to
+       the same 82% so the next one peeks.
      - .gi (the <details> guide index)            -> STAYS VERTICAL: sequential
        reading, and link counts vary 4-14, so the items are not uniform.
 
@@ -5076,7 +5081,8 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 
   /* ---- the row itself ---------------------------------------------------- */
   .guide-grid,
-  .sys-grid.parts-grid{
+  .sys-grid.parts-grid,
+  .sys-grid.band--scan{
     display:flex;
     flex-wrap:nowrap;              /* never wraps: an inner row that scrolls sideways, not the page */
     justify-content:flex-start;
@@ -5093,21 +5099,26 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
   }
   /* the scroll track keeps a gap at each end instead of running into the edge */
   .guide-grid::-webkit-scrollbar,
-  .sys-grid.parts-grid::-webkit-scrollbar{height:6px}
+  .sys-grid.parts-grid::-webkit-scrollbar,
+  .sys-grid.band--scan::-webkit-scrollbar{height:6px}
   .guide-grid::-webkit-scrollbar-track,
-  .sys-grid.parts-grid::-webkit-scrollbar-track{background:transparent;margin:0 var(--space-4)}
+  .sys-grid.parts-grid::-webkit-scrollbar-track,
+  .sys-grid.band--scan::-webkit-scrollbar-track{background:transparent;margin:0 var(--space-4)}
   .guide-grid::-webkit-scrollbar-thumb,
-  .sys-grid.parts-grid::-webkit-scrollbar-thumb{background:var(--border-2);border-radius:var(--radius-pill)}
+  .sys-grid.parts-grid::-webkit-scrollbar-thumb,
+  .sys-grid.band--scan::-webkit-scrollbar-thumb{background:var(--border-2);border-radius:var(--radius-pill)}
   /* a trailing spacer so the LAST card keeps the same end gap when fully scrolled */
   .guide-grid::after,
-  .sys-grid.parts-grid::after{content:"";flex:0 0 var(--space-4)}
+  .sys-grid.parts-grid::after,
+  .sys-grid.band--scan::after{content:"";flex:0 0 var(--space-4)}
 
   /* ---- the tile: image on top, title under it (the Amazon shape) ----------
      `.band` marks a container that became a shelf; `.band--scan`/`.band--compare`
      say which width rule applies. Both classes carry a rule so a used class is
      never a dead class (the build gate checks exactly that). */
   .guide-grid > *,
-  .sys-grid.parts-grid > *{
+  .sys-grid.parts-grid > *,
+  .sys-grid.band--scan > *{
     flex:0 0 82%;                  /* default; the band--* modifier below overrides the basis */
     scroll-snap-align:start;
     min-width:0;
@@ -5556,3 +5567,44 @@ details.g-sec{margin:0}
   .g-on .g-bar button,.g-on .no-body>.g-index{display:none}
 }
 @media print{.g-bar,.g-rail,.g-search,.g-save,.g-top,.g-sheet{display:none}}
+
+/* ============================================================
+   MOBILE PASS (2026-12-18). Every page type measured at 360, 390 and 414 portrait and
+   740 landscape, plus lab speed runs. Each rule below fixes one measured problem.
+   ============================================================ */
+
+/* The directory map, its search and its list are built by dirmap.js after the first paint,
+   so the lede and the state photograph painted first and were then pushed a full screen
+   down. Lab layout shift on /directory/ and a state page was 0.85 (0.1 is the good line).
+   Holding one screen for the block while the script runs keeps what paints first in place.
+   Only where script runs: without it the block stays one heading tall. */
+@media (scripting:enabled){.dm{min-height:100vh;min-height:100svh}}
+/* A scroll wrapper keeps a table's own margins from merging with the text around it, which
+   left a wider gap above and below. Put the spacing on the wrapper instead. */
+.prose .table-scroll{margin:22px 0 30px}
+.prose .table-scroll>table{margin:0}
+
+/* iOS zooms the whole page into any text field set under 16px, and does not zoom back out.
+   These fields were 13 to 14.5px: the add-your-business form, the directory state picker,
+   the manuals search and the battery tool's custom rows. Touch screens only, so the desktop
+   type scale is unchanged. */
+@media (pointer:coarse){
+  .fld input:not([type=checkbox]):not([type=radio]):not([type=file]),.fld select,.fld textarea,
+  .dm-near select,.man-search .search-bar input,.man-search input,
+  input.ldg-w-in,.builder .ldg-h-in,input.ldg-h-in{font-size:var(--fs-lg)}
+}
+
+/* Tap targets that measured under 24px tall on a phone. */
+@media (pointer:coarse){
+  /* The manual and parts links on each model row of the brand list were 19px tall, with the
+     next row's links a few pixels below. The negative margin grows the tap area without
+     moving the rows. */
+  .mm-links a{display:inline-block;padding:6px 2px;margin:-6px 0}
+  /* "22 model lines" opened the list from a 21px strip. */
+  .man-models>summary{padding:12px 0}
+  /* Checkboxes drawn at 13 to 18px. Each sits in its label, which also toggles it. */
+  .claim-license input,input.ldg-subbox,.check-field input,.ldg-edit input{width:24px;height:24px}
+}
+/* Weight calculator: the app mounts into an empty box after its script loads, which pushed the
+   footer down a full screen (layout shift 0.6 on phones). Hold a screen of space until it mounts. */
+@media (scripting:enabled){#towsafe-app:empty{min-height:100vh;min-height:100svh}}
