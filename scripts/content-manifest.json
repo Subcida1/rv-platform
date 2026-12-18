@@ -439,20 +439,20 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-12-volt-problems.html": {
-    "hash": "3286e39a4f85d9fc",
+    "hash": "a280403913df21f2",
     "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
-    "verified_at": "2026-12-08",
+    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
+    "verified_at": "2026-12-17",
     "sources": [],
     "spec": "_specs/rv-12-volt-problems.md",
     "spec_waived": false,
     "claims": "f82066e98fbddabb"
   },
   "guides/rv-air-conditioner-not-cooling.html": {
-    "hash": "4bef9c1b9de7d1b0",
+    "hash": "d8a380a2905e7d1c",
     "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
-    "verified_at": "2026-12-08",
+    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
+    "verified_at": "2026-12-17",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -483,20 +483,20 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-battery-not-charging.html": {
-    "hash": "f4ff7a6475b95690",
+    "hash": "86a8c3ba4dd5f47c",
     "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
-    "verified_at": "2026-12-08",
+    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
+    "verified_at": "2026-12-17",
     "sources": [],
     "spec": "_specs/rv-battery-not-charging.md",
     "spec_waived": false,
     "claims": "f2c9a068f6c16e27"
   },
   "guides/rv-black-tank-clogged.html": {
-    "hash": "05b3c56d17121c46",
+    "hash": "9a83a8ebba0ccc00",
     "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
-    "verified_at": "2026-12-08",
+    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
+    "verified_at": "2026-12-17",
     "sources": [],
     "spec": "_specs/rv-black-tank-clogged.md",
     "spec_waived": false,
@@ -548,10 +548,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-converter-not-charging.html": {
-    "hash": "a79dd2fea8efffca",
+    "hash": "8cfabdf45243c87e",
     "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
-    "verified_at": "2026-12-08",
+    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
+    "verified_at": "2026-12-17",
     "sources": [],
     "spec": "_specs/rv-converter-not-charging.md",
     "spec_waived": false,
@@ -839,20 +839,20 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-refrigerator-not-cooling.html": {
-    "hash": "e748de542f8a5616",
+    "hash": "3c6821d15bf3ef81",
     "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
-    "verified_at": "2026-12-08",
+    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
+    "verified_at": "2026-12-17",
     "sources": [],
     "spec": "_specs/rv-refrigerator-not-cooling.md",
     "spec_waived": false,
     "claims": "766d76473220c008"
   },
   "guides/rv-roof-leak-repair.html": {
-    "hash": "46eaec9e21dc2090",
+    "hash": "15d6e40a22981ddb",
     "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
-    "verified_at": "2026-12-08",
+    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
+    "verified_at": "2026-12-17",
     "sources": [],
     "spec": "_specs/rv-roof-leak-repair.md",
     "spec_waived": false,
@@ -883,10 +883,10 @@
     "invalidated_at": "2026-12-17"
   },
   "guides/rv-slide-out-not-working.html": {
-    "hash": "26baeebb367bad46",
+    "hash": "230fd1e14d1c400b",
     "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
-    "verified_at": "2026-12-08",
+    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
+    "verified_at": "2026-12-17",
     "sources": [],
     "spec": "_specs/rv-slide-out-not-working.md",
     "spec_waived": false,
@@ -1022,10 +1022,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-not-heating.html": {
-    "hash": "58a7396d1b01d6be",
+    "hash": "e1d377a2cc161564",
     "status": "verified",
-    "verified_by": "Atwood ECO, reset location and air pocket corrections; independently checked by a second model against the Atwood manual 2026-12-09",
-    "verified_at": "2026-12-09",
+    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
+    "verified_at": "2026-12-17",
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
     "spec_waived": false,
@@ -1041,10 +1041,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-pump-wont-prime.html": {
-    "hash": "3de056f57ae8a9bc",
+    "hash": "01270746ac26c11f",
     "status": "verified",
-    "verified_by": "answer-first rewrite 2026-12-08, fact-checked against origin and cited sources by a second model (Opus)",
-    "verified_at": "2026-12-08",
+    "verified_by": "Duet safety pass 2026-12-18: drafted by Sonnet 5.5, diff reviewed by a second model (Opus subagent); three fixes applied from its report",
+    "verified_at": "2026-12-17",
     "sources": [],
     "spec": null,
     "spec_waived": true,
