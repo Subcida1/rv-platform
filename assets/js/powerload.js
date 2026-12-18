@@ -132,7 +132,7 @@
       } else {
         verdict = 'ok';
         verdictText = 'These fit inside your service with ' + headroom.toLocaleString('en-US') +
-          ' W to spare, even if everything starts at once' + (service == 50 ? ', and even on one leg.' : '.');
+          ' W to spare, even if everything starts at once' + (service == 50 && startSum <= LEG ? ', and even on one leg.' : '.');
       }
       rows += '<div class="v-row ' + verdict + '"><div class="v-dot"></div><div class="v-txt"><b>Running all ' + checked + ' at once</b>' +
         '<span>' + esc(verdictText) + '</span></div>' +

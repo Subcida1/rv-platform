@@ -86,11 +86,11 @@
     if (wholeYears < 5) return { value: 'Under 5 years', cls: '',
       note: 'No maker age limit yet. Check tread, cracks and bulges before each trip.' };
     if (wholeYears < WINDOW_LOW) return { value: 'Inspect yearly', cls: 'warn',
-      note: 'Michelin: have RV tires inspected every year from five years on.' };
+      note: 'Michelin: once tires have been in service five years, have a tire specialist inspect them at least once a year.' };
     if (wholeYears < WINDOW_HIGH) return { value: 'Replace soon', cls: 'warn',
-      note: 'Goodyear: replace RV tires at six years in service. Michelin allows ten. Go by your own tire maker.' };
+      note: 'Goodyear: replace RV tires six years after they went into service, or six years from this date if you do not know when. Michelin allows ten. Go by your own tire maker.' };
     return { value: 'Replace now', cls: 'bad',
-      note: 'Ten years or more from the DOT date. Michelin says replace, whatever the tread looks like. Do not tow on it.' };
+      note: 'Ten years or more from the DOT date. Michelin says replace it even if it looks serviceable and has tread left. Replace it before you drive on it.' };
   }
 
   /* The two derived sentences for the folded "How this is figured", from the same result

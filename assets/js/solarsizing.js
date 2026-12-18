@@ -578,7 +578,7 @@
 /* Dec 18, 2026: name the mix, "3 panels of 200 W and 1 of 100 W", rather than "4 panels fit",
    which read as four of the 200 W panels on the shopping line. */
 function fitWords(f) {
-  if (!f.fitsPanels) return 'no full-size panel';
+  if (!f.fitsPanels) return 'not even one 100 W panel';
   var parts = [];
   if (f.fits200) parts.push(f.fits200 + (f.fits200 === 1 ? ' panel' : ' panels') + ' of 200 W');
   if (f.fits100) parts.push((f.fits200 ? '1' : '1 panel') + ' of 100 W');

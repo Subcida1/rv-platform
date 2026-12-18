@@ -105,6 +105,25 @@ html = elements['e-result'].innerHTML;
 check('7,150 W on 50A warns that it needs both legs', html.indexOf('v-row warn') !== -1 && html.indexOf('both legs') !== -1);
 check('50A leg size is exported', RV.LEG_WATTS === 6000);
 
+// Dec 18, 2026 re-verify: "even on one leg" only when the starting surge also fits one leg.
+boxes.length = 0;
+// Both ACs and the fridge: 3,250 W running fits one leg, but the 6,500 W start does not.
+[0, 1, 8].forEach(i => {
+  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
+});
+elements['e-service'].fire('change');
+html = elements['e-result'].innerHTML;
+const acFridge = RV.sumChecked([0, 1, 8]);
+check('ACs and fridge on 50A: start is over one leg', acFridge.start > RV.LEG_WATTS && acFridge.run <= RV.LEG_WATTS);
+check('ACs and fridge on 50A: no "even on one leg" claim', html.indexOf('v-row ok') !== -1 && html.indexOf('even on one leg') === -1);
+boxes.length = 0;
+[0, 1].forEach(i => {
+  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
+});
+elements['e-service'].fire('change');
+html = elements['e-result'].innerHTML;
+check('both ACs alone on 50A (5,500 W start) still say even on one leg', html.indexOf('even on one leg') !== -1);
+
 // nothing ticked -> no verdict, idle prompt
 boxes.length = 0;
 elements['e-service'].fire('change');

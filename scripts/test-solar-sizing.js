@@ -374,7 +374,7 @@ elements['s-roof'].fire('input');
 check('no roof figure means no roof row', elements['s-result'].innerHTML.indexOf('Roof fit') === -1);
 // Dec 18, 2026: the roof line names the panel mix, and every result carries the wiring safety row.
 check('40 sq ft reads 3 panels of 200 W and 1 of 100 W', RV.fitWords(RV.fit(800, 40)) === '3 panels of 200 W and 1 of 100 W', RV.fitWords(RV.fit(800, 40)));
-check('5 sq ft reads no full-size panel', RV.fitWords(RV.fit(800, 5)) === 'no full-size panel');
+check('5 sq ft reads not even one 100 W panel', RV.fitWords(RV.fit(800, 5)) === 'not even one 100 W panel');
 check('the result carries the wiring safety row', elements['s-result'].innerHTML.indexOf('Before you wire it') !== -1 && /fuse or breaker/.test(elements['s-result'].innerHTML));
 
 /* THE TWO MODES DO NOT FIGHT OVER THE SAME NUMBER. Only the chosen mode feeds
