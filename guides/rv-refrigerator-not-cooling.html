@@ -61,6 +61,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <a href="/guides/rv-refrigerator-not-cooling#rv-fridge-power-draw-why-the-mode-matters">Draining the battery</a>
  </nav>
 
+ <p><b>Cold enough means 40&deg;F (4&deg;C) or below in the fridge and 0&deg;F (-18&deg;C) in the freezer</b>, the FDA's targets. The dial numbers are not temperatures, so check with a freestanding appliance thermometer. More in <a href="guides/food-storage">food storage</a>.</p>
+
  <div class="callout"><b>Stop here if you smell ammonia or see yellow staining.</b> The sealed cooling unit has lost its charge, and a leaking absorption unit is a fire risk. Turn the fridge off, shut the gas off at the tank, and have it inspected before you trust it again. Do not run it on gas or electric: both heat the same boiler, and an empty boiler overheats.</div>
  <p><b>If the furnace stopped at the same time,</b> the fridge is probably not the fault. Both need 12 volts for their control boards, even on propane. See <a href="guides/rv-two-appliances-stopped">Two appliances stopped at once</a>.</p>
 
@@ -82,13 +84,13 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <li id="check-the-door-seal"><b>Check the door seal.</b> A bill shut in the door should hold when tugged, all the way around. Clean the gasket, and replace it if crushed or torn. Make sure the door latches.</li>
  <li id="over-packed-or-door-left-open"><b>Unpack it a bit.</b> Leave room between items for air to circulate.</li>
  <li id="the-thermistor-and-thermostat"><b>Check the thermostat setting and thermistor.</b> Some units just need turning up. A thermistor slipped off its fin makes the fridge run continuously and possibly freeze, so reposition it. Test a suspect one with a multimeter.</li>
- <li id="defrost-when-the-frost-gets-thick"><b>Defrost heavy frost.</b> Dometic says defrost at about 3 mm. Fast frosting points to the door seal (Norcold). Use the <a href="/guides/rv-refrigerator-not-cooling#how-to-defrost">slow method</a>.</li>
+ <li id="defrost-when-the-frost-gets-thick"><b>Defrost heavy frost.</b> Dometic says defrost when the frost on the fins is about 3 mm (1/8 inch) thick. Fast frosting points to the door seal (Norcold). Use the <a href="/guides/rv-refrigerator-not-cooling#how-to-defrost">slow method</a>.</li>
  <li id="high-ambient-heat"><b>Shade the RV on hot days.</b> Dometic rates its RM 85xx family for 10 to 32 &deg;C (about 50 to 90 &deg;F) and recommends an extra rear fan above that. Check your model's figure. Dometic also lists a sunlit window or closed-up RV in the sun, and says dial levels are not actual temperatures.</li>
  </ol>
 
  <h2 id="confirm-the-heat-source-is-actually-firing">Is the heat source working?</h2>
  <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>Gas and heat.</b> Shut the gas off and put out any open flame before working at the burner. Never keep cycling a burner that will not light. Norcold warns that holding ignition past 30 seconds with no flame lets gas collect: "This could cause a fire or explosion and result in dangerous personal injury or death". So wait at least five minutes between attempts and stop after two or three. A flame that keeps sooting is incomplete combustion (see the <a href="guides/rv-furnace-carbon-monoxide">carbon monoxide guide</a>): stop using gas and have the burner serviced by a qualified technician. Never test the element or boiler by hand. Use an infrared thermometer or a meter.</div>
+<b>Gas and heat.</b> Shut the gas off and put out any open flame before working at the burner. Never keep cycling a burner that will not light. Norcold warns that holding ignition past 30 seconds with no flame lets gas collect: "This could cause a fire or explosion and result in dangerous personal injury or death". So wait at least five minutes between attempts and stop after two or three. A flame that keeps sooting is incomplete combustion (see the <a href="guides/rv-furnace-carbon-monoxide">carbon monoxide guide</a>): stop using gas and have the burner serviced by a qualified technician. Never test the element or boiler by hand. Use an infrared thermometer or a meter. Before refueling or parking near a gasoline pump, Dometic says to shut off every LP gas appliance vented outside, the fridge included, because pump fumes can reach a burner flame and ignite.</div>
  <ol class="fix-steps">
  <li><b>On propane, listen and look.</b> You want a soft steady hiss and a steady blue flame at the lower vent. Yellow or flickering means the burner or orifice needs attention. The makers list orifice cleaning as technician work.</li>
  <li><b>On electric, check for heat at the boiler.</b> If it stays cold, suspect the element. Dometic's fault table names a defective heating element for no cooling on 12-volt or mains.</li>
@@ -130,12 +132,12 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
    <tr><td>Absorption on propane</td><td>No battery load beyond the control board</td><td>0.6 lb of propane at 25 °C, 0.8 lb on the largest models</td><td>Boondocking, or any time you are not plugged in</td><td>The off-grid default</td></tr>
    <tr><td>Absorption on 120-volt shore power</td><td>135 W element on a mid-size unit, 125 to 190 W across the range</td><td>2.4 to 3.2 kWh at 25 °C</td><td>On a pedestal</td><td>Fine on shore power, wasteful through an inverter</td></tr>
    <tr><td>Absorption on 12-volt</td><td>130 W element, about 11 amps at 12 volts</td><td>About 260 amp-hours if it ran continuously, which is why it is a driving-only mode; a 100 amp-hour battery is down to half charge in about four and a half hours</td><td>While driving, with the alternator charging</td><td>Holds the cold on the road and nothing more</td></tr>
-   <tr><td>12-volt compressor</td><td>5.0 to 5.6 amps on Dometic's 1.6 to 2.8 cubic foot units, about 60 to 67 watts</td><td>The running draw times the hours it actually runs: at 5.5 amps and half the time, about 66 amp-hours</td><td>Boondocking, with the battery capacity to spare</td><td>Efficient, but budget for the duty cycle</td></tr>
+   <tr><td>12-volt compressor</td><td>5.0 to 5.6 amps on Dometic's 1.6 to 2.8 cubic foot units, about 60 to 67 watts</td><td>Daily use is the running draw multiplied by the hours it actually runs: at 5.5 amps and half the time, about 66 amp-hours</td><td>Boondocking, with the battery capacity to spare</td><td>Efficient, but budget for the duty cycle</td></tr>
   </tbody>
  </table>
  </div>
  <p>A compressor's daily total depends on how long it runs, which changes with air temperature and door openings.</p>
- <p>Swapping a failed absorption unit for a compressor fridge suits off-grid owners with the battery or solar to feed it. The trade is cost, and installation often needs a heavier 12-volt wire run from the battery.</p>
+ <p>Swapping a failed absorption unit for a compressor fridge suits owners who camp off grid and have the battery and solar to run it. The trade is cost, and installation often needs a heavier 12-volt wire run from the battery.</p>
  </details>
 
  <h2 id="when-to-stop-and-call-a-pro">When to stop and call a pro</h2>
@@ -156,6 +158,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <h3 id="sources">Sources</h3>
  <ul>
   <li><a href="https://media.dometic.com/externalassets/dometic-rm-8501_9105705322_51833.pdf" target="_blank" rel="noopener">Dometic absorber refrigerator operating manual, RM 85xx family (PDF)</a></li>
+  <li><a href="https://www.dometic.com/externalassets/dm2672_9600007193_81829.pdf" target="_blank" rel="noopener">Dometic DM and DMA refrigerators operating manual (PDF)</a>: shut off LP gas appliances before refueling or parking near a gasoline pump.</li>
+  <li><a href="https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety" target="_blank" rel="noopener">FDA, refrigerator thermometers: cold facts about food safety</a>: 40&deg;F or below in the fridge, 0&deg;F in the freezer, and a freestanding appliance thermometer to check.</li>
   <li><a href="https://www.thetford.com/app/uploads/2024/10/OM_N400N510_623669E.pdf" target="_blank" rel="noopener">Norcold N400 / N510 owner's manual, leveling limits and cool-down times (PDF)</a></li>
   <li><a href="https://www.thetford.com/app/uploads/2024/10/IM_N6N8_635487D_20141104.pdf" target="_blank" rel="noopener">Norcold N6 / N8 installation manual (PDF)</a></li>
   <li><a href="https://media.dometic.com/externalassets/dometic-crx-50u_9105306125_75862.pdf" target="_blank" rel="noopener">Dometic CRX50 / CRX65 / CRX80 compressor refrigerator manual (PDF)</a></li>
