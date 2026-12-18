@@ -1351,15 +1351,13 @@
   },
   "tools/index.html": {
     "hash": "1eda435c565ce854",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "status": "verified",
+    "verified_by": "independent Claude Duet fresh-context review, 2026-12-18, not the author: only change vs main is the new Tire Pressure by Load card and the count 16 to 17; card figures recomputed from Goodyear doc 052097 (ST225/75R15 E, 2,300 lb plus 10 percent gives 65 psi; 2,700 lb gives 80 psi with 5 percent left); fixed the CollectionPage ItemList, which still said 16 and left the new tool out. PASS",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": [],
-    "invalidated_by": "New tire pressure by load card and the tool count went from 16 to 17; needs independent re-verification",
-    "invalidated_at": "2026-12-18"
+    "claims": []
   },
   "tools/rv-anode-rod.html": {
     "hash": "f113fa52ad3f77ed",
@@ -1573,10 +1571,19 @@
   },
   "tools/tire-pressure-by-load.html": {
     "hash": "f4d54a0acc893fc5",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "status": "verified",
+    "verified_by": "independent Claude Duet fresh-context review, 2026-12-18, not the author: all 8 sizes checked row by row against Goodyear doc 052097 (every pressure and load matches, plus load range marks D, E, G on LT235/85R16 single and dual); Goodyear PSB 2014-01 quotes on 65 mph, 10 psi for 66 to 75 mph, no added capacity, wheel and valve limit read and match; Michelin heaviest end and same pressure across axle quotes match; Bridgestone duals half, axle end overload, wheel rating and never below placard read and match; Discount Tire load range max psi C 50 to G 110 match; 26 math tests pass; hub card examples recomputed (65 psi, 80 psi with 5 percent left). PASS",
+    "verified_at": "2026-12-18",
+    "sources": [
+      "Goodyear Load/Inflation Information doc 052097 (2017)",
+      "Goodyear PSB 2014-01",
+      "https://business.michelinman.com/people-transportation/rv/load-and-inflation-tables",
+      "https://bridgestoneamericas.com/en/company/safety/choosing-tires/rv-tires",
+      "https://www.discounttire.com/blog/trailer-tire-load-range"
+    ],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "tools/watts-to-amps.html": {
     "hash": "975287fd944ec6ff",
