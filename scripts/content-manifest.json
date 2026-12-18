@@ -1211,8 +1211,8 @@
   "tools/battery-runtime.html": {
     "hash": "ef2d09e9edb7d585",
     "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "verified_by": "Claude Duet (Opus 5.5), independent re-verify of PR 33 in a fresh context on Ty's standing approval of 2026-12-18; every new or changed result line checked against the opened sources and sample inputs run; change is display only (thousands separators), the routine hours box stays a plain number, 88 percent inverter figure unchanged",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1428,8 +1428,8 @@
   "tools/rv-water-filter.html": {
     "hash": "ad050e1c92758ad2",
     "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "verified_by": "Claude Duet (Opus 5.5), independent re-verify of PR 33 in a fresh context on Ty's standing approval of 2026-12-18; every new or changed result line checked against the opened sources and sample inputs run; change is a Start over button only, no figures or advice changed",
+    "verified_at": "2026-12-18",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1535,9 +1535,12 @@
   "tools/solar-sizing.html": {
     "hash": "d46074cbcac85701",
     "status": "verified",
-    "verified_by": "Claude Opus review of a Claude Sonnet 5.5 draft: solar region menu labels shortened for phones. Opus failed two labels; its replacement wording is applied verbatim. Values, calculator logic and all other copy unchanged.",
-    "verified_at": "2026-12-12",
-    "sources": [],
+    "verified_by": "Claude Duet (Opus 5.5), independent re-verify of PR 33 in a fresh context on Ty's standing approval of 2026-12-18; every new or changed result line checked against the opened sources and sample inputs run; fuse placement from Renogy, Fuses and Wire Gauge; covering panels during install from Victron BlueSolar MPPT manual, safety precautions; roof-fit wording fixed for a roof too small for one panel",
+    "verified_at": "2026-12-18",
+    "sources": [
+      "renogy-fuses-and-wire-gauge",
+      "victron-bluesolar-mppt-safety"
+    ],
     "spec": null,
     "spec_waived": true,
     "claims": []

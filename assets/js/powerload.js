@@ -104,17 +104,35 @@
     if (checked > 0) {
       var headroom = budget - runSum;
       var surgeHeadroom = budget - startSum;
-      var verdict = headroom < 0 ? 'bad' : (surgeHeadroom < 0 ? 'warn' : 'ok');
-      var verdictText;
+      /* Dec 18, 2026, two safety gaps from the tools check. (1) A 50-amp cord is two legs of
+         6,000 W, and the page cannot see which leg each appliance is wired to, so anything over
+         one leg only fits if the loads are split. (2) The page prose already says to keep a load
+         that runs for hours under about 80 percent of the hookup; the verdict now says it too. */
+      var LEG = 6000;
+      var longRun = Math.round(budget * 0.8);
+      var verdict, verdictText;
       if (headroom < 0) {
+        verdict = 'bad';
         verdictText = 'These together draw ' + runSum.toLocaleString('en-US') + ' W running, over the ' +
           budget.toLocaleString('en-US') + ' W your service supplies. The breaker trips. Turn something off.';
+      } else if (service == 50 && runSum > LEG) {
+        verdict = 'warn';
+        verdictText = 'The total fits 12,000 W, but it is more than one 6,000 W leg carries, so it only works if ' +
+          'these loads are split across both legs. Each air conditioner and big appliance is wired to one leg: ' +
+          'if two big ones share a leg, that leg\'s breaker trips. The labels on your breaker panel show which is which.';
       } else if (surgeHeadroom < 0) {
+        verdict = 'warn';
         verdictText = 'Running, these fit with ' + headroom.toLocaleString('en-US') + ' W to spare, but if they all start at once the surge asks for ' +
           startSum.toLocaleString('en-US') + ' W and the breaker can trip. Stagger the starts.';
+      } else if (runSum > longRun) {
+        verdict = 'warn';
+        verdictText = 'These fit, with ' + headroom.toLocaleString('en-US') + ' W to spare, but that is over 80 percent of the ' +
+          'hookup. Fine for a short run. For loads that run for hours, such as an air conditioner and the water heater, keep ' +
+          'the total under about ' + longRun.toLocaleString('en-US') + ' W, or the plug, cord and pedestal run hot.';
       } else {
+        verdict = 'ok';
         verdictText = 'These fit inside your service with ' + headroom.toLocaleString('en-US') +
-          ' W to spare, even if everything starts at once.';
+          ' W to spare, even if everything starts at once' + (service == 50 && startSum <= LEG ? ', and even on one leg.' : '.');
       }
       rows += '<div class="v-row ' + verdict + '"><div class="v-dot"></div><div class="v-txt"><b>Running all ' + checked + ' at once</b>' +
         '<span>' + esc(verdictText) + '</span></div>' +
@@ -143,6 +161,7 @@
     APPLIANCES: APPLIANCES,
     AC_START_MULTIPLE: AC_START_MULTIPLE,
     budgetFor: function (service) { return SERVICES[service] || 0; },
+    LEG_WATTS: 6000,
     sumChecked: function (indices) {
       var run = 0, start = 0;
       indices.forEach(function (i) {

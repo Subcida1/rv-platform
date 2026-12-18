@@ -82,6 +82,48 @@ elements['e-service'].fire('change');
 html = elements['e-result'].innerHTML;
 check('surge case renders warn verdict', html.indexOf('v-row warn') !== -1);
 
+// Dec 18, 2026: 80 percent long-run band. AC 1,250 + microwave 1,200 + TV 100 = 2,550 on 30A:
+// over 2,880? no. AC + fridge 500 + microwave 1,200 + TV 100 = 3,050 > 2,880, start 2500+1000+1200+100 = 4,800 (surge first).
+// Use loads with no start surge: water heater 1,400 + coffee 1,200 + TV 100 = 2,700 (under) and + toaster? use 1400+1500 = 2,900.
+boxes.length = 0;
+[4, 5].forEach(i => {
+  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
+});
+elements['e-service'].value = '30';
+elements['e-service'].fire('change');
+html = elements['e-result'].innerHTML;
+check('2,900 W on 30A (over 80 percent) warns for long runs', html.indexOf('v-row warn') !== -1 && html.indexOf('80 percent') !== -1);
+
+// Dec 18, 2026: 50A legs. Both ACs 2,750 + water heater 1,400 + space heater 1,500 + hair dryer 1,500 = 7,150 > one leg.
+boxes.length = 0;
+[0, 1, 4, 5, 6].forEach(i => {
+  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
+});
+elements['e-service'].value = '50';
+elements['e-service'].fire('change');
+html = elements['e-result'].innerHTML;
+check('7,150 W on 50A warns that it needs both legs', html.indexOf('v-row warn') !== -1 && html.indexOf('both legs') !== -1);
+check('50A leg size is exported', RV.LEG_WATTS === 6000);
+
+// Dec 18, 2026 re-verify: "even on one leg" only when the starting surge also fits one leg.
+boxes.length = 0;
+// Both ACs and the fridge: 3,250 W running fits one leg, but the 6,500 W start does not.
+[0, 1, 8].forEach(i => {
+  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
+});
+elements['e-service'].fire('change');
+html = elements['e-result'].innerHTML;
+const acFridge = RV.sumChecked([0, 1, 8]);
+check('ACs and fridge on 50A: start is over one leg', acFridge.start > RV.LEG_WATTS && acFridge.run <= RV.LEG_WATTS);
+check('ACs and fridge on 50A: no "even on one leg" claim', html.indexOf('v-row ok') !== -1 && html.indexOf('even on one leg') === -1);
+boxes.length = 0;
+[0, 1].forEach(i => {
+  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
+});
+elements['e-service'].fire('change');
+html = elements['e-result'].innerHTML;
+check('both ACs alone on 50A (5,500 W start) still say even on one leg', html.indexOf('even on one leg') !== -1);
+
 // nothing ticked -> no verdict, idle prompt
 boxes.length = 0;
 elements['e-service'].fire('change');

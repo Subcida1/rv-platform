@@ -237,6 +237,15 @@
      '<b>Charge controller</b><span>MPPT, ' + ctrlA + ' A or bigger</span></div>' +
      '<div class="v-val">' + ctrlA + ' A</div></div>';
 
+   // Dec 18, 2026: the install line the tools check found missing. No figures here on purpose:
+   // fuse and cable sizes come from the controller and panel makers' own manuals.
+   rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt">' +
+     '<b>Before you wire it</b><span>Put a fuse or breaker between the panels and the controller, and another ' +
+     'between the controller and the battery, sized from the controller maker\'s manual, along with the cable size. ' +
+     'Cover the panels or disconnect them before you work on the wiring, because they make power whenever light hits them. ' +
+     'Check your RV maker\'s manual before you stand on the roof, and never work on a wet or icy one.</span></div>' +
+     '<div class="v-val">Safety</div></div>';
+
    // Roof check stays in view (it is an answer, not a derivation) but only when a roof was given.
    var roofBox = $('s-roof');
    var roof = roofBox ? num('s-roof') : null;
@@ -252,7 +261,7 @@
        var cover = Math.min(100, Math.round((f.fitsWatts * DERATE * psh / wh) * 100));
        rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt"><b>Roof fit</b>' +
          '<span>The array needs about ' + f.needSqft + ' sq ft and you have ' + fmt(roof, 0) +
-         ' sq ft, so only ' + f.fitsPanels + (f.fitsPanels === 1 ? ' panel fits' : ' panels fit') +
+         ' sq ft, so there is room for ' + fitWords(f) +
          ' (' + f.fitsWatts.toLocaleString('en-US') + ' W). ' + (cover >= 100
            ? 'That still covers this day, with less spare for poor weather.'
            : 'That covers about ' + cover + ' percent of this day.') + '</span></div>' +
@@ -566,6 +575,16 @@
  /* Roof fit: how much roof the array needs, and how much of it fits. Panels that fit
    are counted as 200 W first, then one 100 W in the leftover space. This is a check
    on the answer above, not part of the wattage math. */
+/* Dec 18, 2026: name the mix, "3 panels of 200 W and 1 of 100 W", rather than "4 panels fit",
+   which read as four of the 200 W panels on the shopping line. */
+function fitWords(f) {
+  if (!f.fitsPanels) return 'not even one 100 W panel';
+  var parts = [];
+  if (f.fits200) parts.push(f.fits200 + (f.fits200 === 1 ? ' panel' : ' panels') + ' of 200 W');
+  if (f.fits100) parts.push((f.fits200 ? '1' : '1 panel') + ' of 100 W');
+  return parts.join(' and ');
+}
+
 function fit(watts, roofSqft) {
   watts = Number(watts) || 0;
   var roof = Number(roofSqft) || 0;
@@ -577,6 +596,8 @@ function fit(watts, roofSqft) {
   return {
     needSqft: needSqft,
     fitsPanels: n200 + n100,
+    fits200: n200,
+    fits100: n100,
     fitsWatts: n200 * PANEL_SIZES[0] + n100 * PANEL_SIZES[1],
     fits: needSqft <= roof + 1e-9
   };
@@ -592,6 +613,7 @@ window.RVSolarSizing = {
    PANEL_SIZES: PANEL_SIZES,
    BANK: BANK,
    fit: fit,
+   fitWords: fitWords,
    bankFor: bankFor,
    listWh: listWh,
    /* The list the page renders, in order, so the test can name a row instead of

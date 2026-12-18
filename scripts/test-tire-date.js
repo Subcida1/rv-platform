@@ -58,13 +58,13 @@ check('a tire from this year reads as under a year old',
 
 // The window row. Classified on the whole years the page displays, so the row and the
 // sentence can never disagree. The boundaries are pinned on both sides.
-check('the window row reads Under it below six years', T.windowFor(5).value === 'Under it');
-check('the window row reads Inside it at six years', T.windowFor(6).value === 'Inside it');
-check('the window row reads Inside it at ten years', T.windowFor(10).value === 'Inside it');
-check('the window row reads Past it past ten years', T.windowFor(11).value === 'Past it');
-check('the window row never marks a tire good or bad',
-      T.windowFor(5).cls === '' && T.windowFor(6).cls === 'warn' &&
-      T.windowFor(10).cls === 'warn' && T.windowFor(11).cls === 'warn');
+check('under five years reads Under 5 years', T.windowFor(4).value === 'Under 5 years');
+check('five years reads Inspect yearly (Michelin)', T.windowFor(5).value === 'Inspect yearly');
+check('six years reads Replace soon (Goodyear six-year RV rule)', T.windowFor(6).value === 'Replace soon');
+check('seven years, the Dec 18 safety gap, no longer reads as fine', T.windowFor(7).value === 'Replace soon' && T.windowFor(7).cls === 'warn');
+check('nine years still reads Replace soon', T.windowFor(9).value === 'Replace soon');
+check('ten years reads Replace now and is marked bad', T.windowFor(10).value === 'Replace now' && T.windowFor(10).cls === 'bad');
+check('every age carries a one-line note', [0,5,6,10,20].every(function (y) { return T.windowFor(y).note.length > 20; }));
 
 // The derived sentences must never print a hole, which is what a reader would see.
 check('the explanation carries no undefined or NaN', (function () {

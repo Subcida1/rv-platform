@@ -79,8 +79,18 @@
       if (k.indexOf(q) === 0) { prefix.push(r); continue; }
       if (qc && qc.length >= 3 && core(r.key) === qc) byCore.push(r);
     }
-    var out = exact.concat(prefix, byCore), seen = {}, uniq = [];
-    for (var j = 0; j < out.length; j++) {
+    /* Dec 18, 2026: each match carries how it matched, so a near match (DM2652 shown as RM 2652)
+       says so instead of passing silently as the reader's own model. */
+    function tag(r, how) {
+      var c = {}; for (var p in r) if (Object.prototype.hasOwnProperty.call(r, p)) c[p] = r[p];
+      c.match = how; return c;
+    }
+    var out = [], j;
+    for (j = 0; j < exact.length; j++) out.push(tag(exact[j], 'exact'));
+    for (j = 0; j < prefix.length; j++) out.push(tag(prefix[j], 'prefix'));
+    for (j = 0; j < byCore.length; j++) out.push(tag(byCore[j], 'number'));
+    var seen = {}, uniq = [];
+    for (j = 0; j < out.length; j++) {
       var key = out[j].kind + '|' + out[j].key;
       if (seen[key]) continue;
       seen[key] = 1; uniq.push(out[j]);
@@ -116,6 +126,11 @@
              : r.kind === 'ignitor-part' ? 'a part number from an appliance maker'
              : 'a Dometic refrigerator model';
     h += '<p class="body-15">That is ' + what + '.</p>';
+    if (r.match === 'number' && r.query) {
+      h += '<p class="body-15"><b>Check the letters.</b> You typed <b>' + esc(r.query) + '</b>, and the chart '
+         + 'lists <b>' + esc(r.label) + '</b>. They share the number, not the whole model name, so confirm the '
+         + 'name on your rating plate matches before you order a board.</p>';
+    }
 
     if (/service alert/i.test(r.board || '')) {
       h += '<p class="body-15">Dinosaur\'s chart does not name a replacement for this one. It says '
@@ -158,6 +173,27 @@
     return h;
   }
 
+  /* Dec 18, 2026: the safety callout the tools check found missing. One per result, above the
+     records. Refrigerator wording follows the refrigerator guide (ammonia or yellow staining:
+     switch off and shut the gas at the tank). */
+  function beforeHtml(matches) {
+    var fridge = false;
+    for (var i = 0; i < matches.length; i++) {
+      if (/dometic-model|norcold-model|servel-model|dometic-part/.test(matches[i].kind)) fridge = true;
+    }
+    var h = '<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span><p class="body-15"><b>Before you open the appliance up:</b> switch it off, '
+          + 'shut the propane off at the tank, unplug shore power and turn off the 12-volt supply. A control board '
+          + 'carries 120 volts on many refrigerators.</p>';
+    if (fridge) {
+      h += '<p class="body-15">Check your refrigerator for an open recall first with the '
+         + '<a href="/tools/rv-recall-lookup">recall lookup</a>. If you smell ammonia or see yellow staining '
+         + 'behind it, stop: that is the cooling unit, not the board, and the '
+         + '<a href="/guides/rv-refrigerator-not-cooling#the-expensive-failure-the-ammonia-cooling-unit">refrigerator guide</a> '
+         + 'says what to do.</p>';
+    }
+    return h + '</div>';
+  }
+
   function render(state) {
     state = state || { step: 'idle' };
 
@@ -173,6 +209,10 @@
          + 'match. A refrigerator model is on the rating plate inside the door on most Dometic units '
          + 'and on a tag in the fresh-food compartment on a Norcold; a generator part number is on the '
          + 'part itself.</li>';
+      h += '<li>For a model these charts do not carry, the appliance maker\'s own parts list, or a dealer '
+         + 'given the model and serial number, names the board. The '
+         + '<a href="/guides/rv-refrigerator-not-cooling">refrigerator guide</a> covers what to check before '
+         + 'buying one.</li>';
       h += '</ul>';
       h += '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" '
          + 'data-bf="reset">Start over</button></p></div>';
@@ -187,7 +227,11 @@
              + '<p class="body-15">They do not all take the same board, so check which one you have '
              + 'before ordering.</p></div>';
       }
-      for (var i = 0; i < state.matches.length; i++) out += recordHtml(state.matches[i]);
+      out += beforeHtml(state.matches);
+      for (var i = 0; i < state.matches.length; i++) {
+        state.matches[i].query = state.query;
+        out += recordHtml(state.matches[i]);
+      }
       out += '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" '
            + 'data-bf="reset">Start over</button></p>';
       return out;
@@ -220,7 +264,7 @@
       var q = input ? String(input.value || '').trim() : '';
       if (!q) { out.innerHTML = render({ step: 'idle' }); return; }
       var res = find(q);
-      out.innerHTML = res.matches.length ? render({ step: 'found', matches: res.matches })
+      out.innerHTML = res.matches.length ? render({ step: 'found', matches: res.matches, query: q })
                                          : render({ step: 'none', query: q });
       out.scrollIntoView({ block: 'nearest' });
     }

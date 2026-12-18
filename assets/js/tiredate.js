@@ -8,12 +8,11 @@
  * https://www.nhtsa.gov/vehicle-safety/tires
  *
  * WHAT IT DELIBERATELY DOES NOT DO. It does not guess a century beyond the one the format
- * implies, judge whether a tire is safe, or tell anyone to replace anything. It reads four
- * digits and reports the date they encode, then places that date against the six-to-ten
- * year window NHTSA quotes, in the reader's words rather than ours. A decoder that
- * editorialises is a decoder nobody should trust with a wheel. That is why the window row
- * never wears a green "good" or a red "bad" mark: the tool cannot see storage, sun, load or
- * damage, so it states a position and leaves the judgement to the reader.
+ * implies or judge the tire's condition: it cannot see storage, sun, load or damage. Since
+ * Dec 18, 2026 it does place the age against the two tire makers' published age limits the
+ * page names (Michelin: inspect yearly from five, replace at ten; Goodyear: RV tires at six),
+ * because a seven-year-old trailer tire reading "Inside it" next to a guide that says replace
+ * at six was the softer, wrong answer.
  *
  * THE CENTURY IS NOT ENCODED. A four-digit code only exists on tires built from 2000, so
  * the last two digits are read as 20xx, which is exactly what the regulator's own 0308 =
@@ -79,9 +78,19 @@
     it", which is consistent with the word "about". Returns null when there is no window to
     place the age against. */
   function windowFor(wholeYears) {
-    if (wholeYears < WINDOW_LOW) return { value: 'Under it', cls: '' };
-    if (wholeYears <= WINDOW_HIGH) return { value: 'Inside it', cls: 'warn' };
-    return { value: 'Past it', cls: 'warn' };
+    /* Dec 18, 2026: the row used to stop at NHTSA's window, so a seven-year-old trailer tire
+       read "Inside it" while the site's own tire guide says Goodyear replaces RV tires at six.
+       The row now says what the two tire makers on this page publish: Michelin inspects yearly
+       from five years and replaces at ten from the DOT date; Goodyear replaces RV tires at six
+       years in service (the DOT date when the in-service date is unknown). */
+    if (wholeYears < 5) return { value: 'Under 5 years', cls: '',
+      note: 'No maker age limit yet. Check tread, cracks and bulges before each trip.' };
+    if (wholeYears < WINDOW_LOW) return { value: 'Inspect yearly', cls: 'warn',
+      note: 'Michelin: once tires have been in service five years, have a tire specialist inspect them at least once a year.' };
+    if (wholeYears < WINDOW_HIGH) return { value: 'Replace soon', cls: 'warn',
+      note: 'Goodyear: replace RV tires six years after they went into service, or six years from this date if you do not know when. Michelin allows ten. Go by your own tire maker.' };
+    return { value: 'Replace now', cls: 'bad',
+      note: 'Ten years or more from the DOT date. Michelin says replace it even if it looks serviceable and has tread left. Replace it before you drive on it.' };
   }
 
   /* The two derived sentences for the folded "How this is figured", from the same result
@@ -94,8 +103,8 @@
       ' reads as week ' + decoded.week + ' of ' + decoded.year + '. A four-digit code is read as 2000 or ' +
       'later, so ' + yy + ' becomes ' + decoded.year + '.';
     var s2 = 'Age is today minus that week of ' + decoded.year + ', which is ' + ageWords(age.whole) +
-      '. The tool then places that age against the ' + WINDOW_LOW + '-to-' + WINDOW_HIGH +
-      ' year window the page quotes from NHTSA.';
+      '. The tool then places that age against the tire makers\' limits on this page: inspect yearly from 5 years, ' +
+      'Goodyear\'s ' + WINDOW_LOW + ' years for RV tires, and Michelin\'s ' + WINDOW_HIGH + ' years.';
     return [s1, s2];
   }
 
@@ -170,12 +179,13 @@
       '<div class="v-val">' + esc(ageWords(r.whole)) + '</div></div>';
 
     rows += '<div class="v-row ' + r.win.cls + '"><div class="v-dot"></div><div class="v-txt">' +
-      '<b>Six-to-10-year window</b><span>Where the age falls against the replacement window the page quotes from NHTSA.</span></div>' +
+      '<b>What tire makers say</b><span>' + esc(r.win.note) + '</span></div>' +
       '<div class="v-val">' + esc(r.win.value) + '</div></div>';
 
     rows += '<div class="w-disclaimer">This reads the date and nothing else. It does not judge the tire: tread depth, ' +
       'cracking, bulges, repairs and how it was stored all matter as much as the number, and none of them are in four ' +
-      'digits. The six-to-10-year window is NHTSA&#8217;s wording, quoted in &#8220;What the age is for&#8221; below.</div>';
+      'digits. The age limits are Goodyear&#8217;s and Michelin&#8217;s, quoted in &#8220;What the age is for&#8221; below.</div>' +
+      '<p class="note-sm"><a href="/guides/rv-tire-replacement">When to replace RV tires</a> &middot; <a href="/directory/">Find a tire shop</a></p>';
 
     host.innerHTML = rows;
     paintHow(r);

@@ -36,6 +36,10 @@
   var MAX_AMPS = 500;
 
   var HINT = 'volts times amps is watts, so amps are watts divided by volts';
+  // The figure the battery runtime tool uses for an inverter (assets/js/batteryruntime.js).
+  var INVERTER_EFF = 0.88;
+  // About 80 percent of a 15 amp breaker, the long-run figure the amps hint on this page states.
+  var LONG_RUN_15A = 12;
 
   // Which box the reader typed in last. Only used to name the box to clear
   // when both carry a figure; it never chooses which one gets converted.
@@ -45,8 +49,12 @@
   function num(id) {
     var el = $(id);
     if (!el) return null;
-    var v = parseFloat(String(el.value).replace(/[^0-9.\-]/g, ''));
-    return isNaN(v) ? null : v;
+    var raw = String(el.value);
+    var v = parseFloat(raw.replace(/[^0-9.\-]/g, ''));
+    if (isNaN(v)) return null;
+    // "1.5kW" or "1.5 k" is kilowatts: read it as 1,500 watts, not 1.5. Dec 18, 2026.
+    if (id === 'e-watts' && /\d\s*k/i.test(raw)) v = v * 1000;
+    return v;
   }
   function fmt(n, dp) {
     var d = (dp === undefined) ? 1 : dp;
@@ -117,8 +125,28 @@
       }
       out += '<div class="w-total"><span>' + line + '</span><b>' + big + '</b><small>' +
         esc(HINT) + '</small></div>';
+      out += noteFor(v, watts);
     }
     return out;
+  }
+
+  /* Dec 18, 2026: a converter that prints 125 amps at 12 volts and says nothing about what
+     that current needs is the unsafe half of the answer. One plain line under the 120 and
+     12 volt rows, only when watts were given, so an amps-to-watts answer stays clean. */
+  function noteFor(v, watts) {
+    if (watts === null) return '';
+    if (v === 120 && watts / 120 > LONG_RUN_15A) {
+      return '<p class="note-sm">Over 12 amps: fine for a short run, but too much to run for hours on a ' +
+        '15 amp outlet. Plug it straight into a wall outlet, never an extension cord or power strip.</p>';
+    }
+    if (v === 12) {
+      var inv = watts / 12 / INVERTER_EFF;
+      return '<p class="note-sm">Through an inverter the battery side carries about <b>' +
+        grp(fmt(inv, 0)) + ' amps</b> (88 percent efficient, the figure the battery runtime tool uses). ' +
+        'Size the battery cable and fuse for that current from the inverter maker\'s manual. An undersized ' +
+        'cable or a missing fuse at 12 volts is a fire risk.</p>';
+    }
+    return '';
   }
 
   function update() {

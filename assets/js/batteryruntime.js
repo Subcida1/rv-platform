@@ -110,7 +110,11 @@
  }
  function fmt(n, dp) {
    var d = (dp === undefined) ? 1 : dp;
-   return Number(n).toFixed(d);
+   // Dec 18, 2026: thousands separators, so 100,000 Ah reads "17,066.7 hours", not "17066.7".
+   var t = Number(n).toFixed(d);
+   var parts = t.split('.');
+   parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+   return parts.join('.');
  }
  function esc(s) {
    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
@@ -371,7 +375,7 @@ function update() {
      inverter = false;   // the builder applies the loss per row, not to all gear
      var wBox = $('b-watts'), hBox = $('b-hours');
      if (wBox) wBox.value = String(Math.round(bd.sumWatts));
-     if (hBox) hBox.value = bd.dailyWh && bd.sumWatts ? fmt(bd.dailyWh / bd.sumWatts, 1) : '';
+     if (hBox) hBox.value = bd.dailyWh && bd.sumWatts ? Number(bd.dailyWh / bd.sumWatts).toFixed(1) : '';
    }
    var bdTag = $('b-watts-from');
    if (bdTag) bdTag.hidden = !usingBuilder;
