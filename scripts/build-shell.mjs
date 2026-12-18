@@ -179,6 +179,9 @@ function breadcrumbFor(rel, html) {
      names in the trail, and the name on the hub was a marketing line the child pages
      never use. The H1 is written for a reader who has already arrived; the crumb is a
      map label, and the map has one name per section. */
+  // A hub's trail is [Home, <Section>] and stops there. The H1 branch below used to add the hub's
+  // own heading as a third crumb ("Home / Tools / Free RV tools"), two crumbs for one page, which
+  // also left the section crumb as a middle item with no URL (2026-12-18).
   const SECTION_INDEX = {
     'guides/index.html': 'Guides', 'tools/index.html': 'Tools', 'parts/index.html': 'Parts',
     'manuals/index.html': 'Manuals', 'directory/index.html': 'Directory'
@@ -265,7 +268,7 @@ function breadcrumbFor(rel, html) {
     } catch (e) { stateName = null; }
     if (!stateName) stateName = stateFile.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
     crumbs.push({ name: stateName, href: null });
-  } else if (head && (isGuide || rel.startsWith('guides/') || rel.startsWith('manuals/') ||
+  } else if (head && !SECTION_INDEX[rel] && (isGuide || rel.startsWith('guides/') || rel.startsWith('manuals/') ||
                rel.startsWith('tools/') || rel.startsWith('parts/') || rel === 'directory/index.html')) {
     crumbs.push({ name: TOOL_CRUMB[rel] || head, href: null });
   }
@@ -294,10 +297,17 @@ function breadcrumbFor(rel, html) {
   // A crumb with no page of its own (the system heading, and the current page) carries no `item`.
   // The schema wants the item to be that crumb's own URL, and pointing two crumbs at the same page
   // describes a trail that is not there.
-  const ldCrumbs = crumbs.map((c, i) => {
+  // A MIDDLE CRUMB WITH NO PAGE IS LEFT OUT OF THE JSON-LD (2026-12-18). Google requires an `item`
+  // URL on every ListItem except the last, so the guide system crumb ("Power and electrical", plain
+  // text because no system hub exists) made the BreadcrumbList invalid on every guide that has one,
+  // and an invalid list loses the breadcrumb display in results. The visible trail keeps the crumb:
+  // it still tells a reader where the page sits. The structured trail lists only crumbs that are
+  // pages, which is a true trail. Positions are renumbered so they stay 1..n with no gap.
+  const ldSource = crumbs.filter((c, i) => c.href || i === crumbs.length - 1);
+  const ldCrumbs = ldSource.map((c, i) => {
     const entry = { '@type': 'ListItem', position: i + 1, name: c.name };
     if (c.href) entry.item = base + pretty(c.href).replace(/^\//, '');
-    else if (i === crumbs.length - 1) entry.item = base + pretty(rel);
+    else entry.item = base + pretty(rel);
     return entry;
   });
   const ld = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: ldCrumbs };
