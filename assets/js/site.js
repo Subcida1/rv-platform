@@ -496,20 +496,20 @@ function footLogoHTML() {
  '<div class="foot-brand">' + footLogoHTML() +
  '<p>' + esc(CFG.brand.tag) + '</p>' +
  '</div>' +
- '<div class="foot-col"><p class="foot-h">Tools</p>' +
+ '<div class="foot-col">' + footHead('tools', 'Tools') + '<div class="foot-links" id="foot-l-tools">' +
  '<a href="' + R(rt.toolFuel) + '">Fuel cost calculator</a><a href="' + R(rt.toolWatts) + '">Watts to amps</a>' +
  '<a href="' + R(rt.toolSolar) + '">Solar sizing</a><a href="' + R(rt.toolBattery) + '">Battery runtime</a>' +
  '<a href="' + R(rt.calculator) + '">Weight &amp; towing</a><a href="' + R(rt.toolLoan) + '">RV loan</a>' +
  '<a href="' + R(rt.toolRecall) + '">Recall lookup</a><a href="' + R(rt.toolTireAge) + '">Tire date code</a>' +
- '<a href="' + R(rt.tools) + '">All 17 tools</a></div>' +
- '<div class="foot-col"><p class="foot-h">Guides</p>' +
+ '<a href="' + R(rt.tools) + '">All 17 tools</a></div></div>' +
+ '<div class="foot-col">' + footHead('guides', 'Guides') + '<div class="foot-links" id="foot-l-guides">' +
  '<a href="' + R(rt.guides) + '">All guides</a><a href="' + R(rt.guides) + '#electrical-and-charging">Electrical and charging</a>' +
  '<a href="' + R(rt.guides) + '#heat-cool-and-appliances">Heating, cooling and appliances</a><a href="' + R(rt.guides) + '#water-and-plumbing">Water and plumbing</a>' +
  '<a href="' + R(rt.guides) + '#body-slides-and-jacks">Body, slides and jacks</a><a href="' + R(rt.guides) + '#tires-towing-and-weight">Tires, towing and weight</a>' +
- '<a href="' + R(rt.guides) + '#winter-storage">Winter storage</a></div>' +
- '<div class="foot-col foot-dir"><p class="foot-h">Directory</p><a href="' + R(rt.directory) + '">Find RV service</a><a href="' + R(rt.directory) + '#claim">Add your business</a><a href="' + R(rt.directory) + '#seed">What a listing carries</a></div>' +
- '<div class="foot-col"><p class="foot-h">Manuals</p><a href="' + R(rt.manuals) + '">All RV manuals</a><a href="' + R(rt.manualsBrands) + '">Owner manuals by brand</a><a href="' + R(rt.manualsRecalls) + '">Recalls and bulletins</a><a href="' + R(rt.manualsPower) + '">Electrical manuals</a><a href="' + R(rt.manualsTowing) + '">Towing manuals</a><a href="' + R(rt.manualsKitchen) + '">Kitchen manuals</a></div>' +
- '<div class="foot-col foot-co"><p class="foot-h">Company</p><a href="' + R(rt.about) + '">About</a><a href="' + R(rt.contact) + '">Contact</a><a href="' + R(rt.privacy) + '">Privacy</a></div>' +
+ '<a href="' + R(rt.guides) + '#winter-storage">Winter storage</a></div></div>' +
+ '<div class="foot-col foot-dir">' + footHead('directory', 'Directory') + '<div class="foot-links" id="foot-l-directory"><a href="' + R(rt.directory) + '">Find RV service</a><a href="' + R(rt.directory) + '#claim">Add your business</a><a href="' + R(rt.directory) + '#seed">What a listing carries</a></div></div>' +
+ '<div class="foot-col">' + footHead('manuals', 'Manuals') + '<div class="foot-links" id="foot-l-manuals"><a href="' + R(rt.manuals) + '">All RV manuals</a><a href="' + R(rt.manualsBrands) + '">Owner manuals by brand</a><a href="' + R(rt.manualsRecalls) + '">Recalls and bulletins</a><a href="' + R(rt.manualsPower) + '">Electrical manuals</a><a href="' + R(rt.manualsTowing) + '">Towing manuals</a><a href="' + R(rt.manualsKitchen) + '">Kitchen manuals</a></div></div>' +
+ '<div class="foot-col foot-co">' + footHead('company', 'Company') + '<div class="foot-links" id="foot-l-company"><a href="' + R(rt.about) + '">About</a><a href="' + R(rt.contact) + '">Contact</a><a href="' + R(rt.privacy) + '">Privacy</a></div></div>' +
  '</div></div>' +
  '<div class="wrap foot-bottom"><span>© 2026 ' + esc(CFG.brand.legal) + '. All rights reserved.</span>' +
  '<span class="foot-credit">Third-party photographs appear under the licenses credited beside each one, resized for display.</span>' +
@@ -561,6 +561,25 @@ function footLogoHTML() {
  if (!panel) return;
  var open = panel.hasAttribute('hidden');
  if (open) { panel.removeAttribute('hidden'); } else { panel.setAttribute('hidden', ''); }
+ btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+ }
+
+ /* THE FOOTER FOLDS ON A PHONE (T, 2026-12-19, from the mobile pass). On a phone the five link
+    lists stacked into a long run of links under every page. Each list's heading is now a button
+    that opens it, the same idiom as the mobile menu's groups (aria-expanded on the button, a
+    chevron that turns). The plain heading stays for wider screens and the button is display:none
+    there, so desktop reads exactly as before. The fold only applies where script runs
+    (@media (scripting:enabled) in the stylesheet), so a reader without script sees every link. */
+ function footHead(slug, title) {
+ return '<p class="foot-h"><span class="foot-h-t">' + esc(title) + '</span>' +
+ '<button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-' + slug + '" onclick="RV.toggleFoot(this)">' +
+ esc(title) + '<span class="mm-chev" aria-hidden="true"></span></button></p>';
+ }
+ function toggleFoot(btn) {
+ var col = btn && btn.closest ? btn.closest('.foot-col') : null;
+ if (!col) return;
+ var open = !col.classList.contains('is-open');
+ col.classList.toggle('is-open', open);
  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
  }
 
@@ -1646,6 +1665,7 @@ function initTheme() {
  toggleMenu: toggleMenu,
  toggleSearch: toggleSearch,
  toggleMmGroup: toggleMmGroup,
+ toggleFoot: toggleFoot,
  toTop: toTop,
  searchRoute: searchRoute,
  track: track,

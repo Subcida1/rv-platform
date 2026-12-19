@@ -101,6 +101,8 @@ step "build-shell.mjs --check: nav and footer are in the HTML" \
                                                node scripts/build-shell.mjs --check
 step "stamp_assets.py --check: every asset hash is current" \
                                                python3 scripts/stamp_assets.py --check
+step "prerender-tools.js --check: tools ship their first answer in the HTML" \
+                                               node scripts/prerender-tools.js --check
 # A RETIRED URL IS A 404 NO OTHER GATE CAN SEE. On 2026-12-06 a Search Console email
 # reported /tools/rv-fridge-board-finder as "Not found (404)" -- the pre-rename slug of
 # the appliance board finder, renamed in 6b0d883ec and never redirected. verify.py
