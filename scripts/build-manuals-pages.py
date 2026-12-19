@@ -488,8 +488,8 @@ def row_html(r):
         </div>
         <div class="man-row-meta">
           <span class="man-brand">%s%s</span>
-          <span>keyed by %s</span>
-          <span>%s</span>
+          <span>Find it by: %s</span>
+          <span>Covers: %s</span>
         </div>
         <div class="man-row-foot">%s</div>
       </li>
@@ -1623,7 +1623,7 @@ HUB_JS = r"""/* Manuals hub. Search the whole corpus, and filter it by document 
     } else if (r.type === 'brand') {
       bits = ['Model years ' + r.years, r.note];
     } else {
-      bits = [r.brand, r.key ? 'keyed by ' + r.key : '', r.covers];
+      bits = [r.brand, r.key ? 'Find it by: ' + r.key : '', r.covers ? 'Covers: ' + r.covers : ''];
     }
     return bits.filter(function (x) { return x; })
       .map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('');
