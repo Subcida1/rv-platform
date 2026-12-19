@@ -5626,3 +5626,25 @@ details.g-sec{margin:0}
 /* Weight calculator: the app mounts into an empty box after its script loads, which pushed the
    footer down a full screen (layout shift 0.6 on phones). Hold a screen of space until it mounts. */
 @media (scripting:enabled){#towsafe-app:empty{min-height:100vh;min-height:100svh}}
+/* THE FOOTER FOLDS ON A PHONE (T, 2026-12-19). At 720px and under, the five link lists stacked
+   into one long run under every page. Each list's heading becomes a full-width button (the same
+   idiom and chevron as the mobile menu's groups) and its links show only once it is opened.
+   Wider screens never see the button, so the desktop footer is unchanged. Gated on scripting,
+   because without script nothing could open a closed list: a reader without it sees every link.
+   Every spacing value here is already a literal in this file, so check-style's ratchet holds. */
+.foot-tog{display:none}
+@media (max-width:720px) and (scripting:enabled){
+  .foot-grid{grid-template-columns:minmax(0,1fr);gap:0}
+  .foot-brand{margin-bottom:16px}
+  .foot-col .foot-h{margin:0}
+  .foot-h-t{display:none}
+  .foot-tog{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:48px;padding:0;border:0;border-top:1px solid var(--border);background:none;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:left;cursor:pointer}
+  .foot-co{border-bottom:1px solid var(--border)}
+  .foot-tog[aria-expanded="true"] .mm-chev{transform:rotate(-135deg)}
+  .foot-col:not(.is-open) .foot-links{display:none}
+  .foot-links{padding-bottom:12px}
+}
+/* The row name inside the solar list's 12 V switch is for screen readers ("Fridge: Runs on 12 V"),
+   so sighted readers see only "Runs on 12 V". The class was in the script with no rule, so the
+   name showed on screen too; the prerendered list (2026-12-19) put it where verify.py could see it. */
+.ldg-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
