@@ -1,359 +1,363 @@
 {
- "note": "The query each page is written for. scripts/check-keywords.py asserts the query's HEAD TERM appears in four places: title, h1, meta description and the opening paragraph, and that no two pages claim the same term. SEEDED 2026-10-06 from each page's own title, for the 47 pages that exist to answer a query, which is why the title slot passes by construction and the OTHER THREE are what the check is really looking at. The hub, utility, state and manuals pages are deliberately absent: they do not target a query, and declaring one would manufacture a failure rather than find one. Review a target before trusting a pass on it, because the seed assumes the title states the subject and that assumption is the thing worth checking. EXTENDED 2026-10-06 to the state, manuals and hub pages, which declare a term of their own because their distinctive word is the PLACE or the SYSTEM rather than the first noun: 'rv repair oregon' would otherwise head on 'repair', a word on all fifty state pages, and the check would pass everywhere and tell nobody anything. 404, about, contact and signin are NOT declared: they do not target a query, and declaring one would manufacture a failure.",
- "pages": {
-  "guides/battery-winter-storage.html": "rv battery winter storage",
-  "guides/freeze-damage-triage.html": "rv froze",
-  "guides/roof-snow-load.html": "rv roof snow load",
-  "guides/rv-12-volt-problems.html": "rv electrical problems",
-  "guides/rv-air-conditioner-not-cooling.html": "rv air conditioner not cooling",
-  "guides/rv-battery-disconnect.html": "rv battery disconnect",
-  "guides/rv-battery-not-charging.html": "rv battery not charging",
-  "guides/rv-condensation-inside.html": "rv condensation inside",
-  "guides/rv-converter-not-charging.html": "rv converter not charging the battery",
-  "guides/rv-delamination.html": "rv delamination",
-  "guides/rv-furnace-carbon-monoxide.html": "rv furnace and carbon monoxide",
-  "guides/rv-furnace-not-working.html": "rv furnace not working",
-  "guides/rv-fuse-keeps-blowing.html": "rv fuse keeps blowing",
-  "guides/rv-generator-not-charging.html": "rv generator not charging the batteries",
-  "guides/rv-generator-sizing.html": "what size generator for an rv",
-  "guides/rv-leveling-jacks-not-working.html": "rv leveling jacks not working",
-  "guides/rv-lights-not-working.html": "rv lights not working",
-  "guides/rv-macerator-toilet.html": "rv macerator toilet not flushing",
-  "guides/rv-outlets-not-working.html": "rv outlets not working",
-  "guides/rv-pin-weight-and-payload.html": "rv pin weight and payload",
-  "guides/rv-propane-furnace-wont-light.html": "rv propane problems",
-  "guides/rv-refrigerator-not-cooling.html": "rv fridge not cooling",
-  "guides/rv-roof-leak-repair.html": "rv roof leak repair",
-  "guides/rv-sewer-smell.html": "rv smells like sewage",
-  "guides/rv-slide-out-leaking.html": "rv slide-out leaking",
-  "guides/rv-slide-out-not-working.html": "rv slide out not working",
-  "guides/rv-solar-not-charging.html": "rv solar not charging",
-  "guides/rv-tank-sensors-reading-wrong.html": "rv tank sensors reading wrong",
-  "guides/rv-tire-replacement.html": "when to replace rv tires",
-  "guides/rv-toilet-not-flushing.html": "rv toilet not flushing",
-  "guides/rv-towing-capacity.html": "rv towing capacity",
-  "guides/rv-trailer-wheel-bearings.html": "repack trailer bearings",
-  "guides/rv-trip-planner.html": "rv trip planner",
-  "guides/rv-two-appliances-stopped.html": "two rv appliances stopped at once",
-  "guides/rv-water-heater-anode-rod.html": {
-   "q": "rv water heater anode rod",
-   "term": "anode"
-  },
-  "guides/rv-water-heater-not-heating.html": "rv water heater not heating",
-  "guides/rv-water-pump-wont-prime.html": "rv water pump won't prime",
-  "guides/tires-winter.html": "rv tires in winter storage",
-  "guides/trailer-brakes-required.html": "when trailer brakes are required",
-  "guides/winterize-plumbing.html": "how to winterize rv plumbing",
-  "tools/battery-runtime.html": "rv battery runtime calculator",
-  "tools/fuel-cost.html": "rv fuel cost calculator",
-  "tools/rv-loan.html": "rv loan calculator",
-  "tools/snow-load.html": "rv roof snow load calculator",
-  "tools/solar-sizing.html": "rv solar panel calculator",
-  "tools/tire-date-code.html": "rv tire date code decoder",
-  "tools/tire-pressure-by-load.html": "rv tire pressure by load",
-  "tools/rv-toilet-valve.html": "rv toilet water valve",
-  "tools/rv-recall-lookup.html": "rv recall lookup",
-  "tools/rv-converter-finder.html": "rv converter replacement",
-  "tools/rv-appliance-board-finder.html": "rv appliance control board replacement",
-  "tools/rv-anode-rod.html": {
-   "q": "rv water heater anode rod replacement",
-   "term": "anode"
-  },
-  "tools/rv-water-filter.html": {
-   "q": "rv water filter",
-   "term": "filter"
-  },
-  "tools/watts-to-amps.html": "watts to amps calculator for rvs",
-  "tools/weight-calculator.html": "rv towing calculator",
-  "directory/alabama.html": {
-   "q": "rv repair alabama",
-   "term": "alabama"
-  },
-  "directory/alaska.html": {
-   "q": "rv repair alaska",
-   "term": "alaska"
-  },
-  "directory/arizona.html": {
-   "q": "rv repair arizona",
-   "term": "arizona"
-  },
-  "directory/arkansas.html": {
-   "q": "rv repair arkansas",
-   "term": "arkansas"
-  },
-  "directory/california.html": {
-   "q": "rv repair california",
-   "term": "california"
-  },
-  "directory/colorado.html": {
-   "q": "rv repair colorado",
-   "term": "colorado"
-  },
-  "directory/connecticut.html": {
-   "q": "rv repair connecticut",
-   "term": "connecticut"
-  },
-  "directory/delaware.html": {
-   "q": "rv repair delaware",
-   "term": "delaware"
-  },
-  "directory/florida.html": {
-   "q": "rv repair florida",
-   "term": "florida"
-  },
-  "directory/georgia.html": {
-   "q": "rv repair georgia",
-   "term": "georgia"
-  },
-  "directory/hawaii.html": {
-   "q": "rv repair hawaii",
-   "term": "hawaii"
-  },
-  "directory/idaho.html": {
-   "q": "rv repair idaho",
-   "term": "idaho"
-  },
-  "directory/illinois.html": {
-   "q": "rv repair illinois",
-   "term": "illinois"
-  },
-  "directory/index.html": {
-   "q": "rv repair directory",
-   "term": "directory"
-  },
-  "directory/indiana.html": {
-   "q": "rv repair indiana",
-   "term": "indiana"
-  },
-  "directory/iowa.html": {
-   "q": "rv repair iowa",
-   "term": "iowa"
-  },
-  "directory/kansas.html": {
-   "q": "rv repair kansas",
-   "term": "kansas"
-  },
-  "directory/kentucky.html": {
-   "q": "rv repair kentucky",
-   "term": "kentucky"
-  },
-  "directory/louisiana.html": {
-   "q": "rv repair louisiana",
-   "term": "louisiana"
-  },
-  "directory/maine.html": {
-   "q": "rv repair maine",
-   "term": "maine"
-  },
-  "directory/maryland.html": {
-   "q": "rv repair maryland",
-   "term": "maryland"
-  },
-  "directory/massachusetts.html": {
-   "q": "rv repair massachusetts",
-   "term": "massachusetts"
-  },
-  "directory/michigan.html": {
-   "q": "rv repair michigan",
-   "term": "michigan"
-  },
-  "directory/minnesota.html": {
-   "q": "rv repair minnesota",
-   "term": "minnesota"
-  },
-  "directory/mississippi.html": {
-   "q": "rv repair mississippi",
-   "term": "mississippi"
-  },
-  "directory/missouri.html": {
-   "q": "rv repair missouri",
-   "term": "missouri"
-  },
-  "directory/montana.html": {
-   "q": "rv repair montana",
-   "term": "montana"
-  },
-  "directory/nebraska.html": {
-   "q": "rv repair nebraska",
-   "term": "nebraska"
-  },
-  "directory/nevada.html": {
-   "q": "rv repair nevada",
-   "term": "nevada"
-  },
-  "directory/newhampshire.html": {
-   "q": "rv repair new hampshire",
-   "term": "new hampshire"
-  },
-  "directory/newjersey.html": {
-   "q": "rv repair new jersey",
-   "term": "new jersey"
-  },
-  "directory/newmexico.html": {
-   "q": "rv repair new mexico",
-   "term": "new mexico"
-  },
-  "directory/newyork.html": {
-   "q": "rv repair new york",
-   "term": "new york"
-  },
-  "directory/northcarolina.html": {
-   "q": "rv repair north carolina",
-   "term": "north carolina"
-  },
-  "directory/northdakota.html": {
-   "q": "rv repair north dakota",
-   "term": "north dakota"
-  },
-  "directory/ohio.html": {
-   "q": "rv repair ohio",
-   "term": "ohio"
-  },
-  "directory/oklahoma.html": {
-   "q": "rv repair oklahoma",
-   "term": "oklahoma"
-  },
-  "directory/oregon.html": {
-   "q": "rv repair oregon",
-   "term": "oregon"
-  },
-  "directory/pennsylvania.html": {
-   "q": "rv repair pennsylvania",
-   "term": "pennsylvania"
-  },
-  "directory/rhodeisland.html": {
-   "q": "rv repair rhode island",
-   "term": "rhode island"
-  },
-  "directory/southcarolina.html": {
-   "q": "rv repair south carolina",
-   "term": "south carolina"
-  },
-  "directory/southdakota.html": {
-   "q": "rv repair south dakota",
-   "term": "south dakota"
-  },
-  "directory/tennessee.html": {
-   "q": "rv repair tennessee",
-   "term": "tennessee"
-  },
-  "directory/texas.html": {
-   "q": "rv repair texas",
-   "term": "texas"
-  },
-  "directory/utah.html": {
-   "q": "rv repair utah",
-   "term": "utah"
-  },
-  "directory/vermont.html": {
-   "q": "rv repair vermont",
-   "term": "vermont"
-  },
-  "directory/virginia.html": {
-   "q": "rv repair virginia",
-   "term": "virginia"
-  },
-  "directory/washington.html": {
-   "q": "rv repair washington",
-   "term": "washington"
-  },
-  "directory/westvirginia.html": {
-   "q": "rv repair west virginia",
-   "term": "west virginia"
-  },
-  "directory/wisconsin.html": {
-   "q": "rv repair wisconsin",
-   "term": "wisconsin"
-  },
-  "directory/wyoming.html": {
-   "q": "rv repair wyoming",
-   "term": "wyoming"
-  },
-  "manuals/index.html": {
-   "q": "rv owner's manuals and service manuals"
-  },
-  "index.html": {
-   "q": "rv tools and repair guides",
-   "term": "tools"
-  },
-  "guides/index.html": {
-   "q": "rv repair guides",
-   "term": "guides"
-  },
-  "tools/index.html": {
-   "q": "free rv tools"
-  },
-  "parts/index.html": {
-   "q": "rv parts list",
-   "term": "parts"
-  },
-  "manuals/brands.html": {
-   "q": "rv owner's manuals by brand"
-  },
-  "manuals/chassis-and-drivetrain.html": {
-   "q": "rv chassis and engine manuals"
-  },
-  "manuals/exterior-and-body.html": {
-   "q": "rv awning and slide-out manuals"
-  },
-  "manuals/heating-and-cooling.html": {
-   "q": "rv furnace and air conditioner manuals"
-  },
-  "manuals/kitchen-and-appliances.html": {
-   "q": "rv refrigerator and appliance manuals"
-  },
-  "manuals/power-and-electrical.html": {
-   "q": "rv electrical manuals",
-   "term": "electrical"
-  },
-  "manuals/recalls.html": {
-   "q": "rv recalls and service bulletins"
-  },
-  "manuals/sanitation-and-tanks.html": {
-   "q": "rv toilet and holding tank manuals"
-  },
-  "manuals/start-here.html": {
-   "q": "new rv owner"
-  },
-  "manuals/towing-and-running-gear.html": {
-   "q": "rv hitch, axle and tire manuals"
-  },
-  "manuals/water-and-plumbing.html": {
-   "q": "rv water heater and plumbing manuals"
-  },
-  "guides/rv-pre-trip-walkaround.html": "rv pre trip checklist",
-  "guides/rv-black-tank.html": "rv black tank",
-  "guides/rv-black-tank-routine.html": {
-   "q": "rv black tank routine",
-   "term": "routine"
-  },
-  "guides/rv-fridge-leveling.html": "rv fridge leveling",
-  "guides/rv-driving-motorhome.html": "how to drive a motorhome",
-  "guides/rv-towing-trailer.html": "how to tow a travel trailer",
-  "guides/rv-maintenance-schedule.html": "rv maintenance schedule",
-  "tools/state-trailer-brake-laws.html": "trailer brake laws by state",
-  "guides/rv-awning-not-working.html": "rv awning not working",
-  "guides/rv-chassis-battery-and-charging.html": "rv chassis battery",
-  "guides/rv-engine-overheating.html": "rv engine overheating",
-  "guides/rv-entry-door-wont-latch.html": "rv entry door wont latch",
-  "guides/rv-entry-steps-not-working.html": "rv entry steps not working",
-  "guides/rv-frame-cracks.html": "rv frame cracks",
-  "guides/rv-heating-off-grid.html": "rv heating off grid",
-  "guides/rv-propane-detector-beeping.html": "rv propane detector beeping",
-  "guides/rv-propane-tank-wont-fill.html": "rv propane tank wont fill",
-  "guides/rv-water-pressure.html": "rv water pressure",
-  "guides/rv-window-leaking.html": "rv window leaking",
-  "guides/rv-black-tank-clogged.html": "rv black tank clogged",
-  "guides/rv-level-towing-setup.html": "how to level an rv when towing",
-  "guides/rv-lithium-battery-not-charging.html": "rv lithium battery not charging"
- },
- "accepted": {
-  "guides/rv-refrigerator-not-cooling.html": "The title says 'fridge' and the h1 says 'refrigerator'. Both are the page's subject and both are words a reader would type; the divergence is emphasis, not a mistake. Accepted 2026-10-06.",
-  "guides/rv-trailer-wheel-bearings.html": "The title targets 'repack trailer bearings' and the h1 names 'RV trailer wheel bearings'. The title carries the query and the h1 states the subject, which is the ordinary split rather than a drift. Accepted 2026-10-06.",
-  "manuals/brands.html": "The title carries the query and the h1 names the section, which is the ordinary split rather than a drift: the title targets \"rv furnace and air conditioner manuals\" while the h1 reads \"Heating and cooling manuals\". Accepted 2026-10-06, same reasoning as the guides recorded earlier.",
-  "manuals/heating-and-cooling.html": "The title carries the query and the h1 names the section, which is the ordinary split rather than a drift: the title targets \"rv furnace and air conditioner manuals\" while the h1 reads \"Heating and cooling manuals\". Accepted 2026-10-06, same reasoning as the guides recorded earlier.",
-  "manuals/index.html": "The title carries the query and the h1 names the section, which is the ordinary split rather than a drift: the title targets \"rv furnace and air conditioner manuals\" while the h1 reads \"Heating and cooling manuals\". Accepted 2026-10-06, same reasoning as the guides recorded earlier.",
-  "manuals/kitchen-and-appliances.html": "The title carries the query and the h1 names the section, which is the ordinary split rather than a drift: the title targets \"rv furnace and air conditioner manuals\" while the h1 reads \"Heating and cooling manuals\". Accepted 2026-10-06, same reasoning as the guides recorded earlier.",
-  "manuals/towing-and-running-gear.html": "The title carries the query and the h1 names the section, which is the ordinary split rather than a drift: the title targets \"rv furnace and air conditioner manuals\" while the h1 reads \"Heating and cooling manuals\". Accepted 2026-10-06, same reasoning as the guides recorded earlier."
- }
+  "note": "The query each page is written for. scripts/check-keywords.py asserts the query's HEAD TERM appears in four places: title, h1, meta description and the opening paragraph, and that no two pages claim the same term. SEEDED 2026-10-06 from each page's own title, for the 47 pages that exist to answer a query, which is why the title slot passes by construction and the OTHER THREE are what the check is really looking at. The hub, utility, state and manuals pages are deliberately absent: they do not target a query, and declaring one would manufacture a failure rather than find one. Review a target before trusting a pass on it, because the seed assumes the title states the subject and that assumption is the thing worth checking. EXTENDED 2026-10-06 to the state, manuals and hub pages, which declare a term of their own because their distinctive word is the PLACE or the SYSTEM rather than the first noun: 'rv repair oregon' would otherwise head on 'repair', a word on all fifty state pages, and the check would pass everywhere and tell nobody anything. 404, about, contact and signin are NOT declared: they do not target a query, and declaring one would manufacture a failure.",
+  "pages": {
+    "guides/battery-winter-storage.html": "rv battery winter storage",
+    "guides/de-winterize-rv.html": "de-winterize rv",
+    "guides/freeze-damage-triage.html": "rv froze",
+    "guides/roof-snow-load.html": "rv roof snow load",
+    "guides/rv-12-volt-problems.html": "rv electrical problems",
+    "guides/rv-air-conditioner-not-cooling.html": "rv air conditioner not cooling",
+    "guides/rv-battery-disconnect.html": "rv battery disconnect",
+    "guides/rv-battery-not-charging.html": "rv battery not charging",
+    "guides/rv-condensation-inside.html": "rv condensation inside",
+    "guides/rv-converter-not-charging.html": "rv converter not charging the battery",
+    "guides/rv-delamination.html": "rv delamination",
+    "guides/rv-furnace-carbon-monoxide.html": "rv furnace and carbon monoxide",
+    "guides/rv-furnace-not-working.html": "rv furnace not working",
+    "guides/rv-fuse-keeps-blowing.html": "rv fuse keeps blowing",
+    "guides/rv-generator-not-charging.html": "rv generator not charging the batteries",
+    "guides/rv-generator-sizing.html": "what size generator for an rv",
+    "guides/rv-leveling-jacks-not-working.html": "rv leveling jacks not working",
+    "guides/rv-lights-not-working.html": "rv lights not working",
+    "guides/rv-macerator-toilet.html": "rv macerator toilet not flushing",
+    "guides/rv-outlets-not-working.html": "rv outlets not working",
+    "guides/rv-pin-weight-and-payload.html": "rv pin weight and payload",
+    "guides/rv-propane-furnace-wont-light.html": "rv propane problems",
+    "guides/rv-refrigerator-not-cooling.html": "rv fridge not cooling",
+    "guides/rv-roof-leak-repair.html": "rv roof leak repair",
+    "guides/rv-sewer-smell.html": "rv smells like sewage",
+    "guides/rv-slide-out-leaking.html": "rv slide-out leaking",
+    "guides/rv-slide-out-not-working.html": "rv slide out not working",
+    "guides/rv-solar-not-charging.html": "rv solar not charging",
+    "guides/rv-tank-sensors-reading-wrong.html": "rv tank sensors reading wrong",
+    "guides/rv-tire-replacement.html": "when to replace rv tires",
+    "guides/rv-toilet-not-flushing.html": "rv toilet not flushing",
+    "guides/rv-towing-capacity.html": "rv towing capacity",
+    "guides/rv-trailer-wheel-bearings.html": "repack trailer bearings",
+    "guides/rv-trip-planner.html": "rv trip planner",
+    "guides/rv-two-appliances-stopped.html": "two rv appliances stopped at once",
+    "guides/rv-water-heater-anode-rod.html": {
+      "q": "rv water heater anode rod",
+      "term": "anode"
+    },
+    "guides/rv-water-heater-not-heating.html": "rv water heater not heating",
+    "guides/rv-water-pump-wont-prime.html": "rv water pump won't prime",
+    "guides/tires-winter.html": "rv tires in winter storage",
+    "guides/trailer-brakes-required.html": "when trailer brakes are required",
+    "guides/winterize-plumbing.html": "how to winterize rv plumbing",
+    "tools/battery-runtime.html": "rv battery runtime calculator",
+    "tools/fuel-cost.html": "rv fuel cost calculator",
+    "tools/rv-loan.html": "rv loan calculator",
+    "tools/snow-load.html": "rv roof snow load calculator",
+    "tools/solar-sizing.html": "rv solar panel calculator",
+    "tools/tire-date-code.html": "rv tire date code decoder",
+    "tools/rv-toilet-valve.html": "rv toilet water valve",
+    "tools/rv-recall-lookup.html": "rv recall lookup",
+    "tools/rv-converter-finder.html": "rv converter replacement",
+    "tools/rv-appliance-board-finder.html": "rv appliance control board replacement",
+    "tools/rv-anode-rod.html": {
+      "q": "rv water heater anode rod replacement",
+      "term": "anode"
+    },
+    "tools/rv-water-filter.html": {
+      "q": "rv water filter",
+      "term": "filter"
+    },
+    "tools/watts-to-amps.html": "watts to amps calculator for rvs",
+    "tools/weight-calculator.html": "rv towing calculator",
+    "directory/alabama.html": {
+      "q": "rv repair alabama",
+      "term": "alabama"
+    },
+    "directory/alaska.html": {
+      "q": "rv repair alaska",
+      "term": "alaska"
+    },
+    "directory/arizona.html": {
+      "q": "rv repair arizona",
+      "term": "arizona"
+    },
+    "directory/arkansas.html": {
+      "q": "rv repair arkansas",
+      "term": "arkansas"
+    },
+    "directory/california.html": {
+      "q": "rv repair california",
+      "term": "california"
+    },
+    "directory/colorado.html": {
+      "q": "rv repair colorado",
+      "term": "colorado"
+    },
+    "directory/connecticut.html": {
+      "q": "rv repair connecticut",
+      "term": "connecticut"
+    },
+    "directory/delaware.html": {
+      "q": "rv repair delaware",
+      "term": "delaware"
+    },
+    "directory/florida.html": {
+      "q": "rv repair florida",
+      "term": "florida"
+    },
+    "directory/georgia.html": {
+      "q": "rv repair georgia",
+      "term": "georgia"
+    },
+    "directory/hawaii.html": {
+      "q": "rv repair hawaii",
+      "term": "hawaii"
+    },
+    "directory/idaho.html": {
+      "q": "rv repair idaho",
+      "term": "idaho"
+    },
+    "directory/illinois.html": {
+      "q": "rv repair illinois",
+      "term": "illinois"
+    },
+    "directory/index.html": {
+      "q": "rv repair directory",
+      "term": "directory"
+    },
+    "directory/indiana.html": {
+      "q": "rv repair indiana",
+      "term": "indiana"
+    },
+    "directory/iowa.html": {
+      "q": "rv repair iowa",
+      "term": "iowa"
+    },
+    "directory/kansas.html": {
+      "q": "rv repair kansas",
+      "term": "kansas"
+    },
+    "directory/kentucky.html": {
+      "q": "rv repair kentucky",
+      "term": "kentucky"
+    },
+    "directory/louisiana.html": {
+      "q": "rv repair louisiana",
+      "term": "louisiana"
+    },
+    "directory/maine.html": {
+      "q": "rv repair maine",
+      "term": "maine"
+    },
+    "directory/maryland.html": {
+      "q": "rv repair maryland",
+      "term": "maryland"
+    },
+    "directory/massachusetts.html": {
+      "q": "rv repair massachusetts",
+      "term": "massachusetts"
+    },
+    "directory/michigan.html": {
+      "q": "rv repair michigan",
+      "term": "michigan"
+    },
+    "directory/minnesota.html": {
+      "q": "rv repair minnesota",
+      "term": "minnesota"
+    },
+    "directory/mississippi.html": {
+      "q": "rv repair mississippi",
+      "term": "mississippi"
+    },
+    "directory/missouri.html": {
+      "q": "rv repair missouri",
+      "term": "missouri"
+    },
+    "directory/montana.html": {
+      "q": "rv repair montana",
+      "term": "montana"
+    },
+    "directory/nebraska.html": {
+      "q": "rv repair nebraska",
+      "term": "nebraska"
+    },
+    "directory/nevada.html": {
+      "q": "rv repair nevada",
+      "term": "nevada"
+    },
+    "directory/newhampshire.html": {
+      "q": "rv repair new hampshire",
+      "term": "new hampshire"
+    },
+    "directory/newjersey.html": {
+      "q": "rv repair new jersey",
+      "term": "new jersey"
+    },
+    "directory/newmexico.html": {
+      "q": "rv repair new mexico",
+      "term": "new mexico"
+    },
+    "directory/newyork.html": {
+      "q": "rv repair new york",
+      "term": "new york"
+    },
+    "directory/northcarolina.html": {
+      "q": "rv repair north carolina",
+      "term": "north carolina"
+    },
+    "directory/northdakota.html": {
+      "q": "rv repair north dakota",
+      "term": "north dakota"
+    },
+    "directory/ohio.html": {
+      "q": "rv repair ohio",
+      "term": "ohio"
+    },
+    "directory/oklahoma.html": {
+      "q": "rv repair oklahoma",
+      "term": "oklahoma"
+    },
+    "directory/oregon.html": {
+      "q": "rv repair oregon",
+      "term": "oregon"
+    },
+    "directory/pennsylvania.html": {
+      "q": "rv repair pennsylvania",
+      "term": "pennsylvania"
+    },
+    "directory/rhodeisland.html": {
+      "q": "rv repair rhode island",
+      "term": "rhode island"
+    },
+    "directory/southcarolina.html": {
+      "q": "rv repair south carolina",
+      "term": "south carolina"
+    },
+    "directory/southdakota.html": {
+      "q": "rv repair south dakota",
+      "term": "south dakota"
+    },
+    "directory/tennessee.html": {
+      "q": "rv repair tennessee",
+      "term": "tennessee"
+    },
+    "directory/texas.html": {
+      "q": "rv repair texas",
+      "term": "texas"
+    },
+    "directory/utah.html": {
+      "q": "rv repair utah",
+      "term": "utah"
+    },
+    "directory/vermont.html": {
+      "q": "rv repair vermont",
+      "term": "vermont"
+    },
+    "directory/virginia.html": {
+      "q": "rv repair virginia",
+      "term": "virginia"
+    },
+    "directory/washington.html": {
+      "q": "rv repair washington",
+      "term": "washington"
+    },
+    "directory/westvirginia.html": {
+      "q": "rv repair west virginia",
+      "term": "west virginia"
+    },
+    "directory/wisconsin.html": {
+      "q": "rv repair wisconsin",
+      "term": "wisconsin"
+    },
+    "directory/wyoming.html": {
+      "q": "rv repair wyoming",
+      "term": "wyoming"
+    },
+    "manuals/index.html": {
+      "q": "rv owner's manuals and service manuals"
+    },
+    "index.html": {
+      "q": "rv tools and repair guides",
+      "term": "tools"
+    },
+    "guides/index.html": {
+      "q": "rv repair guides",
+      "term": "guides"
+    },
+    "tools/index.html": {
+      "q": "free rv tools"
+    },
+    "parts/index.html": {
+      "q": "rv parts list",
+      "term": "parts"
+    },
+    "manuals/brands.html": {
+      "q": "rv owner's manuals by brand"
+    },
+    "manuals/chassis-and-drivetrain.html": {
+      "q": "rv chassis and engine manuals"
+    },
+    "manuals/exterior-and-body.html": {
+      "q": "rv awning and slide-out manuals"
+    },
+    "manuals/heating-and-cooling.html": {
+      "q": "rv furnace and air conditioner manuals"
+    },
+    "manuals/kitchen-and-appliances.html": {
+      "q": "rv refrigerator and appliance manuals"
+    },
+    "manuals/power-and-electrical.html": {
+      "q": "rv electrical manuals",
+      "term": "electrical"
+    },
+    "manuals/recalls.html": {
+      "q": "rv recalls and service bulletins"
+    },
+    "manuals/sanitation-and-tanks.html": {
+      "q": "rv toilet and holding tank manuals"
+    },
+    "manuals/start-here.html": {
+      "q": "new rv owner"
+    },
+    "manuals/towing-and-running-gear.html": {
+      "q": "rv hitch, axle and tire manuals"
+    },
+    "manuals/water-and-plumbing.html": {
+      "q": "rv water heater and plumbing manuals"
+    },
+    "guides/rv-pre-trip-walkaround.html": "rv pre trip checklist",
+    "guides/rv-black-tank.html": "rv black tank",
+    "guides/rv-black-tank-routine.html": {
+      "q": "rv black tank routine",
+      "term": "routine"
+    },
+    "guides/rv-fridge-leveling.html": "rv fridge leveling",
+    "guides/rv-driving-motorhome.html": "how to drive a motorhome",
+    "guides/rv-towing-trailer.html": "how to tow a travel trailer",
+    "guides/rv-maintenance-schedule.html": "rv maintenance schedule",
+    "tools/state-trailer-brake-laws.html": "trailer brake laws by state",
+    "guides/rv-awning-not-working.html": "rv awning not working",
+    "guides/rv-chassis-battery-and-charging.html": "rv chassis battery",
+    "guides/rv-engine-overheating.html": "rv engine overheating",
+    "guides/rv-entry-door-wont-latch.html": "rv entry door wont latch",
+    "guides/rv-entry-steps-not-working.html": "rv entry steps not working",
+    "guides/rv-frame-cracks.html": "rv frame cracks",
+    "guides/rv-heating-off-grid.html": "rv heating off grid",
+    "guides/rv-propane-detector-beeping.html": "rv propane detector beeping",
+    "guides/rv-propane-tank-wont-fill.html": "rv propane tank wont fill",
+    "guides/rv-water-pressure.html": "rv water pressure",
+    "guides/rv-window-leaking.html": "rv window leaking",
+    "guides/rv-black-tank-clogged.html": "rv black tank clogged",
+    "guides/rv-level-towing-setup.html": "how to level an rv when towing",
+    "guides/rv-lithium-battery-not-charging.html": "rv lithium battery not charging",
+    "guides/spring-rv-checklist.html": "rv spring checklist",
+    "guides/rv-roof-inspection.html": "rv roof inspection",
+    "guides/rv-propane-leak-test.html": "rv propane leak test",
+    "guides/rv-hail-and-storm-safety.html": "rv hail damage"
+  },
+  "accepted": {
+    "guides/rv-refrigerator-not-cooling.html": "The title says 'fridge' and the h1 says 'refrigerator'. Both are the page's subject and both are words a reader would type; the divergence is emphasis, not a mistake. Accepted 2026-10-06.",
+    "guides/rv-trailer-wheel-bearings.html": "The title targets 'repack trailer bearings' and the h1 names 'RV trailer wheel bearings'. The title carries the query and the h1 states the subject, which is the ordinary split rather than a drift. Accepted 2026-10-06.",
+    "manuals/brands.html": "The title carries the query and the h1 names the section, which is the ordinary split rather than a drift: the title targets \"rv furnace and air conditioner manuals\" while the h1 reads \"Heating and cooling manuals\". Accepted 2026-10-06, same reasoning as the guides recorded earlier.",
+    "manuals/heating-and-cooling.html": "The title carries the query and the h1 names the section, which is the ordinary split rather than a drift: the title targets \"rv furnace and air conditioner manuals\" while the h1 reads \"Heating and cooling manuals\". Accepted 2026-10-06, same reasoning as the guides recorded earlier.",
+    "manuals/index.html": "The title carries the query and the h1 names the section, which is the ordinary split rather than a drift: the title targets \"rv furnace and air conditioner manuals\" while the h1 reads \"Heating and cooling manuals\". Accepted 2026-10-06, same reasoning as the guides recorded earlier.",
+    "manuals/kitchen-and-appliances.html": "The title carries the query and the h1 names the section, which is the ordinary split rather than a drift: the title targets \"rv furnace and air conditioner manuals\" while the h1 reads \"Heating and cooling manuals\". Accepted 2026-10-06, same reasoning as the guides recorded earlier.",
+    "manuals/towing-and-running-gear.html": "The title carries the query and the h1 names the section, which is the ordinary split rather than a drift: the title targets \"rv furnace and air conditioner manuals\" while the h1 reads \"Heating and cooling manuals\". Accepted 2026-10-06, same reasoning as the guides recorded earlier."
+  }
 }

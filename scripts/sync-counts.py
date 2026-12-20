@@ -120,7 +120,7 @@ def sync_itemlist():
     page = ROOT / "guides" / "index.html"
     html = page.read_text(encoding="utf-8")
     groups = C.guides()
-    order = [slug for g in ("winter", "fix") for slug in groups[g]]
+    order = [slug for g in ("spring", "winter", "fix") for slug in groups[g]]
 
     items = []
     for i, slug in enumerate(order, 1):
@@ -243,23 +243,6 @@ def sync_home_counters():
     page.write_text(html, encoding="utf-8")
 
 
-def sync_guide_groups():
-    """Each closed group on the guides hub shows how many guides it holds (2026-12-18), the same
-    count the parts hub shows per system. The number is the cards inside that <details>, counted
-    here rather than typed, so a guide added with new-guide.py moves it on the next build."""
-    page = ROOT / "guides" / "index.html"
-    html = page.read_text(encoding="utf-8")
-    grp = re.compile(r'(<details class="parts-sys guide-sys" id="[^"]+">.*?'
-                     r'<span class="parts-n">)(\d+)(</span>.*?</details>)', re.S)
-    def fix(m):
-        n = m.group(3).count('class="card guide-card"')
-        return m.group(1) + str(n) + m.group(3)
-    new = grp.sub(fix, html)
-    if new != html:
-        page.write_text(new, encoding="utf-8")
-
-
 sync_claims()
 sync_itemlist()
 sync_home_counters()
-sync_guide_groups()

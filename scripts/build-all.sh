@@ -34,9 +34,6 @@ step() { printf '\n=== %s\n' "$1"; }
 step "build-listings.py: the directory pages and their derived blocks"
 python3 scripts/build-listings.py
 
-step "build-dir-points.py: every business as one dot on the directory map"
-python3 scripts/build-dir-points.py
-
 step "sync-state-bands.py: the state photograph bands"
 python3 scripts/sync-state-bands.py
 
@@ -48,6 +45,9 @@ python3 scripts/build-manuals-pages.py
 
 step "build-shell.mjs: nav, footer and breadcrumbs into every page"
 node scripts/build-shell.mjs
+
+step "build-guide-next.py: end-of-content link blocks after the Related guides card"
+python3 scripts/build-guide-next.py
 
 step "sync-counts.py: the counts stated in site copy"
 python3 scripts/sync-counts.py
