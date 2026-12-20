@@ -263,7 +263,7 @@
     return '<div class="panel panel-24">\n' +
       '      <h2 class="form-legend">' + esc(ff.label) + '</h2>\n' +
       '      <p>Measured: ' + esc(ff.dims) + '. End cap: ' + esc(ff.end_cap) + '.</p>\n' +
-      '      <p>Cartridges the record lists in this format: ' + esc((ff.examples || []).join(', ')) + '.</p>\n' +
+      '      <p>Cartridges in this format: ' + esc((ff.examples || []).join(', ')) + '.</p>\n' +
       (cross ? '      <p>' + esc(cross.rule) + '</p>\n' : '') +
       '      ' + sourceLine(ff.source) + '\n' +
       '     </div>';
@@ -274,7 +274,7 @@
     var known = (d.form_factors || []).map(function (f) { return esc(f.label); }).join('; ');
     return '<div class="panel panel-24">\n' +
       '      <h2 class="form-legend">No maker format at ' + esc(dia) + ' inch by ' + esc(len) + ' inch</h2>\n' +
-      '      <p>The record holds no format at that size, which is itself the answer: a cartridge is bought by its measured size and the makers publish a fixed set of them. The formats in the record are ' + known + '.</p>\n' +
+      '      <p>This tool has no format at that size, which is itself the answer: a cartridge is bought by its measured size and the makers publish a fixed set of them. The formats it covers are ' + known + '.</p>\n' +
       '      <p>Measure again with the cartridge out of the housing. The diameter is across the body and the length is end to end, and a nominal 10 inch cartridge is usually about 9 7/8 inches long rather than 10.</p>\n' +
       '      ' + sourceLine('xzh-size') + '\n' +
       '     </div>';

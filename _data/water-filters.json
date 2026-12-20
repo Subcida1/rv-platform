@@ -58,7 +58,7 @@
     },
     "liquatec-cb": {
       "title": "Liquatec, CB series carbon block cartridges",
-      "url": "http://www.ntsupply.com/files/products/CBSeries.pdf",
+      "url": "https://www.ntsupply.com/files/products/CBSeries.pdf",
       "class": "MAKER-DOC-3P-HOST"
     },
     "atlas-bigblue": {
@@ -75,6 +75,11 @@
       "title": "Clearsource RV, maker site and its FAQ and product pages",
       "url": "https://clearsourcerv.com",
       "class": "MAKER"
+    },
+    "epa-lead-filters": {
+      "title": "EPA, how to identify filters certified to reduce lead in drinking water",
+      "url": "https://epa.gov/system/files/documents/2024-06/how-to-id-filters-certified-to-reduce-lead-in-drinking-water-epa_june-2024.pdf",
+      "class": "REGULATOR"
     },
     "camco-packaging": {
       "title": "Camco, TastePURE water filter instructions and packaging",
@@ -371,7 +376,7 @@
     {
       "id": "bigblue-10",
       "label": "10 inch by 4.5 inch, the Big Blue format",
-      "dims": "4.5 inches by 9 7/8 inches, or 9.84 by 4.50 inches depending on the cartridge",
+      "dims": "4.5 inches by 9 7/8 inches, or 4.50 by 9.84 inches depending on the cartridge",
       "end_cap": "double open end (DOE)",
       "examples": [
         "FA 10 BIG SX",
@@ -386,8 +391,7 @@
       "dims": "2.5 inches by 4 7/8 inches",
       "end_cap": "double open end (DOE)",
       "examples": [
-        "HDGP-SED-2505-05",
-        "Pentek Slim Line #5"
+        "HDGP-SED-2505-05"
       ],
       "source": "hydroguard-sed"
     },
@@ -444,7 +448,7 @@
       "id": "cross-thread",
       "symptom": "the filter leaks at the inlet as soon as the water is turned on",
       "cause": "3/4 inch NPT was forced onto a 3/4 inch garden hose thread fitting; the outside diameters are close enough to engage part way and the threads cross",
-      "fix": "match the thread: garden hose thread seals on a washer, NPT needs an adapter and thread sealant, and the two never screw together",
+      "fix": "match the thread: garden hose thread seals on a washer, NPT needs an adapter and thread sealant, so never force one onto the other",
       "source": "apex-ght"
     },
     {
@@ -457,7 +461,7 @@
     {
       "id": "too-long",
       "symptom": "a 20 inch cartridge bought for a 10 inch housing",
-      "cause": "the nominal length is the housing size, not a cartridge that will fit any bowl",
+      "cause": "the nominal length names the housing a cartridge fits",
       "fix": "a 20 inch cartridge never goes in a 10 inch housing",
       "source": "xzh-size"
     },
