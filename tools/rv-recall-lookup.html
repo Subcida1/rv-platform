@@ -26,7 +26,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Recall Lookup by VIN or Model">
 <meta name="twitter:description" content="Check RV recalls by VIN, or by year, make and model. Reads the federal recall and complaint records and explains why a motorhome's VIN is the chassis.">
-<script type="application/ld+json">{"dateModified":"2026-12-18","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Recall Lookup", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/rv-recall-lookup", "description": "Check RV recalls by VIN or by year, make and model, from the federal recall and complaint records.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
+<script type="application/ld+json">{"dateModified":"2026-12-19","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Recall Lookup", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/rv-recall-lookup", "description": "Check RV recalls by VIN or by year, make and model, from the federal recall and complaint records.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -100,6 +100,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     <p>That reading is ours and not the agency's. NHTSA publishes the component and a consequence sentence and no hazard type, so the tags are derived from that text, which means they are a sorting aid rather than a verdict. The campaign's own words are always shown underneath the tag.</p>
     <p>A VIN result is also a link. Once a VIN lookup has run, the address carries your VIN, so you can send somebody the exact list you are looking at, and a link you are sent runs the lookup by itself.</p>
 
+    <h2>If a recall applies to your RV</h2>
+    <p>NHTSA says to contact your local dealership, which fixes the recalled part for free, and to follow any interim safety guidance the manufacturer gives until the repair is done. Registered owners are notified by first class mail within 60 days of the manufacturer telling NHTSA about the recall, so a result here can arrive before the letter does.</p>
+
     <h2>Where a campaign number leads</h2>
     <p>Every recall has a campaign number, and it is the thread that runs through everything else: the federal report, the maker's notice, and the repair instruction the dealer works from. The number NHTSA publishes looks like <b>21V685000</b>, and the first six characters identify the campaign: the year, the letter V for a vehicle campaign, and the sequence number.</p>
     <p>The deepest federal document is the Part 573 report, which the manufacturer files within five working days of deciding a defect exists. It carries the defect description, the chronology, the production dates, the VIN range and the remedy. It is a PDF, it is public, and the campaign number is how you find it.</p>
@@ -120,7 +123,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
      <h3>Sources</h3>
      <ul>
       <li><a href="https://api.nhtsa.gov/" target="_blank" rel="noopener">NHTSA, the recalls API and its use policy</a>: the endpoint this tool asks, and the rule that the API is not to be used for bulk VIN lookups, which is why it checks one unit per request</li>
-      <li><a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA, Check for Recalls</a>: the federal lookup itself, where a campaign number finds the full report</li>
+      <li><a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA, Check for Recalls</a>: the federal lookup itself, where a campaign number finds the full report, and the free dealer repair, the interim safety guidance and the 60-day first class mail notice</li>
       <li><a href="https://vpic.nhtsa.dot.gov/decoder/" target="_blank" rel="noopener">NHTSA, vPIC VIN decoder</a>: the service that decodes the VIN, and the source of the body class that tells a cutaway chassis from a complete vehicle</li>
       <li><a href="https://vpic.nhtsa.dot.gov/downloads/" target="_blank" rel="noopener">NHTSA, vPIC standalone databases</a>: the monthly full catalogue, which is where the make and model lists come from</li>
       <li><a href="https://vinrcl.safercar.gov/vin/faq.jsp" target="_blank" rel="noopener">NHTSA, the SaferCar VIN lookup and its questions</a>: the VIN-specific surface, and what it says about a VIN that returns nothing</li>
@@ -134,7 +137,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
      </ul>
     </div>
 
-    <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 18, 2026.</p>
+    <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 19, 2026.</p>
 
    </div>
   </div>
