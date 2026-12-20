@@ -1209,20 +1209,20 @@
     "sources": []
   },
   "tools/battery-runtime.html": {
-    "hash": "ef2d09e9edb7d585",
+    "hash": "dd92aa345fac728d",
     "status": "verified",
-    "verified_by": "Claude Duet (Opus 5.5), independent re-verify of PR 33 in a fresh context on Ty's standing approval of 2026-12-18; every new or changed result line checked against the opened sources and sample inputs run; change is display only (thousands separators), the routine hours box stays a plain number, 88 percent inverter figure unchanged",
-    "verified_at": "2026-12-18",
+    "verified_by": "Claude Opus 5.5 fresh-context review of the Dec 19 fixes batch; change is one hint sentence (each battery's label, no ONE battery), no new claim",
+    "verified_at": "2026-12-20",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/fuel-cost.html": {
-    "hash": "8d968ca85e2fce0a",
+    "hash": "3fbe6c0107abdc72",
     "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "verified_by": "Claude Opus 5.5 fresh-context review, 2026-12-19",
+    "verified_at": "2026-12-20",
     "sources": [],
     "spec": "_specs/fuel-cost.md",
     "spec_waived": false,
