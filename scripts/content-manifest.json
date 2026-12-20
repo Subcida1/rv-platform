@@ -1396,20 +1396,20 @@
     "invalidated_at": "2026-12-17"
   },
   "tools/rv-loan.html": {
-    "hash": "0dc6c10ccf6c1703",
+    "hash": "6480a3d909254da9",
     "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "verified_by": "Claude Opus 5.5 fresh-context review of the Dec 19 week 2 batch; claims checked against CPSC 518 and nhtsa.gov/recalls, loan line checked against the page's own lender table",
+    "verified_at": "2026-12-20",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "8b638fc9b0bc43f9",
+    "hash": "0d67d3f56c4d0d0f",
     "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "verified_by": "Claude Opus 5.5 fresh-context review of the Dec 19 week 2 batch; claims checked against CPSC 518 and nhtsa.gov/recalls, loan line checked against the page's own lender table",
+    "verified_at": "2026-12-20",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1533,14 +1533,11 @@
     "invalidated_at": "2026-12-17"
   },
   "tools/solar-sizing.html": {
-    "hash": "e31a1e614ca25321",
+    "hash": "39f566c9bb21ace7",
     "status": "verified",
-    "verified_by": "Claude Duet (Opus 5.5), independent fresh-context verify of PR 46 on T's standing approval of 2026-12-18; the only change to the page's visible text is the appliance list, its total line and the empty-answer line, which the page's own unchanged script already drew on load and now ship in the HTML; assets/js/solarsizing.js is untouched by the PR, every added string was found verbatim in it, and the script's first draw was rendered and compared with the shipped markup; no wording or figure changed",
-    "verified_at": "2026-12-19",
-    "sources": [
-      "renogy-fuses-and-wire-gauge",
-      "victron-bluesolar-mppt-safety"
-    ],
+    "verified_by": "Claude Opus 5.5 fresh-context review of the Dec 19 week 2 batch; claims checked against CPSC 518 and nhtsa.gov/recalls, loan line checked against the page's own lender table",
+    "verified_at": "2026-12-20",
+    "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
