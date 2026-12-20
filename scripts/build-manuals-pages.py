@@ -1148,6 +1148,7 @@ def system_page(slug, title, desc, rows):
     # THE DIRECTORY LINE (Neo manuals 14th #4, carryover). The card carried guides, tools and
     # parts and nothing pointing at the directory, so a reader whose job needs a technician had
     # no route to one from the page that catalogs their manuals.
+    links.append('<li>Check open recalls and service bulletins for this system in the <a href="/manuals/recalls.html">recalls list</a>.</li>')
     links.append('<li>The <a href="/directory/">directory</a> lists mobile technicians and '
                  'service centers by state, for the jobs that need one.</li>')
     related = ("""

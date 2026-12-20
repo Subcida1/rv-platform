@@ -839,20 +839,20 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-refrigerator-not-cooling.html": {
-    "hash": "646d4bda316360aa",
+    "hash": "ed15e7bf511ed993",
     "status": "verified",
-    "verified_by": "Claude Duet (Opus 5.5), independent re-verify in a fresh context on Ty's standing approval of 2026-12-18; whole page read, the part 2 batch 3 edits (FoodSafety.gov targets, defrost thickness, CO line, leveling link) checked against the opened sources",
-    "verified_at": "2026-12-18",
+    "verified_by": "Opus review of PR 51, 2026-12-20: whole page read; sources: cbbt.com/regulations (LP-gas valves closed while crossing), Dometic RM1350 manual (no gas on ferries, via search summary), WSDOT ferries bring-aboard page",
+    "verified_at": "2026-12-20",
     "sources": [],
     "spec": "_specs/rv-refrigerator-not-cooling.md",
     "spec_waived": false,
     "claims": "766d76473220c008"
   },
   "guides/rv-roof-leak-repair.html": {
-    "hash": "a8633bbc6832327e",
+    "hash": "2baf55fb267b2242",
     "status": "verified",
-    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
-    "verified_at": "2026-12-18",
+    "verified_by": "Opus review of PR 51, 2026-12-20: whole page read; sources: pedestal breaker before unplugging (RV Travel and RVelectricity, secondary, via search summary), page's own Dicor and Jayco sources unchanged",
+    "verified_at": "2026-12-20",
     "sources": [],
     "spec": "_specs/rv-roof-leak-repair.md",
     "spec_waived": false,
