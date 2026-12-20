@@ -424,10 +424,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "8fe7ba1667ee4f7a",
+    "hash": "a1419a34a01f1ace",
     "status": "verified",
-    "verified_by": "Independent fresh-context review of 3a546cc9c and c8b4962d8: the six guide groups collapse in the parts index markup; all 63 guides listed once (Adding Solar added to Electrical and charging); counts, links, ids and the open-by-link script checked, Back to top no longer reopens a group; card titles and blurbs otherwise unchanged.",
-    "verified_at": "2026-12-18",
+    "verified_by": "Independent fresh-context subagent review of the new Spring startup group on the guides hub and the matching homepage block: 5 cards resolve, titles match h1, counts 68 and 85 match, markup balanced, nothing else removed. Review found five missing sprite icons, fixed by rebuilding sprite.svg (2aac15a7d); re-check passed with 0 missing icons and all cache-busters equal to the sprite hash. Hub has no spec, same recorded waiver as the Dec 18 verification",
+    "verified_at": "2026-12-20",
     "sources": [],
     "spec": null,
     "spec_waived": true,
