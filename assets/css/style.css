@@ -5327,7 +5327,10 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 }
 .sys-grid.parts-grid .sys-card:has(.shelf-photo){
   position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto 1fr;
-  column-gap:var(--space-2);align-items:stretch}
+  column-gap:var(--space-2);align-items:stretch;border-radius:var(--radius)}
+@media (min-width: 721px){
+  .sys-grid.parts-grid .sys-card:has(.shelf-photo){padding:22px}
+}
 .sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-head{display:contents}
 .sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-head .shelf-photo{
   grid-column:1 / -1;grid-row:1;position:static;width:100%;height:auto;aspect-ratio:4/3;
@@ -5337,7 +5340,11 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-head .sys-ic{
   grid-column:2;grid-row:2;justify-self:end;align-self:start;display:block}
 .sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-head .sys-ic .ic{
-  display:block;width:44px;height:44px;padding:0;border:0;border-radius:0;background:none;box-sizing:border-box}
+  display:block;box-sizing:border-box;width:52px;height:52px;padding:var(--space-3);
+  border:1px solid var(--border-2);border-radius:50%;background:var(--tint-bg);
+  color:var(--brand-deep);transition:border-color .18s ease}
+/* The same tinted circle as the tool and guide tiles: the hover ring matches too. */
+.sys-grid.parts-grid .sys-card:has(.shelf-photo):hover .sys-head .sys-ic .ic{border-color:var(--b1)}
 @media (min-width: 721px){
   /* the count pill sat under the photograph on desktop, so it stays out of sight and
      stays readable to a screen reader, as before */
@@ -5346,6 +5353,10 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 }
 @media (max-width: 720px){
   .sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-ic{margin-right:var(--space-4)}  /* the phone title is inset 16px */
+}
+/* Phones get the 40px circle the guide tiles use at this width. */
+@media (max-width: 640px){
+  .sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-head .sys-ic .ic{width:40px;height:40px;padding:var(--space-2)}
 }
 
 
