@@ -397,6 +397,13 @@
     "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
     "invalidated_at": "2026-12-09"
   },
+  "guides/de-winterize-rv.html": {
+    "hash": "3856494dcedb6d26",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
+  },
   "guides/food-storage.html": {
     "hash": "1c51cb9e2bb51fd8",
     "status": "unverified",
@@ -693,8 +700,15 @@
     "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
     "invalidated_at": "2026-12-09"
   },
+  "guides/rv-hail-and-storm-safety.html": {
+    "hash": "0a83a5456a658f33",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
+  },
   "guides/rv-heating-off-grid.html": {
-    "hash": "b9421117515fc660",
+    "hash": "7edb3e4c37f6b759",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -769,7 +783,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-outlets-not-working.html": {
-    "hash": "943541aa1801e32f",
+    "hash": "1b083cb0cb26dd2f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -826,6 +840,13 @@
     "spec_waived": true,
     "claims": "7633b08b24580839"
   },
+  "guides/rv-propane-leak-test.html": {
+    "hash": "d1d50983bedcb7ab",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
+  },
   "guides/rv-propane-tank-wont-fill.html": {
     "hash": "9d725c3697f8453d",
     "status": "unverified",
@@ -847,6 +868,13 @@
     "spec": "_specs/rv-refrigerator-not-cooling.md",
     "spec_waived": false,
     "claims": "766d76473220c008"
+  },
+  "guides/rv-roof-inspection.html": {
+    "hash": "d998e40ad744f12d",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
   },
   "guides/rv-roof-leak-repair.html": {
     "hash": "2baf55fb267b2242",
@@ -893,7 +921,7 @@
     "claims": "8557baaf9b567d43"
   },
   "guides/rv-solar-basics.html": {
-    "hash": "80ea00858ec495d4",
+    "hash": "ed9fa266c1a8890d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1062,8 +1090,15 @@
     "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
     "invalidated_at": "2026-12-09"
   },
+  "guides/spring-rv-checklist.html": {
+    "hash": "d1afcb8720d7bba9",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
+  },
   "guides/tires-winter.html": {
-    "hash": "d75bbbd4337c7765",
+    "hash": "77381bd7afe3bd1f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1099,7 +1134,7 @@
     "invalidated_at": "2026-12-09"
   },
   "index.html": {
-    "hash": "240f03c52d4e1d84",
+    "hash": "efc1c3e60a8ad23d",
     "status": "unverified",
     "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). Four findings. APPLIED: (1) the winter section said 'Five guides, one checklist each: plumbing, batteries, tires, roof and furnace' while the five cards under it are Winterize Your Plumbing, Battery Care in Cold, Tires Through Winter, Roof Under Snow Load and RV Froze -- there is no furnace guide in the winter set, so the sentence contradicted the grid on the same screen; it now ends 'roof and a frozen coach'; (2) 'The window seal and the bottom trim, per the makers' handed the guide's basis to an unnamed party, the class the site cuts -- the clause is dropped. REFUTED: 'The maker documents behind every part, linked at the source' is already recorded in _todo/W19-CALIBRATION-SET.md as one of five trust-claim sentences awaiting Ty's ruling, so it is not a session's call; and 'what the manuals say' describes the guide's coverage rather than attributing a fact, and was flagged UNSURE by the reviewer itself. Rule 1, 2, 3 and 5 came back clean, and the page's counts (14 tools, 47 guides, 1,942 businesses, 50 states) all reconcile against the data.",
     "verified_at": null,
@@ -1113,42 +1148,42 @@
     "sources": []
   },
   "manuals/chassis-and-drivetrain.html": {
-    "hash": "add4e7d761f9658e",
+    "hash": "752bb8a649db5229",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "manuals/exterior-and-body.html": {
-    "hash": "40198230281e7037",
+    "hash": "c7db95a1ef3f7c16",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "manuals/heating-and-cooling.html": {
-    "hash": "7cc93cab12ba4ff3",
+    "hash": "408c3a27c8647e1b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "manuals/index.html": {
-    "hash": "a6f10aa21c7ced09",
+    "hash": "04daed582c73efba",
     "status": "unverified",
     "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). FIVE findings, none applied. Four are the 'linked at the source' family that _todo/W19-CALIBRATION-SET.md already records as ONE decision awaiting Ty's ruling ('Every row links the maker's own page or document.', its repeat in the 'need an account or a fee' card, 'The maker documents behind each part' in the nav, and 'Every system, linked at the maker' in the nav) -- a session does not rule on that cluster. The fifth, 'the federal file of manufacturer communications', is a source named without being named and is a candidate when that cluster is ruled on. Rules 1, 2, 3, 5 and 6 came back clean, and the reviewer verified every count against the data: 110 documents and libraries across 94 makers and 654 model lines, the eight tile sums (34+7+8+13+7+27+6+8 = 110), each 'and N more', 44 manufacturers from 1973 to 2027, numberOfItems 8, and the parts nav's 157.",
     "verified_at": null,
     "sources": []
   },
   "manuals/kitchen-and-appliances.html": {
-    "hash": "4dfec7a488328fe6",
+    "hash": "13feecd60f9a412a",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "manuals/power-and-electrical.html": {
-    "hash": "dff84d458ebfb4f6",
+    "hash": "b8dd25f11ac746aa",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1162,14 +1197,14 @@
     "sources": []
   },
   "manuals/sanitation-and-tanks.html": {
-    "hash": "5516bd2c18028d8d",
+    "hash": "de5d569be5e7e5e9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "manuals/start-here.html": {
-    "hash": "0d6b794e1ac9ff05",
+    "hash": "53938951c2595ac2",
     "status": "unverified",
     "verified_by": " CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed.",
     "verified_at": null,
@@ -1181,14 +1216,14 @@
     "invalidated_at": "2026-09-26"
   },
   "manuals/towing-and-running-gear.html": {
-    "hash": "f48a05186eff0d34",
+    "hash": "17d893bd3ec6a3e4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "manuals/water-and-plumbing.html": {
-    "hash": "5cc44e6795dfafe4",
+    "hash": "aa158ae55addef69",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1360,7 +1395,7 @@
     "claims": []
   },
   "tools/rv-anode-rod.html": {
-    "hash": "892e616ddd3494cc",
+    "hash": "987ea1dac762eb9e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1436,7 +1471,7 @@
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "e35fb0aa4bb0cfed",
+    "hash": "84d4dca4dd3c4c50",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1521,7 +1556,7 @@
     "invalidated_at": "2026-12-17"
   },
   "tools/snow-load.html": {
-    "hash": "3ace37bfd2d4fb4f",
+    "hash": "61ec9d849df01468",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1555,7 +1590,7 @@
     "invalidated_at": "2026-12-17"
   },
   "tools/tire-date-code.html": {
-    "hash": "b18aefc0173272b2",
+    "hash": "f93d14aed6e3ee3e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
