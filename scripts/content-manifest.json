@@ -1155,7 +1155,7 @@
   "guides/rv-propane-leak-test.html": {
     "hash": "567ae43bbb4d0f7f",
     "status": "verified",
-    "verified_by": "independent Sonnet review, 2026-12-16: full re-review PASS, then delta PASS on the moved label step (read-only reviewer). Recorded by Claude on Ares with the site owner's approval. The after-leaving label order is the owner's decision and is not a sourced claim. Jayco's manual (lines 4387-4388) says to do the label procedure within the vehicle, quickly and carefully; the page keeps the after-leaving order by owner choice.",
+    "verified_by": "independent Sonnet review, 2026-12-16: full re-review PASS, then delta PASS on the moved label step (read-only reviewer). Recorded by Claude with the site owner's approval. The after-leaving label order is the owner's decision and is not a sourced claim. Jayco's manual (lines 4387-4388) says to do the label procedure within the vehicle, quickly and carefully; the page keeps the after-leaving order by owner choice.",
     "verified_at": "2026-12-16",
     "sources": [],
     "spec": null,
