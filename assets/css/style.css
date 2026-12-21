@@ -815,10 +815,11 @@ input,select,textarea{font-family:inherit}
 [id]{scroll-margin-top:108px}
 nav.main{position:sticky;top:0;z-index:200;background:var(--nav-glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
 nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
-.logo{display:flex;align-items:center;gap:11px}
-/* The 3D logo (pin as the O), built by scripts/build-brand-assets.py. Height-driven in
-   an 84px bar: the served file is 3.55:1, so 56 tall is 199px wide. */
-.logo-lockup{height:56px;width:auto;display:block}
+.logo{display:flex;align-items:center;gap:11px;min-width:0}
+/* The 3D logo (pin as the O), built by scripts/build-brand-assets.py. Sized by width, with the
+   height taken from the served 3.55:1 artwork, so it shrinks with the bar but never stretches or
+   squeezes. At 199px wide it is 56px tall, the full size in an 84px bar. */
+.logo-lockup{width:199px;max-width:100%;height:auto;min-width:0;display:block}
 /* THE FOOTER MARK IS THE SAME ARTWORK, DRAWN LARGER (T, 2026-11-02). The footer's brand
    column is 301px tall and a 72px mark plus its tagline left 206px of it empty, so the
    footer's copy of the lockup is 120px - the size that fills it without reading as bigger
@@ -1105,14 +1106,14 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 @media(max-width:899px){
   .nav-find,.burger{display:inline-grid;place-items:center;width:44px;height:44px;padding:0}
   nav.main .wrap{gap:8px;height:68px}
-  .logo-lockup{height:40px}
+  .logo-lockup{width:142px}
   .nav-actions .nav-cta .btn{min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
   nav.main.find-open .nav-search{display:block;position:absolute;top:100%;left:0;right:0;padding:10px 18px;background:var(--surface);border-bottom:1px solid var(--border)}
   nav.main.find-open .nav-search .search-bar input{min-height:44px;font-size:16px}
 }
 @media(max-width:379px){
   nav.main .wrap{padding-left:14px;padding-right:14px;gap:6px}
-  .logo-lockup{height:34px}
+  .logo-lockup{width:121px}
 }
 
 /* ================= HERO (HOME) ================= */
