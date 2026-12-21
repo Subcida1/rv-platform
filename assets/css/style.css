@@ -5327,9 +5327,15 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 }
 .sys-grid.parts-grid .sys-card:has(.shelf-photo){
   position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto 1fr;
-  column-gap:var(--space-2);align-items:stretch;border-radius:var(--radius)}
+  column-gap:var(--space-3);align-items:stretch;border-radius:var(--radius);box-shadow:none}
+/* On phones the row gap (12px) sets the space under the photograph, as on the guide tiles. */
+.sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-t{margin-top:0}
 @media (min-width: 721px){
-  .sys-grid.parts-grid .sys-card:has(.shelf-photo){padding:22px}
+  /* 14px between the photograph and the title and icon, as on the guide and tool cards.
+     The description keeps its place under the icon row. */
+  .sys-grid.parts-grid .sys-card:has(.shelf-photo){padding:22px;column-gap:14px}
+  .sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-t,
+  .sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-ic{margin-top:14px}
 }
 .sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-head{display:contents}
 .sys-grid.parts-grid .sys-card:has(.shelf-photo) .sys-head .shelf-photo{
@@ -5345,6 +5351,9 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
   color:var(--brand-deep);transition:border-color .18s ease}
 /* The same tinted circle as the tool and guide tiles: the hover ring matches too. */
 .sys-grid.parts-grid .sys-card:has(.shelf-photo):hover .sys-head .sys-ic .ic{border-color:var(--b1)}
+/* The hover is the icon ring only, as on the guide and tool cards: the card keeps its own
+   border and takes their lift and shadow, not the brand-coloured outline. */
+.sys-grid.parts-grid .sys-card:has(.shelf-photo):hover{border-color:var(--border-2);box-shadow:var(--shadow)}
 @media (min-width: 721px){
   /* the count pill sat under the photograph on desktop, so it stays out of sight and
      stays readable to a screen reader, as before */
