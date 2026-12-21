@@ -424,10 +424,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "a1419a34a01f1ace",
+    "hash": "3f652ec35dec6891",
     "status": "verified",
-    "verified_by": "Independent fresh-context subagent review of the new Spring startup group on the guides hub and the matching homepage block: 5 cards resolve, titles match h1, counts 68 and 85 match, markup balanced, nothing else removed. Review found five missing sprite icons, fixed by rebuilding sprite.svg (2aac15a7d); re-check passed with 0 missing icons and all cache-busters equal to the sprite hash. Hub has no spec, same recorded waiver as the Dec 18 verification",
-    "verified_at": "2026-12-20",
+    "verified_by": "Independent fresh-context subagent review of the Spring startup group on the guides hub and the homepage list: three new cards (water heater bypass valve, trailer brake adjustment, awning cleaning), titles match each h1, all hrefs resolve, count 8 in both places, no other card or text removed. Hub has no spec, same recorded waiver as the Dec 18 and Dec 20 verifications",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1057,7 +1057,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-bypass-valve.html": {
-    "hash": "6aa430654729737c",
+    "hash": "ad51dd9f1f9e1ec1",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1124,7 +1124,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/trailer-brake-adjustment.html": {
-    "hash": "dba9b1fb7a34268c",
+    "hash": "252dfd1c65e0f6f9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
