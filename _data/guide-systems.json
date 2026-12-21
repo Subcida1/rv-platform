@@ -72,6 +72,11 @@
     "rv-black-tank-clogged": "sanitation-and-tanks",
     "rv-level-towing-setup": "towing-and-running-gear",
     "rv-lithium-battery-not-charging": "power-and-electrical",
-    "food-storage": "kitchen-and-appliances"
+    "food-storage": "kitchen-and-appliances",
+    "de-winterize-rv": "planning-and-travel",
+    "spring-rv-checklist": "planning-and-travel",
+    "rv-roof-inspection": "roof-and-body",
+    "rv-propane-leak-test": "heating-and-cooling",
+    "rv-hail-and-storm-safety": "roof-and-body"
   }
 }

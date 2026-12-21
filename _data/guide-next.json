@@ -1,19 +1,6 @@
 {
  "note": "End-of-content link block for each guide page (the flex/gap/spread button strip). Emitted by scripts/build-guide-next.py in the shared shell step. Rule: one TOOL link when a tool is the natural next step; otherwise a sibling GUIDE plus a MANUALS section. Every href must resolve (checked by check-ux.py).",
  "blocks": {
-  "food-storage": {
-   "links": [
-    {
-     "label": "RV refrigerator not cooling",
-     "href": "guides/rv-refrigerator-not-cooling"
-    },
-    {
-     "label": "Kitchen and appliance manuals",
-     "href": "manuals/kitchen-and-appliances"
-    }
-   ],
-   "why": "A warm fridge and the fridge makers' manuals are the next step after food storage."
-  },
   "battery-winter-storage": {
    "links": [
     {
@@ -528,7 +515,19 @@
    ],
    "why": "Battery charging diagnosis helps isolate solar system faults."
   },
-  "rv-solar-basics": {"links": [{"label": "RV solar not charging", "href": "guides/rv-solar-not-charging"}, {"label": "Power and electrical manuals", "href": "manuals/power-and-electrical"}], "why": "The design page pairs with the diagnosis page for a system that has stopped charging."},
+  "rv-solar-basics": {
+   "links": [
+    {
+     "label": "RV solar not charging",
+     "href": "guides/rv-solar-not-charging"
+    },
+    {
+     "label": "Power and electrical manuals",
+     "href": "manuals/power-and-electrical"
+    }
+   ],
+   "why": "The design page pairs with the diagnosis page for a system that has stopped charging."
+  },
   "rv-tank-sensors-reading-wrong": {
    "links": [
     {
@@ -629,6 +628,71 @@
     }
    ],
    "why": "The date decoder checks tire age before winter storage."
+  },
+  "rv-roof-inspection": {
+   "links": [
+    {
+     "label": "RV roof leak repair",
+     "href": "guides/rv-roof-leak-repair"
+    },
+    {
+     "label": "Exterior and body manuals",
+     "href": "manuals/exterior-and-body"
+    }
+   ],
+   "why": "Once the inspection finds water, the leak repair guide takes over."
+  },
+  "rv-hail-and-storm-safety": {
+   "links": [
+    {
+     "label": "RV roof inspection",
+     "href": "guides/rv-roof-inspection"
+    },
+    {
+     "label": "Exterior and body manuals",
+     "href": "manuals/exterior-and-body"
+    }
+   ],
+   "why": "After a storm, the roof check comes next."
+  },
+  "rv-propane-leak-test": {
+   "links": [
+    {
+     "label": "RV propane detector beeping",
+     "href": "guides/rv-propane-detector-beeping"
+    },
+    {
+     "label": "Heating and cooling manuals",
+     "href": "manuals/heating-and-cooling"
+    }
+   ],
+   "why": "A leak check leads to the detector signals and the heating manuals."
+  },
+  "de-winterize-rv": {
+   "links": [
+    {
+     "label": "RV propane leak test",
+     "href": "guides/rv-propane-leak-test"
+    },
+    {
+     "label": "RV roof inspection",
+     "href": "guides/rv-roof-inspection"
+    }
+   ],
+   "why": "Once the water and power are back, leak test the propane, then check the roof."
+  },
+  "spring-rv-checklist": {
+   "links": [
+    {
+     "label": "How to de-winterize an RV",
+     "href": "guides/de-winterize-rv"
+    },
+    {
+     "label": "Start here manuals",
+     "href": "manuals/start-here"
+    }
+   ],
+   "why": "Start with the de-winterize guide, then use your coach's own manual for its settings."
   }
  }
 }
