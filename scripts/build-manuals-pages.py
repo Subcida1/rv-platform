@@ -1825,6 +1825,15 @@ def main():
 
     OUTDIR.mkdir(parents=True, exist_ok=True)
     for path, text in pages.items():
+        # keep the date already on disk: sync-dates.py never moves one backwards, but it can only
+        # see it if the seed has not overwritten it first
+        if path.exists():
+            old = path.read_text(encoding="utf-8")
+            for date_re in (r"Last reviewed on [A-Z][a-z]+ \d{1,2}, \d{4}",
+                            r'"dateModified":\s*"[0-9-]+"'):
+                had = re.search(date_re, old)
+                if had:
+                    text = re.sub(date_re, had.group(0), text)
         path.write_text(text, encoding="utf-8")
     js = ROOT / "assets/js/manuals"
     js.mkdir(parents=True, exist_ok=True)
