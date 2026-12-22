@@ -506,8 +506,10 @@ def build_new_payload(claim, args, data):
         "reg": args.region,
         "region": regions[args.region],
         "own": True,
-        "evidence": ("Owner submission, approved %s. Proof: %s. Claim %s. Email %s"
-                     % (time.strftime("%Y-%m-%d"), args.proof, claim["id"], claim.get("email"))),
+        # A dict, because build-listings.py reads evidence["audited"]; a string crashes the
+        # build. No email address here: this lands in a public repo.
+        "evidence": {"audited": time.strftime("%Y-%m-%d"), "proof": args.proof,
+                     "owner_claim": claim["id"]},
     }
     if claim.get("new_website"):
         payload["u"] = claim["new_website"]

@@ -686,6 +686,6 @@ window.RV_LISTINGS_WA = [
    "kelso"
   ],  "region": "Southwest Washington",  "spec": "RV repair and storage shop",  "reg": "sw",  "ph": [
    "assets/img/listings/foundry-rv-service-and-storage/photo-1.jpg"
-  ],  "id": "biz-4fe5692f3f"
+  ],  "own": true,  "id": "biz-4fe5692f3f"
  }
 ];

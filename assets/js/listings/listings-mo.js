@@ -446,5 +446,14 @@ window.RV_LISTINGS_MO = [
    "neosho",
    "webb city"
   ],  "region": "Southwest Missouri / Joplin",  "spec": "RV sales, service & repair",  "reg": "southwest-mo",  "id": "biz-ef31c6f0a2"
+ },
+ {  "areas": [
+   "west plains"
+  ],  "base": "west plains",  "c": "West Plains, MO",  "d": "RVTAA-certified mobile RV repair at your campsite, driveway, or storage lot. We work with most warranty companies. Based in West Plains, Missouri, with winter service in the Reddick, Ocala, and Gainesville area in January and February 2027. Call or book online for an appointment.",  "g": [
+   "mobile tech",
+   "electrical",
+   "appliances",
+   "roof"
+  ],  "n": "Mr Rus RV Repair",  "own": true,  "p": "417-372-0122",  "reg": "ozarks-mo",  "region": "Springfield, Branson and the Ozarks",  "t": "mobile",  "u": "https://mrrusrv.com",  "seen": "Dec 2026",  "id": "biz-4040f77355"
  }
 ];

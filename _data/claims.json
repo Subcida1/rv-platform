@@ -1,7 +1,74 @@
 {
- "generated_at": "2026-12-12T23:10:12.989Z",
- "new_listings": {},
+ "generated_at": "2026-12-22T06:04:39Z",
+ "new_listings": {
+  "CT": [
+   {
+    "_key": "ct:coastal-care-detail-llc",
+    "_proof": "manual",
+    "_tier": "claimed",
+    "areas": [
+     "Branford"
+    ],
+    "base": "Branford",
+    "c": "Branford, CT",
+    "d": "Family-owned mobile RV roof repair and 100% silicone roof coating since 2021. We come to your location: rotted plywood replacement, roof repair, and full silicone coating. Fully insured. 30-day labor warranty plus the manufacturer's 50-year material warranty. Serving New England from Branford, CT and Florida (Tampa Bay, Daytona Beach, Jacksonville).",
+    "evidence": {
+     "audited": "2026-12-21",
+     "owner_claim": "544c0907-d02f-4ba5-8d15-a18f9283f831"
+    },
+    "g": [
+     "mobile tech",
+     "roof"
+    ],
+    "n": "Coastal Care Detail LLC",
+    "own": true,
+    "p": "(656) 208-8768",
+    "reg": "southern-ct",
+    "region": "Bridgeport, New Haven and the shore",
+    "t": "mobile",
+    "u": "https://coastalcaredetail.com"
+   }
+  ],
+  "MO": [
+   {
+    "_key": "mo:mr-rus-rv-repair",
+    "_proof": "domain_email",
+    "_tier": "claimed",
+    "areas": [
+     "West Plains"
+    ],
+    "base": "West Plains",
+    "c": "West Plains, MO",
+    "d": "RVTAA-certified mobile RV repair at your campsite, driveway, or storage lot. We work with most warranty companies. Based in West Plains, Missouri, with winter service in the Reddick, Ocala, and Gainesville area in January and February 2027. Call or book online for an appointment.",
+    "evidence": {
+     "audited": "2026-12-21",
+     "owner_claim": "c7e5b761-97dc-4518-9d4b-29b554a69059"
+    },
+    "g": [
+     "mobile tech",
+     "electrical",
+     "appliances",
+     "roof"
+    ],
+    "n": "Mr Rus RV Repair",
+    "own": true,
+    "p": "417-372-0122",
+    "reg": "ozarks-mo",
+    "region": "Springfield, Branson and the Ozarks",
+    "t": "mobile",
+    "u": "https://mrrusrv.com"
+   }
+  ]
+ },
  "overrides": {
+  "mi:michigan-rv-repair": {
+   "description": "",
+   "phone": "(616) 290-3592",
+   "proof": "manual",
+   "tier": "claimed",
+   "updated_at": 1797919467,
+   "website": "https://michigan-rv-repair.com/"
+  },
   "tx:the-rv-pro": {
    "description": "",
    "phone": "361-333-1002",
@@ -9,6 +76,14 @@
    "tier": "claimed",
    "updated_at": 1797116338,
    "website": "https://thervpro.com"
+  },
+  "wa:foundry-rv-service-and-storage": {
+   "description": "",
+   "phone": "360-954-8581",
+   "proof": "manual",
+   "tier": "claimed",
+   "updated_at": 1797919467,
+   "website": "https://thervfoundry.com/"
   }
  }
 }
