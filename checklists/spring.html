@@ -61,8 +61,15 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>Look for damage and leak test the propane before you light anything.</b> If a carbon monoxide alarm sounds, get everyone outside and call 911.</div>
 <fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="towable" checked> Trailer or fifth wheel</label>
-<label><input type="radio" name="type" value="motorhome"> Motorhome</label>
+<label><input type="radio" name="type" value="tt" data-tags="towable road" checked> Travel trailer</label>
+<label><input type="radio" name="type" value="fw" data-tags="towable road"> Fifth wheel</label>
+<label><input type="radio" name="type" value="th" data-tags="towable road"> Toy hauler</label>
+<label><input type="radio" name="type" value="popup" data-tags="popup towable road"> Pop-up or folding</label>
+<label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
+<label><input type="radio" name="type" value="b" data-tags="motorhome road"> Camper van</label>
+<label><input type="radio" name="type" value="c" data-tags="motorhome road"> Class C</label>
+<label><input type="radio" name="type" value="a" data-tags="motorhome road"> Class A</label>
+<label><input type="radio" name="type" value="pm" data-tags="pm"> Park model</label>
 </fieldset>
 <fieldset><legend>How were the water lines winterized?</legend>
 <label><input type="radio" name="stored" value="antifreeze" checked> RV antifreeze</label>
@@ -75,6 +82,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <label><input type="checkbox" name="has-solar" value="solar"> Solar</label>
 <label><input type="checkbox" name="has-lithium" value="lithium"> Lithium battery</label>
 <label><input type="checkbox" name="has-jacks" value="jacks"> Leveling jacks or power steps</label>
+<label><input type="checkbox" name="has-canvas" value="canvas"> Pop-up canvas or lift roof</label>
+<label><input type="checkbox" name="has-fuel" value="fuel"> Toy hauler fuel station</label>
 </fieldset>
 <p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
 <section><h2>Look for winter damage</h2>
@@ -82,21 +91,23 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="mice"> <span>Look for mice and nests. Do not sweep or vacuum droppings: air out, wear gloves and soak them first</span></label></div>
 <div data-step><label><input type="checkbox" data-id="vents"> <span>Clear nests from the furnace, water heater and fridge vents</span></label></div>
 <div data-step><label><input type="checkbox" data-id="freeze"> <span>Look for cracked fittings, a split pump or drips underneath</span></label><a href="guides/freeze-damage-triage">If something froze</a></div>
+<div data-step><label><input type="checkbox" data-id="air"> <span>Air out the RV, pull vent covers and check windows and cabinet doors work</span></label></div>
 </section>
 <section><h2>Water</h2>
+<div data-step><label><input type="checkbox" data-id="close"> <span>Close every faucet and drain valve before adding water</span></label></div>
 <div data-step><label><input type="checkbox" data-id="drains"> <span>Close the drains, set any pump winterizing valve back to the tank, and refit the heater plug or anode rod. Keep the heater off and bypassed</span></label><a href="tools/rv-anode-rod">Which anode rod</a></div>
-<div data-step data-when="antifreeze"><label><input type="checkbox" data-id="flush"> <span>Fill the fresh tank and run cold then hot at every tap, shower, toilet, ice maker and washer line until clear</span></label><a href="guides/de-winterize-rv">De-winterizing steps</a></div>
-<div data-step data-when="air"><label><input type="checkbox" data-id="fill"> <span>Fill the fresh tank and run water to every tap, shower, toilet, ice maker and washer line</span></label><a href="guides/de-winterize-rv">De-winterizing steps</a></div>
+<div data-step data-when="antifreeze"><label><input type="checkbox" data-id="flush"> <span>Fill the fresh tank if fitted, or connect water, and run cold then hot at every tap, shower, toilet, ice maker and washer line until clear</span></label><a href="guides/de-winterize-rv">De-winterizing steps</a></div>
+<div data-step data-when="air"><label><input type="checkbox" data-id="fill"> <span>Fill the fresh tank if fitted, or connect water, and run it to every tap, shower, toilet, ice maker and washer line</span></label><a href="guides/de-winterize-rv">De-winterizing steps</a></div>
 <div data-step><label><input type="checkbox" data-id="sanitize"> <span>Sanitize the fresh tank and lines, then flush</span></label><a href="guides/de-winterize-rv">Bleach amounts</a></div>
 <div data-step><label><input type="checkbox" data-id="heater"> <span>Take the heater out of bypass and fill it until a hot tap runs a steady stream</span></label><a href="guides/rv-water-heater-bypass-valve">Bypass help</a></div>
 <div data-step><label><input type="checkbox" data-id="leaks"> <span>Close every tap, let the pump stop, then listen for it cycling</span></label><a href="guides/rv-water-pump-wont-prime">Pump help</a></div>
 <div data-step><label><input type="checkbox" data-id="filter"> <span>Fit a new water filter cartridge</span></label><a href="tools/rv-water-filter">Which filter fits</a></div>
-<div data-step><label><input type="checkbox" data-id="tanks"> <span>Dump the gray and black tanks, close the valves and put water in the drain traps</span></label><a href="guides/rv-black-tank-routine">Tank routine</a></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="tanks"> <span>Dump the gray and black tanks, close the valves and put water in the drain traps</span></label><a href="guides/rv-black-tank-routine">Tank routine</a></div>
 </section>
 <section><h2>Batteries and power</h2>
-<div data-step><label><input type="checkbox" data-id="volts"> <span>Read the battery voltage before charging. Wear eye protection</span></label><a href="guides/battery-winter-storage">Voltage table</a></div>
-<div data-step data-when="lithium"><label><input type="checkbox" data-id="cold"> <span>Do not charge a lithium battery below the maker's limit (41°F for Victron)</span></label><a href="guides/rv-lithium-battery-not-charging">Lithium help</a></div>
-<div data-step><label><input type="checkbox" data-id="terms"> <span>Clean the terminals, check flooded battery water, and reconnect positive first</span></label></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="volts"> <span>Read the battery voltage before charging. Wear eye protection</span></label><a href="guides/battery-winter-storage">Voltage table</a></div>
+<div data-step data-when="lithium"><label><input type="checkbox" data-id="cold"> <span>Do not charge a lithium battery below your battery maker's temperature limit</span></label><a href="guides/rv-lithium-battery-not-charging">Lithium help</a></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="terms"> <span>Clean the terminals, check flooded battery water, and reconnect positive first</span></label></div>
 <div data-step data-when="motorhome"><label><input type="checkbox" data-id="chassis"> <span>Check the chassis battery</span></label><a href="guides/rv-chassis-battery-and-charging">Chassis battery</a></div>
 <div data-step><label><input type="checkbox" data-id="cord"> <span>Check the shore cord and plug for burn marks, then plug in</span></label><a href="guides/rv-outlets-not-working">Outlet help</a></div>
 <div data-step data-when="solar"><label><input type="checkbox" data-id="solar"> <span>Reconnect solar after the battery, following your controller's manual</span></label><a href="guides/rv-solar-not-charging">Solar help</a></div>
@@ -106,6 +117,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="leak"> <span>With appliances off, open the valve slowly and soap test. Bubbles: close it and light nothing</span></label><a href="guides/rv-propane-leak-test">How to leak test</a></div>
 <div data-step><label><input type="checkbox" data-id="alarms"> <span>Test the LP, CO and smoke alarms and check their replacement dates</span></label><a href="guides/rv-propane-detector-beeping">Alarm help</a></div>
 <div data-step><label><input type="checkbox" data-id="extinguisher"> <span>Check the fire extinguisher gauge and pin</span></label></div>
+<div data-step><label><input type="checkbox" data-id="hoses"> <span>Check propane hoses and fittings for wear and cracks</span></label></div>
 </section>
 <section><h2>Appliances</h2>
 <div data-step><label><input type="checkbox" data-id="stove"> <span>Light a stove burner first to confirm gas is reaching the RV</span></label></div>
@@ -114,6 +126,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="fridge"> <span>Run the fridge a day ahead on each power source</span></label><a href="guides/rv-refrigerator-not-cooling">Not cooling</a></div>
 <div data-step><label><input type="checkbox" data-id="ac"> <span>Remove the AC cover, clean the filter and run it</span></label><a href="guides/rv-air-conditioner-not-cooling">Not cooling</a></div>
 <div data-step data-when="generator"><label><input type="checkbox" data-id="gen"> <span>Check generator oil and exhaust, then run it under load</span></label><a href="guides/rv-generator-not-charging">Generator help</a></div>
+<div data-step data-when="solar"><label><input type="checkbox" data-id="fuse"> <span>Refit any solar fuse you pulled for storage</span></label></div>
+<div data-step data-when="fuel"><label><input type="checkbox" data-id="fuel"> <span>Check the fuel station hose and pump for cracks or leaks</span></label></div>
 </section>
 <section><h2>Roof and body</h2>
 <div data-step><label><input type="checkbox" data-id="roof"> <span>Check roof seams, vents and skylights for cracked sealant</span></label><a href="guides/rv-roof-inspection">Roof inspection</a></div>
@@ -121,23 +135,25 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="awning"><label><input type="checkbox" data-id="awning"> <span>Open the awning on a calm, dry day and check for tears and mildew</span></label><a href="guides/rv-awning-not-working">Awning help</a></div>
 <div data-step><label><input type="checkbox" data-id="windows"> <span>Check windows and the entry door</span></label><a href="guides/rv-window-leaking">Window leaks</a></div>
 <div data-step data-when="jacks"><label><input type="checkbox" data-id="jacks"> <span>Run the entry steps and leveling jacks once</span></label><a href="guides/rv-leveling-jacks-not-working">Jack help</a></div>
+<div data-step data-when="canvas popup"><label><input type="checkbox" data-id="popup"> <span>Raise the roof, check canvas for mildew and tears, and lubricate lifts and bunk slides as your manual says</span></label></div>
+<div data-step data-when="pm"><label><input type="checkbox" data-id="under"> <span>Check the roof, skirting and hoses under the unit for damage and pests</span></label></div>
 </section>
 <section><h2>Tires, brakes and hitch</h2>
-<div data-step><label><input type="checkbox" data-id="age"> <span>Read every tire date code, spare included. Goodyear says replace at six years</span></label><a href="tools/tire-date-code">Decode the date</a></div>
-<div data-step><label><input type="checkbox" data-id="psi"> <span>Set cold tire pressure from the tire maker or certification label</span></label><a href="tools/tire-pressure-by-load">Pressure by load</a></div>
-<div data-step><label><input type="checkbox" data-id="lugs"> <span>Torque the lug nuts to your manual's figure</span></label></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="age"> <span>Read every tire date code, spare included. Goodyear says replace at six years</span></label><a href="tools/tire-date-code">Decode the date</a></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="psi"> <span>Set cold tire pressure from the tire maker or certification label</span></label><a href="tools/tire-pressure-by-load">Pressure by load</a></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="lugs"> <span>Torque the lug nuts to your manual's figure</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="bearings"> <span>Check when the wheel bearings are due</span></label><a href="guides/rv-trailer-wheel-bearings">Bearings</a></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="brakes"> <span>Test trailer brakes at walking pace. Pull the breakaway pin to check they lock, then put it back</span></label><a href="guides/trailer-brakes-required">Brake rules</a></div>
 <div data-step data-when="motorhome"><label><input type="checkbox" data-id="engine"> <span>Check oil, coolant, brake fluid, belts, hoses and wipers, and test the brakes before driving</span></label><a href="guides/rv-engine-overheating">Overheating</a></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="lights"> <span>Check the hitch, chains and every light with a helper</span></label><a href="guides/rv-level-towing-setup">Towing setup</a></div>
-<div data-step data-when="motorhome"><label><input type="checkbox" data-id="mlights"> <span>Check every light, plus the hitch if you tow a car</span></label></div>
+<div data-step data-when="motorhome tc"><label><input type="checkbox" data-id="mlights"> <span>Check every light, plus the hitch if you tow a car</span></label></div>
 </section>
 <section><h2>Before the first trip</h2>
-<div data-step><label><input type="checkbox" data-id="papers"> <span>Check registration and insurance dates</span></label></div>
-<div data-step><label><input type="checkbox" data-id="recalls"> <span>Look up recalls by VIN</span></label><a href="tools/rv-recall-lookup">Recall lookup</a></div>
-<div data-step><label><input type="checkbox" data-id="walk"> <span>Do a walkaround</span></label><a href="guides/rv-pre-trip-walkaround">Walkaround checklist</a></div>
-<div data-step><label><input type="checkbox" data-id="weigh"> <span>Weigh the loaded RV</span></label><a href="tools/weight-calculator">Weight calculator</a></div>
-<div data-step><label><input type="checkbox" data-id="short"> <span>Make the first trip short. Recheck lug torque at 10, 25 and 50 miles, or as your manual says</span></label></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="papers"> <span>Check registration and insurance dates</span></label></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="recalls"> <span>Look up recalls by VIN</span></label><a href="tools/rv-recall-lookup">Recall lookup</a></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="walk"> <span>Do a walkaround</span></label><a href="guides/rv-pre-trip-walkaround">Walkaround checklist</a></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="weigh"> <span>Weigh the loaded RV</span></label><a href="tools/weight-calculator">Weight calculator</a></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="short"> <span>Make the first trip short. Recheck lug torque at 10, 25 and 50 miles, or as your manual says</span></label></div>
 </section>
 <p><button type="button" class="btn btn-ghost" id="cl-reset">Clear all ticks</button></p>
 <h2>What you need</h2>
@@ -163,7 +179,7 @@ try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
 all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
 function draw(){
- var on={};all('fieldset input:checked').forEach(function(i){on[i.value]=1});
+ var on={};all('fieldset input:checked').forEach(function(i){[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  all('[data-when]').forEach(function(el){el.hidden=!el.dataset.when.split(' ').some(function(w){return on[w]})});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;

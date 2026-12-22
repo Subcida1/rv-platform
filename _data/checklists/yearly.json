@@ -1,0 +1,311 @@
+{
+ "id": "yearly",
+ "title": "RV annual maintenance checklist",
+ "desc": "Tick-off RV annual maintenance checklist: reseal the roof, propane leak test, water heater, tires, wheel bearings, AC coil and alarm cleaning.",
+ "back": [
+  "guides/rv-maintenance-schedule",
+  "Full maintenance schedule"
+ ],
+ "warn": [
+  "The water heater relief valve can spray scalding water.",
+  "Test it only on a cool tank. Turn off all power before air conditioner work."
+ ],
+ "after": "Your owner's manual wins where it differs. Also see the <a href=\"checklists/monthly\">monthly</a> and <a href=\"checklists/quarterly\">quarterly</a> checklists, and keep a log: some makers ask for one on warranty claims. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "tt",
+     "Travel trailer",
+     "towable road"
+    ],
+    [
+     "fw",
+     "Fifth wheel",
+     "towable road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "towable road"
+    ],
+    [
+     "popup",
+     "Pop-up or folding",
+     "popup towable road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van",
+     "motorhome road"
+    ],
+    [
+     "c",
+     "Class C",
+     "motorhome road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome road"
+    ],
+    [
+     "pm",
+     "Park model",
+     "pm"
+    ]
+   ]
+  },
+  {
+   "key": "heater",
+   "label": "What kind of water heater?",
+   "choices": [
+    [
+     "tank",
+     "Tank"
+    ],
+    [
+     "tankless",
+     "Tankless"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "ac",
+   "Rooftop air conditioner"
+  ],
+  [
+   "awning",
+   "Awning"
+  ],
+  [
+   "canvas",
+   "Pop-up lift"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Roof sealant",
+   "note": "Match what is already there.",
+   "when": []
+  },
+  {
+   "item": "Anode rod",
+   "note": "Only if your tank heater uses one.",
+   "when": [
+    "tank"
+   ]
+  },
+  {
+   "item": "Bearing grease and seals",
+   "note": "If you do bearings yourself.",
+   "when": [
+    "towable"
+   ]
+  },
+  {
+   "item": "Fin comb and soft brush",
+   "note": "For the AC coil.",
+   "when": [
+    "ac"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Roof and body",
+   "steps": [
+    {
+     "id": "reseal",
+     "text": "Reseal the roof and body joints that need it",
+     "link": [
+      "guides/rv-roof-leak-repair",
+      "Sealing how-to"
+     ],
+     "aff": "roof sealant"
+    }
+   ]
+  },
+  {
+   "name": "Propane and alarms",
+   "steps": [
+    {
+     "id": "propane",
+     "text": "Have a pro leak test the propane system (yearly or every 5,000 miles)",
+     "link": [
+      "guides/rv-propane-leak-test",
+      "Leak testing"
+     ]
+    },
+    {
+     "id": "cyl",
+     "text": "Check cylinder dates. Requalify or replace expired ones (due every 5 to 12 years)",
+     "when": [
+      "towable",
+      "tc",
+      "b",
+      "pm"
+     ]
+    },
+    {
+     "id": "alarms",
+     "text": "Vacuum the alarm covers and replace any alarm past its date",
+     "aff": "LP and CO alarm, smoke alarm"
+    },
+    {
+     "id": "smoke",
+     "text": "Replace any smoke alarm that is 10 years old",
+     "aff": "smoke alarm"
+    }
+   ]
+  },
+  {
+   "name": "Water heater",
+   "steps": [
+    {
+     "id": "relief",
+     "text": "Heater off and cool, water and pump off: open a hot tap, lift the relief valve until flow stops, snap it shut",
+     "link": [
+      "guides/rv-water-heater-not-heating",
+      "Heater help"
+     ],
+     "when": [
+      "tank"
+     ]
+    },
+    {
+     "id": "anode",
+     "text": "Heater cool, water and pump off, relief valve opened to vent: replace the anode rod, if fitted",
+     "link": [
+      "tools/rv-anode-rod",
+      "Which anode rod"
+     ],
+     "when": [
+      "tank"
+     ],
+     "aff": "anode rod"
+    },
+    {
+     "id": "flush",
+     "text": "Flush the cool tank, refit the plug, and fill until a hot tap runs steady before turning the heater on",
+     "when": [
+      "tank"
+     ],
+     "aff": "flushing wand"
+    },
+    {
+     "id": "tankless",
+     "text": "Descale and service the tankless heater as its maker says",
+     "link": [
+      "manuals/water-and-plumbing",
+      "Heater manuals"
+     ],
+     "when": [
+      "tankless"
+     ],
+     "aff": "descaler"
+    }
+   ]
+  },
+  {
+   "name": "Running gear",
+   "steps": [
+    {
+     "id": "tpro",
+     "text": "Have a tire professional inspect every tire, spare included",
+     "link": [
+      "guides/rv-tire-replacement",
+      "When to replace"
+     ],
+     "aff": "tires",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "bearings",
+     "text": "Have the wheel bearings greased and inspected on your axle maker's interval",
+     "link": [
+      "guides/rv-trailer-wheel-bearings",
+      "Bearings"
+     ],
+     "when": [
+      "towable"
+     ],
+     "aff": "bearing grease, seals"
+    },
+    {
+     "id": "engine",
+     "text": "Service the engine, transmission and chassis on the maker's schedule",
+     "link": [
+      "guides/rv-engine-overheating",
+      "Cooling checks"
+     ],
+     "when": [
+      "motorhome"
+     ]
+    },
+    {
+     "id": "lift",
+     "text": "Service the lift system and check springs and cables",
+     "when": [
+      "canvas",
+      "popup"
+     ]
+    },
+    {
+     "id": "axles",
+     "text": "Check axle bolts, lug nuts and brake wear",
+     "when": [
+      "towable"
+     ]
+    },
+    {
+     "id": "papers",
+     "text": "Renew roadside coverage and check insurance",
+     "when": [
+      "road"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Appliances",
+   "steps": [
+    {
+     "id": "coil",
+     "text": "With all power off, clean the outside AC coil. No pressure washer",
+     "link": [
+      "guides/rv-air-conditioner-not-cooling",
+      "AC help"
+     ],
+     "when": [
+      "ac"
+     ],
+     "aff": "fin comb"
+    },
+    {
+     "id": "awning",
+     "text": "Lubricate the awning's moving parts with silicone",
+     "link": [
+      "guides/rv-awning-not-working",
+      "Awning help"
+     ],
+     "when": [
+      "awning"
+     ],
+     "aff": "silicone spray"
+    }
+   ]
+  }
+ ]
+}

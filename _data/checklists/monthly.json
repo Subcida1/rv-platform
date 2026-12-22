@@ -1,0 +1,247 @@
+{
+ "id": "monthly",
+ "title": "RV monthly maintenance checklist",
+ "desc": "Tick-off RV monthly maintenance checklist: GFCI outlets, house battery, alarms, slide-outs, AC filter and generator exercise, matched to your RV.",
+ "back": [
+  "guides/rv-maintenance-schedule",
+  "Full maintenance schedule"
+ ],
+ "warn": [
+  "Electrical and roof work can hurt you.",
+  "Turn off the breaker before you open any appliance."
+ ],
+ "after": "Your owner's manual wins where it differs. Also see the <a href=\"checklists/winterize\">winterizing</a> and <a href=\"checklists/spring\">spring</a> checklists, and keep a log: some makers ask for one on warranty claims. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "tt",
+     "Travel trailer",
+     "towable road"
+    ],
+    [
+     "fw",
+     "Fifth wheel",
+     "towable road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "towable road"
+    ],
+    [
+     "popup",
+     "Pop-up or folding",
+     "popup towable road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van",
+     "motorhome road"
+    ],
+    [
+     "c",
+     "Class C",
+     "motorhome road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome road"
+    ],
+    [
+     "pm",
+     "Park model",
+     "pm"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "slides",
+   "Slide-outs"
+  ],
+  [
+   "generator",
+   "Generator"
+  ],
+  [
+   "ac",
+   "Air conditioner in use"
+  ],
+  [
+   "steps",
+   "Power or folding entry steps"
+  ],
+  [
+   "heat",
+   "It is heating season"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Voltmeter or battery monitor",
+   "note": "To read the house battery.",
+   "when": []
+  },
+  {
+   "item": "Return air filter",
+   "note": "If yours is torn or will not come clean.",
+   "when": [
+    "ac"
+   ]
+  },
+  {
+   "item": "Step lubricant",
+   "note": "Use what your step maker names.",
+   "when": [
+    "steps"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Safety",
+   "steps": [
+    {
+     "id": "alarms",
+     "text": "Test the smoke, CO and propane alarms (weekly while you are using the RV)",
+     "link": [
+      "guides/rv-propane-detector-beeping",
+      "Alarm help"
+     ],
+     "aff": "LP and CO alarm, smoke alarm"
+    },
+    {
+     "id": "gfci",
+     "text": "Press the test button on every GFCI outlet, then reset it",
+     "link": [
+      "guides/rv-outlets-not-working",
+      "Outlet help"
+     ]
+    },
+    {
+     "id": "extinguisher",
+     "text": "Check the fire extinguisher gauge is in the green and the pin and seal are intact",
+     "aff": "fire extinguisher"
+    },
+    {
+     "id": "hoses",
+     "text": "Check propane hoses and fittings for wear and leaks",
+     "link": [
+      "guides/rv-propane-leak-test",
+      "Leak testing"
+     ]
+    },
+    {
+     "id": "ventsout",
+     "text": "Check outside appliance vents for nests and blockages"
+    },
+    {
+     "id": "inside",
+     "text": "Look inside and underneath for leaks and condensation",
+     "link": [
+      "guides/rv-condensation-inside",
+      "Condensation"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Power",
+   "steps": [
+    {
+     "id": "battery",
+     "text": "Check the house battery charge (a rested, full lead-acid or AGM reads 12.7 volts). Top up flooded batteries with distilled water",
+     "link": [
+      "guides/rv-battery-not-charging",
+      "Battery help"
+     ],
+     "aff": "multimeter, battery monitor"
+    },
+    {
+     "id": "gen",
+     "text": "Run the generator for two hours at half load or more, every four weeks. Outdoors only, with CO alarms working",
+     "link": [
+      "guides/rv-generator-not-charging",
+      "Generator help"
+     ],
+     "when": [
+      "generator"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Appliances and body",
+   "steps": [
+    {
+     "id": "acfilter",
+     "text": "Clean or replace the AC filter every two weeks of use",
+     "link": [
+      "guides/rv-air-conditioner-not-cooling",
+      "AC help"
+     ],
+     "when": [
+      "ac"
+     ],
+     "aff": "AC filter"
+    },
+    {
+     "id": "furnace",
+     "text": "Look for soot at the furnace vent. If you find any, shut the furnace off and call for service",
+     "link": [
+      "guides/rv-furnace-carbon-monoxide",
+      "Furnace and CO"
+     ],
+     "when": [
+      "heat"
+     ]
+    },
+    {
+     "id": "slides",
+     "text": "Run each slide-out in and out once or twice",
+     "link": [
+      "guides/rv-slide-out-not-working",
+      "Slide help"
+     ],
+     "when": [
+      "slides"
+     ]
+    },
+    {
+     "id": "steps",
+     "text": "Lubricate the entry step pivots and wipe off the extra",
+     "link": [
+      "guides/rv-entry-steps-not-working",
+      "Step help"
+     ],
+     "when": [
+      "steps"
+     ],
+     "aff": "step lubricant"
+    },
+    {
+     "id": "tires",
+     "text": "Check tire pressure cold, spare included (weekly while in use)",
+     "link": [
+      "tools/tire-pressure-by-load",
+      "Pressure by load"
+     ],
+     "aff": "tire gauge, inflator",
+     "when": [
+      "road"
+     ]
+    }
+   ]
+  }
+ ]
+}

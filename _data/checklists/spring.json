@@ -17,12 +17,49 @@
    "label": "What do you have?",
    "choices": [
     [
-     "towable",
-     "Trailer or fifth wheel"
+     "tt",
+     "Travel trailer",
+     "towable road"
     ],
     [
-     "motorhome",
-     "Motorhome"
+     "fw",
+     "Fifth wheel",
+     "towable road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "towable road"
+    ],
+    [
+     "popup",
+     "Pop-up or folding",
+     "popup towable road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van",
+     "motorhome road"
+    ],
+    [
+     "c",
+     "Class C",
+     "motorhome road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome road"
+    ],
+    [
+     "pm",
+     "Park model",
+     "pm"
     ]
    ]
   },
@@ -65,6 +102,14 @@
   [
    "jacks",
    "Leveling jacks or power steps"
+  ],
+  [
+   "canvas",
+   "Pop-up canvas or lift roof"
+  ],
+  [
+   "fuel",
+   "Toy hauler fuel station"
   ]
  ],
  "gear": [
@@ -121,12 +166,20 @@
       "guides/freeze-damage-triage",
       "If something froze"
      ]
+    },
+    {
+     "id": "air",
+     "text": "Air out the RV, pull vent covers and check windows and cabinet doors work"
     }
    ]
   },
   {
    "name": "Water",
    "steps": [
+    {
+     "id": "close",
+     "text": "Close every faucet and drain valve before adding water"
+    },
     {
      "id": "drains",
      "text": "Close the drains, set any pump winterizing valve back to the tank, and refit the heater plug or anode rod. Keep the heater off and bypassed",
@@ -138,7 +191,7 @@
     },
     {
      "id": "flush",
-     "text": "Fill the fresh tank and run cold then hot at every tap, shower, toilet, ice maker and washer line until clear",
+     "text": "Fill the fresh tank if fitted, or connect water, and run cold then hot at every tap, shower, toilet, ice maker and washer line until clear",
      "link": [
       "guides/de-winterize-rv",
       "De-winterizing steps"
@@ -149,7 +202,7 @@
     },
     {
      "id": "fill",
-     "text": "Fill the fresh tank and run water to every tap, shower, toilet, ice maker and washer line",
+     "text": "Fill the fresh tank if fitted, or connect water, and run it to every tap, shower, toilet, ice maker and washer line",
      "link": [
       "guides/de-winterize-rv",
       "De-winterizing steps"
@@ -199,7 +252,10 @@
       "guides/rv-black-tank-routine",
       "Tank routine"
      ],
-     "aff": "holding tank treatment"
+     "aff": "holding tank treatment",
+     "when": [
+      "road"
+     ]
     }
    ]
   },
@@ -213,11 +269,14 @@
       "guides/battery-winter-storage",
       "Voltage table"
      ],
-     "aff": "multimeter"
+     "aff": "multimeter",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "cold",
-     "text": "Do not charge a lithium battery below the maker's limit (41\u00b0F for Victron)",
+     "text": "Do not charge a lithium battery below your battery maker's temperature limit",
      "link": [
       "guides/rv-lithium-battery-not-charging",
       "Lithium help"
@@ -229,7 +288,10 @@
     {
      "id": "terms",
      "text": "Clean the terminals, check flooded battery water, and reconnect positive first",
-     "aff": "terminal brush, distilled water"
+     "aff": "terminal brush, distilled water",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "chassis",
@@ -292,6 +354,10 @@
      "id": "extinguisher",
      "text": "Check the fire extinguisher gauge and pin",
      "aff": "fire extinguisher"
+    },
+    {
+     "id": "hoses",
+     "text": "Check propane hoses and fittings for wear and cracks"
     }
    ]
   },
@@ -346,6 +412,20 @@
       "generator"
      ],
      "aff": "generator oil, filters"
+    },
+    {
+     "id": "fuse",
+     "text": "Refit any solar fuse you pulled for storage",
+     "when": [
+      "solar"
+     ]
+    },
+    {
+     "id": "fuel",
+     "text": "Check the fuel station hose and pump for cracks or leaks",
+     "when": [
+      "fuel"
+     ]
     }
    ]
   },
@@ -403,6 +483,22 @@
      "when": [
       "jacks"
      ]
+    },
+    {
+     "id": "popup",
+     "text": "Raise the roof, check canvas for mildew and tears, and lubricate lifts and bunk slides as your manual says",
+     "when": [
+      "canvas",
+      "popup"
+     ],
+     "aff": "canvas cleaner, lift lubricant"
+    },
+    {
+     "id": "under",
+     "text": "Check the roof, skirting and hoses under the unit for damage and pests",
+     "when": [
+      "pm"
+     ]
     }
    ]
   },
@@ -416,7 +512,10 @@
       "tools/tire-date-code",
       "Decode the date"
      ],
-     "aff": "tires"
+     "aff": "tires",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "psi",
@@ -425,12 +524,18 @@
       "tools/tire-pressure-by-load",
       "Pressure by load"
      ],
-     "aff": "tire gauge, inflator"
+     "aff": "tire gauge, inflator",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "lugs",
      "text": "Torque the lug nuts to your manual's figure",
-     "aff": "torque wrench"
+     "aff": "torque wrench",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "bearings",
@@ -480,7 +585,8 @@
      "id": "mlights",
      "text": "Check every light, plus the hitch if you tow a car",
      "when": [
-      "motorhome"
+      "motorhome",
+      "tc"
      ]
     }
    ]
@@ -490,7 +596,10 @@
    "steps": [
     {
      "id": "papers",
-     "text": "Check registration and insurance dates"
+     "text": "Check registration and insurance dates",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "recalls",
@@ -498,6 +607,9 @@
      "link": [
       "tools/rv-recall-lookup",
       "Recall lookup"
+     ],
+     "when": [
+      "road"
      ]
     },
     {
@@ -506,6 +618,9 @@
      "link": [
       "guides/rv-pre-trip-walkaround",
       "Walkaround checklist"
+     ],
+     "when": [
+      "road"
      ]
     },
     {
@@ -514,11 +629,17 @@
      "link": [
       "tools/weight-calculator",
       "Weight calculator"
+     ],
+     "when": [
+      "road"
      ]
     },
     {
      "id": "short",
-     "text": "Make the first trip short. Recheck lug torque at 10, 25 and 50 miles, or as your manual says"
+     "text": "Make the first trip short. Recheck lug torque at 10, 25 and 50 miles, or as your manual says",
+     "when": [
+      "road"
+     ]
     }
    ]
   }

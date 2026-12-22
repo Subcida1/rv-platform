@@ -787,16 +787,14 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-maintenance-schedule.html": {
-    "hash": "98598e93694c77f1",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "1b91857dad84e279",
+    "status": "verified",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": [],
-    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
-    "invalidated_at": "2026-12-09"
+    "claims": []
   },
   "guides/rv-outlets-not-working.html": {
     "hash": "cde958abda37a459",
@@ -1827,7 +1825,7 @@
     ]
   },
   "checklists/winterize.html": {
-    "hash": "ee9002a320c5741e",
+    "hash": "888a293da580ed78",
     "status": "verified",
     "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
     "verified_at": "2026-12-22",
@@ -1837,7 +1835,37 @@
     "claims": []
   },
   "checklists/spring.html": {
-    "hash": "ba3dba9cfc5e1fec",
+    "hash": "7773ae63b7be3483",
+    "status": "verified",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/monthly.html": {
+    "hash": "3a417caec9503f11",
+    "status": "verified",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/quarterly.html": {
+    "hash": "0140de320bb25d0c",
+    "status": "verified",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/yearly.html": {
+    "hash": "7af4d831a799e2da",
     "status": "verified",
     "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
     "verified_at": "2026-12-22",
