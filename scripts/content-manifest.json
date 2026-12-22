@@ -1486,9 +1486,9 @@
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "ab27ed05d27910c9",
+    "hash": "46a2a72e1388fb98",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
+    "verified_by": "Recall repairs not always free, per 49 USC 30120(g), 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its wording applied. No spec, waived as before",
     "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
