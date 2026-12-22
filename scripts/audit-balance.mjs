@@ -129,7 +129,15 @@ const PROBE = (tol) => `(function(){
       var own = el.getBoundingClientRect();
       var par = el.parentElement ? el.parentElement.getBoundingClientRect() : null;
       if (!par || par.width <= own.width + 1) continue;   // full-width box cannot be off-centre
-      var l = own.left - par.left, r = par.right - own.right;
+      // Boxes sharing a line are centred as a group, so measure the group, not each one.
+      var gl = own.left, gr = own.right;
+      for (var m = 0, sib = el.parentElement.children; m < sib.length; m++) {
+        if (sib[m] === el || !vis(sib[m])) continue;
+        var o = sib[m].getBoundingClientRect();
+        if (Math.min(o.bottom, own.bottom) - Math.max(o.top, own.top) <= 1) continue;
+        gl = Math.min(gl, o.left); gr = Math.max(gr, o.right);
+      }
+      var l = gl - par.left, r = par.right - gr;
       if (Math.abs(l - r) > ${tol}) {
         out.centre.push({sel: sels[s], el: label(el), off: Math.round(l - r),
                          left: Math.round(l), right: Math.round(r), w: Math.round(own.width)});
@@ -192,10 +200,16 @@ const PROBE = (tol) => `(function(){
       if (!vis(ch)) continue;
       var b = ch.getBoundingClientRect();
       if (b.width < box.width * 0.5) continue;      // deliberately inset children
-      kids.push({el: label(ch), inset: Math.round(b.left - box.left),
+      // A box with nothing painted on it starts where its padding ends, as far as the eye can tell.
+      var cs3 = getComputedStyle(ch);
+      var bare = cs3.backgroundColor === 'rgba(0, 0, 0, 0)' && cs3.backgroundImage === 'none'
+        && parseFloat(cs3.borderLeftWidth) === 0;
+      kids.push({el: label(ch), inset: Math.round(b.left - box.left + (bare ? parseFloat(cs3.paddingLeft) : 0)),
+                 centred: Math.abs((b.left - box.left) - (box.right - b.right)) <= ${tol},
                  align: getComputedStyle(ch).textAlign});
     }
     for (var j = 1; j < kids.length; j++) {
+      if (kids[j].centred && kids[j-1].centred) continue;   // both centred: widths differ by design
       if (Math.abs(kids[j].inset - kids[j-1].inset) > ${RAG}) {
         out.ragged.push({container: label(containers[c]), a: kids[j-1], b: kids[j]});
       }
