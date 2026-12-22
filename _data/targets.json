@@ -349,7 +349,10 @@
     "guides/spring-rv-checklist.html": "rv spring checklist",
     "guides/rv-roof-inspection.html": "rv roof inspection",
     "guides/rv-propane-leak-test.html": "rv propane leak test",
-    "guides/rv-hail-and-storm-safety.html": "rv hail damage"
+    "guides/rv-hail-and-storm-safety.html": "rv hail damage",
+    "guides/rv-water-heater-bypass-valve.html": "rv water heater bypass valve",
+    "guides/trailer-brake-adjustment.html": "how to adjust trailer brakes",
+    "guides/rv-awning-cleaning.html": "how to clean rv awning"
   },
   "accepted": {
     "guides/rv-refrigerator-not-cooling.html": "The title says 'fridge' and the h1 says 'refrigerator'. Both are the page's subject and both are words a reader would type; the divergence is emphasis, not a mistake. Accepted 2026-10-06.",

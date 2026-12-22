@@ -694,5 +694,44 @@
    ],
    "why": "Start with the de-winterize guide, then use your coach's own manual for its settings."
   }
+ },
+ "rv-water-heater-bypass-valve": {
+  "links": [
+   {
+    "label": "How to de-winterize an RV",
+    "href": "guides/de-winterize-rv"
+   },
+   {
+    "label": "Water and plumbing manuals",
+    "href": "manuals/water-and-plumbing"
+   }
+  ],
+  "why": "With the valve back to normal, the rest of the spring water steps come next."
+ },
+ "trailer-brake-adjustment": {
+  "links": [
+   {
+    "label": "RV trailer wheel bearings",
+    "href": "guides/rv-trailer-wheel-bearings"
+   },
+   {
+    "label": "Towing and running gear manuals",
+    "href": "manuals/towing-and-running-gear"
+   }
+  ],
+  "why": "The brakes share the hub with the wheel bearings, so check those while the wheel is up."
+ },
+ "rv-awning-cleaning": {
+  "links": [
+   {
+    "label": "RV roof inspection",
+    "href": "guides/rv-roof-inspection"
+   },
+   {
+    "label": "Exterior and body manuals",
+    "href": "manuals/exterior-and-body"
+   }
+  ],
+  "why": "With the awning clean, the roof check is the next outside job."
  }
 }
