@@ -1746,9 +1746,9 @@
     ]
   },
   "tools/weight-calculator.html": {
-    "hash": "3ce79240684aee4b",
+    "hash": "54879900d1b21a37",
     "status": "verified",
-    "verified_by": "Claude Opus 5.6 review of added links, 2026-12-22",
+    "verified_by": "Claude Opus 5.6 review of added cards, 2026-12-22",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": "_specs/weight-calculator.md",
