@@ -398,11 +398,14 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/de-winterize-rv.html": {
-    "hash": "3856494dcedb6d26",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "6f6d4590b9ab4501",
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 source check 2026-12-21 of the claims PR 54 could not read from the cloud: Jayco Alante and Keystone manuals (incl. service table), ready.gov tornadoes and floods. Everything else per the PR 54 fresh-context review. No spec, waived",
+    "verified_at": "2026-12-21",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "guides/food-storage.html": {
     "hash": "1c51cb9e2bb51fd8",
@@ -467,10 +470,13 @@
   },
   "guides/rv-awning-cleaning.html": {
     "hash": "c10eaa65c244d2b2",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "status": "verified",
+    "verified_by": "Recorded from the PR 56 reviews 2026-12-20: fresh-context subagent fact-check of each draft against its sources, then of the whole commit, then of the fixes; all approved. Not re-read at recording time. No spec, waived",
+    "verified_at": "2026-12-21",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "guides/rv-awning-not-working.html": {
     "hash": "20f8aad58509d92d",
@@ -708,11 +714,14 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-hail-and-storm-safety.html": {
-    "hash": "0a83a5456a658f33",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "1313b618bef1826d",
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 source check 2026-12-21 of the claims PR 54 could not read from the cloud: Jayco Alante and Keystone manuals (incl. service table), ready.gov tornadoes and floods. Everything else per the PR 54 fresh-context review. No spec, waived",
+    "verified_at": "2026-12-21",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "guides/rv-heating-off-grid.html": {
     "hash": "7edb3e4c37f6b759",
@@ -848,11 +857,14 @@
     "claims": "7633b08b24580839"
   },
   "guides/rv-propane-leak-test.html": {
-    "hash": "d1d50983bedcb7ab",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "3357f188a3645f54",
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 source check 2026-12-21 of the claims PR 54 could not read from the cloud: Jayco Alante and Keystone manuals (incl. service table), ready.gov tornadoes and floods. Everything else per the PR 54 fresh-context review. No spec, waived",
+    "verified_at": "2026-12-21",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "guides/rv-propane-tank-wont-fill.html": {
     "hash": "9d725c3697f8453d",
@@ -877,11 +889,14 @@
     "claims": "766d76473220c008"
   },
   "guides/rv-roof-inspection.html": {
-    "hash": "d998e40ad744f12d",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "e8a2acab9ef0e116",
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 source check 2026-12-21 of the claims PR 54 could not read from the cloud: Jayco Alante and Keystone manuals (incl. service table), ready.gov tornadoes and floods. Everything else per the PR 54 fresh-context review. No spec, waived",
+    "verified_at": "2026-12-21",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "guides/rv-roof-leak-repair.html": {
     "hash": "2baf55fb267b2242",
@@ -1058,10 +1073,13 @@
   },
   "guides/rv-water-heater-bypass-valve.html": {
     "hash": "ad51dd9f1f9e1ec1",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "status": "verified",
+    "verified_by": "Recorded from the PR 56 reviews 2026-12-20: fresh-context subagent fact-check of each draft against its sources, then of the whole commit, then of the fixes; all approved. Not re-read at recording time. No spec, waived",
+    "verified_at": "2026-12-21",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "guides/rv-water-heater-not-heating.html": {
     "hash": "f77c7830ebeca16a",
@@ -1128,10 +1146,13 @@
   },
   "guides/trailer-brake-adjustment.html": {
     "hash": "252dfd1c65e0f6f9",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "status": "verified",
+    "verified_by": "Recorded from the PR 56 reviews 2026-12-20: fresh-context subagent fact-check of each draft against its sources, then of the whole commit, then of the fixes; all approved. Not re-read at recording time. No spec, waived",
+    "verified_at": "2026-12-21",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "guides/trailer-brakes-required.html": {
     "hash": "27f3ce258c15f792",
