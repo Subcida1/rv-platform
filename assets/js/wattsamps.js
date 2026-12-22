@@ -172,6 +172,7 @@
       : 'Converting ' + fmt(amps, 1) + ' amps.';
 
     host.innerHTML = '<p class="w-naming">' + esc(naming) + '</p>' + rowsFor(watts, amps);
+    if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'watts-to-amps', page: location.pathname });
   }
 
   // The two boxes are one answer, not two. Typing in one clears the

@@ -245,6 +245,7 @@
                              delete answers.thetford_bowl; }
       if (key === 'brand') { delete answers.dometic_pump; delete answers.thetford_bowl; }
       draw();
+      if (!identify(answers).ask && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-toilet-valve', page: location.pathname });
       out.scrollIntoView({ block: 'nearest' });
     });
 

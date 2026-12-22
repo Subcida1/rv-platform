@@ -14,6 +14,15 @@ No secrets, keys, tokens or customer details in here. This file is committed.
 
 <!-- newest first -->
 
+## 2026-12-22
+
+### infra: 14 more tools report a tool_result event to Analytics
+- why: Only snow load and solar sizing reported a result, so nobody could say which tools get used. Growth plan task 0.1, mcp-bridge #22.
+- expect: No search effect. Tool results appear in Analytics within a day of publishing. The weight calculator still reports nothing: its source is a separate private build.
+- files: assets/js/*.js (14 tools), tools/*.html (stamps)
+- tags: analytics
+- commit: 57fd522e6 (unpushed)
+
 ## 2026-09-28
 
 ### style: Print stylesheet: a guide now prints as a document, with its FAQ answers and its sources

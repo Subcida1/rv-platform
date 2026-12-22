@@ -100,6 +100,7 @@
     }
     out += '</div>';
     host.innerHTML = out;
+    if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'state-trailer-brake-laws', page: location.pathname });
   }
 
   function render(code) {
@@ -144,6 +145,7 @@
            'Read the section at the state\'s own site</a></p>';
     out += '</div>';
     host.innerHTML = out;
+    if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'state-trailer-brake-laws', page: location.pathname });
   }
 
   function init() {

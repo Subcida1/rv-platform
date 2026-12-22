@@ -188,6 +188,7 @@
       '<p class="note-sm">See <a href="/guides/rv-tire-replacement">when to replace RV tires</a>, or <a href="/directory/">find a tire shop</a>.</p>';
 
     host.innerHTML = rows;
+    if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'tire-date-code', page: location.pathname });
     paintHow(r);
   }
 

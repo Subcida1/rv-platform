@@ -359,7 +359,8 @@
         var btn = e.target.closest ? e.target.closest('[data-wf]') : null;
         if (!btn) return;
         answers[btn.getAttribute('data-wf')] = btn.getAttribute('data-wf-value');
-        run(host, answers);
+        var done = !run(host, answers).ask;
+        if (done && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-water-filter', page: location.pathname });
         /* Dec 18, 2026: a way back to the first question from any later step. */
         host.insertAdjacentHTML('beforeend', '<p class="tool-save"><button class="btn btn-secondary btn-sm" ' +
           'type="button" data-wf-reset="1">Start over</button></p>');

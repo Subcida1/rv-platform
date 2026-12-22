@@ -105,6 +105,7 @@
    rows += '<div class="w-disclaimer">Estimates from the numbers you entered, using the standard amortization formula. Not a loan offer. The rate a lender actually quotes you is the only one that counts.</div>';
 
    host.innerHTML = rows;
+   if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-loan', page: location.pathname });
  }
 
  ['l-price', 'l-down', 'l-rate'].forEach(function (id) {

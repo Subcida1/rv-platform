@@ -352,6 +352,7 @@
      'Your own measured MPG beats any preset, and the pump is the source of truth.</div>';
 
    host.innerHTML = rows;
+   if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'fuel-cost', page: location.pathname });
  }
 
  ['f-distance', 'f-mpg', 'f-price', 'f-tank'].forEach(function (id) {

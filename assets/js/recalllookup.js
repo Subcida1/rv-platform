@@ -560,6 +560,11 @@
       } catch (e) { /* a file:// page cannot rewrite its URL; nothing breaks if it cannot */ }
     }
 
+    /* Sent before setUrl() puts the VIN in the address. Never add the VIN, make or model here. */
+    function trackResult() {
+      if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-recall-lookup', page: location.pathname });
+    }
+
     function params() {
       var q = (typeof location !== 'undefined') ? (location.hash.indexOf('#vin=') === 0 ? '?' + location.hash.slice(1) : location.search) || '' : '';
       var out = {};
@@ -599,6 +604,7 @@
           complaints: res.complaints,
           askedAs: res.askedAs
         });
+        trackResult();
         setUrl('');
       }).catch(function (e) {
         busy = false;
@@ -664,6 +670,7 @@
             complaints: res.complaints,
             askedAs: res.askedAs
           });
+          trackResult();
           setUrl(vin);
         });
       }).catch(function (e) {
