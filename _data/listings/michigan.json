@@ -2012,6 +2012,35 @@
         "emergency_quote": "Power failure, water leaks, a stuck slide-out or an RV that won't heat? Tell us what happened and where you're parked. Emergency requests are prioritized as availability allows.",
         "roadside_quote": null,
         "licence": null
+      },
+      "ph": [
+        "assets/img/listings/michigan-rv-repair/photo-1.webp"
+      ]
+    },
+    {
+      "n": "Toy Tech Services",
+      "c": "Jones, MI",
+      "p": "(269) 307-8069",
+      "u": "https://toytechservices.com/",
+      "t": "mobile",
+      "e": false,
+      "r": false,
+      "d": "Toy Tech Services is a mobile RV repair business serving northern Indiana and southwest Michigan, starting around Elkhart. Technicians come to a driveway, campsite or storage lot for AC, electrical, roof and leak, slide-out and leveling, furnace, plumbing and water heater work, and offer pre-purchase inspections.",
+      "g": [
+        "mobile tech"
+      ],
+      "base": "Three Rivers",
+      "areas": [
+        "Three Rivers",
+        "Cassopolis",
+        "Sturgis",
+        "Dowagiac"
+      ],
+      "region": "Grand Rapids, Kalamazoo and the west",
+      "reg": "west-mi",
+      "evidence": {
+        "checked": "https://toytechservices.com/",
+        "phone_quote": "(269) 307-8069"
       }
     }
   ]

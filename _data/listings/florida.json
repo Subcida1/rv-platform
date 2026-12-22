@@ -2165,6 +2165,33 @@
           "Yes. Viking RV Services is a mobile RV repair company—we come to you."
         ]
       }
+    },
+    {
+      "n": "Legacy Mobile RV Repair",
+      "c": "Palm Harbor, FL",
+      "p": "(708) 268-9472",
+      "u": "https://legacymobilervrepair.com/",
+      "t": "mobile",
+      "e": false,
+      "r": false,
+      "d": "Legacy Mobile RV Repair sends RVTI-certified technicians to campsites, driveways and storage lots in Pinellas, Pasco and Hillsborough counties. It lists AC, electrical, plumbing, slide-out and leveling, awning, generator and appliance repair.",
+      "g": [
+        "mobile tech"
+      ],
+      "base": "Palm Harbor",
+      "areas": [
+        "Palm Harbor",
+        "Tarpon Springs",
+        "Dunedin",
+        "Clearwater",
+        "Lutz"
+      ],
+      "region": "Tampa, Sarasota and the Gulf coast",
+      "reg": "tampa-fl",
+      "evidence": {
+        "checked": "https://legacymobilervrepair.com/",
+        "phone_quote": "(708) 268-9472"
+      }
     }
   ]
 }
