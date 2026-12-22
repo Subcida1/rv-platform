@@ -379,5 +379,15 @@
     }
    ]
   }
- ]
+ ],
+ "back": [
+  "guides/winterize-plumbing",
+  "Full winterizing guide"
+ ],
+ "desc": "Tick-off RV winterizing checklist. Pick antifreeze or compressed air and your water heater type, and see only the steps that apply to your RV.",
+ "warn": [
+  "Use only non-toxic RV antifreeze (propylene glycol).",
+  "Automotive antifreeze is poison."
+ ],
+ "after": "In spring, follow <a href=\"checklists/spring\">the spring checklist</a>. Already froze? Start with <a href=\"guides/freeze-damage-triage\">freeze damage triage</a>. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>."
 }

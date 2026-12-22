@@ -1,0 +1,526 @@
+{
+ "id": "spring",
+ "title": "RV spring checklist",
+ "desc": "Tick-off RV spring checklist. Choose your RV type and equipment, then work through water, power, propane, roof, tires and brakes in order.",
+ "back": [
+  "guides/spring-rv-checklist",
+  "Full spring guide"
+ ],
+ "warn": [
+  "Look for damage and leak test the propane before you light anything.",
+  "If a carbon monoxide alarm sounds, get everyone outside and call 911."
+ ],
+ "after": "Full detail is in <a href=\"guides/de-winterize-rv\">how to de-winterize an RV</a>. Heading out? Read <a href=\"guides/rv-trip-planner\">the trip planner</a>. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "towable",
+     "Trailer or fifth wheel"
+    ],
+    [
+     "motorhome",
+     "Motorhome"
+    ]
+   ]
+  },
+  {
+   "key": "stored",
+   "label": "How were the water lines winterized?",
+   "choices": [
+    [
+     "antifreeze",
+     "RV antifreeze"
+    ],
+    [
+     "air",
+     "Air or drained only"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "slides",
+   "Slide-outs"
+  ],
+  [
+   "awning",
+   "Awning"
+  ],
+  [
+   "generator",
+   "Generator"
+  ],
+  [
+   "solar",
+   "Solar"
+  ],
+  [
+   "lithium",
+   "Lithium battery"
+  ],
+  [
+   "jacks",
+   "Leveling jacks or power steps"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Water heater drain plug or anode rod",
+   "note": "Check the old rod before you reuse it.",
+   "when": []
+  },
+  {
+   "item": "Water filter cartridge",
+   "note": "Fit a new one for the season.",
+   "when": []
+  },
+  {
+   "item": "Unscented household bleach",
+   "note": "For sanitizing the fresh system.",
+   "when": []
+  },
+  {
+   "item": "Tire pressure gauge and torque wrench",
+   "note": "Use the figures in your manual.",
+   "when": []
+  },
+  {
+   "item": "Roof sealant that matches your roof",
+   "note": "Check the roof material first.",
+   "when": []
+  }
+ ],
+ "groups": [
+  {
+   "name": "Look for winter damage",
+   "steps": [
+    {
+     "id": "stains",
+     "text": "Check ceilings and walls for stains, soft spots and bubbles",
+     "link": [
+      "guides/rv-roof-leak-repair",
+      "Roof leak help"
+     ]
+    },
+    {
+     "id": "mice",
+     "text": "Look for mice and nests. Do not sweep or vacuum droppings: air out, wear gloves and soak them first"
+    },
+    {
+     "id": "vents",
+     "text": "Clear nests from the furnace, water heater and fridge vents"
+    },
+    {
+     "id": "freeze",
+     "text": "Look for cracked fittings, a split pump or drips underneath",
+     "link": [
+      "guides/freeze-damage-triage",
+      "If something froze"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Water",
+   "steps": [
+    {
+     "id": "drains",
+     "text": "Close the drains, set any pump winterizing valve back to the tank, and refit the heater plug or anode rod. Keep the heater off and bypassed",
+     "link": [
+      "tools/rv-anode-rod",
+      "Which anode rod"
+     ],
+     "aff": "anode rod, drain plug"
+    },
+    {
+     "id": "flush",
+     "text": "Fill the fresh tank and run cold then hot at every tap, shower, toilet, ice maker and washer line until clear",
+     "link": [
+      "guides/de-winterize-rv",
+      "De-winterizing steps"
+     ],
+     "when": [
+      "antifreeze"
+     ]
+    },
+    {
+     "id": "fill",
+     "text": "Fill the fresh tank and run water to every tap, shower, toilet, ice maker and washer line",
+     "link": [
+      "guides/de-winterize-rv",
+      "De-winterizing steps"
+     ],
+     "when": [
+      "air"
+     ]
+    },
+    {
+     "id": "sanitize",
+     "text": "Sanitize the fresh tank and lines, then flush",
+     "link": [
+      "guides/de-winterize-rv",
+      "Bleach amounts"
+     ],
+     "aff": "bleach, sanitizer"
+    },
+    {
+     "id": "heater",
+     "text": "Take the heater out of bypass and fill it until a hot tap runs a steady stream",
+     "link": [
+      "guides/rv-water-heater-bypass-valve",
+      "Bypass help"
+     ]
+    },
+    {
+     "id": "leaks",
+     "text": "Close every tap, let the pump stop, then listen for it cycling",
+     "link": [
+      "guides/rv-water-pump-wont-prime",
+      "Pump help"
+     ]
+    },
+    {
+     "id": "filter",
+     "text": "Fit a new water filter cartridge",
+     "link": [
+      "tools/rv-water-filter",
+      "Which filter fits"
+     ],
+     "aff": "filter cartridge"
+    },
+    {
+     "id": "tanks",
+     "text": "Dump the gray and black tanks, close the valves and put water in the drain traps",
+     "link": [
+      "guides/rv-black-tank-routine",
+      "Tank routine"
+     ],
+     "aff": "holding tank treatment"
+    }
+   ]
+  },
+  {
+   "name": "Batteries and power",
+   "steps": [
+    {
+     "id": "volts",
+     "text": "Read the battery voltage before charging. Wear eye protection",
+     "link": [
+      "guides/battery-winter-storage",
+      "Voltage table"
+     ],
+     "aff": "multimeter"
+    },
+    {
+     "id": "cold",
+     "text": "Do not charge a lithium battery below the maker's limit (41\u00b0F for Victron)",
+     "link": [
+      "guides/rv-lithium-battery-not-charging",
+      "Lithium help"
+     ],
+     "when": [
+      "lithium"
+     ]
+    },
+    {
+     "id": "terms",
+     "text": "Clean the terminals, check flooded battery water, and reconnect positive first",
+     "aff": "terminal brush, distilled water"
+    },
+    {
+     "id": "chassis",
+     "text": "Check the chassis battery",
+     "link": [
+      "guides/rv-chassis-battery-and-charging",
+      "Chassis battery"
+     ],
+     "when": [
+      "motorhome"
+     ]
+    },
+    {
+     "id": "cord",
+     "text": "Check the shore cord and plug for burn marks, then plug in",
+     "link": [
+      "guides/rv-outlets-not-working",
+      "Outlet help"
+     ],
+     "aff": "surge protector"
+    },
+    {
+     "id": "solar",
+     "text": "Reconnect solar after the battery, following your controller's manual",
+     "link": [
+      "guides/rv-solar-not-charging",
+      "Solar help"
+     ],
+     "when": [
+      "solar"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Propane and alarms",
+   "steps": [
+    {
+     "id": "cyl",
+     "text": "Check cylinders for rust, dents or leaks. Portable cylinders need requalifying 12 years after their date"
+    },
+    {
+     "id": "leak",
+     "text": "With appliances off, open the valve slowly and soap test. Bubbles: close it and light nothing",
+     "link": [
+      "guides/rv-propane-leak-test",
+      "How to leak test"
+     ]
+    },
+    {
+     "id": "alarms",
+     "text": "Test the LP, CO and smoke alarms and check their replacement dates",
+     "link": [
+      "guides/rv-propane-detector-beeping",
+      "Alarm help"
+     ],
+     "aff": "LP and CO alarm, smoke alarm, batteries"
+    },
+    {
+     "id": "extinguisher",
+     "text": "Check the fire extinguisher gauge and pin",
+     "aff": "fire extinguisher"
+    }
+   ]
+  },
+  {
+   "name": "Appliances",
+   "steps": [
+    {
+     "id": "stove",
+     "text": "Light a stove burner first to confirm gas is reaching the RV"
+    },
+    {
+     "id": "furnace",
+     "text": "Run the furnace",
+     "link": [
+      "guides/rv-propane-furnace-wont-light",
+      "Will not light"
+     ]
+    },
+    {
+     "id": "wh",
+     "text": "Turn on the water heater only once it is full",
+     "link": [
+      "guides/rv-water-heater-not-heating",
+      "Not heating"
+     ]
+    },
+    {
+     "id": "fridge",
+     "text": "Run the fridge a day ahead on each power source",
+     "link": [
+      "guides/rv-refrigerator-not-cooling",
+      "Not cooling"
+     ]
+    },
+    {
+     "id": "ac",
+     "text": "Remove the AC cover, clean the filter and run it",
+     "link": [
+      "guides/rv-air-conditioner-not-cooling",
+      "Not cooling"
+     ],
+     "aff": "AC filter, roof AC cover"
+    },
+    {
+     "id": "gen",
+     "text": "Check generator oil and exhaust, then run it under load",
+     "link": [
+      "guides/rv-generator-not-charging",
+      "Generator help"
+     ],
+     "when": [
+      "generator"
+     ],
+     "aff": "generator oil, filters"
+    }
+   ]
+  },
+  {
+   "name": "Roof and body",
+   "steps": [
+    {
+     "id": "roof",
+     "text": "Check roof seams, vents and skylights for cracked sealant",
+     "link": [
+      "guides/rv-roof-inspection",
+      "Roof inspection"
+     ],
+     "aff": "roof sealant"
+    },
+    {
+     "id": "slides",
+     "text": "Clear the slide roofs, run each slide and check the seals",
+     "link": [
+      "guides/rv-slide-out-leaking",
+      "Slide help"
+     ],
+     "when": [
+      "slides"
+     ],
+     "aff": "seal conditioner"
+    },
+    {
+     "id": "awning",
+     "text": "Open the awning on a calm, dry day and check for tears and mildew",
+     "link": [
+      "guides/rv-awning-not-working",
+      "Awning help"
+     ],
+     "when": [
+      "awning"
+     ],
+     "aff": "awning cleaner"
+    },
+    {
+     "id": "windows",
+     "text": "Check windows and the entry door",
+     "link": [
+      "guides/rv-window-leaking",
+      "Window leaks"
+     ]
+    },
+    {
+     "id": "jacks",
+     "text": "Run the entry steps and leveling jacks once",
+     "link": [
+      "guides/rv-leveling-jacks-not-working",
+      "Jack help"
+     ],
+     "when": [
+      "jacks"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tires, brakes and hitch",
+   "steps": [
+    {
+     "id": "age",
+     "text": "Read every tire date code, spare included. Goodyear says replace at six years",
+     "link": [
+      "tools/tire-date-code",
+      "Decode the date"
+     ],
+     "aff": "tires"
+    },
+    {
+     "id": "psi",
+     "text": "Set cold tire pressure from the tire maker or certification label",
+     "link": [
+      "tools/tire-pressure-by-load",
+      "Pressure by load"
+     ],
+     "aff": "tire gauge, inflator"
+    },
+    {
+     "id": "lugs",
+     "text": "Torque the lug nuts to your manual's figure",
+     "aff": "torque wrench"
+    },
+    {
+     "id": "bearings",
+     "text": "Check when the wheel bearings are due",
+     "link": [
+      "guides/rv-trailer-wheel-bearings",
+      "Bearings"
+     ],
+     "when": [
+      "towable"
+     ]
+    },
+    {
+     "id": "brakes",
+     "text": "Test trailer brakes at walking pace. Pull the breakaway pin to check they lock, then put it back",
+     "link": [
+      "guides/trailer-brakes-required",
+      "Brake rules"
+     ],
+     "when": [
+      "towable"
+     ]
+    },
+    {
+     "id": "engine",
+     "text": "Check oil, coolant, brake fluid, belts, hoses and wipers, and test the brakes before driving",
+     "link": [
+      "guides/rv-engine-overheating",
+      "Overheating"
+     ],
+     "when": [
+      "motorhome"
+     ]
+    },
+    {
+     "id": "lights",
+     "text": "Check the hitch, chains and every light with a helper",
+     "link": [
+      "guides/rv-level-towing-setup",
+      "Towing setup"
+     ],
+     "when": [
+      "towable"
+     ]
+    },
+    {
+     "id": "mlights",
+     "text": "Check every light, plus the hitch if you tow a car",
+     "when": [
+      "motorhome"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Before the first trip",
+   "steps": [
+    {
+     "id": "papers",
+     "text": "Check registration and insurance dates"
+    },
+    {
+     "id": "recalls",
+     "text": "Look up recalls by VIN",
+     "link": [
+      "tools/rv-recall-lookup",
+      "Recall lookup"
+     ]
+    },
+    {
+     "id": "walk",
+     "text": "Do a walkaround",
+     "link": [
+      "guides/rv-pre-trip-walkaround",
+      "Walkaround checklist"
+     ]
+    },
+    {
+     "id": "weigh",
+     "text": "Weigh the loaded RV",
+     "link": [
+      "tools/weight-calculator",
+      "Weight calculator"
+     ]
+    },
+    {
+     "id": "short",
+     "text": "Make the first trip short. Recheck lug torque at 10, 25 and 50 miles, or as your manual says"
+    }
+   ]
+  }
+ ]
+}

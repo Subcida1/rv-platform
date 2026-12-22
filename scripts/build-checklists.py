@@ -10,15 +10,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 E = lambda s: html.escape(s, quote=False)
-DESC = "Tick-off RV winterizing checklist. Pick antifreeze or compressed air and your water heater type, and see only the steps that apply to your RV."
 
 def when(x):
     return ' data-when="%s"' % " ".join(x["when"]) if x.get("when") else ""
 
+
 def body(d):
-    o = ['<div class="wrap page-intro w-820">\n <a href="/guides/winterize-plumbing" class="btn btn-ghost back">← Full winterizing guide</a>\n <h1>%s</h1>\n <p class="lede">%s</p>\n <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Your ticks stay on this device. Bookmark this page.</p>\n </div>' % (E(d["title"]), DESC),
+    o = ['<div class="wrap page-intro w-820">\n <a href="/%s" class="btn btn-ghost back">← %s</a>\n <h1>%s</h1>\n <p class="lede">%s</p>\n <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Your ticks stay on this device. Bookmark this page.</p>\n </div>' % (d["back"][0], E(d["back"][1]), E(d["title"]), E(d["desc"])),
          '<div class="sec prose">\n <div class="wrap narrow" id="cl">',
-         '<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>\n<b>Use only non-toxic RV antifreeze (propylene glycol).</b> Automotive antifreeze is poison.</div>']
+         '<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>\n<b>%s</b> %s</div>' % tuple(map(E, d["warn"]))]
     for q in d["options"]:
         o.append('<fieldset><legend>%s</legend>' % E(q["label"]))
         for i, (v, label) in enumerate(q["choices"]):
@@ -37,7 +37,7 @@ def body(d):
         o.append('</section>')
     o.append('<p><button type="button" class="btn btn-ghost" id="cl-reset">Clear all ticks</button></p>\n<h2>What you need</h2>\n<ul>')
     o += ['<li%s><b>%s.</b> %s</li>' % (when(g), E(g["item"]), E(g["note"])) for g in d["gear"]]
-    o.append('</ul>\n<p>In spring, follow <a href="guides/de-winterize-rv">de-winterizing</a>. Already froze? Start with <a href="guides/freeze-damage-triage">freeze damage triage</a>. Want it done for you? <a href="/directory/">Find an RV technician</a>.</p>\n </div>\n </div>')
+    o.append('</ul>\n<p>%s</p>\n </div>\n </div>' % d["after"])
     return "\n".join(o)
 
 STYLE = """<style>
@@ -77,7 +77,7 @@ def main():
         head = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', "", head, flags=re.S)
         head = head.replace("https://originrv.com/guides/winterize-plumbing", url)
         head = re.sub(r"<title>.*?</title>", "<title>%s | OriginRV</title>" % d["title"], head)
-        head = re.sub(r'((?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*', lambda m: m[1] + DESC, head)
+        head = re.sub(r'((?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*', lambda m: m[1] + d["desc"], head)
         head = re.sub(r'((?:property="og:title"|name="twitter:title") content=")[^"]*', lambda m: m[1] + d["title"], head)
         head = head.replace('content="article"', 'content="website"')
         top = rest.split('<main id="main">', 1)[0]
