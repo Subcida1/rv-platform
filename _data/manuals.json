@@ -1795,12 +1795,12 @@
       "title": "Lippert document center: awnings and slide-outs",
       "url": "https://support.lci1.com/documentation/",
       "key": "product category",
-      "covers": "one document center where awnings and slide-outs are separate categories, alongside Furrion, Girard, Power Gear and Bigfoot",
+      "covers": "one document center where awnings and slide-outs are separate categories, including Solera awnings and Schwintek In-Wall and Kwikee slide-outs, alongside Furrion, Girard, Power Gear and Bigfoot; Kwikee steps are under steps",
       "gate": "none",
       "link_stability": "re_resolve",
       "status": "verified",
       "note": "merged from 3 rows that all pointed here under brand-specific titles; the page lists categories rather than deep links",
-      "checked": "2026-09-21"
+      "checked": "2026-12-21"
     },
     {
       "brand": "Zip Dee",
@@ -1905,11 +1905,13 @@
       "title": "Ford Pro upfit publications",
       "url": "https://fordpro.com/en-us/upfit/publications/",
       "key": "model year and vehicle line",
-      "covers": "F-53, F-59, E-350/450 and F-600 Body Builder Layout Books and BEMMs",
+      "covers": "F-53, F-59, E-Series, F-600 and Transit Body Builder Layout Books and BEMMs",
       "gate": "none",
       "link_stability": "library_page_only",
       "status": "unverified",
-      "checked": "2026-09-21"
+      "checked": "2026-12-21",
+      "check": "browser",
+      "note": "Browser, 2026-12-21: model filter lists Transit, E-Transit, Transit Connect. Individual Transit documents not opened. Refuses curl."
     },
     {
       "brand": "Chevrolet / GMC",
@@ -2174,6 +2176,217 @@
       "link_stability": "library_page_only",
       "status": "verified",
       "checked": "2026-10-17"
+    },
+    {
+      "brand": "Progressive Industries",
+      "host": "Navico Group",
+      "system": "power-and-electrical",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "installation"
+      ],
+      "title": "Progressive Industries EMS and surge protector manuals",
+      "url": "https://www.navico.com/progressive-industries/resources",
+      "key": "model number (EMS-PT30X, SSP-50XL)",
+      "covers": "portable and hardwired EMS units and Smart Surge Protectors, plus the hardwired error code chart",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "both",
+      "checked": "2026-12-21",
+      "status": "verified"
+    },
+    {
+      "brand": "Southwire Surge Guard",
+      "host": "Southwire",
+      "system": "power-and-electrical",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "spec-sheet"
+      ],
+      "title": "Southwire Surge Guard product pages and documents",
+      "url": "https://www.southwire.com/recreational-power",
+      "key": "model number (44270, 34931)",
+      "covers": "Surge Guard portable units and transfer switches: warranty and training documents, operating manuals on some product pages",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-21",
+      "status": "verified"
+    },
+    {
+      "brand": "Hughes Autoformers",
+      "host": "Power Watchdog",
+      "system": "power-and-electrical",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "installation"
+      ],
+      "title": "Power Watchdog surge protector product manuals",
+      "url": "https://www.powerwatchdog.com/surge-protectors",
+      "key": "product (generation, amperage, portable or hardwired)",
+      "covers": "Power Watchdog Gen I and Gen II surge protectors, portable and hardwired",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-21",
+      "status": "unverified"
+    },
+    {
+      "brand": "Hughes Autoformers",
+      "host": "Power Watchdog",
+      "system": "power-and-electrical",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "installation"
+      ],
+      "title": "Hughes 30 amp voltage booster instructions",
+      "url": "https://www.powerwatchdog.com/30-amp-voltage-support-details/manuals",
+      "key": "product",
+      "covers": "the 30 amp surge protecting voltage booster (autoformer)",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-21",
+      "status": "verified"
+    },
+    {
+      "brand": "Carefree of Colorado",
+      "host": "Carefree of Colorado",
+      "system": "exterior-and-body",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "installation",
+        "service-and-repair",
+        "parts-and-breakdown"
+      ],
+      "title": "Carefree of Colorado awning manuals by product",
+      "url": "https://www.carefreeofcolorado.com/rv-products/rv-awnings/",
+      "key": "awning model",
+      "covers": "patio, box, slide-out and camper awnings: owner, installation and service manuals and parts lists",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-21",
+      "status": "verified"
+    },
+    {
+      "brand": "EternaBond",
+      "host": "H.B. Fuller",
+      "system": "exterior-and-body",
+      "kind": "library",
+      "doc_types": [
+        "installation"
+      ],
+      "title": "EternaBond RV roof tape application instructions",
+      "url": "https://eternabond.hbfuller.com/en/rv",
+      "key": "none, one instruction sheet",
+      "covers": "EternaBond roof seam and leak repair tape",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-21",
+      "status": "verified"
+    },
+    {
+      "brand": "Motion Windows",
+      "host": "Motion Windows",
+      "system": "exterior-and-body",
+      "kind": "library",
+      "doc_types": [
+        "installation"
+      ],
+      "title": "Motion Windows measuring and installation guides",
+      "url": "https://www.motionwindows.com/guides-tools/",
+      "key": "none, general guides",
+      "covers": "replacement RV windows: how to measure and install",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-21",
+      "status": "verified"
+    },
+    {
+      "brand": "Equal-i-zer",
+      "host": "Progress Mfg",
+      "system": "towing-and-running-gear",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "installation"
+      ],
+      "title": "Equal-i-zer hitch owner's manuals and installation guides",
+      "url": "https://www.equalizerhitch.com/support/",
+      "key": "hitch rating (4K, 6K-14K, 16K)",
+      "covers": "Equal-i-zer weight distribution and sway control hitches",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-21",
+      "status": "verified"
+    },
+    {
+      "brand": "Goodyear",
+      "host": "Goodyear Commercial Tire",
+      "system": "towing-and-running-gear",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "spec-sheet"
+      ],
+      "title": "Goodyear RV tire inflation guide and engineering data book",
+      "url": "https://www.goodyeartrucktires.com/en_US/support/resources.html",
+      "key": "tire size and load range",
+      "covers": "motorhome tire care and load by inflation pressure, G670 RV line",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-21",
+      "status": "verified"
+    },
+    {
+      "brand": "B&W",
+      "host": "B&W Trailer Hitches",
+      "system": "towing-and-running-gear",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "installation"
+      ],
+      "title": "B&W fifth wheel hitch documents",
+      "url": "https://www.bwtrailerhitches.com/pages/fifth-wheel-documents",
+      "key": "kit number (RVK3500) or hitch model",
+      "covers": "Companion and Patriot fifth wheel hitches and RVK installation kits",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "browser",
+      "note": "Seen in browser 2026-12-21: installation instructions per RVK kit and Companion, Slider, OEM and Patriot owner's manuals. Fifth wheel only, no gooseneck. Refuses curl.",
+      "checked": "2026-12-21",
+      "status": "verified"
+    },
+    {
+      "brand": "Ram",
+      "host": "Ram Canada",
+      "system": "chassis-and-drivetrain",
+      "kind": "library",
+      "doc_types": [
+        "installation",
+        "wiring-diagram",
+        "spec-sheet"
+      ],
+      "title": "Ram Body Builder's Guide (Canada)",
+      "url": "https://www.ramtruck.ca/en/body-builder/guide",
+      "key": "model year and nameplate",
+      "covers": "2017 to 2020 Ram 1500, HD, Chassis Cab, ProMaster and ProMaster City body builder documents",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-21",
+      "status": "verified"
     }
   ],
   "brands": [

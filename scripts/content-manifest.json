@@ -922,15 +922,13 @@
   },
   "guides/rv-slide-out-leaking.html": {
     "hash": "f33a94eaa9eab610",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "c78a8031f12fba7c",
-    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
-    "invalidated_at": "2026-12-17"
+    "claims": "c78a8031f12fba7c"
   },
   "guides/rv-slide-out-not-working.html": {
     "hash": "5c26f9a202ed13c3",
@@ -1441,39 +1439,33 @@
   },
   "tools/rv-anode-rod.html": {
     "hash": "3d4d6942682f015c",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": [],
-    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
-    "invalidated_at": "2026-12-17"
+    "claims": []
   },
   "tools/rv-appliance-board-finder.html": {
-    "hash": "ea657ab5738203ee",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "5cfd0ff23420a21e",
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": [],
-    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
-    "invalidated_at": "2026-12-17"
+    "claims": []
   },
   "tools/rv-converter-finder.html": {
-    "hash": "f572b2e9e7cb7193",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "7db01996ca207aac",
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": [],
-    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
-    "invalidated_at": "2026-12-17"
+    "claims": []
   },
   "tools/rv-loan.html": {
     "hash": "566f66ac3b6fde34",
@@ -1516,10 +1508,10 @@
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "84d4dca4dd3c4c50",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "906b393d1d10282f",
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": "_specs/shore-power-load.md",
     "spec_waived": false,
@@ -1596,21 +1588,17 @@
         "by": null,
         "at": null
       }
-    ],
-    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
-    "invalidated_at": "2026-12-17"
+    ]
   },
   "tools/snow-load.html": {
-    "hash": "61ec9d849df01468",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "8ebaa2a9e92f8b87",
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": [],
-    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
-    "invalidated_at": "2026-12-17"
+    "claims": []
   },
   "tools/solar-sizing.html": {
     "hash": "39f566c9bb21ace7",
@@ -1623,28 +1611,24 @@
     "claims": []
   },
   "tools/state-trailer-brake-laws.html": {
-    "hash": "d71d0befa6da84d7",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "f1b6c26ba3d51cab",
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": [],
-    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
-    "invalidated_at": "2026-12-17"
+    "claims": []
   },
   "tools/tire-date-code.html": {
     "hash": "f93d14aed6e3ee3e",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "0236e49d3d18ccd8",
-    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
-    "invalidated_at": "2026-12-17"
+    "claims": "0236e49d3d18ccd8"
   },
   "tools/tire-pressure-by-load.html": {
     "hash": "f4d54a0acc893fc5",
@@ -1663,10 +1647,10 @@
     "claims": []
   },
   "tools/watts-to-amps.html": {
-    "hash": "4b1dae0092344eb0",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "3501adc50966f8bc",
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": "_specs/watts-to-amps.md",
     "spec_waived": false,
@@ -1759,9 +1743,7 @@
         "by": null,
         "at": null
       }
-    ],
-    "invalidated_by": "Safety wording fix from the Duet review, approved by T on 2026-12-17; the new wording needs independent re-verification",
-    "invalidated_at": "2026-12-17"
+    ]
   },
   "tools/weight-calculator.html": {
     "hash": "05fb93208a371599",
