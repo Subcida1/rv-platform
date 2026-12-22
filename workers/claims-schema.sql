@@ -46,7 +46,9 @@ CREATE TABLE IF NOT EXISTS claims (
     confirmed_at     INTEGER,
     decided_at       INTEGER,
     decision_note    TEXT,
-    new_desc         TEXT                   -- PENDING description, never rendered
+    new_desc         TEXT,                  -- PENDING description, never rendered
+    reminders_n      INTEGER NOT NULL DEFAULT 0,  -- confirm reminders sent, never more than 2
+    reminded_at      INTEGER
 );
 
 CREATE INDEX IF NOT EXISTS claims_listing ON claims(listing_key, status);

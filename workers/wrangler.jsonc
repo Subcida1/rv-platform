@@ -32,6 +32,8 @@
   "name": "originrv-claim",
   "main": "claim-form.js",
   "compatibility_date": "2026-09-21",
+  // Once a day, 17:00 UTC (10am Pacific): the confirm reminders.
+  "triggers": { "crons": ["0 17 * * *"] },
   "send_email": [
     { "name": "EMAIL" }
   ],
