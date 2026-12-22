@@ -468,6 +468,18 @@ window.RV_LISTINGS_MI = [
    "holland",
    "rockford",
    "grand haven"
-  ],  "region": "West Michigan",  "spec": null,  "reg": "west-mi",  "own": true,  "id": "biz-899169ca99"
+  ],  "region": "West Michigan",  "spec": null,  "reg": "west-mi",  "ph": [
+   "assets/img/listings/michigan-rv-repair/photo-1.webp"
+  ],  "own": true,  "id": "biz-899169ca99"
+ },
+ {  "n": "Toy Tech Services",  "c": "Jones, MI",  "p": "(269) 307-8069",  "u": "https://toytechservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Toy Tech Services is a mobile RV repair business serving northern Indiana and southwest Michigan, starting around Elkhart. Technicians come to a driveway, campsite or storage lot for AC, electrical, roof and leak, slide-out and leveling, furnace, plumbing and water heater work, and offer pre-purchase inspections.",  "g": [
+   "mobile tech"
+  ],  "base": "jones",  "areas": [
+   "jones",
+   "three rivers",
+   "cassopolis",
+   "sturgis",
+   "dowagiac"
+  ],  "region": "Grand Rapids, Kalamazoo and the west",  "reg": "west-mi",  "id": "biz-2b75553999"
  }
 ];

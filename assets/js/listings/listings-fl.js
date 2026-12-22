@@ -518,5 +518,15 @@ window.RV_LISTINGS_FL = [
  {  "n": "Viking RV Services",  "c": "Port Orange, FL",  "p": "(406) 607-7396",  "u": "https://vikingrvservices.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Viking RV Services is a family-owned mobile RV repair business that has served Port Orange and Central Florida since 2014. Technicians come to the customer at home, an RV park, campground, or storage facility, and service air conditioning, appliances, electrical, plumbing, awnings, slide-outs, hydraulic systems, roof repairs, inspections, and maintenance, with after-hours and emergency service available.",  "g": [
    "mobile tech"
   ],  "base": "port orange",  "areas": [],  "region": "Volusia County",  "spec": null,  "reg": "orlando-fl",  "id": "biz-88087866eb"
+ },
+ {  "n": "Legacy Mobile RV Repair",  "c": "Palm Harbor, FL",  "p": "(708) 268-9472",  "u": "https://legacymobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Legacy Mobile RV Repair sends RVTI-certified technicians to campsites, driveways and storage lots in Pinellas, Pasco and Hillsborough counties. It lists AC, electrical, plumbing, slide-out and leveling, awning, generator and appliance repair.",  "g": [
+   "mobile tech"
+  ],  "base": "palm harbor",  "areas": [
+   "palm harbor",
+   "tarpon springs",
+   "dunedin",
+   "clearwater",
+   "lutz"
+  ],  "region": "Tampa, Sarasota and the Gulf coast",  "reg": "tampa-fl",  "id": "biz-424a450ae9"
  }
 ];
