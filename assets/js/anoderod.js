@@ -274,7 +274,8 @@
         var btn = t.closest ? t.closest('[data-ar]') : null;
         if (!btn) return;
         answers[btn.getAttribute('data-ar')] = btn.getAttribute('data-ar-value');
-        draw(hosts, answers);
+        var done = !draw(hosts, answers).ask;
+        if (done && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-anode-rod', page: location.pathname });
       });
     });
   }

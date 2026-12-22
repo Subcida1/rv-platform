@@ -493,6 +493,7 @@ function update() {
    rows += '<div class="w-disclaimer">Estimates from label figures. Cold cuts lead-acid capacity, high discharge rates cut it further, and an inverter running 120-volt gear adds its own losses. The battery monitor, if you have one, is the source of truth.</div>';
 
    host.innerHTML = rows;
+   if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'battery-runtime', page: location.pathname });
 
    /* The live line under the bank controls, from the same numbers the rows use, so on a phone the
       reader sees the effect of a choice where they made it without scrolling to the answers. */

@@ -148,6 +148,7 @@
 
     rows += '<div class="w-disclaimer">Estimates from published typical figures. The label on your own appliance wins, and the pedestal breaker is the source of truth.</div>';
     host.innerHTML = rows;
+    if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'shore-power-load', page: location.pathname });
   }
 
   var svc = $('e-service');

@@ -213,6 +213,7 @@
         ? render({ step: 'found', matches: res.matches, exact: res.exact })
         : render({ step: 'none', query: q });
       out.scrollIntoView({ block: 'nearest' });
+      if (res.matches.length && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-converter-finder', page: location.pathname });
     }
 
     out.addEventListener('click', function (e) {

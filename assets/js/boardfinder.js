@@ -267,6 +267,7 @@
       out.innerHTML = res.matches.length ? render({ step: 'found', matches: res.matches, query: q })
                                          : render({ step: 'none', query: q });
       out.scrollIntoView({ block: 'nearest' });
+      if (res.matches.length && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-appliance-board-finder', page: location.pathname });
     }
 
     out.addEventListener('click', function (e) {

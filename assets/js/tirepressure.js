@@ -309,6 +309,7 @@
       'The answer is only as good as the weights, so weigh each wheel position where you can.</div>' +
       '<p class="note-sm">Check how old these tires are with the <a href="/tools/tire-date-code">tire date code decoder</a>, or <a href="/directory/">find a tire shop</a>.</p>';
     out.innerHTML = html;
+    if ((over || good.length) && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'tire-pressure-by-load', page: location.pathname });
   }
 
   // Restore saved inputs.
