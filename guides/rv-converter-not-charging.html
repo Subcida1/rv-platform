@@ -73,8 +73,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <b>Both readings run the converter with its battery load removed.</b> With the cables off the battery there is nothing to buffer the coach's 12 volt loads, so lights and fans can behave oddly and the converter carries the whole load on its own. Keep the meter on it for seconds rather than minutes, and reconnect the cables before anything else is switched on.</div>
 
 <ol class="fix-steps">
-<li><b>Disconnect the battery cables and read the converter output.</b> Switch off the 12-volt loads and the battery disconnect, then take the negative cable off first and the positive second. Tape or cover the cable ends so they cannot touch each other or the frame. When you are done, reconnect positive first, then negative. You want the pass figure, around 13.6 volts.</li>
-<li><b>Read across the disconnected positive and negative battery leads.</b> You should see the same figure. If it is missing, Progressive Dynamics says the leads are the problem: check the inline fuse in the positive lead near the battery.</li>
+<li><b>Disconnect the battery cables and read the converter output.</b> First unplug shore power and switch off the generator, solar and the 12-volt loads. Take the negative cable off first and the positive second, and cover the cable ends so they cannot touch each other or the frame. Leave the battery disconnect switch on, or it can hide the converter from the cables. Then plug in and read. You want the pass figure, around 13.6 volts.</li>
+<li><b>Read across the disconnected positive and negative battery leads.</b> You should see the same figure. If it is missing, Progressive Dynamics says the leads are the problem: check the inline fuse in the positive lead near the battery. When both readings are done, unplug again, then reconnect positive first, then negative.</li>
 <li><b>Both correct?</b> No open circuit. Check the battery and its connections. A corroded terminal, a few-strand cable or a dirty switch contact passes full voltage unloaded and still delivers nothing under charge current.</li>
 <li><b>Correct at the converter, nothing at the cables?</b> The converter is fine and something between them is open. Do not replace it.</li>
 <li><b>Low but not zero at the converter?</b> Suspect the converter: the path can only subtract voltage.</li>
@@ -282,7 +282,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <h3 id="sources">Sources</h3>
  <ul>
   <li><a href="https://www.wfcotech.com/support/faq/" target="_blank" rel="noopener">WFCO converter support FAQ</a>: the converter-first diagnostic rule, the AC-supply and reverse-polarity fault points, and the charging-profile figures.</li>
-  <li><a href="https://www.progressivedyn.com/frequently-asked-questions" target="_blank" rel="noopener">Progressive Dynamics FAQ</a>: battery size should not be less than the converter size in amps.</li>
   <li><a href="https://www.progressivedyn.com/service/troubleshooting-guides/power-converters/" target="_blank" rel="noopener">Progressive Dynamics converter troubleshooting guide</a>: the two-step test order, output voltage first and AC input voltage second.</li>
   <li><a href="https://www.wfcotech.com/wp-content/uploads/2024/08/NEW_8700_AD_SERIES_Manual_7-24.pdf" target="_blank" rel="noopener">WFCO WF-8700-AD series manual (PDF)</a>: the auto-detect charging profiles for lead-acid and lithium.</li>
   <li><a href="https://www.wfcotech.com/wp-content/uploads/2023/01/9800-Series-Manual.pdf" target="_blank" rel="noopener">WFCO WF-9800 series converter manual (PDF)</a>: terminal ratings and the output-voltage figures.</li>
