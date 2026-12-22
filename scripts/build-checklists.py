@@ -27,7 +27,7 @@ def body(d):
             o.append('<p>%s</p>' % E(q["note"]))
         o.append('</fieldset>')
     o.append('<fieldset><legend>Does your RV have any of these?</legend>')
-    o += ['<label><input type="checkbox" name="extra" value="%s"> %s</label>' % (v, E(l)) for v, l in d["extras"]]
+    o += ['<label><input type="checkbox" name="has-%s" value="%s"> %s</label>' % (v, v, E(l)) for v, l in d["extras"]]
     o.append('</fieldset>\n<p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>')
     for g in d["groups"]:
         o.append('<section><h2>%s</h2>' % E(g["name"]))
