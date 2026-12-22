@@ -1,0 +1,383 @@
+{
+ "id": "winterize",
+ "title": "RV winterizing checklist",
+ "options": [
+  {
+   "key": "method",
+   "label": "How are you protecting the lines?",
+   "note": "Your owner's manual wins. If it names one method, use that one. Antifreeze is the forgiving choice because it survives a missed pocket of water.",
+   "choices": [
+    [
+     "antifreeze",
+     "RV antifreeze"
+    ],
+    [
+     "air",
+     "Compressed air"
+    ]
+   ]
+  },
+  {
+   "key": "heater",
+   "label": "What kind of water heater?",
+   "choices": [
+    [
+     "tank",
+     "Tank"
+    ],
+    [
+     "tankless",
+     "Tankless"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "ice",
+   "Ice maker or water dispenser"
+  ],
+  [
+   "washer",
+   "Washer"
+  ],
+  [
+   "flush",
+   "Black tank flush"
+  ],
+  [
+   "hydronic",
+   "Hydronic heat (Alde, Aqua-Hot)"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "RV antifreeze, propylene glycol",
+   "note": "A typical trailer takes 2 to 3 gallons. Large RVs take more. Never use car or washer antifreeze.",
+   "when": [
+    "antifreeze"
+   ]
+  },
+  {
+   "item": "Pump winterizing kit",
+   "note": "Lets the water pump draw from the jug.",
+   "when": [
+    "antifreeze"
+   ]
+  },
+  {
+   "item": "A little RV antifreeze",
+   "note": "The drain traps and tanks still need it.",
+   "when": [
+    "air"
+   ]
+  },
+  {
+   "item": "Blow-out plug and air regulator",
+   "note": "Screws into the city water inlet and limits pressure.",
+   "when": [
+    "air"
+   ]
+  },
+  {
+   "item": "Air compressor, eye and ear protection",
+   "note": "",
+   "when": [
+    "air"
+   ]
+  },
+  {
+   "item": "1-1/16 inch socket",
+   "note": "Fits the anode rod or drain plug on many tank heaters.",
+   "when": [
+    "tank"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Get ready",
+   "steps": [
+    {
+     "id": "manual",
+     "text": "Read the winterizing page in your owner's manual",
+     "link": [
+      "manuals/brands",
+      "Find your manual"
+     ]
+    },
+    {
+     "id": "level",
+     "text": "Park level so water can drain"
+    },
+    {
+     "id": "off",
+     "text": "Turn off the water pump, city water and the water heater (gas and electric)"
+    }
+   ]
+  },
+  {
+   "name": "Empty the water",
+   "steps": [
+    {
+     "id": "waste",
+     "text": "Dump the black tank, then the gray tank",
+     "link": [
+      "guides/rv-black-tank-routine",
+      "Tank routine"
+     ]
+    },
+    {
+     "id": "flush",
+     "text": "Clear the water out of the black tank flush line",
+     "when": [
+      "flush"
+     ]
+    },
+    {
+     "id": "fresh",
+     "text": "Drain the fresh tank and open both low-point drains"
+    },
+    {
+     "id": "taps",
+     "text": "Open every faucet and the outdoor shower, and flush the toilet until dry"
+    },
+    {
+     "id": "pump",
+     "text": "Run the pump briefly until it stops moving water, then turn it off"
+    },
+    {
+     "id": "filter",
+     "text": "Remove water filter cartridges and store them indoors",
+     "link": [
+      "tools/rv-water-filter",
+      "Which filter fits"
+     ],
+     "aff": "replacement filter cartridge"
+    },
+    {
+     "id": "filter-bypass",
+     "text": "Fit a filter bypass hose or the empty filter bowl so antifreeze can get through",
+     "when": [
+      "antifreeze"
+     ],
+     "aff": "filter bypass hose"
+    }
+   ]
+  },
+  {
+   "name": "Water heater",
+   "steps": [
+    {
+     "id": "cool",
+     "text": "Let the heater cool, then open the pressure relief valve",
+     "when": [
+      "tank"
+     ]
+    },
+    {
+     "id": "plug",
+     "text": "Pull the drain plug or anode rod and let the tank empty",
+     "when": [
+      "tank"
+     ],
+     "link": [
+      "tools/rv-anode-rod",
+      "Which anode rod"
+     ],
+     "aff": "anode rod, drain plug, socket"
+    },
+    {
+     "id": "bypass",
+     "text": "Set the water heater bypass",
+     "when": [
+      "tank"
+     ],
+     "link": [
+      "guides/rv-water-heater-bypass-valve",
+      "How to set the bypass"
+     ],
+     "aff": "bypass kit"
+    },
+    {
+     "id": "no-bypass",
+     "text": "No bypass on a Suburban heater? Pull the anode rod and fit a plug, or add a bypass kit, so antifreeze stays off the rod",
+     "when": [
+      "tank"
+     ],
+     "aff": "3/4 inch plug, bypass kit"
+    },
+    {
+     "id": "relief",
+     "text": "Leave the pressure relief valve open until spring",
+     "when": [
+      "tank"
+     ]
+    },
+    {
+     "id": "tankless",
+     "text": "Drain the tankless heater the way its maker says. Truma: no high-pressure air, use its drain lever, and pump antifreeze only with a bypass kit fitted",
+     "when": [
+      "tankless"
+     ],
+     "link": [
+      "manuals/water-and-plumbing",
+      "Heater manuals"
+     ]
+    },
+    {
+     "id": "hydronic",
+     "text": "Drain or protect the hydronic system's hot water side as its maker says. Leave the heating fluid alone",
+     "when": [
+      "hydronic"
+     ],
+     "link": [
+      "parts/#part-hydronic-heating",
+      "Hydronic parts"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Protect the lines",
+   "steps": [
+    {
+     "id": "af-feed",
+     "text": "Connect the pump to the antifreeze jug and turn the pump on",
+     "when": [
+      "antifreeze"
+     ],
+     "aff": "RV antifreeze, pump winterizing kit"
+    },
+    {
+     "id": "af-taps",
+     "text": "Run each cold and hot tap until pink and steady, then close it, starting with the farthest",
+     "when": [
+      "antifreeze"
+     ]
+    },
+    {
+     "id": "af-rest",
+     "text": "Do the shower, outdoor shower and toilet until pink",
+     "when": [
+      "antifreeze"
+     ],
+     "link": [
+      "guides/winterize-plumbing",
+      "Full walkthrough"
+     ]
+    },
+    {
+     "id": "af-inlet",
+     "text": "Run antifreeze through the city water inlet, using your manual's method",
+     "when": [
+      "antifreeze"
+     ]
+    },
+    {
+     "id": "air-plug",
+     "text": "Fit the blow-out plug and regulator. Use your maker's pressure, or 30 psi if you don't know it. Keep air off a Truma tankless heater",
+     "when": [
+      "air"
+     ],
+     "aff": "blow-out plug, air regulator, compressor, safety glasses"
+    },
+    {
+     "id": "air-taps",
+     "text": "Open every tap and low-point drain before adding air. With eye and ear protection, work one tap at a time until only air comes out, then close it",
+     "when": [
+      "air"
+     ]
+    },
+    {
+     "id": "air-rest",
+     "text": "Do the shower, outdoor shower and toilet the same way, then disconnect",
+     "when": [
+      "air"
+     ],
+     "link": [
+      "guides/winterize-plumbing",
+      "Full walkthrough"
+     ]
+    },
+    {
+     "id": "ice",
+     "text": "Shut off and drain the ice maker and water dispenser lines",
+     "when": [
+      "ice"
+     ],
+     "link": [
+      "guides/freeze-damage-triage",
+      "Freeze damage guide"
+     ],
+     "aff": "ice maker shutoff valve"
+    },
+    {
+     "id": "washer",
+     "text": "Winterize the washer the way its manual says",
+     "when": [
+      "washer"
+     ],
+     "link": [
+      "manuals/kitchen-and-appliances",
+      "Appliance manuals"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Traps and tanks",
+   "steps": [
+    {
+     "id": "traps",
+     "text": "Pour about a cup of antifreeze down every drain, including the shower",
+     "link": [
+      "parts/#part-p-traps-and-drains",
+      "Drain parts"
+     ]
+    },
+    {
+     "id": "tanks",
+     "text": "Add a little antifreeze to the black and gray tanks",
+     "aff": "holding tank treatment, valve lubricant"
+    },
+    {
+     "id": "caps",
+     "text": "Cap the sewer outlet tightly",
+     "link": [
+      "guides/rv-black-tank",
+      "Black tank guide"
+     ]
+    },
+    {
+     "id": "bay",
+     "text": "Insulate or heat the wet bay. Never leave a space heater running in it",
+     "aff": "tank heat pad, pipe heat tape, insulation"
+    }
+   ]
+  },
+  {
+   "name": "Lock it up",
+   "steps": [
+    {
+     "id": "note",
+     "text": "Tag the pump switch and water heater: winterized, do not power on"
+    },
+    {
+     "id": "propane",
+     "text": "Turn off the propane at the tank if the RV is parked for winter",
+     "aff": "propane leak detector"
+    },
+    {
+     "id": "battery",
+     "text": "Charge and store the battery",
+     "link": [
+      "guides/battery-winter-storage",
+      "Battery storage"
+     ],
+     "aff": "battery tender, disconnect switch"
+    }
+   ]
+  }
+ ]
+}
