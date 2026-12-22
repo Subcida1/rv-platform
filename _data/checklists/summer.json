@@ -1,0 +1,346 @@
+{
+ "id": "summer",
+ "title": "RV summer checklist",
+ "desc": "Tick-off RV summer checklist: air conditioning, power load, tires, fridge in heat, shade, seals, batteries, generator and keeping pets safe.",
+ "back": [
+  "guides/rv-air-conditioner-not-cooling",
+  "AC not cooling"
+ ],
+ "warn": [
+  "Heat in a closed RV can kill a pet or a person fast.",
+  "Never leave anyone relying on air conditioning without a backup and a temperature alarm."
+ ],
+ "after": "Your owner's manual wins where it differs. Also see the <a href=\"checklists/monthly\">monthly</a> and <a href=\"checklists/quarterly\">quarterly</a> checklists. AC still not keeping up? <a href=\"/directory/\">Find an RV technician</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "tt",
+     "Travel trailer",
+     "towable road"
+    ],
+    [
+     "fw",
+     "Fifth wheel",
+     "towable road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "towable road"
+    ],
+    [
+     "popup",
+     "Pop-up or folding",
+     "popup towable road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van",
+     "motorhome road"
+    ],
+    [
+     "c",
+     "Class C",
+     "motorhome road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome road"
+    ],
+    [
+     "pm",
+     "Park model",
+     "pm"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "ac",
+   "Air conditioner"
+  ],
+  [
+   "absorption",
+   "Propane or two-way fridge"
+  ],
+  [
+   "compressor",
+   "12V compressor fridge"
+  ],
+  [
+   "awning",
+   "Awning"
+  ],
+  [
+   "lithium",
+   "Lithium battery"
+  ],
+  [
+   "leadacid",
+   "Flooded lead-acid battery"
+  ],
+  [
+   "generator",
+   "Generator"
+  ],
+  [
+   "solar",
+   "Solar panels"
+  ],
+  [
+   "pets",
+   "Pets on board"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Surge protector or EMS",
+   "note": "Low campground voltage is common on hot days.",
+   "when": []
+  },
+  {
+   "item": "Window and vent shades",
+   "note": "Cuts heat before the AC has to.",
+   "when": []
+  },
+  {
+   "item": "Fridge vent fan",
+   "note": "Helps a propane or two-way fridge in heat.",
+   "when": [
+    "absorption"
+   ]
+  },
+  {
+   "item": "Tire pressure gauge or TPMS",
+   "note": "Heat is hard on tires.",
+   "when": [
+    "road"
+   ]
+  },
+  {
+   "item": "Temperature monitor",
+   "note": "One that alerts your phone.",
+   "when": [
+    "pets"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Cooling and power",
+   "steps": [
+    {
+     "id": "actest",
+     "text": "Test the air conditioner before you need it",
+     "when": [
+      "ac"
+     ],
+     "link": [
+      "guides/rv-air-conditioner-not-cooling",
+      "AC help"
+     ]
+    },
+    {
+     "id": "acfilter",
+     "text": "Clean or replace the AC filter every two weeks of use",
+     "when": [
+      "ac"
+     ],
+     "aff": "AC filter"
+    },
+    {
+     "id": "load",
+     "text": "On 30 amp, run one big appliance at a time",
+     "link": [
+      "tools/shore-power-load",
+      "Check your load"
+     ]
+    },
+    {
+     "id": "volts",
+     "text": "Watch pedestal voltage on hot afternoons; shut the AC off if it drops below the AC maker's minimum",
+     "aff": "EMS"
+    },
+    {
+     "id": "shade",
+     "text": "Pick a shady site if you can, fridge side out of the afternoon sun",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "covers",
+     "text": "Cover windows, skylights and unused roof vents, but never the fridge or plumbing vents. Cook outside when you can",
+     "aff": "shades, vent covers"
+    }
+   ]
+  },
+  {
+   "name": "Fridge and food",
+   "steps": [
+    {
+     "id": "precool",
+     "text": "Cool the fridge a day before loading it",
+     "link": [
+      "guides/food-storage",
+      "Food storage"
+     ]
+    },
+    {
+     "id": "absorb",
+     "text": "Keep the fridge level and its outside vents clear",
+     "when": [
+      "absorption"
+     ],
+     "link": [
+      "guides/rv-fridge-leveling",
+      "Fridge leveling"
+     ],
+     "aff": "fridge vent fan"
+    },
+    {
+     "id": "comp",
+     "text": "Off grid, watch how much battery the fridge uses",
+     "when": [
+      "compressor"
+     ],
+     "link": [
+      "tools/battery-runtime",
+      "Battery runtime"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Outside",
+   "steps": [
+    {
+     "id": "tires",
+     "text": "Check tire pressure cold before each travel day, and never bleed air from a warm tire",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "tools/tire-pressure-by-load",
+      "Pressure by load"
+     ],
+     "aff": "tire gauge, TPMS"
+    },
+    {
+     "id": "engine",
+     "text": "With the engine off and cold, check coolant, belts and hoses before long climbs. Never open a hot radiator cap",
+     "when": [
+      "motorhome"
+     ],
+     "link": [
+      "guides/rv-engine-overheating",
+      "Overheating"
+     ]
+    },
+    {
+     "id": "roof",
+     "text": "Look over the roof and outside seals for sun damage from a ladder; do not walk on the roof unless your manual allows it",
+     "link": [
+      "guides/rv-roof-inspection",
+      "Roof inspection"
+     ]
+    },
+    {
+     "id": "hose",
+     "text": "Check the water hose for swelling and leaks"
+    },
+    {
+     "id": "tanks",
+     "text": "Watch tank levels; hot weather means more water and more smell",
+     "link": [
+      "guides/rv-sewer-smell",
+      "Sewer smell"
+     ],
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "awning",
+     "text": "Use the awning for shade, bring it in for wind, and let it dry before rolling it up for storage",
+     "when": [
+      "awning"
+     ],
+     "link": [
+      "guides/rv-awning-cleaning",
+      "Awning care"
+     ]
+    },
+    {
+     "id": "canvas",
+     "text": "Dry the canvas fully before closing it",
+     "when": [
+      "popup"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Batteries, generator and pets",
+   "steps": [
+    {
+     "id": "lith",
+     "text": "Keep lithium batteries within the maker's temperature limits, in use and in storage",
+     "when": [
+      "lithium"
+     ]
+    },
+    {
+     "id": "flood",
+     "text": "Check flooded battery water more often. Top up with distilled water after charging; add it first only if the plates are showing. Wear gloves and eye protection",
+     "when": [
+      "leadacid"
+     ],
+     "link": [
+      "guides/rv-battery-not-charging",
+      "Battery help"
+     ]
+    },
+    {
+     "id": "gen",
+     "text": "Check generator oil, test the CO alarm, and run it only where exhaust cannot reach windows",
+     "when": [
+      "generator"
+     ],
+     "link": [
+      "guides/rv-generator-not-charging",
+      "Generator help"
+     ]
+    },
+    {
+     "id": "solar",
+     "text": "Clean the solar panels from a ladder; do not walk on the roof unless your manual allows it",
+     "when": [
+      "solar"
+     ],
+     "link": [
+      "guides/rv-solar-basics",
+      "Solar basics"
+     ]
+    },
+    {
+     "id": "pets",
+     "text": "Never leave a pet in a parked vehicle. In the RV, power and AC can fail: set up a temperature alarm, and if you are unsure, do not leave them",
+     "when": [
+      "pets"
+     ]
+    }
+   ]
+  }
+ ]
+}
