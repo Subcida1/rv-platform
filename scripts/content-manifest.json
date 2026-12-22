@@ -7,9 +7,9 @@
     "sources": []
   },
   "about.html": {
-    "hash": "0302aabb07cd3da1",
+    "hash": "d8fcd1ff6de28ba5",
     "status": "verified",
-    "verified_by": "Wording-only edit 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer: PASS, no fact, number or safety meaning changed. Earlier verification of the content stands. No spec, waived",
+    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
     "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
@@ -847,9 +847,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-furnace-wont-light.html": {
-    "hash": "cb23b04fac99459f",
+    "hash": "8f7aa637664bf913",
     "status": "verified",
-    "verified_by": "Wording-only edit 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer: PASS, no fact, number or safety meaning changed. Earlier verification of the content stands. No spec, waived",
+    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
     "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
@@ -1289,10 +1289,10 @@
     "sources": []
   },
   "tools/battery-runtime.html": {
-    "hash": "dd92aa345fac728d",
+    "hash": "6f100fd698eafaa1",
     "status": "verified",
-    "verified_by": "Claude Opus 5.5 fresh-context review of the Dec 19 fixes batch; change is one hint sentence (each battery's label, no ONE battery), no new claim",
-    "verified_at": "2026-12-20",
+    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1476,9 +1476,9 @@
     "invalidated_at": "2026-12-17"
   },
   "tools/rv-loan.html": {
-    "hash": "0ea6fd76fca90c74",
+    "hash": "566f66ac3b6fde34",
     "status": "verified",
-    "verified_by": "Wording-only edit 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer: PASS, no fact, number or safety meaning changed. Earlier verification of the content stands. No spec, waived",
+    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
     "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
@@ -1486,20 +1486,20 @@
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "0d67d3f56c4d0d0f",
+    "hash": "ab27ed05d27910c9",
     "status": "verified",
-    "verified_by": "Claude Opus 5.5 fresh-context review of the Dec 19 week 2 batch; claims checked against CPSC 518 and nhtsa.gov/recalls, loan line checked against the page's own lender table",
-    "verified_at": "2026-12-20",
+    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/rv-toilet-valve.html": {
-    "hash": "e15060a3fa7a0669",
+    "hash": "c31ff814549263e8",
     "status": "verified",
-    "verified_by": "2026-12-08: intro shortened to one sentence, some source/privacy notes moved below the tool. Checked by a separate read-only reviewer that did not make the edits; its one finding (converter finder intro overstated the charts) was fixed with its own wording.",
-    "verified_at": "2026-12-08",
+    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
