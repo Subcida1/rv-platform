@@ -2,6 +2,7 @@
 // with the listing file, the business website and the mail service faked.
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
+import { readShard } from '../workers/claim-verify.js';
 import worker, { sendLiveNotices } from '../workers/claim-form.js';
 
 const db = new DatabaseSync(':memory:');
@@ -94,3 +95,7 @@ assert.equal(mails[0].to, 'pat@acmerv.com');
 assert.equal(mails[0].reply_to, 'contact@originrv.com');
 assert.equal(await sendLiveNotices(env), 0, 'only once');
 console.log('ok   listing-is-live email: waits for publish, sends once');
+
+assert.deepEqual(readShard("window.X=[{n:'A',d:'say \\'hi\\'',u:`https://a.co`,e:!1,r:!0,ll:[-1.5,.5],\"q\":null}];"),
+  [{ n: 'A', d: "say 'hi'", u: 'https://a.co', e: false, r: true, ll: [-1.5, 0.5], q: null }]);
+console.log('ok   minified listing literal');
