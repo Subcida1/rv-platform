@@ -424,9 +424,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "3f652ec35dec6891",
+    "hash": "d4e6a0e3f27652ce",
     "status": "verified",
-    "verified_by": "Independent fresh-context subagent review of the Spring startup group on the guides hub and the homepage list: three new cards (water heater bypass valve, trailer brake adjustment, awning cleaning), titles match each h1, all hrefs resolve, count 8 in both places, no other card or text removed. Hub has no spec, same recorded waiver as the Dec 18 and Dec 20 verifications",
+    "verified_by": "Claude Sonnet 5.6 re-check of the jump-row removal (edit written by Haiku): diff is only the hub-jump nav, all 7 group ids remain, a group link still opens its section at 375px, no sideways scroll. Hub has no spec, same waiver as before",
     "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
