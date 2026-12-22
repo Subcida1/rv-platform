@@ -290,6 +290,22 @@ export const CLAIM_SQL = {
     'website = excluded.website, proof = excluded.proof, ' +
     'source_claim_id = excluded.source_claim_id, version = listing_record.version + 1, ' +
     'updated_at = excluded.updated_at, description = excluded.description',
+  ADD_CLAIMS_REMINDERS:
+    'ALTER TABLE claims ADD COLUMN reminders_n INTEGER NOT NULL DEFAULT 0',
+  ADD_CLAIMS_REMINDED_AT:
+    'ALTER TABLE claims ADD COLUMN reminded_at INTEGER',
+  // Who is due a reminder. Binds: now, one day, now, three days, two weeks, now.
+  // First reminder a day after the claim, second three days after the first, then
+  // never again. Claims older than two weeks are left alone.
+  SELECT_DUE_REMINDERS:
+    'SELECT id, email, business, reminders_n FROM claims ' +
+    "WHERE status = 'pending_email' AND (" +
+    '(reminders_n = 0 AND created_at <= ? - ?) OR ' +
+    '(reminders_n = 1 AND reminded_at <= ? - ?)) ' +
+    'AND created_at >= ? - ? ORDER BY created_at LIMIT 20',
+  MARK_REMINDED:
+    'UPDATE claims SET reminders_n = reminders_n + 1, reminded_at = ?, token_hash = ?, ' +
+    "token_expires_at = ? WHERE id = ? AND status = 'pending_email' AND reminders_n = ?",
   // The builder's ONLY claim read: rows that are already approved. There is no
   // status column to filter because there is no unapproved row in this table.
   EXPORT_RECORDS:
@@ -652,7 +668,8 @@ async function ensureClaimSchema(env) {
     env.DB.prepare(CLAIM_SQL.CREATE_IDX_DEDUP),
     env.DB.prepare(CLAIM_SQL.CREATE_IDX_TOKEN),
   ]);
-  for (const sql of [CLAIM_SQL.ADD_CLAIMS_DESC, CLAIM_SQL.ADD_RECORD_DESC]) {
+  for (const sql of [CLAIM_SQL.ADD_CLAIMS_DESC, CLAIM_SQL.ADD_RECORD_DESC,
+    CLAIM_SQL.ADD_CLAIMS_REMINDERS, CLAIM_SQL.ADD_CLAIMS_REMINDED_AT]) {
     try {
       await env.DB.prepare(sql).run();
     } catch (e) {
@@ -736,11 +753,15 @@ async function notifyOwner(env, business, detail) {
 
 /* The confirmation mail to the CLAIMANT, through Resend's REST API. Plain
    transactional text: no marketing, no lead claims. Returns true only on a 2xx. */
-async function sendClaimantMail(env, to, token, business) {
+async function sendClaimantMail(env, to, token, business, reminder) {
   const from = env.CLAIM_FROM || 'OriginRV <claims@originrv.com>';
   const base = env.CLAIM_CONFIRM_URL || 'https://originrv.com/claim/confirm';
   const link = base + '?t=' + token;
   const text = [
+    ...(reminder ? [reminder === 1
+      ? 'A reminder: your listing claim is not confirmed yet.'
+      : 'Last reminder: your listing claim is not confirmed yet. We will not send another.',
+    'Use the link below. Links in earlier emails no longer work.', ''] : []),
     'Someone asked to claim the OriginRV directory listing for ' + business + '.',
     '',
     'If that was you, confirm your email by opening this link:',
@@ -765,7 +786,7 @@ async function sendClaimantMail(env, to, token, business) {
         // same verified inbox that gets the claim notices is used, so a reply can never bounce
         // because an alias was assumed to exist.
         reply_to: env.CLAIM_REPLY_TO || env.DESTINATION || 'hello@originrv.com',
-        subject: 'Confirm your OriginRV listing: ' + business,
+        subject: (reminder ? 'Reminder: confirm' : 'Confirm') + ' your OriginRV listing: ' + business,
         text,
       }),
     });
@@ -1103,7 +1124,34 @@ async function handleExport(request, env, allowed) {
   }, 200, allowed);
 }
 
+/* ---------- the daily reminder run (cron trigger in wrangler.jsonc) ----------
+   At most two reminders per claim. The row is marked BEFORE the mail goes, so a
+   failed or repeated run can skip a reminder but can never send one twice. */
+export async function sendReminders(env, now = Date.now()) {
+  if (!env.DB || !env.RESEND_API_KEY) return 0;
+  await ensureClaimSchema(env);
+  const day = 24 * 60 * 60 * 1000;
+  const due = await env.DB.prepare(CLAIM_SQL.SELECT_DUE_REMINDERS)
+    .bind(now, day, now, 3 * day, now, 14 * day).all();
+  let sent = 0;
+  for (const row of due.results || []) {
+    const token = randomToken();
+    const marked = await env.DB.prepare(CLAIM_SQL.MARK_REMINDED)
+      .bind(now, await sha256hex(token), now + TOKEN_TTL_MS, row.id, row.reminders_n).run();
+    if (!marked.meta.changes) continue;
+    const ok = await sendClaimantMail(env, row.email, token, row.business, row.reminders_n + 1);
+    if (ok) sent++;
+    await env.DB.prepare(CLAIM_SQL.EVENT).bind(row.id, now, 'worker', 'reminder',
+      (ok ? 'sent ' : 'failed ') + (row.reminders_n + 1)).run();
+  }
+  return sent;
+}
+
 export default {
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(sendReminders(env));
+  },
+
   async fetch(request, env) {
     const origin = request.headers.get('Origin') || '';
     const allowed = ALLOWED_ORIGINS.indexOf(origin) >= 0 ? origin : ALLOWED_ORIGINS[0];
