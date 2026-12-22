@@ -2,7 +2,7 @@
 // with the listing file, the business website and the mail service faked.
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
-import worker from '../workers/claim-form.js';
+import worker, { sendLiveNotices } from '../workers/claim-form.js';
 
 const db = new DatabaseSync(':memory:');
 const stmt = (sql, args = []) => ({
@@ -83,3 +83,14 @@ await post('/claim/confirm', { token: tokenIn(mails[1]) });
 assert.equal(db.prepare('SELECT phone FROM listing_record').get().phone, '(503) 222-3333', 'a late click never overwrites');
 assert.equal(db.prepare('SELECT status FROM claims').get().status, 'email_confirmed');
 console.log('ok   a late business click does not overwrite a newer approval');
+
+mini = false; site = '';
+await claim({ email: 'pat@acmerv.com' });
+mails = [];
+assert.equal(await sendLiveNotices(env), 0, 'approved but not published yet');
+rows[0].own = true;
+assert.equal(await sendLiveNotices(env), 1);
+assert.equal(mails[0].to, 'pat@acmerv.com');
+assert.equal(mails[0].reply_to, 'contact@originrv.com');
+assert.equal(await sendLiveNotices(env), 0, 'only once');
+console.log('ok   listing-is-live email: waits for publish, sends once');
