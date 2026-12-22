@@ -677,5 +677,34 @@
         ]
       }
     }
-  ]
+  ],
+ "detailers": [
+ {
+  "n": "Massachusetts Mobile Detailing",
+  "c": "Quincy, MA",
+  "p": "(617) 758-8148",
+  "u": "https://massachusettsmobiledetail.com/",
+  "t": "detail",
+  "d": "Mobile RV detailing based in Quincy: washing and waxing, oxidation removal, ceramic coating, interior detailing and window tinting, around Boston and the South Shore.",
+  "g": [
+   "detailing",
+   "ceramic coating",
+   "window tint"
+  ],
+  "base": "Quincy",
+  "areas": [
+   "Quincy",
+   "Braintree",
+   "Milton",
+   "Weymouth",
+   "Boston"
+  ],
+  "reg": "greater-boston-ma",
+  "region": "Boston and eastern Massachusetts",
+  "own": true,
+  "evidence": {
+   "note": "Owner claim 25382033, email confirmed 2026-12-03 from their own domain"
+  }
+ }
+]
 }
