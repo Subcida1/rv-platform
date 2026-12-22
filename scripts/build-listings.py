@@ -171,6 +171,7 @@ CLAIM_CARD = """      <div class="form-card  sp-34" id="claim">
               <option value="mobile">Mobile technician, comes to the RV</option>
               <option value="center">Shop or service center</option>
               <option value="both">Both</option>
+              <option value="detail">Detailing only, no repairs</option>
             </select>
             <span class="err" id="cl-type-err"></span>
           </div>
@@ -312,13 +313,16 @@ def merge_claims(data):
         row["own"] = True
         applied += 1
     fresh = (claims.get("new_listings") or {}).get(st, [])
-    have = {r.get("n") for r in data["listings"]}
+    have = {r.get("n") for r in data["listings"] + data.get("detailers", [])}
     for payload in fresh:
         rec = {k: v for k, v in payload.items() if not k.startswith("_")}
         if rec.get("n") in have:
             sys.exit("FAIL  _data/claims.json adds %r to %s, but that name is already a "
                      "record. Reject or merge the claim instead." % (rec.get("n"), st))
-        data["listings"].append(rec)
+        # detailers never join the repair list: every count, map, search and town
+        # page reads "listings", so keeping them apart here keeps them out of all of it
+        kind = "detailers" if rec.get("t") == "detail" else "listings"
+        data.setdefault(kind, []).append(rec)
         have.add(rec.get("n"))
     if applied or fresh:
         print("claims   %s: %d override(s), %d owner listing(s)" % (st, applied, len(fresh)))
@@ -370,6 +374,16 @@ def validate(data, slug):
         bad.append("a region key is declared twice")
     used = set()
     seen = set()
+    for row in data.get("detailers", []):
+        name = row.get("n", "(unnamed)")
+        for f in REQUIRED:
+            if not str(row.get(f, "")).strip():
+                bad.append("%s: no %s" % (name, f))
+        if row.get("t") != "detail":
+            bad.append("%s: a detailer record must have type detail" % name)
+        unknown = set(row) - set(REQUIRED) - set(OPTIONAL)
+        if unknown:
+            bad.append("%s: unknown field(s) %s" % (name, ", ".join(sorted(unknown))))
     for row in data["listings"]:
         name = row.get("n", "(unnamed)")
         if name in seen:
@@ -932,6 +946,17 @@ def regions_text(data, slug):
                 tags_html=_lr.tags_html_for(r),
                 anchored=_lr.anchor_for(r["n"], r["c"]) not in seen))
             seen.add(_lr.anchor_for(r["n"], r["c"]))
+        out.append("</ul>")
+    # DETAILING HAS ITS OWN SECTION (T, 2026-12-18): washing and waxing is not repair, so
+    # these sit after every repair region and nowhere else on the site.
+    if data.get("detailers"):
+        out.append('<h2 class="finder-region-h sp-44" id="detailing">RV detailing</h2>')
+        out.append('<p class="sm">Washing, waxing and interior cleaning. These businesses '
+                   'do not do repairs.</p>')
+        out.append('<ul class="finder-region-list">')
+        for r in data["detailers"]:
+            out.append(_lr.row_html(r, data["state"], type_label="RV detailer",
+                                    tags_html=_lr.tags_html_for(r), anchored=True))
         out.append("</ul>")
     out.append("</div>")
     return "\n".join(out)

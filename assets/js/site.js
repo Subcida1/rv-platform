@@ -1334,7 +1334,7 @@ function footLogoHTML() {
  else setErr('cl-city-err', '');
  if (val('cl-phone').replace(/\D/g, '').length < 7) { setErr('cl-phone-err', 'A phone number customers can call'); ok = false; }
  else setErr('cl-phone-err', '');
- if (!val('cl-type')) { setErr('cl-type-err', 'Mobile, a shop, or both'); ok = false; }
+ if (!val('cl-type')) { setErr('cl-type-err', 'Mobile, a shop, both, or detailing'); ok = false; }
  else setErr('cl-type-err', '');
  } else {
  setErr('cl-city-err', '');

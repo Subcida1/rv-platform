@@ -104,7 +104,7 @@ const MAX_URL_LEN = 300;
 // The kind of submission. 'claim' = an existing listing; 'new' = a business we do
 // not have. Same table, same moderation desk, different review checklist.
 const KINDS_CLAIM = ['claim', 'new'];
-const LISTING_TYPES = ['mobile', 'center', 'both'];
+const LISTING_TYPES = ['mobile', 'center', 'both', 'detail'];
 
 /* Platform "websites" where mailbox control proves nothing about the business:
    a Facebook page, a Wix/Squarespace subdomain, a link-in-bio, a Google site. A
@@ -912,7 +912,7 @@ async function handleNewClaim(request, env, allowed) {
       return json({ ok: false, error: 'A phone number is required for a new listing' }, 400, allowed);
     }
     if (LISTING_TYPES.indexOf(type) < 0) {
-      return json({ ok: false, error: 'Choose whether you travel to the RV, have a shop, or both' }, 400, allowed);
+      return json({ ok: false, error: 'Choose mobile, shop, both, or detailing only' }, 400, allowed);
     }
   }
 
