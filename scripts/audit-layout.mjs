@@ -139,7 +139,9 @@ const PROBE = `(function(){
     if (visCache.has(e)) return visCache.get(e);
     var s = getComputedStyle(e);
     var hidden = s.display === 'none' || s.visibility === 'hidden' || s.visibility === 'collapse'
-      || parseFloat(s.opacity) === 0;
+      || parseFloat(s.opacity) === 0
+      // Folded shut: a clipping box of no height (a max-height:0 reveal line) shows nothing inside.
+      || (s.overflowY !== 'visible' && s.display !== 'inline' && s.display !== 'contents' && e.clientHeight === 0);
     var ok = hidden ? false : (e.parentElement ? vis(e.parentElement) : true);
     if (ok) {                        // a closed accordion has no geometry worth reading
       var cd = e.closest('details');
@@ -162,6 +164,24 @@ const PROBE = `(function(){
     return !e.children.length && (e.textContent || '').trim().length >= 12
       && !/^(SCRIPT|STYLE|NOSCRIPT|SVG|PATH)$/.test(e.tagName);
   });
+
+  // Text flow is not a column. A thing that starts where the text before it ends (a "Website"
+  // link after a business name, a line after a title in a flex row) moves with that text by design.
+  function flows(c) {
+    var par = c.parentElement, d = getComputedStyle(c).display;
+    var prev = c.previousSibling;
+    while (prev && prev.nodeType !== 1 && !(prev.textContent || '').trim()) prev = prev.previousSibling;
+    if (!prev) return false;
+    if (d.indexOf('inline') === 0)
+      return prev.nodeType === 3 || getComputedStyle(prev).display.indexOf('inline') === 0;
+    var ps = getComputedStyle(par);
+    if (ps.display.indexOf('flex') < 0 || ps.flexDirection !== 'row' || prev.nodeType !== 1) return false;
+    var a = prev.getBoundingClientRect(), b = c.getBoundingClientRect();
+    // Pushed flush right in a flex row (a call-to-action): its left edge follows its own length.
+    var end = par.getBoundingClientRect().right - parseFloat(ps.paddingRight) - parseFloat(ps.borderRightWidth);
+    if (Math.abs(end - b.right) <= TOL) return true;
+    return Math.abs(b.left - a.right - (parseFloat(ps.columnGap) || 0)) <= TOL;
+  }
 
   // 1. escape: the text is wider than the box holding it.
   //
@@ -194,6 +214,8 @@ const PROBE = `(function(){
       while (n && n !== e) {
         var np = getComputedStyle(n).position;
         if (np === 'absolute' || np === 'fixed') { out5 = true; break; }
+        // Held inside an inner scroller or clip: the holder's own box is measured, not this.
+        if (n !== d && getComputedStyle(n).overflowX !== 'visible') { out5 = true; break; }
         n = n.parentElement;
       }
       if (out5) continue;
@@ -208,6 +230,10 @@ const PROBE = `(function(){
     var s = getComputedStyle(e);
     if (s.position === 'absolute' || s.position === 'fixed') return;   // an overlay is allowed to overhang
     if (e.scrollWidth <= e.clientWidth + 2) return;                    // cheap pre-filter
+    // A box that scrolls sideways itself (the tool dock, a card rail, a wide table or diagram
+    // wrapper) is meant to hold more than it shows. hidden and clip are NOT skipped: those cut
+    // content off with no way to reach it.
+    if (/^(auto|scroll)$/.test(s.overflowX)) return;
     var box = e.getBoundingClientRect();
     var contentRight = box.left + e.clientLeft + e.clientWidth;
     var spill = Math.round(Math.max(inFlowRight(e), contentRight) - contentRight);
@@ -278,6 +304,7 @@ const PROBE = `(function(){
         var b = c.getBoundingClientRect();
         if (b.width === 0 && b.height === 0) return;
         var key = c.tagName + '.' + [...c.classList].sort().join('.') + '#' + (n++);
+        if (flows(c)) return;
         if (!cells.has(key)) cells.set(key, []);
         cells.get(key).push({ left: Math.round(b.left * 10) / 10, ri: ri });
       });
@@ -354,6 +381,15 @@ const PROBE = `(function(){
     });
     var cand = new Set();
     perRow.forEach(function (c) { c.forEach(function (n, k) { if (n === 1) cand.add(k); }); });
+    // Once in EVERY row, counted the way it is looked up below. A class selector also matches
+    // elements carrying extra classes, so "span.finder-flag" picked up a row's "Roadside and
+    // stuck" flag and compared it against the type tags on the line under the name.
+    cand.forEach(function (k) {
+      var once = rows.every(function (row) {
+        try { return row.querySelectorAll(k).length === 1; } catch (err) { return false; }
+      });
+      if (!once) cand.delete(k);
+    });
     if (cand.size > 40) return;                              // a page-wide menu, not a row
     var rowW = rows[0].getBoundingClientRect().width;
 
@@ -364,6 +400,7 @@ const PROBE = `(function(){
         var e;
         try { e = rows[i].querySelector(k); } catch (err) { return; }
         if (!e || !vis(e) || boxy(e) === false) return;
+        if (getComputedStyle(e).display.indexOf('inline') === 0 && flows(e)) return;
         els.push(e);
       }
       var boxes = els.map(function (e) { return e.getBoundingClientRect(); });

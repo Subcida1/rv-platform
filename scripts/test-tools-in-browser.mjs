@@ -52,7 +52,7 @@ const TOOLS = [
  ['rv-loan',    'tools/rv-loan.html',         {'#l-price':'40000','#l-down':'8000','#l-rate':'7','#l-term':'120'},
   'l-result', '$371.55'],                         // standard amortisation of $32,000 at 7% / 120 months
  ['snow-load',  'tools/snow-load.html',       {'#depth':'12','#rating':'30'},
-  'snow-result', '50 per cent'],
+  'snow-result', '50 percent'],
  ['solar',      'tools/solar-sizing.html',    {'#s-wh':'300'},
   's-result', '89 W'],                            // 300Wh / 0.77 derate / 5.5 sun x 1.25 margin = 88.5
                                                   // (was 71 W: stale, written before the 25% margin landed;
