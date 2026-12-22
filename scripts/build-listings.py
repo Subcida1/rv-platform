@@ -641,7 +641,7 @@ MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 def checked_month(evidence):
     """"Sep 2026" from the audit note, so a card can say when its record was last read."""
-    m = re.match(r"(\d{4})-(\d\d)", str((evidence or {}).get("audited") or ""))
+    m = re.match(r"(\d{4})-(\d\d)", str((evidence if isinstance(evidence, dict) else {}).get("audited") or ""))
     return "%s %s" % (MONTHS[int(m.group(2)) - 1], m.group(1)) if m else ""
 
 

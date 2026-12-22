@@ -195,5 +195,12 @@ window.RV_LISTINGS_CT = [
    "painting",
    "insurance claims"
   ],  "base": null,  "areas": [],  "region": "Hartford and the center",  "spec": null,  "reg": "hartford-ct",  "id": "biz-4dcf5ac993"
+ },
+ {  "areas": [
+   "branford"
+  ],  "base": "branford",  "c": "Branford, CT",  "d": "Family-owned mobile RV roof repair and 100% silicone roof coating since 2021. We come to your location: rotted plywood replacement, roof repair, and full silicone coating. Fully insured. 30-day labor warranty plus the manufacturer's 50-year material warranty. Serving New England from Branford, CT and Florida (Tampa Bay, Daytona Beach, Jacksonville).",  "g": [
+   "mobile tech",
+   "roof"
+  ],  "n": "Coastal Care Detail LLC",  "own": true,  "p": "(656) 208-8768",  "reg": "southern-ct",  "region": "Bridgeport, New Haven and the shore",  "t": "mobile",  "u": "https://coastalcaredetail.com",  "seen": "Dec 2026",  "id": "biz-c184025d4b"
  }
 ];

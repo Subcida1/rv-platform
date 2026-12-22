@@ -468,6 +468,6 @@ window.RV_LISTINGS_MI = [
    "holland",
    "rockford",
    "grand haven"
-  ],  "region": "West Michigan",  "spec": null,  "reg": "west-mi",  "id": "biz-899169ca99"
+  ],  "region": "West Michigan",  "spec": null,  "reg": "west-mi",  "own": true,  "id": "biz-899169ca99"
  }
 ];
