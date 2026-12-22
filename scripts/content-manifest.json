@@ -1121,10 +1121,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/spring-rv-checklist.html": {
-    "hash": "8f0e320d4b260e96",
+    "hash": "b295f9f97c1b828b",
     "status": "verified",
-    "verified_by": "Claude Duet (Opus 5.5), independent re-verify in a fresh context 2026-12-20: house rules, links and step-order safety checked; all 10 sourced claims confirmed against the opened sources (Suburban, CDC, Victron, PHMSA, Safe-T-Alert, USFA, CPSC, Jayco, Goodyear bulletin, NWS). No spec on this branch; same waiver as the Dec 18 verification.",
-    "verified_at": "2026-12-20",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1165,14 +1165,14 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/winterize-plumbing.html": {
-    "claims": "2c668bd9cf981fe7",
-    "hash": "f0d2b9bf30d1fad1",
+    "hash": "3bb7f945562b21b4",
+    "status": "verified",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_at": "2026-12-22",
     "sources": [],
     "spec": "_specs/winterize-plumbing.md",
     "spec_waived": false,
-    "status": "verified",
-    "verified_at": "2026-12-22",
-    "verified_by": "Sonnet 5.6 draft, checked by Opus 5.6 2026-12-22; fixes applied"
+    "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
     "hash": "c253de72be145a32",
@@ -1827,13 +1827,23 @@
     ]
   },
   "checklists/winterize.html": {
-    "claims": [],
-    "hash": "efc24f8449167b43",
+    "hash": "ee9002a320c5741e",
+    "status": "verified",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
     "spec_waived": true,
+    "claims": []
+  },
+  "checklists/spring.html": {
+    "hash": "ba3dba9cfc5e1fec",
     "status": "verified",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
     "verified_at": "2026-12-22",
-    "verified_by": "Sonnet 5.6 draft, checked by Opus 5.6 2026-12-22; fixes applied"
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   }
 }
