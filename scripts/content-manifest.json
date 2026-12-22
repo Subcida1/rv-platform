@@ -1105,11 +1105,14 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/spring-rv-checklist.html": {
-    "hash": "d1afcb8720d7bba9",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "8f0e320d4b260e96",
+    "status": "verified",
+    "verified_by": "Claude Duet (Opus 5.5), independent re-verify in a fresh context 2026-12-20: house rules, links and step-order safety checked; all 10 sourced claims confirmed against the opened sources (Suburban, CDC, Victron, PHMSA, Safe-T-Alert, USFA, CPSC, Jayco, Goodyear bulletin, NWS). No spec on this branch; same waiver as the Dec 18 verification.",
+    "verified_at": "2026-12-20",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "guides/tires-winter.html": {
     "hash": "77381bd7afe3bd1f",

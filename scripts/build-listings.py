@@ -177,7 +177,7 @@ CLAIM_CARD = """      <div class="form-card  sp-34" id="claim">
           <div class="fld only-new">
             <label for="cl-services">What you work on</label>
             <input id="cl-services" type="text" placeholder="e.g. appliances, slide-outs, roof reseal">
-            <span class="hint">A few words. These become the tags a reader filters by.</span>
+            <span class="hint">A few words. These appear as tags on your listing.</span>
           </div>
           <div class="fld only-new">
             <label for="cl-areas">Towns you cover</label>
