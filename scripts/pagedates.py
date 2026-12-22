@@ -20,7 +20,8 @@ disagreed, and the disagreement produced two failure modes in one evening:
     (2026-10-16) read as "in the future" to the local-time check on the evening of Oct 15,
     failing the build chain.
 
-THE DATE IS THE LOCAL DATE OF THE COMMIT. A commit at 6:32 PM PDT on Oct 15 is Oct 15 on the
+THE DATE IS THE LOCAL DATE OF THE COMMIT, the day it LANDED (%ct, not %at: a cherry-picked
+fix keeps its old author date). A commit at 6:32 PM PDT on Oct 15 is Oct 15 on the
 site even though git recorded it as 01:32 UTC on Oct 16. This keeps the visible date,
 dateModified and lastmod on the reader's calendar, and a local date can never be "in the
 future" relative to the local `date.today()` the sitemap check compares against.
@@ -53,31 +54,24 @@ def substantive(rel, parent, sha):
        whether the removed lines and the added lines are then the same set. If they are, the only
        thing that moved was the date.
     """
-    d = subprocess.run(["git", "diff", "-w", "-U0", parent, sha, "--", rel],
-                       cwd=ROOT, capture_output=True, text=True).stdout
-
     def norm(s):
+        # the shared header and footer are written into every page by build-shell.mjs
+        s = re.sub(r"<!-- (nav|footer):start -->.*?<!-- \1:end -->", "", s, flags=re.S)
         s = re.sub(r"Last reviewed on [A-Z][a-z]+ \d{1,2}, \d{4}", "", s)
         s = re.sub(r'"dateModified"\s*:\s*"[0-9-]+"', "", s)
-        # REMOVE ALL WHITESPACE, do not collapse it to a space. `git diff -w` ignores whitespace
-        # inside a line but NOT a line that was split in two -- and splitting a line is exactly what
-        # the callout fix did, inserting a newline between the label and its body. Collapsing to a
-        # space is not enough: `</span><b>` becomes `</span> <b>` while the original stays
-        # `</span><b>`, so the two still differ by one character. Removing it entirely makes them
-        # the same string, which is what they are to a reader.
+        # 4. ASSET CACHE STAMPS (2026-12-21). stamp_assets.py rewrites `?v=<hash>` on every page that
+        # loads a changed CSS, JS or image file. Nothing a reader reads changed, so nothing was
+        # reviewed, and counting it moved "Last reviewed" on pages nobody had opened.
+        s = re.sub(r"\?v=[0-9a-f]{8}", "", s)
+        # REMOVE ALL WHITESPACE, do not collapse it: splitting a line, as the callout fix did on 37
+        # guides, is not a change a reader can see.
         return re.sub(r"\s+", "", s)
 
-    # JOIN EACH SIDE INTO ONE STRING AND COMPARE THOSE, not line by line. A line-by-line test
-    # cannot see that inserting a newline is not a content change: the callout fix split one line
-    # into two, so the removed side had 3 lines and the added side 6, and no amount of sorting made
-    # them match. Collapsed to a single string per side, `</span><b>X</b>` and `</span>\n<b>X</b>`
-    # are the same text -- which is what they are to a reader.
-    gone, came = [], []
-    for line in d.splitlines():
-        if line.startswith(("+++", "---")) or line[:1] not in "+-":
-            continue
-        (gone if line[0] == "-" else came).append(norm(line[1:]))
-    return "".join(gone) != "".join(came)
+    def at(commit):
+        return subprocess.run(["git", "show", "%s:%s" % (commit, rel)],
+                              cwd=ROOT, capture_output=True, text=True).stdout
+
+    return norm(at(parent)) != norm(at(sha))
 
 
 def local_date(ts):
@@ -102,7 +96,7 @@ def commit_date(rel):
     commit was whitespace-only still needs a date, and the honest one is when it last changed at all.
     Returns None when the file has no history at all (untracked).
     """
-    out = subprocess.run(["git", "log", "--format=%H %at", "--", rel],
+    out = subprocess.run(["git", "log", "--format=%H %ct", "--", rel],
                          cwd=ROOT, capture_output=True, text=True)
     lines = [l for l in out.stdout.splitlines() if l.strip()]
     if not lines:
