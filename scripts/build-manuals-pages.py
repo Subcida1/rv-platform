@@ -1231,7 +1231,7 @@ def model_list(models):
     items = []
     for m in sorted(models, key=lambda x: x["model"].lower()):
         segs = ", ".join(s.replace("-", " ") for s in m["segments"])
-        meta_html = " &middot; ".join(esc(x) for x in (segs, m["years"])
+        meta_html = ", ".join(esc(x) for x in (segs, m["years"])
                                       if x and x not in ("none", "not stated"))
         bits = []
         # A BROCHURE IS NOT AN ACCESSORY, AND NOW IT HAS ITS OWN LINK. Ty, 2026-10-10: "we need

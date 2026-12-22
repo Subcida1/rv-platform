@@ -186,8 +186,8 @@
           + 'carries 120 volts on many refrigerators.</p>';
     if (fridge) {
       h += '<p class="body-15">Check your refrigerator for an open recall first with the '
-         + '<a href="/tools/rv-recall-lookup">recall lookup</a>. If you smell ammonia or see yellow staining '
-         + 'behind it, stop: that is the cooling unit, not the board, and the '
+         + '<a href="/tools/rv-recall-lookup">recall lookup</a>. If you smell ammonia, switch the fridge off, '
+         + 'open the windows and doors and leave the RV. If you see yellow staining behind it, stop: that is the cooling unit, not the board, and the '
          + '<a href="/guides/rv-refrigerator-not-cooling#the-expensive-failure-the-ammonia-cooling-unit">refrigerator guide</a> '
          + 'says what to do.</p>';
     }
