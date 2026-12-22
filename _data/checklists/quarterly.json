@@ -1,0 +1,236 @@
+{
+ "id": "quarterly",
+ "title": "RV quarterly maintenance checklist",
+ "desc": "Tick-off RV quarterly maintenance checklist: wash the roof, inspect sealant, sanitize fresh water, service the brakes and change the water filter.",
+ "back": [
+  "guides/rv-maintenance-schedule",
+  "Full maintenance schedule"
+ ],
+ "warn": [
+  "A wet roof is slippery and a fall is serious.",
+  "Use a free-standing stepladder, and do not walk a roof that is not built for it."
+ ],
+ "after": "Your owner's manual wins where it differs. Also see the <a href=\"checklists/monthly\">monthly</a> and <a href=\"checklists/yearly\">yearly</a> checklists, and keep a log: some makers ask for one on warranty claims. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "tt",
+     "Travel trailer",
+     "towable road"
+    ],
+    [
+     "fw",
+     "Fifth wheel",
+     "towable road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "towable road"
+    ],
+    [
+     "popup",
+     "Pop-up or folding",
+     "popup towable road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van",
+     "motorhome road"
+    ],
+    [
+     "c",
+     "Class C",
+     "motorhome road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome road"
+    ],
+    [
+     "pm",
+     "Park model",
+     "pm"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "locks",
+   "Keyed entry and baggage locks"
+  ],
+  [
+   "slides",
+   "Slide-outs"
+  ],
+  [
+   "canvas",
+   "Pop-up lift or bunks"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Rubber roof cleaner and medium brush",
+   "note": "Match your roof material.",
+   "when": []
+  },
+  {
+   "item": "Roof and wall sealant",
+   "note": "Match what is already there.",
+   "when": []
+  },
+  {
+   "item": "Fresh water sanitizer or unscented bleach",
+   "note": "",
+   "when": []
+  },
+  {
+   "item": "Water filter cartridge",
+   "note": "",
+   "when": []
+  },
+  {
+   "item": "Silicone spray",
+   "note": "For locks.",
+   "when": [
+    "locks"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Roof and seals",
+   "steps": [
+    {
+     "id": "roof",
+     "text": "Wash the roof with a non-abrasive cleaner and rinse the sides",
+     "link": [
+      "guides/rv-roof-inspection",
+      "Roof inspection"
+     ],
+     "aff": "roof cleaner, brush"
+    },
+    {
+     "id": "seals",
+     "text": "Inspect sealant on the roof, walls, doors and vents (at least every six months)",
+     "link": [
+      "guides/rv-roof-leak-repair",
+      "Sealing leaks"
+     ],
+     "aff": "sealant"
+    },
+    {
+     "id": "vents",
+     "text": "Check roof, fridge and tank vents for cracks and blockages (every six months)"
+    }
+   ]
+  },
+  {
+   "name": "Water",
+   "steps": [
+    {
+     "id": "sanitize",
+     "text": "Remove the water filter, then sanitize and flush the fresh water system (every three months of use)",
+     "link": [
+      "guides/de-winterize-rv",
+      "How to sanitize"
+     ],
+     "aff": "sanitizer"
+    },
+    {
+     "id": "filter",
+     "text": "Replace the water filter cartridge (every six to 12 months)",
+     "link": [
+      "tools/rv-water-filter",
+      "Which filter fits"
+     ],
+     "aff": "filter cartridge"
+    }
+   ]
+  },
+  {
+   "name": "Running gear",
+   "steps": [
+    {
+     "id": "brakes",
+     "text": "Have a technician test and adjust the trailer brakes (every 3 months or 3,000 miles)",
+     "link": [
+      "directory/",
+      "Find a technician"
+     ],
+     "when": [
+      "towable"
+     ]
+    },
+    {
+     "id": "flex",
+     "text": "Grease the axle equalizer every 3,500 miles, if it has a fitting",
+     "when": [
+      "towable"
+     ],
+     "aff": "grease gun"
+    },
+    {
+     "id": "chassis",
+     "text": "Check your chassis maker's schedule for oil, coolant and brakes",
+     "link": [
+      "guides/rv-chassis-battery-and-charging",
+      "Chassis battery"
+     ],
+     "when": [
+      "motorhome"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Doors",
+   "steps": [
+    {
+     "id": "locks",
+     "text": "Spray the entry and baggage locks lightly with silicone (every six months)",
+     "when": [
+      "locks"
+     ],
+     "aff": "silicone spray"
+    },
+    {
+     "id": "hinges",
+     "text": "Lubricate door hinges, steps and window latches as your manual names",
+     "aff": "dry lubricant"
+    },
+    {
+     "id": "slideseals",
+     "text": "Inspect and treat the slide seals",
+     "when": [
+      "slides"
+     ],
+     "link": [
+      "guides/rv-slide-out-leaking",
+      "Slide seals"
+     ],
+     "aff": "seal conditioner"
+    },
+    {
+     "id": "bunks",
+     "text": "Lubricate the bunk slides and lift parts",
+     "when": [
+      "canvas",
+      "popup"
+     ],
+     "aff": "lift lubricant"
+    }
+   ]
+  }
+ ]
+}

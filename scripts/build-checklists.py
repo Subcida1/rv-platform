@@ -21,8 +21,8 @@ def body(d):
          '<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>\n<b>%s</b> %s</div>' % tuple(map(E, d["warn"]))]
     for q in d["options"]:
         o.append('<fieldset><legend>%s</legend>' % E(q["label"]))
-        for i, (v, label) in enumerate(q["choices"]):
-            o.append('<label><input type="radio" name="%s" value="%s"%s> %s</label>' % (q["key"], v, "" if i else " checked", E(label)))
+        for i, (v, label, *tags) in enumerate(q["choices"]):
+            o.append('<label><input type="radio" name="%s" value="%s"%s%s> %s</label>' % (q["key"], v, ' data-tags="%s"' % tags[0] if tags else "", "" if i else " checked", E(label)))
         if q.get("note"):
             o.append('<p>%s</p>' % E(q["note"]))
         o.append('</fieldset>')
@@ -55,7 +55,7 @@ try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
 all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
 function draw(){
- var on={};all('fieldset input:checked').forEach(function(i){on[i.value]=1});
+ var on={};all('fieldset input:checked').forEach(function(i){[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  all('[data-when]').forEach(function(el){el.hidden=!el.dataset.when.split(' ').some(function(w){return on[w]})});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
