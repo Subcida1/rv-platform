@@ -16,6 +16,86 @@
     "spec_waived": true,
     "claims": []
   },
+  "checklists/arriving.html": {
+    "hash": "de7325b3a56c780a",
+    "status": "verified",
+    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: PASS",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/leaving.html": {
+    "hash": "1691376bec4213bd",
+    "status": "verified",
+    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: PASS",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/monthly.html": {
+    "hash": "3a417caec9503f11",
+    "status": "verified",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/quarterly.html": {
+    "hash": "0140de320bb25d0c",
+    "status": "verified",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/spring.html": {
+    "hash": "7773ae63b7be3483",
+    "status": "verified",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/summer.html": {
+    "hash": "d1436f11df1e9a94",
+    "status": "verified",
+    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: PASS",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/winterize.html": {
+    "hash": "888a293da580ed78",
+    "status": "verified",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/yearly.html": {
+    "hash": "7af4d831a799e2da",
+    "status": "verified",
+    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
   "contact.html": {
     "hash": "6e6d75b508b0c8c0",
     "status": "unverified",
@@ -459,10 +539,10 @@
     "claims": "f82066e98fbddabb"
   },
   "guides/rv-air-conditioner-not-cooling.html": {
-    "hash": "50c9aac361014d4d",
+    "hash": "3e117d4f04c45a75",
     "status": "verified",
-    "verified_by": "Wording-only edit 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer: PASS, no fact, number or safety meaning changed. Earlier verification of the content stands. No spec, waived",
-    "verified_at": "2026-12-21",
+    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: PASS",
+    "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1823,55 +1903,5 @@
         "at": null
       }
     ]
-  },
-  "checklists/winterize.html": {
-    "hash": "888a293da580ed78",
-    "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
-    "verified_at": "2026-12-22",
-    "sources": [],
-    "spec": null,
-    "spec_waived": true,
-    "claims": []
-  },
-  "checklists/spring.html": {
-    "hash": "7773ae63b7be3483",
-    "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
-    "verified_at": "2026-12-22",
-    "sources": [],
-    "spec": null,
-    "spec_waived": true,
-    "claims": []
-  },
-  "checklists/monthly.html": {
-    "hash": "3a417caec9503f11",
-    "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
-    "verified_at": "2026-12-22",
-    "sources": [],
-    "spec": null,
-    "spec_waived": true,
-    "claims": []
-  },
-  "checklists/quarterly.html": {
-    "hash": "0140de320bb25d0c",
-    "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
-    "verified_at": "2026-12-22",
-    "sources": [],
-    "spec": null,
-    "spec_waived": true,
-    "claims": []
-  },
-  "checklists/yearly.html": {
-    "hash": "7af4d831a799e2da",
-    "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
-    "verified_at": "2026-12-22",
-    "sources": [],
-    "spec": null,
-    "spec_waived": true,
-    "claims": []
   }
 }

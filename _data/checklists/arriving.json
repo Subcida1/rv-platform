@@ -1,0 +1,412 @@
+{
+ "id": "arriving",
+ "title": "RV campsite setup checklist",
+ "desc": "Tick-off RV setup checklist for arriving at camp: check the site, level, chock, hook up power, water and sewer, then set the slides and awning.",
+ "back": [
+  "guides/",
+  "All guides"
+ ],
+ "warn": [
+  "A trailer or camper can roll or drop on you.",
+  "Set the brake or chocks before unhitching, and never get under it on jacks or stabilizers alone."
+ ],
+ "after": "Your owner's manual wins where it differs. Packing up later? Use the <a href=\"checklists/leaving\">leaving camp checklist</a>. Something not working? <a href=\"/directory/\">Find an RV technician</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "tt",
+     "Travel trailer",
+     "towable road"
+    ],
+    [
+     "fw",
+     "Fifth wheel",
+     "towable road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "towable road"
+    ],
+    [
+     "popup",
+     "Pop-up or folding",
+     "popup towable road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van",
+     "motorhome road"
+    ],
+    [
+     "c",
+     "Class C",
+     "motorhome road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome road"
+    ]
+   ],
+   "note": "Park model owners: this list is for RVs that travel."
+  },
+  {
+   "key": "toilet",
+   "label": "Which toilet?",
+   "choices": [
+    [
+     "standard",
+     "Standard (holding tank)"
+    ],
+    [
+     "macerator",
+     "Macerator"
+    ],
+    [
+     "cassette",
+     "Cassette"
+    ],
+    [
+     "composting",
+     "Composting"
+    ],
+    [
+     "notoilet",
+     "None"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "slides",
+   "Slide-outs"
+  ],
+  [
+   "awning",
+   "Awning"
+  ],
+  [
+   "autolevel",
+   "Powered leveling jacks"
+  ],
+  [
+   "tankheater",
+   "Tank water heater"
+  ],
+  [
+   "propane",
+   "Propane"
+  ],
+  [
+   "towcar",
+   "A towed car"
+  ],
+  [
+   "generator",
+   "Generator"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Surge protector or EMS",
+   "note": "Checks the pedestal and guards against bad power.",
+   "when": []
+  },
+  {
+   "item": "Leveling blocks",
+   "note": "Carry more than you think you need.",
+   "when": []
+  },
+  {
+   "item": "Wheel chocks",
+   "note": "Enough to block front and back on both sides.",
+   "when": [
+    "towable"
+   ]
+  },
+  {
+   "item": "Water pressure regulator and filter",
+   "note": "Campground pressure varies a lot.",
+   "when": []
+  },
+  {
+   "item": "Drinking water hose",
+   "note": "Keep it only for fresh water.",
+   "when": []
+  },
+  {
+   "item": "Sewer hose and support",
+   "note": "The support keeps a downhill run.",
+   "when": [
+    "standard",
+    "macerator"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Before you park",
+   "steps": [
+    {
+     "id": "checkin",
+     "text": "Check in and get the site number, map and rules"
+    },
+    {
+     "id": "walk",
+     "text": "Walk the site: low branches, posts, broken glass, firm ground, room for slides and awning"
+    },
+    {
+     "id": "reach",
+     "text": "Make sure the power cord and water and sewer hoses will reach"
+    },
+    {
+     "id": "unhooktoad",
+     "text": "Unhook the towed car before backing in",
+     "when": [
+      "towcar"
+     ]
+    },
+    {
+     "id": "spotter",
+     "text": "Back in with a spotter, and agree on a stop signal"
+    }
+   ]
+  },
+  {
+   "name": "Park and level",
+   "steps": [
+    {
+     "id": "brake",
+     "text": "Set the parking brake",
+     "when": [
+      "motorhome",
+      "tc"
+     ]
+    },
+    {
+     "id": "side",
+     "text": "Level side to side with blocks before unhitching",
+     "when": [
+      "towable"
+     ],
+     "link": [
+      "guides/rv-fridge-leveling",
+      "Why level matters"
+     ],
+     "aff": "leveling blocks"
+    },
+    {
+     "id": "chock",
+     "text": "Chock the wheels on both sides, front and back, before unhitching",
+     "when": [
+      "towable"
+     ],
+     "aff": "wheel chocks"
+    },
+    {
+     "id": "bumper",
+     "text": "Bumper pull: with the coupler still latched, raise the tongue jack to take the load off any weight distribution bars, then remove them. Lower the jack to free the coupler, unlatch it, and raise it clear of the ball. Unhook the chains, breakaway cable and plug before you drive away",
+     "when": [
+      "tt",
+      "popup",
+      "th"
+     ]
+    },
+    {
+     "id": "fwunhitch",
+     "text": "Fifth wheel: lower the landing gear onto pads and take the weight, set the truck in park with the brake on, lower the tailgate, unplug the power and breakaway cables, and open the hitch handle. Make sure nobody is between or in front, then drive out slowly",
+     "when": [
+      "fw",
+      "th"
+     ]
+    },
+    {
+     "id": "auto",
+     "text": "Run the leveling jacks before opening slides, unless your manual says otherwise",
+     "when": [
+      "autolevel"
+     ],
+     "link": [
+      "guides/rv-leveling-jacks-not-working",
+      "Jack help"
+     ]
+    },
+    {
+     "id": "frontback",
+     "text": "Level front to back first, by hand or with powered jacks. Then lower the stabilizers onto pads. Stabilizers steady it; they do not lift it",
+     "when": [
+      "towable"
+     ],
+     "aff": "jack pads"
+    },
+    {
+     "id": "levelm",
+     "text": "Check it is level; use blocks if you need them",
+     "when": [
+      "motorhome",
+      "b",
+      "tc"
+     ]
+    },
+    {
+     "id": "tcunload",
+     "text": "If you unload the camper, do it only on firm, level ground with pads under the jacks. Never be inside while it is raised off the truck",
+     "when": [
+      "tc"
+     ]
+    },
+    {
+     "id": "popraise",
+     "text": "Release the roof latches, raise halfway, check it is even, then raise fully",
+     "when": [
+      "popup"
+     ]
+    },
+    {
+     "id": "popbunks",
+     "text": "Pull out the bunks, set their supports, latch the door and secure the canvas. Hard-sided folding: raise and latch the walls",
+     "when": [
+      "popup"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hookups",
+   "steps": [
+    {
+     "id": "ems",
+     "text": "With the pedestal breaker off, plug in the surge protector or EMS. Turn the breaker on and check it shows no faults",
+     "aff": "surge protector, EMS"
+    },
+    {
+     "id": "power",
+     "text": "Turn the breaker off again, plug in the RV, then turn it back on",
+     "link": [
+      "tools/shore-power-load",
+      "What the hookup can run"
+     ]
+    },
+    {
+     "id": "water",
+     "text": "Connect the pressure regulator, filter and drinking water hose",
+     "link": [
+      "guides/rv-water-pressure",
+      "Water pressure"
+     ],
+     "aff": "regulator, filter, hose"
+    },
+    {
+     "id": "sewer",
+     "text": "Connect the sewer hose with a steady downhill run. Keep the black valve closed until the tank is nearly full",
+     "when": [
+      "standard",
+      "macerator"
+     ],
+     "link": [
+      "guides/rv-black-tank",
+      "Tank help"
+     ],
+     "aff": "sewer hose, support"
+    },
+    {
+     "id": "alarms",
+     "text": "Test the smoke, CO and propane alarms",
+     "link": [
+      "guides/rv-propane-detector-beeping",
+      "Alarm help"
+     ]
+    },
+    {
+     "id": "propane",
+     "text": "Open the propane valve slowly",
+     "when": [
+      "propane"
+     ],
+     "link": [
+      "guides/rv-propane-leak-test",
+      "Smell gas?"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Inside and out",
+   "steps": [
+    {
+     "id": "slides",
+     "text": "Remove slide locks, check inside and out for room, then run the slides out",
+     "when": [
+      "slides"
+     ],
+     "link": [
+      "guides/rv-slide-out-not-working",
+      "Slide help"
+     ]
+    },
+    {
+     "id": "fridge",
+     "text": "Set the fridge to shore power or propane and check that it starts cooling",
+     "link": [
+      "guides/rv-refrigerator-not-cooling",
+      "Fridge help"
+     ]
+    },
+    {
+     "id": "heater",
+     "text": "Run a hot tap until water flows steadily, then turn the water heater on",
+     "when": [
+      "tankheater"
+     ],
+     "link": [
+      "guides/rv-water-heater-not-heating",
+      "Heater help"
+     ]
+    },
+    {
+     "id": "leaks",
+     "text": "Run each tap and look under sinks for leaks"
+    },
+    {
+     "id": "steps",
+     "text": "Lower the entry steps and check they are solid"
+    },
+    {
+     "id": "awning",
+     "text": "Put out the awning, and bring it in for wind, storms or when you leave",
+     "when": [
+      "awning"
+     ],
+     "link": [
+      "guides/rv-awning-not-working",
+      "Awning help"
+     ]
+    },
+    {
+     "id": "genexh",
+     "text": "If you run the generator, keep its exhaust away from windows and neighbors, with CO alarms working",
+     "when": [
+      "generator"
+     ]
+    },
+    {
+     "id": "ramp",
+     "text": "Toy hauler patio: with the trailer level and stabilizers down, attach and clip both ramp cables, set any support legs, and latch the side step and railings before anyone goes on it. Stay under the patio weight limit in your manual",
+     "when": [
+      "th"
+     ]
+    }
+   ]
+  }
+ ]
+}
