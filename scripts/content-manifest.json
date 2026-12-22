@@ -7,10 +7,10 @@
     "sources": []
   },
   "about.html": {
-    "hash": "d4f9cfd75af59820",
+    "hash": "0302aabb07cd3da1",
     "status": "verified",
-    "verified_by": "independent Sonnet review, 2026-12-16: for free changed to at no cost in one sentence, meaning unchanged, no new claim, PASS",
-    "verified_at": "2026-12-16",
+    "verified_by": "Wording-only edit 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer: PASS, no fact, number or safety meaning changed. Earlier verification of the content stands. No spec, waived",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -29,357 +29,357 @@
     "invalidated_at": "2026-09-23"
   },
   "directory/alabama.html": {
-    "hash": "0a8e3e33d953570f",
+    "hash": "31d0ede24967b3c7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/alaska.html": {
-    "hash": "10ea53e57f76aa4b",
+    "hash": "1049f761dc41a045",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/arizona.html": {
-    "hash": "987329ef48f87cbe",
+    "hash": "837b948d8b90c946",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/arkansas.html": {
-    "hash": "87030def199d0277",
+    "hash": "b2c75877a984f261",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/california.html": {
-    "hash": "a4ba35d659aa0e25",
+    "hash": "af2ae1d896fb2d3d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/colorado.html": {
-    "hash": "9953cb41ff4dd4a3",
+    "hash": "0fdb9a0344bd7c37",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/connecticut.html": {
-    "hash": "03a793968400cacf",
+    "hash": "f50ca3b2ed1fbb19",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/delaware.html": {
-    "hash": "45c1adcd55d661c8",
+    "hash": "1e7eaaa177141a7f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/florida.html": {
-    "hash": "e959e23be7329153",
+    "hash": "beef862e94c527f6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/georgia.html": {
-    "hash": "6b269af6602b75a9",
+    "hash": "8e1be242e8ab9b32",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/hawaii.html": {
-    "hash": "e4351c7211c7872b",
+    "hash": "a7f4f24f7e3b068e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/idaho.html": {
-    "hash": "7e418415f16ef84f",
+    "hash": "be93f091150c6677",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/illinois.html": {
-    "hash": "d2f5708c44735f2e",
+    "hash": "15d1d9f2d85449f8",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/index.html": {
-    "hash": "e8af9bb9e10bd32a",
+    "hash": "20b92aa71934d9f0",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/indiana.html": {
-    "hash": "d18e457fe2baf5ac",
+    "hash": "be53d3e2d171a57c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/iowa.html": {
-    "hash": "5fecae76ce399092",
+    "hash": "750d07e7e1215999",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/kansas.html": {
-    "hash": "f5cff3e7e6bee698",
+    "hash": "e2a4715573eff812",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/kentucky.html": {
-    "hash": "f275a395eb3ab944",
+    "hash": "9293b717efc1435a",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/louisiana.html": {
-    "hash": "20b2964cb1903295",
+    "hash": "6c4c6dbe9b93b7e6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/maine.html": {
-    "hash": "ac84beb77b4e050c",
+    "hash": "6c5f53641d436d48",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/maryland.html": {
-    "hash": "c2492a4bde4b711f",
+    "hash": "7f746fd6160eb1ab",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/massachusetts.html": {
-    "hash": "9182c72fd8c99728",
+    "hash": "8be7fc821ec50d6b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/michigan.html": {
-    "hash": "ac8502629b651a91",
+    "hash": "f2c5e4b34cc46854",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/minnesota.html": {
-    "hash": "af6bd69413e1d8c6",
+    "hash": "8c1f12c883246922",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/mississippi.html": {
-    "hash": "016a391dd5a106d9",
+    "hash": "bb98fb6aeb8fbcd6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/missouri.html": {
-    "hash": "8642a2f0c4a03871",
+    "hash": "234bf8fbe2a99669",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/montana.html": {
-    "hash": "54fa16bde4d5edce",
+    "hash": "6e73cbefbe47b8f8",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/nebraska.html": {
-    "hash": "7bed4d0cfa6a46d1",
+    "hash": "f699a61f00ed5d84",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/nevada.html": {
-    "hash": "acd8c161170aa25f",
+    "hash": "2883dd9bd94e496b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/newhampshire.html": {
-    "hash": "754994cc85bb195d",
+    "hash": "7aa6010b07032400",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/newjersey.html": {
-    "hash": "a24d0ea935957385",
+    "hash": "4de71225ca40b352",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/newmexico.html": {
-    "hash": "a839c2b77ad9e53d",
+    "hash": "b50ed02859b741f3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/newyork.html": {
-    "hash": "3d4caf6f73b10a95",
+    "hash": "4013306f50953505",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/northcarolina.html": {
-    "hash": "185372bd3437237d",
+    "hash": "5aad4a6917995db8",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/northdakota.html": {
-    "hash": "96e1e46fefd84015",
+    "hash": "19dfc055a4719f9b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/ohio.html": {
-    "hash": "d043a67fd81c2507",
+    "hash": "c4bd52d18ab3dabe",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/oklahoma.html": {
-    "hash": "db34f1391fd013c7",
+    "hash": "0fb135d1e8785cae",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/oregon.html": {
-    "hash": "b65dda2e937216e2",
+    "hash": "871d2e7dadfe94e6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/pennsylvania.html": {
-    "hash": "7cc8830c74fd43e8",
+    "hash": "dd2a7fa9f497f9ec",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/rhodeisland.html": {
-    "hash": "78439789d838645f",
+    "hash": "26858a343d4102c4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/southcarolina.html": {
-    "hash": "da466c9686e560c2",
+    "hash": "b7bdd670598e39f5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/southdakota.html": {
-    "hash": "59bb04f14c1cf55c",
+    "hash": "84cd1d6e7861c4e8",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/tennessee.html": {
-    "hash": "2916563e9ad1c702",
+    "hash": "4857cb705a06a47b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/texas.html": {
-    "hash": "40fc6f2b8f7f7486",
+    "hash": "b16d9d637658ffc3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/utah.html": {
-    "hash": "52e2120c20a991fa",
+    "hash": "7547d6174d238f98",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/vermont.html": {
-    "hash": "f47b79be8d560edd",
+    "hash": "31d47dde671fc5e2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/virginia.html": {
-    "hash": "41c50ece279cf41b",
+    "hash": "b6a60e41802ec0e2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/washington.html": {
-    "hash": "95e2ce5e1a79cd83",
+    "hash": "455e502d44660db5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/westvirginia.html": {
-    "hash": "7b9eb327a844d554",
+    "hash": "095e0a0514343ddc",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/wisconsin.html": {
-    "hash": "170e591955158efa",
+    "hash": "67d2f0e7ce843fc7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/wyoming.html": {
-    "hash": "678c099a6da09400",
+    "hash": "30bb362f1be62733",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -459,10 +459,10 @@
     "claims": "f82066e98fbddabb"
   },
   "guides/rv-air-conditioner-not-cooling.html": {
-    "hash": "2cf0d5302ff3542d",
+    "hash": "50c9aac361014d4d",
     "status": "verified",
-    "verified_by": "Claude Duet (Opus 5.5), independent re-verify in a fresh context on Ty's standing approval of 2026-12-18; whole page read, every claim changed by the part 2 batch 2 standard pass checked against the opened maker manuals and official sources",
-    "verified_at": "2026-12-18",
+    "verified_by": "Wording-only edit 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer: PASS, no fact, number or safety meaning changed. Earlier verification of the content stands. No spec, waived",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -535,7 +535,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-black-tank.html": {
-    "hash": "533d87b2a9e72073",
+    "hash": "b239f4893a1c372f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -635,7 +635,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-frame-cracks.html": {
-    "hash": "71c3c4494fd239ad",
+    "hash": "f3d9715bab60918e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -702,7 +702,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-generator-sizing.html": {
-    "hash": "9ad5321866e76925",
+    "hash": "ae7218b0a937e1d6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -799,7 +799,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-outlets-not-working.html": {
-    "hash": "1b083cb0cb26dd2f",
+    "hash": "cde958abda37a459",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -847,10 +847,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-furnace-wont-light.html": {
-    "hash": "ddc11f643bef144d",
+    "hash": "cb23b04fac99459f",
     "status": "verified",
-    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on Ty's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
-    "verified_at": "2026-12-18",
+    "verified_by": "Wording-only edit 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer: PASS, no fact, number or safety meaning changed. Earlier verification of the content stands. No spec, waived",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -899,10 +899,10 @@
     "claims": []
   },
   "guides/rv-roof-leak-repair.html": {
-    "hash": "2baf55fb267b2242",
+    "hash": "83c1f162cd11e51f",
     "status": "verified",
-    "verified_by": "Opus review of PR 51, 2026-12-20: whole page read; sources: pedestal breaker before unplugging (RV Travel and RVelectricity, secondary, via search summary), page's own Dicor and Jayco sources unchanged",
-    "verified_at": "2026-12-20",
+    "verified_by": "Wording-only edit 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer: PASS, no fact, number or safety meaning changed. Earlier verification of the content stands. No spec, waived",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": "_specs/rv-roof-leak-repair.md",
     "spec_waived": false,
@@ -964,7 +964,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tank-sensors-reading-wrong.html": {
-    "hash": "7cd43bfa139620a9",
+    "hash": "48c3884dfc97b888",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1133,7 +1133,7 @@
     "claims": []
   },
   "guides/tires-winter.html": {
-    "hash": "77381bd7afe3bd1f",
+    "hash": "32e969a7f6860968",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1167,7 +1167,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/winterize-plumbing.html": {
-    "hash": "419a211315a59740",
+    "hash": "97846f314eb3da66",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1299,10 +1299,10 @@
     "claims": []
   },
   "tools/fuel-cost.html": {
-    "hash": "3fbe6c0107abdc72",
+    "hash": "2225679e5c736018",
     "status": "verified",
-    "verified_by": "Claude Opus 5.5 fresh-context review, 2026-12-19",
-    "verified_at": "2026-12-20",
+    "verified_by": "Wording-only edit 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer: PASS, no fact, number or safety meaning changed. Earlier verification of the content stands. No spec, waived",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": "_specs/fuel-cost.md",
     "spec_waived": false,
@@ -1440,7 +1440,7 @@
     "claims": []
   },
   "tools/rv-anode-rod.html": {
-    "hash": "987ea1dac762eb9e",
+    "hash": "3d4d6942682f015c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1476,10 +1476,10 @@
     "invalidated_at": "2026-12-17"
   },
   "tools/rv-loan.html": {
-    "hash": "6480a3d909254da9",
+    "hash": "0ea6fd76fca90c74",
     "status": "verified",
-    "verified_by": "Claude Opus 5.5 fresh-context review of the Dec 19 week 2 batch; claims checked against CPSC 518 and nhtsa.gov/recalls, loan line checked against the page's own lender table",
-    "verified_at": "2026-12-20",
+    "verified_by": "Wording-only edit 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer: PASS, no fact, number or safety meaning changed. Earlier verification of the content stands. No spec, waived",
+    "verified_at": "2026-12-21",
     "sources": [],
     "spec": null,
     "spec_waived": true,

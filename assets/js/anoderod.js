@@ -246,7 +246,7 @@
   /* The not-yet-answering state for the answer panel, before the questions are settled. */
   function idleBlock() {
     return '<div class="w-idle">Your heater\'s answer appears here.<br>' +
-      '<span>Answer the questions on the left, and this names the maker\'s part - or tells you there is nothing to buy.</span></div>';
+      '<span>Answer the questions on the left, and this names the maker\'s part, or tells you there is nothing to buy.</span></div>';
   }
 
   function run(host, answers) {
