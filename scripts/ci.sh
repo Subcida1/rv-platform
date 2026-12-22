@@ -89,6 +89,8 @@ trap sweep_profiles EXIT INT TERM
 # mid-gate, every browser stage became a socket death with no verdict at all) because it killed
 # any holder of a cdp-* profile, live or orphan. Pinned on the leaf formats the stages actually
 # write, so a stage that renames its profile in a way the sweep cannot parse fails here.
+step_always "review dates: machine-only commits do not move them" \
+                                               python3 scripts/test-pagedates.py
 step_always "ci cache: reruns whatever changed" python3 scripts/test-ci-cache.py
 step_always "profile sweep: reaps leftovers, spares live runs" \
                                                node scripts/test-chrome-profile.mjs
