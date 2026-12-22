@@ -1165,16 +1165,14 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/winterize-plumbing.html": {
-    "hash": "97846f314eb3da66",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "claims": "2c668bd9cf981fe7",
+    "hash": "f0d2b9bf30d1fad1",
     "sources": [],
     "spec": "_specs/winterize-plumbing.md",
     "spec_waived": false,
-    "claims": "2c668bd9cf981fe7",
-    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
-    "invalidated_at": "2026-12-09"
+    "status": "verified",
+    "verified_at": "2026-12-22",
+    "verified_by": "Sonnet 5.6 draft, checked by Opus 5.6 2026-12-22; fixes applied"
   },
   "index.html": {
     "hash": "c253de72be145a32",
@@ -1827,5 +1825,15 @@
         "at": null
       }
     ]
+  },
+  "checklists/winterize.html": {
+    "claims": [],
+    "hash": "efc24f8449167b43",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "status": "verified",
+    "verified_at": "2026-12-22",
+    "verified_by": "Sonnet 5.6 draft, checked by Opus 5.6 2026-12-22; fixes applied"
   }
 }
