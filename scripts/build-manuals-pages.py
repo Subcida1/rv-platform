@@ -568,7 +568,7 @@ def hub(rows, oem_count, model_count=0):
     # straight to the maker's page, and each group ends on its system page, which keeps the document
     # types, what each one is keyed by and the gate notes the cards leave out.
     by_system = {slug: [r for r in rows if r["system"] == slug] for slug, _ in R.SYSTEMS}
-    groups, jump = {}, []
+    groups = {}
     for slug, title in R.SYSTEMS:
         docs = by_system[slug]
         makers = Counter(r["brand"] for r in docs)
@@ -585,7 +585,6 @@ def hub(rows, oem_count, model_count=0):
   </div>
   </a>""" % (esc(r["url"]), icon(doc_icon(r)), esc(name), esc(r["covers"])))
         n, b = len(docs), len(makers)
-        jump.append('   <li><a href="manuals/#%s">%s</a></li>' % (slug, esc(title)))
         groups[slug] = ("""<details class="parts-sys guide-sys" id="%s">
 <summary><h2>%s</h2> <span class="sys-note">%s</span> <span class="parts-n">%d</span></summary>
 <div class="guide-grid">
@@ -622,14 +621,6 @@ def hub(rows, oem_count, model_count=0):
     document.</p>
     <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Jan 1, 2026.</p>
   </div>
-
- <nav class="hub-jump" aria-label="Jump to a system">
- <div class="wrap">
-  <ul>
-%s
-  </ul>
- </div>
- </nav>
 
   <div class="sec pad-10-0">
     <div class="wrap">
@@ -751,7 +742,7 @@ def hub(rows, oem_count, model_count=0):
       </div>
     </div>
   </div>
-""" % ("\n".join(jump), len(rows), n_brands, model_count, "\n".join(groups), oem_count)
+""" % (len(rows), n_brands, model_count, "\n".join(groups), oem_count)
 
     # NO BREADCRUMBLIST HERE. build-shell.mjs emits the page's crumbs block, and that block
     # carries its own BreadcrumbList matching the trail a reader sees. This generator emitted a
