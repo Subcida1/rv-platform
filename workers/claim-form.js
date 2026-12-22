@@ -56,6 +56,8 @@
        are delivered, so check Email Service logs, not that summary.
    ============================================================ */
 
+import { decide, findListing, sitePublishedEmails } from './claim-verify.js';
+
 const SENDER = 'contact@originrv.com';
 const ALLOWED_ORIGINS = ['https://originrv.com', 'https://www.originrv.com'];
 
@@ -290,6 +292,14 @@ export const CLAIM_SQL = {
     'website = excluded.website, proof = excluded.proof, ' +
     'source_claim_id = excluded.source_claim_id, version = listing_record.version + 1, ' +
     'updated_at = excluded.updated_at, description = excluded.description',
+  ADD_CLAIMS_OWNER_TOKEN: 'ALTER TABLE claims ADD COLUMN owner_token_hash TEXT',
+  ADD_CLAIMS_OWNER_EXPIRES: 'ALTER TABLE claims ADD COLUMN owner_token_expires_at INTEGER',
+  SELECT_BY_OWNER_TOKEN: "SELECT id, listing_key, business, email, new_phone, new_website, owner_token_expires_at FROM claims WHERE owner_token_hash = ? AND status = 'email_confirmed'",
+  SET_OWNER_TOKEN: 'UPDATE claims SET owner_token_hash = ?, owner_token_expires_at = ? WHERE id = ?',
+  AUTO_RECORD: "INSERT INTO listing_record (listing_key, tier, phone, website, proof, source_claim_id, version, updated_at, description) SELECT ?, 'claimed', ?, NULL, ?, ?, 1, ?, NULL FROM claims WHERE id = ? AND status = 'email_confirmed' ON CONFLICT(listing_key) DO NOTHING",
+  APPROVE: "UPDATE claims SET status = 'approved', decided_at = ?, decision_note = ?, owner_token_hash = NULL, owner_token_expires_at = NULL WHERE id = ? AND status = 'email_confirmed' AND EXISTS (SELECT 1 FROM listing_record WHERE source_claim_id = ?)",
+  SELECT_RECORD: 'SELECT listing_key FROM listing_record WHERE listing_key = ?',
+  SELECT_RIVALS: "SELECT COUNT(*) AS n FROM claims WHERE listing_key = ? AND id <> ? AND email_norm <> ? AND status IN ('pending_email','email_confirmed')",
   ADD_CLAIMS_REMINDERS:
     'ALTER TABLE claims ADD COLUMN reminders_n INTEGER NOT NULL DEFAULT 0',
   ADD_CLAIMS_REMINDED_AT:
@@ -669,7 +679,7 @@ async function ensureClaimSchema(env) {
     env.DB.prepare(CLAIM_SQL.CREATE_IDX_TOKEN),
   ]);
   for (const sql of [CLAIM_SQL.ADD_CLAIMS_DESC, CLAIM_SQL.ADD_RECORD_DESC,
-    CLAIM_SQL.ADD_CLAIMS_REMINDERS, CLAIM_SQL.ADD_CLAIMS_REMINDED_AT]) {
+    CLAIM_SQL.ADD_CLAIMS_REMINDERS, CLAIM_SQL.ADD_CLAIMS_REMINDED_AT, CLAIM_SQL.ADD_CLAIMS_OWNER_TOKEN, CLAIM_SQL.ADD_CLAIMS_OWNER_EXPIRES]) {
     try {
       await env.DB.prepare(sql).run();
     } catch (e) {
@@ -734,6 +744,13 @@ async function notifyOwner(env, business, detail) {
     // nothing to say
   }
   if (detail.license) lines.push('Licence: the claimant ticked that they own these photos or have permission to publish them.');
+  const v = detail.verdict;
+  if (v) {
+    lines.push('');
+    if (v.action === 'approve') lines.push('Approved automatically (' + v.proof + '). It goes live with the next publish you say yes to.');
+    else if (v.action === 'ask_business') lines.push('Waiting on the business: a second link went to ' + v.to);
+    else lines.push('NEEDS YOU, yes or no: ' + v.reason);
+  }
   lines.push('');
   lines.push('Review: python3 scripts/claims.py list');
   lines.push('Received ' + new Date().toISOString());
@@ -741,7 +758,9 @@ async function notifyOwner(env, business, detail) {
     await env.EMAIL.send({
       to,
       from: { email: SENDER, name: 'OriginRV claim form' },
-      subject: (detail.confirmed ? 'Confirmed claim: ' : 'New claim: ') + business,
+      subject: (!detail.verdict ? (detail.confirmed ? 'Confirmed claim: ' : 'New claim: ')
+        : detail.verdict.action === 'approve' ? 'Auto-approved claim: '
+        : detail.verdict.action === 'manual' ? 'NEEDS YOU, claim: ' : 'Waiting on business: ') + business,
       text: lines.join('\n'),
       attachments: detail.photos || [],
     });
@@ -1055,7 +1074,7 @@ async function handleNewClaim(request, env, allowed) {
    Mail scanners (Outlook Safe Links, Gmail prefetch) follow a GET link, which
    would auto-confirm a claim nobody read. The static page holds a button that
    POSTs the token, so a confirmation is a human act. */
-async function handleConfirm(request, env, allowed) {
+async function handleConfirm(request, env, allowed, ctx) {
   let data;
   try {
     data = await request.json();
@@ -1074,6 +1093,8 @@ async function handleConfirm(request, env, allowed) {
   }
   const row = await env.DB.prepare(CLAIM_SQL.SELECT_BY_TOKEN).bind(await sha256hex(token)).first();
   if (!row) {
+    const owner = await env.DB.prepare(CLAIM_SQL.SELECT_BY_OWNER_TOKEN).bind(await sha256hex(token)).first();
+    if (owner) return handleOwnerConfirm(env, owner, allowed);
     return json({ ok: false, error: 'This link is not valid, or it has already been used.' }, 400, allowed);
   }
   if (row.token_expires_at && row.token_expires_at < Date.now()) {
@@ -1084,11 +1105,111 @@ async function handleConfirm(request, env, allowed) {
   try {
     await env.DB.prepare(CLAIM_SQL.EVENT).bind(row.id, now, 'claimant', 'email_confirmed', null).run();
   } catch (e) { /* audit line only */ }
+  // The token is spent, so the check and the notice must not depend on the visitor
+  // keeping the tab open.
+  const work = checkAndNotify(env, row, now);
+  if (ctx && ctx.waitUntil) ctx.waitUntil(work);
+  else await work;
+  return json({ ok: true }, 200, allowed);
+}
+
+async function checkAndNotify(env, row, now) {
+  let verdict = { action: 'manual', reason: 'the automatic check failed' };
+  try {
+    verdict = await checkClaim(env, row, now);
+  } catch (e) {
+    console.error('claim check failed', { claim: row.id, err: String(e) });
+  }
   await notifyOwner(env, row.business, {
+    verdict,
     key: row.listing_key, email: row.email, claimant: row.claimant_name, domain: row.email_domain,
     newPhone: row.new_phone, newWebsite: row.new_website, newDesc: row.new_desc, note: row.note, confirmed: true,
     kind: row.kind, type: row.type, services: row.services, areas: row.areas,
     photoUrls: row.photo_urls ? JSON.parse(row.photo_urls) : [], license: !!row.license_ok,
+  });
+}
+
+/* ---------- the check that replaces a phone call (workers/claim-verify.js) ---------- */
+async function approveClaim(env, row, proof, phone, now) {
+  const secs = Math.floor(now / 1000);
+  // One transaction, record first and only while the claim is still waiting. An existing
+  // record is never overwritten by a machine, and then the claim is not marked approved.
+  const [added] = await env.DB.batch([
+    env.DB.prepare(CLAIM_SQL.AUTO_RECORD).bind(row.listing_key, phone || null, proof, row.id, secs, row.id),
+    env.DB.prepare(CLAIM_SQL.APPROVE).bind(secs, 'automatic: ' + proof, row.id, row.id),
+  ]);
+  if (!added.meta.changes) return false;
+  await env.DB.prepare(CLAIM_SQL.EVENT).bind(row.id, now, 'worker', 'approved', proof).run();
+  return true;
+}
+
+async function checkClaim(env, row, now) {
+  const facts = { claim: row, listing: null, published: [], freemail: FREEMAIL_DOMAINS, isPlatform: isPlatformDomain };
+  if (row.kind !== 'new') {
+    facts.listing = await findListing(env.SITE_BASE || 'https://originrv.com', row.listing_key, slug);
+    facts.sharedHost = !!(facts.listing && facts.listing.sharedHost);
+    facts.alreadyClaimed = !!(await env.DB.prepare(CLAIM_SQL.SELECT_RECORD).bind(row.listing_key).first());
+    const rivals = await env.DB.prepare(CLAIM_SQL.SELECT_RIVALS)
+      .bind(row.listing_key, row.id, emailNorm(row.email)).first();
+    facts.rivals = !!(rivals && rivals.n);
+    if (facts.listing) facts.published = await sitePublishedEmails(facts.listing.u, FREEMAIL_DOMAINS);
+  }
+  const verdict = decide(facts);
+  if (verdict.action === 'approve') {
+    if (!(await approveClaim(env, row, verdict.proof, verdict.phone, now))) {
+      return { action: 'manual', reason: 'the listing changed while it was being checked' };
+    }
+  } else if (verdict.action === 'ask_business') {
+    const token = randomToken();
+    await env.DB.prepare(CLAIM_SQL.SET_OWNER_TOKEN)
+      .bind(await sha256hex(token), now + 7 * 24 * 60 * 60 * 1000, row.id).run();
+    const sent = env.RESEND_API_KEY && await sendBusinessMail(env, verdict.to, token, { email: row.email, business: facts.listing.n });
+    if (!sent) return { action: 'manual', reason: 'could not email the address on their website' };
+  }
+  return verdict;
+}
+
+async function sendBusinessMail(env, to, token, row) {
+  const link = (env.CLAIM_CONFIRM_URL || 'https://originrv.com/claim/confirm') + '?t=' + token;
+  const text = [
+    row.email + ' asked to manage the OriginRV directory listing for ' + row.business + '.',
+    'We are writing to this address because your website publishes it.',
+    '',
+    'If that person works with you and should manage the listing, open this link:',
+    link,
+    '',
+    'If not, do nothing and nothing will change. The link works once, for 7 days.',
+    '',
+    'OriginRV',
+  ].join('\n');
+  try {
+    const r = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: 'Bearer ' + env.RESEND_API_KEY, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        from: env.CLAIM_FROM || 'OriginRV <claims@originrv.com>', to,
+        reply_to: env.CLAIM_REPLY_TO || env.DESTINATION || 'hello@originrv.com',
+        subject: 'Is this your team? OriginRV listing: ' + row.business, text,
+      }),
+    });
+    return r.ok;
+  } catch (e) {
+    return false;
+  }
+}
+
+async function handleOwnerConfirm(env, row, allowed) {
+  const now = Date.now();
+  if (row.owner_token_expires_at < now) {
+    return json({ ok: false, error: 'This link has expired. Reply to the email and we will finish it by hand.' }, 410, allowed);
+  }
+  const rivals = await env.DB.prepare(CLAIM_SQL.SELECT_RIVALS)
+    .bind(row.listing_key, row.id, emailNorm(row.email)).first();
+  const approved = !(rivals && rivals.n) && await approveClaim(env, row, 'published_email', null, now);
+  await notifyOwner(env, row.business, {
+    verdict: approved ? { action: 'approve', proof: 'published_email' }
+      : { action: 'manual', reason: 'the business clicked, but another claim or approval got there first' },
+    confirmed: true, key: row.listing_key, email: row.email,
   });
   return json({ ok: true }, 200, allowed);
 }
@@ -1152,7 +1273,7 @@ export default {
     ctx.waitUntil(sendReminders(env));
   },
 
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const origin = request.headers.get('Origin') || '';
     const allowed = ALLOWED_ORIGINS.indexOf(origin) >= 0 ? origin : ALLOWED_ORIGINS[0];
     const url = new URL(request.url);
@@ -1173,7 +1294,7 @@ export default {
       }
       return url.pathname === '/claim'
         ? handleNewClaim(request, env, allowed)
-        : handleConfirm(request, env, allowed);
+        : handleConfirm(request, env, allowed, ctx);
     }
 
     // ---- the counter's routes ----

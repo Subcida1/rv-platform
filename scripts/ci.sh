@@ -297,6 +297,7 @@ step "weight calculator, 100 real-world setups" node scripts/test-weight-calcula
 step_nocss "RV loan calculator"                     node scripts/test-rv-loan.js
 step_nocss "battery runtime calculator"             node scripts/test-battery-runtime.js
 step_nocss "claim store SQL and helpers"            python3 scripts/test-claims.py
+step_nocss "claim check without a phone call"        node scripts/test-claim-verify.mjs
 step_nocss "fuel cost calculator"                    node scripts/test-fuel-cost.js
 step_nocss "tire date decoder"                      node scripts/test-tire-date.js
 step_nocss "tire pressure by load"                  node scripts/test-tire-pressure.js
