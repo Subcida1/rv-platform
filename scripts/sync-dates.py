@@ -41,7 +41,7 @@ SKIP_PARTS = {".git", ".letta", ".claude", "node_modules"}
 # The date derivation is shared with build-sitemap.py so the visible date, dateModified and the
 # sitemap lastmod cannot disagree. See scripts/pagedates.py for why it is the LOCAL date.
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from pagedates import commit_date  # noqa: E402
+from pagedates import page_date  # noqa: E402
 
 VISIBLE = re.compile(r"(Last reviewed on )([A-Z][a-z]+ \d{1,2}, \d{4})")
 DATED = re.compile(r'("dateModified"\s*:\s*")([0-9]{4}-[0-9]{2}-[0-9]{2})(")')
@@ -81,7 +81,7 @@ def main():
         text = open(path, encoding="utf-8").read()
         if "Last reviewed" not in text and "dateModified" not in text:
             continue
-        iso = commit_date(rel)
+        iso = page_date(rel, text)
         if not iso:
             missing_git.append(rel)
             continue

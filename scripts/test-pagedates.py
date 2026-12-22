@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""A cache-stamp, date-only or header/footer commit must not move "Last reviewed"; a wording change must."""
+"""A cache-stamp, date-only or header/footer commit must not move "Last reviewed"; a wording change must. A date already on a page never moves back."""
+import importlib
 import subprocess
 import sys
 import tempfile
@@ -33,8 +34,20 @@ with tempfile.TemporaryDirectory() as d:
                                     + "<!-- nav:start -->new menu<!-- nav:end -->\n")
     git(d, "commit", "-qam", "x")
     chrome = pagedates.substantive("p.html", shas[2], git(d, "rev-parse", "HEAD"))
+    committed = pagedates.commit_date("p.html")
+    kept = pagedates.page_date("p.html", '{"dateModified":"2999-01-01"}')
+    moved = pagedates.page_date("p.html", '{"dateModified": "2000-01-01"}')
 
+sitemap = importlib.import_module("build-sitemap")
+sitemap.date_for = lambda path: "2000-01-01"
+hub = sitemap.inject("<url><loc>https://originrv.com/parts/</loc><lastmod>2999-01-01</lastmod></url>")[0]
+hub_kept = "2999-01-01" in hub
+
+print("  sitemap keeps a newer lastmod on a page with no date of its own: %s (want True)" % hub_kept)
 print("  stamp and date only counts as a change: %s (want False)" % stamp)
 print("  wording change counts as a change: %s (want True)" % words)
 print("  header or footer rebuild counts as a change: %s (want False)" % chrome)
-sys.exit(0 if (not stamp and words and not chrome) else 1)
+print("  a newer date on the page is kept: %s (want 2999-01-01)" % kept)
+print("  an older date on the page moves up: %s (want %s)" % (moved, committed))
+sys.exit(0 if (not stamp and words and not chrome
+               and hub_kept and kept == "2999-01-01" and moved == committed) else 1)

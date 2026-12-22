@@ -111,3 +111,20 @@ def commit_date(rel):
         if substantive(rel, parent, sha):
             return local_date(ts)
     return local_date(lines[-1].partition(" ")[2])
+
+
+def page_date(rel, text=None):
+    """commit_date(), but never earlier than the dateModified the page already carries.
+
+    Published dates include some written under an older rule that counted cache stamps and header
+    changes, so git alone now computes an earlier day for those pages, and a rebuild was moving
+    "Last reviewed" backwards (2026-12-22). A date a reader has seen stays until the content changes
+    after it. Returns None when the file has no history.
+    """
+    iso = commit_date(rel)
+    if not iso:
+        return None
+    if text is None:
+        text = (ROOT / rel).read_text(encoding="utf-8")
+    shown = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})', text)
+    return max(iso, shown.group(1)) if shown else iso

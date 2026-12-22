@@ -35,7 +35,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # The date derivation is shared with sync-dates.py. See scripts/pagedates.py for why it is the
 # last SUBSTANTIVE commit and why it is the LOCAL date.
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
-from pagedates import commit_date  # noqa: E402
+from pagedates import page_date  # noqa: E402
 SITEMAP = os.path.join(ROOT, "sitemap.xml")
 BASE = "https://originrv.com/"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -123,7 +123,7 @@ def page_for_loc(loc):
 
 def date_for(path):
     if path and os.path.exists(os.path.join(ROOT, path)):
-        stamped = commit_date(path)
+        stamped = page_date(path)
         if stamped:
             return stamped
         return date.fromtimestamp(os.path.getmtime(os.path.join(ROOT, path))).isoformat()
@@ -203,6 +203,9 @@ def inject(text):
             return block
         want = date_for(page_for_loc(loc.group(1)))
         current = re.search(r"<lastmod>([^<]+)</lastmod>", block)
+        # a hub with no dateModified has only this entry to remember its date; never move it back
+        if current and not page_date_modified(page_for_loc(loc.group(1))):
+            want = max(want, current.group(1))
         if current is None:
             added += 1
             return block.replace("</loc>", "</loc><lastmod>%s</lastmod>" % want, 1)
