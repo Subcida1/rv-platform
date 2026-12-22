@@ -92,14 +92,76 @@ async function fetchText(url, host) {
   return (await r.text()).slice(0, MAX_PAGE);
 }
 
+// The live listing file is MINIFIED by the publish step: single or backtick quotes,
+// bare keys, !0 and !1. It is not JSON, and a Worker may not eval, so read the literal.
+export function readShard(text) {
+  const start = /=\s*\[/.exec(text);
+  if (!start) throw new Error('listing file not understood');
+  let i = start.index + start[0].length - 1;
+  const fail = () => { throw new Error('listing file not understood at ' + i); };
+  const skip = () => { const m = /^(\s+|\/\*[\s\S]*?\*\/)+/.exec(text.slice(i, i + 400)); if (m) i += m[0].length; };
+  const ESC = { n: '\n', t: '\t', r: '\r', b: '\b', f: '\f', v: '\v', 0: '\0', '\n': '' };
+  function str() {
+    const q = text[i++];
+    let out = '';
+    while (i < text.length && text[i] !== q) {
+      let c = text[i++];
+      if (c === '\\') {
+        c = text[i++];
+        if (c === 'u' || c === 'x') {
+          const m = c === 'x' ? /^[0-9a-fA-F]{2}/.exec(text.slice(i, i + 2))
+            : /^(\{[0-9a-fA-F]+\}|[0-9a-fA-F]{4})/.exec(text.slice(i, i + 10));
+          if (!m) fail();
+          i += m[0].length;
+          c = String.fromCodePoint(parseInt(m[0].replace(/[{}]/g, ''), 16));
+        } else if (c in ESC) c = ESC[c];
+      }
+      out += c;
+    }
+    if (text[i++] !== q) fail();
+    return out;
+  }
+  function value() {
+    skip();
+    const c = text[i];
+    if (c === '"' || c === "'" || c === '`') return str();
+    if (c === '[' || c === '{') {
+      const end = c === '[' ? ']' : '}';
+      const out = c === '[' ? [] : {};
+      i++;
+      for (skip(); text[i] !== end; skip()) {
+        if (c === '[') out.push(value());
+        else {
+          let key;
+          if (text[i] === '"' || text[i] === "'") key = str();
+          else { const m = /^[A-Za-z_$][\w$]*/.exec(text.slice(i, i + 60)); if (!m) fail(); key = m[0]; i += key.length; }
+          skip();
+          if (text[i++] !== ':') fail();
+          out[key] = value();
+        }
+        skip();
+        if (text[i] === ',') i++;
+        else if (text[i] !== end) fail();
+      }
+      i++;
+      return out;
+    }
+    const m = /^(!0|!1|true|false|null|-?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?)/.exec(text.slice(i, i + 40));
+    if (!m) fail();
+    i += m[0].length;
+    if (m[0] === '!0' || m[0] === 'true') return true;
+    if (m[0] === '!1' || m[0] === 'false') return false;
+    return m[0] === 'null' ? null : Number(m[0]);
+  }
+  return value();
+}
+
 export async function findListing(base, listingKey, slug) {
   const [st, name] = listingKey.split(':');
   const r = await fetch(base + '/assets/js/listings/listings-' + st + '.js', { signal: AbortSignal.timeout(8000) });
   if (!r.ok) return null;
   const text = await r.text();
-  const start = /=\s*\[/.exec(text);
-  if (!start) throw new Error('listing file not understood');
-  const rows = JSON.parse(text.slice(start.index + start[0].length - 1, text.lastIndexOf(']') + 1));
+  const rows = readShard(text);
   const row = rows.find((x) => slug(x.n) === name);
   if (!row) return null;
   const host = hostOf(row.u);

@@ -56,7 +56,7 @@
        are delivered, so check Email Service logs, not that summary.
    ============================================================ */
 
-import { decide, findListing, sitePublishedEmails } from './claim-verify.js';
+import { decide, digits, findListing, hostOf, sitePublishedEmails } from './claim-verify.js';
 
 const SENDER = 'contact@originrv.com';
 const ALLOWED_ORIGINS = ['https://originrv.com', 'https://www.originrv.com'];
@@ -300,6 +300,10 @@ export const CLAIM_SQL = {
   APPROVE: "UPDATE claims SET status = 'approved', decided_at = ?, decision_note = ?, owner_token_hash = NULL, owner_token_expires_at = NULL WHERE id = ? AND status = 'email_confirmed' AND EXISTS (SELECT 1 FROM listing_record WHERE source_claim_id = ?)",
   SELECT_RECORD: 'SELECT listing_key FROM listing_record WHERE listing_key = ?',
   SELECT_RIVALS: "SELECT COUNT(*) AS n FROM claims WHERE listing_key = ? AND id <> ? AND email_norm <> ? AND status IN ('pending_email','email_confirmed')",
+  ADD_CLAIMS_NOTIFIED: 'ALTER TABLE claims ADD COLUMN notified_at INTEGER',
+  // Approved, the address was confirmed by its owner, and not yet told.
+  SELECT_UNTOLD: "SELECT c.id, c.listing_key, c.business, c.email, c.new_website, r.phone FROM claims c LEFT JOIN listing_record r ON r.source_claim_id = c.id WHERE c.status = 'approved' AND c.confirmed_at IS NOT NULL AND c.notified_at IS NULL ORDER BY c.created_at LIMIT 20",
+  MARK_NOTIFIED: 'UPDATE claims SET notified_at = ? WHERE id = ? AND notified_at IS NULL',
   ADD_CLAIMS_REMINDERS:
     'ALTER TABLE claims ADD COLUMN reminders_n INTEGER NOT NULL DEFAULT 0',
   ADD_CLAIMS_REMINDED_AT:
@@ -679,7 +683,7 @@ async function ensureClaimSchema(env) {
     env.DB.prepare(CLAIM_SQL.CREATE_IDX_TOKEN),
   ]);
   for (const sql of [CLAIM_SQL.ADD_CLAIMS_DESC, CLAIM_SQL.ADD_RECORD_DESC,
-    CLAIM_SQL.ADD_CLAIMS_REMINDERS, CLAIM_SQL.ADD_CLAIMS_REMINDED_AT, CLAIM_SQL.ADD_CLAIMS_OWNER_TOKEN, CLAIM_SQL.ADD_CLAIMS_OWNER_EXPIRES]) {
+    CLAIM_SQL.ADD_CLAIMS_REMINDERS, CLAIM_SQL.ADD_CLAIMS_REMINDED_AT, CLAIM_SQL.ADD_CLAIMS_NOTIFIED, CLAIM_SQL.ADD_CLAIMS_OWNER_TOKEN, CLAIM_SQL.ADD_CLAIMS_OWNER_EXPIRES]) {
     try {
       await env.DB.prepare(sql).run();
     } catch (e) {
@@ -1268,9 +1272,76 @@ export async function sendReminders(env, now = Date.now()) {
   return sent;
 }
 
+/* ---------- "your listing is live" ----------
+   Sent only once the change can be SEEN on the site, so it never announces
+   something that is still waiting to be published. Marked before sending, like
+   the reminders: a failure can skip one, never send two. */
+const STATE_PAGES = Object.fromEntries(('AL alabama,AK alaska,AZ arizona,AR arkansas,CA california,CO colorado,CT connecticut,'
+  + 'DE delaware,FL florida,GA georgia,HI hawaii,ID idaho,IL illinois,IN indiana,IA iowa,KS kansas,KY kentucky,LA louisiana,'
+  + 'ME maine,MD maryland,MA massachusetts,MI michigan,MN minnesota,MS mississippi,MO missouri,MT montana,NE nebraska,'
+  + 'NV nevada,NH newhampshire,NJ newjersey,NM newmexico,NY newyork,NC northcarolina,ND northdakota,OH ohio,OK oklahoma,'
+  + 'OR oregon,PA pennsylvania,RI rhodeisland,SC southcarolina,SD southdakota,TN tennessee,TX texas,UT utah,VT vermont,'
+  + 'VA virginia,WA washington,WV westvirginia,WI wisconsin,WY wyoming').split(',').map((x) => x.split(' ')));
+
+// The name to use in the mail when the listing is visibly live, else null.
+async function liveName(env, row) {
+  const base = env.SITE_BASE || 'https://originrv.com';
+  const st = row.listing_key.split(':')[0].toUpperCase();
+  const listing = await findListing(base, row.listing_key, slug);
+  if (listing) {
+    if (!listing.own) return null;
+    return !row.phone || digits(listing.p) === digits(row.phone) ? listing.n : null;
+  }
+  // Detailers are on the state page only, sometimes under a shorter name: match their website.
+  const host = hostOf(row.new_website);
+  if (!host) return null;
+  const r = await fetch(base + '/directory/' + STATE_PAGES[st], { signal: AbortSignal.timeout(8000) });
+  if (!r.ok) return null;
+  const section = (await r.text()).split('id="detailing"')[1] || '';
+  return section.split('</ul>')[0].indexOf('//' + host) >= 0 || section.split('</ul>')[0].indexOf('//www.' + host) >= 0
+    ? row.business : null;
+}
+
+export async function sendLiveNotices(env, now = Date.now()) {
+  if (!env.DB || !env.RESEND_API_KEY) return 0;
+  await ensureClaimSchema(env);
+  const due = await env.DB.prepare(CLAIM_SQL.SELECT_UNTOLD).bind().all();
+  let sent = 0;
+  for (const row of due.results || []) {
+    let name = null;
+    try { name = await liveName(env, row); } catch (e) { console.error('live check failed', { claim: row.id, err: String(e) }); }
+    if (!name) continue;
+    const marked = await env.DB.prepare(CLAIM_SQL.MARK_NOTIFIED).bind(Math.floor(now / 1000), row.id).run();
+    if (!marked.meta.changes) continue;
+    const page = 'https://originrv.com/directory/' + STATE_PAGES[row.listing_key.split(':')[0].toUpperCase()];
+    let ok = false;
+    try {
+      const r = await fetch('https://api.resend.com/emails', {
+        method: 'POST',
+        headers: { Authorization: 'Bearer ' + env.RESEND_API_KEY, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          from: env.CLAIM_FROM || 'OriginRV <claims@originrv.com>', to: row.email,
+          reply_to: env.CLAIM_REPLY_TO || 'contact@originrv.com',
+          subject: 'Your OriginRV listing is updated: ' + name,
+          text: [
+            'Your listing for ' + name + ' on OriginRV has been updated, and the change is live.',
+            '', 'See it here:', page, '',
+            'There is nothing you need to do. If something is wrong, or you did not ask',
+            'for this, reply to this email and we will fix it.', '', 'OriginRV',
+          ].join('\n'),
+        }),
+      });
+      ok = r.ok;
+    } catch (e) { ok = false; }
+    if (ok) sent++;
+    await env.DB.prepare(CLAIM_SQL.EVENT).bind(row.id, now, 'worker', 'live_notice', ok ? 'sent' : 'failed').run();
+  }
+  return sent;
+}
+
 export default {
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(sendReminders(env));
+    ctx.waitUntil(sendReminders(env).finally(() => sendLiveNotices(env)));
   },
 
   async fetch(request, env, ctx) {
