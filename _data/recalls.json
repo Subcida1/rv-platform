@@ -53,6 +53,10 @@
     "canada_has_no_query_api": "Transport Canada publishes its recalls as a search form and a feed, and sends no cross-origin header, so a page cannot query it live. Canadian records here come from a snapshot of that feed, refreshed on a schedule, and each one links to its own Transport Canada record."
   },
   "sources": {
+    "usc-30120": {
+      "title": "49 USC 30120, recall remedies",
+      "url": "https://www.law.cornell.edu/uscode/text/49/30120"
+    },
     "nhtsa-api": {
       "title": "NHTSA, Recalls API and its use policy",
       "url": "https://api.nhtsa.gov/"

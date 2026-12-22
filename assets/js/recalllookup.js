@@ -369,15 +369,17 @@
          + 'data-rl="reset">Start over</button></p></div>';
 
       /* A RECALL IS DEALER WORK, AND THE READER MAY NOT HAVE A DEALER (quick wins #17,
-         2026-10-16). NHTSA's own guidance is to contact your local dealership and that the fix
-         is free to the owner; the directory is where a reader with no local dealer, or a unit
+         2026-10-16). NHTSA's own guidance is to contact your local dealership. The fix is
+         usually free (49 USC 30120(g) sets the age limits); the directory is where a reader with no local dealer, or a unit
          that cannot be driven, finds somebody. Shown only when there are campaigns: a CTA on
          an empty result would be selling a service rather than answering a question. */
       if (state.campaigns.length) {
         h += '<div class="panel panel-24"><h3>Getting the work done</h3>'
-           + '<p class="body-15">A recall is repaired by a dealer, and NHTSA\u2019s guidance is '
-           + 'that the fix is free to the owner. If the dealer you would use is far away, or the '
-           + 'unit cannot be driven there, <a class="link" href="/directory/">the RV service '
+           + '<p class="body-15">A recall is repaired by a dealer, and the fix is usually free to '
+           + 'the owner. Federal law does not require a free repair if the first buyer bought the '
+           + 'vehicle or replacement equipment more than 15 calendar years before the recall notice '
+           + '(5 for tires). Get a safety recall fixed either way. If the dealer you would use is '
+           + 'far away, or the unit cannot be driven there, <a class="link" href="/directory/">the RV service '
            + 'directory</a> lists mobile technicians and service centers by state.</p></div>';
       }
 
