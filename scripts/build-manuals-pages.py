@@ -1412,6 +1412,8 @@ def brands_page(rows, models_by_brand=None):
       </div>
       <div id="man-status" class="man-status">%d brands and %d model lines shown</div>
 %s
+      <h2 class="man-h2">Where to go next</h2>
+      <p class="man-status">Manuals for the equipment inside an RV are sorted <a class="link" href="/manuals/">by system</a>. You can also <a class="link" href="/tools/rv-recall-lookup">look up a recall</a>, <a class="link" href="/tools/rv-converter-finder">cross-reference an old converter</a> or <a class="link" href="/tools/rv-appliance-board-finder">find an appliance control board</a>. If something has stopped working, start with the <a class="link" href="/guides/">repair guides</a>.</p>
     </div>
   </div>
 """ % (len(rows), model_total, len(dated), len(generic), len(none),
