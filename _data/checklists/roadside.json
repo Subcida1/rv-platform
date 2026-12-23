@@ -1,0 +1,415 @@
+{
+ "id": "roadside",
+ "title": "RV breakdown and roadside kit checklist",
+ "desc": "Tick-off RV breakdown checklist: pack a roadside kit, stop safely, deal with smoke, propane, a flat tire or hot brakes, and call for the right help.",
+ "back": [
+  "guides/rv-pre-trip-walkaround",
+  "Pre-trip walkaround"
+ ],
+ "warn": [
+  "Traffic is the biggest danger at the roadside.",
+  "Smoke, fire or a propane smell: get everyone out and far away first, then call 911. Never go back in."
+ ],
+ "after": "Your owner's manual wins where it differs. Stop problems early with the <a href=\"checklists/leaving\">leaving camp</a> and <a href=\"checklists/monthly\">monthly</a> checklists. Need help? <a href=\"/directory/\">Find an RV technician</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "tt",
+     "Travel trailer, hybrid or teardrop",
+     "bumper towable wheels road"
+    ],
+    [
+     "fw",
+     "Fifth wheel",
+     "fifth towable wheels road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "wheels road"
+    ],
+    [
+     "popup",
+     "Pop-up, A-frame or folding",
+     "popup bumper towable wheels road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van (Class B)",
+     "motorhome wheels road"
+    ],
+    [
+     "c",
+     "Class C, B+ or Super C",
+     "motorhome bigmotor wheels road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome bigmotor wheels road"
+    ]
+   ],
+   "note": "Park model owners: this list is for RVs that travel."
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "propane",
+   "Propane"
+  ],
+  [
+   "towcar",
+   "A car you tow behind",
+   "motorhome tc"
+  ],
+  [
+   "airbrake",
+   "Air brakes",
+   "bigmotor"
+  ],
+  [
+   "slides",
+   "Slide-outs",
+   "tt fw th popup tc c a"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Warning triangles or flares",
+   "note": "To place behind the RV.",
+   "when": []
+  },
+  {
+   "item": "Safety vest, flashlight and gloves",
+   "note": "One vest for each adult.",
+   "when": []
+  },
+  {
+   "item": "Fire extinguishers",
+   "note": "The Park Service suggests three: kitchen, bedroom, and outside or in the tow vehicle.",
+   "when": []
+  },
+  {
+   "item": "First aid kit",
+   "note": "",
+   "when": []
+  },
+  {
+   "item": "Spare tire, jack and lug wrench",
+   "note": "Check the jack is rated for your loaded weight.",
+   "when": []
+  },
+  {
+   "item": "Tire gauge, inflator and torque wrench",
+   "note": "",
+   "when": []
+  },
+  {
+   "item": "Wheel chocks",
+   "note": "",
+   "when": []
+  },
+  {
+   "item": "Basic tools and repair parts",
+   "note": "Multimeter, spare fuses, belts, hose clamps, duct tape and fluids.",
+   "when": []
+  },
+  {
+   "item": "Jumper cables or jump pack",
+   "note": "",
+   "when": []
+  }
+ ],
+ "groups": [
+  {
+   "name": "Before the trip",
+   "steps": [
+    {
+     "id": "plan",
+     "text": "Check your roadside plan covers your RV's type, length and weight, and tire service",
+     "aff": "roadside assistance plan"
+    },
+    {
+     "id": "numbers",
+     "text": "Write down the plan number, insurance, VIN, and the RV's height, length and weight"
+    },
+    {
+     "id": "spare",
+     "text": "Check the spare's age and pressure, and that your lug wrench fits. No spare? Know the tire size to ask for",
+     "link": [
+      "tools/tire-date-code",
+      "Tire date code"
+     ],
+     "aff": "spare tire, lug wrench"
+    },
+    {
+     "id": "jack",
+     "text": "Learn the jacking points from your manual",
+     "aff": "bottle jack"
+    },
+    {
+     "id": "kit",
+     "text": "Pack the roadside kit where you can reach it from outside",
+     "aff": "roadside kit"
+    },
+    {
+     "id": "exting",
+     "text": "Everyone knows where the extinguishers and exits are. Aim at the base of a small fire and sweep",
+     "aff": "fire extinguisher"
+    }
+   ]
+  },
+  {
+   "name": "If something goes wrong",
+   "steps": [
+    {
+     "id": "blowout",
+     "text": "Tire blows: hold the wheel firmly, do not hit the brakes, and let it slow down"
+    },
+    {
+     "id": "sway",
+     "text": "Trailer sways: ease off the gas, hold the wheel straight, and use the trailer brakes by hand if you have a controller. Do not hit the vehicle brakes or speed up",
+     "when": [
+      "towable"
+     ],
+     "link": [
+      "guides/rv-towing-trailer",
+      "Towing a trailer"
+     ]
+    },
+    {
+     "id": "airlow",
+     "text": "Low air warning: get off the road at once, before the brakes lock on by themselves. Do not try to force them off. Call a heavy truck service",
+     "when": [
+      "airbrake"
+     ]
+    },
+    {
+     "id": "slow",
+     "text": "Hazard lights on. Ease off the gas, brake gently and get as far off the road as you can. Drive on a flat if you must to reach a safe spot"
+    }
+   ]
+  },
+  {
+   "name": "Once you have stopped",
+   "steps": [
+    {
+     "id": "brake",
+     "text": "Put it in park and set the parking brake"
+    },
+    {
+     "id": "fire",
+     "text": "Smoke or fire: everyone and every pet out and far away, then call 911. Fight only a small fire, with your back to a way out"
+    },
+    {
+     "id": "gas",
+     "text": "Smell propane: no flames, no switches. Get out, and close the tank valve if you can reach it safely",
+     "when": [
+      "propane"
+     ]
+    },
+    {
+     "id": "people",
+     "text": "Stay buckled up inside unless there is fire, gas or a risk of being hit. Then get out on the side away from traffic and stand well back from the road"
+    },
+    {
+     "id": "triangles",
+     "text": "Put triangles or flares behind you, only if you can walk there safely. No flares near a propane or fuel leak",
+     "aff": "warning triangles, safety vest"
+    },
+    {
+     "id": "where",
+     "text": "Find your exact location: road, direction, mile marker or phone map"
+    },
+    {
+     "id": "call",
+     "text": "Call for help. Say where you are, the RV's type, size and weight, what happened, and if it can move. In a live lane or in danger, call 911"
+    },
+    {
+     "id": "photos",
+     "text": "Take photos and note any sounds, smells or warning lights"
+    }
+   ]
+  },
+  {
+   "name": "Flat tire",
+   "steps": [
+    {
+     "id": "pro",
+     "text": "Call for help if traffic is close, the ground is soft or sloped, or your RV is too heavy for your jack"
+    },
+    {
+     "id": "apro",
+     "text": "Large motorhome or dual rear wheels: call a tire service",
+     "when": [
+      "bigmotor"
+     ]
+    },
+    {
+     "id": "hitched",
+     "text": "Keep a trailer hitched to the tow vehicle, with the parking brake on",
+     "when": [
+      "towable"
+     ]
+    },
+    {
+     "id": "slidein",
+     "text": "Keep the slides in",
+     "when": [
+      "slides"
+     ]
+    },
+    {
+     "id": "damage",
+     "text": "Look for damage the tire did to wires, propane lines, plumbing or the brakes"
+    },
+    {
+     "id": "chock",
+     "text": "Chock the wheels on the other side before you jack",
+     "aff": "wheel chocks"
+    },
+    {
+     "id": "loosen",
+     "text": "Loosen the lug nuts a little while the tire is still on the ground"
+    },
+    {
+     "id": "lift",
+     "text": "Jack only at the maker's points. Never lift with stabilizers or leveling jacks, and never put any part of your body under it"
+    },
+    {
+     "id": "torque",
+     "text": "Fit the spare, snug the nuts in a star pattern, lower it, then torque to your manual's figure",
+     "aff": "torque wrench"
+    },
+    {
+     "id": "recheck",
+     "text": "Check the spare's pressure before you drive. Recheck lug torque at 10, 25 and 50 miles, or as your manual says",
+     "link": [
+      "guides/rv-tire-replacement",
+      "Tire replacement"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Other trouble",
+   "steps": [
+    {
+     "id": "hotengine",
+     "text": "Engine running hot: turn off the AC, turn the heater up and stop when safe. Shut it off and never open a hot cap",
+     "link": [
+      "guides/rv-engine-overheating",
+      "Engine overheating"
+     ]
+    },
+    {
+     "id": "hotbrakes",
+     "text": "Brakes soft or smelling hot: stop somewhere safe and let them cool for 10 to 20 minutes. Still soft? Do not drive"
+    },
+    {
+     "id": "hothub",
+     "text": "One wheel much hotter than the rest: do not touch it, and do not tow on. It may be a bearing or a stuck brake",
+     "when": [
+      "towable"
+     ],
+     "link": [
+      "guides/rv-trailer-wheel-bearings",
+      "Wheel bearings"
+     ]
+    },
+    {
+     "id": "jump",
+     "text": "Will not start: check the battery connections, then jump it as your manual says",
+     "link": [
+      "guides/rv-chassis-battery-and-charging",
+      "Chassis battery"
+     ],
+     "aff": "jump pack"
+    },
+    {
+     "id": "slideout",
+     "text": "Slide stuck out: do not drive. Bring it in by hand as your manual says",
+     "when": [
+      "slides"
+     ],
+     "link": [
+      "guides/rv-slide-out-not-working",
+      "Slide-outs"
+     ]
+    },
+    {
+     "id": "toad",
+     "text": "Towed car: unhook it before backing up or being towed",
+     "when": [
+      "towcar"
+     ]
+    },
+    {
+     "id": "towing",
+     "text": "Before a tow: tell the driver the height and weight. Ask how your maker says to tow it, and take pets, medicine and papers with you",
+     "when": [
+      "motorhome",
+      "tc"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Before you drive on",
+   "steps": [
+    {
+     "id": "look",
+     "text": "Walk around it. Check tires, lights and closed doors"
+    },
+    {
+     "id": "lookhitch",
+     "text": "Check the hitch",
+     "when": [
+      "towable",
+      "towcar"
+     ]
+    },
+    {
+     "id": "triback",
+     "text": "Pick up the triangles and chocks last"
+    },
+    {
+     "id": "stop",
+     "text": "Stop again after a few miles and check the repair"
+    }
+   ]
+  }
+ ]
+}

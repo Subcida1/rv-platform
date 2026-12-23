@@ -18,23 +18,23 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
-     "towable road"
+     "Travel trailer, hybrid or teardrop",
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
-     "Pop-up or folding",
-     "popup towable road"
+     "Pop-up, A-frame or folding",
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -43,18 +43,18 @@
     ],
     [
      "b",
-     "Camper van",
-     "motorhome road"
+     "Camper van (Class B)",
+     "motorhome wheels road"
     ],
     [
      "c",
-     "Class C",
-     "motorhome road"
+     "Class C, B+ or Super C",
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
@@ -62,16 +62,49 @@
      "pm"
     ]
    ]
+  },
+  {
+   "key": "place",
+   "label": "Where is the RV?",
+   "choices": [
+    [
+     "mild",
+     "Mild and dry"
+    ],
+    [
+     "wet",
+     "Damp or rainy",
+     "damp"
+    ],
+    [
+     "coast",
+     "On the coast",
+     "damp salt"
+    ],
+    [
+     "winterroad",
+     "Salted winter roads",
+     "salt",
+     "!pm"
+    ],
+    [
+     "desert",
+     "Desert or dusty",
+     "dust"
+    ]
+   ]
   }
  ],
  "extras": [
   [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a"
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "ac",
@@ -79,11 +112,27 @@
   ],
   [
    "steps",
-   "Power or folding entry steps"
+   "Power or folding entry steps",
+   "!pm"
   ],
   [
    "heat",
    "It is heating season"
+  ],
+  [
+   "aquahot",
+   "Aqua-Hot heating",
+   "fw b c a"
+  ],
+  [
+   "alde",
+   "Alde heating",
+   "tt tc b c fw"
+  ],
+  [
+   "fishhouse",
+   "Fish house or drop-down frame",
+   "tt fw th"
   ]
  ],
  "gear": [
@@ -109,7 +158,7 @@
  ],
  "groups": [
   {
-   "name": "Safety",
+   "name": "Inside",
    "steps": [
     {
      "id": "alarms",
@@ -121,6 +170,11 @@
      "aff": "LP and CO alarm, smoke alarm"
     },
     {
+     "id": "extinguisher",
+     "text": "Check the fire extinguisher gauge is in the green and the pin and seal are intact",
+     "aff": "fire extinguisher"
+    },
+    {
      "id": "gfci",
      "text": "Press the test button on every GFCI outlet, then reset it",
      "link": [
@@ -128,64 +182,6 @@
       "Outlet help"
      ]
     },
-    {
-     "id": "extinguisher",
-     "text": "Check the fire extinguisher gauge is in the green and the pin and seal are intact",
-     "aff": "fire extinguisher"
-    },
-    {
-     "id": "hoses",
-     "text": "Check propane hoses and fittings for wear and leaks",
-     "link": [
-      "guides/rv-propane-leak-test",
-      "Leak testing"
-     ]
-    },
-    {
-     "id": "ventsout",
-     "text": "Check outside appliance vents for nests and blockages"
-    },
-    {
-     "id": "inside",
-     "text": "Look inside and underneath for leaks and condensation",
-     "link": [
-      "guides/rv-condensation-inside",
-      "Condensation"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Power",
-   "steps": [
-    {
-     "id": "battery",
-     "text": "Check the house battery charge (a rested, full lead-acid or AGM reads 12.7 volts). Top up flooded batteries with distilled water",
-     "link": [
-      "guides/rv-battery-not-charging",
-      "Battery help"
-     ],
-     "aff": "multimeter, battery monitor",
-     "when": [
-      "road"
-     ]
-    },
-    {
-     "id": "gen",
-     "text": "Run the generator for two hours at half load or more, every four weeks. Outdoors only, with CO alarms working",
-     "link": [
-      "guides/rv-generator-not-charging",
-      "Generator help"
-     ],
-     "when": [
-      "generator"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Appliances and body",
-   "steps": [
     {
      "id": "acfilter",
      "text": "Clean or replace the AC filter every two weeks of use",
@@ -199,6 +195,55 @@
      "aff": "AC filter"
     },
     {
+     "id": "humid",
+     "text": "Check indoor humidity. Keep it below 60%, and between 30 and 50% if you can",
+     "when": [
+      "damp"
+     ],
+     "link": [
+      "guides/rv-condensation-inside",
+      "Condensation inside"
+     ],
+     "aff": "humidity meter, dehumidifier"
+    },
+    {
+     "id": "mold",
+     "text": "Look behind cushions, under mattresses and in closets for damp or mold. Dry wet spots within 24 to 48 hours and fix the leak",
+     "when": [
+      "damp"
+     ]
+    },
+    {
+     "id": "pests",
+     "text": "Look for droppings, chewed wires and nests. Seal gaps around pipes and cords, but never block a vent",
+     "aff": "steel wool, traps"
+    },
+    {
+     "id": "inside",
+     "text": "Look inside and underneath for leaks and condensation",
+     "link": [
+      "guides/rv-condensation-inside",
+      "Condensation"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Outside",
+   "steps": [
+    {
+     "id": "hoses",
+     "text": "Check propane hoses and fittings for wear and leaks",
+     "link": [
+      "guides/rv-propane-leak-test",
+      "Leak testing"
+     ]
+    },
+    {
+     "id": "ventsout",
+     "text": "Check outside appliance vents for nests and blockages"
+    },
+    {
      "id": "furnace",
      "text": "Look for soot at the furnace vent. If you find any, shut the furnace off and call for service",
      "link": [
@@ -210,14 +255,59 @@
      ]
     },
     {
-     "id": "slides",
-     "text": "Run each slide-out in and out once or twice",
+     "id": "aldelevel",
+     "text": "Alde: with the system cold, check the fluid sits just above the minimum mark",
+     "when": [
+      "alde"
+     ]
+    },
+    {
+     "id": "aqlevel",
+     "text": "Aqua-Hot: right after the burner cycles off, look at the expansion tank. It should be at the HOT mark. Do not open the cap while it is hot",
+     "when": [
+      "aquahot"
+     ]
+    },
+    {
+     "id": "tires",
+     "text": "Check tire pressure cold, spare included (weekly while in use)",
      "link": [
-      "guides/rv-slide-out-not-working",
-      "Slide help"
+      "tools/tire-pressure-by-load",
+      "Pressure by load"
+     ],
+     "aff": "tire gauge, inflator",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "battery",
+     "text": "Check the house battery charge (a rested, full lead-acid or AGM reads 12.7 volts). Top up flooded batteries with distilled water. Wear gloves and eye protection",
+     "link": [
+      "guides/rv-battery-not-charging",
+      "Battery help"
+     ],
+     "aff": "multimeter, battery monitor",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "dust",
+     "text": "Clean dust out of the generator compartment and check its air filter",
+     "when": [
+      "dust+generator"
+     ]
+    },
+    {
+     "id": "gen",
+     "text": "Run the generator for two hours at half load or more, every four weeks. Outdoors only, with CO alarms working",
+     "link": [
+      "guides/rv-generator-not-charging",
+      "Generator help"
      ],
      "when": [
-      "slides"
+      "generator"
      ]
     },
     {
@@ -233,16 +323,31 @@
      "aff": "step lubricant"
     },
     {
-     "id": "tires",
-     "text": "Check tire pressure cold, spare included (weekly while in use)",
+     "id": "slides",
+     "text": "Run each slide-out in and out once or twice",
      "link": [
-      "tools/tire-pressure-by-load",
-      "Pressure by load"
+      "guides/rv-slide-out-not-working",
+      "Slide help"
      ],
-     "aff": "tire gauge, inflator",
      "when": [
-      "road"
+      "slides"
      ]
+    },
+    {
+     "id": "fish",
+     "text": "Fish house with cable winches: raise and lower it, and grease the winch shaft as your manual says. Stand clear of the hitch, wheels and frame",
+     "when": [
+      "fishhouse"
+     ],
+     "aff": "grease gun"
+    },
+    {
+     "id": "wash",
+     "text": "Wash the outside, then rinse underneath with fresh water. Rinse again after a beach trip or salted roads",
+     "when": [
+      "salt"
+     ],
+     "aff": "RV wash"
     }
    ]
   }

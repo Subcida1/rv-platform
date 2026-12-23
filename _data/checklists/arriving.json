@@ -8,9 +8,9 @@
  ],
  "warn": [
   "A trailer or camper can roll or drop on you.",
-  "Set the brake or chocks before unhitching, and never get under it on jacks or stabilizers alone."
+  "Set the brake or chocks before you unhitch or level, and never get under it on jacks or stabilizers alone."
  ],
- "after": "Your owner's manual wins where it differs. Packing up later? Use the <a href=\"checklists/leaving\">leaving camp checklist</a>. Something not working? <a href=\"/directory/\">Find an RV technician</a>.",
+ "after": "Your owner's manual wins where it differs. Packing up later? Use the <a href=\"checklists/leaving\">leaving camp checklist</a>. No hookups? See <a href=\"checklists/boondocking\">boondocking</a>. Freezing? See <a href=\"checklists/cold-living\">cold weather living</a>. Something not working? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
    "key": "type",
@@ -18,23 +18,23 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
-     "towable road"
+     "Travel trailer, hybrid or teardrop",
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
-     "Pop-up or folding",
-     "popup towable road"
+     "Pop-up, A-frame or folding",
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -43,45 +43,57 @@
     ],
     [
      "b",
-     "Camper van",
-     "motorhome road"
+     "Camper van (Class B)",
+     "motorhome wheels road"
     ],
     [
      "c",
-     "Class C",
-     "motorhome road"
+     "Class C, B+ or Super C",
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ]
    ],
    "note": "Park model owners: this list is for RVs that travel."
   },
   {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
+  },
+  {
    "key": "toilet",
-   "label": "Which toilet?",
+   "label": "Do you have a black tank?",
    "choices": [
     [
      "standard",
-     "Standard (holding tank)"
-    ],
-    [
-     "macerator",
-     "Macerator"
+     "Yes"
     ],
     [
      "cassette",
-     "Cassette"
-    ],
-    [
-     "composting",
-     "Composting"
-    ],
-    [
-     "notoilet",
-     "None"
+     "No (cassette, composting or no toilet)"
     ]
    ]
   }
@@ -89,7 +101,8 @@
  "extras": [
   [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a"
   ],
   [
    "awning",
@@ -97,7 +110,8 @@
   ],
   [
    "autolevel",
-   "Powered leveling jacks"
+   "Powered leveling jacks",
+   "tt fw th b c a"
   ],
   [
    "tankheater",
@@ -109,11 +123,28 @@
   ],
   [
    "towcar",
-   "A towed car"
+   "A car you tow behind",
+   "motorhome tc"
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
+  ],
+  [
+   "fishhouse",
+   "Fish house or drop-down frame",
+   "tt fw th+towable"
+  ],
+  [
+   "tentends",
+   "Fold-out tent ends",
+   "tt"
+  ],
+  [
+   "canvas",
+   "Pop-up roof",
+   "tc b"
   ]
  ],
  "gear": [
@@ -148,8 +179,7 @@
    "item": "Sewer hose and support",
    "note": "The support keeps a downhill run.",
    "when": [
-    "standard",
-    "macerator"
+    "standard"
    ]
   }
  ],
@@ -163,7 +193,11 @@
     },
     {
      "id": "walk",
-     "text": "Walk the site: low branches, posts, broken glass, firm ground, room for slides and awning"
+     "text": "Walk the site: low branches, posts, broken glass, firm, dry ground, room for slides and awning"
+    },
+    {
+     "id": "grass",
+     "text": "Do not park a hot exhaust over dry grass"
     },
     {
      "id": "reach",
@@ -183,7 +217,7 @@
    ]
   },
   {
-   "name": "Park and level",
+   "name": "Park, level and steady it",
    "steps": [
     {
      "id": "brake",
@@ -197,13 +231,20 @@
      "id": "side",
      "text": "Level side to side with blocks before unhitching",
      "when": [
-      "towable"
+      "towable+!fishhouse"
      ],
      "link": [
       "guides/rv-fridge-leveling",
       "Why level matters"
      ],
      "aff": "leveling blocks"
+    },
+    {
+     "id": "fishside",
+     "text": "Fish house: level it side to side with solid wood under the frame before you unhitch",
+     "when": [
+      "fishhouse"
+     ]
     },
     {
      "id": "chock",
@@ -215,24 +256,21 @@
     },
     {
      "id": "bumper",
-     "text": "Bumper pull: with the coupler still latched, raise the tongue jack to take the load off any weight distribution bars, then remove them. Lower the jack to free the coupler, unlatch it, and raise it clear of the ball. Unhook the chains, breakaway cable and plug before you drive away",
+     "text": "With the coupler still latched, raise the tongue jack to take the load off any weight distribution bars, then remove them. Lower the jack to free the coupler, unlatch it, and raise it clear of the ball. Unhook the chains, breakaway cable and plug before you drive away",
      "when": [
-      "tt",
-      "popup",
-      "th"
+      "bumper"
      ]
     },
     {
      "id": "fwunhitch",
-     "text": "Fifth wheel: lower the landing gear onto pads and take the weight, set the truck in park with the brake on, lower the tailgate, unplug the power and breakaway cables, and open the hitch handle. Make sure nobody is between or in front, then drive out slowly",
+     "text": "Put the truck in park with the brake on. Lower the landing gear onto pads and take the weight, lower the tailgate, unplug the power and breakaway cables, and open the hitch handle. Make sure nobody is between or in front, then drive out slowly",
      "when": [
-      "fw",
-      "th"
+      "fifth"
      ]
     },
     {
      "id": "auto",
-     "text": "Run the leveling jacks before opening slides, unless your manual says otherwise",
+     "text": "Run the leveling jacks before opening slides, unless your manual says otherwise. Keep people and pets clear, and never lift the wheels off the ground",
      "when": [
       "autolevel"
      ],
@@ -242,19 +280,32 @@
      ]
     },
     {
-     "id": "frontback",
-     "text": "Level front to back first, by hand or with powered jacks. Then lower the stabilizers onto pads. Stabilizers steady it; they do not lift it",
+     "id": "fish",
+     "text": "Fish house: once the truck is clear, check the cables and clamps. Take up the cable slack until the winches hold the weight, then pull the safety pins. Let the hitch winch down first, then the side winches. Hydraulic: take the weight off the hitch pin, pull it, then lower. Keep hands and feet clear, and follow your manual on wheel chocks.",
      "when": [
-      "towable"
+      "fishhouse"
+     ]
+    },
+    {
+     "id": "frontback",
+     "text": "Level front to back first. Then lower the stabilizers onto pads. Stabilizers steady it; they do not lift it",
+     "when": [
+      "towable+!autolevel+!fishhouse"
      ],
      "aff": "jack pads"
+    },
+    {
+     "id": "stabdown",
+     "text": "Lower any stabilizers onto pads. They steady it; they do not lift it",
+     "when": [
+      "towable+autolevel+!fishhouse"
+     ]
     },
     {
      "id": "levelm",
      "text": "Check it is level; use blocks if you need them",
      "when": [
-      "motorhome",
-      "b",
+      "motorhome+!autolevel",
       "tc"
      ]
     },
@@ -264,25 +315,11 @@
      "when": [
       "tc"
      ]
-    },
-    {
-     "id": "popraise",
-     "text": "Release the roof latches, raise halfway, check it is even, then raise fully",
-     "when": [
-      "popup"
-     ]
-    },
-    {
-     "id": "popbunks",
-     "text": "Pull out the bunks, set their supports, latch the door and secure the canvas. Hard-sided folding: raise and latch the walls",
-     "when": [
-      "popup"
-     ]
     }
    ]
   },
   {
-   "name": "Hookups",
+   "name": "Hook up",
    "steps": [
     {
      "id": "ems",
@@ -310,15 +347,82 @@
      "id": "sewer",
      "text": "Connect the sewer hose with a steady downhill run. Keep the black valve closed until the tank is nearly full",
      "when": [
-      "standard",
-      "macerator"
+      "standard"
      ],
      "link": [
       "guides/rv-black-tank",
       "Tank help"
      ],
      "aff": "sewer hose, support"
+    }
+   ]
+  },
+  {
+   "name": "Open it up",
+   "steps": [
+    {
+     "id": "steps",
+     "text": "Lower the entry steps and check they are solid"
     },
+    {
+     "id": "popraise",
+     "text": "Release the roof latches, raise halfway, check it is even, then raise fully",
+     "when": [
+      "popup"
+     ]
+    },
+    {
+     "id": "popbunks",
+     "text": "Pull out the bunks, set their supports, latch the door and secure the canvas. Hard-sided folding: raise and latch the walls",
+     "when": [
+      "popup"
+     ]
+    },
+    {
+     "id": "poproof",
+     "text": "Raise the pop-up roof once the RV is level, the way its manual says",
+     "when": [
+      "canvas+tc",
+      "canvas+b"
+     ]
+    },
+    {
+     "id": "tentends",
+     "text": "Fold-out tent ends: once it is level and steady, open them and set every support before anyone climbs in",
+     "when": [
+      "tentends"
+     ]
+    },
+    {
+     "id": "seats",
+     "text": "Move the front seats forward before you run the slides out",
+     "when": [
+      "slides+motorhome"
+     ]
+    },
+    {
+     "id": "slides",
+     "text": "Close the windows in the slide room and any outside doors it could hit. Remove slide locks, check inside and out for room, then run the slides out",
+     "when": [
+      "slides"
+     ],
+     "link": [
+      "guides/rv-slide-out-not-working",
+      "Slide help"
+     ]
+    },
+    {
+     "id": "schwintek",
+     "text": "In-wall slides (Schwintek): keep holding the switch for a few seconds after the room stops, until the motors shut off",
+     "when": [
+      "slides"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Turn things on",
+   "steps": [
     {
      "id": "alarms",
      "text": "Test the smoke, CO and propane alarms",
@@ -337,21 +441,12 @@
       "guides/rv-propane-leak-test",
       "Smell gas?"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Inside and out",
-   "steps": [
+    },
     {
-     "id": "slides",
-     "text": "Remove slide locks, check inside and out for room, then run the slides out",
+     "id": "fishair",
+     "text": "Fish house: before you cook or heat, open the fresh air window a little and unlock the stove vent damper",
      "when": [
-      "slides"
-     ],
-     "link": [
-      "guides/rv-slide-out-not-working",
-      "Slide help"
+      "fishhouse"
      ]
     },
     {
@@ -363,6 +458,10 @@
      ]
     },
     {
+     "id": "leaks",
+     "text": "Run each tap and look under sinks for leaks"
+    },
+    {
      "id": "heater",
      "text": "Run a hot tap until water flows steadily, then turn the water heater on",
      "when": [
@@ -372,15 +471,12 @@
       "guides/rv-water-heater-not-heating",
       "Heater help"
      ]
-    },
-    {
-     "id": "leaks",
-     "text": "Run each tap and look under sinks for leaks"
-    },
-    {
-     "id": "steps",
-     "text": "Lower the entry steps and check they are solid"
-    },
+    }
+   ]
+  },
+  {
+   "name": "Set up camp",
+   "steps": [
     {
      "id": "awning",
      "text": "Put out the awning, and bring it in for wind, storms or when you leave",
@@ -393,6 +489,13 @@
      ]
     },
     {
+     "id": "ramp",
+     "text": "Toy hauler patio: with the RV level and any stabilizers down, attach and clip both ramp cables, set any support legs, and latch the side step and railings before anyone goes on it. Stay under the patio weight limit in your manual",
+     "when": [
+      "th"
+     ]
+    },
+    {
      "id": "genexh",
      "text": "If you run the generator, keep its exhaust away from windows and neighbors, with CO alarms working",
      "when": [
@@ -400,11 +503,9 @@
      ]
     },
     {
-     "id": "ramp",
-     "text": "Toy hauler patio: with the trailer level and stabilizers down, attach and clip both ramp cables, set any support legs, and latch the side step and railings before anyone goes on it. Stay under the patio weight limit in your manual",
-     "when": [
-      "th"
-     ]
+     "id": "food",
+     "text": "Keep food and trash sealed so mice stay out. In bear country, follow the park's food storage rules",
+     "aff": "sealed food bins"
     }
    ]
   }

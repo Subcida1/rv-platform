@@ -8,23 +8,23 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
-     "towable road"
+     "Travel trailer, hybrid or teardrop",
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
-     "Pop-up or folding",
-     "popup towable road"
+     "Pop-up, A-frame or folding",
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -33,18 +33,18 @@
     ],
     [
      "b",
-     "Camper van",
-     "motorhome road"
+     "Camper van (Class B)",
+     "motorhome wheels road"
     ],
     [
      "c",
-     "Class C",
-     "motorhome road"
+     "Class C, B+ or Super C",
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
@@ -54,9 +54,33 @@
    ]
   },
   {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
+  },
+  {
    "key": "method",
    "label": "How are you protecting the lines?",
-   "note": "Your owner's manual wins. If it says to do both, blow out the lines first, then pump antifreeze. Antifreeze is the forgiving choice.",
+   "note": "Your owner's manual wins. If it says to do both, blow out the lines first, then pump antifreeze. Antifreeze is the forgiving choice. Doing both? Work through this list with Compressed air picked, then again with RV antifreeze.",
    "choices": [
     [
      "antifreeze",
@@ -78,15 +102,19 @@
     ],
     [
      "tankless",
-     "Tankless"
+     "Tankless or Truma"
     ],
     [
      "hydronic",
-     "Hydronic (Alde, Aqua-Hot)"
+     "Hydronic (Alde, Aqua-Hot)",
+     "",
+     "tt fw tc b c a"
     ],
     [
      "noheater",
-     "None"
+     "None",
+     "",
+     "tt popup tc b"
     ]
    ]
   }
@@ -94,15 +122,18 @@
  "extras": [
   [
    "ice",
-   "Ice maker or water dispenser"
+   "Ice maker or water dispenser",
+   "tt fw th c a pm"
   ],
   [
    "washer",
-   "Washer"
+   "Washer",
+   "tt fw th c a pm"
   ],
   [
    "flush",
-   "Black tank flush"
+   "Black tank flush",
+   "tt fw th tc b c a"
   ],
   [
    "macerator",
@@ -118,15 +149,18 @@
   ],
   [
    "lithium",
-   "Lithium battery"
+   "Lithium battery",
+   "!pm"
   ],
   [
    "solar",
-   "Solar"
+   "Solar",
+   "!pm"
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "fixtures",
@@ -134,7 +168,18 @@
   ],
   [
    "canvas",
-   "Pop-up canvas"
+   "Pop-up roof or tent ends",
+   "tc b tt"
+  ],
+  [
+   "propane",
+   "Propane",
+   "",
+   "on"
+  ],
+  [
+   "ac",
+   "Air conditioner"
   ]
  ],
  "gear": [
@@ -175,7 +220,7 @@
   },
   {
    "item": "1-1/16 inch socket",
-   "note": "Fits the anode rod or drain plug on many tank heaters.",
+   "note": "Fits many anode rods. Drain plugs on other tank heaters are often smaller.",
    "when": [
     "tank"
    ]
@@ -195,15 +240,21 @@
     },
     {
      "id": "level",
-     "text": "Park level so water can drain"
+     "text": "Park level so water can drain",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "off",
-     "text": "Turn off the water pump, city water and the water heater (gas and electric)"
+     "text": "Turn off the water pump, city water and the water heater (gas and electric)",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "pm-off",
-     "text": "Shut off the water supply. Turn off the water heater switch and breaker, then the main breaker. Protect the lines as your manual says",
+     "text": "Shut off the water supply. Turn off the water heater (gas and electric) and its breaker, then the main breaker. Protect the lines as your manual says",
      "when": [
       "pm"
      ]
@@ -299,9 +350,9 @@
     },
     {
      "id": "bypass",
-     "text": "Tank heater: set the water heater bypass, for antifreeze or air. Using air with no bypass: refit the drain plug and close the relief valve before adding air. Afterward, disconnect the air, open the relief valve to release pressure, then pull the plug to drain again",
+     "text": "Set the water heater bypass",
      "when": [
-      "tank"
+      "tank+antifreeze"
      ],
      "link": [
       "guides/rv-water-heater-bypass-valve",
@@ -310,29 +361,50 @@
      "aff": "bypass kit"
     },
     {
+     "id": "bypass-air",
+     "text": "Set the water heater bypass. No bypass: refit the drain plug and close the relief valve before adding air. Afterward, disconnect the air, open the relief valve to release pressure, then pull the plug to drain again",
+     "when": [
+      "tank+air"
+     ]
+    },
+    {
      "id": "no-bypass",
      "text": "Tank heater, using antifreeze: no bypass on a Suburban heater? Pull the anode rod and fit a plug, or add a bypass kit, so antifreeze stays off the rod",
      "when": [
-      "tank"
+      "tank+antifreeze"
      ],
      "aff": "3/4 inch plug, bypass kit"
     },
     {
      "id": "relief",
-     "text": "Leave the pressure relief valve open until spring",
+     "text": "Leave the pressure relief valve open until spring. No bypass: close it before you pump antifreeze or add air, release the pressure afterward, then leave it open",
      "when": [
       "tank"
      ]
     },
     {
      "id": "tankless",
-     "text": "Drain the tankless heater the way its maker says. Truma: no air, use its drain lever. Pump antifreeze through only with a bypass kit, and never if your RV maker says not to",
+     "text": "Drain the tankless heater the way its maker says. Truma: use its drain lever",
      "when": [
       "tankless"
      ],
      "link": [
       "manuals/water-and-plumbing",
       "Heater manuals"
+     ]
+    },
+    {
+     "id": "tankless-af",
+     "text": "Pump antifreeze through the tankless heater only with a bypass kit, and never if your RV maker says not to",
+     "when": [
+      "tankless+antifreeze"
+     ]
+    },
+    {
+     "id": "tankless-air",
+     "text": "Truma: never put air through it",
+     "when": [
+      "tankless+air"
      ]
     },
     {
@@ -378,22 +450,29 @@
      ]
     },
     {
-     "id": "af-inlet",
-     "text": "Run antifreeze through the city water inlet, using your manual's method",
-     "when": [
-      "antifreeze"
-     ]
-    },
-    {
      "id": "hydro-air",
      "text": "Do not blow air through a hydronic heating system",
      "when": [
-      "hydronic"
+      "hydronic+air"
+     ]
+    },
+    {
+     "id": "air-truma",
+     "text": "No air through a Truma heater",
+     "when": [
+      "air+tankless"
+     ]
+    },
+    {
+     "id": "air-tank",
+     "text": "Water heater not bypassed: never go above 30 psi",
+     "when": [
+      "air+tank"
      ]
     },
     {
      "id": "air-plug",
-     "text": "Fit the blow-out plug and regulator. Use your maker's pressure, or 30 psi if you don't know it, and never above 50 psi. No air through a Truma heater",
+     "text": "Fit the blow-out plug and regulator. Use your maker's pressure, or 30 psi if you don't know it, and never above 50 psi",
      "when": [
       "air"
      ],
@@ -404,17 +483,6 @@
      "text": "With eye and ear protection, open every tap and low-point drain before adding air. Work one drain or tap at a time until only air comes out, then close it",
      "when": [
       "air"
-     ]
-    },
-    {
-     "id": "air-rest",
-     "text": "Do the shower, outdoor shower and toilet the same way, then disconnect",
-     "when": [
-      "air"
-     ],
-     "link": [
-      "guides/winterize-plumbing",
-      "Full walkthrough"
      ]
     },
     {
@@ -452,6 +520,32 @@
      ]
     },
     {
+     "id": "fixtures",
+     "text": "Winterize the outside kitchen, dishwasher and any other water fixture",
+     "when": [
+      "fixtures"
+     ],
+     "aff": "RV antifreeze"
+    },
+    {
+     "id": "af-inlet",
+     "text": "Run antifreeze through the city water inlet, using your manual's method",
+     "when": [
+      "antifreeze"
+     ]
+    },
+    {
+     "id": "air-rest",
+     "text": "Do the shower, outdoor shower and toilet the same way, then disconnect",
+     "when": [
+      "air"
+     ],
+     "link": [
+      "guides/winterize-plumbing",
+      "Full walkthrough"
+     ]
+    },
+    {
      "id": "cassette",
      "text": "Empty the toilet cassette and flush tank and let them dry. No antifreeze unless the maker says so",
      "when": [
@@ -464,14 +558,6 @@
      "when": [
       "composting"
      ]
-    },
-    {
-     "id": "fixtures",
-     "text": "Winterize the outside kitchen, dishwasher and any other water fixture",
-     "when": [
-      "fixtures"
-     ],
-     "aff": "RV antifreeze"
     }
    ]
   },
@@ -508,38 +594,19 @@
     {
      "id": "bay",
      "text": "Insulate or heat the wet bay. Never leave a space heater running in it",
-     "aff": "tank heat pad, pipe heat tape, insulation"
-    }
-   ]
-  },
-  {
-   "name": "Lock it up",
-   "steps": [
-    {
-     "id": "note",
-     "text": "Tag the pump switch and water heater: winterized, do not power on"
-    },
-    {
-     "id": "propane",
-     "text": "Turn off the propane at the tank if the RV is parked for winter",
-     "aff": "propane leak detector"
-    },
-    {
-     "id": "battery",
-     "text": "Charge and store the battery",
-     "link": [
-      "guides/battery-winter-storage",
-      "Battery storage"
-     ],
-     "aff": "battery tender, disconnect switch",
+     "aff": "tank heat pad, pipe heat tape, insulation",
      "when": [
-      "road"
+      "tt",
+      "fw",
+      "th",
+      "c",
+      "a"
      ]
     }
    ]
   },
   {
-   "name": "Inside and outside",
+   "name": "Clean out the inside",
    "steps": [
     {
      "id": "food",
@@ -551,25 +618,22 @@
      "aff": "moisture absorber"
     },
     {
-     "id": "covers",
-     "text": "Cover outside appliance vents to keep out bugs and mice",
-     "aff": "vent covers"
-    },
+     "id": "damp",
+     "text": "Leave cabinets and closets open so air can move. In a damp climate, use a moisture absorber, or a dehumidifier that drains outside if there is power",
+     "aff": "moisture absorber, dehumidifier"
+    }
+   ]
+  },
+  {
+   "name": "Shut down fuel and power",
+   "steps": [
     {
-     "id": "shut",
-     "text": "Close shades, windows and roof vents"
-    },
-    {
-     "id": "canvas",
-     "text": "Dry the canvas fully before closing it",
-     "when": [
-      "canvas",
-      "popup"
-     ]
+     "id": "note",
+     "text": "Tag the pump switch and water heater: winterized, do not power on"
     },
     {
      "id": "generator",
-     "text": "Winterize the generator as its manual says",
+     "text": "Winterize the generator as its manual says, including oil and fuel stabilizer",
      "when": [
       "generator"
      ],
@@ -583,6 +647,21 @@
      ]
     },
     {
+     "id": "propane",
+     "text": "Turn off the propane at the tank if the RV is parked for winter",
+     "aff": "propane leak detector",
+     "when": [
+      "propane"
+     ]
+    },
+    {
+     "id": "solar",
+     "text": "Before you disconnect the battery, set solar for storage the way your controller maker says",
+     "when": [
+      "solar"
+     ]
+    },
+    {
      "id": "lithium",
      "text": "Store lithium batteries at the charge level your battery maker names",
      "when": [
@@ -590,10 +669,71 @@
      ]
     },
     {
-     "id": "solar",
-     "text": "Set solar for storage the way your controller maker says",
+     "id": "battery",
+     "text": "Charge and store the battery",
+     "link": [
+      "guides/battery-winter-storage",
+      "Battery storage"
+     ],
+     "aff": "battery tender, disconnect switch",
      "when": [
-      "solar"
+      "road"
+     ]
+    },
+    {
+     "id": "disconnect",
+     "text": "Turn off both the house and engine battery disconnects, unless a charger made for storage is looking after them",
+     "when": [
+      "motorhome"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Close it up",
+   "steps": [
+    {
+     "id": "shut",
+     "text": "Close shades, windows and roof vents, unless your maker says to leave one cracked under a vent cover"
+    },
+    {
+     "id": "canvas",
+     "text": "Dry the canvas fully before closing it",
+     "when": [
+      "canvas",
+      "popup"
+     ]
+    },
+    {
+     "id": "covers",
+     "text": "Cover outside appliance vents to keep out bugs and mice. Tag the controls so nobody lights an appliance with a vent covered",
+     "aff": "vent covers"
+    },
+    {
+     "id": "gaps",
+     "text": "Seal gaps where mice could get in around pipes and cords. Never block a vent or drain hole",
+     "aff": "steel wool, sealant"
+    },
+    {
+     "id": "accover",
+     "text": "Cover the roof air conditioner",
+     "aff": "AC cover, tire covers",
+     "when": [
+      "ac"
+     ]
+    },
+    {
+     "id": "tirecover",
+     "text": "Cover any tires that sit in the sun",
+     "when": [
+      "wheels"
+     ]
+    },
+    {
+     "id": "stabs",
+     "text": "Do not leave the RV standing on its stabilizer jacks for storage",
+     "when": [
+      "towable"
      ]
     }
    ]
@@ -607,7 +747,7 @@
     },
     {
      "id": "snow",
-     "text": "Keep heavy snow and ice off the roof",
+     "text": "Keep heavy snow and ice off the roof (from the ground)",
      "link": [
       "guides/roof-snow-load",
       "Roof snow load"
@@ -617,6 +757,13 @@
      "id": "charge",
      "text": "Check the battery monthly and recharge a lead-acid battery at 80% or less",
      "aff": "battery tender",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "plugged",
+     "text": "Do not leave it plugged in all winter unless your charger is made for that",
      "when": [
       "road"
      ]

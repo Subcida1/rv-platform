@@ -11,7 +11,7 @@ anything derived from it:
                                              the region sections, the <body> state
                                              attributes, the two data script tags
     directory/index.html                     the per-state tiles
-    index.html                               "RV repair businesses listed"
+    index.html                               "RV service providers listed"
 
 One derivation, one writer. Until 2026-09-27 the directory half of sync-counts.py and
 all of sync-directory-schema.py wrote into these same pages, which is how two numbers
@@ -1293,7 +1293,7 @@ def build(kind):
     # reader without JavaScript saw "0 RV repair businesses listed". The text now carries the real
     # number and the counter animates from zero to it; verify.py checks that the two agree.
     text, n = re.subn(
-        r'(data-count=")\d+(">)\d+(</div><div class="lbl">RV repair businesses listed</div>)',
+        r'(data-count=")\d+(">)\d+(</div><div class="lbl">RV service providers listed</div>)',
         r"\g<1>%d\g<2>%d\g<3>" % (sum(totals.values()), sum(totals.values())), text)
     assert n == 1, "homepage: the business count marker was not found exactly once"
     put(home, text, old, "homepage count")

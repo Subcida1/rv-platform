@@ -96,6 +96,7 @@ step_always "profile sweep: reaps leftovers, spares live runs" \
                                                node scripts/test-chrome-profile.mjs
 
 # ---------------------------------------------------------------- 1. our own gates
+step "check-checklists.py: no checklist asks what a given RV type cannot have" python3 scripts/check-checklists.py
 step "verify.py: the site's own checks"        python3 scripts/verify.py
 step_always "verify-content.py: verdicts still match the pages they cover" \
                                                python3 scripts/verify-content.py --strict

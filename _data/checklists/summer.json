@@ -18,23 +18,23 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
-     "towable road"
+     "Travel trailer, hybrid or teardrop",
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
-     "Pop-up or folding",
-     "popup towable road"
+     "Pop-up, A-frame or folding",
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -43,23 +43,77 @@
     ],
     [
      "b",
-     "Camper van",
-     "motorhome road"
+     "Camper van (Class B)",
+     "motorhome wheels road"
     ],
     [
      "c",
-     "Class C",
-     "motorhome road"
+     "Class C, B+ or Super C",
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
      "Park model",
      "pm"
+    ]
+   ]
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
+  },
+  {
+   "key": "place",
+   "label": "Where are you headed?",
+   "choices": [
+    [
+     "mild",
+     "Mild"
+    ],
+    [
+     "desert",
+     "Desert",
+     "dust"
+    ],
+    [
+     "high",
+     "High mountains",
+     "alt"
+    ],
+    [
+     "wet",
+     "Damp or rainy",
+     "damp"
+    ],
+    [
+     "coast",
+     "The coast",
+     "damp salt"
     ]
    ]
   }
@@ -71,11 +125,13 @@
   ],
   [
    "absorption",
-   "Propane or two-way fridge"
+   "Propane or two-way fridge",
+   "!pm"
   ],
   [
    "compressor",
-   "12V compressor fridge"
+   "12V compressor fridge",
+   "!pm"
   ],
   [
    "awning",
@@ -83,23 +139,32 @@
   ],
   [
    "lithium",
-   "Lithium battery"
+   "Lithium battery",
+   "!pm"
   ],
   [
    "leadacid",
-   "Flooded lead-acid battery"
+   "Flooded lead-acid battery",
+   "!pm"
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "solar",
-   "Solar panels"
+   "Solar panels",
+   "!pm"
   ],
   [
    "pets",
    "Pets on board"
+  ],
+  [
+   "canvas",
+   "Pop-up roof or tent ends",
+   "tc b tt"
   ]
  ],
  "gear": [
@@ -140,6 +205,14 @@
    "name": "Cooling and power",
    "steps": [
     {
+     "id": "acfilter",
+     "text": "Clean or replace the AC filter every two weeks of use",
+     "when": [
+      "ac"
+     ],
+     "aff": "AC filter"
+    },
+    {
      "id": "actest",
      "text": "Test the air conditioner before you need it",
      "when": [
@@ -149,14 +222,6 @@
       "guides/rv-air-conditioner-not-cooling",
       "AC help"
      ]
-    },
-    {
-     "id": "acfilter",
-     "text": "Clean or replace the AC filter every two weeks of use",
-     "when": [
-      "ac"
-     ],
-     "aff": "AC filter"
     },
     {
      "id": "load",
@@ -169,13 +234,23 @@
     {
      "id": "volts",
      "text": "Watch pedestal voltage on hot afternoons; shut the AC off if it drops below the AC maker's minimum",
-     "aff": "EMS"
+     "aff": "EMS",
+     "when": [
+      "ac"
+     ]
     },
     {
      "id": "shade",
-     "text": "Pick a shady site if you can, fridge side out of the afternoon sun",
+     "text": "Pick a shady site if you can",
      "when": [
       "road"
+     ]
+    },
+    {
+     "id": "shadefridge",
+     "text": "Keep the fridge side out of the afternoon sun",
+     "when": [
+      "absorption+road"
      ]
     },
     {
@@ -217,6 +292,103 @@
      "link": [
       "tools/battery-runtime",
       "Battery runtime"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "People and place",
+   "steps": [
+    {
+     "id": "heatill",
+     "text": "Know the signs of heat illness: cramps, heavy sweating, dizziness, headache, weakness, nausea. Get somewhere cool and get medical help. Confusion, fainting or very hot skin: call 911 right away"
+    },
+    {
+     "id": "fans",
+     "text": "Do not count on fans alone once it is 90 degrees inside. Run the AC or go somewhere cooler"
+    },
+    {
+     "id": "meds",
+     "text": "Plan how you will keep medicines cool if the power fails"
+    },
+    {
+     "id": "water",
+     "text": "Carry extra drinking water. Death Valley National Park says at least a gallon per person per day",
+     "when": [
+      "desert"
+     ],
+     "aff": "water containers"
+    },
+    {
+     "id": "wash",
+     "text": "Stay out of washes and canyons when rain is likely",
+     "when": [
+      "desert"
+     ]
+    },
+    {
+     "id": "duststorm",
+     "text": "Dust storm on the road: pull as far off the pavement as you can, stop, turn all lights off, set the parking brake and take your foot off the brake",
+     "when": [
+      "desert+road"
+     ]
+    },
+    {
+     "id": "dustgen",
+     "text": "Dusty camp: keep the generator compartment clean and service its air filter and oil more often",
+     "when": [
+      "dust+generator"
+     ]
+    },
+    {
+     "id": "altfridge",
+     "text": "Above 5,500 feet, Norcold says to run a propane fridge on electric. On gas it may cool poorly or go out. For other brands, check the manual",
+     "when": [
+      "alt+absorption"
+     ]
+    },
+    {
+     "id": "altgen",
+     "text": "A generator loses power as you climb, about 3.5% per 1,000 feet for one Onan model. Run fewer appliances",
+     "when": [
+      "alt+generator"
+     ],
+     "link": [
+      "guides/rv-generator-sizing",
+      "Generator sizing"
+     ]
+    },
+    {
+     "id": "humid",
+     "text": "Keep indoor humidity below 60%. Run fans when you cook or shower",
+     "when": [
+      "damp"
+     ],
+     "link": [
+      "guides/rv-condensation-inside",
+      "Condensation inside"
+     ],
+     "aff": "humidity meter, dehumidifier"
+    },
+    {
+     "id": "drywet",
+     "text": "Dry anything wet within 24 to 48 hours, before mold can grow",
+     "when": [
+      "damp"
+     ]
+    },
+    {
+     "id": "salt",
+     "text": "Rinse salt and sand off the body and frame with fresh water",
+     "when": [
+      "salt"
+     ]
+    },
+    {
+     "id": "salthitch",
+     "text": "Rinse the hitch too",
+     "when": [
+      "salt+towable"
      ]
     }
    ]
@@ -285,7 +457,8 @@
      "id": "canvas",
      "text": "Dry the canvas fully before closing it",
      "when": [
-      "popup"
+      "popup",
+      "canvas"
      ]
     }
    ]

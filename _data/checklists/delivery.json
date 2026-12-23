@@ -1,0 +1,663 @@
+{
+ "id": "delivery",
+ "title": "New RV walkthrough checklist",
+ "desc": "Tick-off new RV delivery checklist: test every system with the dealer, check the roof, slides, tires and paperwork, and list faults before you sign.",
+ "back": [
+  "guides/",
+  "All guides"
+ ],
+ "warn": [
+  "Do not sign or drive away until every fault is written down.",
+  "Light nothing until the dealer shows you the propane passed a leak test."
+ ],
+ "after": "Your owner's manual wins where it differs. Buying used? Use the <a href=\"checklists/inspection\">used RV inspection</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "tt",
+     "Travel trailer, hybrid or teardrop",
+     "bumper towable wheels road"
+    ],
+    [
+     "fw",
+     "Fifth wheel",
+     "fifth towable wheels road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "wheels road"
+    ],
+    [
+     "popup",
+     "Pop-up, A-frame or folding",
+     "popup bumper towable wheels road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van (Class B)",
+     "motorhome wheels road"
+    ],
+    [
+     "c",
+     "Class C, B+ or Super C",
+     "motorhome bigmotor wheels road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome bigmotor wheels road"
+    ],
+    [
+     "pm",
+     "Park model",
+     "pm"
+    ]
+   ]
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
+  },
+  {
+   "key": "toilet",
+   "label": "Which toilet?",
+   "choices": [
+    [
+     "standard",
+     "Standard or none"
+    ],
+    [
+     "macerator",
+     "Macerator, cassette or composting"
+    ]
+   ],
+   "when": [
+    "!pm"
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "slides",
+   "Slide-outs",
+   "tt fw th popup tc c a pm"
+  ],
+  [
+   "awning",
+   "Awning"
+  ],
+  [
+   "autolevel",
+   "Powered leveling jacks",
+   "tt fw th b c a"
+  ],
+  [
+   "propane",
+   "Propane"
+  ],
+  [
+   "tankheater",
+   "Tank water heater"
+  ],
+  [
+   "hydronic",
+   "Hydronic heat (Alde, Aqua-Hot)",
+   "tt fw tc b c a"
+  ],
+  [
+   "ac",
+   "Air conditioner"
+  ],
+  [
+   "generator",
+   "Generator",
+   "!pm"
+  ],
+  [
+   "solar",
+   "Solar",
+   "!pm"
+  ],
+  [
+   "inverter",
+   "Inverter",
+   "!pm"
+  ],
+  [
+   "airbrake",
+   "Air brakes",
+   "bigmotor"
+  ],
+  [
+   "towcar",
+   "A car you tow behind",
+   "motorhome tc"
+  ],
+  [
+   "fishhouse",
+   "Fish house or drop-down frame",
+   "tt fw th+towable"
+  ],
+  [
+   "canvas",
+   "Pop-up roof or tent ends",
+   "tc b tt"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Flashlight, camera and notepad",
+   "note": "Photograph and write down every fault.",
+   "when": []
+  },
+  {
+   "item": "Outlet tester",
+   "note": "To check every outlet yourself.",
+   "when": []
+  },
+  {
+   "item": "Tire gauge",
+   "note": "To check cold tire pressure.",
+   "when": [
+    "wheels"
+   ]
+  },
+  {
+   "item": "Your tow vehicle and hitch",
+   "note": "So the dealer can set them up with you.",
+   "when": [
+    "towable"
+   ]
+  },
+  {
+   "item": "Your truck",
+   "note": "So the dealer can load and fit the camper with you.",
+   "when": [
+    "tc"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Set it up",
+   "steps": [
+    {
+     "id": "time",
+     "text": "Book several hours in daylight. Do not let anyone rush you"
+    },
+    {
+     "id": "hookups",
+     "text": "Ask the dealer to have water, power, sewer and propane connected"
+    },
+    {
+     "id": "charged",
+     "text": "Ask for the battery to be charged",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "recalls",
+     "text": "Look up open recalls by VIN, and ask for any to be fixed before you take it",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "tools/rv-recall-lookup",
+      "Recall lookup"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Outside",
+   "steps": [
+    {
+     "id": "body",
+     "text": "Look at the paint, siding, decals, windows and trim for dents, scratches and gaps"
+    },
+    {
+     "id": "roof",
+     "text": "From a ladder, check that every seam, vent and screw is sealed, with no bubbles or raised screws",
+     "link": [
+      "guides/rv-roof-inspection",
+      "Roof inspection"
+     ]
+    },
+    {
+     "id": "under",
+     "text": "With the wheels chocked, look underneath: wires and pipes tied up, nothing rubbing, no torn belly cover"
+    },
+    {
+     "id": "doors",
+     "text": "Try every door, compartment, latch and key. Count the keys",
+     "link": [
+      "guides/rv-entry-door-wont-latch",
+      "Entry door"
+     ]
+    },
+    {
+     "id": "lights",
+     "text": "Check every outside light and turn signal",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "pmlights",
+     "text": "Check every outside light",
+     "when": [
+      "pm"
+     ]
+    },
+    {
+     "id": "tires",
+     "text": "Check tire date codes, cold pressure and the spare. Have the lug nuts torqued in front of you",
+     "when": [
+      "wheels"
+     ],
+     "link": [
+      "tools/tire-date-code",
+      "Tire date code"
+     ]
+    },
+    {
+     "id": "jackpoints",
+     "text": "Ask where to jack it up for a flat, and find those points yourself",
+     "when": [
+      "wheels"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Moving parts",
+   "steps": [
+    {
+     "id": "level",
+     "text": "Have the dealer show you how to level it, and how to raise the jacks if the power fails",
+     "when": [
+      "autolevel"
+     ],
+     "link": [
+      "guides/rv-leveling-jacks-not-working",
+      "Leveling jacks"
+     ]
+    },
+    {
+     "id": "slides",
+     "text": "Run every slide in and out several times. Look for daylight at the seals. Learn how to bring it in by hand",
+     "when": [
+      "slides"
+     ],
+     "link": [
+      "guides/rv-slide-out-not-working",
+      "Slide-outs"
+     ]
+    },
+    {
+     "id": "awning",
+     "text": "Run the awning several times. Learn how to close it by hand",
+     "when": [
+      "awning"
+     ],
+     "link": [
+      "guides/rv-awning-not-working",
+      "Awnings"
+     ]
+    },
+    {
+     "id": "popup",
+     "text": "Raise and lower the roof yourself. Set up the bunks, canvas and latches",
+     "when": [
+      "popup"
+     ]
+    },
+    {
+     "id": "poproof",
+     "text": "Raise and lower the roof yourself, and learn the latches",
+     "when": [
+      "canvas+tc",
+      "canvas+b"
+     ]
+    },
+    {
+     "id": "tentcheck",
+     "text": "Open and close the tent ends. Check the canvas, supports and latches",
+     "when": [
+      "canvas+tt"
+     ]
+    },
+    {
+     "id": "ramp",
+     "text": "Open and close the ramp door, bed lift and patio rails. Try every tie-down",
+     "when": [
+      "th"
+     ]
+    },
+    {
+     "id": "fish",
+     "text": "Raise and lower the frame yourself with the dealer watching. Learn every safety pin",
+     "when": [
+      "fishhouse"
+     ]
+    },
+    {
+     "id": "tcjacks",
+     "text": "Load and unload the camper yourself with the dealer watching. Check the jacks and tie-downs",
+     "when": [
+      "tc"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Water",
+   "steps": [
+    {
+     "id": "water",
+     "text": "Run every tap, the shower and the toilet on the pump, then on city water. Look under every sink and below for drips",
+     "link": [
+      "guides/rv-water-pressure",
+      "Water pressure"
+     ],
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "pmwater",
+     "text": "Run every tap, the shower and the toilet. Look under every sink and below for drips",
+     "when": [
+      "pm"
+     ]
+    },
+    {
+     "id": "tanks",
+     "text": "Check the tank gauges and labels are right and the dump valves work",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "guides/rv-tank-sensors-reading-wrong",
+      "Tank sensors"
+     ]
+    },
+    {
+     "id": "toilet",
+     "text": "Have the dealer show you how to empty and clean this toilet",
+     "when": [
+      "macerator"
+     ]
+    },
+    {
+     "id": "whfill",
+     "text": "Make sure the water heater is full and out of bypass before it is turned on",
+     "when": [
+      "tankheater"
+     ],
+     "link": [
+      "guides/rv-water-heater-bypass-valve",
+      "Bypass valve"
+     ]
+    },
+    {
+     "id": "aqbleach",
+     "text": "Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions",
+     "when": [
+      "hydronic"
+     ]
+    },
+    {
+     "id": "sanitized",
+     "text": "Ask if the fresh water system has been sanitized. If not, do it before you drink from it.",
+     "link": [
+      "guides/de-winterize-rv",
+      "How to sanitize"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Power",
+   "steps": [
+    {
+     "id": "panel",
+     "text": "Check that every breaker and fuse is labeled"
+    },
+    {
+     "id": "outlets",
+     "text": "Test every outlet, USB port, switch, light and fan",
+     "aff": "outlet tester"
+    },
+    {
+     "id": "charge",
+     "text": "Check that the battery charges when plugged in. Learn where the battery disconnect is",
+     "link": [
+      "guides/rv-battery-disconnect",
+      "Battery disconnect"
+     ],
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "solar",
+     "text": "Have the dealer show you the solar controller charging",
+     "when": [
+      "solar"
+     ]
+    },
+    {
+     "id": "inverter",
+     "text": "Run an outlet from the inverter. Learn which outlets it powers",
+     "when": [
+      "inverter"
+     ]
+    },
+    {
+     "id": "gen",
+     "text": "Run the generator outdoors under load. Learn how to check its oil",
+     "when": [
+      "generator"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Propane and appliances",
+   "steps": [
+    {
+     "id": "alarms",
+     "text": "Test the smoke, CO and propane alarms, and find the fire extinguisher and exit windows",
+     "link": [
+      "guides/rv-propane-detector-beeping",
+      "Propane alarm"
+     ]
+    },
+    {
+     "id": "leak",
+     "text": "See the propane leak test done, and find the shutoff",
+     "when": [
+      "propane"
+     ],
+     "link": [
+      "guides/rv-propane-leak-test",
+      "Propane leak test"
+     ]
+    },
+    {
+     "id": "appliances",
+     "text": "Then run every appliance on every power source: stove, oven, furnace, water heater, fridge and microwave"
+    },
+    {
+     "id": "ac",
+     "text": "Run every air conditioner and check it cools",
+     "when": [
+      "ac"
+     ]
+    },
+    {
+     "id": "hydronic",
+     "text": "Have the dealer show you the hydronic heat, its fluid level and its service schedule",
+     "when": [
+      "hydronic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Drive or tow",
+   "steps": [
+    {
+     "id": "pack",
+     "text": "Before it moves: slides, awning, steps and jacks in, propane closed, power and water unhooked, doors latched",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "hitch",
+     "text": "Hitch and unhitch it yourself with the dealer watching. Have them set the hitch height, brake controller and any weight distribution bars",
+     "when": [
+      "towable"
+     ],
+     "link": [
+      "guides/rv-level-towing-setup",
+      "Level towing"
+     ]
+    },
+    {
+     "id": "brakes",
+     "text": "If it has trailer brakes, test them at walking pace, and learn how the breakaway switch works",
+     "when": [
+      "towable"
+     ],
+     "link": [
+      "guides/trailer-brake-adjustment",
+      "Trailer brakes"
+     ]
+    },
+    {
+     "id": "air",
+     "text": "Have the dealer walk you through the daily air brake check",
+     "when": [
+      "airbrake"
+     ]
+    },
+    {
+     "id": "drive",
+     "text": "Test drive it. Set the mirrors, and find the jack, fuses and dash controls",
+     "when": [
+      "motorhome"
+     ],
+     "link": [
+      "guides/rv-driving-motorhome",
+      "Driving a motorhome"
+     ]
+    },
+    {
+     "id": "toad",
+     "text": "Connect the towed car with the dealer. Test its lights and brake",
+     "when": [
+      "towcar"
+     ]
+    },
+    {
+     "id": "height",
+     "text": "Measure and write down the full height, roof gear included",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "weight",
+     "text": "Photograph the weight label. Work out how much you can carry",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "tools/weight-calculator",
+      "Weight calculator"
+     ]
+    },
+    {
+     "id": "pmsetup",
+     "text": "Agree in writing who delivers, blocks, levels and connects it at the site",
+     "when": [
+      "pm"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Before you sign",
+   "steps": [
+    {
+     "id": "vin",
+     "text": "Check the VIN or serial number matches on the RV, the sales papers and the warranty"
+    },
+    {
+     "id": "faults",
+     "text": "Write every fault on the delivery form, with who will fix it and by when. Keep a signed copy"
+    },
+    {
+     "id": "manuals",
+     "text": "Get the manuals, warranty cards and keys for every appliance",
+     "link": [
+      "manuals/brands",
+      "Find your manual"
+     ]
+    },
+    {
+     "id": "warranty",
+     "text": "Ask how to report a warranty problem and how long you have"
+    },
+    {
+     "id": "shakedown",
+     "text": "Plan a short first trip close to home and use everything. Report faults right away",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "pmuse",
+     "text": "Use everything in the first days. Report faults right away",
+     "when": [
+      "pm"
+     ]
+    }
+   ]
+  }
+ ],
+ "after_road": "Next: use the <a href=\"checklists/arriving\">campsite setup</a> and <a href=\"checklists/leaving\">leaving camp</a> checklists on a short first trip close to home."
+}

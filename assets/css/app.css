@@ -194,3 +194,11 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
   @view-transition{navigation:none}
   html.app *{transition:none!important}
 }
+
+/* Converter finder: several answer cards stack, so give them air. */
+#cf-result>*+*{margin-top:14px}
+#cf-result{margin-bottom:14px}
+#cf-search{margin:0 0 12px;max-width:none;scroll-margin-top:90px}
+#cf-search .srch-drop{max-height:min(45vh,360px)}
+#cf-search .srch-opt{cursor:pointer}
+#cf-clear{flex:none;min-width:44px;min-height:44px;border:0;background:none;color:var(--text-3);font-size:26px;cursor:pointer}

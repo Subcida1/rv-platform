@@ -1,632 +1,370 @@
-/* ============================================================
- OriginRV . RV Solar Sizing Calculator
- ONE job: turn daily watt-hours and peak sun hours into the panel
- watts it takes to replace them, with NREL's derate applied and
- the maker-recommended margin shown alongside, then answer the two
- questions that follow a number: how many panels is that, and what
- does the controller carry.
-
- THE FORMULA, FROM THE MAKERS THEMSELVES:
-   panel watts = daily Wh / peak sun hours
-   Renogy: "Total Solar Wattage Needed = Daily Watt-Hours / Peak
-   Sun Hours"; Battle Born: "Daily Energy (Watt-hours) / Peak Sun
-   Hours = Solar Watts Needed".
-
- THE DERATE: NREL's PVWatts defaults to 0.77 (V1 technical
- reference), the share of nameplate power that survives real
- system losses. Applied here rather than nameplate fantasy.
-
- THE MARGIN: Battle Born recommends 20-30% extra capacity when
- space allows; the tool shows the raw and the +25% figure.
-
- THE BANK (added 2026-10-16): Renogy's bank sizing method, daily
- Wh / volts = daily Ah, then daily Ah / usable share = bank Ah,
- with 80% usable for lithium and 50% for lead-acid (Renogy and
- Battle Born both publish those). One day of autonomy is the
- baseline; Renogy suggests 2-3 days in sunny areas.
-
- AUTONOMY AND THE SHOPPING ROWS (2026-11-02): the autonomy figure
- was hard-coded at two days while the row above it said "Renogy
- suggests 2 to 3 days", so the page stated a range and then spent
- a fixed number. It is now a control with the range's own numbers
- in it. And a panel-wattage figure on its own is not shoppable:
- the page now adds the panel count at a common 200 W size (and at
- 100 W), and the amps a controller has to pass at that wattage.
- The panel sizes are arithmetic on the reader's own answer, not a
- claim about what is for sale.
-
- THE PEAK SUN HOURS OVERRIDE (2026-11-02): the region presets are
- one figure for the year, and the sun is lower in winter, so the
- same daily use needs a larger array in December than in July.
- The page does not hold a credible winter table, so it does not
- invent one: a box takes the reader's own figure for the months
- they camp. A number the reader supplies is checkable; a seasonal
- table we guessed is not.
- ============================================================ */
+/* OriginRV . RV solar sizing, by season (rebuilt 2026-12-23).
+   Panels: watt-hours used in the hardest month of the year, divided by that month's sun, divided by the
+   0.77 system loss (NREL PVWatts default), plus 25 percent (Battle Born: add 20 to 30), in whole
+   200 W panels. A month counts as enough only when it clears that same 25 percent. Sun is NASA POWER 2001-2025 on a flat surface (solarplaces.js).
+   Battery: daily Wh x days without sun / usable share / volts (lithium 80% at 12.8, lead-acid 50% at 12.0).
+   Controller: array watts / 12 V, rounded up to a shelf size. 120 V items add 15 percent inverter loss.
+   Appliance watts: Ask The RV Engineer (12 V) and Cummins (120 V), cited on the page. */
 (function () {
- 'use strict';
+  'use strict';
+  var DERATE = 0.77, MARGIN = 0.25, LOSS = 0.15, PANEL = 200, SQFT = 12, DCDC_WH_PER_H = 384;
+  var BANK = [{ label: 'Lithium', usable: 0.8, volts: 12.8 }, { label: 'Lead-acid', usable: 0.5, volts: 12.0 }];
+  var LADDER = [10, 20, 30, 40, 50, 60, 80, 100];
+  var MONTHS = 'January February March April May June July August September October November December'.split(' ');
+  var COLD = [0, 1, 2, 3, 9, 10, 11], ALL = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
 
- var DERATE = 0.77;   // NREL PVWatts default
- var MARGIN = 0.25;    // Battle Born: add 20-30%
- var PANEL_SIZES = [200, 100];   // the two sizes these rows count in
- /* Roof space: a common 200 W panel is about 11 sq ft, so 5.5 sq ft per 100 W.
-    Used by the optional roof-fit check, not by the wattage math. */
- var SQFT_PER_100W = 5.5;
- var BANK = {
-   lifepo4: { usable: 0.80, volts: 12.8, label: 'lithium' },
-   lead:    { usable: 0.50, volts: 12.0, label: 'lead-acid' },
-   /* "Not sure" is not a chemistry: it sizes the bank as lithium (the smaller, modern default)
-      and shows the lead-acid figure beside it so the reader can compare. */
-   unsure:  { usable: 0.80, volts: 12.8, label: 'lithium' }
- };
- /* The controller is sized at the battery's LOWEST voltage, the worst case for its output current,
-    which standard practice does at 12 V for every chemistry (Victron, Renogy). So the controller
-    amps do NOT depend on the chemistry the reader picks: chemistry and days move the bank only. */
- var CTRL_VOLTS = 12.0;
- /* The standard MPPT sizes on the shelf. The answer is the smallest one that covers the current the
-    array can push at CTRL_VOLTS; if the draw is past the top of the ladder, round up to the next ten. */
- var CTRL_LADDER = [10, 20, 30, 40, 50, 60, 80, 100];
- function ctrlFor(ampsBought) {
-   for (var i = 0; i < CTRL_LADDER.length; i++) {
-     if (CTRL_LADDER[i] >= ampsBought) return CTRL_LADDER[i];
-   }
-   return Math.ceil(ampsBought / 10) * 10;
- }
- var CHEM_HINT = {
-   lifepo4: 'Lithium (LiFePO4) gives you about 80% of its rating to use each day. Some makers allow more. This is the safe side.',
-   lead: 'Lead-acid, AGM and gel last longest if you use only about 50% of their rating. You can use more, but they wear out faster.',
-   unsure: 'We show lithium until you choose. Lead-acid is usually cheaper to buy, but you need a bigger bank.'
- };
- /* THE APPLIANCE LIST (rebuilt 2026-12-04). Every cell is read, not typed: the watts come from the
-    tables this page cites and the time in use is picked from a list, so no row ships with a guessed
-    number and no cell is empty. The old rows were an appliance name, a pre-filled watts box, an empty
-    hours box and the string "W x h", with no column header, and the stylesheet hid that one unit label
-    below 640 px, so a phone showed two unlabelled boxes.
+  /* n name, w watts, h hours, on, step in hours (0 = runs all day), m months it runs, note, inv = 120 V */
+  var APPS = [
+    { n: '12 V compressor fridge', w: 24, h: 24, on: 1, note: 'watts are an all-day average, not the label number' },
+    { n: 'LED lights', w: 30, h: 4, on: 1, step: 0.5 },
+    { n: 'Furnace fan', w: 50, h: 8, on: 1, step: 0.5, m: COLD, note: 'October to April' },
+    { n: 'Vent fan', w: 30, h: 8, on: 1, step: 0.5 },
+    { n: 'Water pump', w: 80, h: 0.25, on: 1, step: 1 / 12 },
+    { n: 'Phones and USB', w: 25, h: 3, on: 1, step: 0.5 },
+    { n: 'Laptop', w: 65, h: 3, on: 1, step: 0.5, inv: 1 },
+    { n: 'Television', w: 100, h: 2, on: 0, step: 0.5, inv: 1 },
+    { n: 'Coffee maker', w: 1200, h: 1 / 6, on: 0, step: 1 / 6, inv: 1 },
+    { n: 'Microwave', w: 1200, h: 1 / 6, on: 0, step: 1 / 12, inv: 1 },
+    { n: 'Propane fridge controls', w: 18, h: 24, on: 0 },
+    { n: 'Inverter left switched on', w: 0, h: 24, on: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
+    { n: 'Your own appliance', w: 0, h: 1, on: 0, step: 0.5, inv: 1, type: 1, own: 1 }
+  ];
 
-    WHERE THE WATTS COME FROM:
-      LED lights 30 W, vent fan 30 W, furnace fan 50 W, water pump 80 W, phone or USB 25 W,
-      laptop charger 65 W: Ask The RV Engineer's 12-volt appliance draw tables, the same source the
-      hint used to quote in prose.
-      Television 100 W: Cummins' common power requirements chart, the figure tools/shore-power-load.html
-      already prints, so two tools of one site cannot disagree about the same appliance. A 12 V television
-      is the exception, not the rule, so it is not a row; it goes in as the reader's own appliance.
-      Microwave 1,200 W and coffee maker 1,200 W: Cummins, as cited on tools/shore-power-load.html.
-      12 V compressor fridge: 24 W average, which is 60 W while the compressor runs at about 40 percent
-      duty, the duty figure the old row asked the reader to work out by hand. This class (Dometic CFX,
-      Norcold Polar) is the biggest 12 V load in a lot of boondocking setups.
-      Propane or 3-way fridge: up to 18 W, controls and fans only, no compressor, because on propane the
-      fridge draws almost nothing from the battery.
-      The 3-way fridge's 12 V heating element (10 to 15 A) is a while-you-drive mode, so it is refused
-      rather than offered: Ask The RV Engineer's own conclusion is that DC mode on a 3-way is not
-      practical for most RVers.
+  var SEASONS = [['Winter', [11, 0, 1]], ['Spring', [2, 3, 4]], ['Summer', [5, 6, 7]], ['Fall', [8, 9, 10]]];
 
-    THE INVERTER LOSS: RV-class inverters run 85 to 94 percent efficient (Victron's MultiPlus 12/3000
-    lists 93 percent maximum; Magnum's MSH-RV 3000 VA lists 36 W inverting at no load, 10 W searching),
-    so 15 percent is applied to every 120 V row and printed as its own line. That is a leaning-safe
-    round figure, not a published one, and the page says "about" for that reason. The inverter's own
-    idle draw is a row the reader types, because no single sourced figure covers every inverter. */
- var INVERTER_LOSS = 0.15;
- var INVERTER_HINT = 'Your inverter uses power just by being on. Enter its idle watts and the hours it stays on, or switch it off when nothing is plugged in.';
- var TIME_STEPS = [
-   ['Not used', 0], ['15 minutes', 0.25], ['30 minutes', 0.5], ['1 hour', 1], ['2 hours', 2],
-   ['3 hours', 3], ['4 hours', 4], ['6 hours', 6], ['8 hours', 8], ['12 hours', 12], ['All day', 24]
- ];
- var ALL_DAY_ONLY = [['Not used', 0], ['All day', 24]];   // fridge and inverter rows
- /* One object per list item: g = a full-width group subhead (exp = the explainer under it, hint = the
-    line after that, note = a line further down), n = the row's name, w = typical running watts
-    (null = the reader types them), wl = how the watts print when they are not a plain number, s = the
-    small line under the name, h = a restricted time list, inverter = the inverter's own draw, own =
-    the blank row, helper = a static line under the own row's name, and src on a switchable row = where
-    that row's power comes from: 'inv' (it goes through the inverter, so the loss applies) or 'bat'
-    (12 V, straight off the battery, no loss). */
- var ROWS = [
-   { g: '12 V, runs straight off the battery' },
-   { n: 'LED lights (a few)', w: 30 },
-   { n: 'Ceiling or vent fan', w: 30 },
-   { n: 'Furnace fan', w: 50 },
-   { n: 'Water pump', w: 80 },
-   { n: 'Phone or USB charging', w: 25 },
-   { g: 'Fridge (pick only the one you have)',
-     note: 'A 3-way fridge on 12 V uses an enormous amount of power and is not practical for most RVers, so it is not offered here. Run it on propane.' },
-   { n: '12 V compressor fridge', w: 24, wl: '24 W average', h: ALL_DAY_ONLY,
-     s: '60 W while the compressor runs, which is about 40 percent of the day.' },
-   { n: 'Propane or 3-way fridge', w: 18, wl: 'up to 18 W', h: ALL_DAY_ONLY,
-     s: 'No compressor. 12 V is used only for the controls and fans.' },
-   { g: 'Wall-outlet items (120 V), run through the inverter',
-     exp: 'An inverter turns battery power into the 120 V power your outlets use, and wastes some as heat. We add 15 percent to each item here to cover that.',
-     hint: 'If one of these runs on 12 V instead of a wall outlet, pick its time per day, then tick "Runs on 12 V" on that row. That drops the 15 percent inverter loss.' },
-   { n: 'Television', w: 100, src: 'inv',
-     s: 'Most RV televisions are 120 V. Cummins lists 43 to 600 W. A true 12 V set draws less than that, so add it under Your own appliance and tick "Runs on 12 V" there.' },
-   { n: 'Laptop charger', w: 65, src: 'inv' },
-   { n: 'Microwave', w: 1200, src: 'inv' },
-   { n: 'Coffee maker', w: 1200, src: 'inv' },
-   { n: 'Inverter left switched on', w: null, inverter: true, h: ALL_DAY_ONLY,
-     s: 'An inverter draws power even with nothing plugged in. Type its no-load or standby watts from its spec sheet.' },
-   { n: 'Your own appliance', own: true, src: 'inv',
-     helper: 'We treat this as a wall-outlet (120 V) item and add 15 percent for the inverter. If it runs on 12 V, pick its time per day, then tick "Runs on 12 V" that appears below.' }
- ];
+  /* ---------- pure arithmetic, tested by scripts/test-solar-sizing.js ---------- */
+  function appWh(a) { return a.w * a.h * (a.inv && !a.v12 ? 1 + LOSS : 1); }
+  function dayUse(apps, m) {
+    return apps.reduce(function (t, a) { return t + (a.on && (!a.m || a.m.indexOf(m) > -1) ? appWh(a) : 0); }, 0);
+  }
+  /* A month with almost no sun (northern Alaska) cannot be sized for, so it is left out and named. */
+  function panelsFor(months, use, sun) {
+    var worst = 0;
+    months.forEach(function (m) { if (sun[m] >= 0.5) worst = Math.max(worst, use(m) / sun[m]); });
+    return Math.max(1, Math.ceil(worst / DERATE * (1 + MARGIN) / PANEL));
+  }
+  function made(panels, hours) { return panels * PANEL * DERATE * hours; }
+  function bankAh(wh, days, chem) { return Math.ceil(wh * days / BANK[chem].usable / BANK[chem].volts / 10) * 10; }
+  function controller(panels) {
+    var amps = panels * PANEL / 12;
+    for (var i = 0; i < LADDER.length; i++) if (LADDER[i] >= amps) return LADDER[i] + ' A';
+    return Math.ceil(amps / 100) + ' x 100 A';
+  }
+  function norm(s) {
+    return String(s || '').normalize('NFD').replace(/[\u0300-\u036f'\u2018\u2019]/g, '').toLowerCase()
+      .replace(/[^a-z0-9]+/g, ' ').replace(/\bsaint\b/g, 'st').trim();
+  }
+  var STATES = { alabama: 'al', alaska: 'ak', arizona: 'az', arkansas: 'ar', california: 'ca', colorado: 'co', connecticut: 'ct', delaware: 'de', florida: 'fl', georgia: 'ga', hawaii: 'hi', idaho: 'id', illinois: 'il', indiana: 'in', iowa: 'ia', kansas: 'ks', kentucky: 'ky', louisiana: 'la', maine: 'me', maryland: 'md', massachusetts: 'ma', michigan: 'mi', minnesota: 'mn', mississippi: 'ms', missouri: 'mo', montana: 'mt', nebraska: 'ne', nevada: 'nv', 'new hampshire': 'nh', 'new jersey': 'nj', 'new mexico': 'nm', 'new york': 'ny', 'north carolina': 'nc', 'north dakota': 'nd', ohio: 'oh', oklahoma: 'ok', oregon: 'or', pennsylvania: 'pa', 'rhode island': 'ri', 'south carolina': 'sc', 'south dakota': 'sd', tennessee: 'tn', texas: 'tx', utah: 'ut', vermont: 'vt', virginia: 'va', washington: 'wa', 'west virginia': 'wv', wisconsin: 'wi', wyoming: 'wy' };
+  /* "Klamath, CA" style names, bigger places first. Digits search ZIP codes. */
+  function search(data, q, limit) {
+    q = norm(q);
+    var long = q.match(/^(.+?) (west virginia|new [a-z]+|north [a-z]+|south [a-z]+|rhode island|[a-z]+)$/);
+    if (long && STATES[long[2]]) q = long[1] + ' ' + STATES[long[2]];
+    var out = [], later = [], i;
+    if (!q) return out;
+    if (/^\d+$/.test(q)) {
+      if (q.length < 3 || q.length > 5) return out;
+      for (i = 0; i < data.zips.length && out.length < limit; i += 8) {
+        var z = data.zips.substr(i, 5);
+        if (z.indexOf(q) === 0) out.push({ name: 'ZIP ' + z, cell: parseInt(data.zips.substr(i + 5, 3), 16) });
+      }
+      return out;
+    }
+    for (i = 0; i < data.places.length; i++) {
+      var p = data.places[i], n = p[2] || (p[2] = norm(p[0]));   // normalised once
+      var hit = { name: p[0], cell: p[1] };
+      if (n.indexOf(q) === 0) out.push(hit);
+      else if ((' ' + n).indexOf(' ' + q) > -1) later.push(hit);
+      if (out.length >= limit) break;
+    }
+    return out.concat(later).slice(0, limit);
+  }
+  function hrs(h) {
+    var t = Math.round(h * 60);
+    if (t < 60) return t + ' min';
+    return t % 60 ? Math.floor(t / 60) + ' hr ' + t % 60 + ' min' : t / 60 + (t === 60 ? ' hour' : ' hours');
+  }
 
- function $(id) { return document.getElementById(id); }
- function num(id) {
-   var el = $(id);
-   if (!el) return null;
-   var v = parseFloat(String(el.value).replace(/[^0-9.\-]/g, ''));
-   return isNaN(v) ? null : v;
- }
- function fmt(n, dp) {
-   var d = (dp === undefined) ? 1 : dp;
-   return Number(n).toFixed(d);
- }
- function esc(s) {
-   return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
-     .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
- }
+  window.RVSolarSizing = { APPS: APPS, appWh: appWh, dayUse: dayUse, panelsFor: panelsFor, made: made,
+    bankAh: bankAh, controller: controller, search: search, norm: norm, hrs: hrs };
 
- /* The battery bank, from one function so the live line under the control and the answer row can
-    never disagree. Wh x days / usable / volts = bank Ah, rounded up to the nearest 10. For the
-    "Not sure" answer we also compute the lead-acid figure, so the reader sees the comparison.
-    Pure: no DOM, so the test can exercise it directly. */
- function bankFor(wh, days, chem) {
-   var key = BANK[chem] ? chem : 'unsure';
-   var b = BANK[key];
-   var ah = (wh * days) / b.usable / b.volts;
-   ah = Math.ceil(ah / 10) * 10;
-   var lithAh = (wh * days) / BANK.lifepo4.usable / BANK.lifepo4.volts;
-   lithAh = Math.ceil(lithAh / 10) * 10;
-   var leadAh = (wh * days) / BANK.lead.usable / BANK.lead.volts;
-   leadAh = Math.ceil(leadAh / 10) * 10;
-   return { ah: ah, lithAh: lithAh, leadAh: leadAh, label: b.label, usable: b.usable, volts: b.volts,
-     compare: key === 'unsure' };
- }
+  /* ---------- page ---------- */
+  function $(id) { return document.getElementById(id); }
+  if (!$('s-result')) return;
+  function f(n) { return Math.round(n).toLocaleString('en-US'); }
+  function pl(n) { return n + (n === 1 ? ' panel' : ' panels'); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function number(v) { var n = parseFloat(String(v).replace(/,/g, '')); return n > 0 ? n : 0; }
 
- function update() {
-   var host = $('s-result');
-   if (!host) return;
-   var wh = num('s-wh');
-   var regionEl = $('s-region');
-   var regionPsh = regionEl ? parseFloat(regionEl.value) : 5.0;
-   var ownPsh = num('s-psh');
-   /* a decimal comma or a slipped point must not shrink the array tenfold */
-   if (ownPsh !== null && (ownPsh < 1 || ownPsh > 8)) ownPsh = null;
-   var psh = ownPsh !== null ? ownPsh : regionPsh;
-   var days = num('s-days');
-   if (days === null || days < 1) days = 2;
-
-   if (wh === null || wh <= 0) {
-     host.innerHTML = '<div class="w-idle">Enter your daily watt-hours and the panel watts appear here.<br>' +
-       '<span>Everything recomputes as you type. No button.</span></div>';
-     var liveIdle = $('s-bank-live');
-     if (liveIdle) liveIdle.innerHTML = '';
-     return;
-   }
-
-   var raw = wh / psh;                 // the makers' formula
-   var derated = raw / DERATE;        // nameplate watts that survive 0.77 losses
-   var margined = derated * (1 + MARGIN);
-
-   /* THE ANSWER, THEN EVERYTHING ELSE BEHIND ONE TAP.
-      The reader came here to answer three questions: how many panels, how big a battery,
-      what charge controller. Those three print big and plain. The derivation, the makers'
-      sources, the winter note and the roof check all fold into one "How this is figured"
-      line, so the page is useful at a glance and still honest if you open it. */
-
-   var panels200 = Math.ceil(margined / PANEL_SIZES[0]);
-   var boughtW = panels200 * PANEL_SIZES[0];
-   var chemEl = $('s-chem');
-   var chem = chemEl && BANK[chemEl.value] ? chemEl.value : 'unsure';
-   var bk = bankFor(wh, days, chem);
-   var ampsBought = Math.ceil(boughtW / CTRL_VOLTS);
-   var ctrlA = ctrlFor(ampsBought);
-
-   var rows = '';
-   rows += '<div class="w-total"><span>You need about</span><b>' + Math.round(margined).toLocaleString('en-US') +
-     ' W</b><small>of solar, for ' + fmt(psh, 1) + ' peak sun hours a day</small></div>';
-
-   // The three answers. Labels lead, numbers are large, one short line each.
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt">' +
-     '<b>Solar panels</b><span>Buy ' + panels200 + (panels200 === 1 ? ' panel' : ' panels') + ' of 200 W (' +
-     boughtW.toLocaleString('en-US') + ' W total)</span></div>' +
-     '<div class="v-val">' + panels200 + ' x 200 W</div></div>';
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt">' +
-     '<b>Battery bank</b><span>' + Math.round(bk.ah).toLocaleString('en-US') + ' Ah of ' + bk.label +
-     ' (' + days + (days === 1 ? ' day' : ' days') + ' with no sun)' +
-     (bk.compare && bk.leadAh > bk.ah ? '. Lead-acid would need about ' + Math.round(bk.leadAh).toLocaleString('en-US') + ' Ah for the same power' : '') +
-     '</span></div>' +
-     '<div class="v-val">' + Math.round(bk.ah).toLocaleString('en-US') + ' Ah</div></div>';
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt">' +
-     '<b>Charge controller</b><span>MPPT, ' + ctrlA + ' A or bigger</span></div>' +
-     '<div class="v-val">' + ctrlA + ' A</div></div>';
-
-   // Dec 18, 2026: the install line the tools check found missing. No figures here on purpose:
-   // fuse and cable sizes come from the controller and panel makers' own manuals.
-   rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt">' +
-     '<b>Before you wire it</b><span>Put a fuse or breaker between the panels and the controller, and another ' +
-     'between the controller and the battery, sized from the controller maker\'s manual, along with the cable size. ' +
-     'Cover the panels or disconnect them before you work on the wiring, because they make power whenever light hits them. ' +
-     'Check your RV maker\'s manual before you stand on the roof, and never work on a wet or icy one.</span></div>' +
-     '<div class="v-val">Safety</div></div>';
-
-   // Roof check stays in view (it is an answer, not a derivation) but only when a roof was given.
-   var roofBox = $('s-roof');
-   var roof = roofBox ? num('s-roof') : null;
-   if (roof !== null && roof > 0) {
-     /* the roof has to hold the panels on the shopping line, not the unrounded watts */
-     var f = fit(boughtW, roof);
-     if (f.fits) {
-       rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Roof fit</b>' +
-         '<span>The array needs about ' + f.needSqft + ' sq ft and you have ' + fmt(roof, 0) +
-         ' sq ft. It fits.</span></div><div class="v-val">Fits</div></div>';
-     } else {
-       var short = boughtW - f.fitsWatts;
-       var cover = Math.min(100, Math.round((f.fitsWatts * DERATE * psh / wh) * 100));
-       rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt"><b>Roof fit</b>' +
-         '<span>The array needs about ' + f.needSqft + ' sq ft and you have ' + fmt(roof, 0) +
-         ' sq ft, so there is room for ' + fitWords(f) +
-         ' (' + f.fitsWatts.toLocaleString('en-US') + ' W). ' + (cover >= 100
-           ? 'That still covers this day, with less spare for poor weather.'
-           : 'That covers about ' + cover + ' percent of this day.') + '</span></div>' +
-         '<div class="v-val">' + short.toLocaleString('en-US') + ' W short</div></div>';
-       rows += '<div class="v-row warn"><div class="v-dot"></div><div class="v-txt"><b>What to do about it</b>' +
-         '<span>Charge while driving with a DC-DC charger, add a portable panel, plan on partial coverage ' +
-         'on gray days, or shrink the biggest load. Every watt-hour you cut is panel you do not have to fit.</span></div>' +
-         '<div class="v-val"></div></div>';
-     }
-   }
-
-   /* ONE derived line. Everything the rows used to say, in a sentence, folded away. */
-   rows += '<details class="w-how"><summary>How this is figured</summary>' +
-     '<p class="note-sm">' + fmt(wh, 0) + ' Wh a day divided by ' + fmt(psh, 1) + ' peak sun hours is ' +
-     Math.round(raw) + ' W. That is the makers\' formula (Renogy, Battle Born).</p>' +
-     '<p class="note-sm">Divide by the 0.77 derate from NREL PVWatts for wiring, heat, and dust: ' +
-     Math.round(derated) + ' W. Add the 25 percent margin Battle Born recommends: ' +
-     Math.round(margined) + ' W. That is the number above.</p>' +
-     '<p class="note-sm">Battery: ' + fmt(wh, 0) + ' Wh a day x ' + days + (days === 1 ? ' day' : ' days') +
-     ' / ' + Math.round(bk.usable * 100) + '% usable at ' + fmt(bk.volts, 1) +
-     ' V = ' + Math.round(bk.ah).toLocaleString('en-US') + ' Ah. Controller: ' + boughtW.toLocaleString('en-US') +
-     ' W of panel / ' + fmt(CTRL_VOLTS, 1) + ' V = ' + ampsBought + ' A, rounded up to ' + ctrlA + ' A.</p>' +
-     (ownPsh !== null && ownPsh > 0
-       ? '<p class="note-sm">This uses your own ' + fmt(ownPsh, 1) + ' peak sun hours, not the region figure.</p>'
-       : '<p class="note-sm">The peak sun hours come from the region you picked. For your exact location, ' +
-         'enter your own figure under Where you camp.</p>') +
-     '</details>';
-
-   rows += '<div class="w-disclaimer">A starting point for shopping, not a guarantee. Panels flat on a roof, winter sun, shade, and a battery that is not empty when the sun comes up all move the real figure. The daily watt-hours from your own use, over a week, beat any table.</div>';
-
-   host.innerHTML = rows;
-   /* The live line under the battery controls, from the same bankFor() the row uses, so the reader
-      sees the effect where they act without scrolling to the answers. */
-   var live = $('s-bank-live');
-   if (live) {
-     var dayWord = days + (days === 1 ? ' day' : ' days');
-     if (bk.compare) {
-       live.innerHTML = 'Your bank: about ' + Math.round(bk.ah).toLocaleString('en-US') +
-         ' Ah, sized for lithium.' +
-         (bk.leadAh > bk.ah
-           ? ' Lead-acid would need about ' + Math.round(bk.leadAh).toLocaleString('en-US') + ' Ah.'
-           : '');
-     } else if (bk.label === 'lead-acid') {
-       var ratio = bk.leadAh / bk.lithAh;
-       live.innerHTML = 'Your bank: about ' + Math.round(bk.ah).toLocaleString('en-US') + ' Ah of lead-acid for ' +
-         dayWord + ' without sun.' +
-         (ratio >= 1.2 ? ' That is about ' + ratio.toFixed(1) + ' times the lithium size.' : '');
-     } else {
-       live.innerHTML = 'Your bank: about ' + Math.round(bk.ah).toLocaleString('en-US') + ' Ah of ' + bk.label +
-         ' for ' + dayWord + ' without sun.';
-     }
-   }
-   if (window.RV && window.RV.track) {
-     window.RV.track('tool_result', { tool: 'solar-sizing', page: location.pathname });
-   }
- }
-
- var w = $('s-wh');
- if (w) w.addEventListener('input', update);
- var regionSel = $('s-region');
- if (regionSel) regionSel.addEventListener('change', update);
- var pshBox = $('s-psh');
- if (pshBox) pshBox.addEventListener('input', update);
- /* The two battery segmented controls. Each group drives a hidden input (which the math reads) and
-    marks the chosen button. The chemistry group also swaps the hint under it, so the reader gets the
-    one-line explanation for what they picked without leaving the block. */
- function wireSeg(group, hiddenId, dataKey, onChange) {
-   var host = group;
-   var hidden = $(hiddenId);
-   if (!host || !hidden) return;
-   host.addEventListener('click', function (ev) {
-     var btn = ev.target && ev.target.closest ? ev.target.closest('.seg-opt') : null;
-     if (!btn || !host.contains(btn)) return;
-     var opts = host.querySelectorAll('.seg-opt');
-     for (var i = 0; i < opts.length; i++) {
-       var on = opts[i] === btn;
-       opts[i].className = 'seg-opt' + (on ? ' is-on' : '');
-       opts[i].setAttribute('aria-checked', String(on));
-     }
-     hidden.value = btn.getAttribute(dataKey);
-     if (onChange) onChange(hidden.value);
-     update();
-   });
- }
- var chemGroup = $('s-chem-seg');
- wireSeg(chemGroup, 's-chem', 'data-chem', function (val) {
-   var hint = $('s-chem-hint');
-   if (hint) hint.textContent = CHEM_HINT[val] || CHEM_HINT.unsure;
- });
- wireSeg($('s-days-seg'), 's-days', 'data-days');
- var rs = $('s-roof');
- if (rs) rs.addEventListener('input', update);
-
- /* THE APPLIANCE LIST. The reader picks how long each appliance runs; the watts come from the tables
-    this page cites. Every cell holds something readable, the units ride inside the values ("100 W",
-    "4 hours", "120 Wh") so no stylesheet can hide them, and the total fills the daily watt-hours box
-    that the answer reads. */
- var builder = $('s-builder');
- var editBox = $('s-editw');
-
- /* ONE function decides every number the list shows, so the cell, the line under it and the totals can
-    never disagree. The loss comes from the ROUNDED base on purpose: the reader multiplies watts x
-    hours, sees that figure, adds the loss the row prints, and gets the cell exactly. */
- function calc(r) {
-   var base = Math.round((Number(r.watts) || 0) * (Number(r.hours) || 0));
-   var loss = (r.src === 'inv') ? Math.round(base * INVERTER_LOSS) : 0;
-   return { base: base, loss: loss, total: base + loss };
- }
-
- /* Hours and watts in, the day's watt-hours out. Pure arithmetic, so the test can check the list
-    (including the inverter loss) without a DOM. */
- function listWh(entries) {
-   var sum = 0, loss = 0, n = 0, inverterOn = false;
-   for (var i = 0; i < entries.length; i++) {
-     var e = entries[i];
-     if (!(e.hours > 0) || !(e.watts > 0)) continue;
-     var c = calc(e);
-     sum += c.base;
-     loss += c.loss;
-     if (c.loss > 0) n++;
-     if (e.inverter) inverterOn = true;
-   }
-   return { sum: sum, loss: loss, total: sum + loss, n: n, inverterOn: inverterOn };
- }
-
- /* The sub-row's one sentence, from the row's own numbers. It never restates the rule: the explainer
-    at the group head teaches the rule once, and this line only reports the result. */
- function subNote(c, src) {
-   if (src === 'bat') return 'No inverter loss';
-   if (c.loss > 0) return 'Includes ' + c.loss.toLocaleString('en-US') + ' Wh inverter loss';
-   return 'Includes under 1 Wh inverter loss';
- }
-
- function timeSelect(r) {
-   var opts = r.h || TIME_STEPS;
-   var s = '<select class="ldg-s" aria-label="Time per day for ' + esc(r.n || 'your appliance') + '">';
-   for (var k = 0; k < opts.length; k++) {
-     s += '<option value="' + opts[k][1] + '">' + esc(opts[k][0]) + '</option>';
-   }
-   return s + '</select>';
- }
-
- function renderBuilder() {
-   if (!builder) return;
-   var editing = !!(editBox && editBox.checked);
-   var h = '<div class="ldg-head"><span>Appliance</span><span>Watts</span><span>Time per day</span><span>Watt-hours</span></div>';
-   for (var i = 0; i < ROWS.length; i++) {
-     var r = ROWS[i];
-     if (r.g) {
-       h += '<div class="ldg-g">' + esc(r.g) + '</div>';
-       if (r.exp) h += '<p class="ldg-note">' + esc(r.exp) + '</p>';
-       if (r.hint) h += '<p class="ldg-note">' + esc(r.hint) + '</p>';
-       if (r.note) h += '<p class="ldg-note">' + esc(r.note) + '</p>';
-       continue;
-     }
-     var cell;
-     /* r.w == null catches both the explicit null (the inverter row) and the own
-        row, which carries no w at all: both need a box for the reader's number,
-        never typical watts. Without the loose check the own row printed the
-        string "undefined W" when the edit toggle was off. */
-     if (r.w == null || editing) {
-       cell = '<input class="ldg-w-in" type="text" inputmode="decimal" value="' + (r.w == null ? '' : r.w) +
-         '" placeholder="watts" aria-label="Watts for ' + esc(r.n) + '"> <i class="ldg-u">W</i>';
-     } else {
-       cell = '<span class="ldg-w">' + esc(r.wl || (r.w + ' W')) + '</span>';
-     }
-     h += '<div class="ldg-row" data-i="' + i + '">' +
-       '<span class="ldg-n">' + esc(r.n) +
-       (r.own ? '<input class="ldg-name" type="text" placeholder="Name" aria-label="Name of your appliance">' : '') +
-       (r.s ? '<small>' + esc(r.s) + '</small>' : '') +
-       (r.helper ? '<small class="ldg-helper">' + esc(r.helper) + '</small>' : '') + '</span>' +
-       '<span class="ldg-wcell">' + cell + '</span>' + timeSelect(r) +
-       '<span class="ldg-wh">0 Wh</span>' +
-       (r.src ? '<div class="ldg-sub"><div class="ldg-sub-in">' +
-         '<span class="ldg-subnote"></span>' +
-         '<label class="ldg-sw"><span class="ldg-vh">' + esc(r.n) + ': </span>' +
-         '<input type="checkbox" class="ldg-subbox"> Runs on 12 V</label>' +
-         '</div></div>' : '') +
-       (r.inverter ? '<p class="ldg-hint" hidden></p>' : '') +
-       '</div>';
-   }
-   builder.innerHTML = h;
- }
-
- /* One flash, on the number that changed, so the reader can see what their own tap did. The color
-    lives in the stylesheet's keyframes, not here: a hex in a script is a color a rebrand misses. */
- function flash(el) {
-   if (!el || !el.classList) return;
-   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-   el.classList.remove('ldg-flash');
-   void el.offsetWidth;
-   el.classList.add('ldg-flash');
- }
-
- function announce(msg) {
-   var el = $('sr-status');
-   if (el) el.textContent = msg;
- }
-
- /* Read the rows back out of the DOM. Hours are the select's own value, watts are either the typical
-    figure or the reader's own number when editing is on, and the switch is the reader's own statement
-    about where the row's power comes from. Every figure the list shows comes from calc() on the way
-    through, so the cell, the line under it and the totals cannot disagree. */
- function readList() {
-   var entries = [], rowsEls = builder.querySelectorAll('.ldg-row');
-   for (var j = 0; j < rowsEls.length; j++) {
-     var row = rowsEls[j];
-     var idx = parseInt(row.getAttribute('data-i'), 10);
-     var r = ROWS[idx] || {};
-     var wIn = row.querySelector('.ldg-w-in');
-     var watts = wIn ? parseFloat(String(wIn.value).replace(/[^0-9.]/g, '')) : r.w;
-     var sel = row.querySelector('.ldg-s');
-     var hours = sel ? parseFloat(sel.value) : 0;
-     /* Unchecked, the switch's default, means the inverter. Only a row that carries src can be
-        switched at all, so a 12 V row's answer cannot be changed by accident. */
-     var box = row.querySelector('.ldg-subbox');
-     var src = r.src ? ((box && box.checked) ? 'bat' : 'inv') : undefined;
-     var c = calc({ watts: watts, hours: hours, src: src });
-     entries.push({ i: idx, watts: watts, hours: hours, src: src, inverter: !!r.inverter });
-
-     var whCell = row.querySelector('.ldg-wh');
-     if (whCell) {
-       var txt = c.base > 0 ? c.total.toLocaleString('en-US') + ' Wh' : '0 Wh';
-       if (whCell.textContent !== txt) flash(whCell);
-       whCell.textContent = txt;
-       if (whCell.setAttribute) {
-         whCell.setAttribute('aria-label', c.base > 0
-           ? c.total + ' Wh a day' + (c.loss > 0 ? ', including ' + c.loss + ' Wh inverter loss' : '')
-           : 'Nothing picked yet');
-       }
-     }
-
-     /* The sub-row appears only once the row has a number. Below that there is no line to read and no
-        tap that could produce a visible result, which is the defect this replaced. Its switch keeps
-        whatever the reader set even while the sub-row is hidden. */
-     var sub = row.querySelector('.ldg-sub');
-     if (sub && sub.classList) {
-       sub.classList.toggle('is-open', !!r.src && c.base > 0);
-       var note = row.querySelector('.ldg-subnote');
-       if (note) note.textContent = subNote(c, src);
-     }
-   }
-   return entries;
- }
-
- var lastDayWh = null;   // so the flash fires on a CHANGE, never on the first render
-
- function builderUpdate() {
-   if (!builder) return;
-   var entries = readList();
-   var t = listWh(entries);
-   var tot = $('s-totals');
-   if (tot) {
-     var h = '<div class="ldg-line ldg-day"><span>Your daily use</span><b>' +
-       Math.round(t.total).toLocaleString('en-US') + ' Wh</b></div>';
-     /* The same sentence the rows carry, summed up. The reader has already met "Includes" beside a
-        row's own number, so the totals line reads as that idea added up rather than new vocabulary.
-        Hidden at zero: a "0 Wh" line is a line about nothing. */
-     if (t.loss > 0) {
-       h += '<p class="ldg-subnote ldg-incl">Includes ' + Math.round(t.loss).toLocaleString('en-US') +
-         ' Wh inverter loss from ' + t.n + (t.n === 1 ? ' item' : ' items') + '</p>';
-     }
-     tot.innerHTML = h;
-     var dayEl = tot.querySelector ? tot.querySelector('.ldg-day b') : null;
-     if (dayEl && lastDayWh !== null && lastDayWh !== t.total) flash(dayEl);
-     /* Sighted readers see the flash on the total; assistive tech hears the same change spoken,
-        so the list is not a silent control for a screen-reader user. */
-     if (lastDayWh !== null && lastDayWh !== t.total) {
-       announce('Daily use ' + Math.round(t.total).toLocaleString('en-US') + ' watt-hours');
-     }
-     lastDayWh = t.total;
-   }
-   /* The inverter's own idle draw is the one thing the list cannot see, so the line that asks for it
-      sits on that row and appears only when there is a loss for it to cover. */
-   var hintEl = builder.querySelector ? builder.querySelector('.ldg-hint') : null;
-   if (hintEl) {
-     var want = t.loss > 0 && !t.inverterOn;
-     hintEl.hidden = !want;
-     hintEl.textContent = want ? INVERTER_HINT : '';
-   }
-   var whEl = $('s-wh');
-   if (whEl) whEl.value = t.total > 0 ? String(Math.round(t.total)) : '';
-   update();
-   return { t: t, entries: entries };
- }
-
- /* Two ways in, one at a time. Only the chosen mode feeds the answer, which is what stops the list and
-    the typed box fighting over the same number. */
- function applyMode(next) {
-   var listWrap = $('s-list-wrap'), typedWrap = $('s-typed-wrap');
-   var bl = $('s-mode-list'), bt = $('s-mode-typed');
-   if (listWrap) listWrap.hidden = (next !== 'list');
-   if (typedWrap) typedWrap.hidden = (next !== 'typed');
-   if (bl) { bl.className = 'mode-opt' + (next === 'list' ? ' is-on' : ''); bl.setAttribute('aria-checked', String(next === 'list')); }
-   if (bt) { bt.className = 'mode-opt' + (next === 'typed' ? ' is-on' : ''); bt.setAttribute('aria-checked', String(next === 'typed')); }
-   if (next === 'list') builderUpdate(); else update();
- }
-
- var modeList = $('s-mode-list'), modeTyped = $('s-mode-typed');
- if (modeList) modeList.addEventListener('click', function () { applyMode('list'); });
- if (modeTyped) modeTyped.addEventListener('click', function () { applyMode('typed'); });
- if (editBox) editBox.addEventListener('change', function () { renderBuilder(); builderUpdate(); });
- if (builder) {
-   renderBuilder();
-   builder.addEventListener('change', builderUpdate);
-   builder.addEventListener('input', builderUpdate);
- }
- applyMode('list');
- update();
-
- /* Roof fit: how much roof the array needs, and how much of it fits. Panels that fit
-   are counted as 200 W first, then one 100 W in the leftover space. This is a check
-   on the answer above, not part of the wattage math. */
-/* Dec 18, 2026: name the mix, "3 panels of 200 W and 1 of 100 W", rather than "4 panels fit",
-   which read as four of the 200 W panels on the shopping line. */
-function fitWords(f) {
-  if (!f.fitsPanels) return 'not even one 100 W panel';
-  var parts = [];
-  if (f.fits200) parts.push(f.fits200 + (f.fits200 === 1 ? ' panel' : ' panels') + ' of 200 W');
-  if (f.fits100) parts.push((f.fits200 ? '1' : '1 panel') + ' of 100 W');
-  return parts.join(' and ');
-}
-
-function fit(watts, roofSqft) {
-  watts = Number(watts) || 0;
-  var roof = Number(roofSqft) || 0;
-  var needSqft = Math.round((watts / 100) * SQFT_PER_100W * 10) / 10;
-  var bigSqft = (PANEL_SIZES[0] / 100) * SQFT_PER_100W;
-  var n200 = Math.floor(roof / bigSqft);
-  var left = roof - n200 * bigSqft;
-  var n100 = left >= SQFT_PER_100W ? 1 : 0;
-  return {
-    needSqft: needSqft,
-    fitsPanels: n200 + n100,
-    fits200: n200,
-    fits100: n100,
-    fitsWatts: n200 * PANEL_SIZES[0] + n100 * PANEL_SIZES[1],
-    fits: needSqft <= roof + 1e-9
+  var S = {
+    place: 'Moab, UT', sun: [2.67, 3.56, 5.15, 6.5, 7.5, 8.3, 7.53, 6.68, 5.75, 4.34, 3.08, 2.32],
+    extra: null, days: 2, chem: 0, edit: false,
+    apps: APPS.map(function (a) { return Object.assign({}, a); })
   };
-}
 
-// test hooks
-window.RVSolarSizing = {
-   DERATE: DERATE,
-   MARGIN: MARGIN,
-   INVERTER_LOSS: INVERTER_LOSS,
-   CTRL_VOLTS: CTRL_VOLTS,
-   ctrlFor: ctrlFor,
-   PANEL_SIZES: PANEL_SIZES,
-   BANK: BANK,
-   fit: fit,
-   fitWords: fitWords,
-   bankFor: bankFor,
-   listWh: listWh,
-   /* The list the page renders, in order, so the test can name a row instead of
-      hard-coding its index: reordering ROWS must not silently re-point a check. */
-   rows: function () { return ROWS.slice(); },
-   rowIndex: function (name) {
-     for (var i = 0; i < ROWS.length; i++) { if (ROWS[i].n === name) return i; }
-     return -1;
-   },
-   compute: function (wh, psh, days) {
-     var raw = wh / psh;
-     var d = (days === undefined || days === null || days < 1) ? 2 : days;
-     return { raw: raw, derated: raw / DERATE, margined: raw / DERATE * (1 + MARGIN), days: d };
-   }
- };
+  function stepper(i, a) {
+    var label = esc(a.n);
+    if (!a.step) return '<div class="sz-step"><output>All day</output><button type="button" id="sz-t' + i + '" data-act="off" data-i="' + i + '" aria-label="Remove ' + label + '">&times;</button></div>';
+    return '<div class="sz-step"><button type="button" id="sz-m' + i + '" data-act="less" data-i="' + i + '" aria-label="Less time for ' + label + '">&minus;</button>' +
+      '<output>' + hrs(a.h) + '</output>' +
+      '<button type="button" id="sz-t' + i + '" data-act="more" data-i="' + i + '" aria-label="More time for ' + label + '">+</button></div>';
+  }
+  function subline(a) {
+    var sub = a.on && a.w ? f(appWh(a)) + ' Wh a day' : a.w ? a.w + ' W' : '';
+    if (a.note) sub += (sub ? ', ' : '') + a.note;
+    return sub;
+  }
+  function appRow(a, i) {
+    var sub = esc(subline(a));
+    var fields = '';
+    if (a.on && (a.type || S.edit)) {
+      fields = '<div class="sz-fields">' +
+        (a.own ? '<input type="text" id="sz-n' + i + '" data-field="n" data-i="' + i + '" placeholder="Name" aria-label="Name of your appliance" value="' + (a.n === APPS[i].n ? '' : esc(a.n)) + '">' : '') +
+        '<label><input type="text" inputmode="decimal" id="sz-w' + i + '" data-field="w" data-i="' + i + '" value="' + (a.w || '') + '" placeholder="watts" aria-label="Watts for ' + esc(a.n) + '"> W</label>' +
+        (a.own ? '<label class="sz-check"><input type="checkbox" id="sz-v' + i + '" data-field="v12" data-i="' + i + '"' + (a.v12 ? ' checked' : '') + '> Runs on 12 V</label>' : '') +
+        '</div>';
+    }
+    return '<div class="sz-app"><div class="sz-name"><b>' + esc(a.n) + '</b><small>' + sub + '</small></div>' + stepper(i, a) + fields + '</div>';
+  }
+  function appList() {
+    var on = '', off = '';
+    S.apps.forEach(function (a, i) {
+      if (a.on) on += appRow(a, i);
+      else off += '<button type="button" class="sz-chip" id="sz-t' + i + '" data-act="add" data-i="' + i + '" aria-label="Add ' + esc(a.n) + '"><span aria-hidden="true">+</span> ' + esc(a.n) + '</button>';
+    });
+    return on + (off ? '<p class="sz-lab">Add more</p><div class="sz-chips">' + off + '</div>' : '');
+  }
+  function and(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
+  /* "in December", "from November to February", or a count when the months are scattered */
+  function when(ms) {
+    if (ms.length === 12) return 'in any month';
+    var starts = ms.filter(function (m) { return ms.indexOf((m + 11) % 12) < 0; });
+    if (ms.length > 2 && starts.length === 1) return 'from ' + MONTHS[starts[0]] + ' to ' + MONTHS[(starts[0] + ms.length - 1) % 12];
+    return ms.length < 4 ? 'in ' + and(ms.map(function (m) { return MONTHS[m]; })) : 'in ' + ms.length + ' months';
+  }
+  function current() {
+    var typed = number(($('s-wh') || {}).value);
+    var use = function (m) { return typed || dayUse(S.apps, m); };
+    var rec = panelsFor(ALL, use, S.sun);
+    return { typed: typed, use: use, rec: rec, p: S.extra === null ? rec : S.extra };
+  }
+  /* Swap the chart in, then let each bar slide from its old height to the new one. */
+  function slide(host, html) {
+    var old = [].map.call(host.querySelectorAll('i,u'), function (e) { return e.style.cssText; });
+    host.innerHTML = html;
+    [].forEach.call(host.querySelectorAll('i,u'), function (e, k) {
+      var to = e.style.cssText;
+      if (!old[k] || old[k] === to) return;
+      e.style.cssText = old[k]; void e.offsetWidth; e.style.cssText = to;
+    });
+  }
+
+  function draw(keep) {
+    var c = current(), use = c.use, p = c.p, rec = c.rec;
+    var day = Math.max.apply(null, ALL.map(use)), low = Math.min.apply(null, ALL.map(use)), ah = bankAh(day, S.days, S.chem);
+    var need = function (m) { return use(m) * (1 + MARGIN); };
+    var dark = ALL.filter(function (m) { return S.sun[m] < 0.5; });
+    var lit = ALL.filter(function (m) { return S.sun[m] >= 0.5; });
+    var wants = function (ms) { return ms.some(use) ? panelsFor(ms, use, S.sun) : 0; };
+    var ok = function (m) { return S.sun[m] >= 0.5 ? wants([m]) <= p : !use(m); };
+    var short = lit.filter(function (m) { return !ok(m); });
+    var worst = lit.reduce(function (a, b) { return made(p, S.sun[b]) * need(a) < made(p, S.sun[a]) * need(b) ? b : a; });
+    var every = dark.length ? 'in every month with usable sun' : 'every month';
+
+    /* The answer */
+    $('sz-answer').innerHTML = '<div class="sz-num"><p>' + (p === rec || !day ? 'You need' : 'If you had') + '</p><b>' + (day ? p : 0) + '</b> <span>solar ' + (p === 1 && day ? 'panel' : 'panels') + '<small>200 W each</small></span></div>' +
+      '<div class="sz-side">' + (p === rec || !day ? '' : '<button type="button" class="sz-link" id="sz-pr" data-act="preset">Back to ' + pl(rec) + '</button>') + '<div class="sz-step sz-big"><button type="button" id="sz-pm" data-act="pless" aria-label="One panel fewer"' + (day ? '' : ' disabled') + '>&minus;</button><button type="button" id="sz-pp" data-act="pmore" aria-label="One panel more"' + (day ? '' : ' disabled') + '>+</button></div></div>';
+    var say = '', tip = '', drive = '';
+    if (!day) say = 'Add something you run and your answer shows here.';
+    else if (short.length) {
+      say = 'Not enough ' + when(short) + '.';
+      tip = 'In ' + MONTHS[worst] + ' you would get only ' + Math.floor(made(p, S.sun[worst]) / need(worst) * 100) + '% of the power you need.';
+      var mins = Math.ceil((need(worst) - made(p, S.sun[worst])) / DCDC_WH_PER_H * 12) * 5;
+      if (mins <= 240) drive = 'Driving about ' + mins + ' minutes a day can make up the rest in ' + MONTHS[worst] + ', with a DC-DC charger putting out its full 30 amps.';
+    } else {
+      say = 'Enough power ' + every + (p === rec && !dark.length ? ', even ' + MONTHS[worst] : '') + '.';
+      if (p > rec) tip = 'That is more than you need. ' + pl(rec) + ' would do it.';
+      else {
+        var sum = wants(SEASONS[2][1]);
+        tip = sum && sum < rec ? 'Only camp in summer? ' + pl(sum) + (sum === 1 ? ' is' : ' are') + ' enough.' : 'Sized for ' + S.place + (c.typed ? ' and the watt-hours you typed.' : ' and the list of what you run.');
+      }
+    }
+    if (day && dark.length) tip += ' There is almost no sun ' + when(dark) + ', so plan on another way to charge.';
+    $('sz-say').innerHTML = (day ? '<span class="sr-status">' + pl(p) + '. </span>' : '') + '<b class="' + (short.length || !day ? 'low' : 'ok') + '">' + say + '</b> <span>' + esc(tip) + '</span>';
+    $('sz-drive').textContent = drive;
+
+    /* Twelve months, always on show */
+    var top = Math.max.apply(null, ALL.map(function (m) { return Math.max(made(p, S.sun[m]), need(m)); })) * 1.04 || 1;
+    slide($('sz-chart'), '<div class="sz-four" role="img" aria-label="Solar power by month with ' + pl(p) + '. ' + (!day ? 'Nothing added yet' : short.concat(dark).length ? 'Not enough: ' + short.concat(dark).map(function (m) { return MONTHS[m]; }).join(', ') : 'Enough in every month') + '.">' +
+      SEASONS.map(function (s) {
+        return '<div class="sz-bars">' + s[1].map(function (m) {
+          return '<div class="' + (ok(m) ? 'ok' : 'low') + '"><span class="sz-col"><i style="height:' + (day ? made(p, S.sun[m]) / top * 100 : 0).toFixed(1) + '%"></i><u style="bottom:' + (need(m) / top * 100).toFixed(1) + '%"></u></span><b>' + MONTHS[m].slice(0, 3) + '</b></div>';
+        }).join('') + '</div>';
+      }).join('') + '</div>');
+    $('sz-seas').innerHTML = SEASONS.map(function (s) {
+      var n = wants(s[1]), none = n && s[1].every(function (m) { return S.sun[m] < 0.5; }), good = s[1].every(ok);
+      return '<li class="' + (good ? 'ok' : 'low') + '"><span>' + s[0] + '</span><b>' + (none ? '&ndash;' : n) + '</b><span>' + (none ? 'No sun' : n === 1 ? 'panel' : 'panels') + '</span>' +
+        '<em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (!day ? '' : good ? 'M5 12.5l4.5 4.5L19 7.5' : 'M12 5v9M12 18.5v.5') + '"/></svg>' + (!day ? 'Nothing yet' : good ? 'Enough' : none ? 'Too dark' : n <= p ? 'Part dark' : 'Short') + '</em></li>';
+    }).join('');
+
+    /* The shopping list */
+    var roof = number(($('s-roof') || {}).value), area = p * SQFT, rn = $('sz-roof');
+    rn.className = 'sz-note' + (roof && area > roof ? ' warn' : '');
+    rn.textContent = !roof || !day ? '' : area <= roof ? 'It should fit by area. Measure around vents, the AC and skylights.' :
+      'Your roof has room for ' + pl(Math.floor(roof / SQFT)) + ', not ' + p + '. A DC-DC charger, a portable panel or using less can cover the rest.';
+    $('s-result').innerHTML = !day ? '<p class="sz-note">Add something you run to see what to buy.</p>' :
+      '<div class="sz-row"><div><b>Solar panels</b><small>200 W each, ' + f(p * PANEL) + ' W in all. Takes about ' + area + ' sq ft of roof.</small></div><strong>' + pl(p) + '</strong></div>' +
+      '<div class="sz-row"><div><b>Battery bank</b><small>' + BANK[S.chem].label + ', lasts ' + S.days + (S.days === 1 ? ' day' : ' days') + ' with no sun.</small></div><strong>' + f(ah) + ' Ah</strong></div>' +
+      '<div class="sz-row"><div><b>Charge controller</b><small>MPPT, 12 V system. Check the panels\' cold-weather open-circuit voltage stays under its limit.</small></div><strong>' + controller(p) + '</strong></div>';
+
+    $('sz-tot').innerHTML = c.typed ? 'Using your own figure of <b>' + f(c.typed) + ' Wh</b> a day. Clear the box below to use the list again.' :
+      !day ? 'Nothing added yet.' : 'Adds up to <b>' + (f(low) === f(day) ? f(day) : f(low) + ' to ' + f(day)) + ' watt-hours (Wh)</b> a day' + (f(low) === f(day) ? '.' : ', depending on the season.');
+    $('sz-apps').className = c.typed ? 'sz-mute' : '';
+    if (keep !== 'apps') $('sz-apps').innerHTML = appList();
+    $('sz-edit').textContent = S.edit ? 'Done' : 'Edit watts';
+    $('sz-edit').setAttribute('aria-pressed', String(S.edit));
+    var bar = $('sz-bar');
+    if (bar) bar.innerHTML = !day ? '<b>Nothing added yet</b>' : '<b>' + pl(p) + '</b><span>' + (short.length ? 'Not enough ' + when(short) : 'Enough ' + every) + '</span>';
+  }
+
+  function act(btn) {
+    var d = btn.getAttribute('data-act'), i = +btn.getAttribute('data-i'), a = S.apps[i];
+    if (d === 'add') { a.on = 1; a.h = a.h || a.step; }
+    else if (d === 'off') a.on = 0;
+    else if (d === 'more' || d === 'less') {
+      a.h = Math.min(24, Math.max(0, Math.round((a.h + a.step * (d === 'more' ? 1 : -1)) * 60) / 60));
+      if (!a.h) a.on = 0;
+    } else if (d === 'pless' || d === 'pmore') {
+      var c = current(), next = Math.max(1, c.p + (d === 'pmore' ? 1 : -1));
+      S.extra = next === c.rec ? null : next;
+    } else if (d === 'preset') S.extra = null;
+    else if (d === 'edit') S.edit = !S.edit;
+    else if (d === 'top') {
+      $('sz-top').setAttribute('tabindex', '-1');
+      $('sz-top').focus({ preventScroll: true });
+      $('sz-top').scrollIntoView({ block: 'center', behavior: window.matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+      return;
+    } else if (d === 'days') { S.days = i; press('s-days', btn); }
+    else if (d === 'chem') { S.chem = i; press('s-chem', btn); }
+    var id = btn.id;
+    draw();
+    var el = id && ($(id) || (d === 'preset' ? $('sz-pm') : a && $('sz-t' + i)));
+    if (el && el.focus) el.focus({ preventScroll: true });
+  }
+  function press(group, btn) {
+    var all = $(group).querySelectorAll('button');
+    for (var k = 0; k < all.length; k++) {
+      all[k].classList.toggle('is-on', all[k] === btn);
+      all[k].setAttribute('aria-pressed', String(all[k] === btn));
+    }
+  }
+
+  var tool = $('sz');
+  if (tool) {
+    tool.addEventListener('click', function (e) {
+      var btn = e.target.closest && e.target.closest('button[data-act]');
+      if (btn) act(btn);
+    });
+    tool.addEventListener('input', function (e) {
+      var t = e.target, field = t.getAttribute && t.getAttribute('data-field');
+      if (t.id === 's-wh' || t.id === 's-roof') draw();
+      else if (field) {
+        var a = S.apps[+t.getAttribute('data-i')];
+        if (field === 'w') a.w = number(t.value);
+        else if (field === 'n') a.n = t.value || APPS[+t.getAttribute('data-i')].n;
+        else a.v12 = t.checked;
+        draw('apps');          // leave the rows alone so focus and taps survive
+        var row = t.closest('.sz-app'), small = row && row.querySelector('.sz-name small');
+        if (small) small.textContent = subline(a);
+        if (field === 'n') row.querySelector('.sz-name b').textContent = a.n;
+      }
+    });
+  }
+
+  /* The place box stays put and lists matches as you type. The data loads when it is first used. */
+  var input = $('s-place'), list = $('s-list'), clear = $('s-clear');
+  if (input && list) {
+    var items = [], active = -1, loading = false, shown = '';
+    var load = function () {
+      if (window.RVSolarPlaces || loading) return;
+      loading = true;
+      var s = document.createElement('script');
+      s.src = input.getAttribute('data-src');
+      s.onload = function () { loading = false; if (input.value) open(); };
+      s.onerror = function () { loading = false; s.remove(); $('s-place-now').textContent = 'The place list did not load. Check your connection and try again.'; };
+      document.body.appendChild(s);
+    };
+    var close = function () {
+      list.hidden = true; active = -1;
+      input.setAttribute('aria-expanded', 'false');
+      input.removeAttribute('aria-activedescendant');
+    };
+    var open = function () {
+      clear.hidden = !input.value;
+      if (!window.RVSolarPlaces) { load(); return; }
+      items = search(window.RVSolarPlaces, input.value, 8);
+      active = -1;
+      if (!input.value.trim()) { close(); return; }
+      list.innerHTML = items.length ? items.map(function (it, i) {
+        return '<div class="srch-opt" role="option" aria-selected="false" id="sz-opt-' + i + '" data-i="' + i + '"><span class="srch-t">' + esc(it.name) + '</span></div>';
+      }).join('') : '<div class="srch-opt"><span class="srch-d">No match. Try a nearby town or a ZIP code.</span></div>';
+      list.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+    };
+    var pick = function (i) {
+      var it = items[i];
+      if (!it) return;
+      S.place = it.name; shown = it.name;
+      S.sun = window.RVSolarPlaces.sun[it.cell].map(function (n) { return n / 100; });
+      S.extra = null;
+      input.value = it.name;
+      $('s-place-now').textContent = 'Showing the answer for ' + it.name + '.';
+      close(); input.blur(); draw();
+    };
+    input.addEventListener('focus', function () { load(); input.select(); });
+    input.addEventListener('input', open);
+    /* Leaving the box never shows one town while figuring another. */
+    input.addEventListener('blur', function () {
+      setTimeout(function () {
+        if (document.activeElement === input) return;
+        close();
+        if (!input.value.trim() || !window.RVSolarPlaces || input.value === shown) return;
+        var hit = search(window.RVSolarPlaces, input.value, 8);
+        var same = hit.filter(function (h) { return norm(h.name) === norm(input.value) || h.name === 'ZIP ' + input.value.trim(); })[0];
+        if (same) { items = [same]; pick(0); }
+        else input.value = shown;
+        clear.hidden = !input.value;
+      }, 150);
+    });
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { close(); return; }
+      if (e.key === 'Enter') { e.preventDefault(); if (!list.hidden) pick(active > -1 ? active : 0); return; }
+      if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && !list.hidden && items.length) {
+        e.preventDefault();
+        if (list.children[active]) { list.children[active].classList.remove('on'); list.children[active].setAttribute('aria-selected', 'false'); }
+        active = (active + (e.key === 'ArrowDown' ? 1 : active < 0 ? 0 : -1) + items.length) % items.length;
+        list.children[active].classList.add('on');
+        list.children[active].setAttribute('aria-selected', 'true');
+        input.setAttribute('aria-activedescendant', list.children[active].id);
+      }
+    });
+    list.addEventListener('mousedown', function (e) { e.preventDefault(); });
+    list.addEventListener('click', function (e) {
+      var o = e.target.closest('.srch-opt[data-i]');
+      if (o) pick(+o.getAttribute('data-i'));
+    });
+    clear.addEventListener('click', function () { input.value = ''; clear.hidden = true; close(); input.focus(); });
+  }
+
+  draw();
+
+  /* The bar repeats the answer while the tool is on screen but the answer itself is not. */
+  var barBox = $('sz-bar');
+  if (barBox && window.IntersectionObserver) {
+    var seen = {}, eye = new window.IntersectionObserver(function (es) {
+      es.forEach(function (e) { seen[e.target.id] = e.isIntersecting; });
+      barBox.hidden = seen['sz-top'] || !seen.sz;
+    });
+    eye.observe($('sz-top')); eye.observe(tool);
+  }
 })();

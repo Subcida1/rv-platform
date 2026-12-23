@@ -18,23 +18,23 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
-     "towable road"
+     "Travel trailer, hybrid or teardrop",
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
-     "Pop-up or folding",
-     "popup towable road"
+     "Pop-up, A-frame or folding",
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -43,23 +43,47 @@
     ],
     [
      "b",
-     "Camper van",
-     "motorhome road"
+     "Camper van (Class B)",
+     "motorhome wheels road"
     ],
     [
      "c",
-     "Class C",
-     "motorhome road"
+     "Class C, B+ or Super C",
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
      "Park model",
      "pm"
+    ]
+   ]
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
     ]
    ]
   },
@@ -81,7 +105,8 @@
  "extras": [
   [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a"
   ],
   [
    "awning",
@@ -89,34 +114,83 @@
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "solar",
-   "Solar"
+   "Solar",
+   "!pm"
   ],
   [
    "lithium",
-   "Lithium battery"
+   "Lithium battery",
+   "!pm"
   ],
   [
    "jacks",
-   "Leveling jacks or power steps"
+   "Leveling jacks or power steps",
+   "tt fw th b c a"
   ],
   [
    "canvas",
-   "Pop-up canvas or lift roof"
+   "Pop-up roof or tent ends",
+   "tc b tt"
   ],
   [
    "fuel",
-   "Toy hauler fuel station"
+   "Toy hauler fuel station",
+   "th"
+  ],
+  [
+   "aquahot",
+   "Aqua-Hot heating",
+   "fw b c a"
+  ],
+  [
+   "alde",
+   "Alde heating",
+   "tt tc b c fw"
+  ],
+  [
+   "truma",
+   "Truma Combi heater",
+   "tt popup tc b c th a"
+  ],
+  [
+   "fishhouse",
+   "Fish house or drop-down frame",
+   "tt fw th+towable"
+  ],
+  [
+   "propane",
+   "Propane",
+   "",
+   "on"
+  ],
+  [
+   "ac",
+   "Air conditioner"
+  ],
+  [
+   "towcar",
+   "A car you tow behind",
+   "motorhome tc"
+  ],
+  [
+   "tankheater",
+   "Tank water heater",
+   "",
+   "on"
   ]
  ],
  "gear": [
   {
    "item": "Water heater drain plug or anode rod",
    "note": "Check the old rod before you reuse it.",
-   "when": []
+   "when": [
+    "tankheater"
+   ]
   },
   {
    "item": "Water filter cartridge",
@@ -131,7 +205,9 @@
   {
    "item": "Tire pressure gauge and torque wrench",
    "note": "Use the figures in your manual.",
-   "when": []
+   "when": [
+    "road"
+   ]
   },
   {
    "item": "Roof sealant that matches your roof",
@@ -144,6 +220,31 @@
    "name": "Look for winter damage",
    "steps": [
     {
+     "id": "popup",
+     "text": "With the wheels chocked and the RV steady, raise the roof. Check canvas for mildew and tears, and lubricate lifts and bunk slides as your manual says",
+     "when": [
+      "popup",
+      "canvas+tc",
+      "canvas+b"
+     ],
+     "aff": "canvas cleaner, lift lubricant"
+    },
+    {
+     "id": "tentcheck",
+     "text": "Tent ends: open them, check the canvas for mildew and tears, and check the supports and latches",
+     "when": [
+      "canvas+tt"
+     ]
+    },
+    {
+     "id": "air",
+     "text": "Air out the RV, pull vent covers and check windows and cabinet doors work"
+    },
+    {
+     "id": "mice",
+     "text": "Look for mice and nests. Do not sweep or vacuum droppings. Air out for 30 minutes, wear gloves, soak them with disinfectant for 5 minutes, then wipe up"
+    },
+    {
      "id": "stains",
      "text": "Check ceilings and walls for stains, soft spots and bubbles",
      "link": [
@@ -152,12 +253,15 @@
      ]
     },
     {
-     "id": "mice",
-     "text": "Look for mice and nests. Do not sweep or vacuum droppings: air out, wear gloves and soak them first"
-    },
-    {
      "id": "vents",
      "text": "Clear nests from the furnace, water heater and fridge vents"
+    },
+    {
+     "id": "genplug",
+     "text": "Take the storage plug or cover off the generator exhaust before you start it",
+     "when": [
+      "generator"
+     ]
     },
     {
      "id": "freeze",
@@ -165,96 +269,6 @@
      "link": [
       "guides/freeze-damage-triage",
       "If something froze"
-     ]
-    },
-    {
-     "id": "air",
-     "text": "Air out the RV, pull vent covers and check windows and cabinet doors work"
-    }
-   ]
-  },
-  {
-   "name": "Water",
-   "steps": [
-    {
-     "id": "close",
-     "text": "Close every faucet and drain valve before adding water"
-    },
-    {
-     "id": "drains",
-     "text": "Close the drains and set any pump winterizing valve back to the tank. Tank water heater: refit the plug or anode rod, close the pressure relief valve, and keep the heater off and bypassed",
-     "link": [
-      "tools/rv-anode-rod",
-      "Which anode rod"
-     ],
-     "aff": "anode rod, drain plug"
-    },
-    {
-     "id": "flush",
-     "text": "Fill the fresh tank if fitted, or connect water, and run cold then hot at every tap, shower, toilet, ice maker and washer line until clear",
-     "link": [
-      "guides/de-winterize-rv",
-      "De-winterizing steps"
-     ],
-     "when": [
-      "antifreeze"
-     ]
-    },
-    {
-     "id": "fill",
-     "text": "Fill the fresh tank if fitted, or connect water, and run it to every tap, shower, toilet, ice maker and washer line",
-     "link": [
-      "guides/de-winterize-rv",
-      "De-winterizing steps"
-     ],
-     "when": [
-      "air"
-     ]
-    },
-    {
-     "id": "sanitize",
-     "text": "Sanitize the fresh tank and lines, then flush",
-     "link": [
-      "guides/de-winterize-rv",
-      "Bleach amounts"
-     ],
-     "aff": "bleach, sanitizer"
-    },
-    {
-     "id": "heater",
-     "text": "Tank heater: take the heater out of bypass and fill it until a hot tap runs a steady stream",
-     "link": [
-      "guides/rv-water-heater-bypass-valve",
-      "Bypass help"
-     ]
-    },
-    {
-     "id": "leaks",
-     "text": "Close every tap, let the pump stop, then listen for it cycling",
-     "link": [
-      "guides/rv-water-pump-wont-prime",
-      "Pump help"
-     ]
-    },
-    {
-     "id": "filter",
-     "text": "Fit a new water filter cartridge",
-     "link": [
-      "tools/rv-water-filter",
-      "Which filter fits"
-     ],
-     "aff": "filter cartridge"
-    },
-    {
-     "id": "tanks",
-     "text": "Dump the gray and black tanks, close the valves and put water in the drain traps",
-     "link": [
-      "guides/rv-black-tank-routine",
-      "Tank routine"
-     ],
-     "aff": "holding tank treatment",
-     "when": [
-      "road"
      ]
     }
    ]
@@ -306,7 +320,7 @@
     },
     {
      "id": "cord",
-     "text": "Check the shore cord and plug for burn marks, then plug in",
+     "text": "With the water heater switch off, check the shore cord and plug for burn marks, then plug in",
      "link": [
       "guides/rv-outlets-not-working",
       "Outlet help"
@@ -323,24 +337,137 @@
      "when": [
       "solar"
      ]
+    },
+    {
+     "id": "fuse",
+     "text": "Refit any solar fuse you pulled for storage",
+     "when": [
+      "solar"
+     ]
     }
    ]
   },
   {
-   "name": "Propane and alarms",
+   "name": "Water",
    "steps": [
     {
-     "id": "cyl",
-     "text": "Check cylinders for rust, dents or leaks. Portable cylinders need requalifying 12 years after manufacture, then every 5 to 12 years depending on the stamp"
+     "id": "close",
+     "text": "Close every faucet and drain valve before adding water"
     },
     {
-     "id": "leak",
-     "text": "With appliances off, open the valve slowly and soap test. Bubbles: close it and light nothing",
+     "id": "drains",
+     "text": "Close the drains and set any pump winterizing valve back to the tank.",
      "link": [
-      "guides/rv-propane-leak-test",
-      "How to leak test"
+      "tools/rv-anode-rod",
+      "Which anode rod"
+     ],
+     "aff": "anode rod, drain plug"
+    },
+    {
+     "id": "whdrain",
+     "text": "Refit the water heater plug or anode rod, close the pressure relief valve, and keep the heater off and bypassed",
+     "when": [
+      "tankheater"
      ]
     },
+    {
+     "id": "truma",
+     "text": "Truma Combi: close its drain valve before you add water",
+     "when": [
+      "truma"
+     ]
+    },
+    {
+     "id": "flush",
+     "text": "Fill the fresh tank if fitted, or connect water, and run cold then hot at every tap, shower, toilet, ice maker and washer line until clear",
+     "link": [
+      "guides/de-winterize-rv",
+      "De-winterizing steps"
+     ],
+     "when": [
+      "antifreeze"
+     ]
+    },
+    {
+     "id": "fill",
+     "text": "Fill the fresh tank if fitted, or connect water, and run it to every tap, shower, toilet, ice maker and washer line",
+     "link": [
+      "guides/de-winterize-rv",
+      "De-winterizing steps"
+     ],
+     "when": [
+      "air"
+     ]
+    },
+    {
+     "id": "aqbleach",
+     "text": "Aqua-Hot: do not let bleach sit in its water lines. It can ruin the heater. Follow its own disinfecting instructions for the next step",
+     "when": [
+      "aquahot"
+     ]
+    },
+    {
+     "id": "sanitize",
+     "text": "Sanitize the fresh tank and lines, then flush",
+     "link": [
+      "guides/de-winterize-rv",
+      "Bleach amounts"
+     ],
+     "aff": "bleach, sanitizer"
+    },
+    {
+     "id": "filter",
+     "text": "Fit a new water filter cartridge",
+     "link": [
+      "tools/rv-water-filter",
+      "Which filter fits"
+     ],
+     "aff": "filter cartridge"
+    },
+    {
+     "id": "heater",
+     "text": "Take the heater out of bypass and fill it until a hot tap runs a steady stream",
+     "link": [
+      "guides/rv-water-heater-bypass-valve",
+      "Bypass help"
+     ],
+     "when": [
+      "tankheater"
+     ]
+    },
+    {
+     "id": "leaks",
+     "text": "Close every tap, let the pump stop, then listen for it cycling",
+     "link": [
+      "guides/rv-water-pump-wont-prime",
+      "Pump help"
+     ]
+    },
+    {
+     "id": "hydfluid",
+     "text": "Check the heating fluid level the way the heater maker says. Never open a hot tank",
+     "when": [
+      "aquahot",
+      "alde"
+     ]
+    },
+    {
+     "id": "tanks",
+     "text": "Dump the gray and black tanks, close the valves and put water in the drain traps",
+     "link": [
+      "guides/rv-black-tank-routine",
+      "Tank routine"
+     ],
+     "aff": "holding tank treatment",
+     "when": [
+      "road"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alarms and propane",
+   "steps": [
     {
      "id": "alarms",
      "text": "Test the LP, CO and smoke alarms and check their replacement dates",
@@ -356,8 +483,38 @@
      "aff": "fire extinguisher"
     },
     {
+     "id": "cyl",
+     "text": "Check cylinders for rust, dents or leaks. Portable cylinders need requalifying 12 years after manufacture, then every 5 to 12 years depending on the stamp",
+     "when": [
+      "propane+towable",
+      "propane+tc",
+      "propane+pm"
+     ]
+    },
+    {
+     "id": "tankrust",
+     "text": "Check the propane tank for rust, dents or leaks",
+     "when": [
+      "propane+motorhome"
+     ]
+    },
+    {
      "id": "hoses",
-     "text": "Check propane hoses and fittings for wear and cracks"
+     "text": "Check propane hoses and fittings for wear and cracks",
+     "when": [
+      "propane"
+     ]
+    },
+    {
+     "id": "leak",
+     "text": "With appliances off, open the valve slowly and soap test. Bubbles: close it and light nothing",
+     "link": [
+      "guides/rv-propane-leak-test",
+      "How to leak test"
+     ],
+     "when": [
+      "propane"
+     ]
     }
    ]
   },
@@ -366,7 +523,10 @@
    "steps": [
     {
      "id": "stove",
-     "text": "Light a stove burner first to confirm gas is reaching the RV"
+     "text": "Light a stove burner first to confirm gas is reaching the RV",
+     "when": [
+      "propane"
+     ]
     },
     {
      "id": "furnace",
@@ -399,11 +559,14 @@
       "guides/rv-air-conditioner-not-cooling",
       "Not cooling"
      ],
-     "aff": "AC filter, roof AC cover"
+     "aff": "AC filter, roof AC cover",
+     "when": [
+      "ac"
+     ]
     },
     {
      "id": "gen",
-     "text": "Check generator oil and exhaust, then run it under load",
+     "text": "Check generator oil and exhaust, then run it under load, outdoors only",
      "link": [
       "guides/rv-generator-not-charging",
       "Generator help"
@@ -412,13 +575,6 @@
       "generator"
      ],
      "aff": "generator oil, filters"
-    },
-    {
-     "id": "fuse",
-     "text": "Refit any solar fuse you pulled for storage",
-     "when": [
-      "solar"
-     ]
     },
     {
      "id": "fuel",
@@ -440,6 +596,25 @@
       "Roof inspection"
      ],
      "aff": "roof sealant"
+    },
+    {
+     "id": "windows",
+     "text": "Check windows and the entry door",
+     "link": [
+      "guides/rv-window-leaking",
+      "Window leaks"
+     ]
+    },
+    {
+     "id": "jacks",
+     "text": "Run the entry steps and leveling jacks once",
+     "link": [
+      "guides/rv-leveling-jacks-not-working",
+      "Jack help"
+     ],
+     "when": [
+      "jacks"
+     ]
     },
     {
      "id": "slides",
@@ -466,32 +641,22 @@
      "aff": "awning cleaner"
     },
     {
-     "id": "windows",
-     "text": "Check windows and the entry door",
+     "id": "frame",
+     "text": "With the wheels chocked, look underneath for rust, cracked welds and loose wires. Never crawl under an RV held up by jacks",
+     "when": [
+      "road"
+     ],
      "link": [
-      "guides/rv-window-leaking",
-      "Window leaks"
+      "guides/rv-frame-cracks",
+      "Frame cracks"
      ]
     },
     {
-     "id": "jacks",
-     "text": "Run the entry steps and leveling jacks once",
-     "link": [
-      "guides/rv-leveling-jacks-not-working",
-      "Jack help"
-     ],
+     "id": "fish",
+     "text": "Check every winch, cable and clamp, or the pump, hoses and fluid, before you raise or lower the frame",
      "when": [
-      "jacks"
+      "fishhouse"
      ]
-    },
-    {
-     "id": "popup",
-     "text": "Raise the roof, check canvas for mildew and tears, and lubricate lifts and bunk slides as your manual says",
-     "when": [
-      "canvas",
-      "popup"
-     ],
-     "aff": "canvas cleaner, lift lubricant"
     },
     {
      "id": "under",
@@ -549,17 +714,6 @@
      ]
     },
     {
-     "id": "brakes",
-     "text": "Electric trailer brakes: unplug the trailer cord from the tow vehicle, pull the breakaway pin and check the brakes hold against a gentle pull. Refit the pin, plug back in, then test the brakes at walking pace",
-     "link": [
-      "guides/trailer-brakes-required",
-      "Brake rules"
-     ],
-     "when": [
-      "towable"
-     ]
-    },
-    {
      "id": "engine",
      "text": "Check oil, coolant, brake fluid, belts, hoses and wipers, and test the brakes before driving",
      "link": [
@@ -578,15 +732,40 @@
       "Towing setup"
      ],
      "when": [
-      "towable"
+      "bumper"
+     ]
+    },
+    {
+     "id": "lightsfw",
+     "text": "Check the hitch and every light with a helper",
+     "when": [
+      "fifth"
      ]
     },
     {
      "id": "mlights",
-     "text": "Check every light, plus the hitch if you tow a car",
+     "text": "Check every light",
      "when": [
       "motorhome",
       "tc"
+     ]
+    },
+    {
+     "id": "carlights",
+     "text": "Check the tow hitch and the towed car's lights",
+     "when": [
+      "towcar"
+     ]
+    },
+    {
+     "id": "brakes",
+     "text": "Electric trailer brakes: unplug the trailer cord from the tow vehicle, pull the breakaway pin and check the brakes hold against a gentle pull. Refit the pin, plug back in, then test the brakes at walking pace",
+     "link": [
+      "guides/trailer-brakes-required",
+      "Brake rules"
+     ],
+     "when": [
+      "towable"
      ]
     }
    ]

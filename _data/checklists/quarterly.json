@@ -18,23 +18,23 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
-     "towable road"
+     "Travel trailer, hybrid or teardrop",
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
-     "Pop-up or folding",
-     "popup towable road"
+     "Pop-up, A-frame or folding",
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -43,18 +43,18 @@
     ],
     [
      "b",
-     "Camper van",
-     "motorhome road"
+     "Camper van (Class B)",
+     "motorhome wheels road"
     ],
     [
      "c",
-     "Class C",
-     "motorhome road"
+     "Class C, B+ or Super C",
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
@@ -62,20 +62,73 @@
      "pm"
     ]
    ]
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
+  },
+  {
+   "key": "place",
+   "label": "Where is the RV?",
+   "choices": [
+    [
+     "mild",
+     "Mild, dry or damp"
+    ],
+    [
+     "coast",
+     "On the coast",
+     "damp salt"
+    ],
+    [
+     "winterroad",
+     "Salted winter roads",
+     "salt",
+     "!pm"
+    ],
+    [
+     "desert",
+     "Desert or dusty",
+     "dust"
+    ]
+   ]
   }
  ],
  "extras": [
   [
-   "locks",
-   "Keyed entry and baggage locks"
-  ],
-  [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a pm"
   ],
   [
    "canvas",
-   "Pop-up lift or bunks"
+   "Pop-up roof or tent ends",
+   "tc b tt"
+  ],
+  [
+   "aquahot",
+   "Aqua-Hot heating",
+   "fw b c a"
   ]
  ],
  "gear": [
@@ -102,9 +155,7 @@
   {
    "item": "Silicone spray",
    "note": "For locks.",
-   "when": [
-    "locks"
-   ]
+   "when": []
   }
  ],
  "groups": [
@@ -132,6 +183,21 @@
     {
      "id": "vents",
      "text": "Check roof, fridge and tank vents for cracks and blockages (every six months)"
+    },
+    {
+     "id": "wax",
+     "text": "Wax the outside in spring and fall, if your maker allows it",
+     "when": [
+      "salt"
+     ],
+     "aff": "RV wax"
+    },
+    {
+     "id": "acdust",
+     "text": "Clean dust from the AC filter and the outside fridge and furnace vents",
+     "when": [
+      "dust"
+     ]
     }
    ]
   },
@@ -139,8 +205,15 @@
    "name": "Water",
    "steps": [
     {
+     "id": "aqbleach",
+     "text": "Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions",
+     "when": [
+      "aquahot"
+     ]
+    },
+    {
      "id": "sanitize",
-     "text": "Remove the water filter, then sanitize and flush the fresh water system (every three months of use)",
+     "text": "Remove the water filter, then sanitize and flush the fresh water system (every three months of use).",
      "link": [
       "guides/de-winterize-rv",
       "How to sanitize"
@@ -162,8 +235,27 @@
    "name": "Running gear",
    "steps": [
     {
+     "id": "rust",
+     "text": "With the wheels chocked, look for rust on the frame, steps and fittings. Never get under an RV held up by jacks",
+     "when": [
+      "salt"
+     ],
+     "link": [
+      "guides/rv-frame-cracks",
+      "Frame cracks"
+     ],
+     "aff": "rust treatment"
+    },
+    {
+     "id": "rusthitch",
+     "text": "Look for rust on the hitch",
+     "when": [
+      "salt+towable"
+     ]
+    },
+    {
      "id": "brakes",
-     "text": "Have a technician test and adjust the trailer brakes (every 3 months or 3,000 miles)",
+     "text": "If it has trailer brakes, have a technician test and adjust them (every 3 months or 3,000 miles)",
      "link": [
       "directory/",
       "Find a technician"
@@ -174,9 +266,11 @@
     },
     {
      "id": "flex",
-     "text": "Grease the axle equalizer every 3,500 miles, if it has a fitting",
+     "text": "Tandem axles: grease the axle equalizer every 3,500 miles, if it has a fitting",
      "when": [
-      "towable"
+      "tt",
+      "fw",
+      "th+towable"
      ],
      "aff": "grease gun"
     },
@@ -199,9 +293,6 @@
     {
      "id": "locks",
      "text": "Spray the entry and baggage locks lightly with silicone (every six months)",
-     "when": [
-      "locks"
-     ],
      "aff": "silicone spray"
     },
     {

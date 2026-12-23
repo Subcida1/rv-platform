@@ -20,14 +20,15 @@ def body(d):
          '<div class="sec prose">\n <div class="wrap narrow" id="cl">',
          '<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>\n<b>%s</b> %s</div>' % tuple(map(E, d["warn"]))]
     for q in d["options"]:
-        o.append('<fieldset><legend>%s</legend>' % E(q["label"]))
+        o.append('<fieldset%s><legend>%s</legend>' % (when(q), E(q["label"])))
         for i, (v, label, *tags) in enumerate(q["choices"]):
-            o.append('<label><input type="radio" name="%s" value="%s"%s%s> %s</label>' % (q["key"], v, ' data-tags="%s"' % tags[0] if tags else "", "" if i else " checked", E(label)))
+            attrs = (' data-tags="%s"' % tags[0] if tags and tags[0] else "") + ("" if i else " checked")
+            o.append('<label%s><input type="radio" name="%s" value="%s"%s> %s</label>' % (when({"when": tags[1:]}), q["key"], v, attrs, E(label)))
         if q.get("note"):
             o.append('<p>%s</p>' % E(q["note"]))
         o.append('</fieldset>')
     o.append('<fieldset><legend>Does your RV have any of these?</legend>')
-    o += ['<label><input type="checkbox" name="has-%s" value="%s"> %s</label>' % (v, v, E(l)) for v, l in d["extras"]]
+    o += ['<label%s><input type="checkbox" name="has-%s" value="%s"%s> %s</label>' % (when({"when": w[0].split() if w else None}), v, v, " checked" if w[1:] else "", E(l)) for v, l, *w in d["extras"]]
     o.append('</fieldset>\n<p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>')
     for g in d["groups"]:
         o.append('<section><h2>%s</h2>' % E(g["name"]))
@@ -37,7 +38,8 @@ def body(d):
         o.append('</section>')
     o.append('<p><button type="button" class="btn btn-ghost" id="cl-reset">Clear all ticks</button></p>\n<h2>What you need</h2>\n<ul>')
     o += ['<li%s><b>%s.</b> %s</li>' % (when(g), E(g["item"]), E(g["note"])) for g in d["gear"]]
-    o.append('</ul>\n<p>%s</p>\n </div>\n </div>' % d["after"])
+    road = ' <span data-when="road">%s</span>' % d["after_road"] if d.get("after_road") else ""
+    o.append('</ul>\n<p>%s%s</p>\n </div>\n </div>' % (d["after"], road))
     return "\n".join(o)
 
 STYLE = """<style>
@@ -55,8 +57,20 @@ try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
 all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
 function draw(){
- var on={};all('fieldset input:checked').forEach(function(i){[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- all('[data-when]').forEach(function(el){el.hidden=!el.dataset.when.split(' ').some(function(w){return on[w]})});
+ var on={};
+ // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
+ function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
+ // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
+ all('fieldset').forEach(function(f){
+  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
+  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
+  var radio=ins[0].type==='radio';
+  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
+  f.hidden=!shown||!open.length||(radio&&open.length<2);
+  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
+ });
+ all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
+ all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';
@@ -68,10 +82,35 @@ document.getElementById('cl-reset').addEventListener('click',function(){all('[da
 draw();
 })();</script>"""
 
+HUB = [("Travel days", [("leaving", "Leaving camp", "Secure, unhook, hitch and check"), ("arriving", "Arriving at camp", "Level, chock and hook up"), ("boondocking", "Boondocking", "Water, power and waste with no hookups")]),
+       ("By season", [("spring", "Spring", "Wake it up after storage"), ("summer", "Summer", "Heat, power, tires and pets"), ("winterize", "Winterize", "Drain and protect before a freeze"), ("cold-living", "Living in the cold", "Stay warm and unfrozen while you use it")]),
+       ("Upkeep", [("monthly", "Monthly", "Alarms, battery, outlets"), ("quarterly", "Every three months", "Seals, locks and moving parts"), ("yearly", "Yearly", "Roof, propane, tires and bearings"), ("storage", "Storage", "Put it away and bring it back")]),
+       ("Buying", [("inspection", "Used RV inspection", "Check it before you pay"), ("delivery", "New RV walkthrough", "Make the dealer show everything")]),
+       ("When things go wrong", [("roadside", "Roadside", "Kit, flat tires and breakdowns"), ("emergency", "Get out fast", "Storm, flood and wildfire")])]
+
+HUB_SCRIPT = """<script>(function(){
+var m=new Date().getMonth(),n=m>=2&&m<=4?['spring','Right now: spring','Wake up your RV','Check it over before the first trip.']:m>=5&&m<=7?['summer','Right now: summer','Beat the heat','Cooling, power, tires and pets.']:null;
+var a=document.getElementById('clx-now');
+if(n&&a){a.href='/checklists/'+n[0];a.querySelector('small').textContent=n[1];a.querySelector('b').textContent=n[2];a.querySelector('span').textContent=n[3];}
+Array.prototype.forEach.call(document.querySelectorAll('.clx-row'),function(r){try{var s=JSON.parse(localStorage.getItem('orv-checklist-'+r.dataset.k))||{},c=Object.keys(s).filter(function(k){return k.indexOf(':')<0&&s[k]}).length;if(c)r.querySelector('.clx-done').textContent=c+' ticked'}catch(e){}})
+})();</script>"""
+
+def hub_body():
+    o = ['<div class="wrap page-intro w-820">\n <h1>RV checklists</h1>\n <p class="lede">Pick a job. Tick as you go, and your ticks stay on this device.</p>\n </div>',
+         '<div class="sec">\n <div class="wrap clx">',
+         '<a class="clx-now" id="clx-now" href="/checklists/winterize"><small>Before a freeze</small><b>Winterize your RV</b><span>Protect the water system before the next freeze.</span></a>']
+    for name, rows in HUB:
+        o.append('<h2>%s</h2>\n<div class="clx-list">' % name)
+        o += ['<a class="clx-row" href="/checklists/%s" data-k="%s"><span><b>%s</b><small>%s</small></span><i class="clx-done"></i><span class="clx-go" aria-hidden="true">›</span></a>' % (i, i, n, t) for i, n, t in rows]
+        o.append('</div>')
+    o.append('</div>\n </div>')
+    return "\n".join(o)
+
 def main():
     tpl = (ROOT / "guides/winterize-plumbing.html").read_text(encoding="utf-8")
-    for f in sorted((ROOT / "_data/checklists").glob("*.json")):
-        d = json.loads(f.read_text(encoding="utf-8"))
+    lists = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((ROOT / "_data/checklists").glob("*.json"))]
+    hub = {"id": "", "title": "RV checklists", "desc": "Free tick-off RV checklists for travel days, every season, upkeep, storage, buying, roadside trouble and emergencies, each one matched to your own RV."}
+    for d in lists + [hub]:
         url = "https://originrv.com/checklists/" + d["id"]
         head, rest = tpl.split("</head>", 1)
         head = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', "", head, flags=re.S)
@@ -82,8 +121,8 @@ def main():
         head = head.replace('content="article"', 'content="website"')
         top = rest.split('<main id="main">', 1)[0]
         tail = rest.split("</main>", 1)[1]
-        page = head + STYLE + "\n</head>" + top + '<main id="main">\n' + body(d) + "\n</main>" + tail.replace("</body>", SCRIPT % d["id"] + "\n</body>")
-        out = ROOT / "checklists" / (d["id"] + ".html")
+        page = head + (STYLE if d["id"] else "") + "\n</head>" + top + '<main id="main">\n' + (body(d) if d["id"] else hub_body()) + "\n</main>" + tail.replace("</body>", (SCRIPT % d["id"] if d["id"] else HUB_SCRIPT) + "\n</body>")
+        out = ROOT / "checklists" / ((d["id"] or "index") + ".html")
         out.write_text(page, encoding="utf-8")
         print("wrote", out.relative_to(ROOT))
 

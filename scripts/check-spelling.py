@@ -65,7 +65,8 @@ JS_SCOPE = "assets/js/*.js"
 # alternative -- an allowlist of a few hundred proper nouns -- is work that only ever grows.
 # The check exists to catch OUR prose drifting British, and there is no prose in a place table.
 JS_EXCLUDE = ("assets/js/coords-", "assets/js/listings/", "assets/js/manuals/",
-              "assets/js/places.js")
+              "assets/js/places.js",
+              "assets/js/solarplaces.js")   # Census place names, "Sauk Centre"
 
 # British spelling -> American. Matched on whole words, case-insensitively.
 SPELLINGS = {

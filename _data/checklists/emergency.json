@@ -1,0 +1,469 @@
+{
+ "id": "emergency",
+ "title": "RV emergency evacuation checklist",
+ "desc": "Tick-off RV evacuation checklist for wildfire, flood, hurricane and tornado: get ready early, know when to leave the RV behind and return safely.",
+ "back": [
+  "guides/rv-hail-and-storm-safety",
+  "Storm safety guide"
+ ],
+ "warn": [
+  "If you are told to leave, go now. An RV can be replaced.",
+  "For wildfire, the US Fire Administration says not to drive out with trailers or large vehicles like RVs. Never ride out a hurricane or tornado in an RV."
+ ],
+ "after": "Local officials always come first, ahead of this list. Storm and hail damage: read the <a href=\"guides/rv-hail-and-storm-safety\">storm safety guide</a>. Need repairs after? <a href=\"/directory/\">Find an RV technician</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "tt",
+     "Travel trailer, hybrid or teardrop",
+     "bumper towable wheels road"
+    ],
+    [
+     "fw",
+     "Fifth wheel",
+     "fifth towable wheels road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "wheels road"
+    ],
+    [
+     "popup",
+     "Pop-up, A-frame or folding",
+     "popup bumper towable wheels road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van (Class B)",
+     "motorhome wheels road"
+    ],
+    [
+     "c",
+     "Class C, B+ or Super C",
+     "motorhome bigmotor wheels road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome bigmotor wheels road"
+    ],
+    [
+     "pm",
+     "Park model",
+     "pm"
+    ]
+   ]
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
+  },
+  {
+   "key": "hazard",
+   "label": "What are you facing?",
+   "choices": [
+    [
+     "any",
+     "Getting ready, show everything",
+     "wildfire flood wind"
+    ],
+    [
+     "fire",
+     "Wildfire",
+     "wildfire"
+    ],
+    [
+     "water",
+     "Flood or hurricane",
+     "flood wind"
+    ],
+    [
+     "storm",
+     "Tornado or thunderstorm",
+     "wind"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "pets",
+   "Pets on board"
+  ],
+  [
+   "slides",
+   "Slide-outs",
+   "tt fw th popup tc c a"
+  ],
+  [
+   "awning",
+   "Awning"
+  ],
+  [
+   "propane",
+   "Propane"
+  ],
+  [
+   "towcar",
+   "A car you tow behind",
+   "motorhome tc"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Go bag",
+   "note": "Medicine, water, snacks, papers, chargers, cash, clothes and shoes.",
+   "when": []
+  },
+  {
+   "item": "Weather radio",
+   "note": "For places with no cell signal.",
+   "when": []
+  },
+  {
+   "item": "Phone power bank",
+   "note": "Keep it charged.",
+   "when": []
+  },
+  {
+   "item": "Pet carrier, leash and food",
+   "note": "Keep them by the door.",
+   "when": [
+    "pets"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Get ready now",
+   "steps": [
+    {
+     "id": "alerts",
+     "text": "Turn on emergency alerts on your phone, and sign up for local ones each time you move",
+     "aff": "weather radio"
+    },
+    {
+     "id": "address",
+     "text": "Write down your site number, the park address and the county name used in warnings"
+    },
+    {
+     "id": "routes",
+     "text": "Learn two ways out, and where you, and any pets, would sleep"
+    },
+    {
+     "id": "shelter",
+     "text": "Find the nearest sturdy building or storm shelter. Ask if it is open at night",
+     "when": [
+      "wind"
+     ],
+     "link": [
+      "guides/rv-hail-and-storm-safety",
+      "Storm safety"
+     ]
+    },
+    {
+     "id": "gobag",
+     "text": "Pack a go bag: medicine, papers, chargers, water and clothes",
+     "aff": "go bag, first aid kit"
+    },
+    {
+     "id": "petbag",
+     "text": "Pack pet food, a carrier, leash and records",
+     "when": [
+      "pets"
+     ]
+    },
+    {
+     "id": "fuel",
+     "text": "Keep the vehicle you would leave in at least half full of fuel, and parked facing out"
+    },
+    {
+     "id": "mhplan",
+     "text": "If the motorhome is your only vehicle, arrange a ride now, or plan to leave long before an order comes",
+     "when": [
+      "motorhome"
+     ]
+    },
+    {
+     "id": "ground",
+     "text": "Camp on high ground, away from rivers, washes and shore",
+     "when": [
+      "flood"
+     ]
+    },
+    {
+     "id": "contact",
+     "text": "Choose someone outside the area to check in with"
+    }
+   ]
+  },
+  {
+   "name": "When to go",
+   "steps": [
+    {
+     "id": "early",
+     "text": "Worried? Leave early. Do not wait for an order"
+    },
+    {
+     "id": "order",
+     "text": "Told to leave? Go right away. Skip the rest of the RV jobs"
+    },
+    {
+     "id": "leaverv",
+     "text": "Wildfire: leave the trailer behind and go in your tow vehicle. A stalled RV can block the road for everyone",
+     "when": [
+      "wildfire+towable"
+     ]
+    },
+    {
+     "id": "leavemh",
+     "text": "Wildfire: leave a large motorhome behind and go in a car or truck. A stalled RV can block the road for everyone",
+     "when": [
+      "wildfire+motorhome"
+     ]
+    },
+    {
+     "id": "leavetc",
+     "text": "Wildfire: leave a large RV behind and go in a car or truck. A stalled RV can block the road for everyone",
+     "when": [
+      "wildfire+tc"
+     ]
+    },
+    {
+     "id": "leavepm",
+     "text": "Wildfire: leave the park model and go in a car or truck",
+     "when": [
+      "wildfire+pm"
+     ]
+    },
+    {
+     "id": "earlyrv",
+     "text": "Flood or hurricane: move the RV only if you are days ahead, the roads are open and officials say it is fine. Otherwise leave it",
+     "when": [
+      "flood+road"
+     ]
+    },
+    {
+     "id": "tornado",
+     "text": "Tornado watch with storms coming: go to a sturdy building now. Do not wait for the warning",
+     "when": [
+      "wind"
+     ]
+    },
+    {
+     "id": "thunder",
+     "text": "Thunder: go into a solid building or a hard-topped metal car or truck. Stay until 30 minutes after the last thunder",
+     "when": [
+      "wind"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Only if there is time",
+   "steps": [
+    {
+     "id": "people",
+     "text": "People, pets, medicine and the go bag go in the vehicle first. If you hear thunder, skip the outside jobs and get to shelter"
+    },
+    {
+     "id": "awning",
+     "text": "Bring in the awning, and lock it",
+     "when": [
+      "awning"
+     ]
+    },
+    {
+     "id": "loose",
+     "text": "Put away chairs, grills and anything that can blow or burn"
+    },
+    {
+     "id": "slides",
+     "text": "Bring the slides in, if it is safe",
+     "when": [
+      "slides"
+     ]
+    },
+    {
+     "id": "closed",
+     "text": "Close every window, vent and door"
+    },
+    {
+     "id": "tanks",
+     "text": "Empty the waste tanks if you have hours to spare",
+     "when": [
+      "flood+road"
+     ]
+    },
+    {
+     "id": "propane",
+     "text": "Turn off appliances and close the propane valve at the tank",
+     "when": [
+      "propane"
+     ]
+    },
+    {
+     "id": "unplug",
+     "text": "Turn off the pedestal breaker and unplug, only if you and the ground are dry and there is no thunder"
+    },
+    {
+     "id": "photos",
+     "text": "Take quick photos of the RV, inside and out"
+    }
+   ]
+  },
+  {
+   "name": "On the way out",
+   "steps": [
+    {
+     "id": "towcar",
+     "text": "Take the car, not the motorhome",
+     "when": [
+      "towcar+motorhome"
+     ]
+    },
+    {
+     "id": "towcartc",
+     "text": "Take the car, not the truck camper",
+     "when": [
+      "towcar+tc"
+     ]
+    },
+    {
+     "id": "smoke",
+     "text": "Keep the windows up with the air conditioning on recirculate",
+     "when": [
+      "wildfire"
+     ]
+    },
+    {
+     "id": "flooded",
+     "text": "Never drive through flood water or around a barricade",
+     "when": [
+      "flood"
+     ]
+    },
+    {
+     "id": "lines",
+     "text": "Stay well away from downed power lines"
+    },
+    {
+     "id": "caught",
+     "text": "Caught by a tornado: get to the closest sturdy building. A vehicle is not safe. No building: get down in a low spot, such as a ditch, and cover your head. Never shelter under a bridge",
+     "when": [
+      "wind"
+     ]
+    },
+    {
+     "id": "checkin",
+     "text": "Tell your contact when you are safe"
+    }
+   ]
+  },
+  {
+   "name": "Coming back",
+   "steps": [
+    {
+     "id": "allclear",
+     "text": "Wait until officials say it is safe to return"
+    },
+    {
+     "id": "gas",
+     "text": "Smell propane, or see a damaged tank? Stay out and call the fire department"
+    },
+    {
+     "id": "wet",
+     "text": "Do not touch wet electrical gear or stand in water near it. Do not plug in an RV that has been in flood water",
+     "when": [
+      "flood"
+     ]
+    },
+    {
+     "id": "damage",
+     "text": "Photograph the damage before you move or fix anything",
+     "link": [
+      "guides/rv-hail-and-storm-safety",
+      "After a storm"
+     ]
+    },
+    {
+     "id": "roof",
+     "text": "Look over the roof, windows and walls from the ground or a ladder, and cover any holes",
+     "link": [
+      "guides/rv-roof-inspection",
+      "Roof inspection"
+     ],
+     "aff": "roof tarp, repair tape"
+    },
+    {
+     "id": "ash",
+     "text": "After a fire, look for heat damage to tires, hoses, wires and propane lines before you use anything",
+     "when": [
+      "wildfire+road"
+     ]
+    },
+    {
+     "id": "ashpm",
+     "text": "After a fire, look for heat damage to hoses, wires and propane lines before you use anything",
+     "when": [
+      "wildfire+pm"
+     ]
+    },
+    {
+     "id": "dry",
+     "text": "Dry it out within 24 to 48 hours if you can, before mold grows",
+     "when": [
+      "flood"
+     ]
+    },
+    {
+     "id": "pro",
+     "text": "If it was hit, burned or flooded, have the brakes, wiring and propane checked before you use or move it",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "propm",
+     "text": "If it was hit, burned or flooded, have the wiring and propane checked before you use it",
+     "when": [
+      "pm"
+     ]
+    },
+    {
+     "id": "genafter",
+     "text": "Power out? Never run a generator, grill or camp stove inside, or near a window or door"
+    }
+   ]
+  }
+ ]
+}

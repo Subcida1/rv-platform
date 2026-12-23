@@ -18,23 +18,23 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
-     "towable road"
+     "Travel trailer, hybrid or teardrop",
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
-     "Pop-up or folding",
-     "popup towable road"
+     "Pop-up, A-frame or folding",
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -43,23 +43,47 @@
     ],
     [
      "b",
-     "Camper van",
-     "motorhome road"
+     "Camper van (Class B)",
+     "motorhome wheels road"
     ],
     [
      "c",
-     "Class C",
-     "motorhome road"
+     "Class C, B+ or Super C",
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
      "Park model",
      "pm"
+    ]
+   ]
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
     ]
    ]
   },
@@ -73,11 +97,13 @@
     ],
     [
      "tankless",
-     "Tankless"
+     "Tankless or Truma"
     ],
     [
      "noheater",
-     "None or hydronic"
+     "None or hydronic",
+     "",
+     "tt fw popup tc b c a"
     ]
    ]
   }
@@ -93,11 +119,39 @@
   ],
   [
    "canvas",
-   "Pop-up lift"
+   "Pop-up roof",
+   "tc b"
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
+  ],
+  [
+   "aquahot",
+   "Aqua-Hot heating",
+   "fw b c a"
+  ],
+  [
+   "alde",
+   "Alde heating",
+   "tt tc b c fw"
+  ],
+  [
+   "airbrake",
+   "Air brakes",
+   "bigmotor"
+  ],
+  [
+   "fishhouse",
+   "Fish house or drop-down frame",
+   "tt fw th+towable"
+  ],
+  [
+   "propane",
+   "Propane",
+   "",
+   "on"
   ]
  ],
  "gear": [
@@ -147,24 +201,6 @@
    "name": "Propane and alarms",
    "steps": [
     {
-     "id": "propane",
-     "text": "Have a pro leak test the propane system (yearly or every 5,000 miles)",
-     "link": [
-      "guides/rv-propane-leak-test",
-      "Leak testing"
-     ]
-    },
-    {
-     "id": "cyl",
-     "text": "Check cylinder dates. Requalify or replace expired ones (due every 5 to 12 years)",
-     "when": [
-      "towable",
-      "tc",
-      "b",
-      "pm"
-     ]
-    },
-    {
      "id": "alarms",
      "text": "Vacuum the alarm covers and replace any alarm past its date",
      "aff": "LP and CO alarm, smoke alarm"
@@ -173,6 +209,27 @@
      "id": "smoke",
      "text": "Replace any smoke alarm that is 10 years old",
      "aff": "smoke alarm"
+    },
+    {
+     "id": "cyl",
+     "text": "Check cylinder dates. Requalify or replace expired ones (due every 5 to 12 years)",
+     "when": [
+      "propane+towable",
+      "propane+tc",
+      "propane+b",
+      "propane+pm"
+     ]
+    },
+    {
+     "id": "propane",
+     "text": "Have a pro leak test the propane system (yearly or every 5,000 miles)",
+     "link": [
+      "guides/rv-propane-leak-test",
+      "Leak testing"
+     ],
+     "when": [
+      "propane"
+     ]
     }
    ]
   },
@@ -212,7 +269,7 @@
     },
     {
      "id": "tankless",
-     "text": "Descale and service the tankless heater as its maker says",
+     "text": "Descale and service the tankless heater as its maker says. Truma Combi: descale the tank with citric acid once or twice a year",
      "link": [
       "manuals/water-and-plumbing",
       "Heater manuals"
@@ -221,6 +278,20 @@
       "tankless"
      ],
      "aff": "descaler"
+    },
+    {
+     "id": "aqservice",
+     "text": "Aqua-Hot with a diesel burner: have the yearly tune-up done, with a new nozzle and fuel filter",
+     "when": [
+      "aquahot"
+     ]
+    },
+    {
+     "id": "aldefluid",
+     "text": "Alde: have the glycol fluid changed every two years",
+     "when": [
+      "alde"
+     ]
     }
    ]
   },
@@ -264,7 +335,7 @@
     },
     {
      "id": "lift",
-     "text": "Service the lift system and check springs and cables",
+     "text": "Have the lift system serviced, including its springs and cables",
      "when": [
       "canvas",
       "popup"
@@ -275,6 +346,31 @@
      "text": "Check axle bolts, lug nuts and brake wear",
      "when": [
       "towable"
+     ]
+    },
+    {
+     "id": "frame",
+     "text": "Have the frame and welds checked for cracks and rust",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "guides/rv-frame-cracks",
+      "Frame cracks"
+     ]
+    },
+    {
+     "id": "airbrake",
+     "text": "Have a heavy truck shop service the air brakes and air dryer",
+     "when": [
+      "airbrake"
+     ]
+    },
+    {
+     "id": "fish",
+     "text": "Check every winch, cable, clamp and pivot, or the pump, cylinders and hoses. Replace worn parts before you lift the frame",
+     "when": [
+      "fishhouse"
      ]
     },
     {
