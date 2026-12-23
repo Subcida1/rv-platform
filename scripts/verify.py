@@ -612,22 +612,6 @@ for text in claim_blocks(tail):
         bad.append("index.html says %r with no guide grid under it to check against"
                    % m.group(0).strip())
 
-# 5. the nav dropdown states a brand count and a year range in site.js, the one
-#    count that cannot take a marker because it is built in JS from the config
-#    object. Check that literal against the manifest instead.
-nav = (ROOT / "assets" / "js" / "site.js").read_text(encoding="utf-8")
-# The label reads "44 RV brands" since 2026-10-15; it said "44 makers" before that, which
-# measured the same set but read as though it were the 94 equipment makers on the hub.
-nav_m = re.search(r'Owner manuals by brand<span class="sm">(\d+) (?:RV )?brands, (\d+) to (\d+)</span>', nav)
-brand_rows = json.loads((ROOT / "_data" / "manuals.json").read_text(encoding="utf-8"))["brands"]
-brand_years = [int(y) for r in brand_rows
-               for y in re.findall(r"\b(19\d\d|20\d\d)\b", str(r.get("years", "")))]
-nav_truth = (len(brand_rows), min(brand_years), max(brand_years))
-if not nav_m:
-    bad.append("site.js: could not find the brand dropdown line to check")
-elif tuple(int(g) for g in nav_m.groups()) != nav_truth:
-    bad.append("site.js says '%d makers, %d to %d', the manifest holds '%d makers, %d to %d'"
-               % (tuple(int(g) for g in nav_m.groups()) + nav_truth))
 if bad:
     for b in bad[:14]:
         print("  " + b)

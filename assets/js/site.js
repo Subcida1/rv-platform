@@ -203,7 +203,7 @@
  // the target belongs at its head. A span rather than an anchor because it is a target and not a
  // link, and a bare <a> with no href is a lint complaint on 125 pages.
  return '<span id="top"></span><div class="util" role="navigation" aria-label="Utility"><div class="wrap">' +
- '<div class="util-l"><span class="dot"></span><a href="' + R(rt.directory) + '">Find RV service</a><a href="' + R(rt.guides) + '">Winter guides</a><a href="' + R(rt.manuals) + '">Manuals</a></div>' +
+ '<div class="util-l"></div>' +
  /* THE DAY/NIGHT SWITCH SITS IN THE UTILITY BAR (T, 2026-11-26). It began in the
    nav actions, replacing the "RV tools" button, which cost the site its most
    prominent call to action. The switch is a site-wide control, not a product
@@ -219,8 +219,7 @@
  '<nav class="main" aria-label="Main"><div class="wrap">' +
  logoHTML() +
  '<div class="nav-links">' +
- '<a class="nav-link" href="' + R(rt.home) + '">Home</a>' +
- '<div class="nav-group"><a class="nav-link" href="' + R(rt.tools) + '">Tools</a>' +
+  '<div class="nav-group"><a class="nav-link" href="' + R(rt.tools) + '">Tools</a>' +
  /* THE TOOLS MENU CARRIES ALL FIFTEEN (2026-11-02). On 2026-10-14 this menu listed 2 of 14
     tools and was widened to the six the demand measurement put first, with the finders named
     as a group behind "All 15 tools". That was better, and it still left eight tools with no
@@ -251,88 +250,26 @@
  dropLink(rt.toolBrakeLaws, 'State Brake Laws', 'Where trailer brakes are required') +
  '</div>' +
  '<a class="drop-all" href="' + R(rt.tools) + '">All 17 tools<span class="sm">Every calculator and finder, with what each one answers</span></a></div></div>' +
- '<div class="nav-group"><a class="nav-link" href="' + R(rt.guides) + '">Guides</a>' +
- /* THE GUIDES MENU IS THE TOPICAL MAP, NOT THE SEASON (2026-11-02). It carried the four
-    winter guides and nothing else, so 56 guides had no route from the header and the menu
-    told visitors and crawlers alike that this is a winter site. The six groups are the
-    guide hub's own <h2> sections, so every link lands on the list it names rather than on a
-    page the reader then has to scan. No counts in the labels: a number typed into the nav
-    is a number that goes stale the day a guide is added. */
- '<div class="drop drop-wide">' +
- '<div class="drop-col">' +
- dropLink(rt.guides + '#electrical-and-charging', 'Electrical and charging', '') +
- dropLink(rt.guides + '#heat-cool-and-appliances', 'Heating, cooling and appliances', '') +
- dropLink(rt.guides + '#water-and-plumbing', 'Water and plumbing', '') +
- '</div>' +
- '<div class="drop-col">' +
- dropLink(rt.guides + '#body-slides-and-jacks', 'Body, slides and jacks', '') +
- dropLink(rt.guides + '#tires-towing-and-weight', 'Tires, towing and weight', '') +
- dropLink(rt.guides + '#winter-storage', 'Winter storage', '') +
- '</div>' +
- /* MOVED TO THE BOTTOM AND DIVIDED (T, 2026-11-24). It was the first row, spanning both columns,
-    with the same styling as an ordinary entry, so the panel's most useful link read as a header
-    for the six sections below it. It is the panel's EXIT, and it now looks like one: same place,
-    same divider and same tint as the Tools panel, whose shape T named as the target. */
- '<a class="drop-all" href="' + R(rt.guides) + '">All guides<span class="sm">Every system, written from the symptom</span></a></div></div>' +
- '<div class="nav-group"><a class="nav-link" href="' + R('checklists/') + '">Checklists</a>' +
+ '<div class="nav-group"><a class="nav-link" href="' + R(rt.guides) + '">Resources</a>' +
+ /* ONE MENU FOR THE REFERENCE PAGES (T, 2026-12-23). Guides, Checklists, Manuals and Parts
+    were four top-level items and the bar read as clutter. There is no /resources page, so the
+    head goes to the guides hub. Each hub lists its own sections. */
  '<div class="drop">' +
- dropLink('checklists/leaving', 'Leaving camp', 'Secure, unhook, hitch and check') +
- dropLink('checklists/arriving', 'Arriving at camp', 'Level, chock and hook up') +
- dropLink('checklists/winterize', 'Winterize', 'Drain and protect before a freeze') +
- '<a class="drop-all" href="' + R('checklists/') + '">All checklists<span class="sm">Travel days, seasons and upkeep</span></a></div></div>' +
- '<div class="nav-group"><a class="nav-link" href="' + R(rt.parts) + '">Parts</a>' +
- /* THE PARTS MENU CARRIES PARTS. It used to list "Guides" and "Manuals", which both
-    have their own top-level menus two items to the right, so the menu spent its
-    space repeating the nav beside it. T, 2026-10-14: "also tidy them up per your
-    recommendation." It now names the systems a reader actually arrives looking for,
-    each linking the section on the hub. NO COUNT IN THE LABEL and no invented page:
-    the sections are anchors on one page, so the header says "sections" and the panel
-    names the nine the hub actually has. Three were missing until 2026-11-02 --
-    kitchen, chassis and propane -- so a reader with a dead furnace control board or a
-    propane leak had no header route to the parts for either. */
- '<div class="drop drop-wide">' +
- '<div class="drop-col">' +
- dropLink(rt.parts + '#towing-and-running-gear', 'Towing and running gear', 'Hitches, jacks, axles, brakes') +
- dropLink(rt.parts + '#power-and-electrical', 'Power and electrical', 'Shore power, batteries, solar, converters') +
- dropLink(rt.parts + '#water-and-plumbing', 'Water and plumbing', 'Tanks, pumps, filters, heaters') +
- dropLink(rt.parts + '#sanitation-and-tanks', 'Sanitation and tanks', 'Toilets, valves, tanks, sensors') +
- dropLink(rt.parts + '#heating-and-cooling', 'Heating and cooling', 'Furnaces, air conditioners, water heaters') +
- '</div>' +
- '<div class="drop-col">' +
- dropLink(rt.parts + '#exterior-and-body', 'Exterior and body', 'Roof, sealant, slides, windows') +
- dropLink(rt.parts + '#kitchen-and-appliances', 'Kitchen and appliances', 'Fridges, ranges, cooktops') +
- dropLink(rt.parts + '#chassis-and-drivetrain', 'Chassis and drivetrain', 'Motorhome engine, suspension, steering') +
- dropLink(rt.parts + '#propane', 'Propane system', 'Tanks, regulators, lines, detectors') +
- '</div>' +
- /* MOVED TO THE BOTTOM AND DIVIDED, same change as the Guides panel (T, 2026-11-24). This panel
-    was the worst of the four: "Every RV part" sat at the top as the first row with no divider at
-    all, so nothing marked where the list started and the exit was indistinguishable from an entry. */
- '<a class="drop-all" href="' + R(rt.parts) + '">Every RV part<span class="sm">By system, with what each one does</span></a></div></div>' +
- '<div class="nav-group"><a class="nav-link" href="' + R(rt.directory) + '">Directory</a>' +
- '<div class="drop"><a href="' + R(rt.directory) + '">Find RV service<span class="sm">Mobile techs and repair centers, all 50 states</span></a>' +
+ dropLink(rt.guides, 'Guides', 'Fix it from the symptom') +
+ dropLink('checklists/', 'Checklists', 'Travel days, seasons and upkeep') +
+ dropLink(rt.manuals, 'Manuals', 'Linked at the maker, plus recalls') +
+ dropLink(rt.parts, 'Parts', 'What each one does, by system') +
+ '</div></div>' +
+ '<div class="nav-group"><a class="nav-link" href="' + R(rt.directory) + '">Find Service</a>' +
+ '<div class="drop"><a href="' + R(rt.directory) + '">Mobile techs and repair shops<span class="sm">All 50 states</span></a>' +
  '<a href="' + R(rt.directory) + '#claim">Add your business<span class="sm">Free listing, you control it</span></a></div></div>' +
- '<div class="nav-group"><a class="nav-link" href="' + R(rt.manuals) + '">Manuals</a>' +
- '<div class="drop"><a href="' + R(rt.manualsPower) + '">Electrical<span class="sm">Converters, inverters, solar, generators</span></a>' +
- '<a href="' + R(rt.manualsTowing) + '">Towing and running gear<span class="sm">Hitches, axles, brakes, tires</span></a>' +
- '<a href="' + R(rt.manualsKitchen) + '">Kitchen and appliances<span class="sm">Fridges, ranges, cooktops</span></a>' +
- '<a href="' + R(rt.manualsBrands) + '">Owner manuals by brand<span class="sm">44 RV brands, 1973 to 2027</span></a>' +
- '<a href="' + R(rt.manualsRecalls) + '">Recalls and bulletins<span class="sm">Check a unit, and the federal bulletin file</span></a>' +
- '<a class="drop-all" href="' + R(rt.manuals) + '">All manuals<span class="sm">Every system, linked at the maker</span></a></div></div>' +
  '</div>' +
  searchFieldHTML('nav-search', 'Search guides, tools, parts', 'Site search') +
  '<div class="nav-actions">' + signinLink('btn btn-outline btn-sm') +
- /* THE RV TOOLS BUTTON IS BACK (T, 2026-11-26). It was replaced by the day/night
-    switch during the theme build, which traded the site's most prominent call to
-    action for a control that fits better in the utility bar anyway. Tools are
-    still one click away in the menu beside it, but the button earns its place:
-    it is the only filled CTA in the header and the one thing that names what the
-    site is for. */
- '<span class="nav-cta"><a class="btn btn-primary btn-sm" href="' + R(rt.tools) + '">RV tools</a></span>' +
  '<button type="button" class="nav-find" aria-label="Search" aria-expanded="false" onclick="RV.toggleSearch(this)"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="9" r="5.5"/><path d="M13.2 13.2L17 17"/></svg></button>' +
  '<button type="button" class="burger" aria-label="Menu" onclick="RV.toggleMenu()"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h12M4 10h12M4 14h12"/></svg></button></div>' +
  '</div>' +
  '<div class="mobile-menu">' + searchFieldHTML('mm-search', 'Search guides, tools, parts, or a ZIP', 'Site search, mobile menu') +
- '<a class="mm-top" href="' + R(rt.home) + '">Home</a>' +
  /* THE PHONE MENU CARRIES THE SAME LISTS AS THE DESKTOP ONE (2026-11-02). It is the only
     navigation below 900px, so a menu that names 7 of 15 tools costs a phone reader eight
     pages they cannot reach at all. Fifteen rows under one heading is the thing to avoid,
@@ -356,33 +293,10 @@
      ['Anode rod', rt.toolAnode], ['Converter and power center', rt.toolConverter],
      ['Appliance control board', rt.toolBoard], ['Water filter', rt.toolFilter],
      ['State brake laws', rt.toolBrakeLaws]]]]) +
- mmGroup('Guides', rt.guides, [['All guides', rt.guides],
-   ['Electrical and charging', rt.guides + '#electrical-and-charging'],
-   ['Heating, cooling and appliances', rt.guides + '#heat-cool-and-appliances'],
-   ['Water and plumbing', rt.guides + '#water-and-plumbing'],
-   ['Body, slides and jacks', rt.guides + '#body-slides-and-jacks'],
-   ['Tires, towing and weight', rt.guides + '#tires-towing-and-weight'],
-   ['Winter storage', rt.guides + '#winter-storage']]) +
- mmGroup('Checklists', 'checklists/', [['All checklists', 'checklists/'],
-   ['Leaving camp', 'checklists/leaving'], ['Arriving at camp', 'checklists/arriving'],
-   ['Spring', 'checklists/spring'], ['Summer', 'checklists/summer'], ['Winterize', 'checklists/winterize'],
-   ['Monthly', 'checklists/monthly'], ['Every three months', 'checklists/quarterly'], ['Yearly', 'checklists/yearly'], ['Boondocking', 'checklists/boondocking'], ['Living in the cold', 'checklists/cold-living'], ['Storage', 'checklists/storage'], ['Used RV inspection', 'checklists/inspection'], ['New RV walkthrough', 'checklists/delivery'], ['Roadside', 'checklists/roadside'], ['Get out fast', 'checklists/emergency']]) +
- mmGroup('Parts', rt.parts, [['Every RV part', rt.parts],
-   ['Towing and running gear', rt.parts + '#towing-and-running-gear'],
-   ['Power and electrical', rt.parts + '#power-and-electrical'],
-   ['Water and plumbing', rt.parts + '#water-and-plumbing'],
-   ['Sanitation and tanks', rt.parts + '#sanitation-and-tanks'],
-   ['Heating and cooling', rt.parts + '#heating-and-cooling'],
-   ['Exterior and body', rt.parts + '#exterior-and-body'],
-   ['Kitchen and appliances', rt.parts + '#kitchen-and-appliances'],
-   ['Chassis and drivetrain', rt.parts + '#chassis-and-drivetrain'],
-   ['Propane system', rt.parts + '#propane']]) +
- mmGroup('Directory', rt.directory, [['Find RV service', rt.directory],
+ mmGroup('Resources', rt.guides, [['Guides', rt.guides], ['Checklists', 'checklists/'],
+   ['Manuals', rt.manuals], ['Parts', rt.parts]]) +
+ mmGroup('Find Service', rt.directory, [['Mobile techs and repair shops', rt.directory],
    ['Add your business', rt.directory + '#claim']]) +
- mmGroup('Manuals', rt.manuals, [['Electrical', rt.manualsPower],
-   ['Towing and running gear', rt.manualsTowing], ['Kitchen and appliances', rt.manualsKitchen],
-   ['Owner manuals by brand', rt.manualsBrands],
-   ['Recalls and bulletins', rt.manualsRecalls]]) +
  '<a class="mm-top" href="' + R(rt.about) + '">About</a>' +
      signinLink('mm-top') +
  /* NO DAY/NIGHT ROW IN THE PHONE MENU (T, 2026-11-28). It sat between About and

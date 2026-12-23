@@ -177,7 +177,7 @@
     "claims": []
   },
   "contact.html": {
-    "hash": "6e6d75b508b0c8c0",
+    "hash": "4fcafee4d8d019ef",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -189,364 +189,364 @@
     "invalidated_at": "2026-09-23"
   },
   "directory/alabama.html": {
-    "hash": "31d0ede24967b3c7",
+    "hash": "521a2fd95d4aa9a1",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/alaska.html": {
-    "hash": "1049f761dc41a045",
+    "hash": "257497f59c3d995b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/arizona.html": {
-    "hash": "837b948d8b90c946",
+    "hash": "aaaa3db6e962bd46",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/arkansas.html": {
-    "hash": "b2c75877a984f261",
+    "hash": "08f491cea8bbaf8c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/california.html": {
-    "hash": "af2ae1d896fb2d3d",
+    "hash": "ed7327cac219c149",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/colorado.html": {
-    "hash": "0fdb9a0344bd7c37",
+    "hash": "b9644dccc65afb44",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/connecticut.html": {
-    "hash": "f50ca3b2ed1fbb19",
+    "hash": "d3fcbed53b8d10d7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/delaware.html": {
-    "hash": "1e7eaaa177141a7f",
+    "hash": "9325e0fd523f784d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/florida.html": {
-    "hash": "beef862e94c527f6",
+    "hash": "abf2eea88bec0841",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/georgia.html": {
-    "hash": "8e1be242e8ab9b32",
+    "hash": "4939a5b6f0676411",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/hawaii.html": {
-    "hash": "a7f4f24f7e3b068e",
+    "hash": "2ffb08972c9b7e6b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/idaho.html": {
-    "hash": "be93f091150c6677",
+    "hash": "a57dd9b30b9a82ef",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/illinois.html": {
-    "hash": "15d1d9f2d85449f8",
+    "hash": "865cf2cfa8bf05a7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/index.html": {
-    "hash": "20b92aa71934d9f0",
+    "hash": "4d6e8a4e994fbd2b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/indiana.html": {
-    "hash": "be53d3e2d171a57c",
+    "hash": "00da5ae529cc4edd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/iowa.html": {
-    "hash": "750d07e7e1215999",
+    "hash": "ac5fc3d814b2f10f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/kansas.html": {
-    "hash": "e2a4715573eff812",
+    "hash": "417677b770854d86",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/kentucky.html": {
-    "hash": "9293b717efc1435a",
+    "hash": "917da1a0f7d916e3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/louisiana.html": {
-    "hash": "6c4c6dbe9b93b7e6",
+    "hash": "cdbe7ecb90de3b65",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/maine.html": {
-    "hash": "6c5f53641d436d48",
+    "hash": "5fd97203c25627f3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/maryland.html": {
-    "hash": "7f746fd6160eb1ab",
+    "hash": "4454f922ea9b5e38",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/massachusetts.html": {
-    "hash": "8be7fc821ec50d6b",
+    "hash": "9ac80bc7be0dae9d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/michigan.html": {
-    "hash": "f2c5e4b34cc46854",
+    "hash": "84e8f11abff681a3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/minnesota.html": {
-    "hash": "8c1f12c883246922",
+    "hash": "cbe517b7d57f472d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/mississippi.html": {
-    "hash": "bb98fb6aeb8fbcd6",
+    "hash": "97efa2041d07f88b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/missouri.html": {
-    "hash": "234bf8fbe2a99669",
+    "hash": "f7b887fbc5a6bd2b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/montana.html": {
-    "hash": "6e73cbefbe47b8f8",
+    "hash": "25ca9819525d4ef2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/nebraska.html": {
-    "hash": "f699a61f00ed5d84",
+    "hash": "92e633590250f3dd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/nevada.html": {
-    "hash": "2883dd9bd94e496b",
+    "hash": "4d6cc514845c3763",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/newhampshire.html": {
-    "hash": "7aa6010b07032400",
+    "hash": "24f1b64afeb8f1a9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/newjersey.html": {
-    "hash": "4de71225ca40b352",
+    "hash": "7fc1bc42baacbdf4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/newmexico.html": {
-    "hash": "b50ed02859b741f3",
+    "hash": "ddd2e480ee0b154d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/newyork.html": {
-    "hash": "4013306f50953505",
+    "hash": "c79ffb4400e4230d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/northcarolina.html": {
-    "hash": "5aad4a6917995db8",
+    "hash": "14fec4b037800502",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/northdakota.html": {
-    "hash": "19dfc055a4719f9b",
+    "hash": "63554ac1070dc06b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/ohio.html": {
-    "hash": "c4bd52d18ab3dabe",
+    "hash": "9a1730a22dbc1292",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/oklahoma.html": {
-    "hash": "0fb135d1e8785cae",
+    "hash": "35a38fae82b86275",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/oregon.html": {
-    "hash": "871d2e7dadfe94e6",
+    "hash": "dae18b8be3f95666",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/pennsylvania.html": {
-    "hash": "dd2a7fa9f497f9ec",
+    "hash": "93cf82888b48783a",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/rhodeisland.html": {
-    "hash": "26858a343d4102c4",
+    "hash": "2a022e2fc9242244",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/southcarolina.html": {
-    "hash": "b7bdd670598e39f5",
+    "hash": "88db34f22e9384fd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/southdakota.html": {
-    "hash": "84cd1d6e7861c4e8",
+    "hash": "cc35079094a30dff",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/tennessee.html": {
-    "hash": "4857cb705a06a47b",
+    "hash": "7aafe840f038d276",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/texas.html": {
-    "hash": "b16d9d637658ffc3",
+    "hash": "63479c790d06ee6c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/utah.html": {
-    "hash": "7547d6174d238f98",
+    "hash": "9f7a475bd81cbffd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/vermont.html": {
-    "hash": "31d47dde671fc5e2",
+    "hash": "ed3ecfacd94de979",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/virginia.html": {
-    "hash": "b6a60e41802ec0e2",
+    "hash": "eb0a5f0a3a9013e9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/washington.html": {
-    "hash": "455e502d44660db5",
+    "hash": "697ea7ad48d24103",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/westvirginia.html": {
-    "hash": "095e0a0514343ddc",
+    "hash": "db35793436e3ac27",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/wisconsin.html": {
-    "hash": "67d2f0e7ce843fc7",
+    "hash": "3fd79819f7205ee9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/wyoming.html": {
-    "hash": "30bb362f1be62733",
+    "hash": "fe97ce1be1a7f25c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "guides/battery-winter-storage.html": {
-    "hash": "9bc65691e8f84211",
+    "hash": "22993cf2e07509be",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -568,14 +568,14 @@
     "claims": []
   },
   "guides/food-storage.html": {
-    "hash": "1c51cb9e2bb51fd8",
+    "hash": "2d36e557a9c7320c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "guides/freeze-damage-triage.html": {
-    "hash": "72fbd255c133c488",
+    "hash": "c47d20e6c962c307",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -597,7 +597,7 @@
     "claims": "a0146313ebc9d955"
   },
   "guides/roof-snow-load.html": {
-    "hash": "4f008da16ea2382d",
+    "hash": "8b4fc7fdd6eaf4c7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -639,7 +639,7 @@
     "claims": []
   },
   "guides/rv-awning-not-working.html": {
-    "hash": "20f8aad58509d92d",
+    "hash": "41c759a1d9596477",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -651,7 +651,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-battery-disconnect.html": {
-    "hash": "3b69819ea745a07b",
+    "hash": "e0054d455d585977",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -683,7 +683,7 @@
     "claims": []
   },
   "guides/rv-black-tank-routine.html": {
-    "hash": "31983b778856c498",
+    "hash": "d95b5d697b1cb9f7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -695,7 +695,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-black-tank.html": {
-    "hash": "b239f4893a1c372f",
+    "hash": "adeb1000c10767b6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -707,7 +707,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-chassis-battery-and-charging.html": {
-    "hash": "40c4989f7845544d",
+    "hash": "31a5babbd5b58ce1",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -716,7 +716,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-condensation-inside.html": {
-    "hash": "5608d50b3866590e",
+    "hash": "1842ea71979ed0d4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -738,7 +738,7 @@
     "claims": "9e753c5476a782bd"
   },
   "guides/rv-delamination.html": {
-    "hash": "af7512a3b405c25d",
+    "hash": "9b97203ade09c8c8",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -750,7 +750,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-driving-motorhome.html": {
-    "hash": "b2f839bf6a4d93ba",
+    "hash": "b0f83d7f5989512d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -762,7 +762,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-engine-overheating.html": {
-    "hash": "f01facebf562444b",
+    "hash": "b016f19d64408320",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -771,7 +771,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-door-wont-latch.html": {
-    "hash": "4a0255747c2147b5",
+    "hash": "ac546a17dcb4908f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -783,7 +783,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-steps-not-working.html": {
-    "hash": "606bddb9007c6b92",
+    "hash": "0e686476065e12e0",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -795,7 +795,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-frame-cracks.html": {
-    "hash": "f3d9715bab60918e",
+    "hash": "5f3c38552a651ea3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -862,7 +862,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-generator-sizing.html": {
-    "hash": "ae7218b0a937e1d6",
+    "hash": "914949a008ab0d33",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -884,7 +884,7 @@
     "claims": []
   },
   "guides/rv-heating-off-grid.html": {
-    "hash": "7edb3e4c37f6b759",
+    "hash": "efef0a497ebce842",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -902,7 +902,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-leveling-jacks-not-working.html": {
-    "hash": "d501bb4f9f6fea3d",
+    "hash": "28199efb6ce3cb3f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -914,7 +914,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-lights-not-working.html": {
-    "hash": "995871823c2a02d4",
+    "hash": "6ded2d78ae2731b6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -935,7 +935,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-macerator-toilet.html": {
-    "hash": "0d019a66e211c517",
+    "hash": "56d252c0ecc11668",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -969,7 +969,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pin-weight-and-payload.html": {
-    "hash": "88491a347bdf6cb8",
+    "hash": "6db0b98491d342e6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -981,7 +981,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pre-trip-walkaround.html": {
-    "hash": "4029182314bf5ee5",
+    "hash": "e4df78c8eff2d482",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -993,7 +993,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-detector-beeping.html": {
-    "hash": "e5ff5fa14128182e",
+    "hash": "a6ca522264e3aa4e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1025,7 +1025,7 @@
     "claims": []
   },
   "guides/rv-propane-tank-wont-fill.html": {
-    "hash": "9d725c3697f8453d",
+    "hash": "a31365de524e113b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1099,7 +1099,7 @@
     "claims": "8557baaf9b567d43"
   },
   "guides/rv-solar-basics.html": {
-    "hash": "ed9fa266c1a8890d",
+    "hash": "b2c950daa8e01728",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1108,7 +1108,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-solar-not-charging.html": {
-    "hash": "357fc2f11756989e",
+    "hash": "7cb4c9148006bf2b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1132,7 +1132,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "dc46541e0f1e8e68",
+    "hash": "1a3b9e29c7a3f1fb",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1156,7 +1156,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-capacity.html": {
-    "hash": "4c130d6ce48a7e5f",
+    "hash": "60c292361c1ebaff",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1168,7 +1168,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-trailer.html": {
-    "hash": "1109b4c26f332ca5",
+    "hash": "6528cd6b10fe288d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1180,7 +1180,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-trailer-wheel-bearings.html": {
-    "hash": "bea81515134002cc",
+    "hash": "86b999b2667a3053",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1192,7 +1192,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-trip-planner.html": {
-    "hash": "026ad86466911d20",
+    "hash": "92cc01b633d8b0cc",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1216,7 +1216,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-anode-rod.html": {
-    "hash": "579ebc29d75b6a45",
+    "hash": "4eb439196abb1377",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1248,7 +1248,7 @@
     "claims": "18cbb61bba603005"
   },
   "guides/rv-water-pressure.html": {
-    "hash": "f0f93c43d7b3c8c2",
+    "hash": "69bd7a0594720aa9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1289,7 +1289,7 @@
     "claims": []
   },
   "guides/tires-winter.html": {
-    "hash": "32e969a7f6860968",
+    "hash": "9f66de1c3699fcd4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1333,28 +1333,28 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "c253de72be145a32",
+    "hash": "2d8ebbaa8dc60832",
     "status": "unverified",
     "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). Four findings. APPLIED: (1) the winter section said 'Five guides, one checklist each: plumbing, batteries, tires, roof and furnace' while the five cards under it are Winterize Your Plumbing, Battery Care in Cold, Tires Through Winter, Roof Under Snow Load and RV Froze -- there is no furnace guide in the winter set, so the sentence contradicted the grid on the same screen; it now ends 'roof and a frozen coach'; (2) 'The window seal and the bottom trim, per the makers' handed the guide's basis to an unnamed party, the class the site cuts -- the clause is dropped. REFUTED: 'The maker documents behind every part, linked at the source' is already recorded in _todo/W19-CALIBRATION-SET.md as one of five trust-claim sentences awaiting Ty's ruling, so it is not a session's call; and 'what the manuals say' describes the guide's coverage rather than attributing a fact, and was flagged UNSURE by the reviewer itself. Rule 1, 2, 3 and 5 came back clean, and the page's counts (14 tools, 47 guides, 1,942 businesses, 50 states) all reconcile against the data.",
     "verified_at": null,
     "sources": []
   },
   "manuals/brands.html": {
-    "hash": "4b6d1840f2d089cf",
+    "hash": "0533a2851a033cd5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "manuals/chassis-and-drivetrain.html": {
-    "hash": "752bb8a649db5229",
+    "hash": "e61354423be23c6b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "manuals/exterior-and-body.html": {
-    "hash": "872541848c15257c",
+    "hash": "80b80ab478630b68",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1368,7 +1368,7 @@
     "sources": []
   },
   "manuals/index.html": {
-    "hash": "34e11fefaf35360f",
+    "hash": "5f055a09ac6f0a68",
     "status": "unverified",
     "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). FIVE findings, none applied. Four are the 'linked at the source' family that _todo/W19-CALIBRATION-SET.md already records as ONE decision awaiting Ty's ruling ('Every row links the maker's own page or document.', its repeat in the 'need an account or a fee' card, 'The maker documents behind each part' in the nav, and 'Every system, linked at the maker' in the nav) -- a session does not rule on that cluster. The fifth, 'the federal file of manufacturer communications', is a source named without being named and is a candidate when that cluster is ruled on. Rules 1, 2, 3, 5 and 6 came back clean, and the reviewer verified every count against the data: 110 documents and libraries across 94 makers and 654 model lines, the eight tile sums (34+7+8+13+7+27+6+8 = 110), each 'and N more', 44 manufacturers from 1973 to 2027, numberOfItems 8, and the parts nav's 157.",
     "verified_at": null,
@@ -1382,7 +1382,7 @@
     "sources": []
   },
   "manuals/power-and-electrical.html": {
-    "hash": "b8dd25f11ac746aa",
+    "hash": "c59876065179bc94",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1415,7 +1415,7 @@
     "invalidated_at": "2026-09-26"
   },
   "manuals/towing-and-running-gear.html": {
-    "hash": "c6753574ad62e4d0",
+    "hash": "28bd64a66785a4b7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1436,7 +1436,7 @@
     "sources": []
   },
   "privacy.html": {
-    "hash": "d11829b6d388a85f",
+    "hash": "3ad17fd30258fdc9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
