@@ -1,7 +1,7 @@
 /* OriginRV . RV solar sizing, by season (rebuilt 2026-12-23).
-   Panels: watt-hours used in the worst month camped, divided by that month's sun, divided by the
+   Panels: watt-hours used in the hardest month of the year, divided by that month's sun, divided by the
    0.77 system loss (NREL PVWatts default), plus 25 percent (Battle Born: add 20 to 30), in whole
-   200 W panels. Sun is NASA POWER 2001-2025 on a flat surface (solarplaces.js).
+   200 W panels. A month counts as enough only when it clears that same 25 percent. Sun is NASA POWER 2001-2025 on a flat surface (solarplaces.js).
    Battery: daily Wh x days without sun / usable share / volts (lithium 80% at 12.8, lead-acid 50% at 12.0).
    Controller: array watts / 12 V, rounded up to a shelf size. 120 V items add 15 percent inverter loss.
    Appliance watts: Ask The RV Engineer (12 V) and Cummins (120 V), cited on the page. */
@@ -30,13 +30,7 @@
     { n: 'Your own appliance', w: 0, h: 1, on: 0, step: 0.5, inv: 1, type: 1, own: 1 }
   ];
 
-  /* season, months, icon */
-  var SEASONS = [
-    ['Winter', [11, 0, 1], 'M12 2v20M3.3 7l17.4 10M20.7 7L3.3 17M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5'],
-    ['Spring', [2, 3, 4], 'M12 6c-3-6 6-6 0 0M14 8c6-3 6 6 0 0M12 10c3 6-6 6 0 0M10 8c-6 3-6-6 0 0M12 13v9M12 19c3 0 5-1 5-3M14 8a2 2 0 1 1-4 0 2 2 0 0 1 4 0z'],
-    ['Summer', [5, 6, 7], 'M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M5 5l1.7 1.7M17.3 17.3L19 19M19 5l-1.7 1.7M6.7 17.3L5 19M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0z'],
-    ['Fall', [8, 9, 10], 'M5 19C4 9 10 4 20 4c0 10-5 16-15 15zM3 21l10-10']
-  ];
+  var SEASONS = [['Winter', [11, 0, 1]], ['Spring', [2, 3, 4]], ['Summer', [5, 6, 7]], ['Fall', [8, 9, 10]]];
 
   /* ---------- pure arithmetic, tested by scripts/test-solar-sizing.js ---------- */
   function appWh(a) { return a.w * a.h * (a.inv && !a.v12 ? 1 + LOSS : 1); }
@@ -104,13 +98,13 @@
 
   var S = {
     place: 'Moab, UT', sun: [2.67, 3.56, 5.15, 6.5, 7.5, 8.3, 7.53, 6.68, 5.75, 4.34, 3.08, 2.32],
-    months: [5, 6, 7], extra: null, days: 2, chem: 0, edit: false,
+    extra: null, days: 2, chem: 0, edit: false,
     apps: APPS.map(function (a) { return Object.assign({}, a); })
   };
 
   function stepper(i, a) {
     var label = esc(a.n);
-    if (!a.step) return '<div class="sz-step"><button type="button" id="sz-t' + i + '" data-act="off" data-i="' + i + '" aria-label="Remove ' + label + '">&minus;</button><output>All day</output><span class="sz-gap"></span></div>';
+    if (!a.step) return '<div class="sz-step"><output>All day</output><button type="button" id="sz-t' + i + '" data-act="off" data-i="' + i + '" aria-label="Remove ' + label + '">&times;</button></div>';
     return '<div class="sz-step"><button type="button" id="sz-m' + i + '" data-act="less" data-i="' + i + '" aria-label="Less time for ' + label + '">&minus;</button>' +
       '<output>' + hrs(a.h) + '</output>' +
       '<button type="button" id="sz-t' + i + '" data-act="more" data-i="' + i + '" aria-label="More time for ' + label + '">+</button></div>';
@@ -130,96 +124,131 @@
         (a.own ? '<label class="sz-check"><input type="checkbox" id="sz-v' + i + '" data-field="v12" data-i="' + i + '"' + (a.v12 ? ' checked' : '') + '> Runs on 12 V</label>' : '') +
         '</div>';
     }
-    return '<div class="sz-app' + (a.on ? '' : ' off') + '"><div class="sz-name"><b>' + esc(a.n) + '</b><small>' + sub + '</small></div>' +
-      (a.on ? stepper(i, a) : '<div class="sz-step"><button type="button" class="sz-add" id="sz-t' + i + '" data-act="add" data-i="' + i + '" aria-label="Add ' + esc(a.n) + '">Add</button></div>') +
-      fields + '</div>';
+    return '<div class="sz-app"><div class="sz-name"><b>' + esc(a.n) + '</b><small>' + sub + '</small></div>' + stepper(i, a) + fields + '</div>';
+  }
+  function appList() {
+    var on = '', off = '';
+    S.apps.forEach(function (a, i) {
+      if (a.on) on += appRow(a, i);
+      else off += '<button type="button" class="sz-chip" id="sz-t' + i + '" data-act="add" data-i="' + i + '" aria-label="Add ' + esc(a.n) + '"><span aria-hidden="true">+</span> ' + esc(a.n) + '</button>';
+    });
+    return on + (off ? '<p class="sz-lab">Add more</p><div class="sz-chips">' + off + '</div>' : '');
+  }
+  function and(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
+  /* "in December", "from November to February", or a count when the months are scattered */
+  function when(ms) {
+    if (ms.length === 12) return 'in any month';
+    var starts = ms.filter(function (m) { return ms.indexOf((m + 11) % 12) < 0; });
+    if (ms.length > 2 && starts.length === 1) return 'from ' + MONTHS[starts[0]] + ' to ' + MONTHS[(starts[0] + ms.length - 1) % 12];
+    return ms.length < 4 ? 'in ' + and(ms.map(function (m) { return MONTHS[m]; })) : 'in ' + ms.length + ' months';
+  }
+  function current() {
+    var typed = number(($('s-wh') || {}).value);
+    var use = function (m) { return typed || dayUse(S.apps, m); };
+    var rec = panelsFor(ALL, use, S.sun);
+    return { typed: typed, use: use, rec: rec, p: S.extra === null ? rec : S.extra };
+  }
+  /* Swap the chart in, then let each bar slide from its old height to the new one. */
+  function slide(host, html) {
+    var old = [].map.call(host.querySelectorAll('i,u'), function (e) { return e.style.cssText; });
+    host.innerHTML = html;
+    [].forEach.call(host.querySelectorAll('i,u'), function (e, k) {
+      var to = e.style.cssText;
+      if (!old[k] || old[k] === to) return;
+      e.style.cssText = old[k]; void e.offsetWidth; e.style.cssText = to;
+    });
   }
 
   function draw(keep) {
-    var typed = number(($('s-wh') || {}).value);
-    var use = function (m) { return typed || dayUse(S.apps, m); };
-    var ms = S.months, rec = panelsFor(ms, use, S.sun), p = S.extra === null ? rec : S.extra;
-    var top = Math.max.apply(null, ALL.map(function (m) { return Math.max(made(p, S.sun[m]), use(m)); })) * 1.04 || 1;
-    var short = ms.filter(function (m) { return made(p, S.sun[m]) < use(m); });
-    var worst = ms.reduce(function (a, b) { return made(p, S.sun[b]) - use(b) < made(p, S.sun[a]) - use(a) ? b : a; });
-    var day = Math.max.apply(null, ms.map(use)), ah = bankAh(day, S.days, S.chem);
+    var c = current(), use = c.use, p = c.p, rec = c.rec;
+    var day = Math.max.apply(null, ALL.map(use)), low = Math.min.apply(null, ALL.map(use)), ah = bankAh(day, S.days, S.chem);
+    var need = function (m) { return use(m) * (1 + MARGIN); };
+    var dark = ALL.filter(function (m) { return S.sun[m] < 0.5; });
+    var lit = ALL.filter(function (m) { return S.sun[m] >= 0.5; });
+    var wants = function (ms) { return ms.some(use) ? panelsFor(ms, use, S.sun) : 0; };
+    var ok = function (m) { return S.sun[m] >= 0.5 ? wants([m]) <= p : !use(m); };
+    var short = lit.filter(function (m) { return !ok(m); });
+    var worst = lit.reduce(function (a, b) { return made(p, S.sun[b]) * need(a) < made(p, S.sun[a]) * need(b) ? b : a; });
+    var every = dark.length ? 'in every month with usable sun' : 'every month';
 
-    var head, why;
-    var dark = ms.filter(function (m) { return S.sun[m] < 0.5; }).map(function (m) { return MONTHS[m]; });
-    var yearDark = ALL.filter(function (m) { return S.sun[m] < 0.5; }).length;
-    if (!day) { head = 'Add what you run'; why = 'Tap Add below, or type your daily watt-hours.'; }
+    /* The answer */
+    $('sz-answer').innerHTML = '<div class="sz-num"><p>' + (p === rec || !day ? 'You need' : 'If you had') + '</p><b>' + (day ? p : 0) + '</b> <span>solar ' + (p === 1 && day ? 'panel' : 'panels') + '<small>200 W each</small></span></div>' +
+      '<div class="sz-side">' + (p === rec || !day ? '' : '<button type="button" class="sz-link" id="sz-pr" data-act="preset">Back to ' + pl(rec) + '</button>') + '<div class="sz-step sz-big"><button type="button" id="sz-pm" data-act="pless" aria-label="One panel fewer"' + (day ? '' : ' disabled') + '>&minus;</button><button type="button" id="sz-pp" data-act="pmore" aria-label="One panel more"' + (day ? '' : ' disabled') + '>+</button></div></div>';
+    var say = '', tip = '', drive = '';
+    if (!day) say = 'Add something you run and your answer shows here.';
     else if (short.length) {
-      head = pl(p) + (p === 1 ? ' is' : ' are') + ' not enough in ' + (short.length === 1 ? MONTHS[short[0]] : short.length + ' of your ' + ms.length + ' months');
-      var gap = use(worst) - made(p, S.sun[worst]);
-      var mins = Math.ceil(gap / DCDC_WH_PER_H * 12) * 5;
-      why = 'In ' + MONTHS[worst] + ' ' + (p === 1 ? 'it makes' : 'they make') + ' only ' + Math.round(made(p, S.sun[worst]) / use(worst) * 100) + '% of what you use. ' +
-        (mins > 240 ? 'Driving will not make up a gap that big.' : 'Driving about ' + mins + ' minutes a day can make up the rest, with a DC-DC charger putting out its full 30 amps.');
-      if (S.sun[worst] < 0.5) why = 'There is almost no sun here in ' + MONTHS[worst] + '. Plan on another way to charge.';
-    } else { head = 'You need ' + pl(p); why = 'That makes more power than you use in every month you picked, even ' + MONTHS[worst] + '.'; }
-    if (dark.length && !(S.sun[worst] < 0.5 && short.length)) why += ' There is almost no sun in ' + dark.join(', ') + ', so the panel count does not cover ' + (dark.length === 1 ? 'that month.' : 'those months.');
-    $('sz-say').textContent = head;
-    $('sz-why').textContent = why;
+      say = 'Not enough ' + when(short) + '.';
+      tip = 'In ' + MONTHS[worst] + ' you would get only ' + Math.floor(made(p, S.sun[worst]) / need(worst) * 100) + '% of the power you need.';
+      var mins = Math.ceil((need(worst) - made(p, S.sun[worst])) / DCDC_WH_PER_H * 12) * 5;
+      if (mins <= 240) drive = 'Driving about ' + mins + ' minutes a day can make up the rest in ' + MONTHS[worst] + ', with a DC-DC charger putting out its full 30 amps.';
+    } else {
+      say = 'Enough power ' + every + (p === rec && !dark.length ? ', even ' + MONTHS[worst] : '') + '.';
+      if (p > rec) tip = 'That is more than you need. ' + pl(rec) + ' would do it.';
+      else {
+        var sum = wants(SEASONS[2][1]);
+        tip = sum && sum < rec ? 'Only camp in summer? ' + pl(sum) + (sum === 1 ? ' is' : ' are') + ' enough.' : 'Sized for ' + S.place + (c.typed ? ' and the watt-hours you typed.' : ' and the list of what you run.');
+      }
+    }
+    if (day && dark.length) tip += ' There is almost no sun ' + when(dark) + ', so plan on another way to charge.';
+    $('sz-say').innerHTML = (day ? '<span class="sr-status">' + pl(p) + '. </span>' : '') + '<b class="' + (short.length || !day ? 'low' : 'ok') + '">' + say + '</b> <span>' + esc(tip) + '</span>';
+    $('sz-drive').textContent = drive;
 
-    $('sz-seas').innerHTML = SEASONS.map(function (s, k) {
-      var n = s[1].filter(function (m) { return ms.indexOf(m) > -1; }).length;
-      return '<div class="sz-sea sz-s' + k + '"><button type="button" class="sz-sname" id="sz-s' + k + '" data-act="season" data-i="' + k + '" aria-pressed="' + (n === 3) + '">' +
-        '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + s[2] + '"/></svg>' + s[0] + '<small>' + (n === 3 ? 'Camping' : n ? n + ' of 3' : 'Tap to add') + '</small></button>' +
-        '<div class="sz-bars">' + s[1].map(function (m) {
-          var on = ms.indexOf(m) > -1, low = made(p, S.sun[m]) < use(m);
-          return '<button type="button" id="sz-mo' + m + '" data-act="month" data-i="' + m + '" class="' + (on ? 'on' : '') + (low ? ' low' : '') + '" aria-pressed="' + on + '" aria-label="' +
-            MONTHS[m] + ': makes ' + f(made(p, S.sun[m])) + ' watt-hours a day, you use ' + f(use(m)) + '">' +
-            '<span class="sz-col"><i style="height:' + (made(p, S.sun[m]) / top * 100).toFixed(1) + '%"></i><u style="bottom:' + (use(m) / top * 100).toFixed(1) + '%"></u></span><b>' + MONTHS[m].slice(0, 3) + '</b></button>';
-        }).join('') + '</div></div>';
+    /* Twelve months, always on show */
+    var top = Math.max.apply(null, ALL.map(function (m) { return Math.max(made(p, S.sun[m]), need(m)); })) * 1.04 || 1;
+    slide($('sz-chart'), '<div class="sz-four" role="img" aria-label="Solar power by month with ' + pl(p) + '. ' + (!day ? 'Nothing added yet' : short.concat(dark).length ? 'Not enough: ' + short.concat(dark).map(function (m) { return MONTHS[m]; }).join(', ') : 'Enough in every month') + '.">' +
+      SEASONS.map(function (s) {
+        return '<div class="sz-bars">' + s[1].map(function (m) {
+          return '<div class="' + (ok(m) ? 'ok' : 'low') + '"><span class="sz-col"><i style="height:' + (day ? made(p, S.sun[m]) / top * 100 : 0).toFixed(1) + '%"></i><u style="bottom:' + (need(m) / top * 100).toFixed(1) + '%"></u></span><b>' + MONTHS[m].slice(0, 3) + '</b></div>';
+        }).join('') + '</div>';
+      }).join('') + '</div>');
+    $('sz-seas').innerHTML = SEASONS.map(function (s) {
+      var n = wants(s[1]), none = n && s[1].every(function (m) { return S.sun[m] < 0.5; }), good = s[1].every(ok);
+      return '<li class="' + (good ? 'ok' : 'low') + '"><span>' + s[0] + '</span><b>' + (none ? '&ndash;' : n) + '</b><span>' + (none ? 'No sun' : n === 1 ? 'panel' : 'panels') + '</span>' +
+        '<em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (!day ? '' : good ? 'M5 12.5l4.5 4.5L19 7.5' : 'M12 5v9M12 18.5v.5') + '"/></svg>' + (!day ? 'Nothing yet' : good ? 'Enough' : none ? 'Too dark' : n <= p ? 'Part dark' : 'Short') + '</em></li>';
     }).join('');
 
-    var roof = number(($('s-roof') || {}).value), need = p * SQFT, roofLine = '';
-    if (roof) {
-      var fits = Math.floor(roof / SQFT);
-      roofLine = '<p class="sz-note' + (need > roof ? ' warn' : '') + '">' + (need <= roof ? 'It should fit by area. Measure around vents, the AC and skylights.' :
-        'Your roof has room for ' + pl(fits) + ', not ' + p + '. A DC-DC charger, a portable panel or using less can cover the rest.') + '</p>';
-    }
+    /* The shopping list */
+    var roof = number(($('s-roof') || {}).value), area = p * SQFT, rn = $('sz-roof');
+    rn.className = 'sz-note' + (roof && area > roof ? ' warn' : '');
+    rn.textContent = !roof || !day ? '' : area <= roof ? 'It should fit by area. Measure around vents, the AC and skylights.' :
+      'Your roof has room for ' + pl(Math.floor(roof / SQFT)) + ', not ' + p + '. A DC-DC charger, a portable panel or using less can cover the rest.';
     $('s-result').innerHTML = !day ? '<p class="sz-note">Add something you run to see what to buy.</p>' :
-      '<div class="sz-row"><div><b>Solar panels, 200 W each</b><small>' + f(p * PANEL) + ' W, about ' + need + ' sq ft of roof. ' + (p === rec ? (dark.length ? 'Sized for the months with usable sun.' : 'Recommended for your months.') : 'We suggest ' + rec + '.') + '</small></div>' +
-      '<div class="sz-step"><button type="button" id="sz-pm" data-act="pless" aria-label="One panel fewer">&minus;</button><output>' + pl(p) + '</output><button type="button" id="sz-pp" data-act="pmore" aria-label="One panel more">+</button></div></div>' +
-      '<div class="sz-row"><div><b>Battery bank</b><small>' + BANK[S.chem].label + ', ' + S.days + (S.days === 1 ? ' day' : ' days') + ' with no sun</small></div><strong>' + f(ah) + ' Ah</strong></div>' +
-      '<div class="sz-row"><div><b>Charge controller</b><small>MPPT, 12 V system. Check the panels\' cold-weather open-circuit voltage stays under its limit.</small></div><strong>' + controller(p) + '</strong></div>' +
-      roofLine +
-      '<div class="sz-vs"><div><span>Summer only</span><b>' + pl(panelsFor(SEASONS[2][1], use, S.sun)) + '</b></div><div><span>All year' + (yearDark ? ', except near-dark months' : '') + '</span><b>' + pl(panelsFor(ALL, use, S.sun)) + '</b></div></div>';
+      '<div class="sz-row"><div><b>Solar panels</b><small>200 W each, ' + f(p * PANEL) + ' W in all. Takes about ' + area + ' sq ft of roof.</small></div><strong>' + pl(p) + '</strong></div>' +
+      '<div class="sz-row"><div><b>Battery bank</b><small>' + BANK[S.chem].label + ', lasts ' + S.days + (S.days === 1 ? ' day' : ' days') + ' with no sun.</small></div><strong>' + f(ah) + ' Ah</strong></div>' +
+      '<div class="sz-row"><div><b>Charge controller</b><small>MPPT, 12 V system. Check the panels\' cold-weather open-circuit voltage stays under its limit.</small></div><strong>' + controller(p) + '</strong></div>';
 
-    $('sz-tot').textContent = typed ? 'Using your own figure of ' + f(typed) + ' Wh a day.' : 'Up to ' + f(day) + ' Wh a day in the months you camp.';
-    if (keep !== 'apps') $('sz-apps').innerHTML = S.apps.map(appRow).join('');
-    var bar = $('sz-bar-l');
-    if (bar) {
-      bar.textContent = !day ? 'Nothing added yet' : short.length ? 'Not enough in ' + short.length + (short.length === 1 ? ' month' : ' months') : 'Enough power';
-      $('sz-bar-r').textContent = day ? pl(p) + ' + ' + f(ah) + ' Ah battery' : '';
-    }
+    $('sz-tot').innerHTML = c.typed ? 'Using your own figure of <b>' + f(c.typed) + ' Wh</b> a day. Clear the box below to use the list again.' :
+      !day ? 'Nothing added yet.' : 'Adds up to <b>' + (f(low) === f(day) ? f(day) : f(low) + ' to ' + f(day)) + ' watt-hours (Wh)</b> a day' + (f(low) === f(day) ? '.' : ', depending on the season.');
+    $('sz-apps').className = c.typed ? 'sz-mute' : '';
+    if (keep !== 'apps') $('sz-apps').innerHTML = appList();
+    $('sz-edit').textContent = S.edit ? 'Done' : 'Edit watts';
+    $('sz-edit').setAttribute('aria-pressed', String(S.edit));
+    var bar = $('sz-bar');
+    if (bar) bar.innerHTML = !day ? '<b>Nothing added yet</b>' : '<b>' + pl(p) + '</b><span>' + (short.length ? 'Not enough ' + when(short) : 'Enough ' + every) + '</span>';
   }
 
   function act(btn) {
     var d = btn.getAttribute('data-act'), i = +btn.getAttribute('data-i'), a = S.apps[i];
-    if (d === 'season') {
-      var q = SEASONS[i][1], all = q.every(function (m) { return S.months.indexOf(m) > -1; });
-      var next = S.months.filter(function (m) { return q.indexOf(m) === -1; }).concat(all ? [] : q);
-      if (next.length) S.months = next;
-    } else if (d === 'month') {
-      if (S.months.indexOf(i) === -1) S.months = S.months.concat(i);
-      else if (S.months.length > 1) S.months = S.months.filter(function (m) { return m !== i; });
-    } else if (d === 'add') { a.on = 1; a.h = a.h || a.step; }
+    if (d === 'add') { a.on = 1; a.h = a.h || a.step; }
     else if (d === 'off') a.on = 0;
     else if (d === 'more' || d === 'less') {
       a.h = Math.min(24, Math.max(0, Math.round((a.h + a.step * (d === 'more' ? 1 : -1)) * 60) / 60));
       if (!a.h) a.on = 0;
     } else if (d === 'pless' || d === 'pmore') {
-      var typed = number($('s-wh').value);
-      var now = S.extra !== null ? S.extra : panelsFor(S.months, function (m) { return typed || dayUse(S.apps, m); }, S.sun);
-      var next_ = Math.max(1, now + (d === 'pmore' ? 1 : -1));
-      var best = panelsFor(S.months, function (m) { return typed || dayUse(S.apps, m); }, S.sun);
-      S.extra = next_ === best ? null : next_;
+      var c = current(), next = Math.max(1, c.p + (d === 'pmore' ? 1 : -1));
+      S.extra = next === c.rec ? null : next;
+    } else if (d === 'preset') S.extra = null;
+    else if (d === 'edit') S.edit = !S.edit;
+    else if (d === 'top') {
+      $('sz-top').setAttribute('tabindex', '-1');
+      $('sz-top').focus({ preventScroll: true });
+      $('sz-top').scrollIntoView({ block: 'center', behavior: window.matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+      return;
     } else if (d === 'days') { S.days = i; press('s-days', btn); }
     else if (d === 'chem') { S.chem = i; press('s-chem', btn); }
     var id = btn.id;
     draw();
-    var el = id && ($(id) || (a && $('sz-t' + i)));
+    var el = id && ($(id) || (d === 'preset' ? $('sz-pm') : a && $('sz-t' + i)));
     if (el && el.focus) el.focus({ preventScroll: true });
   }
   function press(group, btn) {
@@ -248,7 +277,7 @@
         var row = t.closest('.sz-app'), small = row && row.querySelector('.sz-name small');
         if (small) small.textContent = subline(a);
         if (field === 'n') row.querySelector('.sz-name b').textContent = a.n;
-      } else if (t.id === 's-editw') { S.edit = t.checked; draw(); }
+      }
     });
   }
 
@@ -289,7 +318,7 @@
       S.sun = window.RVSolarPlaces.sun[it.cell].map(function (n) { return n / 100; });
       S.extra = null;
       input.value = it.name;
-      $('s-place-now').textContent = 'Using the sun at ' + it.name + '.';
+      $('s-place-now').textContent = 'Showing the answer for ' + it.name + '.';
       close(); input.blur(); draw();
     };
     input.addEventListener('focus', function () { load(); input.select(); });
@@ -329,9 +358,13 @@
 
   draw();
 
-  /* The bar repeats the answer only while the answer itself is off screen. */
+  /* The bar repeats the answer while the tool is on screen but the answer itself is not. */
   var barBox = $('sz-bar');
   if (barBox && window.IntersectionObserver) {
-    new window.IntersectionObserver(function (es) { barBox.hidden = es[0].isIntersecting; }).observe($('s-result'));
+    var seen = {}, eye = new window.IntersectionObserver(function (es) {
+      es.forEach(function (e) { seen[e.target.id] = e.isIntersecting; });
+      barBox.hidden = seen['sz-top'] || !seen.sz;
+    });
+    eye.observe($('sz-top')); eye.observe(tool);
   }
 })();

@@ -54,7 +54,7 @@ const TOOLS = [
  ['snow-load',  'tools/snow-load.html',       {'#depth':'12','#rating':'30'},
   'snow-result', '50 percent'],
  ['solar',      'tools/solar-sizing.html',    {'#s-wh':'5000'},
-  's-result', '7 panels'],                       // Moab, Jun to Aug: 5000 / 6.68 (Aug sun) / 0.77 x 1.25 = 1,215 W
+  's-result', '18 panels'],                      // Moab, all year: 5000 / 2.32 (Dec sun) / 0.77 x 1.25 = 3,499 W
  ['watts-amps', 'tools/watts-to-amps.html',   {'#e-watts':'1800'},
   'e-result', '15.00 amps'],                      // 1800 / 120, first of the three voltage rows
  /* THE TWO FINDERS ARE CLICK-DRIVEN, NOT TYPED INTO, and that is the shape this suite could not
