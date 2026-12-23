@@ -402,7 +402,7 @@ for suffix in sorted(C.state_shards()):
 # not in this list is a tile nothing keeps honest.
 tools_live = len([p for p in (ROOT / "tools").glob("*.html") if p.name != "index.html"])
 for label, actual in (("RV troubleshooting guides", len(guide_files)),
-                      ("RV repair businesses listed", businesses),
+                      ("RV service providers listed", businesses),
                       ("RV tools, all free", tools_live)):
     # BOTH NUMBERS, and they must agree. The markup used to carry a hard "0" as the animation's
     # start value, which meant a reader with JavaScript off saw "0 RV tools, all free" -- the
