@@ -201,15 +201,14 @@
    "name": "Propane and alarms",
    "steps": [
     {
-     "id": "propane",
-     "text": "Have a pro leak test the propane system (yearly or every 5,000 miles)",
-     "link": [
-      "guides/rv-propane-leak-test",
-      "Leak testing"
-     ],
-     "when": [
-      "propane"
-     ]
+     "id": "alarms",
+     "text": "Vacuum the alarm covers and replace any alarm past its date",
+     "aff": "LP and CO alarm, smoke alarm"
+    },
+    {
+     "id": "smoke",
+     "text": "Replace any smoke alarm that is 10 years old",
+     "aff": "smoke alarm"
     },
     {
      "id": "cyl",
@@ -222,14 +221,15 @@
      ]
     },
     {
-     "id": "alarms",
-     "text": "Vacuum the alarm covers and replace any alarm past its date",
-     "aff": "LP and CO alarm, smoke alarm"
-    },
-    {
-     "id": "smoke",
-     "text": "Replace any smoke alarm that is 10 years old",
-     "aff": "smoke alarm"
+     "id": "propane",
+     "text": "Have a pro leak test the propane system (yearly or every 5,000 miles)",
+     "link": [
+      "guides/rv-propane-leak-test",
+      "Leak testing"
+     ],
+     "when": [
+      "propane"
+     ]
     }
    ]
   },

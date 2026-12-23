@@ -91,8 +91,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <section><h2>Roof and seals</h2>
 <div data-step><label><input type="checkbox" data-id="roof"> <span>Wash the roof with a non-abrasive cleaner and rinse the sides</span></label><a href="guides/rv-roof-inspection">Roof inspection</a></div>
 <div data-step><label><input type="checkbox" data-id="seals"> <span>Inspect sealant on the roof, walls, doors and vents (at least every six months)</span></label><a href="guides/rv-roof-leak-repair">Sealing leaks</a></div>
-<div data-step data-when="salt"><label><input type="checkbox" data-id="wax"> <span>Wax the outside in spring and fall, if your maker allows it</span></label></div>
 <div data-step><label><input type="checkbox" data-id="vents"> <span>Check roof, fridge and tank vents for cracks and blockages (every six months)</span></label></div>
+<div data-step data-when="salt"><label><input type="checkbox" data-id="wax"> <span>Wax the outside in spring and fall, if your maker allows it</span></label></div>
 <div data-step data-when="dust"><label><input type="checkbox" data-id="acdust"> <span>Clean dust from the AC filter and the outside fridge and furnace vents</span></label></div>
 </section>
 <section><h2>Water</h2>
@@ -150,6 +150,7 @@ function draw(){
   if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  });
  all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
+ all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

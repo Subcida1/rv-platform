@@ -241,7 +241,7 @@
  ],
  "groups": [
   {
-   "name": "First",
+   "name": "Before you start",
    "steps": [
     {
      "id": "freeze",
@@ -252,15 +252,15 @@
      ]
     },
     {
+     "id": "allowed",
+     "text": "Check that the park, city or HOA allows it, and check your insurance still covers it parked"
+    },
+    {
      "id": "spot",
      "text": "Pick firm, dry, level ground, away from trees and flood water",
      "when": [
       "road"
      ]
-    },
-    {
-     "id": "allowed",
-     "text": "Check that the park, city or HOA allows it, and check your insurance still covers it parked"
     },
     {
      "id": "chock",
@@ -269,15 +269,36 @@
       "towable"
      ],
      "aff": "wheel chocks"
+    },
+    {
+     "id": "whoff",
+     "text": "Turn off the water heater, gas and electric, and let it cool"
     }
    ]
   },
   {
-   "name": "Water and waste",
+   "name": "Clean out the inside",
+   "steps": [
+    {
+     "id": "food",
+     "text": "Remove all food, crumbs, medicine and anything that can leak or melt"
+    },
+    {
+     "id": "fridge",
+     "text": "Turn off, defrost, clean and dry the fridge and freezer"
+    },
+    {
+     "id": "dry",
+     "text": "Clean and dry everything. Stand cushions and mattresses up"
+    }
+   ]
+  },
+  {
+   "name": "Empty the water and waste",
    "steps": [
     {
      "id": "dump",
-     "text": "Dump and rinse the black tank, then the gray. Close the valves and cap the outlet",
+     "text": "Dump and rinse the black tank, then the gray. Close the valves",
      "when": [
       "standard"
      ],
@@ -301,17 +322,8 @@
      ]
     },
     {
-     "id": "gray",
-     "text": "If you have a gray tank, empty it, close the valve and cap the outlet",
-     "when": [
-      "cassette",
-      "composting",
-      "notoilet"
-     ]
-    },
-    {
-     "id": "whoff",
-     "text": "Turn off the water heater, gas and electric, and the pump and water supply. Let the heater cool"
+     "id": "wateroff",
+     "text": "Turn off the pump and water supply"
     },
     {
      "id": "heater",
@@ -338,6 +350,22 @@
      "text": "Drain the fresh tank and water lines, then close the drains and taps so bugs stay out"
     },
     {
+     "id": "gray",
+     "text": "If you have a gray tank, empty it, close the valve and cap the outlet",
+     "when": [
+      "cassette",
+      "composting",
+      "notoilet"
+     ]
+    },
+    {
+     "id": "dumpcap",
+     "text": "Drain any water the taps added to the gray tank, then close the valve and cap the outlet",
+     "when": [
+      "standard"
+     ]
+    },
+    {
      "id": "traps",
      "text": "Pour a little water, or RV antifreeze, down each drain so sewer smell stays out",
      "link": [
@@ -348,49 +376,14 @@
    ]
   },
   {
-   "name": "Inside",
-   "steps": [
-    {
-     "id": "food",
-     "text": "Remove all food, crumbs, medicine and anything that can leak or melt"
-    },
-    {
-     "id": "fridge",
-     "text": "Turn off, defrost, clean and dry the fridge and freezer. Prop the doors open"
-    },
-    {
-     "id": "dry",
-     "text": "Clean and dry everything. Stand cushions and mattresses up"
-    },
-    {
-     "id": "open",
-     "text": "Leave cabinets and closets open so air can move"
-    },
-    {
-     "id": "damp",
-     "text": "Use a moisture absorber, or a dehumidifier that drains outside if there is power",
-     "when": [
-      "damp"
-     ],
-     "link": [
-      "guides/rv-condensation-inside",
-      "Condensation inside"
-     ],
-     "aff": "moisture absorber, dehumidifier"
-    }
-   ]
-  },
-  {
    "name": "Close it up while it still has power",
    "steps": [
     {
-     "id": "roof",
-     "text": "From a ladder, check the roof sealant and fix cracks before you walk away",
-     "link": [
-      "guides/rv-roof-inspection",
-      "Roof inspection"
-     ],
-     "aff": "roof sealant"
+     "id": "propane",
+     "text": "Turn off every appliance, then close the propane valve at the tank",
+     "when": [
+      "propane"
+     ]
     },
     {
      "id": "awning",
@@ -418,6 +411,26 @@
      ]
     },
     {
+     "id": "fridgeprop",
+     "text": "Prop the fridge and freezer doors open"
+    },
+    {
+     "id": "open",
+     "text": "Leave cabinets and closets open so air can move"
+    },
+    {
+     "id": "damp",
+     "text": "Use a moisture absorber, or a dehumidifier that drains outside if there is power",
+     "when": [
+      "damp"
+     ],
+     "link": [
+      "guides/rv-condensation-inside",
+      "Condensation inside"
+     ],
+     "aff": "moisture absorber, dehumidifier"
+    },
+    {
      "id": "popup",
      "text": "Dry the canvas fully and shut off everything inside, then fold it and latch the roof",
      "when": [
@@ -436,15 +449,8 @@
    ]
   },
   {
-   "name": "Power and propane",
+   "name": "Fuel and power",
    "steps": [
-    {
-     "id": "propane",
-     "text": "Turn off every appliance, then close the propane valve at the tank",
-     "when": [
-      "propane"
-     ]
-    },
     {
      "id": "engine",
      "text": "Outdoors: fill the fuel tank and add stabilizer, then run the engine long enough to move it through. Follow your manual for long storage",
@@ -476,6 +482,13 @@
      ]
     },
     {
+     "id": "lithium",
+     "text": "Store a lithium battery at the charge level its maker names",
+     "when": [
+      "lithium"
+     ]
+    },
+    {
      "id": "battery",
      "text": "Charge the battery, then disconnect it or leave it on a charger made for storage",
      "when": [
@@ -488,20 +501,13 @@
      "aff": "battery maintainer, disconnect switch"
     },
     {
-     "id": "lithium",
-     "text": "Store a lithium battery at the charge level its maker names",
-     "when": [
-      "lithium"
-     ]
-    },
-    {
      "id": "mainoff",
      "text": "Turn off the main breaker and unplug, unless something must stay powered"
     }
    ]
   },
   {
-   "name": "Outside",
+   "name": "Outside, then lock up",
    "steps": [
     {
      "id": "wash",
@@ -522,6 +528,15 @@
      "when": [
       "salt+towable"
      ]
+    },
+    {
+     "id": "roof",
+     "text": "From a ladder, check the roof sealant and fix cracks before you walk away",
+     "link": [
+      "guides/rv-roof-inspection",
+      "Roof inspection"
+     ],
+     "aff": "roof sealant"
     },
     {
      "id": "ac",
@@ -561,11 +576,6 @@
      "aff": "tire covers"
     },
     {
-     "id": "cover",
-     "text": "Use a breathable, fitted cover, or none",
-     "aff": "RV cover"
-    },
-    {
      "id": "lock",
      "text": "Lock doors and bays. Take valuables and papers out",
      "aff": "hitch lock, wheel lock"
@@ -576,6 +586,11 @@
      "when": [
       "towable"
      ]
+    },
+    {
+     "id": "cover",
+     "text": "Use a breathable, fitted cover, or none",
+     "aff": "RV cover"
     }
    ]
   },
