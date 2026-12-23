@@ -18,7 +18,6 @@
 >
   <!-- Guides hub and every guide -->
   <url><loc>https://originrv.com/guides/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://originrv.com/my-rv</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://originrv.com/checklists/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://originrv.com/checklists/boondocking</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://originrv.com/checklists/cold-living</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -88,20 +87,20 @@
   <url><loc>https://originrv.com/guides/rv-tank-sensors-reading-wrong</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://originrv.com/guides/rv-towing-capacity</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://originrv.com/guides/rv-tire-replacement</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://originrv.com/guides/rv-water-heater-not-heating</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://originrv.com/guides/rv-water-heater-not-heating</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://originrv.com/guides/rv-refrigerator-not-cooling</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://originrv.com/guides/winterize-plumbing</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://originrv.com/guides/winterize-plumbing</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://originrv.com/guides/battery-winter-storage</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://originrv.com/guides/tires-winter</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://originrv.com/guides/freeze-damage-triage</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://originrv.com/guides/roof-snow-load</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://originrv.com/guides/rv-solar-basics</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://originrv.com/guides/food-storage</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://originrv.com/guides/de-winterize-rv</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://originrv.com/guides/de-winterize-rv</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://originrv.com/guides/rv-hail-and-storm-safety</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://originrv.com/guides/rv-propane-leak-test</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://originrv.com/guides/rv-roof-inspection</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://originrv.com/guides/spring-rv-checklist</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://originrv.com/guides/spring-rv-checklist</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://originrv.com/guides/rv-awning-cleaning</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://originrv.com/guides/rv-water-heater-bypass-valve</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://originrv.com/guides/trailer-brake-adjustment</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -177,4 +176,5 @@
   <url><loc>https://originrv.com/about</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://originrv.com/contact</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://originrv.com/privacy</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://originrv.com/my-rv</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
