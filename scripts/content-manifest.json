@@ -1757,9 +1757,9 @@
     "claims": []
   },
   "tools/solar-sizing.html": {
-    "hash": "b281bec5b0833c1a",
+    "hash": "b82badbbea84b913",
     "status": "verified",
-    "verified_by": "Claude Opus fresh-context review subagent, 2026-12-23: redesign drafted by a separate Opus agent; reviewer's 3 blockers and 5 small items fixed as directed; unverified: Ask The RV Engineer figures, Renogy pages, Cummins page",
+    "verified_by": "Claude Opus fresh-context review subagent, 2026-12-23: vent fan runs all year; counts and text rechecked against code",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
