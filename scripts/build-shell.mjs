@@ -184,7 +184,7 @@ function breadcrumbFor(rel, html) {
   // also left the section crumb as a middle item with no URL (2026-12-18).
   const SECTION_INDEX = {
     'guides/index.html': 'Guides', 'tools/index.html': 'Tools', 'parts/index.html': 'Parts',
-    'manuals/index.html': 'Manuals', 'directory/index.html': 'Directory'
+    'manuals/index.html': 'Manuals', 'directory/index.html': 'Directory', 'checklists/index.html': 'Checklists'
   };
 
   /* A TOOL PAGE'S CRUMB IS THE TOOL'S OWN SHORT NAME, NOT ITS H1 (2026-11-21). All fifteen tool
@@ -219,6 +219,7 @@ function breadcrumbFor(rel, html) {
   else if (rel.startsWith('directory/') && rel !== 'directory/index.html') crumbs.push({ name: 'Directory', href: '/directory/' });
   else if (rel.startsWith('tools/') && rel !== 'tools/index.html') crumbs.push({ name: 'Tools', href: '/tools/' });
   else if (rel.startsWith('parts/') && rel !== 'parts/index.html') crumbs.push({ name: 'Parts', href: '/parts/' });
+  else if (rel.startsWith('checklists/') && rel !== 'checklists/index.html') crumbs.push({ name: 'Checklists', href: '/checklists/' });
   else if (SECTION_INDEX[rel]) crumbs.push({ name: SECTION_INDEX[rel], href: null });
 
   const sys = systems && isGuide ? systems.guides[slug] : null;
@@ -269,7 +270,7 @@ function breadcrumbFor(rel, html) {
     if (!stateName) stateName = stateFile.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
     crumbs.push({ name: stateName, href: null });
   } else if (head && !SECTION_INDEX[rel] && (isGuide || rel.startsWith('guides/') || rel.startsWith('manuals/') ||
-               rel.startsWith('tools/') || rel.startsWith('parts/') || rel === 'directory/index.html')) {
+               rel.startsWith('tools/') || rel.startsWith('parts/') || rel.startsWith('checklists/') || rel === 'directory/index.html')) {
     crumbs.push({ name: TOOL_CRUMB[rel] || head, href: null });
   }
   // The three top-level pages get their crumb by name, not by H1: about's H1 is a sentence
