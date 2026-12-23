@@ -450,17 +450,24 @@
      ]
     },
     {
-     "id": "af-inlet",
-     "text": "Run antifreeze through the city water inlet, using your manual's method",
-     "when": [
-      "antifreeze"
-     ]
-    },
-    {
      "id": "hydro-air",
      "text": "Do not blow air through a hydronic heating system",
      "when": [
       "hydronic+air"
+     ]
+    },
+    {
+     "id": "air-truma",
+     "text": "No air through a Truma heater",
+     "when": [
+      "air+tankless"
+     ]
+    },
+    {
+     "id": "air-tank",
+     "text": "Water heater not bypassed: never go above 30 psi",
+     "when": [
+      "air+tank"
      ]
     },
     {
@@ -472,35 +479,10 @@
      "aff": "blow-out plug, air regulator, compressor, safety glasses"
     },
     {
-     "id": "air-tank",
-     "text": "Water heater not bypassed: never go above 30 psi",
-     "when": [
-      "air+tank"
-     ]
-    },
-    {
-     "id": "air-truma",
-     "text": "No air through a Truma heater",
-     "when": [
-      "air+tankless"
-     ]
-    },
-    {
      "id": "air-taps",
      "text": "With eye and ear protection, open every tap and low-point drain before adding air. Work one drain or tap at a time until only air comes out, then close it",
      "when": [
       "air"
-     ]
-    },
-    {
-     "id": "air-rest",
-     "text": "Do the shower, outdoor shower and toilet the same way, then disconnect",
-     "when": [
-      "air"
-     ],
-     "link": [
-      "guides/winterize-plumbing",
-      "Full walkthrough"
      ]
     },
     {
@@ -538,6 +520,32 @@
      ]
     },
     {
+     "id": "fixtures",
+     "text": "Winterize the outside kitchen, dishwasher and any other water fixture",
+     "when": [
+      "fixtures"
+     ],
+     "aff": "RV antifreeze"
+    },
+    {
+     "id": "af-inlet",
+     "text": "Run antifreeze through the city water inlet, using your manual's method",
+     "when": [
+      "antifreeze"
+     ]
+    },
+    {
+     "id": "air-rest",
+     "text": "Do the shower, outdoor shower and toilet the same way, then disconnect",
+     "when": [
+      "air"
+     ],
+     "link": [
+      "guides/winterize-plumbing",
+      "Full walkthrough"
+     ]
+    },
+    {
      "id": "cassette",
      "text": "Empty the toilet cassette and flush tank and let them dry. No antifreeze unless the maker says so",
      "when": [
@@ -550,14 +558,6 @@
      "when": [
       "composting"
      ]
-    },
-    {
-     "id": "fixtures",
-     "text": "Winterize the outside kitchen, dishwasher and any other water fixture",
-     "when": [
-      "fixtures"
-     ],
-     "aff": "RV antifreeze"
     }
    ]
   },
@@ -606,11 +606,45 @@
    ]
   },
   {
-   "name": "Lock it up",
+   "name": "Clean out the inside",
+   "steps": [
+    {
+     "id": "food",
+     "text": "Remove all food and prop the fridge and freezer doors open"
+    },
+    {
+     "id": "dry",
+     "text": "Clean and dry the inside, and stand cushions on edge",
+     "aff": "moisture absorber"
+    },
+    {
+     "id": "damp",
+     "text": "Leave cabinets and closets open so air can move. In a damp climate, use a moisture absorber, or a dehumidifier that drains outside if there is power",
+     "aff": "moisture absorber, dehumidifier"
+    }
+   ]
+  },
+  {
+   "name": "Shut down fuel and power",
    "steps": [
     {
      "id": "note",
      "text": "Tag the pump switch and water heater: winterized, do not power on"
+    },
+    {
+     "id": "generator",
+     "text": "Winterize the generator as its manual says, including oil and fuel stabilizer",
+     "when": [
+      "generator"
+     ],
+     "aff": "fuel stabilizer"
+    },
+    {
+     "id": "engine",
+     "text": "Winterize the engine: coolant strength, washer fluid and fuel as your manual says",
+     "when": [
+      "motorhome"
+     ]
     },
     {
      "id": "propane",
@@ -625,6 +659,13 @@
      "text": "Before you disconnect the battery, set solar for storage the way your controller maker says",
      "when": [
       "solar"
+     ]
+    },
+    {
+     "id": "lithium",
+     "text": "Store lithium batteries at the charge level your battery maker names",
+     "when": [
+      "lithium"
      ]
     },
     {
@@ -649,21 +690,19 @@
    ]
   },
   {
-   "name": "Inside and outside",
+   "name": "Close it up",
    "steps": [
     {
-     "id": "food",
-     "text": "Remove all food and prop the fridge and freezer doors open"
+     "id": "shut",
+     "text": "Close shades, windows and roof vents, unless your maker says to leave one cracked under a vent cover"
     },
     {
-     "id": "dry",
-     "text": "Clean and dry the inside, and stand cushions on edge",
-     "aff": "moisture absorber"
-    },
-    {
-     "id": "damp",
-     "text": "Leave cabinets and closets open so air can move. In a damp climate, use a moisture absorber, or a dehumidifier that drains outside if there is power",
-     "aff": "moisture absorber, dehumidifier"
+     "id": "canvas",
+     "text": "Dry the canvas fully before closing it",
+     "when": [
+      "canvas",
+      "popup"
+     ]
     },
     {
      "id": "covers",
@@ -691,44 +730,10 @@
      ]
     },
     {
-     "id": "shut",
-     "text": "Close shades, windows and roof vents, unless your maker says to leave one cracked under a vent cover"
-    },
-    {
      "id": "stabs",
      "text": "Do not leave the RV standing on its stabilizer jacks for storage",
      "when": [
       "towable"
-     ]
-    },
-    {
-     "id": "canvas",
-     "text": "Dry the canvas fully before closing it",
-     "when": [
-      "canvas",
-      "popup"
-     ]
-    },
-    {
-     "id": "generator",
-     "text": "Winterize the generator as its manual says, including oil and fuel stabilizer",
-     "when": [
-      "generator"
-     ],
-     "aff": "fuel stabilizer"
-    },
-    {
-     "id": "engine",
-     "text": "Winterize the engine: coolant strength, washer fluid and fuel as your manual says",
-     "when": [
-      "motorhome"
-     ]
-    },
-    {
-     "id": "lithium",
-     "text": "Store lithium batteries at the charge level your battery maker names",
-     "when": [
-      "lithium"
      ]
     }
    ]

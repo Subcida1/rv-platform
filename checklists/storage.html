@@ -104,60 +104,63 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <label data-when="tc b tt"><input type="checkbox" name="has-canvas" value="canvas"> Pop-up roof or tent ends</label>
 </fieldset>
 <p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
-<section><h2>First</h2>
+<section><h2>Before you start</h2>
 <div data-step><label><input type="checkbox" data-id="freeze"> <span>Could it freeze there? Do the winterizing checklist instead, before the first freeze</span></label><a href="checklists/winterize">Winterizing checklist</a></div>
-<div data-step data-when="road"><label><input type="checkbox" data-id="spot"> <span>Pick firm, dry, level ground, away from trees and flood water</span></label></div>
 <div data-step><label><input type="checkbox" data-id="allowed"> <span>Check that the park, city or HOA allows it, and check your insurance still covers it parked</span></label></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="spot"> <span>Pick firm, dry, level ground, away from trees and flood water</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="chock"> <span>Chock the wheels. Do not leave a trailer standing on its stabilizer jacks</span></label></div>
+<div data-step><label><input type="checkbox" data-id="whoff"> <span>Turn off the water heater, gas and electric, and let it cool</span></label></div>
 </section>
-<section><h2>Water and waste</h2>
-<div data-step data-when="standard"><label><input type="checkbox" data-id="dump"> <span>Dump and rinse the black tank, then the gray. Close the valves and cap the outlet</span></label><a href="guides/rv-black-tank-routine">Tank routine</a></div>
+<section><h2>Clean out the inside</h2>
+<div data-step><label><input type="checkbox" data-id="food"> <span>Remove all food, crumbs, medicine and anything that can leak or melt</span></label></div>
+<div data-step><label><input type="checkbox" data-id="fridge"> <span>Turn off, defrost, clean and dry the fridge and freezer</span></label></div>
+<div data-step><label><input type="checkbox" data-id="dry"> <span>Clean and dry everything. Stand cushions and mattresses up</span></label></div>
+</section>
+<section><h2>Empty the water and waste</h2>
+<div data-step data-when="standard"><label><input type="checkbox" data-id="dump"> <span>Dump and rinse the black tank, then the gray. Close the valves</span></label><a href="guides/rv-black-tank-routine">Tank routine</a></div>
 <div data-step data-when="cassette"><label><input type="checkbox" data-id="cassette"> <span>Empty and rinse the cassette and flush tank, and let them dry</span></label></div>
 <div data-step data-when="composting"><label><input type="checkbox" data-id="composting"> <span>Empty and clean the composting toilet as its maker says</span></label></div>
-<div data-step data-when="cassette composting notoilet"><label><input type="checkbox" data-id="gray"> <span>If you have a gray tank, empty it, close the valve and cap the outlet</span></label></div>
-<div data-step><label><input type="checkbox" data-id="whoff"> <span>Turn off the water heater, gas and electric, and the pump and water supply. Let the heater cool</span></label></div>
+<div data-step><label><input type="checkbox" data-id="wateroff"> <span>Turn off the pump and water supply</span></label></div>
 <div data-step data-when="tankheater"><label><input type="checkbox" data-id="heater"> <span>Once it is cool, open a hot tap and the relief valve, then drain the tank heater</span></label><a href="tools/rv-anode-rod">Anode rods</a></div>
 <div data-step data-when="aquahot alde truma"><label><input type="checkbox" data-id="hydronic"> <span>Shut down and drain the hot water side as its maker says. Leave the heating fluid alone</span></label></div>
 <div data-step><label><input type="checkbox" data-id="fresh"> <span>Drain the fresh tank and water lines, then close the drains and taps so bugs stay out</span></label></div>
+<div data-step data-when="cassette composting notoilet"><label><input type="checkbox" data-id="gray"> <span>If you have a gray tank, empty it, close the valve and cap the outlet</span></label></div>
+<div data-step data-when="standard"><label><input type="checkbox" data-id="dumpcap"> <span>Drain any water the taps added to the gray tank, then close the valve and cap the outlet</span></label></div>
 <div data-step><label><input type="checkbox" data-id="traps"> <span>Pour a little water, or RV antifreeze, down each drain so sewer smell stays out</span></label><a href="guides/rv-sewer-smell">Sewer smell</a></div>
 </section>
-<section><h2>Inside</h2>
-<div data-step><label><input type="checkbox" data-id="food"> <span>Remove all food, crumbs, medicine and anything that can leak or melt</span></label></div>
-<div data-step><label><input type="checkbox" data-id="fridge"> <span>Turn off, defrost, clean and dry the fridge and freezer. Prop the doors open</span></label></div>
-<div data-step><label><input type="checkbox" data-id="dry"> <span>Clean and dry everything. Stand cushions and mattresses up</span></label></div>
-<div data-step><label><input type="checkbox" data-id="open"> <span>Leave cabinets and closets open so air can move</span></label></div>
-<div data-step data-when="damp"><label><input type="checkbox" data-id="damp"> <span>Use a moisture absorber, or a dehumidifier that drains outside if there is power</span></label><a href="guides/rv-condensation-inside">Condensation inside</a></div>
-</section>
 <section><h2>Close it up while it still has power</h2>
-<div data-step><label><input type="checkbox" data-id="roof"> <span>From a ladder, check the roof sealant and fix cracks before you walk away</span></label><a href="guides/rv-roof-inspection">Roof inspection</a></div>
+<div data-step data-when="propane"><label><input type="checkbox" data-id="propane"> <span>Turn off every appliance, then close the propane valve at the tank</span></label></div>
 <div data-step data-when="awning"><label><input type="checkbox" data-id="awning"> <span>Dry the awning fully, then roll it up and lock it</span></label><a href="guides/rv-awning-cleaning">Awning cleaning</a></div>
 <div data-step data-when="slides"><label><input type="checkbox" data-id="slides"> <span>Clear the slide tops and bring the slides in, unless your maker says otherwise</span></label></div>
 <div data-step data-when="tc"><label><input type="checkbox" data-id="tcstore"> <span>Truck camper off the truck: lower it onto solid, level supports as its maker says, not up high on its jacks</span></label></div>
+<div data-step><label><input type="checkbox" data-id="fridgeprop"> <span>Prop the fridge and freezer doors open</span></label></div>
+<div data-step><label><input type="checkbox" data-id="open"> <span>Leave cabinets and closets open so air can move</span></label></div>
+<div data-step data-when="damp"><label><input type="checkbox" data-id="damp"> <span>Use a moisture absorber, or a dehumidifier that drains outside if there is power</span></label><a href="guides/rv-condensation-inside">Condensation inside</a></div>
 <div data-step data-when="popup canvas+tc canvas+b"><label><input type="checkbox" data-id="popup"> <span>Dry the canvas fully and shut off everything inside, then fold it and latch the roof</span></label></div>
 <div data-step data-when="canvas+tt"><label><input type="checkbox" data-id="tentstore"> <span>Tent ends: dry the canvas fully, then fold them in and latch them</span></label></div>
 </section>
-<section><h2>Power and propane</h2>
-<div data-step data-when="propane"><label><input type="checkbox" data-id="propane"> <span>Turn off every appliance, then close the propane valve at the tank</span></label></div>
+<section><h2>Fuel and power</h2>
 <div data-step data-when="motorhome"><label><input type="checkbox" data-id="engine"> <span>Outdoors: fill the fuel tank and add stabilizer, then run the engine long enough to move it through. Follow your manual for long storage</span></label></div>
 <div data-step data-when="th"><label><input type="checkbox" data-id="fuelst"> <span>Shut and lock the fuel station, and take out toys and fuel cans</span></label></div>
 <div data-step data-when="generator"><label><input type="checkbox" data-id="gen"> <span>Generator idle more than 120 days: Onan says to change the oil, disconnect its battery, plug the exhaust and shut the fuel valve. Less than that: run it two hours a month at about half load</span></label></div>
 <div data-step data-when="solar"><label><input type="checkbox" data-id="solar"> <span>Set the solar for storage the way your controller maker says</span></label></div>
-<div data-step data-when="road"><label><input type="checkbox" data-id="battery"> <span>Charge the battery, then disconnect it or leave it on a charger made for storage</span></label><a href="guides/battery-winter-storage">Battery storage</a></div>
 <div data-step data-when="lithium"><label><input type="checkbox" data-id="lithium"> <span>Store a lithium battery at the charge level its maker names</span></label></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="battery"> <span>Charge the battery, then disconnect it or leave it on a charger made for storage</span></label><a href="guides/battery-winter-storage">Battery storage</a></div>
 <div data-step><label><input type="checkbox" data-id="mainoff"> <span>Turn off the main breaker and unplug, unless something must stay powered</span></label></div>
 </section>
-<section><h2>Outside</h2>
+<section><h2>Outside, then lock up</h2>
 <div data-step><label><input type="checkbox" data-id="wash"> <span>Wash the outside and let it dry. Wax it if your maker allows it</span></label></div>
 <div data-step data-when="salt"><label><input type="checkbox" data-id="salt"> <span>Rinse the frame and underside with fresh water to get salt off</span></label></div>
 <div data-step data-when="salt+towable"><label><input type="checkbox" data-id="salthitch"> <span>Rinse the hitch too</span></label></div>
+<div data-step><label><input type="checkbox" data-id="roof"> <span>From a ladder, check the roof sealant and fix cracks before you walk away</span></label><a href="guides/rv-roof-inspection">Roof inspection</a></div>
 <div data-step data-when="ac"><label><input type="checkbox" data-id="ac"> <span>Clean the AC filter and cover the roof unit</span></label></div>
 <div data-step><label><input type="checkbox" data-id="vents"> <span>Cover outside appliance vents against bugs and mice, and tag the controls</span></label></div>
 <div data-step><label><input type="checkbox" data-id="gaps"> <span>Seal gaps around pipes and cords. Never block a vent or drain hole</span></label></div>
 <div data-step data-when="dust"><label><input type="checkbox" data-id="dust"> <span>Close every vent and window. Bag or cover the outside filters and air intakes, and tag them</span></label></div>
 <div data-step data-when="wheels"><label><input type="checkbox" data-id="tires"> <span>Set the tires to the right cold pressure, and cover them</span></label><a href="tools/tire-pressure-by-load">Tire pressure by load</a></div>
-<div data-step><label><input type="checkbox" data-id="cover"> <span>Use a breathable, fitted cover, or none</span></label></div>
 <div data-step><label><input type="checkbox" data-id="lock"> <span>Lock doors and bays. Take valuables and papers out</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="hitchlock"> <span>Add a hitch or wheel lock</span></label></div>
+<div data-step><label><input type="checkbox" data-id="cover"> <span>Use a breathable, fitted cover, or none</span></label></div>
 </section>
 <section><h2>While it sits</h2>
 <div data-step><label><input type="checkbox" data-id="visit"> <span>Look in every few weeks for leaks, damp, pests and flat tires</span></label></div>
@@ -220,6 +223,7 @@ function draw(){
   if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  });
  all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
+ all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

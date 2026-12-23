@@ -214,13 +214,36 @@
    "name": "Before you leave",
    "steps": [
     {
-     "id": "fresh",
-     "text": "Fill the fresh tank, and carry extra drinking water. Water is heavy, so stay under your weight limits",
+     "id": "battery",
+     "text": "Charge the house battery fully",
      "link": [
-      "tools/weight-calculator",
-      "Weight calculator"
+      "guides/rv-battery-not-charging",
+      "Battery guide"
+     ]
+    },
+    {
+     "id": "alarms",
+     "text": "Test the smoke, CO and propane alarms",
+     "link": [
+      "guides/rv-propane-detector-beeping",
+      "Propane alarm"
+     ]
+    },
+    {
+     "id": "spare",
+     "text": "Check the spare tire, jack and recovery gear",
+     "link": [
+      "checklists/roadside",
+      "Roadside checklist"
      ],
-     "aff": "water jugs"
+     "aff": "traction boards, tire inflator"
+    },
+    {
+     "id": "genoil",
+     "text": "Carry generator oil",
+     "when": [
+      "generator"
+     ]
     },
     {
      "id": "empty",
@@ -246,12 +269,13 @@
      ]
     },
     {
-     "id": "battery",
-     "text": "Charge the house battery fully",
+     "id": "fresh",
+     "text": "Fill the fresh tank, and carry extra drinking water. Water is heavy, so stay under your weight limits",
      "link": [
-      "guides/rv-battery-not-charging",
-      "Battery guide"
-     ]
+      "tools/weight-calculator",
+      "Weight calculator"
+     ],
+     "aff": "water jugs"
     },
     {
      "id": "propane",
@@ -263,30 +287,6 @@
     {
      "id": "fuel",
      "text": "Fill the fuel tank"
-    },
-    {
-     "id": "genoil",
-     "text": "Carry generator oil",
-     "when": [
-      "generator"
-     ]
-    },
-    {
-     "id": "alarms",
-     "text": "Test the smoke, CO and propane alarms",
-     "link": [
-      "guides/rv-propane-detector-beeping",
-      "Propane alarm"
-     ]
-    },
-    {
-     "id": "spare",
-     "text": "Check the spare tire, jack and recovery gear",
-     "link": [
-      "checklists/roadside",
-      "Roadside checklist"
-     ],
-     "aff": "traction boards, tire inflator"
     }
    ]
   },
@@ -302,8 +302,19 @@
      "text": "Stay out of washes and low ground, and away from dead trees"
     },
     {
+     "id": "out",
+     "text": "Leave yourself a clear way to drive out"
+    },
+    {
      "id": "grass",
      "text": "Do not park a hot exhaust over dry grass"
+    },
+    {
+     "id": "sun",
+     "text": "Point the panels at open sky, out of the shade",
+     "when": [
+      "solar"
+     ]
     },
     {
      "id": "level",
@@ -315,17 +326,6 @@
       "guides/rv-fridge-leveling",
       "Fridge leveling"
      ]
-    },
-    {
-     "id": "sun",
-     "text": "Point the panels at open sky, out of the shade",
-     "when": [
-      "solar"
-     ]
-    },
-    {
-     "id": "out",
-     "text": "Leave yourself a clear way to drive out"
     }
    ]
   },
@@ -451,16 +451,16 @@
      ]
     },
     {
-     "id": "pack",
-     "text": "Pack out all trash and toilet paper"
-    },
-    {
      "id": "notoilet",
      "text": "Use a portable toilet or waste bags and pack it out. Bury waste only where allowed, 6 to 8 inches deep and 200 feet from water",
      "when": [
       "notoilet"
      ],
      "aff": "portable toilet"
+    },
+    {
+     "id": "pack",
+     "text": "Pack out all trash and toilet paper"
     }
    ]
   },
@@ -468,20 +468,20 @@
    "name": "Before you go home",
    "steps": [
     {
-     "id": "firecheck",
-     "text": "Check the fire ring is cold to the touch"
-    },
-    {
-     "id": "clean",
-     "text": "Leave the spot cleaner than you found it"
+     "id": "dumpstop",
+     "text": "Plan a dump station and water stop on the way"
     },
     {
      "id": "walkout",
      "text": "Walk the way out first if it has rained"
     },
     {
-     "id": "dumpstop",
-     "text": "Plan a dump station and water stop on the way"
+     "id": "firecheck",
+     "text": "Check the fire ring is cold to the touch"
+    },
+    {
+     "id": "clean",
+     "text": "Leave the spot cleaner than you found it"
     }
    ]
   }

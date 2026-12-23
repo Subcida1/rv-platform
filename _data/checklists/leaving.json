@@ -229,28 +229,79 @@
  ],
  "groups": [
   {
-   "name": "Inside",
+   "name": "Start outside: cold checks and camp gear",
+   "steps": [
+    {
+     "id": "mtroute",
+     "text": "Check the route for grade, length and width limits, and leave with more than half a tank of fuel",
+     "when": [
+      "mountain"
+     ],
+     "link": [
+      "guides/rv-trip-planner",
+      "Trip planner"
+     ]
+    },
+    {
+     "id": "tires",
+     "text": "Check cold tire pressure and look at lug nuts and tread",
+     "link": [
+      "tools/tire-pressure-by-load",
+      "Pressure by load"
+     ],
+     "aff": "tire gauge, TPMS"
+    },
+    {
+     "id": "fluids",
+     "text": "Check engine oil and coolant and look under for drips",
+     "when": [
+      "motorhome"
+     ]
+    },
+    {
+     "id": "gear",
+     "text": "Stow chairs, mats and grill"
+    },
+    {
+     "id": "awning",
+     "text": "Retract and lock awnings",
+     "when": [
+      "awning"
+     ],
+     "link": [
+      "guides/rv-awning-not-working",
+      "Awning help"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Inside: pack up and shut down",
    "steps": [
     {
      "id": "stow",
-     "text": "Put away loose items; latch cabinets, drawers, fridge and shower doors"
+     "text": "Put away all loose items"
     },
     {
      "id": "stove",
      "text": "Cover the stove, stow the table and lock the TV arm"
     },
     {
-     "id": "dropbed",
-     "text": "Raise the drop-down bed and lock it before driving",
-     "when": [
-      "dropbed"
-     ]
-    },
-    {
      "id": "laundry",
      "text": "Turn off the washer and dryer. Lock the dishwasher shut for travel",
      "when": [
       "laundry"
+     ]
+    },
+    {
+     "id": "antenna",
+     "text": "Lower antennas and satellite dish"
+    },
+    {
+     "id": "dropbed",
+     "text": "Raise the drop-down bed and lock it before driving",
+     "when": [
+      "dropbed"
      ]
     },
     {
@@ -261,31 +312,12 @@
      ]
     },
     {
-     "id": "pump",
-     "text": "Turn off the water pump"
-    },
-    {
      "id": "off",
      "text": "Turn off the air conditioner, furnace, fans and lights"
     },
     {
-     "id": "genoff",
-     "text": "Shut the generator off, unless its manual allows running it on the road",
-     "when": [
-      "generator+motorhome",
-      "generator+tc"
-     ]
-    },
-    {
-     "id": "genofft",
-     "text": "Shut the generator off",
-     "when": [
-      "generator+towable"
-     ]
-    },
-    {
      "id": "windows",
-     "text": "Close and latch windows, skylights and roof vents"
+     "text": "Close and latch windows, skylights and roof vents, and close blinds or curtains"
     },
     {
      "id": "bowl",
@@ -306,11 +338,40 @@
      ]
     },
     {
+     "id": "pump",
+     "text": "Turn off the water pump"
+    },
+    {
      "id": "fridge",
      "text": "Set the fridge the way your manual says for travel",
      "link": [
       "guides/rv-refrigerator-not-cooling",
       "Fridge help"
+     ]
+    },
+    {
+     "id": "seats",
+     "text": "Move the front seats forward before you run the slides in",
+     "when": [
+      "slides+motorhome"
+     ]
+    },
+    {
+     "id": "slidesin",
+     "text": "Clear the floor and slide roofs, and close the windows and cabinet doors in and around the slide room. After rain, let water run off the slide roof as your manual says. Run the slides in and check they are fully in",
+     "when": [
+      "slides"
+     ],
+     "link": [
+      "guides/rv-slide-out-not-working",
+      "Slide help"
+     ]
+    },
+    {
+     "id": "schwintek",
+     "text": "In-wall slides (Schwintek): keep holding the switch for a few seconds after the room stops, until the motors shut off",
+     "when": [
+      "slides"
      ]
     },
     {
@@ -333,34 +394,31 @@
      "aff": "fridge door latch"
     },
     {
-     "id": "seats",
-     "text": "Move the front seats forward before you run the slides in",
+     "id": "genoff",
+     "text": "Shut the generator off, unless its manual allows running it on the road",
      "when": [
-      "slides+motorhome"
+      "generator+motorhome",
+      "generator+tc"
      ]
     },
     {
-     "id": "slidesin",
-     "text": "Clear the floor and slide roofs, and close the windows in the slide room. After rain, let water run off the slide roof as your manual says. Run the slides in and check they are fully in",
+     "id": "genofft",
+     "text": "Shut the generator off",
      "when": [
-      "slides"
-     ],
-     "link": [
-      "guides/rv-slide-out-not-working",
-      "Slide help"
+      "generator+towable"
      ]
     },
     {
-     "id": "schwintek",
-     "text": "In-wall slides (Schwintek): keep holding the switch for a few seconds after the room stops, until the motors shut off",
+     "id": "latchp",
+     "text": "Last look inside before the roof comes down: latch every cabinet, drawer and fridge door",
      "when": [
-      "slides"
+      "popup"
      ]
     }
    ]
   },
   {
-   "name": "Outside",
+   "name": "Outside: unhook and close up",
    "steps": [
     {
      "id": "dump",
@@ -398,12 +456,12 @@
      ]
     },
     {
-     "id": "unplug",
-     "text": "Pedestal breaker off, unplug, and stow the cord and surge protector"
+     "id": "waterx",
+     "text": "Drain, disconnect and stow the water hose, regulator and filter"
     },
     {
-     "id": "waterx",
-     "text": "Disconnect and stow the water hose, regulator and filter"
+     "id": "unplug",
+     "text": "Pedestal breaker off, unplug, and stow the cord and surge protector"
     },
     {
      "id": "propane",
@@ -413,30 +471,11 @@
      ]
     },
     {
-     "id": "awning",
-     "text": "Retract and lock awnings",
-     "when": [
-      "awning"
-     ],
-     "link": [
-      "guides/rv-awning-not-working",
-      "Awning help"
-     ]
-    },
-    {
      "id": "toppers",
      "text": "Check the slide toppers",
      "when": [
       "slides+awning"
      ]
-    },
-    {
-     "id": "antenna",
-     "text": "Lower antennas and satellite dish"
-    },
-    {
-     "id": "gear",
-     "text": "Stow chairs, mats and grill; latch and lock every compartment"
     },
     {
      "id": "popsnow",
@@ -466,7 +505,12 @@
       "canvas+tc",
       "canvas+b"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "Get it ready to roll",
+   "steps": [
     {
      "id": "tcload",
      "text": "Back under the camper on firm, level ground, plug it in and lower it squarely onto the bed",
@@ -480,12 +524,7 @@
      "when": [
       "tc"
      ]
-    }
-   ]
-  },
-  {
-   "name": "Get ready to roll",
-   "steps": [
+    },
     {
      "id": "stabup",
      "text": "Chock the wheels and raise the stabilizers. Leave the tongue jack down until you are hitched",
@@ -577,13 +616,6 @@
      ]
     },
     {
-     "id": "fluids",
-     "text": "Check engine oil and coolant and look under for drips",
-     "when": [
-      "motorhome"
-     ]
-    },
-    {
      "id": "air",
      "text": "Build air pressure, check the warning light and buzzer clear, and do your manual's air brake check",
      "when": [
@@ -598,14 +630,15 @@
      ]
     },
     {
-     "id": "mtroute",
-     "text": "Check the route for grade, length and width limits, and leave with more than half a tank of fuel",
+     "id": "chocks",
+     "text": "Pull forward off any leveling blocks, then pick up the blocks and chocks",
+     "aff": "chocks, blocks"
+    },
+    {
+     "id": "toad",
+     "text": "Hook up the towed car; check its lights, brake and towing gear setting",
      "when": [
-      "mountain"
-     ],
-     "link": [
-      "guides/rv-trip-planner",
-      "Trip planner"
+      "towcar"
      ]
     },
     {
@@ -616,46 +649,34 @@
      ]
     },
     {
-     "id": "stepsin",
-     "text": "Check the entry steps are in",
-     "link": [
-      "guides/rv-entry-steps-not-working",
-      "Step help"
-     ]
-    },
-    {
-     "id": "toad",
-     "text": "Hook up the towed car; check its lights, brake and towing gear setting",
-     "when": [
-      "towcar"
-     ]
-    },
-    {
-     "id": "chocks",
-     "text": "Pick up chocks and leveling blocks",
-     "aff": "chocks, blocks"
-    },
-    {
-     "id": "tires",
-     "text": "Check cold tire pressure and look at lug nuts and tread",
-     "link": [
-      "tools/tire-pressure-by-load",
-      "Pressure by load"
-     ],
-     "aff": "tire gauge, TPMS"
-    },
-    {
      "id": "lights",
      "text": "Test lights and turn signals",
      "when": [
       "road"
      ]
+    }
+   ]
+  },
+  {
+   "name": "Final walkaround",
+   "steps": [
+    {
+     "id": "bays",
+     "text": "Latch and lock every outside compartment"
     },
     {
-     "id": "tbrakes",
-     "text": "Test the trailer brakes",
+     "id": "latch",
+     "text": "Last walk through inside: nothing loose, and every cabinet, drawer, fridge and shower door latched",
      "when": [
-      "towable"
+      "!popup"
+     ]
+    },
+    {
+     "id": "stepsin",
+     "text": "Check the entry steps are in",
+     "link": [
+      "guides/rv-entry-steps-not-working",
+      "Step help"
      ]
     },
     {
@@ -669,6 +690,18 @@
     {
      "id": "count",
      "text": "Count people and pets, lock the entry door and buckle up"
+    }
+   ]
+  },
+  {
+   "name": "On the road",
+   "steps": [
+    {
+     "id": "tbrakes",
+     "text": "Test the trailer brakes",
+     "when": [
+      "towable"
+     ]
     },
     {
      "id": "recheck",

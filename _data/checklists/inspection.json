@@ -442,6 +442,13 @@
    "name": "Power",
    "steps": [
     {
+     "id": "battery",
+     "text": "Read the battery age and look for swelling, leaks and corrosion",
+     "when": [
+      "road"
+     ]
+    },
+    {
      "id": "twelve",
      "text": "On battery only, try the lights, fans, pump and steps",
      "link": [
@@ -481,13 +488,6 @@
      "aff": "outlet tester"
     },
     {
-     "id": "battery",
-     "text": "Read the battery age and look for swelling, leaks and corrosion",
-     "when": [
-      "road"
-     ]
-    },
-    {
      "id": "solar",
      "text": "Check the solar controller shows power coming in while the sun is on the panels",
      "when": [
@@ -496,24 +496,6 @@
      "link": [
       "guides/rv-solar-not-charging",
       "Solar guide"
-     ]
-    },
-    {
-     "id": "inverter",
-     "text": "Unplug from shore power and run a small appliance on the inverter",
-     "when": [
-      "inverter"
-     ]
-    },
-    {
-     "id": "genset",
-     "text": "Outdoors only: start the generator cold, run it under load, and watch for smoke. Note its hours",
-     "when": [
-      "generator"
-     ],
-     "link": [
-      "guides/rv-generator-not-charging",
-      "Generator guide"
      ]
     },
     {
@@ -554,6 +536,24 @@
      "link": [
       "guides/rv-awning-not-working",
       "Awnings"
+     ]
+    },
+    {
+     "id": "genset",
+     "text": "Outdoors only: start the generator cold, run it under load, and watch for smoke. Note its hours",
+     "when": [
+      "generator"
+     ],
+     "link": [
+      "guides/rv-generator-not-charging",
+      "Generator guide"
+     ]
+    },
+    {
+     "id": "inverter",
+     "text": "Unplug from shore power and run a small appliance on the inverter, then plug back in",
+     "when": [
+      "inverter"
      ]
     }
    ]
@@ -750,12 +750,12 @@
    "name": "Before you pay",
    "steps": [
     {
-     "id": "walkaway",
-     "text": "Be ready to walk away from soft floors, wide wall bubbles, frame cracks, a strong mold smell or a title that does not match"
-    },
-    {
      "id": "unseen",
      "text": "Write down anything you could not test, and price it as if it does not work"
+    },
+    {
+     "id": "walkaway",
+     "text": "Be ready to walk away from soft floors, wide wall bubbles, frame cracks, a strong mold smell or a title that does not match"
     },
     {
      "id": "written",
