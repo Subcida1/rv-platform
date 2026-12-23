@@ -227,6 +227,15 @@
     if (bar) bar.innerHTML = !day ? '<b>Nothing added yet</b>' : '<b>' + pl(p) + '</b><span>' + (short.length ? 'Not enough ' + when(short) : 'Enough ' + every) + '</span>';
   }
 
+  /* One tool_result a visit, and only once the person has changed something. */
+  var counted = false;
+  function used() {
+    var day = Math.max.apply(null, ALL.map(current().use));
+    if (counted || !day || !window.RV || !window.RV.track) return;
+    counted = true;
+    window.RV.track('tool_result', { tool: 'solar-sizing', page: location.pathname });
+  }
+
   function act(btn) {
     var d = btn.getAttribute('data-act'), i = +btn.getAttribute('data-i'), a = S.apps[i];
     if (d === 'add') { a.on = 1; a.h = a.h || a.step; }
@@ -248,6 +257,7 @@
     else if (d === 'chem') { S.chem = i; press('s-chem', btn); }
     var id = btn.id;
     draw();
+    if (d !== 'edit') used();
     var el = id && ($(id) || (d === 'preset' ? $('sz-pm') : a && $('sz-t' + i)));
     if (el && el.focus) el.focus({ preventScroll: true });
   }
@@ -267,13 +277,14 @@
     });
     tool.addEventListener('input', function (e) {
       var t = e.target, field = t.getAttribute && t.getAttribute('data-field');
-      if (t.id === 's-wh' || t.id === 's-roof') draw();
+      if (t.id === 's-wh' || t.id === 's-roof') { draw(); used(); }
       else if (field) {
         var a = S.apps[+t.getAttribute('data-i')];
         if (field === 'w') a.w = number(t.value);
         else if (field === 'n') a.n = t.value || APPS[+t.getAttribute('data-i')].n;
         else a.v12 = t.checked;
         draw('apps');          // leave the rows alone so focus and taps survive
+        used();
         var row = t.closest('.sz-app'), small = row && row.querySelector('.sz-name small');
         if (small) small.textContent = subline(a);
         if (field === 'n') row.querySelector('.sz-name b').textContent = a.n;
@@ -319,7 +330,7 @@
       S.extra = null;
       input.value = it.name;
       $('s-place-now').textContent = 'Showing the answer for ' + it.name + '.';
-      close(); input.blur(); draw();
+      close(); input.blur(); draw(); used();
     };
     input.addEventListener('focus', function () { load(); input.select(); });
     input.addEventListener('input', open);

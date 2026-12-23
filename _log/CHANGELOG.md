@@ -14,12 +14,21 @@ No secrets, keys, tokens or customer details in here. This file is committed.
 
 <!-- newest first -->
 
+## 2026-12-23
+
+### infra: Solar sizing and battery runtime report a tool_result event
+- why: Both rebuilt tools were not counting use. Growth plan task 0.1, mcp-bridge #22.
+- expect: No search effect. One tool_result per visit, only after the visitor changes something.
+- files: assets/js/solarsizing.js, assets/js/batteryruntime.js, tools/solar-sizing.html, tools/battery-runtime.html
+- tags: analytics
+- commit: 30d8fea5e (unpushed)
+
 ## 2026-12-22
 
 ### infra: 14 more tools report a tool_result event to Analytics
 - why: Only snow load and solar sizing reported a result, so nobody could say which tools get used. Growth plan task 0.1, mcp-bridge #22.
 - expect: No search effect. Tool results appear in Analytics within a day of publishing. The weight calculator still reports nothing: its source is a separate private build.
-- files: assets/js/*.js (14 tools), tools/*.html (stamps)
+- files: assets/js/*.js (14 tools), tools/*.html (stamps), _log/reports/2026-12-22-baseline.md
 - tags: analytics
 - commit: 57fd522e6 (unpushed)
 

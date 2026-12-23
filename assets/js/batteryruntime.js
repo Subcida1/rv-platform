@@ -187,6 +187,14 @@
     $('bt-bar').innerHTML = t ? '<span>Your battery lasts about</span><b>' + time + '</b>' : '<b>' + (S.ah ? 'Nothing added yet' : 'Type the battery Ah') + '</b>';
   }
 
+  /* One tool_result a visit, and only once the person has changed something. */
+  var counted = false;
+  function used() {
+    if (counted || !(S.ah > 0 && dayWh(S.apps) > 0) || !window.RV || !window.RV.track) return;
+    counted = true;
+    window.RV.track('tool_result', { tool: 'battery-runtime', page: location.pathname });
+  }
+
   function act(btn) {
     var d = btn.getAttribute('data-act'), i = +btn.getAttribute('data-i'), v = btn.getAttribute('data-v'), a = S.apps[i];
     if (d === 'type') S.type = v;
@@ -208,6 +216,7 @@
     }
     var id = btn.id;
     draw();
+    if (d !== 'edit') used();
     var el = id && ($(id) || $('bt-p' + i));
     if (el && el.disabled) el = $(id === 'bt-more' ? 'bt-fewer' : 'bt-more');
     if (el && el.focus) el.focus({ preventScroll: true });
@@ -229,12 +238,13 @@
   });
   tool.addEventListener('input', function (e) {
     var t = e.target, field = t.getAttribute('data-field');
-    if (t.id === 'b-ah') { S.ah = number(t.value); S.own = S.ah > 0; draw('ah'); }
+    if (t.id === 'b-ah') { S.ah = number(t.value); S.own = S.ah > 0; draw('ah'); used(); }
     else if (field) {
       var i = +t.getAttribute('data-i'), a = S.apps[i], row = t.closest('.sz-app');
       if (field === 'w') a.w = number(t.value);
       else a.n = t.value.trim() || APPS[i].n;
       draw('apps');            // leave the rows alone so focus and taps survive
+      used();
       row.querySelector('.sz-name small').textContent = subline(a);
       row.querySelector('.sz-name b').textContent = a.n;
     }
