@@ -1,0 +1,530 @@
+{
+ "id": "cold-living",
+ "title": "Cold weather RV living checklist",
+ "desc": "Tick-off checklist for living in an RV in freezing weather: keep heat, propane, water and sewer working, stop damp, and stay safe from fire and CO.",
+ "back": [
+  "guides/rv-condensation-inside",
+  "Condensation guide"
+ ],
+ "warn": [
+  "Carbon monoxide and fire kill people trying to stay warm.",
+  "Never heat with a stove, grill or outdoor heater. If a CO alarm sounds, get everyone outside and call 911."
+ ],
+ "after": "Your owner's manual wins where it differs. Pipes already froze? Start with <a href=\"guides/freeze-damage-triage\">freeze damage triage</a>. Leaving it empty? Use the <a href=\"checklists/winterize\">winterizing checklist</a>. No heat? <a href=\"/directory/\">Find an RV technician</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "tt",
+     "Travel trailer, hybrid or teardrop",
+     "towable road"
+    ],
+    [
+     "fw",
+     "Fifth wheel",
+     "towable road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "towable road"
+    ],
+    [
+     "popup",
+     "Pop-up, A-frame or folding",
+     "popup towable road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van (Class B)",
+     "motorhome road"
+    ],
+    [
+     "c",
+     "Class C, B+ or Super C",
+     "motorhome road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome road"
+    ],
+    [
+     "pm",
+     "Park model",
+     "pm"
+    ]
+   ]
+  },
+  {
+   "key": "toilet",
+   "label": "Which toilet?",
+   "choices": [
+    [
+     "standard",
+     "Standard (holding tank)"
+    ],
+    [
+     "macerator",
+     "Macerator"
+    ],
+    [
+     "cassette",
+     "Cassette"
+    ],
+    [
+     "composting",
+     "Composting"
+    ],
+    [
+     "notoilet",
+     "None"
+    ]
+   ]
+  },
+  {
+   "key": "water",
+   "label": "How are you getting water?",
+   "choices": [
+    [
+     "hose",
+     "Hose left connected"
+    ],
+    [
+     "tankfill",
+     "Filling the fresh tank"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "propane",
+   "Propane"
+  ],
+  [
+   "slides",
+   "Slide-outs"
+  ],
+  [
+   "tankpads",
+   "Tank heating pads"
+  ],
+  [
+   "truma",
+   "Truma Combi heater"
+  ],
+  [
+   "hydronic",
+   "Hydronic heat (Alde, Aqua-Hot)"
+  ],
+  [
+   "absorption",
+   "Propane or two-way fridge"
+  ],
+  [
+   "lithium",
+   "Lithium battery"
+  ],
+  [
+   "generator",
+   "Generator"
+  ],
+  [
+   "unvented",
+   "Portable propane heater"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Wireless thermometer with an alarm",
+   "note": "Put the sensor where the pipes are.",
+   "when": []
+  },
+  {
+   "item": "CO, smoke and propane alarms",
+   "note": "With spare batteries where they use them.",
+   "when": []
+  },
+  {
+   "item": "Heated drinking water hose",
+   "note": "Made for drinking water.",
+   "when": [
+    "hose"
+   ]
+  },
+  {
+   "item": "Heat tape and pipe insulation",
+   "note": "Rated for the pipe you put it on.",
+   "when": []
+  },
+  {
+   "item": "Skirting",
+   "note": "For longer stays. Never straw or hay bales.",
+   "when": []
+  },
+  {
+   "item": "Humidity meter and dehumidifier",
+   "note": "Damp is the other winter problem.",
+   "when": []
+  },
+  {
+   "item": "Soft snow broom",
+   "note": "For the roof and slide tops, from the ground.",
+   "when": []
+  }
+ ],
+ "groups": [
+  {
+   "name": "Before the cold comes",
+   "steps": [
+    {
+     "id": "limits",
+     "text": "Read the cold weather limits in your manual. A four-season label is not proof"
+    },
+    {
+     "id": "alarms",
+     "text": "Test the smoke, CO and propane alarms, and check their dates",
+     "link": [
+      "guides/rv-propane-detector-beeping",
+      "Propane alarm"
+     ],
+     "aff": "LP and CO alarm, smoke alarm"
+    },
+    {
+     "id": "leak",
+     "text": "Leak test the propane system",
+     "when": [
+      "propane"
+     ],
+     "link": [
+      "guides/rv-propane-leak-test",
+      "Propane leak test"
+     ]
+    },
+    {
+     "id": "furnace",
+     "text": "Run the furnace and check the outside vent for soot or nests. Soot means shut it off and call for service",
+     "link": [
+      "guides/rv-furnace-carbon-monoxide",
+      "Furnace and CO"
+     ]
+    },
+    {
+     "id": "exits",
+     "text": "Make sure the door and exit windows open and everyone can use them"
+    },
+    {
+     "id": "seals",
+     "text": "Fix gaps around doors, windows and slides. Insulate windows, but keep one exit window easy to open",
+     "aff": "window insulation, weather strip"
+    },
+    {
+     "id": "sensor",
+     "text": "Put an alarm thermometer by the water pipes or in the wet bay",
+     "aff": "wireless thermometer"
+    },
+    {
+     "id": "gen",
+     "text": "Use the engine oil weight your generator maker lists for the cold",
+     "when": [
+      "generator"
+     ]
+    },
+    {
+     "id": "engine",
+     "text": "Check coolant strength, washer fluid and the engine battery",
+     "when": [
+      "motorhome"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Heat",
+   "steps": [
+    {
+     "id": "mainoff",
+     "text": "Use the built-in heat as your main heat. On many RVs it also warms the pipes and tanks"
+    },
+    {
+     "id": "steady",
+     "text": "Keep the heat on whenever there is water in the RV, even when you are out"
+    },
+    {
+     "id": "cabinets",
+     "text": "Open the cabinets under sinks so warm air reaches the pipes"
+    },
+    {
+     "id": "electric",
+     "text": "Use an electric heater only as extra: 1,500 watts or less, plugged straight into a wall outlet, clear of bedding, and not left alone",
+     "link": [
+      "tools/shore-power-load",
+      "Shore power load"
+     ],
+     "aff": "electric heater"
+    },
+    {
+     "id": "unvented",
+     "text": "Portable propane heater: only one its maker allows inside, with the vent openings its manual asks for. Never while you sleep",
+     "when": [
+      "unvented"
+     ],
+     "link": [
+      "guides/rv-heating-off-grid",
+      "Heating off grid"
+     ]
+    },
+    {
+     "id": "truma",
+     "text": "Truma Combi: with water in it, keep it powered and heating in a freeze, or drain it",
+     "when": [
+      "truma"
+     ]
+    },
+    {
+     "id": "hydronic",
+     "text": "Hydronic heat: check the fluid level as its maker says, and do not switch it off in a freeze with water in the lines",
+     "when": [
+      "hydronic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Propane",
+   "steps": [
+    {
+     "id": "level",
+     "text": "Check the propane every day and refill early, before half empty if you can",
+     "when": [
+      "propane"
+     ],
+     "aff": "propane level gauge"
+    },
+    {
+     "id": "refill",
+     "text": "Know who refills near you, and their hours before a storm or holiday",
+     "when": [
+      "propane"
+     ]
+    },
+    {
+     "id": "clear",
+     "text": "Keep snow and ice off the tank valve, regulator and every outside appliance vent"
+    }
+   ]
+  },
+  {
+   "name": "Water in",
+   "steps": [
+    {
+     "id": "heated",
+     "text": "Use a heated or insulated drinking water hose, and protect the spigot too. If the power fails, disconnect and drain it",
+     "when": [
+      "hose"
+     ],
+     "aff": "heated water hose"
+    },
+    {
+     "id": "fill",
+     "text": "Fill the fresh tank, then disconnect, drain and put away the hose",
+     "when": [
+      "tankfill"
+     ]
+    },
+    {
+     "id": "pads",
+     "text": "Turn on the tank heating pads as their maker says",
+     "when": [
+      "tankpads"
+     ],
+     "aff": "tank heat pads"
+    },
+    {
+     "id": "tape",
+     "text": "Use only heat tape rated for the pipe. Do not overlap it unless its maker allows that",
+     "aff": "pipe heat tape"
+    }
+   ]
+  },
+  {
+   "name": "Waste out",
+   "steps": [
+    {
+     "id": "valves",
+     "text": "Keep the dump valves shut. Dump when the tanks are about two-thirds full, in the warmest part of the day",
+     "when": [
+      "standard",
+      "macerator"
+     ],
+     "link": [
+      "guides/rv-black-tank-routine",
+      "Tank routine"
+     ]
+    },
+    {
+     "id": "hose",
+     "text": "Let the sewer hose drain fully each time, then put it away",
+     "when": [
+      "standard",
+      "macerator"
+     ]
+    },
+    {
+     "id": "gray",
+     "text": "If you have a gray tank, keep its valve shut between dumps and let the hose drain",
+     "when": [
+      "cassette",
+      "composting",
+      "notoilet"
+     ]
+    },
+    {
+     "id": "cassette",
+     "text": "Keep the cassette and its flush tank from freezing, and empty it often",
+     "when": [
+      "cassette"
+     ]
+    },
+    {
+     "id": "composting",
+     "text": "Empty the liquid bottle often, and keep the toilet somewhere warm",
+     "when": [
+      "composting"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Under and around it",
+   "steps": [
+    {
+     "id": "skirt",
+     "text": "For a long stay, add skirting if the park allows it. Never use straw or hay bales",
+     "aff": "RV skirting"
+    },
+    {
+     "id": "skirtvents",
+     "text": "Never let skirting trap exhaust or propane. Keep furnace, water heater and generator exhaust outside it, and propane tanks in open air"
+    },
+    {
+     "id": "steps",
+     "text": "Keep the steps, door and a path clear of ice",
+     "aff": "ice melt"
+    },
+    {
+     "id": "fridge",
+     "text": "Propane fridge: check its maker's cold weather limit. Some need a cold weather kit",
+     "when": [
+      "absorption"
+     ]
+    },
+    {
+     "id": "lithium",
+     "text": "Do not charge a lithium battery below its maker's temperature limit",
+     "when": [
+      "lithium"
+     ],
+     "link": [
+      "guides/rv-lithium-battery-not-charging",
+      "Lithium charging"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Every day",
+   "steps": [
+    {
+     "id": "damp",
+     "text": "Run a vent fan when you cook or shower, crack a roof vent and wipe wet windows",
+     "link": [
+      "guides/rv-condensation-inside",
+      "Condensation inside"
+     ],
+     "aff": "dehumidifier"
+    },
+    {
+     "id": "behind",
+     "text": "Look behind cushions, under mattresses and in cabinets for damp"
+    },
+    {
+     "id": "temp",
+     "text": "Check the wet bay temperature before bed"
+    }
+   ]
+  },
+  {
+   "name": "Snow and storms",
+   "steps": [
+    {
+     "id": "slides",
+     "text": "Bring the slides in before heavy snow, if you can",
+     "when": [
+      "slides"
+     ]
+    },
+    {
+     "id": "roof",
+     "text": "Clear snow after each storm, from the ground. Do not climb on a snowy roof",
+     "link": [
+      "guides/roof-snow-load",
+      "Roof snow load"
+     ],
+     "aff": "snow broom"
+    },
+    {
+     "id": "popup",
+     "text": "Pop-up roof: do not let snow build up on it, and never lower it with snow on top",
+     "when": [
+      "popup"
+     ]
+    },
+    {
+     "id": "genexh",
+     "text": "Dig the generator exhaust clear before you start it. Never run it near a window or in an enclosed space",
+     "when": [
+      "generator"
+     ]
+    },
+    {
+     "id": "backup",
+     "text": "Have a plan if the power or heat fails: warm clothes, water, and somewhere heated to go. If the heat will stay off in a freeze, drain the water"
+    }
+   ]
+  },
+  {
+   "name": "If a pipe freezes",
+   "steps": [
+    {
+     "id": "off",
+     "text": "Turn off the water and the pump, and open that tap"
+    },
+    {
+     "id": "noheater",
+     "text": "Turn the water heater off until water runs again"
+    },
+    {
+     "id": "thaw",
+     "text": "Warm the area slowly with room heat or a hair dryer. Never use an open flame"
+    },
+    {
+     "id": "check",
+     "text": "When it thaws, turn the water on slowly and look for leaks",
+     "link": [
+      "guides/freeze-damage-triage",
+      "Freeze damage triage"
+     ]
+    }
+   ]
+  }
+ ]
+}

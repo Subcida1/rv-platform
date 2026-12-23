@@ -18,7 +18,7 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
+     "Travel trailer, hybrid or teardrop",
      "towable road"
     ],
     [
@@ -33,7 +33,7 @@
     ],
     [
      "popup",
-     "Pop-up or folding",
+     "Pop-up, A-frame or folding",
      "popup towable road"
     ],
     [
@@ -43,12 +43,12 @@
     ],
     [
      "b",
-     "Camper van",
+     "Camper van (Class B)",
      "motorhome road"
     ],
     [
      "c",
-     "Class C",
+     "Class C, B+ or Super C",
      "motorhome road"
     ],
     [
@@ -60,6 +60,36 @@
      "pm",
      "Park model",
      "pm"
+    ]
+   ]
+  },
+  {
+   "key": "place",
+   "label": "Where are you headed?",
+   "choices": [
+    [
+     "mild",
+     "Mild"
+    ],
+    [
+     "desert",
+     "Desert",
+     "dust"
+    ],
+    [
+     "high",
+     "High mountains",
+     "alt"
+    ],
+    [
+     "wet",
+     "Damp or rainy",
+     "damp"
+    ],
+    [
+     "coast",
+     "The coast",
+     "damp salt"
     ]
    ]
   }
@@ -217,6 +247,96 @@
      "link": [
       "tools/battery-runtime",
       "Battery runtime"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "People and place",
+   "steps": [
+    {
+     "id": "heatill",
+     "text": "Know the signs of heat illness: cramps, heavy sweating, dizziness, headache, weakness, nausea. Get somewhere cool and get medical help. Confusion, fainting or very hot skin: call 911 right away"
+    },
+    {
+     "id": "fans",
+     "text": "Do not count on fans alone once it is 90 degrees inside. Run the AC or go somewhere cooler"
+    },
+    {
+     "id": "meds",
+     "text": "Plan how you will keep medicines cool if the power fails"
+    },
+    {
+     "id": "water",
+     "text": "Carry extra drinking water. Death Valley National Park says at least a gallon per person per day",
+     "when": [
+      "desert"
+     ],
+     "aff": "water containers"
+    },
+    {
+     "id": "wash",
+     "text": "Stay out of washes and canyons when rain is likely",
+     "when": [
+      "desert"
+     ]
+    },
+    {
+     "id": "duststorm",
+     "text": "Dust storm on the road: pull as far off the pavement as you can, stop, turn all lights off, set the parking brake and take your foot off the brake",
+     "when": [
+      "desert"
+     ]
+    },
+    {
+     "id": "dustgen",
+     "text": "Dusty camp: if you have a generator, keep its compartment clean and service its air filter and oil more often",
+     "when": [
+      "dust"
+     ]
+    },
+    {
+     "id": "altfridge",
+     "text": "Above 5,500 feet, Norcold says to run a propane fridge on electric. On gas it may cool poorly or go out. For other brands, check the manual",
+     "when": [
+      "alt"
+     ]
+    },
+    {
+     "id": "altgen",
+     "text": "A generator loses power as you climb, about 3.5% per 1,000 feet for one Onan model. Run fewer appliances",
+     "when": [
+      "alt"
+     ],
+     "link": [
+      "guides/rv-generator-sizing",
+      "Generator sizing"
+     ]
+    },
+    {
+     "id": "humid",
+     "text": "Keep indoor humidity below 60%. Run fans when you cook or shower",
+     "when": [
+      "damp"
+     ],
+     "link": [
+      "guides/rv-condensation-inside",
+      "Condensation inside"
+     ],
+     "aff": "humidity meter, dehumidifier"
+    },
+    {
+     "id": "drywet",
+     "text": "Dry anything wet within 24 to 48 hours, before mold can grow",
+     "when": [
+      "damp"
+     ]
+    },
+    {
+     "id": "salt",
+     "text": "Rinse salt and sand off the body, frame and hitch with fresh water",
+     "when": [
+      "salt"
      ]
     }
    ]

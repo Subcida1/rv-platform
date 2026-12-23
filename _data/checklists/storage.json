@@ -1,0 +1,640 @@
+{
+ "id": "storage",
+ "title": "RV storage checklist",
+ "desc": "Tick-off RV storage checklist for any season: put your RV away clean, dry, charged and safe from pests, then bring it back into use in the right order.",
+ "back": [
+  "guides/battery-winter-storage",
+  "Battery storage"
+ ],
+ "warn": [
+  "Never light an appliance or start a generator with its vent or exhaust still covered.",
+  "Tag anything you cover, plug or shut off, so the next person knows."
+ ],
+ "after": "Your owner's manual wins where it differs. Winterized it? Bring it back with the <a href=\"checklists/spring\">spring checklist</a>. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "tt",
+     "Travel trailer, hybrid or teardrop",
+     "towable road"
+    ],
+    [
+     "fw",
+     "Fifth wheel",
+     "towable road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "towable road"
+    ],
+    [
+     "popup",
+     "Pop-up, A-frame or folding",
+     "popup towable road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van (Class B)",
+     "motorhome road"
+    ],
+    [
+     "c",
+     "Class C, B+ or Super C",
+     "motorhome road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome road"
+    ],
+    [
+     "pm",
+     "Park model",
+     "pm"
+    ]
+   ]
+  },
+  {
+   "key": "toilet",
+   "label": "Which toilet?",
+   "choices": [
+    [
+     "standard",
+     "Standard (holding tank)"
+    ],
+    [
+     "macerator",
+     "Macerator"
+    ],
+    [
+     "cassette",
+     "Cassette"
+    ],
+    [
+     "composting",
+     "Composting"
+    ],
+    [
+     "notoilet",
+     "None"
+    ]
+   ]
+  },
+  {
+   "key": "place",
+   "label": "Where is the RV?",
+   "choices": [
+    [
+     "mild",
+     "Mild and dry"
+    ],
+    [
+     "wet",
+     "Damp or rainy",
+     "damp"
+    ],
+    [
+     "coast",
+     "On the coast",
+     "damp salt"
+    ],
+    [
+     "winterroad",
+     "Salted winter roads",
+     "salt"
+    ],
+    [
+     "desert",
+     "Desert or dusty",
+     "dust"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "tankheater",
+   "Tank water heater"
+  ],
+  [
+   "propane",
+   "Propane"
+  ],
+  [
+   "slides",
+   "Slide-outs"
+  ],
+  [
+   "awning",
+   "Awning"
+  ],
+  [
+   "generator",
+   "Generator"
+  ],
+  [
+   "solar",
+   "Solar"
+  ],
+  [
+   "lithium",
+   "Lithium battery"
+  ],
+  [
+   "hydronic",
+   "Hydronic heat or Truma"
+  ],
+  [
+   "ac",
+   "Air conditioner"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Breathable, fitted RV cover",
+   "note": "Cheap ones trap moisture.",
+   "when": []
+  },
+  {
+   "item": "Battery maintainer",
+   "note": "Made for your battery type.",
+   "when": [
+    "road"
+   ]
+  },
+  {
+   "item": "Moisture absorber or dehumidifier",
+   "note": "For damp places.",
+   "when": [
+    "damp"
+   ]
+  },
+  {
+   "item": "Tire covers",
+   "note": "For tires that sit in the sun.",
+   "when": [
+    "road"
+   ]
+  },
+  {
+   "item": "Tags or tape",
+   "note": "To mark what you shut off or covered.",
+   "when": []
+  }
+ ],
+ "groups": [
+  {
+   "name": "First",
+   "steps": [
+    {
+     "id": "freeze",
+     "text": "Could it freeze there? Do the winterizing checklist instead, before the first freeze",
+     "link": [
+      "checklists/winterize",
+      "Winterizing checklist"
+     ]
+    },
+    {
+     "id": "spot",
+     "text": "Pick firm, dry, level ground, away from trees and flood water",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "allowed",
+     "text": "Check that the park, city or HOA allows it, and check your insurance still covers it parked"
+    },
+    {
+     "id": "chock",
+     "text": "Chock the wheels. Do not leave a trailer standing on its stabilizer jacks",
+     "when": [
+      "towable"
+     ],
+     "aff": "wheel chocks"
+    }
+   ]
+  },
+  {
+   "name": "Water and waste",
+   "steps": [
+    {
+     "id": "dump",
+     "text": "Dump and rinse the black tank, then the gray. Close the valves and cap the outlet",
+     "when": [
+      "standard",
+      "macerator"
+     ],
+     "link": [
+      "guides/rv-black-tank-routine",
+      "Tank routine"
+     ]
+    },
+    {
+     "id": "cassette",
+     "text": "Empty and rinse the cassette and flush tank, and let them dry",
+     "when": [
+      "cassette"
+     ]
+    },
+    {
+     "id": "composting",
+     "text": "Empty and clean the composting toilet as its maker says",
+     "when": [
+      "composting"
+     ]
+    },
+    {
+     "id": "gray",
+     "text": "If you have a gray tank, empty it, close the valve and cap the outlet",
+     "when": [
+      "cassette",
+      "composting",
+      "notoilet"
+     ]
+    },
+    {
+     "id": "whoff",
+     "text": "Turn off the water heater, gas and electric, and the pump and water supply. Let the heater cool"
+    },
+    {
+     "id": "heater",
+     "text": "Once it is cool, open a hot tap and the relief valve, then drain the tank heater",
+     "when": [
+      "tankheater"
+     ],
+     "link": [
+      "tools/rv-anode-rod",
+      "Anode rods"
+     ]
+    },
+    {
+     "id": "hydronic",
+     "text": "Shut down and drain the hot water side as its maker says. Leave the heating fluid alone",
+     "when": [
+      "hydronic"
+     ]
+    },
+    {
+     "id": "fresh",
+     "text": "Drain the fresh tank and water lines, then close the drains and taps so bugs stay out"
+    },
+    {
+     "id": "traps",
+     "text": "Pour a little water, or RV antifreeze, down each drain so sewer smell stays out",
+     "link": [
+      "guides/rv-sewer-smell",
+      "Sewer smell"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Inside",
+   "steps": [
+    {
+     "id": "food",
+     "text": "Remove all food, crumbs, medicine and anything that can leak or melt"
+    },
+    {
+     "id": "fridge",
+     "text": "Turn off, defrost, clean and dry the fridge and freezer. Prop the doors open"
+    },
+    {
+     "id": "dry",
+     "text": "Clean and dry everything. Stand cushions and mattresses up"
+    },
+    {
+     "id": "open",
+     "text": "Leave cabinets and closets open so air can move"
+    },
+    {
+     "id": "damp",
+     "text": "Use a moisture absorber, or a dehumidifier that drains outside if there is power",
+     "when": [
+      "damp"
+     ],
+     "link": [
+      "guides/rv-condensation-inside",
+      "Condensation inside"
+     ],
+     "aff": "moisture absorber, dehumidifier"
+    }
+   ]
+  },
+  {
+   "name": "Close it up while it still has power",
+   "steps": [
+    {
+     "id": "roof",
+     "text": "From a ladder, check the roof sealant and fix cracks before you walk away",
+     "link": [
+      "guides/rv-roof-inspection",
+      "Roof inspection"
+     ],
+     "aff": "roof sealant"
+    },
+    {
+     "id": "awning",
+     "text": "Dry the awning fully, then roll it up and lock it",
+     "when": [
+      "awning"
+     ],
+     "link": [
+      "guides/rv-awning-cleaning",
+      "Awning cleaning"
+     ]
+    },
+    {
+     "id": "slides",
+     "text": "Clear the slide tops and bring the slides in, unless your maker says otherwise",
+     "when": [
+      "slides"
+     ]
+    },
+    {
+     "id": "tcstore",
+     "text": "Truck camper off the truck: lower it onto solid, level supports as its maker says, not up high on its jacks",
+     "when": [
+      "tc"
+     ]
+    },
+    {
+     "id": "popup",
+     "text": "Dry the canvas fully and shut off everything inside, then fold it and latch the roof",
+     "when": [
+      "popup"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Power and propane",
+   "steps": [
+    {
+     "id": "propane",
+     "text": "Turn off every appliance, then close the propane valve at the tank",
+     "when": [
+      "propane"
+     ]
+    },
+    {
+     "id": "engine",
+     "text": "Outdoors: fill the fuel tank and add stabilizer, then run the engine long enough to move it through. Follow your manual for long storage",
+     "when": [
+      "motorhome"
+     ],
+     "aff": "fuel stabilizer"
+    },
+    {
+     "id": "fuelst",
+     "text": "Toy hauler: shut and lock the fuel station, and take out toys and fuel cans",
+     "when": [
+      "th"
+     ]
+    },
+    {
+     "id": "gen",
+     "text": "Generator idle more than 120 days: Onan says to change the oil, disconnect its battery, plug the exhaust and shut the fuel valve. Less than that: run it two hours a month at about half load",
+     "when": [
+      "generator"
+     ],
+     "aff": "generator oil, fuel stabilizer"
+    },
+    {
+     "id": "solar",
+     "text": "Set the solar for storage the way your controller maker says",
+     "when": [
+      "solar"
+     ]
+    },
+    {
+     "id": "battery",
+     "text": "Charge the battery, then disconnect it or leave it on a charger made for storage",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "guides/battery-winter-storage",
+      "Battery storage"
+     ],
+     "aff": "battery maintainer, disconnect switch"
+    },
+    {
+     "id": "lithium",
+     "text": "Store a lithium battery at the charge level its maker names",
+     "when": [
+      "lithium"
+     ]
+    },
+    {
+     "id": "mainoff",
+     "text": "Turn off the main breaker and unplug, unless something must stay powered"
+    }
+   ]
+  },
+  {
+   "name": "Outside",
+   "steps": [
+    {
+     "id": "wash",
+     "text": "Wash the outside and let it dry. Wax it if your maker allows it",
+     "aff": "RV wash, wax"
+    },
+    {
+     "id": "salt",
+     "text": "Rinse the frame, hitch and underside with fresh water to get salt off",
+     "when": [
+      "salt"
+     ],
+     "aff": "rust protection"
+    },
+    {
+     "id": "ac",
+     "text": "Clean the AC filter and cover the roof unit",
+     "when": [
+      "ac"
+     ],
+     "aff": "AC cover"
+    },
+    {
+     "id": "vents",
+     "text": "Cover outside appliance vents against bugs and mice, and tag the controls",
+     "aff": "vent covers"
+    },
+    {
+     "id": "gaps",
+     "text": "Seal gaps around pipes and cords. Never block a vent or drain hole",
+     "aff": "steel wool, sealant"
+    },
+    {
+     "id": "dust",
+     "text": "Close every vent and window. Bag or cover the outside filters and air intakes, and tag them",
+     "when": [
+      "dust"
+     ]
+    },
+    {
+     "id": "tires",
+     "text": "Set the tires to the right cold pressure, and cover them",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "tools/tire-pressure-by-load",
+      "Tire pressure by load"
+     ],
+     "aff": "tire covers"
+    },
+    {
+     "id": "cover",
+     "text": "Use a breathable, fitted cover, or none",
+     "aff": "RV cover"
+    },
+    {
+     "id": "lock",
+     "text": "Lock doors and bays, and add a hitch or wheel lock. Take valuables and papers out",
+     "aff": "hitch lock, wheel lock"
+    }
+   ]
+  },
+  {
+   "name": "While it sits",
+   "steps": [
+    {
+     "id": "visit",
+     "text": "Look in every few weeks for leaks, damp, pests and flat tires"
+    },
+    {
+     "id": "charge",
+     "text": "Check the battery monthly. Recharge lead-acid at 80% or less",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "exercise",
+     "text": "Motorhome: run and drive it about once a month if you can, outdoors only",
+     "when": [
+      "motorhome"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bring it back",
+   "steps": [
+    {
+     "id": "look",
+     "text": "Look for leaks, mold, nests and chewed wires before you turn anything on"
+    },
+    {
+     "id": "mice",
+     "text": "Found droppings? Air out for 30 minutes, wear gloves, soak them with disinfectant for 5 minutes, then wipe. Never sweep or vacuum"
+    },
+    {
+     "id": "uncover",
+     "text": "Take off every vent cover, the air conditioner cover, any bags over filters or air intakes, and the plug from the generator exhaust"
+    },
+    {
+     "id": "btires",
+     "text": "Check tire age, cracks and cold pressure",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "tools/tire-date-code",
+      "Tire date code"
+     ]
+    },
+    {
+     "id": "bbattery",
+     "text": "Reconnect and charge the battery",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "bsolar",
+     "text": "Reconnect the solar after the battery, as your controller manual says",
+     "when": [
+      "solar"
+     ],
+     "link": [
+      "guides/rv-solar-not-charging",
+      "Solar guide"
+     ]
+    },
+    {
+     "id": "bengine",
+     "text": "Check under the hood for nests, then the oil, coolant, belts and hoses, before you start it",
+     "when": [
+      "motorhome"
+     ]
+    },
+    {
+     "id": "baqua",
+     "text": "Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions for the next step",
+     "when": [
+      "hydronic"
+     ]
+    },
+    {
+     "id": "bwater",
+     "text": "Close every drain. Tank heater: refit the plug or rod and close the relief valve. Fill the system, look for leaks, then sanitize and flush",
+     "link": [
+      "guides/de-winterize-rv",
+      "How to sanitize"
+     ]
+    },
+    {
+     "id": "balarms",
+     "text": "Test the smoke, CO and propane alarms",
+     "link": [
+      "guides/rv-propane-detector-beeping",
+      "Propane alarm"
+     ]
+    },
+    {
+     "id": "bleak",
+     "text": "Open the propane slowly and leak test it. Any leak: close it and light nothing",
+     "when": [
+      "propane"
+     ],
+     "link": [
+      "guides/rv-propane-leak-test",
+      "Propane leak test"
+     ]
+    },
+    {
+     "id": "bwh",
+     "text": "Turn on the water heater only after a hot tap runs steadily"
+    },
+    {
+     "id": "bapp",
+     "text": "Then run the fridge, furnace and other appliances, a day before you need them"
+    },
+    {
+     "id": "bbrakes",
+     "text": "Test the lights and brakes before you go on the road",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "guides/rv-pre-trip-walkaround",
+      "Walkaround"
+     ]
+    }
+   ]
+  }
+ ]
+}
