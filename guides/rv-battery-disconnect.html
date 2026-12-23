@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV battery disconnect: why it will not reconnect">
 <meta name="twitter:description" content="RV battery disconnect: the latching relay needs voltage to move, so a flat battery cannot throw the switch that would let it charge, and the lamp lies.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RV battery disconnect: why it will not reconnect","description":"RV battery disconnect: the latching relay needs voltage to move, so a flat battery cannot throw the switch that would let it charge, and the lamp lies.","datePublished":"2026-09-27","dateModified":"2026-12-21","publisher":{"@type":"Organization","name":"OriginRV"},"url":"https://originrv.com/guides/rv-battery-disconnect","author":{"@type":"Organization","name":"OriginRV"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RV battery disconnect: why it will not reconnect","description":"RV battery disconnect: the latching relay needs voltage to move, so a flat battery cannot throw the switch that would let it charge, and the lamp lies.","datePublished":"2026-09-27","dateModified":"2026-12-23","publisher":{"@type":"Organization","name":"OriginRV"},"url":"https://originrv.com/guides/rv-battery-disconnect","author":{"@type":"Organization","name":"OriginRV"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -46,15 +46,16 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="wrap page-intro w-820">
 <a href="/guides/" class="btn btn-ghost back">&#8592; All guides</a>
 <h1>Why an RV battery disconnect will not reconnect</h1>
-<p class="lede">An RV battery disconnect that will not reconnect is usually a battery too flat to move it. The latching relay needs battery voltage to move and will not connect below 10.5 volts, so the fix is to charge or jump the battery directly. The panel lamp shows voltage on the system, not that the battery is connected, and on some coaches the switch also turns off the propane leak detector.</p>
-<p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 21, 2026.</p>
+<p class="lede">An RV battery disconnect that will not reconnect usually means a battery too flat to move it, or a blown fuse on the relay. The latching relay needs battery voltage to move and will not connect below 10.5 volts, so check the two small fuses on it and charge or jump a flat battery directly. The panel lamp shows voltage on the system, not that the battery is connected, and on some coaches the switch also turns off the propane leak detector.</p>
+<p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 23, 2026.</p>
 </div>
 
 <div class="sec prose">
 <div class="wrap narrow">
 
 <nav class="fix-pick" aria-label="What are you seeing?"><p><b>What are you seeing?</b></p>
-<a href="/guides/rv-battery-disconnect#the-catch-22-in-the-maker-s-troubleshooting-table">Switch will not reconnect the battery</a>
+<a href="/guides/rv-battery-disconnect#battery-disconnect-switch-problems">Switch does nothing, or works backwards</a>
+<a href="/guides/rv-battery-disconnect#the-catch-22-in-the-maker-s-troubleshooting-table">Switch will not reconnect a flat battery</a>
 <a href="/guides/rv-battery-disconnect#the-light-does-not-mean-the-battery-is-connected">Light on, but the battery drains</a>
 <a href="/guides/rv-battery-disconnect#the-switch-is-a-documented-reason-a-battery-will-not-charge">Battery will not charge on shore power</a>
 <a href="/guides/rv-battery-disconnect#the-label-means-different-things-on-different-coaches">Which position is "on" or "use"?</a>
@@ -65,12 +66,32 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>A lead-acid battery being jumped or charged is off-gassing hydrogen.</b> One spark while it is gassing is an explosion, and Trojan's rule for charging is: <b>"Charge only in well-ventilated areas. Keep sparks or flames away from a charging battery."</b> Vent the compartment, take rings off, make the last clamp connection on the frame away from the battery rather than on the terminal, and never bridge the posts with a tool, a ring or a hand. If the battery casing is cracked, bulged or warm, do not jump it; replace it.</div>
 
+<h2 id="battery-disconnect-switch-problems">Battery disconnect switch problems</h2>
+<p>These are the checks in Intellitec's own manuals. If your switch or relay is another make, use that maker's.</p>
+<div class="table-scroll"><table>
+<tbody>
+<tr><th>Problem</th><th>What to check</th></tr>
+<tr><td><b>Will not connect or disconnect</b></td><td>The fuses on the relay, then battery voltage, which must be above 10.5 volts, then the wiring. On two-battery panels (BD2 and BD3), the chassis battery cannot be disconnected while the ignition is on.</td></tr>
+<tr><td><b>Works backwards:</b> STORE connects, USE disconnects</td><td>The wires on the relay's S and I terminals are reversed.</td></tr>
+<tr><td><b>12 volt power works, but the light or voltmeter does not</b></td><td>The fuses on the relay.</td></tr>
+<tr><td><b>Light stays on in STORE</b></td><td>Shore power, a generator or a running engine. If none of those is on, check the wiring and the relay fuses.</td></tr>
+</tbody>
+</table></div>
+
+<h3 id="check-the-two-relay-fuses">Check the two fuses on the relay</h3>
+<ol class="fix-steps">
+<li><b>Wear safety glasses and keep tools off the large terminals.</b> Intellitec warns that the system connects directly to the positive battery terminal, and that a short across the battery or to ground "may cause severe damage and injury".</li>
+<li><b>Find the two small fuses on the relay.</b> With the relay's cap at the top, the left fuse feeds the switch that moves the relay. The right one feeds the indicator light and, if fitted, the voltmeter.</li>
+<li><b>Replace a blown fuse with the same type and rating.</b> On the standard relay that is 5 amps. Intellitec's wiring drawing for the 200 amp "Big Boy" relay shows 7.5 amp fuses instead, so go by the manual for your relay.</li>
+<li><b>Fuses good and battery above 10.5 volts? Test the relay coil.</b> Have a helper hold the switch while you measure across the relay's I and S terminals. No voltage: Intellitec says to replace the panel. Voltage there, but the relay does not move: replace the relay.</li>
+</ol>
+
 <h2 id="the-catch-22-in-the-maker-s-troubleshooting-table">The catch-22: the relay needs voltage to move</h2>
 <p>Intellitec's own troubleshooting table: <b>"Pressing 'USE/STORE' switch will not connect the battery. … Battery may be fully discharged. Recharge battery or 'jump' with direct connections."</b> Their threshold: <b>"Relay won't connect/disconnect … Battery voltage below 10.5 volts: recharge battery,"</b> and the larger relay's service manual repeats it, <b>"Check battery voltage, must be greater than 10.5 volts."</b> A battery too flat to move the relay is a battery the switch cannot reconnect.</p>
 <ol class="fix-steps">
 <li><b>Measure the battery voltage at the terminals, not the panel lamp.</b> The lamp reads voltage on the system, not the battery.</li>
 <li><b>Below 10.5 volts, charge or jump the battery directly.</b> The switch will not move until the battery has enough voltage. The words to notice are <b>direct connections</b>. Charging through the coach's own converter may not work, because the open relay sits between the converter and the battery.</li>
-<li><b>Above 10.5 volts, operate the switch, then confirm the relay has actually changed state.</b></li>
+<li><b>Above 10.5 volts, operate the switch, then confirm the relay has actually changed state.</b> If it has not, <a href="/guides/rv-battery-disconnect#check-the-two-relay-fuses">check the two fuses on the relay</a>.</li>
 </ol>
 <p>Coaches with an automatic disconnect module behave the same for a different reason. One Intellitec module <b>"when it senses that the voltage on the battery is less than 12.0 volts… momentarily applies +12 volts to Battery Disconnect relay to disconnect the power"</b>, then blinks an indicator. A system meant to protect the battery from being flattened disconnects at 12 volts and leaves it there.</p>
 
@@ -135,9 +156,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <h3 id="sources">Sources</h3>
 <ul>
-<li><a href="https://intellitec.com/wp-content/uploads/2022/02/53-00066-400-INSTALLATION-GUIDE.pdf" target="_blank" rel="noopener">Intellitec battery disconnect installation guide, 53-00066-400</a>, for what the system is, the remedy when the switch will not connect a discharged battery, the 10.5 volt threshold, the relay position in the battery cable, the charging statement about the USE position, and the indicator light behavior including the note about other 12 volt sources.</li>
-<li><a href="https://intellitec.com/wp-content/uploads/2022/02/53-00507-100-SERVICE-MANUAL.pdf" target="_blank" rel="noopener">Intellitec Battery Disconnect 200 Amp service manual, 53-00507-100</a>, for the latching relay description, the switch direction note, and the 10.5 volt check with the troubleshooting row for a panel light remaining on while the relay is off.</li>
-<li><a href="https://intellitec.com/wp-content/uploads/2022/02/53-00066-100-SERVICE-MANUAL.pdf" target="_blank" rel="noopener">Intellitec battery disconnect service manual, 53-00066-100</a>, for the statement that the relay requires no power to stay open or closed, and the momentary center-off switch description.</li>
+<li><a href="https://intellitec.com/wp-content/uploads/2022/02/53-00066-400-INSTALLATION-GUIDE.pdf" target="_blank" rel="noopener">Intellitec battery disconnect installation guide, 53-00066-400</a>, for what the system is, the remedy when the switch will not connect a discharged battery, the 10.5 volt threshold, replacing relay fuses with the same type and rating, the reversed S and I wires, the ignition interlock, the relay position in the battery cable, the charging statement about the USE position, and the indicator light behavior including the note about other 12 volt sources.</li>
+<li><a href="https://intellitec.com/wp-content/uploads/2022/02/53-00507-100-SERVICE-MANUAL.pdf" target="_blank" rel="noopener">Intellitec Battery Disconnect 200 Amp service manual, 53-00507-100</a>, for the latching relay description, the switch direction note, the 7.5 amp fuses in its wiring drawing, and the 10.5 volt check with the troubleshooting row for a panel light remaining on while the relay is off.</li>
+<li><a href="https://intellitec.com/wp-content/uploads/2022/02/53-00066-100-SERVICE-MANUAL.pdf" target="_blank" rel="noopener">Intellitec battery disconnect service manual, 53-00066-100</a>, for the two 5 amp fuses and what each one feeds, the coil voltage test, the short circuit warning, the statement that the relay requires no power to stay open or closed, and the momentary center-off switch description.</li>
 <li><a href="https://intellitec.com/wp-content/uploads/2022/02/53-00317-100-SERVICE-MANUAL.pdf" target="_blank" rel="noopener">Intellitec Battery Guard service manual, 53-00317-100</a>, for the automatic module that disconnects when battery voltage falls below 12.0 volts.</li>
 <li><a href="https://battlebornbatteries.com/blogs/articles/low-voltage-disconnect" target="_blank" rel="noopener">Battle Born, all about low-voltage disconnect</a>, for waking a lithium battery that its BMS has cut off, and the five day limit.</li>
 <li><a href="https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202026/24Ekko.pdf" target="_blank" rel="noopener">Winnebago Ekko operator's manual</a>, for the solar charge controller feeding the house batteries, the inverter/charger disconnect switch and its battery drain warning, and for the propane gas leak detector being powered by the house batteries, the alarm not working when the disconnect is shut off, and the continuous current draw that can drain the battery in storage.</li>
