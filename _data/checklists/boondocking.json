@@ -1,0 +1,475 @@
+{
+ "id": "boondocking",
+ "title": "RV boondocking checklist",
+ "desc": "Tick-off RV boondocking checklist: plan water, tanks, battery and propane, check the road and local rules, camp safely, and pack out everything.",
+ "back": [
+  "guides/rv-solar-basics",
+  "Solar basics"
+ ],
+ "warn": [
+  "A generator or propane heater can fill an RV with carbon monoxide.",
+  "Test the CO alarm first, keep exhaust away from windows, and never heat with a stove or grill."
+ ],
+ "after": "Your owner's manual wins where it differs. Unhitching and leveling are in the <a href=\"checklists/arriving\">campsite setup</a> list, and packing up is in <a href=\"checklists/leaving\">leaving camp</a>. Freezing nights? See <a href=\"checklists/cold-living\">cold weather living</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "tt",
+     "Travel trailer, hybrid or teardrop",
+     "towable road"
+    ],
+    [
+     "fw",
+     "Fifth wheel",
+     "towable road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "towable road"
+    ],
+    [
+     "popup",
+     "Pop-up, A-frame or folding",
+     "popup towable road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van (Class B)",
+     "motorhome road"
+    ],
+    [
+     "c",
+     "Class C, B+ or Super C",
+     "motorhome road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome road"
+    ]
+   ],
+   "note": "Park model owners: this list is for RVs that travel."
+  },
+  {
+   "key": "toilet",
+   "label": "Which toilet?",
+   "choices": [
+    [
+     "standard",
+     "Standard (holding tank)"
+    ],
+    [
+     "macerator",
+     "Macerator"
+    ],
+    [
+     "cassette",
+     "Cassette"
+    ],
+    [
+     "composting",
+     "Composting"
+    ],
+    [
+     "notoilet",
+     "None"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "propane",
+   "Propane"
+  ],
+  [
+   "generator",
+   "Generator"
+  ],
+  [
+   "solar",
+   "Solar"
+  ],
+  [
+   "lithium",
+   "Lithium battery"
+  ],
+  [
+   "absorption",
+   "Propane or two-way fridge"
+  ],
+  [
+   "compressor",
+   "12V compressor fridge"
+  ],
+  [
+   "inverter",
+   "Inverter"
+  ],
+  [
+   "unvented",
+   "Portable propane heater"
+  ],
+  [
+   "pets",
+   "Pets on board"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Drinking water jugs",
+   "note": "Extra to what is in the tank.",
+   "when": []
+  },
+  {
+   "item": "Battery monitor",
+   "note": "Shows what you really have left.",
+   "when": []
+  },
+  {
+   "item": "Shovel and tire traction boards",
+   "note": "For soft ground.",
+   "when": []
+  },
+  {
+   "item": "Satellite messenger",
+   "note": "For places with no cell signal.",
+   "when": []
+  },
+  {
+   "item": "Portable waste tank",
+   "note": "So you can dump without moving.",
+   "when": [
+    "standard",
+    "macerator"
+   ]
+  },
+  {
+   "item": "Fire pan and bucket",
+   "note": "Where fires are allowed.",
+   "when": []
+  }
+ ],
+ "groups": [
+  {
+   "name": "Plan it",
+   "steps": [
+    {
+     "id": "practice",
+     "text": "Do a practice night with no hookups close to home"
+    },
+    {
+     "id": "rules",
+     "text": "Ask the local land office about stay limits, permits and fire rules. On BLM land the limit is often 14 days in any 28"
+    },
+    {
+     "id": "days",
+     "text": "Work out how many days your water, waste tanks and battery will last",
+     "link": [
+      "tools/battery-runtime",
+      "Battery runtime"
+     ]
+    },
+    {
+     "id": "solarsize",
+     "text": "Check your solar can put back what you use each day",
+     "when": [
+      "solar"
+     ],
+     "link": [
+      "tools/solar-sizing",
+      "Solar sizing"
+     ]
+    },
+    {
+     "id": "road",
+     "text": "Check the road for clearance, soft spots, low branches and room to turn around. Scout it without the RV if you can"
+    },
+    {
+     "id": "weather",
+     "text": "Check the forecast for storms, wind and flash floods"
+    },
+    {
+     "id": "tell",
+     "text": "Tell someone where you will be and when you will be back",
+     "aff": "satellite messenger"
+    }
+   ]
+  },
+  {
+   "name": "Before you leave",
+   "steps": [
+    {
+     "id": "fresh",
+     "text": "Fill the fresh tank, and carry extra drinking water. Water is heavy, so stay under your weight limits",
+     "link": [
+      "tools/weight-calculator",
+      "Weight calculator"
+     ],
+     "aff": "water jugs"
+    },
+    {
+     "id": "empty",
+     "text": "Empty the waste tanks",
+     "link": [
+      "guides/rv-black-tank-routine",
+      "Tank routine"
+     ]
+    },
+    {
+     "id": "cassette",
+     "text": "Start with an empty cassette, and pack a spare if you have one",
+     "when": [
+      "cassette"
+     ],
+     "aff": "spare cassette"
+    },
+    {
+     "id": "composting",
+     "text": "Start with an empty liquid bottle and fresh composting material",
+     "when": [
+      "composting"
+     ]
+    },
+    {
+     "id": "battery",
+     "text": "Charge the house battery fully",
+     "link": [
+      "guides/rv-battery-not-charging",
+      "Battery guide"
+     ]
+    },
+    {
+     "id": "propane",
+     "text": "Fill the propane",
+     "when": [
+      "propane"
+     ]
+    },
+    {
+     "id": "fuel",
+     "text": "Fill the fuel tank, and carry generator oil if you have a generator"
+    },
+    {
+     "id": "alarms",
+     "text": "Test the smoke, CO and propane alarms",
+     "link": [
+      "guides/rv-propane-detector-beeping",
+      "Propane alarm"
+     ]
+    },
+    {
+     "id": "spare",
+     "text": "Check the spare tire, jack and recovery gear",
+     "link": [
+      "checklists/roadside",
+      "Roadside checklist"
+     ],
+     "aff": "traction boards, tire inflator"
+    }
+   ]
+  },
+  {
+   "name": "Pick your spot",
+   "steps": [
+    {
+     "id": "used",
+     "text": "Use a spot that has been camped on before, at least 200 feet from lakes and streams"
+    },
+    {
+     "id": "high",
+     "text": "Stay out of washes and low ground, and away from dead trees"
+    },
+    {
+     "id": "grass",
+     "text": "Do not park a hot exhaust over dry grass"
+    },
+    {
+     "id": "level",
+     "text": "Park level",
+     "when": [
+      "absorption"
+     ],
+     "link": [
+      "guides/rv-fridge-leveling",
+      "Fridge leveling"
+     ]
+    },
+    {
+     "id": "sun",
+     "text": "Point the panels at open sky, out of the shade",
+     "when": [
+      "solar"
+     ]
+    },
+    {
+     "id": "out",
+     "text": "Leave yourself a clear way to drive out"
+    }
+   ]
+  },
+  {
+   "name": "While you are there",
+   "steps": [
+    {
+     "id": "water",
+     "text": "Take short showers and catch the cold water in a jug"
+    },
+    {
+     "id": "watch",
+     "text": "Check the battery and tank levels every day"
+    },
+    {
+     "id": "leadacid",
+     "text": "Do not run a lead-acid battery flat. Recharge before half empty if you can",
+     "link": [
+      "guides/battery-winter-storage",
+      "Battery care"
+     ]
+    },
+    {
+     "id": "lithium",
+     "text": "Do not charge a lithium battery below its maker's temperature limit",
+     "when": [
+      "lithium"
+     ]
+    },
+    {
+     "id": "inverter",
+     "text": "Turn the inverter off when you are not using it",
+     "when": [
+      "inverter"
+     ]
+    },
+    {
+     "id": "comp",
+     "text": "Watch how much battery the 12V fridge uses",
+     "when": [
+      "compressor"
+     ],
+     "link": [
+      "tools/battery-runtime",
+      "Battery runtime"
+     ]
+    },
+    {
+     "id": "alt",
+     "text": "Above 5,500 feet, a propane fridge may cool poorly or go out. Norcold says to use electric if you can",
+     "when": [
+      "absorption"
+     ]
+    },
+    {
+     "id": "gen",
+     "text": "Run the generator outside only, exhaust away from every window, yours and your neighbors'. Follow quiet hours",
+     "when": [
+      "generator"
+     ],
+     "link": [
+      "guides/rv-generator-sizing",
+      "Generator sizing"
+     ]
+    },
+    {
+     "id": "heater",
+     "text": "Portable propane heater: only one its maker allows inside, with the vent openings its manual asks for. Never while you sleep",
+     "when": [
+      "unvented"
+     ],
+     "link": [
+      "guides/rv-heating-off-grid",
+      "Heating off grid"
+     ]
+    },
+    {
+     "id": "fire",
+     "text": "Fires only where allowed, in an existing ring or a pan. Buy wood locally, and put it out until it is cold"
+    },
+    {
+     "id": "food",
+     "text": "Lock up food, trash and anything that smells. In bear country, follow the local rules"
+    },
+    {
+     "id": "pets",
+     "text": "Keep pets leashed, and never leave them in a hot RV",
+     "when": [
+      "pets"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Waste",
+   "steps": [
+    {
+     "id": "gray",
+     "text": "Never drain gray water on the ground unless the local office says you may"
+    },
+    {
+     "id": "dump",
+     "text": "Take black and gray water to a dump station",
+     "when": [
+      "standard",
+      "macerator"
+     ]
+    },
+    {
+     "id": "cassdump",
+     "text": "Empty the cassette only at a dump station or a toilet that allows it",
+     "when": [
+      "cassette"
+     ]
+    },
+    {
+     "id": "compost",
+     "text": "Empty composting toilet waste only where local rules allow",
+     "when": [
+      "composting"
+     ]
+    },
+    {
+     "id": "pack",
+     "text": "Pack out all trash and toilet paper"
+    },
+    {
+     "id": "notoilet",
+     "text": "Use a portable toilet or waste bags and pack it out. Bury waste only where allowed, 6 to 8 inches deep and 200 feet from water",
+     "when": [
+      "notoilet"
+     ],
+     "aff": "portable toilet"
+    }
+   ]
+  },
+  {
+   "name": "Before you go home",
+   "steps": [
+    {
+     "id": "firecheck",
+     "text": "Check the fire ring is cold to the touch"
+    },
+    {
+     "id": "clean",
+     "text": "Leave the spot cleaner than you found it"
+    },
+    {
+     "id": "walkout",
+     "text": "Walk the way out first if it has rained"
+    },
+    {
+     "id": "dumpstop",
+     "text": "Plan a dump station and water stop on the way"
+    }
+   ]
+  }
+ ]
+}

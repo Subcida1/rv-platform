@@ -274,6 +274,12 @@
     for the six sections below it. It is the panel's EXIT, and it now looks like one: same place,
     same divider and same tint as the Tools panel, whose shape T named as the target. */
  '<a class="drop-all" href="' + R(rt.guides) + '">All guides<span class="sm">Every system, written from the symptom</span></a></div></div>' +
+ '<div class="nav-group"><a class="nav-link" href="' + R('checklists/') + '">Checklists</a>' +
+ '<div class="drop">' +
+ dropLink('checklists/leaving', 'Leaving camp', 'Secure, unhook, hitch and check') +
+ dropLink('checklists/arriving', 'Arriving at camp', 'Level, chock and hook up') +
+ dropLink('checklists/winterize', 'Winterize', 'Drain and protect before a freeze') +
+ '<a class="drop-all" href="' + R('checklists/') + '">All checklists<span class="sm">Travel days, seasons and upkeep</span></a></div></div>' +
  '<div class="nav-group"><a class="nav-link" href="' + R(rt.parts) + '">Parts</a>' +
  /* THE PARTS MENU CARRIES PARTS. It used to list "Guides" and "Manuals", which both
     have their own top-level menus two items to the right, so the menu spent its
@@ -357,6 +363,10 @@
    ['Body, slides and jacks', rt.guides + '#body-slides-and-jacks'],
    ['Tires, towing and weight', rt.guides + '#tires-towing-and-weight'],
    ['Winter storage', rt.guides + '#winter-storage']]) +
+ mmGroup('Checklists', 'checklists/', [['All checklists', 'checklists/'],
+   ['Leaving camp', 'checklists/leaving'], ['Arriving at camp', 'checklists/arriving'],
+   ['Spring', 'checklists/spring'], ['Summer', 'checklists/summer'], ['Winterize', 'checklists/winterize'],
+   ['Monthly', 'checklists/monthly'], ['Every three months', 'checklists/quarterly'], ['Yearly', 'checklists/yearly'], ['Boondocking', 'checklists/boondocking'], ['Living in the cold', 'checklists/cold-living'], ['Storage', 'checklists/storage'], ['Used RV inspection', 'checklists/inspection'], ['New RV walkthrough', 'checklists/delivery'], ['Roadside', 'checklists/roadside'], ['Get out fast', 'checklists/emergency']]) +
  mmGroup('Parts', rt.parts, [['Every RV part', rt.parts],
    ['Towing and running gear', rt.parts + '#towing-and-running-gear'],
    ['Power and electrical', rt.parts + '#power-and-electrical'],

@@ -18,7 +18,7 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
+     "Travel trailer, hybrid or teardrop",
      "towable road"
     ],
     [
@@ -33,7 +33,7 @@
     ],
     [
      "popup",
-     "Pop-up or folding",
+     "Pop-up, A-frame or folding",
      "popup towable road"
     ],
     [
@@ -43,12 +43,12 @@
     ],
     [
      "b",
-     "Camper van",
+     "Camper van (Class B)",
      "motorhome road"
     ],
     [
      "c",
-     "Class C",
+     "Class C, B+ or Super C",
      "motorhome road"
     ],
     [
@@ -60,6 +60,36 @@
      "pm",
      "Park model",
      "pm"
+    ]
+   ]
+  },
+  {
+   "key": "place",
+   "label": "Where is the RV?",
+   "choices": [
+    [
+     "mild",
+     "Mild and dry"
+    ],
+    [
+     "wet",
+     "Damp or rainy",
+     "damp"
+    ],
+    [
+     "coast",
+     "On the coast",
+     "damp salt"
+    ],
+    [
+     "winterroad",
+     "Salted winter roads",
+     "salt"
+    ],
+    [
+     "desert",
+     "Desert or dusty",
+     "dust"
     ]
    ]
   }
@@ -130,8 +160,23 @@
      "aff": "sealant"
     },
     {
+     "id": "wax",
+     "text": "Wax the outside in spring and fall, if your maker allows it",
+     "when": [
+      "salt"
+     ],
+     "aff": "RV wax"
+    },
+    {
      "id": "vents",
      "text": "Check roof, fridge and tank vents for cracks and blockages (every six months)"
+    },
+    {
+     "id": "acdust",
+     "text": "Clean dust from the AC filter and the outside fridge and furnace vents",
+     "when": [
+      "dust"
+     ]
     }
    ]
   },
@@ -140,7 +185,7 @@
    "steps": [
     {
      "id": "sanitize",
-     "text": "Remove the water filter, then sanitize and flush the fresh water system (every three months of use)",
+     "text": "Remove the water filter, then sanitize and flush the fresh water system (every three months of use). Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions",
      "link": [
       "guides/de-winterize-rv",
       "How to sanitize"
@@ -161,6 +206,18 @@
   {
    "name": "Running gear",
    "steps": [
+    {
+     "id": "rust",
+     "text": "With the wheels chocked, look for rust on the frame, hitch, steps and fittings. Never get under an RV held up by jacks",
+     "when": [
+      "salt"
+     ],
+     "link": [
+      "guides/rv-frame-cracks",
+      "Frame cracks"
+     ],
+     "aff": "rust treatment"
+    },
     {
      "id": "brakes",
      "text": "Have a technician test and adjust the trailer brakes (every 3 months or 3,000 miles)",

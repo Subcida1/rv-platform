@@ -134,6 +134,23 @@ def pages():
         # The parts reference. Added 2026-10-03 with the hub: the index is a hand-kept list,
         # so a new section page is invisible to site search until it is named here.
         ("parts/index.html", "Every RV part", "all parts index reference list every component"),
+        ("checklists/index.html", "RV checklists", "checklist list departure setup winterize spring summer monthly yearly maintenance"),
+        ("checklists/leaving.html", "RV departure checklist", "checklist leaving"),
+        ("checklists/arriving.html", "RV campsite setup checklist", "checklist arriving"),
+        ("checklists/winterize.html", "RV winterizing checklist", "checklist winterize"),
+        ("checklists/spring.html", "RV spring checklist", "checklist spring"),
+        ("checklists/summer.html", "RV summer checklist", "checklist summer"),
+        ("checklists/monthly.html", "RV monthly checklist", "checklist monthly"),
+        ("checklists/quarterly.html", "RV quarterly checklist", "checklist quarterly"),
+        ("checklists/boondocking.html", "Boondocking checklist", "checklist boondocking"),
+        ("checklists/cold-living.html", "Living in the cold checklist", "checklist cold-living"),
+        ("checklists/storage.html", "Storage checklist", "checklist storage"),
+        ("checklists/inspection.html", "Used RV inspection checklist", "checklist inspection"),
+        ("checklists/delivery.html", "New RV walkthrough checklist", "checklist delivery"),
+        ("checklists/roadside.html", "Roadside checklist", "checklist roadside"),
+        ("checklists/emergency.html", "Get out fast checklist", "checklist emergency"),
+        ("checklists/yearly.html", "RV annual checklist", "checklist yearly"),
+
     ]:
         p = ROOT / name
         if not p.exists():

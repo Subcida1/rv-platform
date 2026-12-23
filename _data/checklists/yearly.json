@@ -18,7 +18,7 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
+     "Travel trailer, hybrid or teardrop",
      "towable road"
     ],
     [
@@ -33,7 +33,7 @@
     ],
     [
      "popup",
-     "Pop-up or folding",
+     "Pop-up, A-frame or folding",
      "popup towable road"
     ],
     [
@@ -43,12 +43,12 @@
     ],
     [
      "b",
-     "Camper van",
+     "Camper van (Class B)",
      "motorhome road"
     ],
     [
      "c",
-     "Class C",
+     "Class C, B+ or Super C",
      "motorhome road"
     ],
     [
@@ -73,7 +73,7 @@
     ],
     [
      "tankless",
-     "Tankless"
+     "Tankless or Truma"
     ],
     [
      "noheater",
@@ -98,6 +98,22 @@
   [
    "generator",
    "Generator"
+  ],
+  [
+   "aquahot",
+   "Aqua-Hot heating"
+  ],
+  [
+   "alde",
+   "Alde heating"
+  ],
+  [
+   "airbrake",
+   "Air brakes"
+  ],
+  [
+   "fishhouse",
+   "Fish house or drop-down frame"
   ]
  ],
  "gear": [
@@ -212,7 +228,7 @@
     },
     {
      "id": "tankless",
-     "text": "Descale and service the tankless heater as its maker says",
+     "text": "Descale and service the tankless heater as its maker says. Truma Combi: descale the tank with citric acid once or twice a year",
      "link": [
       "manuals/water-and-plumbing",
       "Heater manuals"
@@ -221,6 +237,20 @@
       "tankless"
      ],
      "aff": "descaler"
+    },
+    {
+     "id": "aqservice",
+     "text": "Aqua-Hot with a diesel burner: have the yearly tune-up done, with a new nozzle and fuel filter",
+     "when": [
+      "aquahot"
+     ]
+    },
+    {
+     "id": "aldefluid",
+     "text": "Alde: have the glycol fluid changed every two years",
+     "when": [
+      "alde"
+     ]
     }
    ]
   },
@@ -264,7 +294,7 @@
     },
     {
      "id": "lift",
-     "text": "Service the lift system and check springs and cables",
+     "text": "Have the lift system serviced, including its springs and cables",
      "when": [
       "canvas",
       "popup"
@@ -275,6 +305,31 @@
      "text": "Check axle bolts, lug nuts and brake wear",
      "when": [
       "towable"
+     ]
+    },
+    {
+     "id": "frame",
+     "text": "Have the frame and welds checked for cracks and rust",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "guides/rv-frame-cracks",
+      "Frame cracks"
+     ]
+    },
+    {
+     "id": "airbrake",
+     "text": "Have a heavy truck shop service the air brakes and air dryer",
+     "when": [
+      "airbrake"
+     ]
+    },
+    {
+     "id": "fish",
+     "text": "Check every winch, cable, clamp and pivot, or the pump, cylinders and hoses. Replace worn parts before you lift the frame",
+     "when": [
+      "fishhouse"
      ]
     },
     {

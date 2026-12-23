@@ -10,7 +10,7 @@
   "A trailer or camper can roll or drop on you.",
   "Set the brake or chocks before unhitching, and never get under it on jacks or stabilizers alone."
  ],
- "after": "Your owner's manual wins where it differs. Packing up later? Use the <a href=\"checklists/leaving\">leaving camp checklist</a>. Something not working? <a href=\"/directory/\">Find an RV technician</a>.",
+ "after": "Your owner's manual wins where it differs. Packing up later? Use the <a href=\"checklists/leaving\">leaving camp checklist</a>. No hookups? See <a href=\"checklists/boondocking\">boondocking</a>. Freezing? See <a href=\"checklists/cold-living\">cold weather living</a>. Something not working? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
    "key": "type",
@@ -18,7 +18,7 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
+     "Travel trailer, hybrid or teardrop",
      "towable road"
     ],
     [
@@ -33,7 +33,7 @@
     ],
     [
      "popup",
-     "Pop-up or folding",
+     "Pop-up, A-frame or folding",
      "popup towable road"
     ],
     [
@@ -43,12 +43,12 @@
     ],
     [
      "b",
-     "Camper van",
+     "Camper van (Class B)",
      "motorhome road"
     ],
     [
      "c",
-     "Class C",
+     "Class C, B+ or Super C",
      "motorhome road"
     ],
     [
@@ -114,6 +114,14 @@
   [
    "generator",
    "Generator"
+  ],
+  [
+   "fishhouse",
+   "Fish house or drop-down frame"
+  ],
+  [
+   "tentends",
+   "Fold-out tent ends"
   ]
  ],
  "gear": [
@@ -163,7 +171,11 @@
     },
     {
      "id": "walk",
-     "text": "Walk the site: low branches, posts, broken glass, firm ground, room for slides and awning"
+     "text": "Walk the site: low branches, posts, broken glass, firm, dry ground, room for slides and awning"
+    },
+    {
+     "id": "grass",
+     "text": "Do not park a hot exhaust over dry grass"
     },
     {
      "id": "reach",
@@ -206,6 +218,13 @@
      "aff": "leveling blocks"
     },
     {
+     "id": "fishside",
+     "text": "Fish house: level it side to side with solid wood under the frame before you unhitch",
+     "when": [
+      "fishhouse"
+     ]
+    },
+    {
      "id": "chock",
      "text": "Chock the wheels on both sides, front and back, before unhitching",
      "when": [
@@ -224,7 +243,7 @@
     },
     {
      "id": "fwunhitch",
-     "text": "Fifth wheel: lower the landing gear onto pads and take the weight, set the truck in park with the brake on, lower the tailgate, unplug the power and breakaway cables, and open the hitch handle. Make sure nobody is between or in front, then drive out slowly",
+     "text": "Fifth wheel: put the truck in park with the brake on. Lower the landing gear onto pads and take the weight, lower the tailgate, unplug the power and breakaway cables, and open the hitch handle. Make sure nobody is between or in front, then drive out slowly",
      "when": [
       "fw",
       "th"
@@ -232,13 +251,20 @@
     },
     {
      "id": "auto",
-     "text": "Run the leveling jacks before opening slides, unless your manual says otherwise",
+     "text": "Run the leveling jacks before opening slides, unless your manual says otherwise. Keep people and pets clear, and never lift the wheels off the ground",
      "when": [
       "autolevel"
      ],
      "link": [
       "guides/rv-leveling-jacks-not-working",
       "Jack help"
+     ]
+    },
+    {
+     "id": "fish",
+     "text": "Fish house: once the truck is clear, check the cables and clamps. Take up the cable slack until the winches hold the weight, then pull the safety pins. Let the hitch winch down first, then the side winches. Hydraulic: take the weight off the hitch pin, pull it, then lower. Keep hands and feet clear, and follow your manual on wheel chocks. Skip the jack steps below",
+     "when": [
+      "fishhouse"
      ]
     },
     {
@@ -277,6 +303,13 @@
      "text": "Pull out the bunks, set their supports, latch the door and secure the canvas. Hard-sided folding: raise and latch the walls",
      "when": [
       "popup"
+     ]
+    },
+    {
+     "id": "tentends",
+     "text": "Fold-out tent ends: once it is level and steady, open them and set every support before anyone climbs in",
+     "when": [
+      "tentends"
      ]
     }
    ]
@@ -345,13 +378,27 @@
    "steps": [
     {
      "id": "slides",
-     "text": "Remove slide locks, check inside and out for room, then run the slides out",
+     "text": "Close the windows in the slide room and any outside doors it could hit. Motorhome: move the front seats forward. Remove slide locks, check inside and out for room, then run the slides out",
      "when": [
       "slides"
      ],
      "link": [
       "guides/rv-slide-out-not-working",
       "Slide help"
+     ]
+    },
+    {
+     "id": "schwintek",
+     "text": "In-wall slides (Schwintek): keep holding the switch for a few seconds after the room stops, until the motors shut off",
+     "when": [
+      "slides"
+     ]
+    },
+    {
+     "id": "fishair",
+     "text": "Fish house: before you cook or heat, open the fresh air window a little and unlock the stove vent damper",
+     "when": [
+      "fishhouse"
      ]
     },
     {
@@ -405,6 +452,11 @@
      "when": [
       "th"
      ]
+    },
+    {
+     "id": "food",
+     "text": "Keep food and trash sealed so mice stay out. In bear country, follow the park's food storage rules",
+     "aff": "sealed food bins"
     }
    ]
   }

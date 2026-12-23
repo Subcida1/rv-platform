@@ -17,9 +17,69 @@
     "claims": []
   },
   "checklists/arriving.html": {
-    "hash": "de7325b3a56c780a",
+    "hash": "3b8a20575a83a625",
     "status": "verified",
-    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: PASS",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/boondocking.html": {
+    "hash": "013f67cd11de2b43",
+    "status": "verified",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/cold-living.html": {
+    "hash": "f13f88c16f5899ea",
+    "status": "verified",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/delivery.html": {
+    "hash": "fd5cb52fe160eca1",
+    "status": "verified",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/emergency.html": {
+    "hash": "71f1ad85bbe339db",
+    "status": "verified",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/index.html": {
+    "hash": "dd75e5a24f1e918d",
+    "status": "verified",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/inspection.html": {
+    "hash": "02c6dc441332758f",
+    "status": "verified",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
@@ -27,9 +87,9 @@
     "claims": []
   },
   "checklists/leaving.html": {
-    "hash": "1691376bec4213bd",
+    "hash": "ac6b4c5db9a37d19",
     "status": "verified",
-    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: PASS",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
@@ -37,9 +97,9 @@
     "claims": []
   },
   "checklists/monthly.html": {
-    "hash": "3a417caec9503f11",
+    "hash": "0780ee9bd8c27afb",
     "status": "verified",
-    "verified_by": "Fixes reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
@@ -47,9 +107,19 @@
     "claims": []
   },
   "checklists/quarterly.html": {
-    "hash": "0140de320bb25d0c",
+    "hash": "3a18fc3061e708b1",
     "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/roadside.html": {
+    "hash": "c8ce7646d379fb2c",
+    "status": "verified",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
@@ -57,9 +127,19 @@
     "claims": []
   },
   "checklists/spring.html": {
-    "hash": "8b66a790f34335a5",
+    "hash": "8394c3f9e28cb607",
     "status": "verified",
-    "verified_by": "Fixes reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
+    "verified_at": "2026-12-22",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "checklists/storage.html": {
+    "hash": "95936f1567c59d69",
+    "status": "verified",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
@@ -67,9 +147,9 @@
     "claims": []
   },
   "checklists/summer.html": {
-    "hash": "d1436f11df1e9a94",
+    "hash": "f1b4bcc34a0d60e6",
     "status": "verified",
-    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: PASS",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
@@ -77,9 +157,9 @@
     "claims": []
   },
   "checklists/winterize.html": {
-    "hash": "82d7431e52af52a2",
+    "hash": "e2f24154fe1db639",
     "status": "verified",
-    "verified_by": "Fixes reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
@@ -87,9 +167,9 @@
     "claims": []
   },
   "checklists/yearly.html": {
-    "hash": "0b36919d9a8a5289",
+    "hash": "ce512b3c4eea8d96",
     "status": "verified",
-    "verified_by": "Fixes reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
+    "verified_by": "Drafted and reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
