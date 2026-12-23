@@ -639,7 +639,7 @@
     "claims": []
   },
   "guides/rv-awning-not-working.html": {
-    "hash": "20f8aad58509d92d",
+    "hash": "8b440dfaca23341e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -647,11 +647,11 @@
     "spec": "_specs/rv-awning-not-working.md",
     "spec_waived": false,
     "claims": [],
-    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
-    "invalidated_at": "2026-12-09"
+    "invalidated_by": "Safety-four review 2026-12-23: only the lines changed by d32537f17 were checked, by Opus 5.6 against the opened maker documents: PASS after fixes. The rest of the page still needs a whole-page verification",
+    "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-disconnect.html": {
-    "hash": "3b69819ea745a07b",
+    "hash": "600f933a1962c576",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -659,8 +659,8 @@
     "spec": null,
     "spec_waived": true,
     "claims": "74f9b7b4567ac58a",
-    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
-    "invalidated_at": "2026-12-09"
+    "invalidated_by": "Safety-four review 2026-12-23: only the lines changed by d32537f17 were checked, by Opus 5.6 against the opened maker documents: PASS after fixes. The rest of the page still needs a whole-page verification",
+    "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-not-charging.html": {
     "hash": "3a7dc1eaa33f3ad7",
@@ -902,7 +902,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-leveling-jacks-not-working.html": {
-    "hash": "d501bb4f9f6fea3d",
+    "hash": "2b7e07ecca633d2d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -910,8 +910,8 @@
     "spec": "_specs/rv-leveling-jacks-not-working.md",
     "spec_waived": false,
     "claims": "1880dbae7019e467",
-    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
-    "invalidated_at": "2026-12-09"
+    "invalidated_by": "Safety-four review 2026-12-23: only the lines changed by d32537f17 were checked, by Opus 5.6 against the opened maker documents: PASS after fixes. The rest of the page still needs a whole-page verification",
+    "invalidated_at": "2026-12-23"
   },
   "guides/rv-lights-not-working.html": {
     "hash": "995871823c2a02d4",
@@ -1132,7 +1132,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "dc46541e0f1e8e68",
+    "hash": "72537af2aa982c99",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1140,8 +1140,8 @@
     "spec": "_specs/rv-tire-replacement.md",
     "spec_waived": false,
     "claims": "12f7a8379a3ca6a4",
-    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
-    "invalidated_at": "2026-12-09"
+    "invalidated_by": "Safety-four review 2026-12-23: only the lines changed by d32537f17 were checked, by Opus 5.6 against the opened maker documents: PASS after fixes. The rest of the page still needs a whole-page verification",
+    "invalidated_at": "2026-12-23"
   },
   "guides/rv-toilet-not-flushing.html": {
     "hash": "1cca7fe1b207e225",
