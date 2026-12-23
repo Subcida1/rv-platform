@@ -59,35 +59,38 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="sec prose">
  <div class="wrap narrow" id="cl">
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>A trailer or camper can roll or drop on you.</b> Set the brake or chocks before unhitching, and never get under it on jacks or stabilizers alone.</div>
+<b>A trailer or camper can roll or drop on you.</b> Set the brake or chocks before you unhitch or level, and never get under it on jacks or stabilizers alone.</div>
 <fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="tt" data-tags="towable road" checked> Travel trailer, hybrid or teardrop</label>
-<label><input type="radio" name="type" value="fw" data-tags="towable road"> Fifth wheel</label>
-<label><input type="radio" name="type" value="th" data-tags="towable road"> Toy hauler</label>
-<label><input type="radio" name="type" value="popup" data-tags="popup towable road"> Pop-up, A-frame or folding</label>
+<label><input type="radio" name="type" value="tt" data-tags="bumper towable wheels road" checked> Travel trailer, hybrid or teardrop</label>
+<label><input type="radio" name="type" value="fw" data-tags="fifth towable wheels road"> Fifth wheel</label>
+<label><input type="radio" name="type" value="th" data-tags="wheels road"> Toy hauler</label>
+<label><input type="radio" name="type" value="popup" data-tags="popup bumper towable wheels road"> Pop-up, A-frame or folding</label>
 <label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
-<label><input type="radio" name="type" value="b" data-tags="motorhome road"> Camper van (Class B)</label>
-<label><input type="radio" name="type" value="c" data-tags="motorhome road"> Class C, B+ or Super C</label>
-<label><input type="radio" name="type" value="a" data-tags="motorhome road"> Class A</label>
+<label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
+<label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
+<label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
 <p>Park model owners: this list is for RVs that travel.</p>
 </fieldset>
-<fieldset><legend>Which toilet?</legend>
-<label><input type="radio" name="toilet" value="standard" checked> Standard (holding tank)</label>
-<label><input type="radio" name="toilet" value="macerator"> Macerator</label>
-<label><input type="radio" name="toilet" value="cassette"> Cassette</label>
-<label><input type="radio" name="toilet" value="composting"> Composting</label>
-<label><input type="radio" name="toilet" value="notoilet"> None</label>
+<fieldset data-when="th"><legend>What kind of toy hauler?</legend>
+<label><input type="radio" name="hitch" value="bumper" data-tags="towable" checked> Bumper pull</label>
+<label><input type="radio" name="hitch" value="fifth" data-tags="towable"> Fifth wheel</label>
+<label><input type="radio" name="hitch" value="thm" data-tags="motorhome bigmotor"> Motorhome with a garage</label>
+</fieldset>
+<fieldset><legend>Do you have a black tank?</legend>
+<label><input type="radio" name="toilet" value="standard" checked> Yes</label>
+<label><input type="radio" name="toilet" value="cassette"> No (cassette, composting or no toilet)</label>
 </fieldset>
 <fieldset><legend>Does your RV have any of these?</legend>
-<label><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
+<label data-when="tt fw th popup tc c a"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
 <label><input type="checkbox" name="has-awning" value="awning"> Awning</label>
-<label><input type="checkbox" name="has-autolevel" value="autolevel"> Powered leveling jacks</label>
+<label data-when="tt fw th b c a"><input type="checkbox" name="has-autolevel" value="autolevel"> Powered leveling jacks</label>
 <label><input type="checkbox" name="has-tankheater" value="tankheater"> Tank water heater</label>
 <label><input type="checkbox" name="has-propane" value="propane"> Propane</label>
-<label><input type="checkbox" name="has-towcar" value="towcar"> A towed car</label>
-<label><input type="checkbox" name="has-generator" value="generator"> Generator</label>
-<label><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
-<label><input type="checkbox" name="has-tentends" value="tentends"> Fold-out tent ends</label>
+<label data-when="motorhome tc"><input type="checkbox" name="has-towcar" value="towcar"> A car you tow behind</label>
+<label data-when="!pm"><input type="checkbox" name="has-generator" value="generator"> Generator</label>
+<label data-when="tt fw th+towable"><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
+<label data-when="tt"><input type="checkbox" name="has-tentends" value="tentends"> Fold-out tent ends</label>
+<label data-when="tc b"><input type="checkbox" name="has-canvas" value="canvas"> Pop-up roof</label>
 </fieldset>
 <p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
 <section><h2>Before you park</h2>
@@ -100,30 +103,33 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </section>
 <section><h2>Park and level</h2>
 <div data-step data-when="motorhome tc"><label><input type="checkbox" data-id="brake"> <span>Set the parking brake</span></label></div>
-<div data-step data-when="towable"><label><input type="checkbox" data-id="side"> <span>Level side to side with blocks before unhitching</span></label><a href="guides/rv-fridge-leveling">Why level matters</a></div>
+<div data-step data-when="towable+!fishhouse"><label><input type="checkbox" data-id="side"> <span>Level side to side with blocks before unhitching</span></label><a href="guides/rv-fridge-leveling">Why level matters</a></div>
 <div data-step data-when="fishhouse"><label><input type="checkbox" data-id="fishside"> <span>Fish house: level it side to side with solid wood under the frame before you unhitch</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="chock"> <span>Chock the wheels on both sides, front and back, before unhitching</span></label></div>
-<div data-step data-when="tt popup th"><label><input type="checkbox" data-id="bumper"> <span>Bumper pull: with the coupler still latched, raise the tongue jack to take the load off any weight distribution bars, then remove them. Lower the jack to free the coupler, unlatch it, and raise it clear of the ball. Unhook the chains, breakaway cable and plug before you drive away</span></label></div>
-<div data-step data-when="fw th"><label><input type="checkbox" data-id="fwunhitch"> <span>Fifth wheel: put the truck in park with the brake on. Lower the landing gear onto pads and take the weight, lower the tailgate, unplug the power and breakaway cables, and open the hitch handle. Make sure nobody is between or in front, then drive out slowly</span></label></div>
+<div data-step data-when="bumper"><label><input type="checkbox" data-id="bumper"> <span>With the coupler still latched, raise the tongue jack to take the load off any weight distribution bars, then remove them. Lower the jack to free the coupler, unlatch it, and raise it clear of the ball. Unhook the chains, breakaway cable and plug before you drive away</span></label></div>
+<div data-step data-when="fifth"><label><input type="checkbox" data-id="fwunhitch"> <span>Put the truck in park with the brake on. Lower the landing gear onto pads and take the weight, lower the tailgate, unplug the power and breakaway cables, and open the hitch handle. Make sure nobody is between or in front, then drive out slowly</span></label></div>
 <div data-step data-when="autolevel"><label><input type="checkbox" data-id="auto"> <span>Run the leveling jacks before opening slides, unless your manual says otherwise. Keep people and pets clear, and never lift the wheels off the ground</span></label><a href="guides/rv-leveling-jacks-not-working">Jack help</a></div>
-<div data-step data-when="fishhouse"><label><input type="checkbox" data-id="fish"> <span>Fish house: once the truck is clear, check the cables and clamps. Take up the cable slack until the winches hold the weight, then pull the safety pins. Let the hitch winch down first, then the side winches. Hydraulic: take the weight off the hitch pin, pull it, then lower. Keep hands and feet clear, and follow your manual on wheel chocks. Skip the jack steps below</span></label></div>
-<div data-step data-when="towable"><label><input type="checkbox" data-id="frontback"> <span>Level front to back first, by hand or with powered jacks. Then lower the stabilizers onto pads. Stabilizers steady it; they do not lift it</span></label></div>
-<div data-step data-when="motorhome b tc"><label><input type="checkbox" data-id="levelm"> <span>Check it is level; use blocks if you need them</span></label></div>
+<div data-step data-when="fishhouse"><label><input type="checkbox" data-id="fish"> <span>Fish house: once the truck is clear, check the cables and clamps. Take up the cable slack until the winches hold the weight, then pull the safety pins. Let the hitch winch down first, then the side winches. Hydraulic: take the weight off the hitch pin, pull it, then lower. Keep hands and feet clear, and follow your manual on wheel chocks.</span></label></div>
+<div data-step data-when="towable+!autolevel+!fishhouse"><label><input type="checkbox" data-id="frontback"> <span>Level front to back first. Then lower the stabilizers onto pads. Stabilizers steady it; they do not lift it</span></label></div>
+<div data-step data-when="towable+autolevel+!fishhouse"><label><input type="checkbox" data-id="stabdown"> <span>Lower any stabilizers onto pads. They steady it; they do not lift it</span></label></div>
+<div data-step data-when="motorhome+!autolevel tc"><label><input type="checkbox" data-id="levelm"> <span>Check it is level; use blocks if you need them</span></label></div>
 <div data-step data-when="tc"><label><input type="checkbox" data-id="tcunload"> <span>If you unload the camper, do it only on firm, level ground with pads under the jacks. Never be inside while it is raised off the truck</span></label></div>
 <div data-step data-when="popup"><label><input type="checkbox" data-id="popraise"> <span>Release the roof latches, raise halfway, check it is even, then raise fully</span></label></div>
 <div data-step data-when="popup"><label><input type="checkbox" data-id="popbunks"> <span>Pull out the bunks, set their supports, latch the door and secure the canvas. Hard-sided folding: raise and latch the walls</span></label></div>
+<div data-step data-when="canvas+tc canvas+b"><label><input type="checkbox" data-id="poproof"> <span>Raise the pop-up roof once the RV is level, the way its manual says</span></label></div>
 <div data-step data-when="tentends"><label><input type="checkbox" data-id="tentends"> <span>Fold-out tent ends: once it is level and steady, open them and set every support before anyone climbs in</span></label></div>
 </section>
 <section><h2>Hookups</h2>
 <div data-step><label><input type="checkbox" data-id="ems"> <span>With the pedestal breaker off, plug in the surge protector or EMS. Turn the breaker on and check it shows no faults</span></label></div>
 <div data-step><label><input type="checkbox" data-id="power"> <span>Turn the breaker off again, plug in the RV, then turn it back on</span></label><a href="tools/shore-power-load">What the hookup can run</a></div>
 <div data-step><label><input type="checkbox" data-id="water"> <span>Connect the pressure regulator, filter and drinking water hose</span></label><a href="guides/rv-water-pressure">Water pressure</a></div>
-<div data-step data-when="standard macerator"><label><input type="checkbox" data-id="sewer"> <span>Connect the sewer hose with a steady downhill run. Keep the black valve closed until the tank is nearly full</span></label><a href="guides/rv-black-tank">Tank help</a></div>
+<div data-step data-when="standard"><label><input type="checkbox" data-id="sewer"> <span>Connect the sewer hose with a steady downhill run. Keep the black valve closed until the tank is nearly full</span></label><a href="guides/rv-black-tank">Tank help</a></div>
 <div data-step><label><input type="checkbox" data-id="alarms"> <span>Test the smoke, CO and propane alarms</span></label><a href="guides/rv-propane-detector-beeping">Alarm help</a></div>
 <div data-step data-when="propane"><label><input type="checkbox" data-id="propane"> <span>Open the propane valve slowly</span></label><a href="guides/rv-propane-leak-test">Smell gas?</a></div>
 </section>
 <section><h2>Inside and out</h2>
-<div data-step data-when="slides"><label><input type="checkbox" data-id="slides"> <span>Close the windows in the slide room and any outside doors it could hit. Motorhome: move the front seats forward. Remove slide locks, check inside and out for room, then run the slides out</span></label><a href="guides/rv-slide-out-not-working">Slide help</a></div>
+<div data-step data-when="slides+motorhome"><label><input type="checkbox" data-id="seats"> <span>Move the front seats forward before you run the slides out</span></label></div>
+<div data-step data-when="slides"><label><input type="checkbox" data-id="slides"> <span>Close the windows in the slide room and any outside doors it could hit. Remove slide locks, check inside and out for room, then run the slides out</span></label><a href="guides/rv-slide-out-not-working">Slide help</a></div>
 <div data-step data-when="slides"><label><input type="checkbox" data-id="schwintek"> <span>In-wall slides (Schwintek): keep holding the switch for a few seconds after the room stops, until the motors shut off</span></label></div>
 <div data-step data-when="fishhouse"><label><input type="checkbox" data-id="fishair"> <span>Fish house: before you cook or heat, open the fresh air window a little and unlock the stove vent damper</span></label></div>
 <div data-step><label><input type="checkbox" data-id="fridge"> <span>Set the fridge to shore power or propane and check that it starts cooling</span></label><a href="guides/rv-refrigerator-not-cooling">Fridge help</a></div>
@@ -132,7 +138,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="steps"> <span>Lower the entry steps and check they are solid</span></label></div>
 <div data-step data-when="awning"><label><input type="checkbox" data-id="awning"> <span>Put out the awning, and bring it in for wind, storms or when you leave</span></label><a href="guides/rv-awning-not-working">Awning help</a></div>
 <div data-step data-when="generator"><label><input type="checkbox" data-id="genexh"> <span>If you run the generator, keep its exhaust away from windows and neighbors, with CO alarms working</span></label></div>
-<div data-step data-when="th"><label><input type="checkbox" data-id="ramp"> <span>Toy hauler patio: with the trailer level and stabilizers down, attach and clip both ramp cables, set any support legs, and latch the side step and railings before anyone goes on it. Stay under the patio weight limit in your manual</span></label></div>
+<div data-step data-when="th"><label><input type="checkbox" data-id="ramp"> <span>Toy hauler patio: with the RV level and any stabilizers down, attach and clip both ramp cables, set any support legs, and latch the side step and railings before anyone goes on it. Stay under the patio weight limit in your manual</span></label></div>
 <div data-step><label><input type="checkbox" data-id="food"> <span>Keep food and trash sealed so mice stay out. In bear country, follow the park's food storage rules</span></label></div>
 </section>
 <p><button type="button" class="btn btn-ghost" id="cl-reset">Clear all ticks</button></p>
@@ -143,7 +149,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <li data-when="towable"><b>Wheel chocks.</b> Enough to block front and back on both sides.</li>
 <li><b>Water pressure regulator and filter.</b> Campground pressure varies a lot.</li>
 <li><b>Drinking water hose.</b> Keep it only for fresh water.</li>
-<li data-when="standard macerator"><b>Sewer hose and support.</b> The support keeps a downhill run.</li>
+<li data-when="standard"><b>Sewer hose and support.</b> The support keeps a downhill run.</li>
 </ul>
 <p>Your owner's manual wins where it differs. Packing up later? Use the <a href="checklists/leaving">leaving camp checklist</a>. No hookups? See <a href="checklists/boondocking">boondocking</a>. Freezing? See <a href="checklists/cold-living">cold weather living</a>. Something not working? <a href="/directory/">Find an RV technician</a>.</p>
  </div>
@@ -160,8 +166,19 @@ try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
 all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
 function draw(){
- var on={};all('fieldset input:checked').forEach(function(i){[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- all('[data-when]').forEach(function(el){el.hidden=!el.dataset.when.split(' ').some(function(w){return on[w]})});
+ var on={};
+ // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
+ function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
+ // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
+ all('fieldset').forEach(function(f){
+  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
+  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
+  var radio=ins[0].type==='radio';
+  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
+  f.hidden=!shown||!open.length||(radio&&open.length<2);
+  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
+ });
+ all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

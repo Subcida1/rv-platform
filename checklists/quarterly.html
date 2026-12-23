@@ -61,27 +61,31 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>A wet roof is slippery and a fall is serious.</b> Use a free-standing stepladder, and do not walk a roof that is not built for it.</div>
 <fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="tt" data-tags="towable road" checked> Travel trailer, hybrid or teardrop</label>
-<label><input type="radio" name="type" value="fw" data-tags="towable road"> Fifth wheel</label>
-<label><input type="radio" name="type" value="th" data-tags="towable road"> Toy hauler</label>
-<label><input type="radio" name="type" value="popup" data-tags="popup towable road"> Pop-up, A-frame or folding</label>
+<label><input type="radio" name="type" value="tt" data-tags="bumper towable wheels road" checked> Travel trailer, hybrid or teardrop</label>
+<label><input type="radio" name="type" value="fw" data-tags="fifth towable wheels road"> Fifth wheel</label>
+<label><input type="radio" name="type" value="th" data-tags="wheels road"> Toy hauler</label>
+<label><input type="radio" name="type" value="popup" data-tags="popup bumper towable wheels road"> Pop-up, A-frame or folding</label>
 <label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
-<label><input type="radio" name="type" value="b" data-tags="motorhome road"> Camper van (Class B)</label>
-<label><input type="radio" name="type" value="c" data-tags="motorhome road"> Class C, B+ or Super C</label>
-<label><input type="radio" name="type" value="a" data-tags="motorhome road"> Class A</label>
+<label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
+<label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
+<label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
 <label><input type="radio" name="type" value="pm" data-tags="pm"> Park model</label>
 </fieldset>
+<fieldset data-when="th"><legend>What kind of toy hauler?</legend>
+<label><input type="radio" name="hitch" value="bumper" data-tags="towable" checked> Bumper pull</label>
+<label><input type="radio" name="hitch" value="fifth" data-tags="towable"> Fifth wheel</label>
+<label><input type="radio" name="hitch" value="thm" data-tags="motorhome bigmotor"> Motorhome with a garage</label>
+</fieldset>
 <fieldset><legend>Where is the RV?</legend>
-<label><input type="radio" name="place" value="mild" checked> Mild and dry</label>
-<label><input type="radio" name="place" value="wet" data-tags="damp"> Damp or rainy</label>
+<label><input type="radio" name="place" value="mild" checked> Mild, dry or damp</label>
 <label><input type="radio" name="place" value="coast" data-tags="damp salt"> On the coast</label>
-<label><input type="radio" name="place" value="winterroad" data-tags="salt"> Salted winter roads</label>
+<label data-when="!pm"><input type="radio" name="place" value="winterroad" data-tags="salt"> Salted winter roads</label>
 <label><input type="radio" name="place" value="desert" data-tags="dust"> Desert or dusty</label>
 </fieldset>
 <fieldset><legend>Does your RV have any of these?</legend>
-<label><input type="checkbox" name="has-locks" value="locks"> Keyed entry and baggage locks</label>
-<label><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
-<label><input type="checkbox" name="has-canvas" value="canvas"> Pop-up lift or bunks</label>
+<label data-when="tt fw th popup tc c a pm"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
+<label data-when="tc b tt"><input type="checkbox" name="has-canvas" value="canvas"> Pop-up roof or tent ends</label>
+<label data-when="fw b c a"><input type="checkbox" name="has-aquahot" value="aquahot"> Aqua-Hot heating</label>
 </fieldset>
 <p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
 <section><h2>Roof and seals</h2>
@@ -92,17 +96,19 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="dust"><label><input type="checkbox" data-id="acdust"> <span>Clean dust from the AC filter and the outside fridge and furnace vents</span></label></div>
 </section>
 <section><h2>Water</h2>
-<div data-step><label><input type="checkbox" data-id="sanitize"> <span>Remove the water filter, then sanitize and flush the fresh water system (every three months of use). Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions</span></label><a href="guides/de-winterize-rv">How to sanitize</a></div>
+<div data-step data-when="aquahot"><label><input type="checkbox" data-id="aqbleach"> <span>Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions</span></label></div>
+<div data-step><label><input type="checkbox" data-id="sanitize"> <span>Remove the water filter, then sanitize and flush the fresh water system (every three months of use).</span></label><a href="guides/de-winterize-rv">How to sanitize</a></div>
 <div data-step><label><input type="checkbox" data-id="filter"> <span>Replace the water filter cartridge (every six to 12 months)</span></label><a href="tools/rv-water-filter">Which filter fits</a></div>
 </section>
 <section><h2>Running gear</h2>
-<div data-step data-when="salt"><label><input type="checkbox" data-id="rust"> <span>With the wheels chocked, look for rust on the frame, hitch, steps and fittings. Never get under an RV held up by jacks</span></label><a href="guides/rv-frame-cracks">Frame cracks</a></div>
-<div data-step data-when="towable"><label><input type="checkbox" data-id="brakes"> <span>Have a technician test and adjust the trailer brakes (every 3 months or 3,000 miles)</span></label><a href="directory/">Find a technician</a></div>
-<div data-step data-when="towable"><label><input type="checkbox" data-id="flex"> <span>Grease the axle equalizer every 3,500 miles, if it has a fitting</span></label></div>
+<div data-step data-when="salt"><label><input type="checkbox" data-id="rust"> <span>With the wheels chocked, look for rust on the frame, steps and fittings. Never get under an RV held up by jacks</span></label><a href="guides/rv-frame-cracks">Frame cracks</a></div>
+<div data-step data-when="salt+towable"><label><input type="checkbox" data-id="rusthitch"> <span>Look for rust on the hitch</span></label></div>
+<div data-step data-when="towable"><label><input type="checkbox" data-id="brakes"> <span>If it has trailer brakes, have a technician test and adjust them (every 3 months or 3,000 miles)</span></label><a href="directory/">Find a technician</a></div>
+<div data-step data-when="tt fw th+towable"><label><input type="checkbox" data-id="flex"> <span>Tandem axles: grease the axle equalizer every 3,500 miles, if it has a fitting</span></label></div>
 <div data-step data-when="motorhome"><label><input type="checkbox" data-id="chassis"> <span>Check your chassis maker's schedule for oil, coolant and brakes</span></label><a href="guides/rv-chassis-battery-and-charging">Chassis battery</a></div>
 </section>
 <section><h2>Doors</h2>
-<div data-step data-when="locks"><label><input type="checkbox" data-id="locks"> <span>Spray the entry and baggage locks lightly with silicone (every six months)</span></label></div>
+<div data-step><label><input type="checkbox" data-id="locks"> <span>Spray the entry and baggage locks lightly with silicone (every six months)</span></label></div>
 <div data-step><label><input type="checkbox" data-id="hinges"> <span>Lubricate door hinges, steps and window latches as your manual names</span></label></div>
 <div data-step data-when="slides"><label><input type="checkbox" data-id="slideseals"> <span>Inspect and treat the slide seals</span></label><a href="guides/rv-slide-out-leaking">Slide seals</a></div>
 <div data-step data-when="canvas popup"><label><input type="checkbox" data-id="bunks"> <span>Lubricate the bunk slides and lift parts</span></label></div>
@@ -114,7 +120,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <li><b>Roof and wall sealant.</b> Match what is already there.</li>
 <li><b>Fresh water sanitizer or unscented bleach.</b> </li>
 <li><b>Water filter cartridge.</b> </li>
-<li data-when="locks"><b>Silicone spray.</b> For locks.</li>
+<li><b>Silicone spray.</b> For locks.</li>
 </ul>
 <p>Your owner's manual wins where it differs. Also see the <a href="checklists/monthly">monthly</a> and <a href="checklists/yearly">yearly</a> checklists, and keep a log: some makers ask for one on warranty claims. Want it done for you? <a href="/directory/">Find an RV technician</a>.</p>
  </div>
@@ -131,8 +137,19 @@ try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
 all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
 function draw(){
- var on={};all('fieldset input:checked').forEach(function(i){[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- all('[data-when]').forEach(function(el){el.hidden=!el.dataset.when.split(' ').some(function(w){return on[w]})});
+ var on={};
+ // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
+ function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
+ // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
+ all('fieldset').forEach(function(f){
+  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
+  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
+  var radio=ins[0].type==='radio';
+  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
+  f.hidden=!shown||!open.length||(radio&&open.length<2);
+  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
+ });
+ all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

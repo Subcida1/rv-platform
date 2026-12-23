@@ -19,22 +19,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -44,22 +44,46 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
      "Park model",
      "pm"
+    ]
+   ]
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
     ]
    ]
   },
@@ -97,7 +121,8 @@
   ],
   [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a"
   ],
   [
    "awning",
@@ -109,7 +134,8 @@
   ],
   [
    "towcar",
-   "A towed car"
+   "A car you tow behind",
+   "motorhome tc"
   ]
  ],
  "gear": [
@@ -213,16 +239,37 @@
     },
     {
      "id": "leaverv",
-     "text": "Wildfire: leave the trailer or large RV behind and go in a car or truck. A stalled RV can block the road for everyone",
+     "text": "Wildfire: leave the trailer behind and go in your tow vehicle. A stalled RV can block the road for everyone",
      "when": [
-      "wildfire"
+      "wildfire+towable"
+     ]
+    },
+    {
+     "id": "leavemh",
+     "text": "Wildfire: leave a large motorhome behind and go in a car or truck. A stalled RV can block the road for everyone",
+     "when": [
+      "wildfire+motorhome"
+     ]
+    },
+    {
+     "id": "leavetc",
+     "text": "Wildfire: leave a large RV behind and go in a car or truck. A stalled RV can block the road for everyone",
+     "when": [
+      "wildfire+tc"
+     ]
+    },
+    {
+     "id": "leavepm",
+     "text": "Wildfire: leave the park model and go in a car or truck",
+     "when": [
+      "wildfire+pm"
      ]
     },
     {
      "id": "earlyrv",
      "text": "Flood or hurricane: move the RV only if you are days ahead, the roads are open and officials say it is fine. Otherwise leave it",
      "when": [
-      "flood"
+      "flood+road"
      ]
     },
     {
@@ -274,7 +321,7 @@
      "id": "tanks",
      "text": "Empty the waste tanks if you have hours to spare",
      "when": [
-      "flood"
+      "flood+road"
      ]
     },
     {
@@ -299,9 +346,16 @@
    "steps": [
     {
      "id": "towcar",
-     "text": "Take the car, not the motorhome, if you have one",
+     "text": "Take the car, not the motorhome",
      "when": [
-      "towcar"
+      "towcar+motorhome"
+     ]
+    },
+    {
+     "id": "towcartc",
+     "text": "Take the car, not the truck camper",
+     "when": [
+      "towcar+tc"
      ]
     },
     {
@@ -374,7 +428,14 @@
      "id": "ash",
      "text": "After a fire, look for heat damage to tires, hoses, wires and propane lines before you use anything",
      "when": [
-      "wildfire"
+      "wildfire+road"
+     ]
+    },
+    {
+     "id": "ashpm",
+     "text": "After a fire, look for heat damage to hoses, wires and propane lines before you use anything",
+     "when": [
+      "wildfire+pm"
      ]
     },
     {
@@ -386,7 +447,17 @@
     },
     {
      "id": "pro",
-     "text": "If it was hit, burned or flooded, have the brakes, wiring and propane checked before you use or move it"
+     "text": "If it was hit, burned or flooded, have the brakes, wiring and propane checked before you use or move it",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "propm",
+     "text": "If it was hit, burned or flooded, have the wiring and propane checked before you use it",
+     "when": [
+      "pm"
+     ]
     },
     {
      "id": "genafter",

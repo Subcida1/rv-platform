@@ -19,22 +19,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -44,17 +44,17 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
@@ -84,7 +84,8 @@
     [
      "winterroad",
      "Salted winter roads",
-     "salt"
+     "salt",
+     "!pm"
     ],
     [
      "desert",
@@ -97,11 +98,13 @@
  "extras": [
   [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a"
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "ac",
@@ -109,7 +112,8 @@
   ],
   [
    "steps",
-   "Power or folding entry steps"
+   "Power or folding entry steps",
+   "!pm"
   ],
   [
    "heat",
@@ -117,15 +121,18 @@
   ],
   [
    "aquahot",
-   "Aqua-Hot heating"
+   "Aqua-Hot heating",
+   "fw b c a"
   ],
   [
    "alde",
-   "Alde heating"
+   "Alde heating",
+   "tt tc b c fw"
   ],
   [
    "fishhouse",
-   "Fish house or drop-down frame"
+   "Fish house or drop-down frame",
+   "tt fw th"
   ]
  ],
  "gear": [
@@ -347,9 +354,9 @@
     },
     {
      "id": "dust",
-     "text": "If you have a generator, clean dust out of its compartment and check its air filter",
+     "text": "Clean dust out of the generator compartment and check its air filter",
      "when": [
-      "dust"
+      "dust+generator"
      ]
     }
    ]

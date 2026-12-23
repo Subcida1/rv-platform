@@ -19,22 +19,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -44,17 +44,17 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
@@ -64,20 +64,42 @@
    ]
   },
   {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
+  },
+  {
    "key": "toilet",
    "label": "Which toilet?",
    "choices": [
     [
      "standard",
-     "Standard (holding tank)"
-    ],
-    [
-     "macerator",
-     "Macerator"
+     "Standard or macerator"
     ],
     [
      "cassette",
-     "Cassette"
+     "Cassette or portable",
+     "",
+     "tt popup tc b c"
     ],
     [
      "composting",
@@ -85,8 +107,13 @@
     ],
     [
      "notoilet",
-     "None"
+     "None",
+     "",
+     "tt popup tc b"
     ]
+   ],
+   "when": [
+    "!pm"
    ]
   },
   {
@@ -99,7 +126,9 @@
     ],
     [
      "tankfill",
-     "Filling the fresh tank"
+     "Filling the fresh tank",
+     "",
+     "!pm"
     ]
    ]
   }
@@ -111,27 +140,33 @@
   ],
   [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a"
   ],
   [
    "tankpads",
-   "Tank heating pads"
+   "Tank heating pads",
+   "tt fw th tc b c a"
   ],
   [
    "truma",
-   "Truma Combi heater"
+   "Truma Combi heater",
+   "tt popup tc b c th a"
   ],
   [
    "hydronic",
-   "Hydronic heat (Alde, Aqua-Hot)"
+   "Hydronic heat (Alde, Aqua-Hot)",
+   "tt fw tc b c a"
   ],
   [
    "absorption",
-   "Propane or two-way fridge"
+   "Propane or two-way fridge",
+   "!pm"
   ],
   [
    "lithium",
-   "Lithium battery"
+   "Lithium battery",
+   "!pm"
   ],
   [
    "generator",
@@ -140,6 +175,11 @@
   [
    "unvented",
    "Portable propane heater"
+  ],
+  [
+   "canvas",
+   "Pop-up roof",
+   "tc b"
   ]
  ],
  "gear": [
@@ -168,7 +208,14 @@
   {
    "item": "Skirting",
    "note": "For longer stays. Never straw or hay bales.",
-   "when": []
+   "when": [
+    "tt",
+    "fw",
+    "th",
+    "c",
+    "a",
+    "pm"
+   ]
   },
   {
    "item": "Humidity meter and dehumidifier",
@@ -362,8 +409,7 @@
      "id": "valves",
      "text": "Keep the dump valves shut. Dump when the tanks are about two-thirds full, in the warmest part of the day",
      "when": [
-      "standard",
-      "macerator"
+      "standard"
      ],
      "link": [
       "guides/rv-black-tank-routine",
@@ -374,8 +420,7 @@
      "id": "hose",
      "text": "Let the sewer hose drain fully each time, then put it away",
      "when": [
-      "standard",
-      "macerator"
+      "standard"
      ]
     },
     {
@@ -409,11 +454,27 @@
     {
      "id": "skirt",
      "text": "For a long stay, add skirting if the park allows it. Never use straw or hay bales",
-     "aff": "RV skirting"
+     "aff": "RV skirting",
+     "when": [
+      "tt",
+      "fw",
+      "th",
+      "c",
+      "a",
+      "pm"
+     ]
     },
     {
      "id": "skirtvents",
-     "text": "Never let skirting trap exhaust or propane. Keep furnace, water heater and generator exhaust outside it, and propane tanks in open air"
+     "text": "Never let skirting trap exhaust or propane. Keep furnace, water heater and generator exhaust outside it, and propane tanks in open air",
+     "when": [
+      "tt",
+      "fw",
+      "th",
+      "c",
+      "a",
+      "pm"
+     ]
     },
     {
      "id": "steps",
@@ -458,7 +519,7 @@
     },
     {
      "id": "temp",
-     "text": "Check the wet bay temperature before bed"
+     "text": "Check the temperature by the water pipes or in the wet bay before bed"
     }
    ]
   },
@@ -485,7 +546,8 @@
      "id": "popup",
      "text": "Pop-up roof: do not let snow build up on it, and never lower it with snow on top",
      "when": [
-      "popup"
+      "popup",
+      "canvas"
      ]
     },
     {

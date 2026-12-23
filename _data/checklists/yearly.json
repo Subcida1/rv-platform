@@ -19,22 +19,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -44,22 +44,46 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
      "Park model",
      "pm"
+    ]
+   ]
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
     ]
    ]
   },
@@ -77,7 +101,9 @@
     ],
     [
      "noheater",
-     "None or hydronic"
+     "None or hydronic",
+     "",
+     "tt fw popup tc b c a"
     ]
    ]
   }
@@ -93,27 +119,39 @@
   ],
   [
    "canvas",
-   "Pop-up lift"
+   "Pop-up roof",
+   "tc b"
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "aquahot",
-   "Aqua-Hot heating"
+   "Aqua-Hot heating",
+   "fw b c a"
   ],
   [
    "alde",
-   "Alde heating"
+   "Alde heating",
+   "tt tc b c fw"
   ],
   [
    "airbrake",
-   "Air brakes"
+   "Air brakes",
+   "bigmotor"
   ],
   [
    "fishhouse",
-   "Fish house or drop-down frame"
+   "Fish house or drop-down frame",
+   "tt fw th+towable"
+  ],
+  [
+   "propane",
+   "Propane",
+   "",
+   "on"
   ]
  ],
  "gear": [
@@ -168,16 +206,19 @@
      "link": [
       "guides/rv-propane-leak-test",
       "Leak testing"
+     ],
+     "when": [
+      "propane"
      ]
     },
     {
      "id": "cyl",
      "text": "Check cylinder dates. Requalify or replace expired ones (due every 5 to 12 years)",
      "when": [
-      "towable",
-      "tc",
-      "b",
-      "pm"
+      "propane+towable",
+      "propane+tc",
+      "propane+b",
+      "propane+pm"
      ]
     },
     {

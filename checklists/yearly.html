@@ -61,38 +61,44 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>The water heater relief valve can spray scalding water.</b> Test it only on a cool tank. Turn off all power before air conditioner work.</div>
 <fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="tt" data-tags="towable road" checked> Travel trailer, hybrid or teardrop</label>
-<label><input type="radio" name="type" value="fw" data-tags="towable road"> Fifth wheel</label>
-<label><input type="radio" name="type" value="th" data-tags="towable road"> Toy hauler</label>
-<label><input type="radio" name="type" value="popup" data-tags="popup towable road"> Pop-up, A-frame or folding</label>
+<label><input type="radio" name="type" value="tt" data-tags="bumper towable wheels road" checked> Travel trailer, hybrid or teardrop</label>
+<label><input type="radio" name="type" value="fw" data-tags="fifth towable wheels road"> Fifth wheel</label>
+<label><input type="radio" name="type" value="th" data-tags="wheels road"> Toy hauler</label>
+<label><input type="radio" name="type" value="popup" data-tags="popup bumper towable wheels road"> Pop-up, A-frame or folding</label>
 <label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
-<label><input type="radio" name="type" value="b" data-tags="motorhome road"> Camper van (Class B)</label>
-<label><input type="radio" name="type" value="c" data-tags="motorhome road"> Class C, B+ or Super C</label>
-<label><input type="radio" name="type" value="a" data-tags="motorhome road"> Class A</label>
+<label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
+<label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
+<label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
 <label><input type="radio" name="type" value="pm" data-tags="pm"> Park model</label>
+</fieldset>
+<fieldset data-when="th"><legend>What kind of toy hauler?</legend>
+<label><input type="radio" name="hitch" value="bumper" data-tags="towable" checked> Bumper pull</label>
+<label><input type="radio" name="hitch" value="fifth" data-tags="towable"> Fifth wheel</label>
+<label><input type="radio" name="hitch" value="thm" data-tags="motorhome bigmotor"> Motorhome with a garage</label>
 </fieldset>
 <fieldset><legend>What kind of water heater?</legend>
 <label><input type="radio" name="heater" value="tank" checked> Tank</label>
 <label><input type="radio" name="heater" value="tankless"> Tankless or Truma</label>
-<label><input type="radio" name="heater" value="noheater"> None or hydronic</label>
+<label data-when="tt fw popup tc b c a"><input type="radio" name="heater" value="noheater"> None or hydronic</label>
 </fieldset>
 <fieldset><legend>Does your RV have any of these?</legend>
 <label><input type="checkbox" name="has-ac" value="ac"> Rooftop air conditioner</label>
 <label><input type="checkbox" name="has-awning" value="awning"> Awning</label>
-<label><input type="checkbox" name="has-canvas" value="canvas"> Pop-up lift</label>
-<label><input type="checkbox" name="has-generator" value="generator"> Generator</label>
-<label><input type="checkbox" name="has-aquahot" value="aquahot"> Aqua-Hot heating</label>
-<label><input type="checkbox" name="has-alde" value="alde"> Alde heating</label>
-<label><input type="checkbox" name="has-airbrake" value="airbrake"> Air brakes</label>
-<label><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
+<label data-when="tc b"><input type="checkbox" name="has-canvas" value="canvas"> Pop-up roof</label>
+<label data-when="!pm"><input type="checkbox" name="has-generator" value="generator"> Generator</label>
+<label data-when="fw b c a"><input type="checkbox" name="has-aquahot" value="aquahot"> Aqua-Hot heating</label>
+<label data-when="tt tc b c fw"><input type="checkbox" name="has-alde" value="alde"> Alde heating</label>
+<label data-when="bigmotor"><input type="checkbox" name="has-airbrake" value="airbrake"> Air brakes</label>
+<label data-when="tt fw th+towable"><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
+<label><input type="checkbox" name="has-propane" value="propane" checked> Propane</label>
 </fieldset>
 <p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
 <section><h2>Roof and body</h2>
 <div data-step><label><input type="checkbox" data-id="reseal"> <span>Reseal the roof and body joints that need it</span></label><a href="guides/rv-roof-leak-repair">Sealing how-to</a></div>
 </section>
 <section><h2>Propane and alarms</h2>
-<div data-step><label><input type="checkbox" data-id="propane"> <span>Have a pro leak test the propane system (yearly or every 5,000 miles)</span></label><a href="guides/rv-propane-leak-test">Leak testing</a></div>
-<div data-step data-when="towable tc b pm"><label><input type="checkbox" data-id="cyl"> <span>Check cylinder dates. Requalify or replace expired ones (due every 5 to 12 years)</span></label></div>
+<div data-step data-when="propane"><label><input type="checkbox" data-id="propane"> <span>Have a pro leak test the propane system (yearly or every 5,000 miles)</span></label><a href="guides/rv-propane-leak-test">Leak testing</a></div>
+<div data-step data-when="propane+towable propane+tc propane+b propane+pm"><label><input type="checkbox" data-id="cyl"> <span>Check cylinder dates. Requalify or replace expired ones (due every 5 to 12 years)</span></label></div>
 <div data-step><label><input type="checkbox" data-id="alarms"> <span>Vacuum the alarm covers and replace any alarm past its date</span></label></div>
 <div data-step><label><input type="checkbox" data-id="smoke"> <span>Replace any smoke alarm that is 10 years old</span></label></div>
 </section>
@@ -143,8 +149,19 @@ try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
 all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
 function draw(){
- var on={};all('fieldset input:checked').forEach(function(i){[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- all('[data-when]').forEach(function(el){el.hidden=!el.dataset.when.split(' ').some(function(w){return on[w]})});
+ var on={};
+ // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
+ function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
+ // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
+ all('fieldset').forEach(function(f){
+  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
+  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
+  var radio=ins[0].type==='radio';
+  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
+  f.hidden=!shown||!open.length||(radio&&open.length<2);
+  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
+ });
+ all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

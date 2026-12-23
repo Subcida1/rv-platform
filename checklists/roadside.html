@@ -61,21 +61,26 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>Traffic is the biggest danger at the roadside.</b> Smoke, fire or a propane smell: get everyone out and far away first, then call 911. Never go back in.</div>
 <fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="tt" data-tags="towable road" checked> Travel trailer, hybrid or teardrop</label>
-<label><input type="radio" name="type" value="fw" data-tags="towable road"> Fifth wheel</label>
-<label><input type="radio" name="type" value="th" data-tags="towable road"> Toy hauler</label>
-<label><input type="radio" name="type" value="popup" data-tags="popup towable road"> Pop-up, A-frame or folding</label>
+<label><input type="radio" name="type" value="tt" data-tags="bumper towable wheels road" checked> Travel trailer, hybrid or teardrop</label>
+<label><input type="radio" name="type" value="fw" data-tags="fifth towable wheels road"> Fifth wheel</label>
+<label><input type="radio" name="type" value="th" data-tags="wheels road"> Toy hauler</label>
+<label><input type="radio" name="type" value="popup" data-tags="popup bumper towable wheels road"> Pop-up, A-frame or folding</label>
 <label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
-<label><input type="radio" name="type" value="b" data-tags="motorhome road"> Camper van (Class B)</label>
-<label><input type="radio" name="type" value="c" data-tags="motorhome road"> Class C, B+ or Super C</label>
-<label><input type="radio" name="type" value="a" data-tags="motorhome road"> Class A</label>
+<label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
+<label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
+<label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
 <p>Park model owners: this list is for RVs that travel.</p>
+</fieldset>
+<fieldset data-when="th"><legend>What kind of toy hauler?</legend>
+<label><input type="radio" name="hitch" value="bumper" data-tags="towable" checked> Bumper pull</label>
+<label><input type="radio" name="hitch" value="fifth" data-tags="towable"> Fifth wheel</label>
+<label><input type="radio" name="hitch" value="thm" data-tags="motorhome bigmotor"> Motorhome with a garage</label>
 </fieldset>
 <fieldset><legend>Does your RV have any of these?</legend>
 <label><input type="checkbox" name="has-propane" value="propane"> Propane</label>
-<label><input type="checkbox" name="has-towcar" value="towcar"> A towed car</label>
-<label><input type="checkbox" name="has-airbrake" value="airbrake"> Air brakes</label>
-<label><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
+<label data-when="motorhome tc"><input type="checkbox" name="has-towcar" value="towcar"> A car you tow behind</label>
+<label data-when="bigmotor"><input type="checkbox" name="has-airbrake" value="airbrake"> Air brakes</label>
+<label data-when="tt fw th popup tc c a"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
 </fieldset>
 <p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
 <section><h2>Before the trip</h2>
@@ -104,7 +109,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </section>
 <section><h2>Flat tire</h2>
 <div data-step><label><input type="checkbox" data-id="pro"> <span>Call for help if traffic is close, the ground is soft or sloped, or your RV is too heavy for your jack</span></label></div>
-<div data-step data-when="a c"><label><input type="checkbox" data-id="apro"> <span>Large motorhome or dual rear wheels: call a tire service</span></label></div>
+<div data-step data-when="bigmotor"><label><input type="checkbox" data-id="apro"> <span>Large motorhome or dual rear wheels: call a tire service</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="hitched"> <span>Keep a trailer hitched to the tow vehicle, with the parking brake on</span></label></div>
 <div data-step data-when="slides"><label><input type="checkbox" data-id="slidein"> <span>Keep the slides in</span></label></div>
 <div data-step><label><input type="checkbox" data-id="chock"> <span>Chock the wheels on the other side before you jack</span></label></div>
@@ -121,10 +126,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="jump"> <span>Will not start: check the battery connections, then jump it as your manual says</span></label><a href="guides/rv-chassis-battery-and-charging">Chassis battery</a></div>
 <div data-step data-when="slides"><label><input type="checkbox" data-id="slideout"> <span>Slide stuck out: do not drive. Bring it in by hand as your manual says</span></label><a href="guides/rv-slide-out-not-working">Slide-outs</a></div>
 <div data-step data-when="towcar"><label><input type="checkbox" data-id="toad"> <span>Towed car: unhook it before backing up or being towed</span></label></div>
-<div data-step data-when="motorhome"><label><input type="checkbox" data-id="towing"> <span>Before a tow: tell the driver the height and weight. Ask how your maker says to tow it, and take pets, medicine and papers with you</span></label></div>
+<div data-step data-when="motorhome tc"><label><input type="checkbox" data-id="towing"> <span>Before a tow: tell the driver the height and weight. Ask how your maker says to tow it, and take pets, medicine and papers with you</span></label></div>
 </section>
 <section><h2>Before you drive on</h2>
-<div data-step><label><input type="checkbox" data-id="look"> <span>Walk around it. Check tires, lights, hitch and closed doors</span></label></div>
+<div data-step><label><input type="checkbox" data-id="look"> <span>Walk around it. Check tires, lights and closed doors</span></label></div>
+<div data-step data-when="towable towcar"><label><input type="checkbox" data-id="lookhitch"> <span>Check the hitch</span></label></div>
 <div data-step><label><input type="checkbox" data-id="triback"> <span>Pick up the triangles and chocks last</span></label></div>
 <div data-step><label><input type="checkbox" data-id="stop"> <span>Stop again after a few miles and check the repair</span></label></div>
 </section>
@@ -156,8 +162,19 @@ try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
 all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
 function draw(){
- var on={};all('fieldset input:checked').forEach(function(i){[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- all('[data-when]').forEach(function(el){el.hidden=!el.dataset.when.split(' ').some(function(w){return on[w]})});
+ var on={};
+ // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
+ function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
+ // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
+ all('fieldset').forEach(function(f){
+  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
+  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
+  var radio=ins[0].type==='radio';
+  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
+  f.hidden=!shown||!open.length||(radio&&open.length<2);
+  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
+ });
+ all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

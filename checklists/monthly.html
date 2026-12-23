@@ -61,32 +61,32 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>Electrical and roof work can hurt you.</b> Turn off the breaker before you open any appliance.</div>
 <fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="tt" data-tags="towable road" checked> Travel trailer, hybrid or teardrop</label>
-<label><input type="radio" name="type" value="fw" data-tags="towable road"> Fifth wheel</label>
-<label><input type="radio" name="type" value="th" data-tags="towable road"> Toy hauler</label>
-<label><input type="radio" name="type" value="popup" data-tags="popup towable road"> Pop-up, A-frame or folding</label>
+<label><input type="radio" name="type" value="tt" data-tags="bumper towable wheels road" checked> Travel trailer, hybrid or teardrop</label>
+<label><input type="radio" name="type" value="fw" data-tags="fifth towable wheels road"> Fifth wheel</label>
+<label><input type="radio" name="type" value="th" data-tags="wheels road"> Toy hauler</label>
+<label><input type="radio" name="type" value="popup" data-tags="popup bumper towable wheels road"> Pop-up, A-frame or folding</label>
 <label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
-<label><input type="radio" name="type" value="b" data-tags="motorhome road"> Camper van (Class B)</label>
-<label><input type="radio" name="type" value="c" data-tags="motorhome road"> Class C, B+ or Super C</label>
-<label><input type="radio" name="type" value="a" data-tags="motorhome road"> Class A</label>
+<label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
+<label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
+<label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
 <label><input type="radio" name="type" value="pm" data-tags="pm"> Park model</label>
 </fieldset>
 <fieldset><legend>Where is the RV?</legend>
 <label><input type="radio" name="place" value="mild" checked> Mild and dry</label>
 <label><input type="radio" name="place" value="wet" data-tags="damp"> Damp or rainy</label>
 <label><input type="radio" name="place" value="coast" data-tags="damp salt"> On the coast</label>
-<label><input type="radio" name="place" value="winterroad" data-tags="salt"> Salted winter roads</label>
+<label data-when="!pm"><input type="radio" name="place" value="winterroad" data-tags="salt"> Salted winter roads</label>
 <label><input type="radio" name="place" value="desert" data-tags="dust"> Desert or dusty</label>
 </fieldset>
 <fieldset><legend>Does your RV have any of these?</legend>
-<label><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
-<label><input type="checkbox" name="has-generator" value="generator"> Generator</label>
+<label data-when="tt fw th popup tc c a"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
+<label data-when="!pm"><input type="checkbox" name="has-generator" value="generator"> Generator</label>
 <label><input type="checkbox" name="has-ac" value="ac"> Air conditioner in use</label>
-<label><input type="checkbox" name="has-steps" value="steps"> Power or folding entry steps</label>
+<label data-when="!pm"><input type="checkbox" name="has-steps" value="steps"> Power or folding entry steps</label>
 <label><input type="checkbox" name="has-heat" value="heat"> It is heating season</label>
-<label><input type="checkbox" name="has-aquahot" value="aquahot"> Aqua-Hot heating</label>
-<label><input type="checkbox" name="has-alde" value="alde"> Alde heating</label>
-<label><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
+<label data-when="fw b c a"><input type="checkbox" name="has-aquahot" value="aquahot"> Aqua-Hot heating</label>
+<label data-when="tt tc b c fw"><input type="checkbox" name="has-alde" value="alde"> Alde heating</label>
+<label data-when="tt fw th"><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
 </fieldset>
 <p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
 <section><h2>Safety</h2>
@@ -116,7 +116,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="damp"><label><input type="checkbox" data-id="humid"> <span>Check indoor humidity. Keep it below 60%, and between 30 and 50% if you can</span></label><a href="guides/rv-condensation-inside">Condensation inside</a></div>
 <div data-step data-when="damp"><label><input type="checkbox" data-id="mold"> <span>Look behind cushions, under mattresses and in closets for damp or mold. Dry wet spots within 24 to 48 hours and fix the leak</span></label></div>
 <div data-step data-when="salt"><label><input type="checkbox" data-id="wash"> <span>Wash the outside, then rinse underneath with fresh water. Rinse again after a beach trip or salted roads</span></label></div>
-<div data-step data-when="dust"><label><input type="checkbox" data-id="dust"> <span>If you have a generator, clean dust out of its compartment and check its air filter</span></label></div>
+<div data-step data-when="dust+generator"><label><input type="checkbox" data-id="dust"> <span>Clean dust out of the generator compartment and check its air filter</span></label></div>
 </section>
 <p><button type="button" class="btn btn-ghost" id="cl-reset">Clear all ticks</button></p>
 <h2>What you need</h2>
@@ -140,8 +140,19 @@ try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
 all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
 function draw(){
- var on={};all('fieldset input:checked').forEach(function(i){[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- all('[data-when]').forEach(function(el){el.hidden=!el.dataset.when.split(' ').some(function(w){return on[w]})});
+ var on={};
+ // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
+ function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
+ // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
+ all('fieldset').forEach(function(f){
+  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
+  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
+  var radio=ins[0].type==='radio';
+  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
+  f.hidden=!shown||!open.length||(radio&&open.length<2);
+  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
+ });
+ all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';
