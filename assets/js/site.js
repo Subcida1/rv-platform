@@ -66,6 +66,7 @@
  document.addEventListener('toggle', function (e) {
  var el = e && e.target;
  if (!el || el.tagName !== 'DETAILS' || !el.open) return;
+ if (el.closest && el.closest('#myrv')) return; // a recall title would hint at the RV
  var summary = typeof el.querySelector === 'function' ? el.querySelector('summary') : null;
  track('faq_open', { question: trim(summary ? summary.textContent : ''), page: location.pathname });
  }, true);

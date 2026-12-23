@@ -1,5 +1,6 @@
 /* My RV: one saved RV on this device, with its recalls, upkeep, manual and reminders.
- * Make, model and year go to NHTSA only. Counts carry an event name and nothing else. */
+ * Make, model and year go to NHTSA only. Counts carry an event name and nothing else, and
+ * site.js does not count opened sections on this page. */
 (function () {
   'use strict';
 
@@ -23,7 +24,7 @@
   };
   var MOTOR = /^(class-|super-c)/;
 
-  var MISS = 'We could not match any recalls to this model name. That does not mean your RV has none. ' +
+  var MISS = 'We could not match any recalls to this make and model name. That does not mean your RV has none. ' +
     'The federal list may file it under a different name. Check your VIN with the maker.';
   var DOWN = 'We could not reach the federal recall service, so we have no answer yet. Try again.';
   var PART = ' Part of the search failed, so this list may be short.';
@@ -132,7 +133,7 @@
   /* ---------------- the RV itself, the calendar link and file ---------------- */
 
   function valid(rv) {
-    if (!rv || !TYPES[rv.ty] || !/^(19|20)\d\d$/.test(rv.yr)) return null;
+    if (!rv || !Object.prototype.hasOwnProperty.call(TYPES, rv.ty) || !/^(19|20)\d\d$/.test(rv.yr)) return null;
     if (!D.models.some(function (m) { return m[0] === rv.mk && m[1] === rv.md; })) return null;
     var out = { mk: rv.mk, md: rv.md, yr: rv.yr, ty: rv.ty };
     if (rv.alt && /^[\w .,&+'()\/-]{1,60}$/.test(rv.alt)) out.alt = rv.alt;
@@ -164,9 +165,11 @@
     var name = rv.yr + ' ' + short(rv.mk) + ' ' + rv.md;
     var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//OriginRV//My RV//EN'];
     D.lists.forEach(function (list) {
+      var start = addDays(today, list.days);
+      if (start.getDate() > 28) start.setDate(28);
       var title = 'RV ' + list.label.toLowerCase() + ' checks: ' + name;
       lines.push('BEGIN:VEVENT', 'UID:myrv-' + list.id + '@originrv.com',
-        'DTSTAMP:' + ymd(today) + 'T000000Z', 'DTSTART;VALUE=DATE:' + ymd(addDays(today, list.days)),
+        'DTSTAMP:' + ymd(today) + 'T000000Z', 'DTSTART;VALUE=DATE:' + ymd(start),
         'RRULE:FREQ=' + list.rule, 'SUMMARY:' + esct(title), 'DESCRIPTION:' + esct('Open My RV: ' + url),
         'URL:' + url, 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esct(title), 'TRIGGER:PT9H',
         'END:VALARM', 'END:VEVENT');
@@ -236,6 +239,7 @@
     $('my-home').hidden = true;
     $('my-pick').hidden = false;
     $('my-cancel').hidden = !rv;
+    if (rv) $('my-h1').focus();
     $('my-err').textContent = '';
     fill($('my-make'), same(D.models.map(function (m) { return m[0]; })).map(pair), 'Choose a make');
     if (rv) $('my-make').value = rv.mk;
@@ -263,6 +267,7 @@
     showHome();
     $('my-unsaved').hidden = kept;
     window.scrollTo(0, 0);
+    $('my-h1').focus();
   }
 
   function row(href, title, sub) {
@@ -271,11 +276,15 @@
       (sub ? '<span class="note-sm">' + esc(sub) + '</span>' : '') + '</span></a>';
   }
 
+  function day(d) { return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }
+  function dueDate(job, log) { return addDays(new Date(log[job.key]), job.days); }
+  /* logged and not yet due again: the only time the button offers Undo */
+  function current(job, log) { return !!log[job.key] && dueDate(job, log) > new Date(); }
   function nextText(job, log) {
     if (!log[job.key]) return 'Not logged yet';
-    return 'Next ' + addDays(new Date(log[job.key]), job.days)
-      .toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    return (current(job, log) ? 'Next ' : 'Due since ') + day(dueDate(job, log));
   }
+  function jobLabel(done, text) { return (done ? 'Undo: ' : 'Done: ') + text; }
 
   function jobsHtml(groups, log) {
     return groups.map(function (g) {
@@ -285,21 +294,32 @@
             (j.iff ? 'If ' + esc(j.iff) + '. ' : '') + '<span data-next>' + nextText(j, log) + '</span>' +
             (j.link ? ' &middot; <a class="link" href="' + esc(j.link[0]) + '">' + esc(j.link[1]) + '</a>' : '') +
             '</p></div><button type="button" class="btn btn-secondary btn-sm" data-job="' + j.key + '" data-days="' + j.days +
-            '" aria-pressed="' + !!log[j.key] + '" aria-label="Done: ' + esc(j.text) + '">' +
-            (log[j.key] ? 'Undo' : 'Done') + '</button></div>';
+            '" aria-label="' + esc(jobLabel(current(j, log), j.text)) + '">' +
+            (current(j, log) ? 'Undo' : 'Done') + '</button></div>';
         }).join('');
     }).join('');
   }
 
+  function filed(s) {
+    var m = /^(\d\d)\/(\d\d)\/(\d{4})$/.exec(s);
+    return m ? day(new Date(+m[3], m[2] - 1, +m[1])) : s;
+  }
+  function urgent(list) {
+    var out = [];
+    if (list.some(function (c) { return c.parkIt === true; })) out.push('Do not drive or tow it until the maker confirms your VIN is not included, or the repair is done.');
+    if (list.some(function (c) { return c.parkOutSide === true; })) out.push('Park it outside, away from buildings, until the maker confirms your VIN is not included, or the repair is done.');
+    return out.length ? '<p class="myrv-answer is-found" role="alert">A recall here carries a federal warning. ' + out.join(' ') + '</p>' : '';
+  }
+
   function campaignHtml(c) {
     var f = window.RVRecall.formatCampaign(c);
-    /* The summary is the component only: the site counts opened summaries by their text. */
+    /* The summary is the component only. */
     var part = f.component.split(':').join(', ').toLowerCase().replace(/\blpg\b/g, 'propane') || 'recall';
     return '<details class="myrv-recall"><summary>' + esc(part.charAt(0).toUpperCase() + part.slice(1)) +
       '</summary><p>' + esc(f.summary) + '</p>' +
       (f.consequence ? '<p><b>Risk:</b> ' + esc(f.consequence) + '</p>' : '') +
       (f.remedy ? '<p><b>Remedy:</b> ' + esc(f.remedy) + '</p>' : '') +
-      '<p class="note-sm">NHTSA campaign ' + esc(f.campaign) + (f.date ? ', filed ' + esc(f.date) : '') + '</p></details>';
+      '<p class="note-sm">NHTSA campaign ' + esc(f.campaign) + (f.date ? ', filed ' + esc(filed(f.date)) : '') + '</p></details>';
   }
 
   function loadRecalls() {
@@ -309,22 +329,25 @@
       if (mine !== asked) return;
       var maker = R.resolveMake(car.mk);
       var html = '<p class="myrv-answer' + (r.state === 1 || r.state === 4 ? ' is-found' : '') + '">' +
-        esc(recallText(car, r)) + '</p>' + (r.list.length ? '<details class="myrv-more"><summary>See the recalls</summary>' +
+        esc(recallText(car, r)) + '</p>' + urgent(r.list) + (r.list.length ? '<details class="myrv-more"><summary>See the recalls</summary>' +
         r.list.map(campaignHtml).join('') + '</details>' : '');
       if (r.state > 2) html += '<p><button type="button" class="btn btn-secondary btn-sm" data-retry>Try again</button></p>';
-      if (r.state === 2) html += '<div id="my-names"></div>';
+      if (r.state !== 3) html += '<div id="my-names"></div>';
       if (maker && maker.lookup) html += row(maker.lookup, 'Check your VIN with the maker', 'Opens the maker\'s own lookup');
       html += row('tools/rv-recall-lookup', 'OriginRV recall lookup', 'Look up by VIN');
       box.innerHTML = html;
-      if (r.state !== 2) return;
+      if (r.state === 3) return;
       R.modelsFor(car.mk, car.yr).then(function (names) {
-        if (mine !== asked || !names.length) return;
-        $('my-names').innerHTML = '<div class="field"><label for="my-alt">Names the federal list has for this make and year</label>' +
-          '<select id="my-alt"></select></div>';
-        fill($('my-alt'), names.map(pair), 'Try another name');
+        if (mine !== asked || !(names.length || car.alt)) return;
+        $('my-names').innerHTML = '<div class="field"><label for="my-alt">' +
+          (r.state === 2 ? 'Names the federal list has for this make and year' : 'Wrong or missing model? Names on the federal list') +
+          '</label><select id="my-alt"></select></div>';
+        var own = car.alt ? [['*', 'Use my model name (' + car.md + ')']] : [];
+        fill($('my-alt'), own.concat(names.map(pair)), 'Try another name');
         $('my-alt').onchange = function () {
-          var next = valid({ mk: car.mk, md: car.md, yr: car.yr, ty: car.ty, alt: this.value });
-          if (!next || !next.alt) return;
+          if (!this.value) return;
+          var next = valid({ mk: car.mk, md: car.md, yr: car.yr, ty: car.ty, alt: this.value === '*' ? '' : this.value });
+          if (!next || (this.value !== '*' && !next.alt)) return;
           rv = next;
           store.set('myrv', rv);
           loadRecalls();
@@ -356,7 +379,8 @@
       '<section class="panel"><h2>Manual</h2>' +
         '<p class="note-sm">Look for ' + esc(rv.md) + ', ' + esc(rv.yr) + (model[3] ? '. Years listed: ' + esc(model[3]) : '') + '.</p>' +
         /* link text names no make or model: nothing about the RV goes into a click count */
-        row(D.urls[model[4]], 'Maker\'s manual library', 'Opens the maker\'s site') +
+        (D.urls[model[4]] ? row(D.urls[model[4]], 'Maker\'s manual library', 'Opens the maker\'s site')
+          : '<p class="note-sm">We have not found a manual online from this maker. Ask the maker or a dealer.</p>') +
         (warranty ? row(warranty, 'Warranty', 'Opens the maker\'s site') : '') +
         row('manuals/', 'Manuals for your appliances', 'Converter, furnace, fridge, axles and more') + '</section>';
     loadRecalls();
@@ -380,7 +404,7 @@
     $('my-make').onchange = makePicked;
     $('my-model').onchange = modelPicked;
     $('my-save').onclick = save;
-    $('my-cancel').onclick = showHome;
+    $('my-cancel').onclick = function () { showHome(); $('my-h1').focus(); };
     root.addEventListener('click', function (e) {
       /* stop the site-wide outbound counter: a maker's address names the RV */
       if (e.target.closest('a[target="_blank"]')) e.stopPropagation();
@@ -391,11 +415,13 @@
       if (b.hasAttribute('data-ics')) download();
       if (b.hasAttribute('data-job')) {
         var log = store.get('myrv-done') || {}, key = b.getAttribute('data-job');
-        if (log[key]) delete log[key]; else log[key] = Date.now();
+        var job = { key: key, days: +b.getAttribute('data-days') };
+        if (current(job, log)) delete log[key]; else log[key] = Date.now();
         store.set('myrv-done', log);
-        b.textContent = log[key] ? 'Undo' : 'Done';
-        b.setAttribute('aria-pressed', !!log[key]);
-        b.parentNode.querySelector('[data-next]').textContent = nextText({ key: key, days: +b.getAttribute('data-days') }, log);
+        var done = current(job, log);
+        b.textContent = done ? 'Undo' : 'Done';
+        b.setAttribute('aria-label', jobLabel(done, b.getAttribute('aria-label').replace(/^(Done|Undo): /, '')));
+        b.parentNode.querySelector('[data-next]').textContent = nextText(job, log);
       }
     });
 

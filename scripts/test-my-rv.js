@@ -13,7 +13,7 @@ const M = require('../assets/js/myrv.js');
 const manuals = require('../_data/manuals.json');
 const BAD = /no recalls|all clear|recall[- ]free/i;
 
-const MISS = 'We could not match any recalls to this model name. That does not mean your RV has none. The federal list may file it under a different name. Check your VIN with the maker.';
+const MISS = 'We could not match any recalls to this make and model name. That does not mean your RV has none. The federal list may file it under a different name. Check your VIN with the maker.';
 const DOWN = 'We could not reach the federal recall service, so we have no answer yet. Try again.';
 const CHASSIS = 'This does not cover the chassis. Check your VIN with the chassis maker too.';
 const FOUND = (n, y, m) => `${n} ${n === 1 ? 'recall is' : 'recalls are'} filed for the ${y} ${m}. Not all may apply to yours, and others may be filed under another spelling. Check your VIN.`;
@@ -79,7 +79,7 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
     r = await M.recalls({ mk: b.brand, md: 'Any', yr: '2022', ty: 'travel-trailer' }, fake(() => [], seen));
     assert(seen.length && r.state === 2, b.brand + ' gets a result');
   }
-  assert.strictEqual(unlisted, 15);
+  assert.strictEqual(unlisted, 8);
 
   // every type: a core list, and nothing meant for another type
   const WRONG = {
@@ -115,6 +115,10 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   assert.deepStrictEqual(M.fromLink(link.split('#rv=')[1]), rv);
   assert.strictEqual(M.fromLink('mk=Nope&md=XLR&yr=2022&ty=class-a'), null);
   assert.strictEqual(M.fromLink('mk=Jayco&md=Jay+Flight&yr=%3Cb%3E&ty=travel-trailer'), null);
+
+  // a reminder starting on the 29th to 31st would skip short months
+  const late = M.calendar(rv, new Date(2026, 11, 31)).replace(/\r\n /g, '');
+  assert(late.match(/DTSTART;VALUE=DATE:\d{8}/g).every((d) => +d.slice(-2) <= 28), 'calendar day clamped');
 
   // the early script runs before analytics and takes the RV out of the address
   const html = fs.readFileSync(path.join(root, 'my-rv.html'), 'utf8');
