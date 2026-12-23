@@ -251,7 +251,7 @@
    "name": "Heat",
    "steps": [
     {
-     "id": "main",
+     "id": "mainoff",
      "text": "Use the built-in heat as your main heat. On many RVs it also warms the pipes and tanks"
     },
     {
