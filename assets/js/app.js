@@ -219,6 +219,9 @@
   setTab('tools');
 
   if (tool) toolPage(); else if (!slug) hub();
+  // The tools home is a different page on a wide screen and holds nothing typed, so it reloads. A tool
+  // page keeps what was typed and only hides the phone pieces (app.css).
+  if (!tool && phone.addEventListener) phone.addEventListener('change', function (e) { if (!e.matches) location.reload(); });
 
   /* ---------------- one tool ---------------- */
   function toolPage() {

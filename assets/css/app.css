@@ -18,6 +18,10 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
 .app-dock-step{flex:none;width:36px;height:48px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--text);font-size:var(--fs-xl);cursor:pointer}
 @media screen and (max-width:600px){.app-dock-step{display:none}}
 @media print{.app-dock{display:none}}
+/* Phone-only pieces app.js adds to a tool page. Hidden here so they stay hidden when a phone-width
+   window is widened, a phone is turned sideways, or the page is printed: without this the back
+   arrow, which only the phone block below gives a size, filled the screen (T, 2026-12-22). */
+.app-bar,.app-peek,.app-more{display:none}
 
 /* ---- the desktop tools front page. The page heading stays for screen readers; the descriptive
    cards fold behind the button. ---- */
