@@ -19,22 +19,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -44,17 +44,17 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ]
    ],
    "note": "Park model owners: this list is for RVs that travel."
@@ -65,15 +65,13 @@
    "choices": [
     [
      "standard",
-     "Standard (holding tank)"
-    ],
-    [
-     "macerator",
-     "Macerator"
+     "Standard or macerator"
     ],
     [
      "cassette",
-     "Cassette"
+     "Cassette or portable",
+     "",
+     "tt popup tc b c"
     ],
     [
      "composting",
@@ -81,7 +79,9 @@
     ],
     [
      "notoilet",
-     "None"
+     "None",
+     "",
+     "tt popup tc b"
     ]
    ]
   }
@@ -93,27 +93,33 @@
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "solar",
-   "Solar"
+   "Solar",
+   "!pm"
   ],
   [
    "lithium",
-   "Lithium battery"
+   "Lithium battery",
+   "!pm"
   ],
   [
    "absorption",
-   "Propane or two-way fridge"
+   "Propane or two-way fridge",
+   "!pm"
   ],
   [
    "compressor",
-   "12V compressor fridge"
+   "12V compressor fridge",
+   "!pm"
   ],
   [
    "inverter",
-   "Inverter"
+   "Inverter",
+   "!pm"
   ],
   [
    "unvented",
@@ -149,8 +155,7 @@
    "item": "Portable waste tank",
    "note": "So you can dump without moving.",
    "when": [
-    "standard",
-    "macerator"
+    "standard"
    ]
   },
   {
@@ -257,7 +262,14 @@
     },
     {
      "id": "fuel",
-     "text": "Fill the fuel tank, and carry generator oil if you have a generator"
+     "text": "Fill the fuel tank"
+    },
+    {
+     "id": "genoil",
+     "text": "Carry generator oil",
+     "when": [
+      "generator"
+     ]
     },
     {
      "id": "alarms",
@@ -334,6 +346,9 @@
      "link": [
       "guides/battery-winter-storage",
       "Battery care"
+     ],
+     "when": [
+      "!lithium"
      ]
     },
     {
@@ -418,8 +433,7 @@
      "id": "dump",
      "text": "Take black and gray water to a dump station",
      "when": [
-      "standard",
-      "macerator"
+      "standard"
      ]
     },
     {

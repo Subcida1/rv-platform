@@ -19,22 +19,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -44,17 +44,17 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
@@ -62,12 +62,37 @@
      "pm"
     ]
    ]
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
   }
  ],
  "extras": [
   [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a pm"
   ],
   [
    "awning",
@@ -75,7 +100,8 @@
   ],
   [
    "autolevel",
-   "Powered leveling jacks"
+   "Powered leveling jacks",
+   "tt fw th b c a"
   ],
   [
    "propane",
@@ -87,7 +113,8 @@
   ],
   [
    "hydronic",
-   "Hydronic heat (Alde, Aqua-Hot)"
+   "Hydronic heat (Alde, Aqua-Hot)",
+   "tt fw tc b c a"
   ],
   [
    "ac",
@@ -95,27 +122,38 @@
   ],
   [
    "absorption",
-   "Propane or two-way fridge"
+   "Propane or two-way fridge",
+   "!pm"
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "solar",
-   "Solar"
+   "Solar",
+   "!pm"
   ],
   [
    "inverter",
-   "Inverter"
+   "Inverter",
+   "!pm"
   ],
   [
    "airbrake",
-   "Air brakes"
+   "Air brakes",
+   "bigmotor"
   ],
   [
    "fishhouse",
-   "Fish house or drop-down frame"
+   "Fish house or drop-down frame",
+   "tt fw bumper fifth"
+  ],
+  [
+   "canvas",
+   "Pop-up roof or tent ends",
+   "tc b tt"
   ]
  ],
  "gear": [
@@ -150,7 +188,7 @@
    "item": "Tire gauge",
    "note": "Check the tires cold.",
    "when": [
-    "road"
+    "wheels"
    ]
   }
  ],
@@ -160,17 +198,31 @@
    "steps": [
     {
      "id": "hookups",
-     "text": "Ask the seller to have water, power and propane ready, the battery charged, and the engine, generator and water heater cold. Ask them to start the fridge on shore power the day before"
+     "text": "Ask the seller to have water, power and propane ready, the battery charged, and the generator and water heater cold. Ask them to start the fridge on shore power the day before"
+    },
+    {
+     "id": "coldeng",
+     "text": "Ask for the engine to be cold too",
+     "when": [
+      "motorhome"
+     ]
     },
     {
      "id": "recalls",
-     "text": "Look up recalls by VIN. For a motorhome, check both the chassis and the RV body",
+     "text": "Look up recalls by VIN",
      "when": [
       "road"
      ],
      "link": [
       "tools/rv-recall-lookup",
       "Recall lookup"
+     ]
+    },
+    {
+     "id": "recallsm",
+     "text": "Check recalls for both the chassis and the RV body",
+     "when": [
+      "motorhome"
      ]
     },
     {
@@ -184,14 +236,20 @@
     },
     {
      "id": "match",
-     "text": "Trailers and truck campers: make sure your truck can carry or pull the loaded weight, not only the empty weight",
+     "text": "Make sure your truck can pull the loaded weight, not only the empty weight",
      "when": [
-      "towable",
-      "tc"
+      "towable"
      ],
      "link": [
       "tools/weight-calculator",
       "Weight calculator"
+     ]
+    },
+    {
+     "id": "matchtc",
+     "text": "Make sure your truck can carry the loaded weight, not only the empty weight",
+     "when": [
+      "tc"
      ]
     }
    ]
@@ -257,7 +315,10 @@
     },
     {
      "id": "bays",
-     "text": "Open every storage bay and look for stains, soft floors and mold"
+     "text": "Open every storage bay and look for stains, soft floors and mold",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "under",
@@ -271,7 +332,7 @@
      "id": "tires",
      "text": "Read the date code on every tire, spare included, and look for cracks and bulges. Budget for new ones if they are old",
      "when": [
-      "road"
+      "wheels"
      ],
      "link": [
       "tools/tire-date-code",
@@ -281,9 +342,16 @@
     },
     {
      "id": "hitch",
-     "text": "Check the coupler or pin box, safety chains, breakaway switch and jack for wear, bends and cracks",
+     "text": "Check the coupler, safety chains, breakaway switch and jack for wear, bends and cracks",
      "when": [
-      "towable"
+      "bumper"
+     ]
+    },
+    {
+     "id": "hitchfw",
+     "text": "Check the pin box, breakaway switch and landing gear for wear, bends and cracks",
+     "when": [
+      "fifth"
      ]
     },
     {
@@ -298,6 +366,13 @@
      "text": "Raise and lower the roof. Check cables, lift posts, bunk supports and latches, and look for tears and mildew in the canvas",
      "when": [
       "popup"
+     ]
+    },
+    {
+     "id": "poproof",
+     "text": "Raise and lower the roof. Check the lifts, latches and fabric",
+     "when": [
+      "canvas"
      ]
     },
     {
@@ -364,6 +439,9 @@
      "link": [
       "guides/rv-12-volt-problems",
       "12 volt problems"
+     ],
+     "when": [
+      "road"
      ]
     },
     {
@@ -373,7 +451,17 @@
       "guides/rv-converter-not-charging",
       "Converter guide"
      ],
-     "aff": "multimeter"
+     "aff": "multimeter",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "shorepm",
+     "text": "With the water heater switch off, look at the cord and plug for burn marks, then plug in",
+     "when": [
+      "pm"
+     ]
     },
     {
      "id": "outlets",
@@ -386,7 +474,10 @@
     },
     {
      "id": "battery",
-     "text": "Read the battery age and look for swelling, leaks and corrosion"
+     "text": "Read the battery age and look for swelling, leaks and corrosion",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "solar",
@@ -468,6 +559,9 @@
      "link": [
       "guides/rv-water-pump-wont-prime",
       "Water pump"
+     ],
+     "when": [
+      "road"
      ]
     },
     {
@@ -505,7 +599,16 @@
      "id": "cyl",
      "text": "Check the tank dates, rust and dents. Portable cylinders need requalifying 12 years after manufacture, then every 5 to 12 years depending on the stamp",
      "when": [
-      "propane"
+      "propane+towable",
+      "propane+tc",
+      "propane+pm"
+     ]
+    },
+    {
+     "id": "tankrust",
+     "text": "Check the propane tank for rust and dents",
+     "when": [
+      "propane+motorhome"
      ]
     },
     {

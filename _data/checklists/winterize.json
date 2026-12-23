@@ -9,22 +9,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -34,22 +34,46 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
      "Park model",
      "pm"
+    ]
+   ]
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
     ]
    ]
   },
@@ -82,11 +106,15 @@
     ],
     [
      "hydronic",
-     "Hydronic (Alde, Aqua-Hot)"
+     "Hydronic (Alde, Aqua-Hot)",
+     "",
+     "tt fw tc b c a"
     ],
     [
      "noheater",
-     "None"
+     "None",
+     "",
+     "tt popup tc b"
     ]
    ]
   }
@@ -94,15 +122,18 @@
  "extras": [
   [
    "ice",
-   "Ice maker or water dispenser"
+   "Ice maker or water dispenser",
+   "tt fw th c a pm"
   ],
   [
    "washer",
-   "Washer"
+   "Washer",
+   "tt fw th c a pm"
   ],
   [
    "flush",
-   "Black tank flush"
+   "Black tank flush",
+   "tt fw th tc b c a"
   ],
   [
    "macerator",
@@ -118,15 +149,18 @@
   ],
   [
    "lithium",
-   "Lithium battery"
+   "Lithium battery",
+   "!pm"
   ],
   [
    "solar",
-   "Solar"
+   "Solar",
+   "!pm"
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "fixtures",
@@ -134,7 +168,16 @@
   ],
   [
    "canvas",
-   "Pop-up canvas"
+   "Pop-up roof or tent ends",
+   "tc b tt"
+  ],
+  [
+   "propane",
+   "Propane"
+  ],
+  [
+   "ac",
+   "Air conditioner"
   ]
  ],
  "gear": [
@@ -195,11 +238,17 @@
     },
     {
      "id": "level",
-     "text": "Park level so water can drain"
+     "text": "Park level so water can drain",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "off",
-     "text": "Turn off the water pump, city water and the water heater (gas and electric)"
+     "text": "Turn off the water pump, city water and the water heater (gas and electric)",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "pm-off",
@@ -299,9 +348,9 @@
     },
     {
      "id": "bypass",
-     "text": "Tank heater: set the water heater bypass, for antifreeze or air. Using air with no bypass: refit the drain plug and close the relief valve before adding air. Afterward, disconnect the air, open the relief valve to release pressure, then pull the plug to drain again",
+     "text": "Set the water heater bypass",
      "when": [
-      "tank"
+      "tank+antifreeze"
      ],
      "link": [
       "guides/rv-water-heater-bypass-valve",
@@ -310,10 +359,17 @@
      "aff": "bypass kit"
     },
     {
+     "id": "bypass-air",
+     "text": "Set the water heater bypass. No bypass: refit the drain plug and close the relief valve before adding air. Afterward, disconnect the air, open the relief valve to release pressure, then pull the plug to drain again",
+     "when": [
+      "tank+air"
+     ]
+    },
+    {
      "id": "no-bypass",
      "text": "Tank heater, using antifreeze: no bypass on a Suburban heater? Pull the anode rod and fit a plug, or add a bypass kit, so antifreeze stays off the rod",
      "when": [
-      "tank"
+      "tank+antifreeze"
      ],
      "aff": "3/4 inch plug, bypass kit"
     },
@@ -326,13 +382,27 @@
     },
     {
      "id": "tankless",
-     "text": "Drain the tankless heater the way its maker says. Truma: no air, use its drain lever. Pump antifreeze through only with a bypass kit, and never if your RV maker says not to",
+     "text": "Drain the tankless heater the way its maker says. Truma: use its drain lever",
      "when": [
       "tankless"
      ],
      "link": [
       "manuals/water-and-plumbing",
       "Heater manuals"
+     ]
+    },
+    {
+     "id": "tankless-af",
+     "text": "Pump antifreeze through the tankless heater only with a bypass kit, and never if your RV maker says not to",
+     "when": [
+      "tankless+antifreeze"
+     ]
+    },
+    {
+     "id": "tankless-air",
+     "text": "Truma: never put air through it",
+     "when": [
+      "tankless+air"
      ]
     },
     {
@@ -388,16 +458,30 @@
      "id": "hydro-air",
      "text": "Do not blow air through a hydronic heating system",
      "when": [
-      "hydronic"
+      "hydronic+air"
      ]
     },
     {
      "id": "air-plug",
-     "text": "Fit the blow-out plug and regulator. Use your maker's pressure, or 30 psi if you don't know it, and never above 50 psi. Tank heater not bypassed: never above 30 psi. No air through a Truma heater",
+     "text": "Fit the blow-out plug and regulator. Use your maker's pressure, or 30 psi if you don't know it, and never above 50 psi",
      "when": [
       "air"
      ],
      "aff": "blow-out plug, air regulator, compressor, safety glasses"
+    },
+    {
+     "id": "air-tank",
+     "text": "Water heater not bypassed: never go above 30 psi",
+     "when": [
+      "air+tank"
+     ]
+    },
+    {
+     "id": "air-truma",
+     "text": "No air through a Truma heater",
+     "when": [
+      "air+tankless"
+     ]
     },
     {
      "id": "air-taps",
@@ -508,7 +592,14 @@
     {
      "id": "bay",
      "text": "Insulate or heat the wet bay. Never leave a space heater running in it",
-     "aff": "tank heat pad, pipe heat tape, insulation"
+     "aff": "tank heat pad, pipe heat tape, insulation",
+     "when": [
+      "tt",
+      "fw",
+      "th",
+      "c",
+      "a"
+     ]
     }
    ]
   },
@@ -522,7 +613,10 @@
     {
      "id": "propane",
      "text": "Turn off the propane at the tank if the RV is parked for winter",
-     "aff": "propane leak detector"
+     "aff": "propane leak detector",
+     "when": [
+      "propane"
+     ]
     },
     {
      "id": "solar",
@@ -581,8 +675,18 @@
     },
     {
      "id": "accover",
-     "text": "Cover the roof air conditioner, if fitted, and any tires that sit in the sun",
-     "aff": "AC cover, tire covers"
+     "text": "Cover the roof air conditioner",
+     "aff": "AC cover, tire covers",
+     "when": [
+      "ac"
+     ]
+    },
+    {
+     "id": "tirecover",
+     "text": "Cover any tires that sit in the sun",
+     "when": [
+      "wheels"
+     ]
     },
     {
      "id": "shut",

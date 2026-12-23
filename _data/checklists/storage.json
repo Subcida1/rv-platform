@@ -19,22 +19,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -44,17 +44,17 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
@@ -64,20 +64,42 @@
    ]
   },
   {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
+  },
+  {
    "key": "toilet",
    "label": "Which toilet?",
    "choices": [
     [
      "standard",
-     "Standard (holding tank)"
-    ],
-    [
-     "macerator",
-     "Macerator"
+     "Standard or macerator"
     ],
     [
      "cassette",
-     "Cassette"
+     "Cassette or portable",
+     "",
+     "tt popup tc b c"
     ],
     [
      "composting",
@@ -85,8 +107,13 @@
     ],
     [
      "notoilet",
-     "None"
+     "None",
+     "",
+     "tt popup tc b"
     ]
+   ],
+   "when": [
+    "!pm"
    ]
   },
   {
@@ -110,7 +137,8 @@
     [
      "winterroad",
      "Salted winter roads",
-     "salt"
+     "salt",
+     "!pm"
     ],
     [
      "desert",
@@ -131,7 +159,8 @@
   ],
   [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a"
   ],
   [
    "awning",
@@ -139,23 +168,42 @@
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "solar",
-   "Solar"
+   "Solar",
+   "!pm"
   ],
   [
    "lithium",
-   "Lithium battery"
+   "Lithium battery",
+   "!pm"
   ],
   [
-   "hydronic",
-   "Hydronic heat or Truma"
+   "aquahot",
+   "Aqua-Hot heating",
+   "fw b c a"
+  ],
+  [
+   "alde",
+   "Alde heating",
+   "tt tc b c fw"
+  ],
+  [
+   "truma",
+   "Truma Combi heater",
+   "tt popup tc b c th a"
   ],
   [
    "ac",
    "Air conditioner"
+  ],
+  [
+   "canvas",
+   "Pop-up roof or tent ends",
+   "tc b tt"
   ]
  ],
  "gear": [
@@ -182,7 +230,7 @@
    "item": "Tire covers",
    "note": "For tires that sit in the sun.",
    "when": [
-    "road"
+    "wheels"
    ]
   },
   {
@@ -231,8 +279,7 @@
      "id": "dump",
      "text": "Dump and rinse the black tank, then the gray. Close the valves and cap the outlet",
      "when": [
-      "standard",
-      "macerator"
+      "standard"
      ],
      "link": [
       "guides/rv-black-tank-routine",
@@ -281,7 +328,9 @@
      "id": "hydronic",
      "text": "Shut down and drain the hot water side as its maker says. Leave the heating fluid alone",
      "when": [
-      "hydronic"
+      "aquahot",
+      "alde",
+      "truma"
      ]
     },
     {
@@ -372,7 +421,8 @@
      "id": "popup",
      "text": "Dry the canvas fully and shut off everything inside, then fold it and latch the roof",
      "when": [
-      "popup"
+      "popup",
+      "canvas"
      ]
     }
    ]
@@ -397,7 +447,7 @@
     },
     {
      "id": "fuelst",
-     "text": "Toy hauler: shut and lock the fuel station, and take out toys and fuel cans",
+     "text": "Shut and lock the fuel station, and take out toys and fuel cans",
      "when": [
       "th"
      ]
@@ -452,11 +502,18 @@
     },
     {
      "id": "salt",
-     "text": "Rinse the frame, hitch and underside with fresh water to get salt off",
+     "text": "Rinse the frame and underside with fresh water to get salt off",
      "when": [
       "salt"
      ],
      "aff": "rust protection"
+    },
+    {
+     "id": "salthitch",
+     "text": "Rinse the hitch too",
+     "when": [
+      "salt+towable"
+     ]
     },
     {
      "id": "ac",
@@ -487,7 +544,7 @@
      "id": "tires",
      "text": "Set the tires to the right cold pressure, and cover them",
      "when": [
-      "road"
+      "wheels"
      ],
      "link": [
       "tools/tire-pressure-by-load",
@@ -502,8 +559,15 @@
     },
     {
      "id": "lock",
-     "text": "Lock doors and bays, and add a hitch or wheel lock. Take valuables and papers out",
+     "text": "Lock doors and bays. Take valuables and papers out",
      "aff": "hitch lock, wheel lock"
+    },
+    {
+     "id": "hitchlock",
+     "text": "Add a hitch or wheel lock",
+     "when": [
+      "towable"
+     ]
     }
    ]
   },
@@ -523,7 +587,7 @@
     },
     {
      "id": "exercise",
-     "text": "Motorhome: run and drive it about once a month if you can, outdoors only",
+     "text": "Run and drive it about once a month if you can, outdoors only",
      "when": [
       "motorhome"
      ]
@@ -543,13 +607,27 @@
     },
     {
      "id": "uncover",
-     "text": "Take off every vent cover, the air conditioner cover, any bags over filters or air intakes, and the plug from the generator exhaust"
+     "text": "Take off every vent cover and any bags over filters or air intakes"
+    },
+    {
+     "id": "uncac",
+     "text": "Take the cover off the air conditioner",
+     "when": [
+      "ac"
+     ]
+    },
+    {
+     "id": "ungen",
+     "text": "Take the plug out of the generator exhaust",
+     "when": [
+      "generator"
+     ]
     },
     {
      "id": "btires",
      "text": "Check tire age, cracks and cold pressure",
      "when": [
-      "road"
+      "wheels"
      ],
      "link": [
       "tools/tire-date-code",
@@ -585,12 +663,19 @@
      "id": "baqua",
      "text": "Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions for the next step",
      "when": [
-      "hydronic"
+      "aquahot"
+     ]
+    },
+    {
+     "id": "bplug",
+     "text": "Refit the water heater plug or rod and close the relief valve",
+     "when": [
+      "tankheater"
      ]
     },
     {
      "id": "bwater",
-     "text": "Close every drain. Tank heater: refit the plug or rod and close the relief valve. Fill the system, look for leaks, then sanitize and flush",
+     "text": "Close every drain. Fill the system, look for leaks, then sanitize and flush",
      "link": [
       "guides/de-winterize-rv",
       "How to sanitize"

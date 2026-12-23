@@ -19,22 +19,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -44,17 +44,17 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
@@ -64,36 +64,52 @@
    ]
   },
   {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
+  },
+  {
    "key": "toilet",
    "label": "Which toilet?",
    "choices": [
     [
      "standard",
-     "Standard (holding tank)"
+     "Standard or none"
     ],
     [
      "macerator",
-     "Macerator"
-    ],
-    [
-     "cassette",
-     "Cassette"
-    ],
-    [
-     "composting",
-     "Composting"
-    ],
-    [
-     "notoilet",
-     "None"
+     "Macerator, cassette or composting"
     ]
+   ],
+   "when": [
+    "!pm"
    ]
   }
  ],
  "extras": [
   [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a pm"
   ],
   [
    "awning",
@@ -101,7 +117,8 @@
   ],
   [
    "autolevel",
-   "Powered leveling jacks"
+   "Powered leveling jacks",
+   "tt fw th b c a"
   ],
   [
    "propane",
@@ -113,7 +130,8 @@
   ],
   [
    "hydronic",
-   "Hydronic heat (Alde, Aqua-Hot)"
+   "Hydronic heat (Alde, Aqua-Hot)",
+   "tt fw tc b c a"
   ],
   [
    "ac",
@@ -121,27 +139,38 @@
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "solar",
-   "Solar"
+   "Solar",
+   "!pm"
   ],
   [
    "inverter",
-   "Inverter"
+   "Inverter",
+   "!pm"
   ],
   [
    "airbrake",
-   "Air brakes"
+   "Air brakes",
+   "bigmotor"
   ],
   [
    "towcar",
-   "A towed car"
+   "A car you tow behind",
+   "motorhome tc"
   ],
   [
    "fishhouse",
-   "Fish house or drop-down frame"
+   "Fish house or drop-down frame",
+   "tt fw bumper fifth"
+  ],
+  [
+   "canvas",
+   "Pop-up roof or tent ends",
+   "tc b tt"
   ]
  ],
  "gear": [
@@ -159,7 +188,7 @@
    "item": "Tire gauge",
    "note": "To check cold tire pressure.",
    "when": [
-    "road"
+    "wheels"
    ]
   },
   {
@@ -167,6 +196,13 @@
    "note": "So the dealer can set them up with you.",
    "when": [
     "towable"
+   ]
+  },
+  {
+   "item": "Your truck",
+   "note": "So the dealer can load and fit the camper with you.",
+   "when": [
+    "tc"
    ]
   }
  ],
@@ -180,7 +216,14 @@
     },
     {
      "id": "hookups",
-     "text": "Ask the dealer to have water, power, sewer and propane connected and the battery charged"
+     "text": "Ask the dealer to have water, power, sewer and propane connected"
+    },
+    {
+     "id": "charged",
+     "text": "Ask for the battery to be charged",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "recalls",
@@ -224,13 +267,23 @@
     },
     {
      "id": "lights",
-     "text": "Check every outside light and turn signal"
+     "text": "Check every outside light and turn signal",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "pmlights",
+     "text": "Check every outside light",
+     "when": [
+      "pm"
+     ]
     },
     {
      "id": "tires",
      "text": "Check tire date codes, cold pressure and the spare. Have the lug nuts torqued in front of you",
      "when": [
-      "road"
+      "wheels"
      ],
      "link": [
       "tools/tire-date-code",
@@ -241,7 +294,7 @@
      "id": "jackpoints",
      "text": "Ask where to jack it up for a flat, and find those points yourself",
      "when": [
-      "road"
+      "wheels"
      ]
     }
    ]
@@ -290,6 +343,13 @@
      ]
     },
     {
+     "id": "poproof",
+     "text": "Raise and lower the roof yourself, and learn the latches",
+     "when": [
+      "canvas"
+     ]
+    },
+    {
      "id": "ramp",
      "text": "Open and close the ramp door, bed lift and patio rails. Try every tie-down",
      "when": [
@@ -321,6 +381,16 @@
      "link": [
       "guides/rv-water-pressure",
       "Water pressure"
+     ],
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "pmwater",
+     "text": "Run every tap, the shower and the toilet. Look under every sink and below for drips",
+     "when": [
+      "pm"
      ]
     },
     {
@@ -338,9 +408,7 @@
      "id": "toilet",
      "text": "Have the dealer show you how to empty and clean this toilet",
      "when": [
-      "macerator",
-      "cassette",
-      "composting"
+      "macerator"
      ]
     },
     {
@@ -356,10 +424,17 @@
     },
     {
      "id": "sanitized",
-     "text": "Ask if the fresh water system has been sanitized. If not, do it before you drink from it. Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions",
+     "text": "Ask if the fresh water system has been sanitized. If not, do it before you drink from it.",
      "link": [
       "guides/de-winterize-rv",
       "How to sanitize"
+     ]
+    },
+    {
+     "id": "aqbleach",
+     "text": "Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions",
+     "when": [
+      "hydronic"
      ]
     }
    ]
@@ -382,6 +457,9 @@
      "link": [
       "guides/rv-battery-disconnect",
       "Battery disconnect"
+     ],
+     "when": [
+      "road"
      ]
     },
     {
@@ -472,7 +550,7 @@
     },
     {
      "id": "brakes",
-     "text": "Test the trailer brakes at walking pace, and learn how the breakaway switch works",
+     "text": "If it has trailer brakes, test them at walking pace, and learn how the breakaway switch works",
      "when": [
       "towable"
      ],
@@ -558,7 +636,17 @@
     },
     {
      "id": "shakedown",
-     "text": "Plan a short first trip close to home and use everything. Report faults right away"
+     "text": "Plan a short first trip close to home and use everything. Report faults right away",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "pmuse",
+     "text": "Use everything in the first days. Report faults right away",
+     "when": [
+      "pm"
+     ]
     }
    ]
   }
