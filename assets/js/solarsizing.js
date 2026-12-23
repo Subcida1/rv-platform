@@ -11,14 +11,14 @@
   var BANK = [{ label: 'Lithium', usable: 0.8, volts: 12.8 }, { label: 'Lead-acid', usable: 0.5, volts: 12.0 }];
   var LADDER = [10, 20, 30, 40, 50, 60, 80, 100];
   var MONTHS = 'January February March April May June July August September October November December'.split(' ');
-  var COLD = [0, 1, 2, 3, 9, 10, 11], HOT = [4, 5, 6, 7, 8], ALL = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+  var COLD = [0, 1, 2, 3, 9, 10, 11], ALL = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
 
   /* n name, w watts, h hours, on, step in hours (0 = runs all day), m months it runs, note, inv = 120 V */
   var APPS = [
     { n: '12 V compressor fridge', w: 24, h: 24, on: 1, note: 'watts are an all-day average, not the label number' },
     { n: 'LED lights', w: 30, h: 4, on: 1, step: 0.5 },
     { n: 'Furnace fan', w: 50, h: 8, on: 1, step: 0.5, m: COLD, note: 'October to April' },
-    { n: 'Vent fan', w: 30, h: 8, on: 1, step: 0.5, m: HOT, note: 'May to September' },
+    { n: 'Vent fan', w: 30, h: 8, on: 1, step: 0.5 },
     { n: 'Water pump', w: 80, h: 0.25, on: 1, step: 1 / 12 },
     { n: 'Phones and USB', w: 25, h: 3, on: 1, step: 0.5 },
     { n: 'Laptop', w: 65, h: 3, on: 1, step: 0.5, inv: 1 },
