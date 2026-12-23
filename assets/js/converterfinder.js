@@ -88,7 +88,11 @@
     });
     found.sort(function (a, b) { return a.score - b.score || a.other - b.other; });
     if (found.length && found[0].score < 2) found = found.filter(function (f) { return f.score < 2; });
-    return found.slice(0, 10).map(function (f) { return label(f.r); });
+    var seen = {};
+    return found.map(function (f) { return label(f.r); }).filter(function (l) {
+      var k = norm(l);
+      return seen[k] ? false : (seen[k] = true);
+    }).slice(0, 10);
   }
 
   /* A maker's advice for a whole series, for a model with no row of its own. */
@@ -103,15 +107,28 @@
     return m[2] === '00' ? null : { kind: 'ru' };
   }
 
+  /* IntelliPower is Progressive Dynamics' name for its converters, not part of any model number. */
+  function clean(s) {
+    var q = norm(s), rest = q.replace('INTELLIPOWER', '');
+    return q && !rest ? 'PROGRESSIVEDYNAMICS' : rest.replace(/(\d)CONVERTER$/, '$1');
+  }
+
+  function makerOf(q) { return MAKERS.filter(function (m) { return q.indexOf(m) === 0; })[0] || ''; }
+
   /* find(query) -> { matches, exact, suggestions, series, query }
    *
    * matches is the answer: an exact maker-and-model, an exact model, the same number typed bare, or a
    * longer version of what was typed. A longer NUMBER is not a longer version: "735" is not 7355. */
   function find(query) {
-    var q = norm(query);
+    var q = clean(query);
     var res = { matches: [], exact: 0, suggestions: [], series: null, query: query };
     if (!q) return res;
-    var maker = MAKERS.filter(function (m) { return q.indexOf(m) === 0; })[0] || '';
+    // "PD9200" is how owners write the chart's "9200 Series"
+    var bareSeries = q.replace(/^(PROGRESSIVEDYNAMICS)?PD(?=9\d00$)/, '$1');
+    if (bareSeries !== q && records().some(function (r) { return norm(r.old_model) === bareSeries.slice(-4) + 'SERIES'; })) {
+      q = bareSeries;
+    }
+    var maker = makerOf(q);
     var qm = q.slice(maker.length);
     var exact = [], prefix = [], byCore = [];
     records().forEach(function (r) {
@@ -133,6 +150,44 @@
       res.suggestions = suggest(model, maker, res.series);
     }
     return res;
+  }
+
+  /* predict(text) -> the list under the search box: [{ label, sub, value }]. It only lists what is on
+     file, for the reader to pick from; it never answers. Empty box: the makers. */
+  var NATURAL = { numeric: true, sensitivity: 'base' };
+
+  function predict(text) {
+    var q = clean(text), counts = {}, counted = {};
+    records().forEach(function (r) {
+      var k = norm(label(r));
+      if (r.old_maker && !counted[k]) { counted[k] = true; counts[r.old_maker] = (counts[r.old_maker] || 0) + 1; }
+    });
+    var makers = Object.keys(counts).sort()
+      .filter(function (m) { return !q || (norm(m).indexOf(q) === 0 && norm(m) !== q); })
+      .map(function (m) { return { label: m, sub: counts[m] === 1 ? 'See 1 model' : 'See all ' + counts[m] + ' models', value: m + ' ', browse: true }; });
+    if (!q) return makers;
+    var maker = makerOf(q), qm = q.slice(maker.length);                  // "wfco 8955": that maker, then 8955
+    var family = /^(PD)?\d\d00$/.test(qm) ? qm.replace(/^PD/, '').slice(0, 2) : '';   // 9200 -> the 92xx models
+    var hits = [];
+    records().forEach(function (r) {
+      var mod = norm(r.old_model), full = norm(r.old_maker + r.old_model), score = 9;
+      var bare = mod.replace(/^(PD|WF)/, '');
+      var pd = r.old_maker === 'Progressive Dynamics' ? 'PD' + bare : '';
+      var mine = !maker || norm(r.old_maker) === maker;
+      if (mine && (mod === qm || full === q)) score = 0;
+      else if (mine && (!qm || mod.indexOf(qm) === 0 || bare.indexOf(qm) === 0 || (pd && pd.indexOf(qm) === 0))) score = 1;
+      else if (full.indexOf(q) === 0) score = 2;
+      else if (mine && family && bare.indexOf(family) === 0 && /^\d{4}/.test(bare)) score = 3;
+      else if (q.length >= 3 && full.indexOf(q) !== -1) score = 4;
+      if (score < 9) hits.push({ score: score, label: label(r), sub: r.kind || '', value: label(r) });
+    });
+    hits.sort(function (a, b) { return a.score - b.score || a.label.localeCompare(b.label, 'en', NATURAL); });
+    // two charts write PD-9260 and PD9260: one line in the list, and picking it shows both
+    var seen = {};
+    return makers.concat(hits.filter(function (h) {
+      var k = norm(h.label);
+      return seen[k] ? false : (seen[k] = true);
+    }));
   }
 
   /* The replacements for one record, grouped by the maker that publishes them, so the answer reads as
@@ -169,6 +224,21 @@
     if (!s) return '';
     return '<a class="link" href="' + esc(s.url) + '" target="_blank" rel="noopener">'
          + esc(s.title) + '</a>';
+  }
+
+  /* Two charts write PD-9260 and PD9260. That is one model, so it gets one card. */
+  function merge(recs) {
+    var order = [], by = {};
+    recs.forEach(function (r) {
+      var k = norm(r.old_maker + r.old_model);
+      if (!by[k]) {
+        by[k] = { old_maker: r.old_maker, old_model: r.old_model, kind: r.kind, replacements: [] };
+        order.push(by[k]);
+      }
+      by[k].kind = by[k].kind || r.kind;
+      by[k].replacements = by[k].replacements.concat(r.replacements);
+    });
+    return order;
   }
 
   function recordHtml(rec) {
@@ -214,9 +284,6 @@
     + 'disconnect the battery. A converter or power center carries 120 volts behind its cover even when '
     + 'the lights are off. If you are not sure, a mobile technician from the '
     + '<a href="/directory/">directory</a> can swap it.</p></div>';
-
-  var RESET = '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" '
-    + 'data-cf="reset">Start over</button></p>';
 
   function didYouMean(list, heading) {
     if (!list.length) return '';
@@ -286,99 +353,170 @@
     return h + '</div>';
   }
 
-  /* render(state) -> HTML. States: 'idle', 'found', 'none'. */
+  /* render(state) -> the HTML under the search box. States: 'found', 'none', anything else is empty. */
   function render(state) {
-    state = state || { step: 'idle' };
+    state = state || {};
 
     if (state.step === 'none') {
       var sug = state.suggestions || [], out = '';
       if (state.series) {
-        out += WARNING + seriesHtml(state.series, state.query) + didYouMean(sug, 'Typed it wrong?');
+        out += seriesHtml(state.series, state.query) + didYouMean(sug, 'Typed it wrong?') + WARNING;
       } else {
         out += didYouMean(sug, 'Did you mean?');
         out += '<div class="panel panel-24"><h2 class="form-legend">No exact match</h2>'
           + '<p class="body-15">None of the maker charts here list <b>' + esc(state.query) + '</b>. That does '
           + 'not mean there is no replacement. Check the number on the label, or pick by size below.</p></div>'
-          + WARNING + pickerHtml(state.box);
+          + pickerHtml(state.box) + WARNING;
       }
-      return out + RESET;
+      return out;
     }
 
     if (state.step === 'found') {
-      var many = state.matches.length > 1;
-      var h = WARNING;
-      if (many) {
+      var cards = merge(state.matches);
+      var exact = state.exact ? merge(state.matches.slice(0, state.exact)).length : 0;
+      var h = '';
+      if (cards.length > 1) {
         h += '<div class="panel panel-24"><h2 class="form-legend">'
-          + (state.exact ? (state.exact === 1 ? 'The exact model is first' : 'The ' + state.exact + ' exact models are first') + ', then ' + String(state.matches.length - state.exact)
-              + ' similar' : String(state.matches.length) + ' models match that') + '</h2>'
-          + '<p class="body-15">They take different parts, so check which one is on your unit '
+          + (exact ? (exact === 1 ? 'The exact model is first' : 'The ' + exact + ' exact models are first')
+              + (cards.length > exact ? ', then ' + (cards.length - exact) + ' similar' : '')
+              : cards.length + ' models match that') + '</h2>'
+          + '<p class="body-15">They may take different parts, so check which one is on your unit '
           + 'before using the numbers below. The model is printed on the converter itself, usually '
           + 'on a label on the case.</p></div>';
       }
-      for (var i = 0; i < state.matches.length; i++) h += recordHtml(state.matches[i]);
-      return h + RESET;
+      for (var i = 0; i < cards.length; i++) h += recordHtml(cards[i]);
+      return h + WARNING;
     }
 
-    return '<div class="panel panel-24">'
-         + '<h2 class="form-legend">What converter do you have?</h2>'
-         + '<div class="field">'
-         + '<label for="cf-model">The model number on the unit<span class="req">*</span></label>'
-         + '<input id="cf-model" name="cf-model" type="text" autocomplete="off" spellcheck="false" '
-         + 'placeholder="Parallax 7355" aria-describedby="cf-model-help cf-result">'
-         + '<p id="cf-model-help" class="muted"><b>Where to find it:</b> the converter is usually behind '
-         + 'the breaker panel or under the bed. Its number is on a sticker, something like <b>7355</b>, '
-         + '<b>DLS-55</b> or <b>PD9160</b>. The number alone is enough.</p>'
-         + '</div>'
-         + '<button class="btn btn-primary" type="button" data-cf="find">Find the replacement</button>'
-         + '</div>';
+    return '';
   }
 
   /* ---- wiring, browser only ---- */
   function boot() {
     var out = document.getElementById('cf-result');
-    if (!out) return;
     var input = document.getElementById('cf-model');
-    
-    var last = null;
+    var list = document.getElementById('cf-list');
+    var box = document.getElementById('cf-search');
+    if (!out || !input || !list || !box) return;
+    var clear = document.getElementById('cf-clear');
+    var last = null, items = [], active = -1;
+
+    function clearShown() { clear.hidden = !input.value; }
+
+    function touch() { return !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches); }
 
     function show(state) {
       last = state;
       out.innerHTML = render(state);
     }
 
+    function close() {
+      list.hidden = true;
+      active = -1;
+      input.setAttribute('aria-expanded', 'false');
+      input.removeAttribute('aria-activedescendant');
+    }
+
+    function open() {
+      items = predict(input.value);
+      active = -1;
+      input.removeAttribute('aria-activedescendant');
+      if (!items.length) { close(); return; }
+      list.innerHTML = items.map(function (it, i) {
+        return '<div class="srch-opt" role="option" aria-selected="false" id="cf-opt-' + i + '" data-i="' + i + '">'
+          + '<span class="srch-t">' + esc(it.label) + '</span>'
+          + (it.sub ? '<span class="srch-d">' + esc(it.sub) + '</span>' : '') + '</div>';
+      }).join('');
+      list.scrollTop = 0;
+      list.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+    }
+
+    function highlight(i) {
+      if (list.hidden) return;
+      var old = list.children[active];
+      if (old) { old.classList.remove('on'); old.setAttribute('aria-selected', 'false'); }
+      active = (i + items.length) % items.length;
+      var el = list.children[active];
+      el.classList.add('on');
+      el.setAttribute('aria-selected', 'true');
+      input.setAttribute('aria-activedescendant', el.id);
+      el.scrollIntoView({ block: 'nearest' });
+    }
+
     function run(q) {
-      if (!q) { show({ step: 'idle' }); return; }
+      close();
+      clearShown();
+      if (!q) { show(null); return; }
       var res = find(q);
       res.step = res.matches.length ? 'found' : 'none';
       show(res);
-      out.scrollIntoView({ block: 'nearest' });
+      if (touch()) input.blur();                      // puts the phone keyboard away
+      box.scrollIntoView({ block: 'start', behavior: 'smooth' });
       if ((res.matches.length || res.series) && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-converter-finder', page: location.pathname });
     }
 
-    function typed() { return input ? String(input.value || '').trim() : ''; }
+    function choose(it) {
+      input.value = it.value;
+      clearShown();
+      if (it.browse) { show(null); input.focus(); open(); return; }
+      run(it.value);
+    }
 
+    input.addEventListener('input', function () { if (!input.value) show(null); clearShown(); open(); });
+    clear.addEventListener('mousedown', function (e) { e.preventDefault(); });
+    clear.addEventListener('click', function () {
+      input.value = '';
+      clearShown();
+      show(null);
+      input.focus();
+      open();
+    });
+    clearShown();                                     // the browser may restore typed text
+    // on a phone the list needs the room above the keyboard
+    input.addEventListener('focus', function () {
+      if (touch()) box.scrollIntoView({ block: 'start' });
+      open();
+    });
+    input.addEventListener('click', function () { if (list.hidden) open(); });
+    input.addEventListener('blur', close);
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (list.hidden) open();
+        highlight(active < 0 && e.key === 'ArrowUp' ? -1 : active + (e.key === 'ArrowDown' ? 1 : -1));
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        if (active >= 0 && !list.hidden) choose(items[active]);
+        else run(input.value.trim());
+      } else if (e.key === 'Escape' && !list.hidden) {
+        e.preventDefault();
+        close();
+      }
+      // Escape on a closed list empties the box, as search boxes do
+      else if (e.key === 'Escape' && input.value) { input.value = ''; clearShown(); show(null); }
+    });
+    list.addEventListener('mousedown', function (e) { e.preventDefault(); });   // keep the box focused
+    list.addEventListener('click', function (e) {
+      var o = e.target.closest ? e.target.closest('[data-i]') : null;
+      if (o) choose(items[Number(o.getAttribute('data-i'))]);
+    });
+    box.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('button[data-cf="find"]')) run(input.value.trim());
+    });
     out.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('button[data-cf]') : null;
       if (!b) return;
       var what = b.getAttribute('data-cf');
-      if (what === 'reset') { show({ step: 'idle' }); input = document.getElementById('cf-model'); }
-      if (what === 'find') run(typed());
-      if (what === 'try') run(b.getAttribute('data-q'));
+      if (what === 'try') { input.value = b.getAttribute('data-q'); run(input.value); }
       if (what === 'box' || what === 'panel') { last.box = what; show(last); }
     });
-    out.addEventListener('keydown', function (e) {
-      if (e.target.id !== 'cf-model') return;
-      if (e.key === 'Enter') { e.preventDefault(); run(typed()); }
-    });
-
-    out.innerHTML = render({ step: 'idle' });
-    input = document.getElementById('cf-model');
   }
 
   if (typeof document !== 'undefined') {
     document.addEventListener('DOMContentLoaded', boot);
   }
   if (typeof module !== 'undefined' && module.exports) {
-    module.exports = { norm: norm, core: core, find: find, grouped: grouped, render: render, DATA: DATA };
+    module.exports = { norm: norm, core: core, find: find, predict: predict, grouped: grouped, render: render, DATA: DATA };
   }
 })();

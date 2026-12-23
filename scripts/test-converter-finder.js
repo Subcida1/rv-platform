@@ -137,11 +137,33 @@ check('  and the transcribed chart is named on the source', !!(DATA.sources.wfco
 
 // 5. the render states.
 (function () {
-  const idle = T.render({ step: 'idle' });
-  check('the idle state asks for a model', idle.indexOf('id="cf-model"') !== -1);
-  check('  and its help says the maker is not needed', /number alone is enough/.test(idle));
-  check('  and it offers the button', idle.indexOf('data-cf="find"') !== -1);
-
+  const twin = T.render({ step: 'found', matches: T.find('PD9245').matches, exact: 2 });
+  check('two spellings of one model make one card', (twin.match(/class="form-legend"/g) || []).length === 1);
+  check('the answer comes before the warning', twin.indexOf('form-legend') < twin.indexOf('Can injure you'));
+  check('nothing is printed under the box until a search', T.render(null) === '');
+  check('results carry no start-over button', !/Start over/.test(T.render({ step: 'none', query: 'x' })));
+  const labels = (q) => T.predict(q).map((i) => i.label);
+  check('an empty box lists the makers', T.predict('').every((i) => i.browse) && labels('').indexOf('Parallax') !== -1);
+  check('typing 9200 offers the 9200 series and the 92xx models',
+        labels('9200')[0] === 'Progressive Dynamics 9200 Series' && labels('9200').some((l) => /9260/.test(l)), labels('9200').join(', '));
+  check('pd9200 finds it too', labels('pd 9200').indexOf('Progressive Dynamics 9200 Series') !== -1);
+  check('part of a maker name offers the maker', labels('para')[0] === 'Parallax');
+  check('a maker and part of a number narrows it', labels('parallax 73').every((l) => /^Parallax 73/.test(l)) && labels('parallax 73').length > 2);
+  check('one line per model', new Set(labels('9200').map(T.norm)).size === labels('9200').length, labels('9200').join(', '));
+  ['wfco 8955', 'progressive dynamics 9260', 'WFCO 9855', 'wfco 89', 'progressive dynamics 92', 'magnetek 7300', 'wfco 8900'].forEach((q) =>
+    check('list is not empty for "' + q + '"', labels(q).length > 0));
+  check('"wfco 8955" lists only WFCO', labels('wfco 8955').every((l) => /^WFCO /.test(l)));
+  ['pd9200', 'PD9100', 'PD9000', 'progressive dynamics pd9200', 'Progressive Dynamics 9200 IntelliPower converter'].forEach((q) =>
+    check(q + ' answers with its series', T.find(q).matches.some((m) => /Series/.test(m.old_model))));
+  check('intellipower is Progressive Dynamics', labels('intellipower').length > 3 && labels('9200 intellipower')[0] === 'Progressive Dynamics 9200 Series');
+  check('maker counts match the list', T.predict('').every((m) => {
+    const n = labels(m.value).filter((l) => l.indexOf(m.label + ' ') === 0).length;
+    return m.sub === (n === 1 ? 'See 1 model' : 'See all ' + n + ' models');
+  }), T.predict('').map((m) => m.label + ':' + m.sub).join(', '));
+  check('no doubled "did you mean" button', new Set(T.find('9206').suggestions.map(T.norm)).size === T.find('9206').suggestions.length);
+  check('nonsense offers nothing', labels('zzzz').length === 0);
+  check('every model offered answers when picked',
+        W.records.every((r) => T.find((r.old_maker + ' ' + r.old_model).trim()).matches.length > 0));
   const none = T.render({ step: 'none', query: 'ZZZ-99999' });
   check('a no-match says so in the answer, not as an error', /No exact match/.test(none));
   check('  and it does not claim there is no replacement', /not mean there is no replacement/.test(none));
@@ -158,7 +180,7 @@ check('  and the transcribed chart is named on the source', !!(DATA.sources.wfco
     const res = T.find(q);
     check('"' + q + '" is not answered', res.matches.length === 0,
           res.matches.map((m) => m.old_model).join(','));
-    if (want) check('  and suggests ' + want, res.suggestions.indexOf(want) !== -1, res.suggestions.join(', '));
+    if (want) check('  and suggests ' + want, res.suggestions.map(T.norm).indexOf(T.norm(want)) !== -1, res.suggestions.join(', '));
   });
   /* A REAL NUMBER TYPED CORRECTLY is never offered a different unit. */
   ['900', '930', '940', '950', 'Magnetek 950', '935M', '735', 'CS2000XL', 'CS3000XL', 'CS6000', 'PC-201', 'PC-301', 'PC-401',
@@ -249,6 +271,7 @@ if (fs.existsSync(PAGE)) {
   check('the page carries the result element', /id="cf-result"/.test(html));
   check('the page states the first question in its own HTML, for a reader without script',
         /id="cf-model"/.test(html) && /data-cf="find"/.test(html));
+  check('  as a search box with a list under it', /role="combobox"/.test(html) && /id="cf-list"/.test(html));
   check('the page links the WFCO chart', /wfcotech\.com/.test(html));
   check('the page cites every source the record uses', Object.keys(DATA.sources).every((k) => html.indexOf(DATA.sources[k].url.replace(/&/g, '&amp;')) !== -1));
   check('the page cites the two parsed charts',

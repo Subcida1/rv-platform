@@ -1614,10 +1614,10 @@
     "claims": []
   },
   "tools/rv-converter-finder.html": {
-    "hash": "ac25f9b2d51040b4",
+    "hash": "474f2aba597bc1c3",
     "status": "verified",
-    "verified_by": "Claude Opus subagent fact and code review of the converter finder rewrite (two passes, fixes applied), drafted by Claude Sonnet 5.6, 2026-12-22",
-    "verified_at": "2026-12-22",
+    "verified_by": "Claude Opus subagent review of the predictive search change (two passes, fixes applied; then clear button added for valid markup), drafted by Claude Sonnet 5.6, 2026-12-23",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
