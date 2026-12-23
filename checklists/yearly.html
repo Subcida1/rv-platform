@@ -74,11 +74,13 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <fieldset><legend>What kind of water heater?</legend>
 <label><input type="radio" name="heater" value="tank" checked> Tank</label>
 <label><input type="radio" name="heater" value="tankless"> Tankless</label>
+<label><input type="radio" name="heater" value="noheater"> None or hydronic</label>
 </fieldset>
 <fieldset><legend>Does your RV have any of these?</legend>
 <label><input type="checkbox" name="has-ac" value="ac"> Rooftop air conditioner</label>
 <label><input type="checkbox" name="has-awning" value="awning"> Awning</label>
 <label><input type="checkbox" name="has-canvas" value="canvas"> Pop-up lift</label>
+<label><input type="checkbox" name="has-generator" value="generator"> Generator</label>
 </fieldset>
 <p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
 <section><h2>Roof and body</h2>
@@ -93,7 +95,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <section><h2>Water heater</h2>
 <div data-step data-when="tank"><label><input type="checkbox" data-id="relief"> <span>Heater off and cool, water and pump off: open a hot tap, lift the relief valve until flow stops, snap it shut</span></label><a href="guides/rv-water-heater-not-heating">Heater help</a></div>
 <div data-step data-when="tank"><label><input type="checkbox" data-id="anode"> <span>Heater cool, water and pump off, relief valve opened to vent: replace the anode rod, if fitted</span></label><a href="tools/rv-anode-rod">Which anode rod</a></div>
-<div data-step data-when="tank"><label><input type="checkbox" data-id="flush"> <span>Flush the cool tank, refit the plug, and fill until a hot tap runs steady before turning the heater on</span></label></div>
+<div data-step data-when="tank"><label><input type="checkbox" data-id="flush"> <span>Flush the cool tank, refit the plug or rod, close the relief valve, turn the water on, and fill until a hot tap runs steady before turning the heater on</span></label></div>
 <div data-step data-when="tankless"><label><input type="checkbox" data-id="tankless"> <span>Descale and service the tankless heater as its maker says</span></label><a href="manuals/water-and-plumbing">Heater manuals</a></div>
 </section>
 <section><h2>Running gear</h2>
@@ -107,6 +109,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <section><h2>Appliances</h2>
 <div data-step data-when="ac"><label><input type="checkbox" data-id="coil"> <span>With all power off, clean the outside AC coil. No pressure washer</span></label><a href="guides/rv-air-conditioner-not-cooling">AC help</a></div>
 <div data-step data-when="awning"><label><input type="checkbox" data-id="awning"> <span>Lubricate the awning's moving parts with silicone</span></label><a href="guides/rv-awning-not-working">Awning help</a></div>
+<div data-step data-when="generator"><label><input type="checkbox" data-id="genservice"> <span>Service the generator as its manual says, and check its exhaust for leaks and damage</span></label><a href="guides/rv-generator-not-charging">Generator help</a></div>
 </section>
 <p><button type="button" class="btn btn-ghost" id="cl-reset">Clear all ticks</button></p>
 <h2>What you need</h2>

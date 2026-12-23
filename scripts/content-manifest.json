@@ -39,7 +39,7 @@
   "checklists/monthly.html": {
     "hash": "3a417caec9503f11",
     "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_by": "Fixes reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
@@ -57,9 +57,9 @@
     "claims": []
   },
   "checklists/spring.html": {
-    "hash": "7773ae63b7be3483",
+    "hash": "8b66a790f34335a5",
     "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_by": "Fixes reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
@@ -77,9 +77,9 @@
     "claims": []
   },
   "checklists/winterize.html": {
-    "hash": "888a293da580ed78",
+    "hash": "82d7431e52af52a2",
     "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_by": "Fixes reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
@@ -87,9 +87,9 @@
     "claims": []
   },
   "checklists/yearly.html": {
-    "hash": "7af4d831a799e2da",
+    "hash": "0b36919d9a8a5289",
     "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
+    "verified_by": "Fixes reviewed by Opus 5.6 2026-12-22 (model confirmed in transcript): PASS",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,

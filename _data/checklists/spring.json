@@ -182,7 +182,7 @@
     },
     {
      "id": "drains",
-     "text": "Close the drains, set any pump winterizing valve back to the tank, and refit the heater plug or anode rod. Keep the heater off and bypassed",
+     "text": "Close the drains and set any pump winterizing valve back to the tank. Tank water heater: refit the plug or anode rod, close the pressure relief valve, and keep the heater off and bypassed",
      "link": [
       "tools/rv-anode-rod",
       "Which anode rod"
@@ -222,7 +222,7 @@
     },
     {
      "id": "heater",
-     "text": "Take the heater out of bypass and fill it until a hot tap runs a steady stream",
+     "text": "Tank heater: take the heater out of bypass and fill it until a hot tap runs a steady stream",
      "link": [
       "guides/rv-water-heater-bypass-valve",
       "Bypass help"
@@ -331,7 +331,7 @@
    "steps": [
     {
      "id": "cyl",
-     "text": "Check cylinders for rust, dents or leaks. Portable cylinders need requalifying 12 years after their date"
+     "text": "Check cylinders for rust, dents or leaks. Portable cylinders need requalifying 12 years after manufacture, then every 5 to 12 years depending on the stamp"
     },
     {
      "id": "leak",
@@ -550,7 +550,7 @@
     },
     {
      "id": "brakes",
-     "text": "Test trailer brakes at walking pace. Pull the breakaway pin to check they lock, then put it back",
+     "text": "Electric trailer brakes: unplug the trailer cord from the tow vehicle, pull the breakaway pin and check the brakes hold against a gentle pull. Refit the pin, plug back in, then test the brakes at walking pace",
      "link": [
       "guides/trailer-brakes-required",
       "Brake rules"
