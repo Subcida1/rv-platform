@@ -34,7 +34,7 @@ const TOOLS = [
   { page: 'tools/battery-runtime.html', scripts: ['assets/js/config.js', 'assets/js/batteryruntime.js'],
     hosts: ['bt-answer', 'bt-pic', 'bt-say', 'bt-draw', 'bt-bank', 'bt-tot', 'bt-apps'] },
   { page: 'tools/shore-power-load.html', scripts: ['assets/js/config.js', 'assets/js/powerload.js'],
-    hosts: ['e-appliances', 'e-result'] },
+    hosts: ['e-answer', 'e-gauge', 'e-say', 'e-appliances', 'e-result'] },
   { page: 'tools/tire-date-code.html', scripts: ['assets/js/tiredate.js'], hosts: ['dot-result'] },
 ];
 

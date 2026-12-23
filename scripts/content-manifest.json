@@ -1671,10 +1671,10 @@
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "906b393d1d10282f",
+    "hash": "ba7e39edc697087b",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
-    "verified_at": "2026-12-21",
+    "verified_by": "Claude Opus 5.6 review of the picture rebuild 2026-12-23: watt figures and source notes unchanged from the 12-21 source check, new safety wording reviewed; cited sources not reopened",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": "_specs/shore-power-load.md",
     "spec_waived": false,

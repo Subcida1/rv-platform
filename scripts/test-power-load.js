@@ -17,20 +17,9 @@ function check(name, cond) {
 }
 
 const elements = {};
-function makeEl(id) {
-  const listeners = {};
-  return {
-    id, value: '', innerHTML: '',
-    options: [{ text: '' }], selectedIndex: 0,
-    addEventListener(ev, fn) { (listeners[ev] = listeners[ev] || []).push(fn); },
-    fire(ev) { (listeners[ev] || []).forEach(fn => fn()); },
-  };
-}
-['e-service', 'e-result', 'e-appliances'].forEach(id => { elements[id] = makeEl(id); });
-elements['e-service'].value = '30';
-
-const boxes = [];
-elements['e-appliances'].querySelectorAll = sel => sel === 'input[type="checkbox"]' ? boxes.slice() : [];
+['sp', 'e-answer', 'e-gauge', 'e-say', 'e-appliances', 'e-result', 'e-bar', 'e-top'].forEach(id => {
+  elements[id] = { id, innerHTML: '', className: '', addEventListener() {} };
+});
 
 const sandbox = { window: {}, console };
 sandbox.document = {
@@ -55,80 +44,36 @@ let s = RV.sumChecked([0, 2, 4]);
 check('run sum 1250+1200+1400', s.run === 3850);
 check('start sum uses max(start,run)', s.start === 2500 + 1200 + 1400);
 
-// over-budget verdict: 3850 > 3600 on 30A
-[0, 2, 4].forEach(i => {
-  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
-});
-elements['e-service'].fire('change');
-let html = elements['e-result'].innerHTML;
-check('renders service budget row', html.indexOf('3,600') !== -1);
-check('renders over-budget bad verdict', html.indexOf('v-row bad') !== -1);
-check('renders disclaimer', html.indexOf('w-disclaimer') !== -1);
-
-// 50A service: same load fits
-elements['e-service'].value = '50';
-elements['e-service'].fire('change');
-html = elements['e-result'].innerHTML;
-check('50A shows 12,000 budget', html.indexOf('12,000') !== -1);
-check('50A load fits (ok verdict)', html.indexOf('v-row bad') === -1);
-
-// surge warning case: A/C start 2500 + space heater 1500 = 4000 > 3600, run 2750 < 3600
-boxes.length = 0;
-[0, 5].forEach(i => {
-  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
-});
-elements['e-service'].value = '30';
-elements['e-service'].fire('change');
-html = elements['e-result'].innerHTML;
-check('surge case renders warn verdict', html.indexOf('v-row warn') !== -1);
-
-// Dec 18, 2026: 80 percent long-run band. AC 1,250 + microwave 1,200 + TV 100 = 2,550 on 30A:
-// over 2,880? no. AC + fridge 500 + microwave 1,200 + TV 100 = 3,050 > 2,880, start 2500+1000+1200+100 = 4,800 (surge first).
-// Use loads with no start surge: water heater 1,400 + coffee 1,200 + TV 100 = 2,700 (under) and + toaster? use 1400+1500 = 2,900.
-boxes.length = 0;
-[4, 5].forEach(i => {
-  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
-});
-elements['e-service'].value = '30';
-elements['e-service'].fire('change');
-html = elements['e-result'].innerHTML;
-check('2,900 W on 30A (over 80 percent) warns for long runs', html.indexOf('v-row warn') !== -1 && html.indexOf('80 percent') !== -1);
-
-// Dec 18, 2026: 50A legs. Both ACs 2,750 + water heater 1,400 + space heater 1,500 + hair dryer 1,500 = 7,150 > one leg.
-boxes.length = 0;
-[0, 1, 4, 5, 6].forEach(i => {
-  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
-});
-elements['e-service'].value = '50';
-elements['e-service'].fire('change');
-html = elements['e-result'].innerHTML;
-check('7,150 W on 50A warns that it needs both legs', html.indexOf('v-row warn') !== -1 && html.indexOf('both legs') !== -1);
+let v = RV.verdict(30, [0, 2, 4]);
+check('3,850 W on 30A is bad', v.level === 'bad' && v.budget === 3600 && v.run === 3850);
+check('same load fits 50A', RV.verdict(50, [0, 2, 4]).level === 'ok');
+v = RV.verdict(30, [0, 5]);
+check('surge case warns', v.level === 'warn' && /start at once/.test(v.text));
+v = RV.verdict(30, [4, 5]);
+check('2,900 W on 30A (over 80 percent) warns for long runs', v.level === 'warn' && /80 percent/.test(v.text));
+v = RV.verdict(50, [0, 1, 4, 5, 6]);
+check('7,150 W on 50A warns that it needs both legs', v.level === 'warn' && /both legs/.test(v.text));
 check('50A leg size is exported', RV.LEG_WATTS === 6000);
+v = RV.verdict(50, [0, 1, 8]);
+check('ACs and fridge on 50A: start is over one leg', v.start > RV.LEG_WATTS && v.run <= RV.LEG_WATTS);
+check('ACs and fridge on 50A: warns, start may not fit one half', v.level === 'warn' && /one at a time/.test(v.text));
+v = RV.verdict(50, [4, 5, 6, 11]);
+check('5,900 W on 50A warns that one half would be over 80 percent', v.level === 'warn' && /80 percent/.test(v.text));
+v = RV.verdict(30, [1, 4]);
+check('surge warning keeps the 80 percent warning', /start at once/.test(v.text) && /80 percent/.test(v.text));
+check('both ACs alone on 50A still say even on one leg', RV.verdict(50, [0, 1]).text.indexOf('even on one leg') !== -1);
+check('nothing on is idle', RV.verdict(30, []).level === 'idle');
 
-// Dec 18, 2026 re-verify: "even on one leg" only when the starting surge also fits one leg.
-boxes.length = 0;
-// Both ACs and the fridge: 3,250 W running fits one leg, but the 6,500 W start does not.
-[0, 1, 8].forEach(i => {
-  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
-});
-elements['e-service'].fire('change');
-html = elements['e-result'].innerHTML;
-const acFridge = RV.sumChecked([0, 1, 8]);
-check('ACs and fridge on 50A: start is over one leg', acFridge.start > RV.LEG_WATTS && acFridge.run <= RV.LEG_WATTS);
-check('ACs and fridge on 50A: no "even on one leg" claim', html.indexOf('v-row ok') !== -1 && html.indexOf('even on one leg') === -1);
-boxes.length = 0;
-[0, 1].forEach(i => {
-  boxes.push({ checked: true, getAttribute: () => String(i), addEventListener() {} });
-});
-elements['e-service'].fire('change');
-html = elements['e-result'].innerHTML;
-check('both ACs alone on 50A (5,500 W start) still say even on one leg', html.indexOf('even on one leg') !== -1);
-
-// nothing ticked -> no verdict, idle prompt
-boxes.length = 0;
-elements['e-service'].fire('change');
-html = elements['e-result'].innerHTML;
-check('nothing ticked renders idle, no verdict', html.indexOf('w-idle') !== -1 && html.indexOf('v-row') === -1);
+// what the page draws
+RV.set(50, [0, 8]);
+check('50A draws no combined 80 percent line', elements['e-gauge'].innerHTML.indexOf('<u') === -1);
+RV.set(30, [0, 2, 4, 9]);
+check('over the limit draws the limit inside the bar', elements['e-gauge'].innerHTML.indexOf('sp-limit') !== -1 && elements['e-gauge'].innerHTML.indexOf('350 W over') !== -1);
+RV.set(30, [0, 8]);
+check('first draw: AC and fridge on 30A', elements['e-answer'].innerHTML.indexOf('1,750') !== -1 && elements['e-say'].innerHTML.indexOf('You are good') !== -1);
+RV.set(15, [0, 2]);
+check('over budget draws the bad gauge and bar', elements['e-gauge'].innerHTML.indexOf('sp-gauge bad') !== -1 && elements['e-bar'].className === 'sz-bar bad');
+check('every number lists its source', elements['e-result'].innerHTML.indexOf('Ask The RV Engineer') !== -1 && elements['e-result'].innerHTML.indexOf('Cummins') !== -1);
 
 /* The air conditioner start figure is one fact in three places, and they must
    agree. After the split these three live in powerload.js and shore-power-load.html. */
