@@ -52,8 +52,9 @@
     { id: 'cruiser', name: 'Cruiser RV', nhtsa: ['CRUISER', 'CRUISER RV'] },
     { id: 'drv', name: 'DRV', nhtsa: ['DRV'] },
     { id: 'dutchmen', name: 'Dutchmen', nhtsa: ['DUTCHMEN'] },
+    { id: 'ember', name: 'Ember RV', nhtsa: ['EMBER RV', 'EMBER'] },
     { id: 'entegra', name: 'Entegra Coach', nhtsa: ['ENTEGRA'] },
-    { id: 'escape', name: 'Escape Trailer', nhtsa: ['ESCAPE RV'] },
+    { id: 'escape', name: 'Escape Trailer', nhtsa: ['ESCAPE RV', 'ESCAPE'] },
     { id: 'fleetwood', name: 'Fleetwood', nhtsa: ['FLEETWOOD'] },
     { id: 'forest-river', name: 'Forest River', nhtsa: ['FOREST RIVER', 'FOREST RIVER BUS'],
       lookup: 'https://forestriverinc.com/recall-search',
@@ -65,19 +66,24 @@
     { id: 'heartland', name: 'Heartland', nhtsa: ['HEARTLAND', 'ALTEC HEARTLAND'] },
     { id: 'highland-ridge', name: 'Highland Ridge', nhtsa: ['HIGHLAND RIDGE', 'HIGHLAND RIDGE TT'] },
     { id: 'host', name: 'Host Campers', nhtsa: ['HOST CAMPERS'] },
+    { id: 'intech', name: 'inTech RV', nhtsa: ['INTECH RV', 'INTECH'] },
     { id: 'jayco', name: 'Jayco', nhtsa: ['JAYCO', 'JAYCO FIFTH WHEEL', 'JAYCO TRAVEL TRAILER'] },
     { id: 'keystone', name: 'Keystone RV', nhtsa: ['KEYSTONE', 'KEYSTONE COACHWORKS'],
       lookup: 'https://recalls.keystonerv.com/', lookupNote: 'Keystone looks a unit up by VIN.' },
-    { id: 'kz', name: 'KZ RV', nhtsa: ['KZRV'] },
+    { id: 'kz', name: 'KZ RV', nhtsa: ['KZRV', 'KZ-RV', 'K-Z'] },
     { id: 'lance', name: 'Lance Campers', nhtsa: ['LANCE', 'LANCE CAMPER'] },
-    { id: 'monaco', name: 'Monaco', nhtsa: ['MONACO'] },
+    { id: 'midwest', name: 'Midwest Automotive Designs', nhtsa: ['MIDWEST AUTOMOTIVE DESIGNS', 'MIDWEST AUTOMOTIVE DESIGN'] },
+    { id: 'monaco', name: 'Monaco', nhtsa: ['MONACO', 'MONACO COACH'] },
     { id: 'newmar', name: 'Newmar', nhtsa: ['NEWMAR'],
       lookup: 'https://www.newmarcorp.com/owners/safety-recalls',
       lookupNote: 'Newmar looks a unit up by VIN or by its six-digit coach number.' },
+    { id: 'nucamp', name: 'nuCamp RV', nhtsa: ['NUCAMP RV', 'NUCAMP'] },
+    { id: 'nexus', name: 'Nexus RV', nhtsa: ['NEXUS RV', 'NEXUS'] },
     { id: 'oliver', name: 'Oliver Travel Trailers', nhtsa: ['OLIVER TRAVEL TRAILERS'] },
     { id: 'open-range', name: 'Open Range', nhtsa: ['OPEN RANGE'] },
     { id: 'outdoors-rv', name: 'Outdoors RV', nhtsa: ['OUTDOORS RV'] },
     { id: 'palomino', name: 'Palomino', nhtsa: ['PALOMINO'] },
+    { id: 'pleasure-way', name: 'Pleasure-Way', nhtsa: ['PLEASURE-WAY', 'PLEASURE WAY'] },
     { id: 'prime-time', name: 'Prime Time', nhtsa: ['PRIME TIME'] },
     { id: 'renegade', name: 'Renegade RV', nhtsa: ['RENEGADE RV'] },
     { id: 'shasta', name: 'Shasta', nhtsa: ['SHASTA'] },
@@ -88,7 +94,8 @@
       lookup: 'https://www.thormotorcoach.com/vin-lookup', lookupNote: 'Thor Motor Coach looks a unit up by its 17-digit VIN.' },
     { id: 'tiffin', name: 'Tiffin', nhtsa: ['TIFFIN'],
       lookup: 'https://tiffinmotorhomes.com/recall-lookup/', lookupNote: 'Tiffin runs its own recall lookup.' },
-    { id: 'triple-e', name: 'Triple E', nhtsa: ['TRIPLE E RV'] },
+    { id: 'triple-e', name: 'Triple E', nhtsa: ['TRIPLE E RV', 'TRIPLE E'] },
+    { id: 'leisure-travel', name: 'Leisure Travel Vans', nhtsa: ['LEISURE TRAVEL VANS', 'LEISURE', 'TRIPLE E', 'TRIPLE E RV'] },
     { id: 'viking', name: 'Viking', nhtsa: ['VIKING TRAVEL TRAILERS'] },
     { id: 'winnebago', name: 'Winnebago', nhtsa: ['WINNEBAGO'],
       lookup: 'https://www.winnebago.com/owners/recall-vin-lookup',
@@ -729,8 +736,14 @@
   if (typeof document !== 'undefined') {
     document.addEventListener('DOMContentLoaded', boot);
   }
+  /* My RV (/my-rv) reuses the lookup itself. */
+  if (typeof window !== 'undefined') {
+    window.RVRecall = { resolveMake: resolveMake, aliasesFor: aliasesFor, getJson: getJson,
+      recallUrl: recallUrl, modelsFor: modelsFor, formatCampaign: formatCampaign };
+  }
   if (typeof module !== 'undefined' && module.exports) {
     module.exports = {
+      getJson: getJson, modelsFor: modelsFor,
       resolveMake: resolveMake, aliasesFor: aliasesFor, branch: branch,
       recallUrl: recallUrl, complaintUrl: complaintUrl, modelsUrl: modelsUrl,
       makesUrl: makesUrl, decodeUrl: decodeUrl, formatCampaign: formatCampaign,

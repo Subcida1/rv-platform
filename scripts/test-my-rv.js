@@ -1,0 +1,146 @@
+#!/usr/bin/env node
+/* My RV: the recall wording must never read as an all-clear, the upkeep list must fit the RV type,
+   and the RV in a calendar link must be gone from the address before analytics loads. */
+'use strict';
+const assert = require('assert');
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const root = path.resolve(__dirname, '..');
+const RV = require('../assets/js/recalllookup.js');
+const D = require('../assets/js/myrvdata.js');
+const M = require('../assets/js/myrv.js');
+const manuals = require('../_data/manuals.json');
+const BAD = /no recalls|all clear|recall[- ]free/i;
+
+const MISS = 'We could not match any recalls to this make and model name. That does not mean your RV has none. The federal list may file it under a different name. Check your VIN with the maker.';
+const DOWN = 'We could not reach the federal recall service, so we have no answer yet. Try again.';
+const CHASSIS = 'This does not cover the chassis. Check your VIN with the chassis maker too.';
+const FOUND = (n, y, m) => `${n} ${n === 1 ? 'recall is' : 'recalls are'} filed for the ${y} ${m}. Not all may apply to yours, and others may be filed under another spelling. Check your VIN.`;
+
+/* fake NHTSA: reply(make) returns a list, or null for a failed request */
+function fake(reply, asked) {
+  return Object.assign({}, RV, {
+    getJson(url) {
+      const make = new URL(url).searchParams.get('make');
+      if (asked) asked.push(make);
+      const r = reply(make);
+      return r === null ? Promise.reject(new Error('offline')) : Promise.resolve({ results: r });
+    }
+  });
+}
+const c = (n) => ({ NHTSACampaignNumber: n });
+const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-hauler-fifth' };
+
+(async () => {
+  let r = await M.recalls(xlr, fake(() => []));
+  assert.strictEqual(r.state, 2);
+  assert.strictEqual(M.recallText(xlr, r), MISS);
+
+  r = await M.recalls(xlr, fake(() => null));
+  assert.strictEqual(r.state, 3);
+  assert.strictEqual(M.recallText(xlr, r), DOWN);
+
+  // one spelling answers empty, one fails: that is no answer, never "could not match"
+  r = await M.recalls(xlr, fake((m) => (m === 'FOREST RIVER' ? [] : null)));
+  assert.strictEqual(r.state, 3);
+
+  r = await M.recalls(xlr, fake((m) => (m === 'FOREST RIVER' ? [c('A')] : null)));
+  assert.strictEqual(r.state, 4);
+  assert.strictEqual(M.recallText(xlr, r), FOUND(1, '2022', 'XLR') + ' Part of the search failed, so this list may be short.');
+
+  const jayco = { mk: 'Jayco', md: 'Jay Flight', yr: '2022', ty: 'travel-trailer' };
+  const asked = [];
+  r = await M.recalls(jayco, fake((m) => [c('X'), c(m)], asked));
+  assert.deepStrictEqual(asked.sort(), ['JAYCO', 'JAYCO FIFTH WHEEL', 'JAYCO TRAVEL TRAILER']);
+  assert.strictEqual(r.state, 1);
+  assert.strictEqual(r.list.length, 4, 'merged by campaign number');
+  assert.strictEqual(M.recallText(jayco, r), FOUND(4, '2022', 'Jay Flight'));
+
+  // a name picked from the federal list is what gets asked and named
+  assert.strictEqual(M.recallText(Object.assign({ alt: 'XLR BOOST' }, xlr), { state: 1, list: [c('A')] }), FOUND(1, '2022', 'XLR BOOST'));
+
+  // motorhomes carry the chassis line in every state
+  const home = { mk: 'Winnebago', md: 'View', yr: '2022', ty: 'class-c' };
+  for (const state of [1, 2, 3, 4]) {
+    const t = M.recallText(home, { state, list: state === 1 || state === 4 ? [c('A')] : [] });
+    assert(t.endsWith(CHASSIS), 'chassis line, state ' + state);
+    assert(!BAD.test(t));
+    assert(!M.recallText(xlr, { state, list: [] }).includes(CHASSIS));
+  }
+
+  assert.strictEqual(manuals.brands.length, 44);
+  assert.strictEqual(D.models.length, 654);
+  assert.strictEqual(D.models.length, manuals.models.length);
+  let unlisted = 0;
+  for (const b of manuals.brands) {
+    if (!RV.resolveMake(b.brand)) unlisted++;
+    const seen = [];
+    r = await M.recalls({ mk: b.brand, md: 'Any', yr: '2022', ty: 'travel-trailer' }, fake(() => [], seen));
+    assert(seen.length && r.state === 2, b.brand + ' gets a result');
+  }
+  assert.strictEqual(unlisted, 8);
+
+  // every type: a core list, and nothing meant for another type
+  const WRONG = {
+    towable: ['brakes', 'bearings'], motorhome: ['chassis', 'engine'], camper: ['brakes', 'bearings']
+  };
+  const types = Object.keys(M.TYPES);
+  for (const m of D.models) for (const s of m[2]) assert(types.includes(s) || s === 'toy-hauler', 'type ' + s);
+  for (const ty of types) {
+    const u = M.upkeep(ty);
+    const core = u.core.flatMap((g) => g.jobs.map((j) => j.id));
+    const all = core.concat(u.more.flatMap((g) => g.jobs.map((j) => j.id)));
+    assert(core.includes('alarms') && core.includes('hoses') && core.includes('tires'), ty + ' core list');
+    const motor = /^class-|super-c/.test(ty);
+    const not = motor ? WRONG.towable : ty === 'truck-camper' ? WRONG.camper.concat(WRONG.motorhome) : WRONG.motorhome;
+    for (const id of not) assert(!all.includes(id), `${id} listed for ${ty}`);
+    if (!motor && ty !== 'truck-camper') assert(core.includes('brakes') && core.includes('bearings'), ty + ' running gear');
+    assert.strictEqual(new Set(u.core.concat(u.more).flatMap((g) => g.jobs.map((j) => j.key))).size, all.length);
+    assert(u.core.every((g) => g.warn.length === 2), 'safety warnings come with the jobs');
+  }
+
+  // calendar: three repeating all-day events, stable IDs, a link that brings the RV back
+  const rv = { mk: 'Grand Design RV', md: 'Momentum', yr: '2022', ty: 'toy-hauler-fifth' };
+  const ics = M.calendar(rv, new Date(2026, 11, 23));
+  const flat = ics.replace(/\r\n /g, '');
+  assert.strictEqual((ics.match(/BEGIN:VEVENT/g) || []).length, 3);
+  assert.deepStrictEqual(flat.match(/UID:.*/g).map((s) => s.trim()), ['UID:myrv-monthly@originrv.com', 'UID:myrv-quarterly@originrv.com', 'UID:myrv-yearly@originrv.com']);
+  assert(flat.includes('DTSTART;VALUE=DATE:20270122'));
+  assert(flat.includes('RRULE:FREQ=MONTHLY;INTERVAL=3'));
+  assert(flat.includes('RV yearly checks: 2022 Grand Design Momentum'));
+  assert(ics.split('\r\n').every((l) => Buffer.byteLength(l) <= 75), 'lines folded');
+  const link = flat.match(/URL:(\S+)/)[1];
+  assert(link.startsWith('https://originrv.com/my-rv#rv='), link);
+  assert.deepStrictEqual(M.fromLink(link.split('#rv=')[1]), rv);
+  assert.strictEqual(M.fromLink('mk=Nope&md=XLR&yr=2022&ty=class-a'), null);
+  assert.strictEqual(M.fromLink('mk=Jayco&md=Jay+Flight&yr=%3Cb%3E&ty=travel-trailer'), null);
+
+  // a reminder starting on the 29th to 31st would skip short months
+  const late = M.calendar(rv, new Date(2026, 11, 31)).replace(/\r\n /g, '');
+  assert(late.match(/DTSTART;VALUE=DATE:\d{8}/g).every((d) => +d.slice(-2) <= 28), 'calendar day clamped');
+
+  // the early script runs before analytics and takes the RV out of the address
+  const html = fs.readFileSync(path.join(root, 'my-rv.html'), 'utf8');
+  const early = html.match(/<script>(\/\* myrv-link \*\/[\s\S]*?)<\/script>/);
+  assert(early, 'early script present');
+  for (const tag of ['googletagmanager', 'gtag(', 'cloudflareinsights', '<script src']) {
+    assert(html.indexOf(tag) > early.index, 'early script must come before ' + tag);
+  }
+  const loc = { pathname: '/my-rv', search: '?internal=1', hash: '#rv=mk=Jayco&md=Jay+Flight' };
+  const box = { location: loc, addEventListener() {}, history: { replaceState(a, b, url) { loc.url = url; loc.hash = ''; } } };
+  box.window = box;
+  vm.runInNewContext(early[1], box);
+  assert.strictEqual(loc.url, '/my-rv?internal=1');
+  assert.strictEqual(box.RV_LINK, 'mk=Jayco&md=Jay+Flight');
+
+  // counts carry an event name and nothing else
+  const src = fs.readFileSync(path.join(root, 'assets/js/myrv.js'), 'utf8');
+  assert.deepStrictEqual([...new Set(src.match(/myrv_[a-z]+/g))].sort(), ['myrv_calendar', 'myrv_returned', 'myrv_saved']);
+  assert.strictEqual((src.match(/\.track\(/g) || []).length, 1);
+  assert(/\.track\(name\)/.test(src), 'no parameters on counts');
+
+  for (const f of ['my-rv.html', 'assets/js/myrv.js']) assert(!BAD.test(fs.readFileSync(path.join(root, f), 'utf8')), 'all-clear wording in ' + f);
+  assert(!/rel="manifest"/.test(html), 'no manifest, so a home screen icon opens this page');
+  console.log('my-rv: all checks passed');
+})().catch((e) => { console.error(e.message || e); process.exit(1); });

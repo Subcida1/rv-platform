@@ -164,6 +164,10 @@ step "sync-state-bands.py --check: every state page carries its photograph band"
                                                python3 scripts/sync-state-bands.py --check
 step_nocss "build-coords.py --check: every listing name resolves in its own state" \
                                                python3 scripts/build-coords.py --check
+step "build-my-rv.py --check: the My RV data matches the manuals and checklists" \
+                                               python3 scripts/build-my-rv.py --check
+step "test-my-rv.js: recall wording, upkeep by type, calendar link" \
+                                               node scripts/test-my-rv.js
 step "build-search-index.py --check: the site search index is current" \
                                                python3 scripts/build-search-index.py --check
 # The place table, built from the same Census files the coordinate tables come from. Its own
