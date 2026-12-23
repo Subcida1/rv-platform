@@ -66,7 +66,7 @@
     q = norm(q);
     var long = q.match(/^(.+?) (west virginia|new [a-z]+|north [a-z]+|south [a-z]+|rhode island|[a-z]+)$/);
     if (long && STATES[long[2]]) q = long[1] + ' ' + STATES[long[2]];
-    var out = [], later = [], seen = {}, i;
+    var out = [], later = [], i;
     if (!q) return out;
     if (/^\d+$/.test(q)) {
       if (q.length < 3 || q.length > 5) return out;
@@ -77,11 +77,10 @@
       return out;
     }
     for (i = 0; i < data.places.length; i++) {
-      var p = data.places[i], n = norm(p[0]);
-      if (seen[p[0]]) continue;
+      var p = data.places[i], n = p[2] || (p[2] = norm(p[0]));   // normalised once
       var hit = { name: p[0], cell: p[1] };
-      if (n.indexOf(q) === 0) { out.push(hit); seen[p[0]] = 1; }
-      else if ((' ' + n).indexOf(' ' + q) > -1) { later.push(hit); seen[p[0]] = 1; }
+      if (n.indexOf(q) === 0) out.push(hit);
+      else if ((' ' + n).indexOf(' ' + q) > -1) later.push(hit);
       if (out.length >= limit) break;
     }
     return out.concat(later).slice(0, limit);
@@ -157,7 +156,7 @@
         (mins > 240 ? 'Driving will not make up a gap that big.' : 'Driving about ' + mins + ' minutes a day can make up the rest, with a DC-DC charger putting out its full 30 amps.');
       if (S.sun[worst] < 0.5) why = 'There is almost no sun here in ' + MONTHS[worst] + '. Plan on another way to charge.';
     } else { head = 'You need ' + pl(p); why = 'That makes more power than you use in every month you picked, even ' + MONTHS[worst] + '.'; }
-    if (dark.length) why += ' There is almost no sun in ' + dark.join(', ') + ', so the panel count does not cover ' + (dark.length === 1 ? 'that month.' : 'those months.');
+    if (dark.length && !(S.sun[worst] < 0.5 && short.length)) why += ' There is almost no sun in ' + dark.join(', ') + ', so the panel count does not cover ' + (dark.length === 1 ? 'that month.' : 'those months.');
     $('sz-say').textContent = head;
     $('sz-why').textContent = why;
 
@@ -180,7 +179,7 @@
         'Your roof has room for ' + pl(fits) + ', not ' + p + '. A DC-DC charger, a portable panel or using less can cover the rest.') + '</p>';
     }
     $('s-result').innerHTML = !day ? '<p class="sz-note">Add something you run to see what to buy.</p>' :
-      '<div class="sz-row"><div><b>Solar panels, 200 W each</b><small>' + f(p * PANEL) + ' W, about ' + need + ' sq ft of roof. ' + (p === rec ? 'Recommended for your months.' : 'We suggest ' + rec + '.') + '</small></div>' +
+      '<div class="sz-row"><div><b>Solar panels, 200 W each</b><small>' + f(p * PANEL) + ' W, about ' + need + ' sq ft of roof. ' + (p === rec ? (dark.length ? 'Sized for the months with usable sun.' : 'Recommended for your months.') : 'We suggest ' + rec + '.') + '</small></div>' +
       '<div class="sz-step"><button type="button" id="sz-pm" data-act="pless" aria-label="One panel fewer">&minus;</button><output>' + pl(p) + '</output><button type="button" id="sz-pp" data-act="pmore" aria-label="One panel more">+</button></div></div>' +
       '<div class="sz-row"><div><b>Battery bank</b><small>' + BANK[S.chem].label + ', ' + S.days + (S.days === 1 ? ' day' : ' days') + ' with no sun</small></div><strong>' + f(ah) + ' Ah</strong></div>' +
       '<div class="sz-row"><div><b>Charge controller</b><small>MPPT, 12 V system. Check the panels\' cold-weather open-circuit voltage stays under its limit.</small></div><strong>' + controller(p) + '</strong></div>' +
@@ -248,6 +247,7 @@
         draw('apps');          // leave the rows alone so focus and taps survive
         var row = t.closest('.sz-app'), small = row && row.querySelector('.sz-name small');
         if (small) small.textContent = subline(a);
+        if (field === 'n') row.querySelector('.sz-name b').textContent = a.n;
       } else if (t.id === 's-editw') { S.edit = t.checked; draw(); }
     });
   }

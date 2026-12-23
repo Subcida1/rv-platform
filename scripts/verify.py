@@ -1301,7 +1301,7 @@ print("\n=== every class used in a page has a rule, or a js- prefix ===")
 # A class with no rule is either a typo, a leftover, or a script hook. The js- prefix
 # marks the third case, so this check needs no exception list. It has already caught
 # one real bug: a utility used in markup that was never defined in the stylesheet.
-css = (ROOT / "assets" / "css" / "style.css").read_text(encoding="utf-8")
+css = "".join((ROOT / "assets" / "css" / n).read_text(encoding="utf-8") for n in ("style.css", "solar.css"))
 defined = set(re.findall(r"\.([a-zA-Z][\w-]*)", css))
 orphans = {}
 for page in pages:

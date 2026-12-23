@@ -27,12 +27,29 @@ def cell(r):  # the NASA grid cell a point falls in, named by its centre
     return f"{math.floor(float(r['INTPTLAT'])) + .5},{math.floor(float(r['INTPTLONG'])) + .5}"
 
 
-zips = [(r["GEOID"], cell(r)) for r in rows("2024_Gaz_zcta_national.txt")]
+zcta = list(rows("2024_Gaz_zcta_national.txt"))
+zips = [(r["GEOID"], cell(r)) for r in zcta]
+
+
+def near_zip(r):
+    lat, lon = float(r["INTPTLAT"]), float(r["INTPTLONG"])
+    k = math.cos(math.radians(lat))
+    return min(zcta, key=lambda z: (float(z["INTPTLAT"]) - lat) ** 2 + ((float(z["INTPTLONG"]) - lon) * k) ** 2)["GEOID"]
 places = []
 for r in rows("2024_Gaz_place_national.txt"):
     name = re.sub(r" (city|town|village|borough|CDP|municipality|comunidad|zona urbana|(consolidated|metro|metropolitan|unified|urban county) government|city and borough)( \(balance\))?$", "", r["NAME"])
-    places.append((float(r["ALAND"] or 0), f"{name}, {r['USPS']}", cell(r)))
+    places.append((float(r["ALAND"] or 0), f"{name}, {r['USPS']}", cell(r), r))
 places.sort(key=lambda p: -p[0])  # bigger places first, so they lead the list
+# Two places with one name in one state: same sun, keep one; different sun, say which by ZIP.
+suns = {}
+for p in places:
+    suns.setdefault(p[1], set()).add(p[2])
+seen, kept = set(), []
+for area, name, c, r in places:
+    if (name, c) not in seen:
+        seen.add((name, c))
+        kept.append((area, f"{name} (near ZIP {near_zip(r)})" if len(suns[name]) > 1 else name, c))
+places = kept
 wanted = {c for _, c in zips} | {p[2] for p in places}
 
 grid = json.loads(CACHE.read_text()) if CACHE.exists() and "--fetch" not in sys.argv else {}

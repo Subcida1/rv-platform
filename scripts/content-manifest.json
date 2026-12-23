@@ -1757,10 +1757,10 @@
     "claims": []
   },
   "tools/solar-sizing.html": {
-    "hash": "39f566c9bb21ace7",
+    "hash": "bcbf447e89b1e548",
     "status": "verified",
-    "verified_by": "Claude Opus 5.5 fresh-context review of the Dec 19 week 2 batch; claims checked against CPSC 518 and nhtsa.gov/recalls, loan line checked against the page's own lender table",
-    "verified_at": "2026-12-20",
+    "verified_by": "Claude Opus 5.6 review subagent, 2026-12-23: two passes on the season rebuild; only blocker (fridge source credit) fixed as directed; unverified: Ask The RV Engineer figures, Renogy battery article, Cummins page",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
