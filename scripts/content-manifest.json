@@ -629,14 +629,16 @@
     "claims": "e65464526c5af869"
   },
   "guides/rv-awning-cleaning.html": {
-    "hash": "c10eaa65c244d2b2",
-    "status": "verified",
-    "verified_by": "Recorded from the PR 56 reviews 2026-12-20: fresh-context subagent fact-check of each draft against its sources, then of the whole commit, then of the fixes; all approved. Not re-read at recording time. No spec, waived",
-    "verified_at": "2026-12-21",
+    "hash": "dba8636496535e63",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "Safety edits 2026-12-23 by Opus 5.6 against maker manuals and CDC; needs a separate reviewer",
+    "invalidated_at": "2026-12-23"
   },
   "guides/rv-awning-not-working.html": {
     "hash": "20f8aad58509d92d",
@@ -1228,14 +1230,16 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-bypass-valve.html": {
-    "hash": "ad51dd9f1f9e1ec1",
-    "status": "verified",
-    "verified_by": "Recorded from the PR 56 reviews 2026-12-20: fresh-context subagent fact-check of each draft against its sources, then of the whole commit, then of the fixes; all approved. Not re-read at recording time. No spec, waived",
-    "verified_at": "2026-12-21",
+    "hash": "7d579166266ac943",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "Safety edits 2026-12-23 by Opus 5.6 against maker manuals and CDC; needs a separate reviewer",
+    "invalidated_at": "2026-12-23"
   },
   "guides/rv-water-heater-not-heating.html": {
     "hash": "5fa5ed4a57a1dd82",
@@ -1301,14 +1305,16 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/trailer-brake-adjustment.html": {
-    "hash": "252dfd1c65e0f6f9",
-    "status": "verified",
-    "verified_by": "Recorded from the PR 56 reviews 2026-12-20: fresh-context subagent fact-check of each draft against its sources, then of the whole commit, then of the fixes; all approved. Not re-read at recording time. No spec, waived",
-    "verified_at": "2026-12-21",
+    "hash": "0a8b2f15a75ea732",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "Safety edits 2026-12-23 by Opus 5.6 against maker manuals and CDC; needs a separate reviewer",
+    "invalidated_at": "2026-12-23"
   },
   "guides/trailer-brakes-required.html": {
     "hash": "27f3ce258c15f792",
