@@ -30,7 +30,7 @@ const ROOT = path.join(__dirname, '..');
 const TOOLS = [
   { page: 'tools/rv-anode-rod.html', scripts: ['assets/js/anoderod.js'], hosts: ['ar-form', 'ar-result'] },
   { page: 'tools/solar-sizing.html', scripts: ['assets/js/config.js', 'assets/js/solarsizing.js'],
-    hosts: ['s-builder', 's-totals', 's-bank-live', 's-result'] },
+    hosts: ['sz-answer', 'sz-say', 'sz-chart', 'sz-seas', 'sz-tot', 'sz-apps', 's-result'] },
   { page: 'tools/shore-power-load.html', scripts: ['assets/js/config.js', 'assets/js/powerload.js'],
     hosts: ['e-appliances', 'e-result'] },
   { page: 'tools/tire-date-code.html', scripts: ['assets/js/tiredate.js'], hosts: ['dot-result'] },

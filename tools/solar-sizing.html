@@ -8,6 +8,7 @@
   <meta name="description" content="Daily watt-hours and peak sun hours give the solar panel watts you need, with the NREL derate applied, the maker margin, and the battery bank the day takes.">
   <link rel="stylesheet" href="assets/css/style.css?v=ea46bc00">
   <link rel="stylesheet" href="assets/css/app.css?v=a31045ee">
+  <link rel="stylesheet" href="assets/css/solar.css?v=fcc090c9">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -26,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Solar Panel Calculator: How Many Watts You Need">
 <meta name="twitter:description" content="Daily watt-hours and peak sun hours give the solar panel watts you need, with the NREL derate applied, the maker margin, and the battery bank the day takes.">
-<script type="application/ld+json">{"dateModified":"2026-12-21","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Solar Sizing Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/solar-sizing", "description": "Size RV solar from your daily watt-hours and your location's peak sun hours.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
+<script type="application/ld+json">{"dateModified":"2026-12-23","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Solar Sizing Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/solar-sizing", "description": "Size RV solar by the town or ZIP you camp in, season by season.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -48,111 +49,76 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <main id="main">
  <div class="wrap page-intro">
   <h1 class="lg">RV solar sizing calculator</h1>
-  <p class="lede wide">Size your RV solar: add up what you use in a day to get panel, battery and controller sizes.</p>
+  <p class="lede wide">Pick your spot, list what you run, and see how many panels to buy.</p>
  </div>
 
  <div class="sec pad-30">
   <div class="wrap">
-   <div class="wc-layout">
-    <div class="wc-form">
-     <p class="note-sm mb-10">The answer updates as you type. Nothing is sent anywhere.</p>
-
-     <div class="panel panel-24">
-       <h2 class="form-legend">What you use in a day</h2>
-       <p class="note-sm">This sets the size of everything else. Panels, battery and controller all grow with it.</p>
-       <div class="field">
-        <div class="mode-switch" role="radiogroup" aria-label="How you want to give your daily watt-hours">
-         <button type="button" class="mode-opt is-on" id="s-mode-list" role="radio" aria-checked="true">Add it up from my appliances</button>
-         <button type="button" class="mode-opt" id="s-mode-typed" role="radio" aria-checked="false">I already know my daily watt-hours</button>
+   <div class="sz" id="sz">
+    <div class="sz-grid">
+     <section class="sz-where">
+       <h2 class="form-legend"><label for="s-place">Where do you camp?</label></h2>
+       <div class="search">
+        <div class="search-bar">
+         <input id="s-place" type="text" inputmode="search" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="s-list" aria-autocomplete="list" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Town or ZIP code" aria-describedby="s-place-now" data-src="assets/js/solarplaces.js?v=f2adbfe8">
+         <button type="button" id="s-clear" aria-label="Clear the search box" hidden>&times;</button>
         </div>
+        <div class="srch-drop" id="s-list" role="listbox" aria-label="Matching places" hidden></div>
        </div>
-       <div class="field" id="s-list-wrap">
-        <p class="note-sm strong">Pick how long you run each one in a day. Leave the rest on Not used.</p>
-        <label class="ldg-edit"><input type="checkbox" id="s-editw"> Change the watts to match my own appliances</label>
-        <div class="ldg" id="s-builder"><div class="ldg-head"><span>Appliance</span><span>Watts</span><span>Time per day</span><span>Watt-hours</span></div><div class="ldg-g">12 V, runs straight off the battery</div><div class="ldg-row" data-i="1"><span class="ldg-n">LED lights (a few)</span><span class="ldg-wcell"><span class="ldg-w">30 W</span></span><select class="ldg-s" aria-label="Time per day for LED lights (a few)"><option value="0">Not used</option><option value="0.25">15 minutes</option><option value="0.5">30 minutes</option><option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option><option value="4">4 hours</option><option value="6">6 hours</option><option value="8">8 hours</option><option value="12">12 hours</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span></div><div class="ldg-row" data-i="2"><span class="ldg-n">Ceiling or vent fan</span><span class="ldg-wcell"><span class="ldg-w">30 W</span></span><select class="ldg-s" aria-label="Time per day for Ceiling or vent fan"><option value="0">Not used</option><option value="0.25">15 minutes</option><option value="0.5">30 minutes</option><option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option><option value="4">4 hours</option><option value="6">6 hours</option><option value="8">8 hours</option><option value="12">12 hours</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span></div><div class="ldg-row" data-i="3"><span class="ldg-n">Furnace fan</span><span class="ldg-wcell"><span class="ldg-w">50 W</span></span><select class="ldg-s" aria-label="Time per day for Furnace fan"><option value="0">Not used</option><option value="0.25">15 minutes</option><option value="0.5">30 minutes</option><option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option><option value="4">4 hours</option><option value="6">6 hours</option><option value="8">8 hours</option><option value="12">12 hours</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span></div><div class="ldg-row" data-i="4"><span class="ldg-n">Water pump</span><span class="ldg-wcell"><span class="ldg-w">80 W</span></span><select class="ldg-s" aria-label="Time per day for Water pump"><option value="0">Not used</option><option value="0.25">15 minutes</option><option value="0.5">30 minutes</option><option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option><option value="4">4 hours</option><option value="6">6 hours</option><option value="8">8 hours</option><option value="12">12 hours</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span></div><div class="ldg-row" data-i="5"><span class="ldg-n">Phone or USB charging</span><span class="ldg-wcell"><span class="ldg-w">25 W</span></span><select class="ldg-s" aria-label="Time per day for Phone or USB charging"><option value="0">Not used</option><option value="0.25">15 minutes</option><option value="0.5">30 minutes</option><option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option><option value="4">4 hours</option><option value="6">6 hours</option><option value="8">8 hours</option><option value="12">12 hours</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span></div><div class="ldg-g">Fridge (pick only the one you have)</div><p class="ldg-note">A 3-way fridge on 12 V uses an enormous amount of power and is not practical for most RVers, so it is not offered here. Run it on propane.</p><div class="ldg-row" data-i="7"><span class="ldg-n">12 V compressor fridge<small>60 W while the compressor runs, which is about 40 percent of the day.</small></span><span class="ldg-wcell"><span class="ldg-w">24 W average</span></span><select class="ldg-s" aria-label="Time per day for 12 V compressor fridge"><option value="0">Not used</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span></div><div class="ldg-row" data-i="8"><span class="ldg-n">Propane or 3-way fridge<small>No compressor. 12 V is used only for the controls and fans.</small></span><span class="ldg-wcell"><span class="ldg-w">up to 18 W</span></span><select class="ldg-s" aria-label="Time per day for Propane or 3-way fridge"><option value="0">Not used</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span></div><div class="ldg-g">Wall-outlet items (120 V), run through the inverter</div><p class="ldg-note">An inverter turns battery power into the 120 V power your outlets use, and wastes some as heat. We add 15 percent to each item here to cover that.</p><p class="ldg-note">If one of these runs on 12 V instead of a wall outlet, pick its time per day, then tick &quot;Runs on 12 V&quot; on that row. That drops the 15 percent inverter loss.</p><div class="ldg-row" data-i="10"><span class="ldg-n">Television<small>Most RV televisions are 120 V. Cummins lists 43 to 600 W. A true 12 V set draws less than that, so add it under Your own appliance and tick &quot;Runs on 12 V&quot; there.</small></span><span class="ldg-wcell"><span class="ldg-w">100 W</span></span><select class="ldg-s" aria-label="Time per day for Television"><option value="0">Not used</option><option value="0.25">15 minutes</option><option value="0.5">30 minutes</option><option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option><option value="4">4 hours</option><option value="6">6 hours</option><option value="8">8 hours</option><option value="12">12 hours</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span><div class="ldg-sub"><div class="ldg-sub-in"><span class="ldg-subnote"></span><label class="ldg-sw"><span class="ldg-vh">Television: </span><input type="checkbox" class="ldg-subbox"> Runs on 12 V</label></div></div></div><div class="ldg-row" data-i="11"><span class="ldg-n">Laptop charger</span><span class="ldg-wcell"><span class="ldg-w">65 W</span></span><select class="ldg-s" aria-label="Time per day for Laptop charger"><option value="0">Not used</option><option value="0.25">15 minutes</option><option value="0.5">30 minutes</option><option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option><option value="4">4 hours</option><option value="6">6 hours</option><option value="8">8 hours</option><option value="12">12 hours</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span><div class="ldg-sub"><div class="ldg-sub-in"><span class="ldg-subnote"></span><label class="ldg-sw"><span class="ldg-vh">Laptop charger: </span><input type="checkbox" class="ldg-subbox"> Runs on 12 V</label></div></div></div><div class="ldg-row" data-i="12"><span class="ldg-n">Microwave</span><span class="ldg-wcell"><span class="ldg-w">1200 W</span></span><select class="ldg-s" aria-label="Time per day for Microwave"><option value="0">Not used</option><option value="0.25">15 minutes</option><option value="0.5">30 minutes</option><option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option><option value="4">4 hours</option><option value="6">6 hours</option><option value="8">8 hours</option><option value="12">12 hours</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span><div class="ldg-sub"><div class="ldg-sub-in"><span class="ldg-subnote"></span><label class="ldg-sw"><span class="ldg-vh">Microwave: </span><input type="checkbox" class="ldg-subbox"> Runs on 12 V</label></div></div></div><div class="ldg-row" data-i="13"><span class="ldg-n">Coffee maker</span><span class="ldg-wcell"><span class="ldg-w">1200 W</span></span><select class="ldg-s" aria-label="Time per day for Coffee maker"><option value="0">Not used</option><option value="0.25">15 minutes</option><option value="0.5">30 minutes</option><option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option><option value="4">4 hours</option><option value="6">6 hours</option><option value="8">8 hours</option><option value="12">12 hours</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span><div class="ldg-sub"><div class="ldg-sub-in"><span class="ldg-subnote"></span><label class="ldg-sw"><span class="ldg-vh">Coffee maker: </span><input type="checkbox" class="ldg-subbox"> Runs on 12 V</label></div></div></div><div class="ldg-row" data-i="14"><span class="ldg-n">Inverter left switched on<small>An inverter draws power even with nothing plugged in. Type its no-load or standby watts from its spec sheet.</small></span><span class="ldg-wcell"><input class="ldg-w-in" type="text" inputmode="decimal" value="" placeholder="watts" aria-label="Watts for Inverter left switched on"> <i class="ldg-u">W</i></span><select class="ldg-s" aria-label="Time per day for Inverter left switched on"><option value="0">Not used</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span><p class="ldg-hint" hidden></p></div><div class="ldg-row" data-i="15"><span class="ldg-n">Your own appliance<input class="ldg-name" type="text" placeholder="Name" aria-label="Name of your appliance"><small class="ldg-helper">We treat this as a wall-outlet (120 V) item and add 15 percent for the inverter. If it runs on 12 V, pick its time per day, then tick &quot;Runs on 12 V&quot; that appears below.</small></span><span class="ldg-wcell"><input class="ldg-w-in" type="text" inputmode="decimal" value="" placeholder="watts" aria-label="Watts for Your own appliance"> <i class="ldg-u">W</i></span><select class="ldg-s" aria-label="Time per day for Your own appliance"><option value="0">Not used</option><option value="0.25">15 minutes</option><option value="0.5">30 minutes</option><option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option><option value="4">4 hours</option><option value="6">6 hours</option><option value="8">8 hours</option><option value="12">12 hours</option><option value="24">All day</option></select><span class="ldg-wh">0 Wh</span><div class="ldg-sub"><div class="ldg-sub-in"><span class="ldg-subnote"></span><label class="ldg-sw"><span class="ldg-vh">Your own appliance: </span><input type="checkbox" class="ldg-subbox"> Runs on 12 V</label></div></div></div></div>
-        <div class="ldg-totals" id="s-totals"><div class="ldg-line ldg-day"><span>Your daily use</span><b>0 Wh</b></div></div>
-        <span id="sr-status" class="sr-status" aria-live="polite" aria-atomic="true"></span>
-        <span class="hint">Watts are typical running draws from the appliance tables cited at the bottom of this page.</span>
-        <span class="hint">This tool counts energy per day. It does not check whether your inverter or battery can run a big load, such as the microwave, all at once.</span>
+       <p class="note-sm" id="s-place-now" aria-live="polite">Showing Moab, UT as an example. Type your town or ZIP.</p>
+     </section>
+     <section class="sz-card sz-ans" aria-label="Your answer">
+       <div id="sz-top"><div class="sz-answer" id="sz-answer"><div class="sz-num"><p>You need</p><b>5</b> <span>solar panels<small>200 W each</small></span></div><div class="sz-side"><div class="sz-step sz-big"><button type="button" id="sz-pm" data-act="pless" aria-label="One panel fewer">&minus;</button><button type="button" id="sz-pp" data-act="pmore" aria-label="One panel more">+</button></div></div></div>
+       <p class="sz-say" id="sz-say" aria-live="polite"><span class="sr-status">5 panels. </span><b class="ok">Enough power every month, even December.</b> <span>Only camp in summer? 2 panels are enough.</span></p></div>
+       <div id="sz-chart"><div class="sz-four" role="img" aria-label="Solar power by month with 5 panels. Enough in every month."><div class="sz-bars"><div class="ok"><span class="sz-col"><i style="height:26.9%"></i><u style="bottom:26.6%"></u></span><b>Dec</b></div><div class="ok"><span class="sz-col"><i style="height:30.9%"></i><u style="bottom:26.6%"></u></span><b>Jan</b></div><div class="ok"><span class="sz-col"><i style="height:41.2%"></i><u style="bottom:26.6%"></u></span><b>Feb</b></div></div><div class="sz-bars"><div class="ok"><span class="sz-col"><i style="height:59.7%"></i><u style="bottom:26.6%"></u></span><b>Mar</b></div><div class="ok"><span class="sz-col"><i style="height:75.3%"></i><u style="bottom:26.6%"></u></span><b>Apr</b></div><div class="ok"><span class="sz-col"><i style="height:86.9%"></i><u style="bottom:23.6%"></u></span><b>May</b></div></div><div class="sz-bars"><div class="ok"><span class="sz-col"><i style="height:96.2%"></i><u style="bottom:23.6%"></u></span><b>Jun</b></div><div class="ok"><span class="sz-col"><i style="height:87.2%"></i><u style="bottom:23.6%"></u></span><b>Jul</b></div><div class="ok"><span class="sz-col"><i style="height:77.4%"></i><u style="bottom:23.6%"></u></span><b>Aug</b></div></div><div class="sz-bars"><div class="ok"><span class="sz-col"><i style="height:66.6%"></i><u style="bottom:23.6%"></u></span><b>Sep</b></div><div class="ok"><span class="sz-col"><i style="height:50.3%"></i><u style="bottom:26.6%"></u></span><b>Oct</b></div><div class="ok"><span class="sz-col"><i style="height:35.7%"></i><u style="bottom:26.6%"></u></span><b>Nov</b></div></div></div></div>
+       <p class="sz-key"><span><i></i>Enough</span><span class="low"><i></i>Not enough</span><span class="use"><i></i>Power you need, with 25% to spare</span></p>
+       <h3 class="sz-lab">Panels each season needs</h3>
+       <ul class="sz-four sz-seas" id="sz-seas"><li class="ok"><span>Winter</span><b>5</b><span>panels</span><em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Enough</em></li><li class="ok"><span>Spring</span><b>3</b><span>panels</span><em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Enough</em></li><li class="ok"><span>Summer</span><b>2</b><span>panels</span><em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Enough</em></li><li class="ok"><span>Fall</span><b>4</b><span>panels</span><em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Enough</em></li></ul>
+       <p class="note-sm" id="sz-drive"></p>
+     </section>
+     <section class="sz-card sz-run">
+       <h2 class="form-legend">What do you run in a day?</h2>
+       <div class="sz-head"><p class="note-sm" id="sz-tot">Adds up to <b>1,255 to 1,415 watt-hours (Wh)</b> a day, depending on the season.</p><button type="button" class="sz-link" id="sz-edit" data-act="edit" aria-pressed="false">Edit watts</button></div>
+       <div id="sz-apps"><div class="sz-app"><div class="sz-name"><b>12 V compressor fridge</b><small>576 Wh a day, watts are an all-day average, not the label number</small></div><div class="sz-step"><output>All day</output><button type="button" id="sz-t0" data-act="off" data-i="0" aria-label="Remove 12 V compressor fridge">&times;</button></div></div><div class="sz-app"><div class="sz-name"><b>LED lights</b><small>120 Wh a day</small></div><div class="sz-step"><button type="button" id="sz-m1" data-act="less" data-i="1" aria-label="Less time for LED lights">&minus;</button><output>4 hours</output><button type="button" id="sz-t1" data-act="more" data-i="1" aria-label="More time for LED lights">+</button></div></div><div class="sz-app"><div class="sz-name"><b>Furnace fan</b><small>400 Wh a day, October to April</small></div><div class="sz-step"><button type="button" id="sz-m2" data-act="less" data-i="2" aria-label="Less time for Furnace fan">&minus;</button><output>8 hours</output><button type="button" id="sz-t2" data-act="more" data-i="2" aria-label="More time for Furnace fan">+</button></div></div><div class="sz-app"><div class="sz-name"><b>Vent fan</b><small>240 Wh a day, May to September</small></div><div class="sz-step"><button type="button" id="sz-m3" data-act="less" data-i="3" aria-label="Less time for Vent fan">&minus;</button><output>8 hours</output><button type="button" id="sz-t3" data-act="more" data-i="3" aria-label="More time for Vent fan">+</button></div></div><div class="sz-app"><div class="sz-name"><b>Water pump</b><small>20 Wh a day</small></div><div class="sz-step"><button type="button" id="sz-m4" data-act="less" data-i="4" aria-label="Less time for Water pump">&minus;</button><output>15 min</output><button type="button" id="sz-t4" data-act="more" data-i="4" aria-label="More time for Water pump">+</button></div></div><div class="sz-app"><div class="sz-name"><b>Phones and USB</b><small>75 Wh a day</small></div><div class="sz-step"><button type="button" id="sz-m5" data-act="less" data-i="5" aria-label="Less time for Phones and USB">&minus;</button><output>3 hours</output><button type="button" id="sz-t5" data-act="more" data-i="5" aria-label="More time for Phones and USB">+</button></div></div><div class="sz-app"><div class="sz-name"><b>Laptop</b><small>224 Wh a day</small></div><div class="sz-step"><button type="button" id="sz-m6" data-act="less" data-i="6" aria-label="Less time for Laptop">&minus;</button><output>3 hours</output><button type="button" id="sz-t6" data-act="more" data-i="6" aria-label="More time for Laptop">+</button></div></div><p class="sz-lab">Add more</p><div class="sz-chips"><button type="button" class="sz-chip" id="sz-t7" data-act="add" data-i="7" aria-label="Add Television"><span aria-hidden="true">+</span> Television</button><button type="button" class="sz-chip" id="sz-t8" data-act="add" data-i="8" aria-label="Add Coffee maker"><span aria-hidden="true">+</span> Coffee maker</button><button type="button" class="sz-chip" id="sz-t9" data-act="add" data-i="9" aria-label="Add Microwave"><span aria-hidden="true">+</span> Microwave</button><button type="button" class="sz-chip" id="sz-t10" data-act="add" data-i="10" aria-label="Add Propane fridge controls"><span aria-hidden="true">+</span> Propane fridge controls</button><button type="button" class="sz-chip" id="sz-t11" data-act="add" data-i="11" aria-label="Add Inverter left switched on"><span aria-hidden="true">+</span> Inverter left switched on</button><button type="button" class="sz-chip" id="sz-t12" data-act="add" data-i="12" aria-label="Add Your own appliance"><span aria-hidden="true">+</span> Your own appliance</button></div></div>
+       <p class="field sz-own"><label for="s-wh">Already know your daily watt-hours? Type it here</label> <input id="s-wh" type="text" inputmode="decimal" placeholder="Wh a day"></p>
+       <p class="note-sm">This counts energy per day. It does not check whether your inverter or battery can run a big load, such as the microwave, all at once.</p>
+     </section>
+     <div class="sz-buy">
+      <section class="sz-card">
+       <h2 class="form-legend">What to buy</h2>
+       <div id="s-result"><div class="sz-row"><div><b>Solar panels</b><small>200 W each, 1,000 W in all. Takes about 60 sq ft of roof.</small></div><strong>5 panels</strong></div><div class="sz-row"><div><b>Battery bank</b><small>Lithium, lasts 2 days with no sun.</small></div><strong>280 Ah</strong></div><div class="sz-row"><div><b>Charge controller</b><small>MPPT, 12 V system. Check the panels' cold-weather open-circuit voltage stays under its limit.</small></div><strong>100 A</strong></div></div>
+       <p class="sz-lab">Battery type</p>
+       <div class="seg" id="s-chem" role="group" aria-label="Battery type">
+        <button type="button" class="seg-opt is-on" data-act="chem" data-i="0" aria-pressed="true">Lithium</button>
+        <button type="button" class="seg-opt" data-act="chem" data-i="1" aria-pressed="false">Lead-acid</button>
        </div>
-       <div class="field" id="s-typed-wrap" hidden>
-        <label for="s-wh">Daily watt-hours you use<span class="req">*</span></label>
-        <input id="s-wh" type="text" inputmode="decimal" placeholder="1200">
-        <span class="hint">A battery monitor is the best source: its daily amp-hours times your battery voltage (12.8 for lithium, 12.0 for lead-acid, the same figures used below). That number already includes inverter loss. If you are estimating, add about 15 percent for any 120 V gear you run through an inverter.</span>
+       <p class="sz-lab">Days the battery should last with no sun</p>
+       <div class="seg" id="s-days" role="group" aria-label="Days without sun">
+        <button type="button" class="seg-opt" data-act="days" data-i="1" aria-pressed="false">1 day</button>
+        <button type="button" class="seg-opt is-on" data-act="days" data-i="2" aria-pressed="true">2 days</button>
+        <button type="button" class="seg-opt" data-act="days" data-i="3" aria-pressed="false">3 days</button>
        </div>
-     </div>
-
-     <div class="panel panel-24">
-      <h2 class="form-legend">Where you camp</h2>
-      <div class="field">
-       <label for="s-region">Region you camp in<span class="req">*</span></label>
-       <select id="s-region">
-        <option value="6.5">Desert: AZ, NM, NV (about 6.5)</option>
-        <option value="6.1">California (about 6.1)</option>
-        <option value="5.5" selected>CO, FL, southern tier (about 5.5)</option>
-        <option value="5.0">Most areas, US average (about 5.0)</option>
-        <option value="4.5">Midwest and Northeast (about 4.5)</option>
-        <option value="4.0">Northwest: OR, WA (about 4.0)</option>
-       </select>
-       <span class="hint">Peak sun hours are not hours of sunshine: they are the equivalent hours per day at full panel output, and the whole country runs from about 3 to 6.5 of them. The US average is about 5. For your own spot, use the box below.</span>
-      </div>
-      <div class="field">
-       <label for="s-psh">Your own peak sun hours</label>
-       <input id="s-psh" type="text" inputmode="decimal" placeholder="4.2">
-       <span class="hint">Optional, and it replaces the region figure. Find it free in <a href="https://pvwatts.nlr.gov/" target="_blank" rel="noopener">NREL's PVWatts calculator</a>: enter where you camp, set the tilt to 0 under System Info because RV panels lie flat, then read the Solar Radiation column (kWh/m&#178;/day) for the months you travel. Use a number from 1 to 8; anything else is ignored.</span>
-      </div>
-      <div class="field">
-       <label for="s-roof">Roof space for panels, square feet</label>
-       <input id="s-roof" type="text" inputmode="decimal" placeholder="40">
-       <span class="hint">Optional, but it is the check most people skip. Enter the flat area you could cover with panels, leaving out vents, the AC, and the skylight. A 200 W panel takes roughly 11 square feet, so about 5.5 square feet per 100 W. The answer then says whether the array fits, and if it does not, what the panels that do fit would cover.</span>
-      </div>
-     </div>
-
-     <div class="panel panel-24">
-      <h2 class="form-legend">Your battery bank</h2>
-      <p class="note-sm">These two choices size the battery bank only. Your panel watts and controller amps do not change.</p>
-      <div class="field">
-       <span class="field-label" id="s-chem-label">What kind of battery will you use?</span>
-       <div class="seg" id="s-chem-seg" role="radiogroup" aria-labelledby="s-chem-label">
-        <button type="button" class="seg-opt" role="radio" aria-checked="false" data-chem="lifepo4">Lithium</button>
-        <button type="button" class="seg-opt" role="radio" aria-checked="false" data-chem="lead">Lead-acid</button>
-        <button type="button" class="seg-opt is-on" role="radio" aria-checked="true" data-chem="unsure">Not sure</button>
-       </div>
-       <input type="hidden" id="s-chem" value="unsure">
-       <span class="hint" id="s-chem-hint">We show lithium until you choose. Lead-acid is usually cheaper to buy, but you need a bigger bank.</span>
-      </div>
-      <div class="field">
-       <span class="field-label">Days without sun to plan for</span>
-       <div class="seg" id="s-days-seg" role="radiogroup" aria-label="Days without sun to plan for">
-        <button type="button" class="seg-opt" role="radio" aria-checked="false" data-days="1">One day</button>
-        <button type="button" class="seg-opt is-on" role="radio" aria-checked="true" data-days="2">Two days</button>
-        <button type="button" class="seg-opt" role="radio" aria-checked="false" data-days="3">Three days</button>
-       </div>
-       <input type="hidden" id="s-days" value="2">
-       <span class="hint">Renogy suggests sizing for 2 to 3 days without sun in sunny areas. This sets how big the bank has to be; it does not change the panel watts, which depend on the day you use, not on the days you store.</span>
-      </div>
-      <p class="bank-live" id="s-bank-live" aria-live="polite"></p>
+       <p class="field sz-own"><label for="s-roof">Will it fit? Type your open roof space in square feet (optional)</label> <input id="s-roof" type="text" inputmode="decimal" placeholder="Square feet"></p>
+       <p class="sz-note" id="sz-roof" aria-live="polite"></p>
+      </section>
+      <section class="sz-wire">
+       <h2 class="form-legend">Before you wire it</h2>
+       <p class="note-sm">Put a fuse or breaker between the panels and the controller, and another between the controller and the battery, sized from the controller maker's manual, along with the cable size. Before you work on the wiring, turn off the solar breaker and cover the panels, then disconnect the battery. Never unplug solar connectors while power is flowing, and follow the order in the controller's manual. Panels make power whenever light hits them. Check your RV maker's manual before you stand on the roof, and never work on a wet or icy one.</p>
+      </section>
+      <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
      </div>
     </div>
-
-    <div class="wc-out" id="s-result" aria-live="polite"><div class="w-idle">Enter your daily watt-hours and the panel watts appear here.<br><span>Everything recomputes as you type. No button.</span></div></div>
-<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
+    <button type="button" class="sz-bar" id="sz-bar" data-act="top" hidden></button>
    </div>
   </div>
  </div>
 
-
 <div class="wrap">
  <div class="prose">
-  <h2>Where the formula comes from</h2>
-  <p>The sizing method is the one the panel and battery makers publish: daily watt-hours divided by peak sun hours gives the panel watts. Renogy states it as total solar wattage needed equals daily watt-hours divided by peak sun hours, and Battle Born states the same formula with a 2,400 watt-hour example that yields 600 watts at 4 peak sun hours. The derate factor, the share of nameplate power that actually reaches the batteries, comes from NREL: the PVWatts method defaults to 0.77, and this tool applies it.</p>
-  <p>On top of the derate, the makers recommend margin for imperfect days. Battle Born recommends adding 20 to 30 percent solar capacity when space allows, and Renogy rounds its worked example up from 200 to 250 or 300 watts. The tool shows the raw answer and the margined one, then turns the margined figure into whole 200 watt panels and into the amps a charge controller has to pass on a 12 volt bank.</p>
-  <p>Peak sun hours are the number that decides the answer, and the sun is lower in winter, so the same daily use needs a larger array in December than in July. The tool takes your own peak sun figure in place of the region preset when you have one for the months you camp.</p>
-
-  <h2>What the answer means</h2>
-  <p>The result is a starting point for shopping, not a guarantee. Panels flat on an RV roof face the sky rather than the sun, so winter and northern latitudes cut output below the rated hours. Shade, dirt on the panels, and a partially drained battery all cut it further. If the answer says 400 watts, buying 400 watts of panel and expecting a full recharge every day in Oregon in December will disappoint you; the same array in Arizona mostly won't.</p>
-  <p>The bank figure is the other half of the same day. Renogy's sizing method is the one the tool follows: daily watt-hours become amp-hours at the bank's voltage, and the bank is then sized so that the day's use is only part of what it holds, because a battery discharged to empty every night does not last. The tool shows the one-day bank at the chemistry's usable share, then multiplies it by the days of autonomy you choose, which is the 2 to 3 days Renogy suggests for riding out a cloudy stretch in sunny areas.</p>
-  <p>Battle Born's rule of thumb: about 200 watts of solar per 100 amp-hours of lithium battery capacity, which is a sanity check on the sizing answer rather than a substitute for it. Divide the panel watts above by the bank's amp-hours and multiply by 100 to check it yourself. A figure far from 200 is worth a second look at your inputs. The guideline is a lithium figure; a lead-acid bank needs more amp-hours for the same usable energy, so its ratio sits lower.</p>
+  <h2>How this is figured</h2>
+  <p>Sun is the 2001 to 2025 monthly average estimated by NASA POWER from satellite data for the area around your town or ZIP code, for a flat surface because RV panels usually lie flat. Panel output is watts times sun hours times 0.77, the system loss default in NREL's PVWatts method. The suggested size covers the hardest month of the year, then adds 25 percent: Battle Born recommends 20 to 30 percent extra when there is room. A month shows as enough only when it clears that same 25 percent, and each season's number is sized the same way for its own three months.</p>
+  <p>The battery is what you use on your biggest day of the year, times the days without sun, sized so you use about 80 percent of a lithium bank or 50 percent of a lead-acid one. The charge controller is the panel watts divided by 12 volts, rounded up to a common size. Items on a wall outlet add 15 percent for the inverter.</p>
+  <p>Averages are not promises. Shade, trees, snow on the panels and a run of cloudy days all cut what you get, and one town's figure covers a wide area, so a foggy canyon or coast can do worse.</p>
 
   <h2>Before you mount the panels</h2>
   <p>The sizing answer says nothing about wiring. <a href="/guides/rv-solar-basics">The RV solar basics guide</a> covers the fuse on the battery leg, mounted as close to the battery as you can, and <a href="/guides/rv-roof-leak-repair">the roof leak repair guide</a> covers sealing anything that goes through the roof.</p>
@@ -163,18 +129,18 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   <div class="card srcs">
    <h3>Sources</h3>
    <ul>
-    <li><a href="https://www.renogy.com/pages/outdoor-solar-buy-guide-power-for-camping-rv-offgrid-living" target="_blank" rel="noopener">Renogy, outdoor solar buying guide</a>: the daily watt-hours divided by peak sun hours formula, the worked example, and the round-up advice.</li>
-    <li><a href="https://battlebornbatteries.com/blogs/academy/how-to-size-solar-panels-for-a-deep-cycle-battery-system-the-battle-born-educational-series" target="_blank" rel="noopener">Battle Born Batteries, how to size solar panels</a>: the same sizing formula, the 20 to 30 percent margin, and the 200 watts per 100 amp-hours guideline.</li>
+    <li><a href="https://www.renogy.com/pages/outdoor-solar-buy-guide-power-for-camping-rv-offgrid-living" target="_blank" rel="noopener">Renogy, outdoor solar buying guide</a>: the daily watt-hours divided by peak sun hours formula.</li>
+    <li><a href="https://battlebornbatteries.com/blogs/academy/how-to-size-solar-panels-for-a-deep-cycle-battery-system-the-battle-born-educational-series" target="_blank" rel="noopener">Battle Born Batteries, how to size solar panels</a>: the same sizing formula and the 20 to 30 percent margin.</li>
     <li><a href="https://www.osti.gov/servlets/purl/1096689" target="_blank" rel="noopener">NREL, PVWatts technical reference (PDF via OSTI)</a>: the 0.77 default derate factor this tool applies.</li>
-    <li><a href="https://www.renogy.com/blogs/buyers-guide/how-to-size-your-battery-bank-to-extend-your-solar-batteries-lifespan" target="_blank" rel="noopener">Renogy, how to size your battery bank</a>: the watt-hours to amp-hours step, the 50% depth of discharge for lead-acid and 80% for lithium, and the 2 to 3 days of autonomy guidance the bank figure notes.</li>
+    <li><a href="https://www.renogy.com/blogs/buyers-guide/how-to-size-your-battery-bank-to-extend-your-solar-batteries-lifespan" target="_blank" rel="noopener">Renogy, how to size your battery bank</a>: the watt-hours to amp-hours step, and the 50% usable share for lead-acid and 80% for lithium.</li>
     <li><a href="https://battlebornbatteries.com/blogs/articles/agm-vs-lithium-batteries" target="_blank" rel="noopener">Battle Born Batteries, AGM vs lithium</a>: the 50 percent usable capacity for lead-acid chemistries and 80 to 100 percent for lithium, the basis for the usable share the bank figure applies.</li>
-    <li><a href="https://www.thegreenwatt.com/peak-sun-hours-calculator/" target="_blank" rel="noopener">The Green Watt, peak sun hours</a>: the definition of peak sun hours and the state figures, derived from NREL PVWatts data, that the region presets carry.</li>
+    <li><a href="https://power.larc.nasa.gov/" target="_blank" rel="noopener">NASA POWER</a>: the monthly sun figures for each place, 2001 to 2025, on a flat surface. Town and ZIP locations are from the US Census Bureau 2024 Gazetteer.</li>
     <li><a href="https://www.cummins.com/en-na/generators/rv-generators/power-basics" target="_blank" rel="noopener">Cummins, RV generator power basics</a>: the appliance wattage ranges the appliance list carries (television, microwave, coffee maker, and the other 120 V items).</li>
-    <li><a href="https://askthervengineer.com/whats-my-rv-appliance-amp-draw/" target="_blank" rel="noopener">Ask The RV Engineer, RV appliance amp draw</a>: the 12 volt draw figures the appliance list uses for the lights, fans, pump, and charging rows.</li>
+    <li><a href="https://askthervengineer.com/whats-my-rv-appliance-amp-draw/" target="_blank" rel="noopener">Ask The RV Engineer, RV appliance amp draw</a>: the 12 volt draw figures the appliance list uses for the lights, fans, pump and charging rows. The fridge figures are our own estimates: a compressor fridge at 60 W while it runs, about 40 percent of the day, and 18 W for a propane fridge's controls.</li>
    </ul>
   </div>
 
-  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 21, 2026.</p>
+  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 23, 2026.</p>
 
  </div>
 </div>
@@ -187,6 +153,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=74c8035c"></script>
 <script src="assets/js/site.js?v=23856614"></script>
-<script src="assets/js/solarsizing.js?v=927a6eb2"></script>
+<script src="assets/js/solarsizing.js?v=b3fc01ce"></script>
 </body>
 </html>
