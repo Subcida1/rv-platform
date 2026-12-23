@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """The content gate: a page marked verified must still be the page that was verified.
 
-WHY THIS EXISTS. Ty's rule is that no page publishes without a pass by a model
-strictly stronger than the one that drafted it, and that any content change resets
-that. A rule like that needs a hash, not a promise — because the honest failure is
+WHY THIS EXISTS. T's rule is that no page publishes without a pass by a reviewer
+with no context from the drafting (same model; a Haiku draft steps up to Sonnet,
+T 2026-12-23), and that any content change resets that. A rule like that needs a hash, not a promise — because the honest failure is
 not "nobody enforced it", it is "we enforced it in September and edited the page in
 October".
 
