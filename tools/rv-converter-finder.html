@@ -7,7 +7,7 @@
   <title>RV Converter and Power Center Finder: What Replaces Yours</title>
   <meta name="description" content="Find what replaces your old RV converter or power center. Type the number on its label to see what the makers list, with a link to each source.">
   <link rel="stylesheet" href="assets/css/style.css?v=ea46bc00">
-  <link rel="stylesheet" href="assets/css/app.css?v=bf42b904">
+  <link rel="stylesheet" href="assets/css/app.css?v=72f53f33">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -56,17 +56,16 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   <div class="wrap">
    <div class="prose">
 
-    <div id="cf-result" aria-live="polite">
-     <div class="panel panel-24">
-      <h2 class="form-legend">What converter do you have?</h2>
-      <div class="field">
-       <label for="cf-model">The model number on the unit<span class="req">*</span></label>
-       <input id="cf-model" name="cf-model" type="text" autocomplete="off" spellcheck="false" placeholder="Parallax 7355" aria-describedby="cf-model-help cf-result">
-       <p id="cf-model-help" class="muted"><b>Where to find it:</b> the converter is usually behind the breaker panel or under the bed. Its number is on a sticker, something like <b>7355</b>, <b>DLS-55</b> or <b>PD9160</b>. The number alone is enough.</p>
-      </div>
-      <button class="btn btn-primary" type="button" data-cf="find">Find the replacement</button>
+    <h2 class="form-legend"><label for="cf-model">What converter do you have?</label></h2>
+    <p id="cf-model-help" class="muted">The number is on a sticker on the converter, often behind the breaker panel or under the bed. Unplug shore power and disconnect the battery before you open anything.</p>
+    <div class="search cf-search" id="cf-search">
+     <div class="search-bar">
+      <input id="cf-model" name="cf-model" type="search" role="combobox" aria-expanded="false" aria-controls="cf-list" aria-autocomplete="list" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Type the model, like 9200" aria-describedby="cf-model-help">
+      <button class="btn btn-primary" type="button" data-cf="find">Find</button>
      </div>
+     <div class="srch-drop" id="cf-list" role="listbox" aria-label="Matching models" hidden></div>
     </div>
+    <div id="cf-result" aria-live="polite"></div>
     <p class="note-sm mb-10">Every part number comes from a maker, with a link to where they say it. What you type stays on your device.</p>
     <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
 
@@ -133,7 +132,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <script src="assets/js/config.js?v=74c8035c"></script>
 <script src="assets/js/site.js?v=23856614"></script>
 <script src="assets/js/converters.js?v=081f596e"></script>
-<script src="assets/js/converterfinder.js?v=ce17d875"></script>
+<script src="assets/js/converterfinder.js?v=11a3917d"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
