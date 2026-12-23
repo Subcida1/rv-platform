@@ -194,3 +194,6 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
   @view-transition{navigation:none}
   html.app *{transition:none!important}
 }
+
+/* Converter finder: several answer cards stack, so give them air. */
+#cf-result>*+*{margin-top:14px}

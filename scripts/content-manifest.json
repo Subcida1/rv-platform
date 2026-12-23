@@ -1534,10 +1534,10 @@
     "claims": []
   },
   "tools/rv-converter-finder.html": {
-    "hash": "7db01996ca207aac",
+    "hash": "ac25f9b2d51040b4",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
-    "verified_at": "2026-12-21",
+    "verified_by": "Claude Opus subagent fact and code review of the converter finder rewrite (two passes, fixes applied), drafted by Claude Sonnet 5.6, 2026-12-22",
+    "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
     "spec_waived": true,

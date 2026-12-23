@@ -1,23 +1,13 @@
 /* RV converter and power-center finder.
  *
- * WHAT THIS DOES. A converter or power center fails, or an owner wants to move to lithium, and the unit
- * in front of them is a model nobody sells any more: a Parallax 7355, a Magnetek 6335, an Iota DLS-55.
- * The makers each publish a cross-reference chart answering exactly that, and each chart is written from
- * its own side, so no single one of them covers the question. This reads all of the parsed charts and
- * answers from the reader's side: what you have, and what each maker publishes as its replacement.
+ * WHAT THIS DOES. An owner types the model on a dead converter or power center and gets what the makers
+ * publish as its replacement, each line cited. Every row comes from _data/converters.json, built by
+ * scripts/fetch-converter-charts.py.
  *
- * WHERE THE NUMBERS COME FROM, AND WHY SOME ARE MISSING. Every replacement shown is a maker's own,
- * taken from a chart that is cited beside it by the file scripts/fetch-converter-charts.py, which
- * fetched it. Two of the three charts are parsed automatically. WFCO's is a PDF whose columns sit
- * side by side across the page and wrap, so it cannot be parsed without risking a wrong part number,
- * which is the one failure this tool must not have; instead its Magnetek column and its 6300, 7300
- * and 8300 series rows were transcribed by hand, and the rest of that chart is a link. A model the
- * charts do not name still comes back as not found here, and the page says so rather than implying
- * the list is complete.
- *
- * IT ALSO REFUSES TO GUESS. A query that matches nothing says so. A query that matches more than one
- * model shows all of them, because "7355" is not enough to know which unit is on the bench and the two
- * can take different parts.
+ * IT REFUSES TO GUESS. A wrong part number is the one failure this tool must not have. Only the model
+ * typed (or a longer version of it, such as 7355 and 7355R) is ever shown as an answer. A number that
+ * is merely close is offered as a "Did you mean" button the reader has to press. A model with no row
+ * of its own gets the maker's advice for its whole series, labeled as that, or a list to measure by.
  */
 (function () {
   'use strict';
@@ -33,45 +23,96 @@
   /* The digits and letters that identify a model inside a longer string. "WF-8955-AD" -> "8955AD"? No:
    * the trailing letters are a variant, not the model. The core is the leading run of digits after any
    * letter prefix, which is how these charts name things (PD4045KV, WF-8955-MBA, DLS-55). */
+  /* Not normalised first: stripping the hyphen would make "PM3-45" read as the number 345. */
   function core(s) {
-    var n = norm(s);
-    var m = n.match(/\d{3,}/);
+    var m = String(s == null ? '' : s).match(/\d{3,}/);
     return m ? m[0] : '';
   }
 
   function records() { return DATA.records || []; }
 
-  /* find(query) -> { matches: [...recognised old models...], query }
+  var MAKERS = ['PROGRESSIVEDYNAMICS', 'PRECISIONCIRCUITS', 'TODDENGINEERING', 'PARALLAX', 'MAGNETEK',
+    'POWERMAX', 'GOPOWER', 'INTELLITEC', 'XANTREX', 'FURRION', 'MAGNUM', 'WFCO', 'IOTA', 'BW'];
+
+  /* True when a and b differ by one wrong, missing, extra or swapped-neighbour character. */
+  function oneOff(a, b) {
+    if (a === b || Math.abs(a.length - b.length) > 1) return false;
+    var i = 0;
+    while (i < a.length && a[i] === b[i]) i++;
+    if (a.length === b.length) {
+      return a.slice(i + 1) === b.slice(i + 1)
+          || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+    }
+    var l = a.length > b.length ? a : b, sh = l === a ? b : a;
+    return l.slice(i + 1) === sh.slice(i);
+  }
+
+  /* A letter O typed for a zero, only where it touches a digit. */
+  function zeros(s) {
+    var prev;
+    do { prev = s; s = s.replace(/(\d)O/g, '$10').replace(/O(\d)/g, '0$1'); } while (s !== prev);
+    return s;
+  }
+
+  function label(r) { return (r.old_maker ? r.old_maker + ' ' : '') + r.old_model; }
+
+  /* Near numbers, for buttons only. Same number (extra letters, misspelled maker) beats one digit off. */
+  function suggest(qm, maker) {
+    var qn = zeros(qm), qd = core(qn), found = [];
+    records().forEach(function (r) {
+      var mod = norm(r.old_model), rd = core(mod), score = 9;
+      if (mod === qn) score = 0;
+      else if (qd && qd === rd) score = 1;
+      else if ((qd.length >= 3 && rd && oneOff(qd, rd)) || (qn.length >= 4 && oneOff(qn, mod))
+               || (qn.length >= 3 && mod.indexOf(qn) === 0)) score = 2;
+      if (score < 9) found.push({ r: r, score: score, other: maker && norm(r.old_maker) !== maker ? 1 : 0 });
+    });
+    found.sort(function (a, b) { return a.score - b.score || a.other - b.other; });
+    if (found.length && found[0].score < 2) found = found.filter(function (f) { return f.score < 2; });
+    return found.slice(0, 10).map(function (f) { return label(f.r); });
+  }
+
+  /* A maker's advice for a whole series, for a model with no row of its own. */
+  function series(qm, maker) {
+    if (maker && ['MAGNETEK', 'PARALLAX', 'BW'].indexOf(maker) === -1) return null;
+    var m = zeros(qm).match(/^(32|63|73)(\d\d)([A-Z]{0,4})$/);
+    if (!m) return null;
+    if (m[1] === '32') {
+      return maker === 'BW' || m[2] === '00' ? null
+        : { kind: '3200', amps: Number(m[2]), fuseBlock: /[BT]/.test(m[3]) };
+    }
+    return m[2] === '00' ? null : { kind: 'ru' };
+  }
+
+  /* find(query) -> { matches, exact, suggestions, series, query }
    *
-   * The order matters and is deliberate: an exact maker-and-model beats an exact model, which beats a
-   * model that starts with what was typed, which beats a shared numeric core. Nothing is returned on a
-   * core match for a one- or two-digit query, because "55" would match half the file. */
+   * matches is the answer: an exact maker-and-model, an exact model, the same number typed bare, or a
+   * longer version of what was typed. A longer NUMBER is not a longer version: "735" is not 7355. */
   function find(query) {
     var q = norm(query);
-    var qc = core(query);
-    if (!q) return { matches: [], query: query };
-    var exact = [], exactModel = [], prefix = [], byCore = [];
-    for (var i = 0; i < records().length; i++) {
-      var r = records()[i];
+    var res = { matches: [], exact: 0, suggestions: [], series: null, query: query };
+    if (!q) return res;
+    var maker = MAKERS.filter(function (m) { return q.indexOf(m) === 0; })[0] || '';
+    var qm = q.slice(maker.length);
+    var exact = [], prefix = [], byCore = [];
+    records().forEach(function (r) {
       var full = norm(r.old_maker + r.old_model), mod = norm(r.old_model);
-      if (full === q) { exact.push(r); continue; }
-      if (mod === q) { exactModel.push(r); continue; }
-      if (mod.indexOf(q) === 0 || full.indexOf(q) === 0) { prefix.push(r); continue; }
-      if (qc && qc.length >= 3 && core(r.old_model) === qc && core(r.old_model).length === qc.length) {
-        byCore.push(r);
-      }
+      var sameMaker = !maker || norm(r.old_maker) === maker;
+      if (full === q || mod === q) { exact.push(r); return; }
+      if (!qm) { if (sameMaker) prefix.push(r); return; }          // a maker on its own is a browse
+      var target = mod.indexOf(q) === 0 ? mod : full.indexOf(q) === 0 ? full : '';
+      if (target && !/^\d\d/.test(target.slice(q.length - 1))) { prefix.push(r); return; }
+      // bare number: only PD or WF may sit in front of it, and no digits after (900 is not SW-900)
+      if (sameMaker && /^\d{3,}$/.test(qm) && new RegExp('^(PD|WF)?' + qm + '[A-Z]*$').test(mod)) byCore.push(r);
+    });
+    res.matches = exact.concat(prefix, byCore);
+    res.exact = exact.length;
+    if (!res.matches.length) {
+      var num = core(zeros(qm));    // a number some chart lists is a typo of that row, not a series case
+      if (!records().some(function (r) { return core(r.old_model) === num; })) res.series = series(qm, maker);
+      res.suggestions = suggest(qm, maker);
     }
-    var out = exact.concat(exactModel, prefix, byCore);
-    /* Dec 18, 2026: count the exact matches, so the page can say the first one is exact. */
-    var exactN = exact.length + exactModel.length;
-    /* De-duplicate, because one record can qualify twice. */
-    var seen = {}, uniq = [];
-    for (var k = 0; k < out.length; k++) {
-      var key = out[k].old_maker + '|' + out[k].old_model;
-      if (seen[key]) continue;
-      seen[key] = 1; uniq.push(out[k]);
-    }
-    return { matches: uniq, exact: Math.min(exactN, uniq.length), query: query };
+    return res;
   }
 
   /* The replacements for one record, grouped by the maker that publishes them, so the answer reads as
@@ -89,6 +130,18 @@
   function esc(s) {
     return String(s == null ? '' : s)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  /* A whole panel and the converter part of one are different purchases, so every line says which. */
+  function partType(pn) {
+    if (/^PD46\d\d|MBA$|-REP$|TCRU$|^[578]\d{3}RU?$/.test(pn)) {
+      return 'converter section only, your panel stays';
+    }
+    if (/^(5355|83[45]5)$/.test(pn)) return 'complete power center';   // Parallax all-in-ones; 54xx are deck mounts
+    if (pn === 'WF-8855E') return 'not in WFCO\'s product list, so confirm with WFCO';
+    if (/^PD4[015]\d\d/.test(pn)) return 'complete power center; the wall opening may need changing';
+    if (/^WF-(8712|8[5789]\d\d|9[5]\d\d)(-AD)?(-\d+)?$/.test(pn)) return 'complete power center';
+    return '';
   }
 
   function srcLink(key) {
@@ -123,6 +176,7 @@
       for (var k = 0; k < parts.length; k++) {
         var y = parts[k];
         h += '<li><b>' + esc(y.part || '(no part number in the chart)') + '</b>'
+           + (partType(y.part) ? ' (' + partType(y.part) + ')' : '')
            + (y.batteries.length ? ', for ' + esc(y.batteries.join(' and ')) + ' batteries' : '')
            + (y.note ? ': ' + esc(y.note) : '')
            + ' <span class="note-sm">(' + srcLink(y.source) + ')</span></li>';
@@ -133,53 +187,116 @@
     return h;
   }
 
-  /* render(state) -> HTML. States: 'idle', 'found', 'none', 'ambiguous' is just 'found' with >1. */
+  /* Dec 18, 2026: the power-off warning. A power center holds the 120-volt breakers as well as the
+     12-volt fuses. */
+  var WARNING = '<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span><p class="body-15">'
+    + '<b>Before you open the panel:</b> unplug shore power, switch off the generator and the inverter, and '
+    + 'disconnect the battery. A converter or power center carries 120 volts behind its cover even when '
+    + 'the lights are off. If you are not sure, a mobile technician from the '
+    + '<a href="/directory/">directory</a> can swap it.</p></div>';
+
+  var RESET = '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" '
+    + 'data-cf="reset">Start over</button></p>';
+
+  function didYouMean(list, heading) {
+    if (!list.length) return '';
+    return '<div class="panel panel-24"><h2 class="form-legend">' + heading + '</h2>'
+      + '<p class="body-15">These are close to what you typed. Press one only if it matches the label on '
+      + 'your unit.</p><div class="chips">'
+      + list.map(function (l) {
+          return '<button type="button" class="chip" data-cf="try" data-q="' + esc(l) + '">' + esc(l) + '</button>';
+        }).join('')
+      + '</div></div>';
+  }
+
+  function seriesHtml(sr, query) {
+    var h = '<div class="panel panel-24"><h2 class="form-legend">Advice for your series, not an exact match</h2>'
+      + '<p class="body-15">No chart lists <b>' + esc(query) + '</b> on its own. Parallax, whose history includes '
+      + 'MagneTek\'s line, gives this advice for the whole series:</p>';
+    if (sr.kind === '3200') {
+      if (sr.amps > 55) {
+        h += '<p class="body-15">Parallax recommends a newer deck mount converter (a box on its own). Yours is '
+          + sr.amps + ' amps, bigger than the 4400 series goes, so ask Parallax or a technician which one.</p>';
+      } else {
+        h += '<p class="body-15"><b>Replace it with a Parallax 4400 series converter</b> (a box on its own). '
+          + 'It comes in <b>35, 45 and 55 amps</b>. Yours is ' + sr.amps + ' amps, so pick the closest.</p>';
+      }
+      h += '<p class="body-15"><b>Going bigger?</b> Have the battery cable and its fuse or breaker checked first. '
+        + 'Parallax gives 50 to 55 amps as the biggest fuse or breaker for 8 AWG cable with 90 C insulation.</p>';
+      h += sr.fuseBlock
+        ? '<p class="body-15"><b>Your number has a B or T in it.</b> That means the fuses are built into the '
+          + 'old unit, so you also need a separate 12-volt fuse panel.</p>'
+        : '<p class="body-15">If your old unit has fuses built into it (a B or T after the number), you also '
+          + 'need a separate 12-volt fuse panel.</p>';
+      h += '<p class="body-15">Do not move the old fuse block somewhere else; Parallax says that is not safe. '
+        + 'The new converter plugs into a 15 amp, 120-volt outlet. If yours is wired straight in, have a '
+        + 'technician or electrician add the outlet.</p>'
+        + '<p class="note-sm">From ' + srcLink('parallax3200') + '. That 2006 paper names the 7400 series, '
+        + 'which ' + srcLink('parallax') + ' says the 4400 series has replaced.</p></div>';
+    } else {
+      h += '<p class="body-15"><b>Only if yours is a panel with breakers.</b> If it is a box on its own, this '
+        + 'does not apply.</p>'
+        + '<p class="body-15">Parallax sells RU Series lower sections, which replace the converter part at '
+        + 'the bottom of 6300 and 7300 power centers. Match the amps on your label. If you have to go bigger, '
+        + 'have the battery cable and its fuse checked first.</p>'
+        + '<p class="body-15">Its guide lists 45TCRU, 55TCRU, 65TCRU and 75TCRU (45 to 75 amps). Its product '
+        + 'page lists 6345RU, 8345RU and 8355RU.</p>'
+        + '<p class="note-sm">From ' + srcLink('parallaxru') + ' and ' + srcLink('parallax') + '.</p></div>';
+    }
+    return h;
+  }
+
+  /* No row and no series: let the reader shop by amps and size. */
+  function pickerHtml(box) {
+    var cur = DATA.current || {};
+    var h = '<div class="panel panel-24"><h2 class="form-legend">Find one by amps and size</h2>'
+      + '<p class="body-15">What do you have?</p><p>'
+      + '<button type="button" class="btn btn-sm ' + (box === 'box' ? 'btn-primary' : 'btn-secondary')
+      + '" data-cf="box">A box on its own</button> '
+      + '<button type="button" class="btn btn-sm ' + (box === 'panel' ? 'btn-primary' : 'btn-secondary')
+      + '" data-cf="panel">A panel with breakers and fuses</button></p>';
+    if (box && cur[box]) {
+      h += '<p class="body-15">Find the amps on your old label, then measure the space. These are WFCO\'s '
+        + 'models, size in inches as width x height x depth. A matching amp number does not mean it fits.</p><ul>';
+      cur[box].forEach(function (c) {
+        h += '<li><b>' + esc(c[0]) + '</b>: ' + c[1] + ' amps, ' + esc(c[2]) + '</li>';
+      });
+      h += '</ul><p class="note-sm">From ' + srcLink(cur.source) + '.</p>';
+    }
+    return h + '</div>';
+  }
+
+  /* render(state) -> HTML. States: 'idle', 'found', 'none'. */
   function render(state) {
     state = state || { step: 'idle' };
 
     if (state.step === 'none') {
-      var wfco = (DATA.sources || {}).wfco || {};
-      var covers = (wfco.covers || []).slice();
-      var h = '<div class="panel panel-24">';
-      h += '<h2 class="form-legend">No published replacement found for that</h2>';
-      h += '<p class="body-15">Nothing in the charts this tool reads names <b>' + esc(state.query)
-         + '</b>. That is not the same as there being no replacement, and the difference matters:</p>';
-      h += '<ul>';
-      h += '<li>WFCO publishes a crossover chart covering ' + String(covers.length) + ' other brands'
-         + (covers.length ? ' (' + esc(covers.join(', ')) + '), ' : ', ')
-         + 'and its Magnetek column and 6300, 7300 and 8300 series rows are read into this tool by '
-         + 'hand. The rest of that chart is a link rather than a lookup, because its layout cannot be '
-         + 'read automatically without risking a wrong part number. ' + srcLink('wfco') + '</li>';
-      h += '<li>These charts also do not cover every converter ever built. A maker\'s own support pages '
-         + 'are the next place to look, and the manuals directory links them by system.</li>';
-      h += '</ul>';
-      h += '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" '
-         + 'data-cf="reset">Start over</button></p></div>';
-      return h;
+      var sug = state.suggestions || [], out = '';
+      if (state.series) {
+        out += WARNING + seriesHtml(state.series, state.query) + didYouMean(sug, 'Typed it wrong?');
+      } else {
+        out += didYouMean(sug, 'Did you mean?');
+        out += '<div class="panel panel-24"><h2 class="form-legend">No exact match</h2>'
+          + '<p class="body-15">None of the maker charts here list <b>' + esc(state.query) + '</b>. That does '
+          + 'not mean there is no replacement. Check the number on the label, or pick by size below.</p></div>'
+          + WARNING + pickerHtml(state.box);
+      }
+      return out + RESET;
     }
 
     if (state.step === 'found') {
       var many = state.matches.length > 1;
-      var out = '';
-      /* Dec 18, 2026: the power-off warning the tools check found missing. A power center holds the
-         120-volt breakers as well as the 12-volt fuses. */
-      out += '<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span><p class="body-15">'
-           + '<b>Before you open the panel:</b> unplug shore power, switch off the generator and the inverter, and '
-           + 'disconnect the battery. A converter or power center carries 120 volts behind its cover even when '
-           + 'the lights are off. If you are not sure, a mobile technician from the '
-           + '<a href="/directory/">directory</a> can swap it.</p></div>';
+      var h = WARNING;
       if (many) {
-        out += '<div class="panel panel-24"><h2 class="form-legend">'
-             + (state.exact ? (state.exact === 1 ? 'The exact model is first' : 'The ' + state.exact + ' exact models are first') + ', then ' + String(state.matches.length - state.exact)
-                 + ' similar' : String(state.matches.length) + ' models match that') + '</h2>'
-             + '<p class="body-15">They take different parts, so check which one is on your unit '
-             + 'before using the numbers below. The model is printed on the converter itself, usually '
-             + 'on a label on the case.</p></div>';
+        h += '<div class="panel panel-24"><h2 class="form-legend">'
+          + (state.exact ? (state.exact === 1 ? 'The exact model is first' : 'The ' + state.exact + ' exact models are first') + ', then ' + String(state.matches.length - state.exact)
+              + ' similar' : String(state.matches.length) + ' models match that') + '</h2>'
+          + '<p class="body-15">They take different parts, so check which one is on your unit '
+          + 'before using the numbers below. The model is printed on the converter itself, usually '
+          + 'on a label on the case.</p></div>';
       }
-      for (var i = 0; i < state.matches.length; i++) out += recordHtml(state.matches[i]);
-      out += '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" '
-           + 'data-cf="reset">Start over</button></p>';
-      return out;
+      for (var i = 0; i < state.matches.length; i++) h += recordHtml(state.matches[i]);
+      return h + RESET;
     }
 
     return '<div class="panel panel-24">'
@@ -188,10 +305,9 @@
          + '<label for="cf-model">The model number on the unit<span class="req">*</span></label>'
          + '<input id="cf-model" name="cf-model" type="text" autocomplete="off" spellcheck="false" '
          + 'placeholder="Parallax 7355" aria-describedby="cf-model-help cf-result">'
-         + '<p id="cf-model-help" class="muted"><b>How to get it:</b> the converter is usually behind '
-         + 'the breaker panel or under the bed, and its model is printed on a label on the case. Old '
-         + 'ones read like <b>7355</b>, <b>6335</b>, <b>DLS-55</b> or <b>PD9160</b>. A model number on '
-         + 'its own is enough; the maker is not needed.</p>'
+         + '<p id="cf-model-help" class="muted"><b>Where to find it:</b> the converter is usually behind '
+         + 'the breaker panel or under the bed. Its number is on a sticker, something like <b>7355</b>, '
+         + '<b>DLS-55</b> or <b>PD9160</b>. The number alone is enough.</p>'
          + '</div>'
          + '<button class="btn btn-primary" type="button" data-cf="find">Find the replacement</button>'
          + '</div>';
@@ -202,33 +318,37 @@
     var out = document.getElementById('cf-result');
     if (!out) return;
     var input = document.getElementById('cf-model');
-    var dataNote = document.getElementById('cf-coverage');
-    if (dataNote && DATA.coverage) dataNote.textContent = DATA.coverage;
+    
+    var last = null;
 
-    function run() {
-      var q = input ? String(input.value || '').trim() : '';
-      if (!q) { out.innerHTML = render({ step: 'idle' }); return; }
-      var res = find(q);
-      out.innerHTML = res.matches.length
-        ? render({ step: 'found', matches: res.matches, exact: res.exact })
-        : render({ step: 'none', query: q });
-      out.scrollIntoView({ block: 'nearest' });
-      if (res.matches.length && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-converter-finder', page: location.pathname });
+    function show(state) {
+      last = state;
+      out.innerHTML = render(state);
     }
+
+    function run(q) {
+      if (!q) { show({ step: 'idle' }); return; }
+      var res = find(q);
+      res.step = res.matches.length ? 'found' : 'none';
+      show(res);
+      out.scrollIntoView({ block: 'nearest' });
+      if ((res.matches.length || res.series) && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-converter-finder', page: location.pathname });
+    }
+
+    function typed() { return input ? String(input.value || '').trim() : ''; }
 
     out.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('button[data-cf]') : null;
       if (!b) return;
-      if (b.getAttribute('data-cf') === 'reset') {
-        out.innerHTML = render({ step: 'idle' });
-        input = document.getElementById('cf-model');
-        return;
-      }
-      if (b.getAttribute('data-cf') === 'find') run();
+      var what = b.getAttribute('data-cf');
+      if (what === 'reset') { show({ step: 'idle' }); input = document.getElementById('cf-model'); }
+      if (what === 'find') run(typed());
+      if (what === 'try') run(b.getAttribute('data-q'));
+      if (what === 'box' || what === 'panel') { last.box = what; show(last); }
     });
     out.addEventListener('keydown', function (e) {
       if (e.target.id !== 'cf-model') return;
-      if (e.key === 'Enter') { e.preventDefault(); run(); }
+      if (e.key === 'Enter') { e.preventDefault(); run(typed()); }
     });
 
     out.innerHTML = render({ step: 'idle' });
