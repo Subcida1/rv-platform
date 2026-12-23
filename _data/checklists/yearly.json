@@ -74,6 +74,10 @@
     [
      "tankless",
      "Tankless"
+    ],
+    [
+     "noheater",
+     "None or hydronic"
     ]
    ]
   }
@@ -90,6 +94,10 @@
   [
    "canvas",
    "Pop-up lift"
+  ],
+  [
+   "generator",
+   "Generator"
   ]
  ],
  "gear": [
@@ -196,7 +204,7 @@
     },
     {
      "id": "flush",
-     "text": "Flush the cool tank, refit the plug, and fill until a hot tap runs steady before turning the heater on",
+     "text": "Flush the cool tank, refit the plug or rod, close the relief valve, turn the water on, and fill until a hot tap runs steady before turning the heater on",
      "when": [
       "tank"
      ],
@@ -304,6 +312,17 @@
       "awning"
      ],
      "aff": "silicone spray"
+    },
+    {
+     "id": "genservice",
+     "text": "Service the generator as its manual says, and check its exhaust for leaks and damage",
+     "when": [
+      "generator"
+     ],
+     "link": [
+      "guides/rv-generator-not-charging",
+      "Generator help"
+     ]
     }
    ]
   }

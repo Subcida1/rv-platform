@@ -165,7 +165,10 @@
       "guides/rv-battery-not-charging",
       "Battery help"
      ],
-     "aff": "multimeter, battery monitor"
+     "aff": "multimeter, battery monitor",
+     "when": [
+      "road"
+     ]
     },
     {
      "id": "gen",

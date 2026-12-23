@@ -215,7 +215,7 @@
    "steps": [
     {
      "id": "waste",
-     "text": "Dump the black tank, then the gray tank",
+     "text": "Dump the black tank, then the gray tank (if fitted)",
      "link": [
       "guides/rv-black-tank-routine",
       "Tank routine"
@@ -268,7 +268,10 @@
     },
     {
      "id": "strainer",
-     "text": "Drain the water pump strainer bowl"
+     "text": "Drain the water pump strainer bowl",
+     "when": [
+      "road"
+     ]
     }
    ]
   },
@@ -296,7 +299,7 @@
     },
     {
      "id": "bypass",
-     "text": "Tank heater, using antifreeze: set the water heater bypass",
+     "text": "Tank heater: set the water heater bypass, for antifreeze or air. Using air with no bypass: refit the drain plug and close the relief valve before adding air. Afterward, disconnect the air, open the relief valve to release pressure, then pull the plug to drain again",
      "when": [
       "tank"
      ],
@@ -350,7 +353,7 @@
    "steps": [
     {
      "id": "af-feed",
-     "text": "With a water pump: connect it to the antifreeze jug and turn it on",
+     "text": "Close every faucet and both low-point drains. With a water pump: connect it to the antifreeze jug and turn it on",
      "when": [
       "antifreeze"
      ],
@@ -390,7 +393,7 @@
     },
     {
      "id": "air-plug",
-     "text": "Fit the blow-out plug and regulator. Use your maker's pressure, or 30 psi if you don't know it. No air through a Truma heater",
+     "text": "Fit the blow-out plug and regulator. Use your maker's pressure, or 30 psi if you don't know it, and never above 50 psi. No air through a Truma heater",
      "when": [
       "air"
      ],
@@ -398,7 +401,7 @@
     },
     {
      "id": "air-taps",
-     "text": "Open every tap and low-point drain before adding air. With eye and ear protection, work one tap at a time until only air comes out, then close it",
+     "text": "With eye and ear protection, open every tap and low-point drain before adding air. Work one drain or tap at a time until only air comes out, then close it",
      "when": [
       "air"
      ]
@@ -485,7 +488,7 @@
     },
     {
      "id": "tanks",
-     "text": "Add a little antifreeze to the black and gray tanks",
+     "text": "Add a little antifreeze to the black and gray tanks (if fitted)",
      "aff": "holding tank treatment, valve lubricant",
      "when": [
       "road"
