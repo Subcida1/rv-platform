@@ -1238,10 +1238,10 @@
     "claims": []
   },
   "guides/rv-water-heater-not-heating.html": {
-    "hash": "5fa5ed4a57a1dd82",
+    "hash": "7d436957c6772281",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written",
-    "verified_at": "2026-12-21",
+    "verified_by": "Claude Opus 5.6",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
     "spec_waived": false,
@@ -1323,10 +1323,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/winterize-plumbing.html": {
-    "hash": "3bb7f945562b21b4",
+    "hash": "551b80516a3abc6c",
     "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
-    "verified_at": "2026-12-22",
+    "verified_by": "Claude Opus 5.6",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": "_specs/winterize-plumbing.md",
     "spec_waived": false,
