@@ -5,16 +5,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/tools/shore-power-load">
   <title>RV Shore Power Load Calculator: What Your Hookup Can Run</title>
-  <meta name="description" content="Choose your RV hookup, tick the appliances that run at the same time, and see how many watts and amps are left on a 15, 20, 30 or 50 amp campsite service.">
+  <meta name="description" content="Choose your RV hookup, tap the appliances that run at the same time, and see how many watts and amps are left on a 15, 20, 30 or 50 amp campsite service.">
   <link rel="stylesheet" href="assets/css/style.css?v=29c58b50">
   <link rel="stylesheet" href="assets/css/app.css?v=a31045ee">
+  <link rel="stylesheet" href="assets/css/solar.css?v=fcc090c9">
+  <link rel="stylesheet" href="assets/css/battery.css?v=120ca2b0">
+  <link rel="stylesheet" href="assets/css/shore.css?v=3001273c">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
   <link rel="manifest" href="site.webmanifest">
 <meta property="og:type" content="article">
 <meta property="og:title" content="RV Shore Power Load Calculator: What Your Hookup Can Run">
-<meta property="og:description" content="Choose your RV hookup, tick the appliances that run at the same time, and see how many watts and amps are left on a 15, 20, 30 or 50 amp campsite service.">
+<meta property="og:description" content="Choose your RV hookup, tap the appliances that run at the same time, and see how many watts and amps are left on a 15, 20, 30 or 50 amp campsite service.">
 <meta property="og:url" content="https://originrv.com/tools/shore-power-load">
 <meta property="og:site_name" content="OriginRV">
 <meta property="og:image" content="https://originrv.com/assets/img/brand/og-default.png">
@@ -25,8 +28,8 @@
 <meta name="twitter:image:alt" content="OriginRV">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Shore Power Load Calculator: What Your Hookup Can Run">
-<meta name="twitter:description" content="Choose your RV hookup, tick the appliances that run at the same time, and see how many watts and amps are left on a 15, 20, 30 or 50 amp campsite service.">
-<script type="application/ld+json">{"dateModified":"2026-12-21","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Shore Power Load Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/shore-power-load", "description": "Choose an RV hookup, tick the appliances that run at the same time, and see how much of a 15, 20, 30 or 50 amp service is left.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
+<meta name="twitter:description" content="Choose your RV hookup, tap the appliances that run at the same time, and see how many watts and amps are left on a 15, 20, 30 or 50 amp campsite service.">
+<script type="application/ld+json">{"dateModified":"2026-12-21","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Shore Power Load Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/shore-power-load", "description": "Choose an RV hookup, tap the appliances that run at the same time, and see how much of a 15, 20, 30 or 50 amp service is left.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -48,39 +51,46 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <main id="main">
  <div class="wrap page-intro">
   <h1 class="lg">What your campsite hookup can run</h1>
-  <p class="lede wide">Choose your hookup and tick what runs at once to see how much power is left.</p>
+  <p class="lede wide">Pick your plug, then tap what you want on at the same time.</p>
  </div>
 
  <div class="sec pad-30">
   <div class="wrap">
-   <div class="wc-layout">
-    <div class="wc-form">
-     <p class="note-sm mb-10">The answer updates as you tick. Nothing is sent anywhere.</p>
-
-     <div class="panel panel-24">
-      <h2 class="form-legend">Your hookup</h2>
-      <div class="field">
-       <label for="e-service">What does your shore cord plug into?</label>
-       <select id="e-service">
-        <option value="15">15-amp household outlet, 1,800 watts</option>
-        <option value="20">20-amp outlet, 2,400 watts</option>
-        <option value="30" selected>30-amp RV service, 3,600 watts</option>
-        <option value="50">50-amp RV service, 12,000 watts</option>
-       </select>
-       <span class="hint">How to get it: read the plug on your cord. A 30-amp plug has three prongs in a round body, a 50-amp has four prongs in a larger body. The park's pedestal says the same thing. A 50-amp cord is really two 50-amp legs, which is why it carries 12,000 watts and not 6,000.</span>
-       <span class="hint">Using an adapter? A 50-amp cord on a 30-amp pedestal through a dogbone is a 30-amp service: the adapter changes the plug shape, not the power.</span>
-      </div>
+   <div class="sz bt sp" id="sp">
+    <div class="bt-grid">
+     <section class="sz-card bt-ans" id="e-top" tabindex="-1" aria-label="Your answer">
+      <div id="e-answer"><div class="sz-num"><p>You are using</p><b>1,750</b> <span>of 3,600 W</span></div></div>
+      <div id="e-gauge"><div class="sp-gauge ok" role="img" aria-label="1,750 of 3,600 watts in use"><i style="width:34.72%">AC</i><i style="width:13.89%"></i><u></u></div><p class="sp-ends"><span>0 W</span><span>3,600 W limit</span></p><p class="note-sm">Dashed line: stay left of it for anything running 3 hours or more.</p></div>
+      <div id="e-say" aria-live="polite"><p class="sp-say ok"><b>You are good</b>1,850 W to spare, even if everything starts at once.</p></div>
+     </section>
+     <div class="bt-col">
+      <section class="sz-card">
+       <h2 class="form-legend">What does your cord plug into?</h2>
+       <p class="note-sm">Look at the outlet, not the end of your cord.</p>
+       <div class="bt-picks" role="group" aria-label="Your hookup">
+        <button type="button" class="bt-pick" data-plug="15" aria-pressed="false"><svg viewBox="0 0 90 84" aria-hidden="true"><rect x="17" y="12" width="56" height="60" rx="16"/><path class="sp-pin" d="M34 28v14M56 28v14"/><circle cx="45" cy="56" r="5"/></svg><b>15 amp</b><small>House outlet. 1,800 W</small></button>
+        <button type="button" class="bt-pick" data-plug="20" aria-pressed="false"><svg viewBox="0 0 90 84" aria-hidden="true"><rect x="17" y="12" width="56" height="60" rx="16"/><path class="sp-pin" d="M34 28v14M28 35h6M56 28v14"/><circle cx="45" cy="56" r="5"/></svg><b>20 amp</b><small>One slot is T-shaped. 2,400 W</small></button>
+        <button type="button" class="bt-pick" data-plug="30" aria-pressed="true"><svg viewBox="0 0 90 84" aria-hidden="true"><circle cx="45" cy="42" r="32"/><path class="sp-pin" d="M27 32l8 12M63 32l-8 12"/><circle cx="45" cy="60" r="5"/></svg><b>30 amp</b><small>3 holes, round. 3,600 W</small></button>
+        <button type="button" class="bt-pick" data-plug="50" aria-pressed="false"><svg viewBox="0 0 90 84" aria-hidden="true"><rect x="10" y="8" width="70" height="68" rx="14"/><path class="sp-pin" d="M27 34v18M63 34v18M45 54v12"/><circle cx="45" cy="24" r="5"/></svg><b>50 amp</b><small>4 holes, bigger. 12,000 W</small></button>
+       </div>
+       <p class="note-sm">Using an adapter? Pick the outlet it plugs into. A 30-amp cord in a house outlet gets only what that outlet gives, and a 50-amp cord on a 30-amp pedestal is a 30-amp service: an adapter changes the shape, not the power.</p>
+       <p class="note-sm">A 50-amp cord is really two 50-amp legs, which is why it carries 12,000 watts and not 6,000.</p>
+      </section>
+      <section class="sz-card">
+       <h2 class="form-legend">What is on right now?</h2>
+       <p class="note-sm">Tap to turn something on or off.</p>
+       <div class="sp-apps" role="group" aria-label="Appliances" id="e-appliances"><button type="button" class="sp-app" data-app="0" id="e-a0" aria-pressed="true"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="6" y="14" width="48" height="16" rx="5"/><path d="M14 22h32M18 38c0 4-4 4-4 8M30 38c0 4-4 4-4 8M42 38c0 4-4 4-4 8"/></svg><b>13,500 BTU air conditioner</b><small>1,250 W, starts near 2,500</small></button><button type="button" class="sp-app" data-app="1" id="e-a1" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="6" y="14" width="48" height="16" rx="5"/><path d="M14 22h32M18 38c0 4-4 4-4 8M30 38c0 4-4 4-4 8M42 38c0 4-4 4-4 8"/></svg><b>15,000 BTU air conditioner</b><small>1,500 W, starts near 3,000</small></button><button type="button" class="sp-app" data-app="2" id="e-a2" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="5" y="14" width="50" height="32" rx="4"/><rect x="11" y="20" width="28" height="20"/><path d="M47 22v.1M47 30v.1M47 38v.1"/></svg><b>Microwave</b><small>1,200 W</small></button><button type="button" class="sp-app" data-app="3" id="e-a3" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><path d="M14 10h32v8H14zM18 26h20v14a6 6 0 0 1-6 6h-8a6 6 0 0 1-6-6zM38 30h5v8h-5M42 18v4"/></svg><b>Coffee maker</b><small>1,200 W</small></button><button type="button" class="sp-app" data-app="4" id="e-a4" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="16" y="6" width="28" height="46" rx="8"/><path d="M30 20c-8 10-6 16 0 16s8-6 0-16z"/></svg><b>Electric water heater, 6 gal</b><small>1,400 W</small></button><button type="button" class="sp-app" data-app="5" id="e-a5" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="8" y="16" width="44" height="28" rx="4"/><path d="M18 24v12M26 24v12M34 24v12M42 24v12M14 50h6M40 50h6"/></svg><b>Space heater</b><small>1,500 W</small></button><button type="button" class="sp-app" data-app="6" id="e-a6" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><path d="M8 14h30a10 10 0 0 1 0 20H26l3 16h-9l-4-16L8 32zM52 18v12"/></svg><b>Hair dryer</b><small>1,500 W</small></button><button type="button" class="sp-app" data-app="7" id="e-a7" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="8" y="18" width="44" height="28" rx="4"/><path d="M16 18v-5M44 18v-5M32 23l-6 9h8l-6 9"/></svg><b>Converter, charging batteries</b><small>1,000 W</small></button><button type="button" class="sp-app" data-app="8" id="e-a8" aria-pressed="true"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="15" y="5" width="30" height="48" rx="4"/><path d="M15 22h30M21 12v5M21 28v9"/></svg><b>RV refrigerator, on electric</b><small>500 W, starts near 1,000</small></button><button type="button" class="sp-app" data-app="9" id="e-a9" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="6" y="12" width="48" height="30" rx="3"/><path d="M22 50h16M30 42v8"/></svg><b>Television</b><small>100 W</small></button><button type="button" class="sp-app" data-app="10" id="e-a10" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="8" y="20" width="44" height="26" rx="7"/><path d="M18 20v-7h24v7M52 28h4"/></svg><b>Toaster</b><small>1,100 W</small></button><button type="button" class="sp-app" data-app="11" id="e-a11" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="6" y="18" width="48" height="26" rx="4"/><circle cx="30" cy="31" r="9"/><circle cx="30" cy="31" r="4"/></svg><b>Induction cooktop, one burner</b><small>1,500 W</small></button></div>
+      </section>
      </div>
-
-     <div class="panel panel-24">
-      <h2 class="form-legend">What will run at the same time</h2>
-      <p class="note-sm strong">Check the appliances you expect to run at the same time. The meter shows whether they fit inside your hookup.</p>
-      <div id="e-appliances" class="waste-grid"><label class="waste-box"><input type="checkbox" data-idx="0"> <span>13,500 BTU air conditioner <small>1250 W, starts near 2500</small></span></label><label class="waste-box"><input type="checkbox" data-idx="1"> <span>15,000 BTU air conditioner <small>1500 W, starts near 3000</small></span></label><label class="waste-box"><input type="checkbox" data-idx="2"> <span>Microwave <small>1200 W</small></span></label><label class="waste-box"><input type="checkbox" data-idx="3"> <span>Coffee maker <small>1200 W</small></span></label><label class="waste-box"><input type="checkbox" data-idx="4"> <span>Electric water heater, 6 gal <small>1400 W</small></span></label><label class="waste-box"><input type="checkbox" data-idx="5"> <span>Space heater <small>1500 W</small></span></label><label class="waste-box"><input type="checkbox" data-idx="6"> <span>Hair dryer <small>1500 W</small></span></label><label class="waste-box"><input type="checkbox" data-idx="7"> <span>Converter, charging batteries <small>1000 W</small></span></label><label class="waste-box"><input type="checkbox" data-idx="8"> <span>RV refrigerator, on electric <small>500 W, starts near 1000</small></span></label><label class="waste-box"><input type="checkbox" data-idx="9"> <span>Television <small>100 W</small></span></label><label class="waste-box"><input type="checkbox" data-idx="10"> <span>Toaster <small>1100 W</small></span></label><label class="waste-box"><input type="checkbox" data-idx="11"> <span>Induction cooktop, one burner <small>1500 W</small></span></label></div>
+     <div class="bt-col">
+      <section class="sz-card">
+       <h2 class="form-legend">Where each number comes from</h2>
+       <div id="e-result"><ul class="sp-list"><li><b>13,500 BTU air conditioner</b><span>1,250 W</span><small>Ask The RV Engineer: 1,250 W running, starting 2x</small></li><li><b>RV refrigerator, on electric</b><span>500 W</span><small>Cummins: 400-1,000 W running; Ask The RV Engineer: absorption fridges start 2x-3x</small></li></ul><p class="note-sm">Typical published figures. The label on your own appliance wins, and the pedestal breaker is the source of truth.</p></div>
+      </section>
+      <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
      </div>
     </div>
-
-    <div class="wc-out" id="e-result" aria-live="polite"><div class="w-idle">Choose your hookup, then tick the appliances you run at the same time.<br><span>Everything updates as you tick. No button.</span></div></div>
-<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
+    <button type="button" class="sz-bar" id="e-bar" hidden></button>
    </div>
   </div>
  </div>
@@ -101,9 +111,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
    <h3>Sources</h3>
    <ul>
     <li><a href="https://www.cpsc.gov/s3fs-public/518.pdf" target="_blank" rel="noopener">US Consumer Product Safety Commission, Guide to Home Wiring Hazards (PDF)</a>: cords and plugs may be warm but never painfully hot or discolored from heat, hot plugs and sockets come from deteriorated connections, a cord hot along its length is usually overloaded, and a hot outlet should not be used.</li>
-    <li><a href="https://www.cummins.com/en-na/generators/rv-generators/power-basics" target="_blank" rel="noopener">Cummins, RV generator power basics</a>: the volts times amps formula, the 30-amp cord at 3,600 watts and 50-amp cord at 12,000 watts, and the appliance wattage ranges used in the checklist.</li>
+    <li><a href="https://www.cummins.com/en-na/generators/rv-generators/power-basics" target="_blank" rel="noopener">Cummins, RV generator power basics</a>: the volts times amps formula, the 30-amp cord at 3,600 watts and 50-amp cord at 12,000 watts, and the appliance wattage ranges used in the appliance list.</li>
     <li><a href="https://rvelectricity.com/30-amp-vs-50-amp-power/" target="_blank" rel="noopener">Mike Sokol, RVelectricity, 30-amp vs 50-amp power</a>: the two-leg explanation of why 50-amp service is 12,000 watts, the 20 and 30-amp outlet figures, and the dogbone adapter warning.</li>
-    <li><a href="https://askthervengineer.com/whats-my-rv-appliance-amp-draw/" target="_blank" rel="noopener">Ask The RV Engineer, RV appliance amp draw</a>: the specific air conditioner, water heater, and converter figures in the checklist, including the starting-watts notes.</li>
+    <li><a href="https://askthervengineer.com/whats-my-rv-appliance-amp-draw/" target="_blank" rel="noopener">Ask The RV Engineer, RV appliance amp draw</a>: the specific air conditioner, water heater, and converter figures in the appliance list, including the starting-watts notes.</li>
     <li><a href="https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70" target="_blank" rel="noopener">NFPA 70, National Electrical Code</a>: a continuous load, one that runs three hours or more, is kept to 80 percent of the breaker rating (sections 210.19 and 210.20), the long-run line in the verdict.</li>
    </ul>
   </div>
@@ -124,6 +134,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=74c8035c"></script>
 <script src="assets/js/site.js?v=3706dd24"></script>
-<script src="assets/js/powerload.js?v=cb904cde"></script>
+<script src="assets/js/powerload.js?v=8797992a"></script>
 </body>
 </html>

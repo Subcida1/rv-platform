@@ -46,115 +46,155 @@
     ['Induction cooktop, one burner', 1500, 0, 'Ask The RV Engineer: 1,200-1,800 W']
   ];
 
+  var ICONS = {
+    ac: '<rect x="6" y="14" width="48" height="16" rx="5"/><path d="M14 22h32M18 38c0 4-4 4-4 8M30 38c0 4-4 4-4 8M42 38c0 4-4 4-4 8"/>',
+    mw: '<rect x="5" y="14" width="50" height="32" rx="4"/><rect x="11" y="20" width="28" height="20"/><path d="M47 22v.1M47 30v.1M47 38v.1"/>',
+    cof: '<path d="M14 10h32v8H14zM18 26h20v14a6 6 0 0 1-6 6h-8a6 6 0 0 1-6-6zM38 30h5v8h-5M42 18v4"/>',
+    wh: '<rect x="16" y="6" width="28" height="46" rx="8"/><path d="M30 20c-8 10-6 16 0 16s8-6 0-16z"/>',
+    heat: '<rect x="8" y="16" width="44" height="28" rx="4"/><path d="M18 24v12M26 24v12M34 24v12M42 24v12M14 50h6M40 50h6"/>',
+    hair: '<path d="M8 14h30a10 10 0 0 1 0 20H26l3 16h-9l-4-16L8 32zM52 18v12"/>',
+    chg: '<rect x="8" y="18" width="44" height="28" rx="4"/><path d="M16 18v-5M44 18v-5M32 23l-6 9h8l-6 9"/>',
+    fr: '<rect x="15" y="5" width="30" height="48" rx="4"/><path d="M15 22h30M21 12v5M21 28v9"/>',
+    tv: '<rect x="6" y="12" width="48" height="30" rx="3"/><path d="M22 50h16M30 42v8"/>',
+    to: '<rect x="8" y="20" width="44" height="26" rx="7"/><path d="M18 20v-7h24v7M52 28h4"/>',
+    hob: '<rect x="6" y="18" width="48" height="26" rx="4"/><circle cx="30" cy="31" r="9"/><circle cx="30" cy="31" r="4"/>'
+  };
+  // Same order as APPLIANCES: [icon, short name for the gauge]
+  var LOOKS = [['ac', 'AC'], ['ac', 'AC'], ['mw', 'Microwave'], ['cof', 'Coffee'], ['wh', 'Water'], ['heat', 'Heater'],
+    ['hair', 'Dryer'], ['chg', 'Charger'], ['fr', 'Fridge'], ['tv', 'TV'], ['to', 'Toaster'], ['hob', 'Cooktop']];
+  var LEG = 6000;
+
   function $(id) { return document.getElementById(id); }
-  function num(id) {
-    var el = $(id);
-    if (!el) return null;
-    var v = parseFloat(String(el.value).replace(/[^0-9.\-]/g, ''));
-    return isNaN(v) ? null : v;
-  }
   function esc(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
+  function w(n) { return n.toLocaleString('en-US'); }
 
-  function buildApplianceList() {
-    var host = $('e-appliances');
-    if (!host) return;
-    var html = '';
-    for (var i = 0; i < APPLIANCES.length; i++) {
-      var a = APPLIANCES[i];
-      html += '<label class="waste-box"><input type="checkbox" data-idx="' + i + '"> <span>' + esc(a[0]) +
-        ' <small>' + a[1] + ' W' + (a[2] ? ', starts near ' + a[2] : '') + '</small></span></label>';
-    }
-    host.innerHTML = html;
-    var boxes = host.querySelectorAll('input[type="checkbox"]');
-    for (var j = 0; j < boxes.length; j++) boxes[j].addEventListener('change', update);
+  function sumChecked(indices) {
+    var run = 0, start = 0;
+    indices.forEach(function (i) {
+      run += APPLIANCES[i][1];
+      start += Math.max(APPLIANCES[i][2], APPLIANCES[i][1]);
+    });
+    return { run: run, start: start };
   }
 
-  function update() {
-    var host = $('e-result');
-    if (!host) return;
-    var service = num('e-service') || 30;
-    var budget = SERVICES[service] || 3600;
-
-    var rows = '';
-
-    // Shore power budget
-    rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Your service</b>' +
-      '<span>' + service + '-amp service supplies ' + budget.toLocaleString('en-US') + ' watts total' +
-      (service == 50 ? ', two 50-amp legs at 6,000 watts each' : '') + '</span></div>' +
-      '<div class="v-val">' + budget.toLocaleString('en-US') + ' W</div></div>';
-
-    // Checked appliances
-    var host2 = $('e-appliances');
-    var boxes = host2 ? host2.querySelectorAll('input[type="checkbox"]') : [];
-    var runSum = 0, startSum = 0, checked = 0;
-    var detail = '';
-    for (var i = 0; i < boxes.length; i++) {
-      if (!boxes[i].checked) continue;
-      checked++;
-      var a = APPLIANCES[parseInt(boxes[i].getAttribute('data-idx'), 10)];
-      runSum += a[1];
-      startSum += Math.max(a[2], a[1]);
-      detail += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>' + esc(a[0]) + '</b>' +
-        '<span>' + esc(a[3]) + '</span></div><div class="v-val">' + a[1].toLocaleString('en-US') + ' W</div></div>';
+  /* Dec 18, 2026, two safety gaps from the tools check. (1) A 50-amp cord is two legs of
+     6,000 W, and the page cannot see which leg each appliance is wired to, so anything over
+     one leg only fits if the loads are split. (2) The page prose already says to keep a load
+     that runs for hours under about 80 percent of the hookup; the verdict says it too. */
+  function verdict(service, indices) {
+    var budget = SERVICES[service] || 3600, s = sumChecked(indices);
+    var run = s.run, headroom = budget - run, longRun = Math.round(budget * 0.8);
+    var v = { budget: budget, run: run, start: s.start };
+    if (!indices.length) {
+      v.level = 'idle'; v.head = 'Nothing is on'; v.text = 'Tap what you want to run.';
+    } else if (headroom < 0) {
+      v.level = 'bad'; v.head = 'Too much. The breaker will trip.';
+      v.text = 'These draw ' + w(run) + ' W running and your hookup supplies ' + w(budget) + ' W. Turn something off.';
+    } else if (service == 50 && run > LEG) {
+      v.level = 'warn'; v.head = 'Only if they are split';
+      v.text = 'The total fits 12,000 W, but it is more than one 6,000 W leg carries, so it only works if ' +
+        'these loads are split across both legs. Each air conditioner and big appliance is wired to one leg: ' +
+        'if two big ones share a leg, that leg\'s breaker trips. The labels on your breaker panel show which is which.';
+    } else if (service == 50 && (s.start > LEG || run > LEG * 0.8)) {
+      // shortcut: the page cannot know the wiring, so it warns on the worst case (all on one leg).
+      v.level = 'warn'; v.head = 'Depends which half';
+      v.text = 'A 50-amp hookup is two halves of 6,000 W each. If these all sit on one half, ' +
+        (s.start > LEG ? 'starting them at once asks for ' + w(s.start) + ' W and can trip its breaker. Start them one at a time.' +
+            (run > LEG * 0.8 ? ' Running, they are also over 80 percent of it, too much for hours at a time.' : '')
+          : 'they are over 80 percent of it, too much for hours at a time.') +
+        ' The labels on your breaker panel show which half is which.';
+    } else if (budget - s.start < 0) {
+      v.level = 'warn'; v.head = 'Careful at start-up';
+      v.text = 'Running, these fit with ' + w(headroom) + ' W to spare, but if they all start at once the surge asks for ' +
+        w(s.start) + ' W and the breaker can trip. Start them one at a time.' +
+        (run > longRun ? ' Running, they are also over 80 percent of the hookup: for hours at a time, keep under about ' + w(longRun) + ' W.' : '');
+    } else if (run > longRun) {
+      v.level = 'warn'; v.head = 'Close to the limit';
+      v.text = 'These fit, with ' + w(headroom) + ' W to spare, but that is over 80 percent of the hookup. Fine for a ' +
+        'short run. For loads that run for hours, such as an air conditioner and the water heater, keep the total under ' +
+        'about ' + w(longRun) + ' W, or the plug, cord and pedestal run hot.';
+    } else {
+      v.level = 'ok'; v.head = 'You are good';
+      v.text = w(headroom) + ' W to spare, even if everything starts at once' +
+        (service == 50 ? ', and even on one leg.' : '.');
     }
-
-    if (checked > 0) {
-      var headroom = budget - runSum;
-      var surgeHeadroom = budget - startSum;
-      /* Dec 18, 2026, two safety gaps from the tools check. (1) A 50-amp cord is two legs of
-         6,000 W, and the page cannot see which leg each appliance is wired to, so anything over
-         one leg only fits if the loads are split. (2) The page prose already says to keep a load
-         that runs for hours under about 80 percent of the hookup; the verdict now says it too. */
-      var LEG = 6000;
-      var longRun = Math.round(budget * 0.8);
-      var verdict, verdictText;
-      if (headroom < 0) {
-        verdict = 'bad';
-        verdictText = 'These together draw ' + runSum.toLocaleString('en-US') + ' W running, over the ' +
-          budget.toLocaleString('en-US') + ' W your service supplies. The breaker trips. Turn something off.';
-      } else if (service == 50 && runSum > LEG) {
-        verdict = 'warn';
-        verdictText = 'The total fits 12,000 W, but it is more than one 6,000 W leg carries, so it only works if ' +
-          'these loads are split across both legs. Each air conditioner and big appliance is wired to one leg: ' +
-          'if two big ones share a leg, that leg\'s breaker trips. The labels on your breaker panel show which is which.';
-      } else if (surgeHeadroom < 0) {
-        verdict = 'warn';
-        verdictText = 'Running, these fit with ' + headroom.toLocaleString('en-US') + ' W to spare, but if they all start at once the surge asks for ' +
-          startSum.toLocaleString('en-US') + ' W and the breaker can trip. Stagger the starts.';
-      } else if (runSum > longRun) {
-        verdict = 'warn';
-        verdictText = 'These fit, with ' + headroom.toLocaleString('en-US') + ' W to spare, but that is over 80 percent of the ' +
-          'hookup. Fine for a short run. For loads that run for hours, such as an air conditioner and the water heater, keep ' +
-          'the total under about ' + longRun.toLocaleString('en-US') + ' W, or the plug, cord and pedestal run hot.';
-      } else {
-        verdict = 'ok';
-        verdictText = 'These fit inside your service with ' + headroom.toLocaleString('en-US') +
-          ' W to spare, even if everything starts at once' + (service == 50 && startSum <= LEG ? ', and even on one leg.' : '.');
-      }
-      rows += '<div class="v-row ' + verdict + '"><div class="v-dot"></div><div class="v-txt"><b>Running all ' + checked + ' at once</b>' +
-        '<span>' + esc(verdictText) + '</span></div>' +
-        '<div class="v-val">' + runSum.toLocaleString('en-US') + ' W</div></div>';
-      rows += detail;
-    }
-
-    if (checked === 0) {
-      host.innerHTML = '<div class="w-idle">Choose your hookup, then tick the appliances you run at the same time.<br>' +
-        '<span>Everything updates as you tick. No button.</span></div>';
-      return;
-    }
-
-    rows += '<div class="w-disclaimer">Estimates from published typical figures. The label on your own appliance wins, and the pedestal breaker is the source of truth.</div>';
-    host.innerHTML = rows;
-    if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'shore-power-load', page: location.pathname });
+    return v;
   }
 
-  var svc = $('e-service');
-  if (svc) svc.addEventListener('change', update);
-  buildApplianceList();
-  update();
+  var state = { service: 30, on: [0, 8] };
+
+  function draw() {
+    var v = verdict(state.service, state.on), scale = Math.max(v.budget, v.run);
+    var plugs = document.querySelectorAll('[data-plug]');
+    for (var p = 0; p < plugs.length; p++) {
+      plugs[p].setAttribute('aria-pressed', String(+plugs[p].getAttribute('data-plug') === state.service));
+    }
+    var answer = $('e-answer');
+    if (!answer) return;
+    answer.innerHTML = '<div class="sz-num"><p>You are using</p><b>' + w(v.run) + '</b> <span>of ' + w(v.budget) + ' W</span></div>';
+
+    var segs = state.on.map(function (i) {
+      var pct = APPLIANCES[i][1] / scale * 100;
+      return '<i style="width:' + pct.toFixed(2) + '%">' + (pct > 17 ? LOOKS[i][1] : '') + '</i>';
+    }).join('');
+    // Over the limit the bar rescales, so the limit is drawn inside it. On 50 amp the 80 percent
+    // rule applies to each half, which one combined bar cannot show, so no dashed line there.
+    var over = v.level === 'bad', two = state.service == 50;
+    var mark = over ? '<u class="sp-limit" style="left:' + (v.budget / scale * 100).toFixed(2) + '%"></u>' : two ? '' : '<u></u>';
+    var key = over ? 'Solid line: your limit.' : two ? 'For 3 hours or more, keep each half under 4,800 W.' :
+      'Dashed line: stay left of it for anything running 3 hours or more.';
+    $('e-gauge').innerHTML = '<div class="sp-gauge ' + v.level + '" role="img" aria-label="' + w(v.run) + ' of ' + w(v.budget) +
+      ' watts in use">' + segs + mark + '</div>' +
+      '<p class="sp-ends"><span>0 W</span><span>' + (over ? w(v.run - v.budget) + ' W over the ' + w(v.budget) + ' W limit' : w(v.budget) + ' W limit') + '</span></p>' +
+      '<p class="note-sm">' + key + '</p>';
+
+    $('e-say').innerHTML = '<p class="sp-say ' + v.level + '"><b>' + esc(v.head) + '</b>' + esc(v.text) + '</p>';
+
+    $('e-appliances').innerHTML = APPLIANCES.map(function (a, i) {
+      return '<button type="button" class="sp-app" data-app="' + i + '" id="e-a' + i + '" aria-pressed="' + (state.on.indexOf(i) > -1) + '">' +
+        '<svg viewBox="0 0 60 56" aria-hidden="true">' + ICONS[LOOKS[i][0]] + '</svg><b>' + esc(a[0]) + '</b><small>' + w(a[1]) + ' W' +
+        (a[2] ? ', starts near ' + w(a[2]) : '') + '</small></button>';
+    }).join('');
+
+    $('e-result').innerHTML = (state.on.length ? '<ul class="sp-list">' + state.on.map(function (i) {
+      return '<li><b>' + esc(APPLIANCES[i][0]) + '</b><span>' + w(APPLIANCES[i][1]) + ' W</span><small>' + esc(APPLIANCES[i][3]) + '</small></li>';
+    }).join('') + '</ul>' : '<p class="note-sm">Nothing is on yet.</p>') +
+      '<p class="note-sm">Typical published figures. The label on your own appliance wins, and the pedestal breaker is the source of truth.</p>';
+
+    var bar = $('e-bar');
+    bar.className = 'sz-bar ' + v.level;
+    bar.innerHTML = '<span>' + esc(v.head) + '</span><b>' + w(v.run) + ' of ' + w(v.budget) + ' W</b>';
+  }
+
+  function set(service, on) { state.service = service; state.on = on; draw(); }
+
+  var tool = $('sp');
+  if (tool) tool.addEventListener('click', function (e) {
+    var el = e.target.closest('button');
+    if (!el) return;
+    if (el.id === 'e-bar') { $('e-top').scrollIntoView({ block: 'start' }); $('e-top').focus({ preventScroll: true }); return; }
+    var plug = el.getAttribute('data-plug'), app = el.getAttribute('data-app');
+    if (plug !== null) state.service = +plug;
+    else if (app !== null) {
+      var i = +app, at = state.on.indexOf(i);
+      if (at > -1) state.on.splice(at, 1); else state.on.push(i);
+    } else return;
+    draw();
+    if (app !== null && $('e-a' + app)) $('e-a' + app).focus({ preventScroll: true });
+    if (state.on.length && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'shore-power-load', page: location.pathname });
+  });
+  draw();
+
+  if (window.IntersectionObserver && tool) {
+    var seen = {}, eye = new window.IntersectionObserver(function (es) {
+      es.forEach(function (x) { seen[x.target.id] = x.isIntersecting; });
+      $('e-bar').hidden = seen['e-top'] || !seen.sp;
+    });
+    eye.observe(tool); eye.observe($('e-top'));
+  }
 
   // test hooks
   window.RVShoreLoad = {
@@ -162,14 +202,9 @@
     APPLIANCES: APPLIANCES,
     AC_START_MULTIPLE: AC_START_MULTIPLE,
     budgetFor: function (service) { return SERVICES[service] || 0; },
-    LEG_WATTS: 6000,
-    sumChecked: function (indices) {
-      var run = 0, start = 0;
-      indices.forEach(function (i) {
-        run += APPLIANCES[i][1];
-        start += Math.max(APPLIANCES[i][2], APPLIANCES[i][1]);
-      });
-      return { run: run, start: start };
-    }
+    LEG_WATTS: LEG,
+    sumChecked: sumChecked,
+    verdict: verdict,
+    set: set
   };
 })();

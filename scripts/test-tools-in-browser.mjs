@@ -47,6 +47,8 @@ const TOOLS = [
   'tpl-results', '65 psi'],                       // Goodyear table: 2,300 lb + 10% = 2,530, first row at or above is 2,540 lb at 65 psi
  ['battery',    'tools/battery-runtime.html', {'#bt-t-lithium':{click:true},'#bt-h-one':{click:true},'#b-ah':'300'},
   'bt-answer', '2.1 days'],                       // 300 Ah x 12.8 V x 80% = 3,072 Wh; the starting list is 576+120+400+240+20+75 = 1,431 Wh a day
+ ['shore-power', 'tools/shore-power-load.html', {'[data-plug="15"]':{click:true},'#e-a2':{click:true}},
+  'e-say', 'Too much'],                           // AC 1,250 + fridge 500 + microwave 1,200 = 2,950 W on a 1,800 W outlet
  ['fuel-cost',  'tools/fuel-cost.html',       {'#f-distance':'300','#f-mpg':'10','#f-price':'4'},
   'fuel-result', '$120'],                         // 300mi / 10mpg x $4
  ['rv-loan',    'tools/rv-loan.html',         {'#l-price':'40000','#l-down':'8000','#l-rate':'7','#l-term':'120'},
