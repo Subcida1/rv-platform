@@ -619,9 +619,9 @@
     "claims": "f82066e98fbddabb"
   },
   "guides/rv-air-conditioner-not-cooling.html": {
-    "hash": "3e117d4f04c45a75",
+    "hash": "2e193fc8ad074c7b",
     "status": "verified",
-    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: PASS",
+    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: FAIL then fixed (rooftop sources replace truck cab manual)",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
@@ -629,17 +629,17 @@
     "claims": "e65464526c5af869"
   },
   "guides/rv-awning-cleaning.html": {
-    "hash": "c10eaa65c244d2b2",
+    "hash": "dba8636496535e63",
     "status": "verified",
-    "verified_by": "Recorded from the PR 56 reviews 2026-12-20: fresh-context subagent fact-check of each draft against its sources, then of the whole commit, then of the fixes; all approved. Not re-read at recording time. No spec, waived",
-    "verified_at": "2026-12-21",
+    "verified_by": "Opus 5.6 second review 2026-12-23 of the safety edits (changed lines only) against maker manuals and CDC, separate from the drafting agent: PASS. No spec, waived as before",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "guides/rv-awning-not-working.html": {
-    "hash": "41c759a1d9596477",
+    "hash": "8b440dfaca23341e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -647,11 +647,11 @@
     "spec": "_specs/rv-awning-not-working.md",
     "spec_waived": false,
     "claims": [],
-    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
-    "invalidated_at": "2026-12-09"
+    "invalidated_by": "Safety-four review 2026-12-23: only the lines changed by d32537f17 were checked, by Opus 5.6 against the opened maker documents: PASS after fixes. The rest of the page still needs a whole-page verification",
+    "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-disconnect.html": {
-    "hash": "e0054d455d585977",
+    "hash": "600f933a1962c576",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -659,8 +659,8 @@
     "spec": null,
     "spec_waived": true,
     "claims": "74f9b7b4567ac58a",
-    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
-    "invalidated_at": "2026-12-09"
+    "invalidated_by": "Safety-four review 2026-12-23: only the lines changed by d32537f17 were checked, by Opus 5.6 against the opened maker documents: PASS after fixes. The rest of the page still needs a whole-page verification",
+    "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-not-charging.html": {
     "hash": "3a7dc1eaa33f3ad7",
@@ -902,7 +902,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-leveling-jacks-not-working.html": {
-    "hash": "28199efb6ce3cb3f",
+    "hash": "2b7e07ecca633d2d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -910,8 +910,8 @@
     "spec": "_specs/rv-leveling-jacks-not-working.md",
     "spec_waived": false,
     "claims": "1880dbae7019e467",
-    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
-    "invalidated_at": "2026-12-09"
+    "invalidated_by": "Safety-four review 2026-12-23: only the lines changed by d32537f17 were checked, by Opus 5.6 against the opened maker documents: PASS after fixes. The rest of the page still needs a whole-page verification",
+    "invalidated_at": "2026-12-23"
   },
   "guides/rv-lights-not-working.html": {
     "hash": "6ded2d78ae2731b6",
@@ -1132,7 +1132,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "1a3b9e29c7a3f1fb",
+    "hash": "72537af2aa982c99",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1140,8 +1140,8 @@
     "spec": "_specs/rv-tire-replacement.md",
     "spec_waived": false,
     "claims": "12f7a8379a3ca6a4",
-    "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
-    "invalidated_at": "2026-12-09"
+    "invalidated_by": "Safety-four review 2026-12-23: only the lines changed by d32537f17 were checked, by Opus 5.6 against the opened maker documents: PASS after fixes. The rest of the page still needs a whole-page verification",
+    "invalidated_at": "2026-12-23"
   },
   "guides/rv-toilet-not-flushing.html": {
     "hash": "1cca7fe1b207e225",
@@ -1228,10 +1228,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-bypass-valve.html": {
-    "hash": "ad51dd9f1f9e1ec1",
+    "hash": "dfc4cf1580674836",
     "status": "verified",
-    "verified_by": "Recorded from the PR 56 reviews 2026-12-20: fresh-context subagent fact-check of each draft against its sources, then of the whole commit, then of the fixes; all approved. Not re-read at recording time. No spec, waived",
-    "verified_at": "2026-12-21",
+    "verified_by": "Opus 5.6 second review 2026-12-23 of the safety edits (changed lines only) against maker manuals, separate from the drafting agent: PASS after the reviewer replaced one unsourced three-valve claim; that replacement wording has had no separate review. No spec, waived as before",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1301,10 +1301,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/trailer-brake-adjustment.html": {
-    "hash": "252dfd1c65e0f6f9",
+    "hash": "0a8b2f15a75ea732",
     "status": "verified",
-    "verified_by": "Recorded from the PR 56 reviews 2026-12-20: fresh-context subagent fact-check of each draft against its sources, then of the whole commit, then of the fixes; all approved. Not re-read at recording time. No spec, waived",
-    "verified_at": "2026-12-21",
+    "verified_by": "Opus 5.6 second review 2026-12-23 of the safety edits (changed lines only) against maker manuals and CDC, separate from the drafting agent: PASS. No spec, waived as before",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1429,7 +1429,7 @@
     "sources": []
   },
   "parts/index.html": {
-    "hash": "c139dc4fb00437fc",
+    "hash": "5c0e018976781151",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1443,10 +1443,10 @@
     "sources": []
   },
   "tools/battery-runtime.html": {
-    "hash": "6f100fd698eafaa1",
+    "hash": "c0a2bb002dc01b1f",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh-context Claude Opus reviewer, 2026-12-23; copy drafted by Sonnet, layout and short labels by a separate Opus builder. Its 1 blocker (wiring safety note) and 9 small items applied as written. After that review, on T's corrections: vent fan row added (30 W, 8 h, all year, as on the live solar tool), default set to one battery, side-by-side caption says still 12 volts. Unverified: Ask The RV Engineer watts (site did not load), Cummins and Dakota pages not opened. No spec, waived as before",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
