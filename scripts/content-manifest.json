@@ -629,10 +629,10 @@
     "claims": "e65464526c5af869"
   },
   "guides/rv-awning-cleaning.html": {
-    "hash": "c10eaa65c244d2b2",
+    "hash": "dba8636496535e63",
     "status": "verified",
-    "verified_by": "Recorded from the PR 56 reviews 2026-12-20: fresh-context subagent fact-check of each draft against its sources, then of the whole commit, then of the fixes; all approved. Not re-read at recording time. No spec, waived",
-    "verified_at": "2026-12-21",
+    "verified_by": "Opus 5.6 second review 2026-12-23 of the safety edits (changed lines only) against maker manuals and CDC, separate from the drafting agent: PASS. No spec, waived as before",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1228,10 +1228,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-bypass-valve.html": {
-    "hash": "ad51dd9f1f9e1ec1",
+    "hash": "dfc4cf1580674836",
     "status": "verified",
-    "verified_by": "Recorded from the PR 56 reviews 2026-12-20: fresh-context subagent fact-check of each draft against its sources, then of the whole commit, then of the fixes; all approved. Not re-read at recording time. No spec, waived",
-    "verified_at": "2026-12-21",
+    "verified_by": "Opus 5.6 second review 2026-12-23 of the safety edits (changed lines only) against maker manuals, separate from the drafting agent: PASS after the reviewer replaced one unsourced three-valve claim; that replacement wording has had no separate review. No spec, waived as before",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1301,10 +1301,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/trailer-brake-adjustment.html": {
-    "hash": "252dfd1c65e0f6f9",
+    "hash": "0a8b2f15a75ea732",
     "status": "verified",
-    "verified_by": "Recorded from the PR 56 reviews 2026-12-20: fresh-context subagent fact-check of each draft against its sources, then of the whole commit, then of the fixes; all approved. Not re-read at recording time. No spec, waived",
-    "verified_at": "2026-12-21",
+    "verified_by": "Opus 5.6 second review 2026-12-23 of the safety edits (changed lines only) against maker manuals and CDC, separate from the drafting agent: PASS. No spec, waived as before",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
