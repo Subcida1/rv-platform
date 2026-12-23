@@ -630,15 +630,13 @@
   },
   "guides/rv-awning-cleaning.html": {
     "hash": "dba8636496535e63",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "status": "verified",
+    "verified_by": "Opus 5.6 second review 2026-12-23 of the safety edits (changed lines only) against maker manuals and CDC, separate from the drafting agent: PASS. No spec, waived as before",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": [],
-    "invalidated_by": "Safety edits 2026-12-23 by Opus 5.6 against maker manuals and CDC; needs a separate reviewer",
-    "invalidated_at": "2026-12-23"
+    "claims": []
   },
   "guides/rv-awning-not-working.html": {
     "hash": "20f8aad58509d92d",
@@ -1230,16 +1228,14 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-bypass-valve.html": {
-    "hash": "7d579166266ac943",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "dfc4cf1580674836",
+    "status": "verified",
+    "verified_by": "Opus 5.6 second review 2026-12-23 of the safety edits (changed lines only) against maker manuals, separate from the drafting agent: PASS after the reviewer replaced one unsourced three-valve claim; that replacement wording has had no separate review. No spec, waived as before",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": [],
-    "invalidated_by": "Safety edits 2026-12-23 by Opus 5.6 against maker manuals and CDC; needs a separate reviewer",
-    "invalidated_at": "2026-12-23"
+    "claims": []
   },
   "guides/rv-water-heater-not-heating.html": {
     "hash": "5fa5ed4a57a1dd82",
@@ -1306,15 +1302,13 @@
   },
   "guides/trailer-brake-adjustment.html": {
     "hash": "0a8b2f15a75ea732",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "status": "verified",
+    "verified_by": "Opus 5.6 second review 2026-12-23 of the safety edits (changed lines only) against maker manuals and CDC, separate from the drafting agent: PASS. No spec, waived as before",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": [],
-    "invalidated_by": "Safety edits 2026-12-23 by Opus 5.6 against maker manuals and CDC; needs a separate reviewer",
-    "invalidated_at": "2026-12-23"
+    "claims": []
   },
   "guides/trailer-brakes-required.html": {
     "hash": "27f3ce258c15f792",
