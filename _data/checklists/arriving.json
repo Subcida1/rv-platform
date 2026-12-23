@@ -8,7 +8,7 @@
  ],
  "warn": [
   "A trailer or camper can roll or drop on you.",
-  "Set the brake or chocks before unhitching, and never get under it on jacks or stabilizers alone."
+  "Set the brake or chocks before you unhitch or level, and never get under it on jacks or stabilizers alone."
  ],
  "after": "Your owner's manual wins where it differs. Packing up later? Use the <a href=\"checklists/leaving\">leaving camp checklist</a>. No hookups? See <a href=\"checklists/boondocking\">boondocking</a>. Freezing? See <a href=\"checklists/cold-living\">cold weather living</a>. Something not working? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
@@ -19,22 +19,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -44,44 +44,56 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ]
    ],
    "note": "Park model owners: this list is for RVs that travel."
   },
   {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
+  },
+  {
    "key": "toilet",
-   "label": "Which toilet?",
+   "label": "Do you have a black tank?",
    "choices": [
     [
      "standard",
-     "Standard (holding tank)"
-    ],
-    [
-     "macerator",
-     "Macerator"
+     "Yes"
     ],
     [
      "cassette",
-     "Cassette"
-    ],
-    [
-     "composting",
-     "Composting"
-    ],
-    [
-     "notoilet",
-     "None"
+     "No (cassette, composting or no toilet)"
     ]
    ]
   }
@@ -89,7 +101,8 @@
  "extras": [
   [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a"
   ],
   [
    "awning",
@@ -97,7 +110,8 @@
   ],
   [
    "autolevel",
-   "Powered leveling jacks"
+   "Powered leveling jacks",
+   "tt fw th b c a"
   ],
   [
    "tankheater",
@@ -109,19 +123,28 @@
   ],
   [
    "towcar",
-   "A towed car"
+   "A car you tow behind",
+   "motorhome tc"
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "fishhouse",
-   "Fish house or drop-down frame"
+   "Fish house or drop-down frame",
+   "tt fw th+towable"
   ],
   [
    "tentends",
-   "Fold-out tent ends"
+   "Fold-out tent ends",
+   "tt"
+  ],
+  [
+   "canvas",
+   "Pop-up roof",
+   "tc b"
   ]
  ],
  "gear": [
@@ -156,8 +179,7 @@
    "item": "Sewer hose and support",
    "note": "The support keeps a downhill run.",
    "when": [
-    "standard",
-    "macerator"
+    "standard"
    ]
   }
  ],
@@ -209,7 +231,7 @@
      "id": "side",
      "text": "Level side to side with blocks before unhitching",
      "when": [
-      "towable"
+      "towable+!fishhouse"
      ],
      "link": [
       "guides/rv-fridge-leveling",
@@ -234,19 +256,16 @@
     },
     {
      "id": "bumper",
-     "text": "Bumper pull: with the coupler still latched, raise the tongue jack to take the load off any weight distribution bars, then remove them. Lower the jack to free the coupler, unlatch it, and raise it clear of the ball. Unhook the chains, breakaway cable and plug before you drive away",
+     "text": "With the coupler still latched, raise the tongue jack to take the load off any weight distribution bars, then remove them. Lower the jack to free the coupler, unlatch it, and raise it clear of the ball. Unhook the chains, breakaway cable and plug before you drive away",
      "when": [
-      "tt",
-      "popup",
-      "th"
+      "bumper"
      ]
     },
     {
      "id": "fwunhitch",
-     "text": "Fifth wheel: put the truck in park with the brake on. Lower the landing gear onto pads and take the weight, lower the tailgate, unplug the power and breakaway cables, and open the hitch handle. Make sure nobody is between or in front, then drive out slowly",
+     "text": "Put the truck in park with the brake on. Lower the landing gear onto pads and take the weight, lower the tailgate, unplug the power and breakaway cables, and open the hitch handle. Make sure nobody is between or in front, then drive out slowly",
      "when": [
-      "fw",
-      "th"
+      "fifth"
      ]
     },
     {
@@ -262,25 +281,31 @@
     },
     {
      "id": "fish",
-     "text": "Fish house: once the truck is clear, check the cables and clamps. Take up the cable slack until the winches hold the weight, then pull the safety pins. Let the hitch winch down first, then the side winches. Hydraulic: take the weight off the hitch pin, pull it, then lower. Keep hands and feet clear, and follow your manual on wheel chocks. Skip the jack steps below",
+     "text": "Fish house: once the truck is clear, check the cables and clamps. Take up the cable slack until the winches hold the weight, then pull the safety pins. Let the hitch winch down first, then the side winches. Hydraulic: take the weight off the hitch pin, pull it, then lower. Keep hands and feet clear, and follow your manual on wheel chocks.",
      "when": [
       "fishhouse"
      ]
     },
     {
      "id": "frontback",
-     "text": "Level front to back first, by hand or with powered jacks. Then lower the stabilizers onto pads. Stabilizers steady it; they do not lift it",
+     "text": "Level front to back first. Then lower the stabilizers onto pads. Stabilizers steady it; they do not lift it",
      "when": [
-      "towable"
+      "towable+!autolevel+!fishhouse"
      ],
      "aff": "jack pads"
+    },
+    {
+     "id": "stabdown",
+     "text": "Lower any stabilizers onto pads. They steady it; they do not lift it",
+     "when": [
+      "towable+autolevel+!fishhouse"
+     ]
     },
     {
      "id": "levelm",
      "text": "Check it is level; use blocks if you need them",
      "when": [
-      "motorhome",
-      "b",
+      "motorhome+!autolevel",
       "tc"
      ]
     },
@@ -303,6 +328,14 @@
      "text": "Pull out the bunks, set their supports, latch the door and secure the canvas. Hard-sided folding: raise and latch the walls",
      "when": [
       "popup"
+     ]
+    },
+    {
+     "id": "poproof",
+     "text": "Raise the pop-up roof once the RV is level, the way its manual says",
+     "when": [
+      "canvas+tc",
+      "canvas+b"
      ]
     },
     {
@@ -343,8 +376,7 @@
      "id": "sewer",
      "text": "Connect the sewer hose with a steady downhill run. Keep the black valve closed until the tank is nearly full",
      "when": [
-      "standard",
-      "macerator"
+      "standard"
      ],
      "link": [
       "guides/rv-black-tank",
@@ -377,8 +409,15 @@
    "name": "Inside and out",
    "steps": [
     {
+     "id": "seats",
+     "text": "Move the front seats forward before you run the slides out",
+     "when": [
+      "slides+motorhome"
+     ]
+    },
+    {
      "id": "slides",
-     "text": "Close the windows in the slide room and any outside doors it could hit. Motorhome: move the front seats forward. Remove slide locks, check inside and out for room, then run the slides out",
+     "text": "Close the windows in the slide room and any outside doors it could hit. Remove slide locks, check inside and out for room, then run the slides out",
      "when": [
       "slides"
      ],
@@ -448,7 +487,7 @@
     },
     {
      "id": "ramp",
-     "text": "Toy hauler patio: with the trailer level and stabilizers down, attach and clip both ramp cables, set any support legs, and latch the side step and railings before anyone goes on it. Stay under the patio weight limit in your manual",
+     "text": "Toy hauler patio: with the RV level and any stabilizers down, attach and clip both ramp cables, set any support legs, and latch the side step and railings before anyone goes on it. Stay under the patio weight limit in your manual",
      "when": [
       "th"
      ]

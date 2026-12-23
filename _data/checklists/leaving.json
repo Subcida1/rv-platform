@@ -19,22 +19,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -44,20 +44,44 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ]
    ],
    "note": "Park model owners: this list is for RVs that travel."
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
   },
   {
    "key": "toilet",
@@ -65,15 +89,13 @@
    "choices": [
     [
      "standard",
-     "Standard (holding tank)"
-    ],
-    [
-     "macerator",
-     "Macerator"
+     "Standard or macerator"
     ],
     [
      "cassette",
-     "Cassette"
+     "Cassette or portable",
+     "",
+     "tt popup tc b c"
     ],
     [
      "composting",
@@ -81,7 +103,9 @@
     ],
     [
      "notoilet",
-     "None"
+     "None",
+     "",
+     "tt popup tc b"
     ]
    ]
   },
@@ -103,7 +127,8 @@
  "extras": [
   [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a"
   ],
   [
    "awning",
@@ -111,7 +136,8 @@
   ],
   [
    "autolevel",
-   "Powered leveling jacks or stabilizers"
+   "Powered leveling jacks",
+   "motorhome"
   ],
   [
    "tankheater",
@@ -119,7 +145,8 @@
   ],
   [
    "inverter",
-   "Inverter"
+   "Inverter",
+   "!pm"
   ],
   [
    "propane",
@@ -127,35 +154,53 @@
   ],
   [
    "towcar",
-   "A towed car"
+   "A car you tow behind",
+   "motorhome tc"
   ],
   [
    "airbrake",
-   "Air brakes"
+   "Air brakes",
+   "bigmotor"
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "dropbed",
-   "Drop-down or lift bed"
+   "Drop-down or lift bed",
+   "tt fw th tc b c a"
   ],
   [
    "resfridge",
-   "Residential fridge"
+   "Residential fridge",
+   "tt fw th c a"
   ],
   [
    "laundry",
-   "Washer, dryer or dishwasher"
+   "Washer, dryer or dishwasher",
+   "tt fw th c a"
   ],
   [
    "fishhouse",
-   "Fish house or drop-down frame"
+   "Fish house or drop-down frame",
+   "tt fw th+towable"
   ],
   [
    "tentends",
-   "Fold-out tent ends"
+   "Fold-out tent ends",
+   "tt"
+  ],
+  [
+   "canvas",
+   "Pop-up roof",
+   "tc b"
+  ],
+  [
+   "unloaded",
+   "I took the camper off the truck",
+   "tc"
   ]
  ],
  "gear": [
@@ -227,7 +272,15 @@
      "id": "genoff",
      "text": "Shut the generator off, unless its manual allows running it on the road",
      "when": [
-      "generator"
+      "generator+motorhome",
+      "generator+tc"
+     ]
+    },
+    {
+     "id": "genofft",
+     "text": "Shut the generator off",
+     "when": [
+      "generator+towable"
      ]
     },
     {
@@ -238,8 +291,7 @@
      "id": "bowl",
      "text": "Flush, then leave the bowl empty or with a little water, whichever your manual says for travel",
      "when": [
-      "standard",
-      "macerator"
+      "standard"
      ],
      "link": [
       "guides/rv-sewer-smell",
@@ -263,9 +315,9 @@
     },
     {
      "id": "inverter",
-     "text": "Set the inverter the way its manual says. Turn it off if nothing will be charging the battery, unless it runs a residential fridge",
+     "text": "Set the inverter the way its manual says. Turn it off if nothing will be charging the battery",
      "when": [
-      "inverter"
+      "inverter+!resfridge"
      ],
      "link": [
       "guides/rv-battery-not-charging",
@@ -281,8 +333,15 @@
      "aff": "fridge door latch"
     },
     {
+     "id": "seats",
+     "text": "Move the front seats forward before you run the slides in",
+     "when": [
+      "slides+motorhome"
+     ]
+    },
+    {
      "id": "slidesin",
-     "text": "Clear the floor and slide roofs, and close the windows in the slide room. After rain, let water run off the slide roof as your manual says. Motorhome: move the front seats forward. Run the slides in and check they are fully in",
+     "text": "Clear the floor and slide roofs, and close the windows in the slide room. After rain, let water run off the slide roof as your manual says. Run the slides in and check they are fully in",
      "when": [
       "slides"
      ],
@@ -307,8 +366,7 @@
      "id": "dump",
      "text": "Dump black first, then gray; close both valves",
      "when": [
-      "standard",
-      "macerator"
+      "standard"
      ],
      "link": [
       "guides/rv-black-tank",
@@ -320,8 +378,7 @@
      "id": "sewstow",
      "text": "Rinse and stow the sewer hose, away from the drinking water hose",
      "when": [
-      "standard",
-      "macerator"
+      "standard"
      ]
     },
     {
@@ -357,13 +414,20 @@
     },
     {
      "id": "awning",
-     "text": "Retract and lock awnings and check slide toppers",
+     "text": "Retract and lock awnings",
      "when": [
       "awning"
      ],
      "link": [
       "guides/rv-awning-not-working",
       "Awning help"
+     ]
+    },
+    {
+     "id": "toppers",
+     "text": "Check the slide toppers",
+     "when": [
+      "slides+awning"
      ]
     },
     {
@@ -397,15 +461,22 @@
     },
     {
      "id": "poptop",
-     "text": "If your roof pops up, clear any snow, lower it, tuck in the fabric and fasten every latch",
+     "text": "Clear any snow off the pop-up roof, lower it, tuck in the fabric and fasten every latch",
      "when": [
-      "tc",
-      "b"
+      "canvas+tc",
+      "canvas+b"
      ]
     },
     {
      "id": "tcload",
-     "text": "If you unloaded the camper: back under it on firm, level ground, plug it in and lower it squarely onto the bed. Every trip: check the tie-downs and turnbuckles are tight and the jacks are fully up or removed",
+     "text": "Back under the camper on firm, level ground, plug it in and lower it squarely onto the bed",
+     "when": [
+      "tc+unloaded"
+     ]
+    },
+    {
+     "id": "tcties",
+     "text": "Check the tie-downs and turnbuckles are tight and the jacks are fully up or removed",
      "when": [
       "tc"
      ]
@@ -413,13 +484,20 @@
    ]
   },
   {
-   "name": "Hitch up or drive",
+   "name": "Get ready to roll",
    "steps": [
     {
      "id": "stabup",
-     "text": "Chock the wheels and raise the stabilizers. Leave the tongue jack or landing gear down until you are hitched",
+     "text": "Chock the wheels and raise the stabilizers. Leave the tongue jack down until you are hitched",
      "when": [
-      "towable"
+      "bumper+!fishhouse"
+     ]
+    },
+    {
+     "id": "stabupfw",
+     "text": "Chock the wheels and raise the stabilizers. Leave the landing gear down until you are hitched",
+     "when": [
+      "fifth+!fishhouse"
      ]
     },
     {
@@ -431,11 +509,9 @@
     },
     {
      "id": "bumper",
-     "text": "Bumper pull: with the trailer chocked, lower the coupler onto the ball, latch and pin it, then lift slightly with the jack to check it holds. Connect the breakaway cable, crossed safety chains and plug, fit any weight distribution bars, then raise the jack fully",
+     "text": "With the trailer chocked, lower the coupler onto the ball, latch and pin it, then lift slightly with the jack to check it holds. Connect the breakaway cable, crossed safety chains and plug, fit any weight distribution bars, then raise the jack fully",
      "when": [
-      "tt",
-      "popup",
-      "th"
+      "bumper"
      ],
      "link": [
       "guides/rv-level-towing-setup",
@@ -444,10 +520,9 @@
     },
     {
      "id": "fw",
-     "text": "Fifth wheel: with the trailer chocked, set the pin box slightly below the hitch plate and back in until the jaws close. Put the truck in park with the brake on, check there is no gap, latch the handle, and connect the power and breakaway cables. With the landing gear still down and nobody between truck and trailer, apply the trailer brakes and pull forward gently. If it holds, raise the gear and close the tailgate",
+     "text": "With the trailer chocked, set the pin box slightly below the hitch plate and back in until the jaws close. Put the truck in park with the brake on, check there is no gap, latch the handle, and connect the power and breakaway cables. With the landing gear still down and nobody between truck and trailer, apply the trailer brakes and pull forward gently. If it holds, raise the gear and close the tailgate",
      "when": [
-      "fw",
-      "th"
+      "fifth"
      ],
      "link": [
       "guides/rv-pin-weight-and-payload",
@@ -458,9 +533,16 @@
      "id": "toys",
      "text": "Toy hauler: load only when hitched and chocked, with the rear stabilizers lowered again. Stow the patio rails and raise and pin the bed first. Strap toys and fuel cans to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open",
      "when": [
-      "th"
+      "th+towable"
      ],
      "aff": "ratchet straps"
+    },
+    {
+     "id": "toysm",
+     "text": "Load only when chocked, with any rear stabilizers lowered again. Stow the patio rails and raise and pin the bed first. Strap toys and fuel cans to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open",
+     "when": [
+      "th+motorhome"
+     ]
     },
     {
      "id": "rampup",
@@ -471,9 +553,8 @@
     },
     {
      "id": "jacks",
-     "text": "Once hitched, raise all jacks, landing gear and stabilizers fully, and look to be sure. Motorhome: slides in first, then jacks up",
+     "text": "Once hitched, raise all jacks and stabilizers fully, and look to be sure",
      "when": [
-      "autolevel",
       "towable"
      ],
      "link": [
@@ -482,11 +563,17 @@
      ]
     },
     {
+     "id": "jacksm",
+     "text": "With the slides in, raise all jacks fully, and look to be sure",
+     "when": [
+      "autolevel+motorhome"
+     ]
+    },
+    {
      "id": "droplegs",
      "text": "Fifth wheel legs with drop pins: once hitched and raised, pull the pins, slide the inner legs up and check each pin latches",
      "when": [
-      "fw",
-      "th"
+      "fifth"
      ]
     },
     {
@@ -559,9 +646,16 @@
     },
     {
      "id": "lights",
-     "text": "Test lights and turn signals, and trailer brakes if you tow",
+     "text": "Test lights and turn signals",
      "when": [
       "road"
+     ]
+    },
+    {
+     "id": "tbrakes",
+     "text": "Test the trailer brakes",
+     "when": [
+      "towable"
      ]
     },
     {
@@ -578,7 +672,38 @@
     },
     {
      "id": "recheck",
-     "text": "Stop after a few miles and recheck the hitch, latches, tires and straps"
+     "text": "Stop after a few miles and recheck the hitch, latches, tires and straps",
+     "when": [
+      "towable"
+     ]
+    },
+    {
+     "id": "recheckm",
+     "text": "Stop after a few miles and recheck the latches and tires",
+     "when": [
+      "motorhome"
+     ]
+    },
+    {
+     "id": "rechecktoys",
+     "text": "At that stop, recheck the straps on your toys",
+     "when": [
+      "th+motorhome"
+     ]
+    },
+    {
+     "id": "rechecktc",
+     "text": "Stop after a few miles and recheck the tie-downs, latches and tires",
+     "when": [
+      "tc"
+     ]
+    },
+    {
+     "id": "recheckcar",
+     "text": "At that stop, recheck the towed car's hookup",
+     "when": [
+      "towcar"
+     ]
     }
    ]
   },

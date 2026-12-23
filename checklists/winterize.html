@@ -61,46 +61,53 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>Use only non-toxic RV antifreeze (propylene glycol).</b> Automotive antifreeze is poison.</div>
 <fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="tt" data-tags="towable road" checked> Travel trailer, hybrid or teardrop</label>
-<label><input type="radio" name="type" value="fw" data-tags="towable road"> Fifth wheel</label>
-<label><input type="radio" name="type" value="th" data-tags="towable road"> Toy hauler</label>
-<label><input type="radio" name="type" value="popup" data-tags="popup towable road"> Pop-up, A-frame or folding</label>
+<label><input type="radio" name="type" value="tt" data-tags="bumper towable wheels road" checked> Travel trailer, hybrid or teardrop</label>
+<label><input type="radio" name="type" value="fw" data-tags="fifth towable wheels road"> Fifth wheel</label>
+<label><input type="radio" name="type" value="th" data-tags="wheels road"> Toy hauler</label>
+<label><input type="radio" name="type" value="popup" data-tags="popup bumper towable wheels road"> Pop-up, A-frame or folding</label>
 <label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
-<label><input type="radio" name="type" value="b" data-tags="motorhome road"> Camper van (Class B)</label>
-<label><input type="radio" name="type" value="c" data-tags="motorhome road"> Class C, B+ or Super C</label>
-<label><input type="radio" name="type" value="a" data-tags="motorhome road"> Class A</label>
+<label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
+<label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
+<label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
 <label><input type="radio" name="type" value="pm" data-tags="pm"> Park model</label>
+</fieldset>
+<fieldset data-when="th"><legend>What kind of toy hauler?</legend>
+<label><input type="radio" name="hitch" value="bumper" data-tags="towable" checked> Bumper pull</label>
+<label><input type="radio" name="hitch" value="fifth" data-tags="towable"> Fifth wheel</label>
+<label><input type="radio" name="hitch" value="thm" data-tags="motorhome bigmotor"> Motorhome with a garage</label>
 </fieldset>
 <fieldset><legend>How are you protecting the lines?</legend>
 <label><input type="radio" name="method" value="antifreeze" checked> RV antifreeze</label>
 <label><input type="radio" name="method" value="air"> Compressed air</label>
-<p>Your owner's manual wins. If it says to do both, blow out the lines first, then pump antifreeze. Antifreeze is the forgiving choice.</p>
+<p>Your owner's manual wins. If it says to do both, blow out the lines first, then pump antifreeze. Antifreeze is the forgiving choice. Doing both? Work through this list with Compressed air picked, then again with RV antifreeze.</p>
 </fieldset>
 <fieldset><legend>What kind of water heater?</legend>
 <label><input type="radio" name="heater" value="tank" checked> Tank</label>
 <label><input type="radio" name="heater" value="tankless"> Tankless or Truma</label>
-<label><input type="radio" name="heater" value="hydronic"> Hydronic (Alde, Aqua-Hot)</label>
-<label><input type="radio" name="heater" value="noheater"> None</label>
+<label data-when="tt fw tc b c a"><input type="radio" name="heater" value="hydronic"> Hydronic (Alde, Aqua-Hot)</label>
+<label data-when="tt popup tc b"><input type="radio" name="heater" value="noheater"> None</label>
 </fieldset>
 <fieldset><legend>Does your RV have any of these?</legend>
-<label><input type="checkbox" name="has-ice" value="ice"> Ice maker or water dispenser</label>
-<label><input type="checkbox" name="has-washer" value="washer"> Washer</label>
-<label><input type="checkbox" name="has-flush" value="flush"> Black tank flush</label>
+<label data-when="tt fw th c a pm"><input type="checkbox" name="has-ice" value="ice"> Ice maker or water dispenser</label>
+<label data-when="tt fw th c a pm"><input type="checkbox" name="has-washer" value="washer"> Washer</label>
+<label data-when="tt fw th tc b c a"><input type="checkbox" name="has-flush" value="flush"> Black tank flush</label>
 <label><input type="checkbox" name="has-macerator" value="macerator"> Macerator toilet or pump</label>
 <label><input type="checkbox" name="has-cassette" value="cassette"> Cassette toilet</label>
 <label><input type="checkbox" name="has-composting" value="composting"> Composting toilet</label>
-<label><input type="checkbox" name="has-lithium" value="lithium"> Lithium battery</label>
-<label><input type="checkbox" name="has-solar" value="solar"> Solar</label>
-<label><input type="checkbox" name="has-generator" value="generator"> Generator</label>
+<label data-when="!pm"><input type="checkbox" name="has-lithium" value="lithium"> Lithium battery</label>
+<label data-when="!pm"><input type="checkbox" name="has-solar" value="solar"> Solar</label>
+<label data-when="!pm"><input type="checkbox" name="has-generator" value="generator"> Generator</label>
 <label><input type="checkbox" name="has-fixtures" value="fixtures"> Outside kitchen or dishwasher</label>
-<label><input type="checkbox" name="has-canvas" value="canvas"> Pop-up canvas</label>
+<label data-when="tc b tt"><input type="checkbox" name="has-canvas" value="canvas"> Pop-up roof or tent ends</label>
+<label><input type="checkbox" name="has-propane" value="propane" checked> Propane</label>
+<label><input type="checkbox" name="has-ac" value="ac"> Air conditioner</label>
 </fieldset>
 <p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
 <section><h2>Get ready</h2>
 <div data-step><label><input type="checkbox" data-id="manual"> <span>Read the winterizing page in your owner's manual</span></label><a href="manuals/brands">Find your manual</a></div>
-<div data-step><label><input type="checkbox" data-id="level"> <span>Park level so water can drain</span></label></div>
-<div data-step><label><input type="checkbox" data-id="off"> <span>Turn off the water pump, city water and the water heater (gas and electric)</span></label></div>
-<div data-step data-when="pm"><label><input type="checkbox" data-id="pm-off"> <span>Shut off the water supply. Turn off the water heater switch and breaker, then the main breaker. Protect the lines as your manual says</span></label></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="level"> <span>Park level so water can drain</span></label></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="off"> <span>Turn off the water pump, city water and the water heater (gas and electric)</span></label></div>
+<div data-step data-when="pm"><label><input type="checkbox" data-id="pm-off"> <span>Shut off the water supply. Turn off the water heater (gas and electric) and its breaker, then the main breaker. Protect the lines as your manual says</span></label></div>
 </section>
 <section><h2>Empty the water</h2>
 <div data-step data-when="road"><label><input type="checkbox" data-id="waste"> <span>Dump the black tank, then the gray tank (if fitted)</span></label><a href="guides/rv-black-tank-routine">Tank routine</a></div>
@@ -115,10 +122,13 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <section><h2>Water heater</h2>
 <div data-step data-when="tank"><label><input type="checkbox" data-id="cool"> <span>Let the heater cool, then open the pressure relief valve</span></label></div>
 <div data-step data-when="tank"><label><input type="checkbox" data-id="plug"> <span>Pull the drain plug or anode rod and let the tank empty</span></label><a href="tools/rv-anode-rod">Which anode rod</a></div>
-<div data-step data-when="tank"><label><input type="checkbox" data-id="bypass"> <span>Tank heater: set the water heater bypass, for antifreeze or air. Using air with no bypass: refit the drain plug and close the relief valve before adding air. Afterward, disconnect the air, open the relief valve to release pressure, then pull the plug to drain again</span></label><a href="guides/rv-water-heater-bypass-valve">How to set the bypass</a></div>
-<div data-step data-when="tank"><label><input type="checkbox" data-id="no-bypass"> <span>Tank heater, using antifreeze: no bypass on a Suburban heater? Pull the anode rod and fit a plug, or add a bypass kit, so antifreeze stays off the rod</span></label></div>
+<div data-step data-when="tank+antifreeze"><label><input type="checkbox" data-id="bypass"> <span>Set the water heater bypass</span></label><a href="guides/rv-water-heater-bypass-valve">How to set the bypass</a></div>
+<div data-step data-when="tank+air"><label><input type="checkbox" data-id="bypass-air"> <span>Set the water heater bypass. No bypass: refit the drain plug and close the relief valve before adding air. Afterward, disconnect the air, open the relief valve to release pressure, then pull the plug to drain again</span></label></div>
+<div data-step data-when="tank+antifreeze"><label><input type="checkbox" data-id="no-bypass"> <span>Tank heater, using antifreeze: no bypass on a Suburban heater? Pull the anode rod and fit a plug, or add a bypass kit, so antifreeze stays off the rod</span></label></div>
 <div data-step data-when="tank"><label><input type="checkbox" data-id="relief"> <span>Leave the pressure relief valve open until spring. No bypass: close it before you pump antifreeze or add air, release the pressure afterward, then leave it open</span></label></div>
-<div data-step data-when="tankless"><label><input type="checkbox" data-id="tankless"> <span>Drain the tankless heater the way its maker says. Truma: no air, use its drain lever. Pump antifreeze through only with a bypass kit, and never if your RV maker says not to</span></label><a href="manuals/water-and-plumbing">Heater manuals</a></div>
+<div data-step data-when="tankless"><label><input type="checkbox" data-id="tankless"> <span>Drain the tankless heater the way its maker says. Truma: use its drain lever</span></label><a href="manuals/water-and-plumbing">Heater manuals</a></div>
+<div data-step data-when="tankless+antifreeze"><label><input type="checkbox" data-id="tankless-af"> <span>Pump antifreeze through the tankless heater only with a bypass kit, and never if your RV maker says not to</span></label></div>
+<div data-step data-when="tankless+air"><label><input type="checkbox" data-id="tankless-air"> <span>Truma: never put air through it</span></label></div>
 <div data-step data-when="hydronic"><label><input type="checkbox" data-id="hydronic"> <span>Drain or protect the hydronic system's hot water side as its maker says. Leave the heating fluid alone</span></label><a href="parts/#part-hydronic-heating">Hydronic parts</a></div>
 </section>
 <section><h2>Protect the lines</h2>
@@ -126,8 +136,10 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="antifreeze"><label><input type="checkbox" data-id="af-taps"> <span>Run each cold and hot tap until pink and steady, then close it, starting with the farthest</span></label></div>
 <div data-step data-when="antifreeze"><label><input type="checkbox" data-id="af-rest"> <span>Do the shower, outdoor shower and plumbed toilet (not cassette or composting) until pink</span></label><a href="guides/winterize-plumbing">Full walkthrough</a></div>
 <div data-step data-when="antifreeze"><label><input type="checkbox" data-id="af-inlet"> <span>Run antifreeze through the city water inlet, using your manual's method</span></label></div>
-<div data-step data-when="hydronic"><label><input type="checkbox" data-id="hydro-air"> <span>Do not blow air through a hydronic heating system</span></label></div>
-<div data-step data-when="air"><label><input type="checkbox" data-id="air-plug"> <span>Fit the blow-out plug and regulator. Use your maker's pressure, or 30 psi if you don't know it, and never above 50 psi. Tank heater not bypassed: never above 30 psi. No air through a Truma heater</span></label></div>
+<div data-step data-when="hydronic+air"><label><input type="checkbox" data-id="hydro-air"> <span>Do not blow air through a hydronic heating system</span></label></div>
+<div data-step data-when="air"><label><input type="checkbox" data-id="air-plug"> <span>Fit the blow-out plug and regulator. Use your maker's pressure, or 30 psi if you don't know it, and never above 50 psi</span></label></div>
+<div data-step data-when="air+tank"><label><input type="checkbox" data-id="air-tank"> <span>Water heater not bypassed: never go above 30 psi</span></label></div>
+<div data-step data-when="air+tankless"><label><input type="checkbox" data-id="air-truma"> <span>No air through a Truma heater</span></label></div>
 <div data-step data-when="air"><label><input type="checkbox" data-id="air-taps"> <span>With eye and ear protection, open every tap and low-point drain before adding air. Work one drain or tap at a time until only air comes out, then close it</span></label></div>
 <div data-step data-when="air"><label><input type="checkbox" data-id="air-rest"> <span>Do the shower, outdoor shower and toilet the same way, then disconnect</span></label><a href="guides/winterize-plumbing">Full walkthrough</a></div>
 <div data-step data-when="ice"><label><input type="checkbox" data-id="ice"> <span>Shut off and drain the ice maker and water dispenser lines</span></label><a href="guides/freeze-damage-triage">Freeze damage guide</a></div>
@@ -141,11 +153,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="traps"> <span>Pour about a cup of antifreeze down every drain, including the shower</span></label><a href="parts/#part-p-traps-and-drains">Drain parts</a></div>
 <div data-step data-when="road"><label><input type="checkbox" data-id="tanks"> <span>Add a little antifreeze to the black and gray tanks (if fitted)</span></label></div>
 <div data-step data-when="road"><label><input type="checkbox" data-id="caps"> <span>Cap the sewer outlet tightly</span></label><a href="guides/rv-black-tank">Black tank guide</a></div>
-<div data-step><label><input type="checkbox" data-id="bay"> <span>Insulate or heat the wet bay. Never leave a space heater running in it</span></label></div>
+<div data-step data-when="tt fw th c a"><label><input type="checkbox" data-id="bay"> <span>Insulate or heat the wet bay. Never leave a space heater running in it</span></label></div>
 </section>
 <section><h2>Lock it up</h2>
 <div data-step><label><input type="checkbox" data-id="note"> <span>Tag the pump switch and water heater: winterized, do not power on</span></label></div>
-<div data-step><label><input type="checkbox" data-id="propane"> <span>Turn off the propane at the tank if the RV is parked for winter</span></label></div>
+<div data-step data-when="propane"><label><input type="checkbox" data-id="propane"> <span>Turn off the propane at the tank if the RV is parked for winter</span></label></div>
 <div data-step data-when="solar"><label><input type="checkbox" data-id="solar"> <span>Before you disconnect the battery, set solar for storage the way your controller maker says</span></label></div>
 <div data-step data-when="road"><label><input type="checkbox" data-id="battery"> <span>Charge and store the battery</span></label><a href="guides/battery-winter-storage">Battery storage</a></div>
 <div data-step data-when="motorhome"><label><input type="checkbox" data-id="disconnect"> <span>Turn off both the house and engine battery disconnects, unless a charger made for storage is looking after them</span></label></div>
@@ -156,7 +168,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="damp"> <span>Leave cabinets and closets open so air can move. In a damp climate, use a moisture absorber, or a dehumidifier that drains outside if there is power</span></label></div>
 <div data-step><label><input type="checkbox" data-id="covers"> <span>Cover outside appliance vents to keep out bugs and mice. Tag the controls so nobody lights an appliance with a vent covered</span></label></div>
 <div data-step><label><input type="checkbox" data-id="gaps"> <span>Seal gaps where mice could get in around pipes and cords. Never block a vent or drain hole</span></label></div>
-<div data-step><label><input type="checkbox" data-id="accover"> <span>Cover the roof air conditioner, if fitted, and any tires that sit in the sun</span></label></div>
+<div data-step data-when="ac"><label><input type="checkbox" data-id="accover"> <span>Cover the roof air conditioner</span></label></div>
+<div data-step data-when="wheels"><label><input type="checkbox" data-id="tirecover"> <span>Cover any tires that sit in the sun</span></label></div>
 <div data-step><label><input type="checkbox" data-id="shut"> <span>Close shades, windows and roof vents, unless your maker says to leave one cracked under a vent cover</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="stabs"> <span>Do not leave the RV standing on its stabilizer jacks for storage</span></label></div>
 <div data-step data-when="canvas popup"><label><input type="checkbox" data-id="canvas"> <span>Dry the canvas fully before closing it</span></label></div>
@@ -195,8 +208,19 @@ try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
 all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
 function draw(){
- var on={};all('fieldset input:checked').forEach(function(i){[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- all('[data-when]').forEach(function(el){el.hidden=!el.dataset.when.split(' ').some(function(w){return on[w]})});
+ var on={};
+ // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
+ function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
+ // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
+ all('fieldset').forEach(function(f){
+  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
+  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
+  var radio=ins[0].type==='radio';
+  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
+  f.hidden=!shown||!open.length||(radio&&open.length<2);
+  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
+ });
+ all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

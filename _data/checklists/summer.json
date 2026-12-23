@@ -19,22 +19,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -44,22 +44,46 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "pm",
      "Park model",
      "pm"
+    ]
+   ]
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
     ]
    ]
   },
@@ -101,11 +125,13 @@
   ],
   [
    "absorption",
-   "Propane or two-way fridge"
+   "Propane or two-way fridge",
+   "!pm"
   ],
   [
    "compressor",
-   "12V compressor fridge"
+   "12V compressor fridge",
+   "!pm"
   ],
   [
    "awning",
@@ -113,23 +139,32 @@
   ],
   [
    "lithium",
-   "Lithium battery"
+   "Lithium battery",
+   "!pm"
   ],
   [
    "leadacid",
-   "Flooded lead-acid battery"
+   "Flooded lead-acid battery",
+   "!pm"
   ],
   [
    "generator",
-   "Generator"
+   "Generator",
+   "!pm"
   ],
   [
    "solar",
-   "Solar panels"
+   "Solar panels",
+   "!pm"
   ],
   [
    "pets",
    "Pets on board"
+  ],
+  [
+   "canvas",
+   "Pop-up roof or tent ends",
+   "tc b tt"
   ]
  ],
  "gear": [
@@ -199,13 +234,23 @@
     {
      "id": "volts",
      "text": "Watch pedestal voltage on hot afternoons; shut the AC off if it drops below the AC maker's minimum",
-     "aff": "EMS"
+     "aff": "EMS",
+     "when": [
+      "ac"
+     ]
     },
     {
      "id": "shade",
-     "text": "Pick a shady site if you can, fridge side out of the afternoon sun",
+     "text": "Pick a shady site if you can",
      "when": [
       "road"
+     ]
+    },
+    {
+     "id": "shadefridge",
+     "text": "Keep the fridge side out of the afternoon sun",
+     "when": [
+      "absorption+road"
      ]
     },
     {
@@ -285,28 +330,28 @@
      "id": "duststorm",
      "text": "Dust storm on the road: pull as far off the pavement as you can, stop, turn all lights off, set the parking brake and take your foot off the brake",
      "when": [
-      "desert"
+      "desert+road"
      ]
     },
     {
      "id": "dustgen",
-     "text": "Dusty camp: if you have a generator, keep its compartment clean and service its air filter and oil more often",
+     "text": "Dusty camp: keep the generator compartment clean and service its air filter and oil more often",
      "when": [
-      "dust"
+      "dust+generator"
      ]
     },
     {
      "id": "altfridge",
      "text": "Above 5,500 feet, Norcold says to run a propane fridge on electric. On gas it may cool poorly or go out. For other brands, check the manual",
      "when": [
-      "alt"
+      "alt+absorption"
      ]
     },
     {
      "id": "altgen",
      "text": "A generator loses power as you climb, about 3.5% per 1,000 feet for one Onan model. Run fewer appliances",
      "when": [
-      "alt"
+      "alt+generator"
      ],
      "link": [
       "guides/rv-generator-sizing",
@@ -334,9 +379,16 @@
     },
     {
      "id": "salt",
-     "text": "Rinse salt and sand off the body, frame and hitch with fresh water",
+     "text": "Rinse salt and sand off the body and frame with fresh water",
      "when": [
       "salt"
+     ]
+    },
+    {
+     "id": "salthitch",
+     "text": "Rinse the hitch too",
+     "when": [
+      "salt+towable"
      ]
     }
    ]
@@ -405,7 +457,8 @@
      "id": "canvas",
      "text": "Dry the canvas fully before closing it",
      "when": [
-      "popup"
+      "popup",
+      "canvas"
      ]
     }
    ]

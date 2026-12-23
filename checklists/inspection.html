@@ -61,38 +61,47 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>An RV can roll or drop on you, and leaking propane can explode.</b> Chock the wheels, never crawl under an RV held up by jacks, and light nothing until the propane passes a leak test.</div>
 <fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="tt" data-tags="towable road" checked> Travel trailer, hybrid or teardrop</label>
-<label><input type="radio" name="type" value="fw" data-tags="towable road"> Fifth wheel</label>
-<label><input type="radio" name="type" value="th" data-tags="towable road"> Toy hauler</label>
-<label><input type="radio" name="type" value="popup" data-tags="popup towable road"> Pop-up, A-frame or folding</label>
+<label><input type="radio" name="type" value="tt" data-tags="bumper towable wheels road" checked> Travel trailer, hybrid or teardrop</label>
+<label><input type="radio" name="type" value="fw" data-tags="fifth towable wheels road"> Fifth wheel</label>
+<label><input type="radio" name="type" value="th" data-tags="wheels road"> Toy hauler</label>
+<label><input type="radio" name="type" value="popup" data-tags="popup bumper towable wheels road"> Pop-up, A-frame or folding</label>
 <label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
-<label><input type="radio" name="type" value="b" data-tags="motorhome road"> Camper van (Class B)</label>
-<label><input type="radio" name="type" value="c" data-tags="motorhome road"> Class C, B+ or Super C</label>
-<label><input type="radio" name="type" value="a" data-tags="motorhome road"> Class A</label>
+<label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
+<label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
+<label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
 <label><input type="radio" name="type" value="pm" data-tags="pm"> Park model</label>
 </fieldset>
+<fieldset data-when="th"><legend>What kind of toy hauler?</legend>
+<label><input type="radio" name="hitch" value="bumper" data-tags="towable" checked> Bumper pull</label>
+<label><input type="radio" name="hitch" value="fifth" data-tags="towable"> Fifth wheel</label>
+<label><input type="radio" name="hitch" value="thm" data-tags="motorhome bigmotor"> Motorhome with a garage</label>
+</fieldset>
 <fieldset><legend>Does your RV have any of these?</legend>
-<label><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
+<label data-when="tt fw th popup tc c a pm"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
 <label><input type="checkbox" name="has-awning" value="awning"> Awning</label>
-<label><input type="checkbox" name="has-autolevel" value="autolevel"> Powered leveling jacks</label>
+<label data-when="tt fw th b c a"><input type="checkbox" name="has-autolevel" value="autolevel"> Powered leveling jacks</label>
 <label><input type="checkbox" name="has-propane" value="propane"> Propane</label>
 <label><input type="checkbox" name="has-tankheater" value="tankheater"> Tank water heater</label>
-<label><input type="checkbox" name="has-hydronic" value="hydronic"> Hydronic heat (Alde, Aqua-Hot)</label>
+<label data-when="tt fw tc b c a"><input type="checkbox" name="has-hydronic" value="hydronic"> Hydronic heat (Alde, Aqua-Hot)</label>
 <label><input type="checkbox" name="has-ac" value="ac"> Air conditioner</label>
-<label><input type="checkbox" name="has-absorption" value="absorption"> Propane or two-way fridge</label>
-<label><input type="checkbox" name="has-generator" value="generator"> Generator</label>
-<label><input type="checkbox" name="has-solar" value="solar"> Solar</label>
-<label><input type="checkbox" name="has-inverter" value="inverter"> Inverter</label>
-<label><input type="checkbox" name="has-airbrake" value="airbrake"> Air brakes</label>
-<label><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
+<label data-when="!pm"><input type="checkbox" name="has-absorption" value="absorption"> Propane or two-way fridge</label>
+<label data-when="!pm"><input type="checkbox" name="has-generator" value="generator"> Generator</label>
+<label data-when="!pm"><input type="checkbox" name="has-solar" value="solar"> Solar</label>
+<label data-when="!pm"><input type="checkbox" name="has-inverter" value="inverter"> Inverter</label>
+<label data-when="bigmotor"><input type="checkbox" name="has-airbrake" value="airbrake"> Air brakes</label>
+<label data-when="tt fw th+towable"><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
+<label data-when="tc b tt"><input type="checkbox" name="has-canvas" value="canvas"> Pop-up roof or tent ends</label>
 </fieldset>
 <p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
 <section><h2>Before you go</h2>
-<div data-step><label><input type="checkbox" data-id="hookups"> <span>Ask the seller to have water, power and propane ready, the battery charged, and the engine, generator and water heater cold. Ask them to start the fridge on shore power the day before</span></label></div>
-<div data-step data-when="road"><label><input type="checkbox" data-id="recalls"> <span>Look up recalls by VIN. For a motorhome, check both the chassis and the RV body</span></label><a href="tools/rv-recall-lookup">Recall lookup</a></div>
+<div data-step><label><input type="checkbox" data-id="hookups"> <span>Ask the seller to have water, power and propane ready, the battery charged, and the generator and water heater cold. Ask them to start the fridge on shore power the day before</span></label></div>
+<div data-step data-when="motorhome"><label><input type="checkbox" data-id="coldeng"> <span>Ask for the engine to be cold too</span></label></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="recalls"> <span>Look up recalls by VIN</span></label><a href="tools/rv-recall-lookup">Recall lookup</a></div>
+<div data-step data-when="motorhome"><label><input type="checkbox" data-id="recallsm"> <span>Check recalls for both the chassis and the RV body</span></label></div>
 <div data-step><label><input type="checkbox" data-id="title"> <span>Check the title history for salvage, flood or lemon records</span></label></div>
 <div data-step><label><input type="checkbox" data-id="records"> <span>Ask for service records, manuals and any warranty papers</span></label></div>
-<div data-step data-when="towable tc"><label><input type="checkbox" data-id="match"> <span>Trailers and truck campers: make sure your truck can carry or pull the loaded weight, not only the empty weight</span></label><a href="tools/weight-calculator">Weight calculator</a></div>
+<div data-step data-when="towable"><label><input type="checkbox" data-id="match"> <span>Make sure your truck can pull the loaded weight, not only the empty weight</span></label><a href="tools/weight-calculator">Weight calculator</a></div>
+<div data-step data-when="tc"><label><input type="checkbox" data-id="matchtc"> <span>Make sure your truck can carry the loaded weight, not only the empty weight</span></label></div>
 </section>
 <section><h2>Papers on the spot</h2>
 <div data-step><label><input type="checkbox" data-id="vin"> <span>Match the VIN or serial number on the RV to the title, and the name on the title to the seller's ID</span></label></div>
@@ -104,12 +113,15 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="roof"> <span>From a ladder, check roof sealant, seams, vents and skylights for cracks, tears and bubbles. Do not walk on the roof unless its maker allows it</span></label><a href="guides/rv-roof-inspection">Roof inspection</a></div>
 <div data-step><label><input type="checkbox" data-id="walls"> <span>Look along each wall and press it with your hands. Bubbles or soft spots mean water got in</span></label><a href="guides/rv-delamination">Delamination</a></div>
 <div data-step><label><input type="checkbox" data-id="seals"> <span>Check window, door and corner seals for gaps and cracks</span></label><a href="guides/rv-window-leaking">Window leaks</a></div>
-<div data-step><label><input type="checkbox" data-id="bays"> <span>Open every storage bay and look for stains, soft floors and mold</span></label></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="bays"> <span>Open every storage bay and look for stains, soft floors and mold</span></label></div>
 <div data-step><label><input type="checkbox" data-id="under"> <span>Look underneath for rust, cracks, fresh welds, and a torn or sagging belly cover</span></label><a href="guides/rv-frame-cracks">Frame cracks</a></div>
-<div data-step data-when="road"><label><input type="checkbox" data-id="tires"> <span>Read the date code on every tire, spare included, and look for cracks and bulges. Budget for new ones if they are old</span></label><a href="tools/tire-date-code">Tire date code</a></div>
-<div data-step data-when="towable"><label><input type="checkbox" data-id="hitch"> <span>Check the coupler or pin box, safety chains, breakaway switch and jack for wear, bends and cracks</span></label></div>
+<div data-step data-when="wheels"><label><input type="checkbox" data-id="tires"> <span>Read the date code on every tire, spare included, and look for cracks and bulges. Budget for new ones if they are old</span></label><a href="tools/tire-date-code">Tire date code</a></div>
+<div data-step data-when="bumper"><label><input type="checkbox" data-id="hitch"> <span>Check the coupler, safety chains, breakaway switch and jack for wear, bends and cracks</span></label></div>
+<div data-step data-when="fifth"><label><input type="checkbox" data-id="hitchfw"> <span>Check the pin box, breakaway switch and landing gear for wear, bends and cracks</span></label></div>
 <div data-step data-when="tc"><label><input type="checkbox" data-id="tcframe"> <span>Check the camper jacks, their mounts and the tie-down points for cracks and rot</span></label></div>
 <div data-step data-when="popup"><label><input type="checkbox" data-id="popup"> <span>Raise and lower the roof. Check cables, lift posts, bunk supports and latches, and look for tears and mildew in the canvas</span></label></div>
+<div data-step data-when="canvas+tc canvas+b"><label><input type="checkbox" data-id="poproof"> <span>Raise and lower the roof. Check the lifts, latches and fabric</span></label></div>
+<div data-step data-when="canvas+tt"><label><input type="checkbox" data-id="tentcheck"> <span>Open and close the tent ends. Check the canvas, supports and latches</span></label></div>
 <div data-step data-when="th"><label><input type="checkbox" data-id="ramp"> <span>Check the ramp door, its cables, hinges and seals, and the garage floor for fuel stains and rot</span></label></div>
 <div data-step data-when="fishhouse"><label><input type="checkbox" data-id="fish"> <span>Check every winch, cable, clamp and pivot, or the pump and hoses. Have the seller raise and lower the frame while you stand clear</span></label></div>
 </section>
@@ -122,10 +134,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="alarms"> <span>Test the smoke, CO and propane alarms and read their dates</span></label><a href="guides/rv-propane-detector-beeping">Propane alarm</a></div>
 </section>
 <section><h2>Power</h2>
-<div data-step><label><input type="checkbox" data-id="twelve"> <span>On battery only, try the lights, fans, pump and steps</span></label><a href="guides/rv-12-volt-problems">12 volt problems</a></div>
-<div data-step><label><input type="checkbox" data-id="shore"> <span>With the water heater switch off, look at the cord and plug for burn marks, then plug in. Check that the battery voltage climbs, so you know the charger works</span></label><a href="guides/rv-converter-not-charging">Converter guide</a></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="twelve"> <span>On battery only, try the lights, fans, pump and steps</span></label><a href="guides/rv-12-volt-problems">12 volt problems</a></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="shore"> <span>With the water heater switch off, look at the cord and plug for burn marks, then plug in. Check that the battery voltage climbs, so you know the charger works</span></label><a href="guides/rv-converter-not-charging">Converter guide</a></div>
+<div data-step data-when="pm"><label><input type="checkbox" data-id="shorepm"> <span>With the water heater switch off, look at the cord and plug for burn marks, then plug in</span></label></div>
 <div data-step><label><input type="checkbox" data-id="outlets"> <span>Test every outlet and press the GFCI test buttons</span></label><a href="guides/rv-outlets-not-working">Outlets guide</a></div>
-<div data-step><label><input type="checkbox" data-id="battery"> <span>Read the battery age and look for swelling, leaks and corrosion</span></label></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="battery"> <span>Read the battery age and look for swelling, leaks and corrosion</span></label></div>
 <div data-step data-when="solar"><label><input type="checkbox" data-id="solar"> <span>Check the solar controller shows power coming in while the sun is on the panels</span></label><a href="guides/rv-solar-not-charging">Solar guide</a></div>
 <div data-step data-when="inverter"><label><input type="checkbox" data-id="inverter"> <span>Unplug from shore power and run a small appliance on the inverter</span></label></div>
 <div data-step data-when="generator"><label><input type="checkbox" data-id="genset"> <span>Outdoors only: start the generator cold, run it under load, and watch for smoke. Note its hours</span></label><a href="guides/rv-generator-not-charging">Generator guide</a></div>
@@ -135,13 +148,14 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="awning"><label><input type="checkbox" data-id="awning"> <span>Open and close the awning. Look at the fabric, arms and motor</span></label><a href="guides/rv-awning-not-working">Awnings</a></div>
 </section>
 <section><h2>Water</h2>
-<div data-step><label><input type="checkbox" data-id="fill"> <span>Put water in the fresh tank, run the pump, then close every tap. The pump should stop and stay off</span></label><a href="guides/rv-water-pump-wont-prime">Water pump</a></div>
+<div data-step data-when="road"><label><input type="checkbox" data-id="fill"> <span>Put water in the fresh tank, run the pump, then close every tap. The pump should stop and stay off</span></label><a href="guides/rv-water-pump-wont-prime">Water pump</a></div>
 <div data-step><label><input type="checkbox" data-id="city"> <span>Connect city water through a regulator. Run every tap, shower and the toilet, then look under sinks and below for drips</span></label><a href="guides/rv-water-pressure">Water pressure</a></div>
 <div data-step data-when="road"><label><input type="checkbox" data-id="tanks"> <span>Check the tank gauges change as you fill and drain, and that the dump valves move and seal</span></label><a href="guides/rv-tank-sensors-reading-wrong">Tank sensors</a></div>
 <div data-step data-when="tankheater"><label><input type="checkbox" data-id="whfill"> <span>Run a hot tap until it flows steadily, so the water heater is full before anyone turns it on</span></label></div>
 </section>
 <section><h2>Propane and appliances</h2>
-<div data-step data-when="propane"><label><input type="checkbox" data-id="cyl"> <span>Check the tank dates, rust and dents. Portable cylinders need requalifying 12 years after manufacture, then every 5 to 12 years depending on the stamp</span></label></div>
+<div data-step data-when="propane+towable propane+tc propane+pm"><label><input type="checkbox" data-id="cyl"> <span>Check the tank dates, rust and dents. Portable cylinders need requalifying 12 years after manufacture, then every 5 to 12 years depending on the stamp</span></label></div>
+<div data-step data-when="propane+motorhome"><label><input type="checkbox" data-id="tankrust"> <span>Check the propane tank for rust and dents</span></label></div>
 <div data-step data-when="propane"><label><input type="checkbox" data-id="leak"> <span>With appliances off, open the valve slowly and do a leak test. Any leak: close it and light nothing</span></label><a href="guides/rv-propane-leak-test">Propane leak test</a></div>
 <div data-step data-when="propane"><label><input type="checkbox" data-id="burner"> <span>Only after it passes: light the stove, then the furnace. Look for soot outside at the furnace vent</span></label><a href="guides/rv-furnace-carbon-monoxide">Furnace and CO</a></div>
 <div data-step><label><input type="checkbox" data-id="wh"> <span>Run the water heater on every power source it has</span></label><a href="guides/rv-water-heater-not-heating">Water heater</a></div>
@@ -172,7 +186,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <li><b>Outlet tester and multimeter.</b> For the outlets, battery and charger.</li>
 <li data-when="propane"><b>Soapy water in a spray bottle.</b> For the propane leak test.</li>
 <li><b>Moisture meter.</b> Helps find hidden leaks. Compare spots on the same wall. Metal can fool it.</li>
-<li data-when="road"><b>Tire gauge.</b> Check the tires cold.</li>
+<li data-when="wheels"><b>Tire gauge.</b> Check the tires cold.</li>
 </ul>
 <p>For a costly RV, pay an independent inspector as well, one the seller did not pick. <a href="/directory/">Find an RV technician</a>. Buying new? Use the <a href="checklists/delivery">new RV walkthrough</a>.</p>
  </div>
@@ -189,8 +203,19 @@ try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
 all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
 function draw(){
- var on={};all('fieldset input:checked').forEach(function(i){[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- all('[data-when]').forEach(function(el){el.hidden=!el.dataset.when.split(' ').some(function(w){return on[w]})});
+ var on={};
+ // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
+ function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
+ // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
+ all('fieldset').forEach(function(f){
+  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
+  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
+  var radio=ins[0].type==='radio';
+  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
+  f.hidden=!shown||!open.length||(radio&&open.length<2);
+  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
+ });
+ all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

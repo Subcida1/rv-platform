@@ -19,22 +19,22 @@
     [
      "tt",
      "Travel trailer, hybrid or teardrop",
-     "towable road"
+     "bumper towable wheels road"
     ],
     [
      "fw",
      "Fifth wheel",
-     "towable road"
+     "fifth towable wheels road"
     ],
     [
      "th",
      "Toy hauler",
-     "towable road"
+     "wheels road"
     ],
     [
      "popup",
      "Pop-up, A-frame or folding",
-     "popup towable road"
+     "popup bumper towable wheels road"
     ],
     [
      "tc",
@@ -44,20 +44,44 @@
     [
      "b",
      "Camper van (Class B)",
-     "motorhome road"
+     "motorhome wheels road"
     ],
     [
      "c",
      "Class C, B+ or Super C",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ],
     [
      "a",
      "Class A",
-     "motorhome road"
+     "motorhome bigmotor wheels road"
     ]
    ],
    "note": "Park model owners: this list is for RVs that travel."
+  },
+  {
+   "key": "hitch",
+   "label": "What kind of toy hauler?",
+   "when": [
+    "th"
+   ],
+   "choices": [
+    [
+     "bumper",
+     "Bumper pull",
+     "towable"
+    ],
+    [
+     "fifth",
+     "Fifth wheel",
+     "towable"
+    ],
+    [
+     "thm",
+     "Motorhome with a garage",
+     "motorhome bigmotor"
+    ]
+   ]
   }
  ],
  "extras": [
@@ -67,15 +91,18 @@
   ],
   [
    "towcar",
-   "A towed car"
+   "A car you tow behind",
+   "motorhome tc"
   ],
   [
    "airbrake",
-   "Air brakes"
+   "Air brakes",
+   "bigmotor"
   ],
   [
    "slides",
-   "Slide-outs"
+   "Slide-outs",
+   "tt fw th popup tc c a"
   ]
  ],
  "gear": [
@@ -247,8 +274,7 @@
      "id": "apro",
      "text": "Large motorhome or dual rear wheels: call a tire service",
      "when": [
-      "a",
-      "c"
+      "bigmotor"
      ]
     },
     {
@@ -354,7 +380,8 @@
      "id": "towing",
      "text": "Before a tow: tell the driver the height and weight. Ask how your maker says to tow it, and take pets, medicine and papers with you",
      "when": [
-      "motorhome"
+      "motorhome",
+      "tc"
      ]
     }
    ]
@@ -364,7 +391,15 @@
    "steps": [
     {
      "id": "look",
-     "text": "Walk around it. Check tires, lights, hitch and closed doors"
+     "text": "Walk around it. Check tires, lights and closed doors"
+    },
+    {
+     "id": "lookhitch",
+     "text": "Check the hitch",
+     "when": [
+      "towable",
+      "towcar"
+     ]
     },
     {
      "id": "triback",
