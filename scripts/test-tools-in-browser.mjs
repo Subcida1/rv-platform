@@ -46,7 +46,7 @@ const TOOLS = [
  ['tire-psi',   'tools/tire-pressure-by-load.html', {'#tpl-size':'st225-75r15','#tpl-range':'E','#tpl-axles':'1','#tpl-l0':'2300','#tpl-r0':'2150'},
   'tpl-results', '65 psi'],                       // Goodyear table: 2,300 lb + 10% = 2,530, first row at or above is 2,540 lb at 65 psi
  ['battery',    'tools/battery-runtime.html', {'#bt-t-lithium':{click:true},'#bt-h-one':{click:true},'#b-ah':'300'},
-  'bt-answer', '2.6 days'],                       // 300 Ah x 12.8 V x 80% = 3,072 Wh; the starting list is 576+120+400+20+75 = 1,191 Wh a day
+  'bt-answer', '2.1 days'],                       // 300 Ah x 12.8 V x 80% = 3,072 Wh; the starting list is 576+120+400+240+20+75 = 1,431 Wh a day
  ['fuel-cost',  'tools/fuel-cost.html',       {'#f-distance':'300','#f-mpg':'10','#f-price':'4'},
   'fuel-result', '$120'],                         // 300mi / 10mpg x $4
  ['rv-loan',    'tools/rv-loan.html',         {'#l-price':'40000','#l-down':'8000','#l-rate':'7','#l-term':'120'},

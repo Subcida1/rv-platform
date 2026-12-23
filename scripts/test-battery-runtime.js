@@ -25,7 +25,7 @@ check('four 6 V are two pairs side by side', b.strings === 2 && b.ah === 450 && 
 
 // What you run
 const on = name => Object.assign({}, B.APPS.find(a => a.n === name), { on: 1 });
-check('starting list is 576+120+400+20+75 = 1,191 Wh', near(B.dayWh(B.APPS), 1191));
+check('starting list is 576+120+400+240+20+75 = 1,431 Wh', near(B.dayWh(B.APPS), 1431));
 check('an outlet item is divided by 0.88', near(B.appWh(on('Television')), 200 / 0.88));
 check('12 V items carry no inverter loss', B.appWh({ w: 60, h: 5 }) === 300);
 check('coffee maker 10 min', near(B.appWh(on('Coffee maker')), 200 / 0.88));
@@ -34,7 +34,7 @@ check('steps T asked for', B.APPS.every(a => !a.step || near(a.step, { 'Water pu
 
 // Lead-acid gives less when pulled fast: more amps than a tenth of the Ah
 const amps = B.steadyAmps(B.APPS, 12);
-check('starting list pulls 209 W / 12 V', near(amps, 209 / 12));
+check('starting list pulls 239 W / 12 V', near(amps, 239 / 12));
 check('two 100 Ah AGM: fine. One: warned', !B.tooFast('agm', B.bank('agm', 'side', 2, 100), amps) && B.tooFast('agm', B.bank('agm', 'one', 1, 100), amps));
 check('lithium is never warned', !B.tooFast('lithium', B.bank('lithium', 'one', 1, 20), amps));
 check('coffee maker and microwave stay out of it, a television counts', B.steadyAmps([on('Coffee maker'), on('Microwave')], 12) === 0 && near(B.steadyAmps([on('Television')], 12), 100 / 0.88 / 12));
@@ -53,6 +53,6 @@ check('bank in words', B.bankWords('chain', 4) === '2 chains of two 6 V batterie
 
 const page = fs.readFileSync(path.join(ROOT, 'tools/battery-runtime.html'), 'utf8');
 check('the page cites its sources', ['Battle Born', 'Renogy', 'Dakota Lithium', 'Victron', 'Cummins', 'Ask The RV Engineer'].every(s => page.includes(s)));
-check('the answer ships in the page', /<b>1<\/b> <span>day<\/span>/.test(page));
+check('the answer ships in the page', /<b>10<\/b> <span>hours<\/span>/.test(page));
 console.log(`battery-runtime test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

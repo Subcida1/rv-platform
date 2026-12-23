@@ -22,6 +22,7 @@
     { n: '12 V compressor fridge', w: 24, h: 24, on: 1, note: 'All-day average, our estimate' },
     { n: 'Lights', w: 30, h: 4, on: 1, step: 0.5 },
     { n: 'Furnace fan', w: 50, h: 8, on: 1, step: 0.5 },
+    { n: 'Vent fan', w: 30, h: 8, on: 1, step: 0.5 },
     { n: 'Water pump', w: 80, h: 0.25, on: 1, step: 1 / 12 },
     { n: 'Phones and USB', w: 25, h: 3, on: 1, step: 0.5 },
     { n: 'Television', w: 100, h: 2, on: 0, step: 0.5, inv: 1 },
@@ -101,7 +102,7 @@
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function number(v) { var n = parseFloat(String(v).replace(/,/g, '')); return n > 0 && isFinite(n) ? n : 0; }
 
-  var S = { type: 'agm', hook: 'side', n: { one: 1, side: 2, chain: 2 }, ah: 100, own: false, edit: false,
+  var S = { type: 'agm', hook: 'one', n: { one: 1, side: 2, chain: 2 }, ah: 100, own: false, edit: false,
     apps: APPS.map(function (a) { return Object.assign({}, a); }) };
 
   function stepper(i, a) {
