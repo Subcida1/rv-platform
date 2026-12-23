@@ -88,7 +88,11 @@
     });
     found.sort(function (a, b) { return a.score - b.score || a.other - b.other; });
     if (found.length && found[0].score < 2) found = found.filter(function (f) { return f.score < 2; });
-    return found.slice(0, 10).map(function (f) { return label(f.r); });
+    var seen = {};
+    return found.map(function (f) { return label(f.r); }).filter(function (l) {
+      var k = norm(l);
+      return seen[k] ? false : (seen[k] = true);
+    }).slice(0, 10);
   }
 
   /* A maker's advice for a whole series, for a model with no row of its own. */
@@ -103,15 +107,28 @@
     return m[2] === '00' ? null : { kind: 'ru' };
   }
 
+  /* IntelliPower is Progressive Dynamics' name for its converters, not part of any model number. */
+  function clean(s) {
+    var q = norm(s), rest = q.replace('INTELLIPOWER', '');
+    return q && !rest ? 'PROGRESSIVEDYNAMICS' : rest.replace(/(\d)CONVERTER$/, '$1');
+  }
+
+  function makerOf(q) { return MAKERS.filter(function (m) { return q.indexOf(m) === 0; })[0] || ''; }
+
   /* find(query) -> { matches, exact, suggestions, series, query }
    *
    * matches is the answer: an exact maker-and-model, an exact model, the same number typed bare, or a
    * longer version of what was typed. A longer NUMBER is not a longer version: "735" is not 7355. */
   function find(query) {
-    var q = norm(query);
+    var q = clean(query);
     var res = { matches: [], exact: 0, suggestions: [], series: null, query: query };
     if (!q) return res;
-    var maker = MAKERS.filter(function (m) { return q.indexOf(m) === 0; })[0] || '';
+    // "PD9200" is how owners write the chart's "9200 Series"
+    var bareSeries = q.replace(/^(PROGRESSIVEDYNAMICS)?PD(?=9\d00$)/, '$1');
+    if (bareSeries !== q && records().some(function (r) { return norm(r.old_model) === bareSeries.slice(-4) + 'SERIES'; })) {
+      q = bareSeries;
+    }
+    var maker = makerOf(q);
     var qm = q.slice(maker.length);
     var exact = [], prefix = [], byCore = [];
     records().forEach(function (r) {
@@ -140,23 +157,27 @@
   var NATURAL = { numeric: true, sensitivity: 'base' };
 
   function predict(text) {
-    var q = norm(text), counts = {};
-    records().forEach(function (r) { if (r.old_maker) counts[r.old_maker] = (counts[r.old_maker] || 0) + 1; });
+    var q = clean(text), counts = {}, counted = {};
+    records().forEach(function (r) {
+      var k = norm(label(r));
+      if (r.old_maker && !counted[k]) { counted[k] = true; counts[r.old_maker] = (counts[r.old_maker] || 0) + 1; }
+    });
     var makers = Object.keys(counts).sort()
       .filter(function (m) { return !q || (norm(m).indexOf(q) === 0 && norm(m) !== q); })
-      .map(function (m) { return { label: m, sub: 'See all ' + counts[m] + ' models', value: m + ' ', browse: true }; });
+      .map(function (m) { return { label: m, sub: counts[m] === 1 ? 'See 1 model' : 'See all ' + counts[m] + ' models', value: m + ' ', browse: true }; });
     if (!q) return makers;
-    var whole = MAKERS.indexOf(q) !== -1;
-    var family = /^(PD)?\d\d00$/.test(q) ? q.replace(/^PD/, '').slice(0, 2) : '';   // 9200 -> the 92xx models
+    var maker = makerOf(q), qm = q.slice(maker.length);                  // "wfco 8955": that maker, then 8955
+    var family = /^(PD)?\d\d00$/.test(qm) ? qm.replace(/^PD/, '').slice(0, 2) : '';   // 9200 -> the 92xx models
     var hits = [];
     records().forEach(function (r) {
       var mod = norm(r.old_model), full = norm(r.old_maker + r.old_model), score = 9;
       var bare = mod.replace(/^(PD|WF)/, '');
       var pd = r.old_maker === 'Progressive Dynamics' ? 'PD' + bare : '';
-      if (mod === q || full === q) score = 0;
-      else if (mod.indexOf(q) === 0 || bare.indexOf(q) === 0 || (pd && pd.indexOf(q) === 0)) score = 1;
-      else if (full.indexOf(q) === 0 || (whole && norm(r.old_maker) === q)) score = 2;
-      else if (family && bare.indexOf(family) === 0 && /^\d{4}/.test(bare)) score = 3;
+      var mine = !maker || norm(r.old_maker) === maker;
+      if (mine && (mod === qm || full === q)) score = 0;
+      else if (mine && (!qm || mod.indexOf(qm) === 0 || bare.indexOf(qm) === 0 || (pd && pd.indexOf(qm) === 0))) score = 1;
+      else if (full.indexOf(q) === 0) score = 2;
+      else if (mine && family && bare.indexOf(family) === 0 && /^\d{4}/.test(bare)) score = 3;
       else if (q.length >= 3 && full.indexOf(q) !== -1) score = 4;
       if (score < 9) hits.push({ score: score, label: label(r), sub: r.kind || '', value: label(r) });
     });
@@ -359,7 +380,7 @@
           + (exact ? (exact === 1 ? 'The exact model is first' : 'The ' + exact + ' exact models are first')
               + (cards.length > exact ? ', then ' + (cards.length - exact) + ' similar' : '')
               : cards.length + ' models match that') + '</h2>'
-          + '<p class="body-15">They take different parts, so check which one is on your unit '
+          + '<p class="body-15">They may take different parts, so check which one is on your unit '
           + 'before using the numbers below. The model is printed on the converter itself, usually '
           + 'on a label on the case.</p></div>';
       }
@@ -377,7 +398,12 @@
     var list = document.getElementById('cf-list');
     var box = document.getElementById('cf-search');
     if (!out || !input || !list || !box) return;
+    var clear = document.getElementById('cf-clear');
     var last = null, items = [], active = -1;
+
+    function clearShown() { clear.hidden = !input.value; }
+
+    function touch() { return !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches); }
 
     function show(state) {
       last = state;
@@ -420,23 +446,38 @@
 
     function run(q) {
       close();
+      clearShown();
       if (!q) { show(null); return; }
       var res = find(q);
       res.step = res.matches.length ? 'found' : 'none';
       show(res);
-      input.blur();                                   // puts the phone keyboard away
+      if (touch()) input.blur();                      // puts the phone keyboard away
       box.scrollIntoView({ block: 'start', behavior: 'smooth' });
       if ((res.matches.length || res.series) && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-converter-finder', page: location.pathname });
     }
 
     function choose(it) {
       input.value = it.value;
-      if (it.browse) { input.focus(); open(); return; }
+      clearShown();
+      if (it.browse) { show(null); input.focus(); open(); return; }
       run(it.value);
     }
 
-    input.addEventListener('input', function () { if (!input.value) show(null); open(); });
-    input.addEventListener('focus', open);
+    input.addEventListener('input', function () { if (!input.value) show(null); clearShown(); open(); });
+    clear.addEventListener('mousedown', function (e) { e.preventDefault(); });
+    clear.addEventListener('click', function () {
+      input.value = '';
+      clearShown();
+      show(null);
+      input.focus();
+      open();
+    });
+    clearShown();                                     // the browser may restore typed text
+    // on a phone the list needs the room above the keyboard
+    input.addEventListener('focus', function () {
+      if (touch()) box.scrollIntoView({ block: 'start' });
+      open();
+    });
     input.addEventListener('click', function () { if (list.hidden) open(); });
     input.addEventListener('blur', close);
     input.addEventListener('keydown', function (e) {
@@ -452,6 +493,8 @@
         e.preventDefault();
         close();
       }
+      // Escape on a closed list empties the box, as search boxes do
+      else if (e.key === 'Escape' && input.value) { input.value = ''; clearShown(); show(null); }
     });
     list.addEventListener('mousedown', function (e) { e.preventDefault(); });   // keep the box focused
     list.addEventListener('click', function (e) {

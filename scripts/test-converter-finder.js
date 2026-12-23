@@ -150,6 +150,17 @@ check('  and the transcribed chart is named on the source', !!(DATA.sources.wfco
   check('part of a maker name offers the maker', labels('para')[0] === 'Parallax');
   check('a maker and part of a number narrows it', labels('parallax 73').every((l) => /^Parallax 73/.test(l)) && labels('parallax 73').length > 2);
   check('one line per model', new Set(labels('9200').map(T.norm)).size === labels('9200').length, labels('9200').join(', '));
+  ['wfco 8955', 'progressive dynamics 9260', 'WFCO 9855', 'wfco 89', 'progressive dynamics 92', 'magnetek 7300', 'wfco 8900'].forEach((q) =>
+    check('list is not empty for "' + q + '"', labels(q).length > 0));
+  check('"wfco 8955" lists only WFCO', labels('wfco 8955').every((l) => /^WFCO /.test(l)));
+  ['pd9200', 'PD9100', 'PD9000', 'progressive dynamics pd9200', 'Progressive Dynamics 9200 IntelliPower converter'].forEach((q) =>
+    check(q + ' answers with its series', T.find(q).matches.some((m) => /Series/.test(m.old_model))));
+  check('intellipower is Progressive Dynamics', labels('intellipower').length > 3 && labels('9200 intellipower')[0] === 'Progressive Dynamics 9200 Series');
+  check('maker counts match the list', T.predict('').every((m) => {
+    const n = labels(m.value).filter((l) => l.indexOf(m.label + ' ') === 0).length;
+    return m.sub === (n === 1 ? 'See 1 model' : 'See all ' + n + ' models');
+  }), T.predict('').map((m) => m.label + ':' + m.sub).join(', '));
+  check('no doubled "did you mean" button', new Set(T.find('9206').suggestions.map(T.norm)).size === T.find('9206').suggestions.length);
   check('nonsense offers nothing', labels('zzzz').length === 0);
   check('every model offered answers when picked',
         W.records.every((r) => T.find((r.old_maker + ' ' + r.old_model).trim()).matches.length > 0));
@@ -169,7 +180,7 @@ check('  and the transcribed chart is named on the source', !!(DATA.sources.wfco
     const res = T.find(q);
     check('"' + q + '" is not answered', res.matches.length === 0,
           res.matches.map((m) => m.old_model).join(','));
-    if (want) check('  and suggests ' + want, res.suggestions.indexOf(want) !== -1, res.suggestions.join(', '));
+    if (want) check('  and suggests ' + want, res.suggestions.map(T.norm).indexOf(T.norm(want)) !== -1, res.suggestions.join(', '));
   });
   /* A REAL NUMBER TYPED CORRECTLY is never offered a different unit. */
   ['900', '930', '940', '950', 'Magnetek 950', '935M', '735', 'CS2000XL', 'CS3000XL', 'CS6000', 'PC-201', 'PC-301', 'PC-401',
