@@ -51,7 +51,7 @@ const freePort = () => new Promise((res, rej) => {
 /* Representative by default: one of each kind of page, because a11y defects cluster by template. */
 const REPRESENTATIVE = [
   'index.html', 'guides/rv-towing-capacity.html', 'directory/oregon.html',
-  'manuals/index.html',
+  'manuals/index.html', 'my-rv.html',
   // A manuals SECTION page is a different template from the hub: it carries its rows in a
   // .man-table, and on .no-body / .no-sec that table's header sits on the tinted band. The hub
   // does not, which is exactly why the contrast defect in .man-table th (fixed in fabf332) reached

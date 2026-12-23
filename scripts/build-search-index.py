@@ -125,6 +125,7 @@ def pages():
     out = []
     for name, label, keys in [
         ("index.html", "OriginRV home", "home start free rv tools"),
+        ("my-rv.html", "My RV", "my rv save model recalls upkeep maintenance manual reminders"),
         ("about.html", "About OriginRV", "about who contact originrv"),
         ("contact.html", "Contact", "contact email question feedback"),
         # signin.html is skipped on purpose: it is a disabled placeholder and

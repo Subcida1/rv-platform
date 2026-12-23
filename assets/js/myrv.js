@@ -1,0 +1,417 @@
+/* My RV: one saved RV on this device, with its recalls, upkeep, manual and reminders.
+ * Make, model and year go to NHTSA only. Counts carry an event name and nothing else. */
+(function () {
+  'use strict';
+
+  var D = typeof window !== 'undefined' ? window.RVData : require('./myrvdata.js');
+  var SITE = 'https://originrv.com/';
+
+  /* id: [label, checklist type code, drawing] */
+  var TYPES = {
+    'travel-trailer': ['Travel trailer', 'tt', 'travel-trailer'],
+    'fifth-wheel': ['Fifth wheel', 'fw', 'fifth-wheel'],
+    'toy-hauler-bumper': ['Toy hauler, bumper pull', 'th', 'toy-hauler'],
+    'toy-hauler-fifth': ['Toy hauler, fifth wheel', 'th', 'fifth-wheel'],
+    'truck-camper': ['Truck camper', 'tc', 'truck-camper'],
+    'class-a': ['Class A motorhome', 'a', 'class-a'],
+    'class-c': ['Class C motorhome', 'c', 'class-c'],
+    'super-c': ['Super C motorhome', 'c', 'class-c'],
+    'class-b': ['Camper van (Class B)', 'b', ''],
+    'class-b-plus': ['Class B+ motorhome', 'c', 'class-c'],
+    'destination': ['Destination trailer', 'tt', 'destination'],
+    'overland': ['Overland trailer', 'tt', 'travel-trailer']
+  };
+  var MOTOR = /^(class-|super-c)/;
+
+  var MISS = 'We could not match any recalls to this model name. That does not mean your RV has none. ' +
+    'The federal list may file it under a different name. Check your VIN with the maker.';
+  var DOWN = 'We could not reach the federal recall service, so we have no answer yet. Try again.';
+  var PART = ' Part of the search failed, so this list may be short.';
+  var CHASSIS = ' This does not cover the chassis. Check your VIN with the chassis maker too.';
+
+  /* "Forest River towables" and "Grand Design RV" read badly beside a model name */
+  function short(mk) { return mk.replace(/ (RV|towables)$/, ''); }
+
+  /* ---------------- recalls ---------------- */
+
+  /* state 1 found, 2 nothing matched, 3 no answer, 4 found but part of the search failed */
+  function recalls(rv, R) {
+    var name = rv.alt || rv.md;
+    return Promise.all(R.aliasesFor(rv.mk).map(function (make) {
+      return R.getJson(R.recallUrl(make, name, rv.yr)).then(function (d) {
+        return d && Array.isArray(d.results) ? d.results : null;
+      }, function () { return null; });
+    })).then(function (answers) {
+      var seen = {}, list = [], failed = answers.indexOf(null) !== -1;
+      answers.forEach(function (a) {
+        (a || []).forEach(function (c) {
+          if (!seen[c.NHTSACampaignNumber]) { seen[c.NHTSACampaignNumber] = 1; list.push(c); }
+        });
+      });
+      return { state: list.length ? (failed ? 4 : 1) : (failed ? 3 : 2), list: list };
+    });
+  }
+
+  function recallText(rv, r) {
+    var n = r.list.length, text;
+    if (r.state === 2) text = MISS;
+    else if (r.state === 3) text = DOWN;
+    else {
+      text = n + (n === 1 ? ' recall is' : ' recalls are') + ' filed for the ' + rv.yr + ' ' + (rv.alt || rv.md) +
+        '. Not all may apply to yours, and others may be filed under another spelling. Check your VIN.';
+      if (r.state === 4) text += PART;
+    }
+    return MOTOR.test(rv.ty) ? text + CHASSIS : text;
+  }
+
+  /* ---------------- upkeep ---------------- */
+
+  var PLACE = { damp: 'you camp in damp weather', salt: 'you camp on the coast or salted roads',
+    dust: 'you camp in dusty places', cold: 'you camp in freezing weather', heat: 'it is heating season',
+    ac: 'you are using the air conditioner', tank: 'you have a tank water heater',
+    tankless: 'you have a tankless water heater' };
+  var TYPEWORDS = ['tt', 'fw', 'th', 'popup', 'tc', 'b', 'c', 'a', 'pm', 'towable', 'motorhome', 'bumper',
+    'fifth', 'wheels', 'road', 'bigmotor'];
+
+  function tagsFor(ty) {
+    var code = TYPES[ty][1], tags = {};
+    [code].concat((D.types[code] || '').split(' ')).forEach(function (t) { tags[t] = 1; });
+    if (ty === 'toy-hauler-bumper') tags.towable = tags.bumper = 1;
+    if (ty === 'toy-hauler-fifth') tags.towable = tags.fifth = tags.fw = 1;
+    return tags;
+  }
+
+  /* "a+b" needs both, "!x" means not x, a list of alternatives means any */
+  function has(tags, alt) {
+    return alt.split('+').every(function (t) { return t.charAt(0) === '!' ? !tags[t.slice(1)] : tags[t]; });
+  }
+
+  /* null when the job is for another type, '' when it always applies, else the condition */
+  function condition(step, tags) {
+    if (!step.when || !step.when.length) return '';
+    var best = null;
+    for (var i = 0; i < step.when.length; i++) {
+      var need = [], ok = true;
+      step.when[i].split('+').forEach(function (t) {
+        if (t.charAt(0) === '!' || TYPEWORDS.indexOf(t) !== -1) { if (!has(tags, t)) ok = false; return; }
+        var extra = D.extras[t];
+        if (extra && extra[1] && !extra[1].split(' ').some(function (a) { return has(tags, a); })) ok = false;
+        need.push(PLACE[t] || 'you have ' + (extra ? extra[0] : t).toLowerCase());
+      });
+      if (!ok) continue;
+      if (!need.length) return '';
+      if (best === null) best = need.join(' and ');
+    }
+    return best;
+  }
+
+  function every(text, days) {
+    if (/weekly while/i.test(text)) return 7;
+    if (/every two weeks/i.test(text)) return 14;
+    if (/every six months|every six to 12/i.test(text)) return 182;
+    if (/every two years/i.test(text)) return 730;
+    return days;
+  }
+
+  function upkeep(ty) {
+    var tags = tagsFor(ty), out = { core: [], more: [] };
+    D.lists.forEach(function (list) {
+      var core = [], more = [];
+      list.steps.forEach(function (s) {
+        var iff = condition(s, tags);
+        if (iff === null) return;
+        (list.core.indexOf(s.id) !== -1 ? core : more).push({ id: s.id, key: list.id + '.' + s.id,
+          text: s.text, link: s.link, iff: iff, days: every(s.text, list.days) });
+      });
+      if (core.length) out.core.push({ label: list.label, warn: list.warn, jobs: core });
+      if (more.length) out.more.push({ label: list.label, warn: list.warn, jobs: more });
+    });
+    return out;
+  }
+
+  /* ---------------- the RV itself, the calendar link and file ---------------- */
+
+  function valid(rv) {
+    if (!rv || !TYPES[rv.ty] || !/^(19|20)\d\d$/.test(rv.yr)) return null;
+    if (!D.models.some(function (m) { return m[0] === rv.mk && m[1] === rv.md; })) return null;
+    var out = { mk: rv.mk, md: rv.md, yr: rv.yr, ty: rv.ty };
+    if (rv.alt && /^[\w .,&+'()\/-]{1,60}$/.test(rv.alt)) out.alt = rv.alt;
+    return out;
+  }
+
+  function fromLink(s) {
+    var p = new URLSearchParams(s);
+    return valid({ mk: p.get('mk'), md: p.get('md'), yr: p.get('yr'), ty: p.get('ty'), alt: p.get('alt') });
+  }
+
+  function addDays(from, n) { return new Date(from.getFullYear(), from.getMonth(), from.getDate() + n); }
+  function ymd(d) { return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate() + ''; }
+
+  /* RFC 5545: escape text, and no line over 75 bytes */
+  function esct(s) { return String(s).replace(/([\\;,])/g, '\\$1').replace(/\n/g, '\\n'); }
+  function fold(line) {
+    var enc = new TextEncoder(), out = '', n = 0;
+    Array.from(line).forEach(function (ch) {
+      var size = enc.encode(ch).length;
+      if (n + size > 74) { out += '\r\n '; n = 1; }
+      out += ch; n += size;
+    });
+    return out;
+  }
+
+  function calendar(rv, today) {
+    var url = SITE + 'my-rv#rv=' + new URLSearchParams(valid(rv)).toString();
+    var name = rv.yr + ' ' + short(rv.mk) + ' ' + rv.md;
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//OriginRV//My RV//EN'];
+    D.lists.forEach(function (list) {
+      var title = 'RV ' + list.label.toLowerCase() + ' checks: ' + name;
+      lines.push('BEGIN:VEVENT', 'UID:myrv-' + list.id + '@originrv.com',
+        'DTSTAMP:' + ymd(today) + 'T000000Z', 'DTSTART;VALUE=DATE:' + ymd(addDays(today, list.days)),
+        'RRULE:FREQ=' + list.rule, 'SUMMARY:' + esct(title), 'DESCRIPTION:' + esct('Open My RV: ' + url),
+        'URL:' + url, 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esct(title), 'TRIGGER:PT9H',
+        'END:VALARM', 'END:VEVENT');
+    });
+    lines.push('END:VCALENDAR');
+    return lines.map(fold).join('\r\n') + '\r\n';
+  }
+
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { TYPES: TYPES, recalls: recalls, recallText: recallText, upkeep: upkeep,
+      calendar: calendar, fromLink: fromLink };
+    return;
+  }
+
+  /* ---------------- the page ---------------- */
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  var store = {
+    get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  };
+  var rv = null, flags = {}, asked = 0;
+
+  /* once per device, and only if the device can remember that it was counted */
+  function count(name) {
+    if (flags[name]) return;
+    flags[name] = 1;
+    if (store.set('myrv-counted', flags) && window.RV && window.RV.track) window.RV.track(name);
+  }
+
+  function fill(el, list, first) {
+    el.innerHTML = '<option value="">' + esc(first) + '</option>' + list.map(function (v) {
+      return '<option value="' + esc(v[0]) + '">' + esc(v[1]) + '</option>';
+    }).join('');
+    el.disabled = !list.length;
+  }
+  function same(list) { return list.filter(function (v, i) { return list.indexOf(v) === i; }).sort(); }
+  function pair(v) { return [v, v]; }
+
+  function makePicked() {
+    var mk = $('my-make').value;
+    fill($('my-model'), same(D.models.filter(function (m) { return m[0] === mk; })
+      .map(function (m) { return m[1]; })).map(pair), mk ? 'Choose a model' : 'Choose a make first');
+    modelPicked();
+  }
+  function modelPicked() {
+    var mk = $('my-make').value, md = $('my-model').value, segs = [], years = [];
+    D.models.forEach(function (m) { if (m[0] === mk && m[1] === md) segs = segs.concat(m[2]); });
+    for (var y = new Date().getFullYear() + 1; y >= 1973; y--) years.push([y, y]);
+    fill($('my-year'), md ? years : [], md ? 'Choose a year' : 'Choose a model first');
+    var types = Object.keys(TYPES).filter(function (t) {
+      return !segs.length || segs.indexOf(t.indexOf('toy-hauler') === 0 ? 'toy-hauler' : t) !== -1;
+    });
+    fill($('my-type'), md ? types.map(function (t) { return [t, TYPES[t][0]]; }) : [], 'Choose a type');
+    if (md && types.length === 1) $('my-type').value = types[0];
+    $('my-type-field').hidden = !md || types.length < 2;
+  }
+
+  function showPicker() {
+    $('my-h1').textContent = 'Which RV is yours?';
+    $('my-lede').hidden = false;
+    $('my-home').hidden = true;
+    $('my-pick').hidden = false;
+    $('my-cancel').hidden = !rv;
+    $('my-err').textContent = '';
+    fill($('my-make'), same(D.models.map(function (m) { return m[0]; })).map(pair), 'Choose a make');
+    if (rv) $('my-make').value = rv.mk;
+    makePicked();
+    if (!rv) return;
+    $('my-model').value = rv.md;
+    modelPicked();
+    $('my-year').value = rv.yr;
+    $('my-type').value = rv.ty;
+  }
+
+  function save() {
+    var next = valid({ mk: $('my-make').value, md: $('my-model').value, yr: $('my-year').value, ty: $('my-type').value });
+    if (!next) {
+      $('my-err').textContent = 'Choose a make, model, year' + ($('my-type-field').hidden ? '.' : ' and type.');
+      return;
+    }
+    var changed = !rv || rv.mk !== next.mk || rv.md !== next.md || rv.yr !== next.yr;
+    if (rv && !changed && rv.alt) next.alt = rv.alt;
+    if (rv && changed) store.set('myrv-done', {});
+    rv = next;
+    var kept = store.set('myrv', rv);
+    if (kept && !flags.day) flags.day = ymd(new Date());
+    if (kept) count('myrv_saved');
+    showHome();
+    $('my-unsaved').hidden = kept;
+    window.scrollTo(0, 0);
+  }
+
+  function row(href, title, sub) {
+    var out = /^https?:/.test(href) ? ' target="_blank" rel="noopener"' : '';
+    return '<a class="myrv-row" href="' + esc(href) + '"' + out + '><span><b>' + esc(title) + '</b>' +
+      (sub ? '<span class="note-sm">' + esc(sub) + '</span>' : '') + '</span></a>';
+  }
+
+  function nextText(job, log) {
+    if (!log[job.key]) return 'Not logged yet';
+    return 'Next ' + addDays(new Date(log[job.key]), job.days)
+      .toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  }
+
+  function jobsHtml(groups, log) {
+    return groups.map(function (g) {
+      return '<h3>' + esc(g.label) + '</h3><p class="note-sm"><b>' + esc(g.warn[0]) + '</b> ' + esc(g.warn[1]) + '</p>' +
+        g.jobs.map(function (j) {
+          return '<div class="myrv-row"><div><p>' + esc(j.text) + '</p><p class="note-sm">' +
+            (j.iff ? 'If ' + esc(j.iff) + '. ' : '') + '<span data-next>' + nextText(j, log) + '</span>' +
+            (j.link ? ' &middot; <a class="link" href="' + esc(j.link[0]) + '">' + esc(j.link[1]) + '</a>' : '') +
+            '</p></div><button type="button" class="btn btn-secondary btn-sm" data-job="' + j.key + '" data-days="' + j.days +
+            '" aria-pressed="' + !!log[j.key] + '" aria-label="Done: ' + esc(j.text) + '">' +
+            (log[j.key] ? 'Undo' : 'Done') + '</button></div>';
+        }).join('');
+    }).join('');
+  }
+
+  function campaignHtml(c) {
+    var f = window.RVRecall.formatCampaign(c);
+    /* The summary is the component only: the site counts opened summaries by their text. */
+    var part = f.component.split(':').join(', ').toLowerCase().replace(/\blpg\b/g, 'propane') || 'recall';
+    return '<details class="myrv-recall"><summary>' + esc(part.charAt(0).toUpperCase() + part.slice(1)) +
+      '</summary><p>' + esc(f.summary) + '</p>' +
+      (f.consequence ? '<p><b>Risk:</b> ' + esc(f.consequence) + '</p>' : '') +
+      (f.remedy ? '<p><b>Remedy:</b> ' + esc(f.remedy) + '</p>' : '') +
+      '<p class="note-sm">NHTSA campaign ' + esc(f.campaign) + (f.date ? ', filed ' + esc(f.date) : '') + '</p></details>';
+  }
+
+  function loadRecalls() {
+    var R = window.RVRecall, mine = ++asked, box = $('my-recalls'), car = rv;
+    box.innerHTML = '<p>Checking the federal recall list.</p>';
+    recalls(car, R).then(function (r) {
+      if (mine !== asked) return;
+      var maker = R.resolveMake(car.mk);
+      var html = '<p class="myrv-answer' + (r.state === 1 || r.state === 4 ? ' is-found' : '') + '">' +
+        esc(recallText(car, r)) + '</p>' + (r.list.length ? '<details class="myrv-more"><summary>See the recalls</summary>' +
+        r.list.map(campaignHtml).join('') + '</details>' : '');
+      if (r.state > 2) html += '<p><button type="button" class="btn btn-secondary btn-sm" data-retry>Try again</button></p>';
+      if (r.state === 2) html += '<div id="my-names"></div>';
+      if (maker && maker.lookup) html += row(maker.lookup, 'Check your VIN with the maker', 'Opens the maker\'s own lookup');
+      html += row('tools/rv-recall-lookup', 'OriginRV recall lookup', 'Look up by VIN');
+      box.innerHTML = html;
+      if (r.state !== 2) return;
+      R.modelsFor(car.mk, car.yr).then(function (names) {
+        if (mine !== asked || !names.length) return;
+        $('my-names').innerHTML = '<div class="field"><label for="my-alt">Names the federal list has for this make and year</label>' +
+          '<select id="my-alt"></select></div>';
+        fill($('my-alt'), names.map(pair), 'Try another name');
+        $('my-alt').onchange = function () {
+          var next = valid({ mk: car.mk, md: car.md, yr: car.yr, ty: car.ty, alt: this.value });
+          if (!next || !next.alt) return;
+          rv = next;
+          store.set('myrv', rv);
+          loadRecalls();
+        };
+      });
+    });
+  }
+
+  function showHome() {
+    var t = TYPES[rv.ty], log = store.get('myrv-done') || {}, u = upkeep(rv.ty);
+    var model = D.models.filter(function (m) { return m[0] === rv.mk && m[1] === rv.md; })[0];
+    var warranty = D.warranty[rv.mk];
+    var rest = u.more.reduce(function (n, g) { return n + g.jobs.length; }, 0);
+    $('my-h1').textContent = rv.yr + ' ' + short(rv.mk) + ' ' + rv.md;
+    $('my-lede').hidden = true;
+    $('my-pick').hidden = true;
+    $('my-home').hidden = false;
+    $('my-home').innerHTML =
+      '<div class="myrv-scene">' + (window.RVPics ? window.RVPics(t[2]) : '') +
+        '<div class="myrv-bar"><b>' + esc(t[0]) + '</b><button type="button" class="btn btn-secondary btn-sm" data-change>Change</button></div></div>' +
+      '<p class="note-sm">Saved on this phone only. An iPhone may forget it after a week of browsing without a visit.</p>' +
+      '<p class="note-sm" id="my-unsaved" role="alert" hidden>This browser would not save it, so you will have to pick it again next time.</p>' +
+      '<section class="panel"><h2>Recalls</h2><div id="my-recalls" aria-live="polite"></div></section>' +
+      '<section class="panel"><h2>Upkeep</h2><p class="note-sm">Tap Done to see the next date. Your owner\'s manual wins where it differs.</p>' +
+        jobsHtml(u.core, log) +
+        (rest ? '<details class="myrv-more"><summary>More upkeep jobs</summary>' + jobsHtml(u.more, log) + '</details>' : '') +
+        '<p><button type="button" class="btn btn-primary btn-block" data-ics>Add reminders to my calendar</button></p>' +
+        '<p class="note-sm">Three repeating reminders. Each links back here with your RV.</p></section>' +
+      '<section class="panel"><h2>Manual</h2>' +
+        '<p class="note-sm">Look for ' + esc(rv.md) + ', ' + esc(rv.yr) + (model[3] ? '. Years listed: ' + esc(model[3]) : '') + '.</p>' +
+        /* link text names no make or model: nothing about the RV goes into a click count */
+        row(D.urls[model[4]], 'Maker\'s manual library', 'Opens the maker\'s site') +
+        (warranty ? row(warranty, 'Warranty', 'Opens the maker\'s site') : '') +
+        row('manuals/', 'Manuals for your appliances', 'Converter, furnace, fridge, axles and more') + '</section>';
+    loadRecalls();
+  }
+
+  function download() {
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([calendar(rv, new Date())], { type: 'text/calendar' }));
+    a.download = 'my-rv-reminders.ics';
+    a.click();
+    count('myrv_calendar');
+  }
+
+  function boot() {
+    var root = $('myrv');
+    if (!root) return;
+    flags = store.get('myrv-counted') || {};
+    rv = valid(store.get('myrv'));
+    var linked = window.RV_LINK ? fromLink(window.RV_LINK) : null;
+
+    $('my-make').onchange = makePicked;
+    $('my-model').onchange = modelPicked;
+    $('my-save').onclick = save;
+    $('my-cancel').onclick = showHome;
+    root.addEventListener('click', function (e) {
+      /* stop the site-wide outbound counter: a maker's address names the RV */
+      if (e.target.closest('a[target="_blank"]')) e.stopPropagation();
+      var b = e.target.closest('button');
+      if (!b) return;
+      if (b.hasAttribute('data-change')) showPicker();
+      if (b.hasAttribute('data-retry')) loadRecalls();
+      if (b.hasAttribute('data-ics')) download();
+      if (b.hasAttribute('data-job')) {
+        var log = store.get('myrv-done') || {}, key = b.getAttribute('data-job');
+        if (log[key]) delete log[key]; else log[key] = Date.now();
+        store.set('myrv-done', log);
+        b.textContent = log[key] ? 'Undo' : 'Done';
+        b.setAttribute('aria-pressed', !!log[key]);
+        b.parentNode.querySelector('[data-next]').textContent = nextText({ key: key, days: +b.getAttribute('data-days') }, log);
+      }
+    });
+
+    /* A calendar link brings back an RV the phone forgot. It never replaces one that is saved. */
+    if (!rv && linked) {
+      rv = linked;
+      if (store.set('myrv', rv)) {
+        flags.myrv_saved = 1;
+        flags.day = flags.day || ymd(new Date());
+        count('myrv_returned');
+      }
+    } else if (rv && flags.day && flags.day < ymd(new Date())) {
+      count('myrv_returned');
+    }
+    if (rv) showHome(); else showPicker();
+  }
+
+  document.addEventListener('DOMContentLoaded', boot);
+})();

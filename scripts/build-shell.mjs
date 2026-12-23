@@ -276,7 +276,7 @@ function breadcrumbFor(rel, html) {
   // The three top-level pages get their crumb by name, not by H1: about's H1 is a sentence
   // ("Built from inside an RV"), not a page name. Added 2026-10-14 (about/contact/privacy carried
   // no visible crumb and no BreadcrumbList JSON-LD while all five hubs carried both).
-  const SIMPLE = { 'about.html': 'About', 'contact.html': 'Contact', 'privacy.html': 'Privacy' };
+  const SIMPLE = { 'about.html': 'About', 'contact.html': 'Contact', 'privacy.html': 'Privacy', 'my-rv.html': 'My RV' };
   if (SIMPLE[rel]) crumbs.push({ name: SIMPLE[rel], href: null });
   if (crumbs.length < 2) return '';
 

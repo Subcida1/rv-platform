@@ -729,8 +729,14 @@
   if (typeof document !== 'undefined') {
     document.addEventListener('DOMContentLoaded', boot);
   }
+  /* My RV (/my-rv) reuses the lookup itself. */
+  if (typeof window !== 'undefined') {
+    window.RVRecall = { resolveMake: resolveMake, aliasesFor: aliasesFor, getJson: getJson,
+      recallUrl: recallUrl, modelsFor: modelsFor, formatCampaign: formatCampaign };
+  }
   if (typeof module !== 'undefined' && module.exports) {
     module.exports = {
+      getJson: getJson, modelsFor: modelsFor,
       resolveMake: resolveMake, aliasesFor: aliasesFor, branch: branch,
       recallUrl: recallUrl, complaintUrl: complaintUrl, modelsUrl: modelsUrl,
       makesUrl: makesUrl, decodeUrl: decodeUrl, formatCampaign: formatCampaign,

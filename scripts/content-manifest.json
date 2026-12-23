@@ -1428,6 +1428,13 @@
     "verified_at": null,
     "sources": []
   },
+  "my-rv.html": {
+    "hash": "72838086afe8b889",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
+  },
   "parts/index.html": {
     "hash": "c139dc4fb00437fc",
     "status": "unverified",
@@ -1634,14 +1641,16 @@
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "46a2a72e1388fb98",
-    "status": "verified",
-    "verified_by": "Recall repairs not always free, per 49 USC 30120(g), 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its wording applied. No spec, waived as before",
-    "verified_at": "2026-12-21",
+    "hash": "318ddfbadc84d1f1",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "My RV stage 1, 2026-12-23: new page or new lines, drafted by Sonnet, not yet reviewed by a stronger model",
+    "invalidated_at": "2026-12-23"
   },
   "tools/rv-toilet-valve.html": {
     "hash": "c31ff814549263e8",

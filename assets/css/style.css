@@ -5679,3 +5679,24 @@ details.g-sec{margin:0}
 .clx-done{font-style:normal;font-size:var(--fs-xs);opacity:.7;white-space:nowrap}.clx-go{font-size:var(--fs-xl);opacity:.5}
 .clx-now{display:block;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:14px;padding:18px;text-decoration:none;color:inherit}
 .clx-now small{display:block;text-transform:uppercase;letter-spacing:.08em;font-size:var(--fs-xs);opacity:.7}.clx-now b{display:block;font-size:var(--fs-xl);margin:4px 0}
+
+/* ---------- My RV (/my-rv) ---------- */
+#myrv .panel{margin-bottom:16px}
+#myrv h2{font-size:var(--fs-xl);font-weight:800;margin-bottom:8px}
+#myrv h3{font-size:var(--fs-md);font-weight:800;margin:18px 0 4px}
+.myrv-scene{--body:white;--fill:var(--brand-3);background:var(--tint-bg);border:1px solid var(--tint-edge);border-radius:var(--radius);padding:12px 16px}
+.myrv-scene svg{display:block;width:100%;max-height:170px}
+.myrv-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px}
+.myrv-row{display:flex;align-items:center;gap:12px;min-height:56px;padding:12px 0;border-top:1px solid var(--border)}
+.myrv-row>div,.myrv-row>span{flex:1;min-width:0}
+.myrv-row b,.myrv-row span span{display:block}
+.myrv-row .btn{flex:none;min-height:44px}
+a.myrv-row::after{content:"";flex:none;width:8px;height:8px;border:solid var(--text-2);border-width:2px 2px 0 0;transform:rotate(45deg);margin-right:3px}
+.myrv-answer{font-weight:600;margin-bottom:12px}
+.myrv-answer.is-found{color:var(--danger)}
+.myrv-recall,.myrv-more{border-top:1px solid var(--border)}
+.myrv-recall summary,.myrv-more summary{cursor:pointer;min-height:44px;padding:11px 0;font-weight:600}
+#myrv [hidden]{display:none!important}
+.myrv-scene+.note-sm{margin:10px 4px 16px}
+.myrv-recall p{margin-bottom:8px}
+@media (max-width:600px){#myrv{padding:0 12px}#myrv .panel{padding:18px 16px}}
