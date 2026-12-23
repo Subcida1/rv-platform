@@ -151,7 +151,7 @@ check('  and the transcribed chart is named on the source', !!(DATA.sources.wfco
   check('  and every no-match carries the power warning', /Before you open the panel/.test(none));
 
   /* NEAR NUMBERS ARE NEVER THE ANSWER. Each of these must answer nothing and offer the right button. */
-  [['6345A', 'Magnetek 6345'], ['6345Q', 'Parallax 6345'], ['73SS', null], ['735', 'Parallax 7355'],
+  [['6345A', 'Magnetek 6345'], ['6345Q', 'Parallax 6345'], ['73SS', null], ['355', 'Parallax 7355'],
    ['7356', 'Parallax 7355'], ['3755', 'Parallax 7355'], ['63O5', null], ['7O45', null],
    ['DLS 5S', 'Iota DLS-55'], ['Paralax 7345', 'Parallax 7345'], ['magnatek 6345', 'Magnetek 6345'],
    ['PD 9260 C', 'Progressive Dynamics PD9260']].forEach(([q, want]) => {
@@ -160,6 +160,19 @@ check('  and the transcribed chart is named on the source', !!(DATA.sources.wfco
           res.matches.map((m) => m.old_model).join(','));
     if (want) check('  and suggests ' + want, res.suggestions.indexOf(want) !== -1, res.suggestions.join(', '));
   });
+  /* A REAL NUMBER TYPED CORRECTLY is never offered a different unit. */
+  ['900', '930', '940', '950', 'Magnetek 950', '935M', '735', 'CS2000XL', 'CS3000XL', 'CS6000', 'PC-201', 'PC-301', 'PC-401',
+   '6606', '6612', '6620', '6626', '7435', '775', '924', '3215', '3240PX', 'ELX-45'].forEach((q) => {
+    const res = T.find(q);
+    check(q + ' gets no other model offered', res.matches.length === 0 && res.suggestions.length === 0, res.suggestions.join(', '));
+  });
+  const other = /transfer|inverter|energy/i;
+  const offered = (q) => T.find(q).suggestions.filter((l) => W.records.some((r) => (r.old_maker + ' ' + r.old_model) === l && other.test(r.kind)));
+  check('a bare number is never offered a switch or an inverter',
+        ['1001', '2001', '3001', '6345A', '9000'].every((q) => !offered(q).length));
+  check('but a mistyped switch number still finds its switch', T.find('ITS-3OR').suggestions.indexOf('Iota ITS-30R') !== -1,
+        T.find('ITS-3OR').suggestions.join(', '));
+
   check('letter O for zero suggests the zero', T.find('DLS3O').suggestions.indexOf('Iota DLS-30') !== -1
         || T.find('DLS3O').matches.length > 0);
 

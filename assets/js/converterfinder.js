@@ -56,15 +56,34 @@
 
   function label(r) { return (r.old_maker ? r.old_maker + ' ' : '') + r.old_model; }
 
-  /* Near numbers, for buttons only. Same number (extra letters, misspelled maker) beats one digit off. */
-  function suggest(qm, maker) {
-    var qn = zeros(qm), qd = core(qn), found = [];
+  /* Real models the makers' own papers name that no chart lists: Magnetek's 700 and 900 series, the
+     6600 units, the 7435 and Phillips PC-x01. Typed correctly, they are not typos of anything else. */
+  var REAL_UNLISTED = /^([79]\d\d[A-Z]?|66(06|12|20|26)|7435|PC[234]01)$/;
+
+  function letters(s) { return (s.match(/^[A-Z]*/) || [''])[0]; }
+
+  /* "Paralax" and "Magnatek" are misspelled makers, not part of the model. */
+  function dropMisspelledMaker(qm) {
+    var w = letters(qm);
+    return w.length >= 4 && MAKERS.some(function (m) { return oneOff(w, m); }) ? qm.slice(w.length) : qm;
+  }
+
+  /* Near numbers, for buttons only. Same number (extra letters) beats one digit off. A button must be the
+     same kind of thing: letters that disagree block it, and transfer switches and inverters are offered
+     only to somebody who typed their letters. */
+  function suggest(qm, maker, sr) {
+    var qn = zeros(qm), qd = core(qn), qp = letters(qn), found = [];
+    if (REAL_UNLISTED.test(qn)) return [];
     records().forEach(function (r) {
-      var mod = norm(r.old_model), rd = core(mod), score = 9;
+      var mod = norm(r.old_model), rd = core(r.old_model), rp = letters(mod), score = 9;
+      if (/transfer|inverter|energy/i.test(r.kind || '') && (!qp || qp !== rp)) return;
+      if (qp && qp !== rp && !(oneOff(qp, rp) && qd === rd)) return;
+      if (sr && rd.slice(0, 2) !== qd.slice(0, 2)) return;        // series advice leads; stay in the series
       if (mod === qn) score = 0;
       else if (qd && qd === rd) score = 1;
-      else if ((qd.length >= 3 && rd && oneOff(qd, rd)) || (qn.length >= 4 && oneOff(qn, mod))
-               || (qn.length >= 3 && mod.indexOf(qn) === 0)) score = 2;
+      else if (qd.length === 3 && !qp) { if (rd.length === 4 && oneOff(qd, rd)) score = 2; }  // a digit left off
+      else if ((qd.length >= 4 && rd && oneOff(qd, rd)) || (qn.length >= 4 && oneOff(qn, mod))
+               || (qd.length >= 4 && mod.indexOf(qn) === 0)) score = 2;
       if (score < 9) found.push({ r: r, score: score, other: maker && norm(r.old_maker) !== maker ? 1 : 0 });
     });
     found.sort(function (a, b) { return a.score - b.score || a.other - b.other; });
@@ -108,9 +127,10 @@
     res.matches = exact.concat(prefix, byCore);
     res.exact = exact.length;
     if (!res.matches.length) {
-      var num = core(zeros(qm));    // a number some chart lists is a typo of that row, not a series case
-      if (!records().some(function (r) { return core(r.old_model) === num; })) res.series = series(qm, maker);
-      res.suggestions = suggest(qm, maker);
+      var model = dropMisspelledMaker(qm), num = core(zeros(model));
+      // a number some chart lists is a typo of that row, not a series case
+      if (!records().some(function (r) { return core(r.old_model) === num; })) res.series = series(model, maker);
+      res.suggestions = suggest(model, maker, res.series);
     }
     return res;
   }
