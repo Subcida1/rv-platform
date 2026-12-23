@@ -1443,10 +1443,10 @@
     "sources": []
   },
   "tools/battery-runtime.html": {
-    "hash": "6f100fd698eafaa1",
+    "hash": "c0a2bb002dc01b1f",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh-context Claude Opus reviewer, 2026-12-23; copy drafted by Sonnet, layout and short labels by a separate Opus builder. Its 1 blocker (wiring safety note) and 9 small items applied as written. After that review, on T's corrections: vent fan row added (30 W, 8 h, all year, as on the live solar tool), default set to one battery, side-by-side caption says still 12 volts. Unverified: Ask The RV Engineer watts (site did not load), Cummins and Dakota pages not opened. No spec, waived as before",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
