@@ -303,15 +303,15 @@
      ]
     },
     {
+     "id": "loose",
+     "text": "Put away chairs, grills and anything that can blow or burn"
+    },
+    {
      "id": "slides",
      "text": "Bring the slides in, if it is safe",
      "when": [
       "slides"
      ]
-    },
-    {
-     "id": "loose",
-     "text": "Put away chairs, grills and anything that can blow or burn"
     },
     {
      "id": "closed",

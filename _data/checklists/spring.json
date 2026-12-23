@@ -237,16 +237,20 @@
      ]
     },
     {
+     "id": "air",
+     "text": "Air out the RV, pull vent covers and check windows and cabinet doors work"
+    },
+    {
+     "id": "mice",
+     "text": "Look for mice and nests. Do not sweep or vacuum droppings. Air out for 30 minutes, wear gloves, soak them with disinfectant for 5 minutes, then wipe up"
+    },
+    {
      "id": "stains",
      "text": "Check ceilings and walls for stains, soft spots and bubbles",
      "link": [
       "guides/rv-roof-leak-repair",
       "Roof leak help"
      ]
-    },
-    {
-     "id": "mice",
-     "text": "Look for mice and nests. Do not sweep or vacuum droppings. Air out for 30 minutes, wear gloves, soak them with disinfectant for 5 minutes, then wipe up"
     },
     {
      "id": "vents",
@@ -266,10 +270,80 @@
       "guides/freeze-damage-triage",
       "If something froze"
      ]
+    }
+   ]
+  },
+  {
+   "name": "Batteries and power",
+   "steps": [
+    {
+     "id": "volts",
+     "text": "Read the battery voltage before charging. Wear eye protection",
+     "link": [
+      "guides/battery-winter-storage",
+      "Voltage table"
+     ],
+     "aff": "multimeter",
+     "when": [
+      "road"
+     ]
     },
     {
-     "id": "air",
-     "text": "Air out the RV, pull vent covers and check windows and cabinet doors work"
+     "id": "cold",
+     "text": "Do not charge a lithium battery below your battery maker's temperature limit",
+     "link": [
+      "guides/rv-lithium-battery-not-charging",
+      "Lithium help"
+     ],
+     "when": [
+      "lithium"
+     ]
+    },
+    {
+     "id": "terms",
+     "text": "Clean the terminals, check flooded battery water, and reconnect positive first",
+     "aff": "terminal brush, distilled water",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "chassis",
+     "text": "Check the chassis battery",
+     "link": [
+      "guides/rv-chassis-battery-and-charging",
+      "Chassis battery"
+     ],
+     "when": [
+      "motorhome"
+     ]
+    },
+    {
+     "id": "cord",
+     "text": "With the water heater switch off, check the shore cord and plug for burn marks, then plug in",
+     "link": [
+      "guides/rv-outlets-not-working",
+      "Outlet help"
+     ],
+     "aff": "surge protector"
+    },
+    {
+     "id": "solar",
+     "text": "Reconnect solar after the battery, following your controller's manual",
+     "link": [
+      "guides/rv-solar-not-charging",
+      "Solar help"
+     ],
+     "when": [
+      "solar"
+     ]
+    },
+    {
+     "id": "fuse",
+     "text": "Refit any solar fuse you pulled for storage",
+     "when": [
+      "solar"
+     ]
     }
    ]
   },
@@ -342,6 +416,15 @@
      "aff": "bleach, sanitizer"
     },
     {
+     "id": "filter",
+     "text": "Fit a new water filter cartridge",
+     "link": [
+      "tools/rv-water-filter",
+      "Which filter fits"
+     ],
+     "aff": "filter cartridge"
+    },
+    {
      "id": "heater",
      "text": "Take the heater out of bypass and fill it until a hot tap runs a steady stream",
      "link": [
@@ -369,15 +452,6 @@
      ]
     },
     {
-     "id": "filter",
-     "text": "Fit a new water filter cartridge",
-     "link": [
-      "tools/rv-water-filter",
-      "Which filter fits"
-     ],
-     "aff": "filter cartridge"
-    },
-    {
      "id": "tanks",
      "text": "Dump the gray and black tanks, close the valves and put water in the drain traps",
      "link": [
@@ -392,75 +466,22 @@
    ]
   },
   {
-   "name": "Batteries and power",
+   "name": "Alarms and propane",
    "steps": [
     {
-     "id": "volts",
-     "text": "Read the battery voltage before charging. Wear eye protection",
+     "id": "alarms",
+     "text": "Test the LP, CO and smoke alarms and check their replacement dates",
      "link": [
-      "guides/battery-winter-storage",
-      "Voltage table"
+      "guides/rv-propane-detector-beeping",
+      "Alarm help"
      ],
-     "aff": "multimeter",
-     "when": [
-      "road"
-     ]
+     "aff": "LP and CO alarm, smoke alarm, batteries"
     },
     {
-     "id": "cold",
-     "text": "Do not charge a lithium battery below your battery maker's temperature limit",
-     "link": [
-      "guides/rv-lithium-battery-not-charging",
-      "Lithium help"
-     ],
-     "when": [
-      "lithium"
-     ]
+     "id": "extinguisher",
+     "text": "Check the fire extinguisher gauge and pin",
+     "aff": "fire extinguisher"
     },
-    {
-     "id": "terms",
-     "text": "Clean the terminals, check flooded battery water, and reconnect positive first",
-     "aff": "terminal brush, distilled water",
-     "when": [
-      "road"
-     ]
-    },
-    {
-     "id": "chassis",
-     "text": "Check the chassis battery",
-     "link": [
-      "guides/rv-chassis-battery-and-charging",
-      "Chassis battery"
-     ],
-     "when": [
-      "motorhome"
-     ]
-    },
-    {
-     "id": "cord",
-     "text": "Check the shore cord and plug for burn marks, then plug in",
-     "link": [
-      "guides/rv-outlets-not-working",
-      "Outlet help"
-     ],
-     "aff": "surge protector"
-    },
-    {
-     "id": "solar",
-     "text": "Reconnect solar after the battery, following your controller's manual",
-     "link": [
-      "guides/rv-solar-not-charging",
-      "Solar help"
-     ],
-     "when": [
-      "solar"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Propane and alarms",
-   "steps": [
     {
      "id": "cyl",
      "text": "Check cylinders for rust, dents or leaks. Portable cylinders need requalifying 12 years after manufacture, then every 5 to 12 years depending on the stamp",
@@ -483,20 +504,6 @@
      "when": [
       "propane"
      ]
-    },
-    {
-     "id": "alarms",
-     "text": "Test the LP, CO and smoke alarms and check their replacement dates",
-     "link": [
-      "guides/rv-propane-detector-beeping",
-      "Alarm help"
-     ],
-     "aff": "LP and CO alarm, smoke alarm, batteries"
-    },
-    {
-     "id": "extinguisher",
-     "text": "Check the fire extinguisher gauge and pin",
-     "aff": "fire extinguisher"
     },
     {
      "id": "leak",
@@ -570,13 +577,6 @@
      "aff": "generator oil, filters"
     },
     {
-     "id": "fuse",
-     "text": "Refit any solar fuse you pulled for storage",
-     "when": [
-      "solar"
-     ]
-    },
-    {
      "id": "fuel",
      "text": "Check the fuel station hose and pump for cracks or leaks",
      "when": [
@@ -596,6 +596,25 @@
       "Roof inspection"
      ],
      "aff": "roof sealant"
+    },
+    {
+     "id": "windows",
+     "text": "Check windows and the entry door",
+     "link": [
+      "guides/rv-window-leaking",
+      "Window leaks"
+     ]
+    },
+    {
+     "id": "jacks",
+     "text": "Run the entry steps and leveling jacks once",
+     "link": [
+      "guides/rv-leveling-jacks-not-working",
+      "Jack help"
+     ],
+     "when": [
+      "jacks"
+     ]
     },
     {
      "id": "slides",
@@ -620,25 +639,6 @@
       "awning"
      ],
      "aff": "awning cleaner"
-    },
-    {
-     "id": "windows",
-     "text": "Check windows and the entry door",
-     "link": [
-      "guides/rv-window-leaking",
-      "Window leaks"
-     ]
-    },
-    {
-     "id": "jacks",
-     "text": "Run the entry steps and leveling jacks once",
-     "link": [
-      "guides/rv-leveling-jacks-not-working",
-      "Jack help"
-     ],
-     "when": [
-      "jacks"
-     ]
     },
     {
      "id": "frame",
@@ -714,17 +714,6 @@
      ]
     },
     {
-     "id": "brakes",
-     "text": "Electric trailer brakes: unplug the trailer cord from the tow vehicle, pull the breakaway pin and check the brakes hold against a gentle pull. Refit the pin, plug back in, then test the brakes at walking pace",
-     "link": [
-      "guides/trailer-brakes-required",
-      "Brake rules"
-     ],
-     "when": [
-      "towable"
-     ]
-    },
-    {
      "id": "engine",
      "text": "Check oil, coolant, brake fluid, belts, hoses and wipers, and test the brakes before driving",
      "link": [
@@ -766,6 +755,17 @@
      "text": "Check the tow hitch and the towed car's lights",
      "when": [
       "towcar"
+     ]
+    },
+    {
+     "id": "brakes",
+     "text": "Electric trailer brakes: unplug the trailer cord from the tow vehicle, pull the breakaway pin and check the brakes hold against a gentle pull. Refit the pin, plug back in, then test the brakes at walking pace",
+     "link": [
+      "guides/trailer-brakes-required",
+      "Brake rules"
+     ],
+     "when": [
+      "towable"
      ]
     }
    ]

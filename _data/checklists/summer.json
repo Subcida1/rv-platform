@@ -205,6 +205,14 @@
    "name": "Cooling and power",
    "steps": [
     {
+     "id": "acfilter",
+     "text": "Clean or replace the AC filter every two weeks of use",
+     "when": [
+      "ac"
+     ],
+     "aff": "AC filter"
+    },
+    {
      "id": "actest",
      "text": "Test the air conditioner before you need it",
      "when": [
@@ -214,14 +222,6 @@
       "guides/rv-air-conditioner-not-cooling",
       "AC help"
      ]
-    },
-    {
-     "id": "acfilter",
-     "text": "Clean or replace the AC filter every two weeks of use",
-     "when": [
-      "ac"
-     ],
-     "aff": "AC filter"
     },
     {
      "id": "load",

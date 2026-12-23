@@ -134,18 +134,18 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="alarms"> <span>Test the smoke, CO and propane alarms and read their dates</span></label><a href="guides/rv-propane-detector-beeping">Propane alarm</a></div>
 </section>
 <section><h2>Power</h2>
+<div data-step data-when="road"><label><input type="checkbox" data-id="battery"> <span>Read the battery age and look for swelling, leaks and corrosion</span></label></div>
 <div data-step data-when="road"><label><input type="checkbox" data-id="twelve"> <span>On battery only, try the lights, fans, pump and steps</span></label><a href="guides/rv-12-volt-problems">12 volt problems</a></div>
 <div data-step data-when="road"><label><input type="checkbox" data-id="shore"> <span>With the water heater switch off, look at the cord and plug for burn marks, then plug in. Check that the battery voltage climbs, so you know the charger works</span></label><a href="guides/rv-converter-not-charging">Converter guide</a></div>
 <div data-step data-when="pm"><label><input type="checkbox" data-id="shorepm"> <span>With the water heater switch off, look at the cord and plug for burn marks, then plug in</span></label></div>
 <div data-step><label><input type="checkbox" data-id="outlets"> <span>Test every outlet and press the GFCI test buttons</span></label><a href="guides/rv-outlets-not-working">Outlets guide</a></div>
-<div data-step data-when="road"><label><input type="checkbox" data-id="battery"> <span>Read the battery age and look for swelling, leaks and corrosion</span></label></div>
 <div data-step data-when="solar"><label><input type="checkbox" data-id="solar"> <span>Check the solar controller shows power coming in while the sun is on the panels</span></label><a href="guides/rv-solar-not-charging">Solar guide</a></div>
-<div data-step data-when="inverter"><label><input type="checkbox" data-id="inverter"> <span>Unplug from shore power and run a small appliance on the inverter</span></label></div>
-<div data-step data-when="generator"><label><input type="checkbox" data-id="genset"> <span>Outdoors only: start the generator cold, run it under load, and watch for smoke. Note its hours</span></label><a href="guides/rv-generator-not-charging">Generator guide</a></div>
 <div data-step data-when="ac"><label><input type="checkbox" data-id="ac"> <span>Run each air conditioner and check it blows cold</span></label><a href="guides/rv-air-conditioner-not-cooling">AC guide</a></div>
 <div data-step data-when="autolevel"><label><input type="checkbox" data-id="level"> <span>Run the leveling jacks with everyone clear, and look for leaks and bent legs</span></label></div>
 <div data-step data-when="slides"><label><input type="checkbox" data-id="slides"> <span>Run each slide in and out. Watch for jerks, gaps and torn seals, and check the floor under it</span></label><a href="guides/rv-slide-out-not-working">Slide-outs</a></div>
 <div data-step data-when="awning"><label><input type="checkbox" data-id="awning"> <span>Open and close the awning. Look at the fabric, arms and motor</span></label><a href="guides/rv-awning-not-working">Awnings</a></div>
+<div data-step data-when="generator"><label><input type="checkbox" data-id="genset"> <span>Outdoors only: start the generator cold, run it under load, and watch for smoke. Note its hours</span></label><a href="guides/rv-generator-not-charging">Generator guide</a></div>
+<div data-step data-when="inverter"><label><input type="checkbox" data-id="inverter"> <span>Unplug from shore power and run a small appliance on the inverter, then plug back in</span></label></div>
 </section>
 <section><h2>Water</h2>
 <div data-step data-when="road"><label><input type="checkbox" data-id="fill"> <span>Put water in the fresh tank, run the pump, then close every tap. The pump should stop and stay off</span></label><a href="guides/rv-water-pump-wont-prime">Water pump</a></div>
@@ -174,8 +174,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="pm"><label><input type="checkbox" data-id="pmsite"> <span>Ask what it costs and who may move it. Check the skirting, blocking and hookups</span></label></div>
 </section>
 <section><h2>Before you pay</h2>
-<div data-step><label><input type="checkbox" data-id="walkaway"> <span>Be ready to walk away from soft floors, wide wall bubbles, frame cracks, a strong mold smell or a title that does not match</span></label></div>
 <div data-step><label><input type="checkbox" data-id="unseen"> <span>Write down anything you could not test, and price it as if it does not work</span></label></div>
+<div data-step><label><input type="checkbox" data-id="walkaway"> <span>Be ready to walk away from soft floors, wide wall bubbles, frame cracks, a strong mold smell or a title that does not match</span></label></div>
 <div data-step><label><input type="checkbox" data-id="written"> <span>Get the price, and what is included, in writing</span></label></div>
 </section>
 <p><button type="button" class="btn btn-ghost" id="cl-reset">Clear all ticks</button></p>
@@ -216,6 +216,7 @@ function draw(){
   if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  });
  all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
+ all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

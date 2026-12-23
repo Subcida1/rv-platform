@@ -217,7 +217,7 @@
    ]
   },
   {
-   "name": "Park and level",
+   "name": "Park, level and steady it",
    "steps": [
     {
      "id": "brake",
@@ -315,40 +315,11 @@
      "when": [
       "tc"
      ]
-    },
-    {
-     "id": "popraise",
-     "text": "Release the roof latches, raise halfway, check it is even, then raise fully",
-     "when": [
-      "popup"
-     ]
-    },
-    {
-     "id": "popbunks",
-     "text": "Pull out the bunks, set their supports, latch the door and secure the canvas. Hard-sided folding: raise and latch the walls",
-     "when": [
-      "popup"
-     ]
-    },
-    {
-     "id": "poproof",
-     "text": "Raise the pop-up roof once the RV is level, the way its manual says",
-     "when": [
-      "canvas+tc",
-      "canvas+b"
-     ]
-    },
-    {
-     "id": "tentends",
-     "text": "Fold-out tent ends: once it is level and steady, open them and set every support before anyone climbs in",
-     "when": [
-      "tentends"
-     ]
     }
    ]
   },
   {
-   "name": "Hookups",
+   "name": "Hook up",
    "steps": [
     {
      "id": "ems",
@@ -383,31 +354,45 @@
       "Tank help"
      ],
      "aff": "sewer hose, support"
-    },
-    {
-     "id": "alarms",
-     "text": "Test the smoke, CO and propane alarms",
-     "link": [
-      "guides/rv-propane-detector-beeping",
-      "Alarm help"
-     ]
-    },
-    {
-     "id": "propane",
-     "text": "Open the propane valve slowly",
-     "when": [
-      "propane"
-     ],
-     "link": [
-      "guides/rv-propane-leak-test",
-      "Smell gas?"
-     ]
     }
    ]
   },
   {
-   "name": "Inside and out",
+   "name": "Open it up",
    "steps": [
+    {
+     "id": "steps",
+     "text": "Lower the entry steps and check they are solid"
+    },
+    {
+     "id": "popraise",
+     "text": "Release the roof latches, raise halfway, check it is even, then raise fully",
+     "when": [
+      "popup"
+     ]
+    },
+    {
+     "id": "popbunks",
+     "text": "Pull out the bunks, set their supports, latch the door and secure the canvas. Hard-sided folding: raise and latch the walls",
+     "when": [
+      "popup"
+     ]
+    },
+    {
+     "id": "poproof",
+     "text": "Raise the pop-up roof once the RV is level, the way its manual says",
+     "when": [
+      "canvas+tc",
+      "canvas+b"
+     ]
+    },
+    {
+     "id": "tentends",
+     "text": "Fold-out tent ends: once it is level and steady, open them and set every support before anyone climbs in",
+     "when": [
+      "tentends"
+     ]
+    },
     {
      "id": "seats",
      "text": "Move the front seats forward before you run the slides out",
@@ -432,6 +417,30 @@
      "when": [
       "slides"
      ]
+    }
+   ]
+  },
+  {
+   "name": "Turn things on",
+   "steps": [
+    {
+     "id": "alarms",
+     "text": "Test the smoke, CO and propane alarms",
+     "link": [
+      "guides/rv-propane-detector-beeping",
+      "Alarm help"
+     ]
+    },
+    {
+     "id": "propane",
+     "text": "Open the propane valve slowly",
+     "when": [
+      "propane"
+     ],
+     "link": [
+      "guides/rv-propane-leak-test",
+      "Smell gas?"
+     ]
     },
     {
      "id": "fishair",
@@ -449,6 +458,10 @@
      ]
     },
     {
+     "id": "leaks",
+     "text": "Run each tap and look under sinks for leaks"
+    },
+    {
      "id": "heater",
      "text": "Run a hot tap until water flows steadily, then turn the water heater on",
      "when": [
@@ -458,15 +471,12 @@
       "guides/rv-water-heater-not-heating",
       "Heater help"
      ]
-    },
-    {
-     "id": "leaks",
-     "text": "Run each tap and look under sinks for leaks"
-    },
-    {
-     "id": "steps",
-     "text": "Lower the entry steps and check they are solid"
-    },
+    }
+   ]
+  },
+  {
+   "name": "Set up camp",
+   "steps": [
     {
      "id": "awning",
      "text": "Put out the awning, and bring it in for wind, storms or when you leave",
@@ -479,17 +489,17 @@
      ]
     },
     {
-     "id": "genexh",
-     "text": "If you run the generator, keep its exhaust away from windows and neighbors, with CO alarms working",
-     "when": [
-      "generator"
-     ]
-    },
-    {
      "id": "ramp",
      "text": "Toy hauler patio: with the RV level and any stabilizers down, attach and clip both ramp cables, set any support legs, and latch the side step and railings before anyone goes on it. Stay under the patio weight limit in your manual",
      "when": [
       "th"
+     ]
+    },
+    {
+     "id": "genexh",
+     "text": "If you run the generator, keep its exhaust away from windows and neighbors, with CO alarms working",
+     "when": [
+      "generator"
      ]
     },
     {

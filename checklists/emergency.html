@@ -116,8 +116,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <section><h2>Only if there is time</h2>
 <div data-step><label><input type="checkbox" data-id="people"> <span>People, pets, medicine and the go bag go in the vehicle first. If you hear thunder, skip the outside jobs and get to shelter</span></label></div>
 <div data-step data-when="awning"><label><input type="checkbox" data-id="awning"> <span>Bring in the awning, and lock it</span></label></div>
-<div data-step data-when="slides"><label><input type="checkbox" data-id="slides"> <span>Bring the slides in, if it is safe</span></label></div>
 <div data-step><label><input type="checkbox" data-id="loose"> <span>Put away chairs, grills and anything that can blow or burn</span></label></div>
+<div data-step data-when="slides"><label><input type="checkbox" data-id="slides"> <span>Bring the slides in, if it is safe</span></label></div>
 <div data-step><label><input type="checkbox" data-id="closed"> <span>Close every window, vent and door</span></label></div>
 <div data-step data-when="flood+road"><label><input type="checkbox" data-id="tanks"> <span>Empty the waste tanks if you have hours to spare</span></label></div>
 <div data-step data-when="propane"><label><input type="checkbox" data-id="propane"> <span>Turn off appliances and close the propane valve at the tank</span></label></div>
@@ -182,6 +182,7 @@ function draw(){
   if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  });
  all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
+ all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

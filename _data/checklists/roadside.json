@@ -195,10 +195,6 @@
    "name": "If something goes wrong",
    "steps": [
     {
-     "id": "slow",
-     "text": "Hazard lights on. Ease off the gas, brake gently and get as far off the road as you can. Drive on a flat if you must to reach a safe spot"
-    },
-    {
      "id": "blowout",
      "text": "Tire blows: hold the wheel firmly, do not hit the brakes, and let it slow down"
     },
@@ -219,6 +215,10 @@
      "when": [
       "airbrake"
      ]
+    },
+    {
+     "id": "slow",
+     "text": "Hazard lights on. Ease off the gas, brake gently and get as far off the road as you can. Drive on a flat if you must to reach a safe spot"
     }
    ]
   },
@@ -292,6 +292,10 @@
      ]
     },
     {
+     "id": "damage",
+     "text": "Look for damage the tire did to wires, propane lines, plumbing or the brakes"
+    },
+    {
      "id": "chock",
      "text": "Chock the wheels on the other side before you jack",
      "aff": "wheel chocks"
@@ -316,10 +320,6 @@
       "guides/rv-tire-replacement",
       "Tire replacement"
      ]
-    },
-    {
-     "id": "damage",
-     "text": "Look for damage the tire did to wires, propane lines, plumbing or the brakes"
     }
    ]
   },

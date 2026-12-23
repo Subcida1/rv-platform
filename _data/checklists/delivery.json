@@ -568,6 +568,13 @@
      ]
     },
     {
+     "id": "air",
+     "text": "Have the dealer walk you through the daily air brake check",
+     "when": [
+      "airbrake"
+     ]
+    },
+    {
      "id": "drive",
      "text": "Test drive it. Set the mirrors, and find the jack, fuses and dash controls",
      "when": [
@@ -576,13 +583,6 @@
      "link": [
       "guides/rv-driving-motorhome",
       "Driving a motorhome"
-     ]
-    },
-    {
-     "id": "air",
-     "text": "Have the dealer walk you through the daily air brake check",
-     "when": [
-      "airbrake"
      ]
     },
     {
