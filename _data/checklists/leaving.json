@@ -630,8 +630,23 @@
      ]
     },
     {
+     "id": "latch",
+     "text": "Last walk through inside: nothing loose, and every cabinet, drawer, fridge and shower door latched",
+     "when": [
+      "!popup"
+     ]
+    },
+    {
+     "id": "stepsin",
+     "text": "Check the entry steps are in",
+     "link": [
+      "guides/rv-entry-steps-not-working",
+      "Step help"
+     ]
+    },
+    {
      "id": "chocks",
-     "text": "Pull forward off any leveling blocks, then pick up the blocks and chocks",
+     "text": "Remove the wheel chocks, with the parking brake on. Then pull forward off any leveling blocks and pick them up",
      "aff": "chocks, blocks"
     },
     {
@@ -663,21 +678,6 @@
     {
      "id": "bays",
      "text": "Latch and lock every outside compartment"
-    },
-    {
-     "id": "latch",
-     "text": "Last walk through inside: nothing loose, and every cabinet, drawer, fridge and shower door latched",
-     "when": [
-      "!popup"
-     ]
-    },
-    {
-     "id": "stepsin",
-     "text": "Check the entry steps are in",
-     "link": [
-      "guides/rv-entry-steps-not-working",
-      "Step help"
-     ]
     },
     {
      "id": "walk",
