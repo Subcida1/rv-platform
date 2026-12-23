@@ -18,7 +18,7 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
+     "Travel trailer, hybrid or teardrop",
      "towable road"
     ],
     [
@@ -33,7 +33,7 @@
     ],
     [
      "popup",
-     "Pop-up or folding",
+     "Pop-up, A-frame or folding",
      "popup towable road"
     ],
     [
@@ -43,12 +43,12 @@
     ],
     [
      "b",
-     "Camper van",
+     "Camper van (Class B)",
      "motorhome road"
     ],
     [
      "c",
-     "Class C",
+     "Class C, B+ or Super C",
      "motorhome road"
     ],
     [
@@ -110,6 +110,22 @@
   [
    "fuel",
    "Toy hauler fuel station"
+  ],
+  [
+   "aquahot",
+   "Aqua-Hot heating"
+  ],
+  [
+   "alde",
+   "Alde heating"
+  ],
+  [
+   "truma",
+   "Truma Combi heater"
+  ],
+  [
+   "fishhouse",
+   "Fish house or drop-down frame"
   ]
  ],
  "gear": [
@@ -144,6 +160,15 @@
    "name": "Look for winter damage",
    "steps": [
     {
+     "id": "popup",
+     "text": "With the wheels chocked and the RV steady, raise the roof. Check canvas for mildew and tears, and lubricate lifts and bunk slides as your manual says",
+     "when": [
+      "canvas",
+      "popup"
+     ],
+     "aff": "canvas cleaner, lift lubricant"
+    },
+    {
      "id": "stains",
      "text": "Check ceilings and walls for stains, soft spots and bubbles",
      "link": [
@@ -153,11 +178,18 @@
     },
     {
      "id": "mice",
-     "text": "Look for mice and nests. Do not sweep or vacuum droppings: air out, wear gloves and soak them first"
+     "text": "Look for mice and nests. Do not sweep or vacuum droppings. Air out for 30 minutes, wear gloves, soak them with disinfectant for 5 minutes, then wipe up"
     },
     {
      "id": "vents",
      "text": "Clear nests from the furnace, water heater and fridge vents"
+    },
+    {
+     "id": "genplug",
+     "text": "Take the storage plug or cover off the generator exhaust before you start it",
+     "when": [
+      "generator"
+     ]
     },
     {
      "id": "freeze",
@@ -190,6 +222,13 @@
      "aff": "anode rod, drain plug"
     },
     {
+     "id": "truma",
+     "text": "Truma Combi: close its drain valve before you add water",
+     "when": [
+      "truma"
+     ]
+    },
+    {
      "id": "flush",
      "text": "Fill the fresh tank if fitted, or connect water, and run cold then hot at every tap, shower, toilet, ice maker and washer line until clear",
      "link": [
@@ -209,6 +248,13 @@
      ],
      "when": [
       "air"
+     ]
+    },
+    {
+     "id": "aqbleach",
+     "text": "Aqua-Hot: do not let bleach sit in its water lines. It can ruin the heater. Follow its own disinfecting instructions for the next step",
+     "when": [
+      "aquahot"
      ]
     },
     {
@@ -234,6 +280,14 @@
      "link": [
       "guides/rv-water-pump-wont-prime",
       "Pump help"
+     ]
+    },
+    {
+     "id": "hydfluid",
+     "text": "Check the heating fluid level the way the heater maker says. Never open a hot tank",
+     "when": [
+      "aquahot",
+      "alde"
      ]
     },
     {
@@ -334,12 +388,8 @@
      "text": "Check cylinders for rust, dents or leaks. Portable cylinders need requalifying 12 years after manufacture, then every 5 to 12 years depending on the stamp"
     },
     {
-     "id": "leak",
-     "text": "With appliances off, open the valve slowly and soap test. Bubbles: close it and light nothing",
-     "link": [
-      "guides/rv-propane-leak-test",
-      "How to leak test"
-     ]
+     "id": "hoses",
+     "text": "Check propane hoses and fittings for wear and cracks"
     },
     {
      "id": "alarms",
@@ -356,8 +406,12 @@
      "aff": "fire extinguisher"
     },
     {
-     "id": "hoses",
-     "text": "Check propane hoses and fittings for wear and cracks"
+     "id": "leak",
+     "text": "With appliances off, open the valve slowly and soap test. Bubbles: close it and light nothing",
+     "link": [
+      "guides/rv-propane-leak-test",
+      "How to leak test"
+     ]
     }
    ]
   },
@@ -403,7 +457,7 @@
     },
     {
      "id": "gen",
-     "text": "Check generator oil and exhaust, then run it under load",
+     "text": "Check generator oil and exhaust, then run it under load, outdoors only",
      "link": [
       "guides/rv-generator-not-charging",
       "Generator help"
@@ -485,13 +539,22 @@
      ]
     },
     {
-     "id": "popup",
-     "text": "Raise the roof, check canvas for mildew and tears, and lubricate lifts and bunk slides as your manual says",
+     "id": "frame",
+     "text": "With the wheels chocked, look underneath for rust, cracked welds and loose wires. Never crawl under an RV held up by jacks",
      "when": [
-      "canvas",
-      "popup"
+      "road"
      ],
-     "aff": "canvas cleaner, lift lubricant"
+     "link": [
+      "guides/rv-frame-cracks",
+      "Frame cracks"
+     ]
+    },
+    {
+     "id": "fish",
+     "text": "Check every winch, cable and clamp, or the pump, hoses and fluid, before you raise or lower the frame",
+     "when": [
+      "fishhouse"
+     ]
     },
     {
      "id": "under",

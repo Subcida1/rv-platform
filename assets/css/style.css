@@ -5669,3 +5669,13 @@ details.g-sec{margin:0}
    so sighted readers see only "Runs on 12 V". The class was in the script with no rule, so the
    name showed on screen too; the prerendered list (2026-12-19) put it where verify.py could see it. */
 .ldg-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Checklist hub (/checklists/). */
+.clx{max-width:720px}.clx h2{font-size:1.05rem;margin:28px 0 8px}
+.clx-list{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.clx-row{display:flex;align-items:center;gap:12px;padding:14px 16px;min-height:64px;text-decoration:none;color:inherit}
+.clx-row+.clx-row{border-top:1px solid var(--line)}
+.clx-row>span:first-child{flex:1;display:block}.clx-row b{display:block}.clx-row small{opacity:.7;font-size:.88rem}
+.clx-done{font-style:normal;font-size:.8rem;opacity:.7;white-space:nowrap}.clx-go{font-size:1.4rem;opacity:.5}
+.clx-now{display:block;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:14px;padding:18px;text-decoration:none;color:inherit}
+.clx-now small{display:block;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;opacity:.7}.clx-now b{display:block;font-size:1.25rem;margin:4px 0}

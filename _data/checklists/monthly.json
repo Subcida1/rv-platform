@@ -18,7 +18,7 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
+     "Travel trailer, hybrid or teardrop",
      "towable road"
     ],
     [
@@ -33,7 +33,7 @@
     ],
     [
      "popup",
-     "Pop-up or folding",
+     "Pop-up, A-frame or folding",
      "popup towable road"
     ],
     [
@@ -43,12 +43,12 @@
     ],
     [
      "b",
-     "Camper van",
+     "Camper van (Class B)",
      "motorhome road"
     ],
     [
      "c",
-     "Class C",
+     "Class C, B+ or Super C",
      "motorhome road"
     ],
     [
@@ -60,6 +60,36 @@
      "pm",
      "Park model",
      "pm"
+    ]
+   ]
+  },
+  {
+   "key": "place",
+   "label": "Where is the RV?",
+   "choices": [
+    [
+     "mild",
+     "Mild and dry"
+    ],
+    [
+     "wet",
+     "Damp or rainy",
+     "damp"
+    ],
+    [
+     "coast",
+     "On the coast",
+     "damp salt"
+    ],
+    [
+     "winterroad",
+     "Salted winter roads",
+     "salt"
+    ],
+    [
+     "desert",
+     "Desert or dusty",
+     "dust"
     ]
    ]
   }
@@ -84,6 +114,18 @@
   [
    "heat",
    "It is heating season"
+  ],
+  [
+   "aquahot",
+   "Aqua-Hot heating"
+  ],
+  [
+   "alde",
+   "Alde heating"
+  ],
+  [
+   "fishhouse",
+   "Fish house or drop-down frame"
   ]
  ],
  "gear": [
@@ -152,6 +194,11 @@
       "guides/rv-condensation-inside",
       "Condensation"
      ]
+    },
+    {
+     "id": "pests",
+     "text": "Look for droppings, chewed wires and nests. Seal gaps around pipes and cords, but never block a vent",
+     "aff": "steel wool, traps"
     }
    ]
   },
@@ -160,7 +207,7 @@
    "steps": [
     {
      "id": "battery",
-     "text": "Check the house battery charge (a rested, full lead-acid or AGM reads 12.7 volts). Top up flooded batteries with distilled water",
+     "text": "Check the house battery charge (a rested, full lead-acid or AGM reads 12.7 volts). Top up flooded batteries with distilled water. Wear gloves and eye protection",
      "link": [
       "guides/rv-battery-not-charging",
       "Battery help"
@@ -242,6 +289,67 @@
      "aff": "tire gauge, inflator",
      "when": [
       "road"
+     ]
+    },
+    {
+     "id": "aqlevel",
+     "text": "Aqua-Hot: right after the burner cycles off, look at the expansion tank. It should be at the HOT mark. Do not open the cap while it is hot",
+     "when": [
+      "aquahot"
+     ]
+    },
+    {
+     "id": "aldelevel",
+     "text": "Alde: with the system cold, check the fluid sits just above the minimum mark",
+     "when": [
+      "alde"
+     ]
+    },
+    {
+     "id": "fish",
+     "text": "Fish house with cable winches: raise and lower it, and grease the winch shaft as your manual says. Stand clear of the hitch, wheels and frame",
+     "when": [
+      "fishhouse"
+     ],
+     "aff": "grease gun"
+    }
+   ]
+  },
+  {
+   "name": "Damp, salt and dust",
+   "steps": [
+    {
+     "id": "humid",
+     "text": "Check indoor humidity. Keep it below 60%, and between 30 and 50% if you can",
+     "when": [
+      "damp"
+     ],
+     "link": [
+      "guides/rv-condensation-inside",
+      "Condensation inside"
+     ],
+     "aff": "humidity meter, dehumidifier"
+    },
+    {
+     "id": "mold",
+     "text": "Look behind cushions, under mattresses and in closets for damp or mold. Dry wet spots within 24 to 48 hours and fix the leak",
+     "when": [
+      "damp"
+     ]
+    },
+    {
+     "id": "wash",
+     "text": "Wash the outside, then rinse underneath with fresh water. Rinse again after a beach trip or salted roads",
+     "when": [
+      "salt"
+     ],
+     "aff": "RV wash"
+    },
+    {
+     "id": "dust",
+     "text": "If you have a generator, clean dust out of its compartment and check its air filter",
+     "when": [
+      "dust"
      ]
     }
    ]

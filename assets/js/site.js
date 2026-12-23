@@ -366,7 +366,7 @@
  mmGroup('Checklists', 'checklists/', [['All checklists', 'checklists/'],
    ['Leaving camp', 'checklists/leaving'], ['Arriving at camp', 'checklists/arriving'],
    ['Spring', 'checklists/spring'], ['Summer', 'checklists/summer'], ['Winterize', 'checklists/winterize'],
-   ['Monthly', 'checklists/monthly'], ['Every three months', 'checklists/quarterly'], ['Yearly', 'checklists/yearly']]) +
+   ['Monthly', 'checklists/monthly'], ['Every three months', 'checklists/quarterly'], ['Yearly', 'checklists/yearly'], ['Boondocking', 'checklists/boondocking'], ['Living in the cold', 'checklists/cold-living'], ['Storage', 'checklists/storage'], ['Used RV inspection', 'checklists/inspection'], ['New RV walkthrough', 'checklists/delivery'], ['Roadside', 'checklists/roadside'], ['Get out fast', 'checklists/emergency']]) +
  mmGroup('Parts', rt.parts, [['Every RV part', rt.parts],
    ['Towing and running gear', rt.parts + '#towing-and-running-gear'],
    ['Power and electrical', rt.parts + '#power-and-electrical'],

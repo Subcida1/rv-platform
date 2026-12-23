@@ -8,7 +8,7 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
+     "Travel trailer, hybrid or teardrop",
      "towable road"
     ],
     [
@@ -23,7 +23,7 @@
     ],
     [
      "popup",
-     "Pop-up or folding",
+     "Pop-up, A-frame or folding",
      "popup towable road"
     ],
     [
@@ -33,12 +33,12 @@
     ],
     [
      "b",
-     "Camper van",
+     "Camper van (Class B)",
      "motorhome road"
     ],
     [
      "c",
-     "Class C",
+     "Class C, B+ or Super C",
      "motorhome road"
     ],
     [
@@ -78,7 +78,7 @@
     ],
     [
      "tankless",
-     "Tankless"
+     "Tankless or Truma"
     ],
     [
      "hydronic",
@@ -175,7 +175,7 @@
   },
   {
    "item": "1-1/16 inch socket",
-   "note": "Fits the anode rod or drain plug on many tank heaters.",
+   "note": "Fits many anode rods. Drain plugs on other tank heaters are often smaller.",
    "when": [
     "tank"
    ]
@@ -319,7 +319,7 @@
     },
     {
      "id": "relief",
-     "text": "Leave the pressure relief valve open until spring",
+     "text": "Leave the pressure relief valve open until spring. No bypass: close it before you pump antifreeze or add air, release the pressure afterward, then leave it open",
      "when": [
       "tank"
      ]
@@ -393,7 +393,7 @@
     },
     {
      "id": "air-plug",
-     "text": "Fit the blow-out plug and regulator. Use your maker's pressure, or 30 psi if you don't know it, and never above 50 psi. No air through a Truma heater",
+     "text": "Fit the blow-out plug and regulator. Use your maker's pressure, or 30 psi if you don't know it, and never above 50 psi. Tank heater not bypassed: never above 30 psi. No air through a Truma heater",
      "when": [
       "air"
      ],
@@ -525,6 +525,13 @@
      "aff": "propane leak detector"
     },
     {
+     "id": "solar",
+     "text": "Before you disconnect the battery, set solar for storage the way your controller maker says",
+     "when": [
+      "solar"
+     ]
+    },
+    {
      "id": "battery",
      "text": "Charge and store the battery",
      "link": [
@@ -534,6 +541,13 @@
      "aff": "battery tender, disconnect switch",
      "when": [
       "road"
+     ]
+    },
+    {
+     "id": "disconnect",
+     "text": "Turn off both the house and engine battery disconnects, unless a charger made for storage is looking after them",
+     "when": [
+      "motorhome"
      ]
     }
    ]
@@ -551,13 +565,35 @@
      "aff": "moisture absorber"
     },
     {
+     "id": "damp",
+     "text": "Leave cabinets and closets open so air can move. In a damp climate, use a moisture absorber, or a dehumidifier that drains outside if there is power",
+     "aff": "moisture absorber, dehumidifier"
+    },
+    {
      "id": "covers",
-     "text": "Cover outside appliance vents to keep out bugs and mice",
+     "text": "Cover outside appliance vents to keep out bugs and mice. Tag the controls so nobody lights an appliance with a vent covered",
      "aff": "vent covers"
     },
     {
+     "id": "gaps",
+     "text": "Seal gaps where mice could get in around pipes and cords. Never block a vent or drain hole",
+     "aff": "steel wool, sealant"
+    },
+    {
+     "id": "accover",
+     "text": "Cover the roof air conditioner, if fitted, and any tires that sit in the sun",
+     "aff": "AC cover, tire covers"
+    },
+    {
      "id": "shut",
-     "text": "Close shades, windows and roof vents"
+     "text": "Close shades, windows and roof vents, unless your maker says to leave one cracked under a vent cover"
+    },
+    {
+     "id": "stabs",
+     "text": "Do not leave the RV standing on its stabilizer jacks for storage",
+     "when": [
+      "towable"
+     ]
     },
     {
      "id": "canvas",
@@ -569,7 +605,7 @@
     },
     {
      "id": "generator",
-     "text": "Winterize the generator as its manual says",
+     "text": "Winterize the generator as its manual says, including oil and fuel stabilizer",
      "when": [
       "generator"
      ],
@@ -588,13 +624,6 @@
      "when": [
       "lithium"
      ]
-    },
-    {
-     "id": "solar",
-     "text": "Set solar for storage the way your controller maker says",
-     "when": [
-      "solar"
-     ]
     }
    ]
   },
@@ -607,7 +636,7 @@
     },
     {
      "id": "snow",
-     "text": "Keep heavy snow and ice off the roof",
+     "text": "Keep heavy snow and ice off the roof (from the ground)",
      "link": [
       "guides/roof-snow-load",
       "Roof snow load"
@@ -617,6 +646,13 @@
      "id": "charge",
      "text": "Check the battery monthly and recharge a lead-acid battery at 80% or less",
      "aff": "battery tender",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "plugged",
+     "text": "Do not leave it plugged in all winter unless your charger is made for that",
      "when": [
       "road"
      ]

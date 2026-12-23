@@ -68,20 +68,11 @@ document.getElementById('cl-reset').addEventListener('click',function(){all('[da
 draw();
 })();</script>"""
 
-HUB = [("Travel days", [("leaving", "Leaving camp", "Secure, unhook, hitch and check"), ("arriving", "Arriving at camp", "Level, chock and hook up")]),
-       ("By season", [("spring", "Spring", "Wake it up after storage"), ("summer", "Summer", "Heat, power, tires and pets"), ("winterize", "Winterize", "Drain and protect before a freeze")]),
-       ("Upkeep", [("monthly", "Monthly", "Alarms, battery, outlets"), ("quarterly", "Every three months", "Seals, locks and moving parts"), ("yearly", "Yearly", "Roof, propane, tires and bearings")])]
-
-HUB_STYLE = """<style>
-.clx{max-width:720px}.clx h2{font-size:1.05rem;margin:28px 0 8px}
-.clx-list{border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.clx-row{display:flex;align-items:center;gap:12px;padding:14px 16px;min-height:64px;text-decoration:none;color:inherit}
-.clx-row+.clx-row{border-top:1px solid var(--line)}
-.clx-row>span:first-child{flex:1;display:block}.clx-row b{display:block}.clx-row small{opacity:.7;font-size:.88rem}
-.clx-done{font-style:normal;font-size:.8rem;opacity:.7;white-space:nowrap}.clx-go{font-size:1.4rem;opacity:.5}
-.clx-now{display:block;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:14px;padding:18px;text-decoration:none;color:inherit}
-.clx-now small{display:block;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;opacity:.7}.clx-now b{display:block;font-size:1.25rem;margin:4px 0}
-</style>"""
+HUB = [("Travel days", [("leaving", "Leaving camp", "Secure, unhook, hitch and check"), ("arriving", "Arriving at camp", "Level, chock and hook up"), ("boondocking", "Boondocking", "Water, power and waste with no hookups")]),
+       ("By season", [("spring", "Spring", "Wake it up after storage"), ("summer", "Summer", "Heat, power, tires and pets"), ("winterize", "Winterize", "Drain and protect before a freeze"), ("cold-living", "Living in the cold", "Stay warm and unfrozen while you use it")]),
+       ("Upkeep", [("monthly", "Monthly", "Alarms, battery, outlets"), ("quarterly", "Every three months", "Seals, locks and moving parts"), ("yearly", "Yearly", "Roof, propane, tires and bearings"), ("storage", "Storage", "Put it away and bring it back")]),
+       ("Buying", [("inspection", "Used RV inspection", "Check it before you pay"), ("delivery", "New RV walkthrough", "Make the dealer show everything")]),
+       ("When things go wrong", [("roadside", "Roadside", "Kit, flat tires and breakdowns"), ("emergency", "Get out fast", "Storm, flood and wildfire")])]
 
 HUB_SCRIPT = """<script>(function(){
 var m=new Date().getMonth(),n=m>=2&&m<=4?['spring','Right now: spring','Wake up your RV','Check it over before the first trip.']:m>=5&&m<=7?['summer','Right now: summer','Beat the heat','Cooling, power, tires and pets.']:null;
@@ -104,7 +95,7 @@ def hub_body():
 def main():
     tpl = (ROOT / "guides/winterize-plumbing.html").read_text(encoding="utf-8")
     lists = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((ROOT / "_data/checklists").glob("*.json"))]
-    hub = {"id": "", "title": "RV checklists", "desc": "Free tick-off RV checklists for leaving camp, arriving, spring, summer, winterizing and monthly, quarterly and yearly upkeep, matched to your RV."}
+    hub = {"id": "", "title": "RV checklists", "desc": "Free tick-off RV checklists for travel days, every season, upkeep, storage, buying, roadside trouble and emergencies, each one matched to your own RV."}
     for d in lists + [hub]:
         url = "https://originrv.com/checklists/" + d["id"]
         head, rest = tpl.split("</head>", 1)
@@ -116,7 +107,7 @@ def main():
         head = head.replace('content="article"', 'content="website"')
         top = rest.split('<main id="main">', 1)[0]
         tail = rest.split("</main>", 1)[1]
-        page = head + (STYLE if d["id"] else HUB_STYLE) + "\n</head>" + top + '<main id="main">\n' + (body(d) if d["id"] else hub_body()) + "\n</main>" + tail.replace("</body>", (SCRIPT % d["id"] if d["id"] else HUB_SCRIPT) + "\n</body>")
+        page = head + (STYLE if d["id"] else "") + "\n</head>" + top + '<main id="main">\n' + (body(d) if d["id"] else hub_body()) + "\n</main>" + tail.replace("</body>", (SCRIPT % d["id"] if d["id"] else HUB_SCRIPT) + "\n</body>")
         out = ROOT / "checklists" / ((d["id"] or "index") + ".html")
         out.write_text(page, encoding="utf-8")
         print("wrote", out.relative_to(ROOT))

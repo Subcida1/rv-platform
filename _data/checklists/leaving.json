@@ -18,7 +18,7 @@
    "choices": [
     [
      "tt",
-     "Travel trailer",
+     "Travel trailer, hybrid or teardrop",
      "towable road"
     ],
     [
@@ -33,7 +33,7 @@
     ],
     [
      "popup",
-     "Pop-up or folding",
+     "Pop-up, A-frame or folding",
      "popup towable road"
     ],
     [
@@ -43,12 +43,12 @@
     ],
     [
      "b",
-     "Camper van",
+     "Camper van (Class B)",
      "motorhome road"
     ],
     [
      "c",
-     "Class C",
+     "Class C, B+ or Super C",
      "motorhome road"
     ],
     [
@@ -82,6 +82,20 @@
     [
      "notoilet",
      "None"
+    ]
+   ]
+  },
+  {
+   "key": "route",
+   "label": "What is the road like?",
+   "choices": [
+    [
+     "flat",
+     "Mostly flat"
+    ],
+    [
+     "mountain",
+     "Mountain grades"
     ]
    ]
   }
@@ -122,6 +136,26 @@
   [
    "generator",
    "Generator"
+  ],
+  [
+   "dropbed",
+   "Drop-down or lift bed"
+  ],
+  [
+   "resfridge",
+   "Residential fridge"
+  ],
+  [
+   "laundry",
+   "Washer, dryer or dishwasher"
+  ],
+  [
+   "fishhouse",
+   "Fish house or drop-down frame"
+  ],
+  [
+   "tentends",
+   "Fold-out tent ends"
   ]
  ],
  "gear": [
@@ -159,6 +193,20 @@
     {
      "id": "stove",
      "text": "Cover the stove, stow the table and lock the TV arm"
+    },
+    {
+     "id": "dropbed",
+     "text": "Raise the drop-down bed and lock it before driving",
+     "when": [
+      "dropbed"
+     ]
+    },
+    {
+     "id": "laundry",
+     "text": "Turn off the washer and dryer. Lock the dishwasher shut for travel",
+     "when": [
+      "laundry"
+     ]
     },
     {
      "id": "heat",
@@ -215,7 +263,7 @@
     },
     {
      "id": "inverter",
-     "text": "Set the inverter the way its manual says, and turn it off if nothing will be charging the battery",
+     "text": "Set the inverter the way its manual says. Turn it off if nothing will be charging the battery, unless it runs a residential fridge",
      "when": [
       "inverter"
      ],
@@ -225,14 +273,29 @@
      ]
     },
     {
+     "id": "resfridge",
+     "text": "Residential fridge: leave its inverter on while you drive so it stays cold, and check the doors are latched",
+     "when": [
+      "resfridge"
+     ],
+     "aff": "fridge door latch"
+    },
+    {
      "id": "slidesin",
-     "text": "Clear the floor and slide roofs, run the slides in and check they are fully in",
+     "text": "Clear the floor and slide roofs, and close the windows in the slide room. After rain, let water run off the slide roof as your manual says. Motorhome: move the front seats forward. Run the slides in and check they are fully in",
      "when": [
       "slides"
      ],
      "link": [
       "guides/rv-slide-out-not-working",
       "Slide help"
+     ]
+    },
+    {
+     "id": "schwintek",
+     "text": "In-wall slides (Schwintek): keep holding the switch for a few seconds after the room stops, until the motors shut off",
+     "when": [
+      "slides"
      ]
     }
    ]
@@ -320,9 +383,16 @@
     },
     {
      "id": "popclose",
-     "text": "Clear the counters, stow the door, slide the bunks in and lock them, then lower the roof, tucking the canvas in as you go. Fasten every roof latch",
+     "text": "Clear the counters, put the flip-up kitchen in its travel position, and empty any storage hung from the roof. Stow the door, take out the bed braces, slide the bunks in and lock them. Lower the roof, tucking the canvas in as you go. Fasten every roof latch",
      "when": [
       "popup"
+     ]
+    },
+    {
+     "id": "tentends",
+     "text": "Fold-out tent ends: sweep them out, dry the canvas if you can, then fold them in and latch them",
+     "when": [
+      "tentends"
      ]
     },
     {
@@ -353,6 +423,13 @@
      ]
     },
     {
+     "id": "fish",
+     "text": "Fish house: check the cables and clamps. Raise both side winches first, then the hitch winch. Chock the wheels as soon as they carry the weight. Fit the hitch and spring safety pins, then take the tension off every cable. Hydraulic: raise it, fit the hitch pin, look for leaks, then unplug the remote and stow it. Stand clear of the hitch, wheels and frame",
+     "when": [
+      "fishhouse"
+     ]
+    },
+    {
      "id": "bumper",
      "text": "Bumper pull: with the trailer chocked, lower the coupler onto the ball, latch and pin it, then lift slightly with the jack to check it holds. Connect the breakaway cable, crossed safety chains and plug, fit any weight distribution bars, then raise the jack fully",
      "when": [
@@ -379,7 +456,7 @@
     },
     {
      "id": "toys",
-     "text": "Toy hauler: load only when hitched and chocked, with the rear stabilizers down. Stow the patio rails and raise and pin the bed first. Strap toys and fuel cans to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open",
+     "text": "Toy hauler: load only when hitched and chocked, with the rear stabilizers lowered again. Stow the patio rails and raise and pin the bed first. Strap toys and fuel cans to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open",
      "when": [
       "th"
      ],
@@ -405,6 +482,14 @@
      ]
     },
     {
+     "id": "droplegs",
+     "text": "Fifth wheel legs with drop pins: once hitched and raised, pull the pins, slide the inner legs up and check each pin latches",
+     "when": [
+      "fw",
+      "th"
+     ]
+    },
+    {
      "id": "fluids",
      "text": "Check engine oil and coolant and look under for drips",
      "when": [
@@ -423,6 +508,17 @@
      "text": "Check the air suspension is back at ride height",
      "when": [
       "airbrake"
+     ]
+    },
+    {
+     "id": "mtroute",
+     "text": "Check the route for grade, length and width limits, and leave with more than half a tank of fuel",
+     "when": [
+      "mountain"
+     ],
+     "link": [
+      "guides/rv-trip-planner",
+      "Trip planner"
      ]
     },
     {
@@ -483,6 +579,40 @@
     {
      "id": "recheck",
      "text": "Stop after a few miles and recheck the hitch, latches, tires and straps"
+    }
+   ]
+  },
+  {
+   "name": "On mountain grades",
+   "steps": [
+    {
+     "id": "mtdown",
+     "text": "Slow down and shift to a lower gear before the descent starts. Do not ride the brakes",
+     "when": [
+      "mountain"
+     ],
+     "link": [
+      "guides/trailer-brake-adjustment",
+      "Trailer brakes"
+     ]
+    },
+    {
+     "id": "mtup",
+     "text": "On a long climb, shift down and watch the engine temperature. Turning off the AC eases the load",
+     "when": [
+      "mountain"
+     ],
+     "link": [
+      "guides/rv-engine-overheating",
+      "Engine overheating"
+     ]
+    },
+    {
+     "id": "mthot",
+     "text": "Brakes soft or smelling hot: pull over somewhere safe and let them cool for 10 to 20 minutes. If they still feel wrong, do not drive on",
+     "when": [
+      "mountain"
+     ]
     }
    ]
   }

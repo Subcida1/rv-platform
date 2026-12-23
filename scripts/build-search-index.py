@@ -142,6 +142,13 @@ def pages():
         ("checklists/summer.html", "RV summer checklist", "checklist summer"),
         ("checklists/monthly.html", "RV monthly checklist", "checklist monthly"),
         ("checklists/quarterly.html", "RV quarterly checklist", "checklist quarterly"),
+        ("checklists/boondocking.html", "Boondocking checklist", "checklist boondocking"),
+        ("checklists/cold-living.html", "Living in the cold checklist", "checklist cold-living"),
+        ("checklists/storage.html", "Storage checklist", "checklist storage"),
+        ("checklists/inspection.html", "Used RV inspection checklist", "checklist inspection"),
+        ("checklists/delivery.html", "New RV walkthrough checklist", "checklist delivery"),
+        ("checklists/roadside.html", "Roadside checklist", "checklist roadside"),
+        ("checklists/emergency.html", "Get out fast checklist", "checklist emergency"),
         ("checklists/yearly.html", "RV annual checklist", "checklist yearly"),
 
     ]:

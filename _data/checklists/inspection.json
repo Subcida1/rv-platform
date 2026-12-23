@@ -1,0 +1,656 @@
+{
+ "id": "inspection",
+ "title": "Used RV inspection checklist",
+ "desc": "Tick-off used RV inspection checklist: check the title, roof, walls, frame, water, power, propane, tires and brakes before you pay for a used RV.",
+ "back": [
+  "tools/rv-recall-lookup",
+  "Recall lookup"
+ ],
+ "warn": [
+  "An RV can roll or drop on you, and leaking propane can explode.",
+  "Chock the wheels, never crawl under an RV held up by jacks, and light nothing until the propane passes a leak test."
+ ],
+ "after": "For a costly RV, pay an independent inspector as well, one the seller did not pick. <a href=\"/directory/\">Find an RV technician</a>. Buying new? Use the <a href=\"checklists/delivery\">new RV walkthrough</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What do you have?",
+   "choices": [
+    [
+     "tt",
+     "Travel trailer, hybrid or teardrop",
+     "towable road"
+    ],
+    [
+     "fw",
+     "Fifth wheel",
+     "towable road"
+    ],
+    [
+     "th",
+     "Toy hauler",
+     "towable road"
+    ],
+    [
+     "popup",
+     "Pop-up, A-frame or folding",
+     "popup towable road"
+    ],
+    [
+     "tc",
+     "Truck camper",
+     "road"
+    ],
+    [
+     "b",
+     "Camper van (Class B)",
+     "motorhome road"
+    ],
+    [
+     "c",
+     "Class C, B+ or Super C",
+     "motorhome road"
+    ],
+    [
+     "a",
+     "Class A",
+     "motorhome road"
+    ],
+    [
+     "pm",
+     "Park model",
+     "pm"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "slides",
+   "Slide-outs"
+  ],
+  [
+   "awning",
+   "Awning"
+  ],
+  [
+   "autolevel",
+   "Powered leveling jacks"
+  ],
+  [
+   "propane",
+   "Propane"
+  ],
+  [
+   "tankheater",
+   "Tank water heater"
+  ],
+  [
+   "hydronic",
+   "Hydronic heat (Alde, Aqua-Hot)"
+  ],
+  [
+   "ac",
+   "Air conditioner"
+  ],
+  [
+   "absorption",
+   "Propane or two-way fridge"
+  ],
+  [
+   "generator",
+   "Generator"
+  ],
+  [
+   "solar",
+   "Solar"
+  ],
+  [
+   "inverter",
+   "Inverter"
+  ],
+  [
+   "airbrake",
+   "Air brakes"
+  ],
+  [
+   "fishhouse",
+   "Fish house or drop-down frame"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "Flashlight, gloves and ladder",
+   "note": "For the roof, the bays and underneath.",
+   "when": []
+  },
+  {
+   "item": "Phone or camera and a notepad",
+   "note": "Photograph the plates, date codes and every fault.",
+   "when": []
+  },
+  {
+   "item": "Outlet tester and multimeter",
+   "note": "For the outlets, battery and charger.",
+   "when": []
+  },
+  {
+   "item": "Soapy water in a spray bottle",
+   "note": "For the propane leak test.",
+   "when": [
+    "propane"
+   ]
+  },
+  {
+   "item": "Moisture meter",
+   "note": "Helps find hidden leaks. Compare spots on the same wall. Metal can fool it.",
+   "when": []
+  },
+  {
+   "item": "Tire gauge",
+   "note": "Check the tires cold.",
+   "when": [
+    "road"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Before you go",
+   "steps": [
+    {
+     "id": "hookups",
+     "text": "Ask the seller to have water, power and propane ready, the battery charged, and the engine, generator and water heater cold. Ask them to start the fridge on shore power the day before"
+    },
+    {
+     "id": "recalls",
+     "text": "Look up recalls by VIN. For a motorhome, check both the chassis and the RV body",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "tools/rv-recall-lookup",
+      "Recall lookup"
+     ]
+    },
+    {
+     "id": "title",
+     "text": "Check the title history for salvage, flood or lemon records",
+     "aff": "vehicle history report"
+    },
+    {
+     "id": "records",
+     "text": "Ask for service records, manuals and any warranty papers"
+    },
+    {
+     "id": "match",
+     "text": "Trailers and truck campers: make sure your truck can carry or pull the loaded weight, not only the empty weight",
+     "when": [
+      "towable",
+      "tc"
+     ],
+     "link": [
+      "tools/weight-calculator",
+      "Weight calculator"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Papers on the spot",
+   "steps": [
+    {
+     "id": "vin",
+     "text": "Match the VIN or serial number on the RV to the title, and the name on the title to the seller's ID"
+    },
+    {
+     "id": "lien",
+     "text": "Ask if any loan is still owed on it, and check with the state title office"
+    },
+    {
+     "id": "label",
+     "text": "Photograph the weight label and note how much cargo it can carry",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "guides/rv-pin-weight-and-payload",
+      "Weight and payload"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Outside",
+   "steps": [
+    {
+     "id": "chock",
+     "text": "Chock the wheels before you look underneath or run anything",
+     "when": [
+      "road"
+     ],
+     "aff": "wheel chocks"
+    },
+    {
+     "id": "roof",
+     "text": "From a ladder, check roof sealant, seams, vents and skylights for cracks, tears and bubbles. Do not walk on the roof unless its maker allows it",
+     "link": [
+      "guides/rv-roof-inspection",
+      "Roof inspection"
+     ]
+    },
+    {
+     "id": "walls",
+     "text": "Look along each wall and press it with your hands. Bubbles or soft spots mean water got in",
+     "link": [
+      "guides/rv-delamination",
+      "Delamination"
+     ]
+    },
+    {
+     "id": "seals",
+     "text": "Check window, door and corner seals for gaps and cracks",
+     "link": [
+      "guides/rv-window-leaking",
+      "Window leaks"
+     ]
+    },
+    {
+     "id": "bays",
+     "text": "Open every storage bay and look for stains, soft floors and mold"
+    },
+    {
+     "id": "under",
+     "text": "Look underneath for rust, cracks, fresh welds, and a torn or sagging belly cover",
+     "link": [
+      "guides/rv-frame-cracks",
+      "Frame cracks"
+     ]
+    },
+    {
+     "id": "tires",
+     "text": "Read the date code on every tire, spare included, and look for cracks and bulges. Budget for new ones if they are old",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "tools/tire-date-code",
+      "Tire date code"
+     ],
+     "aff": "tires"
+    },
+    {
+     "id": "hitch",
+     "text": "Check the coupler or pin box, safety chains, breakaway switch and jack for wear, bends and cracks",
+     "when": [
+      "towable"
+     ]
+    },
+    {
+     "id": "tcframe",
+     "text": "Check the camper jacks, their mounts and the tie-down points for cracks and rot",
+     "when": [
+      "tc"
+     ]
+    },
+    {
+     "id": "popup",
+     "text": "Raise and lower the roof. Check cables, lift posts, bunk supports and latches, and look for tears and mildew in the canvas",
+     "when": [
+      "popup"
+     ]
+    },
+    {
+     "id": "ramp",
+     "text": "Check the ramp door, its cables, hinges and seals, and the garage floor for fuel stains and rot",
+     "when": [
+      "th"
+     ]
+    },
+    {
+     "id": "fish",
+     "text": "Check every winch, cable, clamp and pivot, or the pump and hoses. Have the seller raise and lower the frame while you stand clear",
+     "when": [
+      "fishhouse"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Inside",
+   "steps": [
+    {
+     "id": "smell",
+     "text": "Smell for mold, sewage and propane. If you smell propane, get out, shut it off at the tank and stop there"
+    },
+    {
+     "id": "floor",
+     "text": "Walk the whole floor. Press with your heel at corners, by the door, around the toilet and near slides"
+    },
+    {
+     "id": "ceiling",
+     "text": "Look for stains and soft spots on the ceiling, around vents and windows, and inside cabinets",
+     "link": [
+      "guides/rv-roof-leak-repair",
+      "Roof leaks"
+     ],
+     "aff": "moisture meter"
+    },
+    {
+     "id": "pests",
+     "text": "Look for droppings, nests and chewed wires"
+    },
+    {
+     "id": "exits",
+     "text": "Open every exit window, door, drawer and vent"
+    },
+    {
+     "id": "alarms",
+     "text": "Test the smoke, CO and propane alarms and read their dates",
+     "link": [
+      "guides/rv-propane-detector-beeping",
+      "Propane alarm"
+     ],
+     "aff": "LP and CO alarm, smoke alarm"
+    }
+   ]
+  },
+  {
+   "name": "Power",
+   "steps": [
+    {
+     "id": "twelve",
+     "text": "On battery only, try the lights, fans, pump and steps",
+     "link": [
+      "guides/rv-12-volt-problems",
+      "12 volt problems"
+     ]
+    },
+    {
+     "id": "shore",
+     "text": "With the water heater switch off, look at the cord and plug for burn marks, then plug in. Check that the battery voltage climbs, so you know the charger works",
+     "link": [
+      "guides/rv-converter-not-charging",
+      "Converter guide"
+     ],
+     "aff": "multimeter"
+    },
+    {
+     "id": "outlets",
+     "text": "Test every outlet and press the GFCI test buttons",
+     "link": [
+      "guides/rv-outlets-not-working",
+      "Outlets guide"
+     ],
+     "aff": "outlet tester"
+    },
+    {
+     "id": "battery",
+     "text": "Read the battery age and look for swelling, leaks and corrosion"
+    },
+    {
+     "id": "solar",
+     "text": "Check the solar controller shows power coming in while the sun is on the panels",
+     "when": [
+      "solar"
+     ],
+     "link": [
+      "guides/rv-solar-not-charging",
+      "Solar guide"
+     ]
+    },
+    {
+     "id": "inverter",
+     "text": "Unplug from shore power and run a small appliance on the inverter",
+     "when": [
+      "inverter"
+     ]
+    },
+    {
+     "id": "genset",
+     "text": "Outdoors only: start the generator cold, run it under load, and watch for smoke. Note its hours",
+     "when": [
+      "generator"
+     ],
+     "link": [
+      "guides/rv-generator-not-charging",
+      "Generator guide"
+     ]
+    },
+    {
+     "id": "ac",
+     "text": "Run each air conditioner and check it blows cold",
+     "when": [
+      "ac"
+     ],
+     "link": [
+      "guides/rv-air-conditioner-not-cooling",
+      "AC guide"
+     ]
+    },
+    {
+     "id": "level",
+     "text": "Run the leveling jacks with everyone clear, and look for leaks and bent legs",
+     "when": [
+      "autolevel"
+     ]
+    },
+    {
+     "id": "slides",
+     "text": "Run each slide in and out. Watch for jerks, gaps and torn seals, and check the floor under it",
+     "when": [
+      "slides"
+     ],
+     "link": [
+      "guides/rv-slide-out-not-working",
+      "Slide-outs"
+     ]
+    },
+    {
+     "id": "awning",
+     "text": "Open and close the awning. Look at the fabric, arms and motor",
+     "when": [
+      "awning"
+     ],
+     "link": [
+      "guides/rv-awning-not-working",
+      "Awnings"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Water",
+   "steps": [
+    {
+     "id": "fill",
+     "text": "Put water in the fresh tank, run the pump, then close every tap. The pump should stop and stay off",
+     "link": [
+      "guides/rv-water-pump-wont-prime",
+      "Water pump"
+     ]
+    },
+    {
+     "id": "city",
+     "text": "Connect city water through a regulator. Run every tap, shower and the toilet, then look under sinks and below for drips",
+     "link": [
+      "guides/rv-water-pressure",
+      "Water pressure"
+     ]
+    },
+    {
+     "id": "tanks",
+     "text": "Check the tank gauges change as you fill and drain, and that the dump valves move and seal",
+     "when": [
+      "road"
+     ],
+     "link": [
+      "guides/rv-tank-sensors-reading-wrong",
+      "Tank sensors"
+     ]
+    },
+    {
+     "id": "whfill",
+     "text": "Run a hot tap until it flows steadily, so the water heater is full before anyone turns it on",
+     "when": [
+      "tankheater"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Propane and appliances",
+   "steps": [
+    {
+     "id": "cyl",
+     "text": "Check the tank dates, rust and dents. Portable cylinders need requalifying 12 years after manufacture, then every 5 to 12 years depending on the stamp",
+     "when": [
+      "propane"
+     ]
+    },
+    {
+     "id": "leak",
+     "text": "With appliances off, open the valve slowly and do a leak test. Any leak: close it and light nothing",
+     "when": [
+      "propane"
+     ],
+     "link": [
+      "guides/rv-propane-leak-test",
+      "Propane leak test"
+     ]
+    },
+    {
+     "id": "burner",
+     "text": "Only after it passes: light the stove, then the furnace. Look for soot outside at the furnace vent",
+     "when": [
+      "propane"
+     ],
+     "link": [
+      "guides/rv-furnace-carbon-monoxide",
+      "Furnace and CO"
+     ]
+    },
+    {
+     "id": "wh",
+     "text": "Run the water heater on every power source it has",
+     "link": [
+      "guides/rv-water-heater-not-heating",
+      "Water heater"
+     ]
+    },
+    {
+     "id": "absorb",
+     "text": "Look at the back of the fridge for yellow stains and smell for ammonia before you test it further. Either one means the cooling unit has failed: switch it off, close the propane at the tank, and air the RV out",
+     "when": [
+      "absorption"
+     ]
+    },
+    {
+     "id": "fridge",
+     "text": "Run the fridge on every power source it has",
+     "link": [
+      "guides/rv-refrigerator-not-cooling",
+      "Fridge guide"
+     ]
+    },
+    {
+     "id": "hydronic",
+     "text": "Run the hydronic heat and hot water. Check the fluid level, look for leaks and ask when the fluid was last changed",
+     "when": [
+      "hydronic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Drive or tow it",
+   "steps": [
+    {
+     "id": "pack",
+     "text": "Before it moves: slides, awning, steps and jacks in, propane closed, power and water unhooked, doors latched",
+     "when": [
+      "road"
+     ]
+    },
+    {
+     "id": "engine",
+     "text": "With the engine off and cold, check oil, coolant, belts and hoses. Look under it for leaks, then start it cold and watch for smoke and warning lights",
+     "when": [
+      "motorhome"
+     ]
+    },
+    {
+     "id": "air",
+     "text": "Have a heavy truck shop check the air brakes before you buy",
+     "when": [
+      "airbrake"
+     ]
+    },
+    {
+     "id": "drive",
+     "text": "Test drive it on a faster road too. It should stop straight, shift smoothly and not wander or shake",
+     "when": [
+      "motorhome"
+     ],
+     "link": [
+      "guides/rv-driving-motorhome",
+      "Driving a motorhome"
+     ]
+    },
+    {
+     "id": "towtest",
+     "text": "Hitch it up with the right gear. Check every light and test the trailer brakes at walking pace",
+     "when": [
+      "towable"
+     ],
+     "link": [
+      "guides/trailer-brakes-required",
+      "Trailer brakes"
+     ]
+    },
+    {
+     "id": "tclights",
+     "text": "Have it loaded on a truck. Check it sits square and every light works",
+     "when": [
+      "tc"
+     ]
+    },
+    {
+     "id": "hubs",
+     "text": "After a short tow, stop somewhere safe and hold your hand near each hub without touching. One much hotter than the rest means bearing or brake trouble",
+     "when": [
+      "towable"
+     ],
+     "link": [
+      "guides/rv-trailer-wheel-bearings",
+      "Wheel bearings"
+     ]
+    },
+    {
+     "id": "pmsite",
+     "text": "Ask what it costs and who may move it. Check the skirting, blocking and hookups",
+     "when": [
+      "pm"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Before you pay",
+   "steps": [
+    {
+     "id": "walkaway",
+     "text": "Be ready to walk away from soft floors, wide wall bubbles, frame cracks, a strong mold smell or a title that does not match"
+    },
+    {
+     "id": "unseen",
+     "text": "Write down anything you could not test, and price it as if it does not work"
+    },
+    {
+     "id": "written",
+     "text": "Get the price, and what is included, in writing"
+    }
+   ]
+  }
+ ]
+}
