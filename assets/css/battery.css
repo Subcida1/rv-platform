@@ -1,0 +1,84 @@
+/* OriginRV . the battery runtime tool. Cards, steppers, rows, chips and the sticky bar come from
+   solar.css, which this page also loads. Only what the solar tool does not have lives here. */
+.bt{--bt-red:#d02b3f;--bt-ink:var(--text);--bt-case:#d9e3e6;--bt-plate:transparent;--bt-gap:var(--surface);--bt-on:#fff}
+/* At night the drawings sit on a light plate, so the black wire is still black. */
+html[data-mode=dark] .bt{--bt-red:#c22338;--bt-ink:#0f172a;--bt-case:#bccad3;--bt-plate:#e4ebef;--bt-gap:var(--bt-plate);--bt-on:#0b1b26}
+.bt-grid,.bt-col{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-content:start}
+.bt .sz-card>.note-sm:first-of-type{margin-bottom:14px}
+
+/* The answer */
+.bt-top{display:grid;gap:12px}
+.bt .sz-say{min-height:0;margin:0;font-size:var(--fs-lg)}
+.bt .sz-say strong{color:var(--text)}
+.bt .sz-say b{color:var(--tint-ink)}
+.bt-shell{position:relative;display:flex;height:60px;margin-top:10px;border:2px solid var(--text);border-radius:10px;background:var(--surface)}
+.bt-shell::before,.bt-shell::after{content:"";position:absolute;top:-10px;width:22px;height:8px;border-radius:3px 3px 0 0;background:var(--bt-red)}
+.bt-shell::before{left:22px}
+.bt-shell::after{right:22px;background:#0f172a}
+html[data-mode=dark] .bt-shell::after{box-shadow:0 0 0 1.5px var(--text)}
+.bt-fill{display:flex;flex:none;overflow:hidden;border-radius:7px 0 0 7px}
+.bt-fill i{display:grid;place-items:center;overflow:hidden;white-space:nowrap;background:var(--brand);color:var(--bt-on);font-style:normal;font-weight:700;font-size:var(--fs-sm);border-right:2px solid var(--surface)}
+.bt-fill i:last-child{border-right:0}
+.bt-fill .part{opacity:.55}
+.bt-fill .low{background:var(--sz-amber);color:#0f172a}
+.bt-keep{flex:1;min-width:0;display:grid;place-items:center;padding:0 4px;border-left:2px dashed var(--text);border-radius:0 7px 7px 0;font-size:var(--fs-sm);font-weight:600;line-height:1.2;text-align:center;color:var(--text-2);background:var(--surface-2)}
+.bt-note{margin:12px 0 0;font-size:var(--fs-md);line-height:1.5;color:var(--text-2)}
+.bt-note.warn{padding:10px 14px;border-radius:12px;background:var(--warn-bg);color:var(--warn)}
+
+/* Pick by picture */
+.bt-picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bt .bt-pick{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:10px;border:1px solid var(--border-2);border-radius:14px;background:var(--surface);font-weight:700;font-size:var(--fs-lg);line-height:1.25;text-align:center}
+.bt .bt-pick:hover{border-color:var(--b1)}
+.bt .bt-pick[aria-pressed=true]{border-color:var(--b1);background:var(--tint-bg);box-shadow:inset 0 0 0 2px var(--b1)}
+.bt-pick small{display:block;margin-top:4px;font-size:var(--fs-sm);font-weight:400;line-height:1.4;color:var(--text-2)}
+.bt-pick svg{display:block;flex:none;width:100%;height:84px;margin-bottom:8px;border-radius:8px;background:var(--bt-plate)}
+.bt [aria-pressed=true]{--bt-gap:var(--tint-bg)}
+html[data-mode=dark] .bt [aria-pressed=true]{--bt-gap:var(--bt-plate)}
+.bt-wires{grid-template-columns:minmax(0,1fr)}
+.bt .bt-wires .bt-pick{display:grid;grid-template-columns:124px minmax(0,1fr);align-items:center;gap:0 14px;text-align:left}
+.bt-wires svg{margin:0}
+.bt svg text{fill:var(--bt-ink);stroke:none;font-weight:700;font-size:13px;text-anchor:middle}
+.bt-pick svg,.bt-draw svg{fill:none;stroke:var(--bt-ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bt-case{fill:var(--bt-case)}
+.bt-cap{fill:var(--sz-amber)}
+.bt-pos{stroke:var(--bt-red);stroke-width:3}
+.bt-neg{stroke-width:3}
+.bt-post{stroke-width:6;stroke-linecap:butt}
+.bt-gap{stroke:var(--bt-gap);stroke-width:8;stroke-linecap:butt}
+.bt svg .bt-plus{fill:var(--bt-red)}
+.bt .bt-use{margin:14px 0 0;font-size:var(--fs-md);color:var(--text)}
+
+/* Your bank, drawn */
+.bt-set{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--border)}
+.bt-set[hidden]{display:none}
+.bt-wires+.bt-set{margin-top:8px}
+.bt-set small{display:block;font-size:var(--fs-sm);font-weight:400;color:var(--text-2)}
+.bt-set label,.bt-set b{font-weight:700;line-height:1.35}
+.bt .bt-set input{width:74px;height:44px;border:1px solid var(--border-2);border-radius:10px;padding:0 4px;font:inherit;font-weight:700;text-align:center;color:var(--text);background:var(--surface)}
+.bt-draw{margin-top:16px}
+.bt-draw svg{display:block;max-width:100%;height:auto;margin:0 auto;padding:6px;box-sizing:border-box;border-radius:12px;background:var(--bt-plate)}
+.bt-bank{margin:12px 0 0;line-height:1.5;color:var(--text-2)}
+.bt-bank b,.bt-bank strong,.bt-bank span{display:block}
+.bt-bank strong{font-size:var(--fs-2xl);line-height:1.3;color:var(--text)}
+.bt-bank span{font-size:var(--fs-md)}
+
+.bt .sz-fields .seg{margin:0}
+
+/* Find your watts */
+.bt-how{display:grid;gap:18px;margin-top:4px}
+.bt-how>div{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:center}
+.bt-how p{margin:0;font-size:var(--fs-md);line-height:1.5;color:var(--text-2)}
+.bt-how b{color:var(--text)}
+.bt-how svg{width:112px;height:84px;fill:none;stroke:var(--text);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bt .bt-how text{fill:var(--text)}
+.bt .bt-how .bt-ans{fill:var(--tint-ink);font-weight:800}
+.bt-how .bt-ring{stroke:var(--danger-soft)}
+
+@media(min-width:900px){
+  .bt-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 32px}
+  .bt-ans{grid-column:1/-1}
+  .bt-col{gap:28px}
+  .bt-top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 56px;align-items:center}
+  .bt-pic{grid-area:1/2/3/3}
+}
+@media print{.bt .sz-card,.bt-pick{break-inside:avoid}}
