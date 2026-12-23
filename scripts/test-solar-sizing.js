@@ -31,6 +31,8 @@ check('bigger place leads', names('portland')[0] === 'Portland, OR');
 check('ZIP', names('95548').join() === 'ZIP 95548');
 check('partial ZIP lists matches', names('955').length === 8);
 check('two digits and junk find nothing', !names('95').length && !names('qqqqzz').length && !names('').length);
+check('messy spellings match', names('moab utah')[0] === 'Moab, UT' && names('saint louis')[0] === 'St. Louis, MO' && names('winston salem')[0].indexOf('Winston-Salem') === 0 && names('coeur d\u2019alene')[0] === "Coeur d'Alene, ID" && names('espanola')[0] === 'Espa\u00f1ola, NM');
+check('no name listed twice', new Set(names('san juan')).size === names('san juan').length);
 const klamath = D.sun[S.search(D, 'klamath ca', 1)[0].cell];
 check('Klamath sun is NASA POWER Dec 1.47, Jun 6.90', klamath[11] === 147 && klamath[5] === 690);
 check('every place and ZIP has twelve real months', D.sun.every(m => m.length === 12 && m.every(v => v >= 0 && v < 1200)) && D.places.every(p => D.sun[p[1]]) && D.zips.length % 8 === 0);

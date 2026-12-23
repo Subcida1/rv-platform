@@ -7,7 +7,7 @@
    Appliance watts: Ask The RV Engineer (12 V) and Cummins (120 V), cited on the page. */
 (function () {
   'use strict';
-  var DERATE = 0.77, MARGIN = 0.25, LOSS = 0.15, PANEL = 200, SQFT = 11, DCDC_WH_PER_H = 384;
+  var DERATE = 0.77, MARGIN = 0.25, LOSS = 0.15, PANEL = 200, SQFT = 12, DCDC_WH_PER_H = 384;
   var BANK = [{ label: 'Lithium', usable: 0.8, volts: 12.8 }, { label: 'Lead-acid', usable: 0.5, volts: 12.0 }];
   var LADDER = [10, 20, 30, 40, 50, 60, 80, 100];
   var MONTHS = 'January February March April May June July August September October November December'.split(' ');
@@ -15,7 +15,7 @@
 
   /* n name, w watts, h hours, on, step in hours (0 = runs all day), m months it runs, note, inv = 120 V */
   var APPS = [
-    { n: '12 V compressor fridge', w: 24, h: 24, on: 1 },
+    { n: '12 V compressor fridge', w: 24, h: 24, on: 1, note: 'watts are an all-day average, not the label number' },
     { n: 'LED lights', w: 30, h: 4, on: 1, step: 0.5 },
     { n: 'Furnace fan', w: 50, h: 8, on: 1, step: 0.5, m: COLD, note: 'October to April' },
     { n: 'Vent fan', w: 30, h: 8, on: 1, step: 0.5, m: HOT, note: 'May to September' },
@@ -56,10 +56,17 @@
     for (var i = 0; i < LADDER.length; i++) if (LADDER[i] >= amps) return LADDER[i] + ' A';
     return Math.ceil(amps / 100) + ' x 100 A';
   }
+  function norm(s) {
+    return String(s || '').normalize('NFD').replace(/[\u0300-\u036f'\u2018\u2019]/g, '').toLowerCase()
+      .replace(/[^a-z0-9]+/g, ' ').replace(/\bsaint\b/g, 'st').trim();
+  }
+  var STATES = { alabama: 'al', alaska: 'ak', arizona: 'az', arkansas: 'ar', california: 'ca', colorado: 'co', connecticut: 'ct', delaware: 'de', florida: 'fl', georgia: 'ga', hawaii: 'hi', idaho: 'id', illinois: 'il', indiana: 'in', iowa: 'ia', kansas: 'ks', kentucky: 'ky', louisiana: 'la', maine: 'me', maryland: 'md', massachusetts: 'ma', michigan: 'mi', minnesota: 'mn', mississippi: 'ms', missouri: 'mo', montana: 'mt', nebraska: 'ne', nevada: 'nv', 'new hampshire': 'nh', 'new jersey': 'nj', 'new mexico': 'nm', 'new york': 'ny', 'north carolina': 'nc', 'north dakota': 'nd', ohio: 'oh', oklahoma: 'ok', oregon: 'or', pennsylvania: 'pa', 'rhode island': 'ri', 'south carolina': 'sc', 'south dakota': 'sd', tennessee: 'tn', texas: 'tx', utah: 'ut', vermont: 'vt', virginia: 'va', washington: 'wa', 'west virginia': 'wv', wisconsin: 'wi', wyoming: 'wy' };
   /* "Klamath, CA" style names, bigger places first. Digits search ZIP codes. */
   function search(data, q, limit) {
-    q = String(q || '').toLowerCase().replace(/[,.]/g, ' ').replace(/\s+/g, ' ').trim();
-    var out = [], later = [], i;
+    q = norm(q);
+    var long = q.match(/^(.+?) (west virginia|new [a-z]+|north [a-z]+|south [a-z]+|rhode island|[a-z]+)$/);
+    if (long && STATES[long[2]]) q = long[1] + ' ' + STATES[long[2]];
+    var out = [], later = [], seen = {}, i;
     if (!q) return out;
     if (/^\d+$/.test(q)) {
       if (q.length < 3 || q.length > 5) return out;
@@ -70,10 +77,11 @@
       return out;
     }
     for (i = 0; i < data.places.length; i++) {
-      var p = data.places[i], n = p[0].toLowerCase().replace(/[,.]/g, ' ').replace(/\s+/g, ' ');
+      var p = data.places[i], n = norm(p[0]);
+      if (seen[p[0]]) continue;
       var hit = { name: p[0], cell: p[1] };
-      if (n.indexOf(q) === 0) out.push(hit);
-      else if ((' ' + n).indexOf(' ' + q) > -1) later.push(hit);
+      if (n.indexOf(q) === 0) { out.push(hit); seen[p[0]] = 1; }
+      else if ((' ' + n).indexOf(' ' + q) > -1) { later.push(hit); seen[p[0]] = 1; }
       if (out.length >= limit) break;
     }
     return out.concat(later).slice(0, limit);
@@ -85,7 +93,7 @@
   }
 
   window.RVSolarSizing = { APPS: APPS, appWh: appWh, dayUse: dayUse, panelsFor: panelsFor, made: made,
-    bankAh: bankAh, controller: controller, search: search, hrs: hrs };
+    bankAh: bankAh, controller: controller, search: search, norm: norm, hrs: hrs };
 
   /* ---------- page ---------- */
   function $(id) { return document.getElementById(id); }
@@ -108,9 +116,13 @@
       '<output>' + hrs(a.h) + '</output>' +
       '<button type="button" id="sz-t' + i + '" data-act="more" data-i="' + i + '" aria-label="More time for ' + label + '">+</button></div>';
   }
-  function appRow(a, i) {
+  function subline(a) {
     var sub = a.on && a.w ? f(appWh(a)) + ' Wh a day' : a.w ? a.w + ' W' : '';
     if (a.note) sub += (sub ? ', ' : '') + a.note;
+    return sub;
+  }
+  function appRow(a, i) {
+    var sub = esc(subline(a));
     var fields = '';
     if (a.on && (a.type || S.edit)) {
       fields = '<div class="sz-fields">' +
@@ -134,14 +146,18 @@
     var day = Math.max.apply(null, ms.map(use)), ah = bankAh(day, S.days, S.chem);
 
     var head, why;
+    var dark = ms.filter(function (m) { return S.sun[m] < 0.5; }).map(function (m) { return MONTHS[m]; });
+    var yearDark = ALL.filter(function (m) { return S.sun[m] < 0.5; }).length;
     if (!day) { head = 'Add what you run'; why = 'Tap Add below, or type your daily watt-hours.'; }
     else if (short.length) {
       head = pl(p) + (p === 1 ? ' is' : ' are') + ' not enough in ' + (short.length === 1 ? MONTHS[short[0]] : short.length + ' of your ' + ms.length + ' months');
       var gap = use(worst) - made(p, S.sun[worst]);
+      var mins = Math.ceil(gap / DCDC_WH_PER_H * 12) * 5;
       why = 'In ' + MONTHS[worst] + ' ' + (p === 1 ? 'it makes' : 'they make') + ' only ' + Math.round(made(p, S.sun[worst]) / use(worst) * 100) + '% of what you use. ' +
-        'Driving about ' + Math.ceil(gap / DCDC_WH_PER_H * 12) * 5 + ' minutes a day can make up the rest, with a 30 amp DC-DC charger.';
+        (mins > 240 ? 'Driving will not make up a gap that big.' : 'Driving about ' + mins + ' minutes a day can make up the rest, with a DC-DC charger putting out its full 30 amps.');
       if (S.sun[worst] < 0.5) why = 'There is almost no sun here in ' + MONTHS[worst] + '. Plan on another way to charge.';
     } else { head = 'You need ' + pl(p); why = 'That makes more power than you use in every month you picked, even ' + MONTHS[worst] + '.'; }
+    if (dark.length) why += ' There is almost no sun in ' + dark.join(', ') + ', so the panel count does not cover ' + (dark.length === 1 ? 'that month.' : 'those months.');
     $('sz-say').textContent = head;
     $('sz-why').textContent = why;
 
@@ -160,23 +176,23 @@
     var roof = number(($('s-roof') || {}).value), need = p * SQFT, roofLine = '';
     if (roof) {
       var fits = Math.floor(roof / SQFT);
-      roofLine = '<p class="sz-note' + (need > roof ? ' warn' : '') + '">' + (need <= roof ? 'It fits on your roof.' :
+      roofLine = '<p class="sz-note' + (need > roof ? ' warn' : '') + '">' + (need <= roof ? 'It should fit by area. Measure around vents, the AC and skylights.' :
         'Your roof has room for ' + pl(fits) + ', not ' + p + '. A DC-DC charger, a portable panel or using less can cover the rest.') + '</p>';
     }
-    $('s-result').innerHTML =
+    $('s-result').innerHTML = !day ? '<p class="sz-note">Add something you run to see what to buy.</p>' :
       '<div class="sz-row"><div><b>Solar panels, 200 W each</b><small>' + f(p * PANEL) + ' W, about ' + need + ' sq ft of roof. ' + (p === rec ? 'Recommended for your months.' : 'We suggest ' + rec + '.') + '</small></div>' +
       '<div class="sz-step"><button type="button" id="sz-pm" data-act="pless" aria-label="One panel fewer">&minus;</button><output>' + pl(p) + '</output><button type="button" id="sz-pp" data-act="pmore" aria-label="One panel more">+</button></div></div>' +
       '<div class="sz-row"><div><b>Battery bank</b><small>' + BANK[S.chem].label + ', ' + S.days + (S.days === 1 ? ' day' : ' days') + ' with no sun</small></div><strong>' + f(ah) + ' Ah</strong></div>' +
-      '<div class="sz-row"><div><b>Charge controller</b><small>MPPT, 12 V system</small></div><strong>' + controller(p) + '</strong></div>' +
+      '<div class="sz-row"><div><b>Charge controller</b><small>MPPT, 12 V system. Check the panels\' cold-weather open-circuit voltage stays under its limit.</small></div><strong>' + controller(p) + '</strong></div>' +
       roofLine +
-      '<div class="sz-vs"><div><span>Summer only</span><b>' + pl(panelsFor(SEASONS[2][1], use, S.sun)) + '</b></div><div><span>All year</span><b>' + pl(panelsFor(ALL, use, S.sun)) + '</b></div></div>';
+      '<div class="sz-vs"><div><span>Summer only</span><b>' + pl(panelsFor(SEASONS[2][1], use, S.sun)) + '</b></div><div><span>All year' + (yearDark ? ', except near-dark months' : '') + '</span><b>' + pl(panelsFor(ALL, use, S.sun)) + '</b></div></div>';
 
     $('sz-tot').textContent = typed ? 'Using your own figure of ' + f(typed) + ' Wh a day.' : 'Up to ' + f(day) + ' Wh a day in the months you camp.';
     if (keep !== 'apps') $('sz-apps').innerHTML = S.apps.map(appRow).join('');
     var bar = $('sz-bar-l');
     if (bar) {
-      bar.textContent = short.length ? 'Not enough in ' + short.length + (short.length === 1 ? ' month' : ' months') : 'Enough power';
-      $('sz-bar-r').textContent = pl(p) + ' + ' + f(ah) + ' Ah battery';
+      bar.textContent = !day ? 'Nothing added yet' : short.length ? 'Not enough in ' + short.length + (short.length === 1 ? ' month' : ' months') : 'Enough power';
+      $('sz-bar-r').textContent = day ? pl(p) + ' + ' + f(ah) + ' Ah battery' : '';
     }
   }
 
@@ -197,7 +213,9 @@
     } else if (d === 'pless' || d === 'pmore') {
       var typed = number($('s-wh').value);
       var now = S.extra !== null ? S.extra : panelsFor(S.months, function (m) { return typed || dayUse(S.apps, m); }, S.sun);
-      S.extra = Math.max(1, now + (d === 'pmore' ? 1 : -1));
+      var next_ = Math.max(1, now + (d === 'pmore' ? 1 : -1));
+      var best = panelsFor(S.months, function (m) { return typed || dayUse(S.apps, m); }, S.sun);
+      S.extra = next_ === best ? null : next_;
     } else if (d === 'days') { S.days = i; press('s-days', btn); }
     else if (d === 'chem') { S.chem = i; press('s-chem', btn); }
     var id = btn.id;
@@ -227,18 +245,17 @@
         if (field === 'w') a.w = number(t.value);
         else if (field === 'n') a.n = t.value || APPS[+t.getAttribute('data-i')].n;
         else a.v12 = t.checked;
-        draw('apps');          // leave the box being typed in alone
+        draw('apps');          // leave the rows alone so focus and taps survive
+        var row = t.closest('.sz-app'), small = row && row.querySelector('.sz-name small');
+        if (small) small.textContent = subline(a);
       } else if (t.id === 's-editw') { S.edit = t.checked; draw(); }
-    });
-    tool.addEventListener('change', function (e) {
-      if (e.target.getAttribute && e.target.getAttribute('data-field')) draw();
     });
   }
 
   /* The place box stays put and lists matches as you type. The data loads when it is first used. */
   var input = $('s-place'), list = $('s-list'), clear = $('s-clear');
   if (input && list) {
-    var items = [], active = -1, loading = false;
+    var items = [], active = -1, loading = false, shown = '';
     var load = function () {
       if (window.RVSolarPlaces || loading) return;
       loading = true;
@@ -268,7 +285,7 @@
     var pick = function (i) {
       var it = items[i];
       if (!it) return;
-      S.place = it.name;
+      S.place = it.name; shown = it.name;
       S.sun = window.RVSolarPlaces.sun[it.cell].map(function (n) { return n / 100; });
       S.extra = null;
       input.value = it.name;
@@ -277,10 +294,22 @@
     };
     input.addEventListener('focus', function () { load(); input.select(); });
     input.addEventListener('input', open);
-    input.addEventListener('blur', function () { setTimeout(close, 150); });
+    /* Leaving the box never shows one town while figuring another. */
+    input.addEventListener('blur', function () {
+      setTimeout(function () {
+        if (document.activeElement === input) return;
+        close();
+        if (!input.value.trim() || !window.RVSolarPlaces || input.value === shown) return;
+        var hit = search(window.RVSolarPlaces, input.value, 8);
+        var same = hit.filter(function (h) { return norm(h.name) === norm(input.value) || h.name === 'ZIP ' + input.value.trim(); })[0];
+        if (same) { items = [same]; pick(0); }
+        else input.value = shown;
+        clear.hidden = !input.value;
+      }, 150);
+    });
     input.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') { close(); return; }
-      if (e.key === 'Enter') { e.preventDefault(); pick(active > -1 ? active : 0); return; }
+      if (e.key === 'Enter') { e.preventDefault(); if (!list.hidden) pick(active > -1 ? active : 0); return; }
       if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && !list.hidden && items.length) {
         e.preventDefault();
         if (list.children[active]) { list.children[active].classList.remove('on'); list.children[active].setAttribute('aria-selected', 'false'); }
