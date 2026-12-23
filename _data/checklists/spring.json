@@ -160,11 +160,13 @@
   [
    "fishhouse",
    "Fish house or drop-down frame",
-   "tt fw bumper fifth"
+   "tt fw th+towable"
   ],
   [
    "propane",
-   "Propane"
+   "Propane",
+   "",
+   "on"
   ],
   [
    "ac",
@@ -177,7 +179,9 @@
   ],
   [
    "tankheater",
-   "Tank water heater"
+   "Tank water heater",
+   "",
+   "on"
   ]
  ],
  "gear": [
@@ -219,10 +223,18 @@
      "id": "popup",
      "text": "With the wheels chocked and the RV steady, raise the roof. Check canvas for mildew and tears, and lubricate lifts and bunk slides as your manual says",
      "when": [
-      "canvas",
-      "popup"
+      "popup",
+      "canvas+tc",
+      "canvas+b"
      ],
      "aff": "canvas cleaner, lift lubricant"
+    },
+    {
+     "id": "tentcheck",
+     "text": "Tent ends: open them, check the canvas for mildew and tears, and check the supports and latches",
+     "when": [
+      "canvas+tt"
+     ]
     },
     {
      "id": "stains",
@@ -523,9 +535,6 @@
      "link": [
       "guides/rv-water-heater-not-heating",
       "Not heating"
-     ],
-     "when": [
-      "tankheater"
      ]
     },
     {

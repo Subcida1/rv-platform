@@ -99,9 +99,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <label data-when="tt fw th tc b c a"><input type="checkbox" name="has-dropbed" value="dropbed"> Drop-down or lift bed</label>
 <label data-when="tt fw th c a"><input type="checkbox" name="has-resfridge" value="resfridge"> Residential fridge</label>
 <label data-when="tt fw th c a"><input type="checkbox" name="has-laundry" value="laundry"> Washer, dryer or dishwasher</label>
-<label data-when="tt fw bumper fifth"><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
+<label data-when="tt fw th+towable"><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
 <label data-when="tt"><input type="checkbox" name="has-tentends" value="tentends"> Fold-out tent ends</label>
-<label data-when="tc b tt"><input type="checkbox" name="has-canvas" value="canvas"> Pop-up roof or tent ends</label>
+<label data-when="tc b"><input type="checkbox" name="has-canvas" value="canvas"> Pop-up roof</label>
 <label data-when="tc"><input type="checkbox" name="has-unloaded" value="unloaded"> I took the camper off the truck</label>
 </fieldset>
 <p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
@@ -139,7 +139,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="gear"> <span>Stow chairs, mats and grill; latch and lock every compartment</span></label></div>
 <div data-step data-when="popup"><label><input type="checkbox" data-id="popsnow"> <span>Clear any snow off the roof before lowering it</span></label></div>
 <div data-step data-when="popup"><label><input type="checkbox" data-id="popclose"> <span>Clear the counters, put the flip-up kitchen in its travel position, and empty any storage hung from the roof. Stow the door, take out the bed braces, slide the bunks in and lock them. Lower the roof, tucking the canvas in as you go. Fasten every roof latch</span></label></div>
-<div data-step data-when="tentends canvas+tt"><label><input type="checkbox" data-id="tentends"> <span>Fold-out tent ends: sweep them out, dry the canvas if you can, then fold them in and latch them</span></label></div>
+<div data-step data-when="tentends"><label><input type="checkbox" data-id="tentends"> <span>Fold-out tent ends: sweep them out, dry the canvas if you can, then fold them in and latch them</span></label></div>
 <div data-step data-when="canvas+tc canvas+b"><label><input type="checkbox" data-id="poptop"> <span>Clear any snow off the pop-up roof, lower it, tuck in the fabric and fasten every latch</span></label></div>
 <div data-step data-when="tc+unloaded"><label><input type="checkbox" data-id="tcload"> <span>Back under the camper on firm, level ground, plug it in and lower it squarely onto the bed</span></label></div>
 <div data-step data-when="tc"><label><input type="checkbox" data-id="tcties"> <span>Check the tie-downs and turnbuckles are tight and the jacks are fully up or removed</span></label></div>
@@ -151,7 +151,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="bumper"><label><input type="checkbox" data-id="bumper"> <span>With the trailer chocked, lower the coupler onto the ball, latch and pin it, then lift slightly with the jack to check it holds. Connect the breakaway cable, crossed safety chains and plug, fit any weight distribution bars, then raise the jack fully</span></label><a href="guides/rv-level-towing-setup">Level towing</a></div>
 <div data-step data-when="fifth"><label><input type="checkbox" data-id="fw"> <span>With the trailer chocked, set the pin box slightly below the hitch plate and back in until the jaws close. Put the truck in park with the brake on, check there is no gap, latch the handle, and connect the power and breakaway cables. With the landing gear still down and nobody between truck and trailer, apply the trailer brakes and pull forward gently. If it holds, raise the gear and close the tailgate</span></label><a href="guides/rv-pin-weight-and-payload">Pin weight</a></div>
 <div data-step data-when="th+towable"><label><input type="checkbox" data-id="toys"> <span>Toy hauler: load only when hitched and chocked, with the rear stabilizers lowered again. Stow the patio rails and raise and pin the bed first. Strap toys and fuel cans to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open</span></label></div>
-<div data-step data-when="th+motorhome"><label><input type="checkbox" data-id="toysm"> <span>Stow the patio rails and raise and pin the bed first. Strap toys and fuel cans to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open</span></label></div>
+<div data-step data-when="th+motorhome"><label><input type="checkbox" data-id="toysm"> <span>Load only when chocked, with any rear stabilizers lowered again. Stow the patio rails and raise and pin the bed first. Strap toys and fuel cans to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open</span></label></div>
 <div data-step data-when="th"><label><input type="checkbox" data-id="rampup"> <span>Toy hauler: tuck the ramp cables inside, clear the seals and hinge, then close and latch the ramp door</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="jacks"> <span>Once hitched, raise all jacks and stabilizers fully, and look to be sure</span></label><a href="guides/rv-leveling-jacks-not-working">Jack help</a></div>
 <div data-step data-when="autolevel+motorhome"><label><input type="checkbox" data-id="jacksm"> <span>With the slides in, raise all jacks fully, and look to be sure</span></label></div>
@@ -171,6 +171,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="count"> <span>Count people and pets, lock the entry door and buckle up</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="recheck"> <span>Stop after a few miles and recheck the hitch, latches, tires and straps</span></label></div>
 <div data-step data-when="motorhome"><label><input type="checkbox" data-id="recheckm"> <span>Stop after a few miles and recheck the latches and tires</span></label></div>
+<div data-step data-when="th+motorhome"><label><input type="checkbox" data-id="rechecktoys"> <span>At that stop, recheck the straps on your toys</span></label></div>
 <div data-step data-when="tc"><label><input type="checkbox" data-id="rechecktc"> <span>Stop after a few miles and recheck the tie-downs, latches and tires</span></label></div>
 <div data-step data-when="towcar"><label><input type="checkbox" data-id="recheckcar"> <span>At that stop, recheck the towed car's hookup</span></label></div>
 </section>
@@ -214,7 +215,7 @@ function draw(){
   f.hidden=!shown||!open.length||(radio&&open.length<2);
   if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  });
- all('[data-step][data-when],li[data-when]').forEach(function(el){el.hidden=!fits(el)});
+ all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

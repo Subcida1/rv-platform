@@ -185,7 +185,7 @@
   [
    "fishhouse",
    "Fish house or drop-down frame",
-   "tt fw bumper fifth"
+   "tt fw th+towable"
   ],
   [
    "tentends",
@@ -194,8 +194,8 @@
   ],
   [
    "canvas",
-   "Pop-up roof or tent ends",
-   "tc b tt"
+   "Pop-up roof",
+   "tc b"
   ],
   [
    "unloaded",
@@ -456,8 +456,7 @@
      "id": "tentends",
      "text": "Fold-out tent ends: sweep them out, dry the canvas if you can, then fold them in and latch them",
      "when": [
-      "tentends",
-      "canvas+tt"
+      "tentends"
      ]
     },
     {
@@ -540,7 +539,7 @@
     },
     {
      "id": "toysm",
-     "text": "Stow the patio rails and raise and pin the bed first. Strap toys and fuel cans to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open",
+     "text": "Load only when chocked, with any rear stabilizers lowered again. Stow the patio rails and raise and pin the bed first. Strap toys and fuel cans to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open",
      "when": [
       "th+motorhome"
      ]
@@ -683,6 +682,13 @@
      "text": "Stop after a few miles and recheck the latches and tires",
      "when": [
       "motorhome"
+     ]
+    },
+    {
+     "id": "rechecktoys",
+     "text": "At that stop, recheck the straps on your toys",
+     "when": [
+      "th+motorhome"
      ]
     },
     {

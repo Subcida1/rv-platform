@@ -63,6 +63,15 @@ def main():
             who = "%s %s" % (d["id"], kind or rv)
             _, questions, boxes = view(d, rv, kind, {}, set())
             every = {v for v, _ in boxes}
+            if rv == "popup" and "fishhouse" in every:
+                bad.append("%s: offered a fish house" % who)
+            if {"canvas", "tentends"} <= every:
+                bad.append("%s: offered both a pop-up roof and tent ends boxes" % who)
+            if d["id"] == "spring":
+                first = {e[0] for e in d["extras"] if e[3:]} & every
+                got = shown(d, view(d, rv, kind, {}, first)[0])[0]
+                if got & {"furnace", "fridge", "stove"} and "leak" not in got:
+                    bad.append("%s: lights appliances with no leak test on first load" % who)
             keys = [k for k in questions if k not in ("type", "hitch")]
             combos = [dict(zip(keys, p)) for p in itertools.product(*[[c[0] for c in questions[k]] for k in keys])]
             # A box must change the list in at least one setting.

@@ -253,7 +253,7 @@
     },
     {
      "id": "leavetc",
-     "text": "Wildfire: leave the trailer or large RV behind and go in a car or truck. A stalled RV can block the road for everyone",
+     "text": "Wildfire: leave a large RV behind and go in a car or truck. A stalled RV can block the road for everyone",
      "when": [
       "wildfire+tc"
      ]

@@ -80,7 +80,7 @@
   {
    "key": "method",
    "label": "How are you protecting the lines?",
-   "note": "Your owner's manual wins. If it says to do both, blow out the lines first, then pump antifreeze. Antifreeze is the forgiving choice.",
+   "note": "Your owner's manual wins. If it says to do both, blow out the lines first, then pump antifreeze. Antifreeze is the forgiving choice. Doing both? Work through this list with Compressed air picked, then again with RV antifreeze.",
    "choices": [
     [
      "antifreeze",
@@ -173,7 +173,9 @@
   ],
   [
    "propane",
-   "Propane"
+   "Propane",
+   "",
+   "on"
   ],
   [
    "ac",
@@ -252,7 +254,7 @@
     },
     {
      "id": "pm-off",
-     "text": "Shut off the water supply. Turn off the water heater switch and breaker, then the main breaker. Protect the lines as your manual says",
+     "text": "Shut off the water supply. Turn off the water heater (gas and electric) and its breaker, then the main breaker. Protect the lines as your manual says",
      "when": [
       "pm"
      ]

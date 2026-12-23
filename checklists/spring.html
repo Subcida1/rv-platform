@@ -92,15 +92,16 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <label data-when="fw b c a"><input type="checkbox" name="has-aquahot" value="aquahot"> Aqua-Hot heating</label>
 <label data-when="tt tc b c fw"><input type="checkbox" name="has-alde" value="alde"> Alde heating</label>
 <label data-when="tt popup tc b c th a"><input type="checkbox" name="has-truma" value="truma"> Truma Combi heater</label>
-<label data-when="tt fw bumper fifth"><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
-<label><input type="checkbox" name="has-propane" value="propane"> Propane</label>
+<label data-when="tt fw th+towable"><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
+<label><input type="checkbox" name="has-propane" value="propane" checked> Propane</label>
 <label><input type="checkbox" name="has-ac" value="ac"> Air conditioner</label>
 <label data-when="motorhome tc"><input type="checkbox" name="has-towcar" value="towcar"> A car you tow behind</label>
-<label><input type="checkbox" name="has-tankheater" value="tankheater"> Tank water heater</label>
+<label><input type="checkbox" name="has-tankheater" value="tankheater" checked> Tank water heater</label>
 </fieldset>
 <p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
 <section><h2>Look for winter damage</h2>
-<div data-step data-when="canvas popup"><label><input type="checkbox" data-id="popup"> <span>With the wheels chocked and the RV steady, raise the roof. Check canvas for mildew and tears, and lubricate lifts and bunk slides as your manual says</span></label></div>
+<div data-step data-when="popup canvas+tc canvas+b"><label><input type="checkbox" data-id="popup"> <span>With the wheels chocked and the RV steady, raise the roof. Check canvas for mildew and tears, and lubricate lifts and bunk slides as your manual says</span></label></div>
+<div data-step data-when="canvas+tt"><label><input type="checkbox" data-id="tentcheck"> <span>Tent ends: open them, check the canvas for mildew and tears, and check the supports and latches</span></label></div>
 <div data-step><label><input type="checkbox" data-id="stains"> <span>Check ceilings and walls for stains, soft spots and bubbles</span></label><a href="guides/rv-roof-leak-repair">Roof leak help</a></div>
 <div data-step><label><input type="checkbox" data-id="mice"> <span>Look for mice and nests. Do not sweep or vacuum droppings. Air out for 30 minutes, wear gloves, soak them with disinfectant for 5 minutes, then wipe up</span></label></div>
 <div data-step><label><input type="checkbox" data-id="vents"> <span>Clear nests from the furnace, water heater and fridge vents</span></label></div>
@@ -142,7 +143,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <section><h2>Appliances</h2>
 <div data-step data-when="propane"><label><input type="checkbox" data-id="stove"> <span>Light a stove burner first to confirm gas is reaching the RV</span></label></div>
 <div data-step><label><input type="checkbox" data-id="furnace"> <span>Run the furnace</span></label><a href="guides/rv-propane-furnace-wont-light">Will not light</a></div>
-<div data-step data-when="tankheater"><label><input type="checkbox" data-id="wh"> <span>Turn on the water heater only once it is full</span></label><a href="guides/rv-water-heater-not-heating">Not heating</a></div>
+<div data-step><label><input type="checkbox" data-id="wh"> <span>Turn on the water heater only once it is full</span></label><a href="guides/rv-water-heater-not-heating">Not heating</a></div>
 <div data-step><label><input type="checkbox" data-id="fridge"> <span>Run the fridge a day ahead on each power source</span></label><a href="guides/rv-refrigerator-not-cooling">Not cooling</a></div>
 <div data-step data-when="ac"><label><input type="checkbox" data-id="ac"> <span>Remove the AC cover, clean the filter and run it</span></label><a href="guides/rv-air-conditioner-not-cooling">Not cooling</a></div>
 <div data-step data-when="generator"><label><input type="checkbox" data-id="gen"> <span>Check generator oil and exhaust, then run it under load, outdoors only</span></label><a href="guides/rv-generator-not-charging">Generator help</a></div>
@@ -214,7 +215,7 @@ function draw(){
   f.hidden=!shown||!open.length||(radio&&open.length<2);
   if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  });
- all('[data-step][data-when],li[data-when]').forEach(function(el){el.hidden=!fits(el)});
+ all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

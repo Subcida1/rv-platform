@@ -422,7 +422,15 @@
      "text": "Dry the canvas fully and shut off everything inside, then fold it and latch the roof",
      "when": [
       "popup",
-      "canvas"
+      "canvas+tc",
+      "canvas+b"
+     ]
+    },
+    {
+     "id": "tentstore",
+     "text": "Tent ends: dry the canvas fully, then fold them in and latch them",
+     "when": [
+      "canvas+tt"
      ]
     }
    ]

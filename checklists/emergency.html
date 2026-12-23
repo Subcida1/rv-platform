@@ -107,7 +107,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="order"> <span>Told to leave? Go right away. Skip the rest of the RV jobs</span></label></div>
 <div data-step data-when="wildfire+towable"><label><input type="checkbox" data-id="leaverv"> <span>Wildfire: leave the trailer behind and go in your tow vehicle. A stalled RV can block the road for everyone</span></label></div>
 <div data-step data-when="wildfire+motorhome"><label><input type="checkbox" data-id="leavemh"> <span>Wildfire: leave a large motorhome behind and go in a car or truck. A stalled RV can block the road for everyone</span></label></div>
-<div data-step data-when="wildfire+tc"><label><input type="checkbox" data-id="leavetc"> <span>Wildfire: leave the trailer or large RV behind and go in a car or truck. A stalled RV can block the road for everyone</span></label></div>
+<div data-step data-when="wildfire+tc"><label><input type="checkbox" data-id="leavetc"> <span>Wildfire: leave a large RV behind and go in a car or truck. A stalled RV can block the road for everyone</span></label></div>
 <div data-step data-when="wildfire+pm"><label><input type="checkbox" data-id="leavepm"> <span>Wildfire: leave the park model and go in a car or truck</span></label></div>
 <div data-step data-when="flood+road"><label><input type="checkbox" data-id="earlyrv"> <span>Flood or hurricane: move the RV only if you are days ahead, the roads are open and officials say it is fine. Otherwise leave it</span></label></div>
 <div data-step data-when="wind"><label><input type="checkbox" data-id="tornado"> <span>Tornado watch with storms coming: go to a sturdy building now. Do not wait for the warning</span></label></div>
@@ -181,7 +181,7 @@ function draw(){
   f.hidden=!shown||!open.length||(radio&&open.length<2);
   if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  });
- all('[data-step][data-when],li[data-when]').forEach(function(el){el.hidden=!fits(el)});
+ all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

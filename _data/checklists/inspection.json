@@ -148,7 +148,7 @@
   [
    "fishhouse",
    "Fish house or drop-down frame",
-   "tt fw bumper fifth"
+   "tt fw th+towable"
   ],
   [
    "canvas",
@@ -372,7 +372,15 @@
      "id": "poproof",
      "text": "Raise and lower the roof. Check the lifts, latches and fabric",
      "when": [
-      "canvas"
+      "canvas+tc",
+      "canvas+b"
+     ]
+    },
+    {
+     "id": "tentcheck",
+     "text": "Open and close the tent ends. Check the canvas, supports and latches",
+     "when": [
+      "canvas+tt"
      ]
     },
     {

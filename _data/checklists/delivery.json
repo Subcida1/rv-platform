@@ -10,7 +10,7 @@
   "Do not sign or drive away until every fault is written down.",
   "Light nothing until the dealer shows you the propane passed a leak test."
  ],
- "after": "Your owner's manual wins where it differs. Next: use the <a href=\"checklists/arriving\">campsite setup</a> and <a href=\"checklists/leaving\">leaving camp</a> checklists on a short first trip close to home. Buying used? Use the <a href=\"checklists/inspection\">used RV inspection</a>.",
+ "after": "Your owner's manual wins where it differs. Buying used? Use the <a href=\"checklists/inspection\">used RV inspection</a>.",
  "options": [
   {
    "key": "type",
@@ -165,7 +165,7 @@
   [
    "fishhouse",
    "Fish house or drop-down frame",
-   "tt fw bumper fifth"
+   "tt fw th+towable"
   ],
   [
    "canvas",
@@ -346,7 +346,15 @@
      "id": "poproof",
      "text": "Raise and lower the roof yourself, and learn the latches",
      "when": [
-      "canvas"
+      "canvas+tc",
+      "canvas+b"
+     ]
+    },
+    {
+     "id": "tentcheck",
+     "text": "Open and close the tent ends. Check the canvas, supports and latches",
+     "when": [
+      "canvas+tt"
      ]
     },
     {
@@ -423,18 +431,18 @@
      ]
     },
     {
+     "id": "aqbleach",
+     "text": "Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions",
+     "when": [
+      "hydronic"
+     ]
+    },
+    {
      "id": "sanitized",
      "text": "Ask if the fresh water system has been sanitized. If not, do it before you drink from it.",
      "link": [
       "guides/de-winterize-rv",
       "How to sanitize"
-     ]
-    },
-    {
-     "id": "aqbleach",
-     "text": "Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions",
-     "when": [
-      "hydronic"
      ]
     }
    ]
@@ -650,5 +658,6 @@
     }
    ]
   }
- ]
+ ],
+ "after_road": "Next: use the <a href=\"checklists/arriving\">campsite setup</a> and <a href=\"checklists/leaving\">leaving camp</a> checklists on a short first trip close to home."
 }

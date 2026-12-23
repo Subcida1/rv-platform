@@ -28,7 +28,7 @@ def body(d):
             o.append('<p>%s</p>' % E(q["note"]))
         o.append('</fieldset>')
     o.append('<fieldset><legend>Does your RV have any of these?</legend>')
-    o += ['<label%s><input type="checkbox" name="has-%s" value="%s"> %s</label>' % (when({"when": w}), v, v, E(l)) for v, l, *w in d["extras"]]
+    o += ['<label%s><input type="checkbox" name="has-%s" value="%s"%s> %s</label>' % (when({"when": w[0].split() if w else None}), v, v, " checked" if w[1:] else "", E(l)) for v, l, *w in d["extras"]]
     o.append('</fieldset>\n<p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>')
     for g in d["groups"]:
         o.append('<section><h2>%s</h2>' % E(g["name"]))
@@ -38,7 +38,8 @@ def body(d):
         o.append('</section>')
     o.append('<p><button type="button" class="btn btn-ghost" id="cl-reset">Clear all ticks</button></p>\n<h2>What you need</h2>\n<ul>')
     o += ['<li%s><b>%s.</b> %s</li>' % (when(g), E(g["item"]), E(g["note"])) for g in d["gear"]]
-    o.append('</ul>\n<p>%s</p>\n </div>\n </div>' % d["after"])
+    road = ' <span data-when="road">%s</span>' % d["after_road"] if d.get("after_road") else ""
+    o.append('</ul>\n<p>%s%s</p>\n </div>\n </div>' % (d["after"], road))
     return "\n".join(o)
 
 STYLE = """<style>
@@ -68,7 +69,7 @@ function draw(){
   f.hidden=!shown||!open.length||(radio&&open.length<2);
   if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  });
- all('[data-step][data-when],li[data-when]').forEach(function(el){el.hidden=!fits(el)});
+ all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
  document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';

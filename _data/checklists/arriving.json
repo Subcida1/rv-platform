@@ -134,7 +134,7 @@
   [
    "fishhouse",
    "Fish house or drop-down frame",
-   "tt fw bumper fifth"
+   "tt fw th+towable"
   ],
   [
    "tentends",
@@ -143,8 +143,8 @@
   ],
   [
    "canvas",
-   "Pop-up roof or tent ends",
-   "tc b tt"
+   "Pop-up roof",
+   "tc b"
   ]
  ],
  "gear": [
@@ -332,7 +332,7 @@
     },
     {
      "id": "poproof",
-     "text": "Raise the pop-up roof once the RV is level, and set its supports",
+     "text": "Raise the pop-up roof once the RV is level, the way its manual says",
      "when": [
       "canvas+tc",
       "canvas+b"
@@ -342,8 +342,7 @@
      "id": "tentends",
      "text": "Fold-out tent ends: once it is level and steady, open them and set every support before anyone climbs in",
      "when": [
-      "tentends",
-      "canvas+tt"
+      "tentends"
      ]
     }
    ]
