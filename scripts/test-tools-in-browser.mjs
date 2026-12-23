@@ -53,10 +53,8 @@ const TOOLS = [
   'l-result', '$371.55'],                         // standard amortisation of $32,000 at 7% / 120 months
  ['snow-load',  'tools/snow-load.html',       {'#depth':'12','#rating':'30'},
   'snow-result', '50 percent'],
- ['solar',      'tools/solar-sizing.html',    {'#s-wh':'300'},
-  's-result', '89 W'],                            // 300Wh / 0.77 derate / 5.5 sun x 1.25 margin = 88.5
-                                                  // (was 71 W: stale, written before the 25% margin landed;
-                                                  //  71 = 300/0.77/5.5 with no margin. solar's unit test pins the x1.25)
+ ['solar',      'tools/solar-sizing.html',    {'#s-wh':'5000'},
+  's-result', '7 panels'],                       // Moab, Jun to Aug: 5000 / 6.68 (Aug sun) / 0.77 x 1.25 = 1,215 W
  ['watts-amps', 'tools/watts-to-amps.html',   {'#e-watts':'1800'},
   'e-result', '15.00 amps'],                      // 1800 / 120, first of the three voltage rows
  /* THE TWO FINDERS ARE CLICK-DRIVEN, NOT TYPED INTO, and that is the shape this suite could not
