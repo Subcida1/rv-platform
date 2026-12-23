@@ -539,9 +539,9 @@
     "claims": "f82066e98fbddabb"
   },
   "guides/rv-air-conditioner-not-cooling.html": {
-    "hash": "3e117d4f04c45a75",
+    "hash": "2e193fc8ad074c7b",
     "status": "verified",
-    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: PASS",
+    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: FAIL then fixed (rooftop sources replace truck cab manual)",
     "verified_at": "2026-12-22",
     "sources": [],
     "spec": null,
