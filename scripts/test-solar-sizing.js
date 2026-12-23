@@ -22,6 +22,7 @@ check('controller sizes', S.controller(1) === '20 A' && S.controller(4) === '80 
 check('120 V adds 15 percent, 12 V does not', Math.abs(S.appWh({ w: 100, h: 4, inv: 1 }) - 460) < 1e-9 && S.appWh({ w: 100, h: 4, inv: 1, v12: true }) === 400);
 const apps = [{ w: 50, h: 8, on: 1, m: [0] }, { w: 30, h: 4, on: 1 }, { w: 99, h: 9, on: 0 }];
 check('seasonal items only count in their months', S.dayUse(apps, 0) === 520 && S.dayUse(apps, 6) === 120);
+check('vent fan counts all year', !S.APPS.find(a => a.n === 'Vent fan').m);
 check('steps T asked for', ['LED lights', 'Furnace fan', 'Vent fan'].every(n => S.APPS.find(a => a.n === n).step === 0.5) && S.APPS.find(a => a.n === 'Coffee maker').step === 1 / 6);
 check('time words', S.hrs(1 / 6) === '10 min' && S.hrs(1) === '1 hour' && S.hrs(1.5) === '1 hr 30 min' && S.hrs(4) === '4 hours');
 
