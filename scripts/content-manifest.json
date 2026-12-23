@@ -17,9 +17,9 @@
     "claims": []
   },
   "checklists/arriving.html": {
-    "hash": "560163a90a78c4a3",
+    "hash": "1091b339dad75c92",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -27,9 +27,9 @@
     "claims": []
   },
   "checklists/boondocking.html": {
-    "hash": "1bc43b6d1b7f5fd6",
+    "hash": "87e9ee44107a9cfa",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -39,7 +39,7 @@
   "checklists/cold-living.html": {
     "hash": "211e604956ffb69d",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -47,9 +47,9 @@
     "claims": []
   },
   "checklists/delivery.html": {
-    "hash": "1f39b817700dee42",
+    "hash": "a466f8b146a25de4",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -57,9 +57,9 @@
     "claims": []
   },
   "checklists/emergency.html": {
-    "hash": "cd1fe88978ace39d",
+    "hash": "f59e1ee536577676",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -69,7 +69,7 @@
   "checklists/index.html": {
     "hash": "dd75e5a24f1e918d",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -77,9 +77,9 @@
     "claims": []
   },
   "checklists/inspection.html": {
-    "hash": "abca1e7479593144",
+    "hash": "3eeddd6007120d6d",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -87,9 +87,9 @@
     "claims": []
   },
   "checklists/leaving.html": {
-    "hash": "66c0aa25c87fdead",
+    "hash": "8b18f8ca9dce67ea",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -97,9 +97,9 @@
     "claims": []
   },
   "checklists/monthly.html": {
-    "hash": "783d8e655aff184d",
+    "hash": "fc6dfb4fad1e3247",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -107,9 +107,9 @@
     "claims": []
   },
   "checklists/quarterly.html": {
-    "hash": "6a0d6b8351ef4a7e",
+    "hash": "f7d658212cc9c9be",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -117,9 +117,9 @@
     "claims": []
   },
   "checklists/roadside.html": {
-    "hash": "2394cf032a117c96",
+    "hash": "864c70fe11ff78e9",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -127,9 +127,9 @@
     "claims": []
   },
   "checklists/spring.html": {
-    "hash": "bc5b4eefdc464e1e",
+    "hash": "2ccb46e8f09298ac",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -137,9 +137,9 @@
     "claims": []
   },
   "checklists/storage.html": {
-    "hash": "672dc90de42fdf74",
+    "hash": "563a0e82bdcf76bc",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -147,9 +147,9 @@
     "claims": []
   },
   "checklists/summer.html": {
-    "hash": "5315b3ade96aa268",
+    "hash": "cd054de99e5dc10c",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -157,9 +157,9 @@
     "claims": []
   },
   "checklists/winterize.html": {
-    "hash": "6413ebaa5ade2d0e",
+    "hash": "fc3092cc000869a6",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -167,9 +167,9 @@
     "claims": []
   },
   "checklists/yearly.html": {
-    "hash": "36a4b9203511f07e",
+    "hash": "8997fa8dd638a22d",
     "status": "verified",
-    "verified_by": "Opus 5.6 review of type filtering 2026-12-23 (model confirmed in transcript): PASS",
+    "verified_by": "Opus 5.6 review of procedure order 2026-12-23: PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
