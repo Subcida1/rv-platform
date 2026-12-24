@@ -1,0 +1,29 @@
+# The cache times visitors get today: 10 minutes, or 4 hours for scripts, styles, images,
+# robots.txt and favicon.ico. Nothing added.
+/*
+  ! Cache-Control
+  Cache-Control: max-age=600
+/*.css
+  ! Cache-Control
+  Cache-Control: max-age=14400
+/*.js
+  ! Cache-Control
+  Cache-Control: max-age=14400
+/*.jpg
+  ! Cache-Control
+  Cache-Control: max-age=14400
+/*.png
+  ! Cache-Control
+  Cache-Control: max-age=14400
+/*.svg
+  ! Cache-Control
+  Cache-Control: max-age=14400
+/*.webp
+  ! Cache-Control
+  Cache-Control: max-age=14400
+/favicon.ico
+  ! Cache-Control
+  Cache-Control: max-age=14400
+/robots.txt
+  ! Cache-Control
+  Cache-Control: max-age=14400
