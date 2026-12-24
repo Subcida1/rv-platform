@@ -102,7 +102,7 @@ deciding between alarms would use them) or the entry should go.
 - *"It is worth doing once, because it is the only check that answers the question the button cannot."*
 
 The first tells the reader how to feel about a sentence rather than giving them the sentence, which is
-the class Ty ruled out. The second is the more defensible of the two because it carries a reason, but
+the class T ruled out. The second is the more defensible of the two because it carries a reason, but
 the reason is the content and the "worth doing" wrapper is not. `check-prose.py` does not catch either,
 which is the same gap the solar pass found: the rule is semantic, not a string.
 

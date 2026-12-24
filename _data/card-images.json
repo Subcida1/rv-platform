@@ -196,7 +196,7 @@
   "title": "RV Electrical Problems",
   "status": "BLANK",
   "why": "The 12V fuses the guide checks first.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "battery-charge"
  },
  {
@@ -279,7 +279,7 @@
   "title": "Propane Tank Won't Fill",
   "status": "BLANK",
   "why": "The regulator and hoses the guide checks.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "propane"
  },
  {
@@ -311,7 +311,7 @@
   "title": "RV Water Heater Not Heating",
   "status": "BLANK",
   "why": "The heater unit itself, clean and isolated.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "water-heater"
  },
  {
@@ -320,7 +320,7 @@
   "title": "Anode Rod and Flush",
   "status": "BLANK",
   "why": "Same unit; the anode lives inside it.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "bolt-screw"
  },
  {
@@ -339,10 +339,10 @@
   "status": "PHOTO",
   "img": "assets/img/rv-furnace-open-tile.jpg",
   "kind": "PHOTO",
-  "author": "Ty Brandes",
+  "author": "OriginRV",
   "licence": "own photograph (no credit line)",
   "licence_url": "",
-  "source": "Ty's own camera, cropped square",
+  "source": "T's own camera, cropped square",
   "why": "The furnace with its panel off, the state the guide works in.",
   "icon": "fire"
  },
@@ -361,7 +361,7 @@
   "title": "Fridge Leveling",
   "status": "BLANK",
   "why": "T's evaporator shot, the part that needs leveling.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "wrench"
  },
  {
@@ -410,7 +410,7 @@
   "title": "Black Tank Clogged",
   "status": "BLANK",
   "why": "Same station; the guide works at it.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "plunger"
  },
  {
@@ -437,7 +437,7 @@
   "title": "Sewer Smell Inside",
   "status": "BLANK",
   "why": "The sewer connection the guide traces.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "toilet"
  },
  {
@@ -522,7 +522,7 @@
   "href": "guides/rv-window-leaking",
   "title": "Window Leaking",
   "status": "HOLD",
-  "why": "Ty's crop for this card is a slide-out wiper seal with a failing bead of lap sealant, not a window gasket. Wrong-but-plausible is the site's worst failure, so the icon stays until a window shot exists.",
+  "why": "T's crop for this card is a slide-out wiper seal with a failing bead of lap sealant, not a window gasket. Wrong-but-plausible is the site's worst failure, so the icon stays until a window shot exists.",
   "icon": "window"
  },
  {
@@ -567,7 +567,7 @@
   "title": "Slide Out Not Working",
   "status": "BLANK",
   "why": "T's gear mechanism shot.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "arrows-h"
  },
  {
@@ -576,7 +576,7 @@
   "title": "Leveling Jacks Not Working",
   "status": "BLANK",
   "why": "A jack mechanism, the class the guide covers.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "arrow-up"
  },
  {
@@ -612,7 +612,7 @@
   "title": "Condensation Inside",
   "status": "BLANK",
   "why": "T's compartment shot; a real interior frame.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "droplet"
  },
  {
@@ -621,7 +621,7 @@
   "title": "Level Towing Setup",
   "status": "BLANK",
   "why": "Same hitch; the guide sets it level.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "wrench"
  },
  {
@@ -644,7 +644,7 @@
   "title": "Trailer Wheel Bearings",
   "status": "BLANK",
   "why": "Front-of-trailer hardware; the closest honest frame.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "tire"
  },
  {
@@ -666,7 +666,7 @@
   "title": "Towing a Trailer",
   "status": "BLANK",
   "why": "The hitch and bars, the gear the guide covers.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "wrench"
  },
  {
@@ -702,7 +702,7 @@
   "title": "Pin Weight and Payload",
   "status": "BLANK",
   "why": "The hitch carries the pin weight.",
-  "seek": "Ty left this empty for now; a photo of the named component would fill it",
+  "seek": "T left this empty for now; a photo of the named component would fill it",
   "icon": "scale-balance"
  },
  {
@@ -828,7 +828,7 @@
   "href": "manuals/chassis-and-drivetrain",
   "title": "Chassis and drivetrain",
   "status": "SEEK",
-  "seek": "the only honestly chassis photo the site owns is the tire sidewall, which the tires card already uses; a frame, axle or suspension shot from Ty's camera would be better than a toe-in crop of a tow hitch",
+  "seek": "the only honestly chassis photo the site owns is the tire sidewall, which the tires card already uses; a frame, axle or suspension shot from T's camera would be better than a toe-in crop of a tow hitch",
   "icon": "gears"
  },
  {

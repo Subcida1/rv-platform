@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """A sentence refers to a section or a page we wrote, and does not link to it.
 
-WHY THIS EXISTS. Ty, 2026-10-13: "We straight up refer to another section, but don't link
+WHY THIS EXISTS. T, 2026-10-13: "We straight up refer to another section, but don't link
 out to it? That's a huge huge no no we should ALWAYS provide a link if we feel the need to
 mention another section we have content for." The live case that opened it, from
 guides/rv-outlets-not-working.html:

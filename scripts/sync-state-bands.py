@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The state page photograph band: one writer for all fifty state pages.
 
-WHY. Ty, 2026-10-21: "i feel like the website is very text heavy ... id just like more
+WHY. T, 2026-10-21: "i feel like the website is very text heavy ... id just like more
 imagery." Every state page carried no image at all while the photograph for it already
 existed for the hub tiles. The band puts that photograph between the intro and the
 finder, at the 1600px size fetch-state-photos.py produces for it (the 800 tile size
@@ -72,7 +72,7 @@ def read_alts():
 
 
 def band(slug, alt):
-    # srcset/sizes added 2026-10-21 (Ty asked whether the sizing met Google's
+    # srcset/sizes added 2026-10-21 (T asked whether the sizing met Google's
     # responsive-image guidance; it did not: one 346 KB file went to every device).
     # The browser picks: a 2x phone needs about 684px and takes the 800 (94 KB), a
     # desktop needs 1152 and takes the 1600. sizes is the band's real display width:

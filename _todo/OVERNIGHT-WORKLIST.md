@@ -1,14 +1,14 @@
 # Overnight worklist — opened 2026-10-10 01:05 PDT
 
-Ty, 2026-10-10 01:00: *"i want you to watch everything and make sure everything gets finished …
+T, 2026-10-10 01:00: *"i want you to watch everything and make sure everything gets finished …
 keep everything going until it's done … if it can be done without me, do it. work throughout the
 night and finish as much as we can, make sure you don't get stopped yourself."*
 
 This file is the queue the **`overnight-driver`** cron reads on every fire. It is the single source
 of truth for what is left. NIGHT-WORKLIST.md is the previous night's list (items 0–6, all closed or
-parked as Ty's call); do not rework those.
+parked as T's call); do not rework those.
 
-## Queue drain — 2026-10-16 evening (on-grid, Ty: "knock out those 3 now")
+## Queue drain — 2026-10-16 evening (on-grid, T: "knock out those 3 now")
 
 Closed items from `_todo/`-tracked audit backlog, committed `860b99e1` (ALL CHECKS PASSED local,
 CI green on the same commit):
@@ -76,8 +76,8 @@ commits, so two sessions do not review the same page.
 - Manifest still carries exactly one OWED marker: `guides/rv-roof-leak-repair.html`. No content files,
   manifest, assets or search index were touched this fire; nothing to re-verify or re-stamp.
 
-Queue status unchanged: W3 waits on Ty's spec (clogged black-tank page); W5's deeper part pages wait on
-reader evidence, the tongue jack on Ty's photos; W6/W7 closed; W12 candidates other than this one all
+Queue status unchanged: W3 waits on T's spec (clogged black-tank page); W5's deeper part pages wait on
+reader evidence, the tongue jack on T's photos; W6/W7 closed; W12 candidates other than this one all
 have independent passes; W15 re-checked with no new unowned gap; W16 (check-quotes extractor) closed.
 SECOND-PASS-HANDOFF closed — this roof-leak entry is the ONLY OWED marker left in the manifest.
 
@@ -120,8 +120,8 @@ identification gap on `guides/rv-roof-leak-repair.html` (SAFETY-ISSUES.md sectio
   commit; push. Machine healthy (5.8 GiB RAM free, 3.9 GiB swap free) - no memory constraints on
   this fire.
 
-Queue status unchanged: W3 waits on Ty's spec for the clogged-black-tank page; W5's deeper part
-pages wait on reader evidence, the tongue jack on Ty's photos; W6/W7 closed; the second-pass OWED
+Queue status unchanged: W3 waits on T's spec for the clogged-black-tank page; W5's deeper part
+pages wait on reader evidence, the tongue jack on T's photos; W6/W7 closed; the second-pass OWED
 list in the manifest remains EMPTY.
 
 # FIRE REPORT - 2026-10-11 16:00-17:00 PDT (day-driver cron, scheduled)
@@ -150,8 +150,8 @@ pushed with explicit paths. No failed GitHub runs in 3h.
   is recorded as STILL OWED in the manifest note: it needs maker-guidance research, not invention.
 
 W7 status: safety pass itself is complete (A/B placed in `54022ba2`/`795921d5`, C1/C2 verified in
-code). W3 remains blocked on Ty's spec for the clogged-black-tank page; W5's deeper part pages
-remain gated on reader evidence, tongue jack on Ty's photos. The machine has recovered: 6 GiB free,
+code). W3 remains blocked on T's spec for the clogged-black-tank page; W5's deeper part pages
+remain gated on reader evidence, tongue jack on T's photos. The machine has recovered: 6 GiB free,
 3.9 GiB of 8.3 GiB swap free - subagent dispatch should work again for the next fire if it needs one.
 
 # FIRE REPORT - 2026-10-11 15:00-16:00 PDT (day-driver cron, scheduled)
@@ -184,7 +184,7 @@ Also in this fire: `tools/rv-water-filter.html` (committed earlier but never in 
 content manifest) was seeded as unverified - "1 not in the manifest" is now 0. It rode
 in the W16 commit together with the worklist tick (same manifest file).
 
-Still open, by design: W3 (waits on Ty's spec for the clogged black-tank page), W5
+Still open, by design: W3 (waits on T's spec for the clogged black-tank page), W5
 (parts build - multi-session, decisions locked nothing built), W6/W7 (all three W6
 guides now carry independent-review manifest notes - W6 is effectively closed).
 
@@ -207,7 +207,7 @@ had an independent reviewer pass. Dispatch was intermittent (several dead runs e
 all succeeded on retry); the delamination/roof-snow/trip-planner/pin-weight passes all
 landed with findings applied and CI green. No failed GitHub runs in 3h.
 
-Still open, by design: W3 (waits on Ty's spec for the clogged black-tank page), W5
+Still open, by design: W3 (waits on T's spec for the clogged black-tank page), W5
 (parts build - multi-session, decisions locked nothing built), W6/W7 (safety pass owns),
 W16 (check-quotes extractor fix is its own pass).
 
@@ -225,7 +225,7 @@ W16 (check-quotes extractor fix is its own pass).
 > or `scripts/sync-counts.py` while `conv-6991caed` holds them.**
 
 
-**Owner: conversation `conv-cae364cc-c686-4911-b77c-f05cb3d5e2d1` (Cloud, live session, Ty's direct
+**Owner: conversation `conv-cae364cc-c686-4911-b77c-f05cb3d5e2d1` (Cloud, live session, T's direct
 handoff 16:06).**
 
 **SPLIT — final, 2026-10-10 16:36.** Three sessions, one queue, no overlap. Recorded here because two
@@ -428,7 +428,7 @@ session; then `verify-content.py --verify <page> --no-spec --by "<findings appli
 push. Progress is ticked below as each page lands.
 
 **SPLIT — 2026-10-10 16:15 PDT.** A SECOND live session, `conv-6991caed-4e74-451d-9862-4e7786631414`,
-was handed this same brief by Ty at 16:07 and is running concurrently with `conv-cae364cc`. To avoid the
+was handed this same brief by T at 16:07 and is running concurrently with `conv-cae364cc`. To avoid the
 duplicate-review cost the rules warn about, the two sessions partition the ordered list:
 `conv-cae364cc` took items **1-13** top-down (DONE 16:26, all pushed and green). `conv-6991caed`
 (this session) takes items **21-27**, working bottom-up (27 -> 21). A new conversation,
@@ -490,7 +490,7 @@ clean. **The added callouts still owe an independent pass; that debt is real.**
 
 ## THE RULES (not optional — each one earned by a real failure)
 
-1. **One item, end to end.** Finish and verify before starting another. Ty's standing instruction.
+1. **One item, end to end.** Finish and verify before starting another. T's standing instruction.
 2. **Run `bash scripts/ci.sh` before pushing**, not just `verify.py` — five checks live only in ci.sh.
 3. **Verify the COMMIT, not the working tree.** `rm -rf /tmp/cicheck && mkdir -p /tmp/cicheck && git archive HEAD | tar -x -C /tmp/cicheck && cd /tmp/cicheck && python3 scripts/verify.py`. The tree can hold another session's uncommitted work; the runner cannot.
 4. **Stage explicit paths. NEVER `git commit -a`.** A parallel session shares this tree.
@@ -517,7 +517,7 @@ If somebody's uncommitted work is in your way: pick a different item. Do not mer
 ## THE QUEUE (highest value first)
 
 > **OWNERSHIP — W1–W5 are assigned to the rv-platform session `conv-ddc178a5`, authorised to
-> proceed at 01:05 PDT on Ty's standing instruction.** That session is working them one at a time.
+> proceed at 01:05 PDT on T's standing instruction.** That session is working them one at a time.
 > **Driver: do NOT start W1–W5 while that session is active.** Check for an active turn
 > (`letta messages status --conversation conv-ddc178a5-4f02-4490-90e9-bcaf9ae30739`) and look for
 > its DONE tick here. Only take one of these if that session has been quiet for 2+ hours with the
@@ -582,7 +582,7 @@ Original item text, kept for history: The 51 `directory/<state>.html` pages carr
 ### W3. The black-tank-clogged page — **READING STARTED 2026-10-10 13:20 (sources located; spec still owed)**
 
 SITE-TODO §5 says the reading is the first step for this page, so that is what this is. **No page was
-written:** the thesis is Ty's call and there is no spec yet.
+written:** the thesis is T's call and there is no spec yet.
 
 **The Lippert document hunt now works.** `lci-support-doc.s3.amazonaws.com` is listable, and the waste
 side is `manuals/sewer_and_fresh_water/`. Identified by first page:
@@ -617,7 +617,7 @@ HTML but exposes no direct document links, so it needs the same "search for the 
   to the point they don't work"*; chemical-based residues kill enzymes.
 
 **Still needed before a draft:** a maker owner's manual section on black-tank use and paper (Jayco's
-Towable manual is already cited by `rv-black-tank.html`), and **the spec from Ty** saying what the page
+Towable manual is already cited by `rv-black-tank.html`), and **the spec from T** saying what the page
 argues and where it draws the line between clearing a clog yourself and calling a tech. Do not draft
 without the spec.
 
@@ -655,10 +655,10 @@ manifest. Added the glob and seeded the hub as unverified (honest state until a 
 model reads it), per decision 7 of the business plan. Pushed `c573f928`, CI green.
 Deeper part pages stay gated on reader evidence per decision 8 (the hub tells us which
 parts people actually open) — not built speculatively. The tongue jack remains blocked
-on Ty's photographs.
+on T's photographs.
 
 ### W5. Parts beyond the index
-`/parts/` — the hub index exists; the entries beyond it are owed. See `_todo/PARTS-AND-BUSINESS-PLAN.md` and `_todo/PARTS.md`. **Do not change the centred layout** — it is Ty's own dated instruction (see CSS comment on `.part`).
+`/parts/` — the hub index exists; the entries beyond it are owed. See `_todo/PARTS-AND-BUSINESS-PLAN.md` and `_todo/PARTS.md`. **Do not change the centred layout** — it is T's own dated instruction (see CSS comment on `.part`).
 
 ### W6. Guide reviews not yet completed — RUN THESE **AFTER** W7
 Three published guides still have no independent pass (`rv-leveling-jacks-not-working.html`,
@@ -926,16 +926,16 @@ honest state until a stronger model has read the page.
 
 ---
 
-### W17. The voice package - relayed from Ty via Neo (ADDED 2026-10-10 03:55 PDT, by Cloud)
+### W17. The voice package - relayed from T via Neo (ADDED 2026-10-10 03:55 PDT, by Cloud)
 
-`_todo/VOICE-PACKAGE-2026-10-10.md` holds 13 work-package sections Ty sent tonight: the six
+`_todo/VOICE-PACKAGE-2026-10-10.md` holds 13 work-package sections T sent tonight: the six
 manuals/parts fixes, Neo's site-wide audit top 10, and the American-voice rewrite lists for
 manuals, parts, guides (a global find/replace plus two per-page batches), tools, and the hubs.
 They were dispatched as scheduled sessions but the-grid was offline when they fired, so every
 one fell back to a cloud sandbox and did nothing. NONE of it is done - the live site still
 shows "110 sources across 94 makers" and the parts "guide that shows how to fix it" line.
 
-**Priority note:** this is Ty's newest relayed package (2026-10-10 01:07-02:00 PDT) and it is what he asked for tonight - take it ahead of the older W-items if the choice is yours.
+**Priority note:** this is T's newest relayed package (2026-10-10 01:07-02:00 PDT) and it is what he asked for tonight - take it ahead of the older W-items if the choice is yours.
 
 **PROGRESS 2026-10-10 12:00 — THE VOICE PACKAGE IS APPLIED.** Sections 2, 3, 5, 6, 7, 8, 9, 10 and
 11 are done, and **section 4 — the "global find/replace" that W17.4 said could not be one — is done
@@ -957,7 +957,7 @@ properly**, as a data-and-generator pass with `href`/`src` and quoted maker lang
 **CORRECTION 2026-10-10 12:10 — `/contact` IS NOT BROKEN, and I repeated the package's wrong claim
 about it in my own report before checking.** Neo's audit says the page has no email, form or mailto.
 It has all three: `config.js` sets `contact.email = 'contact@originrv.com'` (Cloudflare Email Routing
-forwards it) and a live Worker endpoint at `originrv-claim.ty-g-brandes.workers.dev`; `site.js:567`
+forwards it) and a live Worker endpoint at `originrv-claim.<account>.workers.dev`; `site.js:567`
 exposes `contactEmail` from that config; and the page's own script renders
 `Replies fast, no bot: <a href="mailto:contact@originrv.com">contact@originrv.com</a>`. **A text
 extraction cannot see it because JavaScript builds it** - the same blind spot as the nav/footer items in
@@ -1073,7 +1073,7 @@ Worked the audit's own top-10 list rather than trusting it, since every claim ch
   manuals`, and the rooftop air-conditioner entry carries `Dometic / RecPro / Zero Breeze manuals`. So
   "Nature's Head under gravity/vacuum toilets" and "Zero Breeze under rooftop AC" are real OBSERVATIONS
   caused by system-level grouping, not by individually miscategorised rows. **Whether that grouping is
-  intended is Ty's call.** If it is not, the fix is per-part doc assignment, not editing three rows.
+  intended is T's call.** If it is not, the fix is per-part doc assignment, not editing three rows.
 - **"Norcold anchor to thetford.com" — FALSE.** Norcold is a Thetford brand and Norcold's own manuals are
   hosted under `thetford.com/app/uploads/`, so that link is correct as it stands.
 
@@ -1110,7 +1110,7 @@ uses a different row shape; that is a selector difference, not a defect.)
 
 **PROGRESS 2026-10-10 13:45 — TY'S "DO WHATEVER WE'RE WAITING ON", AND THE TOOLS-HUB ANIMATION.**
 
-**1. The tools hub animation (Ty's explicit ask).** The example panels rotated with a 160 ms fade out, a
+**1. The tools hub animation (T's explicit ask).** The example panels rotated with a 160 ms fade out, a
 display swap, then a 160 ms fade in. Now 500 ms each way with `cubic-bezier(.4,0,.2,1)`, so it reads as a
 dissolve rather than a blink. The duration lives in TWO places (toolviz.js `FADE` and `.viz-stage` in
 style.css) and both moved together. Measured in headless Chrome: opacity 1.00 to 0.00 over 462 ms, swap,
@@ -1151,7 +1151,7 @@ our own prose:
   (rv-maintenance-schedule), mislabelled (rv-water-pump-wont-prime), authorise (rv-12-volt-problems),
   plus equalise/equalising, vaporised, summarised, practising, customise.
 **Not done here on purpose:** it reaches the listings data and the footer on 125 pages, which is a
-site-wide change, and that is Ty's call. **INSTRUMENT WARNING: do not scan this class with a blunt suffix
+site-wide change, and that is T's call. **INSTRUMENT WARNING: do not scan this class with a blunt suffix
 rule.** `\w+(?:ise|ised|ising)\b` over-matches badly (539 hits, most of them correct English: advertise,
 otherwise, expertise, noise, promise, exercise, sunrise, Boise). The list above came from a hand-curated
 pattern plus a context read, with every entry checked against its own sentence.
@@ -1296,7 +1296,7 @@ Section 12 claims the hub's *"110 sources across 94 makers"* is stale and should
 **Where the request's 121 comes from: 110 components + 11 recalls.** So the two numbers count different
 sets. The sentence reads *"110 documents and libraries across 94 makers, and 654 model lines"* and sits
 above the component **search box**, so on its face it describes the component library, which is 110.
-**That is an editorial decision about what the sentence is for, not a stale figure, and it is Ty's to
+**That is an editorial decision about what the sentence is for, not a stale figure, and it is T's to
 make** — recorded for the morning summary rather than guessed at. Changing 110 to 121 would misdescribe
 the set the sentence is attached to; leaving it may under-report the section. **The evidence above is
 what the decision needs.**
@@ -1306,10 +1306,10 @@ drift silently the next time the data changes. `scripts/site_constants.py` defin
 `sync-counts.py` rewrites the values, and `verify.py` (around line 432) checks the markers match the
 pattern. **Next fire: add a marker for this count in the generator**, which is a change to
 `build-manuals-pages.py` plus a claim registered in `site_constants.py`, verified by `sync-counts.py`
-and the `verify.py` marker rule. The number itself stays 110 unless Ty says the sentence should cover
+and the `verify.py` marker rule. The number itself stays 110 unless T says the sentence should cover
 recalls too.
 
-### W18. Mobile visual alignment run - all pages (Ty, 2026-10-11 via Neo)
+### W18. Mobile visual alignment run - all pages (T, 2026-10-11 via Neo)
 
 **DONE 2026-07-11, commits `ee773d50`, `50589e13`, `e318d9fc`.** Four defects found and fixed, and a
 fifth of them was in the instrument. Swept all 132 pages at 360px and 393px with
@@ -1340,7 +1340,7 @@ pass were read off the wrong page and are superseded by the measurements above.
 (it hangs after "Unsettled top-level await"), so its three dimensions were not used. Worth a look
 before the next mobile pass relies on it.
 
-Ty: "a lot of stuff still isn't centered or visually balanced when it should be on mobile. This is a
+T: "a lot of stuff still isn't centered or visually balanced when it should be on mobile. This is a
 mobile-specific run."
 
 Measure every page at phone width and fix what is off-centre or visually unbalanced. The instruments
@@ -1360,7 +1360,7 @@ it to that list deliberately or the gate fails. Where something is off-centre ag
 it; where the rule is silent and a page reads unbalanced on a phone, that is a judgement call - record
 it in the queue rather than guessing.
 
-**Priority note:** Ty asked for this on 2026-10-11 and it is the newest item - take it ahead of the older W-items if the choice is yours.
+**Priority note:** T asked for this on 2026-10-11 and it is the newest item - take it ahead of the older W-items if the choice is yours.
 
 Run it page type by page type (hubs, guides, tools, manuals, directory, parts), fix as you go, and
 commit in batches. Tick this item when the sweep is clean or every remaining finding is recorded.
@@ -1379,7 +1379,7 @@ delamination, pin-weight-and-payload, roof-leak-repair, trip-planner). The 11 fa
    `rv-towing-trailer` are named in the notes; measured across the guides, 33 disagree. The two dates
    mean different things (the visible one is the date the claims were last checked; `dateModified` is
    when the page was last edited), so they can legitimately differ. The notes record it as *"sitewide
-   convention, Ty's decision, not swept"* — a decision, not a defect.
+   convention, T's decision, not swept"* — a decision, not a defect.
 2. **The shared-footer 'licences' spelling — 2 pages named, and it is ALREADY FIXED.** `grep -rl
    licences --include=*.html` returns nothing: the footer reads "licenses" and the only remaining
    occurrences are the rule definition in `scripts/check-spelling.py` and a docstring in
@@ -1393,7 +1393,7 @@ delamination, pin-weight-and-payload, roof-leak-repair, trip-planner). The 11 fa
 
 **What this changes:** nothing about the work done — every one of these was recorded honestly at the
 time. What it changes is the status line. The correct statement is *"11 pages carry a live owed item:
-1 class is Ty's decision, 1 class is already fixed and its notes are stale, and 3 are sources that
+1 class is T's decision, 1 class is already fixed and its notes are stale, and 3 are sources that
 will not fetch."*
 
 ### W20 — ANSWERED 2026-10-13: the manifest is RIGHT, and my premise was wrong
@@ -1454,11 +1454,11 @@ unconsumed.
 | `tools/index.html` | "the board is the **usual** cause" -> "**common** cause, though check the simple things first" (the old line sent a reader to buy a control board before checking anything); "**Every** tire carries..." -> "A tire **made since 2000** carries..." (pre-2000 tires carry a three-digit code, so "every" was false); the two-feet-of-snow conclusion now says "at that density" |
 | `tools/rv-appliance-board-finder.html` | "black-box boards" (jargon the page never defines, though it DOES define "eyebrow board") -> "sealed boards"; "because the makers do not publish **one**" -> "...do not publish their own replacement charts" ("one" had three possible referents); "**works** the diagnosis in order" -> "**walks you through** the diagnosis in order" |
 | `tools/rv-water-filter.html` | four untranslated-sounding phrases: "is decided by" -> "depends on"; "this lands on the maker's figures, or says that the maker does not publish the one you asked for" -> "the finder shows the maker's published figures, or says the maker does not publish them"; "the makers agree on the shape of it" -> "the makers agree on one thing"; "A cartridge is bought by ... rather than an open one" -> "You buy a cartridge by ... not an open one" |
-| `tools/weight-calculator.html` | "Most towing math is a guess wearing numbers" — an INVENTED IDIOM, the class Ty flagged as "lazy english" and "sounds translated" -> "Most towing math is only a guess"; "The margin is what keeps you safe." -> "...keeps you inside the rating." (a voluntary cushion does not keep anyone safe, and the page itself warns against trusting a screen over a sticker) |
+| `tools/weight-calculator.html` | "Most towing math is a guess wearing numbers" — an INVENTED IDIOM, the class T flagged as "lazy english" and "sounds translated" -> "Most towing math is only a guess"; "The margin is what keeps you safe." -> "...keeps you inside the rating." (a voluntary cushion does not keep anyone safe, and the page itself warns against trusting a screen over a sticker) |
 | `tools/fuel-cost.html` | "middle of the road" (an idiom that means mediocre, not a midpoint) -> "a midpoint"; "how heavy the coach is loaded" -> "how heavily the vehicle is loaded" |
 
 **THE LANE WAS WRONG ONCE, AND IT MATTERS.** The fuel-cost lane proposed "how heavily the **rig** is
-loaded". **"rig" is Ty's banned word on this site** and `verify.py` gates it, so applying that
+loaded". **"rig" is T's banned word on this site** and `verify.py` gates it, so applying that
 suggestion would have failed the build. A lane finding is a hypothesis; this is the concrete case.
 
 **RECORDED, NOT CHANGED — each needs a source or a decision rather than a wording fix:**
@@ -1533,10 +1533,10 @@ after 'Unsettled top-level await')". It does not hang. Three things were wrong, 
    correct layout lands one pixel inside of trains the reader to ignore the output. `EDGE` is 14 now;
    edge-crowded on the parts hub went **126 → 0**.
 
-**AND THE REAL FINDING THAT SURVIVED ALL THREE FIXES, for Ty's call rather than mine:** the parts
+**AND THE REAL FINDING THAT SURVIVED ALL THREE FIXES, for T's call rather than mine:** the parts
 hub's chip row escapes its container by **9px on each side** at 360px, on 126 cards. The cause is
 `assets/css/style.css:1668`, where a phone-width media query sets
-`.chips{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}` — a horizontal scroller. **Ty's
+`.chips{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}` — a horizontal scroller. **T's
 own mobile rule says the opposite**: *"a row of tool chips goes three across rather than becoming a
 horizontal scroller"* (2026-10-08). Two things follow and both need him: the scroller contradicts his
 stated rule, and `.part` is centred at his own request, so the alignment is not mine to change. **Not
@@ -1554,7 +1554,7 @@ which had no reply because its REVIEW3 superseded it. `bridge-review.py --status
 pending: 0**, and all six lanes (aistudio, deepseek, chatgpt, qwen, gemini, grok) are idle on userscript
 v0.7.43 with fresh heartbeats.
 
-**"Closing a lane" is closing a browser tab, which is Ty's to do -- the bridge has no retire command.**
+**"Closing a lane" is closing a browser tab, which is T's to do -- the bridge has no retire command.**
 The tools that exist are `bridge-up.sh`, `lane-cycle.sh`, `sweep-late-replies.py` and
 `sweep-spent-jobs.py`; none of them stops a lane. So the lanes stay armed but idle, and the tabs can be
 closed whenever he wants.
@@ -1592,7 +1592,7 @@ its own older series".
 that is the strongest signal in the batch and it was real.
 
 **A mistake of my own:** my first fix to an about.html sentence replaced an awkward collocation with
-"a maker requires" -- an unnamed authority, the exact class Ty ruled on. `check-prose.py` failed the
+"a maker requires" -- an unnamed authority, the exact class T ruled on. `check-prose.py` failed the
 build on it, and the clause is cut. The gate did its job on me.
 
 **Also worth recording, because it cost time:** the checkout was **13 commits behind** when I started
@@ -1683,9 +1683,9 @@ be recorded at dispatch time from here on.
 when a batch is applied (`--by "<lane>, <date>, <what was applied>"`), so the next batch does not
 have to be reconstructed from job files.
 
-### W19. Encode Ty's taste as checks - the calibration plan (Ty, 2026-10-12 via Neo)
+### W19. Encode T's taste as checks - the calibration plan (T, 2026-10-12 via Neo)
 
-Ty's plan, verbatim: "don't have Brandt read the whole site. Plan: build more tools first, but the new
+T's plan, verbatim: "don't have Brandt read the whole site. Plan: build more tools first, but the new
 tools should encode Brandt's taste. He'll do a sampled read-through (a few pages across guides, tools,
 hubs) and dictate voice changes; turn those dictates into new automated checks and sweep the whole site
 with them. His read-through is calibration data, not the review mechanism."
@@ -1693,8 +1693,8 @@ with them. His read-through is calibration data, not the review mechanism."
 So the deliverable is CHECKS, not a reviewed site:
 1. Pick 6-8 pages that between them show the voice at its best and its worst - across guides, tools and
    hubs, mixing pages the voice pass already rewrote with pages it never touched. Put them in one file
-   (with their URLs) so Ty can read them in one sitting.
-2. When Ty dictates a change, treat each dictate as a RULE, not a one-off edit: write it as a check
+   (with their URLs) so T can read them in one sitting.
+2. When T dictates a change, treat each dictate as a RULE, not a one-off edit: write it as a check
    (check-prose.py for constructions, check-style.py for form, a new checker if it needs one), give it a
    must-not-catch case, and negative-test it before it gates.
 3. Then sweep the whole site with the new checks and fix what they find.
@@ -1704,13 +1704,13 @@ So the deliverable is CHECKS, not a reviewed site:
 Do not ask him to read more pages than the calibration set. Record each dictate and the check it became
 in this file, so the next session inherits the taste and not just the rule.
 
-**Priority note:** start with step 1 (the calibration set) so Ty has something to read when he is ready.
+**Priority note:** start with step 1 (the calibration set) so T has something to read when he is ready.
 
 ## BRIDGE — do not duplicate
 
-A live session owns `/home/user/claude-bridge`. As of 01:05: all six lanes healthy on v0.7.41, queue idle, `v0.7.42` staged in `outbox/` awaiting a paste into the **aistudio** lane by Ty (its own session knows the deploy path). **Work the bridge ONLY if:** the queue has jobs with no matching reply (spent jobs blocking a lane), or a heartbeat is stale. Sweep spent jobs with `tools/sweep-spent-jobs.py`. Do not deploy a userscript build yourself.
+A live session owns `/home/user/claude-bridge`. As of 01:05: all six lanes healthy on v0.7.41, queue idle, `v0.7.42` staged in `outbox/` awaiting a paste into the **aistudio** lane by T (its own session knows the deploy path). **Work the bridge ONLY if:** the queue has jobs with no matching reply (spent jobs blocking a lane), or a heartbeat is stale. Sweep spent jobs with `tools/sweep-spent-jobs.py`. Do not deploy a userscript build yourself.
 
-**2026-10-10 13:26-14:41 — Cloud opened the bridge (Ty authorised it), ran reviews, and closed up.**
+**2026-10-10 13:26-14:41 — Cloud opened the bridge (T authorised it), ran reviews, and closed up.**
 The six lanes were all stale, so `bridge-up.sh open` brought them back. Three guide reviews were
 dispatched and applied (see the 13:45 and 14:20 blocks above). Teardown: **gemini, chatgpt, deepseek and
 chat.qwen.ai closed cleanly; aistudio had no window open; grok.com is STILL OPEN because its lane reads
@@ -1939,7 +1939,7 @@ launching" and then "heartbeat did not advance".
 
 **The fix needs a hand on the machine**: close the stale lane app-shim processes (or restart the
 flatpak Chrome), then relaunch the lanes. **I did not kill them.** `chrome` on this machine is not
-mine alone (Ty's own browsing windows are in the same profile), and killing a shim is exactly the
+mine alone (T's own browsing windows are in the same profile), and killing a shim is exactly the
 class of broad-match cleanup that cost him work on 2026-09-26. Ask him first.
 
 **THE 19 JOBS ARE BACK IN `queue/jobs/` and are still valid.** They were staged from the current
@@ -1961,7 +1961,7 @@ over-counts verified pages by 5. **Count `status`.**
 **BATCH 5 (the 51 directory pages) IS CLEAN ON EVERY MECHANICAL DIMENSION.** Measured, not read:
 - the headline count equals the number of UNIQUE businesses on all 51 pages (1,942 total), and
   equals the number of records in `_data/listings/<state>.json` — **0 mismatches**;
-- `audit-pages.py` (Ty's own page ranker: title length, h1, description, structure, depth,
+- `audit-pages.py` (T's own page ranker: title length, h1, description, structure, depth,
   target, links, markers) flags **0 of the 51**;
 - titles are uniform ("RV Repair in <State>: Mobile & Service Centers") across all 51.
 
@@ -1971,7 +1971,7 @@ Minnesota, Oklahoma, Oregon, South Dakota, Wisconsin — e.g. "RY The RV Guy" ap
 Minnesota regions). The rendering is deliberate (`regions_of()`'s docstring: "a listing that is in
 two areas belongs in two sections rather than being dropped from both") and it is arguably right —
 a reader browsing the Duluth section should see a tech who covers Duluth. What is NOT settled is
-whether repeating a business up to six times on one page is what Ty wants. **Propose, do not
+whether repeating a business up to six times on one page is what T wants. **Propose, do not
 silently change.**
 
 **A CLOSED OWED ITEM.** `guides/trailer-brakes-required.html`'s two California Vehicle Code
@@ -1984,7 +1984,7 @@ note updated.
 ### W26. THE BRIDGE CAME BACK, and how (2026-10-13 01:25 PDT, Cloud)
 
 W25's diagnosis was right about the symptom and wrong about the fix. **The lanes are recoverable
-without touching Ty's browser**, and four of the six are running again.
+without touching T's browser**, and four of the six are running again.
 
 **What was actually wrong.** The lane PWA windows were gone, and `bridge-up.sh open`/`fresh` could
 not bring them back because their `win_count` reads the KWin window list by `resourceClass` and
@@ -2043,7 +2043,7 @@ Also recorded from the same review, not defects: the reviewer's reader-gaps (the
 pinned to trailer weight vs GVWR vs the combination; the glossary explains GAWR but the calculator
 has no GAWR field; there is no margin rule for payload, GVWR or GCWR) and its one voice note
 (*"Most towing math is a guess wearing numbers"*), which is NOT taken — a constructed image of that
-kind is the house voice Ty named when he pointed at "the lamp lies" and "the pump is the source of
+kind is the house voice T named when he pointed at "the lamp lies" and "the pump is the source of
 truth", and the reviewer's plainer alternative is blander than the site.
 
 ### W28. A SECOND SESSION IS WORKING THIS QUEUE, and six review replies are sitting unapplied (2026-10-13 01:45, Cloud)
@@ -2600,13 +2600,13 @@ Instruments at this tip: `verify.py` ALL CHECKS PASSED; `check-generated.sh` all
 
 # TONIGHT'S CONDUCTOR PLAN — 2026-10-15 01:05 PDT (conv-19dd16d7, Cloud)
 
-Ty, 01:00: *"act as a conductor for the night and keep all of our work rolling … guide the whole night of work to completion … Dont stop until everything is done … feel free to utilize the bridge as needed open and close lanes as needed … feel free to utilize neo as well if needed."*
+T, 01:00: *"act as a conductor for the night and keep all of our work rolling … guide the whole night of work to completion … Dont stop until everything is done … feel free to utilize the bridge as needed open and close lanes as needed … feel free to utilize neo as well if needed."*
 
 **Fleet and assignments (one session per file domain tonight — do not edit another session's domain):**
 
 | session | owns tonight | state at 01:05 |
 |---|---|---|
-| `conv-095eb8fd` | parts completeness (Ty's 00:05 request) | ACTIVE — index on main (fed4527f); continuing the deep pass; also owns the queued parts-card fixes |
+| `conv-095eb8fd` | parts completeness (T's 00:05 request) | ACTIVE — index on main (fed4527f); continuing the deep pass; also owns the queued parts-card fixes |
 | `conv-c145cc42` | thin-states fill-out (fan-out, ~10 states) | ACTIVE — listings being written; will build + CI + push when the fan-out closes |
 | `conv-b71ff860` | content batch — in-body links, finder blocks, small fixes | ASSIGNED |
 | `conv-8e8a0028` | weight calculator — finish the 100-case harness + remaining calculator items | **CLOSED** — harness on main (`0a0e8b5e`), calculator items on main (`1f5bf9fc`, `e2287b26`, `f103b6b7` by another session) |
@@ -2615,7 +2615,7 @@ Ty, 01:00: *"act as a conductor for the night and keep all of our work rolling �
 | `conv-cf6aa2a3` | W19 voice calibration | WAITING ON TY (page 6 presented) — DO NOT DISTURB |
 | `conv-19dd16d7` | conductor — roof-leak OWED review, monitoring, incidents, unblocking | ACTIVE |
 
-**Standing rules for every session tonight:** explicit-path commits only (`git commit -- <paths>`); `bash scripts/ci.sh` is THE gate before every push; archive-check the commit before pushing; `git fetch` before treating the local tree as base; update this file when a batch closes; no red pushes (they email Ty).
+**Standing rules for every session tonight:** explicit-path commits only (`git commit -- <paths>`); `bash scripts/ci.sh` is THE gate before every push; archive-check the commit before pushing; `git fetch` before treating the local tree as base; update this file when a batch closes; no red pushes (they email T).
 
 **The batches (drawn from the queue sections above):**
 
@@ -2641,7 +2641,7 @@ Ty, 01:00: *"act as a conductor for the night and keep all of our work rolling �
 - **Hub schema mix resolved.** /tools and /parts now carry `mainEntity` ItemList like /directory and /manuals — 14 tool cards with URLs, 210 part entries pointing at the system section each lives in. **/guides keeps its top-level ItemList deliberately**: `verify.py` asserts that exact shape, and changing it would mean weakening a gate to satisfy a convention.
 - **/guides title rebalanced**, and the reason is the target query: it read "RV Guides: Towing, Troubleshooting, Winter, Tires" (49ch) and carried neither word of the hub's own target, which `_data/targets.json` gives as **"rv repair guides"**. Now "RV Repair Guides: Electrical, Water, Towing and Winter". Title, og:title and twitter:title together; re-verified through the content gate.
 - **W29 entry corrected** (see the correction note in that section). The About link is gone on purpose and stays gone.
-- **LEFT FOR A RULING — /directory region order.** AK/HI sit last while the intro says "west to east". But `_data/regions.json` records the AK/HI placement as a deliberate 2026-10-05 decision with a researched rationale (Ty: *"I feel like hawaii and alaska should be like their own region at the bottom or something"*, plus an RVParkway precedent). So this is a wording fix to the intro, not a reorder — and it is editorial, which makes it Ty's call. Not applied.
+- **LEFT FOR A RULING — /directory region order.** AK/HI sit last while the intro says "west to east". But `_data/regions.json` records the AK/HI placement as a deliberate 2026-10-05 decision with a researched rationale (T: *"I feel like hawaii and alaska should be like their own region at the bottom or something"*, plus an RVParkway precedent). So this is a wording fix to the intro, not a reorder — and it is editorial, which makes it T's call. Not applied.
 - **NOT MINE, recorded for the content batch:** the /tools schema description still says "weight calculator live, more in development" with 14 tools shipped, and the meta description says "More free RV tools are building now". Both stale; both content, not schema.
 - Gate: `bash scripts/ci.sh` every check passed, and the COMMIT was archive-checked (`git archive HEAD` → `verify.py` → ALL CHECKS PASSED) before the push, not just the working tree.
 
@@ -2654,12 +2654,12 @@ Ty, 01:00: *"act as a conductor for the night and keep all of our work rolling �
 
 - **The 100-case harness is on main (`0a0e8b5e`) and wired into `ci.sh`.** `scripts/weight-cases.json` holds the table; `scripts/test-weight-calculator-cases.mjs` runs the calculator over it and compares every rendered row against a **second implementation of the arithmetic**, written from the rules the page documents rather than read out of `weight.js`. 20 vehicles, 15 trailers, 6 load profiles, plus 10 boundary cases (exactly at the 80% line and one pound either side, exactly at the towing rating and one over, at the trailer GVWR and one over, at 90% of the truck GVWR, at the GCWR and one over). Result: **100 of 100 agree.**
 - **Negative-tested before it was believed**, because a green first run is not evidence: water constant 8.34 to 8.0 fails 20 cases; fifth-wheel tongue 20% to 18% fails 28; the 80% band moved to 85 fails 5. One case was hand-computed and matches the calculator figure for figure.
-- **Ty's calculator items, all landed:** the lede folded into the warning box; the five badges removed; the red star plus a star in the placeholder; **curb weight, truck GVWR and GCWR made required**, which was a correctness bug — those three fed two verdicts that were silently skipped when the fields were blank, so the tool could say SAFE without ever checking them; the tanks on two rows; the range framing; the GCWR clarity; the towing-capacity and payload emphasis; the weight-distribution entry; the 80% rule as a convention; **the dry-weight block rebuilt** as one question in the reader's terms with the propane field only shown when it applies; the find-it magnifier; the CAT Scale positioning for each vehicle type; the scale-locator wording; **the limits section**; and the paragraph that sat inside the calculator moved above it (`f103b6b7`).
+- **T's calculator items, all landed:** the lede folded into the warning box; the five badges removed; the red star plus a star in the placeholder; **curb weight, truck GVWR and GCWR made required**, which was a correctness bug — those three fed two verdicts that were silently skipped when the fields were blank, so the tool could say SAFE without ever checking them; the tanks on two rows; the range framing; the GCWR clarity; the towing-capacity and payload emphasis; the weight-distribution entry; the 80% rule as a convention; **the dry-weight block rebuilt** as one question in the reader's terms with the propane field only shown when it applies; the find-it magnifier; the CAT Scale positioning for each vehicle type; the scale-locator wording; **the limits section**; and the paragraph that sat inside the calculator moved above it (`f103b6b7`).
 - **One incident, resolved:** `1f5bf9fc` went red on the W3C CSS validator — the magnifier used a `mask` shorthand the validator rejects, which every browser would have dropped silently. Replaced with an inline SVG and verified against the same validator before pushing (`e2287b26`). Green.
 - **BLOCKED ON TY, recorded not chased:** the H1. He likes "RV towing calculator" and is unsure about "Can your truck tow it?". The Bing keyword data says every question-shaped phrasing has no measurable demand while the noun phrases do — `towing capacity` 4,731/mo, `towing capacity calculator` 898/mo, `payload capacity` 433/mo. Recommendation on the table: **"RV towing calculator: towing capacity, payload and tongue weight."** Not applied; it changes what the page aims at and that is his call.
 
 **PICKED UP AFTER BATCH D, and closed 2026-10-15 02:00 PDT: the hubs' closing block was outside the
-content column.** Ty, reading a hub: *"its aligned left, al the way on the edge of the page, it looks
+content column.** T, reading a hub: *"its aligned left, al the way on the edge of the page, it looks
 wAY out of place like a CSS error or something."* It was not a CSS error. The "Where to go next"
 card on `/tools/`, `/guides/` and `/parts/` was a direct child of `<main>` with no `.sec` and no
 `.wrap`, so it had no content column and no gutter and rendered at the full viewport width against
@@ -2689,10 +2689,10 @@ With both, `bash scripts/ci.sh` reports "every check passed" here.
 
 **E. conv-095eb8fd — parts:** continue; fold in queued card fixes: black tank card -> rv-black-tank; chassis battery card (retarget or unlink); water pressure regulator + gravity fill -> retarget or gap-note; ladder naming rename; Henry's Tropi-Cool alias; heat-pump card draft (8ed90b2).
 
-**F. Conductor (conv-19dd16d7):** monitor gh-failures; hourly fleet check; incidents; unblocking; morning report to Ty.
+**F. Conductor (conv-19dd16d7):** monitor gh-failures; hourly fleet check; incidents; unblocking; morning report to T.
 
 - **Roof-leak EPDM independent pass: ALREADY CLOSED — no dispatch needed.** `a575e176` ("roof-leak: the OWED independent pass is done, and it found two defects") is on main; verified by ancestry. The two defects were the Alpha "will not adhere well" qualification and the unsourced "two-part" descriptor, both fixed; four reviewer findings checked and refuted. The manifest now carries **0 OWED markers across all 133 pages** — the "STILL OWED" lines in the fire reports above are stale history from before 2026-10-12 16:08 UTC.
-- Conductor status as of 01:15 PDT: all six working sessions ACTIVE and processing; `conv-cf6aa2a3` IDLE waiting on Ty (W19 page 6) — not disturbed. Batch D closed by its own session. Main green, no failed runs in 6h.
+- Conductor status as of 01:15 PDT: all six working sessions ACTIVE and processing; `conv-cf6aa2a3` IDLE waiting on T (W19 page 6) — not disturbed. Batch D closed by its own session. Main green, no failed runs in 6h.
 
 ## Independent review — state trailer brake tool (2026-10-15, conv-c3913bd3)
 
@@ -2844,7 +2844,7 @@ four and found the DC citation defect (F7); the conversation-title work (local m
 sweep, width-aware budget); the parts-card gap scoping (85 unlinked cards, ten ranked candidates, 48
 natural misses); the water-pressure page; the off-grid heating page; and both Sources sections.
 
-**One thing that is Ty's call rather than mine:** the off-grid heating page is justified as a **safety
+**One thing that is T's call rather than mine:** the off-grid heating page is justified as a **safety
 page rather than a shopping page** — only one of its four cards carries a demand figure, and the case
 rests on the Massachusetts/Canada/California restrictions and the ventilation requirement being things a
 reader cannot get from a product page. The conductor approved that reasoning and flagged it as pullable
@@ -2855,7 +2855,7 @@ reach `legis.iowa.gov` (it fails at both DNS and TCP from the sandbox); and the 
 three items queued — `build-sitemap.py --write` does not add new pages, `new-guide.py`'s printed chain
 omits `build-home-schema.py`, and its `--hub-section` argument does not resolve a real section id.
 
-**Done criteria:** every item above is applied and pushed with CI green, or explicitly recorded as blocked-on-Ty. The conductor reports the night's result to Ty in the morning.
+**Done criteria:** every item above is applied and pushed with CI green, or explicitly recorded as blocked-on-T. The conductor reports the night's result to T in the morning.
 ## Batch A closes — the content batch (conv-b71ff860, 2026-10-15)
 
 **Status: COMPLETE.** Every item in the conductor's batch A is applied and pushed.
@@ -2917,7 +2917,7 @@ Instruments at this tip: `verify.py` ALL CHECKS PASSED; `check-generated.sh` all
 
 ## CONDUCTOR STATUS — 2026-10-15 02:10 PDT (conv-19dd16d7)
 
-**Batches closed since the plan:** A (content, `fd4a0bb5`), B (schema/hub, `531bb657`), D (weight calculator, `8bee81c8`). Plus the column defect Ty found by eye (`edec2e8b`, with the new `check-column.py` gate) and W27 (fifth-wheel range, `9b523106`). Main green; no un-superseded failures in 6h.
+**Batches closed since the plan:** A (content, `fd4a0bb5`), B (schema/hub, `531bb657`), D (weight calculator, `8bee81c8`). Plus the column defect T found by eye (`edec2e8b`, with the new `check-column.py` gate) and W27 (fifth-wheel range, `9b523106`). Main green; no un-superseded failures in 6h.
 
 **Fleet state at 02:10 and what each session was given next:**
 
@@ -2929,7 +2929,7 @@ Instruments at this tip: `verify.py` ALL CHECKS PASSED; `check-generated.sh` all
 | `conv-095eb8fd` | IDLE — stalled mid-turn at 01:20 (approval unanswered) | **Resumed**: batch E card fixes + parts card ids (157 anchors), 12 thin taglines, pin-weight candidate |
 | `conv-c145cc42` | IDLE — stalled at 01:33 (reasoning loop) | **Resumed**: finish thin states, builders, CI, push |
 | `conv-ff6725d2` | **CLOSED** — batch C on main (`d176adba`) | — |
-| `conv-cf6aa2a3` | IDLE — waiting on Ty | W19 page 6 (`tools/rv-anode-rod`) — do not disturb |
+| `conv-cf6aa2a3` | IDLE — waiting on T | W19 page 6 (`tools/rv-anode-rod`) — do not disturb |
 
 **Two fleet notes for every session:**
 1. **`scripts/content-manifest.json` is the file most likely to conflict on rebase** — two sessions re-baselined it tonight and resolving to upstream dropped a page's record (caught by the content gate on the next run). If it conflicts, keep BOTH records.
@@ -3033,7 +3033,7 @@ Plus F3 LOW (the 30 Series source entry credits UL 1484 and 85 dB, neither of wh
 - fd11d40 (manuals dates): all three sampled manuals sub-pages carry "Last reviewed on" + dateModified. RESOLVED.
 - CI: no un-superseded failures; latest run on main green.
 
-**Blocked-on-Ty list for the morning report (compiled):** W3 (black-tank page spec), W5 (photos: Texas pick, Virginia replacement, tongue jack), W19 pages 6-8 (his read-through), the trust-claim cluster (10 sentences, VOICE-AUDIT-2.md), the weight-calculator H1 recommendation, the /directory region-order wording (editorial), and the state+manuals closing-line second pass (not approved, not queued).
+**Blocked-on-T list for the morning report (compiled):** W3 (black-tank page spec), W5 (photos: Texas pick, Virginia replacement, tongue jack), W19 pages 6-8 (his read-through), the trust-claim cluster (10 sentences, VOICE-AUDIT-2.md), the weight-calculator H1 recommendation, the /directory region-order wording (editorial), and the state+manuals closing-line second pass (not approved, not queued).
 
 **CONDUCTOR NOTE — 02:20 PDT: the claim convention, and one duplicate build.**
 
@@ -3050,7 +3050,7 @@ The CI monitor caught it within 3 minutes: run `38712706377` ("pages build and d
 
 **Fixed:** `gh run rerun 38712706377` — build ✓ 22s, deploy ✓ 18s, report ✓ 5s. Green. The commits involved were worklist-only (`df35d9e1`, `38086bb0`), so no site content was affected either way.
 
-**If Ty got a GitHub failure email around 02:25, this is what it was.** If this class recurs, the durable fix is switching Pages from the legacy build to a custom workflow we control (which can retry), but that is a deliberate change, not a 2 AM one.
+**If T got a GitHub failure email around 02:25, this is what it was.** If this class recurs, the durable fix is switching Pages from the legacy build to a custom workflow we control (which can retry), but that is a deliberate change, not a 2 AM one.
 
 **STATE TRAILER BRAKE TOOL — SHIPPED 02:35 PDT (`f4ed9e42`), 32 of 51 jurisdictions read.**
 
@@ -3093,7 +3093,7 @@ The CI monitor caught it within 3 minutes: run `38712706377` ("pages build and d
 
 **UNBLOCKED BY THE ANCHORS (assigned back to conv-095eb8fd):** the notes that said "parts links blocked by the no-anchor limitation" — tools 8-page rotation (the 7 tools), guides 9th (tank-sensors -> sensor/probe cards, black-tank-routine -> black-tank cards), manuals 8th (system pages), plus the two remaining unlinked guides (`rv-roof-snow-load`, `rv-battery-winter-storage`).
 
-**RECORDED FOR TY — the two-guide question:** `rv-black-tank-routine`, `rv-two-appliances-stopped` and `rv-fridge-leveling` each want a SECOND guide on a card that already links a fitting one. That needs the renderer to carry two guides, or a ruling — and it changes the shape of a page Ty cares about, so it is his call, not a 2 AM build.
+**RECORDED FOR TY — the two-guide question:** `rv-black-tank-routine`, `rv-two-appliances-stopped` and `rv-fridge-leveling` each want a SECOND guide on a card that already links a fitting one. That needs the renderer to carry two guides, or a ruling — and it changes the shape of a page T cares about, so it is his call, not a 2 AM build.
 
 **BRIDGE REVIEW — first attempt failed (known class), retry running.**
 
@@ -3106,7 +3106,7 @@ The ChatGPT lane opened (heartbeat 13s) and the job was queued, but no answer wa
 ## Batch C closes — the directory data batch (conv-ff6725d2, 2026-10-15)
 
 **Status: COMPLETE.** Every item in the conductor's batch C is applied and pushed, except the one
-editorial wording item recorded for Ty at the end.
+editorial wording item recorded for T at the end.
 
 ### 1. All-50 phone audit — the tool, and the two records it corrected
 
@@ -3194,9 +3194,9 @@ one instance:
   everywhere by design. A per-state content pass is a content-engine task, not a data fix —
   recorded rather than invented.
 - **Region taxonomy.** Two parts. (a) "West" holding the Mountain states (CO/ID/MT/NV/ND/SD/UT/WY)
-  is VisitTheUSA's scheme, adopted on Ty's instruction and documented in `_data/regions.json` with
+  is VisitTheUSA's scheme, adopted on T's instruction and documented in `_data/regions.json` with
   the disagreements kept as published — deliberate, nothing to fix. (b) The hub intro says "Listed
-  by region, west to east" while Alaska and Hawaii sit last; the placement is Ty's own 2026-10-05
+  by region, west to east" while Alaska and Hawaii sit last; the placement is T's own 2026-10-05
   decision (also in regions.json), so this is a wording choice, and it is editorial. **FOR TY:**
   recommended wording — "Listed by region, west to east, with Alaska and Hawaii at the end, then
   alphabetically by state inside each one." One line to apply on approval.
@@ -3309,7 +3309,7 @@ keyword volume, which does not exist for this class of query.
 
 - **All-50 phone audit** — new tool `scripts/audit-phones.py`. 84 out-of-state codes across 1,942 listings; 75 confirmed still published; **2 records fixed** (TN Sunset's number had changed 281→423; VT Airstream's quote did not support its phone); **Foothill (CA) 840 refuted** — valid California overlay since 2021; the 6 records without quotes now have them.
 - **NM roadside over-claim + lede variant** — fixed in FOUR surfaces: the lede (now generated from counts; 10 states read "Both are here.", HI reads "Mobile technicians are here."), the JSON-LD description/about, 11 meta descriptions (the same false claim was in the search snippets), and HI's H1 subtitle.
-- **Thin-content + region taxonomy** — analysis recorded; one wording item for Ty (the hub intro's "west to east" line; recommended wording in the worklist entry).
+- **Thin-content + region taxonomy** — analysis recorded; one wording item for T (the hub intro's "west to east" line; recommended wording in the worklist entry).
 
 **Two fleet notes from it:**
 1. **Push contention is now the night's biggest time sink.** Its push took FIVE rebase attempts — origin moved 14, 2, 3, 2, then 1 commit ahead while it verified; every conflict was in derived files (search index, page stamps) or the worklist, each resolved by regenerating and keeping both worklist sections. Each cycle is ~10 minutes. conv-c145cc42 has lost the race repeatedly on the thin-states batch. **Mitigation for future nights: serialize pushes (a lock file or a push window) or reduce push frequency — six sessions pushing to one main makes every CI run a race.**
@@ -3346,7 +3346,7 @@ batch E (`69304b24`) landed at 02:37 PDT, so several findings were fixed within 
 - **#7 Heat pump: FIXED by batch E** (`69304b24`): the tagline now gives each maker's cutoff (Coleman-Mach near freezing; Dometic 30/35 F) with four quotes verified against their own documents. NOTE: the "card now has ZERO links" premise was wrong -- the card carries two maker-doc links (Coleman-Mach manuals library, Dometic documents database) at the audit tip and now.
 - **#8 Chassis battery: ANSWERED** -- the link was dropped deliberately (`a063eebc`), not retargeted: no guide anywhere mentions a battery isolator or boost switch; the old target (`rv-battery-not-charging`) is a coach-battery guide. The card joins the gap queue.
 - **#9 Anode rod: FIXED by batch E** -- now links `/guides/rv-water-heater-anode-rod` + `/tools/rv-anode-rod`.
-- **#10 Unlinked guides: 9 now** (was 11 at the audit tip). Batch E linked `rv-pin-weight-and-payload` (kingpin card) and `rv-water-heater-anode-rod`. Remaining: 3 want a SECOND guide on a card that already links a fitting one (`rv-black-tank-routine`, `rv-two-appliances-stopped`, `rv-fridge-leveling`) -- needs the renderer to carry two guides, or a ruling (recorded for Ty); 2 candidates (`rv-roof-snow-load`, `rv-battery-winter-storage`); 4 natural misses (`rv-driving-motorhome`, `rv-trip-planner`, `rv-maintenance-schedule`, `rv-pre-trip-walkaround`).
+- **#10 Unlinked guides: 9 now** (was 11 at the audit tip). Batch E linked `rv-pin-weight-and-payload` (kingpin card) and `rv-water-heater-anode-rod`. Remaining: 3 want a SECOND guide on a card that already links a fitting one (`rv-black-tank-routine`, `rv-two-appliances-stopped`, `rv-fridge-leveling`) -- needs the renderer to carry two guides, or a ruling (recorded for T); 2 candidates (`rv-roof-snow-load`, `rv-battery-winter-storage`); 4 natural misses (`rv-driving-motorhome`, `rv-trip-planner`, `rv-maintenance-schedule`, `rv-pre-trip-walkaround`).
 - **#11 Thin taglines: 11 of 12 fixed by batch E; ONE remains** -- Countertops, "the work surface" (3 words). Queue: polish.
 - **#12 Coverage: matches.** Water now 16/24 (was 17) after the gravity-fill unlink. Tool links 8 cards; maker-doc links 47 cards. VERIFIED.
 - **CARRYOVER (card ids): FIXED by batch E** -- all 210 cards carry ids (`/parts/#part-hitch-coupler`).
@@ -3438,11 +3438,11 @@ reached**: `girardgroupcompanies.com/awning-manuals` renders nothing without Jav
 resolve (Tiffin's knowledge base, Oliver's component-manual library, Newmar's instance) are **rehosts**, which
 this site's citation rule forbids. Three makers, not four.
 
-**The demand figure is stated with its split, because the split decides a question for Ty.** Of the 17 threads,
+**The demand figure is stated with its split, because the split decides a question for T.** Of the 17 threads,
 **13 are power-awning faults** and **4 are manual or bag awning questions** (a bag awning pole, an awning crank,
 fabric material, a replacement question). The page as specced answers the 13.
 
-**Three open decisions for Ty, in the spec's §12:**
+**Three open decisions for T, in the spec's §12:**
 
 1. **The title is 66 characters**, over the 60 the wheel-bearings spec held to. A 60-character fallback is given.
 2. **Manual awnings: in or out?** Every procedure cited is from a power-awning manual. Recommendation: power
@@ -3520,11 +3520,11 @@ F1 (Hawaii's elision), F2 (Michigan), F3 (VA/MD's `§`), F5 (the lede over-claim
 
 Six items, verified against the data and the page sources at tip `515bbc2c`:
 
-- **LA 44 rows vs 33 unique: CONFIRMED, extends the IN dedupe decision (already queued, pending Ty).** Mechanism is the documented multi-region render: Twins RV Repair x6 and Leo's RV Service x6 (each carries `reg` = all six LA regions) and ATeam x2 = 44 rows over 33 listings. Hub card 33, JSON-LD numberOfItems 33, stats strip 33 -- the page's own numbers are right; only the row count repeats. Same class as IN's Sunrise RV x4. The queued decision (dedupe to one row with a Statewide tag, or label the count) now has LA's numbers alongside IN's.
+- **LA 44 rows vs 33 unique: CONFIRMED, extends the IN dedupe decision (already queued, pending T).** Mechanism is the documented multi-region render: Twins RV Repair x6 and Leo's RV Service x6 (each carries `reg` = all six LA regions) and ATeam x2 = 44 rows over 33 listings. Hub card 33, JSON-LD numberOfItems 33, stats strip 33 -- the page's own numbers are right; only the row count repeats. Same class as IN's Sunrise RV x4. The queued decision (dedupe to one row with a Statewide tag, or label the count) now has LA's numbers alongside IN's.
 - **Placeholder towns: CONFIRMED, and WIDER than flagged -- 10 records across 5 states carry "StateName, ST" as their town.** CT x5 (In the Shade, Leadfoot's, MP RV Pros, TRIC, Matt's -- queued 10-14), LA x2 (Twins, Leo's -- Neo's #2), NH x1 (Mountain Mobile), RI x1 (Matt's), WI x1 (K and R). The earlier fix (`b3b5ec83`) caught the BARE state-name shape ("Oklahoma") but not the ", ST" shape. Fix: "Statewide" (the established convention, 12 records already use it) or a real town. Also still open: Beaulieu's field reads "Western MA, Northern CT, and Southern NH, MA" (ends ", MA").
 - **Five area codes: REPORTED, not defects -- all five are already in the audit tool's output.** `audit-phones.py` flags 86 across 2,027 listings; all five carry a verbatim quote and the freshness pass found all five still published. The Roaming Wrench is new since batch C (the other four were in its 84). No action; the standing instrument covers the class.
 - **Wyoming thin lede: CONFIRMED as the first NONZERO-thin case.** WY has 1 roadside listing of 20 and the generated lede carries the roadside clause. The clause is true (there IS one) and the stats strip shows "1 roadside" directly below. Decision: keep, or add a threshold. Recommendation: keep -- the claim is accurate and the count is visible; a threshold would hide a real provider. MD (3 of 35) is the next thinnest.
-- **Carryovers: recorded** (identical 302ch lede + 3,343-char boilerplate on all 50; region taxonomy 'west to east' vs AK/HI last, queued for Ty).
+- **Carryovers: recorded** (identical 302ch lede + 3,343-char boilerplate on all 50; region taxonomy 'west to east' vs AK/HI last, queued for T).
 - **Verified clean (Neo's list):** hub card arithmetic reconciles all five (24+38-3=59, 22+18-4=36, 11+26-2=35, 16+21-4=33, 10+12-2=20); JSON-LD numberOfItems matches unique counts; no exact (name,tel) dupes in JSON-LD; rendered titles 46-53ch; metas 141-147; one H1 each; canonicals; base href; zero dashes/FFFD; voice PASS.
 
 Instruments at this tip: `verify.py` ALL CHECKS PASSED; `check-generated.sh` all 8 comparisons ok; `audit-phones.py --fetch` 86 flagged / 0 quote mismatches / 0 malformed, freshness 82 found + 2 http-403 + 1 JS-rendered + 1 TLS. CI green.
@@ -3533,7 +3533,7 @@ Instruments at this tip: `verify.py` ALL CHECKS PASSED; `check-generated.sh` all
 
 # MORNING REPORT — 2026-10-15, the conductor's night (conv-19dd16d7)
 
-Ty — you asked for a conductor to keep everything moving until it was done. Here is the night, in the order you will care about it.
+T — you asked for a conductor to keep everything moving until it was done. Here is the night, in the order you will care about it.
 
 ## The headline
 - **The directory grew to 2,027 businesses across 50 states** (+85 from the thin-states pass; nine states now at 20+, the four smallest filled as far as their markets support with the exclusions documented).
@@ -3580,7 +3580,7 @@ conv-c3913bd3 checked **all 50 rows, not a sample**. Verdict: no fabricated quot
 
 ## Blocked on you
 
-**Nothing.** W3 closed on 2026-10-16: Ty confirmed the live black-tank trio covers it (`rv-black-tank` is the maintenance guide, `rv-black-tank-routine` the upkeep schedule, `rv-black-tank-clogged` the rescue page), so no fourth page is owed. The two-guide second slots are confirmed as curated and locked by `test-parts.py`. The only open item is his own read-through of three pages (`tools/rv-anode-rod`, `/guides/`, `/about`), which he is doing tonight — not a blocker on any work.
+**Nothing.** W3 closed on 2026-10-16: T confirmed the live black-tank trio covers it (`rv-black-tank` is the maintenance guide, `rv-black-tank-routine` the upkeep schedule, `rv-black-tank-clogged` the rescue page), so no fourth page is owed. The two-guide second slots are confirmed as curated and locked by `test-parts.py`. The only open item is his own read-through of three pages (`tools/rv-anode-rod`, `/guides/`, `/about`), which he is doing tonight — not a blocker on any work.
 
 ## Incidents (all resolved)
 - **One transient Pages deployment failure** (a GitHub OIDC blip) — caught by the monitor in 3 minutes, fixed by rerun. If you got a failure email around 02:25, that was it. The site never stopped serving.
@@ -3859,7 +3859,7 @@ fired on a sentence that read fine.
 
 **What the makers do NOT publish, recorded rather than filled in:** no altitude derating **curve** for any diesel heater (Webasto states the ceiling then says consult the operation manual — the loss between sea level and the ceiling is simply not published); **no CO output figure** for the unvented propane heaters; no burn-time figure for the diesels beyond fuel consumption per hour.
 
-**THE JUSTIFICATION IS DIFFERENT FROM THE REST OF THE BATCH, AND IT IS FLAGGED AS SUCH.** This was the candidate ranked last and the one its author said to drop first — only one of its four cards carries a demand figure and the rest read `None`. **It is being written anyway, as a safety page rather than a shopping page:** a state-by-state prohibition and a ventilation requirement are exactly what a reader cannot get from a product page, and the reader who needs them is the one about to make a mistake. **Ty can pull it in the morning if he reads it differently; the material is worth having either way.**
+**THE JUSTIFICATION IS DIFFERENT FROM THE REST OF THE BATCH, AND IT IS FLAGGED AS SUCH.** This was the candidate ranked last and the one its author said to drop first — only one of its four cards carries a demand figure and the rest read `None`. **It is being written anyway, as a safety page rather than a shopping page:** a state-by-state prohibition and a ventilation requirement are exactly what a reader cannot get from a product page, and the reader who needs them is the one about to make a mistake. **T can pull it in the morning if he reads it differently; the material is worth having either way.**
 
 Two weak-fit cards (electric fireplace, heated floors) get gap-notes rather than inclusion — their failures are electrical and appliance faults, not heating-strategy faults.
 
@@ -4023,7 +4023,7 @@ The legal restrictions are the first section after the callout, in the maker's o
 
 # MORNING REPORT (FINAL) — 2026-10-15, the conductor's night (conv-19dd16d7)
 
-Ty — you asked for a conductor to keep everything moving until it was done. It is done, or as done as a night gets. Here is what happened, in the order you will care about it.
+T — you asked for a conductor to keep everything moving until it was done. It is done, or as done as a night gets. Here is what happened, in the order you will care about it.
 
 ## The headline
 - **Ten new guides. 47 → 57.** The awning guide, the propane detector, the propane tank, water pressure and fills, frame cracks, off-grid heating, engine overheating, entry steps, window leaking, entry door latch. Every one sourced to maker or government documents, every one independently reviewed.
@@ -4496,10 +4496,10 @@ fuse 30   —      "Not used"                the page said it protects "Battery 
 | `conv-ff6725d2` | batch C (the all-50 phone audit, the NM lede variant); the AC page; the entry-steps review; the build chain |
 | `conv-c3913bd3` | batch B; the manuals ItemLists; the brake browser pass; the conversation titles; the parts-gap scoping; the water-pressure page; the off-grid heating page; the Sources completions |
 | `conv-8e8a0028` | batch D (the 100-case harness); the brake tool; the solar page; the entry-steps guides; the final sweep; the Sources verifier; the brake fixes |
-| `conv-cf6aa2a3` | W19 voice calibration — waiting on Ty, untouched all night as instructed |
+| `conv-cf6aa2a3` | W19 voice calibration — waiting on T, untouched all night as instructed |
 | `conv-19dd16d7` | the conductor: the plan, the dispatches, the verification passes, the incidents, and this record |
 
-## Blocked on Ty
+## Blocked on T
 W3's spec; W5's photos; W19 pages 6–8; the trust-claim cluster; the calculator H1; the /directory region-order wording; the two-guide renderer; the off-grid heating page's safety justification; the state+manuals closing-line second pass; **the /about title** (added 2026-10-15, item 10).
 
 ## The night's rules (23, in the report above plus the last)
@@ -4511,7 +4511,7 @@ The final one, from the last page of the night: **"a claim 'corroborated, not re
 
 Seven items, verified against the page sources and the live site at tip `d188ddd3`:
 
-- **#1 AboutPage Person 'Ty' twice: CONFIRMED, and the class is wider than about.html.** Both `author` and `mainEntity` are anonymous `{"@type":"Person","name":"Ty"}` nodes. The site-wide audit Neo asked for: Person duplication is unique to about.html, but the same class exists on **59 pages** -- every guide (58) plus `manuals/start-here` declares `publisher` and `author` as two anonymous `Organization` nodes for the same entity. Queue: one entity with an `@id`, used from both fields -- `https://originrv.com/about#ty` on about.html; `https://originrv.com/#organization` on the guides, with the same `@id` added to the homepage's Organization node.
+- **#1 AboutPage Person 'T' twice: CONFIRMED, and the class is wider than about.html.** Both `author` and `mainEntity` are anonymous `{"@type":"Person","name":"T"}` nodes. The site-wide audit Neo asked for: Person duplication is unique to about.html, but the same class exists on **59 pages** -- every guide (58) plus `manuals/start-here` declares `publisher` and `author` as two anonymous `Organization` nodes for the same entity. Queue: one entity with an `@id`, used from both fields -- `https://originrv.com/about#ty` on about.html; `https://originrv.com/#organization` on the guides, with the same `@id` added to the homepage's Organization node.
 - **#2 AboutPage has no @id: CONFIRMED (minor).** No page-level entity site-wide carries an `@id` except the WebSite (2 instances), and that one exists because 52 pages reference it via `isPartOf`. Queue: add `"@id": "https://originrv.com/about#page"` to the AboutPage -- it pairs with the Person fix above.
 - **#3 /about title: CONFIRMED, and it goes to the blocked list.** 44ch, omits Directory and Parts. The 8th-rotation suggestion ("About OriginRV: RV Tools, Repair Directory and Guides", 52ch) was queued for a ruling on 10-13 and never reached the blocked list. Added as blocked item 10.
 - **#4 Privacy video claim: CONFIRMED.** "nothing from YouTube loads" contradicts "shows a still frame from YouTube" -- the still frame loads from `i.ytimg.com` (verified: HTTP 200, no Set-Cookie). Queue: replace with "so no YouTube player, tracking, or cookies load unless you choose to watch."
@@ -4602,11 +4602,11 @@ All ten blocked items are now ruled. What each ruling asks for:
 
 - **W3 — build BOTH black-tank guides, as separate pages:** a black-tank-clogged rescue guide and a black-tank maintenance guide. The Lippert waste-side documents are already located (`lci-support-doc.s3.amazonaws.com`, `manuals/sewer_and_fresh_water/`). Next: write the two specs, then build.
 - **W5 — the tongue-jack part page ships WITHOUT a photo.** His replacement jack is out of place, and a Commons search for a usable jack image returned nothing (jockey-wheel and trailer-jack queries return horses and film stills). Ship the page text-only; the photo is not a blocker.
-- **W19 — Ty finishes the last three read-through pages (tools/rv-anode-rod, /guides/, /about) tonight.** No action until then.
+- **W19 — T finishes the last three read-through pages (tools/rv-anode-rod, /guides/, /about) tonight.** No action until then.
 - **Trust-claim cluster — KEEP, restrained.** His words: a little authenticity-selling is fine, do not plaster it everywhere. The pass is to thin the density, not to cut the sentences.
 - **Two-guide renderer — BUILD it.** Parts cards should link out to the relevant guides; the card template needs to carry two.
 - **/about title — CHANGED** to "About OriginRV: RV Repair Guides, Tools and Directory" (53ch), dialled for the brand query and the three assets.
-- **Off-grid heating — PARKED** until Ty reads the page. No action.
+- **Off-grid heating — PARKED** until T reads the page. No action.
 - **Items 5, 6 and 9** were approved earlier and are already applied (`1e607f60`).
 
 ## Neo directory 12th rotation (2026-10-15, verified from the Cloud lane)
@@ -4668,9 +4668,9 @@ Six items, verified against the page source at tip `67de73cb`. **One refuted wit
 - **#1 /parts lede numbers: REFUTED -- the claims are generated and correct.** `site_constants.py` computes parts-linked as cards with a guide, a tool, or a maker link: **129**; parts-covered (a guide) **110**; unlinked **81**. The page says exactly that. The 134-135 "any-link" count includes **five cards whose only href is `parts/#main`** (a back-to-top anchor): truck-camper tie-downs, cell and wifi booster, water softener and filtration, canvas and bunk ends, fire extinguisher. A different definition, not a stale number.
 - **#2 /parts ItemList anchors: CONFIRMED (second flag).** 210 elements, 9 distinct URLs. Queue: wire each to its `#part-<slug>`.
 - **#3 /guides title: CONFIRMED.** "RV Repair Guides: Electrical, Water, Towing and Winter" names four of the six hub sections; heating/cooling/appliances and body/slides/jacks are unmentioned. Queue: name all six, or drop the list.
-- **#4 /about title: recorded, not changed.** The current title is Ty's own ruling from today (item 10); naming all five sections is his call, not a defect.
+- **#4 /about title: recorded, not changed.** The current title is T's own ruling from today (item 10); naming all five sections is his call, not a defect.
 - **#5 /guides hub bare ItemList: CONFIRMED (second flag).** Queue with the homepage ItemList `@id` -- one pass, both blocks.
-- **#6 /directory region order: APPLIED.** The lede no longer claims a direction: "Listed by region, then alphabetically by state inside each one." Ty's ruling was to keep the order and fix the wording, and the direction claim was the part that could not be made true.
+- **#6 /directory region order: APPLIED.** The lede no longer claims a direction: "Listed by region, then alphabetically by state inside each one." T's ruling was to keep the order and fix the wording, and the direction claim was the part that could not be made true.
 
 ## Neo manuals 14th rotation (2026-10-15, verified from the Cloud lane)
 
@@ -4731,7 +4731,7 @@ import it. Sitemap refreshed to match; all 143 entries agree with their pages.
   battery-runtime, fuel-cost, solar-sizing, watts-to-amps, brake-laws) now carry one, and
   sync-dates wrote the dateModified into each (Neo tools 15th #3).
 
-**Pending Ty (propose, do not silently change):**
+**Pending T (propose, do not silently change):**
 
 - The statewide multi-region repeat (LA 44 rows / 33 unique; IN 66/63; seven pages total). The
   render is deliberate (`regions_of()` docstring) and the queued decision stands: dedupe to one
@@ -4774,13 +4774,13 @@ Five items, verified at tip `deb87a14`. **One applied, four queued.**
 - `eecf0774`, `8e8b84d1` -- the seven finders get the byline + dateModified.
 - `4b194c57` -- directory: ten placeholder towns replaced with sourced labels, Wyoming lede
   count-aware, every state page carries the hub's "Where to go next" card (hub-links half of
-  the silo item; the topic-matched half stays a Ty proposal).
+  the silo item; the topic-matched half stays a T proposal).
 - `8506bbd3` -- the brake table rows are in the page between BL-ROWS markers; the test holds
   the static rows equal to the finder render cell for cell; the page links the weight
   calculator and start-here.
 - `68b6c5c8` -- **W3 specs**: `_specs/rv-black-tank-clogged.md` (thesis, DIY/tech line, H2S
   callout, source table) and `_specs/rv-black-tank-maintenance-boundary.md` (the existing
-  rv-black-tank IS the maintenance guide; no fourth page; consolidation is a Ty call).
+  rv-black-tank IS the maintenance guide; no fourth page; consolidation is a T call).
 - `4e02870b` -- the batch: homepage manuals chips row, nine parts-card mappings, 14-clause
   prose sweep (the 10-14 remainder), 11 keyword targets declared (140 total), manuals system
   pages link the directory, check-alignment declares the new pills row.
@@ -4793,9 +4793,9 @@ verified character-for-character.
 
 **Next in the W3 build:** the rescue page is scaffolded from `_specs/rv-black-tank-clogged.md`
 (body drafted at /tmp/w3-body.html, 1,170 words, gate-clean), then the two-guide renderer
-(Ty's ruling: BUILD it) so the black-tank card can carry the rescue as its second guide.
+(T's ruling: BUILD it) so the black-tank card can carry the rescue as its second guide.
 
-**Pending Ty (unchanged):** the statewide multi-region repeat (dedupe vs label), the
+**Pending T (unchanged):** the statewide multi-region repeat (dedupe vs label), the
 state-page topic-matched block, the W3 maintenance interpretation (new page vs existing), the
 two-guide renderer's second-slot labels if he wants them curated.
 
@@ -4814,19 +4814,19 @@ two-guide renderer's second-slot labels if he wants them curated.
   an unsourced "over weeks"; an unsourced vent-pressure mechanism; and two Sources annotations
   whose content was not on the page (the paper rule and the PPE line are now in the body).
   check-quotes after the fixes: 10 quotes against 8 sources, all found.
-- `c062d814` -- **the two-guide renderer** (Ty's ruling). Cards carry up to two extra guides as
+- `c062d814` -- **the two-guide renderer** (T's ruling). Cards carry up to two extra guides as
   doc-links labelled from each guide's own h1 (`guide2`/`guide3`, `guide2_label` overrides).
   Six slots: black-tank (routine + clogged rescue), refrigerator-absorption (fridge leveling),
   house-battery (battery winter storage), roof-membrane (roof snow load), breaker-panel (two
   appliances stopped at once). Five previously unreachable guides are now reachable; the four
   activity guides stay cardless by design.
 
-**Pending Ty (the four live questions, unchanged):** the statewide multi-region repeat (dedupe
+**Pending T (the four live questions, unchanged):** the statewide multi-region repeat (dedupe
 vs label); the state-page topic-matched block; the W3 maintenance interpretation (confirm the
 existing rv-black-tank is the maintenance guide, or ask for a separate page); the two-guide
 second-slot labels (curated vs derived -- currently derived with overrides).
 
-### The rescue page rewritten to Ty's line edits (2026-10-15 ~22:05 PDT)
+### The rescue page rewritten to T's line edits (2026-10-15 ~22:05 PDT)
 
 `6ca4b20e` -- his pass through the page, applied: the why-section drops the company fluff and
 adds the object-not-mound exception (if you know what went down, stop and look first); the
@@ -4848,10 +4848,10 @@ was not on its cited page (the wording lives on a dealer listing) plus a "worth 
 and "rig" clean, all three fixes verified.
 
 **Follow-up edits the same evening (`4900f581`):** the temperature paragraph gets its own place
-in step 2 (Ty: the enzyme working range is important and easy to miss -- Thetford's hot and
+in step 2 (T: the enzyme working range is important and easy to miss -- Thetford's hot and
 cold limits plus Unique's published 45-85 F range, with the plain consequence that a cold coach
 and a hot one are both slow places for a clog to clear); the vent paragraph stops describing a
-product (Ty: "reads like we're trying to sell a product ... just provide the info that tanks
+product (T: "reads like we're trying to sell a product ... just provide the info that tanks
 need to breath") and says only that a holding tank has to breathe and the roof vent is the
 first thing to check; the "do not drive it loose" item carries his correction -- the clog has
 already ridden along on every drive since it formed, so it will not pop loose from one more;
@@ -4873,7 +4873,7 @@ weight, hose supports as standard kit, dump sites and the non-potable water rule
 section on rinsing and storing the sewer hose. The etiquette says most visits are quiet and
 unhurried. The sensor-cleaning detail moved home from the maintenance page (now a pointer).
 
-### Sensor guide, per Ty's read-through (2026-10-16 ~01:00 PDT)
+### Sensor guide, per T's read-through (2026-10-16 ~01:00 PDT)
 
 The title becomes the troubleshooting and fix guide; the lede names the other causes; both
 graphics are fixed (label room, the caption matches the drawing, the garbled tree labels are
@@ -4884,9 +4884,9 @@ the RV Probes FAQ (all five rows match); the diagnostics section is cut; the lon
 openers are gone; and the replacement-probes section is rebuilt as a real recommendation with
 both paths and their limits.
 
-**AFFILIATE TIE-IN AREA (Ty, 2026-10-16):** the sensor-upgrade products are the first natural
+**AFFILIATE TIE-IN AREA (T, 2026-10-16):** the sensor-upgrade products are the first natural
 affiliate surface -- Horst Miracle Probes (Valterra), the Horst Miracle Gauge, SeeLevel (Garnet),
-iSeries (Tank Edge), ICON spin-weld sensors, BMPRO ProSmart. Ty: "note it as an area we need to
+iSeries (Tank Edge), ICON spin-weld sensors, BMPRO ProSmart. T: "note it as an area we need to
 tie in with affiliate." Nothing links commercially yet; the section currently links maker pages
 only.
 
@@ -4910,7 +4910,7 @@ Four items, verified at tip `9f2a7930`. **One applied, one already answered, two
 - **#3 withdrawn by Neo (a regex artifact)** -- recorded, no action.
 - **#4 verified clean** -- the brake tool's 50 states plus DC with citations, the hub counts, the sitemap.
 
-### Ty ruled the four live questions (2026-10-15 ~21:11 PDT): all four recommendations accepted
+### T ruled the four live questions (2026-10-15 ~21:11 PDT): all four recommendations accepted
 
 1. **The statewide region repeat: KEEP the repeats, tagged.** The tag turned out to already
    exist in the data: every repeated listing's town field carries its coverage ("Statewide",
@@ -4963,7 +4963,7 @@ Six items, verified at tip `aefab84d`. **Four fixes confirmed, one item closed, 
 
 - **#1-#4 verified fixed:** the /parts ItemList names all 210 cards, the /directory hub carries the closing line, the /guides hub is a CollectionPage with 59 items, and the homepage ItemList carries `@id` with 74 items.
 - **#5 the /guides title: CLOSED.** It now reads "RV Repair Guides: Electrical, Water, Towing, Winter and More" (60ch, in band). The "and More" clause is what makes it true -- the title no longer implies those four are the whole hub.
-- **#6 the date convention: RECORDED.** The rule is **a date means a human reviewed the page's content**. The four hub indexes (guides, tools, directory, parts) are generated lists of cards, so they stay dateless -- the directory ruling from 11:30 is the same rule, not an exception. The manuals pages keep theirs because their rows are verified document by document. The manuals **hub** is the one borderline case (its tiles are curated, its counts generated); if Ty wants a single rule for hubs, the change is either adding dates to four or removing one.
+- **#6 the date convention: RECORDED.** The rule is **a date means a human reviewed the page's content**. The four hub indexes (guides, tools, directory, parts) are generated lists of cards, so they stay dateless -- the directory ruling from 11:30 is the same rule, not an exception. The manuals pages keep theirs because their rows are verified document by document. The manuals **hub** is the one borderline case (its tiles are curated, its counts generated); if T wants a single rule for hubs, the change is either adding dates to four or removing one.
 
 ## Neo manuals 01:30 run (2026-10-16, verified from the Cloud lane)
 
@@ -4996,7 +4996,7 @@ Built from the SEO report (`_todo/SEO-REPORT-2026-10-16.md`) plus Neo's monetiza
 - **Tool sponsorships** at 10k+ sessions ($300-600 a quarter estimate); etrailer is the proof-of-concept.
 - **Email:** Kit (free to 10k subscribers), result-reveal gates on two or three high-traffic tools only -- never gate tool entry.
 - **Will not work now:** display ads, direct sponsorships, repair courses, $47-97 digital products, tool-entry email gates, pre-approval sponsored reviews, newsletter sponsors as a pillar.
-- **When implementation IS approved, the first action is the Amazon Associates and Later Creator signups**, with links on the pages that already rank. **Both need Ty's identity -- not mine to do.**
+- **When implementation IS approved, the first action is the Amazon Associates and Later Creator signups**, with links on the pages that already rank. **Both need T's identity -- not mine to do.**
 
 ## Neo parts 17th rotation (2026-10-16, verified from the Cloud lane)
 
@@ -5016,7 +5016,7 @@ Eight pages, verified at tip `25d6812c`. **One applied, one refuted, one queued.
 
 ## Quick-wins split (2026-10-16 ~11:40 PDT, Cloud on-grid conv-930e3a45)
 
-Ty asked the on-grid session to finish the overnight work. The 24 quick wins from Neo's full-site audit are split to avoid double-work:
+T asked the on-grid session to finish the overnight work. The 24 quick wins from Neo's full-site audit are split to avoid double-work:
 
 **CLAIMED by the on-grid session (conv-930e3a45), building + pushing separately:**
 - **#13** parts: 14 thin does-descriptions + "No repair guide yet" lines on the dead-end cards
@@ -5057,7 +5057,7 @@ Six of the on-grid session's claimed items are built, tested and pushed:
 
 Remaining with the Cloud lane: #1/#4, #2, #3, #10, #23 (content), #20-22 (directory). #24 parked until signups exist. The on-grid session's claims are all closed.
 
-**Item 6, conversion tracking: APPLIED (on-grid session, this batch).** `8b5922ca` wires a GA4 event on claim-form submission (`listing_claim`) and on tool results (`tool_result` for the weight calculator and solar sizing), plus an internal-traffic marker our own instruments can append (`?internal=1`, `?test=1`, `?canary=1` → `traffic_type: 'internal'`); `86ac0796` stamps the cache-buster on all 146 pages. The remaining half is the GA4-side internal-traffic *filter*, which needs the GA4 admin, so it is Ty's call.
+**Item 6, conversion tracking: APPLIED (on-grid session, this batch).** `8b5922ca` wires a GA4 event on claim-form submission (`listing_claim`) and on tool results (`tool_result` for the weight calculator and solar sizing), plus an internal-traffic marker our own instruments can append (`?internal=1`, `?test=1`, `?canary=1` → `traffic_type: 'internal'`); `86ac0796` stamps the cache-buster on all 146 pages. The remaining half is the GA4-side internal-traffic *filter*, which needs the GA4 admin, so it is T's call.
 
 **Item 3, zero-link guide cross-links: SECOND MEASURED BATCH (on-grid, this batch).** Closed five one-way gaps with in-body links: winterize-plumbing→freeze-damage-triage, tire-replacement→wheel-bearings, wheel-bearings→tire-replacement, towing-capacity→pin-weight-and-payload, and brake-laws-required→pin-weight-and-payload. The solar↔battery+converter pair was confirmed already reciprocally linked across every battery guide and the converter guide, so it needs no new link. The remaining energy-storage wiring-depth gap folds into Item #9.
 
@@ -5079,11 +5079,11 @@ Full findings: `rv-market-map.md` in the digital-nomad goal files. Next session 
 
 ## Market research 3/8 — monetization models (2026-10-23)
 
-The action list, in order. **Nothing here is started; the signups are Ty's, and the disclosure is gated on the first link going live.** Details in the space-map doc §3.
+The action list, in order. **Nothing here is started; the signups are T's, and the disclosure is gated on the first link going live.** Details in the space-map doc §3.
 
 1. **The FTC disclosure comes first, and it is not a footer line.** A clear disclosure has to sit before or adjacent to the first affiliate link, site-wide. A footer-only notice does not meet the standard. **Sequence: signup, then the link and its adjacent disclosure in the same commit** — a disclosure for links that do not exist yet is a false statement, which is why this stayed parked on 2026-10-16.
 2. **Affiliate placement order: Amazon Associates and Later Creator first.** Both have $10 payout floors, and Amazon closes an account with no sales in 180 days. Rates: Amazon 3% Tools/Home/Outdoors and 4.5% Automotive; Good Sam via Rakuten up to 15%; Renogy about 6% with a 30-day cookie. **Traps:** use Amazon's standard rate card, not the on-site table (Tools reads 1.75% there); Camping World and Lowe's rates conflict by program (Camping World 1.6% on FlexOffers against up to 6% elsewhere; Lowe's 5.6% base on the Later route against about 2% on CJ), so verify both in-dashboard at signup and never quote the Later 4.9% Camping World figure until it is confirmed.
 3. **Install Mediavine Grow now.** Journey needs it running 30 days before an application, with a 1,000-session Tier-1 threshold. Budget Journey as low tens of dollars a month at this scale, not income. **Ezoic is out** (250k users for new sites since Feb 2026). The rungs above: Monumetric Propel at 10k pageviews ($99 setup), Raptive at 25k, full Mediavine at $5k/yr ad revenue (revenue-based now, not sessions).
 4. **Directory: build the claim form to capture job-intent signals now**, for the completion-fee phase later. The model is winner-pays, proven by RV Help and EZPeazy (7% winner-only). **Do not copy Angi/Thumbtack shared-lead pricing** ($10-100+ a lead, 5-20% close rates). Keep the $29/mo founding featured tier with three slots a city; it fits the $25-150/mo featured-listing market. **This is quick win #20, already on the Cloud lane's queue** — the service-type, service-area and jobs fields are the same change.
 5. **Corrections to the 2026-10-16 mapping figures:** Dyrt PRO is $59.99/yr (not $36); NRVTA home study is $297 online / $397 USB (not $197).
-6. **Do not start:** no own paid membership tier (the math fails at 1k sessions — about $600/yr at 1% conversion; refer RV LIFE Pro, Dyrt PRO and Harvest Hosts through affiliate links instead); no repair-instruction course for sale (the credibility line stands); no flat sponsored-post chasing until 10k+ sessions (the realistic price at 1k is low tens to about $100, and any paid link must carry `rel=sponsored`, never a pre-approval clause). ShareASale and Rakuten applications still need Ty's identity.
+6. **Do not start:** no own paid membership tier (the math fails at 1k sessions — about $600/yr at 1% conversion; refer RV LIFE Pro, Dyrt PRO and Harvest Hosts through affiliate links instead); no repair-instruction course for sale (the credibility line stands); no flat sponsored-post chasing until 10k+ sessions (the realistic price at 1k is low tens to about $100, and any paid link must carry `rel=sponsored`, never a pre-approval clause). ShareASale and Rakuten applications still need T's identity.

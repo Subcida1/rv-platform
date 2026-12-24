@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* DO THE TOOLS ACTUALLY COMPUTE, IN A BROWSER, WITH SOMEBODY TYPING INTO THEM?
 
-   WHY THIS EXISTS. Ty, 2026-10-08: "tool testing / creation / discovery". There were already ten
+   WHY THIS EXISTS. T, 2026-10-08: "tool testing / creation / discovery". There were already ten
    unit tests, and they all passed. They load each tool's module into a sandbox and call its
    functions, so they prove THE MATHS. The smoke test loads every page and proves THE SCRIPTS
    PARSE. NEITHER PROVES THE WIRE BETWEEN AN INPUT AND ITS OUTPUT, and that wire is what breaks:

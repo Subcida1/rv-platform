@@ -129,7 +129,7 @@ Two structural notes, not renames:
 status column is a machine input to `verify-content.py` rather than prose. That was learned the hard way on the
 lights page, where the words *OURS* and *UNNAMED* fell through to `SOURCED` and the gate refused the verdict.
 
-The floor is Ty's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
+The floor is T's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
 maker's own document before drafting; a definition, an illustration or arithmetic may stand. Because this page
 carries a **damage-critical instruction**, every claim about connection order, reversed polarity, controller
 rating, battery chemistry and equalisation is in the list whether or not it carries a number.
@@ -279,7 +279,7 @@ of the class so cheap to fix:
    battery-damage warning. **Renogy either earns a mention or leaves Sources.**
 5. **The connection order is stated, not deferred** (D2). This is the one instruction on the page that damages
    hardware when it is wrong, and the page already knows the order matters.
-6. **The unnamed-authority class is named or cut** (D1, U1 to U12). Ty's standing ruling rather than a new call,
+6. **The unnamed-authority class is named or cut** (D1, U1 to U12). T's standing ruling rather than a new call,
    and on this page it is mostly a naming job because the page's own Sources carry the claims.
 7. **The cost section follows the settled convention** (D3): relative ordering only, four figure families gone,
    and no new sources chased.
@@ -288,7 +288,7 @@ of the class so cheap to fix:
 10. **Every figure is checked against its FAQ copy as a claim, not as a string** (D8), because this page's FAQ is
     a paraphrase and that is how the sibling failures have happened four times.
 
-**For Ty: no open calls on this page.** The one question the sibling specs put to him - the cost convention - is
+**For T: no open calls on this page.** The one question the sibling specs put to him - the cost convention - is
 settled: *"leave it and continue"*.
 
 **Everything else is the drafter's to decide:** the source naming (D1), the connection order (D2), the cost

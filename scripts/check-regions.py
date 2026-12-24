@@ -4,7 +4,7 @@
 WHY THIS EXISTS. The hub listed the states in the order they were ADDED -- Oregon, Washington,
 California, then a southern block, then the plains, then the midwest. At 37 states that is
 nonsense to browse: nobody looking for Vermont scans a list ordered by when we got around to it.
-Ty asked for region grouping on 2026-10-03, and the scheme we adopted on 2026-10-04 is
+T asked for region grouping on 2026-10-03, and the scheme we adopted on 2026-10-04 is
 VisitTheUSA.com's six (see `_data/regions.json` for why that one).
 
 WHY A GATE AND NOT A GENERATOR. Each card carries a hand-picked state photograph, its alt text

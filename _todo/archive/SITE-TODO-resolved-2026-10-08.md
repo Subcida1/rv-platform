@@ -105,7 +105,7 @@ way the nine new ones were checked.
   with a single edit rather than 39. `verify.py` enforces it in both directions: every
   page must carry exactly one matching tag when the ID is set, and none may carry one
   when it is empty. Confirmed working from the outside, not from a dashboard: the
-  loader returns 200, the `g/collect` beacon returns 204 with the right `tid`, and Ty
+  loader returns 200, the `g/collect` beacon returns 204 with the right `tid`, and T
   saw himself as an active user in Realtime. Cloudflare Web Analytics is still there
   and still only counts pageviews and referrers.
   **The four custom events are shipped, not missing — verified on disk 2026-09-24.**
@@ -129,7 +129,7 @@ way the nine new ones were checked.
 ## 9. Counts stated in copy: one source, one command (DONE 2026-09-21)
 
 Every count the site states now comes from one derivation and reaches the page
-through a marker. Ty asked for this after finding the homepage claiming **"8 live"**
+through a marker. T asked for this after finding the homepage claiming **"8 live"**
 for guides in one element and **"17 Free guides, live now"** in another, on the
 same page, because both were typed by hand.
 
@@ -227,7 +227,7 @@ than shipping an empty nav.
 
 ## 12. Content queue additions (2026-09-23, from the towing pilot)
 
-- **A dedicated trailer-brakes guide.** Ty's call when the towing page surfaced that it never mentions
+- **A dedicated trailer-brakes guide.** T's call when the towing page surfaced that it never mentions
   trailer brakes, a brake controller, or the weight at which they are legally required. The towing
   page gets a short paragraph and links here; the full treatment — electric vs hydraulic vs surge,
   breakaway switches, controller setup, the state weight thresholds, and what 49 CFR 393.43 actually

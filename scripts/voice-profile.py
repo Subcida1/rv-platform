@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """How far the published prose has drifted from the owner's own voice.
 
-WHY THIS EXISTS. On 2026-10-13/14 Ty read the site as a reader for the first time and spent an
+WHY THIS EXISTS. On 2026-10-13/14 T read the site as a reader for the first time and spent an
 evening cutting the prose back. His complaint was that it "starts feeling repetitive across the
 entire site and easily identified as AI written", and his instruction for the fix was: "Say the
 thing here, which is why its RV related here. Just spit out the content."

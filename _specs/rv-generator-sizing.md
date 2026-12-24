@@ -179,14 +179,14 @@ justified on being the honest version of a question the entire category answers 
 
 ## 10. Build steps
 
-1. **Approval of this spec.** Ty's gate.
+1. **Approval of this spec.** T's gate.
 2. Draft against the heading tree, using only claims from section 7.
 3. `python3 scripts/verify.py` then `check-spec-fragments.py`, before any prose is reported.
 4. `check-quotes.py` on the page: quotations must be written in the checkable convention (`<b>"..."</b>`, straight
    quotes) or the gate cannot see them, which is the defect found and fixed earlier tonight.
 5. Independent review in a different lane, told what it cannot judge. Expect it to attack **inferences** rather
    than citations, since the makers deliberately published no rule and every step of the addition is ours.
-6. Ty confirms the claims, then publish through `scripts/new-guide.py`.
+6. T confirms the claims, then publish through `scripts/new-guide.py`.
 7. Add the page to the power and electrical part in `_data/parts.json`, and re-run the counts.
 
 ## 11. Decisions made
@@ -200,7 +200,7 @@ justified on being the honest version of a question the entire category answers 
 - **The page refuses to give a margin percentage.** None is published, and inventing one would break the rule the
   whole site runs on.
 
-## 12. Open decisions for Ty — this is the gate
+## 12. Open decisions for T — this is the gate
 
 1. **Does the page carry a worked example, and whose coach?** A worked example using published figures makes the
    method concrete. **My recommendation: yes, and make it deliberately generic** — one 15,000 BTU air conditioner,

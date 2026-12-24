@@ -162,7 +162,7 @@ repeated error earns its place on being right rather than on being searched for.
 
 ## 10. Build steps
 
-1. **Approval of this spec.** Ty's gate. The open decisions in section 12 are the ones to settle here.
+1. **Approval of this spec.** T's gate. The open decisions in section 12 are the ones to settle here.
 2. Draft against the heading tree, using only claims from section 7.
 3. `python3 scripts/verify.py` **before** any prose is reported, then `check-spec-fragments.py`.
 4. `python3 scripts/check-quotes.py guides/rv-trailer-wheel-bearings.html` — the mechanical quotation check, and it
@@ -172,7 +172,7 @@ repeated error earns its place on being right rather than on being searched for.
 5. Independent review in a different lane, told what it cannot judge. **Both prior reviews of the macerator page
    are the evidence that this step earns its cost**: the subagent found seven defects the drafter could not see,
    and the bridge lane found three unsupported inferences the subagent had missed.
-6. Ty confirms the claims, then publish through `scripts/new-guide.py`, which owns all five registration places.
+6. T confirms the claims, then publish through `scripts/new-guide.py`, which owns all five registration places.
 7. Add the page to the running-gear part in `_data/parts.json` so the index stops reporting wheel bearings as a
    gap, and re-run the counts.
 
@@ -185,7 +185,7 @@ repeated error earns its place on being right rather than on being searched for.
 - **The Lippert disagreement is stated, not resolved.** Same rule as the macerator page's circuit conflict.
 - **No interval is presented as the site's own recommendation.** Every figure carries its maker.
 
-## 12. Open decisions for Ty — this is the gate
+## 12. Open decisions for T — this is the gate
 
 1. **Does the page carry the Lippert figure at all?** It is a second maker with a figure three times Dexter's,
    and including it makes the page two makers. **My recommendation: include it**, because the whole point of the

@@ -137,7 +137,7 @@ Every claim is tied to a maker document fetched and read on 2026-10-15, with the
 - **The test-button limitation is a section, not a footnote.** It is the single most consequential misunderstanding in this subject and the maker prints it in capitals.
 - **Two claims are flagged as second-hand and are gated on a fetch.** P19 and P20 do not go on the page until the 70 Series manual is read directly.
 
-## 12. Open decisions for Ty — this is the gate
+## 12. Open decisions for T — this is the gate
 
 1. **Five threads is the thinnest case on the scan's list.** The page is specced because the coverage hole is total and the failure mode is a safety one, not because the demand is large. If the bar for a new page is volume, this one does not clear it and the material should go somewhere else. Recommendation: **build it**, because a reader searching "my propane detector is beeping" currently gets nothing from us and the answer is short.
 2. **How far into the alarm response does the page go?** The makers say ventilate, do not re-enter, turn the gas off, and have the system inspected. The page can repeat that or it can stop at "this signal means propane, act on it". Recommendation: **repeat the makers' own steps**, because the page is the only place on the site that would carry them.

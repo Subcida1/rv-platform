@@ -5,7 +5,7 @@
 
    Written after getting this wrong twice. The first detector required
    red > blue, which is why it called #f7f8fa "cool" and reported no
-   warm paint while Ty could see cream on his screen. #f7f8fa is three
+   warm paint while T could see cream on his screen. #f7f8fa is three
    points bluer than red: technically cool, visually neutral, and next
    to a pure white card that reads as cream.
 

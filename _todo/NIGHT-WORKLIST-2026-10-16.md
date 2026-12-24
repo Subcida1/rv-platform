@@ -11,7 +11,7 @@ recur (`a4199c8e`, memory `e9eb5e1`). R4: the state-brake review finally landed 
 results, the newest pages are not crawled yet) and the sitemap was resubmitted (HTTP 204).
 
 
-Ty: "finish all the work we just did then begin nightly rounds and cleanups. Use all our tools
+T: "finish all the work we just did then begin nightly rounds and cleanups. Use all our tools
 research any new ones." The read-through pages and the decisions list wait for him; everything
 below is work that does not need his ruling.
 
@@ -101,6 +101,6 @@ property; the full URL is required. The sitemap carries 136 URLs against 146 liv
 - One commit per workstream, explicit paths, message through a session-specific file.
 - Run the chain (`build-all.sh` → `verify.py` → `ci.sh`) before every push; re-verify any
   verified page the work touches.
-- Nothing that needs Ty's ruling: the trust-claim cluster, the calculator H1, the /about title,
+- Nothing that needs T's ruling: the trust-claim cluster, the calculator H1, the /about title,
   the directory region-order wording, the two-guide renderer, the off-grid heating safety
   justification, the state+manuals closing line, and the three remaining read-through pages.

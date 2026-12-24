@@ -148,7 +148,7 @@ list.** Deleting the appendix must not delete the citations it was describing �
 | C25 | **"No RV manufacturer we looked at publishes a step by step, walk-the-chain voltage drop procedure"** | a process disclosure, and an argument for our usefulness | UNSOURCED |
 | C26 | NFPA 1192 and the ANSI/RVIA DC standard are both paywalled | true and already documented, but **it is a statement about our sourcing inside the reader's page** | UNSOURCED |
 | C27 | the hot skin condition: touching the RV can give a shock, and it is a ground fault | NFPA 1192 or a safety source. **A safety claim: source it or cut the mechanism** | SOURCED |
-| C28 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance; Ty ruled it stays and is fine print | CONFIRMED |
+| C28 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance; T ruled it stays and is fine print | CONFIRMED |
 
 ## 8. Defects, ranked
 
@@ -162,7 +162,7 @@ list.** Deleting the appendix must not delete the citations it was describing �
   electrical money is wasted by replacing parts in hope" is a fine sentiment with no evidence; the
   sentence works without the word most.
 - **D4 — the diligence claim** (C24): "several of the numbers in this guide come from converter makers
-  themselves, which means you can…" — the exact shape Ty banned on 2026-09-21.
+  themselves, which means you can…" — the exact shape T banned on 2026-09-21.
 - **D5 — the process disclosure** (C25): we looked at RV manufacturers and they do not publish this. That
   is a fact about us, and it is doing sales work.
 - **D6 — two number sets with no readable source**: C8 (the milliohm figures, which the page itself
@@ -187,7 +187,7 @@ by Specialized Dispatch Services.
 - **This page covers the whole category rather than one fault**, which is why it carries the largest
   demand of anything we publish and why its seven sibling electrical guides all feed into it.
 
-## 10. Decisions made, and the one thing for Ty
+## 10. Decisions made, and the one thing for T
 
 **Mine, recorded so they are not re-litigated:**
 
@@ -201,7 +201,7 @@ by Specialized Dispatch Services.
    means they need either a source or to be replaced with what a maker does publish. Cutting them loses
    the most concrete part of the resistance discussion, so try to source them first.
 
-**For Ty, if he wants one:** the whole appendix deletion is a large edit to the site's longest page, and
+**For T, if he wants one:** the whole appendix deletion is a large edit to the site's longest page, and
 it removes content that reads as careful. **My recommendation is to delete it and keep the citations**,
 because the reader did not come for our sourcing policy — but this is the biggest single deletion in the
 programme and it is worth one line from him before I make it.

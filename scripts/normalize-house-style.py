@@ -8,13 +8,13 @@ every heading, which is why it would have drifted again. These cannot.
 
   RULE 1  No heading ends with a full stop. Question marks and other punctuation stay.
   RULE 2  A CAPITAL letter follows a colon inside a heading.  This is the direction the script
-          originally had, restored 2026-09-23 on Ty's later ruling: mirror the big sites, and
+          originally had, restored 2026-09-23 on T's later ruling: mirror the big sites, and
           Google's own developer style guide says "capitalize... the first word in a subheading
           after a colon". The lowercase pass that ran between the two rulings is reverted by
           re-running this rule. It matches a lowercase letter only, so it cannot touch an acronym.
 
 Plus the sweep: "We update these guides when real-world data changes." is a claim about the
-site's diligence rather than a fact about the page, and Ty's standing rule is to never sell
+site's diligence rather than a fact about the page, and T's standing rule is to never sell
 authenticity. It was on 17 guides.
 
 Run this AFTER any content generation, before verify.py.
@@ -75,7 +75,7 @@ def fix_heading(inner_html):
         inner_html = stripped[:-1]
         reasons.append("dropped trailing period")
     # RULE 2: CAPITALISE the first letter after a colon, which is Google's documented rule for a
-    # subheading, and is what Ty settled on. Matching a LOWERCASE letter only means an acronym
+    # subheading, and is what T settled on. Matching a LOWERCASE letter only means an acronym
     # after a colon is already correct and is left exactly as it is.
     plain = TAG.sub("", inner_html)
     m = re.search(r":(\s+)([a-z])", plain)

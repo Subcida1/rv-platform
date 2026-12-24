@@ -2,7 +2,7 @@
 /* ============================================================
    check-word-spacing.mjs: does the space in the markup reach the screen?
 
-   WHY THIS EXISTS. Ty, 2026-11-24, on the homepage call to action: "For the 'all 61 rv guides
+   WHY THIS EXISTS. T, 2026-11-24, on the homepage call to action: "For the 'all 61 rv guides
    grouped by system' button the all 61 RV appears like theres no spaces -- All61RV guides,
    grouped by system." It rendered exactly as he read it: All61RV guides, grouped by system.
 

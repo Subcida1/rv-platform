@@ -49,7 +49,7 @@ LDJSON = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', r
 DATED_TYPE = re.compile(r'"@type"\s*:\s*"(Article|WebApplication|WebPage|CollectionPage)"')
 # CollectionPage ADDED 2026-10-14. The manuals pages are CollectionPages -- a page listing a
 # collection of documents IS one -- and without it in this list their dateModified would be
-# written by the generator and never synced from git, which is the state Ty asked to end
+# written by the generator and never synced from git, which is the state T asked to end
 # ("/manuals pages carry no dates at all -- add them"). Schema.org puts dateModified on
 # CreativeWork, which CollectionPage is, so this widens the rule to where it always belonged
 # rather than bending the pages to fit it.

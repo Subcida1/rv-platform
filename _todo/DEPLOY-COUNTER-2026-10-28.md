@@ -1,7 +1,7 @@
 # The click counter: what it is, and the day it goes live
 
 > **DONE 2026-10-28 evening.** This runbook has been executed. The counter is live and counting, Worker
-> `https://originrv-claim.ty-g-brandes.workers.dev`, D1 `originrv-count`. Keep this file as the record of
+> `https://originrv-claim.<account>.workers.dev`, D1 `originrv-count`. Keep this file as the record of
 > how it was deployed and what went wrong; for current state read `HANDOFF-2026-10-28-counter.md`.
 >
 > What differed from the plan below: the D1 id was created and pasted (binding kept as `DB`, not

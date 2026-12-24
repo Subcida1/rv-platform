@@ -1,8 +1,8 @@
-/* audit-style.mjs - the four visual dimensions Ty asked us to pin down: centering, fading,
+/* audit-style.mjs - the four visual dimensions T asked us to pin down: centering, fading,
    sizing, spacing. Measures what a page actually renders at phone width, not what the
    stylesheet says, because a media query changes the answer.
 
-   WHY THIS EXISTS. Ty, 2026-10-09: "consistency is key here for our visual structure we
+   WHY THIS EXISTS. T, 2026-10-09: "consistency is key here for our visual structure we
    should develop/enforce these visual rules." The site has a token block that defines a type
    scale and a 4px space scale, and a file below it that mostly ignores both. The rules for the
    four dimensions live in _todo/STYLE.md; this is the measurement that backs them and the

@@ -4,7 +4,7 @@ description: The national RV directory expansion runbook — the coverage target
 
 # National directory expansion
 
-> **Open item, Ty 2026-10-03:** "We should probably organize the states in a more logical way in
+> **Open item, T 2026-10-03:** "We should probably organize the states in a more logical way in
 > the repair directory ... this is a when your done project." The hub tile order is
 > insertion-historical and will be nonsense at 37 states. Recommendation: group by region (West,
 > Southwest, Plains and Midwest, South, Southeast, Northeast last) with alphabetical order inside
@@ -12,7 +12,7 @@ description: The national RV directory expansion runbook — the coverage target
 > can browse a region. The tile order is hand-written in `directory/index.html`, not generated, so
 > this is a real edit rather than a data change.
 
-Ty, 2026-10-03: draw a line east from the current western block, fill out the whole South and
+T, 2026-10-03: draw a line east from the current western block, fill out the whole South and
 Southeast, keep the plains and midwest, and leave the Northeast for last. Then: "cover every
 single inch ... multiple times."
 
@@ -58,7 +58,7 @@ running them in the shared tree folds that session's work into this session's co
 Steps 7 to 10 are the ones a rehearsal found by running them, and none of them were written
 down anywhere before.
 
-1. **Research first** (Ty's standing rule). Corridors, corridor towns, seasonality, thin places
+1. **Research first** (T's standing rule). Corridors, corridor towns, seasonality, thin places
    established by a named source, and whether the state has a repair or towing registry a reader
    can check. Output: `research/rv-directory-<region>-<date>.md`.
 2. **Discovery**, at least two passes per state (brief below). Output:

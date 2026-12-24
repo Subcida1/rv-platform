@@ -1,4 +1,4 @@
-# Voice package - relayed from Ty via Neo, 2026-10-10 (01:07-02:00 PDT)
+# Voice package - relayed from T via Neo, 2026-10-10 (01:07-02:00 PDT)
 
 These are the work-package messages exactly as they arrived. They were dispatched as scheduled
 sessions on the-grid, but the-grid was offline when they fired (see the incident log in

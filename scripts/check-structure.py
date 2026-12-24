@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """check-structure.py - the two structural rules of _todo/NIGHT-WORKLIST.md item 5.
 
-Ty, 2026-10-09. Two rules a generator keeps breaking, pinned as a gate because nothing
+T, 2026-10-09. Two rules a generator keeps breaking, pinned as a gate because nothing
 CHECKS that a page carries its wrapper: check-generated.sh compares a generated page
 against its own generator, so a generator that omits a layer passes both sides of that
 comparison.
@@ -9,7 +9,7 @@ comparison.
   Rule A (the wrapper): every guide CONTENT page (guides/<slug>.html, NOT the hub)
       sits inside `.sec prose` > `.wrap narrow`, and that wrapper carries the body.
       Without it a page measures left=0 right=0 at 360px and runs edge to edge on a
-      phone -- the exact thing Ty saw on 2026-10-09. The two elements are direct
+      phone -- the exact thing T saw on 2026-10-09. The two elements are direct
       children of each other in every guide today (measured: 45/45), so the `>` in
       the rule is checked, not just the existence of the classes.
 

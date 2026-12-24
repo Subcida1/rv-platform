@@ -1,12 +1,12 @@
 # Night worklist — 2026-10-08/09
 
-Ty: "work through the night... focus on website first, then bridge, then yourself last."
+T: "work through the night... focus on website first, then bridge, then yourself last."
 Written so the work continues when one session's context ends. **Read this file at the start of
 every night session**, do one item, commit it, tick it here, move to the next.
 
 ## THE TWO WAYS THIS WENT RED ON GITHUB ON 2026-10-09, both while the local suite said green
 
-Both cost a red main, and Ty gets an email for each. Neither is a content problem.
+Both cost a red main, and T gets an email for each. Neither is a content problem.
 
 **1. THE LOCAL SUITE VALIDATES THE WORKING TREE. GITHUB VALIDATES THE COMMIT.** A change to
 `assets/js/site.js` (the nav search labels) made `build-shell.mjs` rewrite 124 pages. The two SOURCE
@@ -34,7 +34,7 @@ command's status.** `cross-check.py --strict | tail` said nothing was wrong. Use
 
 ## How to work this list
 
-- **One item at a time.** Finish and verify before starting the next. Ty's standing instruction.
+- **One item at a time.** Finish and verify before starting the next. T's standing instruction.
 - **A content change voids a verification.** `verify.py` will say so. Do not route around it; revert
   or get a fresh-context review. This exact mistake was made on 2026-10-08.
 - **Never invent a fact, number or interval.** Leaving a gap and naming it beats filling it.
@@ -82,19 +82,19 @@ new `scripts/check-style.py` (centering and gradient allowlists, plus ratchets o
 type and space counts) — wired into `ci.sh` and negative-tested. **Still open:** the gradient set
 is frozen at 70 selectors but is wider than the rule intends, so narrowing it is a pass of its
 own; and the type/space collapse onto the scales remains the deliberate pass STYLE.md describes.
-Ty, 2026-10-09: "consistency is key here for our visual structure we should develop/enforce these
+T, 2026-10-09: "consistency is key here for our visual structure we should develop/enforce these
 visual rules." Two rules are now established by evidence rather than taste, and both were violations
 the tool introduced:
 
 - **Every page body sits inside `.sec prose` > `.wrap narrow`.** Without it a page measures left=0
-  right=0 at 360px and runs edge to edge. This is what Ty saw on his phone on 2026-10-08.
+  right=0 at 360px and runs edge to edge. This is what T saw on his phone on 2026-10-08.
 - **An ordinary guide tile carries no `.guide-go` line.** That element belongs to `.man-pinned`
   cards, where it reads "Open the walkthrough". 38 of 44 tiles had no such line and the tool was the
   only thing adding it.
 
 Both came from `new-guide.py` omitting a structural layer the template owns. Before trusting any
 generator, compare its output against a page it did NOT write. The remaining rules to pin down, in
-Ty's words, are "centering, fading, sizing, spacing": measure them on a phone first, then write the
+T's words, are "centering, fading, sizing, spacing": measure them on a phone first, then write the
 rule into this file, then add a gate so it cannot drift.
 
 ### 0b. NOTE (context for item 0, not an item) — the mobile audit has a port trap
@@ -102,7 +102,7 @@ rule into this file, then add a gate so it cannot drift.
 `--port 9341` or it dies with ECONNREFUSED and looks like the instrument is broken.
 
 ### 0c. NOTE (context, not an item) — THE SITE AUDIT PLAN (read it before choosing any new instrument)
-`_todo/SITE-AUDIT-PLAN.md` is the answer to Ty's "run various scans and look up the best scans and
+`_todo/SITE-AUDIT-PLAN.md` is the answer to T's "run various scans and look up the best scans and
 checks to perform", from three research passes. It separates what is worth running from what is dead
 or cargo cult, and it carries the obligations: the privacy policy (done 2026-10-09), directory
 governance that never sells ranking, and a real About and contact layer.
@@ -118,7 +118,7 @@ Two corrections in it that affect instruments already in this repo, both worth a
 Also in it: `check-a11y.mjs` runs on 7 pages only, Lighthouse is installed but not in the pipeline,
 and the CrUX field data will be empty at this traffic level, which is not the same as good.
 
-### 1. The native-English pass (Ty asked for this directly) — DONE 2026-10-09
+### 1. The native-English pass (T asked for this directly) — DONE 2026-10-09
 "ensure our content is written to be english native, go through everything."
 
 **Done overnight 2026-10-09:** all six 10-08 guides reviewed via the bridge (one job
@@ -135,7 +135,7 @@ chatgpt, gemini, qwen). Dispatch the review one page at a time and verify the re
 review* and not one of the failure shapes in [[skills/claude-bridge/SKILL.md]].
 
 Known tells to hunt, each one a real finding when it appears:
-- an idiom that does not exist in English (the invented-idiom class that Ty flagged)
+- an idiom that does not exist in English (the invented-idiom class that T flagged)
 - a sentence that sounds translated
 - a sentence that talks about the page instead of the RV
 - an unnamed authority ("a manufacturer says")
@@ -193,7 +193,7 @@ restates Part 2.
 
 `scripts/duplicate-passages.py` agrees: it reports two repeated passages sitewide, both inside
 single pages and neither on this one. **There is no duplication to merge, so nothing was merged.**
-The earlier note called this "a content decision for Ty"; it was not a decision at all, it was a
+The earlier note called this "a content decision for T"; it was not a decision at all, it was a
 check nobody had run.
 
 ### 5. The two structural rules have no gate — DONE 2026-10-10
@@ -209,7 +209,7 @@ chosen instead. The default run self-proves every failure mode before the sweep,
 check whose logic rotted cannot quietly report green. Negative-tested against real pages (stripped
 wrapper and stray tile guide-go both fail with the right message) before it was wired in.
 
-### 6. The gradient set is wider than the rule — Ty's call
+### 6. The gradient set is wider than the rule — T's call
 
 **Check run 2026-10-10, and the item is smaller than it looks. The 70 figure counts gradient
 DECLARATIONS, not gradients that paint.** `.eyebrow` (style.css:1174) and `.big-card .num` (1198)
@@ -228,7 +228,7 @@ declarations. **Anyone narrowing this list should first make the tool count what
 70 selectors paint a gradient, frozen in `scripts/check-style.py` and recorded in STYLE.md. The
 rule is "only where it leads someone, or marks identity". `.eyebrow` and `.big-card .num` contradict
 the earlier brand decision that stats and eyebrows are solid ink so the eye rests. Narrowing it
-moves pixels, so it is Ty's call rather than a night session's.
+moves pixels, so it is T's call rather than a night session's.
 
 ---
 

@@ -1,6 +1,6 @@
 # OriginRV page audit — handoff for the next conversation
 
-Written 2026-10-05 17:30 PDT, at the end of the directory census session. Ty is doing a manual
+Written 2026-10-05 17:30 PDT, at the end of the directory census session. T is doing a manual
 audit of the pages one by one tonight. This file exists so that audit starts from the real state
 rather than rediscovering it.
 
@@ -62,7 +62,7 @@ main = 606ee5b   working tree empty   both workflows green
    trap: a trim that fetches only `evidence.checked` is WRONG, because the gate also reads up to
    two same-host subpages, so it drops quotes that were genuinely there.
 2. **`_todo/SITE-TODO.md` §1 — photographs still needed.** Free sources cannot fill these; several
-   need Ty's phone because he lives in an RV.
+   need T's phone because he lives in an RV.
 3. ~~**`_todo/SITE-TODO.md` §4 — the eight original guides have no sources block.**~~ **WRONG, do not
    chase it.** All 39 guides carry a linked Sources block and had done since 2026-09-21/22, days
    before this handoff was written. §4 has been archived out of SITE-TODO (2026-10-08) precisely
@@ -149,7 +149,7 @@ nothing links to a thing that does not work.
   cd /tmp/cicheck && python3 scripts/verify.py
   ```
 - **Do not stop a process by a generic name.** Kill a pid you read yourself, or the port it holds.
-- **No secrets in files.** Ty streams on camera.
+- **No secrets in files.** T streams on camera.
 - **English only in output.**
 
 ## 8. Where the detail lives

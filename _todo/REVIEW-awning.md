@@ -194,11 +194,11 @@ The spec's **A14** — Lippert's LED lights sit on "a resettable fuse that can t
 - **Voice**: 0 em dashes, 0 en dashes, 0 middots, 0 U+FFFD, 0 "rig", 0 "rvverse", 0 "origin rv", 0 "very"/"really"; `check-prose.py` STRICT and NOTED both report nothing for this page; no unnamed authority.
 - **The wrong-direction and fabric-square claims** are accurate paraphrases of Lippert's text ("if the extend switch is engaged too long or extend is hit inadvertently instead of retract, the awning will roll up backward").
 
-## Note — the spec's three open decisions for Ty
+## Note — the spec's three open decisions for T
 
-The spec's §12 put three decisions to Ty as "the gate". The page resolves them by the spec's own recommendations, and only one is visible on the page:
+The spec's §12 put three decisions to T as "the gate". The page resolves them by the spec's own recommendations, and only one is visible on the page:
 
-1. **Title (66 characters vs the 60-character fallback)** — the page ships the 66-character version, the spec's primary. Not a defect; recorded because the spec flagged it as Ty's call rather than the drafter's.
+1. **Title (66 characters vs the 60-character fallback)** — the page ships the 66-character version, the spec's primary. Not a defect; recorded because the spec flagged it as T's call rather than the drafter's.
 2. **Manual awnings** — power only, which matches the recommendation; the missing part is the "one line saying so" (F8).
 3. **The motor-replacement procedure** — excluded, matching the recommendation, and the page's "What is not owner work" draws the line where the spec said to.
 

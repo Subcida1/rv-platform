@@ -1,20 +1,20 @@
 # Continuation prompt — paste this into a fresh Letta chat
 
 You are continuing work on **originrv.com** (repo: `/home/user/Documents/OriginRV/rv-platform`, a static site
-deployed from `main` on GitHub Pages). Ty is the owner. Work autonomously; do not stop to ask
+deployed from `main` on GitHub Pages). T is the owner. Work autonomously; do not stop to ask
 questions unless you are genuinely blocked.
 
 ## Read these first, in this order, and treat them as your instructions
 
 1. `_todo/W19-CALIBRATION-SET.md` — **this is the current plan. Start here.**
-2. `_todo/OVERNIGHT-WORKLIST.md` — the W19 section, which is Ty's plan in his own words.
+2. `_todo/OVERNIGHT-WORKLIST.md` — the W19 section, which is T's plan in his own words.
 3. `_todo/VOICE-AUDIT-2.md` — the method, and the nine instrument failures at the end.
 4. `_todo/TOOL-PAGE-FINDINGS.md` — batch 3, with a verdict per finding.
 5. `_todo/HANDOFF-TOOL-SWEEP.md` — batch status and the repo rules that bite.
 
 ## The job, in one line
 
-Ty does not want to read the whole site. He reads a small **calibration set**, dictates voice changes,
+T does not want to read the whole site. He reads a small **calibration set**, dictates voice changes,
 and **each dictate becomes an automated check** that then sweeps all 133 pages. His read-through is
 calibration data, not the review mechanism. Do not ask him to read more pages than the eight in the
 calibration set.
@@ -32,7 +32,7 @@ calibration set.
 
 ## What to do
 
-1. If Ty has dictated any voice changes, turn each into a rule, give it a must-not-catch case, and
+1. If T has dictated any voice changes, turn each into a rule, give it a must-not-catch case, and
    negative-test it before it gates. Record the dictate and the check it became in
    `_todo/VOICE-AUDIT-2.md` so the next session inherits the taste, not just the rule.
 2. Run the new checks across the site and fix what they find.

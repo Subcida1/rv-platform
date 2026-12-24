@@ -1,11 +1,11 @@
 # Safety and liability pass — issue inventory
 
-**Opened 2026-10-10.** Ty: "go through the entire website and look for any safety issues and
+**Opened 2026-10-10.** T: "go through the entire website and look for any safety issues and
 place warnings as applicable… legal liability type stuff for injury… each one you find deserves
 its own deep research sessions as per our standards." Also: legal/liability content on the About
 page (done — see the git log for the About edit).
 
-The site already has a standardized warning component, per Ty's own 2026-10-08 instruction
+The site already has a standardized warning component, per T's own 2026-10-08 instruction
 ("create some kind of uniform visual identifier… use it uniformly throughout the entire website").
 One component, three variants, one rule for which applies (recorded in `assets/css/style.css`):
 
@@ -22,7 +22,7 @@ uncovered hazards, (b) promote the already-sourced prose warnings to the standar
 
 **Verification rule for this pass:** a warning's claim must be sourced. Where the page already
 carries the maker quote/citation, the warning promotes that. Where a warning needs a fact the
-page does not cite, a deep-research dossier settles it first (per Ty's instruction), filed in
+page does not cite, a deep-research dossier settles it first (per T's instruction), filed in
 `/home/user/Documents/OriginRV/Research/` and passing the urlcheck gate.
 
 ---

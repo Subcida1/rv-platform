@@ -1,12 +1,12 @@
 You are continuing work on OriginRV (originrv.com), a static RV reference site in
 /home/user/Documents/rv-platform. Read `_todo/TOOL-replacement-parts.md` FIRST — it is the build brief for
-this task, written by the previous session with Ty (the owner) in the loop. Then read the three research
+this task, written by the previous session with T (the owner) in the loop. Then read the three research
 reports it points at.
 
 THE TASK: build the first replacement-part identification tool — the toilet water valve identifier —
 end to end, on this site.
 
-Why this tool and why now, in Ty's words: "the toilet valve on Dometic toilets is a very, very common
+Why this tool and why now, in T's words: "the toilet valve on Dometic toilets is a very, very common
 failure point ... we should make a toilet valve identification tool so that people can figure out which
 valve they need for what toilet they have, and we should make it really easy for them to figure out what
 toilet they have because most of them don't exactly have model names or numbers on them." He then
@@ -15,7 +15,7 @@ rvtoiletparts.com so we "not only perform everything that they perform, but we d
 
 THE THING THAT MAKES THIS WORTH BUILDING, from the competitor teardown in the research: they have no
 answer for a visitor with no label — their guide is a "find the data tag" hunt and their fallback is
-"phone the manufacturer". Ty says the label is usually gone. So the label-free path IS the product.
+"phone the manufacturer". T says the label is usually gone. So the label-free path IS the product.
 
 SCOPE FOR THIS SESSION — one slice, done properly:
 1. A structured data file of the modern toilet valve families and what each fits, sourced from the
@@ -34,10 +34,10 @@ SCOPE FOR THIS SESSION — one slice, done properly:
 CONSTRAINTS THAT ARE NOT NEGOTIABLE HERE:
 - HOUSE STYLE: RVs, never "rigs"; no em dash, no en dash, no middot anywhere in published copy; no
   "also called" clutter; no sentence that argues for our own credibility; no hedge in the reader's face
-  (Ty removed every "this link may not work" from the site on 2026-10-10 — if something cannot be
+  (T removed every "this link may not work" from the site on 2026-10-10 — if something cannot be
   confirmed it is cut, and the record lives in our data, not on the page).
 - Cite the maker's document for every part number and fitment.
-- Photographs must be free-licensed with provenance recorded, or ask Ty for a photo of his own unit.
+- Photographs must be free-licensed with provenance recorded, or ask T for a photo of his own unit.
   There is a pipeline for state photos (scripts/fetch-state-photos.py) showing the pattern to follow.
 - THE GATE: `bash scripts/ci.sh` is the gate (`verify.py` alone is NOT — it misses check-style, axe,
   check-structure, the node suites and the W3C validator). Run it and wait for its final line,

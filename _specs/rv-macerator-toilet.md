@@ -199,14 +199,14 @@ where the site's value is."
 
 ## 10. Build steps
 
-1. **Approval of this spec.** Ty's gate. The open decisions below are the ones to settle here.
+1. **Approval of this spec.** T's gate. The open decisions below are the ones to settle here.
 2. Draft the page against the heading tree, using only claims from Section 7.
 3. Mechanical normalisation by script, then `python3 scripts/verify.py` — **before** any prose is reported, not
    after.
 4. `python3 scripts/check-spec-fragments.py` — specs and pages are checked against each other.
 5. Independent review in a different lane, told what it cannot judge.
 6. `scripts/check-quotes.py` against every citation, because a URL that resolves is not a quote that exists.
-7. Ty confirms the claim list, then publish: manifest, sitemap, IndexNow, change log.
+7. T confirms the claim list, then publish: manifest, sitemap, IndexNow, change log.
 8. Add the page to `_data/parts.json` (`guide:` field) so the index stops reporting it as a gap — and re-run the
    counts, since a published guide changes the 61-of-157 figure.
 
@@ -220,14 +220,14 @@ where the site's value is."
 - **The knives are named.** A serious-injury warning in the maker's own manual is not optional context on a page
   that tells a reader to open things.
 
-## 12. Decided 2026-10-02: Ty's answer to one, and the three he delegated
+## 12. Decided 2026-10-02: T's answer to one, and the three he delegated
 
 1. **Scope: MACERATOR ONLY, and no boat content anywhere.** His words: *"macerators? or whatever in RVs, we
    dont do boat stuff."* The marine-sourced VacuFlush page is out, and so is any future page resting on boat
    documentation. The vacuum toilet stays unbuilt until an RV-hosted Dometic VacuFlush manual is found. This
    settles the deferral on the strongest available ground: not "the sourcing is awkward" but "we do not do boat
    stuff."
-2. **The 30-amp against 40-amp conflict: Ty left it to me, and I am taking both.** Each figure names its manual
+2. **The 30-amp against 40-amp conflict: T left it to me, and I am taking both.** Each figure names its manual
    and revision, and the later revision is named as the later one. The page does not average the two and does not
    pick a winner it cannot justify.
 3. **The Dometic 8000 Series row (M21): out of v1.** My call, on one-maker-one-voice grounds. **The consequence,

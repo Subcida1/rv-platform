@@ -18,7 +18,7 @@ and counting is **on**.
 
 **Environment, so a later session does not have to rediscover it:**
 
-- Worker: `https://originrv-claim.ty-g-brandes.workers.dev` (the existing claim-form Worker, now two jobs).
+- Worker: `https://originrv-claim.<account>.workers.dev` (the existing claim-form Worker, now two jobs).
 - D1: `originrv-count`, id `b508cb87-0589-4e8d-94b8-d19ac38132ce`, region WNAM. Binding name is `DB` —
   wrangler's own create output suggests `originrv_count`, and taking that suggestion would leave `env.DB`
   undefined so every click would fail while the deploy still looked clean.
@@ -41,7 +41,7 @@ and counting is **on**.
   `tel:2`, proving increment not replace.
 - Then a **real click on the live page in a real browser**: instrumenting `window.fetch` on
   `originrv.com/directory/california.html` captured exactly one
-  `POST https://originrv-claim.ty-g-brandes.workers.dev/c` with body
+  `POST https://originrv-claim.<account>.workers.dev/c` with body
   `{"st":"CA","n":"David's Mobile RV Service","k":"tel"}`, and D1 then held
   `ca:davids-mobile-rv-service / 2026-10 / tel / n=3`.
 - **The test rows were deleted afterwards**, so the table starts honest. Verified `COUNT(*) = 0`.

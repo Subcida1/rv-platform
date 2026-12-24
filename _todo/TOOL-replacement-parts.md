@@ -1,9 +1,9 @@
 # Replacement-part finder tools — build brief (2026-10-10)
 
-Working doc. Ty's idea, his words, plus the evidence gathered the same night. Delete once the tool ships
+Working doc. T's idea, his words, plus the evidence gathered the same night. Delete once the tool ships
 and fold the durable decisions into the project reference.
 
-## What Ty asked for
+## What T asked for
 
 > "a lot of things that people replace often, like for example the toilet valve on Dometic toilets is a
 > very, very common failure point that failed nearly every winter ... So we should make tools to identify
@@ -30,7 +30,7 @@ And the field observation that sets the whole design:
 
 A person is holding a failed part, or standing in front of a fixture, with no part number. The maker's
 own identification route — Dometic says the toilet's label is "on the toilet base under the water
-valve" — assumes a label that Ty has never once seen survive. Thetford, notably, does not rely on it
+valve" — assumes a label that T has never once seen survive. Thetford, notably, does not rely on it
 either: their FAQ asks a set of **visual** questions (hand, foot or wall flush; mechanical lever or
 electric button; one pedal or two; pedal left or centre; porcelain or plastic bowl) and asks owners to
 send photographs.
@@ -46,10 +46,10 @@ out which part they need.**
    module 31705; Thetford Aqua-Magic Residence/Style II → valve kit 42049. Modern only.
 2. **Water-heater anode rods, including the answer "you do not have one".** Suburban = porcelain-lined
    steel tank → needs a 3/4″ NPT rod (~9 in), OEM 232767 magnesium or 233516/232768 aluminium.
-   Atwood/Dometic = aluminium tank → **no anode at all**, nylon plug. Ty: "so they don't have to wonder
+   Atwood/Dometic = aluminium tank → **no anode at all**, nylon plug. T: "so they don't have to wonder
    whether they need an anode rod or whether they just have a plastic plug." Telling someone they do not
    need the thing we sell is the feature, not the edge case.
-3. **Household fixture → RV plumbing adapters.** The common case Ty named: a residential faucet meeting
+3. **Household fixture → RV plumbing adapters.** The common case T named: a residential faucet meeting
    RV PEX, i.e. 3/8″ compression to 1/2″ MIP, and the Flair-It 1/2″ PEX × 3/8″ MPT equivalents.
 4. **Then extend**, but only on evidence: the commonly-replaced list and the retail-popularity pass will
    say what the next few should be (candidates the research already flags: tank gate valves and the
@@ -62,7 +62,7 @@ Their tool maps a model or an item number to a parts list. That is the half that
 already know your model. Ours must do that AND:
 
 - **identify from what the reader can see**, with the visual questions the makers themselves use;
-- **work with no label at all** — the path their tool has no answer for, and the one Ty says is the
+- **work with no label at all** — the path their tool has no answer for, and the one T says is the
   real-world case;
 - **show the label's likely location** for the readers who do still have one (Dometic: base under the
   water valve; Thetford: back of the toilet or the base);
@@ -85,12 +85,12 @@ with the source for each fitment recorded, then derive the UI.
 ## Constraints that are not negotiable on this site
 
 - **No hedge in the reader's face.** If something cannot be confirmed, it is cut or the row is dropped;
-  the record lives in our data. (Ty, 2026-10-10, on "this link may not work".)
+  the record lives in our data. (T, 2026-10-10, on "this link may not work".)
 - **Cite the maker.** Part numbers and fitment come from the maker's own documents; link them.
 - **Legal position**: part numbers are not copyrightable and competitor cross-reference charts have been
   upheld (*Simpson v. MiTek*); nominative fair use covers aftermarket reference. Do not mirror a
   maker's catalogue wholesale, and do not copy the competitor's page.
-- **Photographs**: free-licence only, credited, provenance recorded — or Ty's own. He lives in an RV, so
+- **Photographs**: free-licence only, credited, provenance recorded — or T's own. He lives in an RV, so
   for the parts that need a real photograph (a toilet base, a valve, an anode socket) the honest source
   is his camera, and the tool should ask for exactly the shots it needs.
 - House style: no em dash, no en dash, no middot, RVs never "rigs", no "also called" clutter.
@@ -103,7 +103,7 @@ an aluminium tank, you do not have one", or the adapter that joins their house f
 with the maker's part number, a link to the document it came from, and a way to buy or order it. Every
 claim traceable to a maker's own page.
 
-## Open questions for Ty
+## Open questions for T
 
 1. Should the tool also name a retailer to buy from (an affiliate link is revenue, and a wrong link is a
    bad experience), or stop at the maker's part number?
@@ -121,7 +121,7 @@ dimensions, from Thetford catalog 39701 Rev. M, Oct 2021), plus all 40 exploded-
 
 **The gap that is ours.** They have NOTHING for a visitor without a label. Their one identification guide
 is a "find the data tag" scavenger hunt (brand logo → data tag on the lid underside, bowl rim, hinge
-covers or pedal area), and when that fails they tell the reader to phone the manufacturer. Ty's field
+covers or pedal area), and when that fails they tell the reader to phone the manufacturer. T's field
 report says that is the normal case, not the exception. Every feature needed for a label-free
 identification already exists in the wild and has simply never been assembled: profile height
 (Thetford AM V/VI 7-5/8"; Dometic 310 18" vs 311 13.5"; Residence/Style II 9-1/2"; Bravura 11"), bowl

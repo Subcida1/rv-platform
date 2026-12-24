@@ -62,7 +62,7 @@ let cssW = 0, cssH = 0, dpr = 1;
    as "the whole country" on a desktop) leaves a portrait phone with a small
    patch: measured 2026-10-02 at 393px, the canvas is 393 x 1051 and the map
    occupies just 409 x 230px of it, so it stops reading as a background at all
-   and Ty saw it as "totally different on mobile". At 1265px the same map is
+   and T saw it as "totally different on mobile". At 1265px the same map is
    1316 x 740 against an 867px hero, which is what desktop gets.
 
    Narrow screens therefore show LESS country, LARGER, which is the same thing a

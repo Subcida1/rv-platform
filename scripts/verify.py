@@ -95,7 +95,7 @@ def without_provenance(p, txt):
     style would corrupt the record that makes the listing verifiable. Quoted material is
     checked against its source instead, by check-quotes.py.
 
-    **The business's own name.** Ty ruled on 2026-10-04, when a real Florida business turned out
+    **The business's own name.** T ruled on 2026-10-04, when a real Florida business turned out
     to be called "Rig Rite RV": *"Business names should be allowed to use rig, and we should
     categorize them as 'not our content' so to speak, this is a listing not us speaking."* The
     banned-word rule governs copy WE write. A trading name is the business's, we do not rename
@@ -398,7 +398,7 @@ for suffix in sorted(C.state_shards()):
     businesses += len(rows)
 # THE TOOLS STAT IS CHECKED TOO, added 2026-10-06. It was not in this list because it was not a
 # data-count at all -- it was a data-claim span, so the hero counter never picked it up and it was
-# stationary. Ty: "8 rv tools all free the number doesnt roll up like the other 2". A tile that is
+# stationary. T: "8 rv tools all free the number doesnt roll up like the other 2". A tile that is
 # not in this list is a tile nothing keeps honest.
 tools_live = len([p for p in (ROOT / "tools").glob("*.html") if p.name != "index.html"])
 for label, actual in (("RV troubleshooting guides", len(guide_files)),
@@ -568,7 +568,7 @@ for slug in tool_slugs:
 #    the regex to match. Every marked claim on the site was therefore unverified, and
 #    the homepage carried two lies: the winter heading said five guides over a grid
 #    of EIGHT (three of them not winter guides at all), and the troubleshooting
-#    heading said thirty-four over a grid of thirty-one. Ty found it by counting the
+#    heading said thirty-four over a grid of thirty-one. T found it by counting the
 #    cards, 2026-10-05: "We need to verify that all of our claims like that are
 #    accurate to what content is underneath."
 #    The fix is to strip the tags OUT of the region above each grid rather than walk
@@ -676,21 +676,21 @@ print("\n=== every photograph is either credited or recorded ===")
 #      credit and a licence link
 #   3. a third-party photograph whose licence does not require attribution: its provenance is
 #      recorded in a CREDITS.md beside the file, which is how the state tiles do it
-# Ty's own photographs, added 2026-10-21 from /home/user/Pictures/RV stuff: no credit
+# T's own photographs, added 2026-10-21 from /home/user/Pictures/RV stuff: no credit
 # line is deliberate, the same rule as the About page's night shot.
 OWN_PHOTOS = {"rv-trailer-at-night.jpg", "rv-furnace-open.jpg", "rv-roof-vent-seal.jpg",
               "rv-fridge-frost.jpg", "rv-tank-sensors.jpg", "rv-power-center.jpg",
               "rv-tongue-jack.jpg",
               # tile photographs and icons made for this site, so there is no third
               # party to credit. Added 2026-11-14 with the homepage photo tiles: the
-              # six tile photos are either Ty's own shots or CC BY-SA files recorded in
+              # six tile photos are either T's own shots or CC BY-SA files recorded in
               # assets/img/CREDITS.md, and the four tile icons are site-generated art.
               "rv-water-heater-truma.jpg", "rv-water-pressure-gauge.jpg",
               "rv-dump-station.jpg", "rv-fridge-frost-tile.jpg",
               "rv-towing-tile.jpg", "rv-power-center-tile.jpg",
               "tile-weight-towing.jpg", "tile-fuel-cost.jpg",
               "tile-solar-sizing.jpg", "tile-battery-runtime.jpg",
-              # Tile crops of Ty's own photographs, added 2026-11-15 with the card
+              # Tile crops of T's own photographs, added 2026-11-15 with the card
               # imagery pass. The squares are cut from the same shots already named
               # above, so the "no credit line" rule is unchanged.
               "rv-furnace-open-tile.jpg", "rv-fuse-panel.jpg", "rv-breaker-panel.jpg"}
@@ -786,7 +786,7 @@ else:
 print("\n=== listing data integrity ===")
 
 # A directory whose whole job is putting a phone number in front of a stranded
-# RVer does not ship without one. Ty caught a listing rendering "Phone on their
+# RVer does not ship without one. T caught a listing rendering "Phone on their
 # site" instead. Never again: missing phone is a build failure.
 listing_files = sorted((ROOT / "assets" / "js" / "listings").glob("listings-*.js"))
 
@@ -1076,7 +1076,7 @@ else:
     print("  " + (r.stdout.strip().split("\n")[0] if r.stdout.strip() else "in sync"))
 
 print("\n=== the content gate: a verified page must still be the page that was verified ===")
-# Ty's rule is that no page publishes without a pass by a model strictly stronger
+# T's rule is that no page publishes without a pass by a model strictly stronger
 # than the one that drafted it, and that any content change resets that. A promise
 # cannot enforce that; a hash can. This runs the gate in strict mode, so a verified
 # page whose visible text has changed fails the whole suite rather than filing a
@@ -1164,7 +1164,7 @@ print("\n=== search bars are the pill, and nothing else ===")
 # inline in hand-written pages) and duplicated markup is how the Cloudflare beacon
 # drifted between its two generators.
 #
-# The mark is gone, sitewide, as of 2026-10-10 (Ty: "I also kind of don't like the
+# The mark is gone, sitewide, as of 2026-10-10 (T: "I also kind of don't like the
 # little road emblem we've put on all of the search bars on the left side. Maybe we
 # should get rid of that."). The rule is retired with it rather than deleted, because
 # the thing it was actually protecting is still true: the pill is one shared shape,

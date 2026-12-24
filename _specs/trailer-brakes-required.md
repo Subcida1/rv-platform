@@ -20,7 +20,7 @@ Answer two questions that the towing page raises and cannot answer:
 `_todo/SITE-TODO.md` §5 as a query not to target, because the result set is shopping. **The ruling was about the
 query, not the subject.** This page targets the *requirement* and *setup* questions, which resolve to no shop page
 at all, and it exists because **the towing guide admits, in its own copy, that it does not cover trailer brakes** —
-the towing spec's C16 recorded that gap and Ty ruled on 2026-09-23 that the paragraph gets a link to a dedicated
+the towing spec's C16 recorded that gap and T ruled on 2026-09-23 that the paragraph gets a link to a dedicated
 guide. This is that guide.
 
 **The page's differentiator is a table.** Every page competing on this subject repeats a threshold without citing
@@ -133,7 +133,7 @@ Statuses use the ledger's vocabulary (`CONFIRMED`, `READ`, `WAIVED`, `SOURCED`, 
 a machine input to `verify-content.py`. **Nothing here is sourced yet, so everything starts at `SOURCED` or `OPEN`,
 and the reading is the next step.**
 
-The floor is Ty's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
+The floor is T's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
 primary document before drafting. **Every one of the state thresholds is a number a reader acts on and a number
 that decides legality, so each one is read against its own state code — not against a summary table on a towing
 site.**
@@ -212,7 +212,7 @@ text), so the towing page's manifest entry must be re-verified after the edit, n
   `tire/wheel/axle/brake` third at 627 calls**, behind electrical and power (747) and water heater (686). The tire
   half of that category is covered by `rv-tire-replacement`; **the brake half has had no page at all**, which is
   why this is a gap rather than an addition.
-- **The page was also named twice from inside the program:** the towing spec's C16 recorded the omission and Ty
+- **The page was also named twice from inside the program:** the towing spec's C16 recorded the omission and T
   ruled on 2026-09-23 that a dedicated guide be queued, and `_todo/SITE-TODO.md` §12 logs it.
 - **No keyword-volume data supports this page and none is claimed.** Bing's keyword API was measured on 2026-09-24
   and returns **zero rows for fault-shaped long-tail terms**; the head term is a commerce wall and is not targeted.
@@ -257,7 +257,7 @@ brake assembly photograph would have to be taken, and it is not a blocker.
 7. **The cost section follows the settled convention**: relative ordering only.
 8. **The page does not publish before its review and confirm**, and its class sweep runs after verification.
 
-**For Ty: one call, and it is small.** Section 8 changes two sentences on the **already-verified towing page**,
+**For T: one call, and it is small.** Section 8 changes two sentences on the **already-verified towing page**,
 which resets that page's language verdict. If he would rather the towing page keep its verdict untouched, the link
 can go in without the prevalence correction and the correction can wait for the towing page's next pass. **The
 recommendation is to make both edits now**, because the prevalence sentence is the class he has been cutting all
@@ -380,7 +380,7 @@ has read.
 - The lane's Oregon figure (a 40 foot stop from 20 mph) **was not adopted**: this spec's own reading found 25 and
   35 feet, so neither number goes in the page until one of them is read again.
 
-## 14. The second independent pass, 2026-09-24 (bridge lane, JOB-20260924-1628, pasted by Ty)
+## 14. The second independent pass, 2026-09-24 (bridge lane, JOB-20260924-1628, pasted by T)
 
 **Verdict: CORRECTIONS NEEDED.** Every citation in Part 2 came back CONFIRMED, including the two details earlier
 lanes got wrong: it agreed that **CVC 26303 contains no 15 minute retention clause** (that is 26304 and the

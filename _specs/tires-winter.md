@@ -91,7 +91,7 @@ H2  The spring check
 | C10 | check pressure cold, before the RV has moved | definition; the placard says so | CONFIRMED |
 | C11 | "The rule that saves most people" — a heading | prevalence claim, and **one of five sitewide** (see D1) | NAMED-UNSOURCED |
 | C12 | check the pressure again before the first spring trip | practice | CONFIRMED |
-| C13 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance; fine print per Ty's ruling | CONFIRMED |
+| C13 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance; fine print per T's ruling | CONFIRMED |
 
 ## 8. Defects, ranked
 
@@ -99,7 +99,7 @@ H2  The spring check
   people"* here is the same shape as *"The rule that saves most owners"* on the battery, furnace,
   refrigerator and water heater pages. **Three of those four are verified** (fridge, water heater,
   furnace), and editing a verified page voids its verdict and costs two review rounds. **This is a
-  site-wide convention call, not a page-level edit — it goes to Ty, not to me.** My recommendation is to
+  site-wide convention call, not a page-level edit — it goes to T, not to me.** My recommendation is to
   fix it on unverified pages as they are drafted and leave the verified three alone, because six review
   rounds for a heading is a poor trade; the alternative is a deliberate sweep if uniformity matters more.
 - **D2 — two figures for one rule** (C1's 1 psi and C2's 1 to 2 psi). The meta description promises "the
@@ -125,4 +125,4 @@ January to May 2026 (RVBusiness / Specialized Dispatch Services, 2026-06-19).
 1. **The two-problem framing stays**: cold makes pressure fall, and a loaded tire takes a set.
 2. **The title and H1 stay** (see §2).
 3. **The age thread stays** — it shares sources with the tire page and they agree.
-4. **D1 goes to Ty** rather than being decided here, because it spans verified pages.
+4. **D1 goes to T** rather than being decided here, because it spans verified pages.

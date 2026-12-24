@@ -1,6 +1,6 @@
 # SPEC: `manuals/start-here.html`
 
-**Written:** 2026-09-24 · **Status:** spec written, awaiting Ty on the one structural call · **Twenty-first spec, and the fourth page that does not exist yet**
+**Written:** 2026-09-24 · **Status:** spec written, awaiting T on the one structural call · **Twenty-first spec, and the fourth page that does not exist yet**
 **Template:** mirrors `_specs/rv-slide-out-not-working.md`, with one difference: this page's open question is not about
 its copy but about **where it lives**, so section 9 is a decision rather than a checklist.
 
@@ -120,7 +120,7 @@ H2  Related guides
 Statuses use the ledger's vocabulary (`CONFIRMED`, `READ`, `WAIVED`, `SOURCED`, `OPEN`).
 
 **This page's claims list is short, and that is the point.** A hub that restates sourced material creates a second
-place for it to drift. The floor is Ty's scoping rule — every claim carrying a **number** or a **safety step** is
+place for it to drift. The floor is T's scoping rule — every claim carrying a **number** or a **safety step** is
 read or belongs to a page that read it.
 
 | # | Claim | Source it should carry | Status |
@@ -165,16 +165,16 @@ honest reason matters.
   one is still worth reading, because the order and the *what can wait* are not published anywhere else that is
   sourced. It is also the page that gives the existing 17 guides one internal link each, which is the one
   internal-linking rule the GEO research found actually documented.
-- **The evidence asymmetry is real and Ty should see it:** **buying-used inspection is the loudest measured
+- **The evidence asymmetry is real and T should see it:** **buying-used inspection is the loudest measured
   unmapped topic at 12 distinct threads (stage 1)**, and it has no page either. **The recommendation is to keep
   this page where his build order put it** — the hub multiplies the guides that already exist, and the inspection
   checklist is the next one after it — **but the order is his, and this line is the reason to revisit it if he
   wants the louder topic first.**
 - **Siblings:** all 17 guides, and `manuals/index.html`.
 
-## 9. Where this page lives: RULED — the manuals section, as a pinned block (Ty, 2026-09-24)
+## 9. Where this page lives: RULED — the manuals section, as a pinned block (T, 2026-09-24)
 
-**Ty's ruling:** *"I think it should be like a pinned section in the manuals, as it doesn't deserve its own slot on
+**T's ruling:** *"I think it should be like a pinned section in the manuals, as it doesn't deserve its own slot on
 the nav bar but we can definitely use CTA's to link to it further. and when I say pinned i mean it should be near
 the top and a bit more visually distinct, maybe bolded?"*
 
@@ -235,7 +235,7 @@ in the set because it is not corpus-driven:**
 5. **The electrical diagram is planned; no other diagram is.**
 6. **The spokes are deferred and the reason is recorded**, so a later session does not build nine thin pages.
 7. **The page does not publish before its review and confirm**, and its class sweep runs after verification.
-8. **Placement is settled by Ty's ruling in section 9**: the manuals section, as a pinned block above the tiles,
+8. **Placement is settled by T's ruling in section 9**: the manuals section, as a pinned block above the tiles,
    with CTAs pointing at it and no nav entry.
 
 ## 12. State at handoff
@@ -245,7 +245,7 @@ Spec written 2026-09-24, **placement ruled the same afternoon**, so this spec is
 the page, because a pinned block that points at a page nobody has written is the dead link this site's own rules
 forbid.
 
-## 13. The independent pass, 2026-09-24 (AI Studio, JOB-20260924-1610, pasted by Ty)
+## 13. The independent pass, 2026-09-24 (AI Studio, JOB-20260924-1610, pasted by T)
 
 **Verdict from the lane: CORRECTIONS NEEDED, and it was right about all of it.** Note what this lane did differently
 from the three that came before: it **named no false accusation and invented no quotation**, and every finding was

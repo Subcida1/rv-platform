@@ -98,7 +98,7 @@ Name the specific gap. If it helps, quote the part of the page that leaves you u
 
 ## Part 4 - does this read as native English
 
-Ty, 2026-10-09: "ensure our content is written to be english native, go through everything."
+T, 2026-10-09: "ensure our content is written to be english native, go through everything."
 
 Read the page as a native speaker of English would, and flag any sentence that makes you pause
 because it does not sound like something a person who grew up with the language would write. Look

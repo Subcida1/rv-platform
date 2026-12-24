@@ -250,7 +250,7 @@ publication and a page has to be aged before its season arrives.** This is why t
 water heater: water heater carries more calls (686 against the furnace's share of the top ten) but its
 peak is May, and it is next in line.
 
-## 10. Decisions made, and the one thing for Ty
+## 10. Decisions made, and the one thing for T
 
 **Mine, and recorded so they are not re-litigated:**
 
@@ -265,7 +265,7 @@ peak is May, and it is next in line.
    and Suburban's manuals publish flow charts rather than an LED chart. Dropping the "which is a
    reliable sign they were generated" clause removes an argument about our credibility.
 
-**For Ty, because it changes what the page offers:** the repair-price block (C52). Four installed-price
+**For T, because it changes what the page offers:** the repair-price block (C52). Four installed-price
 ranges rest on "RV service companies" — no named source, and the page is honest that no maker or agency
 publishes pricing. **My recommendation: cut the numbers and keep the shape of the advice** (which jobs
 are parts-cheap and labour-heavy, and that access drives the labour), unless he knows a named published
@@ -328,7 +328,7 @@ document against a control datasheet, and the page shows the disagreement rather
 | 4 | a sentence whose subject was our other guide | **Applied.** It now walks the electrical path, with the internal link kept. |
 | 5 | "each figure below says which maker and which board it came from" | **Applied.** Now about matching a figure to the board in the unit. |
 | 6 | "Original diagram, OriginRV" in two captions | **Applied.** Both removed. |
-| 7 | three self-referential fragments | **Two applied.** "A Suburban warning worth repeating" became "Suburban's warning states", and the "where bad information is most common" clause became a statement about boards. **The third — the "Last reviewed… against the sources listed below" line — is held**, because that line is identical on all seventeen guides and changing one page's metadata is worse than the claim it removes. It goes to Ty as a site-wide decision. |
+| 7 | three self-referential fragments | **Two applied.** "A Suburban warning worth repeating" became "Suburban's warning states", and the "where bad information is most common" clause became a statement about boards. **The third — the "Last reviewed… against the sources listed below" line — is held**, because that line is identical on all seventeen guides and changing one page's metadata is worse than the claim it removes. It goes to T as a site-wide decision. |
 | 8 | "narrows the fault instead of widening it" | **Applied.** Rewritten. |
 | 9 | the CO section omits that CO is odourless and that alarms expire | **Deferred, and it is an addition rather than a defect.** The odourless point is already on the page from the CDC sentence. The alarm-lifespan point needs a source (an alarm maker's replacement guidance, which is its own maker copy); adding an unsourced safety claim to the CO section is the one thing this page's rules exist to prevent. Queued. |
 | 10 | "the failure is in steps 2 to 5" | **Applied.** If the blower runs, step 2 has passed: now steps 3 to 5. |

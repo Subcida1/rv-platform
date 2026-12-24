@@ -222,7 +222,7 @@ def fit_note(scope, fit):
 def part_html(p):
     """One part: a closed <details> whose summary is the name, one line and its tags.
 
-    Nested lists replaced the table on 2026-12-09 (Ty: collapsing lists, no pictures, more detail on
+    Nested lists replaced the table on 2026-12-09 (T: collapsing lists, no pictures, more detail on
     the card). The `id` is the permalink and the data-* attributes are what parts.js filters on.
     `fails` and `demand` are never read here.
     """
@@ -397,7 +397,7 @@ def build():
             out.append(part_html(dict(p, _system=s["key"])) + "\n")
         out.append("  </details>\n")
     out.append("  </div>\n</div>\n</div>\n")
-    # THE CROSS-LINK STRIP. Ty, 2026-10-14: "Hub cross-link silos (tools/directory/manuals hubs
+    # THE CROSS-LINK STRIP. T, 2026-10-14: "Hub cross-link silos (tools/directory/manuals hubs
     # have zero links to each other) -- Okay, lets provide that, Interlink all of these areas.
     # The interlinking of the website is going to be one of the keypoints, as it allows anyone to
     # trouble shoot and problem solve on the go, or explore and learn easily."
@@ -406,7 +406,7 @@ def build():
     # its own four sentences, naming the other four areas and what each one is for.
     # WRAPPED IN A SECTION, because a bare card here is a direct child of <main> and has no
     # content column: it renders flush against the left edge of the viewport at full width.
-    # Ty found it on 2026-10-15 -- "its aligned left, al the way on the edge of the page, it
+    # T found it on 2026-10-15 -- "its aligned left, al the way on the edge of the page, it
     # looks wAY out of place like a CSS error" -- on three hubs at once. The manuals generator
     # has always wrapped its copy; this one and the two hand-written hubs had not.
     out.append('  <div class="sec pb-60">\n'

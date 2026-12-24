@@ -10,9 +10,9 @@ window.RV_CONFIG = {
  tag: 'Every mile of the RV life, one toolkit.',
  },
  contact: {
- email: 'contact@originrv.com', // Cloudflare Email Routing forwards this to Ty's inbox
+ email: 'contact@originrv.com', // Cloudflare Email Routing forwards this to T's inbox
  // Claim form endpoint: the Worker's POST /claim route (workers/claim-form.js).
- // It writes the claim row, emails Ty, and (once RESEND_API_KEY is set) sends the
+ // It writes the claim row, emails T, and (once RESEND_API_KEY is set) sends the
  // claimant a confirmation link. Leave it EMPTY and the card falls back to a
  // mailto handoff, so shipping with it blank is inert rather than broken.
  claimEndpoint: 'https://originrv.com/api/claim',
@@ -57,7 +57,7 @@ window.RV_CONFIG = {
  showSignin: false,
  /* All routes in one place, add a page here and the nav/footer follow.
     home is EMPTY on purpose: the homepage is the site root, so its links render
-    as "/" rather than "/index.html". Ty, 2026-09-22: "whenever we go to the home
+    as "/" rather than "/index.html". T, 2026-09-22: "whenever we go to the home
     page were just at the home page not using the index.html thing." R('') is
     handled in site.js.
     EXTENSIONLESS (2026-10-04). These used to carry the literal file name. GitHub
@@ -69,7 +69,7 @@ window.RV_CONFIG = {
  home: '',
  tools: 'tools/',
  calculator: 'tools/weight-calculator',
- /* THE TOOLS THE NAV DROPDOWN CARRIES. Ty, 2026-10-14: the Tools menu listed 2
+ /* THE TOOLS THE NAV DROPDOWN CARRIES. T, 2026-10-14: the Tools menu listed 2
     entries on a site with 15 tools, so 13 of them -- including all six finders --
     could only be reached through the /tools/ hub. These are the highest-demand
     ones, in the order scripts/keyword-demand.py measures them, and the hub is

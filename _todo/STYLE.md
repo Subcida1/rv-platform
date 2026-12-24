@@ -38,7 +38,7 @@ that is exactly how the site went gold once already.
 
 ## The four visual rules (2026-10-09)
 
-Ty, 2026-10-09: *"consistency is key here for our visual structure we should develop/enforce
+T, 2026-10-09: *"consistency is key here for our visual structure we should develop/enforce
 these visual rules."* Four dimensions. Each was measured on the rendered page at 360px before the
 rule was written (`node scripts/audit-style.mjs`), and each is enforced by
 `python3 scripts/check-style.py`, which runs in `ci.sh`.
@@ -137,4 +137,4 @@ finding.
   taken when this work began (`.page-head`, `.deck`, `.guide-body`, `.lead`), and each one
   cost a debugging round to find.
 - **A threshold is not a measurement.** The first warm detector required red to exceed
-  blue, so it declared the site clean while Ty could see the problem on his screen.
+  blue, so it declared the site clean while T could see the problem on his screen.

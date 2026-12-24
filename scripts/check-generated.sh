@@ -7,7 +7,7 @@
 # So this is not a fast pre-check, it is a narrow one: it answers "does every generated page
 # still match its source" and nothing else, which is the question I failed to ask three times.
 #
-# Ty, 2026-10-06, handing over an evening of tidying: "feel free to just tidy up stuff in
+# T, 2026-10-06, handing over an evening of tidying: "feel free to just tidy up stuff in
 # general". This exists because of a mistake I made THREE times in that evening, always the
 # same way and always for the same reason:
 #

@@ -233,7 +233,7 @@ def card_html(slug, title, href, copy, note, shots, id_prefix=""):
     spec = "\n".join('        <p class="t-spec-l">%s</p>' % ln for ln in lines)
     note_html = ('\n        <p class="t-note">%s</p>' % note) if note else ""
     # THE SLOT HOLDS A PHOTOGRAPH WHEN THERE IS AN HONEST ONE (2026-11-15). The tools grid stays
-    # compact -- Ty, 2026-11-13: "put them into smaller cards at fitting multiple tools onto the
+    # compact -- T, 2026-11-13: "put them into smaller cards at fitting multiple tools onto the
     # screen at once" -- so a 1:1 photo band like /guides/ uses would undo that ruling. The photo
     # lands in the same 44px chip the icon sits in, square, so nothing about the grid moves.
     photo = card_photo(slug)

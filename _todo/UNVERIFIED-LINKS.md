@@ -1,6 +1,6 @@
-# Links carrying 'this link may not work' — for Ty to check by hand
+# Links carrying 'this link may not work' — for T to check by hand
 
-Ty, 2026-10-10: "Anything with a 'this link may not work' needs to be listed for me to verify
+T, 2026-10-10: "Anything with a 'this link may not work' needs to be listed for me to verify
 and what the expected content is, we can not have any 'this link may not works' at all, thats not
 the idea behind our website, we are the authoritative source not the maybe source."
 

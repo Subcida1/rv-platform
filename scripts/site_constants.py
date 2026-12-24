@@ -292,7 +292,7 @@ GA4_BLOCK_RE = re.compile(
 # NO MARK INSIDE THE SEARCH FIELD, as of 2026-10-10.
 #
 # A road-receding mark lived here and reached the generated manuals and parts pages
-# from this constant, with the hand-written pages carrying it inline. Ty, 2026-10-10:
+# from this constant, with the hand-written pages carrying it inline. T, 2026-10-10:
 # "I also kind of don't like the little road emblem we've put on all of the search
 # bars on the left side. Maybe we should get rid of that." Removed everywhere, and
 # the verify.py check that required it is gone with it. The placeholder now says what

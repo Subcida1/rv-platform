@@ -132,7 +132,7 @@ Two further Carefree service manuals (Compass 070035-301r3, Latitude 070005-301r
 
 **This page does not rest on keyword volume, and should not be sold as if it did.** The community scan is the evidence: **17 threads** naming an awning fault across two independent communities — 11 in the forum harvest (12 boards × 3 pages, iRV2, Forest River, Air Forums) and 6 in the reddit harvest (20 queries). The forum threads are **type-neutral** (zero carry a motorhome marker, one carries a trailer marker), and the makers named — Carefree, Solera, Girard, Dometic — are fitted across trailers and motorhomes alike.
 
-**The 17 breaks down, and the split is why §12 asks about manual awnings.** Read one by one: **13 are power-awning faults** (motor arm not closing flush, will not fully retract on one end, a failed switch, a motor end-cap, a beeping sensor, LED wiring, fabric tear on a power unit, plus a mobile-tech request for a CareFree power awning), and **4 are manual or bag awning questions** (a bag awning pole, an awning crank, fabric material, and a replacement question). The page as specced answers the 13; the 4 are why the manual-awning question is put to Ty rather than decided here.
+**The 17 breaks down, and the split is why §12 asks about manual awnings.** Read one by one: **13 are power-awning faults** (motor arm not closing flush, will not fully retract on one end, a failed switch, a motor end-cap, a beeping sensor, LED wiring, fabric tear on a power unit, plus a mobile-tech request for a CareFree power awning), and **4 are manual or bag awning questions** (a bag awning pole, an awning crank, fabric material, and a replacement question). The page as specced answers the 13; the 4 are why the manual-awning question is put to T rather than decided here.
 
 **The methodological caveat, recorded because it nearly produced a wrong answer:** at 9 of 20 reddit queries the sample showed **zero** awning threads and the first draft of the scan ranked awning "forum only". At 20 of 20 it shows six. A partial harvest is not a small harvest — it is a different answer.
 
@@ -150,7 +150,7 @@ Two further Carefree service manuals (Compass 070035-301r3, Latitude 070005-301r
 - **No fuse amperage is printed**, because no maker document read gives one.
 - **The LED test leads**, because it is the only check in the whole pass that needs no meter and no tools, and it splits the fault tree in one step.
 
-## 12. Open decisions for Ty — this is the gate
+## 12. Open decisions for T — this is the gate
 
 1. **The title is 66 characters**, over the 60 the wheel-bearings spec held to. The fallback at 60 is given in §2. Which one?
 2. **Does the page cover manual awnings at all?** The scan's threads are power-awning faults, and every procedure cited here is from a power-awning manual. The Carefree Patio Awning manual covers spring and fabric replacement on manual awnings and is already read; including it widens the page but doubles the safety warnings (roller springs under extreme tension). Recommendation: **power awnings only**, with one line saying so, and a manual-awning page later if the demand appears.

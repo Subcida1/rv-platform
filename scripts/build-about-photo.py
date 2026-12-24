@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the About page photograph from the original Ty shot.
+"""Build the About page photograph from the original T shot.
 
 This is the site owner's own photograph of his own trailer, not licensed stock,
 so it carries no credit line and no licence. It is the one image on the site that

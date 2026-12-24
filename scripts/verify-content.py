@@ -37,7 +37,7 @@ SPECS = ROOT / "_specs"
 
 # ---------------------------------------------------------------- claim provenance
 #
-# Ty, 2026-09-23: "we want to make sure facts are right."
+# T, 2026-09-23: "we want to make sure facts are right."
 #
 # "Sourced" used to mean only that a name appears in the Sources block. Nobody had to OPEN it. That
 # is how the towing guide carried SAE J2807 while describing it wrongly THREE times -- every gate
@@ -69,7 +69,7 @@ CLAIM_FLOOR = ("OPEN", "SOURCED")   # a verified page may carry neither
 # principle: a paywalled standard, or a host that refuses every client we have. It must be recorded
 # with the reason in --by, and --status prints every waiver, so they cannot quietly accumulate.
 #
-# Ty's scoping rule, 2026-09-23, decides which claims have to be READ at all: read every claim that
+# T's scoping rule, 2026-09-23, decides which claims have to be READ at all: read every claim that
 # carries a NUMBER or a SAFETY STEP, and let a definition or an illustration stand without one. Both
 # were his call, after two review-cleared pages were blocked by claims nobody could open.
 
