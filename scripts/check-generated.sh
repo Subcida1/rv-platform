@@ -57,6 +57,7 @@ run "parts hub       <- _data/parts.json"       "_data/parts.json"             p
 # JSON, so a wrong JSON renders a wrong page consistently and reports clean.
 run "parts scope     <- _data/parts-scope.json" "_data/parts-scope.json"       python3 scripts/merge-parts-scope.py --check
 run "part defs       <- _data/parts-definitions.json" "_data/parts-definitions.json" python3 scripts/merge-part-definitions.py --check
+run "brand page      <- _data/brand-hubs"   "_data/brand-hubs/forest-river.json"  python3 scripts/build-brand-hub.py --check
 run "manuals pages   <- _data/manuals.json"     "_data/manuals.json"           python3 scripts/build-manuals-pages.py --check
 run "coordinate belt <- _data/listings/*.json"  "_data/listings/<state>.json"  python3 scripts/build-coords.py --check
 run "search index    <- pages, listings, guides" "assets/js/*.js"              python3 scripts/build-search-index.py --check

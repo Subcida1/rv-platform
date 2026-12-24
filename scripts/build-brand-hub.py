@@ -1,0 +1,330 @@
+#!/usr/bin/env python3
+"""Write manuals/forest-river.html from _data/brand-hubs/forest-river.json.
+
+Run: python3 scripts/build-brand-hub.py            rebuild the page from the data file
+     python3 scripts/build-brand-hub.py --check    report drift, write nothing
+     python3 scripts/build-brand-hub.py --refresh  re-read the federal recall list first
+
+The recall list goes stale. assets/js/brandhub.js hides it once "checked" is over 14 days
+old, on the reader's own clock, so no publish is ever blocked by it.
+"""
+import datetime
+import importlib.util
+import json
+import re
+import sys
+import urllib.parse
+import urllib.request
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "_data/brand-hubs/forest-river.json"
+PAGE = ROOT / "manuals/forest-river.html"
+BOOT = ROOT / "assets/js/brandhub-data.js"
+
+sys.path.insert(0, str(ROOT / "scripts"))
+spec = importlib.util.spec_from_file_location("manpages", ROOT / "scripts/build-manuals-pages.py")
+M = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(M)
+esc = M.esc
+
+TYPES = [("travel-trailer", "Travel trailer"), ("fifth-wheel", "Fifth wheel"),
+         ("toy-hauler", "Toy hauler"), ("destination", "Destination trailer"),
+         ("tent-camper", "Tent camper"), ("truck-camper", "Truck camper"),
+         ("class-a", "Class A"), ("class-b", "Camper van"), ("class-c", "Class C")]
+# Names a recall report may use instead of the model's own.
+NOT_A_FAMILY = {"Blue", "Campsite", "Cedar", "Cross", "Freedom", "No", "River", "Trail", "Work"}
+ALIASES = {"No Boundaries": "NOBO", "Evo": "Stealth (?:EVO|Evo)"}
+NOT_RV = re.compile(r"Rockport|[Cc]argo [Tt]railers|Cargo Mate|\b[Bb]us(es)?\b")
+# Names that are also everyday words match only when capitalised.
+ORDINARY = {"Acclaim", "Alta", "Beyond", "Encore", "Euro", "Force", "Fury", "Impression",
+            "Navi", "Nova", "Orion", "Pause", "Pixel", "Prism", "Pursuit", "Remote", "Rev",
+            "Rogue", "Spirit", "Surveyor", "Vibe"}
+# Palomino's lines. Some reports name only "Palomino", and several of these are filed
+# on the manual site under Forest River, so the brand field cannot be used.
+PALOMINO = ("Backpack", "PaloMini", "Puma", "Real-Lite", "Revolve", "Rogue", "SolAire")
+HOTLINES = {"888-327-4236", "800-424-9153"}
+DANGERS = {"Fire": "Fire or gas explosion", "Crash": "Crash",
+           "Fall or hit": "Falls and other injuries", "Bad air": "Sewer gas or carbon monoxide",
+           "Trapped": "Trapped inside in an emergency", "Shock": "Electric shock"}
+
+
+def danger(consequence):
+    c = consequence.lower()
+    for name, words in (("Fire", ("fire", "explosion")), ("Crash", ("crash",)),
+                        ("Bad air", ("monoxide", "sewer gas")),
+                        ("Trapped", ("exit", "evacuat", "emergency")),
+                        ("Shock", ("shock", "electrocut", "ground-fault"))):
+        if any(w in c for w in words):
+            return name
+    return "Fall or hit"
+
+
+def forms(name):
+    """A regex for a model name as reports spell it: R-Pod, R-pod, RPOD, R Pod; Dynaquest XL.
+    Capitalised forms only, so models called Force or Spirit do not match ordinary words."""
+    return r"[\s-]*".join(
+        "(?:%s)" % "|".join(sorted({re.escape(f(w)) for f in (str, str.upper, str.capitalize)}))
+        for w in re.split(r"[ -]+", name))
+
+
+def patterns(model):
+    """(names that mean this model line, family names that only might)."""
+    base = re.sub(r"( (Camping Trailer|Truck Camper|Series|Edition|Toy Hauler|Destination))+$", "", model)
+    own = "|".join(forms(part) for part in base.split("/"))
+    if base == "Shasta":
+        own = r"(?:%s)(?![\s-]*Ph(?:oe|eo)nix)" % own
+    if base == "Stealth":
+        own = r"(?:%s)(?![\s-]*(?:EVO|Evo))" % own
+    if base in ALIASES:
+        own += "|" + ALIASES[base]
+    # any shorter start of the name is a family: Puma Grand Mesa, then Puma Grand, then Puma
+    words = base.split(" ")
+    family = [" ".join(words[:n]) for n in range(len(words) - 1, 0, -1)]
+    family = [f for f in family if f not in NOT_A_FAMILY]
+    if base in ("Alpha Wolf", "Arctic Wolf"):
+        family.append("Cherokee")
+    if base == "Shasta":
+        family.append("Shasta")
+    wrap = lambda p, name: re.compile(r"\b(?:%s)\b" % p, 0 if name in ORDINARY else re.IGNORECASE)
+    brand = ["Palomino"] if base.startswith(PALOMINO) else []
+    return (wrap(own, base), [(f, wrap(forms(f), f)) for f in family],
+            [(f, wrap(forms(f), f)) for f in brand])
+
+
+def refresh(data):
+    where = ("report_received_date>='2023-01-01T00:00:00' "
+             "AND upper(manufacturer) like 'FOREST RIVER%'")
+    url = ("https://data.transportation.gov/resource/6axg-epim.json?"
+           + urllib.parse.urlencode({"$where": where, "$limit": 5000,
+                                     "$order": "report_received_date DESC, nhtsa_id DESC"}))
+    with urllib.request.urlopen(url, timeout=60) as r:
+        rows = json.load(r)
+    pats = {m["n"]: patterns(m["n"]) for m in data["models"]}
+
+    def is_rv(x):
+        text = x["defect_summary"]
+        if "Bus" in x["manufacturer"] or x["recall_type"] != "Vehicle":
+            return False
+        # a long list of lines can mention a cargo trailer too; keep it if any RV line is in it
+        return not NOT_RV.search(text) or any(p[0].search(text) for p in pats.values())
+
+    rv = [x for x in rows if is_rv(x)]
+    if len(rv) < 100:  # 156 on 2026-12-23; a short answer is a broken query, not good news
+        raise SystemExit("FAIL  only %d recalls came back; data file left alone" % len(rv))
+    recalls = {}
+    for x in rv:
+        # A notice with several numbers names several divisions or suppliers. Guessing which
+        # one is the owner's sends them to the wrong company, so show a number only when alone.
+        phones = set(re.findall(r"\d{3}-\d{3}-\d{4}", x["corrective_action"])) - HOTLINES
+        recalls[x["nhtsa_id"]] = {
+            "subject": x["subject"],
+            "date": x["report_received_date"][:10],
+            "count": int(x.get("potentially_affected") or 0),
+            "which": x["defect_summary"].split(") is recalling ")[-1],
+            "risk": x["consequence_summary"],
+            "fix": re.split(r"(?:Interim )?Owner notification|Owners may|Interim",
+                            x["corrective_action"])[0].strip(),
+            "phone": "1-" + phones.pop() if len(phones) == 1 else None,
+            "danger": danger(x["consequence_summary"]),
+        }
+    data["recalls"] = recalls
+    for m in data["models"]:
+        own, family, brand = pats[m["n"]]
+        # the remedy text sometimes names a line the summary leaves out
+        hit = lambda pat, x: (pat.search(x["defect_summary"])
+                              or re.search(pat.pattern, x["corrective_action"]))
+        m["r"] = [x["nhtsa_id"] for x in rv if hit(own, x)]
+        m["f"], m["fr"] = None, []
+        for name, pat in family:
+            more = [x["nhtsa_id"] for x in rv
+                    if hit(pat, x) and x["nhtsa_id"] not in m["r"]]
+            if more:
+                m["f"], m["fr"] = name, more
+                break
+        for name, pat in brand:
+            more = [x["nhtsa_id"] for x in rv
+                    if hit(pat, x) and x["nhtsa_id"] not in m["r"] + m["fr"]]
+            if more:
+                m["f"] = "%s or %s" % (m["f"], name) if m["f"] else name
+                m["fr"] = sorted(m["fr"] + more, key=list(recalls).index)
+    seen = {i for m in data["models"] for i in m["r"] + m["fr"]}
+    print("on no model card (%d): %s" % (len(recalls) - len(seen), " ".join(sorted(set(recalls) - seen))))
+    data["checked"] = datetime.date.today().isoformat()
+    head = {k: data[k] for k in ("checked", "warranty", "titles")}
+    lines = json.dumps(head, indent=1)[:-2]
+    lines += ',\n "models": [\n  ' + ",\n  ".join(json.dumps(m) for m in data["models"])
+    lines += '\n ],\n "recalls": {\n  ' + ",\n  ".join(
+        "%s: %s" % (json.dumps(k), json.dumps(v)) for k, v in recalls.items()) + "\n }\n}\n"
+    DATA.write_text(lines, encoding="utf-8")
+    print("recalls: %d, checked %s" % (len(recalls), data["checked"]))
+
+
+def day(iso):
+    d = datetime.date.fromisoformat(iso)
+    return "%s %d, %d" % (d.strftime("%b"), d.day, d.year)
+
+
+def years(y):
+    return y.replace("-", " to ")
+
+
+# The site's copy rule bans these marks; federal report text sometimes carries them.
+def plain(s):
+    return s.replace("\u2014", ", ").replace("\u2013", "-").replace("\u00b7", " ")
+
+
+def recall(data, rid):
+    r = data["recalls"][rid]
+    call = "<p><b>Number on this notice:</b> %s</p>" % r["phone"] if r["phone"] else ""
+    which = r["which"][:1].upper() + r["which"][1:]
+    return ('<details class="bh-recall" id="r-{id}"><summary>{ic}<span><b>{title}</b>'
+            '<span class="bh-small">{date}, {count:,} RVs</span></span></summary><div>'
+            '<p><b>Which ones:</b> {which}</p><p><b>The danger:</b> {risk}</p>'
+            '<p><b>The fix:</b> {fix}</p>{call}<p><a class="link" '
+            'href="https://www.nhtsa.gov/recalls?nhtsaId={id}">Federal report {id}</a></p>'
+            '</div></details>').format(
+                id=rid, ic=hazard(r["danger"]), title=esc(plain(data["titles"].get(rid, r["subject"]))),
+                date=day(r["date"]), count=r["count"], which=esc(plain(which)),
+                risk=esc(plain(r["risk"])), fix=esc(plain(r["fix"])), call=call)
+
+
+ICONS = {
+    "Fire": '<path d="M12 2c1 5 6 7 6 13a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 2-3 2-6 1-10z"/>',
+    "Crash": '<path d="M12 3 22 21H2z"/><path d="M12 9v6m0 3v.1"/>',
+    "Fall or hit": '<path d="M3 21h18M12 3v12m-5-5 5 5 5-5"/>',
+    "Bad air": '<path d="M3 9h11a3 3 0 1 0-3-3M3 14h15a3 3 0 1 1-3 3M3 19h7"/>',
+    "Trapped": '<rect x="5" y="3" width="14" height="18" rx="1"/><path d="m9 9 6 6m0-6-6 6"/>',
+    "Shock": '<path d="M13 2 5 14h6l-1 8 8-12h-6z"/>',
+}
+
+
+def hazard(name):
+    return ('<span class="bh-hz%s" title="%s"><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg></span>'
+            % (" bh-fire" if name == "Fire" else "", DANGERS[name], ICONS[name]))
+
+
+def page(data):
+    recalls = data["recalls"]
+    latest = list(recalls)[:10]
+    tally = Counter(r["danger"] for r in recalls.values()).most_common()
+    total = len(recalls)
+    since = min(m["y"][:4] for m in data["models"])
+    title = "Forest River Owner Manuals by Model, With Recalls"
+    desc = ("Find the owner manual for your Forest River travel trailer, fifth wheel or "
+            "motorhome, %s and newer, and see the federal recalls that name your model line" % min(m["y"][:4] for m in data["models"]))
+    url = M.SITE + "/manuals/forest-river.html"
+    schemas = [
+        {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url,
+         "description": desc, "dateModified": data["checked"], "isPartOf": M.site_schema()},
+    ]
+    groups = []
+    for key, label in TYPES:
+        items = [m for m in data["models"] if m["t"] == key]
+        if not items:
+            continue
+        links = "".join(
+            '<li><a class="link" href="%s" target="_blank" rel="noopener">%s</a> <span>%s</span></li>'
+            % (esc(m["u"]), esc(m["n"]), years(m["y"])) for m in items)
+        groups.append('<details data-type="%s"><summary>%s <span class="bh-small">%d models</span></summary>'
+                      '<ul class="bh-models">%s</ul></details>' % (key, label, len(items), links))
+    bars = "".join(
+        '<div class="bh-bar">%s<div><span>%s<b>%d</b></span><i style="width:%d%%"></i></div></div>'
+        % (hazard(k), DANGERS[k], n, round(n * 100 / tally[0][1])) for k, n in tally)
+    boot = {"checked": data["checked"], "types": TYPES,
+            "models": [[m["n"], m["t"], m["b"], m["y"], m["u"], m["r"], m["f"], m["fr"]]
+                       for m in data["models"]],
+            "recalls": {i: recall(data, i)
+                        for m in data["models"] for i in m["r"] + m["fr"]}}
+    body = """
+  <div class="wrap page-intro">
+    <div class="man-crumb"><a href="manuals/index.html">RV Manuals</a></div>
+    <h1 class="dir-title man-title">Forest River owner manuals</h1>
+    <p class="man-lede">Forest River posts owner manuals online. Pick your RV type, then your
+    model, to open the {since} and newer manuals. We also show the recalls that name that model line.</p>
+    <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on {checked_long}.</p>
+  </div>
+
+  <div class="sec pad-10-60 bh">
+    <div class="wrap">
+      <div id="bh-finder" hidden>
+        <div id="bh-types" role="group" aria-label="RV type"></div>
+        <div class="bh-pick">
+          <label for="bh-q">Your model</label>
+          <input id="bh-q" type="text" role="combobox" aria-expanded="false" aria-controls="bh-list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type a model name">
+          <ul id="bh-list" role="listbox" aria-label="Models" hidden></ul>
+        </div>
+        <p class="bh-small">Not there? <a class="link" href="https://forestriverinc.help/">Search Forest River's manual site</a>.</p>
+        <div id="bh-mine" aria-live="polite"></div>
+      </div>
+
+      <h2 class="man-h2">Every model, by RV type</h2>
+      <p class="man-status">Coachmen, Dynamax, East to West, Palomino, Prime Time and Shasta are Forest River too, so their models are here. Most links open the newest manual on Forest River's site, where older years are picked. A few older lines open the site's model picker instead.</p>
+      <div>{groups}</div>
+
+      <h2 class="man-h2">Older than {since}, and warranty</h2>
+      <p class="man-status">The model links here start at {since}. For an older RV, search <a class="link" href="https://forestriverinc.help/">Forest River's manual site</a> or call Forest River with your VIN and ask for the manual, and look up each appliance by its own label: <a class="link" href="/manuals/">fridge, furnace and water heater makers keep their own manuals</a>.</p>
+      <p class="man-status">Warranty terms depend on the type of RV and the day it was bought. <a class="link" href="{warranty}">Find your warranty version</a> on Forest River's site.</p>
+
+      <h2 class="man-h2">Check your own RV for recalls</h2>
+      <p class="man-status">A recall usually covers only some of the RVs built. Forest River or your dealer can confirm by VIN whether yours is one. On a trailer, the label is usually on the outside, front half of the left side. On a motorhome, a VIN search shows the chassis maker's recalls, such as Ford's, so search by model too.</p>
+      <p><a class="btn btn-primary" href="/tools/rv-recall-lookup">Open the Recall Lookup</a></p>
+
+      <div id="bh-recalls" data-checked="{checked}">
+        <h2 class="man-h2">The 10 latest Forest River RV recalls</h2>
+        <p class="man-status">Recall repairs are usually free, though very old units can be excluded. Federal list read on {checked_long}. Forest River has filed {total} RV recalls since January 2023. Earlier ones are not shown, and parts and chassis makers file their own. Bus, cargo trailer and commercial truck recalls are left out. A count is not a rating: bigger makers file more.</p>
+        <noscript><p class="man-status">This list was read on {checked_long}. If that was more than two weeks ago, check the <a class="link" href="https://www.nhtsa.gov/recalls">federal recall site</a>.</p></noscript>
+        {latest}
+        <h2 class="man-h2">What those {total} recalls warn about</h2>
+        <div>{bars}</div>
+      </div>
+      <p id="bh-stale" class="man-status" hidden>Our copy of the recall list is out of date, so it is hidden. <a class="link" href="https://www.nhtsa.gov/recalls">Check the federal recall site</a>.</p>
+
+      <h2 class="man-h2">Where to go next</h2>
+      <p class="man-status">Your dealer or Forest River does recall and warranty work. For everything else, <a class="link" href="/directory/">find a mobile tech or repair shop</a>. Own a different make? See <a class="link" href="/manuals/brands">manuals for every brand</a>.</p>
+    </div>
+  </div>
+""".format(since=since, groups="".join(groups), warranty=data["warranty"],
+           checked=data["checked"], checked_long=day(data["checked"]), total=total,
+           latest="".join(recall(data, i) for i in latest), bars=bars)
+    head = M.head(title, desc, url, schemas).replace(
+        'href="assets/css/style.css">', 'href="assets/css/style.css">\n  <link rel="stylesheet" href="assets/css/brandhub.css">')
+    foot = M.foot("assets/js/brandhub.js").replace(
+        '<script src="assets/js/brandhub.js">', '<script src="assets/js/brandhub-data.js"></script>\n  <script src="assets/js/brandhub.js">')
+    text = head + body + foot
+    text = M.C.qualify_fragments_in_html(M.C.pretty_urls_in_html(M.stamp_html(text)), PAGE)
+    for ch in ("\u2014", "\u2013", "\u00b7"):
+        if ch in text:
+            raise SystemExit("FAIL  %s contains a banned mark %r" % (PAGE.name, ch))
+    return text, "window.BRANDHUB=%s;\n" % json.dumps(boot, separators=(",", ":"))
+
+
+def skeleton(text):
+    """The nav, footer and review date have other owners (build-shell, sync-dates)."""
+    text = re.sub(r"(<!-- (?:nav|footer):start -->).*?(<!-- (?:nav|footer):end -->)",
+                  r"\1\2", text, flags=re.S)
+    text = re.sub(r"Last reviewed on [A-Z][a-z]+ \d{1,2}, \d{4}", "Last reviewed on <synced>", text)
+    return re.sub(r'"dateModified":\s*"[0-9-]+"', '"dateModified": "<synced>"', text)
+
+
+def main():
+    data = json.loads(DATA.read_text(encoding="utf-8"))
+    if "--refresh" in sys.argv:
+        refresh(data)
+    text, boot = page(data)
+    if "--check" not in sys.argv:
+        # the page's cache stamp is a hash of the data file, so that goes to disk first
+        BOOT.write_text(boot, encoding="utf-8")
+        text, boot = page(data)
+    if "--check" in sys.argv:
+        same = PAGE.exists() and skeleton(PAGE.read_text(encoding="utf-8")) == skeleton(text)
+        same = same and BOOT.exists() and BOOT.read_text(encoding="utf-8") == boot
+        print("brand page: %s" % ("in sync" if same else "differs from disk"))
+        raise SystemExit(0 if same else 1)
+    PAGE.write_text(text, encoding="utf-8")
+    print("wrote %s (%d KB)" % (PAGE.relative_to(ROOT), len(text) // 1024))
+
+
+if __name__ == "__main__":
+    main()

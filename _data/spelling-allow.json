@@ -2,6 +2,16 @@
   "_why": "Occurrences of a British spelling that must STAY, each with the reason. Read by scripts/check-spelling.py. An entry permits that word in that file; an entry that stops matching anything fails the gate, so this list cannot rot silently.",
   "allow": [
     {
+      "path": "manuals/forest-river.html",
+      "word": "grey",
+      "why": "The Forest River model name 'Cherokee Grey Wolf'. A maker's model name is not our spelling to change."
+    },
+    {
+      "path": "assets/js/brandhub-data.js",
+      "word": "grey",
+      "why": "The Forest River model name 'Cherokee Grey Wolf'. A maker's model name is not our spelling to change."
+    },
+    {
       "path": "assets/js/myrvdata.js",
       "word": "grey",
       "why": "Generated from _data/manuals.json: the Forest River model name 'Cherokee Grey Wolf'. A maker's model name is not our spelling to change."

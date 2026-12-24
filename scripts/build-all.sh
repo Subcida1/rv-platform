@@ -43,6 +43,9 @@ python3 scripts/build-parts-pages.py
 step "build-manuals-pages.py: the manuals pages"
 python3 scripts/build-manuals-pages.py
 
+step "build-brand-hub.py: the Forest River page"
+python3 scripts/build-brand-hub.py
+
 step "build-shell.mjs: nav, footer and breadcrumbs into every page"
 node scripts/build-shell.mjs
 
