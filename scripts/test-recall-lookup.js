@@ -129,39 +129,48 @@ check('a lower-case VIN passes', T.vinLooksSane('1fdxe4fs0kdc00000'));
   check('a null campaign does not throw', T.formatCampaign(null).campaign === '');
 })();
 
-// 7. the three render states, and the caveat the result must carry.
+// 7. the render states, and the caveat the result must carry.
 (function () {
-  const idle = T.render({ step: 'vin' });
-  check('the entry state asks for a VIN', idle.indexOf('id="rl-vin"') !== -1);
-  check('  and offers the lookup button', idle.indexOf('data-rl="decode"') !== -1);
+  check('nothing typed renders nothing', T.render() === '' && T.render({ step: 'idle' }) === '');
 
   const chassis = T.render({ step: 'result',
-    decoded: { make: 'FORD', model: 'E-450', year: '2019', kind: 'chassis', vinType: 'INCOMPLETE VEHICLE' },
+    decoded: { make: 'Ford', model: 'E-450', year: '2019', kind: 'chassis' },
     maker: null, campaigns: [{ NHTSACampaignNumber: '19V123000', Component: 'X', Summary: 'S' }],
     complaints: [] });
   check('a chassis result says the VIN is the chassis, not the coach',
         chassis.indexOf('chassis') !== -1 && chassis.indexOf('coach') !== -1);
   check('  and it carries the campaign number', chassis.indexOf('19V123000') !== -1);
-  check('  and it refuses to call the unit clear',
-        /screen, not as a clearance/i.test(chassis));
+  check('  and it refuses to call the unit clear', /screen, not as a clearance/i.test(chassis));
 
   const none = T.render({ step: 'result',
-    decoded: { make: 'JAYCO', model: 'X', year: '2020', kind: 'towable' }, maker: null,
+    decoded: { make: 'Jayco', model: 'X', year: '2020', kind: 'towable' }, maker: null,
     campaigns: [], complaints: [] });
-  check('no campaigns is stated as an answer rather than hidden',
-        /No campaigns came back/i.test(none));
+  check('no campaigns is stated as an answer rather than hidden', /No recalls came back/.test(none));
+  check('  and it is not called clear', /does not mean yours is clear/.test(none));
 
   const err = T.render({ step: 'error', message: '<script>alert(1)</script>' });
   check('an error message is escaped, not injected',
         err.indexOf('<script>alert(1)</script>') === -1 && err.indexOf('&lt;script&gt;') !== -1);
 
   const withMaker = T.render({ step: 'result',
-    decoded: { make: 'NEWMAR', model: 'X', year: '2020', kind: 'vehicle' },
+    decoded: { make: 'Newmar', model: 'X', year: '2020', kind: 'vehicle' },
     maker: { id: 'newmar', name: 'Newmar', lookup: 'https://www.newmarcorp.com/owners/safety-recalls',
              lookupNote: 'n' },
     campaigns: [], complaints: [] });
   check('a maker with its own lookup gets it linked',
         withMaker.indexOf('newmarcorp.com/owners/safety-recalls') !== -1);
+  check('  and a maker without one is sent to NHTSA', none.indexOf('href="https://www.nhtsa.gov/recalls"') !== -1);
+})();
+
+// 7b. one box takes a VIN or a year, make and model.
+(function () {
+  check('a VIN is read as a VIN', T.parseQuery(' 1fdxe4fs0kdc00000 ').vin === '1FDXE4FS0KDC00000');
+  const q = T.parseQuery('2021 jayco eagle');
+  check('year, make and model are read', q.year === '2021' && q.make === 'Jayco' && q.model === 'eagle' && !q.vin);
+  const two = T.parseQuery('Grand Design Reflection 2022');
+  check('  in any order, with a two-word make', two.year === '2022' && two.make === 'Grand Design' && two.model === 'Reflection');
+  const u = T.parseQuery('2020 Acme Roamer');
+  check('  and an unknown make is still searched', u.make === 'Acme' && u.model === 'Roamer' && u.maker === null);
 })();
 
 // 8. the Canada block degrades rather than pretending there is no Canadian data.
@@ -170,7 +179,7 @@ check('a lower-case VIN passes', T.vinLooksSane('1fdxe4fs0kdc00000'));
   check('with no snapshot the Canada block still links the real database',
         empty.indexOf('https://example.org/tc') !== -1);
   check('  and says why it is a link rather than a query',
-        /no query interface/i.test(empty));
+        /does not let a web page ask/i.test(empty));
   const some = T.canadaHtml([{ title: 'GRAND DESIGN RV issued a recall', url: 'https://x/1', date: '2026-09-24' }],
                             'https://example.org/tc');
   check('with a snapshot the records are listed', some.indexOf('https://x/1') !== -1);
@@ -185,8 +194,8 @@ if (fs.existsSync(PAGE)) {
   check('the page loads the Canada snapshot', /assets\/js\/recalls-ca\.js/.test(html));
   check('the page carries the result element', /id="rl-result"/.test(html));
   check('the page carries the Canada element', /id="rl-canada"/.test(html));
-  check('the page states the first question in its own HTML, for a reader without script',
-        /id="rl-vin"/.test(html) && /data-rl="decode"/.test(html));
+  check('the page states the question in its own HTML, for a reader without script',
+        /for="rl-q"/.test(html) && /id="rl-q"/.test(html));
   check('the page names the chassis problem in its own prose',
         /VIN belongs to that chassis|not the coach/i.test(html));
   check('the page links the recalls and bulletins page',
@@ -215,92 +224,84 @@ if (fs.existsSync(CA)) {
   check('  and it says it is generated rather than hand-written', /Generated by/.test(ca));
 }
 
-// 11. hazard tagging. The text below is verbatim from real NHTSA records, so this asserts that the
-//     tagging reads actual campaign language rather than a fixture written to make the test pass.
+// 11. worst first. The text below is verbatim from real NHTSA records.
 (function () {
-  const jayco = { NHTSACampaignNumber: '21V685000',
-    Component: 'EQUIPMENT:RECREATIONAL VEHICLE/TRAILER:LPG SYSTEMS',
-    Summary: 'equipped with Winntec model 6020 two-stage propane regulators',
+  const fire = { NHTSACampaignNumber: '21V685000', Component: 'EQUIPMENT:RECREATIONAL VEHICLE/TRAILER:LPG SYSTEMS',
     Consequence: 'Increased propane pressure can enlarge the flames in gas appliances, increasing the risk of a fire.' };
-  const t1 = T.tagsFor(jayco);
-  check('a propane regulator recall is tagged fire and propane',
-        t1.indexOf('fire') !== -1 && t1.indexOf('propane') !== -1, t1.join(','));
-
-  const hitch = { Component: 'TRAILER HITCHES',
-    Summary: 'The Gross Vehicle Weight Rating (GVWR) of the vehicle exceeds the GVWR of the trailer hitch coupler',
+  const crash = { NHTSACampaignNumber: 'B', Component: 'TRAILER HITCHES',
     Consequence: 'A trailer that detaches from the tow vehicle can increase the risk of a crash.' };
-  const t2 = T.tagsFor(hitch);
-  check('a coupler failure is tagged crash, hitch and rating',
-        t2.indexOf('crash') !== -1 && t2.indexOf('hitch') !== -1 && t2.indexOf('rating') !== -1, t2.join(','));
-  check('  and it is not tagged as a fire', t2.indexOf('fire') === -1);
-
-  const wire = { Component: 'EQUIPMENT:RECREATIONAL VEHICLE/TRAILER',
-    Summary: 'The wire supplying the 12V power for the refrigerator may have been connected incorrectly',
-    Consequence: 'the wire to melt, increasing the risk of fire' };
-  check('a singular "wire" is tagged electrical',
-        T.tagsFor(wire).indexOf('electrical') !== -1, T.tagsFor(wire).join(','));
-
-  check('a brake campaign is tagged brakes',
-        T.tagsFor({ Consequence: 'the brake caliper may drag, increasing the risk of a fire' }).indexOf('brake') !== -1);
-  check('an empty campaign carries no tags', T.tagsFor({}).length === 0);
-  check('a null campaign does not throw', T.tagsFor(null).length === 0);
-  /* NOT `instanceof RegExp`: the tool runs in a vm sandbox, so its RegExp objects come from another
-     realm and instanceof is false for every one of them. Object.prototype.toString is realm-agnostic. */
-  check('every tag has a label a reader can read',
-        T.TAGS.every((t) => !!t.id && !!t.label
-          && Object.prototype.toString.call(t.re) === '[object RegExp]'));
-  check('tagLine joins labels rather than ids', T.tagLine(['fire', 'propane']) === 'Fire risk, Propane',
-        T.tagLine(['fire', 'propane']));
-})();
-
-// 12. a campaign is a linkable address, and the tags are on it.
-(function () {
-  const html = T.campaignHtml({ NHTSACampaignNumber: '21V685000',
-    Component: 'LPG SYSTEMS', Summary: 's', Consequence: 'risk of a fire' });
-  check('a campaign carries an id so it can be linked', html.indexOf('id="c-21V685000"') !== -1);
-  check('  and the id survives escaping', html.indexOf('c-21V685000') !== -1);
-  check('  and its tags are on the element for filtering',
-        /data-tags="[^"]*fire/.test(html));
-  check('  and the tag is shown as text, never as a pill',
-        html.indexOf('tag-') === -1 && html.indexOf('Fire risk') !== -1);
-})();
-
-// 13. the result offers the hazard filter, and the buttons carry the tag they filter on.
-(function () {
+  const hurt = { NHTSACampaignNumber: 'C', Component: 'STRUCTURE', Consequence: 'increases the risk of injury' };
+  check('fire ranks above crash, crash above injury, injury above nothing',
+        T.rank(fire) < T.rank(crash) && T.rank(crash) < T.rank(hurt) && T.rank(hurt) < T.rank({}));
+  check('a null campaign does not throw', T.rank(null) === T.rank({}));
   const out = T.render({ step: 'result',
-    decoded: { make: 'JAYCO', model: 'JAY FLIGHT', year: '2022', kind: 'towable' }, maker: null,
-    campaigns: [
-      { NHTSACampaignNumber: 'A', Component: 'LPG SYSTEMS', Summary: 's', Consequence: 'risk of a fire' },
-      { NHTSACampaignNumber: 'B', Component: 'STRUCTURE', Summary: 's', Consequence: 'risk of injury' }
-    ], complaints: [] });
-  check('the result summarises the hazards', /What kinds of hazard these are/.test(out));
-  check('  and says the tagging is a reading, not a verdict', /not a verdict|sorting aid/i.test(out));
-  check('  and the filter buttons carry their tag', out.indexOf('data-rl-tag="fire"') !== -1);
-  check('  and there is a show-all control', /data-rl-tag=""/.test(out));
-  check('  and the counts are shown', /Fire risk \(1\)/.test(out));
-
-  const none = T.render({ step: 'result',
-    decoded: { make: 'X', model: 'Y', year: '2020', kind: 'towable' }, maker: null,
-    campaigns: [], complaints: [] });
-  check('with no campaigns there is no hazard filter', none.indexOf('data-rl-tag') === -1);
+    decoded: { make: 'Jayco', model: 'Eagle', year: '2021', kind: 'search' }, maker: null,
+    campaigns: [hurt, crash, fire], complaints: [] });
+  check('the list is worst first',
+        out.indexOf('id="c-21V685000"') < out.indexOf('id="c-B"') && out.indexOf('id="c-B"') < out.indexOf('id="c-C"'));
+  check('  and the counts are shown', /1 with fire risk/.test(out) && /1 with crash risk/.test(out));
+  check('  and says the sorting is ours', /Sorted by us/.test(out));
+  check('a propane component reads in plain words', T.partName(fire.Component) === 'Propane system');
+  check('an NHTSA date is day first', T.niceDate('02/09/2021') === 'Sep 2, 2021', T.niceDate('02/09/2021'));
 })();
 
-// 14. the directory CTA on a result with campaigns (quick wins #17, 2026-10-16).
+// 12. a campaign is a linkable address with its report.
+(function () {
+  const html = T.campaignHtml({ NHTSACampaignNumber: '21V685000', Component: 'LPG SYSTEMS',
+    Summary: '<b>s</b>', Consequence: 'risk of a fire' });
+  check('a campaign carries an id so it can be linked', html.indexOf('id="c-21V685000"') !== -1);
+  check('  and links its federal report', html.indexOf('nhtsaId=21V685000') !== -1);
+  check('  and escapes the record text', html.indexOf('<b>s</b>') === -1);
+})();
+
+// 14. the directory link on a result with campaigns (quick wins #17, 2026-10-16).
 (function () {
   const withCampaigns = T.render({ step: 'result',
-    decoded: { make: 'JAYCO', model: 'JAY FLIGHT', year: '2022', kind: 'towable' }, maker: null,
+    decoded: { make: 'Jayco', model: 'Jay Flight', year: '2022', kind: 'towable' }, maker: null,
     campaigns: [{ NHTSACampaignNumber: 'A', Component: 'LPG SYSTEMS', Summary: 's', Consequence: 'risk of a fire' }],
     complaints: [] });
   check('a result with campaigns offers the directory for the repair work',
-        /Getting the work done/.test(withCampaigns) && withCampaigns.indexOf('href="/directory/"') !== -1);
+        /What to do/.test(withCampaigns) && withCampaigns.indexOf('href="/directory/"') !== -1);
   check('  and says the repair is dealer work, free to the owner',
         /repaired by a dealer/.test(withCampaigns) && /free to the owner/.test(withCampaigns));
-
   const noCampaigns = T.render({ step: 'result',
-    decoded: { make: 'X', model: 'Y', year: '2020', kind: 'towable' }, maker: null,
-    campaigns: [], complaints: [] });
-  check('an empty result does not carry the CTA', !/Getting the work done/.test(noCampaigns));
+    decoded: { make: 'X', model: 'Y', year: '2020', kind: 'towable' }, maker: null, campaigns: [], complaints: [] });
+  check('an empty result does not carry it', !/What to do/.test(noCampaigns));
 })();
 
-console.log(failed ? '\n' + failed + ' failure(s)' : '\nRecall lookup: all checks passed');
-process.exit(failed ? 1 : 0);
+// 15. the misses the 2026-12-23 review found.
+(function () {
+  check('a 17-character name with a year is not a VIN', !T.parseQuery('Winnebago View 2021').vin);
+  check('a spaced name with an O is not a VIN', !T.parseQuery('Jayco Greyhawk 29MV').vin);
+  check('  and zero results is never announced as clear',
+        /does not mean yours is clear.*incomplete/.test(T.statusLine({ campaigns: [], partial: true })));
+  check('two years with neither first is not guessed', T.parseQuery('Lance 1995 2020').twoYears === true);
+  check('  and a leading year wins', T.parseQuery('2020 Lance 1995').year === '2020');
+  check('an unknown two-word make is asked as two words',
+        T.pairsFor(T.parseQuery('2010 Holiday Rambler Ambassador')).some((p) => p[0] === 'HOLIDAY RAMBLER' && p[1] === 'Ambassador'));
+  check('carbon monoxide and shock rank above crash',
+        T.rank({ Consequence: 'carbon monoxide poisoning' }) < T.rank({ Consequence: 'a crash' })
+        && T.rank({ Consequence: 'electric shock' }) < T.rank({ Consequence: 'a crash' }));
+  const wb = T.render({ step: 'result', decoded: { make: 'Winnebago', model: 'Minnie', year: '2021', kind: 'search' },
+    maker: T.resolveMake('winnebago'), campaigns: [], complaints: [], partial: true });
+  check('Winnebago sends the main button to NHTSA', />Check my VIN with NHTSA</.test(wb));
+  check('a partial answer says so', /may be incomplete/.test(wb));
+})();
+
+(async function () {
+  // every maker name is asked and merged; a failure is never a silent "no recalls"
+  sandbox.fetch = async (url) => {
+    if (url.indexOf('make=DOWN') !== -1) throw new Error('down');
+    const id = /make=THOR&/.test(url) ? ['A', 'B'] : ['A'];
+    return { ok: true, json: async () => ({ results: id.map((n) => ({ NHTSACampaignNumber: n })) }) };
+  };
+  const both = await T.askAll([['THOR MOTOR COACH', 'X'], ['THOR', 'X']], '2016');
+  check('recalls under a second maker name are not missed', both.campaigns.length === 2 && !both.partial);
+  const part = await T.askAll([['THOR', 'X'], ['DOWN', 'X']], '2016');
+  check('a failed name marks the list incomplete', part.partial === true);
+  const none = await T.askAll([['DOWN', 'X']], '2016').then(() => false, () => true);
+  check('all requests failing is an error', none);
+
+  console.log(failed ? '\n' + failed + ' failure(s)' : '\nRecall lookup: all checks passed');
+  process.exit(failed ? 1 : 0);
+})();

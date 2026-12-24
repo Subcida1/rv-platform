@@ -1641,10 +1641,10 @@
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "46a2a72e1388fb98",
+    "hash": "eb815d4caec9eddc",
     "status": "verified",
-    "verified_by": "Recall repairs not always free, per 49 USC 30120(g), 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its wording applied. No spec, waived as before",
-    "verified_at": "2026-12-21",
+    "verified_by": "Recall page rebuild, 2026-12-23 by Sonnet 5.6, checked by a separate no-context Sonnet reviewer; findings fixed. Pre-existing claims on the 60-day mail notice and maker pages not reopened. No spec, waived as before on 2026-12-21",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
