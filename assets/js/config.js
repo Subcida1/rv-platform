@@ -15,11 +15,11 @@ window.RV_CONFIG = {
  // It writes the claim row, emails Ty, and (once RESEND_API_KEY is set) sends the
  // claimant a confirmation link. Leave it EMPTY and the card falls back to a
  // mailto handoff, so shipping with it blank is inert rather than broken.
- claimEndpoint: 'https://originrv-claim.ty-g-brandes.workers.dev/claim',
+ claimEndpoint: 'https://originrv.com/api/claim',
  // The confirm route, on the same Worker. Kept beside the claim endpoint rather than
  // derived from it by string surgery, so emptying one cannot silently leave the other
  // pointing at a Worker that is not deployed.
- claimConfirmEndpoint: 'https://originrv-claim.ty-g-brandes.workers.dev/claim/confirm',
+ claimConfirmEndpoint: 'https://originrv.com/api/claim/confirm',
  // The pre-Phase-1 route (POST to the bare Worker URL) was RETIRED 2026-11-27, the
  // day /claim went live: kept as a fallback it converted a refused claim into a
  // silent email, so the page could say "sent" for a request that got no row and no
@@ -37,14 +37,14 @@ window.RV_CONFIG = {
    Leave this EMPTY and nothing is counted: finder.js checks it before it sends
    anything, so shipping with it blank is inert rather than broken. Fill it in
    the same day the Worker is deployed, not before. */
- countEndpoint: 'https://originrv-claim.ty-g-brandes.workers.dev/c',
+ countEndpoint: 'https://originrv.com/api/c',
  /* Where the visitor is, by state, from the IP Cloudflare already saw. Used ONLY to
     break a tie when a town name exists in several states ("Crescent City" is FL, CA
     and IL): the resolver offers the reader's own state first instead of whichever
     state the place table happens to list first. It returns a state code and no IP,
     and a blank value here simply means the reader gets the unambiguous answer and
     can use "Use my location" for a precise one. */
- whereEndpoint: 'https://originrv-claim.ty-g-brandes.workers.dev/where',
+ whereEndpoint: 'https://originrv.com/api/where',
  domain: {
  canonical: 'https://originrv.com', // live domain (also in sitemap.xml, robots.txt, and per-page canonicals)
  live: 'https://originrv.com' // github.io redirects here now that the CNAME is set

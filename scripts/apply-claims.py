@@ -46,7 +46,7 @@ from typing import NoReturn
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "_data", "claims.json")
 IMGDIR = os.path.join(ROOT, "assets", "img", "listings")
-DEFAULT_URL = "https://originrv-claim.ty-g-brandes.workers.dev/claim/export"
+DEFAULT_URL = "https://originrv.com/api/claim/export"
 TOKEN_FILE = os.path.expanduser("~/.config/originrv/read-token")
 
 # The display size a listing card needs. 960 is the widest a card image is ever

@@ -31,6 +31,11 @@
   // error.
   "name": "originrv-claim",
   "main": "claim-form.js",
+  // The site calls the Worker on its own domain. workers_dev must stay
+  // explicit: adding routes turns the old address off by default, and pages
+  // already open in a browser still use it.
+  "routes": [{ "pattern": "originrv.com/api/*", "zone_name": "originrv.com" }],
+  "workers_dev": true,
   "compatibility_date": "2026-09-21",
   // Once a day, 17:00 UTC (10am Pacific): the confirm reminders.
   "triggers": { "crons": ["0 17 * * *"] },
