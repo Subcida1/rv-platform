@@ -105,8 +105,14 @@ def patterns(model):
 
 
 def get(url):
-    with urllib.request.urlopen(url, timeout=60) as r:
-        return json.load(r)
+    for wait in (30, 120, None):  # the federal server throws the odd 503
+        try:
+            with urllib.request.urlopen(url, timeout=60) as r:
+                return json.load(r)
+        except OSError:
+            if wait is None:
+                raise
+            time.sleep(wait)
 
 
 def fail(why):
