@@ -1223,9 +1223,18 @@ function footLogoHTML() {
  var busy = false;
  /* ---------- after a claim is received ----------
     The toast goes away after a few seconds, so this stays: a notice under the button,
-    and every field and tab greyed and locked so it reads as done. `busy` stays set. */
- function showSent(btn) {
+    and every field and tab greyed and locked so it reads as done. `busy` stays set.
+    The browser remembers it for a week so a reload does not reopen the form. That stops
+    casual resends only; Turnstile and the Worker's rate limits are the spam protection.
+    Only the business name and intent are saved, never the person's email. */
+ var SENT_KEY = 'rv-claim-sent', SENT_MS = 7 * 864e5;
+ function showSent(btn, saved) {
    var card = claimCard(form), i, els;
+   var isNew = saved ? saved.k === 'new' : kindNow() === 'new';
+   var name = saved ? saved.n : val('cl-name');
+   if (!saved) {
+     try { localStorage.setItem(SENT_KEY, JSON.stringify({ n: name, k: isNew ? 'new' : 'claim', t: Date.now() })); } catch (e) {}
+   }
    busy = true;
    els = card.querySelectorAll('input, select, textarea, button');
    for (i = 0; i < els.length; i++) els[i].disabled = true;
@@ -1235,8 +1244,8 @@ function footLogoHTML() {
    var box = document.createElement('div'), head = document.createElement('strong'), text = document.createElement('p');
    box.className = 'claim-sent';
    box.setAttribute('role', 'status');
-   head.textContent = (kindNow() === 'new' ? 'Your business has been submitted' : 'Your claim has been submitted');
-   text.textContent = val('cl-name') + '. We email ' + val('cl-email') +
+   head.textContent = (isNew ? 'Your business has been submitted' : 'Your claim has been submitted');
+   text.textContent = name + '. We email ' + (saved ? 'you' : val('cl-email')) +
      ' to confirm it is you, then a person checks it before anything changes on the site.';
    box.appendChild(head);
    box.appendChild(text);
@@ -1322,6 +1331,11 @@ function footLogoHTML() {
  }
  });
  });
+ // Last, after the form has painted itself, so nothing re-labels the locked button.
+ try {
+   var saved = JSON.parse(localStorage.getItem(SENT_KEY));
+   if (saved && Date.now() - saved.t < SENT_MS) showSent(form.querySelector('#cl-submit'), saved);
+ } catch (e) {}
  }
 
  /* ---------- print: open every <details> so nothing is lost on paper ---------- */
