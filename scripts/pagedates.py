@@ -66,6 +66,8 @@ def substantive(rel, parent, sha):
         s = re.sub(r"\?v=[0-9a-f]{8}", "", s)
         # 5. THE ROBOTS TAG (2026-12-23). Nothing a reader can see.
         s = re.sub(r'<meta name="robots"[^>]*>', "", s)
+        # 6. WEEKLY RECALL REFRESH. Federal values a robot filled in; nobody reviewed anything.
+        s = re.sub(r"<!--feed-->.*?<!--/feed-->", "", s, flags=re.S)
         # REMOVE ALL WHITESPACE, do not collapse it: splitting a line, as the callout fix did on 37
         # guides, is not a change a reader can see.
         return re.sub(r"\s+", "", s)
@@ -74,7 +76,7 @@ def substantive(rel, parent, sha):
         return subprocess.run(["git", "show", "%s:%s" % (commit, rel)],
                               cwd=ROOT, capture_output=True, text=True).stdout
 
-    # 6. ADDING a plain internal link around words already there checks no claim, so it does not
+    # 7. ADDING a plain internal link around words already there checks no claim, so it does not
     # count (2026-12-23). Removing or repointing one does: it may be a corrected safety link.
     link = r'<ahref="/[^"]*">'
     old, new = norm(at(parent)), norm(at(sha))

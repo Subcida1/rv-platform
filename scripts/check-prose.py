@@ -272,6 +272,7 @@ def visible_text(path):
     # the shell is navigation and is checked elsewhere; a hit inside it is one hit, not 118
     t = re.sub(r"<!--\s*nav:start\s*-->.*?<!--\s*nav:end\s*-->", " ", t, flags=re.S | re.I)
     t = re.sub(r"<!--\s*footer:start\s*-->.*?<!--\s*footer:end\s*-->", " ", t, flags=re.S | re.I)
+    t = re.sub(r"<!--feed-->.*?<!--/feed-->", " ", t, flags=re.S)  # federal text
     t = re.sub(r"<!--.*?-->", " ", t, flags=re.S)
     t = re.sub(r"<[^>]+>", " ", t)
     t = (t.replace("&amp;", "&").replace("&#8594;", "->").replace("&nbsp;", " ")

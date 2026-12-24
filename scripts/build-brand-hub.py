@@ -5,6 +5,14 @@ Run: python3 scripts/build-brand-hub.py            rebuild the page from the dat
      python3 scripts/build-brand-hub.py --check    report drift, write nothing
      python3 scripts/build-brand-hub.py --refresh  re-read the federal recall list first
 
+--refresh covers every file in _data/brand-hubs/ and stops, writing nothing, if the federal
+answer looks wrong. .github/workflows/recall-refresh.yml runs it weekly. The page builder
+below is still Forest River only; a second brand needs its own page.
+
+Values the refresh fills in are wrapped in <!--feed--> marks. The content gate and the review
+date skip them: they are federal text and counts, and `--check` in ci.sh proves they match the
+data file.
+
 The recall list goes stale. assets/js/brandhub.js hides it once "checked" is over 14 days
 old, on the reader's own clock, so no publish is ever blocked by it.
 """
@@ -13,13 +21,16 @@ import importlib.util
 import json
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "_data/brand-hubs/forest-river.json"
+HUBS = ROOT / "_data/brand-hubs"
+DATA = HUBS / "forest-river.json"
+SOURCE = "https://data.transportation.gov/%s/6axg-epim.json"
 PAGE = ROOT / "manuals/forest-river.html"
 BOOT = ROOT / "assets/js/brandhub-data.js"
 
@@ -36,7 +47,7 @@ TYPES = [("travel-trailer", "Travel trailer"), ("fifth-wheel", "Fifth wheel"),
 # Names a recall report may use instead of the model's own.
 NOT_A_FAMILY = {"Blue", "Campsite", "Cedar", "Cross", "Freedom", "No", "River", "Trail", "Work"}
 ALIASES = {"No Boundaries": "NOBO", "Evo": "Stealth (?:EVO|Evo)"}
-NOT_RV = re.compile(r"Rockport|[Cc]argo [Tt]railers|Cargo Mate|\b[Bb]us(es)?\b")
+NOT_RV = re.compile(r"Rockport|[Cc]argo [Tt]railers|Cargo Mate|\b[Bb]us(es)?\b(?![\s-]*[Bb]ar)")
 # Names that are also everyday words match only when capitalised.
 ORDINARY = {"Acclaim", "Alta", "Beyond", "Encore", "Euro", "Force", "Fury", "Impression",
             "Navi", "Nova", "Orion", "Pause", "Pixel", "Prism", "Pursuit", "Remote", "Rev",
@@ -44,6 +55,7 @@ ORDINARY = {"Acclaim", "Alta", "Beyond", "Encore", "Euro", "Force", "Fury", "Imp
 # Palomino's lines. Some reports name only "Palomino", and several of these are filed
 # on the manual site under Forest River, so the brand field cannot be used.
 PALOMINO = ("Backpack", "PaloMini", "Puma", "Real-Lite", "Revolve", "Rogue", "SolAire")
+WARNINGS = (("do_not_drive", "Do not drive it"), ("fire_risk_when_parked", "Fire risk while parked: keep it outside and away from buildings"))
 HOTLINES = {"888-327-4236", "800-424-9153"}
 DANGERS = {"Fire": "Fire or gas explosion", "Crash": "Crash",
            "Fall or hit": "Falls and other injuries", "Bad air": "Sewer gas or carbon monoxide",
@@ -93,14 +105,34 @@ def patterns(model):
             [(f, wrap(forms(f), f)) for f in brand])
 
 
-def refresh(data):
+def get(url):
+    for wait in (30, 120, None):  # the federal server throws the odd 503
+        try:
+            with urllib.request.urlopen(url, timeout=60) as r:
+                return json.load(r)
+        except OSError:
+            if wait is None:
+                raise
+            time.sleep(wait)
+
+
+def fail(why):
+    raise SystemExit("FAIL  %s; data file and checked date left alone" % why)
+
+
+def refresh(path):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    # "checked today" must not mean "read a copy that stopped updating"
+    age = time.time() - get(SOURCE % "api/views")["rowsUpdatedAt"]
+    if age > 14 * 86400:
+        fail("the federal dataset has not been updated for %d days" % (age // 86400))
     where = ("report_received_date>='2023-01-01T00:00:00' "
-             "AND upper(manufacturer) like 'FOREST RIVER%'")
-    url = ("https://data.transportation.gov/resource/6axg-epim.json?"
-           + urllib.parse.urlencode({"$where": where, "$limit": 5000,
-                                     "$order": "report_received_date DESC, nhtsa_id DESC"}))
-    with urllib.request.urlopen(url, timeout=60) as r:
-        rows = json.load(r)
+             "AND upper(manufacturer) like '%s%%'" % data["maker"])
+    url = (SOURCE % "resource") + "?" + urllib.parse.urlencode(
+        {"$where": where, "$limit": 5000, "$order": "report_received_date DESC, nhtsa_id DESC"})
+    rows = get(url)
+    if len(rows) >= 5000:
+        fail("the answer hit the 5000 row limit, so it is cut off")
     pats = {m["n"]: patterns(m["n"]) for m in data["models"]}
 
     def is_rv(x):
@@ -111,24 +143,44 @@ def refresh(data):
         return not NOT_RV.search(text) or any(p[0].search(text) for p in pats.values())
 
     rv = [x for x in rows if is_rv(x)]
-    if len(rv) < 100:  # 156 on 2026-12-23; a short answer is a broken query, not good news
-        raise SystemExit("FAIL  only %d recalls came back; data file left alone" % len(rv))
+    # The window starts at a fixed date, so the list only grows. A recall that goes missing
+    # stops the job until a person adds its number to "withdrawn" in the data file.
+    old = data.get("recalls", {})
+    missing = set(old) - {x["nhtsa_id"] for x in rv} - set(data.get("withdrawn", []))
+    if not rv or missing:
+        fail("%d recalls came back and these we already had are missing: %s"
+             % (len(rv), " ".join(sorted(missing))))
+    since = (datetime.date.today() - datetime.timedelta(days=60)).isoformat()
+    for x in rows:
+        if x not in rv and x["report_received_date"][:10] >= since:
+            print("left out as not an RV: %s %s" % (x["nhtsa_id"], x["defect_summary"][:160]))
+    for x in rv:
+        for field in ("subject", "consequence_summary", "corrective_action"):
+            if not x.get(field, "").strip():
+                fail("recall %s has no %s" % (x["nhtsa_id"], field))
     recalls = {}
     for x in rv:
         # A notice with several numbers names several divisions or suppliers. Guessing which
         # one is the owner's sends them to the wrong company, so show a number only when alone.
         phones = set(re.findall(r"\d{3}-\d{3}-\d{4}", x["corrective_action"])) - HOTLINES
+        action = x["corrective_action"].strip()
+        fix = re.split(r"(?:Interim )?Owner notification|Owners may|Interim", action)[0].strip()
+        # the cut drops mailing details; keep everything if it would drop advice too
+        if not fix or re.search(r"(?i)\bdo not\b|\bnot to\b|\badvised\b|\bstop\b|\bshould\b", action[len(fix):]):
+            fix = action
+        warn = [label for field, label in WARNINGS if str(x.get(field, "")).lower() == "yes"]
         recalls[x["nhtsa_id"]] = {
             "subject": x["subject"],
             "date": x["report_received_date"][:10],
             "count": int(x.get("potentially_affected") or 0),
             "which": x["defect_summary"].split(") is recalling ")[-1],
             "risk": x["consequence_summary"],
-            "fix": re.split(r"(?:Interim )?Owner notification|Owners may|Interim",
-                            x["corrective_action"])[0].strip(),
+            "fix": fix,
             "phone": "1-" + phones.pop() if len(phones) == 1 else None,
             "danger": danger(x["consequence_summary"]),
         }
+        if warn:
+            recalls[x["nhtsa_id"]]["warn"] = warn
     data["recalls"] = recalls
     for m in data["models"]:
         own, family, brand = pats[m["n"]]
@@ -152,13 +204,17 @@ def refresh(data):
     seen = {i for m in data["models"] for i in m["r"] + m["fr"]}
     print("on no model card (%d): %s" % (len(recalls) - len(seen), " ".join(sorted(set(recalls) - seen))))
     data["checked"] = datetime.date.today().isoformat()
-    head = {k: data[k] for k in ("checked", "warranty", "titles")}
+    for i in recalls:
+        if i not in old:
+            print("new recall %s: %s" % (i, recalls[i]["subject"]))
+    head = {k: data[k] for k in ("maker", "checked", "reviewed", "warranty", "titles", "withdrawn") if k in data}
     lines = json.dumps(head, indent=1)[:-2]
     lines += ',\n "models": [\n  ' + ",\n  ".join(json.dumps(m) for m in data["models"])
     lines += '\n ],\n "recalls": {\n  ' + ",\n  ".join(
         "%s: %s" % (json.dumps(k), json.dumps(v)) for k, v in recalls.items()) + "\n }\n}\n"
-    DATA.write_text(lines, encoding="utf-8")
-    print("recalls: %d, checked %s" % (len(recalls), data["checked"]))
+    json.loads(lines)
+    path.write_text(lines, encoding="utf-8")
+    print("%s: %d recalls, checked %s" % (path.stem, len(recalls), data["checked"]))
 
 
 def day(iso):
@@ -170,9 +226,13 @@ def years(y):
     return y.replace("-", " to ")
 
 
+def feed(value):
+    return "<!--feed-->%s<!--/feed-->" % value
+
+
 # The site's copy rule bans these marks; federal report text sometimes carries them.
 def plain(s):
-    return s.replace("\u2014", ", ").replace("\u2013", "-").replace("\u00b7", " ")
+    return s.replace("\u2014", ", ").replace("\u2013", "-").replace("\u2012", "-").replace("\u2015", ", ").replace("\u00b7", " ")
 
 
 def recall(data, rid):
@@ -180,13 +240,14 @@ def recall(data, rid):
     call = "<p><b>Number on this notice:</b> %s</p>" % r["phone"] if r["phone"] else ""
     which = r["which"][:1].upper() + r["which"][1:]
     return ('<details class="bh-recall" id="r-{id}"><summary>{ic}<span><b>{title}</b>'
-            '<span class="bh-small">{date}, {count:,} RVs</span></span></summary><div>'
+            '<span class="bh-small">{date}, {count}</span>{warn}</span></summary><div>'
             '<p><b>Which ones:</b> {which}</p><p><b>The danger:</b> {risk}</p>'
             '<p><b>The fix:</b> {fix}</p>{call}<p><a class="link" '
             'href="https://www.nhtsa.gov/recalls?nhtsaId={id}">Federal report {id}</a></p>'
             '</div></details>').format(
                 id=rid, ic=hazard(r["danger"]), title=esc(plain(data["titles"].get(rid, r["subject"]))),
-                date=day(r["date"]), count=r["count"], which=esc(plain(which)),
+                date=day(r["date"]), count="{:,} RVs".format(r["count"]) if r["count"] else "number of RVs not given",
+                warn="".join('<b class="bh-small bh-warn">%s</b>' % esc(w) for w in r.get("warn", [])), which=esc(plain(which)),
                 risk=esc(plain(r["risk"])), fix=esc(plain(r["fix"])), call=call)
 
 
@@ -215,9 +276,11 @@ def page(data):
     desc = ("Find the owner manual for your Forest River travel trailer, fifth wheel or "
             "motorhome, %s and newer, and see the federal recalls that name your model line" % min(m["y"][:4] for m in data["models"]))
     url = M.SITE + "/manuals/forest-river.html"
+    shown = re.search(r'"dateModified":\s*"(\d{4}-\d{2}-\d{2})', PAGE.read_text(encoding="utf-8"))
+    reviewed = max(data["reviewed"], shown.group(1)) if shown else data["reviewed"]
     schemas = [
         {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url,
-         "description": desc, "dateModified": data["checked"], "isPartOf": M.site_schema()},
+         "description": desc, "dateModified": reviewed, "isPartOf": M.site_schema()},
     ]
     groups = []
     for key, label in TYPES:
@@ -243,7 +306,7 @@ def page(data):
     <h1 class="dir-title man-title">Forest River owner manuals</h1>
     <p class="man-lede">Forest River posts owner manuals online. Pick your RV type, then your
     model, to open the {since} and newer manuals. We also show the recalls that name that model line.</p>
-    <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on {checked_long}.</p>
+    <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on {reviewed_long}.</p>
   </div>
 
   <div class="sec pad-10-60 bh">
@@ -273,11 +336,13 @@ def page(data):
 
       <div id="bh-recalls" data-checked="{checked}">
         <h2 class="man-h2">The 10 latest Forest River RV recalls</h2>
-        <p class="man-status">Recall repairs are usually free, though very old units can be excluded. Federal list read on {checked_long}. Forest River has filed {total} RV recalls since January 2023. Earlier ones are not shown, and parts and chassis makers file their own. Bus, cargo trailer and commercial truck recalls are left out. A count is not a rating: bigger makers file more.</p>
-        <noscript><p class="man-status">This list was read on {checked_long}. If that was more than two weeks ago, check the <a class="link" href="https://www.nhtsa.gov/recalls">federal recall site</a>.</p></noscript>
-        {latest}
-        <h2 class="man-h2">What those {total} recalls warn about</h2>
-        <div>{bars}</div>
+        <p class="man-status">Recall repairs are usually free, though very old units can be excluded. Federal list read on {checked_feed}. We found {total_feed} Forest River RV recalls in the federal list since January 2023. Earlier ones are not shown, and parts and chassis makers file their own. Bus, cargo trailer and commercial truck recalls are left out. A count is not a rating: bigger makers file more.</p>
+        <p class="man-status">This list is copied automatically from federal recall data. The recall details are the government's wording, shortened, and we do not check each one. Not seeing your RV here does not mean it is clear. Check by VIN.</p>
+        <noscript><p class="man-status">This list was read on {checked_feed}. If that was more than two weeks ago, check the <a class="link" href="https://www.nhtsa.gov/recalls">federal recall site</a>.</p></noscript>
+        {latest_feed}
+        <h2 class="man-h2">What those {total_feed} recalls warn about</h2>
+        <p class="man-status">Sorted automatically by the main danger named.</p>
+        <div>{bars_feed}</div>
       </div>
       <p id="bh-stale" class="man-status" hidden>Our copy of the recall list is out of date, so it is hidden. <a class="link" href="https://www.nhtsa.gov/recalls">Check the federal recall site</a>.</p>
 
@@ -286,8 +351,9 @@ def page(data):
     </div>
   </div>
 """.format(since=since, groups="".join(groups), warranty=data["warranty"],
-           checked=data["checked"], checked_long=day(data["checked"]), total=total,
-           latest="".join(recall(data, i) for i in latest), bars=bars)
+           checked=data["checked"], reviewed_long=day(reviewed),
+           checked_feed=feed(day(data["checked"])), total_feed=feed(total),
+           latest_feed=feed("".join(recall(data, i) for i in latest)), bars_feed=feed(bars))
     head = M.head(title, desc, url, schemas).replace(
         'href="assets/css/style.css">', 'href="assets/css/style.css">\n  <link rel="stylesheet" href="assets/css/brandhub.css">')
     foot = M.foot("assets/js/brandhub.js").replace(
@@ -309,9 +375,10 @@ def skeleton(text):
 
 
 def main():
-    data = json.loads(DATA.read_text(encoding="utf-8"))
     if "--refresh" in sys.argv:
-        refresh(data)
+        for path in sorted(HUBS.glob("*.json")):
+            refresh(path)
+    data = json.loads(DATA.read_text(encoding="utf-8"))
     text, boot = page(data)
     if "--check" not in sys.argv:
         # the page's cache stamp is a hash of the data file, so that goes to disk first
