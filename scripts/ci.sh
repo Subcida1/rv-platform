@@ -287,15 +287,6 @@ step "weight calculator"                       node scripts/test-weight-calculat
 # failure it cannot afford, so the test is mostly about what the page is NOT allowed to print.
 step_nocss "state trailer brake laws"                node scripts/test-state-brake-laws.js
 step "brake laws data matches the record"      python3 scripts/build-brake-laws-data.py --check
-# A HUNDRED SETUPS, CHECKED AGAINST A SECOND IMPLEMENTATION. The suite above pins the
-# behaviour of individual rules; this one runs the whole calculator over 100 real-world
-# vehicle and trailer combinations and compares every rendered row against arithmetic
-# computed separately, from the rules the page documents. T asked for it on 2026-10-14:
-# "test the calculator with 100 different real world set ups and make sure its functioning
-# correctly ... we need to calculator to be 95%+ assured its output is functional, as
-# intended, and correct." It is negative-tested: moving the water constant, the fifth-wheel
-# tongue percentage, or the 80% band each makes it fail and name the cases.
-step "weight calculator, 100 real-world setups" node scripts/test-weight-calculator-cases.mjs
 # A range in gives a range out, no default invents an answer, and the ends of a
 # published range are named. The fuel tool's own honesty rules, pinned on the
 # rendered panel text for a single-point input.

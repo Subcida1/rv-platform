@@ -11,7 +11,7 @@ The masters are raster art, so there is no vector copy and nothing is redrawn.
 
 Outputs: favicon.ico, site.webmanifest, and in assets/img/brand/ the favicons,
 app icons, maskable icon, nav and footer logos (light and dark), the social card,
-and assets/towsafe/aistudio/originrv-logo.webp (the weight calculator's pin).
+and the favicon set.
 
 Run: python3 scripts/build-brand-assets.py && python3 scripts/stamp_assets.py
 """
@@ -165,9 +165,7 @@ def main():
         for name, w, h in (("logo-lockup", 480, 135), ("lockup-960", 960, 270)):
             logo("logo-3d%s.png" % tag, w, h).save(OUT / (name + tag + ".png"),
                                                    "PNG", optimize=True)
-    pin(512).save(ROOT / "assets" / "towsafe" / "aistudio" / "originrv-logo.webp",
-                  "WEBP", lossless=True)
-    print("  wrote  favicons, app icons, logos and the calculator pin")
+    print("  wrote  favicons, app icons, and logos")
 
     frames = [pin(n) for n in (16, 32, 48)]
     # legacy default lookup is /favicon.ico, so it lives at the site root

@@ -373,11 +373,6 @@ if r.returncode != 0:
     fails.append("runtime smoke test")
 
 print("\n=== the weight calculator's verdicts ===")
-# Nothing tested weight.js until the GCWR verdict was added on 2026-09-24, and the
-# calculator's arithmetic has to agree with the verified towing guide. This executes
-# the real file against a DOM stub and asserts the rendered verdict rows, including
-# the two cases where a row must NOT appear: no combination without a GCWR, and none
-# without a curb weight, because the total would read low and the verdict would lie.
 r = subprocess.run(["node", "scripts/test-weight-calculator.js"], capture_output=True, text=True, cwd=str(ROOT))
 for line in r.stdout.splitlines():
     if line.strip():
@@ -1285,7 +1280,7 @@ print("\n=== every class used in a page has a rule, or a js- prefix ===")
 # A class with no rule is either a typo, a leftover, or a script hook. The js- prefix
 # marks the third case, so this check needs no exception list. It has already caught
 # one real bug: a utility used in markup that was never defined in the stylesheet.
-css = "".join((ROOT / "assets" / "css" / n).read_text(encoding="utf-8") for n in ("style.css", "solar.css", "battery.css", "shore.css", "recall.css", "brandhub.css"))
+css = "".join((ROOT / "assets" / "css" / n).read_text(encoding="utf-8") for n in ("style.css", "solar.css", "battery.css", "shore.css", "recall.css", "tow.css", "brandhub.css"))
 defined = set(re.findall(r"\.([a-zA-Z][\w-]*)", css))
 orphans = {}
 for page in pages:
