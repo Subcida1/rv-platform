@@ -243,6 +243,37 @@ def sync_home_counters():
     page.write_text(html, encoding="utf-8")
 
 
+def sync_untagged():
+    """Counts in places that cannot hold a data-claim span: the nav script and the
+    meta descriptions / JSON-LD."""
+    v = C.claim_values()
+    n_tools = int(v["tools-live"])
+
+    def rewrite(rel, rx, new):
+        page = ROOT / rel
+        text = page.read_text(encoding="utf-8")
+        out, n = re.subn(rx, new, text)
+        if not n:
+            raise SystemExit("FAIL  %s: nothing matches %s" % (rel, rx))
+        if out != text:
+            page.write_text(out, encoding="utf-8")
+            print("  %s: counts updated" % rel)
+
+    rewrite("assets/js/site.js", r"var COUNTS = \{[^}]*\};",
+            "var COUNTS = {tools: %d, guides: %s, states: %s};"
+            % (n_tools, v["guides-total"], v["states-total"]))
+    rewrite("tools/index.html", r"\b[A-Z][a-z]+(?:-[a-z]+)?(?= free RV tools)",
+            C.number_word(n_tools).capitalize())
+    rewrite("directory/index.html", r"(?<=Live in all )[a-z]+(?:-[a-z]+)?(?= states)",
+            v["states-total-word-lc"])
+
+
+if "--nav-only" in sys.argv:
+    # build-all runs this before build-shell, which bakes site.js into every page.
+    sync_untagged()
+    sys.exit(0)
+
+sync_untagged()
 sync_claims()
 sync_itemlist()
 sync_home_counters()

@@ -1284,7 +1284,7 @@ def build(kind):
     put(states_js, dir_states_text(state_name, totals), read_or_empty(states_js), "state list")
     hub_text = hub.read_text(encoding="utf-8")
     put(hub, replace_between(hub_text, DM_START, DM_END, map_text(
-        "<h1>RV Repair Directory</h1>", ("/directory/#all-states", "All fifty states")), "map"),
+        "<h1>RV Repair Directory</h1>", ("/directory/#all-states", 'All <span data-claim="states-total-word-lc">%s</span> states' % C.claim_values()["states-total-word-lc"])), "map"),
         hub_text, "map")
 
     home = ROOT / "index.html"

@@ -880,7 +880,8 @@ GUIDE_URL = "manuals/start-here"
 GUIDE_CHAPTERS = [
     ("safety", "Stay safe", None),
     ("troubleshooting", "Fix a problem", None),
-    ("mistakes", "13 costly mistakes", None),
+    ("mistakes", "%d costly mistakes" % len(json.loads((ROOT / "_data" / "new-owner.json")
+                                        .read_text(encoding="utf-8"))["opener"]["items"]), None),
     ("before-delivery", "Before you take delivery", None),
     ("first-days", "Your first days", ("guide-pine-campsite", "A travel trailer camped among tall pines")),
     ("gear", "Gear to carry", None),
