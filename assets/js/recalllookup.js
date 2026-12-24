@@ -21,11 +21,11 @@
  * AND ONE THING ABOUT NHTSA's OWN SPELLINGS. One maker files recalls under several make strings:
  * Jayco appears as JAYCO, JAYCO FIFTH WHEEL and JAYCO TRAVEL TRAILER. Asking under only the first
  * silently misses campaigns, so the make map below lists every spelling a maker actually uses and
- * the tool tries each until one answers. _data/recalls.json holds that map, and
+ * the tool asks all of them. _data/recalls.json holds that map, and
  * scripts/test-recall-lookup.js holds this file and that one to the same facts.
  *
- * CANADA. Transport Canada publishes recalls as a search form and an Atom feed and sends no
- * cross-origin header at all, so a browser cannot query it. Those records are fetched on a schedule
+ * CANADA. Transport Canada has a search form, an Atom feed and an API, and sends no cross-origin
+ * header, so a browser cannot query it. Those records are fetched on a schedule
  * into assets/js/recalls-ca.js instead and read from there; if that file is missing the section
  * degrades to a link rather than pretending there is no Canadian data.
  */
@@ -103,9 +103,8 @@
   ];
 
   var CAVEAT = {
-    modelIsNotVin: 'This is a list for a make, a model and a year. A recall covers a range of VINs, and the only way to know whether yours is inside that range is to check the VIN with the maker. Treat this as a screen, not as a clearance.',
-    motorhome: 'This VIN belongs to the chassis, so the recalls below are the chassis maker\u2019s. The coach builder files its own campaigns against the coach make, and those are found by pressing Start over and searching by year, make and model rather than by this VIN.',
-    towable: 'This VIN is the trailer\u2019s own, assigned by the maker that built it, so the recalls below are the ones filed against your unit\u2019s make and model.'
+    modelIsNotVin: 'A recall covers certain VINs. Only a VIN check can say if yours is one. Treat this as a screen, not as a clearance.',
+    motorhome: 'Your VIN belongs to the chassis, so these are the chassis maker\u2019s recalls. The coach, the house part, is filed separately under the RV maker.'
   };
 
   /* ---------------- pure helpers, so the test can walk them ---------------- */
@@ -196,65 +195,52 @@
     };
   }
 
-  /* WHAT KIND OF HAZARD THIS IS, read out of the record's own words.
-   *
-   * WHY IT IS WORTH DOING. A list of twenty campaigns in the order NHTSA returns them is not something a
-   * person can act on; the question they actually have is "is any of this a fire, or a brake". NHTSA does
-   * not publish a hazard type, but it publishes the component and a consequence sentence, and both say
-   * plainly what the failure is. These are the same tags RvCrunch derives from the same text, and the
-   * patterns are the ones that site publishes.
-   *
-   * WHAT IT IS NOT. It is a reading of the text, not a classification by the agency, and it can be wrong at
-   * the edges: a summary that says "the bracket may crack, and a cracked bracket could increase the risk
-   * of a crash" gets both tags, which is correct, while a summary that mentions fire only to say there is
-   * none would be tagged anyway. The tag is a sorting aid and the page says so; the campaign text is
-   * always shown underneath it. */
+  /* WHAT KIND OF HAZARD THIS IS, read out of the record's own words. NHTSA publishes no hazard type,
+     so this is a sorting aid and the campaign's own text is always shown. Worst first. */
   var TAGS = [
-    { id: 'fire', label: 'Fire risk',
-      re: /\bfire\b|\bflames?\b|\bburn|\bignit|\boverheat|\bsmoke\b|\bthermal event/i },
-    { id: 'crash', label: 'Crash risk',
+    { id: 'fire', label: 'fire risk',
+      re: /\bfire\b|\bflames?\b|\bburn|\bignit|\boverheat|\bsmoke\b|\bthermal event|\bexplo/i },
+    { id: 'poison', label: 'carbon monoxide or shock risk',
+      re: /\bcarbon monoxide|\basphyxia|\belectric(al)? shock|\belectrocut/i },
+    { id: 'crash', label: 'crash risk',
       re: /\bcrash|\bcollision|\brollover|\bloss of control|\bcontrol of the vehicle/i },
-    { id: 'injury', label: 'Injury',
-      re: /\binjur|\bdeath\b|\bdeath(s)?\b|\bserious harm|\bfatal/i },
-    { id: 'brake', label: 'Brakes',
-      re: /\bbrake|\bcaliper|\bdrum\b|\bsurge\b/i },
-    { id: 'axle', label: 'Axle and suspension',
-      re: /\baxle|\bsuspension|\bspring\b|\bhub\b|\bwheel|\bshackle|\bequalizer\b|\bU-?bolt/i },
-    { id: 'tire', label: 'Tires',
-      re: /\btires?\b|\btread\b|\bsidewall/i },
-    { id: 'propane', label: 'Propane',
-      re: /\bpropane|\bLP[- ]?gas|\bLPG\b|\bgas leak|\bregulator\b|\bcooktop|\bfurnace\b/i },
-    { id: 'electrical', label: 'Electrical',
-      re: /\belectrical|\bshort circuit|\bwires?\b|\bwiring|\bharness|\bbattery|\bconverter|\binverter|\bsolar\b|\b12[- ]?volt|\bcircuit breaker/i },
-    { id: 'co', label: 'Carbon monoxide',
-      re: /\bcarbon monoxide|\bCO (?:alarm|detector|poisoning)/i },
-    { id: 'structure', label: 'Structure',
-      re: /\bcrack|\bfracture|\bdetach|\bseparat|\bstructural|\bcollapse|\bweld\b|\bdeform/i },
-    { id: 'slide', label: 'Slide-outs',
-      re: /\bslide[- ]?outs?\b|\bslide room|\bSchwintek\b/i },
-    { id: 'water', label: 'Water and plumbing',
-      re: /\bwater (?:leak|line|heater|tank|pump)|\bplumbing|\bPEX\b|\bfreshwater\b|\bplumb/i },
-    { id: 'hitch', label: 'Hitch and coupler',
-      re: /\bhitch|\bcoupler|\bweight.distribut|\btongue weight|\bW\.?D\.? hitch/i },
-    { id: 'rating', label: 'Weight rating and labels',
-      re: /\bweight rating|\bGVWR\b|\bGAWR\b|\bpayload\b|\bplacard|\bcertification label|\bcompliance label/i }
+    { id: 'injury', label: 'injury risk',
+      re: /\binjur|\bdeaths?\b|\bserious harm|\bfatal/i }
   ];
 
-  /* The tags a campaign carries, from its component and its own sentences. Component is read too because
-   * NHTSA files it in a structured taxonomy, e.g. "EQUIPMENT:RECREATIONAL VEHICLE/TRAILER:LPG SYSTEMS". */
-  function tagsFor(c) {
-    var f = (typeof c === 'string') ? { component: '', summary: '', consequence: c } : formatCampaign(c);
+  /* every hazard a campaign's words name, as indexes into TAGS */
+  function hazards(c) {
+    var f = formatCampaign(c);
     var hay = [f.component, f.summary, f.consequence].join(' ');
     var out = [];
-    for (var i = 0; i < TAGS.length; i++) {
-      if (TAGS[i].re.test(hay)) out.push(TAGS[i].id);
-    }
+    for (var i = 0; i < TAGS.length; i++) if (TAGS[i].re.test(hay)) out.push(i);
     return out;
   }
+  function rank(c) {
+    var h = hazards(c);
+    return h.length ? h[0] : TAGS.length;
+  }
 
-  function tagLabel(id) {
-    for (var i = 0; i < TAGS.length; i++) if (TAGS[i].id === id) return TAGS[i].label;
-    return id;
+  /* NHTSA sends DD/MM/YYYY. */
+  function niceDate(s) {
+    var m = /^(\d\d)\/(\d\d)\/(\d{4})$/.exec(s || '');
+    if (!m) return s || '';
+    return 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[m[2] - 1] + ' ' + Number(m[1]) + ', ' + m[3];
+  }
+
+  /* "EQUIPMENT:RECREATIONAL VEHICLE/TRAILER:LPG SYSTEMS" -> "Propane system" */
+  function partName(component) {
+    var t = String(component || '').split(':').pop().trim().toLowerCase();
+    if (!t) return 'Recall';
+    if (t === 'lpg systems') return 'Propane system';
+    return t.charAt(0).toUpperCase() + t.slice(1);
+  }
+
+  /* NHTSA model names are all capitals. A word with a digit in it is a code and stays. */
+  function titleCase(s) {
+    return String(s || '').toLowerCase().replace(/\S+/g, function (w) {
+      return /\d/.test(w) || w.length < 3 ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1);
+    });
   }
 
   /* A VIN is 17 characters of letters and digits, and I, O and Q are never used. */
@@ -269,42 +255,54 @@
       .replace(/"/g, '&quot;');
   }
 
+  /* What a reader typed -> { vin } or { year, maker, make, model }. */
+  function parseQuery(text) {
+    var t = String(text == null ? '' : text).trim().replace(/\s+/g, ' ');
+    var bare = t.replace(/[ -]/g, '');
+    var years = t.split(' ').filter(function (w) { return /^(19|20)\d\d$/.test(w); });
+    if (bare.length === 17 && /^[A-Z0-9]+$/i.test(bare) && /\d/.test(bare) && !years.length
+        && !(t.indexOf(' ') !== -1 && /[IOQ]/i.test(bare))) {
+      return { vin: bare.toUpperCase() };
+    }
+    /* two year-like words and neither first ("Lance 1995 2020"): do not guess */
+    if (years.length > 1 && !/^(19|20)\d\d /.test(t)) return { year: '', maker: null, make: '', model: '', twoYears: true };
+    var y = /(^| )((19|20)\d\d)( |$)/.exec(t);
+    var year = y ? y[2] : '';
+    var words = (y ? t.slice(0, y.index) + ' ' + t.slice(y.index + y[0].length) : t)
+      .split(' ').filter(Boolean);
+    for (var n = words.length; n > 0; n--) {
+      var found = namesTyped(words.slice(0, n).join(' '));
+      if (found.maker) {
+        return { year: year, maker: found.maker, make: found.maker.name, model: words.slice(n).join(' ') };
+      }
+    }
+    return { year: year, maker: null, make: words[0] || '', model: words.slice(1).join(' ') };
+  }
+
   /* ---------------- rendering ---------------- */
 
-  /* Plain text, never a pill. On this site a rounded tinted pill reads as a button, so a tag that is not
-   * clickable must not wear one. The filter controls below are buttons and do. */
-  function tagLine(ids) {
-    var out = [];
-    for (var i = 0; i < ids.length; i++) out.push(tagLabel(ids[i]));
-    return out.join(', ');
+  function icon(id) {
+    var d = { poison: '<path d="M13 3 5 14h6l-1 7 8-11h-6z"/>', fire: '<path d="M12 3c1 4 6 5 6 11a6 6 0 0 1-12 0c0-3 2-4 3-6 1 1 1 2 2 3 1-2 1-5 1-8z"/>',
+      crash: '<path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.1"/>',
+      injury: '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>' }[id]
+      || '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.1"/>';
+    return '<svg class="rc-ic rc-' + (id || 'other') + '" viewBox="0 0 24 24" aria-hidden="true">' + d + '</svg>';
   }
 
   function campaignHtml(c) {
     var f = formatCampaign(c);
-    var tags = tagsFor(c);
-    /* An id per campaign, so one recall is a linkable address: /tools/rv-recall-lookup#c-21V685000.
-     * That is the honest version of a page per recall, on a static site, without publishing thousands of
-     * thin pages that all say the same four fields. */
-    var h = '<div class="panel" id="c-' + esc(f.campaign) + '" data-tags="' + esc(tags.join(' ')) + '">';
-    if (tags.length) h += '<p class="note-sm mb-10">' + esc(tagLine(tags)) + '</p>';
-    h += '<h3>' + esc(f.component || 'Recall') + '</h3>';
-    h += '<p class="body-15">' + esc(f.summary) + '</p>';
-    if (f.consequence) h += '<p class="body-15"><b>Risk</b>: ' + esc(f.consequence) + '</p>';
-    if (f.remedy) h += '<p class="body-15"><b>Remedy</b>: ' + esc(f.remedy) + '</p>';
+    var tag = TAGS[rank(c)];
+    /* An id per campaign, so one recall is a linkable address. */
+    var h = '<article class="panel rc-card" id="c-' + esc(f.campaign) + '">';
+    h += '<div class="rc-head">' + icon(tag && tag.id) + '<h3>' + esc(partName(f.component)) + '</h3></div>';
+    if (f.summary) h += '<h4>What is wrong</h4><p>' + esc(f.summary) + '</p>';
+    if (f.consequence) h += '<h4>What can happen</h4><p>' + esc(f.consequence) + '</p>';
+    if (f.remedy) h += '<h4>The fix</h4><p>' + esc(f.remedy) + '</p>';
     h += '<p class="note-sm">Campaign <b>' + esc(f.campaign) + '</b>'
-       + (f.date ? ', filed ' + esc(f.date) : '')
-       + (f.manufacturer ? ', ' + esc(f.manufacturer) : '') + '. '
-       + '<a class="link" href="' + esc(NHTSA + '/recalls') + '" target="_blank" rel="noopener">'
-       + 'NHTSA recalls</a>, where the campaign number finds the full report.</p>';
-    h += '</div>';
-    return h;
-  }
-
-  function makerLookupHtml(m) {
-    if (!m || !m.lookup) return '';
-    return '<p class="note-sm">' + esc(m.name) + ' runs its own lookup: '
-         + '<a class="link" href="' + esc(m.lookup) + '" target="_blank" rel="noopener">'
-         + esc(m.name) + ' recall lookup</a>. ' + esc(m.lookupNote || '') + '</p>';
+       + (f.date ? ', filed ' + esc(niceDate(f.date)) : '') + '. '
+       + '<a class="link" href="https://www.nhtsa.gov/recalls?nhtsaId=' + esc(enc(f.campaign))
+       + '" target="_blank" rel="noopener">Read the federal report</a></p>';
+    return h + '</article>';
   }
 
   function canadaHtml(records, tcUrl) {
@@ -326,133 +324,101 @@
       h += '<p class="note-sm">A snapshot of Transport Canada\u2019s feed, taken when this site was '
          + 'last built. The feed itself is the live version.</p></div>';
     }
-    h += '<p class="note-sm">Transport Canada publishes no query interface and sends no '
-       + 'cross-origin header, so this page cannot ask it the way it asks NHTSA. '
+    h += '<p class="note-sm">Transport Canada does not let a web page ask its database directly, '
+       + 'the way this page asks NHTSA. '
        + '<a class="link" href="' + esc(tcUrl) + '" target="_blank" rel="noopener">Search the '
        + 'Transport Canada database</a> yourself by make, model or year.</p>';
     return h;
   }
 
-  /* render(state) -> HTML. States the page actually reaches:
-   *   {step:'vin'}                 the entry point
-   *   {step:'result', ...}         a decoded VIN with campaigns
-   *   {step:'error', message}      something failed, said plainly
-   */
+  function vinCheckHtml(m) {
+    function a(cls, url, label) {
+      return '<a class="' + cls + '" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(label) + '</a>';
+    }
+    var nhtsa = 'https://www.nhtsa.gov/recalls';
+    if (!m || !m.lookup) return '<p class="tool-save">' + a('btn btn-primary', nhtsa, 'Check my VIN with NHTSA') + '</p>';
+    var own = m.id !== 'winnebago';
+    return '<p class="tool-save">'
+      + a('btn btn-primary', own ? m.lookup : nhtsa, 'Check my VIN with ' + (own ? m.name : 'NHTSA')) + '</p>'
+      + '<p class="body-15">Also check ' + a('link', own ? nhtsa : m.lookup,
+          own ? 'NHTSA\u2019s VIN lookup' : 'Winnebago\u2019s lookup, for motorhomes') + '.</p>'
+      + (m.lookupNote ? '<p class="note-sm">' + esc(m.lookupNote) + '</p>' : '');
+  }
+
+  function twoChecksHtml(year) {
+    return '<div class="panel panel-24"><h3>A motorhome needs two checks</h3>'
+      + '<svg class="rc-rv" viewBox="0 0 320 130" role="img" aria-label="The house is one maker, the chassis under it is another">'
+      + '<path class="rc-house" d="M20 80V58l28-30h40V12h212v68z"/><path class="rc-chassis" d="M14 90h292v12H14z"/>'
+      + '<circle cx="68" cy="108" r="17"/><circle cx="246" cy="108" r="17"/></svg>'
+      + '<p>' + esc(CAVEAT.motorhome) + '</p>'
+      + '<p class="tool-save"><button class="btn btn-primary" type="button" data-rl="coach" data-year="'
+      + esc(year) + '">Now check the coach</button></p></div>';
+  }
+
+  /* The line under the box, and all a screen reader announces. Zero is never "clear". */
+  function statusLine(state) {
+    var n = state.campaigns.length;
+    return (n ? n + (n === 1 ? ' recall found.' : ' recalls found.')
+              : 'No recalls came back. This does not mean yours is clear.')
+      + (state.partial ? ' This list may be incomplete.' : '')
+      + (state.flagged ? ' The VIN was flagged, so check it.' : '')
+      + ' See below.';
+  }
+
+  /* render(state) -> HTML: {step:'result', ...} or {step:'error', message}. */
   function render(state) {
-    state = state || { step: 'vin' };
+    if (!state || state.step === 'idle') return '';
 
     if (state.step === 'error') {
-      return '<div class="panel panel-24"><h2 class="form-legend">That did not work</h2>'
-           + '<p class="body-15">' + esc(state.message) + '</p>'
-           + '<p class="note-sm">The two services this asks are federal and free, and one of them '
-           + 'is occasionally slow. Trying again usually settles it.</p>'
-           + '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" '
-           + 'data-rl="reset">Start over</button></p></div>';
+      return '<div class="panel panel-24" role="alert"><h2 class="rc-h">That did not work</h2>'
+           + '<p class="body-15">' + esc(state.message) + '</p></div>';
     }
 
-    if (state.step === 'result') {
-      var h = '<div class="panel panel-24">';
-      var who = [state.decoded.make, state.decoded.model, state.decoded.year]
-        .filter(function (x) { return !!x; }).join(' ');
-      h += '<h2 class="form-legend">' + esc(who || 'Your unit') + '</h2>';
-      if (state.decoded.kind === 'chassis') {
-        h += '<p class="body-15"><b>' + esc(state.decoded.make) + ' '
-           + esc(state.decoded.model) + '</b> is the chassis'
-           + (state.decoded.vinType ? ', decoded by the federal VIN service as ' + esc(state.decoded.vinType) : '')
-           + '.</p>';
-        h += '<p class="body-15">' + esc(CAVEAT.motorhome) + '</p>';
-      } else if (state.decoded.kind === 'towable') {
-        h += '<p class="body-15">' + esc(CAVEAT.towable) + '</p>';
-      }
-      if (state.decoded.kind === 'search' && !state.campaigns.length) {
-        h += '<p class="body-15"><b>No recalls came back for that name as typed.</b></p>';
-      } else h += '<p class="body-15"><b>' + String(state.campaigns.length) + '</b> '
-         + (state.campaigns.length === 1 ? 'recall is' : 'recalls are')
-         + ' filed against this make, model and year'
-         + (state.askedAs ? ' (asked as ' + esc(state.askedAs) + ')' : '') + '.</p>';
-      h += makerLookupHtml(state.maker);
-      h += '<p class="note-sm">' + esc(CAVEAT.modelIsNotVin) + '</p>';
-      h += '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" '
-         + 'data-rl="reset">Start over</button></p></div>';
+    var d = state.decoded, list = state.campaigns, n = list.length, i;
+    var who = [d.year, d.make, d.model].filter(function (x) { return !!x; }).join(' ');
+    var h = d.kind === 'chassis' ? twoChecksHtml(d.year) : '';
 
-      /* A RECALL IS DEALER WORK, AND THE READER MAY NOT HAVE A DEALER (quick wins #17,
-         2026-10-16). NHTSA's own guidance is to contact your local dealership. The fix is
-         usually free (49 USC 30120(g) sets the age limits); the directory is where a reader with no local dealer, or a unit
-         that cannot be driven, finds somebody. Shown only when there are campaigns: a CTA on
-         an empty result would be selling a service rather than answering a question. */
-      if (state.campaigns.length) {
-        h += '<div class="panel panel-24"><h3>Getting the work done</h3>'
-           + '<p class="body-15">A recall is repaired by a dealer, and the fix is usually free to '
-           + 'the owner. Federal law does not require a free repair if the first buyer bought the '
-           + 'vehicle or replacement equipment more than 15 calendar years before the recall notice '
-           + '(5 for tires). Get a safety recall fixed either way. If the dealer you would use is '
-           + 'far away, or the unit cannot be driven there, <a class="link" href="/directory/">the RV service '
-           + 'directory</a> lists mobile technicians and service centers by state.</p></div>';
-      }
-
-      /* The hazard summary. Four campaigns in NHTSA's order is not something a reader can act on; the
-       * question is which one is the fire. The buttons are also the filter, and they hide campaigns
-       * rather than re-rendering, so nothing is lost by looking. */
-      if (state.campaigns.length) {
-        var counts = {}, order = [], k, j;
-        for (k = 0; k < state.campaigns.length; k++) {
-          var t = tagsFor(state.campaigns[k]);
-          for (j = 0; j < t.length; j++) {
-            if (!counts[t[j]]) { counts[t[j]] = 0; order.push(t[j]); }
-            counts[t[j]]++;
-          }
-        }
-        if (order.length) {
-          h += '<div class="panel panel-24"><h3>What kinds of hazard these are</h3>';
-          h += '<p class="note-sm mb-10">Read out of each record\u2019s own text rather than classified '
-             + 'by NHTSA, so it is a sorting aid and not a verdict. Pick one to show only those.</p>'
-             + '<div class="flex gap sp-10 flex-wrap">';
-          for (j = 0; j < order.length; j++) {
-            h += '<button class="btn btn-secondary btn-sm" type="button" data-rl="filter" '
-               + 'aria-pressed="false" data-rl-tag="' + esc(order[j]) + '">'
-               + esc(tagLabel(order[j])) + ' (' + counts[order[j]] + ')</button>';
-          }
-          /* Show-all starts pressed because that is the state the list is in when it renders. */
-          h += '<button class="btn btn-secondary btn-sm" type="button" data-rl="filter" '
-             + 'aria-pressed="true" data-rl-tag="">Show all ' + state.campaigns.length + '</button>';
-          h += '</div></div>';
-        }
-      }
-
-      if (!state.campaigns.length) {
-        h += '<div class="panel"><p class="body-15">'
-           + (state.decoded.kind === 'search'
-              ? 'A misspelling or a floorplan number gives the same empty answer. Press Start over, check the spelling against your title and leave off the floorplan number. The suggestions are not always complete.'
-              : 'No campaigns came back for that combination. The maker may file under a slightly different model name, so try the year, make and model search.')
-           + ' This is not a clearance.</p></div>';
-      }
-      for (var i = 0; i < state.campaigns.length; i++) h += campaignHtml(state.campaigns[i]);
-
-      if (state.complaints && state.complaints.length) {
-        h += '<div class="panel"><h3>Owner complaints on file</h3>'
-           + '<p class="body-15">' + String(state.complaints.length)
-           + ' complaints against this make, model and year. A complaint is an owner\u2019s report and '
-           + 'not a finding, but a cluster of them is what a recall is sometimes made of.</p></div>';
-      }
-      return h;
+    h += '<div class="panel panel-24 rc-sum"><h2 class="rc-h">' + esc(who || 'Your RV')
+       + (d.kind === 'chassis' ? ' chassis' : '') + '</h2>';
+    h += n ? '<p class="rc-count"><b>' + n + '</b> ' + (n === 1 ? 'recall' : 'recalls') + ' filed</p>'
+           : '<p class="rc-count">No recalls came back for that ' + (d.kind === 'search' ? 'name as typed' : 'VIN\u2019s make and model') + '.</p>';
+    if (state.flagged) h += '<div class="rc-warn">The federal decoder flagged this VIN. Check every character before you trust this list.</div>';
+    if (state.partial) h += '<div class="rc-warn"><b>This list may be incomplete.</b> Part of the search did not answer. Try again.</div>';
+    var counts = TAGS.map(function () { return 0; });
+    for (i = 0; i < n; i++) hazards(list[i]).forEach(function (k) { counts[k]++; });
+    for (i = 0; i < TAGS.length; i++) {
+      if (counts[i]) h += '<p class="rc-head">' + icon(TAGS[i].id) + '<b>' + counts[i] + ' with ' + TAGS[i].label + '</b></p>';
     }
+    if (!n) {
+      h += '<p class="body-15">' + (d.kind === 'search'
+          ? 'A misspelling or a floorplan number gives the same empty answer. Check the spelling against your title and leave off the floorplan number.'
+          : 'The maker may file under a slightly different model name, so try your year, make and model in the box above.')
+        + '</p>';
+    }
+    h += '<div class="rc-warn"><b>This does not mean yours is ' + (n ? 'included' : 'clear') + '.</b> '
+       + esc(CAVEAT.modelIsNotVin) + '</div>';
+    h += vinCheckHtml(state.maker);
+    if (state.complaints && state.complaints.length) {
+      h += '<p class="note-sm">' + state.complaints.length + ' owner complaints are also on file. '
+         + 'A complaint is an owner\u2019s report, not a finding.</p>';
+    }
+    h += '</div>';
+    if (!n) return h;
 
-    /* step 'vin' */
-    return '<div class="panel panel-24">'
-         + '<h2 class="form-legend">What is your VIN?</h2>'
-         + '<div class="field">'
-         + '<label for="rl-vin">Your VIN, all 17 characters<span class="req">*</span></label>'
-         + '<input id="rl-vin" name="rl-vin" type="text" maxlength="17" autocomplete="off" '
-         + 'spellcheck="false" placeholder="1FDXE4FS0KDC00000" '
-         + 'aria-describedby="rl-vin-help rl-result">'
-         + '<p id="rl-vin-help" class="muted"><b>How to get it:</b> it is on the sticker in the '
-         + 'driver\u2019s door jamb on a motorhome, on the front of the trailer frame near the tongue '
-         + 'on a towable, and on the certification label carrying the weight ratings in both cases. '
-         + 'It is 17 characters and never contains the letters I, O or Q. It is decoded by the '
-         + 'federal VIN service, and nothing is sent anywhere except to that service and to NHTSA.'
-         + '</p></div>'
-         + '<button class="btn btn-primary" type="button" data-rl="decode">Look it up</button>'
-         + '</div>' + modelFormHtml();
+    h += '<h2>Worst first</h2><p class="note-sm">Sorted by us from the words in each report.</p>';
+    var sorted = list.slice().sort(function (a, b) { return rank(a) - rank(b); });
+    for (i = 0; i < n; i++) h += campaignHtml(sorted[i]);
+
+    /* A RECALL IS DEALER WORK, AND THE READER MAY NOT HAVE A DEALER (quick wins #17, 2026-10-16).
+       49 USC 30120(g) sets the age limits on the free repair. Only shown when there are recalls. */
+    h += '<div class="panel panel-24"><h3>What to do</h3><ol>'
+       + '<li>Check your VIN with the maker.</li>'
+       + '<li>Call a dealer and give them the campaign number.</li>'
+       + '<li>Get it fixed. A recall is repaired by a dealer, and the fix is usually free to the owner. '
+       + 'It may not be if the first buyer bought it more than 15 calendar years before the recall notice (5 for tires).</li></ol>'
+       + '<p class="body-15">No dealer nearby, or it cannot be driven there? <a class="link" href="/directory/">The RV service '
+       + 'directory</a> lists mobile technicians and service centers by state.</p></div>';
+    return h;
   }
 
   /* ---------------- the network half, browser only ---------------- */
@@ -471,35 +437,41 @@
     });
   }
 
-  /* Ask under each spelling the maker uses and stop at the first that answers with anything. */
-  /* Asks each name the maker files under until one has recalls. A request that fails is
-     remembered and thrown if nothing else answers with recalls: an unanswered question is
-     not "no recalls". */
-  function tryAliases(aliases, model, year) {
-    var i = 0, failed = null;
-    function complaints(make) {
-      return getJson(complaintUrl(make, model, year))
-        .then(function (d) { return (d && d.results) || []; })
-        .catch(function () { return []; });
+  /* Asks EVERY [make, model] pair and merges by campaign number. Stopping at the first that answers
+     misses recalls filed under a maker's other names. If some requests fail, `partial` is set; if they
+     fail and nothing came back, that is an error, never "no recalls". */
+  function askAll(pairs, year) {
+    var failed = null;
+    function list(url) {
+      return getJson(url).then(function (d) { return (d && d.results) || []; });
     }
-    function next() {
-      if (i >= aliases.length) {
-        if (failed) return Promise.reject(failed);
-        if (!aliases.length) return Promise.resolve({ campaigns: [], complaints: [], askedAs: null });
-        return complaints(aliases[0]).then(function (c) {
-          return { campaigns: [], complaints: c, askedAs: null };
+    return Promise.all(pairs.map(function (p) {
+      return list(recallUrl(p[0], p[1], year)).catch(function (e) { failed = e; return []; });
+    })).then(function (lists) {
+      var seen = {}, campaigns = [];
+      lists.forEach(function (l) {
+        l.forEach(function (c) {
+          if (!seen[c.NHTSACampaignNumber]) { seen[c.NHTSACampaignNumber] = 1; campaigns.push(c); }
         });
-      }
-      var make = aliases[i++];
-      return getJson(recallUrl(make, model, year)).then(function (d) {
-        var campaigns = (d && d.results) || [];
-        if (!campaigns.length) return next();
-        return complaints(make).then(function (c) {
-          return { campaigns: campaigns, complaints: c, askedAs: make };
-        });
-      }, function (e) { failed = e; return next(); });
+      });
+      if (failed && !campaigns.length) throw failed;
+      return Promise.all(pairs.map(function (p) {
+        return list(complaintUrl(p[0], p[1], year)).catch(function () { return []; });
+      })).then(function (c) {
+        return { campaigns: campaigns, partial: !!failed,
+          complaints: c.reduce(function (a, b) { return a.concat(b); }, []) };
+      });
+    });
+  }
+
+  /* An unknown maker may be two or three words ("Holiday Rambler"), so every split is asked. */
+  function pairsFor(q) {
+    if (q.maker) return q.maker.nhtsa.map(function (a) { return [a, q.model]; });
+    var words = (q.make + ' ' + q.model).split(' '), pairs = [];
+    for (var n = 1; n < words.length && n <= 3; n++) {
+      pairs.push([words.slice(0, n).join(' ').toUpperCase(), words.slice(n).join(' ')]);
     }
-    return next();
+    return pairs;
   }
 
   /* The names NHTSA files this make's recalls under, for one model year. */
@@ -524,47 +496,30 @@
     return { maker: null, aliases: [String(text).trim().toUpperCase()] };
   }
 
-  function modelFormHtml() {
-    return '<div class="panel panel-24">'
-      + '<h2 class="form-legend">Or search by year, make and model</h2>'
-      + '<p class="muted">Use this for the coach on a motorhome, or when you do not have the VIN. '
-      + 'The model year is on your registration or title, and the make and model are usually on those too.</p>'
-      + '<div class="field"><label for="rl-year">Model year</label>'
-      + '<input id="rl-year" type="text" inputmode="numeric" maxlength="4" placeholder="2021"></div>'
-      + '<div class="field"><label for="rl-make">Make</label>'
-      + '<input id="rl-make" type="text" list="rl-makes" autocomplete="off" placeholder="Winnebago">'
-      + '<datalist id="rl-makes">' + MAKERS.map(function (m) {
-          return '<option value="' + esc(m.name) + '"></option>';
-        }).join('') + '</datalist></div>'
-      + '<div class="field"><label for="rl-model">Model</label>'
-      + '<input id="rl-model" type="text" list="rl-models" autocomplete="off" placeholder="View">'
-      + '<datalist id="rl-models"></datalist>'
-      + '<p class="muted">Once the year and make are filled in, this box suggests some of the models '
-      + 'NHTSA has recalls filed under.</p></div>'
-      + '<p id="rl-search-msg" class="body-15" role="alert"></p>'
-      + '<button class="btn btn-primary" type="button" data-rl="search">Search recalls</button>'
-      + '</div>';
-  }
-
   function boot() {
     var out = document.getElementById('rl-result');
-    if (!out) return;
-    var vinInput = document.getElementById('rl-vin');
-    var busy = false;
+    var input = document.getElementById('rl-q');
+    if (!out || !input) return;
+    var drop = document.getElementById('rl-list');
+    var hint = document.getElementById('rl-hint');
+    var clear = document.getElementById('rl-clear');
+    var run = 0, typing = 0, options = [], active = -1, models = {};
 
     function showError(message) { out.innerHTML = render({ step: 'error', message: message }); }
+    function working() { out.innerHTML = '<div class="panel panel-24"><p class="body-15">Asking NHTSA.</p></div>'; }
+    function failed(mine) {
+      return function (e) {
+        if (mine === run) showError('The lookup failed: ' + (e && e.message ? e.message : String(e))
+          + '. The federal services are sometimes slow, so try again.');
+      };
+    }
 
-    /* THE RESULT IS AN ADDRESS. A lookup that cannot be linked is a lookup somebody has to repeat, and a
-     * recall is exactly the thing people send to each other. So the VIN goes in the query string once the
-     * answer is on screen, and arriving with ?vin= runs the lookup without anybody typing. The VIN is the
-     * reader's own and it is already public on the front of their trailer; it goes nowhere except to the
-     * two federal services either way. */
+    /* THE RESULT IS AN ADDRESS. A VIN goes after # so it can be shared and is never sent to us. */
     function setUrl(vin) {
       if (typeof history === 'undefined' || !history.replaceState) return;
       try {
-        var u = location.pathname + (vin ? '#vin=' + encodeURIComponent(vin) : '');
-        history.replaceState(null, '', u);
-      } catch (e) { /* a file:// page cannot rewrite its URL; nothing breaks if it cannot */ }
+        history.replaceState(null, '', location.pathname + (vin ? '#vin=' + encodeURIComponent(vin) : ''));
+      } catch (e) { /* a file:// page cannot rewrite its URL */ }
     }
 
     /* Sent before setUrl() puts the VIN in the address. Never add the VIN, make or model here. */
@@ -572,147 +527,168 @@
       if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-recall-lookup', page: location.pathname });
     }
 
-    function params() {
-      var q = (typeof location !== 'undefined') ? (location.hash.indexOf('#vin=') === 0 ? '?' + location.hash.slice(1) : location.search) || '' : '';
-      var out = {};
-      q.replace(/^\?/, '').split('&').forEach(function (pair) {
-        if (!pair) return;
-        var i = pair.indexOf('=');
-        var k = i < 0 ? pair : pair.slice(0, i);
-        var v = i < 0 ? '' : decodeURIComponent(pair.slice(i + 1).replace(/\+/g, ' '));
-        out[decodeURIComponent(k)] = v;
-      });
-      return out;
+    function show(state, vin) {
+      out.innerHTML = render(state);
+      var n = state.campaigns.length;
+      hint.textContent = statusLine(state);
+      trackResult();
+      setUrl(vin);
     }
 
-    function field(id) {
-      var el = document.getElementById(id);
-      return el ? String(el.value || '').trim() : '';
+    function search(q) {
+      var mine = ++run;
+      working();
+      askAll(pairsFor(q), q.year).then(function (res) {
+        if (mine !== run) return;
+        show({ step: 'result',
+          decoded: { make: q.maker ? q.maker.name : titleCase(q.make), model: titleCase(q.model), year: q.year, kind: 'search' },
+          maker: q.maker, campaigns: res.campaigns, complaints: res.complaints, partial: res.partial }, '');
+      }).catch(failed(mine));
     }
 
-    function search() {
-      if (busy) return;
-      var year = field('rl-year'), make = field('rl-make'), model = field('rl-model');
-      if (!/^(19|20)\d\d$/.test(year) || !make || !model) {
-        var msg = document.getElementById('rl-search-msg');
-        if (msg) msg.textContent = 'Enter a four-digit model year, a make and a model.';
-        return;
-      }
-      busy = true;
-      out.innerHTML = '<div class="panel panel-24"><p class="body-15">Asking NHTSA.</p></div>';
-      var typed = namesTyped(make);
-      tryAliases(typed.aliases, model, year).then(function (res) {
-        busy = false;
-        out.innerHTML = render({
-          step: 'result',
-          decoded: { make: make, model: model, year: year, kind: 'search' },
-          maker: typed.maker,
-          campaigns: res.campaigns,
-          complaints: res.complaints,
-          askedAs: res.askedAs
-        });
-        trackResult();
-        setUrl('');
-      }).catch(function (e) {
-        busy = false;
-        showError('The lookup failed: ' + (e && e.message ? e.message : String(e)) + '.');
-      });
-    }
-
-    out.addEventListener('keydown', function (e) {
-      if (e.key !== 'Enter' || !e.target.id) return;
-      if (e.target.id === 'rl-vin') { e.preventDefault(); decode(e.target.value); }
-      else if (/^rl-(year|make|model)$/.test(e.target.id)) { e.preventDefault(); search(); }
-    });
-
-    out.addEventListener('change', function (e) {
-      if (e.target.id !== 'rl-year' && e.target.id !== 'rl-make') return;
-      var year = field('rl-year'), make = field('rl-make');
-      var stale = document.getElementById('rl-models');
-      if (stale) stale.innerHTML = '';
-      if (!/^(19|20)\d\d$/.test(year) || !make) return;
-      modelsFor(make, year).then(function (models) {
-        var list = document.getElementById('rl-models');
-        if (!list || field('rl-year') !== year || field('rl-make') !== make) return;
-        list.innerHTML = models.map(function (m) {
-          return '<option value="' + esc(m) + '"></option>';
-        }).join('');
-      });
-    });
-
-    function decode(vinArg) {
-      if (busy) return;
-      var vin = vinArg ? String(vinArg).trim().toUpperCase()
-                       : (vinInput ? String(vinInput.value || '').trim().toUpperCase() : '');
-      if (!vin) { showError('Enter your VIN first.'); return; }
+    function decode(vin) {
+      var mine = ++run; /* first, so a bad VIN also cancels a search still running */
       if (!vinLooksSane(vin)) {
-        showError('A VIN is 17 characters and never contains the letters I, O or Q. That one is '
-                  + String(vin.length) + ' characters.');
+        showError('A VIN never contains the letters I, O or Q. Check for a 1 or a 0.');
         return;
       }
-      busy = true;
-      out.innerHTML = '<div class="panel panel-24"><p class="body-15">Decoding ' + esc(vin)
-                    + ' and asking NHTSA.</p></div>';
+      working();
       getJson(decodeUrl(vin)).then(function (d) {
         var row = (d && d.Results && d.Results[0]) || {};
         var b = branch(row);
         var year = String(row.ModelYear || '').trim();
-        var model = b.model;
-        if (!model || !year) {
-          busy = false;
-          showError('The federal decoder returned no model or model year for that VIN, so there is '
-                    + 'nothing to look a recall up under. Press Start over and search by year, make and model.');
+        if (mine !== run) return;
+        if (!b.model || !year) {
+          showError('The federal decoder returned no model or model year for that VIN. Type your year, make and model in the box above instead.');
           return;
         }
         var maker = resolveMake(b.make);
-        var aliases = aliasesFor(b.make);
-        return tryAliases(aliases, model, year).then(function (res) {
-          busy = false;
-          out.innerHTML = render({
-            step: 'result',
-            decoded: { make: b.make, model: model, year: year, kind: b.kind,
-                       vinType: String(row.VehicleType || '') + (row.BodyClass ? ', ' + row.BodyClass : ''), vin: vin },
-            maker: maker,
-            campaigns: res.campaigns,
-            complaints: res.complaints,
-            askedAs: res.askedAs
-          });
-          trackResult();
-          setUrl(vin);
+        var pairs = aliasesFor(b.make).map(function (a) { return [a, b.model]; });
+        return askAll(pairs, year).then(function (res) {
+          if (mine !== run) return;
+          show({ step: 'result',
+            decoded: { make: maker ? maker.name : titleCase(b.make), model: titleCase(b.model), year: year, kind: b.kind },
+            maker: maker, campaigns: res.campaigns, complaints: res.complaints, partial: res.partial,
+            flagged: String(row.ErrorCode || '0') !== '0' }, vin);
         });
-      }).catch(function (e) {
-        busy = false;
-        showError('The lookup failed: ' + (e && e.message ? e.message : String(e)) + '.');
+      }).catch(failed(mine));
+    }
+
+    function close() {
+      options = []; active = -1;
+      drop.hidden = true; drop.innerHTML = '';
+      input.setAttribute('aria-expanded', 'false');
+      input.removeAttribute('aria-activedescendant');
+    }
+
+    function open(list) {
+      options = list.slice(0, 8); active = -1;
+      if (!options.length) { close(); return; }
+      drop.innerHTML = options.map(function (o, i) {
+        return '<div class="srch-opt" role="option" aria-selected="false" id="rl-opt-' + i + '" data-i="' + i + '">' + esc(o.label) + '</div>';
+      }).join('');
+      drop.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+      input.removeAttribute('aria-activedescendant');
+    }
+
+    function highlight(i) {
+      var els = drop.querySelectorAll('.srch-opt');
+      if (!els.length) return;
+      active = (i + els.length) % els.length;
+      for (var k = 0; k < els.length; k++) els[k].setAttribute('aria-selected', k === active ? 'true' : 'false');
+      input.setAttribute('aria-activedescendant', els[active].id);
+      els[active].scrollIntoView({ block: 'nearest' });
+    }
+
+    function suggest() {
+      var mine = ++typing, text = input.value, q = parseQuery(text);
+      active = -1; /* typing drops the highlight, so Enter searches what was typed */
+      var lit = drop.querySelector('[aria-selected="true"]');
+      if (lit) lit.setAttribute('aria-selected', 'false');
+      input.removeAttribute('aria-activedescendant');
+      clear.hidden = !text;
+      hint.textContent = '';
+      if (q.twoYears) { close(); hint.textContent = 'Put the model year first, like 2020 Lance 1995.'; return; }
+      if (q.vin) { close(); hint.textContent = 'That is a VIN. Press Search.'; return; }
+      var bare = text.trim();
+      if (bare.length > 7 && bare.indexOf(' ') === -1 && /\d/.test(bare) && /[a-z]/i.test(bare)) {
+        close(); hint.textContent = 'VIN: ' + bare.length + ' of 17 characters.'; return;
+      }
+      if (!q.make) { close(); if (q.year) hint.textContent = 'Now type the make.'; return; }
+      var year = q.year ? q.year + ' ' : '';
+      if (!q.maker || (!q.model && !/ $/.test(text) && !q.year)) {
+        var want = norm(q.make + q.model);
+        open(MAKERS.filter(function (m) { return norm(m.name).indexOf(want) === 0; })
+          .map(function (m) { return { label: year + m.name, fill: year + m.name + ' ' }; }));
+        if (options.length || !q.year || !q.model) return;
+      }
+      if (!q.year) { close(); hint.textContent = 'Add the model year, like 2021.'; return; }
+      var key = q.year + ' ' + q.make;
+      if (!models[key]) models[key] = modelsFor(q.make, q.year);
+      models[key].then(function (list) {
+        if (!list.length) delete models[key]; /* a failed fetch is asked again */
+        if (mine !== typing) return;
+        var have = norm(q.model);
+        open(list.filter(function (m) { return norm(m).indexOf(have) !== -1; }).map(function (m) {
+          var full = year + q.make + ' ' + titleCase(m);
+          return { label: full, fill: full, q: { year: q.year, maker: q.maker, make: q.make, model: m } };
+        }));
       });
     }
 
-    out.addEventListener('click', function (e) {
-      var b = e.target.closest ? e.target.closest('button[data-rl]') : null;
-      if (!b) return;
-      var what = b.getAttribute('data-rl');
-      if (what === 'reset') {
-        out.innerHTML = render({ step: 'vin' });
-        vinInput = document.getElementById('rl-vin');
-        setUrl('');
+    function pick(o) {
+      input.value = o.fill;
+      clear.hidden = false;
+      close();
+      if (o.q) { ++typing; input.blur(); search(o.q); return; }
+      input.focus();
+      suggest();
+      if (!parseQuery(o.fill).year) hint.textContent = 'Add the model year, like 2021.';
+    }
+
+    function submit() {
+      var q = parseQuery(input.value);
+      ++typing; close(); hint.textContent = '';
+      if (q.vin) { input.blur(); decode(q.vin); return; }
+      if (q.twoYears) { hint.textContent = 'Put the model year first, like 2020 Lance 1995.'; return; }
+      if (!q.year || !q.make || !q.model) {
+        hint.textContent = 'Type a model year, a make and a model, like 2021 Jayco Eagle. Or all 17 characters of your VIN.';
         return;
       }
-      if (what === 'decode') { decode(); return; }
-      if (what === 'search') { search(); return; }
-      if (what === 'filter') {
-        /* Hide rather than re-render: the reader keeps their place, and the "show all" button is the
-         * same control with an empty tag. */
-        var want = b.getAttribute('data-rl-tag') || '';
-        var panels = out.querySelectorAll('[data-tags]');
-        for (var i = 0; i < panels.length; i++) {
-          var has = (' ' + (panels[i].getAttribute('data-tags') || '') + ' ').indexOf(' ' + want + ' ') !== -1;
-          panels[i].style.display = (!want || has) ? '' : 'none';
-        }
-        var buttons = out.querySelectorAll('button[data-rl="filter"]');
-        for (var k = 0; k < buttons.length; k++) {
-          var on = buttons[k] === b;
-          buttons[k].setAttribute('aria-pressed', on ? 'true' : 'false');
-        }
-      }
+      input.blur();
+      search(q);
+    }
+
+    input.addEventListener('input', suggest);
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        highlight(active < 0 && e.key === 'ArrowUp' ? -1 : active + (e.key === 'ArrowDown' ? 1 : -1));
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        if (active >= 0) pick(options[active]); else submit();
+      } else if (e.key === 'Escape') close();
+    });
+    input.addEventListener('blur', close);
+    /* mousedown, so the box does not lose focus before the choice registers */
+    drop.addEventListener('mousedown', function (e) { e.preventDefault(); });
+    drop.addEventListener('click', function (e) {
+      var o = e.target.closest('.srch-opt');
+      if (o) pick(options[Number(o.getAttribute('data-i'))]);
+    });
+    clear.addEventListener('click', function () {
+      input.value = ''; ++run; out.innerHTML = ''; setUrl('');
+      input.focus(); suggest();
+    });
+    document.getElementById('rl-go').addEventListener('click', submit);
+    out.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-rl="coach"]');
+      if (!b) return;
+      input.value = b.getAttribute('data-year') + ' ';
+      input.focus();
+      input.scrollIntoView({ block: 'center' });
+      suggest();
     });
 
     /* The Canada block is static on the page, so it is filled once, from the snapshot. */
@@ -722,14 +698,12 @@
         'https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/menu.aspx?lang=eng');
     }
 
-    out.innerHTML = render({ step: 'vin' });
-    vinInput = document.getElementById('rl-vin');
-
-    /* Arriving with ?vin= runs the lookup, so a link to a result is a result. */
-    var p = params();
-    if (p.vin && vinLooksSane(p.vin)) {
-      if (vinInput) vinInput.value = p.vin.toUpperCase();
-      decode(p.vin);
+    /* Arriving with #vin= (or an older ?vin=) runs the lookup. */
+    var m = /vin=([A-Za-z0-9]+)/.exec(location.hash || location.search);
+    if (m && vinLooksSane(m[1])) {
+      input.value = m[1].toUpperCase();
+      clear.hidden = false;
+      decode(input.value);
     }
   }
 
@@ -747,7 +721,7 @@
       resolveMake: resolveMake, aliasesFor: aliasesFor, branch: branch,
       recallUrl: recallUrl, complaintUrl: complaintUrl, modelsUrl: modelsUrl,
       makesUrl: makesUrl, decodeUrl: decodeUrl, formatCampaign: formatCampaign,
-      tagsFor: tagsFor, tagLabel: tagLabel, tagLine: tagLine, campaignHtml: campaignHtml,
+      rank: rank, statusLine: statusLine, askAll: askAll, pairsFor: pairsFor, niceDate: niceDate, partName: partName, parseQuery: parseQuery, campaignHtml: campaignHtml,
       vinLooksSane: vinLooksSane, render: render, canadaHtml: canadaHtml,
       MAKERS: MAKERS, TAGS: TAGS, CAVEAT: CAVEAT
     };

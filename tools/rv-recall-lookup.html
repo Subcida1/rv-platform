@@ -8,6 +8,7 @@
   <meta name="description" content="Check RV recalls by VIN, or by year, make and model. Reads the federal recall and complaint records and explains why a motorhome's VIN is the chassis.">
   <link rel="stylesheet" href="assets/css/style.css?v=29c58b50">
   <link rel="stylesheet" href="assets/css/app.css?v=a31045ee">
+  <link rel="stylesheet" href="assets/css/recall.css?v=623c2090">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -64,29 +65,37 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   <div class="wrap">
    <div class="prose">
 
-    <div id="rl-result" aria-live="polite">
-     <div class="panel panel-24">
-      <h2 class="form-legend">What is your VIN?</h2>
-      <div class="field">
-       <label for="rl-vin">Your VIN, all 17 characters<span class="req">*</span></label>
-       <input id="rl-vin" name="rl-vin" type="text" maxlength="17" autocomplete="off" spellcheck="false" placeholder="1FDXE4FS0KDC00000" aria-describedby="rl-vin-help rl-result">
-       <p id="rl-vin-help" class="muted"><b>How to get it:</b> the sticker in the driver's door jamb on a motorhome, or the front of the trailer frame near the tongue on a towable. <a href="/tools/rv-recall-lookup#find-vin">Every place it is printed</a> is set out below. It is 17 characters and never contains the letters I, O or Q. It is decoded by NHTSA's federal VIN service, and nothing is sent anywhere else.</p>
+    <div class="panel panel-24">
+     <h2 class="rc-h"><label for="rl-q">Type your year, make and model, or your VIN</label></h2>
+     <div class="search" id="rl-search">
+      <div class="search-bar">
+       <input id="rl-q" name="rl-q" type="text" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="rl-list" aria-autocomplete="list" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="2021 Jayco Eagle">
+       <button type="button" id="rl-clear" aria-label="Clear the search box" hidden>&times;</button>
+       <button class="btn btn-primary" type="button" id="rl-go">Search</button>
       </div>
-      <button class="btn btn-primary" type="button" data-rl="decode">Look it up</button>
+      <div class="srch-drop" id="rl-list" role="listbox" aria-label="Suggestions" hidden></div>
      </div>
-     <div class="panel panel-24"><h2 class="form-legend">Or search by year, make and model</h2><p class="muted">Use this for the coach on a motorhome, or when you do not have the VIN. The model year is on your registration or title, and the make and model are usually on those too.</p>
-      <div class="field"><label for="rl-year">Model year</label><input id="rl-year" type="text" inputmode="numeric" maxlength="4" placeholder="2021"></div>
-      <div class="field"><label for="rl-make">Make</label><input id="rl-make" type="text" list="rl-makes" autocomplete="off" placeholder="Winnebago"><datalist id="rl-makes"><option value="Airstream"></option><option value="Alliance RV"></option><option value="American Coach"></option><option value="Bigfoot"></option><option value="Brinkley RV"></option><option value="Coach House"></option><option value="Coachmen"></option><option value="CrossRoads"></option><option value="Cruiser RV"></option><option value="DRV"></option><option value="Dutchmen"></option><option value="Entegra Coach"></option><option value="Escape Trailer"></option><option value="Fleetwood"></option><option value="Forest River"></option><option value="Grand Design"></option><option value="Gulf Stream"></option><option value="Heartland"></option><option value="Highland Ridge"></option><option value="Host Campers"></option><option value="Jayco"></option><option value="Keystone RV"></option><option value="KZ RV"></option><option value="Lance Campers"></option><option value="Monaco"></option><option value="Newmar"></option><option value="Oliver Travel Trailers"></option><option value="Open Range"></option><option value="Outdoors RV"></option><option value="Palomino"></option><option value="Prime Time"></option><option value="Renegade RV"></option><option value="Shasta"></option><option value="Starcraft"></option><option value="Sunset Park RV"></option><option value="TAXA Outdoors"></option><option value="Thor Motor Coach"></option><option value="Tiffin"></option><option value="Triple E"></option><option value="Viking"></option><option value="Winnebago"></option></datalist></div>
-      <div class="field"><label for="rl-model">Model</label><input id="rl-model" type="text" list="rl-models" autocomplete="off" placeholder="View"><datalist id="rl-models"></datalist><p class="muted">Once the year and make are filled in, this box suggests some of the models NHTSA has recalls filed under.</p></div>
-      <p id="rl-search-msg" class="body-15" role="alert"></p>
-      <button class="btn btn-primary" type="button" data-rl="search">Search recalls</button></div>
+     <p id="rl-hint" class="muted" role="status"></p>
+    </div>
+    <div id="rl-result"></div>
+    <div class="panel panel-24" id="find-vin">
+     <h2 class="rc-h">Where to find your VIN</h2>
+     <div class="rc-vin">
+      <svg viewBox="0 0 160 90" role="img" aria-label="Trailer with the VIN on the front of the frame near the hitch"><rect x="50" y="14" width="102" height="48" rx="8"/><path d="M50 62H12M28 62 50 50"/><circle cx="104" cy="68" r="10"/><circle class="rc-mark" cx="34" cy="62" r="9"/></svg>
+      <p><b>Trailer or fifth wheel</b>Front of the frame, near the hitch.</p>
+     </div>
+     <div class="rc-vin">
+      <svg viewBox="0 0 160 90" role="img" aria-label="Motorhome with the VIN sticker inside the driver door"><path d="M8 62V44l14-18h22v-14h108v50z"/><path d="M44 26v36"/><circle cx="32" cy="68" r="9"/><circle cx="122" cy="68" r="9"/><circle class="rc-mark" cx="44" cy="48" r="9"/></svg>
+      <p><b>Motorhome</b>Sticker in the driver's door jamb, or on the chassis frame rail under the hood or the front of the cab.</p>
+     </div>
+     <p class="note-sm">It is also on the label with the weight ratings. A VIN is 17 characters and never has the letters I, O or Q.</p>
     </div>
     <p class="note-sm mb-10">Your VIN goes to the National Highway Traffic Safety Administration and to nobody else.</p>
     <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
 
     <h2>What a recall lookup can and cannot tell you</h2>
     <p>A recall is filed against a range of VINs, not against a model year. So a list for your make, model and year is a screen, and the only way to know whether your unit is inside the range is to check the VIN with the maker. When the maker publishes its own VIN lookup, the result links to it.</p>
-    <p>The other half of the answer is the complaint file. A complaint is an owner's report rather than a finding by anyone, so a single one means little. A cluster of them on one component is sometimes what a recall is eventually made of, which is why they are shown beside the campaigns rather than hidden.</p>
+    <p>The other half of the answer is the complaint file. A complaint is an owner's report rather than a finding by anyone, so a single one means little. A cluster of them on one component is sometimes what a recall is eventually made of, which is why the result counts them.</p>
 
     <h2>Why a motorhome's VIN is not the coach</h2>
     <p>A motorhome is built on a chassis somebody else made, and the VIN belongs to that chassis. A Winnebago on a Ford E-450 decodes as a Ford, with a body class the federal service calls <em>Incomplete - Cutaway</em>. The recalls attached to that VIN are Ford's recalls, not Winnebago's.</p>
@@ -95,10 +104,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
     <div id="rl-canada"></div>
 
-    <h2>Reading a result</h2>
-    <p>Each campaign comes with the hazard read out of its own wording, and the hazards are counted at the top of the list so you can see at a glance whether any of it is a fire or a brake before reading through the summaries. The counts are also the filter: pick one and the list shows only those campaigns.</p>
-    <p>That reading is ours and not the agency's. NHTSA publishes the component and a consequence sentence and no hazard type, so the tags are derived from that text, which means they are a sorting aid rather than a verdict. The campaign's own words are always shown underneath the tag.</p>
-    <p>A VIN result is also a link. Once a VIN lookup has run, the address carries your VIN, so you can send somebody the exact list you are looking at, and a link you are sent runs the lookup by itself.</p>
+    <h2>Sharing a result</h2>
+    <p>Once a VIN lookup has run, the address carries your VIN, so a link you send runs the same lookup.</p>
 
     <h2>If a recall applies to your RV</h2>
     <p>NHTSA says to contact your local dealership, which fixes the recalled part, and to follow any interim safety guidance the manufacturer gives until the repair is done. Registered owners are notified by first class mail within 60 days of the manufacturer telling NHTSA about the recall, so a result here can arrive before the letter does. Take the campaign number with you, and keep your address current with the maker.</p>
@@ -107,10 +114,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     <h2>Where a campaign number leads</h2>
     <p>Every recall has a campaign number, and it is the thread that runs through everything else: the federal report, the maker's notice, and the repair instruction the dealer works from. The number NHTSA publishes looks like <b>21V685000</b>, and the first six characters identify the campaign: the year, the letter V for a vehicle campaign, and the sequence number.</p>
     <p>The deepest federal document is the Part 573 report, which the manufacturer files within five working days of deciding a defect exists. It carries the defect description, the chronology, the production dates, the VIN range and the remedy. It is a PDF, it is public, and the campaign number is how you find it.</p>
-
-    <h2 id="find-vin">How to find your VIN</h2>
-    <p>On a motorhome it is on a sticker in the driver's door jamb, and on the chassis frame rail under the hood or the front of the cab. On a travel trailer or a fifth wheel it is on the front of the frame, near the tongue. Every one of them is also on the certification label, which is the sticker carrying the weight ratings.</p>
-    <p>The label is worth photographing while you are there. It is what a dealer, an insurer and a parts counter will all ask for.</p>
 
     <h2>What this does not cover</h2>
     <p>Appliances. Their recalls are split. Some are filed with NHTSA as equipment recalls, with an E in the campaign number (Dometic's refrigerator recalls 06E-076 and 08E-032 are two), and a VIN search does not show those; others are filed with the Consumer Product Safety Commission. Search both by the appliance's brand and model. The <a class="link" href="/manuals/recalls">recalls and bulletins page</a> links that register alongside this tool.</p>
@@ -128,11 +131,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
       <li><a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA, Check for Recalls</a>: the federal lookup itself, where a campaign number finds the full report, and the dealer repair, the interim safety guidance and the 60-day first class mail notice</li>
       <li><a href="https://www.law.cornell.edu/uscode/text/49/30120" target="_blank" rel="noopener">49 USC 30120, recall remedies</a>: subsection (g), the 15-year and 5-year limits on the free repair</li>
       <li><a href="https://vpic.nhtsa.dot.gov/decoder/" target="_blank" rel="noopener">NHTSA, vPIC VIN decoder</a>: the service that decodes the VIN, and the source of the body class that tells a cutaway chassis from a complete vehicle</li>
-      <li><a href="https://vpic.nhtsa.dot.gov/downloads/" target="_blank" rel="noopener">NHTSA, vPIC standalone databases</a>: the monthly full catalogue, which is where the make and model lists come from</li>
+      <li><a href="https://vpic.nhtsa.dot.gov/downloads/" target="_blank" rel="noopener">NHTSA, vPIC standalone databases</a>: the full VIN-decoding catalogue as a monthly download</li>
       <li><a href="https://vinrcl.safercar.gov/vin/faq.jsp" target="_blank" rel="noopener">NHTSA, the SaferCar VIN lookup and its questions</a>: the VIN-specific surface, and what it says about a VIN that returns nothing</li>
       <li><a href="https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V826-4432.PDF" target="_blank" rel="noopener">NHTSA, a Part 573 safety recall report, campaign 24V826</a>: an example of the deepest federal document, carrying the defect, the chronology and the VIN range</li>
       <li><a href="https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/menu.aspx?lang=eng" target="_blank" rel="noopener">Transport Canada, Motor Vehicle Safety Recalls Database</a>: the Canadian system, searched by make, model or year</li>
-      <li><a href="https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/rss.aspx?lang=eng" target="_blank" rel="noopener">Transport Canada, the recalls feed</a>: the only machine-readable surface Canada publishes, and the source of the Canadian snapshot above</li>
+      <li><a href="https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/rss.aspx?lang=eng" target="_blank" rel="noopener">Transport Canada, the recalls feed</a>: a machine-readable feed Canada publishes, and the source of the Canadian snapshot above</li>
       <li><a href="https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&amp;rn=2026460" target="_blank" rel="noopener">Transport Canada, recall record 2026-460</a>: a Canadian record in full, carrying the motor vehicle safety standard the recall is filed against</li>
       <li><a href="https://www.winnebago.com/owners/recall-vin-lookup" target="_blank" rel="noopener">Winnebago, recall VIN lookup</a>: a maker lookup covering recalls from 2004, and the clearest statement that it excludes towables and the chassis</li>
       <li><a href="https://www.newmarcorp.com/owners/safety-recalls" target="_blank" rel="noopener">Newmar, safety recalls and VIN lookup</a>: a lookup by VIN or by a six-digit coach number</li>
@@ -152,7 +155,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div id="site-footer" role="contentinfo"><!-- footer:start --><a class="to-top" href="/tools/rv-recall-lookup#top" onclick="return RV.toTop()">Back to top</a><div class="foot-top"><div class="wrap"><div class="foot-grid"><div class="foot-brand"><a class="logo foot-logo" href="/"><img class="logo-word" src="/assets/img/brand/lockup-960.png?v=66e21c21" alt="OriginRV" width="960" height="270"></a><p>Every mile of the RV life, one toolkit.</p></div><div class="foot-col"><p class="foot-h"><span class="foot-h-t">Tools</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-tools" onclick="RV.toggleFoot(this)">Tools<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-tools"><a href="/tools/fuel-cost">Fuel cost calculator</a><a href="/tools/watts-to-amps">Watts to amps</a><a href="/tools/solar-sizing">Solar sizing</a><a href="/tools/battery-runtime">Battery runtime</a><a href="/tools/weight-calculator">Weight &amp; towing</a><a href="/tools/rv-loan">RV loan</a><a href="/tools/rv-recall-lookup">Recall lookup</a><a href="/tools/tire-date-code">Tire date code</a><a href="/tools/">All 17 tools</a></div></div><div class="foot-col"><p class="foot-h"><span class="foot-h-t">Guides</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-guides" onclick="RV.toggleFoot(this)">Guides<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-guides"><a href="/guides/">All guides</a><a href="/guides/#electrical-and-charging">Electrical and charging</a><a href="/guides/#heat-cool-and-appliances">Heating, cooling and appliances</a><a href="/guides/#water-and-plumbing">Water and plumbing</a><a href="/guides/#body-slides-and-jacks">Body, slides and jacks</a><a href="/guides/#tires-towing-and-weight">Tires, towing and weight</a><a href="/guides/#winter-storage">Winter storage</a></div></div><div class="foot-col foot-dir"><p class="foot-h"><span class="foot-h-t">Directory</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-directory" onclick="RV.toggleFoot(this)">Directory<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-directory"><a href="/directory/">Find RV service</a><a href="/directory/#claim">Add your business</a><a href="/directory/#seed">What a listing carries</a></div></div><div class="foot-col"><p class="foot-h"><span class="foot-h-t">Manuals</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-manuals" onclick="RV.toggleFoot(this)">Manuals<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-manuals"><a href="/manuals/">All RV manuals</a><a href="/manuals/brands">Owner manuals by brand</a><a href="/manuals/recalls">Recalls and bulletins</a><a href="/manuals/power-and-electrical">Electrical manuals</a><a href="/manuals/towing-and-running-gear">Towing manuals</a><a href="/manuals/kitchen-and-appliances">Kitchen manuals</a></div></div><div class="foot-col foot-co"><p class="foot-h"><span class="foot-h-t">Company</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-company" onclick="RV.toggleFoot(this)">Company<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-company"><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></div></div></div></div><div class="wrap foot-bottom"><span>© 2026 OriginRV. All rights reserved.</span><span class="foot-credit">Third-party photographs appear under the licenses credited beside each one, resized for display.</span><span class="legal"><a href="/">Home</a><a href="/directory/">Directory</a><a href="/guides/">Guides</a><a href="/privacy">Privacy</a></span></div></div><!-- footer:end --></div>
 <script src="assets/js/site.js?v=3706dd24"></script>
 <script src="assets/js/recalls-ca.js?v=5b76eb44"></script>
-<script src="assets/js/recalllookup.js?v=ddac57a1"></script>
+<script src="assets/js/recalllookup.js?v=e16aa081"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
