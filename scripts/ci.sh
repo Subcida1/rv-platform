@@ -261,7 +261,7 @@ step_nocss "check-structure.py: guide wrapper and guide-go placement" \
                                                python3 scripts/check-structure.py
 # EVERY BLOCK SITS IN THE CONTENT COLUMN. check-structure.py above enforces the wrapper rule on
 # GUIDE pages only, so a hub or a tool page could put a block straight into <main> and pass every
-# gate. Three hubs did exactly that, and Ty found it by eye on 2026-10-15: "its aligned left, al
+# gate. Three hubs did exactly that, and T found it by eye on 2026-10-15: "its aligned left, al
 # the way on the edge of the page, it looks wAY out of place like a CSS error or something."
 # A full-bleed element is a design decision, so the four that are deliberate are named in the
 # script with their reasons rather than the check being loosened.
@@ -269,7 +269,7 @@ step_nocss "check-column.py: every block sits in the content column" \
                                                python3 scripts/check-column.py
 step_nocss "check-column.py still catches a bare block" \
                                                python3 scripts/check-column.py --self-test
-# A REFERENCE TO OUR OWN CONTENT CARRIES A LINK. Added 2026-10-13 at Ty's request: "We straight
+# A REFERENCE TO OUR OWN CONTENT CARRIES A LINK. Added 2026-10-13 at T's request: "We straight
 # up refer to another section, but don't link out to it? That's a huge huge no no we should
 # ALWAYS provide a link if we feel the need to mention another section we have content for."
 # Wired only after the ten findings from its first run were fixed and its two false positives
@@ -290,7 +290,7 @@ step "brake laws data matches the record"      python3 scripts/build-brake-laws-
 # A HUNDRED SETUPS, CHECKED AGAINST A SECOND IMPLEMENTATION. The suite above pins the
 # behaviour of individual rules; this one runs the whole calculator over 100 real-world
 # vehicle and trailer combinations and compares every rendered row against arithmetic
-# computed separately, from the rules the page documents. Ty asked for it on 2026-10-14:
+# computed separately, from the rules the page documents. T asked for it on 2026-10-14:
 # "test the calculator with 100 different real world set ups and make sure its functioning
 # correctly ... we need to calculator to be 95%+ assured its output is functional, as
 # intended, and correct." It is negative-tested: moving the water constant, the fifth-wheel
@@ -328,7 +328,7 @@ step_nocss "shore power load check"                  node scripts/test-power-loa
 # and names the case.
 step_nocss "solar sizing calculator"                 node scripts/test-solar-sizing.js
 step_own "accessibility (axe)"                    node scripts/check-a11y.mjs
-# THE LINK-VISIBILITY RULE. Ty, 2026-10-14, reading the weight calculator: "We have a link in the
+# THE LINK-VISIBILITY RULE. T, 2026-10-14, reading the weight calculator: "We have a link in the
 # text you would never know as it doesnt look like a link, make a tool to detect this so we can
 # fix it." Renders every page and compares each content link against its own parent element: a
 # link with no difference in colour, underline, weight, background, border or shadow is invisible
@@ -355,20 +355,20 @@ step_nocss "indexability: every page names itself as canonical" \
                                               python3 scripts/check-indexability.py --local
 # THE COMPONENT-CONSISTENCY RULE, and it is the gap the 2026-10-14 tools-hub bug fell through.
 # check-style.py's centring rule runs ONE WAY: it catches centring nobody approved, and can never
-# see centring that was approved in CENTER_OK and never written. Ty found the result himself --
+# see centring that was approved in CENTER_OK and never written. T found the result himself --
 # "the buttons for the tools aren't centered at the top. This should be caught by our visual
 # balancing tool, lets figure out why it wasnt." This asserts both directions: every pill row on
 # the pages it visits is declared centre, left, or any, and the first two are checked. Undeclared
 # and stale declarations fail too. It brings its own browser and server, like the steps around it.
 # Negative-tested: with the .tool-strip fix reverted it names the page and exits 1.
 step_own "row alignment"                          node scripts/check-alignment.mjs
-# THE HEADING RULE, gated rather than remembered. Ty, 2026-10-10: "This should be a site wide
+# THE HEADING RULE, gated rather than remembered. T, 2026-10-10: "This should be a site wide
 # thing, we should probably make a rule and a tool to verify this." The tool found 669 headings
 # sitting flush against the paragraph above them, all of them from one rule with margin-bottom and
 # no margin-top, and one rule fixed all 669 -- which is exactly the kind of thing that creeps back
 # one page at a time. It brings its own browser and server, like the a11y step above.
 step_own "heading space"                          node scripts/check-heading-space.mjs
-# THE SPACE IN THE MARKUP IS NOT THE SPACE ON THE SCREEN. Ty, 2026-11-24: "For the 'all 61 rv
+# THE SPACE IN THE MARKUP IS NOT THE SPACE ON THE SCREEN. T, 2026-11-24: "For the 'all 61 rv
 # guides grouped by system' button the all 61 RV appears like theres no spaces -- All61RV guides,
 # grouped by system." An inline-flex container STRIPS the whitespace at the edge of each text run,
 # so `All <span>61</span> RV guides...` with gap:0 rendered "All61RV guides" -- and the markup was
@@ -387,7 +387,7 @@ step_nocss "shop addresses"                          python3 scripts/test-addr.p
 step_nocss "directory map page"                      node scripts/test-dirmap.js
 step_nocss "parts hub"                               python3 scripts/test-parts.py
 step_nocss "parts RV filter"                         node scripts/test-parts-filter.js
-# Prose that explains itself instead of informing the reader. Ty, 2026-10-06, on two real
+# Prose that explains itself instead of informing the reader. T, 2026-10-06, on two real
 # sentences from the tools index: "the content is trying to sell the reasoning, instead of
 # understanding the user is already there and there's nothing left to sell, just provide the
 # information." Four rules, all of them constructions about the TELLING rather than the

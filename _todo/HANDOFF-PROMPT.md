@@ -95,7 +95,7 @@ listings, shell), run `node scripts/build-shell.mjs` after it.
 
 ## The bridge
 
-Ty will let you open lanes as needed, but only the ones you are using, and close them after -
+T will let you open lanes as needed, but only the ones you are using, and close them after -
 the machine is memory-tight. `bash tools/bridge-up.sh open|fresh|close|status` in ~/claude-bridge.
 Subagent reviews need no lanes at all.
 
@@ -136,7 +136,7 @@ Atwood water-heater service manuals, which have no published copy).
 ## What is NOT finished, and why
 
 The other half — **items 14 to 27** — belongs to a second live session, `conv-6991caed-4e74-451d-9862-4e7786631414`,
-which Ty handed the same brief. It agreed the split with this session at 16:09 and has since gone
+which T handed the same brief. It agreed the split with this session at 16:09 and has since gone
 quiet: **its last write was 16:11**, it has committed no guide verification, and it has left two
 files modified in the shared tree — `guides/index.html` and `scripts/sync-counts.py` — which are
 **its work, not ours. Leave them alone. Do not revert, finish, or commit them.**
@@ -179,10 +179,10 @@ Record whatever you claim in `_todo/OVERNIGHT-WORKLIST.md` under the claim block
   page and must not be done while another session is mid-flight in the tree.
 - The visible "Last updated on <date>" line and the JSON-LD `dateModified` disagree on at least
   some guides (the fridge guide said Oct 6 visibly and 2026-09-23 in JSON-LD). One page was
-  aligned to its true edit date; **the sitewide convention is a decision for Ty, not a silent sweep.**
+  aligned to its true edit date; **the sitewide convention is a decision for T, not a silent sweep.**
 
 
-## HOW TO START YOUR SUCCESSOR (Ty's standing instruction, 2026-10-10)
+## HOW TO START YOUR SUCCESSOR (T's standing instruction, 2026-10-10)
 
 When this context gets long and work remains, START THE NEXT CONVERSATION YOURSELF. Do not stop and ask
 him. His words: "when this happens, you can just start a fresh convo to continue instead of stopping and

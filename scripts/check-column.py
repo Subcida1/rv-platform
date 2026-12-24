@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Every block on a page sits in the content column, or says why it does not.
 
-WHY THIS EXISTS. Ty, 2026-10-15, looking at a hub page:
+WHY THIS EXISTS. T, 2026-10-15, looking at a hub page:
 
     "its aligned left, al the way on the edge of the page, it looks wAY out of place
      like a CSS error or something"

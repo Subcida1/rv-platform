@@ -156,7 +156,7 @@ const MEASURE = `(() => {
   }
   // 3. A STACKED LABEL BLOCK THAT RUNS PAST THE BOTTOM OF ITS OWN BOX.
   //
-  // WHY THIS EXISTS. Ty, 2026-10-10, on the generator diagram: "the words, the battery is
+  // WHY THIS EXISTS. T, 2026-10-10, on the generator diagram: "the words, the battery is
   // outside of the box for generator". He was exactly right: the box runs y=104 to y=174 and
   // the label's fourth line sat at y=178, four pixels below its own border, so it read as
   // belonging to the next box along. The width test above could never see it, and the

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* DO THE SAME-COMPONENT ROWS AGREE WITH EACH OTHER?
 
-   WHY THIS EXISTS. Ty, 2026-10-14, looking at the tools hub: "the buttons for the
+   WHY THIS EXISTS. T, 2026-10-14, looking at the tools hub: "the buttons for the
    tools aren't centered at the top. This should be caught by our visual balancing
    tool, lets figure out why it wasnt."
 
@@ -155,7 +155,7 @@ const DECLARED = [
   // different surface. The gate caught it as UNDECLARED, which is what it is for:
   // an undeclared flex row is an alignment nobody decided.
   { selector: 'div.t-filters',                     align: 'left',   why: 'tools hub category filter rail; left-aligned by design (added 2026-11-13)' },
-  // Declared 2026-11-14 with the parts index control rebuild. CENTER, because Ty asked for it in
+  // Declared 2026-11-14 with the parts index control rebuild. CENTER, because T asked for it in
   // those words -- "put the rest of the options on new lines, center them all" -- and because the
   // discovery pass is right that it behaves as a centred picker row: the nine system chips are
   // short, fully rounded, and sit under a search line that is centred to the same page axis, so a

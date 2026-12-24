@@ -2,7 +2,7 @@
 /* ============================================================
    check-heading-space.mjs: does every heading get room to breathe?
 
-   Ty, 2026-10-10, on manuals/recalls.html: "I notice all of our titles are like really bunched up,
+   T, 2026-10-10, on manuals/recalls.html: "I notice all of our titles are like really bunched up,
    like recalls you can read in full, service bulletins, appliances and components, Canada,
    manufacturer communications in the federal file. All of these titles are like right below the
    content above them. There should be more spacing between titles or headings ... There should always
@@ -61,7 +61,7 @@ const PROBE = `(() => {
   // AN ATTACHED LABEL IS NOT "CONTENT ABOVE". The first sweep flagged 896 headings across 114
   // pages, and most of them were correct: a kicker (.sec-eyebrow) or a card icon sits 12-18px above
   // its own heading on purpose, because it LABELS it. Counting those as crowding is the instrument
-  // answering a different question than the one Ty asked ("these titles are right below the content
+  // answering a different question than the one T asked ("these titles are right below the content
   // above them"), and a check that flags correct markup is worse than no check. Anything that names,
   // labels or illustrates the heading is skipped, so the rule only applies to a heading that follows
   // real content: a paragraph, a list, a table, a card, a row.

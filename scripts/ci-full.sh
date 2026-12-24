@@ -179,7 +179,7 @@ step "audit-layout.mjs: collapsed columns, column drift, overlap" \
        --widths 1280,1024,900,393 --out /tmp/layout-ci.json
 
 # ---------------------------------------------------------------- balance
-# Ty, 2026-10-11, on the homepage at phone width: "a lot of stuff still isn't centered or visually
+# T, 2026-10-11, on the homepage at phone width: "a lot of stuff still isn't centered or visually
 # balanced when it should be on mobile." None of the three instruments above answers that:
 # audit-render asks whether anything is broken, audit-mobile whether anything is cramped,
 # audit-layout whether rows drift on a DESKTOP width. This one asks whether a box that should be

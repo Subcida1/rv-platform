@@ -191,7 +191,7 @@
   * the truck-gross and combined-weight verdicts, and those two rows were simply left off the
   * result when the fields were blank. A reader who filled in three boxes got a green answer
   * that had not tested whether the truck was overweight or the pair was over its combined
-  * limit. Ty caught it, 2026-10-14: "it seems like some stuff isnt required that really should
+  * limit. T caught it, 2026-10-14: "it seems like some stuff isnt required that really should
   * be. Like the GCWR, the GVWR and the Curb Weight." No verdict until they exist. */
  if (curb <= 0) missing.push('how much the empty truck weighs (top left)');
  if (num('w-truck-gvwr') <= 0) missing.push("the truck's own GVWR (top left)");
@@ -330,12 +330,12 @@
  return href ? '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + inner + '</a>' : '<div class="deck-card">' + inner + '</div>';
  }
  var html = '';
- /* embedded CAT Scale map first, per Ty: CAT is the main resource.
+ /* embedded CAT Scale map first, per T: CAT is the main resource.
     The zoom is z=7 and the number is load-bearing. It arrived as z=4, which framed
     the whole western United States and collapsed every pin into one unreadable
     blob, while the heading directly above it promised "locations near you". The
     embed geolocates the visitor, so z=7 shows their own state and the one beside
-    it, which is the scale that heading claims. Ty, 2026-09-22: "should be like half
+    it, which is the scale that heading claims. T, 2026-09-22: "should be like half
     a stateish".
     z=8 was rendered and rejected: it framed a single metro, and for a rural reader
     that can mean a map with no pins on it at all, which is worse than one that is

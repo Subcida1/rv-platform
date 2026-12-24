@@ -2,7 +2,7 @@
 /* ============================================================
    audit-balance.mjs — does the page read as centred and even on a phone?
 
-   WHY THIS EXISTS. Ty, 2026-10-11: "a lot of stuff still isn't centered or visually balanced
+   WHY THIS EXISTS. T, 2026-10-11: "a lot of stuff still isn't centered or visually balanced
    when it should be on mobile. This is a mobile-specific run." The three instruments beside this
    one answer different questions and none answers that one:
      - audit-render.mjs   is anything BROKEN (overflow, overlap).
@@ -21,7 +21,7 @@
               unbalanced without any single element being wrong.
      SQUEEZE  an element whose BOX is narrower than its own longest word, so the text cannot be
               laid out cleanly at all: the word either breaks mid-word or runs past the edge. This
-              is the finding Ty asked for by name on 2026-10-11, looking at a chip whose label had
+              is the finding T asked for by name on 2026-10-11, looking at a chip whose label had
               wrapped over two lines: "we should add that as a tool to develop to scan/find poorly
               positioned text like that." Measured with the element's own rendered font, so it
               reports the box and not a guess.

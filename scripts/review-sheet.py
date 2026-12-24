@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""A sheet Ty can actually check against.
+"""A sheet T can actually check against.
 
-WHY THIS EXISTS. Ty, 2026-09-28: "i still have to manually check all these things if we grow to
+WHY THIS EXISTS. T, 2026-09-28: "i still have to manually check all these things if we grow to
 big ill never get around to it". The listings live in JSON, which is the right shape for the
 build and the wrong shape for a person. This prints one line per business - name, town, phone,
 site, tags, and the sentence from the business's own page that supports its strongest claim - so

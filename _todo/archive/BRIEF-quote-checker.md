@@ -53,7 +53,7 @@ fetching the source yourself.** That is the sentence to delete by making the too
   NOT in ci.sh (it is too slow to gate); it runs by hand and weekly.
 - Commit from a worktree or from the main checkout with explicit paths only, never `git commit -a`,
   and never a commit without a `--` pathspec: another session is live in this tree.
-- `scripts/gh-failures.sh --hours 24` before reporting status: a red main emails Ty.
+- `scripts/gh-failures.sh --hours 24` before reporting status: a red main emails T.
 - `python3 scripts/audit-balance.mjs` is new today; if you change the stylesheet, rebuild the
   generators and re-stamp in this order: `build-manuals-pages.py`, `build-parts-pages.py`,
   `build-shell.mjs`, `stamp-assets.py`.

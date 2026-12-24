@@ -109,7 +109,7 @@ H2  Related guides
 
 ## 7. Claims list
 
-Statuses: `CONFIRMED` · `READ` · `WAIVED` · `SOURCED` · `OPEN`. Floor is Ty's scoping rule: every claim carrying a
+Statuses: `CONFIRMED` · `READ` · `WAIVED` · `SOURCED` · `OPEN`. Floor is T's scoping rule: every claim carrying a
 **number** or a **safety step** gets read; a definition or an illustration may stand.
 
 **The reading is done and it is in section 8**, because this page was researched before it was specced, which is
@@ -198,7 +198,7 @@ is a promise nobody asked for.**
    phone shot of a lap sealant bead from the owner, and it is not a blocker.
 7. The page does not publish before its review.
 
-## 12. The independent pass, 2026-09-24 (bridge lane, JOB-20260924-1634, pasted by Ty)
+## 12. The independent pass, 2026-09-24 (bridge lane, JOB-20260924-1634, pasted by T)
 
 **Verdict: CORRECTIONS NEEDED.** Both sources came back CONFIRMED with the page's quotations matched, and it
 called the stain correction *"fundamentally right and highly useful"* and the hose test *"sound as described"*.
@@ -224,4 +224,4 @@ it.** Three immediate mitigation steps are now their own section near the top:
   *"water that has been travelling for months usually means..."*, and *"the manuals behind this page"*.
 
 **Rejected:** its reading of *"The expensive shape is decking"* as invented idiom. That is plain English and it
-stays. The *"Last reviewed"* line was flagged as diligence again, and it is deliberate fine print per Ty's ruling.
+stays. The *"Last reviewed"* line was flagged as diligence again, and it is deliberate fine print per T's ruling.

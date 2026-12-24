@@ -21,7 +21,7 @@ grown in append order, which is why these sections are not in priority order.
 ## 1. Photographs still needed
 
 **Updated 2026-10-21.** Two sweeps later, the picture has changed. The GFCI and
-the furnace shots are filled, and Ty supplied a batch of his own photographs
+the furnace shots are filled, and T supplied a batch of his own photographs
 that covers the tank sensors and more. What remains genuinely open: the ceiling
 light and the converter. The 2026-10-21 sweep's evidence is at the bottom of
 this section.
@@ -31,10 +31,10 @@ Wanted, in rough priority order:
 | Guide | The shot we want | Status |
 |---|---|---|
 | `rv-outlets-not-working` | A GFCI outlet with test and reset buttons | **DONE 2026-10-21** — Wtshymanski, CC BY-SA 3.0, fetched (the 429s cleared) |
-| `rv-lights-not-working` | An RV interior ceiling light, or a 12V LED fixture | **Still open.** Ty's batch has a ceiling VENT, not a light |
-| `rv-tank-sensors-reading-wrong` | A holding tank, tank monitor panel, or dump station | **Ty's photos in hand** — the tank with its sensor wiring, wiring pending his context |
-| `rv-converter-not-charging` | A converter/charger unit, or a battery on charge | **Still open.** Ty's breaker-panel and DC-board shots are the power center; whether they serve this guide is his call |
-| `rv-furnace-not-working` | An RV furnace, or the exterior furnace vent | **DONE 2026-10-21** — Ty's own photograph, the furnace with its access panel off |
+| `rv-lights-not-working` | An RV interior ceiling light, or a 12V LED fixture | **Still open.** T's batch has a ceiling VENT, not a light |
+| `rv-tank-sensors-reading-wrong` | A holding tank, tank monitor panel, or dump station | **T's photos in hand** — the tank with its sensor wiring, wiring pending his context |
+| `rv-converter-not-charging` | A converter/charger unit, or a battery on charge | **Still open.** T's breaker-panel and DC-board shots are the power center; whether they serve this guide is his call |
+| `rv-furnace-not-working` | An RV furnace, or the exterior furnace vent | **DONE 2026-10-21** — T's own photograph, the furnace with its access panel off |
 
 Added 2026-09-22, both fetched by `scripts/fetch-guide-photos.py`:
 
@@ -48,7 +48,7 @@ plainly and gives the fuse colour code, which is the same in an RV. An original
 photo of the real panel will always beat it, so it belongs on the shooting list
 above in spirit even though it now has an image.
 
-### The 2026-10-21 sweep, and Ty's own photographs
+### The 2026-10-21 sweep, and T's own photographs
 
 Two things happened the same evening:
 
@@ -58,14 +58,14 @@ been rate-limited out of every September attempt. Fetched: the GFCI
 (Wtshymanski, CC BY-SA 3.0, on `rv-outlets-not-working`) and a two-cylinder
 changeover regulator (Kolforn, CC BY-SA 4.0, on
 `rv-propane-furnace-wont-light`). The GFCI is the one portrait photo in the
-set, so `fetch-guide-photos.py` gained a per-photo size override; Ty's
+set, so `fetch-guide-photos.py` gained a per-photo size override; T's
 correction set its orientation (vertical, grounds down). Two exclusions worth
-remembering: a LEGO motorhome interior that Ty caught by eye (the "slides
+remembering: a LEGO motorhome interior that T caught by eye (the "slides
 removed" series by Bill Ward's Brickpile, tagged lego on Flickr), and a Truma
 S3-002 heater panel (real device, European market, would mislead a US reader).
-**Real RVs only** is the standing filter, Ty's words.
+**Real RVs only** is the standing filter, T's words.
 
-**Ty's own photographs arrived**, 33 of them, at
+**T's own photographs arrived**, 33 of them, at
 `/home/user/Pictures/RV stuff`. His words: "those are all my photos btw legal
 wise their green all around just try and not use license plates." So: his
 photos need no credit line (the `OWN_PHOTOS` set in `verify.py` names each one
@@ -220,7 +220,7 @@ from this list, and its spec is the next thing to write.
 
 **Ahead of all of the above, because their windows are open now:** freeze-damage triage (drafted, spec and
 reading both done - the November to December window is the reason it is first) and the new-owner walkthrough
-(spec only, and it needs one structural decision from Ty before it can be built). Both are in section 13.
+(spec only, and it needs one structural decision from T before it can be built). Both are in section 13.
 
 **Do not target:** `rv trailer brakes`, `rv 12v fuse box` and (later stage)
 `rv 50 amp vs 30 amp`. The first two are commerce walls.
@@ -229,7 +229,7 @@ reading both done - the November to December window is the reason it is first) a
 
 ## 7. Infrastructure and hardening (2026-09-21, Cloud session)
 
-**Hosting: staying on GitHub Pages for now, deliberately.** Ty's call while the
+**Hosting: staying on GitHub Pages for now, deliberately.** T's call while the
 site is being built. It costs nothing in SEO terms: Google ranks the domain, not
 the host, and a later move that keeps the domain and URL paths identical is close
 to invisible. The one way to damage rankings is the ordering mistake, so if the
@@ -254,7 +254,7 @@ present and healthy: **SPF** `v=spf1 include:_spf.mx.cloudflare.net ~all`, **DKI
 real key at the `cf2024-1` selector (Cloudflare Email Routing's own), **three MX routes**
 (`route1` to `route3.mx.cloudflare.net`), and the DMARC record above.
 
-**The one real decision left is the policy, and it is Ty's.** `p=none` monitors and
+**The one real decision left is the policy, and it is T's.** `p=none` monitors and
 enforces nothing; `p=quarantine` or `p=reject` would actually stop spoofed mail claiming
 to be from originrv.com. The evidence says tightening is probably safe, because the only
 outbound mail from this domain goes through Cloudflare's own sender and both SPF and DKIM
@@ -431,7 +431,7 @@ before (55 / 76 / 32 / 28) were right when written and are wrong in both directi
 
 ## 13. The coverage map — nine stages (2026-09-24, Cloud session)
 
-Ty's direction: *"we need to cover everything if we want to serve as the authoritive source... we want to cast a really wide net."*
+T's direction: *"we need to cover everything if we want to serve as the authoritive source... we want to cast a really wide net."*
 
 Agreed as ambition, and this section is what makes it finite. It is derived from the site's own
 data model, not invented: `_data/guides.json` carries exactly two groups, **`winter` (4)** and
@@ -449,7 +449,7 @@ no matter how it's created."*
 
 ### The gate: what earns a page
 
-Both of Ty's own qualifiers are encoded here — *"unless the depth just isnt there and it isnt
+Both of T's own qualifiers are encoded here — *"unless the depth just isnt there and it isnt
 necessary."*
 
 1. **Someone asks the question.** Demand evidence, not a slot filled in to complete a matrix: an SDS
@@ -620,7 +620,7 @@ drain, in what order)
 
 This stage cannot currently produce pages that pass the third gate — they would be variants of stage
 8 pages. **Recommend folding it into stage 8 and keeping only what survives**, rather than
-manufacturing a stage to fill. That is Ty's own qualifier applied to his own map.
+manufacturing a stage to fill. That is T's own qualifier applied to his own map.
 
 ---
 
@@ -635,7 +635,7 @@ Applied as of 2026-09-24, **with the status of each item re-checked on disk rath
 
 1. **Freeze-damage triage** (stage 8) — Nov-Dec peak, inside the window. **Spec written, reading done,
    page drafted and passing the gate.** `guides/freeze-damage-triage.html`. **Unpublished: it needs the
-   review round and Ty's go.** Its reading changed the thesis before the draft (section 14 lists what).
+   review round and T's go.** Its reading changed the thesis before the draft (section 14 lists what).
 2. **The new-owner walkthrough** (stage 3) — the front door, and the page that makes the existing guides
    a curriculum. **Spec written, not drafted, and it stops for one structural decision** (where the page
    lives, and whether a third guide group exists). See section 14.
@@ -655,13 +655,13 @@ nothing is indexed. GSC, range ending 2026-09-21: **0 queries, 0 pages, 0 impres
 
 ## 14. The overnight session, 2026-09-24: what is staged, and the five decisions
 
-Ty's instruction was to research and lay out the new content so production could start fast, and to
+T's instruction was to research and lay out the new content so production could start fast, and to
 defer anything needing him to the end. **Two pages are drafted and passing every gate, and nothing is
 pushed.** This section is the morning list, shortest first.
 
 ### The decisions, and only the first one is urgent
 
-**Items 1 to 3 were closed on Ty's instruction on 2026-09-24, with one deviation recorded. Read that first.**
+**Items 1 to 3 were closed on T's instruction on 2026-09-24, with one deviation recorded. Read that first.**
 
 | # | Decision | State |
 |---|---|---|
@@ -687,7 +687,7 @@ What ran instead, and what it is worth:
 
 **Twenty-four guides live, up from seventeen at the start of the day.** Published today:
 `freeze-damage-triage`, `rv-slide-out-not-working`, the new-owner walkthrough (`manuals/start-here.html`, pinned
-in the manuals hub by Ty's ruling), `trailer-brakes-required`, `rv-roof-leak-repair`,
+in the manuals hub by T's ruling), `trailer-brakes-required`, `rv-roof-leak-repair`,
 `rv-leveling-jacks-not-working`, `rv-battery-not-charging` and `rv-toilet-not-flushing`, plus a correctness fix on
 the towing page. **All 46 sitemap URLs return 200**, every gate green, and every page confirmed live from outside.
 
@@ -730,7 +730,7 @@ should look at the tab itself
 ### 2026-09-24 late: the inline anchor, and the audit that was run on the wrong pages
 
 **The "Start here" block on the guides index and the manuals hub rendered as a sliver**, with its text spilling
-out and its border wrapping per line. **Ty caught it from a screenshot, not a gate.** The cause, measured on the
+out and its border wrapping per line. **T caught it from a screenshot, not a gate.** The cause, measured on the
 rendered page rather than read from the markup: the block is an `<a class="card man-pinned">`, an anchor is
 `display:inline` by default, `.card` sets background, border, radius and overflow but **no display**, and
 `.man-pinned` never set one either - while every other card on those hubs does (`.man-tile` is flex, `.card.promo`
@@ -896,14 +896,14 @@ fold what mattered into this file and delete it when the queue emptied. Checked 
 
   - **The seven guides that set maker text in `<i>` and were therefore invisible to
     `check-quotes.py`.** CONVERTED. Twenty-three guides now use the checkable `<b>"..."</b>`
-    convention, which was Ty's ruling on 2026-10-02.
+    convention, which was T's ruling on 2026-10-02.
   - **The macerator page needed an independent review.** DONE, twice: a subagent pass that could
     read the cited PDFs and a bridge pass that could not. Seven distinct defects between them.
   - **Neo's brief that the bridge truncated at ~100 characters.** Superseded; the relaying was
     stopped at his request and a passive watcher replaced it.
   - **The 30-amp against 40-amp conflict, left stated rather than resolved.** NOT RE-VERIFIED
     here. It is the one item from that queue whose status is unknown, and it is a one-line change
-    if Ty wants the page to pick one.
+    if T wants the page to pick one.
 
 ---
 

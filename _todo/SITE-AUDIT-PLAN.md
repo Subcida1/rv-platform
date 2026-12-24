@@ -1,6 +1,6 @@
 # Site audit plan — what to check, and what is not worth checking
 
-Written 2026-10-09 from three research passes Ty asked for: *"use sub agents to scan and identify
+Written 2026-10-09 from three research passes T asked for: *"use sub agents to scan and identify
 issues on the website, run various scans and look up the best scans and checks to perform, for both
 user experience, ui interactivity, SEO results, best practices, business practices."*
 

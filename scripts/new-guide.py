@@ -153,7 +153,7 @@ def main():
              '</div>\n' % (html.escape(a.title),
                             html.escape(a.lede), _today_human))
 
-    # THE BODY NEEDS ITS WRAPPER OR IT RUNS EDGE TO EDGE ON A PHONE. Found 2026-10-09, by Ty
+    # THE BODY NEEDS ITS WRAPPER OR IT RUNS EDGE TO EDGE ON A PHONE. Found 2026-10-09, by T
     # looking at a guide on his phone: "the text goes straight from the edge of my screen to the
     # other edge." The body was written straight into <main>, so no .wrap ever applied a gutter and
     # every paragraph measured left=0 right=0 at 360px. The .sec prose / .wrap narrow pair is what
@@ -167,7 +167,7 @@ def main():
             # The closing line every guide carries: the door a reader who has just finished
             # reading might want. Added 2026-10-13 (Brandt) -- /about and /contact had zero
             # in-body links from anywhere on the site before this. The /about link came back
-            # out the same evening, at Ty's call: "Remove the second About OriginRV link its
+            # out the same evening, at T's call: "Remove the second About OriginRV link its
             # completley flooding the look of our page." The line is centred by .page-foot.
             + ' <p class="page-foot">Something wrong here, or something missing? '
               '<a href="/contact">Tell us</a>.</p>\n'
@@ -199,7 +199,7 @@ def main():
                 f'  <div class="guide-ic">{a.icon}</div>\n  <div class="guide-body">\n'
                 f'  <div class="guide-title">{a.tile_title}</div>\n'
                 f'  <div class="guide-meta">{a.tile_meta}</div>\n  </div>\n  </a>\n')
-        # NO .guide-go ON AN ORDINARY TILE. Ty, 2026-10-09: "the new guides have a read the guide
+        # NO .guide-go ON AN ORDINARY TILE. T, 2026-10-09: "the new guides have a read the guide
         # link on their buttons in the guide index? consistency is key here for our visual
         # structure." It is a real element and it belongs to the .man-pinned cards, which use it as
         # "Open the walkthrough". An ordinary guide tile is the whole card as one link, and 38 of

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Does every page's copy actually cover the query it targets?
 
-WHY THIS EXISTS. Ty asked for a keyword checker after the demand research showed the site's
+WHY THIS EXISTS. T asked for a keyword checker after the demand research showed the site's
 pages were ranked for queries the copy half-covered. The research conclusion (2026-10-05,
 reference/infrastructure/quality-gates.md) is that NO maintained tool does this: Lighthouse's SEO
 category checks structure and presence only, `@capigo/seo-checker` likewise, and the one tool that

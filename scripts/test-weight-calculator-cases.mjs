@@ -1,7 +1,7 @@
 /* One hundred real-world setups through the weight calculator, checked against a SECOND
    implementation of the arithmetic rather than against the calculator's own code.
 
-   WHY THIS EXISTS. Ty, 2026-10-14: "test the calculator with 100 different real world set ups
+   WHY THIS EXISTS. T, 2026-10-14: "test the calculator with 100 different real world set ups
    and make sure its functioning correctly ... we need the calculator to be 95%+ assured its
    output is functional, as intended, and correct."
 

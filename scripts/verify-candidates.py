@@ -119,7 +119,7 @@ EXCLUDED_PATH = Path(__file__).resolve().parent.parent / "_data" / "excluded.jso
 
 
 def excluded(rec):
-    """Has Ty already ruled this business out?
+    """Has T already ruled this business out?
 
     The passes keep FINDING these businesses - they are in the search results for every market -
     so without this the same ruling gets made again every few states, and the answer is not

@@ -132,7 +132,7 @@ in principle, with the reason recorded
 | C27 | "when a repair quote approaches the price of a new unit, ask about the labor separately, because RVers replace these water heaters regularly" | a behaviour claim with no source | NAMED-UNSOURCED |
 | C28 | element test method: meters on ohms, low resistance across the terminals, open to the tank body | a method, no source needed | CONFIRMED |
 | C29 | FAQ: "most units run one heat source at a time from the selector switch, and propane is the higher-output option. Running both at once on older units can draw more current" | two claims, unsourced. The higher-output half is checkable against maker ratings | UNSOURCED |
-| C30 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance metadata. Ty ruled 2026-09-23 that the line stays and is fine print | CONFIRMED |
+| C30 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance metadata. T ruled 2026-09-23 that the line stays and is fine print | CONFIRMED |
 
 ## 8. Defects, ranked
 
@@ -172,7 +172,7 @@ in principle, with the reason recorded
 - **D6 — the free checks that carry no number are still doing the page's heavy lifting**, and C6, C7 and
   C23 have no source at all. A reader acting on "the centre bypass valve closed" deserves it stated by
   someone other than us.
-- **D7 — the page-level "Last reviewed" line** (C30) is settled: Ty ruled 2026-09-23 that it stays and is
+- **D7 — the page-level "Last reviewed" line** (C30) is settled: T ruled 2026-09-23 that it stays and is
   fine print. Do not re-open it.
 
 ## 9. Demand tier — D2, measured
@@ -191,7 +191,7 @@ RVBusiness and supplied by Specialized Dispatch Services.
   rule (recorded 2026-09-23) put the furnace ahead of it because the furnace's peak is January, and
   indexing lags publication.
 
-## 10. Decisions made, and the one thing for Ty
+## 10. Decisions made, and the one thing for T
 
 **Mine, recorded so they are not re-litigated:**
 
@@ -203,7 +203,7 @@ RVBusiness and supplied by Specialized Dispatch Services.
 5. **C24's ammonia line is treated as a defect to resolve, not a claim to source.** A water heater cannot
    smell of ammonia, and if the sentence survives it will be about propane odourant or soot.
 
-**For Ty, if he wants one:** C27 ("RVers replace these water heaters regularly") is a behaviour claim with
+**For T, if he wants one:** C27 ("RVers replace these water heaters regularly") is a behaviour claim with
 no source. My recommendation is to cut the claim and keep the advice — ask about labour separately —
 because the price comparison stands on its own without it.
 

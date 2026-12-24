@@ -100,7 +100,7 @@ H2  The visual checks before every trip
 | C12 | sidewall cracking, bulges, and anything caught in the tread are stops rather than symptoms | visual inspection guidance; safety framing | CONFIRMED |
 | C13 | the certification label's pressure is a cold pressure | definition; the placard says so | CONFIRMED |
 | C14 | never buy used RV tires | our advice, and the page already argues it | CONFIRMED |
-| C15 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance; Ty ruled it stays and is fine print | CONFIRMED |
+| C15 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance; T ruled it stays and is fine print | CONFIRMED |
 
 ## 8. Defects, ranked
 

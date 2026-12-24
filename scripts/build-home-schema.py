@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The homepage's ItemList: what this site actually offers, in the block only machines read.
 
-WHY THIS EXISTS. Ty, 2026-10-14, on the queued finding: "Homepage JSON-LD ItemList
+WHY THIS EXISTS. T, 2026-10-14, on the queued finding: "Homepage JSON-LD ItemList
 ... Your recommendation on all." The homepage declared WebSite+SearchAction and
 Organization, and never declared the SET of things it offers. An ItemList is that
 declaration: 14 tools and 47 guides, each with a name and a url.

@@ -158,7 +158,7 @@ def report(slug, radius, limit):
     # band, because suppressing it would hide a real gap the day a business opens. What
     # this stops is the next pass spending another full research budget to rediscover the
     # same emptiness -- the western Rio Grande Valley cost about 1.6 million tokens for a
-    # null. Written 2026-10-02 on Ty's instruction, after that pass.
+    # null. Written 2026-10-02 on T's instruction, after that pass.
     nc = ROOT / "_data" / "no-coverage.json"
     if nc.exists():
         try:

@@ -1,7 +1,7 @@
 {
   "_why": "Businesses found and deliberately left out, with the rule that excludes them. The search results do not forget them; this file is how the directory does not re-litigate a settled ruling. Consulted by verify-candidates.py. A ruling that KEEPS something in lives here too, so the reason survives with the businesses it applies to.",
   "truck-diesel-shops": {
-    "rule": "A truck, diesel or fleet business that also takes RVs is not an RV business. Ty, 2026-09-28: \"no truck stops itll get too confusing\".",
+    "rule": "A truck, diesel or fleet business that also takes RVs is not an RV business. T, 2026-09-28: \"no truck stops itll get too confusing\".",
     "businesses": [
       {
         "n": "Mor-Jon Inc.",
@@ -91,7 +91,7 @@
       {
         "n": "J & J Truck Repair and Parts",
         "u": "https://jjtruckrepairandparts.com/",
-        "why": "Describes itself as 'a truck and RV repair shop' and tags itself a truck shop. A truck business that also takes RVs is not an RV business (Ty, 2026-09-28)."
+        "why": "Describes itself as 'a truck and RV repair shop' and tags itself a truck shop. A truck business that also takes RVs is not an RV business (T, 2026-09-28)."
       },
       {
         "n": "D&J Truck and RV Repair",
@@ -106,12 +106,12 @@
       {
         "n": "Coffman's Truck Service & Towing",
         "u": "https://coffmanstruck.com/",
-        "why": "A truck service and towing business in Danville that 'repairs and maintains motorhomes and RVs as well as trucks'. Truck-first, RV as an addition, which is the shape Ty's rule excludes however good the RV page is."
+        "why": "A truck service and towing business in Danville that 'repairs and maintains motorhomes and RVs as well as trucks'. Truck-first, RV as an addition, which is the shape T's rule excludes however good the RV page is."
       }
     ]
   },
   "service-not-repair": {
-    "rule": "The directory is REPAIR. Cleaning, detailing, inspection and tank service stay out even when the business is RV-only and has its own site. Ty, 2026-09-28 on Park & Purge: \"Nah thats not the same and not really what people are looking for.\"",
+    "rule": "The directory is REPAIR. Cleaning, detailing, inspection and tank service stay out even when the business is RV-only and has its own site. T, 2026-09-28 on Park & Purge: \"Nah thats not the same and not really what people are looking for.\"",
     "businesses": [
       {
         "n": "Park & Purge",
@@ -201,7 +201,7 @@
     ]
   },
   "dealer-service-departments": {
-    "rule": "A DEALER'S SERVICE DEPARTMENT STAYS IN, even where its site does not say in so many words that it takes outside work. Ty, 2026-10-06: \"I agree leave them.\" The truck-shop and service-not-repair rules do not reach it, because a service bay is a real place to take a coach to, which is what this directory is for. Listed here so a future pass does not flag them again as unverified: eight were flagged by the California audit on 2026-10-02 and the ruling is to keep all eight.",
+    "rule": "A DEALER'S SERVICE DEPARTMENT STAYS IN, even where its site does not say in so many words that it takes outside work. T, 2026-10-06: \"I agree leave them.\" The truck-shop and service-not-repair rules do not reach it, because a service bay is a real place to take a coach to, which is what this directory is for. Listed here so a future pass does not flag them again as unverified: eight were flagged by the California audit on 2026-10-02 and the ruling is to keep all eight.",
     "businesses": [
       {
         "n": "Bakersfield RV Center"

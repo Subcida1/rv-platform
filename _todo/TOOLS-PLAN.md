@@ -1,6 +1,6 @@
 # Which RV tools to build, and why
 
-**What this is.** Ty asked for tools chosen by SEO and keyword research rather than by taste, for a catalogue of
+**What this is.** T asked for tools chosen by SEO and keyword research rather than by taste, for a catalogue of
 which ones need him, and for everything buildable alone to be built and tested. This is the measurement, the
 catalogue, and the reasoning. Built 2026-10-02 overnight.
 
@@ -53,7 +53,7 @@ evidence is a dash need a different argument than volume.
 
 **The shape of that table is the finding.** Every tool idea that looked big online is a generic term with no RV
 qualification. The RV demand that does exist is concentrated in **places**, not calculators: dump stations, GPS,
-floor plans, campgrounds. Read that against Ty's own pipeline list, which already names four tools, and three of
+floor plans, campgrounds. Read that against T's own pipeline list, which already names four tools, and three of
 the four are exactly the ones with measurable RV demand. **His instinct was right and the numbers agree.**
 
 ## 3. The catalogue
@@ -71,7 +71,7 @@ That is the whole distinction used here.
 | Tire date code decoder | no data (a dash) | **buildable and trivially correct**: the DOT code is federal, and NHTSA states the rule itself. Cheap. Justified by correctness, not by volume |
 | Tire pressure by load | 21 | needs the maker inflation tables per tyre, a real research pass first |
 
-### B. Needs Ty, and each for a different reason
+### B. Needs T, and each for a different reason
 
 | tool | demand | what he has to decide |
 |---|---|---|

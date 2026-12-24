@@ -134,7 +134,7 @@ Statuses use the ledger's vocabulary (`CONFIRMED`, `READ`, `WAIVED`, `SOURCED`, 
 is a machine input to `verify-content.py`. **The reading is done: the status column below carries what was read, and
 the documents are named in `## 12`.**
 
-The floor is Ty's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
+The floor is T's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
 maker's own document before drafting; a definition, an illustration or arithmetic may stand. **Because a moving
 room can crush someone, every claim about the override, about clearing the room before travel, about reaching
 into the mechanism, and about working on a circuit that can command movement is in the list whether or not it
@@ -231,7 +231,7 @@ This programme's classes were learned the hard way on seventeen pages. They appl
 7. **The page is not published before its review and confirm**, and its class sweep runs after verification with
    the raw HTML.
 
-**For Ty: no open calls.** The one question the sibling specs raised was the cost convention, and it is settled.
+**For T: no open calls.** The one question the sibling specs raised was the cost convention, and it is settled.
 
 ## 11. The reading
 

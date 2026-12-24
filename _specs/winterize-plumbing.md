@@ -102,7 +102,7 @@ H2  Spring: How to de-winterize RV plumbing
 | C11 | antifreeze is the safer default for a first-timer because it survives a missed trap | reasoning from the mechanism, and honestly framed | CONFIRMED |
 | C12 | remove the inline water filter and protect the wet bay | maker's instructions | SOURCED |
 | C13 | dump the waste tanks before storage | practice | CONFIRMED |
-| C14 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance; fine print per Ty's ruling | CONFIRMED |
+| C14 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance; fine print per T's ruling | CONFIRMED |
 
 ## 8. Defects, ranked
 

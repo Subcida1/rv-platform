@@ -99,16 +99,16 @@ twelve was read or confirmed on 2026-09-23 while the page was drafted; nothing s
 | C9 | a roof that is walked on in cold weather can crack a membrane | maker guidance on roof materials | SOURCED |
 | C10 | the vents, skylights and AC shrouds are where snow load concentrates | engineering description | CONFIRMED |
 | C11 | "The single most valuable habit" — a heading | **a ranking claim in a heading: the fourth instance of this shape in the programme** | NAMED-UNSOURCED |
-| C12 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance; fine print per Ty's ruling | CONFIRMED |
+| C12 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance; fine print per T's ruling | CONFIRMED |
 | C13 | **Keystone's maintenance facts: attachments, seams and joints need attention every 90 days; touch-ups need the same sealant as originally installed, because two brands may not bond; never a silicone product on the membrane; Alpha sealants on an Alpha system** | the same Keystone 2026 owner's manual, care and maintenance section — **itemized after Claude flagged them as unlisted** | READ, 2026-09-23 |
 | C14 | **The Alpha system is Alpha's TPO membrane, the same manual's name for the roof material, with Alpha sealants supplied by the dealership** | the same Keystone manual, "Alpha TPO roof material" | READ, 2026-09-23 |
-| C15 | **An RV roof has almost no fall to it, so meltwater pools where the deck dips** | a construction description rather than a figure — **Ty's scoping rule: no number and no safety step, so it is read-free by rule, but it is itemized here because the whole ponding argument rests on it** | CONFIRMED by scoping rule |
+| C15 | **An RV roof has almost no fall to it, so meltwater pools where the deck dips** | a construction description rather than a figure — **T's scoping rule: no number and no safety step, so it is read-free by rule, but it is itemized here because the whole ponding argument rests on it** | CONFIRMED by scoping rule |
 
 ## 8. Defects, ranked
 
 - **D1 — the heading shapes recur.** *"The single most valuable habit"* is the same family as *"the rule
   that saves most people/owners"* on three other pages, and *"What actually damages a roof"* is fine. Fix on
-  this page; the verified pages stay as they are pending Ty's call.
+  this page; the verified pages stay as they are pending T's call.
 - **D2 — the Boxabl comparison.** A prefab box home's rating is not an RV rating, and the page uses it as
   if it were a second data point. Either drop it or state plainly what it is and why it is being used as a
   comparison.
@@ -171,7 +171,7 @@ Decisions the draft settled, all of which were live claims:
   them. The derived column (water content times 62.4) is new and is the page's only table.
 - **D1 resolved on this page** with *Protect the roof before the snow*. The same heading shape is
   still live on three verified pages (`rv-furnace-not-working`, `rv-refrigerator-not-cooling`,
-  `rv-water-heater-not-heating`) and is still Ty's call.
+  `rv-water-heater-not-heating`) and is still T's call.
 - **Cut for having nothing behind them**: the dynamic-versus-static load paragraph, *"gutters and
   downspouts"* (an RV has none), *"every RV owner ... wonders the same thing"*, *"accelerates aging
   faster than almost anything else"*, *"a known term in the trade: a fishmouth"*, and the cover
@@ -206,7 +206,7 @@ What the eight were, and what each became:
    the one followed.
 5. **An unsourced claim about what "people" do** — the clause was cut.
 6. **A load-bearing claim not in the ledger** (*"Most RV roofs are nearly flat by design"*) — reworded, and now
-   C15, recorded CONFIRMED under Ty's scoping rule rather than as a read source, with that stated openly to the
+   C15, recorded CONFIRMED under T's scoping rule rather than as a read source, with that stated openly to the
    reviewer so it can be challenged.
 7. **Four Keystone maintenance facts not itemized** — they do come from the manual already read, and are now
    C13/C14, READ, with the manual's own wording recorded.
@@ -232,7 +232,7 @@ All eight findings FIX-CONFIRMED, the four blocking items no longer blocking, an
 verified — the eleventh in the programme.** Two notes worth keeping:
 
 - **Claude explicitly declined to challenge the C15 scoping call** (*"an RV roof has almost no fall to it"*,
-  recorded CONFIRMED under Ty's no-number-no-safety-step rule rather than as a read source). Its reasoning:
+  recorded CONFIRMED under T's no-number-no-safety-step rule rather than as a read source). Its reasoning:
   the reworded sentence describes a structural fact about low-slope roofs rather than asserting a design
   intent across an unspecified "most", so it does not need a citation, and it carries no number that could be
   wrong. **It said it would have held the line against *"by design"* or *"most RV roofs"*** — the difference

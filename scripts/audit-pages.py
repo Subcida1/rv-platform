@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rank every published page by what is wrong with it, so the work is a list rather than a hunch.
 
-WHY THIS EXISTS. Ty, 2026-10-08: "Review all pages, check for poorly worded titles, headings,
+WHY THIS EXISTS. T, 2026-10-08: "Review all pages, check for poorly worded titles, headings,
 paragraph content, structuring... refine our content to provide the best results possible. Break
 every page down into multiple segments." There are 124 published pages and reading them by eye does
 not scale and does not produce a worklist. This does.

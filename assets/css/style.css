@@ -130,7 +130,7 @@
   /* ---- CAUTION: the amber between "fine" and "failed". Added 2026-09-22.
      There was no amber token, so every warn state was painted with the BLUE tint
      family, which meant a reading at the edge of a limit looked the same as an
-     ordinary blue chip. Ty: "anything outside the rules near the edge as yellow,
+     ordinary blue chip. T: "anything outside the rules near the edge as yellow,
      not our blue". Six rules were doing it and none of them was deliberate.
      Amber ink on a pale amber wash, #8a5a00 on #fef8e3, measures about 5.5:1, so
      it passes AA; pure yellow is not usable as text on white. Deliberately NOT
@@ -224,7 +224,7 @@
   --cl-white:#ffffff;
   --cl-dash:var(--dash);
   /* ---- SEARCH SPECTRUM. Used in exactly one place: the search button's ring,
-     while the field has focus. Ty, 2026-09-22: "scroll basically the google colors
+     while the field has focus. T, 2026-09-22: "scroll basically the google colors
      across the search bars stroke... don't make it blatant theft, just inspired
      from. And just on the 'search' button."
      These are our own four values, not theirs, but they sit in the same family, and
@@ -384,7 +384,7 @@ a{color:inherit;text-decoration:none}
    Scoped to the content areas rather than applied to every anchor, so nav, footer, buttons and the
    card components keep the treatment they were designed with. */
 /* THE CONTENT AREAS WERE NOT THE WHOLE SITE, and the misses were measured rather than guessed.
-   Ty, 2026-10-14, reading the weight calculator: "We have a link in the text you would never know
+   T, 2026-10-14, reading the weight calculator: "We have a link in the text you would never know
    as it doesnt look like a link, make a tool to detect this so we can fix it." A rendered-DOM scan
    of all 133 pages (scripts/check-link-visibility.mjs, wired into ci.sh) found 46 links rendering
    exactly like the text around them, in three containers the 2026-10-08 rule never reached:
@@ -492,14 +492,14 @@ input,select,textarea{font-family:inherit}
 .btn-outline:hover{border-color:var(--text-3);color:var(--text)}
 /* Maker-manual links on the parts hub. NOT a button: it leaves the site for a
    maker's own document, so it should read as a reference rather than an action.
-   Ty, 2026-10-09: "the how to fix it buttons and the manuals buttons look too
+   T, 2026-10-09: "the how to fix it buttons and the manuals buttons look too
    similar ... make the manuals buttons look totally different somehow." Until
    now they were both pills with a surface fill, differing only in border weight
    and a shadow, which is not a difference a reader can name. This drops the pill
    entirely: squared, flat, smaller, quiet, with an off-site arrow. The guide
    button keeps the gradient edge and stays the only pressable-looking thing. */
 /* THE HOVER LOOK IS THE RESTING LOOK, THE SAME MOVE AS THE FITS PILLS.
-   Ty, 2026-10-10: "I feel like we should do the same thing with the manuals buttons -- basically
+   T, 2026-10-10: "I feel like we should do the same thing with the manuals buttons -- basically
    their hover state instead of their current state. Their hover state is much more identifiable."
    The button used to rest as a tinted face with muted ink and only reach full contrast under the
    pointer, which meant the reader had to touch every one to find out what it was. It now rests at
@@ -520,7 +520,7 @@ input,select,textarea{font-family:inherit}
    un-gapped, they are gone: measured on the live homepage CTA, the space after the
    count is 0px wide and the label paints as "All61RV guides, grouped by system".
    So on this button the gap IS the space, and it has to be ONE word space: not zero
-   (the old value here, and the bug Ty found on 2026-11-24), and not the 9px the icon
+   (the old value here, and the bug T found on 2026-11-24), and not the 9px the icon
    pair wants either, because 9px against the ~4.45px an Inter space at 16px/600 is
    worth reads as a double space. .278em is that measurement kept as a ratio, so the
    label still gets exactly one space if it is ever set at .btn-sm or .btn-lg size. */
@@ -541,7 +541,7 @@ input,select,textarea{font-family:inherit}
 .util .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:7px;padding-bottom:7px}
 .util-l,.util-r{display:flex;gap:22px;align-items:center}
 .util-l{flex-wrap:wrap}
-/* A STRIP LINK IS ONE LINE. Ty, 2026-10-11, mobile pass: "a lot of stuff still isn't centered or
+/* A STRIP LINK IS ONE LINE. T, 2026-10-11, mobile pass: "a lot of stuff still isn't centered or
    visually balanced when it should be on mobile." Measured at 360px before this rule, on every
    page of the site: "Find RV service" rendered 43px wide and THREE lines tall, and "Winter
    guides" 37px wide and two lines. The flex row was squeezing each link to a fraction of its
@@ -605,7 +605,7 @@ input,select,textarea{font-family:inherit}
    sticks for the whole page. Nothing else targets #site-nav, so there is no box
    left behind that needed its styles. */
 #site-nav{display:contents}
-/* THE NEW-OWNER GUIDE'S NAVIGATION. Ty, 2026-10-07: "Utilize some type of organizational
+/* THE NEW-OWNER GUIDE'S NAVIGATION. T, 2026-10-07: "Utilize some type of organizational
    feature so easily skim and browse the content as this will be a large guide."
 
    A sticky list of the guide's own sections, on the left at desktop width and collapsed to a
@@ -617,7 +617,7 @@ input,select,textarea{font-family:inherit}
    header offset is one number in one place rather than three. */
 /* The guide's own sections. <details> is already styled for .faq and .man-models; this is the
    same idea at a size that suits a long read, and it needs no script. */
-/* THE GUIDE READS AS A WALL OF TEXT WITHOUT THESE. Ty, 2026-10-07: "i feel we should make it more
+/* THE GUIDE READS AS A WALL OF TEXT WITHOUT THESE. T, 2026-10-07: "i feel we should make it more
    visually appealing now, space out the various sections better, wrap things in elements to
    separate the guide ... right now its just a wall of text thats a bit too much."
 
@@ -631,7 +631,7 @@ input,select,textarea{font-family:inherit}
    The quotations keep their <b> tags: check-quotes.py reads that shape, so it is the styling that
    changes, not the markup. */
 
-/* THE CONTENT FILLS THE PAGE, NOW THAT THE RAIL IS GONE. Ty, 2026-10-08: "the content is all still
+/* THE CONTENT FILLS THE PAGE, NOW THAT THE RAIL IS GONE. T, 2026-10-08: "the content is all still
    sized the same? it should be taking up the entire area." He was right and the cause was here: the
    250px sidebar was removed but the body stayed capped at 74ch, so measured at 1280px and again at
    1920px the prose sat at 658px inside a 1152px container. 494px of the page was empty, and the
@@ -639,7 +639,7 @@ input,select,textarea{font-family:inherit}
    is gone and the font size matches the guides. */
 .no-body{min-width:0;max-width:none;font-size: var(--fs-lg)}
 .no-body>p,.no-sec p{color:var(--text-2);line-height:1.75;margin:14px 0}
-/* LIST ITEMS RAN TOGETHER. Ty, 2026-10-08: "there's no space between the end of number one's text
+/* LIST ITEMS RAN TOGETHER. T, 2026-10-08: "there's no space between the end of number one's text
    ... and the beginning of number two's text ... there should be like a line break there."
    A list inside the guide had browser defaults and nothing else -- the <ol> carried margins, its
    <li>s carried none, so each item's last line sat directly on the next item's first line. The
@@ -651,7 +651,7 @@ input,select,textarea{font-family:inherit}
    every row would read as though the whole first column were quotations. */
 .no-body .sym,.no-sec .sym{font-weight:600;color:var(--text)}
 /* THE SYSTEM CHIPS ARE GONE, AND THIS IS WHY, so they are not reinvented. They were a rounded,
-   tinted, uppercase pill at the head of each symptom cell: "120 VOLTS", "12 VOLTS", "BATTERY". Ty,
+   tinted, uppercase pill at the head of each symptom cell: "120 VOLTS", "12 VOLTS", "BATTERY". T,
    2026-10-09: "they just look out of place ... can we just get rid of them completely maybe. I wish
    we could keep them, but I don't know how to make them look like they belong." He was right, and
    the fault was the SHAPE, not the position. A pill is a button, these were never clickable, and
@@ -686,7 +686,7 @@ input,select,textarea{font-family:inherit}
   background:var(--tint-bg);border:1px solid var(--tint-edge);color:var(--text-2);line-height:1.7}
 /* THE DAMAGE MARKER. NOTE THE DECLARATION ORDER: border-color is a shorthand that resets
    all four sides, so it has to come BEFORE border-left-color or it silently overwrites the
-   strong left edge with the pale one. Measured wrong first, fixed 2026-10-08. Ty, 2026-10-08: "create some kind of uniform visual identifier that says, like,
+   strong left edge with the pale one. Measured wrong first, fixed 2026-10-08. T, 2026-10-08: "create some kind of uniform visual identifier that says, like,
    hey, this is important. This may cause damage, read this section type thing, visually communicate
    that and use it uniformly throughout the entire website." One component, three variants, and one
    rule for which applies, so a reader learns what the colour means once and it holds on every page:
@@ -714,7 +714,7 @@ input,select,textarea{font-family:inherit}
 .page-toc a{color:var(--text-2);text-decoration:none}
 .page-toc a:hover{text-decoration:underline}
 @media (min-width:720px){.page-toc ul{columns:2;column-gap:32px}}
-/* THE GUIDE'S TABLES FILL THE WIDTH AND READ LEFT TO RIGHT. Ty, 2026-10-08: "The table is still
+/* THE GUIDE'S TABLES FILL THE WIDTH AND READ LEFT TO RIGHT. T, 2026-10-08: "The table is still
    skinny AF it looks odd." Two screen rules written for other pages were doing it. .man-table is
    capped at max-width:520px, which is right for a narrow data table and wrong for a three-column
    symptom table sitting in a 1152px column, and .man-table td:last-child is right-aligned and bold
@@ -776,7 +776,7 @@ input,select,textarea{font-family:inherit}
 .town-near .sm{color:var(--text-3);font-weight:400;font-size: var(--fs-sm)}
 .town-near-empty{margin:20px 0 0;color:var(--text-3);font-size: var(--fs-sm)}
 
-/* MOBILE, WHICH IS WHERE THIS PAGE IS ACTUALLY READ. Ty, 2026-10-08: "we're focusing on mobile
+/* MOBILE, WHICH IS WHERE THIS PAGE IS ACTUALLY READ. T, 2026-10-08: "we're focusing on mobile
    layout remember not 2k." Measured at 360px: the three-column symptom table needed 338px inside a
    312px container, so it fell back to the sideways scroll the wide-table wrapper exists for, and the
    standalone links in its third column measured 38px tall against the 44px floor this site holds
@@ -841,7 +841,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 .logo-mark{width:38px;height:38px;border-radius:12px;background:var(--grad);display:grid;place-items:center;box-shadow:0 8px 20px -8px rgba(244,63,94,.6)}
 .logo-mark svg{width:22px;height:22px}
 .logo-name{font-size: var(--fs-2xl);font-weight:800;letter-spacing:-.02em}
-/* "Origin" is solid ink and only "RV" carries the gradient. Ty, 2026-10-05: the
+/* "Origin" is solid ink and only "RV" carries the gradient. T, 2026-10-05: the
    whole name used to be gradient; the split puts the brand blue on the letters
    RV, matching the "RV tools" gradient in the hero heading. "Origin" deliberately
    has no span, so it inherits the colour around it -- ink in the nav, white in the
@@ -849,7 +849,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 .logo-name .rv{color:var(--brand-deep);padding:0 1px}
 .nav-links{display:flex;gap:4px;align-items:center}
 .nav-link{padding:10px 13px;font-size: var(--fs-md);font-weight:500;color:var(--text-2);border-radius:10px;transition:.16s}
-/* No pill behind a nav item. Ty, 2026-09-22: the highlight around the dropdowns
+/* No pill behind a nav item. T, 2026-09-22: the highlight around the dropdowns
    did not match the site and he wanted it gone. The feedback on hover is the text
    darkening and, on a dropdown, the panel opening. Measured before removing it: the
    pill was a cool grey (231,232,235), and there is no warm colour anywhere in the
@@ -861,7 +861,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
    stylesheet, less the 6px translateY it animates away), and that dead strip was
    enough: the pointer left .nav-group on the way down, hover ended, and the panel
    closed before the pointer reached it -- which is why the menu "sometimes
-   disappears" depending on how fast you move. Ty, 2026-10-05: "it's too sensitive
+   disappears" depending on how fast you move. T, 2026-10-05: "it's too sensitive
    right now". The ::before spans the strip and, being inside the group's own link,
    keeps the whole .nav-group hovered while the pointer crosses it. It only exists
    while the panel is open, because it is pointer-events:none until the group is
@@ -905,7 +905,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 .nav-group:hover>.nav-link::before,.nav-group.open>.nav-link::before{pointer-events:auto}
 .nav-group .caret{display:inline-block;margin-left:4px;font-size: var(--fs-xs);color:var(--text-3);transition:transform .16s}
 .nav-group:hover .caret,.nav-group.open .caret{transform:rotate(180deg)}
-/* No shadow on the dropdown. Ty, 2026-09-22: "its the shading around the dropdown".
+/* No shadow on the dropdown. T, 2026-09-22: "its the shading around the dropdown".
    The panel separates from the page with its border instead, which is the flat look the
    rest of the site uses. */
 .drop{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(6px);min-width:230px;background:var(--surface);border:1px solid var(--border-2);border-radius:var(--radius);padding:8px;opacity:0;pointer-events:none;transition:.18s}
@@ -1063,7 +1063,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 /* ============================================================
    SITE-WIDE SEARCH (2026-09-22)
 
-   Ty: "i'd like to integrate a sitewide searchfield basically as its going to be
+   T: "i'd like to integrate a sitewide searchfield basically as its going to be
    an 'everything rv' site so we need a sitewide searchfield, integrate it cleanly
    and intelligently."
 
@@ -1126,7 +1126,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
    360/393/430: hero 18px, everything else 24px). That patch is gone; the hero now
    takes the same 24px gutter as the rest of the page. */
 .hero-inner{position:relative;z-index:2;padding-top:44px;padding-bottom:30px;text-align:center}
-/* The kicker pill that used to sit above this is gone (Ty, 2026-10-05: "it said
+/* The kicker pill that used to sit above this is gone (T, 2026-10-05: "it said
    everything on one open road and a little button. We should remove that button and
    move all of the content up"). Its <h1> top margin went with it, and .hero-inner's
    padding-top came down from 92px to 44px. Measured before: 154px of dead space
@@ -1138,7 +1138,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 .search-bar{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--border-2);border-radius:999px;padding:8px 8px 8px 22px;box-shadow:var(--shadow);transition:.18s}
 .search-bar:focus-within{border-color:var(--b1);box-shadow:0 0 0 3px var(--glow)}
 /* NO MARK IN THE SEARCH FIELD. A road-receding SVG sat here at 23px, on the left of
-   every search bar. Ty, 2026-10-10: "I also kind of don't like the little road emblem
+   every search bar. T, 2026-10-10: "I also kind of don't like the little road emblem
    we've put on all of the search bars on the left side. Maybe we should get rid of
    that." Its `.search-bar svg` sizing rule goes with it, and the pill's 22px left
    inset is now simply the field's own padding. The placeholder carries the job the
@@ -1152,7 +1152,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 .search-bar input{flex:1;min-width:0;background:none;border:none;outline:none;color:var(--text);font-size: var(--fs-lg);min-height:44px}
 .search-bar input::placeholder{color:var(--text-3)}
 .search-bar .btn{padding:11px 24px}
-/* Ty, 2026-09-22: "when you click up on the bar to input text, can we scroll
+/* T, 2026-09-22: "when you click up on the bar to input text, can we scroll
    basically the google colors across the search bars stroke, how they kinda spread
    out... just on the 'search' button."
    The Search button is already a gradient-stroke pill (see .btn-gb): a white face
@@ -1172,7 +1172,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
    switching. */
 @property --sp-angle{syntax:"<angle>";initial-value:0deg;inherits:false}
 /* THE RING IS ITS OWN ELEMENT, AND THAT IS WHAT MAKES THE FADE POSSIBLE.
-   Ty, 2026-10-05: "the Rainbow Google effect just abruptly starts. I want that to
+   T, 2026-10-05: "the Rainbow Google effect just abruptly starts. I want that to
    smoothly fade in so the colours roll out individually, and then it becomes the
    rotating effect." The spectrum used to be a second background-image on the
    button, swapped in on :focus-within -- and background-image is not animatable, so
@@ -1224,14 +1224,14 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 .chip{font-size: var(--fs-sm);font-weight:500;color:var(--text-2);border:1px solid var(--border-2);border-radius:999px;padding:7px 15px;background:var(--surface);transition:.16s;cursor:pointer}
 .chip:hover{color:var(--b1);border-color:var(--b2)}
 /* The tool row on the homepage. Every calculator is reachable from the fold, so
-   the band stops being a billboard for one of them. Ty, 2026-10-05: "I still
+   the band stops being a billboard for one of them. T, 2026-10-05: "I still
    don't see many of the other buttons other than the weight calculator... we can
    fit a lot more right here". Slightly tighter than a lone chip because eight of
    them share the width. */
 .chips-tools{margin-top:20px;gap:9px}
 .chips-tools .chip{font-size: var(--fs-xs);padding:7px 13px}
 .hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;align-items:stretch}
-/* The three figures are DOORS, not decoration. Ty, 2026-10-05: the "$0 No
+/* The three figures are DOORS, not decoration. T, 2026-10-05: the "$0 No
    paywall" tile was the one that "should be a more useful link", and the other
    two were already links with nothing to say where they led. Each is now a
    destination: the number stays the proof, and a line under it says what is
@@ -1245,10 +1245,10 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 .hstat-p{font-size: var(--fs-xs);color:var(--text-3);margin-top:7px;line-height:1.5;flex:1}
 .hstat-go{font-size: var(--fs-xs);font-weight:800;color:var(--b1);margin-top:10px}
 /* THE ONE TILE WITH A FIELD IN IT. The directory tile carries a location box so a reader
-   can go straight to nearby service centres instead of hunting for their state. Ty,
+   can go straight to nearby service centres instead of hunting for their state. T,
    2026-10-05. The tile is a div rather than an anchor because a form cannot live inside
    one; the button inside is the link. */
-/* MOBILE-ONLY, BY DEFAULT. The form was visible at every width until 2026-10-06, when Ty asked
+/* MOBILE-ONLY, BY DEFAULT. The form was visible at every width until 2026-10-06, when T asked
    for the directory tile to end in a text link on desktop like its two neighbours and keep the
    field on mobile. It is hidden here and shown in the consolidated block at 720px, which is the
    breakpoint where .hero-stats already stacks to one column -- the place the layout changes,
@@ -1260,14 +1260,14 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 .hstat-form .btn{flex:0 0 auto;white-space:nowrap}
 /* The ambiguity chooser, under the location field. It appears only when a typed town matches
    businesses in more than one state (Klamath is a real town in Oregon AND California), so the
-   common case never sees it. Ty, 2026-10-05: "we could just display every city named klamath
+   common case never sees it. T, 2026-10-05: "we could just display every city named klamath
    in a drop down for them to choose which one they mean." */
 .locate-choices{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:10px;width:100%}
 .locate-ask{font-size: var(--fs-xs);color:var(--text-3)}
 .locate-choices a{font-size: var(--fs-xs);font-weight:700;color:var(--b1);border:1px solid var(--border-2);border-radius:999px;padding:6px 12px;background:var(--surface);transition:.16s}
 .locate-choices a:hover,.locate-choices a:focus-visible{border-color:var(--b2);background:var(--surface-2);color:var(--text)}
 /* The first-timer's door, on its own. A wide card with the copy left and the action
-   right, so it does not read as one more entry in the menu above it. Ty, 2026-10-05:
+   right, so it does not read as one more entry in the menu above it. T, 2026-10-05:
    "it should have its entire own element and probably even elevated above these two".
    The tint is the one the site already uses for a highlighted surface. */
 .start-here{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding:32px 34px;border-color:var(--tint-edge);background:var(--tint-bg)}
@@ -1288,7 +1288,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 /* ================= SECTIONS ================= */
 .sec{padding:88px 0}
 .sec-alt{background:var(--band);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-/* Centred by DEFAULT, not by opt-in. Ty, 2026-10-05: "we should center all of
+/* Centred by DEFAULT, not by opt-in. T, 2026-10-05: "we should center all of
    these headings... make sure that everything is always centered... it looks
    equal across both sides of the website." It used to be opt-in via .center, and
    two headings on the homepage had been left behind by omission, so the page read
@@ -1366,7 +1366,7 @@ div.page-foot{background:var(--surface);border:1px solid var(--border);border-ra
    than .sec-head h2 deliberately: they sit INSIDE a section, not beside it.
    margin, never the padding shorthand, so the .wrap gutter is not zeroed.
 
-   CENTRED. Ty, 2026-10-10, on the parts hub: "the headings for everything I feel should
+   CENTRED. T, 2026-10-10, on the parts hub: "the headings for everything I feel should
    be centered... We should center all of these titles." Centred headings are already this
    site's default and the directory hub's region headings were centred the same way on
    2026-10-06, so the rule is set on the class rather than on one page: the guides hub and
@@ -1378,14 +1378,14 @@ div.page-foot{background:var(--surface);border:1px solid var(--border);border-ra
 .guide-group-note{margin-top:6px;margin-bottom:20px;font-size: var(--fs-md);color:var(--text-2);text-align:center}
 /* THE GUIDES INDEX JUMP BAR. 44 guides in six groups is four screens of scrolling,
    and before 2026-10-09 the only way to reach "Winter storage" was to pass the five
-   groups above it. Ty: "there's a lot of tiles to look through ... make this easier
+   groups above it. T: "there's a lot of tiles to look through ... make this easier
    to navigate." This is a table of contents, the one navigation fix the evidence
    supports for a long index. It sticks under nav.main, which is 86px tall -- the
    same offset .filters and .sidebar already use. The groups themselves are left
    alone: grouping is already the supported move, and the choice-overload evidence
    does not support cutting guides.
 
-   TINTED, so you can tell it is travelling with you. Ty, 2026-10-10: "I think it
+   TINTED, so you can tell it is travelling with you. T, 2026-10-10: "I think it
    should be a slightly different color because as of right now it's kind of hard to
    tell that it's scrolling with you. Maybe we should make this like a lighter blue
    color." It was --bg, which is the page's own white: a bar that matches the paper
@@ -1396,7 +1396,7 @@ div.page-foot{background:var(--surface);border:1px solid var(--border);border-ra
    edge and the chips stay inside .wrap, which is how the guides hub was built and
    what the parts hub was changed to match on the same day. */
 /* THE STICKY BAR IS PART OF THE HEADER, NOT A BAND OF ITS OWN.
-   Ty, 2026-10-10: "can we do some kind of transparency blurring thing kind of like we do with the
+   T, 2026-10-10: "can we do some kind of transparency blurring thing kind of like we do with the
    main nav bar. For the blue part and also can we align the whole bar that follows us with the top
    nav bar and remove the gap between the two so that they're just perfectly aligned ... right now
    it just stands out, it looks out of place."
@@ -1412,13 +1412,13 @@ div.page-foot{background:var(--surface);border:1px solid var(--border);border-ra
    on a white bar is not a chip -- so they take the tint family's face and edge, which is the same
    pill language the fits tags and the type pills use. Hover still goes solid --tint-ink. */
 .hub-jump{position:sticky;top:85px;z-index:120;margin-top:26px;background:var(--nav-glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
-/* A ROW THAT DOES NOT FILL IS CENTRED. Ty, 2026-10-10: "can we center the buttons that don't run a
+/* A ROW THAT DOES NOT FILL IS CENTRED. T, 2026-10-10: "can we center the buttons that don't run a
    full row?" Nine systems on the parts hub wrap to eight and one, and the one sat hard against the
    left edge; the guides hub does the same with six. justify-content:center is the same answer the
    .guide-grid already carries for its own partial rows, so a full row is unchanged and a short one
    sits in the middle. */
 .hub-jump ul{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;list-style:none;margin:0;padding:9px 0}
-/* EVERY CHIP WEARS ITS OWN EDGE. Ty, 2026-10-10: "I think we can do some kind of better
+/* EVERY CHIP WEARS ITS OWN EDGE. T, 2026-10-10: "I think we can do some kind of better
    animation for the buttons, right now they just turn white on hover over. We give them
    some kind of stroke outline so that you can see each individual button without having to
    hover over it." The border was transparent until hover, which made the bar read as a run
@@ -1426,7 +1426,7 @@ div.page-foot{background:var(--surface);border:1px solid var(--border);border-ra
    so it sits on the tinted band without becoming a second colour, and the hover still lifts
    the chip onto white with a shadow and a 1px rise: the same .16s rhythm every other control
    on the site uses, so it arrives rather than snaps. */
-/* THE WHITE FACE IS THE RESTING FACE. Ty, 2026-10-10: "Let's do the same thing with the
+/* THE WHITE FACE IS THE RESTING FACE. T, 2026-10-10: "Let's do the same thing with the
    navigation bars at the top. The white button just looks better." It rested as a transparent chip
    with a tint edge, which let the band show through and made the whole row read as one object; a
    white face with --b2 lifts each chip off the tint instead.
@@ -1435,7 +1435,7 @@ div.page-foot{background:var(--surface);border:1px solid var(--border);border-ra
    that is the only treatment that reads as a change, and it is the same family the fits pills use,
    so a filled blue chip means "under the pointer" in both places. */
 /* THE RESTING STATE IS THE OLD HOVER STATE, and the hover state is the old resting state.
-   Ty, 2026-10-14: "For all of the hover navbars that folow the user as they scroll through guides,
+   T, 2026-10-14: "For all of the hover navbars that folow the user as they scroll through guides,
    parts, and directory, lets make the buttons normal state colors the current hover state, and
    then make the hover state the current normal state." So the two rules swap their COLOURS. The
    -1px lift stays on hover: he asked for the colours moved, not the motion.
@@ -1446,7 +1446,7 @@ div.page-foot{background:var(--surface);border:1px solid var(--border);border-ra
 .hub-jump a{display:inline-flex;align-items:center;padding:9px 14px;border-radius:999px;font-size: var(--fs-sm);font-weight:600;color:var(--text-inv);background:var(--tint-ink);border:1px solid var(--tint-ink);min-height:40px;transition:background .16s ease,border-color .16s ease,color .16s ease,box-shadow .16s ease,transform .16s ease}
 .hub-jump a:hover{background:var(--tint-bg);border-color:var(--tint-edge);color:var(--tint-ink);transform:translateY(-1px)}
 .hub-jump a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
-/* THE COUNT SPANS ARE GONE, AND SO IS THEIR RULE. Ty, 2026-10-10: "I don't think the directory
+/* THE COUNT SPANS ARE GONE, AND SO IS THEIR RULE. T, 2026-10-10: "I don't think the directory
    needs any numbers next to the location to the regions and the parts also don't really need any
    numbers next to the different categories." Each chip said how many of the thing sat under it,
    which is a count the reader did not ask for and has to read past. The numbers are removed at
@@ -1456,7 +1456,7 @@ div.page-foot{background:var(--surface);border:1px solid var(--border);border-ra
 .guide-group{scroll-margin-top:168px}
 @media(max-width:900px){
   /* A sticky bar on a phone eats a third of the screen, and its chips would have to
-     scroll sideways, which is the pattern Ty rejected for the tool chips. So on a
+     scroll sideways, which is the pattern T rejected for the tool chips. So on a
      narrow screen it is a plain wrapped row of chips at the top of the page. */
   .hub-jump{position:static}
   .hub-jump ul{gap:6px}
@@ -1638,7 +1638,7 @@ footer{background:var(--bg-dark);color:var(--text-on-dark);margin-top:0}
 footer a{color:var(--text-on-dark-2)}
 footer a:hover{color:var(--text-inv)}
 /* BACK TO TOP, as a full-width band at the top of the footer rather than a small floating
-   circle. Ty, 2026-10-05: "can we throw a little 'back to top' button down in the footer as
+   circle. T, 2026-10-05: "can we throw a little 'back to top' button down in the footer as
    well? basically like amazon does it?" A band is easier to hit than a small circle and it
    reads as the end of the page rather than something sitting on top of it. The print
    stylesheet already lists .to-top among the chrome it hides. */
@@ -2119,7 +2119,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    reading might want -- to say something is wrong, or to find out who wrote it. Added
    2026-10-13 (Brandt): /about and /contact carried zero in-body links from anywhere on the
    site, so they were reachable only through nav chrome. */
-/* CENTRED, ALWAYS, ON EVERY PAGE. Ty, 2026-10-13: "This at the bottom should be centered,
+/* CENTRED, ALWAYS, ON EVERY PAGE. T, 2026-10-13: "This at the bottom should be centered,
    always. every page on this one here. or every instance of this 'Something wrong here, or
    something missing? Tell us. About OriginRV.' center it." The line closes the page, so it
    reads as a sign-off rather than as another paragraph of the article. */
@@ -2153,7 +2153,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .deck-panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
 .deck-panel-head{display:flex;align-items:center;gap:8px;font-size: var(--fs-xs);font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--text-2)}
 .deck-panel-head .dot{width:8px;height:8px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--glow);position:relative}
-/* A radar ring, not a blinking dot. Ty, 2026-09-22: "the blue dot next to the live
+/* A radar ring, not a blinking dot. T, 2026-09-22: "the blue dot next to the live
    right now weight verdicts should be animated to show it flashing, pull the user
    in". A hard on/off blink reads as an error state; a slow expanding ring that
    fades out reads as "something is happening", which is the intent, and it is the
@@ -2183,11 +2183,11 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 /* There was NO .bad rule here at all. The panel's cycling readouts include an
    overloaded set (9,357 lb, 102% of both ratings), and those rows had nowhere to
    land, so an overweight reading rendered in the ordinary ink colour with no
-   warning in it. Ty asked for red, so here it is, on the same --danger tokens the
+   warning in it. T asked for red, so here it is, on the same --danger tokens the
    calculator's own failed verdicts use. */
 .deck-sim-row.bad{background:var(--danger-bg);border:1px solid var(--danger-edge);color:var(--danger)}
 .deck-sim-row.bad b{color:var(--danger)}
-/* Sits under the button, not above it, and centred. Ty, 2026-09-22: "It should
+/* Sits under the button, not above it, and centred. T, 2026-09-22: "It should
    probably be below the button not above it, and it needs to be spaced out and
    centered." Above the button it read as a caption for the rows; below, it
    closes the panel and the whole block centres on one axis. */
@@ -2269,7 +2269,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
      horizontal scroller below 720px, and on /parts/ that put 126 cards' type chips outside their own
      card: measured at 360px, the chip sits at left=15 inside a card whose content box starts at 24,
      a 9px escape on each side, because a centred nowrap row wider than its box overflows both ways.
-     Ty's own mobile rule says the opposite of a scroller: "a row of tool chips goes three across
+     T's own mobile rule says the opposite of a scroller: "a row of tool chips goes three across
      rather than becoming a horizontal scroller" (2026-10-08). These chips are a label set, not a
      toolbar, so they wrap. Scoped to .part-types so the homepage tool row keeps the scroller it was
      given for the same reason.
@@ -2332,7 +2332,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    clean example and nothing is hidden that a reader was promised. */
 .tool-viz .viz-shot{display:none}
 .tool-viz .viz-shot.is-on{display:block}
-/* Ty, 2026-10-10: the change between examples should read as a slow dissolve, not a blink.
+/* T, 2026-10-10: the change between examples should read as a slow dissolve, not a blink.
    The duration lives HERE and in toolviz.js's FADE; change both together or the swap
    lands mid-fade and it flickers. */
 .tool-viz .viz-stage{transition:opacity .5s cubic-bezier(.4,0,.2,1)}
@@ -2350,7 +2350,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .verified::before{content:"\2713";display:grid;place-items:center;width:19px;height:19px;border-radius:50%;background:var(--brand);color:var(--text-inv);font-size: var(--fs-xs);font-weight:900}
 /* quieter primary hover (the old pink glow bubble) */
 .btn-primary:hover{box-shadow:0 6px 14px -8px var(--glow);transform:none}
-/* CENTRED, because the same row is centred everywhere else it appears. Ty found this on
+/* CENTRED, because the same row is centred everywhere else it appears. T found this on
    2026-10-14: "the buttons for the tools aren't centered at the top." He is right, and the
    reason it survived is worth keeping. The homepage's pill row is `<div class="chips chips-tools">`
    and `.chips` carries justify-content:center, so it centres. The tools hub's is a bare
@@ -2369,7 +2369,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 @media(max-width:720px){.tool-pipe{grid-template-columns:minmax(0,1fr)}}
 
 /* ============================================================
-   GRADIENT THEMES (2026-09-16, Ty-picking pass)
+   GRADIENT THEMES (2026-09-16, T-picking pass)
    Alternative brand gradients, one per page so the eye can
    compare. Each sets the full gradient family (solid, text
    clip, soft wash, glow). Winner gets promoted to :root.
@@ -2420,8 +2420,8 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .fld.has-err input{border-color:var(--c-rose);box-shadow:0 0 0 1px rgba(244,63,94,.4)}
 
 /* ============================================================
-   GRADIENT ROUND 2 (2026-09-16) - Ty's eye + popular gradients
-   skyline = light blue + pale orange (Ty direction, lead)
+   GRADIENT ROUND 2 (2026-09-16) - T's eye + popular gradients
+   skyline = light blue + pale orange (T direction, lead)
    blurple = Stripe's signature (most-imitated tech gradient)
    lagoon  = cyan -> indigo (top pairing)
    sunset-pop = Instagram purple/pink/orange
@@ -2430,7 +2430,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 
 /* ============================================================
    GRADIENT FINAL: "mist" (2026-09-17) - subtle pastel system
-   Ty: Google/Gemini colors but really, really subtle. One
+   T: Google/Gemini colors but really, really subtle. One
    harmonized trio site-wide. The ONLY bright element is the
    CTA button (which he explicitly kept): --btn-grad.
    soft wash = pastel tints, text = muted mid-pastel,
@@ -2443,7 +2443,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    class check in verify.py will report the class as undefined. */
 .g-theme-mist{
 }
-/* CTA buttons stay bright (the one vivid brand moment per Ty), everything else is mist */
+/* CTA buttons stay bright (the one vivid brand moment per T), everything else is mist */
 .btn-primary{background:var(--btn-grad, var(--grad));color:var(--text-inv);box-shadow:0 12px 26px -12px var(--glow)}
 .btn-primary:hover{box-shadow:0 6px 14px -8px var(--glow);transform:none}
 /* logo keeps brand vibrancy: the one vivid moment alongside CTA */
@@ -2685,7 +2685,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .from-tag[hidden]{display:none}
 /* A field's own display:flex beats the hidden attribute, so hiding one has to be said here. */
 .field[hidden]{display:none}
-/* THE MAGNIFIER ON A "FIND IT" HINT. Ty, 2026-10-14: "Infront of our little 'find it' can we put
+/* THE MAGNIFIER ON A "FIND IT" HINT. T, 2026-10-14: "Infront of our little 'find it' can we put
    a little magnifying glass icon? feels fitting." Drawn inline in the markup rather than as a CSS
    CSS mask: the W3C CSS validator rejects that shorthand outright ("Too many values or values are
    not recognized"), which is how this shipped red on 2026-10-15 and was caught by the gate rather
@@ -2714,7 +2714,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 /* gray/black waste tank row: compact, quiet */
 .waste-row{margin-top:14px;padding:12px 14px;background:var(--surface);border:1px dashed var(--border);border-radius:var(--radius-sm)}
 .waste-label{display:block;font-size: var(--fs-xs);color:var(--text-3);line-height:1.5;margin-bottom:10px;font-weight:600}
-/* TWO ROWS, ONE TANK EACH. Ty, 2026-10-14: "Put the Grey and Black tanks check boxes / drop
+/* TWO ROWS, ONE TANK EACH. T, 2026-10-14: "Put the Grey and Black tanks check boxes / drop
    downs on two seperate rows." As a wrapping flex row the two tanks sat side by side wherever
    there was width; as a two-column grid each tank owns its row and the selects line up. */
 .waste-grid{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:12px;align-items:center}
@@ -2770,7 +2770,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    Guides index cards (clean pass 2026-09-19, densified 2026-09-22)
    The icon sits in a button, the body below it, equal heights.
    FOUR across at desktop, not two: at two across the card was 568px wide holding
-   about 250px of content, and Ty read the leftover half as unused space.
+   about 250px of content, and T read the leftover half as unused space.
    "Basically i feel the tiles are leaving too much 'whitespace' being used. We
    should just make the content fit the container better." Four across gives a
    288px card and the content fills it.
@@ -2779,7 +2779,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 /* The card row is FLEX, not grid, for one reason: a partial last row has to be
    CENTRED. With a grid the row left-aligns, and the old patch centred only the
    final card when the count was odd -- so a 31-card list rendered as a full row,
-   then a row of two, then one orphan centred alone beneath it. Ty, 2026-10-05:
+   then a row of two, then one orphan centred alone beneath it. T, 2026-10-05:
    "the bottom row should just always be centered". Centred flex-wrap does exactly
    that for every partial row, and a full row is unchanged because there is no
    leftover space to distribute. min-width:0 is the same trap the grid needed
@@ -2795,7 +2795,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    picture, and there is no picture: that is why the empty square read as a broken
    image. So it is shaped like every other control in this design system, a pill,
    at 44px because that is a real touch target, with a defined edge and a border
-   that lights up in the brand blue when the card is hovered. Ty, 2026-09-21:
+   that lights up in the brand blue when the card is hovered. T, 2026-09-21:
    "Tiles make sense for pictures not emojis." No gradient fill here: icons stay
    solid so the eye rests, the gradient is for CTAs.
    THE SAME SHAPE RULE APPLIES TO EVERY EMOJI SLOT ON THE SITE, whatever its size:
@@ -2810,7 +2810,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .guide-meta{font-size: var(--fs-sm);color:var(--text-3);line-height:1.55;flex:1}
 .guide-go{font-size: var(--fs-sm);font-weight:800;color:var(--tint-ink);margin-top:4px}
 .guide-card:hover .guide-go{color:var(--tint-ink);text-decoration:underline}
-/* UNIFORM CARD HEIGHTS. Ty, 2026-10-05: "I noticed some of them are like different
+/* UNIFORM CARD HEIGHTS. T, 2026-10-05: "I noticed some of them are like different
    heights, so there's no visual uniformity with it, which is also kind of weird."
    The cause is the description: one card's runs to one line, the next to two, so
    every row is a different height. Research across long-list sites found the two
@@ -2884,7 +2884,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    text inside a box that still hugs the left edge. */
 .page-intro:has(> h1){text-align:center}
 .page-intro:has(> h1) .lede,.page-intro:has(> h1) .man-lede{margin-left:auto;margin-right:auto}
-/* THE STATE PAGE'S PHOTOGRAPH. Ty, 2026-10-21: "i feel like the website is very text
+/* THE STATE PAGE'S PHOTOGRAPH. T, 2026-10-21: "i feel like the website is very text
    heavy ... id just like more imagery." Every state page carried no image at all while
    the photograph for it already existed for the hub tiles, recorded in
    assets/img/states/CREDITS.md. The band sits between the intro and the finder: the
@@ -2897,7 +2897,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .prose{padding:28px 0 60px}
 .prose .narrow{max-width:820px}  /* the text column. The hub has no
    narrow wrap: its wrap holds the card grids and must stay full width. */
-/* A HEADING OWNS THE SPACE ABOVE IT. Ty, 2026-10-10: "all of our titles are like really
+/* A HEADING OWNS THE SPACE ABOVE IT. T, 2026-10-10: "all of our titles are like really
    bunched up ... All of these titles are like right below the content above them. There should
    be more spacing between titles or headings ... This should be a site wide thing."
    He was reading the effect of this rule: the prose scale set a heading's space BELOW it and
@@ -2910,7 +2910,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .prose h2.sm{font-size: var(--fs-xl)}
 .prose h3{font-size: var(--fs-xl);font-weight:800;margin-top:32px;margin-bottom:12px}
 /* PROSE TABLES HAD NO STYLING AT ALL, AND THAT IS WHY THEY WERE UNREADABLE. Found 2026-10-13
-   by Ty reading the black tank routine's Diagnose table: "its hard to visually tell what
+   by T reading the black tank routine's Diagnose table: "its hard to visually tell what
    symptom aligns with what where to look segment." Fourteen bare <table> elements across the
    guides were rendering with browser defaults and no rules between rows, so a two-column
    answer table read as one wall of text. The first cell of each row is the key and takes the
@@ -2922,7 +2922,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .prose table td{color:var(--text-2)}
 .prose table td:first-child{font-weight:700;color:var(--text)}
 .prose table tbody tr:last-child td{border-bottom:0}
-/* A ONE-LINE INSTRUCTION ABOVE A TABLE READS AS A CAPTION, NOT AS PROSE. Ty, 2026-10-13:
+/* A ONE-LINE INSTRUCTION ABOVE A TABLE READS AS A CAPTION, NOT AS PROSE. T, 2026-10-13:
    "'Match the symptom to the page that owns it.' should also be centered and we should make it
    that like greyish backgroundy looking text so people know its like an instruction for the
    table below it." Only one page carries a line of this kind. The other six paragraphs that sit
@@ -2935,7 +2935,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    browser collapses the margin away, and every prose block here opens with a lede, not a heading. */
 .prose h3.sm{font-size: var(--fs-lg)}
 .prose h3.mt{margin-top:14px}
-/* 16px, not 14.5px. Ty, 2026-10-09: "mobile should be our priority formatting... sizing".
+/* 16px, not 14.5px. T, 2026-10-09: "mobile should be our priority formatting... sizing".
    Measured with scripts/check-reading.mjs: every guide rendered body text at 14.5px, below the
    16px browser default, on a site whose readers are RV owners, older than the average web
    audience, reading on a phone and often outdoors. WCAG sets no minimum body size, so this is a
@@ -3048,7 +3048,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .note-13{color:var(--text-2);font-size: var(--fs-sm)}
 .note-sm.strong{font-weight:700;color:var(--text-2)}
 
-/* THE CROSS-REFERENCE NOTE. Ty, 2026-10-14, on the closing line of the towing guide's
+/* THE CROSS-REFERENCE NOTE. T, 2026-10-14, on the closing line of the towing guide's
    brake section: "This should be like centered fine print, not too fine to read just
    smaller then it is now", with the text muted and the link left alone. The size and the
    ink are .guide-group-note's, because the site already settled on 14.5px in --text-2 as
@@ -3057,7 +3057,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    colour, because a note that dims its link is a note nobody follows. */
 .crossref-note{font-size: var(--fs-md);color:var(--text-2);text-align:center}
 
-/* THE VIDEO FACADE. Ty, 2026-10-14: "inline i feel its imporant to include this a
+/* THE VIDEO FACADE. T, 2026-10-14: "inline i feel its imporant to include this a
    visual tool to teach." A player beats a link on a page about load and sway, but
    this site carries no third-party embed anywhere and the privacy page says so. So
    the player is built on the click: the still is an image, and no YouTube script
@@ -3278,21 +3278,21 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
    round on the directory). .dir-title and .guide-grid are reused rather
    than cloned so the two sections cannot drift apart.
    ============================================================ */
-/* NO CAP ON THE TITLE OR THE DECK. Ty, 2026-10-08: "Make sure everything on the page isn't going to
+/* NO CAP ON THE TITLE OR THE DECK. T, 2026-10-08: "Make sure everything on the page isn't going to
    be locked to some artificially smaller size." Both were arbitrary. Measured at a 2560 viewport
    the caps stacked: container 1200, title 920, deck 760, so the three widest things on the page were
    each narrower than the one above them for no reason a reader could see. The title also wrapped to
    two lines with room to spare beside it. */
 .man-title{max-width:none}
 /* 24px, not 8. The page title is a heading too, and at 8px it measured 12px from the breadcrumb
-   above it against 14px to the lede below -- closer to the trail than to its own page. Ty's rule
+   above it against 14px to the lede below -- closer to the trail than to its own page. T's rule
    is that the space above a heading has to be the larger of the two. */
 .man-crumb{font-size: var(--fs-sm);font-weight:600;margin-bottom:24px}
 .man-crumb a{color:var(--text-2)}
 .man-crumb a:hover{color:var(--b1)}
 .man-lede{margin-top:14px;color:var(--text-2);font-size: var(--fs-lg);max-width:none}
 /* THE SPACE ABOVE A SECTION HEADING IS NOT OPTIONAL, AND IT IS NOT SCOPED.
-   Ty, 2026-10-10, on manuals/recalls.html: "all of our titles are like really bunched up ...
+   T, 2026-10-10, on manuals/recalls.html: "all of our titles are like really bunched up ...
    All of these titles are like right below the content above them. There should be more spacing
    between titles or headings ... This should be a site wide thing, we should probably make a rule
    and a tool to verify this."
@@ -3312,10 +3312,10 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
 .man-tile .guide-meta{flex:1}
 .man-tile-count{font-size: var(--fs-xs);font-weight:800;color:var(--b1)}
 /* The glyph sits ABOVE the padded body, so it needs its own inset: the body's 22px does not
-   reach a sibling. Ty, 2026-10-06: "manuals we should display what each system has a bit better
+   reach a sibling. T, 2026-10-06: "manuals we should display what each system has a bit better
    visually represented." Eight tiles of nothing but text gave a scanning reader nowhere to
    land; the icon is the anchor and the maker names are the answer to "is my thing in here". */
-/* A way to take the answer with you. Ty, 2026-10-06: "give people buttons to save the page
+/* A way to take the answer with you. T, 2026-10-06: "give people buttons to save the page
    maybe". A calculator's result is the thing a reader wants at the counter or in the shop, and
    the print stylesheet already hides the nav, the buttons and the form chrome, so window.print()
    produces a clean sheet with the result on it. The button itself is hidden on paper by the
@@ -3329,7 +3329,7 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
    the shared .search-bar pill, so those styles drew a box inside a pill and made
    the manuals bar 73px tall against the directory's 41px. The pill provides the
    border, the radius, the background and the focus ring, so this keeps only the
-   type, and the width moves to the pill. Ty, 2026-09-22: "make all of our search
+   type, and the width moves to the pill. T, 2026-09-22: "make all of our search
    bars act like the one on the homepage". */
 .man-search input{font:inherit;font-size: var(--fs-lg);color:var(--text)}
 .man-search .search-bar{max-width:660px}
@@ -3344,7 +3344,7 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
 .man-doc{font-size: var(--fs-lg);font-weight:800;letter-spacing:-.012em;color:var(--text)}
 .man-doc:hover{color:var(--b1)}
 /* PINNED RIGHT, EVEN WHEN IT WRAPS ONTO ITS OWN LINE.
-   Ty, 2026-10-10: "The Lippert document center ... seems to be aligned to the left for
+   T, 2026-10-10: "The Lippert document center ... seems to be aligned to the left for
    some reason, well everything else has this section aligned to the right." The row is
    `justify-content:space-between`, so a title and a badge block sit at opposite ends --
    and when the badge block cannot fit beside the title it wraps to a line of its own,
@@ -3392,7 +3392,7 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
    times. The per-image captions carry the author and the licence. */
 /* The credit line is set smaller than the 13px of the row it sits in, and its old
    520px max-width is gone. That cap was what forced the wrap: the sentence is
-   about 97 characters and cannot fit 520px at any legible size. Ty, 2026-10-05:
+   about 97 characters and cannot fit 520px at any legible size. T, 2026-10-05:
    "put this in a smaller font so it does not create a second line... one nice
    clean line across the bottom". Below the desktop breakpoint it is allowed to
    wrap again rather than overrun the gutter. */
@@ -3404,14 +3404,14 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
 .man-links{list-style:none;display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:4px}
 .man-links a{font-size: var(--fs-md);font-weight:700;color:var(--b1)}
 
-/* The pinned block at the top of the manuals hub (Ty, 2026-09-24). The new-owner
+/* The pinned block at the top of the manuals hub (T, 2026-09-24). The new-owner
    walkthrough does not deserve a nav slot, so it is pinned above the system tiles and
    made visibly different from them: a tinted card with a brand edge, a tag, and a
    bolder title, rather than one more tile in the same grid.
    DISPLAY:BLOCK IS LOAD-BEARING. The block is an <a>, and an anchor is inline by
    default: every other card on these hubs sets its own display (.man-tile is flex,
    .card.promo is block), and this one did not, so it rendered as a sliver with its
-   text spilling out and its border wrapping per line. Caught by Ty from a screenshot,
+   text spilling out and its border wrapping per line. Caught by T from a screenshot,
    and by measuring the element rather than by reading the markup. */
 .man-pinned{display:block;padding-top:22px;padding-bottom:22px;padding-left:22px;padding-right:22px;border-color:var(--tint-edge);border-left:4px solid var(--brand);background:var(--tint-bg)}
 /* 12px: it is uppercase and letter-spaced, which costs it legibility, so it sat
@@ -3490,7 +3490,7 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
 /* ============================================================
    SNOW BUTTON (2026-09-22)
 
-   Ty: "I want the 'read winter guides' button to have a snow animation on hover,
+   T: "I want the 'read winter guides' button to have a snow animation on hover,
    its a main selling point for the turn of season". Two layers, no JavaScript:
 
      1. a single sheen sweep across the face on hover. This is the thing that
@@ -3516,7 +3516,7 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
 /* The transition lives on the BASE state, and that is what gives the return trip
    its own timing. CSS uses the transition declared on the state being moved TO,
    so a slow one here plus a quick one inside the media block below means the
-   button turns blue briskly and then takes its time coming back. Ty, 2026-09-22:
+   button turns blue briskly and then takes its time coming back. T, 2026-09-22:
    "at which point the button slowly transitions back to its normal state". */
 .btn-snow{position:relative;overflow:hidden;isolation:isolate;
   transition:background .95s ease,color .95s ease,border-color .95s ease,box-shadow .95s ease,transform .2s ease}
@@ -3546,7 +3546,7 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
   background-repeat:repeat;
   /* Snow enters from the TOP EDGE and fades out at the bottom. The first version
      faded in at the top as well, so flakes materialised in the middle of the
-     button instead of falling into it. Ty, 2026-09-22: "make it start to snow
+     button instead of falling into it. T, 2026-09-22: "make it start to snow
      from the top and continue snowing until the mouse is removed". Opaque at
      pixel 0, so the frame is snowing from its very top edge.
      The opacity transition is what makes the snow fade OUT over the same slow
@@ -3563,7 +3563,7 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
   transform:skewX(-16deg);
 }
 @media(hover:hover) and (pointer:fine){
-  /* Ty, 2026-09-22: "you should fade the button bluer". It now goes to
+  /* T, 2026-09-22: "you should fade the button bluer". It now goes to
      --brand-deep, a solid mid blue, with white text. That pair measures 5.09:1,
      so it clears AA. The paler wash this started as reached only 4.19:1 against
      white text and would have failed; going bluer is what made white text legal.
@@ -3597,7 +3597,7 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
   35%{opacity:1}
   to{transform:translate3d(340%,0,0) skewX(-16deg);opacity:0}
 }
-/* Ty, 2026-09-22: "The winter guides button is amazing, can we make that display on
+/* T, 2026-09-22: "The winter guides button is amazing, can we make that display on
    mobile just all the time since they dont have hover?"
    A touch device never enters :hover, so without this the button sits plain on the
    one device where the season matters most. Keyed on hover capability rather than a
@@ -3634,7 +3634,7 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
    the buttons were inline-flex and simply wrapped: on a phone "Find a service" and
    "Claim your business" measured 167 + 198 + 10 = 375px into 345px of width, so
    they broke onto two lines, LEFT aligned (this site left-aligns .center below
-   420px), with no gap between them. Ty, 2026-09-22: "their on top of eachother ands
+   420px), with no gap between them. T, 2026-09-22: "their on top of eachother ands
    it looks bad, if we layer them vertically it needs to space and center them."
    A flex row answers both readings of what he wants: centred side by side when they
    fit, centred with a real gap when they do not. gap replaces the old ml-10. */
@@ -3836,7 +3836,7 @@ body.is-embed .embed-credit a{font-weight:800;color:var(--b1)}
    cards in a row and read as one long list interrupted by a heading. They are two
    different things and the page said so only in prose.
 
-   Ty: "they're pretty much identical looking elements and I feel like we should
+   T: "they're pretty much identical looking elements and I feel like we should
    visually separate them somehow as well."
 
    So each now looks like what it is. TERMS are a vocabulary you scan for a word
@@ -3861,7 +3861,7 @@ body.is-embed .embed-credit a{font-weight:800;color:var(--b1)}
   color:var(--tint-ink);font-size: var(--fs-sm);font-weight:800;line-height:1}
 
 /* ===========================================================================
-   SITE RULE: BUTTON GROUPS  (Ty, 2026-09-23)
+   SITE RULE: BUTTON GROUPS  (T, 2026-09-23)
 
    "it seems we keep placing buttons vertically stacked when we should be placing
    them side by side. we should make them fit side by side perfectly on mobile
@@ -3889,14 +3889,14 @@ body.is-embed .embed-credit a{font-weight:800;color:var(--b1)}
      each button to 91px, which is narrower than the word "troubleshooting" in
      "Next: Refrigerator troubleshooting": measured on guides/rv-water-heater-not-heating.html at
      360px, the label overflowed its button by 10px. min-width:min-content keeps them side by side
-     while they fit and lets the row wrap when they do not, which is Ty's own fallback from
+     while they fit and lets the row wrap when they do not, which is T's own fallback from
      2026-10-08: stacked buttons are acceptable, but they centre rather than sitting left. Found
      by scripts/audit-balance.mjs. */
   .tool-btns .btn,.prose .spread .btn{flex:1 1 auto;min-width:min-content;padding-left:14px;padding-right:14px}
 }
 
 /* A big number with its label crammed against it.
-   Ty: "the text right next to the weight is way too close ... you've got it
+   T: "the text right next to the weight is way too close ... you've got it
    literally right after lb without a space and then there's a huge change in font
    size as well so its just kind of a jarring visual thing."
    The label is a <small> sitting inline right after a 30 to 44px number, so it was
@@ -3918,7 +3918,7 @@ body.is-embed .embed-credit a{font-weight:800;color:var(--b1)}
    With the type and flag columns as `auto`, each row sized them to its own content: a row
    carrying a "Roadside and stuck" badge pushed its type column ~50px left of a row with no
    badge, and every `fr` track moved with it, so the town and type columns stair-stepped down
-   the page. Reported by Ty 2026-10-04 from the Michigan page.
+   the page. Reported by T 2026-10-04 from the Michigan page.
    The fix is to take content out of the track arithmetic: the two badge-bearing columns get
    fixed widths, which makes the remaining free space identical in every row, so the fr tracks
    land in the same place every time. The widest badge is "Emergency mobile repair" (~150px at
@@ -4147,7 +4147,7 @@ body.is-embed .embed-credit a{font-weight:800;color:var(--b1)}
 }
 
 /* ---------- a pill that states a number goes where the number points ----------
-   Ty, 2026-09-28: "little pill button looking things ... about how many guides we
+   T, 2026-09-28: "little pill button looking things ... about how many guides we
    have and they don't even link to the guides". These were divs and spans styled to
    look pressable, going nowhere. The linking ones are anchors now and carry the
    affordance; the one with no destination (tools still being built) stays a span and
@@ -4158,7 +4158,7 @@ a.hstat:hover{border-color:var(--border-2);box-shadow:var(--shadow);transform:tr
 a.hstat:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2px}
 /* The label used to carry the arrow itself. Now that every tile ends with its own
    "Open the tools ->" line, an arrow after the label pointed at nothing twice over.
-   Ty, 2026-10-05, on the tile redesign. */
+   T, 2026-10-05, on the tile redesign. */
 a.hstat .lbl{cursor:pointer}
 /* THE DIRECTORY TILE IS A <div>, NOT AN <a>, and that made it the odd one out. Its two
    neighbours are single links, so they are one tab stop each; this one could not be a
@@ -4208,7 +4208,7 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
    differently reads as broken, not as designed.
 
    Revision 2 removed the lift deliberately ("motion should whisper, not
-   bounce"). Ty reversed that on 2026-10-02: "the check your rv's weight
+   bounce"). T reversed that on 2026-10-02: "the check your rv's weight
    button is bland af it doesnt even move." This block is that reversal, done
    ONCE for every variant instead of per-variant, and it is declared last on
    purpose so no earlier rule can outrank it.
@@ -4234,7 +4234,7 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
 /* ============================================================
    THE CARD LIFT BELONGS TO THINGS YOU CAN CLICK.
 
-   Ty, 2026-10-02: "we have elements that do that slight zoom+lift that aren't
+   T, 2026-10-02: "we have elements that do that slight zoom+lift that aren't
    even clickable." Measured rather than guessed, with a browser pass over all
    67 pages that classified every lifting container three ways:
 
@@ -4388,7 +4388,7 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
    page and padding:<x> 0 would zero its horizontal sides. Same class of bug as the .wrap
    gutter shorthand that cost 231 blocks their gutter.
    ============================================================ */
-/* CENTRED, like the parts hub. Ty, 2026-10-06: "We should go ahead and center the repair
+/* CENTRED, like the parts hub. T, 2026-10-06: "We should go ahead and center the repair
    directory as well." The region heading and everything inside a state card centre together --
    a centred heading over left-aligned cards is the ragged look this is meant to fix. */
 .hub-page h2.region-h{font-size: var(--fs-xl);font-weight:800;letter-spacing:-.02em;color:var(--text);
@@ -4403,7 +4403,7 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
 
 /* ============================================================
    REPEATING ELEMENTS THAT HAD ALL TAKEN THE SAME SHAPE (2026-10-08).
-   Three things Ty called out in one pass, all of them about a block that is
+   Three things T called out in one pass, all of them about a block that is
    repeated eight or twelve times and so is really about the pattern, not the
    block: the tools page is one alignment running the whole way down, the
    homepage tool chips were squeezed into a sideways scroller on a phone, and
@@ -4411,7 +4411,7 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
 
    1. The eight tool cards on tools/index.html all put the copy left and the
       figure right. Alternating them gives the eye a reason to keep moving
-      (Ty: "stagger them back and forth... give our page a little bit more
+      (T: "stagger them back and forth... give our page a little bit more
       life"). Desktop only -- below 1025px .tool-body is already one column,
       so there is no side to alternate. The even rule swaps the TRACK WIDTHS
       as well as the order, so the figure column stays the narrower one on
@@ -4421,7 +4421,7 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
       behind a sideways scroll, AND squeezed the five you could see: nowrap
       means flex-shrink takes over, so each chip measured 51px to 74px wide by
       96px tall with "Weight and towing" broken over three lines, and the row
-      measured 544px of content in a 345px box (Ty: "they're all very
+      measured 544px of content in a 345px box (T: "they're all very
       compacted... I think we should do more like three on mobile"). A
       three-wide grid instead: equal widths, two full rows and a short third,
       nothing off-screen.
@@ -4458,7 +4458,7 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
 
 /* 2. three chips across on a phone, not a sideways scroller */
 @media(max-width:720px){
-  /* A CHIP LABEL GETS ONE LINE. Ty, 2026-10-11, looking at the homepage on a phone: "those
+  /* A CHIP LABEL GETS ONE LINE. T, 2026-10-11, looking at the homepage on a phone: "those
      buttons look pretty out of place with the text double lining and what not. make the text
      inside them look cleaner." He is describing the consequence of equal-width cells: at 360px a
      three-column grid gives every chip a 99px cell, and a label like "Weight and towing" cannot
@@ -4494,7 +4494,7 @@ a.tchip:focus-visible{outline:2px solid var(--b1,var(--brand));outline-offset:2p
    THE SYMPTOM LIST, AS BUTTONS RATHER THAN CARDS
    (2026-10-10)
 
-   Ty, on the homepage troubleshooting section: "these title cards are just too
+   T, on the homepage troubleshooting section: "these title cards are just too
    big for the desktop and we need to come up with them in a smaller, more
    compact way to browse them. Just once we start loading up that many, it's
    just like endless scrolling almost. We currently have one, two, three, four,

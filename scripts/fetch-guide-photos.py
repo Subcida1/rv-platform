@@ -58,7 +58,7 @@ PHOTOS = [
     # Added 2026-10-21, the first finds since the September sweep. The GFCI file
     # was rate-limited out of every September attempt; it downloads now. It is the
     # one portrait photo here: a 7th field overrides the output size, and the crop
-    # ratio follows it, so the plate shows upright with the grounds down (Ty,
+    # ratio follows it, so the plate shows upright with the grounds down (T,
     # 2026-10-21: "stand it vertical with the grounds down"). The regulator is a
     # fixed British installation of the same two-cylinder changeover class US
     # trailers carry; the caption says what it is.

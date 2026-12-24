@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Where our own pages talk about a subject we already cover, without linking to it.
 
-WHY. Ty, 2026-09-28: "relevant guides should be linked when talked about in other
+WHY. T, 2026-09-28: "relevant guides should be linked when talked about in other
 sections, we should be doing extensive inner linking of our own content in a logical and
 SEO best practice way." Internal links are the one ranking input fully under our control,
 and the site has 142 of them across 75 pages, which is thin for the number of pages that

@@ -15,7 +15,7 @@ that its statuses were last re-checked then. Every item is published:
 | 5 black tank clogged | "not started" | `guides/rv-black-tank-clogged.html`, added `cdcd47d4` 2026-10-15 |
 | 6 roof leak repair | published | `guides/rv-roof-leak-repair.html` |
 | ahead of them: freeze-damage triage | drafted | `guides/freeze-damage-triage.html`, added `f4b307ae` 2026-09-24 |
-| ahead of them: new-owner walkthrough | "spec only, needs a decision from Ty" | **live** as `manuals/start-here.html`, "New RV Owner: The Things to Get Right First" |
+| ahead of them: new-owner walkthrough | "spec only, needs a decision from T" | **live** as `manuals/start-here.html`, "New RV Owner: The Things to Get Right First" |
 
 The new-owner guide is the one worth stating plainly, because §5 records it as blocked on a
 decision: the content was written to `_data/new-owner.json` and `_data/new-owner-part*.json` on

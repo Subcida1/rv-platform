@@ -66,7 +66,7 @@
      state is 3 KB and only a reader who types a location needs it, so it loads on the
      first focus alongside the index rather than on every page view. locate.js holds the
      single implementation of "where should this location go"; nothing here re-decides it.
-     Ty, 2026-10-05: "i envision you being able to put your zip or location into the search
+     T, 2026-10-05: "i envision you being able to put your zip or location into the search
      bar and it brings up service centers near you."
 
      THE PLACE TABLE IS THE THIRD PIECE AND THE BIGGEST (155 KB gzipped, 2026-10-30). It

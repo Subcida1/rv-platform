@@ -38,7 +38,7 @@
    numbers. initTracking() marks the session as internal traffic when the URL
    carries ?internal=1, ?test=1 or ?canary=1, which any checker can append. GA4
    still records the session, but an internal-traffic filter in the admin can
-   now exclude it; the filter itself is Ty's, not this file's.
+   now exclude it; the filter itself is T's, not this file's.
 
    Every one of these is inert when gtag, window.addEventListener or the event
    target is missing, so the smoke test's DOM stub and any older browser stay
@@ -142,7 +142,7 @@
  }
 
  /* NO MARK INSIDE THE SEARCH FIELD. The field used to carry a road-receding mark
-    on its left; Ty, 2026-10-10: "I also kind of don't like the little road emblem
+    on its left; T, 2026-10-10: "I also kind of don't like the little road emblem
     we've put on all of the search bars on the left side. Maybe we should get rid of
     that." It is gone from every search bar on the site, and the placeholder now
     carries the job the mark never did: saying what can be searched. */
@@ -176,7 +176,7 @@
 
  /* The utility strip. It used to read as an afterthought: two shortcuts on the
     left, and on the right a Contact link wedged in front of the tagline with
-    nothing to keep it company. Ty, 2026-10-05: "better utilize it... the contact
+    nothing to keep it company. T, 2026-10-05: "better utilize it... the contact
     is in a weird spot". It now carries the two things a top strip is for -- fast
     paths to the busiest destinations on the left, and the secondary "company"
     pages paired together on the right.
@@ -353,7 +353,7 @@
  }
 
  /* ---------- back to top ----------
-    Ty, 2026-10-05: "can we throw a little 'back to top' button down in the footer as well?
+    T, 2026-10-05: "can we throw a little 'back to top' button down in the footer as well?
     basically like amazon does it?" It is a full-width band at the top of the footer rather
     than a small floating circle: easier to hit, and it reads as the end of the page rather
     than something sitting on top of it.
@@ -581,7 +581,7 @@ function footLogoHTML() {
    m.async = false;
    document.head.appendChild(m);
  }
- s.src = 'assets/js/search.js?v=a4f97929';
+ s.src = 'assets/js/search.js?v=4808608c';
  s.async = false;
  document.head.appendChild(s);
  }

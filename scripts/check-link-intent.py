@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Does every outbound link serve what WE say it serves?
 
-WHY THIS EXISTS. Ty, 2026-10-10, after finding that the Keystone Passport row linked its
+WHY THIS EXISTS. T, 2026-10-10, after finding that the Keystone Passport row linked its
 "accessories" slot to Keystone's brand-wide SolarFlex marketing page:
 
   "We need to develop some type of tool that goes through each link and basically sees what

@@ -2,7 +2,7 @@
 /* ============================================================
    check-link-visibility.mjs -- does every content link LOOK like a link?
 
-   WHY IT EXISTS. Ty, 2026-10-14, reading the weight calculator:
+   WHY IT EXISTS. T, 2026-10-14, reading the weight calculator:
 
      "We have a link in the text you would never know as it doesnt look like a link,
       make a tool to detect this so we can fix it."

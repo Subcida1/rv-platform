@@ -1,11 +1,11 @@
 # Parts content plan
 
-**What this is.** The research Ty asked for: the parts index (`_data/parts.json`, rendered as
+**What this is.** The research T asked for: the parts index (`_data/parts.json`, rendered as
 `_todo/PARTS.md`), what we already cover, what people search, what documentation we already hold,
 and an order of work. **No content has been written** — that was the instruction, and this is
 everything up to that line.
 
-Built 2026-09-29 from Ty's list ("tongue jack, water pumps, black tanks, valves, roof vents,
+Built 2026-09-29 from T's list ("tongue jack, water pumps, black tanks, valves, roof vents,
 appliances, windows, etc — not specific models just the parts"), the 110 component makers already
 catalogued in `_data/manuals.json`, and Bing's keyword API.
 
@@ -95,7 +95,7 @@ sewer hose, the inverter and the thermostat.
 
 ### Tier 2 — the research is in hand, the head-term volume is not
 
-**This is where Ty's tongue jack lives, and it is the tier the measurement alone would have skipped.**
+**This is where T's tongue jack lives, and it is the tier the measurement alone would have skipped.**
 
 | part | documentation we hold |
 |---|---|
@@ -110,7 +110,7 @@ sewer hose, the inverter and the thermostat.
 
 Eleven parts. Each has a manual archive we already link in the manuals directory, so the sources a
 guide needs to cite are already verified and public. **A tongue jack that dies is exactly the event
-that made Ty ask for this**, and it is invisible to keyword volume because nobody types "rv tongue
+that made T ask for this**, and it is invisible to keyword volume because nobody types "rv tongue
 jack" — they type what happened.
 
 ### Tier 3 — wanted, but no documentation yet
@@ -170,12 +170,12 @@ gap even though the macerator page now exists**, because the part as named inclu
 page covers only the macerator half; assigning the guide there would tell a future session that both are done.
 The vacuum half waits on an RV-hosted Dometic VacuFlush manual rather than a marine one.
 
-**Next step when Ty says go:** Tier 2, starting with the tongue jack, because it is the one he hit
+**Next step when T says go:** Tier 2, starting with the tongue jack, because it is the one he hit
 himself, the documentation is already in hand, and it proves the shape on the smallest possible case.
 
-**CORRECTED 2026-10-02 — the tongue jack WAITS FOR PHOTOS, and it is not the next page.** Ty replaced
+**CORRECTED 2026-10-02 — the tongue jack WAITS FOR PHOTOS, and it is not the next page.** T replaced
 his own tongue jack and said he will feed photographs for the guide: *"so do that when i give photos not
-now."* So the tongue jack is **blocked on Ty's photographs** — do not build it from the plan alone, even
+now."* So the tongue jack is **blocked on T's photographs** — do not build it from the plan alone, even
 though Barker's documentation is already catalogued and everything else here is ready. Photographs are
 also the one thing the free sources cannot supply, per `SITE-TODO.md` §1.
 

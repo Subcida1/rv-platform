@@ -1,7 +1,7 @@
 # The night of 2026-10-11: what is running, what is queued, how to continue
 
 Written 01:45 PDT by the session that shipped the anode rod finder and the black tank routine.
-Ty, 01:43: "keep working on the site and get all of this stuff we have lined up completed and
+T, 01:43: "keep working on the site and get all of this stuff we have lined up completed and
 finished, dont stop until its done." He is asleep. Work continues without him.
 
 ## Read this first
@@ -11,7 +11,7 @@ finished, dont stop until its done." He is asleep. Work continues without him.
     git rev-list --count HEAD..origin/main      # must be 0 before you trust the tree
     git rev-list --count origin/main..HEAD      # should be 0 unless a commit is yours
     git status --short                          # OTHER SESSIONS WORK IN THIS CHECKOUT
-    bash scripts/gh-failures.sh --hours 24      # a red main emails Ty; this is how you see it
+    bash scripts/gh-failures.sh --hours 24      # a red main emails T; this is how you see it
 
 **The tree is shared and other sessions are live in it.** On 2026-10-11 01:45 it held an
 in-flight rename (`tools/rv-fridge-board-finder.html` deleted, `tools/rv-appliance-board-finder.html`
@@ -100,7 +100,7 @@ written its message over mine.
 - Verify in a browser at desktop and phone width, and measure rather than eyeball: `node scripts/shot.mjs <page> --width 393 --full --port <port>` and the CDP measure pattern in `/tmp/measure.mjs`.
 - Chrome profile leaves leak into `$XDG_RUNTIME_DIR` and fill it; check `df -h $XDG_RUNTIME_DIR` before starting a browser instrument and remove your own profile leaf afterwards.
 
-## Open items that need Ty, not a machine
+## Open items that need T, not a machine
 
 - The water-filter tool's retailer question (affiliate link or stop at the maker's part number) is
   still his call, recorded in `_todo/TOOL-replacement-parts.md`.

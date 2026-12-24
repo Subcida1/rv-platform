@@ -124,7 +124,7 @@ H2  Sources
 
 **Statuses below are what the spec knew at authoring time; the live ledger is
 `scripts/content-manifest.json`**, read with `python3 scripts/verify-content.py --claims guides/rv-tank-sensors-reading-wrong.html`.
-The floor is Ty's scoping rule: every claim carrying a **number** or a **safety step** gets read; a
+The floor is T's scoping rule: every claim carrying a **number** or a **safety step** gets read; a
 definition or an illustration may stand without one.
 
 **Reading a ledger entry, after this page:** fifteen of these claims ended up **cut** rather than sourced, and
@@ -172,13 +172,13 @@ is the right one. None of that is a wording problem — the sources have to be n
 | C31 | **"A new standard now governs holding tank monitoring"** | no such standard found; the 2026 RV standard change is about carbon monoxide | UNSOURCED — cut with the section (D1) |
 | C32 | **"Almost every RV has the same complaint"** and **"the single most useful thing you can learn"** | prevalence and ranking shapes, no source | UNSOURCED — cut |
 | C33 | **"Not endorsed by any manufacturer we could find" / "No manufacturer endorsement found" / "we could not find any RV manufacturer endorsing it" / "There is no manufacturer rule published anywhere ... we looked"** | diligence claims about our own search | UNSOURCED — cut (D3) |
-| C34 | **"Last reviewed: Sep 21, 2026, against current Valterra, Thetford, Lippert and Garnet service guidance"** | provenance, fine print per Ty's ruling | CONFIRMED — refresh the date on rewrite |
+| C34 | **"Last reviewed: Sep 21, 2026, against current Valterra, Thetford, Lippert and Garnet service guidance"** | provenance, fine print per T's ruling | CONFIRMED — refresh the date on rewrite |
 | C35 | **The comparison advice: if a shop quotes several hundred dollars to clean a tank, ask what the retrofit costs installed** | our own advice, and it is advice rather than a claim | CONFIRMED |
 
 ## 8. Defects, ranked
 
 - **D1 — an entire section about our own research.** *"Two claims about this you will see repeated"* is a
-  page about pages: it tells the reader what we could not find. Ty's rule is that we write about the RV, not
+  page about pages: it tells the reader what we could not find. T's rule is that we write about the RV, not
   the page, and this section is the purest form of the shape he named. It also carries the two claims that
   no source supports (C30, C31), so cutting the section is also the fix for them.
 - **D2 — the unnamed-authority class, and this is the page's real problem.** *"A tank treatment manufacturer"*
@@ -262,7 +262,7 @@ draft keeps both, attributes each to whoever says it, and tells the reader to ju
 
 ## 12. The draft, 2026-09-23
 
-Written the same evening. The rule that did the most work was Ty's: **name the source or cut the sentence.**
+Written the same evening. The rule that did the most work was T's: **name the source or cut the sentence.**
 
 **Cut, for having no source:** the whole *"Two claims about this you will see repeated"* H2 (an entire section
 about our own search, and the two claims in it had no supporting document); the KIB jumper warning; the
@@ -284,7 +284,7 @@ same level).
 **Left open:**
 - **The cost section.** Four paragraphs of unnamed single-source figures went, and a section with no numbers
   is thin. Either a source for shop rates surfaces, or this stays a decision-rule section and the page loses
-  its cost angle. Flagged for Ty rather than decided.
+  its cost angle. Flagged for T rather than decided.
 - **The 12-volt cluster siblings** (converter, fuse, generator, lights, outlets, solar) still carry the same
   unnamed-authority class the ruling now cuts.
 
@@ -296,11 +296,11 @@ same level).
 2. **The title stays; the meta description changes** (D7). *"The retrofit that ends it"* is gone: the page's
    own retrofit section is about the limits the maker's manual admits.
 3. **The research-report section is cut** (D1), which also removes the two unsupportable claims. This is
-   Ty's standing rule rather than a new call: write about the RV, not about our search.
+   T's standing rule rather than a new call: write about the RV, not about our search.
 4. **Every unnamed authority is named or cut** (D2). Done in the draft; 17 claims read, 16 cut.
 5. **A table replaces the prose figures** (D8), carrying only what was read.
 
-**The ruling this spec was waiting on came in on 2026-09-23:** Ty agreed that the unnamed-authority and
+**The ruling this spec was waiting on came in on 2026-09-23:** T agreed that the unnamed-authority and
 failed-search class is **cut**, not reworded — name the source or drop the sentence, and never narrate the
 search that failed. It is now doctrine in `reference/projects/originrv-voice.md` and applies to the whole
 programme, so this question does not need asking again.
@@ -315,7 +315,7 @@ carries them, relative ordering only, and **do not retrofit already-verified pag
 it had, because every figure belonged to an unnamed single source. A section with no numbers is thin, and
 "what does this cost" is a measured demand cluster. Either a source for shop labour surfaces (a published
 rate card, a maker's own price list), or this page keeps the decision-rule version and gives up its cost
-angle. Flagged for Ty.
+angle. Flagged for T.
 
 ## 14. The first review round, 2026-09-23 20:01 (Claude)
 
@@ -342,8 +342,8 @@ table is internally consistent (green-to-yellow plus orange-to-green equals oran
 *"from the inside/underneath"* flourish is absent from this page.
 
 **Left open, and Claude independently agreed the section is thin but not broken:** the cost section, plus its
-suggestion that *relative* cost ordering (cleaner, then DIY probes, then a shop) may clear Ty's bar where
-absolute dollar figures do not. That one is Ty's call, not ours.
+suggestion that *relative* cost ordering (cleaner, then DIY probes, then a shop) may clear T's bar where
+absolute dollar figures do not. That one is T's call, not ours.
 
 **Confirm round, 20:08 → verdict YES at 20:11.** All six fixes (the five blockers plus the market claim I
 caught applying its own note) marked FIX-CONFIRMED, headline and body verified to agree, and **the page is

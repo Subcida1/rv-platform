@@ -1,6 +1,6 @@
 # W19 step 1 — the calibration set
 
-Ty's plan: instead of reading the whole site, he reads this handful of pages and dictates voice
+T's plan: instead of reading the whole site, he reads this handful of pages and dictates voice
 changes. Each dictate becomes a CHECK, and the checks then sweep the rest of the site. **His
 read-through is calibration data, not the review mechanism.**
 
@@ -9,7 +9,7 @@ American-voice pass rewrote against pages it never reached.
 
 | # | URL | what it is | why it is here |
 |---|-----|-----------|----------------|
-| 1 | https://originrv.com/guides/rv-black-tank-routine | guide | The newest guide, and one the voice pass never touched. Ty corrected four things in it on 2026-10-11, so this is a known-warm sample. |
+| 1 | https://originrv.com/guides/rv-black-tank-routine | guide | The newest guide, and one the voice pass never touched. T corrected four things in it on 2026-10-11, so this is a known-warm sample. |
 | 2 | https://originrv.com/guides/rv-outlets-not-working | guide | One of four guides the voice pass never fetched. Untouched by any voice work. |
 | 3 | https://originrv.com/guides/rv-propane-furnace-wont-light | guide | The same gap, different subject, so the two can be compared against each other. |
 | 4 | https://originrv.com/guides/rv-towing-trailer | guide | Rewritten by the voice pass. The contrast case for 2 and 3. |
@@ -32,13 +32,13 @@ tables" on the guides hub, and the NHTSA "two thousand" figure. Those are one de
 
 ---
 
-# Page 1 - `guides/rv-black-tank-routine.html` (Ty, 2026-10-13 evening)
+# Page 1 - `guides/rv-black-tank-routine.html` (T, 2026-10-13 evening)
 
 Four rounds of dictation on one page, all applied and pushed. Recorded as RULES,
 because the point of the pass is that each dictate becomes a check that sweeps
 the other 132 pages. NOTED means report-only for now.
 
-| # | what Ty said | the rule it becomes | class |
+| # | what T said | the rule it becomes | class |
 |---|---|---|---|
 | 1 | the title should carry "how to" | a guide whose title is a list of actions reads as a task, not a label | NOTED |
 | 2 | drop "four steps and one habit" and "four steps, in this order" - no fluff | never open a guide by counting the reader's effort | NOTED |
@@ -106,9 +106,9 @@ Round six, the Store section, and the one rule from it worth keeping:
 
 ---
 
-# Page 2 - `guides/rv-outlets-not-working.html` (Ty, 2026-10-13, four rounds)
+# Page 2 - `guides/rv-outlets-not-working.html` (T, 2026-10-13, four rounds)
 
-| # | what Ty said | the rule it becomes | class |
+| # | what T said | the rule it becomes | class |
 |---|---|---|---|
 | 1 | "Working the chain" is an odd heading; use terms people google | a heading carries the words a reader would search, not our internal name for the job | NOTED |
 | 2 | the pedestal check should come from the plug-in procedure | a step a reader performs every time beats one they perform only when something breaks | NOTED |
@@ -144,7 +144,7 @@ painted in the link colour. Both are regex-holdable.
 
 ## Page 3 - `guides/rv-propane-furnace-wont-light.html` (rebuilt, not dictated)
 
-Ty did not dictate voice changes here. He read it and said rebuild it: *"All of this is written
+T did not dictate voice changes here. He read it and said rebuild it: *"All of this is written
 like its for a technician and makes hardly any sense even to me. Dumb the language way down
 here."* and *"11 inches water column is a term ive never even heard of? you mean psi? wtf is water
 column?"* and *"The whole guide is poor quality lets straight fresh on this one."*
@@ -169,7 +169,7 @@ fix is one sentence against something the reader already knows, then the number.
 **Rule 3 measured:** the old page named a maker 30 times in the prose. The rebuild names them 0
 times, all in Sources, and the guide reads better for it.
 
-## The reader-benefit clause (Ty, 2026-10-13, the biggest one so far)
+## The reader-benefit clause (T, 2026-10-13, the biggest one so far)
 
 "Say the thing here, which is why its RV related here. Just spit out the content."
 
@@ -198,7 +198,7 @@ heading is a collision, not a named section).
 
 ---
 
-# Page 4 - `guides/rv-towing-trailer.html` (Ty, 2026-10-14 evening)
+# Page 4 - `guides/rv-towing-trailer.html` (T, 2026-10-14 evening)
 
 He dictated the opening, then worked down the page section by section. **The two
 messages are themselves a finding:** the intro came back rewritten, and the
@@ -206,7 +206,7 @@ ball/coupler/latch section came back **word for word** what is already live. The
 section he had no edits for is the section the voice pass wrote. That is the
 contrast this page was chosen to give, and it landed.
 
-| # | what Ty said | the rule it becomes | class |
+| # | what T said | the rule it becomes | class |
 |---|---|---|---|
 | 1 | the title should carry "hitching up" and "tricks for reversing" | a title carries the words a reader would search | NOTED |
 | 2 | drop "every step in it is there because something went wrong for somebody" | never open by explaining why the page has steps | NOTED |
@@ -237,7 +237,7 @@ matters, so the line now says that, in a form that holds.
 **The step order now diverges from the cited source.** The page is sourced to
 Jayco's towable manual, whose own travel trailer sequence is thirteen steps with
 the tongue jack retracted at 8, the harness at 11, the light walkaround at 12 and
-the chocks off at 13. Ty moved the jack to 10, behind the cable and the chains,
+the chocks off at 13. T moved the jack to 10, behind the cable and the chains,
 and added the park and parking-brake step before it. His order is defensible and
 it is his call; the source line was reworded so it no longer implies our sequence
 is Jayco's. **This is the first place a dictate has put our copy ahead of the
@@ -262,12 +262,12 @@ The heading, the lede and the meta description all said ten steps. Folding the
 harness in made it eleven, so all three moved together. The chock removal stays
 where Jayco puts it, last, as the closing line of the light section.
 
-Open for Ty: the title is 84 characters, the longest on the site (median 52
+Open for T: the title is 84 characters, the longest on the site (median 52
 across guides, tools and manuals), so Google will truncate it around "dealing
 with sway". The `<title>` tag is the only part that has to fit; the h1 can stay
 as dictated.
 
-## A new guide asked for, out of this page (Ty, 2026-10-14)
+## A new guide asked for, out of this page (T, 2026-10-14)
 
 Reading the driving section he said: *"This bit is great to include, but we
 should have a whole guide on just this aspect of it."*
@@ -367,7 +367,7 @@ about.
 
 ---
 
-# Page 5 - `tools/weight-calculator.html` (Ty, 2026-10-14 night)
+# Page 5 - `tools/weight-calculator.html` (T, 2026-10-14 night)
 
 Read in two batches plus a follow-up message; fixes landed as `b2091200`, `0a0e8b5e`,
 `1f5bf9fc`, `e2287b26`, and the two follow-ups below. **The required-field defect was the
@@ -376,7 +376,7 @@ ever checking the truck's GVWR, the GCWR or the curb weight, because a blank fie
 its verdict row simply not render. All three are required now, and the tool refuses and
 names what is missing instead of answering anyway.
 
-| # | what Ty said | the rule it becomes | class |
+| # | what T said | the rule it becomes | class |
 |---|---|---|---|
 | 1 | the H1's second half should come from search data | a title carries words people search, not a question | OPEN - his call |
 | 2 | the lede is not centered and reads out of place | an instruction line folds into the box it belongs to | DONE |
@@ -397,7 +397,7 @@ names what is missing instead of answering anyway.
 
 **Two tooling items came out of this read:**
 
-- **The link-visibility checker** (`scripts/check-link-visibility.mjs`). Ty: *"make a tool
+- **The link-visibility checker** (`scripts/check-link-visibility.mjs`). T: *"make a tool
   to detect this so we can fix it."* It renders every page and compares each content link
   against its own parent element; a link with no difference in colour, underline, weight,
   background, border or shadow is invisible to the reader. The first full run found **46
@@ -405,11 +405,11 @@ names what is missing instead of answering anyway.
   calculator's Sources card, the hub "Where to go next" strips, the homepage trust card,
   and two guide intros. Fixed in the CSS rule and the two intros; wired into `ci.sh` and
   negative-tested.
-- **The 100-case harness** (`scripts/test-weight-calculator-cases.mjs`). Ty: *"test the
+- **The 100-case harness** (`scripts/test-weight-calculator-cases.mjs`). T: *"test the
   calculator with 100 different real world set ups ... 95%+ assured."* 100 of 100 agree
   with a second implementation written from the documented rules; negative-tested three
   ways; wired into `ci.sh`.
 
-**Still open for Ty:** the H1 call - keep "RV towing calculator. Can your truck tow it?"
+**Still open for T:** the H1 call - keep "RV towing calculator. Can your truck tow it?"
 or take the keyword recommendation, "RV towing calculator: towing capacity, payload and
 tongue weight".

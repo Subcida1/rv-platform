@@ -106,7 +106,7 @@ def insert(page, phrase, dest, dry_run=False):
     if not (ROOT / dest).exists():
         sys.exit("no such destination: %s" % dest)
     # THE HREF IS THE PUBLISHED URL, NOT THE FILE PATH. The site publishes EXTENSIONLESS urls
-    # (Ty, 2026-10-04), and clean-urls.py --check fails the build on any page naming a `.html` url.
+    # (T, 2026-10-04), and clean-urls.py --check fails the build on any page naming a `.html` url.
     # This tool took the destination as given and wrote it straight into the href, so every insert
     # produced a url the gate then rejected -- twice, on 2026-10-12, both times caught only by
     # running clean-urls.py afterwards. The transform is site_constants.pretty_url's, in the same
@@ -148,7 +148,7 @@ def insert(page, phrase, dest, dry_run=False):
                 entry["hash"] = visible_digest(new)
                 entry["verified_by"] = (entry.get("verified_by") or "") + (
                     " CHANGED 2026-09-28: a contextual internal link to %s was added inside "
-                    "an existing sentence, in the internal-linking pass Ty asked for. Not one "
+                    "an existing sentence, in the internal-linking pass T asked for. Not one "
                     "word of prose changed; the recorded digest moves because a tag now sits "
                     "inside the sentence and the extractor reads a tag as a space, which puts "
                     "a space before the following comma. The claim set is untouched." % dest)

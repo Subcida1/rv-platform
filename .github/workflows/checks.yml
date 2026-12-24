@@ -1,6 +1,6 @@
 # The checks that run on every change to the site.
 #
-# WHY THIS EXISTS. Ty, 2026-09-26: "build the robot that runs our checks". Until this file
+# WHY THIS EXISTS. T, 2026-09-26: "build the robot that runs our checks". Until this file
 # existed the repo had 45 scripts in scripts/ and nothing ran them -- every gate depended on
 # a human remembering the command. The first night the standard validators were pointed at
 # the site they found a FATAL html error on the homepage (a script element between </head>

@@ -2,7 +2,7 @@
 /* ============================================================
    check-balance.mjs: is the text evenly broken, and are rows of controls evenly sized?
 
-   WHY THIS EXISTS. Ty, 2026-10-06: the directory lede "Mobile RV repair techs and service
+   WHY THIS EXISTS. T, 2026-10-06: the directory lede "Mobile RV repair techs and service
    centers across all fifty states. Search by city or ZIP. Free to browse, free to be listed."
    breaks between "free to browse" and "free to be listed", and he wants the break after
    "search by city or ZIP" so the two lines are even. Then, wider: "Both with text, and how we

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Does each check still FIRE when the thing it watches for is present?
 
-WHY THIS EXISTS. Ty, 2026-10-06, after a day in which nearly every defect was in an instrument
+WHY THIS EXISTS. T, 2026-10-06, after a day in which nearly every defect was in an instrument
 rather than in the site: "make our instrumentation function without issue, or at least within a
 reasonable allowance." The checks here are mostly trusted because they have been green for weeks,
 and green is exactly what a check looks like when it is broken. This repository has already
