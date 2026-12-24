@@ -15,10 +15,10 @@ ROOT_FILES = {'404.html', 'about.html', 'contact.html', 'index.html', 'my-rv.htm
               'favicon.ico', 'robots.txt', 'sitemap.xml', 'site.webmanifest',
               '9da3b864f99bd5ff574e8a0ed53a0e4f.txt'}   # IndexNow ownership key
 PAGE_FOLDERS = {'checklists', 'claim', 'directory', 'guides', 'manuals', 'parts', 'tools'}
-ASSET_TYPES = {'.css', '.js', '.json', '.jpg', '.png', '.svg', '.webp'}
+ASSET_TYPES = {'.css', '.js', '.jpg', '.png', '.svg', '.webp'}
 
 # Left out on purpose.
-SKIP_FOLDERS = {'.github', '_data', '_edge', '_log', '_review', '_specs', '_todo', 'scripts', 'workers'}
+SKIP_FOLDERS = {'.github', '_data', '_edge', '_log', '_review', '_specs', '_todo', 'scripts', 'workers'}   # top level only
 SKIP_FILES = {'.gitignore', '.htmlvalidate.json', '.vale.ini', 'CNAME', '_TOOLS.md', 'linkinator.config.json'}
 
 
@@ -31,11 +31,14 @@ def published(path):
         return True if path in ROOT_FILES else False if path in SKIP_FILES else None
     if top in SKIP_FOLDERS or suffix == '.py':
         return False
-    if name.startswith('.'):
+    # Below the top, a hidden, underscored or workshop name is never published by accident.
+    if any(part.startswith(('.', '_')) or part in ('data', 'scripts', 'workers') for part in path.split('/')):
         return None
     if top in PAGE_FOLDERS:
         return True if suffix == '.html' else None
     if top == 'assets':
+        if suffix == '.json':   # only the map outlines are data we mean to publish
+            return True if path.startswith('assets/geo/') else None
         return True if suffix in ASSET_TYPES or name == 'CREDITS.md' else None
     return None
 
@@ -43,9 +46,9 @@ def published(path):
 def main(arg):
     tracked = subprocess.run(['git', 'ls-files', '-z'], cwd=ROOT, check=True,
                              capture_output=True, text=True).stdout.split('\0')
-    files = {f: published(f) for f in tracked if f and (ROOT / f).is_file()}
+    files = {f: published(f) for f in tracked if f}
     unexpected = sorted(f for f, p in files.items() if p is None)
-    missing = sorted(ROOT_FILES - files.keys())
+    missing = sorted((ROOT_FILES - files.keys()) | {f for f, p in files.items() if p and not (ROOT / f).is_file()})
     for f in unexpected:
         print('UNEXPECTED, say in scripts/stage-site.py whether it is public:', f)
     for f in missing:

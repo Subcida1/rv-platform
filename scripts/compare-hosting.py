@@ -8,10 +8,10 @@ the awkward forms. --connect IP talks to that server directly while asking for t
 (to read GitHub behind Cloudflare; Cloudflare's own redirect rules are skipped then).
 Exit code 1 on any request error, any sitemap address that is not a 200, or any difference.
 """
-import collections, concurrent.futures as cf, hashlib, http.client, json, pathlib, re, socket, ssl, sys, threading
-from urllib.parse import urlsplit
+import collections, concurrent.futures as cf, hashlib, http.client, json, pathlib, re, socket, ssl, subprocess, sys, threading
+from urllib.parse import quote, urlsplit
 
-HEADERS = ('location', 'content-type', 'cache-control', 'x-robots-tag')
+HEADERS = ('location', 'content-type', 'cache-control', 'x-robots-tag', 'access-control-allow-origin')
 local = threading.local()
 
 def connect(scheme, host, ip):
@@ -32,7 +32,7 @@ def get(url, ip):
             c.request('GET', path, headers={'User-Agent': 'originrv-compare', 'Accept-Encoding': 'identity'})
             r = c.getresponse(); b = r.read()
             out = {'status': r.status, **{h: r.getheader(h) or '' for h in HEADERS}}
-            out['content-type'] = out['content-type'].split(';')[0].replace('application/javascript', 'text/javascript')
+            out['content-type'] = out['content-type'].lower().replace('application/javascript', 'text/javascript')
             out['seo'] = [x.decode('utf8', 'replace') for x in re.findall(
                 rb'<title>.*?</title>|<link rel="canonical"[^>]*>|<meta name="(?:robots|description)"[^>]*>', b, re.S)]
             # A redirect's body is never shown to anyone.
@@ -52,14 +52,20 @@ def snap(base, root, out, ip):
     paths |= {'/nope-xyz', '/guides/nope', '/Guides/', '/ABOUT', '/directory/nope', '/assets/nope.js',
               '/tools/food-storage', '/directory/oregon/bend', '/directory/oregon/bend.html', '/directory/california/redding',
               '/about?x=1', '/about.html?x=1', '/guides?x=1', '/api/where'}
-    urls = [base + p for p in sorted(paths)]
+    # Every file the repo tracks, not just the staged ones: a wrongly dropped or wrongly published
+    # file has to show up, and the staged folder alone cannot show either.
+    repo = pathlib.Path(__file__).resolve().parent.parent
+    paths |= {'/' + f for f in subprocess.run(['git', 'ls-files', '-z'], cwd=repo, check=True, capture_output=True,
+                                             text=True).stdout.split('\0') if f}
+    paths |= {'/_headers', '/_redirects', '/.git/config'}
+    urls = [base + quote(p, safe='/?=&') for p in sorted(paths)]
     if base.startswith('https'):
         urls += [f'{s}{p}' for s in (f'https://www.{host}', f'http://{host}', f'http://www.{host}')
                  for p in ('/', '/about', '/about?x=1', '/about.html', '/guides', '/guides/', '/directory/oregon/bend')]
     with cf.ThreadPoolExecutor(12) as ex:
         got = dict(zip(urls, ex.map(lambda u: get(u, ip), urls)))
     if base + '/api/where' in got: got[base + '/api/where'].pop('body', None)   # answers by visitor location
-    bad = [u for u, r in got.items() if r['status'] == 'ERR'] + [base + p for p in sitemap if got[base + p]['status'] != 200]
+    bad = [u for u, r in got.items() if r['status'] == 'ERR'] + [base + p for p in sitemap if got[base + quote(p, safe='/?=&')]['status'] != 200]
     json.dump({'base': base, 'urls': got}, open(out, 'w'))
     print(len(got), 'addresses saved,', dict(collections.Counter(str(r['status']) for r in got.values())))
     for u in bad: print('  BAD', got[u]['status'], u, got[u].get('error', ''))
