@@ -1814,10 +1814,10 @@
     "claims": []
   },
   "tools/tire-date-code.html": {
-    "hash": "f93d14aed6e3ee3e",
+    "hash": "eaa20612368efcdb",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
-    "verified_at": "2026-12-21",
+    "verified_by": "Claude Sonnet 5.6 fresh-context review 2026-12-24, tire photo and plant code sentence",
+    "verified_at": "2026-12-24",
     "sources": [],
     "spec": null,
     "spec_waived": true,
