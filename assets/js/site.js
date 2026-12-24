@@ -1221,6 +1221,36 @@ function footLogoHTML() {
  form.addEventListener('change', clearFieldErr, true);
 
  var busy = false;
+ /* ---------- after a claim is received ----------
+    The toast goes away after a few seconds, so this stays: a notice under the button,
+    and every field and tab greyed and locked so it reads as done. `busy` stays set.
+    The browser remembers it for a week so a reload does not reopen the form. That stops
+    casual resends only; Turnstile and the Worker's rate limits are the spam protection.
+    Only the business name and intent are saved, never the person's email. */
+ var SENT_KEY = 'rv-claim-sent', SENT_MS = 7 * 864e5;
+ function showSent(btn, saved) {
+   var card = claimCard(form), i, els;
+   var isNew = saved ? saved.k === 'new' : kindNow() === 'new';
+   var name = saved ? saved.n : val('cl-name');
+   if (!saved) {
+     try { localStorage.setItem(SENT_KEY, JSON.stringify({ n: name, k: isNew ? 'new' : 'claim', t: Date.now() })); } catch (e) {}
+   }
+   busy = true;
+   els = card.querySelectorAll('input, select, textarea, button');
+   for (i = 0; i < els.length; i++) els[i].disabled = true;
+   card.classList.add('is-sent');
+   if (!btn) return;
+   btn.textContent = 'Submitted';
+   var box = document.createElement('div'), head = document.createElement('strong'), text = document.createElement('p');
+   box.className = 'claim-sent';
+   box.setAttribute('role', 'status');
+   head.textContent = (isNew ? 'Your business has been submitted' : 'Your claim has been submitted');
+   text.textContent = name + '. We email ' + (saved ? 'you' : val('cl-email')) +
+     ' to confirm it is you, then a person checks it before anything changes on the site.';
+   box.appendChild(head);
+   box.appendChild(text);
+   btn.parentNode.insertBefore(box, btn.nextSibling);
+ }
  form.addEventListener('submit', function (e) {
  e.preventDefault();
  if (busy) return;
@@ -1288,7 +1318,8 @@ function footLogoHTML() {
  // whether it mailed or held the claim for a manual reply. It says what is
  // true in both branches -- nothing changes on the listing unconfirmed.
  toast('Request received. A person reviews it before anything on your listing changes.');
- form.reset();
+ // No reset: what they sent stays on screen, locked, with the notice under the button.
+ showSent(btn);
  } else if (how === 'mailto') {
  track('listing_claim', { method: 'mailto', page: location.pathname });
  toast('Your email app is opening with the details filled in. Send it and the request reaches us.');
@@ -1300,6 +1331,11 @@ function footLogoHTML() {
  }
  });
  });
+ // Last, after the form has painted itself, so nothing re-labels the locked button.
+ try {
+   var saved = JSON.parse(localStorage.getItem(SENT_KEY));
+   if (saved && Date.now() - saved.t < SENT_MS) showSent(form.querySelector('#cl-submit'), saved);
+ } catch (e) {}
  }
 
  /* ---------- print: open every <details> so nothing is lost on paper ---------- */
