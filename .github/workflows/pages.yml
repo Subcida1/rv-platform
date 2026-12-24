@@ -32,6 +32,8 @@ jobs:
       (github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.event == 'push')
     runs-on: ubuntu-latest
+    env:
+      SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -41,40 +43,15 @@ jobs:
         with:
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
 
-      # The published site is the repo root, minus the source and bookkeeping dirs that are not
-      # meant to be fetched by anyone. CNAME, 404.html, robots.txt and sitemap.xml all live at the
-      # root and MUST stay, so this excludes specific dirs rather than picking an allowlist.
+      # One staged copy feeds both hosts. scripts/stage-site.py publishes only what it lists and
+      # fails on any file nobody has classified. The folder sits outside the checkout because
+      # _edge/site/wrangler.jsonc points there.
       - name: Stage the site
         run: |
           set -euo pipefail
-          mkdir -p _site
-          rsync -a --delete \
-            --exclude '.git' \
-            --exclude '.github' \
-            --exclude '.letta' \
-            --exclude '.wrangler' \
-            --exclude '.vale' \
-            --exclude '_data' \
-            --exclude '_edge' \
-            --exclude '_log' \
-            --exclude '_reports' \
-            --exclude '_review' \
-            --exclude '_specs' \
-            --exclude '_todo' \
-            --exclude 'data' \
-            --exclude 'scripts' \
-            --exclude 'workers' \
-            --exclude '*.py' \
-            --exclude '__pycache__' \
-            ./ _site/
-          # Jekyll must not reprocess the tree: the HTML is already built and _-prefixed paths
-          # would otherwise be discarded silently.
-          touch _site/.nojekyll
-          echo "staged files: $(find _site -type f | wc -l)"
-          echo "CNAME: $(cat _site/CNAME)"
-          test -f _site/404.html
-          test -f _site/CNAME
-          test -f _site/.nojekyll
+          python3 scripts/stage-site.py ../originrv-site-stage
+          printf '%s\n' "$SHA" > ../originrv-site-stage/version.txt
+          echo "staged files: $(find ../originrv-site-stage -type f | wc -l)"
 
       # Development comments stay in the source and are left out of the published copy.
       # Whitespace and comments only: no renaming, so globals shared between scripts hold.
@@ -82,11 +59,22 @@ jobs:
         run: |
           set -euo pipefail
           npm install --no-save --prefix "$RUNNER_TEMP/esbuild" esbuild@0.25.12
-          find _site/assets/js _site/assets/css -type f \( -name '*.js' -o -name '*.css' \) -print0 |
+          find ../originrv-site-stage/assets/js ../originrv-site-stage/assets/css -type f \( -name '*.js' -o -name '*.css' \) -print0 |
           while IFS= read -r -d '' f; do
             "$RUNNER_TEMP/esbuild/node_modules/.bin/esbuild" "$f" --minify-whitespace \
               --charset=utf8 --legal-comments=none --log-level=warning --outfile="$f" --allow-overwrite
           done
+
+      # GitHub gets the same files, minus the two that only Cloudflare reads.
+      # .nojekyll: the HTML is already built, so GitHub must not reprocess it.
+      - name: Copy for GitHub Pages
+        run: |
+          set -euo pipefail
+          cp -a ../originrv-site-stage _site
+          rm _site/_headers _site/_redirects
+          touch _site/.nojekyll
+          test -f _site/404.html
+          test -f _site/index.html
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
@@ -96,6 +84,37 @@ jobs:
         with:
           path: _site
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # Cloudflare first: if it fails, GitHub is left alone and both keep the old version.
+      # The key may only edit the originrv-site Worker, and only this approved job can read it.
+      - name: Deploy to Cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          set -euo pipefail
+          test -n "$CLOUDFLARE_API_TOKEN"
+          npm install --no-save --prefix "$RUNNER_TEMP/wrangler" wrangler@4.177.0
+          WRANGLER="$RUNNER_TEMP/wrangler/node_modules/.bin/wrangler"
+          "$WRANGLER" deploy -c _edge/site/wrangler.jsonc --message "$SHA"
+          "$WRANGLER" deployments status -c _edge/site/wrangler.jsonc --json | grep -F "$SHA" > /dev/null
+
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+
+      # Asks GitHub's own server, not the Cloudflare address in front of it.
+      - name: Both hosts hold this version
+        run: |
+          set -euo pipefail
+          for i in $(seq 20); do
+            got=$(curl -sf --resolve originrv.com:443:185.199.108.153 "https://originrv.com/version.txt?$i$SHA" || true)
+            [ "$got" = "$SHA" ] && exit 0
+            sleep 15
+          done
+          echo "GitHub serves '$got', Cloudflare was sent $SHA"
+          exit 1
