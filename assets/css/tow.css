@@ -17,6 +17,7 @@
 html[data-mode=dark] .tw-verdict.tw-bad{background:#3a141c}
 html[data-mode=dark] .tw-verdict.tw-bad b{color:#ff9aaa}
 .tw .sz-card h2,.tw h2{margin:0;font-size:var(--fs-xl);line-height:1.25}
+.tw>h2{margin-top:10px}
 .tw-limit{margin-top:16px}
 .tw-limit p{display:flex;justify-content:space-between;gap:10px;margin:0 0 5px;color:var(--text)}
 .tw-limit small{display:block;margin-top:5px;font-size:var(--fs-sm);color:var(--text-2);line-height:1.4}
