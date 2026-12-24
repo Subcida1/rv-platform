@@ -7,9 +7,9 @@
     "sources": []
   },
   "about.html": {
-    "hash": "cad37695970dccf3",
+    "hash": "d4bf096196e16ed4",
     "status": "verified",
-    "verified_by": "Name Ty changed to Tyler and state count tagged, no claim changed, spec waived as before, Sonnet 5.6 2026-12-23",
+    "verified_by": "Repair tech background added to intro, descriptions and schema, fact confirmed by T in chat 2026-12-23; spec waived as before; no-context Sonnet 5.6 review PASS",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -558,9 +558,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/de-winterize-rv.html": {
-    "hash": "f289dc36c52a1cba",
+    "hash": "0ab1dcfa5dfcfcd7",
     "status": "verified",
-    "verified_by": "Claude Opus 5.6 review 2026-12-23 of the water heater safety edits, changed lines only. No spec, waived as before",
+    "verified_by": "Claude Opus 5.6 review 2026-12-23 of the water heater safety edits, changed lines only. No spec, waived as before CHANGED 2026-12-23: a contextual internal link to guides/rv-propane-leak-test.html was added inside an existing sentence, in the internal-linking pass T asked for. Not one word of prose changed; the recorded digest moves because a tag now sits inside the sentence and the extractor reads a tag as a space, which puts a space before the following comma. The claim set is untouched.",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -1238,9 +1238,9 @@
     "claims": []
   },
   "guides/rv-water-heater-not-heating.html": {
-    "hash": "7d436957c6772281",
+    "hash": "9686c556cbaa7b77",
     "status": "verified",
-    "verified_by": "Claude Opus 5.6",
+    "verified_by": "Claude Opus 5.6 CHANGED 2026-12-23: a contextual internal link to guides/rv-water-heater-bypass-valve.html was added inside an existing sentence, in the internal-linking pass T asked for. Not one word of prose changed; the recorded digest moves because a tag now sits inside the sentence and the extractor reads a tag as a space, which puts a space before the following comma. The claim set is untouched.",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
@@ -1279,9 +1279,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/spring-rv-checklist.html": {
-    "hash": "2129e50192026cc7",
+    "hash": "d7ddab93ea6182c6",
     "status": "verified",
-    "verified_by": "Claude Opus 5.6 review 2026-12-23 of the water heater safety edits, changed lines only. No spec, waived as before",
+    "verified_by": "Claude Opus 5.6 review 2026-12-23 of the water heater safety edits, changed lines only. No spec, waived as before CHANGED 2026-12-23: a contextual internal link to guides/rv-awning-cleaning.html was added inside an existing sentence, in the internal-linking pass T asked for. Not one word of prose changed; the recorded digest moves because a tag now sits inside the sentence and the extractor reads a tag as a space, which puts a space before the following comma. The claim set is untouched.",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -1340,7 +1340,7 @@
     "sources": []
   },
   "manuals/brands.html": {
-    "hash": "0533a2851a033cd5",
+    "hash": "1bee1231f2f5ddd6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,

@@ -33,6 +33,7 @@ import importlib.util
 import json
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -115,7 +116,8 @@ def insert(page, phrase, dest, dry_run=False):
     href = re.sub(r"/index\.html$", "/", href)
     href = re.sub(r"\.html$", "", href)
     html = p.read_text(encoding="utf-8")
-    if 'href="%s"' % href in html:
+    # Menu links do not count: since 2026-12-23 the header menu links /manuals/brands on every page.
+    if any(not in_shell(html, m.start()) for m in re.finditer('href="%s"' % re.escape(href), html)):
         sys.exit("%s already links to %s" % (page, href))
 
     tried_bad = False
@@ -146,12 +148,15 @@ def insert(page, phrase, dest, dry_run=False):
             if entry and entry.get("status") == "verified":
                 old = visible_digest(html)
                 entry["hash"] = visible_digest(new)
+                if entry["hash"] == old:
+                    print("linked %-46s -> %s  [digest unchanged]" % (page, dest))
+                    return
                 entry["verified_by"] = (entry.get("verified_by") or "") + (
-                    " CHANGED 2026-09-28: a contextual internal link to %s was added inside "
+                    " CHANGED %s: a contextual internal link to %s was added inside "
                     "an existing sentence, in the internal-linking pass T asked for. Not one "
                     "word of prose changed; the recorded digest moves because a tag now sits "
                     "inside the sentence and the extractor reads a tag as a space, which puts "
-                    "a space before the following comma. The claim set is untouched." % dest)
+                    "a space before the following comma. The claim set is untouched." % (date.today().isoformat(), dest))
                 MANIFEST.write_text(json.dumps(man, indent=2, ensure_ascii=False) + "\n",
                                     encoding="utf-8")
                 note = "  [verified page: digest %s -> %s recorded]" % (old, entry["hash"])

@@ -30,6 +30,7 @@ import datetime
 import pathlib
 import re
 import subprocess
+from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -63,6 +64,8 @@ def substantive(rel, parent, sha):
         # loads a changed CSS, JS or image file. Nothing a reader reads changed, so nothing was
         # reviewed, and counting it moved "Last reviewed" on pages nobody had opened.
         s = re.sub(r"\?v=[0-9a-f]{8}", "", s)
+        # 5. THE ROBOTS TAG (2026-12-23). Nothing a reader can see.
+        s = re.sub(r'<meta name="robots"[^>]*>', "", s)
         # REMOVE ALL WHITESPACE, do not collapse it: splitting a line, as the callout fix did on 37
         # guides, is not a change a reader can see.
         return re.sub(r"\s+", "", s)
@@ -71,7 +74,12 @@ def substantive(rel, parent, sha):
         return subprocess.run(["git", "show", "%s:%s" % (commit, rel)],
                               cwd=ROOT, capture_output=True, text=True).stdout
 
-    return norm(at(parent)) != norm(at(sha))
+    # 6. ADDING a plain internal link around words already there checks no claim, so it does not
+    # count (2026-12-23). Removing or repointing one does: it may be a corrected safety link.
+    link = r'<ahref="/[^"]*">'
+    old, new = norm(at(parent)), norm(at(sha))
+    removed = Counter(re.findall(link, old)) - Counter(re.findall(link, new))
+    return bool(removed) or re.sub(link + "|</a>", "", old) != re.sub(link + "|</a>", "", new)
 
 
 def local_date(ts):
