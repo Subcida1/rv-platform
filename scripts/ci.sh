@@ -300,6 +300,7 @@ step_nocss "tire pressure by load"                  node scripts/test-tire-press
 step_nocss "toilet valve finder"                    node scripts/test-toilet-valve.js
 step_nocss "recall lookup"                          node scripts/test-recall-lookup.js
 step_nocss "converter finder"                        node scripts/test-converter-finder.js
+step_nocss "water pump finder"                       node scripts/test-pump-finder.js
 step_nocss "fridge board finder"                     node scripts/test-board-finder.js
 step_nocss "anode rod finder"                       node scripts/test-anode-rod.js
 step_nocss "water filter finder"                    node scripts/test-water-filter.js

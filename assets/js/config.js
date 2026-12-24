@@ -95,6 +95,7 @@ window.RV_CONFIG = {
  toolConverter: 'tools/rv-converter-finder',
  toolBoard: 'tools/rv-appliance-board-finder',
  toolFilter: 'tools/rv-water-filter',
+ toolPump: 'tools/rv-water-pump-finder',
  guides: 'guides/',
  guideWinterize: 'guides/winterize-plumbing',
  guideBattery: 'guides/battery-winter-storage',

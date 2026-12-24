@@ -2196,6 +2196,7 @@
         },
         {
           "id": "water-pump",
+          "tool": "rv-water-pump-finder",
           "n": "Water pump",
           "aka": "12 volt pump|demand pump|Shurflo|Remco",
           "does": "the demand pump that pulls from the fresh tank and pressurizes the lines when no hose is connected",

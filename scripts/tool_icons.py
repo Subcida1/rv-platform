@@ -5,6 +5,8 @@ as ic-tool-<slug> in the sprite. Knockout lines follow --knock, else the card su
 """
 
 TOOL_ICONS = {
+    # 12 volt demand pump: motor, pump head, ports, feet
+    'tool-rv-water-pump-finder': '<path d="M3 9a2 2 0 0 1 2-2h8v10H5a2 2 0 0 1-2-2z" fill="currentColor" fill-opacity=".18" stroke="none"/><path d="M3 9a2 2 0 0 1 2-2h8v10H5a2 2 0 0 1-2-2z"/><path d="M13 5h5a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-5z"/><path d="M19 9h3M19 15h3M5 20h12"/><path d="M16 10c1 1.2 1.5 2 1.5 2.7a1.5 1.5 0 0 1-3 0c0-.7.5-1.5 1.5-2.7z" fill="currentColor" stroke="none"/>',
     # Motorhome and fuel
     'tool-fuel-cost': '<path d="M2 18V10h11V8h4l4.500 5.500V18z" fill="currentColor" fill-opacity=".18" stroke="none"/><path d="M5 18H3a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h10V9a1 1 0 0 1 1-1h3l4.5 5.5V17a1 1 0 0 1-1 1h-1M9.500 18h5"/><path d="M5.0 18.5a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0z"/><path d="M14.8 18.5a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0z"/><path d="M15 10.5v3h3.800" stroke-width="1.4"/><path d="M6 1.200c1.700 2.100 2.700 3.500 2.700 4.800a2.700 2.700 0 0 1-5.400 0c0-1.300 1-2.700 2.700-4.800z" fill="currentColor" stroke="none"/>',
     # W to A

@@ -1257,10 +1257,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-pump-wont-prime.html": {
-    "hash": "52f8711be98fcd64",
+    "hash": "acc2022244fbd097",
     "status": "verified",
-    "verified_by": "Claude Duet (Opus 5.5) fresh-context re-verify of PR 34, 2026-12-18, on T's standing approval: every changed line checked against the opened source; fixes to the pump, furnace gas-smell and converter sizing lines",
-    "verified_at": "2026-12-18",
+    "verified_by": "Fresh Claude Sonnet subagent review against SHURflo's chart, six findings fixed and rechecked, drafted by Claude Sonnet 5.6, 2026-12-23",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1601,10 +1601,10 @@
     ]
   },
   "tools/index.html": {
-    "hash": "33dd5f933f03a2f2",
+    "hash": "480e8a41a4376fe5",
     "status": "verified",
-    "verified_by": "independent fresh-context review, 2026-12-18, not the author: only change is the heading All 16 tools to All 17 tools, matching the 17 tool cards (all files exist), the Seventeen description, the tools-live 17 claim and the ItemList count of 17. PASS",
-    "verified_at": "2026-12-18",
+    "verified_by": "Fresh Claude Sonnet subagent review against SHURflo's chart, six findings fixed and rechecked, drafted by Claude Sonnet 5.6, 2026-12-23",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1675,6 +1675,16 @@
     "status": "verified",
     "verified_by": "Claude Duet (Opus 5.5), independent re-verify of PR 33 in a fresh context on T's standing approval of 2026-12-18; every new or changed result line checked against the opened sources and sample inputs run; change is a Start over button only, no figures or advice changed",
     "verified_at": "2026-12-18",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
+  "tools/rv-water-pump-finder.html": {
+    "hash": "d5ff238bbe9c14fa",
+    "status": "verified",
+    "verified_by": "Fresh Claude Sonnet subagent review against SHURflo's chart, six findings fixed and rechecked, drafted by Claude Sonnet 5.6, 2026-12-23",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
