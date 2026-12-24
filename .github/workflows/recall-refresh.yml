@@ -33,6 +33,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       BRANCH: bot/recall-refresh
+      OWNER: ${{ github.repository_owner }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -65,7 +66,9 @@ jobs:
             echo '```'
           } > "$RUNNER_TEMP/body.md"
           if [ -n "$(gh pr list --head "$BRANCH" --state open --json number -q '.[].number')" ]; then
-            gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/body.md"
+            gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/body.md" --add-assignee "$OWNER"
+            # an updated pull request sends no new assignment email; a mention does
+            gh pr comment "$BRANCH" --body "@$OWNER a new recall refresh is waiting for your yes."
           else
-            gh pr create --head "$BRANCH" --base main --title "Refresh the federal recall list" --body-file "$RUNNER_TEMP/body.md"
+            gh pr create --head "$BRANCH" --base main --title "Refresh the federal recall list" --body-file "$RUNNER_TEMP/body.md" --assignee "$OWNER"
           fi
