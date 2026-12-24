@@ -1,97 +1,86 @@
 #!/usr/bin/env node
-/* The site-side check for the weight calculator's published bundle.
-
-   WHAT CHANGED AND WHY. Until 2026-11-07 this file executed assets/js/weight.js against a DOM
-   stub built from the page's own markup and asserted the rendered verdict rows. The tool is now a
-   React bundle built in a SEPARATE PRIVATE repo (Subcida1/towing-calculator) and vendored into
-   assets/towsafe/, so there is no weight.js and no markup to drive: the arithmetic lives inside a
-   minified bundle this repo cannot call into, and the source deliberately is not here.
-
-   SO THE DEEP CHECKS MOVED TO WHERE THE SOURCE LIVES, and they got STRONGER, not weaker. The draft
-   repo's own gate is the authority for the engine's behaviour:
-       cd ~/Documents/OriginRV/Webtools/towing-calculator && npm test
-       ->  engine-equivalence 134/134 (100.0% agreement with the live corpus),
-           reference cross-check 6/6, measured-tongue, sag, and copy-lint
-   That covers every rule this file used to spot-check: the 80/90 bands, the sticker/propane flag,
-   the refusal on a half-filled form, the tongue ranges per vehicle type. Those checks cannot run on a
-   GitHub runner either, because the private source is not checked out there, so the draft repo's
-   CI is where they belong.
-
-   What is left HERE is exactly what THIS repo can and must prove about what it publishes: the
-   bundle is present, the page points at files that exist, the content hash matches the bytes, the
-   bundle is minified with no source leak, and the retired engine is gone. Those are the failures
-   that ship a broken or a copyable tool, and none of them are visible from the draft repo.
-
-   Run: node scripts/test-weight-calculator.js
-*/
+/* The towing tool's math (assets/js/towcheck.js), including a random sweep against arithmetic
+   written separately here. Run: node scripts/test-weight-calculator.js */
+const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
-const crypto = require('crypto');
+const T = require('../assets/js/towcheck.js');
+const { calc, EXAMPLE, GROUPS } = T;
+const by = (r, name) => r.limits.find(l => l.name === name);
+const set = (type, o) => calc(type, Object.assign({}, EXAMPLE[type], o));
 
-const ROOT = path.resolve(__dirname, '..');
-const PAGE = path.join(ROOT, 'tools/weight-calculator.html');
-const page = fs.readFileSync(PAGE, 'utf8');
+/* the four examples */
+assert.strictEqual(calc('tt', EXAMPLE.tt).level, 'bad');
+assert.strictEqual(calc('tt', EXAMPLE.tt).limits[0].status, 'Over by 300 lb');
+assert.strictEqual(calc('mh', EXAMPLE.mh).level, 'ok');
 
-let failed = 0;
-function check(name, cond, detail) {
-  if (cond) { console.log('  ok   ' + name); return; }
-  failed++;
-  console.log('  FAIL ' + name + (detail ? '  <- ' + detail : ''));
-}
-
-/* 1. THE PAGE LOADS A BUNDLE, and it is the vendored one, not a stray script. */
-const jsRef = /src="(\/assets\/towsafe\/hosted-[A-Za-z0-9_-]+\.js)(\?v=[0-9a-f]+)?"/.exec(page);
-const cssRef = /href="(\/assets\/towsafe\/hosted-[A-Za-z0-9_-]+\.css)(\?v=[0-9a-f]+)?"/.exec(page);
-check('the page loads the hosted JS bundle', !!jsRef, (page.match(/assets\/towsafe\/[^"]*/) || [])[0]);
-check('the page loads the hosted CSS bundle', !!cssRef);
-
-/* 2. THE OLD TOOL IS GONE. weight.js was the previous engine and scales.js its scale list; the app
-   carries both now, so a leftover tag would mean two engines fighting over the same page. */
-check('the old weight.js is not referenced', !/assets\/js\/weight\.js/.test(page));
-check('the old scales.js is not referenced', !/assets\/js\/scales\.js/.test(page));
-
-/* 3. THE BUNDLE EXISTS ON DISK, and its reference hash matches its bytes. A page pointing at a file
-   that is not there, or at a stale hash, is a 404 or a blank page behind a ten-minute cache. */
-for (const [label, m] of [['JS', jsRef], ['CSS', cssRef]]) {
-  if (!m) continue;
-  const rel = m[1].replace(/^\//, '');
-  const fp = path.join(ROOT, rel);
-  const exists = fs.existsSync(fp);
-  check('the ' + label + ' bundle exists at ' + rel, exists);
-  if (!exists) continue;
-  const bytes = fs.readFileSync(fp);
-  if (m[2]) {
-    const want = crypto.createHash('sha256').update(bytes).digest('hex').slice(0, 8);
-    const have = m[2].slice(3);
-    check('the ' + label + ' content-hash is current', want === have, 'page=' + have + ' file=' + want);
-  }
-  check('the ' + label + ' bundle is not empty', bytes.length > 1000);
-}
-
-/* 4. THE COPY-RESISTANCE GUARANTEE. The bundle is published minified and without sourcemaps; a
-   readable original or a .map in the tree would hand the logic to anyone who opens devtools. This
-   is the check that keeps the hosting change T chose from silently un-protecting the tool. */
-const towsafeDir = path.join(ROOT, 'assets/towsafe');
-if (fs.existsSync(towsafeDir)) {
-  const files = fs.readdirSync(towsafeDir, { recursive: true }).map(String);
-  check('no sourcemap shipped with the bundle', !files.some(f => f.endsWith('.map')));
-  check('no readable source shipped with the bundle', !files.some(f => /\.(ts|tsx|jsx)$/.test(f)));
-}
-if (jsRef) {
-  const jsPath = path.join(ROOT, jsRef[1].replace(/^\//, ''));
-  if (fs.existsSync(jsPath)) {
-    const src = fs.readFileSync(jsPath, 'utf8');
-    check('the bundle carries no sourceMappingURL', !/sourceMappingURL=/.test(src));
-    /* A minified bundle is a handful of very long lines. Many short lines means it shipped
-       un-minified, which is the failure this check exists to catch. */
-    const lines = src.split('\n');
-    const longLines = lines.filter(l => l.length > 2000).length;
-    check('the bundle is minified (long lines, not a source listing)',
-          longLines >= 1 && lines.length < 200, lines.length + ' line(s), ' + longLines + ' long');
-    /* The site dash rule applies to anything published, and the bundle is published. */
-    check('the bundle carries no middot (site dash rule)', !src.includes('\u00b7'));
+/* no all-clear while anything required is missing, for every type and every required box */
+for (const type of Object.keys(GROUPS)) {
+  assert.strictEqual(calc(type, {}).level, 'none');
+  const fields = GROUPS[type].flatMap(g => g[1]).filter(k => k !== 'tongue');
+  for (const k of fields) {
+    for (const bad of ['', 'abc', '-5']) {
+      const r = set(type, { [k]: bad });
+      assert(r.level !== 'ok' && r.level !== 'warn', type + ' ' + k + ' "' + bad + '" gave ' + r.level);
+    }
   }
 }
+/* zero is a real answer for people and gear only */
+assert.strictEqual(set('mh', { car: '0' }).level, 'none');
+assert(by(set('tt', { gear: '0', people: '0' }), 'Towing').level !== 'none');
 
-console.log(failed ? '\n' + failed + ' failure(s)' : '\nweight calculator: all checks passed');
-process.exit(failed ? 1 : 0);
+/* typed formats */
+assert.strictEqual(T.parse('1,200 lbs'), 1200);
+assert(Number.isNaN(T.parse('1.2.3')));
+
+/* exactly at a rating is not over; one pound past is */
+assert.strictEqual(by(set('tt', { tow: '8000', dry: '7200', gear: '800' }), 'Towing').level, 'warn');
+assert.strictEqual(by(set('tt', { tow: '7999' }), 'Towing').status, 'Over by 1 lb');
+
+/* a weighed hitch weight replaces the estimate, a wild one is refused */
+assert(by(set('tt', { tongue: '600' }), 'Cargo on the truck').detail.startsWith('1,640 lb'));
+const wild = set('tt', { payload: 9000, tgvwr: 20000, tow: 20000, gcwr: 40000, rgvwr: 12000, tongue: '50' });
+assert.strictEqual(wild.level, 'none');
+assert(wild.notes.tongue);
+
+/* a trailer on a motorhome puts its hitch weight on the motorhome */
+assert(by(set('mh', { mtongue: '500' }), 'Motorhome weight').detail.startsWith('23,800 lb'));
+assert.strictEqual(set('mh', { mtongue: 'x' }).level, 'none');
+
+/* random trailers against separate arithmetic */
+let seed = 7, checked = 0;
+const rnd = (a, b) => { seed = (seed * 48271) % 2147483647; return a + seed % (b - a); };
+for (let i = 0; i < 4000; i++) {
+  const type = i % 2 ? 'fw' : 'tt';
+  const v = { payload: rnd(900, 6000), tgvwr: rnd(6000, 14000), curb: rnd(4500, 9000), tow: rnd(4000, 20000),
+    gcwr: rnd(10000, 30000), dry: rnd(2000, 14000), rgvwr: rnd(3000, 17000), gear: rnd(0, 2000), people: rnd(0, 1500) };
+  const load = v.dry + v.gear, pin = load * (type === 'fw' ? 0.2 : 0.12);
+  const rows = [[pin + v.people, v.payload, 80], [v.curb + pin + v.people, v.tgvwr, 90], [load, v.tow, 80],
+    [v.curb + v.people + load, v.gcwr, 90], [load, v.rgvwr, 90]];
+  const typo = v.curb < v.tgvwr * 0.4 || v.payload >= v.tgvwr || v.payload > v.tgvwr - v.curb + 750 || v.dry > v.rgvwr || v.dry < v.rgvwr * 0.4;
+  if (typo) { assert(!['ok', 'warn'].includes(calc(type, v).level), JSON.stringify(v)); continue; }
+  const extra = load * (type === 'fw' ? 0.05 : 0.03);
+  const over = rows.some(r => r[0] > r[1]), tight = rows.slice(0, 2).some(r => r[0] + extra > r[1]);
+  const want = over ? 'bad' : tight || rows.some(r => r[0] / r[1] * 100 > r[2]) ? 'warn' : 'ok';
+  assert.strictEqual(calc(type, v).level, want, type + ' ' + JSON.stringify(v));
+  checked++;
+}
+
+assert(checked > 500, 'only ' + checked);
+
+/* the review's false all-clears */
+const fw = { payload: 3200, tgvwr: 11000, curb: 7800, tow: 14000, gcwr: 24000, dry: 11000, rgvwr: 14000, gear: 1000, people: 0 };
+assert.strictEqual(calc('fw', Object.assign({}, fw, { people: 700 })).verdict, 'Too close to call');
+assert.strictEqual(set('mh', { mload: 25700, mtongue: '' }).level, 'none');
+assert.strictEqual(set('mh', { mload: 25700, mtongue: 500 }).level, 'bad');
+const light = { payload: 3000, tgvwr: 10000, curb: 6000, tow: 14000, gcwr: 22000, dry: 6500, rgvwr: 10000, gear: 1000, people: 500, tongue: 400 };
+assert.strictEqual(calc('tt', light).verdict, 'Not yet. The hitch is too light');
+assert.strictEqual(set('tt', { payload: 17000 }).limits.find(l => l.name === 'Cargo on the truck').level, 'none');
+assert(set('tt', { dry: 700 }).notes.dry);
+for (const [type, o] of [['mh', { mload: 2330 }], ['mh', { mtongue: 5 }], ['tc', { cdry: 280 }], ['tc', { curb: 500 }]]) {
+  assert.strictEqual(set(type, o).level, 'none', type + JSON.stringify(o));
+}
+
+const page = fs.readFileSync(path.join(__dirname, '..', 'tools/weight-calculator.html'), 'utf8');
+for (const s of ['assets/js/towcheck.js', 'assets/css/tow.css', 'id="tow"', 'id="scales"', 'id="tw-verdict"']) assert(page.includes(s), s);
+console.log('  ok   towing math and page');

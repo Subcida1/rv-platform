@@ -10,14 +10,11 @@
 Answer *"can my truck tow this RV, and what do I run out of first?"* It is the one tool on the
 site that returns a safety verdict, so the floor here is the strict one.
 
-The page is a **shell plus a bundle**. The shell is the site's own nav, breadcrumbs, H1, lede
-and footer, identical in shape to every other tool page. The tool itself is a built React
-bundle served from `/assets/towsafe/`, minified, with no sourcemap: the app renders headerless
-and footerless inside the shell, in the site's light theme.
-
-The FAQ, the scale locator, the weighing guide, the terms block and the sources **live inside
-the bundle now, carried exactly once**. Before 2026-11-07 they were duplicated as HTML on this
-page and again in the standalone tool; the rebuild removed the duplicate.
+Since 2026-12-23 the tool is plain site code: the page, `assets/js/towcheck.js` (math and
+wiring), `assets/css/tow.css`, tested by `scripts/test-weight-calculator.js`. It replaced the
+private React bundle (T's call, 2026-12-23). Four RV types; a type never sees a box it cannot have.
+No all-clear until every required number is in. The example is labelled and never mixes with a
+reader's numbers. Anything below that describes the bundle is history.
 
 ## 2. Title and target query
 
