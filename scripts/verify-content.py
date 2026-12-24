@@ -144,7 +144,10 @@ def visible_text(raw):
       unnoticed. A first draft that took only `<body>` did exactly that, and the
       injected drift test passed when it should have failed.
     """
-    txt = re.sub(r"<script\b.*?</script>", " ", raw, flags=re.S | re.I)
+    # Federal recall text and counts, filled in weekly by build-brand-hub.py --refresh. Only
+    # the Forest River page may use this mark (checked in main), so no other page can hide words.
+    txt = re.sub(r"<!--feed-->.*?<!--/feed-->", " ", raw, flags=re.S)
+    txt = re.sub(r"<script\b.*?</script>", " ", txt, flags=re.S | re.I)
     txt = re.sub(r"<style\b.*?</style>", " ", txt, flags=re.S | re.I)
     txt = re.sub(r"<!--\s*nav:start\s*-->.*?<!--\s*nav:end\s*-->", " ", txt,
                  flags=re.S | re.I)
@@ -298,6 +301,12 @@ def arg(flag, default=None):
 
 
 def main():
+    stray = [str(p.relative_to(ROOT)) for p in pages()
+             if "<!--feed-->" in p.read_text(encoding="utf-8")
+             and str(p.relative_to(ROOT)) != "manuals/forest-river.html"]
+    if stray:
+        print("FAIL  <!--feed--> hides words from this gate and is not allowed on: %s" % ", ".join(stray))
+        return 1
     man = load()
     live = {str(p.relative_to(ROOT)): digest(p.read_text(encoding="utf-8"))
             for p in pages()}

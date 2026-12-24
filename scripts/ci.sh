@@ -162,6 +162,8 @@ step "one row renderer: the business row is emitted from a single .py file" \
 # same one verify.py gates the hub tiles against.
 step "sync-state-bands.py --check: every state page carries its photograph band" \
                                                python3 scripts/sync-state-bands.py --check
+step "build-brand-hub.py --check: the recall page matches its data" \
+                                               python3 scripts/build-brand-hub.py --check
 step_nocss "build-coords.py --check: every listing name resolves in its own state" \
                                                python3 scripts/build-coords.py --check
 step "build-my-rv.py --check: the My RV data matches the manuals and checklists" \
