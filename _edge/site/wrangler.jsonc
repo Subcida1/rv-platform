@@ -1,0 +1,14 @@
+// Storage for originrv.com's pages. Separate from the claim form Worker in workers/: never merge them.
+// workers_dev and preview_urls stay off: a second public copy would be duplicate pages in search.
+// No routes here on purpose. Routes are added by hand during the switch, each with T's yes.
+{
+  "name": "originrv-site",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../../../originrv-site-stage",   // outside the repo, so the site checks never scan the copy
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
