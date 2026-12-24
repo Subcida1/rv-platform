@@ -1348,6 +1348,9 @@ export default {
     const origin = request.headers.get('Origin') || '';
     const allowed = ALLOWED_ORIGINS.indexOf(origin) >= 0 ? origin : ALLOWED_ORIGINS[0];
     const url = new URL(request.url);
+    // The site calls this Worker on its own domain (originrv.com/api/...). The
+    // old address has no prefix, so strip it and both keep working.
+    const path = url.pathname.replace(/^\/api(?=\/)/, '');
 
     if (request.method === 'OPTIONS') {
       return new Response(null, { headers: corsHeaders(allowed) });
@@ -1355,21 +1358,21 @@ export default {
 
     // ---- the claim store's routes (Phase 1, 2026-11-26) ----
     // The three routes share the generic-JSON shape.
-    if (url.pathname === '/claim' || url.pathname === '/claim/confirm' || url.pathname === '/claim/export') {
-      if (url.pathname === '/claim/export') {
+    if (path === '/claim' || path === '/claim/confirm' || path === '/claim/export') {
+      if (path === '/claim/export') {
         if (request.method !== 'GET') return json({ error: 'method not allowed' }, 405, allowed);
         return handleExport(request, env, allowed);
       }
       if (request.method !== 'POST') {
         return json({ error: 'method not allowed' }, 405, allowed);
       }
-      return url.pathname === '/claim'
+      return path === '/claim'
         ? handleNewClaim(request, env, allowed)
         : handleConfirm(request, env, allowed, ctx);
     }
 
     // ---- the counter's routes ----
-    if (url.pathname === '/c' || url.pathname === '/count' || url.pathname === '/series') {
+    if (path === '/c' || path === '/count' || path === '/series') {
       // The counter cannot work without its storage, and saying so plainly beats
       // a 500 from deep inside a query.
       if (!env.DB) {
@@ -1381,7 +1384,7 @@ export default {
         return json({ error: 'storage unavailable' }, 503, allowed);
       }
 
-      if (url.pathname === '/c') {
+      if (path === '/c') {
         if (request.method !== 'POST') {
           return json({ error: 'method not allowed' }, 405, allowed);
         }
@@ -1390,7 +1393,7 @@ export default {
       if (request.method !== 'GET') {
         return json({ error: 'method not allowed' }, 405, allowed);
       }
-      return url.pathname === '/count'
+      return path === '/count'
         ? handleCount(request, url, env, allowed)
         : handleSeries(request, url, env, allowed);
     }
@@ -1408,7 +1411,7 @@ export default {
     // are read from Cloudflare's own geo headers, which exist only when the request
     // arrives through Cloudflare, so a direct hit to the workers.dev host answers
     // `region: null` rather than guessing.
-    if (url.pathname === '/where') {
+    if (path === '/where') {
       if (request.method !== 'GET') {
         return json({ error: 'method not allowed' }, 405, allowed);
       }
