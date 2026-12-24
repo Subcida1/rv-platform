@@ -56,6 +56,7 @@ jobs:
           git add _data/brand-hubs manuals assets/js/brandhub-data.js
           git commit -m "Refresh the federal recall list"
           git push --force origin "$BRANCH"
+          gh workflow run checks.yml --ref "$BRANCH"
           {
             echo "The weekly read of the federal recall list. No AI wrote or checked this text: it is the federal report's own."
             echo "The list on the live page hides itself if nothing is published within 14 days."
@@ -69,4 +70,3 @@ jobs:
           else
             gh pr create --head "$BRANCH" --base main --title "Refresh the federal recall list" --body-file "$RUNNER_TEMP/body.md"
           fi
-          gh workflow run checks.yml --ref "$BRANCH"
