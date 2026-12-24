@@ -88,8 +88,13 @@ jobs:
         with:
           node-version: '22'
 
-      # Cloudflare first: if it fails, GitHub is left alone and both keep the old version.
-      # The key may only edit the originrv-site Worker, and only this approved job can read it.
+      # Installed before the key is in the environment, so install scripts never see it.
+      - name: Install wrangler
+        run: npm install --no-save --prefix "$RUNNER_TEMP/wrangler" wrangler@4.177.0
+
+      # Cloudflare first. A red job can still leave one host on the new version: run it again.
+      # The key must be an ENVIRONMENT secret on github-pages (never a repository secret) and
+      # may edit only the originrv-site Worker.
       - name: Deploy to Cloudflare
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -98,7 +103,6 @@ jobs:
         run: |
           set -euo pipefail
           test -n "$CLOUDFLARE_API_TOKEN"
-          npm install --no-save --prefix "$RUNNER_TEMP/wrangler" wrangler@4.177.0
           WRANGLER="$RUNNER_TEMP/wrangler/node_modules/.bin/wrangler"
           "$WRANGLER" deploy -c _edge/site/wrangler.jsonc --message "$SHA"
           "$WRANGLER" deployments status -c _edge/site/wrangler.jsonc --json | grep -F "$SHA" > /dev/null
