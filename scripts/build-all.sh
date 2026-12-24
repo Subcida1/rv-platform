@@ -46,6 +46,9 @@ python3 scripts/build-manuals-pages.py
 step "build-brand-hub.py: the Forest River page"
 python3 scripts/build-brand-hub.py
 
+step "sync-counts.py --nav-only: counts the nav and footer are built from"
+python3 scripts/sync-counts.py --nav-only
+
 step "build-shell.mjs: nav, footer and breadcrumbs into every page"
 node scripts/build-shell.mjs
 

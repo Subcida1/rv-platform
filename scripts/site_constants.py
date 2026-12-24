@@ -138,6 +138,11 @@ def claim_values():
     out["parts-unlinked"] = str(int(out["parts-total"]) - int(out["parts-linked"]))
     for s in psys:
         out["parts-%s" % s["key"]] = str(len(s["parts"]))
+
+    # The guide cards picked for the homepage, counted from the cards themselves.
+    home = (ROOT / "index.html").read_text(encoding="utf-8")
+    shelf = home.split('id="shelf-guides"', 1)[1].split('class="sec', 1)[0]
+    out["home-picks-word"] = number_word(shelf.count('class="card guide-card"')).capitalize()
     return out
 
 

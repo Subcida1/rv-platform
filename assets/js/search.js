@@ -520,7 +520,7 @@
              guides first because a reader who typed a symptom usually wants a fix. Both are
              links to pages that exist, not suggestions dressed as actions. */
           box.innerHTML = '<div class="srch-none">Nothing matches <b>' + esc(q) + '</b>.' +
-            '<span>Search the 60 RV troubleshooting guides, or the repair directory.</span>' +
+            '<span>Search the ' + ((window.RV_COUNTS || {}).guides || '') + ' RV troubleshooting guides, or the repair directory.</span>' +
             '<a class="srch-more" href="guides/">Browse the RV guides</a>' +
             '<a class="srch-more" href="directory/">Find a repair shop or mobile tech</a></div>';
           box.hidden = false;

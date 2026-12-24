@@ -926,6 +926,16 @@ if bad:
 else:
     print("  %d descriptions, none stating a number of states other than %s" % (seen, REAL))
 
+print("\n=== the nav counts in site.js match the data ===")
+_v = C.claim_values()
+_line = "var COUNTS = {tools: %s, guides: %s, states: %s};" % (
+    _v["tools-live"], _v["guides-total"], _v["states-total"])
+if _line not in (ROOT / "assets" / "js" / "site.js").read_text(encoding="utf-8"):
+    print("  FAIL site.js should say: " + _line + "  (run scripts/sync-counts.py)")
+    fails.append("nav counts")
+else:
+    print("  " + _line)
+
 print("\n=== a page with a claim form must load the script that wires it ===")
 # 2026-10-01: the claim card was hand-copied into twelve state pages and its submit handler
 # lived in finder.js, which only those pages load. The card was then put on the hub, where the

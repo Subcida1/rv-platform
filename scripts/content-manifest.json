@@ -7,10 +7,10 @@
     "sources": []
   },
   "about.html": {
-    "hash": "85b0502170aa59cf",
+    "hash": "cad37695970dccf3",
     "status": "verified",
-    "verified_by": "Affiliate wording removal by Sonnet 5.6, checked by Opus 5.6 2026-12-22. No spec, waived as before",
-    "verified_at": "2026-12-22",
+    "verified_by": "Name Ty changed to Tyler and state count tagged, no claim changed, spec waived as before, Sonnet 5.6 2026-12-23",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -587,10 +587,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "d4e6a0e3f27652ce",
+    "hash": "88aa4ea81e25bf76",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 re-check of the jump-row removal (edit written by Haiku): diff is only the hub-jump nav, all 7 group ids remain, a group link still opens its section at 375px, no sideways scroll. Hub has no spec, same waiver as before",
-    "verified_at": "2026-12-21",
+    "verified_by": "Start-here card: dropped the typed 'Nine' before 'systems' (did not match the 10 sections it links to), no other change, Sonnet 5.6 2026-12-23",
+    "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
     "spec_waived": true,

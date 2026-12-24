@@ -11,6 +11,11 @@
 
  var CFG = window.RV_CONFIG || {};
 
+ /* Counts shown in the nav and footer. scripts/sync-counts.py writes this line
+    from the data; do not edit the numbers by hand. */
+ var COUNTS = {tools: 17, guides: 71, states: 50};
+ window.RV_COUNTS = COUNTS;
+
  /* ---------- analytics ----------
    Six events, and they exist because the page-view count cannot answer any of
    the questions we actually have. GA4 knows a page loaded; it does not know what
@@ -250,7 +255,7 @@
  dropLink(rt.toolFilter, 'Water Filter', 'Cartridge by thread and housing') +
  dropLink(rt.toolBrakeLaws, 'State Brake Laws', 'Where trailer brakes are required') +
  '</div>' +
- '<a class="drop-all" href="' + R(rt.tools) + '">All 17 tools<span class="sm">Every calculator and finder, with what each one answers</span></a></div></div>' +
+ '<a class="drop-all" href="' + R(rt.tools) + '">All ' + COUNTS.tools + ' tools<span class="sm">Every calculator and finder, with what each one answers</span></a></div></div>' +
  '<div class="nav-group"><a class="nav-link" href="' + R(rt.guides) + '">Resources</a>' +
  /* ONE MENU FOR THE REFERENCE PAGES (T, 2026-12-23). Guides, Checklists, Manuals and Parts
     were four top-level items and the bar read as clutter. There is no /resources page, so the
@@ -262,7 +267,7 @@
  dropLink(rt.parts, 'Parts', 'What each one does, by system') +
  '</div></div>' +
  '<div class="nav-group"><a class="nav-link" href="' + R(rt.directory) + '">Find Service</a>' +
- '<div class="drop"><a href="' + R(rt.directory) + '">Mobile techs and repair shops<span class="sm">All 50 states</span></a>' +
+ '<div class="drop"><a href="' + R(rt.directory) + '">Mobile techs and repair shops<span class="sm">All ' + COUNTS.states + ' states</span></a>' +
  '<a href="' + R(rt.directory) + '#claim">Add your business<span class="sm">Free listing, you control it</span></a></div></div>' +
  '</div>' +
  searchFieldHTML('nav-search', 'Search guides, tools, parts', 'Site search') +
@@ -283,7 +288,7 @@
     tools") is the panel's FIRST row, exactly as "All guides" and "Every RV part" lead
     their panels. */
  mmGroup('Tools', rt.tools,
-   [['All 17 tools', rt.tools]],
+   [['All ' + COUNTS.tools + ' tools', rt.tools]],
    [['Calculators', [['Fuel cost', rt.toolFuel], ['Watts to amps', rt.toolWatts],
      ['Shore power load', rt.toolShorePower],
      ['Solar sizing', rt.toolSolar], ['RV loan', rt.toolLoan],
@@ -426,7 +431,7 @@ function footLogoHTML() {
  '<a href="' + R(rt.toolSolar) + '">Solar sizing</a><a href="' + R(rt.toolBattery) + '">Battery runtime</a>' +
  '<a href="' + R(rt.calculator) + '">Weight &amp; towing</a><a href="' + R(rt.toolLoan) + '">RV loan</a>' +
  '<a href="' + R(rt.toolRecall) + '">Recall lookup</a><a href="' + R(rt.toolTireAge) + '">Tire date code</a>' +
- '<a href="' + R(rt.tools) + '">All 17 tools</a></div></div>' +
+ '<a href="' + R(rt.tools) + '">All ' + COUNTS.tools + ' tools</a></div></div>' +
  '<div class="foot-col">' + footHead('guides', 'Guides') + '<div class="foot-links" id="foot-l-guides">' +
  '<a href="' + R(rt.guides) + '">All guides</a><a href="' + R(rt.guides) + '#electrical-and-charging">Electrical and charging</a>' +
  '<a href="' + R(rt.guides) + '#heat-cool-and-appliances">Heating, cooling and appliances</a><a href="' + R(rt.guides) + '#water-and-plumbing">Water and plumbing</a>' +
@@ -581,7 +586,7 @@ function footLogoHTML() {
    m.async = false;
    document.head.appendChild(m);
  }
- s.src = 'assets/js/search.js?v=4808608c';
+ s.src = 'assets/js/search.js?v=fc1eab84';
  s.async = false;
  document.head.appendChild(s);
  }
