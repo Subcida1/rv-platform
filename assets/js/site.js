@@ -1221,6 +1221,27 @@ function footLogoHTML() {
  form.addEventListener('change', clearFieldErr, true);
 
  var busy = false;
+ /* ---------- after a claim is received ----------
+    The toast goes away after a few seconds, so this stays: a notice under the button,
+    and every field and tab greyed and locked so it reads as done. `busy` stays set. */
+ function showSent(btn) {
+   var card = claimCard(form), i, els;
+   busy = true;
+   els = card.querySelectorAll('input, select, textarea, button');
+   for (i = 0; i < els.length; i++) els[i].disabled = true;
+   card.classList.add('is-sent');
+   if (!btn) return;
+   btn.textContent = 'Submitted';
+   var box = document.createElement('div'), head = document.createElement('strong'), text = document.createElement('p');
+   box.className = 'claim-sent';
+   box.setAttribute('role', 'status');
+   head.textContent = (kindNow() === 'new' ? 'Your business has been submitted' : 'Your claim has been submitted');
+   text.textContent = val('cl-name') + '. We email ' + val('cl-email') +
+     ' to confirm it is you, then a person checks it before anything changes on the site.';
+   box.appendChild(head);
+   box.appendChild(text);
+   btn.parentNode.insertBefore(box, btn.nextSibling);
+ }
  form.addEventListener('submit', function (e) {
  e.preventDefault();
  if (busy) return;
@@ -1288,7 +1309,8 @@ function footLogoHTML() {
  // whether it mailed or held the claim for a manual reply. It says what is
  // true in both branches -- nothing changes on the listing unconfirmed.
  toast('Request received. A person reviews it before anything on your listing changes.');
- form.reset();
+ // No reset: what they sent stays on screen, locked, with the notice under the button.
+ showSent(btn);
  } else if (how === 'mailto') {
  track('listing_claim', { method: 'mailto', page: location.pathname });
  toast('Your email app is opening with the details filled in. Send it and the request reaches us.');

@@ -5402,6 +5402,11 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .claim-opt{font-weight:400;color:var(--text-3);font-size:var(--fs-xs)}
 .claim-license{display:flex;gap:9px;align-items:flex-start;font-size:var(--fs-sm);color:var(--text-2);line-height:1.45}
 .claim-license input{margin-top:3px;flex:none}
+/* A sent claim: fields greyed and locked, the notice stays under the button. */
+.is-sent .claim-tabs,.is-sent .fld,.is-sent .claim-photos,.is-sent .claim-linkbtn,.is-sent #cl-submit{opacity:.5}
+.is-sent input,.is-sent select,.is-sent textarea,.is-sent button,.is-sent .claim-tab span{cursor:default}
+.claim-sent{margin-top:12px;padding:14px 16px;border:2px solid var(--ok-green);border-radius:var(--radius);background:var(--surface);color:var(--text);overflow-wrap:anywhere}
+.claim-sent p{margin:4px 0 0;font-size:var(--fs-sm);color:var(--text-2)}
 .listing-photo{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:calc(var(--radius) - 4px);background:var(--border)}
 #claim-form input[type=file]{width:100%;font-size:var(--fs-sm);color:var(--text-2)}
 #claim-form input[type=file]::file-selector-button{margin-right:10px;padding:8px 12px;border:1px solid var(--border-2);border-radius:999px;background:var(--surface);color:var(--text);font:inherit;font-size:var(--fs-xs);font-weight:700;cursor:pointer}
