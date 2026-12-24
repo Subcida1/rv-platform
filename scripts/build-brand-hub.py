@@ -247,7 +247,7 @@ def recall(data, rid):
             '</div></details>').format(
                 id=rid, ic=hazard(r["danger"]), title=esc(plain(data["titles"].get(rid, r["subject"]))),
                 date=day(r["date"]), count="{:,} RVs".format(r["count"]) if r["count"] else "number of RVs not given",
-                warn="".join('<b class="bh-small">%s</b>' % esc(w) for w in r.get("warn", [])), which=esc(plain(which)),
+                warn="".join('<b class="bh-small bh-warn">%s</b>' % esc(w) for w in r.get("warn", [])), which=esc(plain(which)),
                 risk=esc(plain(r["risk"])), fix=esc(plain(r["fix"])), call=call)
 
 

@@ -1361,9 +1361,9 @@
     "sources": []
   },
   "manuals/forest-river.html": {
-    "hash": "b3a941673a869053",
+    "hash": "31f1230d4dfd829e",
     "status": "verified",
-    "verified_by": "Fresh no-context Sonnet 5.6 review, PASS after three rounds (2026-12-23); brief was growth plan section 7",
+    "verified_by": "Fresh no-context Sonnet 5.6 review of the recall refresh job and page wording, PASS after one fix round (2026-12-23)",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
