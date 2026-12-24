@@ -36,6 +36,10 @@
   // already open in a browser still use it.
   "routes": [{ "pattern": "originrv.com/api/*", "zone_name": "originrv.com" }],
   "workers_dev": true,
+  // No preview addresses: each would be another public copy of the claim form.
+  "preview_urls": false,
+  // Keep logs, so a failed claim leaves a trace.
+  "observability": { "enabled": true },
   "compatibility_date": "2026-09-21",
   // Once a day, 17:00 UTC (10am Pacific): the confirm reminders.
   "triggers": { "crons": ["0 17 * * *"] },

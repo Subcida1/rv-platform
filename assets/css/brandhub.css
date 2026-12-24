@@ -32,6 +32,7 @@
 .bh-recall summary{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;list-style:none}
 .bh-recall summary::-webkit-details-marker{display:none}
 .bh-recall summary .bh-small{margin:0;font-weight:400}
+.bh .bh-recall summary .bh-warn{font-weight:800;color:var(--text)}
 .bh-recall>div{padding:0 0 14px 52px;font-size:15px}
 .bh-recall>div p{margin:0 0 8px}
 .bh-hz{width:40px;height:40px;border-radius:50%;background:var(--tint-bg);color:var(--tint-ink);display:grid;place-items:center}

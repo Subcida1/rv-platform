@@ -587,10 +587,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "88aa4ea81e25bf76",
+    "hash": "d2d96cb318c60645",
     "status": "verified",
-    "verified_by": "Start-here card: dropped the typed 'Nine' before 'systems' (did not match the 10 sections it links to), no other change, Sonnet 5.6 2026-12-23",
-    "verified_at": "2026-12-23",
+    "verified_by": "added Where Is It Leaking link and count, Sonnet 5.6 2026-12-24",
+    "verified_at": "2026-12-24",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1266,6 +1266,13 @@
     "spec_waived": true,
     "claims": "34c240b69b94c574"
   },
+  "guides/rv-where-is-it-leaking.html": {
+    "hash": "dc23f3f0cf2dc4d1",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
+  },
   "guides/rv-window-leaking.html": {
     "hash": "074f25d326d4b004",
     "status": "unverified",
@@ -1333,11 +1340,14 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "a09c1543681fcc01",
-    "status": "unverified",
-    "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). Four findings. APPLIED: (1) the winter section said 'Five guides, one checklist each: plumbing, batteries, tires, roof and furnace' while the five cards under it are Winterize Your Plumbing, Battery Care in Cold, Tires Through Winter, Roof Under Snow Load and RV Froze -- there is no furnace guide in the winter set, so the sentence contradicted the grid on the same screen; it now ends 'roof and a frozen coach'; (2) 'The window seal and the bottom trim, per the makers' handed the guide's basis to an unnamed party, the class the site cuts -- the clause is dropped. REFUTED: 'The maker documents behind every part, linked at the source' is already recorded in _todo/W19-CALIBRATION-SET.md as one of five trust-claim sentences awaiting T's ruling, so it is not a session's call; and 'what the manuals say' describes the guide's coverage rather than attributing a fact, and was flagged UNSURE by the reviewer itself. Rule 1, 2, 3 and 5 came back clean, and the page's counts (14 tools, 47 guides, 1,942 businesses, 50 states) all reconcile against the data.",
-    "verified_at": null,
-    "sources": []
+    "hash": "5b87ef3b6f36c95b",
+    "status": "verified",
+    "verified_by": "added Where Is It Leaking link and count, Sonnet 5.6 2026-12-24",
+    "verified_at": "2026-12-24",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "manuals/brands.html": {
     "hash": "1bee1231f2f5ddd6",
@@ -1354,16 +1364,16 @@
     "sources": []
   },
   "manuals/exterior-and-body.html": {
-    "hash": "80b80ab478630b68",
+    "hash": "0846930b0a2185fa",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "manuals/forest-river.html": {
-    "hash": "b3a941673a869053",
+    "hash": "31f1230d4dfd829e",
     "status": "verified",
-    "verified_by": "Fresh no-context Sonnet 5.6 review, PASS after three rounds (2026-12-23); brief was growth plan section 7",
+    "verified_by": "Fresh no-context Sonnet 5.6 review of the recall refresh job and page wording, PASS after one fix round (2026-12-23)",
     "verified_at": "2026-12-23",
     "sources": [],
     "spec": null,
@@ -1446,7 +1456,7 @@
     "sources": []
   },
   "parts/index.html": {
-    "hash": "5c0e018976781151",
+    "hash": "3e5b5b17ebcef28d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,

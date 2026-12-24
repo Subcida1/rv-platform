@@ -1,0 +1,74 @@
+# Re-reads the federal recall list once a week, with no AI involved.
+#
+# assets/js/brandhub.js hides the list once it is 14 days old, so weekly leaves room for one
+# failed run. A bad or missing answer stops the job (build-brand-hub.py --refresh): nothing is
+# written and the checked date does not move. A good answer becomes a pull request. Nothing
+# goes live until it is merged and the Pages run is approved.
+#
+# Needs: Settings > Actions > General > "Allow GitHub Actions to create and approve pull
+# requests". Without it the branch is pushed but no pull request opens, and this run fails.
+#
+# A pull request opened with the default token does not start checks.yml by itself (GitHub
+# holds it for approval), so this starts checks.yml on the branch directly, which is allowed.
+# GitHub switches scheduled jobs off after 60 days with no activity in a public repo.
+
+name: recall-refresh
+
+on:
+  schedule:
+    - cron: '17 14 * * 2'   # Tuesdays
+  workflow_dispatch:
+
+permissions:
+  contents: write         # push the bot branch
+  pull-requests: write    # open the pull request
+  actions: write          # start checks.yml on it
+
+concurrency:
+  group: recall-refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: bot/recall-refresh
+      OWNER: ${{ github.repository_owner }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read the federal list and rebuild the page
+        run: |
+          set -euo pipefail
+          python3 scripts/build-brand-hub.py --refresh | tee "$RUNNER_TEMP/refresh.log"
+          node scripts/build-shell.mjs
+          python3 scripts/stamp_assets.py
+      - name: Open or update the pull request
+        run: |
+          set -euo pipefail
+          if git diff --quiet; then echo "nothing changed"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add _data/brand-hubs manuals assets/js/brandhub-data.js
+          git commit -m "Refresh the federal recall list"
+          git push --force origin "$BRANCH"
+          gh workflow run checks.yml --ref "$BRANCH"
+          {
+            echo "The weekly read of the federal recall list. No AI wrote or checked this text: it is the federal report's own."
+            echo "The list on the live page hides itself if nothing is published within 14 days."
+            echo
+            echo "Before saying yes, look at 'left out as not an RV' and 'on no model card' below (buses and cargo trailers are expected in the first, nothing in the second)."
+            echo '```'
+            cat "$RUNNER_TEMP/refresh.log"
+            echo '```'
+          } > "$RUNNER_TEMP/body.md"
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number -q '.[].number')" ]; then
+            gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/body.md" --add-assignee "$OWNER"
+            # an updated pull request sends no new assignment email; a mention does
+            gh pr comment "$BRANCH" --body "@$OWNER a new recall refresh is waiting for your yes."
+          else
+            gh pr create --head "$BRANCH" --base main --title "Refresh the federal recall list" --body-file "$RUNNER_TEMP/body.md" --assignee "$OWNER"
+          fi

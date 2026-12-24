@@ -107,6 +107,7 @@ REGIONS = (
     r"<head\b[^>]*>.*?</head>",
     r"<!--\s*nav:start\s*-->.*?<!--\s*nav:end\s*-->",
     r"<!--\s*footer:start\s*-->.*?<!--\s*footer:end\s*-->",
+    r"<!--feed-->.*?<!--/feed-->",
     r"<!--.*?-->",
 )
 
