@@ -13,3 +13,9 @@ own redirect rules do not run locally, so `.html` and old town addresses differ)
 
 For byte-for-byte CSS and JS, run the comment-stripping step from `.github/workflows/pages.yml`
 on the staged folder first.
+
+Cloudflare keeps scripts, styles and images for up to 4 hours after a publish, so a picture of the
+live site can show old files. Take pictures at least 4 hours after the last publish.
+
+Differences from GitHub that are expected and accepted: map outlines (`assets/geo/*.json`) and
+`site.webmanifest` lose the `charset=utf-8` label (both are UTF-8 by definition).
