@@ -1,0 +1,150 @@
+{
+ "note": "Transcribed from SHURflo's RV Pump Conversion Chart. Do not add a row the chart does not print. assets/js/pumpfinder.js carries the same rows; scripts/test-pump-finder.js holds them together.",
+ "source": {
+  "title": "SHURflo, RV Pump Conversion Chart, revised June 19, 2015",
+  "url": "https://www.pentair.com/content/dam/extranet/spray-specialty/product-related/hypro_shurflo/shurflo/RV-Pump-Conversion-Chart.pdf"
+ },
+ "read": "2026-12-23",
+ "rows": [
+  {
+   "old": "200",
+   "replacement": "2088",
+   "volts": "",
+   "kind": "series",
+   "owner_part": ""
+  },
+  {
+   "old": "1901-0003",
+   "replacement": "105-003",
+   "volts": "12",
+   "kind": "factory",
+   "owner_part": "105-013"
+  },
+  {
+   "old": "1901-0013",
+   "replacement": "105-013",
+   "volts": "12",
+   "kind": "owner",
+   "owner_part": ""
+  },
+  {
+   "old": "205-213",
+   "replacement": "4008-101-E65",
+   "volts": "12",
+   "kind": "owner",
+   "owner_part": ""
+  },
+  {
+   "old": "2088-403-144",
+   "replacement": "4008-101-A65",
+   "volts": "12",
+   "kind": "factory",
+   "owner_part": "4008-101-E65"
+  },
+  {
+   "old": "2088-403-444",
+   "replacement": "4008-101-E65",
+   "volts": "12",
+   "kind": "owner",
+   "owner_part": ""
+  },
+  {
+   "old": "2088-422-144",
+   "replacement": "4008-101-A65",
+   "volts": "12",
+   "kind": "factory",
+   "owner_part": "4008-101-E65"
+  },
+  {
+   "old": "2088-422-444",
+   "replacement": "4008-101-E65",
+   "volts": "12",
+   "kind": "owner",
+   "owner_part": ""
+  },
+  {
+   "old": "2088-473-143",
+   "replacement": "4008-131-A65",
+   "volts": "24",
+   "kind": "factory",
+   "owner_part": "4008-131-E65"
+  },
+  {
+   "old": "2088-473-443",
+   "replacement": "4008-131-E65",
+   "volts": "24",
+   "kind": "owner",
+   "owner_part": ""
+  },
+  {
+   "old": "2088-422-154",
+   "replacement": "4008-101-G65",
+   "volts": "12",
+   "kind": "factory",
+   "owner_part": ""
+  },
+  {
+   "old": "2088-422-174",
+   "replacement": "4008-101-F65",
+   "volts": "12",
+   "kind": "factory",
+   "owner_part": ""
+  },
+  {
+   "old": "2093-204-113",
+   "replacement": "4028-100-A54",
+   "volts": "12",
+   "kind": "factory",
+   "owner_part": "4028-100-E54"
+  },
+  {
+   "old": "2093-204-413",
+   "replacement": "4028-100-E54",
+   "volts": "12",
+   "kind": "owner",
+   "owner_part": ""
+  },
+  {
+   "old": "2088-492-144",
+   "replacement": "4008-171-A65",
+   "volts": "115",
+   "kind": "factory",
+   "owner_part": "4008-171-E65"
+  },
+  {
+   "old": "2088-492-444",
+   "replacement": "4008-171-E65",
+   "volts": "115",
+   "kind": "owner",
+   "owner_part": ""
+  },
+  {
+   "old": "4900-0201",
+   "replacement": "4048-153-A75",
+   "volts": "12",
+   "kind": "factory",
+   "owner_part": "4048-153-E75"
+  },
+  {
+   "old": "4900-0211",
+   "replacement": "4048-153-E75",
+   "volts": "12",
+   "kind": "owner",
+   "owner_part": ""
+  },
+  {
+   "old": "5900-0201",
+   "replacement": "4048-153-A75",
+   "volts": "12",
+   "kind": "factory",
+   "owner_part": "4048-153-E75"
+  },
+  {
+   "old": "5900-0211",
+   "replacement": "4048-153-E75",
+   "volts": "12",
+   "kind": "owner",
+   "owner_part": ""
+  }
+ ]
+}

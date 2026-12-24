@@ -13,7 +13,7 @@
 
  /* Counts shown in the nav and footer. scripts/sync-counts.py writes this line
     from the data; do not edit the numbers by hand. */
- var COUNTS = {tools: 17, guides: 71, states: 50};
+ var COUNTS = {tools: 18, guides: 71, states: 50};
  window.RV_COUNTS = COUNTS;
 
  /* ---------- analytics ----------
@@ -253,6 +253,7 @@
  dropLink(rt.toolConverter, 'Converter and Power Center', 'Cross-reference an old model') +
  dropLink(rt.toolBoard, 'Appliance Control Board', 'Fridge, generator, ignitor') +
  dropLink(rt.toolFilter, 'Water Filter', 'Cartridge by thread and housing') +
+dropLink(rt.toolPump, 'Water Pump', 'Replace an old SHURflo') +
  dropLink(rt.toolBrakeLaws, 'State Brake Laws', 'Where trailer brakes are required') +
  '</div>' +
  '<a class="drop-all" href="' + R(rt.tools) + '">All ' + COUNTS.tools + ' tools<span class="sm">Every calculator and finder, with what each one answers</span></a></div></div>' +
@@ -297,7 +298,7 @@
      ['Tire pressure by load', rt.toolTirePressure]]],
     ['Parts and lookups', [['Toilet water valve', rt.toolToilet], ['Recall lookup', rt.toolRecall],
      ['Anode rod', rt.toolAnode], ['Converter and power center', rt.toolConverter],
-     ['Appliance control board', rt.toolBoard], ['Water filter', rt.toolFilter],
+     ['Appliance control board', rt.toolBoard], ['Water filter', rt.toolFilter], ['Water pump', rt.toolPump],
      ['State brake laws', rt.toolBrakeLaws]]]]) +
  mmGroup('Resources', rt.guides, [['Guides', rt.guides], ['Checklists', 'checklists/'],
    ['Manuals', rt.manuals], ['Parts', rt.parts]]) +

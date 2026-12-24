@@ -26,6 +26,7 @@
     ['rv-anode-rod', 'part', 'Anode rod', 'Does my water heater take one?', 'tool-rv-anode-rod'],
     ['rv-toilet-valve', 'part', 'Toilet valve', 'Find the replacement valve', 'tool-rv-toilet-valve'],
     ['rv-water-filter', 'part', 'Water filter', 'Which filter fits?', 'tool-rv-water-filter'],
+    ['rv-water-pump-finder', 'part', 'Water pump', 'Replace a SHURflo pump', 'tool-rv-water-pump-finder'],
     ['rv-converter-finder', 'part', 'Converter', 'Replace an old model', 'tool-rv-converter-finder'],
     ['rv-appliance-board-finder', 'part', 'Control board', 'Fridge or generator board', 'tool-rv-appliance-board-finder'],
     ['food-storage', 'part', 'Food storage', 'Where food goes in the galley', 'tool-food-storage']
@@ -41,7 +42,7 @@
   function el(html) { var d = document.createElement('div'); d.innerHTML = html; return d.firstElementChild; }
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
-  var SPRITE = '/assets/img/icons/sprite.svg?v=b8984c7a';
+  var SPRITE = '/assets/img/icons/sprite.svg?v=340d4a6f';
   function icon(n) { return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="' + SPRITE + '#ic-' + n + '"/></svg>'; }
 
   if (tool) switcher();

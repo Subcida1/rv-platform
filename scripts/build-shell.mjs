@@ -208,6 +208,7 @@ function breadcrumbFor(rel, html) {
     'tools/rv-converter-finder.html': 'Converter finder',
     'tools/rv-appliance-board-finder.html': 'Appliance control board',
     'tools/rv-water-filter.html': 'Water filter',
+    'tools/rv-water-pump-finder.html': 'Water pump finder',
     'tools/tire-date-code.html': 'Tire date code',
     'tools/tire-pressure-by-load.html': 'Tire pressure by load',
     'tools/snow-load.html': 'Roof snow load',
