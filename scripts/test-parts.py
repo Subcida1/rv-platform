@@ -106,7 +106,7 @@ def main():
     check(all('class="none"' not in r for r in has_guide_like),
           "no linked row carries the dead-end line")
 
-    # THE SECOND SLOT (Ty, 2026-10-15). A card can carry guide2 and guide3 as doc-links;
+    # THE SECOND SLOT (T, 2026-10-15). A card can carry guide2 and guide3 as doc-links;
     # each one must actually be on the card, same rule as the primary.
     extra_slots = [(p, k) for s in systems for p in s["parts"]
                    for k in ("guide2", "guide3") if p.get(k)]
@@ -116,7 +116,7 @@ def main():
           "every second guide on a card links to it (%d slots)" % len(extra_slots)
           + (": missing %s" % missing_extra[:5] if missing_extra else ""))
 
-    # THE CURATED FIVE (Ty, 2026-10-16: "curate, don't auto-derive"). The second slot is
+    # THE CURATED FIVE (T, 2026-10-16: "curate, don't auto-derive"). The second slot is
     # hand-picked per card, so a card losing its guide2 is a silent content regression, not a
     # data change -- the same class as the brands ItemList and the manuals dates. The test
     # above only checks that a slot WHICH EXISTS renders; this one names the five pairings.

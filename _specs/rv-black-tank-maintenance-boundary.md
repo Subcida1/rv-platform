@@ -1,6 +1,6 @@
 # Spec — the black-tank maintenance guide, and the boundary between the three pages
 
-**Status:** Ty ruled 2026-10-15: *"build BOTH black-tank guides, as separate pages: a
+**Status:** T ruled 2026-10-15: *"build BOTH black-tank guides, as separate pages: a
 black-tank-clogged rescue guide and a black-tank maintenance guide."* The rescue page is
 specced separately (`_specs/rv-black-tank-clogged.md`). This spec fixes what the maintenance
 half is, because the site already carries two guides that both claim part of it:
@@ -31,7 +31,7 @@ neither page is rewritten for this build.
    third maintenance page would put four black-tank pages on the site. If the ruling meant a
    *new* maintenance page rather than *this* one, the change is a consolidation pass
    (fold `rv-black-tank-routine`'s unique material into it and retire the routine slug) —
-   **flag to Ty before doing that; it changes two live pages.**
+   **flag to T before doing that; it changes two live pages.**
 2. **The rescue page links both** in its Related block and its body, and neither existing
    guide changes except for one reciprocal link: each gets the rescue page in its Related
    block so a reader whose tank is blocked today can find it from the maintenance side.

@@ -1,6 +1,6 @@
 # The new-owner guide: what it is becoming, and how it gets built
 
-**Ty, 2026-10-07.** *"the New to this coach page should be 100x'ed. Lets do a deep deep research on
+**T, 2026-10-07.** *"the New to this coach page should be 100x'ed. Lets do a deep deep research on
 all things new coach / trailer / pop up owners should know ... literally every little thing we can
 find lets include it so we have the ULTIMATE best of ALL TIME RV guide for beginners, first time
 owners, and anybody inbetween. Utilize some type of organizational feature so easily skim and
@@ -27,7 +27,7 @@ to the wonderful world of RVing" has already lost.
 
 ## What is missing
 
-Checked against Ty's list by searching the current page for each topic:
+Checked against T's list by searching the current page for each topic:
 
 | topic | state |
 |---|---|
@@ -60,7 +60,7 @@ A 100x page is 300KB-2MB of prose. That cannot live in a Python function. The co
 `_data/new-owner.json` and the builder renders it, which is how the rest of the site already
 separates data from generation. `start_here_page()` becomes a renderer.
 
-**3. Organisation, because Ty asked for skim and browse.**
+**3. Organisation, because T asked for skim and browse.**
 The site already styles `<details>` well (`.faq` gives a +/− disclosure, `.man-models` another).
 No jump-nav exists, so one gets added: a sticky section list at the top that anchors into the
 page, plus collapsible groups inside it. The twelve-item opener stays OPEN and visible; the deep
@@ -73,11 +73,11 @@ Every load-bearing claim carries a source, the same standard every other guide h
 sentence I write must be checked rather than reasoned -- twice in one night this project put
 invented mechanisms on a page, and both were caught by a reviewer told to disbelieve me.
 
-## Open questions for Ty
+## Open questions for T
 
 - **Naming.** It is currently "New RV owner: The things to get right first" at `manuals/start-here`.
-  Ty calls it "the New to this coach page". Is that the title you want, and does the URL move?
-- **Pop-up and trailer specifics.** Ty named pop-ups and trailers explicitly. Much of the guide is
+  T calls it "the New to this coach page". Is that the title you want, and does the URL move?
+- **Pop-up and trailer specifics.** T named pop-ups and trailers explicitly. Much of the guide is
   motorhome-shaped (levelers, slides, engine). Do pop-up and travel-trailer owners get their own
   sections, or callouts inside the shared ones? My recommendation is callouts, so there is one
   guide rather than three that drift.

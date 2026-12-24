@@ -1,7 +1,7 @@
 # Build brief: the RV water filter chooser (Tier 1 item 1 of _todo/CONTENT-PLAN.md)
 
 Written 2026-07-11 by the session that built the anode rod finder, for whichever session picks this
-up. Everything below is on disk already; nothing here needs a decision from Ty.
+up. Everything below is on disk already; nothing here needs a decision from T.
 
 ## Where to work
 
@@ -78,4 +78,4 @@ worktree sessions do.
 - Verify in a browser at 360 and 1280 before saying done, and measure rather than eyeball.
   `scripts/audit-balance.mjs` and the other instruments in the repo need a server and a Chrome;
   see the header of any of them for the exact commands.
-- `scripts/gh-failures.sh --hours 24` before reporting status: a red main emails Ty.
+- `scripts/gh-failures.sh --hours 24` before reporting status: a red main emails T.

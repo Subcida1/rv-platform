@@ -1,6 +1,6 @@
 # SPEC — `guides/rv-towing-capacity.html`
 
-**Written:** 2026-09-23 · **Status:** awaiting Ty's approval · **Pilot page** of the content-engine programme
+**Written:** 2026-09-23 · **Status:** awaiting T's approval · **Pilot page** of the content-engine programme
 **Doctrine:** `reference/projects/originrv-content-engine.md` · **Full research:** `/home/user/Documents/OriginRV/Research/originrv-content-engine-2026-09-23.md`
 
 This is the per-page spec the project has needed since 2026-09-21 and never had. It says what the
@@ -153,7 +153,7 @@ source exists · `UNSOURCED` = asserted flat · `WRONG` = contradicted by a veri
 - **D8 — the worked example's constants are invisible** (C22).
 - **D9 — title and meta promise a calculator** the page is not.
 
-## 8. RULED — Ty, 2026-09-23
+## 8. RULED — T, 2026-09-23
 
 | # | Question | Ruling |
 |---|---|---|
@@ -164,7 +164,7 @@ source exists · `UNSOURCED` = asserted flat · `WRONG` = contradicted by a veri
 | 5 | The 13 H1 page titles | **Leave them alone.** Lowercase the 61 H2/H3 section headings only; title case on a page title is a different convention, and the rule will say so. |
 
 **Standing rule that came out of question 4, and it is mine to hold:** a claim in our own content
-that needs a source gets **verified or cut**. It is never Ty's job to remember where wording our own
+that needs a source gets **verified or cut**. It is never T's job to remember where wording our own
 pipeline produced came from — asking him is handing him my debt, and it quietly makes him responsible
 for a citation he never chose. The only part legitimately his is the editorial call (keep with a real
 citation, or drop it).
@@ -197,7 +197,7 @@ The number was written into the message before the measurement ran.)*
 ## 10. Claim ledger, assigned 2026-09-23
 
 The `Status now` column above is the **ledger**, and it records whether anyone has OPENED the
-source — not whether the text was repaired. Its floor, ruled by Ty: a page is not done while any
+source — not whether the text was repaired. Its floor, ruled by T: a page is not done while any
 claim sits at `OPEN` or `SOURCED`.
 
 | state | count | meaning |
@@ -212,12 +212,12 @@ claim sits at `OPEN` or `SOURCED`.
 reviewer judged the *prose*, the ledger measures whether we *read the documents*.
 
 **And one of them is structurally unreadable.** `C1`/`C2` cite SAE J2807, which is paywalled at
-~$65–130. We cannot read it at any price Ty has agreed to. So the honest state for anything resting
+~$65–130. We cannot read it at any price T has agreed to. So the honest state for anything resting
 on J2807 is `SOURCED` **permanently**, and the page has to be written knowing that — which is why the
 rewritten §1 also names MotorTrend's account of the test and the standard's own purpose clause, both
 of which ARE readable.
 
-**A scoping question this raises, for Ty:** is the standard "read every source", or "read the ones a
+**A scoping question this raises, for T:** is the standard "read every source", or "read the ones a
 reader could act on"? Twenty-eight claims times thirty pages is not a reading load anyone finishes.
 My recommendation: **read every claim carrying a number or a safety step** (the ones a reader acts
 on), and let definitions and illustrations stand without it.

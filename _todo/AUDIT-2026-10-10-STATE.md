@@ -1,6 +1,6 @@
 # OriginRV front-page/design audit — state at 2026-10-10 ~18:45 PDT
 
-Written by Cloud (agent-6f7c4b7f, conv-13e19ef9) during a long audit session with Ty. Read this
+Written by Cloud (agent-6f7c4b7f, conv-13e19ef9) during a long audit session with T. Read this
 first if you are the continuation session. Repo: `/home/user/Documents/OriginRV/rv-platform`.
 Gate: **ALL CHECKS PASSED** (`python3 scripts/verify.py`) after the last rebuild. **Nothing is
 committed yet** — the working tree holds everything, no commits, nothing pushed.
@@ -22,7 +22,7 @@ Order that works: edit → rebuild generators (`build-manuals-pages.py`, `build-
 | Tools ordered by measured demand | cards + hero chips; fuel 20,221 → watts-to-amps 16,865 → solar 5,120 → rv-loan 5,077 → weight 5,034 → battery 1,721 → tire 996 → snow (none) |
 | Homepage symptom list compacted | 40 cards/10 rows/2096px → 40 pills/8 rows/440px; homepage 6193 → 4537px |
 | Lippert badge misalignment fixed | `.man-types{margin-left:auto;justify-content:flex-end}`; every row ends within 1px |
-| **Brochure slot (Ty approved)** | `brochure_url` on 210 model rows, 12 distinct URLs; accessories slot down from 412 → 170 rows; 47 duplicate/service links dropped (Airstream repeated its own manual URL, Monaco's was a service page). Renders as `brochure`. |
+| **Brochure slot (T approved)** | `brochure_url` on 210 model rows, 12 distinct URLs; accessories slot down from 412 → 170 rows; 47 duplicate/service links dropped (Airstream repeated its own manual URL, Monaco's was a service page). Renders as `brochure`. |
 | Keystone SolarFlex + Dutchmen brochures out of the accessories slot | reasons recorded in the manifest's top-level `note` |
 | Trojan citation repaired | dead `.pdf` (200 serving a page) → `https://www.trojanbattery.com/resources/guides-manuals-and-warranties` (maker-owned, 200); page re-verified with `verify-content.py --verify --by "Cloud: citation repair, prose untouched"` |
 
@@ -37,7 +37,7 @@ Order that works: edit → rebuild generators (`build-manuals-pages.py`, `build-
   `scrollWidth` on a clamped `-webkit-box` reports no overflow while text is visibly ellipsised.
   Negative-tested 2026-10-10 against a synthetic page: 3/3 cut labels found, the fitting one and the
   unclamped paragraph correctly skipped. Full-site run: 248 page/width pairs, clean.
-- **`check-link-intent.py`** — Ty's ask. Each outbound link is a claim (slot label + brand/model
+- **`check-link-intent.py`** — T's ask. Each outbound link is a claim (slot label + brand/model
   context) judged against the destination's own text. `--guides` checks the 45 guides' citations.
   After tonight's calibration: models **1082 match / 0 suspect / 359 opaque / 8 not-judged**
   (1449 claims); guides **345 match / 1 suspect / 51 opaque** (409 claims). Verdicts learned the
@@ -66,12 +66,12 @@ Order that works: edit → rebuild generators (`build-manuals-pages.py`, `build-
    rv-furnace-carbon-monoxide, rv-furnace-not-working, rv-generator-sizing, rv-macerator-toilet,
    rv-maintenance-schedule, winterize-plumbing…) are rehosts of other makers' documents (Dometic,
    Suburban, Thetford, Truma) under a third party's domain. Our doctrine prefers the publisher's own
-   copy. A doctrine question for Ty, not a defect to fix silently.
+   copy. A doctrine question for T, not a defect to fix silently.
 3. **Link verification, last step.** 347 links: **0 FAIL**, 207 pass, 140 warn. A real-browser pass
    (`node scripts/fetch-rendered.mjs --urls /tmp/warn-urls.json --out /tmp/rendered.jsonl --port 9340`)
    finished at 136 URLs. Next: `python3 scripts/audit-manuals.py --live --rendered /tmp/rendered.jsonl --stamp`
    writes verdicts back, which clears the published "this link may not work" notes wherever the
-   browser proved the link works. Then hand Ty the residual list.
+   browser proved the link works. Then hand T the residual list.
 4. **Re-run the live baseline sweep.** `/tmp/layout-sweep-live.json` (live site, same instrument) was
    **contaminated**: I drove the same Chrome tab with a probe while it ran, so some of its pages are
    recorded against the wrong document (its own guard flags those). Re-run before using it for
@@ -79,7 +79,7 @@ Order that works: edit → rebuild generators (`build-manuals-pages.py`, `build-
 5. **Pre-existing, not mine, confirmed by control experiment:** 13px horizontal overflow at 900px
    viewport on every page (nav row wider than the viewport, clipped by `body{overflow-x:hidden}`) —
    **identical on the live site**. The wide guide diagrams also scroll inside their `figure`
-   (`overflow-x:auto`, 720px inside a 330px box at 393px) — also identical on live. Both are Ty's
+   (`overflow-x:auto`, 720px inside a 330px box at 393px) — also identical on live. Both are T's
    calls, not regressions.
 6. **`/tools/` uses its own order** and its chip row carries a comment saying that order is
    deliberate. I recommended aligning it to the same measured order; no ruling yet.
@@ -94,7 +94,7 @@ Order that works: edit → rebuild generators (`build-manuals-pages.py`, `build-
 - **Wait for completion, not for the file to exist.** `audit-layout` writes its JSON after every
   page, so `until [ -s out.json ]` reports a partial sweep as a result. Wait on the final log line.
 - Foreground `sleep` is blocked; wait on files. `xdg-open` on this machine fails with
-  "Unit app-com.google.Chrome@…service not found" — give Ty the URL instead.
+  "Unit app-com.google.Chrome@…service not found" — give T the URL instead.
 
 ## PRE-PUSH PROCEDURE — corrected after main went red twice tonight
 
@@ -123,7 +123,7 @@ What the two failures were, so they are recognised if they return:
 
 Everything below went up in commits 85fff2c6, da4ac1d9, a57e9dca and the one this file rides with.
 
-**The one rule that governs control states on this site, as Ty stated it three times tonight: the
+**The one rule that governs control states on this site, as T stated it three times tonight: the
 control RESTS in the stronger of its two states and RELEASES on hover.** Applied to the fits pills on
 /parts/ (solid --tint-ink at rest, pale tint on hover, inverted when selected), to the `doc-link`
 manuals buttons (white face and full ink at rest, tinted face on hover), and to the `.hub-jump` chips
@@ -135,20 +135,20 @@ pointer has to be touched to be read.
 the counts beside each section heading stay), chips centred when a row does not fill, `--tint-edge` at
 rest before the white-face change.
 
-**Guides index**: the trip-planner pinned card is gone at Ty's instruction; the cards inside each group
+**Guides index**: the trip-planner pinned card is gone at T's instruction; the cards inside each group
 are ordered by demand. EVIDENCE, and its limits: Bing returned NOTHING for all 44 multi-word guide
 phrases and only 13 of 81 head terms, so 31 guides are ranked from the RVBusiness 7,300-record field
 service-call ranking and the community thread counts in research/originrv-demand-research-2026-09-22.md
 rather than from volume. /tmp/guide-ranks.json holds the per-guide tier with the basis written in its
-header. Only real disagreement with Ty's instinct: battery topics measure high (battery not charging
+header. Only real disagreement with T's instinct: battery topics measure high (battery not charging
 3,291/mo, battery disconnect 1,299/mo) and lead the electrical group, though part of that is probably
 car traffic.
 
-**Directory tiles stay** (Ty's call, 2026-10-10): Southeast (13 states, 5 rows) and Northeast (11, 4)
+**Directory tiles stay** (T's call, 2026-10-10): Southeast (13 states, 5 rows) and Northeast (11, 4)
 exceed his three-row limit for tiles, but the 50 state photographs exist ONLY on that hub -- no state
 page uses them -- so converting to buttons would take them out of view entirely.
 
-**Headings now own the space above them, and it is gated.** Ty: "This should be a site wide thing, we
+**Headings now own the space above them, and it is gated.** T: "This should be a site wide thing, we
 should probably make a rule and a tool to verify this." Rule: a heading needs at least 24px above it
 and at least as much above as below. Tool: `scripts/check-heading-space.mjs`, wired into `ci.sh`. It
 found 669 headings across 53 pages sitting flush against the paragraph above them, all from
@@ -164,6 +164,6 @@ a site with 1,109 because it spawned `python -m http.server`, which 404s this si
 URLs. Serve with scripts/serve-static.py. Both are in the file's header.
 
 **Still open**: the Airstream citation on guides/rv-delamination.html is the only quote on the site
-that cannot be checked -- support.airstream.com answers 403 to every fetch. Ty's ruling: it stays,
+that cannot be checked -- support.airstream.com answers 403 to every fetch. T's ruling: it stays,
 because it is a list of where seams are rather than a procedure, and general advice without a source
 is acceptable as long as nothing in it can damage anything.

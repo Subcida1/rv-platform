@@ -1,6 +1,6 @@
 # SPEC — `guides/rv-refrigerator-not-cooling.html`
 
-**Written:** 2026-09-23 · **Status:** awaiting Ty's approval · **Second pilot page**
+**Written:** 2026-09-23 · **Status:** awaiting T's approval · **Second pilot page**
 **Template:** mirrors `_specs/rv-towing-capacity.md`; that is now the shape for every page.
 **Doctrine:** `reference/projects/originrv-content-engine.md`
 
@@ -135,7 +135,7 @@ H2  The other suspects, in order
 | C21 | ~~"roughly a quarter of the energy"~~ replaced with like-for-like rated loads: 5.6 amps on 12 volts, about 67 watts while the compressor runs, against a 135 W element in a mid-size absorption unit that runs most of the time on shore power | Dometic CRX50/CRX65/CRX80 manual; Dometic RM 85xx operating manual; arithmetic stated on the page | READ |
 | C22 | ~~"struggle in direct sun above about 95 degrees"~~ replaced with the published rating band: cooling performance held from 10 to 32 °C ambient (50 to 90 °F), an extra fan recommended above that, and sunlit installs listed by the maker among the conditions where perishables cannot be held | Dometic RM 85xx operating manual | READ |
 | C23 | ~~"can read 10 to 20 degrees warmer than its setting"~~ replaced with the maker's own statement that the temperature levels do not relate to absolute temperature values | Dometic RM 85xx operating manual | READ |
-| C24 | ~~"Ninety percent of 'my RV fridge is not cooling' begins as..."~~ cut to "Most ... cases begin as a leveling, ventilation, seal, or burner problem", and the closing sentence rebuilt | figure cut, per Ty's ruling | CONFIRMED |
+| C24 | ~~"Ninety percent of 'my RV fridge is not cooling' begins as..."~~ cut to "Most ... cases begin as a leveling, ventilation, seal, or burner problem", and the closing sentence rebuilt | figure cut, per T's ruling | CONFIRMED |
 | C25 | "Last reviewed: Sep 23, 2026, against the sources listed below" | the seven documents listed are the ones opened for this page on 2026-09-23 | CONFIRMED |
 | C26 | the Sources block carries no intro sentence at all; the "so you can check the figures" tic was removed sitewide on 2026-09-23 | claim removed | CONFIRMED |
 
@@ -166,8 +166,8 @@ H2  The other suspects, in order
 | # | Question | Answer |
 |---|---|---|
 | 1 | The H1 and the `<title>` frame the page differently ("The complete troubleshooting guide" against "Absorption vs Compressor Fridge") | **Leave the H1 alone.** It is a working page title, the rule says not to churn one for style, and case has no ranking effect. The two agree on substance: both describe a troubleshooting guide for a fridge that is not cooling. Measured: title 54 characters, H1 63 (no limit on an H1). |
-| 2 | C24, "Ninety percent of cases..." | **RULED by Ty: cut the figure.** Applied to the page. |
-| 3 | C2, "Roughly 80 percent of factory-installed fridges are absorption units" | **RULED by Ty: cut the figure.** Applied, and taken further: the lede and the type section no longer state any prevalence figure at all, because "most" is the same unsourced claim with a smaller number in it. |
+| 2 | C24, "Ninety percent of cases..." | **RULED by T: cut the figure.** Applied to the page. |
+| 3 | C2, "Roughly 80 percent of factory-installed fridges are absorption units" | **RULED by T: cut the figure.** Applied, and taken further: the lede and the type section no longer state any prevalence figure at all, because "most" is the same unsourced claim with a smaller number in it. |
 | 4 | C21, "roughly a quarter of the energy" | **Decided (mine).** The claim is now built on two rated loads from the makers rather than a ratio: a 135 W element in a mid-size absorption unit, and a 2.8 cubic foot compressor unit at 5.6 amps on 12 volts, about 67 watts while it runs, plus the fact that it rests. Nothing in the sentence needs a comparison the page cannot show. |
 | 5 | Elevate the fire content? | **Decided (mine): yes.** A stop callout now sits directly under the answer block, naming both signs and the action, and the symptoms paragraph was deleted from the leveling section so the signs appear twice on the page (action at the top, mechanism in the cooling-unit section) rather than three times. This does not change what the page claims, which is why it was mine to make. |
 
@@ -193,7 +193,7 @@ The page gained the site's second table (mode, draw, per day, when to use it, ve
 makes the duty-cycle relationship visible instead of buried in four bullets that contradicted each
 other.
 
-**D6 was stale.** The five headings that "break the colon convention" were written before Ty settled
+**D6 was stale.** The five headings that "break the colon convention" were written before T settled
 the rule the other way: a capital after a colon in a heading. `house-style.py` reports **0 findings**
 on this page.
 
@@ -203,9 +203,9 @@ which is still the wrong shape.
 
 ## Re-verify, 2026-12-18 (PR 31, fuel stop line)
 
-Independent pass by Claude Duet (Opus 5.5) in a fresh context, on Ty's standing approval of
+Independent pass by Claude Duet (Opus 5.5) in a fresh context, on T's standing approval of
 2026-12-18 that Claude Duet re-verifies verified pages. Whole page checked against the opened
-sources, not only the diff. Ty named Claude Duet as the verifier in place of a stronger model.
+sources, not only the diff. T named Claude Duet as the verifier in place of a stronger model.
 
 | # | Claim | Source opened | Status |
 |---|---|---|---|

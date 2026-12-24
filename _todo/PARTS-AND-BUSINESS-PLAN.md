@@ -18,7 +18,7 @@ now") is now superseded. Rather than re-litigate that later, it is recorded here
 
 ### 1. What already exists (do not rebuild it)
 
-`_data/parts.json` holds **157 parts across 9 systems**, built 2026-09-29 from Ty's own list plus the
+`_data/parts.json` holds **157 parts across 9 systems**, built 2026-09-29 from T's own list plus the
 110 component makers in `_data/manuals.json`. Every part already carries:
 
 | field | what it is |
@@ -67,7 +67,7 @@ So the thin entries are a **rendering job, not a writing job**. The text is writ
    primarily relied on the main navigation and manual product browsing"*, search used as a fallback
    by ~10%. MeasuringU across nine studies: ~14% start with search. Our reader usually does not know
    the part's name, which is exactly the case search-first fails.
-6. **Granularity stays at component level (157).** Add the parts Ty named that are genuinely missing:
+6. **Granularity stays at component level (157).** Add the parts T named that are genuinely missing:
    **water inlet valve**, **wet bay**, and decide whether **entry steps** warrants its own entry
    distinct from `Entry steps` as indexed.
 7. **Day one content:** publish `does` and the synonyms for **all 157**. **Hold the `fails` lists back**
@@ -132,7 +132,7 @@ cured by disclosure.
 include 'Ad,' 'Advertisement,' 'Paid Advertisement,' 'Sponsored Advertising Content,' or some variation
 thereof. Advertisers should **not** use terms such as 'Promoted' or 'Promoted Stories'…"* The disclosure
 goes *immediately above* the block. Google: paid links take `rel="sponsored"` (preferred) or `nofollow`.
-→ **We do not use the word "promoted".** Ty's phrasing ("we can promote them") is the one word the FTC
+→ **We do not use the word "promoted".** T's phrasing ("we can promote them") is the one word the FTC
 names as inadequate.
 
 **Rule 3 — ask for location, never sniff it.** The site is static on GitHub Pages and Cloudflare is
@@ -153,9 +153,9 @@ consent-based.
 1. **A claim email with a one-click link.** The only acquisition channel with primary-source
    documentation — Yelp's partner docs: *"the business owner… will receive an email to claim the
    business"*; Google notifies and gives a current owner **3 days to respond**. **We do not have this.**
-   Our claim form emails *Ty*, not the business.
+   Our claim form emails *T*, not the business.
 2. **Direct mail to the business's address.** Best-measured outbound channel: ANA/DMA 2024 — prospect
-   lists average **4.9%**, home services **4–7%**. We hold 428 physical addresses and Ty is physically
+   lists average **4.9%**, home services **4–7%**. We hold 428 physical addresses and T is physically
    in a region full of these businesses. Postcards, not email.
 3. **Show the business its own numbers, triggered on a milestone** (first enquiry, a view threshold).
    The mechanism is well-documented on Google and Yelp; the conversion lift is **vendor-asserted and

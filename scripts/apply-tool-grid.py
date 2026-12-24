@@ -36,7 +36,7 @@ def section(cards_fragment, n_tools):
     # this grid: fifteen chips naming the same fifteen tools, pushing the first real card below
     # the fold on a page whose whole job is to reach a tool. See the note in tools/index.html.
     # --force now rebuilds the grid WITHOUT restoring the pills, which is the point.
-    return """<!-- THE HUB IS A GRID OF TILES, NOT A STACK OF ARTICLES. Ty, 2026-11-13: "the list has
+    return """<!-- THE HUB IS A GRID OF TILES, NOT A STACK OF ARTICLES. T, 2026-11-13: "the list has
      grown too long... put them into smaller cards at fitting multiple tools onto the screen at
      once". Measured before: ~1.2 tools per screen at 1280x900, page fifteen screens tall.
      After: 9 tiles per screen, page under four. Same tools, same copy, same captured

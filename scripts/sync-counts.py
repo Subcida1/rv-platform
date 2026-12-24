@@ -49,7 +49,7 @@ def walked(pattern):
 def sync_claims():
     """Rewrite every count stated in copy, on every page, from one derivation.
 
-    This is the part Ty asked for after finding "8 live" in one element and "17
+    This is the part T asked for after finding "8 live" in one element and "17
     Free guides, live now" in another, on the same page: one number, two values,
     because both were typed by hand. A count now reaches a page as
     <span data-claim="guides-total">17</span>, and everything here comes from
@@ -234,7 +234,7 @@ def sync_home_counters():
 
     rewrite(re.compile(r'(data-count=")(\d+)(">)\d+(</div><div class="lbl">RV troubleshooting guides</div>)'),
             total, "guides")
-    # THE TOOLS COUNTER, added 2026-10-06. Ty: "8 rv tools all free the number doesnt roll up
+    # THE TOOLS COUNTER, added 2026-10-06. T: "8 rv tools all free the number doesnt roll up
     # like the other 2 its just stationary". It was a data-claim span rather than a data-count, so
     # the hero counter never saw it. tools-live is derived in site_constants rather than from
     # _data/listings, which is why this is its owner and build-listings is not.

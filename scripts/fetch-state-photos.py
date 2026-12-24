@@ -62,7 +62,7 @@ PHOTOS = [
 # Added 2026-09-28 with the state, from the same Library of Congress collection the
 # California tile uses. Public domain, so no attribution burden, which is the rule these
 # tiles follow.
-# REPLACED 2026-10-09 with a more state-identifiable photograph. Ty: "make sure that
+# REPLACED 2026-10-09 with a more state-identifiable photograph. T: "make sure that
 # we're using the best images for each location... Wyoming's black and white for some
 # reason, and it's the only black and white one." CC0 or public domain only, as above.
 PHOTOS += [
@@ -74,17 +74,17 @@ PHOTOS += [
 ]
 
 
-# REPLACED 2026-10-09 with a more state-identifiable photograph. Ty: "make sure that
+# REPLACED 2026-10-09 with a more state-identifiable photograph. T: "make sure that
 # we're using the best images for each location... Wyoming's black and white for some
 # reason, and it's the only black and white one." CC0 or public domain only, as above.
 PHOTOS += [
-    # THE STRIP AT NIGHT, 2026-10-10. Ty: "For the RV repair in Nevada picture, I think we should
+    # THE STRIP AT NIGHT, 2026-10-10. T: "For the RV repair in Nevada picture, I think we should
     # use a picture of the strip at night" -- and, on the obvious subject for a Vegas tile, that the
     # Eiffel Tower replica "is very Vegas, but it kind of looks like France as well". The previous
     # tile was a daytime skyline; this is New York-New York lit up at night with the Strip running
     # past it, which is unmistakably Nevada to anyone who has been and to anyone who has not.
     # CC0 through Unsplash's Commons upload, so the licence situation is identical to the other 49.
-    # THE STRIP AT NIGHT, 2026-10-10. Ty: "For the RV repair in Nevada picture, I think we should
+    # THE STRIP AT NIGHT, 2026-10-10. T: "For the RV repair in Nevada picture, I think we should
     # use a picture of the strip at night" -- and, on the obvious subject for a Vegas tile, that the
     # Eiffel Tower replica "is very Vegas, but it kind of looks like France as well". The previous
     # tile was a daytime skyline; this is the whole corridor lit up after dark, taken from above, so
@@ -108,7 +108,7 @@ PHOTOS += [
 ]
 
 
-# REPLACED 2026-10-09 with a more state-identifiable photograph. Ty: "make sure that
+# REPLACED 2026-10-09 with a more state-identifiable photograph. T: "make sure that
 # we're using the best images for each location... Wyoming's black and white for some
 # reason, and it's the only black and white one." CC0 or public domain only, as above.
 PHOTOS += [
@@ -120,7 +120,7 @@ PHOTOS += [
 ]
 
 
-# REPLACED 2026-10-09 with a more state-identifiable photograph. Ty: "make sure that
+# REPLACED 2026-10-09 with a more state-identifiable photograph. T: "make sure that
 # we're using the best images for each location... Wyoming's black and white for some
 # reason, and it's the only black and white one." CC0 or public domain only, as above.
 PHOTOS += [
@@ -142,7 +142,7 @@ PHOTOS += [
 ]
 
 
-# REPLACED 2026-10-09 with a more state-identifiable photograph. Ty: "make sure that
+# REPLACED 2026-10-09 with a more state-identifiable photograph. T: "make sure that
 # we're using the best images for each location... Wyoming's black and white for some
 # reason, and it's the only black and white one." CC0 or public domain only, as above.
 PHOTOS += [
@@ -165,7 +165,7 @@ PHOTOS += [
 # Commons page with the API rather than taken from a search result -- ten came back PD or CC0
 # on the first pass and the eleventh (New Hampshire) only after a typo in the file title was
 # corrected, which is the reason to check each one rather than trust a list.
-# REPLACED 2026-10-09 with a more state-identifiable photograph. Ty: "make sure that
+# REPLACED 2026-10-09 with a more state-identifiable photograph. T: "make sure that
 # we're using the best images for each location... Wyoming's black and white for some
 # reason, and it's the only black and white one." CC0 or public domain only, as above.
 # R
@@ -476,7 +476,7 @@ PHOTOS += [
 # l
 # e
 # .
-# DELAWARE KEEPS THE BRIDGE, and that is a decision rather than an oversight. Ty asked on
+# DELAWARE KEEPS THE BRIDGE, and that is a decision rather than an oversight. T asked on
 # 2026-10-09 whether it was unmistakably Delaware: "it's just two bridges." Three search
 # rounds were run for a better one, with the searches recorded in the session, and the
 # freely-licensed options are all worse: Rehoboth Beach boardwalk photographs are crowded
@@ -788,7 +788,7 @@ PHOTOS += [
 # Highsmith images carry the Library of Congress "no known restrictions" public-domain
 # statement, the Gloss Mountains photo was released into the public domain by its author,
 # and the Buffalo River photo is CC0. No attribution burden, per the house rule.
-# REPLACED 2026-10-09 with a more state-identifiable photograph. Ty: "make sure that
+# REPLACED 2026-10-09 with a more state-identifiable photograph. T: "make sure that
 # we're using the best images for each location... Wyoming's black and white for some
 # reason, and it's the only black and white one." CC0 or public domain only, as above.
 PHOTOS += [
@@ -847,7 +847,7 @@ def crop_to(im, ratio, bias):
 
 # Added 2026-10-04 with the South and Southeast expansion. All public domain or CC0, sourced
 # through the Commons search API and each licence read off the file's own description page.
-# REPLACED 2026-10-09 with a more state-identifiable photograph. Ty: "make sure that
+# REPLACED 2026-10-09 with a more state-identifiable photograph. T: "make sure that
 # we're using the best images for each location... Wyoming's black and white for some
 # reason, and it's the only black and white one." CC0 or public domain only, as above.
 PHOTOS += [
@@ -1154,7 +1154,7 @@ PHOTOS += [
 
 # Added 2026-10-04 with the plains expansion. Licences read off each file's own
 # Commons description page.
-# REPLACED 2026-10-09 with a more state-identifiable photograph. Ty: "make sure that
+# REPLACED 2026-10-09 with a more state-identifiable photograph. T: "make sure that
 # we're using the best images for each location... Wyoming's black and white for some
 # reason, and it's the only black and white one." CC0 or public domain only, as above.
 PHOTOS += [

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render _data/parts.json as something a person reads.
 
-WHY THIS EXISTS. Ty asked for "a catalog or index of every part in an rv". The index lives in
+WHY THIS EXISTS. T asked for "a catalog or index of every part in an rv". The index lives in
 _data/parts.json, which is the right shape for the pipeline and unreadable as a catalog. This
 prints it grouped by system, with what each part does, how it fails, whether a guide covers it,
 and which manufacturers we already hold documentation for.

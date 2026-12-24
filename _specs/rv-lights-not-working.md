@@ -150,7 +150,7 @@ at the status the page's own attribution earns: `NAMED` where a maker is named o
 authority is *"the trade"*, *"owners"* or *"manufacturers"*, and `OURS` where the page states it on its own
 authority.
 
-The floor is Ty's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
+The floor is T's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
 maker's own document before drafting; a definition, an illustration or arithmetic may stand. Because this is a
 **fire page**, **every claim about a short circuit, a ground, an overheated switch, a fuse and a converter's
 output voltage is in the list whether or not it carries a number.**
@@ -303,7 +303,7 @@ Cut under the same ruling, never narrate the search that failed:
    interior-only condition and (to be confirmed by the reading) the no-user-serviceable-parts wording; WFCO
    carries the charging-stage brightness change, which the page already attributes correctly. Every reference
    to *"manufacturers"*, *"one manufacturer"* and *"the trade"* names one of them or is cut.
-5. **The unnamed-authority class is named or cut** (D1, U1 to U8). This is Ty's standing ruling rather than a
+5. **The unnamed-authority class is named or cut** (D1, U1 to U8). This is T's standing ruling rather than a
    new call.
 6. **The failed-search disclosure is cut** (D2, F1).
 7. **The safety note becomes our own warning** (D6), because the mechanism is right, the risk is real, and there
@@ -314,7 +314,7 @@ Cut under the same ruling, never narrate the search that failed:
 10. **`house-style.py`'s coverage flag for Progressive Dynamics is checked first** (D9), because the fix might
     be to remove a stale Sources entry rather than to name a maker in the body.
 
-**For Ty: no open calls on this page.** The one question the sibling specs put to him was the cost section, and
+**For T: no open calls on this page.** The one question the sibling specs put to him was the cost section, and
 that convention is settled: *"leave it and continue"*. Everything here is the drafter's, and the reading will
 settle the rest.
 

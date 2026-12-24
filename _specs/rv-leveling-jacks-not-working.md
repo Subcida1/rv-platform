@@ -169,7 +169,7 @@ audit **with the server on port 8130 and a fresh Chrome debug port**.
    power-tool ban lives.
 5. **No photograph.** The free sources have none, and the page does not need one.
 
-## 12. The independent pass, 2026-09-24 (bridge lane, JOB-20260924-1640, pasted by Ty)
+## 12. The independent pass, 2026-09-24 (bridge lane, JOB-20260924-1640, pasted by T)
 
 **Verdict: CORRECTIONS NEEDED.** All eight of its document checks came back CONFIRMED with the manual's own words,
 and it called the three-system separation *"the right move"*, the check order *"the path of least resistance"*, and

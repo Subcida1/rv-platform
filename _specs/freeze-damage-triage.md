@@ -141,7 +141,7 @@ Statuses use the ledger's vocabulary (`CONFIRMED`, `READ`, `WAIVED`, `SOURCED`, 
 is a machine input to `verify-content.py`. **Nothing here is sourced yet, so everything starts at `SOURCED` or
 `OPEN`, and the reading is the next step.**
 
-The floor is Ty's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
+The floor is T's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
 maker's own document before drafting; a definition, an illustration or arithmetic may stand. **Because a
 pressurised water system and a propane-heated tank are both involved, every thawing, heating and repressurising
 instruction is in the list whether or not it carries a number.**
@@ -233,7 +233,7 @@ This programme's classes were learned the hard way on seventeen pages. They appl
 
 **No photograph is available for this page and none is expected:** the free sources were swept exhaustively on
 2026-09-22 and hold no RV interior or component photography at all. If a photo is ever wanted it is a phone
-photograph of a cracked fitting taken in the owner's own rig, which is Ty's to take, and it is not a blocker.
+photograph of a cracked fitting taken in the owner's own rig, which is T's to take, and it is not a blocker.
 
 ## 10. Decisions made
 
@@ -257,7 +257,7 @@ photograph of a cracked fitting taken in the owner's own rig, which is Ty's to t
 9. **The page is not published before its review and confirm**, and its class sweep runs after verification with
    the raw HTML.
 
-**For Ty: no open calls at spec time.** The two decisions that could have been his are settled by precedent: the
+**For T: no open calls at spec time.** The two decisions that could have been his are settled by precedent: the
 cost convention (relative ordering) and the Sources shape (maker copy or nothing).
 
 ## 11. State at handoff

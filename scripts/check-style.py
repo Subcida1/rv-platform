@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """check-style.py - enforce the four visual dimensions of _todo/STYLE.md.
 
-Ty, 2026-10-09: "consistency is key here for our visual structure we should develop/enforce
+T, 2026-10-09: "consistency is key here for our visual structure we should develop/enforce
 these visual rules." The rules are prose in STYLE.md; this holds the part of them a machine can
 check:
 
@@ -52,7 +52,7 @@ def sel_of(text, pos):
 # ---------------------------------------------------------------------------------------------
 CENTER_OK = {
     '.parts-empty',  # the no-match line, under the centred RV chips
-    # ADDED 2026-10-10, at Ty's request, in one pass: the parts hub's system headings, the
+    # ADDED 2026-10-10, at T's request, in one pass: the parts hub's system headings, the
     # note under them, and the count under that. "The headings for everything I feel should be
     # centered... We should center all of these titles." Centred headings are already this
     # site's default and the directory hub's region headings were centred the same way on
@@ -74,17 +74,17 @@ CENTER_OK = {
     '.deck-sim-note', '.dog-inner', '.empty', '.empty-state', '.hero-inner', '.hstat',
     '.hub-page h2.region-h', '.qty .n', '.sec-head', '.sec-head.center',
     '.state-body', '.to-top', '.wc-out .w-idle', '.wc-out .w-refuse', 'body.is-embed .embed-credit',
-    # ADDED 2026-10-13, at Ty's request: the closing line that sits under every guide and tool.
+    # ADDED 2026-10-13, at T's request: the closing line that sits under every guide and tool.
     # "This at the bottom should be centered, always. every page on this one here. or every
     # instance of this 'Something wrong here, or something missing? Tell us. About OriginRV.'"
     '.page-foot',
     # ADDED 2026-11-14: the count line under the rebuilt parts filter ("210 of 210 shown"). It is
-    # centred because the controls above it are: Ty, 2026-11-14 -- "center the buttons up top and
+    # centred because the controls above it are: T, 2026-11-14 -- "center the buttons up top and
     # maybe separate the searchbar and all x of 210 shown to the very top and put the rest of the
     # options on new lines, center them all." A left-aligned count under a centred control block
     # reintroduces the ragged edge the 2026-10-10 pass removed from this page's headings.
     '.parts-count',
-    # ADDED 2026-10-14, at Ty's request: the cross-reference note that closes a section by
+    # ADDED 2026-10-14, at T's request: the cross-reference note that closes a section by
     # pointing at the guide that owns the detail. Same reason as .page-foot above -- he asked
     # for it centred, and a centred line is a decision that belongs in this list.
     '.crossref-note',

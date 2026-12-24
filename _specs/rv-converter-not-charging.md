@@ -136,7 +136,7 @@ H2  The rest of this cluster                        -> Related guides           
 `scripts/content-manifest.json`**, read with
 `python3 scripts/verify-content.py --claims guides/rv-converter-not-charging.html`.
 
-The floor is Ty's scoping rule: every claim carrying a **number** or a **safety step** gets read against
+The floor is T's scoping rule: every claim carrying a **number** or a **safety step** gets read against
 the maker's own document before drafting; a definition, an illustration or arithmetic may stand. Every
 maker named below is already in the page's Sources list, so `SOURCED` means the document exists and has
 not been opened yet — **not** that anything is verified. Nothing on this page has been read yet.
@@ -178,7 +178,7 @@ the unnamed sources are what has to go.
 | C28 | **"both major manufacturers open their own procedures"** with the reverse polarity fuses | WFCO and Progressive Dynamics troubleshooting procedures (in Sources) | SOURCED |
 | C29 | the safety and diagnostic steps: disconnect the battery cables before reading the converter output; loosen the screw and disconnect the negative battery wire on Progressive Dynamics units; read with no load connected; measure battery voltage with the disconnect switch on and again with it off | the makers' own pass-test methods, WFCO and Progressive Dynamics (in Sources) — **safety steps, so they must be read against both documents before drafting** | SOURCED |
 | C30 | the charging path is a short chain and any open link between converter and battery leaves the converter testing correctly, counted as **"the five places it breaks"** while the diagram and body say **"four documented break points"** | the page's own mechanism description and diagram. A verifiable definition, but the five-versus-four count is internally inconsistent (D5) | CONFIRMED |
-| C31 | **"Last reviewed: Sep 21, 2026, against current WFCO and Progressive Dynamics service documentation."** | provenance, fine print per Ty's ruling | CONFIRMED |
+| C31 | **"Last reviewed: Sep 21, 2026, against current WFCO and Progressive Dynamics service documentation."** | provenance, fine print per T's ruling | CONFIRMED |
 
 ### Sentences attributed to an unnamed authority
 
@@ -271,7 +271,7 @@ Cut under the same ruling — never narrate the search that failed:
 2. **The title and H1 stay** (see §2). The meta description was trimmed to 152 characters (D9).
 3. **Every maker figure is kept and attributed.** The pass tests, the fuse ratings, the three-stage set
    points and the recharge times are the page's asset and each already has a Sources entry.
-4. **The unnamed-authority and failed-search classes are cut** (D1, D2, D3). This is Ty's standing
+4. **The unnamed-authority and failed-search classes are cut** (D1, D2, D3). This is T's standing
    ruling rather than a new call: name the source or drop the sentence, and never narrate the search.
 5. **The five-versus-four break-point count is settled on the diagram's number**, four, unless the
    converter output itself is deliberately counted as a fifth link, in which case the diagram and
@@ -280,7 +280,7 @@ Cut under the same ruling — never narrate the search that failed:
    reconnecting them is a safety step, so those steps are read against both makers' documents before
    drafting, not paraphrased from memory.
 
-**For Ty — one call:**
+**For T — one call:**
 
 - **The cost section.** It is four unnamed figures with no document behind any of them, and cutting it
   removes the page's cost angle from a measured commercial cluster. The drafter can name and link every

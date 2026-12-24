@@ -138,7 +138,7 @@ Three structural notes, not renames:
 `scripts/content-manifest.json`**, read with
 `python3 scripts/verify-content.py --claims guides/rv-outlets-not-working.html`.
 
-The floor is Ty's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
+The floor is T's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
 maker's own document before drafting; a definition, an illustration or arithmetic may stand. Because this is a
 120 volt page, **every shock, ground, polarity, bonding and live-circuit claim is in the list whether or not it
 carries a number.** The two makers named below are already in the page's Sources list, so `SOURCED` means the
@@ -183,7 +183,7 @@ strongest safety claims (shock risk, hot skin cause, bonding) standing on nothin
 | C28 | **"This is the case worth checking first because it costs nothing."** | a ranking shape; the reset-first advice is fine, the ranking word is not | UNSOURCED |
 | C29 | **"This is the most useful manufacturer documentation in this whole guide"** | self-narration about our sourcing, plus a ranking | UNSOURCED |
 | C30 | the diagram: pedestal, main breaker, branch breaker, a GFCI first in the chain, outlets downstream dead, and the caption **"Original diagram, OriginRV."** | an illustration and image provenance, may stand | CONFIRMED |
-| C31 | **"Last reviewed: Sep 21, 2026, against the sources listed below."** | provenance, fine print per Ty's ruling | CONFIRMED |
+| C31 | **"Last reviewed: Sep 21, 2026, against the sources listed below."** | provenance, fine print per T's ruling | CONFIRMED |
 | C32 | the meta description and Article schema call the reset reasons **"the exact reasons a GFCI refuses to reset"** and **"the exact manufacturer conditions that stop a GFCI resetting"** | the page's own wording; Leviton carries three conditions, but "exact" is the overclaim in D3, set against the body's own disclosure that moisture is not manufacturer documented | CONFIRMED |
 | C33 | **"A GFCI is one of the cheapest parts on the whole RV, running roughly $17 to $34 depending on the model and whether it is weather resistant"** | a cost figure and a ranking with no document behind either | UNSOURCED |
 | C34 | professional diagnosis **"around $95 to $185 as a standalone fee, with labour at roughly $125 to $195 an hour"** | cost figures, unnamed | UNSOURCED |
@@ -301,7 +301,7 @@ The moisture fact itself may survive with a named source, but the two disclosure
    body (D3).
 3. **Leviton's three-reason lockout is the page's asset and stays.** Every reference to it names Leviton
    (U1 to U4, U6). The Xantrex pass-through and failsafe stay with Xantrex named (U5).
-4. **The unnamed-authority class is named or cut** (D1). This is Ty's standing ruling rather than a new call.
+4. **The unnamed-authority class is named or cut** (D1). This is T's standing ruling rather than a new call.
    *"The trade"* is cut, no reword (U7).
 5. **The failed-search disclosure and its heading are cut** (D2, F1, F2).
 6. **The cost section follows the settled convention** (D4): relative ordering only, the three dollar figures
@@ -310,7 +310,7 @@ The moisture fact itself may survive with a named source, but the two disclosure
    correction because the page is about 120 volts.
 8. **"cluster" is renamed everywhere** (D8), and the ranking and vague headings are renamed (D7).
 
-**For Ty: one call.**
+**For T: one call.**
 
 - **The cost section.** Same open question the tank-sensor, converter and fuse pages closed with *"leave it and
   continue"*: the three figures are unnamed, and cutting them removes the page's cost angle from a measured

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Quality score for LONGFORM written content only.
 
-Ty, 2026-09-23: he wants an "is this good content" scale that is applicable to RVs, relevant to the
+T, 2026-09-23: he wants an "is this good content" scale that is applicable to RVs, relevant to the
 subject, helpful to the customer, and needed by people as proven by search demand.
 
 SCOPE, and this is the first thing to get right: **longform written content only** -- guides, and
-written pages like about/contact. Ty: "the 'is this good' rating doesnt apply to normal pages, only
+written pages like about/contact. T: "the 'is this good' rating doesnt apply to normal pages, only
 content like guides, our written our content, longform content if you will. Other pages shouldnt be
 ranked by this differenator at all."
 
@@ -23,7 +23,7 @@ FIVE QUESTIONS. Two have hard floors, three do not:
 
 WHAT THIS INSTRUMENT CANNOT DO, stated up front because pretending otherwise is the failure mode:
 Q4 and Q5 are JUDGEMENT. A model scoring them lands in the 70-85% band, which is not a gate, and a
-single blended "score" invites gaming. They are reported as unmeasured and left to Ty or the review
+single blended "score" invites gaming. They are reported as unmeasured and left to T or the review
 lane as a written note. This script will never print a number for them.
 
 Run: python3 scripts/quality-score.py             # every longform page
@@ -159,7 +159,7 @@ def main():
     print("              does every H2 serve it. This is judgement.")
     print("  Q5 HELPS    NOT MEASURED -- can a reader finish the job with this page. Judgement.")
     print("              A model scoring these lands in the 70-85 percent band, which is not a gate,")
-    print("              and a blended number invites gaming. They stay with Ty or the review lane.")
+    print("              and a blended number invites gaming. They stay with T or the review lane.")
     return 0
 
 

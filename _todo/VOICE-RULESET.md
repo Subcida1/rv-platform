@@ -1,6 +1,6 @@
 # The voice ruleset
 
-Built from the 2026-10-13/14 calibration pass, which is the first time Ty read the site as a
+Built from the 2026-10-13/14 calibration pass, which is the first time T read the site as a
 reader rather than as its author. Twenty-five commits, three guides, and about ninety individual
 edits. This file exists so the next session inherits the *taste* and not just the rules.
 
@@ -19,7 +19,7 @@ conventions and two factual corrections.
 
 ## 1. The reader-benefit clause
 
-The largest single pattern, and the one Ty named directly:
+The largest single pattern, and the one T named directly:
 
 > "'and the first two are free to check:' is pure ai fluff... The pattern seems to be: Say the
 > thing here, which is why its RV related here. Just spit out the content."
@@ -35,7 +35,7 @@ their attention), not about the **thing**.
 | "**The reason an ohmmeter is not enough is worth understanding:** it pushes so little current..." | "An ohmmeter pushes so little current through the connection that it cannot tell you..." |
 | "**This is free** and it causes a real share of these calls." | "A flat battery accounts for a real share of these calls." |
 
-**Counter-example, from Ty**, and it is the shape to aim at:
+**Counter-example, from T**, and it is the shape to aim at:
 
 > "A ground fault outlet is not a fuse and it is not a breaker. It compares the current leaving on
 > the hot wire with the current returning on the neutral."
@@ -184,7 +184,7 @@ taught to it, self-tested, wired into `ci.sh`.
 **Also caught by existing gates:** an in-page link must be a full path, because every page carries
 `<base href="/">` and a bare `#fragment` resolves against the site root.
 
-**NOT implemented, and it should be: body text painted in the link colour.** Ty's example was a
+**NOT implemented, and it should be: body text painted in the link colour.** T's example was a
 sentence inside an SVG rendered in the same indigo as the link colour. This is mechanically
 checkable in both CSS and inline SVG fills, and it is the clearest unbuilt rule on this list.
 
@@ -368,7 +368,7 @@ no check would have.
 2. **A source against experience.** A maker's rule versus what an owner sees daily is a judgement
    call, and the resolution is to print both.
 
-Both are the argument for Ty's read-through being the mechanism and the checks being the sweep.
+Both are the argument for T's read-through being the mechanism and the checks being the sweep.
 
 ---
 

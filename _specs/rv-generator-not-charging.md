@@ -144,7 +144,7 @@ does not hold (D8).
 `scripts/content-manifest.json`**, read with
 `python3 scripts/verify-content.py --claims guides/rv-generator-not-charging.html`.
 
-The floor is Ty's scoping rule: every claim carrying a **number** or a **safety step** gets read against
+The floor is T's scoping rule: every claim carrying a **number** or a **safety step** gets read against
 the maker's own document before drafting; a definition, an illustration or arithmetic may stand. The three
 makers already in the page's Sources list are Cummins Onan, Xantrex and Victron, so `SOURCED` means the
 document exists and has not been opened yet, not that anything is verified. Nothing on this page has been
@@ -169,7 +169,7 @@ carry it. See D9.
 | C2 | **"many diesel generators also carry an alternator which can charge batteries directly, so a diesel RV has a second charging path that a gas one usually does not"** | the Cummins Onan RV generator handbook (in Sources); this sentence contradicts C1 as written and is the reason "never" has to go | SOURCED |
 | C3 | **"That instinct is usually wrong"** (lede) | a prevalence claim with no source | UNSOURCED |
 | C4 | **"the list of suspects gets much shorter and much cheaper"** (lede) | a ranking and cost claim with no source | UNSOURCED |
-| C5 | **"Last reviewed: Sep 21, 2026, against current Cummins Onan, Xantrex and Victron documentation."** | provenance, fine print per Ty's ruling | CONFIRMED |
+| C5 | **"Last reviewed: Sep 21, 2026, against current Cummins Onan, Xantrex and Victron documentation."** | provenance, fine print per T's ruling | CONFIRMED |
 | C6 | the diagram: generator makes 120 volt AC, passes to the generator breaker, then the transfer switch in the coach, then the converter or inverter charger, then the battery; caption **"The generator's only job is to make AC. Charging happens three steps further along. Original diagram, OriginRV."** | an illustration and image provenance, may stand | CONFIRMED |
 | C7 | the diagram's **"Four things sit between the generator and the battery, and three of them are not the generator."** | arithmetic; the count does not hold (only the generator breaker is on the generator, the transfer switch and charger are two more, so three devices sit between and two are not the generator); the line needs fixing, not a source | CONFIRMED |
 | C8 | the diagram's **"why the manufacturer does not publish a battery-charging failure table for it."** | failed-search disclosure and unnamed authority; cut | UNSOURCED |
@@ -366,7 +366,7 @@ Cut under the same ruling, never narrate the search that failed:
    *"never"* to match the body's own diesel caveat (D3).
 3. **Cummins Onan, Xantrex and Victron are the page's named spine and every reference names them**
    (U1 to U4, U6 to U8, C42). No sentence attributes a fact to *"the manufacturer"* any more.
-4. **The unnamed-authority class is named or cut** (D1). This is Ty's standing ruling rather than a new
+4. **The unnamed-authority class is named or cut** (D1). This is T's standing ruling rather than a new
    call.
 5. **The six failed-search disclosures and the field-evidence heading are cut** (D2, F1 to F6). The field
    evidence section goes with its heading, because neither entry has a nameable source.
@@ -377,7 +377,7 @@ Cut under the same ruling, never narrate the search that failed:
 8. **The ranking, vague and internal-vocabulary headings are renamed** (D7, D8), and the diagram's count is
    corrected (D8).
 
-**For Ty: two calls.**
+**For T: two calls.**
 
 - **The safety-exhaust question.** This page sends a reader out to run a generator to charge, and carries
   no carbon monoxide, exhaust, fuel or running-while-travelling line. The other electrical pages carry
@@ -465,7 +465,7 @@ spec's §13.
 **The page had no safety content at all.** Zero mentions of carbon monoxide, exhaust, fumes, fuel, running a
 generator while travelling, or bonding and neutral-ground. On a page about a petrol, LP or diesel generator
 that is a fire and CO risk, this was an absence rather than a prose defect, and the spec recorded it as a call
-for Ty.
+for T.
 
 **It did not need to be his call once the document was read.** Cummins Onan's RV Generator Handbook is already
 in this page's Sources list, and its "Important Safety Precautions" section carries all of it, verbatim:

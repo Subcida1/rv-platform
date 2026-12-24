@@ -141,7 +141,7 @@ neighbourhood, not the address.**
 Also closed on the way: New York gained a **Long Island** region, because seven of its eleven new
 listings work from Nassau and Suffolk and the state had no region for them at all.
 
-## THE STANDING PER-STATE CENSUS (Ty, 2026-10-04: "keep doing that for every state now")
+## THE STANDING PER-STATE CENSUS (T, 2026-10-04: "keep doing that for every state now")
 
 Run this for one state at a time. It is the loop that took Arizona from 20 listings to 43 in a
 single bounded pass.
@@ -159,7 +159,7 @@ can run in parallel.
 - the directory's inclusion rules — exclude truck/diesel/fleet shops whose TRADE leads (an RV
   shop that also does trucks is fine), sell-only dealers, cleaning/detailing/tank-service only,
   dispatch and lead-gen networks
-- **no own website = EXCLUDE, and NAME it in the report** (Ty, 2026-10-04: a business with no web
+- **no own website = EXCLUDE, and NAME it in the report** (T, 2026-10-04: a business with no web
   presence cannot be verified; it is excluded and can add itself). Those names go in
   `_data/no-coverage.json`, which is what stops the next pass re-searching them
 - evidence as an OBJECT with `phone_quote`/`type_quote`/`emergency_quote`/`roadside_quote`/

@@ -64,7 +64,7 @@ report file, and the previous session's context filled up partly on long returns
 
 ## The standard to hold the sweep to
 
-Ty, the owner, set the rule in his own words: "we should be improving upon all of these people's ideas
+T, the owner, set the rule in his own words: "we should be improving upon all of these people's ideas
 as we implement them into our own hemisphere." The legal line, from the earlier survey: facts and part
 numbers are free; a compilation, someone's written explanation and their images are not; forum posts
 belong to their posters. Bulk scraping and mirroring are out. For every site, the useful question is

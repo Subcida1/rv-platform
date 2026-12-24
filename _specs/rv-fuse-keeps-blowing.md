@@ -128,7 +128,7 @@ heading (D6).
 `scripts/content-manifest.json`**, read with
 `python3 scripts/verify-content.py --claims guides/rv-fuse-keeps-blowing.html`.
 
-The floor is Ty's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
+The floor is T's scoping rule: every claim carrying a **number** or a **safety step** gets read against the
 maker's own document before drafting; a definition, an illustration or arithmetic may stand. Every maker named
 below is already in the page's Sources list except Tiffin, so `SOURCED` means the document exists and has not
 been opened yet, not that anything is verified. Nothing on this page has been opened yet.
@@ -164,7 +164,7 @@ has to go.
 | C21 | **"Owners describe it exactly that way: the automatic breakers keep trying to reset themselves and in doing so keep sending power to the fault, over and over"** and **"An auto-resetting breaker can do it hundreds of times"** | **"Owners describe"**, unnamed, and a number a reader might act on | UNSOURCED |
 | C22 | cost figures: diagnosis $95 to $185; shop and mobile labour $125 to $195 an hour with most technicians $135 to $165; mobile trip fee $75 to $150; repairing a short $200 to $1,200; one to three hours of diagnostic time; rewiring $300 to $650 per location; rodent-chewed harnesses $800 to several thousand | **"commercial service company estimate pages"**, unnamed | UNSOURCED |
 | C23 | **"Four documented methods"** in the meta and schema and **"Four documented tracing methods"** in the schema | the page's own count, checked against the four H3s; arithmetic, but "documented" is the overclaim in D4 | CONFIRMED |
-| C24 | **"Last reviewed: Sep 21, 2026."** | provenance, fine print per Ty's ruling | CONFIRMED |
+| C24 | **"Last reviewed: Sep 21, 2026."** | provenance, fine print per T's ruling | CONFIRMED |
 | C25 | the blade-fuse image credit: A7N8X, Wikimedia Commons, CC BY-SA 3.0 | image provenance | CONFIRMED |
 | C26 | **"That one method finds most shorts."** | a prevalence claim with no source | UNSOURCED |
 | C27 | **"The most commonly reported cause"** of shorts is wire chafing, and **"Owners report whole bundles of circuits shorting this way"** | prevalence plus unnamed owners | UNSOURCED |
@@ -282,13 +282,13 @@ Cut under the same ruling - never narrate the search that failed:
    method that lets a reader work live without burning fuses.
 4. **The four-methods sourcing preamble is cut** (F1), with the methods kept. The method is the asset; the
    story of how we found it is not.
-5. **Every unnamed authority is named or cut** (D1, D2). Ty's standing ruling, not a new call.
+5. **Every unnamed authority is named or cut** (D1, D2). T's standing ruling, not a new call.
 6. **The cost section follows the settled convention** (D3): relative ordering only, every dollar figure gone
    unless a publishable source carries it, and no new sources chased for it.
 7. **The ranking heading and the internal-vocabulary heading are renamed** (D6, D7).
 8. **Tiffin gets a document or loses its sentence** (D9).
 
-**For Ty - one call:**
+**For T - one call:**
 
 - **The cost section.** Same open question the tank-sensor and converter pages closed with *"leave it and
   continue"*: the figures are all unnamed, and cutting them removes the page's cost angle from a measured
@@ -335,7 +335,7 @@ NARROWER TRUE VERSION, and the draft should use the narrow version rather than d
   non-domed battery or similar), which the drafter should read and use if the sentence survives.
 - **C1/C2** - the test-light method and the one-amp figure are carried by a **named trade publication**
   (RVelectricity, "Finding 12-Volt DC Short Circuits"). Nameable, and a judgment call for the drafter: a named
-  publication clears the letter of Ty's ruling, and it is weaker evidence than a maker document, so it gets
+  publication clears the letter of T's ruling, and it is weaker evidence than a maker document, so it gets
   named in the sentence and not in the Sources list as a maker.
 - **C20** - OptiFuse carries the automatic-reset half; the caution clause is Winnebago's.
 
@@ -344,7 +344,7 @@ C19, C21, C22 (all five cost figures), C26, C34 (which also carries a markdown a
 
 **Cost section:** per the settled convention, the five dollar figures go and the section keeps relative
 ordering. The reading did find a nameable commercial page carrying two of them (A1 RV Repair's 2026 cost
-article); **that is not a rate card, so it does not meet the bar Ty set**, and the figures stay cut.
+article); **that is not a rate card, so it does not meet the bar T set**, and the figures stay cut.
 
 **Also recorded for the draft, from the spec's own defect list:** the meta description and the schema both say
 *"four documented methods"* while the body admits no manufacturer documents any of the four. That contradiction
@@ -469,7 +469,7 @@ rather than a nuisance.**
 ## 15. The verification pass, 2026-09-24 - and the method it was verifying was the wrong one
 
 **The page is verified: 28 claims, all CONFIRMED, none at the floor.** Seven documents were opened.
-But the pass is the second story. The first is that **Ty read the page and found three things eight
+But the pass is the second story. The first is that **T read the page and found three things eight
 review commits had not**, which is what triggered it.
 
 **What he caught, and all three held:**
@@ -516,7 +516,7 @@ now.
 
 **Three claims still carry no document, and each says so in its own source field:** C8 (the
 thermal-derating mechanism), C17 (the standing-water symptom), and the breaker-on-the-main-feed half
-of C19. All three are illustrations carrying no number and no safety step, so Ty's scoping rule lets
+of C19. All three are illustrations carrying no number and no safety step, so T's scoping rule lets
 them stand. But the rule is a licence, not a source, and a later reader should not have to
 rediscover that. **The named gap, if someone wants to close it: an RV maker document that puts a
 self-resetting breaker on the battery feed.** OptiFuse places bolt-on fuses there, which is the

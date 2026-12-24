@@ -49,7 +49,7 @@ BLURB = {
 ACRONYMS = {"RV", "RVS", "AC", "DC", "GFCI", "NHTSA", "SAE", "DOT", "PDF"}
 
 # ONE GLYPH PER SYSTEM, in the vocabulary the guides and the parts pages already use, so the
-# same system is recognised by the same mark wherever it appears. Ty, 2026-10-06: "manuals we
+# same system is recognised by the same mark wherever it appears. T, 2026-10-06: "manuals we
 # should display what each system has a bit better visually represented." The tile carried a
 # name, a blurb and a count; a reader scanning eight of them had nothing to aim at but text.
 # The system -> sprite symbol map. These were emoji; they are the authored set now,
@@ -87,7 +87,7 @@ def icon(name, cls="ic"):
 
 
 def sentence(t):
-    """Sentence case, the convention Ty settled on 2026-09-23 (mirror the big sites; Google's own
+    """Sentence case, the convention T settled on 2026-09-23 (mirror the big sites; Google's own
     developer style guide says sentence case for titles and headings). Acronyms survive, because
     lowercasing RV to rv would be worse than the shout it replaced."""
     out = []
@@ -337,7 +337,7 @@ def esc(s):
             .replace('"', "&quot;"))
 
 
-# THE REVIEW DATE. Ty, 2026-10-14: "/manuals pages carry no dates at all -- add them or record the
+# THE REVIEW DATE. T, 2026-10-14: "/manuals pages carry no dates at all -- add them or record the
 # choice: Add the dates." Every other page on the site carries one; these twelve never did, because
 # this generator never emitted the elements and sync-dates.py only syncs pages that already carry
 # them (its VISIBLE and DATED regexes match, they do not insert).
@@ -470,7 +470,7 @@ def row_html(r):
     # as visitor-facing copy.
     # NO HEDGE IN THE READER'S FACE, AND NO "LINK CHECKED <date>" EITHER.
     #
-    # Ty, 2026-10-10: "Anything with a 'this link may not work' needs to be listed for me to verify
+    # T, 2026-10-10: "Anything with a 'this link may not work' needs to be listed for me to verify
     # and what the expected content is, we can not have any 'this link may not works' at all, thats
     # not the idea behind our website, we are the authoritative source not the maybe source."
     #
@@ -760,7 +760,7 @@ START_TITLE = "New RV Owner Starter Guide"
 # on it links into a guide that read its source rather than restating it, because a second
 # copy of a sourced claim is a second thing to drift.
 #
-# It lives in the manuals section by Ty's ruling (2026-09-24): the walkthrough does not
+# It lives in the manuals section by T's ruling (2026-09-24): the walkthrough does not
 # deserve a nav slot, so the hub carries a pinned block instead, and CTAs point at it from
 # the homepage and the guides index.
 
@@ -782,7 +782,7 @@ def render_new_owner_blocks(blocks):
         elif k == "list":
             out.append("<ul>%s</ul>" % "".join("<li>%s</li>" % i for i in b["items"]))
         elif k == "callout":
-            # A CALLOUT MAY DECLARE ITSELF A WARNING. Ty, 2026-10-08: "create some kind of uniform
+            # A CALLOUT MAY DECLARE ITSELF A WARNING. T, 2026-10-08: "create some kind of uniform
             # visual identifier that says, like, hey, this is important. This may cause damage, read
             # this section type thing... and use it uniformly throughout the entire website." The
             # block carries flag: injury, damage or money, and the renderer supplies the label so the
@@ -851,7 +851,7 @@ def new_owner_content():
     """The new-owner guide's content, from _data/new-owner.json.
 
     WHY A DATA FILE. The old page is 331 lines of hand-authored HTML inside this builder, and the
-    100x rewrite Ty asked for is several times that. Content that size does not belong in a Python
+    100x rewrite T asked for is several times that. Content that size does not belong in a Python
     function: it cannot be reviewed as prose, it cannot be edited without risking the code around
     it, and every check that reads the page has to read it through this file. The JSON is the
     page, and this function is only how it becomes HTML.
@@ -1164,7 +1164,7 @@ def system_page(slug, title, desc, rows):
   <div class="sec pad-10-60">
     <div class="wrap">
       <div class="man-search">
-        <!-- THE PLACEHOLDER NAMES ONLY WHAT THE SEARCH ACTUALLY TAKES. Ty, 2026-10-10: "in the RV
+        <!-- THE PLACEHOLDER NAMES ONLY WHAT THE SEARCH ACTUALLY TAKES. T, 2026-10-10: "in the RV
              manuals of electrical manuals, it says search this page and make a model number a part.
              Do we actually take model numbers? We need to make sure that we're not asking for input
              that we don't actually take. That would be bad."
@@ -1235,7 +1235,7 @@ def model_list(models):
         meta_html = ", ".join(esc(x) for x in (segs, m["years"])
                                       if x and x not in ("none", "not stated"))
         bits = []
-        # A BROCHURE IS NOT AN ACCESSORY, AND NOW IT HAS ITS OWN LINK. Ty, 2026-10-10: "we need
+        # A BROCHURE IS NOT AN ACCESSORY, AND NOW IT HAS ITS OWN LINK. T, 2026-10-10: "we need
         # to verify what we're linking so that we make sure it's actually applicable to what we
         # say it is", and on the brochure slot: "a brochure slot is a fair thing to publish
         # because we want to provide everything that the dealership would." The accessories
@@ -1735,7 +1735,7 @@ from stamp_assets import stamp_html  # noqa: E402  (path set above)
 # %-formatted and adding a placeholder to each would have to be kept in step with
 # its argument list. A new template gets this for free.
 #
-# The pill used to open with a road mark on the left. Removed 2026-10-10 at Ty's
+# The pill used to open with a road mark on the left. Removed 2026-10-10 at T's
 # request, sitewide, so the pill is now the field alone.
 SEARCH_INPUT_RE = re.compile(r'(<div class="man-search">\n)(\s*)(<input id="man-q"[^>]*>)')
 

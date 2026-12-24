@@ -101,7 +101,7 @@ H2  The storage checklist
 | C12 | disconnect the negative terminal so nothing parasitic draws | practice; the mechanism is in the drain section | CONFIRMED |
 | C13 | AGM and gel take the lead-acid rules without watering | East Penn/Deka's manual | SOURCED |
 | C14 | "The rule that saves most batteries" | a heading, and the page's summary; check the body does not overstate it | CONFIRMED |
-| C15 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance; Ty ruled it stays and is fine print | CONFIRMED |
+| C15 | "Last reviewed: Sep 21, 2026, against the sources listed below" | provenance; T ruled it stays and is fine print | CONFIRMED |
 
 ## 8. Defects, ranked
 

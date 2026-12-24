@@ -325,7 +325,7 @@ const PROBE = `(function(){
   // 2b. edge: one block sitting at a different edge than the same block in every
   //     other row of its list.
   //
-  // WHY THIS EXISTS. Ty, 2026-10-10, on manuals/kitchen-and-appliances: "The Lippert
+  // WHY THIS EXISTS. T, 2026-10-10, on manuals/kitchen-and-appliances: "The Lippert
   // document center ... all of the owner and operating, installation, bulletin and
   // recall, service and repair, parts and breakdowns actually seems to be aligned to
   // the left for some reason, well everything else has this section aligned to the

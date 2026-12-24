@@ -27,7 +27,7 @@ What a script can judge, and therefore what is here:
   1. a heading that ends with a period (none should)
   2. capital after a colon in a heading (should be lowercase)
   3. attributive "12 volt" (should be "12-volt") vs the bare measurement, which stays
-  4. diligence / authenticity-selling phrases (Ty's hard rule: never sell authenticity)
+  4. diligence / authenticity-selling phrases (T's hard rule: never sell authenticity)
   5. a manufacturer named in the body with no entry in the Sources list
 
 What it CANNOT judge, and deliberately does not pretend to:
@@ -47,7 +47,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # ---------------------------------------------------------------- rules
 
-# Ty's rule is "never sell authenticity". These are the shapes that keep appearing.
+# T's rule is "never sell authenticity". These are the shapes that keep appearing.
 # The first entry is the verbatim sentence that was on 17 guides. The rest are the PARAPHRASES
 # that survived a literal sweep: about.html said the same thing twice in different words
 # ("get updated when real-world data changes", "get rewritten when the facts change"), which is
@@ -82,7 +82,7 @@ DILIGENCE = [
 
 # SELF-REFERENTIAL COPY: sentences about the page rather than the subject.
 #
-# Ty, 2026-09-23: "we need to clear up justifying statements like this 'Oregon has the most
+# T, 2026-09-23: "we need to clear up justifying statements like this 'Oregon has the most
 # listings. Washington and California cover the counties along the Oregon line so far.' theres
 # just no need to put these types of defensive justifying statements scattered all over."
 #
@@ -271,7 +271,7 @@ def check_page(path):
     for level, txt in headings(html):
         if txt.endswith("."):
             findings.append(("heading", "ends with a period (no heading should)", txt))
-        # CAPITAL after a colon, per Ty's final ruling 2026-09-23: mirror the big sites, and
+        # CAPITAL after a colon, per T's final ruling 2026-09-23: mirror the big sites, and
         # Google's own developer style guide says "capitalize... the first word in a subheading
         # after a colon". This rule briefly pointed the other way; it is back, and the lowercase
         # pass that ran in between was reverted by re-running normalize-house-style.py.

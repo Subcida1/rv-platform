@@ -2,7 +2,7 @@
 # ============================================================
 # gh-failures.sh -- has anything failed on this repository that nobody has looked at?
 #
-# WHY THIS EXISTS. Ty, 2026-10-10, holding a GitHub email: "just got a all jobs have failed email
+# WHY THIS EXISTS. T, 2026-10-10, holding a GitHub email: "just got a all jobs have failed email
 # from github, we should set up a way for you to intercept and see these so you always know when it
 # happens." He is right that it should not depend on his inbox. Four pushes went red on main in the
 # 24 hours before that, and the two most recent were caught only because he forwarded the email:
@@ -10,9 +10,9 @@
 #   38117833895  manuals: the recalls page now starts with the lookup    dash rule, homepage figures
 #   38117652729  tool: an RV recall lookup that starts with the VIN      dash rule, homepage figures
 #   38103343139  furnace guide: cut the invented cross-section            (verify.py)
-#   38103209251  Design audit pass from Ty's live front-page review       (verify.py)
+#   38103209251  Design audit pass from T's live front-page review       (verify.py)
 #
-# A red main is not cosmetic on this site: pages deploy from it, and every failure sends Ty an
+# A red main is not cosmetic on this site: pages deploy from it, and every failure sends T an
 # email, which is exactly how a person learns to ignore the one that matters.
 #
 # WHAT IT DOES. Lists every failed run of the `checks` workflow on origin's default branch in the

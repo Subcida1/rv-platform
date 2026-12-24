@@ -1,6 +1,6 @@
 # Spec — the clogged black tank: the rescue page
 
-**Status:** reading done (W3, opened 2026-10-10); thesis ruled by Ty 2026-10-15: *"build BOTH
+**Status:** reading done (W3, opened 2026-10-10); thesis ruled by T 2026-10-15: *"build BOTH
 black-tank guides, as separate pages: a black-tank-clogged rescue guide and a black-tank
 maintenance guide."* This spec is the rescue page. **One reading item is still owed before a
 draft** (the paper/use question, below).
@@ -35,7 +35,7 @@ driving it, poking it, or chemically forcing it.
 
 ## The line the page draws (DIY vs call a tech)
 
-Ty's ruling leaves this line to the spec. It is drawn by what the reader can do safely with
+T's ruling leaves this line to the spec. It is drawn by what the reader can do safely with
 what is in the coach, and by what the makers document:
 
 **On the page, as DIY:**
@@ -113,5 +113,5 @@ document centre remains unread (JavaScript index); it is optional for the draft,
 - The page joins the guides hub under the same section as the two black-tank guides
   (`_data/guide-systems.json`: `sanitation-and-tanks`).
 - The black-tank part card takes this as its second guide once the two-guide renderer lands
-  (Ty's ruling: build it); until then the card keeps `rv-black-tank`.
+  (T's ruling: build it); until then the card keeps `rv-black-tank`.
 - Sources section: every link fetched and 200 before shipping; check-quotes.py clean.

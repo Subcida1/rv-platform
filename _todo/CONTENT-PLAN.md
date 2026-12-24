@@ -116,7 +116,7 @@ diagnostic, roof reseal guide) — each is a real page, but they build on the sa
 **15. A maintained RV wiki** or an equivalent structured reference, which the gap list names and which
 everything above would feed.
 
-## What needs Ty, and what does not
+## What needs T, and what does not
 
 **Needs him:** whether tools point at a retailer (affiliate revenue) or stop at the maker's part number;
 whether he will shoot the handful of identifying photographs (he lives in the unit, and these make the

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """check-spelling.py - British spellings and British terms in copy we publish.
 
-Ty, 2026-10-11: the American-voice pass ran by reading 45 pages by hand, and it did not finish.
+T, 2026-10-11: the American-voice pass ran by reading 45 pages by hand, and it did not finish.
 A scan of the live site after it closed still found "aluminium" in six places, "licence" in the
 footer of every page, "colour", "labour", "fibre" and "petrol". Nothing in the build checked for
 any of it, so the residue was invisible until a person read the page. This is the machine half:
@@ -158,7 +158,7 @@ def published_files():
 
 # --- the provenance strip, matching verify.py's without_provenance() in intent ---------------
 # A directory page carries three things that are the BUSINESS's words rather than ours: its
-# trading name (`n`) and the sentences copied from its own site (`evidence`). Ty's ruling on the
+# trading name (`n`) and the sentences copied from its own site (`evidence`). T's ruling on the
 # banned-word rule applies here unchanged -
 # "this is a listing not us speaking" - so a business called "Centre City RV" or one that
 # "specialises in gel coat colour matching" must not fail a house-style gate. Only the strings

@@ -154,7 +154,7 @@ rebuilds the ItemList), `build-shell.mjs`, **sitemap by hand** then `--write`, s
    makers, so the page compares two documents rather than asserting one number.
 5. **No photograph.** Nothing here needs one.
 
-## 12. The independent pass, 2026-09-24 (bridge lane, JOB-20260924-1650, pasted by Ty)
+## 12. The independent pass, 2026-09-24 (bridge lane, JOB-20260924-1650, pasted by T)
 
 **Verdict: CORRECTIONS NEEDED, and it was the most useful of this page's reviews.** It confirmed all three sources
 with quoted text, and it independently checked the page's one piece of arithmetic - the "roughly a volt" lift -
@@ -183,7 +183,7 @@ lane has produced a clean, useful pass.
 
 ### What was rejected, with reasons
 
-- Its first "diligence" instance was **`Last reviewed: Sep 24, 2026.`** That is the fine print Ty ruled stays on
+- Its first "diligence" instance was **`Last reviewed: Sep 24, 2026.`** That is the fine print T ruled stays on
   every page on 2026-09-23, unaltered, with only its presentation changed. **Rejected.**
 - Its "unnamed authority" instance named no authority: *"The converter takes 120 volts from the pedestal and
   produces a regulated 12-volt supply"* is a description of what the box does, not a claim about who says so, and

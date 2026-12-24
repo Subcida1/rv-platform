@@ -30,7 +30,7 @@
   costs", "Related guides".
 - **#7 "zero links to /tools across all five" — CONFIRMED as a gap, RECORDED**, same as the last two
   rounds. `watts-to-amps` and `rv-converter-finder` are the natural fits.
-- **#8 "add FAQPage JSON-LD" — REFUTED, third time.** Removed by Ty's ruling on 2026-09-26 (commit
+- **#8 "add FAQPage JSON-LD" — REFUTED, third time.** Removed by T's ruling on 2026-09-26 (commit
   `7090671`); the doctrine says "Do not re-add it."
 
 ## Neo's about deep-dive, second rotation — verified 2026-10-12 (3 pages, 7 findings, no defects)
@@ -192,7 +192,7 @@ different things.
   template with the state name substituted, which is how 50 state pages stay consistent. Whether that
   is thin content is a search question rather than a defect, and it belongs with the standing
   directory SEO items rather than here.
-- **"Region taxonomy" — INTENTIONAL, sixth round.** VisitTheUSA's 6-region scheme, adopted on Ty's
+- **"Region taxonomy" — INTENTIONAL, sixth round.** VisitTheUSA's 6-region scheme, adopted on T's
   instruction.
 
 **Neo also withdrew two flags himself, both correctly:** the "9 orphaned states" read (the hub carries
@@ -312,7 +312,7 @@ tank. The "How to fix it" button makes a promise about the part on the card.
   field, which is real data rather than a render bug. The two that render twice carry a LIST of
   regions and render once per region they cover, which is the design.
 - **#6 "the region taxonomy mismatches the 'west to east' intro" — INTENTIONAL.** VisitTheUSA's
-  6-region scheme, adopted verbatim on Ty's instruction.
+  6-region scheme, adopted verbatim on T's instruction.
 
 ## Neo's parts deep-dive, third rotation — verified 2026-10-13 (4 findings: 1 fixed, 2 refuted, 1 recorded)
 
@@ -535,7 +535,7 @@ account for almost every finding.** The classes, so the next reader does not re-
 **Verified as already correct, no action:** the winter-card hrefs (all 5 resolve, titles match), the
 homepage counts ("Forty-two" = 42 cards, 47 = 47 files), the manuals-hub "110 documents across 94
 makers" (W17.1 measured this — the number is right), the region taxonomy (VisitTheUSA's 6-region
-scheme, adopted verbatim by Ty's instruction), `/parts` intro copy (there is a lede), `/parts`
+scheme, adopted verbatim by T's instruction), `/parts` intro copy (there is a lede), `/parts`
 coverage wording ("83 of them link..."), `manuals/start-here` under `/manuals/` (deliberate — it is
 the pinned "Start here" walkthrough), and the kicker labels (a subject taxonomy: Troubleshooting
 guide ×20, Winter guide ×5, Running gear guide ×3, etc.).
@@ -621,7 +621,7 @@ Counts verified: 22+23+18+16+14+25+16+14+9 = 157, matching "157 parts shown".
   50 cards across its 7 regions (Pacific 3, West 8, Southwest 4, Midwest 9, Southeast 13,
   Northeast 11, Alaska and Hawaii 2).
 - **#3 region taxonomy mismatch — INTENTIONAL.** VisitTheUSA's 6-region scheme, adopted verbatim on
-  Ty's instruction; see [[originrv-regions.md]].
+  T's instruction; see [[originrv-regions.md]].
 - **#4 "intro heading renders as 'RV REPAIR DIRECTORYMobile technicians…' with no space" — REFUTED.**
   `.dir-title-sub` is `display:block`; measured on the rendered page, the h1 text ends at y=289 and
   the sub starts at y=300 — an 11px gap, same left edge. The extractor strips the tags.
@@ -835,7 +835,7 @@ is also not seeing the card grids (items 2 and 3) or the styled badges (item 8).
   finding — *relatedness is plentiful, anchors are rare* — so it is a worklist item, not a mechanical
   sweep.
 - **#8 "add FAQPage JSON-LD to the five pages" — REFUTED, and this is the second time it has been
-  proposed.** FAQPage JSON-LD was **removed by Ty's own ruling on 2026-09-26** (commit `7090671`,
+  proposed.** FAQPage JSON-LD was **removed by T's own ruling on 2026-09-26** (commit `7090671`,
   24 blocks across 25 files, `sync-faq-schema.py` deleted and its gate removed from `verify.py`).
   The doctrine says **"Do not re-add it."** The FAQ rich result stopped appearing in Search
   2026-05-07 and its documentation was removed 2026-06-15. Neo proposed exactly this on 2026-10-02
@@ -946,7 +946,7 @@ Non-negotiables learned the hard way:
 
 ## Lane availability (2026-10-11 23:44 PDT)
 
-- **grok.com is OUT for about 22 hours** — it hit a usage limit (Ty, 23:44). It is also the lane that
+- **grok.com is OUT for about 22 hours** — it hit a usage limit (T, 23:44). It is also the lane that
   went `stalled` mid-batch and silently held three jobs. Do not dispatch to grok until that window
   passes; a job sent to it will sit.
 - Healthy and used successfully tonight: **chatgpt.com**, **chat.qwen.ai**. aistudio.google.com and

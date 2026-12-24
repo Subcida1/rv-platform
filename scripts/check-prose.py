@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Prose that explains itself instead of informing the reader.
 
-WHY THIS EXISTS. Ty, 2026-10-06: "Some sections just feel odd, like the content is trying to
+WHY THIS EXISTS. T, 2026-10-06: "Some sections just feel odd, like the content is trying to
 sell the reasoning, instead of understanding the user is already there and there's nothing left
 to sell, just provide the information." Two real examples, both from the tools index:
 
@@ -86,7 +86,7 @@ STRICT = (
      r"\bit is worth keeping them apart\b",
      "arguing that the page's method is sound to a reader who is already using it"),
 
-    # ADDED 2026-10-13 from the start-here sourcing pass. Ty's standing rule is "name the source or
+    # ADDED 2026-10-13 from the start-here sourcing pass. T's standing rule is "name the source or
     # cut the sentence; never narrate the search that failed", and this shape keeps coming back in
     # new prose: a fact handed to a party the page cannot point to. It cost a hand-sweep on
     # 2026-09-23 (nine instances across five guides) and another on start-here on 2026-10-13.
@@ -143,7 +143,7 @@ NOTED = (
     # That one is correct as it stands and must NOT be swept: house style is that
     # a quoted source wins over our prose rules. Strip quotes before matching
     # before you widen this rule.
-    # ADDED 2026-10-16, from Ty reading the dump-station etiquette: "we dont wanna make them
+    # ADDED 2026-10-16, from T reading the dump-station etiquette: "we dont wanna make them
     # anxious or feel rushed." A page that puts a clock on the reader is the failure shape --
     # the courtesy is real, the pressure is not. NOTED because "quickly" and "hurry" have honest
     # uses ("the water drains quickly"), so only the reader-directed forms fire.
@@ -159,14 +159,14 @@ NOTED = (
     # ADDED 2026-10-12 from a sitewide pass on the trust-claim shape. The guides hub said "Find
     # the fault in order, with real voltage tables" and the 12-volt guide carried it in three meta
     # tags. The defect is the adjective: calling OUR tables the real ones says the others are not,
-    # which is the authenticity-selling shape Ty named ("never sell authenticity, just be good"),
+    # which is the authenticity-selling shape T named ("never sell authenticity, just be good"),
     # and it is an argument rather than information.
     # NOTED, not STRICT, on purpose: "the real numbers on your label" is good prose, so the
     # adjective is only wrong in some contexts and a gate here would argue with correct writing.
     ("authenticity-adjective",
      r"\bwith real \w+|\breal (?:voltage|maker|industry)\s+(?:tables|charts|numbers|figures|data)\b",
      "calling our figures the authentic ones implies the others are not, which is selling rather than telling"),
-    # ADDED 2026-10-13, from Ty reading the outlets guide: "'and the first two are free to check:'
+    # ADDED 2026-10-13, from T reading the outlets guide: "'and the first two are free to check:'
     # is pure ai fluff... The pattern seems to be: Say the thing here, which is why its RV related
     # here. Just spit out the content." The clause this catches is about the READER - why the fact
     # is useful, cheap, or worth their attention - rather than about the thing itself. That is the
@@ -220,7 +220,7 @@ def excess_hits(text):
     return found
 
 
-# BRAND-REPEAT DENSITY. Added 2026-10-16 from Ty reading the sensor guide: "Less branding you
+# BRAND-REPEAT DENSITY. Added 2026-10-16 from T reading the sensor guide: "Less branding you
 # reference Thetfords so much around this area pls reduce it heavily here" and "we need to avoid
 # repetitive sayings." The mechanical sweep removed the "X's own Y" family; this measures the
 # other half -- one maker's name repeated inside a single section, which reads as promotion
@@ -390,7 +390,7 @@ def self_test():
         ("unnamed-authority",
          "Visible mold over about 10 square feet is the usual threshold between a do-it-yourself "
          "clean and professional remediation."),
-        # verbatim from the dump-station etiquette before Ty's correction, 2026-10-16
+        # verbatim from the dump-station etiquette before T's correction, 2026-10-16
         ("time-pressure",
          "A dump station is a shared facility, and its etiquette is mostly about the next person: "
          "be mindful of the time, because a line forms fast on a travel day."),

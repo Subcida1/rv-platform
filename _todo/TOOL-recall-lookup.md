@@ -146,7 +146,7 @@ hand-maintained make-name map and any curated maker-lookup links — not the rec
 adds one generated file (`assets/js/recalls-ca.js` or equivalent) rebuilt by a scheduled script, and the
 tool reads it like any other asset.
 
-## Open questions for Ty
+## Open questions for T
 
 1. **Is `manuals/recalls.html` the right home, or does this deserve its own tool page?** My read: upgrade
    the page in place and add a card on `tools/index.html` that deep-links to it, so the answer lives where

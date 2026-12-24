@@ -42,7 +42,7 @@ HOW TO WORK HERE (this repository has rules that cost real time if skipped):
 - New pages must be registered where the repo expects it (see how existing tool pages are declared in
   `scripts/build-search-index.py` and the targets registry), and prose pages go through
   `python3 scripts/verify-content.py` if they carry verified claims.
-- Photographs: free-licence only with provenance recorded, or ask for one of Ty's own. There is a
+- Photographs: free-licence only with provenance recorded, or ask for one of T's own. There is a
   pattern to follow in `scripts/fetch-state-photos.py`.
 
 DEFINITION OF DONE: both pages exist, read as reference rather than marketing, cite the makers for every

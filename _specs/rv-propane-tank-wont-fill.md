@@ -150,7 +150,7 @@ Every claim is tied to a document fetched and read on 2026-10-15, with the quota
 - **The OWED block was a gate, and it closed by reading the publisher.** T8 to T12 were held until PHMSA's own text was read, which the Wayback Machine copy provided; the citation still points at PHMSA. The same rule as the 70 Series manual on the detector page: a search index is a lead, not a source. And where no source could be found at all, the claim was cut rather than carried on an industry site.
 - **T17 and T18 are cut, and the section is reshaped.** The valve contains three devices with three jobs; the page describes those and does not make flow-direction claims it cannot source.
 
-## 12. Open decisions for Ty — this is the gate
+## 12. Open decisions for T — this is the gate
 
 1. **Does the generator half belong on this page?** It is the third thing the scan named and it has the best sourcing of anything here (Cummins Onan's own consumption tables), but it is a different question from a tank that will not fill. Recommendation: **keep it**, because the two are the same tank and the reader who is short of propane is asking both.
 2. **How far into requalification does the page go?** The regulation runs to a table with five-, ten- and twelve-year periods decided by cylinder specification, service and test method. Recommendation: **the three periods and what decides them, not the table**, and point at the collar stamp as the thing to read.
