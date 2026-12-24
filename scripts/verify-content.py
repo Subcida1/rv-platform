@@ -182,8 +182,16 @@ def visible_text(raw):
     return re.sub(r"\s+", " ", txt).strip()
 
 
-def digest(raw):
-    return hashlib.sha256(visible_text(raw).encode("utf-8")).hexdigest()[:16]
+def digest(raw, extra=""):
+    return hashlib.sha256((visible_text(raw) + extra).encode("utf-8")).hexdigest()[:16]
+
+
+def own_words(rel):
+    """Our recall titles show inside the feed marks, so they are hashed from the data file."""
+    if rel != "manuals/forest-river.html":
+        return ""
+    data = json.loads((ROOT / "_data/brand-hubs/forest-river.json").read_text(encoding="utf-8"))
+    return json.dumps(data["titles"], sort_keys=True)
 
 
 # ---------------------------------------------------------------------------
@@ -308,7 +316,7 @@ def main():
         print("FAIL  <!--feed--> hides words from this gate and is not allowed on: %s" % ", ".join(stray))
         return 1
     man = load()
-    live = {str(p.relative_to(ROOT)): digest(p.read_text(encoding="utf-8"))
+    live = {str(p.relative_to(ROOT)): digest(p.read_text(encoding="utf-8"), own_words(str(p.relative_to(ROOT))))
             for p in pages()}
 
     if "--stamp-claims" in sys.argv:

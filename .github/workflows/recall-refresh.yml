@@ -59,8 +59,9 @@ jobs:
             echo "The weekly read of the federal recall list. No AI wrote or checked this text: it is the federal report's own."
             echo "The list on the live page hides itself if nothing is published within 14 days."
             echo
+            echo "Before saying yes, look at 'left out as not an RV' and 'on no model card' below (0 is normal)."
             echo '```'
-            grep -v "^on no model card" "$RUNNER_TEMP/refresh.log"
+            cat "$RUNNER_TEMP/refresh.log"
             echo '```'
           } > "$RUNNER_TEMP/body.md"
           if [ -n "$(gh pr list --head "$BRANCH" --state open --json number -q '.[].number')" ]; then
