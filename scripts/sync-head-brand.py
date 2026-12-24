@@ -157,6 +157,9 @@ for page in pages:
     html = PREPAINT_RE.sub("", html)
     html = html.replace("</head>", PREPAINT + "\n</head>", 1)
 
+    if 'name="robots"' not in html:
+        html = html.replace("</head>", C.ROBOTS + "\n</head>", 1)
+
     if "og-default.png" not in html:
         if OG_ANCHOR not in html:
             raise SystemExit("no og:site_name anchor in %s" % rel)
@@ -169,9 +172,10 @@ for page in pages:
     # changed measurement ID replaces rather than stacks. When GA4_ID is empty the
     # builder returns "" and the page is left alone; verify.py then fails the build
     # if any page still carries a tag, so a half-finished removal cannot pass.
-    stripped = C.GA4_BLOCK_RE.sub("", html)
-    if stripped != html:
-        html = stripped
+    # A tag that already has the current ID stays as it is: the recall lookup customises its tag so
+    # a VIN in the address never reaches analytics, and rewriting it removed that (2026-12-23).
+    if not (C.GA4_ID and C.GA4_ID in html):
+        html = C.GA4_BLOCK_RE.sub("", html)
     if C.GA4_ID and C.GA4_ID not in html:
         if HEAD_ANCHOR not in html:
             raise SystemExit("no </head> in %s" % rel)

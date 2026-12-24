@@ -34,6 +34,16 @@ with tempfile.TemporaryDirectory() as d:
                                     + "<!-- nav:start -->new menu<!-- nav:end -->\n")
     git(d, "commit", "-qam", "x")
     chrome = pagedates.substantive("p.html", shas[2], git(d, "rev-parse", "HEAD"))
+    base = git(d, "rev-parse", "HEAD")
+    (Path(d) / "p.html").write_text('<meta name="robots" content="max-image-preview:large">\n'
+                                    + PAGE % ("1111bbbb", "Jan 2, 2026", 'Turn the <a href="/guides/x">gas</a> and power off.')
+                                    + "<!-- nav:start -->new menu<!-- nav:end -->\n")
+    git(d, "commit", "-qam", "x")
+    linked = pagedates.substantive("p.html", base, git(d, "rev-parse", "HEAD"))
+    base = git(d, "rev-parse", "HEAD")
+    (Path(d) / "p.html").write_text((Path(d) / "p.html").read_text().replace("/guides/x", "/guides/y"))
+    git(d, "commit", "-qam", "x")
+    repointed = pagedates.substantive("p.html", base, git(d, "rev-parse", "HEAD"))
     committed = pagedates.commit_date("p.html")
     kept = pagedates.page_date("p.html", '{"dateModified":"2999-01-01"}')
     moved = pagedates.page_date("p.html", '{"dateModified": "2000-01-01"}')
@@ -47,7 +57,9 @@ print("  sitemap keeps a newer lastmod on a page with no date of its own: %s (wa
 print("  stamp and date only counts as a change: %s (want False)" % stamp)
 print("  wording change counts as a change: %s (want True)" % words)
 print("  header or footer rebuild counts as a change: %s (want False)" % chrome)
+print("  robots tag or internal link counts as a change: %s (want False)" % linked)
+print("  repointed internal link counts as a change: %s (want True)" % repointed)
 print("  a newer date on the page is kept: %s (want 2999-01-01)" % kept)
 print("  an older date on the page moves up: %s (want %s)" % (moved, committed))
-sys.exit(0 if (not stamp and words and not chrome
+sys.exit(0 if (not stamp and words and not chrome and not linked and repointed
                and hub_kept and kept == "2999-01-01" and moved == committed) else 1)

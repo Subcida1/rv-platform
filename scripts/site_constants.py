@@ -212,6 +212,9 @@ PREPAINT = """<script>(function(){try{var m=localStorage.getItem('rv-mode');
 if(m!=='dark'&&m!=='light'){m=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
 document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>"""
 
+# Lets Google show a large image beside a result. Pages that say noindex keep their own robots tag.
+ROBOTS = '<meta name="robots" content="max-image-preview:large">'
+
 # The three stops of the retired sunset gradient, banned from the generated
 # brand assets. They now live only in style.css :root and in the red-as-meaning
 # diagrams inside the guides, never in an icon or a favicon.

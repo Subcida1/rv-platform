@@ -176,13 +176,14 @@ def head(title, desc, canonical, schemas):
   <meta name="twitter:description" content="{desc}">
 {ld}
 {prepaint}
-{ga4}</head>
+{ga4}{robots}
+</head>
 <body class="g-theme-mist">
   <div id="site-nav"><!-- nav:start --><!-- nav:end --></div>
  <main id="main">
 """.format(canonical=canonical, title=esc(title), desc=esc(desc), site=SITE, ld=ld,
            theme_light=C.THEME_COLOR, theme_dark=C.THEME_COLOR_DARK,
-           prepaint=C.PREPAINT, ga4=C.ga4_block("  "))
+           robots=C.ROBOTS, prepaint=C.PREPAINT, ga4=C.ga4_block("  "))
 
 
 def foot(script):
