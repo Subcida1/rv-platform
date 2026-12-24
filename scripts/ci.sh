@@ -98,6 +98,7 @@ step_always "profile sweep: reaps leftovers, spares live runs" \
 # ---------------------------------------------------------------- 1. our own gates
 step "check-checklists.py: no checklist asks what a given RV type cannot have" python3 scripts/check-checklists.py
 step "verify.py: the site's own checks"        python3 scripts/verify.py
+step_always "stage-site.py --check: every tracked file is published or named as left out" python3 scripts/stage-site.py --check
 step_always "verify-content.py: verdicts still match the pages they cover" \
                                                python3 scripts/verify-content.py --strict
 step "build-shell.mjs --check: nav and footer are in the HTML" \

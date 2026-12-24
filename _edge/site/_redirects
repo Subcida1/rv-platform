@@ -1,0 +1,7 @@
+# Keeps the folder redirects permanent (301). Without these the storage sends 307.
+/checklists /checklists/ 301
+/directory /directory/ 301
+/guides /guides/ 301
+/manuals /manuals/ 301
+/parts /parts/ 301
+/tools /tools/ 301
