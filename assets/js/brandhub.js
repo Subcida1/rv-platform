@@ -185,20 +185,20 @@ const draw=()=>{
   const g=$('bh-mine');
   g.hidden=!cur;
   if(!cur)return;
-  const x=cur,y=x.y.split('-'),last=y[y.length-1];
+  const x=cur,y=x.y.split('-'),last=y[y.length-1],direct=x.u.includes('/guide/');
   let recalls=`<p class="bh-small">Our recall list is out of date, so it is hidden. <a class="link" href="https://www.nhtsa.gov/recalls">Check the federal recall site</a>.</p>`;
   if(!stale){
     const n=x.r.length,m=x.fr.length;
     const fold=ids=>ids.slice(0,3).map(i=>D.recalls[i]).join('')+(ids.length>3?`<details class="bh-more"><summary>Show ${ids.length-3} more</summary>${ids.slice(3).map(i=>D.recalls[i]).join('')}</details>`:'');
     recalls=`<h3>${n?`${n} recall${n>1?'s':''} since 2023 name${n>1?'':'s'} this line`:'We found no recall since 2023 naming this model'}</h3>
-      <p class="bh-small">Reports use different names and cover only some units, so this is not an all-clear. Ask Forest River or your dealer to check your VIN. <a class="link" href="/tools/rv-recall-lookup">Look up recalls</a>.</p>${fold(x.r)}
+      <p class="bh-small">Reports use different names and cover only some units, so this is not an all-clear. Recalls before 2023, and ones filed by parts or chassis makers, are not listed. Ask Forest River or your dealer to check your VIN. <a class="link" href="/tools/rv-recall-lookup">Look up recalls</a>.</p>${fold(x.r)}
       ${m?`<h3>${m} ${n?'more ':''}name${m>1?'':'s'} the ${esc(x.f)} family</h3><p class="bh-small">These may or may not include your model.</p>${fold(x.fr)}`:''}`;
   }
   // the same recall can also be in the latest-ten list below, so drop the ids here
   recalls=recalls.replace(/ id="r-[^"]*"/g,'');
   g.innerHTML=`<div class="bh-scene"><h2>${esc(x.n)}</h2><p>${x.b===x.n?'':esc(x.b)+'. '}Manuals for ${y.length>1?y[0]+' to '+last:y[0]}</p>${pic(x.t,label(x.t))}<p class="bh-from">Drawing shows the type, not your exact model</p></div>
-    <div class="bh-acts"><a class="btn btn-primary" href="${esc(x.u)}" target="_blank" rel="noopener">Open the ${esc(x.n)} Manual</a>
-    <p class="bh-small">Opens the ${last} manual on Forest River's site. No sign-up.</p>${recalls}</div>`;
+    <div class="bh-acts"><a class="btn btn-primary" href="${esc(x.u)}" target="_blank" rel="noopener">${direct?'Open':'Find'} the ${esc(x.n)} Manual</a>
+    <p class="bh-small">${direct?`Opens the ${last} manual on Forest River's site. No sign-up.`:`Opens Forest River's manual site. Pick ${last}, then your model.`}</p>${recalls}</div>`;
 };
 const pick=i=>{const x=hits[i];if(!x)return;cur=x;type=x.t;shut();inp.blur();draw();
   if(window.gtag)window.gtag('event','tool_result',{tool:'forest-river-manuals'});};

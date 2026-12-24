@@ -37,6 +37,13 @@ TYPES = [("travel-trailer", "Travel trailer"), ("fifth-wheel", "Fifth wheel"),
 NOT_A_FAMILY = {"Blue", "Campsite", "Cedar", "Cross", "Freedom", "No", "River", "Trail", "Work"}
 ALIASES = {"No Boundaries": "NOBO", "Evo": "Stealth (?:EVO|Evo)"}
 NOT_RV = re.compile(r"Rockport|[Cc]argo [Tt]railers|Cargo Mate|\b[Bb]us(es)?\b")
+# Names that are also everyday words match only when capitalised.
+ORDINARY = {"Acclaim", "Alta", "Beyond", "Encore", "Euro", "Force", "Fury", "Impression",
+            "Navi", "Nova", "Orion", "Pause", "Pixel", "Prism", "Pursuit", "Remote", "Rev",
+            "Rogue", "Spirit", "Surveyor", "Vibe"}
+# Palomino's lines. Some reports name only "Palomino", and several of these are filed
+# on the manual site under Forest River, so the brand field cannot be used.
+PALOMINO = ("Backpack", "PaloMini", "Puma", "Real-Lite", "Revolve", "Rogue", "SolAire")
 HOTLINES = {"888-327-4236", "800-424-9153"}
 DANGERS = {"Fire": "Fire or gas explosion", "Crash": "Crash",
            "Fall or hit": "Falls and other injuries", "Bad air": "Sewer gas or carbon monoxide",
@@ -66,6 +73,8 @@ def patterns(model):
     """(names that mean this model line, family names that only might)."""
     base = re.sub(r"( (Camping Trailer|Truck Camper|Series|Edition|Toy Hauler|Destination))+$", "", model)
     own = "|".join(forms(part) for part in base.split("/"))
+    if base == "Shasta":
+        own = r"(?:%s)(?![\s-]*Ph(?:oe|eo)nix)" % own
     if base == "Stealth":
         own = r"(?:%s)(?![\s-]*(?:EVO|Evo))" % own
     if base in ALIASES:
@@ -76,8 +85,12 @@ def patterns(model):
     family = [f for f in family if f not in NOT_A_FAMILY]
     if base in ("Alpha Wolf", "Arctic Wolf"):
         family.append("Cherokee")
-    wrap = lambda p: re.compile(r"\b(?:%s)\b" % p)
-    return wrap(own), [(f, wrap(forms(f))) for f in family]
+    if base == "Shasta":
+        family.append("Shasta")
+    wrap = lambda p, name: re.compile(r"\b(?:%s)\b" % p, 0 if name in ORDINARY else re.IGNORECASE)
+    brand = ["Palomino"] if base.startswith(PALOMINO) else []
+    return (wrap(own, base), [(f, wrap(forms(f), f)) for f in family],
+            [(f, wrap(forms(f), f)) for f in brand])
 
 
 def refresh(data):
@@ -95,7 +108,7 @@ def refresh(data):
         if "Bus" in x["manufacturer"] or x["recall_type"] != "Vehicle":
             return False
         # a long list of lines can mention a cargo trailer too; keep it if any RV line is in it
-        return not NOT_RV.search(text) or any(own.search(text) for own, _ in pats.values())
+        return not NOT_RV.search(text) or any(p[0].search(text) for p in pats.values())
 
     rv = [x for x in rows if is_rv(x)]
     if len(rv) < 100:  # 156 on 2026-12-23; a short answer is a broken query, not good news
@@ -118,15 +131,26 @@ def refresh(data):
         }
     data["recalls"] = recalls
     for m in data["models"]:
-        own, family = pats[m["n"]]
-        m["r"] = [x["nhtsa_id"] for x in rv if own.search(x["defect_summary"])]
+        own, family, brand = pats[m["n"]]
+        # the remedy text sometimes names a line the summary leaves out
+        hit = lambda pat, x: (pat.search(x["defect_summary"])
+                              or re.search(pat.pattern, x["corrective_action"]))
+        m["r"] = [x["nhtsa_id"] for x in rv if hit(own, x)]
         m["f"], m["fr"] = None, []
         for name, pat in family:
             more = [x["nhtsa_id"] for x in rv
-                    if pat.search(x["defect_summary"]) and x["nhtsa_id"] not in m["r"]]
+                    if hit(pat, x) and x["nhtsa_id"] not in m["r"]]
             if more:
                 m["f"], m["fr"] = name, more
                 break
+        for name, pat in brand:
+            more = [x["nhtsa_id"] for x in rv
+                    if hit(pat, x) and x["nhtsa_id"] not in m["r"] + m["fr"]]
+            if more:
+                m["f"] = "%s or %s" % (m["f"], name) if m["f"] else name
+                m["fr"] = sorted(m["fr"] + more, key=list(recalls).index)
+    seen = {i for m in data["models"] for i in m["r"] + m["fr"]}
+    print("on no model card (%d): %s" % (len(recalls) - len(seen), " ".join(sorted(set(recalls) - seen))))
     data["checked"] = datetime.date.today().isoformat()
     head = {k: data[k] for k in ("checked", "warranty", "titles")}
     lines = json.dumps(head, indent=1)[:-2]
@@ -236,7 +260,7 @@ def page(data):
       </div>
 
       <h2 class="man-h2">Every model, by RV type</h2>
-      <p class="man-status">Coachmen, Dynamax, East to West, Palomino, Prime Time and Shasta are Forest River too, so their models are here. Each link opens the newest manual on Forest River's site. Older years are picked there.</p>
+      <p class="man-status">Coachmen, Dynamax, East to West, Palomino, Prime Time and Shasta are Forest River too, so their models are here. Most links open the newest manual on Forest River's site, where older years are picked. A few older lines open the site's model picker instead.</p>
       <div>{groups}</div>
 
       <h2 class="man-h2">Older than {since}, and warranty</h2>
@@ -249,7 +273,7 @@ def page(data):
 
       <div id="bh-recalls" data-checked="{checked}">
         <h2 class="man-h2">The 10 latest Forest River RV recalls</h2>
-        <p class="man-status">Recall repairs are usually free, though very old units can be excluded. Federal list read on {checked_long}. Forest River has filed {total} RV recalls since January 2023. Bus, cargo trailer and commercial truck recalls are left out. A count is not a rating: bigger makers file more.</p>
+        <p class="man-status">Recall repairs are usually free, though very old units can be excluded. Federal list read on {checked_long}. Forest River has filed {total} RV recalls since January 2023. Earlier ones are not shown, and parts and chassis makers file their own. Bus, cargo trailer and commercial truck recalls are left out. A count is not a rating: bigger makers file more.</p>
         <noscript><p class="man-status">This list was read on {checked_long}. If that was more than two weeks ago, check the <a class="link" href="https://www.nhtsa.gov/recalls">federal recall site</a>.</p></noscript>
         {latest}
         <h2 class="man-h2">What those {total} recalls warn about</h2>
@@ -289,12 +313,15 @@ def main():
     if "--refresh" in sys.argv:
         refresh(data)
     text, boot = page(data)
+    if "--check" not in sys.argv:
+        # the page's cache stamp is a hash of the data file, so that goes to disk first
+        BOOT.write_text(boot, encoding="utf-8")
+        text, boot = page(data)
     if "--check" in sys.argv:
         same = PAGE.exists() and skeleton(PAGE.read_text(encoding="utf-8")) == skeleton(text)
         same = same and BOOT.exists() and BOOT.read_text(encoding="utf-8") == boot
         print("brand page: %s" % ("in sync" if same else "differs from disk"))
         raise SystemExit(0 if same else 1)
-    BOOT.write_text(boot, encoding="utf-8")
     PAGE.write_text(text, encoding="utf-8")
     print("wrote %s (%d KB)" % (PAGE.relative_to(ROOT), len(text) // 1024))
 
