@@ -62,11 +62,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </nav>
 
 <h2 id="shutoff">Everything went dark, or the battery reads dead</h2>
-<p>The battery management system (BMS) may have disconnected the cells: voltage too low, current too high, cells too hot, or the cells are too cold to charge. Every source then reads nothing at the terminals.</p>
+<p>The battery management system (BMS) may have disconnected the cells: voltage too low, current too high, cells too hot, or cells too cold to charge. If they are fully disconnected, the terminals read near zero with every charger off.</p>
 <ol class="fix-steps">
 <li><b>Check the temperature first.</b> Lithium batteries should not be charged below freezing, 32°F (0°C), and many battery management systems block charging when the cells are that cold. A battery in a cold compartment can show a charge and still take none until it warms up.</li>
 <li><b>Check the Bluetooth app,</b> if the battery has one. It often shows the reason.</li>
-<li><b>Read the charger's output at its own terminals first.</b> A charger producing nothing means the fault is upstream of the battery. If it puts out 14 volts or more, switch the charger off and disconnect the battery's positive cable, then read across the battery posts. While the charger is connected the posts show the charger's voltage even if the BMS has opened, so that reading proves nothing. With the charger off, a reading near zero means the battery disconnected itself, and 12 volts or more means the cells are connected.</li>
+<li><b>Read the charger's output at its own terminals first.</b> A charger producing nothing means the fault is upstream of the battery. If it puts out 14 volts or more, switch the charger off and disconnect the battery's negative cable, then read across the battery posts. While the charger is connected the posts show the charger's voltage even if the BMS has opened, so that reading proves nothing. With the charger off, a reading near zero means the battery disconnected itself, and 12 volts or more means the cells are connected.</li>
 <li><b>Clear the cause and give it time on a charger.</b> Many BMS units reconnect by themselves. A bank that comes back after an hour on a charger was shut off.</li>
 </ol>
 <p>Battle Born's figures: recommended low voltage disconnect 10.5 volts, discharge cut-off 10 volts, high voltage cut-off 14.7 volts. A bank that went dark overnight on small loads was probably shut off by the BMS at its low limit, not damaged. These are Battle Born's numbers; check your battery's data sheet, since other brands set different limits and charge voltages.</p>
@@ -119,7 +119,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <h2 id="stop-and-call">Stop and call the battery maker or a technician if</h2>
 <ul>
-<li>The case is swollen or hot.</li>
+<li>The case is swollen or hot. Do not charge it.</li>
 <li>The battery will not reconnect after a few hours on a charger.</li>
 <li>The battery app shows a cell imbalance warning.</li>
 <li>It will not hold a charge and is still under warranty.</li>
