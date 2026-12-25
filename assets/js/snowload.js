@@ -35,6 +35,7 @@
 
  var PER_IN_DEPTH = 1.25;   // Keystone's 30 lb/sq ft stated as about two feet of snow: 30 / 24
  var PER_IN_WE = 5.2;       // the Weather Service's 62.4 lb/cu ft divided by 12
+ var REF_LOW = 20;          // Boxabl's stated roof figure, the lower of the two published ones
  var REF_RATING = 30;       // Keystone's stated roof figure, used for scale when no rating is entered
  /* Dec 18, 2026: FEMA P-957 (Snow Load Safety Guide, 2013): one foot of fresh snow weighs from
     3 lb/ft2 when light and dry to 21 lb/ft2 when wet and heavy. 21 / 12 = 1.75 per inch, the top of
@@ -183,12 +184,18 @@
      rows += '<div class="w-overall ' + r.cls + '"><span>What is on your roof</span><b>' + esc(r.verdict) + '</b>' +
        '<small>' + esc(note) + '</small></div>';
    } else {
-     rows += '<div class="w-overall ok"><span>What is on your roof</span><b>THE LOAD</b>' +
-       '<small>No rating entered, so here is the weight rather than a judgement about it.</small></div>';
+     // No rating: plain advice against the only two roof figures makers publish, never called the reader's own.
+     var worst = r.wetLoad !== null ? r.wetLoad : r.load;
+     var step = worst > REF_RATING ? ['bad', 'Clear the snow'] : (worst > REF_LOW ? ['warn', 'Clear it soon'] : ['ok', 'Lighter load so far']);
+     rows += '<div class="w-overall ' + step[0] + '"><span>What to do</span><b>' + step[1] + '</b><small>' +
+       (r.wetLoad !== null ? 'This could weigh up to ' + fmt(worst) + ' lb/ft\u00b2 if the snow is wet. ' : '') +
+       'Two makers publish a roof figure: ' + REF_RATING + ' lb/ft\u00b2 from Keystone and ' + REF_LOW + ' from Boxabl. ' +
+       'Yours may be built for less, so with no rating in your manual, clear snow early. ' +
+       '<a href="/tools/snow-load#clear">How to clear it safely</a>.</small></div>';
    }
 
    rows += '<div class="w-total"><span>Load carried</span><b>' + fmt(r.load) + ' lb/ft&#178;</b>' +
-     '<small>' + esc(fmt(r.qty, 1) + ' ' + r.unit) + ', on the flat figure</small></div>';
+     '<small>' + esc(fmt(r.qty, 1) + ' ' + r.unit) + ', for a flat roof. A sloped one carries slightly less.</small></div>';
 
    // Dec 18, 2026: the wet-snow end of the range, in depth mode, so one settled figure never
    // reads as the whole answer. Marked warn when wet snow would put the roof at or over the rating.
@@ -217,10 +224,6 @@
    rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>What you entered</b>' +
      '<span>' + esc(basisNote) + '</span></div>' +
      '<div class="v-val">' + esc(fmt(r.qty, 2) + ' ' + (r.mode === 'water' ? 'in of water' : 'in of snow')) + '</div></div>';
-
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>The load</b>' +
-     '<span>Carried as a flat figure. A sloped RV roof carries slightly less, so errs toward safety.</span></div>' +
-     '<div class="v-val">' + fmt(r.load) + ' lb/ft&#178;</div></div>';
 
    // ONE derived line, everything else folded away.
    rows += '<details class="w-how"><summary>How this is figured</summary>' +

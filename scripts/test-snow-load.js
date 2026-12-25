@@ -185,5 +185,12 @@ check('an empty depth keeps the prompt', load({ depth: '' }).html.indexOf('Enter
   check('the refusal names the limit', /120 inches or less/.test(load({ depth: '500' }).html));
 })();
 
+/* NO RATING: advice, not a label (Dec 25, 2026). Wet weight decides, against the two published figures. */
+check('4 inches with no rating is a lighter load', /Lighter load so far/.test(load({ depth: '4' }).html));      // wet 7
+check('14 inches with no rating says clear it soon', /Clear it soon/.test(load({ depth: '14' }).html));         // wet 24.5
+check('18 inches with no rating says clear the snow', /Clear the snow/.test(load({ depth: '18' }).html));       // wet 31.5
+check('and says the reader\'s own roof may be built for less', /Yours may be built for less/.test(load({ depth: '4' }).html));
+check('a typed rating still gives the verdict instead', !/What to do/.test(load({ depth: '18', rating: '40' }).html));
+
 console.log('\n' + (failed ? failed + ' failure(s)' : 'snow load calculator: all checks passed'));
 process.exit(failed ? 1 : 0);
