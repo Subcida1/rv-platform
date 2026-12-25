@@ -135,6 +135,9 @@ t('Front single and rear dual are set per axle', () => {
   assert.equal(r[1].perTire, 3000); assert.equal(r[1].minPsi, 80);   // 80 psi dual = 3,000
   assert.equal(r[1].psi, 90); assert.equal(r[1].placardNote, 'raised');
 });
+t('A third motorhome axle is asked about, never assumed dual', () => {
+  assert.equal(one({ tireId: 'mh275-70r225', range: 'H', marginPct: 0 }, { method: 'axle', axle: 10000, dual: null }).ok, false);
+});
 t('245/70R19.5 dual uses the lower Toyo load at 95 psi', () => {
   assert.equal(one({ tireId: 'mh245-70r195', range: 'G', dual: true, marginPct: 0 }, W(7800, 7800)).psi, 100); // 3,900 > 3,860
 });

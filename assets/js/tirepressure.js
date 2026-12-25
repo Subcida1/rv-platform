@@ -110,6 +110,7 @@
   function axleResult(opts, axle) {
     var tire = findTire(opts.tireId);
     if (!tire) return { ok: false, error: 'Pick your tire size.' };
+    if (axle.dual === null && tire.dual) return { ok: false, error: 'Pick how many tires are on each side of this axle.' };
     var dual = !!(axle.dual === undefined ? opts.dual : axle.dual) && !!tire.dual;
     var rows = usableRows(tire, opts.range, dual);
     if (!rows || !rows.length) return { ok: false, error: 'Pick the load range printed on your tire.' };
@@ -272,8 +273,12 @@
           '<input type="text" id="tpl-a' + i + '" data-axle="' + i + '" data-side="axle" inputmode="numeric" autocomplete="off" placeholder="4700" value="' + esc(v.axle || '') + '"></div></div>';
       }
       if (pairs) {
-        var two = v.dual === undefined ? (tire.kind === 'MH' && i > 0) : v.dual;
-        html += '<label class="check-field"><input type="checkbox" id="tpl-d' + i + '"' + (two ? ' checked' : '') + '> Two tires on each side (duals)</label>';
+        // Front is single and the drive axle is dual. A third axle can be either, so it is asked, never assumed.
+        var two = v.dual == null ? (tire.kind === 'MH' && i > 0 ? (i === 1 ? true : null) : false) : v.dual;
+        html += '<div class="field"><label for="tpl-d' + i + '">Tires on each side of this axle</label><select id="tpl-d' + i + '">' +
+          (two === null ? '<option value="">Pick one or two</option>' : '') +
+          '<option value="1"' + (two === false ? ' selected' : '') + '>One</option>' +
+          '<option value="2"' + (two ? ' selected' : '') + '>Two (duals)</option></select></div>';
       }
       html += '</div>';
     }
@@ -292,7 +297,7 @@
       var a = { method: m === 'wheels' ? 'wheels' : 'axle' };
       if (m === 'wheels') { a.left = ($('tpl-l' + i) || {}).value || ''; a.right = ($('tpl-r' + i) || {}).value || ''; }
       else a.axle = ($('tpl-a' + i) || {}).value || '';
-      if ($('tpl-d' + i)) a.dual = $('tpl-d' + i).checked;
+      if ($('tpl-d' + i)) a.dual = $('tpl-d' + i).value ? $('tpl-d' + i).value === '2' : null;
       if (kind() === 'MH') a.placardPsi = i === 0 ? placard.value : placard2.value;
       list.push(a);
     }
@@ -322,6 +327,10 @@
         'Take weight off, move it off the heavy side or axle, or fit a tire with a higher load range or a bigger size that suits your wheels. ' +
         '<a href="/tools/tire-pressure-by-load#over">What to do</a>', 'Over capacity');
     }
+    if (r.placardNote === 'above') {
+      return row('bad', name, 'Your RV\'s tire sticker shows more air than this tire\'s ' + r.maxPsi + ' psi maximum, so the sticker was likely written for a different tire. ' +
+        'Check the numbers you typed, then have a tire shop check that these tires fit your RV.', 'Check tires');
+    }
     lines.push(tireWord + ' carries about ' + fmt(r.perTire) + ' lb' + (r.estimated ? ' (estimated)' : '') + '.');
     lines.push('At ' + r.psi + ' psi the table rates each tire for ' + fmt(r.placardNote === 'raised' ? rowAt(r) : r.psiLbs) + ' lb, ' + reserve(r) + ' percent more than it carries.');
     if (r.status === 'ok' && r.minPsi < r.psi && r.placardNote !== 'raised') lines.push('The bare minimum for this weight is ' + r.minPsi + ' psi. The rest is your ' + r.marginPct + ' percent margin.');
@@ -329,7 +338,6 @@
     if (tbl.length && r.psi === tbl[0].psi) lines.push('That is the lowest pressure in the maker\'s table. These tires have plenty of capacity for this weight.');
     if (r.status === 'thin') lines.push('That is less than the ' + r.marginPct + ' percent margin you asked for, even at the ' + r.maxPsi + ' psi maximum. Lighten the load or consider a higher load range.');
     if (r.placardNote === 'raised') lines.push('Raised to match your RV\'s tire sticker, which the pressure should never go below.');
-    if (r.placardNote === 'above') lines.push('Your RV\'s tire sticker shows more than this tire\'s ' + r.maxPsi + ' psi maximum. The sticker was likely written for a different tire. Check with a tire shop.');
     lines.push('Never above ' + r.maxPsi + ' psi on this tire, or the limit on your wheels or valve stems if that is lower.');
     return row(r.status === 'ok' ? 'ok' : 'warn', name, lines.join(' '), r.psi + ' psi');
   }
@@ -355,6 +363,11 @@
     var n = res.length;
     if (over) {
       html += '<div class="w-total"><span>Result</span><b>Over capacity</b><small>At least one axle carries more than these tires can. Fix that before you drive.</small></div>';
+    } else if (res.some(function (r) { return r.placardNote === 'above'; })) {
+      html += '<div class="w-total bad"><span>Result</span><b>Tires don\'t match the sticker</b><small>The sticker calls for more air than these tires can hold, so there is no safe number to give.</small></div>';
+    } else if (good.length && good.length < n) {
+      // One axle's number is not the RV's number, so the headline waits for the rest.
+      html += '<div class="w-idle">Finish every axle to get the answer.</div>';
     } else if (good.length) {
       var hi = Math.max.apply(null, good.map(function (r) { return r.psi; }));
       var lo = Math.min.apply(null, good.map(function (r) { return r.psi; }));
@@ -400,6 +413,6 @@
     el.addEventListener('change', function () { buildAxles(); run(); });
   });
   document.getElementById('tpl-form').addEventListener('input', function (e) { if (e.target.tagName === 'INPUT') run(); });
-  document.getElementById('tpl-form').addEventListener('change', function (e) { if (e.target === dual || e.target === margin) run(); });
+  document.getElementById('tpl-form').addEventListener('change', function (e) { if (e.target === dual || e.target === margin || /^tpl-d\d/.test(e.target.id)) run(); });
   document.getElementById('tpl-form').addEventListener('submit', function (e) { e.preventDefault(); });
 })();

@@ -255,7 +255,7 @@
       if (state.matches.length > 1) {
         out += '<div class="panel panel-24"><h2 class="form-legend">'
              + String(state.matches.length) + ' match that</h2>'
-             + '<p class="body-15">They do not all take the same board, so check which one you have '
+             + '<p class="body-15">They may need a different board or jumper setting, so check which one you have '
              + 'before ordering.</p></div>';
       }
       // One match: the answer first, the warning straight after it. Several: the warning leads.

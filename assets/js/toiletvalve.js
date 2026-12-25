@@ -15,8 +15,7 @@
 (function () {
   'use strict';
 
-  /* The facts each answer can land on. `part` is null for a family whose number is not
-   * printed, so the renderer cannot accidentally show it. */
+  /* The facts each answer can land on. */
   var FAMILIES = {
     'dometic-300-400-gravity': {
       maker: 'Dometic',
@@ -38,7 +37,7 @@
       valvePlace: 'behind the cover on the foot pedal',
       sourceTitle: 'Dometic parts list, VacuFlush 5006',
       sourceUrl: 'https://environmentalmarine.com/content/pdfs/5006.pdf',
-      sourceNote: 'Dometic\u2019s own parts lists for every model above name 385314349 as the water valve kit. All of them are linked under Sources below.',
+      sourceNote: 'Dometic\u2019s own parts lists for every model above name 385314349 as the water valve kit (older SeaLand lists print it as 314349). All of them are linked under Sources below.',
       routeTitle: 'Dometic support',
       routeUrl: 'https://www.dometic.com/en-us/support',
       routeNote: 'Model not on that list? Check the number on your model label with Dometic before you order.'
@@ -151,11 +150,7 @@
   function familyHtml(id) {
     var f = FAMILIES[id];
     var rows = '';
-    if (f.part) {
-      rows += '<p class="body-15"><b>Part number ' + esc(f.part) + '</b>, the ' + esc(f.partName) + '.</p>';
-    } else {
-      rows += '<p class="body-15"><b>The ' + esc(f.partName) + '</b>, whose number Dometic can confirm from your model label.</p>';
-    }
+    rows += '<div class="w-total"><span>Part number</span><b>' + esc(f.part) + '</b><small>' + esc(f.maker) + ' ' + esc(f.partName.toLowerCase()) + '</small></div>';
     rows += '<p class="body-15"><b>' + esc(f.maker) + '</b>. ' + esc(f.name) + '.</p>';
     rows += '<p class="body-15"><b>Fits</b>: ' + esc(f.models) + '.</p>';
     rows += '<p class="body-15"><b>The valve sits</b> ' + esc(f.valvePlace) + '.</p>';

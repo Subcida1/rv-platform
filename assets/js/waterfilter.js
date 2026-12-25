@@ -222,6 +222,7 @@
       return '<div class="panel">\n' +
         '      <h3>' + itemName(f) + '</h3>\n' +
         (p.lines.length ? '      <p>' + p.lines.join(' ') + '</p>\n' : '') +
+        (f.connection ? '' : '      <p>The maker does not publish the thread, so check that it fits your hose before you buy.</p>\n') +
         (p.withheld.length ? '      <p>' + p.withheld.join(' ') + '</p>\n' : '') +
         // A ROW MAY NAME A SECOND MAKER PAGE FOR ITS NUMBER. The page that carries the figures is
         // not always the page that prints the model number (Hydro Life publishes the flow rate on
