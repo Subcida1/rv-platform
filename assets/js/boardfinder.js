@@ -23,6 +23,11 @@
     return String(s == null ? '' : s).toUpperCase().replace(/[^A-Z0-9]/g, '');
   }
 
+  /* "Norcold 1210" and "Dometic RM2652" are how people write it; the charts hold the number alone. */
+  function strip(s) {
+    return String(s == null ? '' : s).replace(/\b(dometic|norcold|onan|servel|dinosaur|model|board|part)\b/gi, ' ').trim();
+  }
+
   function core(s) {
     var m = norm(s).match(/\d{3,}/);
     return m ? m[0] : '';
@@ -49,6 +54,11 @@
       INDEX.push({ kind: 'norcold-model', key: r.model, label: r.model, maker: 'Norcold',
                    board: r.control, eyebrow: r.eyebrow, ranges: [], source: 'norcold' });
     }
+    for (i = 0; i < (DATA.norcold_by_part || []).length; i++) {
+      r = DATA.norcold_by_part[i];
+      INDEX.push({ kind: 'norcold-part', key: r.old, label: r.old, maker: 'Norcold',
+                   board: r.new, jumper: r.jumper, ranges: [], source: 'norcold' });
+    }
     for (i = 0; i < (DATA.onan || []).length; i++) {
       r = DATA.onan[i];
       INDEX.push({ kind: 'onan-part', key: r.old, label: r.old, maker: 'Onan',
@@ -70,7 +80,7 @@
 
   /* find(query) -> { matches, query }. Exact key first, then key prefix, then a shared numeric core. */
   function find(query) {
-    var q = norm(query), qc = core(query);
+    var bare = strip(query), q = norm(bare), qc = core(bare);
     if (!q) return { matches: [], query: query };
     var exact = [], prefix = [], byCore = [], rows = index();
     for (var i = 0; i < rows.length; i++) {
@@ -98,6 +108,23 @@
     return { matches: uniq, query: query };
   }
 
+  var KIND = { 'dometic-part': 'Dometic board number', 'dometic-model': 'Dometic refrigerator',
+    'norcold-model': 'Norcold refrigerator', 'norcold-part': 'Norcold board number',
+    'onan-part': 'Onan generator board', 'servel-model': 'Servel refrigerator',
+    'ignitor-part': 'Igniter board' };
+
+  /* predict(text) -> the rows for the list under the box while the reader types. */
+  function predict(text) {
+    if (norm(strip(text)).length < 2) return [];
+    var seen = {}, out = [];
+    find(text).matches.forEach(function (m) {
+      if (seen[norm(m.label)] || out.length === 12) return;
+      seen[norm(m.label)] = 1;
+      out.push({ value: m.label, label: m.label, sub: KIND[m.kind] });
+    });
+    return out;
+  }
+
   function esc(s) {
     return String(s == null ? '' : s)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -121,6 +148,7 @@
     h += '<h2 class="form-legend">' + esc(label) + '</h2>';
     var what = r.kind === 'dometic-part' ? 'a Dometic board part number'
              : r.kind === 'norcold-model' ? 'a Norcold refrigerator model'
+             : r.kind === 'norcold-part' ? 'a Norcold control board number'
              : r.kind === 'servel-model' ? 'a Servel refrigerator model'
              : r.kind === 'onan-part' ? 'an Onan generator part number'
              : r.kind === 'ignitor-part' ? 'a part number from an appliance maker'
@@ -144,6 +172,11 @@
       h += '<p class="body-15"><b>' + esc(r.board) + '</b> replaces it.</p>';
     } else if (!(r.ranges && r.ranges.length)) {
       h += '<p class="body-15">The chart names no board for this model.</p>';
+    }
+
+    if (r.jumper) {
+      h += '<p class="body-15"><b>Set its jumper to ' + esc(r.jumper) + '.</b> This one board stands in for several '
+         + 'Norcold boards, and the jumper is what matches it to yours.</p>';
     }
 
     if (r.eyebrow) {
@@ -179,7 +212,7 @@
   function beforeHtml(matches) {
     var fridge = false;
     for (var i = 0; i < matches.length; i++) {
-      if (/dometic-model|norcold-model|servel-model|dometic-part/.test(matches[i].kind)) fridge = true;
+      if (/dometic-model|norcold-model|norcold-part|servel-model|dometic-part/.test(matches[i].kind)) fridge = true;
     }
     var h = '<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span><p class="body-15"><b>Before you open the appliance up:</b> switch it off, '
           + 'shut the propane off at the tank, unplug shore power and turn off the 12-volt supply. A control board '
@@ -195,28 +228,21 @@
   }
 
   function render(state) {
-    state = state || { step: 'idle' };
+    state = state || {};
 
     if (state.step === 'none') {
-      var h = '<div class="panel panel-24">';
-      h += '<h2 class="form-legend">Nothing in these charts for that</h2>';
-      h += '<p class="body-15">All four of Dinosaur\'s cross-reference charts were searched and none '
-         + 'names <b>' + esc(state.query) + '</b>. That is not the same as there being no '
-         + 'replacement:</p><ul>';
-      h += '<li>Dinosaur makes replacements for a defined set of boards, and a board outside that set '
-         + 'has no substitute to name. Its own chart is the authority, and it is linked below.</li>';
-      h += '<li>A model or part number is what these charts are keyed on, so a partial number may not '
-         + 'match. A refrigerator model is on the rating plate inside the door on most Dometic units '
-         + 'and on a tag in the fresh-food compartment on a Norcold; a generator part number is on the '
-         + 'part itself.</li>';
-      h += '<li>For a model these charts do not carry, the appliance maker\'s own parts list, or a dealer '
-         + 'given the model and serial number, names the board. The '
-         + '<a href="/guides/rv-refrigerator-not-cooling">refrigerator guide</a> covers what to check before '
-         + 'buying one.</li>';
-      h += '</ul>';
-      h += '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" '
-         + 'data-bf="reset">Start over</button></p></div>';
-      return h;
+      return '<div class="panel panel-24">'
+         + '<h2 class="form-legend">No match. Try the number on the board itself</h2>'
+         + '<p class="body-15">None of Dinosaur\'s four charts list <b>' + esc(state.query) + '</b>. That is '
+         + 'not the same as there being no replacement.</p><ul>'
+         + '<li><b>Newer Norcold refrigerators</b> are not listed by model. Turn the power and propane off, '
+         + 'find the control board on the back of the refrigerator, and type the number printed on it, like '
+         + '<b>621267</b>.</li>'
+         + '<li><b>Dometic:</b> check the model on the rating plate inside the door, like <b>RM 2652</b>.</li>'
+         + '<li><b>Still nothing?</b> The appliance maker\'s parts list, or a dealer given the model and serial '
+         + 'number, names the board.</li></ul>'
+         + '<p class="body-15">Before you buy one, the <a href="/guides/rv-refrigerator-not-cooling">refrigerator '
+         + 'guide</a> covers what else to check.</p></div>';
     }
 
     if (state.step === 'found') {
@@ -232,67 +258,91 @@
         state.matches[i].query = state.query;
         out += recordHtml(state.matches[i]);
       }
-      out += '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" '
-           + 'data-bf="reset">Start over</button></p>';
       return out;
     }
 
-    return '<div class="panel panel-24">'
-         + '<h2 class="form-legend">Your appliance or board</h2>'
-         + '<div class="field">'
-         + '<label for="bf-model">The model or part number you have'
-         + '<span class="req">*</span></label>'
-         + '<input id="bf-model" name="bf-model" type="text" autocomplete="off" spellcheck="false" '
-         + 'placeholder="RM 2652" aria-describedby="bf-model-help bf-result">'
-         + '<p id="bf-model-help" class="muted"><b>How to get it:</b> a refrigerator model reads like '
-         + '<b>RM 2652</b>, <b>NDR 1062</b> or <b>6182</b>, and it is on the rating plate inside the '
-         + 'door. A board number looks like <b>2931842.01</b> or <b>3850712.01</b>, and it is printed '
-         + 'on the board itself. Either one works here.</p>'
-         + '</div>'
-         + '<button class="btn btn-primary" type="button" data-bf="find">Find the board</button>'
-         + '</div>';
+    return '';
   }
 
+  /* The search box stays put; the answer appears under it (T, 2026-12-23). Same keys and list as the
+     converter finder. */
   function boot() {
-    var out = document.getElementById('bf-result');
-    if (!out) return;
-    var input = document.getElementById('bf-model');
-    var note = document.getElementById('bf-coverage');
-    if (note && DATA.coverage) note.textContent = DATA.coverage;
+    var out = document.getElementById('bf-result'), input = document.getElementById('bf-model');
+    var list = document.getElementById('bf-list'), box = document.getElementById('bf-search');
+    var clear = document.getElementById('bf-clear');
+    if (!out || !input || !list || !box || !clear) return;
+    var items = [], active = -1;
 
+    function touch() { return !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches); }
+    function shown() { clear.hidden = !input.value; }
+    function close() {
+      list.hidden = true; active = -1;
+      input.setAttribute('aria-expanded', 'false');
+      input.removeAttribute('aria-activedescendant');
+    }
+    function open() {
+      items = predict(input.value); active = -1;
+      input.removeAttribute('aria-activedescendant');
+      if (!items.length) { close(); return; }
+      list.innerHTML = items.map(function (it, i) {
+        return '<div class="srch-opt" role="option" aria-selected="false" id="bf-opt-' + i + '" data-i="' + i + '">'
+          + '<span class="srch-t">' + esc(it.label) + '</span><span class="srch-d">' + esc(it.sub) + '</span></div>';
+      }).join('');
+      list.scrollTop = 0; list.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+    }
+    function highlight(i) {
+      var old = list.children[active];
+      if (old) { old.classList.remove('on'); old.setAttribute('aria-selected', 'false'); }
+      active = (i + items.length) % items.length;
+      var el = list.children[active];
+      el.classList.add('on'); el.setAttribute('aria-selected', 'true');
+      input.setAttribute('aria-activedescendant', el.id);
+      el.scrollIntoView({ block: 'nearest' });
+    }
     function run() {
-      var q = input ? String(input.value || '').trim() : '';
-      if (!q) { out.innerHTML = render({ step: 'idle' }); return; }
+      close(); shown();
+      var q = input.value.trim();
+      if (!q) { out.innerHTML = ''; return; }
       var res = find(q);
-      out.innerHTML = res.matches.length ? render({ step: 'found', matches: res.matches, query: q })
-                                         : render({ step: 'none', query: q });
-      out.scrollIntoView({ block: 'nearest' });
+      out.innerHTML = render({ step: res.matches.length ? 'found' : 'none', matches: res.matches, query: q });
+      if (touch()) input.blur();
+      box.scrollIntoView({ block: 'start', behavior: 'smooth' });
       if (res.matches.length && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-appliance-board-finder', page: location.pathname });
     }
+    function choose(it) { input.value = it.value; run(); }
+    function empty() { input.value = ''; shown(); close(); out.innerHTML = ''; }
 
-    out.addEventListener('click', function (e) {
-      var b = e.target.closest ? e.target.closest('button[data-bf]') : null;
-      if (!b) return;
-      if (b.getAttribute('data-bf') === 'reset') {
-        out.innerHTML = render({ step: 'idle' });
-        input = document.getElementById('bf-model');
-        return;
+    shown();
+    input.addEventListener('input', function () { if (!input.value) out.innerHTML = ''; shown(); open(); });
+    input.addEventListener('focus', function () { if (touch()) box.scrollIntoView({ block: 'start' }); open(); });
+    input.addEventListener('blur', close);
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (list.hidden) open();
+        if (items.length) highlight(active < 0 && e.key === 'ArrowUp' ? -1 : active + (e.key === 'ArrowDown' ? 1 : -1));
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        if (active >= 0 && !list.hidden) choose(items[active]); else run();
+      } else if (e.key === 'Escape') {
+        if (!list.hidden) { e.preventDefault(); close(); } else if (input.value) empty();
       }
-      if (b.getAttribute('data-bf') === 'find') run();
     });
-    out.addEventListener('keydown', function (e) {
-      if (e.target.id !== 'bf-model') return;
-      if (e.key === 'Enter') { e.preventDefault(); run(); }
+    clear.addEventListener('mousedown', function (e) { e.preventDefault(); });
+    clear.addEventListener('click', function () { empty(); input.focus(); });
+    list.addEventListener('mousedown', function (e) { e.preventDefault(); });
+    list.addEventListener('click', function (e) {
+      var o = e.target.closest('[data-i]');
+      if (o) choose(items[Number(o.getAttribute('data-i'))]);
     });
-
-    out.innerHTML = render({ step: 'idle' });
-    input = document.getElementById('bf-model');
+    box.addEventListener('click', function (e) { if (e.target.closest('button[data-bf="find"]')) run(); });
   }
 
   if (typeof document !== 'undefined') {
     document.addEventListener('DOMContentLoaded', boot);
   }
   if (typeof module !== 'undefined' && module.exports) {
-    module.exports = { norm: norm, core: core, find: find, render: render, index: index, DATA: DATA };
+    module.exports = { norm: norm, core: core, find: find, predict: predict, render: render, index: index, DATA: DATA };
   }
 })();
