@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Generator Not Charging the Batteries: Why Not">
 <meta name="twitter:description" content="RV generator not charging the batteries? The generator does not do the charging. Work the path from its breaker to the transfer switch and the charger.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RV Generator Not Charging the Batteries: Why Not","description":"Why an RV generator running perfectly still will not charge the house batteries. The real charging path through the transfer switch and converter or inverter charger, the causes in order, generator sizing against charger and air conditioning load, and why a portable generator's 12-volt outlet is the wrong tool.","datePublished":"2026-09-21","dateModified":"2026-12-21","publisher":{"@type":"Organization","name":"OriginRV"},"url":"https://originrv.com/guides/rv-generator-not-charging","author":{"@type":"Organization","name":"OriginRV"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RV Generator Not Charging the Batteries: Why Not","description":"Why an RV generator running perfectly still will not charge the house batteries. The real charging path through the transfer switch and converter or inverter charger, the causes in order, generator sizing against charger and air conditioning load, and why a portable generator's 12-volt outlet is the wrong tool.","datePublished":"2026-09-21","dateModified":"2026-12-25","publisher":{"@type":"Organization","name":"OriginRV"},"url":"https://originrv.com/guides/rv-generator-not-charging","author":{"@type":"Organization","name":"OriginRV"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -49,7 +49,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <a href="/guides/" class="btn btn-ghost back">← All guides</a>
     <h1>RV generator not charging the batteries</h1>
  <p class="lede">RV generator not charging the batteries? Check the breaker on the generator first, then the transfer switch and charger, because the generator does not charge the battery itself.</p>
- <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 21, 2026.</p>
+ <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 25, 2026.</p>
  </div>
 
  <div class="sec prose">
@@ -103,15 +103,15 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <tbody>
 <tr><th>Where you measure</th><th>What it should read</th><th>Source</th></tr>
 <tr><td>Generator AC output</td><td>120 volts AC, 60 Hz nominal. Cummins quotes voltage regulation of 1.1 percent and frequency under 5 percent from no load to full load on the QG 5500</td><td>Cummins Onan specification and service manuals</td></tr>
-<tr><td>Transfer switch, shore side and generator side</td><td>Both should sit between <b>105 and 130 volts AC</b> and within a few volts of each other. If the two sides do not match, the contactor is the suspect rather than the generator</td><td>Progressive Dynamics PD52 transfer switch troubleshooting</td></tr>
+<tr><td>Transfer switch, generator running: input, then output</td><td>Neutral to each hot, where the generator cord connects: <b>105 to 130 volts AC</b>, with the two hots within a few volts of each other. The output to the panel should read about the same. Good input and a different output means the contactor is defective</td><td>Progressive Dynamics PD52 transfer switch troubleshooting</td></tr>
 <tr><td>Converter or charger, DC output, lead-acid</td><td>Bulk 14.4 volts, absorption 13.6 volts (WFCO's name for its default mode), float 13.2 volts</td><td>WFCO and Progressive Dynamics converter manuals</td></tr>
 <tr><td>Converter or charger, DC output, lithium</td><td>Bulk 14.6 volts, absorption 13.6 volts</td><td>WFCO lithium-series converter manual</td></tr>
-<tr><td>Battery at rest, fully charged</td><td>About <b>12.73 volts</b> for a flooded lead-acid battery, 12.84 for AGM and gel. Half charged is nearer 12.1 to 12.4. A reading of 12.0 volts is not "a bit low". It is less than half charged</td><td>Trojan Battery user's guide</td></tr>
+<tr><td>Battery at rest, fully charged</td><td>About <b>12.73 volts</b> for a flooded lead-acid battery, 12.84 for AGM and gel. Half charged is about 12.1 on a flooded battery. A reading of 12.0 volts is not "a bit low". It is less than half charged</td><td>Trojan Battery user's guide</td></tr>
 </tbody>
 </table></div>
 <ol class="fix-steps">
-<li><b>Generator reads 120 volts and both sides of the switch read 120:</b> Generator and switch are fine. The fault is the converter, battery or wiring between them.</li>
-<li><b>Generator 120 volts, nothing on the switch's generator side.</b> The switch never transferred.</li>
+<li><b>Generator reads 120 volts, and so do the switch's input and output:</b> Generator and switch are fine. The fault is the converter, battery or wiring between them.</li>
+<li><b>Power at the switch's generator input, nothing at its output.</b> The switch never transferred.</li>
 <li><b>Charger acting oddly with nothing else to explain it?</b> Check frequency with a meter that reads it. Cummins fault code 14 is overfrequency and 15 is underfrequency: the engine governor cannot hold rated frequency.</li>
 </ol>
 <p>Cummins publishes no 117 to 126 volt pass window for generator output. That one comes from aftermarket control-board vendors.</p>
@@ -180,7 +180,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <h2 id="do-not-use-the-12-volt-outlet">Do not use the generator's 12-volt outlet</h2>
 <p>It is not voltage or current regulated, so it will not properly charge RV batteries without an external charge controller.</p>
 <ol class="fix-steps">
-<li><b>Plug the generator into the shore power inlet</b> with the right adapter and let the onboard charger work.</li>
+<li><b>Plug the generator into the shore power inlet</b> with the right adapter and let the onboard charger work. Keep a portable generator outside, at least 20 feet from any doors, windows or vents.</li>
 <li><b>If you use the 12-volt outlet anyway, watch the voltage.</b> Honda says the EU2000i's output (8 amps maximum, about 96 watts) does not fall as the battery fills. Its 120 volt outlet is rated 1,600 watts, 2,000 briefly.</li>
 </ol>
 <p>An onboard generator's own DC circuit is typically a much smaller regulated output, and not what charges the house bank.</p>
@@ -191,7 +191,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <details class="fix-more">
 <summary><h2 id="the-generator-is-not-the-charger">The generator is not the charger</h2></summary>
-<p>Asked whether a generator can charge an RV house battery, Cummins Onan's handbook answers: <b>"Not directly. But a generator does provide power to operate your converter / charger, which charges batteries."</b> Its load diagram shows the order: generator, shore power, transfer switch, circuit breaker panel, charger or converter, coach batteries.</p>
+<p>Asked whether a generator can charge an RV house battery, Cummins Onan's handbook answers: <b>"Not directly. But a generator does provide power to operate your converter / charger, which charges batteries."</b> Its load diagram shows the order: generator or shore power, transfer switch, circuit breaker panel, charger or converter, coach batteries.</p>
 <p>A converter turns AC into DC to charge the batteries. An inverter does the opposite, turning battery DC into household AC.</p>
 </details>
 <details class="fix-more">
@@ -221,11 +221,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p>The parts page lists <a href="/parts/#part-generator">onboard generators</a>, <a href="/parts/#part-portable-generator">portable generators</a>, <a href="/parts/#part-transfer-switch">the transfer switch</a>, <a href="/parts/#part-converter-and-charger">the converter and charger</a>, <a href="/parts/#part-inverter-charger">inverter chargers</a>, <a href="/parts/#part-surge-protector-and-ems">surge protectors and EMS units</a>, <a href="/parts/#part-fuses">fuses</a> and <a href="/parts/#part-battery-disconnect">the battery disconnect</a>, each with the makers, maker manuals and the guides that cover it.</p>
 
  <h2 id="when-to-stop-and-call-a-pro">When to stop and call a pro</h2>
-<p>If the generator runs but the RV gets no power, or the panel shows odd voltage, stop and call a technician. Do not bypass breakers or the transfer switch. Find one in the <a href="/directory/">directory</a>.</p>
+<p>If the checks above do not restore power, or the panel shows odd voltage, stop and call a technician. Do not bypass breakers or the transfer switch. Find one in the <a href="/directory/">directory</a>.</p>
 
 <h2 id="related-guides">Related guides</h2>
  <div class="card">
- <p>Because the generator's charging path runs through the charger, the <a href="guides/rv-converter-not-charging">converter not charging</a> guide covers the second half of this fault and is worth reading next. The <a href="guides/rv-12-volt-problems">12-volt diagnostic guide</a> has the whole system and the voltage-drop method. If the generator is being chosen rather than repaired, <a href="guides/rv-generator-sizing">the generator sizing guide</a> works the loads and the derates from the makers figures. If a fuse is blowing rather than a battery not charging, that is <a href="guides/rv-fuse-keeps-blowing">fuse keeps blowing</a>. <a href="tools/watts-to-amps">The watts to amps calculator</a> turns an appliance label into the draw the generator has to carry, and <a href="tools/rv-converter-finder">the converter finder</a> covers the charger end of the path.</p>
+ <p>Because the generator's charging path runs through the charger, the <a href="guides/rv-converter-not-charging">converter not charging</a> guide covers the second half of this fault and is worth reading next. The <a href="guides/rv-12-volt-problems">12-volt diagnostic guide</a> has the whole system and the voltage-drop method. If the generator is being chosen rather than repaired, <a href="guides/rv-generator-sizing">the generator sizing guide</a> works the loads and the derates from the makers' figures. If a fuse is blowing rather than a battery not charging, that is <a href="guides/rv-fuse-keeps-blowing">fuse keeps blowing</a>. <a href="tools/watts-to-amps">The watts to amps calculator</a> turns an appliance label into the draw the generator has to carry, and <a href="tools/rv-converter-finder">the converter finder</a> covers the charger end of the path.</p>
  </div>
 
  <div class="flex between gap spread">
