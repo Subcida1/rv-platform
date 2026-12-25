@@ -257,16 +257,70 @@ dropLink(rt.toolPump, 'Water Pump', 'Replace an old SHURflo') +
  dropLink(rt.toolBrakeLaws, 'State Brake Laws', 'Where trailer brakes are required') +
  '</div>' +
  '<a class="drop-all" href="' + R(rt.tools) + '">All ' + COUNTS.tools + ' tools<span class="sm">Every calculator and finder, with what each one answers</span></a></div></div>' +
- '<div class="nav-group"><a class="nav-link" href="' + R(rt.guides) + '">Resources</a>' +
- /* ONE MENU FOR THE REFERENCE PAGES (T, 2026-12-23). Guides, Checklists, Manuals and Parts
-    were four top-level items and the bar read as clutter. There is no /resources page, so the
-    head goes to the guides hub. Each hub lists its own sections. */
+ '<div class="nav-group"><a class="nav-link" href="' + R(rt.guides) + '">Guides</a>' +
+ /* THE GUIDES MENU IS THE TOPICAL MAP, NOT THE SEASON (2026-11-02). It carried the four
+    winter guides and nothing else, so 56 guides had no route from the header and the menu
+    told visitors and crawlers alike that this is a winter site. The six groups are the
+    guide hub's own <h2> sections, so every link lands on the list it names rather than on a
+    page the reader then has to scan. No counts in the labels: a number typed into the nav
+    is a number that goes stale the day a guide is added. */
+ '<div class="drop drop-wide">' +
+ '<div class="drop-col">' +
+ dropLink(rt.guides + '#electrical-and-charging', 'Electrical and charging', '') +
+ dropLink(rt.guides + '#heat-cool-and-appliances', 'Heating, cooling and appliances', '') +
+ dropLink(rt.guides + '#water-and-plumbing', 'Water and plumbing', '') +
+ '</div>' +
+ '<div class="drop-col">' +
+ dropLink(rt.guides + '#body-slides-and-jacks', 'Body, slides and jacks', '') +
+ dropLink(rt.guides + '#tires-towing-and-weight', 'Tires, towing and weight', '') +
+ dropLink(rt.guides + '#winter-storage', 'Winter storage', '') +
+ '</div>' +
+ /* MOVED TO THE BOTTOM AND DIVIDED (T, 2026-11-24). It was the first row, spanning both columns,
+    with the same styling as an ordinary entry, so the panel's most useful link read as a header
+    for the six sections below it. It is the panel's EXIT, and it now looks like one: same place,
+    same divider and same tint as the Tools panel, whose shape T named as the target. */
+ '<a class="drop-all" href="' + R(rt.guides) + '">All guides<span class="sm">Every system, written from the symptom</span></a></div></div>' +
+ '<div class="nav-group"><a class="nav-link" href="' + R('checklists/') + '">Checklists</a>' +
  '<div class="drop">' +
- dropLink(rt.guides, 'Guides', 'Fix it from the symptom') +
- dropLink('checklists/', 'Checklists', 'Travel days, seasons and upkeep') +
- dropLink(rt.manuals, 'Manuals', 'Linked at the maker, plus recalls') +
- dropLink(rt.parts, 'Parts', 'What each one does, by system') +
- '</div></div>' +
+ dropLink('checklists/leaving', 'Leaving camp', 'Secure, unhook, hitch and check') +
+ dropLink('checklists/arriving', 'Arriving at camp', 'Level, chock and hook up') +
+ dropLink('checklists/winterize', 'Winterize', 'Drain and protect before a freeze') +
+ '<a class="drop-all" href="' + R('checklists/') + '">All checklists<span class="sm">Travel days, seasons and upkeep</span></a></div></div>' +
+ '<div class="nav-group"><a class="nav-link" href="' + R(rt.manuals) + '">Manuals</a>' +
+ '<div class="drop"><a href="' + R(rt.manualsPower) + '">Electrical<span class="sm">Converters, inverters, solar, generators</span></a>' +
+ '<a href="' + R(rt.manualsTowing) + '">Towing and running gear<span class="sm">Hitches, axles, brakes, tires</span></a>' +
+ '<a href="' + R(rt.manualsKitchen) + '">Kitchen and appliances<span class="sm">Fridges, ranges, cooktops</span></a>' +
+ '<a href="' + R(rt.manualsBrands) + '">Owner manuals by brand<span class="sm">44 RV brands, 1973 to 2027</span></a>' +
+ '<a href="' + R(rt.manualsRecalls) + '">Recalls and bulletins<span class="sm">Check a unit, and the federal bulletin file</span></a>' +
+ '<a class="drop-all" href="' + R(rt.manuals) + '">All manuals<span class="sm">Every system, linked at the maker</span></a></div></div>' +
+ '<div class="nav-group"><a class="nav-link" href="' + R(rt.parts) + '">Parts</a>' +
+ /* THE PARTS MENU CARRIES PARTS. It used to list "Guides" and "Manuals", which both
+    have their own top-level menus two items to the right, so the menu spent its
+    space repeating the nav beside it. T, 2026-10-14: "also tidy them up per your
+    recommendation." It now names the systems a reader actually arrives looking for,
+    each linking the section on the hub. NO COUNT IN THE LABEL and no invented page:
+    the sections are anchors on one page, so the header says "sections" and the panel
+    names the nine the hub actually has. Three were missing until 2026-11-02 --
+    kitchen, chassis and propane -- so a reader with a dead furnace control board or a
+    propane leak had no header route to the parts for either. */
+ '<div class="drop drop-wide">' +
+ '<div class="drop-col">' +
+ dropLink(rt.parts + '#towing-and-running-gear', 'Towing and running gear', 'Hitches, jacks, axles, brakes') +
+ dropLink(rt.parts + '#power-and-electrical', 'Power and electrical', 'Shore power, batteries, solar, converters') +
+ dropLink(rt.parts + '#water-and-plumbing', 'Water and plumbing', 'Tanks, pumps, filters, heaters') +
+ dropLink(rt.parts + '#sanitation-and-tanks', 'Sanitation and tanks', 'Toilets, valves, tanks, sensors') +
+ dropLink(rt.parts + '#heating-and-cooling', 'Heating and cooling', 'Furnaces, air conditioners, water heaters') +
+ '</div>' +
+ '<div class="drop-col">' +
+ dropLink(rt.parts + '#exterior-and-body', 'Exterior and body', 'Roof, sealant, slides, windows') +
+ dropLink(rt.parts + '#kitchen-and-appliances', 'Kitchen and appliances', 'Fridges, ranges, cooktops') +
+ dropLink(rt.parts + '#chassis-and-drivetrain', 'Chassis and drivetrain', 'Motorhome engine, suspension, steering') +
+ dropLink(rt.parts + '#propane', 'Propane system', 'Tanks, regulators, lines, detectors') +
+ '</div>' +
+ /* MOVED TO THE BOTTOM AND DIVIDED, same change as the Guides panel (T, 2026-11-24). This panel
+    was the worst of the four: "Every RV part" sat at the top as the first row with no divider at
+    all, so nothing marked where the list started and the exit was indistinguishable from an entry. */
+ '<a class="drop-all" href="' + R(rt.parts) + '">Every RV part<span class="sm">By system, with what each one does</span></a></div></div>' +
  '<div class="nav-group"><a class="nav-link" href="' + R(rt.directory) + '">Find Service</a>' +
  '<div class="drop"><a href="' + R(rt.directory) + '">Mobile techs and repair shops<span class="sm">All ' + COUNTS.states + ' states</span></a>' +
  '<a href="' + R(rt.directory) + '#claim">Add your business<span class="sm">Free listing, you control it</span></a></div></div>' +
@@ -300,8 +354,31 @@ dropLink(rt.toolPump, 'Water Pump', 'Replace an old SHURflo') +
      ['Anode rod', rt.toolAnode], ['Converter and power center', rt.toolConverter],
      ['Appliance control board', rt.toolBoard], ['Water filter', rt.toolFilter], ['Water pump', rt.toolPump],
      ['State brake laws', rt.toolBrakeLaws]]]]) +
- mmGroup('Resources', rt.guides, [['Guides', rt.guides], ['Checklists', 'checklists/'],
-   ['Manuals', rt.manuals], ['Parts', rt.parts]]) +
+ mmGroup('Guides', rt.guides, [['All guides', rt.guides],
+   ['Electrical and charging', rt.guides + '#electrical-and-charging'],
+   ['Heating, cooling and appliances', rt.guides + '#heat-cool-and-appliances'],
+   ['Water and plumbing', rt.guides + '#water-and-plumbing'],
+   ['Body, slides and jacks', rt.guides + '#body-slides-and-jacks'],
+   ['Tires, towing and weight', rt.guides + '#tires-towing-and-weight'],
+   ['Winter storage', rt.guides + '#winter-storage']]) +
+ mmGroup('Checklists', 'checklists/', [['All checklists', 'checklists/'],
+   ['Leaving camp', 'checklists/leaving'], ['Arriving at camp', 'checklists/arriving'],
+   ['Spring', 'checklists/spring'], ['Summer', 'checklists/summer'], ['Winterize', 'checklists/winterize'],
+   ['Monthly', 'checklists/monthly'], ['Every three months', 'checklists/quarterly'], ['Yearly', 'checklists/yearly'], ['Boondocking', 'checklists/boondocking'], ['Living in the cold', 'checklists/cold-living'], ['Storage', 'checklists/storage'], ['Used RV inspection', 'checklists/inspection'], ['New RV walkthrough', 'checklists/delivery'], ['Roadside', 'checklists/roadside'], ['Get out fast', 'checklists/emergency']]) +
+ mmGroup('Manuals', rt.manuals, [['Electrical', rt.manualsPower],
+   ['Towing and running gear', rt.manualsTowing], ['Kitchen and appliances', rt.manualsKitchen],
+   ['Owner manuals by brand', rt.manualsBrands],
+   ['Recalls and bulletins', rt.manualsRecalls]]) +
+ mmGroup('Parts', rt.parts, [['Every RV part', rt.parts],
+   ['Towing and running gear', rt.parts + '#towing-and-running-gear'],
+   ['Power and electrical', rt.parts + '#power-and-electrical'],
+   ['Water and plumbing', rt.parts + '#water-and-plumbing'],
+   ['Sanitation and tanks', rt.parts + '#sanitation-and-tanks'],
+   ['Heating and cooling', rt.parts + '#heating-and-cooling'],
+   ['Exterior and body', rt.parts + '#exterior-and-body'],
+   ['Kitchen and appliances', rt.parts + '#kitchen-and-appliances'],
+   ['Chassis and drivetrain', rt.parts + '#chassis-and-drivetrain'],
+   ['Propane system', rt.parts + '#propane']]) +
  mmGroup('Find Service', rt.directory, [['Mobile techs and repair shops', rt.directory],
    ['Add your business', rt.directory + '#claim']]) +
  '<a class="mm-top" href="' + R(rt.about) + '">About</a>' +
