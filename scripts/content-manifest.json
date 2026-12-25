@@ -1236,9 +1236,9 @@
     "claims": []
   },
   "guides/rv-water-heater-not-heating.html": {
-    "hash": "91789ba48e021100",
+    "hash": "2535823976fd8823",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. After that PASS, anode rod was reworded to the anode in two places, same meaning",
     "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
