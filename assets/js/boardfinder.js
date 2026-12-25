@@ -105,6 +105,11 @@
       if (seen[key]) continue;
       seen[key] = 1; uniq.push(out[j]);
     }
+    /* 621267 and 621267.001 take the same board and jumper: an exact hit is not shown twice. */
+    function answer(r) { return JSON.stringify([r.board, r.jumper, r.eyebrow, r.ranges]); }
+    uniq = uniq.filter(function (r) {
+      return r.match === 'exact' || !uniq.some(function (e) { return e.match === 'exact' && e.kind === r.kind && answer(e) === answer(r); });
+    });
     return { matches: uniq, query: query };
   }
 
@@ -253,11 +258,14 @@
              + '<p class="body-15">They do not all take the same board, so check which one you have '
              + 'before ordering.</p></div>';
       }
-      out += beforeHtml(state.matches);
+      // One match: the answer first, the warning straight after it. Several: the warning leads.
+      var before = beforeHtml(state.matches), single = state.matches.length === 1;
+      if (!single) out += before;
       for (var i = 0; i < state.matches.length; i++) {
         state.matches[i].query = state.query;
         out += recordHtml(state.matches[i]);
       }
+      if (single) out += before;
       return out;
     }
 
