@@ -795,7 +795,9 @@ function footLogoHTML() {
  var pick = claimCard(form).querySelector('input[name="cl-kind"]:checked');
  var kind = pick && pick.value === 'new' ? 'new' : 'claim';
  var lic = form.querySelector('#cl-license');
+ var rv = form.querySelector('#cl-rv');
  return {
+ rvOnly: !!(rv && rv.checked),
  // KIND IS THE DIFFERENCE BETWEEN CORRECTING A RECORD AND CREATING ONE. The Worker
  // treats 'new' as a business with no listing to match, so it requires a phone, a
  // town and a type, and the reviewer gets a different checklist.
@@ -959,6 +961,7 @@ function footLogoHTML() {
  new_description: f.description,
  photo_urls: f.photoUrls,
  license: f.license ? 'true' : '',
+ rv_only: f.rvOnly ? 'true' : '',
  idem_key: claimIdem(form),
  turnstile: claimTurnstile(),
  botcheck: hp && hp.checked ? 'true' : ''
@@ -1372,9 +1375,13 @@ function footLogoHTML() {
  else setErr('cl-city-err', '');
  if (val('cl-phone').replace(/\D/g, '').length < 7) { setErr('cl-phone-err', 'A phone number customers can call'); ok = false; }
  else setErr('cl-phone-err', '');
- if (!val('cl-type')) { setErr('cl-type-err', 'Mobile, a shop, both, or detailing'); ok = false; }
+ if (!val('cl-type')) { setErr('cl-type-err', 'Mobile, a shop, or both'); ok = false; }
  else setErr('cl-type-err', '');
+ var rvEl = form.querySelector('#cl-rv');
+ if (!(rvEl && rvEl.checked)) { setErr('cl-rv-err', 'Only RV service providers can be listed'); ok = false; }
+ else setErr('cl-rv-err', '');
  } else {
+ setErr('cl-rv-err', '');
  setErr('cl-city-err', '');
  setErr('cl-phone-err', '');
  setErr('cl-type-err', '');

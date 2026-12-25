@@ -28,6 +28,7 @@ WHAT T RUNS, in order, when a claim arrives:
     python3 scripts/claims.py approve <id> --proof callback --phone 541-555-0123 --yes
     (--desc "..." publishes your edit of their description instead of theirs)
     python3 scripts/claims.py reject <id> --note "not the owner" --yes
+    python3 scripts/claims.py decline <id> --yes        not an RV service provider: email the set reply
     python3 scripts/claims.py revoke <id> --yes        undo an approval
 
 Then, to put an approved change on the site:
@@ -493,7 +494,7 @@ def build_new_payload(claim, args, data):
     tags = [t.strip() for t in (args.tags or "").split(",") if t.strip()]
     if not tags:
         kind = getattr(args, "type", None) or claim.get("type")
-        tags = [{"mobile": "mobile tech", "detail": "detailing"}.get(kind, "RV repair")]
+        tags = [{"mobile": "mobile tech"}.get(kind, "RV repair")]
     payload = {
         "_state": st,
         "n": claim.get("business"),
@@ -598,6 +599,18 @@ def _close(args, status):
 
 
 def cmd_reject(args):
+    return _close(args, "rejected")
+
+
+def cmd_decline(args):
+    """Reject as not an RV service provider. The Worker's daily run emails the set
+    reply to anyone who confirmed their address; the note is what it looks for."""
+    claim = _load_claim(args.claim)
+    if (claim.get("kind") or "claim") != "new" or claim.get("status") not in ("pending_email", "email_confirmed"):
+        sys.exit("decline is only for a new business still waiting; this one is %s / %s. Use reject or revoke."
+                 % (claim.get("kind"), claim.get("status")))
+    args.note = "not_rv"
+    print("email     the set reply goes out on the next daily run, if they confirmed their email")
     return _close(args, "rejected")
 
 
@@ -739,7 +752,7 @@ def main():
     p.add_argument("--force", action="store_true", help="record a decision the checks dislike")
     p.add_argument("--not-in-data", action="store_true", dest="not_in_data",
                    help="a claim whose listing key has no record: acknowledge it and publish anyway")
-    p.add_argument("--type", choices=("mobile", "center", "both", "detail"),
+    p.add_argument("--type", choices=("mobile", "center", "both"),
         help="override what the claimant picked")
     p.add_argument("--region", default=None,
                    help="new listings: the region key the record files under (required)")
@@ -755,6 +768,11 @@ def main():
     p.add_argument("--note", default="")
     p.add_argument("--yes", action="store_true")
     p.set_defaults(func=cmd_reject)
+
+    p = sub.add_parser("decline", help="not an RV service provider: reject and email the set reply")
+    p.add_argument("claim")
+    p.add_argument("--yes", action="store_true")
+    p.set_defaults(func=cmd_decline)
 
     p = sub.add_parser("revoke", help="undo an approval and delete its override")
     p.add_argument("claim")
