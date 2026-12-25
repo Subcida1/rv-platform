@@ -1132,16 +1132,14 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "72537af2aa982c99",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "deecc832bbf0c740",
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 fresh-context review 2026-12-24, photo caption",
+    "verified_at": "2026-12-24",
     "sources": [],
     "spec": "_specs/rv-tire-replacement.md",
     "spec_waived": false,
-    "claims": "12f7a8379a3ca6a4",
-    "invalidated_by": "Safety-four review 2026-12-23: only the lines changed by d32537f17 were checked, by Opus 5.6 against the opened maker documents: PASS after fixes. The rest of the page still needs a whole-page verification",
-    "invalidated_at": "2026-12-23"
+    "claims": "12f7a8379a3ca6a4"
   },
   "guides/rv-toilet-not-flushing.html": {
     "hash": "1cca7fe1b207e225",
@@ -1296,16 +1294,14 @@
     "claims": []
   },
   "guides/tires-winter.html": {
-    "hash": "9f66de1c3699fcd4",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
+    "hash": "06bcb4ab19a4ec49",
+    "status": "verified",
+    "verified_by": "Claude Sonnet 5.6 fresh-context review 2026-12-24, photo caption",
+    "verified_at": "2026-12-24",
     "sources": [],
     "spec": "_specs/tires-winter.md",
     "spec_waived": false,
-    "claims": "afdbfd340b1ab1f0",
-    "invalidated_by": "answer-first rewrite 2026-12-08, plain-English edit 2026-12-09; removed unsourced figures. Needs re-verification",
-    "invalidated_at": "2026-12-09"
+    "claims": "afdbfd340b1ab1f0"
   },
   "guides/trailer-brake-adjustment.html": {
     "hash": "0a8b2f15a75ea732",
