@@ -71,10 +71,9 @@ function sandbox(bodyAttributes) {
     insertAdjacentHTML() {}, focus() {}, blur() {}, children: [], dataset: {},
     innerHTML: '', textContent: '', value: '',
     getBoundingClientRect: () => ({ top: 0, left: 0, right: 800, bottom: 600, width: 800, height: 600, x: 0, y: 0 }),
-    /* hero-map.js paints into a <canvas>. Returning null here made it throw on the one
-     * page that uses it, which is a harness gap: browsers always hand back a 2D context
-     * for a canvas element. */
-    getContext: () => ({
+    /* Browsers always hand back a 2D context for a canvas element. WebGL is not modelled:
+     * null is what a browser without it returns, and hero-worker.js handles that. */
+    getContext: (type) => (type !== '2d' ? null : {
       canvas: { width: 800, height: 600 },
       createLinearGradient: () => ({ addColorStop() {} }),
       createRadialGradient: () => ({ addColorStop() {} }),

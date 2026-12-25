@@ -219,25 +219,11 @@
     },
     "--ink": {
       "hex": "#006b6b",
-      "role": "the hero map's deep brand ink (hero-map.js ink()) - do NOT give this a dark value: the map canvas is painted from it"
-    },
-    "--ocean": {
-      "hex": "#007474",
-      "role": "the hero map's mid brand wash"
+      "role": "the directory map's marker ink (dirmap.js) - do NOT give this a dark value: that map stays light at night"
     },
     "--route-body": {
       "hex": "#008080",
-      "role": "the driving route's ribbon: the signature teal, and the one colour on the map that moves"
-    },
-    "--map-fade": {
-      "hex": null,
-      "value": "100%",
-      "role": "map fade fraction"
-    },
-    "--route-fade": {
-      "hex": null,
-      "value": "100%",
-      "role": "route fade fraction"
+      "role": "the homepage arrow's trail (hero-worker.js): the signature teal"
     }
   },
   "superseded": [
@@ -272,8 +258,7 @@
     "Recolouring asphalt, signage and the route ribbon for dark would break the map's",
     "own legibility (white sign text on a lifted sign, a route ribbon that has to stay",
     "the signature teal). The map is identical in both modes by decision, not by",
-    "oversight. --map-fade and --route-fade are fractions, not colours, so they have",
-    "no dark value for the same reason --bg does not have two.",
+    "oversight. The homepage scene paints its own night version in hero-worker.js.",
     "",
     "Contrast, measured against the dark page #0f172a:",
     "  --text #f1f5f9 15.07:1   --text-2 #b9c4d4 9.36:1   --text-3 #9aa8bd 6.85:1",
