@@ -75,11 +75,18 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         </select>
        </div>
       </div>
-      <p class="hint" id="tpl-size-help">Read both off the sidewall, for example ST225/75R15 and LOAD RANGE E. Size not listed? See <a href="/tools/tire-pressure-by-load#not-listed">what to do when your size is not listed</a>.</p>
-      <p class="hint" id="tpl-range-help"></p>
-      <div id="tpl-dual-wrap" hidden>
-       <label class="check-field"><input type="checkbox" id="tpl-dual"> Two tires on each end of the axle (duals)</label>
+      <p class="hint" id="tpl-size-help">Read both off the sidewall, for example ST225/75R15 and LOAD RANGE E. Trailer, light truck and motorhome sizes are here. Size not listed? See <a href="/tools/tire-pressure-by-load#not-listed">what to do when your size is not listed</a>.</p>
+      <div class="form-row">
+       <div class="field">
+        <label for="tpl-placard" id="tpl-placard-label">Pressure on the RV's tire sticker (psi)</label>
+        <input type="text" id="tpl-placard" inputmode="numeric" autocomplete="off" placeholder="Leave blank if you can't find it" aria-describedby="tpl-placard-help">
+       </div>
+       <div class="field" id="tpl-placard2-wrap" hidden>
+        <label for="tpl-placard2">Rear pressure on the RV's tire sticker (psi)</label>
+        <input type="text" id="tpl-placard2" inputmode="numeric" autocomplete="off" placeholder="Leave blank if you can't find it" aria-describedby="tpl-placard-help">
+       </div>
       </div>
+      <p class="hint" id="tpl-placard-help">On the RV, by the entry door, the driver's seat or the tongue. The answer never goes below it.</p>
      </div>
 
      <div class="panel panel-24">
@@ -87,7 +94,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
       <div role="radiogroup" aria-labelledby="tpl-method-label" aria-describedby="tpl-method-help">
        <label class="check-field"><input type="radio" name="tpl-method" value="wheels" checked> Each wheel position, left and right of each axle (best)</label>
        <label class="check-field"><input type="radio" name="tpl-method" value="axle"> Each axle</label>
-       <label class="check-field"><input type="radio" name="tpl-method" value="group"> All axles together</label>
+       <label class="check-field" id="tpl-method-group"><input type="radio" name="tpl-method" value="group"> All axles together</label>
       </div>
       <p class="hint" id="tpl-method-help"></p>
       <div class="form-row">
@@ -100,11 +107,14 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
         <input type="text" id="tpl-group" inputmode="numeric" autocomplete="off" placeholder="9200">
        </div>
       </div>
+      <div id="tpl-dual-wrap" hidden>
+       <label class="check-field"><input type="checkbox" id="tpl-dual"> Two tires on each side (duals)</label>
+      </div>
       <div id="tpl-axle-fields"></div>
      </div>
 
      <details class="w-how">
-      <summary>More options</summary>
+      <summary>Change the safety margin</summary>
       <div class="form-row">
        <div class="field">
         <label for="tpl-margin">Safety margin</label>
@@ -115,11 +125,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
          <option value="20">20 percent</option>
         </select>
         <span class="hint" id="tpl-margin-help">Extra capacity on top of the weight. 10 percent covers water, gear and food you add after weighing.</span>
-       </div>
-       <div class="field">
-        <label for="tpl-placard">Pressure on your RV's tire placard (psi)</label>
-        <input type="text" id="tpl-placard" inputmode="numeric" autocomplete="off" placeholder="Optional" aria-describedby="tpl-placard-help">
-        <span class="hint" id="tpl-placard-help">The RV maker's tire placard, usually by the entry door or on the tongue. The answer never goes below it.</span>
        </div>
       </div>
      </details>
@@ -134,7 +139,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="wrap">
  <div class="prose">
    <h2 id="limits">The two numbers that come first</h2>
-   <p>Two numbers set the limits before any table does. The maximum load and pressure molded into your tire's sidewall is the most that tire can ever carry. The tire placard your RV maker put on the coach, usually by the entry door or on the trailer tongue, is the lowest pressure the maker allows for the tires it fitted. This tool never goes above the sidewall maximum and never below the placard pressure you type in. If the two disagree with what you see here, go by the sidewall and the placard.</p>
+   <p>Two numbers set the limits before any table does. The maximum load and pressure molded into your tire's sidewall is the most that tire can ever carry. The tire sticker (also called the placard) your RV maker put on the RV, usually by the entry door, the driver's seat or on the trailer tongue, is the lowest pressure the maker allows for the tires it fitted. This tool never goes above the sidewall maximum and never below the sticker pressure you type in. If the two disagree with what you see here, go by the sidewall and the sticker.</p>
 
    <h2 id="how">How the answer is worked out</h2>
    <p>A tire maker's load and inflation table lists how much weight one tire can carry at each cold pressure. The tool finds the heaviest tire on each axle, adds your safety margin, and picks the lowest pressure in the table that carries that weight. It never picks a pressure between two table columns, and it never goes above the maximum for your load range.</p>
@@ -148,18 +153,18 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
    <h2 id="cold">Cold pressure, speed and limits</h2>
    <p>Every pressure here is cold pressure: checked before driving, or after the tires have sat out of the sun for a few hours. Tires read higher when warm. Do not let air out of a hot tire to match the number.</p>
    <p>Trailer tires, the ones marked ST, are rated for 65 mph unless the tire is marked with a higher speed. Goodyear's bulletin on trailer tires says that for 66 to 75 mph, cold pressure can go 10 psi above the normal pressure, and that <b>"Increasing the inflation pressure by 10 psi (70 kPa) does not provide any additional load carrying capacity."</b> It also says: <b>"Do not exceed the maximum pressure for the wheel or the valve."</b> Goodyear's 2017 table lists its Endurance trailer tires at 87 mph.</p>
-   <p>Never go above the maximum pressure on the tire's sidewall, the wheel, or the valve stem, whichever is lowest. Bridgestone: <b>"Never exceed the maximum load or inflation pressure rating of your wheels."</b> And never go below the pressure on your RV maker's tire placard.</p>
+   <p>Never go above the maximum pressure on the tire's sidewall, the wheel, or the valve stem, whichever is lowest. Bridgestone: <b>"Never exceed the maximum load or inflation pressure rating of your wheels."</b> And never go below the pressure on your RV maker's tire sticker.</p>
 
    <h2 id="over">When a tire is over its capacity</h2>
    <p>If the tool says a tire is over its capacity, more air will not fix it: the load range maximum is already the most that tire can carry. Overloaded tires run hot and can fail without warning. The fixes are to carry less weight, move weight off the heavy side or axle, or move to a tire with a higher load range or a larger size that fits your wheels and wheel wells. A tire shop can check what fits.</p>
 
    <h2 id="not-listed">If your size is not listed</h2>
-   <p>The tool carries Goodyear's 2017 tables for seven common trailer tire sizes and one light truck size. For any other size, the sidewall still tells you the most important number: the maximum load and the cold pressure it needs. If your heaviest tire is under that load, running the sidewall maximum pressure keeps the tire within its rating, though it can ride harder. For a lower pressure, use your own tire maker's load and inflation table the same way this tool does.</p>
+   <p>The tool carries Goodyear's 2017 tables for seven common trailer tire sizes, one light truck size and nine motorhome sizes. The motorhome sizes are checked against Toyo's RV table, and where the two makers differ the tool uses the lower load, which gives the higher pressure. If your tire maker prints its own table for your tire, that one wins. For any other size, the sidewall still tells you the most important number: the maximum load and the cold pressure it needs. If your heaviest tire is under that load, running the sidewall maximum pressure keeps the tire within its rating, though it can ride harder. For a lower pressure, use your own tire maker's load and inflation table the same way this tool does.</p>
 
    <h2 id="table">Load ranges and their maximum pressure</h2>
    <div class="table-scroll"><table>
     <thead><tr><th scope="col">Load range</th><th scope="col">Maximum cold pressure</th></tr></thead>
-    <tbody><tr><td>C</td><td>50 psi</td></tr><tr><td>D</td><td>65 psi</td></tr><tr><td>E</td><td>80 psi</td></tr><tr><td>F</td><td>95 psi</td></tr><tr><td>G</td><td>110 psi</td></tr></tbody>
+    <tbody><tr><td>C</td><td>50 psi</td></tr><tr><td>D</td><td>65 psi</td></tr><tr><td>E</td><td>80 psi</td></tr><tr><td>F</td><td>95 psi</td></tr><tr><td>G</td><td>110 psi</td></tr><tr><td>H, motorhome tires</td><td>120 or 125 psi, by size</td></tr><tr><td>L, 315/80R22.5</td><td>130 psi</td></tr></tbody>
    </table></div>
 
    <h2 id="next">Where to go next</h2>
@@ -168,6 +173,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
    <div class="card srcs">
     <h3>Sources</h3>
     <ul>
+     <li><a href="https://www.toyotires.com/media/1475/rv_inflation_tables.pdf" target="_blank" rel="noopener">Toyo Tires, RV load inflation tables</a>: the second table behind the motorhome sizes</li>
      <li>Goodyear, Load/Inflation Information, document 052097, August 2017, tables current as of June 16, 2017: load per tire at each cold pressure for every size in this tool, and the 87 mph Endurance rating</li>
      <li>Goodyear, Product Service Bulletin 2014-01, Tires for Trailer Use Only: the 65 mph rating, the 10 psi rule for 66 to 75 mph, and the wheel and valve limits</li>
      <li><a href="https://business.michelinman.com/people-transportation/rv/load-and-inflation-tables" target="_blank" rel="noopener">Michelin, RV load and inflation tables</a>: the heaviest axle end sets the axle, and the same pressure across each axle</li>
