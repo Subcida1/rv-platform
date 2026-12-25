@@ -1617,10 +1617,10 @@
     "claims": []
   },
   "tools/rv-anode-rod.html": {
-    "hash": "3d4d6942682f015c",
+    "hash": "7c0357400a3417ea",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the change, PASS after re-check. One wording fix only. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
