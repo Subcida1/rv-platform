@@ -76,7 +76,12 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
        <div class="field">
         <label for="l-rate">Annual percentage rate, APR<span class="req">*</span></label>
         <input id="l-rate" type="text" inputmode="decimal" placeholder="9.99">
-        <span class="hint">The only rate that counts is the one a lender quotes you, because APR depends on your credit. Pick the band that matches your score to fill a planning number, then replace it with your own prequalification rate.</span>
+        <span class="hint">Use the rate a lender quoted you. No quote yet? Pick your credit score to fill in an average.</span>
+        <div class="flex gap sp-10 flex-wrap" role="group" aria-label="Fill in an average rate by credit score">
+         <button type="button" class="btn btn-secondary btn-sm js-use-rate" data-rate="7.50">740 or higher: 7.50%</button>
+         <button type="button" class="btn btn-secondary btn-sm js-use-rate" data-rate="7.68">670 to 739: 7.68%</button>
+         <button type="button" class="btn btn-secondary btn-sm js-use-rate" data-rate="7.77">580 to 669: 7.77%</button>
+        </div>
        </div>
        <div class="field">
         <label for="l-term">Term, years<span class="req">*</span></label>
@@ -95,20 +100,6 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
        </div>
       </div>
 
-      <div class="panel panel-24" id="rate-picker">
-       <p class="form-legend">Typical APR by credit band</p>
-       <div class="table-scroll">
-        <table class="man-table">
-         <thead><tr><th>Credit score</th><th>New RV</th><th>Used RV</th><th></th></tr></thead>
-         <tbody>
-          <tr><td>Very good (740+)</td><td>7.54%</td><td>7.46%</td><td><button type="button" class="btn btn-secondary btn-sm js-use-rate" data-rate="7.50" aria-label="Use this average: very good credit, 7.50 percent">Use this average</button></td></tr>
-          <tr><td>Good (670 to 739)</td><td>7.65%</td><td>7.70%</td><td><button type="button" class="btn btn-secondary btn-sm js-use-rate" data-rate="7.68" aria-label="Use this average: good credit, 7.68 percent">Use this average</button></td></tr>
-          <tr><td>Fair (580 to 669)</td><td>7.65%</td><td>7.89%</td><td><button type="button" class="btn btn-secondary btn-sm js-use-rate" data-rate="7.77" aria-label="Use this average: fair credit, 7.77 percent">Use this average</button></td></tr>
-         </tbody>
-        </table>
-       </div>
-       <p class="table-note">Averages of RV loan offers shown to LendingTree users, published Nov 30, 2026. Not a quote or an offer of credit. Below 580, fewer lenders take an application: two in the lender table list minimums of 550 and 575. Rates climb fast below that line.</p>
-      </div>
      </div>
     </div>
 
@@ -127,6 +118,20 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
   <h2>What the rate depends on</h2>
   <p>APR on an RV loan runs a wide range: Bankrate's table starts at 6.49 percent for excellent credit and reaches 35.99 percent at the high end, and Bankrate says most lenders want a score of 670 or higher, though some in the table below go lower. A larger down payment or a shorter term can earn a lower rate. The rate you are actually offered is the only one to enter, and a prequalification from a credit union or an online lender is free to ask for.</p>
+
+  <h3>Typical APR by credit score</h3>
+  <div class="table-scroll">
+   <table class="man-table">
+    <thead><tr><th>Credit score</th><th>New RV</th><th>Used RV</th></tr></thead>
+    <tbody>
+     <tr><td>Very good (740+)</td><td>7.54%</td><td>7.46%</td></tr>
+     <tr><td>Good (670 to 739)</td><td>7.65%</td><td>7.70%</td></tr>
+     <tr><td>Fair (580 to 669)</td><td>7.65%</td><td>7.89%</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="table-note">Averages of RV loan offers shown to LendingTree users, published Nov 30, 2026. Not a quote or an offer of credit. Below 580, fewer lenders take an application: two in the lender table list minimums of 550 and 575. Rates climb fast below that line.</p>
+  <p>The three buttons under the rate box fill in the midpoint of the new and used averages for that score.</p>
 
   <h2>What the payment does not include</h2>
   <ul>
