@@ -58,6 +58,19 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     <div class="wc-form">
      <p class="note-sm mb-10">A star marks a field the tool will not answer without. The answer updates as you type.</p>
      <div class="panel panel-24">
+      <h2 class="form-legend">Your trip</h2>
+      <div class="field">
+       <label for="f-distance">Total miles you will drive<span class="req">*</span></label>
+       <input id="f-distance" type="text" inputmode="decimal" placeholder="1200">
+       <span class="hint">The road miles from your maps app, counting side trips and the drive home if you are coming back.</span>
+      </div>
+      <div class="field">
+       <label for="f-price" id="f-price-label">Fuel price, dollars per gallon<span class="req">*</span></label>
+       <input id="f-price" type="text" inputmode="decimal" placeholder="4.37">
+       <span class="hint">Today's pump price for the fuel your RV burns. <a href="https://gasprices.aaa.com/" target="_blank" rel="noopener">AAA</a> posts the daily state average for regular and diesel, and the <a href="https://www.eia.gov/petroleum/gasdiesel/" target="_blank" rel="noopener">Energy Information Administration</a> posts the weekly national one.</span>
+      </div>
+     </div>
+     <div class="panel panel-24">
       <h2 class="form-legend">Your RV</h2>
       <div class="field">
        <label for="f-mpg">Your own miles per gallon</label>
@@ -80,23 +93,13 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
        <span class="hint" id="f-towed-hint" style="display:none">This is the miles per gallon of the vehicle pulling the RV.</span>
       </div>
       <p class="note-sm strong" id="f-mpg-note"></p>
+     </div>
+     <div class="panel panel-24">
+      <h2 class="form-legend">Fuel stops (optional)</h2>
       <div class="field">
        <label for="f-tank">Fuel tank size, gallons</label>
        <input id="f-tank" type="text" inputmode="decimal" placeholder="80">
        <span class="hint">On the spec sheet or in the owner's manual. On a towable, this is the tank of the vehicle doing the pulling. Add it to see how many fuel stops the trip needs.</span>
-      </div>
-     </div>
-     <div class="panel panel-24">
-      <h2 class="form-legend">Your trip</h2>
-      <div class="field">
-       <label for="f-distance">Total miles you will drive<span class="req">*</span></label>
-       <input id="f-distance" type="text" inputmode="decimal" placeholder="1200">
-       <span class="hint">The road miles from your maps app, counting side trips and the drive home if you are coming back.</span>
-      </div>
-      <div class="field">
-       <label for="f-price" id="f-price-label">Fuel price, dollars per gallon<span class="req">*</span></label>
-       <input id="f-price" type="text" inputmode="decimal" placeholder="4.37">
-       <span class="hint">Today's pump price for the fuel your RV burns. <a href="https://gasprices.aaa.com/" target="_blank" rel="noopener">AAA</a> posts the daily state average for regular and diesel, and the <a href="https://www.eia.gov/petroleum/gasdiesel/" target="_blank" rel="noopener">Energy Information Administration</a> posts the weekly national one.</span>
       </div>
      </div>
      <p class="note-sm mb-10">Your MPG, RV type and tank size are kept in this browser, so the next visit starts where this one ended. Everything else is yours alone and goes nowhere.</p>
