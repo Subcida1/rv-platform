@@ -546,7 +546,7 @@
     "sources": []
   },
   "guides/battery-winter-storage.html": {
-    "hash": "22993cf2e07509be",
+    "hash": "db4012a434df2cd1",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -568,14 +568,14 @@
     "claims": []
   },
   "guides/food-storage.html": {
-    "hash": "2d36e557a9c7320c",
+    "hash": "bfb3da4315e19be4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "guides/freeze-damage-triage.html": {
-    "hash": "c47d20e6c962c307",
+    "hash": "425e1e32e88cea20",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -597,7 +597,7 @@
     "claims": "a0146313ebc9d955"
   },
   "guides/roof-snow-load.html": {
-    "hash": "8b4fc7fdd6eaf4c7",
+    "hash": "103f5ad746d1d3fa",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -683,7 +683,7 @@
     "claims": []
   },
   "guides/rv-black-tank-routine.html": {
-    "hash": "d95b5d697b1cb9f7",
+    "hash": "25d446da8c5c263f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -695,7 +695,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-black-tank.html": {
-    "hash": "adeb1000c10767b6",
+    "hash": "64fffa549a1002db",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -738,7 +738,7 @@
     "claims": "9e753c5476a782bd"
   },
   "guides/rv-delamination.html": {
-    "hash": "4f1eaa87fcea076d",
+    "hash": "6f4d9aa63fc72e62",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -750,7 +750,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-driving-motorhome.html": {
-    "hash": "b0f83d7f5989512d",
+    "hash": "9eef4a4f831f93ac",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -762,7 +762,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-engine-overheating.html": {
-    "hash": "f9110b484d324b04",
+    "hash": "eecdede7bfe44b25",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -771,7 +771,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-door-wont-latch.html": {
-    "hash": "2f11889b0e5597cf",
+    "hash": "8eb64b444b5a5a66",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -783,7 +783,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-steps-not-working.html": {
-    "hash": "6d9e9c668bfabfd2",
+    "hash": "4d219f8ca74c1d21",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -795,7 +795,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-frame-cracks.html": {
-    "hash": "5f3c38552a651ea3",
+    "hash": "b6a52218793f64e2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -804,7 +804,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-fridge-leveling.html": {
-    "hash": "41055dab9adb70c6",
+    "hash": "f34252435df96c15",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -884,7 +884,7 @@
     "claims": []
   },
   "guides/rv-heating-off-grid.html": {
-    "hash": "b7b2852f2e2580f2",
+    "hash": "9a9c75ae4dacedf7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -893,7 +893,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-level-towing-setup.html": {
-    "hash": "fe254fd0046299f3",
+    "hash": "843c26398dd38092",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -902,7 +902,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-leveling-jacks-not-working.html": {
-    "hash": "273664e3ca9ac4d9",
+    "hash": "cd3c1cd9f2006afb",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -935,7 +935,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-macerator-toilet.html": {
-    "hash": "b90e6569cf491b78",
+    "hash": "f14c9f2aa46eeb1e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -969,7 +969,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pin-weight-and-payload.html": {
-    "hash": "3ce7358e9915e222",
+    "hash": "96b83440c066b97f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -993,7 +993,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-detector-beeping.html": {
-    "hash": "b2293483fcb0d95b",
+    "hash": "51ff2fdd59457ad5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1025,7 +1025,7 @@
     "claims": []
   },
   "guides/rv-propane-tank-wont-fill.html": {
-    "hash": "a6e7b5eca51b471f",
+    "hash": "d5e58b772b65529e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1099,7 +1099,7 @@
     "claims": "8557baaf9b567d43"
   },
   "guides/rv-solar-basics.html": {
-    "hash": "79c22521a0766b66",
+    "hash": "d3bc8c143f2879e7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1108,7 +1108,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-solar-not-charging.html": {
-    "hash": "e893b33f4bfb1de8",
+    "hash": "a0b45d231a4523c7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1120,7 +1120,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tank-sensors-reading-wrong.html": {
-    "hash": "e77adc89557ed143",
+    "hash": "f15845b662d37980",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1142,7 +1142,7 @@
     "claims": "12f7a8379a3ca6a4"
   },
   "guides/rv-toilet-not-flushing.html": {
-    "hash": "257710a4238790be",
+    "hash": "cc55b34c189e1861",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1154,7 +1154,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-capacity.html": {
-    "hash": "7578335c7918fa03",
+    "hash": "0ee103b2e4a699fd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1166,7 +1166,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-trailer.html": {
-    "hash": "be613b30a32d17f9",
+    "hash": "51405ff08cd0ddda",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1178,7 +1178,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-trailer-wheel-bearings.html": {
-    "hash": "1244a1b89e24a35e",
+    "hash": "9ef8d86ec804b76b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1202,7 +1202,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-two-appliances-stopped.html": {
-    "hash": "96fa91e0d6992110",
+    "hash": "0c28858049becb31",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1214,7 +1214,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-anode-rod.html": {
-    "hash": "0e5957e409a80446",
+    "hash": "4ea65427c4b50cd2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1246,7 +1246,7 @@
     "claims": "18cbb61bba603005"
   },
   "guides/rv-water-pressure.html": {
-    "hash": "48535da1e776173f",
+    "hash": "a5517809ddc239db",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1272,7 +1272,7 @@
     "sources": []
   },
   "guides/rv-window-leaking.html": {
-    "hash": "074f25d326d4b004",
+    "hash": "a8cb7823495cdb45",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1314,7 +1314,7 @@
     "claims": []
   },
   "guides/trailer-brakes-required.html": {
-    "hash": "39ab55f6b376c168",
+    "hash": "07ed7247b6aadc70",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1419,7 +1419,7 @@
     "sources": []
   },
   "manuals/start-here.html": {
-    "hash": "53938951c2595ac2",
+    "hash": "380928d7a9a4c800",
     "status": "unverified",
     "verified_by": " CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed.",
     "verified_at": null,
