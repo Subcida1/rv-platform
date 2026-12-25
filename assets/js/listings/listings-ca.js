@@ -1529,5 +1529,16 @@ window.RV_LISTINGS_CA = [
   ],  "base": "redlands",  "areas": [],  "region": "The Inland Empire",  "spec": "RV chassis and coach service center",  "addr": "510 Amigos Drive, Redlands, CA 92373",  "ll": [ 34.05957,
    -117.22318
   ],  "reg": "inland-empire",  "id": "biz-589a332359"
+ },
+ {  "areas": [
+   "fresno",
+   "madera",
+   "clovis",
+   "reedley",
+   "visalia",
+   "chowchilla"
+  ],  "base": "fresno",  "c": "Fresno, CA",  "d": "Global Tire Service is a 24/7 mobile roadside tire and rim service based in Fresno, California. We come to motorhomes, RVs and trailers for tire repair, replacement, mounting and wheel service. We also serve commercial trucks. Mobile tire and rim services only; no towing or general RV mechanical repair. Call for availability and a quote.",  "g": [
+   "tires"
+  ],  "n": "Global Tire Service",  "own": true,  "p": "559-646-5303",  "reg": "central-valley",  "region": "The San Joaquin Valley",  "t": "mobile",  "u": "https://yeremyaabrahamyan.wixsite.com/mobiletireservice",  "seen": "Dec 2026",  "id": "biz-97d0ed7c34"
  }
 ];
