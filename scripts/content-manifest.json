@@ -558,10 +558,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/de-winterize-rv.html": {
-    "hash": "0ab1dcfa5dfcfcd7",
+    "hash": "f089d9e6b212e8de",
     "status": "verified",
-    "verified_by": "Claude Opus 5.6 review 2026-12-23 of the water heater safety edits, changed lines only. No spec, waived as before CHANGED 2026-12-23: a contextual internal link to guides/rv-propane-leak-test.html was added inside an existing sentence, in the internal-linking pass T asked for. Not one word of prose changed; the recorded digest moves because a tag now sits inside the sentence and the extractor reads a tag as a space, which puts a space before the following comma. The claim set is untouched.",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -619,10 +619,10 @@
     "claims": "f82066e98fbddabb"
   },
   "guides/rv-air-conditioner-not-cooling.html": {
-    "hash": "2e193fc8ad074c7b",
+    "hash": "5e389dfd9b854407",
     "status": "verified",
-    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: FAIL then fixed (rooftop sources replace truck cab manual)",
-    "verified_at": "2026-12-22",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -947,10 +947,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-maintenance-schedule.html": {
-    "hash": "1b91857dad84e279",
+    "hash": "c4fd705ac78808de",
     "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
-    "verified_at": "2026-12-22",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1005,10 +1005,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-furnace-wont-light.html": {
-    "hash": "8f7aa637664bf913",
+    "hash": "7af761f49b44e669",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1047,10 +1047,10 @@
     "claims": "766d76473220c008"
   },
   "guides/rv-roof-inspection.html": {
-    "hash": "e8a2acab9ef0e116",
+    "hash": "aecd062639389724",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 source check 2026-12-21 of the claims PR 54 could not read from the cloud: Jayco Alante and Keystone manuals (incl. service table), ready.gov tornadoes and floods. Everything else per the PR 54 fresh-context review. No spec, waived",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1079,10 +1079,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-slide-out-leaking.html": {
-    "hash": "f33a94eaa9eab610",
+    "hash": "a87caf1e63429897",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1226,10 +1226,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-bypass-valve.html": {
-    "hash": "a09606a9e7988c1a",
+    "hash": "992d6b63795d562f",
     "status": "verified",
-    "verified_by": "Claude Opus 5.6 review 2026-12-23 of the water heater safety edits, changed lines only. No spec, waived as before",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1255,10 +1255,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-pump-wont-prime.html": {
-    "hash": "acc2022244fbd097",
+    "hash": "de19784665ee4c7f",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet subagent review against SHURflo's chart, six findings fixed and rechecked, drafted by Claude Sonnet 5.6, 2026-12-23",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
