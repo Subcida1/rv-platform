@@ -102,16 +102,18 @@
     }
   };
 
-  /* Answer in any order and land on a result. No answer at all asks the first question, which is
-   * the one that removes the most people: a bare spigot takes no filter at all. */
+  /* What the reader came to buy is asked first. The hose end only matters for a filter that screws onto
+   * the hose, so nobody holding an old cartridge is asked about a spigot. */
   function identify(answers) {
     var a = answers || {};
-    if (!a.connection) return { ask: 'connection' };
-    if (a.connection === 'bare') return { result: 'bare' };
-    if (a.connection === 'unsure') return { result: 'unsure-connection' };
     if (!a.buying) return { ask: 'buying' };
-    if (a.buying === 'inline') return { result: 'inline' };
     if (a.buying === 'housing') return { result: 'housing' };
+    if (a.buying === 'inline') {
+      if (!a.connection) return { ask: 'connection' };
+      if (a.connection === 'bare') return { result: 'bare' };
+      if (a.connection === 'unsure') return { result: 'unsure-connection' };
+      return { result: 'inline' };
+    }
     if (a.buying === 'cartridge') {
       if (!a.diameter) return { ask: 'diameter' };
       if (!a.length) return { ask: 'length' };
@@ -213,7 +215,9 @@
 
   function renderInline() {
     var d = rec();
-    var items = (d.inline || []).map(function (f) {
+    /* Some of the makers' inline filters are plumbed in under a counter and do not fit a hose. */
+    function plumbed(f) { return /NPT|quick connect/i.test(f.connection || ''); }
+    function item(f) {
       var p = publishedFields(f);
       return '<div class="panel">\n' +
         '      <h3>' + itemName(f) + '</h3>\n' +
@@ -226,11 +230,16 @@
         '      ' + sourceLine(f.source) +
         (f.part && f.part_source && f.part_source !== f.source ? partSourceNote(f.part_source) : '') + '\n' +
         '     </div>';
-    }).join('\n');
+    }
+    var all = d.inline || [];
+    var hose = all.filter(function (f) { return !plumbed(f); }).map(item).join('\n');
+    var inside = all.filter(plumbed).map(item).join('\n');
     return '<div class="panel panel-24">\n' +
-      '      <h2 class="form-legend">Inline filters, and what each maker publishes</h2>\n' +
+      '      <h2 class="form-legend">Inline filters that go on the hose</h2>\n' +
       '      <p>These screw onto the hose and need no housing. The figures below are the maker\'s own; where a maker publishes none for a model, that is stated.</p>\n' +
-      items + '\n' +
+      hose + '\n' +
+      (inside ? '      <h2 class="form-legend">Inline filters plumbed inside the RV</h2>\n' +
+        '      <p>These do not screw onto a hose. They connect to the pipe or tube inside, at the fitting listed.</p>\n' + inside + '\n' : '') +
       '     </div>';
   }
 
