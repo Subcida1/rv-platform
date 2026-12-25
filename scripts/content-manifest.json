@@ -1326,9 +1326,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/winterize-plumbing.html": {
-    "hash": "5f1b777e99539be0",
+    "hash": "9b188a21748a0695",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
+    "verified_by": "Sonnet review 2026-12-25",
     "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/winterize-plumbing.md",

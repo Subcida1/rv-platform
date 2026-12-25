@@ -155,7 +155,7 @@ Licence: Unsplash License, https://unsplash.com/license
 Cropped and resized to 1600px wide. Propane fill guide.
 
 ## unsplash-snow-trailer
-A travel trailer covered in snow beside a frozen lake. Source: Unsplash, Photo ID 4w6j7SWFbvY, https://unsplash.com/photos/white-and-brown-camper-trailer-on-snow-covered-ground-4w6j7SWFbvY
+A travel trailer covered in snow beside an icy river. Source: Unsplash, Photo ID 4w6j7SWFbvY, https://unsplash.com/photos/white-and-brown-camper-trailer-on-snow-covered-ground-4w6j7SWFbvY
 Author: Erik Mclean.
 Licence: Unsplash License, https://unsplash.com/license
 Cropped and resized to 1600px wide. Winterize guide band.
