@@ -587,10 +587,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "d2d96cb318c60645",
+    "hash": "11f0b879a9295a73",
     "status": "verified",
-    "verified_by": "added Where Is It Leaking link and count, Sonnet 5.6 2026-12-24",
-    "verified_at": "2026-12-24",
+    "verified_by": "Sonnet review 2026-12-25",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -663,9 +663,9 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-not-charging.html": {
-    "hash": "0c4c7e604a52789f",
+    "hash": "e08ff62aa6fc08b6",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked",
+    "verified_by": "Sonnet review 2026-12-25",
     "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-battery-not-charging.md",
@@ -1255,9 +1255,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-pump-wont-prime.html": {
-    "hash": "de19784665ee4c7f",
+    "hash": "43db7ec81b7019c7",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked. No spec, waived as before",
+    "verified_by": "Sonnet review 2026-12-25",
     "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
