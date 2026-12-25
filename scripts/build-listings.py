@@ -102,7 +102,7 @@ CLAIM_CARD = """      <div class="form-card  sp-34" id="claim">
         <div class="flex between gap">
           <div>
             <h3>List your RV business</h3>
-            <p class="form-sub">Listings are for RV repair and service providers and RV detailers. Tire shops and other general businesses are not listed, even if they work on RVs. Free, permanent, yours to control. A person checks every listing before it goes up.</p>
+            <p class="form-sub"><strong>RV service providers only.</strong> RV repair and service must be your business. If RVs are just one of the vehicles you work on, as at a tire shop, auto shop or truck shop, you are a vehicle service provider and will not be listed. Washing and detailing businesses are not listed. Free, permanent, yours to control. A person checks every listing before it goes up.</p>
           </div>
         </div>
         <div class="claim-tabs" role="group" aria-label="Add a business or claim a listing">
@@ -171,9 +171,12 @@ CLAIM_CARD = """      <div class="form-card  sp-34" id="claim">
               <option value="mobile">Mobile technician, comes to the RV</option>
               <option value="center">Shop or service center</option>
               <option value="both">Both</option>
-              <option value="detail">Detailing only, no repairs</option>
             </select>
             <span class="err" id="cl-type-err"></span>
+          </div>
+          <div class="fld only-new">
+            <label class="claim-license"><input type="checkbox" id="cl-rv"> <span>We are an RV service provider. We are not a general vehicle, tire, washing or detailing business that also takes RVs.<span class="req">*</span></span></label>
+            <span class="err" id="cl-rv-err"></span>
           </div>
           <div class="fld only-new">
             <label for="cl-services">What you work on</label>
@@ -313,16 +316,13 @@ def merge_claims(data):
         row["own"] = True
         applied += 1
     fresh = (claims.get("new_listings") or {}).get(st, [])
-    have = {r.get("n") for r in data["listings"] + data.get("detailers", [])}
+    have = {r.get("n") for r in data["listings"]}
     for payload in fresh:
         rec = {k: v for k, v in payload.items() if not k.startswith("_")}
         if rec.get("n") in have:
             sys.exit("FAIL  _data/claims.json adds %r to %s, but that name is already a "
                      "record. Reject or merge the claim instead." % (rec.get("n"), st))
-        # detailers never join the repair list: every count, map, search and town
-        # page reads "listings", so keeping them apart here keeps them out of all of it
-        kind = "detailers" if rec.get("t") == "detail" else "listings"
-        data.setdefault(kind, []).append(rec)
+        data["listings"].append(rec)
         have.add(rec.get("n"))
     if applied or fresh:
         print("claims   %s: %d override(s), %d owner listing(s)" % (st, applied, len(fresh)))
@@ -374,16 +374,6 @@ def validate(data, slug):
         bad.append("a region key is declared twice")
     used = set()
     seen = set()
-    for row in data.get("detailers", []):
-        name = row.get("n", "(unnamed)")
-        for f in REQUIRED:
-            if not str(row.get(f, "")).strip():
-                bad.append("%s: no %s" % (name, f))
-        if row.get("t") != "detail":
-            bad.append("%s: a detailer record must have type detail" % name)
-        unknown = set(row) - set(REQUIRED) - set(OPTIONAL)
-        if unknown:
-            bad.append("%s: unknown field(s) %s" % (name, ", ".join(sorted(unknown))))
     for row in data["listings"]:
         name = row.get("n", "(unnamed)")
         if name in seen:
@@ -946,17 +936,6 @@ def regions_text(data, slug):
                 tags_html=_lr.tags_html_for(r),
                 anchored=_lr.anchor_for(r["n"], r["c"]) not in seen))
             seen.add(_lr.anchor_for(r["n"], r["c"]))
-        out.append("</ul>")
-    # DETAILING HAS ITS OWN SECTION (T, 2026-12-18): washing and waxing is not repair, so
-    # these sit after every repair region and nowhere else on the site.
-    if data.get("detailers"):
-        out.append('<h2 class="finder-region-h sp-44" id="detailing">RV detailing</h2>')
-        out.append('<p class="sm">Washing, waxing and interior cleaning. These businesses '
-                   'do not do repairs.</p>')
-        out.append('<ul class="finder-region-list">')
-        for r in data["detailers"]:
-            out.append(_lr.row_html(r, data["state"], type_label="RV detailer",
-                                    tags_html=_lr.tags_html_for(r), anchored=True))
         out.append("</ul>")
     out.append("</div>")
     return "\n".join(out)

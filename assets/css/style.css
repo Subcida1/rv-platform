@@ -5384,6 +5384,7 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
 .claim-opt{font-weight:400;color:var(--text-3);font-size:var(--fs-xs)}
 .claim-license{display:flex;gap:9px;align-items:flex-start;font-size:var(--fs-sm);color:var(--text-2);line-height:1.45}
 .claim-license input{margin-top:3px;flex:none}
+.fld .claim-license input{width:24px;height:24px;padding:0;box-shadow:none}
 /* A sent claim: fields greyed and locked, the notice stays under the button. */
 .is-sent .claim-tabs,.is-sent .fld,.is-sent .claim-photos,.is-sent .claim-linkbtn,.is-sent #cl-submit{opacity:.5}
 .is-sent input,.is-sent select,.is-sent textarea,.is-sent button,.is-sent .claim-tab span{cursor:default}
