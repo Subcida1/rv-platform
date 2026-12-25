@@ -217,7 +217,7 @@
     "sources": []
   },
   "directory/california.html": {
-    "hash": "48c8e710ee23e9d5",
+    "hash": "ed7327cac219c149",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -280,7 +280,7 @@
     "sources": []
   },
   "directory/index.html": {
-    "hash": "484be55fac4d4daa",
+    "hash": "4d6e8a4e994fbd2b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -639,7 +639,7 @@
     "claims": []
   },
   "guides/rv-awning-not-working.html": {
-    "hash": "8b440dfaca23341e",
+    "hash": "2a39302828e4f3f2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -651,7 +651,7 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-disconnect.html": {
-    "hash": "600f933a1962c576",
+    "hash": "dba9d4c40e46d416",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -707,7 +707,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-chassis-battery-and-charging.html": {
-    "hash": "31a5babbd5b58ce1",
+    "hash": "1311b300bd612a65",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -716,7 +716,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-condensation-inside.html": {
-    "hash": "1842ea71979ed0d4",
+    "hash": "cb76c6dbb7c9da2e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -738,7 +738,7 @@
     "claims": "9e753c5476a782bd"
   },
   "guides/rv-delamination.html": {
-    "hash": "9b97203ade09c8c8",
+    "hash": "4f1eaa87fcea076d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -762,7 +762,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-engine-overheating.html": {
-    "hash": "b016f19d64408320",
+    "hash": "f9110b484d324b04",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -771,7 +771,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-door-wont-latch.html": {
-    "hash": "ac546a17dcb4908f",
+    "hash": "2f11889b0e5597cf",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -783,7 +783,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-steps-not-working.html": {
-    "hash": "0e686476065e12e0",
+    "hash": "6d9e9c668bfabfd2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -804,7 +804,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-fridge-leveling.html": {
-    "hash": "3ceb6204930e4b5b",
+    "hash": "41055dab9adb70c6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -816,7 +816,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-furnace-carbon-monoxide.html": {
-    "hash": "269f55878b7bd7ed",
+    "hash": "60e76b6dd3e564a8",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -838,7 +838,7 @@
     "claims": "89a67693ba48f388"
   },
   "guides/rv-fuse-keeps-blowing.html": {
-    "hash": "5d779fb7555127b1",
+    "hash": "6942aa69e882a63c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -850,7 +850,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-generator-not-charging.html": {
-    "hash": "0b468c0d8ac46a2a",
+    "hash": "c1be79eb58848aa0",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -862,7 +862,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-generator-sizing.html": {
-    "hash": "914949a008ab0d33",
+    "hash": "b13b3999d9c07ca9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -884,7 +884,7 @@
     "claims": []
   },
   "guides/rv-heating-off-grid.html": {
-    "hash": "efef0a497ebce842",
+    "hash": "b7b2852f2e2580f2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -893,7 +893,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-level-towing-setup.html": {
-    "hash": "fc1840516d4dfe27",
+    "hash": "fe254fd0046299f3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -902,7 +902,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-leveling-jacks-not-working.html": {
-    "hash": "2b7e07ecca633d2d",
+    "hash": "273664e3ca9ac4d9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -914,7 +914,7 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-lights-not-working.html": {
-    "hash": "6ded2d78ae2731b6",
+    "hash": "f378424ba3ae44dd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -926,7 +926,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-lithium-battery-not-charging.html": {
-    "hash": "7fc24f61bb21a174",
+    "hash": "32648ff09b6d3901",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -935,7 +935,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-macerator-toilet.html": {
-    "hash": "56d252c0ecc11668",
+    "hash": "b90e6569cf491b78",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -957,7 +957,7 @@
     "claims": []
   },
   "guides/rv-outlets-not-working.html": {
-    "hash": "cde958abda37a459",
+    "hash": "8793e7ec4e622145",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -969,7 +969,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pin-weight-and-payload.html": {
-    "hash": "6db0b98491d342e6",
+    "hash": "3ce7358e9915e222",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -981,7 +981,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pre-trip-walkaround.html": {
-    "hash": "e4df78c8eff2d482",
+    "hash": "edada4ff06aba4a3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -993,7 +993,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-detector-beeping.html": {
-    "hash": "a6ca522264e3aa4e",
+    "hash": "b2293483fcb0d95b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1025,7 +1025,7 @@
     "claims": []
   },
   "guides/rv-propane-tank-wont-fill.html": {
-    "hash": "a31365de524e113b",
+    "hash": "a6e7b5eca51b471f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1067,7 +1067,7 @@
     "claims": "39cbfa3d61716c6a"
   },
   "guides/rv-sewer-smell.html": {
-    "hash": "dedcfe788c8c016e",
+    "hash": "6e4fa41ec39b802e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1099,7 +1099,7 @@
     "claims": "8557baaf9b567d43"
   },
   "guides/rv-solar-basics.html": {
-    "hash": "b2c950daa8e01728",
+    "hash": "79c22521a0766b66",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1108,7 +1108,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-solar-not-charging.html": {
-    "hash": "7cb4c9148006bf2b",
+    "hash": "e893b33f4bfb1de8",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1120,7 +1120,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tank-sensors-reading-wrong.html": {
-    "hash": "48c3884dfc97b888",
+    "hash": "e77adc89557ed143",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1142,7 +1142,7 @@
     "claims": "12f7a8379a3ca6a4"
   },
   "guides/rv-toilet-not-flushing.html": {
-    "hash": "1cca7fe1b207e225",
+    "hash": "257710a4238790be",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1154,7 +1154,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-capacity.html": {
-    "hash": "60c292361c1ebaff",
+    "hash": "7578335c7918fa03",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1166,7 +1166,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-trailer.html": {
-    "hash": "6528cd6b10fe288d",
+    "hash": "be613b30a32d17f9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1178,7 +1178,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-trailer-wheel-bearings.html": {
-    "hash": "86b999b2667a3053",
+    "hash": "1244a1b89e24a35e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1214,7 +1214,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-anode-rod.html": {
-    "hash": "4eb439196abb1377",
+    "hash": "0e5957e409a80446",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1246,7 +1246,7 @@
     "claims": "18cbb61bba603005"
   },
   "guides/rv-water-pressure.html": {
-    "hash": "69bd7a0594720aa9",
+    "hash": "48535da1e776173f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1265,7 +1265,7 @@
     "claims": "34c240b69b94c574"
   },
   "guides/rv-where-is-it-leaking.html": {
-    "hash": "dc23f3f0cf2dc4d1",
+    "hash": "a5588e53817f3661",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1314,7 +1314,7 @@
     "claims": []
   },
   "guides/trailer-brakes-required.html": {
-    "hash": "27f3ce258c15f792",
+    "hash": "39ab55f6b376c168",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1336,9 +1336,9 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "bedd4a265b423458",
+    "hash": "5b87ef3b6f36c95b",
     "status": "verified",
-    "verified_by": "provider count 2031 to 2032 (Global Tire Service claim), fresh Sonnet review 2026-12-24",
+    "verified_by": "added Where Is It Leaking link and count, Sonnet 5.6 2026-12-24",
     "verified_at": "2026-12-24",
     "sources": [],
     "spec": null,
