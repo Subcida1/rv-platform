@@ -8,9 +8,7 @@
  * you flush it, whether the bowl is glazed ceramic or plastic, and whether a pump runs.
  *
  * WHAT IT DELIBERATELY DOES NOT DO. It does not guess, and it does not print a number it
- * cannot name a maker's document for. The Traveler and VacuFlush family is identified and
- * routed to Dometic's own parts guide, with no number shown, because no copy of that guide
- * naming the number was fetched from a Dometic host. _data/toilet-valves.json is the
+ * cannot name a maker's document for. _data/toilet-valves.json is the
  * record and scripts/test-toilet-valve.js holds this file, that one and the page to the
  * same facts.
  */
@@ -33,17 +31,17 @@
     },
     'dometic-traveler-vacuflush': {
       maker: 'Dometic',
-      name: 'Dometic Traveler, Traveler Lite, EcoVac and VacuFlush toilets',
-      part: null,
+      name: 'Dometic and SeaLand Traveler, Traveler Lite, EcoVac and VacuFlush toilets',
+      part: '385314349',
       partName: 'Water valve kit',
-      models: 'Traveler 500 series including the 510HPS, Traveler Lite 110, 111 and 210, EcoVac, and the VacuFlush 5000 series',
-      valvePlace: 'in the foot pedal',
-      sourceTitle: 'Dometic VacuFlush 5000 Series operation manual',
-      sourceUrl: 'https://media.dometic.com/externalassets/dometic-vacuflush-5006-_9108554828_64827.pdf',
-      sourceNote: 'Dometic lists the water valve as a spare part held in the foot pedal, and names freeze damage and a leaking valve body as the reasons to replace it.',
-      routeTitle: "Dometic support",
+      models: 'Traveler 510+ and 511+, Traveler Lite 110, 111 and 210, 2010 and 2011, 711-M28, EcoVac 146 to 149, and VacuFlush 506+, 548+ and 5006',
+      valvePlace: 'behind the cover on the foot pedal',
+      sourceTitle: 'Dometic parts list, VacuFlush 5006',
+      sourceUrl: 'https://environmentalmarine.com/content/pdfs/5006.pdf',
+      sourceNote: 'Dometic\u2019s own parts lists for every model above name 385314349 as the water valve kit. All of them are linked under Sources below.',
+      routeTitle: 'Dometic support',
       routeUrl: 'https://www.dometic.com/en-us/support',
-      routeNote: 'Dometic or one of its service partners can give you this family\u2019s valve number from the model label.'
+      routeNote: 'Model not on that list? Check the number on your model label with Dometic before you order.'
     },
     'thetford-aqua-magic-v-vi': {
       maker: 'Thetford',
@@ -73,7 +71,7 @@
   var QUESTIONS = {
     flush: {
       legend: 'How do you flush it?',
-      hint: 'This is the first fork. A gravity toilet holds water in the bowl between flushes, and its pedal or lever works a valve with no power at all.',
+      hint: 'Most RV toilets have a foot pedal.',
       options: [
         ['foot', 'A foot pedal'],
         ['hand', 'A hand lever on the side'],
@@ -89,12 +87,13 @@
         ['unsure', 'Not sure']
       ]
     },
-    dometic_pump: {
-      legend: 'Does a pump run after the flush?',
-      hint: 'A VacuFlush empties the bowl with a vacuum, and a pump runs for up to a minute afterward with a whoosh. A gravity toilet just drops its contents and nothing runs.',
+    dometic_valve: {
+      legend: 'Where does the water line go in?',
+      hint: 'Follow the water line to the toilet. The 300 and 400 series have the valve on the base. The Traveler, SeaLand, EcoVac and VacuFlush have it at the foot pedal, behind a cover that pulls off. The two valves do not swap.',
       options: [
-        ['gravity', 'No pump, the bowl just drops'],
-        ['vacuflush', 'Yes, a pump runs and the bowl empties with a whoosh']
+        ['base', 'Into the base, above the model label'],
+        ['pedal', 'Into the foot pedal, behind its cover'],
+        ['unsure', 'Not sure']
       ]
     },
     thetford_bowl: {
@@ -135,8 +134,11 @@
       return { result: 'two', families: ['thetford-aqua-magic-v-vi', 'thetford-residence-style-ii'] };
     }
 
-    if (!a.dometic_pump) return { ask: 'dometic_pump' };
-    if (a.dometic_pump === 'vacuflush') return family('dometic-traveler-vacuflush');
+    /* Not "does a pump run": the Traveler and Traveler Lite have no pump and still take the pedal valve
+     * (Dometic's parts lists, read 2026-12-25). Where the valve sits is what separates the two kits. */
+    if (!a.dometic_valve) return { ask: 'dometic_valve' };
+    if (a.dometic_valve === 'pedal') return family('dometic-traveler-vacuflush');
+    if (a.dometic_valve === 'unsure') return { result: 'two', families: ['dometic-300-400-gravity', 'dometic-traveler-vacuflush'] };
     return family('dometic-300-400-gravity');
   }
 
@@ -199,10 +201,12 @@
 
     if (out.result === 'two') {
       var t = '<div class="panel panel-24">';
-      t += '<p class="body-15">Two Thetford toilets have a plastic bowl and a foot pedal, and they take different valve kits. The data tag decides which you have, and so does the height: Thetford publishes the Aqua-Magic VI at 17.8 in and the Residence at 18 in, measured from the floor to the rim.</p>';
+      var dom = FAMILIES[out.families[0]].maker === 'Dometic';
+      t += dom ? '<p class="body-15">It is one of these two kits, and they do not swap. The model number decides. Dometic puts its label on the toilet base.</p>'
+        : '<p class="body-15">Two Thetford toilets have a plastic bowl and a foot pedal, and they take different valve kits. The data tag decides which you have, and so does the height: Thetford publishes the Aqua-Magic VI at 17.8 in and the Residence at 18 in, measured from the floor to the rim.</p>';
       t += familyHtml(out.families[0]);
       t += familyHtml(out.families[1]);
-      t += '<p class="note-sm">The tag names the model. <a class="link" href="https://www.thetford.com/us/faq/where-can-i-locate-the-serial-number-for-my-toilet/" target="_blank" rel="noopener">Thetford, where the serial number is</a>.</p>';
+      if (!dom) t += '<p class="note-sm">The tag names the model. <a class="link" href="https://www.thetford.com/us/faq/where-can-i-locate-the-serial-number-for-my-toilet/" target="_blank" rel="noopener">Thetford, where the serial number is</a>.</p>';
       t += '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" data-tv="reset">Start over</button></p>';
       t += '</div>';
       return t;
@@ -241,9 +245,9 @@
       if (key === 'reset') { answers = {}; draw(); return; }
       answers[key] = b.getAttribute('data-tv-value');
       /* Going back to the flush question clears the answers that hang off it. */
-      if (key === 'flush') { delete answers.brand; delete answers.dometic_pump;
+      if (key === 'flush') { delete answers.brand; delete answers.dometic_valve;
                              delete answers.thetford_bowl; }
-      if (key === 'brand') { delete answers.dometic_pump; delete answers.thetford_bowl; }
+      if (key === 'brand') { delete answers.dometic_valve; delete answers.thetford_bowl; }
       draw();
       if (!identify(answers).ask && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-toilet-valve', page: location.pathname });
       out.scrollIntoView({ block: 'nearest' });

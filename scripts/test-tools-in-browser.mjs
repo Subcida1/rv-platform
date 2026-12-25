@@ -78,7 +78,7 @@ const TOOLS = [
  ['toilet-valve-dometic', 'tools/rv-toilet-valve.html',
   {'[data-tv="flush"][data-tv-value="foot"]': {click:true},
    '[data-tv="brand"][data-tv-value="dometic"]': {click:true},
-   '[data-tv="dometic_pump"][data-tv-value="gravity"]': {click:true}},
+   '[data-tv="dometic_valve"][data-tv-value="base"]': {click:true}},
   'tv-result', '385311641'],
  ['toilet-valve-thetford', 'tools/rv-toilet-valve.html',
   {'[data-tv="flush"][data-tv-value="hand"]': {click:true},
@@ -88,25 +88,24 @@ const TOOLS = [
     cartridge paths are the ones that matter: the answer is the measured format, so a wrong
     format on a correct click is the failure this catches. */
  ['water-filter-inline', 'tools/rv-water-filter.html',
-  {'[data-wf="connection"][data-wf-value="ght"]': {click:true},
-   '[data-wf="buying"][data-wf-value="inline"]': {click:true}},
+  {'[data-wf="buying"][data-wf-value="inline"]': {click:true},
+   '[data-wf="connection"][data-wf-value="ght"]': {click:true}},
   'wf-result', 'WD-GDS'],                          // Waterdrop's inline hose filter, from its own page
  ['water-filter-slim', 'tools/rv-water-filter.html',
-  {'[data-wf="connection"][data-wf-value="ght"]': {click:true},
-   '[data-wf="buying"][data-wf-value="cartridge"]': {click:true},
+  {'[data-wf="buying"][data-wf-value="cartridge"]': {click:true},
    '[data-wf="diameter"][data-wf-value="2.5"]': {click:true},
    '[data-wf="length"][data-wf-value="10"]': {click:true},
    '[data-wf="endcap"][data-wf-value="doe"]': {click:true}},
   'wf-result', '10 inch by 2.5 inch'],             // the Slim Line format, not Big Blue
  ['water-filter-bigblue', 'tools/rv-water-filter.html',
-  {'[data-wf="connection"][data-wf-value="ght"]': {click:true},
-   '[data-wf="buying"][data-wf-value="cartridge"]': {click:true},
+  {'[data-wf="buying"][data-wf-value="cartridge"]': {click:true},
    '[data-wf="diameter"][data-wf-value="4.5"]': {click:true},
    '[data-wf="length"][data-wf-value="10"]': {click:true},
    '[data-wf="endcap"][data-wf-value="doe"]': {click:true}},
   'wf-result', '10 inch by 4.5 inch'],             // the Big Blue format, not Slim Line
  ['water-filter-bare', 'tools/rv-water-filter.html',
-  {'[data-wf="connection"][data-wf-value="bare"]': {click:true}},
+  {'[data-wf="buying"][data-wf-value="inline"]': {click:true},
+   '[data-wf="connection"][data-wf-value="bare"]': {click:true}},
   'wf-result', 'slip-on adapter'],                 // no thread, so no filter seals without one
 ];
 for (const [name, page, inputs, outId, expect] of TOOLS) {
