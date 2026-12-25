@@ -1,39 +1,6 @@
 {
  "generated_at": "2026-12-22T06:04:39Z",
  "new_listings": {
-  "CA": [
-   {
-    "_key": "ca:global-tire-service",
-    "_proof": "manual",
-    "_tier": "claimed",
-    "areas": [
-     "Fresno",
-     "Madera",
-     "Clovis",
-     "Reedley",
-     "Visalia",
-     "Chowchilla"
-    ],
-    "base": "Fresno",
-    "c": "Fresno, CA",
-    "d": "Global Tire Service is a 24/7 mobile roadside tire and rim service based in Fresno, California. We come to motorhomes, RVs and trailers for tire repair, replacement, mounting and wheel service. We also serve commercial trucks. Mobile tire and rim services only; no towing or general RV mechanical repair. Call for availability and a quote.",
-    "evidence": {
-     "audited": "2026-12-24",
-     "owner_claim": "0fea1726-5a9e-4d48-a66e-8ce84e8cb535",
-     "proof": "manual"
-    },
-    "g": [
-     "tires"
-    ],
-    "n": "Global Tire Service",
-    "own": true,
-    "p": "559-646-5303",
-    "reg": "central-valley",
-    "region": "The San Joaquin Valley",
-    "t": "mobile",
-    "u": "https://yeremyaabrahamyan.wixsite.com/mobiletireservice"
-   }
-  ],
   "CT": [
    {
     "_key": "ct:coastal-care-detail-llc",

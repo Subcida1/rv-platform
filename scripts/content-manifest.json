@@ -217,7 +217,7 @@
     "sources": []
   },
   "directory/california.html": {
-    "hash": "48c8e710ee23e9d5",
+    "hash": "ed7327cac219c149",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -280,7 +280,7 @@
     "sources": []
   },
   "directory/index.html": {
-    "hash": "484be55fac4d4daa",
+    "hash": "4d6e8a4e994fbd2b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -546,7 +546,7 @@
     "sources": []
   },
   "guides/battery-winter-storage.html": {
-    "hash": "22993cf2e07509be",
+    "hash": "db4012a434df2cd1",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -558,24 +558,24 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/de-winterize-rv.html": {
-    "hash": "0ab1dcfa5dfcfcd7",
+    "hash": "9efbd176dcf2d10a",
     "status": "verified",
-    "verified_by": "Claude Opus 5.6 review 2026-12-23 of the water heater safety edits, changed lines only. No spec, waived as before CHANGED 2026-12-23: a contextual internal link to guides/rv-propane-leak-test.html was added inside an existing sentence, in the internal-linking pass T asked for. Not one word of prose changed; the recorded digest moves because a tag now sits inside the sentence and the extractor reads a tag as a space, which puts a space before the following comma. The claim set is untouched.",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "guides/food-storage.html": {
-    "hash": "2d36e557a9c7320c",
+    "hash": "bfb3da4315e19be4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "guides/freeze-damage-triage.html": {
-    "hash": "c47d20e6c962c307",
+    "hash": "425e1e32e88cea20",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -597,7 +597,7 @@
     "claims": "a0146313ebc9d955"
   },
   "guides/roof-snow-load.html": {
-    "hash": "8b4fc7fdd6eaf4c7",
+    "hash": "103f5ad746d1d3fa",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -609,20 +609,20 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-12-volt-problems.html": {
-    "hash": "c47561d3195c1632",
+    "hash": "a3d75c69f569f059",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-12-volt-problems.md",
     "spec_waived": false,
     "claims": "f82066e98fbddabb"
   },
   "guides/rv-air-conditioner-not-cooling.html": {
-    "hash": "2e193fc8ad074c7b",
+    "hash": "0ba5744b52d3357c",
     "status": "verified",
-    "verified_by": "Drafted by Sonnet 5.6, accuracy reviewed by Opus 2026-12-22: FAIL then fixed (rooftop sources replace truck cab manual)",
-    "verified_at": "2026-12-22",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -639,7 +639,7 @@
     "claims": []
   },
   "guides/rv-awning-not-working.html": {
-    "hash": "8b440dfaca23341e",
+    "hash": "2a39302828e4f3f2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -651,7 +651,7 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-disconnect.html": {
-    "hash": "600f933a1962c576",
+    "hash": "dba9d4c40e46d416",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -663,27 +663,27 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-not-charging.html": {
-    "hash": "3a7dc1eaa33f3ad7",
+    "hash": "0c4c7e604a52789f",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer: PASS; then one sentence reworded with the same meaning. No spec, waived as before",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-battery-not-charging.md",
     "spec_waived": false,
     "claims": "f2c9a068f6c16e27"
   },
   "guides/rv-black-tank-clogged.html": {
-    "hash": "82d8bf9ef804e253",
+    "hash": "f466cdfa38f52dcf",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-black-tank-clogged.md",
     "spec_waived": false,
     "claims": []
   },
   "guides/rv-black-tank-routine.html": {
-    "hash": "d95b5d697b1cb9f7",
+    "hash": "25d446da8c5c263f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -695,7 +695,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-black-tank.html": {
-    "hash": "adeb1000c10767b6",
+    "hash": "64fffa549a1002db",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -707,7 +707,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-chassis-battery-and-charging.html": {
-    "hash": "31a5babbd5b58ce1",
+    "hash": "1311b300bd612a65",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -716,7 +716,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-condensation-inside.html": {
-    "hash": "1842ea71979ed0d4",
+    "hash": "cb76c6dbb7c9da2e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -728,17 +728,17 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-converter-not-charging.html": {
-    "hash": "1201865dcabaa386",
+    "hash": "2a8478ea1159c234",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-converter-not-charging.md",
     "spec_waived": false,
     "claims": "9e753c5476a782bd"
   },
   "guides/rv-delamination.html": {
-    "hash": "9b97203ade09c8c8",
+    "hash": "6f4d9aa63fc72e62",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -750,7 +750,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-driving-motorhome.html": {
-    "hash": "b0f83d7f5989512d",
+    "hash": "9eef4a4f831f93ac",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -762,7 +762,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-engine-overheating.html": {
-    "hash": "b016f19d64408320",
+    "hash": "eecdede7bfe44b25",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -771,7 +771,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-door-wont-latch.html": {
-    "hash": "ac546a17dcb4908f",
+    "hash": "8eb64b444b5a5a66",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -783,7 +783,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-entry-steps-not-working.html": {
-    "hash": "0e686476065e12e0",
+    "hash": "4d219f8ca74c1d21",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -795,7 +795,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-frame-cracks.html": {
-    "hash": "5f3c38552a651ea3",
+    "hash": "b6a52218793f64e2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -804,7 +804,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-fridge-leveling.html": {
-    "hash": "3ceb6204930e4b5b",
+    "hash": "f34252435df96c15",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -816,7 +816,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-furnace-carbon-monoxide.html": {
-    "hash": "269f55878b7bd7ed",
+    "hash": "60e76b6dd3e564a8",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -828,17 +828,17 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-furnace-not-working.html": {
-    "hash": "f1048a552e67b661",
+    "hash": "5239e1a8a0edb54a",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-furnace-not-working.md",
     "spec_waived": false,
     "claims": "89a67693ba48f388"
   },
   "guides/rv-fuse-keeps-blowing.html": {
-    "hash": "5d779fb7555127b1",
+    "hash": "6942aa69e882a63c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -850,7 +850,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-generator-not-charging.html": {
-    "hash": "0b468c0d8ac46a2a",
+    "hash": "c1be79eb58848aa0",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -862,7 +862,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-generator-sizing.html": {
-    "hash": "914949a008ab0d33",
+    "hash": "b13b3999d9c07ca9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -884,7 +884,7 @@
     "claims": []
   },
   "guides/rv-heating-off-grid.html": {
-    "hash": "efef0a497ebce842",
+    "hash": "9a9c75ae4dacedf7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -893,7 +893,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-level-towing-setup.html": {
-    "hash": "fc1840516d4dfe27",
+    "hash": "843c26398dd38092",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -902,7 +902,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-leveling-jacks-not-working.html": {
-    "hash": "2b7e07ecca633d2d",
+    "hash": "cd3c1cd9f2006afb",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -914,7 +914,7 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-lights-not-working.html": {
-    "hash": "6ded2d78ae2731b6",
+    "hash": "f378424ba3ae44dd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -926,7 +926,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-lithium-battery-not-charging.html": {
-    "hash": "7fc24f61bb21a174",
+    "hash": "32648ff09b6d3901",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -935,7 +935,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-macerator-toilet.html": {
-    "hash": "56d252c0ecc11668",
+    "hash": "f14c9f2aa46eeb1e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -947,17 +947,17 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-maintenance-schedule.html": {
-    "hash": "1b91857dad84e279",
+    "hash": "6ded837b1548cc33",
     "status": "verified",
-    "verified_by": "Sonnet 5.6 change, checked by Opus 5.6 2026-12-22; fixes applied",
-    "verified_at": "2026-12-22",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "guides/rv-outlets-not-working.html": {
-    "hash": "cde958abda37a459",
+    "hash": "8793e7ec4e622145",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -969,7 +969,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pin-weight-and-payload.html": {
-    "hash": "6db0b98491d342e6",
+    "hash": "96b83440c066b97f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -981,7 +981,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pre-trip-walkaround.html": {
-    "hash": "e4df78c8eff2d482",
+    "hash": "edada4ff06aba4a3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -993,7 +993,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-detector-beeping.html": {
-    "hash": "a6ca522264e3aa4e",
+    "hash": "51ff2fdd59457ad5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1005,10 +1005,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-furnace-wont-light.html": {
-    "hash": "8f7aa637664bf913",
+    "hash": "80bd3371309852ec",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1025,7 +1025,7 @@
     "claims": []
   },
   "guides/rv-propane-tank-wont-fill.html": {
-    "hash": "a31365de524e113b",
+    "hash": "d5e58b772b65529e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1037,37 +1037,37 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-refrigerator-not-cooling.html": {
-    "hash": "ef27a573216f0bbc",
+    "hash": "c7abe3a1ac1d26b6",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-refrigerator-not-cooling.md",
     "spec_waived": false,
     "claims": "766d76473220c008"
   },
   "guides/rv-roof-inspection.html": {
-    "hash": "e8a2acab9ef0e116",
+    "hash": "2ce8c79b6daa64c4",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 source check 2026-12-21 of the claims PR 54 could not read from the cloud: Jayco Alante and Keystone manuals (incl. service table), ready.gov tornadoes and floods. Everything else per the PR 54 fresh-context review. No spec, waived",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "guides/rv-roof-leak-repair.html": {
-    "hash": "83c1f162cd11e51f",
+    "hash": "9a8a74eb1aab62b4",
     "status": "verified",
-    "verified_by": "Wording-only edit 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer: PASS, no fact, number or safety meaning changed. Earlier verification of the content stands. No spec, waived",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-roof-leak-repair.md",
     "spec_waived": false,
     "claims": "39cbfa3d61716c6a"
   },
   "guides/rv-sewer-smell.html": {
-    "hash": "dedcfe788c8c016e",
+    "hash": "6e4fa41ec39b802e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1079,27 +1079,27 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-slide-out-leaking.html": {
-    "hash": "f33a94eaa9eab610",
+    "hash": "cd55ac878e9cb36f",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": "c78a8031f12fba7c"
   },
   "guides/rv-slide-out-not-working.html": {
-    "hash": "5c26f9a202ed13c3",
+    "hash": "7588f7cb37c494c8",
     "status": "verified",
-    "verified_by": "Claude Duet (Opus 5.5), independent re-verify in a fresh context on T's standing approval of 2026-12-18; whole page read, every claim changed by the part 2 batch 2 standard pass checked against the opened maker manuals and official sources",
-    "verified_at": "2026-12-18",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-slide-out-not-working.md",
     "spec_waived": false,
     "claims": "8557baaf9b567d43"
   },
   "guides/rv-solar-basics.html": {
-    "hash": "b2c950daa8e01728",
+    "hash": "d3bc8c143f2879e7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1108,7 +1108,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-solar-not-charging.html": {
-    "hash": "7cb4c9148006bf2b",
+    "hash": "a0b45d231a4523c7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1120,7 +1120,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tank-sensors-reading-wrong.html": {
-    "hash": "48c3884dfc97b888",
+    "hash": "f15845b662d37980",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1132,17 +1132,17 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "deecc832bbf0c740",
+    "hash": "8e6b8084af5b1a1b",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 fresh-context review 2026-12-24, photo caption",
-    "verified_at": "2026-12-24",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-tire-replacement.md",
     "spec_waived": false,
     "claims": "12f7a8379a3ca6a4"
   },
   "guides/rv-toilet-not-flushing.html": {
-    "hash": "1cca7fe1b207e225",
+    "hash": "cc55b34c189e1861",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1154,7 +1154,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-capacity.html": {
-    "hash": "60c292361c1ebaff",
+    "hash": "0ee103b2e4a699fd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1166,7 +1166,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-trailer.html": {
-    "hash": "6528cd6b10fe288d",
+    "hash": "51405ff08cd0ddda",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1178,7 +1178,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-trailer-wheel-bearings.html": {
-    "hash": "86b999b2667a3053",
+    "hash": "9ef8d86ec804b76b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1202,7 +1202,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-two-appliances-stopped.html": {
-    "hash": "96fa91e0d6992110",
+    "hash": "0c28858049becb31",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1214,7 +1214,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-anode-rod.html": {
-    "hash": "4eb439196abb1377",
+    "hash": "4ea65427c4b50cd2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1226,27 +1226,27 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-bypass-valve.html": {
-    "hash": "a09606a9e7988c1a",
+    "hash": "9ffa779c734b3ec5",
     "status": "verified",
-    "verified_by": "Claude Opus 5.6 review 2026-12-23 of the water heater safety edits, changed lines only. No spec, waived as before",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "guides/rv-water-heater-not-heating.html": {
-    "hash": "9686c556cbaa7b77",
+    "hash": "2535823976fd8823",
     "status": "verified",
-    "verified_by": "Claude Opus 5.6 CHANGED 2026-12-23: a contextual internal link to guides/rv-water-heater-bypass-valve.html was added inside an existing sentence, in the internal-linking pass T asked for. Not one word of prose changed; the recorded digest moves because a tag now sits inside the sentence and the extractor reads a tag as a space, which puts a space before the following comma. The claim set is untouched.",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. After that PASS, anode rod was reworded to the anode in two places, same meaning",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
     "spec_waived": false,
     "claims": "18cbb61bba603005"
   },
   "guides/rv-water-pressure.html": {
-    "hash": "69bd7a0594720aa9",
+    "hash": "a5517809ddc239db",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1255,24 +1255,24 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-pump-wont-prime.html": {
-    "hash": "acc2022244fbd097",
+    "hash": "de19784665ee4c7f",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet subagent review against SHURflo's chart, six findings fixed and rechecked, drafted by Claude Sonnet 5.6, 2026-12-23",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": "34c240b69b94c574"
   },
   "guides/rv-where-is-it-leaking.html": {
-    "hash": "dc23f3f0cf2dc4d1",
+    "hash": "a5588e53817f3661",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "guides/rv-window-leaking.html": {
-    "hash": "074f25d326d4b004",
+    "hash": "a8cb7823495cdb45",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1284,20 +1284,20 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/spring-rv-checklist.html": {
-    "hash": "d7ddab93ea6182c6",
+    "hash": "4194b4d4793ae1a6",
     "status": "verified",
-    "verified_by": "Claude Opus 5.6 review 2026-12-23 of the water heater safety edits, changed lines only. No spec, waived as before CHANGED 2026-12-23: a contextual internal link to guides/rv-awning-cleaning.html was added inside an existing sentence, in the internal-linking pass T asked for. Not one word of prose changed; the recorded digest moves because a tag now sits inside the sentence and the extractor reads a tag as a space, which puts a space before the following comma. The claim set is untouched.",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "guides/tires-winter.html": {
-    "hash": "06bcb4ab19a4ec49",
+    "hash": "213f91b6b351052e",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 fresh-context review 2026-12-24, photo caption",
-    "verified_at": "2026-12-24",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/tires-winter.md",
     "spec_waived": false,
@@ -1314,7 +1314,7 @@
     "claims": []
   },
   "guides/trailer-brakes-required.html": {
-    "hash": "27f3ce258c15f792",
+    "hash": "07ed7247b6aadc70",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1326,19 +1326,19 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/winterize-plumbing.html": {
-    "hash": "551b80516a3abc6c",
+    "hash": "5f1b777e99539be0",
     "status": "verified",
-    "verified_by": "Claude Opus 5.6",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/winterize-plumbing.md",
     "spec_waived": false,
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "bedd4a265b423458",
+    "hash": "5b87ef3b6f36c95b",
     "status": "verified",
-    "verified_by": "provider count 2031 to 2032 (Global Tire Service claim), fresh Sonnet review 2026-12-24",
+    "verified_by": "added Where Is It Leaking link and count, Sonnet 5.6 2026-12-24",
     "verified_at": "2026-12-24",
     "sources": [],
     "spec": null,
@@ -1419,7 +1419,7 @@
     "sources": []
   },
   "manuals/start-here.html": {
-    "hash": "53938951c2595ac2",
+    "hash": "380928d7a9a4c800",
     "status": "unverified",
     "verified_by": " CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed.",
     "verified_at": null,
@@ -1780,10 +1780,10 @@
     ]
   },
   "tools/snow-load.html": {
-    "hash": "8ebaa2a9e92f8b87",
+    "hash": "170c39d5e1fa916c",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,

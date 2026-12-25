@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV battery disconnect: why it will not reconnect">
 <meta name="twitter:description" content="RV battery disconnect: the latching relay needs voltage to move, so a flat battery cannot throw the switch that would let it charge, and the lamp lies.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RV battery disconnect: why it will not reconnect","description":"RV battery disconnect: the latching relay needs voltage to move, so a flat battery cannot throw the switch that would let it charge, and the lamp lies.","datePublished":"2026-09-27","dateModified":"2026-12-23","publisher":{"@type":"Organization","name":"OriginRV"},"url":"https://originrv.com/guides/rv-battery-disconnect","author":{"@type":"Organization","name":"OriginRV"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RV battery disconnect: why it will not reconnect","description":"RV battery disconnect: the latching relay needs voltage to move, so a flat battery cannot throw the switch that would let it charge, and the lamp lies.","datePublished":"2026-09-27","dateModified":"2026-12-25","publisher":{"@type":"Organization","name":"OriginRV"},"url":"https://originrv.com/guides/rv-battery-disconnect","author":{"@type":"Organization","name":"OriginRV"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -48,7 +48,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <a href="/guides/" class="btn btn-ghost back">&#8592; All guides</a>
 <h1>Why an RV battery disconnect will not reconnect</h1>
 <p class="lede">An RV battery disconnect that will not reconnect usually means a battery too flat to move it, or a blown fuse on the relay. The latching relay needs battery voltage to move and will not connect below 10.5 volts, so check the two small fuses on it and charge or jump a flat battery directly. The panel lamp shows voltage on the system, not that the battery is connected, and on some coaches the switch also turns off the propane leak detector.</p>
-<p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 23, 2026.</p>
+<p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 25, 2026.</p>
 </div>
 
 <div class="sec prose">
@@ -91,10 +91,10 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p>Intellitec's own troubleshooting table: <b>"Pressing 'USE/STORE' switch will not connect the battery. … Battery may be fully discharged. Recharge battery or 'jump' with direct connections."</b> Their threshold: <b>"Relay won't connect/disconnect … Battery voltage below 10.5 volts: recharge battery,"</b> and the larger relay's service manual repeats it, <b>"Check battery voltage, must be greater than 10.5 volts."</b> A battery too flat to move the relay is a battery the switch cannot reconnect.</p>
 <ol class="fix-steps">
 <li><b>Measure the battery voltage at the terminals, not the panel lamp.</b> The lamp reads voltage on the system, not the battery.</li>
-<li><b>Below 10.5 volts, charge or jump the battery directly.</b> The switch will not move until the battery has enough voltage. The words to notice are <b>direct connections</b>. Charging through the coach's own converter may not work, because the open relay sits between the converter and the battery.</li>
+<li><b>Below 10.5 volts, charge or jump the battery directly.</b> The switch will not move until the battery has enough voltage. Connect the charger or jumper straight to the battery. Charging through the coach's own converter may not work, because the open relay sits between the converter and the battery.</li>
 <li><b>Above 10.5 volts, operate the switch, then confirm the relay has actually changed state.</b> If it has not, <a href="/guides/rv-battery-disconnect#check-the-two-relay-fuses">check the two fuses on the relay</a>.</li>
 </ol>
-<p>Coaches with an automatic disconnect module behave the same for a different reason. One Intellitec module <b>"when it senses that the voltage on the battery is less than 12.0 volts… momentarily applies +12 volts to Battery Disconnect relay to disconnect the power"</b>, then blinks an indicator. A system meant to protect the battery from being flattened disconnects at 12 volts and leaves it there.</p>
+<p>Coaches with an automatic disconnect module behave the same for a different reason. One Intellitec module <b>"when it senses that the voltage on the battery is less than 12.0 volts… momentarily applies +12 volts to Battery Disconnect relay to disconnect the power"</b>, then blinks an indicator. The module disconnects at 12 volts to keep the battery from going flat, and the battery stays disconnected.</p>
 
 <h2 id="lithium-batteries">Lithium batteries</h2>
 <p>A lithium battery has its own protection, and it can behave differently from the lead-acid case above. If its battery management system (BMS) has cut the battery off on low voltage, the battery cannot feed the relay the voltage it needs to move. Battle Born says a battery in low-voltage disconnect needs to be jumped with another 12-volt source to wake it up, and that it should be woken within five days of entering that state. Check the BMS state in the maker's app or manual, use the maker's own wake-up method, and see <a href="/guides/rv-lithium-battery-not-charging">lithium battery not charging</a>.</p>
@@ -111,7 +111,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p>The exception concerns a safety device. From a Winnebago owner's manual: <b>"The Propane Gas Leak Detector is powered by the house batteries. If the House/Coach Battery Disconnect switch is shut off or the battery cable is disconnected from the batteries, the alarm will not work."</b></p>
 <p>The same manual gives the other half of the storage problem: <b>"Because the Propane Gas Leak Detector is connected to the house battery, it is always drawing a small amount of current. Even though this current draw is slight, it could drain the house battery during storage periods when the house battery will not be charged regularly by the engine or shoreline."</b></p>
 <p>The switch may not cut everything. Airstream says its solar system charges the battery with the switch in either position, and Tiffin says its disconnect cuts the house battery from most of the 12 volt circuits, not all. Solar or an inverter added later can be wired the same way, so treat the battery as live with the switch off until you have traced those wires.</p>
-<p>So storage is a trade-off. If you leave the disconnect on, the detector slowly drains the battery. If you turn it off, the detector does not work. Decide which you want before you leave the coach.</p>
+<p>So storage is a trade-off. If you leave the battery connected, the detector slowly drains it. If you disconnect the battery, the detector does not work. Decide which you want before you leave the coach.</p>
 <p>Winnebago adds that on coaches with a separate inverter/charger disconnect switch, leaving it on without shore power can drain the house batteries.</p>
 
 <h2 id="the-switch-is-a-documented-reason-a-battery-will-not-charge">The switch is a documented reason a battery will not charge</h2>
@@ -137,11 +137,11 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </details>
 
  <h2 id="questions-this-page-answers">Common questions</h2>
-<details class="faq"><summary>Does the battery disconnect switch turn everything off?</summary><p>No. The makers are careful with the word. Tiffin says the switch disconnects the house battery from most of the 12-volt circuits, and Intellitec places its relay in-line with the positive cable, so it isolates the bank rather than the whole coach. Some loads stay live by design.</p></details>
+<details class="faq"><summary>Does the battery disconnect switch turn everything off?</summary><p>No. Tiffin says the switch disconnects the house battery from most of the 12-volt circuits, and Intellitec places its relay in-line with the positive cable, so it isolates the bank rather than the whole coach. Some loads stay live by design.</p></details>
 <details class="faq"><summary>Does the light on the switch mean the battery is connected?</summary><p>No. Intellitec is explicit that the indicator light shows 12 volts on the system, not relay position, and it can stay lit while you are plugged into any 120-volt source or when another charging source is present.</p></details>
 <details class="faq"><summary>Why will my battery not charge with the switch off?</summary><p>Because a switch in store or off keeps the battery out of the charging circuit. Intellitec: when the RV is on 120 volts and the coach battery is in USE, it is being charged. Airstream, for the manual switch: turn it on and allow it to charge. Check the switch before the converter, the charger or the wiring.</p></details>
 <h2 id="when-to-stop-and-call-a-pro">When to stop and call a pro</h2>
-<p>A relay or switch that sparks, gets hot, or melts, or cables that are hot to the touch, mean stop. Disconnect only if you can do it safely, and call a technician. Find one in the <a href="/directory/">directory</a>.</p>
+<p>A relay or switch that sparks, gets hot, or melts, or cables that are hot to the touch, mean stop. Disconnect the battery only if you can do it safely, and call a technician. Find one in the <a href="/directory/">directory</a>.</p>
 <p>If the relay clicks but the battery side stays dead, have an RV electrician replace the relay or its wiring.</p>
 
 <h2 id="related-guides">Related guides</h2>

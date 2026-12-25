@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Electrical Problems: How to Find the Fault">
 <meta name="twitter:description" content="RV electrical problems? Walk the 12-volt system in order with voltage tables, then use a voltage-drop test to find the failed link, not a guessed part.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RV Electrical Problems: How to Find the Fault","description":"How to diagnose RV 12-volt electrical problems by working the system in order. The real two-source layout, manufacturer voltage tables by battery chemistry, the voltage-drop test method, converter versus inverter terminology, fuses, grounds and parasitic draw.","datePublished":"2026-09-21","dateModified":"2026-12-21","publisher":{"@type":"Organization","name":"OriginRV"},"url":"https://originrv.com/guides/rv-12-volt-problems","author":{"@type":"Organization","name":"OriginRV"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"RV Electrical Problems: How to Find the Fault","description":"How to diagnose RV 12-volt electrical problems by working the system in order. The real two-source layout, manufacturer voltage tables by battery chemistry, the voltage-drop test method, converter versus inverter terminology, fuses, grounds and parasitic draw.","datePublished":"2026-09-21","dateModified":"2026-12-25","publisher":{"@type":"Organization","name":"OriginRV"},"url":"https://originrv.com/guides/rv-12-volt-problems","author":{"@type":"Organization","name":"OriginRV"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -49,7 +49,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <a href="/guides/" class="btn btn-ghost back">← All guides</a>
     <h1>RV electrical problems: How to find the fault</h1>
  <p class="lede">For RV 12-volt problems, meter the battery first, then work outward. The first wrong reading marks the fault.</p>
- <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 21, 2026.</p>
+ <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 25, 2026.</p>
  </div>
 
  <div class="sec prose">
@@ -65,7 +65,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </nav>
 
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>A tingle from the RV body is a shock hazard to anyone touching it. Electricians call this hot skin: the body itself is live.</b> Unplug from shore power immediately, do not keep using the RV, and treat it as an AC grounding and bonding fault rather than a 12-volt one.</div>
+<b>A tingle from the RV body is a shock hazard to anyone touching it. Electricians call this hot skin: the body itself is live.</b> Turn off the pedestal breaker first, then unplug. Do not keep using the RV, and treat it as an AC grounding and bonding fault rather than a 12-volt one.</div>
 
 <p><b>Two appliances stopped together?</b> That points to one shared fault. See <a href="guides/rv-two-appliances-stopped">two appliances stopped at once</a> before testing either one.</p>
 
@@ -74,7 +74,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <ol class="fix-steps">
 <li><b>Meter the battery terminals.</b> Check the terminals for a loose or corroded connection.</li>
-<li><b>Move outward: disconnect, main fuse, bus.</b> Many towables use a resettable breaker near the battery instead of a switch, and not every RV has a disconnect.</li>
+<li><b>Move outward: disconnect, main fuse, then the bus that feeds the fuse panel.</b> Many towables use a resettable breaker near the battery instead of a switch, and not every RV has a disconnect.</li>
 <li><b>Then the branch fuse, then the load.</b> The first point where the reading stops being correct is where the fault is.</li>
 </ol>
 
@@ -158,7 +158,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p>Suspect the converter or its 120-volt feed. A weak converter shows first on heavy intermittent loads such as a slide or a jack, because the battery has to make up the difference.</p>
 
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>The pass test runs the converter live.</b> The pass-test procedure connects shore power and meters at the terminals: a 120-volt-energized box with the cover off. Open the cover only with the coach unplugged from shore power.</div>
+<b>The pass test runs the converter live.</b> That test measures output at the terminals with shore power on, so there is live 120 volts in the open box. Open the cover only with the coach unplugged from shore power.</div>
 
 <ol class="fix-steps">
 <li><b>Check the 120-volt feed.</b> Progressive Dynamics lists input outside 105 to 130 volts as a cause of low output, along with excessive load and a battery with a bad cell.</li>
@@ -200,18 +200,23 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <b>This test opens the battery's circuit, and the whole coach runs through the meter in your hand.</b> A meter rated for the full draw, probes that stay on the conductor, and no ring or tool on the metal are the difference between a reading and a weld. Never bridge the two posts with anything. The battery also off-gases hydrogen while it charges and for a while after, so keep sparks and flames out of the compartment and take rings off before you begin.</div>
 
 <ol class="fix-steps">
-<li><b>Disconnect the negative battery cable.</b> Connect the meter between the battery post and that cable so all current runs through the meter (Fluke's method).</li>
+<li><b>Turn off every charging source.</b> Unplug shore power and stop the generator. Cover the solar panels, then disconnect them at the controller's solar input before you touch the battery cable.</li>
+<li><b>Turn off the inverter and everything else you can.</b> Do not run the slides, jacks, pump or engine starter while the meter is connected. They can draw far more than the meter can carry.</li>
+<li><b>Set the meter for DC amps.</b> Fluke's setup is the black lead in COM and the red lead in the 10A jack, with the dial on DC amps. Start with the highest range.</li>
+<li><b>Disconnect the negative battery cable.</b> Connect the red lead to the battery post and the black lead to the cable you removed, so all current runs through the meter (Fluke's method).</li>
 <li><b>Let it sit 10 to 45 minutes.</b> Modules need to go to sleep.</li>
+<li><b>Read the current.</b> Fluke says to move to the mA jack for a finer reading only once the draw is under 400 milliamps. Reconnect the battery cable before you move a lead. Then disconnect it again so the current runs through the meter, and wait again.</li>
 <li><b>Pull fuses one at a time.</b> A significant drop in current identifies the circuit. If nothing much changes, use the disconnect.</li>
+<li><b>Put it back.</b> Take the meter out, reconnect the negative cable, refit any fuses you pulled, then reconnect the solar panels.</li>
 </ol>
 
-<p><b>What is normal:</b> Winnebago gives no acceptable total, saying it depends on the equipment on your vehicle. A meter maker's general automotive guidance, not an RV figure, is that under 50 milliamps asleep is normal and over 100 is suspect. Working backwards, 48 amp hours lost over 12 days is 4 amp hours a day, or about 167 milliamps.</p>
+<p><b>What is normal:</b> Winnebago gives no acceptable total, saying it depends on the equipment on your vehicle. A meter maker's general automotive guidance, not an RV figure, is that under 50 milliamps asleep is normal and over 100 is suspect. For example, 48 amp hours lost over 12 days is 4 amp hours a day, or about 167 milliamps.</p>
 
 <p><b>Usual draws (Winnebago):</b> slide-out and step modules, radio memory, chassis engine and transmission computers, TVs, inverter chargers, the LP gas shut-off solenoid and lit touch panels.</p>
 <p><b>Published component draws:</b> BIRD control module under 2 milliamps at standby; battery-combining relay tens of milliamps while monitoring, less once operated; 1500-watt inverter 500 to 600 milliamps at no load; 2000-watt inverter charger 25 watts idle in normal mode.</p>
 
 <h2 id="what-the-numbers-should-be">What the numbers should be</h2>
-<p>Rest the battery first. Renogy says to disconnect it from the system and rest it at least two hours. A reading taken while charging, or minutes after unplugging, is not a state of charge.</p>
+<p>Rest the battery first. Renogy says to disconnect it from the system and rest it at least two hours. Trojan says at least 6 hours, preferably 24. A reading taken while charging, or minutes after unplugging, is not a state of charge.</p>
 
 <h3 id="flooded-lead-acid-at-rest-at-77-degrees">Flooded lead-acid, at rest, at 77 degrees F (Trojan deep-cycle)</h3>
 <p>100%: 12.73 V. 90%: 12.62. 80%: 12.50. 70%: 12.37. 60%: 12.24. 50%: 12.10. 40%: 11.96. 30%: 11.81. 20%: 11.66. 10%: 11.51.</p>
