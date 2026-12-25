@@ -293,7 +293,7 @@
       {
        "kind": "list",
        "items": [
-        "<b>Zion, between Canyon Junction and the East Entrance:</b> no vehicle over 11 feet 4 inches high or 7 feet 10 inches wide. A single vehicle stops at 35 feet 9 inches long, a combination at 50 feet.",
+        "<b>Zion, between Canyon Junction and the East Entrance:</b> no vehicle over 11 feet 4 inches high or 7 feet 10 inches wide. A single vehicle stops at 35 feet 9 inches long, a combination at 50 feet. A trailer stops at 26 feet from hitch to rear axle, and no vehicle may weigh more than 50,000 pounds.",
         "<b>Baltimore's I-95 and I-895 tunnels:</b> no propane cylinders over 10 pounds. The usual 20 and 30 pound RV cylinders are over that."
        ]
       },
@@ -333,9 +333,10 @@
       {
        "kind": "steps",
        "items": [
+        "Before you pull up to the pumps, turn off the propane appliances and close the propane tank valve.",
         "Check the canopy height before you pull in.",
         "Choose a pump with a straight way out. Watch the tail on the turn.",
-        "Shut off the engine, generator and propane appliances, and close the propane tank valve.",
+        "Keep the engine and generator off at the pump.",
         "Read the fuel label before you lift the nozzle, then stay with it."
        ]
       },
@@ -401,7 +402,7 @@
       },
       {
        "kind": "callout",
-       "html": "<b>Stopped in a traffic lane, or you smell smoke or propane?</b> Call 911. With fire or propane, get everyone out and well away from the RV and the road.",
+       "html": "<b>Smell propane or see fire?</b> Touch no switch or phone inside. Get everyone out and well away from the RV and the road, then call 911. Call 911 too if you are stopped in a traffic lane. See <a href=\"#know-what-to-do-if-you-smell-propane\">if you smell propane</a>.",
        "flag": "injury"
       },
       {
@@ -532,6 +533,10 @@
        "url": "https://www.weather.gov/nwr/"
       },
       {
+       "kind": "p",
+       "html": "More in <a href=\"/guides/rv-hail-and-storm-safety\">hail and storm safety</a>."
+      },
+      {
        "kind": "src",
        "label": "National Weather Service, severe weather safety for campers",
        "url": "https://www.weather.gov/media/grr/brochures/SevereWeatherSafetyForCampers2011.pdf"
@@ -545,7 +550,7 @@
      "blocks": [
       {
        "kind": "callout",
-       "html": "<b>Leave the RV.</b> Go to a storm shelter, basement or small inside room on the lowest floor of a sturdy building. With no building, lie flat in a ditch and cover your head. Do not shelter under a highway overpass.",
+       "html": "<b>Leave the RV.</b> Go to a storm shelter, basement or small inside room on the lowest floor of a sturdy building. With no building, drive to the closest shelter. A ditch is the last resort: lie flat and cover your head. Do not shelter under a highway overpass.",
        "flag": "injury"
       },
       {
@@ -562,7 +567,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "The National Weather Service says RVs and trailers are not safe shelter from strong winds, and can be turned over parked or moving."
+       "html": "The National Weather Service says RVs and trailers are not safe shelter from strong winds, and can be turned over parked or moving. In a high wind warning while parked, go to a sturdy building."
       },
       {
        "kind": "list",
@@ -605,7 +610,7 @@
       },
       {
        "kind": "callout",
-       "html": "<b>Never drive into water over the road.</b> Six inches of fast water can knock an adult down, and two feet can carry off a truck. Turn around.",
+       "html": "<b>Never drive into water over the road.</b> Six inches of fast water can knock an adult down, and 12 inches can carry away most cars, and two feet can carry off a truck. Turn around.",
        "flag": "injury"
       },
       {
@@ -703,15 +708,19 @@
       {
        "kind": "list",
        "items": [
-        "A healthy flame is hard and blue. A soft, lazy or very yellow one points to a blockage.",
+        "A healthy flame is hard and blue. A soft, lazy or very yellow one means something is wrong.",
         "Look in the water heater, furnace and fridge vents after storage and before the first trip.",
-        "Mesh screens made for those vents keep nesters out. Check the screens too."
+        "Never put a screen over a furnace vent. Inspect and clear it instead. For the water heater and fridge vents, follow the maker's manual."
        ]
       },
       {
        "kind": "callout",
-       "html": "<b>Late or rough ignition:</b> shut the appliance off and clear the burner before you use it again.",
-       "flag": "damage"
+       "html": "<b>Yellow or lazy flame, or late or rough ignition?</b> Shut the appliance off. A bad flame can make carbon monoxide, so if anyone feels sick or the CO alarm sounds, get out. Clean only a water heater burner tube yourself, as its manual shows. Send furnace faults to a technician.",
+       "flag": "injury"
+      },
+      {
+       "kind": "p",
+       "html": "See <a href=\"/guides/rv-furnace-carbon-monoxide\">furnace and carbon monoxide</a>."
       },
       {
        "kind": "src",
