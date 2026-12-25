@@ -848,7 +848,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
    footer -- rather than a hard-coded black that would vanish on the dark footer. */
 .logo-name .rv{color:var(--brand-deep);padding:0 1px}
 .nav-links{display:flex;gap:4px;align-items:center}
-.nav-link{padding:10px 13px;font-size: var(--fs-md);font-weight:500;color:var(--text-2);border-radius:10px;transition:.16s}
+.nav-link{white-space:nowrap;padding:10px 13px;font-size: var(--fs-md);font-weight:500;color:var(--text-2);border-radius:10px;transition:.16s}
 /* No pill behind a nav item. T, 2026-09-22: the highlight around the dropdowns
    did not match the site and he wanted it gone. The feedback on hover is the text
    darkening and, on a dropdown, the panel opening. Measured before removing it: the
