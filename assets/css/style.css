@@ -2955,6 +2955,12 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
 .prose figure.tight{margin:0 0 18px}
 .prose figure.inline{margin:12px 0 6px}
 .prose figcaption{font-size: var(--fs-xs);color:var(--text-3);margin-top:6px}
+.photo-lede{margin:0 auto 24px;padding:0 24px;max-width:var(--maxw)}
+.photo-lede.w-820{max-width:868px}
+.wrap.narrow>.photo-lede{padding:0}
+.photo-lede img{display:block;width:100%;aspect-ratio:21/8;object-fit:cover;border-radius:var(--radius);border:1px solid var(--border)}
+.photo-lede.tall img{aspect-ratio:16/7}
+.photo-lede figcaption{font-size:var(--fs-xs);color:var(--text-3);margin-top:8px}
 .prose figure svg[role="img"]{max-width:100%;height:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
 .prose figure img{width:100%;max-width:480px;border-radius:var(--radius);border:1px solid var(--border)}
 .prose figure img.wide{max-width:520px}
