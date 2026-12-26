@@ -100,14 +100,14 @@ Cropped square, so this crop carries the same licence, BY 2.0.
 An RV galley sink and its faucet, the fixture the plumbing manual opens on.
 Source: Wikimedia Commons, `Jayco_interior_of_kitchen_sink.jpg`.
 Author: Flickr: iluvcocacola.
-Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0
+Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
 Cropped square, so this crop carries the same licence, BY 2.0.
 
 ## rv-deep-cycle-battery
 A deep-cycle battery, the bank the electrical manual sizes and maintains.
 Source: Wikimedia Commons, `Super_Start_Marine_RV_Deep_Cycle_Battery.jpg`.
 Author: TaurusEmerald.
-Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0
+Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
 Cropped square, so this crop carries the same licence, BY-SA 4.0.
 
 ## rv-propane-furnace-unit
@@ -130,3 +130,38 @@ Source: Wikimedia Commons, `Absorption_fridge.jpg`.
 Author: Bohus1.
 Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0
 Cropped square, so this crop carries the same licence, BY-SA 3.0.
+
+
+## Unsplash photographs, added 2026-12-09
+
+The Unsplash License allows commercial use and modification and asks for no credit. Recorded anyway so each photo is traceable, and each page caption names the photographer.
+
+## unsplash-airstream-highway
+An Airstream travel trailer on an open highway. Source: Unsplash, Photo ID Jbe2bX-fTmg, https://unsplash.com/photos/white-car-on-road-during-daytime-Jbe2bX-fTmg
+Author: Kai Gradert.
+Licence: Unsplash License, https://unsplash.com/license
+Cropped and resized to 1600px wide. Guides hub band.
+
+## unsplash-vintage-trailer
+A restored vintage travel trailer in a green field. Source: Unsplash, Photo ID JKmjElTIG5I, https://unsplash.com/photos/white-and-blue-rv-trailer-on-green-grass-field-under-blue-sky-during-daytime-JKmjElTIG5I
+Author: Lance Anderson.
+Licence: Unsplash License, https://unsplash.com/license
+Cropped and resized to 1600px wide. Manuals band. A styled shoot; swap if the owner prefers an unstaged photo.
+
+## unsplash-propane-cylinders
+Two propane cylinders on the tongue of a vintage travel trailer. Source: Unsplash, Photo ID ya0VBWtWnOc, https://unsplash.com/photos/white-and-gray-propane-gas-tanks-on-rv-trailer-ya0VBWtWnOc
+Author: Isaac Moore.
+Licence: Unsplash License, https://unsplash.com/license
+Cropped and resized to 1600px wide. Propane fill guide.
+
+## unsplash-snow-trailer
+A travel trailer covered in snow beside an icy river. Source: Unsplash, Photo ID 4w6j7SWFbvY, https://unsplash.com/photos/white-and-brown-camper-trailer-on-snow-covered-ground-4w6j7SWFbvY
+Author: Erik Mclean.
+Licence: Unsplash License, https://unsplash.com/license
+Cropped and resized to 1600px wide. Winterize guide band.
+
+## unsplash-class-c-motorhome
+A Class C motorhome parked in the rain. Source: Unsplash, Photo ID u17_9sFKaJQ, https://unsplash.com/photos/white-chevrolet-rv-on-roadway-u17_9sFKaJQ
+Author: Yiran Ding.
+Licence: Unsplash License, https://unsplash.com/license
+Cropped and resized to 1600px wide. Driving guide band. Cropped from the top 70% so the front license plate is out of frame.

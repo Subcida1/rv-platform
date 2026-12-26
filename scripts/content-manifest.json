@@ -587,10 +587,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "d2d96cb318c60645",
+    "hash": "11f0b879a9295a73",
     "status": "verified",
-    "verified_by": "added Where Is It Leaking link and count, Sonnet 5.6 2026-12-24",
-    "verified_at": "2026-12-24",
+    "verified_by": "Sonnet review 2026-12-25",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -663,9 +663,9 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-not-charging.html": {
-    "hash": "0c4c7e604a52789f",
+    "hash": "e08ff62aa6fc08b6",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked",
+    "verified_by": "Sonnet review 2026-12-25",
     "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/rv-battery-not-charging.md",
@@ -750,7 +750,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-driving-motorhome.html": {
-    "hash": "9eef4a4f831f93ac",
+    "hash": "ac79e5bcc3cf8c16",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -804,7 +804,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-fridge-leveling.html": {
-    "hash": "f34252435df96c15",
+    "hash": "20569fb366baebcf",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -838,7 +838,7 @@
     "claims": "89a67693ba48f388"
   },
   "guides/rv-fuse-keeps-blowing.html": {
-    "hash": "6942aa69e882a63c",
+    "hash": "f8514cf976253911",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -893,7 +893,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-level-towing-setup.html": {
-    "hash": "560580b84b8d33cf",
+    "hash": "8411f8e1cbce6cfb",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -981,7 +981,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pre-trip-walkaround.html": {
-    "hash": "edada4ff06aba4a3",
+    "hash": "1f4b2b8bcc14367e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -993,7 +993,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-detector-beeping.html": {
-    "hash": "51ff2fdd59457ad5",
+    "hash": "d0d0c2aa5900eb87",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1025,7 +1025,7 @@
     "claims": []
   },
   "guides/rv-propane-tank-wont-fill.html": {
-    "hash": "d5e58b772b65529e",
+    "hash": "88451524eff99d7a",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1202,7 +1202,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-two-appliances-stopped.html": {
-    "hash": "0c28858049becb31",
+    "hash": "5336b8c5d5962e77",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1255,9 +1255,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-pump-wont-prime.html": {
-    "hash": "de19784665ee4c7f",
+    "hash": "43db7ec81b7019c7",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked. No spec, waived as before",
+    "verified_by": "Sonnet review 2026-12-25",
     "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
@@ -1326,9 +1326,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/winterize-plumbing.html": {
-    "hash": "5f1b777e99539be0",
+    "hash": "9b188a21748a0695",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
+    "verified_by": "Sonnet review 2026-12-25",
     "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/winterize-plumbing.md",
@@ -1384,7 +1384,7 @@
     "sources": []
   },
   "manuals/index.html": {
-    "hash": "4eb485c5cc0fbc07",
+    "hash": "07e0b4a5212eaf00",
     "status": "unverified",
     "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). FIVE findings, none applied. Four are the 'linked at the source' family that _todo/W19-CALIBRATION-SET.md already records as ONE decision awaiting T's ruling ('Every row links the maker's own page or document.', its repeat in the 'need an account or a fee' card, 'The maker documents behind each part' in the nav, and 'Every system, linked at the maker' in the nav) -- a session does not rule on that cluster. The fifth, 'the federal file of manufacturer communications', is a source named without being named and is a candidate when that cluster is ruled on. Rules 1, 2, 3, 5 and 6 came back clean, and the reviewer verified every count against the data: 110 documents and libraries across 94 makers and 654 model lines, the eight tile sums (34+7+8+13+7+27+6+8 = 110), each 'and N more', 44 manufacturers from 1973 to 2027, numberOfItems 8, and the parts nav's 157.",
     "verified_at": null,

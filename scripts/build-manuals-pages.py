@@ -623,6 +623,8 @@ def hub(rows, oem_count, model_count=0):
     <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Jan 1, 2026.</p>
   </div>
 
+<div class="sec" style="padding:0 0 8px"><div class="wrap"><figure class="photo-lede"><img src="assets/img/unsplash-vintage-trailer.jpg" alt="A restored vintage travel trailer parked in a green field" loading="lazy" style="object-position:center 62%%"><figcaption>Owner manuals, from the newest RVs to the oldest. Photo: Lance Anderson on Unsplash.</figcaption></figure></div></div>
+
   <div class="sec pad-10-0">
     <div class="wrap">
       <div class="man-search">
