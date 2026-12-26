@@ -1086,9 +1086,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-skirting.html": {
-    "hash": "aa1527f99e644162",
+    "hash": "1b7cec0325cae8df",
     "status": "verified",
-    "verified_by": "skirting guide: wording and links passed fresh Sonnet review",
+    "verified_by": "removed an unsourced price word on foam board",
     "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
@@ -1367,9 +1367,9 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "e81a5ac8aa734d48",
+    "hash": "ee81bd7bb8102cda",
     "status": "verified",
-    "verified_by": "skirting guide: wording and links passed fresh Sonnet review",
+    "verified_by": "skirting guide: homepage section count matches its links",
     "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
