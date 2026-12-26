@@ -18,13 +18,18 @@
        ]
       },
       {
+       "kind": "src",
+       "label": "Michelin, tire blowout",
+       "url": "https://www.michelinman.com/auto/auto-tips-and-advice/car-emergencies/tire-blowout"
+      },
+      {
        "kind": "callout",
        "html": "<b>Towing:</b> the same rule. If the trailer starts to sway, ease off the accelerator, steer as little as possible, and use the trailer brake lever on the controller, not the brake pedal."
       },
       {
        "kind": "src",
-       "label": "Michelin, tire blowout",
-       "url": "https://www.michelinman.com/auto/auto-tips-and-advice/car-emergencies/tire-blowout"
+       "label": "Airstream, trailer sway",
+       "url": "https://support.airstream.com/hc/en-us/articles/360030840992"
       }
      ]
     }

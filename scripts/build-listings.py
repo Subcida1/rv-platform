@@ -503,15 +503,46 @@ def lede_text(data):
     # ONE ROADSIDE PROVIDER IS NOT A NETWORK (Neo directory 12th #3, Wyoming: 1 of 20 rows
     # roadside-flagged). The clause states the count when there is exactly one, the way the
     # stats strip beside it does; two or more keep the plain claim.
+    # THE FLAG IS THE WORK, NOT THE TRAVEL (2026-12-26). `r` means the business works on the
+    # chassis, engine or brakes (audit-tags.py). More than half of those rows are repair shops, so
+    # this clause must not promise a stranded reader that somebody will come out.
     if c["road"] > 1:
-        close += ", along with emergency roadside help for breakdowns on the highway"
+        close += ", and some work on the chassis, engine or brakes"
     elif c["road"] == 1:
-        close += ", along with roadside help from one provider"
+        close += ", and one works on the chassis, engine or brakes"
     heading = STATE_INTRO.get(data["state"], "")
     return (heading +
             "There are two kinds of RV repair. The difference is whether you can move your RV. "
             "If you cannot, you need a mobile technician who comes to you. If you can drive it, "
             "a service center has the bays and parts for bigger jobs. " + close + ".")
+
+
+def stuck_answer(data):
+    """The answer to "Who do I call if my RV will not move?", built from this state's own rows.
+
+    Until 2026-12-26 all 50 pages said every Roadside business "comes to you or dispatches". Eight
+    states had no roadside row at all and 102 of the 191 rows were repair shops, so a stranded
+    reader was sent to an empty list or to a shop that never said it travels.
+    """
+    kinds = [r["t"] for r in data["listings"] if r.get("r")]
+    if not kinds:
+        return ("No roadside business is listed in %s yet. Choose Comes to you above for a mobile "
+                "technician, or call your roadside assistance plan or a towing company that "
+                "handles RVs." % data["name"])
+    if len(kinds) == 1:
+        who = "The one business there works on the vehicle itself, not only what is inside it. "
+        travel = ("It is a repair shop, so ask" if kinds[0] == "center" else "It comes to you, but ask")
+        call = " on the call whether it can come out or arrange a tow. "
+    else:
+        who = "Those businesses work on the vehicle itself, not only what is inside it. "
+        travel = ("They are repair shops, so ask" if set(kinds) == {"center"} else
+                  "They come to you, but ask" if "center" not in kinds else
+                  "Some come to you and some are repair shops, so check the label on each one and ask")
+        call = " on the call whether they can come out or arrange a tow. "
+    if "center" not in kinds:
+        call = " on the call if you need a tow. "
+    return ("Choose Roadside above. " + who + travel + call + "For a diesel chassis breakdown, a "
+            "dedicated roadside diesel service is often the fastest option.")
 
 
 # THE MAP LAYOUT (assets/js/dirmap.js) is on every state page and on the hub (2026-12-10).
@@ -1122,6 +1153,11 @@ def build(kind):
         text = replace_between(text, CLAIM_START, CLAIM_END, CLAIM_CARD, "claim card")
         text = replace_between(text, LEDE_START, LEDE_END,
                                '    <p class="lede wide">%s</p>' % out[(slug, "lede")], "lede")
+
+        text, n = re.subn(r"(<summary>Who do I call if my RV will not move\?</summary><p>).*?(</p>)",
+                          lambda m: m.group(1) + esc(stuck_answer(data)) + m.group(2), text,
+                          count=1, flags=re.S)
+        assert n == 1, "%s: no FAQ for an RV that will not move" % slug
 
         # THE MONEY QUERY, ON EVERY STATE PAGE. "mobile rv repair near me" is the site's
         # nearest page-one ranking (position 13.2) and the state pages are where a local

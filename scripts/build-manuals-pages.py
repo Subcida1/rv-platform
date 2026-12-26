@@ -1468,27 +1468,30 @@ RECALL_SECTIONS = [
      "Check two places. Equipment built into an RV can be recalled through NHTSA with its own "
      "campaign number, which has an E in it: 06E-076 is a Dometic refrigerator and 15E-087 an "
      "Atwood tankless water heater. A VIN search checks one vehicle, so search the appliance "
-     "by its brand as well. Portable generators, portable heaters and other consumer "
-     "products are recalled through the Consumer Product Safety Commission."),
+     "by its brand as well. Household appliances, such as a residential fridge or a microwave, "
+     "and portable generators and heaters can be recalled through the Consumer Product Safety "
+     "Commission instead, so search both by brand and model."),
     ("canada", "Canada",
      "Canadian recalls run as their own campaigns, with their own numbers."),
 ]
 
 
-# What a reader does once a recall turns up. Every line is from NHTSA's own recall page or
-# its owner brochure, both linked at the foot of the list.
+# What a reader does once a recall turns up. The lines are from NHTSA's recall page, its owner
+# brochure and 49 USC 30120, all linked at the foot of the list. The two-makers line rests on the
+# federal VIN records behind the recall lookup, which it links.
 RECALL_NEXT = """
       <h2 class="man-h2" id="if-recalled">If your RV or its equipment is recalled</h2>
       <ul class="ticks">
         <li><b>Follow the maker's interim advice first.</b> The notice says whether to stop using the part until it is fixed.</li>
-        <li><b>The fix is free.</b> The maker has to remedy the problem at no charge. For equipment, that means repair or replacement.</li>
+        <li><b>The fix is free.</b> The maker has to remedy the problem at no charge. That means a repair, a replacement or a refund.</li>
         <li><b>Call a dealer for the RV maker, or the equipment maker for its own part,</b> and give the campaign number.</li>
         <li><b>Already paid for the repair?</b> Ask the maker about reimbursement and send your receipts.</li>
-        <li><b>Refused, or put off too long?</b> Tell the maker right away, then report it to NHTSA at 888-327-4236.</li>
-        <li><b>Motorhomes have two makers.</b> The chassis maker and the company that built the coach each file their own recalls, so search both names.</li>
-        <li><b>Older RVs:</b> the free remedy covers vehicles up to 15 years old when the defect was determined, and tires bought within five years of it.</li>
+        <li><b>Refused, or put off too long?</b> Tell the maker right away. If that does not settle it, call NHTSA at <a href="tel:18883274236">888&#8209;327&#8209;4236</a>.</li>
+        <li><b>Motorhomes have two makers.</b> The chassis maker and the company that built the coach each file their own recalls, so search both names. The <a href="/tools/rv-recall-lookup">recall lookup</a> explains why.</li>
+        <li><b>Recalled tires have a deadline.</b> Take them to the dealer within 180 days of getting the notice.</li>
+        <li><b>Older RVs:</b> the free fix can end 15 years after the first buyer bought the RV or the equipment, and 5 years after for tires. The count stops at the recall notice, not today.</li>
       </ul>
-      <p class="man-status">Sources: <a class="link" href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA, check for recalls</a> and <a class="link" href="https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-11/MVSDefectsandRecalls-Update_112124_v1a_tag.pdf" target="_blank" rel="noopener">NHTSA, what every vehicle owner should know about defects and recalls (PDF)</a>.</p>"""
+      <p class="man-status">Sources: <a class="link" href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA, check for recalls</a>, <a class="link" href="https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-11/MVSDefectsandRecalls-Update_112124_v1a_tag.pdf" target="_blank" rel="noopener">NHTSA, what every vehicle owner should know about defects and recalls (PDF)</a> and <a class="link" href="https://www.law.cornell.edu/uscode/text/49/30120" target="_blank" rel="noopener">49 U.S. Code 30120</a>.</p>"""
 
 
 def recall_row(r):
