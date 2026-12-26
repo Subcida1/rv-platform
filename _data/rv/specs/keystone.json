@@ -131,7 +131,7 @@
           "water_heater_type": "tankless",
           "sleeps": 6,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards and Options list, not the spec table. The Standards list also says 76 gal fresh tank, which conflicts with the spec table's 75 gal; the spec table figure is used. The fetch tool served a stored copy of the page dated 2026-11-23."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards and Options list, not the spec table. The Standards list also says 76 gal fresh tank, which conflicts with the spec table's 75 gal; the spec table figure is used."
         },
         {
           "floorplan": "350LLK",
@@ -154,7 +154,7 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards and Options list, not the spec table. The Standards list also says 76 gal fresh tank, which conflicts with the spec table's 75 gal; the spec table figure is used. The fetch tool served a stored copy of the page dated 2026-10-31."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards and Options list, not the spec table. The Standards list also says 76 gal fresh tank, which conflicts with the spec table's 75 gal; the spec table figure is used."
         },
         {
           "floorplan": "355FBS",
@@ -223,7 +223,7 @@
           "water_heater_type": "tankless",
           "sleeps": 10,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards and Options list, not the spec table. The Standards list also says 76 gal fresh tank, which conflicts with the spec table's 75 gal; the spec table figure is used. Hitch and Carrying Capacity are both printed as 2,331 lb.; one may be a site error, check before use."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards and Options list, not the spec table. The Standards list also says 76 gal fresh tank, which conflicts with the spec table's 75 gal; the spec table figure is used. Doubtful figure: hitch. The maker's page prints hitch and cargo both as 2,331 lb.; the hitch is the likelier slip, because shipping weight plus cargo is an even 14,000 lb. Shown as printed; check before use, and ask a dealer which is right."
         },
         {
           "floorplan": "365DBR",
@@ -797,7 +797,7 @@
           "water_heater_type": "tankless",
           "sleeps": 3,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. LP per Standards list: Dual 20 lb. LP bottle. The fetch tool served a stored copy of the page dated 2026-11-03."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. LP per Standards list: Dual 20 lb. LP bottle."
         },
         {
           "floorplan": "2500RBS",
@@ -806,11 +806,11 @@
           "length_overall": "29 ft 11 in",
           "length_in": 359,
           "dry_weight_lb": null,
-          "shipping_weight_lb": null,
+          "shipping_weight_lb": 6245,
           "gvwr_lb": null,
-          "hitch_weight_lb": null,
-          "cargo_lb": null,
-          "fresh_gal": 41,
+          "hitch_weight_lb": 845,
+          "cargo_lb": 1455,
+          "fresh_gal": 45,
           "gray_gal": 68,
           "black_gal": 30,
           "lp": "40 lb. (2 tanks)",
@@ -820,7 +820,7 @@
           "water_heater_type": "tankless",
           "sleeps": 3,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. LP per Standards list: Dual 20 lb. LP bottle. The page prints no Shipping Weight, Hitch or Carrying Capacity for this floorplan. The fetch tool served a stored copy of the page dated 2026-10-21."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. LP per Standards list: Dual 20 lb. LP bottle."
         },
         {
           "floorplan": "2100RLWE",
@@ -996,7 +996,7 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. LP per Standards list: Dual 20 lb. LP bottle. The fetch tool served a stored copy of the page dated 2026-11-25."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. LP per Standards list: Dual 20 lb. LP bottle."
         },
         {
           "floorplan": "230BH",
@@ -1088,7 +1088,7 @@
           "water_heater_type": "tankless",
           "sleeps": 3,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. LP per Standards list: Dual 20 lb. LP bottle. The 7,220 lb. Shipping Weight is as printed but looks high next to the 234MLSWE (5,640 lb.) and similar Springdale 2340MLS (5,570 lb.); check before use. The fetch tool served a stored copy of the page dated 2026-11-25."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. LP per Standards list: Dual 20 lb. LP bottle. Doubtful figure: shipping weight. The maker's page prints 7,220 lb., which does not fit the 234MLSWE (5,640 lb.) or the similar Springdale 2340MLS (5,570 lb.). Shown as printed; check before use, and ask a dealer which is right."
         },
         {
           "floorplan": "240BHS",
@@ -1134,7 +1134,7 @@
           "water_heater_type": "tankless",
           "sleeps": 3,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. LP per Standards list: Dual 20 lb. LP bottle. The fetch tool served a stored copy of the page dated 2026-11-25."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. LP per Standards list: Dual 20 lb. LP bottle."
         },
         {
           "floorplan": "210RLWE",
@@ -1180,7 +1180,7 @@
           "water_heater_type": "tankless",
           "sleeps": 8,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. LP per Standards list: Dual 30 lb. LP bottle. The fetch tool served a stored copy of the page dated 2026-11-25."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. LP per Standards list: Dual 30 lb. LP bottle."
         },
         {
           "floorplan": "234MLSWE",
@@ -1379,7 +1379,7 @@
           "water_heater_type": "tankless",
           "sleeps": 8,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. The Standards list names the Waste Water tank as black. Fridge type and water heater come from the Standards list; no water heater size is given. LP per Standards list: (2) 20 lb. propane bottles. The fetch tool served a stored copy of the page dated 2026-11-24."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. The Standards list names the Waste Water tank as black. Fridge type and water heater come from the Standards list; no water heater size is given. LP per Standards list: (2) 20 lb. propane bottles."
         },
         {
           "floorplan": "234RBK",
@@ -1517,7 +1517,7 @@
           "water_heater_type": "tankless",
           "sleeps": 6,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. The Standards list names the Waste Water tank as black. Fridge type and water heater come from the Standards list; no water heater size is given. LP per Standards list: (2) 20 lb. propane bottles. Fresh water is 75 gal in the spec table, but the Standards list line reads 54 gal. fresh; the spec table figure is used. The fetch tool served a stored copy of the page dated 2026-09-29."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. The Standards list names the Waste Water tank as black. Fridge type and water heater come from the Standards list; no water heater size is given. LP per Standards list: (2) 20 lb. propane bottles. Fresh water is 75 gal in the spec table, but the Standards list line reads 54 gal. fresh; the spec table figure is used."
         },
         {
           "floorplan": "287RLSWE",
@@ -1540,7 +1540,7 @@
           "water_heater_type": "tankless",
           "sleeps": 5,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. The Standards list names the Waste Water tank as black. Fridge type and water heater come from the Standards list; no water heater size is given. LP per Standards list: (2) 20 lb. propane bottles. The Standards list carries two tank lines (38 gal. black and 76 gal. grey; 30 gal. black and 60 gal. grey); the spec table figures are used. The fetch tool served a stored copy of the page dated 2026-09-29."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. The Standards list names the Waste Water tank as black. Fridge type and water heater come from the Standards list; no water heater size is given. LP per Standards list: (2) 20 lb. propane bottles. The Standards list carries two tank lines (38 gal. black and 76 gal. grey; 30 gal. black and 60 gal. grey); the spec table figures are used."
         }
       ]
     },
@@ -1578,7 +1578,7 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. The Standards list says 55 gal fresh tank and (2) 30 lb. LP tanks; the spec table says 54 gal fresh, used here. The fetch tool served a stored copy of the page dated 2026-11-21."
+          "notes": "Keystone prints Shipping Weight, not dry weight or UVW; it is recorded as shipping_weight_lb and dry_weight_lb is left empty. GVWR is not on the page. Hitch is printed as Hitch. The black tank figure is printed as Waste Water. Fridge type and water heater come from the Standards list. The Standards list says 55 gal fresh tank and (2) 30 lb. LP tanks; the spec table says 54 gal fresh, used here."
         },
         {
           "floorplan": "23MLE",
