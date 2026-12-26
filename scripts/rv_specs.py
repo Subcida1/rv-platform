@@ -167,13 +167,13 @@ def line_html(line, brand):
                      "floorplan names and equipment are here." % esc(host))
     return ('<details class="rs-line" id="%s" data-t="%s" data-s="%s"><summary><h3>%s</h3>'
             '<span class="rs-small">%s</span></summary>'
-            '<div class="table-scroll" tabindex="0" role="region" aria-label="%s floorplans">'
+            '<div class="table-scroll" tabindex="0" role="group" aria-label="%s floorplans">'
             '<table class="rs-table"><thead><tr><th scope="col">Floorplan</th>%s</tr></thead>'
             '<tbody>\n%s\n</tbody></table></div>\n%s</details>') % (
         esc(line["id"]), line["type"],
         esc(("%s %s %s" % (brand, line["model"], type_label(line))).lower()),
         esc(line["model"]), ", ".join(esc(s) for s in small),
-        esc("%s %s" % (brand, line["model"])),
+        esc("%s %s %s" % (brand, line["model"], type_label(line))),
         "".join('<th scope="col">%s</th>' % esc(c) for c in columns),
         "\n".join(body), "".join('<p class="rs-small">%s</p>' % n for n in notes))
 
