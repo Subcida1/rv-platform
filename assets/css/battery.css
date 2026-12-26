@@ -57,6 +57,7 @@ html[data-mode=dark] .bt [aria-pressed=true]{--bt-gap:var(--bt-plate)}
 .bt .bt-set input{width:74px;height:44px;border:1px solid var(--border-2);border-radius:10px;padding:0 4px;font:inherit;font-weight:700;text-align:center;color:var(--text);background:var(--surface)}
 .bt-draw{margin-top:16px}
 .bt-draw svg{display:block;max-width:100%;height:auto;margin:0 auto;padding:6px;box-sizing:border-box;border-radius:12px;background:var(--bt-plate)}
+.bt-draw~p{text-align:center}
 .bt-bank{margin:12px 0 0;line-height:1.5;color:var(--text-2)}
 .bt-bank b,.bt-bank strong,.bt-bank span{display:block}
 .bt-bank strong{font-size:var(--fs-2xl);line-height:1.3;color:var(--text)}

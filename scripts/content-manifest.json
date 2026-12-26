@@ -1967,10 +1967,10 @@
     ]
   },
   "tools/weight-calculator.html": {
-    "hash": "de8b0200d011554b",
+    "hash": "66f5d9715b8ebe4e",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 no-context review, 2026-12-23: tool rebuilt as plain site code; math and page claims checked, two rounds of fixes, final PASS",
-    "verified_at": "2026-12-23",
+    "verified_by": "Removed prefilled example numbers and its two buttons; fresh Sonnet review passed",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/weight-calculator.md",
     "spec_waived": false,

@@ -5,7 +5,13 @@ const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
 const T = require('../assets/js/towcheck.js');
-const { calc, EXAMPLE, GROUPS } = T;
+const { calc, GROUPS } = T;
+const EXAMPLE = {
+  tt: { payload: 1700, tgvwr: 7050, curb: 5350, tow: 11000, gcwr: 16500, dry: 7200, rgvwr: 9400, gear: 800, people: 1040 },
+  fw: { payload: 3200, tgvwr: 10000, curb: 6800, tow: 14000, gcwr: 22000, dry: 8800, rgvwr: 11400, gear: 800, people: 700 },
+  tc: { payload: 4300, tgvwr: 12000, curb: 7700, cdry: 2800, cgear: 400, people: 500 },
+  mh: { mgvwr: 26000, mload: 23300, mgcwr: 33000, hitch: 7000, car: 4300, mtongue: 0 }
+};
 const by = (r, name) => r.limits.find(l => l.name === name);
 const set = (type, o) => calc(type, Object.assign({}, EXAMPLE[type], o));
 
