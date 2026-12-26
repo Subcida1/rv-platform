@@ -171,16 +171,13 @@
     }
 
     var rows = '';
-    rows += '<div class="w-total"><span>Made in</span><b>' + esc(String(r.decoded.year)) +
-      '</b><small>The ' + esc(r.weekWord) + ' week of ' + esc(String(r.decoded.year)) + '</small></div>';
-
-    rows += '<div class="v-row"><div class="v-dot"></div><div class="v-txt"><b>Age</b>' +
-      '<span>From the week it was made to today.</span></div>' +
-      '<div class="v-val">' + esc(ageWords(r.whole)) + '</div></div>';
+    // The question is "is this tire too old?", so that is the headline. The date is the detail.
+    rows += '<div class="w-total' + (r.win.cls === 'bad' ? ' bad' : '') + '"><span>Tire age: ' + esc(ageWords(r.whole)) + '</span><b>' + esc(r.win.value) +
+      '</b><small>Made the ' + esc(r.weekWord) + ' week of ' + esc(String(r.decoded.year)) + '.</small></div>';
 
     rows += '<div class="v-row ' + r.win.cls + '"><div class="v-dot"></div><div class="v-txt">' +
       '<b>What tire makers say</b><span>' + esc(r.win.note) + '</span></div>' +
-      '<div class="v-val">' + esc(r.win.value) + '</div></div>';
+      '<div class="v-val">' + esc(ageWords(r.whole)) + '</div></div>';
 
     rows += '<div class="w-disclaimer">This reads the date and nothing else. It does not judge the tire: tread depth, ' +
       'cracking, bulges, repairs and how it was stored all matter as much as the number, and none of them are in four ' +

@@ -21,15 +21,15 @@
       "id": "dometic-traveler-vacuflush",
       "maker": "Dometic",
       "label": "Dometic Traveler, Traveler Lite, EcoVac and VacuFlush toilets",
-      "models": ["Traveler 500 series, including the 510HPS", "Traveler Lite 110, 111 and 210", "EcoVac", "VacuFlush 5000 series, including the 5006"],
+      "models": ["Traveler 510+ and 511+", "Traveler Lite 110, 111 and 210", "2010 and 2011", "711-M28", "EcoVac 146, 147, 148 and 149", "VacuFlush 506+, 548+ and 5006"],
       "part": "385314349",
       "part_name": "Water valve kit",
       "flush": "foot pedal, with a vacuum pump on the VacuFlush models",
       "valve_place": "in the foot pedal",
       "bowl": "Deep bowl, with an elongated enameled wood seat on the 510HPS",
-      "source_status": "owed",
-      "source_note": "The number 385314349 appears in retailer fitment lists and in Dometic's Sanitation Replacement Parts Guide, which Dometic serves as a download from its parts pages. No copy of that guide naming the number was fetched from a Dometic host, so the number is recorded here and is not printed on the tool page. Dometic's own manual for this family lists the water valve as a spare part held in the foot pedal, and names freeze damage and a leaking valve body as the reasons to replace it.",
-      "sources": ["dometic-vacuflush-5000", "dometic-510-page"]
+      "source_status": "confirmed",
+      "source_note": "Read 2026-12-25. Dometic's own parts lists name 385314349 as WATER VALVE KIT for the 510+ (P/N 600344139), 506+, 548+ (600344918), VacuFlush 5006 (600344843), 210 (600344935) and EcoVac 146 to 149 (600345272). The lists are Dometic documents served by dealers. The SeaLand 500 Plus, 2000 Series and Traveler Lite manual lists 314349, the same number without the 385 prefix, for the 110, 111, 510+, 511+, 2010 and 2011. The 711-M28 manual on Dometic's own site lists it too. The 510HPS is on none of these, so it is not claimed.",
+      "sources": ["dometic-5006-parts", "dometic-210-parts", "sealand-500-manual", "dometic-711-manual", "dometic-506-parts", "dometic-510-parts", "dometic-548-parts", "dometic-ecovac-parts", "dometic-vacuflush-5000"]
     },
     {
       "id": "thetford-aqua-magic-v-vi",
@@ -63,6 +63,14 @@
     }
   ],
   "sources": {
+    "dometic-5006-parts": {"title": "Dometic parts list, VacuFlush 5006", "publisher": "Dometic", "url": "https://environmentalmarine.com/content/pdfs/5006.pdf", "supports": "385314349 for the 5006"},
+    "dometic-210-parts": {"title": "Dometic parts list, 210", "publisher": "Dometic", "url": "https://environmentalmarine.com/content/pdfs/210.pdf", "supports": "385314349 for the 210"},
+    "sealand-500-manual": {"title": "SeaLand (Dometic) Traveler manual: 500 Plus Series, 2000 Series, Traveler Lite", "publisher": "Dometic", "url": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/Sealand%20500s.pdf", "supports": "314349 for the 110, 111, 510+, 511+, 2010 and 2011"},
+    "dometic-711-manual": {"title": "Dometic 711-M28 toilet instruction manual", "publisher": "Dometic", "url": "https://media.dometic.com/externalassets/vg3_64736.pdf", "supports": "385314349 for the 711-M28, and the valve behind the flush pedal cover"},
+    "dometic-506-parts": {"title": "Dometic parts list, 506+", "publisher": "Dometic", "url": "https://environmentalmarine.com/content/pdfs/506.pdf", "supports": "385314349 for the 506+"},
+    "dometic-510-parts": {"title": "Dometic parts list, 510+", "publisher": "Dometic", "url": "https://www.leesan.com/uploaded_files/datasheets/Traveler%20510%20Parts%20Drawings.pdf", "supports": "385314349 for the 510+"},
+    "dometic-548-parts": {"title": "Dometic parts list, 548+", "publisher": "Dometic", "url": "https://www.leesan.com/uploaded_files/datasheets/is_548_344918.pdf", "supports": "385314349 for the 548+"},
+    "dometic-ecovac-parts": {"title": "Dometic parts list, EcoVac 146 to 149", "publisher": "Dometic", "url": "https://www.leesan.com/uploaded_files/datasheets/VF140%20Eco%20Vac%20Part%20List.pdf", "supports": "385314349 for the EcoVac 146 to 149"},
     "dometic-300-iom": {
       "title": "Dometic Gravity Flush Toilet 300, 310, 320 Series Installation and Operation Manual",
       "publisher": "Dometic",

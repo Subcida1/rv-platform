@@ -124,6 +124,8 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
   html.app .app-more{display:block;width:100%;text-align:left;min-height:36px;padding:0;border:0;background:none;color:var(--link-strong);font:inherit;font-size:var(--fs-sm);font-weight:600}
   html.app .app-peek{position:fixed;left:12px;right:12px;top:calc(62px + env(safe-area-inset-top));z-index:290;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:8px 16px;border:1px solid var(--tint-edge);border-radius:18px;background:var(--surface);color:var(--text-2);font:inherit;font-size:var(--fs-sm);box-shadow:var(--sh-md,0 8px 24px -12px rgba(0,0,0,.4))}
   html.app .app-peek[hidden]{display:none}
+  /* The empty answer box is a line on a phone, not a screen of white. */
+  html.app .wc-out .w-idle{min-height:0;padding:18px 6px;font-size:var(--fs-md)}
   html.app .app-peek b{color:var(--text);font-size:var(--fs-xl);font-variant-numeric:tabular-nums;white-space:nowrap}
   html.app .app-peek.bad{border-color:var(--danger);background:var(--danger-bg)}
   html.app .app-peek.bad b{color:var(--danger)}
@@ -196,9 +198,9 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
 }
 
 /* Converter finder: several answer cards stack, so give them air. */
-#cf-result>*+*{margin-top:14px}
-#cf-result{margin-bottom:14px}
-#cf-search{margin:0 0 12px;max-width:none;scroll-margin-top:90px}
-#cf-search .srch-drop{max-height:min(45vh,360px)}
-#cf-search .srch-opt{cursor:pointer}
-#cf-clear{flex:none;min-width:44px;min-height:44px;border:0;background:none;color:var(--text-3);font-size:26px;cursor:pointer}
+#cf-result>*+*,#bf-result>*+*{margin-top:14px}
+#cf-result,#bf-result{margin-bottom:14px}
+#cf-search,#bf-search{margin:0 0 12px;max-width:none;scroll-margin-top:90px}
+#cf-search .srch-drop,#bf-search .srch-drop{max-height:min(45vh,360px)}
+#cf-search .srch-opt,#bf-search .srch-opt{cursor:pointer}
+#cf-clear,#bf-clear{flex:none;min-width:44px;min-height:44px;border:0;background:none;color:var(--text-3);font-size:26px;cursor:pointer}

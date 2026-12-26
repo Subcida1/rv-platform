@@ -100,9 +100,9 @@ t('Placard above the tire max is flagged, not used', () => {
 });
 t('Pressure is never above the load range max', () => {
   for (const tire of T.TIRES) for (const rg of tire.ranges) for (const dual of [false, true]) {
-    for (let w = 500; w <= 6000; w += 37) {
+    for (let w = 500; w <= 19000; w += 37) {
       const r = one({ tireId: tire.id, range: rg, dual, marginPct: 20, placardPsi: 200 }, W(w, w));
-      if (r.ok && r.psi !== null) assert.ok(r.psi <= T.LOAD_RANGE_PSI[rg], tire.size + rg);
+      if (r.ok && r.psi !== null) assert.ok(r.psi <= T.rangeMax(tire, rg), tire.size + rg);
       if (r.ok && r.status !== 'over') assert.ok(r.psiLbs >= r.perTire || r.placardNote, 'capacity');
     }
   }
@@ -118,6 +118,37 @@ t('Negative or text weight', () => {
 });
 t('Commas accepted', () => assert.equal(one({ tireId: 'st225-75r15', range: 'E', marginPct: 0 }, W('2,300', '2,100')).perTire, 2300));
 t('Absurd weight rejected', () => assert.equal(one({ tireId: 'st225-75r15', range: 'E' }, W(999999, 1)).ok, false));
+
+// 8b. Motorhome sizes (added Dec 25, 2026): Goodyear G670 RV tables, lower of Goodyear and Toyo.
+t('225/70R19.5 G: 3,970 lb single is the 110 psi maximum', () => {
+  const r = one({ tireId: 'mh225-70r195', range: 'G', marginPct: 0 }, W(3970, 3000));
+  assert.equal(r.psi, 110); assert.equal(r.maxLbs, 3970);
+});
+t('225/70R19.5 F stops at 95 psi', () => {
+  assert.equal(one({ tireId: 'mh225-70r195', range: 'F', marginPct: 0 }, W(3000, 3000)).maxPsi, 95);
+});
+t('Front single and rear dual are set per axle', () => {
+  const o = { tireId: 'mh225-70r195', range: 'G', marginPct: 0 };
+  const r = T.calculate(o, [{ method: 'wheels', left: 3300, right: 3200, dual: false, placardPsi: '' },
+    { method: 'wheels', left: 5900, right: 6000, dual: true, placardPsi: '90' }]);
+  assert.equal(r[0].psi, 85); assert.equal(r[0].dual, false);        // 85 psi single = 3,315
+  assert.equal(r[1].perTire, 3000); assert.equal(r[1].minPsi, 80);   // 80 psi dual = 3,000
+  assert.equal(r[1].psi, 90); assert.equal(r[1].placardNote, 'raised');
+});
+t('A third motorhome axle is asked about, never assumed dual', () => {
+  assert.equal(one({ tireId: 'mh275-70r225', range: 'H', marginPct: 0 }, { method: 'axle', axle: 10000, dual: null }).ok, false);
+});
+t('245/70R19.5 dual uses the lower Toyo load at 95 psi', () => {
+  assert.equal(one({ tireId: 'mh245-70r195', range: 'G', dual: true, marginPct: 0 }, W(7800, 7800)).psi, 100); // 3,900 > 3,860
+});
+t('315/80R22.5 L tops out at 9,090 lb at 130 psi', () => {
+  const r = one({ tireId: 'mh315-80r225', range: 'L', marginPct: 0 }, W(9090, 9000));
+  assert.equal(r.psi, 130); assert.equal(r.maxPsi, 130);
+});
+t('Every load range offered reaches the end of its own table row', () => {
+  for (const tire of T.TIRES) if (tire.kind === 'MH')
+    assert.equal(tire.single[tire.single.length - 1].psi, T.rangeMax(tire, tire.ranges[tire.ranges.length - 1]), tire.size);
+});
 
 // 9. Data sanity: loads rise with pressure in every table.
 t('Every table rises with pressure', () => {

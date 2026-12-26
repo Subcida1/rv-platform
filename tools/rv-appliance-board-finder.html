@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/tools/rv-appliance-board-finder">
   <title>RV Appliance Board Finder: Fridge, Generator, Ignitor</title>
   <meta name="description" content="Find the replacement control board for an RV appliance, fridge or generator, by model or part number, from the maker's cross-reference charts.">
-  <link rel="stylesheet" href="assets/css/style.css?v=1abe63dd">
-  <link rel="stylesheet" href="assets/css/app.css?v=a31045ee">
+  <link rel="stylesheet" href="assets/css/style.css?v=430bdeee">
+  <link rel="stylesheet" href="assets/css/app.css?v=af99c07d">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -26,7 +26,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Appliance Control Board Finder">
 <meta name="twitter:description" content="Find the replacement control board for an RV appliance, fridge or generator, by model or part number, from the maker's cross-reference charts.">
-<script type="application/ld+json">{"dateModified":"2026-12-21","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Appliance Control Board Finder", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/rv-appliance-board-finder", "description": "Find the replacement control board for a Dometic or Norcold RV refrigerator, from the maker's cross-reference charts.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
+<script type="application/ld+json">{"dateModified":"2026-12-25","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Appliance Control Board Finder", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/rv-appliance-board-finder", "description": "Find the replacement control board for a Dometic or Norcold RV refrigerator, from the maker's cross-reference charts.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -57,17 +57,17 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   <div class="wrap">
    <div class="prose">
 
-    <div id="bf-result" aria-live="polite">
-     <div class="panel panel-24">
-      <h2 class="form-legend">Your appliance or board</h2>
-      <div class="field">
-       <label for="bf-model">The model or part number you have<span class="req">*</span></label>
-       <input id="bf-model" name="bf-model" type="text" autocomplete="off" spellcheck="false" placeholder="RM 2652" aria-describedby="bf-model-help bf-result">
-       <p id="bf-model-help" class="muted"><b>How to get it:</b> a refrigerator model reads like <b>RM 2652</b>, <b>NDR 1062</b> or <b>6182</b>, on the rating plate inside the door. A board or appliance part number looks like <b>2931842.01</b>, <b>3850712.01</b> or <b>300-0859</b>, and it is printed on the part itself. Any of them works here.</p>
-      </div>
-      <button class="btn btn-primary" type="button" data-bf="find">Find the board</button>
+    <h2 class="form-legend"><label for="bf-model">What model or board number do you have?</label></h2>
+    <p id="bf-model-help" class="muted">Use the refrigerator model on the rating plate, like RM 2652. Or use the number printed on the board itself, like 621267 or 300-0859.</p>
+    <div class="search" id="bf-search">
+     <div class="search-bar">
+      <input id="bf-model" name="bf-model" type="text" inputmode="search" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="bf-list" aria-autocomplete="list" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Like RM 2652 or 621267" aria-describedby="bf-model-help">
+      <button type="button" id="bf-clear" aria-label="Clear the search box" hidden>&times;</button>
+      <button class="btn btn-primary" type="button" data-bf="find">Find</button>
      </div>
+     <div class="srch-drop" id="bf-list" role="listbox" aria-label="Matching models and boards" hidden></div>
     </div>
+    <div id="bf-result" aria-live="polite"></div>
     <p class="note-sm mb-10">Every board number is a maker's, from a chart cited beside it. Nothing is sent anywhere.</p>
     <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
 
@@ -81,10 +81,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     <p>That production number is on the refrigerator's own rating plate, next to the model. On a Norcold the plate is on a tag inside the fresh-food compartment; on a Dometic it is inside the door on most models. Reading it before ordering is worth the two minutes.</p>
 
     <h2>The eyebrow board, and why it comes up</h2>
-    <p>On a Norcold the charts name two parts: the control board and an eyebrow board, which is the display panel. They are separate parts, and the charts pair them by model. A failed control board is often what takes the eyebrow with it, which is why the two are usually bought together rather than one at a time.</p>
+    <p>On a Norcold the charts name two parts: the control board and an eyebrow board, which is the display panel. They are separate parts, and the charts pair them by model. Newer Norcold refrigerators are not on the chart by model. For those, use the number printed on the control board: one Dinosaur board replaces several Norcold boards, and the answer names the jumper position that matches it to yours. A failed control board is often what takes the eyebrow with it, which is why the two are usually bought together rather than one at a time.</p>
 
     <h2>What this does not cover</h2>
-    <p id="bf-coverage" class="note-sm"></p>
     <p>It does not cover every board ever built, only the ones Dinosaur makes a replacement for and names in these charts. A board the charts do not mention will come back as not found, and that is a statement about the charts rather than about your appliance.</p>
     <p>And it does not tell you whether the board is the fault. A fridge that works on gas but not on electric, or the other way round, has a fault on one side of the board rather than in it, and the board is a costly thing to replace by guesswork. The <a class="link" href="/guides/rv-refrigerator-not-cooling">refrigerator not cooling guide</a> walks you through the diagnosis in order before you buy anything.</p>
 
@@ -98,14 +97,14 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
      <h3>Sources</h3>
      <ul>
       <li><a href="https://www.dinosaurelectronics.com/Dom_Chart.htm" target="_blank" rel="noopener">Dinosaur Electronics, replacements for Dometic refrigerator boards</a>: the chart read for the Dometic half of this tool. Older boards by part number, sealed boards by board number, and refrigerators by model with the production ranges that decide which board applies</li>
-      <li><a href="https://www.dinosaurelectronics.com/Nor_chart.htm" target="_blank" rel="noopener">Dinosaur Electronics, replacements for Norcold refrigerator boards</a>: the chart read for the Norcold half, pairing each model with a control board and an eyebrow board</li>
+      <li><a href="https://www.dinosaurelectronics.com/Nor_chart.htm" target="_blank" rel="noopener">Dinosaur Electronics, replacements for Norcold refrigerator boards</a>: the chart read for the Norcold half, pairing each model with a control board and an eyebrow board, and Norcold board numbers with a replacement board and its jumper position</li>
       <li><a href="https://www.dinosaurelectronics.com/Msc_Chart.htm" target="_blank" rel="noopener">Dinosaur Electronics, replacements for Onan generator boards</a>: the third chart read, pairing an Onan part number with its replacement, and pairing Servel refrigerator models with an SR1 power supply and the two eyebrow board lengths</li>
       <li><a href="https://www.dinosaurelectronics.com/UIB_Chart.htm" target="_blank" rel="noopener">Dinosaur Electronics, universal igniter boards</a>: the fourth chart read, covering furnace and water-heater igniters across the makers that build them</li>
       <li><a href="https://media.dometic.com/externalassets/dometic-rm-8501_9105705322_51833.pdf" target="_blank" rel="noopener">Dometic absorber refrigerator operating manual, RM 85xx (PDF)</a>: if you smell ammonia, switch off the appliance, open all windows and doors, leave the living area and contact service</li>
      </ul>
     </div>
 
-    <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 21, 2026.</p>
+    <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 25, 2026.</p>
 
    </div>
   </div>
@@ -113,12 +112,12 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <p class="page-foot">Something wrong here, or something missing? <a href="/contact">Tell us</a>.</p>
 
 </main>
-<script src="assets/js/app.js?v=e469ddc9"></script>
+<script src="assets/js/app.js?v=be3f12e2"></script>
 <div id="site-footer" role="contentinfo"><!-- footer:start --><a class="to-top" href="/tools/rv-appliance-board-finder#top" onclick="return RV.toTop()">Back to top</a><div class="foot-top"><div class="wrap"><div class="foot-grid"><div class="foot-brand"><a class="logo foot-logo" href="/"><img class="logo-word" src="/assets/img/brand/lockup-960.png?v=66e21c21" alt="OriginRV" width="960" height="270"></a><p>Every mile of the RV life, one toolkit.</p></div><div class="foot-col"><p class="foot-h"><span class="foot-h-t">Tools</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-tools" onclick="RV.toggleFoot(this)">Tools<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-tools"><a href="/tools/fuel-cost">Fuel cost calculator</a><a href="/tools/watts-to-amps">Watts to amps</a><a href="/tools/solar-sizing">Solar sizing</a><a href="/tools/battery-runtime">Battery runtime</a><a href="/tools/weight-calculator">Weight &amp; towing</a><a href="/tools/rv-loan">RV loan</a><a href="/tools/rv-recall-lookup">Recall lookup</a><a href="/tools/tire-date-code">Tire date code</a><a href="/tools/">All 18 tools</a></div></div><div class="foot-col"><p class="foot-h"><span class="foot-h-t">Guides</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-guides" onclick="RV.toggleFoot(this)">Guides<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-guides"><a href="/guides/">All guides</a><a href="/guides/#electrical-and-charging">Electrical and charging</a><a href="/guides/#heat-cool-and-appliances">Heating, cooling and appliances</a><a href="/guides/#water-and-plumbing">Water and plumbing</a><a href="/guides/#body-slides-and-jacks">Body, slides and jacks</a><a href="/guides/#tires-towing-and-weight">Tires, towing and weight</a><a href="/guides/#winter-storage">Winter storage</a></div></div><div class="foot-col foot-dir"><p class="foot-h"><span class="foot-h-t">Directory</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-directory" onclick="RV.toggleFoot(this)">Directory<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-directory"><a href="/directory/">Find RV service</a><a href="/directory/#claim">Add your business</a><a href="/directory/#seed">What a listing carries</a></div></div><div class="foot-col"><p class="foot-h"><span class="foot-h-t">Manuals</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-manuals" onclick="RV.toggleFoot(this)">Manuals<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-manuals"><a href="/manuals/">All RV manuals</a><a href="/manuals/brands">Owner manuals by brand</a><a href="/manuals/recalls">Recalls and bulletins</a><a href="/manuals/power-and-electrical">Electrical manuals</a><a href="/manuals/towing-and-running-gear">Towing manuals</a><a href="/manuals/kitchen-and-appliances">Kitchen manuals</a></div></div><div class="foot-col foot-co"><p class="foot-h"><span class="foot-h-t">Company</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-company" onclick="RV.toggleFoot(this)">Company<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-company"><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></div></div></div></div><div class="wrap foot-bottom"><span>© 2026 OriginRV. All rights reserved.</span><span class="foot-credit">Third-party photographs appear under the licenses credited beside each one, resized for display.</span><span class="legal"><a href="/">Home</a><a href="/directory/">Directory</a><a href="/guides/">Guides</a><a href="/privacy">Privacy</a></span></div></div><!-- footer:end --></div>
 <script src="assets/js/config.js?v=38019ac8"></script>
 <script src="assets/js/site.js?v=738d7183"></script>
-<script src="assets/js/dinosaurboards.js?v=1c9b0795"></script>
-<script src="assets/js/boardfinder.js?v=34cf9145"></script>
+<script src="assets/js/dinosaurboards.js?v=a43758a7"></script>
+<script src="assets/js/boardfinder.js?v=1b8beec1"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

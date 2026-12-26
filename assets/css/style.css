@@ -2726,6 +2726,7 @@ details.faq p{color:var(--text-2);font-size: var(--fs-lg);line-height:1.7;paddin
    .waste-box: that one belongs to the towing calculator's waste-water list, and a rule named after
    one page's subject borrowed by another page is how a retired class goes on being load-bearing. */
 .check-field{display:flex;align-items:center;gap:10px;font-weight:700;font-size: var(--fs-sm);color:var(--text);cursor:pointer;min-height:44px}
+.check-field[hidden]{display:none}
 /* .field input gives every input width:100%, a 50px min-height and 12px padding, which turns a
    checkbox into a stretched box beside its own label. Measured on the first render: the input
    filled the whole row. Reset those four here, or the control reads as a text field.

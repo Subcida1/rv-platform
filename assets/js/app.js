@@ -301,6 +301,9 @@
       var r = key.getBoundingClientRect();
       seen = r.bottom > 56 && r.top < window.innerHeight - 70;
       pill.hidden = seen;
+      // At the top of the page the title bar sits lower, under the site's own bar, and used to cover this.
+      var bar = $('.app-bar');
+      if (bar) pill.style.top = (bar.getBoundingClientRect().bottom + 6) + 'px';
     }
     pill.addEventListener('click', function () { if (key) key.scrollIntoView({ block: 'center', behavior: 'smooth' }); });
     new MutationObserver(read).observe(out, { childList: true, subtree: true, characterData: true });

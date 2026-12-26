@@ -124,7 +124,7 @@
         line = fmt(amps, 1) + ' amps at ' + v + ' volts';
       }
       out += '<div class="w-total"><span>' + line + '</span><b>' + big + '</b><small>' +
-        esc(HINT) + '</small></div>';
+        esc(VOLTS[i][1].charAt(0).toUpperCase() + VOLTS[i][1].slice(1)) + '</small></div>';
       out += noteFor(v, watts);
     }
     return out;
@@ -171,7 +171,8 @@
       ? 'Converting ' + grp(watts) + ' watts.'
       : 'Converting ' + fmt(amps, 1) + ' amps.';
 
-    host.innerHTML = '<p class="w-naming">' + esc(naming) + '</p>' + rowsFor(watts, amps);
+    host.innerHTML = '<p class="w-naming">' + esc(naming) + '</p>' + rowsFor(watts, amps) +
+      '<p class="note-sm">How it is worked out: ' + esc(HINT) + '.</p>';
     if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'watts-to-amps', page: location.pathname });
   }
 

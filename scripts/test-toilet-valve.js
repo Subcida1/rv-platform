@@ -55,8 +55,8 @@ Object.keys(T.FAMILIES).forEach((id) => {
 
 // 2. every family in the record can actually be reached by answering the questions.
 const ROUTES = {
-  'dometic-300-400-gravity': { flush: 'foot', brand: 'dometic', dometic_pump: 'gravity' },
-  'dometic-traveler-vacuflush': { flush: 'foot', brand: 'dometic', dometic_pump: 'vacuflush' },
+  'dometic-300-400-gravity': { flush: 'foot', brand: 'dometic', dometic_valve: 'base' },
+  'dometic-traveler-vacuflush': { flush: 'foot', brand: 'dometic', dometic_valve: 'pedal' },
   'thetford-aqua-magic-v-vi': { flush: 'hand', brand: 'thetford' },
   'thetford-residence-style-ii': { flush: 'foot', brand: 'thetford', thetford_bowl: 'ceramic' }
 };
@@ -69,16 +69,8 @@ DATA.families.forEach((f) => {
         JSON.stringify(out));
 });
 
-// 3. the family whose number is not confirmed is not printed anywhere.
-const owed = DATA.families.filter((f) => f.source_status !== 'confirmed');
-check('exactly one family has an unconfirmed number', owed.length === 1, String(owed.length));
-if (owed.length === 1) {
-  check('  and the JS does not carry a part number for it', T.FAMILIES[owed[0].id].part === null);
-  check('  and the page does not print that number',
-        fs.readFileSync(PAGE, 'utf8').indexOf(owed[0].part) === -1, owed[0].part);
-  check('  and the result routes the reader to the maker\'s own guide',
-        !!T.FAMILIES[owed[0].id].routeUrl);
-}
+// 3. every number has a maker document behind it.
+check('no family has an unconfirmed number', DATA.families.every((f) => f.source_status === 'confirmed'));
 
 // 4. the forks that are not a part number, and the very first question.
 check('no answer asks the first question', T.identify({}).ask === 'flush');
@@ -96,14 +88,19 @@ check('a ceramic Thetford foot pedal is the Style II kit',
 check('a hand lever Thetford is the Aqua-Magic V kit',
       (function () { const o = T.identify({ flush: 'hand', brand: 'thetford' });
         return T.FAMILIES[o.family].part === '31705'; })());
-check('a Dometic foot pedal asks whether a pump runs',
-      T.identify({ flush: 'foot', brand: 'dometic' }).ask === 'dometic_pump');
-check('a Dometic gravity toilet with no pump is 385311641',
-      (function () { const o = T.identify({ flush: 'foot', brand: 'dometic', dometic_pump: 'gravity' });
-        return T.FAMILIES[o.family].part === '385311641'; })());
-check('a Dometic vacuum flush lands on the family whose number is not printed',
-      (function () { const o = T.identify({ flush: 'foot', brand: 'dometic', dometic_pump: 'vacuflush' });
-        return o.result === 'family' && T.FAMILIES[o.family].part === null; })());
+check('a Dometic foot pedal asks where the valve is',
+      T.identify({ flush: 'foot', brand: 'dometic' }).ask === 'dometic_valve');
+/* The two Dometic kits do not swap. A Traveler has no pump, so "no pump" used to send it to the 300
+   series kit (found Dec 25, 2026). */
+[['base', '385311641'], ['pedal', '385314349']].forEach((x) => {
+  const o = T.identify({ flush: 'foot', brand: 'dometic', dometic_valve: x[0] });
+  check('a Dometic valve at the ' + x[0] + ' is ' + x[1], o.result === 'family' && T.FAMILIES[o.family].part === x[1]);
+});
+(function () {
+  const o = T.identify({ flush: 'foot', brand: 'dometic', dometic_valve: 'unsure' });
+  const h = T.render(o);
+  check('a Dometic owner who cannot tell sees both kits', /385311641/.test(h) && /385314349/.test(h) && !/Thetford/.test(h));
+})();
 
 // 5. the rendered answer actually carries the number and the source link.
 (function () {
