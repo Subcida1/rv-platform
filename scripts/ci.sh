@@ -165,6 +165,11 @@ step "sync-state-bands.py --check: every state page carries its photograph band"
                                                python3 scripts/sync-state-bands.py --check
 step "build-brand-hub.py --check: the recall page matches its data" \
                                                python3 scripts/build-brand-hub.py --check
+step "check-rv-specs.py: every spec row names a maker page and a date" \
+                                               python3 scripts/check-rv-specs.py
+step "rv_specs.py: a figure from an old page copy is dated as one" python3 scripts/rv_specs.py
+step "build-spec-page.py --check: the RV specs page matches _data/rv/specs" \
+                                               python3 scripts/build-spec-page.py --check
 step_nocss "build-coords.py --check: every listing name resolves in its own state" \
                                                python3 scripts/build-coords.py --check
 step "build-my-rv.py --check: the My RV data matches the manuals and checklists" \
@@ -381,6 +386,7 @@ step_nocss "geocoder self-test"                      python3 scripts/geocode-add
 step_nocss "shop addresses"                          python3 scripts/test-addr.py
 step_nocss "directory map page"                      node scripts/test-dirmap.js
 step_nocss "parts hub"                               python3 scripts/test-parts.py
+step_nocss "RV specs: page figures match the data, search finds them" node scripts/test-rv-specs.js
 step_nocss "parts RV filter"                         node scripts/test-parts-filter.js
 # Prose that explains itself instead of informing the reader. T, 2026-10-06, on two real
 # sentences from the tools index: "the content is trying to sell the reasoning, instead of

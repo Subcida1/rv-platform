@@ -39,6 +39,7 @@ spec = importlib.util.spec_from_file_location("manpages", ROOT / "scripts/build-
 M = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(M)
 esc = M.esc
+import rv_specs as S  # noqa: E402
 
 TYPES = [("travel-trailer", "Travel trailer"), ("fifth-wheel", "Fifth wheel"),
          ("toy-hauler", "Toy hauler"), ("destination", "Destination trailer"),
@@ -266,6 +267,21 @@ def hazard(name):
             % (" bh-fire" if name == "Fire" else "", DANGERS[name], ICONS[name]))
 
 
+def specs_section(company):
+    """Links to this company's brands on the specs page, so the tables live in one place.
+    Empty until _data/rv/specs/ holds one of its brands."""
+    makers = S.for_company(company)
+    if not makers:
+        return ""
+    links = "".join('<li><a class="link" href="/manuals/rv-specs#%s">%s specs</a> <span>%d floorplans</span></li>'
+                    % (S.slug(m["brand"]), esc(m["brand"]), S.floorplans([m])) for m in makers)
+    return """
+      <h2 class="man-h2">Length, weight and tank sizes</h2>
+      <p class="man-status">Specs for recent models, floorplan by floorplan, from the makers' own pages.</p>
+      <ul class="bh-models">%s</ul>
+""" % links
+
+
 def page(data):
     recalls = data["recalls"]
     latest = list(recalls)[:10]
@@ -325,7 +341,7 @@ def page(data):
       <h2 class="man-h2">Every model, by RV type</h2>
       <p class="man-status">Coachmen, Dynamax, East to West, Palomino, Prime Time and Shasta are Forest River too, so their models are here. Most links open the newest manual on Forest River's site, where older years are picked. A few older lines open the site's model picker instead.</p>
       <div>{groups}</div>
-
+{specs}
       <h2 class="man-h2">Older than {since}, and warranty</h2>
       <p class="man-status">The model links here start at {since}. For an older RV, search <a class="link" href="https://forestriverinc.help/">Forest River's manual site</a> or call Forest River with your VIN and ask for the manual, and look up each appliance by its own label: <a class="link" href="/manuals/">fridge, furnace and water heater makers keep their own manuals</a>.</p>
       <p class="man-status">Warranty terms depend on the type of RV and the day it was bought. <a class="link" href="{warranty}">Find your warranty version</a> on Forest River's site.</p>
@@ -350,7 +366,7 @@ def page(data):
       <p class="man-status">Your dealer or Forest River does recall and warranty work. For everything else, <a class="link" href="/directory/">find a mobile tech or repair shop</a>. Own a different make? See <a class="link" href="/manuals/brands">manuals for every brand</a>.</p>
     </div>
   </div>
-""".format(since=since, groups="".join(groups), warranty=data["warranty"],
+""".format(since=since, groups="".join(groups), specs=specs_section("Forest River"), warranty=data["warranty"],
            checked=data["checked"], reviewed_long=day(reviewed),
            checked_feed=feed(day(data["checked"])), total_feed=feed(total),
            latest_feed=feed("".join(recall(data, i) for i in latest)), bars_feed=feed(bars))
