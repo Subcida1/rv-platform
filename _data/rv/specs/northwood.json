@@ -16,7 +16,7 @@
       "lineup_read": "2026-12-26",
       "floorplans_listed": 7,
       "floorplans_complete": true,
-      "notes": "No model year is printed in page text; the year here is the newest one in the floorplan pages' image filenames. Brochure archive's newest Arctic Fox NXT brochure is 2026. 27RK page filenames say 2026. Model year left empty (rechecked 2026-12-26): page text, titles and headings print no year; only image filenames carry years, and they mix 2026 and 2027 across this maker's pages.",
+      "notes": "No model year is printed in page text; image filenames carry years, which are not used. Brochure archive's newest Arctic Fox NXT brochure is 2026. 27RK page filenames say 2026. Model year left empty (rechecked 2026-12-26): page text, titles and headings print no year; only image filenames carry years, and they mix 2026 and 2027 across this maker's pages.",
       "floorplans": [
         {
           "floorplan": "AF-27SX",
@@ -148,7 +148,7 @@
           "water_heater_type": "tank",
           "sleeps": 2,
           "chassis": null,
-          "notes": "Hitch figure is the printed dry hitch weight; dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2026. Fetch tool served a stored copy dated 2026-09-30. Model year not printed on this page; filename years are not taken as the model year."
+          "notes": "Hitch figure is the printed dry hitch weight; dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2026. Reread on the live maker page 2026-12-26 (earlier stored copy dated 2026-09-30); figures unchanged. Model year not printed on this page; filename years are not taken as the model year."
         },
         {
           "floorplan": "AF-24SK",
@@ -185,7 +185,7 @@
       "lineup_read": "2026-12-26",
       "floorplans_listed": 7,
       "floorplans_complete": true,
-      "notes": "No model year is printed in page text; the year here is the newest one in the floorplan pages' image filenames. Brochure archive has a 2027 AFOX EDGE brochure (not read). Floorplan codes are printed without the AF- prefix on this line page. Model year left empty (rechecked 2026-12-26): page text, titles and headings print no year; only image filenames carry years, and they mix 2026 and 2027 across this maker's pages.",
+      "notes": "No model year is printed in page text; image filenames carry years, which are not used. Brochure archive has a 2027 AFOX EDGE brochure (not read). Floorplan codes are printed without the AF- prefix on this line page. Model year left empty (rechecked 2026-12-26): page text, titles and headings print no year; only image filenames carry years, and they mix 2026 and 2027 across this maker's pages.",
       "floorplans": [
         {
           "floorplan": "27SX",
@@ -354,7 +354,7 @@
       "lineup_read": "2026-12-26",
       "floorplans_listed": 10,
       "floorplans_complete": true,
-      "notes": "No model year is printed in page text; the year here is the newest one in the floorplan pages' image filenames. Most Nash pages show 2026 in filenames; 18FM and 24SD show 2027. The 2027 Nash brochure PDF on the maker's site returned no readable text. The line page's meta description names 17K, 22H, 23B, 23D, 24M and 25C, which differ from the 10 plans in its floorplan slider; the slider list is used. Line page was served as a stored copy dated 2026-12-25. Model year left empty (rechecked 2026-12-26): page text, titles and headings print no year; only image filenames carry years, and they mix 2026 and 2027 across this maker's pages.",
+      "notes": "No model year is printed in page text; image filenames carry years, which are not used. Most Nash pages show 2026 in filenames; 18FM and 24SD show 2027. The 2027 Nash brochure PDF on the maker's site returned no readable text. The line page's meta description names 17K, 22H, 23B, 23D, 24M and 25C, which differ from the 10 plans in its floorplan slider; the slider list is used. Line page was served as a stored copy dated 2026-12-25. Model year left empty (rechecked 2026-12-26): page text, titles and headings print no year; only image filenames carry years, and they mix 2026 and 2027 across this maker's pages.",
       "floorplans": [
         {
           "floorplan": "17K",
@@ -464,7 +464,7 @@
           "water_heater_type": "tank",
           "sleeps": 6,
           "chassis": null,
-          "notes": "Hitch figure is the printed dry hitch weight; dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2026. Fetch tool served a stored copy dated 2026-11-29. Model year not printed on this page; filename years are not taken as the model year."
+          "notes": "Hitch figure is the printed dry hitch weight; dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2026. Reread on the live maker page 2026-12-26 (earlier stored copy dated 2026-11-29); figures unchanged. Model year not printed on this page; filename years are not taken as the model year."
         },
         {
           "floorplan": "23D",
@@ -486,7 +486,7 @@
           "water_heater_type": "tank",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Hitch figure is the printed dry hitch weight; dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2026. Fetch tool served a stored copy dated 2026-11-27. Model year not printed on this page; filename years are not taken as the model year."
+          "notes": "Hitch figure is the printed dry hitch weight; dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2026. Fetch tool served a stored copy dated 2026-11-27; a reread on 2026-12-26 got the same copy and the same figures. Model year not printed on this page; filename years are not taken as the model year."
         },
         {
           "floorplan": "23CK",
@@ -508,7 +508,7 @@
           "water_heater_type": "tank",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Hitch figure is the printed dry hitch weight; dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2026. Fetch tool served a stored copy dated 2026-10-12. Model year not printed on this page; filename years are not taken as the model year."
+          "notes": "Hitch figure is the printed dry hitch weight; dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2026. Fetch tool served a stored copy dated 2026-10-12; a reread on 2026-12-26 got the same copy and the same figures. Model year not printed on this page; filename years are not taken as the model year."
         },
         {
           "floorplan": "25KT",
@@ -589,7 +589,7 @@
       "lineup_read": "2026-12-26",
       "floorplans_listed": 5,
       "floorplans_complete": true,
-      "notes": "No model year is printed in page text; the year here is the newest one in the floorplan pages' image filenames. The maker titles the page Arctic Fox NXT Fifth Wheels; \"Fifth Wheel\" is kept in the model name to separate it from the travel trailers. Model year left empty (rechecked 2026-12-26): page text, titles and headings print no year; only image filenames carry years, and they mix 2026 and 2027 across this maker's pages.",
+      "notes": "No model year is printed in page text; image filenames carry years, which are not used. The maker titles the page Arctic Fox NXT Fifth Wheels; \"Fifth Wheel\" is kept in the model name to separate it from the travel trailers. Model year left empty (rechecked 2026-12-26): page text, titles and headings print no year; only image filenames carry years, and they mix 2026 and 2027 across this maker's pages.",
       "floorplans": [
         {
           "floorplan": "AF-295RL",
@@ -611,7 +611,7 @@
           "water_heater_type": "tank",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Hitch figure is the printed Dry Hitch Weight (the pin weight on this fifth wheel); dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2026. Fetch tool served a stored copy dated 2026-10-17. Model year not printed on this page; filename years are not taken as the model year."
+          "notes": "Hitch figure is the printed Dry Hitch Weight (the pin weight on this fifth wheel); dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2026. Reread on the live maker page 2026-12-26 (earlier stored copy dated 2026-10-17); figures unchanged. Model year not printed on this page; filename years are not taken as the model year."
         },
         {
           "floorplan": "AF-325MK",
@@ -699,7 +699,7 @@
           "water_heater_type": "tank",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Hitch figure is the printed Dry Hitch Weight (the pin weight on this fifth wheel); dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2027. Gray prints 67/35 (two tanks); the sum is used. Fetch tool served a stored copy dated 2026-12-13. Model year not printed on this page; filename years are not taken as the model year."
+          "notes": "Hitch figure is the printed Dry Hitch Weight (the pin weight on this fifth wheel); dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2027. Gray prints 67/35 (two tanks); the sum is used. Earlier read was a stored copy dated 2026-12-13. Model year not printed on this page; filename years are not taken as the model year. * The maker's page prints Net Carrying Capacity 2532, which does not fit GVWR 16300 minus Gross Dry Weight 12768 (3532 lb). We show it as printed. Ask a dealer which is right. (Reread on the live page 2026-12-26, same figures.)"
         }
       ]
     },
@@ -714,7 +714,7 @@
       "lineup_read": "2026-12-26",
       "floorplans_listed": 5,
       "floorplans_complete": true,
-      "notes": "No model year is printed in page text; the year here is the newest one in the floorplan pages' image filenames. Line page itself shows no year; floorplan page filenames do. Model year left empty (rechecked 2026-12-26): page text, titles and headings print no year; only image filenames carry years, and they mix 2026 and 2027 across this maker's pages.",
+      "notes": "No model year is printed in page text; image filenames carry years, which are not used. Line page itself shows no year; floorplan page filenames do. Model year left empty (rechecked 2026-12-26): page text, titles and headings print no year; only image filenames carry years, and they mix 2026 and 2027 across this maker's pages.",
       "floorplans": [
         {
           "floorplan": "AF-295RL",
@@ -780,7 +780,7 @@
           "water_heater_type": "tank",
           "sleeps": 2,
           "chassis": null,
-          "notes": "Hitch figure is the printed Dry Hitch Weight (the pin weight on this fifth wheel); dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2026. Gray prints 67/35 (two tanks); the sum is used. Fetch tool served a stored copy dated 2026-10-09. Model year not printed on this page; filename years are not taken as the model year."
+          "notes": "Hitch figure is the printed Dry Hitch Weight (the pin weight on this fifth wheel); dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2026. Gray prints 67/35 (two tanks); the sum is used. Reread on the live maker page 2026-12-26 (earlier stored copy dated 2026-10-09); figures unchanged. Model year not printed on this page; filename years are not taken as the model year."
         },
         {
           "floorplan": "AF-365VS",
@@ -802,7 +802,7 @@
           "water_heater_type": "tank",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Hitch figure is the printed Dry Hitch Weight (the pin weight on this fifth wheel); dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2027. Fetch tool served a stored copy dated 2026-11-12. Model year not printed on this page; filename years are not taken as the model year."
+          "notes": "Hitch figure is the printed Dry Hitch Weight (the pin weight on this fifth wheel); dry weight is the printed Gross Dry Weight; cargo is the printed Net Carrying Capacity. Length is printed approx. with hitch. Fresh tank figure includes the water heater. Fridge and water heater are from the page's standard features list. Image filenames on the page reference 2027. Reread on the live maker page 2026-12-26 (earlier stored copy dated 2026-11-12); figures unchanged. Model year not printed on this page; filename years are not taken as the model year."
         },
         {
           "floorplan": "AF-295RK",
@@ -839,7 +839,7 @@
       "lineup_read": "2026-12-26",
       "floorplans_listed": 7,
       "floorplans_complete": false,
-      "notes": "No model year is printed in page text; the year here is the newest one in the floorplan pages' image filenames. Brochure archive's newest Arctic Fox Camper brochure is 2026. The line page names a 996 in its description but gives no link for it, so it was not read. Truck camper pages print no GVWR, hitch or cargo figure. Model year left empty (rechecked 2026-12-26): page text, titles and headings print no year; only image filenames carry years, and they mix 2026 and 2027 across this maker's pages.",
+      "notes": "No model year is printed in page text; image filenames carry years, which are not used. Brochure archive's newest Arctic Fox Camper brochure is 2026. The line page names a 996 in its description but gives no link for it, so it was not read. Truck camper pages print no GVWR, hitch or cargo figure. Model year left empty (rechecked 2026-12-26): page text, titles and headings print no year; only image filenames carry years, and they mix 2026 and 2027 across this maker's pages.",
       "floorplans": [
         {
           "floorplan": "811",

@@ -60,7 +60,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Fetch tool served a stored copy dated 2026-10-19. Page prints no sleeping count."
+          "notes": "Reread on the live maker page 2026-12-26 (earlier stored copy dated 2026-10-19); figures unchanged. Page prints no sleeping count."
         },
         {
           "floorplan": "283RKS",
@@ -126,7 +126,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Description says the bunk room sleeps 5 or more; no formal sleeping count. Fetch tool served a stored copy dated 2026-10-07. Page prints no sleeping count."
+          "notes": "Description says the bunk room sleeps 5 or more; no formal sleeping count. Reread on the live maker page 2026-12-26 (earlier stored copy dated 2026-10-07); figures unchanged. Page prints no sleeping count."
         },
         {
           "floorplan": "293TQBSCK",
@@ -486,7 +486,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Hitch figure is printed as Hitch Weight (fifth wheel pin). LP and sleeping count not printed. Water heater printed as On-Demand. Fetch tool served a stored copy dated 2026-10-17."
+          "notes": "Hitch figure is printed as Hitch Weight (fifth wheel pin). LP and sleeping count not printed. Water heater printed as On-Demand. Reread on the live maker page 2026-12-26 (earlier stored copy dated 2026-10-17); figures unchanged."
         },
         {
           "floorplan": "31BH",
@@ -633,7 +633,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Hitch figure is printed as Hitch Weight (fifth wheel pin). LP and sleeping count not printed. Fridge is from the Kitchen Stand-Out Features list, not marked standard. Water heater printed as On-Demand. Fetch tool served a stored copy dated 2026-10-08."
+          "notes": "Hitch figure is printed as Hitch Weight (fifth wheel pin). LP and sleeping count not printed. Fridge is from the Kitchen Stand-Out Features list, not marked standard. Water heater printed as On-Demand. Reread on the live maker page 2026-12-26 (earlier stored copy dated 2026-10-08); figures unchanged."
         },
         {
           "floorplan": "374RK",
@@ -655,7 +655,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Hitch figure is printed as Hitch Weight (fifth wheel pin). LP and sleeping count not printed. Fridge is from the Kitchen Stand-Out Features list, not marked standard. Water heater printed as On-Demand. Fetch tool served a stored copy dated 2026-10-08."
+          "notes": "Hitch figure is printed as Hitch Weight (fifth wheel pin). LP and sleeping count not printed. Fridge is from the Kitchen Stand-Out Features list, not marked standard. Water heater printed as On-Demand. Fetch tool served a stored copy dated 2026-10-08; a reread on 2026-12-26 got the same copy and the same figures."
         },
         {
           "floorplan": "38ELEVATE",
@@ -757,7 +757,7 @@
           "water_heater": "On-Demand Tankless Water Heater",
           "water_heater_type": "tankless",
           "sleeps": null,
-          "chassis": "Chevy 3500 or Ford E-350",
+          "chassis": "Chevy 3500 (figures shown) or Ford E-350",
           "notes": "UVW, CCC and sleeping count not printed. Fridge and water heater are from the Top Features (Non-SS Models) list. Length and GVWR are the Chevy 3500 figures; page also prints Ford E-350: 26' 0\", GVWR 12,500 lb. GCWR 20,000 lb. (Chevy) and 18,500 lb. (Ford). Engine not printed."
         },
         {
@@ -823,7 +823,7 @@
           "water_heater": "On-Demand Tankless Water Heater & AquaView Showermiser",
           "water_heater_type": "tankless",
           "sleeps": null,
-          "chassis": "Chevy 3500, Ford E-350 or Ford E-450",
+          "chassis": "Chevy 3500 (figures shown), Ford E-350 or Ford E-450",
           "notes": "UVW, CCC and sleeping count not printed. Fridge and water heater are from the Top Features (Non-SS Models) list. Length and GVWR are the Chevy 3500 figures; page also prints Ford E-350: 29' 6\", GVWR 12,500 lb.; Ford E-450: 29' 6\", GVWR 14,500 lb. GCWR 20,000 / 18,500 / 22,000 lb. Engine not printed."
         },
         {
@@ -911,7 +911,7 @@
           "water_heater": "Tankless Water Heater",
           "water_heater_type": "tankless",
           "sleeps": null,
-          "chassis": "Chevy 3500 or Ford E-350",
+          "chassis": "Chevy 3500 (figures shown) or Ford E-350",
           "notes": "UVW, CCC and sleeping count not printed. SS model. Length and GVWR are the Chevy 3500 figures; page also prints Ford E-350: 23' 11\", GVWR 12,500 lb. GCWR 20,000 lb. (Chevy) and 18,500 lb. (Ford). Engine not printed."
         }
       ]
