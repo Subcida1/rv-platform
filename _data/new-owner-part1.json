@@ -54,7 +54,7 @@
         "<b>Height.</b> Know the tallest point of the RV before you drive anywhere, because an awning, an antenna and an air conditioner all add to it. Measure from the ground all the way to the top of the highest object on the RV, then post that number on your dashboard so you do not forget it.",
         "<b>The hitch or the coupling.</b> For a trailer, the tongue weight wants to be roughly 10 to 15 percent of the loaded trailer weight. Load the heavy items low and forward, and keep them out of the back. Never load heavy items in the back of the trailer or on the back bumper.",
         "<b>Everything that folds, slides or latches.</b> Awning in, antenna down, steps up, slide-outs in, roof vents closed, compartment doors latched. Use a checklist every time you arrive at or leave a campsite, because it is easy to forget simple things like unplugging power cords or lowering the TV antenna.",
-        "<b>Propane while moving.</b> Running the fridge on propane while driving is common practice, but have the tank valve off before a tunnel, a bridge, a ferry or a gas station."
+        "<b>Propane while moving.</b> Running the fridge on propane while driving is common practice, but have the tank valve off before a tunnel, a ferry or a gas station."
        ]
       },
       {
@@ -173,7 +173,7 @@
         "<b>Not capturing the walkthrough.</b> The dealer handover is the one time someone who knows the RV shows you how it works. Record the orientation so you can refer to it later.",
         "<b>Overpacking.</b> Every RV has weight limits, and staying under them is vital to a smooth trip.",
         "<b>Taking delivery with known faults.</b> Before you sign, the problems belong to the dealer. If your inspection finds significant issues, refuse to take delivery until they are resolved.",
-        "<b>Missing the warranty window.</b> After 90 days, these items are no longer covered. The 90-day provision usually covers the small adjustment items a first season shakes loose, so write the list down as you find things rather than remembering at the end.",
+        "<b>Missing the warranty window.</b> Some RV warranties cover small adjustments, the things a first season shakes loose, for only the first 90 days. Read yours for its limit, and write the list down as you find things.",
         "<b>Leaving the black valve open</b> at a full-hookup site, which is covered in <a href=\"guides/rv-black-tank\">the black tank guide</a> and belongs on this list anyway."
        ]
       }
@@ -329,7 +329,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Do not chain a step down and back up.</b> Going from a 50-amp outlet down to a 30-amp extension cord and back up to a 50-amp inlet removes the protection: nothing stops you drawing more than 30 amps, and the pedestal will supply it. A 15-amp cord in that chain is worse, because 30 amps through it reaches the boiling point of water in about five minutes. Match the adapter to the difference in plug shape, and size the protection device to the RV's own shore cord, not to the pedestal."
+       "html": "<b>Do not chain a step down and back up.</b> Going from a 50-amp outlet down to a 30-amp extension cord and back up to a 50-amp inlet removes the protection: nothing stops you drawing more than 30 amps, and the pedestal will supply it. A 15-amp cord in that chain is worse, because it can be asked to carry twice what it is rated for, and an overloaded cord overheats. Match the adapter to the difference in plug shape, and size the protection device to the RV's own shore cord, not to the pedestal."
       },
       {
        "kind": "callout",
@@ -405,7 +405,7 @@
       },
       {
        "kind": "p",
-       "html": "The reason to smell low is a property of the gas: propane vapor is heavier than air and may collect initially at floor levels, so a check of the RV means checking the low spots first. When the supply goes back on, open the main valve slowly, which lets the tank's excess-flow device settle rather than trip. While the RV is moving, running the propane is common practice, but the tank valve has to be shut off before a tunnel, a bridge, a ferry, a gas station or anywhere that posts or asks for it."
+       "html": "The reason to smell low is a property of the gas: propane vapor is heavier than air and may collect initially at floor levels, so a check of the RV means checking the low spots first. When the supply goes back on, open the main valve slowly, which lets the tank's excess-flow device settle rather than trip. While the RV is moving, running the propane is common practice, but the tank valve has to be shut off before a tunnel, a ferry, a gas station or anywhere that posts or asks for it."
       },
       {
        "kind": "callout",
@@ -528,7 +528,7 @@
         [
          "Hydraulic",
          "One pump drives rams on every room in the RV.",
-         "Fluid leaks and a pump that needs 12 volts. Otherwise the strongest and quickest of the four, and the only one that brings rooms in reliably when the battery is tired."
+         "Fluid leaks, and a pump that needs a healthy 12-volt battery to bring the rooms in."
         ]
        ]
       },

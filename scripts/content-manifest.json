@@ -587,10 +587,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "167d2666ffa5b23f",
+    "hash": "ec3c04194ad41c99",
     "status": "verified",
-    "verified_by": "skirting guide: tile and section count, wording passed fresh Sonnet review",
-    "verified_at": "2026-12-25",
+    "verified_by": "tire card line now says maker age limits, not a 6 year rule; rest unchanged",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1149,10 +1149,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "8e6b8084af5b1a1b",
+    "hash": "d1b45e64b0da880f",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
-    "verified_at": "2026-12-25",
+    "verified_by": "meta description only: maker age limits, matching the page body",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": "_specs/rv-tire-replacement.md",
     "spec_waived": false,
