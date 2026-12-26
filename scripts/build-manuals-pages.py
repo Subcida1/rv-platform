@@ -1143,7 +1143,7 @@ def system_page(slug, title, desc, rows):
 
     links = []
     if slug == "kitchen-and-appliances":
-        links.append('<li>Check your fridge model and serial number with the <a href="/tools/rv-recall-lookup">recall lookup</a> before you rely on an absorption unit, including Norcold and Dometic models. A recalled refrigerator can be a fire risk.</li>')
+        links.append('<li>Check an absorption fridge, including Norcold and Dometic models, for a recall before you rely on it, because a recalled one can be a fire risk. Search the brand under Equipment on <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA&#39;s recall page</a>, and check the RV itself with the <a href="/tools/rv-recall-lookup">recall lookup</a>.</li>')
     else:
         links.append('<li>Check your RV&#39;s make and model with the <a href="/tools/rv-recall-lookup">recall lookup</a> for open safety recalls.</li>')
     for stem in related_for(slug):
@@ -1460,15 +1460,34 @@ RECALL_SECTIONS = [
      "The campaign number is the thread that runs through a recall: the federal report, the "
      "maker's notice and any repair instruction all carry it."),
     ("bulletins", "Service bulletins",
-     "A recall is a safety defect. A service bulletin is the maker telling its dealers how "
+     "A recall means the maker or NHTSA found an unreasonable safety risk or a failure to "
+     "meet a federal safety standard. A service bulletin is the maker telling its dealers how "
      "to deal with something, and the federal government collects them alongside the "
      "recalls, in the same file."),
     ("appliances", "Appliances and components",
-     "The fridge, the water heater, the generator and the portable heater are consumer "
-     "products before they are RV parts, so they are recalled through a different agency."),
+     "Check two places. Equipment built into an RV can be recalled through NHTSA with its own "
+     "campaign number, which has an E in it: 06E-076 is a Dometic refrigerator and 15E-087 an "
+     "Atwood tankless water heater. A VIN search checks one vehicle, so search the appliance "
+     "by its brand as well. Portable generators, portable heaters and other consumer "
+     "products are recalled through the Consumer Product Safety Commission."),
     ("canada", "Canada",
      "Canadian recalls run as their own campaigns, with their own numbers."),
 ]
+
+
+# What a reader does once a recall turns up. Every line is from NHTSA's own recall page or
+# its owner brochure, both linked at the foot of the list.
+RECALL_NEXT = """
+      <h2 class="man-h2" id="if-recalled">If your RV or its equipment is recalled</h2>
+      <ul class="ticks">
+        <li><b>Follow the maker's interim advice first.</b> The notice says whether to stop using the part until it is fixed.</li>
+        <li><b>The fix is free.</b> The maker has to remedy the problem at no charge. For equipment, that means repair or replacement.</li>
+        <li><b>Call a dealer for the RV maker, or the equipment maker for its own part,</b> and give the campaign number.</li>
+        <li><b>Already paid for the repair?</b> Ask the maker about reimbursement and send your receipts.</li>
+        <li><b>Refused, or put off too long?</b> Tell the maker right away, then report it to NHTSA at 888-327-4236.</li>
+        <li><b>Older RVs:</b> the free remedy covers vehicles up to 15 years old when the defect was determined, and tires bought within five years of it.</li>
+      </ul>
+      <p class="man-status">Sources: <a class="link" href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA, check for recalls</a> and <a class="link" href="https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-11/MVSDefectsandRecalls-Update_112124_v1a_tag.pdf" target="_blank" rel="noopener">NHTSA, what every vehicle owner should know about defects and recalls (PDF)</a>.</p>"""
 
 
 def recall_row(r):
@@ -1506,6 +1525,8 @@ def recalls_page(rows, bulletins, source_note):
         group = [r for r in rows if r.get("section") == key]
         if not group:
             continue
+        if key == "notices":
+            blocks.append(RECALL_NEXT)
         blocks.append("""
       <h2 class="man-h2">%s</h2>
       <p class="man-status">%s</p>
