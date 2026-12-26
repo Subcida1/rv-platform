@@ -82,7 +82,7 @@
           "water_heater_type": "tankless",
           "sleeps": 10,
           "chassis": null,
-          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory Customer Value Package list, not the spec table. The fetch tool served a stored copy of this page dated 2026-10-19."
+          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory Customer Value Package list, not the spec table."
         },
         {
           "floorplan": "295TBS",
@@ -236,7 +236,7 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory Customer Value Package list, not the spec table. The fetch tool served a stored copy of this page dated 2026-10-18."
+          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory Customer Value Package list, not the spec table."
         },
         {
           "floorplan": "245BHS",
@@ -544,7 +544,7 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Sport Edition. Weight is the page's Unloaded Vehicle Weight. LP is the spec table's Propane Unit (lbs). Fridge is from the mandatory Customer Value Package (Sport Edition) list, which gives no size. Gray 40.0 and black 19.9 are as printed; they look swapped next to the 130BHW (gray 19.9, black 40.0), so check before use."
+          "notes": "Sport Edition. Weight is the page's Unloaded Vehicle Weight. LP is the spec table's Propane Unit (lbs). Fridge is from the mandatory Customer Value Package (Sport Edition) list, which gives no size. Doubtful figures: gray and black tanks. The maker's page prints gray 40.0 and black 19.9, the other way round from its sister floorplans such as the 130BHW (gray 19.9, black 40.0). Shown as printed; check before use, and ask a dealer which is right."
         },
         {
           "floorplan": "262RLSW",
@@ -588,7 +588,7 @@
           "water_heater_type": "tankless",
           "sleeps": 8,
           "chassis": null,
-          "notes": "Weight is the page's Unloaded Vehicle Weight. LP is the spec table's Propane Unit (lbs). Fridge is from the mandatory Customer Value Package list, not the spec table; the page does not tie this floorplan to the single axle version in so many words, so the fridge size is inferred from the package labels (both versions list a 12V fridge). The fetch tool served a stored copy of this page dated 2026-10-22."
+          "notes": "Weight is the page's Unloaded Vehicle Weight. LP is the spec table's Propane Unit (lbs). Fridge is from the mandatory Customer Value Package list, not the spec table; the page does not tie this floorplan to the single axle version in so many words, so the fridge size is inferred from the package labels (both versions list a 12V fridge). The fetch tool served a stored copy of the page dated 2026-10-22."
         }
       ]
     },
@@ -625,7 +625,7 @@
           "water_heater_type": "tankless",
           "sleeps": 10,
           "chassis": null,
-          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory JaySport Package list, not the spec table. The fetch tool served a stored copy of this page dated 2026-10-22."
+          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory JaySport Package list, not the spec table."
         },
         {
           "floorplan": "25BH",
@@ -647,7 +647,7 @@
           "water_heater_type": "tankless",
           "sleeps": 8,
           "chassis": null,
-          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory JaySport Package list, not the spec table. The fetch tool served a stored copy of this page dated 2026-10-15."
+          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory JaySport Package list, not the spec table."
         },
         {
           "floorplan": "27MK",
@@ -735,7 +735,7 @@
           "water_heater_type": "tankless",
           "sleeps": 3,
           "chassis": null,
-          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory JaySport Package list, not the spec table. No propane total in the spec table; the standard package lists 20 lb. LP gas bottles, with 30 lb. bottles optional. The fetch tool served a stored copy of this page dated 2026-10-20."
+          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory JaySport Package list, not the spec table. No propane total in the spec table; the standard package lists 20 lb. LP gas bottles, with 30 lb. bottles optional."
         },
         {
           "floorplan": "26FK",
@@ -757,7 +757,7 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory JaySport Package list, not the spec table. The fetch tool served a stored copy of this page dated 2026-10-12."
+          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory JaySport Package list, not the spec table. The fetch tool served a stored copy of the page dated 2026-10-12."
         },
         {
           "floorplan": "24FK",
@@ -779,7 +779,7 @@
           "water_heater_type": "tankless",
           "sleeps": 2,
           "chassis": null,
-          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory JaySport Package list, not the spec table. The fetch tool served a stored copy of this page dated 2026-10-05."
+          "notes": "Weight is the page's Unloaded Vehicle Weight. Fridge is from the mandatory JaySport Package list, not the spec table."
         },
         {
           "floorplan": "29QBH",
@@ -845,7 +845,7 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Weight is the page's Unloaded Vehicle Weight. LP is the spec table's Propane Unit (lbs); the mandatory Customer Value Package lists 20 lb. LP gas bottles. Fridge is from the mandatory JaySport Package list, not the spec table. The fetch tool served a stored copy of this page dated 2026-10-16."
+          "notes": "Weight is the page's Unloaded Vehicle Weight. LP is the spec table's Propane Unit (lbs); the mandatory Customer Value Package lists 20 lb. LP gas bottles. Fridge is from the mandatory JaySport Package list, not the spec table. The fetch tool served a stored copy of the page dated 2026-10-16."
         },
         {
           "floorplan": "30RKB",
@@ -911,7 +911,7 @@
           "water_heater_type": "tankless",
           "sleeps": 6,
           "chassis": null,
-          "notes": "Weight is the page's Unloaded Vehicle Weight. LP is the spec table's Propane Unit (lbs); the mandatory Customer Value Package lists 20 lb. LP gas bottles, with 30 lb. bottles optional. Fridge is from the mandatory JaySport Package list, not the spec table. The fetch tool served a stored copy of this page dated 2026-10-19."
+          "notes": "Weight is the page's Unloaded Vehicle Weight. LP is the spec table's Propane Unit (lbs); the mandatory Customer Value Package lists 20 lb. LP gas bottles, with 30 lb. bottles optional. Fridge is from the mandatory JaySport Package list, not the spec table. The fetch tool served a stored copy of the page dated 2026-10-19."
         }
       ]
     },
@@ -992,7 +992,7 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "No overall length on the page; Pin to Bumper Length is 30' 9\". Weight is the page's Unloaded Vehicle Weight; hitch is the page's Dry Hitch Weight (pin weight). Fridge appears only in the Luxury PLUS Package list, which the build table shows as a priced option, so the standard fridge may differ; fridge_type left null. The page title reads NEW 260KC; one read of the lineup card gave 26OKC, so the code needs a look. The fetch tool served a stored copy of this page dated 2026-10-17."
+          "notes": "No overall length on the page; Pin to Bumper Length is 30' 9\". Weight is the page's Unloaded Vehicle Weight; hitch is the page's Dry Hitch Weight (pin weight). Fridge appears only in the Luxury PLUS Package list, which the build table shows as a priced option, so the standard fridge may differ; fridge_type left null. The page title reads NEW 260KC; one read of the lineup card gave 26OKC, so the code needs a look. The fetch tool served a stored copy of the page dated 2026-10-17."
         },
         {
           "floorplan": "29RLC",
@@ -1080,7 +1080,7 @@
           "water_heater_type": "tankless",
           "sleeps": 7,
           "chassis": null,
-          "notes": "No overall length on the page; Pin to Bumper Length is 35' 5\". Weight is the page's Unloaded Vehicle Weight; hitch is the page's Dry Hitch Weight (pin weight). Fridge appears only in the Luxury PLUS Package list, which the build table shows as a priced option, so the standard fridge may differ; fridge_type left null. The fetch tool served a stored copy of this page dated 2026-10-12."
+          "notes": "No overall length on the page; Pin to Bumper Length is 35' 5\". Weight is the page's Unloaded Vehicle Weight; hitch is the page's Dry Hitch Weight (pin weight). Fridge appears only in the Luxury PLUS Package list, which the build table shows as a priced option, so the standard fridge may differ; fridge_type left null. The fetch tool served a stored copy of the page dated 2026-10-12."
         },
         {
           "floorplan": "321RSTS",
@@ -1102,7 +1102,7 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "No overall length on the page; Pin to Bumper Length is 35' 5\". Weight is the page's Unloaded Vehicle Weight; hitch is the page's Dry Hitch Weight (pin weight). Fridge appears only in the Luxury PLUS Package list, which the build table shows as a priced option, so the standard fridge may differ; fridge_type left null. The fetch tool served a stored copy of this page dated 2026-10-22."
+          "notes": "No overall length on the page; Pin to Bumper Length is 35' 5\". Weight is the page's Unloaded Vehicle Weight; hitch is the page's Dry Hitch Weight (pin weight). Fridge appears only in the Luxury PLUS Package list, which the build table shows as a priced option, so the standard fridge may differ; fridge_type left null."
         },
         {
           "floorplan": "355MBQS",
@@ -1124,7 +1124,7 @@
           "water_heater_type": "tankless",
           "sleeps": 8,
           "chassis": null,
-          "notes": "No overall length on the page; Pin to Bumper Length is 40' 11\". Weight is the page's Unloaded Vehicle Weight; hitch is the page's Dry Hitch Weight (pin weight). Fridge appears only in the Luxury PLUS Package list, which the build table shows as a priced option, so the standard fridge may differ; fridge_type left null. The fetch tool served a stored copy of this page dated 2026-10-23."
+          "notes": "No overall length on the page; Pin to Bumper Length is 40' 11\". Weight is the page's Unloaded Vehicle Weight; hitch is the page's Dry Hitch Weight (pin weight). Fridge appears only in the Luxury PLUS Package list, which the build table shows as a priced option, so the standard fridge may differ; fridge_type left null."
         },
         {
           "floorplan": "360DBOK",
@@ -1462,7 +1462,7 @@
           "water_heater_type": "tankless",
           "sleeps": 6,
           "chassis": "Ford E-450 chassis; 7.3L 2V DEVCT NA PFI V8 (7.3L V-8 325 HP, 450 ft.-lb. torque)",
-          "notes": "Page shows no dry weight or payload; GCWR 22,000 lbs. Fridge is from the Standard Interior Equipment list, not the spec table. Exterior cargo 95 cu. ft. The lineup page shows 32' 7\" for this floorplan. The fetch tool served a stored copy of this page dated 2026-10-25."
+          "notes": "Page shows no dry weight or payload; GCWR 22,000 lbs. Fridge is from the Standard Interior Equipment list, not the spec table. Exterior cargo 95 cu. ft. The lineup page shows 32' 7\" for this floorplan. The page's Tanks and Measurements list gives 43.50 gal fresh and 96 cu. ft. exterior cargo; the spec table figures are used."
         },
         {
           "floorplan": "31F",
@@ -1521,7 +1521,7 @@
           "water_heater_type": "tankless",
           "sleeps": 5,
           "chassis": "Ford E-450 chassis; 7.3L 2V DEVCT NA PFI V8 (7.3L V-8 325 HP, 450 ft.-lb. torque)",
-          "notes": "Page shows no dry weight or payload; GCWR 22,000 lbs. Fridge is from the Standard Interior Equipment list, not the spec table. Water heater is from the standard features list. Exterior cargo 30 cu. ft. The fetch tool served a stored copy of this page dated 2026-09-28."
+          "notes": "Page shows no dry weight or payload; GCWR 22,000 lbs. Fridge is from the Standard Interior Equipment list, not the spec table. Water heater is from the standard features list. Exterior cargo 30 cu. ft. The page's features list gives 42.50 gal fresh and sleeps 4; the spec table figures are used."
         },
         {
           "floorplan": "26M",
@@ -1543,7 +1543,7 @@
           "water_heater_type": "tankless",
           "sleeps": 5,
           "chassis": "Ford E-450 chassis; 7.3L 2V DEVCT NA PFI V8 (7.3L V-8 325 HP, 450 ft.-lb. torque)",
-          "notes": "Page shows no dry weight or payload; GCWR 22,000 lbs. Fridge is from the Standard Interior Equipment list, not the spec table. Water heater is from the standard features list. Exterior cargo 21 cu. ft. The fetch tool served a stored copy of this page dated 2026-10-13."
+          "notes": "Page shows no dry weight or payload; GCWR 22,000 lbs. Fridge is from the Standard Interior Equipment list, not the spec table. Water heater is from the standard features list. Exterior cargo 21 cu. ft. The page's Tanks and Measurements list gives 43.50 gal fresh, sleeps 4 and 18 cu. ft. exterior cargo; the spec table figures are used."
         },
         {
           "floorplan": "27G",
