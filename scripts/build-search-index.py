@@ -194,6 +194,10 @@ def pages():
             extra = sorted(every)
         elif p.stem == "brands":
             extra = oem_names
+        elif p.stem == "rv-specs":
+            import rv_specs
+            extra = ["specs specifications floorplan weight dry gvwr length tank sizes"] + [
+                "%s %s" % (m["brand"], " ".join(x["model"] for x in m["models"])) for m in rv_specs.load()]
         else:
             extra = sorted(per_system.get(p.stem, set()))
         out.append({
