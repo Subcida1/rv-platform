@@ -7,7 +7,10 @@ from urllib.parse import urlparse
 DOMAINS = {"jayco.json": "jayco.com", "keystone.json": "keystonerv.com", "grand-design.json": "granddesignrv.com",
            "airstream.json": "airstream.com", "winnebago.json": "winnebago.com", "thor-motor-coach.json": "thormotorcoach.com",
            "heartland.json": "heartlandrvs.com", "dutchmen.json": "dutchmen.com", "newmar.json": "newmarcorp.com",
-           "tiffin.json": "tiffinmotorhomes.com", "entegra.json": "entegracoach.com"}
+           "tiffin.json": "tiffinmotorhomes.com", "entegra.json": "entegracoach.com",
+           "coachmen.json": "coachmenrv.com", "alliance.json": "alliancerv.com", "brinkley.json": "brinkleyrv.com",
+           "highland-ridge.json": "highlandridgerv.com", "venture.json": "venture-rv.com", "lance.json": "lancecamper.com",
+           "northwood.json": "northwoodmfg.com", "east-to-west.json": "easttowestrv.com"}
 TYPES = {"travel-trailer", "fifth-wheel", "toy-hauler", "destination", "tent-camper", "truck-camper", "class-a", "class-b", "class-c"}
 NUM = ["length_in", "dry_weight_lb", "shipping_weight_lb", "gvwr_lb", "hitch_weight_lb", "cargo_lb", "fresh_gal", "gray_gal", "black_gal", "sleeps"]
 # verify.py skips _data, so this file checks the banned word itself. The word is built from two
