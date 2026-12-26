@@ -74,9 +74,12 @@
       "base": "Salem",
       "evidence": {
         "checked": "https://www.oakparkrvmobileservice.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "Do you offer emergency RV repair services? Yes.",
-        "mobile_quote": "Oak Park RV Mobile Services in Salem, OR | Oak Park RV Mobile Service Salem RV Mobile 27+ Reviews 8:30 AM -5:00 PM | Salem, OR CALL 503-581-5407 Home RV Mobile Services FAQs Reviews Review"
+        "mobile_quote": "Oak Park RV Mobile Services in Salem, OR | Oak Park RV Mobile Service Salem RV Mobile 27+ Reviews 8:30 AM -5:00 PM | Salem, OR CALL 503-581-5407 Home RV Mobile Services FAQs Reviews Review",
+        "coverage_quotes": [
+          "Serving Salem, OR, we make RV service more convenient by coming directly to you."
+        ]
       }
     },
     {
@@ -96,8 +99,11 @@
       "region": "Lane County",
       "evidence": {
         "checked": "https://www.peaceofmindrvrepair.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> HOME | Peace Of Mind Mobile top of page Peace of mind mobile RV repair We provide peace of mind by offering our services at your location or in-shop for your convenience."
+        "audited": "2026-12-26",
+        "mobile_quote": "--> HOME | Peace Of Mind Mobile top of page Peace of mind mobile RV repair We provide peace of mind by offering our services at your location or in-shop for your convenience.",
+        "coverage_quotes": [
+          "1365 Interior St Unit D, Eugene, OR 97402"
+        ]
       }
     },
     {
@@ -116,19 +122,22 @@
       "base": "Portland",
       "evidence": {
         "checked": "https://aaarvtech.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "phone_quote": "Call us: (305) 354-6748",
-        "mobile_quote": "AAA RV Tech | Mobile RV Repair Portland, OR | (305) 354-6748 Click To Skip To Main Content Call us: (305) 354-6748 Email us: hugo@aaarvtech."
+        "mobile_quote": "AAA RV Tech | Mobile RV Repair Portland, OR | (305) 354-6748 Click To Skip To Main Content Call us: (305) 354-6748 Email us: hugo@aaarvtech.",
+        "coverage_quotes": [
+          "Mobile RV Repair and Inspection Services Serving Washington and Oregon"
+        ]
       }
     },
     {
       "n": "Happy Mobile RV Repair",
-      "c": "Bend, Medford, Grants Pass",
+      "c": "Medford, Grants Pass and Ashland",
       "p": "541-244-8699",
       "u": "https://www.happymobilerv.com/",
       "t": "mobile",
       "e": false,
-      "d": "Mobile technician serving southern and central Oregon. On-site diagnosis and repair, with specialties in A/C replacement, refrigerator, and water heater installation. Parts sourced locally so repairs are often done within the week.",
+      "d": "Mobile technician serving southern Oregon. On-site diagnosis and repair, with specialties in A/C replacement, refrigerator, and water heater installation. Parts sourced locally so repairs are often done within the week.",
       "g": [
         "Mobile only",
         "Appliance specialty",
@@ -136,19 +145,19 @@
       ],
       "base": null,
       "areas": [
-        "Bend",
         "Medford",
-        "Grants Pass"
+        "Grants Pass",
+        "Ashland"
       ],
-      "region": "Southern and central Oregon",
-      "reg": [
-        "central",
-        "southern"
-      ],
+      "region": "Southern Oregon",
+      "reg": "southern",
       "evidence": {
         "checked": "https://www.happymobilerv.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Happy Mobile RV Repair LLC | Schedule Your RV Repair Today 0 Skip to Content Home Contact FAQ Call Now! Open Menu Close Menu Home Contact FAQ Call Now! Open Menu Close Menu Home Cont"
+        "audited": "2026-12-26",
+        "phone_quote": "(541) 244-8699",
+        "coverage_quotes": [
+          "We serve Medford, Grants Pass, Jacksonville, Ashland, Central Point, Rogue River, Gold Hill, Merlin"
+        ]
       }
     },
     {
@@ -168,8 +177,11 @@
       "region": "Grants Pass and surrounding areas",
       "evidence": {
         "checked": "https://jbkrvmobilerepair.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Expert RV Mobile Repair Services at Your Location Home Shop More Home Shop Call Now or Request Service Home Shop Call Now or Request Service JBK RV Mobile Repair LLC: We come to you Vete"
+        "audited": "2026-12-26",
+        "mobile_quote": "Expert RV Mobile Repair Services at Your Location Home Shop More Home Shop Call Now or Request Service Home Shop Call Now or Request Service JBK RV Mobile Repair LLC: We come to you Vete",
+        "coverage_quotes": [
+          "We serve Grants Pass, Merlin, Rogue River, Gold Hill, Medford and surrounding areas."
+        ]
       }
     },
     {
@@ -195,8 +207,11 @@
       "region": "Central Oregon",
       "evidence": {
         "checked": "https://www.fixintrips.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Mobile RV Service & Repair | Bend, OR | Fixin Trips top of page HOME ABOUT US SERVICES REVIEWS CONTACT More Use tab to navigate through the menu items."
+        "audited": "2026-12-26",
+        "mobile_quote": "--> Mobile RV Service & Repair | Bend, OR | Fixin Trips top of page HOME ABOUT US SERVICES REVIEWS CONTACT More Use tab to navigate through the menu items.",
+        "coverage_quotes": [
+          "Onsite mobile service anywhere in the Central Oregon service area."
+        ]
       }
     },
     {
@@ -216,8 +231,11 @@
       "region": "Central Oregon",
       "evidence": {
         "checked": "https://www.arkmobilerv.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair Services | Ark Mobile Rv Repair Service Black telephone receiver icon."
+        "audited": "2026-12-26",
+        "mobile_quote": "Mobile RV Repair Services | Ark Mobile Rv Repair Service Black telephone receiver icon.",
+        "coverage_quotes": [
+          "Serving all of Central Oregon year round and Mesa"
+        ]
       }
     },
     {
@@ -237,9 +255,14 @@
       "region": "Bend area, April through September",
       "evidence": {
         "checked": "https://aydmobilervrepair.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair in Bend, OR 97701 | At Your Door Mobile RV Repair LLC Skip to main content Mobile RV Repair Services in Oregon and Arizona - Call Today! Home Services All Serv"
-      }
+        "audited": "2026-12-26",
+        "coverage_quotes": [
+          "We serve Oregon from April through September",
+          "We serve Arizona from October through March"
+        ],
+        "phone_quote": "541-610-2758"
+      },
+      "spec": "In Arizona from October through March."
     },
     {
       "n": "NRV Services",
@@ -258,8 +281,11 @@
       "region": "Bend and surrounding areas",
       "evidence": {
         "checked": "https://nrvservices.net/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "ces LLC Home About Certifications Testimonials & Reviews More Home About Certifications Testimonials & Reviews Home About Certifications Testimonials & Reviews Providing mobile RV Repair and inspection services Mobile Tech Services Our mobile RV repair services cover a wide range of essential components, including air conditioners, refrigerator"
+        "audited": "2026-12-26",
+        "mobile_quote": "ces LLC Home About Certifications Testimonials & Reviews More Home About Certifications Testimonials & Reviews Home About Certifications Testimonials & Reviews Providing mobile RV Repair and inspection services Mobile Tech Services Our mobile RV repair services cover a wide range of essential components, including air conditioners, refrigerator",
+        "coverage_quotes": [
+          "Expert RV repair services in Bend, Oregon."
+        ]
       }
     },
     {
@@ -286,9 +312,12 @@
       "radius": 50,
       "evidence": {
         "checked": "https://freedomrvmobile.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "If you're calling for an urgent matter, feel free to contact us, but the rates are double for after hours service.",
-        "mobile_quote": "Freedom RV Mobile Skip to content Rob@FreedomRVMobile."
+        "mobile_quote": "Freedom RV Mobile Skip to content Rob@FreedomRVMobile.",
+        "coverage_quotes": [
+          "We're based out of Corvallis, Oregon and our rate to travel to customer locations is: $2.50 per mile."
+        ]
       }
     },
     {
@@ -341,8 +370,11 @@
       ],
       "evidence": {
         "checked": "https://kingsmobilervserv.univer.se/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Oregon Coast RV Repairs Kings Mobile RV Serice LLC Expert RV repairs and services on the Oregon Coast from Port Orford to Florence (541) 404-1179 Call to schedule your appointment today! At Kings Mobile RV"
+        "audited": "2026-12-26",
+        "mobile_quote": "Oregon Coast RV Repairs Kings Mobile RV Serice LLC Expert RV repairs and services on the Oregon Coast from Port Orford to Florence (541) 404-1179 Call to schedule your appointment today! At Kings Mobile RV",
+        "coverage_quotes": [
+          "Expert RV repairs and services on the Oregon Coast from Port Orford to Florence"
+        ]
       }
     },
     {
@@ -409,8 +441,11 @@
       "base": "Salem",
       "evidence": {
         "checked": "https://www.familyrvoregon.com/mobile-rv-repairs",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Mobile RV Repair in Salem, OR | Family RV | Used RV Sales top of page Family RV 4935 Commercial St SE Salem, OR 97302 (503) 385-8443 info@familyrvoregon."
+        "audited": "2026-12-26",
+        "mobile_quote": "--> Mobile RV Repair in Salem, OR | Family RV | Used RV Sales top of page Family RV 4935 Commercial St SE Salem, OR 97302 (503) 385-8443 info@familyrvoregon.",
+        "coverage_quotes": [
+          "to all of Salem-Keizer area, Albany, Corvallis and Surrounding areas"
+        ]
       }
     },
     {
@@ -437,7 +472,7 @@
     {
       "n": "Sutton RV Service",
       "c": "Eugene",
-      "p": "458-234-8188",
+      "p": "(458) 234-8187",
       "u": "https://www.suttonrv.com/rv-service",
       "t": "center",
       "e": false,
@@ -450,8 +485,9 @@
       "base": "Eugene",
       "evidence": {
         "checked": "https://www.suttonrv.com/rv-service",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "Sutton RV Service Center is next door to our main administration and sales office (50 HWY 99N, Eugene, OR 97402)."
+        "audited": "2026-12-26",
+        "center_quote": "Sutton RV Service Center is next door to our main administration and sales office (50 HWY 99N, Eugene, OR 97402).",
+        "phone_quote": "(458) 234-8187"
       }
     },
     {
@@ -470,8 +506,11 @@
       "base": "Portland",
       "evidence": {
         "checked": "https://www.curtistrailers.com/rv-service",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "iness Is Your Vacation! 2 Locations Beaverton 21525 SW Tualatin Valley Hwy Aloha, OR 97003 (503) 985-8411 Portland 10177 SE Powell Blvd Portland, OR 97266 (971) 245-2554 Shop All Location Inventory Toggle navigation Menu Contact Us Contact RV Search Search Search RVs All RVs New Pre-Owned Specials Tow Guides Clearance Service & Parts Service"
+        "audited": "2026-12-26",
+        "center_quote": "iness Is Your Vacation! 2 Locations Beaverton 21525 SW Tualatin Valley Hwy Aloha, OR 97003 (503) 985-8411 Portland 10177 SE Powell Blvd Portland, OR 97266 (971) 245-2554 Shop All Location Inventory Toggle navigation Menu Contact Us Contact RV Search Search Search RVs All RVs New Pre-Owned Specials Tow Guides Clearance Service & Parts Service",
+        "coverage_quotes": [
+          "We have the best RV Service department in Beaverton, and Portland, OR."
+        ]
       }
     },
     {
@@ -531,8 +570,11 @@
       "spec": "Body and collision only",
       "evidence": {
         "checked": "http://www.straightline-rv.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "RV & Boat Body Shop | Fiberglass & Collision Repair Skip to main content 845 Shelley St."
+        "audited": "2026-12-26",
+        "center_quote": "RV & Boat Body Shop | Fiberglass & Collision Repair Skip to main content 845 Shelley St.",
+        "coverage_quotes": [
+          "Call or visit Straight Line RV & Boat in Springfield, Oregon or Buckeye, Arizona"
+        ]
       }
     },
     {
@@ -551,8 +593,11 @@
       "r": true,
       "evidence": {
         "checked": "https://florencerv.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "We have 3 large Service Bays all RV Capable complete with all the modern equipment necessary to competently diagnose and make appropriate repairs."
+        "audited": "2026-12-26",
+        "center_quote": "We have 3 large Service Bays all RV Capable complete with all the modern equipment necessary to competently diagnose and make appropriate repairs.",
+        "coverage_quotes": [
+          "Located on the Central Oregon Coast, on the National Scenic Coastal Highway U.S. 101, in the town of Florence,"
+        ]
       }
     },
     {
@@ -571,8 +616,11 @@
       "base": "Coos Bay",
       "evidence": {
         "checked": "https://www.portersrv.com/rv-service",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "RV Service in Coos Bay, Oregon | RV Service and Repair | Porter&#39;s RVs Skip to main content Call or Text 541-269-5121 541-269-5121 www."
+        "audited": "2026-12-26",
+        "center_quote": "RV Service in Coos Bay, Oregon | RV Service and Repair | Porter&#39;s RVs Skip to main content Call or Text 541-269-5121 541-269-5121 www.",
+        "coverage_quotes": [
+          "971 S. Broadway, Coos Bay, OR 97420"
+        ]
       }
     },
     {
@@ -591,8 +639,11 @@
       "base": "Coos Bay",
       "evidence": {
         "checked": "https://tonysrvrepair.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "Coos Bay best RV repair &#8211; Coos Bay&#039;s RV repair shop Service : (541) 267-1664 Facebook Services Having electrical issues? Body or Roof issues Appliance services Plumbin"
+        "audited": "2026-12-26",
+        "center_quote": "Coos Bay best RV repair &#8211; Coos Bay&#039;s RV repair shop Service : (541) 267-1664 Facebook Services Having electrical issues? Body or Roof issues Appliance services Plumbin",
+        "coverage_quotes": [
+          "250 E Lockhart Ave, Coos Bay, OR 97420"
+        ]
       }
     },
     {
@@ -618,8 +669,11 @@
       "region": "Central Oregon",
       "evidence": {
         "checked": "https://www.mobilervrepairco.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair in Bend, Oregon | Mobile RV Services of Central Oregon 0 Skip to Content Mobile RV Services of Central Oregon RV Services RV Repair Tips & Maintenance Blog — B"
+        "audited": "2026-12-26",
+        "mobile_quote": "Mobile RV Repair in Bend, Oregon | Mobile RV Services of Central Oregon 0 Skip to Content Mobile RV Services of Central Oregon RV Services RV Repair Tips & Maintenance Blog — B",
+        "coverage_quotes": [
+          "Serving Bend, Redmond, Sisters, Sunriver, La Pine, Prineville, Crooked River Ranch & Powell Butte."
+        ]
       }
     },
     {
@@ -640,8 +694,11 @@
       "spec": "RV roofs only",
       "evidence": {
         "checked": "https://rustedhitchrvrepair.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "RV Roof Repair Mobile Sevices- OREGON - WASHINGTON- IDAHO- We come To you! Home Mobile Services Contact Us REVIEWS Photos & merch More Home Mobile Services Contact Us REVIEWS Photos & merch H"
+        "audited": "2026-12-26",
+        "mobile_quote": "RV Roof Repair Mobile Sevices- OREGON - WASHINGTON- IDAHO- We come To you! Home Mobile Services Contact Us REVIEWS Photos & merch More Home Mobile Services Contact Us REVIEWS Photos & merch H",
+        "coverage_quotes": [
+          "Based in Bend, Oregon, we proudly travel throughout Oregon, Idaho, and parts of Washington to serve our customers."
+        ]
       }
     },
     {
@@ -687,8 +744,11 @@
       "spec": "Shop only, no mobile",
       "evidence": {
         "checked": "https://oregonrv.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "Need mobile &#8216;onsite&#8217; service? Since shop workloads often restrict our ability to facilitate onsite repairs in a timely manner, we are unable to provide mobile service."
+        "audited": "2026-12-26",
+        "center_quote": "Need mobile &#8216;onsite&#8217; service? Since shop workloads often restrict our ability to facilitate onsite repairs in a timely manner, we are unable to provide mobile service.",
+        "coverage_quotes": [
+          "Located in the heart of Oregon's Willamette Valley, with easy access from I-5."
+        ]
       }
     },
     {
@@ -723,9 +783,12 @@
       "spec": "Mechanical systems only",
       "evidence": {
         "checked": "https://www.graveyardgaragecustoms.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "r_quote": "Mechanical only Engine, chassis, cooling, brakes, tires — not house systems.",
-        "mobile_quote": "Precision RV & Boat Mechanical Service | 24/7 Mobile Mechanic Medford, OR Skip to content Graveyard Garage Customs Precision RV & Boat Mechanical Service 24/7 Mobile Mechanic Services How it works Service area About Shop F"
+        "mobile_quote": "Precision RV & Boat Mechanical Service | 24/7 Mobile Mechanic Medford, OR Skip to content Graveyard Garage Customs Precision RV & Boat Mechanical Service 24/7 Mobile Mechanic Services How it works Service area About Shop F",
+        "coverage_quotes": [
+          "Based in Medford, OR"
+        ]
       }
     },
     {
@@ -750,8 +813,11 @@
       "region": "Willamette Valley",
       "evidence": {
         "checked": "https://kensrvservice.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Home - Ken&#039;s RV Service Home About Gallery Contact Leave A Review In need of mobile RV repair or service? Contact us today! 503-880-5343 ken@kensrvservice."
+        "audited": "2026-12-26",
+        "mobile_quote": "Home - Ken&#039;s RV Service Home About Gallery Contact Leave A Review In need of mobile RV repair or service? Contact us today! 503-880-5343 ken@kensrvservice.",
+        "coverage_quotes": [
+          "We serve Clackamas, Marion and Washington counties in Oregon."
+        ]
       }
     },
     {
@@ -778,8 +844,11 @@
       "region": "Oregon coast",
       "evidence": {
         "checked": "https://skylinervmobilerepair.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Skyline RV Mobile Repair Skip to content Home About Us Contact About Us Contact Home Skyline RV Mobile Repair Newport, Oregon RV Repairs That Come to You At Skyline RV Mobile Repair, we p"
+        "audited": "2026-12-26",
+        "mobile_quote": "Skyline RV Mobile Repair Skip to content Home About Us Contact About Us Contact Home Skyline RV Mobile Repair Newport, Oregon RV Repairs That Come to You At Skyline RV Mobile Repair, we p",
+        "coverage_quotes": [
+          "we provide dependable, on-site RV repairs throughout Lincoln County and the Oregon coast."
+        ]
       }
     },
     {
@@ -799,8 +868,11 @@
       "region": "Oregon",
       "evidence": {
         "checked": "https://www.greatnwrv.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Great NW RV Mobile Repair LLC | RV | Tigard, OR, USA top of page Servicing The Great Northwest HOME ABOUT US SERVICES CONTACT MORE Use tab to navigate through the menu items."
+        "audited": "2026-12-26",
+        "mobile_quote": "--> Great NW RV Mobile Repair LLC | RV | Tigard, OR, USA top of page Servicing The Great Northwest HOME ABOUT US SERVICES CONTACT MORE Use tab to navigate through the menu items.",
+        "coverage_quotes": [
+          "We service all of Oregon, SW Washington and most of the great Pacific Northwest."
+        ]
       }
     },
     {
@@ -828,9 +900,12 @@
       "region": "Oregon coast",
       "evidence": {
         "checked": "https://tillamookrvrepairandsales.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "mobile_quote": "We also offer mobile service, trailer delivery, and a selection of RV sales on consignment.",
-        "center_quote": "Top RV Repair Shop in Tillamook Tillamook RV Repair & Sales Tillamook RV Repair & Sales Tillamook RV Repair & Sales Tillamook RV Repair & Sales Tillamook RV Repair & Sales Tillamook RV Rep"
+        "center_quote": "Top RV Repair Shop in Tillamook Tillamook RV Repair & Sales Tillamook RV Repair & Sales Tillamook RV Repair & Sales Tillamook RV Repair & Sales Tillamook RV Repair & Sales Tillamook RV Rep",
+        "coverage_quotes": [
+          "Visit the shop 4190 Highway 101 N, Tillamook, OR 97141"
+        ]
       }
     },
     {
@@ -850,9 +925,12 @@
       "region": "Eastern Oregon",
       "evidence": {
         "checked": "https://www.pagesmobilerv.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "phone_quote": "Please call 208-989-8552",
-        "mobile_quote": "Mobile RV Repair Service - Page&#039;s Mobile RV Service Skip to content Page&#8217;s Mobile RV Service Menu About us Community for sale or trade Recommended Parts and Supplies"
+        "mobile_quote": "Mobile RV Repair Service - Page&#039;s Mobile RV Service Skip to content Page&#8217;s Mobile RV Service Menu About us Community for sale or trade Recommended Parts and Supplies",
+        "coverage_quotes": [
+          "We service the Treasure Valley area and La Grande Oregon area."
+        ]
       }
     },
     {
@@ -879,14 +957,17 @@
       "region": "Eastern Oregon",
       "evidence": {
         "checked": "https://www.rockingrcampersllc.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site"
+        "audited": "2026-12-26",
+        "coverage_quotes": [
+          "637 Claude Rd, Ontario, OR 97914"
+        ]
       }
     },
     {
       "n": "Gib's RV Superstore",
       "c": "Coos Bay and North Bend",
       "p": "541-888-3424",
-      "u": "https://www.gibsrvsuperstore.com/rv-service-mobile",
+      "u": "https://www.gibsrv.com/rv-service-mobile",
       "t": "both",
       "e": false,
       "d": "Certified RVTI technicians in Coos Bay with a stocked service van who come to you in Coos Bay and North Bend, plus a full service department if you can bring the RV in. They say they have the largest parts inventory on the Oregon Coast. Electrical and plumbing, water heaters, furnaces and A/C, refrigeration and appliances, leak detection and sealant repair. Serving the south coast since 1948.",
@@ -905,10 +986,13 @@
       ],
       "region": "Oregon coast",
       "evidence": {
-        "checked": "https://www.gibsrvsuperstore.com/rv-service-mobile",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "checked": "https://www.gibsrv.com/rv-service-mobile",
+        "audited": "2026-12-26",
         "mobile_quote": "Mobile RV Service | Gibs RV Superstore | Coos Bay Oregon Skip to main content Toggle navigation Menu Contact Us Contact RV Search Search Shop RVs All RVs New RVs Used RVs Wildw",
-        "center_quote": "Mobile RV Service | Gibs RV Superstore | Coos Bay Oregon Skip to main content Toggle navigation Menu Contact Us Contact RV Search Search Shop RVs All RVs New RVs Used RVs Wildwood Sale Model Closeout Specials The Backro"
+        "center_quote": "Mobile RV Service | Gibs RV Superstore | Coos Bay Oregon Skip to main content Toggle navigation Menu Contact Us Contact RV Search Search Shop RVs All RVs New RVs Used RVs Wildwood Sale Model Closeout Specials The Backro",
+        "coverage_quotes": [
+          "Our mobile service is designed for customers in the Coos Bay/North Bend area"
+        ]
       }
     },
     {
@@ -940,9 +1024,12 @@
       "spec": "Coach systems only",
       "evidence": {
         "checked": "https://brothersrvrepair.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "mobile_quote": "o content Skip to content Home RV Services RV Repair &#038; Coach Service RV Roof Replacement RV Refrigerator Repair RV Slide-Out Repair Maintenance &#038; Winterization Mobile RV Repair Insurance-Related Repair RV Warranty Repair RV Storage About Us Service Areas Central Point Medford White City Eagle Point Ashland Contact Home RV Services RV",
-        "center_quote": "n Mobile RV Repair Insurance-Related Repair RV Warranty Repair RV Storage About Us Service Areas Central Point Medford White City Eagle Point Ashland Contact Talk to the shop (541) 500-1768 Home RV Services RV Repair &#038; Coach Service RV Roof Replacement RV Refrigerator Repair RV Slide-Out Repair Maintenance &#038; Winterization Mobile RV"
+        "center_quote": "n Mobile RV Repair Insurance-Related Repair RV Warranty Repair RV Storage About Us Service Areas Central Point Medford White City Eagle Point Ashland Contact Talk to the shop (541) 500-1768 Home RV Services RV Repair &#038; Coach Service RV Roof Replacement RV Refrigerator Repair RV Slide-Out Repair Maintenance &#038; Winterization Mobile RV",
+        "coverage_quotes": [
+          "Brothers RV serves Jackson, Josephine, Klamath, Siskiyou, and Curry counties."
+        ]
       }
     },
     {
@@ -968,8 +1055,11 @@
       "region": "Willamette Valley",
       "evidence": {
         "checked": "http://jcrvrepair.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "City, Harrisburg, Veneta, Eugene and all of Lane and Linn County Oregon since 1996 CELL: (541) 554-0354 EVENINGS: (541) 868-5794 CAMPERS, TRAILERS, LOW-LYING MOTOR HOMES On-site mobile service exclusively APPLIANCES : We repair cook tops and ovens, refrigerators."
+        "audited": "2026-12-26",
+        "mobile_quote": "City, Harrisburg, Veneta, Eugene and all of Lane and Linn County Oregon since 1996 CELL: (541) 554-0354 EVENINGS: (541) 868-5794 CAMPERS, TRAILERS, LOW-LYING MOTOR HOMES On-site mobile service exclusively APPLIANCES : We repair cook tops and ovens, refrigerators.",
+        "coverage_quotes": [
+          "and all of Lane and Linn County Oregon since 1996"
+        ]
       }
     },
     {
@@ -994,8 +1084,11 @@
       "region": "Klamath Basin",
       "evidence": {
         "checked": "https://www.coolwaterrvllc.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "--> Cool Water RV LLC | RV Repair, Maintenance & Upgrades | 1650 Owens Street, Klamath Falls, OR, USA top of page Cool Water RV &quot;We&#39;re more than just a shop, We&#39;re a community."
+        "audited": "2026-12-26",
+        "center_quote": "--> Cool Water RV LLC | RV Repair, Maintenance & Upgrades | 1650 Owens Street, Klamath Falls, OR, USA top of page Cool Water RV &quot;We&#39;re more than just a shop, We&#39;re a community.",
+        "coverage_quotes": [
+          "1650 Owens St, Klamath Falls, OR 97601"
+        ]
       }
     },
     {
@@ -1018,8 +1111,11 @@
       "region": "Klamath Basin",
       "evidence": {
         "checked": "https://rvklamath.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "Expert RV Repair Shop Services 541-205-3634 AAA RV SERVICE,PARTS & MOBILE REPAIR 5506 ALTAMONT DR KLAMATH F AAA RV SERVICE,PARTS & MOBILE REPAIR 5506 ALTAMONT DR KLAMATH F AAA RV SERVICE,PART"
+        "audited": "2026-12-26",
+        "center_quote": "Expert RV Repair Shop Services 541-205-3634 AAA RV SERVICE,PARTS & MOBILE REPAIR 5506 ALTAMONT DR KLAMATH F AAA RV SERVICE,PARTS & MOBILE REPAIR 5506 ALTAMONT DR KLAMATH F AAA RV SERVICE,PART",
+        "coverage_quotes": [
+          "3344 Washburn Way, Klamath Falls, OR, USA"
+        ]
       }
     },
     {
@@ -1045,8 +1141,11 @@
       "region": "Eastern Oregon",
       "evidence": {
         "checked": "https://atlasmobilerv.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Professional Mobile RV Service | Atlas Mobile RV Skip to content Main Menu HOME ABOUT RV Tips &#038; News SERVICES INSPECTIONS REPAIR UPGRADE WARRANTY MEMBERSHIPS CONTACT Stop Waiting Weeks"
+        "audited": "2026-12-26",
+        "mobile_quote": "Professional Mobile RV Service | Atlas Mobile RV Skip to content Main Menu HOME ABOUT RV Tips &#038; News SERVICES INSPECTIONS REPAIR UPGRADE WARRANTY MEMBERSHIPS CONTACT Stop Waiting Weeks",
+        "coverage_quotes": [
+          "Serving Tri-Cities, WA & Surrounding Areas"
+        ]
       }
     },
     {
@@ -1122,9 +1221,12 @@
       "region": "Willamette Valley",
       "evidence": {
         "checked": "https://www.albany-rv.com/mobile-service",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "mobile_quote": "Mobile RV Service & Repair in Albany, OR | RV Certified Technicians Skip to main content 541-917-7395 541-917-7395 www.",
-        "center_quote": "u, Expert Care on Site On‑Site RV Repairs in Albany, Oregon: Mobile Service You Can Trust At Albany RV, we specialize in mobile RV repair services delivered directly to your location within 30 miles of Albany, Oregon ."
+        "center_quote": "u, Expert Care on Site On‑Site RV Repairs in Albany, Oregon: Mobile Service You Can Trust At Albany RV, we specialize in mobile RV repair services delivered directly to your location within 30 miles of Albany, Oregon .",
+        "coverage_quotes": [
+          "Mobile RV repair available within ~30 miles of Albany."
+        ]
       }
     }
   ]

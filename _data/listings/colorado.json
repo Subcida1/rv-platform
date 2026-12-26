@@ -1031,11 +1031,13 @@
       "evidence": {
         "checked": "https://www.rvpro1.com/",
         "phone_quote": "1-866-557-8776 (719-873-1800)",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "26076 US Highway, South Fork, Co. 81154"
+        ],
         "type_quote": "OUR SERVICES ... RV Pro can send a technician out at a moments notice in most cases.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "mobile_quote": "--> Rv Service | RV Pro mobile rv repair | United States top of page Your comfort is priority #1 HOME ABOUT US SERVICES CONTACT Frequent questions More Use tab to navigate through the menu items.",
         "center_quote": "OUR SERVICES - Generator Mechanics - All RV Maintenance - Accessory installations - Hitch and wiring service - RV appliance repair - Solar and Batteries ​ VISIT US 26076 US Highway PO Box 716 South Fork, Co."
       }
@@ -1158,13 +1160,13 @@
     },
     {
       "n": "Rocky Mountain RV Service & Trailer Repair",
-      "c": "Denver, CO",
+      "c": "Commerce City, CO",
       "p": "720-249-7320",
       "u": "https://rockymountainrvservice.com/",
       "t": "both",
       "e": false,
       "r": false,
-      "d": "Rocky Mountain RV Service & Trailer Repair is a family-owned RV repair shop in Denver with mobile service available. The site says it works on Class A, B and C motorhomes, toy haulers, fifth wheels and travel trailers and offers maintenance, collision and insurance repairs, body work, HVAC, electrical, plumbing, slide-out and leveling work and custom upgrades. It says mobile service is offered during standard business hours and lists Denver metro communities across the Front Range.",
+      "d": "Rocky Mountain RV Service & Trailer Repair is a family-owned RV repair shop on the I-76 service road in Commerce City with mobile service available. The site says it works on Class A, B and C motorhomes, toy haulers, fifth wheels and travel trailers and offers maintenance, collision and insurance repairs, body work, HVAC, electrical, plumbing, slide-out and leveling work and custom upgrades. It says mobile service is offered during standard business hours and lists Denver metro communities across the Front Range.",
       "g": [
         "RV repair",
         "mobile RV repair",
@@ -1172,7 +1174,7 @@
         "body work",
         "insurance claims"
       ],
-      "base": "Denver",
+      "base": "Commerce City",
       "areas": [
         "Arvada",
         "Aurora",
@@ -1193,13 +1195,16 @@
       ],
       "region": "Front Range",
       "evidence": {
-        "phone_quote": "Check our Services page, or call us at 720-249-7320 (7202497320) if you have more questions.",
+        "phone_quote": "(720) 249-7320",
         "type_quote": "Denver's Trusted RV Service & Repair Specialists Mobile Service Available",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Denver Metro: Arvada, Aurora, Broomfield, Centennial, Chatfield, Commerce City, Derby, Edgewater, Englewood, Erie, Federal Heights, Glendale, Golden, Green Mountain, Greenwood Village, Highlands Ranch, Ken Caryl, Lakewood, Littleton, Lone Tree, Northglenn, Parker, Sheridan, Sherrelwood Village, Superior, Thornton, Westminster, Wheat Ridge"
-        ]
+          "WE'VE MOVED! NEW COMMERCE CITY LOCATION - WITH RV, BOAT & TRAILER STORAGE!",
+          "7905 I- 76 Service Rd, Commerce City, CO 80022, USA"
+        ],
+        "checked": "https://rockymountainrvservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1232,7 +1237,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We're one of the only facilities in the Denver Metro Area that pairs expert repair with secure on-site storage."
-        ]
+        ],
+        "checked": "https://www.mastertechrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1270,7 +1277,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We provide mobile RV repair within a 25-mile radius of Thornton, Colorado, including:"
-        ]
+        ],
+        "checked": "https://www.denvermetrorvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1301,7 +1310,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "For reliable RV service in Denver, look no further than B&B RV."
-        ]
+        ],
+        "checked": "https://bb-rv.com/rv-service/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1341,7 +1352,9 @@
         "coverage_quotes": [
           "Our Mile High RV Works shop is in the Denver metro area.",
           "We serve owners across the entire Colorado Front Range, from Fort Collins down to Colorado Springs, plus Boulder and the foothills communities."
-        ]
+        ],
+        "checked": "https://milehighfoodtrucks.com/rv-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1372,7 +1385,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Service Area: Denver, CO Metro and beyond"
-        ]
+        ],
+        "checked": "https://www.pemrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1403,7 +1418,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Location : Lakewood 80235"
-        ]
+        ],
+        "checked": "https://hourglasstrailersrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1436,25 +1453,27 @@
         "roadside_quote": "We will come to you! Enjoy the unforgettable road 24 hours a day, every day of the year.",
         "coverage_quotes": [
           "Seamless RV repair services in Denver, CO, and surrounding areas"
-        ]
+        ],
+        "checked": "https://goldenrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Fiberglass Worx",
-      "c": "Denver, CO",
+      "c": "Commerce City, CO",
       "p": "(303) 585-0515",
       "u": "https://www.fiberglassworx.com/",
       "t": "center",
       "e": false,
       "r": false,
-      "d": "Fiberglass Worx is a family-owned RV repair and detailing shop in Denver. The site says it specializes in RV fiberglass repair, collision repair, roof repair and coatings and also offers detailing, ceramic coatings and wash and wax services.",
+      "d": "Fiberglass Worx is a family-owned RV repair and detailing shop at 7685 Dahlia Street in Commerce City, just north of Denver. The site says it specializes in RV fiberglass repair, collision repair, roof repair and coatings and also offers detailing, ceramic coatings and wash and wax services.",
       "g": [
         "RV repair",
         "fiberglass repair",
         "collision repair",
         "roof repair"
       ],
-      "base": "Denver",
+      "base": "Commerce City",
       "areas": [
         "Denver",
         "Arvada",
@@ -1477,13 +1496,15 @@
       ],
       "region": "Front Range",
       "evidence": {
-        "phone_quote": "Please expect a call from (303) 585-0515 during business hours",
+        "phone_quote": "(303) 585-0515",
         "type_quote": "Fiberglass Worx: Denver's best RV and Marine Body Shop",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We service these areas: Arvada, CO, Aurora, CO, Denver, CO, Parker, CO, Boulder, CO, Greeley, CO, Brighton, CO, Lakewood, CO, Longmont, CO, Thornton, CO, Englewood, CO, Broomfield, CO, Centennial, CO, Castle Rock, CO, Fort Collins, CO, Commerce City, CO, Summit County, CO, Colorado Springs, CO, Greenwood Village, CO, and Cherry Creek."
-        ]
+          "7685 Dahlia St, Commerce City"
+        ],
+        "checked": "https://www.fiberglassworx.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1519,7 +1540,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our mobile RV repair service travels throughout the South Denver Metro area, including Elizabeth, Castle Rock, Parker, Franktown, Sedalia, and surrounding communities."
-        ]
+        ],
+        "checked": "https://www.grandmobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1549,7 +1572,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving the Colorado Front Range"
-        ]
+        ],
+        "checked": "https://www.leveluprv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1582,7 +1607,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our indoor RV storage in Elizabeth Colorado is located near Parker, Castle Rock, Denver, and Colorado Springs."
-        ]
+        ],
+        "checked": "https://windlandrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1612,7 +1639,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Pro Tech RV 2330 Naegele Rd. Colorado Springs, CO 80904"
-        ]
+        ],
+        "checked": "https://coloradorvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1643,7 +1672,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "The RV Smith proudly serves customers in Colorado Springs, CO."
-        ]
+        ],
+        "checked": "https://thervsmith.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1673,7 +1704,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "5105 E Platte Ave, Colorado Springs, CO 80915"
-        ]
+        ],
+        "checked": "https://coloradomotorcoach.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1703,7 +1736,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "If you're looking for mobile RV repair in the Colorado Springs area, you need look no further than Premier RV, Inc., the top RV Repair shop in the southern Colorado region."
-        ]
+        ],
+        "checked": "https://www.premierautoandrv.com/rv-and-trailer-repair/",
+        "audited": "2026-12-26"
       },
       "reg": "plains-co"
     },
@@ -1738,7 +1773,9 @@
         "coverage_quotes": [
           "Our shop is at 9092 Rustique Dr, Fountain, CO 80817.",
           "We serve customers across Colorado, with much of our work in Pueblo, Fountain, Fort Carson and Colorado Springs."
-        ]
+        ],
+        "checked": "https://osrvac.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1768,14 +1805,16 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are located in Colorado Springs, Colorado and serve the surroundings."
-        ]
+        ],
+        "checked": "https://www.crossroadsrvmobile.com/",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "RV World LLC",
       "c": "Fort Collins, CO",
       "p": "(970) 897-2770",
-      "u": "https://rvworldllc.net/rv-service/",
+      "u": null,
       "t": "center",
       "e": false,
       "r": false,
@@ -1801,7 +1840,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our trained professionals have been proudly servicing Fort Collins, Loveland, Wellington, Greeley and all of Northern Colorado, Southern Wyoming and Western Nebraska, Since 2004."
-        ]
+        ],
+        "audited": "2026-12-26",
+        "note": "Link removed 2026-12-26: the address now opens an unrelated site."
       }
     },
     {
@@ -1832,7 +1873,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "SERVING NORTHERN COLORADO"
-        ]
+        ],
+        "checked": "https://www.coloradospremierrvservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1864,7 +1907,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving Colorado for 8 years, we are dedicated to providing top-notch RV repair services."
-        ]
+        ],
+        "checked": "https://mastercertifiedrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1895,7 +1940,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "No matter where you are located in Northern Colorado, our mobile RV repairman (970-444-8717) will come to you and fix it On Location."
-        ]
+        ],
+        "checked": "https://www.mobilervrepairfortcollins.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1964,7 +2011,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Windsor, Colorado 80550, United States"
-        ]
+        ],
+        "checked": "https://jjrvservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1994,7 +2043,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Offering mobile services across Western Colorado and Eastern Utah."
-        ]
+        ],
+        "checked": "https://travelrightrvservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2025,7 +2076,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "With service centers in both Grand Junction and Montrose, Colorado, we're proud to serve RV owners throughout the Western Slope, Western Colorado, Eastern Utah, and beyond."
-        ]
+        ],
+        "checked": "https://www.humphreyrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2055,14 +2108,16 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "2429 US-6 Grand Junction, CO 81505"
-        ]
+        ],
+        "checked": "https://www.centennialrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Merrick's Mobile RV Repair LLC",
       "c": "Durango, CO",
       "p": "(978) 618-7281",
-      "u": "https://durango-rv-repair.com/",
+      "u": null,
       "t": "mobile",
       "e": false,
       "r": true,
@@ -2085,7 +2140,9 @@
         "roadside_quote": "Committed to quality craftsmanship, Merrick combines certified technical expertise with reliable, responsive roadside support wherever mechanical troubles occur.",
         "coverage_quotes": [
           "Merrick's Mobile RV Repair LLC delivers professional, on-site diagnostics, preventative maintenance, and mechanical repairs across Durango, Colorado, and the wider Four Corners area."
-        ]
+        ],
+        "audited": "2026-12-26",
+        "note": "Link removed 2026-12-26: the address now sends visitors to an unrelated site."
       }
     },
     {
@@ -2121,7 +2178,9 @@
         "coverage_quotes": [
           "Roaming Buffalo RV Services proudly serves the greater Denver metro area, including:",
           "Denver | Boulder | Lafayette | Broomfield | Arvada | Westminster | Golden | [Other Nearby Areas]"
-        ]
+        ],
+        "checked": "https://roamingbuffrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2151,7 +2210,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We cover most areas within a 100 mile radius of Denver."
-        ]
+        ],
+        "checked": "https://premierplusrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2182,7 +2243,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are a mobile service, and cover the entire Denver area within a 60-mile radius."
-        ]
+        ],
+        "checked": "https://fgrvs.com/",
+        "audited": "2026-12-26"
       }
     }
   ]

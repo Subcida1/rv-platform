@@ -7,7 +7,7 @@ window.RV_LISTINGS_VA = [
   ],  "base": null,  "areas": [
    "charlottesville",
    "richmond"
-  ],  "region": null,  "spec": "we do not service generators, engines, transmissions, tires, brakes or other chassis related components",  "reg": "northern-va",  "id": "biz-c4bfe1a512"
+  ],  "region": null,  "spec": "we do not service generators, engines, transmissions, tires, brakes or other chassis related components",  "reg": "northern-va",  "seen": "Dec 2026",  "id": "biz-c4bfe1a512"
  },
  {  "n": "Harv's Mobile RV Service",  "c": "Roanoke, VA",  "p": "540-814-2052",  "u": "https://www.harvsrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Harv's Mobile RV Service is a family-owned and operated business that travels to the customer for non-engine RV repairs and system replacements. It works on all makes and models and handles plumbing, electrical, HVAC, air conditioners, furnaces, refrigerators and cooktops, awnings, slide outs, water heaters, leveling jacks and hydraulics. Its technicians are certified by the RV Technician Association of America. It services southern Virginia and northern North Carolina year-round.",  "g": [
    "mobile tech"
@@ -87,7 +87,7 @@ window.RV_LISTINGS_VA = [
    "service center",
    "roadside",
    "emergency"
-  ],  "base": "williamsburg",  "areas": [],  "region": null,  "spec": null,  "reg": "richmond-va",  "id": "biz-3678dab1da"
+  ],  "base": "williamsburg",  "areas": [],  "region": null,  "spec": null,  "reg": "richmond-va",  "seen": "Dec 2026",  "id": "biz-3678dab1da"
  },
  {  "n": "Nomadic Camper & RV Repair",  "c": "Christiansburg, VA",  "p": "540-239-1085",  "u": "https://nomadiccamperrepair.com/",  "t": "both",  "e": false,  "r": true,  "d": "Nomadic Camper & RV Repair is a family-owned shop in Christiansburg, Virginia in the New River Valley. It offers full service on campers, food trucks, bumper pulls, fifth wheels, utility trailers, recreational vehicles and livestock trailers, and also offers mobile service within 20 miles of its shop. Its work includes air conditioning, electrical repair, brakes, winterizing, seal replacements, hub rebuilds, roof replacements, slide out rebuilds, hitch installation, plumbing, self leveling systems, skirt installation, water damage repair and axle replacing. It installs the FlexArmor spray-on RV roof.",  "g": [
    "service center",
@@ -126,7 +126,7 @@ window.RV_LISTINGS_VA = [
  },
  {  "n": "Pete's RV Center - Mid-Atlantic",  "c": "Salem, VA",  "p": "(540) 443-2017",  "u": "https://www.petesrvmidatlantic.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Pete's RV Center - Mid-Atlantic has a service department in Salem, Virginia. It services everything from a pop-up to a 40 diesel pusher and is authorized to complete regular maintenance and warranty work. It accommodates problems with fifth wheels, motorhomes, park trailers, pop up campers, toy haulers and travel trailers, and services campers bought elsewhere. Its service list includes winterization, summerization, hitch and braking system installation, state inspection, roof sealing and leak repair, and axle and bearing repair.",  "g": [
    "service center"
-  ],  "base": "salem",  "areas": [],  "region": null,  "spec": null,  "reg": "southwest-va",  "id": "biz-cdb27b2ec6"
+  ],  "base": "salem",  "areas": [],  "region": null,  "spec": null,  "reg": "southwest-va",  "seen": "Dec 2026",  "id": "biz-cdb27b2ec6"
  },
  {  "n": "Tonie's RV",  "c": "Roanoke, VA",  "p": "(540) 375-5060",  "u": "https://www.toniesrv.com/virginia-rv-dealer/rv-truck-van-service-repairs",  "t": "center",  "e": false,  "r": false,  "d": "Tonie's RV is an RV dealer in Roanoke, Virginia that services and repairs all makes and models of recreational vehicles, from the pop-up camper to the class A motorhome, including horse trailers and cargo and utility trailers. It is an authorized repair and warranty center for many popular brands and honors most extended warranty contracts. It offers a free roof inspection.",  "g": [
    "service center"
@@ -136,7 +136,7 @@ window.RV_LISTINGS_VA = [
    "service center"
   ],  "base": "woodlawn",  "areas": [],  "region": null,  "spec": null,  "reg": "southwest-va",  "id": "biz-aef9cc4302"
  },
- {  "n": "Blue Compass RV Danville",  "c": "Ringgold, VA",  "p": "434-799-8721",  "u": "https://new.bluecompassrv.com/locations/virginia/danville/service",  "t": "center",  "e": false,  "r": true,  "d": "Blue Compass RV Danville is an RV dealer and service center at Ringgold, Virginia, just outside Danville. Its service department offers a wide range of services from major repairs to minor maintenance, performed by factory-trained and certified technicians. Its work includes paint and body work, preventive maintenance, parts and accessories installations, and everything from annual services and tune-ups to complete engine rebuilds. It also offers Fast Lane same-day RV service on select services.",  "g": [
+ {  "n": "Blue Compass RV Danville",  "c": "Ringgold, VA",  "p": "434-799-8721",  "u": "https://www.bluecompassrv.com/locations/virginia/danville/service",  "t": "center",  "e": false,  "r": true,  "d": "Blue Compass RV Danville is an RV dealer and service center at Ringgold, Virginia, just outside Danville. Its service department offers a wide range of services from major repairs to minor maintenance, performed by factory-trained and certified technicians. Its work includes paint and body work, preventive maintenance, parts and accessories installations, and everything from annual services and tune-ups to complete engine rebuilds. It also offers Fast Lane same-day RV service on select services.",  "g": [
    "service center",
    "roadside"
   ],  "base": "ringgold",  "areas": [
@@ -144,11 +144,7 @@ window.RV_LISTINGS_VA = [
    "lynchburg",
    "martinsville",
    "south boston"
-  ],  "region": "South Central Virginia",  "spec": null,  "reg": "richmond-va",  "id": "biz-9d67b5fc9c"
- },
- {  "n": "Campers Inn RV of Fredericksburg",  "c": "Fredericksburg, VA",  "p": "540-602-2030",  "u": "https://www.campersinn.com/fredericksburg",  "t": "center",  "e": false,  "r": false,  "d": "Campers Inn RV of Fredericksburg is a full-service RV dealership in Fredericksburg, Virginia. Its RV Repair and Service Center supports all maintenance and repair needs with professionally certified technicians, and its Parts and Accessories Store is stocked for on-the-road needs. It is a member of the Priority RV Network, which gives priority emergency service and nationwide support. Service hours are Monday through Saturday.",  "g": [
-   "service center"
-  ],  "base": "fredericksburg",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-va",  "id": "biz-de10c4e694"
+  ],  "region": "South Central Virginia",  "spec": null,  "reg": "richmond-va",  "seen": "Dec 2026",  "id": "biz-9d67b5fc9c"
  },
  {  "n": "Ace RV",  "c": "Herndon, VA",  "p": "703-945-5000",  "u": "https://www.acervrentals.com/rv-service",  "t": "center",  "e": false,  "r": true,  "d": "Ace RV is an RV service and repair department in Herndon, Virginia staffed by trained RVTI certified technicians. It handles repairs, routine maintenance and appliance upgrades, with service ideas including RV customization, preventive maintenance and systems checks for HVAC, generator, propane, plumbing and seals, engine and generator oil changes, tire rotation, slide room track installation and greasing, front-end alignment, tank sanitization, winterization, and battery service. Repair work includes body work, insurance claims, windshield replacements, roof and awning repairs, brakes replacement and appliance repairs.",  "g": [
    "service center",
@@ -159,7 +155,7 @@ window.RV_LISTINGS_VA = [
    "rv dealer",
    "service center",
    "parts"
-  ],  "base": null,  "areas": [],  "region": "Gloucester County",  "spec": null,  "reg": "hampton-roads-va",  "id": "biz-fe85e96c44"
+  ],  "base": null,  "areas": [],  "region": "Gloucester County",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-fe85e96c44"
  },
  {  "n": "Dodd RV & Marine",  "c": "Portsmouth, VA",  "p": "(757) 488-2721",  "u": "https://www.doddrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Dodd RV & Marine operates RV service departments in Portsmouth and Yorktown, Virginia. Its factory-trained technicians perform routine maintenance, warranty repair and service, aftermarket parts and accessory installation, minor to major service work and collision repair for towables and motorhomes, including Class A and Class B motorhomes and fifth wheels. It services brands such as Forest River, Grand Design, Keystone and Thor Motor Coach and offers four service packages.",  "g": [
    "rv dealer",
@@ -167,24 +163,24 @@ window.RV_LISTINGS_VA = [
    "collision repair"
   ],  "base": "portsmouth",  "areas": [
    "yorktown"
-  ],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "id": "biz-58dd4a2e21"
+  ],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-58dd4a2e21"
  },
  {  "n": "Chesapeake RV Solutions",  "c": "Chesapeake, VA",  "p": "757-432-0222",  "u": "https://www.chesapeakervsolutions.com/service-repair-rvs-dealership--service",  "t": "center",  "e": false,  "r": false,  "d": "Chesapeake RV Solutions is a family-founded RV dealership and service center on South Battlefield Boulevard in Chesapeake, Virginia. Its service department is staffed by RVDA Master, Registered and Certified technicians who handle everything from new and pre-owned camper tune-ups to complex repairs, and it also offers RV parts and financing.",  "g": [
    "rv dealer",
    "service center",
    "parts"
-  ],  "base": "chesapeake",  "areas": [],  "region": "Hampton Roads",  "spec": "RVDA Master, Registered and Certified technicians",  "reg": "hampton-roads-va",  "id": "biz-7b2ff2ee0d"
+  ],  "base": "chesapeake",  "areas": [],  "region": "Hampton Roads",  "spec": "RVDA Master, Registered and Certified technicians",  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-7b2ff2ee0d"
  },
  {  "n": "West Service Center",  "c": "Chesapeake, VA",  "p": "(757) 487-4420",  "u": "https://www.westservicecenterinc.com/services/rv-generator-service-repair/",  "t": "center",  "e": false,  "r": false,  "d": "West Service Center is a repair shop on Cavalier Boulevard in Chesapeake, Virginia that runs a dedicated RV and generator service program. It services motorhomes and towables, including slide-outs, water heaters, refrigerators, inverters, house HVAC, winterization, and engine, transmission and chassis work, plus generator maintenance and repair and DOT and state inspections.",  "g": [
    "service center",
    "rv repair",
    "generator service"
-  ],  "base": "chesapeake",  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "id": "biz-9d4015df7d"
+  ],  "base": "chesapeake",  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-9d4015df7d"
  },
  {  "n": "CarStruction",  "c": "Chesapeake, VA",  "p": "757-523-2495",  "u": "https://carstruction.com/",  "t": "center",  "e": false,  "r": false,  "d": "CarStruction, Inc. is an independently owned collision and auto body repair center on Woodlake Drive in the Greenbrier section of Chesapeake, Virginia, established in 1989. Its 28,000-square-foot facility offers RV fiberglass repair and four paint booths including an oversized booth for trucks, boats and RVs, along with frame measuring, paintless dent removal, wheel repair, glass replacement and a lifetime warranty on paint and repairs.",  "g": [
    "collision repair",
    "body and fiberglass"
-  ],  "base": "chesapeake",  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "id": "biz-adcb57c7c4"
+  ],  "base": "chesapeake",  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-adcb57c7c4"
  },
  {  "n": "Camping World of Hampton Roads",  "c": "Newport News, VA",  "p": "(877) 815-9589",  "u": "https://rv.campingworld.com/dealer/newport-news-virginia/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World of Hampton Roads is an RV dealership and service center on Jefferson Avenue in Newport News, Virginia. Its service department provides complete diagnostics, repair, routine maintenance and warranty work for all RV types, with a 45-point inspection covering inverters and converters, electrical outlets, generators, plumbing, LP systems and appliances, plus parts, accessories and collision estimates.",  "g": [
    "rv dealer",
@@ -195,20 +191,20 @@ window.RV_LISTINGS_VA = [
  {  "n": "Your RV Tech, LLC",  "c": "Virginia Beach, VA",  "p": "(757) 270-1795",  "u": "https://www.yourrvtech.net/",  "t": "mobile",  "e": true,  "r": false,  "d": "Your RV Tech, LLC is a mobile RV repair service based in Virginia Beach, Virginia. It offers maintenance and repair, consultation and inspections, camping-season preparation and winterization, and upgrades and customizations, and it makes emergency hours and services available.",  "g": [
    "mobile tech",
    "maintenance"
-  ],  "base": "virginia beach",  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "id": "biz-e0da0d3570"
+  ],  "base": "virginia beach",  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-e0da0d3570"
  },
  {  "n": "Coastal RV",  "c": "Carrollton, VA",  "p": "(757) 238-9651",  "u": "https://www.coastalrv.net/",  "t": "center",  "e": false,  "r": false,  "d": "Coastal RV is a full-service RV dealership on Brewers Neck Boulevard in Carrollton, Virginia, near Hampton, Newport News, Suffolk, Chesapeake, Norfolk and Portsmouth. It sells new and used Forest River fifth wheels, toy haulers and travel trailers and operates a service center, offering free Virginia state inspections and yearly roof inspections for life and 10% off parts for life.",  "g": [
    "rv dealer",
    "service center",
    "parts"
-  ],  "base": "carrollton",  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "id": "biz-c7f84b9393"
+  ],  "base": "carrollton",  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-c7f84b9393"
  },
  {  "n": "RV Service LLC",  "c": "Strasburg, VA",  "p": "540-533-0718",  "u": "http://www.rvservicellc.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV Service LLC is an RV repair and maintenance shop in Strasburg with 24 years of experience. It offers free estimates, processes extended warranties and honors labor warranties.",  "g": [
    "rv repair",
    "service center"
   ],  "base": "strasburg",  "areas": [
    "strasburg"
-  ],  "region": "The Shenandoah Valley",  "spec": "RV repair and maintenance",  "reg": "shenandoah-va",  "id": "biz-3d21964c29"
+  ],  "region": "The Shenandoah Valley",  "spec": "RV repair and maintenance",  "reg": "shenandoah-va",  "seen": "Dec 2026",  "id": "biz-3d21964c29"
  },
  {  "n": "Corbin's RV of Virginia",  "c": "Fredericksburg, VA",  "p": "540-940-2140",  "u": "https://corbinsrvofvirginia.com/",  "t": "center",  "e": false,  "r": false,  "d": "Corbin's RV of Virginia is a locally owned full service automotive, truck and RV repair garage on Kings Highway in Fredericksburg. Its technicians handle RV and travel trailer repairs, RV parts and accessories, winterization, liquid propane tank filling, generator repairs and roof sealing and replacement.",  "g": [
    "rv repair",
@@ -216,7 +212,7 @@ window.RV_LISTINGS_VA = [
    "parts"
   ],  "base": "fredericksburg",  "areas": [
    "fredericksburg"
-  ],  "region": "Richmond and central Virginia",  "spec": "RV and trailer service",  "reg": "northern-va",  "id": "biz-e0c4b84d22"
+  ],  "region": "Richmond and central Virginia",  "spec": "RV and trailer service",  "reg": "northern-va",  "seen": "Dec 2026",  "id": "biz-e0c4b84d22"
  },
  {  "n": "Blue Ridge RV",  "c": "Luray, VA",  "p": "540-908-0152",  "u": "https://www.blueridgerv.net/",  "t": "mobile",  "e": false,  "r": false,  "d": "Blue Ridge RV is a mobile RV service based in Page County that performs service and repairs at the customer's residence or campground instead of a dealership service center. Its technicians are certified by the RV Technical Institute, and it also offers third party pre-delivery inspections.",  "g": [
    "mobile tech",
@@ -226,7 +222,7 @@ window.RV_LISTINGS_VA = [
    "front royal",
    "new market",
    "woodstock"
-  ],  "region": "The Shenandoah Valley",  "spec": "on-site RV service and repairs",  "reg": "shenandoah-va",  "id": "biz-c64eb7f4c0"
+  ],  "region": "The Shenandoah Valley",  "spec": "on-site RV service and repairs",  "reg": "shenandoah-va",  "seen": "Dec 2026",  "id": "biz-c64eb7f4c0"
  },
  {  "n": "Dove's Camper Sales",  "c": "Harrisonburg, VA",  "p": "(540) 434-1505",  "u": "https://www.dovescampersales.com/",  "t": "center",  "e": false,  "r": false,  "d": "Dove's Camper Sales is a family-owned RV sales and service business on Rawley Pike in the Harrisonburg area that has worked on recreational vehicles since 1970. Its service shop handles small problems to major rebuilds and performs Virginia state inspections on trailers, and it also sells camping supplies.",  "g": [
    "rv dealer",
@@ -234,7 +230,7 @@ window.RV_LISTINGS_VA = [
    "parts"
   ],  "base": "harrisonburg",  "areas": [
    "harrisonburg"
-  ],  "region": "The Shenandoah Valley",  "spec": "RV sales and service",  "reg": "shenandoah-va",  "id": "biz-9aaffc2877"
+  ],  "region": "The Shenandoah Valley",  "spec": "RV sales and service",  "reg": "shenandoah-va",  "seen": "Dec 2026",  "id": "biz-9aaffc2877"
  },
  {  "n": "Ventro's Auto-Diesel Repair",  "c": "Norton, VA",  "p": "(276) 325-4901",  "u": "https://www.ventrosauto.com/rv-repair",  "t": "center",  "e": false,  "r": false,  "d": "Ventro's Auto-Diesel Repair on Trent Street in Norton runs a dedicated RV service with diagnostics for mechanical, electrical, plumbing and structural issues. It repairs RV appliances, plumbing, electrical systems, HVAC, chassis, bodywork and collision damage, and also installs solar, satellite TV and generator upgrades.",  "g": [
    "rv repair",
@@ -242,7 +238,7 @@ window.RV_LISTINGS_VA = [
    "body shop"
   ],  "base": "norton",  "areas": [
    "norton"
-  ],  "region": "Roanoke, Christiansburg and the southwest",  "spec": "RV diagnostics, chassis, body and collision repair",  "reg": "southwest-va",  "id": "biz-f9e071ba02"
+  ],  "region": "Roanoke, Christiansburg and the southwest",  "spec": "RV diagnostics, chassis, body and collision repair",  "reg": "southwest-va",  "seen": "Dec 2026",  "id": "biz-f9e071ba02"
  },
  {  "n": "5 Star RV Service, LLC",  "c": "Bristol, VA",  "p": "866-578-2778",  "u": "https://www.5starrvservice.com/",  "t": "both",  "e": false,  "r": false,  "d": "5 Star RV Service is an RV repair and inspection business in Bristol whose diagnosing and repairs are done by RVTAA Registered and Lippert Certified technicians. It installs and repairs refrigerators, water heaters, Aqua Hot systems, electrical, propane, air conditioners, heat pumps, water filter systems, awnings, batteries and solar, and it does not work on black tanks, motor home engines or body and chassis work.",  "g": [
    "rv repair",
@@ -250,6 +246,6 @@ window.RV_LISTINGS_VA = [
   ],  "base": "bristol",  "areas": [
    "bristol",
    "abingdon"
-  ],  "region": "Bristol, Abingdon and the far southwest",  "spec": "RV diagnostics and repair",  "reg": "southwest-va",  "id": "biz-db5956c5e2"
+  ],  "region": "Bristol, Abingdon and the far southwest",  "spec": "RV diagnostics and repair",  "reg": "southwest-va",  "seen": "Dec 2026",  "id": "biz-db5956c5e2"
  }
 ];

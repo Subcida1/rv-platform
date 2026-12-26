@@ -508,37 +508,6 @@
       }
     },
     {
-      "n": "Freedomtek Mobile RV Services",
-      "c": "Statewide",
-      "p": "605-646-3225",
-      "u": "https://freedomtekrv.com/",
-      "t": "mobile",
-      "e": false,
-      "r": false,
-      "d": "Freedomtek Mobile RV Services is a mobile RV repair business that brings repairs and maintenance directly to the customer at their location, so the RV does not have to be relocated. It describes certified professional RV repair services and handles repairs, services, upgrades and replacements on RV equipment including propane systems, plumbing and pumps, roof repair and sealing and tank cleaning. Booking is by phone, text or the website contact page, and it says it can typically reach an RV within a day or two.",
-      "g": [
-        "mobile rv technician"
-      ],
-      "base": null,
-      "areas": [],
-      "region": null,
-      "spec": null,
-      "evidence": {
-        "checked": "https://freedomtekrv.com/",
-        "phone_quote": "Call or Text: 605-646-3225",
-        "coverage_quotes": [],
-        "type_quote": "Mobile Repairs, Services, and Education for RV Owners",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
-      },
-      "reg": [
-        "black-hills-sd",
-        "east-river-sd",
-        "central-sd"
-      ]
-    },
-    {
       "n": "Anywhere RV Repair & Inspection LLC",
       "c": "Rapid City, SD",
       "p": "(605) 877-5004",
@@ -555,15 +524,19 @@
         "Rapid City"
       ],
       "region": null,
-      "spec": null,
+      "spec": "The site names both Rapid City and Mesa, Arizona. Ask where they are when you call.",
       "evidence": {
-        "checked": "https://www.anywhererv.net/about",
-        "phone_quote": "(605) 877-5004 (6058775004)",
-        "coverage_quotes": [],
+        "checked": "https://www.anywhererv.net/contact-3",
+        "phone_quote": "(605) 877-5004",
+        "coverage_quotes": [
+          "Currently in Rapid City, SD",
+          "Servicing the Mesa Arizona area!"
+        ],
         "type_quote": "I am a RVTAA Certified RV Technician, and a NRVIA Certified RV Inspector, offering exceptional RV repair and maintenance services.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {

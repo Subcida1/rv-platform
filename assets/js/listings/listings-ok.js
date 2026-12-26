@@ -82,7 +82,7 @@ window.RV_LISTINGS_OK = [
    "service center"
   ],  "base": "oklahoma city",  "areas": [
    "oklahoma city"
-  ],  "region": null,  "spec": null,  "reg": "okc-central",  "id": "biz-a4b0c2c4db"
+  ],  "region": null,  "spec": null,  "reg": "okc-central",  "seen": "Dec 2026",  "id": "biz-a4b0c2c4db"
  },
  {  "n": "Prestige RV Center",  "c": "Shawnee, OK",  "p": "(405) 275-3555",  "u": "https://www.prestigervcenter.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Prestige RV Center in Shawnee offers complete RV service and repair for all makes and models. The site says its master technicians handle repairs from roof to frame, electrical diagnosis, heating and cooling, slideouts, awnings, appliances, carpentry and annual preventative maintenance, covering travel trailers, toy haulers and fifth wheels up to Class A and C motorhomes. It honors warranty work and runs a staffed warranty department.",  "g": [
    "service center"
@@ -201,7 +201,7 @@ window.RV_LISTINGS_OK = [
    "emergency"
   ],  "base": "bartlesville",  "areas": [
    "bartlesville"
-  ],  "region": null,  "spec": null,  "reg": "tulsa-ne",  "id": "biz-cf695c63a5"
+  ],  "region": null,  "spec": null,  "reg": "tulsa-ne",  "seen": "Dec 2026",  "id": "biz-cf695c63a5"
  },
  {  "n": "Dixie RV Repair",  "c": "Spiro, OK",  "p": "918.564.5640",  "u": "https://www.dixiervrepair.com/about",  "t": "center",  "e": false,  "r": false,  "d": "Dixie RV Repair is owned by Andrew Stanger and began as a mobile service before transitioning into an established business headquartered in Spiro. The site says the owner has been involved in RV work for going on 12 years after working at two dealerships and a service center, and invites owners to call or email about their RV problem. It lists areas served that include Tulsa, Oklahoma City, Eufaula and Muskogee in Oklahoma.",  "g": [
    "service center"

@@ -28,7 +28,7 @@ window.RV_LISTINGS_MI = [
  },
  {  "n": "Michigan Mobile RV Repair",  "c": "Linwood, MI",  "p": "(989) 239-0486",  "u": "https://michiganmobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Michigan Mobile RV Repair (MMRR) provides on-site RV repair, bringing services directly to a customer's home, campsite, or storage facility. It offers air conditioner, furnace, and electrical repairs, roof and awning installations, appliance repairs such as refrigerators and hot water heaters, winterization, de-winterization, and spring prep, and pre-trip prep and inspections. It also offers emergency repair services to address unexpected issues promptly. The business is located at 526 North Garfield Road, Linwood, Michigan.",  "g": [
    "mobile tech"
-  ],  "base": "linwood",  "areas": [],  "region": null,  "spec": null,  "reg": "north-mi",  "id": "biz-4221617ff4"
+  ],  "base": "linwood",  "areas": [],  "region": null,  "spec": null,  "reg": "north-mi",  "seen": "Dec 2026",  "id": "biz-4221617ff4"
  },
  {  "n": "RV Tech To Go LLC",  "c": "Waterford, MI",  "p": "248-517-5165",  "u": "https://rvtechtogo.com/",  "t": "mobile",  "e": true,  "r": true,  "d": "RV Tech To Go LLC is a mobile RV repair and maintenance service centered in Waterford that comes to a driveway, campground, or storage lot anywhere in Southeast Michigan. It performs RV repair on appliances, electrical, plumbing, slide-outs, and axles, and seasonal service on roof seals, A/C, water heater, wheel bearings, and generator. It is RVTAA certified, an NRVTA member, and a factory authorized Aqua-Hot service center, and it handles OEM and third-party warranty repairs on-site. Its service area extends within a 30-mile radius of Waterford across Oakland, Macomb, Wayne, Livingston, Genesee, and Lapeer counties.",  "g": [
    "mobile tech"
@@ -104,15 +104,15 @@ window.RV_LISTINGS_MI = [
  },
  {  "n": "JTS RV Inc",  "c": "Pentwater, MI",  "p": "(231) 869-5033",  "u": "https://www.jtsrvrepair.com/repairs",  "t": "center",  "e": false,  "r": false,  "d": "JTS RV Inc is an RV and motorhome repair business in Pentwater, Michigan, with over 62 years of experience. It has a three-bay repair shop where experienced technicians perform a full range of interior and exterior repairs, and on-site service and same-day service may be available. It offers structural, interior, and exterior repairs, insurance work, state-of-the-art computer diagnostics for RV appliances, on-site repair and mobile service, leveling and blocking, appliance repair and replacement, awning repair or replacement, and propane fill.",  "g": [
    "service center"
-  ],  "base": "pentwater",  "areas": [],  "region": null,  "spec": null,  "reg": "north-mi",  "id": "biz-b85da4ada3"
+  ],  "base": "pentwater",  "areas": [],  "region": null,  "spec": "Closes for the season on November 1.",  "reg": "north-mi",  "seen": "Dec 2026",  "id": "biz-b85da4ada3"
  },
  {  "n": "Evergreen RV Collision",  "c": "Albion, MI",  "p": "269-558-8127",  "u": "https://evergreenrvcollision.com/",  "t": "center",  "e": false,  "r": false,  "d": "Evergreen RV Collision in Albion, Michigan repairs anything from a scratch to major structural damage on recreational vehicles. Whether a customer drives a Motor Coach or pulls a fifth wheel or traditional trailer, the shop says it has what it takes to put it back to its original condition, and it describes itself as a paint match specialist for all brands of RVs large and small. It works with most insurance companies and has 48 years of experience in collision repairs. The shop is at 404 North Albion Street and appointments are recommended.",  "g": [
    "body shop"
-  ],  "base": "albion",  "areas": [],  "region": null,  "spec": null,  "reg": "west-mi",  "id": "biz-d8d2e5ec02"
+  ],  "base": "albion",  "areas": [],  "region": null,  "spec": null,  "reg": "west-mi",  "seen": "Dec 2026",  "id": "biz-d8d2e5ec02"
  },
  {  "n": "Motor City RV",  "c": "Brighton, MI",  "p": "(248) 986-8000",  "u": "https://www.motorcityrv.com/",  "t": "center",  "e": false,  "r": true,  "d": "Motor City RV is a full service RV repair center in Brighton, Michigan, and is a service provided by Motor City Truck Collision. It states it is capable of any and all mechanical repairs, electrical repairs, chassis repair, engine, transmission, steering, gear boxes, maintenance, fabrication, body restoration, and interior restoration, and works on all makes and models of RVs, campers, horse trailers, motorhomes, and motor coaches. It performs oil changes on all generators and motorhomes, performs chassis work on motorhomes, and runs a complete body shop for paint issues and insurance repairs.",  "g": [
    "body shop"
-  ],  "base": "brighton",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-mi",  "id": "biz-b7c1550705"
+  ],  "base": "brighton",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-b7c1550705"
  },
  {  "n": "Schroeder's Auto & RV",  "c": "Howell, MI",  "p": "(517) 548-0144",  "u": "https://www.schroedersbodyshop.com/rv-repair-in-howell-mi/",  "t": "center",  "e": false,  "r": true,  "d": "Schroeder's Auto & RV in Howell, Michigan, is a family-owned business that has been serving RV drivers in Southeast Michigan for over 50 years. It repairs mechanical issues for road going recreational vehicles, listing chassis, engine tune ups and internal repairs and replacements, exhausts, tires, transmission service, and wheel bearings and brake service, and does RV body work along the I-96 corridor including body repair, expert color matching, glass and siding, roofing, and water damage. It also handles RV house repairs such as appliances, electrical, heating and cooling, hitches, hydraulics and slide out issues, plumbing, and winterizing, and offers Supersteer F53 Performance Package suspension upgrades.",  "g": [
    "body shop"
@@ -125,7 +125,7 @@ window.RV_LISTINGS_MI = [
  },
  {  "n": "Metal Works Body Shop",  "c": "Coopersville, MI",  "p": "616-997-4004",  "u": "https://www.metalworksbodyshop.com/rv-collision-repair.html",  "t": "center",  "e": false,  "r": false,  "d": "Metal Works Body Shop in Coopersville, Michigan, runs an RV Collision Center providing collision repair and restoration services for RVs of all makes and models. It states that whether it is a minor scratch or major collision, its experienced technicians use state-of-the-art equipment and premium materials to restore an RV to its original condition or better. The shop is at 342 River Street, Coopersville, and is open Monday to Friday 8:30AM to 5PM with Saturday by appointment only.",  "g": [
    "body shop"
-  ],  "base": "coopersville",  "areas": [],  "region": null,  "spec": null,  "reg": "west-mi",  "id": "biz-242ef9effb"
+  ],  "base": "coopersville",  "areas": [],  "region": null,  "spec": null,  "reg": "west-mi",  "seen": "Dec 2026",  "id": "biz-242ef9effb"
  },
  {  "n": "Lakeside Collision",  "c": "Shelby Township, MI",  "p": "(586) 532-8690",  "u": "https://www.lakesidecollisioninc.com/rv-marine-repair",  "t": "center",  "e": false,  "r": true,  "d": "Lakeside Collision handles RV and marine vehicle repairs at locations in Clinton Township and Shelby Township, Michigan. Its comprehensive RV and boat services include straightening an RV's frame, RV body repairs, RV chassis repairs, unibody repairs, restoring structural integrity, chip and crack repairs, windshield replacements, glass tinting, scratch repair, spot painting, and paint matching. It offers free estimates with same-day estimates available, carries a lifetime warranty on all repairs, and offers senior and military discounts. The Shelby Township shop is at 14665 23 Mile Road.",  "g": [
    "body shop"
@@ -245,7 +245,7 @@ window.RV_LISTINGS_MI = [
  },
  {  "n": "Paul's Auto & RV",  "c": "Northern Michigan, MI",  "p": "(231) 263-7511",  "u": "https://www.paulsautoandrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Paul's Auto & RV services northern Michigan and LaBelle, Florida, and states that it now only services RVs. It offers repairs for RVs such as any type of trailer, appliances, awnings, batteries, A/C repairs or replacements (rooftop or basement models only), plumbing, and updates, and it specializes in Oasis and Aqua-Hot water systems. The site states that Paul's no longer does auto, drivetrain or engine work.",  "g": [
    "service center"
-  ],  "base": null,  "areas": [],  "region": "northern Michigan",  "spec": "Paul’s No Longer Does Auto, Drivetrain or Engine Work.",  "reg": "north-mi",  "id": "biz-6d859ba48b"
+  ],  "base": null,  "areas": [],  "region": "northern Michigan",  "spec": "Also works in LaBelle, Florida. Ask where they are when you call. Paul’s No Longer Does Auto, Drivetrain or Engine Work.",  "reg": "north-mi",  "seen": "Dec 2026",  "id": "biz-6d859ba48b"
  },
  {  "n": "Fix My RV",  "c": "Shaftsburg, MI",  "p": "810-399-9530",  "u": "https://fixmyrv.biz/",  "t": "mobile",  "e": false,  "r": true,  "d": "Fix My RV offers all RV service and repair and provides onsite RV service, asking customers to call anytime for onsite repairs. With two mechanics it states it services all of mid Michigan and beyond, and its message is to quit hauling an RV back and forth for service because it comes to the customer. Its listed services include 110V and 12V wiring, brakes and bearings, carpet and flooring, water damage, insurance repair, awnings, appliances, and rubber roof repair, and it describes itself as roof repair specialists. It is based at 13239 Shaftsburg Rd, Shaftsburg.",  "g": [
    "mobile tech"
@@ -270,7 +270,7 @@ window.RV_LISTINGS_MI = [
    "appliances"
   ],  "base": "warren",  "areas": [
    "warren"
-  ],  "region": "Metro Detroit",  "spec": "RV service, bodywork and collision",  "reg": "southeast-mi",  "id": "biz-29e5b16820"
+  ],  "region": "Metro Detroit",  "spec": "RV service, bodywork and collision",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-29e5b16820"
  },
  {  "n": "Mike's RV Services LLC",  "c": "Ira, MI",  "p": "(586) 321-7141",  "u": "https://www.mikesrvservicellc.com/",  "t": "both",  "e": true,  "r": false,  "d": "Mike's RV Services LLC is an RV repair shop and mobile service based in Ira, Michigan, at 9439 Marine City Highway. It fixes motor homes, travel trailers, and fifth wheels, specializing in water damage repair, and also handles appliances, trailer axles, upgrades, and winterizing and summerizing. It is Southeast Michigan's authorized Aqua-Hot service center. On-site service runs spring through fall, and the shop accepts insurance work. It only services 2006 and newer units.",  "g": [
    "rv service center",
@@ -286,7 +286,7 @@ window.RV_LISTINGS_MI = [
    "sterling heights",
    "warren",
    "shelby"
-  ],  "region": "Macomb and St. Clair Counties",  "spec": "Water damage repair and general RV repair, 2006 and newer",  "reg": "thumb-mi",  "id": "biz-6469ddc84d"
+  ],  "region": "Macomb and St. Clair Counties",  "spec": "Water damage repair and general RV repair, 2006 and newer",  "reg": "thumb-mi",  "seen": "Dec 2026",  "id": "biz-6469ddc84d"
  },
  {  "n": "Independent Camper RV Repair",  "c": "Flint, MI",  "p": "(810) 640-5925",  "u": "https://independentcamperrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Independent Camper RV Repair is an RVTI certified mobile RV repair service based in Flint, Michigan. It repairs and installs appliances, awnings, air conditioners, and slide rooms and offers same-day RV repair across Flint Township and surrounding Genesee County communities. Its technicians hold additional certifications from Dometic, Suburban, Coleman-Mach, and Lippert.",  "g": [
    "mobile tech",
@@ -303,14 +303,14 @@ window.RV_LISTINGS_MI = [
    "swartz creek",
    "durand",
    "linden"
-  ],  "region": "Genesee County",  "spec": "Mobile RV repair, roof, AC and awning repair",  "reg": "southeast-mi",  "id": "biz-c10eb26b02"
+  ],  "region": "Genesee County",  "spec": "Mobile RV repair, roof, AC and awning repair",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-c10eb26b02"
  },
  {  "n": "Scott RV Repair",  "c": "Millington, MI",  "p": "(810) 214 4639",  "u": "https://www.scottrv.com/",  "t": "mobile",  "e": true,  "r": true,  "d": "Scott RV Repair is a mobile RV repair business based in Millington, Michigan, with over 15 years of experience. It offers pre-trip prep and inspections, routine maintenance such as generator oil changes and roof inspection, repairs including brake and leak repair, accessory and upgrade installation, roadside assistance, and winterization. It serves RV owners from its Millington location and takes emergency calls on Sundays.",  "g": [
    "mobile tech",
    "roadside",
    "winterization",
    "maintenance"
-  ],  "base": "millington",  "areas": [],  "region": "Genesee County",  "spec": "Mobile RV repair and roadside assistance",  "reg": "southeast-mi",  "id": "biz-a8f17c1251"
+  ],  "base": "millington",  "areas": [],  "region": "Genesee County",  "spec": "Mobile RV repair and roadside assistance",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-a8f17c1251"
  },
  {  "n": "TradeWinds RV Center",  "c": "Clio, MI",  "p": "(810) 547-4475",  "u": "https://tradewindsrvcenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "TradeWinds RV Center is a family-owned RV dealership and full-service supercenter in Clio, Michigan, near Flint. Its state-of-the-art service facility employs certified technicians who service most makes and models, from routine maintenance to major repairs, and it welcomes warranty work. It has served the area for over 30 years.",  "g": [
    "rv service center",
@@ -318,7 +318,7 @@ window.RV_LISTINGS_MI = [
   ],  "base": "clio",  "areas": [
    "clio",
    "flint"
-  ],  "region": "Genesee County",  "spec": "Dealership service and repair",  "reg": "southeast-mi",  "id": "biz-60c9847754"
+  ],  "region": "Genesee County",  "spec": "Dealership service and repair",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-60c9847754"
  },
  {  "n": "M53 RV & Trailer",  "c": "Imlay City, MI",  "p": "586.567.4910",  "u": "https://www.m53rv.com/",  "t": "center",  "e": false,  "r": false,  "d": "M53 RV & Trailer is a small privately owned RV and trailer dealership with a service department and parts store in Imlay City, Michigan, at 7582 East Imlay City Road. Its certified staff handles repairs and maintenance on RVs and trailers and helps source parts for repairs and customization.",  "g": [
    "rv service center",
@@ -327,7 +327,7 @@ window.RV_LISTINGS_MI = [
   ],  "base": "imlay city",  "areas": [
    "imlay city",
    "lapeer"
-  ],  "region": "Lapeer County",  "spec": "RV and trailer service and repair",  "reg": "southeast-mi",  "id": "biz-cfebb56bf9"
+  ],  "region": "Lapeer County",  "spec": "RV and trailer service and repair",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-cfebb56bf9"
  },
  {  "n": "Hills Garage",  "c": "Port Huron, MI",  "p": "(810) 364-8008",  "u": "https://hgautocare.com/",  "t": "center",  "e": false,  "r": false,  "d": "Hills Garage is a family auto and truck repair garage in Port Huron, Michigan, at 1284 Range Road near I-94. Alongside cars and trucks it runs a dedicated RV motorhome repair service for Class A, Class B, and Class C motorhomes, covering RV engines, transmissions, brakes, electrical repair, and RV warranty repair. It has served the Port Huron area since 1946.",  "g": [
    "rv service center",
@@ -341,7 +341,7 @@ window.RV_LISTINGS_MI = [
    "marine city",
    "saint clair",
    "marysville"
-  ],  "region": "St. Clair County",  "spec": "RV motorhome engine, transmission and brake repair",  "reg": "thumb-mi",  "id": "biz-3ec8c41406"
+  ],  "region": "St. Clair County",  "spec": "RV motorhome engine, transmission and brake repair",  "reg": "thumb-mi",  "seen": "Dec 2026",  "id": "biz-3ec8c41406"
  },
  {  "n": "Bob's RV Service & Repair LLC",  "c": "Ray, MI",  "p": "(586) 646-5777",  "u": "https://bobsrvllc.com/",  "t": "both",  "e": false,  "r": false,  "d": "Bob's RV Service & Repair LLC is an RV service center, parts store, and mobile RV repair business in Ray Township, Michigan, at 61060 North Avenue. Its certified RV technicians service all makes and models of RVs, travel trailers, and motorhomes plus horse, boat, and cargo trailers. It is open for the camping season each April 1 to December 1 with limited winter hours.",  "g": [
    "rv service center",
@@ -351,7 +351,7 @@ window.RV_LISTINGS_MI = [
    "ray",
    "mount clemens",
    "new baltimore"
-  ],  "region": "Macomb County",  "spec": "RV service, repair and parts",  "reg": "southeast-mi",  "id": "biz-47886047d0"
+  ],  "region": "Macomb County",  "spec": "RV service, repair and parts",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-47886047d0"
  },
  {  "n": "Home & Park RV Service",  "c": "Fenton, MI",  "p": "1-810-750-2020",  "u": "https://www.homeandparkrv.com/contact/",  "t": "center",  "e": true,  "r": false,  "d": "Home & Park RV Service is an RV sales, service, and parts business in Fenton, Michigan, at 15168 North Road. It provides service, parts, installation, and supplies for motor homes, fifth wheels, pop-ups, conventional RVs, and trailers, and works with local dealerships on hitch and accessory installation. It serves Fenton, Flint, Grand Blanc, Howell, Brighton, and Greater Detroit, and lists an emergency line.",  "g": [
    "rv service center",
@@ -368,7 +368,7 @@ window.RV_LISTINGS_MI = [
    "grand blanc",
    "holly",
    "brighton"
-  ],  "region": "Genesee and Livingston Counties",  "spec": "RV service, parts and installation",  "reg": "southeast-mi",  "id": "biz-9747856033"
+  ],  "region": "Genesee and Livingston Counties",  "spec": "RV service, parts and installation",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-9747856033"
  },
  {  "n": "Dave's Mobile RV Repair",  "c": "Flint, MI",  "p": "8102524135",  "u": "https://www.davesmobilerv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Dave's Mobile RV Repair provides mobile RV services in Genesee County, Michigan, and the surrounding areas. It works around the clock and offers a personalized, on-site repair experience for RV owners, with 24/7 phone support.",  "g": [
    "mobile tech"
@@ -378,7 +378,7 @@ window.RV_LISTINGS_MI = [
    "grand blanc",
    "burton",
    "davison"
-  ],  "region": "Genesee County",  "spec": "Mobile RV repair",  "reg": "southeast-mi",  "id": "biz-d3f121cf58"
+  ],  "region": "Genesee County",  "spec": "Mobile RV repair",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-d3f121cf58"
  },
  {  "n": "Clyde's Frame & Wheel Service",  "c": "Pontiac, MI",  "p": "(248) 338-0323",  "u": "https://www.clydesbigtex.com/rvs-trailers",  "t": "center",  "e": false,  "r": false,  "d": "Clyde's Frame & Wheel Service is a third-generation, family-owned RV and trailer service center in Pontiac, Michigan, established in 1939. Its certified mechanics perform alignments and tire balancing, complete brake service, maintenance inspections, steering and suspension work, RV suspension upgrades, trailer axle alignment, trailer wiring and brakes, and wheel bearing service.",  "g": [
    "alignment",
@@ -387,7 +387,7 @@ window.RV_LISTINGS_MI = [
    "wheel bearings"
   ],  "base": "pontiac",  "areas": [
    "pontiac"
-  ],  "region": "Oakland County",  "spec": "RV and trailer alignment, suspension and brake service",  "reg": "southeast-mi",  "id": "biz-f7711b7b5f"
+  ],  "region": "Oakland County",  "spec": "RV and trailer alignment, suspension and brake service",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-f7711b7b5f"
  },
  {  "n": "Mobile RV Workbench",  "c": "Ann Arbor, MI",  "p": "734-276-4349",  "u": "https://mobilervworkbench.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV Workbench is a mobile and remote RV service operated by RVTI certified technician Mike Masserant in Washtenaw County, Michigan. It offers on-site troubleshooting, maintenance such as exterior leak detection and rooftop inspection, winterizing and de-winterizing, battery replacement, freshwater tank sanitizing, alarm inspection, and recall and warranty service, plus remote phone and video support.",  "g": [
    "mobile tech",
@@ -396,7 +396,7 @@ window.RV_LISTINGS_MI = [
   ],  "base": null,  "areas": [
    "ann arbor",
    "ypsilanti"
-  ],  "region": "Washtenaw County",  "spec": "Mobile and remote RV repair and maintenance",  "reg": "southeast-mi",  "id": "biz-07a7c78f86"
+  ],  "region": "Washtenaw County",  "spec": "Mobile and remote RV repair and maintenance",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-07a7c78f86"
  },
  {  "n": "Mazur's Total Automotive of Howell",  "c": "Howell, MI",  "p": "517-548-1600",  "u": "https://www.totalautomotive.net/howell/rv-repair",  "t": "center",  "e": true,  "r": false,  "d": "Mazur's Total Automotive of Howell is an auto and RV repair shop in Howell, Michigan, at 520 Victory Drive. Its technicians handle RV brake inspections and repairs, generator service, tire inspection and replacement, electrical and mechanical repairs, cooling and heating checks, and pre-season inspections, and it offers emergency RV repair with transport arranged to the shop.",  "g": [
    "rv service center",
@@ -405,7 +405,7 @@ window.RV_LISTINGS_MI = [
    "electrical"
   ],  "base": "howell",  "areas": [
    "howell"
-  ],  "region": "Livingston County",  "spec": "RV repair and maintenance",  "reg": "southeast-mi",  "id": "biz-726dceddb5"
+  ],  "region": "Livingston County",  "spec": "RV repair and maintenance",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-726dceddb5"
  },
  {  "n": "Blue Compass RV Auburn Hills",  "c": "Auburn Hills, MI",  "p": "(248) 373-5811",  "u": "https://www.bluecompassrv.com/locations/michigan/auburn-hills/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Auburn Hills is an RV dealership and service center at 2375 North Opdyke Road in Auburn Hills, Michigan. Its service bay handles routine maintenance, engine and transmission work, electrical systems, plumbing and water systems, roof and exterior repair, HVAC, appliances, and structural and remodel work, and every RV gets a free multi-point inspection. It is open Monday through Saturday.",  "g": [
    "rv service center",
@@ -417,9 +417,9 @@ window.RV_LISTINGS_MI = [
    "pontiac",
    "rochester hills",
    "troy"
-  ],  "region": "Oakland County",  "spec": "Dealership service and repair",  "reg": "southeast-mi",  "id": "biz-19ba52356d"
+  ],  "region": "Oakland County",  "spec": "Dealership service and repair",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-19ba52356d"
  },
- {  "n": "Mobile Mayer RV Repair",  "c": "Clyde, MI",  "p": "1-(810)-288-4985",  "u": "https://www.mobilemayerrvrepair.com/mobile-rv-repair-services",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile Mayer RV Repair is a mobile RV repair service based in Clyde Township, Michigan, serving St. Clair and Macomb counties. It provides 24/7 on-site service for Class A and Class C motorhomes, fifth wheels, travel trailers, truck campers, and campervans, covering roof and AC repair, refrigerator and appliance repair, solar and battery repair, water systems, and plumbing and tank system repair.",  "g": [
+ {  "n": "Mobile Mayer RV Repair",  "c": "Clyde, MI",  "p": "1-(810)-288-4985",  "u": null,  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile Mayer RV Repair is a mobile RV repair service based in Clyde Township, Michigan, serving St. Clair and Macomb counties. It provides 24/7 on-site service for Class A and Class C motorhomes, fifth wheels, travel trailers, truck campers, and campervans, covering roof and AC repair, refrigerator and appliance repair, solar and battery repair, water systems, and plumbing and tank system repair.",  "g": [
    "mobile tech",
    "air conditioning",
    "solar",
@@ -434,7 +434,7 @@ window.RV_LISTINGS_MI = [
    "saint clair shores",
    "roseville",
    "eastpointe"
-  ],  "region": "St. Clair and Macomb Counties",  "spec": "24/7 mobile RV repair",  "reg": "thumb-mi",  "id": "biz-625025966d"
+  ],  "region": "St. Clair and Macomb Counties",  "spec": "24/7 mobile RV repair",  "reg": "thumb-mi",  "seen": "Dec 2026",  "id": "biz-625025966d"
  },
  {  "n": "Epic RV",  "c": "Saint Clair, MI",  "p": "(734) 341-3242",  "u": "https://epic-rv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Epic RV is a mobile RV repair specialist for towables based in Saint Clair, Michigan. It works on travel trailers, fifth wheels, and toy haulers and handles roof repair and resealing, plumbing, electrical, chassis, brakes, axles and suspension, and awning and window repairs, along with seasonal prep and solar upgrades.",  "g": [
    "mobile tech",
@@ -444,7 +444,7 @@ window.RV_LISTINGS_MI = [
   ],  "base": "saint clair",  "areas": [
    "saint clair",
    "port huron"
-  ],  "region": "St. Clair County",  "spec": "Mobile RV repair for towables",  "reg": "thumb-mi",  "id": "biz-acb25c5e95"
+  ],  "region": "St. Clair County",  "spec": "Mobile RV repair for towables",  "reg": "thumb-mi",  "seen": "Dec 2026",  "id": "biz-acb25c5e95"
  },
  {  "n": "Michigan RV Repair",  "c": "Grand Rapids, MI",  "p": "(616) 290-3592",  "u": "https://michigan-rv-repair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Michigan RV Repair is a mobile-only RV repair business based in Grand Rapids that comes to a customer's driveway, campsite, or storage lot. It lists electrical, plumbing, and roof repair, winterization and de-winterization, inspections, and emergency service for a power failure, a water leak, a stuck slide-out, or an RV that will not heat. It also takes on interior remodeling and custom work, including cabinetry, welding, upholstery, drapes, and 3D-printed replacement parts. Standard mobile labor runs $150 an hour, with a $95 travel charge past 15 miles and higher weekend and holiday emergency rates. It has no walk-in storefront and serves Grand Rapids, Wyoming, Kentwood, Byron Center, Holland, Rockford, and Grand Haven across West Michigan.",  "g": [
    "mobile tech"
@@ -467,6 +467,6 @@ window.RV_LISTINGS_MI = [
    "cassopolis",
    "sturgis",
    "dowagiac"
-  ],  "region": "Grand Rapids, Kalamazoo and the west",  "reg": "west-mi",  "id": "biz-2b75553999"
+  ],  "region": "Grand Rapids, Kalamazoo and the west",  "reg": "west-mi",  "seen": "Dec 2026",  "id": "biz-2b75553999"
  }
 ];

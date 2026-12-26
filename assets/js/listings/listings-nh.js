@@ -57,7 +57,7 @@ window.RV_LISTINGS_NH = [
    "concord",
    "derry",
    "hooksett"
-  ],  "region": "Southern New Hampshire / Greater Manchester",  "spec": null,  "reg": "southern-nh",  "id": "biz-9c035e8083"
+  ],  "region": "Southern New Hampshire / Greater Manchester",  "spec": null,  "reg": "southern-nh",  "seen": "Dec 2026",  "id": "biz-9c035e8083"
  },
  {  "n": "Airstream of New Hampshire",  "c": "Nashua, NH",  "p": "603-880-0032",  "u": "https://www.airstreamofnewhampshire.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Airstream of New Hampshire is a Nashua Airstream dealership whose service department is staffed by factory-trained technicians who work exclusively on Airstream travel trailers and touring coaches. The shop handles warranty work and recalls and does roof and seam resealing, axle, brake, bearing and tire service, appliance diagnosis and repair, electrical, plumbing and LP system service, aluminum body and panel repair, and annual maintenance, winterizing and pre-trip inspections.",  "g": [
    "dealer",
@@ -67,7 +67,7 @@ window.RV_LISTINGS_NH = [
    "manchester",
    "merrimack",
    "milford"
-  ],  "region": "Southern New Hampshire / Nashua area",  "spec": null,  "reg": "southern-nh",  "id": "biz-47fb5da350"
+  ],  "region": "Southern New Hampshire / Nashua area",  "spec": null,  "reg": "southern-nh",  "seen": "Dec 2026",  "id": "biz-47fb5da350"
  },
  {  "n": "Rte. 125 RV & Marine, Inc.",  "c": "Rochester, NH",  "p": "603-335-0112",  "u": "https://www.theroadiscalling.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Rte. 125 RV & Marine is an RV and marine dealership on Gonic Road in Rochester whose service department repairs campers, travel trailers, motorhomes and fifth wheels. The shop markets itself as an RV repair shop serving the Manchester and Nashua areas and keeps a service department open Tuesday through Saturday.",  "g": [
    "dealer",
@@ -78,7 +78,7 @@ window.RV_LISTINGS_NH = [
    "portsmouth",
    "exeter",
    "hampton"
-  ],  "region": "Seacoast / Strafford County",  "spec": null,  "reg": "seacoast-nh",  "id": "biz-1a40ce905e"
+  ],  "region": "Seacoast / Strafford County",  "spec": null,  "reg": "seacoast-nh",  "seen": "Dec 2026",  "id": "biz-1a40ce905e"
  },
  {  "n": "Repair My RV Now",  "c": "Rochester, NH",  "p": "603-818-1171",  "u": "https://repairmyrvnow.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Repair My RV Now is an RVTAA-certified mobile RV repair business based in Rochester that brings on-site service to campgrounds, homes and storage lots within a 100-mile radius across the Seacoast and Lakes Region. It repairs air conditioners, furnaces and heating, water heaters, electrical and batteries, plumbing, slide-outs, leveling systems, roofs, seals, awnings and solar, and offers emergency repair seven days a week plus warranty-friendly work with extended-warranty providers.",  "g": [
    "mobile tech",
@@ -94,7 +94,7 @@ window.RV_LISTINGS_NH = [
    "exeter",
    "laconia",
    "wolfeboro"
-  ],  "region": "Seacoast & Lakes Region",  "spec": null,  "reg": "seacoast-nh",  "id": "biz-545337ebad"
+  ],  "region": "Seacoast & Lakes Region",  "spec": null,  "reg": "seacoast-nh",  "seen": "Dec 2026",  "id": "biz-545337ebad"
  },
  {  "n": "Campers Inn RV of Kingston",  "c": "Kingston, NH",  "p": "603-642-5555",  "u": "https://www.campersinn.com/kingston/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Campers Inn RV of Kingston is a full-service RV dealership on Route 125 whose service department is staffed by RVDA-RVIA certified technicians. Work includes oil changes for gas and diesel RVs, diesel trucks and diesel generators, gas generator service, single, double and triple axle bearing packs, rubber roof maintenance, complete winterization, RV orientation, and system and appliance checks covering electrical, water, LP gas, air conditioning, water heater, furnace and refrigerator service.",  "g": [
    "dealer",
@@ -129,7 +129,7 @@ window.RV_LISTINGS_NH = [
    "hillsborough",
    "weare",
    "keene"
-  ],  "region": "Central New Hampshire / Henniker area",  "spec": null,  "reg": "southern-nh",  "id": "biz-0d500015d7"
+  ],  "region": "Central New Hampshire / Henniker area",  "spec": null,  "reg": "southern-nh",  "seen": "Dec 2026",  "id": "biz-0d500015d7"
  },
  {  "n": "Bill's RV Service Inc.",  "c": "Chichester, NH",  "p": "603-798-3000",  "u": "https://billsrvserviceinc.com/",  "t": "both",  "e": false,  "r": false,  "d": "Bill's RV Service is a used-RV dealer and repair shop on Dover Road in Chichester that has been buying, selling and servicing RVs since 1978. Its technicians handle all types of RV repairs and maintenance, from routine inspections to major overhauls, and the business also advertises on-site and mobile service for campers.",  "g": [
    "dealer",
@@ -141,7 +141,7 @@ window.RV_LISTINGS_NH = [
    "epsom",
    "pittsfield",
    "loudon"
-  ],  "region": "Central New Hampshire / Chichester area",  "spec": null,  "reg": "southern-nh",  "id": "biz-3ba6f2bd86"
+  ],  "region": "Central New Hampshire / Chichester area",  "spec": null,  "reg": "southern-nh",  "seen": "Dec 2026",  "id": "biz-3ba6f2bd86"
  },
  {  "n": "Blue Compass RV New Hampshire",  "c": "Epsom, NH",  "p": "(603) 736-8363",  "u": "https://www.bluecompassrv.com/locations/new-hampshire/epsom/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV New Hampshire is an RV dealership and service center on Dover Road in Epsom that serves central New Hampshire from Concord to Manchester and the Lakes Region. Its certified technicians handle pre-season de-winterization, post-trip repairs, warranty work, appliance service and slide-out adjustments along with routine maintenance, engine and transmission service, electrical, plumbing, roof, HVAC, appliance and collision repair, and every visit includes a free multi-point inspection.",  "g": [
    "dealer",
@@ -154,7 +154,7 @@ window.RV_LISTINGS_NH = [
    "manchester",
    "derry",
    "laconia"
-  ],  "region": "Central New Hampshire / Epsom area",  "spec": null,  "reg": "southern-nh",  "id": "biz-b1737db082"
+  ],  "region": "Central New Hampshire / Epsom area",  "spec": null,  "reg": "southern-nh",  "seen": "Dec 2026",  "id": "biz-b1737db082"
  },
  {  "n": "Cold Springs RV",  "c": "Weare, NH",  "p": "603-529-2222",  "u": "https://www.coldspringsrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Cold Springs RV is an RV dealership on South Stark Highway in Weare that describes itself as New Hampshire's top RV sales, service and RV body shop. Alongside new and pre-owned sales it runs a service department and body shop, with service hours Monday through Friday.",  "g": [
    "dealer",
@@ -165,7 +165,7 @@ window.RV_LISTINGS_NH = [
    "concord",
    "henniker",
    "bedford"
-  ],  "region": "Southern New Hampshire / Weare area",  "spec": null,  "reg": "southern-nh",  "id": "biz-be6d492b2a"
+  ],  "region": "Southern New Hampshire / Weare area",  "spec": null,  "reg": "southern-nh",  "seen": "Dec 2026",  "id": "biz-be6d492b2a"
  },
  {  "n": "Outdoor Sports Center, Inc.",  "c": "Concord, NH",  "p": "(603) 228-8600",  "u": "https://www.outdoorsportscenter.net/",  "t": "center",  "e": false,  "r": false,  "d": "Outdoor Sports Center is a family-owned RV dealer on Manchester Street in Concord that has operated since 1965. Its service department does general repair on travel trailers and pop-ups and also services motorhomes, and the store keeps a stocked parts and supply department for RV maintenance.",  "g": [
    "dealer",
@@ -176,7 +176,7 @@ window.RV_LISTINGS_NH = [
    "pembroke",
    "loudon",
    "boscawen"
-  ],  "region": "Central New Hampshire / Concord area",  "spec": null,  "reg": "southern-nh",  "id": "biz-695b63fa59"
+  ],  "region": "Central New Hampshire / Concord area",  "spec": null,  "reg": "southern-nh",  "seen": "Dec 2026",  "id": "biz-695b63fa59"
  },
  {  "n": "Wandering Days Mobile RV Maintenance & Repair",  "c": "West Hopkinton, NH",  "p": "603-583-1584",  "u": "https://wanderingdaysmobilervmaintenance-repair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Wandering Days Mobile RV Maintenance & Repair is an NRVTA-certified mobile RV technician service run by Aaron Day out of West Hopkinton, in the Concord area, that travels to customers. It services axles, bearings and drums, leaf springs, flooring, water heaters, air conditioners, generators, heaters, leveling systems, refrigerators, roofs, slide-outs and winter prep.",  "g": [
    "mobile tech",
@@ -200,7 +200,7 @@ window.RV_LISTINGS_NH = [
    "lancaster",
    "littleton",
    "conway"
-  ],  "region": "North Country / Coos County",  "spec": null,  "reg": "north-nh",  "id": "biz-147ad7faee"
+  ],  "region": "North Country / Coos County",  "spec": null,  "reg": "north-nh",  "seen": "Dec 2026",  "id": "biz-147ad7faee"
  },
  {  "n": "Road to Freedom RV, LLC",  "c": "Plymouth, NH",  "p": "603-726-6053",  "u": "https://www.roadtofreedomrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Road to Freedom RV is an NRVIA-certified inspector and RVTAA-registered technician mobile RV business currently located in Plymouth. It offers mobile RV inspection, repair and maintenance, including annual Life and Safety inspections, AC, water-heater, fresh-water sanitizing, roof and seal checks, tire and propane inspections, hitch and jack maintenance and generator tests, plus campsite set-up and walk-through sessions and pre-purchase consultation.",  "g": [
    "mobile tech",
@@ -212,7 +212,7 @@ window.RV_LISTINGS_NH = [
    "rumney",
    "campton",
    "ashland"
-  ],  "region": "Lakes Region / Plymouth area",  "spec": null,  "reg": "lakes-nh",  "id": "biz-0aa3cf533a"
+  ],  "region": "Lakes Region / Plymouth area",  "spec": null,  "reg": "lakes-nh",  "seen": "Dec 2026",  "id": "biz-0aa3cf533a"
  },
  {  "n": "Camping World Center Conway",  "c": "Center Conway, NH",  "p": "(888) 841-9646",  "u": "https://rv.campingworld.com/dealer/center-conway-new-hampshire/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World's Center Conway location is a full RV dealership and service center on East Main Street in the Mount Washington Valley. Its service department performs complete diagnostics and repair for all RV types, routine maintenance such as oil and fluid changes, lube and winterization, appliance and roof repair, warranty and extended-warranty work, leak checks, propane service and tire installation, and offers mobile service.",  "g": [
    "dealer",

@@ -1297,7 +1297,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Families from across Southwest Ohio, Northern Kentucky, and eastern Indiana camp at Hocking Hills, Mammoth Cave, and Red River Gorge, and they count on us when maintenance is due or something breaks down."
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/ohio/cincinnati/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1329,32 +1331,6 @@
       }
     },
     {
-      "n": "North to South Mobile RV Repair LLC",
-      "c": "Cincinnati, OH",
-      "p": "(513)309-7271",
-      "u": "https://northtosouthmobilervrepair.com/",
-      "t": "mobile",
-      "e": false,
-      "r": false,
-      "d": "North to South Mobile RV Repair LLC is a mobile RV repair business whose own site says it comes to the customer. The single-page site lists only the business name, the promise of reliable service at a fair price, and the direct phone number for John.",
-      "g": [
-        "mobile tech",
-        "rv repair"
-      ],
-      "base": null,
-      "areas": [],
-      "region": "Cincinnati, OH",
-      "spec": "mobile RV repair",
-      "evidence": {
-        "phone_quote": "Call John Today! (513)309-7271",
-        "type_quote": "And We Come to You!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "coverage_quotes": []
-      },
-      "reg": "southwest-oh"
-    },
-    {
       "n": "RVs R Us",
       "c": "Higginsport, OH",
       "p": "937-375-1116",
@@ -1380,7 +1356,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "RV’s “R” US travels throughout the greater Brown County Ohio and Maysville, Kentucky areas to repair RVs in the field."
-        ]
+        ],
+        "checked": "https://rvsrusohio.com/mobile-rv-and-boat-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1407,7 +1385,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "4387 Elick Ln Batavia, OH 45103"
-        ]
+        ],
+        "checked": "https://www.holmanrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1435,7 +1415,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "At Campers Inn RV, all our dealerships are full service, so we can take care of you at home and on the road."
-        ]
+        ],
+        "checked": "https://www.campersinn.com/troy",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1461,7 +1443,11 @@
         "type_quote": "Our 15+ years of experience means we can manage any far out idea you have for your RV.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "The RV Clinic is a recreational vehicle service, repair and remodeling shop located between Cincinnati and Dayton Ohio."
+        ],
+        "checked": "https://thervclinic.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1490,7 +1476,9 @@
         "roadside_quote": "We also provide heavy-duty towing and transport to safely move your RV to and from our shop  -  whether it’s a short local haul or a longer recovery.",
         "coverage_quotes": [
           "For decades, RV owners across Troy, Piqua, Sidney, Tipp City, and Greenville have trusted Dick Lumpkin’s for quality, honesty, and fast turnaround."
-        ]
+        ],
+        "checked": "https://dicklumpkinsautobody.com/auto-body-paint/rv-repair-and-towing/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1577,7 +1565,9 @@
         "coverage_quotes": [
           "Mainline Truck Repair is based in Cleveland, Ohio, and serves surrounding regions.",
           "We also offer mobile repair services, extending our reach to clients who require on-site assistance, ensuring that help is available wherever you are within our operational range"
-        ]
+        ],
+        "checked": "https://www.mainlinetruck.com/rv-motorhome-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1607,7 +1597,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "If you’re looking for a reliable RV service center, our team supports Lorain, Elyria, and Cleveland, Ohio, owners with practical care that keeps your trips on track, season after season."
-        ]
+        ],
+        "checked": "https://www.markwahlbergrvcleveland.com/service-repair-rvs-dealership--service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1635,7 +1627,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Conveniently located just off I-77 in Akron, OH, VanDevere Truck & RV Service Center is proud to serve not only Akron but also nearby areas including Cleveland, Canton, Medina, Strongsville, Barberton, and more."
-        ]
+        ],
+        "checked": "https://www.chevyvandevere.com/rv-service-akron-oh.html",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1663,7 +1657,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "The B Shop Complete Automotive Repair is an RV repair center in Elyria, OH, focused on offering industry-leading maintenance programs and excellent customer service."
-        ]
+        ],
+        "checked": "https://www.elyriaautoshop.com/rv_repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1691,7 +1687,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are located in Medina Ohio and service ≈ 100 mile radius, including Cleveland, Akron and surrounding areas."
-        ]
+        ],
+        "checked": "https://10yesrvsolutions.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1719,7 +1717,9 @@
         "coverage_quotes": [
           "When I'm not traveling across this great country of ours, I can be found in the Northeast side of Ohio.",
           "Serving Summit, Stark, Wayne, Medina, Portage, Geauga, Cuyahoga, Mahoning, Trumbull counties."
-        ]
+        ],
+        "checked": "https://switchinglanesrv.com/services",
+        "audited": "2026-12-26"
       },
       "reg": "northeast-oh"
     },
@@ -1749,7 +1749,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Trailer, Motorhome, RV, and Bus Chassis Repairs"
-        ]
+        ],
+        "checked": "https://www.northernmobile.com/rv-motor-home-camper---bus-services",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1805,7 +1807,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Sabetti Body Shop is a locally owned and operated facility that has been repairing cars in Kent and surrounding Summit and Portage County communities of Stow, Hudson, Cuyahoga Falls, Munroe Falls, Tallmadge, Streetsboro and Ravenna for over 45 years."
-        ]
+        ],
+        "checked": "https://www.sabettibodyshop.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1833,7 +1837,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Ruff's RV Center is conveniently located near the areas of Cleveland, Pittsburgh, Erie and Akron."
-        ]
+        ],
+        "checked": "https://www.ruffsrvcenter.com/learn-more-about-us--info",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1891,7 +1897,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Welcome to General RV North Canton. Get directions, get in contact with us, or take a look at our current inventory of RVs for sale."
-        ]
+        ],
+        "checked": "https://generalrv.com/rv-dealer/north-canton-ohio",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1920,7 +1928,9 @@
         "coverage_quotes": [
           "Post's Traveland has been servicing RVs in Central Ohio since 1956.",
           "Serving Columbus since 1956"
-        ]
+        ],
+        "checked": "https://www.postrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1952,7 +1962,9 @@
         "coverage_quotes": [
           "Customers from Marion, Marysville, and the surrounding rural communities make us their regular service stop because they want a certified shop that knows these rigs well and turns work around without a long wait.",
           "Customers come from as far as Marion, Findlay, and Zanesville because they want a certified shop with technicians who actually know the brands they own."
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/ohio/columbus/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1980,7 +1992,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Turn to the professionals at Wendell’s Garage in Delaware, Ohio, serving motorhome owners throughout Delaware and surrounding counties, including customers in Delaware, Lewis Center, Powell, Sunbury, Galena, Westerville, Ostrander, Radnor, Marysville, Richwood, Prospect and Waldo."
-        ]
+        ],
+        "checked": "https://wendellsgarage.com/rv-service/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2008,13 +2022,15 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "I offer reliable mobile RV repair services, from Columbus, OH to Charleston, WV, and over to Morgantown, WV, ensuring your camper receives the attention it needs wherever you are."
-        ]
+        ],
+        "checked": "https://www.allstatervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Specialty RV Sales",
       "c": "Lancaster, OH",
-      "p": "(740) 652-1918",
+      "p": "(740) 475-5125",
       "u": "https://specialtyrvsales.com/service",
       "t": "center",
       "e": false,
@@ -2030,14 +2046,16 @@
       "region": "Columbus, OH",
       "spec": "RV service & repair",
       "evidence": {
-        "phone_quote": "(740) 652-1918 (+17406521918)",
+        "phone_quote": "(740) 475-5125",
         "type_quote": "All RV repair types plus professional parts and accessory installation, handled by RVIA-certified technicians so every repair meets the highest industry standards.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "509 South Broad Street",
           "Lancaster, OH 43130"
-        ]
+        ],
+        "checked": "https://specialtyrvsales.com/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2065,7 +2083,9 @@
         "coverage_quotes": [
           "1878 Ashland Rd.",
           "Mansfield, Ohio 44905"
-        ]
+        ],
+        "checked": "https://suburbanrvcenter.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2094,7 +2114,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Sparks Auto and RV is your answer for RV Service in Findlay, OH."
-        ]
+        ],
+        "checked": "https://www.sparksarv.com/Automotive-Services/RV-Service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2120,7 +2142,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Service Department of Bayshore RV Sales LLC"
-        ]
+        ],
+        "checked": "https://bayshorervsales.com/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2149,7 +2173,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are located on 715 South Sugar Street Celina, OH 45822. We do travel to local campgrounds near us for work also!"
-        ]
+        ],
+        "checked": "https://cruisingamericarvservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2182,7 +2208,9 @@
         "coverage_quotes": [
           "Our certified technicians bring the shop to you throughout Ohio's Vacationland.",
           "As a locally owned business, we prioritize the residents and visitors of Erie County above all else."
-        ]
+        ],
+        "checked": "https://longshiprv.com/areas-we-serve",
+        "audited": "2026-12-26"
       },
       "reg": "northwest-oh"
     }

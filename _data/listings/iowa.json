@@ -1014,7 +1014,11 @@
         "type_quote": "Recently expanded Services include our new Mobile RV Repair Van fully stocked with parts and tool to get most common repairs done right at the Campsite.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Buscher Bros RV is your North central Iowa headquarters for all your camping needs."
+        ],
+        "checked": "https://www.buscherbrosrv.com/parts-and-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1048,7 +1052,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "RV Service in Sheldon, Iowa"
-        ]
+        ],
+        "checked": "https://www.swrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1083,7 +1089,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "At Tri State Mobile RV Repair, our vision is to become the top choice for mobile RV repair services and mobile RV inspections in the Sioux Falls area."
-        ]
+        ],
+        "checked": "https://tristatemobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {

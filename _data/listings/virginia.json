@@ -125,13 +125,16 @@
       "region": null,
       "spec": "we do not service generators, engines, transmissions, tires, brakes or other chassis related components",
       "evidence": {
-        "checked": "https://www.radiusmobilerepair.com/contact",
+        "checked": "https://www.radiusmobilerepair.com/",
         "phone_quote": "(804) 920-7063",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Servicing Charlottesville, Richmond and surrounding areas primarily."
+        ],
         "type_quote": "Call or email RADIUS Mobile RV Repair today for your service and repair needs!",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       },
       "reg": "northern-va"
     },
@@ -523,11 +526,14 @@
       "evidence": {
         "checked": "https://williamsburgrvservice.com/",
         "phone_quote": "(757)-258-0232",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Williamsburg, VA"
+        ],
         "type_quote": "Complete RV Service from bumper to bumper.",
         "emergency_quote": "We offer 24-hour Emergency Services to keep you safe.",
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -726,11 +732,14 @@
       "evidence": {
         "checked": "https://www.petesrvmidatlantic.com/rv-service",
         "phone_quote": "Salem, VA 1259 E Main St Call Us: (540) 443-2017",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "RV Service in Virginia and Pennsylvania"
+        ],
         "type_quote": "We specialize in servicing everything from a pop-up to a 40 diesel pusher.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -793,7 +802,7 @@
       "n": "Blue Compass RV Danville",
       "c": "Ringgold, VA",
       "p": "434-799-8721",
-      "u": "https://new.bluecompassrv.com/locations/virginia/danville/service",
+      "u": "https://www.bluecompassrv.com/locations/virginia/danville/service",
       "t": "center",
       "e": false,
       "r": true,
@@ -812,39 +821,16 @@
       "region": "South Central Virginia",
       "spec": null,
       "evidence": {
-        "checked": "https://new.bluecompassrv.com/locations/virginia/danville/service",
+        "checked": "https://www.bluecompassrv.com/locations/virginia/danville/service",
         "phone_quote": "434-799-8721 (4347998721)",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "4170 South Boston Hwy, Ringgold, VA 24586"
+        ],
         "type_quote": "We offer a wide range of services from major repairs to minor maintenance, all performed by our factory-trained and certified technicians.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
-      }
-    },
-    {
-      "n": "Campers Inn RV of Fredericksburg",
-      "c": "Fredericksburg, VA",
-      "p": "540-602-2030",
-      "u": "https://www.campersinn.com/fredericksburg",
-      "t": "center",
-      "e": false,
-      "r": false,
-      "d": "Campers Inn RV of Fredericksburg is a full-service RV dealership in Fredericksburg, Virginia. Its RV Repair and Service Center supports all maintenance and repair needs with professionally certified technicians, and its Parts and Accessories Store is stocked for on-the-road needs. It is a member of the Priority RV Network, which gives priority emergency service and nationwide support. Service hours are Monday through Saturday.",
-      "g": [
-        "service center"
-      ],
-      "base": "Fredericksburg",
-      "areas": [],
-      "region": null,
-      "spec": null,
-      "evidence": {
-        "checked": "https://www.campersinn.com/fredericksburg",
-        "phone_quote": "1132 Richmond Hwy. | Fredericksburg, VA 22405 540-602-2030",
-        "coverage_quotes": [],
-        "type_quote": "Our RV Repair and Service Center is ready to support all your maintenance and repair needs with our highly trained and professionally certified technicians.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -902,7 +888,9 @@
         "coverage_quotes": [
           "Gloucester RV Sales and Service is a family owned business, selling new and preowned RV’s since 1978.",
           "Conveniently located in the Hayes section of Gloucester, VA, we’re just 10 minutes north of the Coleman Bridge."
-        ]
+        ],
+        "checked": "https://www.gloucesterrv.net/",
+        "audited": "2026-12-26"
       },
       "reg": "hampton-roads-va"
     },
@@ -934,7 +922,9 @@
         "coverage_quotes": [
           "Dodd RV & Marine of Yorktown and Dodd RV & Marine of Portsmouth are both ready to take on your worst collision damages.",
           "We honor all warranty work and favor any recalls."
-        ]
+        ],
+        "checked": "https://www.doddrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -963,7 +953,9 @@
         "coverage_quotes": [
           "We are proud to provide quality service in the Chesapeake area.",
           "If you want the job done right the first time call our department for RV service in Virginia."
-        ]
+        ],
+        "checked": "https://www.chesapeakervsolutions.com/service-repair-rvs-dealership--service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -992,7 +984,9 @@
         "coverage_quotes": [
           "You’re ready for a vacation but your RV or towable may not be! At West Service Center, our technicians are experienced in providing RV owners with quick and reliable repair and maintenance services.",
           "Whether you’re planning a weekend in Virginia Beach, passing through Suffolk, or starting your journey right here in Chesapeake, reliable RV repair and maintenance make all the difference."
-        ]
+        ],
+        "checked": "https://www.westservicecenterinc.com/services/rv-generator-service-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1020,7 +1014,9 @@
         "coverage_quotes": [
           "RV Fiberglass Repair",
           "4 Paint Booths Including Oversized Booth for Trucks, Boats, and RVs"
-        ]
+        ],
+        "checked": "https://carstruction.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1077,7 +1073,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Address: 2428 Hunting Horn Way, Virginia Beach, VA 23456"
-        ]
+        ],
+        "checked": "https://www.yourrvtech.net/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1105,7 +1103,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Coastal RV is a full service RV dealership located in Carrollton, Virginia (in close proximity to Hampton, Newport News, Suffolk, Chesapeake, Norfolk, Portsmouth and Richmond)."
-        ]
+        ],
+        "checked": "https://www.coastalrv.net/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1134,7 +1134,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Process Extended Warranties | Free Estimates | 24 Years of Experience"
-        ]
+        ],
+        "checked": "http://www.rvservicellc.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1164,7 +1166,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Welcome to Corbin's RV, we are a small locally owned business here to serve all of your automotive and motorhome needs in Fredericksburg, VA."
-        ]
+        ],
+        "checked": "https://corbinsrvofvirginia.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1196,7 +1200,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Based out of beautiful Page County, Virginia."
-        ]
+        ],
+        "checked": "https://www.blueridgerv.net/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1227,7 +1233,9 @@
         "coverage_quotes": [
           "We also do Virginia state inspections on trailers.",
           "Started in 1970, we are family owned business that seeks to give you the personal service and care that you need."
-        ]
+        ],
+        "checked": "https://www.dovescampersales.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1257,7 +1265,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "605 Trent Street NE, Norton, VA 24273"
-        ]
+        ],
+        "checked": "https://www.ventrosauto.com/rv-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1287,7 +1297,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Support before, during, and through the life of your RV!"
-        ]
+        ],
+        "checked": "https://www.5starrvservice.com/",
+        "audited": "2026-12-26"
       }
     }
   ]

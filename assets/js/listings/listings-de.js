@@ -22,7 +22,7 @@ window.RV_LISTINGS_DE = [
  },
  {  "n": "Parkview RV Center",  "c": "Smyrna, DE",  "p": "800-433-1348",  "u": "https://www.parkviewrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Parkview RV Center is an RV dealer in Smyrna, Delaware, providing RV service since 1968. Its service department has 10 full-service bays, each staffed by a certified technician, and offers after-hours drop-off. Its technicians are factory-trained and certified to work on all makes and models, and it handles factory-certified warranty work, extended service contracts and insurance work. It has earned recognition awards from Winnebago and RVIA.",  "g": [
    "service center"
-  ],  "base": "smyrna",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-de",  "id": "biz-08ca239881"
+  ],  "base": "smyrna",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-de",  "seen": "Dec 2026",  "id": "biz-08ca239881"
  },
  {  "n": "Delmarva RV Center",  "c": "Milford, DE",  "p": "302-212-4299",  "u": "https://www.delmarvarvcenter.com/rv-service-dover-de",  "t": "center",  "e": false,  "r": false,  "d": "Delmarva RV Center is an RV dealer service operation with two Delaware locations and a 12,000-square-foot service center. It provides RV service and repair near Dover with factory-trained technicians and advanced diagnostics. It handles preventive maintenance, appliance diagnostics and repair, plumbing and water systems, exterior sealant maintenance, walkaround inspections and insurance repairs and rebuilds. It services travel trailers, fifth wheels and motorhomes of any make or model.",  "g": [
    "service center"
@@ -36,7 +36,7 @@ window.RV_LISTINGS_DE = [
    "RV repair",
    "RV service",
    "dealer service"
-  ],  "base": "clayton",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-de",  "id": "biz-c296460895"
+  ],  "base": "clayton",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-de",  "seen": "Dec 2026",  "id": "biz-c296460895"
  },
  {  "n": "Double Deuces RV Roofing, Inc",  "c": "Newark, DE",  "p": "(302) 455-2937",  "u": "https://rvroof.com/locations/double-deuces-rv-roofing-newark/",  "t": "center",  "e": false,  "r": false,  "d": "RV roof repair and replacement shop in Newark, Delaware, using the FlexArmor polyurea roof system. Services listed include full RV roof replacement, leak detection and repair, camper roof sealant applications and preventative roof coatings. The page states the Newark location serves Wilmington, Middletown and northern Delaware.",  "g": [
    "RV repair",
@@ -44,14 +44,14 @@ window.RV_LISTINGS_DE = [
   ],  "base": "newark",  "areas": [
    "wilmington",
    "middletown"
-  ],  "region": null,  "spec": null,  "reg": "northern-de",  "id": "biz-3bc94f5c38"
+  ],  "region": null,  "spec": null,  "reg": "northern-de",  "seen": "Dec 2026",  "id": "biz-3bc94f5c38"
  },
  {  "n": "Forest River RV Delaware by Camping World",  "c": "Milford, DE",  "p": "(877) 351-8161",  "u": "https://rv.campingworld.com/dealer/forestriver-milford-delaware/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "RV dealership service department in Milford, Delaware, at 2210 Bay Road on Route 1. The service page states the shop provides complete service and repair for all RV types: diagnostics, repairs, routine maintenance and warranty work, including OEM and extended warranty coverage. RV performance and installation is listed as its own department at the location.",  "g": [
    "RV repair",
    "RV service",
    "dealer service",
    "warranty work"
-  ],  "base": "milford",  "areas": [],  "region": null,  "spec": null,  "reg": "southern-de",  "id": "biz-bdd2f8e3b6"
+  ],  "base": "milford",  "areas": [],  "region": null,  "spec": null,  "reg": "southern-de",  "seen": "Dec 2026",  "id": "biz-bdd2f8e3b6"
  },
  {  "n": "Boyd's Welding, Inc.",  "c": "Camden, DE",  "p": "(302) 697-9000",  "u": "http://www.boydswelding.com/mobile/trailer-hitches-for-sale.html",  "t": "center",  "e": false,  "r": false,  "d": "Boyd's Welding, Inc. is a welding and fabrication shop in Camden, Delaware, in business since 1973. Alongside crane service, trailer hitches and residential excavating it performs trailer repairs on utility, construction and RV trailers and handles trailer wiring. It stocks more than 300 trailer hitches and installs tow bars, fifth wheels and goosenecks. It lists Camden, Dover, Milford, Georgetown, Middletown, Seaford, Rehoboth and Smyrna among the areas it serves.",  "g": [
    "trailer repair",
@@ -81,6 +81,6 @@ window.RV_LISTINGS_DE = [
    "middletown",
    "hockessin",
    "smyrna"
-  ],  "region": null,  "spec": null,  "reg": "northern-de",  "id": "biz-b64411b552"
+  ],  "region": null,  "spec": null,  "reg": "northern-de",  "seen": "Dec 2026",  "id": "biz-b64411b552"
  }
 ];

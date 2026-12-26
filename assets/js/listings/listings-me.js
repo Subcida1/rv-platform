@@ -54,7 +54,7 @@ window.RV_LISTINGS_ME = [
    "roof",
    "plumbing",
    "electrical"
-  ],  "base": "portland",  "areas": [],  "region": "Greater Portland / Cumberland County",  "spec": null,  "reg": "southern-maine",  "id": "biz-bd790bd473"
+  ],  "base": "portland",  "areas": [],  "region": "Greater Portland / Cumberland County",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-bd790bd473"
  },
  {  "n": "Seacoast RVs Inc",  "c": "Saco, ME",  "p": "(207) 282-3511",  "u": "https://www.seacoastrv.com/rv-service",  "t": "center",  "e": true,  "r": false,  "d": "Maine RV dealer in Saco (established 1996) whose factory-trained technicians run a full service department for motor homes, travel trailers and fifth wheels, from preventative maintenance to emergency service at the shop or at the campsite. It offers pickup and delivery of the RV to and from the service center, including long-distance moves.",  "g": [
    "service center",
@@ -64,7 +64,7 @@ window.RV_LISTINGS_ME = [
    "electrical"
   ],  "base": "saco",  "areas": [
    "biddeford"
-  ],  "region": "Southern Maine / York County",  "spec": null,  "reg": "southern-maine",  "id": "biz-c037d9fe10"
+  ],  "region": "Southern Maine / York County",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-c037d9fe10"
  },
  {  "n": "Trailhead RV Services",  "c": "Bar Harbor, ME",  "p": "(314) 435-7414",  "u": "https://www.trailheadrvservices.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Seasonal mobile RV repair business serving Mount Desert Island and the surrounding Downeast area (June 1 to October 31) with NRVTA/RVTAA-certified technicians who come to the customer's location. Services include electrical, plumbing, appliance repair and roof maintenance, with emergency response available.",  "g": [
    "mobile tech",
@@ -72,7 +72,7 @@ window.RV_LISTINGS_ME = [
    "appliances",
    "roof",
    "plumbing"
-  ],  "base": null,  "areas": [],  "region": "Mount Desert Island / Downeast",  "spec": null,  "reg": "downeast-maine",  "id": "biz-09ff541dbe"
+  ],  "base": null,  "areas": [],  "region": "Mount Desert Island / Downeast",  "spec": "Works June 1 to October 31. Ask about dates when you call.",  "reg": "downeast-maine",  "seen": "Dec 2026",  "id": "biz-09ff541dbe"
  },
  {  "n": "Helping Hand RV Repair",  "c": "Bar Harbor, ME",  "p": "740-604-0810",  "u": "https://www.helpinghandrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile RV repair run by Steven Dixon, an electrical technician of 12+ years, who worked Bar Harbor and the surrounding area from May 21 to October 1, 2026. Services include preventative maintenance (ACs, water heaters, bearings), black/gray tank jetting, plumbing and electrical issues, emergency repairs, slide and awning work, and installations and replacements.",  "g": [
    "mobile tech",
@@ -95,21 +95,21 @@ window.RV_LISTINGS_ME = [
    "dealer service",
    "appliances",
    "winterizing"
-  ],  "base": null,  "areas": [],  "region": "Bangor area / Penobscot County (Holden)",  "spec": null,  "reg": "north-maine",  "id": "biz-1425d7ba46"
+  ],  "base": null,  "areas": [],  "region": "Bangor area / Penobscot County (Holden)",  "spec": null,  "reg": "north-maine",  "seen": "Dec 2026",  "id": "biz-1425d7ba46"
  },
  {  "n": "SR1 RV",  "c": "Turner, ME",  "p": "(207) 224-8444",  "u": "https://www.sr1rv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Employee-owned Maine RV dealership group (a division of SR1 Companies, formerly Scott's Recreation) with RV service at its Turner and Manchester stores. It staffs expert RV technicians and several indoor bays outfitted to fix most any issue, and takes service appointments through an online request form or by phone.",  "g": [
    "service center",
    "dealer service",
    "appliances",
    "roof"
-  ],  "base": null,  "areas": [],  "region": "Central Maine / Kennebec County (Turner & Manchester)",  "spec": null,  "reg": "central-maine",  "id": "biz-6aeea3e3b5"
+  ],  "base": null,  "areas": [],  "region": "Central Maine / Kennebec County (Turner & Manchester)",  "spec": null,  "reg": "central-maine",  "seen": "Dec 2026",  "id": "biz-6aeea3e3b5"
  },
  {  "n": "Call of the Wild RV Center",  "c": "Oxford, ME",  "p": "(207) 539-4410",  "u": "https://callofthewildrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Family-owned RV dealership in Oxford (since 1965) with a parts and service team that performs routine maintenance, seasonal service support and RV repairs, plus replacement parts. Its Customer for Life program includes priority service and annual inspection items performed at the dealership.",  "g": [
    "service center",
    "dealer service",
    "appliances",
    "roof"
-  ],  "base": null,  "areas": [],  "region": "Western Maine / Oxford County",  "spec": null,  "reg": "central-maine",  "id": "biz-523dd53087"
+  ],  "base": null,  "areas": [],  "region": "Western Maine / Oxford County",  "spec": null,  "reg": "central-maine",  "seen": "Dec 2026",  "id": "biz-523dd53087"
  },
  {  "n": "McCluskey's RV Center",  "c": "Presque Isle, ME",  "p": "(207) 762-1721",  "u": "http://www.mccluskeys.com/",  "t": "center",  "e": false,  "r": false,  "d": "Northern Maine's family-owned RV center on Houlton Road in Presque Isle (established 1946), selling a full line of RVs and supplying expert parts and service for a wide range of leading RV brands including Columbus, Cruise Lite, Sabre, Salem, Sierra, Vibe and Villa Estate.",  "g": [
    "service center",
@@ -124,14 +124,14 @@ window.RV_LISTINGS_ME = [
    "roof",
    "appliances",
    "electrical"
-  ],  "base": null,  "areas": [],  "region": "Southern Maine / York County (Lebanon)",  "spec": null,  "reg": "southern-maine",  "id": "biz-45f898029a"
+  ],  "base": null,  "areas": [],  "region": "Southern Maine / York County (Lebanon)",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-45f898029a"
  },
- {  "n": "Airstream of Scarborough",  "c": "Scarborough, ME",  "p": "207-510-2250",  "u": "https://www.airstreamofscarborough.com/",  "t": "center",  "e": false,  "r": false,  "d": "Airstream, Mercedes-Benz and Sprinter dealership on US Route 1 in Scarborough with a full service department. As an authorized Mercedes-Benz dealership it can service the RV portion of an Airstream as well as the chassis, electronics and powertrain, including warranty items.",  "g": [
+ {  "n": "Airstream of Scarborough",  "c": "Scarborough, ME",  "p": "207-510-2250",  "u": null,  "t": "center",  "e": false,  "r": false,  "d": "Airstream, Mercedes-Benz and Sprinter dealership on US Route 1 in Scarborough with a full service department. As an authorized Mercedes-Benz dealership it can service the RV portion of an Airstream as well as the chassis, electronics and powertrain, including warranty items.",  "g": [
    "service center",
    "dealer service",
    "chassis",
    "appliances"
-  ],  "base": null,  "areas": [],  "region": "Greater Portland / Cumberland County (Scarborough)",  "spec": null,  "reg": "southern-maine",  "id": "biz-f2388fd71f"
+  ],  "base": null,  "areas": [],  "region": "Greater Portland / Cumberland County (Scarborough)",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-f2388fd71f"
  },
  {  "n": "Northeast Transmission",  "c": "Biddeford, ME",  "p": "(207) 282-4039",  "u": "https://www.northeasttransmission.net/rv-repair",  "t": "center",  "e": true,  "r": false,  "d": "Biddeford repair shop with a dedicated RV repair line covering slide-out repair, awning repair and replacement, roof inspection and repair, RV bodywork and collision repair, chassis work (engines, transmissions, brakes, suspension, tires), HVAC, electrical diagnostics, plumbing and appliances. It advertises emergency repairs, heavy-duty RV service repairs and routine pre-trip maintenance on gas or diesel motorhomes.",  "g": [
    "service center",
@@ -139,13 +139,13 @@ window.RV_LISTINGS_ME = [
    "chassis",
    "collision and body",
    "appliances"
-  ],  "base": "biddeford",  "areas": [],  "region": "Southern Maine / York County (Biddeford)",  "spec": null,  "reg": "southern-maine",  "id": "biz-9a9668e4f5"
+  ],  "base": "biddeford",  "areas": [],  "region": "Southern Maine / York County (Biddeford)",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-9a9668e4f5"
  },
  {  "n": "Mel's Mobile RV Repair",  "c": "Wells, ME",  "p": "877-635-7787",  "u": "https://melsmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mel's Mobile RV Repair is an on-site RV repair business in the Wells, Maine area that performs work at the customer's home, campsite or storage unit. Services cover maintenance, repairs and upgrades including awnings, water heaters, furnaces, refrigerators and air conditioners. Appointments are by request and the page states it is heavily booked with delayed response times.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "wells",  "areas": [],  "region": null,  "spec": null,  "reg": "southern-maine",  "id": "biz-82100be2cf"
+  ],  "base": "wells",  "areas": [],  "region": null,  "spec": "In Wells April through November, and in Venice, Florida, in January and February.",  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-82100be2cf"
  },
  {  "n": "J&M Camper & Marine",  "c": "Augusta, ME",  "p": "207-623-4047",  "u": "https://www.jmcamper.com/Service/Service-Department",  "t": "center",  "e": false,  "r": false,  "d": "J&M Camper & Marine is an RV, boat and personal watercraft dealership in Augusta, Maine, described as a family business since 1967. Its service department takes recreational vehicle repair and service work through a service request form and by phone, and it also has a parts department. Repair work is done at the shop.",  "g": [
    "service center",
@@ -158,6 +158,6 @@ window.RV_LISTINGS_ME = [
    "dealer service",
    "mobile tech",
    "RV repair"
-  ],  "base": "bangor",  "areas": [],  "region": null,  "spec": null,  "reg": "north-maine",  "id": "biz-9ea58dc6a3"
+  ],  "base": "bangor",  "areas": [],  "region": null,  "spec": null,  "reg": "north-maine",  "seen": "Dec 2026",  "id": "biz-9ea58dc6a3"
  }
 ];

@@ -1051,7 +1051,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "To set up an appointment with our amazing technicians here at Campers Unlimited, feel free to stop by any of our locations in Gadsden, Oxford and Chattanooga or fill out the short form on our website."
-        ]
+        ],
+        "checked": "https://www.campersunlimited.net/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1079,7 +1081,9 @@
         "coverage_quotes": [
           "Get back on the road quickly with expert repairs, maintenance, and specialty RV work—right here in Cullman, AL.",
           "As a Cullman-based business, we offer personalized service and support to our community and travelers alike."
-        ]
+        ],
+        "checked": "https://daughertyauto.com/rv-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1137,7 +1141,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We Come To You! Serving West And Central Alabama. Also Serving Parts Of East Mississippi."
-        ]
+        ],
+        "checked": "https://www.anytimemobilerv.com/",
+        "audited": "2026-12-26"
       }
     },
     {

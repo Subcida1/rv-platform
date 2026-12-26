@@ -559,7 +559,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Fair posted prices on every RV. Kearney, Nebraska."
-        ]
+        ],
+        "checked": "https://www.masonrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -594,7 +596,9 @@
           "Located in Norfolk, Nebraska",
           "Red 10 RV is conveniently located near the areas of O'Neill, Columbus, Sioux City, and Yankton.",
           "Do you need your RV serviced? We provide both on-site RV Service as well as a Mobile RV Service where we come to you!"
-        ]
+        ],
+        "checked": "https://www.midwestcampers.com/red-ten",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -652,7 +656,9 @@
         "roadside_quote": "Hitch and Trailer Services: Installation and repair of hitches, along with axle, brake, and wheel inspections.",
         "coverage_quotes": [
           "Bob Stahla Homes 4030 E Us Hwy 30 Grand Island, NE 68801"
-        ]
+        ],
+        "checked": "https://www.bobstahlahomes.net/rv-sales--service.html",
+        "audited": "2026-12-26"
       }
     },
     {

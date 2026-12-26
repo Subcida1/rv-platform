@@ -123,11 +123,14 @@
       "evidence": {
         "checked": "https://wilcoxrv.com/",
         "phone_quote": "Call : (479) 280-9136",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "2703 South Boulder Ave Russellville, AR 72801"
+        ],
         "type_quote": "We're a Full-Service RV Maintenance & Repair Company",
         "emergency_quote": "24/7 Mobile Emergency Service",
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -410,11 +413,14 @@
       "evidence": {
         "checked": "https://www.nicksrv.com/",
         "phone_quote": "Call us: (870) 772-6194",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "4813 Parkway Dr, Texarkana, AR 71854-1139"
+        ],
         "type_quote": "We offer top quality, fully certified repairs, winterizing and maintenance on most models of RVs and trucks.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -436,11 +442,14 @@
       "evidence": {
         "checked": "https://www.roetzelrv.com/",
         "phone_quote": "Call us at 501-268-7694.",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Searcy, AR 72143, US"
+        ],
         "type_quote": "Additionally, Roetzel RV takes pride in delivering excellent quality repair service on your motorhomes, 5th wheels and travel trailers, including insurance claims, general maintenance, roof replacement, appliance repair, and so much more.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -544,11 +553,14 @@
       "evidence": {
         "checked": "https://hjmrvr.com/",
         "phone_quote": "(501) 413-4350",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "22 Gettysburg N, Cabot, AR 72023"
+        ],
         "type_quote": "Expert mobile RV repair services focused on family journeys and adventure awaits you.",
         "emergency_quote": "Emergency Repairs",
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -600,11 +612,14 @@
       "evidence": {
         "checked": "https://midamericacollision.com/campers-and-rvs",
         "phone_quote": "501-276-0563",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "778 Mid America Blvd, Hot Springs, AR 71913, US"
+        ],
         "type_quote": "We have dedicated service techs with over 10 years of experience in camper and RV repair",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -659,11 +674,14 @@
       "evidence": {
         "checked": "https://rockyridgerv.com/service",
         "phone_quote": "AR Van Buren (479) 339-3958 (4793393958)",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "(479) 457-7285 in Van Buren (one of eight dealerships)"
+        ],
         "type_quote": "Rocky Ridge RV's Service Department is staffed with certified RV technicians who are dedicated to making sure your camper is ready for your next adventure.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -686,11 +704,14 @@
       "evidence": {
         "checked": "https://www.wheelsrv.net/rv-service",
         "phone_quote": "(479) 306-5555",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "1358 W Henri De Tonti Blvd, Springdale, AR 72762"
+        ],
         "type_quote": "Wheels RV has a full service department with 8 bays and 10 service technicians, each with a different specialty.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -712,11 +733,14 @@
       "evidence": {
         "checked": "https://happydaysrvsales.com/",
         "phone_quote": "Call Us 479-968-6759",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Happy Days RV Sales and Service started in 1989 right here in Russellville, Arkansas"
+        ],
         "type_quote": "Our Service RV Department can fix most anything! We are a full-service RV maintenance and repair shop.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -759,7 +783,7 @@
       "n": "Little Rock Coaches",
       "c": "Little Rock, AR",
       "p": "501-248-1022",
-      "u": "https://littlerockcoaches.com/",
+      "u": "https://littlerockcoaches.com/coach-and-rv-repair-services/",
       "t": "both",
       "e": false,
       "r": true,
@@ -775,13 +799,16 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "checked": "https://www.littlerockcoaches.com/coach-rv-services/",
+        "checked": "https://littlerockcoaches.com/coach-and-rv-repair-services/",
         "phone_quote": "Call: 501-248-1022",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "3100 Interstate 30 Little Rock, AR 72206"
+        ],
         "type_quote": "We specialize in taking care of RVs, Campers, and Coaches.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -817,7 +844,9 @@
         "roadside_quote": "Yes. We work on RVs at homes, storage lots, campgrounds, and roadside.",
         "coverage_quotes": [
           "Our service area includes Little Rock, North Little Rock, Maumelle, Sherwood, Jacksonville, Bryant, Benton, Alexander, Scott, and Wrightsville."
-        ]
+        ],
+        "checked": "https://littlerockmobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -841,7 +870,11 @@
         "type_quote": "At Precision RV, we bring over 20 years of hands-on experience to keeping your home-on-wheels safe, comfortable, and ready for adventure.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "118 Younes Drive Harrison Ark"
+        ],
+        "checked": "https://precisionrvharrison.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -865,7 +898,11 @@
         "type_quote": "Clay's Mobile RV Service has the equipment and expertise to repair and maintain your recreational vehicle.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Offering 24 hour emergency services covering all of Arkansas"
+        ],
+        "checked": "https://www.claysmobilervs.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -894,7 +931,9 @@
         "roadside_quote": "Whether you're stuck on the side of the road or need emergency services, we can help.",
         "coverage_quotes": [
           "That's why Todd's Mobile RV Repair offers 24/7 on-the-go repair services for Hot Springs, AR and surrounding areas."
-        ]
+        ],
+        "checked": "https://toddsmobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -918,7 +957,11 @@
         "type_quote": "When you need RV service and parts, contact Ideal RV, family-owned since 1971.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Ideal RV Center is a full service RV dealership located in the heart of the Ozark Mountains, Mountain Home, Arkansas."
+        ],
+        "checked": "https://www.idealrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -952,7 +995,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Springdale RV Center serves the Springdale, Fayetteville, Rogers, Bentonville, Siloam Springs, Tontitown, and surrounding areas."
-        ]
+        ],
+        "checked": "https://www.springdalervcenter.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -986,7 +1031,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Moix RV Supercenter is proud to provide quality service to the areas of Little Rock, Sherwood, Jacksonville, and Conway."
-        ]
+        ],
+        "checked": "https://www.moixrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1010,7 +1057,11 @@
         "type_quote": "If you need some work done on your RV, we at Airstream of Arkansas are able to help get it back into working order so you can get back on the road.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "800 North Creek Drive Conway, AR 72032"
+        ],
+        "checked": "https://www.airstreamofarkansas.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1036,7 +1087,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "we are here to serve the Greer's Ferry Lake area."
-        ]
+        ],
+        "checked": "https://www.jmsbmobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1060,7 +1113,11 @@
         "type_quote": "RV Service & Repairs in Russellville AR",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Professional RV service and repairs in Russellville, AR."
+        ],
+        "checked": "https://www.nicecampers.com/rv-service",
+        "audited": "2026-12-26"
       }
     }
   ]

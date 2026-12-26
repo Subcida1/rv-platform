@@ -132,11 +132,14 @@
       "evidence": {
         "checked": "https://www.parkviewrv.com/rv-service",
         "phone_quote": "800-433-1348",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "5511 Dupont Pkwy. Smyrna, DE 19977"
+        ],
         "type_quote": "At Parkview RV Center we work hard to provide the best RV service in the area and our goal is the complete satisfaction of our customers.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -194,7 +197,11 @@
         "type_quote": "We've built our business on providing top quality RV service for many years.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Clayton, DE 19938"
+        ],
+        "checked": "https://www.alexanderrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -224,7 +231,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our Newark location proudly serves RV owners in Wilmington, DE, Middletown, DE, Elkton, MD, and throughout Northern Delaware."
-        ]
+        ],
+        "checked": "https://rvroof.com/locations/double-deuces-rv-roofing-newark/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -253,7 +262,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We provide complete service and repair for all RV types. Diagnostics, repairs, routine maintenance, warranty, and more — we identify and address common and unexpected RV maintenance needs. Contact us to set up an appointment."
-        ]
+        ],
+        "checked": "https://rv.campingworld.com/dealer/forestriver-milford-delaware/rv-service-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -325,7 +336,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We serve a 100-mile area in Castle County."
-        ]
+        ],
+        "checked": "https://hitchandtrailerpartsbear.com/",
+        "audited": "2026-12-26"
       }
     }
   ]

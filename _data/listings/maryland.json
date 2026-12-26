@@ -282,11 +282,14 @@
       "evidence": {
         "checked": "https://www.leosrv.com/rv-service",
         "phone_quote": "(800) 559-4793",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "729 State Route 3 N Gambrills, MD 21054"
+        ],
         "type_quote": "Service / Repair Facility for RV's, Motorhomes and Trailers — Your service minded dealer for over 40 years",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -679,11 +682,14 @@
       "evidence": {
         "checked": "https://www.beckleysrvs.com/rv-service",
         "phone_quote": "800-424-2267",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Serving RV owners throughout Maryland and Pennsylvania."
+        ],
         "type_quote": "Whether you're preparing for your next camping trip or maintaining your RV between adventures, Beckley's RVs provides professional service, repairs, and maintenance to help keep you on the road.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -714,7 +720,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving the Baltimore Area with reliable RV Service, Repair, Customization, Parts and Trailer Rentals - WE DO IT ALL!"
-        ]
+        ],
+        "checked": "https://www.customcoachonline.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -743,7 +751,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving Glen Burnie and servicing all RV types and trailers."
-        ]
+        ],
+        "checked": "https://www.mdauto.com/glen-burnie-auto-services/rv-repair-and-services-in-glen-burnie-md",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -772,7 +782,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Located in Linthicum Heights and convenient to all the highways in the area, our shop makes it easy to get motorhome and RV repairs in Baltimore."
-        ]
+        ],
+        "checked": "https://lftruckrepair.com/services/rv-motor-home-repair/baltimore-md/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -800,7 +812,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving RV owners throughout 21157 and surrounding areas, our team, led by Dave Wastler, has the knowledge and hands-on experience to tackle even the most complex RV repairs."
-        ]
+        ],
+        "checked": "https://wastlerautoservice.com/services/motorhome-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -826,7 +840,11 @@
         "type_quote": "We want to help make the process easier at Cranberry Auto Service Center, and we do that through our comprehensive RV repair service.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "404 Lucabaugh Mill Road Westminster, MD, 21157"
+        ],
+        "checked": "https://cranberryautoservice.com/rv-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -853,7 +871,11 @@
         "type_quote": "Gas or diesel, big or small, we repair and maintain brake systems, engines, transmissions, tires, suspensions, pumps, and electronics on all RVs.",
         "emergency_quote": "Emergency Repairs: Have an issue while traveling? Count on our team to get you back on the road quickly and safely.",
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "At John Kent Auto and Truck Service in Annapolis"
+        ],
+        "checked": "https://johnkentautoandtruck.com/services/rv-service-repairs",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -881,7 +903,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our primary service area is the DMV: Washington DC, Maryland and Virginia."
-        ]
+        ],
+        "checked": "https://atelbus.com/vehicles/rv-motorhome-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -928,7 +952,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Butler Collision Center in Rockville, MD is conveniently accessible from all areas of Montgomery County including Clarksburg, Chevy Chase, Takoma Park, Wheaton, Silver Spring, Damascus, Derwood, Darnestown, Laytonsville, Poolesville, Ashton, Montgomery Village, Bethesda, Aspen Hill, Germantown, Olney, Gaithersburg, and Potomac."
-        ]
+        ],
+        "checked": "https://butler-collisioncenter.com/services/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -954,7 +980,11 @@
         "type_quote": "Gas or diesel, big or small, we repair and maintain brake systems, engines, transmissions, tires, suspensions, pumps, and electronics on all RVs.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "12300 Old Baltimore Pike, Beltsville, MD"
+        ],
+        "checked": "https://millerfleetservice.com/services/rv-service-repairs",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -980,7 +1010,11 @@
         "type_quote": "K & K Automotive provides RV repair and service for eligible RVs in Frederick, MD.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "K & K Automotive provides RV repair and service for eligible RVs in Frederick, MD."
+        ],
+        "checked": "https://www.knkauto.com/rv-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1016,7 +1050,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Fountaindale Auto Center offers comprehensive RV repair and inspection services to motorists in Frederick, MD and surrounding areas including: Middletown, Myersville, Hagerstown, Thurmont, Walkersville, Urbana, New Market, and Brunswick."
-        ]
+        ],
+        "checked": "https://www.fountaindaleautocenter.com/recreational-vehicle-rv-repair-frederick-md/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1068,7 +1104,11 @@
         "type_quote": "ECONOMY RVS offers the products and services you'll need to make your camping experience a positive one.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "is conveniently located on Route 5 in Mechanicsville, MD."
+        ],
+        "checked": "https://www.economyrvs.com/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1110,7 +1150,9 @@
         "roadside_quote": "24hr Roadside Assistance: 240-299-0258",
         "coverage_quotes": [
           "Beltway Truck and Tire provides the best in motor home, RV, 5th wheel and travel trailer maintenance & repair on the mid-Atlantic coast."
-        ]
+        ],
+        "checked": "http://www.beltwaytruckandtire.biz/motor-home---rv-repair-services.html",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1136,7 +1178,11 @@
         "type_quote": "There’s no better choice than Ashten's Total Auto Care for RV services and repairs in Waldorf and surrounding area(s).",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "11725 Bad Dog Alley, Waldorf, MD 20601"
+        ],
+        "checked": "https://www.ashtentotalauto.com/services/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1168,7 +1214,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving Capitol Heights and Waldorf Areas, Upper Marlboro, MD, Kettering, MD, District Heights, MD, and beyond."
-        ]
+        ],
+        "checked": "https://q3repair.com/services/rv-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1198,7 +1246,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "located 10 min from ocean city"
-        ]
+        ],
+        "checked": "https://centuryrvrepair.com/",
+        "audited": "2026-12-26"
       }
     }
   ]

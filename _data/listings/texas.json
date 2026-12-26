@@ -3564,10 +3564,13 @@
       "evidence": {
         "checked": "https://compassconversions.com/",
         "phone_quote": "Schedule an appointment with us today by calling 254-771-9909",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Compass Conversions in Temple, Texas works hard to give all our clients top-tier service."
+        ],
         "type_quote": "Compass Conversions in Temple, Texas works hard to give all our clients top-tier service",
         "emergency_quote": null,
-        "roadside_quote": null
+        "roadside_quote": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -3769,7 +3772,11 @@
       "evidence": {
         "checked": "https://sanantoniomobilervrepair.com/",
         "type_quote": "We provide fast, convenient, and affordable RV repair across San Antonio and the Hill Country. Our 100% mobile service means no towing, no shop wait times",
-        "mobile_quote": "We come to your driveway, campground, storage lot, or roadside"
+        "mobile_quote": "We come to your driveway, campground, storage lot, or roadside",
+        "coverage_quotes": [
+          "Proudly serving San Antonio and the Hill Country."
+        ],
+        "audited": "2026-12-26"
       }
     },
     {
@@ -3886,7 +3893,11 @@
       "evidence": {
         "checked": "https://rgvrvrepair.com/",
         "type_quote": "RGV RV Repair brings detail-focused mobile RV service across the Rio Grande Valley. From diagnostics and appliance repair to roof leaks, slide-outs, electrical problems, and inspections,",
-        "mobile_quote": "RGV RV Repair brings detail-focused mobile RV service across the Rio Grande Valley."
+        "mobile_quote": "RGV RV Repair brings detail-focused mobile RV service across the Rio Grande Valley.",
+        "coverage_quotes": [
+          "Hidalgo County, Texas serving RV owners across the RGV."
+        ],
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4039,7 +4050,9 @@
         "coverage_quotes": [
           "Houston RV repair offers a full variety of repairs for all motorhomes and travel trailers from bumper to bumper.",
           "We are a certified Norcold dealer Certified Crazy Roof Seal Dealer and an Onan certified repair facility."
-        ]
+        ],
+        "checked": "https://www.houstonrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4066,7 +4079,9 @@
         "coverage_quotes": [
           "Houston Mobile RV helps all kinds of clients within South Houston, Texas.",
           "This includes air conditioning, plumbing, awning, and electrical repair for your RV."
-        ]
+        ],
+        "checked": "https://www.houstonmobilerv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4094,7 +4109,9 @@
         "coverage_quotes": [
           "Big Star RVs proudly serves RV owners throughout Greater Houston and surrounding communities with repair, roof repair, water damage restoration, maintenance, sales, and consignment.",
           "Big Star RVs serves RV owners across the Greater Houston area, including The Woodlands, Katy, Cypress, Spring, Conroe, Sugar Land, Pearland, Tomball, and League City."
-        ]
+        ],
+        "checked": "https://bigstarrvs.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4122,7 +4139,9 @@
         "coverage_quotes": [
           "Top Choice RV has been in the RV industry for over a decade dealing with Motorhomes, Travel Trailer & 5th Wheels.",
           "4611 Spring Cypress Rd Spring, TX 77388"
-        ]
+        ],
+        "checked": "https://www.houstonrvservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4177,7 +4196,9 @@
         "coverage_quotes": [
           "O'Daniel's Garage has been in Baytown, Texas since 1989.",
           "We provide comprehensive auto and RV repair services to drivers in the Baytown area."
-        ]
+        ],
+        "checked": "https://odanielsgarageandrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4230,7 +4251,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Family-owned RV Repair Shop in Pearland, Texas"
-        ]
+        ],
+        "checked": "https://quality1strv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4257,7 +4280,9 @@
         "coverage_quotes": [
           "We come to you! Save time and effort by having repairs done at your location.",
           "From emergency repairs to routine maintenance, we've got you covered."
-        ]
+        ],
+        "checked": "https://www.certifiedrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4292,7 +4317,7 @@
       "n": "Katy RV Repair",
       "c": "Houston, TX",
       "p": "(713)819-6000",
-      "u": "https://katyrvrepair.com/",
+      "u": null,
       "t": "center",
       "e": false,
       "r": false,
@@ -4312,7 +4337,9 @@
         "coverage_quotes": [
           "We focus on quality, service, and getting your RV repaired fast.",
           "Be it a full diagnostic of your recreational vehicle prior to your big road trip or a professional service, We have the knowledge, experience, and commitment to excellence to provide you with the timely, effective, and cost-friendly RV services you desire, without breaking the bank."
-        ]
+        ],
+        "audited": "2026-12-26",
+        "note": "Link removed 2026-12-26: the site shows only \"Website Suspended\"."
       }
     },
     {
@@ -4339,7 +4366,9 @@
         "coverage_quotes": [
           "About Atascocita Rv Sales Is Here To Help U Find That Perfect Rv In Your Budget You Have Bin Looking For We Sell New And Pre-Owned Rv's Motorhomes Fifth Wheels.",
           "3010 Atascocita Road, Humble TX 77396"
-        ]
+        ],
+        "checked": "https://atascocitarvsales.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4366,7 +4395,9 @@
         "coverage_quotes": [
           "Our mobile RV repair service covers Liberty County and beyond, bringing professional expertise directly to your location.",
           "Cleveland, TX Liberty County • Livingston • Splendora • Dayton"
-        ]
+        ],
+        "checked": "https://www.serenitypinesrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4394,7 +4425,9 @@
         "coverage_quotes": [
           "In addition to our full-service RV maintenance department, Ron Hoover RV in West Houston, TX proudly offers professional RV body shop and collision repair services.",
           "Our Katy location is fully equipped to handle everything from minor cosmetic repairs to major structural body work."
-        ]
+        ],
+        "checked": "https://www.ronhooverrvs.com/rv-service-parts-in-west-houston-tx",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4422,7 +4455,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Your diesel pusher, class a gas, class b, class c, travel trailers, 5th wheels, tent campers and toy haulers will always receive the best of care by our Master Craftsmen here at Vogt RV Centers."
-        ]
+        ],
+        "checked": "https://www.vogtrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4450,7 +4485,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We service all makes and models of RV's, not just the ones we sell."
-        ]
+        ],
+        "checked": "https://www.unitedrv.com/rv-services",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4479,7 +4516,9 @@
         "coverage_quotes": [
           "We Offer Mobile RV Services!",
           "Serving DFW and surrounding areas: Burleson, Glen Rose, Granbury, Fort Worth, Mansfield, Arlington, and everywhere close by!"
-        ]
+        ],
+        "checked": "https://www.dfwrvcenter.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4506,7 +4545,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our dealership offers a wide variety of new and used recreational vehicles, as well as parts and accessories."
-        ]
+        ],
+        "checked": "https://www.texasrvguys.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4534,7 +4575,9 @@
         "roadside_quote": "we come directly to your driveway, campground, or roadside anywhere across North Texas",
         "coverage_quotes": [
           "From Dallas, Plano, Garland, Irving, Richardson, and Mesquite to Carrollton, Grand Prairie, Arlington, Frisco, McKinney, Allen, and Rockwall, our team is always on the move, keeping North Texas RVers on the road."
-        ]
+        ],
+        "checked": "https://mobilervrepairofdallas.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4561,7 +4604,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "1025 S. Jupiter Rd. Garland, TX 75042"
-        ]
+        ],
+        "checked": "https://www.pdsmobilervservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4589,7 +4634,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Proudly based in Burleson, TX, and serving a wide 80-mile surrounding radius."
-        ]
+        ],
+        "checked": "https://ratliffsmobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4616,7 +4663,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are the experts at RV Repair AND Mobile RV Repair!"
-        ]
+        ],
+        "checked": "https://firstcallmobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4642,7 +4691,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "2203 Tin Top Road Weatherford, TX 76087"
-        ]
+        ],
+        "checked": "https://www.rvworldweatherfordtx.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4669,35 +4720,43 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Keeping Your RV Adventures on Track"
-        ]
+        ],
+        "checked": "https://blueskiesrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Wampler's RV Repair",
-      "c": "Terrell, TX",
+      "c": "Scurry, TX",
       "p": "469-595-9590",
       "u": "https://wamplersrvrepair.com/",
       "t": "center",
       "e": false,
       "r": false,
-      "d": "Family-owned RV repair shop on Amelia Way in Terrell, east of Dallas. With over 35 years of collision repair experience it handles collision repair, water damage, roof replacement, general maintenance, manufacturer-authorized appliance repair, electrical, plumbing, hydraulic leveling, slide-outs and awnings.",
+      "d": "Family-owned RV repair shop now based in Scurry, southeast of Dallas. With over 35 years of collision repair experience it handles collision repair, water damage, roof replacement, general maintenance, manufacturer-authorized appliance repair, electrical, plumbing, hydraulic leveling, slide-outs and awnings.",
       "g": [
         "rv service center",
         "bodywork"
       ],
-      "base": "Terrell",
-      "areas": [],
+      "base": null,
+      "areas": [
+        "Terrell"
+      ],
       "region": "Dallas-Fort Worth, TX",
-      "spec": "RV collision and general repair",
+      "spec": "RV collision and general repair. Moved from Terrell, so call for the address.",
       "evidence": {
-        "phone_quote": "Brad Wampler Owner: 469-595-9590 (4695959590)",
+        "phone_quote": "469-595-9590",
         "type_quote": "With over 35 years of collision repair experience, we can guarantee you'll be looking back to factory in no time.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "8007 Amelia Way, Terrell, Texas 75160, United States"
-        ]
-      }
+          "Now based out of Scurry, TX",
+          "Based out of Scurry, Texas"
+        ],
+        "checked": "https://wamplersrvrepair.com/",
+        "audited": "2026-12-26"
+      },
+      "reg": "dfw"
     },
     {
       "n": "BlueBonnet RV & Trailer Repair",
@@ -4724,7 +4783,9 @@
         "roadside_quote": "Roadside Assist",
         "coverage_quotes": [
           "Service Area: Greater Dallas / Fort Worth area."
-        ]
+        ],
+        "checked": "https://bluebonnetrvandtrailerrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4751,7 +4812,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "3812-A Eden Road South Kennedale, TX 76060"
-        ]
+        ],
+        "checked": "https://aactionrvrepairs.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4779,7 +4842,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are located off of I-35 approximately 40 minutes south of either Forth Worth and Dallas and approximately one hour North of Waco, TX."
-        ]
+        ],
+        "checked": "https://www.crosscountryrvsolutions.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4806,7 +4871,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our central location in Alvarado provides easy access for RV owners throughout the Dallas-Fort Worth area and beyond."
-        ]
+        ],
+        "checked": "https://www.qualityrvsolutions.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4834,7 +4901,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are located in McKinney, TX and service the surrounding areas such as Allen, Anna, Blue Ridge, Celina, Fairview, Farmersville, Frisco, Gunter, Lavon, Little Elm, Lucas, Melissa, Plano, Princeton, Prosper, The Colony, Van Alstyne, and Wylie."
-        ]
+        ],
+        "checked": "https://www.swiftfixrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4862,7 +4931,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "11399 US-380 W, Krum, TX 76249"
-        ]
+        ],
+        "checked": "https://patriotsrvservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4889,7 +4960,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "2401 Worthington Dr Ste. 124 Denton, TX 76207"
-        ]
+        ],
+        "checked": "https://dfwrvroof.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4916,7 +4989,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We serve the entire DFW Metroplex including Garland, Plano, Richardson, Dallas, Rowlett and Rockwall with auto body and paint repairs."
-        ]
+        ],
+        "checked": "https://www.qualitycollisionrepaircenter.com/motor-coach-repair.html",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4943,7 +5018,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "RV Service in Sulphur Springs, Rockwall, Wylie, Rowlett and Greenville area"
-        ]
+        ],
+        "checked": "https://texasrvservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4971,7 +5048,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our shop at 124 Industrial Drive in Sherman is easy to reach from US-75 and serves RV owners from Denison, Whitesboro, Pottsboro, Bonham, Gainesville, and across the DFW metroplex."
-        ]
+        ],
+        "checked": "https://texomaclassics.com/services/rv-restoration",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4999,7 +5078,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "2900 Frontier Park Circle Fort Worth, TX 76177"
-        ]
+        ],
+        "checked": "https://elitervpros.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5026,7 +5107,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Trained techs come out to your location to get your RV in excellent condition!"
-        ]
+        ],
+        "checked": "https://goodolboysrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5054,7 +5137,9 @@
         "roadside_quote": "RV Roadside Assistance",
         "coverage_quotes": [
           "We provide Mobile RV Repair and Services as well as RV Pre-Buy Inspections throughout the Dallas/Fort Worth Metroplex in the following cities:"
-        ]
+        ],
+        "checked": "https://mobilerepairspecialists.com/",
+        "audited": "2026-12-26"
       },
       "reg": "dfw"
     },
@@ -5082,7 +5167,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Quality RV repair, maintenance, inspections, and detailing services available."
-        ]
+        ],
+        "checked": "https://completervservices.com/",
+        "audited": "2026-12-26"
       },
       "reg": "dfw"
     },
@@ -5139,7 +5226,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We’ve been serving the greater Dallas Fort Worth area since 2005."
-        ]
+        ],
+        "checked": "https://allrvtexas.com/",
+        "audited": "2026-12-26"
       },
       "reg": "dfw"
     },
@@ -5167,7 +5256,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We proudly serve RV owners in Dallas, Fort Worth, Denton, and surrounding areas, working with most insurance and warranty providers."
-        ]
+        ],
+        "checked": "https://www.rvfixin.com/",
+        "audited": "2026-12-26"
       },
       "reg": "dfw"
     },
@@ -5197,7 +5288,9 @@
         "coverage_quotes": [
           "Don't put your Motorhome or RV repairs into just anyone's hands. Trust Boerne RV to to do the job right the first time.",
           "Contact Boerne RV for all of your next RV needs:"
-        ]
+        ],
+        "checked": "https://www.boernerv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5225,7 +5318,9 @@
         "coverage_quotes": [
           "Located in Boerne, Texas",
           "Servicing most of the Texas Hill Country and San Antonio area"
-        ]
+        ],
+        "checked": "https://hcmrvs.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5254,7 +5349,9 @@
         "coverage_quotes": [
           "New Braunfels, Canyon Lake, Spring Branch, Seguin, Schertz, Austin, San Antonio, Marion, Wimberley, Bulverde",
           "Within 30 Miles of New Braunfels, TX"
-        ]
+        ],
+        "checked": "https://codysrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5311,7 +5408,9 @@
         "coverage_quotes": [
           "Serving San Antonio, Austin & Surrounding Areas",
           "RV Rescue Rangers is a proud veteran-owned and operated company based in New Braunfels, TX."
-        ]
+        ],
+        "checked": "https://thervrescuerangers.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5339,7 +5438,9 @@
         "coverage_quotes": [
           "Serving the Texas hill country's repair and service needs, including Canyon Lake, Fischer, Bulverde, Spring Branch, New Braunfels, Blanco, Wimberley, and the surrounding areas.",
           "We are fully licensed and insured to offer you on-site service wherever you are in the regions where we operate."
-        ]
+        ],
+        "checked": "https://www.carver-rv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5366,7 +5467,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Seguin, TX 4144 1-10 West Seguin, TX 78155"
-        ]
+        ],
+        "checked": "https://www.sanantoniorvs.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5393,7 +5496,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Seguin RV is proud to provide quality service to the areas of San Antonio, Victoria, Corpus Christi, Austin and McAllen."
-        ]
+        ],
+        "checked": "https://www.seguinrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5449,7 +5554,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Mobile RV Appliance Repair & Installation Services Available in the Texas Hill Country including San Antonio, New Braunfels, Seguin, San Marcos & South Austin."
-        ]
+        ],
+        "checked": "https://www.rvsoftexasservice.com/services.html",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5476,7 +5583,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Based in Fredericksburg, Texas, I offer top-notch services in RV repairs and maintenance to ensure your vehicle is always road-ready."
-        ]
+        ],
+        "checked": "https://www.rvserviceandrepairpros.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5503,7 +5612,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We serve Fredericksburg, Johnson City, Kerrville, Dripping Springs, and the greater Texas Hill Country  -  plus Sherwood Forest Faire in McDade, TX."
-        ]
+        ],
+        "checked": "https://www.rvemt.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5531,7 +5642,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We offer mobile RV repair services to your location across Fredericksburg, Kerrville, Bandera, and the surrounding Hill Country."
-        ]
+        ],
+        "checked": "https://mobilervsolutions.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5558,7 +5671,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving Kerrville and the Texas Hill Country for Over 31 Years"
-        ]
+        ],
+        "checked": "https://kerrvillervmobilerepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5586,7 +5701,9 @@
         "coverage_quotes": [
           "8810 N I-35, Georgetown, TX 78626",
           "The Greater Austin, TX Area"
-        ]
+        ],
+        "checked": "https://www.txrvservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5614,7 +5731,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "6540 West State Hwy 29 Georgetown, TX 78628"
-        ]
+        ],
+        "checked": "https://auersrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5642,7 +5761,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving customers from Austin, Round Rock, Cedar Park, Hutto, and Georgetown; we're proud to be central Texas #1 RV service & repair shop.."
-        ]
+        ],
+        "checked": "https://overlandrvs.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5670,7 +5791,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "On-site within 50 miles of Kyle, TX"
-        ]
+        ],
+        "checked": "https://www.impactrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5697,7 +5820,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We serve Williamson, Travis, Bastrop, Hays, Burnet, and Caldwell counties."
-        ]
+        ],
+        "checked": "https://www.driftersrvrescue.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5725,7 +5850,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Round Rock RV Mobile Repair is a reliable partner for extended service contracts and insurance providers, working closely with extended warranty companies and parts manufacturers to provide top-notch repairs without the need for a dealer visit."
-        ]
+        ],
+        "checked": "https://www.roundrockrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5744,15 +5871,18 @@
       "base": "Round Rock",
       "areas": [],
       "region": "Austin, TX",
-      "spec": "mobile RV repair",
+      "spec": "Weekend appointments only.",
       "evidence": {
         "phone_quote": "512.766.6339",
         "type_quote": "We understand that your RV is more than just a vehicle; it's your ticket to adventure or your home.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "That's why we offer on-site repair and preventative maintenance services across Lago Vista, Cedar Park, Leander, Liberty Hill, Florence, Georgetown, Jarrell, Circleville, Hutto, Taylor, Round Rock, and North Austin."
-        ]
+          "That's why we offer on-site repair and preventative maintenance services across Lago Vista, Cedar Park, Leander, Liberty Hill, Florence, Georgetown, Jarrell, Circleville, Hutto, Taylor, Round Rock, and North Austin.",
+          "Weekend appointments only"
+        ],
+        "checked": "https://outboundrvservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5780,7 +5910,9 @@
         "roadside_quote": "We serve the entire Greater Austin metro and respond to roadside breakdowns along I-35, Highway 290, Highway 71, and surrounding roads throughout Central Texas.",
         "coverage_quotes": [
           "We serve all of Greater Austin, including Round Rock, Cedar Park, Leander, Georgetown, and the Texas Hill Country."
-        ]
+        ],
+        "checked": "https://mobilervrepairofaustin.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5808,7 +5940,9 @@
         "coverage_quotes": [
           "Bastrop, Cedar Creek, Elgin, Smithville, Austin, Round Rock, Cedar Park, Schulenburg, San Marcos, Lockhart and more.",
           "By The Way Mobile RV Service offers mobile RV services and repairs in a 60 mile radius of Bastrop."
-        ]
+        ],
+        "checked": "https://bythewayrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5840,10 +5974,10 @@
       }
     },
     {
-      "n": "Stache Wagon Mobile RV Service",
+      "n": "T&J Mobile RV Repair (Stache Wagon)",
       "c": "Kyle, TX",
       "p": "737-265-3555",
-      "u": "https://stachewagon.com/",
+      "u": "https://tjmobilervservice.com/",
       "t": "mobile",
       "e": false,
       "r": false,
@@ -5864,7 +5998,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We proudly serve Hays County and areas within a 60-mile radius  -  and we’re happy to go beyond that for an additional travel fee."
-        ]
+        ],
+        "checked": "https://tjmobilervservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5883,7 +6019,7 @@
       "base": "Temple",
       "areas": [],
       "region": "Waco, TX",
-      "spec": "mobile RV repair",
+      "spec": "The site also names Wilson County and a second number, 830-360-6120.",
       "evidence": {
         "phone_quote": "Call: 254-727-7171",
         "type_quote": "1 Call RV Services provides fast and affordable mobile repair and maintenance for all types of recreational vehicles, campers, 5th wheel trailers and even horse trailers.",
@@ -5891,7 +6027,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We Serve Communities Throughout Bell County & Beyond!"
-        ]
+        ],
+        "checked": "https://1callrvservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5919,7 +6057,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Lone Star RV Service Center is located just 13 minutes west of I-35 on Highway 190 (I-14) at Harker Heights, TX."
-        ]
+        ],
+        "checked": "https://www.lonestarrvs.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5949,7 +6089,9 @@
         "coverage_quotes": [
           "Double T RV Service Inc. has been serving RV owners for over 20 years.",
           "Our shop is located near the Sunland Park Casino & Racetrack. Mobile service is also available."
-        ]
+        ],
+        "checked": "https://doubletrvservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5987,7 +6129,9 @@
           "Serving El Paso, TX • Alamogordo, NM & surrounding areas",
           "Driveways, RV parks, storage lots and campgrounds across the El Paso area.",
           "Two locations covering West Texas and southern New Mexico."
-        ]
+        ],
+        "checked": "https://busybeemobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -6016,7 +6160,9 @@
         "coverage_quotes": [
           "12221 Interstate 27 Canyon Dr Amarillo, TX 79119",
           "Map Us 12221 Interstate 27 Canyon Dr, Amarillo, TX 79119"
-        ]
+        ],
+        "checked": "https://www.centuryrvamarillo.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -6046,7 +6192,9 @@
         "coverage_quotes": [
           "Located in the heart of San Angelo, Texas, we serve the RV community with 50 years of combined experience and certified technicians.",
           "Monday - Friday 8:30am - 6:00pm"
-        ]
+        ],
+        "checked": "https://sanangelorvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -6076,7 +6224,9 @@
         "coverage_quotes": [
           "I started Roamin' RV Repairs of Texas, a fully mobile RV repair service dedicated to serving the RVing community across Texas.",
           "We make it convenient for you to get the repairs you need without the hassle of towing your RV to a shop."
-        ]
+        ],
+        "checked": "https://www.roaminrvrepairstx.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -6120,7 +6270,9 @@
           "Currently serving the following locations in the Rio Grande Valley",
           "McAllen, Texas",
           "Fast & Affordable RV Repair Services For McAllen & Its Surrounding Area"
-        ]
+        ],
+        "checked": "https://rvrepairondemandtx.com/services",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -6156,7 +6308,9 @@
           "Now Serving Two Locations in Texas",
           "Rio Grande Valley:",
           "Brownsville , Harlingen, Los Fresnos, South Padre Island"
-        ]
+        ],
+        "checked": "https://calvaryrv.com/",
+        "audited": "2026-12-26"
       }
     }
   ]

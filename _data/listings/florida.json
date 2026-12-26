@@ -223,11 +223,14 @@
       "evidence": {
         "checked": "https://flashrvrepair.com/",
         "phone_quote": "(206) 504-6067",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Mobile RV & camper repair across Brevard, Indian River & Osceola Counties, FL."
+        ],
         "type_quote": null,
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1341,7 +1344,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We offer mobile RV repair throughout the greater Tampa area including Clearwater, Lakeland, St. Petersburg, Pinellas Park, Safety Harbor, Southeastern Pasco County and Western Polk County."
-        ]
+        ],
+        "checked": "https://mobilervrepairtampa.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1367,7 +1372,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "For more than 30 years, A&A Mobile RV Service has provided reliable, affordable mobile RV repair and maintenance throughout the Tampa Bay area and surrounding communities, including Tampa, St. Petersburg, Clearwater, Brandon, Riverview, Wesley Chapel, Lakeland, and beyond."
-        ]
+        ],
+        "checked": "https://aamobilervservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1394,7 +1401,9 @@
         "roadside_quote": "We come to you. Driveway, campsite, or roadside.",
         "coverage_quotes": [
           "10731 State Road 52 Hudson, FL 34669"
-        ]
+        ],
+        "checked": "https://www.westcoastrvllc.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1418,7 +1427,11 @@
         "type_quote": "We are a Licensed, Insured and Certified Mobile RV repair company!",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Certified mobile RV repair serving Clearwater, Dunedin, Largo, Safety Harbor & Pinellas Park."
+        ],
+        "checked": "https://danthemanrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1444,7 +1457,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Based in Land O' Lakes, he and his wife, Roxy, live in Central Florida year-round, helping RV owners throughout the Tampa Bay area get the service and support they need."
-        ]
+        ],
+        "checked": "https://freedommobilervservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1470,7 +1485,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We provide certified mobile RV inspections in St. Petersburg, Tampa, and Clearwater, along with on-site RV repairs and maintenance for your convenience."
-        ]
+        ],
+        "checked": "https://topnotchrvservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1494,7 +1511,11 @@
         "type_quote": "We Come To You Call us today to schedule your service.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "We are a mobile RV repair company servicing Pinellas county"
+        ],
+        "checked": "https://www.sharprvservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1518,7 +1539,11 @@
         "type_quote": "One call will dispatch our team to your location, whether it’s a RV park, private home, roadside, or off-grid boondocking site, anywhere (roughly) within a 60-mile radius of town.",
         "emergency_quote": "Sat & Sun Emergency or by Appointment only",
         "roadside_quote": "One call will dispatch our team to your location, whether it’s a RV park, private home, roadside, or off-grid boondocking site, anywhere (roughly) within a 60-mile radius of town.",
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Clearwater and surrounding areas"
+        ],
+        "checked": "https://www.dtincanrvtech.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1595,7 +1620,11 @@
         "type_quote": "IN SHOP SERVICE ONLY NO MOBILE SERVICE",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Office Located at 40415 Chancey Rd, Unit 101, Zephyrhills, FL 33542"
+        ],
+        "checked": "https://www.rvserviceinzephyrhillsflorida.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1647,7 +1676,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Based at Brooksville, FL, we bring top-tier RV repair to your doorstep throughout the area—wherever your RV takes you, we’re there!"
-        ]
+        ],
+        "checked": "https://www.edsmobilervserviceandrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1673,7 +1704,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "LOCATION Spring Hill, Florida"
-        ]
+        ],
+        "checked": "https://www.rvrescues.net/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1699,7 +1732,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We offer in-person mobile service for the Winter Haven, Lake Wales, Haines City, Frostproof, Dundee, Lake Alfred and Central Florida Region where we bring our shop to your campsite, home or wherever you are!"
-        ]
+        ],
+        "checked": "https://thervsquad.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1726,7 +1761,9 @@
         "roadside_quote": "RV Roadside Assistance (+18634348893)",
         "coverage_quotes": [
           "Providing expert RV repair, RV maintenance, and commercial bus service throughout Central Florida including: Lakeland, Tampa, Orlando, Plant City, Winter Haven, Bartow, Auburndale, Haines City, Kissimmee, Davenport, Polk City, Mulberry, Brandon, Riverview, and surrounding Polk, Hillsborough, and Orange County communities."
-        ]
+        ],
+        "checked": "https://nhrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1778,7 +1815,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Shaffer's Certified Mobile RV Service, LLC provides reliable, full-service RV repairs for all makes and models—handling everything from roof leaks and electrical issues to appliance troubleshooting, AC service, plumbing repairs, and routine maintenance."
-        ]
+        ],
+        "checked": "https://scmobilerv.com/home",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1805,7 +1844,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Venice, Sarasota, North Port, Englewood, Bradenton & surrounding areas"
-        ]
+        ],
+        "checked": "https://patriotrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1831,7 +1872,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Proudly serving Bradenton, Sarasota, Palmetto, Ellenton, Nokomis, & surrounding areas!"
-        ]
+        ],
+        "checked": "https://bythebayrv.online/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1857,7 +1900,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "D & L Mobile RV Repair is located in Riverview Florida, and service all of West Central Florida."
-        ]
+        ],
+        "checked": "https://www.dandlmobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1884,7 +1929,9 @@
         "coverage_quotes": [
           "Call RV Specialist, Inc in Central Florida for personalized RV services.",
           "Service call in the Orlando area = $125 (call for outside of Orlando area pricing)"
-        ]
+        ],
+        "checked": "https://www.rvspecialistinc.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1911,7 +1958,9 @@
         "coverage_quotes": [
           "We are mobile and service all of Orange, Seminole, Osceola, and Lake Counties.",
           "For expert RV repair, maintenance, and inspections in Winter Park, FL, contact Accurate Mobile RV Service today!"
-        ]
+        ],
+        "checked": "https://www.accuratemobilervservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1938,7 +1987,9 @@
         "coverage_quotes": [
           "We are the trusted campground RV repair service.",
           "Traveling RV repair service is the elite RV service that has long term trust with the local campgrounds."
-        ]
+        ],
+        "checked": "https://www.travelingrvtechnicians.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1964,7 +2015,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Customers from Kissimmee, Winter Garden, Sanford, and Clermont bring their campers here for scheduled maintenance and unexpected repairs."
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/florida/orlando/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1991,7 +2044,9 @@
         "coverage_quotes": [
           "Our 15,000 square foot facility in Sanford serves the greater Orlando area, including Lake Mary, Deltona, DeBary, Orange City, and Winter Springs.",
           "We proudly serve luxury motorhome owners from across Florida including Orlando, Kissimmee, Daytona Beach, Tampa, Jacksonville, Miami, Fort Lauderdale, and beyond."
-        ]
+        ],
+        "checked": "https://www.excaliburservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2046,7 +2101,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Goldsmiths RV Repair provides expert RV services in Tavares, FL, including roofing, plumbing, flooring, mobile repairs, and certified inspections."
-        ]
+        ],
+        "checked": "https://goldsmithsrvrepairs.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2074,7 +2131,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Now serving all of Marion County, we’re proud to extend our commitment to quality, reliability, and customer satisfaction across a wider area."
-        ]
+        ],
+        "checked": "https://repairrvocala.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2107,7 +2166,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Dan The RV Man INC, I am dedicated to providing exceptional RV maintenance and repair services in Daytona Beach and surrounding areas, such as Ormond Beach, New Smyrna Beach, DeLand, Deltona, Orange City, and more."
-        ]
+        ],
+        "checked": "https://danthervman.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2136,7 +2197,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Daytona Speedway | Flagler Beach | Ormond Beach | Bunnell | Palm Coast | St. Augustine"
-        ]
+        ],
+        "checked": "https://www.atlanticmobilervservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2163,7 +2226,9 @@
         "coverage_quotes": [
           "Viking RV Services has proudly provided professional mobile RV repair throughout Port Orange and Central Florida since 2014.",
           "Yes. Viking RV Services is a mobile RV repair company—we come to you."
-        ]
+        ],
+        "checked": "https://vikingrvservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2190,7 +2255,11 @@
       "reg": "tampa-fl",
       "evidence": {
         "checked": "https://legacymobilervrepair.com/",
-        "phone_quote": "(708) 268-9472"
+        "phone_quote": "(708) 268-9472",
+        "coverage_quotes": [
+          "Pinellas, Pasco and Hillsborough counties."
+        ],
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2290,6 +2359,81 @@
         "audited": "2026-12-26"
       },
       "reg": "orlando-fl"
+    },
+    {
+      "n": "North to South Mobile RV Repair LLC",
+      "c": "LaBelle, Clewiston and Moore Haven, FL",
+      "p": "(513)309-7271",
+      "u": "https://northtosouthmobilervrepair.com/",
+      "t": "mobile",
+      "e": false,
+      "r": false,
+      "d": "North to South Mobile RV Repair LLC is a family-run mobile RV repair business serving LaBelle, Clewiston and Moore Haven in Florida. It comes to your site.",
+      "g": [
+        "mobile tech",
+        "rv repair"
+      ],
+      "base": null,
+      "areas": [
+        "LaBelle",
+        "Clewiston",
+        "Moore Haven"
+      ],
+      "region": "LaBelle, Clewiston and Moore Haven",
+      "spec": null,
+      "evidence": {
+        "phone_quote": "(513)309-7271",
+        "type_quote": "we will come to your site.",
+        "emergency_quote": null,
+        "roadside_quote": null,
+        "coverage_quotes": [
+          "LaBelle, FL",
+          "Clewiston, FL",
+          "Moore Haven, FL"
+        ],
+        "checked": "https://northtosouthmobilervrepair.com/about-us",
+        "audited": "2026-12-26"
+      },
+      "reg": "southwest-fl"
+    },
+    {
+      "n": "Freedomtek Mobile RV Services",
+      "c": "Lake Panasoffkee, FL",
+      "p": "605-646-3225",
+      "u": "https://freedomtekrv.com/",
+      "t": "mobile",
+      "e": false,
+      "r": false,
+      "d": "Freedomtek Mobile RV Services is a mobile RV repair business based near Lake Panasoffkee, Florida, that brings repairs and maintenance directly to the customer at their location, so the RV does not have to be relocated. It describes certified professional RV repair services and handles repairs, services, upgrades and replacements on RV equipment including propane systems, plumbing and pumps, roof repair and sealing and tank cleaning. Booking is by phone, text or the website contact page, and it says it can typically reach an RV within a day or two.",
+      "g": [
+        "mobile rv technician"
+      ],
+      "base": null,
+      "areas": [
+        "Lake Panasoffkee",
+        "Ocala",
+        "Inverness",
+        "Wildwood",
+        "The Villages",
+        "Leesburg",
+        "Bushnell"
+      ],
+      "region": "Central Florida",
+      "spec": null,
+      "evidence": {
+        "checked": "https://freedomtekrv.com/",
+        "phone_quote": "605-646-3225",
+        "coverage_quotes": [
+          "Based near Lake Panasoffkee, Florida, we proudly serve RV owners throughout Central Florida, including",
+          "Ocala, Inverness, Wildwood, The Villages, Leesburg, Bushnell, and surrounding communities."
+        ],
+        "type_quote": "Mobile Repairs, Services, and Education for RV Owners",
+        "emergency_quote": null,
+        "roadside_quote": null,
+        "licence": null,
+        "audited": "2026-12-26"
+      },
+      "reg": "north-fl"
     }
   ]
 }

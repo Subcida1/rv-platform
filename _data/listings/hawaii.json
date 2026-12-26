@@ -80,7 +80,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We design and build custom van conversions out of our shop on the North Shore of Oahu."
-        ]
+        ],
+        "checked": "https://www.hawaiisurfcampers.com/automotive",
+        "audited": "2026-12-26"
       },
       "reg": "oahu-hi"
     },
@@ -107,7 +109,11 @@
         "type_quote": "Mobile restoration service to your home or business!",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "WE SERVICE THESE CITIES & TOWNS (AND SURROUNDING AREAS)"
+        ],
+        "checked": "https://www.fibrenew.com/hawaii/",
+        "audited": "2026-12-26"
       },
       "reg": "oahu-hi"
     }

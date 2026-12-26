@@ -768,7 +768,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving southern Idaho with Three Locations"
-        ]
+        ],
+        "checked": "https://wilsonsrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -795,7 +797,11 @@
         "type_quote": "Whether it’s general maintanance, plumbing or electrical issues, or severe collision repair our 30 Years of Experience in RV service and repair will get you back on the road before your next camping trip!",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Idaho Falls, Idaho"
+        ],
+        "checked": "https://www.mnmunlimited.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -840,7 +846,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Currently Servicing SE Idaho, Yellowstone NP, Tetons NP, Island Park areas"
-        ]
+        ],
+        "checked": "https://www.austinrvrepairs.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -865,7 +873,11 @@
         "type_quote": "we'll come to you!",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Pocatello, Idaho, United States"
+        ],
+        "checked": "https://rvtechidaho.com/contact-us",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -901,7 +913,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Up to 40 miles from Post Falls including Hauser, Rathdrum, Hayden, Hayden Lakes, Athol, Coeur d’Alene, Post Falls, Spirit Lake, Sandpoint, Blanchard and Bayview."
-        ]
+        ],
+        "checked": "https://www.rvsrescue.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -926,7 +940,11 @@
         "type_quote": "When you need your RV repaired on your time and at your location just call On Site RV Tech!",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Coeur d'Alene, ID, USA"
+        ],
+        "checked": "https://www.onsitervtech.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1012,7 +1030,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "The Best Mobile RV Repair Services in Treasure Valley"
-        ]
+        ],
+        "checked": "https://idaholifemobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1047,7 +1067,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Service Area: Treasure Valley (Boise, Meridian, Star, Eagle, Kuna, Nampa, Caldwell) and surrounding areas."
-        ]
+        ],
+        "checked": "https://localsmobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1075,7 +1097,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving South Western Idaho"
-        ]
+        ],
+        "checked": "https://scottysrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1132,7 +1156,11 @@
         "type_quote": "Our Mobile RV Service team is ready to handle repairs, maintenance, inspections, appliance issues, electrical troubleshooting, and more, all backed by Idaho’s highest rated RV dealer.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "1005 E Fairview Ave Meridian, ID 83642"
+        ],
+        "checked": "https://www.unchartedrec.com/mobile-rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1185,7 +1213,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are your go-to source for high-quality RV repair services in the Magic Valley area."
-        ]
+        ],
+        "checked": "https://piercemobilervrepair.godaddysites.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1239,7 +1269,11 @@
         "type_quote": "RV & Boat Paint and Body Shop in Pocatello near Idaho Falls, Idaho",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "RV & Boat Paint and Body Shop in Pocatello near Idaho Falls, Idaho"
+        ],
+        "checked": "https://www.rvsandboatsforless.com/body-shop-&-paint",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1271,7 +1305,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "With Cripple Creek Enterprises’ RV trailer mobile repair, our highly qualified technicians can come to you anywhere in the Idaho Falls, Rigby, and Blackfoot area, so you can be on the road again in no time."
-        ]
+        ],
+        "checked": "https://cripplecreek-enterprises.com/rv-mobile-trailer-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1301,7 +1337,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "1168 East 990 South, Eden, ID 83325"
-        ]
+        ],
+        "checked": "https://www.xtremerv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1330,7 +1368,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "committed to providing the leading recreational vehicle repair in the Lewiston-Clarkston area"
-        ]
+        ],
+        "checked": "https://www.travelland-rv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1358,7 +1398,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving Grangeville Idaho and the surrounding area."
-        ]
+        ],
+        "checked": "https://allburly.com/",
+        "audited": "2026-12-26"
       }
     }
   ]

@@ -211,11 +211,14 @@
       "evidence": {
         "checked": "https://michiganmobilervrepair.com/",
         "phone_quote": "(989) 239-0486",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "526 North Garfield Road, Linwood, Michigan 48634"
+        ],
         "type_quote": "Michigan Mobile RV Repair offers a comprehensive range of services, including air conditioner, furnace, and electrical repairs, as well as roof and awning installations.",
         "emergency_quote": "We offer emergency repair services to address unexpected issues promptly, minimizing disruption to your trip.",
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -600,15 +603,19 @@
       "base": "Pentwater",
       "areas": [],
       "region": null,
-      "spec": null,
+      "spec": "Closes for the season on November 1.",
       "evidence": {
         "checked": "https://www.jtsrvrepair.com/repairs",
         "phone_quote": "(231) 869-5033",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "JTS RV Inc in Pentwater, MI provides repairs for RVs.",
+          "Closing for the Season Nov 1"
+        ],
         "type_quote": "At JTS RV Inc, you can get your motorhome repairs taken care of in one of the three bays in our repair shop.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -630,11 +637,14 @@
       "evidence": {
         "checked": "https://evergreenrvcollision.com/",
         "phone_quote": "Telephone: 269-558-8127",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Evergreen RV Collision in Albion, Michigan, is here to repair anything from a scratch to major structural damage."
+        ],
         "type_quote": "Evergreen RV Collision in Albion, Michigan, is here to repair anything from a scratch to major structural damage.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -656,11 +666,14 @@
       "evidence": {
         "checked": "https://www.motorcityrv.com/",
         "phone_quote": "Full Service RV Shop Call(248) 986-8000 (2489868000)",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "12264 Emerson Dr., #104, Brighton, Michigan"
+        ],
         "type_quote": "We are a full service RV Repair Center capable of any and all mechanical repairs, electrical repairs, chassis repair, engine, transmission, steering, gear boxes, maintence, fabrication, body restoration, and interior restoration.",
         "emergency_quote": null,
         "roadside_quote": "We DO perform chassis work on Motorhomes.",
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -716,11 +729,14 @@
       "evidence": {
         "checked": "https://www.metalworksbodyshop.com/rv-collision-repair.html",
         "phone_quote": "616-997-4004",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "342 River Street, Coopersville"
+        ],
         "type_quote": "At Your RV Collision Center, we take pride in providing top-notch collision repair and restoration services for RVs of all makes and models.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1293,15 +1309,18 @@
       "base": null,
       "areas": [],
       "region": "northern Michigan",
-      "spec": "Paul’s No Longer Does Auto, Drivetrain or Engine Work.",
+      "spec": "Also works in LaBelle, Florida. Ask where they are when you call. Paul’s No Longer Does Auto, Drivetrain or Engine Work.",
       "evidence": {
         "checked": "https://www.paulsautoandrv.com/",
-        "phone_quote": "(231) 263-7511 (12312637511)",
-        "coverage_quotes": [],
+        "phone_quote": "(231) 263-7511",
+        "coverage_quotes": [
+          "Paul's Auto and RV is located now only services RVs in Northern Michigan and LaBell Florida"
+        ],
         "type_quote": "We offer repairs for RVs such as:",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       },
       "reg": "north-mi"
     },
@@ -1424,7 +1443,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "2001 E. Thirteen Mile Road Warren, MI 48092"
-        ]
+        ],
+        "checked": "https://www.klinesrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1462,7 +1483,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We service the majority of Macomb, St. Clair, and Oakland Counties."
-        ]
+        ],
+        "checked": "https://www.mikesrvservicellc.com/",
+        "audited": "2026-12-26"
       },
       "reg": "thumb-mi"
     },
@@ -1502,7 +1525,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We provide professional RV repair services in Flint Township, MI and surrounding areas."
-        ]
+        ],
+        "checked": "https://independentcamperrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1531,7 +1556,9 @@
         "roadside_quote": "5. Roadside assistance",
         "coverage_quotes": [
           "9898 Lewis Rd. Millington, MI 48746"
-        ]
+        ],
+        "checked": "https://www.scottrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1561,7 +1588,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "As a family-owned dealership in Clio, Michigan, we offer sensational pricing, an incredible selection, and a state-of-the-art service facility you can count on."
-        ]
+        ],
+        "checked": "https://tradewindsrvcenter.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1592,7 +1621,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "7582 E Imlay City Rd Imlay City, MI 48444"
-        ]
+        ],
+        "checked": "https://www.m53rv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1628,7 +1659,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Hills Garage 1284 Range Rd Port Huron, MI 48060"
-        ]
+        ],
+        "checked": "https://hgautocare.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1660,7 +1693,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "You can visit our full RV parts store and service center located at the corner of 28 Mile Road and North Ave. in Ray Township, Michigan."
-        ]
+        ],
+        "checked": "https://bobsrvllc.com/",
+        "audited": "2026-12-26"
       },
       "reg": "southeast-mi"
     },
@@ -1700,7 +1735,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving: Fenton, Michigan, Flint, Flushing, Howell,Linden, Swartz Creek, Argentine, Durand, Grand Blanc, Holly, Springfield, Highland, Brighton, Rose Center, Greater Detroit"
-        ]
+        ],
+        "checked": "https://www.homeandparkrv.com/contact/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1732,7 +1769,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Offering mobile rv services in Genesee county Michigan and the surrounding areas."
-        ]
+        ],
+        "checked": "https://www.davesmobilerv.com/",
+        "audited": "2026-12-26"
       },
       "reg": "southeast-mi"
     },
@@ -1764,7 +1803,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Located in Pontiac, MI, we proudly serve Oakland County and the surrounding areas."
-        ]
+        ],
+        "checked": "https://www.clydesbigtex.com/rvs-trailers",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1795,7 +1836,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Washtenaw County, Michigan, United States"
-        ]
+        ],
+        "checked": "https://mobilervworkbench.com/",
+        "audited": "2026-12-26"
       },
       "reg": "southeast-mi"
     },
@@ -1827,7 +1870,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "520 Victory Dr Howell, MI 48843"
-        ]
+        ],
+        "checked": "https://www.totalautomotive.net/howell/rv-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1861,14 +1906,16 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "2375 N Opdyke Rd, Auburn Hills, MI 48326"
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/michigan/auburn-hills/service",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Mobile Mayer RV Repair",
       "c": "Clyde, MI",
       "p": "1-(810)-288-4985",
-      "u": "https://www.mobilemayerrvrepair.com/mobile-rv-repair-services",
+      "u": null,
       "t": "mobile",
       "e": true,
       "r": false,
@@ -1900,7 +1947,10 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Mobile Mayer RV Repair is your trusted mobile RV repair service in St. Clair and Macomb County, MI."
-        ]
+        ],
+        "checked": null,
+        "audited": "2026-12-26",
+        "note": "Link removed 2026-12-26: the business address now sends visitors to an unrelated site."
       },
       "reg": "thumb-mi"
     },
@@ -1933,7 +1983,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Need reliable repairs for your travel trailer, fifth wheel, or toy hauler?"
-        ]
+        ],
+        "checked": "https://epic-rv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2001,7 +2053,11 @@
       "reg": "west-mi",
       "evidence": {
         "checked": "https://toytechservices.com/",
-        "phone_quote": "(269) 307-8069"
+        "phone_quote": "(269) 307-8069",
+        "coverage_quotes": [
+          "Serving the Elkhart area and parts of Northern Indiana and Southwest Michigan."
+        ],
+        "audited": "2026-12-26"
       }
     }
   ]

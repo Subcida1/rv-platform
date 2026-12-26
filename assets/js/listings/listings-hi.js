@@ -19,12 +19,12 @@ window.RV_LISTINGS_HI = [
    "van conversion",
    "camper repair",
    "RV service"
-  ],  "base": "wahiawa",  "areas": [],  "region": null,  "spec": "Shop only, no mobile service. Most of the work is van builds and conversions",  "reg": "oahu-hi",  "id": "biz-803feaf3b8"
+  ],  "base": "wahiawa",  "areas": [],  "region": null,  "spec": "Shop only, no mobile service. Most of the work is van builds and conversions",  "reg": "oahu-hi",  "seen": "Dec 2026",  "id": "biz-803feaf3b8"
  },
  {  "n": "Fibrenew Hawaii",  "c": "Honolulu, HI",  "p": "(808) 302-0113",  "u": "https://www.fibrenew.com/hawaii/rv-motorhome-camper-interior-repair-restoration/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile restoration service that repairs RV interiors, covering motorhomes, camping trailers, vans, fifth wheels, fold downs, expandables, and toy haulers. It specializes in repair and restoration of interior components such as leather furniture, vinyl lino floors, plastic molding and trim, and fabric. It also performs on-lot repairs and warranty work for RV dealers.",  "g": [
    "RV interior repair",
    "mobile tech",
    "upholstery"
-  ],  "base": "honolulu",  "areas": [],  "region": null,  "spec": null,  "reg": "oahu-hi",  "id": "biz-2a954b1cce"
+  ],  "base": "honolulu",  "areas": [],  "region": null,  "spec": null,  "reg": "oahu-hi",  "seen": "Dec 2026",  "id": "biz-2a954b1cce"
  }
 ];

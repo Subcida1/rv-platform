@@ -316,7 +316,7 @@ window.RV_LISTINGS_MO = [
    "mobile tech",
    "repair",
    "maintenance"
-  ],  "base": "saint peters",  "areas": [],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo",  "id": "biz-07e08d8e1b"
+  ],  "base": "saint peters",  "areas": [],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo",  "seen": "Dec 2026",  "id": "biz-07e08d8e1b"
  },
  {  "n": "Adventure Ready Services",  "c": "Wentzville, MO",  "p": "314.325.4805",  "u": "https://www.advreadyservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Adventure Ready Services is a mobile RV service based in Wentzville, Missouri, whose technicians bring repairs and maintenance to the customer's campsite or driveway rather than requiring a trip to a shop or dealer. It markets clear communication, transparency and a 60 day guarantee, and works on RV systems on location. It serves St. Charles, Lincoln and Warren counties in Missouri.",  "g": [
    "mobile tech",
@@ -327,9 +327,9 @@ window.RV_LISTINGS_MO = [
    "saint charles",
    "saint peters",
    "ofallon"
-  ],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo",  "id": "biz-8dfd293425"
+  ],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo",  "seen": "Dec 2026",  "id": "biz-8dfd293425"
  },
- {  "n": "Sparkle Travel & RV Services",  "c": "St. Louis, MO",  "p": "314-319-1533",  "u": "https://sparkle-adventures.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Sparkle Travel & RV Services is a family-owned St. Louis business led by Teresa Willis, a certified RV inspector and registered mobile RV technician who travels to where the RV is located. Alongside inspections, consulting and training it offers RV maintenance and repair performed on site, and it is Aqua-Hot certified. Its territory centers on the St. Louis area and surrounding Missouri and Midwest communities.",  "g": [
+ {  "n": "Sparkle Travel & RV Services",  "c": "St. Louis, MO",  "p": "314-314-8201",  "u": "https://sparkle-adventures.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Sparkle Travel & RV Services is a family-owned St. Louis business led by Teresa Willis, a certified RV inspector and registered mobile RV technician who travels to where the RV is located. Alongside inspections, consulting and training it offers RV maintenance and repair performed on site, and it is Aqua-Hot certified. Its territory centers on the St. Louis area and surrounding Missouri and Midwest communities.",  "g": [
    "mobile tech",
    "repair",
    "maintenance",
@@ -339,7 +339,7 @@ window.RV_LISTINGS_MO = [
    "ofallon",
    "wentzville",
    "eureka"
-  ],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo",  "id": "biz-688d88899c"
+  ],  "region": "St. Louis metro",  "spec": null,  "reg": "st-louis-mo",  "seen": "Dec 2026",  "id": "biz-688d88899c"
  },
  {  "n": "Camping World RV Service - Wentzville",  "c": "Wentzville, MO",  "p": "(888) 892-2439",  "u": "https://rv.campingworld.com/dealer/wentzville-missouri/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World RV Service - Wentzville is the service center of the Camping World dealership at 2200 E Pitman Ave in Wentzville, Missouri, and is equipped as a collision center. It provides diagnostics, repairs, routine maintenance, warranty and recall assistance, and winterization/de-winterization for all RV types, along with a parts and accessories store. The location also performs oil and lube changes and leak checks.",  "g": [
    "rv service center",
@@ -361,7 +361,7 @@ window.RV_LISTINGS_MO = [
   ],  "base": "harrisonville",  "areas": [
    "harrisonville",
    "kansas city"
-  ],  "region": "Kansas City metro",  "spec": null,  "reg": "kansas-city-mo",  "id": "biz-0b96715d79"
+  ],  "region": "Kansas City metro",  "spec": null,  "reg": "kansas-city-mo",  "seen": "Dec 2026",  "id": "biz-0b96715d79"
  },
  {  "n": "Camping World RV Service - Columbia",  "c": "Columbia, MO",  "p": "(866) 405-0786",  "u": "https://rv.campingworld.com/dealer/columbia-missouri/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World RV Service - Columbia is the service center of the Camping World location at 8877 Interstate 70 Dr Ne in Columbia, Missouri. It offers complete service and repair for all RV types, including diagnostics, routine maintenance, oil and lube changes, winterization/de-winterization, and warranty and extended-warranty work. The location also runs a collision center and provides parts and accessories.",  "g": [
    "rv service center",
@@ -375,7 +375,7 @@ window.RV_LISTINGS_MO = [
    "collision",
    "roofing",
    "warranty work"
-  ],  "base": "springfield",  "areas": [],  "region": "Southwest Missouri",  "spec": "RV repair & collision",  "reg": "ozarks-mo",  "id": "biz-6a8a8b3596"
+  ],  "base": "springfield",  "areas": [],  "region": "Southwest Missouri",  "spec": "RV repair & collision",  "reg": "ozarks-mo",  "seen": "Dec 2026",  "id": "biz-6a8a8b3596"
  },
  {  "n": "Coachlight RV Sales & Service",  "c": "Carthage, MO",  "p": "(800) 799-7444",  "u": "https://www.coachlightrv.com/service",  "t": "center",  "e": false,  "r": false,  "d": "Coachlight RV Sales & Service is an award-winning RV dealership and service center at 5327 S Garrison Ave in Carthage, Missouri, at the intersection of Interstate 44 and Interstate 49 in the Joplin area. Its service department employs RVIA Master Certified and RVIA Certified technicians and performs minor and major repairs on Class A and B motorhomes, travel trailers, fifth wheels and toy haulers, and it is a Newmar Platinum Service Dealer. Service appointments are scheduled through the service manager.",  "g": [
    "rv service center",
@@ -385,13 +385,13 @@ window.RV_LISTINGS_MO = [
    "joplin",
    "neosho",
    "webb city"
-  ],  "region": "Southwest Missouri / I-44 & I-49",  "spec": "RV sales, service & repair",  "reg": "southwest-mo",  "id": "biz-72b851721b"
+  ],  "region": "Southwest Missouri / I-44 & I-49",  "spec": "RV sales, service & repair",  "reg": "southwest-mo",  "seen": "Dec 2026",  "id": "biz-72b851721b"
  },
  {  "n": "Happy Camper Mobile RV Repair",  "c": "Mountain Grove, MO",  "p": "(417) 349-0183",  "u": "https://happycampermobilervrepairmo.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Happy Camper Mobile RV Repair is a mobile RV repair and maintenance business based in Mountain Grove, Missouri, run by Brad Rhodes, a veteran and retired law enforcement officer who is an NRVTA Certified RV Technician. He holds certifications in air conditioners and heat pumps, water heaters and furnaces, refrigerators, exteriors including slide-outs, roofs, awnings and leveling systems, plus solar and generators. The business travels to the customer, charges no mileage fees within 50 miles, and does not add after-hours or emergency fees.",  "g": [
    "mobile tech",
    "repair",
    "maintenance"
-  ],  "base": "mountain grove",  "areas": [],  "region": "South Central Missouri",  "spec": null,  "reg": "ozarks-mo",  "id": "biz-9dfc628ed3"
+  ],  "base": "mountain grove",  "areas": [],  "region": "South Central Missouri",  "spec": null,  "reg": "ozarks-mo",  "seen": "Dec 2026",  "id": "biz-9dfc628ed3"
  },
  {  "n": "The RV Roof Guys",  "c": "Carthage, MO",  "p": "(417) 310-9162",  "u": "https://rvroofguysmo.com/",  "t": "center",  "e": false,  "r": false,  "d": "The RV Roof Guys is a locally owned FlexArmor RV roofing shop at 16520 CR 138 in Carthage, Missouri, operated by Darren Adams. It spray-applies a seamless polyurea FlexArmor roof encapsulation to travel trailers, fifth wheels and Class A, B and C motorhomes, backed by a lifetime no-leak guarantee, and also performs roof replacement and repair. The shop covers Southwest Missouri and Northwest Arkansas within roughly a 100-mile radius, including Joplin, Springfield, Neosho and Webb City.",  "g": [
    "rv roof repair",
@@ -401,7 +401,7 @@ window.RV_LISTINGS_MO = [
    "springfield",
    "neosho",
    "webb city"
-  ],  "region": "Southwest Missouri",  "spec": "RV roof repair & replacement",  "reg": "southwest-mo",  "id": "biz-a961177f81"
+  ],  "region": "Southwest Missouri",  "spec": "RV roof repair & replacement",  "reg": "southwest-mo",  "seen": "Dec 2026",  "id": "biz-a961177f81"
  },
  {  "n": "RV P.I.",  "c": "Joplin, MO",  "p": "833-246-3350",  "u": "https://rvpillc.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "RV P.I. (Missouri RV Inspections) is a mobile RV repair and inspection business located near Joplin, Missouri, that comes to the customer's home, campground or wherever the RV is parked. Alongside its inspection reports it specializes in mobile RV repair covering roofing, electrical, furnaces, air conditioners, RV refrigerators, exterior systems and plumbing, and it offers annual maintenance plans. It serves the four-state area of Missouri, Arkansas, Oklahoma and Kansas, and charges extra for after-hours and emergency calls.",  "g": [
    "mobile tech",
@@ -412,19 +412,19 @@ window.RV_LISTINGS_MO = [
    "joplin",
    "carthage",
    "neosho"
-  ],  "region": "Four-state area / Southwest Missouri",  "spec": "Mobile RV repair & inspections",  "reg": "southwest-mo",  "id": "biz-23d8b88e18"
+  ],  "region": "Four-state area / Southwest Missouri",  "spec": "The site now lists inspections only. Ask before you count on a repair.",  "reg": "southwest-mo",  "seen": "Dec 2026",  "id": "biz-23d8b88e18"
  },
  {  "n": "Wehr RV",  "c": "Springfield, MO",  "p": "888-587-9344",  "u": "https://www.wehrrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Wehr RV is an RV dealership with a service department at 2765 S. Kansas Expressway in Springfield, Missouri. Its service team repairs, services and tunes up RVs, and customers can submit an online form describing the problem to schedule work. The dealership also has a second location in Mountain Grove, Missouri, and the Springfield service department is open Monday through Friday.",  "g": [
    "rv dealer with service",
    "rv service center"
   ],  "base": "springfield",  "areas": [
    "mountain grove"
-  ],  "region": "Southwest Missouri",  "spec": "RV sales & service",  "reg": "ozarks-mo",  "id": "biz-e1b602751b"
+  ],  "region": "Southwest Missouri",  "spec": "RV sales & service",  "reg": "ozarks-mo",  "seen": "Dec 2026",  "id": "biz-e1b602751b"
  },
  {  "n": "EJ's RV Sales",  "c": "West Plains, MO",  "p": "417-256-8444",  "u": "https://www.ejsrvsales.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "EJ's RV Sales is an RV dealership with a service department at 3852 N US Highway 63 in West Plains, Missouri, serving the south-central Missouri Ozarks. Its RV service department handles repair work for customers and will check out a RV brought in, with service offered Monday through Friday and Saturday mornings. The dealership also sells new and used RVs, parts and accessories.",  "g": [
    "rv dealer with service",
    "rv service center"
-  ],  "base": "west plains",  "areas": [],  "region": "South Central Missouri / West Plains",  "spec": "RV sales, service & repair",  "reg": "ozarks-mo",  "id": "biz-fda32694f9"
+  ],  "base": "west plains",  "areas": [],  "region": "South Central Missouri / West Plains",  "spec": "RV sales, service & repair",  "reg": "ozarks-mo",  "seen": "Dec 2026",  "id": "biz-fda32694f9"
  },
  {  "n": "Keith Harp's RV and Mobile Home Service, LLC",  "c": "Nixa, MO",  "p": "417-849-8485",  "u": "https://harpsrvmh.com/",  "t": "center",  "e": false,  "r": false,  "d": "Keith Harp's RV and Mobile Home Service, LLC is an RV repair business at 607 E. Mt. Vernon in Nixa, Missouri, just south of Springfield. Owner Keith Harp holds an Associate of Applied Science degree in heating, air conditioning and refrigeration and has 26 years of experience in the RV industry, handling HVAC, plumbing, electrical, leak repair, slides and other non-chassis repairs. The business has been owned and operated by Harp for 17 years and also does mobile home repair work.",  "g": [
    "rv repair shop",
@@ -434,7 +434,7 @@ window.RV_LISTINGS_MO = [
   ],  "base": "nixa",  "areas": [
    "springfield",
    "ozark"
-  ],  "region": "Southwest Missouri / Nixa",  "spec": "RV service & repair",  "reg": "ozarks-mo",  "id": "biz-1cd4844cf3"
+  ],  "region": "Southwest Missouri / Nixa",  "spec": "RV service & repair",  "reg": "ozarks-mo",  "seen": "Dec 2026",  "id": "biz-1cd4844cf3"
  },
  {  "n": "Wade's RV Joplin",  "c": "Joplin, MO",  "p": "417-623-3110",  "u": "https://www.wadesrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Wade's RV Joplin is an RV dealership with a full-service repair department at 4301 S Range Line Rd in Joplin, Missouri, in the southwest corner of the state where I-44 meets the Kansas and Oklahoma borders. The company's service department does roof replacement and repairs, interior reconstruction and remodeling, exterior body work and paint, plus air conditioning and heating, warranty repairs, hitch installation, flooring, structural and frame repair, plumbing, electrical and appliance work. It services Forest River, Coachmen and Dutchmen RVs among others.",  "g": [
    "rv dealer with service",
@@ -445,7 +445,7 @@ window.RV_LISTINGS_MO = [
    "carthage",
    "neosho",
    "webb city"
-  ],  "region": "Southwest Missouri / Joplin",  "spec": "RV sales, service & repair",  "reg": "southwest-mo",  "id": "biz-ef31c6f0a2"
+  ],  "region": "Southwest Missouri / Joplin",  "spec": "RV sales, service & repair",  "reg": "southwest-mo",  "seen": "Dec 2026",  "id": "biz-ef31c6f0a2"
  },
  {  "areas": [
    "west plains"

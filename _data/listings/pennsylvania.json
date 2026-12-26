@@ -834,7 +834,9 @@
           "Somerset County, PA Somerset Windber Central City",
           "Clearfield County, PA Clearfield Westover Irvona Coalport",
           "Indiana County, PA Indiana Penn Run Clymer"
-        ]
+        ],
+        "checked": "https://bwtrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -865,7 +867,9 @@
           "Based in Somerset County, Pennsylvania, Happy Camp Enterprises offers services in camping trailer repairs and custom projects of almost any size.",
           "All minor and major RV repairs, onsite or off",
           "Indoor/ outdoor storage"
-        ]
+        ],
+        "checked": "http://www.happycampenterprises.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -899,7 +903,9 @@
           "Choose Laurel Highlands RV Services for all your RV repair and remodeling needs in Lemont Furnace, PA.",
           "210 Coolspring Jumonvill Rd, Hopwood, PA 15445",
           "We service all classes, makes, and models of motorcoaches for complete powertrain care."
-        ]
+        ],
+        "checked": "https://rvwaterdamagehopwood.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -932,7 +938,9 @@
           "With full-service locations in both Selinsgrove and Bloomsburg, our certified technicians are here to handle everything from PA state inspections and roof and sealant checks to winterization, de-winterization, hitch work, and more.",
           "Visit us at 2084 Route 522, Selinsgrove, PA 17870 or 560 Montour Blvd., Bloomsburg, PA 17815",
           "We specialize in towable and motorized RV service"
-        ]
+        ],
+        "checked": "https://www.susqrv.com/rv-service-1/service-information",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -991,7 +999,9 @@
           "Our experienced technicians provide comprehensive repair and maintenance services to quickly repair your RV and get you back on the road or to provide comprehensive maintenance to prevent issues.",
           "11 Hock Rd, Bloomsburg, PA 17815",
           "Our certified RV motorhome technicians are equipped to handle all major engine brands and models"
-        ]
+        ],
+        "checked": "https://bloomsburgtruck.com/rv-service-repair-bloomsburg-pa/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1021,7 +1031,9 @@
           "Immaculate Kinetics provides RV and motorhome repair for customers throughout Central Pennsylvania.",
           "1966 Montour Blvd, Danville , PA 17821",
           "Immaculate Kinetics is a locally owned Danville PA company that offers ASE Certified technicians in central PA and a wide range of commercial vehicle repair services"
-        ]
+        ],
+        "checked": "https://immaculatekinetics.com/Services/RV-and-Motorhome-Repair-and-Maintenance",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1050,7 +1062,9 @@
         "coverage_quotes": [
           "Ritz-Trans Corporation of PA, Inc. Trucking and Auto Service 1001 Chestnut Street Mifflinburg, PA 17844",
           "We handle both gas and diesel RVs with the proper fluids and filters."
-        ]
+        ],
+        "checked": "https://ritz-transperformance.com/rvs-and-campers/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1080,7 +1094,9 @@
         "coverage_quotes": [
           "3400 Bethlehem Pike Souderton, PA 18964",
           "We also have nine service bays for everything from state inspections to tire replacement and major repairs."
-        ]
+        ],
+        "checked": "https://www.ivccrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1106,7 +1122,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving Eastern Pennsylvania, New Jersey, and Delaware"
-        ]
+        ],
+        "checked": "https://ventureonrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1133,7 +1151,9 @@
         "coverage_quotes": [
           "Serving all of South Eastern Pennsylvania",
           "We are centrally located in South Eastern, PA. Within approximately a 90-minute radius we can service the following counties."
-        ]
+        ],
+        "checked": "https://www.rvhousecalls.com/",
+        "audited": "2026-12-26"
       },
       "reg": "southeast-pa"
     },
@@ -1161,7 +1181,9 @@
         "coverage_quotes": [
           "251 Welsh Pool Rd Exton, PA 19341",
           "Since 2017, we’ve been serving Philadelphia and Chester County, PA, as well as the neighboring areas and states within a 2-hour radius like State College, Delaware, New Jersey, New York, and Maryland."
-        ]
+        ],
+        "checked": "https://justgorv.com/rv-service-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1188,7 +1210,9 @@
         "coverage_quotes": [
           "We provide dependable RV Service throughout Boyertown, Pottstown, Gilberstville, Collegeville, Reading, and the surrounding areas",
           "Providing RV repair and Service throughout Montgomery, Berks, Bucks, Chester and Lehigh Counties"
-        ]
+        ],
+        "checked": "https://www.pineforgerv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1214,7 +1238,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "1651 Bethlehem Pike Route 309 | Hatfield, PA 19440"
-        ]
+        ],
+        "checked": "https://www.campersinn.com/philadelphia",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1240,7 +1266,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We work mostly in Berks, Lancaster, Lebanon, Schuylkill, Montgomery, and Chester Counties."
-        ]
+        ],
+        "checked": "https://www.readingerrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1266,13 +1294,15 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "All Seasons Family RV 2867 Nazareth Road Easton, PA 18045"
-        ]
+        ],
+        "checked": "https://www.allseasonsfamilyrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "PMR Mobile RV Service",
       "c": "Nazareth, PA",
-      "p": "610-440-0160",
+      "p": "(484) 387-0048",
       "u": "https://rvrepairprolv.com/",
       "t": "mobile",
       "e": false,
@@ -1288,13 +1318,15 @@
       "region": "Lehigh Valley",
       "spec": null,
       "evidence": {
-        "phone_quote": "610-440-0160",
+        "phone_quote": "(484) 387-0048",
         "type_quote": "We Repair All Makes And Models Of RVs",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Mobile RV Repair Service In The Lehigh Valley"
-        ]
+        ],
+        "audited": "2026-12-26",
+        "checked": "https://rvrepairprolv.com/"
       }
     },
     {
@@ -1373,7 +1405,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "489 Bushkill Plaza Lane Wind Gap, PA 18091"
-        ]
+        ],
+        "checked": "https://www.coltonrv.com/locations/lehigh-valley",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1404,7 +1438,9 @@
         "coverage_quotes": [
           "Lehigh Gorge RV Center provides RV service and repairs in White Haven, PA, serving customers throughout the Poconos including Hazleton, Jim Thorpe, and surrounding areas.",
           "Located in White Haven, PA, our 8,500-square-foot facility features five drive-through service bays, lift systems including a motorhome lift, and a fully stocked parts department."
-        ]
+        ],
+        "checked": "https://www.lehighgorgerv.com/service-center",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1441,7 +1477,9 @@
         "coverage_quotes": [
           "348 Interchange Road",
           "Kresgeville, PA 18333"
-        ]
+        ],
+        "checked": "https://kresgevilleautoservice.com/services/",
+        "audited": "2026-12-26"
       },
       "reg": "northeast-pa"
     },
@@ -1469,7 +1507,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We service the Pocono Mountains and the surrounding area."
-        ]
+        ],
+        "checked": "https://hdpmobilerv.tech/",
+        "audited": "2026-12-26"
       }
     }
   ]

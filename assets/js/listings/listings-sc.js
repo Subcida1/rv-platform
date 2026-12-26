@@ -27,7 +27,7 @@ window.RV_LISTINGS_SC = [
  },
  {  "n": "RV Rescue Inc.",  "c": "Myrtle Beach, SC",  "p": "(843) 267-6129",  "u": "https://rvrescuemb.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "RV Rescue Inc. is a mobile based RV company with over 20 years of experience on all makes and models of travel trailers, fifth wheels and motorhomes. It offers on-site service, maintenance and installation, and comes to the customer's house or storage facility. The company says it will come to the rescue no matter what time of day or night.",  "g": [
    "mobile tech"
-  ],  "base": "myrtle beach",  "areas": [],  "region": null,  "spec": null,  "reg": "grand-strand-sc",  "id": "biz-a97f99e109"
+  ],  "base": "myrtle beach",  "areas": [],  "region": null,  "spec": null,  "reg": "grand-strand-sc",  "seen": "Dec 2026",  "id": "biz-a97f99e109"
  },
  {  "n": "1ST CHOICE RV",  "c": "Charleston, SC",  "p": "(843) 532-2120",  "u": "https://1choicerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "1st Choice RV offers mobile RV maintenance, installation and repairs, and provides manufacturer and warranty services. Its mobile RV repair service meets customers anywhere within a wide RV service area, including at their home or storage yard. The company serves the Charleston and Myrtle Beach greater area.",  "g": [
    "mobile tech"
@@ -101,12 +101,12 @@ window.RV_LISTINGS_SC = [
  },
  {  "n": "Tony's RV Parts and Service, Inc.",  "c": "Lexington, SC",  "p": "(803) 894-3071",  "u": "https://tonysrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Tony's RV Parts and Service is an RV repair and service center in Lexington with a large parts inventory. Its technicians handle mechanical repairs, electrical work, plumbing, general maintenance, and installation of parts and accessories. The shop also does warranty work for major brand appliances and RV manufacturers, plus insurance repairs, paint and body work, and renovations.",  "g": [
    "service center"
-  ],  "base": "lexington",  "areas": [],  "region": null,  "spec": null,  "reg": "midlands-sc",  "id": "biz-64fed466ab"
+  ],  "base": "lexington",  "areas": [],  "region": null,  "spec": null,  "reg": "midlands-sc",  "seen": "Dec 2026",  "id": "biz-64fed466ab"
  },
  {  "n": "Universa RV Solutions",  "c": "Greenville, SC",  "p": "(864) 209-1189",  "u": "https://universarv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Universa RV Solutions offers mobile RV service and repair, coming to the customer's location, plus shop repairs for issues that need specialized equipment. The team has 18 years of experience in the RV industry and offers basic and premium maintenance plans. It also works with insurance companies and manufacturers to manage claims.",  "g": [
    "mobile tech",
    "service center"
-  ],  "base": "greenville",  "areas": [],  "region": null,  "spec": null,  "reg": "upstate-sc",  "id": "biz-530cb8bfc7"
+  ],  "base": "greenville",  "areas": [],  "region": null,  "spec": null,  "reg": "upstate-sc",  "seen": "Dec 2026",  "id": "biz-530cb8bfc7"
  },
  {  "n": "Double K RV Repair & Maintenance",  "c": "Sumter, SC",  "p": "803-513-1466",  "u": "https://doublekrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Double K RV Repair and Maintenance brings professional mobile RV repair directly to the customer's campsite, home or storage facility. Its expertise includes RV air conditioning repair, RV refrigerator repair, plumbing, electrical systems, and tank hydro-jetting. The company serves Sumter and surrounding areas during the summer and travels with the RV community from September through April.",  "g": [
    "mobile tech"
@@ -156,20 +156,20 @@ window.RV_LISTINGS_SC = [
  },
  {  "n": "Mid-State RV Service, LLC",  "c": "Rock Hill, SC",  "p": "803-558-5590",  "u": "https://www.midstatervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mid-State RV Service is a locally owned mobile RV service based in Rock Hill, run by a Certified RV Master Technician with 22 years of experience. It travels within a 75 mile radius of downtown Rock Hill and works with extended warranty and insurance companies. Services include RV roof maintenance and repair, appliance maintenance, A/C service, awning repair, electrical and battery service, and generator maintenance.",  "g": [
    "mobile tech"
-  ],  "base": "rock hill",  "areas": [],  "region": "Mid-State SC & Charlotte, NC Areas",  "spec": null,  "reg": "upstate-sc",  "id": "biz-92bdaa95ba"
+  ],  "base": "rock hill",  "areas": [],  "region": "Mid-State SC & Charlotte, NC Areas",  "spec": null,  "reg": "upstate-sc",  "seen": "Dec 2026",  "id": "biz-92bdaa95ba"
  },
  {  "n": "Gregory's Marine & RV, LLC",  "c": "Rock Hill, SC",  "p": "(803) 329-5333",  "u": "https://gregorysmarineandrv.com/rv-services/",  "t": "center",  "e": false,  "r": true,  "d": "Gregory's Marine and RV services all makes and models of recreational vehicles in Rock Hill. It works on tow-behind trailers, fifth wheels and motorhomes, including motor home engines, transmissions and drive trains, and motor home generators. The shop also services camper wheel bearings and tires and offers winterization and pre-season tune-ups.",  "g": [
    "service center",
    "roadside / chassis"
-  ],  "base": "rock hill",  "areas": [],  "region": null,  "spec": null,  "reg": "upstate-sc",  "id": "biz-074a96b108"
+  ],  "base": "rock hill",  "areas": [],  "region": null,  "spec": null,  "reg": "upstate-sc",  "seen": "Dec 2026",  "id": "biz-074a96b108"
  },
  {  "n": "Pro RV & Truck Center",  "c": "North Charleston, SC",  "p": "(843) 270-2800",  "u": "https://www.prorvcenter.com/rv-collision-and-refinishing",  "t": "center",  "e": false,  "r": false,  "d": "Pro RV and Truck Center specializes in professional RV damage repair, from minor cosmetic issues to major collision repairs. Its facility works on Class A, B and C motorhomes, fifth wheels and travel trailers, doing structural and exterior body work, panel replacement, fiberglass repair, roof, sidewall and rear cap repairs, and delamination repair. The team also handles insurance claims from estimate to final inspection.",  "g": [
    "body / collision"
-  ],  "base": "north charleston",  "areas": [],  "region": null,  "spec": null,  "reg": "lowcountry-sc",  "id": "biz-ad805448ed"
+  ],  "base": "north charleston",  "areas": [],  "region": null,  "spec": null,  "reg": "lowcountry-sc",  "seen": "Dec 2026",  "id": "biz-ad805448ed"
  },
  {  "n": "MPT Autobody",  "c": "Murrells Inlet, SC",  "p": "(843) 353-2659",  "u": "https://mptpaintanddetailing.com/rvs/rv-repair/",  "t": "center",  "e": false,  "r": false,  "d": "MPT Autobody provides RV repair and body work near Murrells Inlet, specializing in RV collision repair. Its facility handles paint, fiberglass, frame and fabrication repair, with a paint booth and a lifetime warranty on paintwork. The shop works on many RV makes and models and offers free estimates on RV collision repairs.",  "g": [
    "body / collision"
-  ],  "base": "murrells inlet",  "areas": [],  "region": null,  "spec": null,  "reg": "grand-strand-sc",  "id": "biz-80c225ce3f"
+  ],  "base": "murrells inlet",  "areas": [],  "region": null,  "spec": null,  "reg": "grand-strand-sc",  "seen": "Dec 2026",  "id": "biz-80c225ce3f"
  },
  {  "n": "Colors on Parade",  "c": "Irmo, SC",  "p": "(803) 590-8396",  "u": "https://colorscolumbia.com/rv-body-paint-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Colors on Parade in Columbia specializes in fiberglass RV body and paint repair. Its technicians repair damaged fiberglass RVs, match existing finishes, and apply decals, working on RVs from six-foot teardrops to sixty-foot motorhomes. The company works out of two shops in Irmo and also works on-site at several dealerships around Columbia.",  "g": [
    "body / collision"
@@ -180,7 +180,7 @@ window.RV_LISTINGS_SC = [
  {  "n": "Lakeside RV Sales, LLC",  "c": "Anderson, SC",  "p": "864-231-7258",  "u": "https://www.lakesidervsales.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Lakeside RV Sales has an RV service department in Anderson staffed with technicians who keep motorhomes and trailers in working order. Services include body work, full appliance repair and installations, replacement of rotted wood, reconstruction of wrecked units, hitch installations, rubber roof repair and replacement, and awning repair. The shop also does insurance work for major carriers.",  "g": [
    "service center",
    "body / collision"
-  ],  "base": "anderson",  "areas": [],  "region": null,  "spec": null,  "reg": "upstate-sc",  "id": "biz-f15cddc27f"
+  ],  "base": "anderson",  "areas": [],  "region": null,  "spec": null,  "reg": "upstate-sc",  "seen": "Dec 2026",  "id": "biz-f15cddc27f"
  },
  {  "n": "Vacation To Go RVs LLC",  "c": "Pendleton, SC",  "p": "(864) 965-8965",  "u": "https://v2grv.com/service/",  "t": "center",  "e": false,  "r": false,  "d": "Vacation To Go RVs specializes in high-quality service for Newmar, Tiffin, Winnebago, Itasca and other major Class A gas and diesel brands. Its services include AquaHot Oasis repair, backup camera repair and replacement, electrical diagnostics, refrigeration and cooling repair, furnace repair, and awning repair or replacement. The shop serves RV owners in the Pendleton, Clemson, Greenville and Anderson area.",  "g": [
    "service center"
@@ -222,6 +222,6 @@ window.RV_LISTINGS_SC = [
  {  "n": "Freightliner Custom Chassis Factory Service Center",  "c": "Gaffney, SC",  "p": "855-253-0421",  "u": "https://www.fcccrv.com/owners/factory-service/",  "t": "center",  "e": false,  "r": true,  "d": "The Freightliner Custom Chassis Factory Service Center in Gaffney houses a dedicated motorhome facility with six service bays and factory-trained technicians. It has 20 RV electrical hookups and dump stations and provides secure parking for motorhome customers. The factory-trained technicians service premium chassis at the plant in Gaffney.",  "g": [
    "service center",
    "roadside / chassis"
-  ],  "base": "gaffney",  "areas": [],  "region": null,  "spec": "Sorry, we do not accept cash payments at this facility.",  "reg": "upstate-sc",  "id": "biz-1dfb3bb6ba"
+  ],  "base": "gaffney",  "areas": [],  "region": null,  "spec": "Sorry, we do not accept cash payments at this facility.",  "reg": "upstate-sc",  "seen": "Dec 2026",  "id": "biz-1dfb3bb6ba"
  }
 ];

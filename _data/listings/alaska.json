@@ -94,7 +94,9 @@
         "coverage_quotes": [
           "Call Earl's Mobile RV and we'll come to you in your driveway or even your campsite, to take care of business.",
           "We'll travel to Kenai, Seward, Homer, Palmer, Wasilla, Talkeetna....well, anywhere."
-        ]
+        ],
+        "checked": "https://www.earlsmobilervservice.com/",
+        "audited": "2026-12-26"
       },
       "reg": "anchorage-ak"
     },
@@ -127,7 +129,9 @@
           "We can diagnose and repair various types of problems with your RV including problems in your propane systems, heating systems, 12v & 120v electrical systems, water & sewage systems, appliances, and more.",
           "Get your unit prepared for the Summer & Winter season! We do winterizing, dewinterizing, seal & roof inspections, trailer bearing & brake inspections, pre-purchase inspections and more.",
           "GoNorth Alaska Car & RV Rental | RV Service & Parts 5011 Spenard Road, Bldg A Anchorage, AK 99517"
-        ]
+        ],
+        "checked": "https://gonorth-alaska.com/rv-service-repair/rv-service-repair-anchorage/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -162,7 +166,9 @@
           "Brake System Repair",
           "Suspension Repair",
           "Wheel Alignments"
-        ]
+        ],
+        "checked": "https://www.alignmentcenterak.com/Services/RV-Repair-Anchorage-AK",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -192,7 +198,9 @@
         "roadside_quote": "Welcome to our RV repair and maintenance website, where we specialize in keeping your home on the road running smoothly.",
         "coverage_quotes": [
           "Our shop rate is $145 per hour with a1 hour minimum."
-        ]
+        ],
+        "checked": "https://masrvalaska.com/rv-maintenance-repairs/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -225,7 +233,9 @@
           "With our team of qualified repair specialists, we offer repairs, preventive maintenance, and detailing on most all aspects of a motorhome or camper van.",
           "Vehicle Chassis repairs and maintenance",
           "Automotive systems diagnostics and repair"
-        ]
+        ],
+        "checked": "https://www.alaskafamilydetails.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -257,7 +267,9 @@
           "Alaska Performance RV & Marine is a preferred repair center for multiple insurance companies and local contractors.",
           "Our experts can provide services for the following, and more:",
           "We have a large selection of the things that make RV-ing more enjoyable, not just for repairs."
-        ]
+        ],
+        "checked": "https://alaskaperformancerv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -290,7 +302,9 @@
         "coverage_quotes": [
           "We have experts at RV service that are outfitted to help fix any issue that you might be having.",
           "Location All Locations Anchorage, AK Soldotna, AK Wasilla, AK"
-        ]
+        ],
+        "checked": "https://www.dependableakrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -322,7 +336,9 @@
         "coverage_quotes": [
           "Great Alaskan Holidays is also the only motorhome dealership and rental company in Alaska that is a certified Winnebago Warranty Center!",
           "We continually invest in an extensive preventive maintenance program for our entire motorhome rental fleet."
-        ]
+        ],
+        "checked": "https://www.greatalaskanholidays.com/pages/rv-parts-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -354,7 +370,9 @@
         "coverage_quotes": [
           "With literally decades of experience, our techs are competent to repair all makes and models of recreational vehicles.",
           "Valley RV does warranty work on all Keystone, Northwood, and Forest River models and we honor most extended service contracts."
-        ]
+        ],
+        "checked": "https://www.valleyrvcenter.com/service-department/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -386,7 +404,9 @@
         "coverage_quotes": [
           "Camper Valley Rv Service Department has a Winterization Drive-thru open",
           "Basic winterize Price starts at $205."
-        ]
+        ],
+        "checked": "https://campervalleyrv.com/parts-service/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -418,7 +438,9 @@
         "coverage_quotes": [
           "We also work with Joe's Mobile RV Service Repairs, both at our location and mobile services.",
           "At Kenai Peninsula RV Parts, we specialize in the sale of RV parts, including awnings, steps, water heaters, furnaces, toilets, appliances, and more."
-        ]
+        ],
+        "checked": "https://www.kprvparts.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -440,16 +462,20 @@
         "North Pole"
       ],
       "region": "Fairbanks and the Interior",
-      "spec": null,
+      "spec": "Finished for the 2026 season. The site says it is back in the spring.",
       "evidence": {
-        "phone_quote": "907-460-7888 arcticrvrepair@gmail.com (chenariverrunner@gmail.com)",
+        "phone_quote": "907-460-7888",
         "type_quote": "Arctic Mobile RV Repair and Service in Fairbanks, Alaska",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Specializing is affordable winterization, dewinterization, inspections and RV system repairs. We come to you to take the hassle out of RV maintenance.",
-          "Alaska roads put a beating on you RV appliances. We can troubleshoot the issue and either repair or suggest replacement options."
-        ]
+          "Alaska roads put a beating on you RV appliances. We can troubleshoot the issue and either repair or suggest replacement options.",
+          "Thank you for a great 2026 season!",
+          "We'll see you in the spring!"
+        ],
+        "checked": "https://arctic-rv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -481,7 +507,9 @@
         "coverage_quotes": [
           "For your convenience, we come to your location and get your adventure back on track.",
           "We offer a variety of maintenance services ranging from air conditioners to water heaters."
-        ]
+        ],
+        "checked": "https://campside-rv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -511,7 +539,9 @@
         "coverage_quotes": [
           "All accessories can be inspected and diagnosed for failure issues.",
           "Do not worry, we can handle it and repair it all!"
-        ]
+        ],
+        "checked": "https://h-hservice.com/rv-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -542,7 +572,9 @@
         "coverage_quotes": [
           "Our summers are spent in Alaska, where the rugged roads can test any RV's durability.",
           "My mobile services are here to keep you on track, no matter where your journey leads."
-        ]
+        ],
+        "checked": "https://www.freedomadriftrvtech.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -574,7 +606,9 @@
         "coverage_quotes": [
           "We can come to you for Diagnosis and Repair.",
           "Our expertise lies in offering a range of services such as appliance repairs, fixing water leaks, and roof repairs, using advanced diagnostics for accurate problem identification and ensuring your RV is back on the road in prime condition."
-        ]
+        ],
+        "checked": "https://www.pricervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -606,7 +640,9 @@
         "coverage_quotes": [
           "We serve Tok, AK, Delta Junction, AK, Whitehorse, YT (Yukon Territory), and surrounding areas.",
           "Call (907) 883-5508 to schedule your appointment."
-        ]
+        ],
+        "checked": "https://www.alcanlegendsautoandtowing.com/RV-Repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -640,7 +676,9 @@
         "coverage_quotes": [
           "7593 E Ashmore Ave Wasilla, AK 99654",
           "Technician/Appliance Diagnosis and Repair: AC Units, Furnaces, Water Heaters, Refrigerators, Hydraulics, Slide-out (slide-rooms), Electrical diagnosis, Electrical component replacement, Landing Gear, etc."
-        ]
+        ],
+        "checked": "https://cachecamper.com/repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -699,7 +737,9 @@
           "On Site at Kyllonen's RV Park",
           "Mobile Services Available Throughout the Lower 48 States October - April",
           "74160 Anchor Point Rd"
-        ]
+        ],
+        "checked": "https://www.kyllonensrvpark.com/onsiteservices",
+        "audited": "2026-12-26"
       }
     }
   ]
