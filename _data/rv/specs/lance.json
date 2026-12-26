@@ -1,0 +1,38 @@
+{
+  "status": "unverified",
+  "updated": "2026-12-26",
+  "by": "duet",
+  "brand": "Lance",
+  "maker": "Lance Camper Mfg.",
+  "models": [
+    {
+      "id": "lance-truck-campers",
+      "brand": "Lance",
+      "model": "Truck Campers",
+      "type": "truck-camper",
+      "model_year": null,
+      "name_confirmed": true,
+      "lineup_url": "https://www.lancecamper.com/truck-campers",
+      "lineup_read": null,
+      "floorplans_listed": null,
+      "floorplans_complete": false,
+      "notes": "Line name is from the lancecamper.com home page (served as a stored copy, date unknown). The truck camper index, the 2026 Truck Camper Model Guide blog post and the brochure index all refused the fetch tool (robots disallowed) on 2026-12-26 and were not retried. The 1172 model page came back as a stored copy (date unknown) with feature text only and no specifications. No figures recorded.",
+      "floorplans": []
+    },
+    {
+      "id": "lance-travel-trailers",
+      "brand": "Lance",
+      "model": "Travel Trailers",
+      "type": "travel-trailer",
+      "model_year": null,
+      "name_confirmed": true,
+      "lineup_url": "https://www.lancecamper.com/",
+      "lineup_read": "2026-12-26",
+      "floorplans_listed": null,
+      "floorplans_complete": false,
+      "notes": "The home page (stored copy, date unknown) names Lance Ultra-Light Travel Trailers but gave no links. No travel trailer page was read because the site's other pages refused the fetch tool. A search result shows a 2025 trailer brochure PDF on lancecamper.com; it was not read. No figures recorded.",
+      "floorplans": []
+    }
+  ],
+  "notes": "lancecamper.com refused most pages to the fetch tool (robots disallowed), so this file holds the two model lines with no floorplans. The home page also names a Lance toy hauler line, which is out of scope here. Next pass needs another way to read the maker's pages."
+}

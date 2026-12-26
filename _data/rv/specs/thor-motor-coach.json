@@ -1067,7 +1067,7 @@
           "water_heater_type": "tank",
           "sleeps": 2,
           "chassis": "RAM Promaster 3500 Window Van Chassis, 3.6L Pentastar V6",
-          "notes": "Motorhome: GCWR 12,000 lbs, Hitch Weight Rating 5,000 lbs, fuel 24 gal. Dry weight, cargo capacity and LP capacity not printed. Length is Exterior Length (W/O Ladder). Refrigerator is from the Kitchen standard-features list, not the spec table. Water heater printed as 2.64 gal; the page lists an LP Tank feature with no capacity. Waste tank printed as 4.75 gal."
+          "notes": "Motorhome: GCWR 12,000 lbs, Hitch Weight Rating 5,000 lbs, fuel 24 gal. Dry weight, cargo capacity and LP capacity not printed. Length is Exterior Length (W/O Ladder). Refrigerator is from the Kitchen standard-features list, not the spec table. Water heater printed as 2.64 gal; the page lists an LP Tank feature with no capacity. Cassette toilet (the Bedroom & Bathroom list prints Cassette Toilet), so there is no black tank: the page prints Waste Water 4.75 gal and no Black Water line, and black_gal holds that 4.75 gal waste figure (checked 2026-12-26)."
         },
         {
           "floorplan": "20Y",
@@ -1147,7 +1147,7 @@
           "water_heater_type": "tank",
           "sleeps": 2,
           "chassis": "RAM Promaster 3500 Window Van Chassis, 3.6L Pentastar V6",
-          "notes": "Motorhome: GCWR 12,000 lbs, Hitch Weight Rating 5,000 lbs, fuel 24 gal. Dry weight, cargo capacity and LP capacity not printed. Length is Exterior Length (W/O Ladder). Refrigerator is from the Kitchen standard-features list, not the spec table. Water heater printed as 2.64 gal; the page lists an LP Tank feature with no capacity. Waste tank printed as 4.75 gal."
+          "notes": "Motorhome: GCWR 12,000 lbs, Hitch Weight Rating 5,000 lbs, fuel 24 gal. Dry weight, cargo capacity and LP capacity not printed. Length is Exterior Length (W/O Ladder). Refrigerator is from the Kitchen standard-features list, not the spec table. Water heater printed as 2.64 gal; the page lists an LP Tank feature with no capacity. Cassette toilet (the Bedroom & Bathroom list prints Cassette Toilet), so there is no black tank: the page prints Waste Water 4.75 gal and no Black Water line, and black_gal holds that 4.75 gal waste figure (checked 2026-12-26)."
         },
         {
           "floorplan": "20Y",
