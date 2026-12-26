@@ -1490,7 +1490,7 @@
     "sources": []
   },
   "parts/index.html": {
-    "hash": "3e5b5b17ebcef28d",
+    "hash": "f3c47578e56b85fa",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1514,10 +1514,10 @@
     "claims": []
   },
   "tools/fuel-cost.html": {
-    "hash": "091bd38923817ead",
+    "hash": "3e89c7cd5e114c36",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-26, three rounds, picture rebuild: wording checked against the page's own text and math, tools driven in a browser, all findings fixed; outside sources not reopened",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": "_specs/fuel-cost.md",
     "spec_waived": false,
@@ -1685,10 +1685,10 @@
     "claims": []
   },
   "tools/rv-loan.html": {
-    "hash": "318bb5b4f79be74d",
+    "hash": "8fc1c3fe76ea1eb4",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-26, three rounds, picture rebuild: wording checked against the page's own text and math, tools driven in a browser, all findings fixed; outside sources not reopened. No spec, waived as before",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1818,10 +1818,10 @@
     ]
   },
   "tools/snow-load.html": {
-    "hash": "97809c9ea9be3a2c",
+    "hash": "a0a7f4751d6b0446",
     "status": "verified",
-    "verified_by": "merged with main; fresh Sonnet review, Jayco depth fix re-checked",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-26, three rounds, picture rebuild: wording checked against the page's own text and math, tools driven in a browser, all findings fixed; outside sources not reopened. No spec, waived as before",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1848,30 +1848,30 @@
     "claims": []
   },
   "tools/tire-date-code.html": {
-    "hash": "eaa20612368efcdb",
+    "hash": "c2da03d079833e23",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 fresh-context review 2026-12-24, tire photo and plant code sentence",
-    "verified_at": "2026-12-24",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-26, three rounds, picture rebuild: wording checked against the page's own text and math, tools driven in a browser, all findings fixed; outside sources not reopened. No spec, waived as before",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": "0236e49d3d18ccd8"
   },
   "tools/tire-pressure-by-load.html": {
-    "hash": "3071ee9501317973",
+    "hash": "c8cce4ea42f7986b",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-26, three rounds, picture rebuild: wording checked against the page's own text and math, tools driven in a browser, all findings fixed; outside sources not reopened. No spec, waived as before",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/watts-to-amps.html": {
-    "hash": "356613bc93c1bf4a",
+    "hash": "c1311c35265c9d68",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-26, three rounds, picture rebuild: wording checked against the page's own text and math, tools driven in a browser, all findings fixed; outside sources not reopened",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": "_specs/watts-to-amps.md",
     "spec_waived": false,

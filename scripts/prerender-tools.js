@@ -35,7 +35,13 @@ const TOOLS = [
     hosts: ['bt-answer', 'bt-pic', 'bt-say', 'bt-draw', 'bt-bank', 'bt-tot', 'bt-apps'] },
   { page: 'tools/shore-power-load.html', scripts: ['assets/js/config.js', 'assets/js/powerload.js'],
     hosts: ['e-answer', 'e-gauge', 'e-say', 'e-appliances', 'e-result'] },
-  { page: 'tools/tire-date-code.html', scripts: ['assets/js/tiredate.js'], hosts: ['dot-result'] },
+  { page: 'tools/tire-date-code.html', scripts: ['assets/js/viz.js', 'assets/js/tiredate.js'], hosts: ['dot-result', 'dot-wall'] },
+  { page: 'tools/tire-pressure-by-load.html', scripts: ['assets/js/viz.js', 'assets/js/tirepressure.js'],
+    hosts: ['tpl-results', 'tpl-sidewall', 'tpl-size', 'tpl-ranges', 'tpl-axle-fields'] },
+  { page: 'tools/fuel-cost.html', scripts: ['assets/js/viz.js', 'assets/js/fuelcost.js'], hosts: ['fuel-result'] },
+  { page: 'tools/snow-load.html', scripts: ['assets/js/viz.js', 'assets/js/snowload.js'], hosts: ['snow-result', 'snow-how'] },
+  { page: 'tools/watts-to-amps.html', scripts: ['assets/js/viz.js', 'assets/js/wattsamps.js'], hosts: ['e-result', 'e-breakers'] },
+  { page: 'tools/rv-loan.html', scripts: ['assets/js/viz.js', 'assets/js/rvloan.js'], hosts: ['l-result', 'l-terms'] },
 ];
 
 /* The value a field starts with, read from the page's own markup. */

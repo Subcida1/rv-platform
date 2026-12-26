@@ -20,28 +20,16 @@ function makeEl(id) {
     fire(ev) { (listeners[ev] || []).forEach(fn => fn()); },
   };
 }
-['l-price', 'l-down', 'l-rate', 'l-term', 'l-result'].forEach(id => { elements[id] = makeEl(id); });
+['l-price', 'l-down', 'l-rate', 'l-term', 'l-terms', 'l-result'].forEach(id => { elements[id] = makeEl(id); });
 elements['l-term'].value = '60';
-
-// stub the three "Use this" buttons so the wiring can run and be exercised
-const rateButtons = ['7.50', '7.68', '7.77'].map(rate => {
-  const listeners = {};
-  return {
-    attrs: { 'data-rate': rate },
-    listeners,
-    addEventListener(ev, fn) { (listeners[ev] = listeners[ev] || []).push(fn); },
-    fire(ev) { (listeners[ev] || []).forEach(fn => fn.call(this)); },
-    getAttribute(name) { return this.attrs[name] || null; },
-  };
-});
 
 const sandbox = { window: {}, console };
 sandbox.document = {
   getElementById: id => elements[id] || null,
-  querySelectorAll: sel => (sel === '.js-use-rate' ? rateButtons : []),
+  querySelectorAll: () => [],
 };
 vm.createContext(sandbox);
-const code = fs.readFileSync(path.join(ROOT, 'assets/js/rvloan.js'), 'utf8');
+const code = fs.readFileSync(path.join(ROOT, 'assets/js/viz.js'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'assets/js/rvloan.js'), 'utf8');
 vm.runInContext(code, sandbox);
 
 const RV = sandbox.window.RVLoan;
@@ -73,9 +61,9 @@ elements['l-price'].value = '50000';
 elements['l-rate'].value = '7.99';
 elements['l-price'].fire('input');
 const html = elements['l-result'].innerHTML;
-check('renders monthly payment total', html.indexOf('w-total') !== -1);
-check('renders total interest row', html.indexOf('Total interest') !== -1);
-check('renders total paid row', html.indexOf('Total paid') !== -1);
+check('renders monthly payment total', html.indexOf('$1,013.58') !== -1);
+check('renders total interest', html.indexOf('of that is interest') !== -1);
+check('renders the whole cost', html.indexOf('costs you $60,815') !== -1);
 check('renders not-a-loan-offer disclaimer', html.indexOf('Not a loan offer') !== -1);
 
 // term change recomputes
@@ -88,22 +76,19 @@ elements['l-down'].value = '50000';
 elements['l-down'].fire('input');
 check('down covers price shows no-loan message', elements['l-result'].innerHTML.indexOf('No loan needed') !== -1);
 
-// rate range row appears for a normal rate, and carries the illustration label
-elements['l-down'].value = '';
-elements['l-rate'].value = '9.99';
+// every term is drawn side by side, and exactly one is chosen
+elements['l-down'].value = '9000'; elements['l-price'].value = '45000'; elements['l-rate'].value = '7.68'; elements['l-term'].value = '120';
 elements['l-price'].fire('input');
-check('rate range row renders', elements['l-result'].innerHTML.indexOf('If your rate differs') !== -1);
-check('rate range row is labelled an illustration', elements['l-result'].innerHTML.indexOf('illustration only') !== -1);
-// and it still renders at the exact low-band button rate (the old boundary bug)
-elements['l-rate'].value = '7.50';
-elements['l-rate'].fire('input');
-check('rate range row renders at the 7.50 button rate', elements['l-result'].innerHTML.indexOf('If your rate differs') !== -1);
+const bars = elements['l-terms'].innerHTML;
+check('all nine terms are offered', (bars.match(/data-set="l-term"/g) || []).length === 9);
+check('one term is pressed, the one in use', (bars.match(/aria-pressed="true"/g) || []).length === 1 && /data-v="120" aria-pressed="true"/.test(bars));
+check('the bar and the answer agree', bars.indexOf('<b>$431</b><small>10 yr') !== -1 && elements['l-result'].innerHTML.indexOf('$430.72') !== -1);
+check('the whole cost is down payment plus payments', elements['l-result'].innerHTML.indexOf('costs you $60,686') !== -1);
 
-// "Use this" button fills the APR field and recomputes
-elements['l-rate'].value = '';
-rateButtons[1].fire('click');           // 7.68
-check('use-rate button fills the APR field', elements['l-rate'].value === '7.68');
-check('use-rate button recomputes the result', elements['l-result'].innerHTML.indexOf('7.68') !== -1);
+// the three credit score buttons still carry the rates the page's table gives
+const page = fs.readFileSync(path.join(ROOT, 'tools/rv-loan.html'), 'utf8');
+['7.50', '7.68', '7.77'].forEach(r => check('rate button ' + r, page.indexOf('data-set="l-rate" data-v="' + r + '"') !== -1));
+check('the opening loan is labeled an example', /id="vz-ex"[^>]*>Example/.test(page));
 
 // an entry the tool cannot use is named, not ignored
 [['l-price', '-100', 'RV price has to be'], ['l-down', 'abc', 'Down payment has to be'], ['l-rate', '-2', 'APR has to be']].forEach(c => {
