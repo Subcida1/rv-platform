@@ -680,6 +680,7 @@ def hub(rows, oem_count, model_count=0):
         <div class="guide-go sp-12">Open the walkthrough &#8594;</div>
       </a>
       <p class="man-status">Own a Forest River? <a class="link" href="manuals/forest-river.html">Find your Forest River owner manual by model</a>.</p>
+      <p class="man-status">Shopping, or checking a weight? <a class="link" href="manuals/rv-specs.html">Compare RV specs by model and floorplan</a>.</p>
     </div>
   </div>
 
