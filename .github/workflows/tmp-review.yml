@@ -1,0 +1,24 @@
+# Temporary: screenshots of the RV specs page for one review. Not for main.
+name: tmp-review
+on:
+  push:
+    branches: [claude/project-thread-b8ad3f]
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p "$RUNNER_TEMP/pw" "$RUNNER_TEMP/out"
+          (cd "$RUNNER_TEMP/pw" && npm init -y >/dev/null && npm i --ignore-scripts playwright-core >/dev/null)
+          node scripts/tmp-review/serve.js & sleep 1
+          OUT="$RUNNER_TEMP/out" PW="$RUNNER_TEMP/pw/node_modules/playwright-core" timeout 240 node scripts/tmp-review/ui.js | tee "$RUNNER_TEMP/out/log.txt"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: look
+          path: ${{ runner.temp }}/out
+          retention-days: 3
