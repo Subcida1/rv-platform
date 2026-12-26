@@ -1,6 +1,6 @@
 {
  "note": "Appliance control-board replacements, taken from Dinosaur Electronics' own cross-reference charts and traceable to the chart each row came from. Built by scripts/fetch-dinosaur-charts.py; do not edit by hand.",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-25",
  "sources": {
   "dometic": {
    "title": "Dinosaur Electronics, replacements for Dometic refrigerator boards",
@@ -1483,6 +1483,108 @@
    "model": "878 3-way",
    "control": "61602822",
    "eyebrow": "N/A"
+  }
+ ],
+ "norcold_by_part": [
+  {
+   "old": "621267",
+   "new": "6212XX",
+   "jumper": "621267"
+  },
+  {
+   "old": "621267.001",
+   "new": "6212XX",
+   "jumper": "621267"
+  },
+  {
+   "old": "621268",
+   "new": "6212XX",
+   "jumper": "621268"
+  },
+  {
+   "old": "621268.001",
+   "new": "6212XX",
+   "jumper": "621268"
+  },
+  {
+   "old": "621269",
+   "new": "6212XX",
+   "jumper": "621269"
+  },
+  {
+   "old": "621269.001",
+   "new": "6212XX",
+   "jumper": "621269"
+  },
+  {
+   "old": "621270",
+   "new": "6212XX",
+   "jumper": "621270"
+  },
+  {
+   "old": "621270.001",
+   "new": "6212XX",
+   "jumper": "621270"
+  },
+  {
+   "old": "621271",
+   "new": "6212XX",
+   "jumper": "621271"
+  },
+  {
+   "old": "621271.001",
+   "new": "6212XX",
+   "jumper": "621271"
+  },
+  {
+   "old": "619353",
+   "new": "6212XX",
+   "jumper": "621267"
+  },
+  {
+   "old": "619360",
+   "new": "6212XX",
+   "jumper": "621269"
+  },
+  {
+   "old": "619361",
+   "new": "6212XX",
+   "jumper": "621270"
+  },
+  {
+   "old": "632168.001",
+   "new": "6212XX",
+   "jumper": "621267"
+  },
+  {
+   "old": "618198",
+   "new": "N991",
+   "jumper": "618198"
+  },
+  {
+   "old": "618224",
+   "new": "N991",
+   "jumper": "618224"
+  },
+  {
+   "old": "618574",
+   "new": "N991",
+   "jumper": "618574"
+  },
+  {
+   "old": "618575",
+   "new": "N991",
+   "jumper": "618575"
+  },
+  {
+   "old": "618828",
+   "new": "N991",
+   "jumper": "618828"
+  },
+  {
+   "old": "619378",
+   "new": "N991",
+   "jumper": "619378"
   }
  ],
  "onan": [

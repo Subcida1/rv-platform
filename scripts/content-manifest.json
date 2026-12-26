@@ -1523,10 +1523,10 @@
     "claims": []
   },
   "tools/fuel-cost.html": {
-    "hash": "4f8beda4d065cb85",
+    "hash": "091bd38923817ead",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/fuel-cost.md",
     "spec_waived": false,
@@ -1664,20 +1664,20 @@
     "claims": []
   },
   "tools/rv-anode-rod.html": {
-    "hash": "3d4d6942682f015c",
+    "hash": "7c0357400a3417ea",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the change, PASS after re-check. One wording fix only. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/rv-appliance-board-finder.html": {
-    "hash": "5cfd0ff23420a21e",
+    "hash": "6bcfa7e37e4e50d7",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1694,10 +1694,10 @@
     "claims": []
   },
   "tools/rv-loan.html": {
-    "hash": "566f66ac3b6fde34",
+    "hash": "318bb5b4f79be74d",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1714,20 +1714,20 @@
     "claims": []
   },
   "tools/rv-toilet-valve.html": {
-    "hash": "c31ff814549263e8",
+    "hash": "97cf4234eb6d207e",
     "status": "verified",
-    "verified_by": "Ported sweep fixes 2026-12-21 by Sonnet 5.6, checked by a separate Sonnet reviewer; its findings were applied as written. No spec, waived as before",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/rv-water-filter.html": {
-    "hash": "ad050e1c92758ad2",
+    "hash": "bd85b7b9f7f016aa",
     "status": "verified",
-    "verified_by": "Claude Duet (Opus 5.5), independent re-verify of PR 33 in a fresh context on T's standing approval of 2026-12-18; every new or changed result line checked against the opened sources and sample inputs run; change is a Start over button only, no figures or advice changed",
-    "verified_at": "2026-12-18",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1827,9 +1827,9 @@
     ]
   },
   "tools/snow-load.html": {
-    "hash": "170c39d5e1fa916c",
+    "hash": "97809c9ea9be3a2c",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
+    "verified_by": "merged with main; fresh Sonnet review, Jayco depth fix re-checked",
     "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
@@ -1867,26 +1867,20 @@
     "claims": "0236e49d3d18ccd8"
   },
   "tools/tire-pressure-by-load.html": {
-    "hash": "f4d54a0acc893fc5",
+    "hash": "3071ee9501317973",
     "status": "verified",
-    "verified_by": "independent Claude Duet fresh-context review, 2026-12-18, not the author: all 8 sizes checked row by row against Goodyear doc 052097 (every pressure and load matches, plus load range marks D, E, G on LT235/85R16 single and dual); Goodyear PSB 2014-01 quotes on 65 mph, 10 psi for 66 to 75 mph, no added capacity, wheel and valve limit read and match; Michelin heaviest end and same pressure across axle quotes match; Bridgestone duals half, axle end overload, wheel rating and never below placard read and match; Discount Tire load range max psi C 50 to G 110 match; 26 math tests pass; hub card examples recomputed (65 psi, 80 psi with 5 percent left). PASS",
-    "verified_at": "2026-12-18",
-    "sources": [
-      "Goodyear Load/Inflation Information doc 052097 (2017)",
-      "Goodyear PSB 2014-01",
-      "https://business.michelinman.com/people-transportation/rv/load-and-inflation-tables",
-      "https://bridgestoneamericas.com/en/company/safety/choosing-tires/rv-tires",
-      "https://www.discounttire.com/blog/trailer-tire-load-range"
-    ],
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before",
+    "verified_at": "2026-12-25",
+    "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/watts-to-amps.html": {
-    "hash": "3501adc50966f8bc",
+    "hash": "356613bc93c1bf4a",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/watts-to-amps.md",
     "spec_waived": false,
