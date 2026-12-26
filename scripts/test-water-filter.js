@@ -144,11 +144,17 @@ DATA.form_factors.forEach((ff) => {
 })();
 
 // 5. the forks that are not a format, and the very first question.
-check('no answer asks the first question', T.identify({}).ask === 'connection');
-check('a standard thread asks what is being bought',
-      T.identify({ connection: 'ght' }).ask === 'buying');
+check('no answer asks the first question', T.identify({}).ask === 'buying');
+check('an inline filter asks about the hose end',
+      T.identify({ buying: 'inline' }).ask === 'connection');
+check('a housing and a cartridge never do',
+      T.identify({ buying: 'housing' }).result === 'housing' && T.identify({ buying: 'cartridge' }).ask === 'diameter');
+check('filters that do not fit a hose are listed apart', (function () {
+  const h = T.render({ result: 'inline' }), cut = h.indexOf('plumbed inside the RV');
+  return cut > 0 && h.indexOf('1/4 inch NPT') > cut && h.indexOf('WD-GDS') < cut;
+})());
 check('a bare spigot needs no part number and says so',
-      T.identify({ connection: 'bare' }).result === 'bare');
+      T.identify({ buying: 'inline', connection: 'bare' }).result === 'bare');
 check('an inline choice needs no dimensions',
       T.identify({ connection: 'ght', buying: 'inline' }).result === 'inline');
 check('a cartridge asks the diameter first',
@@ -176,7 +182,7 @@ if (fs.existsSync(PAGE)) {
   check('the page carries the result element', /id="wf-result"/.test(html));
   check('the result region is live', /id="wf-result"[^>]*aria-live="polite"/.test(html));
   check('the page states the first question in its own HTML, for a reader without script',
-        /data-wf="connection"/.test(html));
+        /data-wf="buying"/.test(html));
   check('the page has a reviewed line', /class="reviewed"/.test(html));
   check('the page links a related guide', /\/guides\/winterize-plumbing/.test(html));
 

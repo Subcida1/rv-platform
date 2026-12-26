@@ -167,6 +167,11 @@ check('and it shows no load', !/lb\/ft/.test(L.html));
   check('a negative depth gives no load', n.valid === false && n.load === 0);
 }
 
+// Jayco's depth limit: with no rating, 8 inches must never read as a light load.
+check('no rating, 8 inches is not called light', load({ depth: '8' }).html.indexOf('Lighter load so far') === -1 &&
+  load({ depth: '8' }).html.indexOf('<b>Clear it soon</b>') !== -1);
+check('no rating, 7 inches still reads light', load({ depth: '7' }).html.indexOf('<b>Lighter load so far</b>') !== -1);
+check('no rating names the Jayco depth', load({ depth: '8' }).html.indexOf('Jayco calls 8 inches of snow or more excessive') !== -1);
 check('a typed non-number depth is named', load({ depth: 'abc' }).html.indexOf('Snow depth has to be a number') !== -1);
 check('an empty depth keeps the prompt', load({ depth: '' }).html.indexOf('Enter how deep') !== -1);
 
@@ -184,6 +189,13 @@ check('an empty depth keeps the prompt', load({ depth: '' }).html.indexOf('Enter
   check('500 inches is refused as a typo', big.valid === false);
   check('the refusal names the limit', /120 inches or less/.test(load({ depth: '500' }).html));
 })();
+
+/* NO RATING: advice, not a label (Dec 25, 2026). Wet weight decides, against the two published figures. */
+check('4 inches with no rating is a lighter load', /Lighter load so far/.test(load({ depth: '4' }).html));      // wet 7
+check('14 inches with no rating says clear it soon', /Clear it soon/.test(load({ depth: '14' }).html));         // wet 24.5
+check('18 inches with no rating says clear the snow', /Clear the snow/.test(load({ depth: '18' }).html));       // wet 31.5
+check('and says the reader\'s own roof may be built for less', /Yours may be built for less/.test(load({ depth: '4' }).html));
+check('a typed rating still gives the verdict instead', !/What to do/.test(load({ depth: '18', rating: '40' }).html));
 
 console.log('\n' + (failed ? failed + ' failure(s)' : 'snow load calculator: all checks passed'));
 process.exit(failed ? 1 : 0);

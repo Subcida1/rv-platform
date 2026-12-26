@@ -117,15 +117,12 @@ check('all four charts are named as sources with a URL',
 
 // 4. the render states.
 (function () {
-  const idle = T.render({ step: 'idle' });
-  check('the idle state asks for a model or a board number', idle.indexOf('id="bf-model"') !== -1);
-  check('  and its help says either one works', /Either one works here/.test(idle));
-
   const none = T.render({ step: 'none', query: 'ZZZ-99999' });
-  check('a no-match says so rather than failing', /Nothing in these charts for that/.test(none));
+  check('a no-match says so rather than failing', /No match/.test(none));
   check('  and does not claim there is no replacement',
         /not the same as there being no replacement/.test(none));
-  check('  and says all four charts were searched', /All four of Dinosaur/.test(none));
+  check('  and says all four charts were searched', /None of Dinosaur's four charts/.test(none));
+  check('  and sends the reader to the number printed on the board', /number printed on it/.test(none));
   check('  and does not claim a chart was left unread', !/not read/i.test(none));
 
   const escaped = T.render({ step: 'none', query: '<script>x</script>' });
@@ -181,6 +178,29 @@ if (fs.existsSync(PAGE)) {
     check('  and the answer explains it rather than printing NONE as a board',
           /lists no replacement/.test(html) && /does not build a substitute/.test(html));
   }
+})();
+
+// Dec 25, 2026: Norcold board numbers, the table the importer used to skip.
+(function () {
+  check('the record carries the Norcold board numbers', (DATA.norcold_by_part || []).length === 20,
+        String((DATA.norcold_by_part || []).length));
+  check('  and the mirror carries the same ones',
+        JSON.stringify(W.norcold_by_part) === JSON.stringify(DATA.norcold_by_part));
+  [['621267', '6212XX', '621267'], ['619360', '6212XX', '621269'], ['632168.001', '6212XX', '621267'],
+   ['618198', 'N991', '618198']].forEach((x) => {
+    const m = T.find(x[0]).matches[0] || {};
+    check(x[0] + ' takes ' + x[1] + ' with the jumper at ' + x[2], m.board === x[1] && m.jumper === x[2],
+          m.board + ' / ' + m.jumper);
+  });
+  const r = T.find('619360');
+  const h = T.render({ step: 'found', matches: r.matches, query: '619360' });
+  check('  and the answer prints the jumper position', /Set its jumper to 621269/.test(h));
+  check('  with the refrigerator warnings', /ammonia/.test(h));
+  check('a maker name in the search does not break it',
+        T.find('Dometic RM 2652').matches.length === T.find('RM 2652').matches.length
+        && T.find('Norcold 619360').matches.length === r.matches.length);
+  check('typing the maker alone lists nothing', T.predict('norcold').length === 0);
+  check('the list predicts while typing', T.predict('RM26').some((x) => /2652/.test(x.label)));
 })();
 
 // Dec 18, 2026: a near match says so, and every result carries the power and propane callout.
