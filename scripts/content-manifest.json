@@ -1398,10 +1398,10 @@
     "sources": []
   },
   "manuals/forest-river.html": {
-    "hash": "31f1230d4dfd829e",
+    "hash": "4ea68be5847f1a80",
     "status": "verified",
-    "verified_by": "Fresh no-context Sonnet 5.6 review of the recall refresh job and page wording, PASS after one fix round (2026-12-23)",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh no-context review of the three lines PR 132 added, PASS (2026-12-26): read the heading, the sentence and both links; 48 Coachmen and 84 East to West floorplans counted in _data/rv/specs and on manuals/rv-specs; both link targets exist; opened 3 Coachmen and 3 East to West maker pages, figures match (Leprechaun 230FS shows the Chevy version's) and both footers say a Division of Forest River, Inc. All other visible text hashes the same as the 2026-12-23 review and was not reviewed again",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": null,
     "spec_waived": true,
