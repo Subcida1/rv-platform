@@ -40,9 +40,11 @@ def page(makers):
         n = S.floorplans([m])
         kinds = [t[2] for t in S.TYPES if any(x["type"] == t[0] for x in m["models"])]
         kinds = kinds[:1] + [k if k.startswith("Class") else k.lower() for k in kinds[1:]]
+        owner = S.owner_of(m, makers)
+        about = ", ".join(kinds) + (". A %s brand" % owner if owner else "")
         groups.append('<details class="parts-sys js-maker" id="%s">\n<summary><h2>%s</h2> '
                       '<span class="sys-note">%s</span> <span class="parts-n">%d</span></summary>\n%s\n</details>'
-                      % (S.slug(m["brand"]), esc(m["brand"]), esc(", ".join(kinds)), n, S.lines_html(m)))
+                      % (S.slug(m["brand"]), esc(m["brand"]), esc(about), n, S.lines_html(m, owner)))
     body = """
   <div class="wrap page-intro">
     <div class="man-crumb"><a href="manuals/index.html">RV Manuals</a></div>

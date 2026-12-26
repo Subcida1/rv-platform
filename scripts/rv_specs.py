@@ -79,12 +79,43 @@ def type_label(line):
     return LABEL[line["type"]]
 
 
-def doubtful(line, plan):
-    """The maker's own page prints a figure that cannot be right, or that its other pages contradict."""
+# Rows whose notes say a printed figure looks wrong, and what a reader should be told about each.
+# The figures are the ones the sentence was written about, so corrected data stops the build here
+# instead of leaving an old warning on the page.
+DOUBTS = {
+    ("heartland-sundance-fifth-wheel", "29RLCS"): (
+        {"length_in": 408}, "the overall length is only 3 inches more than the pin to bumper length. "
+        "On this line's other floorplans the gap is 7 to 14 inches"),
+    ("jayco-jay-flight", "130RDW"): (
+        {"gray_gal": 40, "black_gal": 19.9}, "the gray and black tank sizes are the other way round "
+        "from the 130BH, 130BHW and 130RD"),
+    ("keystone-cougar", "364BHL"): (
+        {"hitch_weight_lb": 2331, "cargo_lb": 2331}, "the pin weight and the cargo weight are the "
+        "same number, 2,331 lb, so one may be a slip"),
+    ("keystone-hideout", "234MLS"): (
+        {"shipping_weight_lb": 7220}, "the shipping weight is 7,220 lb, but the 234MLSWE is "
+        "about the same length and prints 5,640 lb"),
+}
+
+
+def doubt(line, plan):
+    """What looks wrong in the maker's own figures for this floorplan, in words, or None."""
     dry, cargo, gvwr = (plan.get(k) for k in ("dry_weight_lb", "cargo_lb", "gvwr_lb"))
     if line["type"] not in MOTOR and None not in (dry, cargo, gvwr) and abs(dry + cargo - gvwr) > 400:
-        return True
-    return bool(re.search(r"check before use|worth a recheck", plan.get("notes") or ""))
+        return "the cargo weight is %s lb, but the GVWR minus the dry weight is %s lb" % (
+            number(cargo), number(gvwr - dry))
+    key = (line["id"], plan["floorplan"])
+    flagged = re.search(r"check before use|worth a recheck", plan.get("notes") or "")
+    if key in DOUBTS:
+        figures, words = DOUBTS[key]
+        if any(plan.get(k) != v for k, v in figures.items()):
+            raise SystemExit("FAIL  %s %s changed in the data: update or remove it in DOUBTS, "
+                             "scripts/rv_specs.py" % key)
+        return words
+    if flagged:
+        raise SystemExit("FAIL  the notes on %s %s say to check a figure: say which one in DOUBTS, "
+                         "scripts/rv_specs.py, or reword the note" % key)
+    return None
 
 
 def cells(line, plan):
@@ -126,7 +157,7 @@ def coverage(line, brand):
     return " %s may sell floorplans that are not in this table yet." % esc(brand)
 
 
-def line_html(line, brand):
+def line_html(line, brand, owner=""):
     plans = sorted(line["floorplans"], key=lambda p: (p.get("length_in") or 9999, p["floorplan"]))
     rows = [(p, dict(cells(line, p))) for p in plans]
     names = [name for name, _ in cells(line, plans[0])]
@@ -146,7 +177,7 @@ def line_html(line, brand):
         other = re.search(r"shows model year (\d{4})", p.get("notes") or "")
         tag = " <small>%s</small>" % other.group(1) if other and int(other.group(1)) != year else ""
         body.append('<tr><th scope="row"><a class="link" href="%s" target="_blank" rel="noopener">%s</a>%s%s</th>%s</tr>' % (
-            esc(p["src"]), esc(p["floorplan"]), "*" if doubtful(line, p) else "", tag,
+            esc(p["src"]), esc(p["floorplan"]), "*" if doubt(line, p) else "", tag,
             "".join("<td>%s</td>" % esc(row[c]) for c in columns)))
 
     host = urlparse(plans[0]["src"]).hostname.removeprefix("www.")
@@ -159,9 +190,16 @@ def line_html(line, brand):
     if "Shipping weight (lb)" in columns:
         notes.append("%s prints a shipping weight here, not a dry weight or a GVWR. "
                      "Do not compare it with another maker's dry weight." % esc(brand))
-    if any(doubtful(line, p) for p in plans):
-        notes.append("* One of the maker's own figures for this floorplan looks wrong. "
-                     "We show it as printed, so check with a dealer first.")
+    if line["type"] in MOTOR and type_label(line) == "Motorhome":
+        notes.append("The maker's page does not say which class this is. We list it with %s."
+                     % LABEL[line["type"]].rsplit(" ", 1)[0])
+    if any(re.search(r"\bWEIGHT\b.*without saying", p.get("notes") or "") for p in plans):
+        notes.append("%s prints a weight for these but does not say what kind, so we leave it out."
+                     % esc(brand))
+    for p in plans:
+        if doubt(line, p):
+            notes.append("<b>* %s:</b> on the maker's page, %s. We show the figures as printed. "
+                         "Ask a dealer which is right." % (esc(p["floorplan"]), doubt(line, p)))
     if not any(p.get("length_in") or p.get("gvwr_lb") or p.get("sleeps") for p in plans):
         notes.append("We could not read lengths, weights or tank sizes from %s, so only "
                      "floorplan names and equipment are here." % esc(host))
@@ -171,17 +209,26 @@ def line_html(line, brand):
             '<table class="rs-table"><thead><tr><th scope="col">Floorplan</th>%s</tr></thead>'
             '<tbody>\n%s\n</tbody></table></div>\n%s</details>') % (
         esc(line["id"]), line["type"],
-        esc(("%s %s %s" % (brand, line["model"], type_label(line))).lower()),
+        esc(" ".join(filter(None, (brand, line["model"], type_label(line), owner))).lower()),
         esc(line["model"]), ", ".join(esc(s) for s in small),
         esc("%s %s %s" % (brand, line["model"], type_label(line))),
         "".join('<th scope="col">%s</th>' % esc(c) for c in columns),
         "\n".join(body), "".join('<p class="rs-small">%s</p>' % n for n in notes))
 
 
-def lines_html(maker):
+def owner_of(maker, makers):
+    """The company behind a brand, when a reader may search for the company and we have no
+    brand of that name: Forest River for Coachmen. Empty for Thor or Winnebago, which we have."""
+    owner = re.search(r"\((.+)\)", maker.get("maker") or "")
+    if not owner or any(m["brand"].split()[0] == owner.group(1).split()[0] for m in makers):
+        return ""
+    return owner.group(1)
+
+
+def lines_html(maker, owner=""):
     order = [t[0] for t in TYPES]
     lines = sorted(maker["models"], key=lambda x: (order.index(x["type"]), x["model"].lower()))
-    return "\n".join(line_html(x, maker["brand"]) for x in lines)
+    return "\n".join(line_html(x, maker["brand"], owner) for x in lines)
 
 
 def reading_notes(makers):
