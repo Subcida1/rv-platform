@@ -70,7 +70,7 @@ check('50A draws no combined 80 percent line', elements['e-gauge'].innerHTML.ind
 RV.set(30, [0, 2, 4, 9]);
 check('over the limit draws the limit inside the bar', elements['e-gauge'].innerHTML.indexOf('sp-limit') !== -1 && elements['e-gauge'].innerHTML.indexOf('350 W over') !== -1);
 RV.set(30, [0, 8]);
-check('first draw: AC and fridge on 30A', elements['e-answer'].innerHTML.indexOf('1,750') !== -1 && elements['e-say'].innerHTML.indexOf('You are good') !== -1);
+check('AC and fridge on 30A', elements['e-answer'].innerHTML.indexOf('1,750') !== -1 && elements['e-say'].innerHTML.indexOf('You are good') !== -1);
 RV.set(15, [0, 2]);
 check('over budget draws the bad gauge and bar', elements['e-gauge'].innerHTML.indexOf('sp-gauge bad') !== -1 && elements['e-bar'].className === 'sz-bar bad');
 check('every number lists its source', elements['e-result'].innerHTML.indexOf('Ask The RV Engineer') !== -1 && elements['e-result'].innerHTML.indexOf('Cummins') !== -1);
