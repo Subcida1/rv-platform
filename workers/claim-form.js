@@ -106,7 +106,7 @@ const MAX_URL_LEN = 300;
 // The kind of submission. 'claim' = an existing listing; 'new' = a business we do
 // not have. Same table, same moderation desk, different review checklist.
 const KINDS_CLAIM = ['claim', 'new'];
-const LISTING_TYPES = ['mobile', 'center', 'both', 'detail'];
+const LISTING_TYPES = ['mobile', 'center', 'both'];
 
 /* Platform "websites" where mailbox control proves nothing about the business:
    a Facebook page, a Wix/Squarespace subdomain, a link-in-bio, a Google site. A
@@ -303,6 +303,8 @@ export const CLAIM_SQL = {
   ADD_CLAIMS_NOTIFIED: 'ALTER TABLE claims ADD COLUMN notified_at INTEGER',
   // Approved, the address was confirmed by its owner, and not yet told.
   SELECT_UNTOLD: "SELECT c.id, c.listing_key, c.business, c.email, c.new_website, r.phone FROM claims c LEFT JOIN listing_record r ON r.source_claim_id = c.id WHERE c.status = 'approved' AND c.confirmed_at IS NOT NULL AND c.notified_at IS NULL ORDER BY c.created_at LIMIT 20",
+  // Declined as not an RV service provider (claims.py decline), and not yet told.
+  SELECT_DECLINED_UNTOLD: "SELECT id, business, email, claimant_name FROM claims WHERE status = 'rejected' AND decision_note = 'not_rv' AND confirmed_at IS NOT NULL AND notified_at IS NULL ORDER BY created_at LIMIT 20",
   MARK_NOTIFIED: 'UPDATE claims SET notified_at = ? WHERE id = ? AND notified_at IS NULL',
   ADD_CLAIMS_REMINDERS:
     'ALTER TABLE claims ADD COLUMN reminders_n INTEGER NOT NULL DEFAULT 0',
@@ -838,7 +840,7 @@ async function readSubmission(request) {
     const fields = {};
     ['business', 'city', 'state', 'email', 'claimant_name', 'new_phone', 'new_website',
       'note', 'new_description', 'idem_key', 'turnstile', 'botcheck', 'kind', 'type', 'services', 'areas',
-      'photo_urls', 'license'].forEach((k) => { fields[k] = str(k); });
+      'photo_urls', 'license', 'rv_only'].forEach((k) => { fields[k] = str(k); });
     const files = [];
     for (const k of ['photo1', 'photo2']) {
       const f = fd.get(k);
@@ -956,7 +958,10 @@ async function handleNewClaim(request, env, allowed) {
       return json({ ok: false, error: 'A phone number is required for a new listing' }, 400, allowed);
     }
     if (LISTING_TYPES.indexOf(type) < 0) {
-      return json({ ok: false, error: 'Choose mobile, shop, both, or detailing only' }, 400, allowed);
+      return json({ ok: false, error: 'Choose mobile, shop, or both' }, 400, allowed);
+    }
+    if (data.rv_only !== true && data.rv_only !== 'true') {
+      return json({ ok: false, error: 'Only RV service providers can be listed' }, 400, allowed);
     }
   }
 
@@ -1286,20 +1291,9 @@ const STATE_PAGES = Object.fromEntries(('AL alabama,AK alaska,AZ arizona,AR arka
 // The name to use in the mail when the listing is visibly live, else null.
 async function liveName(env, row) {
   const base = env.SITE_BASE || 'https://originrv.com';
-  const st = row.listing_key.split(':')[0].toUpperCase();
   const listing = await findListing(base, row.listing_key, slug);
-  if (listing) {
-    if (!listing.own) return null;
-    return !row.phone || digits(listing.p) === digits(row.phone) ? listing.n : null;
-  }
-  // Detailers are on the state page only, sometimes under a shorter name: match their website.
-  const host = hostOf(row.new_website);
-  if (!host) return null;
-  const r = await fetch(base + '/directory/' + STATE_PAGES[st], { signal: AbortSignal.timeout(8000) });
-  if (!r.ok) return null;
-  const section = (await r.text()).split('id="detailing"')[1] || '';
-  return section.split('</ul>')[0].indexOf('//' + host) >= 0 || section.split('</ul>')[0].indexOf('//www.' + host) >= 0
-    ? row.business : null;
+  if (!listing || !listing.own) return null;
+  return !row.phone || digits(listing.p) === digits(row.phone) ? listing.n : null;
 }
 
 export async function sendLiveNotices(env, now = Date.now()) {
@@ -1339,9 +1333,49 @@ export async function sendLiveNotices(env, now = Date.now()) {
   return sent;
 }
 
+/* ---------- "we only list RV service providers" ----------
+   The set reply for a claim a person declined with `claims.py decline`. Marked
+   before sending, like the other mails: never sent twice. */
+export async function sendDeclineNotices(env, now = Date.now()) {
+  if (!env.DB || !env.RESEND_API_KEY) return 0;
+  await ensureClaimSchema(env);
+  const due = await env.DB.prepare(CLAIM_SQL.SELECT_DECLINED_UNTOLD).bind().all();
+  let sent = 0;
+  for (const row of due.results || []) {
+    const marked = await env.DB.prepare(CLAIM_SQL.MARK_NOTIFIED).bind(Math.floor(now / 1000), row.id).run();
+    if (!marked.meta.changes) continue;
+    let ok = false;
+    try {
+      const r = await fetch('https://api.resend.com/emails', {
+        method: 'POST',
+        headers: { Authorization: 'Bearer ' + env.RESEND_API_KEY, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          from: env.CLAIM_FROM || 'OriginRV <claims@originrv.com>', to: row.email,
+          reply_to: env.CLAIM_REPLY_TO || 'contact@originrv.com',
+          subject: 'Your OriginRV listing request: ' + row.business,
+          text: [
+            'Hi ' + row.claimant_name + ',', '',
+            'Thanks for sending in ' + row.business + '. OriginRV only lists RV service',
+            'providers: businesses whose work is RV repair and service. Businesses that',
+            'work on many kinds of vehicles, RVs among them, are not listed. That includes',
+            'tire shops, auto shops, truck shops, and washing and detailing businesses.',
+            'So we will not be adding this one.', '',
+            'If RV repair and service is your business and we got this wrong, reply and',
+            'tell us what you do, and we will take another look.', '', 'OriginRV',
+          ].join('\n'),
+        }),
+      });
+      ok = r.ok;
+    } catch (e) { ok = false; }
+    if (ok) sent++;
+    await env.DB.prepare(CLAIM_SQL.EVENT).bind(row.id, now, 'worker', 'decline_notice', ok ? 'sent' : 'failed').run();
+  }
+  return sent;
+}
+
 export default {
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(sendReminders(env).finally(() => sendLiveNotices(env)));
+    ctx.waitUntil(sendReminders(env).finally(() => sendLiveNotices(env)).finally(() => sendDeclineNotices(env)));
   },
 
   async fetch(request, env, ctx) {

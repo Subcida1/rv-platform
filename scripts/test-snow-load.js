@@ -167,6 +167,11 @@ check('and it shows no load', !/lb\/ft/.test(L.html));
   check('a negative depth gives no load', n.valid === false && n.load === 0);
 }
 
+// Jayco's depth limit: with no rating, 8 inches must never read as a light load.
+check('no rating, 8 inches is not called light', load({ depth: '8' }).html.indexOf('Lighter load so far') === -1 &&
+  load({ depth: '8' }).html.indexOf('<b>Clear it soon</b>') !== -1);
+check('no rating, 7 inches still reads light', load({ depth: '7' }).html.indexOf('<b>Lighter load so far</b>') !== -1);
+check('no rating names the Jayco depth', load({ depth: '8' }).html.indexOf('Jayco calls 8 inches of snow or more excessive') !== -1);
 check('a typed non-number depth is named', load({ depth: 'abc' }).html.indexOf('Snow depth has to be a number') !== -1);
 check('an empty depth keeps the prompt', load({ depth: '' }).html.indexOf('Enter how deep') !== -1);
 

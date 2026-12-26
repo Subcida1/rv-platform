@@ -1,0 +1,759 @@
+{
+ "_why": "Everyday trip topics of the new-owner guide: booking, no hookups, routes, fuel and dump stations, breakdowns, storms and pests. Figures and rules come from the documents in each section's Source lines.",
+ "parts": [
+  {
+   "id": "campsites",
+   "title": "Booking a campsite",
+   "summary": "Where to reserve a private, state or federal campsite, how far ahead, and what a cancellation costs.",
+   "sections": [
+    {
+     "id": "where-to-book",
+     "title": "Where to book private, state and federal campgrounds",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "table",
+       "head": [
+        "Campground",
+        "Where to book",
+        "What to expect"
+       ],
+       "rows": [
+        [
+         "National parks, forests and other federal land",
+         "Recreation.gov, or the park's own page",
+         "Many require a reservation. Many Bureau of Land Management sites are first come, first served."
+        ],
+        [
+         "State parks",
+         "That state's own reservation system",
+         "Each state sets its own booking window."
+        ],
+        [
+         "Private campgrounds and chains",
+         "The campground itself",
+         "A deposit at booking is common. Each campground writes its own cancellation rule."
+        ]
+       ],
+       "widths": [
+        30,
+        28,
+        42
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "Before you pay, check the site against your RV. Look for the maximum length, room for the slides, the hookups and the generator hours. See <a href=\"#shore-power\">30 amp and 50 amp service</a>."
+      },
+      {
+       "kind": "src",
+       "label": "Bureau of Land Management, camping",
+       "url": "https://www.blm.gov/programs/recreation/camping"
+      },
+      {
+       "kind": "src",
+       "label": "Recreation.gov, rules and reservation policies",
+       "url": "https://www.recreation.gov/rules-reservation-policies"
+      },
+      {
+       "kind": "src",
+       "label": "Flagstaff KOA, cancellation policy",
+       "url": "https://www.koa.com/campgrounds/flagstaff/cancellation-policy/"
+      }
+     ]
+    },
+    {
+     "id": "book-how-far-ahead",
+     "title": "How far ahead to book a campsite",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "Find the opening date for the park you want, and book that morning for a popular one."
+      },
+      {
+       "kind": "list",
+       "items": [
+        "<b>Recreation.gov:</b> every campground sets its own window. It is under the Seasons and Booking tab on the campground page.",
+        "<b>California state parks:</b> sought-after sites open six months ahead, a new day each morning at 8 a.m. Pacific.",
+        "<b>Texas state parks:</b> most overnight camping opens five months ahead."
+       ]
+      },
+      {
+       "kind": "src",
+       "label": "Recreation.gov, rules and reservation policies",
+       "url": "https://www.recreation.gov/rules-reservation-policies"
+      },
+      {
+       "kind": "src",
+       "label": "California State Parks, ReserveCalifornia questions",
+       "url": "https://www.parks.ca.gov/?page_id=29676"
+      },
+      {
+       "kind": "src",
+       "label": "Texas Parks and Wildlife, reservation questions",
+       "url": "https://tpwd.texas.gov/state-parks/park-reservation-information/faq"
+      }
+     ]
+    },
+    {
+     "id": "cancel-a-campsite",
+     "title": "What cancelling a campsite costs",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "callout",
+       "html": "<b>Cancel as soon as your plans change.</b> On Recreation.gov, cancelling a campsite the day before or the day of arrival costs $10 and the first night.",
+       "flag": "money"
+      },
+      {
+       "kind": "list",
+       "items": [
+        "An earlier cancellation on Recreation.gov costs a $10 service fee.",
+        "A no-show there costs $20 and the first night.",
+        "A private campground sets its own deadline. One KOA in Flagstaff asks RV sites to cancel seven days ahead."
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "A campground's own page overrides the general Recreation.gov rules."
+      },
+      {
+       "kind": "src",
+       "label": "Recreation.gov, rules and reservation policies",
+       "url": "https://www.recreation.gov/rules-reservation-policies"
+      },
+      {
+       "kind": "src",
+       "label": "Flagstaff KOA, cancellation policy",
+       "url": "https://www.koa.com/campgrounds/flagstaff/cancellation-policy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no-hookups",
+   "title": "Camping without hookups",
+   "summary": "Where you can camp with no hookups, how long you can stay, and how to make water, power and tank space last.",
+   "sections": [
+    {
+     "id": "dispersed-camping",
+     "title": "Free camping on BLM land and in national forests",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "Camping outside a developed campground is called dispersed camping. There is no water, toilet or trash pickup."
+      },
+      {
+       "kind": "list",
+       "items": [
+        "<b>Bureau of Land Management:</b> the usual limit is 14 days in any 28. Then you move, often 25 to 30 miles.",
+        "<b>National forests:</b> usually 14 days, and some forests allow less. Ask the district office.",
+        "<b>Roads:</b> some are too rough or narrow for an RV. Get the forest's Motor Vehicle Use Map and ask about the road first.",
+        "<b>Water:</b> camp well back from streams and lakes. The BLM asks for 200 feet.",
+        "<b>Fire:</b> check the restrictions for that area before you go."
+       ]
+      },
+      {
+       "kind": "src",
+       "label": "Bureau of Land Management, camping",
+       "url": "https://www.blm.gov/programs/recreation/camping"
+      },
+      {
+       "kind": "src",
+       "label": "US Forest Service, dispersed camping",
+       "url": "https://www.fs.usda.gov/r05/recreation/dispersed-camping"
+      }
+     ]
+    },
+    {
+     "id": "make-supplies-last",
+     "title": "How to make water, power and tank space last",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "steps",
+       "items": [
+        "Arrive with the fresh water tank full and the gray and black tanks empty.",
+        "Turn the water off while you soap up and while you scrub dishes.",
+        "Know what runs on the battery. The furnace fan is a heavy user overnight.",
+        "Download your maps and tell someone where you are. There may be no phone signal."
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "Never treat water from a creek or lake as safe to drink. See <a href=\"#two-electrical-systems\">the two electrical systems</a> and <a href=\"#three-tanks\">the three tanks</a>."
+      },
+      {
+       "kind": "callout",
+       "html": "<b>Carbon monoxide:</b> keep generator exhaust pointed away from your RV and your neighbor's, and test the CO alarm. See <a href=\"#safety\">stay safe</a>.",
+       "flag": "injury"
+      },
+      {
+       "kind": "p",
+       "html": "Generator and quiet hours are set by each campground. At Big Bend's Chisos Basin, generators run only from 8 to 11 a.m. and 5 to 8 p.m."
+      },
+      {
+       "kind": "src",
+       "label": "US Forest Service, dispersed camping",
+       "url": "https://www.fs.usda.gov/r05/recreation/dispersed-camping"
+      },
+      {
+       "kind": "src",
+       "label": "National Park Service, Big Bend campground rules",
+       "url": "https://www.nps.gov/bibe/planyourvisit/campground_rules.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "route-planning",
+   "title": "Route planning with your height and weight",
+   "summary": "Know your height and weight, find low bridges and posted limits, and check tunnels and park roads before you leave.",
+   "sections": [
+    {
+     "id": "measure-your-rv",
+     "title": "Measure your RV's height, length and weight",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "Measure to the highest point, including the air conditioner, vents and antennas. Add length and width, with the mirrors and the bike rack."
+      },
+      {
+       "kind": "p",
+       "html": "Get the loaded weight from a scale. Write height, length and weight on a card by the driver's seat. See <a href=\"#weights\">how much your RV can carry</a>."
+      },
+      {
+       "kind": "src",
+       "label": "National Park Service, Zion large vehicles",
+       "url": "https://www.nps.gov/zion/planyourvisit/the-zion-mount-carmel-tunnel.htm"
+      }
+     ]
+    },
+    {
+     "id": "low-bridges",
+     "title": "Low bridges and RV GPS",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "callout",
+       "html": "<b>A car GPS does not know how tall you are.</b> It can send you straight under a bridge that will take the roof off.",
+       "flag": "damage"
+      },
+      {
+       "kind": "list",
+       "items": [
+        "Set your height in a navigation app made for trucks or RVs, then still read every sign.",
+        "Check the state's traveler information site. Pennsylvania's 511PA has a Low Bridge map layer.",
+        "California publishes every clearance of 14 feet or less on its state highways.",
+        "Leave a margin. A posted height can be measured at a different point than where your RV will pass."
+       ]
+      },
+      {
+       "kind": "src",
+       "label": "PennDOT, check your height",
+       "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2025/penndot-launches-campaign-to-prevent-bridge-hits"
+      },
+      {
+       "kind": "src",
+       "label": "Caltrans, height and low clearances",
+       "url": "https://dot.ca.gov/programs/traffic-operations/legal-truck-access/height"
+      }
+     ]
+    },
+    {
+     "id": "weight-limit-signs",
+     "title": "Bridge weight limit signs",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "A weight limit sign means the whole vehicle, including anything you tow. If you are over the number, find another road."
+      },
+      {
+       "kind": "src",
+       "label": "Montana DOT, bridge load posting",
+       "url": "https://www.mdt.mt.gov/other/webdata/external/bridge/load-rating/loadposting/brochure.pdf"
+      }
+     ]
+    },
+    {
+     "id": "tunnels-and-park-roads",
+     "title": "Tunnels, park roads and propane restrictions",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "Some roads ban large vehicles outright, and some ban propane. Look up every tunnel and park road on your route."
+      },
+      {
+       "kind": "list",
+       "items": [
+        "<b>Zion, between Canyon Junction and the East Entrance:</b> no vehicle over 11 feet 4 inches high or 7 feet 10 inches wide. A single vehicle stops at 35 feet 9 inches long, a combination at 50 feet. A trailer stops at 26 feet from hitch to rear axle, and no vehicle may weigh more than 50,000 pounds.",
+        "<b>Baltimore's I-95 and I-895 tunnels:</b> no propane cylinders over 10 pounds. The usual 20 and 30 pound RV cylinders are over that."
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "Shut the propane off where a sign asks. See <a href=\"#propane-system\">propane</a>."
+      },
+      {
+       "kind": "src",
+       "label": "National Park Service, Zion large vehicles",
+       "url": "https://www.nps.gov/zion/planyourvisit/the-zion-mount-carmel-tunnel.htm"
+      },
+      {
+       "kind": "src",
+       "label": "Maryland Transportation Authority, hazardous materials",
+       "url": "https://mdta.maryland.gov/TunnelRestrictionsAndVehiclePermits"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fuel-and-dump",
+   "title": "Fuel and dump stations",
+   "summary": "What to shut off at the pump, which fuel your generator takes, and how to use a dump station.",
+   "sections": [
+    {
+     "id": "fueling-an-rv",
+     "title": "Fueling an RV safely",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "callout",
+       "html": "<b>Turn off every flame and igniter before you fuel.</b> Winnebago's manual says <b>\"All pilot lights, appliances, and their igniters (see operating instructions) shall be turned off before refueling of motor fuel tanks and/or propane containers.\"</b>",
+       "flag": "injury"
+      },
+      {
+       "kind": "steps",
+       "items": [
+        "Before you pull up to the pumps, turn off the propane appliances and close the propane tank valve.",
+        "Check the canopy height before you pull in.",
+        "Choose a pump with a straight way out. Watch the tail on the turn.",
+        "Keep the engine and generator off at the pump.",
+        "Read the fuel label before you lift the nozzle, then stay with it."
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "On a gas motorhome, check the generator's fuel too. Some chassis take E85, but Winnebago says its gasoline generator does not."
+      },
+      {
+       "kind": "src",
+       "label": "Winnebago, Minnie Winnie operator manual",
+       "url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202023/20MinnieWinnie.pdf"
+      }
+     ]
+    },
+    {
+     "id": "using-a-dump-station",
+     "title": "Finding and using an RV dump station",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "Look for one at your campground or the next one on your route. Some campgrounds have none, so check before you arrive with full tanks."
+      },
+      {
+       "kind": "list",
+       "items": [
+        "Empty tanks only into a sewer connection or a dump station, never onto the ground or into a storm drain.",
+        "The rinse hose at a dump station is not drinking water. Never fill your fresh tank from it.",
+        "Rinse the pad when you finish, and move off before you stow things."
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "The order and the steps are in <a href=\"#dumping-order\">dumping your tanks</a>."
+      },
+      {
+       "kind": "src",
+       "label": "Indiana Department of Health, sanitary dumping stations",
+       "url": "https://www.in.gov/health/eph/recreational-vehicle-campgrounds/sanitary-dumping-stations"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "breakdowns",
+   "title": "Who to call after a breakdown",
+   "summary": "Get out of traffic, then call the right people with the facts they will ask for.",
+   "sections": [
+    {
+     "id": "breakdown-get-safe",
+     "title": "What to do first when your RV breaks down",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "steps",
+       "items": [
+        "Get as far off the road as you can. A ramp or a lot is better than a shoulder.",
+        "Turn on the hazard flashers.",
+        "Stay belted in your seat if you are safe there. If you must get out, leave on the side away from traffic and get behind a guardrail.",
+        "Set out warning triangles only if you can do it without stepping into traffic."
+       ]
+      },
+      {
+       "kind": "callout",
+       "html": "<b>Smell propane or see fire?</b> Touch no switch or phone inside. Get everyone out and well away from the RV and the road, then call 911. Call 911 too if you are stopped in a traffic lane. See <a href=\"#know-what-to-do-if-you-smell-propane\">if you smell propane</a>.",
+       "flag": "injury"
+      },
+      {
+       "kind": "p",
+       "html": "For a flat or blowout, see <a href=\"#blowout\">a tire blows while you are driving</a>."
+      },
+      {
+       "kind": "src",
+       "label": "Maryland, what to do in a roadside emergency",
+       "url": "https://zerodeathsmd.gov/how-you-can-help/roadside-emergencies/"
+      },
+      {
+       "kind": "src",
+       "label": "Michigan State Police, roadside emergencies",
+       "url": "https://www.michigan.gov/msp/divisions/ohsp/how-to-handle-a-roadside-emergency"
+      }
+     ]
+    },
+    {
+     "id": "who-to-call",
+     "title": "Who to call for RV roadside help",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "table",
+       "head": [
+        "What happened",
+        "Call"
+       ],
+       "rows": [
+        [
+         "Danger to people, or you are in a traffic lane",
+         "911"
+        ],
+        [
+         "Stopped safely and need a tow or a tire",
+         "Your RV roadside plan. Some states also run a highway number, such as #77 in Maryland."
+        ],
+        [
+         "Engine or transmission on a motorhome",
+         "The chassis maker's roadside line, if it is under warranty"
+        ],
+        [
+         "Slide, jack, water or appliance fault",
+         "Your RV maker, or a <a href=\"directory/\">mobile RV technician</a>"
+        ]
+       ],
+       "widths": [
+        40,
+        60
+       ]
+      },
+      {
+       "kind": "src",
+       "label": "Maryland, what to do in a roadside emergency",
+       "url": "https://zerodeathsmd.gov/how-you-can-help/roadside-emergencies/"
+      }
+     ]
+    },
+    {
+     "id": "tell-the-tow-company",
+     "title": "What to tell the tow company",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "Say it is an RV before anything else, so they send a truck that can move it."
+      },
+      {
+       "kind": "list",
+       "items": [
+        "Where you are, with the mile marker and direction.",
+        "Length and height, and whether you drive it or tow it.",
+        "A motorhome's approximate front axle weight, from the certification label.",
+        "What failed, and whether it still steers and brakes."
+       ]
+      },
+      {
+       "kind": "src",
+       "label": "Winnebago, Minnie Winnie operator manual",
+       "url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202023/20MinnieWinnie.pdf"
+      }
+     ]
+    },
+    {
+     "id": "check-roadside-coverage",
+     "title": "Check your roadside coverage before the trip",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "A car plan may not cover an RV. At one AAA club, RV coverage is an add-on to Plus or Premier, with towing up to 100 miles and dollar caps."
+      },
+      {
+       "kind": "p",
+       "html": "Ask your insurer and your plan about weight limits, towing distance and whether a trailer counts. Save the number in your phone and on paper."
+      },
+      {
+       "kind": "src",
+       "label": "AAA Club Alliance, RV roadside coverage",
+       "url": "https://cluballiance.aaa.com/membership/what-if-my-recreational-vehicle-breaks-down"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "storms",
+   "title": "Storms and wind",
+   "summary": "How to get warnings, when to leave the RV, and what wind, lightning and floods do to a campsite.",
+   "sections": [
+    {
+     "id": "weather-warnings",
+     "title": "Get weather warnings and pick a shelter",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "steps",
+       "items": [
+        "When you arrive, find the nearest sturdy building. Ask the office where campers go in a storm.",
+        "Turn on emergency alerts on your phone, and carry a NOAA Weather Radio for places with no signal.",
+        "Learn the two words. A watch means be ready. A warning means act now."
+       ]
+      },
+      {
+       "kind": "src",
+       "label": "NOAA Weather Radio",
+       "url": "https://www.weather.gov/nwr/"
+      },
+      {
+       "kind": "p",
+       "html": "More in <a href=\"/guides/rv-hail-and-storm-safety\">hail and storm safety</a>."
+      },
+      {
+       "kind": "src",
+       "label": "National Weather Service, severe weather safety for campers",
+       "url": "https://www.weather.gov/media/grr/brochures/SevereWeatherSafetyForCampers2011.pdf"
+      }
+     ]
+    },
+    {
+     "id": "tornado-in-an-rv",
+     "title": "Tornado warnings at a campground",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "callout",
+       "html": "<b>Leave the RV.</b> Go to a storm shelter, basement or small inside room on the lowest floor of a sturdy building. With no building, drive to the closest shelter. A ditch is the last resort: lie flat and cover your head. Do not shelter under a highway overpass.",
+       "flag": "injury"
+      },
+      {
+       "kind": "src",
+       "label": "National Weather Service, severe weather safety for campers",
+       "url": "https://www.weather.gov/media/grr/brochures/SevereWeatherSafetyForCampers2011.pdf"
+      }
+     ]
+    },
+    {
+     "id": "high-wind",
+     "title": "High winds: parked and driving",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "The National Weather Service says RVs and trailers are not safe shelter from strong winds, and can be turned over parked or moving. In a high wind warning while parked, go to a sturdy building."
+      },
+      {
+       "kind": "list",
+       "items": [
+        "High wind forecast? Change the day you travel.",
+        "Bring the awning in before wind or heavy rain, and whenever you will be away a long time.",
+        "Park away from dead limbs and trees that can fall.",
+        "On the road, slow down and keep both hands on the wheel. Bridges and overpasses are the worst places in a crosswind."
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "See <a href=\"#mistake-8\">the awning in wind</a>."
+      },
+      {
+       "kind": "src",
+       "label": "National Weather Service, wind safety",
+       "url": "https://www.weather.gov/wrn/wind-sm"
+      },
+      {
+       "kind": "src",
+       "label": "Lippert, Solera power awning owner's manual",
+       "url": "https://forestriverinc.com/files/Component-Manuals/Awning/Lippert%20-%20Awning%20(Patio)%20Model%20Solera%20Power%20Awning%20Owner's%20Manual.pdf"
+      },
+      {
+       "kind": "src",
+       "label": "National Weather Service, severe weather safety for campers",
+       "url": "https://www.weather.gov/media/grr/brochures/SevereWeatherSafetyForCampers2011.pdf"
+      }
+     ]
+    },
+    {
+     "id": "lightning-and-floods",
+     "title": "Lightning and flash floods",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "Thunder means lightning is close enough to strike. Go into a sturdy building or a metal-topped car with the windows up. Stay there 30 minutes after the last thunder."
+      },
+      {
+       "kind": "callout",
+       "html": "<b>Never drive into water over the road.</b> Six inches of fast water can knock an adult down. A foot can carry away most cars, and two feet can carry off SUVs and trucks. Turn around.",
+       "flag": "injury"
+      },
+      {
+       "kind": "p",
+       "html": "Do not camp in a low spot beside water. Watch for flooding at night."
+      },
+      {
+       "kind": "src",
+       "label": "National Weather Service, lightning tips",
+       "url": "https://www.weather.gov/safety/lightning-tips"
+      },
+      {
+       "kind": "src",
+       "label": "National Weather Service, flood safety",
+       "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown"
+      },
+      {
+       "kind": "src",
+       "label": "National Weather Service, severe weather safety for campers",
+       "url": "https://www.weather.gov/media/grr/brochures/SevereWeatherSafetyForCampers2011.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pests",
+   "title": "Mice and insects",
+   "summary": "Shut mice out, clean droppings without breathing them, and keep spiders and wasps out of the burners.",
+   "sections": [
+    {
+     "id": "keep-mice-out",
+     "title": "How to keep mice out of an RV",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "A mouse fits through a gap a quarter inch high. Look where pipes, wires and vents pass through the floor and walls."
+      },
+      {
+       "kind": "list",
+       "items": [
+        "Seal gaps with metal or coarse steel wool. Mice chew through foam, rubber and plastic.",
+        "Keep food and pet food in sealed containers, and take it all out for storage.",
+        "Set snap traps along walls and wherever you find droppings. Check them often.",
+        "Skip the ultrasonic plug-ins. There is little evidence they drive mice away."
+       ]
+      },
+      {
+       "kind": "src",
+       "label": "University of California, house mouse",
+       "url": "https://ipm.ucanr.edu/home-and-landscape/house-mouse/"
+      }
+     ]
+    },
+    {
+     "id": "clean-mouse-droppings",
+     "title": "How to clean up mouse droppings safely",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "callout",
+       "html": "<b>Never sweep or vacuum mouse droppings or nests.</b> Deer mice can carry hantavirus, and the dust carries it into your lungs.",
+       "flag": "injury"
+      },
+      {
+       "kind": "steps",
+       "items": [
+        "Open the windows and doors, leave for 30 minutes.",
+        "Put on rubber or nitrile gloves.",
+        "Soak droppings and nests with disinfectant, or 1 part bleach to 9 parts water mixed that day. Wait 10 minutes.",
+        "Pick it up with paper towels, double bag it, then wash your gloves and hands."
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "A heavy infestation needs professional cleaning. Fever, muscle aches or short breath in the weeks after exposure mean see a doctor and say you were around mice."
+      },
+      {
+       "kind": "src",
+       "label": "National Park Service, hantavirus and cleanup",
+       "url": "https://www.nps.gov/articles/000/upload/Hantavirus-fact-sheet-and-light-infestation-cleaning-guidanceJune2025-508c.pdf"
+      }
+     ]
+    },
+    {
+     "id": "spiders-and-wasps-in-burners",
+     "title": "Spiders and wasps in RV burners and vents",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "p",
+       "html": "Spiders, mud wasps and other insects nest in gas burner tubes. The burner then lights late or burns badly."
+      },
+      {
+       "kind": "list",
+       "items": [
+        "A healthy flame is hard and blue. A soft, lazy or very yellow one means something is wrong.",
+        "Look in the water heater, furnace and fridge vents after storage and before the first trip.",
+        "Never put a screen over a furnace vent. Inspect and clear it instead. For the water heater and fridge vents, follow the maker's manual."
+       ]
+      },
+      {
+       "kind": "callout",
+       "html": "<b>Yellow or lazy flame, or late or rough ignition?</b> Shut the appliance off. A bad flame can make carbon monoxide, so if anyone feels sick or the CO alarm sounds, get out. Clean only a water heater burner tube yourself, as its manual shows. Send furnace faults to a technician.",
+       "flag": "injury"
+      },
+      {
+       "kind": "p",
+       "html": "See <a href=\"/guides/rv-furnace-carbon-monoxide\">furnace and carbon monoxide</a>."
+      },
+      {
+       "kind": "src",
+       "label": "Dometic, water heater preventive maintenance",
+       "url": "https://support.dometic.com/en/waterheaters-gas/Preventative-maintenance-instructions-a75f"
+      }
+     ]
+    },
+    {
+     "id": "wasp-nests",
+     "title": "Wasp nests at the campsite",
+     "open": true,
+     "blocks": [
+      {
+       "kind": "list",
+       "items": [
+        "Wasps flying straight in and out of one spot have a nest there. Keep away from it.",
+        "Paper wasps rarely sting. Mud daubers rarely sting either.",
+        "Leave a yellowjacket nest to the campground or a pest control company."
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "Trouble breathing or swelling away from the sting means call 911."
+      },
+      {
+       "kind": "src",
+       "label": "University of California, yellowjackets and other wasps",
+       "url": "https://ipm.ucanr.edu/home-and-landscape/yellowjackets-and-other-social-wasps/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
 import { readShard } from '../workers/claim-verify.js';
-import worker, { sendLiveNotices } from '../workers/claim-form.js';
+import worker, { sendLiveNotices, sendDeclineNotices } from '../workers/claim-form.js';
 
 const db = new DatabaseSync(':memory:');
 const stmt = (sql, args = []) => ({
@@ -95,6 +95,22 @@ assert.equal(mails[0].to, 'pat@acmerv.com');
 assert.equal(mails[0].reply_to, 'contact@originrv.com');
 assert.equal(await sendLiveNotices(env), 0, 'only once');
 console.log('ok   listing-is-live email: waits for publish, sends once');
+
+db.exec("UPDATE claims SET status = 'rejected', decision_note = 'other', notified_at = NULL, confirmed_at = 1");
+mails = [];
+assert.equal(await sendDeclineNotices(env), 0, 'an ordinary reject emails nobody');
+db.exec("UPDATE claims SET decision_note = 'not_rv'");
+assert.equal(await sendDeclineNotices(env), 1);
+assert.match(mails[0].text, /only lists RV service/);
+assert.equal(mails[0].reply_to, 'contact@originrv.com');
+assert.equal(await sendDeclineNotices(env), 0, 'only once');
+console.log('ok   decline email: only for not_rv, sends once');
+
+const newBiz = { kind: 'new', business: 'Tire Co', city: 'Bend', state: 'OR', email: 'a@tireco.com', claimant_name: 'Al', new_phone: '541-555-0100', type: 'mobile', idem_key: 'idem-rvonly-1' };
+let res = await post('/claim', newBiz);
+assert.equal(res.status, 400, 'a new business without the RV box is refused');
+assert.match((await res.json()).error, /Only RV service providers/);
+console.log('ok   new listing needs the RV service provider box');
 
 assert.deepEqual(readShard("window.X=[{n:'A',d:'say \\'hi\\'',u:`https://a.co`,e:!1,r:!0,ll:[-1.5,.5],\"q\":null}];"),
   [{ n: 'A', d: "say 'hi'", u: 'https://a.co', e: false, r: true, ll: [-1.5, 0.5], q: null }]);

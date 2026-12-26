@@ -41,6 +41,7 @@
     3 lb/ft2 when light and dry to 21 lb/ft2 when wet and heavy. 21 / 12 = 1.75 per inch, the top of
     the range the depth result now shows next to Keystone's settled figure. */
  var PER_IN_WET = 21 / 12;
+ var JAYCO_IN = 8;          // Jayco's towable manual: 8 inches or more of snow is excessive, a depth and not a weight
  var MAX_DEPTH = 120;       // inches: an entry check, a deeper figure is a typo
  var UNDER_MAX = 90;        // percent: at or under this, the load is safely inside the rating
  var AT_MAX = 100;          // percent: at or under this, it is at the edge of it
@@ -186,10 +187,11 @@
    } else {
      // No rating: plain advice against the only two roof figures makers publish, never called the reader's own.
      var worst = r.wetLoad !== null ? r.wetLoad : r.load;
-     var step = worst > REF_RATING ? ['bad', 'Clear the snow'] : (worst > REF_LOW ? ['warn', 'Clear it soon'] : ['ok', 'Lighter load so far']);
+     var step = worst > REF_RATING ? ['bad', 'Clear the snow'] : (worst > REF_LOW || (r.mode === 'depth' && r.qty >= JAYCO_IN) ? ['warn', 'Clear it soon'] : ['ok', 'Lighter load so far']);
      rows += '<div class="w-overall ' + step[0] + '"><span>What to do</span><b>' + step[1] + '</b><small>' +
        (r.wetLoad !== null ? 'This could weigh up to ' + fmt(worst) + ' lb/ft\u00b2 if the snow is wet. ' : '') +
        'Two makers publish a roof figure: ' + REF_RATING + ' lb/ft\u00b2 from Keystone and ' + REF_LOW + ' from Boxabl. ' +
+       'Jayco calls ' + JAYCO_IN + ' inches of snow or more excessive. ' +
        'Yours may be built for less, so with no rating in your manual, clear snow early. ' +
        '<a href="/tools/snow-load#clear">How to clear it safely</a>.</small></div>';
    }

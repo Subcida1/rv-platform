@@ -81,6 +81,10 @@
     "trailer-brake-adjustment": "towing-and-running-gear",
     "rv-awning-cleaning": "roof-and-body",
     "rv-hail-and-storm-safety": "roof-and-body",
-    "rv-where-is-it-leaking": "roof-and-body"
+    "rv-where-is-it-leaking": "roof-and-body",
+    "rv-water-hose-freezing": "water-and-plumbing",
+    "rv-window-insulation": "heating-and-cooling",
+    "rv-mattress-wet-underneath": "heating-and-cooling",
+    "rv-skirting": "heating-and-cooling"
   }
 }
