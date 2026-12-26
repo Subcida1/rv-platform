@@ -1472,9 +1472,9 @@
     "sources": []
   },
   "manuals/start-here.html": {
-    "hash": "14e4f338647030ab",
+    "hash": "cbcc216ec9c83d2e",
     "status": "verified",
-    "verified_by": "PR 131 check fixes: sway callout now cites Airstream, which says ease off, steer little, trailer brake by hand",
+    "verified_by": "line by line source check of the seven trip chapters and the tongue weight line, against each cited agency and maker page",
     "verified_at": "2026-12-26",
     "sources": [],
     "spec": "_specs/start-here.md",

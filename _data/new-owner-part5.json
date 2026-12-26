@@ -74,7 +74,7 @@
       {
        "kind": "list",
        "items": [
-        "<b>Recreation.gov:</b> every campground sets its own window. It is under the Seasons and Booking tab on the campground page.",
+        "<b>Recreation.gov:</b> every campground sets its own window. Look under the Seasons &amp; Fees tab on the campground page.",
         "<b>California state parks:</b> sought-after sites open six months ahead, a new day each morning at 8 a.m. Pacific.",
         "<b>Texas state parks:</b> most overnight camping opens five months ahead."
        ]
@@ -93,6 +93,11 @@
        "kind": "src",
        "label": "Texas Parks and Wildlife, reservation questions",
        "url": "https://tpwd.texas.gov/state-parks/park-reservation-information/faq"
+      },
+      {
+       "kind": "src",
+       "label": "Recreation.gov, tips for booking popular campsites",
+       "url": "https://www.recreation.gov/articles/list/tips-for-making-campsite-reservations-at-popular-locations/281"
       }
      ]
     },
@@ -327,7 +332,7 @@
      "blocks": [
       {
        "kind": "callout",
-       "html": "<b>Turn off every flame and igniter before you fuel.</b> Winnebago's manual says <b>\"All pilot lights, appliances, and their igniters (see operating instructions) shall be turned off before refueling of motor fuel tanks and/or propane containers.\"</b>",
+       "html": "<b>Turn off every flame and igniter before you fuel.</b> Winnebago's manual says <b>\"All pilot lights, appliances, and their ignitors (see operating instructions) shall be turned off before refueling of motor fuel tanks and/or propane containers.\"</b>",
        "flag": "injury"
       },
       {
@@ -376,6 +381,11 @@
        "kind": "src",
        "label": "Indiana Department of Health, sanitary dumping stations",
        "url": "https://www.in.gov/health/eph/recreational-vehicle-campgrounds/sanitary-dumping-stations"
+      },
+      {
+       "kind": "src",
+       "label": "San Diego County, RV dump stations",
+       "url": "https://www.sandiegocounty.gov/dpw/rv"
       }
      ]
     }
@@ -418,6 +428,11 @@
        "kind": "src",
        "label": "Michigan State Police, roadside emergencies",
        "url": "https://www.michigan.gov/msp/divisions/ohsp/how-to-handle-a-roadside-emergency"
+      },
+      {
+       "kind": "src",
+       "label": "AAA Club Alliance, how to stay safe in a roadside emergency",
+       "url": "https://cluballiance.aaa.com/the-extra-mile/advice/car/stay-safe-in-a-roadside-emergency"
       }
      ]
     },
@@ -443,7 +458,7 @@
         ],
         [
          "Engine or transmission on a motorhome",
-         "The chassis maker's roadside line, if it is under warranty"
+         "The chassis maker's roadside line, if your chassis is still covered"
         ],
         [
          "Slide, jack, water or appliance fault",
@@ -459,6 +474,11 @@
        "kind": "src",
        "label": "Maryland, what to do in a roadside emergency",
        "url": "https://zerodeathsmd.gov/how-you-can-help/roadside-emergencies/"
+      },
+      {
+       "kind": "src",
+       "label": "Ford Pro, 2025 motorhome guide, roadside assistance",
+       "url": "https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/upfit/rv/FRD25-CVH-MotorhomeGuide_Final.pdf"
       }
      ]
     },
@@ -557,6 +577,11 @@
        "kind": "src",
        "label": "National Weather Service, severe weather safety for campers",
        "url": "https://www.weather.gov/media/grr/brochures/SevereWeatherSafetyForCampers2011.pdf"
+      },
+      {
+       "kind": "src",
+       "label": "National Weather Service, what to do during a tornado",
+       "url": "https://www.weather.gov/safety/tornado-during"
       }
      ]
     },
@@ -575,7 +600,7 @@
         "High wind forecast? Change the day you travel.",
         "Bring the awning in before wind or heavy rain, and whenever you will be away a long time.",
         "Park away from dead limbs and trees that can fall.",
-        "On the road, slow down and keep both hands on the wheel. Bridges and overpasses are the worst places in a crosswind."
+        "On the road, slow down and keep both hands on the wheel. Bridges and overpasses are especially risky in a crosswind."
        ]
       },
       {
@@ -653,7 +678,7 @@
       {
        "kind": "list",
        "items": [
-        "Seal gaps with metal or coarse steel wool. Mice chew through foam, rubber and plastic.",
+        "Seal gaps with metal. Coarse steel wool works as a quick plug, but it can rust. Mice chew through foam, rubber and plastic.",
         "Keep food and pet food in sealed containers, and take it all out for storage.",
         "Set snap traps along walls and wherever you find droppings. Check them often.",
         "Skip the ultrasonic plug-ins. There is little evidence they drive mice away."
@@ -682,12 +707,12 @@
         "Open the windows and doors, leave for 30 minutes.",
         "Put on rubber or nitrile gloves.",
         "Soak droppings and nests with disinfectant, or 1 part bleach to 9 parts water mixed that day. Wait 10 minutes.",
-        "Pick it up with paper towels, double bag it, then wash your gloves and hands."
+        "Pick it up with paper towels and double bag it. Disinfect your gloves before you take them off, then wash your hands."
        ]
       },
       {
        "kind": "p",
-       "html": "A heavy infestation needs professional cleaning. Fever, muscle aches or short breath in the weeks after exposure mean see a doctor and say you were around mice."
+       "html": "A heavy infestation takes a respirator and more protection than gloves, so leave it to a professional. Fever, muscle aches or short breath in the weeks after exposure mean see a doctor and say you were around mice."
       },
       {
        "kind": "src",
@@ -726,6 +751,11 @@
        "kind": "src",
        "label": "Dometic, water heater preventive maintenance",
        "url": "https://support.dometic.com/en/waterheaters-gas/Preventative-maintenance-instructions-a75f"
+      },
+      {
+       "kind": "src",
+       "label": "Suburban, furnace operation guide",
+       "url": "https://suburbanrv.com/files/product_documents/Furnace%20Manual/Suburban%20Furnace%20Operation%20Guide%204-26-22-FINAL.pdf"
       }
      ]
     },
@@ -750,6 +780,11 @@
        "kind": "src",
        "label": "University of California, yellowjackets and other wasps",
        "url": "https://ipm.ucanr.edu/home-and-landscape/yellowjackets-and-other-social-wasps/"
+      },
+      {
+       "kind": "src",
+       "label": "Poison Control, bee stings and allergic reactions",
+       "url": "https://www.poison.org/articles/2012-jun/bee-stings-is-it-an-allergic-reaction"
       }
      ]
     }

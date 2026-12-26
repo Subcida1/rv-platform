@@ -1206,6 +1206,41 @@
    "label": "Airstream, trailer sway",
    "url": "https://support.airstream.com/hc/en-us/articles/360030840992",
    "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Recreation.gov, tips for booking popular campsites",
+   "url": "https://www.recreation.gov/articles/list/tips-for-making-campsite-reservations-at-popular-locations/281",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "San Diego County, RV dump stations",
+   "url": "https://www.sandiegocounty.gov/dpw/rv",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "AAA Club Alliance, how to stay safe in a roadside emergency",
+   "url": "https://cluballiance.aaa.com/the-extra-mile/advice/car/stay-safe-in-a-roadside-emergency",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Ford Pro, 2025 motorhome guide, roadside assistance",
+   "url": "https://content.fordpro.com/content/dam/fordpro/us/en-us/pdf/upfit/rv/FRD25-CVH-MotorhomeGuide_Final.pdf",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "National Weather Service, what to do during a tornado",
+   "url": "https://www.weather.gov/safety/tornado-during",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Suburban, furnace operation guide",
+   "url": "https://suburbanrv.com/files/product_documents/Furnace%20Manual/Suburban%20Furnace%20Operation%20Guide%204-26-22-FINAL.pdf",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Poison Control, bee stings and allergic reactions",
+   "url": "https://www.poison.org/articles/2012-jun/bee-stings-is-it-an-allergic-reaction",
+   "provenance": "fetch-confirmed"
   }
  ]
 }
