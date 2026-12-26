@@ -889,8 +889,15 @@ GUIDE_CHAPTERS = [
     ("systems", "How your RV works", None),
     ("water-and-waste", "Water, waste and tanks", None),
     ("seasons", "Cold, heat and storage", ("guide-snow-fifth-wheel", "A fifth wheel and pickup in falling snow")),
+    ("campsites", "Booking a campsite", None),
+    ("no-hookups", "Camping without hookups", None),
+    ("storms", "Storms and wind", None),
+    ("pests", "Mice and insects", None),
     ("maintenance", "Maintenance and wear", ("guide-trailer-tires", "The two axles and tires of a travel trailer")),
     ("driving-and-towing", "Driving and towing", ("guide-highway-towing", "A car towing a silver travel trailer on a highway")),
+    ("route-planning", "Route planning: height and weight", None),
+    ("fuel-and-dump", "Fuel and dump stations", None),
+    ("breakdowns", "Who to call after a breakdown", None),
     ("costs", "Costs and paperwork", None),
     ("questions", "Quick answers", None),
     ("find-your-manual", "Manuals, terms and sources", None),
@@ -934,6 +941,11 @@ GUIDE_DEEPER = {
     "driving-and-towing": [("guides/rv-towing-capacity", "Towing capacity"), ("guides/rv-towing-trailer", "Towing a trailer"),
                            ("tools/weight-calculator", "Weight calculator"), ("tools/fuel-cost", "Fuel cost tool"),
                            ("tools/state-trailer-brake-laws", "Trailer brake laws")],
+    "no-hookups": [("guides/rv-solar-basics", "Solar basics"), ("guides/rv-generator-sizing", "Generator sizing"),
+                   ("tools/battery-runtime", "Battery runtime tool")],
+    "route-planning": [("tools/weight-calculator", "Weight calculator"), ("guides/rv-towing-capacity", "Towing capacity")],
+    "fuel-and-dump": [("tools/fuel-cost", "Fuel cost tool"), ("guides/rv-black-tank", "Black tank care")],
+    "breakdowns": [("directory/", "Find a technician")],
     "costs": [("tools/rv-loan", "RV loan tool")],
     "find-your-manual": [("manuals/", "All RV manuals"), ("manuals/recalls", "Recalls"), ("directory/", "Find a technician")],
 }
@@ -990,7 +1002,10 @@ def guide_topics(data):
     for cid, pid in (("before-delivery", "before-delivery"), ("first-days", "first-days"), ("gear", "gear"),
                      ("water-and-waste", "water-and-waste"), ("seasons", "seasons"),
                      ("maintenance", "maintenance"), ("driving-and-towing", "driving-and-towing"),
-                     ("costs", "costs"), ("questions", "questions")):
+                     ("costs", "costs"), ("questions", "questions"), ("campsites", "campsites"),
+                     ("no-hookups", "no-hookups"), ("storms", "storms"), ("pests", "pests"),
+                     ("route-planning", "route-planning"), ("fuel-and-dump", "fuel-and-dump"),
+                     ("breakdowns", "breakdowns")):
         part_topics(cid, pid)
     for gid in ("system-order", "systems-connect"):
         title, html = groups[gid]
@@ -1006,7 +1021,8 @@ def guide_topics(data):
           % (len(items), "".join('<li><a href="%s" rel="nofollow noopener">%s</a></li>'
                                  % (i["url"], i["label"]) for i in items)))
     for pid in ("first-days", "systems", "water-and-waste", "seasons", "maintenance",
-                "driving-and-towing", "questions"):
+                "driving-and-towing", "questions", "campsites", "no-hookups", "storms", "pests",
+                "route-planning", "fuel-and-dump", "breakdowns"):
         if parts[pid].get("summary"):
             out[pid][0] = "<p>%s</p>" % parts[pid]["summary"]
     return out

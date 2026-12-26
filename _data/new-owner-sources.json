@@ -1066,6 +1066,141 @@
    "label": "Michelin, RV Tires: Guide for Proper Use and Maintenance (December 2024)",
    "url": "https://dxm.contentcenter.michelin.com/api/wedia/dam/variation/micasset/668395/original",
    "provenance": "fetched 2026-12-18"
+  },
+  {
+   "label": "Recreation.gov, rules and reservation policies",
+   "url": "https://www.recreation.gov/rules-reservation-policies",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "California State Parks, ReserveCalifornia questions",
+   "url": "https://www.parks.ca.gov/?page_id=29676",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Texas Parks and Wildlife, reservation questions",
+   "url": "https://tpwd.texas.gov/state-parks/park-reservation-information/faq",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Flagstaff KOA, cancellation policy",
+   "url": "https://www.koa.com/campgrounds/flagstaff/cancellation-policy/",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Bureau of Land Management, camping",
+   "url": "https://www.blm.gov/programs/recreation/camping",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "US Forest Service, dispersed camping",
+   "url": "https://www.fs.usda.gov/r05/recreation/dispersed-camping",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "National Park Service, Big Bend campground rules",
+   "url": "https://www.nps.gov/bibe/planyourvisit/campground_rules.htm",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "PennDOT, check your height",
+   "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/statewide/2025/penndot-launches-campaign-to-prevent-bridge-hits",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Caltrans, height and low clearances",
+   "url": "https://dot.ca.gov/programs/traffic-operations/legal-truck-access/height",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Montana DOT, bridge load posting",
+   "url": "https://www.mdt.mt.gov/other/webdata/external/bridge/load-rating/loadposting/brochure.pdf",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "National Park Service, Zion large vehicles",
+   "url": "https://www.nps.gov/zion/planyourvisit/the-zion-mount-carmel-tunnel.htm",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Maryland Transportation Authority, hazardous materials",
+   "url": "https://mdta.maryland.gov/TunnelRestrictionsAndVehiclePermits",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Winnebago, Minnie Winnie operator manual",
+   "url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202023/20MinnieWinnie.pdf",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Indiana Department of Health, sanitary dumping stations",
+   "url": "https://www.in.gov/health/eph/recreational-vehicle-campgrounds/sanitary-dumping-stations",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Maryland, what to do in a roadside emergency",
+   "url": "https://zerodeathsmd.gov/how-you-can-help/roadside-emergencies/",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Michigan State Police, roadside emergencies",
+   "url": "https://www.michigan.gov/msp/divisions/ohsp/how-to-handle-a-roadside-emergency",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "AAA Club Alliance, RV roadside coverage",
+   "url": "https://cluballiance.aaa.com/membership/what-if-my-recreational-vehicle-breaks-down",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "National Weather Service, wind safety",
+   "url": "https://www.weather.gov/wrn/wind-sm",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "NOAA Weather Radio",
+   "url": "https://www.weather.gov/nwr/",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "National Weather Service, severe weather safety for campers",
+   "url": "https://www.weather.gov/media/grr/brochures/SevereWeatherSafetyForCampers2011.pdf",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "National Weather Service, lightning tips",
+   "url": "https://www.weather.gov/safety/lightning-tips",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "National Weather Service, flood safety",
+   "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Lippert, Solera power awning owner's manual",
+   "url": "https://forestriverinc.com/files/Component-Manuals/Awning/Lippert%20-%20Awning%20(Patio)%20Model%20Solera%20Power%20Awning%20Owner's%20Manual.pdf",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "University of California, house mouse",
+   "url": "https://ipm.ucanr.edu/home-and-landscape/house-mouse/",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "National Park Service, hantavirus and cleanup",
+   "url": "https://www.nps.gov/articles/000/upload/Hantavirus-fact-sheet-and-light-infestation-cleaning-guidanceJune2025-508c.pdf",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "Dometic, water heater preventive maintenance",
+   "url": "https://support.dometic.com/en/waterheaters-gas/Preventative-maintenance-instructions-a75f",
+   "provenance": "fetch-confirmed"
+  },
+  {
+   "label": "University of California, yellowjackets and other wasps",
+   "url": "https://ipm.ucanr.edu/home-and-landscape/yellowjackets-and-other-social-wasps/",
+   "provenance": "fetch-confirmed"
   }
  ]
 }
