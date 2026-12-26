@@ -124,7 +124,7 @@
     return v;
   }
 
-  var state = { service: 30, on: [0, 8] };
+  var state = { service: 30, on: [] };
 
   function draw() {
     var v = verdict(state.service, state.on), scale = Math.max(v.budget, v.run);
