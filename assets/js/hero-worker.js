@@ -106,7 +106,7 @@ float fogAt(float depth){
  vec2 q=abs(p-uText.xy)/uText.zw;
  float d=pow(pow(q.x,3.2)+pow(q.y,3.2),1./3.2);
  float text=uTextFog*(1.-smoothstep(.80,uSoft,d));
- float foot=smoothstep(uFoot-90.,uFoot,p.y);
+ float foot=smoothstep(uFoot-830.,uFoot+40.,p.y);
  return clamp(max(max(text,foot),depth),0.,1.);}`;
 /* The land: flat facets with their edges lit. Lines run teal on the plains to
    magenta on the peaks. uWave is the ring of light an arrival sends out. */
