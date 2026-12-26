@@ -13,7 +13,7 @@
 
  /* Counts shown in the nav and footer. scripts/sync-counts.py writes this line
     from the data; do not edit the numbers by hand. */
- var COUNTS = {tools: 18, guides: 75, states: 50};
+ var COUNTS = {tools: 18, guides: 76, states: 50};
  window.RV_COUNTS = COUNTS;
 
  /* ---------- analytics ----------

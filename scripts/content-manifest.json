@@ -587,9 +587,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "fb43b64d949ce4d3",
+    "hash": "167d2666ffa5b23f",
     "status": "verified",
-    "verified_by": "merge with main (PRs 123, 124): three cold weather tiles re-reviewed by fresh Sonnet",
+    "verified_by": "skirting guide: tile and section count, wording passed fresh Sonnet review",
     "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
@@ -1085,6 +1085,16 @@
     "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
     "invalidated_at": "2026-12-09"
   },
+  "guides/rv-skirting.html": {
+    "hash": "1b7cec0325cae8df",
+    "status": "verified",
+    "verified_by": "removed an unsourced price word on foam board",
+    "verified_at": "2026-12-25",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
+  },
   "guides/rv-slide-out-leaking.html": {
     "hash": "cd55ac878e9cb36f",
     "status": "verified",
@@ -1357,9 +1367,9 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "2714a2e9344127bd",
+    "hash": "ee81bd7bb8102cda",
     "status": "verified",
-    "verified_by": "cold weather guides: tiles, counts and list only",
+    "verified_by": "skirting guide: homepage section count matches its links",
     "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
@@ -1398,7 +1408,7 @@
     "claims": []
   },
   "manuals/heating-and-cooling.html": {
-    "hash": "eafdef36513e8e89",
+    "hash": "9e19a817c2b4cefe",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
