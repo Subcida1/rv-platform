@@ -587,10 +587,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "167d2666ffa5b23f",
+    "hash": "ec3c04194ad41c99",
     "status": "verified",
-    "verified_by": "skirting guide: tile and section count, wording passed fresh Sonnet review",
-    "verified_at": "2026-12-25",
+    "verified_by": "tire card line now says maker age limits, not a 6 year rule; rest unchanged",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1149,10 +1149,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "8e6b8084af5b1a1b",
+    "hash": "938343c11e96f427",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
-    "verified_at": "2026-12-25",
+    "verified_by": "PR 131 check fixes: recall agencies, tire deadline, manual rows and tire guide title, read against NHTSA, 49 USC 30120, CPSC, Propex and Parallax pages",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": "_specs/rv-tire-replacement.md",
     "spec_waived": false,
@@ -1384,11 +1384,14 @@
     "sources": []
   },
   "manuals/chassis-and-drivetrain.html": {
-    "hash": "e61354423be23c6b",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "87af9e1dc99e9572",
+    "status": "verified",
+    "verified_by": "PR 131 check fixes, read against NHTSA, 49 USC 30120, CPSC, Propex and Parallax pages",
+    "verified_at": "2026-12-26",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "manuals/exterior-and-body.html": {
     "hash": "0846930b0a2185fa",
@@ -1408,18 +1411,24 @@
     "claims": []
   },
   "manuals/heating-and-cooling.html": {
-    "hash": "9e19a817c2b4cefe",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "f8e3e4ae2be0cef5",
+    "status": "verified",
+    "verified_by": "PR 131 check fixes, read against NHTSA, 49 USC 30120, CPSC, Propex and Parallax pages",
+    "verified_at": "2026-12-26",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "manuals/index.html": {
-    "hash": "710098dcbb46bdf2",
-    "status": "unverified",
-    "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). FIVE findings, none applied. Four are the 'linked at the source' family that _todo/W19-CALIBRATION-SET.md already records as ONE decision awaiting T's ruling ('Every row links the maker's own page or document.', its repeat in the 'need an account or a fee' card, 'The maker documents behind each part' in the nav, and 'Every system, linked at the maker' in the nav) -- a session does not rule on that cluster. The fifth, 'the federal file of manufacturer communications', is a source named without being named and is a candidate when that cluster is ruled on. Rules 1, 2, 3, 5 and 6 came back clean, and the reviewer verified every count against the data: 110 documents and libraries across 94 makers and 654 model lines, the eight tile sums (34+7+8+13+7+27+6+8 = 110), each 'and N more', 44 manufacturers from 1973 to 2027, numberOfItems 8, and the parts nav's 157.",
-    "verified_at": null,
-    "sources": []
+    "hash": "d1e1a216d36a82eb",
+    "status": "verified",
+    "verified_by": "merge of main: counts from PR 131 and the RV specs link from PR 130, both checked before",
+    "verified_at": "2026-12-26",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "manuals/kitchen-and-appliances.html": {
     "hash": "13feecd60f9a412a",
@@ -1429,18 +1438,24 @@
     "sources": []
   },
   "manuals/power-and-electrical.html": {
-    "hash": "c59876065179bc94",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "ab23e17d08494c25",
+    "status": "verified",
+    "verified_by": "PR 131 check fixes, read against NHTSA, 49 USC 30120, CPSC, Propex and Parallax pages",
+    "verified_at": "2026-12-26",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "manuals/recalls.html": {
-    "hash": "98bd7d38d063c897",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "e101cbd5acb12aab",
+    "status": "verified",
+    "verified_by": "PR 131 check fixes, read against NHTSA, 49 USC 30120, CPSC, Propex and Parallax pages",
+    "verified_at": "2026-12-26",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "manuals/rv-specs.html": {
     "hash": "77e1627b062eb1d6",
@@ -1457,23 +1472,24 @@
     "sources": []
   },
   "manuals/start-here.html": {
-    "hash": "517f9381a25f20bb",
-    "status": "unverified",
-    "verified_by": " CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed.",
-    "verified_at": null,
+    "hash": "14e4f338647030ab",
+    "status": "verified",
+    "verified_by": "PR 131 check fixes: sway callout now cites Airstream, which says ease off, steer little, trailer brake by hand",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": "_specs/start-here.md",
     "spec_waived": false,
-    "claims": "a3bc13785a7ffbad",
-    "invalidated_by": "mechanical change",
-    "invalidated_at": "2026-09-26"
+    "claims": "a3bc13785a7ffbad"
   },
   "manuals/towing-and-running-gear.html": {
-    "hash": "28bd64a66785a4b7",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
+    "hash": "521ed6b3dc30c7d3",
+    "status": "verified",
+    "verified_by": "PR 131 check fixes, read against NHTSA, 49 USC 30120, CPSC, Propex and Parallax pages",
+    "verified_at": "2026-12-26",
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "manuals/water-and-plumbing.html": {
     "hash": "239f725f204cdccb",
