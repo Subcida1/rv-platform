@@ -5,7 +5,6 @@
 .tw .tw-types button[aria-pressed=true]{border-color:var(--b1);background:var(--tint-bg);box-shadow:inset 0 0 0 2px var(--b1)}
 .tw-types svg{width:112px;height:56px}
 .tw-verdict{border-radius:20px;padding:18px 16px;background:var(--surface-2)}
-.tw-verdict span{display:block;font-size:var(--fs-sm);font-weight:700;margin-bottom:4px}
 .tw-verdict b{display:block;font-size:28px;line-height:1.15}
 .tw-verdict p{margin:6px 0 0;line-height:1.45;color:var(--text)}
 .tw-verdict.tw-ok{background:var(--tint-bg)}
@@ -39,6 +38,5 @@ html[data-mode=dark] .tw-limit.tw-bad p b+b{color:#ff9aaa}
 .tw-note{margin:2px 0 0;font-size:var(--fs-sm);color:var(--warn);text-align:right}
 .tw-note:empty{display:none}
 .tw .tw-btn{min-height:44px;border:1px solid var(--border-2);border-radius:999px;background:var(--surface);padding:0 18px;font-weight:700;justify-self:start}
-.tw .tw-btn[hidden]{display:none}
 @media(prefers-reduced-motion:reduce){.tw-bar i{transition:none}}
 @media print{.tw-types,.tw .tw-btn{display:none}.tw-group{break-inside:avoid}}

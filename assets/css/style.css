@@ -907,6 +907,12 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
    rest of the site uses. */
 .drop{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(6px);min-width:230px;background:var(--surface);border:1px solid var(--border-2);border-radius:var(--radius);padding:8px;opacity:0;pointer-events:none;transition:.18s}
 .nav-group:hover .drop,.nav-group.open .drop{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
+/* Tools is the first menu and the widest, so centred under its link it runs off the left edge
+   in a half-screen window. Below 1100px it lines up with the left side of the link instead. */
+@media(min-width:900px) and (max-width:1099px){
+  .nav-links>.nav-group:first-child .drop{left:0;transform:translateY(6px)}
+  .nav-links>.nav-group:first-child:hover .drop,.nav-links>.nav-group:first-child.open .drop{transform:none}
+}
 .drop a{display:block;padding:10px 14px;border-radius:9px;font-size: var(--fs-md);color:var(--text-2);font-weight:500}
 .drop a:hover{background:var(--grad-soft);color:var(--text)}
 .drop a .sm{display:block;font-size: var(--fs-xs);color:var(--text-3);font-weight:400}
