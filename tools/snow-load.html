@@ -8,6 +8,10 @@
   <meta name="description" content="Work out the weight on your RV roof in pounds per square foot from how deep the snow is, or its water equivalent, and compare with your rating.">
   <link rel="stylesheet" href="assets/css/style.css?v=1a0fc972">
   <link rel="stylesheet" href="assets/css/app.css?v=af99c07d">
+  <link rel="stylesheet" href="assets/css/solar.css?v=fcc090c9">
+  <link rel="stylesheet" href="assets/css/battery.css?v=ef769433">
+  <link rel="stylesheet" href="assets/css/shore.css?v=3001273c">
+  <link rel="stylesheet" href="assets/css/viz.css?v=a1e660a7">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -49,63 +53,69 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <main id="main">
  <div class="wrap page-intro">
-  <h1 class="lg">RV roof snow load calculator</h1>
-  <p class="lede wide">Enter the snow depth to see the load on your RV roof in pounds per square foot.</p>
+  <h1 class="lg">Is there too much snow on my RV roof?</h1>
+  <p class="lede wide">Set how deep the snow is. See what it weighs and what your roof may be built to hold.</p>
  </div>
 
  <div class="sec pad-30">
   <div class="wrap">
-   <div class="wc-layout">
-    <div class="wc-form">
-     <p class="note-sm mb-10">The answer updates as you type. No button, and nothing is sent anywhere.</p>
-
-     <div class="panel panel-24">
-      <h2 class="form-legend">How much snow is on the roof</h2>
-
-      <div class="field">
-       <span class="field-label" id="mode-label">How did you measure the snow?</span>
-       <div class="seg" id="mode-seg" role="radiogroup" aria-labelledby="mode-label">
-        <button type="button" class="seg-opt is-on" role="radio" aria-checked="true" id="mode-depth">Snow depth</button>
-        <button type="button" class="seg-opt" role="radio" aria-checked="false" id="mode-we">Water equivalent</button>
+  <div class="sz bt sp vz" id="vz">
+    <div class="bt-grid">
+     <section class="sz-card bt-ans" id="vz-top" tabindex="-1" aria-label="Your answer">
+      <p class="vz-ex" id="vz-ex" data-ex="depth:snow depth,len:RV length">Example snow. Change the numbers to yours.</p>
+      <div id="snow-result"><div class="vz-two"><div><div class="sz-num"><p>Your roof is holding about</p><b>3,350</b> <span>lb</span></div><p class="sz-say">Up to <strong>4,700 lb</strong> if the snow is wet. That is the whole roof, 28 feet long and about 8 wide.</p><p class="sp-say warn"><b>Clear it soon</b>Yours may be built for less than the limits below, so with no rating in your manual, clear snow early. <a href="/tools/snow-load#clear">How to clear it safely</a>.</p></div><svg class="vz-snow" viewBox="0 30 400 214" role="img" aria-label="RV with 12 inches of snow on the roof"><path d="M0 226q90-9 200-3t200-1v22H0z" fill="var(--vz-snow)"/><path d="M30 110V96.75 Q 30 93 48 93 S 56.33333333333334 91 78.33333333333334 93 S 100.66666666666667 95 122.66666666666667 93 S 145 91 167 93 S 189.33333333333334 95 211.33333333333334 93 S 233.66666666666666 91 255.66666666666666 93 S 278 95 300 96.75V110z" fill="var(--vz-snow)" stroke="var(--text)" stroke-width="2" stroke-linejoin="round"/><path d="M322 108V93M315 108h14M315 93h14" stroke="var(--text)" stroke-width="2.5"/><text x="342" y="105.5">12 in</text><path class="rvl" d="M300 204h46v14"/><path class="rvb" d="M32 118q0-10 10-10h246q16 10 18 50v36q0 12-12 12H44q-12 0-12-12z"/><path class="rvs" d="M33 164h272v14H33z"/><rect class="rvg" x="52" y="126" width="52" height="28" rx="4"/><rect class="rvg" x="116" y="126" width="34" height="28" rx="4"/><rect class="rvg" x="224" y="126" width="40" height="28" rx="4"/><rect class="rvb" x="168" y="122" width="34" height="78" rx="4"/><rect class="rvg" x="175" y="130" width="20" height="24" rx="4"/><circle class="rvt" cx="112" cy="212" r="16"/><circle class="rvh" cx="112" cy="212" r="7.68"/><circle class="rvt" cx="150" cy="212" r="16"/><circle class="rvh" cx="150" cy="212" r="7.68"/></svg></div><p class="vz-cap">12 inches of snow, by the kind of snow</p><div class="vz-hbar"><div class="lims"><u style="left:56.5%"><span>20</span></u><u style="left:84.7%"><span>30</span></u></div><div class="r "><span>Dry, fluffy<small>3 lb/ft&sup2;</small></span><div class="t"><i style="width:8.5%"></i></div></div><div class="r "><span>Settled<small>15 lb/ft&sup2;</small></span><div class="t"><i style="width:42.4%"></i></div></div><div class="r warn"><span>Wet, heavy<small>21 lb/ft&sup2;</small></span><div class="t"><i style="width:59.3%"></i></div></div></div><p class="note-sm">Dashed lines: the roof limits two makers publish, in pounds per square foot. Boxabl says 20, Keystone says 30. Jayco calls 8 inches of snow or more excessive.</p></div>
+      <p class="vz-live" id="vz-live" aria-live="polite"></p>
+     </section>
+     <div class="bt-col">
+      <section class="sz-card">
+       <h2 class="form-legend">How deep is it?</h2>
+       <p class="note-sm">Never go up on a snowy roof. Use the deepest drift you can see.</p>
+       <input type="hidden" id="mode" value="depth">
+       <div class="vz-pills" role="group" aria-label="How you measured the snow">
+        <button type="button" data-set="mode" data-v="depth" aria-pressed="true">Snow depth</button>
+        <button type="button" data-set="mode" data-v="water" aria-pressed="false">Water equivalent</button>
        </div>
-       <input type="hidden" id="mode" name="mode" value="depth">
-      </div>
-
-      <div class="field" id="depth-field">
-       <label for="depth">Snow depth on your roof, in inches<span class="req">*</span></label>
-       <input id="depth" name="depth" type="text" inputmode="decimal" placeholder="12" aria-describedby="depth-help snow-result">
-       <span class="hint" id="depth-help">Push a tape measure or rod down to the roof at three or four points and take the average. Never go up on a snowy roof for this: use the deepest drift you can see and read the answer as the high end. <a href="/tools/snow-load#measure">How to measure it</a>.</span>
-      </div>
-
-      <div class="field" id="we-field" hidden>
-       <label for="we">Water equivalent of the snow, in inches</label>
-       <input id="we" name="we" type="text" inputmode="decimal" placeholder="" aria-describedby="we-help snow-result">
-       <span class="hint" id="we-help">The depth of water the snow would melt down to. It is the more precise input because it is weighed rather than inferred, and a weather office may have it for your area. <a href="/tools/snow-load#measure">How to measure it yourself</a>.</span>
-      </div>
-
-      <p class="live-echo" id="snow-live" aria-live="polite"></p>
+       <div id="depth-field">
+        <div class="vz-num">
+         <div><label for="depth">Snow on the roof</label><span class="vz-in"><input id="depth" type="text" inputmode="decimal" autocomplete="off" value="12">inches</span></div>
+         <input type="range" data-for="depth" aria-label="Snow on the roof, slider" min="0" max="48" step="1" value="12">
+        </div>
+       </div>
+       <div id="we-field" hidden>
+        <div class="vz-num">
+         <div><label for="we">Water equivalent<small>The depth of water the snow would melt down to</small></label><span class="vz-in"><input id="we" type="text" inputmode="decimal" autocomplete="off" value="">inches</span></div>
+         <input type="range" data-for="we" aria-label="Water equivalent, slider" min="0" max="12" step="0.1" value="0">
+        </div>
+        <p class="note-sm">A weather office may have it for your area. <a href="/tools/snow-load#measure">How to measure it yourself</a>.</p>
+       </div>
+        <div class="vz-num">
+         <div><label for="len">RV length<small>For the total weight</small></label><span class="vz-in"><input id="len" type="text" inputmode="decimal" autocomplete="off" value="28">feet</span></div>
+         <input type="range" data-for="len" aria-label="RV length, slider" min="12" max="45" step="1" value="28">
+        </div>
+      </section>
      </div>
-
-     <div class="panel panel-24">
-      <h2 class="form-legend">Your roof&#8217;s rating (optional)</h2>
-      <p class="note-sm">This only sets what the load is compared against. It does not change the load itself.</p>
-
-      <div class="field">
-       <label for="rating">Maker&#8217;s rated roof load, in lb/ft&#178;</label>
-       <input id="rating" name="rating" type="text" inputmode="decimal" placeholder="30" aria-describedby="rating-help snow-result">
-       <span class="hint" id="rating-help"><b>How to get it:</b> it is in your owner&#8217;s manual, usually under specifications or roof. <a href="/manuals/exterior-and-body">The exterior and body manuals</a> page links the official copies for roofs and sealants, and the <a href="/manuals/brands">brand index</a> covers the rest. Most manuals give no roof rating. That does not mean the roof has no limit. Leave it blank and the answer still gives the weight and what to do about it.</span>
-      </div>
-
-      <p class="live-echo" id="rating-live" aria-live="polite"></p>
+     <div class="bt-col">
+      <section class="sz-card">
+       <h2 class="form-legend">What is your roof built to hold?</h2>
+       <p class="note-sm">Look in the owner's manual under roof or specifications. Many do not say, and that does not mean there is no limit.</p>
+        <div class="vz-line"><label for="rating">Roof rating<small>Leave blank if you can't find it</small></label><span class="vz-in"><input id="rating" type="text" inputmode="decimal" autocomplete="off" value="">lb/ft&sup2;</span></div>
+       <p class="note-sm">Find yours in the <a href="/manuals/exterior-and-body">exterior and body manuals</a> or the <a href="/manuals/brands">brand index</a>.</p>
+      </section>
+      <section class="sz-card">
+       <h2 class="form-legend">Why wet snow matters</h2>
+       <p class="sz-say">A foot of fresh snow can weigh 3 pounds a square foot or 21 (FEMA). If rain fell on it, count it as wet.</p>
+      </section>
+      <details class="w-how">
+       <summary>How this is figured</summary>
+       <div id="snow-how"><p class="note-sm">Settled: 12 inches of snow x 1.25 = 15 lb/ft&sup2;. Keystone rates its towable roofs at 30 pounds per square foot and calls that about two feet of snow, which is 1.25 for each inch. Dry and wet are the two ends of FEMA's range for fresh snow, 3 to 21 pounds per square foot for each foot.</p><p class="note-sm">Total: 15 x 28 feet x 8 feet, rounded to the nearest 50 pounds.</p><p class="note-sm">Every figure is for a flat roof. A sloped one carries slightly less, so the flat number is the safe direction. This is a rough estimate, not a structural check.</p></div>
+      </details>
+      <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
      </div>
     </div>
-
-    <div class="wc-out" id="snow-result" aria-live="polite"></div>
+    <button type="button" class="sz-bar" id="vz-bar" hidden></button>
    </div>
-<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
   </div>
  </div>
-
 
 <div class="wrap">
  <div class="prose">
@@ -171,6 +181,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=38019ac8"></script>
 <script src="assets/js/site.js?v=738d7183"></script>
-<script src="assets/js/snowload.js?v=a1f5274e"></script>
+<script src="assets/js/viz.js?v=559005f5"></script>
+<script src="assets/js/snowload.js?v=4449b224"></script>
 </body>
 </html>

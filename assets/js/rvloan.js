@@ -13,16 +13,14 @@
 (function () {
  'use strict';
 
+ var V = window.RVViz;
+ var TERMS = [2, 3, 4, 5, 7, 10, 12, 15, 20];
  function $(id) { return document.getElementById(id); }
  function num(id) {
    var el = $(id);
    if (!el) return null;
    var v = parseFloat(String(el.value).replace(/[^0-9.\-]/g, ''));
    return isNaN(v) ? null : v;
- }
- function fmt(n, dp) {
-   var d = (dp === undefined) ? 1 : dp;
-   return Number(n).toFixed(d);
  }
  function money(n) {
    return '$' + Math.round(n).toLocaleString('en-US');
@@ -38,74 +36,63 @@
    return P * i * f / (f - 1);
  }
 
+ function plan(price, down, apr, months) {
+   var P = Math.max(0, price - (down || 0));
+   var m = payment(P, apr, months);
+   return { principal: P, monthly: m, total: m * months, interest: m * months - P };
+ }
+
+ function notYet(head, value) {
+   V.done('', head);
+   return V.top('Each month', value || 'Not yet', '', true) + V.say('', head, 'Nothing here is a loan offer.');
+ }
+
+ /* Every term side by side, on one scale, so the interest a long loan adds is something you can see. */
+ function bars(price, down, apr, months) {
+   var host = $('l-terms');
+   if (!host) return;
+   var all = TERMS.map(function (t) { return plan(price, down, apr, t * 12); }), top = Math.max.apply(null, all.map(function (x) { return x.total; })) || 1;
+   host.innerHTML = TERMS.map(function (t, i) {
+     var x = all[i];
+     return '<button type="button" data-set="l-term" data-v="' + t * 12 + '" aria-pressed="' + (months === t * 12) + '" aria-label="' + t + ' years, ' + money(x.monthly) + ' a month, ' + money(x.interest) + ' interest">' +
+       '<small>' + (x.interest >= 1000 ? '$' + V.f(x.interest / 1000) + 'k' : money(x.interest)) + '</small><span class="s"><i style="height:' + (x.interest / top * 100).toFixed(1) + '%"></i><i style="height:' + (x.principal / top * 100).toFixed(1) + '%"></i></span>' +
+       '<b>' + money(x.monthly) + '</b><small>' + t + ' yr</small></button>';
+   }).join('');
+ }
+
  function update() {
    var host = $('l-result');
    if (!host) return;
    var price = num('l-price');
-   var down = num('l-down') || 0;
+   var downNum = num('l-down'), down = downNum || 0;
    var apr = num('l-rate');
    var termEl = $('l-term');
    var months = termEl ? parseInt(termEl.value, 10) : 60;
 
    // A typed entry the tool cannot use is named, never ignored in silence.
    var typed = function (id) { var el = $(id); return !!el && String(el.value || '').trim() !== ''; };
-   var downNum = num('l-down');
    var bad = '';
-   if (typed('l-price') && !(price > 0)) bad = 'RV price has to be a number above zero.';
-   else if (typed('l-down') && !(downNum !== null && downNum >= 0)) bad = 'Down payment has to be a number, zero or higher.';
-   else if (typed('l-rate') && !(apr !== null && apr >= 0)) bad = 'APR has to be a number, zero or higher.';
-   if (bad) { host.innerHTML = '<div class="w-idle">' + bad + '</div>'; return; }
+   if (typed('l-price') && !(price > 0)) bad = 'RV price has to be a number above zero';
+   else if (typed('l-down') && !(downNum !== null && downNum >= 0)) bad = 'Down payment has to be a number, zero or higher';
+   else if (typed('l-rate') && !(apr !== null && apr >= 0)) bad = 'APR has to be a number, zero or higher';
+   else if (!(price > 0) || apr === null) bad = 'Enter the price and a rate';
+   if (bad) { host.innerHTML = notYet(bad); if ($('l-terms')) $('l-terms').innerHTML = ''; return; }
 
-   if (price === null || price <= 0 || apr === null || apr < 0) {
-     host.innerHTML = '<div class="w-idle">Enter the price and a rate, and the payment appears here.<br>' +
-       '<span>Everything recomputes as you type. Nothing here is a loan offer.</span></div>';
-     return;
-   }
+   bars(price, down, apr, months);
+   var x = plan(price, down, apr, months);
+   if (x.principal <= 0) { host.innerHTML = notYet('No loan needed. The down payment covers the whole price.', '$0'); return; }
 
-   var principal = Math.max(0, price - down);
-   if (principal <= 0) {
-     host.innerHTML = '<div class="w-idle">The down payment covers the whole price. No loan needed.<br>' +
-       '<span>Nothing here is a loan offer.</span></div>';
-     return;
-   }
-
-   var m = payment(principal, apr, months);
-   var total = m * months;
-   var interest = total - principal;
-   var interestPct = (interest / principal) * 100;
-
-   // Rate range: show the payment at a low and a high planning rate, so the
-   // reader sees how much the answer moves with the rate they cannot know yet.
-   var loRate = 7.5;
-   var hiRate = 12.0;
-   var mLo = payment(principal, loRate, months);
-   var mHi = payment(principal, hiRate, months);
-   var rangeLine = '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>If your rate differs</b>' +
-     '<span>illustration only: the monthly payment for the same loan from ' + fmt(loRate, 1) + '% to ' + fmt(hiRate, 1) + '% APR. This shows how much the rate moves the payment, not what you will be offered.</span></div>' +
-     '<div class="v-val">' + money(mLo) + ' to ' + money(mHi) + '</div></div>';
-
-   var rows = '';
-   rows += '<div class="w-total"><span>Monthly payment</span><b>' + money2(m) + '</b>' +
-     '<small>on ' + money(principal) + ' borrowed at ' + fmt(apr, 2) + '% APR for ' + (months / 12) + ' years</small></div>';
-
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Amount borrowed</b>' +
-     '<span>' + money(price) + ' price minus ' + money(down) + ' down</span></div>' +
-     '<div class="v-val">' + money(principal) + '</div></div>';
-
-   rows += rangeLine;
-
-   rows += '<div class="v-row ' + (interestPct > 50 ? 'warn' : 'ok') + '"><div class="v-dot"></div><div class="v-txt"><b>Total interest</b>' +
-     '<span>' + fmt(interestPct, 0) + ' percent of what you borrowed. Longer terms trade a smaller payment for more of this.</span></div>' +
-     '<div class="v-val">' + money(interest) + '</div></div>';
-
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>Total paid by the end</b>' +
-     '<span>principal plus interest, before any extra fees the lender charges</span></div>' +
-     '<div class="v-val">' + money(total) + '</div></div>';
-
-   rows += '<div class="w-disclaimer">Estimates from the numbers you entered, using the standard amortization formula. Not a loan offer. The rate a lender actually quotes you is the only one that counts.</div>';
-
-   host.innerHTML = rows;
-   if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-loan', page: location.pathname });
+   var all = down + x.total;
+   var part = function (cls, v, name) {
+     var w = v / all * 100;
+     return '<i class="' + cls + '" style="width:' + w.toFixed(1) + '%">' + (w > 17 ? money(v) + '<small>' + name + '</small>' : '') + '</i>';
+   };
+   host.innerHTML = '<div class="vz-two"><div>' + V.top('Each month for ' + (months / 12) + ' years', money2(x.monthly)) +
+     V.say('', 'A ' + money(price) + ' RV costs you ' + money(all), money(x.interest) + ' of that is interest, at ' + apr.toFixed(2) + '% APR. Lender fees are extra. Not a loan offer: the rate a lender quotes you is the one that counts.') +
+     '</div><div><p class="vz-cap">Where your money goes</p><div class="vz-split" aria-hidden="true">' + (down ? part('d', down, 'Down') : '') + part('', x.principal, 'Borrowed') + part('x', x.interest, 'Interest') + '</div>' +
+     '<div class="sz-key">' + (down ? '<span class="soft"><i></i>Down ' + money(down) + '</span>' : '') + '<span><i></i>Borrowed ' + money(x.principal) + '</span><span class="low"><i></i>Interest ' + money(x.interest) + '</span></div></div></div>';
+   V.done('ok', money(x.interest) + ' interest over ' + (months / 12) + ' years', money2(x.monthly) + ' a month');
+   V.track('rv-loan');
  }
 
  ['l-price', 'l-down', 'l-rate'].forEach(function (id) {
@@ -115,26 +102,11 @@
  var t = $('l-term');
  if (t) t.addEventListener('change', update);
 
- // "Use this" buttons under the rate bands: fill the APR field and recompute.
- var buttons = document.querySelectorAll('.js-use-rate');
- for (var bi = 0; bi < buttons.length; bi++) {
-   buttons[bi].addEventListener('click', function () {
-     var rateEl = $('l-rate');
-     if (!rateEl) return;
-     rateEl.value = this.getAttribute('data-rate');
-     update();
-   });
- }
  update();
 
  // test hooks
  window.RVLoan = {
    payment: payment,
-   compute: function (price, down, apr, months) {
-     var P = Math.max(0, price - (down || 0));
-     var m = payment(P, apr, months);
-     var total = m * months;
-     return { principal: P, monthly: m, total: total, interest: total - P };
-   }
+   compute: plan
  };
 })();

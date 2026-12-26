@@ -8,6 +8,10 @@
   <meta name="description" content="Convert watts to amps and amps to watts at 120, 240 or 12 volts, the three voltages an RV uses. A 1,500 watt space heater is 12.5 amps at 120 volts.">
   <link rel="stylesheet" href="assets/css/style.css?v=1a0fc972">
   <link rel="stylesheet" href="assets/css/app.css?v=af99c07d">
+  <link rel="stylesheet" href="assets/css/solar.css?v=fcc090c9">
+  <link rel="stylesheet" href="assets/css/battery.css?v=ef769433">
+  <link rel="stylesheet" href="assets/css/shore.css?v=3001273c">
+  <link rel="stylesheet" href="assets/css/viz.css?v=a1e660a7">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -49,45 +53,64 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <main id="main">
  <div class="wrap page-intro">
   <h1 class="lg">Watts to amps, and amps to watts</h1>
-  <p class="lede wide">Type watts or amps and see the other at 120, 240 and 12 volts.</p>
+  <p class="lede wide">Same power, different wire. The lower the volts, the more amps the wire has to carry.</p>
  </div>
 
  <div class="sec pad-30">
   <div class="wrap">
-   <div class="wc-layout">
-    <div class="wc-form">
-     <p class="note-sm mb-10">The answer updates as you type. Nothing is sent anywhere.</p>
-
-     <div class="panel panel-24">
-      <h2 class="form-legend">Type one figure, read all three voltages</h2>
-      <div class="form-row">
-       <div class="field">
-        <label for="e-watts">Watts, if you know it</label>
-        <input id="e-watts" type="text" inputmode="decimal" placeholder="1500">
-        <span class="hint">How to get it: printed on the appliance label, the box, or the manual. A space heater is usually 1,500 watts, about 12.5 amps on a 120-volt outlet. Plug it straight into a wall outlet, never into an extension cord or power strip.</span>
+  <div class="sz bt sp vz" id="vz">
+    <div class="bt-grid">
+     <section class="sz-card bt-ans" id="vz-top" tabindex="-1" aria-label="Your answer">
+      <div id="e-result"><div class="sz-num"><p>To run</p><b>1,500</b> <span>watts, the wire carries</span></div><div class="vz-cab"><div class="r"><svg class="vz-l" viewBox="0 0 90 84" aria-hidden="true"><rect x="17" y="12" width="56" height="60" rx="16"/><path class="sp-pin" d="M34 28v14M56 28v14"/><circle cx="45" cy="56" r="5"/></svg><div class="c"><i style="height:6.0px"></i></div><div><b>12.5 amps</b>120 volts. An RV outlet or a 30-amp hookup</div></div><div class="r"><svg class="vz-l" viewBox="0 0 90 84" aria-hidden="true"><rect x="10" y="8" width="70" height="68" rx="14"/><path class="sp-pin" d="M27 34v18M63 34v18M45 54v12"/><circle cx="45" cy="24" r="5"/></svg><div class="c"><i style="height:3.0px"></i></div><div><b>6.25 amps</b>240 volts. Across both legs of a 50-amp hookup</div></div><div class="r"><svg class="vz-l" viewBox="0 0 90 84" aria-hidden="true"><rect x="12" y="26" width="66" height="42" rx="5"/><path d="M24 26v-8h10v8M56 26v-8h10v8M24 46h10M56 46h10M61 41v10"/></svg><div class="c"><i style="height:60.0px"></i></div><div><b>125 amps</b>12 volts. A battery or a 12-volt outlet</div></div></div><p class="note-sm"><b>Over 12 amps at 120 volts: plug it straight into a wall outlet, never an extension cord or power strip.</b> Too much to run for hours on a 15 amp outlet. Thicker bar, more amps. Amps are watts divided by volts. From a battery through an inverter, plan on about <b>142 amps</b> (88 percent efficient, the figure the battery runtime tool uses). Size the battery cable and fuse for that current from the inverter maker's manual. An undersized cable or a missing fuse at 12 volts is a fire risk.</p></div>
+      <p class="vz-live" id="vz-live" aria-live="polite"></p>
+     </section>
+     <div class="bt-col">
+      <section class="sz-card">
+       <h2 class="form-legend">What are you running?</h2>
+       <p class="note-sm">Tap one for a typical figure. The label on your own appliance wins.</p>
+       <div class="sp-apps" role="group" aria-label="Appliances">
+        <button type="button" class="sp-app" data-set="e-watts" data-v="1250" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="6" y="14" width="48" height="16" rx="5"/><path d="M14 22h32M18 38c0 4-4 4-4 8M30 38c0 4-4 4-4 8M42 38c0 4-4 4-4 8"/></svg><b>Air conditioner</b><small>1,250 W</small></button>
+        <button type="button" class="sp-app" data-set="e-watts" data-v="1200" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="5" y="14" width="50" height="32" rx="4"/><rect x="11" y="20" width="28" height="20"/><path d="M47 22v.1M47 30v.1M47 38v.1"/></svg><b>Microwave</b><small>1,200 W</small></button>
+        <button type="button" class="sp-app" data-set="e-watts" data-v="1500" aria-pressed="true"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="8" y="16" width="44" height="28" rx="4"/><path d="M18 24v12M26 24v12M34 24v12M42 24v12M14 50h6M40 50h6"/></svg><b>Space heater</b><small>1,500 W</small></button>
+        <button type="button" class="sp-app" data-set="e-watts" data-v="1200" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><path d="M14 10h32v8H14zM18 26h20v14a6 6 0 0 1-6 6h-8a6 6 0 0 1-6-6zM38 30h5v8h-5M42 18v4"/></svg><b>Coffee maker</b><small>1,200 W</small></button>
+        <button type="button" class="sp-app" data-set="e-watts" data-v="100" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="6" y="12" width="48" height="30" rx="3"/><path d="M22 50h16M30 42v8"/></svg><b>Television</b><small>100 W</small></button>
+        <button type="button" class="sp-app" data-set="e-watts" data-v="1100" aria-pressed="false"><svg viewBox="0 0 60 56" aria-hidden="true"><rect x="8" y="20" width="44" height="26" rx="7"/><path d="M18 20v-7h24v7M52 28h4"/></svg><b>Toaster</b><small>1,100 W</small></button>
        </div>
-       <div class="field">
-        <label for="e-amps">Amps, if you know it instead</label>
-        <input id="e-amps" type="text" inputmode="decimal" placeholder="12.5">
-        <span class="hint">How to get it: printed beside the watts on the same label, or on the plug. A household outlet is 15 or 20 amps, and the breaker that feeds it says which. For a load that runs for hours, keep the draw to about 80 percent of the breaker: 12 amps on a 15 amp circuit, or 16 on a 20 amp circuit.</span>
-       </div>
-      </div>
-      <p class="note-sm">Fill in one box; the other clears. Does it have a motor, like an air conditioner? Use the amps on its own label.</p>
+       <p class="note-sm">Does it have a motor, like an air conditioner? Use the amps on its own label. It can draw more than this math shows.</p>
+      </section>
+     </div>
+     <div class="bt-col">
+      <section class="sz-card">
+       <h2 class="form-legend">Type the number you have</h2>
+       <p class="note-sm">It is on the appliance label. Fill in one box; the other clears.</p>
+        <div class="vz-num">
+         <div><label for="e-watts">Watts</label><span class="vz-in"><input id="e-watts" type="text" inputmode="decimal" autocomplete="off" value="1500">W</span></div>
+         <input type="range" data-for="e-watts" aria-label="Watts, slider" min="0" max="5000" step="10" value="1500">
+        </div>
+        <div class="vz-num">
+         <div><label for="e-amps">Amps</label><span class="vz-in"><input id="e-amps" type="text" inputmode="decimal" autocomplete="off" value="">A</span></div>
+         <input type="range" data-for="e-amps" aria-label="Amps, slider" min="0" max="50" step="0.5" value="0">
+        </div>
+      </section>
+      <section class="sz-card">
+       <h2 class="form-legend">Will the breaker hold it?</h2>
+       <p class="note-sm">On a normal 120 volt RV outlet. Dashed line: stay left of it for anything running 3 hours or more.</p>
+       <div class="vz-brk" id="e-breakers"><div><p><b>15 amp breaker</b><span>Short runs only, 12.5 A</span></p><div class="sp-gauge warn" aria-hidden="true"><i style="width:83.3%"></i><u></u></div></div><div><p><b>20 amp breaker</b><span>Fine, 12.5 A</span></p><div class="sp-gauge ok" aria-hidden="true"><i style="width:62.5%"></i><u></u></div></div><div><p><b>30 amp breaker</b><span>Fine, 12.5 A</span></p><div class="sp-gauge ok" aria-hidden="true"><i style="width:41.7%"></i><u></u></div></div></div>
+       <p class="note-sm">Plug a space heater straight into a wall outlet, never into an extension cord or power strip.</p>
+      </section>
+      <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
      </div>
     </div>
-
-    <div class="wc-out" id="e-result" aria-live="polite"></div>
-<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
+    <button type="button" class="sz-bar" id="vz-bar" hidden></button>
    </div>
   </div>
  </div>
-
 
 <div class="wrap">
  <div class="prose">
   <h2>The one formula, and the two numbers people mix up</h2>
   <p>Watts equals volts times amps. That is the whole conversion: 1,500 watts at 120 volts is 12.5 amps, and 12.5 amps at 120 volts is 1,500 watts. The number people mix up is the 50-amp service, which is 12,000 watts rather than 6,000 because a 50-amp shore cord is rated at 240 volts across two separate 50-amp legs: each leg supplies 6,000 watts, and 6,000 plus 6,000 is 12,000. Cummins gives both figures, and the <a href="/guides/rv-generator-sizing">generator sizing guide</a> uses the same numbers.</p>
-  <p>The voltage is the one at the appliance: the same load moved to a 240-volt circuit draws half the amps. 12 volts is the battery side. Amps there are watts divided by volts, and the line under that row adds the inverter loss, which is the current the battery cable and fuse have to carry.</p>
+  <p>The voltage is the one at the appliance: the same load moved to a 240-volt circuit draws half the amps. 12 volts is the battery side. Amps there are watts divided by volts, and the line under the three wires adds the inverter loss, which is the current the battery cable and fuse have to carry.</p>
   <p>A motor is the one case that catches people out. Watts divided by volts gives the current a motor really draws only roughly: an air conditioner that the maker rates at 1,250 watts can be labeled at 10.9 amps, which is more than 1,250 divided by 120 shows. Read amps off the appliance's own label when the appliance has a motor, such as an air conditioner, a refrigerator compressor or a furnace fan.</p>
   <p>The other trap is the dogbone adapter. Plugging a 50-amp cord into a 30-amp pedestal with an adapter does not give you more power: you still have 3,600 watts, and the pedestal breaker enforces it. The adapter only changes the plug shape.</p>
 
@@ -118,6 +141,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=38019ac8"></script>
 <script src="assets/js/site.js?v=738d7183"></script>
-<script src="assets/js/wattsamps.js?v=8837e4f9"></script>
+<script src="assets/js/viz.js?v=559005f5"></script>
+<script src="assets/js/wattsamps.js?v=c7a3c1fa"></script>
 </body>
 </html>

@@ -24,9 +24,12 @@
   // order an RVer meets them: the outlet first, the 50-amp legs
   // second, the battery third. Every row is always printed.
   var VOLTS = [
-    [120, 'an RV outlet or a 30-amp hookup'],
-    [240, 'across both legs of a 50-amp hookup'],
-    [12, 'a battery or a 12-volt outlet']
+    [120, 'An RV outlet or a 30-amp hookup',
+      '<rect x="17" y="12" width="56" height="60" rx="16"/><path class="sp-pin" d="M34 28v14M56 28v14"/><circle cx="45" cy="56" r="5"/>'],
+    [240, 'Across both legs of a 50-amp hookup',
+      '<rect x="10" y="8" width="70" height="68" rx="14"/><path class="sp-pin" d="M27 34v18M63 34v18M45 54v12"/><circle cx="45" cy="24" r="5"/>'],
+    [12, 'A battery or a 12-volt outlet',
+      '<rect x="12" y="26" width="66" height="42" rx="5"/><path d="M24 26v-8h10v8M56 26v-8h10v8M24 46h10M56 46h10M61 41v10"/>']
   ];
 
   // Sanity bounds on what the reader typed. These are entry checks,
@@ -35,16 +38,16 @@
   var MAX_WATTS = 20000;
   var MAX_AMPS = 500;
 
-  var HINT = 'volts times amps is watts, so amps are watts divided by volts';
   // The figure the battery runtime tool uses for an inverter (assets/js/batteryruntime.js).
   var INVERTER_EFF = 0.88;
-  // About 80 percent of a 15 amp breaker, the long-run figure the amps hint on this page states.
-  var LONG_RUN_15A = 12;
+  // A load that runs three hours or more stays under this share of the breaker (NFPA 70, cited on the page).
+  var LONG_RUN = 80;
 
   // Which box the reader typed in last. Only used to name the box to clear
   // when both carry a figure; it never chooses which one gets converted.
   var lastTyped = 'e-watts';
 
+  var V = window.RVViz;
   function $(id) { return document.getElementById(id); }
   function num(id) {
     var el = $(id);
@@ -56,30 +59,6 @@
     if (id === 'e-watts' && /\d\s*k/i.test(raw)) v = v * 1000;
     return v;
   }
-  function fmt(n, dp) {
-    var d = (dp === undefined) ? 1 : dp;
-    return Number(n).toFixed(d);
-  }
-  function esc(s) {
-    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-  }
-  // Thousands separators for the integer part, and the decimals the caller
-  // asked for are kept as written: fmt() decides the decimal places and this
-  // only groups the digits in front of them. Going through Number() here would
-  // turn "12.50" back into "12.5", which reads as a different figure.
-  function grp(n) {
-    var s = String(n);
-    var parts = s.split('.');
-    var whole = parts[0], frac = parts.length > 1 ? '.' + parts[1] : '';
-    var neg = whole.charAt(0) === '-';
-    if (neg) whole = whole.slice(1);
-    try {
-      whole = Number(whole).toLocaleString('en-US');
-    } catch (e) { /* no separator support: the plain digits still print */ }
-    return (neg ? '-' : '') + whole + frac;
-  }
-
   // A reader's own figure is never replaced: the panel names which
   // one it converted, and only that one is converted. The two boxes
   // are cleared against each other on input so the reader cannot
@@ -103,7 +82,7 @@
       return 'Amps has to be a number above zero.';
     }
     if (watts !== null && watts > MAX_WATTS) {
-      return 'Check the watts. Enter ' + grp(MAX_WATTS) + ' or less.';
+      return 'Check the watts. Enter ' + V.f(MAX_WATTS) + ' or less.';
     }
     if (amps !== null && amps > MAX_AMPS) {
       return 'Check the amps. Enter ' + MAX_AMPS + ' or less.';
@@ -111,42 +90,42 @@
     return null;
   }
 
+  function trim(n) { return V.f(n, 2); }
+
+  // One wire per voltage, drawn as thick as the current in it.
   function rowsFor(watts, amps) {
-    var out = '';
-    for (var i = 0; i < VOLTS.length; i++) {
-      var v = VOLTS[i][0];
-      var line, big;
-      if (watts !== null) {
-        big = grp(fmt(watts / v, 2)) + ' amps';
-        line = grp(watts) + ' watts at ' + v + ' volts';
-      } else {
-        big = grp(Math.round(amps * v * 100) / 100) + ' watts';
-        line = fmt(amps, 1) + ' amps at ' + v + ' volts';
-      }
-      out += '<div class="w-total"><span>' + line + '</span><b>' + big + '</b><small>' +
-        esc(VOLTS[i][1].charAt(0).toUpperCase() + VOLTS[i][1].slice(1)) + '</small></div>';
-      out += noteFor(v, watts);
-    }
-    return out;
+    var most = watts !== null ? watts / 12 : amps;
+    return VOLTS.map(function (v) {
+      var a = watts !== null ? watts / v[0] : amps;
+      return '<div class="r"><svg class="vz-l" viewBox="0 0 90 84" aria-hidden="true">' + v[2] + '</svg>' +
+        '<div class="c"><i style="height:' + V.clamp(a * 72 / Math.max(most, 150), 2, 72).toFixed(1) + 'px"></i></div>' +
+        '<div><b>' + (watts !== null ? trim(a) + ' amps' : trim(amps * v[0]) + ' watts') + '</b>' + v[0] + ' volts. ' + v[1] + '</div></div>';
+    }).join('');
   }
 
-  /* Dec 18, 2026: a converter that prints 125 amps at 12 volts and says nothing about what
-     that current needs is the unsafe half of the answer. One plain line under the 120 and
-     12 volt rows, only when watts were given, so an amps-to-watts answer stays clean. */
-  function noteFor(v, watts) {
-    if (watts === null) return '';
-    if (v === 120 && watts / 120 > LONG_RUN_15A) {
-      return '<p class="note-sm">Over 12 amps: fine for a short run, but too much to run for hours on a ' +
-        '15 amp outlet. Plug it straight into a wall outlet, never an extension cord or power strip.</p>';
-    }
-    if (v === 12) {
-      var inv = watts / 12 / INVERTER_EFF;
-      return '<p class="note-sm">Through an inverter the battery side carries about <b>' +
-        grp(fmt(inv, 0)) + ' amps</b> (88 percent efficient, the figure the battery runtime tool uses). ' +
-        'Size the battery cable and fuse for that current from the inverter maker\'s manual. An undersized ' +
-        'cable or a missing fuse at 12 volts is a fire risk.</p>';
-    }
-    return '';
+  /* Dec 18, 2026: a converter that prints 125 amps at 12 volts and says nothing about what that
+     current needs is the unsafe half of the answer. Only when watts were given. */
+  function note(watts) {
+    if (watts === null) return 'Same amps, same wire. More volts, more power. Watts are volts times amps.';
+    return (watts / 120 > 12 ? '<b>Over 12 amps at 120 volts: plug it straight into a wall outlet, never an extension cord or power strip.</b> Too much to run for hours on a 15 amp outlet. ' : '') +
+      'Thicker bar, more amps. Amps are watts divided by volts. From a battery through an inverter, plan on about <b>' + V.f(watts / 12 / INVERTER_EFF) +
+      ' amps</b> (88 percent efficient, the figure the battery runtime tool uses). Size the battery cable and fuse for that current from the inverter maker\'s manual. An undersized cable or a missing fuse at 12 volts is a fire risk.';
+  }
+
+  function breakers(a) {
+    var host = $('e-breakers');
+    if (!host) return;
+    host.innerHTML = a === null ? '' : [15, 20, 30].map(function (b) {
+      var p = a / b * 100, k = p > 100 ? 'bad' : p > LONG_RUN ? 'warn' : 'ok';
+      return '<div><p><b>' + b + ' amp breaker</b><span>' + (k === 'bad' ? 'Too much' : k === 'warn' ? 'Short runs only' : 'Fine') + ', ' + V.f(a, 1) + ' A</span></p>' +
+        '<div class="sp-gauge ' + k + '" aria-hidden="true"><i style="width:' + Math.min(100, p).toFixed(1) + '%"></i><u></u></div></div>';
+    }).join('');
+  }
+
+  function stopped(head, text) {
+    breakers(null);
+    V.done('', head);
+    return V.top('Watts and amps', 'Not yet', '', true) + V.say('', head, text);
   }
 
   function update() {
@@ -156,24 +135,14 @@
     var amps = num('e-amps');
 
     var stop = refusal(watts, amps);
-    if (stop) {
-      host.innerHTML = '<div class="w-refuse">' + esc(stop) + '</div>';
-      return;
-    }
+    if (stop) { host.innerHTML = stopped(stop); return; }
+    if (watts === null && amps === null) { host.innerHTML = stopped('Type watts or amps', 'You see the other at all three voltages.'); return; }
 
-    if (watts === null && amps === null) {
-      host.innerHTML = '<div class="w-idle">Type watts or amps and read the other at all three ' +
-        'voltages.<br><span>Everything updates as you type. No button.</span></div>';
-      return;
-    }
-
-    var naming = (watts !== null)
-      ? 'Converting ' + grp(watts) + ' watts.'
-      : 'Converting ' + fmt(amps, 1) + ' amps.';
-
-    host.innerHTML = '<p class="w-naming">' + esc(naming) + '</p>' + rowsFor(watts, amps) +
-      '<p class="note-sm">How it is worked out: ' + esc(HINT) + '.</p>';
-    if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'watts-to-amps', page: location.pathname });
+    host.innerHTML = (watts !== null ? V.top('To run', trim(watts), 'watts, the wire carries') : V.top('A wire carrying', trim(amps), 'amps delivers')) +
+      '<div class="vz-cab">' + rowsFor(watts, amps) + '</div><p class="note-sm">' + note(watts) + '</p>';
+    breakers(watts !== null ? watts / 120 : amps);
+    V.done('ok', 'At 120 volts', watts !== null ? trim(watts / 120) + ' amps' : trim(amps * 120) + ' watts');
+    V.track('watts-to-amps');
   }
 
   // The two boxes are one answer, not two. Typing in one clears the

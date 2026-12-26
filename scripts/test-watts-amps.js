@@ -43,7 +43,7 @@ sandbox.document = {
   querySelectorAll: () => [],
 };
 vm.createContext(sandbox);
-const code = fs.readFileSync(path.join(ROOT, 'assets/js/wattsamps.js'), 'utf8');
+const code = fs.readFileSync(path.join(ROOT, 'assets/js/viz.js'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'assets/js/wattsamps.js'), 'utf8');
 vm.runInContext(code, sandbox);
 
 const RV = sandbox.window.RVWattsAmps;
@@ -62,18 +62,20 @@ check('three voltages, in order 120 / 240 / 12',
 elements['e-watts'].value = '1500';
 elements['e-watts'].fire('input');
 let html = elements['e-result'].innerHTML;
-check('three rows rendered', (html.match(/w-total/g) || []).length === 3);
-check('names the figure it converted', html.indexOf('Converting 1,500 watts.') !== -1);
-check('120 V row shows 12.50 amps', html.indexOf('1,500 watts at 120 volts') !== -1 && html.indexOf('12.50 amps') !== -1);
-check('240 V row shows 6.25 amps', html.indexOf('1,500 watts at 240 volts') !== -1 && html.indexOf('6.25 amps') !== -1);
-check('12 V row shows 125.00 amps', html.indexOf('1,500 watts at 12 volts') !== -1 && html.indexOf('125.00 amps') !== -1);
+check('three rows rendered', (html.match(/class="r"/g) || []).length === 3);
+check('names the figure it converted', html.indexOf('<b>1,500</b> <span>watts') !== -1);
+check('120 V row shows 12.5 amps', html.indexOf('<b>12.5 amps</b>120 volts') !== -1);
+check('240 V row shows 6.25 amps', html.indexOf('<b>6.25 amps</b>240 volts') !== -1);
+check('12 V row shows 125 amps', html.indexOf('<b>125 amps</b>12 volts') !== -1);
+check('the 12 V wire is drawn thickest', (function () { const h = [...html.matchAll(/<i style="height:([\d.]+)px/g)].map(m => +m[1]); return h.length === 3 && h[2] > h[0] && h[0] > h[1]; })());
+check('the inverter draw and the fire warning are on the page', html.indexOf('142 amps') !== -1 && html.indexOf('fire risk') !== -1);
 
 // a big 12 V figure: the watts input prints grouped so it does not read as a serial number
 elements['e-watts'].value = '12500';
 elements['e-watts'].fire('input');
 html = elements['e-result'].innerHTML;
 check('12,500 W at 12 V = 1,041.67 A', html.indexOf('1,041.67 amps') !== -1);
-check('the converted watts figure is grouped', html.indexOf('Converting 12,500 watts.') !== -1);
+check('the converted watts figure is grouped', html.indexOf('<b>12,500</b>') !== -1);
 
 // render path: amps typed. The watts box is reset by hand here, which is what
 // a paste or a page restore can leave behind: the refusal below has to catch it.
@@ -81,7 +83,7 @@ elements['e-watts'].value = '';
 elements['e-amps'].value = '30';
 elements['e-amps'].fire('input');
 html = elements['e-result'].innerHTML;
-check('names the amps it converted', html.indexOf('Converting 30.0 amps.') !== -1);
+check('names the amps it converted', html.indexOf('<b>30</b> <span>amps') !== -1);
 check('30 A at 120 V = 3,600 W', html.indexOf('3,600 watts') !== -1);
 check('30 A at 240 V = 7,200 W', html.indexOf('7,200 watts') !== -1);
 check('30 A at 12 V = 360 W', html.indexOf('360 watts') !== -1);
@@ -90,9 +92,9 @@ check('30 A at 12 V = 360 W', html.indexOf('360 watts') !== -1);
 elements['e-amps'].value = '';
 elements['e-amps'].fire('input');
 html = elements['e-result'].innerHTML;
-check('empty renders the idle line', html.indexOf('w-idle') !== -1);
+check('empty renders the idle line', html.indexOf('Not yet') !== -1);
 check('the idle state names all three voltages', html.indexOf('all three voltages') !== -1);
-check('idle renders no rows', (html.match(/w-total/g) || []).length === 0);
+check('idle renders no rows', (html.match(/class="r"/g) || []).length === 0);
 check('converter never renders a verdict row', html.indexOf('v-row') === -1);
 
 // refusals, each naming what is wrong, and each rendering no rows
@@ -105,7 +107,7 @@ elements['e-watts'].fire('input');
 check('watts over the ceiling are refused by name',
   elements['e-result'].innerHTML.indexOf('Check the watts. Enter 20,000 or less.') !== -1);
 check('a refused figure renders no rows',
-  (elements['e-result'].innerHTML.match(/w-total/g) || []).length === 0);
+  (elements['e-result'].innerHTML.match(/class="r"/g) || []).length === 0);
 /* Both boxes carrying a figure. Typing cannot produce this state: the input
    handler clears the other box. A paste, an autofill or a restored page can,
    and that arrives as a `change` with no `input`. The panel must refuse by
@@ -122,7 +124,7 @@ check('both boxes filled is refused, not silently resolved',
 check('the refusal names the box to clear, not just "one"',
   elements['e-result'].innerHTML.indexOf('Clear the amps box') !== -1);
 check('the both-filled refusal renders no rows',
-  (elements['e-result'].innerHTML.match(/w-total/g) || []).length === 0);
+  (elements['e-result'].innerHTML.match(/class="r"/g) || []).length === 0);
 check('a change event does not clear the box the reader pasted into',
   elements['e-amps'].value === '900');
 
@@ -134,12 +136,12 @@ elements['e-watts'].value = '1500';
 elements['e-watts'].fire('input');
 check('typing watts clears the amps box', elements['e-amps'].value === '');
 check('the cleared figure is the one converted',
-  elements['e-result'].innerHTML.indexOf('Converting 1,500 watts.') !== -1);
+  elements['e-result'].innerHTML.indexOf('<b>1,500</b> <span>watts') !== -1);
 elements['e-amps'].value = '30';
 elements['e-amps'].fire('input');
 check('typing amps clears the watts box', elements['e-watts'].value === '');
 check('amps typed after a watts figure names the amps',
-  elements['e-result'].innerHTML.indexOf('Converting 30.0 amps.') !== -1);
+  elements['e-result'].innerHTML.indexOf('<b>30</b> <span>amps') !== -1);
 
 /* The split is real: this engine and this page must carry no budget code.
    If a future edit drags the appliance list or a service budget back in here,

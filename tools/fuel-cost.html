@@ -8,6 +8,10 @@
   <meta name="description" content="What a trip costs in fuel for an RV. Enter the miles, your MPG and the pump price, and the estimate is a real-world range, not a single invented figure.">
   <link rel="stylesheet" href="assets/css/style.css?v=1a0fc972">
   <link rel="stylesheet" href="assets/css/app.css?v=af99c07d">
+  <link rel="stylesheet" href="assets/css/solar.css?v=fcc090c9">
+  <link rel="stylesheet" href="assets/css/battery.css?v=ef769433">
+  <link rel="stylesheet" href="assets/css/shore.css?v=3001273c">
+  <link rel="stylesheet" href="assets/css/viz.css?v=a1e660a7">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -48,68 +52,67 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <main id="main">
  <div class="wrap page-intro">
-  <h1 class="lg">RV fuel cost calculator</h1>
-  <p class="lede wide">Enter your trip miles, fuel price and RV type to get the fuel cost.</p>
+  <h1 class="lg">What will the fuel cost on my RV trip?</h1>
+  <p class="lede wide">Pick your RV, set the miles, and see the cost and every fuel stop on the road.</p>
  </div>
 
  <div class="sec pad-30">
   <div class="wrap">
-   <div class="wc-layout">
-    <div class="wc-form">
-     <p class="note-sm mb-10">A star marks a field the tool will not answer without. The answer updates as you type.</p>
-     <div class="panel panel-24">
-      <h2 class="form-legend">Your trip</h2>
-      <div class="field">
-       <label for="f-distance">Total miles you will drive<span class="req">*</span></label>
-       <input id="f-distance" type="text" inputmode="decimal" placeholder="1200">
-       <span class="hint">The road miles from your maps app, counting side trips and the drive home if you are coming back.</span>
-      </div>
-      <div class="field">
-       <label for="f-price" id="f-price-label">Fuel price, dollars per gallon<span class="req">*</span></label>
-       <input id="f-price" type="text" inputmode="decimal" placeholder="4.37">
-       <span class="hint">Today's pump price for the fuel your RV burns. <a href="https://gasprices.aaa.com/" target="_blank" rel="noopener">AAA</a> posts the daily state average for regular and diesel, and the <a href="https://www.eia.gov/petroleum/gasdiesel/" target="_blank" rel="noopener">Energy Information Administration</a> posts the weekly national one.</span>
-      </div>
+  <div class="sz bt sp vz" id="vz">
+    <div class="bt-grid">
+     <section class="sz-card bt-ans" id="vz-top" tabindex="-1" aria-label="Your answer">
+      <p class="vz-ex" id="vz-ex" data-ex="f-distance:miles,f-price:fuel price,f-tank:tank size,f-type:RV type:f-mpg">Example trip. Change the numbers to yours.</p>
+      <div id="fuel-result"><div class="sz-num"><p>Fuel for this trip</p><b>$436 to $600</b></div><p class="sp-say ok"><b>Budget $600</b>That is 8 miles per gallon, the thirsty end of what is typical for a Class C, gasoline. 109 to 150 gallons at $4.00.</p><div class="vz-road" role="img" aria-label="2 to 3 stops on 1,200 miles"><div class="lane"></div><div class="st" style="left:calc(75px + (100% - 120px)*0.275)"><svg viewBox="0 0 34 46" aria-hidden="true"><rect x="3" y="3" width="19" height="40" rx="3" fill="var(--bt-red)"/><rect x="7" y="8" width="11" height="10" rx="1" fill="#fff"/><path d="M22 20h4q3 0 3 3v11q0 3-3 3" fill="none" stroke="var(--text)" stroke-width="2.5"/><path d="M1 44h24" stroke="var(--text)" stroke-width="3"/></svg>330</div><div class="st" style="left:calc(75px + (100% - 120px)*0.550)"><svg viewBox="0 0 34 46" aria-hidden="true"><rect x="3" y="3" width="19" height="40" rx="3" fill="var(--bt-red)"/><rect x="7" y="8" width="11" height="10" rx="1" fill="#fff"/><path d="M22 20h4q3 0 3 3v11q0 3-3 3" fill="none" stroke="var(--text)" stroke-width="2.5"/><path d="M1 44h24" stroke="var(--text)" stroke-width="3"/></svg>660</div><div class="st" style="left:calc(75px + (100% - 120px)*0.825)"><svg viewBox="0 0 34 46" aria-hidden="true"><rect x="3" y="3" width="19" height="40" rx="3" fill="var(--bt-red)"/><rect x="7" y="8" width="11" height="10" rx="1" fill="#fff"/><path d="M22 20h4q3 0 3 3v11q0 3-3 3" fill="none" stroke="var(--text)" stroke-width="2.5"/><path d="M1 44h24" stroke="var(--text)" stroke-width="3"/></svg>990</div><svg class="veh" viewBox="0 4 260 102" aria-hidden="true"><path class="rvb" d="M20 26q0-10 10-10h160q22 0 24 26v8h-32l14 22 28 6q8 2 8 10v2H30q-10 0-10-10z"/><path class="rvs" d="M21 62h166l8 10H21z"/><path class="rvg" d="M170 54h10l11 18h-21z"/><rect class="rvg" x="36" y="30" width="32" height="18" rx="4"/><rect class="rvg" x="78" y="30" width="22" height="18" rx="4"/><rect class="rvg" x="178" y="26" width="22" height="12" rx="4"/><rect class="rvb" x="116" y="28" width="20" height="56" rx="3"/><circle class="rvt" cx="66" cy="92" r="12"/><circle class="rvh" cx="66" cy="92" r="5.76"/><circle class="rvt" cx="200" cy="92" r="12"/><circle class="rvh" cx="200" cy="92" r="5.76"/></svg><div class="beg">Start</div><div class="end"><svg viewBox="0 0 34 56" aria-hidden="true"><path d="M5 56V4" stroke="var(--text)" stroke-width="3"/><path d="M6 5h26l-7 9 7 9H6z" fill="var(--brand)"/></svg>1,200 mi</div></div><div class="vz-two"><div><p class="vz-cap">2 to 3 stops, about $165 each</p><p class="sz-say">Every 330 to 454 miles. The pumps on the road are at the thirsty end.</p></div><div class="vz-tank"><p class="vz-cap">Your 55 gallon tank</p><div class="bt-shell"><div class="bt-fill" style="width:75%"><i style="width:100%">Burn 41 gal, then fill up</i></div><div class="bt-keep">Keep a quarter</div></div></div></div><p class="note-sm">Driving fuel only. Speed, wind, hills and load move the real figure.</p></div>
+      <p class="vz-live" id="vz-live" aria-live="polite"></p>
+     </section>
+     <div class="bt-col">
+      <section class="sz-card">
+       <h2 class="form-legend">What are you driving?</h2>
+       <p class="note-sm">The small number is the typical miles per gallon (Camper Smarts, updated September 2026).</p>
+       <input type="hidden" id="f-type" value="classc-gas">
+       <div class="bt-picks" role="group" aria-label="What are you driving?">
+        <button type="button" class="bt-pick" data-set="f-type" data-v="classa-gas" aria-pressed="false"><svg viewBox="0 4 260 102" aria-hidden="true"><path class="rvb" d="M22 24q0-10 10-10h174q18 0 22 18l8 44q2 14-10 14H32q-10 0-10-10z"/><path class="rvs" d="M23 62h211l2 10H23z"/><path class="rvg" d="M200 24h8q8 0 11 10l6 22h-25z"/><rect class="rvg" x="38" y="28" width="34" height="20" rx="4"/><rect class="rvg" x="82" y="28" width="24" height="20" rx="4"/><rect class="rvg" x="150" y="28" width="30" height="20" rx="4"/><rect class="rvb" x="118" y="26" width="20" height="58" rx="3"/><circle class="rvt" cx="66" cy="92" r="12"/><circle class="rvh" cx="66" cy="92" r="5.76"/><circle class="rvt" cx="196" cy="92" r="12"/><circle class="rvh" cx="196" cy="92" r="5.76"/></svg>Class A, gas<small>6 to 8 MPG</small></button>
+        <button type="button" class="bt-pick" data-set="f-type" data-v="classa-diesel" aria-pressed="false"><svg viewBox="0 4 260 102" aria-hidden="true"><path class="rvb" d="M22 24q0-10 10-10h174q18 0 22 18l8 44q2 14-10 14H32q-10 0-10-10z"/><path class="rvs" d="M23 62h211l2 10H23z"/><path class="rvg" d="M200 24h8q8 0 11 10l6 22h-25z"/><rect class="rvg" x="38" y="28" width="34" height="20" rx="4"/><rect class="rvg" x="82" y="28" width="24" height="20" rx="4"/><rect class="rvg" x="150" y="28" width="30" height="20" rx="4"/><rect class="rvb" x="118" y="26" width="20" height="58" rx="3"/><circle class="rvt" cx="66" cy="92" r="12"/><circle class="rvh" cx="66" cy="92" r="5.76"/><circle class="rvt" cx="196" cy="92" r="12"/><circle class="rvh" cx="196" cy="92" r="5.76"/></svg>Class A, diesel<small>7 to 10 MPG</small></button>
+        <button type="button" class="bt-pick" data-set="f-type" data-v="classc-gas" aria-pressed="true"><svg viewBox="0 4 260 102" aria-hidden="true"><path class="rvb" d="M20 26q0-10 10-10h160q22 0 24 26v8h-32l14 22 28 6q8 2 8 10v2H30q-10 0-10-10z"/><path class="rvs" d="M21 62h166l8 10H21z"/><path class="rvg" d="M170 54h10l11 18h-21z"/><rect class="rvg" x="36" y="30" width="32" height="18" rx="4"/><rect class="rvg" x="78" y="30" width="22" height="18" rx="4"/><rect class="rvg" x="178" y="26" width="22" height="12" rx="4"/><rect class="rvb" x="116" y="28" width="20" height="56" rx="3"/><circle class="rvt" cx="66" cy="92" r="12"/><circle class="rvh" cx="66" cy="92" r="5.76"/><circle class="rvt" cx="200" cy="92" r="12"/><circle class="rvh" cx="200" cy="92" r="5.76"/></svg>Class C, gas<small>8 to 11 MPG</small></button>
+        <button type="button" class="bt-pick" data-set="f-type" data-v="classc-diesel" aria-pressed="false"><svg viewBox="0 4 260 102" aria-hidden="true"><path class="rvb" d="M20 26q0-10 10-10h160q22 0 24 26v8h-32l14 22 28 6q8 2 8 10v2H30q-10 0-10-10z"/><path class="rvs" d="M21 62h166l8 10H21z"/><path class="rvg" d="M170 54h10l11 18h-21z"/><rect class="rvg" x="36" y="30" width="32" height="18" rx="4"/><rect class="rvg" x="78" y="30" width="22" height="18" rx="4"/><rect class="rvg" x="178" y="26" width="22" height="12" rx="4"/><rect class="rvb" x="116" y="28" width="20" height="56" rx="3"/><circle class="rvt" cx="66" cy="92" r="12"/><circle class="rvh" cx="66" cy="92" r="5.76"/><circle class="rvt" cx="200" cy="92" r="12"/><circle class="rvh" cx="200" cy="92" r="5.76"/></svg>Class C, diesel<small>12 to 16 MPG</small></button>
+        <button type="button" class="bt-pick" data-set="f-type" data-v="classb" aria-pressed="false"><svg viewBox="0 4 260 102" aria-hidden="true"><path class="rvb" d="M34 34q0-14 14-14h112q16 0 26 16l12 20 24 6q8 2 8 12v14H44q-10 0-10-10z"/><path class="rvs" d="M35 62h188v8H35z"/><path class="rvg" d="M150 30h10q10 0 16 10l9 16h-35z"/><rect class="rvg" x="48" y="30" width="34" height="20" rx="4"/><rect class="rvg" x="92" y="30" width="34" height="20" rx="4"/><circle class="rvt" cx="72" cy="90" r="12"/><circle class="rvh" cx="72" cy="90" r="5.76"/><circle class="rvt" cx="196" cy="90" r="12"/><circle class="rvh" cx="196" cy="90" r="5.76"/></svg>Camper van<small>14 to 20 MPG</small></button>
+        <button type="button" class="bt-pick" data-set="f-type" data-v="trailer" aria-pressed="false"><svg viewBox="0 4 260 102" aria-hidden="true"><path class="rvl" d="M118 86h36"/><path class="rvb" d="M6 28q0-8 8-8h92q14 6 14 30v28q0 8-8 8H14q-8 0-8-8z"/><path class="rvs" d="M7 62h113v9H7z"/><rect class="rvg" x="16" y="32" width="26" height="18" rx="4"/><rect class="rvg" x="50" y="32" width="18" height="18" rx="4"/><rect class="rvb" x="78" y="30" width="18" height="50" rx="3"/><circle class="rvt" cx="50" cy="94" r="9"/><circle class="rvh" cx="50" cy="94" r="4.32"/><circle class="rvt" cx="71" cy="94" r="9"/><circle class="rvh" cx="71" cy="94" r="4.32"/><path class="rvb" d="M150 72h38l10-22h26l12 21 16 4q3 1 3 5v13h-105z"/><path class="rvg" d="M194 69l7-14h8v14zM213 55h9l8 14h-17z"/><circle class="rvt" cx="172" cy="94" r="10"/><circle class="rvh" cx="172" cy="94" r="4.8"/><circle class="rvt" cx="234" cy="94" r="10"/><circle class="rvh" cx="234" cy="94" r="4.8"/></svg>Truck and trailer<small>8 to 14 MPG</small></button>
+        <button type="button" class="bt-pick" data-set="f-type" data-v="fifth" aria-pressed="false"><svg viewBox="0 4 260 102" aria-hidden="true"><path class="rvb" d="M6 26q0-8 8-8h136q22 4 24 34l-4 12h-42v14q0 8-8 8H14q-8 0-8-8z"/><path class="rvs" d="M7 60h121v9H7z"/><path class="rvl" d="M160 64v10"/><rect class="rvg" x="16" y="30" width="26" height="18" rx="4"/><rect class="rvg" x="50" y="30" width="18" height="18" rx="4"/><rect class="rvg" x="136" y="30" width="20" height="14" rx="4"/><rect class="rvb" x="82" y="28" width="18" height="52" rx="3"/><circle class="rvt" cx="50" cy="94" r="9"/><circle class="rvh" cx="50" cy="94" r="4.32"/><circle class="rvt" cx="71" cy="94" r="9"/><circle class="rvh" cx="71" cy="94" r="4.32"/><path class="rvb" d="M150 72h38l10-22h26l12 21 16 4q3 1 3 5v13h-105z"/><path class="rvg" d="M194 69l7-14h8v14zM213 55h9l8 14h-17z"/><circle class="rvt" cx="172" cy="94" r="10"/><circle class="rvh" cx="172" cy="94" r="4.8"/><circle class="rvt" cx="234" cy="94" r="10"/><circle class="rvh" cx="234" cy="94" r="4.8"/></svg>Truck and fifth wheel<small>8 to 12 MPG</small></button>
+       </div>
+       <p class="note-sm" id="f-towed-hint" style="display:none">This is the miles per gallon of the vehicle pulling the RV.</p>
+      </section>
      </div>
-     <div class="panel panel-24">
-      <h2 class="form-legend">Your RV</h2>
-      <div class="field">
-       <label for="f-mpg">Your own miles per gallon</label>
-       <input id="f-mpg" type="text" inputmode="decimal" placeholder="9.5">
-       <span class="hint">Fill the tank, reset the trip odometer, and at the next fill divide the miles driven by the gallons added. A figure from your own RV beats any average.</span>
-      </div>
-      <p class="note-sm mb-10">Don't know it? Pick your RV type instead.</p>
-      <div class="field">
-       <label for="f-type">Typical miles per gallon for your RV type</label>
-       <select id="f-type">
-        <option value="">Choose your RV type</option>
-        <option value="classa-gas">Class A, gasoline</option>
-        <option value="classa-diesel">Class A, diesel</option>
-        <option value="classc-gas">Class C, gasoline</option>
-        <option value="classc-diesel">Class C, diesel</option>
-        <option value="classb">Class B camper van</option>
-        <option value="trailer">Travel trailer, towed</option>
-        <option value="fifth">Fifth wheel, towed</option>
-       </select>
-       <span class="hint" id="f-towed-hint" style="display:none">This is the miles per gallon of the vehicle pulling the RV.</span>
-      </div>
-      <p class="note-sm strong" id="f-mpg-note"></p>
+     <div class="bt-col">
+      <section class="sz-card">
+       <h2 class="form-legend">Your trip</h2>
+        <div class="vz-num">
+         <div><label for="f-distance">Miles<small>Count side trips and the drive home</small></label><span class="vz-in"><input id="f-distance" type="text" inputmode="decimal" autocomplete="off" value="1200"></span></div>
+         <input type="range" data-for="f-distance" aria-label="Miles, slider" min="50" max="5000" step="50" value="1200">
+        </div>
+        <div class="vz-num">
+         <div><label for="f-price" id="f-price-label">Fuel price<small>Per gallon, at the pump</small></label><span class="vz-in">$<input id="f-price" type="text" inputmode="decimal" autocomplete="off" value="4"></span></div>
+         <input type="range" data-for="f-price" aria-label="Fuel price, slider" min="2" max="8" step="0.05" value="4">
+        </div>
+        <div class="vz-num">
+         <div><label for="f-tank">Fuel tank<small>On the spec sheet. Towing? Use the truck's</small></label><span class="vz-in"><input id="f-tank" type="text" inputmode="decimal" autocomplete="off" value="55">gal</span></div>
+         <input type="range" data-for="f-tank" aria-label="Fuel tank, slider" min="5" max="150" step="1" value="55">
+        </div>
+       <p class="note-sm">Today's prices: <a href="https://gasprices.aaa.com/" target="_blank" rel="noopener">AAA</a> posts the daily state average, and the <a href="https://www.eia.gov/petroleum/gasdiesel/" target="_blank" rel="noopener">Energy Information Administration</a> posts the weekly national one.</p>
+      </section>
+      <section class="sz-card">
+       <h2 class="form-legend">Know your real MPG?</h2>
+       <p class="note-sm">Fill up, drive, fill up again. Miles driven divided by gallons added beats any typical figure.</p>
+        <div class="vz-line"><label for="f-mpg">Your miles per gallon<small>Leave blank to use the typical range</small></label><span class="vz-in"><input id="f-mpg" type="text" inputmode="decimal" autocomplete="off" value="">MPG</span></div>
+       <p class="note-sm" id="f-mpg-note"></p>
+      </section>
+      <p class="note-sm">Your RV type, MPG and tank size are kept in this browser for next time. Nothing is sent anywhere.</p>
+      <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
      </div>
-     <div class="panel panel-24">
-      <h2 class="form-legend">Fuel stops (optional)</h2>
-      <div class="field">
-       <label for="f-tank">Fuel tank size, gallons</label>
-       <input id="f-tank" type="text" inputmode="decimal" placeholder="80">
-       <span class="hint">On the spec sheet or in the owner's manual. On a towable, this is the tank of the vehicle doing the pulling. Add it to see how many fuel stops the trip needs.</span>
-      </div>
-     </div>
-     <p class="note-sm mb-10">Your MPG, RV type and tank size are kept in this browser, so the next visit starts where this one ended. Everything else is yours alone and goes nowhere.</p>
     </div>
-    <div class="wc-out" id="fuel-result" aria-live="polite"></div>
-<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
+    <button type="button" class="sz-bar" id="vz-bar" hidden></button>
    </div>
   </div>
  </div>
-
 
 <div class="wrap">
  <div class="prose">
@@ -149,6 +152,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=38019ac8"></script>
 <script src="assets/js/site.js?v=738d7183"></script>
-<script src="assets/js/fuelcost.js?v=beffcff0"></script>
+<script src="assets/js/viz.js?v=559005f5"></script>
+<script src="assets/js/fuelcost.js?v=2f645065"></script>
 </body>
 </html>

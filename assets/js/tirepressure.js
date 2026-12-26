@@ -196,223 +196,274 @@
   if (root) root.TirePressureByLoad = api;
 })(this);
 
-/* Page behavior. Runs only in a browser with the form on the page. */
+/* Page behavior. Runs only in a browser with the form on the page. Drawings and wiring: viz.js. */
 (function () {
   'use strict';
   if (typeof document === 'undefined' || !document.getElementById('tpl-form')) return;
-  var T = window.TirePressureByLoad;
+  var T = window.TirePressureByLoad, V = window.RVViz, f = V.f;
   var KEY = 'originrv-tire-pressure-by-load';
   var $ = function (id) { return document.getElementById(id); };
-  var size = $('tpl-size'), range = $('tpl-range'), dual = $('tpl-dual'), dualWrap = $('tpl-dual-wrap');
-  var axlesSel = $('tpl-axles'), fields = $('tpl-axle-fields'), out = $('tpl-results');
-  var groupWrap = $('tpl-group-wrap'), group = $('tpl-group'), margin = $('tpl-margin'), placard = $('tpl-placard');
+  var size = $('tpl-size'), range = $('tpl-range'), kind = $('tpl-kind'), method = $('tpl-method'), axlesSel = $('tpl-axles');
+  var dual = $('tpl-dual'), group = $('tpl-group'), margin = $('tpl-margin'), placard = $('tpl-placard'), placard2 = $('tpl-placard2');
+
+  /* The page opens on an example so the picture means something. Every example weight is marked in `ex`
+     until the reader types over it, and the page says so for as long as one is left. The example TIRE is
+     marked too (exSize, exRange): the reader's own weights are never answered with a tire they did not pick,
+     because the wrong load range gives a confident, wrong pressure. */
+  var EXAMPLE = {
+    tt: { size: 'st225-75r15', range: 'E', group: '8700', axles: [{ left: '2050', right: '2300', axle: '4400' }, { left: '2100', right: '2150', axle: '4300' }] },
+    mh: { size: 'mh275-70r225', range: 'H', group: '', axles: [{ left: '5000', right: '5200', axle: '10200' }, { left: '9000', right: '9400', axle: '18400' }] }
+  };
+  function example(k) {
+    var e = EXAMPLE[k];
+    size.value = e.size; range.value = e.range; group.value = e.group; axlesSel.value = '2'; placard.value = placard2.value = '';
+    saved.exGroup = !!e.group; saved.exSize = saved.exRange = true;
+    saved.axles = e.axles.map(function (a) { return { left: a.left, right: a.right, axle: a.axle, ex: { left: 1, right: 1, axle: 1 } }; });
+  }
+
   var saved = {};
   try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { saved = {}; }
+  if (!saved.axles) saved.axles = [];
 
-  var placard2 = $('tpl-placard2'), kindWas = null;
-  function kind() { var t = T.findTire(size.value); return t ? t.kind : null; }
-  var METHOD_HELP = {
-    wheels: 'Type the weight under the left and right side of each axle.',
-    axle: 'Type one weight per axle. The tool assumes the heavier side carries 55 percent, since you can not see which side is heavy.',
-    group: 'Type the one number the scale gave for all the trailer axles. The tool splits it evenly between axles and assumes the heavier side carries 55 percent. This is a rough estimate.'
-  };
-
-  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function fmt(n) { return Number(n).toLocaleString('en-US'); }
-  function method() { var m = document.querySelector('input[name="tpl-method"]:checked'); return m ? m.value : 'wheels'; }
-
-  // Tire size list, grouped.
-  var groups = { ST: 'Trailer tires (ST)', LT: 'Light truck tires (LT)', MH: 'Motorhome tires' };
-  Object.keys(groups).forEach(function (k) {
-    var og = document.createElement('optgroup'); og.label = groups[k];
-    T.TIRES.forEach(function (t) { if (t.kind === k) { var o = document.createElement('option'); o.value = t.id; o.textContent = t.size; og.appendChild(o); } });
-    size.appendChild(og);
-  });
-
-  function fillRanges(keep) {
-    var tire = T.findTire(size.value);
-    range.innerHTML = '';
-    if (!tire) { range.disabled = true; range.innerHTML = '<option value="">Pick a size first</option>'; return; }
-    range.disabled = false;
-    var o0 = document.createElement('option'); o0.value = ''; o0.textContent = 'Pick the load range'; range.appendChild(o0);
-    tire.ranges.forEach(function (r) { var o = document.createElement('option'); o.value = r; o.textContent = r + ' (up to ' + T.rangeMax(tire, r) + ' psi)'; range.appendChild(o); });
-    if (keep && tire.ranges.indexOf(keep) !== -1) range.value = keep;
-    else if (tire.ranges.length === 1) range.value = tire.ranges[0];
+  function mh() { return kind.value === 'mh'; }
+  function tire() { return T.findTire(size.value); }
+  function count() { return parseInt(axlesSel.value, 10) || 1; }
+  function axleName(i) {
+    var n = count();
+    if (n === 1) return 'Axle';
+    if (i === 0) return 'Front axle';
+    if (mh()) return i === 1 ? 'Rear axle' : 'Third axle';
+    return n === 3 && i === 1 ? 'Middle axle' : 'Back axle';
+  }
+  // Front is single and the drive axle is dual. A third motorhome axle can be either, so it is asked, never assumed.
+  function pairs(i) {
+    var t = tire(), v = saved.axles[i] || {};
+    if (t ? !t.dual : !mh()) return false;
+    if (method.value === 'group') return dual.checked;
+    if (v.dual != null) return v.dual;
+    return mh() && i > 0 ? (i === 1 ? true : null) : false;
   }
 
-  // A motorhome has a front and a rear pressure and no "all axles together" weight to split.
-  function fitKind() {
-    var mh = kind() === 'MH';
-    $('tpl-placard2-wrap').hidden = !mh;
-    $('tpl-placard-label').textContent = mh ? 'Front pressure on the RV\'s tire sticker (psi)' : 'Pressure on the RV\'s tire sticker (psi)';
-    $('tpl-method-group').hidden = mh;
-    if (mh && method() === 'group') document.querySelector('input[name="tpl-method"][value="axle"]').checked = true;
-    if (kindWas && (kindWas === 'MH') !== mh) (saved.axles || []).forEach(function (a) { delete a.dual; });
-    kindWas = kind();
+  function buildTire() {
+    var names = { ST: 'Trailer tires (ST)', LT: 'Light truck tires (LT)', MH: 'Motorhome tires' };
+    var t = tire();
+    size.innerHTML = (t ? '' : '<option value="" selected>Pick the size on the sidewall</option>') + Object.keys(names).filter(function (k) { return (k === 'MH') === mh(); }).map(function (k) {
+      return '<optgroup label="' + names[k] + '">' + T.TIRES.filter(function (t) { return t.kind === k; }).map(function (t) {
+        return '<option value="' + t.id + '"' + (t.id === size.value ? ' selected' : '') + '>' + t.size + '</option>';
+      }).join('') + '</optgroup>';
+    }).join('');
+    if (t && t.ranges.indexOf(range.value) < 0) range.value = t.ranges.length === 1 ? t.ranges[0] : '';
+    $('tpl-ranges').innerHTML = !t ? '<p class="note-sm">Pick a size first.</p>' : t.ranges.map(function (r) {
+      return '<button type="button" data-set="tpl-range" data-v="' + r + '" aria-pressed="' + (r === range.value) + '">' + r + '<small>Up to ' + T.rangeMax(t, r) + ' psi</small></button>';
+    }).join('');
+    drawSidewall();
+    $('tpl-placard2-wrap').hidden = !mh();
+    $('tpl-placard-label').textContent = mh() ? 'Front pressure' : 'Pressure on the sticker';
+    $('tpl-method-group').hidden = mh();
+  }
+  function drawSidewall() {
+    $('tpl-sidewall').innerHTML = V.sidewall('tpl-arc', '<tspan class="yl">' + (tire() ? tire().size : 'TIRE SIZE ?') + '</tspan>&#160;&#160;LOAD RANGE <tspan class="bl">' + (range.value || '?') + '</tspan>');
   }
 
+  /* The weights go on the wheels they belong to, seen from above. */
   function buildAxles() {
-    var n = parseInt(axlesSel.value, 10) || 1, m = method(), html = '';
-    var vals = saved.axles || [];
-    var tire = T.findTire(size.value), pairs = !!(tire && tire.dual);
-    groupWrap.hidden = m !== 'group';
-    dualWrap.hidden = !(pairs && m === 'group');
-    if (dualWrap.hidden) dual.checked = false;
-    $('tpl-method-help').textContent = METHOD_HELP[m];
-    if (m === 'group') { fields.innerHTML = ''; return; }
+    var n = count(), m = method.value, html = '', t = tire(), duals = t ? !!t.dual : mh();
+    $('tpl-group-wrap').hidden = m !== 'group';
+    $('tpl-dual-wrap').hidden = !(duals && m === 'group');
+    if ($('tpl-dual-wrap').hidden) dual.checked = false;
+    $('tpl-method-help').textContent = {
+      wheels: '',
+      axle: 'We count the heavier side as 55 percent, since one number can\'t show which side is heavy.',
+      group: 'We split this evenly between the axles and count the heavier side as 55 percent. It is a rough estimate.'
+    }[m];
     for (var i = 0; i < n; i++) {
-      var v = vals[i] || {};
-      html += '<div class="tp-axle"><h3 class="form-legend">Axle ' + (i + 1) + (n > 1 && i === 0 ? ' (front)' : '') + '</h3>';
-      if (m === 'wheels') {
-        html += '<div class="form-row"><div class="field"><label for="tpl-l' + i + '">Left side (lb)</label>' +
-          '<input type="text" id="tpl-l' + i + '" data-axle="' + i + '" data-side="left" inputmode="numeric" autocomplete="off" placeholder="2300" value="' + esc(v.left || '') + '"></div>' +
-          '<div class="field"><label for="tpl-r' + i + '">Right side (lb)</label>' +
-          '<input type="text" id="tpl-r' + i + '" data-axle="' + i + '" data-side="right" inputmode="numeric" autocomplete="off" placeholder="2400" value="' + esc(v.right || '') + '"></div></div>';
-      } else {
-        html += '<div class="form-row"><div class="field"><label for="tpl-a' + i + '">Weight on this axle (lb)</label>' +
-          '<input type="text" id="tpl-a' + i + '" data-axle="' + i + '" data-side="axle" inputmode="numeric" autocomplete="off" placeholder="4700" value="' + esc(v.axle || '') + '"></div></div>';
-      }
-      if (pairs) {
-        // Front is single and the drive axle is dual. A third axle can be either, so it is asked, never assumed.
-        var two = v.dual == null ? (tire.kind === 'MH' && i > 0 ? (i === 1 ? true : null) : false) : v.dual;
-        html += '<div class="field"><label for="tpl-d' + i + '">Tires on each side of this axle</label><select id="tpl-d' + i + '">' +
-          (two === null ? '<option value="">Pick one or two</option>' : '') +
-          '<option value="1"' + (two === false ? ' selected' : '') + '>One</option>' +
-          '<option value="2"' + (two ? ' selected' : '') + '>Two (duals)</option></select></div>';
-      }
-      html += '</div>';
+      var v = saved.axles[i] || {}, nm = axleName(i), two = pairs(i);
+      var tw = '<span class="w"></span>' + (two ? '<span class="w"></span>' : '');
+      var box = function (id, side, label) {
+        return '<input type="text" inputmode="numeric" autocomplete="off" id="' + id + i + '" data-axle="' + i + '" data-side="' + side + '" aria-label="' + nm + label + ', pounds" placeholder="lb" value="' + V.esc(v[side] || '') + '">';
+      };
+      html += '<div class="ax" id="tpl-ax' + i + '"><div class="l">' + (m === 'wheels' ? box('tpl-l', 'left', ', left side') : '') + tw + '</div>' +
+        '<div class="m">' + (m === 'axle' ? box('tpl-a', 'axle', '') : '') + nm + '<b id="tpl-p' + i + '"></b>' +
+        (duals && m !== 'group' ? '<select id="tpl-d' + i + '" aria-label="' + nm + ', tires on each side">' + (two === null ? '<option value="">1 or 2?</option>' : '') +
+          '<option value="1"' + (two === false ? ' selected' : '') + '>1 a side</option><option value="2"' + (two ? ' selected' : '') + '>2 a side</option></select>' : '') +
+        '</div><div>' + tw + (m === 'wheels' ? box('tpl-r', 'right', ', right side') : '') + '</div></div>';
     }
-    fields.innerHTML = html;
+    $('tpl-axle-fields').innerHTML = '<div class="vz-top ' + (mh() ? 'mh' : 'tt') + '">' + (mh() ? '' : '<div class="hitch"></div>') +
+      '<div class="frame"><div class="body"></div><div class="rows">' + html + '</div></div></div>';
   }
 
   function readAxles() {
-    var n = parseInt(axlesSel.value, 10) || 1, m = method(), list = [];
-    if (m === 'group') {
-      var raw = String(group.value).replace(/,/g, '').trim();
-      var total = raw === '' ? '' : parseFloat(raw);
-      for (var g = 0; g < n; g++) list.push({ method: 'axle', axle: total === '' ? '' : (isFinite(total) ? total / n : 'x') });
-      return list;
-    }
+    var n = count(), m = method.value, list = [];
     for (var i = 0; i < n; i++) {
-      var a = { method: m === 'wheels' ? 'wheels' : 'axle' };
-      if (m === 'wheels') { a.left = ($('tpl-l' + i) || {}).value || ''; a.right = ($('tpl-r' + i) || {}).value || ''; }
-      else a.axle = ($('tpl-a' + i) || {}).value || '';
-      if ($('tpl-d' + i)) a.dual = $('tpl-d' + i).value ? $('tpl-d' + i).value === '2' : null;
-      if (kind() === 'MH') a.placardPsi = i === 0 ? placard.value : placard2.value;
+      var v = saved.axles[i] || {}, a;
+      if (m === 'group') {
+        var raw = String(group.value).replace(/,/g, '').trim(), total = parseFloat(raw);
+        list.push({ method: 'axle', axle: raw === '' ? '' : isFinite(total) ? total / n : 'x' });
+        continue;
+      }
+      a = m === 'wheels' ? { method: 'wheels', left: v.left || '', right: v.right || '' } : { method: 'axle', axle: v.axle || '' };
+      if (tire() && tire().dual) a.dual = pairs(i);
+      if (mh()) a.placardPsi = i === 0 ? placard.value : placard2.value;
       list.push(a);
     }
     return list;
   }
-
-  function save(axles) {
-    var keep = { size: size.value, range: range.value, dual: dual.checked, method: method(), axlesN: axlesSel.value,
-      group: group.value, margin: margin.value, placard: placard.value, placard2: placard2.value,
-      axles: axles.map(function (a) { return { left: a.left, right: a.right, axle: a.axle, dual: a.dual }; }) };
-    if (method() !== 'group') saved.axles = keep.axles; else keep.axles = saved.axles || [];
-    try { localStorage.setItem(KEY, JSON.stringify(keep)); } catch (e) { /* private mode */ }
+  function stillExample() {
+    var m = method.value;
+    if (saved.exSize || saved.exRange) return true;
+    if (m === 'group') return !!saved.exGroup;
+    return saved.axles.slice(0, count()).some(function (a) { return a && a.ex && (m === 'wheels' ? a.ex.left || a.ex.right : a.ex.axle); });
+  }
+  function save() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify({ kind: kind.value, size: size.value, range: range.value, dual: dual.checked, method: method.value, axlesN: axlesSel.value,
+        group: group.value, exGroup: saved.exGroup, exSize: saved.exSize, exRange: saved.exRange, margin: margin.value, placard: placard.value, placard2: placard2.value, axles: saved.axles }));
+    } catch (e) { /* private mode */ }
   }
 
-  function row(cls, name, body, val) {
-    return '<div class="v-row' + (cls ? ' ' + cls : '') + '"><div class="v-dot"></div><div class="v-txt"><b>' + name + '</b><span>' +
-      body + '</span></div><div class="v-val">' + val + '</div></div>';
+  function rowsFor(r) { return T.usableRows(tire(), r.range, r.dual) || []; }
+  function holds(r, psi) {
+    var rows = rowsFor(r);
+    for (var i = rows.length - 1; i >= 0; i--) if (rows[i].psi <= psi) return rows[i].lbs;
+    return rows[0].lbs;
   }
-  function card(r, i, n) {
-    var name = 'Axle ' + (i + 1) + (n > 1 && i === 0 ? ' (front)' : '');
-    if (!r.ok) return row('', name, esc(r.error), 'No answer yet');
-    var tireWord = r.dual ? 'Each of the two tires on the heavier end' : 'The heavier tire';
-    var lines = [];
-    if (r.status === 'over') {
-      return row('bad', name, tireWord + ' carries about ' + fmt(r.perTire) + ' lb, ' + fmt(r.overBy) +
-        ' lb more than this tire can carry at its ' + r.maxPsi + ' psi maximum (' + fmt(r.maxLbs) + ' lb). More air will not fix this. ' +
-        'Take weight off, move it off the heavy side or axle, or fit a tire with a higher load range or a bigger size that suits your wheels. ' +
-        '<a href="/tools/tire-pressure-by-load#over">What to do</a>', 'Over capacity');
+  // One column per pressure in the maker's table. Everything left of the answer is amber: too low for this RV.
+  function chart(r, name) {
+    var rows = rowsFor(r), mx = Math.max(rows[rows.length - 1].lbs, r.perTire) * 1.06, pick = -1, h = r.perTire / mx * 100;
+    if (r.psi && r.placardNote !== 'above') rows.forEach(function (x, i) { if (x.psi <= r.psi) pick = i; });
+    return '<div><p class="vz-cap">' + name + '</p><div class="vz-chart" role="img" aria-label="' + name + '. Your tire carries ' + f(r.perTire) + ' pounds' + (pick >= 0 ? ' and needs ' + r.psi + ' psi' : '') + '.">' +
+      rows.map(function (x, i) {
+        return '<i class="' + (i === pick ? 'pick' : (pick >= 0 ? i < pick : x.lbs < r.perTire) ? 'low' : '') + '" data-t="' + r.psi + ' psi" style="height:' + (x.lbs / mx * 100).toFixed(1) + '%"></i>';
+      }).join('') + '<u class="' + (pick >= 0 && pick < rows.length / 2 ? 'rt' : '') + '" style="bottom:' + h.toFixed(1) + '%"><span>Your tire carries ' + f(r.perTire) + ' lb</span></u></div>' +
+      '<div class="vz-x">' + rows.map(function (x) { return '<span>' + x.psi + '</span>'; }).join('') + '</div></div>';
+  }
+
+  function answer(res) {
+    var label = 'Cold tire pressure', n = res.length, many = mh() && n > 1;
+    var bad = res.filter(function (r) { return !r.ok; }), good = res.filter(function (r) { return r.ok; });
+    var over = good.filter(function (r) { return r.status === 'over'; }).sort(function (a, b) { return b.overBy - a.overBy; })[0];
+    var above = good.filter(function (r) { return r.placardNote === 'above'; })[0];
+    // An axle that is already too heavy is said at once. Otherwise the answer waits for every axle.
+    if (bad.length && !over && !above) {
+      var i = res.indexOf(bad[0]);
+      V.done('', bad[0].error);
+      return V.top(label, 'Not yet', '', true) + V.say('', bad[0].error, n > 1 && good.length ? axleName(i) + '. The answer waits for every axle.' : 'The answer appears here as you type.');
     }
-    if (r.placardNote === 'above') {
-      return row('bad', name, 'Your RV\'s tire sticker shows more air than this tire\'s ' + r.maxPsi + ' psi maximum, so the sticker was likely written for a different tire. ' +
-        'Check the numbers you typed, then have a tire shop check that these tires fit your RV.', 'Check tires');
+    var pick = over || above, html;
+    if (!pick) pick = good.slice().sort(function (a, b) { return b.psi - a.psi || b.perTire - a.perTire; })[0];
+    var psis = good.map(function (r) { return r.psi; }), hi = Math.max.apply(null, psis), lo = Math.min.apply(null, psis);
+    if (over) {
+      html = V.top(label, 'Too heavy', '', true) + V.say('bad', f(over.overBy) + ' lb too much on one tire', 'More air will not fix this. It holds ' + f(over.maxLbs) + ' lb at its ' + over.maxPsi +
+        ' psi maximum. Fix that before you drive: take weight off, move it, or fit tires that carry more. <a href="/tools/tire-pressure-by-load#over">What to do</a>');
+      V.done('bad', f(over.overBy) + ' lb over on one tire', 'Too heavy');
+    } else if (above) {
+      html = V.top(label, 'Check the tires', '', true) + V.say('bad', 'The sticker asks for more than this tire holds', 'This tire stops at ' + above.maxPsi + ' psi, so there is no safe number to give. Check what you typed, then have a tire shop look: these may be the wrong tires for this RV.');
+      V.done('bad', 'Sticker is above this tire\'s limit', 'Check tires');
+    } else {
+      var spare = Math.min.apply(null, good.map(function (r) { return Math.floor((holds(r, many ? r.psi : hi) / r.perTire - 1) * 100 + 1e-6); }));
+      var thin = good.some(function (r) { return r.status === 'thin'; }), num = many ? psis.join(' / ') : hi;
+      var thinHead = spare < 5 ? 'Right at the limit' : 'Less spare than you asked for';
+      html = V.top(many ? (n === 2 ? 'Front and rear' : 'Front to back') + ', checked cold' : 'Every tire, checked cold', num, 'psi') +
+        (thin ? V.say('warn', thinHead, 'Even at its maximum, a tire here has only ' + spare + ' percent to spare, and you asked for ' + margin.value + '. Lighten the load, or fit tires that carry more.')
+          : V.say('ok', 'Your tires can carry it', 'At this pressure every tire has at least ' + spare + ' percent to spare.')) +
+        '<p class="note-sm">' + (!many && hi !== lo ? 'The lighter axle needs only ' + lo + '. ' + hi + ' suits every axle. ' : '') +
+        (good.some(function (r) { return r.placardNote === 'raised'; }) ? 'Raised to match your RV\'s tire sticker. ' : '') +
+        (good.some(function (r) { return r.estimated; }) ? 'Estimated: weighing each side is better. ' : '') +
+        'Never above ' + Math.min.apply(null, good.map(function (r) { return r.maxPsi; })) + ' psi on this tire, or the limit on your wheels or valve stems if that is lower.' +
+        ((many ? V.n(placard.value) > 0 && V.n(placard2.value) > 0 : V.n(placard.value) > 0) ? '' : ' <b>If your RV\'s tire sticker shows a higher pressure, use the sticker\'s.</b>') + '</p>';
+      V.done(thin ? 'warn' : 'ok', thin ? thinHead : 'Checked cold', num + ' psi');
     }
-    lines.push(tireWord + ' carries about ' + fmt(r.perTire) + ' lb' + (r.estimated ? ' (estimated)' : '') + '.');
-    lines.push('At ' + r.psi + ' psi the table rates each tire for ' + fmt(r.placardNote === 'raised' ? rowAt(r) : r.psiLbs) + ' lb, ' + reserve(r) + ' percent more than it carries.');
-    if (r.status === 'ok' && r.minPsi < r.psi && r.placardNote !== 'raised') lines.push('The bare minimum for this weight is ' + r.minPsi + ' psi. The rest is your ' + r.marginPct + ' percent margin.');
-    var tbl = T.usableRows(T.findTire(size.value), r.range, r.dual) || [];
-    if (tbl.length && r.psi === tbl[0].psi) lines.push('That is the lowest pressure in the maker\'s table. These tires have plenty of capacity for this weight.');
-    if (r.status === 'thin') lines.push('That is less than the ' + r.marginPct + ' percent margin you asked for, even at the ' + r.maxPsi + ' psi maximum. Lighten the load or consider a higher load range.');
-    if (r.placardNote === 'raised') lines.push('Raised to match your RV\'s tire sticker, which the pressure should never go below.');
-    lines.push('Never above ' + r.maxPsi + ' psi on this tire, or the limit on your wheels or valve stems if that is lower.');
-    return row(r.status === 'ok' ? 'ok' : 'warn', name, lines.join(' '), r.psi + ' psi');
+    if (!tire()) return html;
+    html += '<p class="note-sm">For ' + (/^ST|^LT/.test(tire().size) ? 'an ' : 'a ') + tire().size + ' tire, load range ' + range.value + '.</p>';
+    var key = '<div class="sz-key"><span class="low"><i></i>' + (over || above ? 'Too soft for this weight' : 'Too low for your RV') + '</span>' +
+      (over || above ? '' : '<span><i></i>Use this</span>') + (over ? '' : '<span class="soft"><i></i>' + (above ? 'Strong enough by weight' : 'Also strong enough') + '</span>') + '</div>';
+    if (many) return html + '<div class="vz-pair two">' + good.map(function (r) { return chart(r, axleName(res.indexOf(r)) + ', ' + (r.dual ? 'two tires' : 'one tire') + ' a side'); }).join('') + '</div>' + key;
+    return '<div class="vz-two"><div>' + html + '</div><div>' + chart(pick, 'What one tire can carry at each pressure (psi)') + key + '</div></div>';
   }
-  function rowAt(r) {
-    var rows = T.usableRows(T.findTire(size.value), r.range, r.dual) || [];
-    for (var i = rows.length - 1; i >= 0; i--) if (rows[i].psi <= r.psi) return rows[i].lbs;
-    return r.psiLbs;
-  }
-  function reserve(r) { return Math.round(((r.placardNote === 'raised' ? rowAt(r) : r.psiLbs) / r.perTire - 1) * 100); }
 
   function run() {
-    var axles = readAxles();
-    save(axles);
-    var any = axles.some(function (a) { return (a.left || a.right || a.axle) !== '' && (a.left || a.right || a.axle) != null; });
-    if (!size.value || !range.value || !any) {
-      var need = !size.value ? 'Pick your tire size.' : !range.value ? 'Pick the load range printed on your tire.' : 'Type your scale weights.';
-      out.innerHTML = '<div class="w-idle">' + need + ' The cold pressure for each axle appears here.<br><span>It works as you type. No button.</span></div>';
-      return;
-    }
-    var opts = { tireId: size.value, range: range.value, dual: dual.checked, marginPct: margin.value, placardPsi: placard.value };
-    var res = T.calculate(opts, axles), html = '', good = res.filter(function (r) { return r.ok && r.psi; });
-    var over = res.some(function (r) { return r.ok && r.status === 'over'; });
-    var n = res.length;
-    if (over) {
-      html += '<div class="w-total"><span>Result</span><b>Over capacity</b><small>At least one axle carries more than these tires can. Fix that before you drive.</small></div>';
-    } else if (res.some(function (r) { return r.placardNote === 'above'; })) {
-      html += '<div class="w-total bad"><span>Result</span><b>Tires don\'t match the sticker</b><small>The sticker calls for more air than these tires can hold, so there is no safe number to give.</small></div>';
-    } else if (good.length && good.length < n) {
-      // One axle's number is not the RV's number, so the headline waits for the rest.
-      html += '<div class="w-idle">Finish every axle to get the answer.</div>';
-    } else if (good.length) {
-      var hi = Math.max.apply(null, good.map(function (r) { return r.psi; }));
-      var lo = Math.min.apply(null, good.map(function (r) { return r.psi; }));
-      var frontRear = kind() === 'MH' && n === 2 && good.length === 2;
-      // Until the sticker is typed in, the number is the table's alone, and it says so.
-      var typed = frontRear ? placard.value && placard2.value : placard.value;
-      html += '<div class="w-total"><span>' + (frontRear ? 'Front and rear, cold' : 'Cold pressure') + '</span><b>' +
-        (frontRear ? res[0].psi + ' / ' + res[1].psi + ' psi' : hi === lo ? hi + ' psi' : lo + ' to ' + hi + ' psi') + '</b><small>' +
-        (frontRear ? 'Front tires ' + res[0].psi + ' psi, rear tires ' + res[1].psi + ' psi, checked cold.' :
-          hi === lo ? 'Every tire' + (n > 1 ? ' on every axle' : ' on this axle') + ', checked cold.' :
-          'Each axle is listed below. Running every tire at ' + hi + ' psi also stays inside the limits for every axle.') +
-        '</small>' + (typed ? '' : '<small><strong>If your RV\'s tire sticker shows a higher pressure, use the sticker\'s.</strong></small>') + '</div>';
-    }
-    res.forEach(function (r, i) { html += card(r, i, n); });
-    html += '<div class="w-disclaimer">Go by the maximum on your tire\'s sidewall and your RV maker\'s tire sticker: never above the first, never below the second. ' +
-      'The answer is only as good as the weights, so weigh each wheel position where you can.</div>' +
-      '<p class="note-sm">Check how old these tires are with the <a href="/tools/tire-date-code">tire date code decoder</a>, or <a href="/directory/">find a tire shop</a>.</p>';
-    out.innerHTML = html;
-    if ((over || good.length) && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'tire-pressure-by-load', page: location.pathname });
+    var res = T.calculate({ tireId: size.value, range: range.value, dual: dual.checked, marginPct: margin.value, placardPsi: placard.value }, readAxles());
+    $('tpl-ex').hidden = !stillExample();
+    $('tpl-results').innerHTML = answer(res);
+    res.forEach(function (r, i) {
+      var p = $('tpl-p' + i), stop = r.ok && (r.status === 'over' || r.placardNote === 'above');
+      if (!p) return;
+      p.textContent = !r.ok ? '' : stop ? 'Stop' : r.psi + ' psi';
+      $('tpl-ax' + i).className = 'ax' + (stop ? ' hot' : '');
+    });
+    if (res.every(function (r) { return r.ok; })) V.track('tire-pressure-by-load');
   }
+  function all() { buildTire(); buildAxles(); run(); V.sync(); }
 
-  // Restore saved inputs.
-  if (saved.size && T.findTire(saved.size)) { size.value = saved.size; }
-  fillRanges(saved.range);
-  if (saved.dual) dual.checked = true;
-  if (saved.method) { var mr = document.querySelector('input[name="tpl-method"][value="' + saved.method + '"]'); if (mr) mr.checked = true; }
-  if (saved.axlesN) axlesSel.value = saved.axlesN;
-  if (saved.group) group.value = saved.group;
-  if (saved.margin) margin.value = saved.margin;
-  if (saved.placard) placard.value = saved.placard;
-  if (saved.placard2) placard2.value = saved.placard2;
-  fitKind();
-  buildAxles();
-  run();
+  // Restore saved inputs, or open on the example.
+  var was = T.findTire(saved.size);
+  if (was || saved.kind) {   // a saved kind with no size is a reader who had typed weights and not picked a tire yet
+    kind.value = (was ? was.kind === 'MH' : saved.kind === 'mh') ? 'mh' : 'tt';
+    range.value = was && saved.range || '';
+    dual.checked = !!saved.dual;
+    if (saved.method) method.value = saved.method;
+    if (saved.axlesN) axlesSel.value = saved.axlesN;
+    if (saved.group) group.value = saved.group;
+    if (saved.margin) margin.value = saved.margin;
+    if (saved.placard) placard.value = saved.placard;
+    if (saved.placard2) placard2.value = saved.placard2;
+    // buildTire fills the size list, and a list only takes a value it holds.
+    size.innerHTML = '<option value="' + (was ? saved.size : '') + '" selected></option>';
+  } else { size.innerHTML = '<option value="' + EXAMPLE.tt.size + '" selected></option>'; example('tt'); }
+  all();
 
-  size.addEventListener('change', function () {
-    if (method() !== 'group') saved.axles = readAxles();
-    fillRanges(range.value); fitKind(); buildAxles(); run();
+  var form = $('tpl-form'), kept = {}, kindWas = kind.value, sizeWas = size.value;
+  form.addEventListener('input', function (e) {
+    var el = e.target, i = el.getAttribute('data-axle');
+    if (el.tagName !== 'INPUT' || el.type === 'checkbox') return;
+    if (i !== null) {
+      var side = el.getAttribute('data-side'), a = saved.axles[i] = saved.axles[i] || {};
+      a[side] = el.value;
+      if (a.ex) delete a.ex[side];
+    }
+    if (el === group) saved.exGroup = false;
+    if (saved.exSize || saved.exRange) {
+      if (saved.exSize) size.value = '';
+      if (saved.exRange || !size.value) range.value = '';
+      saved.exSize = saved.exRange = false;
+      buildTire();
+    }
+    run(); sizeWas = size.value; save();
   });
-  range.addEventListener('change', run);
-  axlesSel.addEventListener('change', function () { if (method() !== 'group') saved.axles = readAxles(); buildAxles(); run(); });
-  Array.prototype.forEach.call(document.querySelectorAll('input[name="tpl-method"]'), function (el) {
-    el.addEventListener('change', function () { buildAxles(); run(); });
+  form.addEventListener('change', function (e) {
+    var el = e.target;
+    if (el === kind) {
+      // Tapping the one already picked changes nothing. A real switch keeps this RV's entries for the way back.
+      if (kind.value === kindWas) return;
+      kept[kindWas] = { size: sizeWas, range: range.value, dual: dual.checked, method: method.value, axlesN: axlesSel.value, group: group.value,
+        placard: placard.value, placard2: placard2.value, axles: saved.axles, exGroup: saved.exGroup, exSize: saved.exSize, exRange: saved.exRange };
+      var back = kept[kind.value];
+      size.innerHTML = '<option value="' + (back ? back.size : EXAMPLE[kind.value].size) + '" selected></option>';
+      if (back) {
+        range.value = back.range; dual.checked = back.dual; method.value = back.method; axlesSel.value = back.axlesN; group.value = back.group;
+        placard.value = back.placard; placard2.value = back.placard2; saved.axles = back.axles;
+        saved.exGroup = back.exGroup; saved.exSize = back.exSize; saved.exRange = back.exRange;
+      } else {
+        if (method.value === 'group') method.value = 'axle';
+        dual.checked = false; example(kind.value);
+      }
+      kindWas = kind.value;
+      all();
+    } else if (el === size) {
+      if (saved.exRange) range.value = '';
+      saved.exSize = saved.exRange = false;
+      all();
+    } else if (el === range) { saved.exRange = false; drawSidewall(); run(); }
+    else if (el === method || el === axlesSel || el === dual) { buildAxles(); run(); }
+    else if (/^tpl-d\d/.test(el.id)) {
+      var i = +el.id.slice(5);
+      saved.axles[i] = saved.axles[i] || {};
+      saved.axles[i].dual = el.value ? el.value === '2' : null;
+      buildAxles(); run();
+      $(el.id).focus({ preventScroll: true });
+    } else if (el === margin) run();
+    else return;
+    sizeWas = size.value; save();
   });
-  document.getElementById('tpl-form').addEventListener('input', function (e) { if (e.target.tagName === 'INPUT') run(); });
-  document.getElementById('tpl-form').addEventListener('change', function (e) { if (e.target === dual || e.target === margin || /^tpl-d\d/.test(e.target.id)) run(); });
-  document.getElementById('tpl-form').addEventListener('submit', function (e) { e.preventDefault(); });
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
 })();

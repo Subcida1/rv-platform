@@ -41,7 +41,7 @@ function makeEl(id) {
    and is NOT derived from the text node: writing the whole label with
    textContent is what destroys it, so `hasStar` flips false when that happens,
    exactly as the star would vanish from the real markup. */
-const labelTextNode = { v: 'Fuel price, dollars per gallon' };
+const labelTextNode = { v: 'Fuel price' };
 const labelEl = elements['f-price-label'];
 let labelHasStar = true;
 labelEl.firstChild = {};
@@ -74,7 +74,7 @@ const sandbox = {
   console,
 };
 vm.createContext(sandbox);
-const code = fs.readFileSync(path.join(ROOT, 'assets/js/fuelcost.js'), 'utf8');
+const code = fs.readFileSync(path.join(ROOT, 'assets/js/viz.js'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'assets/js/fuelcost.js'), 'utf8');
 vm.runInContext(code, sandbox);
 
 const RV = sandbox.window.RVFuelCost;
@@ -190,18 +190,19 @@ check('no cushion constant on the hooks', RV.CUSHION === undefined);
 
 // Empty form: the idle note, not a number.
 let html = render(null, null, null, '', null);
-check('idle message on empty', html.indexOf('w-idle') !== -1);
+check('idle message on empty', html.indexOf('Not yet') !== -1 && html.indexOf('$') === -1);
 
 // Miles and price but no MPG source: the tool refuses and names what is missing.
 html = render(1200, 4.37, null, '', null);
-check('refuses without an MPG source', html.indexOf('pick your RV type') !== -1);
-check('does not invent a figure when it refuses', html.indexOf('w-total') === -1);
+check('refuses without an MPG source', html.indexOf('Pick what you are driving') !== -1);
+check('does not invent a figure when it refuses', html.indexOf('$') === -1);
 
 // Only one of the two required inputs present: the idle line names the one
 // that is actually absent.
 html = render(1200, null, 8, '', null);
 check('idle names the missing fuel price', html.indexOf('the fuel price') !== -1);
 check('idle does not blame the miles when miles are present', html.indexOf('the miles and') === -1);
+check('the opening trip is labeled an example', /id="vz-ex"[^>]*>Example/.test(fs.readFileSync(path.join(ROOT, 'tools/fuel-cost.html'), 'utf8')));
 
 // Own MPG out of bounds.
 html = render(1200, 4.37, 1, '', null);
@@ -214,18 +215,19 @@ check('refuses out-of-bounds tank', html.indexOf('gallons between 5 and 300') !=
 // Range case render. Headline is the RANGE.
 html = render(1200, 4.37, null, 'classc-gas', null);
 check('range headline is a range', html.indexOf('$477 to $656') !== -1);
-check('range second line names the typical range', html.indexOf('8 to 11 miles per gallon') !== -1);
-check('range miles reads with a comma', html.indexOf('1,200 miles at $4.37 a gallon') !== -1);
-check('high end row is the budget row', html.indexOf('High end of the range, the figure to budget for') !== -1);
+check('range second line names the typical range', html.indexOf('typical for a Class C, gasoline') !== -1);
+check('range miles reads with a comma', html.indexOf('1,200 mi') !== -1);
+check('the price it used is printed', html.indexOf('gallons at $4.37') !== -1);
+check('the budget line is the high end, and names its miles per gallon', html.indexOf('<b>Budget $656</b>That is 8 miles per gallon') !== -1);
 check('the obsolete efficient-end row is gone', html.indexOf('Efficient end') === -1);
 check('the obsolete thirsty-end wording is gone', html.indexOf('Thirsty end') === -1);
 check('no best/worst wording', html.indexOf('Best case') === -1 && html.indexOf('Worst case') === -1);
 check('high end carries the top of the range', html.indexOf('$656') !== -1);
-check('no budget row below the high end', html.indexOf('Budget figure') === -1);
+check('no budget row below the high end', (html.match(/Budget/g) || []).length === 1);
 check('no invented planning cushion row', html.indexOf('15 percent') === -1);
 check('no planning figure', html.indexOf('Planning figure') === -1);
 check('gallons render as a range', html.indexOf('109 to 150 gallons') !== -1);
-check('disclaimer present', html.indexOf('w-disclaimer') !== -1);
+check('disclaimer present', html.indexOf('Driving fuel only') !== -1);
 
 // Single-figure render. One figure, no padding, no end rows.
 html = render(1200, 4.37, 9.5, 'classc-gas', null);
@@ -233,23 +235,27 @@ check('single headline is one figure', html.indexOf('$552') !== -1);
 check('single second line names the own figure', html.indexOf('your 9.5 miles per gallon') !== -1);
 check('single gallons read as one figure', html.indexOf('126 gallons') !== -1);
 check('no "126 to 126" equal-end range', html.indexOf('126 to 126') === -1);
-check('single case prints no end rows', html.indexOf('High end of the range') === -1);
+check('single case prints no range', html.indexOf(' to $') === -1);
 check('single case pads nothing', html.indexOf('$635') === -1);
-check('single case has no budget row', html.indexOf('Budget figure') === -1);
+check('single case has no budget row', html.indexOf('Budget') === -1);
 
 // The fuel stop block renders only with a tank, and reads honestly.
 html = render(1400, 3.50, 8, '', 80);
-check('fuel stop row present with a tank', html.indexOf('Fuel stops on the way') !== -1);
-check('fuel stop row names the reserve', html.indexOf('quarter tank in reserve') !== -1);
-check('fuel stop row prices one stop', html.indexOf('about 60 gallons, about $210') !== -1);
-check('fuel stop count shown', html.indexOf('>2<') !== -1);
-check('miles between stops row present', html.indexOf('Miles between stops') !== -1);
+check('fuel stop row present with a tank', html.indexOf('2 stops, about $210 each') !== -1);
+check('fuel stop row names the reserve', html.indexOf('Keep a quarter') !== -1);
+check('fuel stop row prices one stop', html.indexOf('Burn 60 gal, then fill up') !== -1);
+check('one pump on the road for each stop', (html.match(/class="st"/g) || []).length === 2);
+check('each pump says its mile', html.indexOf('480</div>') !== -1 && html.indexOf('960</div>') !== -1);
+check('miles between stops row present', html.indexOf('Every 480 miles') !== -1);
 html = render(1400, 3.50, 8, '', null);
-check('no fuel stop rows without a tank', html.indexOf('Fuel stops on the way') === -1);
-check('no miles-between-stops row without a tank', html.indexOf('Miles between stops') === -1);
+check('no fuel stop rows without a tank', !/\d stops?/.test(html) && html.indexOf('class="st"') === -1);
+check('no miles-between-stops row without a tank', html.indexOf('Every ') === -1);
 
 // Range case: stops are a range, and the thirsty end is the higher count.
 html = render(1400, 3.50, null, 'classa-diesel', 100);
+check('range case: stops are a range, and the pumps are the higher count', html.indexOf('1 to 2 stops') !== -1 && (html.match(/class="st"/g) || []).length === 2);
+html = render(400, 3.50, 8, '', 80);
+check('a trip inside one tank says so', html.indexOf('No stops') !== -1 && html.indexOf('class="st"') === -1);
 
 // No generator anywhere in the output, ever.
 check('no generator row in the range render', html.indexOf('Generator') === -1);
@@ -276,16 +282,16 @@ check('own-only line names the figure',
 // The price label follows the fuel the type implies, holds no price, and KEEPS
 // its required star through every swap (the star is a child element, not text).
 render(1200, 4.37, null, 'classa-diesel', null);
-check('diesel type names the diesel price', priceLabelText() === 'Diesel price, dollars per gallon');
+check('diesel type names the diesel price', priceLabelText() === 'Diesel price');
 check('diesel label keeps the required star', priceLabelStar() === '*');
 render(1200, 4.37, null, 'classc-gas', null);
-check('gas type names the gasoline price', priceLabelText() === 'Gasoline price, dollars per gallon');
+check('gas type names the gasoline price', priceLabelText() === 'Gasoline price');
 check('gas label keeps the required star', priceLabelStar() === '*');
 render(1200, 4.37, null, 'trailer', null);
-check('towed type names the tow vehicle', priceLabelText() === 'Fuel price for your tow vehicle, dollars per gallon');
+check('towed type names the tow vehicle', priceLabelText() === 'Your tow vehicle\'s fuel price');
 check('towed label keeps the required star', priceLabelStar() === '*');
 render(1200, 4.37, null, '', null);
-check('no type keeps the neutral label', priceLabelText() === 'Fuel price, dollars per gallon');
+check('no type keeps the neutral label', priceLabelText() === 'Fuel price');
 check('neutral label keeps the required star', priceLabelStar() === '*');
 
 // The towed hint appears only for the two towed types.
@@ -323,15 +329,15 @@ const bodyStart = page.indexOf('<main id="main">');
 const bodyEnd = page.indexOf('<div id="site-footer"');
 const body = page.slice(bodyStart, bodyEnd);
 const proseStart = body.indexOf('<div class="prose">');
-const forSprawl = body.indexOf('<div class="wc-layout">');
-const calculator = body.slice(forSprawl, body.indexOf('</div>', body.indexOf('tool-save')));
+const forSprawl = body.indexOf('id="vz"');
+const calculator = body.slice(forSprawl, proseStart);
 check('the calculator carries no generator wording', calculator.toLowerCase().indexOf('generator') === -1);
 check('the page prose mentions no generator burn band', body.slice(proseStart).toLowerCase().indexOf('generator') === -1);
 check('page names the quarter tank reserve', page.indexOf('quarter tank as the reserve') !== -1);
 check('page does not claim a 15 percent cushion', page.indexOf('15 percent') === -1);
 check('page states the estimate caveat', page.indexOf('it covers driving fuel only') !== -1);
 
-check('a typed non-number distance is named', render('abc', '3.89', '10', '', '').indexOf('Total miles has to be') !== -1);
+check('a typed non-number distance is named', render('abc', '3.89', '10', '', '').indexOf('Miles has to be') !== -1);
 check('a negative fuel price is named', render('1200', '-2', '10', '', '').indexOf('Fuel price has to be') !== -1);
 
 console.log(`fuel-cost test: ${passed} passed, ${failed} failed`);

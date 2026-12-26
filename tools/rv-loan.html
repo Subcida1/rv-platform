@@ -8,6 +8,10 @@
   <meta name="description" content="The monthly payment and the total interest on an RV loan, from the price, the down payment, the rate, and the term. The standard amortization formula.">
   <link rel="stylesheet" href="assets/css/style.css?v=1a0fc972">
   <link rel="stylesheet" href="assets/css/app.css?v=af99c07d">
+  <link rel="stylesheet" href="assets/css/solar.css?v=fcc090c9">
+  <link rel="stylesheet" href="assets/css/battery.css?v=ef769433">
+  <link rel="stylesheet" href="assets/css/shore.css?v=3001273c">
+  <link rel="stylesheet" href="assets/css/viz.css?v=a1e660a7">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -48,67 +52,57 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <main id="main">
  <div class="wrap page-intro">
-  <h1 class="lg">RV loan calculator</h1>
-  <p class="lede wide">Enter the price, rate and term to see your RV loan payment and total interest.</p>
+  <h1 class="lg">What will an RV loan really cost me?</h1>
+  <p class="lede wide">See the payment, and how much of your money goes to interest.</p>
  </div>
 
  <div class="sec pad-30">
   <div class="wrap">
-   <div class="wc-layout">
-    <div class="wc-form">
-     <p class="note-sm mb-10">The answer updates as you type. Nothing is sent anywhere, and nothing here is a loan offer.</p>
-
-     <div class="panel panel-24">
-      <h2 class="form-legend">The loan</h2>
-      <div class="form-row">
-       <div class="field">
-        <label for="l-price">RV price, dollars<span class="req">*</span></label>
-        <input id="l-price" type="text" inputmode="decimal" placeholder="45000">
-        <span class="hint">The out-the-door price: the RV plus fees, tax, and anything else financed. The dealer's worksheet lists it.</span>
-       </div>
-       <div class="field">
-        <label for="l-down">Down payment, dollars</label>
-        <input id="l-down" type="text" inputmode="decimal" placeholder="9000">
-        <span class="hint">Optional. Bankrate says a larger down payment can earn a lower rate. Trade-in equity counts here too.</span>
-       </div>
-      </div>
-      <div class="form-row">
-       <div class="field">
-        <label for="l-rate">Annual percentage rate, APR<span class="req">*</span></label>
-        <input id="l-rate" type="text" inputmode="decimal" placeholder="9.99">
-        <span class="hint">Use the rate a lender quoted you. No quote yet? Pick your credit score to fill in an average.</span>
-        <div class="flex gap sp-10 flex-wrap" role="group" aria-label="Fill in an average rate by credit score">
-         <button type="button" class="btn btn-secondary btn-sm js-use-rate" data-rate="7.50">740 or higher: 7.50%</button>
-         <button type="button" class="btn btn-secondary btn-sm js-use-rate" data-rate="7.68">670 to 739: 7.68%</button>
-         <button type="button" class="btn btn-secondary btn-sm js-use-rate" data-rate="7.77">580 to 669: 7.77%</button>
+  <div class="sz bt sp vz" id="vz">
+    <div class="bt-grid">
+     <section class="sz-card bt-ans" id="vz-top" tabindex="-1" aria-label="Your answer">
+      <p class="vz-ex" id="vz-ex" data-ex="l-price:price,l-down:down payment,l-rate:rate,l-term:loan length">Example loan. Change the numbers to yours.</p>
+      <div id="l-result"><div class="vz-two"><div><div class="sz-num"><p>Each month for 10 years</p><b>$430.72</b></div><p class="sp-say "><b>A $45,000 RV costs you $60,686</b>$15,686 of that is interest, at 7.68% APR. Lender fees are extra. Not a loan offer: the rate a lender quotes you is the one that counts.</p></div><div><p class="vz-cap">Where your money goes</p><div class="vz-split" aria-hidden="true"><i class="d" style="width:14.8%"></i><i class="" style="width:59.3%">$36,000<small>Borrowed</small></i><i class="x" style="width:25.8%">$15,686<small>Interest</small></i></div><div class="sz-key"><span class="soft"><i></i>Down $9,000</span><span><i></i>Borrowed $36,000</span><span class="low"><i></i>Interest $15,686</span></div></div></div></div>
+      <p class="vz-live" id="vz-live" aria-live="polite"></p>
+     </section>
+     <div class="bt-col">
+      <section class="sz-card">
+       <h2 class="form-legend">The deal</h2>
+        <div class="vz-num">
+         <div><label for="l-price">RV price<small>Out the door, with fees and tax</small></label><span class="vz-in">$<input id="l-price" type="text" inputmode="decimal" autocomplete="off" value="45000"></span></div>
+         <input type="range" data-for="l-price" aria-label="RV price, slider" min="2000" max="200000" step="500" value="45000">
         </div>
+        <div class="vz-num">
+         <div><label for="l-down">Down payment<small>Trade-in counts. More down can earn a lower rate</small></label><span class="vz-in">$<input id="l-down" type="text" inputmode="decimal" autocomplete="off" value="9000"></span></div>
+         <input type="range" data-for="l-down" aria-label="Down payment, slider" min="0" max="100000" step="500" value="9000">
+        </div>
+        <div class="vz-num">
+         <div><label for="l-rate">Interest rate (APR)<small>Use a lender's quote if you have one</small></label><span class="vz-in"><input id="l-rate" type="text" inputmode="decimal" autocomplete="off" value="7.68">%</span></div>
+         <input type="range" data-for="l-rate" aria-label="Interest rate (APR), slider" min="0" max="20" step="0.01" value="7.68">
+        </div>
+       <p class="sz-lab" id="l-score">No quote? Use the average for your credit score</p>
+       <div class="vz-pills" role="group" aria-labelledby="l-score">
+        <button type="button" data-set="l-rate" data-v="7.50" aria-pressed="false">740 or higher<small>7.50%</small></button>
+        <button type="button" data-set="l-rate" data-v="7.68" aria-pressed="true">670 to 739<small>7.68%</small></button>
+        <button type="button" data-set="l-rate" data-v="7.77" aria-pressed="false">580 to 669<small>7.77%</small></button>
        </div>
-       <div class="field">
-        <label for="l-term">Term, years<span class="req">*</span></label>
-        <select id="l-term">
-         <option value="24">2 years (24 months)</option>
-         <option value="36">3 years (36 months)</option>
-         <option value="48">4 years (48 months)</option>
-         <option value="60" selected>5 years (60 months)</option>
-         <option value="84">7 years (84 months)</option>
-         <option value="120">10 years (120 months)</option>
-         <option value="144">12 years (144 months)</option>
-         <option value="180">15 years (180 months)</option>
-         <option value="240">20 years (240 months)</option>
-        </select>
-        <span class="hint">Bankrate puts typical RV loan terms at five to seven years and says secured loans can last 12 years or longer; LendingTree lists terms up to 20. A shorter term can earn a lower rate and means a higher payment.</span>
-       </div>
-      </div>
-
+      </section>
+     </div>
+     <div class="bt-col">
+      <section class="sz-card">
+       <h2 class="form-legend">How long to pay it off?</h2>
+       <p class="note-sm">Tap one. Longer means a smaller payment and more interest. Bankrate puts typical RV loans at five to seven years.</p>
+       <input type="hidden" id="l-term" value="120">
+       <div class="vz-bars" id="l-terms" role="group" aria-label="Loan length"><button type="button" data-set="l-term" data-v="24" aria-pressed="false" aria-label="2 years, $1,623 a month, $2,950 interest"><small>$3k</small><span class="s"><i style="height:4.2%"></i><i style="height:51.0%"></i></span><b>$1,623</b><small>2 yr</small></button><button type="button" data-set="l-term" data-v="36" aria-pressed="false" aria-label="3 years, $1,123 a month, $4,421 interest"><small>$4k</small><span class="s"><i style="height:6.3%"></i><i style="height:51.0%"></i></span><b>$1,123</b><small>3 yr</small></button><button type="button" data-set="l-term" data-v="48" aria-pressed="false" aria-label="4 years, $873 a month, $5,926 interest"><small>$6k</small><span class="s"><i style="height:8.4%"></i><i style="height:51.0%"></i></span><b>$873</b><small>4 yr</small></button><button type="button" data-set="l-term" data-v="60" aria-pressed="false" aria-label="5 years, $724 a month, $7,467 interest"><small>$7k</small><span class="s"><i style="height:10.6%"></i><i style="height:51.0%"></i></span><b>$724</b><small>5 yr</small></button><button type="button" data-set="l-term" data-v="84" aria-pressed="false" aria-label="7 years, $555 a month, $10,652 interest"><small>$11k</small><span class="s"><i style="height:15.1%"></i><i style="height:51.0%"></i></span><b>$555</b><small>7 yr</small></button><button type="button" data-set="l-term" data-v="120" aria-pressed="true" aria-label="10 years, $431 a month, $15,686 interest"><small>$16k</small><span class="s"><i style="height:22.2%"></i><i style="height:51.0%"></i></span><b>$431</b><small>10 yr</small></button><button type="button" data-set="l-term" data-v="144" aria-pressed="false" aria-label="12 years, $383 a month, $19,209 interest"><small>$19k</small><span class="s"><i style="height:27.2%"></i><i style="height:51.0%"></i></span><b>$383</b><small>12 yr</small></button><button type="button" data-set="l-term" data-v="180" aria-pressed="false" aria-label="15 years, $337 a month, $24,735 interest"><small>$25k</small><span class="s"><i style="height:35.1%"></i><i style="height:51.0%"></i></span><b>$337</b><small>15 yr</small></button><button type="button" data-set="l-term" data-v="240" aria-pressed="false" aria-label="20 years, $294 a month, $34,557 interest"><small>$35k</small><span class="s"><i style="height:49.0%"></i><i style="height:51.0%"></i></span><b>$294</b><small>20 yr</small></button></div>
+       <div class="sz-key"><span><i></i>What you borrow</span><span class="low"><i></i>Interest</span></div>
+      </section>
+      <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
      </div>
     </div>
-
-    <div class="wc-out" id="l-result" aria-live="polite"></div>
-<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
+    <button type="button" class="sz-bar" id="vz-bar" hidden></button>
    </div>
   </div>
  </div>
-
 
 <div class="wrap">
  <div class="prose">
@@ -183,6 +177,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/config.js?v=38019ac8"></script>
 <script src="assets/js/site.js?v=738d7183"></script>
-<script src="assets/js/rvloan.js?v=582bdb0b"></script>
+<script src="assets/js/viz.js?v=559005f5"></script>
+<script src="assets/js/rvloan.js?v=1b93965f"></script>
 </body>
 </html>

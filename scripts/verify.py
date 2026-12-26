@@ -1061,7 +1061,8 @@ bare = []
 for rel in anchors:
     if not C.served_prefix(ROOT / rel):
         continue
-    for m in re.finditer(r'\shref="#[^"]+', (ROOT / rel).read_text(encoding="utf-8")):
+    # An SVG textPath names the curve its letters sit on, inside the same drawing. It is not a link.
+    for m in re.finditer(r'(?<!<textPath)\shref="#[^"]+', (ROOT / rel).read_text(encoding="utf-8")):
         bare.append("%s ->%s" % (rel, m.group(0)))
 for b in sorted(set(bare))[:8]:
     print("  FAIL " + b + "   (bare fragment: the base href sends it to the site root)")
@@ -1306,7 +1307,7 @@ print("\n=== every class used in a page has a rule, or a js- prefix ===")
 # A class with no rule is either a typo, a leftover, or a script hook. The js- prefix
 # marks the third case, so this check needs no exception list. It has already caught
 # one real bug: a utility used in markup that was never defined in the stylesheet.
-css = "".join((ROOT / "assets" / "css" / n).read_text(encoding="utf-8") for n in ("style.css", "solar.css", "battery.css", "shore.css", "recall.css", "tow.css", "brandhub.css"))
+css = "".join((ROOT / "assets" / "css" / n).read_text(encoding="utf-8") for n in ("style.css", "solar.css", "battery.css", "shore.css", "viz.css", "recall.css", "tow.css", "brandhub.css"))
 defined = set(re.findall(r"\.([a-zA-Z][\w-]*)", css))
 orphans = {}
 for page in pages:
