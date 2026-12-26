@@ -359,7 +359,8 @@
     "guides/rv-awning-cleaning.html": "how to clean rv awning",
     "guides/rv-water-hose-freezing.html": "keep rv water hose from freezing",
     "guides/rv-window-insulation.html": "insulate rv windows",
-    "guides/rv-mattress-wet-underneath.html": "rv mattress wet underneath"
+    "guides/rv-mattress-wet-underneath.html": "rv mattress wet underneath",
+    "guides/rv-skirting.html": "how to skirt an rv"
   },
   "accepted": {
     "guides/rv-refrigerator-not-cooling.html": "The title says 'fridge' and the h1 says 'refrigerator'. Both are the page's subject and both are words a reader would type; the divergence is emphasis, not a mistake. Accepted 2026-10-06.",
