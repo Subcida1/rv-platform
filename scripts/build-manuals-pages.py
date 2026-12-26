@@ -36,8 +36,8 @@ BLURB = {
                             "distribution panels, monitors and generators",
     "water-and-plumbing": "Water heaters, fresh-water pumps, plumbing fittings and "
                           "hydronic heating",
-    "heating-and-cooling": "Furnaces, roof air conditioners, heat pumps and tankless heaters",
-    "kitchen-and-appliances": "Refrigerators, ranges, cooktops and laundry",
+    "heating-and-cooling": "Furnaces, roof air conditioners, heat pumps, vent fans and portable heaters",
+    "kitchen-and-appliances": "Refrigerators, ranges, cooktops, grills and laundry",
     "exterior-and-body": "Awnings, slide-outs and roof racks",
     "towing-and-running-gear": "Hitches, weight distribution, brake controllers, axles, "
                                "brakes, tires and leveling",
@@ -177,8 +177,8 @@ RELATED = {
                                 "rv-pin-weight-and-payload", "trailer-brakes-required"],
     "sanitation-and-tanks": ["rv-tank-sensors-reading-wrong", "rv-sewer-smell",
                              "rv-toilet-not-flushing"],
-    "chassis-and-drivetrain": ["trailer-brakes-required", "rv-tire-replacement",
-                               "rv-towing-capacity"],
+    "chassis-and-drivetrain": ["rv-driving-motorhome", "rv-pre-trip-walkaround",
+                               "rv-tire-replacement", "rv-towing-capacity"],
 }
 
 # THE CURATED LIST IS NO LONGER THE WHOLE LIST (2026-10-15). RELATED kept its order but not its
@@ -1485,6 +1485,7 @@ RECALL_NEXT = """
         <li><b>Call a dealer for the RV maker, or the equipment maker for its own part,</b> and give the campaign number.</li>
         <li><b>Already paid for the repair?</b> Ask the maker about reimbursement and send your receipts.</li>
         <li><b>Refused, or put off too long?</b> Tell the maker right away, then report it to NHTSA at 888-327-4236.</li>
+        <li><b>Motorhomes have two makers.</b> The chassis maker and the company that built the coach each file their own recalls, so search both names.</li>
         <li><b>Older RVs:</b> the free remedy covers vehicles up to 15 years old when the defect was determined, and tires bought within five years of it.</li>
       </ul>
       <p class="man-status">Sources: <a class="link" href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA, check for recalls</a> and <a class="link" href="https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-11/MVSDefectsandRecalls-Update_112124_v1a_tag.pdf" target="_blank" rel="noopener">NHTSA, what every vehicle owner should know about defects and recalls (PDF)</a>.</p>"""

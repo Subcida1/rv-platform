@@ -234,7 +234,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Converter, inverter, battery.</b> The four words that confuse new owners are easier once the direction of travel is clear. A converter goes from AC to DC; an inverter goes from DC to AC; an inverter/charger does both; the battery stores DC. A converter converts 120-volt AC to 12-volt DC to power low-voltage DC loads, charges the battery, and distributes both 12-volt and 120-volt current to the various branch circuits in the RV. Almost every RV has a converter, because it is what charges the battery on shore power. An inverter is a different device and it is not universal: plenty of travel trailers have no inverter at all, and where one is fitted it is usually part of a package bought for a residential fridge or for running 120-volt loads off the battery. A quick way to tell the two faults apart: flat batteries while plugged in is converter territory, while dead outlets while boondocking is inverter territory. An inverter only feeds the outlets wired to it, and circuits that are generally not included in inverter loads are air conditioners, refrigerators, washer-dryers, and other high-current-draw loads."
+       "html": "<b>Converter, inverter, battery.</b> The four words that confuse new owners are easier once the direction of travel is clear. A converter goes from AC to DC; an inverter goes from DC to AC; an inverter/charger does both; the battery stores DC. A converter converts 120-volt AC to 12-volt DC to power low-voltage DC loads, charges the battery, and distributes both 12-volt and 120-volt current to the various branch circuits in the RV. Almost every RV has a converter, because it is what charges the battery on shore power. An inverter is a different device and it is not universal: plenty of travel trailers have no inverter at all, and where one is fitted it is usually part of a package bought for a residential fridge or for running 120-volt loads off the battery. A quick way to tell the two faults apart: flat batteries while plugged in is converter territory, while dead outlets while boondocking (camping without hookups) is inverter territory. An inverter only feeds the outlets wired to it, and circuits that are generally not included in inverter loads are air conditioners, refrigerators, washer-dryers, and other high-current-draw loads."
       },
       {
        "kind": "callout",
@@ -321,7 +321,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Adapters: stepping down is normal, combining is not.</b> A dogbone adapter changes the shape of a plug; it does not create power. Running a 30-amp RV on a 50-amp pedestal, or a 50-amp RV on a 30-amp pedestal, is routine. In the second case you are limited to 3,600 watts and will probably trip breakers if you run several heavy appliances at once, because the pedestal's 30-amp breaker is now the smallest thing protecting you."
+       "html": "<b>Adapters: stepping down is normal, combining is not.</b> A dogbone adapter, a short cord with a different plug on each end, changes the shape of a plug; it does not create power. Running a 30-amp RV on a 50-amp pedestal, or a 50-amp RV on a 30-amp pedestal, is routine. In the second case you are limited to 3,600 watts and will probably trip breakers if you run several heavy appliances at once, because the pedestal's 30-amp breaker is now the smallest thing protecting you."
       },
       {
        "kind": "p",
