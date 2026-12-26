@@ -1140,7 +1140,7 @@ def build(kind):
                 '<details class="faq"><summary>Will a mobile technician come to a campsite in %s?'
                 '</summary><p>That is what mobile means: the work happens where the RV sits, '
                 'whether that is a campsite, a storage lot, a driveway or the side of the road. '
-                'Check the row coverage list against where you are parked.</p></details>\n'
+                'Check the towns on its listing against where you are parked.</p></details>\n'
                 '</div>\n') % (name, name, name)
             marker = '<h2 class=" sp-44">RV repair directory FAQ</h2>'
             if marker in text:
