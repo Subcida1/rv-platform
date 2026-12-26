@@ -67,9 +67,24 @@ def day(iso):
 
 
 def seen_on(plan):
-    """The date of the page we read. Some rows came from a dated copy of the maker's page."""
-    copies = re.findall(r"(?:dated|stored) (\d{4}-\d{2}-\d{2})", plan.get("notes") or "")
-    return min(copies + [plan["read"]])
+    """The date the maker's page looked like this: the day we read it, or the date of the saved
+    copy we were given instead. None when that copy carries no date. A copy that a later sentence
+    says was replaced by a live read does not count."""
+    dates = [plan["read"]]
+    for sentence in re.split(r"(?<=[.;]) ", plan.get("notes") or ""):
+        if re.search(r"earlier (?:stored copy|read)|reread on the live", sentence, re.I):
+            continue
+        if re.search(r"stored copy with no date", sentence, re.I):
+            return None
+        dates += re.findall(r"(?:dated|stored) (\d{4}-\d{2}-\d{2})", sentence)
+    return min(dates)
+
+
+def is_old(plan):
+    """Any figure on this row came from a copy saved three weeks or more before we read it."""
+    seen = seen_on(plan)
+    return seen is None or (datetime.date.fromisoformat(plan["read"])
+                            - datetime.date.fromisoformat(seen)).days >= 21
 
 
 def type_label(line):
@@ -172,19 +187,27 @@ def line_html(line, brand, owner=""):
         small.append(low if low == high else "%s to %s" % (low, high))
     small.append("%d floorplan%s" % (len(plans), "" if len(plans) == 1 else "s"))
 
+    old = [p for p in plans if is_old(p)]
+    if len({seen_on(p) for p in plans}) == 1 and seen_on(plans[0]):
+        old = []  # one date for the whole table, so the line below already gives it
     body = []
     for p, row in rows:
         other = re.search(r"shows model year (\d{4})", p.get("notes") or "")
         tag = " <small>%s</small>" % other.group(1) if other and int(other.group(1)) != year else ""
         body.append('<tr><th scope="row"><a class="link" href="%s" target="_blank" rel="noopener">%s</a>%s%s</th>%s</tr>' % (
-            esc(p["src"]), esc(p["floorplan"]), "*" if doubt(line, p) else "", tag,
+            esc(p["src"]), esc(p["floorplan"]), ("*" if doubt(line, p) else "") + ("\u2020" if p in old else ""), tag,
             "".join("<td>%s</td>" % esc(row[c]) for c in columns)))
 
     host = urlparse(plans[0]["src"]).hostname.removeprefix("www.")
-    dates = sorted(seen_on(p) for p in plans)
+    dates = sorted(seen_on(p) for p in plans if p not in old) \
+        or sorted(filter(None, map(seen_on, old))) or sorted(p["read"] for p in plans)
     when = "on " + day(dates[0]) if dates[0] == dates[-1] else "between %s and %s" % (day(dates[0]), day(dates[-1]))
     notes = ["From %s as it stood %s. Tap a floorplan to open its page there.%s"
              % (esc(host), when, coverage(line, brand))]
+    if old:
+        notes.append("\u2020 Some or all of these figures come from an older saved copy of the maker's page: %s."
+                     % ", ".join("%s (%s)" % (esc(p["floorplan"]), day(seen_on(p)) if seen_on(p) else "no date")
+                                 for p in old))
     if not year:
         notes.append("We could not confirm a model year for this line from the maker's pages.")
     if "Shipping weight (lb)" in columns:
@@ -247,3 +270,14 @@ def reading_notes(makers):
 def for_company(name):
     """Makers owned by one company, for a page that covers all its brands (Forest River)."""
     return [m for m in load() if name.lower() in ("%s %s" % (m["brand"], m.get("maker", ""))).lower()]
+
+
+if __name__ == "__main__":  # python3 scripts/rv_specs.py: the page-date rules still hold
+    def row(notes):
+        return {"read": "2026-12-26", "notes": notes}
+    assert seen_on(row("Length is printed.")) == "2026-12-26"
+    assert seen_on(row("The fetch tool served a stored copy of the page dated 2026-10-22. More.")) == "2026-10-22"
+    assert seen_on(row("Reread on the live maker page 2026-12-26 (earlier stored copy dated 2026-10-26).")) == "2026-12-26"
+    assert seen_on(row("Stored copy with no date.")) is None
+    assert is_old(row("a stored copy dated 2026-10-22.")) and not is_old(row("a stored copy dated 2026-12-18."))
+    print("rv_specs: page dates ok")
