@@ -1315,10 +1315,10 @@
     "claims": []
   },
   "guides/tires-winter.html": {
-    "hash": "213f91b6b351052e",
+    "hash": "8f33bd8abe4a3d0b",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude Opus 5.5 review 2026-12-26 of the one added source line, checked against the Carlisle PDF: PASS",
+    "verified_at": "2026-12-26",
     "sources": [],
     "spec": "_specs/tires-winter.md",
     "spec_waived": false,
