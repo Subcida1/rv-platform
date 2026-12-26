@@ -767,7 +767,7 @@
       "t": "mobile",
       "e": false,
       "r": false,
-      "d": "MILTECH RV is a certified mobile RV repair, diagnostics and inspection business that comes to your RV park, resort or campground in the Yuma area. It covers Yuma, Fortuna Foothills, Wellton, Somerton and San Luis. It operates in Yuma seasonally from November 12, 2026 to April 15, 2027.",
+      "d": "MILTECH RV is a certified mobile RV repair, diagnostics and inspection business that comes to your RV park, resort or campground in the Yuma area. It covers Yuma, Fortuna Foothills, Wellton, Somerton and San Luis. It operates in Yuma seasonally until March 26, 2027.",
       "g": [
         "mobile"
       ],
@@ -780,18 +780,18 @@
         "San Luis"
       ],
       "region": null,
-      "spec": "Yuma service is seasonal only: November 12, 2026 to April 15, 2027.",
+      "spec": "In Yuma for the winter only, until March 26, 2027.",
       "evidence": {
         "checked": "https://www.miltechrv.net/yuma-rv-repair",
-        "phone_quote": "Call/Text: 515-257-6021",
+        "phone_quote": "515-257-6021",
         "coverage_quotes": [
-          "Mobile RV Service Throughout the Yuma Area: Yuma - Fortuna Foothills - Wellton - Somerton - San Luis and surrounding RV parks and resorts"
+          "Mobile RV Service Throughout the Yuma Area: Yuma - Fortuna Foothills - Wellton - Somerton - San Luis and surrounding RV parks and resorts",
+          "Yuma service is already underway and continues through March 26, 2027."
         ],
         "type_quote": "MILTECH RV provides certified mobile RV repair, diagnostics, maintenance, and inspections directly at your RV park, resort, campground or approved service location in the Yuma area.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair Yuma AZ | MilTech RV Skip to main content Mobile RV Repair & Inspections • Des Moines & Yuma • 515-257-6021 RV Services Pre-Purchase Inspection RV A/C & Furnac"
+        "audited": "2026-12-26"
       }
     },
     {

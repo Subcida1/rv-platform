@@ -205,7 +205,7 @@ window.RV_LISTINGS_AZ = [
    "cottonwood"
   ],  "region": null,  "reg": "northern-az",  "seen": "Sep 2026",  "id": "biz-d874bc2acd"
  },
- {  "n": "MILTECH RV",  "c": "Yuma, AZ",  "p": "515-257-6021",  "u": "https://www.miltechrv.net/yuma-rv-repair",  "t": "mobile",  "e": false,  "r": false,  "d": "MILTECH RV is a certified mobile RV repair, diagnostics and inspection business that comes to your RV park, resort or campground in the Yuma area. It covers Yuma, Fortuna Foothills, Wellton, Somerton and San Luis. It operates in Yuma seasonally from November 12, 2026 to April 15, 2027.",  "g": [
+ {  "n": "MILTECH RV",  "c": "Yuma, AZ",  "p": "515-257-6021",  "u": "https://www.miltechrv.net/yuma-rv-repair",  "t": "mobile",  "e": false,  "r": false,  "d": "MILTECH RV is a certified mobile RV repair, diagnostics and inspection business that comes to your RV park, resort or campground in the Yuma area. It covers Yuma, Fortuna Foothills, Wellton, Somerton and San Luis. It operates in Yuma seasonally until March 26, 2027.",  "g": [
    "mobile"
   ],  "base": "yuma",  "areas": [
    "yuma",
@@ -213,7 +213,7 @@ window.RV_LISTINGS_AZ = [
    "wellton",
    "somerton",
    "san luis"
-  ],  "region": null,  "spec": "Yuma service is seasonal only: November 12, 2026 to April 15, 2027.",  "reg": "colorado-river",  "seen": "Sep 2026",  "id": "biz-01f2d6992c"
+  ],  "region": null,  "spec": "In Yuma for the winter only, until March 26, 2027.",  "reg": "colorado-river",  "seen": "Dec 2026",  "id": "biz-01f2d6992c"
  },
  {  "n": "RV Connection and Satellite Electronics, Inc.",  "c": "Yuma, AZ",  "p": "(480) 288-1111",  "u": "https://www.rvconnect.co/rv-service",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Connection and Satellite Electronics, Inc. offers on-site RV repair in Yuma and surrounding areas. Services include RV diagnostics, AC repair, refrigerator, water heater and furnace repairs, roof and awning repair and electrical repair. The business is based at 4475 East 32nd Street in Yuma.",  "g": [
    "mobile"

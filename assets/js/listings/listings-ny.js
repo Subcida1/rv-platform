@@ -17,7 +17,7 @@ window.RV_LISTINGS_NY = [
    "queensbury",
    "glens falls",
    "warrensburg"
-  ],  "region": "Adirondack region; 25 mile radius",  "spec": "Mobile only; does not work on generators, anything under the hood (motorhomes), tires/wheels, black tanks, windshields, suspension, or oil changes.",  "reg": "north-country-ny",  "id": "biz-f2ffe2ddf6"
+  ],  "region": "Adirondack region; 25 mile radius",  "spec": "In Lake George from May to mid October only; in Athens, Texas, the rest of the year. Mobile only; does not work on generators, anything under the hood (motorhomes), tires/wheels, black tanks, windshields, suspension, or oil changes.",  "reg": "north-country-ny",  "seen": "Dec 2026",  "id": "biz-f2ffe2ddf6"
  },
  {  "n": "518 Mobile RV Repair",  "c": "North Country, NY",  "p": "(518) 420-7358",  "u": "https://www.518mobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "518 Mobile RV Repair is a mobile RV repair business serving the North Country. Its technicians diagnose and repair RV appliances, heating and air conditioning, hot water heaters and slide outs, and service 12V and 120V electrical and plumbing. It also handles roof repairs and body sealing, awnings and slide toppers, spring opening, winterizing and Aqua-Hot service. Hours are Monday to Friday 8:00am to 5:00pm.",  "g": [
    "mobile tech"

@@ -2089,43 +2089,6 @@
       }
     },
     {
-      "n": "Backcountry Precision RV",
-      "c": "New Castle, CO",
-      "p": "801-839-5008",
-      "u": "https://bcprv.com/",
-      "t": "mobile",
-      "e": false,
-      "r": false,
-      "d": "Backcountry Precision RV is a mobile RV repair business based in New Castle. The site says it repairs RV appliances and components, offers service and maintenance including winterization and installs solar and battery systems across Western Colorado. The site notes the business is temporarily closed.",
-      "g": [
-        "mobile RV repair",
-        "appliance repair",
-        "solar",
-        "winterization"
-      ],
-      "base": "New Castle",
-      "areas": [
-        "New Castle",
-        "Glenwood Springs",
-        "Rifle",
-        "Silt",
-        "Carbondale",
-        "Gypsum",
-        "Eagle"
-      ],
-      "region": "Western Slope",
-      "spec": "Temporarily closed. Please check back later this summer.",
-      "evidence": {
-        "phone_quote": "801-839-5008 info@bcprv.com",
-        "type_quote": "Mobile RV Repair - Backcountry Precision RV",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "coverage_quotes": [
-          "We are based out of New Castle, Colorado and serve much of Western Colorado, including: Glenwood Springs, New Castle, Rifle, Silt, Carbondale, Gypsum, Eagle, Aspen and Snowmass."
-        ]
-      }
-    },
-    {
       "n": "Roaming Buffalo RV Services",
       "c": "Denver, CO",
       "p": "303-507-4292",

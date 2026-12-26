@@ -649,21 +649,6 @@ window.RV_LISTINGS_CO = [
    "durango"
   ],  "region": "Southwest Colorado",  "reg": "southwest-co",  "id": "biz-4873301fb9"
  },
- {  "n": "Backcountry Precision RV",  "c": "New Castle, CO",  "p": "801-839-5008",  "u": "https://bcprv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Backcountry Precision RV is a mobile RV repair business based in New Castle. The site says it repairs RV appliances and components, offers service and maintenance including winterization and installs solar and battery systems across Western Colorado. The site notes the business is temporarily closed.",  "g": [
-   "mobile RV repair",
-   "appliance repair",
-   "solar",
-   "winterization"
-  ],  "base": "new castle",  "areas": [
-   "new castle",
-   "glenwood springs",
-   "rifle",
-   "silt",
-   "carbondale",
-   "gypsum",
-   "eagle"
-  ],  "region": "Western Slope",  "spec": "Temporarily closed. Please check back later this summer.",  "reg": "western-slope",  "id": "biz-77da1e4534"
- },
  {  "n": "Roaming Buffalo RV Services",  "c": "Denver, CO",  "p": "303-507-4292",  "u": "https://roamingbuffrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Roaming Buffalo RV Services is a mobile RV repair and inspection business serving the greater Denver metro area. The site says its RVTAA-certified technician comes to the customer at home, a campsite or on the road for repairs, maintenance and inspections.",  "g": [
    "mobile RV repair",
    "RV inspections",

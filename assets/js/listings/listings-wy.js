@@ -153,12 +153,6 @@ window.RV_LISTINGS_WY = [
    "hoback"
   ],  "region": "Western Wyoming and Eastern Idaho",  "spec": null,  "reg": "southwest-wy",  "id": "biz-71b91fbe95"
  },
- {  "n": "The Roaming Wrench",  "c": "Moran, WY",  "p": "(726) 261-1253",  "u": "https://theroamingwrench.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A mobile RV repair business based in Moran. Technicians travel to the RV's location for diagnostics, repair, and upgrades. Services include roofing and coatings, slide, suspension, and leveling work, heating, cooling, and appliance repairs, seasonal winterization and de-winterization, and maintenance such as tank cleaning, lubrication, and brake checks. Works within a 100-mile radius of Moran.",  "g": [
-   "mobile tech",
-   "RV repair",
-   "appliance repair"
-  ],  "base": "moran",  "areas": [],  "region": null,  "spec": null,  "reg": "southwest-wy",  "id": "biz-32cf767d17"
- },
  {  "n": "Meadowlark Trailer LLC",  "c": "Sundance, WY",  "p": "(307) 281-2336",  "u": "https://meadowlarktrailer.com/",  "t": "center",  "e": false,  "r": false,  "d": "A family owned trailer and RV sales and repair business serving the Sundance area since 2021. It is an authorized service center and works on flatbeds, goosenecks, stock and cargo trailers, campers, and RVs. It also offers consignment and rental options.",  "g": [
    "RV repair",
    "trailer repair"

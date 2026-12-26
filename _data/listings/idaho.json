@@ -760,7 +760,7 @@
         "Wendell"
       ],
       "region": "southern Idaho",
-      "spec": "shop only, no mobile",
+      "spec": "Shop only, no mobile service",
       "evidence": {
         "phone_quote": "Phone: (208) 336-9122",
         "type_quote": "3 locations conveniently located in Boise, Caldwell, and Wendell, Idaho.",
@@ -789,7 +789,7 @@
       "base": "Idaho Falls",
       "areas": [],
       "region": null,
-      "spec": "shop only, no mobile",
+      "spec": "Shop only, no mobile service",
       "evidence": {
         "phone_quote": "Idaho Falls, Idaho | (208) 241-3425 | mnmbjr@gmail.com",
         "type_quote": "Whether it’s general maintanance, plumbing or electrical issues, or severe collision repair our 30 Years of Experience in RV service and repair will get you back on the road before your next camping trip!",
@@ -1293,7 +1293,7 @@
         "Twin Falls"
       ],
       "region": null,
-      "spec": "shop only, no mobile",
+      "spec": "Shop only, no mobile service",
       "evidence": {
         "phone_quote": "208-825-9876",
         "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your RV stays in great working order for years to come.",

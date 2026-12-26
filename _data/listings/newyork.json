@@ -261,17 +261,19 @@
         "Warrensburg"
       ],
       "region": "Adirondack region; 25 mile radius",
-      "spec": "Mobile only; does not work on generators, anything under the hood (motorhomes), tires/wheels, black tanks, windshields, suspension, or oil changes.",
+      "spec": "In Lake George from May to mid October only; in Athens, Texas, the rest of the year. Mobile only; does not work on generators, anything under the hood (motorhomes), tires/wheels, black tanks, windshields, suspension, or oil changes.",
       "evidence": {
         "checked": "https://thatrvguycraig.com/",
         "phone_quote": "903-681-4718",
         "coverage_quotes": [
-          "I am based in Lake George, New York and provide mobile RV repair within a 25 mile radius throughout the surrounding area, including Queensbury, Glens Falls, Warrensburg, and other nearby Adirondack communities."
+          "I am based in Lake George, New York and provide mobile RV repair within a 25 mile radius throughout the surrounding area, including Queensbury, Glens Falls, Warrensburg, and other nearby Adirondack communities.",
+          "MAY - MID OCTOBER"
         ],
         "type_quote": "Yes! That RV Guy Craig is a mobile RV repair service, which means I come directly to your RV at your campground, seasonal site, or home.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {

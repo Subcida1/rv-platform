@@ -162,13 +162,13 @@ window.RV_LISTINGS_AK = [
   ],  "base": "wasilla",  "areas": [
    "wasilla",
    "palmer"
-  ],  "region": null,  "spec": "shop only, no mobile",  "reg": "anchorage-ak",  "id": "biz-1c3abd2254"
+  ],  "region": null,  "spec": "Shop only, no mobile service",  "reg": "anchorage-ak",  "id": "biz-1c3abd2254"
  },
  {  "n": "Adventure World",  "c": "Sterling, AK",  "p": "907-741-9294",  "u": "https://adventureworldalaska.com/",  "t": "center",  "e": false,  "r": false,  "d": "Adventure World is an RV parts and service business on the Kenai Peninsula in Sterling. The site describes a full service repair facility along with a well stocked RV parts store, and it installs the parts it sells. It is a fixed shop location rather than a mobile service.",  "g": [
    "RV repair",
    "service center",
    "parts"
-  ],  "base": "sterling",  "areas": [],  "region": "Kenai Peninsula",  "spec": "shop only, no mobile",  "reg": "kenai-ak",  "id": "biz-5ca898e5dd"
+  ],  "base": "sterling",  "areas": [],  "region": "Kenai Peninsula",  "spec": "Shop only, no mobile service",  "reg": "kenai-ak",  "id": "biz-5ca898e5dd"
  },
  {  "n": "Kyllonen's RV Park",  "c": "Anchor Point, AK",  "p": "(877) 235-7762",  "u": "https://www.kyllonensrvpark.com/onsiteservices",  "t": "center",  "e": false,  "r": false,  "d": "Kyllonen's RV Park in Anchor Point offers on-site camper repair and upgrades at the park from May through September. The on-site services page lists general RV repair, lithium battery conversions, solar panel systems, DC to DC chargers, diesel heater installations, overall camper health inspection, and maintenance check up. The park also offers mobile service in the Lower 48 states October through April.",  "g": [
    "RV repair",

@@ -828,18 +828,21 @@
       "base": null,
       "areas": [],
       "region": "Southern Indiana",
-      "spec": null,
+      "spec": "In Naples, Florida, from October 15, 2026 to April 15, 2027.",
       "evidence": {
         "checked": "https://www.mobilervrepairsolutions.com/",
-        "phone_quote": "(772) RVTECH-2 (+17727883242)",
+        "phone_quote": "(772) 788-3242",
         "coverage_quotes": [
           "We bring NATIONALLY CERTIFIED RV repair services directly to your campsite, driveway, or wherever you're stranded across Southern Indiana.",
-          "National Certification: Backed by NRVTA training and certification for reliable, professional repairs."
+          "National Certification: Backed by NRVTA training and certification for reliable, professional repairs.",
+          "Servicing Naples, FL and surrounding areas",
+          "October 15, 2026 - April 15, 2027"
         ],
         "type_quote": "Certified Mobile RV Service Southern Indiana",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       },
       "reg": "southern-in"
     },

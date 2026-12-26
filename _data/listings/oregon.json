@@ -8,7 +8,7 @@
     },
     {
       "key": "north-coast",
-      "label": "The North Coast"
+      "label": "The North and Central Coast"
     },
     {
       "key": "south-coast",
@@ -42,7 +42,7 @@
     "Tillamook": "north-coast",
     "Newport": "north-coast",
     "Florence": "north-coast",
-    "Reedsport": "north-coast",
+    "Reedsport": "south-coast",
     "Coos Bay": "south-coast",
     "Bandon": "south-coast",
     "Medford": "southern",
@@ -197,30 +197,6 @@
         "checked": "https://www.fixintrips.com/",
         "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
         "mobile_quote": "--> Mobile RV Service & Repair | Bend, OR | Fixin Trips top of page HOME ABOUT US SERVICES REVIEWS CONTACT More Use tab to navigate through the menu items."
-      }
-    },
-    {
-      "n": "Bald Bros RV Repair",
-      "c": "Bend and Redmond",
-      "p": "317-281-0577",
-      "u": "https://baldbrosrv.com/",
-      "t": "mobile",
-      "e": false,
-      "d": "Fully mobile RV repair and maintenance at your campsite, home, or storage location. Specializes in appliances and systems: air conditioners, water heaters, furnaces, refrigerators, plus winterization.",
-      "g": [
-        "Appliance specialty",
-        "Winterization",
-        "Mobile only"
-      ],
-      "base": "Bend",
-      "areas": [
-        "Redmond"
-      ],
-      "evidence": {
-        "checked": "https://baldbrosrv.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "phone_quote": "317-281-0577",
-        "mobile_quote": "At Bald Bros RV Repair, we provide professional mobile RV repair and maintenance services, bringing expert service directly to your campsite, home, or storage location."
       }
     },
     {
@@ -395,7 +371,7 @@
       "u": "https://harrismobilervservice.com/",
       "t": "mobile",
       "e": false,
-      "d": "On-site mobile RV repair and solar specialist based in Newport, serving the central Oregon coast between Yachats and Lincoln City. RVTC Certified Master RV Technician. Solar install, electrical troubleshooting, appliances, plumbing, leaks.",
+      "d": "On-site mobile RV repair and solar specialist who works the central Oregon coast from Newport in the warm months. RVTC Certified Master RV Technician. Solar installation, electrical troubleshooting, appliances, plumbing and leaks. No propane work or pre-purchase inspections in Oregon.",
       "g": [
         "Master certified",
         "Solar specialist",
@@ -408,10 +384,14 @@
       ],
       "evidence": {
         "checked": "https://harrismobilervservice.com/",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "phone_quote": "Urgent Care RV Repair & Solar (831) 588-3148",
-        "mobile_quote": "I am available for on-site mobile RV repairs by appointment only ."
-      }
+        "phone_quote": "(831) 588-3148",
+        "coverage_quotes": [
+          "Based in Tucson, Arizona, and serving the greater Tucson area.",
+          "In May, 2027 I will be returning to the Oregon Coast, based at the Port of Newport RV Park."
+        ],
+        "audited": "2026-12-26"
+      },
+      "spec": "In Tucson, Arizona, for the winter. Back in Newport in May 2027."
     },
     {
       "n": "Family RV Mobile Repairs",

@@ -30,11 +30,22 @@ window.RV_LISTINGS_TX = [
    "amarillo"
   ],  "reg": "panhandle",  "seen": "Sep 2026",  "id": "biz-db06a42864"
  },
- {  "n": "Roving Rooster",  "c": "Amarillo",  "p": "(337) 515-1281",  "u": "https://www.rovingroosterrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair and maintenance company based in Amarillo that comes to the customer's location instead of asking for a shop visit. Listed services include air conditioning, roofs, appliances, fiberglass and wheel bearings, plus an RV delivery option. The site names a service radius of 100 miles around Amarillo.",  "g": [
-   "mobile"
-  ],  "base": "amarillo",  "areas": [
-   "amarillo"
-  ],  "region": "within 100 miles of Amarillo, TX",  "spec": "RV Delivery* *Within 100 miles of Amarillo, TX",  "reg": "panhandle",  "seen": "Sep 2026",  "id": "biz-67ca02c7b1"
+ {  "n": "Roving Rooster",  "c": "Lubbock",  "p": "(337) 515-1281",  "u": "https://www.rovingroosterrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Roving Rooster RV Maintenance and Repair is an RV repair shop on North I-27 in Lubbock that serves a 40-mile radius. It works on motorhomes, fifth wheels, travel trailers and toy haulers. Services include air conditioners, roof repair and maintenance, furnaces, refrigerators, plumbing, winterizing and general maintenance.",  "g": [
+   "rv repair shop"
+  ],  "base": "lubbock",  "areas": [
+   "lubbock",
+   "slaton",
+   "wolfforth",
+   "shallowater",
+   "idalou",
+   "abernathy",
+   "tahoka",
+   "littlefield",
+   "ralls",
+   "crosbyton",
+   "hale center",
+   "petersburg"
+  ],  "region": "within 40 miles of Lubbock, TX",  "spec": null,  "reg": "panhandle",  "seen": "Dec 2026",  "id": "biz-2deec65c00"
  },
  {  "n": "Red Rover Mobile RV Service",  "c": "Amarillo",  "p": "1-806-731-2355",  "u": "https://www.redroverrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "One-technician mobile RV repair service based around Amarillo and the I-40 corridor, operating on site for slide outs, awnings, plumbing, electrical, rubber roof, appliances, propane systems, air conditioning and heat systems. The operator states he performs all repairs on recreational vehicles except engine work. Coverage is seasonal, with the Amarillo area served roughly April 15 to October 15 and the Rio Grande Valley in winter.",  "g": [
    "mobile"
@@ -1454,11 +1465,6 @@ window.RV_LISTINGS_TX = [
    "bodywork",
    "generators"
   ],  "base": "harker heights",  "areas": [],  "region": "Waco, TX",  "spec": "RV service, parts and body repair",  "reg": "waco",  "id": "biz-ec372495da"
- },
- {  "n": "Gilley Mobile RV Service LLC",  "c": "Bastrop, TX",  "p": "512-574-1901",  "u": "https://gilleymobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair business offering premium on-site service to customers who would rather not bring their RV in, working weekends and covering Michigan and Texas. As mobile RV technicians it repairs Class A, B and C motorhomes (RV portion only) and towables including fifth wheels and travel trailers. It does not service solar systems, motorized brakes, transmissions, engines, tires, generators or major body repairs, nor roof, wall, floor or holding tank replacements.",  "g": [
-   "mobile",
-   "rv repair"
-  ],  "base": "bastrop",  "areas": [],  "region": "Austin, TX",  "spec": "mobile RV repair",  "reg": "central-tx",  "id": "biz-85630b7a0b"
  },
  {  "n": "Double T RV Service",  "c": "El Paso, TX",  "p": "915-637-9031",  "u": "https://doubletrvservice.com/",  "t": "both",  "e": false,  "r": false,  "d": "Independent RV repair shop in El Paso that has served RV owners for over 20 years, located near the Sunland Park Casino and Racetrack with mobile service also available. Double T RV Service works on the comfort systems of a coach  -  appliances, plumbing, electrical, hydraulics, jacks, slides, roof and vents  -  and is an authorized service provider for major RV product manufacturers, working with manufacturers and extended warranty companies. Labor is backed by a 90-day guarantee.",  "g": [
    "rv repair shop",

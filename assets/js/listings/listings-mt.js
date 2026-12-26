@@ -45,16 +45,6 @@ window.RV_LISTINGS_MT = [
    "mobile"
   ],  "base": "belgrade",  "areas": [],  "region": "Gallatin Valley within 60 miles",  "reg": "southwest-mt",  "seen": "Sep 2026",  "id": "biz-17f9f68018"
  },
- {  "n": "CampEasy Mobile RV Service & Repair LLC",  "c": "Kalispell, MT",  "p": "(951) 546-6838",  "u": "https://www.campeasymobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "A mobile RV service based in Kalispell that serves the entire Flathead Valley. It does appliance diagnostics and repair, slide and awning repair, electrical, plumbing, winterization, and roof and seal inspections, all at your location. Emergency calls are available including weekends and holidays, with a stated emergency fee, and it names stuck slides, jacks, and awnings as the urgent cases.",  "g": [
-   "mobile",
-   "emergency"
-  ],  "base": "kalispell",  "areas": [
-   "kalispell",
-   "whitefish",
-   "columbia falls",
-   "bigfork"
-  ],  "region": "Greater Flathead Valley",  "reg": "northwest-mt",  "seen": "Sep 2026",  "id": "biz-d936f74590"
- },
  {  "n": "Road Runner RV",  "c": "Libby and Kalispell, MT",  "p": "406-303-9402",  "u": "https://www.roadrunnerrv406.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A locally owned mobile RV repair business covering Lincoln and Flathead Counties in northwestern Montana. Owner and technician Jason Fosgate comes to you with no shop drop-off, and the shop says it is factory authorized for Dometic, Suburban, and Lippert warranty work. For breakdowns and urgent repairs it says it will do its best to get to you the same day.",  "g": [
    "mobile"
   ],  "base": "",  "areas": [

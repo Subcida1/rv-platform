@@ -5,10 +5,6 @@
     {
       "key": "oahu-hi",
       "label": "Oahu"
-    },
-    {
-      "key": "maui-hi",
-      "label": "Maui and the other islands"
     }
   ],
   "region_of": {
@@ -18,43 +14,9 @@
     "Pearl City": "oahu-hi",
     "Kapolei": "oahu-hi",
     "Waipahu": "oahu-hi",
-    "Kahului": "maui-hi",
-    "Kihei": "maui-hi",
-    "Lahaina": "maui-hi",
     "Wahiawa": "oahu-hi"
   },
   "listings": [
-    {
-      "n": "Maui Mobile RV Service LLC",
-      "c": "Maui, HI",
-      "p": "(772) 242-8383",
-      "u": "https://mauimobilerv.com/",
-      "t": "mobile",
-      "e": false,
-      "r": false,
-      "d": "Maui Mobile RV Service LLC is a mobile RV service that comes to the customer's location on Maui. The site lists 12-volt and 120-volt electric work, plumbing, batteries, dash and roof air conditioners, all appliances, accessory upgrades, solar panels, leveling systems, slide-outs, Aqua Hot and Truma service. It states the technician is RVDA-RVIA certified as an RV service technician and certified service advisor.",
-      "g": [
-        "mobile tech"
-      ],
-      "base": null,
-      "areas": [],
-      "region": "Maui",
-      "spec": "RVDA - RVIA Certified RV Service Technician and Certified Service Advisor",
-      "evidence": {
-        "phone_quote": "Call (772) 242-8383",
-        "type_quote": null,
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "coverage_quotes": [
-          "We can help with all of your RV service needs!!",
-          "120 12 volt electric",
-          "Plumbing",
-          "Air Conditioners Dash and Roof",
-          "RVDA - RVIA Certified"
-        ]
-      },
-      "reg": "maui-hi"
-    },
     {
       "n": "Colors on Parade",
       "c": "Oahu, HI",
@@ -110,7 +72,7 @@
       "base": "Wahiawa",
       "areas": [],
       "region": null,
-      "spec": "shop only, no mobile; main work is van builds and conversions",
+      "spec": "Shop only, no mobile service. Most of the work is van builds and conversions",
       "evidence": {
         "phone_quote": "+1 808 797 2808",
         "type_quote": "We will service your VW not only mechanically but also with the camper portion of it in case you own a Westfalia model.",

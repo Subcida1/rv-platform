@@ -74,21 +74,13 @@ window.RV_LISTINGS_ME = [
    "plumbing"
   ],  "base": null,  "areas": [],  "region": "Mount Desert Island / Downeast",  "spec": null,  "reg": "downeast-maine",  "id": "biz-09ff541dbe"
  },
- {  "n": "Helping Hand RV Repair",  "c": "Bar Harbor, ME",  "p": "740-604-0810",  "u": "https://www.helpinghandrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile RV repair run by Steven Dixon, an electrical technician of 12+ years, stationed in Bar Harbor and surrounding areas May 21 to October 1, 2026. Services include preventative maintenance (ACs, water heaters, bearings), black/gray tank jetting, plumbing and electrical issues, emergency repairs, slide and awning work, and installations and replacements.",  "g": [
+ {  "n": "Helping Hand RV Repair",  "c": "Bar Harbor, ME",  "p": "740-604-0810",  "u": "https://www.helpinghandrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile RV repair run by Steven Dixon, an electrical technician of 12+ years, who worked Bar Harbor and the surrounding area from May 21 to October 1, 2026. Services include preventative maintenance (ACs, water heaters, bearings), black/gray tank jetting, plumbing and electrical issues, emergency repairs, slide and awning work, and installations and replacements.",  "g": [
    "mobile tech",
    "emergency",
    "plumbing",
    "electrical",
    "appliances"
-  ],  "base": null,  "areas": [],  "region": "Mount Desert Island / Downeast",  "spec": null,  "reg": "downeast-maine",  "id": "biz-a73443a55d"
- },
- {  "n": "Stay Happy Mobile RV Repair, LLC",  "c": "Statewide, ME",  "p": "775-241-3399",  "u": "https://stayhappyrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Family-owned mobile RV repair business offering service throughout Maine, staffed by NRVTA/RVTAA-certified tech Joshua Lappin. Services cover electrical, plumbing, propane, roof repair and inspection, appliance checks and repairs, and awning repair, plus pre-season and pre-vacation inspections, winterization and emergency help.",  "g": [
-   "mobile tech",
-   "emergency",
-   "electrical",
-   "plumbing",
-   "roof"
-  ],  "base": null,  "areas": [],  "region": "Statewide Maine",  "spec": null,  "reg": "southern-maine",  "id": "biz-7c42efa472"
+  ],  "base": null,  "areas": [],  "region": "Mount Desert Island / Downeast",  "spec": "In Kingsland, Georgia, until April 1, 2027. Its site gives no 2027 dates for Maine yet, so call first.",  "reg": "downeast-maine",  "seen": "Dec 2026",  "id": "biz-a73443a55d"
  },
  {  "n": "Good Times Unlimited",  "c": "Farmington, ME",  "p": "207-778-3482",  "u": "https://goodtimesrvsales.com/rv-service-center",  "t": "center",  "e": false,  "r": false,  "d": "Family-run RV parts, accessory store and service department in Farmington (since 1978) with a drive-thru service bay. It handles most towable RV maintenance, aftermarket accessory installation and repairs (appliance, awning, axle, floor, metal siding, roof, electrical, hitch/brake, plumbing, winterizing), with motorhome service limited to appliances, roof and exterior sealants.",  "g": [
    "service center",

@@ -244,10 +244,6 @@ window.RV_LISTINGS_TN = [
    "chattanooga"
   ],  "region": null,  "spec": null,  "reg": "chattanooga-tn",  "id": "biz-9a4ca24d9a"
  },
- {  "n": "At Your Camper Mobile RV Service",  "c": "Pigeon Forge, TN",  "p": "(980) 292 - 0210",  "u": "https://atyourcamper.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "At Your Camper Mobile RV Service is a mobile RV repair business in Pigeon Forge, TN, run by Aric, a certified RV technician. It comes directly to the customer's campsite, home, or storage and handles fifth wheels, travel trailers, motorhomes, and camper vans. Services include repair and maintenance of air conditioners, refrigerators, water heaters, cooking appliances, plumbing, electrical, leveling systems, and batteries.",  "g": [
-   "mobile tech"
-  ],  "base": "pigeon forge",  "areas": [],  "region": null,  "spec": null,  "reg": "knoxville-east-tn",  "id": "biz-b55fd8bbfb"
- },
  {  "n": "Mister RV Service",  "c": "Portland, TN",  "p": "(615) 504-0641",  "u": "https://www.misterrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mister RV Service offers mobile RV repair and installation services in and around Nashville, Tennessee. It provides maintenance and repair service for all RV systems on every make and model, and it welcomes warranty repairs and insurance claims. The family owned business also offers restoration services and RV storage from its Portland, TN location.",  "g": [
    "mobile tech"
   ],  "base": "portland",  "areas": [],  "region": "Greater Nashville Area",  "spec": null,  "reg": "nashville-tn",  "id": "biz-efdb2baa3c"

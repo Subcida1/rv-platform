@@ -24,7 +24,7 @@
     }
   ],
   "region_of": {
-  "Woodland": "sw",
+    "Woodland": "sw",
     "Airway Heights": "eastern-wa",
     "Anacortes": "olympic-north",
     "Auburn": "puget-sound",
@@ -2108,16 +2108,18 @@
         "Maple Valley"
       ],
       "region": "Seattle and Puget Sound",
-      "spec": "Mobile RV repair and solar",
+      "spec": "In Quartzsite, Arizona, for winter 2026 to 2027. Back in the Issaquah area in spring.",
       "evidence": {
-        "phone_quote": "rob@robthervguy.com (251) 373-7888",
+        "phone_quote": "(251) 373-7888",
         "type_quote": "I bring expert RV repair, maintenance, and custom RV solar installation services to the eastern Seattle-Tacoma area of the PNW.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Now based in the Issaquah area of Western Washington",
-          "This includes Issaquah, Preston, North Bend, Sammamish, Renton, Maple Valley, and nearby spots along the I-90 corridor."
-        ]
+          "Now based in the Quartzsite, Arizona area for the winter 2026-2027 season",
+          "Summer/Fall: Issaquah / North Bend Area, Western Washington"
+        ],
+        "checked": "https://www.robthervguy.com/",
+        "audited": "2026-12-26"
       }
     },
     {

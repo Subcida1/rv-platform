@@ -587,10 +587,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "ec3c04194ad41c99",
-    "status": "verified",
-    "verified_by": "tire card line now says maker age limits, not a 6 year rule; rest unchanged",
-    "verified_at": "2026-12-26",
+    "hash": "96f6a7d28492284a",
+    "status": "unverified",
+    "verified_by": "skirting guide: tile and section count, wording passed fresh Sonnet review 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1044,10 +1044,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-refrigerator-not-cooling.html": {
-    "hash": "c7abe3a1ac1d26b6",
-    "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
-    "verified_at": "2026-12-25",
+    "hash": "fa0d5da91c6805e6",
+    "status": "unverified",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-refrigerator-not-cooling.md",
     "spec_waived": false,
@@ -1325,10 +1325,10 @@
     "claims": []
   },
   "guides/tires-winter.html": {
-    "hash": "8f33bd8abe4a3d0b",
-    "status": "verified",
-    "verified_by": "Fresh Claude Opus 5.5 review 2026-12-26 of the one added source line, checked against the Carlisle PDF: PASS",
-    "verified_at": "2026-12-26",
+    "hash": "296d492a0d116b53",
+    "status": "unverified",
+    "verified_by": "Fresh Claude Opus 5.5 review 2026-12-26 of the one added source line, checked against the Carlisle PDF: PASS 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/tires-winter.md",
     "spec_waived": false,
@@ -1367,10 +1367,10 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "ee81bd7bb8102cda",
-    "status": "verified",
-    "verified_by": "skirting guide: homepage section count matches its links",
-    "verified_at": "2026-12-25",
+    "hash": "60a80de5e5fd322a",
+    "status": "unverified",
+    "verified_by": "skirting guide: homepage section count matches its links 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1385,20 +1385,23 @@
   },
   "manuals/chassis-and-drivetrain.html": {
     "hash": "87af9e1dc99e9572",
-    "status": "verified",
-    "verified_by": "PR 131 check fixes, read against NHTSA, 49 USC 30120, CPSC, Propex and Parallax pages",
-    "verified_at": "2026-12-26",
+    "status": "unverified",
+    "verified_by": "2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review. 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "manuals/exterior-and-body.html": {
-    "hash": "0846930b0a2185fa",
+    "hash": "07ddfd81e6297def",
     "status": "unverified",
-    "verified_by": null,
+    "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
-    "sources": []
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "manuals/forest-river.html": {
     "hash": "4ea68be5847f1a80",
@@ -1411,37 +1414,40 @@
     "claims": []
   },
   "manuals/heating-and-cooling.html": {
-    "hash": "f8e3e4ae2be0cef5",
-    "status": "verified",
-    "verified_by": "PR 131 check fixes, read against NHTSA, 49 USC 30120, CPSC, Propex and Parallax pages",
-    "verified_at": "2026-12-26",
+    "hash": "f9d0b9219761c098",
+    "status": "unverified",
+    "verified_by": "2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review. 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "manuals/index.html": {
-    "hash": "d1e1a216d36a82eb",
-    "status": "verified",
-    "verified_by": "merge of main: counts from PR 131 and the RV specs link from PR 130, both checked before",
-    "verified_at": "2026-12-26",
+    "hash": "be877f616ab2e8e0",
+    "status": "unverified",
+    "verified_by": "2026-10-13 independent fresh-context review (subagent, separate context; same model as the drafter, recorded for the findings rather than as a strength claim, so the status stays unverified). FIVE findings, none applied. Four are the 'linked at the source' family that _todo/W19-CALIBRATION-SET.md already records as ONE decision awaiting T's ruling ('Every row links the maker's own page or document.', its repeat in the 'need an account or a fee' card, 'The maker documents behind each part' in the nav, and 'Every system, linked at the maker' in the nav) -- a session does not rule on that cluster. The fifth, 'the federal file of manufacturer communications', is a source named without being named and is a candidate when that cluster is ruled on. Rules 1, 2, 3, 5 and 6 came back clean, and the reviewer verified every count against the data: 110 documents and libraries across 94 makers and 654 model lines, the eight tile sums (34+7+8+13+7+27+6+8 = 110), each 'and N more', 44 manufacturers from 1973 to 2027, numberOfItems 8, and the parts nav's 157. 2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review. The count lines were checked against the data, and the RV specs link came from PR 132. 2026-12-26 second review round: the counts changed again, by the session that wrote them. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "manuals/kitchen-and-appliances.html": {
-    "hash": "13feecd60f9a412a",
+    "hash": "33663220dc0c139b",
     "status": "unverified",
-    "verified_by": null,
+    "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
-    "sources": []
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "manuals/power-and-electrical.html": {
     "hash": "ab23e17d08494c25",
-    "status": "verified",
-    "verified_by": "PR 131 check fixes, read against NHTSA, 49 USC 30120, CPSC, Propex and Parallax pages",
-    "verified_at": "2026-12-26",
+    "status": "unverified",
+    "verified_by": "2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review. 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1449,9 +1455,9 @@
   },
   "manuals/recalls.html": {
     "hash": "e101cbd5acb12aab",
-    "status": "verified",
-    "verified_by": "PR 131 check fixes, read against NHTSA, 49 USC 30120, CPSC, Propex and Parallax pages",
-    "verified_at": "2026-12-26",
+    "status": "unverified",
+    "verified_by": "2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review.",
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1465,38 +1471,46 @@
     "sources": []
   },
   "manuals/sanitation-and-tanks.html": {
-    "hash": "de5d569be5e7e5e9",
+    "hash": "fd44dcf3eb228bcb",
     "status": "unverified",
-    "verified_by": null,
+    "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
-    "sources": []
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "manuals/start-here.html": {
     "hash": "14e4f338647030ab",
-    "status": "verified",
-    "verified_by": "PR 131 check fixes: sway callout now cites Airstream, which says ease off, steer little, trailer brake by hand",
-    "verified_at": "2026-12-26",
+    "status": "unverified",
+    "verified_by": "CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed. 2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review.",
+    "verified_at": null,
     "sources": [],
     "spec": "_specs/start-here.md",
     "spec_waived": false,
-    "claims": "a3bc13785a7ffbad"
+    "claims": "a3bc13785a7ffbad",
+    "invalidated_by": "mechanical change",
+    "invalidated_at": "2026-09-26"
   },
   "manuals/towing-and-running-gear.html": {
     "hash": "521ed6b3dc30c7d3",
-    "status": "verified",
-    "verified_by": "PR 131 check fixes, read against NHTSA, 49 USC 30120, CPSC, Propex and Parallax pages",
-    "verified_at": "2026-12-26",
+    "status": "unverified",
+    "verified_by": "2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review. 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "manuals/water-and-plumbing.html": {
-    "hash": "239f725f204cdccb",
+    "hash": "4d196591b90a1c0c",
     "status": "unverified",
-    "verified_by": null,
+    "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
-    "sources": []
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "my-rv.html": {
     "hash": "42494ccd7ed91518",
@@ -1506,11 +1520,14 @@
     "sources": []
   },
   "parts/index.html": {
-    "hash": "f3c47578e56b85fa",
+    "hash": "ac44b351c4b86378",
     "status": "unverified",
-    "verified_by": null,
+    "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
-    "sources": []
+    "sources": [],
+    "spec": null,
+    "spec_waived": true,
+    "claims": []
   },
   "privacy.html": {
     "hash": "ee526a8b26b2904a",
@@ -1671,10 +1688,10 @@
     "claims": []
   },
   "tools/rv-anode-rod.html": {
-    "hash": "7c0357400a3417ea",
-    "status": "verified",
-    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the change, PASS after re-check. One wording fix only. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "hash": "517cbd064e5d2205",
+    "status": "unverified",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the change, PASS after re-check. One wording fix only. No spec, waived as before 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1731,10 +1748,10 @@
     "claims": []
   },
   "tools/rv-water-filter.html": {
-    "hash": "bd85b7b9f7f016aa",
-    "status": "verified",
-    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "hash": "532e3b6c256e5929",
+    "status": "unverified",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1844,10 +1861,10 @@
     "claims": []
   },
   "tools/solar-sizing.html": {
-    "hash": "b82badbbea84b913",
-    "status": "verified",
-    "verified_by": "Claude Opus fresh-context review subagent, 2026-12-23: vent fan runs all year; counts and text rechecked against code",
-    "verified_at": "2026-12-23",
+    "hash": "abdbfc53b3f51db0",
+    "status": "unverified",
+    "verified_by": "Claude Opus fresh-context review subagent, 2026-12-23: vent fan runs all year; counts and text rechecked against code 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
