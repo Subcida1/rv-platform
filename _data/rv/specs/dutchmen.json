@@ -83,7 +83,7 @@
           "water_heater_type": null,
           "sleeps": 10,
           "chassis": null,
-          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/product/aspen-trail); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 7,148 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 8 - 10. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Lineup labels it Dealer Stock. Hitch prints the same 922 lbs. as 3200WAP; worth a recheck."
+          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/product/aspen-trail); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 7,148 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 8 - 10. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Lineup labels it Dealer Stock. Hitch 922 lbs. as printed, the same figure the 3200WAP page prints."
         },
         {
           "floorplan": "3225FBS",
@@ -127,7 +127,7 @@
           "water_heater_type": null,
           "sleeps": 8,
           "chassis": null,
-          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/product/aspen-trail); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 8,298 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 6 - 8. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Hitch prints the same 922 lbs. as 3020BHS; worth a recheck."
+          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/product/aspen-trail); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 8,298 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 6 - 8. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Hitch 922 lbs. as printed, the same figure the 3020BHS page prints."
         },
         {
           "floorplan": "3310BHS",
@@ -252,7 +252,7 @@
           "water_heater_type": null,
           "sleeps": 6,
           "chassis": null,
-          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 7,514 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 4 - 6. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Lineup labels it Dealer Stock. Fetch tool served a stored copy of the lineup page dated 2026-10-09."
+          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 7,514 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 4 - 6. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Lineup labels it Dealer Stock."
         },
         {
           "floorplan": "250RD",
@@ -274,7 +274,7 @@
           "water_heater_type": null,
           "sleeps": 4,
           "chassis": null,
-          "notes": "Figures from the lineup page only; no floorplan page URL was found, so hitch, cargo and tanks are not filled in. Lineup prints WEIGHT 7,819 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 2 - 4. The lineup does not say whether fifth wheel length is overall or pin to bumper. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Fetch tool served a stored copy of the lineup page dated 2026-10-09."
+          "notes": "Figures from the lineup page only; no floorplan page URL was found, so hitch, cargo and tanks are not filled in. Lineup prints WEIGHT 7,819 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 2 - 4. The lineup does not say whether fifth wheel length is overall or pin to bumper. No GVWR, LP, fridge or water heater printed. No model year shown on the page."
         },
         {
           "floorplan": "260RK",
@@ -296,7 +296,7 @@
           "water_heater_type": null,
           "sleeps": 6,
           "chassis": null,
-          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 8,344 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 4 - 6. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Fetch tool served a stored copy of the floorplan page dated 2026-09-28. Fetch tool served a stored copy of the lineup page dated 2026-10-09."
+          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 8,344 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 4 - 6. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Fetch tool served a stored copy of the floorplan page dated 2026-09-28."
         },
         {
           "floorplan": "298BH",
@@ -318,7 +318,7 @@
           "water_heater_type": null,
           "sleeps": 6,
           "chassis": null,
-          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 8,302 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 4 - 6. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Fetch tool served a stored copy of the lineup page dated 2026-10-09."
+          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 8,302 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 4 - 6. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page."
         },
         {
           "floorplan": "3173RLP",
@@ -340,7 +340,7 @@
           "water_heater_type": null,
           "sleeps": 4,
           "chassis": null,
-          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 10,375 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 3 - 4. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Fetch tool served a stored copy of the lineup page dated 2026-10-09."
+          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 10,375 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 3 - 4. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page."
         },
         {
           "floorplan": "3403RKP",
@@ -362,7 +362,7 @@
           "water_heater_type": null,
           "sleeps": 4,
           "chassis": null,
-          "notes": "Figures from the lineup page only; no floorplan page URL was found, so hitch, cargo and tanks are not filled in. Lineup prints WEIGHT 11,175 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 2 - 4. The lineup does not say whether fifth wheel length is overall or pin to bumper. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Lineup labels it New Floorplan. Fetch tool served a stored copy of the lineup page dated 2026-10-09."
+          "notes": "Figures from the lineup page only; no floorplan page URL was found, so hitch, cargo and tanks are not filled in. Lineup prints WEIGHT 11,175 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 2 - 4. The lineup does not say whether fifth wheel length is overall or pin to bumper. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Lineup labels it New Floorplan."
         },
         {
           "floorplan": "3553MBP",
@@ -384,7 +384,7 @@
           "water_heater_type": null,
           "sleeps": 10,
           "chassis": null,
-          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 11,886 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 8 - 10. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Fetch tool served a stored copy of the lineup page dated 2026-10-09."
+          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 11,886 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 8 - 10. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page."
         },
         {
           "floorplan": "3603LFP",
@@ -406,7 +406,7 @@
           "water_heater_type": null,
           "sleeps": 8,
           "chassis": null,
-          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 11,807 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 6 - 8. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Fetch tool served a stored copy of the lineup page dated 2026-10-09."
+          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 11,807 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 6 - 8. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page."
         },
         {
           "floorplan": "3803FLP",
@@ -428,7 +428,7 @@
           "water_heater_type": null,
           "sleeps": 4,
           "chassis": null,
-          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 12,219 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 2 - 4. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Fetch tool served a stored copy of the lineup page dated 2026-10-09."
+          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/astoria-fifth-wheel); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 12,219 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 2 - 4. The lineup does not say whether fifth wheel length is overall or pin to bumper. The floorplan page labels the pin figure HITCH. No GVWR, LP, fridge or water heater printed. No model year shown on the page."
         }
       ]
     },
@@ -722,7 +722,7 @@
           "water_heater_type": null,
           "sleeps": 6,
           "chassis": null,
-          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/kodiak); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 4,281 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 3 - 6. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Cargo 3,119 lbs. is high for this size; copied as printed, worth a recheck."
+          "notes": "Length, weight and sleeps from the lineup page (https://www.dutchmen.com/en/models/kodiak); the floorplan page leaves those fields blank. Hitch, cargo and tanks from the floorplan page. Lineup prints WEIGHT 4,281 lbs. without saying whether it is dry weight or UVW, so dry_weight_lb is left null. Sleeps printed as 3 - 6. No GVWR, LP, fridge or water heater printed. No model year shown on the page. Cargo 3,119 lbs. as printed; with the 4,281 lbs. weight it comes to 7,400 lbs."
         },
         {
           "floorplan": "242RBSL",

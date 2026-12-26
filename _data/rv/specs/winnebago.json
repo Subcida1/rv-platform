@@ -39,7 +39,7 @@
           "water_heater_type": "tankless",
           "sleeps": 5,
           "chassis": null,
-          "notes": "Water heater text is from the plumbing list; the spec table says Tankless. Fridge shown is the standard one; a gas/electric fridge is optional. Sleeps: spec table says 5, the floorplan summary on the same page says 3; table value used."
+          "notes": "Water heater text is from the plumbing list; the spec table says Tankless. Fridge shown is the standard one; a gas/electric fridge is optional. Sleeps: spec table says 5, the floorplan summary on the same page says 3; table value used. Reread 2026-12-26: the floorplan page prints dry weight 3,900 and dry hitch weight 350, and the Micro Minnie lineup page also prints 3,900 (an earlier stored copy of the floorplan page, dated Dec 17, had 3,821 and 374)."
         },
         {
           "floorplan": "2000TRB",
@@ -176,24 +176,24 @@
         {
           "floorplan": "2200TBH",
           "src": "https://www.winnebago.com/models/micro-minnie/2200tbh",
-          "read": "2026-12-11",
+          "read": "2026-12-26",
           "length_overall": "23'11\"",
           "length_in": 287,
-          "dry_weight_lb": 4072,
-          "gvwr_lb": 5500,
-          "hitch_weight_lb": 420,
-          "cargo_lb": null,
+          "dry_weight_lb": 4350,
+          "gvwr_lb": 6000,
+          "hitch_weight_lb": 415,
+          "cargo_lb": 1650,
           "fresh_gal": 31,
           "gray_gal": 25,
           "black_gal": 25,
           "lp": "40 lbs",
           "fridge": "10 cu. ft. 12-volt refrigerator (optional: 8 cu. ft. gas/electric refrigerator)",
           "fridge_type": "12v",
-          "water_heater": "Tankless water heater",
+          "water_heater": "60,000 BTU tankless water heater",
           "water_heater_type": "tankless",
           "sleeps": 5,
           "chassis": null,
-          "notes": "Water heater text is from the plumbing list; the spec table says Tankless. Fridge shown is the standard one; a gas/electric fridge is optional. Cargo capacity not shown on the page. Dry weight on this page is 4,072, but the Micro Minnie lineup page lists 4,350 for 2200TBH; check before use. Spec table lists water heater capacity as N/A; the plumbing list says Tankless water heater."
+          "notes": "Water heater text is from the plumbing list; the spec table says Tankless. Fridge shown is the standard one; a gas/electric fridge is optional. The Micro Minnie lineup page also prints 4,350 for 2200TBH."
         },
         {
           "floorplan": "2200FBH",
