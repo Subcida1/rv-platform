@@ -10,13 +10,13 @@
       "brand": "Venture",
       "model": "Stratus",
       "type": "travel-trailer",
-      "model_year": 2027,
+      "model_year": null,
       "name_confirmed": true,
       "lineup_url": "https://www.venture-rv.com/products/stratus-travel-trailers/",
       "lineup_read": "2026-12-26",
       "floorplans_listed": 11,
       "floorplans_complete": false,
-      "notes": "The line page lists 11 floorplans, all labeled 2026 in its link text, while the maker's home page shows Stratus as 2027; 2027 used here. The specifications chart also lists SR200VRB, SR221VRK, SR231VRB and SR302VBH, which are not on the line page and were left out. SR291VQB (11th on the line page) not included because of the 10 plan cap. The chart prints no sleeping count. Line page prints a weight range of 4,490 to 7,420 and also says super lite weight starting at 5,200 pounds, which do not agree.",
+      "notes": "The line page lists 11 floorplans, all labeled 2026 in its link text, while the same page's flyer text and photo captions say 2027 and the maker's home page shows Stratus as 2027. Model year left empty because the maker's pages disagree (rechecked 2026-12-26). The specifications chart also lists SR200VRB, SR221VRK, SR231VRB and SR302VBH, which are not on the line page and were left out. SR291VQB (11th on the line page) not included because of the 10 plan cap. The chart prints no sleeping count. Line page prints a weight range of 4,490 to 7,420 and also says super lite weight starting at 5,200 pounds, which do not agree.",
       "floorplans": [
         {
           "floorplan": "SR211VBH",
@@ -38,7 +38,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler."
+          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler. Model year left empty: the Stratus line page links this floorplan as 2026 but labels its flyer and photos 2027, and the spec chart prints no year."
         },
         {
           "floorplan": "SR231VRK",
@@ -60,7 +60,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler."
+          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler. Model year left empty: the Stratus line page links this floorplan as 2026 but labels its flyer and photos 2027, and the spec chart prints no year."
         },
         {
           "floorplan": "SR241VRK",
@@ -82,7 +82,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler."
+          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler. Model year left empty: the Stratus line page links this floorplan as 2026 but labels its flyer and photos 2027, and the spec chart prints no year."
         },
         {
           "floorplan": "SR242VRB",
@@ -104,7 +104,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler."
+          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler. Model year left empty: the Stratus line page links this floorplan as 2026 but labels its flyer and photos 2027, and the spec chart prints no year."
         },
         {
           "floorplan": "SR251VRL",
@@ -126,7 +126,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler."
+          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler. Model year left empty: the Stratus line page links this floorplan as 2026 but labels its flyer and photos 2027, and the spec chart prints no year."
         },
         {
           "floorplan": "SR261VRB",
@@ -148,7 +148,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler."
+          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler. Model year left empty: the Stratus line page links this floorplan as 2026 but labels its flyer and photos 2027, and the spec chart prints no year."
         },
         {
           "floorplan": "SR262VFK",
@@ -170,7 +170,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler."
+          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler. Model year left empty: the Stratus line page links this floorplan as 2026 but labels its flyer and photos 2027, and the spec chart prints no year."
         },
         {
           "floorplan": "SR271VRK",
@@ -192,7 +192,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler."
+          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler. Model year left empty: the Stratus line page links this floorplan as 2026 but labels its flyer and photos 2027, and the spec chart prints no year."
         },
         {
           "floorplan": "SR281VBH",
@@ -214,7 +214,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler."
+          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler. Model year left empty: the Stratus line page links this floorplan as 2026 but labels its flyer and photos 2027, and the spec chart prints no year."
         },
         {
           "floorplan": "SR282VFD",
@@ -236,7 +236,7 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler."
+          "notes": "Figures from the line's specifications chart. UVW and dry hitch are rolling average unit weights. Length is rear of bumper to leading edge of coupler. Model year left empty: the Stratus line page links this floorplan as 2026 but labels its flyer and photos 2027, and the spec chart prints no year."
         }
       ]
     },
