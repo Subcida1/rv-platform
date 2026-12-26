@@ -67,9 +67,24 @@ def day(iso):
 
 
 def seen_on(plan):
-    """The date of the page we read. Some rows came from a dated copy of the maker's page."""
-    copies = re.findall(r"(?:dated|stored) (\d{4}-\d{2}-\d{2})", plan.get("notes") or "")
-    return min(copies + [plan["read"]])
+    """The date the maker's page looked like this: the day we read it, or the date of the saved
+    copy we were given instead. None when that copy carries no date. A copy that a later sentence
+    says was replaced by a live read does not count."""
+    dates = [plan["read"]]
+    for sentence in re.split(r"(?<=[.;]) ", plan.get("notes") or ""):
+        if re.search(r"earlier (?:stored copy|read)|reread on the live", sentence, re.I):
+            continue
+        if re.search(r"stored copy with no date", sentence, re.I):
+            return None
+        dates += re.findall(r"(?:dated|stored) (\d{4}-\d{2}-\d{2})", sentence)
+    return min(dates)
+
+
+def is_old(plan):
+    """Any figure on this row came from a copy saved three weeks or more before we read it."""
+    seen = seen_on(plan)
+    return seen is None or (datetime.date.fromisoformat(plan["read"])
+                            - datetime.date.fromisoformat(seen)).days >= 21
 
 
 def type_label(line):
@@ -79,12 +94,43 @@ def type_label(line):
     return LABEL[line["type"]]
 
 
-def doubtful(line, plan):
-    """The maker's own page prints a figure that cannot be right, or that its other pages contradict."""
+# Rows whose notes say a printed figure looks wrong, and what a reader should be told about each.
+# The figures are the ones the sentence was written about, so corrected data stops the build here
+# instead of leaving an old warning on the page.
+DOUBTS = {
+    ("heartland-sundance-fifth-wheel", "29RLCS"): (
+        {"length_in": 408}, "the overall length is only 3 inches more than the pin to bumper length. "
+        "On this line's other floorplans the gap is 7 to 14 inches"),
+    ("jayco-jay-flight", "130RDW"): (
+        {"gray_gal": 40, "black_gal": 19.9}, "the gray and black tank sizes are the other way round "
+        "from the 130BH, 130BHW and 130RD"),
+    ("keystone-cougar", "364BHL"): (
+        {"hitch_weight_lb": 2331, "cargo_lb": 2331}, "the pin weight and the cargo weight are the "
+        "same number, 2,331 lb, so one may be a slip"),
+    ("keystone-hideout", "234MLS"): (
+        {"shipping_weight_lb": 7220}, "the shipping weight is 7,220 lb, but the 234MLSWE is "
+        "about the same length and prints 5,640 lb"),
+}
+
+
+def doubt(line, plan):
+    """What looks wrong in the maker's own figures for this floorplan, in words, or None."""
     dry, cargo, gvwr = (plan.get(k) for k in ("dry_weight_lb", "cargo_lb", "gvwr_lb"))
     if line["type"] not in MOTOR and None not in (dry, cargo, gvwr) and abs(dry + cargo - gvwr) > 400:
-        return True
-    return bool(re.search(r"check before use|worth a recheck", plan.get("notes") or ""))
+        return "the cargo weight is %s lb, but the GVWR minus the dry weight is %s lb" % (
+            number(cargo), number(gvwr - dry))
+    key = (line["id"], plan["floorplan"])
+    flagged = re.search(r"check before use|worth a recheck", plan.get("notes") or "")
+    if key in DOUBTS:
+        figures, words = DOUBTS[key]
+        if any(plan.get(k) != v for k, v in figures.items()):
+            raise SystemExit("FAIL  %s %s changed in the data: update or remove it in DOUBTS, "
+                             "scripts/rv_specs.py" % key)
+        return words
+    if flagged:
+        raise SystemExit("FAIL  the notes on %s %s say to check a figure: say which one in DOUBTS, "
+                         "scripts/rv_specs.py, or reword the note" % key)
+    return None
 
 
 def cells(line, plan):
@@ -126,7 +172,7 @@ def coverage(line, brand):
     return " %s may sell floorplans that are not in this table yet." % esc(brand)
 
 
-def line_html(line, brand):
+def line_html(line, brand, owner=""):
     plans = sorted(line["floorplans"], key=lambda p: (p.get("length_in") or 9999, p["floorplan"]))
     rows = [(p, dict(cells(line, p))) for p in plans]
     names = [name for name, _ in cells(line, plans[0])]
@@ -141,27 +187,42 @@ def line_html(line, brand):
         small.append(low if low == high else "%s to %s" % (low, high))
     small.append("%d floorplan%s" % (len(plans), "" if len(plans) == 1 else "s"))
 
+    old = [p for p in plans if is_old(p)]
+    if len({seen_on(p) for p in plans}) == 1 and seen_on(plans[0]):
+        old = []  # one date for the whole table, so the line below already gives it
     body = []
     for p, row in rows:
         other = re.search(r"shows model year (\d{4})", p.get("notes") or "")
         tag = " <small>%s</small>" % other.group(1) if other and int(other.group(1)) != year else ""
         body.append('<tr><th scope="row"><a class="link" href="%s" target="_blank" rel="noopener">%s</a>%s%s</th>%s</tr>' % (
-            esc(p["src"]), esc(p["floorplan"]), "*" if doubtful(line, p) else "", tag,
+            esc(p["src"]), esc(p["floorplan"]), ("*" if doubt(line, p) else "") + ("\u2020" if p in old else ""), tag,
             "".join("<td>%s</td>" % esc(row[c]) for c in columns)))
 
     host = urlparse(plans[0]["src"]).hostname.removeprefix("www.")
-    dates = sorted(seen_on(p) for p in plans)
+    dates = sorted(seen_on(p) for p in plans if p not in old) \
+        or sorted(filter(None, map(seen_on, old))) or sorted(p["read"] for p in plans)
     when = "on " + day(dates[0]) if dates[0] == dates[-1] else "between %s and %s" % (day(dates[0]), day(dates[-1]))
     notes = ["From %s as it stood %s. Tap a floorplan to open its page there.%s"
              % (esc(host), when, coverage(line, brand))]
+    if old:
+        notes.append("\u2020 Some or all of these figures come from an older saved copy of the maker's page: %s."
+                     % ", ".join("%s (%s)" % (esc(p["floorplan"]), day(seen_on(p)) if seen_on(p) else "no date")
+                                 for p in old))
     if not year:
         notes.append("We could not confirm a model year for this line from the maker's pages.")
     if "Shipping weight (lb)" in columns:
         notes.append("%s prints a shipping weight here, not a dry weight or a GVWR. "
                      "Do not compare it with another maker's dry weight." % esc(brand))
-    if any(doubtful(line, p) for p in plans):
-        notes.append("* One of the maker's own figures for this floorplan looks wrong. "
-                     "We show it as printed, so check with a dealer first.")
+    if line["type"] in MOTOR and type_label(line) == "Motorhome":
+        notes.append("The maker's page does not say which class this is. We list it with %s."
+                     % LABEL[line["type"]].rsplit(" ", 1)[0])
+    if any(re.search(r"\bWEIGHT\b.*without saying", p.get("notes") or "") for p in plans):
+        notes.append("%s prints a weight for these but does not say what kind, so we leave it out."
+                     % esc(brand))
+    for p in plans:
+        if doubt(line, p):
+            notes.append("<b>* %s:</b> on the maker's page, %s. We show the figures as printed. "
+                         "Ask a dealer which is right." % (esc(p["floorplan"]), doubt(line, p)))
     if not any(p.get("length_in") or p.get("gvwr_lb") or p.get("sleeps") for p in plans):
         notes.append("We could not read lengths, weights or tank sizes from %s, so only "
                      "floorplan names and equipment are here." % esc(host))
@@ -171,17 +232,26 @@ def line_html(line, brand):
             '<table class="rs-table"><thead><tr><th scope="col">Floorplan</th>%s</tr></thead>'
             '<tbody>\n%s\n</tbody></table></div>\n%s</details>') % (
         esc(line["id"]), line["type"],
-        esc(("%s %s %s" % (brand, line["model"], type_label(line))).lower()),
+        esc(" ".join(filter(None, (brand, line["model"], type_label(line), owner))).lower()),
         esc(line["model"]), ", ".join(esc(s) for s in small),
         esc("%s %s %s" % (brand, line["model"], type_label(line))),
         "".join('<th scope="col">%s</th>' % esc(c) for c in columns),
         "\n".join(body), "".join('<p class="rs-small">%s</p>' % n for n in notes))
 
 
-def lines_html(maker):
+def owner_of(maker, makers):
+    """The company behind a brand, when a reader may search for the company and we have no
+    brand of that name: Forest River for Coachmen. Empty for Thor or Winnebago, which we have."""
+    owner = re.search(r"\((.+)\)", maker.get("maker") or "")
+    if not owner or any(m["brand"].split()[0] == owner.group(1).split()[0] for m in makers):
+        return ""
+    return owner.group(1)
+
+
+def lines_html(maker, owner=""):
     order = [t[0] for t in TYPES]
     lines = sorted(maker["models"], key=lambda x: (order.index(x["type"]), x["model"].lower()))
-    return "\n".join(line_html(x, maker["brand"]) for x in lines)
+    return "\n".join(line_html(x, maker["brand"], owner) for x in lines)
 
 
 def reading_notes(makers):
@@ -200,3 +270,14 @@ def reading_notes(makers):
 def for_company(name):
     """Makers owned by one company, for a page that covers all its brands (Forest River)."""
     return [m for m in load() if name.lower() in ("%s %s" % (m["brand"], m.get("maker", ""))).lower()]
+
+
+if __name__ == "__main__":  # python3 scripts/rv_specs.py: the page-date rules still hold
+    def row(notes):
+        return {"read": "2026-12-26", "notes": notes}
+    assert seen_on(row("Length is printed.")) == "2026-12-26"
+    assert seen_on(row("The fetch tool served a stored copy of the page dated 2026-10-22. More.")) == "2026-10-22"
+    assert seen_on(row("Reread on the live maker page 2026-12-26 (earlier stored copy dated 2026-10-26).")) == "2026-12-26"
+    assert seen_on(row("Stored copy with no date.")) is None
+    assert is_old(row("a stored copy dated 2026-10-22.")) and not is_old(row("a stored copy dated 2026-12-18."))
+    print("rv_specs: page dates ok")

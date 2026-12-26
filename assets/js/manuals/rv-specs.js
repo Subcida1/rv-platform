@@ -18,11 +18,30 @@
   var before = status.textContent;
   var type = '';
 
-  /* "jay flight" shows the whole line; "jay flight 28" only its matching floorplans */
+  /* "jay flight" shows the whole line; "jay flight 28" only its matching floorplans. */
   function fits(words, line, plan) {
-    return words.every(function (w) { return line.indexOf(w) >= 0 || plan.indexOf(w) >= 0; });
+    var squash = function (s) { return s.replace(/[^a-z0-9]/g, ''); };
+    return words.every(function (w, i) {
+      /* one letter would match almost anything: after "class" it is the class, and anywhere
+         else it is the start of a word still being typed */
+      if (/^[a-z]$/.test(w)) {
+        return words[i - 1] === 'class' ? (' ' + line + ' ').indexOf(' class ' + w + ' ') >= 0
+          : (' ' + line).indexOf(' ' + w) >= 0 || plan.indexOf(w) >= 0;
+      }
+      if (line.indexOf(w) >= 0 || plan.indexOf(w) >= 0) return true;
+      /* "jayflight" and "280-bhs" */
+      var s = squash(w);
+      return s.length >= 5 && (squash(line).indexOf(s) >= 0 || squash(plan).indexOf(s) >= 0);
+    });
   }
   function plural(n, word) { return n + ' ' + word + (n === 1 ? '' : 's'); }
+
+  function none() {
+    if (type) return 'No match in this type. Pick All types to search everything.';
+    var names = makers.map(function (m) { return m.el.querySelector('h2').textContent; });
+    return 'No match. So far we have specs for ' + names.slice(0, -1).join(', ') + ' and ' +
+      names[names.length - 1] + '.';
+  }
 
   function run() {
     var words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
@@ -49,7 +68,7 @@
       m.lines.forEach(function (l) { l.el.open = searching && hits.length <= 2 && hits.indexOf(l) >= 0; });
     });
     status.textContent = !searching && !type ? before
-      : !plans ? 'No match. Try the model name alone, or pick All types.'
+      : !plans ? none()
       : plural(plans, 'floorplan') + ' in ' + plural(hits.length, 'model line');
   }
 

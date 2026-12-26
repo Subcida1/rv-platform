@@ -235,7 +235,7 @@
           "water_heater_type": "tankless",
           "sleeps": 6,
           "chassis": null,
-          "notes": "Lineup marks this floorplan dealer stock only. LPG field prints the number with no unit. Standard features list 20# LP bottles (2). No cargo capacity printed on the page. Fridge type from the standard features list, which reads \"12V 10 cu. ft. Refrigerator\"; the spec table gives size only. Fetch tool served a stored copy of the page dated 2026-10-07."
+          "notes": "Lineup marks this floorplan dealer stock only. LPG field prints the number with no unit. Standard features list 20# LP bottles (2). No cargo capacity printed on the page. Fridge type from the standard features list, which reads \"12V 10 cu. ft. Refrigerator\"; the spec table gives size only."
         },
         {
           "floorplan": "3210BH",
@@ -294,7 +294,7 @@
           "water_heater_type": "tankless",
           "sleeps": 3,
           "chassis": null,
-          "notes": "Page prints the hitch figure in its pin weight field. LPG field prints the number with no unit. Standard features list 20# LP Bottles (2) with Level Gauges. No cargo capacity printed on the page. Fridge type from the standard features list, which reads \"12V Refrigerator\"; the spec table gives size only. Standard features list an On-Demand Tankless Water Heater. Fetch tool served a stored copy of the page dated 2026-10-14."
+          "notes": "Page prints the hitch figure in its pin weight field. LPG field prints the number with no unit. Standard features list 20# LP Bottles (2) with Level Gauges. No cargo capacity printed on the page. Fridge type from the standard features list, which reads \"12V Refrigerator\"; the spec table gives size only. Standard features list an On-Demand Tankless Water Heater."
         },
         {
           "floorplan": "16MLA",
@@ -316,7 +316,7 @@
           "water_heater_type": "tankless",
           "sleeps": 3,
           "chassis": null,
-          "notes": "Page prints the hitch figure in its pin weight field. LPG field prints the number with no unit. Standard features list 20# LP Bottles (2) with Level Gauges. No cargo capacity printed on the page. Fridge type not stated in the visible page text. Water heater type from the standard features list, which reads On-Demand Tankless Water Heater. Formatted sleeps field reads N/A; raw field gives 3. Fetch tool served a stored copy of the page dated 2026-11-28."
+          "notes": "Page prints the hitch figure in its pin weight field. LPG field prints the number with no unit. Standard features list 20# LP Bottles (2) with Level Gauges. No cargo capacity printed on the page. Fridge type not stated in the visible page text. Water heater type from the standard features list, which reads On-Demand Tankless Water Heater. Formatted sleeps field reads N/A; raw field gives 3."
         },
         {
           "floorplan": "17MKA",
@@ -382,7 +382,7 @@
           "water_heater_type": "tankless",
           "sleeps": 7,
           "chassis": null,
-          "notes": "Page prints the hitch figure in its pin weight field. LPG field prints the number with no unit. Page also gives a propane count of 2. No cargo capacity printed on the page. Fridge type from the standard features list, which reads \"12V Refrigerator\"; the spec table gives size only. Sleeps printed as 5-7; the lineup table shows 5. Fetch tool served a stored copy of the page dated 2026-11-29."
+          "notes": "Page prints the hitch figure in its pin weight field. LPG field prints the number with no unit. Page also gives a propane count of 2. No cargo capacity printed on the page. Fridge type from the standard features list, which reads \"12V Refrigerator\"; the spec table gives size only. Sleeps printed as 5-7; the lineup table shows 5."
         },
         {
           "floorplan": "21MBA",
@@ -676,7 +676,7 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Lineup marks this floorplan dealer stock only. Hitch figure is the pin weight. LPG field prints the number with no unit. Standard features list 30# LP Bottles (2). No cargo capacity printed on the page. Fridge type from the standard features list, which reads \"12V 10 Cu. Ft. Refrigerator\"; the spec table gives size only. Fetch tool served a stored copy of the page dated 2026-10-23."
+          "notes": "Lineup marks this floorplan dealer stock only. Hitch figure is the pin weight. LPG field prints the number with no unit. Standard features list 30# LP Bottles (2). No cargo capacity printed on the page. Fridge type from the standard features list, which reads \"12V 10 Cu. Ft. Refrigerator\"; the spec table gives size only."
         },
         {
           "floorplan": "27BH",
@@ -1447,7 +1447,7 @@
           "water_heater_type": null,
           "sleeps": 7,
           "chassis": null,
-          "notes": "Lineup marks this floorplan dealer stock only. Floorplan page shows model year 2026. Hitch figure is the pin weight. LPG field prints the number with no unit. No cargo capacity printed on the page. Page prints the water heater as On-Demand without the word tankless, so the type is left null. Fridge type not stated. Fetch tool served a stored copy of the page dated 2026-11-27."
+          "notes": "Lineup marks this floorplan dealer stock only. Floorplan page shows model year 2026. Hitch figure is the pin weight. LPG field prints the number with no unit. No cargo capacity printed on the page. Page prints the water heater as On-Demand without the word tankless, so the type is left null. Fridge type not stated."
         }
       ],
       "notes": "Fifth wheel toy haulers; the lineup page calls the category Toy Hauler - Fifth Wheel. The site says the M-Class name is moving under Momentum with the same floorplans. Momentum G-Class and Momentum MAV, each in travel trailer and fifth wheel form, are separate lines in this file."
@@ -1741,7 +1741,7 @@
           "water_heater_type": "tankless",
           "sleeps": 7,
           "chassis": null,
-          "notes": "Lineup marks this floorplan dealer stock only. Floorplan page shows model year 2026, not 2027. Page labels the hitch figure Hitch / Pin Weight. LPG field prints the number with no unit. Page also gives a propane count of 2 and the standard features list 20# LP Bottles (2) w/Cover. No cargo capacity printed on the page. Standard features list a Stainless Steel Accented Double Door Refrigerator with no type stated, and an On Demand Water Heater. Black tank figure is printed as the waste tank. Fetch tool served a stored copy of the page dated 2026-10-21."
+          "notes": "Lineup marks this floorplan dealer stock only. Floorplan page shows model year 2026, not 2027. Page labels the hitch figure Hitch / Pin Weight. LPG field prints the number with no unit. Page also gives a propane count of 2 and the standard features list 20# LP Bottles (2) w/Cover. No cargo capacity printed on the page. Standard features list a Stainless Steel Accented Double Door Refrigerator with no type stated, and an On Demand Water Heater. Black tank figure is printed as the waste tank."
         },
         {
           "floorplan": "31G",
@@ -1800,7 +1800,7 @@
           "water_heater_type": "tankless",
           "sleeps": 2,
           "chassis": null,
-          "notes": "Page prints the hitch figure in its pin weight field. LPG field prints the number with no unit. Standard features list 20# LP Bottles (2) with Cover. No cargo capacity printed on the page. Fridge type from the lineup page https://www.granddesignrv.com/toy-haulers/momentum-mav, whose standard features list reads \"12V 8 Cu. Ft. Refer\"; the floorplan page gives size only. Formatted sleeps field reads N/A; raw field gives 2. Black tank figure is printed as the waste tank. Fetch tool served a stored copy of the page dated 2026-11-29."
+          "notes": "Page prints the hitch figure in its pin weight field. LPG field prints the number with no unit. Standard features list 20# LP Bottles (2) with Cover. No cargo capacity printed on the page. Fridge type from the lineup page https://www.granddesignrv.com/toy-haulers/momentum-mav, whose standard features list reads \"12V 8 Cu. Ft. Refer\"; the floorplan page gives size only. Formatted sleeps field reads N/A; raw field gives 2. Black tank figure is printed as the waste tank."
         },
         {
           "floorplan": "22MAV",
@@ -1888,7 +1888,7 @@
           "water_heater_type": null,
           "sleeps": 6,
           "chassis": null,
-          "notes": "Page prints the hitch figure in its pin weight field. LPG field prints the number with no unit. Standard features list 20# LP Bottles (2) with Cover. No cargo capacity printed on the page. Fridge type from the standard features list, which reads \"12V 8 Cu. Ft. Refer\"; the spec table gives size only. Solar package text says a 12V refrigerator is standard on all Momentum MAVs. Page prints the water heater as On Demand without the word tankless, so the type is left null. Formatted sleeps field reads N/A; raw field gives 6. Black tank figure is printed as the waste tank. Fetch tool served a stored copy of the page dated 2026-10-21."
+          "notes": "Page prints the hitch figure in its pin weight field. LPG field prints the number with no unit. Standard features list 20# LP Bottles (2) with Cover. No cargo capacity printed on the page. Fridge type from the standard features list, which reads \"12V 8 Cu. Ft. Refer\"; the spec table gives size only. Solar package text says a 12V refrigerator is standard on all Momentum MAVs. Page prints the water heater as On Demand without the word tankless, so the type is left null. Formatted sleeps field reads N/A; raw field gives 6. Black tank figure is printed as the waste tank."
         },
         {
           "floorplan": "30MAV",
@@ -1963,13 +1963,13 @@
           "gray_gal": 104,
           "black_gal": 52,
           "lp": "40",
-          "fridge": null,
+          "fridge": "8 cu. ft.",
           "fridge_type": "12v",
           "water_heater": null,
           "water_heater_type": null,
           "sleeps": 4,
           "chassis": null,
-          "notes": "New floorplan. Hitch figure is the pin weight. LPG field prints 40 with no unit, unlike 60 on the other two MAV fifth wheels; copied as printed. Page also gives a propane count of 2. No cargo capacity printed on the page. Fridge size and water heater fields read N/A. Fridge type from the lineup page https://www.granddesignrv.com/toy-haulers/momentum-mav-fifth-wheels, whose standard solar package text says a 12V refrigerator is standard on all Momentum MAV Fifth Wheels; the floorplan page gives size only. Black tank figure is printed as the waste tank. Fetch tool served a stored copy of the page dated 2026-11-23."
+          "notes": "New floorplan. Hitch figure is the pin weight. LPG field prints 40 with no unit, unlike 60 on the other two MAV fifth wheels; copied as printed. Page also gives a propane count of 2. No cargo capacity printed on the page. Water heater field reads N/A. Fridge type from the lineup page https://www.granddesignrv.com/toy-haulers/momentum-mav-fifth-wheels, whose standard solar package text says a 12V refrigerator is standard on all Momentum MAV Fifth Wheels; the floorplan page gives size only. Black tank figure is printed as the waste tank."
         },
         {
           "floorplan": "390MAV",
@@ -2182,7 +2182,7 @@
           "water_heater_type": "tankless",
           "sleeps": 6,
           "chassis": null,
-          "notes": "New floorplan per the lineup page. LPG field prints the number with no unit. No cargo capacity printed on the page. Fridge type from the standard features list, which reads \"12V 10 Cu French Door Refrigerator\"; the spec table says 10.70 cu. ft. Standard features also list a 1.7 cu exterior camp kitchen fridge. Fetch tool served a stored copy of the page dated 2026-10-19."
+          "notes": "New floorplan per the lineup page. LPG field prints the number with no unit. No cargo capacity printed on the page. Fridge type from the standard features list, which reads \"12V 10 Cu French Door Refrigerator\"; the spec table says 10.70 cu. ft. Standard features also list a 1.7 cu exterior camp kitchen fridge."
         },
         {
           "floorplan": "305BHT",

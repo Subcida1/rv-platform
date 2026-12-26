@@ -167,6 +167,7 @@ step "build-brand-hub.py --check: the recall page matches its data" \
                                                python3 scripts/build-brand-hub.py --check
 step "check-rv-specs.py: every spec row names a maker page and a date" \
                                                python3 scripts/check-rv-specs.py
+step "rv_specs.py: a figure from an old page copy is dated as one" python3 scripts/rv_specs.py
 step "build-spec-page.py --check: the RV specs page matches _data/rv/specs" \
                                                python3 scripts/build-spec-page.py --check
 step_nocss "build-coords.py --check: every listing name resolves in its own state" \

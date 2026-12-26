@@ -207,7 +207,7 @@
           "water_heater_type": "tankless",
           "sleeps": 8,
           "chassis": null,
-          "notes": "Hitch figure is the pin weight. The floorplan page prints no pin to bumper length; the lineup page shows 43' 9\" as its fifth wheel length. Fridge is from the mandatory Premium Package list, not the spec table. Water heater spec reads Tankless. Fetch tool served a stored copy of the page dated 2026-10-29."
+          "notes": "Hitch figure is the pin weight. The floorplan page now prints pin to bumper length 43' 9\", the same figure the lineup page shows as its fifth wheel length; overall length used here. Fridge is from the mandatory Premium Package list, not the spec table. Water heater spec reads Tankless."
         },
         {
           "floorplan": "36RK",
@@ -273,7 +273,7 @@
           "water_heater_type": "tankless",
           "sleeps": 8,
           "chassis": null,
-          "notes": "Hitch figure is the pin weight. Page prints pin to bumper length 42' 1\"; overall length used here. Fridge is from the mandatory Premium Package list, not the spec table. Water heater spec reads Tankless. Cargo printed as 1,229 lbs, which does not match GVWR minus dry weight (2,325 lbs); copied as printed, worth a recheck. Fetch tool served a stored copy of the page dated 2026-12-11."
+          "notes": "Hitch figure is the pin weight. Page prints pin to bumper length 42' 1\"; overall length used here. Fridge is from the mandatory Premium Package list, not the spec table. Water heater spec reads Tankless. Doubtful figure: cargo. The maker's page prints cargo 1,229 lbs, which does not fit GVWR minus dry weight (2,325 lbs). Shown as printed; check before use, and ask a dealer which is right. Fetch tool served a stored copy of the page dated 2026-12-11."
         },
         {
           "floorplan": "38FL",
@@ -420,7 +420,7 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Hitch figure is the pin weight. Page prints pin to bumper length 33' 9\"; overall length used here. Water heater spec reads Tankless. Fridge is from the mandatory Premium Package list, not the spec table. Overall and pin to bumper lengths differ by only 3 inches as printed; worth a recheck."
+          "notes": "Hitch figure is the pin weight. Page prints pin to bumper length 33' 9\"; overall length used here. Water heater spec reads Tankless. Fridge is from the mandatory Premium Package list, not the spec table. Doubtful figure: overall length. The maker's page prints an overall length only 3 inches more than pin to bumper, while the rest of the line differs by 7 to 14 inches. Shown as printed; check before use, and ask a dealer which is right."
         },
         {
           "floorplan": "32RLBS",
@@ -442,7 +442,7 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Hitch figure is the pin weight. The floorplan page prints no pin to bumper length; the lineup page shows 35' 6\" as its fifth wheel length. Water heater spec reads Tankless. Fridge is from the mandatory Premium Package list, not the spec table. Fetch tool served a stored copy of the page dated 2026-10-17."
+          "notes": "Hitch figure is the pin weight. The floorplan page now prints pin to bumper length 35' 6\", the same figure the lineup page shows as its fifth wheel length; overall length used here. Water heater spec reads Tankless. Fridge is from the mandatory Premium Package list, not the spec table."
         },
         {
           "floorplan": "34MB",
@@ -556,18 +556,18 @@
           "dry_weight_lb": 3270,
           "gvwr_lb": 4600,
           "hitch_weight_lb": 290,
-          "cargo_lb": null,
-          "fresh_gal": null,
-          "gray_gal": null,
-          "black_gal": null,
-          "lp": null,
+          "cargo_lb": 1330,
+          "fresh_gal": 30,
+          "gray_gal": 19.9,
+          "black_gal": 19.9,
+          "lp": "20 lbs",
           "fridge": "12V double door refrigerator/freezer",
           "fridge_type": "12v",
-          "water_heater": null,
+          "water_heater": "Tankless",
           "water_heater_type": "tankless",
           "sleeps": 6,
           "chassis": null,
-          "notes": "Figures from the lineup page. The floorplan page (https://heartlandrvs.com/rv-model/1800bh-2027/, East Coast) printed the spec labels with no values; its mandatory Camping in Comfort Package lists the 12V double door refrigerator/freezer and an on-demand tankless water heater. Fetch tool served a stored copy of that floorplan page dated 2026-10-07."
+          "notes": "Length, dry weight, GVWR, hitch and sleeps from the lineup page, which also shows a West listing with dry weight 3,150 lbs and hitch weight 350 lbs. Cargo, tanks, LP and water heater from the floorplan page (https://heartlandrvs.com/rv-model/1800bh-2027/, East Coast), which on 2026-12-26 printed spec values; an earlier stored copy printed the labels with no values. Its mandatory Camping in Comfort Package lists the 12V double door refrigerator/freezer and an on-demand tankless water heater."
         },
         {
           "floorplan": "2000MB",
@@ -758,7 +758,7 @@
           "water_heater_type": "tankless",
           "sleeps": 6,
           "chassis": null,
-          "notes": "Toy hauler. Hitch figure is the pin weight. The floorplan page prints no pin to bumper length; the lineup page shows 40' as its fifth wheel length. Fridge is from the mandatory Camping in Comfort Package list, not the spec table. Water heater spec reads Tankless. Mandatory Ramp and Cargo Equipment lists a 30 gal. fuel tank with pump. Fetch tool served a stored copy of the page dated 2026-10-19."
+          "notes": "Toy hauler. Hitch figure is the pin weight. The floorplan page now prints pin to bumper length 40', the same figure the lineup page shows as its fifth wheel length; overall length used here. Fridge is from the mandatory Camping in Comfort Package list, not the spec table. Water heater spec reads Tankless. Mandatory Ramp and Cargo Equipment lists a 30 gal. fuel tank with pump."
         },
         {
           "floorplan": "3913",
@@ -802,7 +802,7 @@
           "water_heater_type": "tankless",
           "sleeps": 8,
           "chassis": null,
-          "notes": "Toy hauler. Hitch figure is the pin weight. Page prints pin to bumper length 45' 8\"; overall length used here. Fridge is from the mandatory Camping in Comfort Package list, not the spec table. Water heater spec reads Tankless. Mandatory Ramp and Cargo Equipment lists a 30 gal. fuel tank with pump. Fetch tool served a stored copy of the page dated 2026-11-27."
+          "notes": "Toy hauler. Hitch figure is the pin weight. Page prints pin to bumper length 45' 8\"; overall length used here. Fridge is from the mandatory Camping in Comfort Package list, not the spec table. Water heater spec reads Tankless. Mandatory Ramp and Cargo Equipment lists a 30 gal. fuel tank with pump."
         },
         {
           "floorplan": "4115",

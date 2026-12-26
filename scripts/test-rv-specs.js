@@ -51,6 +51,20 @@ const find = (q) => {
 };
 for (const [q, want] of [['280bhs', 'jayco-jay-flight/280BHS'], ['Jay Flight 280', 'jayco-jay-flight/280BHS'], ['jayco 280 bhs', 'jayco-jay-flight/280BHS']])
   if (!find(q).includes(want)) bad.push('"' + q + '" does not find ' + want);
+// a class search shows that class only, and a company search shows its brands
+const only = (q, ok) => {
+  const ids = [...new Set(find(q).map((x) => x.split('/')[0]))];
+  if (!ids.length || !ids.every((id) => ok(lines[id].text))) bad.push('"' + q + '" shows the wrong lines, or none');
+};
+const all = Object.values(lines);
+for (const c of ['class a', 'class b', 'class c']) {
+  only(c, (t) => t.includes(c + ' '));
+  const want = all.filter((l) => l.text.includes(' ' + c + ' ')).reduce((n, l) => n + l.rows.length, 0);
+  if (find(c).length !== want) bad.push('"' + c + '" shows ' + find(c).length + ' floorplans, not ' + want);
+}
+only('jayflight', (t) => t.includes('jay flight'));
+if (!find('jay f').includes('jayco-jay-flight/280BHS')) bad.push('"jay f", half typed, loses Jay Flight');
+if (all.some((l) => l.text.startsWith('coachmen'))) only('forest river', (t) => /^(coachmen|east to west|forest river)/.test(t));
 if (find('jay flight').length !== lines['jayco-jay-flight'].rows.length) bad.push('"jay flight" does not show exactly that line');
 if (find('zzzz').length) bad.push('"zzzz" finds something');
 
