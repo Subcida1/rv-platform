@@ -31,13 +31,6 @@
     mh: [['coach', ['mgvwr']], ['book', ['mgcwr', 'hitch']], ['scale', ['mload', 'car', 'mtongue']]]
   };
 
-  var EXAMPLE = {
-    tt: { payload: 1700, tgvwr: 7050, curb: 5350, tow: 11000, gcwr: 16500, dry: 7200, rgvwr: 9400, gear: 800, people: 1040 },
-    fw: { payload: 3200, tgvwr: 10000, curb: 6800, tow: 14000, gcwr: 22000, dry: 8800, rgvwr: 11400, gear: 800, people: 700 },
-    tc: { payload: 4300, tgvwr: 12000, curb: 7700, cdry: 2800, cgear: 400, people: 500 },
-    mh: { mgvwr: 26000, mload: 23300, mgcwr: 33000, hitch: 7000, car: 4300, mtongue: 0 }
-  };
-
   /* '' -> null (not filled in), anything that is not a plain weight -> NaN. */
   function parse(s) {
     var t = String(s == null ? '' : s).replace(/[,\s]|lbs?\.?$/gi, '');
@@ -78,7 +71,7 @@
       limits.push({ name: name, level: level, pct: pct, over: u - m,
         status: level === 'none' ? 'Not checked' : level === 'bad' ? 'Over by ' + lb(Math.ceil(u - m))
           : (level === 'warn' ? 'Close, ' : 'OK, ') + Math.floor(pct) + '%',
-        detail: missing.length ? 'Add or fix: ' + missing.map(function (key) { return FIELDS[key].toLowerCase(); }).join(', ') + '.'
+        detail: missing.length ? 'Add or fix: ' + missing.map(function (key) { return FIELDS[key].toLowerCase().replace(/g[vc]wr/g, function (a) { return a.toUpperCase(); }); }).join(', ') + '.'
           : lb(u) + ' of ' + lb(m) + '. ' + detail });
     }
 
@@ -147,7 +140,7 @@
   }
 
   if (typeof module !== 'undefined' && module.exports) {
-    module.exports = { calc: calc, parse: parse, TYPES: TYPES, FIELDS: FIELDS, GROUPS: GROUPS, EXAMPLE: EXAMPLE };
+    module.exports = { calc: calc, parse: parse, TYPES: TYPES, FIELDS: FIELDS, GROUPS: GROUPS };
   }
   if (typeof document === 'undefined') return;
 
@@ -164,15 +157,13 @@
     var root = document.getElementById('tow');
     if (!root) return;
     var $ = function (id) { return document.getElementById(id); };
-    var type = 'tt', example = true, mine = {}, tracked = false;
-
-    function values() { return example ? EXAMPLE[type] : mine; }
+    var type = 'tt', mine = {}, tracked = false;
 
     function results() {
-      var r = calc(type, values());
+      var r = calc(type, mine);
       var card = $('tw-verdict');
       card.className = 'tw-verdict tw-' + r.level;
-      card.innerHTML = (example ? '<span>Example numbers, not yours</span>' : '') + '<b>' + r.verdict + '</b><p>' + r.why + '</p>';
+      card.innerHTML = '<b>' + r.verdict + '</b><p>' + r.why + '</p>';
       $('tw-limits').innerHTML = r.limits.map(function (l) {
         return '<div class="tw-limit tw-' + l.level + '"><p><b>' + l.name + '</b><b>' + l.status + '</b></p>'
           + '<div class="tw-bar"><i style="width:' + Math.max(0, Math.min(100, l.pct)) + '%"></i></div>'
@@ -182,14 +173,14 @@
         var note = $('tw-note-' + k);
         if (note) note.textContent = r.notes[k] || '';
       });
-      if (!example && !tracked && r.level !== 'none' && window.RV && window.RV.track) {
+      if (!tracked && r.level !== 'none' && window.RV && window.RV.track) {
         tracked = true;
         window.RV.track('tool_result', { tool: 'weight-calculator', page: location.pathname });
       }
     }
 
     function fields() {
-      var v = values();
+      var v = mine;
       $('tw-groups').innerHTML = GROUPS[type].map(function (g) {
         var p = PLACES[g[0]];
         return '<section class="sz-card tw-group"><div class="tw-place"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="' + p[2] + '"/><path class="tw-mark" d="' + p[3] + '"/></svg>'
@@ -199,24 +190,6 @@
               + (v[k] == null ? '' : String(v[k]).replace(/[&<>"]/g, '')) + '" aria-describedby="tw-note-' + k + '"> lb</span></label><p class="tw-note" id="tw-note-' + k + '"></p>';
           }).join('') + '</section>';
       }).join('');
-    }
-
-    function mode() {
-      $('tw-mine').hidden = !example;
-      $('tw-again').hidden = example;
-    }
-
-    /* The example and a reader's own figures are never mixed: the first touch empties every box. */
-    function own(box) {
-      if (!example) return;
-      example = false;
-      mine = {};
-      var top = box && box.getBoundingClientRect().top;
-      Array.prototype.forEach.call(root.querySelectorAll('#tw-groups input'), function (i) { i.value = ''; });
-      mode();
-      results();
-      /* the text above changes height; keep the tapped box under the finger */
-      if (box) window.scrollBy(0, box.getBoundingClientRect().top - top);
     }
 
     function pickType(t) {
@@ -233,21 +206,14 @@
       var b = e.target.closest('button');
       if (!b) return;
       if (b.hasAttribute('data-type')) pickType(b.getAttribute('data-type'));
-      else if (b.id === 'tw-mine') { own(); root.querySelector('#tw-groups input').focus(); }
-      else if (b.id === 'tw-again') { example = true; mode(); fields(); results(); }
     });
-    root.addEventListener('focusin', function (e) { if (e.target.hasAttribute('data-k')) own(e.target); });
     root.addEventListener('input', function (e) {
       var k = e.target.getAttribute('data-k');
       if (!k) return;
-      var typed = e.target.value;
-      own(e.target);
-      e.target.value = typed;
-      mine[k] = typed;
+      mine[k] = e.target.value;
       results();
     });
 
-    mode();
     pickType(type);
   }
 
