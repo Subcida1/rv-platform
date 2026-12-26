@@ -42,7 +42,7 @@
   function el(html) { var d = document.createElement('div'); d.innerHTML = html; return d.firstElementChild; }
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
-  var SPRITE = '/assets/img/icons/sprite.svg?v=1ae67e87';
+  var SPRITE = '/assets/img/icons/sprite.svg?v=d8a2518e';
   function icon(n) { return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="' + SPRITE + '#ic-' + n + '"/></svg>'; }
 
   if (tool) switcher();

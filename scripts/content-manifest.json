@@ -587,10 +587,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "d2d96cb318c60645",
+    "hash": "44ebd08018e4a0fe",
     "status": "verified",
-    "verified_by": "added Where Is It Leaking link and count, Sonnet 5.6 2026-12-24",
-    "verified_at": "2026-12-24",
+    "verified_by": "cold weather guides: tiles, counts and list only",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -716,7 +716,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-condensation-inside.html": {
-    "hash": "cb76c6dbb7c9da2e",
+    "hash": "f8d750ca9d12993d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -955,6 +955,13 @@
     "spec": null,
     "spec_waived": true,
     "claims": []
+  },
+  "guides/rv-mattress-wet-underneath.html": {
+    "hash": "8d399f90dd7c6c59",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
   },
   "guides/rv-outlets-not-working.html": {
     "hash": "8793e7ec4e622145",
@@ -1245,6 +1252,13 @@
     "spec_waived": false,
     "claims": "18cbb61bba603005"
   },
+  "guides/rv-water-hose-freezing.html": {
+    "hash": "bf91fcd7d8f66a9e",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
+  },
   "guides/rv-water-pressure.html": {
     "hash": "a5517809ddc239db",
     "status": "unverified",
@@ -1266,6 +1280,13 @@
   },
   "guides/rv-where-is-it-leaking.html": {
     "hash": "a5588e53817f3661",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
+  },
+  "guides/rv-window-insulation.html": {
+    "hash": "e00aa1ccf6384054",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1336,10 +1357,10 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "5b87ef3b6f36c95b",
+    "hash": "2714a2e9344127bd",
     "status": "verified",
-    "verified_by": "added Where Is It Leaking link and count, Sonnet 5.6 2026-12-24",
-    "verified_at": "2026-12-24",
+    "verified_by": "cold weather guides: tiles, counts and list only",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1377,7 +1398,7 @@
     "claims": []
   },
   "manuals/heating-and-cooling.html": {
-    "hash": "408c3a27c8647e1b",
+    "hash": "eafdef36513e8e89",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1438,7 +1459,7 @@
     "sources": []
   },
   "manuals/water-and-plumbing.html": {
-    "hash": "396a15d33455c0fb",
+    "hash": "239f725f204cdccb",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
