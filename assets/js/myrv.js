@@ -176,6 +176,59 @@
     return 'These are the ' + plan.year + ' figures. Yours is a ' + rv.yr + ', so its figures can be different. ' + own;
   }
 
+  /* ---------------- the weights on the RV's own label ---------------- */
+
+  /* Label titles and places are from 49 CFR 567.4 and 571.120 S10. Fields: [name on our specs
+     page, label, where to find it]. */
+  function ownFields(ty) {
+    var motor = MOTOR.test(ty), camper = ty === 'truck-camper';
+    return {
+      gvwr: ['GVWR (lb)', 'Maximum weight (GVWR)', camper ? '' : motor ? 'On the certification label, by the driver\'s door.'
+        : 'On the certification label, outside on the front half of the left side.'],
+      cargo: ['Cargo (lb)', motor ? 'People and cargo (OCCC)' : 'Cargo (CCC)', camper ? ''
+        : 'On the yellow label inside the front door on the right side.'],
+      dry: ['Dry weight (lb)', 'Unloaded weight (UVW)', 'Many labels do not print this one.']
+    };
+  }
+  function carKey(rv) { return [rv.mk, rv.md, rv.yr].join('|'); }
+
+  /* "7,500 lb" is 7500, an empty box is 0, anything else is null */
+  function pounds(text) {
+    var t = String(text == null ? '' : text).toLowerCase().replace(/[,\s]|lbs?\.?$|pounds$/g, '');
+    if (!t) return 0;
+    return /^\d{1,6}(\.\d+)?$/.test(t) ? Math.round(+t) : null;
+  }
+  /* what was saved, for this RV only: another RV's weights must never show here */
+  function ownFor(rv, saved) {
+    var out = {};
+    if (!saved || saved.car !== carKey(rv)) return out;
+    ['gvwr', 'cargo', 'dry'].forEach(function (k) {
+      if (typeof saved[k] === 'number' && saved[k] > 0 && saved[k] < 1e6) out[k] = Math.round(saved[k]);
+    });
+    return out;
+  }
+  function figure(plan, col) {
+    var i = plan ? plan.line.cols.indexOf(col) : -1;
+    return i < 0 ? 0 : +String(plan.cells[i]).replace(/,/g, '') || 0;
+  }
+  function lb(n) { return String(n).replace(/\B(?=(\d{3})+$)/g, ','); }
+
+  /* What cannot be right. These are shown beside the saved weights and never stop a save. */
+  function ownDoubts(own, plan) {
+    var out = [], maker = figure(plan, 'GVWR (lb)'), ratio = own.gvwr && maker ? own.gvwr / maker : 1;
+    var over = own.dry && own.gvwr && own.dry >= own.gvwr, big = own.cargo && own.gvwr && own.cargo >= own.gvwr;
+    if (over) out.push('The unloaded weight should be lower than the maximum weight.');
+    if (big) out.push('The cargo weight should be lower than the maximum weight.');
+    /* 50 lb for figures the label rounds */
+    if (!over && !big && own.dry && own.cargo && own.gvwr && own.dry + own.cargo > own.gvwr + 50) {
+      out.push('The unloaded weight and the cargo weight add up to ' + lb(own.dry + own.cargo) + ' lb, more than the maximum weight.');
+    }
+    if (ratio > 0.4 && ratio < 0.52) out.push('The maximum weight is about half the maker\'s ' + lb(maker) + ' lb. It may be the kilograms figure.');
+    else if (ratio < 0.65 || ratio > 1.5) out.push('The maximum weight is far from the maker\'s ' + lb(maker) + ' lb.');
+    else if (own.gvwr && (own.gvwr < 1000 || own.gvwr > 60000)) out.push('A maximum weight of ' + lb(own.gvwr) + ' lb is unusual for an RV.');
+    return out;
+  }
+
   /* what a specs page link opens: "jayco-jay-flight" or "jayco-jay-flight/280BHS" */
   function fromSpecs(s) {
     try { s = decodeURIComponent(s || ''); } catch (e) { return null; }
@@ -242,7 +295,7 @@
     module.exports = { TYPES: TYPES, recalls: recalls, recallText: recallText, upkeep: upkeep,
       calendar: calendar, fromLink: fromLink, fromSpecs: fromSpecs, plansFor: plansFor, planOf: planOf,
       plansForType: plansForType, replaces: replaces,
-      specWarning: specWarning };
+      specWarning: specWarning, pounds: pounds, ownFor: ownFor, ownDoubts: ownDoubts, ownFields: ownFields };
     return;
   }
 
@@ -450,18 +503,74 @@
     });
   }
 
+  function ownHtml(own, plan) {
+    var fields = ownFields(rv.ty), keys = Object.keys(own), saved = store.get('myrv-own');
+    if (!keys.length) {
+      var was = saved && (saved.gvwr || saved.cargo || saved.dry) ? String(saved.car).split('|') : [];
+      var other = was.length === 3 && saved.car !== carKey(rv) ? '<p class="note-sm">The weights you typed before were for your ' +
+        esc(named({ mk: was[0], md: was[1], yr: was[2] })) + ', so they are not shown here.</p>' : '';
+      return '<p>The weights on your RV\'s own label are the ones that count. Type them once to keep them here.</p>' + other +
+        '<p><button type="button" class="btn btn-secondary" data-own>Type my label weights</button></p>';
+    }
+    var doubts = ownDoubts(own, plan);
+    return '<h3>From your label</h3><dl class="myrv-specs myrv-own">' + Object.keys(fields).filter(function (k) { return own[k]; })
+      .map(function (k) {
+        var maker = figure(plan, fields[k][0]);
+        return '<div><dt>' + esc(fields[k][1]) + (maker && maker !== own[k] ? '<span class="note-sm">The maker lists ' + lb(maker) + ' lb</span>' : '') +
+          '</dt><dd>' + lb(own[k]) + ' lb</dd></div>';
+      }).join('') + '</dl>' +
+      (doubts.length ? '<div class="myrv-doubt" role="status"><p><b>Check your label again.</b></p>' + doubts.map(function (d) {
+        return '<p>' + esc(d) + '</p>'; }).join('') + '</div>' : '') +
+      '<p><button type="button" class="btn btn-secondary btn-sm" data-own>Change my label weights</button></p>';
+  }
+
+  function ownForm() {
+    var fields = ownFields(rv.ty), own = ownFor(rv, store.get('myrv-own'));
+    $('my-own').innerHTML = '<h3>From your label</h3><p class="note-sm">Type the pounds, not the kilograms. Leave out any that your label does not show.</p>' +
+      Object.keys(fields).map(function (k) {
+        return '<div class="field"><label for="own-' + k + '">' + esc(fields[k][1]) + ', in pounds</label><input id="own-' + k +
+          '" type="text" inputmode="numeric" autocomplete="off" maxlength="12" value="' + (own[k] ? lb(own[k]) : '') +
+          '"' + (fields[k][2] ? ' aria-describedby="own-' + k + '-help"><p class="note-sm" id="own-' + k + '-help">' + esc(fields[k][2]) + '</p>' : '>') + '</div>';
+      }).join('') + '<p class="note-sm" id="own-err" role="alert"></p>' +
+      '<button type="button" class="btn btn-primary btn-block" data-own-save>Save my label weights</button>' +
+      '<button type="button" class="btn btn-ghost btn-block" data-own-cancel>Cancel</button>';
+    $('own-gvwr').focus({ preventScroll: true });
+    $('my-own').scrollIntoView();   // the site header is stuck to the top and would cover the first box
+  }
+  function saveOwn() {
+    var fields = ownFields(rv.ty), next = { car: carKey(rv) }, bad = null;
+    Object.keys(fields).forEach(function (k) {
+      var n = pounds($('own-' + k).value);
+      if (n === null) bad = bad || k; else if (n) next[k] = n;
+    });
+    if (bad) {
+      $('own-err').textContent = fields[bad][1] + ' needs to be a number, like 7,500.';
+      $('own-' + bad).focus();
+      return;
+    }
+    if (!store.set('myrv-own', next)) { $('own-err').textContent = 'This browser would not save them.'; return; }
+    drawSpecs();
+  }
+  function drawSpecs() {
+    $('my-specs').outerHTML = specsHtml();
+    fillPlans();
+    $('my-specs-h').focus();
+  }
+
   function specsHtml() {
-    var plans = plansForType(rv), p = planOf(rv);
-    if (!plans.length) return '';
-    var html = '<section class="panel" id="my-specs"><h2 id="my-specs-h" tabindex="-1">Specs</h2>';
+    var plans = plansForType(rv), p = planOf(rv), own = ownFor(rv, store.get('myrv-own'));
+    var html = '<section class="panel" id="my-specs"><h2 id="my-specs-h" tabindex="-1">Specs</h2><div id="my-own">' + ownHtml(own, p) + '</div>';
+    if (!plans.length) return html + '</section>';
     if (!p) {
-      return html + '<p>Pick your floorplan to keep its length, weights and tank sizes here.</p>' +
+      return html + '<h3>From the maker</h3><p>Pick your floorplan to keep its length, weights and tank sizes here.</p>' +
         '<div class="field"><label for="my-plan2">Floorplan</label><select id="my-plan2"></select></div>' +
         '<p><button type="button" class="btn btn-secondary" data-plan disabled>Save floorplan</button></p></section>';
     }
-    html += '<p class="myrv-plan"><b>' + esc(p.name) + '</b></p><p>' + esc(specWarning(rv, p)) + '</p><dl class="myrv-specs">';
+    /* a label weight takes the place of the maker's, so each weight has one figure in bold */
+    var fields = ownFields(rv.ty), typed = Object.keys(own).map(function (k) { return fields[k][0]; });
+    html += '<h3>From the maker: ' + esc(p.name) + '</h3><p>' + esc(specWarning(rv, p)) + '</p><dl class="myrv-specs">';
     p.line.cols.forEach(function (c, i) {
-      if (p.cells[i]) html += '<div><dt>' + esc(c) + '</dt><dd>' + esc(p.cells[i]) + '</dd></div>';
+      if (p.cells[i] && typed.indexOf(c) < 0) html += '<div><dt>' + esc(c) + '</dt><dd>' + esc(p.cells[i]) + '</dd></div>';
     });
     html += '</dl>' + (p.doubt ? '<p class="note-sm"><b>Ask a dealer about this one:</b> ' + esc(p.doubt) + '</p>' : '') +
       '<p class="note-sm">From the maker\'s page' + (p.seen ? ' as it stood on ' + esc(p.seen) + '.' : ', an older saved copy with no date.') + '</p>';
@@ -472,6 +581,12 @@
       /* no #line in this address: analytics on that page would see which RV was saved */
       row('manuals/rv-specs', 'Compare other floorplans', 'On our specs page') +
       row('tools/weight-calculator', 'Weight calculator', 'See what you can load') + '</section>';
+  }
+  function fillPlans() {
+    if (!$('my-plan2')) return;
+    fill($('my-plan2'), plansForType(rv).map(planChoice), 'Choose a floorplan');
+    /* choosing only arms the button: on a keyboard one arrow key already changes the choice */
+    $('my-plan2').onchange = function () { document.querySelector('[data-plan]').disabled = !this.value; };
   }
 
   function showHome() {
@@ -501,11 +616,7 @@
           : '<p class="note-sm">We have not found a manual online from this maker. Ask the maker or a dealer.</p>') +
         (warranty ? row(warranty, 'Warranty', 'Opens the maker\'s site') : '') +
         row('manuals/', 'Manuals for your appliances', 'Converter, furnace, fridge, axles and more') + '</section>';
-    if ($('my-plan2')) {
-      fill($('my-plan2'), plansForType(rv).map(planChoice), 'Choose a floorplan');
-      /* choosing only arms the button: on a keyboard one arrow key already changes the choice */
-      $('my-plan2').onchange = function () { document.querySelector('[data-plan]').disabled = !this.value; };
-    }
+    fillPlans();
     loadRecalls();
   }
 
@@ -514,8 +625,7 @@
     if (!next || !next.fp) return;
     rv = next;
     store.set('myrv', rv);
-    $('my-specs').outerHTML = specsHtml();
-    $('my-specs-h').focus();
+    drawSpecs();
   }
 
   function download() {
@@ -549,6 +659,9 @@
       if (b.hasAttribute('data-retry')) loadRecalls();
       if (b.hasAttribute('data-ics')) download();
       if (b.hasAttribute('data-plan')) savePlan();
+      if (b.hasAttribute('data-own')) ownForm();
+      if (b.hasAttribute('data-own-save')) saveOwn();
+      if (b.hasAttribute('data-own-cancel')) drawSpecs();
       if (b.hasAttribute('data-job')) {
         var log = store.get('myrv-done') || {}, key = b.getAttribute('data-job');
         var job = { key: key, days: +b.getAttribute('data-days') };
@@ -559,6 +672,10 @@
         b.setAttribute('aria-label', jobLabel(done, b.getAttribute('aria-label').replace(/^(Done|Undo): /, '')));
         b.parentNode.querySelector('[data-next]').textContent = nextText(job, log);
       }
+    });
+
+    root.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && /^own-/.test(e.target.id)) saveOwn();
     });
 
     /* A calendar link brings back an RV the phone forgot. It never replaces one that is saved. */

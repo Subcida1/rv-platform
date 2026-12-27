@@ -2,12 +2,15 @@
 #myrv .note-sm{text-wrap:pretty}
 #my-save{margin-bottom:12px}
 #my-pick .note-sm+.note-sm{margin-top:8px}
-.myrv-plan{font-size:var(--fs-lg)}
 .myrv-specs{margin:12px 0;columns:260px 2;column-gap:24px}
 .myrv-specs div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--border);break-inside:avoid}
 .myrv-specs dt{color:var(--text-2)}
+.myrv-specs dt .note-sm{display:block}
+.myrv-own dd{font-size:var(--fs-lg)}
+.myrv-doubt{margin:0 0 16px;padding:12px 14px;border:1px solid var(--danger);border-radius:var(--radius)}
 .myrv-specs dd{margin:0;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+#my-own>p{margin-bottom:12px}
+#my-own,#my-own input,#my-specs-h{scroll-margin-top:110px}
 #my-specs .field{margin-top:12px}
-#my-specs-h{scroll-margin-top:110px}
 #my-specs-h:focus{outline:none}
 #my-replace{margin-bottom:12px;padding:12px 14px;border:1px solid var(--border-2);border-radius:var(--radius)}

@@ -182,6 +182,33 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   const onchange = page.match(/\$\('my-plan2'\)\.onchange = function \(\) \{(.*?)\};/s)[1];
   assert(!/store|rv =|savePlan/.test(onchange), 'the floorplan list saves only from its button');
 
+  // the label's own weights: read, kept to one RV, doubted out loud and never thrown away
+  assert.deepStrictEqual(['7,500', '7500 lbs', ' 7 500 LB', '7500.4', '', 'abc', '-5', '7500kg', '12345678'].map(M.pounds),
+    [7500, 7500, 7500, 7500, 0, null, null, null, null]);
+  const kodiak = { mk: 'Dutchmen', md: 'Kodiak', yr: '2019', ty: 'travel-trailer' };
+  const kept = { car: 'Dutchmen|Kodiak|2019', gvwr: 7500, cargo: 1500, dry: 6000 };
+  assert.deepStrictEqual(M.ownFor(kodiak, kept), { gvwr: 7500, cargo: 1500, dry: 6000 });
+  assert.deepStrictEqual(M.ownFor(Object.assign({}, kodiak, { yr: '2020' }), kept), {}, 'never on another RV');
+  assert.deepStrictEqual(M.ownFor(kodiak, { car: kept.car, gvwr: '<b>', cargo: -1, dry: 1e9 }), {});
+  assert.deepStrictEqual(M.ownFor(kodiak, null), {});
+  const jf = M.plansFor('Jayco', 'Jay Flight').find((p) => p.name === '280BHS');   // GVWR 8,500
+  const doubts = (own, plan) => M.ownDoubts(own, plan || null).length;
+  assert.strictEqual(doubts({ gvwr: 7500, cargo: 1500, dry: 6000 }), 0);
+  assert.strictEqual(doubts({ gvwr: 7500, cargo: 1500 }), 0);
+  assert.strictEqual(doubts({ dry: 6000 }), 0);
+  assert.strictEqual(doubts({ gvwr: 6000, dry: 7500 }), 1, 'dry over the maximum');
+  assert.strictEqual(doubts({ gvwr: 6000, cargo: 6000 }), 1, 'cargo at the maximum');
+  assert.strictEqual(doubts({ gvwr: 7500, cargo: 2500, dry: 6000 }), 1, 'sum over the maximum');
+  assert.strictEqual(doubts({ gvwr: 750 }), 1, 'a digit short');
+  assert.strictEqual(doubts({ gvwr: 8500 }, jf), 0);
+  assert.strictEqual(doubts({ gvwr: 9500 }, jf), 0, 'another year can differ');
+  assert(/kilograms/.test(M.ownDoubts({ gvwr: 3856 }, jf)[0]));
+  assert.strictEqual(doubts({ gvwr: 85000 }, jf), 1);
+  for (const ty of types) assert(M.ownFields(ty).gvwr && !/rig\b/i.test(JSON.stringify(M.ownFields(ty))));
+  assert(/driver/.test(M.ownFields('class-c').gvwr[2]) && /left side/.test(M.ownFields('fifth-wheel').gvwr[2]));
+  // the reminder link and the recall request never carry them
+  assert(!/7500|own/.test(M.calendar(Object.assign({ own: kept, gvwr: 7500 }, kodiak), new Date(2026, 11, 23)).split('#rv=')[1].split('\n')[0]));
+
   // saved under the old spelling, still opens
   assert.strictEqual(M.fromLink('mk=Jayco&md=Grayhawk&yr=2022&ty=class-c').md, 'Greyhawk');
 
