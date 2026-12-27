@@ -146,7 +146,7 @@ def hub_body():
 def main():
     tpl = (ROOT / "guides/winterize-plumbing.html").read_text(encoding="utf-8")
     lists = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((ROOT / "_data/checklists").glob("*.json"))]
-    hub = {"id": "", "title": "RV checklists", "desc": "Free tick-off RV checklists for travel days, every season, upkeep, storage, buying, converted buses, roadside trouble and emergencies, each one matched to your own RV."}
+    hub = {"id": "", "title": "RV checklists", "desc": "Tick-off RV checklists for travel days, every season, upkeep, storage, buying, converted buses, roadside trouble and emergencies, matched to your own RV."}
     for d in lists + [hub]:
         url = "https://originrv.com/checklists/" + d["id"]
         head, rest = tpl.split("</head>", 1)
