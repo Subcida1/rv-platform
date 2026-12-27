@@ -305,7 +305,7 @@
     },
     {
      "id": "labelbus",
-     "text": "Photograph the maker's weight label near the driver's seat. Ask for a scale ticket too: what is left under the GVWR is all you can carry",
+     "text": "Photograph the maker's weight label, usually near the driver's seat. Ask for a scale ticket too: what is left under the GVWR is all you can carry",
      "when": [
       "bus"
      ],

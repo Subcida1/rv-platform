@@ -102,7 +102,7 @@
       lookupNote: 'Winnebago states on its own page that it does not cover towables, and does not cover the chassis.' },
     { id: 'blue-bird', name: 'Blue Bird', nhtsa: ['BLUE BIRD'] },
     { id: 'ic-bus', name: 'IC Bus', nhtsa: ['IC BUS'] },
-    { id: 'thomas-built', name: 'Thomas Built Buses', nhtsa: ['THOMAS BUILT BUSES'] }
+    { id: 'thomas-built', name: 'Thomas Built Buses', nhtsa: ['THOMAS BUILT BUSES', 'THOMAS BUILT', 'THOMAS'] }
   ];
 
   var CAVEAT = {

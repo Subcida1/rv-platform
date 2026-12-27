@@ -99,14 +99,16 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="drive"><label><input type="checkbox" data-id="coolant"> <span>Check the coolant and look underneath for leaks</span></label></div>
 <div data-step data-when="drive"><label><input type="checkbox" data-id="height"> <span>Know your full height with everything on the roof, and keep it where the driver can see it</span></label><a class="link" href="guides/rv-trip-planner">Trip planner →</a></div>
 </section>
-<section><h2>Air brakes</h2>
+<section><h2>Brakes</h2>
+<div data-step data-when="drive+!airbrake"><label><input type="checkbox" data-id="airbox"> <span>Air pressure gauges on the dash? Tick Air brakes above to see those checks</span></label></div>
+<div data-step data-when="drive+!airbrake"><label><input type="checkbox" data-id="hydhold"> <span>Press the brake pedal down and hold it. It should feel firm, not spongy, and should not sink toward the floor</span></label></div>
 <div data-step data-when="drive+airbrake"><label><input type="checkbox" data-id="chock"> <span>Park on level ground and chock the wheels</span></label></div>
 <div data-step data-when="drive+airbrake"><label><input type="checkbox" data-id="airbuild"> <span>Run the engine until the gauges settle, usually 100 to 125 psi. The low air light and buzzer should go off</span></label></div>
 <div data-step data-when="drive+airbrake"><label><input type="checkbox" data-id="airleak"> <span>Engine off, parking brake released: the gauges should fall less than 2 psi in a minute</span></label></div>
-<div data-step data-when="drive+airbrake"><label><input type="checkbox" data-id="airhold"> <span>Press the brake pedal hard and hold it: they should fall no more than 3 psi in a minute</span></label></div>
+<div data-step data-when="drive+airbrake"><label><input type="checkbox" data-id="airhold"> <span>Press the brake pedal hard and hold it. After the first drop, the gauges should fall no more than 3 psi in a minute</span></label></div>
 <div data-step data-when="drive+airbrake"><label><input type="checkbox" data-id="airwarn"> <span>Key on, engine off: pump the pedal. The low air warning should come on before the gauge drops to 60 psi</span></label></div>
 <div data-step data-when="drive+airbrake"><label><input type="checkbox" data-id="airpop"> <span>Keep pumping. The parking brake knob should pop out by itself, usually between 20 and 45 psi</span></label></div>
-<div data-step data-when="drive+airbrake"><label><input type="checkbox" data-id="airfast"> <span>Start the engine. Pressure should climb from 85 to 100 psi within 45 seconds</span></label></div>
+<div data-step data-when="drive+airbrake"><label><input type="checkbox" data-id="airfast"> <span>Start the engine and hold it at working speed, not idle. Pressure should climb from 85 to 100 psi within 45 seconds. Oversize air tanks can take longer, and buses from before 1975 have their own figure: check the bus maker's manual</span></label></div>
 <div data-step data-when="drive+airbrake"><label><input type="checkbox" data-id="airpark"> <span>Chocks out, parking brake on: pull gently against it in low gear. It should hold</span></label></div>
 <div data-step data-when="drive+airbrake"><label><input type="checkbox" data-id="airstop"> <span>Roll forward at about 5 mph and brake firmly. It should stop straight</span></label></div>
 </section>
@@ -129,8 +131,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="buy"><label><input type="checkbox" data-id="exhaust"> <span>Start it cold, outdoors. Look and listen for exhaust leaks, above all under the driver and the living space</span></label></div>
 <div data-step data-when="buy"><label><input type="checkbox" data-id="fuel"> <span>Look for fuel leaks and a tank that is not firmly held</span></label></div>
 <div data-step data-when="buy"><label><input type="checkbox" data-id="tread"> <span>Check tread: at least 4/32 inch on the front tires and 2/32 on the rear. Read the date codes too</span></label><a class="link" href="tools/tire-date-code">Tire date code →</a></div>
+<div data-step data-when="buy+!airbrake"><label><input type="checkbox" data-id="hydbuy"> <span>No air brakes? Press the brake pedal down and hold it. It should feel firm, not spongy, and should not sink toward the floor</span></label></div>
 <div data-step data-when="buy+airbrake"><label><input type="checkbox" data-id="airshop"> <span>Have a heavy truck shop check the air brakes before you buy</span></label></div>
-<div data-step data-when="buy"><label><input type="checkbox" data-id="weight"> <span>Find the GVWR on the maker's label near the driver's seat and get the bus weighed. The difference is all you can add: your build, water, gear and people</span></label><a class="link" href="tools/weight-calculator">How to weigh it →</a></div>
+<div data-step data-when="buy"><label><input type="checkbox" data-id="weight"> <span>Find the GVWR on the maker's label, usually near the driver's seat, and get the bus weighed. The difference is all you can add: your build, water, gear and people</span></label><a class="link" href="tools/weight-calculator">How to weigh it →</a></div>
 <div data-step data-when="buy"><label><input type="checkbox" data-id="built"> <span>Already converted? Do the used RV inspection too</span></label><a class="link" href="checklists/inspection">Used RV inspection →</a></div>
 </section>
 <section><h2>Stop it being a school bus</h2>
@@ -139,23 +142,25 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="build+sb"><label><input type="checkbox" data-id="words"> <span>Remove the words School Bus</span></label></div>
 </section>
 <section><h2>Make it a motor home on paper</h2>
-<div data-step data-when="build"><label><input type="checkbox" data-id="list"> <span>Get your state's list of what a motor home must have. Wisconsin and Virginia want at least four built-in systems, such as cooking, water, a toilet, a fridge, heat and 120 volt power</span></label><a class="link" href="checklists/bus#sources">State pages →</a></div>
+<div data-step data-when="build"><label><input type="checkbox" data-id="list"> <span>Get your state's list of what a motor home must have. Wisconsin and Virginia want at least four built-in systems, such as cooking, water, a toilet, a fridge, heat and 120 volt power. In Virginia they must also meet the national fire standard for RVs</span></label><a class="link" href="checklists/bus#sources">State pages →</a></div>
 <div data-step data-when="build"><label><input type="checkbox" data-id="photos"> <span>Photograph the work as you go and keep the receipts, in case your state or insurer asks</span></label></div>
 </section>
 <section><h2>Build it safe</h2>
 <div data-step data-when="build"><label><input type="checkbox" data-id="keepexits"> <span>Build nothing in front of an emergency exit, and test that each one still opens from inside</span></label></div>
 <div data-step data-when="build"><label><input type="checkbox" data-id="side"> <span>Spread the weight side to side, and weigh each axle when you finish</span></label><a class="link" href="tools/weight-calculator">How to weigh it →</a></div>
-<div data-step data-when="build+propane"><label><input type="checkbox" data-id="locker"> <span>Propane tanks go in a compartment sealed off from the inside of the bus and vented to the outside at the top and bottom</span></label></div>
+<div data-step data-when="build+propane"><label><input type="checkbox" data-id="locker"> <span>Propane tank in a compartment: seal it off from the inside of the bus, and vent it to the outside at the top and bottom</span></label></div>
+<div data-step data-when="build+propane"><label><input type="checkbox" data-id="under"> <span>Propane tank under the bus: never ahead of the front axle, and never lower than that axle. Behind the rear axle, never lower than the rear axle or the frame just behind the tank</span></label></div>
+<div data-step data-when="build+propane"><label><input type="checkbox" data-id="shield"> <span>Propane tank within 18 inches of the exhaust, the transmission or a hot engine part: it needs a shield that cannot burn, with air space on both sides</span></label></div>
 <div data-step data-when="build+propane"><label><input type="checkbox" data-id="bumper"> <span>Do not hang a propane tank on the back wall or rear bumper</span></label></div>
 <div data-step data-when="build+propane"><label><input type="checkbox" data-id="spark"> <span>Keep anything that makes a flame or spark out of the propane compartment</span></label></div>
 <div data-step data-when="build+propane"><label><input type="checkbox" data-id="gastest"> <span>Have a propane technician leak test the system before you light anything</span></label><a class="link" href="guides/rv-propane-leak-test">Propane leak test →</a></div>
-<div data-step data-when="build+woodstove"><label><input type="checkbox" data-id="stovefit"> <span>Wood stove: keep the clearances its maker gives and fasten it down</span></label></div>
+<div data-step data-when="build+woodstove"><label><input type="checkbox" data-id="stovefit"> <span>Fit the wood stove the way its maker's manual says, with every clearance it gives</span></label></div>
 <div data-step data-when="build"><label><input type="checkbox" data-id="alarms"> <span>Fit smoke and CO alarms, and a propane alarm if you have gas</span></label></div>
 <div data-step data-when="build"><label><input type="checkbox" data-id="measure"> <span>Measure the finished height, roof gear included, and write it down</span></label></div>
 </section>
 <section><h2>Every drive or every month</h2>
 <div data-step data-when="care+airbrake"><label><input type="checkbox" data-id="cdrain"> <span>Drain the air tanks at the end of each driving day</span></label></div>
-<div data-step data-when="care+dieseleng"><label><input type="checkbox" data-id="cwater"> <span>Drain water from the fuel filter as often as the engine manual says. Prevost lists it as a daily job</span></label></div>
+<div data-step data-when="care+dieseleng"><label><input type="checkbox" data-id="cwater"> <span>Check the fuel water separator, if there is one, as often as the engine manual says</span></label></div>
 <div data-step data-when="care"><label><input type="checkbox" data-id="cexits"> <span>Open and close every emergency exit</span></label></div>
 <div data-step data-when="care+dieselheat"><label><input type="checkbox" data-id="cheater"> <span>Run the diesel air heater every four weeks, even in summer. Never in a closed garage</span></label></div>
 <div data-step data-when="care+woodstove"><label><input type="checkbox" data-id="cflue"> <span>Inspect and clean the wood stove's flue pipe regularly</span></label></div>
@@ -190,18 +195,18 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <ul>
 <li><a class="link" href="https://dmv.ri.gov/sites/g/files/xkgbur556/files/documents/manuals/Section5_Air_Brakes.pdf" target="_blank" rel="noopener">Rhode Island DMV, commercial driver manual, section 5</a>: the air brake checks and their figures, and what to do when the low air warning comes on</li>
 <li><a class="link" href="https://www.oregon.gov/odot/dmv/pages/online_cdl_manual_2/section_5.aspx" target="_blank" rel="noopener">Oregon DMV, commercial driver manual, section 5</a>: draining the air tanks every day, normal pressure and when the parking brake sets itself</li>
-<li><a class="link" href="https://doe.virginia.gov/home/showpublisheddocument/38582/638062016304970000" target="_blank" rel="noopener">Virginia Department of Education, school bus maintenance manual</a>: unlocking every exit before a drive, lug nuts, coolant leaks and frame cracks</li>
+<li><a class="link" href="https://doe.virginia.gov/home/showpublisheddocument/38582/638062016304970000" target="_blank" rel="noopener">Virginia Department of Education, school bus maintenance manual</a>: unlocking every exit before a drive, the brake pedal hold, lug nuts, coolant and frame cracks, and water in the fuel separator</li>
 <li><a class="link" href="https://www.law.cornell.edu/cfr/text/49/571.217" target="_blank" rel="noopener">49 CFR 571.217, bus emergency exits</a>: a school bus not starting with an exit locked</li>
 <li><a class="link" href="https://assets.dps.mn.gov/files/msp/2025-NSTSP-Out-of-Service-Criteria.pdf" target="_blank" rel="noopener">National school bus out-of-service criteria, 2025</a>: the frame, floor, rust, exit, exhaust, fuel and tire faults that take a school bus off the road</li>
 <li><a class="link" href="https://www.nhtsa.gov/sites/nhtsa.gov/files/guideline17-march2009.pdf" target="_blank" rel="noopener">NHTSA, Highway Safety Program Guideline 17</a>: paint, stop arms and lights on a converted school bus, and clear aisles and exits</li>
 <li><a class="link" href="https://wisconsindot.gov/Pages/dmv/vehicles/title-plates/school-bus-conversion.aspx" target="_blank" rel="noopener">Wisconsin DMV, school bus conversion</a>: one state's rules for turning a school bus into a motor home</li>
 <li><a class="link" href="https://www.dmv.virginia.gov/vehicles/title/motor-home" target="_blank" rel="noopener">Virginia DMV, titling a motor home</a>: the four-system rule</li>
-<li><a class="link" href="https://dor.georgia.gov/t-24-bus-motor-home-conversion-affidavit" target="_blank" rel="noopener">Georgia Department of Revenue, bus to motor home form</a>: another state's form, which asks for signs and lights off and a color that is not yellow</li>
+<li><a class="link" href="https://dor.georgia.gov/document/form/t-24-bus-motor-home-conversion-affidavitpdf/download" target="_blank" rel="noopener">Georgia Department of Revenue, bus to motor home form</a>: another state's form (PDF). Section C asks for signs and lights off and a color that is not yellow</li>
 <li><a class="link" href="https://www.fmcsa.dot.gov/registration/commercial-drivers-license/may-state-require-persons-operating-recreational-vehicles" target="_blank" rel="noopener">FMCSA, commercial licenses and RVs</a>: states can require a commercial license for a personal RV</li>
-<li><a class="link" href="https://www.rrc.texas.gov/media/3qhk4xjz/category-m-recreational-vehicle.pdf" target="_blank" rel="noopener">Railroad Commission of Texas, RV propane study guide</a>: where propane tanks can go, quoting NFPA 1192</li>
+<li><a class="link" href="https://www.rrc.texas.gov/media/3qhk4xjz/category-m-recreational-vehicle.pdf" target="_blank" rel="noopener">Railroad Commission of Texas, RV propane study guide</a>: where propane tanks can go, vents and heat shields, quoting NFPA 1192</li>
 <li><a class="link" href="https://issuu.com/cubicminiwoodstoves/docs/operating_manual" target="_blank" rel="noopener">Cubic Mini, wood stove manual</a>: never unattended, alarms, and cleaning the flue</li>
 <li><a class="link" href="https://cdn.shopify.com/s/files/1/0689/1569/1795/files/9032569B_OI_Air_Top_2000_STC.pdf" target="_blank" rel="noopener">Webasto, Air Top 2000 manual</a>: running it every four weeks, off before refueling, never in a closed garage</li>
-<li><a class="link" href="https://www.manualslib.com/manual/2554355/Prevost-H3-41.html?page=88" target="_blank" rel="noopener">Prevost, H3-41 manual</a>: daily tire, coolant and fuel water checks</li>
+<li><a class="link" href="https://www.manualslib.com/manual/2554355/Prevost-H3-41.html?page=88" target="_blank" rel="noopener">Prevost, H3-41 manual</a>: daily tire and coolant checks</li>
 <li><a class="link" href="https://www.fcccbus.com/wp-content/uploads/2018/02/S2-Chassis-Maintenance-Manual.pdf" target="_blank" rel="noopener">Freightliner, S2 bus chassis maintenance manual</a>: coolant additive and air dryer timing</li>
 <li><a class="link" href="https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20352%20%20TITLE/WAC%20352%20-%2032%20%20CHAPTER/WAC%20352%20-%2032%20-010.htm" target="_blank" rel="noopener">Washington State Parks rules, WAC 352-32-010</a>: a converted bus counted as a recreation vehicle</li>
 </ul>

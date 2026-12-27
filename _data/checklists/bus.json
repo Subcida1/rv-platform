@@ -199,8 +199,22 @@
    ]
   },
   {
-   "name": "Air brakes",
+   "name": "Brakes",
    "steps": [
+    {
+     "id": "airbox",
+     "text": "Air pressure gauges on the dash? Tick Air brakes above to see those checks",
+     "when": [
+      "drive+!airbrake"
+     ]
+    },
+    {
+     "id": "hydhold",
+     "text": "Press the brake pedal down and hold it. It should feel firm, not spongy, and should not sink toward the floor",
+     "when": [
+      "drive+!airbrake"
+     ]
+    },
     {
      "id": "chock",
      "text": "Park on level ground and chock the wheels",
@@ -224,7 +238,7 @@
     },
     {
      "id": "airhold",
-     "text": "Press the brake pedal hard and hold it: they should fall no more than 3 psi in a minute",
+     "text": "Press the brake pedal hard and hold it. After the first drop, the gauges should fall no more than 3 psi in a minute",
      "when": [
       "drive+airbrake"
      ]
@@ -245,7 +259,7 @@
     },
     {
      "id": "airfast",
-     "text": "Start the engine. Pressure should climb from 85 to 100 psi within 45 seconds",
+     "text": "Start the engine and hold it at working speed, not idle. Pressure should climb from 85 to 100 psi within 45 seconds. Oversize air tanks can take longer, and buses from before 1975 have their own figure: check the bus maker's manual",
      "when": [
       "drive+airbrake"
      ]
@@ -394,6 +408,13 @@
      ]
     },
     {
+     "id": "hydbuy",
+     "text": "No air brakes? Press the brake pedal down and hold it. It should feel firm, not spongy, and should not sink toward the floor",
+     "when": [
+      "buy+!airbrake"
+     ]
+    },
+    {
      "id": "airshop",
      "text": "Have a heavy truck shop check the air brakes before you buy",
      "when": [
@@ -402,7 +423,7 @@
     },
     {
      "id": "weight",
-     "text": "Find the GVWR on the maker's label near the driver's seat and get the bus weighed. The difference is all you can add: your build, water, gear and people",
+     "text": "Find the GVWR on the maker's label, usually near the driver's seat, and get the bus weighed. The difference is all you can add: your build, water, gear and people",
      "when": [
       "buy"
      ],
@@ -455,7 +476,7 @@
    "steps": [
     {
      "id": "list",
-     "text": "Get your state's list of what a motor home must have. Wisconsin and Virginia want at least four built-in systems, such as cooking, water, a toilet, a fridge, heat and 120 volt power",
+     "text": "Get your state's list of what a motor home must have. Wisconsin and Virginia want at least four built-in systems, such as cooking, water, a toilet, a fridge, heat and 120 volt power. In Virginia they must also meet the national fire standard for RVs",
      "when": [
       "build"
      ],
@@ -496,7 +517,21 @@
     },
     {
      "id": "locker",
-     "text": "Propane tanks go in a compartment sealed off from the inside of the bus and vented to the outside at the top and bottom",
+     "text": "Propane tank in a compartment: seal it off from the inside of the bus, and vent it to the outside at the top and bottom",
+     "when": [
+      "build+propane"
+     ]
+    },
+    {
+     "id": "under",
+     "text": "Propane tank under the bus: never ahead of the front axle, and never lower than that axle. Behind the rear axle, never lower than the rear axle or the frame just behind the tank",
+     "when": [
+      "build+propane"
+     ]
+    },
+    {
+     "id": "shield",
+     "text": "Propane tank within 18 inches of the exhaust, the transmission or a hot engine part: it needs a shield that cannot burn, with air space on both sides",
      "when": [
       "build+propane"
      ]
@@ -528,7 +563,7 @@
     },
     {
      "id": "stovefit",
-     "text": "Wood stove: keep the clearances its maker gives and fasten it down",
+     "text": "Fit the wood stove the way its maker's manual says, with every clearance it gives",
      "when": [
       "build+woodstove"
      ]
@@ -561,7 +596,7 @@
     },
     {
      "id": "cwater",
-     "text": "Drain water from the fuel filter as often as the engine manual says. Prevost lists it as a daily job",
+     "text": "Check the fuel water separator, if there is one, as often as the engine manual says",
      "when": [
       "care+dieseleng"
      ]
@@ -717,7 +752,7 @@
   [
    "https://doe.virginia.gov/home/showpublisheddocument/38582/638062016304970000",
    "Virginia Department of Education, school bus maintenance manual",
-   "unlocking every exit before a drive, lug nuts, coolant leaks and frame cracks"
+   "unlocking every exit before a drive, the brake pedal hold, lug nuts, coolant and frame cracks, and water in the fuel separator"
   ],
   [
    "https://www.law.cornell.edu/cfr/text/49/571.217",
@@ -745,9 +780,9 @@
    "the four-system rule"
   ],
   [
-   "https://dor.georgia.gov/t-24-bus-motor-home-conversion-affidavit",
+   "https://dor.georgia.gov/document/form/t-24-bus-motor-home-conversion-affidavitpdf/download",
    "Georgia Department of Revenue, bus to motor home form",
-   "another state's form, which asks for signs and lights off and a color that is not yellow"
+   "another state's form (PDF). Section C asks for signs and lights off and a color that is not yellow"
   ],
   [
    "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/may-state-require-persons-operating-recreational-vehicles",
@@ -757,7 +792,7 @@
   [
    "https://www.rrc.texas.gov/media/3qhk4xjz/category-m-recreational-vehicle.pdf",
    "Railroad Commission of Texas, RV propane study guide",
-   "where propane tanks can go, quoting NFPA 1192"
+   "where propane tanks can go, vents and heat shields, quoting NFPA 1192"
   ],
   [
    "https://issuu.com/cubicminiwoodstoves/docs/operating_manual",
@@ -772,7 +807,7 @@
   [
    "https://www.manualslib.com/manual/2554355/Prevost-H3-41.html?page=88",
    "Prevost, H3-41 manual",
-   "daily tire, coolant and fuel water checks"
+   "daily tire and coolant checks"
   ],
   [
    "https://www.fcccbus.com/wp-content/uploads/2018/02/S2-Chassis-Maintenance-Manual.pdf",
