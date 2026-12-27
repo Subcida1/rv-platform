@@ -20,7 +20,7 @@ window.RV_LISTINGS_TN = [
  {  "n": "Ricky's RV Repair",  "c": "Sevierville, TN",  "p": "(865) 908-3245",  "u": "https://www.rickysrv.com/",  "t": "both",  "e": true,  "r": false,  "d": "Ricky's RV Repair serves Sevierville with three roomy service bays and three bright-yellow mobile repair trucks. The shop performs RV repairs and also stocks the area's biggest selection of RV parts, accessories, and appliances. It offers after-hours repairs and will store a vehicle in a secure fenced lot if overnight repairs are necessary.",  "g": [
    "mobile tech",
    "service center"
-  ],  "base": "sevierville",  "areas": [],  "region": null,  "spec": null,  "reg": "knoxville-east-tn",  "id": "biz-bf5792ae46"
+  ],  "base": "sevierville",  "areas": [],  "region": null,  "spec": null,  "reg": "knoxville-east-tn",  "seen": "Dec 2026",  "id": "biz-bf5792ae46"
  },
  {  "n": "Unlimited RV",  "c": "Knoxville, TN",  "p": "(865) 200-4162",  "u": "https://www.unlimitedrvtn.com/repair-and-parts/",  "t": "both",  "e": false,  "r": false,  "d": "Unlimited RV is an RV repair shop in Knoxville with mobile service available in Sevier County. Its certified technicians repair RV roofs, appliances, electrical systems, cabinetry, and advanced solar systems. The shop says it honors most extended warranties and works on camper vans, travel trailers, motorhomes, fifth wheels, and toy haulers.",  "g": [
    "mobile tech",
@@ -30,11 +30,11 @@ window.RV_LISTINGS_TN = [
    "sevierville",
    "pigeon forge",
    "gatlinburg"
-  ],  "region": null,  "spec": null,  "reg": "knoxville-east-tn",  "id": "biz-3b2b6f6639"
+  ],  "region": null,  "spec": null,  "reg": "knoxville-east-tn",  "seen": "Dec 2026",  "id": "biz-3b2b6f6639"
  },
  {  "n": "RV Lifeline Mobile Repair",  "c": "Sevierville, TN",  "p": "(865) 809-2626",  "u": "https://www.rvlifeline.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Lifeline Mobile Repair is a retired-military, veteran-owned mobile RV repair service that comes to the customer. Its service area is an hour radius around Sevierville, Tennessee. The technician works on most of the major systems of an RV, including plumbing, electrical, heating and air, leveling, slides, axles, wheels, and brakes.",  "g": [
    "mobile tech"
-  ],  "base": "sevierville",  "areas": [],  "region": "an hour radius around Sevierville, Tennessee",  "spec": null,  "reg": "knoxville-east-tn",  "id": "biz-c64d08d1ca"
+  ],  "base": "sevierville",  "areas": [],  "region": "an hour radius around Sevierville, Tennessee",  "spec": null,  "reg": "knoxville-east-tn",  "seen": "Dec 2026",  "id": "biz-c64d08d1ca"
  },
  {  "n": "Adams' RV Repair",  "c": "Strawberry Plains, TN",  "p": "(865) 307-5521",  "u": "https://adamsrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Adams' RV Repair is a family owned and operated mobile RV service covering Knoxville and surrounding areas. It repairs AC and furnace, roofing, electrical, and plumbing systems, and services any type of RV, motor home, travel trailer, 5th wheel, horse trailer, and toy hauler. Technicians come to the customer, and the business is based in Strawberry Plains.",  "g": [
    "mobile tech"
@@ -47,7 +47,7 @@ window.RV_LISTINGS_TN = [
    "maryville",
    "dandridge",
    "jefferson city"
-  ],  "region": null,  "spec": null,  "reg": "knoxville-east-tn",  "id": "biz-1928c25765"
+  ],  "region": null,  "spec": null,  "reg": "knoxville-east-tn",  "seen": "Dec 2026",  "id": "biz-1928c25765"
  },
  {  "n": "Shelburne RV",  "c": "Cleveland, TN",  "p": "(423) 479-3627",  "u": "https://shelburnerv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Shelburne RV is a repair facility located in Cleveland, TN. It offers repairs in plumbing, HVAC, refrigeration, roofing, flooring, slide-out, and basement a/c, and it also carries RV supplies, accessories, and parts. Customers can drop off their unit Monday through Friday from 8 am to 5 pm without an appointment.",  "g": [
    "service center"
@@ -55,15 +55,15 @@ window.RV_LISTINGS_TN = [
  },
  {  "n": "On-Seitz RV Repair",  "c": "Cleveland, TN",  "p": "(423) 504-8340",  "u": "https://onseitzrvrepair.wixsite.com/onsite",  "t": "mobile",  "e": true,  "r": false,  "d": "On-Seitz RV Repair provides mobile RV and camper repair services, proudly serving Cleveland, TN and surrounding areas. Its on-site specialists handle awnings, HVAC, electrical systems, and water and filtration work. The company says it does not repair engines, transmissions, or other drivetrain issues outside of regular maintenance or fluid changes, and it offers 24 hour emergency service.",  "g": [
    "mobile tech"
-  ],  "base": "cleveland",  "areas": [],  "region": null,  "spec": "we do not repair engines, transmissions, or other drivetrain issues outside of regular maintenance, or fluid changes",  "reg": "chattanooga-tn",  "id": "biz-c3fe1afe83"
+  ],  "base": "cleveland",  "areas": [],  "region": null,  "spec": "we do not repair engines, transmissions, or other drivetrain issues outside of regular maintenance, or fluid changes",  "reg": "chattanooga-tn",  "seen": "Dec 2026",  "id": "biz-c3fe1afe83"
  },
  {  "n": "Millard Mobile RV Service",  "c": "Dayton, TN",  "p": "423-285-3333",  "u": "https://www.millardmobilervservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Millard Mobile RV Service is a mobile RV repair service that comes to the customer, serving Eastern and Middle Tennessee. It offers air conditioning repair, electrical repair, and plumbing repair. The business is run by James Millard, an RVTI Certified RV Tech, and it offers 24 Hour Emergency Service rates.",  "g": [
    "mobile tech"
-  ],  "base": "dayton",  "areas": [],  "region": "Eastern and Middle Tennessee",  "spec": "We do not do warranty or insurance work.",  "reg": "chattanooga-tn",  "id": "biz-fad1f0d5fa"
+  ],  "base": "dayton",  "areas": [],  "region": "Eastern and Middle Tennessee",  "spec": "We do not do warranty or insurance work.",  "reg": "chattanooga-tn",  "seen": "Dec 2026",  "id": "biz-fad1f0d5fa"
  },
  {  "n": "Mountain Man Mobile RV Services",  "c": "Chattanooga, TN",  "p": "(423) 584-4177",  "u": "https://www.mountainmanmobilervservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mountain Man Mobile RV Services provides on-site mobile RV repair for owners within 125 miles of Chattanooga, Tennessee. The business focuses on RV roof repair and RV AC repair, and also handles mechanical and electrical issues at the campsite or driveway. Service is by appointment.",  "g": [
    "mobile tech"
-  ],  "base": "chattanooga",  "areas": [],  "region": "within a 125-mile radius of Chattanooga, Tennessee",  "spec": null,  "reg": "chattanooga-tn",  "id": "biz-0016d51c22"
+  ],  "base": "chattanooga",  "areas": [],  "region": "within a 125-mile radius of Chattanooga, Tennessee",  "spec": null,  "reg": "chattanooga-tn",  "seen": "Dec 2026",  "id": "biz-0016d51c22"
  },
  {  "n": "Camper John's RV Service & Repairs",  "c": "McMinnville, TN",  "p": "(615) 489-9065",  "u": "https://camperjohnsrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Camper John's RV Service & Repairs is a 100% mobile RV repair service based in McMinnville, TN, serving 35+ counties across Middle and East Tennessee. The technician handles roof leaks, AC and heating, electrical, plumbing and water heaters, slide-out repair, winterization, and pre-purchase or pre-trip inspections. Repairs are done at the customer's home, campsite, or roadside.",  "g": [
    "mobile tech"
@@ -74,7 +74,7 @@ window.RV_LISTINGS_TN = [
    "hendersonville",
    "clarksville",
    "crossville"
-  ],  "region": "Middle and East Tennessee",  "spec": null,  "reg": "plateau-tn",  "id": "biz-94cfe92060"
+  ],  "region": "Middle and East Tennessee",  "spec": null,  "reg": "plateau-tn",  "seen": "Dec 2026",  "id": "biz-94cfe92060"
  },
  {  "n": "Northgate Parts",  "c": "Hixson, TN",  "p": "423-870-1515",  "u": "https://www.northgateparts.com/rv-service-center",  "t": "center",  "e": false,  "r": false,  "d": "Northgate Parts runs an RV service center in Hixson, TN, serving Chattanooga. Its team of trained RV service and repair technicians handles warranty repair, maintenance, parts installation, and repair of appliances, electrical, plumbing, HVAC, generators, and roof seals. The shop also offers RV collision repair including fiberglass damage, roof repair and replacement, and windshield replacement.",  "g": [
    "service center",
@@ -87,11 +87,11 @@ window.RV_LISTINGS_TN = [
    "nashville",
    "hermitage",
    "goodlettsville"
-  ],  "region": null,  "spec": null,  "reg": "nashville-tn",  "id": "biz-af40b484bc"
+  ],  "region": null,  "spec": null,  "reg": "nashville-tn",  "seen": "Dec 2026",  "id": "biz-af40b484bc"
  },
  {  "n": "ASAP Mobile RV & Marine Repair",  "c": "Nashville, TN",  "p": "(615) 600-2081",  "u": "https://nashvillervservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "ASAP Mobile RV & Marine Repair provides RV and marine repair, serving Nashville, TN and the surrounding areas. Featured services include RV service, camper repair, and emergency roadside service. Other specializations include water damage repair, electrical troubleshooting, awning service, RV winterizing, RV installation, and RV generator service.",  "g": [
    "mobile tech"
-  ],  "base": "nashville",  "areas": [],  "region": null,  "spec": null,  "reg": "nashville-tn",  "id": "biz-0de793557d"
+  ],  "base": "nashville",  "areas": [],  "region": null,  "spec": null,  "reg": "nashville-tn",  "seen": "Dec 2026",  "id": "biz-0de793557d"
  },
  {  "n": "Moses RV Repair, LLC",  "c": "Arlington, TN",  "p": "(901) 825-8786",  "u": "https://www.mosesrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Moses RV Repair, LLC is an RV repair shop at 6055 Airline Road in Arlington, Tennessee. Services include axle and spring repairs, roof replacement, sealing and leak repairs, floor replacement, and air conditioner and furnace replacement and repairs. It also helps with insurance claims and extended warranty repairs.",  "g": [
    "rv repair shop"
@@ -105,7 +105,7 @@ window.RV_LISTINGS_TN = [
    "sevierville",
    "pigeon forge",
    "gatlinburg"
-  ],  "region": null,  "spec": null,  "reg": "knoxville-east-tn",  "id": "biz-4028e057d5"
+  ],  "region": null,  "spec": null,  "reg": "knoxville-east-tn",  "seen": "Dec 2026",  "id": "biz-4028e057d5"
  },
  {  "n": "Sunset Mobile RV Repair",  "c": "Johnson City, TN",  "p": "423-430-9443",  "u": "https://www.mobilervrepairservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Sunset Mobile RV Repair is a family-owned mobile RV repair business serving Johnson City, Kingsport, Bristol, and surrounding areas. It diagnoses, repairs, replaces, or modifies RV electrical, plumbing, air conditioning, furnace, water heater, refrigerator, awning, slide-out, roof, brakes, and bearing components. The company says it honors most RV extended warranties.",  "g": [
    "mobile tech"
@@ -113,7 +113,7 @@ window.RV_LISTINGS_TN = [
    "johnson city",
    "kingsport",
    "bristol"
-  ],  "region": null,  "spec": null,  "reg": "tricities-tn",  "id": "biz-de4720724d"
+  ],  "region": null,  "spec": null,  "reg": "tricities-tn",  "seen": "Dec 2026",  "id": "biz-de4720724d"
  },
  {  "n": "Crowder RV",  "c": "Johnson City, TN",  "p": "423.282.5011",  "u": "https://www.crowderrv.com/we-repair-your-travel-trailer-fifth-wheel-rv--service",  "t": "center",  "e": false,  "r": false,  "d": "Crowder RV runs a service department in Johnson City, TN with a staff of 5 full time technicians. It services and repairs most major brands of RV appliances, and its body shop handles most major accident rebuilds along with complete rubber roof installation. The department says it accommodates any problem with a travel trailer, fifth wheel, or motorhome except chassis work.",  "g": [
    "service center",
@@ -128,11 +128,11 @@ window.RV_LISTINGS_TN = [
    "kingsport",
    "johnson city",
    "blountville"
-  ],  "region": "Tri-Cities TN/VA region",  "spec": null,  "reg": "tricities-tn",  "id": "biz-1f14747321"
+  ],  "region": "Tri-Cities TN/VA region",  "spec": null,  "reg": "tricities-tn",  "seen": "Dec 2026",  "id": "biz-1f14747321"
  },
  {  "n": "RVNurse",  "c": "Kingsport, TN",  "p": "423-397-2266",  "u": "https://rvnurse.godaddysites.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RVNurse offers on-the-spot RV repairs completed by NRVTA Certified Repair Technicians, as well as RV parts and accessories. It serves the Tri-Cities TN and surrounding areas from Kingsport, and also serves Lake County, Florida from November through March. The business also helps with RV repairs, remodeling, and upgrades.",  "g": [
    "mobile tech"
-  ],  "base": "kingsport",  "areas": [],  "region": "Tri-Cities TN and Surrounding Areas",  "spec": null,  "reg": "tricities-tn",  "id": "biz-f3338354f5"
+  ],  "base": "kingsport",  "areas": [],  "region": "Tri-Cities TN and Surrounding Areas",  "spec": "Also works in Lake County, Florida, November through March. Ask where they are when you call.",  "reg": "tricities-tn",  "seen": "Dec 2026",  "id": "biz-f3338354f5"
  },
  {  "n": "Rocky Valley RV",  "c": "Dandridge, TN",  "p": "865-205-5784",  "u": "https://www.rockyvalleyrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Rocky Valley RV is a full service shop in Dandridge, TN, servicing A/C's to full roof rebuilds. Its service center offers comprehensive in-shop diagnostics, structural repairs, and specialized maintenance for all classes of RV's. The business says it serves Douglas Lake, Jefferson County, and the Lakeway Area, and it offers Saturday drop-off and pick-up hours.",  "g": [
    "service center"
@@ -186,7 +186,7 @@ window.RV_LISTINGS_TN = [
  },
  {  "n": "Ralphs Mobile RV Repair",  "c": "Jackson, TN",  "p": "731-467-3049",  "u": "https://ralphsmobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Ralphs Mobile RV Repair provides mobile RV repairs in Jackson, TN, and nearby areas in West Tennessee. The business says it is committed to ensuring the RV is fixed the first time and running smoothly before leaving. It says it can do emergencies, and it does not work on generators.",  "g": [
    "mobile tech"
-  ],  "base": "jackson",  "areas": [],  "region": "West Tennessee",  "spec": "I do NOT work on Generators!",  "reg": "memphis-tn",  "id": "biz-cdb37f09ad"
+  ],  "base": "jackson",  "areas": [],  "region": "West Tennessee",  "spec": "I do NOT work on Generators!",  "reg": "memphis-tn",  "seen": "Dec 2026",  "id": "biz-cdb37f09ad"
  },
  {  "n": "Nashville Mobile RV Repair and Service",  "c": "Nashville, TN",  "p": "(629) 266-7377",  "u": "https://nashvillemobilervrepairandservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Nashville Mobile RV Repair and Service delivers on-site RV repairs in Nashville, TN and surrounding Middle Tennessee areas. The business repairs AC problems, electrical faults, water leaks, generator failures, slide-out issues, water heaters, roof leaks, and appliances, and it also does winterization and inspections. It offers emergency and same-day mobile RV repair and is open 24/7.",  "g": [
    "mobile tech"
@@ -200,11 +200,11 @@ window.RV_LISTINGS_TN = [
    "gallatin",
    "murfreesboro",
    "lebanon"
-  ],  "region": "Middle Tennessee",  "spec": null,  "reg": "nashville-tn",  "id": "biz-d56c3bccbf"
+  ],  "region": "Middle Tennessee",  "spec": null,  "reg": "nashville-tn",  "seen": "Dec 2026",  "id": "biz-d56c3bccbf"
  },
  {  "n": "Nashville Mobile RV Repair",  "c": "Nashville, TN",  "p": "(629) 302-4948",  "u": "https://nashvillemobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Nashville Mobile RV Repair provides mobile RV repair around Nashville and Middle Tennessee, coming to the driveway, campsite, or storage lot. The business covers exterior and water protection, comfort and appliances, and mechanical and electrical systems. It diagnoses the problem and makes a repair plan without requiring a tow.",  "g": [
    "mobile tech"
-  ],  "base": "nashville",  "areas": [],  "region": "Nashville and Middle Tennessee",  "spec": null,  "reg": "nashville-tn",  "id": "biz-64ae2d9ed7"
+  ],  "base": "nashville",  "areas": [],  "region": "Nashville and Middle Tennessee",  "spec": null,  "reg": "nashville-tn",  "seen": "Dec 2026",  "id": "biz-64ae2d9ed7"
  },
  {  "n": "Interstate Repair Service",  "c": "Knoxville, TN",  "p": "(865) 637-4986",  "u": "https://interstaterepairservice.com/emergency-roadside-service-knoxville-tn/mobile-repair-service/mobile-rv-repair/",  "t": "both",  "e": false,  "r": true,  "d": "Interstate Repair Service provides mobile RV repair in Knoxville and surrounding counties, with a shop at 2208 Thorngrove Pike. The team says it can handle electrical troubles, brake issues, and a problem with the engine, and it can tow a vehicle to its shop for more extensive care. It serves Knox, Sevier, Grainger, Blount, Loudon, Cocke, Hamblen, Campbell, Anderson, and Jefferson counties.",  "g": [
    "mobile tech",
@@ -225,7 +225,7 @@ window.RV_LISTINGS_TN = [
    "jefferson city",
    "dandridge",
    "rocky top"
-  ],  "region": null,  "spec": null,  "reg": "knoxville-east-tn",  "id": "biz-6ee0a5ce40"
+  ],  "region": null,  "spec": null,  "reg": "knoxville-east-tn",  "seen": "Dec 2026",  "id": "biz-6ee0a5ce40"
  },
  {  "n": "Steadfast RV Service",  "c": "Hendersonville, TN",  "p": "615-415-5757",  "u": "https://steadfastrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Steadfast RV Service provides certified RV inspections and mobile RV repair in Hendersonville, TN and Middle Tennessee. Its mobile technician service handles appliance repair, A/C repair or replacement, electrical and plumbing repair, furnace, wheel bearing repacking, winterization, roof resealing, windows and doors, and awnings. It offers pre-purchase and annual RV inspections.",  "g": [
    "mobile tech"
@@ -236,17 +236,17 @@ window.RV_LISTINGS_TN = [
    "mount juliet",
    "lebanon",
    "franklin"
-  ],  "region": "Middle Tennessee",  "spec": null,  "reg": "nashville-tn",  "id": "biz-119fba8b72"
+  ],  "region": "Middle Tennessee",  "spec": null,  "reg": "nashville-tn",  "seen": "Dec 2026",  "id": "biz-119fba8b72"
  },
  {  "n": "Mobile RV Tech Chattanooga",  "c": "Collegedale, TN",  "p": "(423) 653-6860",  "u": "https://mobilervtechchattanooga.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV Tech Chattanooga provides on-site mobile RV repair, maintenance, and diagnostics in Chattanooga, TN and surrounding areas. It works on most RV makes and models, including travel trailers, fifth wheels, and motorhomes. Services include electrical repair, HVAC system checks, roof inspections and resealing, water heaters and plumbing repairs, furnace repair, slide-out system repairs, awning replacements, and winterizations.",  "g": [
    "mobile tech"
   ],  "base": "collegedale",  "areas": [
    "chattanooga"
-  ],  "region": null,  "spec": null,  "reg": "chattanooga-tn",  "id": "biz-9a4ca24d9a"
+  ],  "region": null,  "spec": null,  "reg": "chattanooga-tn",  "seen": "Dec 2026",  "id": "biz-9a4ca24d9a"
  },
  {  "n": "Mister RV Service",  "c": "Portland, TN",  "p": "(615) 504-0641",  "u": "https://www.misterrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mister RV Service offers mobile RV repair and installation services in and around Nashville, Tennessee. It provides maintenance and repair service for all RV systems on every make and model, and it welcomes warranty repairs and insurance claims. The family owned business also offers restoration services and RV storage from its Portland, TN location.",  "g": [
    "mobile tech"
-  ],  "base": "portland",  "areas": [],  "region": "Greater Nashville Area",  "spec": null,  "reg": "nashville-tn",  "id": "biz-efdb2baa3c"
+  ],  "base": "portland",  "areas": [],  "region": "Greater Nashville Area",  "spec": null,  "reg": "nashville-tn",  "seen": "Dec 2026",  "id": "biz-efdb2baa3c"
  },
  {  "n": "Nations RV",  "c": "Lyles, TN",  "p": "(615) 627-2323",  "u": "https://www.nationsrvtn.com/services/rv-collision-repair",  "t": "center",  "e": false,  "r": false,  "d": "Nations RV handles all types of RV and camper body repair in Middle Tennessee, from minor dents to full collision rebuilds. Its services include structural damage repair, roof, sidewall and floor replacement, paint and fiberglass restoration, awning, seal and trim replacement, and aluminum and gelcoat repairs. The shop says it works directly with all insurance companies.",  "g": [
    "body shop"

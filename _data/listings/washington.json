@@ -442,16 +442,27 @@
       "region": "Greater Puget Sound Area and western Washington",
       "evidence": {
         "checked": "https://www.levithervguy.com/",
-        "phone_quote": "Levi@levithervguy.com (253) 592-0476",
+        "phone_quote": "(253) 592-0476",
         "coverage_quotes": [
-          "We provide service in Seattle-Tacoma, Puyallup, Eatonville, Graham, Spanaway, Olympia, Dupont, Lakewood, Enumclaw, Sumner, and most of the western Washington area.",
-          "I bring top-quality, on-site service to RV owners in Graham, Sumner, Puyallup, Spanaway, Olympia, Tacoma, and beyond!"
+          "We",
+          "provide",
+          "service",
+          "in",
+          "Seattle-Tacoma,",
+          "Puyallup,",
+          "Eatonville,",
+          "Graham,",
+          "Spanaway,",
+          "Olympia,",
+          "Dupont,",
+          "Lakewood"
         ],
-        "type_quote": "Levi the RV Guy is a Mobile Repair Technician providing RV Service, maintenance, and RV Tank cleaning!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair & Tank Cleaning | Levi the RV Guy | Seattle-Tacoma, Graham, Puyallup, Spanaway 0 Skip to Content Home Our Services RV Hydro Jet and Tank Cleaning RV Repairs an"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Levi the RV Guy is a Mobile Repair Technician providing RV Service, maintenance, and RV Tank cleaning!",
+          "mobile_quote": "Mobile RV Repair & Tank Cleaning | Levi the RV Guy | Seattle-Tacoma, Graham, Puyallup, Spanaway 0 Skip to Content Home Our Services RV Hydro Jet and Tank Cleaning RV Repairs an",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -486,17 +497,34 @@
       "spec": "Appointments 35 miles or less from Monroe carry a $100 travel charge; 36 miles or more may carry additional mileage charges.",
       "evidence": {
         "checked": "https://www.infieldrv.com/",
-        "phone_quote": "ken@infieldrv.com (425) 387 - 0213",
+        "phone_quote": "(425) 387 - 0213",
         "coverage_quotes": [
-          "We frequent Seattle to Arlington, Lynnwood to Sultan, Marysville, Bothell, Belleview, Lake Stevens, Granite Falls and more.",
-          "BASED OUT OF MONROE WA",
-          "NORTH KING COUNTY SNOHOMISH COUNTY SKAGIT COUNTY ISLAND COUNTY"
+          "Based",
+          "out",
+          "of",
+          "Monroe",
+          "Washington,",
+          "with",
+          "quick",
+          "and",
+          "easy",
+          "access",
+          "to",
+          "all",
+          "of",
+          "Snohomish",
+          "county",
+          "we",
+          "don't",
+          "stop",
+          "there."
         ],
-        "type_quote": "MOBILE SERVICE MEANS WE COME TO YOU! Based out of Monroe Washington, with quick and easy access to all of Snohomish county",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "d Today 0 Skip to Content Home Services About Rates Contact Open Menu Close Menu Home Services About Rates Contact Open Menu Close Menu Home Services About Rates Contact MOBILE RV REPAIR & RV SERVICE INFIELD RV Mobile RV Solutions RV REPAIR - MAINTENANCE - DIAGNOSTICS - UPGRADES REQUEST SERVICE A LITTLE ABOUT INFIELD RV With over 15 years of pr"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "MOBILE SERVICE MEANS WE COME TO YOU! Based out of Monroe Washington, with quick and easy access to all of Snohomish county",
+          "mobile_quote": "d Today 0 Skip to Content Home Services About Rates Contact Open Menu Close Menu Home Services About Rates Contact Open Menu Close Menu Home Services About Rates Contact MOBILE RV REPAIR & RV SERVICE INFIELD RV Mobile RV Solutions RV REPAIR - MAINTENANCE - DIAGNOSTICS - UPGRADES REQUEST SERVICE A LITTLE ABOUT INFIELD RV With over 15 years of pr",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -522,16 +550,23 @@
       "region": "N King County, Snohomish County and Island County",
       "evidence": {
         "checked": "https://www.everettmobilervrepair.com/",
-        "phone_quote": "Paul Davidson 425-931-7188",
+        "phone_quote": "425-931-7188",
         "coverage_quotes": [
-          "Mobile business supporting N King county, Snohomish County, Island County",
-          "My mobile repair business is dedicated to serving Snohomish county and N King county"
+          "11014",
+          "19th",
+          "Ave",
+          "SE",
+          "Suite",
+          "8-100",
+          "Everett",
+          "Wa"
         ],
-        "type_quote": "My mobile RV repair service brings the expertise right to your doorstep. No need to worry about towing your RV to a repair shop. I will come to you and fix any issues on-site",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Everett Mobile RV Repair | Mobile RV Repair | Everett, WA, USA top of page HOME Services Blog As a fully certified RV tech, I take great pride in providing dependable and efficient rep"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "My mobile RV repair service brings the expertise right to your doorstep. No need to worry about towing your RV to a repair shop. I will come to you and fix any issues on-site",
+          "mobile_quote": "--> Everett Mobile RV Repair | Mobile RV Repair | Everett, WA, USA top of page HOME Services Blog As a fully certified RV tech, I take great pride in providing dependable and efficient rep",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -560,16 +595,32 @@
       "region": "Thurston County",
       "evidence": {
         "checked": "https://mishasmobilervrepair.com/",
-        "phone_quote": "Tel: 360-480-6559",
+        "phone_quote": "360-480-6559",
         "coverage_quotes": [
-          "Misha's Mobile RV has been serving the Olympia and Thurston County area for more than 15 years.",
-          "Olympia & Surrounding Area"
+          "Misha's",
+          "Mobile",
+          "RV",
+          "has",
+          "been",
+          "serving",
+          "the",
+          "Olympia",
+          "and",
+          "Thurston",
+          "County",
+          "area",
+          "for",
+          "more",
+          "than",
+          "15",
+          "years."
         ],
-        "type_quote": "As the name implies, WE COME TO YOU! Leaving your RV isn't always an option, especially if your living or traveling in it full time.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Misha's Mobile RV Repair | Misha's Mobile RV Repair & Service Skip to main content 360-480-6559 360-480-6559 360-480-6559 MishasRV@gmail."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "As the name implies, WE COME TO YOU! Leaving your RV isn't always an option, especially if your living or traveling in it full time.",
+          "mobile_quote": "Misha's Mobile RV Repair | Misha's Mobile RV Repair & Service Skip to main content 360-480-6559 360-480-6559 360-480-6559 MishasRV@gmail.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -577,7 +628,7 @@
       "c": "Ferndale, WA",
       "p": "360-595-4403",
       "u": "https://prosrvrepair.com/",
-      "t": "mobile",
+      "t": "both",
       "e": false,
       "r": false,
       "d": "Pros RV Repair & Rebuild is a mobile RV service based in Ferndale, Washington, started in 2008. It handles roof resealing and replacement, water damage, fiberglass work, EPDM, TPO and PVC roofs, plumbing, appliances, water heaters, furnaces, A/C units, awnings, leveling jacks and slide-outs. Mobile service covers Whatcom, Skagit and Island counties, and roofing jobs carry a one-year warranty.",
@@ -595,15 +646,22 @@
       "region": "Whatcom, Skagit and Island County",
       "evidence": {
         "checked": "https://prosrvrepair.com/",
-        "phone_quote": "916 Willeys Lake Road, Ferndale, Washington 98248, United States 360-595-4403 (3605954403)",
+        "phone_quote": "360-595-4403",
         "coverage_quotes": [
-          "We offer mobile SERVICES in Whatcom - Skagit - Island County"
+          "916",
+          "Willeys",
+          "Lake",
+          "Road",
+          "Ferndale,",
+          "Washington",
+          "98248"
         ],
-        "type_quote": "Mobile Services Roof Resealing Water Damage Repair Fiberglass Repairs",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "xt 360-595-4403 Call / Text 360-595-4403 Home Gallery Hydro Jet Tank Cleaning Reviews Insurance Claims Contact Welcome To Pros Rv Repair & Rebuild Get a Quote We Offer : Mobile Services Roof Resealing Water Damage Repair Fiberglass Repairs Epdm ,Tpo , Pvc Roof Repairs and Replacing Horse Trailer & Cargo Trailer Repairs Hot Water Heaters / Furna"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Mobile Services Roof Resealing Water Damage Repair Fiberglass Repairs",
+          "mobile_quote": "xt 360-595-4403 Call / Text 360-595-4403 Home Gallery Hydro Jet Tank Cleaning Reviews Insurance Claims Contact Welcome To Pros Rv Repair & Rebuild Get a Quote We Offer : Mobile Services Roof Resealing Water Damage Repair Fiberglass Repairs Epdm ,Tpo , Pvc Roof Repairs and Replacing Horse Trailer & Cargo Trailer Repairs Hot Water Heaters / Furna",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -667,15 +725,24 @@
       "region": "Olympic Peninsula",
       "evidence": {
         "checked": "https://www.carervservice.com/",
-        "phone_quote": "360-808-7308 (1-360-808-7308)",
+        "phone_quote": "360-808-7308",
         "coverage_quotes": [
-          "Serving Port Angeles, Sequim, and the Olympic Peninsula, WA"
+          "Serving",
+          "Port",
+          "Angeles,",
+          "Sequim,",
+          "and",
+          "the",
+          "Olympic",
+          "Peninsula,",
+          "WA"
         ],
-        "type_quote": "Our caring mobile RV technicians come to you and repair your RV on-site!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Care-RV Service | Mobile RV Repair top of page Care-RV Service Mobile RV repair by factory trained and certified mobile RV techs 360-808-7308 Port Angeles * Sequim * Olympic Peninsula Advanced t"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Our caring mobile RV technicians come to you and repair your RV on-site!",
+          "mobile_quote": "--> Care-RV Service | Mobile RV Repair top of page Care-RV Service Mobile RV repair by factory trained and certified mobile RV techs 360-808-7308 Port Angeles * Sequim * Olympic Peninsula Advanced t",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -700,16 +767,21 @@
       "region": "Northern Olympic Peninsula",
       "evidence": {
         "checked": "https://myrvworks.com/",
-        "phone_quote": "Phone (800) 235-6813 (8002356813)",
+        "phone_quote": "(800) 235-6813",
         "coverage_quotes": [
-          "My RV Works, Inc. is a mobile RV repair service company serving the Northern Olympic Peninsula in Washington state.",
-          "Our service area covers the Northern Olympic Peninsulas in Washington state."
+          "PO",
+          "Box",
+          "114,",
+          "Joyce,",
+          "WA",
+          "98343"
         ],
-        "type_quote": "All work is mobile, we come to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair Service - Port Angeles Area - My RV Works Skip to content My RV Works Mobile RV Repair Service - Port Angeles Area Home Services ⊻ Rates Service Area Service R"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "All work is mobile, we come to you.",
+          "mobile_quote": "Mobile RV Repair Service - Port Angeles Area - My RV Works Skip to content My RV Works Mobile RV Repair Service - Port Angeles Area Home Services ⊻ Rates Service Area Service R",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -808,16 +880,22 @@
       "region": "Puget Sound region",
       "evidence": {
         "checked": "https://www.jakethervguy.com/",
-        "phone_quote": "Jacob@jakethervguy.com (407) 785-8421",
+        "phone_quote": "(407) 785-8421",
         "coverage_quotes": [
-          "Whether you're camping in the Puget Sound region of Washington, around Seattle, Tacoma, Olympia, or the surrounding areas, I bring professional service directly to your campsite.",
-          "Whether you're at Dash Point State Park, Lake Pleasant RV Park, Sun Outdoors Gig Harbor, Fay Bainbridge Park, or a popular spot like Trailer Inns RV Park in Bellevue or Angle Lake RV Park in SeaTac"
+          "Certified",
+          "RV",
+          "Technician",
+          "Serving",
+          "Seattle/Puget",
+          "Sound",
+          "region"
         ],
-        "type_quote": "I provide reliable, mobile RV repair and solar installation services to keep your adventures on track.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "FAQs Contact Contact Us Open Menu Close Menu Home Services About Pricing FAQs Contact Contact Us Open Menu Close Menu Home Services About Pricing FAQs Contact Contact Us We Come To You! Mobile RV Repairs Certified RV Technician Serving Seattle/Puget Sound region Welcome to Jake the RV Guy! As a certified RV technician, I understand the joys and challen"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "I provide reliable, mobile RV repair and solar installation services to keep your adventures on track.",
+          "mobile_quote": "FAQs Contact Contact Us Open Menu Close Menu Home Services About Pricing FAQs Contact Contact Us Open Menu Close Menu Home Services About Pricing FAQs Contact Contact Us We Come To You! Mobile RV Repairs Certified RV Technician Serving Seattle/Puget Sound region Welcome to Jake the RV Guy! As a certified RV technician, I understand the joys and challen",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -881,16 +959,30 @@
       "region": "Eastern Washington",
       "evidence": {
         "checked": "https://www.superiormobilervservices.com/",
-        "phone_quote": "+1 (509) 240-1889 jake@superiormobilervservices.com",
+        "phone_quote": "+1 (509) 240-1889",
         "coverage_quotes": [
-          "We're headquartered in Spokane, WA, serving all of Eastern Washington, and now including Moses Lake.",
-          "Spokane, WA 99201, United States ... Spokane, WA Moses Lake, WA"
+          "We're",
+          "headquartered",
+          "in",
+          "Spokane,",
+          "WA,",
+          "serving",
+          "all",
+          "of",
+          "Eastern",
+          "Washington,",
+          "and",
+          "now",
+          "including",
+          "Moses",
+          "Lake."
         ],
-        "type_quote": "As a mobile RV service, we travel directly to you. No long waits at the dealership or having to move out of your home for repairs",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Superior Mobile RV Service & Repair Superior Mobile RV Service Services Annual Inspection Plan About Contact LOGIN Services Annual Inspection Plan About Contact LOGIN Superior Mobile RV"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "As a mobile RV service, we travel directly to you. No long waits at the dealership or having to move out of your home for repairs",
+          "mobile_quote": "Superior Mobile RV Service & Repair Superior Mobile RV Service Services Annual Inspection Plan About Contact LOGIN Services Annual Inspection Plan About Contact LOGIN Superior Mobile RV",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -915,15 +1007,23 @@
       "region": "Spokane/Eastern Washington",
       "evidence": {
         "checked": "https://pnwrv.com/",
-        "phone_quote": "509-999-0747 (5099990747)",
+        "phone_quote": "509-999-0747",
         "coverage_quotes": [
-          "We are currently servicing the Spokane/Eastern Washington area."
+          "We",
+          "are",
+          "currently",
+          "servicing",
+          "the",
+          "Spokane/Eastern",
+          "Washington",
+          "area."
         ],
-        "type_quote": "Our RV mobile repair service comes directly to you. ... We provide mobile services and will come to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Our RV mobile repair service comes directly to you."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Our RV mobile repair service comes directly to you. ... We provide mobile services and will come to you.",
+          "mobile_quote": "Our RV mobile repair service comes directly to you.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -982,15 +1082,21 @@
       "region": "Eastern Washington",
       "evidence": {
         "checked": "https://modernpioneerrv.com/",
-        "phone_quote": "Please feel free to call or text us at our business line: +1 (855) 516 - 6337.",
+        "phone_quote": "+1 (855) 516-6337",
         "coverage_quotes": [
-          "Certified RV technician owned and operated LLC, proudly serving Eastern Washington!"
+          "PO",
+          "Box",
+          "442,",
+          "Starbuck,",
+          "WA,",
+          "USA"
         ],
-        "type_quote": "We're mobile - we come to you! Give us a call today!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "7:00 pm Wed 09:00 am – 07:00 pm Thu 09:00 am – 07:00 pm Fri 09:00 am – 07:00 pm Sat 09:00 am – 07:00 pm Sun 12:00 pm – 07:00 pm Modern Pioneer RV Services LLC We&#x27;re mobile - we come to you! Give us a call today! + 1 (855) 516-6337 Copyright © 2026 Modern Pioneer RV Services LLC - All Rights Reserved."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We're mobile - we come to you! Give us a call today!",
+          "mobile_quote": "7:00 pm Wed 09:00 am – 07:00 pm Thu 09:00 am – 07:00 pm Fri 09:00 am – 07:00 pm Sat 09:00 am – 07:00 pm Sun 12:00 pm – 07:00 pm Modern Pioneer RV Services LLC We&#x27;re mobile - we come to you! Give us a call today! + 1 (855) 516-6337 Copyright © 2026 Modern Pioneer RV Services LLC - All Rights Reserved.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1020,11 +1126,22 @@
       "region": "Southwest Washington",
       "evidence": {
         "checked": "https://www.northbeachrv.co/",
-        "type_quote": "North Beach RV is a family owned and operated Rv Service, Repair, Parts & Sales business in Grays Harbor County, WA.",
-        "mobile_quote": "Parts, Sales, Service & Mobile Service.",
         "coverage_quotes": [
-          "We’re proud to be the largest RV parts store within Grays Harbor and the surrounding counties."
-        ]
+          "2268",
+          "Washington",
+          "Highway",
+          "109",
+          "Ocean",
+          "Shores,",
+          "WA.",
+          "98569"
+        ],
+        "earlier": {
+          "type_quote": "North Beach RV is a family owned and operated Rv Service, Repair, Parts & Sales business in Grays Harbor County, WA.",
+          "mobile_quote": "Parts, Sales, Service & Mobile Service."
+        },
+        "phone_quote": "(360)289-3593",
+        "audited": "2026-12-26"
       }
     },
     {

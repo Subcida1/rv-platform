@@ -16,19 +16,19 @@ window.RV_LISTINGS_TX = [
    "vinton",
    "santa teresa",
    "sunland park"
-  ],  "region": "Borderland Region",  "reg": "el-paso",  "seen": "Sep 2026",  "id": "biz-3b642408c0"
+  ],  "region": "Borderland Region",  "reg": "el-paso",  "seen": "Dec 2026",  "id": "biz-3b642408c0"
  },
  {  "n": "Road-House Mobile RV Repair and Inspection",  "c": "El Paso",  "p": "915-740-5288",  "u": "https://www.roadhouseri.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair and inspection business in El Paso that brings its service to the customer rather than asking for a drop-off. It advertises RV repairs plus detailed pre-purchase and pre-sale inspections. The site gives a single El Paso phone number and states it does not perform Texas DMV safety inspections.",  "g": [
    "mobile"
   ],  "base": "el paso",  "areas": [
    "el paso"
-  ],  "reg": "el-paso",  "seen": "Sep 2026",  "id": "biz-ee3d3191da"
+  ],  "reg": "el-paso",  "seen": "Dec 2026",  "id": "biz-ee3d3191da"
  },
  {  "n": "RV Mobile Services LLC",  "c": "Amarillo",  "p": "(806) 437-0896",  "u": "https://www.rvmobileservice806.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Family owned mobile RV repair business in Amarillo that sets aside time each day for RVers passing through. It lists rubber roof coating and restoring, unit maintenance, accessory install, AC/DC electrical, leak repairs and resealing, awning and slidetopper repairs, water heater and plumbing, and appliance repair. The site publishes one phone number for quotes.",  "g": [
    "mobile"
   ],  "base": "amarillo",  "areas": [
    "amarillo"
-  ],  "reg": "panhandle",  "seen": "Sep 2026",  "id": "biz-db06a42864"
+  ],  "reg": "panhandle",  "seen": "Dec 2026",  "id": "biz-db06a42864"
  },
  {  "n": "Roving Rooster",  "c": "Lubbock",  "p": "(337) 515-1281",  "u": "https://www.rovingroosterrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Roving Rooster RV Maintenance and Repair is an RV repair shop on North I-27 in Lubbock that serves a 40-mile radius. It works on motorhomes, fifth wheels, travel trailers and toy haulers. Services include air conditioners, roof repair and maintenance, furnaces, refrigerators, plumbing, winterizing and general maintenance.",  "g": [
    "rv repair shop"
@@ -58,7 +58,7 @@ window.RV_LISTINGS_TX = [
    "hereford",
    "pampa",
    "plainview"
-  ],  "region": "along Interstate 40 near the Amarillo, Texas area",  "spec": "I perform all repairs on Recreational Vehicles. (except engine work) I do minor repairs on Park Models and Mobile Homes.",  "reg": "panhandle",  "seen": "Sep 2026",  "id": "biz-73b124f5b9"
+  ],  "region": "along Interstate 40 near the Amarillo, Texas area",  "spec": "In the Amarillo area April 15 to October 15, and in the Rio Grande Valley the rest of the year. I perform all repairs on Recreational Vehicles. (except engine work) I do minor repairs on Park Models and Mobile Homes.",  "reg": "panhandle",  "seen": "Dec 2026",  "id": "biz-73b124f5b9"
  },
  {  "n": "Caprock RV Services",  "c": "Lubbock",  "p": "(806) 368-0005",  "u": "https://caprockrvservices.com/",  "t": "center",  "e": false,  "r": false,  "d": "Locally owned RV sales, service and repair center on Marsha Sharp Freeway in Lubbock. It is a full-service shop handling plumbing and fresh, gray and black water systems, roofing and leak repair, electrical and solar, air conditioning and heating, and chassis work. The site names an after-hours voicemail on the same line for breakdown messages.",  "g": [
    "center"
@@ -82,7 +82,7 @@ window.RV_LISTINGS_TX = [
    "monahans",
    "kermit",
    "pecos"
-  ],  "reg": "permian",  "seen": "Sep 2026",  "id": "biz-e6b3c3b4f1"
+  ],  "reg": "permian",  "seen": "Dec 2026",  "id": "biz-e6b3c3b4f1"
  },
  {  "n": "Midland RV Repair",  "c": "Midland",  "p": "(432) 302-6674",  "u": "https://midlandrvrepair.com/rv-repair/",  "t": "mobile",  "e": false,  "r": true,  "d": "Mobile RV repair service for Midland and Odessa residents that also looks at trailers. It handles brake repair, collision repair, air conditioning, appliances, replacement parts, slide-out seals, and sends a mobile technician for roadside breakdowns including jump starts and flat tires. The site describes emergency motorhome repair for broken down RVs.",  "g": [
    "mobile",
@@ -90,7 +90,7 @@ window.RV_LISTINGS_TX = [
   ],  "base": "midland",  "areas": [
    "midland",
    "odessa"
-  ],  "reg": "permian",  "seen": "Sep 2026",  "id": "biz-e989b538f2"
+  ],  "reg": "permian",  "seen": "Dec 2026",  "id": "biz-e989b538f2"
  },
  {  "n": "Basin RV Repair LLC",  "c": "Odessa",  "p": "432-310-5681",  "u": "https://www.basinrv.com/",  "t": "both",  "e": true,  "r": false,  "d": "Family run mobile RV repair business based in Odessa serving the Permian Basin, bringing the shop to campgrounds, driveways and roadside locations. On-site work covers appliances, electrical faults, leaks, sewer valves, windows and doors, awnings, roof fixtures and slide seals, while major jobs such as roof replacement and remodeling are done at its shop. It advertises 24 hour emergency roadside assistance with fuel, battery jumps, tire changes and towing when needed.",  "g": [
    "mobile",
@@ -98,7 +98,7 @@ window.RV_LISTINGS_TX = [
    "emergency"
   ],  "base": "odessa",  "areas": [
    "odessa"
-  ],  "region": "Permian Basin",  "reg": "permian",  "seen": "Sep 2026",  "id": "biz-842c7d8533"
+  ],  "region": "Permian Basin",  "reg": "permian",  "seen": "Dec 2026",  "id": "biz-842c7d8533"
  },
  {  "n": "American Truck & RV",  "c": "San Angelo",  "p": "(325) 653-1978",  "u": "https://www.amtrv.com/about-us",  "t": "center",  "e": false,  "r": false,  "d": "Long established RV dealer and service center at 4110 Ben Ficklin Rd in San Angelo, in the same location since 1983. It has certified RV technicians and handles basic maintenance through major repairs including insurance and warranty jobs, with a large in-stock parts inventory. The site names a service area across the Concho Valley, Big Country, Central Texas, Permian Basin and West Texas.",  "g": [
    "center"
@@ -110,14 +110,14 @@ window.RV_LISTINGS_TX = [
    "mobile"
   ],  "base": "abilene",  "areas": [
    "abilene"
-  ],  "region": "the Big Country",  "reg": "concho",  "seen": "Sep 2026",  "id": "biz-3cc5f05540"
+  ],  "region": "the Big Country",  "reg": "concho",  "seen": "Dec 2026",  "id": "biz-3cc5f05540"
  },
  {  "n": "Open Road Mobile RV Services, LLC",  "c": "Early",  "p": "325-203-2205",  "u": "https://www.openroadrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair business based in Early with a storefront address on Early Boulevard serving Brown County and beyond. Technicians travel to the customer and handle electrical fixes, plumbing, appliance repairs and more on site. The site publishes a single phone number for free quotes and scheduling.",  "g": [
    "mobile"
   ],  "base": "early",  "areas": [
    "early",
    "brownwood"
-  ],  "region": "Brown County, TX",  "reg": "concho",  "seen": "Sep 2026",  "id": "biz-9840d8f613"
+  ],  "region": "Brown County, TX",  "reg": "concho",  "seen": "Dec 2026",  "id": "biz-9840d8f613"
  },
  {  "n": "Happy Camper RV Repair",  "c": "Snyder",  "p": "(325) 515-8842",  "u": "https://www.happycamperrvservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile RV repair business based in Snyder serving West Texas and the Permian Basin. It handles heating and cooling, flooring, camper interior, exterior and structural repairs, roof repairs, electrical services and general handyman tasks at the customer's location. The site advertises 24/7 emergency service for any RV issue.",  "g": [
    "mobile",
@@ -128,7 +128,7 @@ window.RV_LISTINGS_TX = [
    "hermleigh",
    "roby",
    "post"
-  ],  "region": "West Texas and the Permian Basin",  "reg": "panhandle",  "seen": "Sep 2026",  "id": "biz-7856bbe208"
+  ],  "region": "West Texas and the Permian Basin",  "reg": "panhandle",  "seen": "Dec 2026",  "id": "biz-7856bbe208"
  },
  {  "n": "Matthews RV Repair, LLC",  "c": "Hondo",  "p": "888-557-8776",  "u": "http://www.matthewsrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile authorized service center working out of Hondo that performs all repairs at the customer's location across South Central Texas. The lead technician is an RVIA Master Certified Technician and is state licensed for RV propane systems, with 30 years in the trades. The service area named on the site includes Uvalde, Carrizo Springs, Crystal City and Pearsall in the south of the region.",  "g": [
    "mobile"
@@ -149,14 +149,14 @@ window.RV_LISTINGS_TX = [
    "mobile"
   ],  "base": "junction",  "areas": [
    "junction"
-  ],  "region": "Kimble County",  "spec": "I do not offer emergency roadside assistance (tires/towing). I focus exclusively on on-site habitation and system repairs.",  "reg": "south-tx",  "seen": "Sep 2026",  "id": "biz-cbecc7cd27"
+  ],  "region": "Kimble County",  "spec": "I do not offer emergency roadside assistance (tires/towing). I focus exclusively on on-site habitation and system repairs.",  "reg": "south-tx",  "seen": "Dec 2026",  "id": "biz-cbecc7cd27"
  },
  {  "n": "RV Tech Mobile Services",  "c": "Roanoke",  "p": "817-751-7667",  "u": "https://rvtechmobileservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Veteran founded mobile RV repair business serving the Dallas and Fort Worth area since 2017. Technicians come to motorhomes, fifth wheels, travel trailers and horse trailers with living quarters. Service calls are scheduled directly, typically within 12 hours of the first call.",  "g": [
    "t: mobile"
   ],  "base": "roanoke",  "areas": [
    "dallas",
    "fort worth"
-  ],  "region": "the Greater DFW Area",  "reg": "dfw",  "seen": "Sep 2026",  "id": "biz-f6142fd439"
+  ],  "region": "the Greater DFW Area",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-f6142fd439"
  },
  {  "n": "Prime Mobile RV Repair",  "c": "Lewisville",  "p": "(972) 829-5903",  "u": "https://www.primemobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "RVTAA certified mobile RV repair based in Lewisville serving the greater North Dallas and Fort Worth area. Work is limited to RV house systems such as air conditioning, electrical, slide-outs, plumbing and water heaters. Service is performed on site at homes, campgrounds, RV parks and storage lots.",  "g": [
    "t: mobile",
@@ -179,7 +179,7 @@ window.RV_LISTINGS_TX = [
    "gainesville",
    "krum",
    "roanoke"
-  ],  "region": "North Dallas-Fort Worth",  "spec": "We focus exclusively on RV house systems and do not perform engine, chassis, generator, solar or structural body repairs",  "reg": "dfw",  "seen": "Sep 2026",  "id": "biz-ce4c4bbefb"
+  ],  "region": "North Dallas-Fort Worth",  "spec": "We focus exclusively on RV house systems and do not perform engine, chassis, generator, solar or structural body repairs",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-ce4c4bbefb"
  },
  {  "n": "JBRV Mobile RV Repair",  "c": "Ponder",  "p": "(940) 202-9488",  "u": "https://jbrvmobilervrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Mobile RV repair team plus an RV body shop in Ponder covering North DFW. The mobile crew travels to homes, campgrounds, storage facilities and job sites for repairs and maintenance. Body work, collision and weather damage repair are handled at the Ponder shop.",  "g": [
    "t: both"
@@ -204,7 +204,7 @@ window.RV_LISTINGS_TX = [
    "southlake",
    "trophy club",
    "westlake"
-  ],  "region": "North DFW",  "reg": "dfw",  "seen": "Sep 2026",  "id": "biz-0a23b3aa66"
+  ],  "region": "North DFW",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-0a23b3aa66"
  },
  {  "n": "Patriot RV Tech",  "c": "Fort Worth",  "p": "(682) 309-2725",  "u": "https://patriotrvtech.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Veteran owned mobile RV repair business serving Dallas and Fort Worth. NRVTA certified technicians handle air conditioning, water heaters, furnaces, refrigeration, electrical, hydraulic and slide-out repair. The company advertises 24/7 emergency service.",  "g": [
    "t: mobile",
@@ -212,7 +212,7 @@ window.RV_LISTINGS_TX = [
   ],  "base": "fort worth",  "areas": [
    "dallas",
    "fort worth"
-  ],  "region": "Dallas / Fort Worth",  "reg": "dfw",  "seen": "Sep 2026",  "id": "biz-494eaaf8b2"
+  ],  "region": "Dallas / Fort Worth",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-494eaaf8b2"
  },
  {  "n": "Greene RV Service",  "c": "Dallas",  "p": "(945) 201-0199",  "u": "https://www.greenervservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile RV repair business serving Dallas and the surrounding cities. Technicians come to homes, campgrounds, storage facilities or the side of the road for repairs and maintenance. The company states it does not offer paint and body work or heavy chassis work on drivable RVs, and takes emergency weekend calls when needed.",  "g": [
    "t: mobile",
@@ -250,7 +250,7 @@ window.RV_LISTINGS_TX = [
    "southlake",
    "colleyville",
    "trophy club"
-  ],  "region": "Dallas Fort Worth",  "spec": "We DONT OFFER paint & body services or heavy chassis work on drivable RVs",  "reg": "dfw",  "seen": "Sep 2026",  "id": "biz-397ed55e9b"
+  ],  "region": "Dallas Fort Worth",  "spec": "We DONT OFFER paint & body services or heavy chassis work on drivable RVs",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-397ed55e9b"
  },
  {  "n": "Blue Moon Mobile RV",  "c": "Carrollton",  "p": "972-323-5050",  "u": "https://www.bluemoonrv.com/rv-services",  "t": "both",  "e": false,  "r": false,  "d": "Licensed and insured RV repair shop in Carrollton with mobile service across DFW. The company is not a dealer and focuses on maintenance and repair, including Cummins Onan generator service, air conditioning, electrical, plumbing, slide-outs and collision repair. Service is available at the shop, at a driveway or at a campsite.",  "g": [
    "t: both"
@@ -261,7 +261,7 @@ window.RV_LISTINGS_TX = [
    "plano",
    "frisco",
    "denton"
-  ],  "region": "DFW",  "spec": "we do not install customer-supplied parts",  "reg": "dfw",  "seen": "Sep 2026",  "id": "biz-09114bda24"
+  ],  "region": "DFW",  "spec": "we do not install customer-supplied parts",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-09114bda24"
  },
  {  "n": "Specialized RV Repair & Conversions",  "c": "Alvarado",  "p": "(682) 342-8110",  "u": "https://specializedrvtx.com/",  "t": "center",  "e": false,  "r": false,  "d": "Full service RV repair shop in Alvarado serving the Dallas and Fort Worth metroplex. Certified technicians handle routine maintenance, collision, storm, roof, structural and custom conversion work. Repairs cover motorhomes, travel trailers, fifth wheels, toy haulers and camper vans.",  "g": [
    "t: center"
@@ -291,7 +291,7 @@ window.RV_LISTINGS_TX = [
    "e: true"
   ],  "base": "mckinney",  "areas": [
    "mckinney"
-  ],  "region": "Collin County",  "reg": "dfw",  "seen": "Sep 2026",  "id": "biz-fa57d1f6b0"
+  ],  "region": "Collin County",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-fa57d1f6b0"
  },
  {  "n": "Alliance CoachWorks",  "c": "Fort Worth",  "p": "(817) 897-2901",  "u": "https://www.alliancecoachworks.com/rvrepair",  "t": "center",  "e": false,  "r": false,  "d": "RV and motorcoach repair shop in Fort Worth that specializes in structural and exterior work. Services include collision and structural repair, fiberglass cap and sidewall repair, roof sealing, slide-out repair and paint matching. Oversized bays are used so Class A, B and C coaches are not turned away for size.",  "g": [
    "t: center"
@@ -318,18 +318,18 @@ window.RV_LISTINGS_TX = [
   ],  "base": "whitesboro",  "areas": [
    "whitesboro",
    "gainesville"
-  ],  "region": "Lake Texoma & North Central Texas",  "spec": "within a 25-mile radius of Whitesboro",  "reg": "dfw",  "seen": "Sep 2026",  "id": "biz-aaf5c991bd"
+  ],  "region": "Lake Texoma & North Central Texas",  "spec": "within a 25-mile radius of Whitesboro",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-aaf5c991bd"
  },
  {  "n": "Max's Mobile RV Repair",  "c": "Gordonville",  "p": "940-765-8256",  "u": "https://maxsmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair and maintenance business based in Gordonville. An RVTAA certified technician provides prompt service to RV owners in Gordonville and the surrounding region. Work is done at the customer's location.",  "g": [
    "t: mobile"
-  ],  "base": "gordonville",  "areas": [],  "region": "Gordonville and its surrounding region",  "reg": "dfw",  "seen": "Sep 2026",  "id": "biz-27f17ae72b"
+  ],  "base": "gordonville",  "areas": [],  "region": "Gordonville and its surrounding region",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-27f17ae72b"
  },
  {  "n": "GHH RV Services",  "c": "Tyler",  "p": "(903) 780 1998",  "u": "https://ghhrvservices.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile RV repair and inspection business based in Tyler and serving most of East Texas. The company handles preventative maintenance, general repairs and pre-purchase inspections at the customer's location. After hours and weekend appointments are available.",  "g": [
    "t: mobile",
    "e: true"
   ],  "base": "tyler",  "areas": [
    "tyler"
-  ],  "region": "most of the East Texas area",  "reg": "east-tx",  "seen": "Sep 2026",  "id": "biz-69df181888"
+  ],  "region": "most of the East Texas area",  "reg": "east-tx",  "seen": "Dec 2026",  "id": "biz-69df181888"
  },
  {  "n": "ETX RV Repair",  "c": "Tyler",  "p": "430-435-1689",  "u": "https://www.etxrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Full service RV repair shop and parts center in Tyler serving the greater Tyler area. The shop works on hydraulics, electrical, plumbing, water pumps, roof, air conditioning, water heaters, furnaces, slide-outs, cabinetry and flooring. The business states plainly that it does not make mobile calls and does not do state inspections.",  "g": [
    "t: center"
@@ -349,14 +349,14 @@ window.RV_LISTINGS_TX = [
    "t: mobile"
   ],  "base": "longview",  "areas": [
    "longview"
-  ],  "reg": "east-tx",  "seen": "Sep 2026",  "id": "biz-a77fa60e36"
+  ],  "reg": "east-tx",  "seen": "Dec 2026",  "id": "biz-a77fa60e36"
  },
  {  "n": "Xpress Mobile RV Solutions",  "c": "Rusk",  "p": "903-254-8963",  "u": "https://xpressmobilervsolutions.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile RV repair business based in Rusk serving Cherokee County and the surrounding East Texas area. Technicians come to the customer for repairs and maintenance on air conditioners, awnings and other RV systems. Work beyond 30 miles of Rusk is billed per mile, and non-business hour service carries a higher minimum.",  "g": [
    "t: mobile",
    "e: true"
   ],  "base": "rusk",  "areas": [
    "rusk"
-  ],  "region": "East Texas",  "spec": "Base fee for services within 30 miles of Rusk, TX",  "reg": "east-tx",  "seen": "Sep 2026",  "id": "biz-f526e7a4f9"
+  ],  "region": "East Texas",  "spec": "Base fee for services within 30 miles of Rusk, TX",  "reg": "east-tx",  "seen": "Dec 2026",  "id": "biz-f526e7a4f9"
  },
  {  "n": "Walter's Mobile Solutions",  "c": "Nacogdoches",  "p": "(936) 553-6813",  "u": "https://walterssolutions.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair business owned and operated by Robert Walter in Nacogdoches. The company services fifth wheels, travel trailers and motorhomes for roof leaks, electrical faults, slide-out problems and water system issues. Service covers roughly a 100 mile radius around Nacogdoches.",  "g": [
    "t: mobile"
@@ -368,7 +368,7 @@ window.RV_LISTINGS_TX = [
    "douglas",
    "woden",
    "appleby"
-  ],  "region": "East Texas",  "spec": "typically serves within about 100 miles",  "reg": "east-tx",  "seen": "Sep 2026",  "id": "biz-068a609ee7"
+  ],  "region": "East Texas",  "spec": "typically serves within about 100 miles",  "reg": "east-tx",  "seen": "Dec 2026",  "id": "biz-068a609ee7"
  },
  {  "n": "Sojourner Mobile RV Repair",  "c": "Palestine",  "p": "903-516-8107",  "u": "https://smrvr.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair business based in Palestine serving Tyler, Athens, Jacksonville and the surrounding area. Services include air conditioning, water heater, furnace, slide-out, plumbing and electrical repair. Repairs are performed at the customer's location.",  "g": [
    "t: mobile"
@@ -377,7 +377,7 @@ window.RV_LISTINGS_TX = [
    "tyler",
    "athens",
    "jacksonville"
-  ],  "reg": "east-tx",  "seen": "Sep 2026",  "id": "biz-f854463e81"
+  ],  "reg": "east-tx",  "seen": "Dec 2026",  "id": "biz-f854463e81"
  },
  {  "n": "Butler RV Repair",  "c": "Mount Pleasant",  "p": "817-583-4596",  "u": "https://butlerrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile RV repair business serving northeast Texas from Mount Pleasant to Texarkana. Owner technician Bradly Butler handles RV maintenance, campground service and emergency call-outs. Work covers AC and DC electrical, propane, water systems, water heaters, air conditioning, furnaces and exterior systems.",  "g": [
    "t: mobile",
@@ -385,20 +385,20 @@ window.RV_LISTINGS_TX = [
   ],  "base": "mount pleasant",  "areas": [
    "mount pleasant",
    "texarkana"
-  ],  "region": "Northeast Texas",  "reg": "east-tx",  "seen": "Sep 2026",  "id": "biz-a2a9c397ec"
+  ],  "region": "Northeast Texas",  "reg": "east-tx",  "seen": "Dec 2026",  "id": "biz-a2a9c397ec"
  },
  {  "n": "Taylor Mobile RV Repair",  "c": "Texarkana",  "p": "870-648-6468",  "u": "https://www.taylor-rv-repair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Family run mobile RV repair business operating in Texarkana and a 150 mile radius into the four states area. Services include air conditioner and furnace repair, water heaters, slide-outs, electrical, plumbing, awnings, roof recoat and repairs and leveling systems. The company works with manufacturer warranties and most extended warranty companies.",  "g": [
    "t: mobile"
   ],  "base": "texarkana",  "areas": [
    "texarkana"
-  ],  "region": "4-States Area",  "spec": "operates in Texarkana and a 150 mile radius into the surrounding 4-States area of Arkansas, Texas, Louisiana, and Oklahoma",  "reg": "east-tx",  "seen": "Sep 2026",  "id": "biz-7eb60f2b82"
+  ],  "region": "4-States Area",  "spec": "operates in Texarkana and a 150 mile radius into the surrounding 4-States area of Arkansas, Texas, Louisiana, and Oklahoma",  "reg": "east-tx",  "seen": "Dec 2026",  "id": "biz-7eb60f2b82"
  },
  {  "n": "Relax RV Service",  "c": "Waco",  "p": "254-495-7711",  "u": "https://www.relaxrvservice.com/services",  "t": "mobile",  "e": true,  "r": false,  "d": "Locally owned mobile RV repair and maintenance business based in Waco. Services include air conditioning cleaning and repair, water heaters, furnaces, plumbing, electrical, slide-outs, roof sealing, generators and winterization. Emergency and after hours service is offered after 6pm and on weekends.",  "g": [
    "t: mobile",
    "e: true"
   ],  "base": "waco",  "areas": [
    "waco"
-  ],  "region": "McLennan and surrounding counties from Dallas to Austin",  "reg": "waco",  "seen": "Sep 2026",  "id": "biz-6168b466f8"
+  ],  "region": "McLennan and surrounding counties from Dallas to Austin",  "reg": "waco",  "seen": "Dec 2026",  "id": "biz-6168b466f8"
  },
  {  "n": "Boss Bull Mobile RV Services",  "c": "Hutto / Central Texas",  "p": "(512) 675-3887",  "u": "https://bossbullrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Boss Bull Mobile RV Services is a mobile RV repair company founded by Rich Mahre in 2023 that dispatches to campgrounds, RV parks, storage facilities, and residences throughout Central Texas. They repair RV air conditioners, electrical, plumbing, furnace, water heater, slide-out, leveling, roof, leak, refrigerator, awning, and generator systems, and also do RV solar installation and lithium battery upgrades. Repairs are completed on site and backed by a 30-day labor warranty.",  "g": [
    "t: mobile"
@@ -410,7 +410,7 @@ window.RV_LISTINGS_TX = [
    "leander",
    "pflugerville",
    "marble falls"
-  ],  "region": "Central Texas",  "reg": "central-tx",  "seen": "Sep 2026",  "id": "biz-4e8355e4b8"
+  ],  "region": "Central Texas",  "reg": "central-tx",  "seen": "Dec 2026",  "id": "biz-4e8355e4b8"
  },
  {  "n": "ATX Mobile RV Repair",  "c": "Austin, TX",  "p": "(512)-667-2332",  "u": "https://www.atxmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "ATX Mobile RV Repair is an RVIA Master certified technician with over 20 years of experience who travels to the customer's location for mobile RV service around Austin. He describes himself as factory trained and proficient in all electrical, appliance and generator work. Hours are Monday through Friday 9:00AM to 5:00PM.",  "g": [
    "t: mobile"
@@ -427,12 +427,12 @@ window.RV_LISTINGS_TX = [
    "wimberley",
    "driftwood",
    "dripping springs"
-  ],  "reg": "central-tx",  "seen": "Sep 2026",  "id": "biz-d7f004560f"
+  ],  "reg": "central-tx",  "seen": "Dec 2026",  "id": "biz-d7f004560f"
  },
  {  "n": "Heads Up RV",  "c": "Spicewood, TX",  "p": "(512) 953-7000",  "u": "https://www.headsuprv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Heads Up RV is an owner operated mobile RV repair business serving Austin and the surrounding Hill Country, bringing tools and parts to homes, campsites, RV parks, and storage lots. Services include AC service and replacement, water heater service and replacement, slideout maintenance, rubber roof maintenance, furnace service and replacement, and RV holding tank cleaning. The site publishes an after hours rate of $200 per technician.",  "g": [
    "t: mobile",
    "e: true"
-  ],  "base": "spicewood",  "areas": [],  "region": "Austin and surrounding Hill Country",  "reg": "central-tx",  "seen": "Sep 2026",  "id": "biz-45028a7a54"
+  ],  "base": "spicewood",  "areas": [],  "region": "Austin and surrounding Hill Country",  "reg": "central-tx",  "seen": "Dec 2026",  "id": "biz-45028a7a54"
  },
  {  "n": "RV Specialists",  "c": "Austin, TX",  "p": "512 259 1202",  "u": "https://rvstx.com/",  "t": "both",  "e": false,  "r": false,  "d": "RV Specialists is a licensed and insured Austin company whose technicians come to the customer in well-stocked vans and return if needed, with a workshop available when a job needs a shop. They service everything on the RV except the drive train and generator, including air conditioners, refrigerators, water heaters, furnaces, roofs, and leaks, and they handle insurance estimates and extended warranty repairs. Coverage is listed around North Austin, Austin, and South Austin.",  "g": [
    "t: both"
@@ -452,7 +452,7 @@ window.RV_LISTINGS_TX = [
    "new braunfels",
    "kyle",
    "buda"
-  ],  "spec": "Services everything on the RV except the drive train and generator",  "reg": "central-tx",  "seen": "Sep 2026",  "id": "biz-727d316548"
+  ],  "spec": "Services everything on the RV except the drive train and generator",  "reg": "central-tx",  "seen": "Dec 2026",  "id": "biz-727d316548"
  },
  {  "n": "Camper Alex Mobile RV Repair",  "c": "Austin, TX",  "p": "512-271-2556",  "u": "https://www.camperalexrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Camper Alex Mobile RV Repair is a mobile RV repair business in Austin that works on electrical, awnings, plumbing, HVAC, appliances, roof resealing and replacement, and RV inspections. Repairs and inspections are done on site at the customer's location, and the company offers maintenance packages. Office hours are Monday through Friday 9am to 5pm, with weekends by appointment.",  "g": [
    "t: mobile"
@@ -462,12 +462,12 @@ window.RV_LISTINGS_TX = [
    "georgetown",
    "liberty hill",
    "austin"
-  ],  "region": "Central Texas",  "reg": "central-tx",  "seen": "Sep 2026",  "id": "biz-67a0839f03"
+  ],  "region": "Central Texas",  "reg": "central-tx",  "seen": "Dec 2026",  "id": "biz-67a0839f03"
  },
  {  "n": "Central Texas Mobile RV Service LLC",  "c": "Austin, TX",  "p": "512-829-1177",  "u": "https://www.centraltexasmobilervservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Central Texas Mobile RV Service is a mobile RV repair company based on Blue Bluff Rd in Austin that offers RV inspections, service and repair, winterizing, and custom upgrades on motorhomes, fifth wheels, travel trailers, toy haulers, and campers. All of their RV repair techs are RVIA certified and they describe their service range as within 100 miles of Austin with mobile emergency RV repairs. Hours are weekdays 8:00am to 6:00pm and Saturdays 8:00am to 12:00pm, with emergency calls 24-7.",  "g": [
    "t: mobile",
    "e: true"
-  ],  "base": "austin",  "areas": [],  "region": "within 100 miles of Austin TX",  "reg": "central-tx",  "seen": "Sep 2026",  "id": "biz-98a2e0e1ab"
+  ],  "base": "austin",  "areas": [],  "region": "within 100 miles of Austin TX",  "reg": "central-tx",  "seen": "Dec 2026",  "id": "biz-98a2e0e1ab"
  },
  {  "n": "Iron Horse RV Specialists",  "c": "San Antonio, TX",  "p": "(210) 657-1996",  "u": "https://www.ironhorserv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Iron Horse RV Specialists is an RV repair shop on Randolph Blvd in San Antonio with over 50 years in the RV industry, servicing any brand of diesel or gas motorhome, fifth wheel, travel trailer, and pop-up. The facility has a 60,000-pound lift and a 50-foot paint bay and regularly performs appliance repair, brake service, chassis lubrication, oil change, generator service, leak inspection, paint and body, pre-purchase inspection, and propane refill. They work with insurance companies and honor extended warranties, and they do not offer engine rebuilds, internal generator work, or rear end replacement.",  "g": [
    "t: center"
@@ -493,7 +493,7 @@ window.RV_LISTINGS_TX = [
    "floresville",
    "lackland afb",
    "camp bullis"
-  ],  "region": "Hill Country",  "reg": "san-antonio",  "seen": "Sep 2026",  "id": "biz-27b1aa5cf8"
+  ],  "region": "Hill Country",  "reg": "san-antonio",  "seen": "Dec 2026",  "id": "biz-27b1aa5cf8"
  },
  {  "n": "Moreno Mobile RV",  "c": "Spring Branch / San Antonio, TX",  "p": "210-899-7720",  "u": "https://www.morenomobilerv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Moreno Mobile RV provides mobile repair and system upgrades to RV owners across Spring Branch, Boerne, New Braunfels, and Canyon Lake and the greater Texas Hill Country. They diagnose and repair rooftop and basement AC units, roof sealing, slide-out systems, hydraulic leveling, and 12V/120V electrical systems, and they stock common parts to fix most issues on the first visit. They prioritize emergency calls for loss of power, AC, or water and offer a $250 priority dispatch and diagnosis option.",  "g": [
    "t: mobile",
@@ -507,7 +507,7 @@ window.RV_LISTINGS_TX = [
    "seguin",
    "fredericksburg",
    "kerrville"
-  ],  "region": "Texas Hill Country",  "reg": "san-antonio",  "seen": "Sep 2026",  "id": "biz-0a91e10d12"
+  ],  "region": "Texas Hill Country",  "reg": "san-antonio",  "seen": "Dec 2026",  "id": "biz-0a91e10d12"
  },
  {  "n": "Class A RV Repairs",  "c": "Pipe Creek / San Antonio, TX",  "p": "(830) 535-6007",  "u": "https://classarvrepairs.com/",  "t": "center",  "e": false,  "r": false,  "d": "Class A RV Repairs is a family-owned RV repair and body shop at 9500 TX-16 S in Pipe Creek, northwest of San Antonio, handling Class A, B, and C motorhomes, travel trailers, 5th wheels, goosenecks, horse trailers, and slide-in campers. Services include collision repair, fiberglass and body work, full exterior paint in a dedicated RV paint booth, general service and maintenance, and system diagnostics, and they work directly with insurance providers. They perform all work at their facility and do not do mobile repairs.",  "g": [
    "t: center"
@@ -523,7 +523,7 @@ window.RV_LISTINGS_TX = [
    "t: both"
   ],  "base": "seguin",  "areas": [
    "seguin"
-  ],  "reg": "san-antonio",  "seen": "Sep 2026",  "id": "biz-0f5216d212"
+  ],  "reg": "san-antonio",  "seen": "Dec 2026",  "id": "biz-0f5216d212"
  },
  {  "n": "A&N RV Service",  "c": "Comfort, TX",  "p": "(830) 446-7710",  "u": "https://anrvservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "A&N RV Service is a licensed and insured mobile RV repair business based in Comfort, Texas that serves the Texas Hill Country with certified technicians for Class A, B, and C motorhomes, fifth wheels, and travel trailers. Services include free multi-point inspection, AC service and replacement, water heater service, furnace repairs, roof and body sealant, electrical and plumbing, wheel bearings and brakes, and slide out repairs. The site advertises 24/7 emergency repairs.",  "g": [
    "t: mobile",
@@ -533,7 +533,7 @@ window.RV_LISTINGS_TX = [
    "boerne",
    "fredericksburg",
    "kerrville"
-  ],  "region": "Texas Hill Country",  "reg": "san-antonio",  "seen": "Sep 2026",  "id": "biz-dcc5381920"
+  ],  "region": "Texas Hill Country",  "reg": "san-antonio",  "seen": "Dec 2026",  "id": "biz-dcc5381920"
  },
  {  "n": "AM Mobile RV Service",  "c": "Tarpley, TX",  "p": "(512) 550-9579",  "u": "https://ammobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "AM Mobile RV Service is owned and operated by Alan Matthews, a dedicated RV technician based in Tarpley, Texas who brings repairs directly to homes, campgrounds, and storage facilities across the Texas Hill Country. They handle RV AC repair and replacement, full electrical diagnostics including converters, inverters, batteries, wiring and solar, plumbing including water heaters and tanks, roof repair and resealing, and hydraulic leveling and slide-out repair. Service call fee is $78 to $98 or $2 per mile, whichever is greater, with a $125 per hour labor rate.",  "g": [
    "t: mobile"
@@ -546,7 +546,7 @@ window.RV_LISTINGS_TX = [
    "pipe creek",
    "medina",
    "comfort"
-  ],  "region": "Texas Hill Country",  "reg": "san-antonio",  "seen": "Sep 2026",  "id": "biz-e271795ad8"
+  ],  "region": "Texas Hill Country",  "reg": "san-antonio",  "seen": "Dec 2026",  "id": "biz-e271795ad8"
  },
  {  "n": "Amazing RV Solutions",  "c": "Burnet, TX",  "p": "(855) 642-1714",  "u": "https://www.amazingrvsolutions.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Amazing RV Solutions is a fully mobile RV repair service based in Burnet, Texas that travels daily throughout the Highland Lakes, greater Austin, the Hill Country, and San Antonio. Their NRVTA-trained and RVTAA-registered technicians perform on-site repairs at homes, storage lots, campgrounds, RV parks, or roadside, covering electrical, plumbing, LP gas, appliances, roof seals, and exterior systems. The service call fee is $150 paid at scheduling, with repair labor and parts quoted separately for approval before work begins.",  "g": [
    "t: mobile"
@@ -573,18 +573,18 @@ window.RV_LISTINGS_TX = [
    "bandera",
    "san antonio",
    "johnson city"
-  ],  "region": "Central Texas",  "reg": "central-tx",  "seen": "Sep 2026",  "id": "biz-3d3aad1479"
+  ],  "region": "Central Texas",  "reg": "central-tx",  "seen": "Dec 2026",  "id": "biz-3d3aad1479"
  },
- {  "n": "LTS Luxury Coach Care",  "c": "Burnet, TX",  "p": "(512) 234-2826",  "u": "https://www.ltssvcs.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "LTS Luxury Coach Care is a locally and family-owned mobile RV repair business in Burnet, Texas serving Burnet, Marble Falls, Llano, Kingsland, and the surrounding Highland Lakes. Their NRVTA and RVTAA certified mechanics come to campsites, RV parks, or driveways and handle electrical, plumbing, generator, appliance, and Aqua-Hot and Oasis heating system work on brands including Entegra, Prevost, Fleetwood, Monaco, Tiffin, Newmar, and Winnebago. The site states they are available 24/7/365 for emergency mobile RV repairs.",  "g": [
-   "t: mobile",
-   "e: true"
+ {  "n": "LTS Luxury Coach Care",  "c": "Burnet, TX",  "p": "(512) 234-2826",  "u": "https://www.ltssvcs.com/",  "t": "center",  "e": false,  "r": false,  "d": "LTS Luxury Coach Care is a locally and family-owned RV repair shop in Burnet, Texas. Its NRVTA and RVTAA certified mechanics handle electrical, plumbing, generator, appliance, and Aqua-Hot and Oasis heating system work on brands including Entegra, Prevost, Fleetwood, Monaco, Tiffin, Newmar, and Winnebago.",  "g": [
+   "service center",
+   "diesel coaches"
   ],  "base": "burnet",  "areas": [
    "burnet",
    "marble falls",
    "llano",
    "kingsland",
    "granite shoals"
-  ],  "region": "Highland Lakes",  "reg": "central-tx",  "seen": "Sep 2026",  "id": "biz-65f74d87ec"
+  ],  "region": "Highland Lakes",  "spec": "The site now describes shop work in Burnet and no mobile service. Call first.",  "reg": "central-tx",  "seen": "Sep 2026",  "id": "biz-65f74d87ec"
  },
  {  "n": "Dan's Mobile RV Repair",  "c": "Corpus Christi, TX",  "p": "361-850-0318",  "u": "https://dansmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Dan's Mobile RV Repair is a mobile RV repair business in Corpus Christi that sends a certified specialist to the customer's location and completes repairs on site, saving the trip to a dealership. They repair air conditioners, water heaters, electrical, awnings, refrigerators, microwaves, stoves, plumbing, and furnaces, and honor most extended warranty policies and insurance claims. Their service area is Corpus Christi and the surrounding area, with free estimates inside the city limits.",  "g": [
    "t: mobile"
@@ -593,11 +593,11 @@ window.RV_LISTINGS_TX = [
    "kingsville",
    "rockport",
    "robstown"
-  ],  "reg": "coastal-bend",  "seen": "Sep 2026",  "id": "biz-b2cad828c1"
+  ],  "reg": "coastal-bend",  "seen": "Dec 2026",  "id": "biz-b2cad828c1"
  },
  {  "n": "South Texas RV Repair, LLC",  "c": "Rockport, TX",  "p": "361-205-1637",  "u": "https://www.stxrvr.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "South Texas RV Repair is a mobile RV repair company founded in 2019 and based out of Rockport, Texas that travels to the customer's location for complete RV repairs. Their technicians handle plumbing, air conditioners, electrical, furnaces, water heaters including on-demand units, awnings, roof repairs, slide outs, flooring, ovens, microwaves, refrigerators, furniture, and lighting. Hours are Monday through Friday 8 to 6, with weekends by call for availability.",  "g": [
    "t: mobile"
-  ],  "base": "rockport",  "areas": [],  "region": "South Texas",  "reg": "coastal-bend",  "seen": "Sep 2026",  "id": "biz-24e5370215"
+  ],  "base": "rockport",  "areas": [],  "region": "South Texas",  "reg": "coastal-bend",  "seen": "Dec 2026",  "id": "biz-24e5370215"
  },
  {  "n": "ACRV Repair Center",  "c": "Port Aransas, TX",  "p": "(361) 779-9304",  "u": "https://acrvcenter.com/",  "t": "both",  "e": false,  "r": false,  "d": "ACRV Repair Center is a full service RV repair facility at 2035 SH-361 in Port Aransas serving South Texas including Port Aransas, Rockport, Aransas Pass, Fulton, Portland, and Corpus Christi. They offer on-site service Monday through Friday with three service trucks and limited Saturday service, and they are certified with the State of Texas for propane installations and repairs. They use OEM approved parts and provide a 30-day labor warranty.",  "g": [
    "t: both"
@@ -608,7 +608,7 @@ window.RV_LISTINGS_TX = [
    "fulton",
    "portland",
    "corpus christi"
-  ],  "region": "South Texas",  "reg": "coastal-bend",  "seen": "Sep 2026",  "id": "biz-b22a476d67"
+  ],  "region": "South Texas",  "reg": "coastal-bend",  "seen": "Dec 2026",  "id": "biz-b22a476d67"
  },
  {  "n": "Statewide Mobile RV Repair",  "c": "Victoria, TX",  "p": "361-549-8491",  "u": "http://www.statewidemobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Statewide Mobile RV Repair provides on-site RV repair to full time and part time RVers, with Victoria, Texas as the main market area. They use RVIA certified technicians and a service truck equipped to make many RV repairs on site, and say they handle insurance and warranty work professionally. They travel frequently to Port O'Connor, Seadrift, Tivoli, and Port Lavaca, and quote a service fee for coming to any location.",  "g": [
    "t: mobile"
@@ -630,7 +630,7 @@ window.RV_LISTINGS_TX = [
    "port oconnor",
    "edna",
    "bloomington"
-  ],  "region": "Texas Gulf Coast",  "own": true,  "reg": "coastal-bend",  "seen": "Sep 2026",  "id": "biz-ac43a6773e"
+  ],  "region": "Texas Gulf Coast",  "own": true,  "reg": "coastal-bend",  "seen": "Dec 2026",  "id": "biz-ac43a6773e"
  },
  {  "n": "Roaming Bears RV",  "c": "Houston",  "p": "281-872-9200",  "u": "https://roamingbearsrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Roaming Bears RV repairs trailers, fifth wheels, motorhomes, camper vans and toy haulers at its shop at 16712 N Freeway in Houston, and also sends technicians out for on-site service on many jobs. The site lists roof replacement, generator service, air conditioning, appliances, flooring, brakes and drivetrain work along with body, fiberglass and paint repair. They advertise financing and can bill insurance.",  "g": [
    "RV repair",
@@ -641,7 +641,7 @@ window.RV_LISTINGS_TX = [
    "insurance work"
   ],  "base": "houston",  "areas": [
    "houston"
-  ],  "region": "Houston area",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-0c71fb30eb"
+  ],  "region": "Houston area",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-0c71fb30eb"
  },
  {  "n": "Joe's Complete RV Repair",  "c": "Houston",  "p": "832-687-9566",  "u": "https://completervrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Joe's Complete RV Repair is a Houston shop at 8614 Rockmore Drive that does roof replacement, doors and windows, welding and fabrication, custom paint, and body and collision repair on all RV types. Joe has worked on large vehicles including buses and Class A motorhomes since the 1980s. The shop works directly with insurance companies and is open Monday through Saturday.",  "g": [
    "RV repair",
@@ -704,7 +704,7 @@ window.RV_LISTINGS_TX = [
    "columbus",
    "conroe",
    "the woodlands"
-  ],  "region": "Katy and surrounding Houston areas",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-e1b44012ff"
+  ],  "region": "Katy and surrounding Houston areas",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-e1b44012ff"
  },
  {  "n": "Action RV Service Center",  "c": "Conroe",  "p": "(936) 441-1165",  "u": "https://www.actionrvconroetexas.com/",  "t": "center",  "e": false,  "r": false,  "d": "Action RV Service Center in Conroe is a full-service RV repair shop and collision center for towables and motorized RVs. The team handles appliances, flooring, leveling systems, electrical, camera and entertainment systems, towing equipment and paint and body work. Action RV also offers pre-purchase inspections and works with insurance.",  "g": [
    "RV repair",
@@ -725,7 +725,7 @@ window.RV_LISTINGS_TX = [
    "Truma service"
   ],  "base": "conroe",  "areas": [
    "conroe"
-  ],  "region": "Conroe",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-f44e6b6531"
+  ],  "region": "Conroe",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-f44e6b6531"
  },
  {  "n": "Prestige RV Service",  "c": "Alvin",  "p": "281-245-6057",  "u": "https://www.prestigerv.net/",  "t": "both",  "e": false,  "r": false,  "d": "Prestige RV Service runs mobile service and a shop in Alvin by appointment. It repairs and maintains motorhomes, fifth wheels, toy haulers, travel trailers and pop-ups, and also works on trailer types including livestock, food, utility and boat trailers. The company handles insurance and warranty repairs and guarantees its workmanship for 60 days.",  "g": [
    "RV repair",
@@ -735,7 +735,7 @@ window.RV_LISTINGS_TX = [
    "insurance and warranty repairs"
   ],  "base": "alvin",  "areas": [
    "alvin"
-  ],  "region": "Brazoria, Harris, Galveston and Fort Bend Counties",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-19d195d592"
+  ],  "region": "Brazoria, Harris, Galveston and Fort Bend Counties",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-19d195d592"
  },
  {  "n": "EZ-Mobile-RV-Repair",  "c": "Freeport",  "p": "832-769-2719",  "u": "https://ez-mobile-rv-repair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "EZ-Mobile-RV-Repair is a mobile RV repair and maintenance service working out of Freeport on the Brazoria County coast. The business advertises prompt, professional on-site RV repair and asks customers to call for service. Its site lists a single direct phone line for scheduling.",  "g": [
    "RV repair",
@@ -743,7 +743,7 @@ window.RV_LISTINGS_TX = [
    "RV maintenance"
   ],  "base": "freeport",  "areas": [
    "freeport"
-  ],  "region": "Brazoria County",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-e77143a1ce"
+  ],  "region": "Brazoria County",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-e77143a1ce"
  },
  {  "n": "Higher Level RV Services",  "c": "San Leon",  "p": "979-800-6978",  "u": "https://higherlevelrvservices.com/",  "t": "both",  "e": false,  "r": false,  "d": "Higher Level RV Services offers mobile on-site repair and a 4,000 square foot shop in San Leon, run by an NRVTA-certified technician. Work includes A/C tune-ups, furnace restoration, appliance and refrigerator diagnostics, LP gas pressure checks, water systems, slides, jacks and roof sealant inspection. The site publishes a mobile fee and an hourly shop rate.",  "g": [
    "RV repair",
@@ -754,7 +754,7 @@ window.RV_LISTINGS_TX = [
    "roof maintenance"
   ],  "base": "san leon",  "areas": [
    "san leon"
-  ],  "region": "San Leon and surrounding areas",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-7c81a3fddf"
+  ],  "region": "San Leon and surrounding areas",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-7c81a3fddf"
  },
  {  "n": "Galveston RV Roofing",  "c": "San Leon",  "p": "409-241-0932",  "u": "https://www.galvestonrvroofing.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Galveston RV Roofing is a mobile RV roofing company based in San Leon that comes to the RV rather than requiring it to be towed. It handles roof repair, full roof replacement, restoration and resealing, slide-out seal replacement, and leak detection with moisture scans. The site offers emergency service for storm damage and separation while driving, and states 24/7 call or text.",  "g": [
    "RV roof repair",
@@ -765,7 +765,7 @@ window.RV_LISTINGS_TX = [
    "24/7"
   ],  "base": "san leon",  "areas": [
    "san leon"
-  ],  "region": "Galveston, Harris & Brazoria Counties",  "spec": "Emergency services for storm damage and separation while driving; help resolving insurance claims.",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-40ce30cdc5"
+  ],  "region": "Galveston, Harris & Brazoria Counties",  "spec": "Emergency services for storm damage and separation while driving; help resolving insurance claims.",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-40ce30cdc5"
  },
  {  "n": "Byron's RV Repair LLC",  "c": "Beaumont",  "p": "(409) 794-2243",  "u": "https://www.byronsrvrepairtx.com/",  "t": "mobile",  "e": true,  "r": true,  "d": "Byron's RV Repair is an RVIA-certified RV repair business serving the Golden Triangle area from Beaumont. It makes mobile service calls and offers pickup and delivery in some cases, and states it provides 24/7 emergency services and roadside assistance. The company accepts insurance claims and works with manufacturer and extended warranties.",  "g": [
    "RV repair",
@@ -776,7 +776,7 @@ window.RV_LISTINGS_TX = [
    "warranty work"
   ],  "base": "beaumont",  "areas": [
    "beaumont"
-  ],  "region": "Golden Triangle & Surrounding Areas",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-d8262e6aea"
+  ],  "region": "Golden Triangle & Surrounding Areas",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-d8262e6aea"
  },
  {  "n": "Qualls RV Service",  "c": "Beaumont",  "p": "409-656-3052",  "u": "https://www.quallsrvservice.com/",  "t": "center",  "e": false,  "r": false,  "d": "Qualls RV Service is a family-owned RV repair shop at 6430 Westwood Blvd in Beaumont with over 40 years of experience. Customers bring the RV in for appliance and air conditioning repair, underbody and structural work, and other service. Parts installed come with a manufacturer's warranty.",  "g": [
    "RV repair",
@@ -796,7 +796,7 @@ window.RV_LISTINGS_TX = [
    "24/7 emergency"
   ],  "base": "houston",  "areas": [
    "houston"
-  ],  "region": "Houston, Texas and surrounding areas",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-045f219a79"
+  ],  "region": "Houston, Texas and surrounding areas",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-045f219a79"
  },
  {  "n": "Cutting Edge RV Service",  "c": "Baytown",  "p": "281-576-0044",  "u": "https://cuttingedgervservice.com/",  "t": "both",  "e": false,  "r": false,  "d": "Cutting Edge RV Service is based at 12535 Interstate 10 East in Baytown and runs mobile repair vans stocked with RV parts alongside its shop. Mobile service reaches Wallisville, Anahuac, Liberty, Dayton, Crosby, Baytown, Cove and Mont Belvieu. Vans carry air conditioners, water heaters, refrigerators, microwaves, furnaces, leveling systems, slide-out motors and tanks.",  "g": [
    "RV repair",
@@ -814,7 +814,7 @@ window.RV_LISTINGS_TX = [
    "baytown",
    "cove",
    "mont belvieu"
-  ],  "region": "East Houston",  "spec": "Major repairs such as slide-out floor rebuilds, roof replacements, and blow-out damage with interior damage are scheduled at their shop facility.",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-e28c96e4a9"
+  ],  "region": "East Houston",  "spec": "Closing for good on December 31, 2026.",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-e28c96e4a9"
  },
  {  "n": "Homeaway Camping",  "c": "Brookshire",  "p": "(832) 859-9850",  "u": "https://www.homeawaycamping.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Homeaway Camping is a mobile RV repair service working out of the Brookshire and Katy area west of Houston. Certified technician Phillip Williams holds NRVTA Level 1 and RVTAA certifications plus Lippert factory training. The site lists roof inspection and sealing, awnings and slide-outs, HVAC, propane and water heater service, tank sanitation, battery, converter and generator maintenance, electrical, brakes and appliances.",  "g": [
    "RV repair",
@@ -828,7 +828,7 @@ window.RV_LISTINGS_TX = [
    "katy",
    "hempstead",
    "sealy"
-  ],  "region": "West Houston",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-392ae2ae5e"
+  ],  "region": "West Houston",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-392ae2ae5e"
  },
  {  "n": "The Full Hook Up Mobile RV Repair",  "c": "Tomball",  "p": "832-349-2716",  "u": "https://fullhookupmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "The Full Hook Up Mobile RV Repair is a certified and insured mobile RV technician based in Tomball serving the surrounding area. It services motorhomes, fifth wheels, bumper pulls and living quarters, with roof reseals, awning repair, air conditioners and furnaces, plumbing, refrigeration, electrical systems, batteries and converters. Customers call to request an estimate.",  "g": [
    "RV repair",
@@ -839,7 +839,7 @@ window.RV_LISTINGS_TX = [
   ],  "base": "tomball",  "areas": [
    "tomball",
    "the woodlands"
-  ],  "region": "Tomball and surrounding",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-897b8cb33b"
+  ],  "region": "Tomball and surrounding",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-897b8cb33b"
  },
  {  "n": "Woodlands RV Center",  "c": "The Woodlands",  "p": "281-363-2300",  "u": "https://woodlandsrvcenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "Woodlands RV Center in The Woodlands provides RV repair and collision service for motorhomes, fifth wheels and travel trailers. Its I-CAR Gold Class and ASE-certified team handles mechanical and engine repair, frame straightening, custom color-matched paint, roof and exterior maintenance, slide-out service, and electrical and plumbing diagnostics. The site says the business has worked on North Houston vehicles since 1995.",  "g": [
    "RV repair",
@@ -861,7 +861,7 @@ window.RV_LISTINGS_TX = [
    "insurance and warranty claims"
   ],  "base": "brenham",  "areas": [
    "brenham"
-  ],  "region": "Washington County and surrounding areas",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-8e60e5b953"
+  ],  "region": "Washington County and surrounding areas",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-8e60e5b953"
  },
  {  "n": "Waymaker RV Services",  "c": "Sealy",  "p": "979-399-9800",  "u": "https://waymakerrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Waymaker RV Services is a mobile RV service and repair business based in Sealy. It comes to the customer at a campsite, home or on the road. The site says it repairs A/C, furnace, water heater, propane system, plumbing and electrical, and lists coverage across Katy, Sealy, Columbus and Brookshire.",  "g": [
    "RV repair",
@@ -875,7 +875,7 @@ window.RV_LISTINGS_TX = [
    "sealy",
    "columbus",
    "brookshire"
-  ],  "region": "Sealy and surrounding",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-8c192c195e"
+  ],  "region": "Sealy and surrounding",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-8c192c195e"
  },
  {  "n": "C & D RV Service Center",  "c": "Pasadena",  "p": "713-534-6304",  "u": "https://cdrvservicecenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "C & D RV Service Center is a family-owned full-service RV and trailer repair facility at 2311 Preston Ave in Pasadena. It works on all years, makes and models of travel trailers, motorhomes, enclosed trailers and box trucks, with roof-mounted A/C installation, appliances, flooring, electrical, roofing, body and slide-out repair, plus small engine work on Onan units. A 3,000 square foot parts and accessories showroom is on site.",  "g": [
    "RV repair",
@@ -895,16 +895,18 @@ window.RV_LISTINGS_TX = [
    "battery testing"
   ],  "base": "rosenberg",  "areas": [
    "rosenberg"
-  ],  "region": "Rosenberg and surrounding",  "reg": "gulf-coast",  "seen": "Sep 2026",  "id": "biz-52e283f74a"
+  ],  "region": "Rosenberg and surrounding",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-52e283f74a"
  },
- {  "n": "Heart of Texas RV Pros (HOT RV Pros)",  "c": "Temple, TX",  "p": "844-278-7767",  "u": "https://hotrvpros.com/service/",  "t": "both",  "e": false,  "r": false,  "d": "Heart of Texas RV Pros runs an RV service department at 4068 Paramount Parkway in Temple and also sends mobile service to customers around Central Texas. The shop repairs appliances, plumbing, electrical, hydraulic, integrated control and monitoring systems, slide outs, leveling systems, roofs, doors, awnings and exterior lighting, and it has a full paint and body shop with a full length paint booth. It also builds custom conversions and remodels, performs pre-purchase inspections, and works with insurance companies.",  "g": [
+ {  "n": "Heart of Texas RV Pros (HOT RV Pros)",  "c": "Rogers, TX",  "p": "844-278-7767",  "u": "https://hotrvpros.com/service/",  "t": "both",  "e": false,  "r": false,  "d": "Heart of Texas RV Pros runs an RV service department at 12102 US 190 in Rogers, east of Temple, and also sends mobile service to customers around Central Texas. The shop repairs appliances, plumbing, electrical, hydraulic, integrated control and monitoring systems, slide outs, leveling systems, roofs, doors, awnings and exterior lighting, and it has a full paint and body shop with a full length paint booth. It also builds custom conversions and remodels, performs pre-purchase inspections, and works with insurance companies.",  "g": [
    "RV-specific",
    "in shop service",
    "mobile service",
    "paint and body shop",
    "insurance work",
    "remodeling"
-  ],  "base": "temple",  "areas": [],  "region": "Central Texas (Heart of Texas)",  "reg": "waco",  "id": "biz-be7e0c023c"
+  ],  "base": "rogers",  "areas": [
+   "temple"
+  ],  "region": "Central Texas (Heart of Texas)",  "reg": "waco",  "seen": "Dec 2026",  "id": "biz-1001ff6b5e"
  },
  {  "n": "Love Fixin RV",  "c": "Killeen, TX",  "p": "(254) 551-7731",  "u": "https://www.lovefixinrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Love Fixin RV is a bonded and insured mobile RV repair technician based in Killeen, TX 76543. Technician Bill Hosler comes to the customer's campsite, driveway or storage facility to service HVAC, electrical, plumbing, water heaters, refrigeration and roof inspections, and offers exterior and interior repair and renovation. Hours are Monday through Friday 9am to 5pm, with Saturday and Sunday by appointment only.",  "g": [
    "RV-specific",
@@ -927,7 +929,7 @@ window.RV_LISTINGS_TX = [
    "salado",
    "temple",
    "the grove"
-  ],  "region": "Bell County",  "reg": "waco",  "id": "biz-970bbb9f9e"
+  ],  "region": "Bell County",  "reg": "waco",  "seen": "Dec 2026",  "id": "biz-970bbb9f9e"
  },
  {  "n": "Compass Conversions",  "c": "Temple, TX",  "p": "254-771-9909",  "u": "https://compassconversions.com/",  "t": "center",  "e": false,  "r": false,  "d": "Compass Conversions is an RV maintenance, repair and remodeling shop in Temple, Texas. The team handles RV repair and routine maintenance, renovates RVs with modern features, works with insurance companies on repairs, and also does horse trailer and custom trailer conversions into living quarters built to RVIA standards. Service is scheduled by appointment by calling 254-771-9909.",  "g": [
    "RV-specific",
@@ -943,7 +945,7 @@ window.RV_LISTINGS_TX = [
    "NRVTA certified"
   ],  "base": "belton",  "areas": [
    "belton"
-  ],  "reg": "waco",  "id": "biz-4e4c75a449"
+  ],  "reg": "waco",  "seen": "Dec 2026",  "id": "biz-4e4c75a449"
  },
  {  "n": "Family RV Inspection & Mobile Repair",  "c": "Whitney, TX",  "p": "(254) 580-3929",  "u": "https://familyinspectionservices.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "Family RV Inspection & Mobile Repair is a veteran owned mobile RV repair company based in Whitney, Texas. Jason Gray's technicians diagnose and repair RV water heaters, air conditioning, plumbing and electrical systems at the customer's location, and also provide RV maintenance and diagnostics. The company says it can be trusted with all of a customer's roadside assistance needs and can diagnose and repair the issue quickly to get them back on the road, with hours Monday through Friday 8am to 6pm and Saturday 8am to noon.",  "g": [
    "RV-specific",
@@ -952,7 +954,7 @@ window.RV_LISTINGS_TX = [
    "roadside assistance"
   ],  "base": "whitney",  "areas": [
    "whitney"
-  ],  "reg": "waco",  "id": "biz-3c55c4e333"
+  ],  "reg": "waco",  "seen": "Dec 2026",  "id": "biz-3c55c4e333"
  },
  {  "n": "DCB RV Repairs",  "c": "Mexia, TX",  "p": "817-933-7087",  "u": "https://dcbrvrepairs.com/",  "t": "center",  "e": false,  "r": false,  "d": "DCB RV Repairs is an RV service and collision repair shop in Mexia, Texas with more than 20 years in the RV industry. The shop handles RV roof systems and full roof replacements, yearly and semi-annual maintenance, wheel bearing packing, slide service, generator service, and customizing work such as solar, satellite, under carriage lighting and leveling systems. It handles insurance claims from any carrier, and repairs carry a 90 day or 2,500 mile warranty while collision repairs carry a 120 day or 3,500 mile warranty.",  "g": [
    "RV-specific",
@@ -999,7 +1001,7 @@ window.RV_LISTINGS_TX = [
   ],  "base": "elm mott",  "areas": [
    "waco",
    "elm mott"
-  ],  "region": "Central Texas",  "spec": "does not do engine or front-end work",  "reg": "waco",  "id": "biz-aeb259fbc2"
+  ],  "region": "Central Texas",  "spec": "does not do engine or front-end work",  "reg": "waco",  "seen": "Dec 2026",  "id": "biz-aeb259fbc2"
  },
  {  "n": "SATX Mobile RV Repair",  "c": "San Antonio, TX",  "p": "210-756-2300",  "u": "https://sanantoniomobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "SATX Mobile RV Repair is a 100% mobile service, so the technician comes to your driveway, campground, storage lot or the roadside rather than you bringing the RV in. Its own site lists same-day mobile diagnostics and repair for air conditioning, electrical, plumbing, roof leaks and generators, along with inspections, and says it covers the San Antonio area and the surrounding Hill Country.",  "g": [
    "Mobile only",
@@ -1012,15 +1014,15 @@ window.RV_LISTINGS_TX = [
    "boerne"
   ],  "region": "San Antonio and the I-35 corridor",  "reg": "san-antonio",  "seen": "Dec 2026",  "id": "biz-569a242e19"
  },
- {  "n": "Cypress RV Repair",  "c": "San Antonio, TX",  "p": "210-935-1088",  "u": "https://cypressrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Cypress RV Repair is a mobile RV repair and inspection business working out of San Antonio and covering the Hill Country towns north of it, including Bulverde, Spring Branch, Canyon Lake and New Braunfels. Its own site describes coming to the customer and lists interior and electrical repair among its services.",  "g": [
+ {  "n": "Cypress RV Repair",  "c": "Bulverde, TX",  "p": "210-935-1088",  "u": "https://cypressrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Cypress RV Repair is a mobile RV repair and inspection business based in Bulverde and covering the Hill Country towns north of San Antonio, including Bulverde, Spring Branch, Canyon Lake and New Braunfels. Its own site describes coming to the customer and lists interior and electrical repair among its services.",  "g": [
    "Mobile only",
    "Hill Country"
-  ],  "base": "san antonio",  "areas": [
+  ],  "base": "bulverde",  "areas": [
    "bulverde",
    "spring branch",
    "canyon lake",
    "new braunfels"
-  ],  "region": "San Antonio and the I-35 corridor",  "reg": "san-antonio",  "id": "biz-e54d9a7808"
+  ],  "region": "San Antonio and the I-35 corridor",  "reg": "san-antonio",  "seen": "Dec 2026",  "id": "biz-a0b4b80a0b"
  },
  {  "n": "Discount RV Mobile Repair & Service Center",  "c": "San Antonio, TX",  "p": "210-744-5271",  "u": "https://discountrvmobilerepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Discount RV Mobile Repair & Service Center runs both a mobile service and a shop in San Antonio, and its own site describes it as a choice for all types of RV repair and maintenance, serving RV and camper owners across the region. The services it lists include roof systems, awnings, air conditioning, furnace and water heater work, plumbing, electrical and solar, and slide-outs, and it also carries RV parts and accessories.",  "g": [
    "Mobile and shop",
@@ -1041,7 +1043,7 @@ window.RV_LISTINGS_TX = [
    "boerne",
    "blanco",
    "canyon lake"
-  ],  "region": "San Antonio and the I-35 corridor",  "reg": "san-antonio",  "id": "biz-e31e3a8d2a"
+  ],  "region": "San Antonio and the I-35 corridor",  "reg": "san-antonio",  "seen": "Dec 2026",  "id": "biz-e31e3a8d2a"
  },
  {  "n": "RGV RV Repair",  "c": "McAllen, TX",  "p": "(956) 420-6868",  "u": "https://rgvrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RGV RV Repair is a mobile service working across the Rio Grande Valley, from McAllen and Edinburg through Mission, Pharr, Weslaco, Harlingen and Brownsville. Its own site describes detail-focused mobile work covering diagnostics, appliance repair, roof leaks, slide-outs, electrical problems and inspections, so the technician comes to the coach rather than the coach going to a shop.",  "g": [
    "Mobile only",
@@ -1078,7 +1080,7 @@ window.RV_LISTINGS_TX = [
    "port isabel",
    "harlingen",
    "brownsville"
-  ],  "region": "McAllen, Harlingen and the Rio Grande Valley",  "reg": "rio-grande-valley",  "id": "biz-f52a86a313"
+  ],  "region": "McAllen, Harlingen and the Rio Grande Valley",  "reg": "rio-grande-valley",  "seen": "Dec 2026",  "id": "biz-f52a86a313"
  },
  {  "n": "Miller's Mobile RV Solutions",  "c": "Harlingen, TX",  "p": "(956) 410-9712",  "u": "https://www.millersmobilervsolutions.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Miller's Mobile RV Solutions is a mobile maintenance and repair service out of Harlingen covering South Texas, and its own site gives its service fee as covering work within 50 miles. It is a Lippert and NTP-Stag dealer, which means parts come through those distributors, and it also rents RVs.",  "g": [
    "Mobile only",
@@ -1091,7 +1093,7 @@ window.RV_LISTINGS_TX = [
    "brownsville",
    "weslaco",
    "mercedes"
-  ],  "region": "McAllen, Harlingen and the Rio Grande Valley",  "reg": "rio-grande-valley",  "id": "biz-05bb7d604a"
+  ],  "region": "McAllen, Harlingen and the Rio Grande Valley",  "reg": "rio-grande-valley",  "seen": "Dec 2026",  "id": "biz-05bb7d604a"
  },
  {  "n": "New Beginnings RV",  "c": "Mission, TX",  "p": "720-341-9892",  "u": "https://newbeginningsrv.com/home",  "t": "mobile",  "e": false,  "r": false,  "d": "New Beginnings RV is a mobile repair and inspection service based in Mission, covering electrical, plumbing and appliance work, air conditioning and furnace repair, water heaters, leveling and awnings. Its own site says its technicians come to the customer's location and that the business moves between locations through the year.",  "g": [
    "Mobile only",
@@ -1102,7 +1104,7 @@ window.RV_LISTINGS_TX = [
    "mcallen",
    "rio grande city",
    "edinburg"
-  ],  "region": "McAllen, Harlingen and the Rio Grande Valley",  "reg": "rio-grande-valley",  "id": "biz-4399cf67c9"
+  ],  "region": "McAllen, Harlingen and the Rio Grande Valley",  "reg": "rio-grande-valley",  "seen": "Dec 2026",  "id": "biz-4399cf67c9"
  },
  {  "n": "Houston RV Repair",  "c": "Houston, TX",  "p": "832-957-3970",  "u": "https://www.houstonrvrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "RV repair and body shop at 16712 North Freeway, Suite B in north Houston that has operated since 2006. It services motorhomes and travel trailers bumper to bumper, with an in-house shop and a mobile option, covering roof replacement, generators, floors, air conditioning, awnings, leveling jacks, brakes, engine diagnostics, water heaters and slide-outs. It is a Norcold dealer, a Crazy Roof Seal dealer and an Onan certified repair facility, and it handles warranty and insurance work.",  "g": [
    "rv service center",

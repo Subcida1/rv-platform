@@ -4,7 +4,7 @@
 window.RV_LISTINGS_FL = [
  {  "n": "Ed's RV Solutions",  "c": "Port Charlotte, FL",  "p": "(833) 783-4948",  "u": "https://www.edsrvsolutions.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Ed's RV Solutions is a mobile RV repair service based in Port Charlotte that comes to the customer for onsite service and repair. The owner is a Master Certified RV Technician who specializes in solar installation, RV appliances, electrical issues, and heating and cooling. The shop is a preferred technician for Airstream, Entegra, Grand Design, REV, Tiffin, and Newmar, and a direct dealer for Carefree, Coleman, Dometic, GE RV Appliances, Girard, Lippert, Norcold, Thetford, Suburban, Splendide, Victron Energy, and Aqua-hot.",  "g": [
    "mobile tech"
-  ],  "base": "port charlotte",  "areas": [],  "region": null,  "spec": null,  "reg": "tampa-fl",  "id": "biz-e95228327e"
+  ],  "base": "port charlotte",  "areas": [],  "region": null,  "spec": null,  "reg": "tampa-fl",  "seen": "Dec 2026",  "id": "biz-e95228327e"
  },
  {  "n": "Interstate Mobile RV Service, LLC",  "c": "Orlando, FL",  "p": "407-861-6380",  "u": "https://imrvs.net/",  "t": "mobile",  "e": true,  "r": false,  "d": "Interstate Mobile RV Service is a mobile RV repair company based in Orlando that comes directly to the customer. It handles air conditioning, refrigerators, plumbing systems, electrical components, and holding tank cleaning. The service area covers the Orlando Metro including Clermont, Kissimmee, Lake Buena Vista, Winter Garden, St. Cloud, Windermere, Apopka, Celebration, Winter Springs, Winter Park, and Oviedo. Emergency service is available, and the technician is NRVTA and RVTAA certified.",  "g": [
    "mobile tech"
@@ -20,7 +20,7 @@ window.RV_LISTINGS_FL = [
    "winter springs",
    "winter park",
    "oviedo"
-  ],  "region": "Orlando Metro",  "spec": null,  "reg": "orlando-fl",  "id": "biz-aae32461f6"
+  ],  "region": "Orlando Metro",  "spec": null,  "reg": "orlando-fl",  "seen": "Dec 2026",  "id": "biz-aae32461f6"
  },
  {  "n": "Flash RV Mobile Repair",  "c": "Melbourne, FL",  "p": "(206) 504-6067",  "u": "https://flashrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Flash RV Mobile Repair is a veteran-owned, RVTI Master Certified mobile RV repair service covering Brevard, Indian River, and Osceola Counties. The technician comes to the driveway, storage lot, campground, or roadside, and repairs air conditioners, plumbing, electrical systems, appliances, roof and leak sealing, awnings, leveling and slide-out systems, generators, and trailer wheel bearings. The business states plainly that it does not service residential appliances, motorized chassis components, waste tanks, or detailing.",  "g": [
    "mobile tech"
@@ -47,7 +47,7 @@ window.RV_LISTINGS_FL = [
    "vero beach",
    "palm city",
    "hobe sound"
-  ],  "region": "Florida's Treasure Coast",  "spec": "Interior detailing is not offered.",  "reg": "treasure-coast-fl",  "id": "biz-887ee1e8ea"
+  ],  "region": "Florida's Treasure Coast",  "spec": "Interior detailing is not offered.",  "reg": "treasure-coast-fl",  "seen": "Dec 2026",  "id": "biz-887ee1e8ea"
  },
  {  "n": "Treasure Coast RV Repair",  "c": "Port St. Lucie, FL",  "p": "772-677-1583",  "u": "https://treasurecoastrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Treasure Coast RV Repair is a mobile RV service that fixes RVs where they are parked, across St. Lucie, Martin, and Indian River counties. It covers eleven service categories including electrical, plumbing, AC, solar, roofing, slideouts, appliances, generator maintenance, inspections, exterior work, and water damage. The company states it handles the living-space side and does not work on engines, transmissions, or drivetrains.",  "g": [
    "mobile tech"
@@ -66,15 +66,21 @@ window.RV_LISTINGS_FL = [
    "fellsmere",
    "indian river shores",
    "wabasso"
-  ],  "region": "the Treasure Coast",  "spec": "We don't work on engines, transmissions, or drivetrains.",  "reg": "treasure-coast-fl",  "id": "biz-e5c8a88de0"
+  ],  "region": "the Treasure Coast",  "spec": "We don't work on engines, transmissions, or drivetrains.",  "reg": "treasure-coast-fl",  "seen": "Dec 2026",  "id": "biz-e5c8a88de0"
  },
- {  "n": "Farley's Mobile RV Repair",  "c": "Sarasota, FL",  "p": "+1 941-549-1111",  "u": "https://www.farleysrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Farley's Mobile RV Repair is a family-owned mobile service that brings certified technicians to the campsite, driveway, or storage lot in Sarasota, Manatee, and Hillsborough counties. The technicians are RVSA master certified and handle electrical systems, air conditioning and heating, plumbing and appliances, roofing and seal repair, windows, doors, and slide-outs, plus preventive maintenance. The business emphasizes rapid diagnostics, clear estimates, and same-day service.",  "g": [
+ {  "n": "Farley's Mobile RV Repair",  "c": "Sun City Center, FL",  "p": "+1 941-549-1111",  "u": "https://www.farleysrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Farley's Mobile RV Repair is a family-owned mobile service that brings certified technicians to the campsite, driveway, or storage lot around Sun City Center, Ruskin, Apollo Beach, Parrish, southern Riverview and Wimauma. The technicians are RVSA master certified and handle electrical systems, air conditioning and heating, plumbing and appliances, roofing and seal repair, windows, doors, and slide-outs, plus preventive maintenance. The business emphasizes rapid diagnostics, clear estimates, and same-day service.",  "g": [
    "mobile tech"
-  ],  "base": "sarasota",  "areas": [],  "region": "Sarasota, Manatee, and Hillsborough counties",  "spec": null,  "reg": "tampa-fl",  "id": "biz-311c564518"
+  ],  "base": "sun city center",  "areas": [
+   "ruskin",
+   "apollo beach",
+   "parrish",
+   "riverview",
+   "wimauma"
+  ],  "region": null,  "spec": null,  "reg": "tampa-fl",  "seen": "Dec 2026",  "id": "biz-5b72a1da82"
  },
  {  "n": "Mobile RV Repair Florida",  "c": "Fort Myers, FL",  "p": "239-778-1727",  "u": "https://www.mobilervrepairflorida.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV Repair Florida is a strictly mobile RV repair service covering Southwest Florida from Fort Myers. The certified RV mechanic comes to the customer for cosmetic repairs, electrical, plumbing, HVAC, appliances, roofs, windows, slide outs, and floors, and also does inspections and a new buyer program. The company performs routine engine maintenance and keeps records of previous work.",  "g": [
    "mobile tech"
-  ],  "base": "fort myers",  "areas": [],  "region": "Southwest Florida",  "spec": "We are strictly a mobile repair service right now.",  "reg": "southwest-fl",  "id": "biz-7df44ccca5"
+  ],  "base": "fort myers",  "areas": [],  "region": "Southwest Florida",  "spec": "We are strictly a mobile repair service right now.",  "reg": "southwest-fl",  "seen": "Dec 2026",  "id": "biz-7df44ccca5"
  },
  {  "n": "Next Level RV",  "c": "Ocala, FL",  "p": "352-274-8008",  "u": "https://www.nextlevelrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Next Level RV is a family-owned, on-call mobile RV repair business that meets customers at their home, an RV park, or the side of the road. It provides mobile RV maintenance, repairs, and installation for Central Florida RV owners. The service area covers Ocala, Gainesville, The Villages, Belleview, and Lake, Sumter, Marion, and Alachua Counties.",  "g": [
    "mobile tech"
@@ -83,7 +89,7 @@ window.RV_LISTINGS_FL = [
    "gainesville",
    "the villages",
    "belleview"
-  ],  "region": "Lake, Sumter, Marion and Alachua Counties",  "spec": null,  "reg": "north-fl",  "id": "biz-45457967e2"
+  ],  "region": "Lake, Sumter, Marion and Alachua Counties",  "spec": null,  "reg": "north-fl",  "seen": "Dec 2026",  "id": "biz-45457967e2"
  },
  {  "n": "Honest RV Mobile Repair",  "c": "Gainesville, FL",  "p": "(352) 213-8376",  "u": "https://www.honestrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Honest RV Mobile Repair is a certified, licensed, and insured mobile RV service covering Gainesville, Alachua, High Springs, Archer, Newberry, Reddick, Ocala, and other north central Florida cities. It provides general repairs, preventive maintenance, inspections, solar panel installations and off-grid power upgrades, electrical diagnostics, and complex system repairs for motorhomes, fifth wheels, travel trailers, horse trailers, and buses. The technician holds RVTI and RVTAA certification plus manufacturer certifications from Onan, Firefly, Coleman-Mach, Suburban, Lippert, and Victron, and is state licensed in LP gas.",  "g": [
    "mobile tech"
@@ -95,14 +101,14 @@ window.RV_LISTINGS_FL = [
    "newberry",
    "reddick",
    "ocala"
-  ],  "region": "north central Florida",  "spec": null,  "reg": "north-fl",  "id": "biz-748d944243"
+  ],  "region": "north central Florida",  "spec": null,  "reg": "north-fl",  "seen": "Dec 2026",  "id": "biz-748d944243"
  },
  {  "n": "MobilePro RV Service & Repair",  "c": "Gainesville, FL",  "p": "(352) 642-2702",  "u": "https://mobileprorvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "MobilePro RV Service & Repair is a mobile RV service based in Gainesville. Mark, the owner, holds a Level 4 Master Technician Certification and handles heating, air conditioning, hot water systems, refrigerators, furnaces, heaters, generators, tanks and plumbing, tow vehicle control, and towed vehicle gear. The business keeps long-term relationships with RV parks and campgrounds around Gainesville for on-site service during extended stays.",  "g": [
    "mobile tech"
   ],  "base": "gainesville",  "areas": [
    "gainesville",
    "newberry"
-  ],  "region": null,  "spec": null,  "reg": "north-fl",  "id": "biz-0246c38c51"
+  ],  "region": null,  "spec": null,  "reg": "north-fl",  "seen": "Dec 2026",  "id": "biz-0246c38c51"
  },
  {  "n": "Happy Trails RV Service, LLC",  "c": "Ocala, FL",  "p": "352-577-2212",  "u": "https://www.happytrailsrvservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Happy Trails RV Service is an on-call mobile RV repair service based in Ocala that completes all work at the customer's site or home across North and Central Florida. It repairs and services all classes of RVs including Class A and C motorhomes, travel trailers, fifth wheels, and horse trailer living quarters, with LP appliance specialization, refrigerators, water heaters, furnaces, roof air conditioning, generators, electrical, plumbing, awnings, and inspections. The business focuses on the RV specialties rather than what is under the hood and vehicle mechanics, and offers 24 hour on-call service seven days a week.",  "g": [
    "mobile tech"
@@ -137,7 +143,7 @@ window.RV_LISTINGS_FL = [
    "wildwood",
    "williston",
    "yankeetown"
-  ],  "region": "North & Central Florida",  "spec": "Our troubleshooting and RV repair service focuses on the Recreational Vehicle specialties rather than what is under the hood and vehicle mechanics.",  "reg": "north-fl",  "id": "biz-bc0fd84f33"
+  ],  "region": "North & Central Florida",  "spec": "Our troubleshooting and RV repair service focuses on the Recreational Vehicle specialties rather than what is under the hood and vehicle mechanics.",  "reg": "north-fl",  "seen": "Dec 2026",  "id": "biz-bc0fd84f33"
  },
  {  "n": "Midway Mobile RV Service LLC",  "c": "Pensacola, FL",  "p": "(850) 332-1345",  "u": "http://yourmobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Midway Mobile RV Service is a certified, fully insured mobile RV technician that comes to the customer for service and repair in Pensacola, Gulf Breeze, Navarre, Fort Walton, Destine, Pace, and surrounding areas. Repairs include furnaces, roof top A/C units, water heaters, converters and inverters, refrigerators, ice makers, vents, ceiling fans, slide-out units, transfer switches, winterizing, roof repair, and collision repair.",  "g": [
    "mobile tech"
@@ -150,7 +156,7 @@ window.RV_LISTINGS_FL = [
  },
  {  "n": "Bill Rawlins Mobile RV Service",  "c": "Pensacola, FL",  "p": "(850) 384-9353",  "u": "http://billrawlinsmobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Bill Rawlins Mobile RV Service is owned and operated by Bill Rawlins, who has over thirty years of experience and RVIA and RVTI certifications. The mobile service comes to homes and local campgrounds and works on pop-up campers, travel trailers, fifth-wheels, and motorhomes. Repairs include air conditioners, awnings, furnaces, LP leaks, water heaters, water leaks, generator maintenance, slide room maintenance, and roof maintenance.",  "g": [
    "mobile tech"
-  ],  "base": "pensacola",  "areas": [],  "region": "Pensacola and Escambia County, Florida",  "spec": null,  "reg": "panhandle-fl",  "id": "biz-e37ca30c85"
+  ],  "base": "pensacola",  "areas": [],  "region": "Pensacola and Escambia County, Florida",  "spec": null,  "reg": "panhandle-fl",  "seen": "Dec 2026",  "id": "biz-e37ca30c85"
  },
  {  "n": "Patriot 360",  "c": "Pace, FL",  "p": "(850) 822-3992",  "u": "https://www.patriot360.net/",  "t": "mobile",  "e": true,  "r": false,  "d": "Patriot 360 is a veteran-owned, fully mobile RV service operating out of Pace, Florida that travels directly to the customer. It offers full-service mobile RV repair, certified inspections, and ongoing maintenance across the Northwest Florida Panhandle from Pensacola to Panama City along the Emerald Coast, and also into Eastern and Southern Alabama. Core services include plumbing, roof leaks, electrical, slide-outs, appliances, furnace and water heater fixes, A/C repair and installation, and generator care, with 24/7 availability for emergencies and on-the-go repairs.",  "g": [
    "mobile tech"
@@ -164,15 +170,15 @@ window.RV_LISTINGS_FL = [
    "milton",
    "panama city",
    "pace"
-  ],  "region": "Northwest Florida Panhandle",  "spec": "Service requests beyond 50 miles roundtrip incur a mileage fee",  "reg": "panhandle-fl",  "id": "biz-313470f60f"
+  ],  "region": "Northwest Florida Panhandle",  "spec": "Service requests beyond 50 miles roundtrip incur a mileage fee",  "reg": "panhandle-fl",  "seen": "Dec 2026",  "id": "biz-313470f60f"
  },
  {  "n": "D-RV Mobile Repair LLC",  "c": "DeFuniak Springs, FL",  "p": "(850) 951-2252",  "u": "https://drvmobilerepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "D-RV Mobile Repair is a licensed and insured mobile RV repair business established in August 2019 with over 20 years of collective RV repair experience. It provides mobile RV services, extended warranty claims, RV insurance claims, and mobile Warranty Forever inspections. The shop address at 191 Lucas Rd in DeFuniak Springs is appointment only.",  "g": [
    "mobile tech"
-  ],  "base": "defuniak springs",  "areas": [],  "region": null,  "spec": "Shop is Appointment Only",  "reg": "panhandle-fl",  "id": "biz-5ea94c71e9"
+  ],  "base": "defuniak springs",  "areas": [],  "region": null,  "spec": "Shop is Appointment Only",  "reg": "panhandle-fl",  "seen": "Dec 2026",  "id": "biz-5ea94c71e9"
  },
  {  "n": "4rvsolutions.com",  "c": "Niceville, FL",  "p": "850-699-1622",  "u": "https://www.4rvsolutions.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "4rvsolutions.com is a mobile RV repair service based in Niceville, Florida with 14 years of experience. The certified technicians serve all makes and models with on-site service across Okaloosa, Walton, and Santa Rosa Counties. Work includes slide rooms and awnings, electrical and plumbing, jack and leveling systems, and roof and exterior care such as sealant, leaks, and wear.",  "g": [
    "mobile tech"
-  ],  "base": "niceville",  "areas": [],  "region": "Okaloosa, Walton, and Santa Rosa Counties",  "spec": null,  "reg": "panhandle-fl",  "id": "biz-6eb6548a99"
+  ],  "base": "niceville",  "areas": [],  "region": "Okaloosa, Walton, and Santa Rosa Counties",  "spec": null,  "reg": "panhandle-fl",  "seen": "Dec 2026",  "id": "biz-6eb6548a99"
  },
  {  "n": "Four Points Mobile RV Services",  "c": "Marathon, FL",  "p": "321 - 426 - 0246",  "u": "https://www.fourpointsrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Four Points Mobile RV Services provides professional mobile RV repair, maintenance, diagnostics, and systems replacement throughout the Florida Keys. The RVTI certified and insured technicians come directly to the RV, campground, RV resort, or property so the owner does not have to move the motorhome, fifth wheel, travel trailer, or camper to a repair shop. They diagnose and repair RV air conditioners, refrigerators, water heaters, electrical systems, plumbing, awnings, slide-outs, leveling systems, roof leaks, and other non-engine RV systems.",  "g": [
    "mobile tech"
@@ -180,14 +186,14 @@ window.RV_LISTINGS_FL = [
    "key largo",
    "marathon",
    "big pine key"
-  ],  "region": "the Florida Keys",  "spec": null,  "reg": "keys-fl",  "id": "biz-6b5c9e6355"
+  ],  "region": "the Florida Keys",  "spec": null,  "reg": "keys-fl",  "seen": "Dec 2026",  "id": "biz-6b5c9e6355"
  },
  {  "n": "Easy Breezy Mobile RV Repair",  "c": "Key Largo, FL",  "p": "(305) 345-9119",  "u": "https://easybreezyrvrepair.com/rvservice",  "t": "mobile",  "e": false,  "r": false,  "d": "Easy Breezy Mobile RV Repair is a mobile-only RV service that comes to the RV owner in the Upper Florida Keys. It services all types of RVs and the systems that make them work. The service area covers Key Largo, Tavernier, Islamorada, and Fiesta Key.",  "g": [
    "mobile tech"
   ],  "base": null,  "areas": [
    "key largo",
    "tavernier"
-  ],  "region": "Upper Florida Keys",  "spec": null,  "reg": "keys-fl",  "id": "biz-438d65d838"
+  ],  "region": "Upper Florida Keys",  "spec": null,  "reg": "keys-fl",  "seen": "Dec 2026",  "id": "biz-438d65d838"
  },
  {  "n": "CTS RV Mobile Mechanic",  "c": "Orlando, FL",  "p": "(407) 562-4100",  "u": "https://rvrepairboss.com/rv-inspections/",  "t": "mobile",  "e": true,  "r": false,  "d": "CTS RV Mobile Mechanic provides mobile RV inspection and maintenance services across Central Florida, and it is a full-service mobile RV mechanic that can inspect, fix, or upgrade at the customer's location. It assesses roof conditions and potential leaks, leveling systems, slide-out operation and seals, and window, door, and exterior panel integrity, and also does appliance diagnostics and installation, interior repairs, electrical system repairs, plumbing and gas services, and generator services. The service area covers the I-4 corridor, the I-95 corridor from Daytona Beach to Melbourne Beach, and all of Lake County and Marion County.",  "g": [
    "mobile tech"
@@ -199,7 +205,7 @@ window.RV_LISTINGS_FL = [
    "clermont",
    "tampa",
    "saint petersburg"
-  ],  "region": "Central Florida",  "spec": null,  "reg": "orlando-fl",  "id": "biz-bb09b70ad3"
+  ],  "region": "Central Florida",  "spec": null,  "reg": "orlando-fl",  "seen": "Dec 2026",  "id": "biz-bb09b70ad3"
  },
  {  "n": "JCRVs Mobile RV Service",  "c": "Minneola, FL",  "p": "(352) 207-6056",  "u": "https://www.thejcrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "JCRVs Mobile RV Service is an owner-operated mobile RV company serving the Minneola, Winter Garden, and Clermont area. With over ten years of experience it handles professional RV repair, full RV renovation, and thorough RV inspection, and it comes to the customer. Service calls start at $100 for those within a 35-mile radius, with an additional $2-per-mile charge further out.",  "g": [
    "mobile tech"
@@ -207,23 +213,23 @@ window.RV_LISTINGS_FL = [
    "minneola",
    "winter garden",
    "clermont"
-  ],  "region": null,  "spec": null,  "reg": "orlando-fl",  "id": "biz-c4333196c2"
+  ],  "region": null,  "spec": null,  "reg": "orlando-fl",  "seen": "Dec 2026",  "id": "biz-c4333196c2"
  },
  {  "n": "Campbell RV",  "c": "Sarasota, FL",  "p": "(941) 342-4330",  "u": "https://www.campbellrv.com/rv-service",  "t": "center",  "e": false,  "r": true,  "d": "Campbell RV operates a full-service RV repair center in Sarasota that it says is the only one in the city. The service center handles chassis and driveline service for gas and diesel RVs, generator service, engine repairs, roof repairs, leak detection, body and collision repair, water damage restoration, A/C and heating, and winterization. Technicians are factory-trained and RVDA certified, and the shop is a Florida RV Trade Association Certified RV Service Center authorized for Workhorse, Ford, Cummins/Onan, and Forest River.",  "g": [
    "service center",
    "chassis"
-  ],  "base": "sarasota",  "areas": [],  "region": null,  "spec": null,  "reg": "tampa-fl",  "id": "biz-93d2a31edf"
+  ],  "base": "sarasota",  "areas": [],  "region": null,  "spec": null,  "reg": "tampa-fl",  "seen": "Dec 2026",  "id": "biz-93d2a31edf"
  },
  {  "n": "American Pro RV Service Center",  "c": "Summerfield, FL",  "p": "352-307-0321",  "u": "https://americanprorvservice.com/",  "t": "center",  "e": false,  "r": true,  "d": "American Pro RV Service Center is an RV and camper repair and maintenance shop in Summerfield with over 30 years of experience. It handles repairs from appliances to plumbing and dry rot, RV restoration of body panels, roofing, and slides, and maintenance that includes completely servicing all parts of the motorhome engine and transmission plus plumbing, hydraulics, and AC. The shop works on all makes and models of RVs and motorhomes, including Keystone, Forest River, Fleetwood, and Coachman, and offers free quotes and a one-year warranty on parts.",  "g": [
    "service center",
    "chassis"
-  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "north-fl",  "id": "biz-543689f1cf"
+  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "north-fl",  "seen": "Dec 2026",  "id": "biz-543689f1cf"
  },
  {  "n": "Airstream of South Florida",  "c": "Fort Myers, FL",  "p": "(239) 693-8200",  "u": "https://www.airstreamofsouthflorida.com/parts-service/service/",  "t": "center",  "e": false,  "r": true,  "d": "Airstream of South Florida is a full service Airstream dealer in Fort Myers with Airstream and RVDA/RVIA certified technicians. Its service and collision center specializes in RV service, maintenance, and body repairs with 100 service bays, and it is an authorized Spartan and Freightliner Chassis Service Center as well as an authorized service center for Newmar, Tiffin, Thor, Airstream, Jayco, Winnebago, Renegade RV, Dynamax, and Pleasure Way. The body shop handles paint and body repair, fiberglass repair and metalwork, part fabrication, suspension repair, roof repairs, and window repair, and it is a direct repair facility for several major insurers.",  "g": [
    "service center",
    "chassis",
    "collision"
-  ],  "base": "fort myers",  "areas": [],  "region": null,  "spec": null,  "reg": "southwest-fl",  "id": "biz-9f9a6aeb31"
+  ],  "base": "fort myers",  "areas": [],  "region": null,  "spec": null,  "reg": "southwest-fl",  "seen": "Dec 2026",  "id": "biz-9f9a6aeb31"
  },
  {  "n": "EliteRV",  "c": "Palmetto, FL",  "p": "(941) 981-5366",  "u": "https://eliterv.com/florida-rv-repair",  "t": "center",  "e": false,  "r": false,  "d": "EliteRV is a fixed-location, full-service RV repair facility in Palmetto, Florida serving motorhome, fifth-wheel, travel-trailer, and camper owners throughout Manatee, Sarasota, Hillsborough, and Pinellas Counties. The shop handles electrical, plumbing, HVAC, generator, appliance, slide-out, roof-leak, and diagnostic problems, and offers specialized services including FlexArmor roof installation, paint and collision repair, and Lippert-authorized slide-out service. It is Cummins certified, Lippert authorized, Aqua Hot certified, and BraunAbility authorized, and all service is by appointment.",  "g": [
    "service center"
@@ -240,14 +246,14 @@ window.RV_LISTINGS_FL = [
    "lakeland",
    "naples",
    "punta gorda"
-  ],  "region": "Tampa Bay and the Suncoast",  "spec": "All service is by appointment.",  "reg": "tampa-fl",  "id": "biz-9d1ad47210"
+  ],  "region": "Tampa Bay and the Suncoast",  "spec": "All service is by appointment.",  "reg": "tampa-fl",  "seen": "Dec 2026",  "id": "biz-9d1ad47210"
  },
  {  "n": "Sun Camper RV",  "c": "Fort Pierce, FL",  "p": "(772) 468-1166",  "u": "https://www.suncamperrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Sun Camper RV offers a full-service RV repair and maintenance department at locations in Fort Pierce and Okeechobee. The service team handles original equipment and extended warranty repair, maintenance services, product installation, and RV repair covering appliances, levelers, awnings, electrical, plumbing, HVAC, generators, and roof seals. Common maintenance includes oil changes, winterization, wheel bearing service, slide-out service, and generator service and repair.",  "g": [
    "service center"
   ],  "base": "fort pierce",  "areas": [
    "fort pierce",
    "okeechobee"
-  ],  "region": null,  "spec": null,  "reg": "treasure-coast-fl",  "id": "biz-f9b2ef184d"
+  ],  "region": null,  "spec": null,  "reg": "treasure-coast-fl",  "seen": "Dec 2026",  "id": "biz-f9b2ef184d"
  },
  {  "n": "Optimum RV",  "c": "Ocala, FL",  "p": "352.477.8377",  "u": "https://www.optimumrv.com/rv-service",  "t": "center",  "e": false,  "r": true,  "d": "Optimum RV operates RV service centers in Ocala and Tallahassee, among other locations. The experienced technicians address issues with roofs, appliances, slide-outs, chassis, and tires, and the Ocala location offers tires and chassis service. It is an authorized factory warranty center for many brands including Coachmen, Dutchmen, Forest River, Heartland, Keystone, KZ, Palomino, Redwood, Thor, and Venture, with same-day appointments and Saturday service.",  "g": [
    "service center",
@@ -258,12 +264,12 @@ window.RV_LISTINGS_FL = [
    "zephyrhills",
    "bushnell",
    "titusville"
-  ],  "region": null,  "spec": null,  "reg": "north-fl",  "id": "biz-61973d7b4e"
+  ],  "region": null,  "spec": null,  "reg": "north-fl",  "seen": "Dec 2026",  "id": "biz-61973d7b4e"
  },
  {  "n": "Central State RV Mobile Repair",  "c": "Ocala, FL",  "p": "(352) 484-5276",  "u": "https://www.ocalarvrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Central State RV Mobile Repair is a full service RV repair center in Ocala that offers both mobile and shop repairs. It works on RVs, motor homes, fifth wheels, travel trailers, toy haulers, horse trailers, cargo trailers, and Onan generators, and its certified technicians cover water heaters, refrigerators, air conditioners, electrical and electronic issues, stoves and ovens, awnings and slide toppers, roof maintenance and leak prevention, plumbing, hydraulic levelers, and LP appliances. It also performs pre-purchase and post-purchase inspections, works with insurance and extended warranties, and offers relocation services.",  "g": [
    "mobile tech",
    "service center"
-  ],  "base": "ocala",  "areas": [],  "region": null,  "spec": null,  "reg": "north-fl",  "id": "biz-0f2dea0c3d"
+  ],  "base": "ocala",  "areas": [],  "region": null,  "spec": null,  "reg": "north-fl",  "seen": "Dec 2026",  "id": "biz-0f2dea0c3d"
  },
  {  "n": "ALMECHANICAL",  "c": "Fort Myers, FL",  "p": "(728) 206-2662",  "u": "https://mobilervrepairsfl.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "ALMECHANICAL provides certified mobile RV technicians for gas and diesel RVs across South Florida, coming to campgrounds, RV resorts, storage lots, dealerships, driveways, and the roadside. The team handles engine service and repair, leveling jacks, air suspension, air and hydraulic brakes, generator and solar service, electrical and computer diagnostics, A/C, water heaters, slide-outs, roofs, and awnings. The coverage area includes Fort Myers, Cape Coral, Naples, Punta Gorda, Fort Lauderdale, West Palm Beach, Miami, Port Charlotte, Bonita Springs, and Estero.",  "g": [
    "mobile tech",
@@ -279,7 +285,7 @@ window.RV_LISTINGS_FL = [
    "port charlotte",
    "bonita springs",
    "estero"
-  ],  "region": "South Florida",  "spec": null,  "reg": "southwest-fl",  "id": "biz-50f5012edf"
+  ],  "region": "South Florida",  "spec": null,  "reg": "southwest-fl",  "seen": "Dec 2026",  "id": "biz-50f5012edf"
  },
  {  "n": "No Worries Mobile RV Service",  "c": "Tampa, FL",  "p": "813-245-1931",  "u": "https://noworriesrv.com/rv-generator-repair",  "t": "mobile",  "e": false,  "r": false,  "d": "No Worries Mobile RV Service is an independent mobile RV service company that brings RV generator diagnostics and repair to the customer within roughly 50 miles of Tampa. It focuses on Cummins Onan 4000, 5500, and 7000 gasoline generators, working through fuel delivery, ignition or injection, the start circuit and battery, the control board and sensors, and electrical output. The service area spans Hillsborough, Pasco, Pinellas, Hernando, Polk, Manatee, and Sarasota counties, and the business also handles the rest of its mobile RV services.",  "g": [
    "mobile tech"
@@ -316,17 +322,17 @@ window.RV_LISTINGS_FL = [
    "lakewood ranch",
    "sarasota",
    "venice"
-  ],  "region": "Tampa Bay",  "spec": "Some repairs, such as major engine internal work or a full generator replacement, may need additional parts, lead time, or a shop environment.",  "reg": "tampa-fl",  "id": "biz-ed15dec158"
+  ],  "region": "Tampa Bay",  "spec": "Some repairs, such as major engine internal work or a full generator replacement, may need additional parts, lead time, or a shop environment.",  "reg": "tampa-fl",  "seen": "Dec 2026",  "id": "biz-ed15dec158"
  },
  {  "n": "Planet RV",  "c": "Pompano Beach, FL",  "p": "(954) 583-3382",  "u": "https://www.myplanetrv.com/",  "t": "both",  "e": true,  "r": false,  "d": "Planet RV is a complete RV repair specialist based in Pompano Beach serving Broward and Palm Beach counties, with 39 years of expertise and an insurance approved facility. It handles collision repair, body work, windshield services, AC and cooling systems, water damage repair, roof and sealing, electrical systems, plumbing systems, slide room and floor repair, pre-purchase inspections, and jacks and leveling systems. Mobile emergency service is available seven days a week with 24/7 emergency support.",  "g": [
    "collision",
    "mobile tech"
-  ],  "base": "pompano beach",  "areas": [],  "region": "Broward & Palm Beach County",  "spec": null,  "reg": "treasure-coast-fl",  "id": "biz-7abbf509af"
+  ],  "base": "pompano beach",  "areas": [],  "region": "Broward & Palm Beach County",  "spec": null,  "reg": "treasure-coast-fl",  "seen": "Dec 2026",  "id": "biz-7abbf509af"
  },
  {  "n": "North Trail RV Center",  "c": "Fort Myers, FL",  "p": "877.753.6678",  "u": "https://www.northtrailrv.com/services/collision/",  "t": "center",  "e": false,  "r": false,  "d": "North Trail RV Center runs a factory authorized RV collision center and body shop in Fort Myers. The complete motorhome and RV repair facility has full RV paint and body shop departments and handles structural repairs, fiberglass repair, steel and aluminum repair, paint and decal repair, suspension repair, roof repairs, window repair, and precision in-house fiberglass and metal part fabrication. It is a Factory Authorized service and repair center for Newmar, Tiffin, Renegade RV, Airstream, Thor, Jayco, Dynamax, Winnebago, Pleasure Way, Onan, Spartan, and Freightliner, and is authorized to perform collision repairs for leading insurers.",  "g": [
    "collision",
    "service center"
-  ],  "base": "fort myers",  "areas": [],  "region": null,  "spec": null,  "reg": "southwest-fl",  "id": "biz-f46e3c5882"
+  ],  "base": "fort myers",  "areas": [],  "region": null,  "spec": null,  "reg": "southwest-fl",  "seen": "Dec 2026",  "id": "biz-f46e3c5882"
  },
  {  "n": "KA RV Repair & Sales",  "c": "DeBary, FL",  "p": "+1 (888) 422-5445",  "u": "https://www.karvrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "KA RV Repair & Sales is a service-first RV company in Central Florida offering collision and precision restorations, everyday RV service, mobile RV repair, Airstream repair, and parts support. The DeBary facility has indoor work bays for consistent results, while the Fruitland Park dealership adds service and sales. Services include general RV repair and maintenance, a collision center for structural work and paint refinishing, Airstream aluminum skin work, mobile on-site diagnostics and repairs, roof and leak work, wheel bearing service, and inspections.",  "g": [
    "collision",
@@ -335,11 +341,11 @@ window.RV_LISTINGS_FL = [
   ],  "base": "debary",  "areas": [
    "debary",
    "fruitland park"
-  ],  "region": "Central Florida",  "spec": null,  "reg": "north-fl",  "id": "biz-f5823719be"
+  ],  "region": "Central Florida",  "spec": null,  "reg": "north-fl",  "seen": "Dec 2026",  "id": "biz-f5823719be"
  },
  {  "n": "Central Florida RV",  "c": "Apopka, FL",  "p": "(407) 241-2886",  "u": "https://www.cflrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Central Florida RV is an RV service, maintenance, and repair shop in Apopka, Florida. It provides roof AC service, RV appliance service, Aquahot service, RV battery service, RV generator service, plumbing and hydraulic repairs, slide out repair, leveler service, and annual RV inspections. It is an Aqua-Hot Factory Authorized Service Center, accepts all RV insurance, and handles extended warranty repairs, with Saturday and Sunday service by appointment only.",  "g": [
    "service center"
-  ],  "base": "apopka",  "areas": [],  "region": "Central Florida",  "spec": "Sat - Sun: By Appointment Only",  "reg": "orlando-fl",  "id": "biz-13bc7037a8"
+  ],  "base": "apopka",  "areas": [],  "region": "Central Florida",  "spec": "Sat - Sun: By Appointment Only",  "reg": "orlando-fl",  "seen": "Dec 2026",  "id": "biz-13bc7037a8"
  },
  {  "n": "Rig Rite RV",  "c": "Clermont, FL",  "p": "(352) 414-1066",  "u": "https://rigriterv.com/contact-us",  "t": "mobile",  "e": false,  "r": false,  "d": "Rig Rite RV is a mobile RV repair and service business that brings repairs to the customer and skips the hassle of towing. It offers easy online booking with priority scheduling, and same-day service requests can be made by phone. The service area spans Clermont, Wildwood, The Villages, Celebration, Lake Buena Vista, Kissimmee, Orlando, Winter Garden, Ocoee, Leesburg, Tavares, Mount Dora, Eustis, Apopka, Groveland, Minneola, Davenport, Haines City, Polk City, Bushnell, Sumterville, Oxford, Belleview, Lady Lake, Fruitland Park, Howey-in-the-Hills, Montverde, and Mascotte.",  "g": [
    "mobile tech"
@@ -371,7 +377,7 @@ window.RV_LISTINGS_FL = [
    "howey-in-the-hills",
    "montverde",
    "mascotte"
-  ],  "region": "Central Florida",  "spec": null,  "reg": "orlando-fl",  "id": "biz-a3d9899e3b"
+  ],  "region": "Central Florida",  "spec": null,  "reg": "orlando-fl",  "seen": "Dec 2026",  "id": "biz-a3d9899e3b"
  },
  {  "n": "Tampa Mobile RV Repair",  "c": "Tampa, FL",  "p": "(813) 412-6707",  "u": "https://mobilervrepairtampa.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Tampa Mobile RV Repair is a mobile RV repair company with over 25 years of experience serving Tampa and the surrounding bay area. Technicians come to the customer for on-site repairs on motorhomes, fifth wheels, campers, and park models, covering roof and awning repair, camper A/C and furnace repair, hydraulics, wiring, plumbing, and water leaks. Work is backed by a full parts-and-labor warranty.",  "g": [
    "mobile tech"
@@ -442,7 +448,7 @@ window.RV_LISTINGS_FL = [
  },
  {  "n": "Matt's Mobile RV Repair",  "c": "Lakeland, FL",  "p": "863-608-2223",  "u": "https://mattsmobilervrepairfl.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Matt's Mobile RV Repair is a veteran-owned and NRVTA certified mobile RV repair service located in Lakeland and servicing Central Florida from Lakeland to Tampa, Orlando to Zephyrhills. It repairs and maintains all RV types and brands, including electrical, plumbing, heating and cooling, appliances, slideouts, emergency repairs, and air conditioner cleaning.",  "g": [
    "mobile tech"
-  ],  "base": "lakeland",  "areas": [],  "region": "Polk County",  "spec": null,  "reg": "tampa-fl",  "id": "biz-c9e6068e14"
+  ],  "base": "lakeland",  "areas": [],  "region": "Polk County",  "spec": null,  "reg": "tampa-fl",  "seen": "Dec 2026",  "id": "biz-c9e6068e14"
  },
  {  "n": "Shaffer's Certified Mobile RV Service, LLC",  "c": "Sarasota, FL",  "p": "(727) 900-5001",  "u": "https://scmobilerv.com/home",  "t": "mobile",  "e": false,  "r": false,  "d": "Shaffer's Certified Mobile RV Service, LLC is a licensed and insured mobile RV repair business based in Sarasota serving Sarasota, Bradenton, Venice, Palmetto, St. Petersburg, and Largo. With 21 years of experience and an FDACS LP Master Qualifier license, it handles roof replacement and repair, AC service, sealants, awnings and slide toppers, electrical diagnostics, propane systems, bearings and suspension, and appliance repairs.",  "g": [
    "mobile tech"
@@ -569,5 +575,21 @@ window.RV_LISTINGS_FL = [
    "leesburg",
    "bushnell"
   ],  "region": "Central Florida",  "spec": null,  "reg": "north-fl",  "seen": "Dec 2026",  "id": "biz-10fe0a5940"
+ },
+ {  "n": "That RV Guy Bill",  "c": "Sugarloaf Key, FL",  "p": "563-571-5934",  "u": "https://www.thatrvguybill.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "That RV Guy Bill is a mobile RV repair business whose home location is Sugarloaf Key, Florida. Bill is an experienced mobile RV technician and an ASE Certified Mechanic who became a certified RV Technician, specializing in a wide range of repair services from routine maintenance to complex issues and is also equipped to handle warranty work.",  "g": [
+   "mobile tech"
+  ],  "base": null,  "areas": [
+   "key west",
+   "cudjoe key",
+   "big pine key",
+   "marathon",
+   "layton"
+  ],  "region": "The Florida Keys, mile marker 0 to 70",  "spec": "Moved from Muscatine, Iowa.",  "reg": "keys-fl",  "seen": "Dec 2026",  "id": "biz-ca64a5bcb1"
+ },
+ {  "n": "Chasing Sunsets Mobile RV Repair, Inc.",  "c": "Niceville, FL",  "p": "(540) 797-5382",  "u": "https://www.chasingsunsetsmobilervservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Chasing Sunsets Mobile RV Repair, Inc. is a mobile service that comes to the customer's home, campground or location with a well stocked service vehicle. It handles a wide range of repairs and upkeep including electrical, plumbing and appliance repairs, regular maintenance checks and roof and vent work. It serves Niceville, Florida and the Emerald Coast and also offers solar packages.",  "g": [
+   "mobile tech"
+  ],  "base": "niceville",  "areas": [
+   "niceville"
+  ],  "region": "The Emerald Coast",  "spec": null,  "reg": "panhandle-fl",  "seen": "Dec 2026",  "id": "biz-b02307d3c6"
  }
 ];

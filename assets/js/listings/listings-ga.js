@@ -11,7 +11,7 @@ window.RV_LISTINGS_GA = [
    "dalton",
    "blue ridge",
    "blairsville"
-  ],  "region": "North Georgia and the Chattanooga area",  "spec": null,  "reg": "north-ga",  "id": "biz-b2a2eeaeae"
+  ],  "region": "North Georgia and the Chattanooga area",  "spec": null,  "reg": "north-ga",  "seen": "Dec 2026",  "id": "biz-b2a2eeaeae"
  },
  {  "n": "J Hope RV",  "c": "Flowery Branch, GA",  "p": "678-858-3447",  "u": "https://www.jhoperv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "J Hope RV is a mobile RV repair service based in Flowery Branch, Georgia. It travels to the customer within roughly a 45-minute radius of Flowery Branch. The site states the technicians are RVSA certified and that the business provides quality parts and service across North Georgia.",  "g": [
    "mobile tech"
@@ -22,7 +22,7 @@ window.RV_LISTINGS_GA = [
    "norcross",
    "johns creek",
    "lawrenceville"
-  ],  "region": "North Georgia",  "spec": null,  "reg": "atlanta-ga",  "id": "biz-601bac5b4f"
+  ],  "region": "North Georgia",  "spec": null,  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-601bac5b4f"
  },
  {  "n": "RV Repair Anywhere",  "c": "Roswell, GA",  "p": "404-590-8203",  "u": "https://rvrepairanywhere.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Repair Anywhere is a mobile RV repair business based out of Roswell, Georgia. It brings certified and professional mobile RV repair services to the customer at a campsite, driveway, or wherever the trip has taken them. The site lists preventative maintenance and emergency fixes, including AC inspection, water heater service, leak checks, battery inspection, and winterization.",  "g": [
    "mobile tech"
@@ -34,31 +34,31 @@ window.RV_LISTINGS_GA = [
    "buford",
    "ball ground",
    "marietta"
-  ],  "region": "Atlanta Metro and Surrounding Areas",  "spec": null,  "reg": "atlanta-ga",  "id": "biz-cd2402dab0"
+  ],  "region": "Atlanta Metro and Surrounding Areas",  "spec": null,  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-cd2402dab0"
  },
  {  "n": "Total RV Solutions",  "c": "Canton, GA",  "p": "706-383-3838",  "u": "https://www.totalrvsolutions.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Total RV Solutions is a locally owned mobile RV repair business serving Canton, Metro Atlanta, and North Georgia. It brings the shop to the customer at a home, campground, or storage location. The owners are Jason and Meg Brunette, and Jason holds RVTAA and RVTI certifications. The site states that most repairs can be completed same day.",  "g": [
    "mobile tech",
    "emergency"
   ],  "base": "canton",  "areas": [
    "canton"
-  ],  "region": "North Georgia",  "spec": null,  "reg": "atlanta-ga",  "id": "biz-3eaee3e1b2"
+  ],  "region": "North Georgia",  "spec": null,  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-3eaee3e1b2"
  },
  {  "n": "RV Mobile Masters",  "c": "Atlanta, GA",  "p": "470-382-0154",  "u": "https://rvmobilemasters.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Mobile Masters is a mobile RV repair business serving Atlanta and surrounding areas within a 75-mile radius. Its technicians bring repairs and maintenance to the customer at a campsite, home, or storage facility. The site lists electrical and plumbing diagnostics, appliance service, roof sealing and leak repair, slide-out and awning work, and inspections and tune-ups.",  "g": [
    "mobile tech"
-  ],  "base": "atlanta",  "areas": [],  "region": "Atlanta and surrounding areas within a 75-mile radius",  "spec": null,  "reg": "atlanta-ga",  "id": "biz-bce635d588"
+  ],  "base": "atlanta",  "areas": [],  "region": "Atlanta and surrounding areas within a 75-mile radius",  "spec": null,  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-bce635d588"
  },
  {  "n": "Full Hookup Mobile RV Services",  "c": "Cumming, GA",  "p": "678-200-2154",  "u": "https://fullhookupmobilervservices.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Full Hookup Mobile RV Services is a mobile service based out of Cumming, Georgia that serves the North Georgia area. It delivers RV repair, maintenance, and upgrades directly to the customer. The site lists air conditioner, furnace, water heater, absorption refrigerator, plumbing, awning, roof, leveling system, slide room, and electrical work.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": "cumming",  "areas": [],  "region": "North Georgia",  "spec": null,  "reg": "atlanta-ga",  "id": "biz-1dd0162686"
+  ],  "base": "cumming",  "areas": [],  "region": "North Georgia",  "spec": null,  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-1dd0162686"
  },
  {  "n": "RV Mobile Tech",  "c": "Pendergrass, GA",  "p": "404-536-6928",  "u": "https://rvmobiletech.net/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Mobile Tech is a mobile RV repair and inspection service based in Pendergrass, Georgia that serves the northeast Georgia area. It comes to the customer's location to evaluate, repair, or inspect an RV. The technician is a certified RV technician and certified RV inspector trained through the National RV Training Academy.",  "g": [
    "mobile tech"
-  ],  "base": "pendergrass",  "areas": [],  "region": "northeast Georgia",  "spec": null,  "reg": "atlanta-ga",  "id": "biz-5c19b1fd43"
+  ],  "base": "pendergrass",  "areas": [],  "region": "northeast Georgia",  "spec": null,  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-5c19b1fd43"
  },
  {  "n": "Journey RV Mobile Services",  "c": "Cleveland, GA",  "p": "(678) 936-5905",  "u": "https://journeyrvservice.com/home",  "t": "mobile",  "e": false,  "r": false,  "d": "Journey RV Mobile Services is a mobile RV service and inspection business based in Cleveland, Georgia. It brings RV service to the customer in North Georgia. The owners are Bobby and Danette Driggers, and the site lists repair work on air conditioners and heat pumps, refrigerators, furnaces, water heaters, roof repair and sealant, and awnings and slideout toppers.",  "g": [
    "mobile tech"
-  ],  "base": "cleveland",  "areas": [],  "region": "North Georgia",  "spec": null,  "reg": "north-ga",  "id": "biz-4b46f3135a"
+  ],  "base": "cleveland",  "areas": [],  "region": "North Georgia",  "spec": null,  "reg": "north-ga",  "seen": "Dec 2026",  "id": "biz-4b46f3135a"
  },
  {  "n": "RV Tech & Inspect",  "c": "Blairsville, GA",  "p": "(706) 897-0002",  "u": "https://www.rvtechandinspect.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Tech & Inspect is a mobile RV repair and inspection service based in Blairsville, Georgia. It brings certified service to the customer at a campground, home, or storage lot in North Georgia and Western North Carolina. The site lists refrigerator, air conditioner, furnace, water heater, bearing repack, electrical, plumbing, exterior, winterizing, and roof reseal work.",  "g": [
    "mobile tech"
@@ -71,7 +71,7 @@ window.RV_LISTINGS_GA = [
    "jasper",
    "morganton",
    "mineral bluff"
-  ],  "region": "North Georgia & Western NC",  "spec": null,  "reg": "north-ga",  "id": "biz-f9213ed30b"
+  ],  "region": "North Georgia & Western NC",  "spec": null,  "reg": "north-ga",  "seen": "Dec 2026",  "id": "biz-f9213ed30b"
  },
  {  "n": "ATL Mobile RV Repair",  "c": "Atlanta, GA",  "p": "404-678-8545",  "u": "https://atlmobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "ATL Mobile RV Repair is a mobile RV repair business based in Atlanta, Georgia. It provides on-site repair across Metro Atlanta and North Georgia, coming to a driveway, campground, or roadside location. The site lists air conditioner, electrical, plumbing, appliance, roof leak, water heater, awning, slide-out, and generator work, plus inspections and winterization.",  "g": [
    "mobile tech",
@@ -86,36 +86,37 @@ window.RV_LISTINGS_GA = [
    "dunwoody",
    "college park",
    "stone mountain"
-  ],  "region": "Metro Atlanta and North Georgia",  "spec": null,  "reg": "atlanta-ga",  "id": "biz-8ef1a78288"
+  ],  "region": "Metro Atlanta and North Georgia",  "spec": null,  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-8ef1a78288"
  },
  {  "n": "OnPoint RV LLC",  "c": "North Georgia, GA",  "p": "(678)789-4460",  "u": "https://onpointrv.org/",  "t": "mobile",  "e": false,  "r": false,  "d": "OnPoint RV LLC is a mobile RV repair and maintenance business serving North Georgia. It brings service directly to the customer at a home, campsite, or storage lot. The site lists electrical system diagnostics, roof inspection and repair, slide-out maintenance, pre-trip inspections, and preventive maintenance.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "North Georgia",  "spec": null,  "reg": "north-ga",  "id": "biz-322989e46a"
+  ],  "base": null,  "areas": [],  "region": "North Georgia",  "spec": null,  "reg": "north-ga",  "seen": "Dec 2026",  "id": "biz-322989e46a"
  },
  {  "n": "North Georgia Mobile RV Repair",  "c": "North Georgia, GA",  "p": "706-264-7711",  "u": "https://www.northgamobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "North Georgia Mobile RV Repair is a mobile RV repair business serving North Georgia. It brings service to the customer and accepts service calls daily. The site lists roof repair and reseal, roof replacement, plumbing, winterization, appliance repair, electrical, HVAC, awnings, slide-outs, wheel bearing service, LP inspection, and floor replacement.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "North Georgia",  "spec": null,  "reg": "north-ga",  "id": "biz-215d776a63"
+  ],  "base": null,  "areas": [],  "region": "North Georgia",  "spec": null,  "reg": "north-ga",  "seen": "Dec 2026",  "id": "biz-215d776a63"
  },
- {  "n": "RV & Trailer Services, LLC",  "c": "Musella, GA",  "p": "(478) 808-6069",  "u": "https://rvtrailerservices.net/",  "t": "mobile",  "e": true,  "r": false,  "d": "RV & Trailer Services, LLC is a mobile RV and trailer repair business based in Musella, Georgia. It brings 40 years of combined expertise directly to a campsite, driveway, or storage yard across Middle Georgia. The site lists subfloor rebuilding, roof replacements, electrical, plumbing, siding, and water heater work, along with trailer service and pre-purchase inspections.",  "g": [
+ {  "n": "RV & Trailer Services, LLC",  "c": "Musella, GA",  "p": "(478) 808-6069",  "u": "https://rvtrailerservices.net/",  "t": "both",  "e": true,  "r": false,  "d": "RV & Trailer Services, LLC is a mobile RV and trailer repair business based in Musella, Georgia. It brings 40 years of combined expertise directly to a campsite, driveway, or storage yard across Middle Georgia, and it also takes shop appointments in Musella. The site lists subfloor rebuilding, roof replacements, electrical, plumbing, siding, and water heater work, along with trailer service and pre-purchase inspections.",  "g": [
    "mobile tech",
+   "service center",
    "emergency"
-  ],  "base": "musella",  "areas": [],  "region": "Middle Georgia",  "spec": null,  "reg": "middle-ga",  "id": "biz-30dfee642d"
+  ],  "base": "musella",  "areas": [],  "region": "Middle Georgia",  "spec": null,  "reg": "middle-ga",  "seen": "Dec 2026",  "id": "biz-30dfee642d"
  },
- {  "n": "Diversified RV Service",  "c": "Savannah, GA",  "p": "706-308-4341",  "u": "https://www.diversifiedrvservice.com/",  "t": "both",  "e": false,  "r": false,  "d": "Diversified RV Service is a mobile RV repair and maintenance business serving Savannah, Georgia and surrounding areas. It comes to the customer or the customer can come to it. The site lists interior and exterior repairs, plumbing, electrical, and black and gray tank cleaning, and states it is factory-authorized for brands including Grand Design, Zip Dee, Tiffin, and Jayco.",  "g": [
+ {  "n": "Diversified RV Service",  "c": "Savannah, GA",  "p": "706-308-4341",  "u": null,  "t": "both",  "e": false,  "r": false,  "d": "Diversified RV Service is a mobile RV repair and maintenance business serving Savannah, Georgia and surrounding areas. It comes to the customer or the customer can come to it. The site lists interior and exterior repairs, plumbing, electrical, and black and gray tank cleaning, and states it is factory-authorized for brands including Grand Design, Zip Dee, Tiffin, and Jayco.",  "g": [
    "mobile tech"
   ],  "base": "savannah",  "areas": [],  "region": "Savannah & Surrounding Areas",  "spec": null,  "reg": "savannah-ga",  "id": "biz-ac727a7dec"
  },
- {  "n": "Reliable R.V Repair",  "c": "Brunswick, GA",  "p": "(678) 873-5810",  "u": "https://reliablervrepairga.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Reliable R.V Repair is a mobile RV repair and washing business based in Brunswick, Georgia. It brings mobile repair and washing services directly to RV owners across Brantley, Glynn, McIntosh, and Camden counties. The site says it specializes in campers, 5th wheels, and motorhomes, and lists repairs and roof reseals.",  "g": [
+ {  "n": "Reliable R.V Repair",  "c": "Brunswick, GA",  "p": "(912) 342-0517",  "u": "https://reliablervrepairga.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Reliable R.V Repair is a mobile RV repair and washing business based in Brunswick, Georgia. It brings mobile repair and washing services directly to RV owners across Brantley, Glynn, McIntosh, and Camden counties. The site says it specializes in campers, 5th wheels, and motorhomes, and lists repairs and roof reseals.",  "g": [
    "mobile tech"
-  ],  "base": "brunswick",  "areas": [],  "region": "Brantley, Glynn, McIntosh, and Camden counties",  "spec": null,  "reg": "savannah-ga",  "id": "biz-1728d000ae"
+  ],  "base": "brunswick",  "areas": [],  "region": "Brantley, Glynn, McIntosh, and Camden counties",  "spec": null,  "reg": "savannah-ga",  "seen": "Dec 2026",  "id": "biz-1728d000ae"
  },
  {  "n": "American Freedom RV Mobile Services",  "c": "Statesboro, GA",  "p": "(803) 662-5133",  "u": "https://www.afmrvs.com/rv-repair-statesboro-ga",  "t": "mobile",  "e": false,  "r": false,  "d": "American Freedom RV Mobile Services is a mobile RV repair business serving Statesboro, Georgia and surrounding areas. It brings diagnostics and repairs directly to the customer at a campground, RV park, storage facility, or home. The site lists RV repair diagnostics, air conditioner repair, water heater repair, furnace repair, leveling system troubleshooting, awning repair, annual maintenance, and inspections.",  "g": [
    "mobile tech"
-  ],  "base": "statesboro",  "areas": [],  "region": null,  "spec": null,  "reg": "savannah-ga",  "id": "biz-baa2bf5761"
+  ],  "base": "statesboro",  "areas": [],  "region": null,  "spec": null,  "reg": "savannah-ga",  "seen": "Dec 2026",  "id": "biz-baa2bf5761"
  },
  {  "n": "Hitch Itch Mobile RV Tech",  "c": "Savannah, GA",  "p": "772-251-8630",  "u": "https://hitchitchmobilervtech.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Hitch Itch Mobile RV Tech is a mobile RV repair business serving the Hilton Head and Savannah area. It offers repairs, mobile RV tech service, roadside hazard help, and generator troubleshooting. The technician is a certified RV technician trained at the NRVTA and RVTI, and the site lists AC cleaning and servicing, roof sealant check and reseal, scheduled maintenance, leveling, plumbing, awnings, and slides.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Hilton Head / Savannah",  "spec": null,  "reg": "savannah-ga",  "id": "biz-b3be5af42e"
+  ],  "base": null,  "areas": [],  "region": "Hilton Head / Savannah",  "spec": null,  "reg": "savannah-ga",  "seen": "Dec 2026",  "id": "biz-b3be5af42e"
  },
  {  "n": "Apalachee RV Center",  "c": "Auburn, GA",  "p": "(770) 868-0999",  "u": "https://apalacheerv.com/",  "t": "center",  "e": false,  "r": true,  "d": "Apalachee RV Center is an RV and commercial vehicle maintenance, repair, and collision facility in Auburn, Georgia. It offers diagnosis and repair, from routine maintenance to major collision repair, and is factory authorized for routine services, maintenance, engine and generator repairs, and full engine replacements. The site also lists chassis and suspension repair and a collision center.",  "g": [
    "service center",
@@ -135,72 +136,72 @@ window.RV_LISTINGS_GA = [
    "gainesville",
    "marietta",
    "macon"
-  ],  "region": null,  "spec": null,  "reg": "atlanta-ga",  "id": "biz-59191d39fd"
+  ],  "region": null,  "spec": null,  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-59191d39fd"
  },
  {  "n": "Highway RV Georgia",  "c": "Cairo, GA",  "p": "229-397-0311",  "u": "https://highwayrvgeorgia.com/services/rv-service/",  "t": "center",  "e": false,  "r": false,  "d": "Highway RV Georgia is an RV service and repair center in Cairo, Georgia that serves Southwest Georgia and North Florida. It works on all RV types and brands, including Class A, B, and C motorhomes, fifth wheels, travel trailers, toy haulers, and pop-ups. The site lists electrical and diagnostics, slide and leveling systems, HVAC and appliances, plumbing and water systems, preventive maintenance, and structural and interior repairs.",  "g": [
    "service center"
-  ],  "base": "cairo",  "areas": [],  "region": "Southwest Georgia and North Florida",  "spec": null,  "reg": "southwest-ga",  "id": "biz-828f0e93ba"
+  ],  "base": "cairo",  "areas": [],  "region": "Southwest Georgia and North Florida",  "spec": null,  "reg": "southwest-ga",  "seen": "Dec 2026",  "id": "biz-828f0e93ba"
  },
  {  "n": "ParcRV",  "c": "Buford, GA",  "p": "770.271.2799",  "u": "https://parcrv.com/services/",  "t": "both",  "e": false,  "r": false,  "d": "ParcRV provides certified on-site and mobile service for RVs, boats, and trailers, operating within a 50-mile radius of Lake Lanier. Mobile technicians handle pre-season prep, electrical systems, leaks, slide-outs, and appliances, and the site also lists awnings, 12V and 110V electrical systems, hitch and towing systems, sealant and exterior care, plumbing, and appliance servicing.",  "g": [
    "mobile tech",
    "service center"
-  ],  "base": "buford",  "areas": [],  "region": "within a 50-mile radius of Lake Lanier",  "spec": null,  "reg": "atlanta-ga",  "id": "biz-a55f1dfa64"
+  ],  "base": "buford",  "areas": [],  "region": "within a 50-mile radius of Lake Lanier",  "spec": null,  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-a55f1dfa64"
  },
  {  "n": "RCI XL",  "c": "Warner Robins, GA",  "p": "(478) 293-4444",  "u": "https://www.rcixl.com/",  "t": "center",  "e": false,  "r": false,  "d": "RCI XL is an RV, bus, and heavy-duty paint and body shop in Warner Robins, Georgia. It performs bodywork, collision repair, and paint refinishing on RVs and travel trailers, and the site lists full body custom paint, storm damage repair, fiberglass repair, glass repair and replacement, electrical repair, alignments, and complete renovations.",  "g": [
    "service center",
    "collision"
-  ],  "base": "warner robins",  "areas": [],  "region": null,  "spec": null,  "reg": "middle-ga",  "id": "biz-51b5c7bd4b"
+  ],  "base": "warner robins",  "areas": [],  "region": null,  "spec": null,  "reg": "middle-ga",  "seen": "Dec 2026",  "id": "biz-51b5c7bd4b"
  },
  {  "n": "Airdream RV Repairs & Restorations",  "c": "Oakwood, GA",  "p": "706-224-1224",  "u": "https://www.airdreamrvrepair.com/",  "t": "center",  "e": false,  "r": true,  "d": "Airdream RV Repairs & Restorations is an RV repair and restoration shop in Oakwood, Georgia, northeast of Atlanta. The site states it performs RV repairs of all kinds, including PEX plumbing systems, electrical systems, HVAC repairs and replacements, LP gas systems, collision repairs, appliance installation, frame welding repair, new axles, water damage restoration, flooring, and cabinetry. It also performs complete remodeling and shell-off restorations.",  "g": [
    "service center",
    "collision",
    "roadside / chassis"
-  ],  "base": "oakwood",  "areas": [],  "region": null,  "spec": null,  "reg": "atlanta-ga",  "id": "biz-3935b584a7"
+  ],  "base": "oakwood",  "areas": [],  "region": null,  "spec": null,  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-3935b584a7"
  },
  {  "n": "Reyes RV Repair & Service",  "c": "Winston, GA",  "p": "(855)739-3700",  "u": "https://reyesrvrepair.com/rv-repairs/",  "t": "center",  "e": false,  "r": true,  "d": "Reyes RV Repair & Service is an RV repair business in Winston, Georgia, in the Atlanta area. Its RVIA and RVDA certified technicians are trained in both diesel and gas engines. The site lists engine repairs, full brake systems, chassis repairs, generators, hydraulics, roof, AC, plumbing, electrical, and slide out work.",  "g": [
    "service center",
    "roadside / chassis"
-  ],  "base": "winston",  "areas": [],  "region": "Atlanta Georgia Area",  "spec": null,  "reg": "north-ga",  "id": "biz-0b8fc76992"
+  ],  "base": "winston",  "areas": [],  "region": "Atlanta Georgia Area",  "spec": null,  "reg": "north-ga",  "seen": "Dec 2026",  "id": "biz-0b8fc76992"
  },
  {  "n": "RV South",  "c": "Sylvester, GA",  "p": "229 206 1344",  "u": "https://www.rvsouth.com/rv-chassis-repair-in-georgia",  "t": "center",  "e": false,  "r": true,  "d": "RV South is an RV chassis service and repair business in Sylvester, Georgia. It provides comprehensive chassis diagnostics and repairs, including suspension checks, steering alignment, brake system inspections, and tire maintenance. The site states the team is experienced in servicing Class A, B, and C motorhomes, travel trailers, and fifth wheels.",  "g": [
    "service center",
    "roadside / chassis"
-  ],  "base": "sylvester",  "areas": [],  "region": "Georgia",  "spec": null,  "reg": "southwest-ga",  "id": "biz-e30d46bff4"
+  ],  "base": "sylvester",  "areas": [],  "region": "Georgia",  "spec": null,  "reg": "southwest-ga",  "seen": "Dec 2026",  "id": "biz-e30d46bff4"
  },
  {  "n": "Augusta RV",  "c": "Evans, GA",  "p": "(706) 855-5220",  "u": "https://augustarv.net/",  "t": "center",  "e": false,  "r": false,  "d": "Augusta RV is an RV service and storage center in Evans, Georgia, on the west side of Augusta. It specializes in camper repairs, listing water leaks, roof replacements, awnings, satellites, air conditioners, refrigerators, furnaces, body repair, rotten wood, and slides. The site states it does not do engine, transmission, or drive train repairs.",  "g": [
    "service center"
-  ],  "base": "evans",  "areas": [],  "region": null,  "spec": "do engine, transmission, or drive train repairs.",  "reg": "augusta-ga",  "id": "biz-af6a7445bb"
+  ],  "base": "evans",  "areas": [],  "region": null,  "spec": "do engine, transmission, or drive train repairs.",  "reg": "augusta-ga",  "seen": "Dec 2026",  "id": "biz-af6a7445bb"
  },
  {  "n": "CSRA Camperland",  "c": "Martinez, GA",  "p": "(706) 863-6294",  "u": "https://www.csracamperland.com/rv-service-department",  "t": "center",  "e": false,  "r": false,  "d": "CSRA Camperland is an RV repair and maintenance business in Martinez, Georgia, serving the Augusta and Evans area. It provides repair, maintenance, and upgrades for travel trailers, fifth wheels, motorhomes, and campers. The site states the service facility has five service bays and certified technicians, and that it is an Aqua-Hot Factory Authorized Service Center.",  "g": [
    "service center"
   ],  "base": "martinez",  "areas": [
    "augusta",
    "evans"
-  ],  "region": null,  "spec": null,  "reg": "augusta-ga",  "id": "biz-f5353feb6f"
+  ],  "region": null,  "spec": null,  "reg": "augusta-ga",  "seen": "Dec 2026",  "id": "biz-f5353feb6f"
  },
  {  "n": "Newcastle RV",  "c": "Brunswick, GA",  "p": "912-264-5187",  "u": "https://www.newcastlerv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Newcastle RV is an RV dealership and service center in Brunswick, Georgia. Its service department states that its technicians are certified and cover refrigerators, plumbing, heating and cooling systems, awnings, slide outs, leveling systems, trailer hitches, body and damage repair, and gas and electrical systems. It also employs Master Certified Technicians.",  "g": [
    "service center"
-  ],  "base": "brunswick",  "areas": [],  "region": null,  "spec": null,  "reg": "savannah-ga",  "id": "biz-7b3e9ba588"
+  ],  "base": "brunswick",  "areas": [],  "region": null,  "spec": null,  "reg": "savannah-ga",  "seen": "Dec 2026",  "id": "biz-7b3e9ba588"
  },
  {  "n": "Dalton RV",  "c": "Dalton, GA",  "p": "706.529.3300",  "u": "https://www.daltonrv.net/service-repair-rvs-dealership--service",  "t": "center",  "e": false,  "r": false,  "d": "Dalton RV is an RV dealership and service center in Dalton, Georgia. Its service department states it is staffed with highly trained technicians and has the equipment and experience to get motorhomes and trailers in prime shape. Service is by appointment only.",  "g": [
    "service center"
-  ],  "base": "dalton",  "areas": [],  "region": null,  "spec": "Service by appointment only.",  "reg": "north-ga",  "id": "biz-5e41ac1e9a"
+  ],  "base": "dalton",  "areas": [],  "region": null,  "spec": "Service by appointment only.",  "reg": "north-ga",  "seen": "Dec 2026",  "id": "biz-5e41ac1e9a"
  },
  {  "n": "Valdosta RV",  "c": "Hahira, GA",  "p": "(229) 561-9591",  "u": "https://www.valdostarv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Valdosta RV is an RV storage and repair business in Hahira, Georgia. It specializes in RV repair, storage, recreational vehicle roof repair, maintenance, and transport. The site states it handles body repairs resulting from accidents and collision and offers pre-purchase inspections.",  "g": [
    "service center"
-  ],  "base": "hahira",  "areas": [],  "region": null,  "spec": null,  "reg": "southwest-ga",  "id": "biz-ac6452e568"
+  ],  "base": "hahira",  "areas": [],  "region": null,  "spec": null,  "reg": "southwest-ga",  "seen": "Dec 2026",  "id": "biz-ac6452e568"
  },
  {  "n": "Three Way Campers",  "c": "Marietta, GA",  "p": "770.422.9300",  "u": "https://www.threewaycampers.com/",  "t": "center",  "e": false,  "r": false,  "d": "Three Way Campers is a family-owned RV dealership in Marietta, Georgia that has operated since 1952. It is a full-service dealership with sales, parts, and service, and the site states it sells travel trailers, fifth wheels, pop up campers, Class A motorhomes, and Class C motorhomes.",  "g": [
    "service center"
-  ],  "base": "marietta",  "areas": [],  "region": null,  "spec": null,  "reg": "atlanta-ga",  "id": "biz-4b712a92bd"
+  ],  "base": "marietta",  "areas": [],  "region": null,  "spec": null,  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-4b712a92bd"
  },
  {  "n": "North Georgia RV Rentals, Inc",  "c": "Cumming, GA",  "p": "(678) 250-9277",  "u": "https://www.northgarvrentals.com/rv-repairs",  "t": "center",  "e": false,  "r": false,  "d": "North Georgia RV Rentals is a family-owned RV repair business in Cumming, Georgia. It offers repair services for fifth wheels and campers, listing electrical system repairs, plumbing and water system repairs, appliance repairs, roof and exterior repairs, slide-out repairs, brake and suspension repairs, and interior and exterior upgrades.",  "g": [
    "service center"
-  ],  "base": "cumming",  "areas": [],  "region": "North Georgia",  "spec": null,  "reg": "atlanta-ga",  "id": "biz-8458a60fe9"
+  ],  "base": "cumming",  "areas": [],  "region": "North Georgia",  "spec": null,  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-8458a60fe9"
  },
  {  "n": "\"Bella\" RV Mobile Tech-Repair & Maintenance",  "c": "Gainesville, GA",  "p": "770-276-6717",  "u": "https://www.rvmobiletechnear.me/",  "t": "mobile",  "e": false,  "r": false,  "d": "\"Bella\" RV Mobile Tech is a mobile RV repair and maintenance business located in Gainesville, Georgia. The technician is NRVTA certified. The site lists RV water heaters and furnace, absorption refrigerators, exteriors including awning, sliding and leveling system, air conditioners, brakes, solar panel system, and welding.",  "g": [
    "mobile tech"
-  ],  "base": "gainesville",  "areas": [],  "region": null,  "spec": null,  "reg": "north-ga",  "id": "biz-1295f30e30"
+  ],  "base": "gainesville",  "areas": [],  "region": null,  "spec": null,  "reg": "north-ga",  "seen": "Dec 2026",  "id": "biz-1295f30e30"
  },
  {  "n": "Triumphant RV Solutions",  "c": "Gainesville, GA",  "p": "(770) 519-2828",  "u": "https://triumphantrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Triumphant RV Solutions is a veteran-owned mobile RV repair business based in Gainesville, Georgia. Its technicians come to the customer at a campsite, storage lot, or driveway within about an hour of Gainesville. The site lists air conditioning and heating, water heaters, tank services, roof resealing, slide-out emergencies, electrical systems, and preventive maintenance.",  "g": [
    "mobile tech",
@@ -218,7 +219,7 @@ window.RV_LISTINGS_GA = [
    "braselton",
    "commerce",
    "athens"
-  ],  "region": "North Georgia",  "spec": null,  "reg": "north-ga",  "id": "biz-e4501439f7"
+  ],  "region": "North Georgia",  "spec": null,  "reg": "north-ga",  "seen": "Dec 2026",  "id": "biz-e4501439f7"
  },
  {  "n": "Rebel RV Repair",  "c": "North Atlanta, GA",  "p": "(470) 592-0008",  "u": "https://www.rebelrvrepair.com/",  "t": "mobile",  "e": true,  "r": true,  "d": "Rebel RV Repair is a mobile RV maintenance and repair company serving the North Atlanta area, including Acworth, Woodstock, Marietta, Canton, Holly Springs and Alpharetta. The site says technicians come to the RV at the customer's location and handle routine maintenance, parts replacement, emergency breakdown repairs, on-the-go tire changes and battery maintenance.",  "g": [
    "mobile tech",

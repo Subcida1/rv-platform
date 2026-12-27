@@ -204,12 +204,24 @@
         "checked": "https://nycrv.com/",
         "phone_quote": "(347) 549-9877",
         "coverage_quotes": [
-          "We service New York City, Nassau and part of Suffolk counties."
+          "We",
+          "service",
+          "New",
+          "York",
+          "City,",
+          "Nassau",
+          "and",
+          "part",
+          "of",
+          "Suffolk",
+          "counties."
         ],
-        "type_quote": "We're a Mobile Service. There's no shop. We come to you.",
-        "emergency_quote": "Emergency Service We offer same-day (4-hour) or next day (24 hours) emergency service.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We're a Mobile Service. There's no shop. We come to you."
+        },
+        "emergency_quote": "same-day (4-hour) or next day (24 hours) emergency service",
+        "audited": "2026-12-26"
       },
       "reg": "new-york-city-ny"
     },
@@ -228,18 +240,18 @@
       "base": "Lake George",
       "areas": [],
       "region": null,
-      "spec": "No towing.",
+      "spec": "In the Kissimmee and Clermont, Florida, area now. Ask about Lake George dates when you call.",
       "evidence": {
         "checked": "https://www.linnysmobilerv.com/",
         "phone_quote": "518-538-3674",
         "coverage_quotes": [
-          "Now booking Lake George, NY",
-          "Linny’s Mobile RV Repair comes directly to you"
+          "Mobile RV Repair in Kissimmee & Clermont, Florida"
         ],
-        "type_quote": "Fast, reliable RV repair at your location",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Fast, reliable RV repair at your location"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -296,13 +308,23 @@
         "checked": "https://www.518mobilervrepair.com/",
         "phone_quote": "(518) 420-7358",
         "coverage_quotes": [
-          "delivering outstanding repair services to the people of the North Country",
-          "As a leading Mobile RV Repair business in the North Country"
+          "delivering",
+          "outstanding",
+          "repair",
+          "services",
+          "to",
+          "the",
+          "people",
+          "of",
+          "the",
+          "North",
+          "Country"
         ],
-        "type_quote": "We started our Mobile RV Repair business",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We started our Mobile RV Repair business"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "north-country-ny"
     },
@@ -355,12 +377,29 @@
         "checked": "https://www.rvthereyetmobilecamperrepair.com/",
         "phone_quote": "(845) 239-9746",
         "coverage_quotes": [
-          "We service the greater Sullivan County NY area and also will go to Orange and Ulster Counties."
+          "We",
+          "service",
+          "the",
+          "greater",
+          "Sullivan",
+          "County",
+          "NY",
+          "area",
+          "and",
+          "also",
+          "will",
+          "go",
+          "to",
+          "Orange",
+          "and",
+          "Ulster",
+          "Counties."
         ],
-        "type_quote": "We are a mobile camper and RV repair service. We come to you!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are a mobile camper and RV repair service. We come to you!"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "hudson-valley-ny"
     },
@@ -415,20 +454,26 @@
         "checked": "https://capitalarearv.com/",
         "phone_quote": "518-698-5329",
         "coverage_quotes": [
-          "Serving Upstate New York",
-          "& Southern Vermont"
+          "Serving",
+          "Upstate",
+          "New",
+          "York",
+          "&",
+          "Southern",
+          "Vermont."
         ],
-        "type_quote": "Our certified RV technician can diagnose & repair your RV issue on-site",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our certified RV technician can diagnose & repair your RV issue on-site"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "hudson-valley-ny"
     },
     {
       "n": "DPOC Repair",
       "c": "Western New York",
-      "p": "(716) 339-7374",
+      "p": "(866) 883-8314",
       "u": "https://dpocrepair.com/",
       "t": "mobile",
       "e": false,
@@ -442,15 +487,22 @@
       "region": "Western New York",
       "spec": null,
       "evidence": {
-        "checked": "https://dpocrepair.com/",
-        "phone_quote": "(716) 339-7374",
+        "checked": "https://www.dpocrepair.com/contact",
+        "phone_quote": "(866) 883-8314",
         "coverage_quotes": [
-          "Service across all of Western New York"
+          "Service",
+          "across",
+          "all",
+          "of",
+          "Western",
+          "New",
+          "York."
         ],
-        "type_quote": "Expert Mobile RV Repair Services",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Expert Mobile RV Repair Services"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "western-ny"
     },
@@ -475,13 +527,24 @@
         "checked": "https://jeffsrvservice.com/",
         "phone_quote": "(607) 565-4590",
         "coverage_quotes": [
-          "We provide mobile service 50 miles in any direction from Waverly, NY.",
-          "119 William Donnelly Industrial Pkwy Waverly, NY 14892"
+          "We",
+          "provide",
+          "mobile",
+          "service",
+          "50",
+          "miles",
+          "in",
+          "any",
+          "direction",
+          "from",
+          "Waverly,",
+          "NY."
         ],
-        "type_quote": "Our mobile service came first because of the customers great need for it.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our mobile service came first because of the customers great need for it."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -499,17 +562,31 @@
       "base": null,
       "areas": [],
       "region": "Upstate NY",
-      "spec": "No need for towing.",
+      "spec": "In Baldwin County, Alabama, now. Ask about New York dates when you call.",
       "evidence": {
         "checked": "https://www.rightthererv.com/",
         "phone_quote": "607-244-1989",
         "coverage_quotes": [
-          "No need for towing-- we come to you!"
+          "Right",
+          "There",
+          "RV",
+          "Repair",
+          "provides",
+          "expert",
+          "mobile",
+          "repair",
+          "service",
+          "in",
+          "Upstate",
+          "and",
+          "Central",
+          "NY."
         ],
-        "type_quote": "Professional mobile RV repair and maintenance delivered directly to your RV",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Professional mobile RV repair and maintenance delivered directly to your RV"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "north-country-ny"
     },
@@ -594,12 +671,21 @@
         "checked": "https://hudsonvalleyrvrepairs.com/",
         "phone_quote": "(845) 532-0800",
         "coverage_quotes": [
-          "We are a recreational vehicle repair business nestled in the heart of the Hudson Valley."
+          "CURRENTLY",
+          "OFFERING",
+          "MOBILE",
+          "SERVICES",
+          "WITHIN",
+          "ULSTER",
+          "COUNTY"
         ],
-        "type_quote": "We are a recreational vehicle repair business nestled in the heart of the Hudson Valley. We offer a wide variety of services to suit all your repair wants and needs.",
-        "emergency_quote": "*emergency repairs",
-        "roadside_quote": "*all chassis issues",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are a recreational vehicle repair business nestled in the heart of the Hudson Valley. We offer a wide variety of services to suit all your repair wants and needs.",
+          "roadside_quote": "*all chassis issues"
+        },
+        "emergency_quote": "emergency repairs",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -834,13 +920,24 @@
       "spec": null,
       "evidence": {
         "phone_quote": "914-406-6791",
-        "type_quote": "Count on us for mobile RV services in Danbury, CT or Patterson, NY",
-        "emergency_quote": "We're also available 24/7 for all our mobile RV services.",
-        "roadside_quote": null,
         "coverage_quotes": [
-          "WE SERVE THE PUTNAM, WESTCHESTER, DUTCHESS COUNTIES AND SURROUNDING AREAS",
-          "We serve Danbury, CT and White Plains, Middletown and Patterson, NY."
-        ]
+          "We",
+          "proudly",
+          "serve",
+          "the",
+          "Danbury,",
+          "CT",
+          "and",
+          "Patterson,",
+          "NY",
+          "areas"
+        ],
+        "earlier": {
+          "type_quote": "Count on us for mobile RV services in Danbury, CT or Patterson, NY"
+        },
+        "emergency_quote": "available 24/7 for all our mobile RV services",
+        "checked": "https://www.hvrvmedic.com/",
+        "audited": "2026-12-26"
       }
     },
     {

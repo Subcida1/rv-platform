@@ -4,7 +4,7 @@
 window.RV_LISTINGS_DE = [
  {  "n": "Papa's RV Service",  "c": "Saint Georges, DE",  "p": "302-834-3400",  "u": "https://papasrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Papa's RV Service is a one-man mobile RV service business that travels to the customer. It states it is dedicated to providing top-notch service for all RV needs and can get the RV fixed whether it is warranty work or not. It serves the top half of Delaware, northeastern Maryland and southern New Jersey. It is based at 1697 South Dupont Highway, Saint Georges, DE.",  "g": [
    "mobile tech"
-  ],  "base": "saint georges",  "areas": [],  "region": "Top Half of Delaware, North Eastern Maryland, and Southern New Jersey",  "spec": null,  "reg": "northern-de",  "id": "biz-88c884353f"
+  ],  "base": "saint georges",  "areas": [],  "region": "Top Half of Delaware, North Eastern Maryland, and Southern New Jersey",  "spec": null,  "reg": "northern-de",  "seen": "Dec 2026",  "id": "biz-88c884353f"
  },
  {  "n": "The RV Shop",  "c": "New Castle, DE",  "p": "(302) 656-5535",  "u": "https://thervshop.com/",  "t": "both",  "e": false,  "r": false,  "d": "The RV Shop is an RV repair center in New Castle, Delaware, in business more than 30 years, with a second facility opened in Laurel, DE in 2026. It offers both in-shop and mobile RV repair across Delaware, Pennsylvania, Maryland and New Jersey. Its services include A/C and appliance repair, awning and roof repair, electrical and plumbing work, generator service, suspension repair, collision and paint services and warranty repairs. It runs an 80,000-square-foot facility staffed by certified technicians.",  "g": [
    "service center",
@@ -13,12 +13,12 @@ window.RV_LISTINGS_DE = [
   ],  "base": "new castle",  "areas": [
    "new castle",
    "laurel"
-  ],  "region": null,  "spec": null,  "reg": "northern-de",  "id": "biz-2153fd396c"
+  ],  "region": null,  "spec": null,  "reg": "northern-de",  "seen": "Dec 2026",  "id": "biz-2153fd396c"
  },
  {  "n": "East Coast Campers & More",  "c": "Frankford, DE",  "p": "302-927-0541",  "u": "https://eastcoastcampers.com/service-parts/",  "t": "both",  "e": false,  "r": false,  "d": "East Coast Campers & More is an RV dealer with a service center and parts department in Frankford, Delaware, at the corner of Rt. 113 and Parker Road. Its service team repairs and restores RVs, campers and trailers and covers mechanical adjustments, electrical systems, plumbing, roof repair and slide-out troubleshooting. It runs three Mobile RV Medic service vehicles that come to the customer's location anywhere on the Eastern Shore. It states it has the largest RV parts inventory on the Eastern Shore.",  "g": [
    "service center",
    "mobile tech"
-  ],  "base": "frankford",  "areas": [],  "region": "the Eastern Shore",  "spec": null,  "reg": "southern-de",  "id": "biz-83f8b688b1"
+  ],  "base": "frankford",  "areas": [],  "region": "the Eastern Shore",  "spec": null,  "reg": "southern-de",  "seen": "Dec 2026",  "id": "biz-83f8b688b1"
  },
  {  "n": "Parkview RV Center",  "c": "Smyrna, DE",  "p": "800-433-1348",  "u": "https://www.parkviewrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Parkview RV Center is an RV dealer in Smyrna, Delaware, providing RV service since 1968. Its service department has 10 full-service bays, each staffed by a certified technician, and offers after-hours drop-off. Its technicians are factory-trained and certified to work on all makes and models, and it handles factory-certified warranty work, extended service contracts and insurance work. It has earned recognition awards from Winnebago and RVIA.",  "g": [
    "service center"
@@ -30,7 +30,7 @@ window.RV_LISTINGS_DE = [
    "dover",
    "milford",
    "smyrna"
-  ],  "region": "Delaware, Maryland, and Pennsylvania",  "spec": null,  "reg": "southern-de",  "id": "biz-14e10d8adb"
+  ],  "region": "Delaware, Maryland, and Pennsylvania",  "spec": null,  "reg": "southern-de",  "seen": "Dec 2026",  "id": "biz-14e10d8adb"
  },
  {  "n": "Alexander RV Center",  "c": "Clayton, DE",  "p": "(302) 653-1234",  "u": "https://www.alexanderrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Family-owned RV dealership in Clayton, Delaware, offering RV sales, parts and service since 1995. The site describes a highly trained and experienced RV service team and lists RV Parts & Service hours at the Clayton location. Repair work is done at their shop and no mobile service is claimed.",  "g": [
    "RV repair",

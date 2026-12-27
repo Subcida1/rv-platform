@@ -44,14 +44,13 @@
       "spec": "Mobile RV paint, gel coat and fiberglass repair",
       "evidence": {
         "phone_quote": "(808) 478-3382",
-        "type_quote": null,
-        "emergency_quote": null,
-        "roadside_quote": null,
         "coverage_quotes": [
-          "Colors on Parade is your premier choice for efficient fiberglass repair solutions for your RV, camper, travel trailer, or motorhome.",
-          "Our skilled technicians come directly to you, wherever you are!",
-          "Colors on Parade is proud to serve a wide range of clients throughout the Oahu, HI area, encompassing cities like Kailua, Honolulu, Pearl City, Waipahu, Kapolei, Kaneohe, Haleiwa, and all of the cities and towns in Honolulu County."
-        ]
+          "Oahu,",
+          "HI",
+          "area"
+        ],
+        "checked": "https://colorsonparade.com/locations/oahu/oahu-hi-scratch-rv-paint-and-fiberglass-repair/",
+        "audited": "2026-12-26"
       },
       "reg": "oahu-hi"
     },

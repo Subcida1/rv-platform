@@ -189,12 +189,19 @@
         "checked": "https://www.rickysrv.com/",
         "phone_quote": "(865) 908-3245",
         "coverage_quotes": [
-          "1742 Veterans Blvd, Sevierville, TN 37862"
+          "1742",
+          "Veterans",
+          "Blvd,",
+          "Sevierville,",
+          "TN",
+          "37862"
         ],
-        "type_quote": "performing after-hours repairs on your RV via one of our 3 bright-yellow mobile repair trucks",
-        "emergency_quote": "performing after-hours repairs on your RV via one of our 3 bright-yellow mobile repair trucks",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "performing after-hours repairs on your RV via one of our 3 bright-yellow mobile repair trucks",
+          "emergency_quote": "performing after-hours repairs on your RV via one of our 3 bright-yellow mobile repair trucks"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -223,12 +230,20 @@
         "checked": "https://www.unlimitedrvtn.com/repair-and-parts/",
         "phone_quote": "(865) 200-4162",
         "coverage_quotes": [
-          "Our RV and motorhome repair services are available in Knoxville, Sevierville, Pigeon Forge, Gatlinburg, the Smoky Mountains, and all surrounding TN communities."
+          "3408",
+          "Henson",
+          "Rd",
+          "Ste",
+          "B,",
+          "Knoxville,",
+          "TN",
+          "37921"
         ],
-        "type_quote": "our certified technicians perform a wide range of RV repairs for camper vans, travel trailers, motorhomes, fifth wheels, toy haulers, and more",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "our certified technicians perform a wide range of RV repairs for camper vans, travel trailers, motorhomes, fifth wheels, toy haulers, and more"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -251,12 +266,22 @@
         "checked": "https://www.rvlifeline.com/",
         "phone_quote": "(865) 809-2626",
         "coverage_quotes": [
-          "Our service area is an hour radius around Sevierville, Tennessee."
+          "Our",
+          "service",
+          "area",
+          "is",
+          "an",
+          "hour",
+          "radius",
+          "around",
+          "Sevierville,",
+          "Tennessee."
         ],
-        "type_quote": "We work on most of the major systems of your RV, including: Plumbing, Electrical, Heating and Air, Leveling, Slides, Axles, Wheels and Brakes",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We work on most of the major systems of your RV, including: Plumbing, Electrical, Heating and Air, Leveling, Slides, Axles, Wheels and Brakes"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -288,12 +313,15 @@
         "checked": "https://adamsrvrepair.com/",
         "phone_quote": "(865) 307-5521",
         "coverage_quotes": [
-          "We provide the best mobile RV service in the Knoxville and surrounding areas."
+          "Strawberry",
+          "Plains,",
+          "TN."
         ],
-        "type_quote": "We service any type of RV, Motor Home, Travel Trailer, 5th Wheel, Horse Trailer, Toy Hauler, etc.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We service any type of RV, Motor Home, Travel Trailer, 5th Wheel, Horse Trailer, Toy Hauler, etc."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -344,12 +372,20 @@
         "checked": "https://onseitzrvrepair.wixsite.com/onsite",
         "phone_quote": "(423) 504-8340",
         "coverage_quotes": [
-          "Proudly Serving Cleveland TN. & Surrounding Areas"
+          "Proudly",
+          "Serving",
+          "Cleveland",
+          "TN.",
+          "&",
+          "Surrounding",
+          "Areas"
         ],
-        "type_quote": "Mobile RV/Camper Repair Services",
-        "emergency_quote": "We Offer 24 Hour Emergency Service!",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV/Camper Repair Services",
+          "emergency_quote": "We Offer 24 Hour Emergency Service!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -372,12 +408,19 @@
         "checked": "https://www.millardmobilervservice.com/",
         "phone_quote": "423-285-3333",
         "coverage_quotes": [
-          "We service Eastern and Middle Tennessee"
+          "We",
+          "service",
+          "Eastern",
+          "and",
+          "Middle",
+          "Tennessee"
         ],
-        "type_quote": "Our Mobile RV repair service will come to you!",
-        "emergency_quote": "24 Hour Emergency Service Rates",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our Mobile RV repair service will come to you!",
+          "emergency_quote": "24 Hour Emergency Service Rates"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -400,12 +443,23 @@
         "checked": "https://www.mountainmanmobilervservices.com/",
         "phone_quote": "(423) 584-4177",
         "coverage_quotes": [
-          "We proudly serve customers within a 125-mile radius of Chattanooga, Tennessee."
+          "We",
+          "proudly",
+          "serve",
+          "customers",
+          "within",
+          "a",
+          "125-mile",
+          "radius",
+          "of",
+          "Chattanooga,",
+          "Tennessee."
         ],
-        "type_quote": "Mountain Man Mobile RV Services is proud to serve the Chattanooga area with dedicated, high-quality mobile care for your home on wheels.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mountain Man Mobile RV Services is proud to serve the Chattanooga area with dedicated, high-quality mobile care for your home on wheels."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -435,12 +489,25 @@
         "checked": "https://camperjohnsrv.com/",
         "phone_quote": "(615) 489-9065",
         "coverage_quotes": [
-          "We're based in McMinnville and serve 35+ counties across Middle and East Tennessee, including Nashville, Knoxville, Murfreesboro, Clarksville, Hendersonville, and the greater Smoky Mountains area."
+          "We're",
+          "based",
+          "in",
+          "McMinnville",
+          "and",
+          "serve",
+          "35+",
+          "counties",
+          "across",
+          "Middle",
+          "and",
+          "East",
+          "Tennessee"
         ],
-        "type_quote": "Roof leaks, AC and heating, electrical, plumbing and water heaters, slide-out repair, winterization, and pre-purchase or pre-trip inspections",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Roof leaks, AC and heating, electrical, plumbing and water heaters, slide-out repair, winterization, and pre-purchase or pre-trip inspections"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -497,12 +564,24 @@
         "checked": "https://fulltimervrepair.com/",
         "phone_quote": "(629) 239-3881",
         "coverage_quotes": [
-          "Serving Nashville, Hermitage, and Goodlettsville, we provide expert repairs and upgrades you can rely on."
+          "Serving",
+          "Nashville,",
+          "Hermitage,",
+          "Goodlettsville,",
+          "and",
+          "surrounding",
+          "areas",
+          "with",
+          "certified",
+          "RV",
+          "repair",
+          "services."
         ],
-        "type_quote": "Full Time RV Repair provides certified, insured, and professional mobile RV repair and upgrade services in Nashville and surrounding areas.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Full Time RV Repair provides certified, insured, and professional mobile RV repair and upgrade services in Nashville and surrounding areas."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "nashville-tn"
     },
@@ -526,12 +605,21 @@
         "checked": "https://nashvillervservice.com/",
         "phone_quote": "(615) 600-2081",
         "coverage_quotes": [
-          "Serving Nashville, TN and the Surrounding Areas"
+          "Serving",
+          "Nashville,",
+          "TN",
+          "and",
+          "the",
+          "Surrounding",
+          "Areas"
         ],
-        "type_quote": "Water Damage Repair • Electrical Troubleshooting • Awning Service • Boat Oil Changes • Carburetor Rebuilding • Wood Floor Service • RV Winterizing • RV Installation • RV Repair • RV Generator Service",
-        "emergency_quote": "EMERGENCY ROADSIDE SERVICE",
-        "roadside_quote": "EMERGENCY ROADSIDE SERVICE",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Water Damage Repair • Electrical Troubleshooting • Awning Service • Boat Oil Changes • Carburetor Rebuilding • Wood Floor Service • RV Winterizing • RV Installation • RV Repair • RV Generator Service",
+          "emergency_quote": "EMERGENCY ROADSIDE SERVICE",
+          "roadside_quote": "EMERGENCY ROADSIDE SERVICE"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -589,12 +677,25 @@
         "checked": "https://www.yourrvremedy.com/",
         "phone_quote": "423.688.9404",
         "coverage_quotes": [
-          "Providing mobile RV services to Newport, Dandridge, Sevierville, Pigeon Forge, and Gatlinburg, Tennessee."
+          "Providing",
+          "mobile",
+          "RV",
+          "services",
+          "to",
+          "Newport,",
+          "Dandridge,",
+          "Sevierville,",
+          "Pigeon",
+          "Forge,",
+          "and",
+          "Gatlinburg,",
+          "Tennessee."
         ],
-        "type_quote": "At Your RV Remedy, we provide professional services that diagnose, repair, and prevent the most common RV problems right at your campsite.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At Your RV Remedy, we provide professional services that diagnose, repair, and prevent the most common RV problems right at your campsite."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -619,14 +720,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.mobilervrepairservices.com/",
-        "phone_quote": "Call 423-430-9443",
+        "phone_quote": "423-430-9443",
         "coverage_quotes": [
-          "If you're located in Johnson City, Kingsport, Bristol or surrounding areas, and need help with your RV, give us a call!"
+          "Serving",
+          "Johnson",
+          "City",
+          "and",
+          "the",
+          "Tri-Cities."
         ],
-        "type_quote": "Here is a list of components that we can diagnose, repair, replace or modify.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Here is a list of components that we can diagnose, repair, replace or modify."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "tricities-tn"
     },
@@ -684,14 +791,27 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.tri-citiesrvservices.com/repair",
-        "phone_quote": "Call us 423-276-8891",
+        "phone_quote": "423-276-8891",
         "coverage_quotes": [
-          "Service Area Includes: Abingdon, Bristol, Kingsport, Johnson City, Blountville, & Surrounding Areas"
+          "Service",
+          "Area",
+          "Includes:",
+          "Abingdon,",
+          "Bristol,",
+          "Kingsport,",
+          "Johnson",
+          "City,",
+          "Blountville,",
+          "&",
+          "Surrounding",
+          "Areas"
         ],
-        "type_quote": "Tri-Cities RV Services is a mobile RV repair service that comes to you.",
-        "emergency_quote": "-24/7 Emergency Service Available-",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Tri-Cities RV Services is a mobile RV repair service that comes to you.",
+          "emergency_quote": "-24/7 Emergency Service Available-"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -709,17 +829,23 @@
       "base": "Kingsport",
       "areas": [],
       "region": "Tri-Cities TN and Surrounding Areas",
-      "spec": null,
+      "spec": "Also works in Lake County, Florida, November through March. Ask where they are when you call.",
       "evidence": {
         "checked": "https://rvnurse.godaddysites.com/",
         "phone_quote": "423-397-2266",
         "coverage_quotes": [
-          "Tri-Cities TN and Surrounding Areas - NOW SERVING"
+          "4239",
+          "Ivanhoe",
+          "Street,",
+          "Kingsport,",
+          "TN",
+          "37660"
         ],
-        "type_quote": "We offer \"on-the-spot\" RV Repairs, completed by NRVTA Certified Repair Technicans!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer \"on-the-spot\" RV Repairs, completed by NRVTA Certified Repair Technicans!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -889,12 +1015,18 @@
         "checked": "https://ralphsmobilervrepair.com/",
         "phone_quote": "731-467-3049",
         "coverage_quotes": [
-          "Jackson, TN, & nearby areas!"
+          "Jackson,",
+          "TN,",
+          "&",
+          "nearby",
+          "areas!"
         ],
-        "type_quote": "Fast & Reliable MOBILE RV REPAIRS in West Tennessee",
-        "emergency_quote": "I can do Emergencies!",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Fast & Reliable MOBILE RV REPAIRS in West Tennessee",
+          "emergency_quote": "I can do Emergencies!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -927,12 +1059,25 @@
         "checked": "https://nashvillemobilervrepairandservice.com/",
         "phone_quote": "(629) 266-7377",
         "coverage_quotes": [
-          "We provide mobile RV repair service throughout Nashville and surrounding cities including Mount Juliet, Hendersonville, Brentwood, Franklin, La Vergne, Gallatin, Murfreesboro, and Lebanon."
+          "We",
+          "provide",
+          "mobile",
+          "RV",
+          "repair",
+          "service",
+          "throughout",
+          "the",
+          "greater",
+          "Nashville,",
+          "Tennessee",
+          "area."
         ],
-        "type_quote": "We diagnose and fix common RV issues like AC problems, electrical faults, water leaks, generator failures, and slide-out issues at your location.",
-        "emergency_quote": "we offer emergency and same-day mobile RV repair throughout Nashville and Middle Tennessee.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We diagnose and fix common RV issues like AC problems, electrical faults, water leaks, generator failures, and slide-out issues at your location.",
+          "emergency_quote": "we offer emergency and same-day mobile RV repair throughout Nashville and Middle Tennessee."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -955,12 +1100,20 @@
         "checked": "https://nashvillemobilervrepair.com/",
         "phone_quote": "(629) 302-4948",
         "coverage_quotes": [
-          "RV repair around Nashville and Middle Tennessee."
+          "Mobile",
+          "RV",
+          "repair",
+          "across",
+          "Nashville",
+          "&",
+          "Middle",
+          "Tennessee."
         ],
-        "type_quote": "Your motorhome, camper, or travel trailer does not need a tow to a crowded dealer.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Your motorhome, camper, or travel trailer does not need a tow to a crowded dealer."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1000,12 +1153,18 @@
         "checked": "https://interstaterepairservice.com/emergency-roadside-service-knoxville-tn/mobile-repair-service/mobile-rv-repair/",
         "phone_quote": "(865) 637-4986",
         "coverage_quotes": [
-          "we offer mobile RV repair services in Knoxville, Tennessee and the rest of Knox County, as well as in Sevier County, including Cosby, Kodak, Pigeon Forge, Gatlinburg, and Sevierville"
+          "2208",
+          "Thorngrove",
+          "Pike,",
+          "Knoxville,",
+          "TN",
+          "37914"
         ],
-        "type_quote": "Whether you're facing electrical troubles, brake issues, or a problem with the engine, we can perform extensive mobile RV repair services.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Whether you're facing electrical troubles, brake issues, or a problem with the engine, we can perform extensive mobile RV repair services."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1035,12 +1194,17 @@
         "checked": "https://steadfastrvservice.com/",
         "phone_quote": "615-415-5757",
         "coverage_quotes": [
-          "We proudly serve RV owners in Hendersonville, Nashville, Gallatin, Mt. Juliet, Lebanon, and surrounding areas with professional, reliable, and honest service."
+          "Hendersonville,",
+          "Tennessee",
+          "37075,",
+          "United",
+          "States"
         ],
-        "type_quote": "We also offer a mobile repair technician service.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We also offer a mobile repair technician service."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1062,15 +1226,21 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "checked": "https://mobilervtechchattanooga.com/",
+        "checked": "https://sites.google.com/view/mobilervtechchattanooga-com",
         "phone_quote": "(423) 653-6860",
         "coverage_quotes": [
-          "Your Trusted Mobile RV Technician in Chattanooga, TN, and surrounding areas"
+          "5630",
+          "Hyacinth",
+          "Lane,",
+          "Collegedale,",
+          "TN",
+          "37363"
         ],
-        "type_quote": "We specialize in on-site RV repair, maintenance, and diagnostics - all directly with professionalism, integrity, and utmost care.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in on-site RV repair, maintenance, and diagnostics - all directly with professionalism, integrity, and utmost care."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1093,12 +1263,19 @@
         "checked": "https://www.misterrvservice.com/",
         "phone_quote": "(615) 504-0641",
         "coverage_quotes": [
-          "Proudly Serving The Greater Nashville Area Since 2008"
+          "107",
+          "S",
+          "Russell",
+          "St.,",
+          "Portland,",
+          "TN",
+          "37148"
         ],
-        "type_quote": "We provide maintenance and repair service for all RV systems on every make and model.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We provide maintenance and repair service for all RV systems on every make and model."
+        },
+        "audited": "2026-12-26"
       }
     },
     {

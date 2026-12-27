@@ -107,7 +107,7 @@ window.RV_LISTINGS_WA = [
    "lakewood",
    "enumclaw",
    "sumner"
-  ],  "region": "Greater Puget Sound Area and western Washington",  "reg": "puget-sound",  "seen": "Sep 2026",  "id": "biz-6ba62b258d"
+  ],  "region": "Greater Puget Sound Area and western Washington",  "reg": "puget-sound",  "seen": "Dec 2026",  "id": "biz-6ba62b258d"
  },
  {  "n": "Infield RV LLC",  "c": "Monroe, WA",  "p": "(425) 387-0213",  "u": "https://www.infieldrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Infield RV LLC is a mobile RV repair business based out of Monroe, Washington, with more than 15 years of RV repair experience. Its technicians travel to the RV at campsites, storage facilities or driveways for maintenance, diagnostics, electrical, plumbing, appliance, slide-out and leveling repairs. It works from Seattle to Arlington, Lynnwood to Sultan, Marysville, Bothell, Bellevue, Lake Stevens and Granite Falls.",  "g": [
    "mobile",
@@ -125,7 +125,7 @@ window.RV_LISTINGS_WA = [
    "bellevue",
    "lake stevens",
    "granite falls"
-  ],  "region": "North King County, Snohomish County, Skagit County and Island County",  "spec": "Appointments 35 miles or less from Monroe carry a $100 travel charge; 36 miles or more may carry additional mileage charges.",  "reg": "puget-sound",  "seen": "Sep 2026",  "id": "biz-752158a969"
+  ],  "region": "North King County, Snohomish County, Skagit County and Island County",  "spec": "Appointments 35 miles or less from Monroe carry a $100 travel charge; 36 miles or more may carry additional mileage charges.",  "reg": "puget-sound",  "seen": "Dec 2026",  "id": "biz-752158a969"
  },
  {  "n": "Everett Mobile RV Repair",  "c": "Everett, WA",  "p": "425-931-7188",  "u": "https://www.everettmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Everett Mobile RV Repair is a mobile RV repair business run by Paul Davidson out of Everett, Washington. He travels to the RV and works on water heaters, furnaces, plumbing, skylights, roof inspections and sealing, windows, awnings, electrical and propane systems, and trailer brakes and axles. Service covers north King County, Snohomish County and Island County.",  "g": [
    "mobile",
@@ -135,7 +135,7 @@ window.RV_LISTINGS_WA = [
    "trailer brakes"
   ],  "base": "everett",  "areas": [
    "everett"
-  ],  "region": "N King County, Snohomish County and Island County",  "reg": "puget-sound",  "seen": "Sep 2026",  "id": "biz-d9f78d62a5"
+  ],  "region": "N King County, Snohomish County and Island County",  "reg": "puget-sound",  "seen": "Dec 2026",  "id": "biz-d9f78d62a5"
  },
  {  "n": "Misha's Mobile RV Repair",  "c": "Olympia, WA",  "p": "360-480-6559",  "u": "https://mishasmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Misha's Mobile RV Repair is a family-run mobile RV service that has worked the Olympia and Thurston County area for more than 15 years. The technician comes to homes, storage lots and campsites for repairs and installations including air conditioners, water heaters, furnaces, plumbing, electrical, roofs and slide-outs. The business also stocks RV parts and can source hard-to-find items.",  "g": [
    "mobile",
@@ -148,9 +148,9 @@ window.RV_LISTINGS_WA = [
    "olympia",
    "lacey",
    "tacoma"
-  ],  "region": "Thurston County",  "reg": "puget-sound",  "seen": "Sep 2026",  "id": "biz-dd815057aa"
+  ],  "region": "Thurston County",  "reg": "puget-sound",  "seen": "Dec 2026",  "id": "biz-dd815057aa"
  },
- {  "n": "Pros RV Repair & Rebuild",  "c": "Ferndale, WA",  "p": "360-595-4403",  "u": "https://prosrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Pros RV Repair & Rebuild is a mobile RV service based in Ferndale, Washington, started in 2008. It handles roof resealing and replacement, water damage, fiberglass work, EPDM, TPO and PVC roofs, plumbing, appliances, water heaters, furnaces, A/C units, awnings, leveling jacks and slide-outs. Mobile service covers Whatcom, Skagit and Island counties, and roofing jobs carry a one-year warranty.",  "g": [
+ {  "n": "Pros RV Repair & Rebuild",  "c": "Ferndale, WA",  "p": "360-595-4403",  "u": "https://prosrvrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Pros RV Repair & Rebuild is a mobile RV service based in Ferndale, Washington, started in 2008. It handles roof resealing and replacement, water damage, fiberglass work, EPDM, TPO and PVC roofs, plumbing, appliances, water heaters, furnaces, A/C units, awnings, leveling jacks and slide-outs. Mobile service covers Whatcom, Skagit and Island counties, and roofing jobs carry a one-year warranty.",  "g": [
    "mobile",
    "rv repair",
    "roof replacement",
@@ -158,7 +158,7 @@ window.RV_LISTINGS_WA = [
    "fiberglass"
   ],  "base": "ferndale",  "areas": [
    "ferndale"
-  ],  "region": "Whatcom, Skagit and Island County",  "reg": "olympic-north",  "seen": "Sep 2026",  "id": "biz-e78b8a7a17"
+  ],  "region": "Whatcom, Skagit and Island County",  "reg": "olympic-north",  "seen": "Dec 2026",  "id": "biz-e78b8a7a17"
  },
  {  "n": "JR's RV Repair & Rebuild",  "c": "Sedro-Woolley, WA",  "p": "360-854-9722",  "u": "https://www.jrsrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "JR's RV Repair & Rebuild is a family-owned RV repair and parts shop at 1162 State Route 20 in Sedro-Woolley, Washington, operating since 2000. The shop specializes in collision repair, rotten wood and structural damage repair, plus general motor home, trailer and camper work. It serves Mount Vernon, Burlington, Sedro-Woolley and the greater Skagit County area, and accepts insurance jobs and most extended warranties.",  "g": [
    "rv repair shop",
@@ -182,7 +182,7 @@ window.RV_LISTINGS_WA = [
   ],  "base": "port angeles",  "areas": [
    "port angeles",
    "sequim"
-  ],  "region": "Olympic Peninsula",  "reg": "olympic-north",  "seen": "Sep 2026",  "id": "biz-08713e4200"
+  ],  "region": "Olympic Peninsula",  "reg": "olympic-north",  "seen": "Dec 2026",  "id": "biz-08713e4200"
  },
  {  "n": "My RV Works, Inc.",  "c": "Joyce, WA",  "p": "(800) 235-6813",  "u": "https://myrvworks.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "My RV Works, Inc. is a mobile RV repair service covering the northern Olympic Peninsula in Washington state. All work is mobile, with the technician coming to the RV, and the technician is RVIA and RVDA certified. The company is based in Joyce and also publishes RV repair videos and sells RV tech tools.",  "g": [
    "mobile",
@@ -191,7 +191,7 @@ window.RV_LISTINGS_WA = [
    "rv tech tools"
   ],  "base": "joyce",  "areas": [
    "port angeles"
-  ],  "region": "Northern Olympic Peninsula",  "reg": "olympic-north",  "seen": "Sep 2026",  "id": "biz-0ae936c69d"
+  ],  "region": "Northern Olympic Peninsula",  "reg": "olympic-north",  "seen": "Dec 2026",  "id": "biz-0ae936c69d"
  },
  {  "n": "Mobuilt RV",  "c": "Port Angeles, WA",  "p": "360-457-4101",  "u": "https://www.mobuiltrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Mobuiltrv is an RV repair and parts shop at 4130 S. Tumwater Truck Route in Port Angeles, Washington. The business dates to 1972 and is run by the Baier family, which has three generations of RV service experience. It sells RV parts and supplies, offers propane sales, and is open Monday through Friday.",  "g": [
    "rv repair shop",
@@ -224,7 +224,7 @@ window.RV_LISTINGS_WA = [
    "gig harbor",
    "bellevue",
    "seatac"
-  ],  "region": "Puget Sound region",  "reg": "puget-sound",  "seen": "Sep 2026",  "id": "biz-b142523fd6"
+  ],  "region": "Puget Sound region",  "reg": "puget-sound",  "seen": "Dec 2026",  "id": "biz-b142523fd6"
  },
  {  "n": "Truline RV",  "c": "Spokane Valley, WA",  "p": "509-892-7333",  "u": "https://trulinecustomrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Truline RV is a family-owned RV repair and customization shop at 4510 North Barker in Spokane Valley, Washington. It does RV repair, body repair, interior remodeling, flooring, roofing and accessory installation for RV owners. The business has been in operation more than 20 years and serves Spokane, Spokane Valley, Airway Heights and the greater Pacific Northwest.",  "g": [
    "rv repair shop",
@@ -248,7 +248,7 @@ window.RV_LISTINGS_WA = [
   ],  "base": "spokane",  "areas": [
    "spokane",
    "moses lake"
-  ],  "region": "Eastern Washington",  "reg": "eastern-wa",  "seen": "Sep 2026",  "id": "biz-d1e2a47617"
+  ],  "region": "Eastern Washington",  "reg": "eastern-wa",  "seen": "Dec 2026",  "id": "biz-d1e2a47617"
  },
  {  "n": "PNW RV",  "c": "Spokane, WA",  "p": "509-999-0747",  "u": "https://pnwrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "PNW RV is a mobile RV repair service working in the Spokane and Eastern Washington area. Its technician comes to the RV for minor and complex repairs, pre-purchase inspections and annual inspections, and it installs Vroom slide systems. The business also offers a residential-style black tank flush and a sewer hose P-trap.",  "g": [
    "mobile",
@@ -257,7 +257,7 @@ window.RV_LISTINGS_WA = [
    "slide systems"
   ],  "base": "spokane",  "areas": [
    "spokane"
-  ],  "region": "Spokane/Eastern Washington",  "reg": "eastern-wa",  "seen": "Sep 2026",  "id": "biz-fef78dc151"
+  ],  "region": "Spokane/Eastern Washington",  "reg": "eastern-wa",  "seen": "Dec 2026",  "id": "biz-fef78dc151"
  },
  {  "n": "J & D RV Repair and Inspections",  "c": "Spokane Valley, WA",  "p": "360-202-7984",  "u": "http://jdrvinspectionandrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "J & D RV Repair and Inspections is a mobile RV technician business based in Spokane Valley, Washington. The NRVTA-certified technician travels to the RV for repairs and inspections covering refrigerators, air conditioners, water heaters, furnaces and exterior work. It also does RV maintenance and upgrades.",  "g": [
    "mobile",
@@ -276,7 +276,7 @@ window.RV_LISTINGS_WA = [
    "veteran discount"
   ],  "base": "starbuck",  "areas": [
    "starbuck"
-  ],  "region": "Eastern Washington",  "reg": "eastern-wa",  "seen": "Sep 2026",  "id": "biz-2dff586bd1"
+  ],  "region": "Eastern Washington",  "reg": "eastern-wa",  "seen": "Dec 2026",  "id": "biz-2dff586bd1"
  },
  {  "n": "North Beach RV",  "c": "Ocean Shores, WA",  "p": "(360) 289-3593",  "u": "https://www.northbeachrv.co/",  "t": "both",  "e": false,  "r": false,  "d": "North Beach RV is a family owned RV service, repair, parts and sales business in Grays Harbor County, and it says it runs the largest RV parts store in the county and the ones around it. Its own site offers service and mobile service alongside parts and sales, and it has been owned by the same family since 2015.",  "g": [
    "Shop and mobile",
@@ -290,7 +290,7 @@ window.RV_LISTINGS_WA = [
    "westport",
    "copalis beach",
    "moclips"
-  ],  "region": "Southwest Washington",  "reg": "sw",  "id": "biz-3a1e2845b6"
+  ],  "region": "Southwest Washington",  "reg": "sw",  "seen": "Dec 2026",  "id": "biz-3a1e2845b6"
  },
  {  "n": "Sun Country RV Service",  "c": "Hoquiam, WA",  "p": "(360) 580-9225",  "u": "https://sc-rv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Sun Country RV Service is an RV repair business in Hoquiam whose own site says its technicians complete repairs on-site, without the coach being moved from where it is parked, and it works with extended warranty and insurance claims as well as doing electrical systems and upgrades. It covers the Grays Harbor towns around Hoquiam and Aberdeen.",  "g": [
    "Shop and mobile",

@@ -14,16 +14,16 @@ window.RV_LISTINGS_VA = [
   ],  "base": null,  "areas": [
    "roanoke",
    "lynchburg"
-  ],  "region": null,  "spec": "specializing in non-engine repairs and system replacements",  "reg": "southwest-va",  "id": "biz-89976f979d"
+  ],  "region": null,  "spec": "specializing in non-engine repairs and system replacements",  "reg": "southwest-va",  "seen": "Dec 2026",  "id": "biz-89976f979d"
  },
  {  "n": "Pitt Mobile RV Service",  "c": "Hampton Roads, VA",  "p": "757-604-3991",  "u": "https://www.pittmobilervservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Pitt Mobile RV Service specializes in on-site RV maintenance, inspections and repair, coming to the customer's home, campground or storage unit. Because it is mobile, owners do not have to take the RV to a shop. The technician is certified by the RV Technician Association of America and works on RV systems and components, including air conditioners and heat pumps, refrigerators, water heaters, furnaces, generators, solar and exterior systems. It also offers emergency departure services when a slide out or jacks are stuck.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "Hampton Roads Area",  "spec": null,  "reg": "hampton-roads-va",  "id": "biz-47c4b97006"
+  ],  "base": null,  "areas": [],  "region": "Hampton Roads Area",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-47c4b97006"
  },
  {  "n": "Road Ready Mobile RV Services, LLC",  "c": "Hampton Roads, VA",  "p": "(757) 756-0640",  "u": "https://www.rrmobilervservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Road Ready Mobile RV Services is a veteran-owned mobile business that brings RV repair and maintenance to wherever the RV is parked, whether at home, in storage, on the road or at a military campground. It handles electrical troubleshooting and appliance repair and performs maintenance checks including brakes, suspension and wheel bearings. It also offers detailing such as exterior wash, roof cleaning and waxing.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "id": "biz-6a00ff8ae9"
+  ],  "base": null,  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-6a00ff8ae9"
  },
  {  "n": "Tidewater RV & Trailer Services",  "c": "Chesapeake, VA",  "p": "757-705-6970",  "u": "https://tidewaterrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Tidewater RV & Trailer Services is a veteran-owned mobile service based in Chesapeake, Virginia. It comes to the customer anywhere in Hampton Roads and Tidewater to repair and maintain RVs and trailers. Its service list covers slide out seals, furnaces, LP and electric systems, air conditioning, converters, appliances, batteries, jacks, water systems and roof inspection with sealant. It services most of the Tidewater area including Virginia Beach, Norfolk, Chesapeake, Portsmouth and Suffolk.",  "g": [
    "mobile tech"
@@ -33,35 +33,31 @@ window.RV_LISTINGS_VA = [
    "chesapeake",
    "portsmouth",
    "suffolk"
-  ],  "region": "Tidewater",  "spec": null,  "reg": "hampton-roads-va",  "id": "biz-d8edd3c42f"
+  ],  "region": "Tidewater",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-d8edd3c42f"
  },
- {  "n": "Scooter's Mobile RV Repair",  "c": "Newport News, VA",  "p": "757-250-2609",  "u": "https://www.scootersrvrepair.com/",  "t": "mobile",  "e": true,  "r": true,  "d": "Scooter's Mobile RV Repair is a mobile service that comes to the customer, whether stranded on the roadside or parked at a campground. It works on RV air conditioners, diesel engine diagnostics and repair for Class A and Class C RVs, 12 volt and 30/50 amp electrical systems, water leak detection and sealing, Onan generator service, slide out and leveling systems, and solar installations. It serves Virginia's Tidewater Region, the Middle Peninsula and the Northern Neck.",  "g": [
+ {  "n": "Scooter's Mobile RV Repair",  "c": "Middle Peninsula, Northern Neck and Williamsburg, VA",  "p": "757-250-2609",  "u": "https://www.scootersrvrepair.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "Scooter's Mobile RV Repair is a mobile service that comes to the customer, whether stranded on the roadside or parked at a campground. It works on RV air conditioners, diesel engine diagnostics and repair for Class A and Class C RVs, 12 volt and 30/50 amp electrical systems, water leak detection and sealing, Onan generator service, slide out and leveling systems, and solar installations. It serves the Middle Peninsula, the Northern Neck and the Williamsburg area.",  "g": [
    "mobile tech",
-   "roadside",
-   "emergency"
-  ],  "base": "newport news",  "areas": [],  "region": "Virginia's Tidewater Region, the Middle Peninsula, and the Northern Neck",  "spec": null,  "reg": "hampton-roads-va",  "id": "biz-44c3645519"
- },
- {  "n": "Chasing Sunsets Mobile RV Repair, Inc.",  "c": "Richmond, VA",  "p": "(540) 797-5382",  "u": "https://www.chasingsunsetsmobilervservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Chasing Sunsets Mobile RV Repair, Inc. is a mobile service that comes to the customer's home, campground or location with a well stocked service vehicle. It handles a wide range of repairs and upkeep including electrical, plumbing and appliance repairs, regular maintenance checks and roof and vent work. It serves Richmond, Virginia and the surrounding areas and also offers solar packages.",  "g": [
-   "mobile tech"
-  ],  "base": "richmond",  "areas": [
-   "richmond"
-  ],  "region": null,  "spec": null,  "reg": "richmond-va",  "id": "biz-d5c27b05f7"
+   "roadside"
+  ],  "base": null,  "areas": [
+   "williamsburg",
+   "gloucester point"
+  ],  "region": "The Middle Peninsula, the Northern Neck and the Williamsburg area",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-795d84fe92"
  },
  {  "n": "H3RV Mobile RV Services",  "c": "Stafford, VA",  "p": "540-386-7944",  "u": "https://h3rv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "H3RV Mobile RV Services is a veteran-owned, family-operated mobile business that brings RV repairs, maintenance and inspections to the customer's location. It works on most systems inside the house of the RV. It serves RV owners throughout Stafford County, Virginia and surrounding areas. It states it does not perform structural repairs such as roof replacements, large roof repairs, outer wall repairs, wash and wax or flooring repairs, and does not work on chassis-related systems including brakes, engines, or vehicle wiring due to insurance restrictions.",  "g": [
    "mobile tech"
-  ],  "base": "stafford",  "areas": [],  "region": "Stafford County, VA, and surrounding areas",  "spec": "We also do not work on chassis-related systems including brakes, engines, or vehicle wiring due to insurance restrictions.",  "reg": "northern-va",  "id": "biz-708c145871"
+  ],  "base": "stafford",  "areas": [],  "region": "Stafford County, VA, and surrounding areas",  "spec": "We also do not work on chassis-related systems including brakes, engines, or vehicle wiring due to insurance restrictions.",  "reg": "northern-va",  "seen": "Dec 2026",  "id": "biz-708c145871"
  },
- {  "n": "Johnson RV Mobile Service and Repair",  "c": "Norfolk, VA",  "p": "757-461-3173",  "u": "https://www.johnsonsrvservicecenter.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Johnson RV Mobile Service and Repair has provided RV and camper service and repair in Norfolk, Virginia and the Hampton Roads area since 1974. It repairs all makes and models and guarantees its parts and labor for 90 days. Its work includes RV service and repair such as wiring and plastic tank welding, plus upgrades including carpet and appliance repairs. It offers a free estimate.",  "g": [
-   "mobile tech"
+ {  "n": "Johnson RV Mobile Service and Repair",  "c": "Norfolk, VA",  "p": "757-461-3173",  "u": "https://www.johnsonsrvservicecenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "Johnson RV Mobile Service and Repair has provided RV and camper service and repair in Norfolk, Virginia and the Hampton Roads area since 1974. It repairs all makes and models and guarantees its parts and labor for 90 days. Its work includes RV service and repair such as wiring and plastic tank welding, plus upgrades including carpet and appliance repairs. It offers a free estimate.",  "g": [
+   "service center"
   ],  "base": "norfolk",  "areas": [
    "norfolk"
-  ],  "region": "Hampton Roads area",  "spec": null,  "reg": "hampton-roads-va",  "id": "biz-d8305361b2"
+  ],  "region": "Hampton Roads area",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-d8305361b2"
  },
  {  "n": "B Mobile RV Repair",  "c": "Roanoke, VA",  "p": "540-797-4203",  "u": "http://www.bmrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "B Mobile RV Repair is a mobile service near Roanoke, Virginia that comes to the customer rather than having them leave the RV at a shop. It provides mobile RV repairs and services typically anywhere within a 90 minute drive of Roanoke. Its work includes RV electrical, plumbing, air conditioner, roof seals, water heater, fridge, slides, levelers, steps and awnings. The owner states he is licensed, insured, experienced and certified by the RVIA's RV Technical Institute and major RV equipment manufacturers.",  "g": [
    "mobile tech"
   ],  "base": "roanoke",  "areas": [
    "roanoke"
-  ],  "region": null,  "spec": null,  "reg": "southwest-va",  "id": "biz-1d4fa888dd"
+  ],  "region": null,  "spec": null,  "reg": "southwest-va",  "seen": "Dec 2026",  "id": "biz-1d4fa888dd"
  },
  {  "n": "Elite RV Services, LLC",  "c": "Locust Grove, VA",  "p": "(540) 216.2107",  "u": "https://www.elite-rv-services.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Elite RV Services, LLC is a mobile only RV repair service serving the Fredericksburg area and surrounding areas. It brings the shop to the RV owner with over 15 years of RV and auto repair experience. Its services include minor roofing repairs and inspections with cleaning, condition checks and resealing, appliance service and general maintenance, and accessory installs such as slide toppers, hitches and generator racks. It does not perform warranty or insurance work.",  "g": [
    "mobile tech"
@@ -69,19 +65,19 @@ window.RV_LISTINGS_VA = [
    "fredericksburg",
    "orange",
    "locust grove"
-  ],  "region": null,  "spec": "We do not perform warranty or insurance work",  "reg": "northern-va",  "id": "biz-222dc38604"
+  ],  "region": null,  "spec": "Working part time. The site says it can't take emergencies. We do not perform warranty or insurance work",  "reg": "northern-va",  "seen": "Dec 2026",  "id": "biz-222dc38604"
  },
  {  "n": "Dynamic RV Mobile Repair",  "c": "Hayes, VA",  "p": "(804) 210-0176",  "u": "https://www.dynamicrvrepair.com/",  "t": "mobile",  "e": true,  "r": true,  "d": "Dynamic RV Mobile Repair provides mobile RV repair throughout Hayes and the surrounding Hampton Roads communities, serving campgrounds and residential setups. It handles roofing and plumbing, electrical diagnostics, engine repair, fiberglass repair and detailing, and offers emergency RV repair. Repairs are performed at the customer's location so there is no need to coordinate towing or wait for a shop appointment.",  "g": [
    "mobile tech",
    "roadside",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "id": "biz-b5aadca394"
+  ],  "base": null,  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-b5aadca394"
  },
  {  "n": "RV Repair Bear",  "c": "Manassas, VA",  "p": "571-379-5327",  "u": "https://rvrepairbear.com/",  "t": "both",  "e": false,  "r": true,  "d": "RV Repair Bear is an RV repair, maintenance and customization shop based in Manassas, Virginia. It services all types of RV campers from small pop-up campers and travel trailers to motor homes, and also comes to the customer for mobile service. Its work includes roof repair, water damage repair, awnings and slide toppers, water heater, AC, refrigerator, axle services, jacks, brakes, plumbing, electrical, hitches, floor repair, winterizing, and body and paint. It is a fully licensed and insured repair shop that accepts insurance and warranty claims.",  "g": [
    "service center",
    "mobile tech",
    "roadside"
-  ],  "base": "manassas",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-va",  "id": "biz-c56ea2b7fb"
+  ],  "base": "manassas",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-va",  "seen": "Dec 2026",  "id": "biz-c56ea2b7fb"
  },
  {  "n": "Williamsburg RV Service",  "c": "Williamsburg, VA",  "p": "(757)-258-0232",  "u": "https://williamsburgrvservice.com/",  "t": "center",  "e": true,  "r": true,  "d": "Williamsburg RV Service provides complete RV service from bumper to bumper at its shop in Williamsburg, Virginia. Its service list covers the generator and power plant, steering and brakes, leveling jacks, fuel delivery, transmission, drive axle, air conditioning, heating and cooling, range and oven, electrical, LP gas, refrigerator, suspension, chassis frame, engine, water heater, waste system and fresh water system. It offers 24-hour emergency services and state inspections, and works with insurance or extended warranty providers. It services Class A, Class C, toy haulers, diesel pushers, travel trailers and fifth wheels.",  "g": [
    "service center",
@@ -93,12 +89,12 @@ window.RV_LISTINGS_VA = [
    "service center",
    "mobile tech",
    "roadside"
-  ],  "base": "christiansburg",  "areas": [],  "region": "New River Valley",  "spec": "We also offer mobile service within 20 miles of our shop.",  "reg": "southwest-va",  "id": "biz-ac40abd17b"
+  ],  "base": "christiansburg",  "areas": [],  "region": "New River Valley",  "spec": "We also offer mobile service within 20 miles of our shop.",  "reg": "southwest-va",  "seen": "Dec 2026",  "id": "biz-ac40abd17b"
  },
  {  "n": "RV Service of Virginia",  "c": "Ashland, VA",  "p": "804-798-1433",  "u": "https://www.rvserviceofva.com/",  "t": "center",  "e": false,  "r": true,  "d": "RV Service of Virginia is an independent RV service center in Ashland, Virginia that has operated since 1984. It describes itself as a full service center that works on everything including body repair, chassis work, appliance repair and replacement, government work and state inspections. It keeps over 1000 hard parts on site to speed repairs. It is also a Class A inspection station.",  "g": [
    "service center",
    "roadside"
-  ],  "base": "ashland",  "areas": [],  "region": "Central Virginia",  "spec": null,  "reg": "northern-va",  "id": "biz-d49f08a7b2"
+  ],  "base": "ashland",  "areas": [],  "region": "Central Virginia",  "spec": null,  "reg": "northern-va",  "seen": "Dec 2026",  "id": "biz-d49f08a7b2"
  },
  {  "n": "Atlantic RV",  "c": "Culpeper, VA",  "p": "540-825-8820",  "u": "https://www.atlanticrvservice.com/",  "t": "center",  "e": false,  "r": false,  "d": "Atlantic RV is a locally owned RV repair, refurbish and service shop in Culpeper, Virginia. It specializes in house side repairs, insurance claims, roofs and water damage. It has no sales department, so service and repair is its only priority, and it welcomes customers regardless of where they purchased their RV once the factory warranty is complete. It says it repairs the coach when disaster strikes.",  "g": [
    "service center"
@@ -149,7 +145,7 @@ window.RV_LISTINGS_VA = [
  {  "n": "Ace RV",  "c": "Herndon, VA",  "p": "703-945-5000",  "u": "https://www.acervrentals.com/rv-service",  "t": "center",  "e": false,  "r": true,  "d": "Ace RV is an RV service and repair department in Herndon, Virginia staffed by trained RVTI certified technicians. It handles repairs, routine maintenance and appliance upgrades, with service ideas including RV customization, preventive maintenance and systems checks for HVAC, generator, propane, plumbing and seals, engine and generator oil changes, tire rotation, slide room track installation and greasing, front-end alignment, tank sanitization, winterization, and battery service. Repair work includes body work, insurance claims, windshield replacements, roof and awning repairs, brakes replacement and appliance repairs.",  "g": [
    "service center",
    "roadside"
-  ],  "base": "herndon",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-va",  "id": "biz-f1cfa64b66"
+  ],  "base": "herndon",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-va",  "seen": "Dec 2026",  "id": "biz-f1cfa64b66"
  },
  {  "n": "Gloucester RV",  "c": "Hayes, VA",  "p": "804-642-3331",  "u": "https://www.gloucesterrv.net/",  "t": "center",  "e": false,  "r": false,  "d": "Gloucester RV is a family-owned RV sales and service dealership in the Hayes section of Gloucester County, Virginia, selling new and pre-owned RVs since 1978. Its parts and service department diagnoses and repairs RVs and campers with factory parts, and its pre-owned inventory is inspected by the service department. It carries brands including Sun Lite, R-Pod, Kodiak and Wildwood.",  "g": [
    "rv dealer",

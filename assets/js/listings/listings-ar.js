@@ -11,12 +11,12 @@ window.RV_LISTINGS_AR = [
  {  "n": "Morgan's RV Service and Repair",  "c": "Atkins, AR",  "p": "(479) 567-5860",  "u": "https://www.morgansrvserviceandrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Morgan's RV Service and Repair is based in Atkins and offers mobile and in-shop services. It handles RV repairs and seasonal work such as winterizing and de-winterizing, plus electrical, plumbing, framing and exterior work. All professional maintenance and PDI services include a 2-page Technical Diagnostic Report covering LP gas pressure-drop data, electrical readings and running gear. It also performs pre-purchase inspections and precision axle service.",  "g": [
    "mobile",
    "center"
-  ],  "base": "atkins",  "areas": [],  "region": "River Valley",  "spec": null,  "reg": "river-valley",  "id": "biz-38d0eae3ad"
+  ],  "base": "atkins",  "areas": [],  "region": "River Valley",  "spec": null,  "reg": "river-valley",  "seen": "Dec 2026",  "id": "biz-38d0eae3ad"
  },
  {  "n": "Custom RV Services",  "c": "Conway, AR",  "p": "501-273-1880",  "u": "https://www.arcustomrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Custom RV Services is an RV and horse trailer repair shop at 352 Highway 65 N in Conway. Its team inspects, services, fixes, paints and repairs RVs and camper components, with warranty service for most brands. A separate collision page lists RV door repair, finish buffing, OEM paint matching, decal replacement, fiberglass repair and roof replacement. Work is done at the shop, Monday through Friday.",  "g": [
    "center",
    "collision"
-  ],  "base": "conway",  "areas": [],  "region": "Central Arkansas",  "spec": null,  "reg": "central-ar",  "id": "biz-cc69e333d4"
+  ],  "base": "conway",  "areas": [],  "region": "Central Arkansas",  "spec": null,  "reg": "central-ar",  "seen": "Dec 2026",  "id": "biz-cc69e333d4"
  },
  {  "n": "RV Tech Near Me",  "c": "Hindsville, AR",  "p": "479-789-0610",  "u": "https://rvtechnearme.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "RV Tech Near Me is a family-owned mobile RV repair and maintenance business serving the Northwest Arkansas area. It travels to the customer at home, campground or storage unit and works on all makes and models, covering air conditioners, furnaces, water heaters, refrigerators, electrical, awnings and roofs. Technicians studied with the National RV Training Academy and are RVTAA certified. Emergency calls are accepted 24/7.",  "g": [
    "mobile"
@@ -29,17 +29,17 @@ window.RV_LISTINGS_AR = [
    "garfield",
    "eureka springs",
    "huntsville"
-  ],  "region": null,  "spec": "Sunday: By Appt only",  "reg": "nw-arkansas",  "id": "biz-04c926e3cb"
+  ],  "region": null,  "spec": "Sunday: By Appt only",  "reg": "nw-arkansas",  "seen": "Dec 2026",  "id": "biz-04c926e3cb"
  },
  {  "n": "Freeman's RV Service & Repair",  "c": "Lincoln, AR",  "p": "(479) 824-3900",  "u": "https://freemansrvservice.com/",  "t": "center",  "e": false,  "r": false,  "d": "Freeman's RV Service & Repair is a locally owned, family operated RV service and repair shop at 10992 South Wedington Blacktop Road in Lincoln, serving all of NWA. Founded in 2020, it performs RV service, repair and inspections for buyers and sellers. It is an authorized dealer for Lippert, Dometic, Thetford, Carefree, RecPro, eTrailer and Battery Outfitters, and installs trailer tires.",  "g": [
    "center"
-  ],  "base": "lincoln",  "areas": [],  "region": "NWA",  "spec": null,  "reg": "central-ar",  "id": "biz-890b5deb4e"
+  ],  "base": "lincoln",  "areas": [],  "region": "NWA",  "spec": null,  "reg": "central-ar",  "seen": "Dec 2026",  "id": "biz-890b5deb4e"
  },
  {  "n": "Ron's RV Service Shop and Storage",  "c": "Springdale, AR",  "p": "(479) 365-7299",  "u": "https://www.ronsrvrepairnwa.com/service",  "t": "center",  "e": false,  "r": true,  "d": "Ron's RV Service Shop and Storage is at 4026 Wagon Wheel Road in Springdale, offering RV service for Northwest Arkansas. Its master certified RV service technician (RVIA/RVDA) lists body and collision repair, slide room repair or replace, roof repair or replace, chassis service for gas and diesel, electrical and electronic diagnostics, awning repair and winterizing. It welcomes insurance work and certain warranty work, and offers secure on-site storage.",  "g": [
    "center",
    "collision",
    "chassis"
-  ],  "base": "springdale",  "areas": [],  "region": "NW Arkansas",  "spec": null,  "reg": "nw-arkansas",  "id": "biz-0aba42cdba"
+  ],  "base": "springdale",  "areas": [],  "region": "NW Arkansas",  "spec": null,  "reg": "nw-arkansas",  "seen": "Dec 2026",  "id": "biz-0aba42cdba"
  },
  {  "n": "Livingston Camper Sales",  "c": "Hot Springs, AR",  "p": "(501) 760-6647",  "u": "https://www.livingstoncampersales.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Livingston Camper Sales runs an RV service department in Hot Springs for fifth wheels, travel trailers and toy haulers, and also works on living-quarters issues with motorhomes. Listed work includes HVAC and appliance repair, water heaters, body and window repair, roof replacement, slide-out repairs and stabilizer jack service. It services any travel trailer or fifth wheel and also does wheel bearing packing, brake control and hitch installation.",  "g": [
    "center"
@@ -51,7 +51,7 @@ window.RV_LISTINGS_AR = [
    "bryant",
    "mena",
    "el dorado"
-  ],  "region": null,  "spec": null,  "reg": "central-ar",  "id": "biz-64ff0d2165"
+  ],  "region": null,  "spec": null,  "reg": "central-ar",  "seen": "Dec 2026",  "id": "biz-64ff0d2165"
  },
  {  "n": "Razorback Camper Sales",  "c": "Hot Springs, AR",  "p": "(501) 767-3486",  "u": "https://www.razorbackcampersales.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Razorback Camper Sales operates an RV service department at 2320 Albert Pike in Hot Springs, staffed by technicians with over 100 years of combined experience in the RV industry. It accommodates any type of problem that arises with an RV and honors warranty work and recalls on units purchased there. Customers get direct access to technicians to answer questions or troubleshoot. The service department works by appointment only.",  "g": [
    "center"
@@ -69,13 +69,13 @@ window.RV_LISTINGS_AR = [
    "arkadelphia",
    "searcy",
    "russellville"
-  ],  "region": null,  "spec": "The service department works by appointment only",  "reg": "central-ar",  "id": "biz-a36d0d3df4"
+  ],  "region": null,  "spec": "The service department works by appointment only",  "reg": "central-ar",  "seen": "Dec 2026",  "id": "biz-a36d0d3df4"
  },
  {  "n": "Taylor Mobile RV Repair",  "c": "Texarkana, AR",  "p": "870-648-6468",  "u": "https://www.taylor-rv-repair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Taylor Mobile RV Repair is a family run, completely mobile service company based in Texarkana with multiple trucks, operating within a 150 mile radius into the four-state area of Arkansas, Texas, Louisiana and Oklahoma. Owner Brad Taylor and family come to the campsite so customers do not have to leave. Services include air conditioner and furnace repair, water heater repair, slide outs, electrical, plumbing, awnings and slide toppers, roof recoat and repairs and leveling systems. It is certified to work with manufacturer warranties such as Forest River, Keystone, Lippert, Coleman and Dometic.",  "g": [
    "mobile"
   ],  "base": "texarkana",  "areas": [
    "texarkana"
-  ],  "region": "4-States Area",  "spec": null,  "reg": "southwest-ar",  "id": "biz-8fc717295d"
+  ],  "region": "4-States Area",  "spec": null,  "reg": "southwest-ar",  "seen": "Dec 2026",  "id": "biz-8fc717295d"
  },
  {  "n": "Nick's RV Center",  "c": "Texarkana, AR",  "p": "(870) 772-6194",  "u": "https://www.nicksrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Nick's RV Center at 4813 Parkway Dr in Texarkana has serviced RVs and trucks since 1979. Its technicians do fully certified repairs, winterizing and maintenance on most models of RVs and trucks, and it also does warranty and insurance repair. It installs upgrades and systems and carries hitches, winches, furnaces, water pumps and other parts. The shop is open Monday to Friday.",  "g": [
    "center"
@@ -96,7 +96,7 @@ window.RV_LISTINGS_AR = [
    "bald knob",
    "heber springs",
    "batesville"
-  ],  "region": "Central Arkansas",  "spec": null,  "reg": "northeast-ar",  "id": "biz-7b3724bc0c"
+  ],  "region": "Central Arkansas",  "spec": null,  "reg": "northeast-ar",  "seen": "Dec 2026",  "id": "biz-7b3724bc0c"
  },
  {  "n": "Dale's Camping Center",  "c": "Pine Bluff, AR",  "p": "(870) 536-8300",  "u": "https://www.dalescampingcenter.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Dale's Camping Center runs an RV service department at 3000 W. Pullen St. in Pine Bluff, servicing all makes and models of RVs and utility trailers. Its technicians provide pre-delivery inspections, customer training, hitch installations, brake control and lighting work, cosmetic repair, warranty repair and satellite installs. The shop stocks many parts and popular accessories and serves Pine Bluff and much of South Arkansas.",  "g": [
    "center"
@@ -117,7 +117,7 @@ window.RV_LISTINGS_AR = [
    "crossett",
    "el dorado",
    "lake village"
-  ],  "region": "South Arkansas",  "spec": null,  "reg": "southeast-ar",  "id": "biz-18c2d46ba4"
+  ],  "region": "South Arkansas",  "spec": null,  "reg": "southeast-ar",  "seen": "Dec 2026",  "id": "biz-18c2d46ba4"
  },
  {  "n": "H & J Mobile RV Repair",  "c": "Cabot, AR",  "p": "(501) 413-4350",  "u": "https://hjmrvr.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "H & J Mobile RV Repair is a veteran-owned mobile RV repair business based at 22 Gettysburg N in Cabot. It provides emergency repairs, routine maintenance, parts replacement, appliance repair and electrical service, and now also services RV generators. It comes to the customer, with a service call of $200 plus a trip fee and one hour minimum labor. The team is focused on family journeys and keeping RVs road-ready.",  "g": [
    "mobile"
@@ -126,7 +126,7 @@ window.RV_LISTINGS_AR = [
  {  "n": "RV Collision Center of Arkansas",  "c": "Conway, AR",  "p": "501.301.4451",  "u": "https://rvcollisioncenterar.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV Collision Center of Arkansas is an RV body shop at 16 Drillers Dr. in Conway that has specialized in RV collision repair and custom painting since 1998. Its team has over 100 years of combined experience and restores RVs after minor repairs or major restorations. Expert services include body work, painting, decal replacement and structural repairs. It serves RV owners across the region and works on major RV brands.",  "g": [
    "center",
    "collision"
-  ],  "base": "conway",  "areas": [],  "region": null,  "spec": null,  "reg": "central-ar",  "id": "biz-5da9e4f4b0"
+  ],  "base": "conway",  "areas": [],  "region": null,  "spec": null,  "reg": "central-ar",  "seen": "Dec 2026",  "id": "biz-5da9e4f4b0"
  },
  {  "n": "Mid America Collision",  "c": "Hot Springs, AR",  "p": "501-276-0563",  "u": "https://midamericacollision.com/campers-and-rvs",  "t": "center",  "e": false,  "r": false,  "d": "Mid America Collision at 778 Mid America Blvd in Hot Springs repairs campers and RVs damaged in a storm or accident. It has dedicated service techs with over 10 years of experience in camper and RV repair. Work includes repairing fiberglass panels, window, roof and sealant inspection and repair, and glass and windshield repair or replacement. It assists customers in filing insurance claims and offers free estimates.",  "g": [
    "center",
@@ -140,7 +140,7 @@ window.RV_LISTINGS_AR = [
    "mulberry",
    "charleston",
    "van buren"
-  ],  "region": null,  "spec": null,  "reg": "river-valley",  "id": "biz-3ea28eda92"
+  ],  "region": null,  "spec": null,  "reg": "river-valley",  "seen": "Dec 2026",  "id": "biz-3ea28eda92"
  },
  {  "n": "Rocky Ridge RV",  "c": "Van Buren, AR",  "p": "(479) 457-7285",  "u": "https://rockyridgerv.com/service",  "t": "center",  "e": false,  "r": false,  "d": "Rocky Ridge RV operates a 16-bay service center in Van Buren, Arkansas, staffed with certified RV technicians. It handles routine maintenance and comprehensive repairs, from slide-out service, battery service and wheel bearing service to propane, furnace, roof, water heater, refrigerator and air conditioner service. Common repairs include tire blowouts, awning repair, water leaks, brake replacement and slideout malfunctions. As a ROUTE 66 RV Network member it offers reciprocal service at 80+ partner dealerships.",  "g": [
    "center"
@@ -165,7 +165,7 @@ window.RV_LISTINGS_AR = [
    "fayetteville",
    "springdale",
    "siloam springs"
-  ],  "region": null,  "spec": "Saturday: Appointment Only",  "reg": "nw-arkansas",  "id": "biz-100fecdb56"
+  ],  "region": null,  "spec": "Saturday: Appointment Only",  "reg": "nw-arkansas",  "seen": "Dec 2026",  "id": "biz-100fecdb56"
  },
  {  "n": "Little Rock Coaches",  "c": "Little Rock, AR",  "p": "501-248-1022",  "u": "https://littlerockcoaches.com/coach-and-rv-repair-services/",  "t": "both",  "e": false,  "r": true,  "d": "Little Rock Coaches provides coach and RV repair services from its Little Rock location at 3100 Interstate 30, with certified mechanics specializing in RVs, campers and coaches. Its listed services include preventive maintenance, A/C repair, electrical, plumbing, engine work, and paint and collision repair. A well-equipped work van also allows the team to travel to the customer. It also operates a dumping station minutes from downtown Little Rock.",  "g": [
    "mobile",

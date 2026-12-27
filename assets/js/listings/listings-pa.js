@@ -15,7 +15,7 @@ window.RV_LISTINGS_PA = [
    "service center",
    "body",
    "chassis"
-  ],  "base": "greencastle",  "areas": [],  "region": null,  "spec": null,  "reg": "southcentral-pa",  "id": "biz-37c8395b3b"
+  ],  "base": "greencastle",  "areas": [],  "region": null,  "spec": null,  "reg": "southcentral-pa",  "seen": "Dec 2026",  "id": "biz-37c8395b3b"
  },
  {  "n": "Stoltzfus RV",  "c": "Adamstown, PA",  "p": "(717) 484-4344",  "u": "https://www.stoltzfusrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Stoltzfus RV runs an RV Service Center in Adamstown. Its full line RV Service Department handles routine RV maintenance and repair, warranty work, winterizing, state inspections and insurance estimates. A parts department helps with manufacturer and aftermarket parts, and there is a customer lounge for waiting.",  "g": [
    "service center"
@@ -26,17 +26,17 @@ window.RV_LISTINGS_PA = [
    "mobile tech",
    "body",
    "chassis"
-  ],  "base": "mifflintown",  "areas": [],  "region": "Central Pennsylvania; Juniata and surrounding counties",  "spec": null,  "reg": "southcentral-pa",  "id": "biz-79cc9ad0d8"
+  ],  "base": "mifflintown",  "areas": [],  "region": "Central Pennsylvania; Juniata and surrounding counties",  "spec": null,  "reg": "southcentral-pa",  "seen": "Dec 2026",  "id": "biz-79cc9ad0d8"
  },
- {  "n": "John's RV & Trailer Center",  "c": "Jacobus, PA",  "p": "717-428-0328",  "u": "https://www.johnsrvtc.com/",  "t": "both",  "e": false,  "r": true,  "d": "John's RV & Trailer Center in Jacobus is a full-service station that does all repairs on utility trailers, motor homes and travel trailers. From Class A motorhomes to utility trailers it handles electrical, solar, plumbing and structural issues, roof repairs and resealing, water systems, appliance maintenance, and chassis and running gear. It is an authorized State Inspection station and offers storage for motor homes and trailers.",  "g": [
+ {  "n": "John's RV & Trailer Center",  "c": "Jacobus, PA",  "p": "717-428-0328",  "u": "https://www.johnsrvtc.com/",  "t": "center",  "e": false,  "r": true,  "d": "John's RV & Trailer Center in Jacobus is a full-service station that does all repairs on utility trailers, motor homes and travel trailers. From Class A motorhomes to utility trailers it handles electrical, solar, plumbing and structural issues, roof repairs and resealing, water systems, appliance maintenance, and chassis and running gear. It is an authorized State Inspection station and offers storage for motor homes and trailers.",  "g": [
    "service center",
    "chassis"
-  ],  "base": "jacobus",  "areas": [],  "region": "York County",  "spec": null,  "reg": "southeast-pa",  "id": "biz-3bd5ae0872"
+  ],  "base": "jacobus",  "areas": [],  "region": "York County",  "spec": null,  "reg": "southeast-pa",  "seen": "Dec 2026",  "id": "biz-3bd5ae0872"
  },
  {  "n": "RV EMTS",  "c": "Reading, PA",  "p": "484-978-3687",  "u": "https://www.rvemts.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "RV EMTS is a mobile RV repair business based out of Reading, run by a Master Certified RV Technician with 40+ years in the RV industry. It does appliance, plumbing, electrical and propane system repairs, general repairs, upgrades and custom installs, and also offers brake and suspension service. It provides RV education covering maintenance from roof seals to bearings and towing and hitch procedures.",  "g": [
    "mobile tech",
    "chassis"
-  ],  "base": "reading",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-pa",  "id": "biz-661c6c3d39"
+  ],  "base": "reading",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-pa",  "seen": "Dec 2026",  "id": "biz-661c6c3d39"
  },
  {  "n": "Kerola's Campers",  "c": "Transfer, PA",  "p": "(724) 962-4561",  "u": "https://www.kerola.com/services/repair-services",  "t": "both",  "e": false,  "r": true,  "d": "Kerola's Campers provides camper and RV repair from a full-service garage in Transfer, Pennsylvania. It serves camper owners throughout Hermitage, Greenville, Sharon, Mercer County and surrounding Western Pennsylvania communities, and offers mobile repair within a 30 mile distance for an additional fee. Services include PA state inspection, brakes, bearings and tires, system checks, seal and roof inspection, appliance diagnostics, winterizing and leak repair.",  "g": [
    "service center",
@@ -46,7 +46,7 @@ window.RV_LISTINGS_PA = [
    "hermitage",
    "greenville",
    "sharon"
-  ],  "region": "Mercer County and surrounding Western Pennsylvania communities",  "spec": "Mobile repair available within a 30 mile distance for an additional fee.",  "reg": "pittsburgh-pa",  "id": "biz-0de357569b"
+  ],  "region": "Mercer County and surrounding Western Pennsylvania communities",  "spec": "Mobile repair available within a 30 mile distance for an additional fee.",  "reg": "pittsburgh-pa",  "seen": "Dec 2026",  "id": "biz-0de357569b"
  },
  {  "n": "Wenner RV Service & Claims LLC",  "c": "Tyrone, PA",  "p": "(814) 937-0814",  "u": "https://www.wennerrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Wenner RV Service and Claims is located in Bellwood and Tyrone, PA and keeps all types of RVs adventure-ready. It offers a wide range of services from winterizing to roof replacement, sells parts and accessories, and is a Pennsylvania State DoT Inspection Station for all vehicles. It offers mobile service throughout central and western Pennsylvania for a service fee and serves Bellwood, Tyrone, Altoona, Holidaysburg, State College and beyond.",  "g": [
    "service center",
@@ -56,7 +56,7 @@ window.RV_LISTINGS_PA = [
    "altoona",
    "state college",
    "hollidaysburg"
-  ],  "region": "central and western Pennsylvania",  "spec": null,  "reg": "northeast-pa",  "id": "biz-41500d8ba3"
+  ],  "region": "central and western Pennsylvania",  "spec": null,  "reg": "northeast-pa",  "seen": "Dec 2026",  "id": "biz-41500d8ba3"
  },
  {  "n": "Valleybrook RV",  "c": "Oxford, PA",  "p": "610-908-7124",  "u": "https://valleybrookrv.com/collision-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Valleybrook RV Body & Paint has provided professional collision repair and paint services for motorhomes, fifth wheels, travel trailers and campers for over 30 years, located in Oxford, PA. Repairs include front and rear cap repairs, sidewall repairs, fiberglass repairs, compartment door repairs, roof damage repairs, structural repairs, paint refinishing and color matching, and decal and graphics replacement. It works directly with insurance companies and assists throughout the claims process.",  "g": [
    "body"
@@ -69,7 +69,7 @@ window.RV_LISTINGS_PA = [
    "lancaster",
    "harrisburg",
    "york"
-  ],  "region": "Central Pennsylvania",  "spec": null,  "reg": "southeast-pa",  "id": "biz-4b371a8954"
+  ],  "region": "Central Pennsylvania",  "spec": null,  "reg": "southeast-pa",  "seen": "Dec 2026",  "id": "biz-4b371a8954"
  },
  {  "n": "Ziegler's RV, Inc.",  "c": "Allentown, PA",  "p": "610-435-8100",  "u": "https://zieglersrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Ziegler's RV, Inc. is an RV service and repair shop in Allentown. Its service department handles plumbing system repairs, awning repair and replacement, RV appliances, electrical system troubleshooting, propane system repairs, roof sealant maintenance, trailer tires, winterization, propane tank filling, and brake control sales and installation. It is an authorized service center for Forest River, Thor Motor Coach, Norcold, Dometic, Suburban and others, and states it does not do chassis work or state inspections.",  "g": [
    "service center"
@@ -81,12 +81,12 @@ window.RV_LISTINGS_PA = [
   ],  "base": "ronks",  "areas": [
    "gordonville",
    "lancaster"
-  ],  "region": "Lancaster County",  "spec": null,  "reg": "southeast-pa",  "id": "biz-262d97f346"
+  ],  "region": "Lancaster County",  "spec": null,  "reg": "southeast-pa",  "seen": "Dec 2026",  "id": "biz-262d97f346"
  },
  {  "n": "Pop's Mobile RV Service",  "c": "York, PA",  "p": "(717) 553-4550",  "u": "https://popsmobilervservice.com/",  "t": "both",  "e": true,  "r": false,  "d": "Pop's Mobile RV Service is an on-site RV repair provider based in York, Pennsylvania. It services all of South-Central PA and Northern Maryland within a 75 mile radius of York, offering A/C services, tank cleaning, slide out and awning repair, leveling systems and jacks, and electrical repairs. In addition to on-site mobile service it also has a permanent shop, and it offers on-site emergency services.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": "york",  "areas": [],  "region": "South-Central PA; 75 mile radius of York",  "spec": null,  "reg": "southeast-pa",  "id": "biz-d0e48682a5"
+  ],  "base": "york",  "areas": [],  "region": "South-Central PA; 75 mile radius of York",  "spec": null,  "reg": "southeast-pa",  "seen": "Dec 2026",  "id": "biz-d0e48682a5"
  },
  {  "n": "One Call RV Repair",  "c": "Nanticoke, PA",  "p": "(570) 331-6391",  "u": "https://onecallrv570.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "One Call RV Repair is a mobile, on-site RV repair service serving Luzerne County and surrounding areas from Nanticoke. Certified by the RV Technical Institute, it covers a 50-mile radius of Wilkes-Barre including Luzerne, Lackawanna, Wyoming, Wayne, Schuylkill, Carbon, and parts of Pike County. It focuses on roofing, heating and electrical repairs, warranty repairs, maintenance and upgrades, and offers emergency RV repairs. It does not service chassis, drivetrains and motors, body or paint, or select water heaters.",  "g": [
    "mobile tech",
@@ -118,16 +118,16 @@ window.RV_LISTINGS_PA = [
    "mobile tech"
   ],  "base": null,  "areas": [
    "altoona"
-  ],  "region": "Bedford County, PA; Raystown Lake Area; others by appointment",  "spec": null,  "reg": "southcentral-pa",  "id": "biz-b163b7cc53"
+  ],  "region": "Bedford County, PA; Raystown Lake Area; others by appointment",  "spec": null,  "reg": "southcentral-pa",  "seen": "Dec 2026",  "id": "biz-b163b7cc53"
  },
  {  "n": "Nick's RV Service LLC",  "c": "Western Pennsylvania, PA",  "p": "724-900-6274",  "u": "https://www.nicksrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Nick's RV Service LLC is a mobile RV repair shop serving the greater Pittsburgh region and Western Pennsylvania. It provides expert mobile RV repairs, maintenance and service, coming to your camper so issues do not derail your travel plans. Hours are by appointment only.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "greater Pittsburgh region; Western Pennsylvania",  "spec": null,  "reg": "pittsburgh-pa",  "id": "biz-807933e1a5"
+  ],  "base": null,  "areas": [],  "region": "greater Pittsburgh region; Western Pennsylvania",  "spec": null,  "reg": "pittsburgh-pa",  "seen": "Dec 2026",  "id": "biz-807933e1a5"
  },
  {  "n": "RV Leaders",  "c": "Adamsburg, PA",  "p": "724-523-0405",  "u": "https://www.rvleaders.com/rv-service-and-repairs",  "t": "center",  "e": false,  "r": true,  "d": "RV Leaders in Adamsburg offers RV service and repairs by appointment only. It repairs and services manufacturers such as Forest River, Keystone, Lance, nuCamp, Outdoors RV, Palomino and Soaring Eagle, covering winterizing, sealant maintenance, state inspection, undercarriage inspection and maintenance, roof repair and replacement, appliance repair, plumbing, hydraulic repairs, brake repair and replacement, and generator repair and replacement. It also installs fifth wheel and gooseneck hitches, weight distribution hitches and pin boxes.",  "g": [
    "service center",
    "chassis"
-  ],  "base": "adamsburg",  "areas": [],  "region": null,  "spec": "SERVICE BY APPOINTMENT ONLY",  "reg": "pittsburgh-pa",  "id": "biz-0598001f02"
+  ],  "base": "adamsburg",  "areas": [],  "region": null,  "spec": "SERVICE BY APPOINTMENT ONLY",  "reg": "pittsburgh-pa",  "seen": "Dec 2026",  "id": "biz-0598001f02"
  },
  {  "n": "BWT Repair",  "c": "St. Benedict, Cambria County and the Johnstown area, PA",  "p": "(814) 344-8500",  "u": "https://bwtrepair.com/",  "t": "center",  "e": false,  "r": true,  "d": "BWT Repair is a general auto, truck and trailer repair shop on Route 219 at St. Benedict in Cambria County. It performs Pennsylvania state inspections, air conditioning repair and general auto repair, and states its mechanics can fix motorhomes, travel trailers and camping trailers as well as medium- and heavy-duty trucks. It lists Cambria, Blair, Somerset, Clearfield and Indiana county towns in its service area.",  "g": [
    "service center",

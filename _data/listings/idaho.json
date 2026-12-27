@@ -105,45 +105,57 @@
       "region": "Treasure Valley",
       "evidence": {
         "checked": "https://fixitrvrepair.com/",
-        "phone_quote": "Whatever service or repairs you are needing please give us a call or text 208-740-3676 (2087403676) and we'll take care of the rest.",
+        "phone_quote": "208-740-3676",
         "coverage_quotes": [
-          "Fix It RV Repair is a mobile repair business and has been providing residents in Eagle, Boise, Meridian, Nampa, Caldwell Idaho also non as the Treasure Valley and surrounding areas with your RV, Camper or Camp Trailer repairs and service."
+          "providing",
+          "residents",
+          "in",
+          "Eagle,",
+          "Boise,",
+          "Meridian,",
+          "Nampa,",
+          "Caldwell",
+          "Idaho"
         ],
-        "type_quote": "Fix It RV Repair is a mobile repair business and has been providing residents in Eagle, Boise, Meridian, Nampa, Caldwell Idaho also non as the Treasure Valley and surrounding areas with your RV, Camper or Camp Trailer repairs and service.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "RV Repair Boise ID, Eagle, RV Repairs, Mobile RV Repair Services FIX IT RV REPAIR RV Repair About Us Services Menu RV Repair About Us Services Mobile RV Repair Boise ID Call or text 208-740-3676​ Fix It RV Repair, E"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Fix It RV Repair is a mobile repair business and has been providing residents in Eagle, Boise, Meridian, Nampa, Caldwell Idaho also non as the Treasure Valley and surrounding areas with your RV, Camper or Camp Trailer repairs and service.",
+          "mobile_quote": "RV Repair Boise ID, Eagle, RV Repairs, Mobile RV Repair Services FIX IT RV REPAIR RV Repair About Us Services Menu RV Repair About Us Services Mobile RV Repair Boise ID Call or text 208-740-3676​ Fix It RV Repair, E",
+          "read": "2026-09-28"
+        }
       }
     },
     {
       "n": "All Around Mobile RV",
-      "c": "Boise, ID",
+      "c": "Meridian, ID",
       "p": "(208) 740-8239",
       "u": "https://allaroundrvidaho.com/",
       "t": "mobile",
       "e": true,
       "r": false,
-      "d": "All Around Mobile RV is a mobile repair service based in Boise that covers Idaho's greater Treasure Valley. It comes to campgrounds, RV parks and driveways instead of asking owners to tow an RV to a shop, and it handles appliances, plumbing, propane, electrical, routine maintenance and inspections. The business lists 24hr Emergency Service and can be reached at (208) 740-8239.",
+      "d": "All Around Mobile RV is a mobile repair service based in Meridian that covers Idaho's greater Treasure Valley. It comes to campgrounds, RV parks and driveways instead of asking owners to tow an RV to a shop, and it handles appliances, plumbing, propane, electrical, routine maintenance and inspections. The business lists 24hr Emergency Service and can be reached at (208) 740-8239.",
       "g": [
         "mobile",
         "emergency"
       ],
-      "base": "Boise",
+      "base": "Meridian",
       "areas": [],
       "region": "Idaho's greater Treasure Valley",
       "evidence": {
-        "checked": "https://allaroundrvidaho.com/",
-        "phone_quote": "(208) 740-8239",
+        "checked": "https://www.allaroundrvidaho.com/contact",
+        "phone_quote": "208-740-8239",
         "coverage_quotes": [
-          "Factory trained and Certified Technicians serving Idaho's greater Treasure Valley and Specializing in all things Repair, Service, and Inspections"
+          "Meridian, Idaho 83642, United States",
+          "Factory trained and Certified Technicians serving Idaho's greater Treasure Valley"
         ],
-        "type_quote": "Our mobile repair service eliminates the hassle of towing your RV to a shop. We'll come to your location in Idaho, whether you're at a campground, RV park, or even your own driveway.",
-        "emergency_quote": "24hr Emergency Service",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair & Service | ALL AROUND MOBILE RV Home About Us Services RV Maintenance Services RV Electrical Systems RV Plumbing & Propane Services RV Appliance Repair & Inst",
-        "e_quote": "05 24-Hour Emergency Service Our team is available around the clock to assist with urgent RV repair needs whenever they arise."
+        "audited": "2026-12-26",
+        "e_quote": "05 24-Hour Emergency Service Our team is available around the clock to assist with urgent RV repair needs whenever they arise.",
+        "earlier": {
+          "type_quote": "Our mobile repair service eliminates the hassle of towing your RV to a shop. We'll come to your location in Idaho, whether you're at a campground, RV park, or even your own driveway.",
+          "mobile_quote": "Mobile RV Repair & Service | ALL AROUND MOBILE RV Home About Us Services RV Maintenance Services RV Electrical Systems RV Plumbing & Propane Services RV Appliance Repair & Inst",
+          "read": "2026-09-28"
+        },
+        "emergency_quote": "emergency repairs"
       }
     },
     {
@@ -179,13 +191,29 @@
         "checked": "https://www.bc-rv.com/",
         "phone_quote": "(208) 859-9642",
         "coverage_quotes": [
-          "Proud to serve Boise, Nampa, Meridian, Kuna, Star, Eagle, Middleton, Caldwell, Emmett, Mountain Home, Cascade, McCall, Stanley and all rural areas and campsites in southern Idaho."
+          "Proud",
+          "to",
+          "serve",
+          "Boise,",
+          "Nampa,",
+          "Meridian,",
+          "Kuna,",
+          "Star,",
+          "Eagle,",
+          "Middleton,",
+          "Caldwell,",
+          "Emmett,",
+          "Mountain",
+          "Home,",
+          "Cascade,",
+          "McCall"
         ],
-        "type_quote": "we bring top-quality RV repairs and maintenance directly to you—wherever you are in the Treasure Valley and beyond. We come to you – because your adventure shouldn't have to wait!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Base Camp Mobile RV Services - Southern Idaho 0 Skip to Content Home CALL NOW Open Menu Close Menu CALL NOW Home Open Menu Close Menu Home CALL NOW Idaho’s Most Trusted Mobile RV Tech BO"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "we bring top-quality RV repairs and maintenance directly to you—wherever you are in the Treasure Valley and beyond. We come to you – because your adventure shouldn't have to wait!",
+          "mobile_quote": "Base Camp Mobile RV Services - Southern Idaho 0 Skip to Content Home CALL NOW Open Menu Close Menu CALL NOW Home Open Menu Close Menu Home CALL NOW Idaho’s Most Trusted Mobile RV Tech BO",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -213,13 +241,21 @@
         "checked": "https://www.llrvtech.com/",
         "phone_quote": "(208) 899-9019",
         "coverage_quotes": [
-          "NOW SERVING THE TREASURE VALLEY IN IDAHO (Boise, Meridian, Nampa, Kuna, Caldwell & surrounding areas)"
+          "(Boise,",
+          "Meridian,",
+          "Nampa,",
+          "Kuna,",
+          "Caldwell",
+          "&",
+          "surrounding",
+          "areas)"
         ],
-        "type_quote": "L&L MOBILE RV TECH SERVICES ... BOOK A CERTIFIED AND INSURED RV TECHNICIAN FOR YOUR RV REPAIR AND MAINTENANCE NEEDS TODAY",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "L&L MOBILE RV TECH SERVICES 0 Skip to Content About Contact Open Menu Close Menu About Contact Open Menu Close Menu About Contact NOW SERVING THE TREASURE VALLEY IN IDAHO (Boise, M"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "L&L MOBILE RV TECH SERVICES ... BOOK A CERTIFIED AND INSURED RV TECHNICIAN FOR YOUR RV REPAIR AND MAINTENANCE NEEDS TODAY",
+          "mobile_quote": "L&L MOBILE RV TECH SERVICES 0 Skip to Content About Contact Open Menu Close Menu About Contact Open Menu Close Menu About Contact NOW SERVING THE TREASURE VALLEY IN IDAHO (Boise, M",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -252,13 +288,24 @@
         "checked": "https://www.1amobilervrepair.com/",
         "phone_quote": "(208) 391-3176",
         "coverage_quotes": [
-          "We serve approximately a 40-minute radius from Star, Idaho — covering Eagle, Meridian, Middleton, Emmett, Boise, Nampa, Caldwell, Garden City."
+          "We",
+          "serve",
+          "RV",
+          "owners",
+          "within",
+          "approximately",
+          "40",
+          "minutes",
+          "of",
+          "Star,",
+          "Idaho."
         ],
-        "type_quote": "We come to your driveway, RV park, or storage lot. No towing, no loading, no shop appointments.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "1A Mobile RV Repair | Certified Mobile RV Appliance Repair — Star, Eagle, Meridian, Boise Idaho 📞 Call Now — (208) 391-3176 ✕ Hey! 👋 Need RV help? Call us or send a request — we r"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We come to your driveway, RV park, or storage lot. No towing, no loading, no shop appointments.",
+          "mobile_quote": "1A Mobile RV Repair | Certified Mobile RV Appliance Repair — Star, Eagle, Meridian, Boise Idaho 📞 Call Now — (208) 391-3176 ✕ Hey! 👋 Need RV help? Call us or send a request — we r",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -293,14 +340,27 @@
         "checked": "https://mobilervrepairofboise.com/",
         "phone_quote": "208-803-0016",
         "coverage_quotes": [
-          "we provide on-site service in Boise, Meridian, Nampa, Caldwell, Eagle, Kuna, Garden City, Star, Middleton, and Hidden Springs."
+          "proudly",
+          "serves",
+          "the",
+          "entire",
+          "Boise",
+          "metropolitan",
+          "area",
+          "and",
+          "surrounding",
+          "Treasure",
+          "Valley",
+          "communities"
         ],
-        "type_quote": "Our mobile technicians travel directly to your location — whether you're at home, in storage, at a campground, or stranded roadside.",
-        "emergency_quote": "Emergency RV Repair — Roadside help when you need it most",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "System Repair RV Plumbing Repair RV Appliance Repair RV Roof Leak Repair RV Water Heater Repair RV Awning Repair and Replacement RV Slide-Out Repair RV Generator Repair Emergency RV Repair Pre-Trip RV Inspections Pre-Purchase RV Inspections RV Winterization and De-Winterization Service Areas Contact Home About Services RV Air Conditioner Repair R",
-        "mobile_quote": "Mobile RV Repair in Boise, ID | Fast On-Site Service Home About Services RV Air Conditioner Repair RV Electrical System Repair RV Plumbing Repair RV Appliance Repair RV Roof Le"
+        "earlier": {
+          "type_quote": "Our mobile technicians travel directly to your location — whether you're at home, in storage, at a campground, or stranded roadside.",
+          "mobile_quote": "Mobile RV Repair in Boise, ID | Fast On-Site Service Home About Services RV Air Conditioner Repair RV Electrical System Repair RV Plumbing Repair RV Appliance Repair RV Roof Le",
+          "read": "2026-09-28"
+        },
+        "emergency_quote": "Open 24/7; Emergency Service Available"
       }
     },
     {
@@ -330,15 +390,22 @@
       "region": "Treasure Valley",
       "evidence": {
         "checked": "https://www.boisevalleyrv.com/",
-        "phone_quote": "Phone: (208) 375-4701 (208-375-4701) Address: 100 E 43rd, Garden City, Idaho 83714",
+        "phone_quote": "(208) 375-4701",
         "coverage_quotes": [
-          "Boise, ID, Eagle, ID, Meridian, ID, Kuna, ID, Star, ID, Middleton, ID, Nampa, ID, Caldwell, ID, Emmett, ID"
+          "100",
+          "E",
+          "43rd,",
+          "Garden",
+          "City,",
+          "Idaho",
+          "83714"
         ],
-        "type_quote": "Your One-Stop Shop for RV Repair, Boise, ID, Accessories & Installation Services in Boise, ID & the Treasure Valley Area ... Since 1984, Dave & Debi Duncan have been providing RV parts and repairs of all RV makes and models",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "Home Nextdoor Home About Us RV Repairs RV Store Service Areas RV Repair in Eagle, ID RV Repair in Meridian, ID Contact Us 100 E 43rd, Garden City, Idaho 83714 (208) 375-4701 , 100 E 43rd, Garden City, Idaho 83714 (208"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Your One-Stop Shop for RV Repair, Boise, ID, Accessories & Installation Services in Boise, ID & the Treasure Valley Area ... Since 1984, Dave & Debi Duncan have been providing RV parts and repairs of all RV makes and models",
+          "center_quote": "Home Nextdoor Home About Us RV Repairs RV Store Service Areas RV Repair in Eagle, ID RV Repair in Meridian, ID Contact Us 100 E 43rd, Garden City, Idaho 83714 (208) 375-4701 , 100 E 43rd, Garden City, Idaho 83714 (208",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -377,17 +444,27 @@
       "region": "Southern Idaho",
       "evidence": {
         "checked": "https://www.totaltraileridaho.com/",
-        "phone_quote": "Phone (208) 425-0388 (2084250388)",
+        "phone_quote": "(208) 425-0388",
         "coverage_quotes": [
-          "We proudly serve residents and businesses in the following nearby cities and towns: Twin Falls, ID, Kimberly, ID, Jerome, ID, Filer, ID, Castleford, ID, Hazelton, ID, Shoshone, ID, Gooding, ID, Buhl, ID, Hansen, ID, Wendell, ID, Eden, ID, Burley, ID, Rupert, ID, Heyburn, ID, Declo, ID"
+          "473",
+          "Hankins",
+          "Road",
+          "S,",
+          "Suite",
+          "1,",
+          "Kimberly,",
+          "ID",
+          "83341"
         ],
-        "type_quote": "In-shop and mobile repair for every system on your trailer or RV.",
-        "emergency_quote": null,
-        "roadside_quote": "We offer comprehensive in-shop repairs at our Twin Falls location and emergency roadside assistance throughout Southern Idaho. [services include] Brakes ... Axle & suspension ... Bearings & hubs",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "r_quote": "Trailer Repair & Service in Twin Falls, ID | Total Trailer 0 Skip to Content Home Services Appliance Axle & Suspension Brakes Electrical & Lighting Off-Grid Mobile Repair & Roadside Plumbing Solar & Lithium Batteries Wheel Bearings & Hubs Fleet Service About Contact Us FAQ Call Now Open",
-        "mobile_quote": "Trailer Repair & Service in Twin Falls, ID | Total Trailer 0 Skip to Content Home Services Appliance Axle & Suspension Brakes Electrical & Lighting Off-Grid Mobile Repair & Roadside Plumbing Solar & Lithium Batteries Wheel Bearings & Hubs Fleet Service About Contact Us FAQ Call Now Open Menu Close Menu Home Services Appliance Axle",
-        "center_quote": "Hubs Fleet Service About Contact Us FAQ Call Now Contact Us SOUTHERN IDAHO TRAILER AND RV REPAIR & SERVICE Expert Trailer & RV Repair in Twin Falls and the Magic Valley In-shop and mobile service from an RVTI Master Certified crew."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "In-shop and mobile repair for every system on your trailer or RV.",
+          "roadside_quote": "We offer comprehensive in-shop repairs at our Twin Falls location and emergency roadside assistance throughout Southern Idaho. [services include] Brakes ... Axle & suspension ... Bearings & hubs",
+          "mobile_quote": "Trailer Repair & Service in Twin Falls, ID | Total Trailer 0 Skip to Content Home Services Appliance Axle & Suspension Brakes Electrical & Lighting Off-Grid Mobile Repair & Roadside Plumbing Solar & Lithium Batteries Wheel Bearings & Hubs Fleet Service About Contact Us FAQ Call Now Open Menu Close Menu Home Services Appliance Axle",
+          "center_quote": "Hubs Fleet Service About Contact Us FAQ Call Now Contact Us SOUTHERN IDAHO TRAILER AND RV REPAIR & SERVICE Expert Trailer & RV Repair in Twin Falls and the Magic Valley In-shop and mobile service from an RVTI Master Certified crew.",
+          "r_quote": "Trailer Repair & Service in Twin Falls, ID | Total Trailer 0 Skip to Content Home Services Appliance Axle & Suspension Brakes Electrical & Lighting Off-Grid Mobile Repair & Roadside Plumbing Solar & Lithium Batteries Wheel Bearings & Hubs Fleet Service About Contact Us FAQ Call Now Open",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -410,23 +487,30 @@
       ],
       "evidence": {
         "checked": "https://snakerv.com/",
-        "phone_quote": "Snake River RV Phone: (208) 886-0397 Alternate Phone: (208) 320-8474",
+        "phone_quote": "(208) 886-0397; (208) 320-8474",
         "coverage_quotes": [
-          "Trust us to repair you RV in Twin Falls, ID",
-          "3087 Highland Ave. East, Twin Falls, ID 83301"
+          "3087",
+          "Highland",
+          "Ave.",
+          "East,",
+          "Twin",
+          "Falls,",
+          "ID",
+          "83301"
         ],
-        "type_quote": "At Snake River RV, we'll come to you to winterize your vehicle.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Winterize your mobile RV for the off-season Winterizing your recreational vehicle is the best way to protect it during winter.",
-        "center_quote": "You don&#39;t have to bring your RV or trailer to a shop."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "At Snake River RV, we'll come to you to winterize your vehicle.",
+          "mobile_quote": "Winterize your mobile RV for the off-season Winterizing your recreational vehicle is the best way to protect it during winter.",
+          "center_quote": "You don&#39;t have to bring your RV or trailer to a shop.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
       "n": "DT Services",
       "c": "Jerome, ID",
-      "p": "(208) 207-9420",
+      "p": "(208) 242-2588",
       "u": "https://www.dtservicesid.co/rv-repair",
       "t": "both",
       "e": false,
@@ -456,18 +540,26 @@
       "region": "Southeast Idaho",
       "evidence": {
         "checked": "https://www.dtservicesid.co/rv-repair",
-        "phone_quote": "(208) 207-9420",
+        "phone_quote": "(208) 242-2588 (Jerome)",
         "coverage_quotes": [
-          "Serving Inkom, ID, McCammon, ID, Pocatello, ID, Twin Falls, ID, Declo, ID, Blackfoot, ID, Malad City, ID, Lava Hot Springs, ID",
-          "Jerome Shop 96 West 100 Road South Jerome, ID 83338 and surrounding areas"
+          "Serving",
+          "Idaho",
+          "Falls,",
+          "Pocatello,",
+          "Jerome",
+          "&",
+          "Surrounding",
+          "Areas"
         ],
-        "type_quote": "Our mobile services come to you ... Jerome Shop",
-        "emergency_quote": null,
-        "roadside_quote": "Engine diagnostics and repairs ... Brake and suspension work ... Transmissions and power train",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "r_quote": "t Service Home Cummins Generator Service and Sales Cummins Generator Parts Cummins Generator Service Cummins Generators Sales Emergency and Roadside Services 24/7 Mobile Truck Repair 24/7 Truck Roadside Assistance Equipment & Trailer Rental Heavy-Duty Truck Service and Repair Truck AC Repair Axle and Differential Repair Axle Spindle Repair Commercial",
-        "mobile_quote": "ome & Surrounding Areas Request Service Home Cummins Generator Service and Sales Cummins Generator Parts Cummins Generator Service Cummins Generators Sales Emergency and Roadside Services 24/7 Mobile Truck Repair 24/7 Truck Roadside Assistance Equipment & Trailer Rental Heavy-Duty Truck Service and Repair Truck AC Repair Axle and Differential Repair Axle",
-        "center_quote": "We honor manufacturer warranties Our team has over 45 years of combined experience We're certified in diesel engines and HVAC systems We're the highest rated independent shop in East Idaho Our family-owned business provides personalized service We offer quality services at reasonable prices We provide same-day estimates and quick repairs We'r"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Our mobile services come to you ... Jerome Shop",
+          "roadside_quote": "Engine diagnostics and repairs ... Brake and suspension work ... Transmissions and power train",
+          "mobile_quote": "ome & Surrounding Areas Request Service Home Cummins Generator Service and Sales Cummins Generator Parts Cummins Generator Service Cummins Generators Sales Emergency and Roadside Services 24/7 Mobile Truck Repair 24/7 Truck Roadside Assistance Equipment & Trailer Rental Heavy-Duty Truck Service and Repair Truck AC Repair Axle and Differential Repair Axle",
+          "center_quote": "We honor manufacturer warranties Our team has over 45 years of combined experience We're certified in diesel engines and HVAC systems We're the highest rated independent shop in East Idaho Our family-owned business provides personalized service We offer quality services at reasonable prices We provide same-day estimates and quick repairs We'r",
+          "r_quote": "t Service Home Cummins Generator Service and Sales Cummins Generator Parts Cummins Generator Service Cummins Generators Sales Emergency and Roadside Services 24/7 Mobile Truck Repair 24/7 Truck Roadside Assistance Equipment & Trailer Rental Heavy-Duty Truck Service and Repair Truck AC Repair Axle and Differential Repair Axle Spindle Repair Commercial",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -493,16 +585,26 @@
       "region": "Eastern Idaho",
       "evidence": {
         "checked": "https://kmmobilervrepairid.wixsite.com/website",
-        "phone_quote": "CALL US TODAY: 208-534-1557",
+        "phone_quote": "208-534-1557",
         "coverage_quotes": [
-          "We are a trailer and RV repair shop located in Eastern Idaho. We service Rigby, Idaho Falls, Rexburg, Pocatello, Blackfoot and surrounding areas.",
-          "Address: Rigby, Idaho - serving Eastern Idaho"
+          "We",
+          "service",
+          "Rigby,",
+          "Idaho",
+          "Falls,",
+          "Rexburg,",
+          "Pocatello,",
+          "Blackfoot",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "K&M Mobile RV Repair, LLC ... K&M Mobile RV Repair, believes in getting you back on the road as soon, and as safely, as possible.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Home | K&M Mobile RV Repair, LLC top of page This website was built on Wix."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "K&M Mobile RV Repair, LLC ... K&M Mobile RV Repair, believes in getting you back on the road as soon, and as safely, as possible.",
+          "mobile_quote": "--> Home | K&M Mobile RV Repair, LLC top of page This website was built on Wix.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -525,16 +627,33 @@
       ],
       "evidence": {
         "checked": "https://www.eaglerockrvservice.com/rv-maintenance-and-repair",
-        "phone_quote": "Main: (208) 228-5131",
+        "phone_quote": "(208) 228-5131",
         "coverage_quotes": [
-          "We offer mobile repair to Idaho Falls Luxury RV Park, Sunny Side Acres, and Snake River RV Park."
+          "Eagle",
+          "Rock",
+          "RV",
+          "&",
+          "Service",
+          "Center",
+          "in",
+          "Idaho",
+          "Falls,",
+          "ID",
+          "offers",
+          "all",
+          "engine",
+          "and",
+          "transmission",
+          "repairs."
         ],
-        "type_quote": "Our RV repair and maintenance services cover: Braking systems ... All engine and transmission repairs ... We offer mobile repair to Idaho Falls Luxury RV Park, Sunny Side Acres, and Snake River RV Park.",
-        "emergency_quote": null,
-        "roadside_quote": "All engine and transmission repairs ... Engine diagnostics ... Braking systems ... Alignments ... Frames",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "r_quote": "Our RV repair and maintenance services cover: Braking systems Alignments (We can even do heavy-duty alignments!) Wheel bearings All engine and transmission repairs Engine diagnostics Exhaust Shocks Plumbing Wiring Tune-ups Oil changes Frames Welding Bodywork Windshield Replacement And more Come to us not just to fix your RV",
-        "center_quote": "--> --> --> --> --> --> Get Your RVs Repaired by Reputable Technicians Hire the experts at Eagle Rock RV & Service Center for all of your RV maintenance and repair needs."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Our RV repair and maintenance services cover: Braking systems ... All engine and transmission repairs ... We offer mobile repair to Idaho Falls Luxury RV Park, Sunny Side Acres, and Snake River RV Park.",
+          "roadside_quote": "All engine and transmission repairs ... Engine diagnostics ... Braking systems ... Alignments ... Frames",
+          "center_quote": "--> --> --> --> --> --> Get Your RVs Repaired by Reputable Technicians Hire the experts at Eagle Rock RV & Service Center for all of your RV maintenance and repair needs.",
+          "r_quote": "Our RV repair and maintenance services cover: Braking systems Alignments (We can even do heavy-duty alignments!) Wheel bearings All engine and transmission repairs Engine diagnostics Exhaust Shocks Plumbing Wiring Tune-ups Oil changes Frames Welding Bodywork Windshield Replacement And more Come to us not just to fix your RV",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -555,16 +674,36 @@
       ],
       "evidence": {
         "checked": "https://nolimitrv.com/",
-        "phone_quote": "Give us a call at (208) 522-1131 ... 6724 W Overland Dr. Suite A Idaho Falls, Idaho 83402",
+        "phone_quote": "(208) 522-1131",
         "coverage_quotes": [
-          "Count on No Limit RV Repair and Fabrication in Idaho Falls, ID when you need immediate RV repair or fabrication services.",
-          "6724 W Overland Dr. Suite A Idaho Falls, Idaho 83402"
+          "Count",
+          "on",
+          "No",
+          "Limit",
+          "RV",
+          "Repair",
+          "and",
+          "Fabrication",
+          "in",
+          "Idaho",
+          "Falls,",
+          "ID",
+          "when",
+          "you",
+          "need",
+          "immediate",
+          "RV",
+          "repair",
+          "or",
+          "fabrication",
+          "services."
         ],
-        "type_quote": "we repair all makes and models of RVs. This allows us to serve both residential and commercial clients. Whether you want your own RV repaired or have your fleet maintained or remodeled",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "Testimonials Awesome !!!! Every other shop within 80 miles of our area was booked out until late January and they managed to squeeze me in asap and did a great job !!! Great work, easy to deal with and I will def"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "we repair all makes and models of RVs. This allows us to serve both residential and commercial clients. Whether you want your own RV repaired or have your fleet maintained or remodeled",
+          "center_quote": "Testimonials Awesome !!!! Every other shop within 80 miles of our area was booked out until late January and they managed to squeeze me in asap and did a great job !!! Great work, easy to deal with and I will def",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -587,17 +726,26 @@
       "region": "Northern Idaho",
       "evidence": {
         "checked": "https://www.ergonrv.com/",
-        "phone_quote": "Call or Text (208)500-2383 (208-500-2383)",
+        "phone_quote": "(208)500-2383",
         "coverage_quotes": [
-          "Ergon RV provides fast, certified mobile RV repair throughout Coeur d'Alene and Spokane",
-          "Northern Idaho's premier mobile RV service"
+          "Serving",
+          "Coeur",
+          "d'Alene",
+          "Idaho,",
+          "Northern",
+          "Idaho,",
+          "and",
+          "Spokane",
+          "Washington"
         ],
-        "type_quote": "Ergon RV Mobile Repair Certified And Insured We Come To You!",
-        "emergency_quote": "Emergency service available after hours",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "d And Insured We Come To You! Call Or Text Now Serving Coeur d&#39;Alene Idaho, Northern Idaho, and Spokane Washington Don&#39;t let the dealerships make you wait weeks! Same day appointments available! Ergon RV provides fast, certified mobile RV repair throughout Coeur d&rsquo;Alene and Spokane, bringing expert diagnostics and on-site service di",
-        "mobile_quote": "--> Ergon RV Services LLC | Mobile RV Repair top of page Home Repair Services Warranty & Recall services Tips & FAQ Ergon RV Mobile Repair Certified And Insured We Come To You! Call Or Text Now Serving Co"
+        "earlier": {
+          "type_quote": "Ergon RV Mobile Repair Certified And Insured We Come To You!",
+          "mobile_quote": "--> Ergon RV Services LLC | Mobile RV Repair top of page Home Repair Services Warranty & Recall services Tips & FAQ Ergon RV Mobile Repair Certified And Insured We Come To You! Call Or Text Now Serving Co",
+          "read": "2026-09-28"
+        },
+        "emergency_quote": "Emergency service available after hours"
       }
     },
     {
@@ -620,16 +768,22 @@
       "region": "North Idaho",
       "evidence": {
         "checked": "https://allseasonsrvllc.com/",
-        "phone_quote": "All Seasons RV, LLC 208-772-6581 10191 N Government Way Hayden, ID 83835",
+        "phone_quote": "208-772-6581",
         "coverage_quotes": [
-          "Best RV Service Center in Couer d'Alene | Hayden | ID and Surrounding Areas",
-          "10191 N Government Way Hayden, ID 83835"
+          "10191",
+          "N",
+          "Government",
+          "Way,",
+          "Hayden,",
+          "ID",
+          "83835"
         ],
-        "type_quote": "We are a full-service, family owned RV repair facility located in North Idaho.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "Best RV Service Center in Couer d'Alene | Hayden | ID and Surrounding Areas 208-772-6581 Info@allseasonsrvllc."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We are a full-service, family owned RV repair facility located in North Idaho.",
+          "center_quote": "Best RV Service Center in Couer d'Alene | Hayden | ID and Surrounding Areas 208-772-6581 Info@allseasonsrvllc.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -652,16 +806,21 @@
       "region": "North Idaho",
       "evidence": {
         "checked": "https://www.lakervinc.com/",
-        "phone_quote": "498 Fontaine Dr, Ponderay, ID 208-263-3922",
+        "phone_quote": "208-263-3922",
         "coverage_quotes": [
-          "498 Fontaine Dr, Ponderay, ID 83852",
-          "Off Hwy 95, North of Sandpoint, just behind the Co-op"
+          "498",
+          "Fontaine",
+          "Dr,",
+          "Ponderay,",
+          "ID",
+          "83852"
         ],
-        "type_quote": "Service & Repair Facility & Large Parts Store ... We work on RVs, travel-, horse- and utility trailers…",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "center_quote": "--> Lake RV | Repairs, Service & Parts | North Idaho top of page Lake RV Facility Lake RV Store IMG_4135_edited Lake RV Facility 1/10 498 Fontaine Dr, Ponderay, ID 208-263-3922 Off Hwy 95, North of Sandpoint, just behind the Co-op Service & Repair Fac"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Service & Repair Facility & Large Parts Store ... We work on RVs, travel-, horse- and utility trailers…",
+          "center_quote": "--> Lake RV | Repairs, Service & Parts | North Idaho top of page Lake RV Facility Lake RV Store IMG_4135_edited Lake RV Facility 1/10 498 Fontaine Dr, Ponderay, ID 208-263-3922 Off Hwy 95, North of Sandpoint, just behind the Co-op Service & Repair Fac",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -682,16 +841,24 @@
       "region": "Northern Idaho and Eastern Washington",
       "evidence": {
         "checked": "https://www.thunderheartrv.com/",
-        "phone_quote": "208-400-0356 (+1 208-400-0356)",
+        "phone_quote": "208-400-0356",
         "coverage_quotes": [
-          "Servicing Northern Idaho and Eastern Washington"
+          "24143",
+          "State",
+          "Hwy",
+          "11,",
+          "Pierce,",
+          "ID,",
+          "USA"
         ],
-        "type_quote": "we bring our professional repair services right to you, so you don't have to worry about any additional hassle or expense.",
-        "emergency_quote": "GOT AN EMERGENCY?! CALL OR TEXT US!",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "Heart RV | 24143 State Hwy 11, Pierce, ID, USA top of page Servicing Northern Idaho and Eastern Washington MOBILE RV REPAIR Top-Notch Service That You Can Rely On GOT AN EMERGENCY?! CALL OR TEXT US! Our expert technicians will fix it fast and get you back to your vacation in no time! 208-400-0356 We perform RV repair services, installations and ma",
-        "mobile_quote": "--> RV Park and Mobile Repair | Thunder Heart RV | 24143 State Hwy 11, Pierce, ID, USA top of page Servicing Northern Idaho and Eastern Washington MOBILE RV REPAIR Top-Notch Service That You C"
+        "earlier": {
+          "type_quote": "we bring our professional repair services right to you, so you don't have to worry about any additional hassle or expense.",
+          "mobile_quote": "--> RV Park and Mobile Repair | Thunder Heart RV | 24143 State Hwy 11, Pierce, ID, USA top of page Servicing Northern Idaho and Eastern Washington MOBILE RV REPAIR Top-Notch Service That You C",
+          "read": "2026-09-28"
+        },
+        "emergency_quote": "GOT AN EMERGENCY?!"
       }
     },
     {
@@ -726,16 +893,33 @@
       "spec": "We Do Not Provide Towing Service.",
       "evidence": {
         "checked": "http://mobileoneroadside.com/rv-roadside-service.html",
-        "phone_quote": "Contact dispatch 24 hours a day at 208-610-1440! ... Mobile One Roadside Services Priest River, Idaho - (208)610-1440",
+        "phone_quote": "208-610-1440",
         "coverage_quotes": [
-          "Mobile Truck, Trailer and RV repair in Spokane, Eastern Washington, North Idaho, Western Montana, Eastport, Kettle Falls, Bonners Ferry, Post Falls, Coeur d'Alene, Rathdrum, Athol, Sandpoint, Priest River, Priest Lake, Newport, Oldtown, Kellogg, Moscow, Hayden, Sagle, Deer Park, Ponderay and all points between."
+          "8",
+          "Ben",
+          "Morris",
+          "Road,",
+          "Priest",
+          "River,",
+          "ID",
+          "83856",
+          "Serving",
+          "North",
+          "Idaho,",
+          "Eastern",
+          "Washington",
+          "and",
+          "Western",
+          "Montana"
         ],
-        "type_quote": "We Come to You, at the RV park, your home, or the breakdown site.",
-        "emergency_quote": null,
-        "roadside_quote": "Our service technicians are experienced and qualified to work on diesel pushers as well as gasoline engines. We have specialists in electrical and driveability, air brakes and cooling systems and much more. We Do Not Provide Towing Service",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "r_quote": "We have specialists in electrical and driveability, air brakes and cooling systems and much more.",
-        "mobile_quote": "Recreational Vehicle (RV) / Motor Home Roadside Services Serving North Idaho, Eastern Washington, and Western Montana! Mobile One Roadside Services &quot;We Come to YOU!&quot; Mobile One Roadside Services - Specializing in Tr"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We Come to You, at the RV park, your home, or the breakdown site.",
+          "roadside_quote": "Our service technicians are experienced and qualified to work on diesel pushers as well as gasoline engines. We have specialists in electrical and driveability, air brakes and cooling systems and much more. We Do Not Provide Towing Service",
+          "mobile_quote": "Recreational Vehicle (RV) / Motor Home Roadside Services Serving North Idaho, Eastern Washington, and Western Montana! Mobile One Roadside Services &quot;We Come to YOU!&quot; Mobile One Roadside Services - Specializing in Tr",
+          "r_quote": "We have specialists in electrical and driveability, air brakes and cooling systems and much more.",
+          "read": "2026-09-28"
+        }
       }
     },
     {

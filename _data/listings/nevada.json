@@ -76,17 +76,28 @@
       "spec": "No RV engine repair, roadside service, axle or chassis service",
       "evidence": {
         "checked": "https://www.leadingedgerv.com/",
-        "phone_quote": "leadingedgerv@gmail.com | Tel: 775-250-3171",
+        "phone_quote": "775-250-3171",
         "coverage_quotes": [
-          "Mobile RV Service Serving Reno and Sparks, Nevada",
-          "We are located in Reno, Nevada and service the Reno Sparks Area."
+          "We",
+          "are",
+          "located",
+          "in",
+          "Reno,",
+          "Nevada",
+          "and",
+          "service",
+          "the",
+          "Reno",
+          "Sparks",
+          "Area."
         ],
-        "type_quote": "Leading Edge RV is a mobile RV repair service that comes to you. We do not have a traditional shop.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Leading Edge RV | Mobile RV Service and Repair top of page HOME FAQs SERVICES OUR WORK ABOUT US CONTACT More Use tab to navigate through the menu items."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Leading Edge RV is a mobile RV repair service that comes to you. We do not have a traditional shop.",
+          "mobile_quote": "--> Leading Edge RV | Mobile RV Service and Repair top of page HOME FAQs SERVICES OUR WORK ABOUT US CONTACT More Use tab to navigate through the menu items.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -110,16 +121,29 @@
       "region": "Northwestern Nevada; Lake Tahoe",
       "evidence": {
         "checked": "https://www.americanmobilervservice.com/",
-        "phone_quote": "American Mobile RV Service Phone: 775 315-1870",
+        "phone_quote": "775 315-1870",
         "coverage_quotes": [
-          "Welcome to American Mobile RV Service....servicing Reno, Sparks, Carson City , most of Northwestern Nevada and Lake Tahoe"
+          "servicing",
+          "Reno,",
+          "Sparks,",
+          "Carson",
+          "City",
+          ",",
+          "most",
+          "of",
+          "Northwestern",
+          "Nevada",
+          "and",
+          "Lake",
+          "Tahoe"
         ],
-        "type_quote": "American Mobile RV Service offers a wide range of services for your class A, B, or C RV as well as services for all trailer models including camp trailers.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "American Mobile RV Service - Home Home Our Services Gallery Current Specials About Us Contact Us Legal Mumbo Jumbo Welcome to American Mobile RV Service."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "American Mobile RV Service offers a wide range of services for your class A, B, or C RV as well as services for all trailer models including camp trailers.",
+          "mobile_quote": "American Mobile RV Service - Home Home Our Services Gallery Current Specials About Us Contact Us Legal Mumbo Jumbo Welcome to American Mobile RV Service.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -147,17 +171,22 @@
       "region": "Northern Nevada; Lake Tahoe",
       "evidence": {
         "checked": "https://www.greatbasinmobilervrepair.com/",
-        "phone_quote": "2245 Contrail Street, Sparks, NV 89441, Phone: 775-220-5065",
+        "phone_quote": "775-220-5065",
         "coverage_quotes": [
-          "Serving Northern Nevada & Surrounding Areas - Reno - Sparks - Carson",
-          "We Provide Services to the Following Cities, Towns and Surrounding Regions of NV: Lake Tahoe, NV ... Carson City, NV, Sparks, NV, Reno, NV"
+          "2245",
+          "Contrail",
+          "Street",
+          "Sparks,",
+          "NV",
+          "89441"
         ],
-        "type_quote": "Great Basin Mobile RV Repair is a family-owned and operated business serving RV enthusiasts across Northern Nevada & surrounding areas.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Great Basin Mobile RV Repairs, RV Services, Sparks, NV --> Northern Nevada & Surrounding Areas - Reno - Sparks - Carson Licensed, Bonded and Insured Leave us a Google Review Mon-Fri: 7am -"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Great Basin Mobile RV Repair is a family-owned and operated business serving RV enthusiasts across Northern Nevada & surrounding areas.",
+          "mobile_quote": "Great Basin Mobile RV Repairs, RV Services, Sparks, NV --> Northern Nevada & Surrounding Areas - Reno - Sparks - Carson Licensed, Bonded and Insured Leave us a Google Review Mon-Fri: 7am -",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -182,15 +211,30 @@
         "checked": "https://onsitervreno.com/",
         "phone_quote": "775-437-2525",
         "coverage_quotes": [
-          "Reno, NV & Surrounding Areas",
-          "At On-Site RV, we bring the shop to you, offering mobile RV repair services in Reno and the surrounding areas."
+          "Proudly",
+          "serving",
+          "Reno,",
+          "Nevada",
+          "and",
+          "the",
+          "surrounding",
+          "areas",
+          "with",
+          "over",
+          "30",
+          "years",
+          "of",
+          "RV",
+          "repair",
+          "experience."
         ],
-        "type_quote": "We come directly to you, saving you time, stress, towing fees, and long service-center waits.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair Services Reno - Skip to content 775-437-2525 onsiterv775@gmail."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We come directly to you, saving you time, stress, towing fees, and long service-center waits.",
+          "mobile_quote": "Mobile RV Repair Services Reno - Skip to content 775-437-2525 onsiterv775@gmail.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -219,16 +263,24 @@
         "checked": "https://www.rtmrr.com/",
         "phone_quote": "(800) 712-0616",
         "coverage_quotes": [
-          "Serving Lake Tahoe, Truckee, Carson City, Gardnerville and surrounding areas.",
-          "Based in Stateline Nevada / Lake Tahoe Basin"
+          "Based",
+          "in",
+          "Stateline",
+          "Nevada",
+          "/",
+          "Lake",
+          "Tahoe",
+          "Basin"
         ],
-        "type_quote": "Our mobile service comes to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Reno - Tahoe Mobile RV Repair 0 Skip to Content Home Services FAQs Terms Contact Us Open Menu Close Menu Open Menu Close Menu Home Services FAQs Terms Contact Us Home Services FAQs Terms Co"
-      }
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Our mobile service comes to you.",
+          "mobile_quote": "Reno - Tahoe Mobile RV Repair 0 Skip to Content Home Services FAQs Terms Contact Us Open Menu Close Menu Open Menu Close Menu Home Services FAQs Terms Contact Us Home Services FAQs Terms Co",
+          "read": "2026-09-28"
+        }
+      },
+      "spec": "The site says closed until January 30, 2027."
     },
     {
       "n": "Big Sky Mobile RV Services",
@@ -254,18 +306,32 @@
       "region": "North Eastern Nevada",
       "evidence": {
         "checked": "https://bigskymobilervservices.com/",
-        "phone_quote": "Call or text: 775-340-1125",
+        "phone_quote": "775-340-1125",
         "coverage_quotes": [
-          "We service most of North Eastern Nevada, including Spring Creek, Elko, Wells, and more.",
-          "We are your trusted and reliable RV repair and maintenance service provider in North Eastern Nevada."
+          "We",
+          "service",
+          "most",
+          "of",
+          "North",
+          "Eastern",
+          "Nevada,",
+          "including",
+          "Spring",
+          "Creek,",
+          "Elko,",
+          "Wells,",
+          "and",
+          "more."
         ],
-        "type_quote": "We are a mobile service, which means we come to you wherever you are.",
-        "emergency_quote": null,
-        "roadside_quote": "Our mobile RV repair service covers a wide range of repairs including appliance repair, plumbing issues, electrical systems, roof and window leaks, brake and suspension work, and more.",
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "r_quote": "Preventative Maintenance We can perform regular check-ups and tune-ups on your RV’s engine, brakes, tires, suspension, fluids and filters to prevent breakdowns and extend the life of your RV.",
-        "mobile_quote": "Big Sky Mobile RV Services - Let's Go Camping! Skip to content Get A Quote Services How it Works About Us FAQ Reviews WELCOME TO BIG SKY MOBILE RV SErVICES, LLC Glad you stopped by."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We are a mobile service, which means we come to you wherever you are.",
+          "roadside_quote": "Our mobile RV repair service covers a wide range of repairs including appliance repair, plumbing issues, electrical systems, roof and window leaks, brake and suspension work, and more.",
+          "mobile_quote": "Big Sky Mobile RV Services - Let's Go Camping! Skip to content Get A Quote Services How it Works About Us FAQ Reviews WELCOME TO BIG SKY MOBILE RV SErVICES, LLC Glad you stopped by.",
+          "r_quote": "Preventative Maintenance We can perform regular check-ups and tune-ups on your RV’s engine, brakes, tires, suspension, fluids and filters to prevent breakdowns and extend the life of your RV.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -300,16 +366,28 @@
       "region": "Northern Nevada",
       "evidence": {
         "checked": "https://www.openroads-rv.com/",
-        "phone_quote": "Call Us Now: 775-388-7445",
+        "phone_quote": "775-388-7445",
         "coverage_quotes": [
-          "With our business based in Elko, NV we cover the following areas: Elko - Wells - Crescent Valley - Winnemucca - Battle Mountain - Eureka - Wendover - Spring Creek - Ryndon - And many many others!"
+          "With",
+          "our",
+          "business",
+          "based",
+          "in",
+          "Elko,",
+          "NV",
+          "we",
+          "cover",
+          "the",
+          "following",
+          "areas:"
         ],
-        "type_quote": "It is our mission to bring quality mobile RV service to Northern Nevada.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Mobile Recreational Vehicle Repair Service | Open Roads RV | Nevada top of page Mission Statement &quot;It is our mission to bring quality mobile RV service to Northern Nevada."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "It is our mission to bring quality mobile RV service to Northern Nevada.",
+          "mobile_quote": "--> Mobile Recreational Vehicle Repair Service | Open Roads RV | Nevada top of page Mission Statement &quot;It is our mission to bring quality mobile RV service to Northern Nevada.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -333,17 +411,19 @@
       "region": "Lyon County, Douglas County, Mineral County",
       "evidence": {
         "checked": "https://www.roundupmobilerv.com/",
-        "phone_quote": "(775-434-5088)",
+        "phone_quote": "775-434-5088",
         "coverage_quotes": [
-          "We provide professional mobile service right at your RV campsite or home in Lyon County, Douglas County, Mineral County and the surrounding areas.",
-          "Service Fee: $75 covers travel within the first 30 miles of Yerington, NV."
+          "Yerington,",
+          "NV",
+          "89447"
         ],
-        "type_quote": "On-Site RV Repair & Maintenance - We Come to You",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Round Up Mobile RV: On-Site Repair in Lyon County, Mineral County, & Douglas County NV Home Services Pricing About Contact Call / Text Address Yerington, NV 89447 Get in touch 775-434-5"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "On-Site RV Repair & Maintenance - We Come to You",
+          "mobile_quote": "Round Up Mobile RV: On-Site Repair in Lyon County, Mineral County, & Douglas County NV Home Services Pricing About Contact Call / Text Address Yerington, NV 89447 Get in touch 775-434-5",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -374,15 +454,33 @@
         "checked": "https://ridgebackrvservices.com/",
         "phone_quote": "(775) 525-9505",
         "coverage_quotes": [
-          "We serve Gardnerville, Minden, Carson City, Zephyr Cove, South Lake Tahoe, and the Highway 395 corridor south of Gardnerville.",
-          "Ridgeback RV Services, LLC is your mobile RV service solution based in Douglas County, Nevada."
+          "We",
+          "serve",
+          "Gardnerville,",
+          "Minden,",
+          "Carson",
+          "City,",
+          "Zephyr",
+          "Cove,",
+          "South",
+          "Lake",
+          "Tahoe,",
+          "and",
+          "the",
+          "Highway",
+          "395",
+          "corridor",
+          "south",
+          "of",
+          "Gardnerville."
         ],
-        "type_quote": "As a mobile RV service, we come to you!",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Certified & Licensed Mobile RV Service - Ridgeback RV Services Mon-Fri: 9."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "As a mobile RV service, we come to you!",
+          "mobile_quote": "Certified & Licensed Mobile RV Service - Ridgeback RV Services Mon-Fri: 9.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -412,17 +510,25 @@
         "checked": "https://horizonequipmentrepair.com/services/rv-repair/",
         "phone_quote": "775-741-1690",
         "coverage_quotes": [
-          "For over 23 years, Horizon Equipment Repair has been providing RV repair services in Fernley, NV, and surrounding areas.",
-          "Horizon Equipment Repair is located in Fernley, Nevada but we offer RV repair and maintenance services in and around the rural communities, highways and campsites in Northern Nevada."
+          "in",
+          "Fernley,",
+          "NV",
+          "and",
+          "the",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "Do you offer in shop or onsite mobile service? Both! We can handle repair and maintenance services in our shop or at your location or jobsite.",
-        "emergency_quote": "24/7 emergency service is also available.",
-        "roadside_quote": "We excel in engine diagnostics and repairs, clutch and transmission work, electrical diagnostics, drive train diagnostics, and brake services.",
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "r_quote": "Specialized Services: We excel in engine diagnostics and repairs, clutch and transmission work, electrical diagnostics, drive train diagnostics, and brake services.",
-        "mobile_quote": "We offer mobile RV repair, pre-trip inspections, scheduled services, and 24/7 emergency assistance .",
-        "center_quote": "Convenient Mobile Service: We bring our expert repair services directly to your location, saving you time and hassle."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Do you offer in shop or onsite mobile service? Both! We can handle repair and maintenance services in our shop or at your location or jobsite.",
+          "emergency_quote": "24/7 emergency service is also available.",
+          "roadside_quote": "We excel in engine diagnostics and repairs, clutch and transmission work, electrical diagnostics, drive train diagnostics, and brake services.",
+          "mobile_quote": "We offer mobile RV repair, pre-trip inspections, scheduled services, and 24/7 emergency assistance .",
+          "center_quote": "Convenient Mobile Service: We bring our expert repair services directly to your location, saving you time and hassle.",
+          "r_quote": "Specialized Services: We excel in engine diagnostics and repairs, clutch and transmission work, electrical diagnostics, drive train diagnostics, and brake services.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -451,17 +557,30 @@
       "spec": "No engine, transmission, brake, suspension or tire work; house side only",
       "evidence": {
         "checked": "https://tekrv.com/",
-        "phone_quote": "725-221-3390 (+17252213390)",
+        "phone_quote": "725-221-3390",
         "coverage_quotes": [
-          "Serving Las Vegas · Summerlin · Henderson · North Las Vegas · Boulder City",
-          "We're fully mobile across Las Vegas, Summerlin, Henderson, North Las Vegas, and Boulder City"
+          "Serving",
+          "Las",
+          "Vegas",
+          "·",
+          "Summerlin",
+          "·",
+          "Henderson",
+          "·",
+          "North",
+          "Las",
+          "Vegas",
+          "·",
+          "Boulder",
+          "City"
         ],
-        "type_quote": "You can't come to us - we don't have a shop. That's the point: your RV gets fixed where it sits, without a tow and without waiting weeks for a dealer bay.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair Las Vegas NV | TekRV — We Come to You Weekdays 9–5 · Text anytime · By appointment Serving Las Vegas · Summerlin · Henderson · North Las Vegas · Boulder City S"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "You can't come to us - we don't have a shop. That's the point: your RV gets fixed where it sits, without a tow and without waiting weeks for a dealer bay.",
+          "mobile_quote": "Mobile RV Repair Las Vegas NV | TekRV — We Come to You Weekdays 9–5 · Text anytime · By appointment Serving Las Vegas · Summerlin · Henderson · North Las Vegas · Boulder City S",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -488,18 +607,32 @@
       "region": "greater Las Vegas area; Lake Mead",
       "evidence": {
         "checked": "https://hals-rv.com/",
-        "phone_quote": "(702) 280-0320 (+17022800320)",
+        "phone_quote": "(702) 280-0320",
         "coverage_quotes": [
-          "We cover the greater Las Vegas area, including Henderson, Lake Mead and Boulder City.",
-          "Mobile RV, generator, marine and fleet repair serving Las Vegas and Henderson, Nevada."
+          "We",
+          "cover",
+          "the",
+          "greater",
+          "Las",
+          "Vegas",
+          "area,",
+          "including",
+          "Henderson,",
+          "Lake",
+          "Mead",
+          "and",
+          "Boulder",
+          "City."
         ],
-        "type_quote": "We bring the shop to your RV",
-        "emergency_quote": null,
-        "roadside_quote": "Residential systems and chassis work, at your site.",
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "r_quote": "What we do RV Repair Residential systems and chassis work, at your site.",
-        "mobile_quote": "Happy Hals | Mobile RV, Generator & Marine Repair — Las Vegas Skip to content Service Generator Sales Warranty & Claims Service Area Contact Call us at (702) 280-0320 Mobile service · Las V"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We bring the shop to your RV",
+          "roadside_quote": "Residential systems and chassis work, at your site.",
+          "mobile_quote": "Happy Hals | Mobile RV, Generator & Marine Repair — Las Vegas Skip to content Service Generator Sales Warranty & Claims Service Area Contact Call us at (702) 280-0320 Mobile service · Las V",
+          "r_quote": "What we do RV Repair Residential systems and chassis work, at your site.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -602,17 +735,24 @@
       "region": null,
       "evidence": {
         "checked": "https://www.onthespotmobilervrepair.com/",
-        "phone_quote": "Phone: 801-643-9573",
+        "phone_quote": "801-643-9573",
         "coverage_quotes": [
-          "Available in Mesquite Nevada and the Surrounding Areas",
-          "I'm based out of Mesquite, Nevada"
+          "Available",
+          "in",
+          "Mesquite",
+          "Nevada",
+          "and",
+          "the",
+          "Surrounding",
+          "Areas"
         ],
-        "type_quote": "Mobile RV Repair available from: 8am-6pm, Wednesday through Sunday",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "On The Spot Search this site Embedded Files Skip to main content Skip to navigation On The Spot On The Spot Mobile RV Repair Services Available Water Heaters ⚫ Plumbing ⚫ Air Conditioning Refrigerators ⚫ Heaters Electrical ⚫ Exterior Repairs ⚫ Interior Repairs *Available in Mesquite"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Mobile RV Repair available from: 8am-6pm, Wednesday through Sunday",
+          "mobile_quote": "On The Spot Search this site Embedded Files Skip to main content Skip to navigation On The Spot On The Spot Mobile RV Repair Services Available Water Heaters ⚫ Plumbing ⚫ Air Conditioning Refrigerators ⚫ Heaters Electrical ⚫ Exterior Repairs ⚫ Interior Repairs *Available in Mesquite",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -647,15 +787,22 @@
       "region": "Northern Nevada",
       "evidence": {
         "checked": "https://rvqc.com/",
-        "phone_quote": "(407) 476-0505 (+14074760505) · support@rvqc.com",
+        "phone_quote": "(407) 476-0505",
         "coverage_quotes": [
-          "Same-day service available throughout Winnemucca, Battle Mountain, Lovelock, Elko, and all of Northern Nevada.",
-          "We'll come to Silver State RV Park, Model T RV Park, New Frontier RV Park, or wherever you're parked-Winnemucca, Battle Mountain, Elko, Lovelock, Golconda, Imlay, anywhere along I-80."
+          "5575",
+          "E",
+          "Winnemucca",
+          "Blvd,",
+          "Winnemucca,",
+          "NV",
+          "89445"
         ],
-        "type_quote": "Based in Winnemucca, Nevada, we're a locally-owned Mobile RV Repair Service run by a Warranty Repair Certified RVTAA technician (ID #4317) and NRVIA inspector (ID #4154). We fix motorhomes, travel trailers, 5th wheels, and campers.",
-        "emergency_quote": "24/7 Emergency Service Available, Call or Text to: 407-476-0505",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Based in Winnemucca, Nevada, we're a locally-owned Mobile RV Repair Service run by a Warranty Repair Certified RVTAA technician (ID #4317) and NRVIA inspector (ID #4154). We fix motorhomes, travel trailers, 5th wheels, and campers.",
+          "emergency_quote": "24/7 Emergency Service Available, Call or Text to: 407-476-0505"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -680,14 +827,31 @@
       "region": "Northern Nevada and Lake Tahoe",
       "evidence": {
         "checked": "https://www.destinationsmobilervservices.com/",
-        "phone_quote": "Call or Text: 775-895-6515",
+        "phone_quote": "775-895-6515",
         "coverage_quotes": [
-          "We are the premier Mobile RV Repair, Inspection, and Maintenance company serving Northern Nevada and Lake Tahoe."
+          "We",
+          "are",
+          "the",
+          "premier",
+          "Mobile",
+          "RV",
+          "Repair,",
+          "Inspection,",
+          "and",
+          "Maintenance",
+          "company",
+          "serving",
+          "Northern",
+          "Nevada",
+          "and",
+          "Lake",
+          "Tahoe."
         ],
-        "type_quote": "Certified Advanced RVTAA Technicians, Advanced NRVIA Inspectors, & Nevada LP Board Certified",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Certified Advanced RVTAA Technicians, Advanced NRVIA Inspectors, & Nevada LP Board Certified"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "reno-north"
     },
@@ -711,14 +875,27 @@
       "region": "Northern Nevada",
       "evidence": {
         "checked": "https://fixitrickmobilervrepair.com/",
-        "phone_quote": "Call Us : (775) 342 5826",
+        "phone_quote": "(775) 342 5826",
         "coverage_quotes": [
-          "Fix it Rick Mobile RV Repair is a family owned and operated business based in Northern Nevada."
+          "Servicing",
+          "Northern",
+          "NV",
+          "in",
+          "Reno,",
+          "Sparks,",
+          "Carson",
+          "City",
+          "&",
+          "US",
+          "Parkway",
+          "areas",
+          "only"
         ],
-        "type_quote": "FIX IT RICK is a MOBILE RV REPAIR SHOP. You don't need to bring your RV to the shop, We will bring the repair shop to you!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "FIX IT RICK is a MOBILE RV REPAIR SHOP. You don't need to bring your RV to the shop, We will bring the repair shop to you!"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "reno-north"
     },
@@ -751,15 +928,27 @@
       "region": "Southern Nevada",
       "evidence": {
         "checked": "https://www.eliterv.vegas/",
-        "phone_quote": "Call 24/7: (702) 592-4529",
+        "phone_quote": "(702) 592-4529",
         "coverage_quotes": [
-          "Our service area covers the entire Las Vegas Valley and surrounding regions, including: Las Vegas, Henderson, North Las Vegas, Boulder City.",
-          "We proudly offer reliable mobile rv services throughout Southern Idaho & Northern Nevada."
+          "On-site",
+          "mobile",
+          "RV",
+          "repair",
+          "&",
+          "service",
+          "across",
+          "Southern",
+          "Idaho",
+          "&",
+          "Northern",
+          "Nevada."
         ],
-        "type_quote": "Elite Mobile RV provides comprehensive mobile rv repair services designed to keep you on the road and out of the shop.",
-        "emergency_quote": "Open 24/7 ... Same day service is available for emergency repairs",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Elite Mobile RV provides comprehensive mobile rv repair services designed to keep you on the road and out of the shop."
+        },
+        "emergency_quote": "Call 24/7:",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -790,14 +979,25 @@
       "region": "Southern Nevada; Lake Mead",
       "evidence": {
         "checked": "https://tntrvrepairs.com/",
-        "phone_quote": "702-682-2936 (7026822936)",
+        "phone_quote": "702-682-2936",
         "coverage_quotes": [
-          "Serving Las Vegas, Henderson, Lake Mead, Boulder City and surrounding areas."
+          "Serving",
+          "Las",
+          "Vegas,",
+          "Henderson,",
+          "Lake",
+          "Mead,",
+          "Boulder",
+          "City",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "At TNT RV we offer best in class mobile repair, installation and maintenance throughout Las Vegas and surrounding areas.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At TNT RV we offer best in class mobile repair, installation and maintenance throughout Las Vegas and surrounding areas."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -827,14 +1027,22 @@
       "region": "greater Las Vegas area",
       "evidence": {
         "checked": "https://www.bustedknucklemobile.com/",
-        "phone_quote": "+1 702-767-7125 (17027677125)",
+        "phone_quote": "(702) 767-7125",
         "coverage_quotes": [
-          "provides reliable and honest RV repair services to the greater Las Vegas area and Boulder City"
+          "1090",
+          "E",
+          "Lake",
+          "Mead",
+          "Pkwy,",
+          "Henderson",
+          "NV",
+          "89015"
         ],
-        "type_quote": "Busted Knuckle Mobile RV Repair ... a full-service repair business with fully mobile service trucks.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Busted Knuckle Mobile RV Repair ... a full-service repair business with fully mobile service trucks."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -859,14 +1067,20 @@
       "region": "",
       "evidence": {
         "checked": "https://nvmobilerv.com/",
-        "phone_quote": "Call Today (7752679876)",
+        "phone_quote": "775-267-9876",
         "coverage_quotes": [
-          "I prefer some repairs/rebuilds/installations to be done here at my shop"
+          "2659",
+          "Fuller",
+          "Ave,",
+          "Minden,",
+          "NV",
+          "89423"
         ],
-        "type_quote": "My RV specialties today are rebuilding/reconditioning RV GAS ABSORBTION refrigerators, building SOLAR 12volt system for each customers RV, and the rest of the RV LP APPLIANCES, ELECTRICAL and AWNINGS.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "My RV specialties today are rebuilding/reconditioning RV GAS ABSORBTION refrigerators, building SOLAR 12volt system for each customers RV, and the rest of the RV LP APPLIANCES, ELECTRICAL and AWNINGS."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "reno-north"
     }

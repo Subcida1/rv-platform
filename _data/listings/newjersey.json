@@ -102,13 +102,20 @@
         "checked": "https://www.shorervrepair.com/",
         "phone_quote": "609-352-9128",
         "coverage_quotes": [
-          "127 Burrs Mill Road",
-          "Southampton, NJ 08088"
+          "127",
+          "Burrs",
+          "Mill",
+          "Road",
+          "Southampton,",
+          "NJ",
+          "08088"
         ],
-        "type_quote": "We offer convenient mobile repair service at your location.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer convenient mobile repair service at your location."
+        },
         "emergency_quote": "24/7 Emergency Repairs",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -133,12 +140,24 @@
         "checked": "https://rvengineers.com/",
         "phone_quote": "(609) 400-1123",
         "coverage_quotes": [
-          "We're based in Bordentown, NJ and generally travel up to 100 miles."
+          "We're",
+          "based",
+          "in",
+          "Bordentown,",
+          "NJ",
+          "and",
+          "generally",
+          "travel",
+          "up",
+          "to",
+          "100",
+          "miles."
         ],
-        "type_quote": "RV Engineers provides a higher standard of service for RV owners throughout New Jersey and eastern Pennsylvania.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Engineers provides a higher standard of service for RV owners throughout New Jersey and eastern Pennsylvania."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -163,12 +182,23 @@
         "checked": "https://njrving.com/",
         "phone_quote": "(908) 437-8679",
         "coverage_quotes": [
-          "Typically, our service area is within 40 minutes of Flemington, NJ."
+          "Typically,",
+          "our",
+          "service",
+          "area",
+          "is",
+          "within",
+          "40",
+          "minutes",
+          "of",
+          "Flemington,",
+          "NJ."
         ],
-        "type_quote": "Experienced and reliable mobile repair service based out of Flemington, NJ.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Experienced and reliable mobile repair service based out of Flemington, NJ."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -192,15 +222,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.atlanticmobilervrepairservices.com/services",
-        "phone_quote": "(908)948-8292",
+        "phone_quote": "908-948-8292",
         "coverage_quotes": [
-          "Mileage is calculated from Parkview Terrace, Lincroft, NJ to your location as shown on Google Maps directions.",
-          "Lincroft , NJ 07738"
+          "Location:",
+          "Lincroft",
+          ",",
+          "NJ",
+          "07738"
         ],
-        "type_quote": "Mobile RV Repair",
-        "emergency_quote": "Emergency Departure Service",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV Repair"
+        },
+        "emergency_quote": "RV emergency service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -223,12 +258,20 @@
         "checked": "https://www.jerseyrv.com/",
         "phone_quote": "732-305-0539",
         "coverage_quotes": [
-          "Mobile RV Repair in Monmouth County, NJ"
+          "Serving",
+          "Monmouth,",
+          "Ocean,",
+          "Middlesex,",
+          "Somerset",
+          "&",
+          "Union",
+          "counties"
         ],
-        "type_quote": "We diagnose and repair RV electrical, plumbing, appliances, slide-outs, and more",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We diagnose and repair RV electrical, plumbing, appliances, slide-outs, and more"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "central-jersey"
     },
@@ -254,12 +297,18 @@
         "checked": "https://slkrvservice.com/contact",
         "phone_quote": "(609) 607-7977",
         "coverage_quotes": [
-          "21 Cannonball Drive Barnegat, NJ 08005"
+          "21",
+          "Cannonball",
+          "Drive",
+          "Barnegat,",
+          "NJ",
+          "08005"
         ],
-        "type_quote": "We are like a Full Service RV Repair Shop. Difference is we come to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are like a Full Service RV Repair Shop. Difference is we come to you."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -283,12 +332,17 @@
         "checked": "https://southjerseyrvrepair.com/",
         "phone_quote": "856 723 2118",
         "coverage_quotes": [
-          "We are a full service on-site RV and mobile home repair and service company who has been servicing the South Jersey area for more than 25 years."
+          "Servicing",
+          "Southern",
+          "New",
+          "Jersey"
         ],
-        "type_quote": "We are a full service on-site RV and mobile home repair and service company",
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are a full service on-site RV and mobile home repair and service company"
+        },
         "emergency_quote": "We also offer emergency service - for when unexpected circumstances leave you stranded.",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       },
       "reg": "south-jersey"
     },
@@ -314,13 +368,15 @@
         "checked": "http://www.kensrv.com/",
         "phone_quote": "856-740-0314",
         "coverage_quotes": [
-          "South Jersey Area 856-740-0314",
-          "Sicklerville, NJ 08081"
+          "Sicklerville,",
+          "NJ",
+          "08081"
         ],
-        "type_quote": "I will come to your home, campground, or storage facility.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "I will come to your home, campground, or storage facility."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -356,13 +412,18 @@
         "checked": "https://www.crossroadstrailers.com/mobile-rv-service",
         "phone_quote": "(856) 697-4497",
         "coverage_quotes": [
-          "Our mobile RV service team will travel anywhere in the South Jersey area.",
-          "1230 Harding HighwayNewfield, NJ 08344"
+          "1230",
+          "Harding",
+          "Highway,",
+          "Newfield,",
+          "NJ",
+          "08344"
         ],
-        "type_quote": "Get on-site or roadside RV repairs from the experienced team of RV certified technicians at Crossroads Trailers!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Get on-site or roadside RV repairs from the experienced team of RV certified technicians at Crossroads Trailers!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -385,13 +446,24 @@
         "checked": "https://weldonrvservice.com/",
         "phone_quote": "(918) 649-7210",
         "coverage_quotes": [
-          "SERVING THE NY-NJ-PA TRI-STATE AREA",
-          "This fee covers travel to your location inside of one hour drive."
+          "expert",
+          "mobile",
+          "RV",
+          "maintenance",
+          "and",
+          "repair",
+          "services",
+          "in",
+          "the",
+          "NY-NJ-PA",
+          "tri-state",
+          "area"
         ],
-        "type_quote": "Weldon Mobile RV Service",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Weldon Mobile RV Service"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "central-jersey"
     },

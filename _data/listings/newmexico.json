@@ -158,16 +158,27 @@
         "checked": "https://abqmobilervrepair.com/",
         "phone_quote": "505-537-5474",
         "coverage_quotes": [
-          "From Rio Rancho to Edgewood, Moriarty to Los Lunas, we come to you across the full ABQ metro.",
-          "We serve RV owners throughout the Albuquerque metro and surrounding Central New Mexico communities including Rio Rancho, Edgewood, Los Lunas, Moriarty, Bernalillo, Corrales, Belen, Tijeras, Cedar Crest, and Sandia Park."
+          "We",
+          "serve",
+          "the",
+          "entire",
+          "Albuquerque",
+          "metro",
+          "area",
+          "and",
+          "many",
+          "surrounding",
+          "communities."
         ],
-        "type_quote": "Mobile Service Only",
-        "emergency_quote": "Yes, we offer same-day availability and 24-hour emergency service across the Albuquerque metro. Whether your AC fails under the New Mexico sun, your slide-out gets stuck at a campground near the Sandia Mountains, or you lose power at Route 66 RV Resort, call 505-537-5474 for immediate assistance.",
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "Mobile RV Repair Albuquerque NM — Fast On-Site RV Service Skip to content Home What We Fix Emergency RV Repair Pre-Trip RV Inspections RV Air Conditioner Repair RV Appliance Repair RV Awning Repair &#038; Replacement RV Brake, Axle &#038; Suspension Repairs RV Electrica",
-        "mobile_quote": "Mobile RV Repair Albuquerque NM — Fast On-Site RV Service Skip to content Home What We Fix Emergency RV Repair Pre-Trip RV Inspections RV Air Conditioner Repair RV Appliance Re"
+        "earlier": {
+          "type_quote": "Mobile Service Only",
+          "mobile_quote": "Mobile RV Repair Albuquerque NM — Fast On-Site RV Service Skip to content Home What We Fix Emergency RV Repair Pre-Trip RV Inspections RV Air Conditioner Repair RV Appliance Re",
+          "read": "2026-09-28"
+        },
+        "emergency_quote": "Emergency service available 24-hours a day"
       }
     },
     {
@@ -190,14 +201,30 @@
         "checked": "https://www.seansrv.com/",
         "phone_quote": "(505) 385-7369",
         "coverage_quotes": [
-          "Mobile RV Repair | Sean's RV Service & Repair | Albuquerque"
+          "Serving",
+          "Bernalillo,",
+          "Greater",
+          "Albuquerque,",
+          "Santa",
+          "Fe,",
+          "Edgewood,",
+          "Moriarty,",
+          "Belen,",
+          "Las",
+          "Lunas,",
+          "Bosque",
+          "Farms,",
+          "Isleta,",
+          "and",
+          "Grants"
         ],
-        "type_quote": "I will come to YOU!",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Mobile RV Repair | Sean's RV Service & Repair | Albuquerque top of page SEAN&#39;S RV SERVICE Home Services About Reviews Contact More Use tab to navigate through the menu item"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "I will come to YOU!",
+          "mobile_quote": "--> Mobile RV Repair | Sean's RV Service & Repair | Albuquerque top of page SEAN&#39;S RV SERVICE Home Services About Reviews Contact More Use tab to navigate through the menu item",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -229,17 +256,23 @@
       "region": "Albuquerque and surrounding areas",
       "evidence": {
         "checked": "https://enroutervrepair.com/",
-        "phone_quote": "Call or Text: 575-973-2453",
+        "phone_quote": "575-973-2453",
         "coverage_quotes": [
-          "A Mobile RV Repair and Service company in Albuquerque, New Mexico servicing Albuquerque and surrounding areas.",
-          "Areas we Cover: Albuquerque, Bernalillo, Carnuel, Tijeras, Cedar Crest, Edgewood, Moriarty, Belen, Los Lunas, Sandia Park, Rio Rancho and others"
+          "Servicing",
+          "Albuquerque,",
+          "NM",
+          "and",
+          "the",
+          "surrounding",
+          "areas!"
         ],
-        "type_quote": "Let our Certified RV Service Technician come to you and save you the stress and make repairs On-Site.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair | En Route RV Repair LLC En Route Rv Repair, LLC A Mobile Rv Repair Company."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Let our Certified RV Service Technician come to you and save you the stress and make repairs On-Site.",
+          "mobile_quote": "Mobile RV Repair | En Route RV Repair LLC En Route Rv Repair, LLC A Mobile Rv Repair Company.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -264,17 +297,33 @@
       "spec": "Operates in Albuquerque and surrounding areas from March through November and in Yuma, Arizona from December through February.",
       "evidence": {
         "checked": "https://carysrvservices.com/",
-        "phone_quote": "Call Us: (505) 401-5397",
+        "phone_quote": "(505) 401-5397",
         "coverage_quotes": [
-          "Cary's RV Services, LLC provides certified mobile RV repair throughout Albuquerque, Rio Rancho, Bernalillo, and nearby areas.",
-          "I operate in Albuquerque and surrounding areas from March through November."
+          "Cary's",
+          "RV",
+          "Services,",
+          "LLC",
+          "provides",
+          "certified",
+          "mobile",
+          "RV",
+          "repair",
+          "throughout",
+          "Albuquerque,",
+          "Rio",
+          "Rancho,",
+          "Bernalillo,",
+          "and",
+          "nearby",
+          "areas."
         ],
-        "type_quote": "Get professional mobile RV repair wherever you're parked.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Cary’s RV Services | Mobile RV Repair You Can Trust Skip to content About Service Area Services Electrical Services RV Refrigerator Repair Roof Repairs &#038; Maintenance Plumbing Repairs &#038; Se"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Get professional mobile RV repair wherever you're parked.",
+          "mobile_quote": "Cary’s RV Services | Mobile RV Repair You Can Trust Skip to content About Service Area Services Electrical Services RV Refrigerator Repair Roof Repairs &#038; Maintenance Plumbing Repairs &#038; Se",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -327,15 +376,19 @@
         "checked": "https://www.tallyhorv.com/",
         "phone_quote": "(505) 401-3826",
         "coverage_quotes": [
-          "Servicing Albuquerque and surrounding areas.",
-          "Don & Claire Gray, owners | Albuquerque, NM"
+          "Servicing",
+          "Albuquerque",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "Tally Ho Services, LLC Mobile RV Repairs",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Tally Ho Services, LLC Mobile RV Repairs Don & Claire Gray Tally Ho Services, LLC Mobile RV Repairs Servicing Albuquerque and surrounding areas."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Tally Ho Services, LLC Mobile RV Repairs",
+          "mobile_quote": "Tally Ho Services, LLC Mobile RV Repairs Don & Claire Gray Tally Ho Services, LLC Mobile RV Repairs Servicing Albuquerque and surrounding areas.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -451,17 +504,23 @@
       "region": "Southern New Mexico",
       "evidence": {
         "checked": "https://recreationpreservation.com/",
-        "phone_quote": "CALL NOW (575) 649-5227",
+        "phone_quote": "(575) 649-5227",
         "coverage_quotes": [
-          "Recreation Preservation offers 20 years of experience in full-service, mobile RV and boat repair in Las Cruces and Southern New Mexico",
-          "Serving Southern New Mexico since 2013"
+          "in",
+          "Las",
+          "Cruces",
+          "and",
+          "Southern",
+          "New",
+          "Mexico"
         ],
-        "type_quote": "Call us and We Come To You!",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "RV and Marine Service - Recreation Preservation Home Services Contact Us Home Services Contact Us Home Services Contact Us Recreation Preservation Mobile RV and Boat Service/Repair Recreation Preservation Mobile RV and Boat Service/Repair Recreation Preservation Mobile RV and Boat Service/Repair Recreation Preservation Mo"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Call us and We Come To You!",
+          "mobile_quote": "RV and Marine Service - Recreation Preservation Home Services Contact Us Home Services Contact Us Home Services Contact Us Recreation Preservation Mobile RV and Boat Service/Repair Recreation Preservation Mobile RV and Boat Service/Repair Recreation Preservation Mobile RV and Boat Service/Repair Recreation Preservation Mo",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -486,15 +545,32 @@
         "checked": "https://www.thervwizards.com/",
         "phone_quote": "888-789-9737",
         "coverage_quotes": [
-          "The RV Wizards specialize in mobile RV diagnostics, repair, and preventative maintenance throughout Ruidoso, Alto, and surrounding areas.",
-          "We serve Alto, Ruidoso, and surrounding communities, offering mobile RV repair and maintenance wherever your RV is parked."
+          "We",
+          "serve",
+          "Alto,",
+          "Ruidoso,",
+          "and",
+          "surrounding",
+          "communities,",
+          "offering",
+          "mobile",
+          "RV",
+          "repair",
+          "and",
+          "maintenance",
+          "wherever",
+          "your",
+          "RV",
+          "is",
+          "parked."
         ],
-        "type_quote": "We come directly to your campsite, so you don't have to deal with the hassle of moving your RV or waiting at a shop.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair & Maintenance | The RV Wizards | Ruidoso, NM Home RV Service Desk App."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We come directly to your campsite, so you don't have to deal with the hassle of moving your RV or waiting at a shop.",
+          "mobile_quote": "Mobile RV Repair & Maintenance | The RV Wizards | Ruidoso, NM Home RV Service Desk App.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -517,17 +593,22 @@
       "region": "Tularosa Basin",
       "evidence": {
         "checked": "https://www.alamorvtruckcenter.com/",
-        "phone_quote": "(575) 434-3783",
+        "phone_quote": "575-434-3783",
         "coverage_quotes": [
-          "we offer mobile RV repair services in the Tularosa Basin and surrounding areas"
+          "7023",
+          "US-54,",
+          "Alamogordo,",
+          "NM",
+          "88310"
         ],
-        "type_quote": "We also specialize in installations of custom systems, accessories, hitches and more. ... sometimes it can be difficult to bring your RV to our shop for repairs. That's why we offer mobile RV repair services",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "com Skip menu &times; HOME PAGE ABOUT US RV&#39;S & TRUCKS CONTACT US Alamo RV & Truck Center | Mobile RV Repair & Sales Service! Take A Virtual Tour Of Our Store & Lot Area! Take A Virtual Tour! Find Your RV Or Truck - USED RV'S & TRUCKS FOR SALE - ALAMO RV & TRUCK CENTE",
-        "center_quote": "Alamo RV | Parts & Service Center Go to content Alamo RV | Parts & Service Center Fb PHONE: ( 575) 434-3783 EMAIL: info@alamorvtruckcenter."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We also specialize in installations of custom systems, accessories, hitches and more. ... sometimes it can be difficult to bring your RV to our shop for repairs. That's why we offer mobile RV repair services",
+          "mobile_quote": "com Skip menu &times; HOME PAGE ABOUT US RV&#39;S & TRUCKS CONTACT US Alamo RV & Truck Center | Mobile RV Repair & Sales Service! Take A Virtual Tour Of Our Store & Lot Area! Take A Virtual Tour! Find Your RV Or Truck - USED RV'S & TRUCKS FOR SALE - ALAMO RV & TRUCK CENTE",
+          "center_quote": "Alamo RV | Parts & Service Center Go to content Alamo RV | Parts & Service Center Fb PHONE: ( 575) 434-3783 EMAIL: info@alamorvtruckcenter.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -614,16 +695,22 @@
       "region": "Four Corners Area",
       "evidence": {
         "checked": "https://www.12voltelectrical.com/",
-        "phone_quote": "Call us today to schedule an appointment! 505-324-6548",
+        "phone_quote": "505-324-6548",
         "coverage_quotes": [
-          "Servicing the Four Corners Area"
+          "2",
+          "Road",
+          "1990",
+          "Farmington,",
+          "NM",
+          "87401"
         ],
-        "type_quote": "Certified Mobile RV Service & RepaiR ... Help and piece of mind is on the way. We come to you!",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "12 Volt Electrical Services HOME services Batteries About US Contact (505) 324-6548 Certified Mobile RV Service & RepaiR Servicing the Four Corners Area LP Gas Certified Help and piece of mind is on the way."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Certified Mobile RV Service & RepaiR ... Help and piece of mind is on the way. We come to you!",
+          "mobile_quote": "12 Volt Electrical Services HOME services Batteries About US Contact (505) 324-6548 Certified Mobile RV Service & RepaiR Servicing the Four Corners Area LP Gas Certified Help and piece of mind is on the way.",
+          "read": "2026-09-28"
+        }
       }
     },
     {

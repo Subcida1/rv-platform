@@ -96,17 +96,26 @@
       "base": null,
       "areas": [],
       "region": "Eastern Massachusetts (East of 495) and Cape Cod",
-      "spec": null,
+      "spec": "Closes for the season on December 1, except for emergencies.",
       "evidence": {
         "checked": "https://massmobilervservice.com/",
         "phone_quote": "781-413-1288",
         "coverage_quotes": [
-          "Servicing Eastern Massachusetts (East of 495) and Cape Cod"
+          "Servicing",
+          "Blackstone",
+          "Valley,",
+          "Eastern",
+          "Ma.",
+          "Boston",
+          "and",
+          "Cape",
+          "Cod"
         ],
-        "type_quote": "We'll bring the shop to your RV.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We'll bring the shop to your RV."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "greater-boston-ma"
     },
@@ -156,15 +165,27 @@
       "region": "South Coast Massachusetts, Plymouth County, the Upper Cape and nearby Rhode Island",
       "spec": "We do not offer major engine, chassis, transmission, generator rebuild, or hydraulic leveling jack repair.",
       "evidence": {
-        "checked": "https://mobilervrepairnow.com/services/",
-        "phone_quote": "Text 508-933-0425",
+        "checked": "https://mobilervrepairnow.com/contact/",
+        "phone_quote": "508-933-0425",
         "coverage_quotes": [
-          "RV roof leaks, roof repair and replacement, insurance damage documentation, plumbing, winterization and appliance service across South Coast Massachusetts, Plymouth County, the Upper Cape and nearby Rhode Island."
+          "Mobile",
+          "service",
+          "across",
+          "South",
+          "Coast",
+          "MA,",
+          "Plymouth",
+          "County,",
+          "Cape",
+          "Cod",
+          "&",
+          "RI"
         ],
-        "type_quote": "Local, owner-operated mobile RV repair based in New Bedford, MA, serving our South Coast communities.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Local, owner-operated mobile RV repair based in New Bedford, MA, serving our South Coast communities."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -187,12 +208,16 @@
         "checked": "https://www.rvmastertech.net/",
         "phone_quote": "508-456-9515",
         "coverage_quotes": [
-          "RV Master Tech is a Cape Cod–based mobile RV service that brings professional repair, maintenance, and upgrades right to your home, campsite, or storage lot."
+          "Cape",
+          "Cod,",
+          "Massachusetts,",
+          "USA"
         ],
-        "type_quote": "No towing. No guesswork. Clean work. Clear communication",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "No towing. No guesswork. Clean work. Clear communication"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -215,12 +240,17 @@
         "checked": "https://on-sitemobilervrepair.com/",
         "phone_quote": "(774) 219-3363",
         "coverage_quotes": [
-          "Serving Massachusetts and Rhode Island — call to confirm coverage in your area."
+          "Serving",
+          "Massachusetts",
+          "and",
+          "Rhode",
+          "Island"
         ],
-        "type_quote": "No need to tow your RV to a shop. Our fully equipped service vehicle comes directly to your campsite, storage lot, driveway, or wherever your RV is parked.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "No need to tow your RV to a shop. Our fully equipped service vehicle comes directly to your campsite, storage lot, driveway, or wherever your RV is parked."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "southeastern-ma"
     },
@@ -254,12 +284,31 @@
         "checked": "https://cleanslatervrepair.com/",
         "phone_quote": "(508) 333-3302",
         "coverage_quotes": [
-          "Based in Carver, MA — we bring mobile RV repair across the South Shore, South Coast & Cape Cod."
+          "Based",
+          "in",
+          "Carver,",
+          "MA",
+          "—",
+          "we",
+          "bring",
+          "mobile",
+          "RV",
+          "repair",
+          "across",
+          "the",
+          "South",
+          "Shore,",
+          "South",
+          "Coast",
+          "&",
+          "Cape",
+          "Cod."
         ],
-        "type_quote": "We come to you — at your campsite, storage, or driveway.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We come to you — at your campsite, storage, or driveway."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -282,12 +331,24 @@
         "checked": "https://www.route44rvcollision.com/repairs-n-services",
         "phone_quote": "(508) 946-6026",
         "coverage_quotes": [
-          "Your vehicle is in safe hands at Route 44 RV Collision Center, an auto repair shop providing you with RV collision repair and RV services in Lakeville, Massachusetts."
+          "providing",
+          "you",
+          "with",
+          "RV",
+          "collision",
+          "repair",
+          "and",
+          "RV",
+          "services",
+          "in",
+          "Lakeville,",
+          "Massachusetts"
         ],
-        "type_quote": "We work in large, well-lit service bays, complete with the latest equipment available in the RV industry.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We work in large, well-lit service bays, complete with the latest equipment available in the RV industry."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -549,12 +610,21 @@
       "spec": null,
       "evidence": {
         "phone_quote": "413-426-4696",
-        "type_quote": "Reliable RV services for every need",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "coverage_quotes": [
-          "Servicing Western MA, Northern CT, and Southern NH"
-        ]
+          "Servicing",
+          "Western",
+          "MA,",
+          "Northern",
+          "CT,",
+          "and",
+          "Southern",
+          "NH"
+        ],
+        "earlier": {
+          "type_quote": "Reliable RV services for every need"
+        },
+        "checked": "https://davidjb73.wixsite.com/beaulieu-mobile-rv-1",
+        "audited": "2026-12-26"
       }
     },
     {

@@ -15,7 +15,7 @@ window.RV_LISTINGS_WY = [
    "wheatland",
    "guernsey",
    "glendo"
-  ],  "region": "southeastern Wyoming and western Nebraska",  "spec": "We do not perform engine or transmission repairs",  "reg": "southeast-wy",  "id": "biz-a8fc1ff336"
+  ],  "region": "southeastern Wyoming and western Nebraska",  "spec": "We do not perform engine or transmission repairs",  "reg": "southeast-wy",  "seen": "Dec 2026",  "id": "biz-a8fc1ff336"
  },
  {  "n": "Jack's RV Revival",  "c": "Rock Springs, WY",  "p": "307.522.8484",  "u": "https://www.jacksrvrevival.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Jack's RV Revival is a veteran-owned mobile RV renovation and repair service serving Sweetwater County, Wyoming. It is NRVTA and RVTAA certified and works on RVs from leveling systems to rooftops, along with tune-ups, winterization, and spring preparation. The business is based in Rock Springs and takes appointments by phone.",  "g": [
    "mobile",
@@ -26,16 +26,16 @@ window.RV_LISTINGS_WY = [
    "solar"
   ],  "base": "rock springs",  "areas": [
    "rock springs"
-  ],  "region": "Sweetwater County, Wyoming",  "reg": "southwest-wy",  "id": "biz-f079332364"
+  ],  "region": "Sweetwater County, Wyoming",  "reg": "southwest-wy",  "seen": "Dec 2026",  "id": "biz-f079332364"
  },
- {  "n": "Young's Camper Repair",  "c": "Worland, WY",  "p": "(307) 431-8110",  "u": "https://youngscamperrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Young's Camper Repair is a mobile RV, camper, and trailer repair and maintenance service based in Worland, Wyoming. The site states that technicians travel to the customer, so the unit does not have to be taken anywhere for service. It advertises a 10 percent discount on any service or repair.",  "g": [
+ {  "n": "Young's Camper Repair",  "c": "Worland, WY",  "p": "(307) 431-8110",  "u": "https://youngscamperrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Young's Camper Repair is an RV, camper, and trailer repair shop at 217 Lawson Ave in Worland, Wyoming. The site says to ask whether mobile service is available for your needs. It advertises a 10 percent discount on any service or repair.",  "g": [
    "mobile",
    "on-site",
    "RV, camper and trailer repair",
    "preventative maintenance"
   ],  "base": "worland",  "areas": [
    "worland"
-  ],  "reg": "central-wy",  "id": "biz-253cfd228b"
+  ],  "spec": "Bring the camper to the Worland shop, or ask if mobile service is available.",  "reg": "central-wy",  "seen": "Dec 2026",  "id": "biz-253cfd228b"
  },
  {  "n": "Adventure Ready RV Solutions",  "c": "Casper, WY",  "p": "(307) 259-7168",  "u": "https://www.adventurereadyrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Adventure Ready RV Solutions is a family and veteran-owned RV shop in Casper, Wyoming, staffed by RVTI-trained technicians and certified FlexArmor roof installers. It handles maintenance, diagnostics, electrical, plumbing, HVAC, appliance work, awnings, and roof repairs either at its Casper shop or on-site at the customer's location. The site lists Casper, Cheyenne, Sheridan, Laramie, Gillette, and Riverton among the areas it serves.",  "g": [
    "shop",
@@ -50,7 +50,7 @@ window.RV_LISTINGS_WY = [
    "laramie",
    "gillette",
    "riverton"
-  ],  "region": "all of Wyoming and bordering states",  "reg": "central-wy",  "id": "biz-8a25986a72"
+  ],  "region": "all of Wyoming and bordering states",  "reg": "central-wy",  "seen": "Dec 2026",  "id": "biz-8a25986a72"
  },
  {  "n": "Dalton's RV Center",  "c": "Sheridan, WY",  "p": "(307) 673-5553",  "u": "https://www.daltons-rv.com/services",  "t": "center",  "e": false,  "r": false,  "d": "Dalton's RV Center is an RV parts and service center in Sheridan, Wyoming, serving toy haulers, fifth wheels, travel trailers, and motorhomes. Its service department handles furnaces, water heaters, rubber roof replacement, re-siding, linoleum, slide-outs, and awnings. Service is by appointment at 2744 Heartland Dr, Monday to Friday 8am to 4pm.",  "g": [
    "shop",

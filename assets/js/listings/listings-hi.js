@@ -13,7 +13,7 @@ window.RV_LISTINGS_HI = [
    "kapolei",
    "kaneohe",
    "haleiwa"
-  ],  "region": "Oahu",  "spec": "Mobile RV paint, gel coat and fiberglass repair",  "reg": "oahu-hi",  "id": "biz-3408842405"
+  ],  "region": "Oahu",  "spec": "Mobile RV paint, gel coat and fiberglass repair",  "reg": "oahu-hi",  "seen": "Dec 2026",  "id": "biz-3408842405"
  },
  {  "n": "Hawaii Surf Campers",  "c": "Wahiawa, HI",  "p": "(808) 797-2808",  "u": "https://www.hawaiisurfcampers.com/automotive",  "t": "center",  "e": false,  "r": false,  "d": "Custom camper van builder and conversion shop on the North Shore of Oahu, working from a shop in Wahiawa. It builds full van conversions from a bare cargo van and upgrades existing builds, covering layout, carpentry, electrical, plumbing, and finishing. It also services and repairs Volkswagen vans, including the camper portion of Westfalia models.",  "g": [
    "van conversion",

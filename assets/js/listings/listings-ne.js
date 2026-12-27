@@ -7,7 +7,7 @@ window.RV_LISTINGS_NE = [
    "emergency"
   ],  "base": "omaha",  "areas": [
    "omaha"
-  ],  "region": null,  "spec": null,  "reg": "omaha-ne",  "id": "biz-6358a21b36"
+  ],  "region": null,  "spec": null,  "reg": "omaha-ne",  "seen": "Dec 2026",  "id": "biz-6358a21b36"
  },
  {  "n": "Omaha RV Repair",  "c": "Omaha, NE",  "p": "402-517-0149",  "u": "https://omaharvrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Omaha RV Repair is a locally owned mobile RV repair service with an indoor shop in Nickerson, Nebraska, serving the Omaha Metro. The site says it repairs RV appliances, roofs and sealant, electrical systems, plumbing, and slide-outs and awnings. It offers mobile service to the customer's campsite, driveway or storage facility as well as in-shop work for more extensive repairs.",  "g": [
    "mobile tech",
@@ -15,7 +15,7 @@ window.RV_LISTINGS_NE = [
   ],  "base": "omaha",  "areas": [
    "omaha",
    "nickerson"
-  ],  "region": null,  "spec": null,  "reg": "omaha-ne",  "id": "biz-a0c7962d53"
+  ],  "region": null,  "spec": null,  "reg": "omaha-ne",  "seen": "Dec 2026",  "id": "biz-a0c7962d53"
  },
  {  "n": "Rolling Rabbit RV Repair",  "c": "Omaha, NE",  "p": "(531) 395 - 9135",  "u": "https://www.rollingrabbitrvrepairs.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Rolling Rabbit RV Repair provides mobile RV repair, maintenance, and inspections within a 30 to 60 mile radius of Omaha, Nebraska. The site says it performs inspections, roof care, seasonal maintenance, winterization and de-winterization, and routine one-visit repairs at the customer's home, storage lot or campsite. It lists Omaha, La Vista, Papillion, Bellevue, Plattsmouth, Gretna, Millard, Elkhorn, and Ashland as Nebraska service areas.",  "g": [
    "mobile tech"
@@ -28,19 +28,19 @@ window.RV_LISTINGS_NE = [
    "gretna",
    "millard",
    "ashland"
-  ],  "region": null,  "spec": null,  "reg": "omaha-ne",  "id": "biz-2fb43ad09e"
+  ],  "region": null,  "spec": null,  "reg": "omaha-ne",  "seen": "Dec 2026",  "id": "biz-2fb43ad09e"
  },
  {  "n": "Floyds Mobile RV Service & Inspection",  "c": "Blair, NE",  "p": "531-800-2873",  "u": "https://floydsrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Floyds Mobile RV Service & Inspection is a certified RV technician providing on-site diagnostics, repairs and inspections, based in Blair, Nebraska. The site says the mobile RV service is done right the first time and is delivered on-site with precision and integrity.",  "g": [
    "mobile tech"
   ],  "base": "blair",  "areas": [
    "blair"
-  ],  "region": null,  "spec": null,  "reg": "omaha-ne",  "id": "biz-2765a81f6b"
+  ],  "region": null,  "spec": null,  "reg": "omaha-ne",  "seen": "Dec 2026",  "id": "biz-2765a81f6b"
  },
  {  "n": "Sunrise RV Solar and Repair",  "c": "North Platte, NE",  "p": "(308) 520-1562",  "u": "https://sunriservsolar.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Sunrise RV Solar and Repair is a veteran-owned, fully mobile RV repair service based in North Platte, Nebraska, serving the surrounding areas. The site says it performs appliance repairs, minor roof fixes, electrical and plumbing work on site at the customer's doorstep, campsite or wherever they are parked, along with custom solar installations. The technician is certified through the RV Training Institute.",  "g": [
    "mobile tech"
   ],  "base": "north platte",  "areas": [
    "north platte"
-  ],  "region": null,  "spec": null,  "reg": "west-ne",  "id": "biz-9467e3e267"
+  ],  "region": null,  "spec": null,  "reg": "west-ne",  "seen": "Dec 2026",  "id": "biz-9467e3e267"
  },
  {  "n": "Rich & Sons RV Headquarters",  "c": "Grand Island, NE",  "p": "308-223-3586",  "u": "https://www.richsonsrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Rich & Sons RV Headquarters is an RV dealership and service operation in Grand Island, Nebraska. Its service page says it staffs 25 service technicians and customer service representatives with 21 service bays and a fully stocked parts department. It offers maintenance, factory warranty repairs, insurance estimates and repairs, and major interior and exterior repairs, with waiting, drop-off and pick-up appointment types.",  "g": [
    "service center"
@@ -95,15 +95,15 @@ window.RV_LISTINGS_NE = [
    "service center"
   ],  "base": "ogallala",  "areas": [
    "ogallala"
-  ],  "region": null,  "spec": null,  "reg": "west-ne",  "id": "biz-26662b899f"
+  ],  "region": null,  "spec": null,  "reg": "west-ne",  "seen": "Dec 2026",  "id": "biz-26662b899f"
  },
  {  "n": "SMT Mobile RV Repair and Service",  "c": "Southeast Nebraska",  "p": "402-417-6415",  "u": "https://www.smtrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "SMT Mobile RV Repair and Service is a family-owned mobile RV repair business led by an RVTAA certified and insured RV technician based in Southeast Nebraska. The site says it comes to the customer at their house, campground or storage unit to diagnose, repair and service most RV needs, including electrical and plumbing issues and appliance repairs. It is 100% mobile.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Southeast Nebraska",  "spec": null,  "reg": "lincoln-ne",  "id": "biz-241b0e9f65"
+  ],  "base": null,  "areas": [],  "region": "Southeast Nebraska",  "spec": null,  "reg": "lincoln-ne",  "seen": "Dec 2026",  "id": "biz-241b0e9f65"
  },
  {  "n": "24 HR RV",  "c": "Central-eastern Nebraska",  "p": "888-855-2465",  "u": "https://24hrrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "24 HR RV is a mobile RV repair service covering central-eastern Nebraska and surrounding areas. The site says its goal is to provide convenient and reliable repair services at the customer's doorstep, and that its service trucks carry a fully stocked parts supply so most jobs can be fixed on the spot. It is authorized to perform repairs and services for insurance companies and warranty companies.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "central-eastern Nebraska",  "spec": null,  "reg": "central-ne",  "id": "biz-44f8e154ef"
+  ],  "base": null,  "areas": [],  "region": "central-eastern Nebraska",  "spec": null,  "reg": "central-ne",  "seen": "Dec 2026",  "id": "biz-44f8e154ef"
  },
  {  "n": "Mason RV",  "c": "Kearney and central Nebraska, NE",  "p": "(308) 234-3306",  "u": "https://www.masonrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Mason RV is a family-run RV dealership in Kearney, Nebraska, selling new and used travel trailers and fifth wheels. The site says sales, service and parts are all under one roof on 25th Street and that every unit gets a documented, system-by-system inspection. It advertises fair posted prices with no doc or prep fees.",  "g": [
    "rv dealer",

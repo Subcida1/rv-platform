@@ -162,14 +162,20 @@
         "checked": "https://stlmobilervrepair.com/",
         "phone_quote": "314-449-8157",
         "coverage_quotes": [
-          "STL Mobile RV Repair sends RVTAA, NRVIA, and Aqua-Hot certified technicians directly to your home, campground, storage facility, or roadside location throughout the St. Louis metro area and surrounding Missouri and Illinois communities.",
-          "Missouri – Core Areas: St. Louis (City & County), Chesterfield, Maryland Heights, Fenton, Kirkwood and Arnold.",
-          "Missouri – Suburbs & Beyond: St. Charles, O’Fallon, Wentzville, Lake St. Louis, Wildwood and Eureka."
+          "1207",
+          "Dunn",
+          "Rd,",
+          "St.",
+          "Louis,",
+          "MO",
+          "63138"
         ],
-        "type_quote": "No towing, no shop appointment, and no unnecessary waiting.",
-        "emergency_quote": "24/7 Emergency RV Service",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "No towing, no shop appointment, and no unnecessary waiting."
+        },
+        "emergency_quote": "We’re On Call 24/7",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -194,13 +200,24 @@
         "checked": "https://primervservice.com/",
         "phone_quote": "314-714-8308",
         "coverage_quotes": [
-          "Prime RV Services offers mobile RV repair in the Greater St. Louis, MO area. Our NRVIA Certified Mechanics will travel up to 50 miles for mobile RV repair.",
-          "Service Area Within 50 Miles of Festus, MO"
+          "You",
+          "can",
+          "now",
+          "find",
+          "us",
+          "at",
+          "2976",
+          "US",
+          "Highway",
+          "61",
+          "Festus,",
+          "63028."
         ],
-        "type_quote": "Prime RV Service is a fully licensed and insured mobile RV repair service.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Prime RV Service is a fully licensed and insured mobile RV repair service."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -227,13 +244,26 @@
         "checked": "https://www.midwestmobilerv.com/",
         "phone_quote": "314-974-0299",
         "coverage_quotes": [
-          "Here at Midwest Mobile RV Repair we provide comprehensive rv repair services to homeowners and business owners across St. Louis, Missouri and the surrounding communities.",
-          "From engine repairs to electrical system fixes, we ensure your RV is in top condition."
+          "Midwest",
+          "Mobile",
+          "RV",
+          "Repair",
+          "provides",
+          "repair",
+          "services",
+          "for",
+          "RVs",
+          "in",
+          "St.",
+          "Louis,",
+          "Missouri."
         ],
-        "type_quote": "Experience the convenience of our exclusively mobile service. No need to navigate the complexities of transporting your RV to a shop.",
-        "emergency_quote": "Our commitment extends to 24/7 emergency services, ensuring that whenever a roadside crisis strikes, Midwest Mobile RV Repair is just a call away.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Experience the convenience of our exclusively mobile service. No need to navigate the complexities of transporting your RV to a shop."
+        },
+        "emergency_quote": "24/7 emergency services",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -293,14 +323,28 @@
       "spec": "Our mobile setup is equipped for everything except major engine overhauls, which we can arrange with trusted partners.",
       "evidence": {
         "checked": "https://hopehomerv.com/services/mobile-rv-repair-maintenance",
-        "phone_quote": "Phone: (636) 445- 4511 (+16364454511)",
+        "phone_quote": "(636) 445-4511",
         "coverage_quotes": [
-          "We serve Wentzville, St. Peters, O'Fallon, Chesterfield, St. Charles, and surrounding Missouri communities."
+          "We",
+          "serve",
+          "Wentzville,",
+          "St.",
+          "Peters,",
+          "O'Fallon,",
+          "Chesterfield,",
+          "St.",
+          "Charles,",
+          "and",
+          "surrounding",
+          "Missouri",
+          "communities."
         ],
-        "type_quote": "Brian Hope brings professional RV repair and maintenance directly to your driveway in Wentzville and throughout Missouri.",
-        "emergency_quote": "Yes, we prioritize emergency calls for issues like roof leaks, electrical problems, or anything that could cause damage if not addressed quickly.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Brian Hope brings professional RV repair and maintenance directly to your driveway in Wentzville and throughout Missouri."
+        },
+        "emergency_quote": "we prioritize emergency calls for issues like roof leaks, electrical problems",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -357,12 +401,25 @@
         "checked": "https://onthetrailagainllc.com/",
         "phone_quote": "913-710-8688",
         "coverage_quotes": [
-          "Your Local Mobile Certified RV Technician Serving the Lake of the Ozarks!"
+          "Your",
+          "Local",
+          "Mobile",
+          "Certified",
+          "RV",
+          "Technician",
+          "Serving",
+          "the",
+          "Lake",
+          "of",
+          "the",
+          "Ozarks!"
         ],
-        "type_quote": "Your Local Mobile ***Certified ***RV Technician Serving the Lake of the Ozarks!",
-        "emergency_quote": "Off Hour Services",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Your Local Mobile ***Certified ***RV Technician Serving the Lake of the Ozarks!"
+        },
+        "emergency_quote": "Emergency slide extraction or retraction, water leaks, power outages.",
+        "audited": "2026-12-26"
       },
       "reg": "lake-ozarks-mo"
     },
@@ -388,12 +445,19 @@
         "checked": "https://rv-mobilerepair.com/",
         "phone_quote": "816-699-9825",
         "coverage_quotes": [
-          "Raytown, Missouri 64138, United States"
+          "Choose",
+          "RV",
+          "Mobile",
+          "Repair",
+          "LLC",
+          "in",
+          "Raytown"
         ],
-        "type_quote": "Choose RV Mobile Repair LLC in Raytown, and we'll bring the last three decades of professional RV repair services right to your doorstep, including winterization services to keep your RV in top shape.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Choose RV Mobile Repair LLC in Raytown, and we'll bring the last three decades of professional RV repair services right to your doorstep, including winterization services to keep your RV in top shape."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -416,15 +480,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://rvrepairgroup.com/mobile-repair/",
-        "phone_quote": "(417) 533-7530 (+14175337530)",
+        "phone_quote": "(417) 533-7530",
         "coverage_quotes": [
-          "Trusted locally — Proudly serving RV owners throughout Missouri.",
-          "18256 Campground Road Phillipsburg, MO 65722"
+          "18256",
+          "Campground",
+          "Road,",
+          "Phillipsburg,",
+          "MO",
+          "65722"
         ],
-        "type_quote": "Our mobile RV repair service brings certified, reliable technicians directly to your driveway, campsite, storage lot, or wherever your home‑on‑wheels is parked.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our mobile RV repair service brings certified, reliable technicians directly to your driveway, campsite, storage lot, or wherever your home‑on‑wheels is parked."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -520,15 +589,24 @@
       "spec": null,
       "evidence": {
         "checked": "https://royalrvkc.com/",
-        "phone_quote": "816-255-8905 (+8162558905)",
+        "phone_quote": "816-255-8905",
         "coverage_quotes": [
-          "We provide mobile RV repair in Kansas City, Independence, Lee’s Summit, Liberty, Blue Springs, Raytown, Grandview, Belton, Gladstone, Raymore, Kearny, Overland Park, Shawnee, Lenexa, Olathe, Leawood, Prairie Village, Mission, Merrian, Roeland Park, Bonner Springs, and all other surrounding areas.",
-          "661 Ne Jefferson St, Ste. 12 Blue Springs, MO 64014"
+          "661",
+          "Ne",
+          "Jefferson",
+          "St,",
+          "Ste.",
+          "12",
+          "Blue",
+          "Springs,",
+          "MO",
+          "64014"
         ],
-        "type_quote": "We bring our expertise to you! Royal RV Repair travels to your location for most repairs, making it convenient for you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We bring our expertise to you! Royal RV Repair travels to your location for most repairs, making it convenient for you."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -553,15 +631,29 @@
       "spec": null,
       "evidence": {
         "checked": "https://kcrvthereyet.com/",
-        "phone_quote": "(816) 745-9618 (+18167459618)",
+        "phone_quote": "(816) 745-9618",
         "coverage_quotes": [
-          "Located in Rocky Mount servicing the North side of the Lake of the Ozarks or Rocky Mount, Versailles, Osage Beach areas.",
-          "Rocky Mount, MO 65072"
+          "Located",
+          "in",
+          "Rocky",
+          "Mount",
+          "servicing",
+          "the",
+          "North",
+          "side",
+          "of",
+          "the",
+          "Lake",
+          "of",
+          "the",
+          "Ozarks"
         ],
-        "type_quote": "We offer winterization, heating and air repair, roof sealing, and much more.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer winterization, heating and air repair, roof sealing, and much more."
+        },
         "emergency_quote": "Emergency Service Available",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       },
       "reg": "lake-ozarks-mo"
     },
@@ -851,14 +943,19 @@
         "checked": "https://www.carefreervservice.com/",
         "phone_quote": "936.707.9977",
         "coverage_quotes": [
-          "Based in the scenic Branson and Forsyth areas",
-          "276 Fowler Road",
-          "Forsyth, Missouri 65653"
+          "276",
+          "Fowler",
+          "Road,",
+          "Forsyth,",
+          "Missouri",
+          "65653"
         ],
-        "type_quote": "Experience the ultimate convenience with our certified mobile RV technician service!",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Experience the ultimate convenience with our certified mobile RV technician service!"
+        },
         "emergency_quote": "24-hour service available",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -972,15 +1069,23 @@
       "spec": null,
       "evidence": {
         "checked": "https://pullthroughsites.com/services/",
-        "phone_quote": "tel: (314) 907-0937",
+        "phone_quote": "314-907-0937",
         "coverage_quotes": [
-          "We serve those within 60 mile radius of St. Louis, MO.",
-          "Servicing 60 mile radius of St. Louis, MO"
+          "Serving",
+          "the",
+          "St.",
+          "Louis",
+          "metro",
+          "—",
+          "Missouri",
+          "&",
+          "Illinois"
         ],
-        "type_quote": "We offer mobile RV service which means we come to wherever your RV is within sixty miles of St. Louis, Missouri.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer mobile RV service which means we come to wherever your RV is within sixty miles of St. Louis, Missouri."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1066,16 +1171,34 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "checked": "https://griffonsrvrepair.com/contact/",
-        "phone_quote": "Call: 573-760-5909",
+        "checked": "https://griffonsrvrepair.com/",
+        "phone_quote": "573-760-5909",
         "coverage_quotes": [
-          "1150 Madison 505, Fredericktown, MO 63645",
-          "We serve the following Missouri areas: Bollinger, Iron, Madison, Reynolds, St. Francois, and Wayne counties."
+          "You",
+          "can",
+          "schedule",
+          "service",
+          "at",
+          "our",
+          "shop",
+          "in",
+          "Fredericktown,",
+          "Missouri,",
+          "or",
+          "we",
+          "can",
+          "bring",
+          "our",
+          "services",
+          "directly",
+          "to",
+          "you."
         ],
-        "type_quote": "Keep your RV in peak condition for your next adventure. Reach out to us for prompt and professional repair services.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Keep your RV in peak condition for your next adventure. Reach out to us for prompt and professional repair services."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1163,13 +1286,17 @@
         "checked": "https://checkpointrv.com/",
         "phone_quote": "(573) 433-0747",
         "coverage_quotes": [
-          "I am your trusted partner for comprehensive RV care in Waynesville, MO, and the surrounding areas.",
-          "Waynesville, MO 100-Mile Radius Fort Leonard Wood, MO Lake of the Ozarks, MO Bennett Springs, MO"
+          "Waynesville,",
+          "MO",
+          "65583"
         ],
-        "type_quote": "Checkpoint RV is dedicated to keeping your vehicle safe, comfortable, and ready for every journey.",
-        "emergency_quote": "OPEN 24 HOURS",
-        "roadside_quote": "I also offer dependable RV roadside assistance.",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Checkpoint RV is dedicated to keeping your vehicle safe, comfortable, and ready for every journey.",
+          "roadside_quote": "I also offer dependable RV roadside assistance."
+        },
+        "emergency_quote": "Call or text me 24/7 for all your mobile RV repair needs.",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1221,16 +1348,29 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "checked": "https://victoryrvrepair.wixsite.com/victory-rv/about-us",
-        "phone_quote": "Phone: 314-856-8590",
+        "checked": "https://www.victoryonerv.com/about-us",
+        "phone_quote": "314-856-8590",
         "coverage_quotes": [
-          "Victory RV is a mobile RV repair business based in St. Louis, Missouri.",
-          "Offering Mobile RV Repair Services in Missouri/Illinois"
+          "Victory",
+          "RV",
+          "is",
+          "a",
+          "mobile",
+          "RV",
+          "repair",
+          "business",
+          "based",
+          "in",
+          "St.",
+          "Louis,",
+          "Missouri."
         ],
-        "type_quote": "Our RVTI certified RV technician will come to your location to provide on-the-go repairs, so you can get back on the road as soon and as cost effective as possible.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our RVTI certified RV technician will come to your location to provide on-the-go repairs, so you can get back on the road as soon and as cost effective as possible."
+        },
         "emergency_quote": "24 Hours - 7 Days/Week",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1253,15 +1393,22 @@
       "spec": null,
       "evidence": {
         "checked": "http://rvsupport.net/",
-        "phone_quote": "Technician: 314-369-2751",
+        "phone_quote": "314-369-2751",
         "coverage_quotes": [
-          "We focus on the ST Louis, MO area.",
-          "We provide service and repair of most RVs such as Class A and C Motor Homes, Class B Van Conversions."
+          "We",
+          "focus",
+          "on",
+          "the",
+          "ST",
+          "Louis,",
+          "MO",
+          "area."
         ],
-        "type_quote": "We offer Year Round RV service to our clients.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer Year Round RV service to our clients."
+        },
+        "audited": "2026-12-26"
       }
     },
     {

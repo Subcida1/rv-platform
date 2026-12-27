@@ -49,19 +49,25 @@
         "Williston"
       ],
       "region": "ND & Surrounding Areas",
-      "spec": "Travel mileage applies for long-distance service.",
+      "spec": "The site says closed for the winter. Travel mileage applies for long-distance service.",
       "evidence": {
         "checked": "https://www.corysrvservice.com/",
-        "phone_quote": "Phone 701-214-7011",
+        "phone_quote": "701-214-7011",
         "coverage_quotes": [
-          "With over 33 years of experience, I provide professional on-site RV repair services serving all of North Dakota and surrounding areas.",
-          "From Bismarck and Minot to Williston and beyond — I bring the shop to you.",
-          "I travel statewide! While I am based in Bismarck, I provide expert service throughout the state of North Dakota and surrounding areas.* Travel mileage applies for long-distance service."
+          "serving",
+          "all",
+          "of",
+          "North",
+          "Dakota",
+          "and",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "Mobile RV Repair — North Dakota & Surrounding Areas",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV Repair — North Dakota & Surrounding Areas"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -117,15 +123,22 @@
       "spec": "The team also travels in season, including to Mesa, Arizona. Ask where they are when you call.",
       "evidence": {
         "checked": "https://roamingrassiersrvservices.com/",
-        "phone_quote": "(218) 242-1863 (218-242-1863)",
+        "phone_quote": "(218) 242-1863",
         "coverage_quotes": [
-          "We are back in Williston, ND",
-          "We provide unparalleled convenience and assurance to RV owners. By bringing professional assistance directly to your location, we eliminate the need for transportation to a service center, saving time and reducing hassle."
+          "Serving",
+          "Williston,",
+          "North",
+          "Dakota",
+          "and",
+          "the",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "We provide unparalleled convenience and assurance to RV owners. By bringing professional assistance directly to your location, we eliminate the need for transportation to a service center, saving time and reducing hassle.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We provide unparalleled convenience and assurance to RV owners. By bringing professional assistance directly to your location, we eliminate the need for transportation to a service center, saving time and reducing hassle."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -342,15 +355,23 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.lakeregionrv.com/rv-service-repair-grand-forks-nd-service/",
-        "phone_quote": "(701) 662-4000 (7016624000)",
+        "phone_quote": "(701) 662-4000",
         "coverage_quotes": [
-          "What makes our service department special is our mobile services. That’s right, if you’re having trouble with your RV or camper, we will drive to you!",
-          "Lake Region RV is proud to provide quality RV service and winterization to the areas of Devils Lake, Grand Forks, Fargo, Bismarck, and Minot, and all of North Dakota!"
+          "1002",
+          "Hwy",
+          "2",
+          "E",
+          "|",
+          "Devils",
+          "Lake,",
+          "ND",
+          "58301"
         ],
-        "type_quote": "What makes our service department special is our mobile services. That’s right, if you’re having trouble with your RV or camper, we will drive to you!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "What makes our service department special is our mobile services. That’s right, if you’re having trouble with your RV or camper, we will drive to you!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -624,15 +645,25 @@
       "spec": null,
       "evidence": {
         "checked": "https://lakesidemobilervrepairllc.com/",
-        "phone_quote": "Jeremy Lequire | 701.566.1067",
+        "phone_quote": "701.566.1067",
         "coverage_quotes": [
-          "Serving the Fargo-Moorhead area and surrounding communities within a 100-mile radius, Lakeside Mobile RV Repair LLC is your go-to source for fast, reliable, and professional on-site service.",
-          "100% mobile service – we come to your location"
+          "Serving",
+          "the",
+          "Fargo-Moorhead",
+          "area",
+          "and",
+          "surrounding",
+          "communities",
+          "within",
+          "a",
+          "100-mile",
+          "radius"
         ],
-        "type_quote": "Your Trusted Mobile RV & Camper Repair Experts",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Your Trusted Mobile RV & Camper Repair Experts"
+        },
+        "audited": "2026-12-26"
       }
     },
     {

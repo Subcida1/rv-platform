@@ -5,11 +5,11 @@ window.RV_LISTINGS_NY = [
  {  "n": "NYCRV",  "c": "New York City, Nassau and part of Suffolk counties",  "p": "(347) 549-9877",  "u": "https://nycrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "NYCRV is a mobile RV repair service based in Brooklyn with no shop that comes to you. It services New York City, Nassau and part of Suffolk counties, doing RV appliance repair, electrical troubleshooting and upgrades of 12V and 120V components, and plumbing repairs. It offers same-day (4-hour) or next day (24-hour) emergency service and specializes in custom solar power solutions for RVs. It does not work on engine or auto mechanics, generators, body work, windows or glass, awnings, full roof replacements, slide rooms, or leveler systems and hydraulics.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "New York City, Nassau and part of Suffolk counties",  "spec": "Does not work on engine or auto mechanics, generators, body work, windows or glass, awnings, full roof replacements, slide rooms, or leveler systems and hydraulics.",  "reg": "new-york-city-ny",  "id": "biz-1902f480ec"
+  ],  "base": null,  "areas": [],  "region": "New York City, Nassau and part of Suffolk counties",  "spec": "Does not work on engine or auto mechanics, generators, body work, windows or glass, awnings, full roof replacements, slide rooms, or leveler systems and hydraulics.",  "reg": "new-york-city-ny",  "seen": "Dec 2026",  "id": "biz-1902f480ec"
  },
  {  "n": "Linny's Mobile RV Repair",  "c": "Lake George, NY",  "p": "518-538-3674",  "u": "https://www.linnysmobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Linny's Mobile RV Repair is a family-owned mobile RV repair service that comes to your campground, driveway, or RV park. It offers A/C cleaning, repairs and full replacements, refrigerator, furnace and water heater service, and awning, slide topper and slide system repairs. It also does electrical and battery system diagnostics and general RV maintenance and troubleshooting. It is based in Lake George and books the 2026 season from May.",  "g": [
    "mobile tech"
-  ],  "base": "lake george",  "areas": [],  "region": null,  "spec": "No towing.",  "reg": "north-country-ny",  "id": "biz-a615ecc16c"
+  ],  "base": "lake george",  "areas": [],  "region": null,  "spec": "In the Kissimmee and Clermont, Florida, area now. Ask about Lake George dates when you call.",  "reg": "north-country-ny",  "seen": "Dec 2026",  "id": "biz-a615ecc16c"
  },
  {  "n": "That RV Guy Craig",  "c": "Lake George + 25 mi (Queensbury, Glens Falls, Warrensburg)",  "p": "903-681-4718",  "u": "https://thatrvguycraig.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "That RV Guy Craig is a mobile RV repair service run by Craig Cobb, an RVDA / RVIA certified mobile RV tech with more than 15 years of RV repair experience. He comes directly to your campground, seasonal site, home, or storage location, and diagnoses and repairs RV air conditioners, furnaces, water heaters, refrigerators, electrical systems, plumbing, awnings, slide-outs and appliances. He is based in Lake George and works within a 25 mile radius, including Queensbury, Glens Falls and Warrensburg. He is mobile only and does not work on generators, anything under the hood, tires or wheels, black tanks, windshields, suspension, or oil changes.",  "g": [
    "mobile tech"
@@ -21,7 +21,7 @@ window.RV_LISTINGS_NY = [
  },
  {  "n": "518 Mobile RV Repair",  "c": "North Country, NY",  "p": "(518) 420-7358",  "u": "https://www.518mobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "518 Mobile RV Repair is a mobile RV repair business serving the North Country. Its technicians diagnose and repair RV appliances, heating and air conditioning, hot water heaters and slide outs, and service 12V and 120V electrical and plumbing. It also handles roof repairs and body sealing, awnings and slide toppers, spring opening, winterizing and Aqua-Hot service. Hours are Monday to Friday 8:00am to 5:00pm.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "North Country",  "spec": null,  "reg": "north-country-ny",  "id": "biz-1ab6a6bb62"
+  ],  "base": null,  "areas": [],  "region": "North Country",  "spec": null,  "reg": "north-country-ny",  "seen": "Dec 2026",  "id": "biz-1ab6a6bb62"
  },
  {  "n": "RV Care Mobile Repair",  "c": "Port Crane, NY",  "p": "607-349-3486",  "u": "https://rvcaremobilerepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Care Mobile Repair is a family-owned mobile RV repair business based in Port Crane. Jason started in the RV industry in Denver teaching new owners how each system worked, went to a technical school for RV repair and roof replacement in 2015, and after ten years on the road settled back home in Port Crane. The business works at the customer's pace to teach each step of RV ownership and lets customers source their own parts.",  "g": [
    "mobile tech"
@@ -29,7 +29,7 @@ window.RV_LISTINGS_NY = [
  },
  {  "n": "RV There Yet Mobile Camper Repair",  "c": "Sullivan, Orange and Ulster Counties",  "p": "(845) 239-9746",  "u": "https://www.rvthereyetmobilecamperrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV There Yet Mobile Camper Repair is a mobile camper and RV repair service that comes to you. It serves the greater Sullivan County area and will also go to Orange and Ulster Counties, and travels outside those areas for added fees. It services RV air conditioner units and water heaters, performs winterization, and does general repair of appliances like refrigerators and furnaces, plus broken slides, slide motors and landing gear.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "greater Sullivan County; Orange and Ulster Counties",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-30d4437603"
+  ],  "base": null,  "areas": [],  "region": "greater Sullivan County; Orange and Ulster Counties",  "spec": null,  "reg": "hudson-valley-ny",  "seen": "Dec 2026",  "id": "biz-30d4437603"
  },
  {  "n": "River Mobile RV Repair",  "c": "Glen Spey, NY",  "p": "(845) 807- 3443",  "u": "https://www.riverrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "River Mobile RV Repair is a mobile RV service and repair business based along the Delaware River where the tri-states meet. Its technician comes to your home, on the road, or at a campsite, and handles RV emergency services, repairs and maintenance including AC, heat, hot water, slides and wiring. It is certified at the National Recreational Vehicle Training Academy and offers 24 hour emergency services.",  "g": [
    "mobile tech",
@@ -38,20 +38,20 @@ window.RV_LISTINGS_NY = [
  },
  {  "n": "Capital Area RV LLC",  "c": "Upstate New York & Southern Vermont",  "p": "518-698-5329",  "u": "https://capitalarearv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Capital Area RV LLC is a mobile RV repair business serving Upstate New York and Southern Vermont. Owned and operated by a certified RV technician, it diagnoses and repairs RV issues on-site. Services include appliance repair, heating and A/C service, awning replacement, ceiling and roof repair, roof vent replacement, plumbing repair, and routine maintenance.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Upstate New York; Southern Vermont",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-6eaca223e0"
+  ],  "base": null,  "areas": [],  "region": "Upstate New York; Southern Vermont",  "spec": null,  "reg": "hudson-valley-ny",  "seen": "Dec 2026",  "id": "biz-6eaca223e0"
  },
- {  "n": "DPOC Repair",  "c": "Western New York",  "p": "(716) 339-7374",  "u": "https://dpocrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "DPOC Repair is an expert mobile RV repair service working across all of Western New York, founded in 2022. It offers repair, customization, warranty and insurance work and keeps a full stock of new parts and a rotating stock of used parts for older units. It has been a trusted service and RV parts supplier in several local campgrounds.",  "g": [
+ {  "n": "DPOC Repair",  "c": "Western New York",  "p": "(866) 883-8314",  "u": "https://dpocrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "DPOC Repair is an expert mobile RV repair service working across all of Western New York, founded in 2022. It offers repair, customization, warranty and insurance work and keeps a full stock of new parts and a rotating stock of used parts for older units. It has been a trusted service and RV parts supplier in several local campgrounds.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Western New York",  "spec": null,  "reg": "western-ny",  "id": "biz-c60d392715"
+  ],  "base": null,  "areas": [],  "region": "Western New York",  "spec": null,  "reg": "western-ny",  "seen": "Dec 2026",  "id": "biz-c60d392715"
  },
  {  "n": "Jeff's RV Service",  "c": "Waverly, NY + 50 miles",  "p": "(607) 565-4590",  "u": "https://jeffsrvservice.com/",  "t": "both",  "e": false,  "r": false,  "d": "Jeff's RV Service is an RV repair, sales and parts business in Waverly. Its mobile service came first and it provides mobile service 50 miles in any direction from Waverly, NY, with a shop you can also visit. Its technicians have more than 35 years of experience in the industry and it aims for quick response and on-time delivery.",  "g": [
    "service center",
    "mobile tech"
-  ],  "base": "waverly",  "areas": [],  "region": "50 miles in any direction from Waverly, NY",  "spec": null,  "reg": "southern-tier-ny",  "id": "biz-cf379dbfbd"
+  ],  "base": "waverly",  "areas": [],  "region": "50 miles in any direction from Waverly, NY",  "spec": null,  "reg": "southern-tier-ny",  "seen": "Dec 2026",  "id": "biz-cf379dbfbd"
  },
  {  "n": "Right There RV Repair",  "c": "Upstate New York",  "p": "607-244-1989",  "u": "https://www.rightthererv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Right There RV Repair provides mobile RV repair and maintenance delivered directly to your RV in Upstate New York. With over 20 years of hands-on repair and maintenance experience, Kory is NRVTA-trained, RVTAA certified and fully insured. It comes to you so there is no need for towing, and repairs your RV where it sits.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Upstate NY",  "spec": "No need for towing.",  "reg": "north-country-ny",  "id": "biz-05b0f45148"
+  ],  "base": null,  "areas": [],  "region": "Upstate NY",  "spec": "In Baldwin County, Alabama, now. Ask about New York dates when you call.",  "reg": "north-country-ny",  "seen": "Dec 2026",  "id": "biz-05b0f45148"
  },
  {  "n": "RV Unlimited",  "c": "Buffalo + Erie & Niagara County (Tonawanda)",  "p": "716-218-4033",  "u": "https://www.rv-unlimited.com/services-rv-repairs/rv-generator-repair-buffalo-ny/",  "t": "both",  "e": false,  "r": false,  "d": "RV Unlimited does mobile Onan and Cummins generator repair across Buffalo and surrounding areas. It offers two options, sending a mobile technician to your location or having you bring the generator or coach to its Buffalo shop. A fully stocked service van comes to your driveway, storage lot, or campsite, and most diagnostics and repairs are handled on-site with no towing and no shop queue. It is based in Buffalo and rolls across Erie and Niagara County and the surrounding communities.",  "g": [
    "mobile tech",
@@ -68,7 +68,7 @@ window.RV_LISTINGS_NY = [
    "mobile tech",
    "chassis",
    "emergency"
-  ],  "base": "kingston",  "areas": [],  "region": "Hudson Valley",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-bf3f0ba3ef"
+  ],  "base": "kingston",  "areas": [],  "region": "Hudson Valley",  "spec": null,  "reg": "hudson-valley-ny",  "seen": "Dec 2026",  "id": "biz-bf3f0ba3ef"
  },
  {  "n": "Tristate RV Repair",  "c": "Copiague and western Suffolk County, NY",  "p": "516-826-4040",  "u": "https://www.tristatervrepair.com/",  "t": "center",  "e": false,  "r": true,  "d": "Tristate RV Repair is an RV service center on Lambert Avenue in Copiague, New York, operating a full repair facility and body shop for motorhomes and travel trailers. Work includes warranty and insurance repairs, fiberglass and body repair, windshield replacement, electrical and structural repairs including frame damage, and generator repair. The shop lists chassis and suspension work, engine and transmission electronic diagnostics, and 24-hour roadside assistance.",  "g": [
    "rv service center",
@@ -115,7 +115,7 @@ window.RV_LISTINGS_NY = [
   ],  "base": "patterson",  "areas": [
    "white plains",
    "middletown"
-  ],  "region": "Putnam, Westchester, Dutchess counties and surrounding areas",  "spec": null,  "reg": "hudson-valley-ny",  "id": "biz-58dabe1b5a"
+  ],  "region": "Putnam, Westchester, Dutchess counties and surrounding areas",  "spec": null,  "reg": "hudson-valley-ny",  "seen": "Dec 2026",  "id": "biz-58dabe1b5a"
  },
  {  "n": "Hudson Automotive Repair & Service",  "c": "Highland and the Hudson Valley, NY",  "p": "(845) 834-2118",  "u": "https://hudson-automotive.com/",  "t": "both",  "e": true,  "r": true,  "d": "Hudson Automotive Repair & Service is an RV, Airstream and conversion van shop at 3441 US-9W in Highland, New York, that also runs a 24/7 mobile service. It offers mechanical and electrical repairs, SealTech leak testing, four-wheel alignment, road-force tire balancing, bodywork and paint, and frame and subfloor structural repair. It advertises structural repair service throughout Westchester.",  "g": [
    "rv service center",

@@ -6,7 +6,7 @@ window.RV_LISTINGS_WV = [
    "mobile tech"
   ],  "base": "martinsburg",  "areas": [
    "martinsburg"
-  ],  "region": null,  "spec": "No warranty repairs, and no residential refrigerators or AquaHot.",  "reg": "eastern-panhandle-wv",  "id": "biz-daa13ad167"
+  ],  "region": null,  "spec": "Limited service November to March. No warranty repairs, and no residential refrigerators or AquaHot.",  "reg": "eastern-panhandle-wv",  "seen": "Dec 2026",  "id": "biz-daa13ad167"
  },
  {  "n": "Roy's RV Supercenter",  "c": "Elkins, WV",  "p": "304-636-1690",  "u": "https://www.roysrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Roy's RV Supercenter runs a full-service recreational vehicle service center in Elkins. Its service department covers maintenance and repair from roofs and appliances to slide-outs and awnings, and it offers complete removal and replacement of RV slideout floors. The 10,000 square foot facility is staffed with at least 12 full-time Master Service Technicians. It serves Morgantown, Fairmont and surrounding areas.",  "g": [
    "service center"
@@ -45,7 +45,7 @@ window.RV_LISTINGS_WV = [
    "star city",
    "westover",
    "cheat lake"
-  ],  "region": null,  "spec": null,  "reg": "north-central-wv",  "id": "biz-e0240507cc"
+  ],  "region": null,  "spec": null,  "reg": "north-central-wv",  "seen": "Dec 2026",  "id": "biz-e0240507cc"
  },
  {  "n": "Camping World RV Service - Fairmont",  "c": "Fairmont, WV",  "p": "(855) 695-0704",  "u": "https://rv.campingworld.com/dealer/fairmont-west-virginia/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World RV Service in Fairmont provides complete service and repair for all RV types. Its shop handles diagnostics, repairs, routine maintenance and warranty work, plus preventative maintenance such as oil and fluid changes and winterization. A 45-point inspection checks the inverter and converter, electrical outlets, generators, plumbing, LP systems and appliances.",  "g": [
    "service center"

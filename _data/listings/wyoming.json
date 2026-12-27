@@ -107,14 +107,23 @@
       "spec": "We do not perform engine or transmission repairs",
       "evidence": {
         "checked": "https://www.mobilervrepaircheyenne.com/",
-        "phone_quote": "Call us now at 307 227 6332 (307-227-6332) to schedule your mobile RV repair.",
+        "phone_quote": "307-227-6332",
         "coverage_quotes": [
-          "Mobile RV Repair Cheyenne proudly serves southeastern Wyoming and western Nebraska, including Cheyenne, Laramie, Guernsey, Wheatland, Glendo, Torrington, Scottsbluff, Kimball, and surrounding communities."
+          "on-site",
+          "RV",
+          "repair",
+          "across",
+          "southeastern",
+          "Wyoming",
+          "and",
+          "western",
+          "Nebraska"
         ],
-        "type_quote": "our technicians come directly to your location ... One of the greatest advantages of our service is that you don't have to worry about bringing your motorhome to a shop",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "our technicians come directly to your location ... One of the greatest advantages of our service is that you don't have to worry about bringing your motorhome to a shop"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -141,15 +150,25 @@
       "region": "Sweetwater County, Wyoming",
       "evidence": {
         "checked": "https://www.jacksrvrevival.com/",
-        "phone_quote": "GET IN TOUCH TopHatJack@jacksRVrevival.com 307.522.8484",
+        "phone_quote": "307.522.8484",
         "coverage_quotes": [
-          "A mobile RV renovation & RV repair service. CURRENTLY SERVING the SWEETWATER COUNTY, WYOMING area.",
-          "Southwest Wyoming, Rock Springs, WY 82901"
+          "CURRENTLY",
+          "SERVING",
+          "the",
+          "SWEETWATER",
+          "COUNTY,",
+          "WYOMING",
+          "area;",
+          "Rock",
+          "Springs,",
+          "WY",
+          "82901"
         ],
-        "type_quote": "A mobile RV renovation & RV repair service. CURRENTLY SERVING the SWEETWATER COUNTY, WYOMING area.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "A mobile RV renovation & RV repair service. CURRENTLY SERVING the SWEETWATER COUNTY, WYOMING area."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -157,10 +176,10 @@
       "c": "Worland, WY",
       "p": "(307) 431-8110",
       "u": "https://youngscamperrepair.com/",
-      "t": "mobile",
+      "t": "both",
       "e": false,
       "r": false,
-      "d": "Young's Camper Repair is a mobile RV, camper, and trailer repair and maintenance service based in Worland, Wyoming. The site states that technicians travel to the customer, so the unit does not have to be taken anywhere for service. It advertises a 10 percent discount on any service or repair.",
+      "d": "Young's Camper Repair is an RV, camper, and trailer repair shop at 217 Lawson Ave in Worland, Wyoming. The site says to ask whether mobile service is available for your needs. It advertises a 10 percent discount on any service or repair.",
       "g": [
         "mobile",
         "on-site",
@@ -173,15 +192,20 @@
       ],
       "evidence": {
         "checked": "https://youngscamperrepair.com/",
-        "phone_quote": "Call Us Today! (307) 431-8110",
+        "phone_quote": "(307) 431-8110",
         "coverage_quotes": [
-          "Servicing Worland Wyoming and surrounding areas"
+          "217",
+          "Lawson",
+          "Ave,",
+          "Worland,",
+          "WY",
+          "82401"
         ],
-        "type_quote": "Plus, you don't have to go anywhere for service; we're mobile, so we come to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
-      }
+        "licence": null,
+        "audited": "2026-12-26",
+        "type_quote": "Bring your camper to our Worland shop or contact us to ask whether mobile service is available for your needs."
+      },
+      "spec": "Bring the camper to the Worland shop, or ask if mobile service is available."
     },
     {
       "n": "Adventure Ready RV Solutions",
@@ -211,14 +235,22 @@
       "region": "all of Wyoming and bordering states",
       "evidence": {
         "checked": "https://www.adventurereadyrv.com/",
-        "phone_quote": "Call Us: (307) 259-7168",
+        "phone_quote": "(307) 259-7168",
         "coverage_quotes": [
-          "Areas We Serve: Casper, WY; Cheyenne, WY; Sheridan, WY; Laramie, WY; Gillette, WY; Riverton, WY; Serving all of Wyoming and bordering states."
+          "1829",
+          "N.",
+          "Justin",
+          "Morgan",
+          "Rd.",
+          "Casper,",
+          "WY",
+          "82604"
         ],
-        "type_quote": "quality repairs completed either at our Casper shop or on-site at your location",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "quality repairs completed either at our Casper shop or on-site at your location"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
