@@ -8,7 +8,7 @@
 
    TWO RULES THIS FILE FOLLOWS, BOTH LEARNED FROM A PASSING SUITE THAT HID A BUG:
    1. CALL THE SHIPPED FUNCTION; never reimplement its logic in the test. Every number below comes
-      from the module's own compute()/echo functions, read off window.RVSnowLoad.
+      from the module's own compute(), read off window.RVSnowLoad.
    2. ASSERT A LABELED STRING, never a bare number. "70" appears inside "470", so a check for a lone
       figure false-passes on a longer number elsewhere in the same HTML. Each check below names the
       thing it means.
@@ -26,7 +26,7 @@ const path = require('path');
 const vm = require('vm');
 
 const ROOT = path.resolve(__dirname, '..');
-const SRC = fs.readFileSync(path.join(ROOT, 'assets/js/snowload.js'), 'utf8');
+const SRC = fs.readFileSync(path.join(ROOT, 'assets/js/viz.js'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'assets/js/snowload.js'), 'utf8');
 
 let failed = 0;
 function check(name, cond, detail) {
@@ -36,7 +36,7 @@ function check(name, cond, detail) {
 }
 
 /* Load the module into a sandbox just real enough for it: the init() path reads the input ids and
-   writes the result host plus the two echo hosts. Returns { api, html, echoSnow, echoRating } so a
+   writes the result host plus the folded working. Returns { api, html, how } so a
    check can name which one it is reading. */
 function load(vals) {
   const byId = {};
@@ -46,7 +46,7 @@ function load(vals) {
     addEventListener() {}, removeAttribute() {}, setAttribute() {}, getAttribute: () => null,
   });
   Object.keys(vals).forEach(k => { byId[k] = el(); byId[k].value = String(vals[k]); });
-  ['snow-result', 'snow-live', 'rating-live'].forEach(k => { byId[k] = el(); });
+  ['snow-result', 'snow-how'].forEach(k => { byId[k] = el(); });
   const doc = {
     getElementById: id => byId[id] || null,
     querySelector: () => null, querySelectorAll: () => [], addEventListener() {},
@@ -62,8 +62,7 @@ function load(vals) {
   return {
     api: sandbox.window.RVSnowLoad,
     html: byId['snow-result'].innerHTML,
-    echoSnow: byId['snow-live'].textContent,
-    echoRating: byId['rating-live'].textContent,
+    how: byId['snow-how'].innerHTML,
   };
 }
 
@@ -92,7 +91,7 @@ check('one foot of snow reads 15, half of the two-foot figure', /15(\.0)? lb\/ft
 /* NO PITCH INPUT, AND THAT IS THE POINT. The flat figure is the higher of the two, so leaving the
    pitch out errs toward safety. */
 check('the flat figure is called the safe direction',
-  /errs toward safety|slightly less/.test(L.html));
+  /slightly less, so the flat number is the safe direction/.test(L.how));
 
 /* THE WATER EQUIVALENT IS AN INPUT MODE NOW, not a hidden override, and it keeps the Weather
    Service figures intact: 2.0 inches of water is 10.4 lb/sq ft. */
@@ -112,44 +111,30 @@ check('in depth mode a stale water value does not change the answer: 24 inches i
 }
 
 /* THE RATING COMPARISON, all three directions. 24 inches is 30 lb/ft2. */
-L = load({ depth: '24', rating: '40' });
-check('under a rating reads UNDER THE RATING', /UNDER THE RATING/.test(L.html), L.html.slice(0, 160));
-L = load({ depth: '22', rating: '30' });   // 27.5 against 30, the edge band (91.7 -> 92, AT)
-check('at the rating reads AT THE RATING', /AT THE RATING/.test(L.html), L.html.slice(0, 160));
+L = load({ depth: '20', rating: '40' });   // settled 63 percent, wet 88
+check('inside a rating, wet or not, reads inside', /Inside your roof's rating/.test(L.html), L.html.slice(0, 160));
+L = load({ depth: '24', rating: '40' });   // settled 75 percent, wet 105: the wet reading decides
+check('fine settled but over when wet says clear the snow', /<b>Clear the snow<\/b>/.test(L.html) && /it is 105 percent/.test(L.html));
+L = load({ depth: '16', rating: '30' });   // wet 28 against 30, the edge band (93)
+check('at the edge when wet reads clear it soon', /<b>Clear it soon<\/b>/.test(L.html), L.html.slice(0, 160));
 L = load({ depth: '30', rating: '30' });
-check('over the rating reads OVER THE RATING', /OVER THE RATING/.test(L.html));
-check('and the over case tells the reader to clear it', /Clear the snow/.test(L.html));
+check('over the rating tells the reader to clear it', /<b>Clear the snow<\/b>/.test(L.html) && /That is 125 percent/.test(L.html));
+check('and links how to do it safely', /snow-load#clear/.test(L.html));
 
-/* ROUNDING vs VERDICT. The verdict is chosen from the SAME rounded number the reader sees, so the
-   page can never print "100 percent" next to OVER. 24.1 inches is 100.4 percent -> rounds to 100,
-   so it reads AT, not OVER. */
-L = load({ depth: '24.1', rating: '30' });
-check('24.1 inches against 30 reads AT, because the shown 100 rounds to 100 not over',
-  /AT THE RATING/.test(L.html) && !/OVER THE RATING/.test(L.html), L.html.slice(0, 160));
-check('and the shown percent is the rounded one', /100%/.test(L.html));
-/* Exactly 90 is the top of UNDER. 21.6 inches is 27 lb/ft2, which is 90.0 percent. */
-L = load({ depth: '21.6', rating: '30' });
-check('exactly 90 percent is still UNDER', /UNDER THE RATING/.test(L.html), L.html.slice(0, 160));
+/* ROUNDING vs VERDICT. The verdict is chosen from the SAME rounded number the reader sees. Water mode
+   has no wet reading, so it shows the edges cleanly: 5.79 inches of water is 30.1, 100.4 percent of 30. */
+L = load({ mode: 'water', we: '5.79', rating: '30' });
+check('a shown 100 percent is the edge, not over', /That is 100 percent/.test(L.html) && /<b>Clear it soon<\/b>/.test(L.html), L.html.slice(0, 160));
+{
+  const r = L.api.compute({ mode: 'depth', depth: '21.6', rating: '30' });
+  check('exactly 90 percent is still under', r.shown === 90 && r.verdict === 'UNDER THE RATING');
+}
 
-/* THE LIVE ECHO LINES carry the same numbers as the answer panel, from the same pure function. */
-{
-  const l = load({ depth: '24', rating: '30' });
-  check('the snow echo states the load', /30(\.0)? lb\/ft/.test(l.echoSnow), l.echoSnow);
-  check('the rating echo states the percent and the verdict',
-    /100 percent/.test(l.echoRating) && /at the edge of it/.test(l.echoRating), l.echoRating);
-}
-{
-  const l = load({ depth: '24' });   // no rating
-  check('with no rating the rating echo compares against Keystone for scale',
-    /30 lb\/ft/.test(l.echoRating) && /Keystone/.test(l.echoRating), l.echoRating);
-  check('and the rating echo prints no verdict word when there is no rating',
-    !/UNDER|AT THE|OVER/.test(l.echoRating), l.echoRating);
-}
-{
-  const l = load({ depth: '' });
-  check('the snow echo is silent with no input', l.echoSnow === '', JSON.stringify(l.echoSnow));
-  check('the rating echo is silent with no input', l.echoRating === '', JSON.stringify(l.echoRating));
-}
+/* THE TOTAL IN POUNDS: load x length x 8 feet, to the nearest 50. 12 inches on 28 feet: 15 x 224 = 3,360; wet 21 x 224 = 4,704. */
+L = load({ depth: '12', len: '28' });
+check('12 inches on 28 feet is about 3,350 lb', /<b>3,350<\/b> <span>lb/.test(L.html), L.html.slice(0, 200));
+check('and up to 4,700 lb wet', /4,700 lb/.test(L.html));
+check('it says how big a roof it assumed', /28 feet long and about 8 wide/.test(L.html));
 
 /* NOTHING ENTERED IS NOT AN ERROR. */
 L = load({ depth: '', we: '' });
@@ -182,7 +167,7 @@ check('an empty depth keeps the prompt', load({ depth: '' }).html.indexOf('Enter
   check('18 inches: settled 22.5, wet about 31.5', Math.abs(r.load - 22.5) < 1e-9 && Math.abs(r.wetLoad - 31.5) < 1e-9);
   check('18 inches wet is 105 percent of a 30 rating', r.wetShown === 105);
   const html = load({ depth: '18', rating: '30' }).html;
-  check('the wet-snow row is on the page', /If it is wet snow/.test(html) && /over it, so clear the roof/.test(html));
+  check('the wet-snow bar is on the page, past the rating', /class="r bad"><span>Wet, heavy/.test(html) && /<b>Clear the snow<\/b>/.test(html));
   const w = api.compute({ mode: 'water', we: '2' });
   check('water mode shows no wet row (the water figure is already exact)', w.wetLoad === null);
   const big = api.compute({ mode: 'depth', depth: '500' });
@@ -195,7 +180,7 @@ check('4 inches with no rating is a lighter load', /Lighter load so far/.test(lo
 check('14 inches with no rating says clear it soon', /Clear it soon/.test(load({ depth: '14' }).html));         // wet 24.5
 check('18 inches with no rating says clear the snow', /Clear the snow/.test(load({ depth: '18' }).html));       // wet 31.5
 check('and says the reader\'s own roof may be built for less', /Yours may be built for less/.test(load({ depth: '4' }).html));
-check('a typed rating still gives the verdict instead', !/What to do/.test(load({ depth: '18', rating: '40' }).html));
+check('a typed rating is measured against, not the makers\' figures', !/Boxabl/.test(load({ depth: '18', rating: '40' }).html));
 
 console.log('\n' + (failed ? failed + ' failure(s)' : 'snow load calculator: all checks passed'));
 process.exit(failed ? 1 : 0);

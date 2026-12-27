@@ -129,11 +129,6 @@
 
   /* ------------------------------------------------------------------ browser wiring */
 
-  function esc(s) {
-    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-  }
-
   // The headline the answer panel shows: the same sentence shape the tool has always used.
   function headline(r) {
     return 'Made in the ' + r.weekWord + ' week of ' + r.decoded.year;
@@ -147,45 +142,41 @@
       ', which makes it ' + ageWords(whole) + ' old.';
   }
 
+  /* The age on a line, colored by the makers' limits: 5 to 6 inspect yearly, 6 to 10 replace soon, 10 on replace now. */
+  function ageBar(age) {
+    var span = 13, x = age === null ? 0 : Math.min(age, span) / span * 100;
+    var zone = function (years, words) { return '<i style="width:' + (years / span * 100).toFixed(2) + '%">' + words + '</i>'; };
+    return '<div class="vz-age">' + (age === null ? '' : '<div class="p" style="left:' + x.toFixed(1) + '%;--sh:' + (x < 8 ? '-10%' : x > 90 ? '-90%' : '-50%') + '"><b>Your tire</b></div>') +
+      '<div class="z">' + zone(5, 'Check each trip') + zone(1, '') + zone(4, 'Replace soon') + zone(3, 'Replace now') + '</div>' +
+      '<div class="n">' + [0, 5, 6, 10].map(function (y) { return '<span style="left:' + (y ? (y / span * 100).toFixed(1) : 1) + '%">' + y + '</span>'; }).join('') + '<span class="yr">years</span></div></div>' +
+      '<p class="note-sm">Yellow, year 5: Michelin says have a tire specialist inspect it every year. Year 6: Goodyear\'s limit for RV tires. Year 10: Michelin\'s limit. Cracks or bulges mean replace it at any age.</p>';
+  }
+
   function paint(raw, now) {
-    var host = document.getElementById('dot-result');
+    var V = window.RVViz, host = document.getElementById('dot-result'), wall = document.getElementById('dot-wall'), read = document.getElementById('dot-read');
     if (!host) return;
-    var r = resultFor(raw, now);
+    var r = resultFor(raw, now), digits = r.decoded ? r.decoded.digits : '';
+    if (wall) wall.innerHTML = V.sidewall('dot-arc', 'DOT&#160;U2LL&#160;LMLR&#160;<tspan class="yl">' + (digits.slice(0, 2) || 'WW') + '</tspan><tspan class="bl">' + (digits.slice(2) || 'YY') + '</tspan>');
 
-    if (r.state === 'nodigits') {
-      var trimmed = String(raw == null ? '' : raw).replace(/\D/g, '');
-      var msg;
-      if (trimmed.length === 0) msg = 'Type the last four digits of the code and the date appears here.';
-      else if (trimmed.length < 4) msg = 'Four digits needed. Most codes have four. If yours has only three, see the note under the box.';
-      else msg = 'That does not read as a date code. The first two digits are the week and the last two are the year.';
-      host.innerHTML = '<div class="w-idle">' + esc(msg) +
-        (trimmed.length === 0 ? '<br><span>It reads as you type. No button.</span>' : '') + '</div>';
-      paintHow(null);
-      return;
-    }
-    if (r.state === 'future') {
-      host.innerHTML = '<div class="w-idle">That reads as ' + esc(r.year) +
-        ', which has not happened yet. Check the four digits.</div>';
+    if (r.state !== 'ok') {
+      var typed = String(raw == null ? '' : raw).replace(/\D/g, ''), msg, more = '';
+      if (r.state === 'future') { msg = 'That reads as ' + r.year + ', which has not happened yet'; more = 'Check the four digits.'; }
+      else if (typed.length === 0) { msg = 'Type the last four digits'; more = 'The age appears here as you type.'; }
+      else if (typed.length < 4) { msg = 'Four digits needed'; more = 'Only three on the tire? It was made before 2000. Replace it before you drive on it.'; }
+      else { msg = 'That does not read as a date code'; more = 'The first two digits are the week, 01 to 53. The last two are the year.'; }
+      host.innerHTML = V.top('Tire age', 'Not yet', '', true) + V.say('', msg, more) + ageBar(null);
+      if (read) read.innerHTML = '';
+      V.done('', msg);
       paintHow(null);
       return;
     }
 
-    var rows = '';
-    // The question is "is this tire too old?", so that is the headline. The date is the detail.
-    rows += '<div class="w-total' + (r.win.cls === 'bad' ? ' bad' : '') + '"><span>Tire age: ' + esc(ageWords(r.whole)) + '</span><b>' + esc(r.win.value) +
-      '</b><small>Made the ' + esc(r.weekWord) + ' week of ' + esc(String(r.decoded.year)) + '.</small></div>';
-
-    rows += '<div class="v-row ' + r.win.cls + '"><div class="v-dot"></div><div class="v-txt">' +
-      '<b>What tire makers say</b><span>' + esc(r.win.note) + '</span></div>' +
-      '<div class="v-val">' + esc(ageWords(r.whole)) + '</div></div>';
-
-    rows += '<div class="w-disclaimer">This reads the date and nothing else. It does not judge the tire: tread depth, ' +
-      'cracking, bulges, repairs and how it was stored all matter as much as the number, and none of them are in four ' +
-      'digits. The age limits are Goodyear&#8217;s and Michelin&#8217;s, quoted in &#8220;What the age is for&#8221; below.</div>' +
-      '<p class="note-sm">See <a href="/guides/rv-tire-replacement">when to replace RV tires</a>, or <a href="/directory/">find a tire shop</a>.</p>';
-
-    host.innerHTML = rows;
-    if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'tire-date-code', page: location.pathname });
+    host.innerHTML = V.top(r.whole < 1 ? 'Your tire is' : 'Your tire is about', r.whole < 1 ? 'Under 1' : r.whole, r.whole <= 1 ? 'year old' : 'years old') +
+      V.say(r.win.cls || 'ok', r.win.value, r.win.note + ' Made the ' + r.weekWord + ' week of ' + r.decoded.year + '.') + ageBar(r.age);
+    if (read) read.innerHTML = '<div>Week<b>' + r.decoded.week + '</b>Around ' + new Date(r.decoded.year, 0, 1 + (r.decoded.week - 1) * 7).toLocaleString('en-US', { month: 'long' }) + '</div>' +
+      '<div>Year<b>' + r.decoded.year + '</b>From the last two</div>';
+    V.done(r.win.cls || 'ok', ageWords(r.whole) + ' old', r.win.value);
+    V.track('tire-date-code');
     paintHow(r);
   }
 

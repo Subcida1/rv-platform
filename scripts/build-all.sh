@@ -46,6 +46,9 @@ python3 scripts/build-manuals-pages.py
 step "build-brand-hub.py: the Forest River page"
 python3 scripts/build-brand-hub.py
 
+step "build-spec-page.py: the RV specs page"
+python3 scripts/build-spec-page.py
+
 step "sync-counts.py --nav-only: counts the nav and footer are built from"
 python3 scripts/sync-counts.py --nav-only
 

@@ -2387,6 +2387,362 @@
       "check": "http",
       "checked": "2026-12-21",
       "status": "verified"
+    },
+    {
+      "brand": "Trojan",
+      "host": "Trojan Battery",
+      "system": "power-and-electrical",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating"
+      ],
+      "title": "Trojan battery user guides",
+      "url": "https://www.trojanbattery.com/resources/guides-manuals-and-warranties",
+      "key": "battery type",
+      "covers": "deep-cycle batteries: the Trojan user's guide, AGM quick start guide, HydroLink watering guides and lithium guides",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Lithionics",
+      "host": "Lithionics",
+      "system": "power-and-electrical",
+      "kind": "library",
+      "doc_types": [
+        "installation"
+      ],
+      "title": "Lithionics installation manuals",
+      "url": "https://lithionics.com/lithionics-installation-guides-ul-approved/",
+      "key": "battery part number (GTX12V320A)",
+      "covers": "GTO and GTX lithium batteries, including the CS200 series",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Intellitec",
+      "host": "Intellitec",
+      "system": "power-and-electrical",
+      "kind": "library",
+      "doc_types": [
+        "installation",
+        "service-and-repair",
+        "wiring-diagram"
+      ],
+      "title": "Intellitec product document library",
+      "url": "https://intellitec.com/intellitec-product-document-library/",
+      "key": "Intellitec part number (53-00066-100)",
+      "covers": "battery disconnects, battery isolation (BIRD), battery control centers, climate and multiplex controls",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Parallax",
+      "host": "Parallax Power Supply",
+      "system": "power-and-electrical",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "wiring-diagram"
+      ],
+      "title": "Parallax and Magnetek archived tech documents",
+      "url": "https://parallaxpower.com/extras/archived-tech-docs/",
+      "key": "converter model (7300, 6300)",
+      "covers": "older converters: Parallax 555, 7300 and 7400 series, and Magnetek 700, 3200, 6300 to 6700 and 7200 series; the PDFs open from a web archive",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Kisae",
+      "host": "Kisae Technology",
+      "system": "power-and-electrical",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "spec-sheet"
+      ],
+      "title": "Kisae manuals and data sheets",
+      "url": "https://www.kisaepower.com/downloads/",
+      "key": "model number (IC122055, DMT1250)",
+      "covers": "inverters, inverter chargers, battery chargers, solar controllers and transfer switches",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "MaxxAir",
+      "host": "Airxcel",
+      "system": "heating-and-cooling",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "installation",
+        "parts-and-breakdown"
+      ],
+      "title": "MaxxAir document library",
+      "url": "https://library.maxxair.com/",
+      "key": "product name",
+      "covers": "MaxxFan roof vent fans and wall controls, MaxxAir vent covers and FanMate",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Micro-Air",
+      "host": "Micro-Air",
+      "system": "heating-and-cooling",
+      "kind": "library",
+      "doc_types": [
+        "installation",
+        "wiring-diagram"
+      ],
+      "title": "Micro-Air EasyStart installation manuals",
+      "url": "https://www.micro-air.com/kb-easystart/cat_installation.htm",
+      "key": "EasyStart model and air conditioner brand",
+      "covers": "EasyStart soft starters for RV roof air conditioners, with wiring diagrams by brand",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Mr. Heater",
+      "host": "Mr. Heater",
+      "system": "heating-and-cooling",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating"
+      ],
+      "title": "Mr. Heater Buddy heater manuals",
+      "url": "https://mrheater.com/pages/buddy-series-university",
+      "key": "heater model (MH9BX, MH18B)",
+      "covers": "Little Buddy, Portable Buddy, Hunting Buddy and Big Buddy portable propane heaters, owner's manuals",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Webasto",
+      "host": "Webasto",
+      "system": "heating-and-cooling",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating"
+      ],
+      "title": "Webasto heater operating manuals",
+      "url": "https://www.techwebasto.com/documentation/heater/operations-heater-techdocs.html",
+      "key": "heater model (Air Top 2000 STC)",
+      "covers": "diesel air and coolant heaters: operating manuals, altitude and maintenance sheets",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Propex",
+      "host": "Propex Heatsource",
+      "system": "heating-and-cooling",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "installation"
+      ],
+      "title": "Propex heater manuals",
+      "url": "https://propexheatsource.co.uk/support/",
+      "key": "heater model (HS2000, HS2800)",
+      "covers": "HS2000, HS2000E and HS2800 propane furnaces and the Malaga water heater, from the UK maker",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Atwood",
+      "host": "Dometic",
+      "system": "heating-and-cooling",
+      "kind": "document",
+      "doc_types": [
+        "installation"
+      ],
+      "title": "Atwood Hydro Flame 8500-IV furnace installation manual",
+      "url": "https://documents.dometic.com/documents/101116-atwood-hydro-flame-8500-iv",
+      "key": "furnace series",
+      "covers": "the Atwood Hydro Flame 8500-IV, now published by Dometic, which also holds other Atwood furnace documents",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "PrecisionTemp",
+      "host": "PrecisionTemp",
+      "system": "water-and-plumbing",
+      "kind": "library",
+      "doc_types": [
+        "installation",
+        "owner-and-operating",
+        "service-and-repair"
+      ],
+      "title": "PrecisionTemp water heater manuals",
+      "url": "https://precisiontemp.com/",
+      "key": "model (RV-550 EC, TwinTemp)",
+      "covers": "RV-550 tankless water heaters and TwinTemp combination heat, installation and service manuals",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "REMCO",
+      "host": "Remco Industries",
+      "system": "water-and-plumbing",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "installation"
+      ],
+      "title": "REMCO pump documentation",
+      "url": "https://remcoindustries.com/resources/documentation/",
+      "key": "pump series",
+      "covers": "the 3200 RV series water pump, operating and installation manual",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Atwood",
+      "host": "Dometic",
+      "system": "water-and-plumbing",
+      "kind": "document",
+      "doc_types": [
+        "parts-and-breakdown"
+      ],
+      "title": "Atwood LP gas water heater parts list, 6 and 10 gallon",
+      "url": "https://documents.dometic.com/documents/106077-atwood-lp-gas-standard-water-heater-6-and-10-gallon-excludes-xt-models",
+      "key": "tank size",
+      "covers": "standard 6 and 10 gallon Atwood gas water heaters, now published by Dometic; not the XT models",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "SeeLeveL",
+      "host": "Garnet Instruments",
+      "system": "sanitation-and-tanks",
+      "kind": "library",
+      "doc_types": [
+        "installation",
+        "wiring-diagram",
+        "spec-sheet"
+      ],
+      "title": "SeeLeveL tank monitor resource library",
+      "url": "https://www.garnetinstruments.com/holding-tanks-resource-library/",
+      "key": "monitor model (709-RVC, 709-BTP7)",
+      "covers": "SeeLeveL 709 and 708 tank monitors: manuals and wiring diagrams, with older models in an archive",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Separett",
+      "host": "Separett",
+      "system": "sanitation-and-tanks",
+      "kind": "library",
+      "doc_types": [
+        "owner-and-operating",
+        "installation"
+      ],
+      "title": "Separett user manuals",
+      "url": "https://separett.com/pages/user-manuals",
+      "key": "toilet model",
+      "covers": "Tiny, Villa and Extend urine-diverting waterless toilets",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Air Head",
+      "host": "Air Head",
+      "system": "sanitation-and-tanks",
+      "kind": "library",
+      "doc_types": [
+        "installation"
+      ],
+      "title": "Air Head installation guide",
+      "url": "https://airheadtoilet.com/installation/",
+      "key": "toilet model (Classic or Tejo)",
+      "covers": "Air Head composting toilets: a written installation guide and video",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Hopkins",
+      "host": "Hopkins Towing Solutions",
+      "system": "towing-and-running-gear",
+      "kind": "library",
+      "doc_types": [
+        "installation"
+      ],
+      "title": "Hopkins installation manual finder",
+      "url": "https://www.hopkinstowingsolutions.com/support/find_installation_manuals.html",
+      "key": "part number (47295)",
+      "covers": "Agility and Brake-Force brake controllers, wiring adapters and other towing electrical parts",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
+    },
+    {
+      "brand": "Kodiak",
+      "host": "Dexter",
+      "system": "towing-and-running-gear",
+      "kind": "library",
+      "doc_types": [
+        "installation"
+      ],
+      "title": "Kodiak disc brake instructions",
+      "url": "https://www.dextergroup.com/kodiak",
+      "key": "kit number",
+      "covers": "Kodiak trailer disc brakes: installation instructions, caliper clip sheet and a kit number guide",
+      "gate": "none",
+      "link_stability": "library_page_only",
+      "check": "http",
+      "checked": "2026-12-26",
+      "status": "verified"
     }
   ],
   "brands": [
@@ -15417,9 +15773,19 @@
       "checked": "2026-09-21"
     },
     {
+      "source": "NHTSA equipment recalls",
+      "section": "appliances",
+      "what": "Pick the Equipment tab and search the maker of the fridge, water heater, furnace or hitch. Results cover the brand in general, so match your model and serial number to the notice.",
+      "url": "https://www.nhtsa.gov/recalls#equipment",
+      "keyed_by": "equipment brand",
+      "gate": "none",
+      "status": "verified",
+      "checked": "2026-12-26"
+    },
+    {
       "source": "US Consumer Product Safety Commission",
       "section": "appliances",
-      "what": "Recalls for the appliances that go into an RV. A fridge, a water heater, a generator and a portable heater are consumer products first, and CPSC covers them separately from the vehicle.",
+      "what": "Recalls for consumer products, including household fridges, microwaves and ranges fitted in an RV, and portable generators and heaters.",
       "url": "https://www.cpsc.gov/Recalls",
       "keyed_by": "product",
       "gate": "none",

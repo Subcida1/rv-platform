@@ -1,0 +1,32 @@
+/* The model spec tables on /manuals/rv-specs. Phone first: the floorplan name stays put
+   while the figures slide sideways. */
+.rs-types{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:var(--space-1)}
+.rs-types .chip{flex:0 0 auto;white-space:nowrap;min-height:44px}
+#rs-list{margin-top:var(--space-4)}
+.rs-line{scroll-margin-top:96px;border-top:1px solid var(--border)}
+.rs-line>summary{position:relative;cursor:pointer;list-style:none;min-height:56px;padding:var(--space-3) var(--space-7) var(--space-3) var(--space-4)}
+.rs-line>summary::-webkit-details-marker{display:none}
+.rs-line>summary:hover{background:var(--tint-bg)}
+.rs-line>summary::after{content:"";position:absolute;right:24px;top:22px;width:8px;height:8px;border-right:2px solid var(--text-3);border-bottom:2px solid var(--text-3);transform:rotate(45deg)}
+.rs-line[open]>summary::after{transform:rotate(225deg);top:27px}
+.rs-line h3{margin:0;font-size:var(--fs-lg);font-weight:700;color:var(--text)}
+.rs-small{display:block;margin:0;font-size:var(--fs-sm);color:var(--text-2)}
+.rs-line>.rs-small{max-width:720px;padding:var(--space-2) var(--space-4)}
+.rs-line>.rs-small:last-child{padding-bottom:var(--space-4)}
+/* A long table scrolls inside its own box, so its headings stay in view. */
+.rs-line .table-scroll{max-height:75vh;overflow:auto}
+.rs-table thead th{position:sticky;top:0;z-index:1}
+@media print{.rs-line .table-scroll{max-height:none}}
+.rs-table{width:100%;border-collapse:separate;border-spacing:0;font-size:var(--fs-sm);font-variant-numeric:tabular-nums}
+.rs-table th,.rs-table td{padding:0 var(--space-3);height:44px;text-align:left;white-space:nowrap;border-bottom:1px solid var(--border);color:var(--text)}
+.rs-line:first-of-type{border-top:0}
+.rs-table thead th{min-width:64px;padding-top:var(--space-2);padding-bottom:var(--space-2);white-space:normal;vertical-align:bottom;line-height:1.25;font-size:var(--fs-xs);font-weight:700;color:var(--text-2);background:var(--tint-bg)}
+.rs-table th:first-child{position:sticky;left:0;z-index:1;padding-left:var(--space-4);background:var(--surface);border-right:1px solid var(--border-2)}
+.rs-table thead th:first-child{z-index:2;background:var(--tint-bg)}
+.rs-table tbody th a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.rs-table small{font-weight:400;color:var(--text-2)}
+.rs-table tbody tr:hover>*{background:var(--tint-bg)}
+.rs-line [hidden],#rs-list [hidden]{display:none}
+.rs-key{max-width:720px;margin:0;padding-left:var(--space-5)}
+.rs-key li{margin-bottom:var(--space-2);color:var(--text-2)}
+.rs-key b{color:var(--text)}

@@ -26,9 +26,8 @@
    the flat figure, which errs toward safety; the prose explains it).
 
    ONE SOURCE OF TRUTH. compute() is pure (no DOM) and returns every
-   number the page shows. The two live echo lines and the answer panel
-   are both built from that one result, so the line under a control and
-   the answer row can never disagree.
+   number the page shows. The total in pounds is that load times the
+   roof: the length the reader set by ROOF_WIDTH.
    ============================================================ */
 (function () {
  'use strict';
@@ -41,11 +40,14 @@
     3 lb/ft2 when light and dry to 21 lb/ft2 when wet and heavy. 21 / 12 = 1.75 per inch, the top of
     the range the depth result now shows next to Keystone's settled figure. */
  var PER_IN_WET = 21 / 12;
+ var PER_IN_DRY = 3 / 12;   // the light end of the same FEMA range
+ var ROOF_WIDTH = 8;        // feet: an assumption, said on the page. RVs run 8 to 8.5 wide
  var JAYCO_IN = 8;          // Jayco's towable manual: 8 inches or more of snow is excessive, a depth and not a weight
  var MAX_DEPTH = 120;       // inches: an entry check, a deeper figure is a typo
  var UNDER_MAX = 90;        // percent: at or under this, the load is safely inside the rating
  var AT_MAX = 100;          // percent: at or under this, it is at the edge of it
 
+ var V = window.RVViz;
  function $(id) { return document.getElementById(id); }
  function num(v) {
    if (v === null || v === undefined) return null;
@@ -54,19 +56,9 @@
    var n = parseFloat(s);
    return isNaN(n) ? null : n;
  }
- function fmt(n, dp) {
-   var d = (dp === undefined) ? 1 : dp;
-   return Number(n).toFixed(d);
- }
- function esc(s) {
-   return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
-     .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
- }
-
  /* THE ONE PURE FUNCTION. Reads the four raw values (as the DOM would give them, strings and
     all), names its basis, works out the load, and (when a rating is present) the comparison.
-    Never touches the DOM, so the headless test can call it directly and the echoes and the
-    answer row share it. */
+    Never touches the DOM, so the headless test can call it directly. */
  function compute(inp) {
    inp = inp || {};
    var mode = (inp.mode === 'water') ? 'water' : 'depth';
@@ -114,172 +106,87 @@
    return out;
  }
 
- /* THE LIVE ECHO UNDER THE SNOW CONTROL, from the same result the answer panel reads. Empty
-    (and CSS-hidden) until there is enough input to compute, so it never shows a line about
-    nothing. */
- function echoSnow(r) {
-   if (!r || !r.valid) return '';
-   return fmt(r.qty, 1) + ' ' + r.unit + ' works out to about ' + fmt(r.load) + ' lb/ft\u00b2 on the roof.';
- }
+ function lb(perFt, feet) { return V.f(Math.round(perFt * feet * ROOF_WIDTH / 50) * 50); }
 
- /* THE LIVE ECHO UNDER THE RATING CONTROL. With no rating it prints the comparison for scale,
-    in Keystone's own terms, so the reader still gets a number to judge against. Silent while
-    there is no load to compare. */
- function echoRating(r) {
-   if (!r || !r.valid) return '';
-   if (r.rating !== null) {
-     var word = r.verdict === 'UNDER THE RATING' ? 'inside it'
-       : (r.verdict === 'AT THE RATING' ? 'at the edge of it' : 'over it');
-     return 'That load is ' + r.shown + ' percent of your ' + fmt(r.rating) + ' lb/ft\u00b2 rating, ' + word + '.';
-   }
-   return 'No rating entered. For scale, that load is ' + r.shownRef + ' percent of the 30 lb/ft\u00b2 ' +
-     'Keystone states for about two feet of snow.';
+ function notYet(head, text) {
+   V.done('', head);
+   return '<div class="vz-two"><div>' + V.top('On your roof', 'Not yet', '', true) + V.say('', head, text) + '</div>' + V.snow(0) + '</div>';
  }
 
  function update() {
    var host = $('snow-result');
-   var snowLive = $('snow-live');
-   var ratingLive = $('rating-live');
-
-   var modeEl = $('mode');
-   var mode = (modeEl && modeEl.value === 'water') ? 'water' : 'depth';
-   var depthEl = $('depth'), weEl = $('we'), ratingEl = $('rating');
-
-   var r = compute({
-     mode: mode,
-     depth: depthEl ? depthEl.value : '',
-     we: weEl ? weEl.value : '',
-     rating: ratingEl ? ratingEl.value : ''
-   });
-
-   // The echoes, printed with textContent so no markup can leak. Set first, always, so a mode
-   // switch clears a stale sentence.
-   if (snowLive) snowLive.textContent = echoSnow(r);
-   if (ratingLive) ratingLive.textContent = echoRating(r);
-
    if (!host) return;
+   var val = function (id) { var el = $(id); return el ? el.value : ''; };
+   var mode = val('mode') === 'water' ? 'water' : 'depth', water = mode === 'water';
+   var r = compute({ mode: mode, depth: val('depth'), we: val('we'), rating: val('rating') });
 
    if (!r.valid) {
-     var qtyEl = mode === 'water' ? weEl : depthEl;
-     if (qtyEl && String(qtyEl.value || '').trim() !== '') {
-       var tooDeep = mode === 'depth' && r.qty !== null && r.qty > MAX_DEPTH;
-       host.innerHTML = '<div class="w-idle">' + (tooDeep
-         ? 'Check the depth. Enter ' + MAX_DEPTH + ' inches or less.'
-         : (mode === 'water' ? 'Water equivalent' : 'Snow depth') + ' has to be a number of inches above zero.') + '</div>';
-       return;
-     }
-     host.innerHTML = '<div class="w-idle">Enter how deep the snow is on the roof and the load appears here.<br>' +
-       '<span>Everything recomputes as you type. No button.</span></div>';
+     var raw = String(val(water ? 'we' : 'depth')).trim();
+     host.innerHTML = raw === '' ? notYet(water ? 'Enter the water equivalent' : 'Enter how deep the snow is', 'The weight appears here as you type.')
+       : !water && r.qty > MAX_DEPTH ? notYet('Check the depth', 'Enter ' + MAX_DEPTH + ' inches or less.')
+       : notYet((water ? 'Water equivalent' : 'Snow depth') + ' has to be a number of inches above zero');
+     if ($('snow-how')) $('snow-how').innerHTML = '';
      return;
    }
 
-   var rows = '';
-
-   // The headline: the load, then the verdict against a rating if one was given.
+   var feet = V.clamp(num(val('len')) || 28, 5, 60);
+   var worst = r.wetLoad !== null ? r.wetLoad : r.load, cls, head, text;
    if (r.rating !== null) {
-     var note = r.cls === 'ok'
-       ? 'That is ' + r.shown + ' percent of the ' + fmt(r.rating) + ' lb/ft\u00b2 you entered. Watch it if more snow is forecast.'
-       : r.cls === 'warn'
-         ? 'That is ' + r.shown + ' percent of the rating you entered, at the edge of it rather than safely inside it.'
-         : 'That is ' + r.shown + ' percent of the ' + fmt(r.rating) + ' lb/ft\u00b2 you entered. Clear the snow.';
-     rows += '<div class="w-overall ' + r.cls + '"><span>What is on your roof</span><b>' + esc(r.verdict) + '</b>' +
-       '<small>' + esc(note) + '</small></div>';
+     // The worse of the two readings decides: settled snow, or the same depth soaked.
+     var most = Math.max(r.shown, r.wetShown || 0);
+     cls = most > AT_MAX ? 'bad' : most > UNDER_MAX ? 'warn' : 'ok';
+     head = cls === 'bad' ? 'Clear the snow' : cls === 'warn' ? 'Clear it soon' : 'Inside your roof\'s rating';
+     text = 'That is ' + r.shown + ' percent of the ' + V.f(r.rating, 1) + ' lb/ft&sup2; you entered.' +
+       (r.wetShown !== null ? ' If the snow is wet, it is ' + r.wetShown + ' percent.' : '') + (cls === 'ok' ? ' Watch it if more snow is coming.' : '');
    } else {
      // No rating: plain advice against the only two roof figures makers publish, never called the reader's own.
-     var worst = r.wetLoad !== null ? r.wetLoad : r.load;
-     var step = worst > REF_RATING ? ['bad', 'Clear the snow'] : (worst > REF_LOW || (r.mode === 'depth' && r.qty >= JAYCO_IN) ? ['warn', 'Clear it soon'] : ['ok', 'Lighter load so far']);
-     rows += '<div class="w-overall ' + step[0] + '"><span>What to do</span><b>' + step[1] + '</b><small>' +
-       (r.wetLoad !== null ? 'This could weigh up to ' + fmt(worst) + ' lb/ft\u00b2 if the snow is wet. ' : '') +
-       'Two makers publish a roof figure: ' + REF_RATING + ' lb/ft\u00b2 from Keystone and ' + REF_LOW + ' from Boxabl. ' +
-       'Jayco calls ' + JAYCO_IN + ' inches of snow or more excessive. ' +
-       'Yours may be built for less, so with no rating in your manual, clear snow early. ' +
-       '<a href="/tools/snow-load#clear">How to clear it safely</a>.</small></div>';
+     cls = worst > REF_RATING ? 'bad' : (worst > REF_LOW || (!water && r.qty >= JAYCO_IN)) ? 'warn' : 'ok';
+     head = cls === 'bad' ? 'Clear the snow' : cls === 'warn' ? 'Clear it soon' : 'Lighter load so far';
+     text = 'Yours may be built for less than the limits below, so with no rating in your manual, clear snow early.';
    }
+   if (cls !== 'ok') text += ' <a href="/tools/snow-load#clear">How to clear it safely</a>.';
 
-   rows += '<div class="w-total"><span>Load carried</span><b>' + fmt(r.load) + ' lb/ft&#178;</b>' +
-     '<small>' + esc(fmt(r.qty, 1) + ' ' + r.unit) + ', for a flat roof. A sloped one carries slightly less.</small></div>';
+   var limits = r.rating !== null ? [[r.rating, 'Your roof ' + V.f(r.rating, 1)]] : [[REF_LOW, String(REF_LOW)], [REF_RATING, String(REF_RATING)]];
+   var last = limits[limits.length - 1][0], mx = Math.max(worst, last) * (r.rating !== null ? 1.4 : 1.18);
+   var bar = function (name, v) {
+     var k = v > last ? 'bad' : v > limits[0][0] || (r.rating !== null && v > last * UNDER_MAX / 100) ? 'warn' : '';
+     return '<div class="r ' + k + '"><span>' + name + '<small>' + V.f(v, 1) + ' lb/ft&sup2;</small></span><div class="t"><i style="width:' + (v / mx * 100).toFixed(1) + '%"></i></div></div>';
+   };
+   host.innerHTML = '<div' + (water ? '' : ' class="vz-two"') + '><div>' + V.top('Your roof is holding about', lb(r.load, feet), 'lb') +
+     '<p class="sz-say">' + (r.wetLoad !== null ? 'Up to <strong>' + lb(r.wetLoad, feet) + ' lb</strong> if the snow is wet. ' : '') + 'That is the whole roof, ' + V.f(feet, 1) + ' feet long and about ' + ROOF_WIDTH + ' wide.</p>' +
+     V.say(cls, head, text) + '</div>' + (water ? '' : V.snow(r.qty)) + '</div>' +
+     '<p class="vz-cap">' + V.f(r.qty, 1) + ' ' + (water ? r.unit : (r.qty === 1 ? 'inch' : 'inches') + ' of snow, by the kind of snow') + '</p>' +
+     '<div class="vz-hbar"><div class="lims">' + limits.map(function (l) { return '<u style="left:' + (l[0] / mx * 100).toFixed(1) + '%"><span>' + l[1] + '</span></u>'; }).join('') + '</div>' +
+     (water ? bar('Your snow', r.load) : bar('Dry, fluffy', r.qty * PER_IN_DRY) + bar('Settled', r.load) + bar('Wet, heavy', r.wetLoad)) + '</div>' +
+     '<p class="note-sm">' + (r.rating !== null ? 'Dashed line: the rating you typed.'
+       : 'Dashed lines: the roof limits two makers publish, in pounds per square foot. Boxabl says ' + REF_LOW + ', Keystone says ' + REF_RATING + '. Jayco calls ' + JAYCO_IN + ' inches of snow or more excessive.') + '</p>';
 
-   // Dec 18, 2026: the wet-snow end of the range, in depth mode, so one settled figure never
-   // reads as the whole answer. Marked warn when wet snow would put the roof at or over the rating.
-   if (r.wetLoad !== null) {
-     var wetCls = (r.wetShown !== null && r.wetShown > UNDER_MAX) ? 'warn' : 'ok';
-     var wetTxt = 'If the snow is wet and heavy, or rain fell on it, the same depth can weigh about ' + fmt(r.wetLoad) +
-       ' lb/ft\u00b2, the top of FEMA\'s range for fresh snow.' +
-       (r.wetShown !== null ? ' That is ' + r.wetShown + ' percent of your rating' +
-         (r.wetShown > AT_MAX ? ': over it, so clear the roof.' : (r.wetShown > UNDER_MAX ? ': at the edge of it.' : '.')) : '');
-     rows += '<div class="v-row ' + wetCls + '"><div class="v-dot"></div><div class="v-txt"><b>If it is wet snow</b>' +
-       '<span>' + esc(wetTxt) + '</span></div>' +
-       '<div class="v-val">' + fmt(r.wetLoad) + ' lb/ft&#178;</div></div>';
-   }
-
-   // The reader's own rating, when there is one.
-   if (r.rating !== null) {
-     rows += '<div class="v-row ' + r.cls + '"><div class="v-dot"></div><div class="v-txt"><b>Against your rating</b>' +
-       '<span>' + fmt(r.rating) + ' lb/ft&#178; from your maker.</span></div>' +
-       '<div class="v-val">' + r.shown + '%</div></div>';
-   }
-
-   // The basis line: where the load came from, in the reader's terms.
-   var basisNote = (r.mode === 'water')
-     ? 'Measured water equivalent, at the Weather Service figure of 5.2 pounds per square foot for each inch of water.'
-     : 'Depth bridged to weight by Keystone, which rates its towable roofs at 30 pounds per square foot and states that as about two feet of snow. 30 over 24 is 1.25 pounds per square foot for every inch.';
-   rows += '<div class="v-row ok"><div class="v-dot"></div><div class="v-txt"><b>What you entered</b>' +
-     '<span>' + esc(basisNote) + '</span></div>' +
-     '<div class="v-val">' + esc(fmt(r.qty, 2) + ' ' + (r.mode === 'water' ? 'in of water' : 'in of snow')) + '</div></div>';
-
-   // ONE derived line, everything else folded away.
-   rows += '<details class="w-how"><summary>How this is figured</summary>' +
-     '<p class="note-sm">Basis: ' + (r.mode === 'water'
-       ? 'the water equivalent you gave, times the Weather Service figure of ' + fmt(PER_IN_WE) + ' lb/ft&#178; per inch of water.'
-       : 'the snow depth you gave, times Keystone\'s ' + fmt(PER_IN_DEPTH) + ' lb/ft&#178; per inch of settled snow (30 lb/ft&#178; stated as about two feet).') + '</p>' +
-     '<p class="note-sm">Load: ' + fmt(r.qty, 2) + ' ' + (r.mode === 'water' ? 'inch of water' : 'inch of snow') +
-       ' x ' + fmt(r.perIn) + ' = ' + fmt(r.load) + ' lb/ft&#178;.</p>' +
-     (r.rating !== null
-       ? '<p class="note-sm">Against your rating: ' + fmt(r.load) + ' / ' + fmt(r.rating) + ' = ' + r.shown +
-         ' percent, which is ' + esc(r.verdict) + ' (under ' + UNDER_MAX + ' percent is inside it).</p>'
-       : '<p class="note-sm">No rating was entered. For scale, ' + fmt(r.load) + ' / ' + REF_RATING + ' = ' +
-         r.shownRef + ' percent of Keystone\'s stated 30 lb/ft&#178;.</p>') +
-     '<p class="note-sm">Every figure is for a flat roof. A sloped roof carries less, by the cosine of the pitch, ' +
-       'so the flat number is the safe direction.</p>' +
-     '</details>';
-
-   rows += '<div class="w-disclaimer">A rough estimate in the Weather Service\'s own words. The depth figure assumes settled snow: fresh powder weighs less and wet snow weighs more, so treat this as the middle of the range rather than the top of it.</div>';
-
-   host.innerHTML = rows;
-
-   if (window.RV && window.RV.track) {
-     window.RV.track('tool_result', { tool: 'snow-load', page: location.pathname });
-   }
- }
-
- /* The segmented input-mode control: Snow depth / Water equivalent. Wire by our own ids and a
-    hidden input the math reads, marking exactly one button. Mirrors the solar tool's idiom. */
- function applyMode(next) {
-   var depthField = $('depth-field'), weField = $('we-field');
-   var bd = $('mode-depth'), bw = $('mode-we'), hidden = $('mode');
-   var isWater = (next === 'water');
-   if (depthField) depthField.hidden = isWater;
-   if (weField) weField.hidden = !isWater;
-   if (hidden) hidden.value = isWater ? 'water' : 'depth';
-   if (bd) { bd.className = 'seg-opt' + (isWater ? '' : ' is-on'); bd.setAttribute('aria-checked', String(!isWater)); }
-   if (bw) { bw.className = 'seg-opt' + (isWater ? ' is-on' : ''); bw.setAttribute('aria-checked', String(isWater)); }
-   update();
+   if ($('snow-how')) $('snow-how').innerHTML = '<p class="note-sm">' + (water
+     ? V.f(r.qty, 2) + ' ' + r.unit + ' x ' + PER_IN_WE + ', the Weather Service\'s pounds per square foot for each inch of water, = ' + V.f(r.load, 1) + ' lb/ft&sup2;.'
+     : 'Settled: ' + V.f(r.qty, 2) + ' ' + r.unit + ' x ' + PER_IN_DEPTH + ' = ' + V.f(r.load, 1) + ' lb/ft&sup2;. Keystone rates its towable roofs at 30 pounds per square foot and calls that about two feet of snow, which is 1.25 for each inch. Dry and wet are the two ends of FEMA\'s range for fresh snow, 3 to 21 pounds per square foot for each foot.') + '</p>' +
+     '<p class="note-sm">Total: ' + V.f(r.load, 1) + ' x ' + V.f(feet, 1) + ' feet x ' + ROOF_WIDTH + ' feet, rounded to the nearest 50 pounds.</p>' +
+     '<p class="note-sm">Every figure is for a flat roof. A sloped one carries slightly less, so the flat number is the safe direction. This is a rough estimate, not a structural check.</p>';
+   V.done(cls, head, lb(r.load, feet) + ' lb');
+   V.track('snow-load');
  }
 
  function init() {
-   var ids = ['depth', 'we', 'rating'];
-   ids.forEach(function (id) {
+   ['depth', 'we', 'rating', 'len'].forEach(function (id) {
      var el = $(id);
      if (el) el.addEventListener('input', update);
    });
-   var bd = $('mode-depth'), bw = $('mode-we');
-   if (bd) bd.addEventListener('click', function () { applyMode('depth'); });
-   if (bw) bw.addEventListener('click', function () { applyMode('water'); });
+   // Depth or water equivalent: one box at a time, so a stale number in the other never counts.
+   var mode = $('mode');
+   if (mode) mode.addEventListener('change', function () {
+     $('depth-field').hidden = mode.value === 'water';
+     $('we-field').hidden = mode.value !== 'water';
+     update();
+   });
 
    window.RVSnowLoad = {
      PER_IN_DEPTH: PER_IN_DEPTH, PER_IN_WE: PER_IN_WE, REF_RATING: REF_RATING,
      UNDER_MAX: UNDER_MAX, AT_MAX: AT_MAX,
-     num: num, compute: compute, PER_IN_WET: PER_IN_WET, MAX_DEPTH: MAX_DEPTH, echoSnow: echoSnow, echoRating: echoRating
+     num: num, compute: compute, PER_IN_WET: PER_IN_WET, MAX_DEPTH: MAX_DEPTH
    };
    // Back-compat alias: anything still reading window.RVSnow keeps working.
    window.RVSnow = window.RVSnowLoad;

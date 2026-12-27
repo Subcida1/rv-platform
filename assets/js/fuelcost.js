@@ -10,12 +10,11 @@
    RANGE (Camper Smarts, article updated September 2026), so the
    headline IS that range; the tool never headlines a bare
    midpoint taken from a spread.
- - No default that changes the answer. The type select opens on
-   an empty option, so a visitor who never chose a type is never
-   handed a Class C figure as though it were theirs. With no MPG
-   source at all the tool refuses, and says which thing is missing.
- - Inputs are ordered by fidelity: the visitor's own measured MPG
-   is field one, and the type preset is the helper underneath it.
+ - The page opens on an example trip so the road has something to
+   draw, and it says "example" until the reader sets their own miles
+   (T, 2026-12-26). With no MPG source at all the tool still refuses,
+   and says which thing is missing.
+ - The visitor's own measured MPG always wins over the RV type.
  - The ends of a published range are named by what they are, not
    called best and worst, because a range is not a bound. Real
    trips land outside it.
@@ -85,16 +84,18 @@
  /* What the price field is called once a type is known. The page
     holds no prices; this only names the fuel the reader is buying. */
  var FUEL_LABEL = {
-   'classa-gas':   'Gasoline price, dollars per gallon',
-   'classa-diesel':'Diesel price, dollars per gallon',
-   'classc-gas':   'Gasoline price, dollars per gallon',
-   'classc-diesel':'Diesel price, dollars per gallon',
-   'classb':       'Gasoline or diesel price, dollars per gallon',
-   'trailer':      'Fuel price for your tow vehicle, dollars per gallon',
-   'fifth':        'Fuel price for your tow vehicle, dollars per gallon'
+   'classa-gas':   'Gasoline price',
+   'classa-diesel':'Diesel price',
+   'classc-gas':   'Gasoline price',
+   'classc-diesel':'Diesel price',
+   'classb':       'Fuel price',
+   'trailer':      'Your tow vehicle\'s fuel price',
+   'fifth':        'Your tow vehicle\'s fuel price'
  };
+ /* Which drawing each type drives down the road. */
+ var PICTURE = { 'classa-gas': 'a', 'classa-diesel': 'a', 'classc-gas': 'c', 'classc-diesel': 'c', 'classb': 'b', 'trailer': 'trailer', 'fifth': 'fifth' };
  var TOWED = { 'trailer': true, 'fifth': true };
- var NO_TYPE_LABEL = 'Fuel price, dollars per gallon';
+ var NO_TYPE_LABEL = 'Fuel price';
 
  /* Entry sanity checks, not claims about RVs. One place, so the
     page and the test quote the same numbers. */
@@ -105,6 +106,7 @@
     page's own sentence about it has to change with it. */
  var RESERVE_FRACTION = 0.25;
 
+ var V = window.RVViz;
  function $(id) { return document.getElementById(id); }
  function num(id) {
    var el = $(id);
@@ -121,16 +123,8 @@
  function whole(n) {
    return (Math.abs(n - Math.round(n)) < 0.05) ? String(Math.round(n)) : fmt(n, 1);
  }
- function esc(s) {
-   return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
-     .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
- }
- function money(n) {
-   return '$' + Math.round(n).toLocaleString('en-US');
- }
- function milesText(n) {
-   return Math.round(n).toLocaleString('en-US');
- }
+ function money(n) { return V.usd(n); }
+ function milesText(n) { return V.f(Math.round(n)); }
 
  /* ------------------------------------------------------------
     THE ARITHMETIC. One function, called by the live page and by
@@ -204,15 +198,8 @@
  }
 
  function stopsText(low, high) {
-   if (low === high) return (low === 0 ? 'none' : String(low));
-   return low + ' to ' + high;
- }
-
- function row(kind, title, line, value) {
-   return '<div class="v-row ' + kind + '"><div class="v-dot"></div>' +
-     '<div class="v-txt"><b>' + esc(title) + '</b>' +
-     (line ? '<span>' + esc(line) + '</span>' : '') + '</div>' +
-     '<div class="v-val">' + esc(value == null ? '' : value) + '</div></div>';
+   if (low === high) return low === 0 ? 'No stops' : low + (low === 1 ? ' stop' : ' stops');
+   return low + ' to ' + high + ' stops';
  }
 
  /* The live lines under the MPG fields: the number a preset
@@ -250,6 +237,25 @@
    note.style.display = text ? '' : 'none';
  }
 
+ function notYet(head, text) {
+   V.done('', head);
+   return V.top('Fuel for this trip', 'Not yet', '', true) + V.say('', head, text);
+ }
+
+ /* The road: the RV at the start, a pump at each stop, the flag at the end. Pumps stand at the
+    thirsty end, the most stops the trip can need. Past 12 they shrink to dots. */
+ function road(r, miles, type) {
+   var stops = r.stopsHigh || 0, pumps = '';
+   for (var i = 1; i <= Math.min(stops, 40); i++) {
+     var x = V.clamp(r.rangeLow * i / miles, 0, 1).toFixed(3);
+     pumps += '<div class="st" style="left:calc(75px + (100% - 120px)*' + x + ')">' +
+       (stops <= 12 ? V.PUMP : '<svg viewBox="0 0 34 46"><circle cx="17" cy="40" r="5" fill="var(--bt-red)"/></svg>') +
+       (stops <= 5 ? V.f(r.rangeLow * i) : '&#160;') + '</div>';
+   }
+   return '<div class="vz-road" role="img" aria-label="' + (r.usable ? stopsText(r.stopsLow, r.stopsHigh) + ' on ' : '') + V.f(miles) + ' miles"><div class="lane"></div>' + pumps +
+     V.rv(PICTURE[type] || 'a', 'veh') + '<div class="beg">Start</div><div class="end">' + V.FLAG + V.f(miles) + ' mi</div></div>';
+ }
+
  function update() {
    var host = $('fuel-result');
    if (!host) return;
@@ -261,98 +267,46 @@
    var typeEl = $('f-type');
    var type = typeEl ? typeEl.value : '';
    var range = RANGES[type] || null;
-   var hasOwn = (own !== null && own > 0);
+   var typed = function (id) { var el = $(id); return !!el && String(el.value || '').trim() !== ''; };
 
-   syncAux(type, range, own, hasOwn);
+   /* An RV type the reader never picked says nothing about their own figure. */
+   syncAux(type, V.isExample('f-type') && own > 0 ? null : range, own, own !== null && own > 0);
 
    var r = calc(miles, price, own, type, tank);
    if (!r.ok) {
-     if (r.reason === 'bounds') {
-       host.innerHTML = '<div class="w-idle">Check the miles per gallon. ' +
-         'Enter a number between ' + MPG_MIN + ' and ' + MPG_MAX + '.</div>';
-     } else if (r.reason === 'tank_bounds') {
-       host.innerHTML = '<div class="w-idle">Check the fuel tank size. ' +
-         'Enter gallons between ' + TANK_MIN + ' and ' + TANK_MAX + '.</div>';
-     } else if (r.reason === 'mpg') {
-       var mpgEl = $('f-mpg');
-       host.innerHTML = mpgEl && String(mpgEl.value || '').trim() !== ''
-         ? '<div class="w-idle">Miles per gallon has to be a number above zero.</div>'
-         : '<div class="w-idle">Enter your own miles per gallon, or pick your RV type, ' +
-           'so there is a figure to price the trip with.</div>';
-     } else {
-       /* A typed entry that cannot be used is named; otherwise name what is absent. */
-       var bad = '';
-       var typed = function (id) { var el = $(id); return !!el && String(el.value || '').trim() !== ''; };
-       if (typed('f-distance') && !(miles > 0)) bad = 'Total miles has to be a number above zero.';
-       else if (typed('f-price') && !(price > 0)) bad = 'Fuel price has to be a number above zero.';
-       if (bad) { host.innerHTML = '<div class="w-idle">' + bad + '</div>'; return; }
+     if (r.reason === 'bounds') host.innerHTML = notYet('Check the miles per gallon', 'Enter a number between ' + MPG_MIN + ' and ' + MPG_MAX + '.');
+     else if (r.reason === 'tank_bounds') host.innerHTML = notYet('Check the fuel tank size', 'Enter gallons between ' + TANK_MIN + ' and ' + TANK_MAX + '.');
+     else if (r.reason === 'mpg') host.innerHTML = typed('f-mpg') ? notYet('Miles per gallon has to be a number above zero')
+       : notYet('Pick what you are driving', 'Or type your own miles per gallon.');
+     /* A typed entry that cannot be used is named; otherwise name what is absent. */
+     else if (typed('f-distance') && !(miles > 0)) host.innerHTML = notYet('Miles has to be a number above zero');
+     else if (typed('f-price') && !(price > 0)) host.innerHTML = notYet('Fuel price has to be a number above zero');
+     else {
        var need = [];
        if (!(miles > 0)) need.push('the miles');
        if (!(price > 0)) need.push('the fuel price');
-       host.innerHTML = '<div class="w-idle">Add ' + esc(need.join(' and ')) +
-         ' to see the estimate.<br><span>Everything recomputes as you type. No button.</span></div>';
+       host.innerHTML = notYet('Add ' + need.join(' and '));
      }
      return;
    }
 
-   var typeName = TYPE_PHRASE[type] || 'your RV type';
-   var priceStr = '$' + fmt(price, 2);
-   var rows = '';
-   var headline, second;
+   var perGal = ' gallons at $' + fmt(price, 2) + '.';
+   var figure = r.isRange ? money(r.low) + ' to ' + money(r.high) : money(r.high);
+   /* The budget line is the top of the printed range, never a padded figure of its own. */
+   var html = V.top('Fuel for this trip', figure) + (r.isRange
+     ? V.say('ok', 'Budget ' + money(r.high), 'That is ' + whole(r.lo) + ' miles per gallon, the thirsty end of what is typical for ' + TYPE_PHRASE[type] + '. ' + milesText(r.galLow) + ' to ' + milesText(r.galHigh) + perGal)
+     : V.say('ok', 'At your ' + whole(r.lo) + ' miles per gallon', milesText(r.galHigh) + perGal)) + road(r, miles, type);
 
-   if (r.isRange) {
-     headline = money(r.low) + ' to ' + money(r.high);
-     second = 'An estimate for ' + milesText(miles) + ' miles at ' + priceStr +
-       ' a gallon, on the ' + whole(r.lo) + ' to ' + whole(r.hi) +
-       ' miles per gallon that is typical for ' + typeName +
-       '. Enter your own MPG for a single figure.';
-   } else {
-     headline = money(r.high);
-     second = 'An estimate for ' + milesText(miles) + ' miles at ' + priceStr +
-       ' a gallon and your ' + fmt(r.lo, 1) +
-       ' miles per gallon. Speed, wind, hills and load move the real figure.';
-   }
-
-   rows += '<div class="w-total"><span>Trip fuel estimate</span><b>' + headline +
-     '</b><small>' + esc(second) + '</small></div>';
-
-   /* Row order follows weight: the end to budget on, then gallons. The
-      efficient end needs no row, because the low number of the headline
-      IS it. */
-   if (r.isRange) {
-     rows += row('ok', 'High end of the range, the figure to budget for',
-       'At ' + fmt(r.lo, 1) + ' MPG, the thirsty end of the typical range for ' + typeName +
-       '. Real trips can land outside this range.',
-       money(r.high));
-   }
-
-   if (r.isRange) {
-     rows += row('ok', 'Gallons the trip takes', '',
-       fmt(r.galLow, 0) + ' to ' + fmt(r.galHigh, 0) + ' gallons');
-   } else {
-     rows += row('ok', 'Gallons the trip takes', '', fmt(r.galHigh, 0) + ' gallons');
-   }
-
-   /* The fuel stop block: the RV-only answer, and the reason to come
-      back. Only when the reader gave a tank size, because the page will
-      not guess one. */
+   /* The fuel stop block: only when the reader gave a tank size, because the page will not guess one. */
    if (r.stopCost !== undefined) {
-     var betweenStops = money(r.rangeLow) === money(r.rangeHigh) ? 'about ' + milesText(r.rangeHigh) + ' miles'
-       : milesText(r.rangeLow) + ' to ' + milesText(r.rangeHigh) + ' miles';
-     rows += row('warn', 'Fuel stops on the way',
-       'Planned with a quarter tank in reserve. One stop buys about ' +
-       fmt(r.usable, 0) + ' gallons, about ' + money(r.stopCost) + '.',
-       stopsText(r.stopsLow, r.stopsHigh));
-     rows += row('ok', 'Miles between stops',
-       'On a ' + fmt(r.tank, 0) + ' gallon tank, with the reserve left in it.',
-       betweenStops);
+     html += '<div class="vz-two"><div><p class="vz-cap">' + stopsText(r.stopsLow, r.stopsHigh) + (r.stopsHigh ? ', about ' + money(r.stopCost) + ' each' : '') + '</p><p class="sz-say">' +
+       (r.stopsHigh ? 'Every ' + (r.isRange ? milesText(r.rangeLow) + ' to ' + milesText(r.rangeHigh) : milesText(r.rangeLow)) + ' miles.' + (r.isRange ? ' The pumps on the road are at the thirsty end.' : '')
+         : 'One tank gets you there with a quarter left.') +
+       '</p></div><div class="vz-tank"><p class="vz-cap">Your ' + whole(r.tank) + ' gallon tank</p><div class="bt-shell"><div class="bt-fill" style="width:75%"><i style="width:100%">Burn ' + milesText(r.usable) + ' gal, then fill up</i></div><div class="bt-keep">Keep a quarter</div></div></div></div>';
    }
-
-   rows += '<div class="w-disclaimer">Estimates from the numbers you entered. ' +
-     'Your own measured MPG beats any preset, and the pump is the source of truth.</div>';
-
-   host.innerHTML = rows;
-   if (window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'fuel-cost', page: location.pathname });
+   host.innerHTML = html + '<p class="note-sm">Driving fuel only. Speed, wind, hills and load move the real figure.</p>';
+   V.done('ok', r.isRange ? 'Fuel for this trip, budget the high end' : 'Fuel for this trip', figure);
+   V.track('fuel-cost');
  }
 
  ['f-distance', 'f-mpg', 'f-price', 'f-tank'].forEach(function (id) {
@@ -393,7 +347,7 @@
    var o = readStore();
    KEEP.forEach(function (id) {
      var el = $(id);
-     if (el && o[id] != null) el.value = o[id];
+     if (el && o[id] != null) { el.value = o[id]; V.mine(id); }
    });
  }
  KEEP.forEach(function (id) {

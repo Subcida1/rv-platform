@@ -8,6 +8,10 @@
   <meta name="description" content="Free RV tire pressure calculator. Type your scale weights and tire size and get the cold pressure for each axle from Goodyear's load and inflation table.">
   <link rel="stylesheet" href="assets/css/style.css?v=1a0fc972">
   <link rel="stylesheet" href="assets/css/app.css?v=af99c07d">
+  <link rel="stylesheet" href="assets/css/solar.css?v=fcc090c9">
+  <link rel="stylesheet" href="assets/css/battery.css?v=ef769433">
+  <link rel="stylesheet" href="assets/css/shore.css?v=3001273c">
+  <link rel="stylesheet" href="assets/css/viz.css?v=a1e660a7">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -26,7 +30,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RV Tire Pressure by Load: Cold PSI From Your Scale Weights">
 <meta name="twitter:description" content="Free RV tire pressure calculator. Type your scale weights and tire size and get the cold pressure for each axle from Goodyear's load and inflation table.">
-<script type="application/ld+json">{"dateModified":"2026-12-25","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Tire Pressure by Load Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/tire-pressure-by-load", "description": "Free RV tire pressure calculator. Type your scale weights and tire size and get the cold pressure for each axle from Goodyear's load and inflation table.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
+<script type="application/ld+json">{"dateModified":"2026-12-26","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Tire Pressure by Load Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/tire-pressure-by-load", "description": "Free RV tire pressure calculator. Type your scale weights and tire size and get the cold pressure for each axle from Goodyear's load and inflation table.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -49,90 +53,87 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  
 <main id="main">
  <div class="wrap page-intro">
-  <h1 class="lg">RV tire pressure by load</h1>
-  <p class="lede wide">Type your scale weights and your tire size to get the cold tire pressure for each axle, read from the tire maker's load and inflation table.</p>
+  <h1 class="lg">How much air do my RV tires need?</h1>
+  <p class="lede wide">Type what the scale said at each wheel. The chart shows how much your tire can carry at each pressure, from the tire maker's own table.</p>
  </div>
 
  <div class="sec pad-30">
   <div class="wrap">
-   <div class="wc-layout">
-    <form class="wc-form" id="tpl-form" novalidate>
-     <p class="note-sm mb-10">The answer appears as you type. Nothing you type leaves this page.</p>
-
-     <div class="panel panel-24">
-      <h2 class="form-legend">Your tires</h2>
-      <div class="form-row">
-       <div class="field">
-        <label for="tpl-size">Tire size</label>
-        <select id="tpl-size" aria-describedby="tpl-size-help">
-         <option value="">Pick the size on the sidewall</option>
-        </select>
+  <form id="tpl-form" novalidate>
+  <div class="sz bt sp vz" id="vz">
+    <div class="bt-grid">
+     <section class="sz-card bt-ans" id="vz-top" tabindex="-1" aria-label="Your answer">
+      <p class="vz-ex" id="tpl-ex">Example tire and weights. Set your own tire, then type your number in every weight box.</p>
+      <div id="tpl-results"><div class="vz-two"><div><div class="sz-num"><p>Every tire, checked cold</p><b>65</b> <span>psi</span></div><p class="sp-say ok"><b>Your tires can carry it</b>At this pressure every tire has at least 10 percent to spare.</p><p class="note-sm">The lighter axle needs only 60. 65 suits every axle. Never above 80 psi on this tire, or the limit on your wheels or valve stems if that is lower. <b>If your RV's tire sticker shows a higher pressure, use the sticker's.</b></p><p class="note-sm">For an ST225/75R15 tire, load range E.</p></div><div><div><p class="vz-cap">What one tire can carry at each pressure (psi)</p><div class="vz-chart" role="img" aria-label="What one tire can carry at each pressure (psi). Your tire carries 2,300 pounds and needs 65 psi."><i class="low" data-t="65 psi" style="height:47.7%"></i><i class="low" data-t="65 psi" style="height:53.3%"></i><i class="low" data-t="65 psi" style="height:58.7%"></i><i class="low" data-t="65 psi" style="height:62.7%"></i><i class="low" data-t="65 psi" style="height:67.3%"></i><i class="low" data-t="65 psi" style="height:71.7%"></i><i class="low" data-t="65 psi" style="height:75.7%"></i><i class="low" data-t="65 psi" style="height:79.3%"></i><i class="pick" data-t="65 psi" style="height:84.7%"></i><i class="" data-t="65 psi" style="height:87.3%"></i><i class="" data-t="65 psi" style="height:90.7%"></i><i class="" data-t="65 psi" style="height:94.3%"></i><u class="" style="bottom:76.7%"><span>Your tire carries 2,300 lb</span></u></div><div class="vz-x"><span>25</span><span>30</span><span>35</span><span>40</span><span>45</span><span>50</span><span>55</span><span>60</span><span>65</span><span>70</span><span>75</span><span>80</span></div></div><div class="sz-key"><span class="low"><i></i>Too low for your RV</span><span><i></i>Use this</span><span class="soft"><i></i>Also strong enough</span></div></div></div></div>
+      <p class="vz-live" id="vz-live" aria-live="polite"></p>
+     </section>
+     <div class="bt-col">
+      <section class="sz-card">
+       <h2 class="form-legend">What are you driving?</h2>
+       <input type="hidden" id="tpl-kind" value="tt">
+       <div class="bt-picks" role="group" aria-label="What are you driving?">
+        <button type="button" class="bt-pick" data-set="tpl-kind" data-v="tt" aria-pressed="true"><svg viewBox="0 4 260 102" aria-hidden="true"><path class="rvl" d="M118 86h36"/><path class="rvb" d="M6 28q0-8 8-8h92q14 6 14 30v28q0 8-8 8H14q-8 0-8-8z"/><path class="rvs" d="M7 62h113v9H7z"/><rect class="rvg" x="16" y="32" width="26" height="18" rx="4"/><rect class="rvg" x="50" y="32" width="18" height="18" rx="4"/><rect class="rvb" x="78" y="30" width="18" height="50" rx="3"/><circle class="rvt" cx="50" cy="94" r="9"/><circle class="rvh" cx="50" cy="94" r="4.32"/><circle class="rvt" cx="71" cy="94" r="9"/><circle class="rvh" cx="71" cy="94" r="4.32"/><path class="rvb" d="M150 72h38l10-22h26l12 21 16 4q3 1 3 5v13h-105z"/><path class="rvg" d="M194 69l7-14h8v14zM213 55h9l8 14h-17z"/><circle class="rvt" cx="172" cy="94" r="10"/><circle class="rvh" cx="172" cy="94" r="4.8"/><circle class="rvt" cx="234" cy="94" r="10"/><circle class="rvh" cx="234" cy="94" r="4.8"/></svg>Trailer</button>
+        <button type="button" class="bt-pick" data-set="tpl-kind" data-v="mh" aria-pressed="false"><svg viewBox="0 4 260 102" aria-hidden="true"><path class="rvb" d="M22 24q0-10 10-10h174q18 0 22 18l8 44q2 14-10 14H32q-10 0-10-10z"/><path class="rvs" d="M23 62h211l2 10H23z"/><path class="rvg" d="M200 24h8q8 0 11 10l6 22h-25z"/><rect class="rvg" x="38" y="28" width="34" height="20" rx="4"/><rect class="rvg" x="82" y="28" width="24" height="20" rx="4"/><rect class="rvg" x="150" y="28" width="30" height="20" rx="4"/><rect class="rvb" x="118" y="26" width="20" height="58" rx="3"/><circle class="rvt" cx="66" cy="92" r="12"/><circle class="rvh" cx="66" cy="92" r="5.76"/><circle class="rvt" cx="196" cy="92" r="12"/><circle class="rvh" cx="196" cy="92" r="5.76"/></svg>Motorhome</button>
        </div>
-       <div class="field">
-        <label for="tpl-range">Load range</label>
-        <select id="tpl-range" aria-describedby="tpl-range-help" disabled>
-         <option value="">Pick a size first</option>
-        </select>
-       </div>
-      </div>
-      <p class="hint" id="tpl-size-help">Read both off the sidewall, for example ST225/75R15 and LOAD RANGE E. Trailer, light truck and motorhome sizes are here. Size not listed? See <a href="/tools/tire-pressure-by-load#not-listed">what to do when your size is not listed</a>.</p>
-      <div class="form-row">
-       <div class="field">
-        <label for="tpl-placard" id="tpl-placard-label">Pressure on the RV's tire sticker (psi)</label>
-        <input type="text" id="tpl-placard" inputmode="numeric" autocomplete="off" placeholder="Leave blank if you can't find it" aria-describedby="tpl-placard-help">
-       </div>
-       <div class="field" id="tpl-placard2-wrap" hidden>
-        <label for="tpl-placard2">Rear pressure on the RV's tire sticker (psi)</label>
-        <input type="text" id="tpl-placard2" inputmode="numeric" autocomplete="off" placeholder="Leave blank if you can't find it" aria-describedby="tpl-placard-help">
-       </div>
-      </div>
-      <p class="hint" id="tpl-placard-help">On the RV, by the entry door, the driver's seat or the tongue. The answer never goes below it.</p>
+      </section>
+      <section class="sz-card">
+       <h2 class="form-legend">What does your tire say?</h2>
+       <p class="note-sm">Both are molded into the side of the tire.</p>
+       <div id="tpl-sidewall"><svg class="vz-side" viewBox="0 0 460 190" aria-hidden="true"><defs><path id="tpl-arc" d="M58 200A172 136 0 0 1 402 200"/></defs><path d="M2 190A232 214 0 0 1 458 190z" fill="var(--vz-tire)" stroke="var(--text)" stroke-width="2"/><path d="M12 176A226 200 0 0 1 448 176" fill="none" stroke="#6b7985" stroke-width="7" stroke-dasharray="13 8"/><path d="M116 190A114 92 0 0 1 344 190z" fill="#c5ced3" stroke="#0f172a" stroke-width="2"/><path d="M168 190A62 46 0 0 1 292 190z" fill="#8b979f"/><text class="on-tire" font-size="28" text-anchor="middle"><textPath href="#tpl-arc" startOffset="50%"><tspan class="yl">ST225/75R15</tspan>&#160;&#160;LOAD RANGE <tspan class="bl">E</tspan></textPath></text></svg></div>
+       <label class="sz-lab" for="tpl-size">Tire size</label>
+       <select id="tpl-size"><optgroup label="Trailer tires (ST)"><option value="st205-75r14">ST205/75R14</option><option value="st215-75r14">ST215/75R14</option><option value="st205-75r15">ST205/75R15</option><option value="st225-75r15" selected>ST225/75R15</option><option value="st235-80r16">ST235/80R16</option><option value="st235-85r16">ST235/85R16</option><option value="st255-85r16">ST255/85R16</option></optgroup><optgroup label="Light truck tires (LT)"><option value="lt235-85r16">LT235/85R16</option></optgroup></select>
+       <p class="sz-lab" id="tpl-range-label">Load range</p>
+       <input type="hidden" id="tpl-range" value="">
+       <div class="vz-pills" id="tpl-ranges" role="group" aria-labelledby="tpl-range-label"><button type="button" data-set="tpl-range" data-v="C" aria-pressed="false">C<small>Up to 50 psi</small></button><button type="button" data-set="tpl-range" data-v="D" aria-pressed="false">D<small>Up to 65 psi</small></button><button type="button" data-set="tpl-range" data-v="E" aria-pressed="true">E<small>Up to 80 psi</small></button></div>
+       <p class="note-sm">Size not listed? See <a href="/tools/tire-pressure-by-load#not-listed">what to do when your size is not listed</a>.</p>
+      </section>
+      <section class="sz-card">
+       <h2 class="form-legend">What does the RV's tire sticker say?</h2>
+       <p class="note-sm">On the RV, by the entry door, the driver's seat or the tongue. The answer never goes below it.</p>
+        <div class="vz-line"><label for="tpl-placard"><span id="tpl-placard-label">Pressure on the sticker</span><small>Leave blank if you can't find it</small></label><span class="vz-in"><input id="tpl-placard" type="text" inputmode="numeric" autocomplete="off" value="">psi</span></div>
+        <div class="vz-line" id="tpl-placard2-wrap" hidden><label for="tpl-placard2">Rear pressure</label><span class="vz-in"><input id="tpl-placard2" type="text" inputmode="numeric" autocomplete="off" value="">psi</span></div>
+      </section>
      </div>
-
-     <div class="panel panel-24">
-      <h2 class="form-legend" id="tpl-method-label">Your scale weights</h2>
-      <div role="radiogroup" aria-labelledby="tpl-method-label" aria-describedby="tpl-method-help">
-       <label class="check-field"><input type="radio" name="tpl-method" value="wheels" checked> Each wheel position, left and right of each axle (best)</label>
-       <label class="check-field"><input type="radio" name="tpl-method" value="axle"> Each axle</label>
-       <label class="check-field" id="tpl-method-group"><input type="radio" name="tpl-method" value="group"> All axles together</label>
-      </div>
-      <p class="hint" id="tpl-method-help"></p>
-      <div class="form-row">
-       <div class="field">
-        <label for="tpl-axles">Number of axles</label>
-        <select id="tpl-axles"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select>
+     <div class="bt-col">
+      <section class="sz-card">
+       <h2 class="form-legend">What did the scale say?</h2>
+       <p class="note-sm">Pounds, loaded the way you travel. Weighing each side of each axle is best.</p>
+       <input type="hidden" id="tpl-method" value="wheels">
+       <div class="vz-pills" role="group" aria-label="How you weighed it">
+        <button type="button" data-set="tpl-method" data-v="wheels" aria-pressed="true">Each side</button>
+        <button type="button" data-set="tpl-method" data-v="axle" aria-pressed="false">Each axle</button>
+        <button type="button" id="tpl-method-group" data-set="tpl-method" data-v="group" aria-pressed="false">All axles together</button>
        </div>
-       <div class="field" id="tpl-group-wrap" hidden>
-        <label for="tpl-group">Total on all axles (lb)</label>
-        <input type="text" id="tpl-group" inputmode="numeric" autocomplete="off" placeholder="9200">
+       <p class="sz-lab" id="tpl-axles-label">Number of axles</p>
+       <input type="hidden" id="tpl-axles" value="2">
+       <div class="vz-pills" role="group" aria-labelledby="tpl-axles-label">
+        <button type="button" data-set="tpl-axles" data-v="1" aria-pressed="false">1</button>
+        <button type="button" data-set="tpl-axles" data-v="2" aria-pressed="true">2</button>
+        <button type="button" data-set="tpl-axles" data-v="3" aria-pressed="false">3</button>
        </div>
-      </div>
-      <div id="tpl-dual-wrap" hidden>
-       <label class="check-field"><input type="checkbox" id="tpl-dual"> Two tires on each side (duals)</label>
-      </div>
-      <div id="tpl-axle-fields"></div>
+        <div class="vz-line" id="tpl-group-wrap" hidden><label for="tpl-group">Total on all axles</label><span class="vz-in"><input id="tpl-group" type="text" inputmode="numeric" autocomplete="off" value="">lb</span></div>
+       <div id="tpl-dual-wrap" hidden><label class="check-field"><input type="checkbox" id="tpl-dual"> Two tires on each side (duals)</label></div>
+       <span class="vz-front">Front</span>
+       <div id="tpl-axle-fields"><div class="vz-top tt"><div class="hitch"></div><div class="frame"><div class="body"></div><div class="rows"><div class="ax" id="tpl-ax0"><div class="l"><input type="text" inputmode="numeric" autocomplete="off" id="tpl-l0" data-axle="0" data-side="left" aria-label="Front axle, left side, pounds" placeholder="lb" value="2050"><span class="w"></span></div><div class="m">Front axle<b id="tpl-p0"></b></div><div><span class="w"></span><input type="text" inputmode="numeric" autocomplete="off" id="tpl-r0" data-axle="0" data-side="right" aria-label="Front axle, right side, pounds" placeholder="lb" value="2300"></div></div><div class="ax" id="tpl-ax1"><div class="l"><input type="text" inputmode="numeric" autocomplete="off" id="tpl-l1" data-axle="1" data-side="left" aria-label="Back axle, left side, pounds" placeholder="lb" value="2100"><span class="w"></span></div><div class="m">Back axle<b id="tpl-p1"></b></div><div><span class="w"></span><input type="text" inputmode="numeric" autocomplete="off" id="tpl-r1" data-axle="1" data-side="right" aria-label="Back axle, right side, pounds" placeholder="lb" value="2150"></div></div></div></div></div></div>
+       <p class="note-sm" id="tpl-method-help"></p>
+      </section>
+      <section class="sz-card">
+       <h2 class="form-legend">Safety margin</h2>
+       <p class="note-sm">Extra capacity on top of the weight. 10 percent covers water, gear and food you add after weighing.</p>
+       <select id="tpl-margin" aria-label="Safety margin">
+        <option value="0">None</option>
+        <option value="10" selected>10 percent</option>
+        <option value="15">15 percent</option>
+        <option value="20">20 percent</option>
+       </select>
+      </section>
+      <p class="note-sm">Nothing you type leaves this browser. Check how old these tires are with the <a href="/tools/tire-date-code">tire date code decoder</a>, or <a href="/directory/">find a tire shop</a>.</p>
+      <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
      </div>
-
-     <details class="w-how">
-      <summary>Change the safety margin</summary>
-      <div class="form-row">
-       <div class="field">
-        <label for="tpl-margin">Safety margin</label>
-        <select id="tpl-margin" aria-describedby="tpl-margin-help">
-         <option value="0">None</option>
-         <option value="10" selected>10 percent</option>
-         <option value="15">15 percent</option>
-         <option value="20">20 percent</option>
-        </select>
-        <span class="hint" id="tpl-margin-help">Extra capacity on top of the weight. 10 percent covers water, gear and food you add after weighing.</span>
-       </div>
-      </div>
-     </details>
-    </form>
-
-    <div class="wc-out" id="tpl-results" aria-live="polite"><div class="w-idle">Pick your tire and type the weights, and the cold pressure for each axle appears here.</div></div>
-<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
+    </div>
+    <button type="button" class="sz-bar" id="vz-bar" hidden></button>
    </div>
+  </form>
   </div>
  </div>
 
@@ -182,7 +183,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     </ul>
    </div>
 
-   <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 25, 2026.</p>
+   <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 26, 2026.</p>
 
   </div>
  </div>
@@ -192,7 +193,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <script src="assets/js/app.js?v=be3f12e2"></script>
 <div id="site-footer" role="contentinfo"><!-- footer:start --><a class="to-top" href="/tools/tire-pressure-by-load#top" onclick="return RV.toTop()">Back to top</a><div class="foot-top"><div class="wrap"><div class="foot-grid"><div class="foot-brand"><a class="logo foot-logo" href="/"><img class="logo-word" src="/assets/img/brand/lockup-960.png?v=66e21c21" alt="OriginRV" width="960" height="270"></a><p>Every mile of the RV life, one toolkit.</p></div><div class="foot-col"><p class="foot-h"><span class="foot-h-t">Tools</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-tools" onclick="RV.toggleFoot(this)">Tools<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-tools"><a href="/tools/fuel-cost">Fuel cost calculator</a><a href="/tools/watts-to-amps">Watts to amps</a><a href="/tools/solar-sizing">Solar sizing</a><a href="/tools/battery-runtime">Battery runtime</a><a href="/tools/weight-calculator">Weight &amp; towing</a><a href="/tools/rv-loan">RV loan</a><a href="/tools/rv-recall-lookup">Recall lookup</a><a href="/tools/tire-date-code">Tire date code</a><a href="/tools/">All 18 tools</a></div></div><div class="foot-col"><p class="foot-h"><span class="foot-h-t">Guides</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-guides" onclick="RV.toggleFoot(this)">Guides<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-guides"><a href="/guides/">All guides</a><a href="/guides/#electrical-and-charging">Electrical and charging</a><a href="/guides/#heat-cool-and-appliances">Heating, cooling and appliances</a><a href="/guides/#water-and-plumbing">Water and plumbing</a><a href="/guides/#body-slides-and-jacks">Body, slides and jacks</a><a href="/guides/#tires-towing-and-weight">Tires, towing and weight</a><a href="/guides/#winter-storage">Winter storage</a></div></div><div class="foot-col foot-dir"><p class="foot-h"><span class="foot-h-t">Directory</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-directory" onclick="RV.toggleFoot(this)">Directory<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-directory"><a href="/directory/">Find RV service</a><a href="/directory/#claim">Add your business</a><a href="/directory/#seed">What a listing carries</a></div></div><div class="foot-col"><p class="foot-h"><span class="foot-h-t">Manuals</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-manuals" onclick="RV.toggleFoot(this)">Manuals<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-manuals"><a href="/manuals/">All RV manuals</a><a href="/manuals/brands">Owner manuals by brand</a><a href="/manuals/recalls">Recalls and bulletins</a><a href="/manuals/power-and-electrical">Electrical manuals</a><a href="/manuals/towing-and-running-gear">Towing manuals</a><a href="/manuals/kitchen-and-appliances">Kitchen manuals</a></div></div><div class="foot-col foot-co"><p class="foot-h"><span class="foot-h-t">Company</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-company" onclick="RV.toggleFoot(this)">Company<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-company"><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></div></div></div></div><div class="wrap foot-bottom"><span>© 2026 OriginRV. All rights reserved.</span><span class="foot-credit">Third-party photographs appear under the licenses credited beside each one, resized for display.</span><span class="legal"><a href="/">Home</a><a href="/directory/">Directory</a><a href="/guides/">Guides</a><a href="/privacy">Privacy</a></span></div></div><!-- footer:end --></div>
 <script src="assets/js/site.js?v=738d7183"></script>
-<script src="assets/js/tirepressure.js?v=2a9b2c7f"></script>
+<script src="assets/js/viz.js?v=559005f5"></script>
+<script src="assets/js/tirepressure.js?v=c1b9a2f3"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
