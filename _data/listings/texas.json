@@ -658,34 +658,45 @@
     },
     {
       "n": "Roving Rooster",
-      "c": "Amarillo",
+      "c": "Lubbock",
       "p": "(337) 515-1281",
       "u": "https://www.rovingroosterrv.com/",
-      "t": "mobile",
+      "t": "center",
       "e": false,
       "r": false,
-      "d": "Mobile RV repair and maintenance company based in Amarillo that comes to the customer's location instead of asking for a shop visit. Listed services include air conditioning, roofs, appliances, fiberglass and wheel bearings, plus an RV delivery option. The site names a service radius of 100 miles around Amarillo.",
+      "d": "Roving Rooster RV Maintenance and Repair is an RV repair shop on North I-27 in Lubbock that serves a 40-mile radius. It works on motorhomes, fifth wheels, travel trailers and toy haulers. Services include air conditioners, roof repair and maintenance, furnaces, refrigerators, plumbing, winterizing and general maintenance.",
       "g": [
-        "mobile"
+        "rv repair shop"
       ],
-      "base": "Amarillo",
+      "base": "Lubbock",
       "areas": [
-        "Amarillo"
+        "Lubbock",
+        "Slaton",
+        "Wolfforth",
+        "Shallowater",
+        "Idalou",
+        "Abernathy",
+        "Tahoka",
+        "Littlefield",
+        "Ralls",
+        "Crosbyton",
+        "Hale Center",
+        "Petersburg"
       ],
-      "region": "within 100 miles of Amarillo, TX",
-      "spec": "RV Delivery* *Within 100 miles of Amarillo, TX",
+      "region": "within 40 miles of Lubbock, TX",
+      "spec": null,
       "evidence": {
         "checked": "https://www.rovingroosterrv.com/",
         "phone_quote": "(337) 515-1281",
         "coverage_quotes": [
-          "Specializing in mobile services, we bring expert care directly to your location ... *Within 100 miles of Amarillo, TX"
+          "Our shop sits on North I-27 in Lubbock.",
+          "Serving a 40-mile radius around Lubbock"
         ],
-        "type_quote": "We come to you, providing hassle-free RV repair and maintenance right where you are.",
+        "type_quote": "Roving Rooster RV is a Lubbock shop that plans service around those conditions.",
         "emergency_quote": null,
         "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Get in touch with us today to let us know how we can help you! ROVING ROOSTER We come to you, providing hassle-free RV repair and maintenance right where you are."
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5908,33 +5919,6 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Lone Star RV Service Center is located just 13 minutes west of I-35 on Highway 190 (I-14) at Harker Heights, TX."
-        ]
-      }
-    },
-    {
-      "n": "Gilley Mobile RV Service LLC",
-      "c": "Bastrop, TX",
-      "p": "512-574-1901",
-      "u": "https://gilleymobilervservice.com/",
-      "t": "mobile",
-      "e": false,
-      "r": false,
-      "d": "Mobile RV repair business offering premium on-site service to customers who would rather not bring their RV in, working weekends and covering Michigan and Texas. As mobile RV technicians it repairs Class A, B and C motorhomes (RV portion only) and towables including fifth wheels and travel trailers. It does not service solar systems, motorized brakes, transmissions, engines, tires, generators or major body repairs, nor roof, wall, floor or holding tank replacements.",
-      "g": [
-        "mobile",
-        "rv repair"
-      ],
-      "base": "Bastrop",
-      "areas": [],
-      "region": "Austin, TX",
-      "spec": "mobile RV repair",
-      "evidence": {
-        "phone_quote": "for Mobile RV Repair Services - call 512-574-1901",
-        "type_quote": "As mobile RV technicians, we do mobile RV repair on Class A, Class B, and Class C motorhomes (RV portion only) and towables including fifth wheels and travel trailers.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "coverage_quotes": [
-          "We offer a premium mobile RV service."
         ]
       }
     },

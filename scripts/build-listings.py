@@ -456,7 +456,8 @@ def _join(parts, oxford=False):
 # defensible fact about the state -- none state a sourced statistic, because none need one. Any
 # state without an entry keeps the generic lede. Keyed by the two-letter code `data["state"]`.
 STATE_INTRO = {
-    "HI": "Hawaii is an island chain, so RVing here is short coastal hauls and camper vans, not long Interstate treks. ",
+    "HI": "Hawaii is an island chain, so RVing here is short coastal hauls and camper vans, not long Interstate treks. "
+          "Every business listed here is on Oahu; we have found none on the other islands yet. ",
     "DE": "Delaware is small -- under a hundred miles long -- but its beach towns pack a real summer RV season. ",
     "RI": "Rhode Island is the smallest state, and its whole coast is a short drive, so its RV crowd is mostly local and seasonal. ",
     "VT": "Vermont's Green Mountains mean winding roads and a short, cold-shoulder RV season. ",
@@ -750,7 +751,8 @@ def schema_text(data, slug):
     if c["center"]:
         desc_parts.append("service centers")
         about_parts.append("RV service centers")
-    if c["road"]:
+    # A repair shop is not roadside help, so at least one of them has to travel (2026-12-26).
+    if any(r.get("r") and r["t"] != "center" for r in rows):
         desc_parts.append("roadside help")
         about_parts.append("roadside providers")
     about = ("Directory of RV repair in %s: %s." % (state, _join(about_parts, oxford=True)))
@@ -1158,6 +1160,12 @@ def build(kind):
                           lambda m: m.group(1) + esc(stuck_answer(data)) + m.group(2), text,
                           count=1, flags=re.S)
         assert n == 1, "%s: no FAQ for an RV that will not move" % slug
+
+        # The search description is written by hand, so check it against the rows: five states whose
+        # only roadside rows are shops still promised "emergency roadside help" on 2026-12-26.
+        if not any(r.get("r") and r["t"] != "center" for r in data["listings"]):
+            head = re.search(r'<meta name="description" content="([^"]*)"', text).group(1)
+            assert "roadside" not in head, "%s: description promises roadside help" % slug
 
         # THE MONEY QUERY, ON EVERY STATE PAGE. "mobile rv repair near me" is the site's
         # nearest page-one ranking (position 13.2) and the state pages are where a local

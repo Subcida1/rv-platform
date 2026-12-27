@@ -21,7 +21,7 @@ window.RV_LISTINGS_ND = [
    "mobile tech"
   ],  "base": "williston",  "areas": [
    "williston"
-  ],  "region": null,  "spec": null,  "reg": "west-nd",  "id": "biz-2eee0a3938"
+  ],  "region": null,  "spec": "The team also travels in season, including to Mesa, Arizona. Ask where they are when you call.",  "reg": "west-nd",  "id": "biz-2eee0a3938"
  },
  {  "n": "Rugby Homes & RV Center",  "c": "Rugby, ND",  "p": "(701) 776-5878",  "u": "https://www.rugbyhomesandrvcenter.com/rv-repair-rugby-williston-fargo-north-dakota-service/",  "t": "center",  "e": false,  "r": false,  "d": "Rugby Homes & RV Center has an RV service department in Rugby, North Dakota, with a second service location in Williston. The site says its factory-trained technicians work on all makes and models regardless of where they were purchased and lists appliance repair, rubber roof installation, fiberglass repair, electrical diagnosis, metal replacement and hitch installation.",  "g": [
    "service center"

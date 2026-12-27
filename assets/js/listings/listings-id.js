@@ -217,14 +217,14 @@ window.RV_LISTINGS_ID = [
    "boise",
    "caldwell",
    "wendell"
-  ],  "region": "southern Idaho",  "spec": "shop only, no mobile",  "reg": "treasure-valley",  "id": "biz-69c9ccd3e2"
+  ],  "region": "southern Idaho",  "spec": "Shop only, no mobile service",  "reg": "treasure-valley",  "id": "biz-69c9ccd3e2"
  },
  {  "n": "MNM Unlimited",  "c": "Idaho Falls, ID",  "p": "(208) 241-3425",  "u": "https://www.mnmunlimited.com/",  "t": "center",  "e": false,  "r": false,  "d": "MNM Unlimited is an RV service and repair shop in Idaho Falls. The site lists plumbing and electrical work, collision damage repair, heating and air conditioning, winterizing and de-winterizing, leak and roof repair, appliance repair and replacement, fiberglass, gel coat and paint, and solar and satellite work. Repairs are done at the Idaho Falls shop on West 33rd North.",  "g": [
    "RV repair",
    "collision",
    "body work",
    "appliance repair"
-  ],  "base": "idaho falls",  "areas": [],  "region": null,  "spec": "shop only, no mobile",  "reg": "eastern-id",  "id": "biz-cfa48113ed"
+  ],  "base": "idaho falls",  "areas": [],  "region": null,  "spec": "Shop only, no mobile service",  "reg": "eastern-id",  "id": "biz-cfa48113ed"
  },
  {  "n": "Austin RV, LLC",  "c": "Blackfoot, ID",  "p": "(208) 680-1524",  "u": "https://www.austinrvrepairs.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Austin RV, LLC is a mobile RV repair and inspection business based in Blackfoot serving southeastern Idaho. It comes to the customer's location for repairs and offers certified warranty repairs, and its technicians hold RVTAA and NRVIA certifications. The site names Blackfoot, Idaho Falls, Pocatello, Shelley, Rigby, Rexburg, Driggs, Salmon, Twin Falls, Boise and many other Idaho towns, and the business also works RV rallies and winters in Arizona.",  "g": [
    "mobile tech",
@@ -369,7 +369,7 @@ window.RV_LISTINGS_ID = [
    "dealer service"
   ],  "base": "eden",  "areas": [
    "twin falls"
-  ],  "region": null,  "spec": "shop only, no mobile",  "reg": "magic-valley",  "id": "biz-a37e2d0a27"
+  ],  "region": null,  "spec": "Shop only, no mobile service",  "reg": "magic-valley",  "id": "biz-a37e2d0a27"
  },
  {  "n": "Travelland RV Sales & Service",  "c": "Lewiston, ID",  "p": "(208) 746-0559",  "u": "https://www.travelland-rv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Travelland RV Sales & Service is a family-owned RV dealer and service center in Lewiston, in business since 1983. Its service department repairs plumbing, electrical systems, roofing, walls, flooring, slide outs, awnings and generators, installs solar and battery systems, and handles insurance and warranty claims. The business also advertises mobile service.",  "g": [
    "RV repair",

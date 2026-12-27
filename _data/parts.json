@@ -287,7 +287,7 @@
         {
           "id": "safety-chains",
           "n": "Safety chains",
-          "aka": "breakaway chains",
+          "aka": "tow chains",
           "does": "two chains from the trailer tongue crossed under the coupler and hooked to the truck, catching the tongue if it comes loose",
           "fails": [
             "wrong length",

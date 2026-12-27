@@ -158,7 +158,7 @@ window.RV_LISTINGS_IN = [
  },
  {  "n": "Mobile RV Repair Solutions",  "c": "Southern Indiana",  "p": "(772) 788-3242",  "u": "https://www.mobilervrepairsolutions.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV Repair Solutions brings nationally certified mobile RV repair to campsites, driveways and roadside across Southern Indiana. It services air conditioners, furnaces, refrigerators, water heaters and generators. The owner is NRVTA trained and certified and has over 20 years in sales and service.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Southern Indiana",  "spec": null,  "reg": "southern-in",  "id": "biz-6485aa88a6"
+  ],  "base": null,  "areas": [],  "region": "Southern Indiana",  "spec": "In Naples, Florida, from October 15, 2026 to April 15, 2027.",  "reg": "southern-in",  "seen": "Dec 2026",  "id": "biz-6485aa88a6"
  },
  {  "n": "SRT Mobile RV Repair",  "c": "Clinton, IN",  "p": "(812) 241-8369",  "u": "https://shaun1penland.wixsite.com/srtmobilervrepair",  "t": "mobile",  "e": false,  "r": false,  "d": "SRT Mobile RV Repair is an on-site RV repair company based in Clinton, Indiana, serving Wabash and surrounding areas. It specializes in RV slide out floor replacements, roofing repairs and replacements, and welding. Depending on the weather and time of year, almost every service it offers can be done at the customer's driveway.",  "g": [
    "mobile tech"

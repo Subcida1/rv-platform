@@ -649,7 +649,7 @@ window.RV_LISTINGS_WA = [
    "sammamish",
    "renton",
    "maple valley"
-  ],  "region": "Seattle and Puget Sound",  "spec": "Mobile RV repair and solar",  "reg": "puget-sound",  "id": "biz-56f8206d57"
+  ],  "region": "Seattle and Puget Sound",  "spec": "In Quartzsite, Arizona, for winter 2026 to 2027. Back in the Issaquah area in spring.",  "reg": "puget-sound",  "seen": "Dec 2026",  "id": "biz-56f8206d57"
  },
  {  "n": "Olympic RV",  "c": "Kitsap County, WA",  "p": "360-516-8146",  "u": "https://www.olympic-rv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair and upgrade service in Kitsap County with RVIA and RVDA certified technicians. Olympic RV handles diagnostics, service repairs, and RV system upgrades from carpentry to chassis, plumbing, lighting and electrical.",  "g": [
    "mobile rv repair",

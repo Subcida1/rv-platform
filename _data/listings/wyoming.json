@@ -626,34 +626,6 @@
       }
     },
     {
-      "n": "The Roaming Wrench",
-      "c": "Moran, WY",
-      "p": "(726) 261-1253",
-      "u": "https://theroamingwrench.com/",
-      "t": "mobile",
-      "e": false,
-      "r": false,
-      "d": "A mobile RV repair business based in Moran. Technicians travel to the RV's location for diagnostics, repair, and upgrades. Services include roofing and coatings, slide, suspension, and leveling work, heating, cooling, and appliance repairs, seasonal winterization and de-winterization, and maintenance such as tank cleaning, lubrication, and brake checks. Works within a 100-mile radius of Moran.",
-      "g": [
-        "mobile tech",
-        "RV repair",
-        "appliance repair"
-      ],
-      "base": "Moran",
-      "areas": [],
-      "region": null,
-      "spec": null,
-      "evidence": {
-        "phone_quote": "(726) 261-1253",
-        "type_quote": "Professional repair services that come directly to your campsite.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "coverage_quotes": [
-          "Moran, WY · 100-mile radius"
-        ]
-      }
-    },
-    {
       "n": "Meadowlark Trailer LLC",
       "c": "Sundance, WY",
       "p": "(307) 281-2336",

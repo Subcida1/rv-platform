@@ -271,5 +271,13 @@ window.RV_LISTINGS_AL = [
    "birmingham",
    "tuscaloosa"
   ],  "region": "Central Alabama",  "spec": "Mobile RV repair and remodeling",  "reg": "birmingham-al",  "id": "biz-ad684ca4c0"
+ },
+ {  "n": "Stay Happy Mobile RV Repair, LLC",  "c": "Southern Alabama and the Gulf Coast",  "p": "775-241-3399",  "u": "https://stayhappyrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Family-owned mobile RV repair business now offering service in southern Alabama and along the Gulf Coast, staffed by NRVTA/RVTAA-certified tech Joshua Lappin. Services cover electrical, plumbing, propane, roof repair and inspection, appliance checks and repairs, and awning repair, plus pre-season and pre-vacation inspections, winterization and emergency help.",  "g": [
+   "mobile tech",
+   "emergency",
+   "electrical",
+   "plumbing",
+   "roof"
+  ],  "base": null,  "areas": [],  "region": "Southern Alabama and the Gulf Coast",  "spec": "A traveling family business. Ask where they are when you call.",  "reg": "gulf-coast-al",  "seen": "Dec 2026",  "id": "biz-8161194944"
  }
 ];

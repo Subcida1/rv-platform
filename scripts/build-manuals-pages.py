@@ -1129,6 +1129,23 @@ def start_here_page():
     return (head(START_TITLE, desc, SITE + "/manuals/start-here.html", [article])
             + page + foot("assets/js/start-guide.js"))
 
+# Where the model number is, from the maker's own page or manual. Read 2026-12-26: Suburban's model
+# number locator; Dometic RM2410 and RM2510 operating instructions; Norcold N2000 user manual.
+SUBURBAN_LABEL = ('<a class="link" href="https://suburbanrv.com/service-support/find-model-number/" '
+                  'target="_blank" rel="noopener">Suburban shows the spot on each product</a>.')
+MODEL_LABEL = {
+    "water-and-plumbing": "On a Suburban tank water heater, open the access door on the outside of the RV "
+        "and read the top line of the silver plate. " + SUBURBAN_LABEL,
+    "heating-and-cooling": "On a ducted Suburban furnace, it is behind the metal front, which two screws "
+        "hold on from inside the RV. " + SUBURBAN_LABEL,
+    "kitchen-and-appliances": "On many fridges the label is inside the fridge itself: "
+        '<a class="link" href="https://media.dometic.com/externalassets/rm2510-compact-refrigerator_9108517051_62706.pdf" target="_blank" rel="noopener">Dometic</a> and '
+        '<a class="link" href="https://www.thetford.com/app/uploads/2024/09/N2000_US_UM_04022025.pdf" target="_blank" rel="noopener">Norcold</a> manuals both put it there. '
+        "On a Suburban range or slide-in cooktop, lift off the top. On a drop-in or induction "
+        "cooktop, the label is on the bottom. " + SUBURBAN_LABEL,
+}
+
+
 def system_page(slug, title, desc, rows):
     n_brands = len({r["brand"] for r in rows})
     collection = {
@@ -1173,6 +1190,18 @@ def system_page(slug, title, desc, rows):
     crumb = breadcrumbs([("OriginRV", SITE + "/"), ("RV Manuals", SITE + "/manuals/index.html"),
                          (title, "%s/manuals/%s.html" % (SITE, slug))])
 
+    # THE PLACEHOLDER NAMES ONLY WHAT THE SEARCH ACTUALLY TAKES. T, 2026-10-10: "in the RV manuals
+    # of electrical manuals, it says search this page and make a model number a part. Do we
+    # actually take model numbers? We need to make sure that we're not asking for input that we
+    # don't actually take. That would be bad." Measured on manuals/power-and-electrical.html: the
+    # filter matches each row's data-search string, which is the brand, host, document title, the
+    # row's key and covers text, and its document types. A maker is in all 34 rows; a document
+    # word is in all of them; a part word is in the covers text. A MODEL NUMBER is in 6 of 12
+    # sampled, and a PART NUMBER in 2 of 34, so promising either one asks the reader for something
+    # the page usually cannot answer. If a real model-number lookup is wanted later, that is a
+    # data job -- the models rows would need their numbers indexed -- not a placeholder change.
+    # Kept out of the page (2026-12-26): as an HTML comment it sat between the wrapper and the
+    # input, so pill_search() missed it and eight pages shipped a bare, cut-off search box.
     body = """
   <div class="wrap page-intro">
     <div class="man-crumb"><a href="manuals/index.html">RV Manuals</a></div>
@@ -1180,24 +1209,14 @@ def system_page(slug, title, desc, rows):
     <p class="man-lede">%s. %d documents and libraries from %d makers, each linked at the
     source.</p>
     <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Jan 1, 2026.</p>
+    %s
   </div>
 
   <div class="sec pad-10-60">
     <div class="wrap">
       <div class="man-search">
-        <!-- THE PLACEHOLDER NAMES ONLY WHAT THE SEARCH ACTUALLY TAKES. T, 2026-10-10: "in the RV
-             manuals of electrical manuals, it says search this page and make a model number a part.
-             Do we actually take model numbers? We need to make sure that we're not asking for input
-             that we don't actually take. That would be bad."
-             Measured on manuals/power-and-electrical.html: the filter matches each row's data-search
-             string, which is the brand, host, document title, the row's key and covers text, and its
-             document types. A maker is in all 34 rows; a document word is in all of them; a part word
-             is in the covers text. A MODEL NUMBER is in 6 of 12 sampled, and a PART NUMBER in 2 of 34,
-             so promising either one asks the reader for something the page usually cannot answer. If a
-             real model-number lookup is wanted later, that is a data job -- the models rows would need
-             their numbers indexed -- not a placeholder change. -->
         <input id="man-q" type="search" autocomplete="off" aria-label="Search this page"
-               placeholder="Search this page: a maker, a document, or a part">
+               placeholder="Search a maker or a part">
       </div>
       <div id="man-status" class="man-status">%d shown</div>
       <ul id="man-results" class="man-list">
@@ -1206,7 +1225,9 @@ def system_page(slug, title, desc, rows):
 %s
     </div>
   </div>
-""" % (sentence(SHORT[slug]), esc(BLURB[slug]), len(rows), n_brands, len(rows),
+""" % (sentence(SHORT[slug]), esc(BLURB[slug]), len(rows), n_brands,
+       '<p class="man-lede"><b>Need the model number?</b> %s</p>' % MODEL_LABEL[slug]
+       if slug in MODEL_LABEL else "", len(rows),
        "\n".join(row_html(r) for r in rows), related)
 
     return (head(title, desc, "%s/manuals/%s.html" % (SITE, slug), [collection])

@@ -265,42 +265,6 @@
       }
     },
     {
-      "n": "CampEasy Mobile RV Service & Repair LLC",
-      "c": "Kalispell, MT",
-      "p": "(951) 546-6838",
-      "u": "https://www.campeasymobilervrepair.com/",
-      "t": "mobile",
-      "e": true,
-      "r": false,
-      "d": "A mobile RV service based in Kalispell that serves the entire Flathead Valley. It does appliance diagnostics and repair, slide and awning repair, electrical, plumbing, winterization, and roof and seal inspections, all at your location. Emergency calls are available including weekends and holidays, with a stated emergency fee, and it names stuck slides, jacks, and awnings as the urgent cases.",
-      "g": [
-        "mobile",
-        "emergency"
-      ],
-      "base": "Kalispell",
-      "areas": [
-        "Kalispell",
-        "Whitefish",
-        "Columbia Falls",
-        "Bigfork"
-      ],
-      "region": "Greater Flathead Valley",
-      "evidence": {
-        "checked": "https://www.campeasymobilervrepair.com/",
-        "phone_quote": "(951) 546-6838",
-        "coverage_quotes": [
-          "CampEasy is based in Kalispell, Montana, and we proudly serve the entire Flathead Valley, including Whitefish, Columbia Falls, Bigfork, and surrounding areas."
-        ],
-        "type_quote": "Emergency Calls Available, including weekends and holidays. Stuck trying to get home or to your next stop? We've got you covered. Slide stuck or leveling system not operational, give us a call!!",
-        "emergency_quote": "Emergency Calls Available, including weekends and holidays. Stuck trying to get home or to your next stop? We've got you covered. Slide stuck or leveling system not operational, give us a call!!",
-        "roadside_quote": null,
-        "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "e_quote": "OUR WORK SERVICES Services Annual Maintenance RV Orientation/Walkthrough Slide Repair Winterization/De-Winterization Appliance Repair RV Classes Plumbing Seal Inspection Emergency Services Electrical Awning Repair Roof Inspection View More CONTACT Contact GET IN TOUCH We are Mobile! Please contact us to ensure we are in your area! ​ liz.",
-        "mobile_quote": "--> CampEasy Mobile RV Service and Repair top of page Location FIND US! Phone HOME ABOUT US SERVICES What We Offer CONTACT More Use tab to navigate through the menu items."
-      }
-    },
-    {
       "n": "Road Runner RV",
       "c": "Libby and Kalispell, MT",
       "p": "406-303-9402",

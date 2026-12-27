@@ -235,7 +235,27 @@
       {
         "n": "Gilley Mobile RV Service LLC",
         "u": "https://gilleymobilervservice.com/michigan",
-        "why": "The site says \"NOT TAKING APPOINTMENTS AT THIS TIME. We will not be servicing the eastern Upper Peninsula of Michigan for the 2026 season... We hope to return to Michigan for the 2027 summer season.\" Removed 2026-10-16 (directory 15th rotation). Re-check for 2027."
+        "why": "The site says \"NOT TAKING APPOINTMENTS AT THIS TIME. We will not be servicing the eastern Upper Peninsula of Michigan for the 2026 season... We hope to return to Michigan for the 2027 summer season.\" Removed 2026-10-16 (directory 15th rotation). Re-check for 2027. Found listed again in Michigan and Texas on 2026-12-26, with the same notice still on the site, so both were removed."
+      },
+      {
+        "n": "Backcountry Precision RV",
+        "u": "https://bcprv.com/",
+        "why": "The site says \"Temporarily Closed. Please check back later this summer.\" Removed from Colorado 2026-12-26. Phone was 801-839-5008, base New Castle, Colorado. Re-add when the notice is gone."
+      }
+    ]
+  },
+  "no-longer-there": {
+    "rule": "The business's own site no longer names the place it was listed for. Re-add if the site names it again.",
+    "businesses": [
+      {
+        "n": "Bald Bros RV Repair",
+        "u": "https://baldbrosrv.com/",
+        "why": "Listed for Bend and Redmond, Oregon. On 2026-12-26 the site was a coming-soon page headed \"Westcliffe, Colorado\", with no phone number. Phone was 317-281-0577."
+      },
+      {
+        "n": "CampEasy Mobile RV Service & Repair LLC",
+        "u": "https://www.campeasymobilervrepair.com/",
+        "why": "Listed for Kalispell, Montana. On 2026-12-26 the site no longer named Montana, said \"Please contact us to ensure we are in your area!\", and its page description named Coleman, Texas. Phone was (951) 546-6838."
       }
     ]
   }

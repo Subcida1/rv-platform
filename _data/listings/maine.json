@@ -370,7 +370,7 @@
       "t": "mobile",
       "e": true,
       "r": false,
-      "d": "Mobile RV repair run by Steven Dixon, an electrical technician of 12+ years, stationed in Bar Harbor and surrounding areas May 21 to October 1, 2026. Services include preventative maintenance (ACs, water heaters, bearings), black/gray tank jetting, plumbing and electrical issues, emergency repairs, slide and awning work, and installations and replacements.",
+      "d": "Mobile RV repair run by Steven Dixon, an electrical technician of 12+ years, who worked Bar Harbor and the surrounding area from May 21 to October 1, 2026. Services include preventative maintenance (ACs, water heaters, bearings), black/gray tank jetting, plumbing and electrical issues, emergency repairs, slide and awning work, and installations and replacements.",
       "g": [
         "mobile tech",
         "emergency",
@@ -381,48 +381,20 @@
       "base": null,
       "areas": [],
       "region": "Mount Desert Island / Downeast",
-      "spec": null,
+      "spec": "In Kingsland, Georgia, until April 1, 2027. Its site gives no 2027 dates for Maine yet, so call first.",
       "evidence": {
-        "phone_quote": "Call or Text Steven Dixon 740-604-0810",
+        "phone_quote": "740-604-0810",
         "type_quote": "RV Repairs Where You Are, So Your Adventure Doesn't Stop.",
         "emergency_quote": "Emergency Repairs",
         "roadside_quote": null,
         "coverage_quotes": [
-          "MOBILE RV TECH ON DUTY: Bar Harbor, Maine & Surrounding Areas May 21, 2026 - Oct 1, 2026"
-        ]
+          "MOBILE RV TECH ON DUTY: Bar Harbor, Maine & Surrounding Areas May 21, 2026 - Oct 1, 2026",
+          "December 6 - April 1, 2027: Kingsland, Georgia & Surrounding Areas"
+        ],
+        "checked": "https://www.helpinghandrvrepair.com/",
+        "audited": "2026-12-26"
       },
       "reg": "downeast-maine"
-    },
-    {
-      "n": "Stay Happy Mobile RV Repair, LLC",
-      "c": "Statewide, ME",
-      "p": "775-241-3399",
-      "u": "https://stayhappyrv.com/",
-      "t": "mobile",
-      "e": true,
-      "r": false,
-      "d": "Family-owned mobile RV repair business offering service throughout Maine, staffed by NRVTA/RVTAA-certified tech Joshua Lappin. Services cover electrical, plumbing, propane, roof repair and inspection, appliance checks and repairs, and awning repair, plus pre-season and pre-vacation inspections, winterization and emergency help.",
-      "g": [
-        "mobile tech",
-        "emergency",
-        "electrical",
-        "plumbing",
-        "roof"
-      ],
-      "base": null,
-      "areas": [],
-      "region": "Statewide Maine",
-      "spec": null,
-      "evidence": {
-        "phone_quote": "Call Now! 775-241-3399",
-        "type_quote": "Stay Happy Mobile RV Repair, LLC",
-        "emergency_quote": "Whether you're looking for routine maintenance options or find yourself in a pinch and need emergency help we've got you covered so you can spend more time enjoying your RV and less time stressing over it!",
-        "roadside_quote": null,
-        "coverage_quotes": [
-          "Currently Offering Service throughout Maine"
-        ]
-      },
-      "reg": "southern-maine"
     },
     {
       "n": "Good Times Unlimited",

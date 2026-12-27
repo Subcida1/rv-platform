@@ -50,14 +50,6 @@ window.RV_LISTINGS_OR = [
    "la pine"
   ],  "region": "Central Oregon",  "reg": "central",  "seen": "Sep 2026",  "id": "biz-c6853102bc"
  },
- {  "n": "Bald Bros RV Repair",  "c": "Bend and Redmond",  "p": "317-281-0577",  "u": "https://baldbrosrv.com/",  "t": "mobile",  "e": false,  "d": "Fully mobile RV repair and maintenance at your campsite, home, or storage location. Specializes in appliances and systems: air conditioners, water heaters, furnaces, refrigerators, plus winterization.",  "g": [
-   "Appliance specialty",
-   "Winterization",
-   "Mobile only"
-  ],  "base": "bend",  "areas": [
-   "redmond"
-  ],  "reg": "central",  "seen": "Sep 2026",  "id": "biz-f06ecf8307"
- },
  {  "n": "Ark Mobile RV Repair Service",  "c": "La Pine and Central Oregon",  "p": "541-815-7407",  "u": "https://www.arkmobilerv.com/",  "t": "mobile",  "e": false,  "d": "Family-owned, licensed, and insured mobile RV repair serving Central Oregon since 2004. A/C, heating, water heater, refrigerator, plumbing, electrical, slide-outs, leveling, propane, and roof service.",  "g": [
    "Since 2004",
    "Licensed and insured",
@@ -118,14 +110,14 @@ window.RV_LISTINGS_OR = [
    "port orford"
   ],  "reg": "south-coast",  "id": "biz-aa45d9bb17"
  },
- {  "n": "Urgent Care RV Repair and Solar",  "c": "Newport and central coast",  "p": "831-588-3148",  "u": "https://harrismobilervservice.com/",  "t": "mobile",  "e": false,  "d": "On-site mobile RV repair and solar specialist based in Newport, serving the central Oregon coast between Yachats and Lincoln City. RVTC Certified Master RV Technician. Solar install, electrical troubleshooting, appliances, plumbing, leaks.",  "g": [
+ {  "n": "Urgent Care RV Repair and Solar",  "c": "Newport and central coast",  "p": "831-588-3148",  "u": "https://harrismobilervservice.com/",  "t": "mobile",  "e": false,  "d": "On-site mobile RV repair and solar specialist who works the central Oregon coast from Newport in the warm months. RVTC Certified Master RV Technician. Solar installation, electrical troubleshooting, appliances, plumbing and leaks. No propane work or pre-purchase inspections in Oregon.",  "g": [
    "Master certified",
    "Solar specialist",
    "Appointment only"
   ],  "base": "newport",  "areas": [
    "yachats",
    "lincoln city"
-  ],  "reg": "north-coast",  "seen": "Sep 2026",  "id": "biz-ee2a9adf32"
+  ],  "spec": "In Tucson, Arizona, for the winter. Back in Newport in May 2027.",  "reg": "north-coast",  "seen": "Dec 2026",  "id": "biz-ee2a9adf32"
  },
  {  "n": "Family RV Mobile Repairs",  "c": "Salem",  "p": "503-385-8443",  "u": "https://www.familyrvoregon.com/mobile-rv-repairs",  "t": "mobile",  "e": false,  "d": "RV dealer with a mobile service side. Winterization, appliance repair including refrigerator, water heater, furnace, safety inspections, charging and LP systems, and sealant repair, at your home or storage.",  "g": [
    "Mobile service",
@@ -137,7 +129,7 @@ window.RV_LISTINGS_OR = [
    "40-plus years",
    "Mobile + shop",
    "Braking systems"
-  ],  "base": "reedsport",  "region": "Southern Oregon coast",  "reg": "north-coast",  "seen": "Sep 2026",  "id": "biz-e18ba67a19"
+  ],  "base": "reedsport",  "region": "Southern Oregon coast",  "reg": "south-coast",  "seen": "Sep 2026",  "id": "biz-e18ba67a19"
  },
  {  "n": "Sutton RV Service",  "c": "Eugene",  "p": "458-234-8188",  "u": "https://www.suttonrv.com/rv-service",  "t": "center",  "e": false,  "d": "Full indoor service department with RVIA-certified, factory-trained technicians. Motorhomes, fifth wheels, travel trailers, and toy haulers: roofs, appliances, slide-outs, awnings, electrical, propane, plumbing, and structural repairs.",  "g": [
    "RVIA certified",

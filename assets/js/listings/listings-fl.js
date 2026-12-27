@@ -528,5 +528,25 @@ window.RV_LISTINGS_FL = [
    "clearwater",
    "lutz"
   ],  "region": "Tampa, Sarasota and the Gulf coast",  "reg": "tampa-fl",  "id": "biz-424a450ae9"
+ },
+ {  "n": "Maui Mobile RV Service LLC",  "c": "St. Lucie, Martin and Indian River counties, FL",  "p": "(772) 242-8383",  "u": "https://mauimobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Maui Mobile RV Service LLC is a mobile RV repair business on Florida's Treasure Coast. It serves St. Lucie, Martin and Indian River counties; Maui is the owner's name, not the island. The site lists 12-volt and 120-volt electrical work, plumbing, batteries, dash and roof air conditioners, all appliances, solar panels, leveling systems, slide-outs, Aqua Hot and Truma service, by an RVDA and RVIA certified technician.",  "g": [
+   "mobile tech"
+  ],  "base": null,  "areas": [],  "region": "St. Lucie, Martin and Indian River counties",  "spec": null,  "reg": "treasure-coast-fl",  "seen": "Dec 2026",  "id": "biz-0a47af6b96"
+ },
+ {  "n": "At Your Camper Mobile RV Service",  "c": "Bonita Springs, FL",  "p": "(980) 292 - 0210",  "u": "https://atyourcamper.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "At Your Camper Mobile RV Service is a mobile RV repair business in Southwest Florida, run by Aric, a certified RV technician. It comes to your campsite, home or storage lot in Fort Myers, Naples, Fort Myers Beach, Bonita Springs and Cape Coral. It fixes air conditioners, refrigerators, water heaters, cooking appliances, plumbing, electrical, leveling systems and batteries.",  "g": [
+   "mobile tech"
+  ],  "base": "bonita springs",  "areas": [
+   "bonita springs",
+   "fort myers",
+   "naples",
+   "fort myers beach",
+   "cape coral"
+  ],  "region": "Southwest Florida",  "spec": null,  "reg": "southwest-fl",  "seen": "Dec 2026",  "id": "biz-42b1ce73b0"
+ },
+ {  "n": "The Roaming Wrench",  "c": "Brevard County, FL",  "p": "(726) 261-1253",  "u": "https://theroamingwrench.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "The Roaming Wrench is a mobile RV repair team that lives on the road and now serves Brevard County on Florida's Space Coast. It comes to your campsite for diagnostics, roofing and coatings, slide, suspension and leveling work, heating, cooling and appliance repairs, solar, and maintenance such as tank cleaning, lubrication and brake checks.",  "g": [
+   "mobile tech",
+   "RV repair",
+   "appliance repair"
+  ],  "base": null,  "areas": [],  "region": "Florida's Space Coast",  "spec": "A traveling team, now on the Space Coast. Ask where they are when you call.",  "reg": "orlando-fl",  "seen": "Dec 2026",  "id": "biz-1e827743d0"
  }
 ];
