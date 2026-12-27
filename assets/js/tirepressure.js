@@ -97,8 +97,12 @@
 
   function num(v) {
     if (v === null || v === undefined || v === '') return null;
-    var n = typeof v === 'number' ? v : parseFloat(String(v).replace(/,/g, ''));
-    return isFinite(n) ? n : NaN;
+    if (typeof v === 'number') return isFinite(v) ? v : NaN;
+    /* The whole entry has to be a number. parseFloat stops at the first stray character, so "2 300"
+       was read as 2 pounds and answered 25 psi (Dec 26, 2026). */
+    var s = String(v).replace(/,/g, '').replace(/\s+/g, '').replace(/(pounds|lbs?|#|psi)\.?$/i, '');
+    if (s === '') return null;
+    return /^-?\d+(\.\d+)?$/.test(s) ? Number(s) : NaN;
   }
 
   /* Work out one axle.
@@ -115,16 +119,23 @@
     var rows = usableRows(tire, opts.range, dual);
     if (!rows || !rows.length) return { ok: false, error: 'Pick the load range printed on your tire.' };
 
+    /* The lowest weight taken as real. A dropped digit is a tenth of the true weight, so a side under a
+       tenth of what its tires can carry is asked about, never answered with a low pressure. 400 and
+       1,000 are OriginRV's own floors, not a tire maker's. */
+    var low = Math.max(400, rows[rows.length - 1].lbs * (dual ? 2 : 1) / 10), lowAxle = Math.max(1000, 2 * low);
     var endLoad, estimated = false;
     if (axle.method === 'wheels') {
       var l = num(axle.left), r = num(axle.right);
       if (l === null || r === null) return { ok: false, error: 'Enter the weight on both sides of this axle.' };
       if (isNaN(l) || isNaN(r) || l <= 0 || r <= 0) return { ok: false, error: 'Weights have to be numbers above zero.' };
+      if (Math.min(l, r) < low) return { ok: false, error: 'One side looks too low. Type the full number, like 2300.' };
+      if (Math.min(l, r) * 2 < Math.max(l, r)) return { ok: false, error: 'One side is less than half the other. Check both numbers.' };
       endLoad = Math.max(l, r);
     } else {
       var a = num(axle.axle);
       if (a === null) return { ok: false, error: 'Enter the weight on this axle.' };
       if (isNaN(a) || a <= 0) return { ok: false, error: 'Weights have to be numbers above zero.' };
+      if (a < lowAxle) return { ok: false, error: 'That weight looks too low for an axle. Type the full number, like 4600.' };
       endLoad = a * HEAVY_SIDE_SHARE;
       estimated = true;
     }
@@ -170,6 +181,7 @@
     res.reservePct = Math.round((res.psiLbs / perTire - 1) * 100);
 
     var placard = num(axle.placardPsi === undefined ? opts.placardPsi : axle.placardPsi);
+    if (placard !== null && !(placard >= 20)) return { ok: false, error: 'The pressure on the sticker has to be one number, like 65.' };
     if (placard !== null && !isNaN(placard) && placard > 0) {
       if (placard > maxPsi) {
         res.placardNote = 'above';
@@ -182,6 +194,12 @@
     return res;
   }
 
+  /* One number for all the trailer axles, split evenly. */
+  function groupAxle(raw, n) {
+    var total = num(raw);
+    return total === null ? '' : total / n;
+  }
+
   function calculate(opts, axles) {
     var out = [];
     for (var i = 0; i < axles.length; i++) out.push(axleResult(opts, axles[i]));
@@ -190,7 +208,7 @@
 
   var api = {
     TIRES: TIRES, LOAD_RANGE_PSI: LOAD_RANGE_PSI, HEAVY_SIDE_SHARE: HEAVY_SIDE_SHARE,
-    findTire: findTire, rangeMax: rangeMax, usableRows: usableRows, axleResult: axleResult, calculate: calculate
+    findTire: findTire, rangeMax: rangeMax, usableRows: usableRows, num: num, groupAxle: groupAxle, axleResult: axleResult, calculate: calculate
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   if (root) root.TirePressureByLoad = api;
@@ -297,8 +315,7 @@
     for (var i = 0; i < n; i++) {
       var v = saved.axles[i] || {}, a;
       if (m === 'group') {
-        var raw = String(group.value).replace(/,/g, '').trim(), total = parseFloat(raw);
-        list.push({ method: 'axle', axle: raw === '' ? '' : isFinite(total) ? total / n : 'x' });
+        list.push({ method: 'axle', axle: T.groupAxle(group.value, n) });
         continue;
       }
       a = m === 'wheels' ? { method: 'wheels', left: v.left || '', right: v.right || '' } : { method: 'axle', axle: v.axle || '' };
