@@ -1,4 +1,4 @@
-/* My RV: one saved RV on this device, with its recalls, specs, upkeep, manual and reminders.
+/* My RV: one or two saved RVs on this device, each with its recalls, specs, upkeep, manual and reminders.
  * Make, model and year go to NHTSA only. Counts carry an event name and nothing else, and
  * site.js does not count opened sections on this page. */
 (function () {
@@ -264,13 +264,49 @@
     var out = { mk: rv.mk, md: rv.md, yr: rv.yr, ty: rv.ty };
     if (rv.fp && planOf(rv)) out.fp = rv.fp;
     if (rv.alt && /^[\w .,&+'()\/-]{1,60}$/.test(rv.alt)) out.alt = rv.alt;
+    if (+rv.n === 2) out.n = 2;   // the second RV: its calendar reminders must not replace the first one's
     return out;
   }
 
   function fromLink(s) {
     var p = new URLSearchParams(s);
     return valid({ mk: p.get('mk'), md: p.get('md'), yr: p.get('yr'), ty: p.get('ty'),
-      alt: p.get('alt'), fp: p.get('fp') });
+      alt: p.get('alt'), fp: p.get('fp'), n: p.get('n') });
+  }
+
+  /* ---------------- everything kept for one RV, and the backup file ---------------- */
+
+  /* { rv, done, own }, with anything we do not know left out. null when there is no RV we can open. */
+  function record(raw, now) {
+    var from = raw && typeof raw.rv === 'object' && raw.rv, text = {};
+    if (!from) return null;
+    Object.keys(from).forEach(function (k) { if (/^(string|number)$/.test(typeof from[k])) text[k] = String(from[k]); });
+    var car = valid(text);
+    if (!car) return null;
+    var known = {}, done = {}, own = ownFor(car, raw.own);
+    D.lists.forEach(function (l) { l.steps.forEach(function (s) { known[l.id + '.' + s.id] = 1; }); });
+    Object.keys(raw.done || {}).forEach(function (k) {
+      var at = raw.done[k];
+      if (known[k] && typeof at === 'number' && at > 0 && at < +now + 864e5) done[k] = at;
+    });
+    return { rv: car, done: done, own: Object.keys(own).length ? Object.assign({ car: carKey(car) }, own) : null };
+  }
+
+  function dashed(d) { return ymd(d).replace(/(\d{4})(\d\d)(\d\d)/, '$1-$2-$3'); }
+  var APP = 'OriginRV My RV backup';
+  function backup(records, now) {
+    return JSON.stringify({ file: APP, version: 1, saved: dashed(now), rvs: records }, null, 1);
+  }
+  /* { rvs, saved } or { error }. Nothing is stored here, so a bad file cannot touch what is saved. */
+  function readBackup(text, now) {
+    var d = null;
+    try { d = JSON.parse(text); } catch (e) { d = null; }
+    if (!d || d.file !== APP || !Array.isArray(d.rvs)) return { error: 'That is not a My RV backup file. Nothing was changed.' };
+    if (d.version !== 1) return { error: 'That backup is from a newer version of this page. Reload the page and try again. Nothing was changed.' };
+    var rvs = d.rvs.slice(0, 2).map(function (r) { return record(r, now); });
+    if (!rvs.length || rvs.indexOf(null) >= 0) return { error: 'We could not read the RV in that file. Nothing was changed.' };
+    if (rvs[1]) { rvs[1].rv.n = rvs[0].rv.n === 2 ? undefined : 2; }
+    return { rvs: JSON.parse(JSON.stringify(rvs)), saved: /^\d{4}-\d\d-\d\d$/.test(d.saved) ? d.saved : '' };
   }
 
   function addDays(from, n) { return new Date(from.getFullYear(), from.getMonth(), from.getDate() + n); }
@@ -296,7 +332,7 @@
       var start = addDays(today, list.days);
       if (start.getDate() > 28) start.setDate(28);
       var title = 'RV ' + list.label.toLowerCase() + ' checks: ' + name;
-      lines.push('BEGIN:VEVENT', 'UID:myrv-' + list.id + '@originrv.com',
+      lines.push('BEGIN:VEVENT', 'UID:myrv-' + list.id + (rv.n === 2 ? '-2' : '') + '@originrv.com',
         'DTSTAMP:' + ymd(today) + 'T000000Z', 'DTSTART;VALUE=DATE:' + ymd(start),
         'RRULE:FREQ=' + list.rule, 'SUMMARY:' + esct(title), 'DESCRIPTION:' + esct('Open My RV: ' + url),
         'URL:' + url, 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esct(title), 'TRIGGER:PT9H',
@@ -311,7 +347,7 @@
       calendar: calendar, fromLink: fromLink, fromSpecs: fromSpecs, plansFor: plansFor, planOf: planOf,
       plansForType: plansForType, replaces: replaces,
       specWarning: specWarning, pounds: pounds, ownFor: ownFor, ownDoubts: ownDoubts, ownFields: ownFields,
-      refused: refused, makers: makers };
+      refused: refused, makers: makers, record: record, backup: backup, readBackup: readBackup };
     return;
   }
 
@@ -327,7 +363,28 @@
     get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
   };
-  var rv = null, flags = {}, asked = 0;
+  /* all of these keys or none: a full or blocked storage puts back what was there */
+  function commit(values) {
+    var was = {}, k;
+    try {
+      for (k in values) was[k] = localStorage.getItem(k);
+      for (k in values) localStorage.setItem(k, JSON.stringify(values[k]));
+      return true;
+    } catch (e) {
+      for (k in was) try { if (was[k] === null) localStorage.removeItem(k); else localStorage.setItem(k, was[k]); } catch (e2) { /* nothing more to try */ }
+      return false;
+    }
+  }
+  var rv = null, flags = {}, asked = 0, adding = false, onYes = null;
+
+  /* the RV on show, and the second one when there is one */
+  function mine() { return record({ rv: rv, done: store.get('myrv-done'), own: store.get('myrv-own') }, Date.now()); }
+  function second() { return record(store.get('myrv-other'), Date.now()); }
+  function put(first, other) {
+    var ok = commit({ myrv: first.rv, 'myrv-done': first.done, 'myrv-own': first.own, 'myrv-other': other });
+    if (ok) rv = first.rv;
+    return ok;
+  }
 
   /* once per device, and only if the device can remember that it was counted */
   function count(name) {
@@ -370,7 +427,8 @@
   function warn() {
     var text = replaces(rv, { mk: $('my-make').value, md: $('my-model').value, yr: $('my-year').value }, store.get('myrv-done'));
     $('my-replace').textContent = text;
-    $('my-replace').hidden = !text;
+    $('my-replace').hidden = !text || adding;
+    $('my-add').hidden = !adding && !(text && !second());
   }
   function planChoice(p) {
     var length = p.cells[p.line.cols.indexOf('Length')];
@@ -387,13 +445,16 @@
   }
 
   /* start: what to fill in, from a specs page link or from the saved RV */
-  function showPicker(start) {
-    var from = start || rv;
+  function showPicker(start, add) {
+    var from = add ? null : start || rv;
+    adding = !!add;
+    $('my-save').hidden = adding;
+    $('my-load-row').hidden = !!rv;
     /* a specs link to the RV already saved: keep what the link does not know */
     if (start && rv && start.mk === rv.mk && start.md === rv.md) {
       from = { mk: rv.mk, md: rv.md, yr: rv.yr, ty: start.ty || rv.ty, fp: start.fp || rv.fp };
     }
-    $('my-h1').textContent = 'Which RV is yours?';
+    $('my-h1').textContent = adding ? 'Which is your second RV?' : 'Which RV is yours?';
     $('my-lede').hidden = false;
     $('my-home').hidden = true;
     $('my-pick').hidden = false;
@@ -412,7 +473,7 @@
     warn();
   }
 
-  function save() {
+  function save(add) {
     var next = valid({ mk: $('my-make').value, md: $('my-model').value, yr: $('my-year').value,
       ty: $('my-type').value, fp: $('my-plan').value });
     if (!next) {
@@ -420,17 +481,78 @@
       return;
     }
     var changed = !rv || rv.mk !== next.mk || rv.md !== next.md || rv.yr !== next.yr;
-    if (rv && !changed && rv.alt) next.alt = rv.alt;
+    if (!add && rv && !changed && rv.alt) next.alt = rv.alt;
     else if (modelOf(next)[5]) next = valid(Object.assign({ alt: modelOf(next)[5] }, next));
+    if (add) {
+      if (rv.n !== 2) next.n = 2;
+      if (put({ rv: next, done: {}, own: null }, mine())) arrive();
+      else $('my-err').textContent = 'This browser would not save a second RV.';
+      return;
+    }
+    if (rv && rv.n) next.n = rv.n;
     if (rv && changed) store.set('myrv-done', {});
     rv = next;
     var kept = store.set('myrv', rv);
     if (kept && !flags.day) flags.day = ymd(new Date());
     if (kept) count('myrv_saved');
-    showHome();
+    arrive();
     $('my-unsaved').hidden = kept;
+  }
+  function arrive() {
+    showHome();
     window.scrollTo(0, 0);
     $('my-h1').focus();
+  }
+
+  /* ---------------- the second RV and the backup file ---------------- */
+
+  function swap() {
+    var other = second();
+    if (!other) return;
+    if (put(other, mine())) arrive(); else tell('This browser would not switch. Nothing was changed.');
+  }
+  function keepHtml(other) {
+    return '<section class="panel" id="my-keep"><h2>Backup and second RV</h2>' +
+      '<p>A backup file holds your RV, its Done jobs and its label weights. Save one, send it to your other phone, and load it there on this page.</p>' +
+      '<p><button type="button" class="btn btn-secondary" data-backup>Save a backup file</button> ' +
+        '<button type="button" class="btn btn-secondary" data-load>Load a backup file</button></p>' +
+      '<p>' + (other ? 'Second RV saved: <b>' + esc(named(other.rv)) + '</b>. ' : '') + '<button type="button" class="btn btn-secondary" ' +
+        (other ? 'data-drop>Remove it' : 'data-add>Add a second RV') + '</button></p>' +
+      '<div id="my-ask" tabindex="-1" hidden></div></section>';
+  }
+  function tell(text) {
+    var box = $('my-home').hidden ? $('my-load-msg') : $('my-ask');
+    onYes = null;
+    box.innerHTML = '<p>' + esc(text) + '</p>';
+    box.hidden = false;
+    box.focus();
+  }
+  function ask(text, yes, then) {
+    tell(text);
+    onYes = then;
+    $('my-ask').innerHTML += '<p><button type="button" class="btn btn-primary" data-yes>' + esc(yes) + '</button> ' +
+      '<button type="button" class="btn btn-ghost" data-no>Keep what is here</button></p>';
+  }
+  function saveBackup() {
+    var now = new Date(), other = second();
+    fileOut(backup([mine()].concat(other || []), now), 'application/json', 'my-rv-backup-' + dashed(now) + '.json');
+    tell('Your backup file is in this device\'s downloads. It goes nowhere else unless you send it.');
+  }
+  function names(records) { return records.map(function (r) { return named(r.rv); }).join(' and your '); }
+  function loadBackup(file) {
+    if (!file) return;
+    if (file.size > 1e5) { tell('That is not a My RV backup file. Nothing was changed.'); return; }
+    file.text().then(function (text) {
+      var got = readBackup(text, Date.now());
+      if (got.error) { tell(got.error); return; }
+      var load = function () {
+        if (put(got.rvs[0], got.rvs[1] || null)) arrive();
+        else tell('This browser would not save it. Nothing was changed.');
+      };
+      if (!rv) { load(); return; }
+      ask('That file holds your ' + names(got.rvs) + (got.saved ? ', saved on ' + day(new Date(got.saved + 'T12:00')) : '') +
+        '. Loading it replaces everything saved here: your ' + names([mine()].concat(second() || [])) + ', with Done jobs and label weights.', 'Load the file', load);
+    }, function () { tell('This browser could not open that file. Nothing was changed.'); });
   }
 
   function row(href, title, sub) {
@@ -606,7 +728,7 @@
   }
 
   function showHome() {
-    var t = TYPES[rv.ty], log = store.get('myrv-done') || {}, u = upkeep(rv.ty);
+    var t = TYPES[rv.ty], log = store.get('myrv-done') || {}, u = upkeep(rv.ty), other = second();
     var model = modelOf(rv);
     var warranty = D.warranty[rv.mk];
     var rest = u.more.reduce(function (n, g) { return n + g.jobs.length; }, 0);
@@ -617,7 +739,8 @@
     $('my-home').innerHTML =
       '<div class="myrv-scene">' + (window.RVPics ? window.RVPics(t[2]) : '') +
         '<div class="myrv-bar"><b>' + esc(t[0]) + '</b><button type="button" class="btn btn-secondary btn-sm" data-change>Change</button></div></div>' +
-      '<p class="note-sm">Saved on this phone only. An iPhone may forget it after a week of browsing without a visit.</p>' +
+      (other ? '<p id="my-swap"><button type="button" class="btn btn-secondary btn-block" data-swap>Switch to your ' + esc(named(other.rv)) + '</button></p>' : '') +
+      '<p class="note-sm">Saved on this phone only. An iPhone may forget it after a week of browsing without a visit, so save a backup file at the end of this page.</p>' +
       '<p class="note-sm" id="my-unsaved" role="alert" hidden>This browser would not save it, so you will have to pick it again next time.</p>' +
       '<section class="panel"><h2>Recalls</h2><div id="my-recalls" aria-live="polite"></div></section>' + specsHtml() +
       '<section class="panel"><h2>Upkeep</h2><p class="note-sm">Tap Done to see the next date. Your owner\'s manual wins where it differs.</p>' +
@@ -631,7 +754,7 @@
         (D.urls[model[4]] ? row(D.urls[model[4]], 'Maker\'s manual library', 'Opens the maker\'s site')
           : '<p class="note-sm">We have not found a manual online from this maker. Ask the maker or a dealer.</p>') +
         (warranty ? row(warranty, 'Warranty', 'Opens the maker\'s site') : '') +
-        row('manuals/', 'Manuals for your appliances', 'Converter, furnace, fridge, axles and more') + '</section>';
+        row('manuals/', 'Manuals for your appliances', 'Converter, furnace, fridge, axles and more') + '</section>' + keepHtml(other);
     fillPlans();
     loadRecalls();
   }
@@ -644,11 +767,14 @@
     drawSpecs();
   }
 
-  function download() {
+  function fileOut(text, type, name) {
     var a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([calendar(rv, new Date())], { type: 'text/calendar' }));
-    a.download = 'my-rv-reminders.ics';
+    a.href = URL.createObjectURL(new Blob([text], { type: type }));
+    a.download = name;
     a.click();
+  }
+  function download() {
+    fileOut(calendar(rv, new Date()), 'text/calendar', 'my-rv-reminders.ics');
     count('myrv_calendar');
   }
 
@@ -657,6 +783,9 @@
     if (!root) return;
     flags = store.get('myrv-counted') || {};
     rv = valid(store.get('myrv'));
+    /* the first RV is damaged or gone and the second is fine: show that one */
+    var spare = rv ? null : second();
+    if (spare) put(spare, null);
     var linked = window.RV_LINK ? fromLink(window.RV_LINK) : null;
 
     $('my-make').onchange = makePicked;
@@ -664,7 +793,9 @@
     $('my-plan').onchange = planPicked;
     $('my-type').onchange = typePicked;
     $('my-year').onchange = warn;
-    $('my-save').onclick = save;
+    $('my-save').onclick = function () { save(); };
+    $('my-add').onclick = function () { save(true); };
+    $('my-file').onchange = function () { loadBackup(this.files[0]); this.value = ''; };
     $('my-cancel').onclick = function () { showHome(); $('my-h1').focus(); };
     root.addEventListener('click', function (e) {
       /* stop the site-wide outbound counter: a maker's address names the RV */
@@ -675,6 +806,15 @@
       if (b.hasAttribute('data-retry')) loadRecalls();
       if (b.hasAttribute('data-ics')) download();
       if (b.hasAttribute('data-plan')) savePlan();
+      if (b.hasAttribute('data-swap')) swap();
+      if (b.hasAttribute('data-add')) showPicker(null, true);
+      if (b.hasAttribute('data-backup')) saveBackup();
+      if (b.hasAttribute('data-load')) $('my-file').click();
+      if (b.hasAttribute('data-drop')) ask('Remove your ' + named(second().rv) + ', with its Done jobs and label weights?', 'Remove it', function () {
+        if (put(mine(), null)) { showHome(); tell('Removed.'); }
+      });
+      if (b.hasAttribute('data-yes') && onYes) onYes();
+      if (b.hasAttribute('data-no')) { onYes = null; $('my-ask').hidden = true; $('my-keep').querySelector('button').focus(); }
       if (b.hasAttribute('data-own')) ownForm();
       if (b.hasAttribute('data-own-save')) saveOwn();
       if (b.hasAttribute('data-own-cancel')) drawSpecs();

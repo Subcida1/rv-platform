@@ -8,7 +8,7 @@
  <title>My RV: recalls, upkeep and manual for your model</title>
  <meta name="description" content="Pick your RV once. See federal recalls filed under its model name, the upkeep jobs that matter, your maker's manual and calendar reminders. Free.">
  <link rel="stylesheet" href="assets/css/style.css?v=1a0fc972">
- <link rel="stylesheet" href="assets/css/myrv.css?v=3715ad0e">
+ <link rel="stylesheet" href="assets/css/myrv.css?v=6c2ab183">
  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -60,13 +60,17 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div class="field" id="my-plan-field" hidden><label for="my-plan">Floorplan (optional)</label><select id="my-plan"></select></div>
 <p id="my-replace" role="status" hidden></p>
 <button type="button" class="btn btn-primary btn-block" id="my-save">Save my RV</button>
+<button type="button" class="btn btn-secondary btn-block" id="my-add" hidden>Save as my second RV</button>
 <button type="button" class="btn btn-ghost btn-block" id="my-cancel" hidden>Cancel</button>
 <p class="note-sm" id="my-err" role="alert"></p>
 <p class="note-sm">Saved on this phone only. An iPhone may forget it after a week of browsing without a visit.</p>
+<p class="note-sm" id="my-load-row">Have a backup file from another phone? <button type="button" class="btn btn-secondary btn-sm" data-load>Load it</button></p>
+<div class="note-sm" id="my-load-msg" tabindex="-1" hidden></div>
 <p class="note-sm">Is yours not in the list? <a class="link" href="tools/rv-recall-lookup">Look up its recalls by VIN</a>, or <a class="link" href="contact">tell us which RV you have</a>.</p>
 <noscript><p>This page needs JavaScript. Use the <a class="link" href="manuals/">manuals</a> and the <a class="link" href="tools/rv-recall-lookup">recall lookup</a> instead.</p></noscript>
 </div>
 <div id="my-home" hidden></div>
+<input type="file" id="my-file" accept=".json,application/json" aria-label="My RV backup file" hidden>
 </div>
 </div>
 </main>
@@ -76,7 +80,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <script src="assets/js/myrvdata.js?v=1d256b06"></script>
 <script src="assets/js/myrvspecs.js?v=40bcf5c9"></script>
 <script src="assets/js/rvpics.js?v=c04015e6"></script>
-<script src="assets/js/myrv.js?v=3b11c9be"></script>
+<script src="assets/js/myrv.js?v=f9d2b851"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

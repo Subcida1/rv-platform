@@ -225,6 +225,28 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   // the reminder link and the recall request never carry them
   assert(!/7500|own/.test(M.calendar(Object.assign({ own: kept, gvwr: 7500 }, kodiak), new Date(2026, 11, 23)).split('#rv=')[1].split('\n')[0]));
 
+  // the backup file: comes back the same, and a file that is not ours changes nothing
+  const now = new Date(2026, 11, 26, 20, 45);
+  const one = M.record({ rv: Object.assign({ extra: 'x' }, kodiak), done: { 'monthly.tires': 1e12, nope: 1e12, 'monthly.alarms': 'x' }, own: kept }, +now);
+  assert.deepStrictEqual(one, { rv: kodiak, done: { 'monthly.tires': 1e12 }, own: kept });
+  const two = M.record({ rv: { mk: 'Jayco', md: 'Grayhawk', yr: 2020, ty: 'class-c', n: 2 }, done: null, own: kept }, +now);
+  assert.deepStrictEqual(two, { rv: { mk: 'Jayco', md: 'Greyhawk', yr: '2020', ty: 'class-c', n: 2 }, done: {}, own: null }, 'another RV\'s weights stay out');
+  const file = M.backup([one, two], now);
+  assert(/"saved": "2026-12-26"/.test(file), 'the reader\'s own date, not UTC');
+  assert.deepStrictEqual(M.readBackup(file, +now), { rvs: [one, two], saved: '2026-12-26' });
+  assert.deepStrictEqual(M.readBackup(M.backup([two], now), +now).rvs, [two]);
+  assert.strictEqual(M.readBackup(M.backup([one, one], now), +now).rvs[1].rv.n, 2, 'two RVs never share calendar reminders');
+  const refuse = (t) => { const r = M.readBackup(t, +now); assert(r.error && !r.rvs && /Nothing was changed/.test(r.error), 'refused: ' + String(t).slice(0, 40)); return r.error; };
+  for (const t of ['', 'null', '[]', '{}', '"x"', '7', '<html>', '{"rvs":[{}]}', file.replace('My RV backup', 'other'), file.slice(0, 80)]) assert(/not a My RV backup/.test(refuse(t)));
+  assert(/newer version/.test(refuse(file.replace('"version": 1', '"version": 2'))));
+  for (const rvs of [[], [null], [{}], [{ rv: 'x' }], [{ rv: { mk: 'Nope', md: 'X', yr: '2020', ty: 'class-a' } }], [one, { rv: {} }]]) refuse(M.backup(rvs, now));
+  const evil = M.readBackup(M.backup([{ rv: Object.assign({}, kodiak, { fp: '<img src=x>', alt: '<b>', yr: '2019' }), done: { 'monthly.tires': 9e15 }, own: { car: kept.car, gvwr: '<b>' } }], now), +now);
+  assert.deepStrictEqual(evil.rvs, [{ rv: kodiak, done: {}, own: null }]);
+  assert.strictEqual(M.record(null, +now), null);
+  assert.strictEqual(M.record({ rv: null }, +now), null);
+  // the second RV's reminders sit beside the first one's
+  assert(M.calendar(two.rv, now).includes('UID:myrv-monthly-2@originrv.com') && M.calendar(kodiak, now).includes('UID:myrv-monthly@originrv.com'));
+
   // saved under the old spelling, still opens
   assert.strictEqual(M.fromLink('mk=Jayco&md=Grayhawk&yr=2022&ty=class-c').md, 'Greyhawk');
 
