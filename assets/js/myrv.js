@@ -178,25 +178,32 @@
 
   /* ---------------- the weights on the RV's own label ---------------- */
 
-  /* Label titles and places are from 49 CFR 567.4 and 571.120 S10. Fields: [name on our specs
+  /* Label titles and places are from 49 CFR 567.4 and 571.120 S10. Both give a second place: left of
+     the dash where there is no driver's door post, and beside the tire label for the yellow one. Fields: [name on our specs
      page, label, where to find it]. */
   function ownFields(ty) {
     var motor = MOTOR.test(ty), camper = ty === 'truck-camper';
     return {
-      gvwr: ['GVWR (lb)', 'Maximum weight (GVWR)', camper ? '' : motor ? 'On the certification label, by the driver\'s door.'
+      gvwr: ['GVWR (lb)', 'Maximum weight (GVWR)', camper ? '' : motor ? 'On the certification label, by the driver\'s door.' +
+        (ty === 'class-a' ? ' With no driver\'s door, look left of the steering wheel, and beside or behind the driver\'s seat.' : '')
         : 'On the certification label, outside on the front half of the left side.'],
       cargo: ['Cargo (lb)', motor ? 'People and cargo (OCCC)' : 'Cargo (CCC)', camper ? ''
-        : 'On the yellow label inside the front door on the right side.'],
+        : 'On the yellow label inside the front door on the right side. If it is not there, look near the certification label.'],
       dry: ['Dry weight (lb)', 'Unloaded weight (UVW)', 'Many labels do not print this one.']
     };
   }
   function carKey(rv) { return [rv.mk, rv.md, rv.yr].join('|'); }
 
-  /* "7,500 lb" is 7500, an empty box is 0, anything else is null */
+  /* "7,500 lb" and "7.500" are 7500, an empty box is 0, anything else is null */
   function pounds(text) {
     var t = String(text == null ? '' : text).toLowerCase().replace(/[,\s]|lbs?\.?$|pounds$/g, '');
     if (!t) return 0;
+    if (/^\d{1,2}\.\d{3}$/.test(t)) t = t.replace('.', '');
     return /^\d{1,6}(\.\d+)?$/.test(t) ? Math.round(+t) : null;
+  }
+  function refused(text, label) {
+    return /kg|kilo/i.test(text) ? 'That looks like kilograms. Type the pounds figure from the same label.'
+      : label + ' needs to be a number of pounds, like 7,500.';
   }
   /* what was saved, for this RV only: another RV's weights must never show here */
   function ownFor(rv, saved) {
@@ -213,6 +220,9 @@
   }
   function lb(n) { return String(n).replace(/\B(?=(\d{3})+$)/g, ','); }
 
+  /* the maker's figure is for one model year, so it is never given without it */
+  function makers(n, plan) { return lb(n) + ' lb' + (plan.year ? ' for ' + plan.year : ', no year given'); }
+
   /* What cannot be right. These are shown beside the saved weights and never stop a save. */
   function ownDoubts(own, plan) {
     var out = [], maker = figure(plan, 'GVWR (lb)'), ratio = own.gvwr && maker ? own.gvwr / maker : 1;
@@ -223,8 +233,13 @@
     if (!over && !big && own.dry && own.cargo && own.gvwr && own.dry + own.cargo > own.gvwr + 50) {
       out.push('The unloaded weight and the cargo weight add up to ' + lb(own.dry + own.cargo) + ' lb, more than the maximum weight.');
     }
-    if (ratio > 0.4 && ratio < 0.52) out.push('The maximum weight is about half the maker\'s ' + lb(maker) + ' lb. It may be the kilograms figure.');
-    else if (ratio < 0.65 || ratio > 1.5) out.push('The maximum weight is far from the maker\'s ' + lb(maker) + ' lb.');
+    /* a wide margin, in case a label counts water or people apart from cargo */
+    if (own.dry && own.cargo && own.gvwr && own.dry + own.cargo < own.gvwr * 0.7) {
+      out.push('The unloaded weight and the cargo weight add up to far less than the maximum weight. One of them may be the kilograms figure.');
+    }
+    if (own.dry && !own.gvwr && maker && own.dry >= maker) out.push('The unloaded weight is not below the maker\'s maximum of ' + makers(maker, plan) + '.');
+    if (ratio > 0.4 && ratio < 0.52) out.push('The maximum weight is about half the maker\'s ' + makers(maker, plan) + '. It may be the kilograms figure.');
+    else if (ratio < 0.65 || ratio > 1.5) out.push('The maximum weight is far from the maker\'s ' + makers(maker, plan) + '.');
     else if (own.gvwr && (own.gvwr < 1000 || own.gvwr > 60000)) out.push('A maximum weight of ' + lb(own.gvwr) + ' lb is unusual for an RV.');
     return out;
   }
@@ -295,7 +310,8 @@
     module.exports = { TYPES: TYPES, recalls: recalls, recallText: recallText, upkeep: upkeep,
       calendar: calendar, fromLink: fromLink, fromSpecs: fromSpecs, plansFor: plansFor, planOf: planOf,
       plansForType: plansForType, replaces: replaces,
-      specWarning: specWarning, pounds: pounds, ownFor: ownFor, ownDoubts: ownDoubts, ownFields: ownFields };
+      specWarning: specWarning, pounds: pounds, ownFor: ownFor, ownDoubts: ownDoubts, ownFields: ownFields,
+      refused: refused, makers: makers };
     return;
   }
 
@@ -516,7 +532,7 @@
     return '<h3>From your label</h3><dl class="myrv-specs myrv-own">' + Object.keys(fields).filter(function (k) { return own[k]; })
       .map(function (k) {
         var maker = figure(plan, fields[k][0]);
-        return '<div><dt>' + esc(fields[k][1]) + (maker && maker !== own[k] ? '<span class="note-sm">The maker lists ' + lb(maker) + ' lb</span>' : '') +
+        return '<div><dt>' + esc(fields[k][1]) + (maker && maker !== own[k] ? '<span class="note-sm">The maker lists ' + esc(makers(maker, plan)) + '</span>' : '') +
           '</dt><dd>' + lb(own[k]) + ' lb</dd></div>';
       }).join('') + '</dl>' +
       (doubts.length ? '<div class="myrv-doubt" role="status"><p><b>Check your label again.</b></p>' + doubts.map(function (d) {
@@ -544,11 +560,11 @@
       if (n === null) bad = bad || k; else if (n) next[k] = n;
     });
     if (bad) {
-      $('own-err').textContent = fields[bad][1] + ' needs to be a number, like 7,500.';
+      $('own-err').textContent = refused($('own-' + bad).value, fields[bad][1]);
       $('own-' + bad).focus();
       return;
     }
-    if (!store.set('myrv-own', next)) { $('own-err').textContent = 'This browser would not save them.'; return; }
+    if (!store.set('myrv-own', Object.keys(next).length > 1 ? next : null)) { $('own-err').textContent = 'This browser would not save them.'; return; }
     drawSpecs();
   }
   function drawSpecs() {

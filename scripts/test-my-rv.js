@@ -183,8 +183,8 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   assert(!/store|rv =|savePlan/.test(onchange), 'the floorplan list saves only from its button');
 
   // the label's own weights: read, kept to one RV, doubted out loud and never thrown away
-  assert.deepStrictEqual(['7,500', '7500 lbs', ' 7 500 LB', '7500.4', '', 'abc', '-5', '7500kg', '12345678'].map(M.pounds),
-    [7500, 7500, 7500, 7500, 0, null, null, null, null]);
+  assert.deepStrictEqual(['7,500', '7500 lbs', ' 7 500 LB', '7500.4', '7.500', '', 'abc', '-5', '7500kg', '12345678'].map(M.pounds),
+    [7500, 7500, 7500, 7500, 7500, 0, null, null, null, null]);
   const kodiak = { mk: 'Dutchmen', md: 'Kodiak', yr: '2019', ty: 'travel-trailer' };
   const kept = { car: 'Dutchmen|Kodiak|2019', gvwr: 7500, cargo: 1500, dry: 6000 };
   assert.deepStrictEqual(M.ownFor(kodiak, kept), { gvwr: 7500, cargo: 1500, dry: 6000 });
@@ -206,6 +206,22 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   assert.strictEqual(doubts({ gvwr: 85000 }, jf), 1);
   for (const ty of types) assert(M.ownFields(ty).gvwr);
   assert(/driver/.test(M.ownFields('class-c').gvwr[2]) && /left side/.test(M.ownFields('fifth-wheel').gvwr[2]));
+  // a Class A often has no driver's door, and the yellow label can sit by the other one
+  assert(/With no driver's door/.test(M.ownFields('class-a').gvwr[2]) && !/With no/.test(M.ownFields('class-c').gvwr[2]));
+  for (const ty of ['class-a', 'class-b', 'fifth-wheel']) assert(/If it is not there, look near the certification label/.test(M.ownFields(ty).cargo[2]));
+  // the maker's figure always comes with its year
+  assert.strictEqual(M.makers(8500, jf), '8,500 lb for 2027');
+  assert.strictEqual(M.makers(8500, { year: 0 }), '8,500 lb, no year given');
+  for (const n of [3856, 85000]) assert(/8,500 lb for 2027/.test(M.ownDoubts({ gvwr: n }, jf)[0]));
+  // kilograms are named, not just turned back
+  for (const t of ['3402 kg', '3402KG', '3402 kilos']) {
+    assert.strictEqual(M.pounds(t), null);
+    assert(/kilograms.*pounds figure/.test(M.refused(t, 'Cargo')));
+  }
+  assert.strictEqual(M.refused('abc', 'Cargo (CCC)'), 'Cargo (CCC) needs to be a number of pounds, like 7,500.');
+  assert.strictEqual(doubts({ dry: 9000 }, jf), 1, 'unloaded over the maker\'s maximum');
+  assert.strictEqual(doubts({ gvwr: 8500, cargo: 1985, dry: 2955 }), 1, 'one of them in kilograms');
+
   // the reminder link and the recall request never carry them
   assert(!/7500|own/.test(M.calendar(Object.assign({ own: kept, gvwr: 7500 }, kodiak), new Date(2026, 11, 23)).split('#rv=')[1].split('\n')[0]));
 
