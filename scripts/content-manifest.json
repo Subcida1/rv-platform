@@ -1476,9 +1476,9 @@
     "sources": []
   },
   "manuals/start-here.html": {
-    "hash": "14e4f338647030ab",
+    "hash": "cbcc216ec9c83d2e",
     "status": "verified",
-    "verified_by": "PR 131 check fixes: sway callout now cites Airstream, which says ease off, steer little, trailer brake by hand",
+    "verified_by": "Fresh no-context Claude Sonnet reviewer 2026-12-26: changed lines and added sources checked against the cited pages. Unchanged lines not reopened; Ford PDF blocked (403). No source found for four tips: straight pull-out at the pump, canopy height, generator off at the pump, when to set out triangles. Dump station sources do not name storm drains",
     "verified_at": "2026-12-26",
     "sources": [],
     "spec": "_specs/start-here.md",
