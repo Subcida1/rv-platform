@@ -1,0 +1,9 @@
+/* The saved floorplan's figures on /my-rv, in a file of its own so other pages do not carry it. */
+#myrv .note-sm{text-wrap:pretty}
+#my-save{margin-bottom:12px}
+#my-pick .note-sm+.note-sm{margin-top:8px}
+.myrv-plan{font-size:var(--fs-lg)}
+.myrv-specs{margin:12px 0;columns:260px 2;column-gap:24px}
+.myrv-specs div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--border);break-inside:avoid}
+.myrv-specs dt{color:var(--text-2)}
+.myrv-specs dd{margin:0;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}

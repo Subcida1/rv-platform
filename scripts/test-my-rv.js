@@ -9,6 +9,7 @@ const vm = require('vm');
 const root = path.resolve(__dirname, '..');
 const RV = require('../assets/js/recalllookup.js');
 const D = require('../assets/js/myrvdata.js');
+const S = require('../assets/js/myrvspecs.js');
 const M = require('../assets/js/myrv.js');
 const manuals = require('../_data/manuals.json');
 const BAD = /no recalls|all clear|recall[- ]free/i;
@@ -70,8 +71,11 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   }
 
   assert.strictEqual(manuals.brands.length, 44);
-  assert.strictEqual(D.models.length, 654);
-  assert.strictEqual(D.models.length, manuals.models.length);
+  // the manual list first, in order, then the model lines only the specs page has
+  assert.strictEqual(manuals.models.length, 654);
+  assert(D.models.length > 654);
+  manuals.models.forEach((m, i) => assert.strictEqual(D.models[i][0], m.brand));
+  for (const m of D.models) assert(/^(\d{4}(-\d{4})?(, with gaps)?)?$/.test(m[3]), 'years a reader can use: ' + m[3]);
   let unlisted = 0;
   for (const b of manuals.brands) {
     if (!RV.resolveMake(b.brand)) unlisted++;
@@ -120,6 +124,35 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   const late = M.calendar(rv, new Date(2026, 11, 31)).replace(/\r\n /g, '');
   assert(late.match(/DTSTART;VALUE=DATE:\d{8}/g).every((d) => +d.slice(-2) <= 28), 'calendar day clamped');
 
+  // every floorplan on the specs page can be saved, with its own figures and a year warning
+  const dir = path.join(root, '_data/rv/specs');
+  let plans = 0;
+  for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.json'))) {
+    for (const model of JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).models) {
+      for (const p of model.floorplans) {
+        plans++;
+        const pick = M.fromSpecs(model.id + '/' + encodeURIComponent(p.floorplan));
+        assert(pick && pick.fp === model.id + '/' + p.floorplan, 'link opens ' + model.id + ' ' + p.floorplan);
+        const ty = pick.ty || 'toy-hauler-fifth';
+        const saved = M.fromLink(new URLSearchParams({ mk: pick.mk, md: pick.md, yr: '2019', ty, fp: pick.fp }).toString());
+        assert(saved && saved.fp === pick.fp, 'saves ' + pick.fp);
+        const plan = M.planOf(saved);
+        assert.strictEqual(plan.src, p.src);
+        const shown = plan.cells[plan.line.cols.indexOf('GVWR (lb)')] || '';
+        assert.strictEqual(shown.replace(/,/g, ''), p.gvwr_lb == null ? '' : String(p.gvwr_lb), 'GVWR of ' + pick.fp);
+        assert(/weight label on your RV/.test(M.specWarning(saved, plan)));
+        if (plan.year) assert(M.specWarning(saved, plan).includes('Yours is a 2019'), 'old RV, newer figures');
+      }
+    }
+  }
+  assert.strictEqual(plans, Object.values(S).reduce((n, l) => n + l.plans.length, 0));
+  assert.strictEqual(M.fromSpecs('nope/1'), null);
+  assert.strictEqual(M.fromSpecs('constructor'), null);
+  assert.strictEqual(M.fromSpecs('%E0%A4%A'), null);
+  assert.strictEqual(M.fromLink('mk=Jayco&md=Jay+Flight&yr=2022&ty=travel-trailer&fp=nope%2F1').fp, undefined);
+  // saved under the old spelling, still opens
+  assert.strictEqual(M.fromLink('mk=Jayco&md=Grayhawk&yr=2022&ty=class-c').md, 'Greyhawk');
+
   // the early script runs before analytics and takes the RV out of the address
   const html = fs.readFileSync(path.join(root, 'my-rv.html'), 'utf8');
   const early = html.match(/<script>(\/\* myrv-link \*\/[\s\S]*?)<\/script>/);
@@ -133,6 +166,10 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   vm.runInNewContext(early[1], box);
   assert.strictEqual(loc.url, '/my-rv?internal=1');
   assert.strictEqual(box.RV_LINK, 'mk=Jayco&md=Jay+Flight');
+  loc.hash = '#pick=jayco-jay-flight/280BHS';
+  vm.runInNewContext(early[1], box);
+  assert.strictEqual(loc.hash, '', 'a specs page link leaves the address too');
+  assert.strictEqual(box.RV_PICK, 'jayco-jay-flight/280BHS');
 
   // counts carry an event name and nothing else
   const src = fs.readFileSync(path.join(root, 'assets/js/myrv.js'), 'utf8');

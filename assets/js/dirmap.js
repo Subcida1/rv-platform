@@ -929,7 +929,11 @@
     });
     key.appendChild(el('span', 'dm-key-dot', 'One business'));
     key.appendChild(el('span', 'dm-key-area', 'Area served'));
-    mapEl.appendChild(key);
+    // on a phone the key covered the top third of the map, pins included, so there it sits under it
+    if (mapEl.insertAdjacentElement && window.matchMedia && window.matchMedia('(max-width:600px)').matches) {
+      key.style.cssText = 'position:static;max-width:none;margin-top:8px';
+      mapEl.insertAdjacentElement('afterend', key);
+    } else mapEl.appendChild(key);
     map.addControl(new window.maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     map.on('moveend', function (e) {
       if (e.originalEvent) follow();

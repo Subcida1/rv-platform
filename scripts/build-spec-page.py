@@ -73,7 +73,7 @@ def page(makers):
       <h2 class="man-h2">Buying or towing one of these</h2>
       <p class="man-status">These are the makers' figures for recent models, and makers change them during the year. Before you buy or tow, read the weight labels on that exact RV. Then use the <a class="link" href="/tools/weight-calculator">weight calculator</a> to see what you can load, and the <a class="link" href="/guides/rv-towing-capacity">towing capacity guide</a> to see what your truck can pull.</p>
       <h2 class="man-h2">Where to go next</h2>
-      <p class="man-status">Already own it? Find <a class="link" href="/manuals/brands">owner's manuals by brand</a> or <a class="link" href="/tools/rv-recall-lookup">look up a recall</a>. Missing a maker or found a wrong figure? <a class="link" href="/contact">Tell us</a>.</p>
+      <p class="man-status">Already own it? <a class="link" href="/my-rv">Save it in My RV</a> with its recalls and upkeep, find <a class="link" href="/manuals/brands">owner's manuals by brand</a> or <a class="link" href="/tools/rv-recall-lookup">look up a recall</a>. Missing a maker or found a wrong figure? <a class="link" href="/contact">Tell us</a>.</p>
     </div>
   </div>
 """.format(plans=plans, makers=len(makers), lines=lines, chips=chips, groups="\n".join(groups),
