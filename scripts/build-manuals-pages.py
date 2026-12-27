@@ -1141,7 +1141,8 @@ MODEL_LABEL = {
     "kitchen-and-appliances": "On many fridges the label is inside the fridge itself: "
         '<a class="link" href="https://media.dometic.com/externalassets/rm2510-compact-refrigerator_9108517051_62706.pdf" target="_blank" rel="noopener">Dometic</a> and '
         '<a class="link" href="https://www.thetford.com/app/uploads/2024/09/N2000_US_UM_04022025.pdf" target="_blank" rel="noopener">Norcold</a> manuals both put it there. '
-        "On a Suburban range or cooktop, take off the top. " + SUBURBAN_LABEL,
+        "On a Suburban range or slide-in cooktop, lift off the top. On a drop-in or induction "
+        "cooktop, the label is on the bottom. " + SUBURBAN_LABEL,
 }
 
 
@@ -1215,7 +1216,7 @@ def system_page(slug, title, desc, rows):
     <div class="wrap">
       <div class="man-search">
         <input id="man-q" type="search" autocomplete="off" aria-label="Search this page"
-               placeholder="Search this page: a maker, a document, or a part">
+               placeholder="Search a maker or a part">
       </div>
       <div id="man-status" class="man-status">%d shown</div>
       <ul id="man-results" class="man-list">
