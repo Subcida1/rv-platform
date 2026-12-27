@@ -10,4 +10,4 @@
 #my-specs .field{margin-top:12px}
 #my-specs-h{scroll-margin-top:110px}
 #my-specs-h:focus{outline:none}
-.myrv-replace{margin-bottom:12px;padding:12px 14px;border:1px solid var(--border-2);border-radius:var(--radius)}
+#my-replace{margin-bottom:12px;padding:12px 14px;border:1px solid var(--border-2);border-radius:var(--radius)}
