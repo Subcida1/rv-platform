@@ -1046,9 +1046,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-refrigerator-not-cooling.html": {
-    "hash": "fa0d5da91c6805e6",
+    "hash": "608586a333926cbf",
     "status": "unverified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
     "sources": [],
     "spec": "_specs/rv-refrigerator-not-cooling.md",
@@ -1524,9 +1524,9 @@
     "sources": []
   },
   "parts/index.html": {
-    "hash": "ac44b351c4b86378",
+    "hash": "75e5a0caf79ffacc",
     "status": "unverified",
-    "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
     "sources": [],
     "spec": null,
@@ -1692,9 +1692,9 @@
     "claims": []
   },
   "tools/rv-anode-rod.html": {
-    "hash": "517cbd064e5d2205",
+    "hash": "545dd7393d01e62f",
     "status": "unverified",
-    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the change, PASS after re-check. One wording fix only. No spec, waived as before 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the change, PASS after re-check. One wording fix only. No spec, waived as before 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
     "sources": [],
     "spec": null,
@@ -1702,10 +1702,10 @@
     "claims": []
   },
   "tools/rv-appliance-board-finder.html": {
-    "hash": "6bcfa7e37e4e50d7",
-    "status": "verified",
-    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "hash": "57a2eef68a01e976",
+    "status": "unverified",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1754,9 +1754,9 @@
     "invalidated_at": "2026-12-26"
   },
   "tools/rv-water-filter.html": {
-    "hash": "532e3b6c256e5929",
+    "hash": "8b497ad39c98d605",
     "status": "unverified",
-    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
+    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
     "sources": [],
     "spec": null,
