@@ -1,6 +1,6 @@
 {
   "note": "The modern RV toilet water valve families, and what each one fits. Every entry is recorded against a maker document named in sources, and each of those documents was fetched and read on 2026-10-10 rather than taken from a parts retailer's compiled list. Where a number could not be confirmed against a maker document, the family is still covered, the number is recorded here with source_status owed, and the page does not print it. The structure follows the competitor's model, which is its one good idea; the data is not theirs.",
-  "updated": "2026-10-10",
+  "updated": "2026-12-26",
   "families": [
     {
       "id": "dometic-300-400-gravity",
@@ -60,6 +60,36 @@
       "source_status": "confirmed",
       "source_note": "Thetford's install sheet for the valve kit covers the Residence and the Style II, and shows the pedal coming off before the valve does.",
       "sources": ["thetford-valve-kit-42049", "thetford-style-ii-page", "thetford-permanent-page"]
+    },
+    {
+      "id": "thetford-style-plus-lite",
+      "maker": "Thetford",
+      "label": "Thetford Aqua-Magic Style Plus and Style Lite",
+      "models": ["Aqua-Magic Style Plus", "Aqua-Magic Style Lite"],
+      "part": "34100",
+      "part_name": "Water valve with drive arm",
+      "flush": "foot pedal",
+      "valve_place": null,
+      "bowl": "Ceramic",
+      "seat": null,
+      "source_status": "confirmed",
+      "source_note": "Read 2026-12-26. Thetford's parts lists for the Style Plus (Rev E, Nov 4, 2025) and the Style Lite (Rev C, Feb 24, 2025) both name 34100 as the water valve with drive arm, and both list a waste ball, not a blade.",
+      "sources": ["thetford-style-plus-parts", "thetford-style-lite-parts"]
+    },
+    {
+      "id": "thetford-bravura",
+      "maker": "Thetford",
+      "label": "Thetford Aqua-Magic Bravura",
+      "models": ["Aqua-Magic Bravura"],
+      "part": "31113",
+      "part_name": "Water module assembly",
+      "flush": "foot pedal",
+      "valve_place": null,
+      "bowl": null,
+      "seat": null,
+      "source_status": "confirmed",
+      "source_note": "Read 2026-12-26. Thetford's Bravura parts list (Rev E, Nov 4, 2025) names 31113 as the water module assembly and marks it limited availability. No Thetford document read states the bowl material. The tool offers it under a plastic bowl because Thetford's shared manual mentions a china bowl only for the Style II and Style Plus.",
+      "sources": ["thetford-bravura-parts"]
     }
   ],
   "sources": {
@@ -119,6 +149,9 @@
       "url": "https://www.thetford.com/app/uploads/2024/10/42109%5FSK%5FWaterValve%5FStyleII%5FRes%5F42049C-1.pdf",
       "supports": "the 42049 water valve kit for the Aqua-Magic Residence and Style II, the cartridge it contains, and the pedal that comes off before the valve does"
     },
+    "thetford-style-plus-parts": {"title": "Thetford Aqua-Magic Style Plus parts list, Rev E", "publisher": "Thetford", "url": "https://www.thetford.com/app/uploads/2024/10/PL_AMStylePlus_RevE_11042025.pdf", "supports": "34100 for the Style Plus, and the waste ball it closes with"},
+    "thetford-style-lite-parts": {"title": "Thetford Aqua-Magic Style Lite parts list, Rev C", "publisher": "Thetford", "url": "https://www.thetford.com/app/uploads/2024/10/PL_AMStyleLite_RevC_02242025.pdf", "supports": "34100 for the Style Lite, and the waste ball it closes with"},
+    "thetford-bravura-parts": {"title": "Thetford Bravura parts list, Rev E", "publisher": "Thetford", "url": "https://www.thetford.com/app/uploads/2024/10/PL_Bravura_RevE_11042025.pdf", "supports": "31113 for the Bravura, limited availability"},
     "thetford-amv-page": {
       "title": "Thetford Aqua-Magic V hand flush",
       "publisher": "Thetford",
@@ -147,7 +180,7 @@
       "title": "Thetford RV toilet support",
       "publisher": "Thetford",
       "url": "https://www.thetford.com/us/rv-toilet-support/",
-      "supports": "the published profile heights of the permanent toilets: Aqua-Magic VI 17.8 in high and 13.9 in low, Residence and Style II 18 in high and 12.5 in low"
+      "supports": "the published profile heights of the permanent toilets: Aqua-Magic VI 17.8 in high and 13.9 in low, Residence and Style II 18 in high and 12.5 in low, Style Plus 17.5 in high and 12.9 in low"
     },
     "thetford-identify-faq": {
       "title": "How do I identify my toilet model if it does not have a data tag?",
@@ -195,7 +228,8 @@
         { "maker": "Dometic", "model": "321", "height": "low profile 13.5", "source": "dometic-300-iom" },
         { "maker": "Thetford", "model": "Aqua-Magic VI", "height": "high 17.8, low 13.9", "source": "thetford-rv-support" },
         { "maker": "Thetford", "model": "Aqua-Magic Residence", "height": "high 18, low 12.5", "source": "thetford-rv-support" },
-        { "maker": "Thetford", "model": "Aqua-Magic Style II", "height": "high 18, low 12.5", "source": "thetford-rv-support" }
+        { "maker": "Thetford", "model": "Aqua-Magic Style II", "height": "high 18, low 12.5", "source": "thetford-rv-support" },
+        { "maker": "Thetford", "model": "Aqua-Magic Style Plus", "height": "high 17.5, low 12.9", "source": "thetford-rv-support" }
       ],
       "bowl_material": [
         { "maker": "Dometic", "model": "300 and 301", "material": "Polypropylene", "source": "dometic-300-iom" },
@@ -211,7 +245,8 @@
       ],
       "waste_gate": [
         { "maker": "Dometic", "part_name": "Flush ball, which rotates", "source": "dometic-300-iom" },
-        { "maker": "Thetford", "part_name": "Blade seal, on a blade that slides", "source": "thetford-water-module-31705" }
+        { "maker": "Thetford", "part_name": "Blade seal, on a blade that slides", "source": "thetford-water-module-31705" },
+        { "maker": "Thetford", "model": "Style Plus and Style Lite", "part_name": "Waste ball", "source": "thetford-style-plus-parts" }
       ]
     }
   }

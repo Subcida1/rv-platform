@@ -58,14 +58,16 @@ const ROUTES = {
   'dometic-300-400-gravity': { flush: 'foot', brand: 'dometic', dometic_valve: 'base' },
   'dometic-traveler-vacuflush': { flush: 'foot', brand: 'dometic', dometic_valve: 'pedal' },
   'thetford-aqua-magic-v-vi': { flush: 'hand', brand: 'thetford' },
-  'thetford-residence-style-ii': { flush: 'foot', brand: 'thetford', thetford_bowl: 'ceramic' }
+  'thetford-residence-style-ii': { flush: 'foot', brand: 'thetford', thetford_bowl: 'ceramic' },
+  'thetford-style-plus-lite': { flush: 'foot', brand: 'thetford', thetford_bowl: 'ceramic' },
+  'thetford-bravura': { flush: 'foot', brand: 'thetford', thetford_bowl: 'plastic' }
 };
 DATA.families.forEach((f) => {
   const route = ROUTES[f.id];
   check('the record\'s family ' + f.id + ' has a route through the questions', !!route);
   if (!route) return;
   const out = T.identify(route);
-  check('  and that route lands on it', out.result === 'family' && out.family === f.id,
+  check('  and that route lands on it', out.result === 'family' ? out.family === f.id : out.result === 'several' && out.families.indexOf(f.id) !== -1,
         JSON.stringify(out));
 });
 
@@ -79,12 +81,15 @@ check('an electric switch is out of scope, not a guess',
       T.identify({ flush: 'electric' }).result === 'electric');
 check('an unknown maker does not guess a part number',
       T.identify({ flush: 'foot', brand: 'unsure' }).result === 'brand-unknown');
-check('a plastic Thetford foot pedal shows both kits rather than guessing',
-      (function () { const o = T.identify({ flush: 'foot', brand: 'thetford', thetford_bowl: 'plastic' });
-        return o.result === 'two' && o.families.length === 2; })());
-check('a ceramic Thetford foot pedal is the Style II kit',
-      (function () { const o = T.identify({ flush: 'foot', brand: 'thetford', thetford_bowl: 'ceramic' });
-        return o.result === 'family' && T.FAMILIES[o.family].part === '42049'; })());
+/* A pedal Thetford is never handed one number: the Style Plus, Style Lite and Bravura used to be sent
+   to the Style II, Residence or VI kit (found Dec 26, 2026). */
+[['plastic', ['31705', '42049', '31113']], ['ceramic', ['42049', '34100']]].forEach((x) => {
+  const o = T.identify({ flush: 'foot', brand: 'thetford', thetford_bowl: x[0] });
+  const h = T.render(o);
+  check('a ' + x[0] + ' Thetford foot pedal shows every kit it could be', o.result === 'several' && o.families.length === x[1].length && x[1].every((n) => h.indexOf('<b>' + n + '</b>') !== -1));
+  check('  and says the data tag decides', /data tag decides/.test(h) && !/undefined|null/.test(h));
+});
+check('a ball gate is not called proof of a Dometic', /a ball can be either maker/.test(T.render({ result: 'brand-unknown' })));
 check('a hand lever Thetford is the Aqua-Magic V kit',
       (function () { const o = T.identify({ flush: 'hand', brand: 'thetford' });
         return T.FAMILIES[o.family].part === '31705'; })());

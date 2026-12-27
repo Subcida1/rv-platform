@@ -117,6 +117,28 @@ t('Negative or text weight', () => {
   assert.equal(one({ tireId: 'st225-75r15', range: 'E' }, W('abc', 2000)).ok, false);
 });
 t('Commas accepted', () => assert.equal(one({ tireId: 'st225-75r15', range: 'E', marginPct: 0 }, W('2,300', '2,100')).perTire, 2300));
+t('A space in the weight is read as the whole number, never as 2 pounds', () => {
+  const o = { tireId: 'st225-75r15', range: 'E', marginPct: 10 };
+  const plain = one(o, W('2300', '2300')).psi;
+  assert.equal(plain, 65);
+  for (const v of ['2 300', '2,300', ' 2300 ', '2\u00a0300', '2300 lb', '2300 lbs', '2300lbs.', '2300 pounds']) assert.equal(one(o, W(v, v)).psi, plain, v);
+});
+t('A weight that is not a clean number gets no pressure', () => {
+  const o = { tireId: 'st225-75r15', range: 'E', marginPct: 10 };
+  for (const v of ['2.300', '23OO', '8O', '2300-2500', '2', '1.1e3']) assert.equal(one(o, W(v, v)).ok, false, v);
+  assert.equal(one(o, { method: 'axle', axle: '4 600' }).perTire, 2530);
+  assert.equal(one(o, { method: 'axle', axle: '46' }).ok, false);
+});
+t('One weight for all axles takes a space too', () => {
+  assert.equal(T.groupAxle('9 200', 2), 4600); assert.equal(T.groupAxle('', 2), '');
+  assert.equal(one({ tireId: 'st225-75r15', range: 'E' }, { method: 'axle', axle: T.groupAxle('abc', 2) }).ok, false);
+});
+t('A sticker pressure we cannot read is asked about, never skipped', () => {
+  const o = { tireId: 'st225-75r15', range: 'E', marginPct: 10 };
+  assert.equal(one({ ...o, placardPsi: '80 psi' }, W(1500, 1500)).psi, 80);
+  for (const v of ['8O', '65-80', '0']) assert.equal(one({ ...o, placardPsi: v }, W(1500, 1500)).ok, false, v);
+  assert.equal(one({ ...o, placardPsi: '' }, W(1500, 1500)).ok, true);
+});
 t('Absurd weight rejected', () => assert.equal(one({ tireId: 'st225-75r15', range: 'E' }, W(999999, 1)).ok, false));
 
 // 8b. Motorhome sizes (added Dec 25, 2026): Goodyear G670 RV tables, lower of Goodyear and Toyo.
