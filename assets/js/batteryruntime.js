@@ -100,7 +100,7 @@
   if (!$('bt-answer')) return;
   function f(n) { return Math.round(n).toLocaleString('en-US'); }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-  function number(v) { var n = parseFloat(String(v).replace(/[,\s]/g, '')); return n > 0 && isFinite(n) ? n : 0; }
+  function number(v) { var m = /^(\d+(?:\.\d+)?|\.\d+)(?![ok])[a-z.]*$/i.exec(String(v).replace(/[,\s]/g, '')), n = m ? Number(m[1]) : 0; /* one whole number, never the first digits of a typo */ return n > 0 && isFinite(n) ? n : 0; }
 
   var S = { type: 'agm', hook: 'one', n: { one: 1, side: 2, chain: 2 }, ah: 100, own: false, edit: false,
     apps: APPS.map(function (a) { return Object.assign({}, a); }) };

@@ -220,8 +220,8 @@
     if (out.result === 'several') {
       var t = '<div class="panel panel-24">';
       var dom = FAMILIES[out.families[0]].maker === 'Dometic';
-      t += dom ? '<p class="body-15">It is one of these two kits, and they do not swap. The model number decides. Dometic puts its label on the toilet base.</p>'
-        : '<p class="body-15">It is one of these ' + (out.families.length === 2 ? 'two' : 'three') + ', and the parts do not swap. The model name on the data tag decides, so read it before you order.</p>';
+      t += dom ? '<p class="body-15">These are the two Dometic kits we cover, and they do not swap. The model number decides. Dometic puts its label on the toilet base. If your model is not listed under either one, neither is your kit.</p>'
+        : '<p class="body-15">These are the kits we cover for this kind of Thetford, and the parts do not swap. The model name on the data tag decides, so read it before you order. If the tag names another model, such as the Aurora or the Aqua-Magic IV, none of these is your kit.</p>';
       out.families.forEach(function (id) { t += familyHtml(id); });
       if (!dom) t += '<p class="note-sm">The tag names the model. <a class="link" href="https://www.thetford.com/us/faq/where-can-i-locate-the-serial-number-for-my-toilet/" target="_blank" rel="noopener">Thetford, where the serial number is</a>.</p>';
       t += '<p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" data-tv="reset">Start over</button></p>';

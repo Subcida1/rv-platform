@@ -33,11 +33,11 @@ t('ST205/75R14 C: 1760 lb at 50 psi', () => {
   assert.equal(r.psi, 50);
 });
 t('ST235/80R16 E: 3000 lb needs 65 psi, 3001 lb needs 70', () => {
-  assert.equal(one({ tireId: 'st235-80r16', range: 'E', marginPct: 0 }, W(3000, 10)).psi, 65);
-  assert.equal(one({ tireId: 'st235-80r16', range: 'E', marginPct: 0 }, W(3001, 10)).psi, 70);
+  assert.equal(one({ tireId: 'st235-80r16', range: 'E', marginPct: 0 }, W(3000, 2900)).psi, 65);
+  assert.equal(one({ tireId: 'st235-80r16', range: 'E', marginPct: 0 }, W(3001, 2900)).psi, 70);
 });
 t('Never rounds down: 2021 lb on ST225/75R15 needs 50 psi (2150), not 45 (2020)', () => {
-  assert.equal(one({ tireId: 'st225-75r15', range: 'E', marginPct: 0 }, W(2021, 1)).psi, 50);
+  assert.equal(one({ tireId: 'st225-75r15', range: 'E', marginPct: 0 }, W(2021, 1900)).psi, 50);
 });
 t('ST235/85R16 G: between 80 and 95 there is no 85 or 90 column, so 3700 lb goes to 95', () => {
   const r = one({ tireId: 'st235-85r16', range: 'G', marginPct: 0 }, W(3700, 3600));
@@ -129,6 +129,28 @@ t('A weight that is not a clean number gets no pressure', () => {
   assert.equal(one(o, { method: 'axle', axle: '4 600' }).perTire, 2530);
   assert.equal(one(o, { method: 'axle', axle: '46' }).ok, false);
 });
+t('One mistyped side never gives a low pressure', () => {
+  const o = { tireId: 'st225-75r15', range: 'E', marginPct: 10 };
+  assert.equal(one(o, W('1900', '2300')).psi, 65);
+  for (const [l, r] of [['1900', '2.300'], ['1900', '230'], ['230', '1900'], ['230', '230'], ['1900', '900']]) assert.equal(one(o, W(l, r)).ok, false, l + ' and ' + r);
+});
+t('A dropped last digit is asked about in every size, single and dual', () => {
+  for (const tire of T.TIRES) for (const rg of tire.ranges) for (const dual of [false, true]) {
+    const rows = T.usableRows(tire, rg, dual && !!tire.dual); if (!rows) continue;
+    const cap = rows[rows.length - 1].lbs * (dual && tire.dual ? 2 : 1), o = { tireId: tire.id, range: rg, dual };
+    for (let w = 1000; w <= cap; w += 90) {
+      const cut = String(Math.floor(w / 10));
+      assert.equal(one(o, W(cut, cut)).ok, false, tire.size + rg + ' ' + w);
+      assert.equal(one(o, { method: 'axle', axle: String(Math.floor(2 * w / 10)) }).ok, false, tire.size + rg + ' axle ' + 2 * w);
+    }
+  }
+});
+t('Short axle weights are asked about', () => {
+  const o = { tireId: 'st225-75r15', range: 'E', marginPct: 10 };
+  for (const v of ['460', '870']) assert.equal(one(o, { method: 'axle', axle: v }).ok, false, v);
+  assert.equal(one(o, { method: 'axle', axle: T.groupAxle('870', 2) }).ok, false);
+  assert.equal(one(o, { method: 'axle', axle: T.groupAxle('8700', 2) }).ok, true);
+});
 t('One weight for all axles takes a space too', () => {
   assert.equal(T.groupAxle('9 200', 2), 4600); assert.equal(T.groupAxle('', 2), '');
   assert.equal(one({ tireId: 'st225-75r15', range: 'E' }, { method: 'axle', axle: T.groupAxle('abc', 2) }).ok, false);
@@ -136,7 +158,7 @@ t('One weight for all axles takes a space too', () => {
 t('A sticker pressure we cannot read is asked about, never skipped', () => {
   const o = { tireId: 'st225-75r15', range: 'E', marginPct: 10 };
   assert.equal(one({ ...o, placardPsi: '80 psi' }, W(1500, 1500)).psi, 80);
-  for (const v of ['8O', '65-80', '0']) assert.equal(one({ ...o, placardPsi: v }, W(1500, 1500)).ok, false, v);
+  for (const v of ['8O', '65-80', '0', '5', '6.5']) assert.equal(one({ ...o, placardPsi: v }, W(1500, 1500)).ok, false, v);
   assert.equal(one({ ...o, placardPsi: '' }, W(1500, 1500)).ok, true);
 });
 t('Absurd weight rejected', () => assert.equal(one({ tireId: 'st225-75r15', range: 'E' }, W(999999, 1)).ok, false));

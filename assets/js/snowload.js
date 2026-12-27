@@ -43,6 +43,7 @@
  var ROOF_WIDTH = 8;        // feet: an assumption, said on the page. RVs run 8 to 8.5 wide
  var JAYCO_IN = 8;          // Jayco's towable manual: 8 inches or more of snow is excessive, a depth and not a weight
  var JAYCO_LOAD = JAYCO_IN * PER_IN_DEPTH; // the same 8 inches once settled, 10 lb/sq ft: the water box's early warning
+ var MAX_RATING = 100;      // lb/sq ft: an entry check. The highest published figure we found is 30
  var MAX_DEPTH = 120;       // inches: an entry check, a deeper figure is a typo
  var UNDER_MAX = 90;        // percent: at or under this, the load is safely inside the rating
  var AT_MAX = 100;          // percent: at or under this, it is at the edge of it
@@ -51,11 +52,13 @@
  function $(id) { return document.getElementById(id); }
  function num(v) {
    if (v === null || v === undefined) return null;
-   var s = String(v).replace(/[^0-9.\-]/g, '');
+   var s = String(v).replace(/ft\s*2/ig, 'ft').replace(/[^0-9.\-]/g, '');
    if (s === '' || s === '-' || s === '.') return null;
    var n = parseFloat(s);
    return isNaN(n) ? null : n;
  }
+ /* "30/40" used to be read as 3,040, which came out green. */
+ function oneNumber(raw) { return !/\d[^\d.]+\d/.test(String(raw).replace(/ft\s*2/ig, 'ft').replace(/[,\s]/g, '')); }
  /* THE ONE PURE FUNCTION. Reads the four raw values (as the DOM would give them, strings and
     all), names its basis, works out the load, and (when a rating is present) the comparison.
     Never touches the DOM, so the headless test can call it directly. */
@@ -125,6 +128,14 @@
      host.innerHTML = raw === '' ? notYet(water ? 'Enter the water equivalent' : 'Enter how deep the snow is', 'The weight appears here as you type.')
        : !water && r.qty > MAX_DEPTH ? notYet('Check the depth', 'Enter ' + MAX_DEPTH + ' inches or less.')
        : notYet((water ? 'Water equivalent' : 'Snow depth') + ' has to be a number of inches above zero');
+     if ($('snow-how')) $('snow-how').innerHTML = '';
+     return;
+   }
+
+   var rated = String(val('rating')).trim();
+   if (!oneNumber(val(water ? 'we' : 'depth'))) { host.innerHTML = notYet('Type one number', 'For a range, use the higher one.'); if ($('snow-how')) $('snow-how').innerHTML = ''; return; }
+   if (rated !== '' && (r.rating === null || !oneNumber(rated) || r.rating > MAX_RATING)) {
+     host.innerHTML = notYet('Check the roof rating', 'Type one number in pounds per square foot, like 30, or leave it blank.');
      if ($('snow-how')) $('snow-how').innerHTML = '';
      return;
    }

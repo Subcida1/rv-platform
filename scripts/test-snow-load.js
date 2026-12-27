@@ -161,6 +161,10 @@ check('no rating, 8 inches is not called light', !/say ok/.test(load({ depth: '8
 check('no rating, 7 inches says we cannot tell', /can't tell if your roof can hold this/.test(load({ depth: '7' }).html));
 /* 8 inches settled is 10 lb/ft2, which is 1.92 inches of water: the two boxes warn at the same load. */
 check('water box warns at Jayco\'s load', /Clear it soon/.test(load({ mode: 'water', we: '2' }).html) && !/Clear it soon/.test(load({ mode: 'water', we: '1.9' }).html));
+['30/40', '30-40', '3000', '0', 'abc'].forEach((g) => check('a rating typed as ' + g + ' is asked about, not used',
+  /Check the roof rating/.test(load({ depth: '12', rating: g }).html) && !/sp-say ok/.test(load({ depth: '12', rating: g }).html)));
+['30 lb/ft2', '30 psf', ' 30 '].forEach((g) => check('a rating typed as ' + g + ' is 30', /percent of the 30 lb/.test(load({ depth: '12', rating: g }).html)));
+check('a depth range is asked about', /Type one number/.test(load({ depth: '10-20', rating: '30' }).html));
 check('a typed rating can still read as inside it', /sp-say ok/.test(load({ depth: '4', rating: '30' }).html));
 check('no rating names the Jayco depth', load({ depth: '8' }).html.indexOf('Jayco calls 8 inches of snow or more excessive') !== -1);
 check('a typed non-number depth is named', load({ depth: 'abc' }).html.indexOf('Snow depth has to be a number') !== -1);

@@ -87,6 +87,7 @@ check('an unknown maker does not guess a part number',
   const o = T.identify({ flush: 'foot', brand: 'thetford', thetford_bowl: x[0] });
   const h = T.render(o);
   check('a ' + x[0] + ' Thetford foot pedal shows every kit it could be', o.result === 'several' && o.families.length === x[1].length && x[1].every((n) => h.indexOf('<b>' + n + '</b>') !== -1));
+  check('  and never says it must be one of them', !/It is one of these/.test(h) && /none of these is your kit/.test(h));
   check('  and says the data tag decides', /data tag decides/.test(h) && !/undefined|null/.test(h));
 });
 check('a ball gate is not called proof of a Dometic', /a ball can be either maker/.test(T.render({ result: 'brand-unknown' })));

@@ -85,11 +85,11 @@
       "part_name": "Water module assembly",
       "flush": "foot pedal",
       "valve_place": null,
-      "bowl": null,
+      "bowl": "Polypropylene",
       "seat": null,
       "source_status": "confirmed",
-      "source_note": "Read 2026-12-26. Thetford's Bravura parts list (Rev E, Nov 4, 2025) names 31113 as the water module assembly and marks it limited availability. No Thetford document read states the bowl material. The tool offers it under a plastic bowl because Thetford's shared manual mentions a china bowl only for the Style II and Style Plus.",
-      "sources": ["thetford-bravura-parts"]
+      "source_note": "Read 2026-12-26. Thetford's Bravura parts list (Rev E, Nov 4, 2025) names 31113 as the water module assembly and marks it limited availability. Thetford's support page calls the Bravura a lightweight polypropylene RV toilet, so the tool offers it under a plastic bowl.",
+      "sources": ["thetford-bravura-parts", "thetford-bravura-page"]
     }
   ],
   "sources": {
@@ -152,6 +152,7 @@
     "thetford-style-plus-parts": {"title": "Thetford Aqua-Magic Style Plus parts list, Rev E", "publisher": "Thetford", "url": "https://www.thetford.com/app/uploads/2024/10/PL_AMStylePlus_RevE_11042025.pdf", "supports": "34100 for the Style Plus, and the waste ball it closes with"},
     "thetford-style-lite-parts": {"title": "Thetford Aqua-Magic Style Lite parts list, Rev C", "publisher": "Thetford", "url": "https://www.thetford.com/app/uploads/2024/10/PL_AMStyleLite_RevC_02242025.pdf", "supports": "34100 for the Style Lite, and the waste ball it closes with"},
     "thetford-bravura-parts": {"title": "Thetford Bravura parts list, Rev E", "publisher": "Thetford", "url": "https://www.thetford.com/app/uploads/2024/10/PL_Bravura_RevE_11042025.pdf", "supports": "31113 for the Bravura, limited availability"},
+    "thetford-bravura-page": {"title": "Thetford Aqua-Magic Bravura", "publisher": "Thetford", "url": "https://www.thetford.com/us/thetford-support/aqua-magic-bravura/", "supports": "the Bravura as a polypropylene toilet with a single foot pedal"},
     "thetford-amv-page": {
       "title": "Thetford Aqua-Magic V hand flush",
       "publisher": "Thetford",

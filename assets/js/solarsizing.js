@@ -94,7 +94,7 @@
   function f(n) { return Math.round(n).toLocaleString('en-US'); }
   function pl(n) { return n + (n === 1 ? ' panel' : ' panels'); }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-  function number(v) { var n = parseFloat(String(v).replace(/[,\s]/g, '')); return n > 0 ? n : 0; }
+  function number(v) { var m = /^(\d+(?:\.\d+)?|\.\d+)(?![ok])[a-z.]*$/i.exec(String(v).replace(/[,\s]/g, '')), n = m ? Number(m[1]) : 0; /* one whole number, never the first digits of a typo */ return n > 0 ? n : 0; }
 
   var S = {
     place: 'Moab, UT', sun: [2.67, 3.56, 5.15, 6.5, 7.5, 8.3, 7.53, 6.68, 5.75, 4.34, 3.08, 2.32],

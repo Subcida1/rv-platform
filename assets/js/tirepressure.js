@@ -119,20 +119,26 @@
     var rows = usableRows(tire, opts.range, dual);
     if (!rows || !rows.length) return { ok: false, error: 'Pick the load range printed on your tire.' };
 
+    /* The lowest weight taken as real. A dropped digit is a tenth of the true weight, so a side under a
+       tenth of what its tires can carry is asked about, never answered with a low pressure. 400 and
+       1,000 are OriginRV's own floors, not a tire maker's. */
+    var low = Math.max(400, rows[rows.length - 1].lbs * (dual ? 2 : 1) / 10), lowAxle = Math.max(1000, 2 * low);
     var endLoad, estimated = false;
     if (axle.method === 'wheels') {
       var l = num(axle.left), r = num(axle.right);
       if (l === null || r === null) return { ok: false, error: 'Enter the weight on both sides of this axle.' };
       if (isNaN(l) || isNaN(r) || l <= 0 || r <= 0) return { ok: false, error: 'Weights have to be numbers above zero.' };
+      if (Math.min(l, r) < low) return { ok: false, error: 'One side looks too low. Type the full number, like 2300.' };
+      if (Math.min(l, r) * 2 < Math.max(l, r)) return { ok: false, error: 'One side is less than half the other. Check both numbers.' };
       endLoad = Math.max(l, r);
     } else {
       var a = num(axle.axle);
       if (a === null) return { ok: false, error: 'Enter the weight on this axle.' };
       if (isNaN(a) || a <= 0) return { ok: false, error: 'Weights have to be numbers above zero.' };
+      if (a < lowAxle) return { ok: false, error: 'That weight looks too low for an axle. Type the full number, like 4600.' };
       endLoad = a * HEAVY_SIDE_SHARE;
       estimated = true;
     }
-    if (endLoad < 100) return { ok: false, error: 'That weight looks too low. Type the full number, like 2300.' };
     if (endLoad > 40000) return { ok: false, error: 'That weight looks too high for one axle. Check the number.' };
 
     var perTire = dual ? endLoad / 2 : endLoad;
@@ -175,7 +181,7 @@
     res.reservePct = Math.round((res.psiLbs / perTire - 1) * 100);
 
     var placard = num(axle.placardPsi === undefined ? opts.placardPsi : axle.placardPsi);
-    if (placard !== null && !(placard > 0)) return { ok: false, error: 'The pressure on the sticker has to be one number, like 65.' };
+    if (placard !== null && !(placard >= 20)) return { ok: false, error: 'The pressure on the sticker has to be one number, like 65.' };
     if (placard !== null && !isNaN(placard) && placard > 0) {
       if (placard > maxPsi) {
         res.placardNote = 'above';
