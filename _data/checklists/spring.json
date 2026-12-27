@@ -7,7 +7,7 @@
   "Full spring guide"
  ],
  "warn": [
-  "Look for damage and leak test the propane before you light anything.",
+  "Look for damage and have the propane leak tested before you light anything. If you smell propane, get out first, touch no switches or flames, shut the tank valve only if you safely can, and call 911 from outside.",
   "If a carbon monoxide alarm sounds, get everyone outside and call 911."
  ],
  "after": "Full detail is in <a href=\"guides/de-winterize-rv\">how to de-winterize an RV</a>. Heading out? Read <a href=\"guides/rv-trip-planner\">the trip planner</a>. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
@@ -507,7 +507,7 @@
     },
     {
      "id": "leak",
-     "text": "With appliances off, open the valve slowly and soap test. Bubbles: close it and light nothing",
+     "text": "Have the propane system leak tested before you light anything. If you are not sure how to do a soap test, have a technician do it. Any bubble or other sign of a leak: close the valve, light nothing and call a technician",
      "link": [
       "guides/rv-propane-leak-test",
       "How to leak test"

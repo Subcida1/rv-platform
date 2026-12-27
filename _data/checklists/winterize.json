@@ -593,7 +593,7 @@
     },
     {
      "id": "bay",
-     "text": "Insulate or heat the wet bay. Never leave a space heater running in it",
+     "text": "Insulate or heat the wet bay (the compartment with your water hookups). Never leave a space heater running in it",
      "aff": "tank heat pad, pipe heat tape, insulation",
      "when": [
       "tt",
@@ -711,7 +711,7 @@
     },
     {
      "id": "gaps",
-     "text": "Seal gaps where mice could get in around pipes and cords. Never block a vent or drain hole",
+     "text": "Find and seal gaps where mice could get in around pipes and cords. Never block a vent or drain hole",
      "aff": "steel wool, sealant"
     },
     {

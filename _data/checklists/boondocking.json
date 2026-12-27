@@ -333,10 +333,6 @@
    "name": "While you are there",
    "steps": [
     {
-     "id": "water",
-     "text": "Take short showers and catch the cold water in a jug"
-    },
-    {
      "id": "watch",
      "text": "Check the battery and tank levels every day"
     },
@@ -484,6 +480,11 @@
      "text": "Leave the spot cleaner than you found it"
     }
    ]
+  }
+ ],
+ "tips": [
+  {
+   "text": "Take short showers and catch the cold water in a jug"
   }
  ]
 }

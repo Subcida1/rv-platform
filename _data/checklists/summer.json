@@ -8,7 +8,7 @@
  ],
  "warn": [
   "Heat in a closed RV can kill a pet or a person fast.",
-  "Never leave anyone relying on air conditioning without a backup and a temperature alarm."
+  "Never leave anyone relying on air conditioning without a backup and a temperature alarm. Confusion, fainting or very hot skin in the heat: call 911."
  ],
  "after": "Your owner's manual wins where it differs. Also see the <a href=\"checklists/monthly\">monthly</a> and <a href=\"checklists/quarterly\">quarterly</a> checklists. AC still not keeping up? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
@@ -300,14 +300,6 @@
    "name": "People and place",
    "steps": [
     {
-     "id": "heatill",
-     "text": "Know the signs of heat illness: cramps, heavy sweating, dizziness, headache, weakness, nausea. Get somewhere cool and get medical help. Confusion, fainting or very hot skin: call 911 right away"
-    },
-    {
-     "id": "fans",
-     "text": "Do not count on fans alone once it is 90 degrees inside. Run the AC or go somewhere cooler"
-    },
-    {
      "id": "meds",
      "text": "Plan how you will keep medicines cool if the power fails"
     },
@@ -514,6 +506,14 @@
      ]
     }
    ]
+  }
+ ],
+ "tips": [
+  {
+   "text": "Know the signs of heat illness: cramps, heavy sweating, dizziness, headache, weakness, nausea. Get somewhere cool and get medical help. Confusion, fainting or very hot skin: call 911 right away"
+  },
+  {
+   "text": "Do not count on fans alone once it is 90 degrees inside. Run the AC or go somewhere cooler"
   }
  ]
 }

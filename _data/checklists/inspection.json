@@ -621,7 +621,7 @@
     },
     {
      "id": "leak",
-     "text": "With appliances off, open the valve slowly and do a leak test. Any leak: close it and light nothing",
+     "text": "Get a propane leak test from a qualified technician or your inspector. Light nothing until it passes. If you smell propane, get out and stay out",
      "when": [
       "propane"
      ],
@@ -754,14 +754,15 @@
      "text": "Write down anything you could not test, and price it as if it does not work"
     },
     {
-     "id": "walkaway",
-     "text": "Be ready to walk away from soft floors, wide wall bubbles, frame cracks, a strong mold smell or a title that does not match"
-    },
-    {
      "id": "written",
      "text": "Get the price, and what is included, in writing"
     }
    ]
+  }
+ ],
+ "tips": [
+  {
+   "text": "Be ready to walk away from soft floors, wide wall bubbles, frame cracks, a strong mold smell or a title that does not match"
   }
  ]
 }

@@ -323,7 +323,7 @@
    "steps": [
     {
      "id": "ems",
-     "text": "With the pedestal breaker off, plug in the surge protector or EMS. Turn the breaker on and check it shows no faults",
+     "text": "With the pedestal breaker off, plug in the surge protector or EMS (a protector that also checks the power). Turn the breaker on and check it shows no faults",
      "aff": "surge protector, EMS"
     },
     {

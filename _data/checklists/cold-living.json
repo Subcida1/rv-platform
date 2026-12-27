@@ -8,7 +8,7 @@
  ],
  "warn": [
   "Carbon monoxide and fire kill people trying to stay warm.",
-  "Never heat with a stove, grill or outdoor heater. If a CO alarm sounds, get everyone outside and call 911."
+  "Never heat with a stove, grill or outdoor heater. If a CO alarm sounds, get everyone outside and call 911. If you smell propane, get out first, touch no switches or flames, shut the tank valve only if you safely can, and call 911 from outside."
  ],
  "after": "Your owner's manual wins where it differs. Pipes already froze? Start with <a href=\"guides/freeze-damage-triage\">freeze damage triage</a>. Leaving it empty? Use the <a href=\"checklists/winterize\">winterizing checklist</a>. No heat? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
@@ -139,11 +139,6 @@
    "Propane"
   ],
   [
-   "slides",
-   "Slide-outs",
-   "tt fw th popup tc c a"
-  ],
-  [
    "tankpads",
    "Tank heating pads",
    "tt fw th tc b c a"
@@ -184,7 +179,7 @@
  ],
  "gear": [
   {
-   "item": "Wireless thermometer with an alarm",
+   "item": "Wireless thermometer with a low-temperature alarm",
    "note": "Put the sensor where the pipes are.",
    "when": []
   },
@@ -246,37 +241,29 @@
      "aff": "LP and CO alarm, smoke alarm"
     },
     {
-     "id": "leak",
-     "text": "Leak test the propane system",
-     "when": [
-      "propane"
-     ],
-     "link": [
-      "guides/rv-propane-leak-test",
-      "Propane leak test"
-     ]
-    },
-    {
      "id": "furnace",
      "text": "Run the furnace and check the outside vent for soot or nests. Soot means shut it off and call for service",
      "link": [
       "guides/rv-furnace-carbon-monoxide",
       "Furnace and CO"
-     ]
+     ],
+     "picture": "Outside furnace vent"
     },
     {
      "id": "exits",
-     "text": "Make sure the door and exit windows open and everyone can use them"
+     "text": "Open the door and each exit window to make sure none is stuck or frozen shut"
     },
     {
      "id": "seals",
-     "text": "Fix gaps around doors, windows and slides. Insulate windows, but keep one exit window easy to open",
-     "aff": "window insulation, weather strip"
+     "text": "Find and fix gaps around doors, windows and slides. Insulate windows, but keep one exit window easy to open",
+     "aff": "window insulation, weather strip",
+     "picture": "Where gaps hide"
     },
     {
      "id": "sensor",
-     "text": "Put an alarm thermometer by the water pipes or in the wet bay",
-     "aff": "wireless thermometer"
+     "text": "Put a wireless thermometer sensor by the water pipes or in the water hookup compartment, so you can read the temperature from inside. Get one with a low-temperature alarm",
+     "aff": "wireless thermometer",
+     "picture": "Where the thermometer goes"
     },
     {
      "id": "gen",
@@ -298,25 +285,18 @@
    "name": "Heat",
    "steps": [
     {
-     "id": "mainoff",
-     "text": "Use the built-in heat as your main heat. On many RVs it also warms the pipes and tanks"
-    },
-    {
      "id": "steady",
-     "text": "Keep the heat on whenever there is water in the RV, even when you are out"
-    },
-    {
-     "id": "cabinets",
-     "text": "Open the cabinets under sinks so warm air reaches the pipes"
+     "text": "Keep the heat on while there is water in the RV. Before you go out and leave it running, turn off every portable heater, electric or propane, keep the furnace vents uncovered, and keep pets, children and guests away from heaters and controls"
     },
     {
      "id": "electric",
-     "text": "Use an electric heater only as extra: 1,500 watts or less, plugged straight into a wall outlet, clear of bedding, and not left alone",
+     "text": "Use an electric heater only as extra: 1,500 watts or less, on low or medium, never high. Plug it straight into a wall outlet, keep it at least 3 feet from bedding and anything else that can burn, and never leave it alone. Running it on high for long with other appliances can damage your shore power cord or electrical system",
      "link": [
       "tools/shore-power-load",
       "Shore power load"
      ],
-     "aff": "electric heater"
+     "aff": "electric heater",
+     "picture": "Electric heater setup"
     },
     {
      "id": "unvented",
@@ -378,7 +358,8 @@
      "when": [
       "hose"
      ],
-     "aff": "heated water hose"
+     "aff": "heated water hose",
+     "picture": "Hose and spigot"
     },
     {
      "id": "fill",
@@ -417,15 +398,8 @@
      ]
     },
     {
-     "id": "hose",
-     "text": "Let the sewer hose drain fully each time, then put it away",
-     "when": [
-      "standard"
-     ]
-    },
-    {
      "id": "gray",
-     "text": "If you have a gray tank, keep its valve shut between dumps and let the hose drain",
+     "text": "If you have a gray tank, keep its valve shut between dumps",
      "when": [
       "cassette",
       "composting",
@@ -514,6 +488,11 @@
      "aff": "dehumidifier"
     },
     {
+     "id": "wall",
+     "text": "Keep things from touching outside walls. Damp collects between the wall and the object",
+     "picture": "Keep things off outside walls"
+    },
+    {
      "id": "behind",
      "text": "Look behind cushions, under mattresses and in cabinets for damp"
     },
@@ -527,20 +506,14 @@
    "name": "Snow and storms",
    "steps": [
     {
-     "id": "slides",
-     "text": "Bring the slides in before heavy snow, if you can",
-     "when": [
-      "slides"
-     ]
-    },
-    {
      "id": "roof",
      "text": "Clear snow after each storm, from the ground. Do not climb on a snowy roof",
      "link": [
       "guides/roof-snow-load",
       "Roof snow load"
      ],
-     "aff": "snow broom"
+     "aff": "snow broom",
+     "picture": "Clear it from the ground"
     },
     {
      "id": "popup",
@@ -576,7 +549,13 @@
     },
     {
      "id": "thaw",
-     "text": "Warm the area slowly with room heat or a hair dryer. Never use an open flame"
+     "text": "Pipe inside the RV: warm up the whole RV and keep the furnace running",
+     "picture": "Pipe inside"
+    },
+    {
+     "id": "thawout",
+     "text": "Frozen hose or pipe outside: shut off the spigot and bring a hose inside without bending it. Warm a pipe with a hair dryer on low, held back, kept moving and dry. Never use a flame or heat gun",
+     "picture": "Hose or pipe outside"
     },
     {
      "id": "check",
@@ -587,6 +566,29 @@
      ]
     }
    ]
+  }
+ ],
+ "tips": [
+  {
+   "text": "Use the built-in heat as your main heat. On many RVs it also warms the pipes and tanks"
+  },
+  {
+   "text": "Open cabinet doors now and then to let air move"
+  },
+  {
+   "text": "Heavy snow with slide-outs: clear it from the ground as it comes, or bring them in",
+   "when": [
+    "tt",
+    "fw",
+    "th",
+    "popup",
+    "tc",
+    "c",
+    "a"
+   ]
+  },
+  {
+   "text": "Exposed pipes with little or no insulation usually mean the RV was not built for hard freezes"
   }
  ]
 }

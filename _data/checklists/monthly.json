@@ -208,7 +208,7 @@
     },
     {
      "id": "mold",
-     "text": "Look behind cushions, under mattresses and in closets for damp or mold. Dry wet spots within 24 to 48 hours and fix the leak",
+     "text": "Find and dry hidden damp: look behind cushions, under mattresses and in closets. Dry wet spots within 24 to 48 hours and fix the leak",
      "when": [
       "damp"
      ]
@@ -233,7 +233,7 @@
    "steps": [
     {
      "id": "hoses",
-     "text": "Check propane hoses and fittings for wear and leaks",
+     "text": "Look at the propane hoses and fittings for cracks and wear. If you smell propane, get out first, touch no switches or flames, shut the tank valve only if you safely can, and call 911 from outside",
      "link": [
       "guides/rv-propane-leak-test",
       "Leak testing"
