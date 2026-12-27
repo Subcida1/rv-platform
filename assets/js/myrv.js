@@ -302,8 +302,9 @@
   /* the RV with these fields changed and every other one kept */
   function amend(rv, fields) { return valid(Object.assign({}, rv, fields)); }
 
-  /* all of these keys or none. After a failure every key is cleared before the old values go back:
-     putting them back one by one can run out of room while a new, longer value is still there. */
+  /* All of these keys or none. A key that held something is never removed, because a browser that
+     refuses every write would not let it back. Keys that are new go first, then the old values go
+     back in rounds: each that gets shorter makes room for the ones that get longer. */
   function commit(values, box) {
     var was = {}, k;
     try { for (k in values) was[k] = box.getItem(k); } catch (e) { return false; }
@@ -311,10 +312,13 @@
       for (k in values) box.setItem(k, JSON.stringify(values[k]));
       return true;
     } catch (e) {
-      try {
-        for (k in was) box.removeItem(k);
-        for (k in was) if (was[k] !== null) box.setItem(k, was[k]);
-      } catch (e2) { /* storage is blocked, so nothing was written either */ }
+      for (k in was) if (was[k] === null) box.removeItem(k);
+      Object.keys(was).forEach(function () {
+        for (k in was) {
+          if (was[k] === null || box.getItem(k) === was[k]) continue;
+          try { box.setItem(k, was[k]); } catch (e2) { /* no room yet: the next round tries again */ }
+        }
+      });
       return false;
     }
   }
@@ -863,6 +867,30 @@
     b.parentNode.querySelector('[data-next]').textContent = nextText(job, log);
   }
 
+  /* a reminder's link brings back an RV the phone forgot */
+  function adopt(link) {
+    rv = link;
+    if (write({ myrv: rv })) {
+      flags.myrv_saved = 1;
+      flags.day = flags.day || ymd(new Date());
+      count('myrv_returned');
+    }
+  }
+  function takeLink() {
+    var link = window.RV_LINK ? fromLink(window.RV_LINK) : null;
+    window.RV_LINK = '';
+    return link;
+  }
+  /* a reminder opened in a tab that is already on this page changes only the part after the #, so
+     the page does not start again. The script in the head has read that part by now. */
+  function relink() {
+    var link = takeLink();
+    if (!link) return;
+    fresh(true);
+    if (!rv) { adopt(link); arrive(); }
+    else if (forSecond(link, rv, (second() || {}).rv)) swap();
+  }
+
   function boot() {
     var root = $('myrv');
     if (!root) return;
@@ -871,7 +899,7 @@
     /* the first RV is damaged or gone and the second is fine: show that one */
     var spare = rv ? null : second();
     if (spare) put(spare, null);
-    var linked = window.RV_LINK ? fromLink(window.RV_LINK) : null;
+    var linked = takeLink();
 
     $('my-make').onchange = makePicked;
     $('my-model').onchange = modelPicked;
@@ -909,18 +937,14 @@
     });
 
     window.addEventListener('storage', function () { fresh(true); });
+    window.addEventListener('hashchange', relink);
     window.addEventListener('pageshow', function () { fresh(true); });
     document.addEventListener('visibilitychange', function () { if (!document.hidden) fresh(true); });
 
     if (forSecond(linked, rv, (second() || {}).rv)) put(second(), mine());
-    /* A calendar link brings back an RV the phone forgot. It never replaces one that is saved. */
+    /* a link never replaces an RV that is saved */
     if (!rv && linked) {
-      rv = linked;
-      if (write({ myrv: rv })) {
-        flags.myrv_saved = 1;
-        flags.day = flags.day || ymd(new Date());
-        count('myrv_returned');
-      }
+      adopt(linked);
     } else if (rv && flags.day && flags.day < ymd(new Date())) {
       count('myrv_returned');
     }

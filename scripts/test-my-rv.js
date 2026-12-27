@@ -252,8 +252,8 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   const code = fs.readFileSync(path.join(root, 'assets/js/myrv.js'), 'utf8').split('/* ---------------- the page ---------------- */')[1];
   const fns = code.split(/\n(?= {2}function )/).filter((f) => /^ {2}function /.test(f));
   const writers = fns.filter((f) => /\b(write|put)\(|store\.set\('myrv(-done|-own|-other)?'/.test(f.replace(/^.*\n/, ''))).map((f) => f.match(/function (\w+)/)[1]).sort();
-  assert.deepStrictEqual(writers, ['boot', 'drop', 'loadBackup', 'put', 'save', 'saveAlt', 'saveOwn', 'savePlan', 'swap', 'toggleJob']);
-  for (const w of writers.filter((n) => n !== 'boot' && n !== 'put')) {
+  assert.deepStrictEqual(writers, ['adopt', 'boot', 'drop', 'loadBackup', 'put', 'save', 'saveAlt', 'saveOwn', 'savePlan', 'swap', 'toggleJob']);
+  for (const w of writers.filter((n) => !['adopt', 'boot', 'put'].includes(n))) {
     const body = fns.find((f) => f.includes('function ' + w + '('));
     assert(body.search(/!fresh\(\)/) > 0 && body.search(/!fresh\(\)/) < body.search(/\b(write|put)\(/), w + ' checks for another tab before it writes');
   }
@@ -273,6 +273,16 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
     assert.strictEqual(ok, room === 200, 'room ' + room);
     if (!ok) assert.deepStrictEqual(Object.fromEntries(box.m), held, 'put back with ' + room + ' free');
   }
+  // a browser that stops taking writes, at once or part way: a saved key is never left empty
+  for (let left = 0; left < 5; left++) {
+    const box = small(1e6, held), set = box.setItem.bind(box);
+    let n = left;
+    box.setItem = (k, v) => { if (n-- <= 0) throw new Error('refused'); set(k, v); };
+    const values = { myrv: { b: 1 }, 'myrv-done': {}, 'myrv-own': { c: 2 }, 'myrv-other': { d: 1 } };
+    assert.strictEqual(M.commit(values, box), left >= 4);
+    if (left === 0) assert.deepStrictEqual(Object.fromEntries(box.m), held, 'every write refused: storage as it was');
+    for (const k of Object.keys(held)) assert(box.m.get(k), k + ' still holds something after ' + left + ' writes');
+  }
   assert.strictEqual(M.commit({ a: 1 }, { getItem() { throw new Error('blocked'); } }), false);
 
   // a reminder opens the RV it is about
@@ -281,6 +291,11 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   assert(!M.forSecond(link2, kodiak, null) && !M.forSecond(null, kodiak, two.rv) && !M.forSecond(had, kodiak, two.rv));
   const twin = Object.assign({}, kodiak, { n: 2 });
   assert(M.forSecond(twin, kodiak, twin) && !M.forSecond(kodiak, kodiak, twin), 'two of the same RV');
+
+  // a reminder opened in a tab already on this page is followed too, through swap()
+  const relink = fns.find((f) => f.includes('function relink('));
+  assert(/fresh\(true\)[\s\S]*forSecond\(link, rv,[\s\S]*swap\(\)/.test(relink));
+  assert(/addEventListener\('hashchange', relink\)/.test(code) && /window\.RV_LINK = ''/.test(code), 'and each link is used once');
 
   // the second RV keeps its mark, floorplan and recall name through every change
   const full = { mk: 'Jayco', md: 'Jay Flight', yr: '2022', ty: 'travel-trailer', fp: 'jayco-jay-flight/280BHS', alt: 'JAY FLIGHT', n: 2 };
