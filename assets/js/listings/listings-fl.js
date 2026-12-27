@@ -73,7 +73,6 @@ window.RV_LISTINGS_FL = [
   ],  "base": "sun city center",  "areas": [
    "ruskin",
    "apollo beach",
-   "parrish",
    "riverview",
    "wimauma"
   ],  "region": null,  "spec": null,  "reg": "tampa-fl",  "seen": "Dec 2026",  "id": "biz-5b72a1da82"
