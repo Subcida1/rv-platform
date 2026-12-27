@@ -141,6 +141,8 @@
 
    var rated = String(val('rating')).trim();
    if (!oneNumber(val(water ? 'we' : 'depth'))) { host.innerHTML = notYet('Type one number', 'For a range, use the higher one.'); if ($('snow-how')) $('snow-how').innerHTML = ''; return; }
+   /* Typos ("2 fr") and other units ("1 yd") were read as inches. Number, then inches or nothing. */
+   if (!/^[\d.,\s]+(in\.?|inch|inches|"|\u201d)?$/i.test(String(val(water ? 'we' : 'depth')).trim())) { host.innerHTML = notYet('Type a number of inches', 'Like 14, with no other words.'); if ($('snow-how')) $('snow-how').innerHTML = ''; return; }
    if (rated !== '' && (r.rating === null || !oneNumber(rated) || r.rating > MAX_RATING)) {
      host.innerHTML = notYet('Check the roof rating', 'Type one number in pounds per square foot, like 30, or leave it blank.');
      if ($('snow-how')) $('snow-how').innerHTML = '';

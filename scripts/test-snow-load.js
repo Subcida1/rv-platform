@@ -167,6 +167,9 @@ check('water box warns at Jayco\'s load', /Clear it soon/.test(load({ mode: 'wat
 check('a depth range is asked about', /Type one number/.test(load({ depth: '10-20', rating: '30' }).html));
 ['2 ft 2 in', '2ft', '2 feet', '1 foot', "2'", "2' 2\""].forEach((d) => { const h = load({ depth: d, rating: '30' }).html;
  check('a depth typed as ' + d + ' is asked for in inches', /Type it in inches/.test(h) && !/sp-say ok/.test(h)); });
+['2 f', '2 fr', '2 fet', '2 f t', '2 f.t.', '2\u2018', '2\u00b4', '2`', '1 yd', '1 m', '2 cm'].forEach((d) => { ['depth', 'water'].forEach((m) => { const h = load(m === 'depth' ? { depth: d, rating: '30' } : { mode: 'water', we: d, rating: '30' }).html;
+ check(m + ' box never goes green for ' + d, !/sp-say ok/.test(h)); }); });
+['26', '26 in', '26 in.', '26 inches', '26"', '.5'].forEach((d) => check(d + ' still reads', /percent/.test(load({ depth: d, rating: '30' }).html)));
 check('a depth typed with inches still reads', /percent/.test(load({ depth: '26 in', rating: '30' }).html));
 check('a typed rating can still read as inside it', /sp-say ok/.test(load({ depth: '4', rating: '30' }).html));
 check('no rating names the Jayco depth', load({ depth: '8' }).html.indexOf('Jayco calls 8 inches of snow or more excessive') !== -1);
