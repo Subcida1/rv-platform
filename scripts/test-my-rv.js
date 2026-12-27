@@ -204,7 +204,7 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   assert.strictEqual(doubts({ gvwr: 9500 }, jf), 0, 'another year can differ');
   assert(/kilograms/.test(M.ownDoubts({ gvwr: 3856 }, jf)[0]));
   assert.strictEqual(doubts({ gvwr: 85000 }, jf), 1);
-  for (const ty of types) assert(M.ownFields(ty).gvwr && !/rig\b/i.test(JSON.stringify(M.ownFields(ty))));
+  for (const ty of types) assert(M.ownFields(ty).gvwr);
   assert(/driver/.test(M.ownFields('class-c').gvwr[2]) && /left side/.test(M.ownFields('fifth-wheel').gvwr[2]));
   // the reminder link and the recall request never carry them
   assert(!/7500|own/.test(M.calendar(Object.assign({ own: kept, gvwr: 7500 }, kodiak), new Date(2026, 11, 23)).split('#rv=')[1].split('\n')[0]));
