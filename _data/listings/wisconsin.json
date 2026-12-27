@@ -148,7 +148,8 @@
     "Wisconsin Dells": "west-wi",
     "Portage": "west-wi",
     "Hudson": "west-wi",
-    "River Falls": "west-wi"
+    "River Falls": "west-wi",
+    "Baldwin": "west-wi"
   },
   "listings": [
     {
@@ -1189,21 +1190,21 @@
     },
     {
       "n": "K and R Mobile RV Repair, LLC",
-      "c": "South central Wisconsin, WI",
+      "c": "Baldwin, WI",
       "p": "608-547-4494",
       "u": "https://krmobilervrepair.com/",
       "t": "mobile",
       "e": false,
       "r": false,
-      "d": "K and R Mobile RV Repair, LLC is a mobile RV repair and maintenance business in Wisconsin. Its operator, who has camped for over 45 years, offers on-site maintenance and repair including parts replacement (from fuses to air conditioners). The website is a work in progress and does not publish a street address, so the base place is unconfirmed; the phone number is published on the site.",
+      "d": "K and R Mobile RV Repair, LLC is a mobile RV repair and maintenance business in Wisconsin. Its operator, who has camped for over 45 years, offers on-site maintenance and repair including parts replacement (from fuses to air conditioners). The site gives an address in Baldwin and says it changes as they travel, so call first.",
       "g": [
         "mobile tech",
         "maintenance",
         "parts"
       ],
-      "base": null,
+      "base": "Baldwin",
       "areas": [],
-      "region": "Wisconsin",
+      "region": "Eau Claire and the west",
       "spec": "Travels, and its address changes. Call first. Mobile RV repair and maintenance",
       "evidence": {
         "phone_quote": "608-547-4494",
@@ -1216,8 +1217,7 @@
         ],
         "checked": "https://krmobilervrepair.com/contact-us",
         "audited": "2026-12-26"
-      },
-      "reg": "south-central-wi"
+      }
     },
     {
       "n": "Bayside Outdoors",

@@ -558,7 +558,7 @@ window.RV_LISTINGS_CO = [
    "loveland",
    "wellington",
    "greeley"
-  ],  "region": "Northern Colorado",  "reg": "front-range",  "seen": "Dec 2026",  "id": "biz-41dfbbc806"
+  ],  "region": "Northern Colorado",  "reg": "front-range",  "id": "biz-41dfbbc806"
  },
  {  "n": "Colorado's Premier RV Services",  "c": "Berthoud, CO",  "p": "970-342-6957",  "u": "https://www.coloradospremierrvservices.com/",  "t": "center",  "e": false,  "r": false,  "d": "Colorado's Premier RV Services is a shop-based RV repair business in Berthoud serving Northern Colorado. The site says it handles preventive maintenance, appliance and slide-room repair, warranty repairs, upgrades and trailer axle, suspension and brake repair.",  "g": [
    "RV repair",
@@ -647,7 +647,7 @@ window.RV_LISTINGS_CO = [
    "roof sealing"
   ],  "base": "durango",  "areas": [
    "durango"
-  ],  "region": "Southwest Colorado",  "reg": "southwest-co",  "seen": "Dec 2026",  "id": "biz-4873301fb9"
+  ],  "region": "Southwest Colorado",  "reg": "southwest-co",  "id": "biz-4873301fb9"
  },
  {  "n": "Roaming Buffalo RV Services",  "c": "Denver, CO",  "p": "303-507-4292",  "u": "https://roamingbuffrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Roaming Buffalo RV Services is a mobile RV repair and inspection business serving the greater Denver metro area. The site says its RVTAA-certified technician comes to the customer at home, a campsite or on the road for repairs, maintenance and inspections.",  "g": [
    "mobile RV repair",

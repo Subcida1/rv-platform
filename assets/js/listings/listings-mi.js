@@ -434,7 +434,7 @@ window.RV_LISTINGS_MI = [
    "saint clair shores",
    "roseville",
    "eastpointe"
-  ],  "region": "St. Clair and Macomb Counties",  "spec": "24/7 mobile RV repair",  "reg": "thumb-mi",  "seen": "Dec 2026",  "id": "biz-625025966d"
+  ],  "region": "St. Clair and Macomb Counties",  "spec": "24/7 mobile RV repair",  "reg": "thumb-mi",  "id": "biz-625025966d"
  },
  {  "n": "Epic RV",  "c": "Saint Clair, MI",  "p": "(734) 341-3242",  "u": "https://epic-rv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Epic RV is a mobile RV repair specialist for towables based in Saint Clair, Michigan. It works on travel trailers, fifth wheels, and toy haulers and handles roof repair and resealing, plumbing, electrical, chassis, brakes, axles and suspension, and awning and window repairs, along with seasonal prep and solar upgrades.",  "g": [
    "mobile tech",

@@ -1151,7 +1151,7 @@ window.RV_LISTINGS_TX = [
  },
  {  "n": "Katy RV Repair",  "c": "Houston, TX",  "p": "(713)819-6000",  "u": null,  "t": "center",  "e": false,  "r": false,  "d": "Small family-owned RV repair business serving the Katy area of west Houston. It handles air conditioning, roof replacements and reseals, heating systems, awning repair, electrical, converters and inverters, plumbing, water systems and water heaters, steps, windows, refrigerators, LP gas systems, holding tanks, Aqua-Hot, leveling systems, batteries, winterizing and floor repair, and offers scheduled services and safety checks.",  "g": [
    "rv service center"
-  ],  "base": "houston",  "areas": [],  "region": "Houston, TX",  "spec": "RV repair",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-443c61e1cd"
+  ],  "base": "houston",  "areas": [],  "region": "Houston, TX",  "spec": "RV repair",  "reg": "gulf-coast",  "id": "biz-443c61e1cd"
  },
  {  "n": "Atascocita RV Sales & Service",  "c": "Humble, TX",  "p": "(281) 570-6322",  "u": "https://atascocitarvsales.com/",  "t": "center",  "e": false,  "r": false,  "d": "Used RV dealer at 3010 Atascocita Road in Humble that also runs an RV service operation for travel trailers and Class B+ RVs. It sells new and pre-owned RVs, motorhomes and fifth wheels, and publishes a single phone number and address for both sales and service.",  "g": [
    "rv service center"
@@ -1206,7 +1206,7 @@ window.RV_LISTINGS_TX = [
    "inspections"
   ],  "base": "burleson",  "areas": [],  "region": "Dallas-Fort Worth, TX",  "spec": "mobile RV repair and maintenance",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-fe945e5903"
  },
- {  "n": "First Call Mobile RV Repair",  "c": "Mansfield, TX",  "p": "972-996-4600",  "u": "https://firstcallmobilervrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "RV repair business with a shop and a mobile fleet of technicians based in Mansfield. It handles preventive maintenance, roof and flooring repair and sealing, air conditioning, appliance repair and replacement, awning work, upgrades and pre-purchase checks.",  "g": [
+ {  "n": "First Call Mobile RV Repair",  "c": "Mansfield, TX",  "p": "972-996-4600",  "u": null,  "t": "both",  "e": false,  "r": false,  "d": "RV repair business with a shop and a mobile fleet of technicians based in Mansfield. It handles preventive maintenance, roof and flooring repair and sealing, air conditioning, appliance repair and replacement, awning work, upgrades and pre-purchase checks.",  "g": [
    "rv service center",
    "mobile tech"
   ],  "base": "mansfield",  "areas": [],  "region": "Dallas-Fort Worth, TX",  "spec": "RV repair shop and mobile service",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-c5ff5e6632"

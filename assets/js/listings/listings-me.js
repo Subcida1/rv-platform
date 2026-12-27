@@ -131,7 +131,7 @@ window.RV_LISTINGS_ME = [
    "dealer service",
    "chassis",
    "appliances"
-  ],  "base": null,  "areas": [],  "region": "Greater Portland / Cumberland County (Scarborough)",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-f2388fd71f"
+  ],  "base": null,  "areas": [],  "region": "Greater Portland / Cumberland County (Scarborough)",  "spec": null,  "reg": "southern-maine",  "id": "biz-f2388fd71f"
  },
  {  "n": "Northeast Transmission",  "c": "Biddeford, ME",  "p": "(207) 282-4039",  "u": "https://www.northeasttransmission.net/rv-repair",  "t": "center",  "e": true,  "r": false,  "d": "Biddeford repair shop with a dedicated RV repair line covering slide-out repair, awning repair and replacement, roof inspection and repair, RV bodywork and collision repair, chassis work (engines, transmissions, brakes, suspension, tires), HVAC, electrical diagnostics, plumbing and appliances. It advertises emergency repairs, heavy-duty RV service repairs and routine pre-trip maintenance on gas or diesel motorhomes.",  "g": [
    "service center",

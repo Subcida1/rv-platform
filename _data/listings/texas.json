@@ -4338,7 +4338,6 @@
           "We focus on quality, service, and getting your RV repaired fast.",
           "Be it a full diagnostic of your recreational vehicle prior to your big road trip or a professional service, We have the knowledge, experience, and commitment to excellence to provide you with the timely, effective, and cost-friendly RV services you desire, without breaking the bank."
         ],
-        "audited": "2026-12-26",
         "note": "Link removed 2026-12-26: the site shows only \"Website Suspended\"."
       }
     },
@@ -4643,7 +4642,7 @@
       "n": "First Call Mobile RV Repair",
       "c": "Mansfield, TX",
       "p": "972-996-4600",
-      "u": "https://firstcallmobilervrepair.com/",
+      "u": null,
       "t": "both",
       "e": false,
       "r": false,
@@ -4665,7 +4664,8 @@
           "We are the experts at RV Repair AND Mobile RV Repair!"
         ],
         "checked": "https://firstcallmobilervrepair.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Link removed 2026-12-26: the site's home page carries a long block of gambling text and links. The phone number on it still matches."
       }
     },
     {

@@ -113,7 +113,7 @@ window.RV_LISTINGS_WY = [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "rock springs",  "areas": [],  "region": null,  "spec": "In Wyoming in the summer and Arizona in the winter. interior systems only, no drivetrain or chassis",  "reg": "southwest-wy",  "seen": "Dec 2026",  "id": "biz-1cf559d09c"
+  ],  "base": "rock springs",  "areas": [],  "region": null,  "spec": "In Wyoming in the summer and Arizona in the winter. Interior systems only, no drivetrain or chassis.",  "reg": "southwest-wy",  "seen": "Dec 2026",  "id": "biz-1cf559d09c"
  },
  {  "n": "First Choice RV",  "c": "Rock Springs, WY",  "p": "307-212-6199",  "u": "https://www.firstchoicerving.com/parts-service",  "t": "center",  "e": false,  "r": false,  "d": "An RV dealer in Rock Springs with a parts store and a service department. The service team includes Forest River and Jayco factory trained technicians with 25 years of combined experience on non-motorized trailers. Offers routine maintenance work and hitch installation.",  "g": [
    "RV repair"

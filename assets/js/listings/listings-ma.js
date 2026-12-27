@@ -121,7 +121,7 @@ window.RV_LISTINGS_MA = [
  {  "n": "Freedom Rolls RV",  "c": "Palmer, MA",  "p": "855-305-3737",  "u": "https://freedomrollsrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Freedom Rolls RV is a mobile RV repair business owned by Ryan Baldyga and based in Palmer, Massachusetts. It describes itself as NRVTA/RVTAA certified and insured and brings on-site repairs to the customer's location. Its permanent spring, summer and fall service area is Western Massachusetts and Northern Connecticut.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "palmer",  "areas": [],  "region": "Western MA, Northern CT",  "spec": "Here spring through fall. In Sebring, Florida, for the winter.",  "reg": "western-ma",  "seen": "Dec 2026",  "id": "biz-be35c173aa"
+  ],  "base": "palmer",  "areas": [],  "region": "Western MA, Northern CT",  "spec": "Here spring through fall. The winter location changes each year, so ask where they are when you call.",  "reg": "western-ma",  "seen": "Dec 2026",  "id": "biz-be35c173aa"
  },
  {  "n": "Leano RV, LLC",  "c": "Phillipston, MA",  "p": "978-895-6141",  "u": "https://www.leanorv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Leano RV, LLC is a family-owned mobile RV service and repair business on Royalston Road in Phillipston, Massachusetts with more than 15 years in the camping industry. It lists maintenance, service and repair work covering roof maintenance, winterization and de-winterization, sanitation, slide-out service, sealing, appliances, electrical, plumbing, HVAC, LP systems and awnings. The site names an RVTI Level 2 RV Technician and RVTI Level 3 RV Slide Specialist.",  "g": [
    "mobile tech",

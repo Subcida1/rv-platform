@@ -244,11 +244,11 @@ window.RV_LISTINGS_WI = [
    "parts"
   ],  "base": "deforest",  "areas": [],  "region": "Madison area",  "spec": "RV service center (national chain, local shop)",  "reg": "south-central-wi",  "id": "biz-116e7afae6"
  },
- {  "n": "K and R Mobile RV Repair, LLC",  "c": "South central Wisconsin, WI",  "p": "608-547-4494",  "u": "https://krmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "K and R Mobile RV Repair, LLC is a mobile RV repair and maintenance business in Wisconsin. Its operator, who has camped for over 45 years, offers on-site maintenance and repair including parts replacement (from fuses to air conditioners). The website is a work in progress and does not publish a street address, so the base place is unconfirmed; the phone number is published on the site.",  "g": [
+ {  "n": "K and R Mobile RV Repair, LLC",  "c": "Baldwin, WI",  "p": "608-547-4494",  "u": "https://krmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "K and R Mobile RV Repair, LLC is a mobile RV repair and maintenance business in Wisconsin. Its operator, who has camped for over 45 years, offers on-site maintenance and repair including parts replacement (from fuses to air conditioners). The site gives an address in Baldwin and says it changes as they travel, so call first.",  "g": [
    "mobile tech",
    "maintenance",
    "parts"
-  ],  "base": null,  "areas": [],  "region": "Wisconsin",  "spec": "Travels, and its address changes. Call first. Mobile RV repair and maintenance",  "reg": "south-central-wi",  "seen": "Dec 2026",  "id": "biz-adc8975888"
+  ],  "base": "baldwin",  "areas": [],  "region": "Eau Claire and the west",  "spec": "Travels, and its address changes. Call first. Mobile RV repair and maintenance",  "reg": "west-wi",  "seen": "Dec 2026",  "id": "biz-eebbe07fb9"
  },
  {  "n": "Bayside Outdoors",  "c": "Green Bay, WI",  "p": "(920) 661-9500",  "u": "https://www.baysideoutdoorsgb.com/service-repair-rvs-powersports-boats-dealership--service",  "t": "center",  "e": false,  "r": false,  "d": "Bayside Outdoors is an RV, boat and powersports dealer in Green Bay, Wisconsin with a dedicated service department. Its trained technicians service RV brands including Shasta RV, Lance, NuCamp and InTech RV alongside marine products, and the shop keeps customers in and out of the service bay efficiently. It provides service in the Green Bay area.",  "g": [
    "rv dealer",

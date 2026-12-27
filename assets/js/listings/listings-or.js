@@ -8,7 +8,7 @@ window.RV_LISTINGS_OR = [
    "Roadside"
   ],  "base": "salem",  "reg": "portland-valley",  "seen": "Dec 2026",  "id": "biz-129d8f9cc2"
  },
- {  "n": "Peace of Mind Mobile RV Repair",  "c": "Eugene (Lane County)",  "p": "541-543-3781",  "u": "https://www.peaceofmindrvrepair.com/",  "t": "mobile",  "e": false,  "d": "Family-owned mobile and in-shop service with certified Level 2 and Level 3 technicians. Handles manufacturer and extended warranty, insurance, and financing. On-site at your home, storage, or campground.",  "g": [
+ {  "n": "Peace of Mind Mobile RV Repair",  "c": "Eugene (Lane County)",  "p": "541-543-3781",  "u": "https://www.peaceofmindrvrepair.com/",  "t": "both",  "e": false,  "d": "Family-owned mobile and in-shop service with certified Level 2 and Level 3 technicians. Handles manufacturer and extended warranty, insurance, and financing. On-site at your home, storage, or campground.",  "g": [
    "Certified techs",
    "Warranty work",
    "Mobile + in-shop"
@@ -334,7 +334,7 @@ window.RV_LISTINGS_OR = [
    "chiloquin"
   ],  "region": "Klamath Basin",  "reg": "southern",  "seen": "Dec 2026",  "id": "biz-8b509b53e3"
  },
- {  "n": "AAA RV Parts & Repair",  "c": "Klamath Falls",  "p": "541-205-3634",  "u": "https://rvklamath.com/",  "t": "center",  "e": false,  "d": "Family-owned RV parts and service center in Klamath Falls. A full line of RV repair parts, plus RV covers, air conditioners, and propane tanks. Accepts all insurance and extended warranties, and takes special orders with a quote for price and availability.",  "g": [
+ {  "n": "AAA RV Parts & Repair",  "c": "Klamath Falls",  "p": "541-205-3634",  "u": "https://rvklamath.com/",  "t": "both",  "e": false,  "d": "Family-owned RV parts and service center in Klamath Falls. A full line of RV repair parts, plus RV covers, air conditioners, and propane tanks. Accepts all insurance and extended warranties, and takes special orders with a quote for price and availability.",  "g": [
    "Parts and service",
    "Family owned",
    "Insurance accepted"
