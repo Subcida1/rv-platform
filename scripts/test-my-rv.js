@@ -230,7 +230,9 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   const one = M.record({ rv: Object.assign({ extra: 'x' }, kodiak), done: { 'monthly.tires': 1e12, nope: 1e12, 'monthly.alarms': 'x' }, own: kept }, +now);
   assert.deepStrictEqual(one, { rv: kodiak, done: { 'monthly.tires': 1e12 }, own: kept });
   const two = M.record({ rv: { mk: 'Jayco', md: 'Grayhawk', yr: 2020, ty: 'class-c', n: 2 }, done: null, own: kept }, +now);
-  assert.deepStrictEqual(two, { rv: { mk: 'Jayco', md: 'Greyhawk', yr: '2020', ty: 'class-c', n: 2 }, done: {}, own: null }, 'another RV\'s weights stay out');
+  assert.deepStrictEqual(two, { rv: { mk: 'Jayco', md: 'Greyhawk', yr: '2020', ty: 'class-c', n: 2 }, done: {}, own: kept }, 'weights typed for another RV are kept with its name');
+  assert.deepStrictEqual(M.ownFor(two.rv, two.own), {}, 'and never shown under this one');
+  assert.strictEqual(M.record({ rv: kodiak, own: { car: 'Nope|X|2020', gvwr: 7000 } }, +now).own, null);
   const file = M.backup([one, two], now);
   assert(/"saved": "2026-12-26"/.test(file), 'the reader\'s own date, not UTC');
   assert.deepStrictEqual(M.readBackup(file, +now), { rvs: [one, two], saved: '2026-12-26' });
@@ -244,6 +246,48 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   assert.deepStrictEqual(evil.rvs, [{ rv: kodiak, done: {}, own: null }]);
   assert.strictEqual(M.record(null, +now), null);
   assert.strictEqual(M.record({ rv: null }, +now), null);
+  assert.strictEqual(M.readBackup(file.replace('2026-12-26', '2026-99-99'), +now).saved, '', 'an impossible date is left out');
+
+  // two tabs: every function that writes looks at storage first, and nothing else writes
+  const code = fs.readFileSync(path.join(root, 'assets/js/myrv.js'), 'utf8').split('/* ---------------- the page ---------------- */')[1];
+  const fns = code.split(/\n(?= {2}function )/).filter((f) => /^ {2}function /.test(f));
+  const writers = fns.filter((f) => /\b(write|put)\(|store\.set\('myrv(-done|-own|-other)?'/.test(f.replace(/^.*\n/, ''))).map((f) => f.match(/function (\w+)/)[1]).sort();
+  assert.deepStrictEqual(writers, ['boot', 'drop', 'loadBackup', 'put', 'save', 'saveAlt', 'saveOwn', 'savePlan', 'swap', 'toggleJob']);
+  for (const w of writers.filter((n) => n !== 'boot' && n !== 'put')) {
+    const body = fns.find((f) => f.includes('function ' + w + '('));
+    assert(body.search(/!fresh\(\)/) > 0 && body.search(/!fresh\(\)/) < body.search(/\b(write|put)\(/), w + ' checks for another tab before it writes');
+  }
+  assert(!/store\.set\('myrv(-done|-own|-other)?'/.test(code), 'saved RVs are written only through write()');
+
+  // storage that fills up half way: all of the keys or none, whatever their sizes
+  const small = (room, start) => {
+    const m = new Map(Object.entries(start)), size = () => [...m].reduce((n, [k, v]) => n + k.length + v.length, 0);
+    const max = size() + room;
+    return { m, getItem: (k) => (m.has(k) ? m.get(k) : null), removeItem: (k) => m.delete(k),
+      setItem(k, v) { const was = m.get(k); m.set(k, String(v)); if (size() > max) { if (was === undefined) m.delete(k); else m.set(k, was); throw new Error('full'); } } };
+  };
+  const held = { myrv: '{"a":1}', 'myrv-done': '{"jobs":"' + 'x'.repeat(90) + '"}', 'myrv-own': 'null', else: 'kept' };
+  for (const room of [0, 20, 50, 80, 200]) {
+    const box = small(room, held);
+    const ok = M.commit({ myrv: { b: 'y'.repeat(60) }, 'myrv-done': {}, 'myrv-own': { c: 'z'.repeat(150) }, 'myrv-other': { d: 1 } }, box);
+    assert.strictEqual(ok, room === 200, 'room ' + room);
+    if (!ok) assert.deepStrictEqual(Object.fromEntries(box.m), held, 'put back with ' + room + ' free');
+  }
+  assert.strictEqual(M.commit({ a: 1 }, { getItem() { throw new Error('blocked'); } }), false);
+
+  // a reminder opens the RV it is about
+  const link2 = M.fromLink(M.calendar(two.rv, now).replace(/\r\n /g, '').match(/URL:\S+#rv=(\S+)/)[1]);
+  assert(M.forSecond(link2, kodiak, two.rv) && !M.forSecond(link2, two.rv, kodiak));
+  assert(!M.forSecond(link2, kodiak, null) && !M.forSecond(null, kodiak, two.rv) && !M.forSecond(had, kodiak, two.rv));
+  const twin = Object.assign({}, kodiak, { n: 2 });
+  assert(M.forSecond(twin, kodiak, twin) && !M.forSecond(kodiak, kodiak, twin), 'two of the same RV');
+
+  // the second RV keeps its mark, floorplan and recall name through every change
+  const full = { mk: 'Jayco', md: 'Jay Flight', yr: '2022', ty: 'travel-trailer', fp: 'jayco-jay-flight/280BHS', alt: 'JAY FLIGHT', n: 2 };
+  assert.deepStrictEqual(M.amend(full, { fp: 'jayco-jay-flight/130BH' }), Object.assign({}, full, { fp: 'jayco-jay-flight/130BH' }));
+  assert.deepStrictEqual(M.amend(full, { alt: 'JAY FLIGHT SLX' }), Object.assign({}, full, { alt: 'JAY FLIGHT SLX' }));
+  assert(M.calendar(M.amend(full, { alt: '' }), now).includes('UID:myrv-yearly-2@originrv.com'));
+
   // the second RV's reminders sit beside the first one's
   assert(M.calendar(two.rv, now).includes('UID:myrv-monthly-2@originrv.com') && M.calendar(kodiak, now).includes('UID:myrv-monthly@originrv.com'));
 

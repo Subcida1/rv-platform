@@ -283,13 +283,46 @@
     Object.keys(from).forEach(function (k) { if (/^(string|number)$/.test(typeof from[k])) text[k] = String(from[k]); });
     var car = valid(text);
     if (!car) return null;
-    var known = {}, done = {}, own = ownFor(car, raw.own);
+    var known = {}, done = {}, own = ownAny(raw.own);
     D.lists.forEach(function (l) { l.steps.forEach(function (s) { known[l.id + '.' + s.id] = 1; }); });
     Object.keys(raw.done || {}).forEach(function (k) {
       var at = raw.done[k];
       if (known[k] && typeof at === 'number' && at > 0 && at < +now + 864e5) done[k] = at;
     });
-    return { rv: car, done: done, own: Object.keys(own).length ? Object.assign({ car: carKey(car) }, own) : null };
+    return { rv: car, done: done, own: own };
+  }
+  /* weights with the RV they were typed for: kept even when that is another year of this one */
+  function ownAny(saved) {
+    var p = saved && typeof saved.car === 'string' ? saved.car.split('|') : [];
+    var car = p.length === 3 && /^(19|20)\d\d$/.test(p[2]) && modelOf({ mk: p[0], md: p[1] }) ? { mk: p[0], md: p[1], yr: p[2] } : null;
+    var own = car ? ownFor(car, saved) : {};
+    return Object.keys(own).length ? Object.assign({ car: saved.car }, own) : null;
+  }
+
+  /* the RV with these fields changed and every other one kept */
+  function amend(rv, fields) { return valid(Object.assign({}, rv, fields)); }
+
+  /* all of these keys or none. After a failure every key is cleared before the old values go back:
+     putting them back one by one can run out of room while a new, longer value is still there. */
+  function commit(values, box) {
+    var was = {}, k;
+    try { for (k in values) was[k] = box.getItem(k); } catch (e) { return false; }
+    try {
+      for (k in values) box.setItem(k, JSON.stringify(values[k]));
+      return true;
+    } catch (e) {
+      try {
+        for (k in was) box.removeItem(k);
+        for (k in was) if (was[k] !== null) box.setItem(k, was[k]);
+      } catch (e2) { /* storage is blocked, so nothing was written either */ }
+      return false;
+    }
+  }
+  /* a reminder opens the RV it is about: is that the second one? */
+  function forSecond(link, first, other) {
+    var hits = function (r) { return !!r && carKey(r) === carKey(link); };
+    if (!link || !hits(other)) return false;
+    return !hits(first) || ((link.n || 1) === (other.n || 1) && (first.n || 1) !== (link.n || 1));
   }
 
   function dashed(d) { return ymd(d).replace(/(\d{4})(\d\d)(\d\d)/, '$1-$2-$3'); }
@@ -306,7 +339,8 @@
     var rvs = d.rvs.slice(0, 2).map(function (r) { return record(r, now); });
     if (!rvs.length || rvs.indexOf(null) >= 0) return { error: 'We could not read the RV in that file. Nothing was changed.' };
     if (rvs[1]) { rvs[1].rv.n = rvs[0].rv.n === 2 ? undefined : 2; }
-    return { rvs: JSON.parse(JSON.stringify(rvs)), saved: /^\d{4}-\d\d-\d\d$/.test(d.saved) ? d.saved : '' };
+    var real = /^\d{4}-\d\d-\d\d$/.test(d.saved) && !isNaN(new Date(d.saved + 'T12:00'));
+    return { rvs: JSON.parse(JSON.stringify(rvs)), saved: real ? d.saved : '' };
   }
 
   function addDays(from, n) { return new Date(from.getFullYear(), from.getMonth(), from.getDate() + n); }
@@ -347,7 +381,8 @@
       calendar: calendar, fromLink: fromLink, fromSpecs: fromSpecs, plansFor: plansFor, planOf: planOf,
       plansForType: plansForType, replaces: replaces,
       specWarning: specWarning, pounds: pounds, ownFor: ownFor, ownDoubts: ownDoubts, ownFields: ownFields,
-      refused: refused, makers: makers, record: record, backup: backup, readBackup: readBackup };
+      refused: refused, makers: makers, record: record, backup: backup, readBackup: readBackup,
+      commit: commit, forSecond: forSecond, amend: amend };
     return;
   }
 
@@ -363,25 +398,40 @@
     get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
   };
-  /* all of these keys or none: a full or blocked storage puts back what was there */
-  function commit(values) {
-    var was = {}, k;
+  var rv = null, flags = {}, asked = 0, adding = false, onYes = null, seen = '';
+
+  /* TWO TABS. Each tab draws once and remembers what storage held then. Before any write it looks
+     again: if another tab changed anything, it writes nothing, draws them afresh and says so. */
+  function stored() {
     try {
-      for (k in values) was[k] = localStorage.getItem(k);
-      for (k in values) localStorage.setItem(k, JSON.stringify(values[k]));
-      return true;
-    } catch (e) {
-      for (k in was) try { if (was[k] === null) localStorage.removeItem(k); else localStorage.setItem(k, was[k]); } catch (e2) { /* nothing more to try */ }
-      return false;
-    }
+      return ['myrv', 'myrv-other', 'myrv-done', 'myrv-own'].map(function (k) { return localStorage.getItem(k); }).join('\n');
+    } catch (e) { return seen; }
   }
-  var rv = null, flags = {}, asked = 0, adding = false, onYes = null;
+  function fresh(quiet) {
+    if (stored() === seen) return true;
+    seen = stored();
+    rv = valid(store.get('myrv'));
+    if (rv) showHome(); else showPicker();
+    note('Your saved RVs changed in another tab, so this page was refreshed.' + (quiet === true ? '' : ' Try again.'));
+    if (quiet !== true) window.scrollTo(0, 0);
+    return false;
+  }
+  function note(text) {
+    $('my-note').textContent = text;
+    $('my-note').hidden = !text;
+  }
 
   /* the RV on show, and the second one when there is one */
   function mine() { return record({ rv: rv, done: store.get('myrv-done'), own: store.get('myrv-own') }, Date.now()); }
   function second() { return record(store.get('myrv-other'), Date.now()); }
+  function write(values) {
+    var ok = false;
+    try { ok = commit(values, localStorage); } catch (e) { ok = false; }
+    seen = stored();
+    return ok;
+  }
   function put(first, other) {
-    var ok = commit({ myrv: first.rv, 'myrv-done': first.done, 'myrv-own': first.own, 'myrv-other': other });
+    var ok = write({ myrv: first.rv, 'myrv-done': first.done, 'myrv-own': first.own, 'myrv-other': other });
     if (ok) rv = first.rv;
     return ok;
   }
@@ -448,6 +498,7 @@
   function showPicker(start, add) {
     var from = add ? null : start || rv;
     adding = !!add;
+    note('');
     $('my-save').hidden = adding;
     $('my-load-row').hidden = !!rv;
     /* a specs link to the RV already saved: keep what the link does not know */
@@ -474,6 +525,7 @@
   }
 
   function save(add) {
+    if (!fresh()) return;
     var next = valid({ mk: $('my-make').value, md: $('my-model').value, yr: $('my-year').value,
       ty: $('my-type').value, fp: $('my-plan').value });
     if (!next) {
@@ -490,9 +542,12 @@
       return;
     }
     if (rv && rv.n) next.n = rv.n;
-    if (rv && changed) store.set('myrv-done', {});
+    var kept = write(rv && changed ? { myrv: next, 'myrv-done': {} } : { myrv: next });
+    if (!kept && valid(store.get('myrv'))) {
+      $('my-err').textContent = 'This browser would not save it. Your ' + named(rv) + ' is still here.';
+      return;
+    }
     rv = next;
-    var kept = store.set('myrv', rv);
     if (kept && !flags.day) flags.day = ymd(new Date());
     if (kept) count('myrv_saved');
     arrive();
@@ -507,9 +562,10 @@
   /* ---------------- the second RV and the backup file ---------------- */
 
   function swap() {
+    if (!fresh()) return;
     var other = second();
     if (!other) return;
-    if (put(other, mine())) arrive(); else tell('This browser would not switch. Nothing was changed.');
+    if (put(other, mine())) arrive(); else { note('This browser would not switch. Nothing was changed.'); window.scrollTo(0, 0); }
   }
   function keepHtml(other) {
     return '<section class="panel" id="my-keep"><h2>Backup and second RV</h2>' +
@@ -533,10 +589,19 @@
     $('my-ask').innerHTML += '<p><button type="button" class="btn btn-primary" data-yes>' + esc(yes) + '</button> ' +
       '<button type="button" class="btn btn-ghost" data-no>Keep what is here</button></p>';
   }
+  function askDrop() {
+    if (!fresh()) return;
+    ask('Remove your ' + named(second().rv) + ', with its Done jobs and label weights?', 'Remove it', drop);
+  }
+  function drop() {
+    if (!fresh()) return;
+    if (put(mine(), null)) { showHome(); tell('Removed.'); } else tell('This browser would not remove it. Nothing was changed.');
+  }
   function saveBackup() {
+    if (!fresh()) return;
     var now = new Date(), other = second();
     fileOut(backup([mine()].concat(other || []), now), 'application/json', 'my-rv-backup-' + dashed(now) + '.json');
-    tell('Your backup file is in this device\'s downloads. It goes nowhere else unless you send it.');
+    tell('Look for the backup file in this device\'s downloads. It goes nowhere else unless you send it.');
   }
   function names(records) { return records.map(function (r) { return named(r.rv); }).join(' and your '); }
   function loadBackup(file) {
@@ -545,7 +610,9 @@
     file.text().then(function (text) {
       var got = readBackup(text, Date.now());
       if (got.error) { tell(got.error); return; }
+      if (!fresh()) return;
       var load = function () {
+        if (!fresh()) return;
         if (put(got.rvs[0], got.rvs[1] || null)) arrive();
         else tell('This browser would not save it. Nothing was changed.');
       };
@@ -629,14 +696,7 @@
           '</label><select id="my-alt"></select></div>';
         var own = car.alt ? [['*', 'Use my model name (' + car.md + ')']] : [];
         fill($('my-alt'), own.concat(names.map(pair)), 'Try another name');
-        $('my-alt').onchange = function () {
-          if (!this.value) return;
-          var next = valid({ mk: rv.mk, md: rv.md, yr: rv.yr, ty: rv.ty, fp: rv.fp, alt: this.value === '*' ? '' : this.value });
-          if (!next || (this.value !== '*' && !next.alt)) return;
-          rv = next;
-          store.set('myrv', rv);
-          loadRecalls();
-        };
+        $('my-alt').onchange = saveAlt;
       });
     });
   }
@@ -676,6 +736,7 @@
     $('my-own').scrollIntoView();   // the site header is stuck to the top and would cover the first box
   }
   function saveOwn() {
+    if (!fresh()) return;
     var fields = ownFields(rv.ty), next = { car: carKey(rv) }, bad = null;
     Object.keys(fields).forEach(function (k) {
       var n = pounds($('own-' + k).value);
@@ -686,13 +747,23 @@
       $('own-' + bad).focus();
       return;
     }
-    if (!store.set('myrv-own', Object.keys(next).length > 1 ? next : null)) { $('own-err').textContent = 'This browser would not save them.'; return; }
+    if (!write({ 'myrv-own': Object.keys(next).length > 1 ? next : null })) { $('own-err').textContent = 'This browser would not save them.'; return; }
     drawSpecs();
   }
   function drawSpecs() {
     $('my-specs').outerHTML = specsHtml();
     fillPlans();
     $('my-specs-h').focus();
+  }
+
+  function saveAlt() {
+    var name = $('my-alt').value;
+    if (!name || !fresh()) return;
+    var next = amend(rv, { alt: name === '*' ? '' : name });
+    if (!next || (name !== '*' && !next.alt)) return;
+    rv = next;
+    write({ myrv: rv });
+    loadRecalls();
   }
 
   function specsHtml() {
@@ -732,7 +803,8 @@
     var model = modelOf(rv);
     var warranty = D.warranty[rv.mk];
     var rest = u.more.reduce(function (n, g) { return n + g.jobs.length; }, 0);
-    $('my-h1').textContent = rv.yr + ' ' + short(rv.mk) + ' ' + rv.md;
+    note('');
+    $('my-h1').textContent = named(rv);
     $('my-lede').hidden = true;
     $('my-pick').hidden = true;
     $('my-home').hidden = false;
@@ -760,10 +832,11 @@
   }
 
   function savePlan() {
-    var next = valid({ mk: rv.mk, md: rv.md, yr: rv.yr, ty: rv.ty, alt: rv.alt, fp: $('my-plan2').value });
+    if (!fresh()) return;
+    var next = amend(rv, { fp: $('my-plan2').value });
     if (!next || !next.fp) return;
     rv = next;
-    store.set('myrv', rv);
+    write({ myrv: rv });
     drawSpecs();
   }
 
@@ -776,6 +849,18 @@
   function download() {
     fileOut(calendar(rv, new Date()), 'text/calendar', 'my-rv-reminders.ics');
     count('myrv_calendar');
+  }
+
+  function toggleJob(b) {
+    if (!fresh()) return;
+    var log = store.get('myrv-done') || {}, key = b.getAttribute('data-job');
+    var job = { key: key, days: +b.getAttribute('data-days') };
+    if (current(job, log)) delete log[key]; else log[key] = Date.now();
+    write({ 'myrv-done': log });
+    var done = current(job, log);
+    b.textContent = done ? 'Undo' : 'Done';
+    b.setAttribute('aria-label', jobLabel(done, b.getAttribute('aria-label').replace(/^(Done|Undo): /, '')));
+    b.parentNode.querySelector('[data-next]').textContent = nextText(job, log);
   }
 
   function boot() {
@@ -810,34 +895,28 @@
       if (b.hasAttribute('data-add')) showPicker(null, true);
       if (b.hasAttribute('data-backup')) saveBackup();
       if (b.hasAttribute('data-load')) $('my-file').click();
-      if (b.hasAttribute('data-drop')) ask('Remove your ' + named(second().rv) + ', with its Done jobs and label weights?', 'Remove it', function () {
-        if (put(mine(), null)) { showHome(); tell('Removed.'); }
-      });
+      if (b.hasAttribute('data-drop')) askDrop();
       if (b.hasAttribute('data-yes') && onYes) onYes();
       if (b.hasAttribute('data-no')) { onYes = null; $('my-ask').hidden = true; $('my-keep').querySelector('button').focus(); }
       if (b.hasAttribute('data-own')) ownForm();
       if (b.hasAttribute('data-own-save')) saveOwn();
       if (b.hasAttribute('data-own-cancel')) drawSpecs();
-      if (b.hasAttribute('data-job')) {
-        var log = store.get('myrv-done') || {}, key = b.getAttribute('data-job');
-        var job = { key: key, days: +b.getAttribute('data-days') };
-        if (current(job, log)) delete log[key]; else log[key] = Date.now();
-        store.set('myrv-done', log);
-        var done = current(job, log);
-        b.textContent = done ? 'Undo' : 'Done';
-        b.setAttribute('aria-label', jobLabel(done, b.getAttribute('aria-label').replace(/^(Done|Undo): /, '')));
-        b.parentNode.querySelector('[data-next]').textContent = nextText(job, log);
-      }
+      if (b.hasAttribute('data-job')) toggleJob(b);
     });
 
     root.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' && /^own-/.test(e.target.id)) saveOwn();
     });
 
+    window.addEventListener('storage', function () { fresh(true); });
+    window.addEventListener('pageshow', function () { fresh(true); });
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) fresh(true); });
+
+    if (forSecond(linked, rv, (second() || {}).rv)) put(second(), mine());
     /* A calendar link brings back an RV the phone forgot. It never replaces one that is saved. */
     if (!rv && linked) {
       rv = linked;
-      if (store.set('myrv', rv)) {
+      if (write({ myrv: rv })) {
         flags.myrv_saved = 1;
         flags.day = flags.day || ymd(new Date());
         count('myrv_returned');
@@ -846,6 +925,7 @@
       count('myrv_returned');
     }
     var pick = fromSpecs(window.RV_PICK);
+    seen = stored();
     if (pick) showPicker(pick); else if (rv) showHome(); else showPicker();
   }
 
