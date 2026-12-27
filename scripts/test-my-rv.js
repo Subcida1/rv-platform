@@ -150,6 +150,38 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   assert.strictEqual(M.fromSpecs('constructor'), null);
   assert.strictEqual(M.fromSpecs('%E0%A4%A'), null);
   assert.strictEqual(M.fromLink('mk=Jayco&md=Jay+Flight&yr=2022&ty=travel-trailer&fp=nope%2F1').fp, undefined);
+  // a model sold as two types offers and keeps only the saved type's floorplans
+  const both = ['Brinkley RV|Model I', 'Highland Ridge|Roamer', 'Highland Ridge|Open Range 3X'];
+  const kinds = {};
+  for (const l of Object.values(S)) (kinds[l.mk + '|' + l.md] = kinds[l.mk + '|' + l.md] || new Set()).add(l.ty);
+  assert.deepStrictEqual(Object.keys(kinds).filter((k) => kinds[k].size > 1).sort(), both.sort());
+  for (const k of both) {
+    const [mk, md] = k.split('|');
+    for (const ty of kinds[k]) {
+      const list = M.plansForType({ mk, md, ty });
+      assert(list.length && list.every((p) => p.line.ty === ty), k + ' as ' + ty);
+      const other = M.plansFor(mk, md).find((p) => p.line.ty !== ty);
+      const link = new URLSearchParams({ mk, md, yr: '2027', ty, fp: other.fp }).toString();
+      assert.strictEqual(M.fromLink(link).fp, undefined, 'no ' + other.line.ty + ' figures under ' + ty);
+    }
+  }
+  // a Class C line may be saved as a Super C, and keeps its floorplan
+  assert(M.plansForType({ mk: 'Jayco', md: 'Greyhawk', ty: 'super-c' }).length > 0);
+
+  // replacing another saved RV is said before the save; the same RV says nothing
+  const had = { mk: 'Jayco', md: 'Jay Flight', yr: '2019', ty: 'travel-trailer' };
+  assert.strictEqual(M.replaces(had, { mk: 'Dutchmen', md: 'Kodiak', yr: '' }, { 'monthly.tires': 1 }),
+    'You have a 2019 Jayco Jay Flight saved. Saving this one replaces it and clears the jobs you marked Done.');
+  assert.strictEqual(M.replaces(had, { mk: 'Jayco', md: 'Jay Flight', yr: '2020' }, {}), 'You have a 2019 Jayco Jay Flight saved. Saving this one replaces it.');
+  assert.strictEqual(M.replaces(had, { mk: 'Jayco', md: 'Jay Flight', yr: '' }, {}), '');
+  assert.strictEqual(M.replaces(had, { mk: 'Jayco', md: 'Jay Flight', yr: '2019' }, {}), '');
+  assert.strictEqual(M.replaces(null, { mk: 'Dutchmen', md: 'Kodiak', yr: '2020' }, null), '');
+
+  // choosing from the inline floorplan list must not save: one arrow key changes the choice
+  const page = fs.readFileSync(path.join(root, 'assets/js/myrv.js'), 'utf8');
+  const onchange = page.match(/\$\('my-plan2'\)\.onchange = function \(\) \{(.*?)\};/s)[1];
+  assert(!/store|rv =|savePlan/.test(onchange), 'the floorplan list saves only from its button');
+
   // saved under the old spelling, still opens
   assert.strictEqual(M.fromLink('mk=Jayco&md=Grayhawk&yr=2022&ty=class-c').md, 'Greyhawk');
 

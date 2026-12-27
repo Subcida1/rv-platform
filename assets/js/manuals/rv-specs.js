@@ -10,9 +10,11 @@
   var makers = [].slice.call(list.querySelectorAll('.js-maker')).map(function (el) {
     return { el: el, lines: [].slice.call(el.querySelectorAll('.rs-line')).map(function (line) {
       return { el: line, text: line.getAttribute('data-s'), type: line.getAttribute('data-t'),
-        year: (/\b20\d\d\b/.exec(line.querySelector('.rs-small').textContent) || [''])[0],
         rows: [].slice.call(line.querySelectorAll('tbody tr')).map(function (row) {
-          return { el: row, text: row.querySelector('a').textContent.toLowerCase() };
+          /* the line's model year, or the row's own where that floorplan is another year */
+          var own = row.querySelector('th small'), at = own || line.querySelector('.rs-small');
+          return { el: row, text: row.querySelector('a').textContent.toLowerCase(),
+            year: (/\b20\d\d\b/.exec(at.textContent) || [''])[0] };
         }) };
     }) };
   });
@@ -75,11 +77,10 @@
       var any = false;
       maker.lines.forEach(function (line) {
         var right = !type || line.type === type;
-        /* "2027 jay flight": the year is the line's, not part of a floorplan name */
-        var need = words.filter(function (w) { return w !== line.year; });
         var shown = 0;
         line.rows.forEach(function (row) {
-          var hit = right && fits(need, line.text, row.text);
+          /* "2027 jay flight": the year is not part of a floorplan's name */
+          var hit = right && fits(words.filter(function (w) { return w !== row.year; }), line.text, row.text);
           row.el.hidden = !hit;
           if (hit) shown++;
         });

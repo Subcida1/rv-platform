@@ -149,15 +149,30 @@
   function modelOf(rv) {
     return D.models.filter(function (m) { return m[0] === rv.mk && m[1] === rv.md; })[0];
   }
+  /* Model I, Roamer and Open Range 3X are each sold as a travel trailer and as a fifth wheel under
+     one name. There, only the saved type's floorplans fit. Elsewhere the type is the reader's call. */
+  function plansForType(rv) {
+    var all = plansFor(rv.mk, rv.md), two = all.some(function (p) { return p.line.ty !== all[0].line.ty; });
+    return two ? all.filter(function (p) { return p.line.ty === rv.ty; }) : all;
+  }
   function planOf(rv) {
-    return plansFor(rv.mk, rv.md).filter(function (p) { return p.fp === rv.fp; })[0] || null;
+    return plansForType(rv).filter(function (p) { return p.fp === rv.fp; })[0] || null;
+  }
+  function named(rv) { return rv.yr + ' ' + short(rv.mk) + ' ' + rv.md; }
+
+  /* what saving `next` would throw away, in words, or '' when it is the RV already saved */
+  function replaces(rv, next, done) {
+    if (!rv || !next.mk || !next.md) return '';
+    if (next.mk === rv.mk && next.md === rv.md && (!next.yr || next.yr === rv.yr)) return '';
+    return 'You have a ' + named(rv) + ' saved. Saving this one replaces it' +
+      (done && Object.keys(done).length ? ' and clears the jobs you marked Done.' : '.');
   }
 
   /* The figures are for one model year, and most RVs on the road are older than that. */
   function specWarning(rv, plan) {
     var own = 'Go by the weight label on your RV, not this table.';
     if (!plan.year) return 'The maker\'s page gives no model year for these figures. ' + own;
-    if (String(plan.year) === rv.yr) return own;
+    if (String(plan.year) === rv.yr) return 'These are the ' + plan.year + ' figures. ' + own;
     return 'These are the ' + plan.year + ' figures. Yours is a ' + rv.yr + ', so its figures can be different. ' + own;
   }
 
@@ -226,6 +241,7 @@
   if (typeof module !== 'undefined' && module.exports) {
     module.exports = { TYPES: TYPES, recalls: recalls, recallText: recallText, upkeep: upkeep,
       calendar: calendar, fromLink: fromLink, fromSpecs: fromSpecs, plansFor: plansFor, planOf: planOf,
+      plansForType: plansForType, replaces: replaces,
       specWarning: specWarning };
     return;
   }
@@ -280,6 +296,12 @@
     var plans = md ? plansFor(mk, md) : [];
     fill($('my-plan'), plans.map(planChoice), 'Skip this, or choose yours');
     $('my-plan-field').hidden = !plans.length;
+    warn();
+  }
+  function warn() {
+    var text = replaces(rv, { mk: $('my-make').value, md: $('my-model').value, yr: $('my-year').value }, store.get('myrv-done'));
+    $('my-replace').textContent = text;
+    $('my-replace').hidden = !text;
   }
   function planChoice(p) {
     var length = p.cells[p.line.cols.indexOf('Length')];
@@ -287,13 +309,21 @@
   }
   /* Model I comes as a travel trailer and as a fifth wheel: the floorplan says which */
   function planPicked() {
-    var p = planOf({ mk: $('my-make').value, md: $('my-model').value, fp: $('my-plan').value });
+    var p = plansFor($('my-make').value, $('my-model').value).filter(function (x) { return x.fp === $('my-plan').value; })[0];
     if (p && typeFor(p.line.ty)) $('my-type').value = p.line.ty;
+  }
+  /* and a type that the chosen floorplan does not come in takes the floorplan away */
+  function typePicked() {
+    if (!planOf({ mk: $('my-make').value, md: $('my-model').value, ty: $('my-type').value, fp: $('my-plan').value })) $('my-plan').value = '';
   }
 
   /* start: what to fill in, from a specs page link or from the saved RV */
   function showPicker(start) {
     var from = start || rv;
+    /* a specs link to the RV already saved: keep what the link does not know */
+    if (start && rv && start.mk === rv.mk && start.md === rv.md) {
+      from = { mk: rv.mk, md: rv.md, yr: rv.yr, ty: start.ty || rv.ty, fp: start.fp || rv.fp };
+    }
     $('my-h1').textContent = 'Which RV is yours?';
     $('my-lede').hidden = false;
     $('my-home').hidden = true;
@@ -310,6 +340,7 @@
     if (from.yr) $('my-year').value = from.yr;
     if (from.ty) $('my-type').value = from.ty;
     $('my-plan').value = from.fp || '';
+    warn();
   }
 
   function save() {
@@ -420,19 +451,20 @@
   }
 
   function specsHtml() {
-    var plans = plansFor(rv.mk, rv.md), p = planOf(rv);
+    var plans = plansForType(rv), p = planOf(rv);
     if (!plans.length) return '';
-    var html = '<section class="panel" id="my-specs"><h2>Specs</h2>';
+    var html = '<section class="panel" id="my-specs"><h2 id="my-specs-h" tabindex="-1">Specs</h2>';
     if (!p) {
       return html + '<p>Pick your floorplan to keep its length, weights and tank sizes here.</p>' +
-        '<div class="field"><label for="my-plan2">Floorplan</label><select id="my-plan2"></select></div></section>';
+        '<div class="field"><label for="my-plan2">Floorplan</label><select id="my-plan2"></select></div>' +
+        '<p><button type="button" class="btn btn-secondary" data-plan disabled>Save floorplan</button></p></section>';
     }
     html += '<p class="myrv-plan"><b>' + esc(p.name) + '</b></p><p>' + esc(specWarning(rv, p)) + '</p><dl class="myrv-specs">';
     p.line.cols.forEach(function (c, i) {
       if (p.cells[i]) html += '<div><dt>' + esc(c) + '</dt><dd>' + esc(p.cells[i]) + '</dd></div>';
     });
     html += '</dl>' + (p.doubt ? '<p class="note-sm"><b>Ask a dealer about this one:</b> ' + esc(p.doubt) + '</p>' : '') +
-      '<p class="note-sm">From the maker\'s page' + (p.seen ? ' as it stood on ' + esc(p.seen) : '') + '.</p>';
+      '<p class="note-sm">From the maker\'s page' + (p.seen ? ' as it stood on ' + esc(p.seen) + '.' : ', an older saved copy with no date.') + '</p>';
     if (p.line.cols.indexOf('Shipping weight (lb)') >= 0) {
       html += '<p class="note-sm">' + esc(short(rv.mk)) + ' prints a shipping weight here, not a dry weight or a GVWR.</p>';
     }
@@ -470,16 +502,20 @@
         (warranty ? row(warranty, 'Warranty', 'Opens the maker\'s site') : '') +
         row('manuals/', 'Manuals for your appliances', 'Converter, furnace, fridge, axles and more') + '</section>';
     if ($('my-plan2')) {
-      fill($('my-plan2'), plansFor(rv.mk, rv.md).map(planChoice), 'Choose a floorplan');
-      $('my-plan2').onchange = function () {
-        var next = valid({ mk: rv.mk, md: rv.md, yr: rv.yr, ty: rv.ty, alt: rv.alt, fp: this.value });
-        if (!next || !next.fp) return;
-        rv = next;
-        store.set('myrv', rv);
-        $('my-specs').outerHTML = specsHtml();
-      };
+      fill($('my-plan2'), plansForType(rv).map(planChoice), 'Choose a floorplan');
+      /* choosing only arms the button: on a keyboard one arrow key already changes the choice */
+      $('my-plan2').onchange = function () { document.querySelector('[data-plan]').disabled = !this.value; };
     }
     loadRecalls();
+  }
+
+  function savePlan() {
+    var next = valid({ mk: rv.mk, md: rv.md, yr: rv.yr, ty: rv.ty, alt: rv.alt, fp: $('my-plan2').value });
+    if (!next || !next.fp) return;
+    rv = next;
+    store.set('myrv', rv);
+    $('my-specs').outerHTML = specsHtml();
+    $('my-specs-h').focus();
   }
 
   function download() {
@@ -500,6 +536,8 @@
     $('my-make').onchange = makePicked;
     $('my-model').onchange = modelPicked;
     $('my-plan').onchange = planPicked;
+    $('my-type').onchange = typePicked;
+    $('my-year').onchange = warn;
     $('my-save').onclick = save;
     $('my-cancel').onclick = function () { showHome(); $('my-h1').focus(); };
     root.addEventListener('click', function (e) {
@@ -510,6 +548,7 @@
       if (b.hasAttribute('data-change')) showPicker();
       if (b.hasAttribute('data-retry')) loadRecalls();
       if (b.hasAttribute('data-ics')) download();
+      if (b.hasAttribute('data-plan')) savePlan();
       if (b.hasAttribute('data-job')) {
         var log = store.get('myrv-done') || {}, key = b.getAttribute('data-job');
         var job = { key: key, days: +b.getAttribute('data-days') };
