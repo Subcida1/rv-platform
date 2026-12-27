@@ -11,7 +11,7 @@ const lists = (src.match(/ {2}var (MOTORHOME|TOWABLE)_FITS = .*\n/g) || []).join
 const fitsRv = new Function('rvPick', 'el', lists + body + 'return fitsRv(el);');
 const data = JSON.parse(fs.readFileSync(path.join(root, '_data/parts.json'), 'utf8'));
 
-const MOTOR = ['class-a', 'class-b', 'class-c'];
+const MOTOR = ['class-a', 'class-b', 'class-c', 'bus'];
 const TOWED = ['travel-trailer', 'fifth-wheel', 'pop-up'];
 const wrong = [];
 for (const pick of [...MOTOR, ...TOWED, 'truck-camper']) {
@@ -20,7 +20,7 @@ for (const pick of [...MOTOR, ...TOWED, 'truck-camper']) {
     const want = scope === 'all' || scope === 'unreviewed' ||
       (scope === 'motorhome' && MOTOR.includes(pick)) ||
       (scope === 'towable' && TOWED.includes(pick)) ||
-      (scope === 'specific' && (p.fit || []).includes(pick));
+      (scope === 'specific' && (p.fit || []).some(f => pick === 'bus' ? MOTOR.includes(f) : f === pick));
     const attr = { 'data-scope': scope, 'data-fit': (p.fit || []).join(' ') };
     if (fitsRv(pick, { getAttribute: k => attr[k] }) !== want) wrong.push(pick + ': ' + p.id);
   }

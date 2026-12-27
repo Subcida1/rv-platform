@@ -49,15 +49,16 @@
 (function () {
  'use strict';
 
- /* The seven RV types the page offers, with the ranges Camper
-    Smarts publishes (article updated September 2026). The page
-    names each of these back to the reader; nothing else holds a
-    copy of them.
+ /* The eight RV types the page offers. Seven carry the ranges Camper
+    Smarts publishes (article updated September 2026). The converted
+    bus is the Department of Energy's average for a school bus, 6.6
+    MPG, rounded down and up. The page names each of these back to
+    the reader; nothing else holds a copy of them.
 
     Super C diesel, 8 to 12 MPG, stands in the same published table
     and is deliberately NOT offered here: the page lists the types
     it prices, and a Super C owner enters their own figure into
-    field one. Adding an eighth preset is a content change, so it
+    field one. Adding that preset is a content change, so it
     waits for T's go rather than arriving inside a fix pass. */
  var RANGES = {
    'classa-gas':   [6, 8],
@@ -65,6 +66,7 @@
    'classc-gas':   [8, 11],
    'classc-diesel':[12, 16],
    'classb':       [14, 20],
+   'bus':          [6, 7],
    'trailer':      [8, 14],
    'fifth':        [8, 12]
  };
@@ -78,6 +80,7 @@
    'classc-gas':   'a Class C, gasoline',
    'classc-diesel':'a Class C, diesel',
    'classb':       'a Class B camper van',
+   'bus':          'a converted school bus',
    'trailer':      'a vehicle towing a travel trailer',
    'fifth':        'a vehicle towing a fifth wheel'
  };
@@ -89,11 +92,12 @@
    'classc-gas':   'Gasoline price',
    'classc-diesel':'Diesel price',
    'classb':       'Fuel price',
+   'bus':          'Fuel price',
    'trailer':      'Your tow vehicle\'s fuel price',
    'fifth':        'Your tow vehicle\'s fuel price'
  };
  /* Which drawing each type drives down the road. */
- var PICTURE = { 'classa-gas': 'a', 'classa-diesel': 'a', 'classc-gas': 'c', 'classc-diesel': 'c', 'classb': 'b', 'trailer': 'trailer', 'fifth': 'fifth' };
+ var PICTURE = { 'classa-gas': 'a', 'classa-diesel': 'a', 'classc-gas': 'c', 'classc-diesel': 'c', 'classb': 'b', 'bus': 'bus', 'trailer': 'trailer', 'fifth': 'fifth' };
  var TOWED = { 'trailer': true, 'fifth': true };
  var NO_TYPE_LABEL = 'Fuel price';
 

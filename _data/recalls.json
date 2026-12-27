@@ -50,7 +50,10 @@
     { "id": "triple-e", "name": "Triple E", "nhtsa": ["TRIPLE E RV", "TRIPLE E"] },
     { "id": "leisure-travel", "name": "Leisure Travel Vans", "nhtsa": ["LEISURE TRAVEL VANS", "LEISURE", "TRIPLE E", "TRIPLE E RV"] },
     { "id": "viking", "name": "Viking", "nhtsa": ["VIKING TRAVEL TRAILERS"] },
-    { "id": "winnebago", "name": "Winnebago", "nhtsa": ["WINNEBAGO"], "lookup": "https://www.winnebago.com/owners/recall-vin-lookup", "lookupNote": "Winnebago looks a unit up by VIN and covers recalls from 2004. Its own page states that it does not cover towables and does not cover the chassis." }
+    { "id": "winnebago", "name": "Winnebago", "nhtsa": ["WINNEBAGO"], "lookup": "https://www.winnebago.com/owners/recall-vin-lookup", "lookupNote": "Winnebago looks a unit up by VIN and covers recalls from 2004. Its own page states that it does not cover towables and does not cover the chassis." },
+    { "id": "blue-bird", "name": "Blue Bird", "nhtsa": ["BLUE BIRD"] },
+    { "id": "ic-bus", "name": "IC Bus", "nhtsa": ["IC BUS"] },
+    { "id": "thomas-built", "name": "Thomas Built Buses", "nhtsa": ["THOMAS BUILT BUSES"] }
   ],
   "caveats": {
     "model_is_not_vin": "A recall listed for your model year is a screen, not a verdict on your unit. A maker recalls a range of VINs, and the only way to know whether yours is inside it is to check the VIN. Both Newmar and the independent recall sites say this plainly, and they are right.",

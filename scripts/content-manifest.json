@@ -36,6 +36,13 @@
     "spec_waived": true,
     "claims": []
   },
+  "checklists/bus.html": {
+    "hash": "f239a76c6c636d3c",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
+  },
   "checklists/cold-living.html": {
     "hash": "a167f5fa0cdd4509",
     "status": "verified",
@@ -1527,7 +1534,7 @@
     "claims": []
   },
   "parts/index.html": {
-    "hash": "ac44b351c4b86378",
+    "hash": "9e410450b9c7eb1e",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,

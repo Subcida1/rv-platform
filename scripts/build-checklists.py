@@ -23,6 +23,12 @@ def picture(d, s):
             '<figure><figcaption>%s</figcaption>%s</figure></details>') % (E(s["picture"]), svg)
 
 
+# Shown on every other list once Converted bus is picked.
+BUS_NOTE = ('<p data-when="bus">No one manual covers a converted bus. Go by the bus or chassis maker for the driving parts, '
+            'and each appliance\'s own manual for the rest. Air brakes, exits and other bus jobs are on the '
+            '<a class="link" href="checklists/bus">converted bus checklist</a>.</p>')
+
+
 def body(d):
     o = ['<div class="wrap page-intro w-820">\n <a href="/%s" class="btn btn-ghost back">← %s</a>\n <h1>%s</h1>\n <p class="lede">%s</p>\n <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Your ticks stay on this device. Bookmark this page.</p>\n </div>' % (d["back"][0], E(d["back"][1]), E(d["title"]), E(d["desc"])),
          '<div class="sec prose">\n <div class="wrap narrow" id="cl">',
@@ -35,6 +41,8 @@ def body(d):
         if q.get("note"):
             o.append('<p>%s</p>' % E(q["note"]))
         o.append('</fieldset>')
+        if q["key"] == "type" and any(c[0] == "bus" for c in q["choices"]):
+            o.append(BUS_NOTE)
     o.append('<fieldset><legend>Does your RV have any of these?</legend>')
     o += ['<label%s><input type="checkbox" name="has-%s" value="%s"%s> %s</label>' % (when({"when": w[0].split() if w else None}), v, v, " checked" if w[1:] else "", E(l)) for v, l, *w in d["extras"]]
     o.append('</fieldset>\n<p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>')
@@ -54,7 +62,12 @@ def body(d):
     o.append('<h2>What you need</h2>\n<ul>')
     o += ['<li%s><b>%s.</b> %s</li>' % (when(g), E(g["item"]), E(g["note"])) for g in d["gear"]]
     road = ' <span data-when="road">%s</span>' % d["after_road"] if d.get("after_road") else ""
-    o.append('</ul>\n<p>%s%s</p>\n </div>\n </div>' % (d["after"], road))
+    o.append('</ul>\n<p>%s%s</p>' % (d["after"], road))
+    if d.get("sources"):
+        o.append('<h2 id="sources">Sources</h2>\n<ul>')
+        o += ['<li><a class="link" href="%s" target="_blank" rel="noopener">%s</a>: %s</li>' % (html.escape(u), E(n), E(why)) for u, n, why in d["sources"]]
+        o.append('</ul>')
+    o.append(' </div>\n </div>')
     return "\n".join(o)
 
 STYLE = """<style>
@@ -88,7 +101,7 @@ function draw(){
   f.hidden=!shown||!open.length||(radio&&open.length<2);
   if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  });
- all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
+ all('[data-step][data-when],li[data-when],p[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
@@ -109,6 +122,7 @@ HUB = [("Travel days", [("leaving", "Leaving camp", "Secure, unhook, hitch and c
        ("By season", [("spring", "Spring", "Wake it up after storage"), ("summer", "Summer", "Heat, power, tires and pets"), ("winterize", "Winterize", "Drain and protect before a freeze"), ("cold-living", "Living in the cold", "Stay warm and unfrozen while you use it")]),
        ("Upkeep", [("monthly", "Monthly", "Alarms, battery, outlets"), ("quarterly", "Every three months", "Seals, locks and moving parts"), ("yearly", "Yearly", "Roof, propane, tires and bearings"), ("storage", "Storage", "Put it away and bring it back")]),
        ("Buying", [("inspection", "Used RV inspection", "Check it before you pay"), ("delivery", "New RV walkthrough", "Make the dealer show everything")]),
+       ("Skoolies and converted buses", [("bus", "Converted bus", "Driving, buying, building, upkeep and campsites")]),
        ("When things go wrong", [("roadside", "Roadside", "Kit, flat tires and breakdowns"), ("emergency", "Get out fast", "Storm, flood and wildfire")])]
 
 HUB_SCRIPT = """<script>(function(){
@@ -132,7 +146,7 @@ def hub_body():
 def main():
     tpl = (ROOT / "guides/winterize-plumbing.html").read_text(encoding="utf-8")
     lists = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((ROOT / "_data/checklists").glob("*.json"))]
-    hub = {"id": "", "title": "RV checklists", "desc": "Free tick-off RV checklists for travel days, every season, upkeep, storage, buying, roadside trouble and emergencies, each one matched to your own RV."}
+    hub = {"id": "", "title": "RV checklists", "desc": "Free tick-off RV checklists for travel days, every season, upkeep, storage, buying, converted buses, roadside trouble and emergencies, each one matched to your own RV."}
     for d in lists + [hub]:
         url = "https://originrv.com/checklists/" + d["id"]
         head, rest = tpl.split("</head>", 1)

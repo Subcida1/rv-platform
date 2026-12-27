@@ -57,6 +57,11 @@
      "motorhome bigmotor wheels road"
     ],
     [
+     "bus",
+     "Converted bus (skoolie, shuttle or coach)",
+     "bus motorhome bigmotor wheels road"
+    ],
+    [
      "pm",
      "Park model",
      "pm"
@@ -99,7 +104,7 @@
      "cassette",
      "Cassette or portable",
      "",
-     "tt popup tc b c"
+     "tt popup tc b c bus"
     ],
     [
      "composting",
@@ -109,7 +114,7 @@
      "notoilet",
      "None",
      "",
-     "tt popup tc b"
+     "tt popup tc b bus"
     ]
    ],
    "when": [
@@ -160,7 +165,7 @@
   [
    "slides",
    "Slide-outs",
-   "tt fw th popup tc c a"
+   "tt fw th popup tc c a bus"
   ],
   [
    "awning",
@@ -184,7 +189,7 @@
   [
    "aquahot",
    "Aqua-Hot heating",
-   "fw b c a"
+   "fw b c a bus"
   ],
   [
    "alde",
@@ -194,7 +199,7 @@
   [
    "truma",
    "Truma Combi heater",
-   "tt popup tc b c th a"
+   "tt popup tc b c th a bus"
   ],
   [
    "ac",
