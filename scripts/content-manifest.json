@@ -619,14 +619,16 @@
     "claims": "f82066e98fbddabb"
   },
   "guides/rv-air-conditioner-not-cooling.html": {
-    "hash": "0ba5744b52d3357c",
-    "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "hash": "96311b68f135cdbf",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": "e65464526c5af869"
+    "claims": "e65464526c5af869",
+    "invalidated_by": "Dec 26, 2026 safety leftovers edit by the author; waits for a fresh check of the pull request",
+    "invalidated_at": "2026-12-26"
   },
   "guides/rv-awning-cleaning.html": {
     "hash": "dba8636496535e63",
@@ -1086,14 +1088,16 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-skirting.html": {
-    "hash": "1b7cec0325cae8df",
-    "status": "verified",
-    "verified_by": "removed an unsourced price word on foam board",
-    "verified_at": "2026-12-25",
+    "hash": "8bec7f104be1c741",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "Dec 26, 2026 safety leftovers edit by the author; waits for a fresh check of the pull request",
+    "invalidated_at": "2026-12-26"
   },
   "guides/rv-slide-out-leaking.html": {
     "hash": "cd55ac878e9cb36f",
@@ -1721,14 +1725,16 @@
     "claims": []
   },
   "tools/rv-toilet-valve.html": {
-    "hash": "97cf4234eb6d207e",
-    "status": "verified",
-    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "hash": "acd1a91b10a08994",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "Dec 26, 2026 safety leftovers edit by the author; waits for a fresh check of the pull request",
+    "invalidated_at": "2026-12-26"
   },
   "tools/rv-water-filter.html": {
     "hash": "bd85b7b9f7f016aa",
@@ -1834,14 +1840,16 @@
     ]
   },
   "tools/snow-load.html": {
-    "hash": "a0a7f4751d6b0446",
-    "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-26, three rounds, picture rebuild: wording checked against the page's own text and math, tools driven in a browser, all findings fixed; outside sources not reopened. No spec, waived as before",
-    "verified_at": "2026-12-26",
+    "hash": "34dd8b6d01a2b21b",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
     "sources": [],
     "spec": null,
     "spec_waived": true,
-    "claims": []
+    "claims": [],
+    "invalidated_by": "Dec 26, 2026 safety leftovers edit by the author; waits for a fresh check of the pull request",
+    "invalidated_at": "2026-12-26"
   },
   "tools/solar-sizing.html": {
     "hash": "b82badbbea84b913",
