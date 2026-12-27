@@ -123,6 +123,13 @@
    var mode = val('mode') === 'water' ? 'water' : 'depth', water = mode === 'water';
    var r = compute({ mode: mode, depth: val('depth'), we: val('we'), rating: val('rating') });
 
+   /* "2 ft 2 in" read as 2 inches and came out green. The box is inches only. */
+   if (/f(oo|ee)?t|['\u2019\u2032]/i.test(val(water ? 'we' : 'depth'))) {
+     host.innerHTML = notYet('Type it in inches', '2 feet is 24 inches.');
+     if ($('snow-how')) $('snow-how').innerHTML = '';
+     return;
+   }
+
    if (!r.valid) {
      var raw = String(val(water ? 'we' : 'depth')).trim();
      host.innerHTML = raw === '' ? notYet(water ? 'Enter the water equivalent' : 'Enter how deep the snow is', 'The weight appears here as you type.')
