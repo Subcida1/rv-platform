@@ -159,6 +159,11 @@ check('stops: a trip inside one tank needs none', r.stopsLow === 0 && r.stopsHig
 r = RV.compute(1400, 3.50, 8, '', null);
 check('stops: absent without a tank', r.stopCost === undefined && r.stopsLow === undefined);
 
+// The bus figure is the Department of Energy's, so the note must not credit Camper Smarts.
+elements['f-type'].value = 'bus'; elements['f-mpg'].value = ''; elements['f-type'].fire('change');
+check('bus note names its own source', /Department of Energy/.test(elements['f-mpg-note'].textContent + elements['f-mpg-note'].innerHTML) &&
+  !/Camper Smarts/.test(elements['f-mpg-note'].textContent + elements['f-mpg-note'].innerHTML));
+
 /* ------------------------------------------------------------- refusals */
 
 check('refuse with no miles', RV.compute(0, 4.37, null, 'classc-gas', null).reason === 'inputs');

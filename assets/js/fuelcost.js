@@ -234,7 +234,7 @@
      text = 'Using your own figure of ' + fmt(own, 1) + ' MPG.';
    } else if (range) {
      text = 'Typical for ' + TYPE_PHRASE[type] + ': ' + whole(range[0]) + ' to ' +
-       whole(range[1]) + ' MPG (Camper Smarts, updated September 2026). ' +
+       whole(range[1]) + ' MPG (' + (type === 'bus' ? 'Department of Energy school bus average' : 'Camper Smarts, updated September 2026') + '). ' +
        'The estimate uses that range until you enter your own MPG.';
    }
    note.textContent = text;
