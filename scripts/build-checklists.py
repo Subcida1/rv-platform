@@ -15,6 +15,14 @@ def when(x):
     return ' data-when="%s"' % " ".join(x["when"]) if x.get("when") else ""
 
 
+def picture(d, s):
+    if not s.get("picture"):
+        return ""
+    svg = (ROOT / "_data/checklists/pictures" / d["id"] / (s["id"] + ".svg")).read_text(encoding="utf-8").strip()
+    return ('<details><summary class="btn btn-ghost"><span class="js-cl-s">Show me</span><span class="js-cl-h">Hide picture</span></summary>'
+            '<figure><figcaption>%s</figcaption>%s</figure></details>') % (E(s["picture"]), svg)
+
+
 def body(d):
     o = ['<div class="wrap page-intro w-820">\n <a href="/%s" class="btn btn-ghost back">← %s</a>\n <h1>%s</h1>\n <p class="lede">%s</p>\n <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Your ticks stay on this device. Bookmark this page.</p>\n </div>' % (d["back"][0], E(d["back"][1]), E(d["title"]), E(d["desc"])),
          '<div class="sec prose">\n <div class="wrap narrow" id="cl">',
@@ -30,13 +38,20 @@ def body(d):
     o.append('<fieldset><legend>Does your RV have any of these?</legend>')
     o += ['<label%s><input type="checkbox" name="has-%s" value="%s"%s> %s</label>' % (when({"when": w[0].split() if w else None}), v, v, " checked" if w[1:] else "", E(l)) for v, l, *w in d["extras"]]
     o.append('</fieldset>\n<p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>')
+    if any(s.get("picture") for g in d["groups"] for s in g["steps"]):
+        o.append('<p><button type="button" class="btn btn-ghost" id="cl-pics">Show all pictures</button></p>')
     for g in d["groups"]:
         o.append('<section><h2>%s</h2>' % E(g["name"]))
         for s in g["steps"]:
-            a = '<a href="%s">%s</a>' % (s["link"][0], E(s["link"][1])) if s.get("link") else ""
-            o.append('<div data-step%s><label><input type="checkbox" data-id="%s"> <span>%s</span></label>%s</div>' % (when(s), s["id"], E(s["text"]), a))
+            a = '<a class="link" href="%s">%s →</a>' % (s["link"][0], E(s["link"][1])) if s.get("link") else ""
+            o.append('<div data-step%s><label><input type="checkbox" data-id="%s"> <span>%s</span></label>%s%s</div>' % (when(s), s["id"], E(s["text"]), a, picture(d, s)))
         o.append('</section>')
-    o.append('<p><button type="button" class="btn btn-ghost" id="cl-reset">Clear all ticks</button></p>\n<h2>What you need</h2>\n<ul>')
+    o.append('<p><button type="button" class="btn btn-ghost" id="cl-reset">Clear all ticks</button></p>')
+    if d.get("tips"):
+        o.append('<h2>Good to know</h2>\n<ul>')
+        o += ['<li%s>%s.</li>' % (when(t), E(t["text"])) for t in d["tips"]]
+        o.append('</ul>')
+    o.append('<h2>What you need</h2>\n<ul>')
     o += ['<li%s><b>%s.</b> %s</li>' % (when(g), E(g["item"]), E(g["note"])) for g in d["gear"]]
     road = ' <span data-when="road">%s</span>' % d["after_road"] if d.get("after_road") else ""
     o.append('</ul>\n<p>%s%s</p>\n </div>\n </div>' % (d["after"], road))
@@ -49,6 +64,10 @@ STYLE = """<style>
 #cl [data-step]{border-top:1px solid var(--line);padding:12px 0}#cl [data-step] label{display:flex;gap:12px;align-items:flex-start}
 #cl [data-step] a{display:inline-block;margin:4px 0 0 32px;font-size:.9em}#cl input:checked+span{text-decoration:line-through;opacity:.6}
 #cl [hidden]{display:none}
+#cl details{margin:6px 0 0 32px}#cl summary,#cl-pics{list-style:none;display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--border-2);background:var(--surface);color:var(--brand-deep)}#cl summary::-webkit-details-marker{display:none}
+#cl details .js-cl-h,#cl details[open] .js-cl-s{display:none}#cl details[open] .js-cl-h{display:inline}
+#cl details figure{margin:10px 0 0;max-width:520px}#cl details figure>svg{display:block;width:100%;height:auto;min-width:0;font-family:inherit}#cl figcaption{font-weight:700;margin:0 0 6px}
+@media(max-width:599px){#cl details[open]{margin-left:0}}
 </style>"""
 
 SCRIPT = """<script>(function(){
@@ -78,6 +97,10 @@ function draw(){
 }
 function save(){all('input').forEach(function(i){s[i.dataset.id||i.name+':'+i.value]=i.checked});try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
 root.addEventListener('change',function(){save();draw()});
+var pics=document.getElementById('cl-pics');
+function shut(){return all('details').some(function(d){return !d.open&&!d.closest('[hidden]')})}
+if(pics){pics.addEventListener('click',function(){var open=shut();all('details').forEach(function(d){d.open=open})});
+all('details').forEach(function(d){d.addEventListener('toggle',function(){pics.textContent=shut()?'Show all pictures':'Hide all pictures'})})}
 document.getElementById('cl-reset').addEventListener('click',function(){all('[data-step] input').forEach(function(i){i.checked=false});save();draw()});
 draw();
 })();</script>"""

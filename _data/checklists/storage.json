@@ -553,7 +553,7 @@
     },
     {
      "id": "gaps",
-     "text": "Seal gaps around pipes and cords. Never block a vent or drain hole",
+     "text": "Find and seal gaps around pipes and cords. Never block a vent or drain hole",
      "aff": "steel wool, sealant"
     },
     {
@@ -714,7 +714,7 @@
     },
     {
      "id": "bleak",
-     "text": "Open the propane slowly and leak test it. Any leak: close it and light nothing",
+     "text": "Open the propane slowly and have it leak tested. If you are not sure how, have a technician do it. Any bubble or other sign of a leak: close the valve, light nothing and call a technician. If you smell propane, get out first, touch no switches or flames, shut the tank valve only if you safely can, and call 911 from outside",
      "when": [
       "propane"
      ],

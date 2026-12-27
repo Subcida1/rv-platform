@@ -343,7 +343,7 @@
     },
     {
      "id": "axles",
-     "text": "Check axle bolts, lug nuts and brake wear",
+     "text": "Have a technician check the axle bolts and brake wear, and check your lug nuts",
      "when": [
       "towable"
      ]
