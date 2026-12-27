@@ -1185,13 +1185,10 @@
       "evidence": {
         "phone_quote": "Call Us: (470) 592-0008",
         "type_quote": "Rebel RV Repair is a premier mobile RV repair and maintenance company servicing the North Atlanta area.",
-        "emergency_quote": "Facing unexpected issues with your RV? Don't let it disrupt your travel plans.",
-        "roadside_quote": "Experiencing a flat tire can be a hassle, especially when you're on the road.",
-        "coverage_quotes": [
-          "Let Rebel RV Repair be your reliable partner for mobile RV repair services in the greater Atlanta, GA area."
-        ],
-        "checked": "https://www.rebelrvrepair.com/",
-        "audited": "2026-12-26"
+        "emergency_quote": null,
+        "roadside_quote": null,
+        "coverage_quotes": [],
+        "checked": "https://www.rebelrvrepair.com/"
       },
       "reg": "atlanta-ga"
     },
@@ -1497,7 +1494,7 @@
       "spec": "RV dealership service department",
       "evidence": {
         "phone_quote": "770-740-5006",
-        "type_quote": "If you need some work done on your RV, we at Georgia Campers are able to help get it back into working order so you can get back on the road.",
+        "type_quote": "Our experts at RV service are outfitted to help fix the issue you are having and get you camping again.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
@@ -1590,7 +1587,7 @@
       "spec": "RV dealer service center",
       "evidence": {
         "phone_quote": "404-377-8000",
-        "type_quote": "We are the RVer’s Trusted Resource and premiere RV dealer for Tucker and Atlanta RVers, providing a full suite of services from sales, RV service and maintenance, as well as providing fully stocked RV parts and accessories stores for customers and nearby campers.",
+        "type_quote": "We are the premiere RV dealer for Tucker and Atlanta RVers, providing a full suite of services from sales, RV service and maintenance, as well as providing fully stocked RV parts and accessories stores for customers and nearby campers.",
         "emergency_quote": "As part of the Priority RV Network (PRVN), Campers Inn RV gives you priority emergency service, exclusive discounts, and nationwide support at 140+ locations across North America.",
         "roadside_quote": null,
         "coverage_quotes": [
@@ -1722,7 +1719,7 @@
       "region": "Macon, Warner Robins and middle Georgia",
       "spec": "RV service & repair",
       "evidence": {
-        "phone_quote": "2060 US HWY 441 S Dublin, GA 31021 478-272-3972 (4782723972)",
+        "phone_quote": "478-272-3972",
         "type_quote": "Our experienced service team works on a variety of RV repairs, from routine maintenance and roof inspections to awnings, appliances, slide repairs, and more.",
         "emergency_quote": null,
         "roadside_quote": null,
@@ -1893,7 +1890,7 @@
       "spec": "RV dealership service department",
       "evidence": {
         "phone_quote": "(229) 410-2134 (+12294102134)",
-        "type_quote": "New and Used RV & Boat Sales, Service & Parts | Factory Direct Marine & RV",
+        "type_quote": "Factory-trained technicians handle maintenance, winterization, warranty work, repairs, and installs for both boats and RVs. Ask about pickup, delivery, and parts.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [

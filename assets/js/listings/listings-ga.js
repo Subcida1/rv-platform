@@ -232,7 +232,7 @@ window.RV_LISTINGS_GA = [
    "canton",
    "holly springs",
    "alpharetta"
-  ],  "region": "Atlanta and the northern suburbs",  "spec": "mobile RV repair & maintenance",  "reg": "atlanta-ga",  "seen": "Dec 2026",  "id": "biz-a5a369ae03"
+  ],  "region": "Atlanta and the northern suburbs",  "spec": "mobile RV repair & maintenance",  "reg": "atlanta-ga",  "id": "biz-a5a369ae03"
  },
  {  "n": "RV Country",  "c": "Marietta, GA",  "p": "(770) 977-2090",  "u": "https://www.rvcountryga.com/service-repair-rvs-dealership--service",  "t": "center",  "e": false,  "r": false,  "d": "RV Country is an RV dealership on Canton Road in Marietta, Georgia, with its own service department. The site says trained technicians keep motorhomes and trailers in working order and perform maintenance and repairs, and invites owners to call or visit to schedule service.",  "g": [
    "rv service center",

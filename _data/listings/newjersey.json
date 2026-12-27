@@ -540,12 +540,11 @@
         "phone_quote": "(201) 880-7124",
         "type_quote": "Gerber RV Truck & Bus offers expert RV appliance repair services at our 22,000-square-foot service center in Hackensack.",
         "emergency_quote": null,
-        "roadside_quote": "Ford Chassis",
+        "roadside_quote": null,
         "coverage_quotes": [
           "our 22,000-square-foot service center in Hackensack"
         ],
-        "checked": "https://gerberrvtruckandbus.com/appliance",
-        "audited": "2026-12-26"
+        "checked": "https://gerberrvtruckandbus.com/appliance"
       }
     },
     {
@@ -599,12 +598,11 @@
       "spec": null,
       "evidence": {
         "phone_quote": "973-651-1045",
-        "type_quote": "Trusted Trailer Repair Shop Serving Morris County NJ",
+        "type_quote": "Over three decades of hands-on trailer repair, packed into a stocked service truck.",
         "emergency_quote": null,
         "roadside_quote": "Mobile Trailer Repair and Roadside Service",
         "coverage_quotes": [
-          "Keep Them Rolling Trailer Repair provides mobile trailer repair service within a 100 mile radius.",
-          "We serve commercial fleets and individual trailer owners across Morris, Sussex, Warren, and Hunterdon counties."
+          "Morris County, NJ trailer repair shop · we come to you"
         ],
         "checked": "https://keepthemrollingtrailer.com/",
         "audited": "2026-12-26"

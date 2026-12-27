@@ -763,11 +763,11 @@
       "spec": "Shop only, no mobile service",
       "evidence": {
         "phone_quote": "Phone: (208) 336-9122",
-        "type_quote": "3 locations conveniently located in Boise, Caldwell, and Wendell, Idaho.",
+        "type_quote": "2 locations conveniently located in Boise and Caldwell, Idaho.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Serving southern Idaho with Three Locations"
+          "4520 S Federal Way Boise, ID 83716"
         ],
         "checked": "https://wilsonsrvrepair.com/",
         "audited": "2026-12-26"
@@ -1091,12 +1091,12 @@
       "region": "southwestern Idaho",
       "spec": null,
       "evidence": {
-        "phone_quote": "Phone - (208) 999-0695",
-        "type_quote": "We provide fast, reliable on-site RV repair and maintenance including slide-out repairs, leveling systems, roof sealing, appliance repair, awning service, wheel bearings, brakes, furnaces, water heaters, and air conditioning repairs.",
+        "phone_quote": "Call (208) 999-0695",
+        "type_quote": "When you call or text, you’re talking to the person who’ll work on your RV. I’ll explain what I find and talk through your options before we decide what to fix.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Serving South Western Idaho"
+          "Up to 75 miles from Emmett, Idaho."
         ],
         "checked": "https://scottysrvrepair.com/",
         "audited": "2026-12-26"
@@ -1362,15 +1362,12 @@
       "region": "LC Valley",
       "spec": null,
       "evidence": {
-        "phone_quote": "Phone: +1-(208)-746-0559",
-        "type_quote": "We are who the \"OTHER GUYS\" will recommend for our outstanding mobile service, parts selection, and ordering from regional and national distributors.",
+        "phone_quote": null,
+        "type_quote": null,
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": [
-          "committed to providing the leading recreational vehicle repair in the Lewiston-Clarkston area"
-        ],
-        "checked": "https://www.travelland-rv.com/",
-        "audited": "2026-12-26"
+        "coverage_quotes": [],
+        "checked": "https://www.travelland-rv.com/"
       }
     },
     {

@@ -161,8 +161,6 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Your Trusted Partner for RV Repairs in Anchorage, Alaska",
-          "Our experienced team provides high-quality repairs and maintenance for all types of recreational vehicles.",
           "Brake System Repair",
           "Suspension Repair",
           "Wheel Alignments"
@@ -265,7 +263,6 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Alaska Performance RV & Marine is a preferred repair center for multiple insurance companies and local contractors.",
-          "Our experts can provide services for the following, and more:",
           "We have a large selection of the things that make RV-ing more enjoyable, not just for repairs."
         ],
         "checked": "https://alaskaperformancerv.com/",
@@ -398,7 +395,7 @@
       "spec": null,
       "evidence": {
         "phone_quote": "(907) 376-8100 (9073768100)",
-        "type_quote": "5 BAY RV SERVICE & PARTS CENTER WITH CERTIFIED RV TECHNICIANS TO TAKE CARE OF ALL YOUR RV NEEDS",
+        "type_quote": "Camper Valley Rv Service Department has a Winterization Drive-thru open",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
@@ -469,10 +466,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Specializing is affordable winterization, dewinterization, inspections and RV system repairs. We come to you to take the hassle out of RV maintenance.",
-          "Alaska roads put a beating on you RV appliances. We can troubleshoot the issue and either repair or suggest replacement options.",
           "Thank you for a great 2026 season!",
-          "We'll see you in the spring!"
+          "We'll see you in the spring!",
+          "Specializing in affordable winterization, dewinterization, inspections and RV system repairs. We come to you, serving the Fairbanks and North Pole areas, to take the hassle out of RV maintenance.",
+          "Alaska roads put a beating on your RV appliances. We can troubleshoot the issue and either repair or suggest replacement options."
         ],
         "checked": "https://arctic-rv.com/",
         "audited": "2026-12-26"
@@ -730,12 +727,10 @@
       "spec": "on site at the RV park, May through September",
       "evidence": {
         "phone_quote": "(877) 235-7762",
-        "type_quote": "Camper Repair and Upgrades Available",
+        "type_quote": "Hunter is an ABYC-certified master technician and can do any work needed on your RV right at the campground!",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "On Site at Kyllonen's RV Park",
-          "Mobile Services Available Throughout the Lower 48 States October - April",
           "74160 Anchor Point Rd"
         ],
         "checked": "https://www.kyllonensrvpark.com/onsiteservices",

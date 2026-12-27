@@ -412,7 +412,7 @@ window.RV_LISTINGS_MO = [
    "joplin",
    "carthage",
    "neosho"
-  ],  "region": "Four-state area / Southwest Missouri",  "spec": "The site now lists inspections only. Ask before you count on a repair.",  "reg": "southwest-mo",  "seen": "Dec 2026",  "id": "biz-23d8b88e18"
+  ],  "region": "Four-state area / Southwest Missouri",  "spec": "The site now lists inspections only. Ask before you count on a repair.",  "reg": "southwest-mo",  "id": "biz-23d8b88e18"
  },
  {  "n": "Wehr RV",  "c": "Springfield, MO",  "p": "888-587-9344",  "u": "https://www.wehrrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Wehr RV is an RV dealership with a service department at 2765 S. Kansas Expressway in Springfield, Missouri. Its service team repairs, services and tunes up RVs, and customers can submit an online form describing the problem to schedule work. The dealership also has a second location in Mountain Grove, Missouri, and the Springfield service department is open Monday through Friday.",  "g": [
    "rv dealer with service",

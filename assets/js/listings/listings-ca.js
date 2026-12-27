@@ -259,7 +259,7 @@ window.RV_LISTINGS_CA = [
    "Mobile only",
    "Seven days",
    "Pre-purchase inspections"
-  ],  "d": "Mobile RV repair and maintenance: air conditioning, diagnostics, annual roof resealing and UV treatment, 12 and 115 volt electrical diagnosis and repair, solar and inverters, black, gray and fresh water plumbing, slides, roofing and awnings, leveling, axles and bearings, gas absorption refrigeration, furnace, cabinetry, and pre-purchase inspections. Open seven days 7 to 7.",  "reg": "valley-north-bay",  "seen": "Dec 2026",  "id": "biz-37b861cb42"
+  ],  "d": "Mobile RV repair and maintenance: air conditioning, diagnostics, annual roof resealing and UV treatment, 12 and 115 volt electrical diagnosis and repair, solar and inverters, black, gray and fresh water plumbing, slides, roofing and awnings, leveling, axles and bearings, gas absorption refrigeration, furnace, cabinetry, and pre-purchase inspections. Open seven days 7 to 7.",  "reg": "valley-north-bay",  "id": "biz-37b861cb42"
  },
  {  "n": "McColloch's RV Repair",  "base": "sacramento",  "c": "Sacramento, Rocklin and Woodland",  "region": "Sacramento County",  "p": "916-929-3510",  "u": "https://sacramentotrailerrepair.com/rv-repair-rocklin-ca/",  "t": "center",  "e": false,  "areas": [
    "sacramento",

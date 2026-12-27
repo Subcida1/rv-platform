@@ -157,13 +157,11 @@ window.RV_LISTINGS_VA = [
    "parts"
   ],  "base": null,  "areas": [],  "region": "Gloucester County",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-fe85e96c44"
  },
- {  "n": "Dodd RV & Marine",  "c": "Portsmouth, VA",  "p": "(757) 488-2721",  "u": "https://www.doddrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Dodd RV & Marine operates RV service departments in Portsmouth and Yorktown, Virginia. Its factory-trained technicians perform routine maintenance, warranty repair and service, aftermarket parts and accessory installation, minor to major service work and collision repair for towables and motorhomes, including Class A and Class B motorhomes and fifth wheels. It services brands such as Forest River, Grand Design, Keystone and Thor Motor Coach and offers four service packages.",  "g": [
+ {  "n": "Dodd RV & Marine",  "c": "Yorktown, VA",  "p": "(757) 833-3633",  "u": "https://www.doddrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Dodd RV & Marine runs an RV service department in Yorktown, Virginia. Its certified technicians handle everything from routine maintenance to major repairs.",  "g": [
    "rv dealer",
    "service center",
    "collision repair"
-  ],  "base": "portsmouth",  "areas": [
-   "yorktown"
-  ],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-58dd4a2e21"
+  ],  "base": "yorktown",  "areas": [],  "region": "Hampton Roads",  "spec": null,  "reg": "hampton-roads-va",  "seen": "Dec 2026",  "id": "biz-32024526dd"
  },
  {  "n": "Chesapeake RV Solutions",  "c": "Chesapeake, VA",  "p": "757-432-0222",  "u": "https://www.chesapeakervsolutions.com/service-repair-rvs-dealership--service",  "t": "center",  "e": false,  "r": false,  "d": "Chesapeake RV Solutions is a family-founded RV dealership and service center on South Battlefield Boulevard in Chesapeake, Virginia. Its service department is staffed by RVDA Master, Registered and Certified technicians who handle everything from new and pre-owned camper tune-ups to complex repairs, and it also offers RV parts and financing.",  "g": [
    "rv dealer",

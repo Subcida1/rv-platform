@@ -240,7 +240,7 @@ window.RV_LISTINGS_MD = [
    "lusby",
    "mechanicsville",
    "hughesville"
-  ],  "region": "La Plata and southern Maryland",  "spec": null,  "reg": "southern-md",  "seen": "Dec 2026",  "id": "biz-342314a249"
+  ],  "region": "La Plata and southern Maryland",  "spec": null,  "reg": "southern-md",  "id": "biz-342314a249"
  },
  {  "n": "Ashten's Total Auto Care",  "c": "Waldorf, MD",  "p": "(240) 518-8937",  "u": "https://www.ashtentotalauto.com/services/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Ashten's Total Auto Care is an auto and RV repair shop at 11725 Bad Dog Alley in Waldorf, Maryland. It services and repairs RVs in Waldorf and the surrounding area, including pre-trip inspections, preventative maintenance, oil and filter changes, suspension and steering repair and electrical service and repair.",  "g": [
    "service center"

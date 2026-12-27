@@ -228,9 +228,8 @@
       "r": true,
       "evidence": {
         "checked": "https://www.ogrvs.com/about",
-        "audited": "2026-12-26",
-        "r_quote": "Book Service Now Common RV Challenges We Solve Book Service Now Mechanical Breakdowns We quickly diagnose and repair engine and brake issues to keep you on the move.",
-        "mobile_quote": "About Us How It Works RV Repair Areas Blog Contact Us RV Towing Calculator Adventure With Confidence Servicing RVs, motorhomes, campers, and travel trailers, ensuring that your home on wheels is always adventure-ready.",
+        "r_quote": null,
+        "mobile_quote": "-Mobile and In-Shop services: Flexible service backed by fully equipped facility capabilites",
         "coverage_quotes": [
           "76 E Port Way Longview, WA 98632"
         ]
@@ -404,7 +403,7 @@
       "evidence": {
         "checked": "https://rvroof.com/locations/travelers-destination-rv-service-center/",
         "audited": "2026-12-26",
-        "center_quote": "RV Roof Repair in Washington | Travelers Destination RV Service Center Skip to content Go to sitemap View accessibility statement FIND A LOCATION For Vendors RV Show Calendar Testimonials Get a Free Sample Contact Us For Vendors RV Show Cal",
+        "center_quote": "Travelers Destination RV Service Center | FlexArmor RV Roof",
         "coverage_quotes": [
           "Our Richland location proudly serves RV owners in Kennewick, Pasco, Walla Walla, and throughout Tri-Cities."
         ]
@@ -1092,14 +1091,12 @@
       "region": "Seattle and Puget Sound",
       "spec": "RV repair, body and rebuild",
       "evidence": {
-        "phone_quote": "To schedule service, call us today at (206) 210-1662",
-        "type_quote": "For years Pacific RV has been offering a full suite of services to both new RV owners and enthusiasts alike.",
+        "phone_quote": "(206) 210-1662",
+        "type_quote": "From roof leaks to collision damage, we help get your RV, trailer or Sprinter van ready for the next trip.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Pacific RV Repair & Service in Seattle, Bellevue, Everett",
-          "16618 NE 107th St. Redmond, WA 98052",
-          "Complete Repairs, Rebuilds and Renovations"
+          "16618 NE 107th St. Redmond, WA 98052"
         ],
         "checked": "https://pacific-rv.com/",
         "audited": "2026-12-26"
@@ -1319,7 +1316,8 @@
           "10004 162nd St Ct E Puyallup, WA 98375"
         ],
         "checked": "https://goodguysrv.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact-us."
       }
     },
     {
@@ -1352,7 +1350,7 @@
       "region": "Seattle and Puget Sound",
       "spec": "RV dealer service department",
       "evidence": {
-        "phone_quote": "Service: (800) 465-2926",
+        "phone_quote": "1-800-465-2926",
         "type_quote": "We at Valley RV Supercenter offer services to fix and maintain motorhomes, travel trailers, fifth wheels and other RVs.",
         "emergency_quote": null,
         "roadside_quote": null,
@@ -1421,12 +1419,11 @@
       "spec": "Mobile RV repair",
       "evidence": {
         "phone_quote": "(855) 936-1457",
-        "type_quote": "We specialize in on-site RV repair services, covering everything from routine maintenance to emergency repairs.",
-        "emergency_quote": "That's why we offer 24/7 emergency RV repair services to address urgent issues promptly.",
+        "type_quote": "Mobile RV repair that comes to your rig.",
+        "emergency_quote": "If something fails on the road or at your campsite after hours, give us a call.",
         "roadside_quote": null,
         "coverage_quotes": [
-          "We are a leading provider of mobile RV repair services based in Arlington, WA, serving the surrounding counties of Snohomish, Skagit, and Whatcom.",
-          "We understand that RV issues can occur at any time."
+          "Based in Arlington, WA. Serving Snohomish, Skagit & Whatcom Counties"
         ],
         "audited": "2026-12-26",
         "checked": "https://www.jlmobilervrepair.net/"
@@ -1461,8 +1458,7 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "The great service you have come to rely on is now located in Lake Stevens; now offering you even more services, parts & Trailers!",
-          "With over 60 years combined experience, we do it all!"
+          "The great service you have come to rely on is now located in Lake Stevens; now offering you even more services, parts & Trailers!"
         ],
         "checked": "https://www.everythingrv4u.com/",
         "audited": "2026-12-26"
@@ -1572,35 +1568,36 @@
     },
     {
       "n": "Uncharted Mobile RV Service & Repair",
-      "c": "Mill Creek, WA",
+      "c": "Snohomish, WA",
       "p": "(425) 900-9878",
       "u": "https://www.unchartedmobilervservice.com/",
       "t": "mobile",
       "e": true,
       "r": false,
-      "d": "Small family-owned mobile RV repair based in Mill Creek and traveling across the Pacific Northwest. Uncharted Mobile RV Service & Repair handles furnace and air conditioning repair, awning repair, electrical diagnostics, winterization, plumbing and water damage, window repair and 24/7 emergency service.",
+      "d": "Small family-owned mobile RV repair based in Snohomish County and traveling across the Pacific Northwest. Uncharted Mobile RV Service & Repair handles furnace and air conditioning repair, awning repair, electrical diagnostics, winterization, plumbing and water damage, window repair and 24/7 emergency service.",
       "g": [
         "mobile rv repair",
         "emergency",
         "appliances",
         "electrical"
       ],
-      "base": "Mill Creek",
+      "base": "Snohomish",
       "areas": [
-        "Mill Creek",
+        "Snohomish",
         "Everett",
-        "Snohomish"
+        "Lake Stevens",
+        "Monroe",
+        "Arlington"
       ],
       "region": "North Sound, Snohomish and Skagit",
       "spec": "Mobile RV repair",
       "evidence": {
         "phone_quote": "(425) 900-9878",
-        "type_quote": "At Uncharted Mobile RV Service & Repair, we focus on quality repairs and excellent service.",
+        "type_quote": "Uncharted Mobile RV Service & Repair LLC is a family‑owned mobile RV repair service based in Snohomish County",
         "emergency_quote": "24/7 emergency services",
         "roadside_quote": null,
         "coverage_quotes": [
-          "Uncharted Mobile RV Service & Repair LLC was born from grit, heart, and a deep respect for the road.",
-          "Every repair, every call, every mile we drive is fueled by our belief that quality care shouldn't be hard to find."
+          "Proudly serving: Snohomish, Lake Stevens, Monroe, Everett, Arlington, Granite Falls, and surrounding communities."
         ],
         "checked": "https://www.unchartedmobilervservice.com/",
         "audited": "2026-12-26"
@@ -1808,13 +1805,12 @@
       "region": "Seattle and Puget Sound",
       "spec": "RV dealer service department",
       "evidence": {
-        "phone_quote": "12218 Highway 99 S Everett, WA 98204 1-888-960-9629",
-        "type_quote": "We provide RV service for all types of Motorhomes & Towables.",
+        "phone_quote": "1-888-960-9629",
+        "type_quote": "We keep our staff trained on the latest technology and our service bays just as current. Our commitment is to have your coach ready, complete and on time, so you're set for your next adventure.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "With our experienced technicians, and our continuing training programs, you can rest assured that your RV will be given the best possible care.",
-          "Poulsbo RV boasts more RV Technicians than any other RV dealer in the State of Washington."
+          "23031 Military Rd. South Kent, WA 98032"
         ],
         "checked": "https://www.poulsborv.com/rv-service/",
         "audited": "2026-12-26"
@@ -2085,12 +2081,11 @@
       "region": "Kitsap and the Olympic Peninsula",
       "spec": "Mobile RV repair",
       "evidence": {
-        "phone_quote": "Port Townsend, Washington(360) 643-4948 (+1 360-643-4948)",
+        "phone_quote": "Washington (360) 643-4948",
         "type_quote": "We can help you with issues with any system on your RV.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Quimper Fixit Services LLC serves Port Townsend, WA and surrounding areas within 100 miles.",
           "We offer a 50 point vehicle & a 200+ point RV inspection."
         ],
         "checked": "https://quimperfixit.com/",
@@ -2121,12 +2116,11 @@
       "spec": "RV repair, parts and salvage",
       "evidence": {
         "phone_quote": "Call (360) 807-4064 (360-807-4064)",
-        "type_quote": "We specialize in RV repairs, new and reconditioned RV parts sales, RV recycling, and RV salvage.",
+        "type_quote": "These are some of the common RV repairs we perform",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "1103 W Reynolds Ave, Centralia, WA 98531",
-          "We Provide Skilled Repairs On Many Different Systems Of Your RV"
+          "1103 W Reynolds Ave, Centralia, WA 98531"
         ],
         "checked": "https://a1rvrecyclingandsales.com/rv-repair",
         "audited": "2026-12-26"
@@ -2157,12 +2151,11 @@
       "spec": "RV dealer service department",
       "evidence": {
         "phone_quote": "CHEHALIS 360.545.9442 (+13605459442)",
-        "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your RV stays in great working order for years to come.",
+        "type_quote": "RV Service, Mobile Repairs & Parts in Chehalis, WA | Camper's Choice RV",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We are proud to provide quality service in Chehalis, WA.",
-          "Locally Owned & Operated, Providing Excellent Service since 1976."
+          "Chehalis 360.545.9442 165 Hamilton Rd, Chehalis, WA 98532 Sales 7 days 9a-6p Service/Parts M-Sa 8a-5p"
         ],
         "checked": "https://www.camperschoicerv.com/rv-service-and-repair-washington",
         "audited": "2026-12-26"
@@ -2195,7 +2188,7 @@
       "spec": "In Quartzsite, Arizona, for winter 2026 to 2027. Back in the Issaquah area in spring.",
       "evidence": {
         "phone_quote": "(251) 373-7888",
-        "type_quote": "I bring expert RV repair, maintenance, and custom RV solar installation services to the eastern Seattle-Tacoma area of the PNW.",
+        "type_quote": "Whether you're wintering in Quartzsite for the season or prepping your rig for the road ahead, I come directly to your RV park site. Book now for prompt, professional service!",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
@@ -2306,7 +2299,7 @@
       "spec": "RV repair and storage shop",
       "evidence": {
         "phone_quote": "360-954-8581",
-        "type_quote": "We're a full-service repair and maintenance facility.",
+        "type_quote": "At Foundry RV Service & Storage, we believe you shouldn't have to pay just to find out what's wrong with your RV.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [

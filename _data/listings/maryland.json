@@ -745,7 +745,7 @@
       "region": "Baltimore and the northeast",
       "spec": null,
       "evidence": {
-        "phone_quote": "Maryland Auto & Truck Repair, 512 Crain Hwy #B Glen Burnie, MD 21061(410) 760-8123",
+        "phone_quote": "512 Crain Hwy N Glen Burnie, MD 21061 (410) 760-8123",
         "type_quote": "We perform RV repair services.",
         "emergency_quote": null,
         "roadside_quote": null,
@@ -777,7 +777,7 @@
       "spec": null,
       "evidence": {
         "phone_quote": "Call(443) 524-3100 or contact us online to get an estimate.",
-        "type_quote": "We specialize in body repairs and specialty services for large vehicles including camper vans, motor coaches, and various sizes of RVs.",
+        "type_quote": "Located in Linthicum Heights and convenient to all the highways in the area, our shop makes it easy to get motorhome and RV repairs in Baltimore.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
@@ -836,7 +836,7 @@
       "region": "Central Maryland",
       "spec": null,
       "evidence": {
-        "phone_quote": "Call Us(443) 487-4058 (4434874058)",
+        "phone_quote": "Mill Road Westminster, MD, 21157 | (443) 487-4058",
         "type_quote": "We want to help make the process easier at Cranberry Auto Service Center, and we do that through our comprehensive RV repair service.",
         "emergency_quote": null,
         "roadside_quote": null,
@@ -867,7 +867,7 @@
       "region": "Annapolis and Anne Arundel County",
       "spec": null,
       "evidence": {
-        "phone_quote": "(410) 841-5579 Email the Shop (johnkent.autotruck@gmail.com)",
+        "phone_quote": "(410) 841-5579",
         "type_quote": "Gas or diesel, big or small, we repair and maintain brake systems, engines, transmissions, tires, suspensions, pumps, and electronics on all RVs.",
         "emergency_quote": "Emergency Repairs: Have an issue while traveling? Count on our team to get you back on the road quickly and safely.",
         "roadside_quote": null,
@@ -897,7 +897,7 @@
       "region": "Washington suburbs",
       "spec": null,
       "evidence": {
-        "phone_quote": "Or call fleet desk (301) 210-5100 (+13012105100)",
+        "phone_quote": "Call (301) 210-5100",
         "type_quote": "ATEL handles collision repair, body work, full refinish, custom paint, decal restoration and chassis service in a facility built for coach-length vehicles.",
         "emergency_quote": null,
         "roadside_quote": null,
@@ -1100,7 +1100,7 @@
       "region": "La Plata and southern Maryland",
       "spec": null,
       "evidence": {
-        "phone_quote": "29020 Three Notch Rd (Route 5) Mechanicsville, MD 20659 301-241-7596 (3012417596)",
+        "phone_quote": "301-241-7596",
         "type_quote": "ECONOMY RVS offers the products and services you'll need to make your camping experience a positive one.",
         "emergency_quote": null,
         "roadside_quote": null,
@@ -1144,15 +1144,12 @@
       "region": "La Plata and southern Maryland",
       "spec": null,
       "evidence": {
-        "phone_quote": "Phone: 301-870-5115 | Fax: 301-932-5706 beltwaytruckandtire@gmail.com",
-        "type_quote": "With over 20 years of experience, we specialize in motor home, 5th wheel, RV, and travel trailer maintenance and repair.",
+        "phone_quote": null,
+        "type_quote": null,
         "emergency_quote": null,
-        "roadside_quote": "24hr Roadside Assistance: 240-299-0258",
-        "coverage_quotes": [
-          "Beltway Truck and Tire provides the best in motor home, RV, 5th wheel and travel trailer maintenance & repair on the mid-Atlantic coast."
-        ],
-        "checked": "http://www.beltwaytruckandtire.biz/motor-home---rv-repair-services.html",
-        "audited": "2026-12-26"
+        "roadside_quote": null,
+        "coverage_quotes": [],
+        "checked": "http://www.beltwaytruckandtire.biz/motor-home---rv-repair-services.html"
       }
     },
     {
@@ -1208,12 +1205,12 @@
       "region": "Washington suburbs",
       "spec": null,
       "evidence": {
-        "phone_quote": "888-320-0766 Car and Truck Repair, LLC",
+        "phone_quote": "888-320-0766",
         "type_quote": "At Q3 Car and Truck Repair - Capitol Heights, we understand that your RV is more than just a vehicle; it's your home on wheels, your gateway to adventure, and a significant investment.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Serving Capitol Heights and Waldorf Areas, Upper Marlboro, MD, Kettering, MD, District Heights, MD, and beyond."
+          "Since 2020, Q3 Car and Truck Repair - Capitol Heights has been the trusted choice for RV owners in Capitol Heights and surrounding areas."
         ],
         "checked": "https://q3repair.com/services/rv-repair",
         "audited": "2026-12-26"

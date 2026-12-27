@@ -80,7 +80,7 @@ window.RV_LISTINGS_ME = [
    "plumbing",
    "electrical",
    "appliances"
-  ],  "base": null,  "areas": [],  "region": "Mount Desert Island / Downeast",  "spec": "In Kingsland, Georgia, until April 1, 2027. Its site gives no 2027 dates for Maine yet, so call first.",  "reg": "downeast-maine",  "seen": "Dec 2026",  "id": "biz-a73443a55d"
+  ],  "base": null,  "areas": [],  "region": "Mount Desert Island / Downeast",  "spec": "In Kingsland, Georgia, until April 1, 2027. Its site gives no 2027 dates for Maine yet, so call first.",  "reg": "downeast-maine",  "id": "biz-a73443a55d"
  },
  {  "n": "Good Times Unlimited",  "c": "Farmington, ME",  "p": "207-778-3482",  "u": "https://goodtimesrvsales.com/rv-service-center",  "t": "center",  "e": false,  "r": false,  "d": "Family-run RV parts, accessory store and service department in Farmington (since 1978) with a drive-thru service bay. It handles most towable RV maintenance, aftermarket accessory installation and repairs (appliance, awning, axle, floor, metal siding, roof, electrical, hitch/brake, plumbing, winterizing), with motorhome service limited to appliances, roof and exterior sealants.",  "g": [
    "service center",

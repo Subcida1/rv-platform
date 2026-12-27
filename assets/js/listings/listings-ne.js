@@ -120,7 +120,7 @@ window.RV_LISTINGS_NE = [
    "columbus",
    "sioux city",
    "oneill"
-  ],  "region": "Norfolk, NE",  "spec": "certified RV and trailer repair",  "reg": "central-ne",  "seen": "Dec 2026",  "id": "biz-b57372cf00"
+  ],  "region": "Norfolk, NE",  "spec": "certified RV and trailer repair",  "reg": "central-ne",  "id": "biz-b57372cf00"
  },
  {  "n": "Lakeside RV Service.LLC",  "c": "Alma and the Harlan County Lake area, NE",  "p": "308-920-2683",  "u": "https://lakesidervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Lakeside RV Service.LLC is a locally owned family mobile RV repair business based in Alma, Nebraska. The site says it serves the Harlan County Lake region and surrounding areas and that its RVTAA-certified technicians diagnose and repair all systems including AC and refrigeration, exteriors and slide-outs, water heaters and furnaces, plumbing and electrical. It also performs warranty work.",  "g": [
    "mobile tech",

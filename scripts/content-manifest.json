@@ -210,14 +210,14 @@
     "sources": []
   },
   "directory/arkansas.html": {
-    "hash": "68e6507e32d353cd",
+    "hash": "b6e3ff5d24119fe9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/california.html": {
-    "hash": "6210a8ae004e97a2",
+    "hash": "4e7da47858491b66",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -252,7 +252,7 @@
     "sources": []
   },
   "directory/georgia.html": {
-    "hash": "67fbf27610b9cf9e",
+    "hash": "f0a280029cb3dc69",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -266,14 +266,14 @@
     "sources": []
   },
   "directory/idaho.html": {
-    "hash": "a13c5f981b04ddee",
+    "hash": "078c32b9de655f48",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/illinois.html": {
-    "hash": "4871ea049f73edef",
+    "hash": "593f0c71f1d3491a",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -322,14 +322,14 @@
     "sources": []
   },
   "directory/maine.html": {
-    "hash": "1c041cb15451ed18",
+    "hash": "b78fc47d67a86a05",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/maryland.html": {
-    "hash": "c19c439b0f1fae48",
+    "hash": "9be11850f6ffa9c6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -343,7 +343,7 @@
     "sources": []
   },
   "directory/michigan.html": {
-    "hash": "55a449e8823438de",
+    "hash": "1659321774d7879a",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -364,7 +364,7 @@
     "sources": []
   },
   "directory/missouri.html": {
-    "hash": "b14641f1ffe25b33",
+    "hash": "073c3b13fea7028b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -378,7 +378,7 @@
     "sources": []
   },
   "directory/nebraska.html": {
-    "hash": "1d604f7cd657435e",
+    "hash": "700d08a8515a5aac",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -399,7 +399,7 @@
     "sources": []
   },
   "directory/newjersey.html": {
-    "hash": "d3b5cdc3dae28ea2",
+    "hash": "2e4f54b7c7a37272",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -413,7 +413,7 @@
     "sources": []
   },
   "directory/newyork.html": {
-    "hash": "25a3cb81ea9032b3",
+    "hash": "465c394f3dd0ea6d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -434,7 +434,7 @@
     "sources": []
   },
   "directory/ohio.html": {
-    "hash": "77ad7f8002e92483",
+    "hash": "1ba7bbdf3cbbae7a",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -455,7 +455,7 @@
     "sources": []
   },
   "directory/pennsylvania.html": {
-    "hash": "fe1b4d5e58343b93",
+    "hash": "ed56b9b791863c35",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -483,14 +483,14 @@
     "sources": []
   },
   "directory/tennessee.html": {
-    "hash": "c7350c3a62502067",
+    "hash": "7cb112ea3d817418",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/texas.html": {
-    "hash": "cc6ee3b962e17f08",
+    "hash": "e0efd1021e46815a",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -511,14 +511,14 @@
     "sources": []
   },
   "directory/virginia.html": {
-    "hash": "d039a51cad82c4e6",
+    "hash": "d145cc9e86ba7121",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "directory/washington.html": {
-    "hash": "54cc34182a9ca902",
+    "hash": "83afbd438ae2fbea",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1367,7 +1367,7 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "60a80de5e5fd322a",
+    "hash": "390e0947e3189d47",
     "status": "unverified",
     "verified_by": "skirting guide: homepage section count matches its links 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,

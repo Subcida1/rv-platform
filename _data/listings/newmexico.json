@@ -770,14 +770,15 @@
       "spec": null,
       "evidence": {
         "phone_quote": "(888)787-0881",
-        "type_quote": "Fireside or Roadside, we come to you!",
+        "type_quote": "Sundry RV Inspection & Repair",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Our service area is vast. If you see us on the highway or around the campground, we are available in your area!"
+          "Luna County, New Mexico"
         ],
         "checked": "https://www.sundryrv.com/where-are-we",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Phone read on the home page."
       }
     },
     {
@@ -800,7 +801,7 @@
       "spec": null,
       "evidence": {
         "phone_quote": "505-294-1654",
-        "type_quote": "1100 Bosque Farms Blvd. Hwy 47 Bosque Farms, NM 87068",
+        "type_quote": "Action RV provides a wide array of products and services to better enhance your recreational lifestyle and professional trade.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [

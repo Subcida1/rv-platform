@@ -1523,7 +1523,7 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We primarily serve St. Louis, O’Fallon, Wentzville, Festus, Bon Terre, and Eureka."
+          "Based in St. Louis, we serve nearby communities and offer extended RV inspection and travel services in our listed service areas. Tell us where your RV is located so we can confirm availability."
         ],
         "audited": "2026-12-26",
         "checked": "https://sparkle-adventures.com/"
@@ -1797,15 +1797,12 @@
       "region": "Four-state area / Southwest Missouri",
       "spec": "The site now lists inspections only. Ask before you count on a repair.",
       "evidence": {
-        "phone_quote": "833-246-3350",
-        "type_quote": "We specialize in all areas of mobile RV repair including roofing, electrical, furnaces, air conditioners, RV refrigerators, exterior systems, and plumbing.",
-        "emergency_quote": "After-hours and emergency calls will incur an additional fee per hour.",
+        "phone_quote": null,
+        "type_quote": null,
+        "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": [
-          "RV P. I. serves all the four-state area. We continually work in Missouri, Arkansas, Oklahoma, and Kansas. Our mobile technician will come to your home, campground, or wherever you happen to be."
-        ],
-        "checked": "https://rvpillc.com/",
-        "audited": "2026-12-26"
+        "coverage_quotes": [],
+        "checked": "https://rvpillc.com/"
       }
     },
     {
@@ -1833,7 +1830,7 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "2765 S. Kansas Expressway Springfield, MO 65807 888-587-9344 ((888) 587-9344) Get Directions"
+          "2765 S. Kansas Expressway Springfield, MO 65807 888-587-9344 Get Directions"
         ],
         "checked": "https://www.wehrrvs.com/rv-service",
         "audited": "2026-12-26"

@@ -1288,10 +1288,10 @@ window.RV_LISTINGS_TX = [
    "rv repair"
   ],  "base": "fort worth",  "areas": [],  "region": "Dallas-Fort Worth, TX",  "spec": "RV roof and collision repair",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-8516b7bc04"
  },
- {  "n": "Good Ol' Boys RV Repair",  "c": "Benbrook, TX",  "p": "817-381-6394",  "u": "https://goodolboysrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair business in the Benbrook and Burleson area southwest of Fort Worth. Trained technicians travel to the customer's location to perform on-site RV repairs.",  "g": [
+ {  "n": "Good Ol' Boys RV Repair",  "c": "Burleson, TX",  "p": "817-381-6394",  "u": "https://goodolboysrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair business in Burleson, southwest of Fort Worth. Trained technicians travel to the customer's location to perform on-site RV repairs.",  "g": [
    "mobile tech",
    "rv repair"
-  ],  "base": "benbrook",  "areas": [],  "region": "Dallas-Fort Worth, TX",  "spec": "mobile RV repair",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-848fd3e4f9"
+  ],  "base": "burleson",  "areas": [],  "region": "Dallas-Fort Worth, TX",  "spec": "mobile RV repair",  "reg": "dfw",  "seen": "Dec 2026",  "id": "biz-1e675ce3db"
  },
  {  "n": "Mobile Repair Specialists",  "c": "Dallas, TX",  "p": "817-297-3639",  "u": "https://mobilerepairspecialists.com/",  "t": "mobile",  "e": true,  "r": true,  "d": "Veteran-owned mobile RV repair shop serving the Dallas-Fort Worth Metroplex with RVIA/RVDA certified technicians. It offers repair and maintenance, pre-buy inspections, insurance repair quotes, warranty work and roadside assistance, covering dozens of Metroplex cities.",  "g": [
    "mobile tech",
@@ -1457,10 +1457,10 @@ window.RV_LISTINGS_TX = [
    "warranty"
   ],  "base": "kyle",  "areas": [],  "region": "Austin, TX",  "spec": "mobile RV repair",  "reg": "central-tx",  "seen": "Dec 2026",  "id": "biz-2945c7d989"
  },
- {  "n": "1 Call RV Services, LLC",  "c": "Temple, TX",  "p": "254-727-7171",  "u": "https://1callrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair and maintenance business at 9157 E FM436 Bldg J in Temple serving Bell County and beyond. It provides fast and affordable mobile repair for all types of recreational vehicles, campers, fifth wheel trailers and even horse trailers, with technicians who diagnose the problem and explain the process and cost, using high-quality parts and offering prompt service and affordable rates. Major credit cards are accepted.",  "g": [
+ {  "n": "1 Call RV Services, LLC",  "c": "Wilson County, TX",  "p": "830-360-6120",  "u": "https://1callrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV repair and maintenance business serving Wilson County and beyond. It works on all types of recreational vehicles, campers, fifth wheel trailers and horse trailers.",  "g": [
    "mobile",
    "rv repair"
-  ],  "base": "temple",  "areas": [],  "region": "Waco, TX",  "spec": "The site also names Wilson County and a second number, 830-360-6120.",  "reg": "waco",  "seen": "Dec 2026",  "id": "biz-bfe679ed5f"
+  ],  "base": null,  "areas": [],  "region": "San Antonio, TX",  "spec": null,  "reg": "san-antonio",  "seen": "Dec 2026",  "id": "biz-23a94d1dfe"
  },
  {  "n": "Lone Star RV Service Center",  "c": "Harker Heights, TX",  "p": "254-953-4360",  "u": "https://www.lonestarrvs.com/",  "t": "center",  "e": false,  "r": false,  "d": "RV service, parts and body repair shop at 704A Edwards Dr in Harker Heights, located about 13 minutes west of I-35 on Highway 190, and run by active RVers and campers. It services Killeen, Fort Cavazos, Harker Heights, Copperas Cove, Lampasas, Belton and Temple, doing warranty work for major manufacturers of refrigerators, furnaces, AC units, awnings and hot water tanks plus extended service companies, and as a full factory warranty center handles Onan gas and diesel generator service. Technicians receive ongoing RVIA and manufacturer training.",  "g": [
    "rv service center",

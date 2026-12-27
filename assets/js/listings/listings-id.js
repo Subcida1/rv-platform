@@ -376,7 +376,7 @@ window.RV_LISTINGS_ID = [
    "RV service",
    "dealer service",
    "mobile tech"
-  ],  "base": "lewiston",  "areas": [],  "region": "LC Valley",  "spec": null,  "reg": "north-id",  "seen": "Dec 2026",  "id": "biz-cd6bf098f4"
+  ],  "base": "lewiston",  "areas": [],  "region": "LC Valley",  "spec": null,  "reg": "north-id",  "id": "biz-cd6bf098f4"
  },
  {  "n": "Burlys",  "c": "Grangeville, ID",  "p": "(208) 983-9999",  "u": "https://allburly.com/",  "t": "both",  "e": false,  "r": false,  "d": "Burlys is an RV service and repair business in Grangeville that also does mobile welding and fabrication. The site states it serves Grangeville, Idaho and the surrounding area.",  "g": [
    "RV repair",

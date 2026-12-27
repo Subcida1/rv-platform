@@ -4102,13 +4102,12 @@
       "region": "Houston, TX",
       "spec": "RV repair and roof and water damage restoration",
       "evidence": {
-        "phone_quote": "Prefer to talk? Call or text (346) 320-4995 any time.",
-        "type_quote": "From roof leaks and water damage to mechanical repairs, detailing, remodeling, sales, and consignment  -  Big Star RVs helps Greater Houston RV owners service, restore, buy, and sell with confidence.",
+        "phone_quote": "Call Big Star(346) 320-4995",
+        "type_quote": "We buy, sell, trade and repair RVs. Mobile repairs at your location.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Big Star RVs proudly serves RV owners throughout Greater Houston and surrounding communities with repair, roof repair, water damage restoration, maintenance, sales, and consignment.",
-          "Big Star RVs serves RV owners across the Greater Houston area, including The Woodlands, Katy, Cypress, Spring, Conroe, Sugar Land, Pearland, Tomball, and League City."
+          "11103 Telephone Rd. Houston, TX 77075"
         ],
         "checked": "https://bigstarrvs.com/",
         "audited": "2026-12-26"
@@ -4367,7 +4366,8 @@
           "3010 Atascocita Road, Humble TX 77396"
         ],
         "checked": "https://atascocitarvsales.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Service line read on /service/."
       }
     },
     {
@@ -4389,11 +4389,10 @@
       "evidence": {
         "phone_quote": "(936) 641-4622 (9366414622)",
         "type_quote": "Professional mobile RV repair and maintenance services throughout Cleveland, Texas and Liberty County.",
-        "emergency_quote": "24/7 Emergency Service Available",
+        "emergency_quote": "Emergency Service Available",
         "roadside_quote": null,
         "coverage_quotes": [
-          "Our mobile RV repair service covers Liberty County and beyond, bringing professional expertise directly to your location.",
-          "Cleveland, TX Liberty County • Livingston • Splendora • Dayton"
+          "Our mobile RV repair service covers Liberty County and beyond, bringing professional expertise directly to your location."
         ],
         "checked": "https://www.serenitypinesrvrepair.com/",
         "audited": "2026-12-26"
@@ -4715,7 +4714,7 @@
       "spec": "mobile RV repair",
       "evidence": {
         "phone_quote": "Phone : (682) 294-2267",
-        "type_quote": "Our passion for RV repair s and maintenance drives us to deliver exceptional services to the Weatherford, TX, community.",
+        "type_quote": "Our journey began with a passion for RVs and a commitment to providing exceptional service. We believe in honesty, transparency, and quality craftsmanship in every repair and maintenance service we offer.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
@@ -4778,11 +4777,11 @@
       "spec": "mobile RV and trailer repair",
       "evidence": {
         "phone_quote": "903-804-6600 (9038046600)",
-        "type_quote": "We’re a locally owned mobile service providing reliable RV and trailer repairs at your location  -  campgrounds, driveways, storage lots, and roadside.",
+        "type_quote": "The approximately 5,000-square-foot facility gives our team dedicated indoor workspace, four tall drive-in doors and room for RV staging, diagnostics and larger multi-day repairs.",
         "emergency_quote": null,
         "roadside_quote": "Roadside Assist",
         "coverage_quotes": [
-          "Service Area: Greater Dallas / Fort Worth area."
+          "2420 SW McKinney St, Rice, TX 75155"
         ],
         "checked": "https://bluebonnetrvandtrailerrepair.com/",
         "audited": "2026-12-26"
@@ -4897,13 +4896,14 @@
       "evidence": {
         "phone_quote": "(972) 277-1230",
         "type_quote": "We are 100% mobile and service your RV at your house, campground or storage unit.",
-        "emergency_quote": "SwiftFix RV Services specializes in RV Repair, RV Maintenance, RV Underlighting, 24/7 Emergency RV Services, and Trailer Repairs.",
+        "emergency_quote": "24/7 Emergency services to get you back on the road.",
         "roadside_quote": null,
         "coverage_quotes": [
-          "We are located in McKinney, TX and service the surrounding areas such as Allen, Anna, Blue Ridge, Celina, Fairview, Farmersville, Frisco, Gunter, Lavon, Little Elm, Lucas, Melissa, Plano, Princeton, Prosper, The Colony, Van Alstyne, and Wylie."
+          "McKINNEY MOBILE RV REPAIR SERVICES | We come fix your RV on-site in the DFW area"
         ],
         "checked": "https://www.swiftfixrv.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Emergency line read on /services."
       }
     },
     {
@@ -5085,28 +5085,28 @@
     },
     {
       "n": "Good Ol' Boys RV Repair",
-      "c": "Benbrook, TX",
+      "c": "Burleson, TX",
       "p": "817-381-6394",
       "u": "https://goodolboysrv.com/",
       "t": "mobile",
       "e": false,
       "r": false,
-      "d": "Mobile RV repair business in the Benbrook and Burleson area southwest of Fort Worth. Trained technicians travel to the customer's location to perform on-site RV repairs.",
+      "d": "Mobile RV repair business in Burleson, southwest of Fort Worth. Trained technicians travel to the customer's location to perform on-site RV repairs.",
       "g": [
         "mobile tech",
         "rv repair"
       ],
-      "base": "Benbrook",
+      "base": "Burleson",
       "areas": [],
       "region": "Dallas-Fort Worth, TX",
       "spec": "mobile RV repair",
       "evidence": {
-        "phone_quote": "Call 817-381-6394 (8173816394) for mobile RV repair",
-        "type_quote": "Mobile RV repair that comes to you!",
+        "phone_quote": "Call or text 817-381-6394 for mobile RV repair",
+        "type_quote": "Fast, Reliable Mobile RV Repair That Comes to You!",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Trained techs come out to your location to get your RV in excellent condition!"
+          "On site mobile RV Repair in Burleson, Ft Worth, Joshua, Alvarado and surrounding areas."
         ],
         "checked": "https://goodolboysrv.com/",
         "audited": "2026-12-26"
@@ -5282,11 +5282,10 @@
       "spec": "RV repair and service",
       "evidence": {
         "phone_quote": "GET BACK ON THE ROAD, FASTER! Call us 830-816-3883",
-        "type_quote": "Our complete recreational vehicle repair facility handles extended warranty and insurance claim work in-house.",
+        "type_quote": "Servicing: Motorhomes, Travel Trailers & Horsetrailers",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Don't put your Motorhome or RV repairs into just anyone's hands. Trust Boerne RV to to do the job right the first time.",
           "Contact Boerne RV for all of your next RV needs:"
         ],
         "checked": "https://www.boernerv.com/",
@@ -5312,12 +5311,11 @@
       "spec": "mobile RV repair",
       "evidence": {
         "phone_quote": "210.879.2246",
-        "type_quote": "Proudly serving Boerne, San Antonio, and the surrounding Hill Country area.",
+        "type_quote": "No hauling. No dealership runaround. We come to your driveway, campsite, or storage lot and get your rig road-ready. Family-owned mobile RV repair across the Texas Hill Country.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Located in Boerne, Texas",
-          "Servicing most of the Texas Hill Country and San Antonio area"
+          "Located in Boerne, Texas"
         ],
         "checked": "https://hcmrvs.com/",
         "audited": "2026-12-26"
@@ -5637,14 +5635,15 @@
       "spec": "mobile RV repair",
       "evidence": {
         "phone_quote": "Get in Touch Call: (830) 282-1191",
-        "type_quote": "We come to your location across the Texas Hill Country.",
+        "type_quote": "Regular RV maintenance service is what helps prevent those surprises – and gives you a...",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We offer mobile RV repair services to your location across Fredericksburg, Kerrville, Bandera, and the surrounding Hill Country."
+          "Mobile RV Solutions - Mobile RV Repair serving Fredericksburg and Kerrville, Texas area"
         ],
         "checked": "https://mobilervsolutions.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Phone read on /about/."
       }
     },
     {
@@ -5665,7 +5664,7 @@
       "region": "San Antonio, TX",
       "spec": "mobile RV repair",
       "evidence": {
-        "phone_quote": "CALL OR TEXT (830-285-5894)",
+        "phone_quote": "830-285-5894",
         "type_quote": "At Kerrville RV Mobile Repair LLC, we bring top-tier RV maintenance and repair services directly to your campsite, driveway, or property.",
         "emergency_quote": null,
         "roadside_quote": null,
@@ -5673,7 +5672,8 @@
           "Serving Kerrville and the Texas Hill Country for Over 31 Years"
         ],
         "checked": "https://kerrvillervmobilerepair.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact."
       }
     },
     {
@@ -5726,7 +5726,7 @@
       "spec": "full service RV repairs",
       "evidence": {
         "phone_quote": "Phone: 512-863-2030 (15128632030)",
-        "type_quote": "FULL SERVICE RV REPAIRS TO KEEP YOUR RIG IN TIP TOP SHAPE",
+        "type_quote": "Backed by 35+ years of RV service experience, our RVIA Master Certified Technicians deliver accurate, high-quality work.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
@@ -5755,7 +5755,7 @@
       "region": "Austin, TX",
       "spec": "RV service and repair",
       "evidence": {
-        "phone_quote": "512 886 9040 (512.886.9040)",
+        "phone_quote": "512 886 9040",
         "type_quote": "If it is on your RV, we can fix it.",
         "emergency_quote": null,
         "roadside_quote": null,
@@ -5938,8 +5938,7 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Bastrop, Cedar Creek, Elgin, Smithville, Austin, Round Rock, Cedar Park, Schulenburg, San Marcos, Lockhart and more.",
-          "By The Way Mobile RV Service offers mobile RV services and repairs in a 60 mile radius of Bastrop."
+          "Bastrop, Cedar Creek, Elgin, Smithville, Austin, Round Rock, Cedar Park, Schulenburg, San Marcos, Lockhart and more."
         ],
         "checked": "https://bythewayrv.com/",
         "audited": "2026-12-26"
@@ -5993,7 +5992,7 @@
       "spec": "mobile RV repair",
       "evidence": {
         "phone_quote": "737-265-3555",
-        "type_quote": "At Stache Wagon Mobile RV Service, we bring expert RV repairs straight to your site - no towing, no hassle.",
+        "type_quote": "At T&J Mobile RV Repair, we bring expert RV repairs straight to your site—no towing, no hassle.",
         "emergency_quote": "After hours appointments available for emergencies even on holidays",
         "roadside_quote": null,
         "coverage_quotes": [
@@ -6005,32 +6004,33 @@
     },
     {
       "n": "1 Call RV Services, LLC",
-      "c": "Temple, TX",
-      "p": "254-727-7171",
+      "c": "Wilson County, TX",
+      "p": "830-360-6120",
       "u": "https://1callrvservices.com/",
       "t": "mobile",
       "e": false,
       "r": false,
-      "d": "Mobile RV repair and maintenance business at 9157 E FM436 Bldg J in Temple serving Bell County and beyond. It provides fast and affordable mobile repair for all types of recreational vehicles, campers, fifth wheel trailers and even horse trailers, with technicians who diagnose the problem and explain the process and cost, using high-quality parts and offering prompt service and affordable rates. Major credit cards are accepted.",
+      "d": "Mobile RV repair and maintenance business serving Wilson County and beyond. It works on all types of recreational vehicles, campers, fifth wheel trailers and horse trailers.",
       "g": [
         "mobile",
         "rv repair"
       ],
-      "base": "Temple",
+      "base": null,
       "areas": [],
-      "region": "Waco, TX",
-      "spec": "The site also names Wilson County and a second number, 830-360-6120.",
+      "region": "San Antonio, TX",
+      "spec": null,
       "evidence": {
-        "phone_quote": "Call: 254-727-7171",
+        "phone_quote": "Call: 830-360-6120",
         "type_quote": "1 Call RV Services provides fast and affordable mobile repair and maintenance for all types of recreational vehicles, campers, 5th wheel trailers and even horse trailers.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We Serve Communities Throughout Bell County & Beyond!"
+          "We Serve Communities Throughout Wilson County & Beyond!"
         ],
         "checked": "https://1callrvservices.com/",
         "audited": "2026-12-26"
-      }
+      },
+      "reg": "san-antonio"
     },
     {
       "n": "Lone Star RV Service Center",
@@ -6059,7 +6059,8 @@
           "Lone Star RV Service Center is located just 13 minutes west of I-35 on Highway 190 (I-14) at Harker Heights, TX."
         ],
         "checked": "https://www.lonestarrvs.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact_us.html."
       }
     },
     {
@@ -6267,7 +6268,6 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Currently serving the following locations in the Rio Grande Valley",
           "McAllen, Texas",
           "Fast & Affordable RV Repair Services For McAllen & Its Surrounding Area"
         ],

@@ -262,7 +262,7 @@ window.RV_LISTINGS_TN = [
  },
  {  "n": "Up And Running RV",  "c": "Franklin, TN",  "p": "615.830.4063",  "u": "https://uarrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Up And Running RV is a mobile RV service business based in middle Tennessee and run by Chris and Julie, doing on-site service calls throughout the region by appointment. It focuses on troubleshooting, RV electrical and battery upgrades, and the design and installation of solar systems on RVs and converted trailers, and it also helps owners understand how their RV's systems work.",  "g": [
    "mobile tech"
-  ],  "base": "franklin",  "areas": [],  "region": "Nashville and middle Tennessee",  "spec": null,  "reg": "nashville-tn",  "seen": "Dec 2026",  "id": "biz-d966370f32"
+  ],  "base": "franklin",  "areas": [],  "region": "Nashville and middle Tennessee",  "spec": null,  "reg": "nashville-tn",  "id": "biz-d966370f32"
  },
  {  "n": "Blue Compass RV Nashville",  "c": "Lebanon, TN",  "p": "(615) 444-6161",  "u": "https://www.bluecompassrv.com/locations/tennessee/nashville/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Nashville runs a full-service RV service center at 1010 Safari Camp Rd. in Lebanon, on the I-40 corridor east of Nashville, open Monday through Saturday. Certified technicians handle routine maintenance, engine and transmission work, electrical systems, plumbing and water systems, roof and exterior repairs, HVAC, appliances, structural work and collision repair. Every RV that comes in receives a free multi-point inspection.",  "g": [
    "service center",

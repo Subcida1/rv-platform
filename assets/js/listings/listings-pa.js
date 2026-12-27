@@ -192,7 +192,7 @@ window.RV_LISTINGS_PA = [
    "service center",
    "chassis",
    "drivetrain"
-  ],  "base": "danville",  "areas": [],  "region": "Central Pennsylvania",  "spec": "Roush CleanTech alternative fuel systems and Safety Vision surveillance",  "reg": "southcentral-pa",  "seen": "Dec 2026",  "id": "biz-07e94c5af9"
+  ],  "base": "danville",  "areas": [],  "region": "Central Pennsylvania",  "spec": "Roush CleanTech alternative fuel systems and Safety Vision surveillance",  "reg": "southcentral-pa",  "id": "biz-07e94c5af9"
  },
  {  "n": "Ritz-Trans Corporation of PA, Inc.",  "c": "Mifflinburg and Union County, PA",  "p": "570-966-5140",  "u": "https://ritz-transperformance.com/rvs-and-campers/",  "t": "center",  "e": false,  "r": true,  "d": "Ritz-Trans Corporation of PA runs a trucking and auto service shop on Chestnut Street in Mifflinburg. Its RV and camper service includes brake inspection and replacement, tire mounting, balancing and inspection, PA state inspections, oil changes for gas and diesel motorhomes, and diagnostics. It advertises keeping RVs serviced rather than stranded.",  "g": [
    "service center",

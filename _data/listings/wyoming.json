@@ -409,7 +409,8 @@
           "a locally owned and operated RV service and repair facility in Cheyenne, Wyoming"
         ],
         "checked": "https://bigskymobilerv.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Phone read on /page-contact."
       }
     },
     {
@@ -577,7 +578,7 @@
       "spec": null,
       "evidence": {
         "phone_quote": "307-234-5617",
-        "type_quote": "Full Service RV Repair Facility",
+        "type_quote": "current product information, please contact Smith RV Sales & Service",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [

@@ -1075,7 +1075,7 @@
       "spec": "RV repair shop and dealer",
       "evidence": {
         "phone_quote": "256-590-1884",
-        "type_quote": "We handle all types of RV repairs from brakes and electrical systems to leaks and appliance issues.",
+        "type_quote": "At Daugherty Auto & RV, we deliver reliable RV repair and maintenance tailored to your needs.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
@@ -1135,7 +1135,7 @@
       "region": "Central Alabama",
       "spec": "Mobile RV repair and remodeling",
       "evidence": {
-        "phone_quote": "(205) 421-0709",
+        "phone_quote": "Please Call Or Text: (205) 421-0709",
         "type_quote": "We Come To You! Serving West And Central Alabama.",
         "emergency_quote": null,
         "roadside_quote": null,
@@ -1143,7 +1143,8 @@
           "We Come To You! Serving West And Central Alabama. Also Serving Parts Of East Mississippi."
         ],
         "checked": "https://www.anytimemobilerv.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact."
       }
     },
     {

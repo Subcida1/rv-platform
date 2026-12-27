@@ -98,7 +98,7 @@ window.RV_LISTINGS_NJ = [
    "rv service center",
    "appliances",
    "body shop"
-  ],  "base": "hackensack",  "areas": [],  "region": "Hackensack, NJ",  "spec": null,  "reg": "north-jersey",  "seen": "Dec 2026",  "id": "biz-3aa0990613"
+  ],  "base": "hackensack",  "areas": [],  "region": "Hackensack, NJ",  "spec": null,  "reg": "north-jersey",  "id": "biz-3aa0990613"
  },
  {  "n": "Country Classic Auto Body",  "c": "Wantage and Sussex County, NJ",  "p": "(973)-702-3333",  "u": "https://www.countryclassicautobody.com/",  "t": "center",  "e": false,  "r": true,  "d": "Country Classic Auto Body is a collision and RV repair center on County Road 628 in Wantage, New Jersey, in business since 1981. It repairs all types of RV units from pop-up trailers to bus-style motorhomes, along with fire trucks, emergency service vehicles, DPW vehicles and buses. It operates a large-vehicle repair shop and is a registered New Jersey licensed truck repair facility.",  "g": [
    "body shop",

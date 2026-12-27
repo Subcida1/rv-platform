@@ -1410,7 +1410,7 @@
       "spec": "RV sales & service",
       "evidence": {
         "phone_quote": "937-440-5821",
-        "type_quote": "Campers Inn RV of Troy offers complete RV service and maintenance capabilities.",
+        "type_quote": "At Campers Inn RV, all our dealerships are full service, so we can take care of you at home and on the road. Click below to view our services and find your nearest location.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
@@ -1563,8 +1563,7 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Mainline Truck Repair is based in Cleveland, Ohio, and serves surrounding regions.",
-          "We also offer mobile repair services, extending our reach to clients who require on-site assistance, ensuring that help is available wherever you are within our operational range"
+          "Cleveland, OH 44146"
         ],
         "checked": "https://www.mainlinetruck.com/rv-motorhome-repair",
         "audited": "2026-12-26"
@@ -1711,15 +1710,16 @@
       "spec": "mobile RV repair",
       "evidence": {
         "phone_quote": "(330) 329-5638",
-        "type_quote": "I Specialize in mobile RV repairs.",
+        "type_quote": "The reality is, when you need service for your RV, taking it to the dealer may not be your best option.",
         "emergency_quote": "I also do campsite temporary emergency repairs, to help get you back home safely.",
         "roadside_quote": null,
         "coverage_quotes": [
-          "When I'm not traveling across this great country of ours, I can be found in the Northeast side of Ohio.",
-          "Serving Summit, Stark, Wayne, Medina, Portage, Geauga, Cuyahoga, Mahoning, Trumbull counties."
+          "Serving Summit, Stark, Wayne, Medina, Portage, Geauga, Cuyahoga, Mahoning, Trumbull counties.",
+          "When I'm not travelling across this great country of ours, I can be found in the Northeast side of Ohio."
         ],
         "checked": "https://switchinglanesrv.com/services",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Phone read on the home page."
       },
       "reg": "northeast-oh"
     },
@@ -1831,15 +1831,12 @@
       "region": "Painesville, OH",
       "spec": "RV dealer service",
       "evidence": {
-        "phone_quote": "(216) 812-3820",
-        "type_quote": "Ruff's RV Center has full sales, service and parts departments with knowledgeable and experienced staff to accommodate your needs.",
+        "phone_quote": null,
+        "type_quote": null,
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": [
-          "Ruff's RV Center is conveniently located near the areas of Cleveland, Pittsburgh, Erie and Akron."
-        ],
-        "checked": "https://www.ruffsrvcenter.com/learn-more-about-us--info",
-        "audited": "2026-12-26"
+        "coverage_quotes": [],
+        "checked": "https://www.ruffsrvcenter.com/learn-more-about-us--info"
       }
     },
     {
@@ -1896,7 +1893,7 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Welcome to General RV North Canton. Get directions, get in contact with us, or take a look at our current inventory of RVs for sale."
+          "3063 Greensburg Rd North Canton, OH 44720"
         ],
         "checked": "https://generalrv.com/rv-dealer/north-canton-ohio",
         "audited": "2026-12-26"
@@ -1922,12 +1919,11 @@
       "spec": "RV repair, parts & storage",
       "evidence": {
         "phone_quote": "614-471-0550 (6144710550)",
-        "type_quote": "Post's Traveland USA has been the trusted name for RV service, parts, and storage in the Columbus area for 69 years.",
+        "type_quote": "RV Parts & Service and Mobile Home Parts",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Post's Traveland has been servicing RVs in Central Ohio since 1956.",
-          "Serving Columbus since 1956"
+          "Now located at 4145 Westerville Road, Rear, Columbus, OH 43224, the mission hasn't changed: honest service, a full parts inventory, and the experienced staff to back it up."
         ],
         "checked": "https://www.postrv.com/",
         "audited": "2026-12-26"
@@ -1987,11 +1983,11 @@
       "spec": "Motorhome & RV repair",
       "evidence": {
         "phone_quote": "740-362-0818 (7403620818)",
-        "type_quote": "The ASE-Certified technicians at Wendell’s Garage in Delaware, Ohio, specialize in keeping motorhomes in top condition through expert repairs and maintenance.",
+        "type_quote": "We service and repair Class A, Class C, Class B+ and Class B coaches, plus travel trailers and every other kind of trailer, and camper vans are our specialty.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Turn to the professionals at Wendell’s Garage in Delaware, Ohio, serving motorhome owners throughout Delaware and surrounding counties, including customers in Delaware, Lewis Center, Powell, Sunbury, Galena, Westerville, Ostrander, Radnor, Marysville, Richwood, Prospect and Waldo."
+          "223 Curtis Street, Delaware, OH 43015"
         ],
         "checked": "https://wendellsgarage.com/rv-service/",
         "audited": "2026-12-26"
@@ -2108,7 +2104,7 @@
       "region": "Northwest Ohio",
       "spec": "RV & auto service",
       "evidence": {
-        "phone_quote": "(419) 423-8322 (+1(419) 423-8322)",
+        "phone_quote": "(419) 423-8322",
         "type_quote": "Sparks Auto and RV is a full RV service center in Findlay, OH, capable of handling anything from flat tires to complete engine/transmission replacement.",
         "emergency_quote": null,
         "roadside_quote": null,
@@ -2136,7 +2132,7 @@
       "region": "Northwest Ohio",
       "spec": "RV service",
       "evidence": {
-        "phone_quote": "Service Department, Bayshore RV Sales LLC, Port Clinton, OH, 419-967-5847",
+        "phone_quote": "419-967-5847",
         "type_quote": "Our service department offers the best in automotive service to our customers.",
         "emergency_quote": null,
         "roadside_quote": null,

@@ -24,7 +24,7 @@ window.RV_LISTINGS_WA = [
    "astoria",
    "clatskanie",
    "saint helens"
-  ],  "region": "SW Washington",  "r": true,  "reg": "sw",  "seen": "Dec 2026",  "id": "biz-c4a54ec133"
+  ],  "region": "SW Washington",  "r": true,  "reg": "sw",  "id": "biz-c4a54ec133"
  },
  {  "n": "Pro RV Repair",  "c": "Vancouver WA and Portland",  "p": "360-993-4295",  "u": "https://pro-world.com/",  "t": "center",  "e": false,  "d": "Full-service RV and trailer repair facility with OEM parts. RV roof repair and replacement, body work, collision repair, custom hitches, fabrication, and a 54-point inspection. Serves Portland and SW Washington.",  "g": [
    "Full service",
@@ -463,16 +463,18 @@ window.RV_LISTINGS_WA = [
    "everett"
   ],  "region": "North Sound, Snohomish and Skagit",  "spec": "RV dealer service department",  "reg": "puget-sound",  "seen": "Dec 2026",  "id": "biz-b036312713"
  },
- {  "n": "Uncharted Mobile RV Service & Repair",  "c": "Mill Creek, WA",  "p": "(425) 900-9878",  "u": "https://www.unchartedmobilervservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Small family-owned mobile RV repair based in Mill Creek and traveling across the Pacific Northwest. Uncharted Mobile RV Service & Repair handles furnace and air conditioning repair, awning repair, electrical diagnostics, winterization, plumbing and water damage, window repair and 24/7 emergency service.",  "g": [
+ {  "n": "Uncharted Mobile RV Service & Repair",  "c": "Snohomish, WA",  "p": "(425) 900-9878",  "u": "https://www.unchartedmobilervservice.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Small family-owned mobile RV repair based in Snohomish County and traveling across the Pacific Northwest. Uncharted Mobile RV Service & Repair handles furnace and air conditioning repair, awning repair, electrical diagnostics, winterization, plumbing and water damage, window repair and 24/7 emergency service.",  "g": [
    "mobile rv repair",
    "emergency",
    "appliances",
    "electrical"
-  ],  "base": "mill creek",  "areas": [
-   "mill creek",
+  ],  "base": "snohomish",  "areas": [
+   "snohomish",
    "everett",
-   "snohomish"
-  ],  "region": "North Sound, Snohomish and Skagit",  "spec": "Mobile RV repair",  "reg": "puget-sound",  "seen": "Dec 2026",  "id": "biz-363e500009"
+   "lake stevens",
+   "monroe",
+   "arlington"
+  ],  "region": "North Sound, Snohomish and Skagit",  "spec": "Mobile RV repair",  "reg": "puget-sound",  "seen": "Dec 2026",  "id": "biz-6295c9e0c8"
  },
  {  "n": "Blade RV Center",  "c": "Mount Vernon, WA",  "p": "360-707-7979",  "u": "https://www.bladerv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "RV dealership at 1100 Freeway Drive in Mount Vernon with a service department and a state-of-the-art body shop. Blade RV Center handles RV collision repair, fiberglass cap replacement, windshield replacement, interior remodels, roof repair and custom paint.",  "g": [
    "rv dealer",

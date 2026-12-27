@@ -1479,10 +1479,10 @@
       "evidence": {
         "phone_quote": "Tel: (586) 321 - 7141",
         "type_quote": "We have a wonderful shop that you can leave your RV, travel trailer, or fifth wheel in to get fixed under the safety of our shop.",
-        "emergency_quote": "If you have an emergency repair that needs to be done right away we can come get the job done usually within the same or next day.",
+        "emergency_quote": "Sat. Sun. & After Hours by appt.",
         "roadside_quote": null,
         "coverage_quotes": [
-          "We service the majority of Macomb, St. Clair, and Oakland Counties."
+          "Ira, MI 48023"
         ],
         "checked": "https://www.mikesrvservicellc.com/",
         "audited": "2026-12-26"
@@ -1551,14 +1551,13 @@
       "spec": "Mobile RV repair and roadside assistance",
       "evidence": {
         "phone_quote": "(810) 214 4639",
-        "type_quote": "At Scott RV Repair, we are the experts in keeping your RV running like new.",
+        "type_quote": null,
         "emergency_quote": "Sun: Closed/Emergency Services Only",
-        "roadside_quote": "5. Roadside assistance",
+        "roadside_quote": null,
         "coverage_quotes": [
           "9898 Lewis Rd. Millington, MI 48746"
         ],
-        "checked": "https://www.scottrv.com/",
-        "audited": "2026-12-26"
+        "checked": "https://www.scottrv.com/"
       }
     },
     {
@@ -1730,14 +1729,11 @@
       "spec": "RV service, parts and installation",
       "evidence": {
         "phone_quote": "1-810-750-2020",
-        "type_quote": "Providing sales, service, parts, installation and supplies for motor homes, fifth wheels, pop-ups, conventional RV and trailers (boat, horse, etc…).",
-        "emergency_quote": "Emergency (800)287-2292",
+        "type_quote": null,
+        "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": [
-          "Serving: Fenton, Michigan, Flint, Flushing, Howell,Linden, Swartz Creek, Argentine, Durand, Grand Blanc, Holly, Springfield, Highland, Brighton, Rose Center, Greater Detroit"
-        ],
-        "checked": "https://www.homeandparkrv.com/contact/",
-        "audited": "2026-12-26"
+        "coverage_quotes": [],
+        "checked": "https://www.homeandparkrv.com/contact/"
       }
     },
     {
@@ -1977,11 +1973,11 @@
       "spec": "Mobile RV repair for towables",
       "evidence": {
         "phone_quote": "(734) 341-3242",
-        "type_quote": "Expert Mobile RV Repair Services to Keep Your Vehicle Running Smoothly.",
+        "type_quote": "From minor leaks to complete roof replacement, we find and repair sources of water intrusion to help protect your RV in every season.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Need reliable repairs for your travel trailer, fifth wheel, or toy hauler?"
+          "Epic RV provides mobile RV repair and upgrades primarily in St. Clair, Michigan and surrounding communities. Smaller jobs are generally scheduled nearby, while larger projects may be accepted from farther away."
         ],
         "checked": "https://epic-rv.com/",
         "audited": "2026-12-26"

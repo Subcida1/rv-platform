@@ -6,7 +6,7 @@ window.RV_LISTINGS_AR = [
    "mobile",
    "center",
    "chassis"
-  ],  "base": "russellville",  "areas": [],  "region": null,  "spec": null,  "reg": "river-valley",  "seen": "Dec 2026",  "id": "biz-0d2d9f91dd"
+  ],  "base": "russellville",  "areas": [],  "region": null,  "spec": null,  "reg": "river-valley",  "id": "biz-0d2d9f91dd"
  },
  {  "n": "Morgan's RV Service and Repair",  "c": "Atkins, AR",  "p": "(479) 567-5860",  "u": "https://www.morgansrvserviceandrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "Morgan's RV Service and Repair is based in Atkins and offers mobile and in-shop services. It handles RV repairs and seasonal work such as winterizing and de-winterizing, plus electrical, plumbing, framing and exterior work. All professional maintenance and PDI services include a 2-page Technical Diagnostic Report covering LP gas pressure-drop data, electrical readings and running gear. It also performs pre-purchase inspections and precision axle service.",  "g": [
    "mobile",
@@ -142,7 +142,7 @@ window.RV_LISTINGS_AR = [
    "van buren"
   ],  "region": null,  "spec": null,  "reg": "river-valley",  "id": "biz-3ea28eda92"
  },
- {  "n": "Rocky Ridge RV",  "c": "Van Buren, AR",  "p": "(479) 339-3958",  "u": "https://rockyridgerv.com/service",  "t": "center",  "e": false,  "r": false,  "d": "Rocky Ridge RV operates a 16-bay service center in Van Buren, Arkansas, staffed with certified RV technicians. It handles routine maintenance and comprehensive repairs, from slide-out service, battery service and wheel bearing service to propane, furnace, roof, water heater, refrigerator and air conditioner service. Common repairs include tire blowouts, awning repair, water leaks, brake replacement and slideout malfunctions. As a ROUTE 66 RV Network member it offers reciprocal service at 80+ partner dealerships.",  "g": [
+ {  "n": "Rocky Ridge RV",  "c": "Van Buren, AR",  "p": "(479) 457-7285",  "u": "https://rockyridgerv.com/service",  "t": "center",  "e": false,  "r": false,  "d": "Rocky Ridge RV operates a 16-bay service center in Van Buren, Arkansas, staffed with certified RV technicians. It handles routine maintenance and comprehensive repairs, from slide-out service, battery service and wheel bearing service to propane, furnace, roof, water heater, refrigerator and air conditioner service. Common repairs include tire blowouts, awning repair, water leaks, brake replacement and slideout malfunctions. As a ROUTE 66 RV Network member it offers reciprocal service at 80+ partner dealerships.",  "g": [
    "center"
   ],  "base": "van buren",  "areas": [],  "region": null,  "spec": null,  "reg": "river-valley",  "seen": "Dec 2026",  "id": "biz-54640e76e3"
  },

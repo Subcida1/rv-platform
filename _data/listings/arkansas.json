@@ -122,15 +122,12 @@
       "spec": null,
       "evidence": {
         "checked": "https://wilcoxrv.com/",
-        "phone_quote": "Call : (479) 280-9136",
-        "coverage_quotes": [
-          "2703 South Boulder Ave Russellville, AR 72801"
-        ],
-        "type_quote": "We're a Full-Service RV Maintenance & Repair Company",
-        "emergency_quote": "24/7 Mobile Emergency Service",
+        "phone_quote": null,
+        "coverage_quotes": [],
+        "type_quote": null,
+        "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null,
-        "audited": "2026-12-26"
+        "licence": null
       }
     },
     {
@@ -658,7 +655,7 @@
     {
       "n": "Rocky Ridge RV",
       "c": "Van Buren, AR",
-      "p": "(479) 339-3958",
+      "p": "(479) 457-7285",
       "u": "https://rockyridgerv.com/service",
       "t": "center",
       "e": false,
@@ -673,9 +670,9 @@
       "spec": null,
       "evidence": {
         "checked": "https://rockyridgerv.com/service",
-        "phone_quote": "AR Van Buren (479) 339-3958 (4793393958)",
+        "phone_quote": "(479) 457-7285",
         "coverage_quotes": [
-          "(479) 457-7285 in Van Buren (one of eight dealerships)"
+          "Our Van Buren, Arkansas location boasts a 16-bay service center"
         ],
         "type_quote": "Rocky Ridge RV's Service Department is staffed with certified RV technicians who are dedicated to making sure your camper is ready for your next adventure.",
         "emergency_quote": null,
@@ -930,10 +927,11 @@
         "emergency_quote": "At Todd's Mobile RV Repair, we provide 24/7 emergency RV repair services to get your RV back on the road.",
         "roadside_quote": "Whether you're stuck on the side of the road or need emergency services, we can help.",
         "coverage_quotes": [
-          "That's why Todd's Mobile RV Repair offers 24/7 on-the-go repair services for Hot Springs, AR and surrounding areas."
+          "2590 Shouse Ford Rd. Amity, Arkansas 71921"
         ],
         "checked": "https://toddsmobilervrepair.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Address read on /contact-us/."
       }
     },
     {
@@ -989,15 +987,16 @@
       "region": "Northwest Arkansas",
       "spec": null,
       "evidence": {
-        "phone_quote": "Call us at 479-361-2077",
+        "phone_quote": "CALL PHONE 479-361-2077",
         "type_quote": "In 1983 Springdale RV opened its doors as an RV repair facility on the corner of 71B & Huntsville St. in Springdale, making us the oldest RV repair center in NW Arkansas.",
         "emergency_quote": "Call us at 479-361-2077 or send an email to info@springdalervcenter.com if you have an emergency or just can't make the trip to our lot.",
         "roadside_quote": null,
         "coverage_quotes": [
-          "Springdale RV Center serves the Springdale, Fayetteville, Rogers, Bentonville, Siloam Springs, Tontitown, and surrounding areas."
+          "3063 W. Henri De Tonti Blvd. Tontitown, AR 72762"
         ],
         "checked": "https://www.springdalervcenter.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Emergency line read on /rv-dealer/mobile-service."
       }
     },
     {
@@ -1081,7 +1080,7 @@
       "region": "North Central Arkansas",
       "spec": null,
       "evidence": {
-        "phone_quote": "Phone (501)-691-3197",
+        "phone_quote": "Please feel free to contact us at 501-691-3197",
         "type_quote": "We are dedicated to solving all your RV needs.",
         "emergency_quote": null,
         "roadside_quote": null,

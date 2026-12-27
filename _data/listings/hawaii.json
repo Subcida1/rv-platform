@@ -79,10 +79,11 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We design and build custom van conversions out of our shop on the North Shore of Oahu."
+          "We're based in Wahiawa, on the North Shore of Oahu."
         ],
         "checked": "https://www.hawaiisurfcampers.com/automotive",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Location read on /about/."
       },
       "reg": "oahu-hi"
     },

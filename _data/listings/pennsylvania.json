@@ -935,9 +935,8 @@
         "emergency_quote": null,
         "roadside_quote": "Brake & Axle Service",
         "coverage_quotes": [
-          "With full-service locations in both Selinsgrove and Bloomsburg, our certified technicians are here to handle everything from PA state inspections and roof and sealant checks to winterization, de-winterization, hitch work, and more.",
-          "Visit us at 2084 Route 522, Selinsgrove, PA 17870 or 560 Montour Blvd., Bloomsburg, PA 17815",
-          "We specialize in towable and motorized RV service"
+          "We specialize in towable and motorized RV service",
+          "With a full-service location in Selinsgrove, our certified technicians are here to handle everything from PA state inspections and roof and sealant checks to winterization, de-winterization, hitch work, and more."
         ],
         "checked": "https://www.susqrv.com/rv-service-1/service-information",
         "audited": "2026-12-26"
@@ -1024,16 +1023,11 @@
       "spec": "Roush CleanTech alternative fuel systems and Safety Vision surveillance",
       "evidence": {
         "phone_quote": "(570) 293-1966",
-        "type_quote": "Immaculate Kinetics provides RV and motorhome repair for customers throughout Central Pennsylvania.",
+        "type_quote": null,
         "emergency_quote": null,
-        "roadside_quote": "Our ASE-certified technicians handle the mechanical systems RV owners depend on most, including engine, transmission, brake, cooling, suspension, and other core service needs that keep coaches safe and road-ready.",
-        "coverage_quotes": [
-          "Immaculate Kinetics provides RV and motorhome repair for customers throughout Central Pennsylvania.",
-          "1966 Montour Blvd, Danville , PA 17821",
-          "Immaculate Kinetics is a locally owned Danville PA company that offers ASE Certified technicians in central PA and a wide range of commercial vehicle repair services"
-        ],
-        "checked": "https://immaculatekinetics.com/Services/RV-and-Motorhome-Repair-and-Maintenance",
-        "audited": "2026-12-26"
+        "roadside_quote": null,
+        "coverage_quotes": [],
+        "checked": "https://immaculatekinetics.com/Services/RV-and-Motorhome-Repair-and-Maintenance"
       }
     },
     {
@@ -1092,8 +1086,7 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "3400 Bethlehem Pike Souderton, PA 18964",
-          "We also have nine service bays for everything from state inspections to tire replacement and major repairs."
+          "3400 Bethlehem Pike Souderton, PA 18964"
         ],
         "checked": "https://www.ivccrv.com/rv-service",
         "audited": "2026-12-26"

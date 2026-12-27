@@ -381,7 +381,7 @@ window.RV_LISTINGS_IL = [
   ],  "base": "benton",  "areas": [
    "benton",
    "mount vernon"
-  ],  "region": "Southern Illinois",  "spec": "Mobile work excludes black and gray tank repairs, window replacement, awning fabric, generator service, and chassis or drivetrain work on motorized units.",  "reg": "south-il",  "seen": "Dec 2026",  "id": "biz-7847d1bffa"
+  ],  "region": "Southern Illinois",  "spec": "Mobile work excludes black and gray tank repairs, window replacement, awning fabric, generator service, and chassis or drivetrain work on motorized units.",  "reg": "south-il",  "id": "biz-7847d1bffa"
  },
  {  "n": "Mobile RV Repair",  "c": "Effingham, IL",  "p": "(217) 821-5473",  "u": "https://mobile-rvrepair.com/",  "t": "both",  "e": true,  "r": false,  "d": "Mobile RV Repair is an RV parts, service and accessory business in Effingham, Illinois, offering on-site service. It provides RV repair, service and parts, and is on call on Sundays. It is open Monday to Friday 7:30am to 6pm and Saturday 8am to 3pm.",  "g": [
    "mobile tech",
@@ -389,7 +389,7 @@ window.RV_LISTINGS_IL = [
    "parts"
   ],  "base": "effingham",  "areas": [
    "effingham"
-  ],  "region": "Effingham County",  "spec": null,  "reg": "south-il",  "seen": "Dec 2026",  "id": "biz-6ed670ac15"
+  ],  "region": "Effingham County",  "spec": null,  "reg": "south-il",  "id": "biz-6ed670ac15"
  },
  {  "n": "Mevert Automotive & Tire Center",  "c": "Steeleville, IL",  "p": "(618) 965-9609",  "u": "https://mevertauto.com/rv-service-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Mevert Automotive & Tire Center is an automotive and tire shop on West Broadway in Steeleville, Illinois, that advertises RV service and repair. It handles oil and filter changes, tune-ups, transmission and brake fluid flushes, batteries and charging systems, and checks tires, suspension, steering, cooling, air conditioning, brakes, belts and hoses. Its technicians are ASE certified and it offers a 5-year, unlimited mileage warranty on qualifying repairs. Its RV work is limited to the chassis and mechanical systems, not the coach portion.",  "g": [
    "rv chassis",

@@ -292,7 +292,7 @@
       "region": "Greater Portland / Cumberland County",
       "spec": null,
       "evidence": {
-        "phone_quote": "Call Erik Boucher Now ((207) 210-8655)",
+        "phone_quote": "(207) 210-8655",
         "type_quote": "RV Motorhome Camper Repair",
         "emergency_quote": null,
         "roadside_quote": null,
@@ -300,7 +300,8 @@
           "residing in Portland, Maine"
         ],
         "checked": "https://giddyuprv.com/about-us",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Phone read on the home page."
       }
     },
     {
@@ -328,13 +329,14 @@
       "evidence": {
         "phone_quote": "(207) 282-3511",
         "type_quote": "RV Service Department In Saco, Maine",
-        "emergency_quote": "Our factory-trained recreational vehicle technicians are here to service any problems or repairs from preventative maintenance to emergency service at our location or at your campsite.",
+        "emergency_quote": "preventative maintenance to emergency service at our location or at your campsite.",
         "roadside_quote": null,
         "coverage_quotes": [
           "Whether you live 25 miles or 125 miles away, we can pick up and deliver your RV for service safely, securely, and on schedule."
         ],
         "checked": "https://www.seacoastrv.com/rv-service",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Emergency line read on the home page."
       }
     },
     {
@@ -392,15 +394,11 @@
       "spec": "In Kingsland, Georgia, until April 1, 2027. Its site gives no 2027 dates for Maine yet, so call first.",
       "evidence": {
         "phone_quote": "740-604-0810",
-        "type_quote": "RV Repairs Where You Are, So Your Adventure Doesn't Stop.",
+        "type_quote": null,
         "emergency_quote": "Emergency Repairs",
         "roadside_quote": null,
-        "coverage_quotes": [
-          "MOBILE RV TECH ON DUTY: Bar Harbor, Maine & Surrounding Areas May 21, 2026 - Oct 1, 2026",
-          "December 6 - April 1, 2027: Kingsland, Georgia & Surrounding Areas"
-        ],
-        "checked": "https://www.helpinghandrvrepair.com/",
-        "audited": "2026-12-26"
+        "coverage_quotes": [],
+        "checked": "https://www.helpinghandrvrepair.com/"
       },
       "reg": "downeast-maine"
     },

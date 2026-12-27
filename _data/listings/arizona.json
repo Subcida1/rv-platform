@@ -785,10 +785,9 @@
         "checked": "https://www.miltechrv.net/yuma-rv-repair",
         "phone_quote": "515-257-6021",
         "coverage_quotes": [
-          "Mobile RV Service Throughout the Yuma Area: Yuma - Fortuna Foothills - Wellton - Somerton - San Luis and surrounding RV parks and resorts",
           "Yuma service is already underway and continues through March 26, 2027."
         ],
-        "type_quote": "MILTECH RV provides certified mobile RV repair, diagnostics, maintenance, and inspections directly at your RV park, resort, campground or approved service location in the Yuma area.",
+        "type_quote": "We bring professional RV diagnostics, repairs, maintenance, tank cleaning, and independent inspections directly to your RV park, resort, campground, or approved service location.",
         "emergency_quote": null,
         "roadside_quote": null,
         "audited": "2026-12-26"
@@ -888,7 +887,7 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We provide mobile RV repair in Surprise, AZ and the surrounding West Valley — coming directly to your home, RV resort, driveway, or storage lot so you don’t have to move your coach at all."
+          "Yes. RV Wise accepts Aqua-Hot service requests across Peoria, subject to schedule, safe access, and the rules of the home, resort, community, or storage property where the RV is parked."
         ],
         "checked": "https://www.rvwisemobileservices.com/",
         "audited": "2026-12-26"
@@ -919,10 +918,11 @@
         "emergency_quote": "Emergency RV leveling assistance",
         "roadside_quote": null,
         "coverage_quotes": [
-          "Servicing the East & West Valley"
+          "Serving The Greater Phoenix Area"
         ],
         "checked": "https://www.streamlinemobilervrepair.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact-us."
       },
       "reg": "phoenix-valley"
     },
@@ -1046,7 +1046,7 @@
       "region": "the valley",
       "spec": "RV repair & body shop",
       "evidence": {
-        "phone_quote": "Dispatch Office . . . . . . . . 480-833-7210",
+        "phone_quote": "(480) 833-7210",
         "type_quote": "We provide nearly every service you need to keep your RV home comfortable and secure.",
         "emergency_quote": null,
         "roadside_quote": "WE PROVIDE COLLISION REPAIR, PAINT & BODY AND LIMITED ENGINE REPAIRS AT OUR SHOP.",
@@ -1240,7 +1240,7 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We serve most of the Phoenix metro area including the following areas; Peoria, Anthem, Goodyear, Glendale, Surprise, Scottsdale, Cave Creek, Wittman and Wickenburg."
+          "JC Mobile RV Service, in Peoria, AZ is your premier destination for all your recreational vehicle maintenance needs."
         ],
         "checked": "https://www.jcmobilervservice.com/",
         "audited": "2026-12-26"
@@ -1392,7 +1392,7 @@
       "spec": "mobile RV repair",
       "evidence": {
         "phone_quote": "(480) 703-6571",
-        "type_quote": "At ASAP Mobile RV Service, we’re proud to offer dependable RV Maintenance Services and RV Repair Services in Apache Junction, AZ, designed specifically for RV owners and renters who demand convenience and quality.",
+        "type_quote": "Our professional technicians not only have more than 30 years of combined experience but are also enrolled in Recreational Vehicle Industry Association-approved repair and maintenance training programs.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
@@ -1500,7 +1500,7 @@
         "emergency_quote": null,
         "roadside_quote": "At Champs Family Automotive, we can handle all of your maintenance items including regular oil and filter changes, brake inspection and repair, transmission service and rebuilds, generator maintenance, RV air conditioner inspection and repair, air, battery replacement, fuel system inspections and maintenance, and so much more.",
         "coverage_quotes": [
-          "Champs Family Automotive helps with issues related to your RV and Motorhome in Goodyear and Surprise, Arizona."
+          "17141 N Dysart Road, Surprise, AZ 85378"
         ],
         "checked": "https://champsfamilyautomotive.com/rv-trailer-repair/",
         "audited": "2026-12-26"
@@ -1728,7 +1728,7 @@
       "spec": "In Tucson December to April, and in the Metro East, Illinois, April to November.",
       "evidence": {
         "phone_quote": "520-222-6541",
-        "type_quote": "Our mission is to make your RV experience as smooth and stress-free as possible through reliable, on-site mobile RV repair.",
+        "type_quote": "Don’t let RV struggles keep you from being on the road. Our mobile RV repair services are here to keep your home on wheels, on the road, so you can keep on adventuring!",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
@@ -2015,7 +2015,7 @@
       "spec": "mobile RV repair",
       "evidence": {
         "phone_quote": "Click to Call (520) -705-2683 (520-705-2683)",
-        "type_quote": "Arizona Mobile Pro Service LLC offers you top-notch service by sending a Master Certified Technician right to your doorstep, removing the hassle of visiting the shop for repairs throughout Arizona.",
+        "type_quote": "A Master Certified Technician comes to you anywhere in Arizona. No shop visits, no dealership hassle.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [

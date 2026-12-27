@@ -310,7 +310,7 @@ window.RV_LISTINGS_MI = [
    "roadside",
    "winterization",
    "maintenance"
-  ],  "base": "millington",  "areas": [],  "region": "Genesee County",  "spec": "Mobile RV repair and roadside assistance",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-a8f17c1251"
+  ],  "base": "millington",  "areas": [],  "region": "Genesee County",  "spec": "Mobile RV repair and roadside assistance",  "reg": "southeast-mi",  "id": "biz-a8f17c1251"
  },
  {  "n": "TradeWinds RV Center",  "c": "Clio, MI",  "p": "(810) 547-4475",  "u": "https://tradewindsrvcenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "TradeWinds RV Center is a family-owned RV dealership and full-service supercenter in Clio, Michigan, near Flint. Its state-of-the-art service facility employs certified technicians who service most makes and models, from routine maintenance to major repairs, and it welcomes warranty work. It has served the area for over 30 years.",  "g": [
    "rv service center",
@@ -368,7 +368,7 @@ window.RV_LISTINGS_MI = [
    "grand blanc",
    "holly",
    "brighton"
-  ],  "region": "Genesee and Livingston Counties",  "spec": "RV service, parts and installation",  "reg": "southeast-mi",  "seen": "Dec 2026",  "id": "biz-9747856033"
+  ],  "region": "Genesee and Livingston Counties",  "spec": "RV service, parts and installation",  "reg": "southeast-mi",  "id": "biz-9747856033"
  },
  {  "n": "Dave's Mobile RV Repair",  "c": "Flint, MI",  "p": "8102524135",  "u": "https://www.davesmobilerv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Dave's Mobile RV Repair provides mobile RV services in Genesee County, Michigan, and the surrounding areas. It works around the clock and offers a personalized, on-site repair experience for RV owners, with 24/7 phone support.",  "g": [
    "mobile tech"

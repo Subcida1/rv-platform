@@ -326,7 +326,7 @@ window.RV_LISTINGS_NY = [
    "lockport",
    "niagara falls",
    "buffalo"
-  ],  "region": "Buffalo and western New York",  "spec": null,  "reg": "western-ny",  "seen": "Dec 2026",  "id": "biz-b1bc4e6013"
+  ],  "region": "Buffalo and western New York",  "spec": null,  "reg": "western-ny",  "id": "biz-b1bc4e6013"
  },
  {  "n": "FLX RV Group",  "c": "Canandaigua, NY",  "p": "585-394-1985",  "u": "https://www.flxrvgroup.com/rv-service",  "t": "both",  "e": false,  "r": false,  "d": "FLX RV Group is an RV dealer and full-service repair shop at 3452 State Route 247 in Canandaigua, New York, in the Finger Lakes. The shop does chassis and diesel RV maintenance, trailer frame and axle repair, appliance diagnosis and repair, solar and lithium battery upgrades, electrical and plumbing repairs, furnace and air conditioning service, roof repair and replacement, water damage, tires, hitch and base plate installation and NYS inspections. It also offers mobile RV repair to Canandaigua, Geneva, Penn Yan, Victor and Waterloo with technicians traveling up to an hour from the shop.",  "g": [
    "dealer service dept",

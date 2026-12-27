@@ -1911,7 +1911,6 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Our service department is authorized in RV appliances, wiring, plumbing, carpentry, exterior repair, and drivability on most makes and models.",
           "Ben Davis RV has been a trusted Winnebago dealer for over 30 yrs",
           "Your trusted source for RV and Camper Sales in Auburn."
         ],
@@ -2087,8 +2086,7 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We're right between Fort Wayne and Warsaw on US-30, which means customers from Auburn, Angola, Huntington, and Wabash all have a direct route to our service bays.",
-          "Our team works on all major RV brands.",
-          "We're open Monday through Sunday."
+          "Our team works on all major RV brands."
         ],
         "checked": "https://www.bluecompassrv.com/locations/indiana/fort-wayne/service",
         "audited": "2026-12-26"
@@ -2196,7 +2194,8 @@
           "Our mobile RV repair is perfect for when you don't have the time or the resources to take your unit to a shop or leave it at a shop for an extended period of time."
         ],
         "checked": "https://www.greatlakesrvservice.com/",
-        "audited": "2026-12-26"
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact-us."
       }
     }
   ]

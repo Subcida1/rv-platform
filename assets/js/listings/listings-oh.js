@@ -389,7 +389,7 @@ window.RV_LISTINGS_OH = [
    "rv dealer",
    "service center",
    "parts"
-  ],  "base": "painesville",  "areas": [],  "region": "Painesville, OH",  "spec": "RV dealer service",  "reg": "northeast-oh",  "seen": "Dec 2026",  "id": "biz-6fb1b2df9a"
+  ],  "base": "painesville",  "areas": [],  "region": "Painesville, OH",  "spec": "RV dealer service",  "reg": "northeast-oh",  "id": "biz-6fb1b2df9a"
  },
  {  "n": "Camping World RV Service - Akron",  "c": "Akron, OH",  "p": "(888) 586-5558",  "u": "https://rv.campingworld.com/dealer/akron-ohio/rv-service-repair",  "t": "both",  "e": false,  "r": false,  "d": "Camping World RV Service - Akron is the service center of the Camping World dealership at 1005 Interstate Pkwy in Akron. It performs annual maintenance and multi-point inspections, OE and extended warranty work, appliance service (AC, furnaces, water heaters, refrigerators), electrical and plumbing diagnostics, roof inspection/resealing/replacement, winterization and de-winterization, plus performance installations and collision repair. It also offers a mobile service that travels to the customer's location for diagnostics and on-site repairs.",  "g": [
    "rv service center",
