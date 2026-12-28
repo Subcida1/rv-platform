@@ -341,7 +341,7 @@
         return '<li data-cat="' + t[1] + '"><a href="/tools/' + t[0] + '"><i class="app-ic-' + t[1] + '">' + icon(t[4]) + '</i><span><b>' + t[2] + '</b><small>' + t[3] + '</small></span></a></li>';
       }).join('') + '</ul><p class="app-none" hidden>No tool matches that. Try a part name, like "valve".</p></div>');
 
-    var mine = el('<div class="app-myrv" hidden><h2>My RV</h2><p>Set it once and the tools fill themselves in. Saved on this phone only.</p>' +
+    var mine = el('<div class="app-myrv" hidden><h2>My RV</h2><p>Set it once and the tools fill themselves in. Saved in this browser only.</p>' +
       '<h3>House battery</h3>' + segment('chem', [['lifepo4', 'Lithium'], ['lead', 'Lead-acid']]) +
       '<label class="app-field">Amp-hours<input inputmode="decimal" autocomplete="off"></label>' +
       '<h3>Usual hookup</h3>' + segment('hook', [['15', '15 amp'], ['20', '20 amp'], ['30', '30 amp'], ['50', '50 amp']]) +

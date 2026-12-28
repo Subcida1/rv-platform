@@ -368,7 +368,7 @@
     $('my-home').innerHTML =
       '<div class="myrv-scene">' + (window.RVPics ? window.RVPics(t[2]) : '') +
         '<div class="myrv-bar"><b>' + esc(t[0]) + '</b><button type="button" class="btn btn-secondary btn-sm" data-change>Change</button></div></div>' +
-      '<p class="note-sm">Saved on this phone only. An iPhone may forget it after a week of browsing without a visit.</p>' +
+      '<p class="note-sm">Saved in this browser only. An iPhone may forget it after a week of browsing without a visit.</p>' +
       '<p class="note-sm" id="my-unsaved" role="alert" hidden>This browser would not save it, so you will have to pick it again next time.</p>' +
       '<section class="panel"><h2>Recalls</h2><div id="my-recalls" aria-live="polite"></div></section>' +
       '<section class="panel"><h2>Upkeep</h2><p class="note-sm">Tap Done to see the next date. Your owner\'s manual wins where it differs.</p>' +

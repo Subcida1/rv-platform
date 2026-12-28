@@ -1517,10 +1517,10 @@
     "claims": []
   },
   "my-rv.html": {
-    "hash": "42494ccd7ed91518",
+    "hash": "957e467e9e4eb4ff",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
-    "verified_at": "2026-12-27",
+    "verified_by": "storage wording, fresh Sonnet review PASS 2026-12-28",
+    "verified_at": "2026-12-28",
     "sources": [],
     "spec": null,
     "spec_waived": true,
