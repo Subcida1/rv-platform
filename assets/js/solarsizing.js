@@ -4,7 +4,7 @@
    200 W panels. A month counts as enough only when it clears that same 25 percent. Sun is NASA POWER 2001-2025 on a flat surface (solarplaces.js).
    Battery: daily Wh x days without sun / usable share / volts (lithium 80% at 12.8, lead-acid 50% at 12.0).
    Controller: array watts / 12 V, rounded up to a shelf size. 120 V items add 15 percent inverter loss.
-   Appliance watts: Ask The RV Engineer (12 V) and Cummins (120 V), cited on the page. */
+   Appliance watts: Ask The RV Engineer (12 V) and Cummins (120 V); newer items from their makers, all cited on the page. */
 (function () {
   'use strict';
   var DERATE = 0.77, MARGIN = 0.25, LOSS = 0.15, PANEL = 200, SQFT = 12, DCDC_WH_PER_H = 384;
@@ -25,6 +25,12 @@
     { n: 'Television', w: 100, h: 2, on: 0, step: 0.5, inv: 1 },
     { n: 'Coffee maker', w: 1200, h: 1 / 6, on: 0, step: 1 / 6, inv: 1 },
     { n: 'Microwave', w: 1200, h: 1 / 6, on: 0, step: 1 / 12, inv: 1 },
+    { n: 'Starlink, standard dish', w: 100, h: 24, on: 0, step: 0.5, inv: 1, note: 'top of the 75 to 100 W average, the V5 dish is 35 to 50 W' },
+    { n: 'Starlink Mini', w: 40, h: 24, on: 0, step: 0.5, note: 'top of 25 to 40 W on a DC cord, the Mini 2 averages 19 W' },
+    { n: 'CPAP with humidifier', w: 45, h: 8, on: 0, step: 0.5, note: 'heated tube on a 12 V cord, plain tube about 28 W, no humidifier 11 W' },
+    { n: 'Cell signal booster', w: 22, h: 24, on: 0, step: 0.5, note: 'label rating' },
+    { n: 'Electric kettle', w: 1500, h: 1 / 12, on: 0, step: 1 / 12, inv: 1 },
+    { n: 'Instant Pot, 6 qt', w: 1000, h: 0.5, on: 0, step: 0.5, inv: 1 },
     { n: 'Propane fridge controls', w: 18, h: 24, on: 0 },
     { n: 'Inverter left switched on', w: 0, h: 24, on: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
     { n: 'Your own appliance', w: 0, h: 1, on: 0, step: 0.5, inv: 1, type: 1, own: 1 }

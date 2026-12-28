@@ -43,7 +43,10 @@
     ['RV refrigerator, on electric', 500, 1000, 'Cummins: 400-1,000 W running; Ask The RV Engineer: absorption fridges start 2x-3x'],
     ['Television', 100, 0, 'Cummins: 43-600 W'],
     ['Toaster', 1100, 0, 'Cummins: 800-1,400 W'],
-    ['Induction cooktop, one burner', 1500, 0, 'Ask The RV Engineer: 1,200-1,800 W']
+    ['Induction cooktop, one burner', 1500, 0, 'Ask The RV Engineer: 1,200-1,800 W'],
+    ['Electric kettle', 1500, 0, 'Hamilton Beach 1.7 L kettle: 1,500 W'],
+    ['Instant Pot, 6 qt', 1000, 0, 'Instant Pot Duo Plus manual: 1,000 W'],
+    ['Starlink, standard dish', 100, 0, 'Starlink spec sheet: 75-100 W average']
   ];
 
   var ICONS = {
@@ -57,11 +60,15 @@
     fr: '<rect x="15" y="5" width="30" height="48" rx="4"/><path d="M15 22h30M21 12v5M21 28v9"/>',
     tv: '<rect x="6" y="12" width="48" height="30" rx="3"/><path d="M22 50h16M30 42v8"/>',
     to: '<rect x="8" y="20" width="44" height="26" rx="7"/><path d="M18 20v-7h24v7M52 28h4"/>',
-    hob: '<rect x="6" y="18" width="48" height="26" rx="4"/><circle cx="30" cy="31" r="9"/><circle cx="30" cy="31" r="4"/>'
+    hob: '<rect x="6" y="18" width="48" height="26" rx="4"/><circle cx="30" cy="31" r="9"/><circle cx="30" cy="31" r="4"/>',
+    kt: '<path d="M18 20h22l3 30H15zM40 24h8v14h-6M22 20l3-6h8l3 6M15 24l-8-6"/>',
+    pot: '<rect x="14" y="20" width="32" height="30" rx="6"/><path d="M10 20h40M24 20v-6h12v6M24 36h12"/>',
+    dish: '<path d="M10 14h40l-6 22H16zM30 36v14M20 50h20"/>'
   };
   // Same order as APPLIANCES: [icon, short name for the gauge]
   var LOOKS = [['ac', 'AC'], ['ac', 'AC'], ['mw', 'Microwave'], ['cof', 'Coffee'], ['wh', 'Water'], ['heat', 'Heater'],
-    ['hair', 'Dryer'], ['chg', 'Charger'], ['fr', 'Fridge'], ['tv', 'TV'], ['to', 'Toaster'], ['hob', 'Cooktop']];
+    ['hair', 'Dryer'], ['chg', 'Charger'], ['fr', 'Fridge'], ['tv', 'TV'], ['to', 'Toaster'], ['hob', 'Cooktop'],
+    ['kt', 'Kettle'], ['pot', 'Pot'], ['dish', 'Starlink']];
   var LEG = 6000;
 
   function $(id) { return document.getElementById(id); }
@@ -120,6 +127,10 @@
       v.level = 'ok'; v.head = 'You are good';
       v.text = w(headroom) + ' W to spare, even if everything starts at once' +
         (service == 50 ? ', and even on one leg.' : '.');
+    }
+    // The hookup is only the first breaker: countertop outlets inside the RV often share one.
+    if (v.level !== 'idle' && v.level !== 'bad' && indices.filter(function (i) { return APPLIANCES[i][1] >= 1000; }).length > 1) {
+      v.text += ' This checks the hookup only. Kitchen outlets often share one 15 or 20 amp breaker, so run big countertop appliances one at a time.';
     }
     return v;
   }

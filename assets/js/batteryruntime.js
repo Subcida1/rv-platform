@@ -2,7 +2,7 @@
    Bank: amp-hours of one battery x strings side by side x bank volts (lead-acid 12.0, lithium 12.8).
    Usable: 50% of lead-acid, 80% of lithium (Battle Born, Renogy). Runtime: usable Wh / Wh used in a day.
    Outlet items: watt-hours / 0.88 for the inverter (inside Victron's 87 to 92 percent peak band).
-   Appliance watts: Ask The RV Engineer (12 V) and Cummins (120 V). The fridge average is our estimate.
+   Appliance watts: Ask The RV Engineer (12 V) and Cummins (120 V); newer items are cited on the page. The fridge average is our estimate.
    The /tools/ front page repeats this bank arithmetic in app.js: change them together. */
 (function () {
   'use strict';
@@ -29,6 +29,12 @@
     { n: 'Laptop', w: 65, h: 3, on: 0, step: 0.5, inv: 1 },
     { n: 'Coffee maker', w: 1200, h: 1 / 6, on: 0, step: 1 / 6, inv: 1, big: 1 },
     { n: 'Microwave', w: 1200, h: 1 / 6, on: 0, step: 1 / 12, inv: 1, big: 1 },
+    { n: 'Starlink, standard dish', w: 100, h: 24, on: 0, step: 0.5, inv: 1, note: 'Top of the 75 to 100 W average. Newer V5 dish: 35 to 50 W' },
+    { n: 'Starlink Mini', w: 40, h: 24, on: 0, step: 0.5, note: 'Top of 25 to 40 W, on a DC cord. Mini 2 averages 19 W' },
+    { n: 'CPAP with humidifier', w: 45, h: 8, on: 0, step: 0.5, note: 'Heated tube, 12 V cord. Plain tube about 28 W, no humidifier 11 W' },
+    { n: 'Cell signal booster', w: 22, h: 24, on: 0, step: 0.5, note: 'Label rating' },
+    { n: 'Electric kettle', w: 1500, h: 1 / 12, on: 0, step: 1 / 12, inv: 1, big: 1 },
+    { n: 'Instant Pot, 6 qt', w: 1000, h: 0.5, on: 0, step: 0.5, inv: 1, big: 1 },
     { n: 'Inverter left switched on', w: 0, h: 24, on: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
     { n: 'Your own appliance', w: 0, h: 1, on: 0, step: 0.5, inv: 1, type: 1, own: 1 }
   ];
@@ -163,8 +169,8 @@
     $('bt-pic').innerHTML = picture(b, day, days, time);
 
     var amps = steadyAmps(S.apps, b.volts), warn = $('bt-warn');
-    warn.innerHTML = (ready && tooFast(S.type, b, amps) ? '<p class="bt-note warn">Leaving out any coffee maker or microwave, everything on at once pulls about ' + f(amps) + ' amps. At that rate a lead-acid bank this size delivers less than its label says, so expect a shorter time.</p>' : '') +
-      (S.apps.some(function (a) { return a.on && (a.big || (a.inv && a.w >= 1000)); }) ? '<p class="bt-note">This figures energy only. It does not check that your inverter or battery can run a big load like a coffee maker or microwave.</p>' : '');
+    warn.innerHTML = (ready && tooFast(S.type, b, amps) ? '<p class="bt-note warn">Leaving out short heavy loads like a kettle or microwave, everything on at once pulls about ' + f(amps) + ' amps. At that rate a lead-acid bank this size delivers less than its label says, so expect a shorter time.</p>' : '') +
+      (S.apps.some(function (a) { return a.on && (a.big || (a.inv && a.w >= 1000)); }) ? '<p class="bt-note">This figures energy only. It does not check that your inverter or battery can run a big load like a kettle or microwave.</p>' : '');
 
     ['flooded', 'agm', 'gel', 'lithium'].forEach(function (k) { $('bt-t-' + k).setAttribute('aria-pressed', String(k === S.type)); });
     ['one', 'side', 'chain'].forEach(function (k) { $('bt-h-' + k).setAttribute('aria-pressed', String(k === S.hook)); });
