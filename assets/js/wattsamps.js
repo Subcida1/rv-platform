@@ -98,7 +98,7 @@
     return VOLTS.map(function (v) {
       var a = watts !== null ? watts / v[0] : amps;
       return '<div class="r"><svg class="vz-l" viewBox="0 0 90 84" aria-hidden="true">' + v[2] + '</svg>' +
-        '<div class="c"><i style="height:' + V.clamp(a * 72 / Math.max(most, 150), 2, 72).toFixed(1) + 'px"></i></div>' +
+        '<div class="c"><i style="height:' + V.clamp(a * 40 / Math.max(most, 150), 2, 40).toFixed(1) + 'px"></i></div>' +
         '<div><b>' + (watts !== null ? trim(a) + ' amps' : trim(amps * v[0]) + ' watts') + '</b>' + v[0] + ' volts. ' + v[1] + '</div></div>';
     }).join('');
   }
@@ -106,10 +106,27 @@
   /* Dec 18, 2026: a converter that prints 125 amps at 12 volts and says nothing about what that
      current needs is the unsafe half of the answer. Only when watts were given. */
   function note(watts) {
-    if (watts === null) return 'Same amps, same wire. More volts, more power. Watts are volts times amps.';
-    return (watts / 120 > 12 ? '<b>Over 12 amps at 120 volts: plug it straight into a wall outlet, never an extension cord or power strip.</b> Too much to run for hours on a 15 amp outlet. ' : '') +
-      'Thicker bar, more amps. Amps are watts divided by volts. From a battery through an inverter, plan on about <b>' + V.f(watts / 12 / INVERTER_EFF) +
-      ' amps</b> (88 percent efficient, the figure the battery runtime tool uses). Size the battery cable and fuse for that current from the inverter maker\'s manual. An undersized cable or a missing fuse at 12 volts is a fire risk.';
+    if (watts === null) return '<p class="note-sm">Same amps, same wire. More volts, more power. Watts are volts times amps.</p>';
+    var batt = watts / 12 / INVERTER_EFF;
+    return (watts / 120 > 12 ? '<p class="wa-warn">Over 12 amps at 120 volts: plug it straight into a wall outlet, never an extension cord or power strip. Too much to run for hours on a 15 amp outlet.</p>' : '') +
+      '<p class="note-sm">From a battery through an inverter, plan on about <b>' + V.f(batt, batt < 10 ? 1 : 0) + ' amps</b> (88 percent efficient).</p>' +
+      (batt > 10 ? '<p class="wa-warn">Too much for a 12-volt outlet. Size the battery cable and fuse for that current from the inverter maker\'s manual. An undersized cable or a missing fuse at 12 volts is a fire risk.</p>' : '');
+  }
+
+  // Set by tapping an appliance: its watts, and whether it can run on a DC cord (no inverter loss).
+  var picked = null;
+  function battery(watts, fromAmps) {
+    var host = $('e-batt'), slide = $('e-hours');
+    if (!host || !slide) return;
+    var h = parseFloat(slide.value) || 24;
+    $('e-hl').textContent = V.f(h, 2) + (h === 1 ? ' hour' : ' hours');
+    if (watts === null) { host.innerHTML = ''; return; }
+    var dc = !!(picked && picked.dc && picked.w === watts);
+    var ah = watts * h / 12 / (dc ? 1 : INVERTER_EFF);
+    host.innerHTML = V.top('', V.f(ah), 'amp-hours a day') + '<p class="note-sm">' + V.f(watts * h) + ' watt-hours. ' +
+      (ah < 100 ? 'About ' + V.f(Math.max(1, ah)) + '% of one 100 Ah lithium battery.' : 'That is ' + V.f(ah / 100, 1) + ' lithium batteries of 100 Ah.') +
+      ' Lead-acid needs about twice the bank. ' + (dc ? 'Counted with the maker\'s DC adapter, so no inverter loss.' : 'Includes inverter loss.') +
+      (fromAmps ? ' This counts your amps as 120-volt amps. For a 12-volt device, type its watts.' : '') + '</p>';
   }
 
   function breakers(a) {
@@ -124,11 +141,13 @@
 
   function stopped(head, text) {
     breakers(null);
+    battery(null);
     V.done('', head);
     return V.top('Watts and amps', 'Not yet', '', true) + V.say('', head, text);
   }
 
   function update() {
+    if ($('wa-share')) $('wa-share').textContent = 'Copy link to this answer';
     var host = $('e-result');
     if (!host) return;
     var watts = num('e-watts');
@@ -139,8 +158,9 @@
     if (watts === null && amps === null) { host.innerHTML = stopped('Type watts or amps', 'You see the other at all three voltages.'); return; }
 
     host.innerHTML = (watts !== null ? V.top('To run', trim(watts), 'watts, the wire carries') : V.top('A wire carrying', trim(amps), 'amps delivers')) +
-      '<div class="vz-cab">' + rowsFor(watts, amps) + '</div><p class="note-sm">' + note(watts) + '</p>';
+      '<div class="vz-cab">' + rowsFor(watts, amps) + '</div>' + note(watts);
     breakers(watts !== null ? watts / 120 : amps);
+    battery(watts !== null ? watts : amps * 120, watts === null);
     V.done('ok', 'At 120 volts', watts !== null ? trim(watts / 120) + ' amps' : trim(amps * 120) + ' watts');
     V.track('watts-to-amps');
   }
@@ -166,6 +186,44 @@
     // never chose. This is the only path that can reach that state.
     el.addEventListener('change', function () { update(); });
   });
+  // Appliance tiles: remember DC and set sensible hours before viz.js fills the watts box.
+  Array.prototype.forEach.call(document.querySelectorAll('.wa [data-h]'), function (b) {
+    b.addEventListener('click', function () {
+      picked = { w: +b.getAttribute('data-v'), dc: b.hasAttribute('data-dc') };
+      if ($('e-hours')) $('e-hours').value = b.getAttribute('data-h');
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.wa [data-cat]'), function (t) {
+    t.addEventListener('click', function () {
+      var c = t.getAttribute('data-cat');
+      Array.prototype.forEach.call(document.querySelectorAll('.wa [data-cat]'), function (x) { x.setAttribute('aria-pressed', String(x === t)); });
+      Array.prototype.forEach.call(document.querySelectorAll('.wa [data-group]'), function (g) { g.hidden = g.getAttribute('data-group') !== c; });
+    });
+  });
+  // All day suits a dish, not a typed number that could be a heater: a typed figure starts at one hour
+  // until the reader moves the slider.
+  var moved = false;
+  if ($('e-hours')) {
+    $('e-hours').addEventListener('input', function () { moved = true; update(); });
+    ['e-watts', 'e-amps'].forEach(function (id) {
+      // A typed number is the reader's own appliance: forget the tapped one and its DC flag.
+      if ($(id)) $(id).addEventListener('input', function (e) { if (!e.inputType) return; picked = null; if (!moved) $('e-hours').value = '1'; update(); });
+    });
+  }
+  if ($('wa-share')) $('wa-share').addEventListener('click', function () {
+    var w = num('e-watts'), a = num('e-amps'), btn = this;
+    var url = location.origin + location.pathname + (w !== null ? '?w=' + w : a !== null ? '?a=' + a : '');
+    if ($('e-hours') && (w !== null || a !== null)) url += '&h=' + $('e-hours').value + (picked && picked.dc && picked.w === w ? '&dc=1' : '');
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { btn.textContent = 'Link copied'; }, function () { window.prompt('Copy this link', url); });
+    else window.prompt('Copy this link', url);
+  });
+  // A shared link opens on its own figure.
+  if (typeof location !== 'undefined') {
+    var q = /[?&]([wa])=(\d+(?:\.\d+)?)(?:&|$)/.exec(location.search);
+    var hq = /[?&]h=(\d+(?:\.\d+)?)(?:&|$)/.exec(location.search);
+    if (q && q[1] === 'w' && /[?&]dc=1(?:&|$)/.test(location.search)) picked = { w: +q[2], dc: true };
+    if (q) { if ($('e-hours')) $('e-hours').value = hq ? hq[1] : '1'; $(q[1] === 'w' ? 'e-watts' : 'e-amps').value = q[2]; $(q[1] === 'w' ? 'e-amps' : 'e-watts').value = ''; }
+  }
   update();
 
   // test hooks
