@@ -30,7 +30,7 @@ check('an outlet item is divided by 0.88', near(B.appWh(on('Television')), 200 /
 check('12 V items carry no inverter loss', B.appWh({ w: 60, h: 5 }) === 300);
 check('coffee maker 10 min', near(B.appWh(on('Coffee maker')), 200 / 0.88));
 check('an inverter left on is idle watts, all day', B.appWh(Object.assign(on('Inverter left switched on'), { w: 10 })) === 240);
-check('steps T asked for', B.APPS.every(a => !a.step || near(a.step, { 'Water pump': 1 / 12, 'Coffee maker': 1 / 6, Microwave: 1 / 12 }[a.n] || 0.5)));
+check('steps T asked for', B.APPS.every(a => !a.step || near(a.step, { 'Water pump': 1 / 12, 'Coffee maker': 1 / 6, Microwave: 1 / 12, 'Electric kettle': 1 / 12 }[a.n] || 0.5)));
 
 // Lead-acid gives less when pulled fast: more amps than a tenth of the Ah
 const amps = B.steadyAmps(B.APPS, 12);

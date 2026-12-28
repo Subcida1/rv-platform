@@ -62,6 +62,8 @@ check('5,900 W on 50A warns that one half would be over 80 percent', v.level ===
 v = RV.verdict(30, [1, 4]);
 check('surge warning keeps the 80 percent warning', /start at once/.test(v.text) && /80 percent/.test(v.text));
 check('both ACs alone on 50A still say even on one leg', RV.verdict(50, [0, 1]).text.indexOf('even on one leg') !== -1);
+check('close to the limit still warns about kitchen outlets', /share one 15 or 20 amp/.test(RV.verdict(30, [2, 3, 10]).text));
+check('one big load has no outlet caution', !/share one/.test(RV.verdict(30, [12]).text));
 check('nothing on is idle', RV.verdict(30, []).level === 'idle');
 
 // what the page draws

@@ -1544,10 +1544,10 @@
     "sources": []
   },
   "tools/battery-runtime.html": {
-    "hash": "c0a2bb002dc01b1f",
+    "hash": "ccf2e88edd85ada5",
     "status": "verified",
-    "verified_by": "Fresh-context Claude Opus reviewer, 2026-12-23; copy drafted by Sonnet, layout and short labels by a separate Opus builder. Its 1 blocker (wiring safety note) and 9 small items applied as written. After that review, on T's corrections: vent fan row added (30 W, 8 h, all year, as on the live solar tool), default set to one battery, side-by-side caption says still 12 volts. Unverified: Ask The RV Engineer watts (site did not load), Cummins and Dakota pages not opened. No spec, waived as before",
-    "verified_at": "2026-12-23",
+    "verified_by": "Sonnet fresh-context review 2026-12-28 of the new appliance rows and safety wording; older figures not rechecked. No spec, waived as before",
+    "verified_at": "2026-12-28",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1777,10 +1777,10 @@
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "ba7e39edc697087b",
+    "hash": "4162e756fcf10276",
     "status": "verified",
-    "verified_by": "Claude Opus 5.6 review of the picture rebuild 2026-12-23: watt figures and source notes unchanged from the 12-21 source check, new safety wording reviewed; cited sources not reopened",
-    "verified_at": "2026-12-23",
+    "verified_by": "Sonnet fresh-context review 2026-12-28, appliance figures and safety wording",
+    "verified_at": "2026-12-28",
     "sources": [],
     "spec": "_specs/shore-power-load.md",
     "spec_waived": false,
@@ -1912,10 +1912,10 @@
     "claims": []
   },
   "tools/watts-to-amps.html": {
-    "hash": "c1311c35265c9d68",
+    "hash": "26faec0d313ea894",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-26, three rounds, picture rebuild: wording checked against the page's own text and math, tools driven in a browser, all findings fixed; outside sources not reopened",
-    "verified_at": "2026-12-26",
+    "verified_by": "Sonnet fresh-context review 2026-12-28, appliance figures and safety wording",
+    "verified_at": "2026-12-28",
     "sources": [],
     "spec": "_specs/watts-to-amps.md",
     "spec_waived": false,
