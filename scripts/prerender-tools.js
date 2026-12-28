@@ -40,7 +40,7 @@ const TOOLS = [
     hosts: ['tpl-results', 'tpl-sidewall', 'tpl-size', 'tpl-ranges', 'tpl-axle-fields'] },
   { page: 'tools/fuel-cost.html', scripts: ['assets/js/viz.js', 'assets/js/fuelcost.js'], hosts: ['fuel-result'] },
   { page: 'tools/snow-load.html', scripts: ['assets/js/viz.js', 'assets/js/snowload.js'], hosts: ['snow-result', 'snow-how'] },
-  { page: 'tools/watts-to-amps.html', scripts: ['assets/js/viz.js', 'assets/js/wattsamps.js'], hosts: ['e-result', 'e-breakers'] },
+  { page: 'tools/watts-to-amps.html', scripts: ['assets/js/viz.js', 'assets/js/wattsamps.js'], hosts: ['e-result', 'e-breakers', 'e-batt'] },
   { page: 'tools/rv-loan.html', scripts: ['assets/js/viz.js', 'assets/js/rvloan.js'], hosts: ['l-result', 'l-terms'] },
 ];
 

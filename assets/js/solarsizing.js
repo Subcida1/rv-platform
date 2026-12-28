@@ -27,7 +27,7 @@
     { n: 'Microwave', w: 1200, h: 1 / 6, on: 0, step: 1 / 12, inv: 1 },
     { n: 'Starlink, standard dish', w: 100, h: 24, on: 0, step: 0.5, inv: 1, note: 'top of the 75 to 100 W average, the V5 dish is 35 to 50 W' },
     { n: 'Starlink Mini', w: 40, h: 24, on: 0, step: 0.5, note: 'top of 25 to 40 W on a DC cord, the Mini 2 averages 19 W' },
-    { n: 'CPAP with humidifier', w: 45, h: 8, on: 0, step: 0.5, note: 'heated tube on a 12 V cord, plain tube about 28 W, no humidifier 11 W' },
+    { n: 'CPAP with humidifier', w: 45, h: 8, on: 0, step: 0.5, note: 'heated tube on a 12 V converter, plain tube about 28 W, no humidifier 11 W' },
     { n: 'Cell signal booster', w: 22, h: 24, on: 0, step: 0.5, note: 'label rating' },
     { n: 'Electric kettle', w: 1500, h: 1 / 12, on: 0, step: 1 / 12, inv: 1 },
     { n: 'Instant Pot, 6 qt', w: 1000, h: 0.5, on: 0, step: 0.5, inv: 1 },
