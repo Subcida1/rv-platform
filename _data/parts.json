@@ -413,7 +413,8 @@
             "travel-trailer",
             "fifth-wheel",
             "pop-up"
-          ]
+          ],
+          "guide2": "trailer-brake-adjustment"
         },
         {
           "id": "brake-controller",
@@ -576,7 +577,7 @@
             "fifth-wheel",
             "pop-up"
           ],
-          "guide": "rv-maintenance-schedule",
+          "guide": "rv-trailer-wheel-bearings",
           "kw": [
             "trailer wheel bearing repack",
             "bearing replacement rv",
@@ -834,7 +835,7 @@
           "types": [
             "fifth-wheel"
           ],
-          "guide": "rv-towing-trailer",
+          "guide": "rv-pin-weight-and-payload",
           "kw": [
             "fifth wheel pin box replacement",
             "chucking fifth wheel",
@@ -893,7 +894,7 @@
             "class-a",
             "class-c"
           ],
-          "guide": "rv-towing-trailer",
+          "guide": "rv-level-towing-setup",
           "kw": [
             "flat tow setup rv",
             "tow bar binding",
@@ -935,7 +936,7 @@
             "class-a",
             "class-c"
           ],
-          "guide": "rv-towing-trailer",
+          "guide": "rv-level-towing-setup",
           "kw": [
             "dinghy braking system",
             "toad brake not working",
@@ -1190,8 +1191,8 @@
         {
           "id": "surge-protector-and-ems",
           "n": "Surge protector and EMS",
-          "aka": "EMS|surge guard|electrical management|voltage regulator|autoformer",
-          "does": "a plug-in box at the pedestal or inlet that checks voltage and miswiring, then cuts power when it reads bad",
+          "aka": "EMS|surge guard|electrical management",
+          "does": "a plug-in box at the pedestal or inlet that checks voltage and miswiring, then cuts power when it reads bad. An autoformer is a different box: it raises low voltage",
           "fails": [
             "nuisance shutdowns",
             "low voltage trip",
@@ -1956,8 +1957,8 @@
         {
           "id": "battery-combiner-and-acr",
           "n": "Battery combiner and ACR",
-          "aka": "ACR|automatic charging relay|battery separator|combiner|DC-DC charger|battery to battery",
-          "does": "lets the alternator charge both banks without linking them when parked",
+          "aka": "ACR|automatic charging relay|battery separator|combiner",
+          "does": "lets the alternator charge both banks without linking them when parked. A DC-DC charger does the same job by charging the house battery instead of joining the two",
           "fails": [
             "relay stuck closed and drains both",
             "stuck open and the house never charges",
@@ -2540,7 +2541,7 @@
             "class-a",
             "class-c"
           ],
-          "guide": "winterize-plumbing",
+          "guide": "rv-water-heater-bypass-valve",
           "kw": [
             "water heater bypass valve position",
             "rv bypass kit install"
@@ -6921,7 +6922,7 @@
             "trailer",
             "fifth-wheel"
           ],
-          "guide": "rv-propane-tank-wont-fill",
+          "guide": "rv-propane-leak-test",
           "kw": [
             "rv propane pigtail leaking",
             "auto changeover valve",
@@ -6950,7 +6951,7 @@
             "class-c",
             "van"
           ],
-          "guide": "rv-propane-tank-wont-fill",
+          "guide": "rv-propane-leak-test",
           "kw": [
             "rv propane leak",
             "flare fitting leak",
@@ -7087,7 +7088,7 @@
             "class-a",
             "class-c"
           ],
-          "guide": "rv-propane-tank-wont-fill",
+          "guide": "rv-propane-leak-test",
           "kw": [
             "rv extend a stay kit",
             "run rv on external propane"
