@@ -524,7 +524,7 @@ window.RV_LISTINGS_FL = [
    "mobile tech"
   ],  "base": "port orange",  "areas": [],  "region": "Volusia County",  "spec": null,  "reg": "orlando-fl",  "seen": "Dec 2026",  "id": "biz-88087866eb"
  },
- {  "n": "Legacy Mobile RV Repair",  "c": "Palm Harbor, FL",  "p": "(708) 268-9472",  "u": "https://legacymobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Legacy Mobile RV Repair sends RVTI-certified technicians to campsites, driveways and storage lots in Pinellas, Pasco and Hillsborough counties. It lists AC, electrical, plumbing, slide-out and leveling, awning, generator and appliance repair.",  "g": [
+ {  "n": "Legacy Mobile RV Repair",  "c": "Palm Harbor, FL",  "p": "(708) 268-9472",  "u": "https://www.legacymobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Legacy Mobile RV Repair is an owner-operated, insured mobile RV service based in Palm Harbor, Florida. Owner and RVTI-certified technician Charles Tadros provides on-site diagnostics, maintenance and repairs at campsites, driveways and RV storage facilities within 35 miles of Palm Harbor in Pinellas, Pasco and Hillsborough counties. Services include rooftop A/C repair, electrical diagnostics, plumbing and water pump repair, slide-outs, leveling systems, awnings, generators, electric appliances, leak detection and sealing. Open Monday through Sunday, 8 AM to 8 PM. After-hours emergency service is available. Call or text (708) 268-9472 to schedule a visit.",  "g": [
    "mobile tech"
   ],  "base": "palm harbor",  "areas": [
    "palm harbor",
@@ -532,7 +532,9 @@ window.RV_LISTINGS_FL = [
    "dunedin",
    "clearwater",
    "lutz"
-  ],  "region": "Tampa, Sarasota and the Gulf coast",  "reg": "tampa-fl",  "seen": "Dec 2026",  "id": "biz-424a450ae9"
+  ],  "region": "Tampa, Sarasota and the Gulf coast",  "reg": "tampa-fl",  "ph": [
+   "assets/img/listings/legacy-mobile-rv-repair/photo-1.webp"
+  ],  "own": true,  "seen": "Dec 2026",  "id": "biz-424a450ae9"
  },
  {  "n": "Maui Mobile RV Service LLC",  "c": "St. Lucie, Martin and Indian River counties, FL",  "p": "(772) 242-8383",  "u": "https://mauimobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Maui Mobile RV Service LLC is a mobile RV repair business on Florida's Treasure Coast. It serves St. Lucie, Martin and Indian River counties; Maui is the owner's name, not the island. The site lists 12-volt and 120-volt electrical work, plumbing, batteries, dash and roof air conditioners, all appliances, solar panels, leveling systems, slide-outs, Aqua Hot and Truma service, by an RVDA and RVIA certified technician.",  "g": [
    "mobile tech"
