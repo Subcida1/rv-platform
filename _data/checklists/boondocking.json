@@ -55,6 +55,11 @@
      "a",
      "Class A",
      "motorhome bigmotor wheels road"
+    ],
+    [
+     "bus",
+     "Converted bus (skoolie, shuttle or coach)",
+     "bus motorhome bigmotor wheels road"
     ]
    ],
    "note": "Park model owners: this list is for RVs that travel."
@@ -71,7 +76,7 @@
      "cassette",
      "Cassette or portable",
      "",
-     "tt popup tc b c"
+     "tt popup tc b c bus"
     ],
     [
      "composting",
@@ -81,7 +86,7 @@
      "notoilet",
      "None",
      "",
-     "tt popup tc b"
+     "tt popup tc b bus"
     ]
    ]
   }

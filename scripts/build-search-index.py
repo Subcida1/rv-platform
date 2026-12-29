@@ -136,6 +136,7 @@ def pages():
         # so a new section page is invisible to site search until it is named here.
         ("parts/index.html", "Every RV part", "all parts index reference list every component"),
         ("checklists/index.html", "RV checklists", "checklist list departure setup winterize spring summer monthly yearly maintenance"),
+        ("checklists/bus.html", "Skoolie and converted bus checklist", "checklist bus skoolie buses school bus conversion converted bus shuttle coach prevost air brakes title register campground"),
         ("checklists/leaving.html", "RV departure checklist", "checklist leaving"),
         ("checklists/arriving.html", "RV campsite setup checklist", "checklist arriving"),
         ("checklists/winterize.html", "RV winterizing checklist", "checklist winterize"),

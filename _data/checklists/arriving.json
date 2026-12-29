@@ -55,6 +55,11 @@
      "a",
      "Class A",
      "motorhome bigmotor wheels road"
+    ],
+    [
+     "bus",
+     "Converted bus (skoolie, shuttle or coach)",
+     "bus motorhome bigmotor wheels road"
     ]
    ],
    "note": "Park model owners: this list is for RVs that travel."
@@ -102,7 +107,7 @@
   [
    "slides",
    "Slide-outs",
-   "tt fw th popup tc c a"
+   "tt fw th popup tc c a bus"
   ],
   [
    "awning",
@@ -111,7 +116,7 @@
   [
    "autolevel",
    "Powered leveling jacks",
-   "tt fw th b c a"
+   "tt fw th b c a bus"
   ],
   [
    "tankheater",
@@ -187,6 +192,17 @@
   {
    "name": "Before you park",
    "steps": [
+    {
+     "id": "busask",
+     "text": "Before you book, ask if the park takes converted buses, whether it has an age limit, and if your full length fits the site",
+     "when": [
+      "bus"
+     ],
+     "link": [
+      "checklists/bus",
+      "Converted bus checklist"
+     ]
+    },
     {
      "id": "checkin",
      "text": "Check in and get the site number, map and rules"

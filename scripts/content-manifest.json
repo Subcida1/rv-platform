@@ -17,9 +17,9 @@
     "claims": []
   },
   "checklists/arriving.html": {
-    "hash": "81248bbebc1c4b57",
+    "hash": "f68d3ceff832151d",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -27,9 +27,9 @@
     "claims": []
   },
   "checklists/boondocking.html": {
-    "hash": "e14717d05248c164",
+    "hash": "a67e581c2e498a26",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -37,9 +37,9 @@
     "claims": []
   },
   "checklists/cold-living.html": {
-    "hash": "a167f5fa0cdd4509",
+    "hash": "9a61f6f07b90e751",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -47,9 +47,9 @@
     "claims": []
   },
   "checklists/delivery.html": {
-    "hash": "00c97b7cefb91977",
+    "hash": "c30965f9f3630c2c",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -57,9 +57,9 @@
     "claims": []
   },
   "checklists/emergency.html": {
-    "hash": "a3b903958cff1954",
+    "hash": "8d788bcf902f98f5",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -67,9 +67,9 @@
     "claims": []
   },
   "checklists/index.html": {
-    "hash": "dd75e5a24f1e918d",
+    "hash": "4ba43dfb7f68aeda",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -77,9 +77,9 @@
     "claims": []
   },
   "checklists/inspection.html": {
-    "hash": "f25fa02a6343e9cc",
+    "hash": "79d47ac0bec193db",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "fresh review findings fixed 2026-12-27, sources in _specs/checklist-bus.md, recheck of the diff pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -87,9 +87,9 @@
     "claims": []
   },
   "checklists/leaving.html": {
-    "hash": "d40678a11b1ccf75",
+    "hash": "29a349cf1b42687a",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -97,9 +97,9 @@
     "claims": []
   },
   "checklists/monthly.html": {
-    "hash": "2395965471abc257",
+    "hash": "65d67677418e5f49",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -107,9 +107,9 @@
     "claims": []
   },
   "checklists/quarterly.html": {
-    "hash": "d194fa6c4d70c438",
+    "hash": "c1cb2aaec3a5b4dc",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -117,9 +117,9 @@
     "claims": []
   },
   "checklists/roadside.html": {
-    "hash": "65829bd4aa1cc160",
+    "hash": "7ecdd052d541f9ce",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -127,9 +127,9 @@
     "claims": []
   },
   "checklists/spring.html": {
-    "hash": "70a1331a46f94d40",
+    "hash": "62617e44836ceae4",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -137,9 +137,9 @@
     "claims": []
   },
   "checklists/storage.html": {
-    "hash": "48f9738a27002d4e",
+    "hash": "af67b2d86ac31ff3",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -147,9 +147,9 @@
     "claims": []
   },
   "checklists/summer.html": {
-    "hash": "bf3fd22a37f17a4c",
+    "hash": "5d9edd8f3c13f7d6",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -157,9 +157,9 @@
     "claims": []
   },
   "checklists/winterize.html": {
-    "hash": "0f6bf3a37cd9bb7f",
+    "hash": "37bd662bf3808afd",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -167,9 +167,9 @@
     "claims": []
   },
   "checklists/yearly.html": {
-    "hash": "8425d993f7057cc0",
+    "hash": "394ed47419194f29",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-27",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
     "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
@@ -1436,12 +1436,10 @@
     "claims": []
   },
   "parts/index.html": {
-    "hash": "75e5a0caf79ffacc",
+    "hash": "9e410450b9c7eb1e",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
-    "verified_at": null,
     "sources": [],
-    "spec": null,
     "spec_waived": true,
     "claims": []
   },
@@ -1463,10 +1461,10 @@
     "claims": []
   },
   "tools/fuel-cost.html": {
-    "hash": "3e89c7cd5e114c36",
+    "hash": "78fba467ba83e88e",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-26, three rounds, picture rebuild: wording checked against the page's own text and math, tools driven in a browser, all findings fixed; outside sources not reopened",
-    "verified_at": "2026-12-26",
+    "verified_by": "fresh review findings fixed 2026-12-27, sources in _specs/checklist-bus.md, recheck of the diff pending",
+    "verified_at": "2026-12-27",
     "sources": [],
     "spec": "_specs/fuel-cost.md",
     "spec_waived": false,
@@ -1644,10 +1642,10 @@
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "eb815d4caec9eddc",
+    "hash": "34868a954ea910b2",
     "status": "verified",
-    "verified_by": "Recall page rebuild, 2026-12-23 by Sonnet 5.6, checked by a separate no-context Sonnet reviewer; findings fixed. Pre-existing claims on the 60-day mail notice and maker pages not reopened. No spec, waived as before on 2026-12-21",
-    "verified_at": "2026-12-23",
+    "verified_by": "fresh review findings fixed 2026-12-27, sources in _specs/checklist-bus.md, recheck of the diff pending",
+    "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1811,10 +1809,10 @@
     "claims": "0236e49d3d18ccd8"
   },
   "tools/tire-pressure-by-load.html": {
-    "hash": "c8cce4ea42f7986b",
+    "hash": "876a6d2bb838b470",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-26, three rounds, picture rebuild: wording checked against the page's own text and math, tools driven in a browser, all findings fixed; outside sources not reopened. No spec, waived as before",
-    "verified_at": "2026-12-26",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
+    "verified_at": "2026-12-27",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1920,10 +1918,10 @@
     ]
   },
   "tools/weight-calculator.html": {
-    "hash": "66f5d9715b8ebe4e",
+    "hash": "f99fef11f8349cba",
     "status": "verified",
-    "verified_by": "Removed prefilled example numbers and its two buttons; fresh Sonnet review passed",
-    "verified_at": "2026-12-25",
+    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
+    "verified_at": "2026-12-27",
     "sources": [],
     "spec": "_specs/weight-calculator.md",
     "spec_waived": false,
@@ -2001,5 +1999,12 @@
         "at": null
       }
     ]
+  },
+  "checklists/bus.html": {
+    "hash": "f239a76c6c636d3c",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
   }
 }

@@ -1,0 +1,823 @@
+{
+ "id": "bus",
+ "title": "Skoolie and converted bus checklist",
+ "desc": "Tick-off checklist for skoolies and converted buses: air brakes and exits before you drive, buying a bus, titling it, upkeep and booking a campsite.",
+ "back": [
+  "checklists/",
+  "All checklists"
+ ],
+ "warn": [
+  "A bus is heavier than most RVs, and many have air brakes.",
+  "If the low air warning stays on, or a brake check fails, do not drive it."
+ ],
+ "after": "The bus maker's manual and your state's rules win where they differ. This list covers only what is different about a bus. For the rest, pick Converted bus on the <a href=\"checklists/leaving\">leaving camp</a>, <a href=\"checklists/arriving\">campsite setup</a>, <a href=\"checklists/monthly\">monthly</a> and <a href=\"checklists/winterize\">winterizing</a> checklists. Something not working? <a href=\"/directory/\">Find an RV technician</a>.",
+ "options": [
+  {
+   "key": "type",
+   "label": "What kind of bus?",
+   "choices": [
+    [
+     "sb",
+     "School bus (skoolie)",
+     "bus wheels road"
+    ],
+    [
+     "shuttle",
+     "Shuttle bus",
+     "bus wheels road"
+    ],
+    [
+     "coach",
+     "Highway coach",
+     "bus wheels road"
+    ]
+   ]
+  },
+  {
+   "key": "job",
+   "label": "What are you doing?",
+   "choices": [
+    [
+     "drive",
+     "Getting ready to drive"
+    ],
+    [
+     "buy",
+     "Buying one"
+    ],
+    [
+     "build",
+     "Converting or registering it"
+    ],
+    [
+     "care",
+     "Upkeep"
+    ],
+    [
+     "camp",
+     "Booking a campsite"
+    ]
+   ]
+  }
+ ],
+ "extras": [
+  [
+   "airbrake",
+   "Air brakes"
+  ],
+  [
+   "dieseleng",
+   "Diesel engine"
+  ],
+  [
+   "propane",
+   "Propane"
+  ],
+  [
+   "woodstove",
+   "Wood stove"
+  ],
+  [
+   "dieselheat",
+   "Diesel air heater"
+  ]
+ ],
+ "gear": [
+  {
+   "item": "The bus maker's manual",
+   "note": "The chassis maker's too, if it is a different company.",
+   "when": []
+  },
+  {
+   "item": "Wheel chocks",
+   "note": "For both sides.",
+   "when": []
+  },
+  {
+   "item": "Tire pressure gauge with a long reach",
+   "note": "To get to the inside rear tires.",
+   "when": [
+    "drive",
+    "care"
+   ]
+  },
+  {
+   "item": "Flashlight and camera",
+   "note": "For the frame, floor and labels.",
+   "when": [
+    "buy"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Exits and inside",
+   "steps": [
+    {
+     "id": "exits",
+     "text": "Unlock every emergency door, window and roof hatch",
+     "when": [
+      "drive"
+     ]
+    },
+    {
+     "id": "nostart",
+     "text": "Engine will not crank? Check for a locked emergency exit. School buses are built not to start with one locked",
+     "when": [
+      "drive+sb"
+     ]
+    },
+    {
+     "id": "aisle",
+     "text": "Keep the aisle and the way to every exit clear",
+     "when": [
+      "drive"
+     ]
+    },
+    {
+     "id": "stow",
+     "text": "Tie down or latch anything that could slide into the aisle",
+     "when": [
+      "drive"
+     ]
+    },
+    {
+     "id": "stoveout",
+     "text": "Let the wood stove burn out before you drive. Its maker says never to leave it burning unattended",
+     "when": [
+      "drive+woodstove"
+     ]
+    },
+    {
+     "id": "fuelstop",
+     "text": "Switch the diesel air heater off before you refuel",
+     "when": [
+      "drive+dieselheat"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Around the outside",
+   "steps": [
+    {
+     "id": "tires",
+     "text": "Check cold pressure on every tire, the inside rear ones too",
+     "when": [
+      "drive"
+     ],
+     "link": [
+      "tools/tire-pressure-by-load",
+      "Pressure by load"
+     ]
+    },
+    {
+     "id": "lugs",
+     "text": "Look for loose or missing lug nuts",
+     "when": [
+      "drive"
+     ]
+    },
+    {
+     "id": "coolant",
+     "text": "Check the coolant and look underneath for leaks",
+     "when": [
+      "drive"
+     ]
+    },
+    {
+     "id": "height",
+     "text": "Know your full height with everything on the roof, and keep it where the driver can see it",
+     "when": [
+      "drive"
+     ],
+     "link": [
+      "guides/rv-trip-planner",
+      "Trip planner"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Brakes",
+   "steps": [
+    {
+     "id": "airbox",
+     "text": "Air pressure gauges on the dash? Tick Air brakes above to see those checks",
+     "when": [
+      "drive+!airbrake"
+     ]
+    },
+    {
+     "id": "hydhold",
+     "text": "Press the brake pedal down and hold it. It should feel firm, not spongy, and should not sink toward the floor",
+     "when": [
+      "drive+!airbrake"
+     ]
+    },
+    {
+     "id": "chock",
+     "text": "Park on level ground and chock the wheels",
+     "when": [
+      "drive+airbrake"
+     ]
+    },
+    {
+     "id": "airbuild",
+     "text": "Run the engine until the gauges settle, usually 100 to 125 psi. The low air light and buzzer should go off",
+     "when": [
+      "drive+airbrake"
+     ]
+    },
+    {
+     "id": "airleak",
+     "text": "Engine off, parking brake released: the gauges should fall less than 2 psi in a minute",
+     "when": [
+      "drive+airbrake"
+     ]
+    },
+    {
+     "id": "airhold",
+     "text": "Press the brake pedal hard and hold it. After the first drop, the gauges should fall no more than 3 psi in a minute",
+     "when": [
+      "drive+airbrake"
+     ]
+    },
+    {
+     "id": "airwarn",
+     "text": "Key on, engine off: pump the pedal. The low air warning should come on before the gauge drops to 60 psi",
+     "when": [
+      "drive+airbrake"
+     ]
+    },
+    {
+     "id": "airpop",
+     "text": "Keep pumping. The parking brake knob should pop out by itself, usually between 20 and 45 psi",
+     "when": [
+      "drive+airbrake"
+     ]
+    },
+    {
+     "id": "airfast",
+     "text": "Start the engine and hold it at working speed, not idle. Pressure should climb from 85 to 100 psi within 45 seconds. Oversize air tanks can take longer, and buses from before 1975 have their own figure: check the bus maker's manual",
+     "when": [
+      "drive+airbrake"
+     ]
+    },
+    {
+     "id": "airpark",
+     "text": "Chocks out, parking brake on: pull gently against it in low gear. It should hold",
+     "when": [
+      "drive+airbrake"
+     ]
+    },
+    {
+     "id": "airstop",
+     "text": "Roll forward at about 5 mph and brake firmly. It should stop straight",
+     "when": [
+      "drive+airbrake"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "On the road",
+   "steps": [
+    {
+     "id": "lowair",
+     "text": "Low air warning comes on: stop and park safely as soon as you can",
+     "when": [
+      "drive+airbrake"
+     ],
+     "link": [
+      "checklists/roadside",
+      "Roadside checklist"
+     ]
+    },
+    {
+     "id": "drain",
+     "text": "End of the driving day: drain the air tanks",
+     "when": [
+      "drive+airbrake"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Before you go and see it",
+   "steps": [
+    {
+     "id": "state",
+     "text": "Ask your state what it takes to title and register it as a motor home",
+     "when": [
+      "buy"
+     ],
+     "link": [
+      "checklists/bus#sources",
+      "State examples"
+     ]
+    },
+    {
+     "id": "license",
+     "text": "Ask your state what license you need to drive it. States can require a commercial license even for personal RVs",
+     "when": [
+      "buy"
+     ]
+    },
+    {
+     "id": "insure",
+     "text": "Get an insurance quote for a converted bus before you pay for one",
+     "when": [
+      "buy"
+     ]
+    },
+    {
+     "id": "recalls",
+     "text": "Look up recalls by VIN",
+     "when": [
+      "buy"
+     ],
+     "link": [
+      "tools/rv-recall-lookup",
+      "Recall lookup"
+     ]
+    },
+    {
+     "id": "logs",
+     "text": "Ask for the maintenance and inspection records",
+     "when": [
+      "buy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Look it over",
+   "steps": [
+    {
+     "id": "frame",
+     "text": "Chock the wheels and look underneath. Walk away from a frame rail that is cracked, broken, loose or sagging",
+     "when": [
+      "buy"
+     ]
+    },
+    {
+     "id": "floor",
+     "text": "Walk the whole floor. A soft or sagging spot can mean a broken support underneath",
+     "when": [
+      "buy"
+     ]
+    },
+    {
+     "id": "rust",
+     "text": "Look for rust holes in the body, floor edges and steps",
+     "when": [
+      "buy"
+     ]
+    },
+    {
+     "id": "open",
+     "text": "Open every emergency door, window and roof hatch. Each one should open easily and all the way",
+     "when": [
+      "buy"
+     ]
+    },
+    {
+     "id": "exhaust",
+     "text": "Start it cold, outdoors. Look and listen for exhaust leaks, above all under the driver and the living space",
+     "when": [
+      "buy"
+     ]
+    },
+    {
+     "id": "fuel",
+     "text": "Look for fuel leaks and a tank that is not firmly held",
+     "when": [
+      "buy"
+     ]
+    },
+    {
+     "id": "tread",
+     "text": "Check tread: at least 4/32 inch on the front tires and 2/32 on the rear. Read the date codes too",
+     "when": [
+      "buy"
+     ],
+     "link": [
+      "tools/tire-date-code",
+      "Tire date code"
+     ]
+    },
+    {
+     "id": "hydbuy",
+     "text": "No air brakes? Press the brake pedal down and hold it. It should feel firm, not spongy, and should not sink toward the floor",
+     "when": [
+      "buy+!airbrake"
+     ]
+    },
+    {
+     "id": "airshop",
+     "text": "Have a heavy truck shop check the air brakes before you buy",
+     "when": [
+      "buy+airbrake"
+     ]
+    },
+    {
+     "id": "weight",
+     "text": "Find the GVWR on the maker's label, usually near the driver's seat, and get the bus weighed. The difference is all you can add: your build, water, gear and people",
+     "when": [
+      "buy"
+     ],
+     "link": [
+      "tools/weight-calculator",
+      "How to weigh it"
+     ]
+    },
+    {
+     "id": "built",
+     "text": "Already converted? Do the used RV inspection too",
+     "when": [
+      "buy"
+     ],
+     "link": [
+      "checklists/inspection",
+      "Used RV inspection"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stop it being a school bus",
+   "steps": [
+    {
+     "id": "paint",
+     "text": "Paint it a color other than school bus yellow",
+     "when": [
+      "build+sb"
+     ]
+    },
+    {
+     "id": "arms",
+     "text": "Take off the stop arms and the flashing school bus lights",
+     "when": [
+      "build+sb"
+     ]
+    },
+    {
+     "id": "words",
+     "text": "Remove the words School Bus",
+     "when": [
+      "build+sb"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Make it a motor home on paper",
+   "steps": [
+    {
+     "id": "list",
+     "text": "Get your state's list of what a motor home must have. Wisconsin and Virginia want at least four built-in systems, such as cooking, water, a toilet, a fridge, heat and 120 volt power. In Virginia they must also meet the national fire standard for RVs",
+     "when": [
+      "build"
+     ],
+     "link": [
+      "checklists/bus#sources",
+      "State pages"
+     ]
+    },
+    {
+     "id": "photos",
+     "text": "Photograph the work as you go and keep the receipts, in case your state or insurer asks",
+     "when": [
+      "build"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Build it safe",
+   "steps": [
+    {
+     "id": "keepexits",
+     "text": "Build nothing in front of an emergency exit, and test that each one still opens from inside",
+     "when": [
+      "build"
+     ]
+    },
+    {
+     "id": "side",
+     "text": "Spread the weight side to side, and weigh each axle when you finish",
+     "when": [
+      "build"
+     ],
+     "link": [
+      "tools/weight-calculator",
+      "How to weigh it"
+     ]
+    },
+    {
+     "id": "locker",
+     "text": "Propane tank in a compartment: seal it off from the inside of the bus, and vent it to the outside at the top and bottom",
+     "when": [
+      "build+propane"
+     ]
+    },
+    {
+     "id": "under",
+     "text": "Propane tank under the bus: never ahead of the front axle, and never lower than that axle. Behind the rear axle, never lower than the rear axle or the frame just behind the tank",
+     "when": [
+      "build+propane"
+     ]
+    },
+    {
+     "id": "shield",
+     "text": "Propane tank within 18 inches of the exhaust, the transmission or a hot engine part: it needs a shield that cannot burn, with air space on both sides",
+     "when": [
+      "build+propane"
+     ]
+    },
+    {
+     "id": "bumper",
+     "text": "Do not hang a propane tank on the back wall or rear bumper",
+     "when": [
+      "build+propane"
+     ]
+    },
+    {
+     "id": "spark",
+     "text": "Keep anything that makes a flame or spark out of the propane compartment",
+     "when": [
+      "build+propane"
+     ]
+    },
+    {
+     "id": "gastest",
+     "text": "Have a propane technician leak test the system before you light anything",
+     "when": [
+      "build+propane"
+     ],
+     "link": [
+      "guides/rv-propane-leak-test",
+      "Propane leak test"
+     ]
+    },
+    {
+     "id": "stovefit",
+     "text": "Fit the wood stove the way its maker's manual says, with every clearance it gives",
+     "when": [
+      "build+woodstove"
+     ]
+    },
+    {
+     "id": "alarms",
+     "text": "Fit smoke and CO alarms, and a propane alarm if you have gas",
+     "when": [
+      "build"
+     ]
+    },
+    {
+     "id": "measure",
+     "text": "Measure the finished height, roof gear included, and write it down",
+     "when": [
+      "build"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Every drive or every month",
+   "steps": [
+    {
+     "id": "cdrain",
+     "text": "Drain the air tanks at the end of each driving day",
+     "when": [
+      "care+airbrake"
+     ]
+    },
+    {
+     "id": "cwater",
+     "text": "Check the fuel water separator, if there is one, as often as the engine manual says",
+     "when": [
+      "care+dieseleng"
+     ]
+    },
+    {
+     "id": "cexits",
+     "text": "Open and close every emergency exit",
+     "when": [
+      "care"
+     ]
+    },
+    {
+     "id": "cheater",
+     "text": "Run the diesel air heater every four weeks, even in summer. Never in a closed garage",
+     "when": [
+      "care+dieselheat"
+     ]
+    },
+    {
+     "id": "cflue",
+     "text": "Inspect and clean the wood stove's flue pipe regularly",
+     "when": [
+      "care+woodstove"
+     ]
+    },
+    {
+     "id": "calarms",
+     "text": "Test the smoke, CO and propane alarms",
+     "when": [
+      "care"
+     ],
+     "link": [
+      "checklists/monthly",
+      "Monthly checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Every six months to a year",
+   "steps": [
+    {
+     "id": "sca",
+     "text": "Test the coolant's freeze point and additive level. Freightliner says every six months or 25,000 miles on types that need the additive",
+     "when": [
+      "care+dieseleng"
+     ]
+    },
+    {
+     "id": "dryer",
+     "text": "Replace the air dryer cartridge when its maker says. Freightliner says once a year for the oil-coalescing kind",
+     "when": [
+      "care+airbrake"
+     ]
+    },
+    {
+     "id": "cair",
+     "text": "Have a heavy truck shop check the air brakes",
+     "when": [
+      "care+airbrake"
+     ]
+    },
+    {
+     "id": "cheatpro",
+     "text": "Have the diesel air heater checked by a professional before the cold season",
+     "when": [
+      "care+dieselheat"
+     ]
+    },
+    {
+     "id": "cframe",
+     "text": "Look over the frame, floor supports and exhaust for cracks, rust and leaks",
+     "when": [
+      "care"
+     ]
+    },
+    {
+     "id": "crest",
+     "text": "Do the RV side from the yearly checklist",
+     "when": [
+      "care"
+     ],
+     "link": [
+      "checklists/yearly",
+      "Yearly checklist"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Before you book",
+   "steps": [
+    {
+     "id": "ask",
+     "text": "Ask if the park takes converted buses, and get the answer by text or email",
+     "when": [
+      "camp"
+     ]
+    },
+    {
+     "id": "age",
+     "text": "Ask about an age limit and any rule on how an RV has to look",
+     "when": [
+      "camp"
+     ]
+    },
+    {
+     "id": "length",
+     "text": "Give your real length, with racks and anything you tow, and ask about low branches",
+     "when": [
+      "camp"
+     ]
+    },
+    {
+     "id": "proof",
+     "text": "Have photos and your registration ready to send",
+     "when": [
+      "camp"
+     ]
+    },
+    {
+     "id": "public",
+     "text": "Look at public campgrounds too. Washington State Parks counts a converted bus as a recreation vehicle in its rules",
+     "when": [
+      "camp"
+     ]
+    },
+    {
+     "id": "free",
+     "text": "No luck? Try a night without hookups",
+     "when": [
+      "camp"
+     ],
+     "link": [
+      "checklists/boondocking",
+      "Boondocking checklist"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  [
+   "https://dmv.ri.gov/sites/g/files/xkgbur556/files/documents/manuals/Section5_Air_Brakes.pdf",
+   "Rhode Island DMV, commercial driver manual, section 5",
+   "the air brake checks and their figures, and what to do when the low air warning comes on"
+  ],
+  [
+   "https://www.oregon.gov/odot/dmv/pages/online_cdl_manual_2/section_5.aspx",
+   "Oregon DMV, commercial driver manual, section 5",
+   "draining the air tanks every day, normal pressure and when the parking brake sets itself"
+  ],
+  [
+   "https://doe.virginia.gov/home/showpublisheddocument/38582/638062016304970000",
+   "Virginia Department of Education, school bus maintenance manual",
+   "unlocking every exit before a drive, the brake pedal hold, lug nuts, coolant and frame cracks, and water in the fuel separator"
+  ],
+  [
+   "https://www.law.cornell.edu/cfr/text/49/571.217",
+   "49 CFR 571.217, bus emergency exits",
+   "a school bus not starting with an exit locked"
+  ],
+  [
+   "https://assets.dps.mn.gov/files/msp/2025-NSTSP-Out-of-Service-Criteria.pdf",
+   "National school bus out-of-service criteria, 2025",
+   "the frame, floor, rust, exit, exhaust, fuel and tire faults that take a school bus off the road"
+  ],
+  [
+   "https://www.nhtsa.gov/sites/nhtsa.gov/files/guideline17-march2009.pdf",
+   "NHTSA, Highway Safety Program Guideline 17",
+   "paint, stop arms and lights on a converted school bus, and clear aisles and exits"
+  ],
+  [
+   "https://wisconsindot.gov/Pages/dmv/vehicles/title-plates/school-bus-conversion.aspx",
+   "Wisconsin DMV, school bus conversion",
+   "one state's rules for turning a school bus into a motor home"
+  ],
+  [
+   "https://www.dmv.virginia.gov/vehicles/title/motor-home",
+   "Virginia DMV, titling a motor home",
+   "the four-system rule"
+  ],
+  [
+   "https://dor.georgia.gov/document/form/t-24-bus-motor-home-conversion-affidavitpdf/download",
+   "Georgia Department of Revenue, bus to motor home form",
+   "another state's form (PDF). Section C asks for signs and lights off and a color that is not yellow"
+  ],
+  [
+   "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/may-state-require-persons-operating-recreational-vehicles",
+   "FMCSA, commercial licenses and RVs",
+   "states can require a commercial license for a personal RV"
+  ],
+  [
+   "https://www.rrc.texas.gov/media/3qhk4xjz/category-m-recreational-vehicle.pdf",
+   "Railroad Commission of Texas, RV propane study guide",
+   "where propane tanks can go, vents and heat shields, quoting NFPA 1192"
+  ],
+  [
+   "https://issuu.com/cubicminiwoodstoves/docs/operating_manual",
+   "Cubic Mini, wood stove manual",
+   "never unattended, alarms, and cleaning the flue"
+  ],
+  [
+   "https://cdn.shopify.com/s/files/1/0689/1569/1795/files/9032569B_OI_Air_Top_2000_STC.pdf",
+   "Webasto, Air Top 2000 manual",
+   "running it every four weeks, off before refueling, never in a closed garage"
+  ],
+  [
+   "https://www.manualslib.com/manual/2554355/Prevost-H3-41.html?page=88",
+   "Prevost, H3-41 manual",
+   "daily tire and coolant checks"
+  ],
+  [
+   "https://www.fcccbus.com/wp-content/uploads/2018/02/S2-Chassis-Maintenance-Manual.pdf",
+   "Freightliner, S2 bus chassis maintenance manual",
+   "coolant additive and air dryer timing"
+  ],
+  [
+   "https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20352%20%20TITLE/WAC%20352%20-%2032%20%20CHAPTER/WAC%20352%20-%2032%20-010.htm",
+   "Washington State Parks rules, WAC 352-32-010",
+   "a converted bus counted as a recreation vehicle"
+  ]
+ ]
+}

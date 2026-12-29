@@ -45,6 +45,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 #cl input{width:20px;height:20px;flex:none}#cl progress{width:100%}
 #cl [data-step]{border-top:1px solid var(--line);padding:12px 0}#cl [data-step] label{display:flex;gap:12px;align-items:flex-start}
 #cl [data-step] a{display:inline-block;margin:4px 0 0 32px;font-size:.9em}#cl input:checked+span{text-decoration:line-through;opacity:.6}
+#cl>p[data-when]{margin:0 0 18px}
 #cl [hidden]{display:none}
 #cl details{margin:6px 0 0 32px}#cl summary,#cl-pics{list-style:none;display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--border-2);background:var(--surface);color:var(--brand-deep)}#cl summary::-webkit-details-marker{display:none}
 #cl details .js-cl-h,#cl details[open] .js-cl-s{display:none}#cl details[open] .js-cl-h{display:inline}
@@ -74,20 +75,22 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
 <label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
 <label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
+<label><input type="radio" name="type" value="bus" data-tags="bus motorhome bigmotor wheels road"> Converted bus (skoolie, shuttle or coach)</label>
 <label><input type="radio" name="type" value="pm" data-tags="pm"> Park model</label>
 </fieldset>
+<p data-when="bus">No one manual covers a converted bus. Go by the bus or chassis maker for the driving parts, and each appliance's own manual for the rest. Air brakes, exits and other bus jobs are on the <a class="link" href="checklists/bus">converted bus checklist</a>.</p>
 <fieldset data-when="th"><legend>What kind of toy hauler?</legend>
 <label><input type="radio" name="hitch" value="bumper" data-tags="towable" checked> Bumper pull</label>
 <label><input type="radio" name="hitch" value="fifth" data-tags="towable"> Fifth wheel</label>
 <label><input type="radio" name="hitch" value="thm" data-tags="motorhome bigmotor"> Motorhome with a garage</label>
 </fieldset>
 <fieldset><legend>Does your RV have any of these?</legend>
-<label data-when="tt fw th popup tc c a pm"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
+<label data-when="tt fw th popup tc c a pm bus"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
 <label><input type="checkbox" name="has-awning" value="awning"> Awning</label>
-<label data-when="tt fw th b c a"><input type="checkbox" name="has-autolevel" value="autolevel"> Powered leveling jacks</label>
+<label data-when="tt fw th b c a bus"><input type="checkbox" name="has-autolevel" value="autolevel"> Powered leveling jacks</label>
 <label><input type="checkbox" name="has-propane" value="propane"> Propane</label>
 <label><input type="checkbox" name="has-tankheater" value="tankheater"> Tank water heater</label>
-<label data-when="tt fw tc b c a"><input type="checkbox" name="has-hydronic" value="hydronic"> Hydronic heat (Alde, Aqua-Hot)</label>
+<label data-when="tt fw tc b c a bus"><input type="checkbox" name="has-hydronic" value="hydronic"> Hydronic heat (Alde, Aqua-Hot)</label>
 <label><input type="checkbox" name="has-ac" value="ac"> Air conditioner</label>
 <label data-when="!pm"><input type="checkbox" name="has-absorption" value="absorption"> Propane or two-way fridge</label>
 <label data-when="!pm"><input type="checkbox" name="has-generator" value="generator"> Generator</label>
@@ -102,8 +105,10 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="hookups"> <span>Ask the seller to have water, power and propane ready, the battery charged, and the generator and water heater cold. Ask them to start the fridge on shore power the day before</span></label></div>
 <div data-step data-when="motorhome"><label><input type="checkbox" data-id="coldeng"> <span>Ask for the engine to be cold too</span></label></div>
 <div data-step data-when="road"><label><input type="checkbox" data-id="recalls"> <span>Look up recalls by VIN</span></label><a class="link" href="tools/rv-recall-lookup">Recall lookup →</a></div>
-<div data-step data-when="motorhome"><label><input type="checkbox" data-id="recallsm"> <span>Check recalls for both the chassis and the RV body</span></label></div>
+<div data-step data-when="motorhome+!bus"><label><input type="checkbox" data-id="recallsm"> <span>Check recalls for both the chassis and the RV body</span></label></div>
+<div data-step data-when="bus"><label><input type="checkbox" data-id="recallsbus"> <span>Check recalls for both the bus maker and the chassis maker</span></label><a class="link" href="tools/rv-recall-lookup">Recall lookup →</a></div>
 <div data-step><label><input type="checkbox" data-id="title"> <span>Check the title history for salvage, flood or lemon records</span></label></div>
+<div data-step data-when="bus"><label><input type="checkbox" data-id="titlebus"> <span>Read what the title calls it: school bus, bus or motor home. Ask your state what it takes to change that before you buy</span></label><a class="link" href="checklists/bus">Converted bus checklist →</a></div>
 <div data-step><label><input type="checkbox" data-id="records"> <span>Ask for service records, manuals and any warranty papers</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="match"> <span>Make sure your truck can pull the loaded weight, not only the empty weight</span></label><a class="link" href="tools/weight-calculator">Weight calculator →</a></div>
 <div data-step data-when="tc"><label><input type="checkbox" data-id="matchtc"> <span>Make sure your truck can carry the loaded weight, not only the empty weight</span></label></div>
@@ -111,12 +116,14 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <section><h2>Papers on the spot</h2>
 <div data-step><label><input type="checkbox" data-id="vin"> <span>Match the VIN or serial number on the RV to the title, and the name on the title to the seller's ID</span></label></div>
 <div data-step><label><input type="checkbox" data-id="lien"> <span>Ask if any loan is still owed on it, and check with the state title office</span></label></div>
-<div data-step data-when="road"><label><input type="checkbox" data-id="label"> <span>Photograph the weight label and note how much cargo it can carry</span></label><a class="link" href="guides/rv-pin-weight-and-payload">Weight and payload →</a></div>
+<div data-step data-when="road+!bus"><label><input type="checkbox" data-id="label"> <span>Photograph the weight label and note how much cargo it can carry</span></label><a class="link" href="guides/rv-pin-weight-and-payload">Weight and payload →</a></div>
+<div data-step data-when="bus"><label><input type="checkbox" data-id="labelbus"> <span>Photograph the maker's weight label, usually near the driver's seat. Ask for a scale ticket too: what is left under the GVWR is all you can carry</span></label><a class="link" href="tools/weight-calculator">Weigh it at a scale →</a></div>
 </section>
 <section><h2>Outside</h2>
 <div data-step data-when="road"><label><input type="checkbox" data-id="chock"> <span>Chock the wheels before you look underneath or run anything</span></label></div>
 <div data-step><label><input type="checkbox" data-id="roof"> <span>From a ladder, check roof sealant, seams, vents and skylights for cracks, tears and bubbles. Do not walk on the roof unless its maker allows it</span></label><a class="link" href="guides/rv-roof-inspection">Roof inspection →</a></div>
-<div data-step><label><input type="checkbox" data-id="walls"> <span>Look along each wall and press it with your hands. Bubbles or soft spots mean water got in</span></label><a class="link" href="guides/rv-delamination">Delamination →</a></div>
+<div data-step data-when="!bus"><label><input type="checkbox" data-id="walls"> <span>Look along each wall and press it with your hands. Bubbles or soft spots mean water got in</span></label><a class="link" href="guides/rv-delamination">Delamination →</a></div>
+<div data-step data-when="bus"><label><input type="checkbox" data-id="wallsbus"> <span>Look for rust holes along the floor edge, wheel wells and steps, and for stains under the windows</span></label></div>
 <div data-step><label><input type="checkbox" data-id="seals"> <span>Check window, door and corner seals for gaps and cracks</span></label><a class="link" href="guides/rv-window-leaking">Window leaks →</a></div>
 <div data-step data-when="road"><label><input type="checkbox" data-id="bays"> <span>Open every storage bay and look for stains, soft floors and mold</span></label></div>
 <div data-step><label><input type="checkbox" data-id="under"> <span>Look underneath for rust, cracks, fresh welds, and a torn or sagging belly cover</span></label><a class="link" href="guides/rv-frame-cracks">Frame cracks →</a></div>
@@ -223,7 +230,7 @@ function draw(){
   f.hidden=!shown||!open.length||(radio&&open.length<2);
   if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  });
- all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
+ all('[data-step][data-when],li[data-when],p[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;

@@ -45,6 +45,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 #cl input{width:20px;height:20px;flex:none}#cl progress{width:100%}
 #cl [data-step]{border-top:1px solid var(--line);padding:12px 0}#cl [data-step] label{display:flex;gap:12px;align-items:flex-start}
 #cl [data-step] a{display:inline-block;margin:4px 0 0 32px;font-size:.9em}#cl input:checked+span{text-decoration:line-through;opacity:.6}
+#cl>p[data-when]{margin:0 0 18px}
 #cl [hidden]{display:none}
 #cl details{margin:6px 0 0 32px}#cl summary,#cl-pics{list-style:none;display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--border-2);background:var(--surface);color:var(--brand-deep)}#cl summary::-webkit-details-marker{display:none}
 #cl details .js-cl-h,#cl details[open] .js-cl-s{display:none}#cl details[open] .js-cl-h{display:inline}
@@ -74,8 +75,10 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
 <label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
 <label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
+<label><input type="radio" name="type" value="bus" data-tags="bus motorhome bigmotor wheels road"> Converted bus (skoolie, shuttle or coach)</label>
 <p>Park model owners: this list is for RVs that travel.</p>
 </fieldset>
+<p data-when="bus">No one manual covers a converted bus. Go by the bus or chassis maker for the driving parts, and each appliance's own manual for the rest. Air brakes, exits and other bus jobs are on the <a class="link" href="checklists/bus">converted bus checklist</a>.</p>
 <fieldset data-when="th"><legend>What kind of toy hauler?</legend>
 <label><input type="radio" name="hitch" value="bumper" data-tags="towable" checked> Bumper pull</label>
 <label><input type="radio" name="hitch" value="fifth" data-tags="towable"> Fifth wheel</label>
@@ -83,18 +86,18 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </fieldset>
 <fieldset><legend>Which toilet?</legend>
 <label><input type="radio" name="toilet" value="standard" checked> Standard or macerator</label>
-<label data-when="tt popup tc b c"><input type="radio" name="toilet" value="cassette"> Cassette or portable</label>
+<label data-when="tt popup tc b c bus"><input type="radio" name="toilet" value="cassette"> Cassette or portable</label>
 <label><input type="radio" name="toilet" value="composting"> Composting</label>
-<label data-when="tt popup tc b"><input type="radio" name="toilet" value="notoilet"> None</label>
+<label data-when="tt popup tc b bus"><input type="radio" name="toilet" value="notoilet"> None</label>
 </fieldset>
 <fieldset><legend>What is the road like?</legend>
 <label><input type="radio" name="route" value="flat" checked> Mostly flat</label>
 <label><input type="radio" name="route" value="mountain"> Mountain grades</label>
 </fieldset>
 <fieldset><legend>Does your RV have any of these?</legend>
-<label data-when="tt fw th popup tc c a"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
+<label data-when="tt fw th popup tc c a bus"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
 <label><input type="checkbox" name="has-awning" value="awning"> Awning</label>
-<label data-when="motorhome"><input type="checkbox" name="has-autolevel" value="autolevel"> Powered leveling jacks</label>
+<label data-when="motorhome bus"><input type="checkbox" name="has-autolevel" value="autolevel"> Powered leveling jacks</label>
 <label><input type="checkbox" name="has-tankheater" value="tankheater"> Water heater</label>
 <label data-when="!pm"><input type="checkbox" name="has-inverter" value="inverter"> Inverter</label>
 <label><input type="checkbox" name="has-propane" value="propane"> Propane</label>
@@ -102,8 +105,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <label data-when="bigmotor"><input type="checkbox" name="has-airbrake" value="airbrake"> Air brakes</label>
 <label data-when="!pm"><input type="checkbox" name="has-generator" value="generator"> Generator</label>
 <label data-when="tt fw th tc b c a"><input type="checkbox" name="has-dropbed" value="dropbed"> Drop-down or lift bed</label>
-<label data-when="tt fw th c a"><input type="checkbox" name="has-resfridge" value="resfridge"> Residential fridge</label>
-<label data-when="tt fw th c a"><input type="checkbox" name="has-laundry" value="laundry"> Washer, dryer or dishwasher</label>
+<label data-when="tt fw th c a bus"><input type="checkbox" name="has-resfridge" value="resfridge"> Residential fridge</label>
+<label data-when="tt fw th c a bus"><input type="checkbox" name="has-laundry" value="laundry"> Washer, dryer or dishwasher</label>
 <label data-when="tt fw th+towable"><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
 <label data-when="tt"><input type="checkbox" name="has-tentends" value="tentends"> Fold-out tent ends</label>
 <label data-when="tc b"><input type="checkbox" name="has-canvas" value="canvas"> Pop-up roof</label>
@@ -170,6 +173,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="airbrake"><label><input type="checkbox" data-id="air"> <span>Build air pressure, check the warning light and buzzer clear, and do your manual's air brake check</span></label></div>
 <div data-step data-when="airbrake"><label><input type="checkbox" data-id="height"> <span>Check the air suspension is back at ride height</span></label></div>
 <div data-step data-when="!popup"><label><input type="checkbox" data-id="latch"> <span>Last walk through inside: nothing loose, and every cabinet, drawer, fridge and shower door latched</span></label></div>
+<div data-step data-when="bus"><label><input type="checkbox" data-id="busexits"> <span>Unlock every emergency door, window and roof hatch, and keep the way to each one clear</span></label><a class="link" href="checklists/bus">Converted bus checklist →</a></div>
 <div data-step><label><input type="checkbox" data-id="stepsin"> <span>Check the entry steps are in</span></label><a class="link" href="guides/rv-entry-steps-not-working">Step help →</a></div>
 <div data-step><label><input type="checkbox" data-id="chocks"> <span>Remove the wheel chocks, with the parking brake on. Then pull forward off any leveling blocks and pick them up</span></label></div>
 <div data-step data-when="towcar"><label><input type="checkbox" data-id="toad"> <span>Hook up the towed car; check its lights, brake and towing gear setting</span></label></div>
@@ -229,7 +233,7 @@ function draw(){
   f.hidden=!shown||!open.length||(radio&&open.length<2);
   if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
  });
- all('[data-step][data-when],li[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
+ all('[data-step][data-when],li[data-when],p[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
  all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
  var steps=all('[data-step]').filter(function(el){return !el.hidden});
  var done=steps.filter(function(el){return el.querySelector('input').checked}).length;

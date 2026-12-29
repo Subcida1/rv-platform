@@ -6,6 +6,8 @@
  *
  * RV TYPE: a universal part (scope=all) and an unchecked one (scope=unreviewed) are never hidden.
  * motorhome and towable hide on the other side; specific hides unless data-fit names the class.
+ * A converted bus drives like a motorhome and is built from the same parts, so it shows whatever a
+ * Class A, B or C can have.
  * A truck camper is carried, not towed, and has no engine, so it is on neither side.
  */
 (function () {
@@ -18,7 +20,7 @@
   var lists = Array.prototype.slice.call(document.querySelectorAll('.parts-sys'));
   var parts = Array.prototype.slice.call(document.querySelectorAll('.part'));
   var buttons = Array.prototype.slice.call(chips.querySelectorAll('button'));
-  var MOTORHOME_FITS = ['class-a', 'class-b', 'class-c'];
+  var MOTORHOME_FITS = ['class-a', 'class-b', 'class-c', 'bus'];
   var TOWABLE_FITS = ['travel-trailer', 'fifth-wheel', 'pop-up'];
   var rvPick = '';
   var before = null; // which lists were open before the search started
@@ -30,6 +32,7 @@
     if (scope === 'towable') return TOWABLE_FITS.indexOf(rvPick) > -1;
     if (scope !== 'specific') return true;
     var fit = (el.getAttribute('data-fit') || '').split(/\s+/).filter(Boolean);
+    if (rvPick === 'bus') return !fit.length || fit.some(function (f) { return MOTORHOME_FITS.indexOf(f) > -1; });
     return !fit.length || fit.indexOf(rvPick) > -1;
   }
 

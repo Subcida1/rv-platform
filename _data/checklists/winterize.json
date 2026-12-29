@@ -47,6 +47,11 @@
      "motorhome bigmotor wheels road"
     ],
     [
+     "bus",
+     "Converted bus (skoolie, shuttle or coach)",
+     "bus motorhome bigmotor wheels road"
+    ],
+    [
      "pm",
      "Park model",
      "pm"
@@ -108,13 +113,13 @@
      "hydronic",
      "Hydronic (Alde, Aqua-Hot)",
      "",
-     "tt fw tc b c a"
+     "tt fw tc b c a bus"
     ],
     [
      "noheater",
      "None",
      "",
-     "tt popup tc b"
+     "tt popup tc b bus"
     ]
    ]
   }
@@ -123,17 +128,17 @@
   [
    "ice",
    "Ice maker or water dispenser",
-   "tt fw th c a pm"
+   "tt fw th c a pm bus"
   ],
   [
    "washer",
    "Washer",
-   "tt fw th c a pm"
+   "tt fw th c a pm bus"
   ],
   [
    "flush",
    "Black tank flush",
-   "tt fw th tc b c a"
+   "tt fw th tc b c a bus"
   ],
   [
    "macerator",
@@ -236,6 +241,16 @@
      "link": [
       "manuals/brands",
       "Find your manual"
+     ],
+     "when": [
+      "!bus"
+     ]
+    },
+    {
+     "id": "manualbus",
+     "text": "No manual covers your plumbing, so trace it first: every pipe, low point, pump, filter and fixture that holds water",
+     "when": [
+      "bus"
      ]
     },
     {
@@ -600,7 +615,8 @@
       "fw",
       "th",
       "c",
-      "a"
+      "a",
+      "bus"
      ]
     }
    ]
