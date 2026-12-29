@@ -313,6 +313,8 @@ def merge_claims(data):
             # of it would show words they did not write and cannot edit.
             row["d"] = o["description"]
             row.pop("spec", None)
+        if o.get("ph"):
+            row["ph"] = o["ph"]
         row["own"] = True
         applied += 1
     fresh = (claims.get("new_listings") or {}).get(st, [])

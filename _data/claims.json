@@ -61,6 +61,17 @@
   ]
  },
  "overrides": {
+  "fl:legacy-mobile-rv-repair": {
+   "description": "Legacy Mobile RV Repair is an owner-operated, insured mobile RV service based in Palm Harbor, Florida. Owner and RVTI-certified technician Charles Tadros provides on-site diagnostics, maintenance and repairs at campsites, driveways and RV storage facilities within 35 miles of Palm Harbor in Pinellas, Pasco and Hillsborough counties. Services include rooftop A/C repair, electrical diagnostics, plumbing and water pump repair, slide-outs, leveling systems, awnings, generators, electric appliances, leak detection and sealing. Open Monday through Sunday, 8 AM to 8 PM. After-hours emergency service is available. Call or text (708) 268-9472 to schedule a visit.",
+   "ph": [
+    "assets/img/listings/legacy-mobile-rv-repair/photo-1.webp"
+   ],
+   "phone": "",
+   "proof": "domain_email",
+   "tier": "claimed",
+   "updated_at": 1798533790,
+   "website": "https://www.legacymobilervrepair.com/"
+  },
   "mi:michigan-rv-repair": {
    "description": "",
    "phone": "(616) 290-3592",

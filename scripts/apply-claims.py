@@ -250,6 +250,13 @@ def main():
             "updated_at": r.get("updated_at"),
         }
 
+    # A claimed listing's photo arrives by email, not in the export, so keep the one on file.
+    if os.path.exists(OUT):
+        with open(OUT, encoding="utf-8") as fh:
+            for key, old in (json.load(fh).get("overrides") or {}).items():
+                if old.get("ph") and key in overrides:
+                    overrides[key]["ph"] = old["ph"]
+
     new_by_state = {}
     for row in fresh:
         p = parse_payload(row)
