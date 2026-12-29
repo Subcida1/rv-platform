@@ -36,6 +36,13 @@
     "spec_waived": true,
     "claims": []
   },
+  "checklists/bus.html": {
+    "hash": "d2b8fa6b028c1bcf",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
+  },
   "checklists/cold-living.html": {
     "hash": "9a61f6f07b90e751",
     "status": "verified",
@@ -1354,7 +1361,7 @@
     "claims": []
   },
   "manuals/kitchen-and-appliances.html": {
-    "hash": "f576e8f311e8bb11",
+    "hash": "2de0f34d6c76d393",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "sources": [],
@@ -1389,7 +1396,7 @@
     "sources": []
   },
   "manuals/sanitation-and-tanks.html": {
-    "hash": "22aa46c543b7de56",
+    "hash": "fd44dcf3eb228bcb",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "sources": [],
@@ -1419,7 +1426,7 @@
     "claims": []
   },
   "manuals/water-and-plumbing.html": {
-    "hash": "6a829a3a8af81a09",
+    "hash": "4d196591b90a1c0c",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "sources": [],
@@ -1436,7 +1443,7 @@
     "claims": []
   },
   "parts/index.html": {
-    "hash": "9e410450b9c7eb1e",
+    "hash": "529f77f7c2f052d4",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "sources": [],
@@ -1779,7 +1786,7 @@
     "invalidated_at": "2026-12-26"
   },
   "tools/solar-sizing.html": {
-    "hash": "abdbfc53b3f51db0",
+    "hash": "b0199f367ff48825",
     "status": "unverified",
     "verified_by": "Claude Opus fresh-context review subagent, 2026-12-23: vent fan runs all year; counts and text rechecked against code 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -1999,12 +2006,5 @@
         "at": null
       }
     ]
-  },
-  "checklists/bus.html": {
-    "hash": "f239a76c6c636d3c",
-    "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
-    "sources": []
   }
 }
