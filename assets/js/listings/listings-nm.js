@@ -172,29 +172,29 @@ window.RV_LISTINGS_NM = [
  {  "n": "Sundry RV Inspection & Repair",  "c": "Deming, NM",  "p": "(888) 787-0881",  "u": "https://www.sundryrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV inspection and repair business that travels to the customer, whether at a campground or roadside. The site states its service area is vast and that it is available in the customer's area, and it is certified by the RVTAA and NRVIA. Contact is by phone or text and email.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "deming",  "areas": [],  "region": null,  "spec": null,  "reg": "south-nm",  "id": "biz-b8cd05795e"
+  ],  "base": "deming",  "areas": [],  "region": null,  "spec": null,  "reg": "south-nm",  "seen": "Dec 2026",  "id": "biz-b8cd05795e"
  },
  {  "n": "Action RV",  "c": "Bosque Farms, NM",  "p": "(505) 294-1654",  "u": "https://www.actionrv.com/services",  "t": "center",  "e": false,  "r": false,  "d": "RV and trailer repair shop in Bosque Farms, New Mexico. Services listed include maintenance and repair for Class A and C motorhomes, cargo and box trailers, gooseneck and bumper pull trailers, toy haulers, slide-in and utility trailers, RV and trailer chassis alignments, classic RV restorations, pre-purchase inspections, and RV wheels and tires. The business also builds custom interiors for specialty vehicles such as mobile command centers and tour buses.",  "g": [
    "RV repair",
    "trailer repair",
    "chassis alignment"
-  ],  "base": "bosque farms",  "areas": [],  "region": null,  "spec": null,  "reg": "albuquerque",  "id": "biz-6b294384b5"
+  ],  "base": "bosque farms",  "areas": [],  "region": null,  "spec": null,  "reg": "albuquerque",  "seen": "Dec 2026",  "id": "biz-6b294384b5"
  },
  {  "n": "Bison RV Center",  "c": "Clovis, NM",  "p": "(575) 762-7200",  "u": "https://bisonrv.com/about-us/",  "t": "center",  "e": false,  "r": false,  "d": "RV dealership and service center in Clovis, New Mexico, selling new and used RVs and stocking a large parts and accessories store. The site lists a service center, major repairs, tech support, L.P. gas and RV storage among its services. Repair work is handled at the Clovis shop and no mobile service is claimed.",  "g": [
    "RV repair",
    "RV service",
    "dealer service"
-  ],  "base": "clovis",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-nm",  "id": "biz-bd404bd9f7"
+  ],  "base": "clovis",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-nm",  "seen": "Dec 2026",  "id": "biz-bd404bd9f7"
  },
  {  "n": "A-One Collision",  "c": "Albuquerque, NM",  "p": "(505) 881-4661",  "u": "https://aonecollisionnm.com/services/rv-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Collision repair shop in Albuquerque, New Mexico, with a dedicated RV repair service. The site states that staff restore the interior and exterior of an RV, repair body damage, remove dents and dings, restore chipped paint, and fix damaged or worn exterior components. It services all RVs and offers estimates.",  "g": [
    "RV repair",
    "collision",
    "body work"
-  ],  "base": "albuquerque",  "areas": [],  "region": null,  "spec": null,  "reg": "albuquerque",  "id": "biz-f6aa51410c"
+  ],  "base": "albuquerque",  "areas": [],  "region": null,  "spec": null,  "reg": "albuquerque",  "seen": "Dec 2026",  "id": "biz-f6aa51410c"
  },
  {  "n": "Tony's RV Service",  "c": "Albuquerque, NM",  "p": "(505) 323-2080",  "u": "https://tonysrvservice.net/",  "t": "center",  "e": false,  "r": false,  "d": "RV repair shop in Albuquerque, New Mexico. The site presents the business as an RV repair shop and lists RV and trailer service at its shop on Wilmoore Drive Southeast. Contact and shop hours are published on the site.",  "g": [
    "RV repair",
    "RV service"
-  ],  "base": "albuquerque",  "areas": [],  "region": null,  "spec": null,  "reg": "albuquerque",  "id": "biz-9e0e169e5b"
+  ],  "base": "albuquerque",  "areas": [],  "region": null,  "spec": null,  "reg": "albuquerque",  "seen": "Dec 2026",  "id": "biz-9e0e169e5b"
  }
 ];

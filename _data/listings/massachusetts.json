@@ -320,7 +320,9 @@
         "coverage_quotes": [
           "Located in Bourne, MA, Major’s RV’s showroom offers a huge selection of parts & accessories.",
           "Since 1974, Major’s RV has provided parts, accessories and service for most makes and models of RVs, Class A, B & C motorhomes and more!"
-        ]
+        ],
+        "checked": "https://www.majorsrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -345,24 +347,26 @@
       "region": "Southeast Massachusetts / Plymouth County",
       "spec": null,
       "evidence": {
-        "phone_quote": "For Service Call 508-378-3640",
+        "phone_quote": "Give us a call 508-378-3640",
         "type_quote": "Expert RV Repairs and Service at Camping USA",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Explore our roots and discover how our family-owned shop in East Bridgewater has become a trusted haven for RV owners."
-        ]
+        ],
+        "checked": "https://campingusasuperstore.com/",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Pete's RV Center",
-      "c": "Foxborough, MA",
+      "c": "Millis, MA",
       "p": "(508) 936-5763",
       "u": "https://www.petesrv.com/rv-service",
       "t": "center",
       "e": false,
       "r": false,
-      "d": "Pete's RV Center is a New England RV dealership whose Massachusetts service operation is based in Foxborough, with master certified and factory trained technicians and state of the art service bays. The department services everything from pop-ups to 40-foot diesel pushers, performs regular maintenance and warranty work for major brands, and will service campers bought elsewhere. Listed work includes winterization, hitch and braking system installation, state inspection, roof sealing and leak repair, and axle and bearing repair.",
+      "d": "Pete's RV Center is a New England RV dealership whose Massachusetts service department is at 1465 Main Street in Millis, with master certified and factory trained technicians and state of the art service bays. The Foxborough address is the sales lot. The department services everything from pop-ups to 40-foot diesel pushers, performs regular maintenance and warranty work for major brands, and will service campers bought elsewhere. Listed work includes winterization, hitch and braking system installation, state inspection, roof sealing and leak repair, and axle and bearing repair.",
       "g": [
         "service center",
         "dealer",
@@ -370,21 +374,23 @@
       ],
       "base": "Foxborough",
       "areas": [
+        "Foxborough",
         "Plainville",
         "Wrentham",
         "Mansfield"
       ],
-      "region": "Greater Boston / Foxborough area",
+      "region": "Greater Boston / Millis and Foxborough",
       "spec": null,
       "evidence": {
-        "phone_quote": "Foxborough, MA 95 Washington St Call Us: (508) 936-5763",
+        "phone_quote": "(508) 936-5763",
         "type_quote": "Pete's RV Center is at Your Service!",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We specialize in servicing everything from a pop-up to a 40 diesel pusher.",
-          "We service and provide warranty work for all brands and models!"
-        ]
+          "Service: 1465 Main St., Millis"
+        ],
+        "checked": "https://www.petesrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -412,7 +418,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are proud to provide quality service in the Lakeville-Middleboro area."
-        ]
+        ],
+        "checked": "https://www.rousseausrv.com/service-department",
+        "audited": "2026-12-26"
       },
       "reg": "southeastern-ma"
     },
@@ -445,7 +453,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We offer a full range of RV repair solutions, made possible by our wide variety of parts available to us right in our Worcester, MA location."
-        ]
+        ],
+        "checked": "https://timbuckturv.com/repairs/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -476,7 +486,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Cape Cod RV Medic is a veteran owned and operated company based out of Marston's Mills, a village within Barnstable. We bring the RV repair shop to all 15 towns on Cape Cod."
-        ]
+        ],
+        "checked": "https://www.ccrvmedic.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -508,7 +520,9 @@
         "coverage_quotes": [
           "At ALLSHOW RV Services, we proudly uphold NRVIA’s High Standards of Practice and Code of Ethics.",
           "Prepare your RV for Spring or Winter"
-        ]
+        ],
+        "checked": "https://allshowrvservices.com/",
+        "audited": "2026-12-26"
       },
       "reg": "southeastern-ma"
     },
@@ -565,7 +579,11 @@
         "type_quote": "After attending the NRVTA, I've found my true passion in being a Certified Mobile RV Tech.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "10 Duncan St Haverhill Ma 01830"
+        ],
+        "checked": "https://wanderingdaysmobilervmaintenance-repair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -584,7 +602,7 @@
       "base": "Palmer",
       "areas": [],
       "region": "Western MA, Northern CT",
-      "spec": null,
+      "spec": "Here spring through fall. The winter location changes each year, so ask where they are when you call.",
       "evidence": {
         "phone_quote": "855-305-3737",
         "type_quote": "Our mobile RV service ensures the utmost in convenience, with reliable and professional repairs delivered right to your location.",
@@ -592,14 +610,16 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our permanent Spring, Summer, Fall location will be serving the Western MA, Northern CT region!"
-        ]
+        ],
+        "checked": "https://freedomrollsrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Leano RV, LLC",
       "c": "Phillipston, MA",
       "p": "978-895-6141",
-      "u": "https://www.leanorvllc.com/",
+      "u": "https://www.leanorv.com/",
       "t": "mobile",
       "e": false,
       "r": false,
@@ -619,7 +639,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "PROUDLY SERVING PHILLIPSTON, MA AND BEYOND"
-        ]
+        ],
+        "checked": "https://www.leanorv.com/",
+        "audited": "2026-12-26"
       }
     },
     {

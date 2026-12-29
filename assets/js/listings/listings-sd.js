@@ -106,19 +106,11 @@ window.RV_LISTINGS_SD = [
    "rapid city"
   ],  "region": null,  "spec": null,  "reg": "black-hills-sd",  "id": "biz-3e449fe943"
  },
- {  "n": "Freedomtek Mobile RV Services",  "c": "Statewide",  "p": "605-646-3225",  "u": "https://freedomtekrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Freedomtek Mobile RV Services is a mobile RV repair business that brings repairs and maintenance directly to the customer at their location, so the RV does not have to be relocated. It describes certified professional RV repair services and handles repairs, services, upgrades and replacements on RV equipment including propane systems, plumbing and pumps, roof repair and sealing and tank cleaning. Booking is by phone, text or the website contact page, and it says it can typically reach an RV within a day or two.",  "g": [
-   "mobile rv technician"
-  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": [
-   "black-hills-sd",
-   "east-river-sd",
-   "central-sd"
-  ],  "id": "biz-3db3e46cb2"
- },
  {  "n": "Anywhere RV Repair & Inspection LLC",  "c": "Rapid City, SD",  "p": "(605) 877-5004",  "u": "https://www.anywhererv.net/about",  "t": "mobile",  "e": false,  "r": false,  "d": "Anywhere RV Repair & Inspection LLC is a mobile RV repair and inspection business run by owner Dan (Danno) Rezac, an RVTAA Certified RV Technician and NRVIA Certified RV Inspector. It offers RV repair and maintenance services and travels to the customer. The owner attended the National RV Training Academy for certification in RV repair and inspection in 2020.",  "g": [
    "mobile rv technician"
   ],  "base": "rapid city",  "areas": [
    "rapid city"
-  ],  "region": null,  "spec": null,  "reg": "black-hills-sd",  "id": "biz-031a6c0096"
+  ],  "region": null,  "spec": "The site names both Rapid City and Mesa, Arizona. Ask where they are when you call.",  "reg": "black-hills-sd",  "seen": "Dec 2026",  "id": "biz-031a6c0096"
  },
  {  "n": "Jerry's Camper & RV Center",  "c": "Lennox, SD",  "p": "(605) 647-4142",  "u": "https://www.jerrysrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Jerry's Camper & RV Center is an RV dealer with a service department in Lennox, South Dakota, serving the state since 1979. Its factory-trained and certified technicians provide routine maintenance, inspections, major repairs and warranty work for motorhomes and trailers. It uses manufacturer-approved parts and offers transparent estimates and up-front pricing.",  "g": [
    "rv service center"

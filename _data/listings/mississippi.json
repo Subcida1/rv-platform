@@ -344,11 +344,14 @@
       "evidence": {
         "checked": "https://lakeshorecustomrv.com/",
         "phone_quote": "6622731003",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "399 County Road 321, Iuka, Mississippi 38852, United States"
+        ],
         "type_quote": "Whether you're coming in for a new Safe T Plus, or new lights, we promise that you will be completely satisfied with your customization and repair work.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -370,11 +373,14 @@
       "evidence": {
         "checked": "https://rvprofinishes.com/",
         "phone_quote": "256.224.8447 (2562248447)",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Welcome to Pro Finishes, your premier body shop in Belmont, MS, specializing in RVs."
+        ],
         "type_quote": "Welcome to Pro Finishes, your premier body shop in Belmont, MS, specializing in RVs.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -425,11 +431,14 @@
       "evidence": {
         "checked": "https://davidsonrv.com/",
         "phone_quote": "256-436-7858 (2564367858)",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "3 Drive In Road Belmont Mississippi"
+        ],
         "type_quote": "Davidson RV provides a wide array of services to repair and customize your RV including, exterior, flooring, plumbing, awning, bathroom, appliance, electronics, and electrical repairs!",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -480,11 +489,14 @@
       "evidence": {
         "checked": "https://michaelsrvcenter.com/",
         "phone_quote": "Call us at 601-736-0468",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "1661 HWY 98 EAST COLUMBIA, MS 39429"
+        ],
         "type_quote": "We have a full line of parts and we provide top of the line service.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -517,7 +529,9 @@
         "coverage_quotes": [
           "Gray-Daniels Chevrolet 6060 I-55 NORTH JACKSON, MS 39211",
           "Your Gray-Daniels Chevrolet RV Repair & Service Specialists"
-        ]
+        ],
+        "checked": "https://www.graydanielschevy.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -581,7 +595,9 @@
         "coverage_quotes": [
           "11063 Highway 49 Gulfport, MS 39503",
           "We honor all warranty work and favor any recalls."
-        ]
+        ],
+        "checked": "https://www.airstreamofmississippi.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -620,7 +636,9 @@
         "coverage_quotes": [
           "Professional, on-site RV services designed to keep your rig clean, functional, and road-ready, without the hassle of leaving your site.",
           "We provide professional mobile RV services throughout the Mississippi Gulf Coast, including:"
-        ]
+        ],
+        "checked": "https://www.tankedservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -654,7 +672,10 @@
         "coverage_quotes": [
           "Serving East Central and South Mississippi",
           "We are Certified and active member of NRVIA as a Professional RV Inspector."
-        ]
+        ],
+        "checked": "https://magnoliastrv.com/",
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact."
       }
     },
     {
@@ -685,7 +706,9 @@
         "coverage_quotes": [
           "7696 US 49, Hattiesburg, MS 39402. We're located off I-59, Exit 67.",
           "Mississippi's #1 RV dealer  -  ranked by Stat Survey 2025  -  Great American RV SuperStores in Hattiesburg serves South Mississippi, the Gulf Coast, and the Pine Belt from our location off I-59 at Exit 67."
-        ]
+        ],
+        "checked": "https://greatamericanrv.com/locations/hattiesburg-ms",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -716,7 +739,9 @@
         "coverage_quotes": [
           "55 Wallace Drive, Belden, MS 38826. We're located off I-22, Exit 76.",
           "Great American RV SuperStores in Tupelo is the RV dealer North Mississippi and Northeast Mississippi have counted on for years."
-        ]
+        ],
+        "checked": "https://greatamericanrv.com/locations/tupelo-ms",
+        "audited": "2026-12-26"
       },
       "reg": "north-ms"
     },
@@ -746,9 +771,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "1511 HWY 72 W Corinth, MS 38834",
-          "Corinth RV Center is conveniently located near the areas of Booneville, Tupelo, Amory, Jackson, Columbus."
-        ]
+          "1511 HWY 72 W Corinth, MS 38834"
+        ],
+        "checked": "https://www.corinthrv.com/call-make-appointment-department-certified-rv-technician--service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -779,7 +805,9 @@
         "coverage_quotes": [
           "2615 S Frontage Rd Meridian, MS 39301",
           "2310 Hwy 45 N Meridian, MS 39301"
-        ]
+        ],
+        "checked": "https://www.camperkingdom.com/rv-service",
+        "audited": "2026-12-26"
       }
     }
   ]

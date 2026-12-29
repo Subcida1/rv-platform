@@ -109,7 +109,7 @@ window.RV_LISTINGS_NE = [
    "rv dealer",
    "service center",
    "parts"
-  ],  "base": "kearney",  "areas": [],  "region": "Kearney, NE",  "spec": null,  "reg": "central-ne",  "id": "biz-34628b0b5c"
+  ],  "base": "kearney",  "areas": [],  "region": "Kearney, NE",  "spec": null,  "reg": "central-ne",  "seen": "Dec 2026",  "id": "biz-34628b0b5c"
  },
  {  "n": "Red 10 RV Sales",  "c": "Norfolk and northeast Nebraska, NE",  "p": "402-371-1818",  "u": "https://www.midwestcampers.com/red-ten",  "t": "both",  "e": false,  "r": true,  "d": "Red 10 RV Sales is a family-owned RV dealership in Norfolk, Nebraska, part of the Midwest Campers group. It runs one of the largest service facilities in the Norfolk area with certified RV and trailer technicians, handling electrical systems, chassis and tire repair, water systems, appliances, slide-outs and warranty work. It also offers on-site and mobile RV service and is located near O'Neill, Columbus, Sioux City and Yankton.",  "g": [
    "rv dealer",
@@ -133,7 +133,7 @@ window.RV_LISTINGS_NE = [
    "rv dealer",
    "brakes",
    "collision"
-  ],  "base": "grand island",  "areas": [],  "region": "Grand Island, NE",  "spec": null,  "reg": "central-ne",  "id": "biz-c79a13139d"
+  ],  "base": "grand island",  "areas": [],  "region": "Grand Island, NE",  "spec": null,  "reg": "central-ne",  "seen": "Dec 2026",  "id": "biz-c79a13139d"
  },
  {  "n": "Trusty RV Repair",  "c": "Lincoln and Omaha area, NE",  "p": "402-929-4422",  "u": "http://trustyrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Trusty RV Repair is a mobile RV repair business serving Lincoln, Omaha and surrounding areas within a 60-mile radius. It is operated by Dave, a certified NRTVA RV repair technician, and provides repair services plus winterizing and spring de-winterizing and readiness inspections. It travels to the customer for RV electrical, plumbing and appliance work.",  "g": [
    "mobile tech",

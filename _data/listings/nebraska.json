@@ -559,7 +559,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Fair posted prices on every RV. Kearney, Nebraska."
-        ]
+        ],
+        "checked": "https://www.masonrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -587,14 +589,11 @@
       "spec": "certified RV and trailer repair",
       "evidence": {
         "phone_quote": "402-371-1818",
-        "type_quote": "We take pride in operating two of the largest service facilities in the Yankton, SD and Norfolk, NE areas, featuring certified RV and trailer repair technicians with extensive education and industry experience.",
+        "type_quote": null,
         "emergency_quote": null,
-        "roadside_quote": "Winterizations, spring dewinterizations, inspection and repairs of the following: electrical systems, chassis/tire repair, water systems, appliance repair, slide out service, warranty repair, and more.",
-        "coverage_quotes": [
-          "Located in Norfolk, Nebraska",
-          "Red 10 RV is conveniently located near the areas of O'Neill, Columbus, Sioux City, and Yankton.",
-          "Do you need your RV serviced? We provide both on-site RV Service as well as a Mobile RV Service where we come to you!"
-        ]
+        "roadside_quote": null,
+        "coverage_quotes": [],
+        "checked": "https://www.midwestcampers.com/red-ten"
       }
     },
     {
@@ -646,13 +645,16 @@
       "region": "Grand Island, NE",
       "spec": null,
       "evidence": {
-        "phone_quote": "B: (308)384-8514",
+        "phone_quote": "(308)384-8514",
         "type_quote": "With over 40 years of experience, we specialize in RV repair and maintenance, offering a wide range of services and products to keep your investment in top shape.",
         "emergency_quote": null,
         "roadside_quote": "Hitch and Trailer Services: Installation and repair of hitches, along with axle, brake, and wheel inspections.",
         "coverage_quotes": [
-          "Bob Stahla Homes 4030 E Us Hwy 30 Grand Island, NE 68801"
-        ]
+          "Bob Stahla Homes: Your Trusted RV Repair and Maintenance Experts Welcome to Bob Stahla Homes, your one-stop-shop for all your recreational vehicle needs in Grand Island, NE."
+        ],
+        "checked": "https://www.bobstahlahomes.net/rv-sales--service.html",
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact.html."
       }
     },
     {

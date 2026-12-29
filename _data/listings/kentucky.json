@@ -451,11 +451,14 @@
       "evidence": {
         "checked": "http://www.i75rv.com/",
         "phone_quote": "Send us a message, or phone 859-392-0439 between 08:00am and 05:00pm Monday to Friday.",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "10050 Norbotten Dr, Florence, KY 41042, USA"
+        ],
         "type_quote": "I75 RV is a full-service RV Repair Shop. We offer a wide variety of services to keep your RV operating smoothly.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -477,11 +480,14 @@
       "evidence": {
         "checked": "https://www.rvphd.com/contact",
         "phone_quote": "Email: rv.phd.ky@gmail.com Phone: (859) 582-9702 Address: 3503 Irvine Rd Richmond KY 40475",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Address: 3503 Irvine Rd Richmond KY 40475"
+        ],
         "type_quote": "We offer mobile service at your location as well as on-site service by appointment.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -774,7 +780,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We will conduct our service at YOUR LOCATION."
-        ]
+        ],
+        "checked": "https://www.takeajourneyrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -802,7 +810,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We started our RV Repair Shop with one goal in mind—delivering outstanding repair services to the people of Kentucky."
-        ]
+        ],
+        "checked": "https://www.asherluxuryrv.com/blank",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -829,7 +839,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "151 Wahland Hall Path"
-        ]
+        ],
+        "checked": "https://rv.campingworld.com/dealer/georgetown-kentucky/rv-service-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -858,7 +870,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "LOUISVILLE, KY* (Shepherdsville)"
-        ]
+        ],
+        "checked": "https://www.midwestcampsidervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {

@@ -49,7 +49,7 @@ window.RV_LISTINGS_VT = [
  },
  {  "n": "Airstream of Vermont",  "c": "South Burlington; Burlington and Chittenden County, VT",  "p": "(802) 213-2947",  "u": "https://www.airstreamvermont.com/",  "t": "center",  "e": false,  "r": true,  "d": "Airstream of Vermont has a full-service RV department in South Burlington and explicitly services both Airstream and non-Airstream RVs.",  "g": [
    "RV service center"
-  ],  "base": "south burlington",  "areas": [],  "region": "South Burlington, Burlington and Chittenden County",  "spec": null,  "reg": "northern-vt",  "id": "biz-ef8a2554ef"
+  ],  "base": "south burlington",  "areas": [],  "region": "South Burlington, Burlington and Chittenden County",  "spec": null,  "reg": "northern-vt",  "seen": "Dec 2026",  "id": "biz-ef8a2554ef"
  },
  {  "n": "Camping World - Saint Albans",  "c": "St. Albans; Franklin County and northwestern Vermont, VT",  "p": "(888) 802-1541",  "u": "https://rv.campingworld.com/dealer/saint-albans-vermont",  "t": "center",  "e": false,  "r": true,  "d": "Camping World operates an RV dealership and service department at 457 Swanton Road in St. Albans.",  "g": [
    "RV service center"
@@ -60,7 +60,7 @@ window.RV_LISTINGS_VT = [
    "dealer service",
    "collision",
    "body work"
-  ],  "base": "east montpelier",  "areas": [],  "region": null,  "spec": null,  "reg": "central-vt",  "id": "biz-19503ebf89"
+  ],  "base": "east montpelier",  "areas": [],  "region": null,  "spec": null,  "reg": "central-vt",  "seen": "Dec 2026",  "id": "biz-19503ebf89"
  },
  {  "n": "Silver Lining RV & Property Maintenance LLC",  "c": "Milton, VT",  "p": "(802) 559-2816",  "u": "https://www.silverliningrvproperty.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Silver Lining RV & Property Maintenance LLC is a mobile RV maintenance and repair business located in Milton. The site states it comes to the customer and lists RV maintenance, slider repairs, water issues, refrigerator repair and AC issues. The contact page states the business will go to where the RV is parked, whether at a campground or a home.",  "g": [
    "mobile tech",
@@ -71,7 +71,7 @@ window.RV_LISTINGS_VT = [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": null,  "areas": [],  "region": "Northeast Kingdom of Vermont",  "spec": null,  "reg": "northern-vt",  "id": "biz-75da5df0f8"
+  ],  "base": null,  "areas": [],  "region": "Northeast Kingdom of Vermont",  "spec": null,  "reg": "northern-vt",  "seen": "Dec 2026",  "id": "biz-75da5df0f8"
  },
  {  "n": "R.V. Medic",  "c": "West Rutland, VT",  "p": "(802) 855-4559",  "u": "http://rvmedic.net",  "t": "mobile",  "e": false,  "r": false,  "d": "R.V. Medic is a mobile RV repair business based in West Rutland. The site states it offers on-site service with over 30 years of experience and that it is a veteran owned and family operated business. Listed work includes roof reseals and replacements, awning repairs and installations, slideroom repairs and adjustments, plumbing and electrical, air conditioning and heating, and structural diagnosing and repairs, and it states it is factory trained on Dometic, Lippert, Norcold, Atwood, Coleman and Suburban.",  "g": [
    "mobile tech",
@@ -83,6 +83,6 @@ window.RV_LISTINGS_VT = [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "swanton",  "areas": [],  "region": null,  "spec": null,  "reg": "northern-vt",  "id": "biz-23f9aed8d4"
+  ],  "base": "swanton",  "areas": [],  "region": null,  "spec": "Works in Florida in the winter. Ask where they are when you call.",  "reg": "northern-vt",  "seen": "Dec 2026",  "id": "biz-23f9aed8d4"
  }
 ];

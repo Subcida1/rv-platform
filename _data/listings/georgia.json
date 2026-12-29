@@ -1185,11 +1185,10 @@
       "evidence": {
         "phone_quote": "Call Us: (470) 592-0008",
         "type_quote": "Rebel RV Repair is a premier mobile RV repair and maintenance company servicing the North Atlanta area.",
-        "emergency_quote": "Facing unexpected issues with your RV? Don't let it disrupt your travel plans.",
-        "roadside_quote": "Experiencing a flat tire can be a hassle, especially when you're on the road.",
-        "coverage_quotes": [
-          "Let Rebel RV Repair be your reliable partner for mobile RV repair services in the greater Atlanta, GA area."
-        ]
+        "emergency_quote": null,
+        "roadside_quote": null,
+        "coverage_quotes": [],
+        "checked": "https://www.rebelrvrepair.com/"
       },
       "reg": "atlanta-ga"
     },
@@ -1218,7 +1217,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are proud to provide quality service in the Marietta area."
-        ]
+        ],
+        "checked": "https://www.rvcountryga.com/service-repair-rvs-dealership--service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1249,7 +1250,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "With service locations in Acworth and Jasper, we're proud to serve RV owners throughout North Georgia and beyond."
-        ]
+        ],
+        "checked": "https://www.openroads.us/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1270,7 +1273,7 @@
       "base": "Lawrenceville",
       "areas": [],
       "region": "Atlanta and the northern suburbs",
-      "spec": "RV dealer service department",
+      "spec": "The site says it is moving. Call before you go.",
       "evidence": {
         "phone_quote": "(770) 963-9889",
         "type_quote": "We have the equipment and experience to get your motorhome, travel trailer, and fifth wheel in prime shape and that means more road time for you.",
@@ -1278,7 +1281,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "2555 University Pkwy Lawrenceville, GA 30043"
-        ]
+        ],
+        "checked": "https://www.lightninrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1310,7 +1315,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Come to our Southwest Atlanta RV Service Center"
-        ]
+        ],
+        "checked": "https://www.garvpros.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1339,7 +1346,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are a local privately owned RV Repair Shop in Winder, GA."
-        ]
+        ],
+        "checked": "https://atlanta-rv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1368,7 +1377,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Located in Conyers, GA | Serving Northeast Georgia and surrounding cities"
-        ]
+        ],
+        "checked": "https://www.dtmobilervtech.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1395,7 +1406,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "APC RV Service offers Mobile and shop based service for all of Northeast GA!"
-        ]
+        ],
+        "checked": "https://www.apcrvservice.com/",
+        "audited": "2026-12-26"
       },
       "reg": "atlanta-ga"
     },
@@ -1424,7 +1437,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "bring your motorhome to Rob's Performance for any and all of your repair and maintenance needs."
-        ]
+        ],
+        "checked": "https://robsperformance.net/index.php/services/rv-service-repairs",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1453,7 +1468,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our service area for repairs is in the Atlanta Metropolitan Area, and North Georgia."
-        ]
+        ],
+        "checked": "https://www.rvtrek.biz/rv-repair-services",
+        "audited": "2026-12-26"
       },
       "reg": "atlanta-ga"
     },
@@ -1477,12 +1494,14 @@
       "spec": "RV dealership service department",
       "evidence": {
         "phone_quote": "770-740-5006",
-        "type_quote": "If you need some work done on your RV, we at Georgia Campers are able to help get it back into working order so you can get back on the road.",
+        "type_quote": "Our experts at RV service are outfitted to help fix the issue you are having and get you camping again.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "27 Herring Rd Newnan, GA 30265"
-        ]
+        ],
+        "checked": "https://www.georgiacampers.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1511,7 +1530,9 @@
         "roadside_quote": "Full Service for Boats & Rv's of All Sizes 24 hr Road/Side Dock/Side Service available Servicing all of the Southeast states",
         "coverage_quotes": [
           "Full Service for Boats & Rv's of All Sizes 24 hr Road/Side Dock/Side Service available Servicing all of the Southeast states"
-        ]
+        ],
+        "checked": "https://blackhawkboatandrv.net/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1540,7 +1561,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "5961 Woodstock Road | Acworth, GA 30102"
-        ]
+        ],
+        "checked": "https://www.campersinn.com/atlanta-acworth",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1564,12 +1587,14 @@
       "spec": "RV dealer service center",
       "evidence": {
         "phone_quote": "404-377-8000",
-        "type_quote": "We are the RVer’s Trusted Resource and premiere RV dealer for Tucker and Atlanta RVers, providing a full suite of services from sales, RV service and maintenance, as well as providing fully stocked RV parts and accessories stores for customers and nearby campers.",
+        "type_quote": "We are the premiere RV dealer for Tucker and Atlanta RVers, providing a full suite of services from sales, RV service and maintenance, as well as providing fully stocked RV parts and accessories stores for customers and nearby campers.",
         "emergency_quote": "As part of the Priority RV Network (PRVN), Campers Inn RV gives you priority emergency service, exclusive discounts, and nationwide support at 140+ locations across North America.",
         "roadside_quote": null,
         "coverage_quotes": [
           "1825 Tucker Industrial Road | Tucker, GA 30084"
-        ]
+        ],
+        "checked": "https://www.campersinn.com/atlanta",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1598,7 +1623,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "RV Service & Repair in Woodstock, GA"
-        ]
+        ],
+        "checked": "https://rv.campingworld.com/dealer/woodstock-georgia/rv-service-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1633,7 +1660,9 @@
         "roadside_quote": "Mr Chris Holland of Holland RV provides exceptional road side assistance with a very competitive price.",
         "coverage_quotes": [
           "At Holland RV, we specialize in top-quality RV repair and maintenance, helping camper owners in Savannah, GA, and surrounding areas get back on the road safely."
-        ]
+        ],
+        "checked": "https://hollandrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1664,38 +1693,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our service location can handle virtually any RV repair you need."
-        ]
-      }
-    },
-    {
-      "n": "Campers Inn RV of Richmond Hill",
-      "c": "Richmond Hill, GA",
-      "p": "603-642-5555",
-      "u": "https://www.campersinn.com/richmond-hill/rv-service",
-      "t": "center",
-      "e": false,
-      "r": false,
-      "d": "Campers Inn RV of Richmond Hill is a full-service RV dealership on Longwood Drive whose service department works on RVs in the Richmond Hill and Savannah area. The site says its RVDA-RVIA certified technicians handle roof work, tires, oil changes for gas and diesel RVs and generators, axle bearing packs, winterization, RV orientation and system and appliance checks.",
-      "g": [
-        "rv dealer",
-        "rv service",
-        "rv repair"
-      ],
-      "base": "Richmond Hill",
-      "areas": [
-        "Richmond Hill",
-        "Savannah"
-      ],
-      "region": "Savannah and the coast",
-      "spec": "RV dealership service department",
-      "evidence": {
-        "phone_quote": "603-642-5555 www.campersinn.com",
-        "type_quote": "Campers Inn RV of Richmond Hill is a full-service RV dealership.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "coverage_quotes": [
-          "We offer complete RV service and maintenance capabilities from roofs to tires and everywhere in between."
-        ]
+        ],
+        "checked": "https://rv.campingworld.com/dealer/pooler-georgia/rv-service-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1719,13 +1719,15 @@
       "region": "Macon, Warner Robins and middle Georgia",
       "spec": "RV service & repair",
       "evidence": {
-        "phone_quote": "2060 US HWY 441 S Dublin, GA 31021 478-272-3972 (4782723972)",
+        "phone_quote": "478-272-3972",
         "type_quote": "Our experienced service team works on a variety of RV repairs, from routine maintenance and roof inspections to awnings, appliances, slide repairs, and more.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving RV owners in Dublin, Central Georgia and surrounding areas."
-        ]
+        ],
+        "checked": "https://www.floridarvsgeorgia.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1753,7 +1755,11 @@
         "type_quote": "If you need some work done on your RV, we at Steve's RVs are able to help get it back into working order so you can get back on the road.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "RV Service in Dublin, GA"
+        ],
+        "checked": "https://www.stevesrvs.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1784,7 +1790,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Coachcraft is the last certified Wanderlodge repair center in the USA, we pride ourselves on our commitment to quality and excellence."
-        ]
+        ],
+        "checked": "https://www.coachcraftbymacdonald.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1821,7 +1829,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Trey Metzger is an RVTAA Certified mobile RV tech covering the Central South Georgia area including Tifton, Valdosta, Adel, Ashburn, Moultrie, Fitzgerald, Ocilla, Lake Park and everywhere between."
-        ]
+        ],
+        "checked": "https://lrmobilerv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1853,7 +1863,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Service Area Lagrange, GA & Surrounding Areas"
-        ]
+        ],
+        "checked": "https://jakesmobilervservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1878,10 +1890,14 @@
       "spec": "RV dealership service department",
       "evidence": {
         "phone_quote": "(229) 410-2134 (+12294102134)",
-        "type_quote": "New and Used RV & Boat Sales, Service & Parts | Factory Direct Marine & RV",
+        "type_quote": "Factory-trained technicians handle maintenance, winterization, warranty work, repairs, and installs for both boats and RVs. Ask about pickup, delivery, and parts.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "1701 US-280, Americus, GA 31709"
+        ],
+        "checked": "https://factorydirectmarine.com/",
+        "audited": "2026-12-26"
       }
     }
   ]

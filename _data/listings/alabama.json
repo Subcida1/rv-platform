@@ -1051,7 +1051,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "To set up an appointment with our amazing technicians here at Campers Unlimited, feel free to stop by any of our locations in Gadsden, Oxford and Chattanooga or fill out the short form on our website."
-        ]
+        ],
+        "checked": "https://www.campersunlimited.net/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1073,13 +1075,15 @@
       "spec": "RV repair shop and dealer",
       "evidence": {
         "phone_quote": "256-590-1884",
-        "type_quote": "We handle all types of RV repairs from brakes and electrical systems to leaks and appliance issues.",
+        "type_quote": "At Daugherty Auto & RV, we deliver reliable RV repair and maintenance tailored to your needs.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Get back on the road quickly with expert repairs, maintenance, and specialty RV work—right here in Cullman, AL.",
           "As a Cullman-based business, we offer personalized service and support to our community and travelers alike."
-        ]
+        ],
+        "checked": "https://daughertyauto.com/rv-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1131,13 +1135,16 @@
       "region": "Central Alabama",
       "spec": "Mobile RV repair and remodeling",
       "evidence": {
-        "phone_quote": "(205) 421-0709",
+        "phone_quote": "Please Call Or Text: (205) 421-0709",
         "type_quote": "We Come To You! Serving West And Central Alabama.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "We Come To You! Serving West And Central Alabama. Also Serving Parts Of East Mississippi."
-        ]
+        ],
+        "checked": "https://www.anytimemobilerv.com/",
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact."
       }
     },
     {

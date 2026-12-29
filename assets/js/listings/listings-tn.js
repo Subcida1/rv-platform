@@ -93,9 +93,9 @@ window.RV_LISTINGS_TN = [
    "mobile tech"
   ],  "base": "nashville",  "areas": [],  "region": null,  "spec": null,  "reg": "nashville-tn",  "id": "biz-0de793557d"
  },
- {  "n": "Moses RV Repair, LLC",  "c": "Munford, TN",  "p": "(901) 825-8786",  "u": "https://www.mosesrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Moses RV Repair, LLC provides mobile RV repairs in Munford, TN, by appointment only. Customer reviews on the site describe last-minute RV repairs and the installation of a new awning on a horse trailer. Hours are Monday through Friday, 8:30am to 5:30pm.",  "g": [
-   "mobile tech"
-  ],  "base": "munford",  "areas": [],  "region": null,  "spec": null,  "reg": "memphis-tn",  "id": "biz-f82f570892"
+ {  "n": "Moses RV Repair, LLC",  "c": "Arlington, TN",  "p": "(901) 825-8786",  "u": "https://www.mosesrvrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Moses RV Repair, LLC is an RV repair shop at 6055 Airline Road in Arlington, Tennessee. Services include axle and spring repairs, roof replacement, sealing and leak repairs, floor replacement, and air conditioner and furnace replacement and repairs. It also helps with insurance claims and extended warranty repairs.",  "g": [
+   "rv repair shop"
+  ],  "base": "arlington",  "areas": [],  "region": null,  "spec": "The site no longer mentions mobile service. Call first.",  "reg": "memphis-tn",  "seen": "Dec 2026",  "id": "biz-398d283e4d"
  },
  {  "n": "Your RV Remedy",  "c": "Newport, TN",  "p": "423.688.9404",  "u": "https://www.yourrvremedy.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Your RV Remedy provides professional services that diagnose, repair, and prevent the most common RV problems right at the campsite. It provides mobile RV services to Newport, Dandridge, Sevierville, Pigeon Forge, and Gatlinburg, Tennessee. The mobile service truck handles slide-out malfunctions and tank clogs and does maintenance and tank cleanings.",  "g": [
    "mobile tech"
@@ -118,7 +118,7 @@ window.RV_LISTINGS_TN = [
  {  "n": "Crowder RV",  "c": "Johnson City, TN",  "p": "423.282.5011",  "u": "https://www.crowderrv.com/we-repair-your-travel-trailer-fifth-wheel-rv--service",  "t": "center",  "e": false,  "r": false,  "d": "Crowder RV runs a service department in Johnson City, TN with a staff of 5 full time technicians. It services and repairs most major brands of RV appliances, and its body shop handles most major accident rebuilds along with complete rubber roof installation. The department says it accommodates any problem with a travel trailer, fifth wheel, or motorhome except chassis work.",  "g": [
    "service center",
    "body shop"
-  ],  "base": "johnson city",  "areas": [],  "region": null,  "spec": "We accommodate any type of problem that may arise with your travel trailer, fifth wheel, or motorhome (except chassis work) in an efficient, precise, and timely manner.",  "reg": "tricities-tn",  "id": "biz-e15b453be4"
+  ],  "base": "johnson city",  "areas": [],  "region": null,  "spec": "We accommodate any type of problem that may arise with your travel trailer, fifth wheel, or motorhome (except chassis work) in an efficient, precise, and timely manner.",  "reg": "tricities-tn",  "seen": "Dec 2026",  "id": "biz-e15b453be4"
  },
  {  "n": "Tri-Cities RV Services",  "c": "Kingsport, TN",  "p": "423-276-8891",  "u": "https://www.tri-citiesrvservices.com/repair",  "t": "mobile",  "e": true,  "r": false,  "d": "Tri-Cities RV Services is a mobile RV repair service that comes to the customer, based in Kingsport, TN and serving the Tri-Cities TN/VA region. It handles furnaces, air conditioning, water heaters, refrigerators, roofs, electrical and generators, plumbing, winterization, and pre-delivery inspections. The business says it is available 24/7 via email or telephone and offers emergency repairs.",  "g": [
    "mobile tech"
@@ -254,7 +254,7 @@ window.RV_LISTINGS_TN = [
  },
  {  "n": "Lindsey RV Repair & Mobile Services",  "c": "White House, TN",  "p": "(618) 387-2229",  "u": "https://lindseyrvrepair.com/",  "t": "mobile",  "e": false,  "r": true,  "d": "Lindsey RV Repair & Mobile Services is a family-run, insured mobile RV and trailer repair business based at 120 Auxley Ct in White House, north of Nashville. Owner Gene Lindsey brings more than four decades of hands-on experience and comes to the customer's home, campground, storage lot or roadside. Work covers electrical troubleshooting and rewiring, brake systems and axles, hitch and towing components, plumbing leaks, appliance repair, slide-outs, awnings and leveling systems, tire repair, general maintenance and safety inspections.",  "g": [
    "mobile tech"
-  ],  "base": "white house",  "areas": [],  "region": "Nashville and middle Tennessee",  "spec": null,  "reg": "nashville-tn",  "id": "biz-53cf6a5e2d"
+  ],  "base": "white house",  "areas": [],  "region": "Nashville and middle Tennessee",  "spec": null,  "reg": "nashville-tn",  "seen": "Dec 2026",  "id": "biz-53cf6a5e2d"
  },
  {  "n": "Triple R RV Mobile Repair",  "c": "Clarksville, TN",  "p": "931-209-6553",  "u": "https://www.triplerrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Triple R RV Mobile Repair is a mobile RV maintenance and repair business serving Clarksville, Tennessee, run by a registered RV technician, Robin Saine. The business advertises reliable service and promises to return a call if it is missed, and it travels to the customer to handle RV maintenance and repair needs.",  "g": [
    "mobile tech"
@@ -267,7 +267,7 @@ window.RV_LISTINGS_TN = [
  {  "n": "Blue Compass RV Nashville",  "c": "Lebanon, TN",  "p": "(615) 444-6161",  "u": "https://www.bluecompassrv.com/locations/tennessee/nashville/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Nashville runs a full-service RV service center at 1010 Safari Camp Rd. in Lebanon, on the I-40 corridor east of Nashville, open Monday through Saturday. Certified technicians handle routine maintenance, engine and transmission work, electrical systems, plumbing and water systems, roof and exterior repairs, HVAC, appliances, structural work and collision repair. Every RV that comes in receives a free multi-point inspection.",  "g": [
    "service center",
    "dealer service"
-  ],  "base": "lebanon",  "areas": [],  "region": "Nashville and middle Tennessee",  "spec": "RV service center at a Blue Compass dealership",  "reg": "nashville-tn",  "id": "biz-c8d743c39a"
+  ],  "base": "lebanon",  "areas": [],  "region": "Nashville and middle Tennessee",  "spec": "RV service center at a Blue Compass dealership",  "reg": "nashville-tn",  "seen": "Dec 2026",  "id": "biz-c8d743c39a"
  },
  {  "n": "Camping World of Nashville",  "c": "Nashville, TN",  "p": "(877) 827-2398",  "u": "https://rv.campingworld.com/dealer/nashville-tennessee/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World of Nashville is the RV service and repair center at 2618 Music Valley Dr in Nashville. It provides complete service and repair for all RV types, including diagnostics, routine maintenance, OEM and extended warranty work, appliance service, oil and lube changes, roof repairs and propane service. The location also runs an RV dealership, parts counter and free 22-point and 45-point inspections.",  "g": [
    "service center",
@@ -279,10 +279,10 @@ window.RV_LISTINGS_TN = [
    "dealer service"
   ],  "base": "murfreesboro",  "areas": [],  "region": "Nashville and middle Tennessee",  "spec": "RV service center (national chain, local shop)",  "reg": "nashville-tn",  "id": "biz-45897415eb"
  },
- {  "n": "Coyote View RV Park & RV Repair",  "c": "Union City, TN",  "p": "(731) 599-9898",  "u": "https://coyoteview.com/",  "t": "both",  "e": false,  "r": false,  "d": "Coyote View RV Park & RV Repair is a family-owned, big-RV-friendly campground at 2029 Phebus Lane on the edge of Union City that also operates a certified RV repair service. Since new ownership in 2021 it has added a certified RV repair technician who handles on-site repairs for guests and provides a mobile RV repair service to the wider Northwest Tennessee community.",  "g": [
+ {  "n": "Coyote View RV Park & RV Repair",  "c": "Union City, TN",  "p": "(731) 446-4514",  "u": "https://coyoteview.com/",  "t": "both",  "e": false,  "r": false,  "d": "Coyote View RV Park & RV Repair is a family-owned, big-RV-friendly campground at 2029 Phebus Lane on the edge of Union City that also operates a certified RV repair service. Since new ownership in 2021 it has added a certified RV repair technician who handles on-site repairs for guests and provides a mobile RV repair service to the wider Northwest Tennessee community.",  "g": [
    "service center",
    "mobile tech"
-  ],  "base": "union city",  "areas": [],  "region": "Memphis and the west",  "spec": "Campground with an on-site and mobile certified RV repair technician",  "reg": "memphis-tn",  "id": "biz-15e05481cc"
+  ],  "base": "union city",  "areas": [],  "region": "Memphis and the west",  "spec": "Campground with an on-site and mobile certified RV repair technician",  "reg": "memphis-tn",  "seen": "Dec 2026",  "id": "biz-15e05481cc"
  },
  {  "n": "Rocky Top Mobile RV Service, LLC",  "c": "Knoxville, TN",  "p": "865-244-6680",  "u": "https://www.rockytopmobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Rocky Top Mobile RV Service, LLC is a Tennessee-based, family- and veteran-owned mobile RV repair company serving East Tennessee by appointment. It brings repairs to the customer's location and handles towable axle inspection, A/C and furnace work, roof repair, electrical repair, plumbing, structural repair, appliance repair, winterization and de-winterization.",  "g": [
    "mobile tech"
@@ -294,7 +294,7 @@ window.RV_LISTINGS_TN = [
    "knoxville",
    "maryville",
    "sevierville"
-  ],  "region": "Knoxville, the Smokies and east Tennessee",  "spec": null,  "reg": "knoxville-east-tn",  "id": "biz-0c4e14c5a7"
+  ],  "region": "Knoxville, the Smokies and east Tennessee",  "spec": null,  "reg": "knoxville-east-tn",  "seen": "Dec 2026",  "id": "biz-0c4e14c5a7"
  },
  {  "n": "Blue Compass RV Knoxville",  "c": "Louisville, TN",  "p": "(865) 681-3030",  "u": "https://www.bluecompassrv.com/locations/tennessee/knoxville/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Knoxville runs a full-service RV service center at 3332 Wrights Ferry Rd. in Louisville, between Knoxville and the Smoky Mountain foothills, open Monday through Saturday. Certified technicians handle routine maintenance, engine and transmission work, electrical systems, plumbing, roof and exterior repairs, HVAC, appliances, structural work and collision repair, and every RV gets a free multi-point inspection.",  "g": [
    "service center",
@@ -302,16 +302,16 @@ window.RV_LISTINGS_TN = [
   ],  "base": "louisville",  "areas": [
    "knoxville",
    "maryville"
-  ],  "region": "Knoxville, the Smokies and east Tennessee",  "spec": "RV service center at a Blue Compass dealership",  "reg": "knoxville-east-tn",  "id": "biz-d113ff0c77"
+  ],  "region": "Knoxville, the Smokies and east Tennessee",  "spec": "RV service center at a Blue Compass dealership",  "reg": "knoxville-east-tn",  "seen": "Dec 2026",  "id": "biz-d113ff0c77"
  },
  {  "n": "Campers Inn RV of Knoxville",  "c": "Knoxville, TN",  "p": "(865) 933-7213",  "u": "https://www.campersinn.com/knoxville",  "t": "center",  "e": false,  "r": false,  "d": "Campers Inn RV of Knoxville is a full-service RV dealership and repair center at 835 Huckleberry Springs Road in Knoxville. Its service center is equipped to provide expert repairs and maintenance for RVs, backed by professionally certified technicians, and the location also includes a parts and accessories store. Service runs Monday through Saturday.",  "g": [
    "service center",
    "dealer service"
-  ],  "base": "knoxville",  "areas": [],  "region": "Knoxville, the Smokies and east Tennessee",  "spec": "RV service center at a Campers Inn dealership",  "reg": "knoxville-east-tn",  "id": "biz-9fd9beaadd"
+  ],  "base": "knoxville",  "areas": [],  "region": "Knoxville, the Smokies and east Tennessee",  "spec": "RV service center at a Campers Inn dealership",  "reg": "knoxville-east-tn",  "seen": "Dec 2026",  "id": "biz-9fd9beaadd"
  },
  {  "n": "Roving Handyman",  "c": "Chattanooga, TN",  "p": "423-352-7339",  "u": "https://www.rovinghandyman.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Roving Handyman is a certified and insured mobile RV service and repair business based in Harrison and serving the greater Chattanooga region, traveling to campers for on-site work. It services all major brands and is an Aqua-Hot factory authorized service center, handling A/C and furnace service and repair, water heaters, generators, Aqua-Hot hydronics, tires and wheels, and roof, sealant and slide-out exterior service. It provides 24/7 emergency service for a higher hourly rate.",  "g": [
    "mobile tech"
-  ],  "base": "chattanooga",  "areas": [],  "region": "Chattanooga and the southeast",  "spec": null,  "reg": "chattanooga-tn",  "id": "biz-04e8a45ca3"
+  ],  "base": "chattanooga",  "areas": [],  "region": "Chattanooga and the southeast",  "spec": null,  "reg": "chattanooga-tn",  "seen": "Dec 2026",  "id": "biz-04e8a45ca3"
  },
  {  "n": "Dave's Mobile RV Service and Repair",  "c": "Dunlap, TN",  "p": "(423) 777-1896",  "u": "https://www.davesrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Dave's Mobile RV Service and Repair is a one-man mobile RV repair service based in Dunlap and serving the Sequatchie Valley. It brings repairs to motorhomes, fifth wheels, travel trailers and toy haulers at the customer's location, covering minor damage and dent repair, Diamond Shield removal, paint matching and blending, slide-out topper and awning replacement, AC diagnosis and repair, flooring, fireplaces, MORryde suspension and roof cleaning and resealing.",  "g": [
    "mobile tech"
@@ -329,6 +329,6 @@ window.RV_LISTINGS_TN = [
  },
  {  "n": "Shelby's RV, LLC",  "c": "Savannah, TN",  "p": "(731) 925-2955",  "u": "https://shelbysrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Shelby's RV, LLC is an RV maintenance and repair shop at 9230 Highway 128 in Savannah, in West Tennessee. Its staff have more than 20 years of combined RV service experience, and the shop handles service and parts such as air conditioners, hitches and batteries, sourcing parts from reputable brands and working with manufacturers to process warranty claims.",  "g": [
    "service center"
-  ],  "base": "savannah",  "areas": [],  "region": "Memphis and the west",  "spec": null,  "reg": "memphis-tn",  "id": "biz-40d834ee0d"
+  ],  "base": "savannah",  "areas": [],  "region": "Memphis and the west",  "spec": null,  "reg": "memphis-tn",  "seen": "Dec 2026",  "id": "biz-40d834ee0d"
  }
 ];

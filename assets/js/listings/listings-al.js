@@ -251,12 +251,12 @@ window.RV_LISTINGS_AL = [
    "shop"
   ],  "base": "gadsden",  "areas": [
    "oxford"
-  ],  "region": "Northeast Alabama",  "spec": "RV dealer with full service department",  "reg": "north-al",  "id": "biz-acfe6d7865"
+  ],  "region": "Northeast Alabama",  "spec": "RV dealer with full service department",  "reg": "north-al",  "seen": "Dec 2026",  "id": "biz-acfe6d7865"
  },
  {  "n": "Daugherty Auto & RV",  "c": "Cullman, AL",  "p": "256-590-1884",  "u": "https://daughertyauto.com/rv-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Daugherty Auto & RV is a family-owned RV repair shop and dealer at 5158 US Highway 278 West in Cullman. Its certified, factory-trained technicians handle general RV repairs from brakes and electrical systems to leaks and appliance issues, preventative maintenance with inspections and oil changes, and specialized gooseneck and fifth-wheel hitch, brake and frame work. The business also sells RVs and propane and stocks parts.",  "g": [
    "shop",
    "dealer service"
-  ],  "base": "cullman",  "areas": [],  "region": "North Central Alabama",  "spec": "RV repair shop and dealer",  "reg": "north-al",  "id": "biz-bf1f721800"
+  ],  "base": "cullman",  "areas": [],  "region": "North Central Alabama",  "spec": "RV repair shop and dealer",  "reg": "north-al",  "seen": "Dec 2026",  "id": "biz-bf1f721800"
  },
  {  "n": "New Paths RV Tech",  "c": "Coker, AL",  "p": "205-792-7242",  "u": "https://newpathsrvtech.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "New Paths RV Tech is a mobile RV repair business based at 14326 Bone Camp Rd in Coker, outside Tuscaloosa, owned and operated by RVTAA Certified Technician Stuart Malone. It brings repair and maintenance directly to the customer's campsite, home or storage location, covering water heater replacement, plumbing repairs, electrical and converter diagnosis, awning replacement, solar installation and general RV systems work. It serves Tuscaloosa, Fayette and Pickens counties.",  "g": [
    "mobile tech"
@@ -270,7 +270,7 @@ window.RV_LISTINGS_AL = [
   ],  "base": "mccalla",  "areas": [
    "birmingham",
    "tuscaloosa"
-  ],  "region": "Central Alabama",  "spec": "Mobile RV repair and remodeling",  "reg": "birmingham-al",  "id": "biz-ad684ca4c0"
+  ],  "region": "Central Alabama",  "spec": "Mobile RV repair and remodeling",  "reg": "birmingham-al",  "seen": "Dec 2026",  "id": "biz-ad684ca4c0"
  },
  {  "n": "Stay Happy Mobile RV Repair, LLC",  "c": "Southern Alabama and the Gulf Coast",  "p": "775-241-3399",  "u": "https://stayhappyrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Family-owned mobile RV repair business now offering service in southern Alabama and along the Gulf Coast, staffed by NRVTA/RVTAA-certified tech Joshua Lappin. Services cover electrical, plumbing, propane, roof repair and inspection, appliance checks and repairs, and awning repair, plus pre-season and pre-vacation inspections, winterization and emergency help.",  "g": [
    "mobile tech",

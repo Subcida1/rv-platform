@@ -536,28 +536,31 @@
     },
     {
       "n": "Moses RV Repair, LLC",
-      "c": "Munford, TN",
+      "c": "Arlington, TN",
       "p": "(901) 825-8786",
       "u": "https://www.mosesrvrepair.com/",
-      "t": "mobile",
+      "t": "center",
       "e": false,
       "r": false,
-      "d": "Moses RV Repair, LLC provides mobile RV repairs in Munford, TN, by appointment only. Customer reviews on the site describe last-minute RV repairs and the installation of a new awning on a horse trailer. Hours are Monday through Friday, 8:30am to 5:30pm.",
+      "d": "Moses RV Repair, LLC is an RV repair shop at 6055 Airline Road in Arlington, Tennessee. Services include axle and spring repairs, roof replacement, sealing and leak repairs, floor replacement, and air conditioner and furnace replacement and repairs. It also helps with insurance claims and extended warranty repairs.",
       "g": [
-        "mobile tech"
+        "rv repair shop"
       ],
-      "base": "Munford",
+      "base": "Arlington",
       "areas": [],
       "region": null,
-      "spec": null,
+      "spec": "The site no longer mentions mobile service. Call first.",
       "evidence": {
         "checked": "https://www.mosesrvrepair.com/",
-        "phone_quote": "(901) 825-8786",
-        "coverage_quotes": [],
-        "type_quote": "Mobile RV Repairs",
+        "phone_quote": "(901)825-8786",
+        "coverage_quotes": [
+          "Shop Location: 6055 Airline Rd Building B2 Arlington, TN 38002"
+        ],
+        "type_quote": "Shop Location: 6055 Airline Rd Building B2 Arlington, TN 38002",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -647,11 +650,14 @@
       "evidence": {
         "checked": "https://www.crowderrv.com/we-repair-your-travel-trailer-fifth-wheel-rv--service",
         "phone_quote": "423.282.5011",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Service Department | Crowder RV | Johnson City Tennessee"
+        ],
         "type_quote": "Crowder RV Service Department is here to serve your RV needs with a staff of 5 full time technicians, Monday - Friday, 8:00 a.m. - 5:00 p.m.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1141,13 +1147,14 @@
       "spec": null,
       "evidence": {
         "phone_quote": "(618) 387-2229",
-        "type_quote": "We specialize in mobile RV and trailer repair.",
+        "type_quote": "Class A, B and C motorhomes, travel trailers, fifth wheels, toy haulers, pop-ups, camper vans and more — if it rolls and sleeps, we service it in White House.",
         "emergency_quote": null,
         "roadside_quote": "Mobile roadside RV assistance",
         "coverage_quotes": [
-          "We come directly to you in White House, TN and surrounding areas.",
-          "Based at:120 Auxley Ct, White House, TN 37188"
-        ]
+          "We come directly to you in White House, TN and the surrounding areas."
+        ],
+        "checked": "https://lindseyrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1195,9 +1202,8 @@
         "type_quote": "We are excited to help you with your RV in Tennessee or where ever you might be!",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": [
-          "Up And Running RV is located in middle Tennessee, but all our services are mobile!"
-        ]
+        "coverage_quotes": [],
+        "checked": "https://uarrv.com/"
       }
     },
     {
@@ -1224,7 +1230,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "1010 Safari Camp Rd., Lebanon, TN 37090"
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/tennessee/nashville/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1284,7 +1292,7 @@
     {
       "n": "Coyote View RV Park & RV Repair",
       "c": "Union City, TN",
-      "p": "(731) 599-9898",
+      "p": "(731) 446-4514",
       "u": "https://coyoteview.com/",
       "t": "both",
       "e": false,
@@ -1299,13 +1307,15 @@
       "region": "Memphis and the west",
       "spec": "Campground with an on-site and mobile certified RV repair technician",
       "evidence": {
-        "phone_quote": "(731) 599-9898",
+        "phone_quote": "(731) 446-4514",
         "type_quote": "such as the addition of a certified RV repair technician to meet the on- site needs of our guests while providing a mobile RV repair service to the broader community",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Coyote View RV Park 2029 Phebus Lane Union City, TN 38261"
-        ]
+        ],
+        "audited": "2026-12-26",
+        "checked": "https://coyoteview.com/"
       }
     },
     {
@@ -1356,12 +1366,14 @@
       "spec": null,
       "evidence": {
         "phone_quote": "865-804-4708",
-        "type_quote": "Mobile RV repair that comes to you — certified technicians, honest work, fair prices at your campsite, driveway, or storage facility.",
+        "type_quote": "RV repair done right. At your site or in our shop.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Knoxville, Knox County, TN, Blount County, Blount County, TN, Maryville, TN, Sevierville, sevier County, TN & more 50-mile mobile radius"
-        ]
+          "Serving Knoxville and East Tennessee."
+        ],
+        "checked": "https://jenkinsrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1391,7 +1403,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "3332 Wrights Ferry Rd., Louisville, TN 37777"
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/tennessee/knoxville/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1418,7 +1432,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Located off I-40, our Knoxville RV supercenter is the perfect starting point for your adventure."
-        ]
+        ],
+        "checked": "https://www.campersinn.com/knoxville",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1444,7 +1460,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving the Greater Chattanooga region, we travel to campers in need of quality on-site service."
-        ]
+        ],
+        "checked": "https://www.rovinghandyman.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1528,7 +1546,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "9230 HWY 128, SAVANNAH, TN 3372"
-        ]
+        ],
+        "checked": "https://shelbysrv.com/",
+        "audited": "2026-12-26"
       }
     }
   ]

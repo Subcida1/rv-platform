@@ -449,8 +449,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We service all makes and models, including units purchased elsewhere. If you're an RV owner in Connecticut or New England who needs service, you're welcome in our shop."
-        ]
+          "We service all makes and models, including units purchased elsewhere. If you're an RV owner in Connecticut, Massachusetts or anywhere in New England who needs service, you're welcome in our shop."
+        ],
+        "checked": "https://www.longviewrv.com/rv-service",
+        "audited": "2026-12-26"
       },
       "reg": "hartford-ct"
     },
@@ -482,7 +484,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We service and provide warranty work for all brands and models!"
-        ]
+        ],
+        "checked": "https://www.petesrv.com/rv-service",
+        "audited": "2026-12-26"
       },
       "reg": "hartford-ct"
     },
@@ -513,7 +517,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Ray's Automotive has been family owned and operated in the Hopeville section of Waterbury since 1988, and we are I-CAR Gold Class and Platinum certified."
-        ]
+        ],
+        "checked": "https://www.raysautoinc.com/rv-collision-repair-waterbury-ct",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -542,7 +548,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are proud to provide quality service in the Danbury area."
-        ]
+        ],
+        "checked": "https://www.davesrvcenter.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -572,7 +580,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "As the only Winnebago-authorized service dealer in Connecticut, we handle factory warranty work and repairs for Winnebago owners across New England who need a shop they can count on."
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/connecticut/newtown/service",
+        "audited": "2026-12-26"
       },
       "reg": "western-ct"
     },
@@ -603,7 +613,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are conveniently located off Route 15, just outside of Wallingford and have large grounds to store campers and motor-homes of all sizes safely while we repair them."
-        ]
+        ],
+        "checked": "https://countryclubgarage.com/rv-repair/",
+        "audited": "2026-12-26"
       },
       "reg": "southern-ct"
     },
@@ -633,7 +645,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "SERVING ALL OF NEW ENGLAND"
-        ]
+        ],
+        "checked": "https://www.premierrvct.com/",
+        "audited": "2026-12-26"
       },
       "reg": "western-ct"
     },
@@ -663,7 +677,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "208 Flanders Road, Niantic, CT 06357"
-        ]
+        ],
+        "checked": "https://www.a1autollc.com/rv-repair-services.aspx",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -754,7 +770,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "For over 35 years, we have been servicing customers in Canterbury, CT, Plainfield, CT, and Brooklyn, CT, and surrounding areas."
-        ]
+        ],
+        "checked": "https://www.randrgeneralrepair.com/Auto-Repairs/RV-Repairs",
+        "audited": "2026-12-26"
       },
       "reg": "eastern-ct"
     },
@@ -778,13 +796,15 @@
       "region": "Northeast Connecticut",
       "spec": null,
       "evidence": {
-        "phone_quote": "860-414-0088 (8604140088) ervservice@outlook.com",
+        "phone_quote": "860-414-0088",
         "type_quote": "We take pride in offering our customers quality service for all their RV repairs and maintenance needs.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "We offer a wide range of services for all types of RVs."
-        ]
+        ],
+        "checked": "https://ervservice.net/",
+        "audited": "2026-12-26"
       },
       "reg": "eastern-ct"
     },
@@ -813,7 +833,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "P&B Auto Body has been serving Bristol, Farmington, Plainville, Southington, Terryville, Avon, and Simsbury Connecticut and surrounding areas since 1979."
-        ]
+        ],
+        "checked": "http://www.pbautobody.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -842,14 +864,16 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "1623 Wolcott Rd."
-        ]
+        ],
+        "checked": "https://topofthehillrv.com/",
+        "audited": "2026-12-26"
       },
       "reg": "western-ct"
     },
     {
       "n": "Hi-Way Campers",
       "c": "Plainfield, CT",
-      "p": "860-932-2474",
+      "p": "860-564-0141",
       "u": "https://www.hiwaycampers.com/rv-service",
       "t": "center",
       "e": false,
@@ -866,13 +890,15 @@
       "region": "Northeast Connecticut",
       "spec": null,
       "evidence": {
-        "phone_quote": "Sales 860-932-2475 (8609322475) Service 860-932-2474 (8609322474)",
+        "phone_quote": "860-564-0141",
         "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your fifth wheels, travel trailers, toy haulers, and destination trailers stay in great working order for years to come.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Hi-Way Campers is proud to provide quality service to the Connecticut area."
-        ]
+        ],
+        "audited": "2026-12-26",
+        "checked": "https://www.hiwaycampers.com/rv-service"
       },
       "reg": "eastern-ct"
     },
@@ -903,7 +929,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We serve Danbury, CT and White Plains, Middletown and Patterson, NY."
-        ]
+        ],
+        "checked": "https://www.hvrvmedic.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -963,8 +991,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Whether you are in Connecticut or West Chester, we arrive equipped to level, lubricate, and calibrate your lift, ensuring your travel independence remains secure and fully functional during trips."
-        ]
+          "Hudson Automotive’s mobile team comes to your driveway in Danbury when your RV breaks down, won’t start, or has a slide-out stuck."
+        ],
+        "checked": "https://hudson-automotive.com/danbury/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -995,7 +1025,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our service department is staffed with highly trained technicians dedicated to making sure your RV stays in great working order for years to come."
-        ]
+        ],
+        "checked": "https://www.leesautoandrv.com/rv-service",
+        "audited": "2026-12-26"
       },
       "reg": "hartford-ct"
     },
@@ -1025,7 +1057,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Turnpike Motors Auto Body is the premier collision repair center in the New England area for luxury coaches, Class A, Class B, and Class C motorhomes, fifth-wheels, and travel trailers from top manufacturers like Tiffin, Prevost, Entegra, Featherlite, Winnebago, American Coach, and more."
-        ]
+        ],
+        "checked": "https://turnpikemotors.com/rv-repair/",
+        "audited": "2026-12-26"
       },
       "reg": "hartford-ct"
     }

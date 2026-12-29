@@ -224,7 +224,7 @@ window.RV_LISTINGS_IA = [
    "humboldt",
    "britt",
    "bancroft"
-  ],  "region": "Algona, Iowa",  "spec": null,  "reg": "north-ia",  "id": "biz-f257b02b33"
+  ],  "region": "Algona, Iowa",  "spec": null,  "reg": "north-ia",  "seen": "Dec 2026",  "id": "biz-f257b02b33"
  },
  {  "n": "Southwest Wholesale RV",  "c": "Sheldon and northwest Iowa, IA",  "p": "712-324-4218",  "u": "https://www.swrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Southwest Wholesale RV is an RV dealer in Sheldon, Iowa, with a service department that repairs RVs and campers of all types. Customers can call or text, submit an online form describing the problem, or bring the RV in for the shop to inspect. It is open Monday to Friday with Saturday morning hours.",  "g": [
    "rv dealer",
@@ -236,7 +236,7 @@ window.RV_LISTINGS_IA = [
    "primghar",
    "paullina",
    "sibley"
-  ],  "region": "Sheldon, Iowa",  "spec": null,  "reg": "north-ia",  "id": "biz-382cffcfaa"
+  ],  "region": "Sheldon, Iowa",  "spec": null,  "reg": "north-ia",  "seen": "Dec 2026",  "id": "biz-382cffcfaa"
  },
  {  "n": "Tri State Mobile RV Repair",  "c": "George and the Iowa Great Lakes, IA",  "p": "7125782574",  "u": "https://tristatemobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Tri State Mobile RV Repair LLC is a mobile RV repair and inspection service based in George, Iowa, that travels to the customer. It serves residents of Sioux Falls and the Iowa Great Lakes area with a certified and insured technician and inspector, handling minor maintenance through more intricate repairs and mobile RV inspections. It emphasizes quality workmanship, honesty, integrity and transparency.",  "g": [
    "mobile tech",
@@ -249,7 +249,7 @@ window.RV_LISTINGS_IA = [
    "milford",
    "sibley",
    "sheldon"
-  ],  "region": "the Iowa Great Lakes area",  "spec": null,  "reg": "north-ia",  "id": "biz-2e76a76de8"
+  ],  "region": "the Iowa Great Lakes area",  "spec": null,  "reg": "north-ia",  "seen": "Dec 2026",  "id": "biz-2e76a76de8"
  },
  {  "n": "Walker Trailer Sales Inc",  "c": "Nora Springs, IA",  "p": "641-749-2321",  "u": "https://www.walkertrailersales.com/rv-service-department",  "t": "center",  "e": false,  "r": false,  "d": "Walker Trailer Sales is an RV dealership in Nora Springs with its own service department, and it takes in work on motorhomes and trailers whether or not the unit was bought there. The shop covers the fresh water system, awning repair, tow bars and lighting, general roof repair, LP systems, electrical systems, leveling systems and winterizing, and it performs warranty and extended warranty repair. Its service page states plainly that the department is staffed with trained technicians and that the goal is to get a unit in and out of the shop efficiently. Hours are Monday to Friday 8am to 5pm and Saturday 8am to noon, year round.",  "g": [
    "service center",

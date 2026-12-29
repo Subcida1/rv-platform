@@ -341,7 +341,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Litchfield NH"
-        ]
+        ],
+        "checked": "https://www.rvevolution.net/",
+        "audited": "2026-12-26"
       },
       "reg": "southern-nh"
     },
@@ -374,7 +376,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Airstream of New Hampshire is located in Nashua, making us a convenient destination for Airstream owners throughout the state and surrounding areas."
-        ]
+        ],
+        "checked": "https://www.airstreamofnewhampshire.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -407,7 +411,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Rte. 125 RV & Marine's RV service department can fix your camper and get you back to having fun."
-        ]
+        ],
+        "checked": "https://www.theroadiscalling.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -445,7 +451,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Based in Rochester, New Hampshire, we proudly serve RV owners across the Seacoast and Lakes Region."
-        ]
+        ],
+        "checked": "https://repairmyrvnow.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -539,12 +547,14 @@
       "spec": null,
       "evidence": {
         "phone_quote": "603-717-4519",
-        "type_quote": "Trust our experts to provide high-quality repair service for your motorhome or camper.",
+        "type_quote": "At our repair shop, we understand the importance of keeping your motorhome or camper in excellent condition.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "On-Site Service"
-        ]
+        ],
+        "checked": "https://www.allamericanrvnh.com/services-4",
+        "audited": "2026-12-26"
       },
       "reg": "southern-nh"
     },
@@ -579,7 +589,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "27 Dover Road Chichester, NH 03258"
-        ]
+        ],
+        "checked": "https://billsrvserviceinc.com/",
+        "audited": "2026-12-26"
       },
       "reg": "southern-nh"
     },
@@ -615,7 +627,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We handle everything from pre-season de-winterization to post-trip repairs, warranty work, appliance service, and slide-out adjustments."
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/new-hampshire/epsom/service",
+        "audited": "2026-12-26"
       },
       "reg": "southern-nh"
     },
@@ -649,7 +663,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "530 S Stark Hwy, Weare NH 03281"
-        ]
+        ],
+        "checked": "https://www.coldspringsrv.com/",
+        "audited": "2026-12-26"
       },
       "reg": "southern-nh"
     },
@@ -678,12 +694,14 @@
       "spec": null,
       "evidence": {
         "phone_quote": "Outdoor Sports Center 79 Manchester St. Concord, NH 03301 Phone: (603) 228-8600",
-        "type_quote": "General repair, but not mechanical work, is available on all travel trailers and pop-ups-even on motorhomes.",
+        "type_quote": "We like to think we are more than just RV s and Campers for sale in NH. Family-owned, Outdoor Sports Center, Inc. prides itself on delivering quality recreational vehicle products and service.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Outdoor Sports Center 79 Manchester St. Concord, NH 03301 Phone: (603) 228-8600"
-        ]
+        ],
+        "checked": "https://www.outdoorsportscenter.net/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -750,7 +768,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Gorham, NH 03581 (603) 723-4200"
-        ]
+        ],
+        "checked": "https://rvdoctornh.com/",
+        "audited": "2026-12-26"
       },
       "reg": "north-nh"
     },
@@ -785,7 +805,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Currently Located in Plymouth NH"
-        ]
+        ],
+        "checked": "https://www.roadtofreedomrv.com/",
+        "audited": "2026-12-26"
       },
       "reg": "lakes-nh"
     },

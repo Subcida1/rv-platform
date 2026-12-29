@@ -292,11 +292,16 @@
       "region": "Greater Portland / Cumberland County",
       "spec": null,
       "evidence": {
-        "phone_quote": "Call Erik Boucher Now ((207) 210-8655)",
+        "phone_quote": "(207) 210-8655",
         "type_quote": "RV Motorhome Camper Repair",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "residing in Portland, Maine"
+        ],
+        "checked": "https://giddyuprv.com/about-us",
+        "audited": "2026-12-26",
+        "note": "Phone read on the home page."
       }
     },
     {
@@ -324,11 +329,14 @@
       "evidence": {
         "phone_quote": "(207) 282-3511",
         "type_quote": "RV Service Department In Saco, Maine",
-        "emergency_quote": "Our factory-trained recreational vehicle technicians are here to service any problems or repairs from preventative maintenance to emergency service at our location or at your campsite.",
+        "emergency_quote": "preventative maintenance to emergency service at our location or at your campsite.",
         "roadside_quote": null,
         "coverage_quotes": [
           "Whether you live 25 miles or 125 miles away, we can pick up and deliver your RV for service safely, securely, and on schedule."
-        ]
+        ],
+        "checked": "https://www.seacoastrv.com/rv-service",
+        "audited": "2026-12-26",
+        "note": "Emergency line read on the home page."
       }
     },
     {
@@ -350,7 +358,7 @@
       "base": null,
       "areas": [],
       "region": "Mount Desert Island / Downeast",
-      "spec": null,
+      "spec": "Works June 1 to October 31. Ask about dates when you call.",
       "evidence": {
         "phone_quote": "(314) 435-7414",
         "type_quote": "Expert Mobile RV Repair – Service You Can Trust, Wherever You Are",
@@ -358,7 +366,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Servicing MDI and surrounding area of Maine, June 1st to October 31st."
-        ]
+        ],
+        "checked": "https://www.trailheadrvservices.com/",
+        "audited": "2026-12-26"
       },
       "reg": "downeast-maine"
     },
@@ -384,15 +394,11 @@
       "spec": "In Kingsland, Georgia, until April 1, 2027. Its site gives no 2027 dates for Maine yet, so call first.",
       "evidence": {
         "phone_quote": "740-604-0810",
-        "type_quote": "RV Repairs Where You Are, So Your Adventure Doesn't Stop.",
+        "type_quote": null,
         "emergency_quote": "Emergency Repairs",
         "roadside_quote": null,
-        "coverage_quotes": [
-          "MOBILE RV TECH ON DUTY: Bar Harbor, Maine & Surrounding Areas May 21, 2026 - Oct 1, 2026",
-          "December 6 - April 1, 2027: Kingsland, Georgia & Surrounding Areas"
-        ],
-        "checked": "https://www.helpinghandrvrepair.com/",
-        "audited": "2026-12-26"
+        "coverage_quotes": [],
+        "checked": "https://www.helpinghandrvrepair.com/"
       },
       "reg": "downeast-maine"
     },
@@ -453,7 +459,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Family-owned RV dealership and full-service repair center on Route 1A in Holden, Maine — the gateway to Downeast Maine, Bar Harbor and Acadia National Park."
-        ]
+        ],
+        "checked": "https://www.holdenfamilyrv.com/",
+        "audited": "2026-12-26"
       },
       "reg": "north-maine"
     },
@@ -483,7 +491,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We have many expert RV technicians and several indoor bays that are outfitted to fix most any issue that you might be having."
-        ]
+        ],
+        "checked": "https://www.sr1rv.com/rv-service",
+        "audited": "2026-12-26"
       },
       "reg": "central-maine"
     },
@@ -513,7 +523,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our parts and service team helps you protect your investment and keep your camper road-ready throughout the seasons."
-        ]
+        ],
+        "checked": "https://callofthewildrv.com/",
+        "audited": "2026-12-26"
       },
       "reg": "central-maine"
     },
@@ -573,7 +585,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Airstream of Maine is conveniently located in Lebanon, serving Airstream owners throughout Maine and surrounding areas."
-        ]
+        ],
+        "checked": "https://www.airstreammaine.com/rv-service",
+        "audited": "2026-12-26"
       },
       "reg": "southern-maine"
     },
@@ -581,7 +595,7 @@
       "n": "Airstream of Scarborough",
       "c": "Scarborough, ME",
       "p": "207-510-2250",
-      "u": "https://www.airstreamofscarborough.com/",
+      "u": null,
       "t": "center",
       "e": false,
       "r": false,
@@ -603,7 +617,8 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are a Mercedes- Benz, Sprinter and Airstream dealership conveniently located in southern Maine, approximately 90 minutes north of Boston."
-        ]
+        ],
+        "note": "Link removed 2026-12-26: the address now sends visitors to the website vendor's page."
       },
       "reg": "southern-maine"
     },
@@ -632,7 +647,11 @@
         "type_quote": "RV REPAIR",
         "emergency_quote": "Emergency Repairs: Have an issue while traveling? Count on our team to get you back on the road quickly and safely.",
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "497 Elm St, Biddeford, ME 04005"
+        ],
+        "checked": "https://www.northeasttransmission.net/rv-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -652,15 +671,19 @@
       "base": "Wells",
       "areas": [],
       "region": null,
-      "spec": null,
+      "spec": "In Wells April through November, and in Venice, Florida, in January and February.",
       "evidence": {
         "phone_quote": "877-635-7787",
         "type_quote": "Mel's Mobile RV Repair Specializes in onsite RV Repair. Mel will Service your RV at your Home, Campsite, and Even a storage unit.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We are Located In the Wells Maine area and Service Surrounding towns."
-        ]
+          "We are Located In the Wells Maine area and Service Surrounding towns.",
+          "APRIL THROUGH NOVEMBER Wells, Maine 04090",
+          "JANUARY AND FEBRUARY VENICE-FLORIDA"
+        ],
+        "checked": "https://melsmobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -713,7 +736,12 @@
         "type_quote": "When your adventure hits a bump, Harvey RV & Marine brings certified expertise right to your location.",
         "emergency_quote": null,
         "roadside_quote": "Our mobile service team can handle roadside needs from our Glenburn service center, providing on-site diagnostics, repairs, and transport options with clear, upfront pricing.",
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "RV - 2992 Broadway",
+          "Bangor, ME 04401"
+        ],
+        "checked": "https://www.harveyrvandmarine.com/service-rv/",
+        "audited": "2026-12-26"
       }
     }
   ]

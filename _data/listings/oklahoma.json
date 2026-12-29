@@ -344,11 +344,14 @@
       "evidence": {
         "checked": "https://www.aaarvcollisionandservice.com/",
         "phone_quote": "Call (405) 634-1429",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "10519 S. Sunnylane, Oklahoma City, OK 73160"
+        ],
         "type_quote": "Collision repair, service, and restoration.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -701,11 +704,14 @@
       "evidence": {
         "checked": "https://www.bellcampersales.com/safe-travel",
         "phone_quote": "918-333-5333",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "1005 NE Washington Blvd, OK 74006-1218"
+        ],
         "type_quote": "Our certified technicians diagnose and repair your unit fast so you can get back to your adventure.",
         "emergency_quote": "Gates accessible for emergency arrivals",
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {

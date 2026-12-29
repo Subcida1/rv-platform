@@ -339,13 +339,16 @@
       "region": "South Burlington, Burlington and Chittenden County",
       "spec": null,
       "evidence": {
-        "phone_quote": "Service: (802) 213-2947",
+        "phone_quote": "(802) 213-2947",
         "type_quote": "We Service Airstream and Non-Airstream RVs Alike",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "You can also visit our service department in South Burlington, Vermont. We also proudly serve those in Burlington and Chittenden County, Vermont."
-        ]
+          "4016 Williston Road South Burlington, VT 05403"
+        ],
+        "checked": "https://www.airstreamvermont.com/",
+        "audited": "2026-12-26",
+        "note": "Service line read on /rv-service."
       }
     },
     {
@@ -401,7 +404,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our shop in East Montpelier handles both with the same commitment, from warranty work on newer rigs to diagnosing what went wrong on an older one after a hard winter in storage."
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/vermont/east-montpelier/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -455,8 +460,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We provide services in the Northeast Kingdom of Vermont and New Hampshire and the surrounding areas."
-        ]
+          "Vermont and New Hampshire"
+        ],
+        "checked": "https://www.crossroadsmobilerv.com/",
+        "audited": "2026-12-26"
       },
       "reg": "northern-vt"
     },
@@ -503,15 +510,18 @@
       "base": "Swanton",
       "areas": [],
       "region": null,
-      "spec": null,
+      "spec": "Works in Florida in the winter. Ask where they are when you call.",
       "evidence": {
-        "phone_quote": "Call or Text +18024164009",
+        "phone_quote": "(802) 416-4009",
         "type_quote": "We come to you",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Swanton, VT 50 mile radius"
-        ]
+          "Swanton, VT 50 mile radius",
+          "parts of Florida during the winter."
+        ],
+        "checked": "https://upstatervvt.mobileservicepro.com/",
+        "audited": "2026-12-26"
       }
     }
   ]

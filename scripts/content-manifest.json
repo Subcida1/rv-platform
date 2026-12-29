@@ -204,17 +204,13 @@
     "sources": []
   },
   "directory/arkansas.html": {
-    "hash": "9c60836f936158fd",
+    "hash": "b6e3ff5d24119fe9",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/california.html": {
-    "hash": "eb663d01a1a56312",
+    "hash": "4e7da47858491b66",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/colorado.html": {
@@ -242,10 +238,8 @@
     "sources": []
   },
   "directory/georgia.html": {
-    "hash": "2d62921977e48a93",
+    "hash": "f0a280029cb3dc69",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/hawaii.html": {
@@ -254,7 +248,7 @@
     "sources": []
   },
   "directory/idaho.html": {
-    "hash": "1594084b8788cc04",
+    "hash": "078c32b9de655f48",
     "status": "unverified",
     "sources": []
   },
@@ -306,7 +300,7 @@
     "sources": []
   },
   "directory/maine.html": {
-    "hash": "227cb3635cba74af",
+    "hash": "b78fc47d67a86a05",
     "status": "unverified",
     "sources": []
   },
@@ -325,7 +319,7 @@
     "sources": []
   },
   "directory/michigan.html": {
-    "hash": "bdca2a4eaab04002",
+    "hash": "1659321774d7879a",
     "status": "unverified",
     "sources": []
   },
@@ -340,10 +334,8 @@
     "sources": []
   },
   "directory/missouri.html": {
-    "hash": "6204c5db9151c81e",
+    "hash": "073c3b13fea7028b",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/montana.html": {
@@ -385,7 +377,7 @@
     "sources": []
   },
   "directory/newyork.html": {
-    "hash": "93bfb67eacb84846",
+    "hash": "465c394f3dd0ea6d",
     "status": "unverified",
     "sources": []
   },
@@ -402,10 +394,8 @@
     "sources": []
   },
   "directory/ohio.html": {
-    "hash": "f5775269734c156a",
+    "hash": "1ba7bbdf3cbbae7a",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/oklahoma.html": {
@@ -421,10 +411,8 @@
     "sources": []
   },
   "directory/pennsylvania.html": {
-    "hash": "c426dbacc6cdd2fb",
+    "hash": "ed56b9b791863c35",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/rhodeisland.html": {
@@ -449,12 +437,12 @@
     "sources": []
   },
   "directory/tennessee.html": {
-    "hash": "36f8394e8c613531",
+    "hash": "7cb112ea3d817418",
     "status": "unverified",
     "sources": []
   },
   "directory/texas.html": {
-    "hash": "d592da5bcbae4732",
+    "hash": "e0efd1021e46815a",
     "status": "unverified",
     "sources": []
   },
@@ -471,14 +459,12 @@
     "sources": []
   },
   "directory/virginia.html": {
-    "hash": "911c8d03fe258c51",
+    "hash": "d145cc9e86ba7121",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/washington.html": {
-    "hash": "ca1f3ca2acbe7b8c",
+    "hash": "83afbd438ae2fbea",
     "status": "unverified",
     "sources": []
   },
@@ -1325,7 +1311,7 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "60a80de5e5fd322a",
+    "hash": "390e0947e3189d47",
     "status": "unverified",
     "verified_by": "skirting guide: homepage section count matches its links 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,

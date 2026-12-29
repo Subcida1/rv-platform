@@ -1153,7 +1153,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Motorhome and Camper Collision Repair | Champaign, IL"
-        ]
+        ],
+        "checked": "https://www.commercialcollisionchampaign.com/motorhomes-and-campers",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1202,12 +1204,14 @@
       "spec": null,
       "evidence": {
         "phone_quote": "800-729-5419",
-        "type_quote": "We have 17 service bays used strictly for customer orientations, and another 21 bays for service.",
+        "type_quote": "RV Service in Pontiac, Illinois | Pontiac RV",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "15481 East 2000 N Rd Pontiac, IL 61764 800-729-5419 Map & Directions"
-        ]
+          "15481 East 2000 N Rd Pontiac, IL 61764 800-729-5419"
+        ],
+        "checked": "https://www.pontiacrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1235,7 +1239,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving Peoria, IL, and surrounding areas, our certified technicians are dedicated to ensuring your RV is safe, reliable, and ready for your next adventure."
-        ]
+        ],
+        "checked": "https://pros-on-point-services-llc.quoteiq.site/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1264,7 +1270,9 @@
         "roadside_quote": "Electrical and Surge brakes",
         "coverage_quotes": [
           "1273 Sleepy Hollow Rd, Amboy, IL, 61310"
-        ]
+        ],
+        "checked": "https://bentleymobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1335,7 +1343,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "21W 700 North Avenue Glen Ellyn, IL 60137"
-        ]
+        ],
+        "checked": "https://www.artsrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1358,12 +1368,15 @@
       "spec": null,
       "evidence": {
         "phone_quote": "847-437-3421",
-        "type_quote": "Ehrhardt’s is a full service RV and utility trailer repair and service center offering quality utility/cargo trailers, trailer parts, and trailer repairs in Northern Illinois.",
+        "type_quote": "Our service department is staffed with ALL factory trained technicians carrying a full spectrum of certifications from all the appliance and part manufacturers in the RV industry.",
         "emergency_quote": "With both maintenance services and emergency RV repair, we have you covered.",
         "roadside_quote": null,
         "coverage_quotes": [
-          "Come visit our Illinois trailer and RV service center in Des Plaines, IL today – located just minutes from O’Hare Airport, 4 miles from the I-90 & I-294 intersection."
-        ]
+          "776 W. Oakton Street Des Plaines, IL 60018, US"
+        ],
+        "checked": "https://etstrailers.com/service-repair",
+        "audited": "2026-12-26",
+        "note": "Emergency line read on /about."
       }
     },
     {
@@ -1391,7 +1404,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are Illinois's first Victron-Authorized installer and serve the Greater Chicago and Milwaukee areas with Victron-based systems for vans, truck campers, travel trailers, fifth wheels, and Class A, B, and C motorhomes."
-        ]
+        ],
+        "checked": "https://solarvanman.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1419,7 +1434,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Conveniently located just south of Chicago, we serve customers and businesses throughout Northeast Illinois and Northwest Indiana."
-        ]
+        ],
+        "checked": "https://www.land-craft.com/rv-truck-fiberglass",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1447,7 +1464,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our service center is strategically positioned for easy access in the northwestern Chicago suburbs."
-        ]
+        ],
+        "checked": "https://rv.campingworld.com/dealer/wauconda-illinois/rv-service-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1474,7 +1493,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Sugar Grove, IL 60554"
-        ]
+        ],
+        "checked": "https://tommythervmedic.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1501,8 +1522,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Cooper Service, in Orland Park, IL, is the area’s leading auto repair and service shop serving Orland Park, Homer Glen, Mokena, New Lenox, Tinley Park, Frankfort and surrounding areas since 1956."
-        ]
+          "With our affordable brake services for Orland Park and the surrounding areas, you can always drive with confidence, knowing that your vehicle’s most crucial safety feature is operating at an optimal level."
+        ],
+        "checked": "http://cooperservice.com/2023/10/30/visit-cooper-service-in-orland-park-il-for-services-on-your-rv-or-motor-home/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1530,7 +1553,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We serve drivers in Des Plaines, Chicago, Arlington Heights, and Elk Grove Village, Illinois."
-        ]
+        ],
+        "checked": "https://www.transomatic-il.com/rv-repairs.html",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1555,13 +1580,14 @@
       "spec": null,
       "evidence": {
         "phone_quote": "Ph: 618-233-2185",
-        "type_quote": "We do warrantee work and insurance work on any make and model RV, camper or trailer.",
+        "type_quote": "Our experienced team provides service and repair for mowers, trailers, RVs, campers, and outdoor power equipment, helping keep your equipment running safely and reliably.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "3169 Mascoutah AvenueBelleville, IL 62221",
-          "Inspections, slide out repair, awning replacement, Roof maintenance and replacement, electrical and plumbing repair, HVAC service, Winterization."
-        ]
+          "3169 Mascoutah AvenueBelleville, IL 62221"
+        ],
+        "checked": "https://edwardstrailers.com/service/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1591,8 +1617,10 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "2020 Mall Street | Collinsville, IL 62234",
-          "Campers Inn RV of Collinsville, IL, is the RVer’s Trusted Resource for campers living in and visiting the St. Louis area."
-        ]
+          "Campers Inn RV of Collinsville, IL, is Right by You for campers living in and visiting the St. Louis area."
+        ],
+        "checked": "https://www.campersinn.com/collinsville",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1619,12 +1647,10 @@
       "evidence": {
         "phone_quote": "618-349-6978",
         "type_quote": "Whether you're in need of repairs on your current camper, or you're in the market for a new RV, let us be your one-stop shop for all your family's camping needs.",
-        "emergency_quote": "We typically prioritize campgrounds/emergency work during peak season from May through September.",
+        "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": [
-          "11368 Sky Lane Drive, Benton, Illinois 62812, United States",
-          "618 Fix My Rv performs a variety of mobile services to most locations in southern Illinois."
-        ]
+        "coverage_quotes": [],
+        "checked": "https://618fixmyrv.com/"
       }
     },
     {
@@ -1650,11 +1676,10 @@
       "evidence": {
         "phone_quote": "(217) 821-5473 (2178215473)",
         "type_quote": "PARTS - SERVICE - ACCESSORIES",
-        "emergency_quote": "Sunday: ON CALL",
+        "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": [
-          "P.O. Box 582 Effingham, IL 62401, US"
-        ]
+        "coverage_quotes": [],
+        "checked": "https://mobile-rvrepair.com/"
       }
     },
     {
@@ -1685,7 +1710,9 @@
         "coverage_quotes": [
           "1014 West Broadway, Steeleville, IL 62288",
           "Because RVs are heavy, they put more strain on everything, including the engine."
-        ]
+        ],
+        "checked": "https://mevertauto.com/rv-service-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1717,7 +1744,9 @@
         "coverage_quotes": [
           "2 Mills Cart Road Salem, Illinois 62881",
           "From fiberglass and rubber roof repairs to siding, side panels, floors, doors, slide-outs, lighting, and wiring—we handle it all."
-        ]
+        ],
+        "checked": "https://landersauto.com/services/rv-collision-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1742,13 +1771,15 @@
       "spec": null,
       "evidence": {
         "phone_quote": "217.324.3965 (2173243965)",
-        "type_quote": "Our factory-certified technicians handle everything from pre-season boat tune-ups and RV winterization to warranty repairs and custom installations — all at our Litchfield, IL facility.",
+        "type_quote": "Safe hauling starts with a well-maintained trailer — our technicians inspect and service every component.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "903 Old Rte 66 N, Litchfield IL 62056, USA",
           "Victory Lane Outdoors proudly serves customers throughout Litchfield and the greater central Illinois area."
-        ]
+        ],
+        "checked": "https://www.victorylaneoutdoors.com/pages/services",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1773,13 +1804,14 @@
       "spec": null,
       "evidence": {
         "phone_quote": "(833) 386-8696 (833-386-8696)",
-        "type_quote": "Expert Technicians - Our certified RV technicians have deep training and experience with all major RV makes and models.",
+        "type_quote": "And when you're ready for your next trip, our excellent service centers and the nation's largest selection of RV Parts & Accessories are here to make sure you're ready for any trail.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Anna, IL 1450 East Vienna Street Anna, IL 62906",
-          "Service (833) 386-8696"
-        ]
+          "Anna, IL 1450 East Vienna Street Anna, IL 62906"
+        ],
+        "checked": "https://www.funtownrv.com/locations/anna",
+        "audited": "2026-12-26"
       }
     }
   ]

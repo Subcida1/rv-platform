@@ -251,13 +251,17 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "checked": "https://justplaneadventures.com/rv-repairs",
+        "checked": "https://justplaneadventures.com/contact",
         "phone_quote": "CALL OR TEXT RYAN @ 304.703.4477",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "59 Just Plane Adventures Ln, Medley, WV 26710"
+        ],
         "type_quote": "We will come to you for your RV camper repairs",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26",
+        "note": "Phone and service read on /rv-repairs."
       },
       "reg": "highlands-wv"
     },
@@ -386,7 +390,9 @@
         "coverage_quotes": [
           "RV Service in Charleston, WV",
           "Steve & Stacy's Servicenter, 130 Virginia Street West, Charleston, West Virginia 25302, (304) 343-4611"
-        ]
+        ],
+        "checked": "https://www.steveandstacysservicenter.com/services/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -419,7 +425,9 @@
         "coverage_quotes": [
           "13501 Winfield Rd. Winfield, WV 25213",
           "RV Service in Winfield, WV | RV Service and Repair | Burdette Camping Center"
-        ]
+        ],
+        "checked": "https://www.burdettecamping.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -453,7 +461,9 @@
         "coverage_quotes": [
           "506 Mt. Horeb Rd. | Princeton, WV 24739 (304) 487-0495",
           "Service Department | Jennings RV Sales | Princeton West Virginia"
-        ]
+        ],
+        "checked": "https://www.jenningsrvsales.com/service-repair-rvs-dealership--service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -485,7 +495,9 @@
         "coverage_quotes": [
           "3324 Pennsylvania Ave.",
           "​Weirton, WV 26062"
-        ]
+        ],
+        "checked": "http://www.tomsfamilyfunrv.com/home.html",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -514,13 +526,15 @@
       "spec": "NRVIA inspections and mobile RV repair; serves WV, MD, PA and VA.",
       "evidence": {
         "phone_quote": "(304) 616-9830",
-        "type_quote": "We achieve this by offering NRVIA level inspection services, expert consultations, and meticulous maintenance, all tailored to enhance your RV experience.",
-        "emergency_quote": "Emergency service for traveling RVers.",
+        "type_quote": "Contact | Schedule Your RV Service Today — Mission RV Mobile Services",
+        "emergency_quote": "Yes, we help traveling RVers all of the time. We provide emergency service to travelers and will try to fit you into our schedule to get you back on the road.",
         "roadside_quote": null,
         "coverage_quotes": [
-          "We are based in Harpers Ferry, WV, and service the surrounding area in Maryland, Pennsylvania, and Virginia.",
-          "100 Mission Rd, Harpers Ferry, WV 25425"
-        ]
+          "We are based in Harpers Ferry, WV, and service the surrounding area in Maryland, Pennsylvania, and Virginia."
+        ],
+        "checked": "https://www.mission-rv.com/contact",
+        "audited": "2026-12-26",
+        "note": "Emergency line read on /faq."
       }
     },
     {
@@ -548,13 +562,16 @@
       "spec": null,
       "evidence": {
         "phone_quote": "Service (304) 372-1323 (304-372-1323)",
-        "type_quote": "We can help with engine repairs, routine maintenance, towing setups, generator issues, and more.",
+        "type_quote": "If you’re looking for repairs or service for your RV in New York, Pennsylvania, New Jersey, Ohio, West Virginia, or Maryland – then we’re the place for you.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Meyer's RV Superstore is located at 1350 Ripley Rd, Ripley, WV 25271.",
           "134 Bullfrog Rd. Ripley, WV 25271"
-        ]
+        ],
+        "checked": "https://www.meyersrvsuperstores.com/ripley-wv",
+        "audited": "2026-12-26",
+        "note": "Service line read on /rv-service."
       }
     },
     {
@@ -583,7 +600,9 @@
         "coverage_quotes": [
           "we are delighted to present a comprehensive service center ready to assist you with any repairs or maintenance your trailer may require",
           "75 Brownstone Drive, Vienna, WV 26105"
-        ]
+        ],
+        "checked": "https://www.mountaineertrailers.com/services/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -613,7 +632,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "500 Rayon Dr. Parkersburg, WV 26101"
-        ]
+        ],
+        "checked": "https://cherokeervsuperstore.com/service-parts-repair-shop-hours-open-parkersburg/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -641,7 +662,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Central West Virginia"
-        ]
+        ],
+        "checked": "https://gmobilervservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {

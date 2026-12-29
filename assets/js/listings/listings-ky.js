@@ -89,11 +89,11 @@ window.RV_LISTINGS_KY = [
  },
  {  "n": "i75 RV",  "c": "Florence, KY",  "p": "859-392-0439",  "u": "http://www.i75rv.com/",  "t": "center",  "e": false,  "r": false,  "d": "i75 RV is a full-service RV repair shop in Florence. It offers roof repair and resealing, brakes and bearing replacement, all 12-volt and 120-volt electrical repair, awning hardware repair and replacement, LP repairs and installations, appliance repair and replacement, window and windshield replacement and RV air conditioning repair, and works with insurance companies on repairs.",  "g": [
    "service center"
-  ],  "base": "florence",  "areas": [],  "region": null,  "spec": null,  "reg": "louisville-ky",  "id": "biz-9321312887"
+  ],  "base": "florence",  "areas": [],  "region": null,  "spec": null,  "reg": "louisville-ky",  "seen": "Dec 2026",  "id": "biz-9321312887"
  },
  {  "n": "RV PhD Mobile RV Services LLC",  "c": "Richmond, KY",  "p": "(859) 582-9702",  "u": "https://www.rvphd.com/contact",  "t": "mobile",  "e": false,  "r": false,  "d": "RV PhD Mobile RV Services is a mobile RV service based in Richmond that comes to the customer's location and also offers on-site service by appointment. It lists inspections, leak detection and repair, roof sealing and preventative maintenance, winterization and de-winterization, electrical diagnostics and repair, plumbing services, generator service and repair, jack systems and leveling, slide repair, flooring repair, air conditioners and warranty and insurance jobs.",  "g": [
    "mobile tech"
-  ],  "base": "richmond",  "areas": [],  "region": null,  "spec": null,  "reg": "bluegrass-ky",  "id": "biz-22ea52bce0"
+  ],  "base": "richmond",  "areas": [],  "region": null,  "spec": null,  "reg": "bluegrass-ky",  "seen": "Dec 2026",  "id": "biz-22ea52bce0"
  },
  {  "n": "Blue Compass RV Lexington",  "c": "Georgetown, KY",  "p": "(859) 299-8386",  "u": "https://www.bluecompassrv.com/locations/kentucky/lexington/service",  "t": "center",  "e": false,  "r": false,  "d": "Blue Compass RV Lexington is a full-service RV dealership and service center at 3034 Paris Pike in Georgetown, just north of Lexington off I-75. Its certified technicians handle cooling system maintenance, roof reseals, full electrical diagnostics, generator work and slide-out repairs, and offer engine and transmission diagnostics, chassis service and collision repair and body work. Every RV that comes through the service bay gets a free multi-point inspection, and the shop serves customers whether or not they bought the RV there.",  "g": [
    "service center"
@@ -144,25 +144,25 @@ window.RV_LISTINGS_KY = [
    "mobile tech",
    "inspections",
    "repair"
-  ],  "base": "georgetown",  "areas": [],  "region": "Bluegrass",  "spec": "Mobile RV repair, inspections and maintenance",  "reg": "bluegrass-ky",  "id": "biz-3edc0952f0"
+  ],  "base": "georgetown",  "areas": [],  "region": "Bluegrass",  "spec": "Mobile RV repair, inspections and maintenance",  "reg": "bluegrass-ky",  "seen": "Dec 2026",  "id": "biz-3edc0952f0"
  },
  {  "n": "Asher Luxury RV Repair & Detailing",  "c": "Danville, KY",  "p": "859-325-5868",  "u": "https://www.asherluxuryrv.com/blank",  "t": "center",  "e": false,  "r": false,  "d": "Asher Luxury RV Repair & Detailing is an RV repair shop at 1921 Quirks Run Road in Danville, Kentucky. It offers diagnostics and repair, motorhome inspections, engine service, mobile oil changes, Oasis/AquaHot/HydroHot service, tire replacement, roof inspection and winterizing/de-winterizing, and describes itself as a repair shop delivering transparent, fairly priced work to RVers across Kentucky.",  "g": [
    "repair shop",
    "detailing",
    "chassis"
-  ],  "base": "danville",  "areas": [],  "region": "Bluegrass",  "spec": "RV repair shop (engine, appliances, roof, winterizing)",  "reg": "bluegrass-ky",  "id": "biz-cab2597abd"
+  ],  "base": "danville",  "areas": [],  "region": "Bluegrass",  "spec": "RV repair shop (engine, appliances, roof, winterizing)",  "reg": "bluegrass-ky",  "seen": "Dec 2026",  "id": "biz-cab2597abd"
  },
  {  "n": "Camping World RV Service - Georgetown",  "c": "Georgetown, KY",  "p": "(877) 870-0342",  "u": "https://rv.campingworld.com/dealer/georgetown-kentucky/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World RV Service - Georgetown is the service location of the national Camping World chain at 151 Wahland Hall Path in Georgetown, Kentucky. It provides diagnostics, repairs, routine maintenance, OE and extended warranty work, oil and fluid changes, winterization and de-winterization, roof repairs, propane/LP service and inspections for all RV types, with a parts and accessories store on site.",  "g": [
    "service center",
    "chain"
-  ],  "base": "georgetown",  "areas": [],  "region": "Bluegrass",  "spec": "RV service center (national chain, local shop)",  "reg": "bluegrass-ky",  "id": "biz-6999f6251e"
+  ],  "base": "georgetown",  "areas": [],  "region": "Bluegrass",  "spec": "RV service center (national chain, local shop)",  "reg": "bluegrass-ky",  "seen": "Dec 2026",  "id": "biz-6999f6251e"
  },
  {  "n": "Midwest Campside RV Repair",  "c": "Louisville, KY",  "p": "216-219-6659",  "u": "https://www.midwestcampsidervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Midwest Campside RV Repair is a mobile RV repair, inspection and maintenance outfit whose current location is listed as Louisville, Kentucky (Shepherdsville). It performs RV repairs, certified pre-purchase inspections, seal lubrication, winterization and roof cleaning, and travels to customers at campgrounds, rest stops and other locations; it lists an emergency-only contact number.",  "g": [
    "mobile tech",
    "inspections"
   ],  "base": "louisville",  "areas": [
    "shepherdsville"
-  ],  "region": "Louisville Metro",  "spec": "Mobile RV repair, inspection and maintenance",  "reg": "louisville-ky",  "id": "biz-37b4f3b63f"
+  ],  "region": "Louisville Metro",  "spec": "Mobile RV repair, inspection and maintenance",  "reg": "louisville-ky",  "seen": "Dec 2026",  "id": "biz-37b4f3b63f"
  },
  {  "n": "A May Services LLC",  "c": "Elizabethtown, KY",  "p": "(270) 401-1920",  "u": "https://www.amayservicesllc.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "A May Service LLC is a veteran-owned and operated mobile RV maintenance company based in Elizabethtown, Kentucky, that comes to the customer. It offers RV winterization (with a free spring dewinterization) and mobile preventive maintenance for all types of RVs.",  "g": [
    "mobile tech",

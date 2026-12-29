@@ -148,7 +148,8 @@
     "Wisconsin Dells": "west-wi",
     "Portage": "west-wi",
     "Hudson": "west-wi",
-    "River Falls": "west-wi"
+    "River Falls": "west-wi",
+    "Baldwin": "west-wi"
   },
   "listings": [
     {
@@ -994,7 +995,9 @@
         "coverage_quotes": [
           "Hanna Trailer Supply offers top-tier RV repairs and inspections in Southeastern Wisconsin. Our certified pros handle all makes and models in one stop.",
           "A leader in trailer sales for brands like Triton and CargoMate, Hanna Trailer Supply offers complete trailer repair and inspection services across Milwaukee and Chicagoland."
-        ]
+        ],
+        "checked": "https://www.hannarv.com/MilwaukeeTrailerSupply/ServicesMilwaukeeTrailerSupply",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1024,7 +1027,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "From roofs and appliances to slide-outs and awnings, we are here to help you with all your service needs."
-        ]
+        ],
+        "checked": "https://www.prosserrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1053,7 +1058,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Mobile RV Repair is offered at campgrounds, private land, and homes."
-        ]
+        ],
+        "checked": "https://www.markquartrvburlington.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1083,7 +1090,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving Wisconsin and Northern Illinois, within 50 miles of Chicago and Milwaukee"
-        ]
+        ],
+        "checked": "https://www.dehaanrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1112,7 +1121,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We offer mobile RV repairs in Waterford, WI, and within a 25-mile radius surrounding area, excluding Illinois."
-        ]
+        ],
+        "checked": "https://anewleafrvtech.com/contact",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1179,30 +1190,34 @@
     },
     {
       "n": "K and R Mobile RV Repair, LLC",
-      "c": "South central Wisconsin, WI",
+      "c": "Baldwin, WI",
       "p": "608-547-4494",
       "u": "https://krmobilervrepair.com/",
       "t": "mobile",
       "e": false,
       "r": false,
-      "d": "K and R Mobile RV Repair, LLC is a mobile RV repair and maintenance business in Wisconsin. Its operator, who has camped for over 45 years, offers on-site maintenance and repair including parts replacement (from fuses to air conditioners). The website is a work in progress and does not publish a street address, so the base place is unconfirmed; the phone number is published on the site.",
+      "d": "K and R Mobile RV Repair, LLC is a mobile RV repair and maintenance business in Wisconsin. Its operator, who has camped for over 45 years, offers on-site maintenance and repair including parts replacement (from fuses to air conditioners). The site gives an address in Baldwin and says it changes as they travel, so call first.",
       "g": [
         "mobile tech",
         "maintenance",
         "parts"
       ],
-      "base": null,
+      "base": "Baldwin",
       "areas": [],
-      "region": "Wisconsin",
-      "spec": "Mobile RV repair and maintenance",
+      "region": "Eau Claire and the west",
+      "spec": "Travels, and its address changes. Call first. Mobile RV repair and maintenance",
       "evidence": {
-        "phone_quote": "Call us at 608-547-4494 to schedule an appointment.",
-        "type_quote": "From maintenance to repair, call me to assist with your RV issues.",
+        "phone_quote": "608-547-4494",
+        "type_quote": "Copyright © 2024 K and R Mobile RV Repair, llc - All Rights Reserved.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
-      },
-      "reg": "south-central-wi"
+        "coverage_quotes": [
+          "Our address changes as we continue our travels, so call first before showing up!",
+          "1820 Wooden Shoe Court, Baldwin, Wisconsin 54002"
+        ],
+        "checked": "https://krmobilervrepair.com/contact-us",
+        "audited": "2026-12-26"
+      }
     },
     {
       "n": "Bayside Outdoors",
@@ -1229,7 +1244,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are proud to provide the highest quality service in the Green Bay area."
-        ]
+        ],
+        "checked": "https://www.baysideoutdoorsgb.com/service-repair-rvs-powersports-boats-dealership--service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1257,7 +1274,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Whether you need routine camper maintenance or more extensive repairs, our skilled technicians have you covered."
-        ]
+        ],
+        "checked": "https://www.markquartrvappleton.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1283,13 +1302,15 @@
       "region": "Fond du Lac and Manitowoc",
       "spec": "RV service and repair centers in Fond du Lac and near Manitowoc",
       "evidence": {
-        "phone_quote": "To reach our location in Fond Du Lac location at (920) 933-5545 ((920)%20933-5545), or reach our Manitowoc, Wisconsin, call (920) 726-2267 ((920)%20726-2267).",
+        "phone_quote": "location in Fond Du Lac location at (920) 933-5545",
         "type_quote": "Our locations in Fond Du Lac and Manitowoc, Wisconsin both offer amazing on-site repair centers, equipped to handle even your toughest RV repairs and maintenance.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Visit our Fond Du Lac or Manitowoc, Wisconsin locations for expert RV maintenance and repairs by our skilled technicians."
-        ]
+        ],
+        "checked": "https://www.schieksrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1353,7 +1374,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Chippewa Valley Outdoors is proud to provide quality service to the areas of Eau Claire, Minneapolis, Stanley and Ladysmith."
-        ]
+        ],
+        "checked": "https://www.chippewavalleyoutdoors.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1381,9 +1404,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "COUNTRY RV is Northern Wisconsin's trusted full-service dealership, where creating relationships is the priority.",
           "Our staff each have decades of experience, they are on site every day (even Saturday) and provide mobile service."
-        ]
+        ],
+        "checked": "https://countryrvwi.com/rv_parts.php",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1406,13 +1430,15 @@
       "region": "Northwest Wisconsin",
       "spec": "RV repair and maintenance shop with mobile service within a 10 mile radius",
       "evidence": {
-        "phone_quote": "Phone - (715) 822-8714 (1-715-822-8714)",
+        "phone_quote": "Phone - (715) 822-8714",
         "type_quote": "At Wisco RV & Marine, we provide reliable RV and camper repair backed by decades of hands-on experience.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Mobile service calls are available within a 10-mile radius for winterization or general RV service needs (excluding chassis work)."
-        ]
+        ],
+        "checked": "https://www.wiscorvandmarine.com/blank-1",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1440,7 +1466,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We specialize in towable recreational vehicles such as travel trailers, fifth wheels, park trailers, and truck campers."
-        ]
+        ],
+        "checked": "https://www.dnlrec.com/rv-service-wisconsin-rapids/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1468,7 +1496,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are a small town dealership offering competitive prices and knowledgeable service."
-        ]
+        ],
+        "checked": "https://www.heritagerv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1491,7 +1521,7 @@
         "Baraboo"
       ],
       "region": "Sauk County",
-      "spec": "Mobile RV repair, maintenance and certified inspections",
+      "spec": "The owner plans to travel the country. Ask where they are when you call.",
       "evidence": {
         "phone_quote": "608.393.3911",
         "type_quote": "Rolling Horizons is happy to help with your RV repair needs: plumbing, electrical, gas, solar, appliances, and more.",
@@ -1499,7 +1529,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Are you in the market for a new RV or camper? Rolling Horizons offers certified inspections to help give you peace of mind before making your new purchase."
-        ]
+        ],
+        "checked": "https://www.rollinghorizonsrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {

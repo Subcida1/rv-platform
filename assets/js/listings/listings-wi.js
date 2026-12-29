@@ -196,7 +196,7 @@ window.RV_LISTINGS_WI = [
    "parts",
    "appliances",
    "chassis"
-  ],  "base": "oak creek",  "areas": [],  "region": "Milwaukee metro",  "spec": "RV service center and full-service trailer department (coach, chassis, body, appliances)",  "reg": "southeast-wi",  "id": "biz-0eb907d746"
+  ],  "base": "oak creek",  "areas": [],  "region": "Milwaukee metro",  "spec": "RV service center and full-service trailer department (coach, chassis, body, appliances)",  "reg": "southeast-wi",  "seen": "Dec 2026",  "id": "biz-0eb907d746"
  },
  {  "n": "Prosser's Premium RV Outlet",  "c": "Sturtevant, WI",  "p": "262-898-2610",  "u": "https://www.prosserrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Prosser's Premium RV Outlet is an RV dealer with a service department at 13815 Leetsbir Rd in Sturtevant, Wisconsin. Its RV service handles roofs, appliances, slide-outs and awnings, offers RV sanitization and antimicrobial interior treatment, and honors warranty work on units it has sold. It does not perform chassis work on motor vehicles.",  "g": [
    "rv dealer",
@@ -204,14 +204,14 @@ window.RV_LISTINGS_WI = [
    "roof",
    "appliances",
    "slide-outs"
-  ],  "base": "sturtevant",  "areas": [],  "region": "Racine County",  "spec": "RV service and repair (roofs, appliances, slide-outs, awnings; no chassis work)",  "reg": "southeast-wi",  "id": "biz-ecd6fdd3bb"
+  ],  "base": "sturtevant",  "areas": [],  "region": "Racine County",  "spec": "RV service and repair (roofs, appliances, slide-outs, awnings; no chassis work)",  "reg": "southeast-wi",  "seen": "Dec 2026",  "id": "biz-ecd6fdd3bb"
  },
  {  "n": "Markquart RV - Burlington",  "c": "Burlington, WI",  "p": "262-539-3600",  "u": "https://www.markquartrvburlington.com/rv-service",  "t": "both",  "e": false,  "r": false,  "d": "Markquart RV - Burlington is an RV dealership with a service center at 5712 392nd Ave in Burlington, Wisconsin. Its RVTI-trained, manufacturer-trained technicians service travel trailers, fifth wheels and toy haulers, doing routine maintenance, warranty work and major repairs, and it offers mobile RV repair at campgrounds, private land and homes. It does not complete engine or chassis work on motorized RVs and refers that out.",  "g": [
    "rv dealer",
    "service department",
    "mobile",
    "warranty"
-  ],  "base": "burlington",  "areas": [],  "region": "Racine/Walworth counties",  "spec": "RV service center for towables plus mobile RV repair (no motorized engine/chassis work)",  "reg": "southeast-wi",  "id": "biz-88090c0ab1"
+  ],  "base": "burlington",  "areas": [],  "region": "Racine/Walworth counties",  "spec": "RV service center for towables plus mobile RV repair (no motorized engine/chassis work)",  "reg": "southeast-wi",  "seen": "Dec 2026",  "id": "biz-88090c0ab1"
  },
  {  "n": "DeHaan RV Center",  "c": "Elkhorn, WI",  "p": "(262) 723-2260",  "u": "https://www.dehaanrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "DeHaan RV Center is a family-owned RV dealership at 9 Deere Road in Elkhorn, Wisconsin, serving Wisconsin and northern Illinois within 50 miles of Chicago and Milwaukee. Alongside sales and rentals of motorhomes, travel trailers, fifth wheels and toy haulers, it runs a service department staffed by factory-trained technicians for RV appliances, plumbing and electrical work and works with all major manufacturers and insurance companies.",  "g": [
    "rv dealer",
@@ -219,14 +219,14 @@ window.RV_LISTINGS_WI = [
    "appliances",
    "plumbing",
    "electrical"
-  ],  "base": "elkhorn",  "areas": [],  "region": "Walworth County",  "spec": "RV dealer service department (appliances, plumbing, electrical)",  "reg": "southeast-wi",  "id": "biz-2065295c86"
+  ],  "base": "elkhorn",  "areas": [],  "region": "Walworth County",  "spec": "RV dealer service department (appliances, plumbing, electrical)",  "reg": "southeast-wi",  "seen": "Dec 2026",  "id": "biz-2065295c86"
  },
  {  "n": "A New Leaf RV Tech",  "c": "Waterford, WI",  "p": "(262) 278-0129",  "u": "https://anewleafrvtech.com/contact",  "t": "mobile",  "e": false,  "r": false,  "d": "A New Leaf RV Tech is a family-owned mobile RV repair business based at 107 N 5th St in Waterford, Wisconsin. It performs on-site RV and camper repairs and maintenance  -  appliances, electrical, plumbing, water heaters, leveling systems, HVAC, refrigeration, winterization and preventive maintenance  -  within a 25-mile radius of Waterford (Wisconsin only, excluding Illinois). It states it does not offer emergency services or weekend service, and some larger structural repairs may need a service center.",  "g": [
    "mobile tech",
    "appliances",
    "hvac",
    "winterization"
-  ],  "base": "waterford",  "areas": [],  "region": "Racine County",  "spec": "Mobile RV repair and maintenance (25-mile radius of Waterford)",  "reg": "southeast-wi",  "id": "biz-f5574fa79d"
+  ],  "base": "waterford",  "areas": [],  "region": "Racine County",  "spec": "Mobile RV repair and maintenance (25-mile radius of Waterford)",  "reg": "southeast-wi",  "seen": "Dec 2026",  "id": "biz-f5574fa79d"
  },
  {  "n": "Camping World RV Service - Sturtevant",  "c": "Sturtevant, WI",  "p": "(888) 262-4923",  "u": "https://rv.campingworld.com/dealer/sturtevant-wisconsin/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World RV Service - Sturtevant is the local service location of the national Camping World chain at 390 South Sylvania Avenue in Sturtevant, Wisconsin, just off I-94 Exit 334. It provides diagnostics, repairs, routine maintenance, OE and extended warranty work, oil and fluid changes, winterization/de-winterization, RV detailing, and free 22-point inspections and collision estimates, with a 45-point inspection covering inverter/converter, electrical outlets, generators, plumbing, LP systems and appliances. The site also has parts, propane/LP gas, RV sales and a collision center.",  "g": [
    "service center",
@@ -244,23 +244,23 @@ window.RV_LISTINGS_WI = [
    "parts"
   ],  "base": "deforest",  "areas": [],  "region": "Madison area",  "spec": "RV service center (national chain, local shop)",  "reg": "south-central-wi",  "id": "biz-116e7afae6"
  },
- {  "n": "K and R Mobile RV Repair, LLC",  "c": "South central Wisconsin, WI",  "p": "608-547-4494",  "u": "https://krmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "K and R Mobile RV Repair, LLC is a mobile RV repair and maintenance business in Wisconsin. Its operator, who has camped for over 45 years, offers on-site maintenance and repair including parts replacement (from fuses to air conditioners). The website is a work in progress and does not publish a street address, so the base place is unconfirmed; the phone number is published on the site.",  "g": [
+ {  "n": "K and R Mobile RV Repair, LLC",  "c": "Baldwin, WI",  "p": "608-547-4494",  "u": "https://krmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "K and R Mobile RV Repair, LLC is a mobile RV repair and maintenance business in Wisconsin. Its operator, who has camped for over 45 years, offers on-site maintenance and repair including parts replacement (from fuses to air conditioners). The site gives an address in Baldwin and says it changes as they travel, so call first.",  "g": [
    "mobile tech",
    "maintenance",
    "parts"
-  ],  "base": null,  "areas": [],  "region": "Wisconsin",  "spec": "Mobile RV repair and maintenance",  "reg": "south-central-wi",  "id": "biz-adc8975888"
+  ],  "base": "baldwin",  "areas": [],  "region": "Eau Claire and the west",  "spec": "Travels, and its address changes. Call first. Mobile RV repair and maintenance",  "reg": "west-wi",  "seen": "Dec 2026",  "id": "biz-eebbe07fb9"
  },
  {  "n": "Bayside Outdoors",  "c": "Green Bay, WI",  "p": "(920) 661-9500",  "u": "https://www.baysideoutdoorsgb.com/service-repair-rvs-powersports-boats-dealership--service",  "t": "center",  "e": false,  "r": false,  "d": "Bayside Outdoors is an RV, boat and powersports dealer in Green Bay, Wisconsin with a dedicated service department. Its trained technicians service RV brands including Shasta RV, Lance, NuCamp and InTech RV alongside marine products, and the shop keeps customers in and out of the service bay efficiently. It provides service in the Green Bay area.",  "g": [
    "rv dealer",
    "service department",
    "rv repair"
-  ],  "base": "green bay",  "areas": [],  "region": "Green Bay area",  "spec": "RV service department at an RV, boat and powersports dealership",  "reg": "northeast-wi",  "id": "biz-d1da4fa4eb"
+  ],  "base": "green bay",  "areas": [],  "region": "Green Bay area",  "spec": "RV service department at an RV, boat and powersports dealership",  "reg": "northeast-wi",  "seen": "Dec 2026",  "id": "biz-d1da4fa4eb"
  },
  {  "n": "Markquart RV Appleton",  "c": "Appleton, WI",  "p": "(920) 757-6112",  "u": "https://www.markquartrvappleton.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Markquart RV Appleton is an RV dealer at 2100 N. McCarthy Rd. in Appleton, Wisconsin with a service department for campers and motorhomes. Its RVTI certified technicians handle routine camper maintenance and more extensive repairs for travel trailers, fifth wheels, toy haulers and pop up campers. The location does not complete chassis work on motorized RVs but can refer customers to a maintenance center that does.",  "g": [
    "rv dealer",
    "service department",
    "rv repair"
-  ],  "base": "appleton",  "areas": [],  "region": "Fox Valley",  "spec": "RV service department for towables and campers (no chassis work)",  "reg": "northeast-wi",  "id": "biz-759eb2f2d7"
+  ],  "base": "appleton",  "areas": [],  "region": "Fox Valley",  "spec": "RV service department for towables and campers (no chassis work)",  "reg": "northeast-wi",  "seen": "Dec 2026",  "id": "biz-759eb2f2d7"
  },
  {  "n": "Schieks RV",  "c": "Fond du Lac, WI",  "p": "920-933-5545",  "u": "https://www.schieksrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Schieks RV is an RV dealer with on-site repair centers at 465 S Pioneer Rd in Fond du Lac, Wisconsin and at 8010 County Rd CR in Newton near Manitowoc. Its RV service departments handle maintenance and repairs for fifth wheels, toy haulers and travel trailers, with on-site parts departments to source replacement parts. Customers can schedule service by phone or web form.",  "g": [
    "rv dealer",
@@ -270,7 +270,7 @@ window.RV_LISTINGS_WI = [
   ],  "base": "fond du lac",  "areas": [
    "manitowoc",
    "newton"
-  ],  "region": "Fond du Lac and Manitowoc",  "spec": "RV service and repair centers in Fond du Lac and near Manitowoc",  "reg": "northeast-wi",  "id": "biz-b99074a2ec"
+  ],  "region": "Fond du Lac and Manitowoc",  "spec": "RV service and repair centers in Fond du Lac and near Manitowoc",  "reg": "northeast-wi",  "seen": "Dec 2026",  "id": "biz-b99074a2ec"
  },
  {  "n": "MC RV Service",  "c": "Two Rivers, WI",  "p": "920-905-2800",  "u": "https://mcrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "MC RV Service is a mobile RV maintenance, repair and inspection business based at 3208 Mishicot Rd in Two Rivers, Wisconsin. It specializes in RV maintenance, repairs and inspections and comes to the customer at a campground or driveway, with a travel radius that reaches the Manitowoc and Sheboygan area. The business states that it aims to be available around the clock for unforeseen incidents.",  "g": [
    "mobile rv",
@@ -290,33 +290,33 @@ window.RV_LISTINGS_WI = [
    "eau claire",
    "stanley",
    "ladysmith"
-  ],  "region": "Chippewa Valley",  "spec": "RV service department for towables and campers",  "reg": "west-wi",  "id": "biz-f18364b65b"
+  ],  "region": "Chippewa Valley",  "spec": "RV service department for towables and campers",  "reg": "west-wi",  "seen": "Dec 2026",  "id": "biz-f18364b65b"
  },
  {  "n": "Country RV",  "c": "Chippewa Falls, WI",  "p": "715-288-6996",  "u": "https://countryrvwi.com/rv_parts.php",  "t": "both",  "e": false,  "r": false,  "d": "Country RV is a full service RV dealership at 12665 County Hwy B north of Chippewa Falls, Wisconsin. Its service department has a 10 bay shop and repair facility, provides mobile service, winterizing by the blow out method, fifth wheel hitch installation and LP filling service for all size tanks and motorhomes. The parts department stocks and special orders RV parts and accessories.",  "g": [
    "rv dealer",
    "service department",
    "mobile rv",
    "parts"
-  ],  "base": "chippewa falls",  "areas": [],  "region": "Chippewa Valley",  "spec": "RV dealer with a 10 bay service shop and mobile RV service",  "reg": "west-wi",  "id": "biz-3df62ff657"
+  ],  "base": "chippewa falls",  "areas": [],  "region": "Chippewa Valley",  "spec": "RV dealer with a 10 bay service shop and mobile RV service",  "reg": "west-wi",  "seen": "Dec 2026",  "id": "biz-3df62ff657"
  },
  {  "n": "Wisco RV & Marine",  "c": "Cumberland, WI",  "p": "(715) 822-8714",  "u": "https://www.wiscorvandmarine.com/blank-1",  "t": "both",  "e": false,  "r": false,  "d": "Wisco RV & Marine is an RV and marine repair business at 2236 US-63 N in Cumberland, Wisconsin. It provides RV and camper repair covering roof, seal and exterior repairs, appliance and system repair for refrigerators, furnaces, water heaters, air conditioners and electrical systems, plus routine maintenance and winterization. Mobile service calls are available within a 10 mile radius for winterization or general RV service needs, excluding chassis work.",  "g": [
    "rv repair",
    "mobile rv",
    "appliances",
    "roof"
-  ],  "base": "cumberland",  "areas": [],  "region": "Northwest Wisconsin",  "spec": "RV repair and maintenance shop with mobile service within a 10 mile radius",  "reg": "west-wi",  "id": "biz-9a99955f65"
+  ],  "base": "cumberland",  "areas": [],  "region": "Northwest Wisconsin",  "spec": "RV repair and maintenance shop with mobile service within a 10 mile radius",  "reg": "west-wi",  "seen": "Dec 2026",  "id": "biz-9a99955f65"
  },
  {  "n": "DNL Recreation",  "c": "Wisconsin Rapids, WI",  "p": "715-424-2526",  "u": "https://www.dnlrec.com/rv-service-wisconsin-rapids/",  "t": "center",  "e": false,  "r": false,  "d": "DNL Recreation is an RV dealer at 3731 8th Street South in Wisconsin Rapids, Wisconsin with a service department. It specializes in towable recreational vehicles such as travel trailers, fifth wheels, park trailers and truck campers and performs winterization and de-winterization, roof and caulking inspection, appliance service repair, brake adjustments, collision repair and restoration and repair from water intrusion. Service is open to customers even if they did not buy from the dealership.",  "g": [
    "rv dealer",
    "service department",
    "rv repair"
-  ],  "base": "wisconsin rapids",  "areas": [],  "region": "Central Wisconsin",  "spec": "RV dealer service department for towables",  "reg": "central-wi",  "id": "biz-040edc461a"
+  ],  "base": "wisconsin rapids",  "areas": [],  "region": "Central Wisconsin",  "spec": "RV dealer service department for towables",  "reg": "central-wi",  "seen": "Dec 2026",  "id": "biz-040edc461a"
  },
  {  "n": "Heritage RV",  "c": "Tomahawk, WI",  "p": "715.436.5120",  "u": "https://www.heritagerv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Heritage RV is an RV dealership at 1227 N Fourth St in Tomahawk, Wisconsin. It is a Roadtrek Class B motorhome dealer and also sells Thor Motor Coach brands, and it employs a factory trained service technician who returns annually for factory conducted product update training. The dealership states that buying at Heritage RV includes professional service so a motorhome gives years of dependable use.",  "g": [
    "rv dealer",
    "service department",
    "rv repair"
-  ],  "base": "tomahawk",  "areas": [],  "region": "North Central Wisconsin",  "spec": "RV dealer with a factory trained service technician",  "reg": "northwoods-wi",  "id": "biz-37871f2eba"
+  ],  "base": "tomahawk",  "areas": [],  "region": "North Central Wisconsin",  "spec": "RV dealer with a factory trained service technician",  "reg": "northwoods-wi",  "seen": "Dec 2026",  "id": "biz-37871f2eba"
  },
  {  "n": "Rolling Horizons RV",  "c": "Reedsburg, WI",  "p": "608.393.3911",  "u": "https://www.rollinghorizonsrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Rolling Horizons RV is a mobile RV repair, maintenance and inspection business at E7989A Swan Court in Reedsburg, Wisconsin. It handles RV repair needs including plumbing, electrical, gas, solar and appliances, performs preventative maintenance, and offers certified inspections for buyers of new RVs or campers. The owner is a certified RV Technician with over 30 years of contractor experience.",  "g": [
    "mobile rv",
@@ -325,7 +325,7 @@ window.RV_LISTINGS_WI = [
   ],  "base": "reedsburg",  "areas": [
    "wisconsin dells",
    "baraboo"
-  ],  "region": "Sauk County",  "spec": "Mobile RV repair, maintenance and certified inspections",  "reg": "south-central-wi",  "id": "biz-2807adf865"
+  ],  "region": "Sauk County",  "spec": "The owner plans to travel the country. Ask where they are when you call.",  "reg": "south-central-wi",  "seen": "Dec 2026",  "id": "biz-2807adf865"
  },
  {  "n": "Camping World RV Service - Rothschild",  "c": "Rothschild, WI",  "p": "(877) 878-8102",  "u": "https://rv.campingworld.com/dealer/rothschild-wisconsin/rv-service-repair",  "t": "center",  "e": false,  "r": false,  "d": "Camping World RV Service in Rothschild, Wisconsin is a local RV service and repair center at 1560 County Road Xx. It provides complete service and repair for all RV types including diagnostics, routine maintenance, oil and fluid changes, winterization and de-winterization, OEM warranty and extended warranty work, roof repairs, and 22 point and 45 point inspections covering the inverter, electrical outlets, generators, plumbing, LP systems and appliances.",  "g": [
    "rv service",

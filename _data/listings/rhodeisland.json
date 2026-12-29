@@ -138,8 +138,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Seventy years after the story began, Arlington RV Supercenter, Inc. is the largest RV and trailer dealership in Southern New England, with over 200 units in stock and it remains a family affair."
-        ]
+          "966 Quaker Lane East Greenwich, RI 02818"
+        ],
+        "checked": "https://www.arlingtonrv.com/rv-service",
+        "audited": "2026-12-26"
       },
       "reg": "rhode-island-ri"
     },
@@ -148,7 +150,7 @@
       "c": "Portsmouth, RI",
       "p": "1-800-708-1976",
       "u": "https://camper-repair.com/",
-      "t": "both",
+      "t": "mobile",
       "e": false,
       "r": false,
       "d": "Open Road Mobile RV Repair is an RV repair company based in Portsmouth, Rhode Island, that brings professional mobile RV repair, inspection and maintenance to motorhomes, travel trailers, fifth wheels and campers. Its technicians handle RV air conditioning, LP and propane furnaces, hydronic heating, electrical systems, plumbing and water heaters, roof leaks and resealing, slide-outs, appliances, extended warranty repair, winterization and annual maintenance. The company is an authorized repair facility for Aqua-Hot and Oasis heating systems and for Splendide washer and dryer units, and serves Rhode Island and Southern New England.",
@@ -165,14 +167,15 @@
       "region": "Newport County and Aquidneck Island",
       "spec": null,
       "evidence": {
-        "phone_quote": "Call Open Road RV Repair Today 1-800-708-1976",
-        "type_quote": "Open Road RV Repair provides professional mobile RV repair, inspection, and maintenance services for motorhomes, travel trailers, fifth wheels, and campers.",
+        "phone_quote": "800-708-1976",
+        "type_quote": "Open Road RV Repair brings mobile RV service directly to your campground, RV resort, home, storage location, or other accessible location within our service areas.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Open Road RV Repair provides mobile RV repair throughout our Rhode Island and Southern New England service area, bringing professional troubleshooting and repair directly to your RV whenever the work can be safely performed on-site.",
-          "No. Open Road RV Repair is a mobile RV repair company. Our technicians come to your RV, eliminating the need to tow or drive it to a traditional repair facility for services we can perform on-site."
-        ]
+          "Mobile RV repair service throughout Rhode Island and nearby Southern New England camping and RV destinations."
+        ],
+        "checked": "https://camper-repair.com/",
+        "audited": "2026-12-26"
       },
       "reg": "rhode-island-ri"
     },
@@ -201,7 +204,11 @@
         "type_quote": "SINCE 2008 WE HAVE REPAIRED OVER 1700 CAMPER ROOFS AND CLIMBING, WE DO NOT SERVICE APPLIANCES.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "355 COMPASS CIRCLE #24, NORTH KINGSTOWN R.I"
+        ],
+        "checked": "https://www.sberryrvcamper.com/",
+        "audited": "2026-12-26"
       },
       "reg": "rhode-island-ri"
     },
@@ -232,7 +239,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving Rhode Island, Massachusetts, and Connecticut"
-        ]
+        ],
+        "checked": "https://www.candcgarageri.com/motor-home-repair/4486048",
+        "audited": "2026-12-26"
       },
       "reg": "rhode-island-ri"
     },
@@ -257,13 +266,15 @@
       "region": "Newport County and Aquidneck Island",
       "spec": null,
       "evidence": {
-        "phone_quote": "You can call (800) 624-4051, start a free estimate online, or stop by 166 JT Connell Highway during business hours.",
-        "type_quote": "Collision Repair Painting & Color Match LINE-X Coatings & Outfitting Fleet & Commercial RV & Camper Repair Classic & Custom Restoration",
+        "phone_quote": "Bedford, MA (508) 994-6608 Newport, RI (800) 624-4051",
+        "type_quote": "Collision Repair Painting & Color Match LINE-X Coatings & Outfitting Fleet & Commercial RV & Camper Repair PeelClear Paint Protection Classic & Custom Restoration",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Newport and the surrounding communities, including Middletown, Portsmouth, Tiverton, Little Compton, Jamestown, Bristol."
-        ]
+        ],
+        "checked": "https://carlscollision.com/locations/newport-ri",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -292,7 +303,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Mobile restoration service to your home or business!"
-        ]
+        ],
+        "checked": "https://www.fibrenew.com/oceanstate-bristol-warwick/rv-motorhome-camper-interior-repair-restoration/",
+        "audited": "2026-12-26"
       },
       "reg": "rhode-island-ri"
     },
@@ -323,7 +336,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "When it comes to RV camper collision repair, Atlas Auto Body stands out as the premier choice in West Greenwich, RI."
-        ]
+        ],
+        "checked": "https://www.atlasautobodyri.com/rv-camper-collision-repair-services",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -356,7 +371,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "we proudly serve drivers throughout Johnston, Providence, Cranston, and surrounding Rhode Island communities"
-        ]
+        ],
+        "checked": "https://www.griecocollisionri.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -385,7 +402,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Service Area: Rhode Island, Massachusetts, Connecticut, and New Hampshire"
-        ]
+        ],
+        "checked": "https://myrvguy.shop/pages/schedule-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -419,14 +438,16 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "phone_quote": "(401) 312-0017 ((401)312-0017)",
+        "phone_quote": "(401) 312-0017",
         "type_quote": "At S&D Auto and Truck, we work on all types of RVs, from pop-up campers to motorhomes and everything in between.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "At S&D Auto and Truck, we proudly serve a wide range of locations throughout Rhode Island.",
           "Our automotive and fleet truck repair shop is conveniently located in Cumberland, RI, making us easily accessible to customers from various areas, including Providence, Pawtucket, Central Falls, Woonsocket, Warwick, Newport, Allenton, Greenville, Cranston, and Pascoag."
-        ]
+        ],
+        "checked": "https://www.sanddroadservice.com/services/rv-repair",
+        "audited": "2026-12-26"
       }
     }
   ]

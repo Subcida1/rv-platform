@@ -138,11 +138,14 @@
       "evidence": {
         "checked": "https://rvrescuemb.com/",
         "phone_quote": "call us at (843) 267-6129",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "We offer a wide variety of services to repair your RV/Camper while you are in Myrtle Beach."
+        ],
         "type_quote": "RV Rescue Inc. is a mobile based RV company with over 20 years experience on all makes and models of travel trailers, 5th wheels and motorhomes.",
         "emergency_quote": "No matter what time of day or night we will come to your rescue.",
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -451,11 +454,14 @@
       "evidence": {
         "checked": "https://tonysrv.com/",
         "phone_quote": "(803) 894-3071",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "130 Pond Branch Rd Lexington, SC 29073"
+        ],
         "type_quote": "We specialize in providing a wide range of services and parts for recreational vehicles (RVs).",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -478,11 +484,14 @@
       "evidence": {
         "checked": "https://universarv.com/",
         "phone_quote": "(864) 209-1189",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Greenville, SC 29605"
+        ],
         "type_quote": "URVS mobile technicians can handle many repairs on-site, but some issues require specialized equipment and facilities.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -741,13 +750,16 @@
       "region": "Mid-State SC & Charlotte, NC Areas",
       "spec": null,
       "evidence": {
-        "checked": "https://www.midstatervservice.com/contact",
-        "phone_quote": "service@midstatervservice.com ( (service@midstatervservice.com) 803-558-5590)",
-        "coverage_quotes": [],
-        "type_quote": "the RV service or repair you are requesting",
+        "checked": "https://www.midstatervservice.com/",
+        "phone_quote": "803-558-5590",
+        "coverage_quotes": [
+          "We travel within a 75 mile radius of Downtown Rock Hill."
+        ],
+        "type_quote": "Mid-State RV Service is your go to for mobile RV service, that delivers honest & quality RV repairs and maintenance.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -769,12 +781,15 @@
       "spec": null,
       "evidence": {
         "checked": "https://gregorysmarineandrv.com/rv-services/",
-        "phone_quote": "Phone(803) 329-5333",
-        "coverage_quotes": [],
+        "phone_quote": "(803) 329-5333",
+        "coverage_quotes": [
+          "3021 Mt Gallant Rd, Rock Hill, SC 29732"
+        ],
         "type_quote": "We service all makes and models of Recreational Vehicles.",
         "emergency_quote": null,
         "roadside_quote": "Service motor home transmissions & drive trains",
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -796,11 +811,14 @@
       "evidence": {
         "checked": "https://www.prorvcenter.com/rv-collision-and-refinishing",
         "phone_quote": "843) 270-2800",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "7960 Dorchester Rd STE C North Charleston, SC 29418"
+        ],
         "type_quote": "At Pro RV & Truck Center, we specialize in professional RV damage repair, handling everything from minor cosmetic issues to major collision repairs.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -822,11 +840,14 @@
       "evidence": {
         "checked": "https://mptpaintanddetailing.com/rvs/rv-repair/",
         "phone_quote": "(843) 353-2659",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "stop by our shop near Murrells Inlet, SC"
+        ],
         "type_quote": "MPT Autobody provides top-notch RV repair services and stands behind our paintwork with a lifetime warranty.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -879,11 +900,14 @@
       "evidence": {
         "checked": "https://www.lakesidervsales.com/rv-service",
         "phone_quote": "feel free to call us at (864) 231-7258",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "visit our dealership in Anderson, SC, near Greenville."
+        ],
         "type_quote": "Our RV service department is staffed with highly trained technicians dedicated to making sure your vehicle stays in great working order for years to come.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1110,11 +1134,14 @@
       "evidence": {
         "checked": "https://www.fcccrv.com/owners/factory-service/",
         "phone_quote": "103 Campus Drive Gaffney, SC 29341 855-253-0421",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Gaffney, SC 29341"
+        ],
         "type_quote": "The Freightliner Custom Chassis Factory Service Center houses our premier Oasis dealer with 6 service bays, 20 RV electrical hookups and dump stations, and factory-trained technicians.",
         "emergency_quote": null,
         "roadside_quote": "see how we build premium chassis right here in Gaffney.",
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     }
   ]
