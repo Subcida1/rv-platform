@@ -54,6 +54,11 @@ check('1500W at 120V = 12.5A', RV.compute(1500, 120) === 12.5);
 check('1500W at 240V = 6.25A', RV.compute(1500, 240) === 6.25);
 check('1500W at 12V = 125A', RV.compute(1500, 12) === 125);
 
+// several appliances at once: each keeps its own hours, DC adapter items skip the inverter loss
+const t = RV.total([{ w: 40, h: 24, dc: true }, { w: 88, h: 2, dc: false }]);
+check('stacked watts add up', t.w === 128);
+check('stacked battery draw uses each item\'s hours and inverter loss', Math.abs(t.ah - (40 * 24 / 12 + 88 * 2 / 12 / 0.88)) < 1e-9);
+
 // the three voltages are data, in the order an RVer meets them
 check('three voltages, in order 120 / 240 / 12',
   JSON.stringify(RV.VOLTS.map(v => v[0])) === '[120,240,12]');
