@@ -105,27 +105,55 @@
 
   /* Dec 18, 2026: a converter that prints 125 amps at 12 volts and says nothing about what that
      current needs is the unsafe half of the answer. Only when watts were given. */
+  var CORD = 'never an extension cord or power strip.';
+  function outletWarning(watts) {
+    var a = watts / 120, out = '';
+    if (chosen.length < 2) {
+      if (a <= 12) return '';
+      return 'Over 12 amps at 120 volts: plug it straight into a wall outlet, ' + CORD + (a > 15 ? ' Too much for a 15 amp outlet.' : ' Too much to run for hours on a 15 amp outlet.');
+    }
+    var big = chosen.filter(function (i) { return i.w / 120 > 12; }).map(function (i) { return i.name; });
+    if (big.length) out = big.join(' and ') + ': over 12 amps ' + (big.length > 1 ? 'each' : 'on its own') + '. Plug ' + (big.length > 1 ? 'each' : 'it') + ' straight into a wall outlet, ' + CORD + ' ';
+    if (a > 30) out += 'Together that is more than a 30 amp hookup can supply. On 30 amps, run fewer at once, and never run it all through one cord or power strip. <a class="link" href="/tools/shore-power-load">What your hookup can run</a>';
+    else if (a > 15) out += 'Together that is too much for a 15 amp circuit. Split it between circuits, and never run it all through one cord or power strip.';
+    else if (a > 12) out += 'Together that is too much to run for hours on a 15 amp circuit. Split it between circuits, and never run it all through one cord or power strip.';
+    return out;
+  }
   function note(watts) {
     if (watts === null) return '<p class="note-sm">Same amps, same wire. More volts, more power. Watts are volts times amps.</p>';
-    var batt = watts / 12 / INVERTER_EFF;
-    return (watts / 120 > 12 ? '<p class="wa-warn">Over 12 amps at 120 volts: plug it straight into a wall outlet, never an extension cord or power strip. Too much to run for hours on a 15 amp outlet.</p>' : '') +
-      '<p class="note-sm">From a battery through an inverter, plan on about <b>' + V.f(batt, batt < 10 ? 1 : 0) + ' amps</b> (88 percent efficient).</p>' +
-      (batt > 10 ? '<p class="wa-warn">Too much for a 12-volt outlet. Size the battery cable and fuse for that current from the inverter maker\'s manual. An undersized cable or a missing fuse at 12 volts is a fire risk.</p>' : '');
+    var allDc = chosen.length > 0 && chosen.every(function (i) { return i.dc; });
+    var batt = chosen.length ? total(chosen).amps : watts / 12 / INVERTER_EFF;
+    var amps = '<b>' + V.f(batt, batt < 10 ? 1 : 0) + ' amps</b>';
+    var wall = outletWarning(watts);
+    return (wall ? '<p class="wa-warn">' + wall + '</p>' : '') +
+      '<p class="note-sm">' + (allDc ? 'From a battery on the maker\'s DC adapter, plan on about ' + amps + '.' : chosen.some(function (i) { return i.dc; }) ? 'From a battery, plan on about ' + amps + '. Items with a DC adapter skip the inverter loss. The rest run through an inverter (88 percent efficient).' : 'From a battery through an inverter, plan on about ' + amps + ' (88 percent efficient).') + '</p>' +
+      (batt <= 10 ? '' : '<p class="wa-warn">Too much for a 12-volt outlet. Size the battery cable and fuse for that current from the inverter maker\'s manual. An undersized cable or a missing fuse at 12 volts is a fire risk.</p>');
   }
 
-  // Set by tapping an appliance: its watts, and whether it can run on a DC cord (no inverter loss).
-  var picked = null;
+  // The appliances that are tapped on. Each carries its own hours, so a microwave is not counted all day.
+  var chosen = [];
+  // Battery draw of a list: an appliance on its maker's DC adapter skips the inverter loss.
+  function total(list) {
+    var t = { w: 0, wh: 0, ah: 0, amps: 0, dc: 0 };
+    list.forEach(function (i) {
+      t.w += i.w; t.amps += i.w / 12 / (i.dc ? 1 : INVERTER_EFF); t.wh += i.w * i.h; t.ah += i.w * i.h / 12 / (i.dc ? 1 : INVERTER_EFF); if (i.dc) t.dc++;
+    });
+    return t;
+  }
+  // Hours in the slider's own steps, so the slider, the boxes and the math never disagree.
+  function quarter(h) { return V.clamp(Math.round((parseFloat(h) || 0) * 4) / 4, 0.25, 24); }
+  function hours(h) { return V.f(h, 2) + (h === 1 ? ' hour' : ' hours'); }
   function battery(watts, fromAmps) {
     var host = $('e-batt'), slide = $('e-hours');
     if (!host || !slide) return;
-    var h = parseFloat(slide.value) || 24;
-    $('e-hl').textContent = V.f(h, 2) + (h === 1 ? ' hour' : ' hours');
+    var one = parseFloat(slide.value) || 24;
+    $('e-hl').textContent = hours(one);
     if (watts === null) { host.innerHTML = ''; return; }
-    var dc = !!(picked && picked.dc && picked.w === watts);
-    var ah = watts * h / 12 / (dc ? 1 : INVERTER_EFF);
-    host.innerHTML = V.top('', V.f(ah), 'amp-hours a day') + '<p class="note-sm">' + V.f(watts * h) + ' watt-hours. ' +
-      (ah < 100 ? 'About ' + V.f(Math.max(1, ah)) + '% of one 100 Ah lithium battery.' : 'That is ' + V.f(ah / 100, 1) + ' lithium batteries of 100 Ah.') +
-      ' Lead-acid needs about twice the bank. ' + (dc ? 'Counted with the maker\'s DC adapter, so no inverter loss.' : 'Includes inverter loss.') +
+    var t = chosen.length ? total(chosen) : total([{ w: watts, h: one, dc: false }]);
+    var loss = !t.dc ? 'Includes inverter loss.' : t.dc === chosen.length ? 'Counted with the maker\'s DC adapter, so no inverter loss.' : 'Items with a DC adapter skip the inverter loss. The rest include it.';
+    host.innerHTML = V.top('', V.f(t.ah), 'amp-hours a day') + '<p class="note-sm">' + V.f(t.wh) + ' watt-hours. ' +
+      (t.ah < 100 ? 'About ' + V.f(Math.max(1, t.ah)) + '% of one 100 Ah lithium battery.' : 'That is ' + V.f(t.ah / 100, 1) + ' lithium batteries of 100 Ah.') +
+      ' Lead-acid needs about twice the bank. ' + loss +
       (fromAmps ? ' This counts your amps as 120-volt amps. For a 12-volt device, type its watts.' : '') + '</p>';
   }
 
@@ -152,6 +180,7 @@
     if (!host) return;
     var watts = num('e-watts');
     var amps = num('e-amps');
+    if (chosen.length && total(chosen).w !== watts) { chosen = []; paint(); }
 
     var stop = refusal(watts, amps);
     if (stop) { host.innerHTML = stopped(stop); return; }
@@ -186,11 +215,55 @@
     // never chose. This is the only path that can reach that state.
     el.addEventListener('change', function () { update(); });
   });
-  // Appliance tiles: remember DC and set sensible hours before viz.js fills the watts box.
-  Array.prototype.forEach.call(document.querySelectorAll('.wa [data-h]'), function (b) {
+  var tiles = Array.prototype.slice.call(document.querySelectorAll('.wa [data-h]'));
+  function item(b) {
+    var name = b.querySelector('b').textContent;
+    return { el: b, name: name, id: name.toLowerCase().replace(/[^a-z0-9]+/g, '-'), w: +b.getAttribute('data-v'), h: +b.getAttribute('data-h'), dc: b.hasAttribute('data-dc'), one: b.getAttribute('data-one') };
+  }
+  // Light the tiles, list what is on, and give each thing its own hours once there are two.
+  function paint() {
+    tiles.forEach(function (b) { b.setAttribute('aria-pressed', String(chosen.some(function (i) { return i.el === b; }))); });
+    var on = $('e-on'), each = $('e-each'), slide = $('e-slide');
+    if (on) on.innerHTML = chosen.length ? '<span><b>On:</b> ' + chosen.map(function (i) { return i.name; }).join(', ') + '. ' + V.f(total(chosen).w) + ' watts.</span> <button type="button" id="e-clear">Clear all</button>' : '';
+    if ($('e-clear')) $('e-clear').addEventListener('click', function () { chosen = []; apply(); });
+    if (chosen.length === 1 && $('e-hours')) $('e-hours').value = String(chosen[0].h);
+    if (slide) slide.hidden = chosen.length > 1;
+    if (!each) return;
+    each.hidden = chosen.length < 2;
+    each.innerHTML = chosen.length < 2 ? '' : '<p class="note-sm">Hours a day for each:</p>' + chosen.map(function (i, n) {
+      return '<label class="wa-each"><span>' + i.name + '</span><input type="number" inputmode="decimal" min="0.25" max="24" step="0.25" value="' + i.h + '" data-n="' + n + '"></label>';
+    }).join('');
+    Array.prototype.forEach.call(each.querySelectorAll('input'), function (el) {
+      el.addEventListener('input', function (e) {
+        e.stopPropagation();
+        chosen[+el.getAttribute('data-n')].h = quarter(el.value);
+        update();
+      });
+      // Once the reader leaves the box, show the figure that is being counted.
+      el.addEventListener('change', function () { el.value = String(chosen[+el.getAttribute('data-n')].h); });
+    });
+  }
+  // The watts box always holds the sum of what is on.
+  function apply() {
+    var w = total(chosen).w;
+    $('e-amps').value = '';
+    $('e-watts').value = chosen.length ? String(w) : '';
+    lastTyped = 'e-watts';
+    paint();
+    // A change event, so viz.js knows the reader acted and nothing clears the boxes.
+    var box = $('e-watts');
+    if (box.dispatchEvent) box.dispatchEvent(new Event('change', { bubbles: true }));
+  }
+  tiles.forEach(function (b) {
     b.addEventListener('click', function () {
-      picked = { w: +b.getAttribute('data-v'), dc: b.hasAttribute('data-dc') };
-      if ($('e-hours')) $('e-hours').value = b.getAttribute('data-h');
+      var was = chosen.length;
+      chosen = chosen.filter(function (i) { return i.el !== b; });
+      if (chosen.length === was) {
+        var add = item(b);
+        if (add.one) chosen = chosen.filter(function (i) { return i.one !== add.one; });
+        chosen.push(add);
+      }
+      apply();
     });
   });
   Array.prototype.forEach.call(document.querySelectorAll('.wa [data-cat]'), function (t) {
@@ -204,31 +277,60 @@
   // until the reader moves the slider.
   var moved = false;
   if ($('e-hours')) {
-    $('e-hours').addEventListener('input', function () { moved = true; update(); });
+    $('e-hours').addEventListener('input', function () { moved = true; if (chosen.length === 1) chosen[0].h = parseFloat(this.value); update(); });
     ['e-watts', 'e-amps'].forEach(function (id) {
-      // A typed number is the reader's own appliance: forget the tapped one and its DC flag.
-      if ($(id)) $(id).addEventListener('input', function (e) { if (!e.inputType) return; picked = null; if (!moved) $('e-hours').value = '1'; update(); });
+      // A typed number is the reader's own appliance: take the tapped ones off.
+      if ($(id)) $(id).addEventListener('input', function (e) { if (!e.inputType) return; if (chosen.length) { chosen = []; paint(); } if (!moved) $('e-hours').value = '1'; update(); });
     });
   }
   if ($('wa-share')) $('wa-share').addEventListener('click', function () {
     var w = num('e-watts'), a = num('e-amps'), btn = this;
-    var url = location.origin + location.pathname + (w !== null ? '?w=' + w : a !== null ? '?a=' + a : '');
-    if ($('e-hours') && (w !== null || a !== null)) url += '&h=' + $('e-hours').value + (picked && picked.dc && picked.w === w ? '&dc=1' : '');
+    var url = location.origin + location.pathname;
+    if (chosen.length) url += '?on=' + chosen.map(function (i) { return i.id + ':' + i.h; }).join(',');
+    else if (w !== null || a !== null) url += (w !== null ? '?w=' + w : '?a=' + a) + '&h=' + $('e-hours').value;
     if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { btn.textContent = 'Link copied'; }, function () { window.prompt('Copy this link', url); });
     else window.prompt('Copy this link', url);
   });
-  // A shared link opens on its own figure.
+  // A shared link opens on its own figure. A plain visit keeps the tile the page ships switched on.
   if (typeof location !== 'undefined') {
-    var q = /[?&]([wa])=(\d+(?:\.\d+)?)(?:&|$)/.exec(location.search);
-    var hq = /[?&]h=(\d+(?:\.\d+)?)(?:&|$)/.exec(location.search);
-    if (q && q[1] === 'w' && /[?&]dc=1(?:&|$)/.test(location.search)) picked = { w: +q[2], dc: true };
-    if (q) { if ($('e-hours')) $('e-hours').value = hq ? hq[1] : '1'; $(q[1] === 'w' ? 'e-watts' : 'e-amps').value = q[2]; $(q[1] === 'w' ? 'e-amps' : 'e-watts').value = ''; }
+    var search = location.search;
+    try { search = decodeURIComponent(search); } catch (e) { /* a broken link: read it as it is */ }
+    var on = /[?&]on=([a-z0-9\-:.,]+)/.exec(search);
+    var q = /[?&]([wa])=(\d+(?:\.\d+)?)(?:&|$)/.exec(search);
+    var hq = /[?&]h=(\d+(?:\.\d+)?)(?:&|$)/.exec(search);
+    if (on) {
+      on[1].split(',').forEach(function (part) {
+        var p = part.split(':');
+        tiles.forEach(function (b) {
+          var i = item(b);
+          if (i.id !== p[0]) return;
+          if (p[1] !== undefined) i.h = quarter(p[1]);
+          // Same rules as tapping: no repeats, one dish.
+          chosen = chosen.filter(function (c) { return c.id !== i.id && !(i.one && c.one === i.one); });
+          chosen.push(i);
+        });
+      });
+    } else if (q) {
+      if ($('e-hours')) $('e-hours').value = hq ? hq[1] : '1';
+      $(q[1] === 'w' ? 'e-watts' : 'e-amps').value = q[2]; $(q[1] === 'w' ? 'e-amps' : 'e-watts').value = '';
+    }
+    if (chosen.length) { $('e-watts').value = String(total(chosen).w); $('e-amps').value = ''; }
+    // Links copied before the tiles could stack carried dc=1.
+    if (q && !on && q[1] === 'w' && /[?&]dc=1(?:&|$)/.test(search)) {
+      tiles.some(function (b) { var i = item(b); if (i.dc && i.w === +q[2]) { i.h = hq ? quarter(hq[1]) : 1; chosen = [i]; return true; } return false; });
+    }
+    if (!chosen.length && !q && num('e-watts') !== null) tiles.some(function (b) {
+      if (b.getAttribute('aria-pressed') === 'true' && +b.getAttribute('data-v') === num('e-watts')) { chosen = [item(b)]; return true; }
+      return false;
+    });
+    paint();
   }
   update();
 
   // test hooks
   window.RVWattsAmps = {
     compute: function (watts, volts) { return watts / volts; },
+    total: total,
     VOLTS: VOLTS,
     MAX_WATTS: MAX_WATTS,
     MAX_AMPS: MAX_AMPS

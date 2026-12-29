@@ -185,6 +185,12 @@ html[data-mode=dark] .vz .sp-say.bad{background:#3a141c;color:#ff9aaa}html[data-
 .vz .wa-tabs button{min-height:44px;padding:0 14px;border:1px solid var(--border-2);border-radius:99px;background:var(--surface);color:var(--text);font:inherit;font-size:var(--fs-sm);font-weight:700;cursor:pointer}
 .vz .wa-tabs [aria-pressed=true]{border-color:var(--b1);background:var(--tint-bg);box-shadow:inset 0 0 0 2px var(--b1)}
 .wa .sp-apps[hidden]{display:none}
+.wa-on{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:10px 0 0;font-size:var(--fs-sm)}
+.wa-on:empty{display:none}
+.vz .wa-on button{min-height:44px;padding:0 14px;border:1px solid var(--border-2);border-radius:99px;background:var(--surface);color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+.wa #e-slide[hidden],#e-each[hidden]{display:none}
+.wa-each{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--border);font-weight:700}
+.vz .wa-each input{width:5.5rem;min-height:44px;padding:0 10px;border:1px solid var(--border-2);border-radius:10px;background:var(--surface);color:var(--text);font:inherit;text-align:right}
 .wa-scroll{overflow-x:auto}
 .wa-tbl{width:100%;border-collapse:collapse;font-size:var(--fs-sm)}
 .wa-tbl th,.wa-tbl td{padding:8px 6px;border-bottom:1px solid var(--border);text-align:right}

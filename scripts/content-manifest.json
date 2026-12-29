@@ -1912,9 +1912,9 @@
     "claims": []
   },
   "tools/watts-to-amps.html": {
-    "hash": "55d056616283fe8a",
+    "hash": "1b833f8f0a755d5e",
     "status": "verified",
-    "verified_by": "Sonnet fresh-context review 2026-12-28 of the redesign, figures and safety wording; Cummins and Ask The RV Engineer pages did not load",
+    "verified_by": "multi-select appliances: fresh Sonnet review PASS 2026-12-28, its wording points applied",
     "verified_at": "2026-12-28",
     "sources": [],
     "spec": "_specs/watts-to-amps.md",
