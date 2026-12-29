@@ -1382,7 +1382,7 @@
     "claims": []
   },
   "manuals/rv-specs.html": {
-    "hash": "77e1627b062eb1d6",
+    "hash": "0e166dc69773cb7d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1427,12 +1427,11 @@
     "claims": []
   },
   "my-rv.html": {
-    "hash": "957e467e9e4eb4ff",
+    "hash": "53eb035e5b745434",
     "status": "verified",
     "verified_by": "storage wording, fresh Sonnet review PASS 2026-12-28",
     "verified_at": "2026-12-28",
     "sources": [],
-    "spec": null,
     "spec_waived": true,
     "claims": []
   },
@@ -1447,7 +1446,7 @@
     "claims": []
   },
   "privacy.html": {
-    "hash": "ee526a8b26b2904a",
+    "hash": "378e9638e1c18f49",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,

@@ -12,7 +12,8 @@
 .rs-line h3{margin:0;font-size:var(--fs-lg);font-weight:700;color:var(--text)}
 .rs-small{display:block;margin:0;font-size:var(--fs-sm);color:var(--text-2)}
 .rs-line>.rs-small{max-width:720px;padding:var(--space-2) var(--space-4)}
-.rs-line>.rs-small:last-child{padding-bottom:var(--space-4)}
+.rs-save{margin:0;padding:var(--space-2) var(--space-4) var(--space-4)}
+.rs-save .btn{min-height:44px}
 /* A long table scrolls inside its own box, so its headings stay in view. */
 .rs-line .table-scroll{max-height:75vh;overflow:auto}
 .rs-table thead th{position:sticky;top:0;z-index:1}

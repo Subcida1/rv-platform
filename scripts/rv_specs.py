@@ -230,7 +230,8 @@ def line_html(line, brand, owner=""):
             '<span class="rs-small">%s</span></summary>'
             '<div class="table-scroll" tabindex="0" role="group" aria-label="%s floorplans">'
             '<table class="rs-table"><thead><tr><th scope="col">Floorplan</th>%s</tr></thead>'
-            '<tbody>\n%s\n</tbody></table></div>\n%s</details>') % (
+            '<tbody>\n%s\n</tbody></table></div>\n%s'
+            '<p class="rs-save"><a class="btn btn-secondary btn-sm" href="/my-rv">Save to My RV</a></p></details>') % (
         esc(line["id"]), line["type"],
         esc(" ".join(filter(None, (brand, line["model"], type_label(line), owner))).lower()),
         esc(line["model"]), ", ".join(esc(s) for s in small),
