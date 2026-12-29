@@ -78,7 +78,7 @@
         (code === 'bus' ? ' Use the <a class="link" href="checklists/bus">converted bus checklist</a>.' : '') + '</p>';
     }
     if (!rv) {
-      return '<section class="invite" aria-label="My RV">' + pic('travel-trailer') + '<h2>Make this list fit your RV</h2>' +
+      return '<section class="invite" aria-label="My RV"><h2>Make this list fit your RV</h2>' + pic('travel-trailer') +
         '<p>Tell us what you have once. Every checklist then shows only the steps that apply.</p>' +
         '<button type="button" class="btn btn-primary" data-fill="type">Add my RV</button><p class="fine">No account. Saved in this browser.</p></section>';
     }

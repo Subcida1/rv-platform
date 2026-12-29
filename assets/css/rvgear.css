@@ -9,8 +9,8 @@
 
 /* ---- the invitation ---- */
 .invite{display:grid;grid-template-columns:112px 1fr;gap:4px 16px;align-items:center;background:var(--tint-bg);border:1px solid var(--tint-edge);border-radius:var(--radius);padding:18px 16px;margin-bottom:28px}
-.invite .rv-pic{height:64px}
-.prose .invite h2{margin:0;font-size:var(--fs-xl);line-height:1.25;text-wrap:balance}
+.invite .rv-pic{height:64px;grid-column:1;grid-row:1}
+.prose .invite h2{grid-column:2;grid-row:1;margin:0;font-size:var(--fs-xl);line-height:1.25;text-wrap:balance}
 .prose .invite p{margin:8px 0 14px;grid-column:1/-1;font-size:var(--fs-md)}
 .invite .btn{grid-column:1/-1;min-height:48px}
 .prose .invite p.fine{margin:10px 0 0;font-size:var(--fs-sm);color:var(--text-2);text-align:center}
@@ -83,6 +83,7 @@
  .tiles{grid-template-columns:repeat(5,1fr)}
  .invite{grid-template-columns:150px 1fr auto;padding:20px 24px;gap:2px 24px}
  .invite .rv-pic{height:84px;grid-row:1/4}
+ .prose .invite h2{grid-row:1}
  .prose .invite h2{align-self:end}
  .prose .invite p{grid-column:2;margin:4px 0 0}
  .prose .invite p.fine{text-align:left;margin:4px 0 0}
