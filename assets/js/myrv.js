@@ -573,7 +573,7 @@
   }
   function keepHtml(other) {
     return '<section class="panel" id="my-keep"><h2>Backup and second RV</h2>' +
-      '<p>A backup file holds your RV, its Done jobs and its label weights. Save one, send it to your other phone, and load it there on this page.</p>' +
+      '<p>A backup file holds your RV, its Done jobs and its label weights. Save one, send it to your other device, and load it there on this page.</p>' +
       '<p><button type="button" class="btn btn-secondary" data-backup>Save a backup file</button> ' +
         '<button type="button" class="btn btn-secondary" data-load>Load a backup file</button></p>' +
       '<p>' + (other ? 'Second RV saved: <b>' + esc(named(other.rv)) + '</b>. ' : '') + '<button type="button" class="btn btn-secondary" ' +

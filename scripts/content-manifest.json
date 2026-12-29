@@ -76,8 +76,8 @@
   "checklists/index.html": {
     "hash": "4ba43dfb7f68aeda",
     "status": "verified",
-    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
-    "verified_at": "2026-12-27",
+    "verified_by": "merged release 2026-12-29: fresh Sonnet review of merged wording against code, two small fixes applied",
+    "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1434,11 +1434,12 @@
     "claims": []
   },
   "my-rv.html": {
-    "hash": "53eb035e5b745434",
+    "hash": "a82120020d6023f4",
     "status": "verified",
-    "verified_by": "storage wording, fresh Sonnet review PASS 2026-12-28",
-    "verified_at": "2026-12-28",
+    "verified_by": "merged release 2026-12-29: fresh Sonnet review of merged wording against code, two small fixes applied",
+    "verified_at": "2026-12-29",
     "sources": [],
+    "spec": null,
     "spec_waived": true,
     "claims": []
   },
@@ -1691,10 +1692,10 @@
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "d763c91dac07cc74",
+    "hash": "eca01d0b8b7ccafb",
     "status": "verified",
-    "verified_by": "Tool now starts with nothing on; watt figures and sources unchanged; fresh Sonnet review passed",
-    "verified_at": "2026-12-25",
+    "verified_by": "merged release 2026-12-29: fresh Sonnet review of merged wording against code",
+    "verified_at": "2026-12-29",
     "sources": [],
     "spec": "_specs/shore-power-load.md",
     "spec_waived": false,
