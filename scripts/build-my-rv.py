@@ -99,6 +99,28 @@ def script(note, name, data):
             "module.exports = d; else window.%s = d; })(%s);\n" % (note, name, body))
 
 
+# The checklists My RV links with a step count, worked out with each day question at its first choice.
+PICKS = [("leaving", "Leaving camp"), ("spring", "Spring"), ("monthly", "Monthly"), ("emergency", "Get out fast")]
+
+
+def counts(cid, label):
+    d = load("checklists/%s.json" % cid)
+    today, on, rules = set(), set(), {}
+    for q in d["options"]:
+        for i, c in enumerate(q["choices"]):
+            words = [c[0]] + (c[2].split() if len(c) > 2 else [])
+            today.update(words)
+            if not i:
+                on.update(words)
+    today.update(e[0] for e in d["extras"])
+    for g in d["groups"]:
+        for s in g["steps"]:
+            key = " ".join(s.get("when", []))
+            rules[key] = rules.get(key, 0) + 1
+    return {"id": cid, "label": label, "today": sorted(today), "on": sorted(on), "not": d.get("not_for", []),
+            "rules": sorted(rules.items())}
+
+
 def build():
     man = load("manuals.json")
     urls = []
@@ -109,7 +131,7 @@ def build():
         name = RENAME.get((m["brand"], m["model"]), m["model"])
         models.append([m["brand"], name, list(m["segments"]), years(m.get("years")), urls.index(m["url"])])
     spec_lines = specs(models, urls)
-    lists, extras, types = [], {}, {}
+    lists = []
     for cid, label, days, rule in [("monthly", "Monthly", 30, "MONTHLY"),
                                    ("quarterly", "Every three months", 91, "MONTHLY;INTERVAL=3"),
                                    ("yearly", "Yearly", 365, "YEARLY")]:
@@ -119,19 +141,14 @@ def build():
         gone = set(CORE[cid]) - {s["id"] for s in steps}
         if gone:
             sys.exit("build-my-rv: core job id gone from %s: %s" % (cid, ", ".join(sorted(gone))))
-        for e in d["extras"]:
-            extras[e[0]] = [e[1], e[2] if len(e) > 2 else ""]
-        for code, _label, tags in d["options"][0]["choices"]:
-            types[code] = tags
         lists.append({"id": cid, "label": label, "days": days, "rule": rule, "warn": d["warn"],
                       "core": CORE[cid], "steps": steps})
     data = {
         "urls": urls,
         "models": models,
         "warranty": {b["brand"]: b["warranty_url"] for b in man["brands"] if b.get("warranty_url")},
-        "types": types,
-        "extras": extras,
         "lists": lists,
+        "counts": [counts(cid, label) for cid, label in PICKS],
     }
     return {OUT: script("_data/manuals.json, _data/checklists and _data/rv/specs", "RVData", data),
             OUT_SPECS: script("_data/rv/specs", "RVSpecs", spec_lines)}

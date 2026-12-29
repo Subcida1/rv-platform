@@ -3,86 +3,6 @@
  "title": "RV winterizing checklist",
  "options": [
   {
-   "key": "type",
-   "label": "What do you have?",
-   "choices": [
-    [
-     "tt",
-     "Travel trailer, hybrid or teardrop",
-     "bumper towable wheels road"
-    ],
-    [
-     "fw",
-     "Fifth wheel",
-     "fifth towable wheels road"
-    ],
-    [
-     "th",
-     "Toy hauler",
-     "wheels road"
-    ],
-    [
-     "popup",
-     "Pop-up, A-frame or folding",
-     "popup bumper towable wheels road"
-    ],
-    [
-     "tc",
-     "Truck camper",
-     "road"
-    ],
-    [
-     "b",
-     "Camper van (Class B)",
-     "motorhome wheels road"
-    ],
-    [
-     "c",
-     "Class C, B+ or Super C",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "a",
-     "Class A",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "bus",
-     "Converted bus (skoolie, shuttle or coach)",
-     "bus motorhome bigmotor wheels road"
-    ],
-    [
-     "pm",
-     "Park model",
-     "pm"
-    ]
-   ]
-  },
-  {
-   "key": "hitch",
-   "label": "What kind of toy hauler?",
-   "when": [
-    "th"
-   ],
-   "choices": [
-    [
-     "bumper",
-     "Bumper pull",
-     "towable"
-    ],
-    [
-     "fifth",
-     "Fifth wheel",
-     "towable"
-    ],
-    [
-     "thm",
-     "Motorhome with a garage",
-     "motorhome bigmotor"
-    ]
-   ]
-  },
-  {
    "key": "method",
    "label": "How are you protecting the lines?",
    "note": "Your owner's manual wins. If it says to do both, blow out the lines first, then pump antifreeze. Antifreeze is the forgiving choice. Doing both? Work through this list with Compressed air picked, then again with RV antifreeze.",
@@ -96,97 +16,9 @@
      "Compressed air"
     ]
    ]
-  },
-  {
-   "key": "heater",
-   "label": "What kind of water heater?",
-   "choices": [
-    [
-     "tank",
-     "Tank"
-    ],
-    [
-     "tankless",
-     "Tankless or Truma"
-    ],
-    [
-     "hydronic",
-     "Hydronic (Alde, Aqua-Hot)",
-     "",
-     "tt fw tc b c a bus"
-    ],
-    [
-     "noheater",
-     "None",
-     "",
-     "tt popup tc b bus"
-    ]
-   ]
   }
  ],
- "extras": [
-  [
-   "ice",
-   "Ice maker or water dispenser",
-   "tt fw th c a pm bus"
-  ],
-  [
-   "washer",
-   "Washer",
-   "tt fw th c a pm bus"
-  ],
-  [
-   "flush",
-   "Black tank flush",
-   "tt fw th tc b c a bus"
-  ],
-  [
-   "macerator",
-   "Macerator toilet or pump"
-  ],
-  [
-   "cassette",
-   "Cassette toilet"
-  ],
-  [
-   "composting",
-   "Composting toilet"
-  ],
-  [
-   "lithium",
-   "Lithium battery",
-   "!pm"
-  ],
-  [
-   "solar",
-   "Solar",
-   "!pm"
-  ],
-  [
-   "generator",
-   "Generator",
-   "!pm"
-  ],
-  [
-   "fixtures",
-   "Outside kitchen or dishwasher"
-  ],
-  [
-   "canvas",
-   "Pop-up roof or tent ends",
-   "tc b tt"
-  ],
-  [
-   "propane",
-   "Propane",
-   "",
-   "on"
-  ],
-  [
-   "ac",
-   "Air conditioner"
-  ]
- ],
+ "extras": [],
  "gear": [
   {
    "item": "RV antifreeze, propylene glycol",
@@ -227,7 +59,7 @@
    "item": "1-1/16 inch socket",
    "note": "Fits many anode rods. Drain plugs on other tank heaters are often smaller.",
    "when": [
-    "tank"
+    "tankheater"
    ]
   }
  ],
@@ -348,14 +180,14 @@
      "id": "cool",
      "text": "Let the heater cool, then open the pressure relief valve",
      "when": [
-      "tank"
+      "tankheater"
      ]
     },
     {
      "id": "plug",
      "text": "Pull the drain plug or anode rod and let the tank empty",
      "when": [
-      "tank"
+      "tankheater"
      ],
      "link": [
       "tools/rv-anode-rod",
@@ -367,7 +199,7 @@
      "id": "bypass",
      "text": "Set the water heater bypass",
      "when": [
-      "tank+antifreeze"
+      "tankheater+antifreeze"
      ],
      "link": [
       "guides/rv-water-heater-bypass-valve",
@@ -379,14 +211,14 @@
      "id": "bypass-air",
      "text": "Set the water heater bypass. No bypass: refit the drain plug and close the relief valve before adding air. Afterward, disconnect the air, open the relief valve to release pressure, then pull the plug to drain again",
      "when": [
-      "tank+air"
+      "tankheater+air"
      ]
     },
     {
      "id": "no-bypass",
      "text": "Tank heater, using antifreeze: no bypass on a Suburban heater? Pull the anode rod and fit a plug, or add a bypass kit, so antifreeze stays off the rod",
      "when": [
-      "tank+antifreeze"
+      "tankheater+antifreeze"
      ],
      "aff": "3/4 inch plug, bypass kit"
     },
@@ -394,14 +226,15 @@
      "id": "relief",
      "text": "Leave the pressure relief valve open until spring. No bypass: close it before you pump antifreeze or add air, release the pressure afterward, then leave it open",
      "when": [
-      "tank"
+      "tankheater"
      ]
     },
     {
      "id": "tankless",
      "text": "Drain the tankless heater the way its maker says. Truma: use its drain lever",
      "when": [
-      "tankless"
+      "tankless",
+      "truma"
      ],
      "link": [
       "manuals/water-and-plumbing",
@@ -412,21 +245,23 @@
      "id": "tankless-af",
      "text": "Pump antifreeze through the tankless heater only with a bypass kit, and never if your RV maker says not to",
      "when": [
-      "tankless+antifreeze"
+      "tankless+antifreeze",
+      "truma+antifreeze"
      ]
     },
     {
      "id": "tankless-air",
      "text": "Truma: never put air through it",
      "when": [
-      "tankless+air"
+      "truma+air"
      ]
     },
     {
      "id": "hydronic",
      "text": "Drain or protect the hydronic system's hot water side as its maker says. Leave the heating fluid alone",
      "when": [
-      "hydronic"
+      "alde",
+      "aquahot"
      ],
      "link": [
       "parts/#part-hydronic-heating",
@@ -468,21 +303,22 @@
      "id": "hydro-air",
      "text": "Do not blow air through a hydronic heating system",
      "when": [
-      "hydronic+air"
+      "alde+air",
+      "aquahot+air"
      ]
     },
     {
      "id": "air-truma",
      "text": "No air through a Truma heater",
      "when": [
-      "air+tankless"
+      "air+truma"
      ]
     },
     {
      "id": "air-tank",
      "text": "Water heater not bypassed: never go above 30 psi",
      "when": [
-      "air+tank"
+      "air+tankheater"
      ]
     },
     {
@@ -527,7 +363,8 @@
      "id": "macerator",
      "text": "Run antifreeze through the macerator toilet or pump, as its maker says",
      "when": [
-      "macerator"
+      "macerator",
+      "macpump"
      ],
      "link": [
       "guides/rv-macerator-toilet",
@@ -538,7 +375,8 @@
      "id": "fixtures",
      "text": "Winterize the outside kitchen, dishwasher and any other water fixture",
      "when": [
-      "fixtures"
+      "outkitchen",
+      "dishwasher"
      ],
      "aff": "RV antifreeze"
     },
@@ -716,7 +554,8 @@
      "id": "canvas",
      "text": "Dry the canvas fully before closing it",
      "when": [
-      "canvas",
+      "poproof",
+      "tentends",
       "popup"
      ]
     },

@@ -29,10 +29,8 @@ BUS_NOTE = ('<p data-when="bus">No one manual covers a converted bus. Go by the 
             '<a class="link" href="checklists/bus">converted bus checklist</a>.</p>')
 
 
-def body(d):
-    o = ['<div class="wrap page-intro w-820">\n <a href="/%s" class="btn btn-ghost back">← %s</a>\n <h1>%s</h1>\n <p class="lede">%s</p>\n <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Your ticks stay on this device. Bookmark this page.</p>\n </div>' % (d["back"][0], E(d["back"][1]), E(d["title"]), E(d["desc"])),
-         '<div class="sec prose">\n <div class="wrap narrow" id="cl">',
-         '<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>\n<b>%s</b> %s</div>' % tuple(map(E, d["warn"]))]
+def bus_questions(d):
+    o = []
     for q in d["options"]:
         o.append('<fieldset%s><legend>%s</legend>' % (when(q), E(q["label"])))
         for i, (v, label, *tags) in enumerate(q["choices"]):
@@ -45,11 +43,55 @@ def body(d):
             o.append(BUS_NOTE)
     o.append('<fieldset><legend>Does your RV have any of these?</legend>')
     o += ['<label%s><input type="checkbox" name="has-%s" value="%s"%s> %s</label>' % (when({"when": w[0].split() if w else None}), v, v, " checked" if w[1:] else "", E(l)) for v, l, *w in d["extras"]]
-    o.append('</fieldset>\n<p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>')
+    o.append('</fieldset>')
+    return o
+
+
+def chip(kind, name, value, label, attrs="", gate=None):
+    return '<label class="chip"%s><input type="%s" name="%s" value="%s"%s><span>%s</span></label>' % (
+        when({"when": gate}), kind, name, value, attrs, E(label))
+
+
+def questions(d):
+    """The other lists: the saved RV (drawn by checklist.js), then only the questions about today."""
+    o = [] if d.get("buying") else ['<div id="cl-rv"></div>']
+    if not d.get("buying") and "bus" not in d.get("not_for", []):
+        o.append(BUS_NOTE)
+    for q in d["options"]:
+        o.append('<fieldset class="q"%s><legend>%s</legend><div class="chips">' % (when(q), E(q["label"])))
+        for i, (v, label, *tags) in enumerate(q["choices"]):
+            attrs = (' data-tags="%s"' % tags[0] if tags and tags[0] else "") + ("" if i else " checked")
+            o.append(chip("radio", q["key"], v, label, attrs, tags[1:]))
+        o.append('</div></fieldset>')
+    if d["extras"]:
+        o.append('<fieldset class="q"><legend>Right now</legend><div class="chips">')
+        o += [chip("checkbox", "has-" + v, v, l, "", w[0].split() if w else None) for v, l, *w in d["extras"]]
+        o.append('</div></fieldset>')
+    return o
+
+
+def cl_attrs(d):
+    if d["id"] == "bus":
+        return ""
+    return ' data-list="%s"%s%s' % (d["id"], ' data-buying' if d.get("buying") else "",
+                                   ' data-not-for="%s"' % " ".join(d["not_for"]) if d.get("not_for") else "")
+
+
+def body(d):
+    o = ['<div class="wrap page-intro w-820">\n <a href="/%s" class="btn btn-ghost back">← %s</a>\n <h1>%s</h1>\n <p class="lede">%s</p>\n <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Your ticks stay on this device. Bookmark this page.</p>\n </div>' % (d["back"][0], E(d["back"][1]), E(d["title"]), E(d["desc"])),
+         '<div class="sec prose">\n <div class="wrap narrow" id="cl"%s>' % cl_attrs(d),
+         '<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>\n<b>%s</b> %s</div>' % tuple(map(E, d["warn"]))]
+    if d["id"] == "bus":
+        o += bus_questions(d)
+        o.append('<p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>')
+    else:
+        o += questions(d)
+        o.append('<div class="tally"><p role="status" id="cl-count"></p><button type="button" class="linkish" id="cl-hidden" hidden></button></div>'
+                 '<progress id="cl-bar" value="0" max="1" aria-label="Steps done"></progress>')
     if any(s.get("picture") for g in d["groups"] for s in g["steps"]):
         o.append('<p><button type="button" class="btn btn-ghost" id="cl-pics">Show all pictures</button></p>')
     for g in d["groups"]:
-        o.append('<section><h2>%s</h2>' % E(g["name"]))
+        o.append('<section%s><h2>%s</h2>' % ("" if d["id"] == "bus" else " data-group", E(g["name"])))
         for s in g["steps"]:
             a = '<a class="link" href="%s">%s →</a>' % (s["link"][0], E(s["link"][1])) if s.get("link") else ""
             o.append('<div data-step%s><label><input type="checkbox" data-id="%s"> <span>%s</span></label>%s%s</div>' % (when(s), s["id"], E(s["text"]), a, picture(d, s)))
@@ -119,6 +161,9 @@ document.getElementById('cl-reset').addEventListener('click',function(){all('[da
 draw();
 })();</script>"""
 
+PAGE_SCRIPTS = ('<script src="assets/js/rvpics.js"></script>\n<script src="assets/js/rvgear.js"></script>\n'
+                '<script src="assets/js/checklist.js"></script>')
+
 HUB = [("Travel days", [("leaving", "Leaving camp", "Secure, unhook, hitch and check"), ("arriving", "Arriving at camp", "Level, chock and hook up"), ("boondocking", "Boondocking", "Water, power and waste with no hookups")]),
        ("By season", [("spring", "Spring", "Wake it up after storage"), ("summer", "Summer", "Heat, power, tires and pets"), ("winterize", "Winterize", "Drain and protect before a freeze"), ("cold-living", "Living in the cold", "Stay warm and unfrozen while you use it")]),
        ("Upkeep", [("monthly", "Monthly", "Alarms, battery, outlets"), ("quarterly", "Every three months", "Seals, locks and moving parts"), ("yearly", "Yearly", "Roof, propane, tires and bearings"), ("storage", "Storage", "Put it away and bring it back")]),
@@ -159,7 +204,10 @@ def main():
         head = head.replace('content="article"', 'content="website"')
         top = rest.split('<main id="main">', 1)[0]
         tail = rest.split("</main>", 1)[1]
-        page = head + (STYLE if d["id"] else "") + "\n</head>" + top + '<main id="main">\n' + (body(d) if d["id"] else hub_body()) + "\n</main>" + tail.replace("</body>", (SCRIPT % d["id"] if d["id"] else HUB_SCRIPT) + "\n</body>")
+        shared = d["id"] not in ("", "bus")
+        if shared:
+            head += '<link rel="stylesheet" href="assets/css/rvgear.css">\n'
+        page = head + (STYLE if d["id"] else "") + "\n</head>" + top + '<main id="main">\n' + (body(d) if d["id"] else hub_body()) + "\n</main>" + tail.replace("</body>", (PAGE_SCRIPTS if shared else SCRIPT % d["id"] if d["id"] else HUB_SCRIPT) + "\n</body>")
         out = ROOT / "checklists" / ((d["id"] or "index") + ".html")
         out.write_text(page, encoding="utf-8")
         print("wrote", out.relative_to(ROOT))

@@ -13,62 +13,6 @@
  "after": "Your owner's manual wins where it differs. Also see the <a href=\"checklists/winterize\">winterizing</a> and <a href=\"checklists/spring\">spring</a> checklists, and keep a log: some makers ask for one on warranty claims. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
-   "key": "type",
-   "label": "What do you have?",
-   "choices": [
-    [
-     "tt",
-     "Travel trailer, hybrid or teardrop",
-     "bumper towable wheels road"
-    ],
-    [
-     "fw",
-     "Fifth wheel",
-     "fifth towable wheels road"
-    ],
-    [
-     "th",
-     "Toy hauler",
-     "wheels road"
-    ],
-    [
-     "popup",
-     "Pop-up, A-frame or folding",
-     "popup bumper towable wheels road"
-    ],
-    [
-     "tc",
-     "Truck camper",
-     "road"
-    ],
-    [
-     "b",
-     "Camper van (Class B)",
-     "motorhome wheels road"
-    ],
-    [
-     "c",
-     "Class C, B+ or Super C",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "a",
-     "Class A",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "bus",
-     "Converted bus (skoolie, shuttle or coach)",
-     "bus motorhome bigmotor wheels road"
-    ],
-    [
-     "pm",
-     "Park model",
-     "pm"
-    ]
-   ]
-  },
-  {
    "key": "place",
    "label": "Where is the RV?",
    "choices": [
@@ -102,42 +46,8 @@
  ],
  "extras": [
   [
-   "slides",
-   "Slide-outs",
-   "tt fw th popup tc c a bus"
-  ],
-  [
-   "generator",
-   "Generator",
-   "!pm"
-  ],
-  [
-   "ac",
-   "Air conditioner in use"
-  ],
-  [
-   "steps",
-   "Power or folding entry steps",
-   "!pm"
-  ],
-  [
    "heat",
    "It is heating season"
-  ],
-  [
-   "aquahot",
-   "Aqua-Hot heating",
-   "fw b c a bus"
-  ],
-  [
-   "alde",
-   "Alde heating",
-   "tt tc b c fw"
-  ],
-  [
-   "fishhouse",
-   "Fish house or drop-down frame",
-   "tt fw th"
   ]
  ],
  "gear": [
@@ -335,7 +245,7 @@
       "Slide help"
      ],
      "when": [
-      "slides"
+      "slides+!pm"
      ]
     },
     {

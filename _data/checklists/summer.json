@@ -13,86 +13,6 @@
  "after": "Your owner's manual wins where it differs. Also see the <a href=\"checklists/monthly\">monthly</a> and <a href=\"checklists/quarterly\">quarterly</a> checklists. AC still not keeping up? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
-   "key": "type",
-   "label": "What do you have?",
-   "choices": [
-    [
-     "tt",
-     "Travel trailer, hybrid or teardrop",
-     "bumper towable wheels road"
-    ],
-    [
-     "fw",
-     "Fifth wheel",
-     "fifth towable wheels road"
-    ],
-    [
-     "th",
-     "Toy hauler",
-     "wheels road"
-    ],
-    [
-     "popup",
-     "Pop-up, A-frame or folding",
-     "popup bumper towable wheels road"
-    ],
-    [
-     "tc",
-     "Truck camper",
-     "road"
-    ],
-    [
-     "b",
-     "Camper van (Class B)",
-     "motorhome wheels road"
-    ],
-    [
-     "c",
-     "Class C, B+ or Super C",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "a",
-     "Class A",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "bus",
-     "Converted bus (skoolie, shuttle or coach)",
-     "bus motorhome bigmotor wheels road"
-    ],
-    [
-     "pm",
-     "Park model",
-     "pm"
-    ]
-   ]
-  },
-  {
-   "key": "hitch",
-   "label": "What kind of toy hauler?",
-   "when": [
-    "th"
-   ],
-   "choices": [
-    [
-     "bumper",
-     "Bumper pull",
-     "towable"
-    ],
-    [
-     "fifth",
-     "Fifth wheel",
-     "towable"
-    ],
-    [
-     "thm",
-     "Motorhome with a garage",
-     "motorhome bigmotor"
-    ]
-   ]
-  },
-  {
    "key": "place",
    "label": "Where are you headed?",
    "choices": [
@@ -123,55 +43,7 @@
    ]
   }
  ],
- "extras": [
-  [
-   "ac",
-   "Air conditioner"
-  ],
-  [
-   "absorption",
-   "Propane or two-way fridge",
-   "!pm"
-  ],
-  [
-   "compressor",
-   "12V compressor fridge",
-   "!pm"
-  ],
-  [
-   "awning",
-   "Awning"
-  ],
-  [
-   "lithium",
-   "Lithium battery",
-   "!pm"
-  ],
-  [
-   "leadacid",
-   "Flooded lead-acid battery",
-   "!pm"
-  ],
-  [
-   "generator",
-   "Generator",
-   "!pm"
-  ],
-  [
-   "solar",
-   "Solar panels",
-   "!pm"
-  ],
-  [
-   "pets",
-   "Pets on board"
-  ],
-  [
-   "canvas",
-   "Pop-up roof or tent ends",
-   "tc b tt"
-  ]
- ],
+ "extras": [],
  "gear": [
   {
    "item": "Surge protector or EMS",
@@ -455,7 +327,8 @@
      "text": "Dry the canvas fully before closing it",
      "when": [
       "popup",
-      "canvas"
+      "poproof",
+      "tentends"
      ]
     }
    ]

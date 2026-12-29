@@ -86,93 +86,9 @@
      "motorhome bigmotor"
     ]
    ]
-  },
-  {
-   "key": "toilet",
-   "label": "Which toilet?",
-   "choices": [
-    [
-     "standard",
-     "Standard or none"
-    ],
-    [
-     "macerator",
-     "Macerator, cassette or composting"
-    ]
-   ],
-   "when": [
-    "!pm"
-   ]
   }
  ],
- "extras": [
-  [
-   "slides",
-   "Slide-outs",
-   "tt fw th popup tc c a pm"
-  ],
-  [
-   "awning",
-   "Awning"
-  ],
-  [
-   "autolevel",
-   "Powered leveling jacks",
-   "tt fw th b c a"
-  ],
-  [
-   "propane",
-   "Propane"
-  ],
-  [
-   "tankheater",
-   "Tank water heater"
-  ],
-  [
-   "hydronic",
-   "Hydronic heat (Alde, Aqua-Hot)",
-   "tt fw tc b c a"
-  ],
-  [
-   "ac",
-   "Air conditioner"
-  ],
-  [
-   "generator",
-   "Generator",
-   "!pm"
-  ],
-  [
-   "solar",
-   "Solar",
-   "!pm"
-  ],
-  [
-   "inverter",
-   "Inverter",
-   "!pm"
-  ],
-  [
-   "airbrake",
-   "Air brakes",
-   "bigmotor"
-  ],
-  [
-   "towcar",
-   "A car you tow behind",
-   "motorhome tc"
-  ],
-  [
-   "fishhouse",
-   "Fish house or drop-down frame",
-   "tt fw th+towable"
-  ],
-  [
-   "canvas",
-   "Pop-up roof or tent ends",
-   "tc b tt"
-  ]
- ],
+ "extras": [],
  "gear": [
   {
    "item": "Flashlight, camera and notepad",
@@ -346,15 +262,15 @@
      "id": "poproof",
      "text": "Raise and lower the roof yourself, and learn the latches",
      "when": [
-      "canvas+tc",
-      "canvas+b"
+      "poproof+tc",
+      "poproof+b"
      ]
     },
     {
      "id": "tentcheck",
      "text": "Open and close the tent ends. Check the canvas, supports and latches",
      "when": [
-      "canvas+tt"
+      "tentends+tt"
      ]
     },
     {
@@ -416,7 +332,9 @@
      "id": "toilet",
      "text": "Have the dealer show you how to empty and clean this toilet",
      "when": [
-      "macerator"
+      "macerator",
+      "cassette",
+      "composting"
      ]
     },
     {
@@ -434,7 +352,7 @@
      "id": "aqbleach",
      "text": "Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions",
      "when": [
-      "hydronic"
+      "aquahot"
      ]
     },
     {
@@ -530,7 +448,8 @@
      "id": "hydronic",
      "text": "Have the dealer show you the hydronic heat, its fluid level and its service schedule",
      "when": [
-      "hydronic"
+      "alde",
+      "aquahot"
      ]
     }
    ]
@@ -659,5 +578,6 @@
    ]
   }
  ],
- "after_road": "Next: use the <a href=\"checklists/arriving\">campsite setup</a> and <a href=\"checklists/leaving\">leaving camp</a> checklists on a short first trip close to home."
+ "after_road": "Next: use the <a href=\"checklists/arriving\">campsite setup</a> and <a href=\"checklists/leaving\">leaving camp</a> checklists on a short first trip close to home.",
+ "buying": true
 }

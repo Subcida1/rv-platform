@@ -32,7 +32,7 @@ def view(d, rv, kind, picks, boxes):
     for q in d["options"]:
         if not fits(q.get("when"), on):
             continue
-        open_ = [c for c in q["choices"] if fits(c[3:], on)]
+        open_ = [c for c in q["choices"] if fits(c[3].split() if len(c) > 3 else None, on)]
         if not open_:
             continue
         want = rv if q["key"] == "type" else kind if q["key"] == "hitch" else picks.get(q["key"])
@@ -55,7 +55,8 @@ def shown(d, on):
 
 def main():
     bad = []
-    for f in sorted((ROOT / "_data/checklists").glob("*.json")):
+    # the other lists use the shared equipment rules: see test-checklists.js
+    for f in [ROOT / "_data/checklists/bus.json"]:
         d = json.loads(f.read_text(encoding="utf-8"))
         types = [c[0] for c in d["options"][0]["choices"]]
         ids = [s["id"] for g in d["groups"] for s in g["steps"]]

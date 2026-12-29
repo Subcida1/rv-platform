@@ -13,86 +13,6 @@
  "after": "Local officials always come first, ahead of this list. Storm and hail damage: read the <a href=\"guides/rv-hail-and-storm-safety\">storm safety guide</a>. Need repairs after? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
-   "key": "type",
-   "label": "What do you have?",
-   "choices": [
-    [
-     "tt",
-     "Travel trailer, hybrid or teardrop",
-     "bumper towable wheels road"
-    ],
-    [
-     "fw",
-     "Fifth wheel",
-     "fifth towable wheels road"
-    ],
-    [
-     "th",
-     "Toy hauler",
-     "wheels road"
-    ],
-    [
-     "popup",
-     "Pop-up, A-frame or folding",
-     "popup bumper towable wheels road"
-    ],
-    [
-     "tc",
-     "Truck camper",
-     "road"
-    ],
-    [
-     "b",
-     "Camper van (Class B)",
-     "motorhome wheels road"
-    ],
-    [
-     "c",
-     "Class C, B+ or Super C",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "a",
-     "Class A",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "bus",
-     "Converted bus (skoolie, shuttle or coach)",
-     "bus motorhome bigmotor wheels road"
-    ],
-    [
-     "pm",
-     "Park model",
-     "pm"
-    ]
-   ]
-  },
-  {
-   "key": "hitch",
-   "label": "What kind of toy hauler?",
-   "when": [
-    "th"
-   ],
-   "choices": [
-    [
-     "bumper",
-     "Bumper pull",
-     "towable"
-    ],
-    [
-     "fifth",
-     "Fifth wheel",
-     "towable"
-    ],
-    [
-     "thm",
-     "Motorhome with a garage",
-     "motorhome bigmotor"
-    ]
-   ]
-  },
-  {
    "key": "hazard",
    "label": "What are you facing?",
    "choices": [
@@ -119,30 +39,7 @@
    ]
   }
  ],
- "extras": [
-  [
-   "pets",
-   "Pets on board"
-  ],
-  [
-   "slides",
-   "Slide-outs",
-   "tt fw th popup tc c a bus"
-  ],
-  [
-   "awning",
-   "Awning"
-  ],
-  [
-   "propane",
-   "Propane"
-  ],
-  [
-   "towcar",
-   "A car you tow behind",
-   "motorhome tc"
-  ]
- ],
+ "extras": [],
  "gear": [
   {
    "item": "Go bag",
@@ -315,7 +212,7 @@
      "id": "slides",
      "text": "Bring the slides in, if it is safe",
      "when": [
-      "slides"
+      "slides+!pm"
      ]
     },
     {

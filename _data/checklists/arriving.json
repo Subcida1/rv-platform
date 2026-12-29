@@ -11,147 +11,8 @@
   "Set the brake or chocks before you unhitch or level, and never get under it on jacks or stabilizers alone."
  ],
  "after": "Your owner's manual wins where it differs. Packing up later? Use the <a href=\"checklists/leaving\">leaving camp checklist</a>. No hookups? See <a href=\"checklists/boondocking\">boondocking</a>. Freezing? See <a href=\"checklists/cold-living\">cold weather living</a>. Something not working? <a href=\"/directory/\">Find an RV technician</a>.",
- "options": [
-  {
-   "key": "type",
-   "label": "What do you have?",
-   "choices": [
-    [
-     "tt",
-     "Travel trailer, hybrid or teardrop",
-     "bumper towable wheels road"
-    ],
-    [
-     "fw",
-     "Fifth wheel",
-     "fifth towable wheels road"
-    ],
-    [
-     "th",
-     "Toy hauler",
-     "wheels road"
-    ],
-    [
-     "popup",
-     "Pop-up, A-frame or folding",
-     "popup bumper towable wheels road"
-    ],
-    [
-     "tc",
-     "Truck camper",
-     "road"
-    ],
-    [
-     "b",
-     "Camper van (Class B)",
-     "motorhome wheels road"
-    ],
-    [
-     "c",
-     "Class C, B+ or Super C",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "a",
-     "Class A",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "bus",
-     "Converted bus (skoolie, shuttle or coach)",
-     "bus motorhome bigmotor wheels road"
-    ]
-   ],
-   "note": "Park model owners: this list is for RVs that travel."
-  },
-  {
-   "key": "hitch",
-   "label": "What kind of toy hauler?",
-   "when": [
-    "th"
-   ],
-   "choices": [
-    [
-     "bumper",
-     "Bumper pull",
-     "towable"
-    ],
-    [
-     "fifth",
-     "Fifth wheel",
-     "towable"
-    ],
-    [
-     "thm",
-     "Motorhome with a garage",
-     "motorhome bigmotor"
-    ]
-   ]
-  },
-  {
-   "key": "toilet",
-   "label": "Do you have a black tank?",
-   "choices": [
-    [
-     "standard",
-     "Yes"
-    ],
-    [
-     "cassette",
-     "No (cassette, composting or no toilet)"
-    ]
-   ]
-  }
- ],
- "extras": [
-  [
-   "slides",
-   "Slide-outs",
-   "tt fw th popup tc c a bus"
-  ],
-  [
-   "awning",
-   "Awning"
-  ],
-  [
-   "autolevel",
-   "Powered leveling jacks",
-   "tt fw th b c a bus"
-  ],
-  [
-   "tankheater",
-   "Tank water heater"
-  ],
-  [
-   "propane",
-   "Propane"
-  ],
-  [
-   "towcar",
-   "A car you tow behind",
-   "motorhome tc"
-  ],
-  [
-   "generator",
-   "Generator",
-   "!pm"
-  ],
-  [
-   "fishhouse",
-   "Fish house or drop-down frame",
-   "tt fw th+towable"
-  ],
-  [
-   "tentends",
-   "Fold-out tent ends",
-   "tt"
-  ],
-  [
-   "canvas",
-   "Pop-up roof",
-   "tc b"
-  ]
- ],
+ "options": [],
+ "extras": [],
  "gear": [
   {
    "item": "Surge protector or EMS",
@@ -184,7 +45,8 @@
    "item": "Sewer hose and support",
    "note": "The support keeps a downhill run.",
    "when": [
-    "standard"
+    "standard",
+    "macerator"
    ]
   }
  ],
@@ -363,7 +225,8 @@
      "id": "sewer",
      "text": "Connect the sewer hose with a steady downhill run. Keep the black valve closed until the tank is nearly full",
      "when": [
-      "standard"
+      "standard",
+      "macerator"
      ],
      "link": [
       "guides/rv-black-tank",
@@ -398,8 +261,8 @@
      "id": "poproof",
      "text": "Raise the pop-up roof once the RV is level, the way its manual says",
      "when": [
-      "canvas+tc",
-      "canvas+b"
+      "poproof+tc",
+      "poproof+b"
      ]
     },
     {
@@ -525,5 +388,8 @@
     }
    ]
   }
+ ],
+ "not_for": [
+  "pm"
  ]
 }

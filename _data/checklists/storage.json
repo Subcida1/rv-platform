@@ -13,115 +13,6 @@
  "after": "Your owner's manual wins where it differs. Winterized it? Bring it back with the <a href=\"checklists/spring\">spring checklist</a>. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
-   "key": "type",
-   "label": "What do you have?",
-   "choices": [
-    [
-     "tt",
-     "Travel trailer, hybrid or teardrop",
-     "bumper towable wheels road"
-    ],
-    [
-     "fw",
-     "Fifth wheel",
-     "fifth towable wheels road"
-    ],
-    [
-     "th",
-     "Toy hauler",
-     "wheels road"
-    ],
-    [
-     "popup",
-     "Pop-up, A-frame or folding",
-     "popup bumper towable wheels road"
-    ],
-    [
-     "tc",
-     "Truck camper",
-     "road"
-    ],
-    [
-     "b",
-     "Camper van (Class B)",
-     "motorhome wheels road"
-    ],
-    [
-     "c",
-     "Class C, B+ or Super C",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "a",
-     "Class A",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "bus",
-     "Converted bus (skoolie, shuttle or coach)",
-     "bus motorhome bigmotor wheels road"
-    ],
-    [
-     "pm",
-     "Park model",
-     "pm"
-    ]
-   ]
-  },
-  {
-   "key": "hitch",
-   "label": "What kind of toy hauler?",
-   "when": [
-    "th"
-   ],
-   "choices": [
-    [
-     "bumper",
-     "Bumper pull",
-     "towable"
-    ],
-    [
-     "fifth",
-     "Fifth wheel",
-     "towable"
-    ],
-    [
-     "thm",
-     "Motorhome with a garage",
-     "motorhome bigmotor"
-    ]
-   ]
-  },
-  {
-   "key": "toilet",
-   "label": "Which toilet?",
-   "choices": [
-    [
-     "standard",
-     "Standard or macerator"
-    ],
-    [
-     "cassette",
-     "Cassette or portable",
-     "",
-     "tt popup tc b c bus"
-    ],
-    [
-     "composting",
-     "Composting"
-    ],
-    [
-     "notoilet",
-     "None",
-     "",
-     "tt popup tc b bus"
-    ]
-   ],
-   "when": [
-    "!pm"
-   ]
-  },
-  {
    "key": "place",
    "label": "Where is the RV?",
    "choices": [
@@ -153,64 +44,7 @@
    ]
   }
  ],
- "extras": [
-  [
-   "tankheater",
-   "Tank water heater"
-  ],
-  [
-   "propane",
-   "Propane"
-  ],
-  [
-   "slides",
-   "Slide-outs",
-   "tt fw th popup tc c a bus"
-  ],
-  [
-   "awning",
-   "Awning"
-  ],
-  [
-   "generator",
-   "Generator",
-   "!pm"
-  ],
-  [
-   "solar",
-   "Solar",
-   "!pm"
-  ],
-  [
-   "lithium",
-   "Lithium battery",
-   "!pm"
-  ],
-  [
-   "aquahot",
-   "Aqua-Hot heating",
-   "fw b c a bus"
-  ],
-  [
-   "alde",
-   "Alde heating",
-   "tt tc b c fw"
-  ],
-  [
-   "truma",
-   "Truma Combi heater",
-   "tt popup tc b c th a bus"
-  ],
-  [
-   "ac",
-   "Air conditioner"
-  ],
-  [
-   "canvas",
-   "Pop-up roof or tent ends",
-   "tc b tt"
-  ]
- ],
+ "extras": [],
  "gear": [
   {
    "item": "Breathable, fitted RV cover",
@@ -305,7 +139,8 @@
      "id": "dump",
      "text": "Dump and rinse the black tank, then the gray. Close the valves",
      "when": [
-      "standard"
+      "standard",
+      "macerator"
      ],
      "link": [
       "guides/rv-black-tank-routine",
@@ -367,7 +202,8 @@
      "id": "dumpcap",
      "text": "Drain any water the taps added to the gray tank, then close the valve and cap the outlet",
      "when": [
-      "standard"
+      "standard",
+      "macerator"
      ]
     },
     {
@@ -405,7 +241,7 @@
      "id": "slides",
      "text": "Clear the slide tops and bring the slides in, unless your maker says otherwise",
      "when": [
-      "slides"
+      "slides+!pm"
      ]
     },
     {
@@ -440,15 +276,15 @@
      "text": "Dry the canvas fully and shut off everything inside, then fold it and latch the roof",
      "when": [
       "popup",
-      "canvas+tc",
-      "canvas+b"
+      "poproof+tc",
+      "poproof+b"
      ]
     },
     {
      "id": "tentstore",
      "text": "Tent ends: dry the canvas fully, then fold them in and latch them",
      "when": [
-      "canvas+tt"
+      "tentends+tt"
      ]
     }
    ]

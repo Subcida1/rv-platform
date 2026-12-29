@@ -69,6 +69,7 @@ SITE_JS = ROOT / 'assets' / 'js' / 'site.js'
 BUILT_URLS = {
     'assets/js/site.js': ('search-match', 'search'),
     'assets/js/search.js': ('places', 'location-data', 'locate'),
+    'assets/js/rvgear.js': ('myrvdata',),
 }
 # The pattern that finds one of those strings, anchored on the leading quote so a
 # querySelector('script[src*="assets/js/search.js"]') probe (double quote) is not touched.

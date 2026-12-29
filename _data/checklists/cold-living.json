@@ -13,115 +13,6 @@
  "after": "Your owner's manual wins where it differs. Pipes already froze? Start with <a href=\"guides/freeze-damage-triage\">freeze damage triage</a>. Leaving it empty? Use the <a href=\"checklists/winterize\">winterizing checklist</a>. No heat? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
-   "key": "type",
-   "label": "What do you have?",
-   "choices": [
-    [
-     "tt",
-     "Travel trailer, hybrid or teardrop",
-     "bumper towable wheels road"
-    ],
-    [
-     "fw",
-     "Fifth wheel",
-     "fifth towable wheels road"
-    ],
-    [
-     "th",
-     "Toy hauler",
-     "wheels road"
-    ],
-    [
-     "popup",
-     "Pop-up, A-frame or folding",
-     "popup bumper towable wheels road"
-    ],
-    [
-     "tc",
-     "Truck camper",
-     "road"
-    ],
-    [
-     "b",
-     "Camper van (Class B)",
-     "motorhome wheels road"
-    ],
-    [
-     "c",
-     "Class C, B+ or Super C",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "a",
-     "Class A",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "bus",
-     "Converted bus (skoolie, shuttle or coach)",
-     "bus motorhome bigmotor wheels road"
-    ],
-    [
-     "pm",
-     "Park model",
-     "pm"
-    ]
-   ]
-  },
-  {
-   "key": "hitch",
-   "label": "What kind of toy hauler?",
-   "when": [
-    "th"
-   ],
-   "choices": [
-    [
-     "bumper",
-     "Bumper pull",
-     "towable"
-    ],
-    [
-     "fifth",
-     "Fifth wheel",
-     "towable"
-    ],
-    [
-     "thm",
-     "Motorhome with a garage",
-     "motorhome bigmotor"
-    ]
-   ]
-  },
-  {
-   "key": "toilet",
-   "label": "Which toilet?",
-   "choices": [
-    [
-     "standard",
-     "Standard or macerator"
-    ],
-    [
-     "cassette",
-     "Cassette or portable",
-     "",
-     "tt popup tc b c bus"
-    ],
-    [
-     "composting",
-     "Composting"
-    ],
-    [
-     "notoilet",
-     "None",
-     "",
-     "tt popup tc b bus"
-    ]
-   ],
-   "when": [
-    "!pm"
-   ]
-  },
-  {
    "key": "water",
    "label": "How are you getting water?",
    "choices": [
@@ -138,60 +29,7 @@
    ]
   }
  ],
- "extras": [
-  [
-   "propane",
-   "Propane"
-  ],
-  [
-   "tankpads",
-   "Tank heating pads",
-   "tt fw th tc b c a bus"
-  ],
-  [
-   "truma",
-   "Truma Combi heater",
-   "tt popup tc b c th a bus"
-  ],
-  [
-   "hydronic",
-   "Hydronic heat (Alde, Aqua-Hot)",
-   "tt fw tc b c a bus"
-  ],
-  [
-   "absorption",
-   "Propane or two-way fridge",
-   "!pm"
-  ],
-  [
-   "lithium",
-   "Lithium battery",
-   "!pm"
-  ],
-  [
-   "generator",
-   "Generator"
-  ],
-  [
-   "unvented",
-   "Portable propane heater"
-  ],
-  [
-   "canvas",
-   "Pop-up roof",
-   "tc b"
-  ],
-  [
-   "woodstove",
-   "Wood stove",
-   "bus"
-  ],
-  [
-   "dieselheat",
-   "Diesel air heater",
-   "bus"
-  ]
- ],
+ "extras": [],
  "gear": [
   {
    "item": "Wireless thermometer with a low-temperature alarm",
@@ -360,7 +198,8 @@
      "id": "hydronic",
      "text": "Hydronic heat: check the fluid level as its maker says, and do not switch it off in a freeze with water in the lines",
      "when": [
-      "hydronic"
+      "alde",
+      "aquahot"
      ]
     }
    ]
@@ -430,7 +269,8 @@
      "id": "valves",
      "text": "Keep the dump valves shut. Dump when the tanks are about two-thirds full, in the warmest part of the day",
      "when": [
-      "standard"
+      "standard",
+      "macerator"
      ],
      "link": [
       "guides/rv-black-tank-routine",
@@ -562,7 +402,7 @@
      "text": "Pop-up roof: do not let snow build up on it, and never lower it with snow on top",
      "when": [
       "popup",
-      "canvas"
+      "poproof"
      ]
     },
     {

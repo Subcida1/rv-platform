@@ -13,86 +13,6 @@
  "after": "Your owner's manual wins where it differs. Also see the <a href=\"checklists/monthly\">monthly</a> and <a href=\"checklists/yearly\">yearly</a> checklists, and keep a log: some makers ask for one on warranty claims. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
-   "key": "type",
-   "label": "What do you have?",
-   "choices": [
-    [
-     "tt",
-     "Travel trailer, hybrid or teardrop",
-     "bumper towable wheels road"
-    ],
-    [
-     "fw",
-     "Fifth wheel",
-     "fifth towable wheels road"
-    ],
-    [
-     "th",
-     "Toy hauler",
-     "wheels road"
-    ],
-    [
-     "popup",
-     "Pop-up, A-frame or folding",
-     "popup bumper towable wheels road"
-    ],
-    [
-     "tc",
-     "Truck camper",
-     "road"
-    ],
-    [
-     "b",
-     "Camper van (Class B)",
-     "motorhome wheels road"
-    ],
-    [
-     "c",
-     "Class C, B+ or Super C",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "a",
-     "Class A",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "bus",
-     "Converted bus (skoolie, shuttle or coach)",
-     "bus motorhome bigmotor wheels road"
-    ],
-    [
-     "pm",
-     "Park model",
-     "pm"
-    ]
-   ]
-  },
-  {
-   "key": "hitch",
-   "label": "What kind of toy hauler?",
-   "when": [
-    "th"
-   ],
-   "choices": [
-    [
-     "bumper",
-     "Bumper pull",
-     "towable"
-    ],
-    [
-     "fifth",
-     "Fifth wheel",
-     "towable"
-    ],
-    [
-     "thm",
-     "Motorhome with a garage",
-     "motorhome bigmotor"
-    ]
-   ]
-  },
-  {
    "key": "place",
    "label": "Where is the RV?",
    "choices": [
@@ -119,23 +39,7 @@
    ]
   }
  ],
- "extras": [
-  [
-   "slides",
-   "Slide-outs",
-   "tt fw th popup tc c a pm bus"
-  ],
-  [
-   "canvas",
-   "Pop-up roof or tent ends",
-   "tc b tt"
-  ],
-  [
-   "aquahot",
-   "Aqua-Hot heating",
-   "fw b c a bus"
-  ]
- ],
+ "extras": [],
  "gear": [
   {
    "item": "Rubber roof cleaner and medium brush",
@@ -321,7 +225,8 @@
      "id": "bunks",
      "text": "Lubricate the bunk slides and lift parts",
      "when": [
-      "canvas",
+      "poproof",
+      "tentends",
       "popup"
      ],
      "aff": "lift lubricant"

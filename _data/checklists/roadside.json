@@ -11,105 +11,8 @@
   "Smoke, fire or a propane smell: get everyone out and far away first, then call 911. Never go back in."
  ],
  "after": "Your owner's manual wins where it differs. Stop problems early with the <a href=\"checklists/leaving\">leaving camp</a> and <a href=\"checklists/monthly\">monthly</a> checklists. Need help? <a href=\"/directory/\">Find an RV technician</a>.",
- "options": [
-  {
-   "key": "type",
-   "label": "What do you have?",
-   "choices": [
-    [
-     "tt",
-     "Travel trailer, hybrid or teardrop",
-     "bumper towable wheels road"
-    ],
-    [
-     "fw",
-     "Fifth wheel",
-     "fifth towable wheels road"
-    ],
-    [
-     "th",
-     "Toy hauler",
-     "wheels road"
-    ],
-    [
-     "popup",
-     "Pop-up, A-frame or folding",
-     "popup bumper towable wheels road"
-    ],
-    [
-     "tc",
-     "Truck camper",
-     "road"
-    ],
-    [
-     "b",
-     "Camper van (Class B)",
-     "motorhome wheels road"
-    ],
-    [
-     "c",
-     "Class C, B+ or Super C",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "a",
-     "Class A",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "bus",
-     "Converted bus (skoolie, shuttle or coach)",
-     "bus motorhome bigmotor wheels road"
-    ]
-   ],
-   "note": "Park model owners: this list is for RVs that travel."
-  },
-  {
-   "key": "hitch",
-   "label": "What kind of toy hauler?",
-   "when": [
-    "th"
-   ],
-   "choices": [
-    [
-     "bumper",
-     "Bumper pull",
-     "towable"
-    ],
-    [
-     "fifth",
-     "Fifth wheel",
-     "towable"
-    ],
-    [
-     "thm",
-     "Motorhome with a garage",
-     "motorhome bigmotor"
-    ]
-   ]
-  }
- ],
- "extras": [
-  [
-   "propane",
-   "Propane"
-  ],
-  [
-   "towcar",
-   "A car you tow behind",
-   "motorhome tc"
-  ],
-  [
-   "airbrake",
-   "Air brakes",
-   "bigmotor"
-  ],
-  [
-   "slides",
-   "Slide-outs",
-   "tt fw th popup tc c a bus"
-  ]
- ],
+ "options": [],
+ "extras": [],
  "gear": [
   {
    "item": "Warning triangles or flares",
@@ -416,5 +319,8 @@
     }
    ]
   }
+ ],
+ "not_for": [
+  "pm"
  ]
 }

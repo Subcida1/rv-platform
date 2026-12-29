@@ -39,6 +39,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     gtag('config', 'G-G8X4MQ0P3X');
   </script>
 <meta name="robots" content="max-image-preview:large">
+<link rel="stylesheet" href="assets/css/rvgear.css?v=8ab5ee19">
 <style>
 #cl fieldset{border:0;padding:0;margin:0 0 18px}#cl legend{font-weight:600;padding:0;margin-bottom:6px}
 #cl fieldset label{display:inline-flex;gap:8px;align-items:center;margin:0 18px 6px 0;min-height:44px}
@@ -63,35 +64,13 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Your ticks stay on this device. Bookmark this page.</p>
  </div>
 <div class="sec prose">
- <div class="wrap narrow" id="cl">
+ <div class="wrap narrow" id="cl" data-list="roadside" data-not-for="pm">
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>Traffic is the biggest danger at the roadside.</b> Smoke, fire or a propane smell: get everyone out and far away first, then call 911. Never go back in.</div>
-<fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="tt" data-tags="bumper towable wheels road" checked> Travel trailer, hybrid or teardrop</label>
-<label><input type="radio" name="type" value="fw" data-tags="fifth towable wheels road"> Fifth wheel</label>
-<label><input type="radio" name="type" value="th" data-tags="wheels road"> Toy hauler</label>
-<label><input type="radio" name="type" value="popup" data-tags="popup bumper towable wheels road"> Pop-up, A-frame or folding</label>
-<label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
-<label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
-<label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
-<label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
-<label><input type="radio" name="type" value="bus" data-tags="bus motorhome bigmotor wheels road"> Converted bus (skoolie, shuttle or coach)</label>
-<p>Park model owners: this list is for RVs that travel.</p>
-</fieldset>
+<div id="cl-rv"></div>
 <p data-when="bus">No one manual covers a converted bus. Go by the bus or chassis maker for the driving parts, and each appliance's own manual for the rest. Air brakes, exits and other bus jobs are on the <a class="link" href="checklists/bus">converted bus checklist</a>.</p>
-<fieldset data-when="th"><legend>What kind of toy hauler?</legend>
-<label><input type="radio" name="hitch" value="bumper" data-tags="towable" checked> Bumper pull</label>
-<label><input type="radio" name="hitch" value="fifth" data-tags="towable"> Fifth wheel</label>
-<label><input type="radio" name="hitch" value="thm" data-tags="motorhome bigmotor"> Motorhome with a garage</label>
-</fieldset>
-<fieldset><legend>Does your RV have any of these?</legend>
-<label><input type="checkbox" name="has-propane" value="propane"> Propane</label>
-<label data-when="motorhome tc"><input type="checkbox" name="has-towcar" value="towcar"> A car you tow behind</label>
-<label data-when="bigmotor"><input type="checkbox" name="has-airbrake" value="airbrake"> Air brakes</label>
-<label data-when="tt fw th popup tc c a bus"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
-</fieldset>
-<p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
-<section><h2>Before the trip</h2>
+<div class="tally"><p role="status" id="cl-count"></p><button type="button" class="linkish" id="cl-hidden" hidden></button></div><progress id="cl-bar" value="0" max="1" aria-label="Steps done"></progress>
+<section data-group><h2>Before the trip</h2>
 <div data-step><label><input type="checkbox" data-id="plan"> <span>Check your roadside plan covers your RV's type, length and weight, and tire service</span></label></div>
 <div data-step><label><input type="checkbox" data-id="numbers"> <span>Write down the plan number, insurance, VIN, and the RV's height, length and weight</span></label></div>
 <div data-step><label><input type="checkbox" data-id="spare"> <span>Check the spare's age and pressure, and that your lug wrench fits. No spare? Know the tire size to ask for</span></label><a class="link" href="tools/tire-date-code">Tire date code →</a></div>
@@ -99,13 +78,13 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="kit"> <span>Pack the roadside kit where you can reach it from outside</span></label></div>
 <div data-step><label><input type="checkbox" data-id="exting"> <span>Show everyone where the extinguishers and exits are. For a small fire, aim at the base and sweep</span></label></div>
 </section>
-<section><h2>If something goes wrong</h2>
+<section data-group><h2>If something goes wrong</h2>
 <div data-step><label><input type="checkbox" data-id="blowout"> <span>Tire blows: hold the wheel firmly, do not hit the brakes, and let it slow down</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="sway"> <span>Trailer sways: ease off the gas, hold the wheel straight, and use the trailer brakes by hand if you have a controller. Do not hit the vehicle brakes or speed up</span></label><a class="link" href="guides/rv-towing-trailer">Towing a trailer →</a></div>
 <div data-step data-when="airbrake"><label><input type="checkbox" data-id="airlow"> <span>Low air warning: get off the road at once, before the brakes lock on by themselves. Do not try to force them off. Call a heavy truck service</span></label></div>
 <div data-step><label><input type="checkbox" data-id="slow"> <span>Hazard lights on. Ease off the gas, brake gently and get as far off the road as you can. Drive on a flat if you must to reach a safe spot</span></label></div>
 </section>
-<section><h2>Once you have stopped</h2>
+<section data-group><h2>Once you have stopped</h2>
 <div data-step><label><input type="checkbox" data-id="brake"> <span>Put it in park and set the parking brake</span></label></div>
 <div data-step><label><input type="checkbox" data-id="fire"> <span>Smoke or fire: everyone and every pet out and far away, then call 911. Fight only a small fire, with your back to a way out</span></label></div>
 <div data-step data-when="propane"><label><input type="checkbox" data-id="gas"> <span>Smell propane: no flames, no switches. Get out, and close the tank valve if you can reach it safely</span></label></div>
@@ -115,7 +94,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="call"> <span>Call for help. Say where you are, the RV's type, size and weight, what happened, and if it can move. In a live lane or in danger, call 911</span></label></div>
 <div data-step><label><input type="checkbox" data-id="photos"> <span>Take photos and note any sounds, smells or warning lights</span></label></div>
 </section>
-<section><h2>Flat tire</h2>
+<section data-group><h2>Flat tire</h2>
 <div data-step><label><input type="checkbox" data-id="pro"> <span>Call for help if traffic is close, the ground is soft or sloped, or your RV is too heavy for your jack</span></label></div>
 <div data-step data-when="bigmotor"><label><input type="checkbox" data-id="apro"> <span>Large motorhome, bus or dual rear wheels: call a tire service</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="hitched"> <span>Keep a trailer hitched to the tow vehicle, with the parking brake on</span></label></div>
@@ -127,7 +106,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="torque"> <span>Fit the spare, snug the nuts in a star pattern, lower it, then torque to your manual's figure</span></label></div>
 <div data-step><label><input type="checkbox" data-id="recheck"> <span>Check the spare's pressure before you drive. Recheck lug torque at 10, 25 and 50 miles, or as your manual says</span></label><a class="link" href="guides/rv-tire-replacement">Tire replacement →</a></div>
 </section>
-<section><h2>Other trouble</h2>
+<section data-group><h2>Other trouble</h2>
 <div data-step><label><input type="checkbox" data-id="hotengine"> <span>Engine running hot: turn off the AC, turn the heater up and stop when safe. Shut it off and never open a hot cap</span></label><a class="link" href="guides/rv-engine-overheating">Engine overheating →</a></div>
 <div data-step><label><input type="checkbox" data-id="hotbrakes"> <span>Brakes soft or smelling hot: stop somewhere safe and let them cool for 10 to 20 minutes. Still soft? Do not drive</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="hothub"> <span>One wheel much hotter than the rest: do not touch it, and do not tow on. It may be a bearing or a stuck brake</span></label><a class="link" href="guides/rv-trailer-wheel-bearings">Wheel bearings →</a></div>
@@ -136,7 +115,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="towcar"><label><input type="checkbox" data-id="toad"> <span>Towed car: unhook it before backing up or being towed</span></label></div>
 <div data-step data-when="motorhome tc"><label><input type="checkbox" data-id="towing"> <span>Before a tow: tell the driver the height and weight. Ask how your maker says to tow it, and take pets, medicine and papers with you</span></label></div>
 </section>
-<section><h2>Before you drive on</h2>
+<section data-group><h2>Before you drive on</h2>
 <div data-step><label><input type="checkbox" data-id="look"> <span>Walk around it. Check tires, lights and closed doors</span></label></div>
 <div data-step data-when="towable towcar"><label><input type="checkbox" data-id="lookhitch"> <span>Check the hitch</span></label></div>
 <div data-step><label><input type="checkbox" data-id="triback"> <span>Pick up the triangles and chocks last</span></label></div>
@@ -164,39 +143,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <script src="assets/js/config.js?v=38019ac8"></script>
  <script src="assets/js/site.js?v=738d7183"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
-<script>(function(){
-var root=document.getElementById('cl'),KEY='orv-checklist-roadside',s={};
-try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
-all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
-function draw(){
- var on={};
- // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
- function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
- // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
- all('fieldset').forEach(function(f){
-  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
-  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
-  var radio=ins[0].type==='radio';
-  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
-  f.hidden=!shown||!open.length||(radio&&open.length<2);
-  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- });
- all('[data-step][data-when],li[data-when],p[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
- all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
- var steps=all('[data-step]').filter(function(el){return !el.hidden});
- var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
- document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';
- var bar=document.getElementById('cl-bar');bar.max=steps.length;bar.value=done;
-}
-function save(){all('input').forEach(function(i){s[i.dataset.id||i.name+':'+i.value]=i.checked});try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
-root.addEventListener('change',function(){save();draw()});
-var pics=document.getElementById('cl-pics');
-function shut(){return all('details').some(function(d){return !d.open&&!d.closest('[hidden]')})}
-if(pics){pics.addEventListener('click',function(){var open=shut();all('details').forEach(function(d){d.open=open})});
-all('details').forEach(function(d){d.addEventListener('toggle',function(){pics.textContent=shut()?'Show all pictures':'Hide all pictures'})})}
-document.getElementById('cl-reset').addEventListener('click',function(){all('[data-step] input').forEach(function(i){i.checked=false});save();draw()});
-draw();
-})();</script>
+<script src="assets/js/rvpics.js?v=b9cdd64d"></script>
+<script src="assets/js/rvgear.js?v=73d41f9d"></script>
+<script src="assets/js/checklist.js?v=11a72bea"></script>
 </body>
 </html>

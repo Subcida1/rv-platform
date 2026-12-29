@@ -1,4 +1,4 @@
-/* RV drawings for /my-rv, copied from the hub mockup. The Class A and Class C outlines were traced
+/* RV drawings for /my-rv and the checklists, copied from the hub mockup. The Class A and Class C outlines were traced
  * from maker side views; confirm that is acceptable before relying on them elsewhere. */
 (function () {
 'use strict';
@@ -121,6 +121,23 @@ P['class-c']={v:'354 568 532 190',s:p('M416 594v-14q0-3 3-3h36q3 0 3 3v14Z',CH,K
 +[[370,682,30,22],[405,700,34,24],[443,700,34,24],[570,706,60,19],[655,686,40,20]].map(a=>hatch(...a)).join('')+vent(560,696,12,10)
 +wheel(533,734,21,8)+wheel(833,732,21,8)+mk(365,597)+mk(365,712)+mk(826,603)+b(363,700,4,14,'#b33a2f',1,'none')}}
 P.none={v:'0 0 156 76',s:'<rect x="22" y="14" width="106" height="48" rx="6" fill="none" stroke="#7f939b" stroke-width="2" stroke-dasharray="6 5"/><path d="M66 32q0-9 9-9t9 8q0 6-9 9v4m0 6v2" fill="none" stroke="var(--fill)" stroke-width="4" stroke-linecap="round"/>'};
+P['camper-van']={v:'14 26 252 139',s:ac(84,45,40,10)+vent(140,40,16,5)
++p('M30 140V60Q30 45 46 45H172Q188 46 200 66L214 92L246 100Q257 104 257 117V134Q257 140 250 140Z')
++q('M30 124H257V134Q257 140 250 140H30Z',K)+q('M30 100H140L128 109H30Z',TL)+l('M30 114H206',GD)
++p('M178 53Q189 55 198 72L208 92H178Z',GL,K)+gl(44,60,40,24,4)+gl(94,60,34,24,4)+l('M136 50V124M172 50V124M214 92L212 124',LN)+b(162,96,7,3,CH,1,'none')+b(182,99,7,3,CH,1,'none')
++p('M244 101L256 107V114H246Z','#e9d9a2',LN)+p('M58 140q0-19 20-19t20 19Z',K,'none')+p('M198 140q0-19 20-19t20 19Z',K,'none')+wheel(78,146,16,6)+wheel(218,146,16,6)+mk(31,52)+mk(31,118)};
+P['pop-up']={v:'0 32 270 133',s:tongue(208,40,128,163)
++p('M52 60L12 90L16 104H52Z','#e9d9a2')+p('M208 60L248 90L244 104H208Z','#e9d9a2')+p('M52 58H208V106H52Z','#efe3bd')
++p('M46 70L24 88L25 96H46Z',GL,K)+p('M214 70L236 88L235 96H214Z',GL,K)+gl(64,70,44,24,3)+gl(156,70,40,24,3)+b(118,64,28,70,W,2,CH)+gl(123,70,18,18,3)
++p('M44 50Q44 46 50 46H210Q216 46 216 50V58H44Z',W)+l('M44 55H216',GD)
++p('M36 104H222V130Q222 134 218 134H40Q36 134 36 130Z')+q('M36 124H222V130Q222 134 218 134H40Q36 134 36 130Z',K)+q('M36 111H118V117H36ZM146 111H222V117H146Z',TL)+b(118,104,28,30,W,1,CH)
++p('M106 134q0-19 20-19t20 19Z',K,'none')+wheel(126,146,15,6)+jack(46,134,163)+jack(200,134,163)};
+P['bus']={v:'4 18 292 147',s:ac(60,38,36,9)+b(130,31,34,6,SI,2)
++p('M12 138V46Q12 37 22 37H214Q224 37 227 46L236 84H268Q282 86 284 100V138Z')
++q('M12 126H284V138H12Z',K)+q('M12 90H232L234 98H12Z',TL)+l('M12 104H236M12 112H236',LN)+l('M12 84H235',GD)
++[24,52,80,108,136,164].map(x=>gl(x,50,23,26,3)).join('')+p('M208 50H218L226 82H208Z',GL,K)+b(190,48,15,78,W,1,CH)+gl(192,52,11,30,2)
++p('M270 94H283V106H270Z','#e9d9a2',LN)+l('M240 96H262M240 101H262M240 106H262',GR)+b(278,126,12,8,CH,2,'none')
++p('M46 138q0-20 21-20t21 20Z',K,'none')+p('M226 138q0-20 21-20t21 20Z',K,'none')+wheel(67,146,17,8)+wheel(247,146,17,8)+mk(14,40)+mk(212,40)};
 const pic=(t,l2='')=>`<svg class="rv" viewBox="${P[t].v}" ${l2?`role="img" aria-label="${l2}"`:'aria-hidden="true"'}>${P[t].s}</svg>`;
 window.RVPics = function (t) { return P[t] ? pic(t) : ''; };
 })();

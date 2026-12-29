@@ -8,22 +8,9 @@
   var SPECS = (typeof window !== 'undefined' ? window.RVSpecs : require('./myrvspecs.js')) || {};
   var SITE = 'https://originrv.com/';
 
-  /* id: [label, checklist type code, drawing] */
-  var TYPES = {
-    'travel-trailer': ['Travel trailer', 'tt', 'travel-trailer'],
-    'fifth-wheel': ['Fifth wheel', 'fw', 'fifth-wheel'],
-    'toy-hauler-bumper': ['Toy hauler, bumper pull', 'th', 'toy-hauler'],
-    'toy-hauler-fifth': ['Toy hauler, fifth wheel', 'th', 'fifth-wheel'],
-    'truck-camper': ['Truck camper', 'tc', 'truck-camper'],
-    'class-a': ['Class A motorhome', 'a', 'class-a'],
-    'class-c': ['Class C motorhome', 'c', 'class-c'],
-    'super-c': ['Super C motorhome', 'c', 'class-c'],
-    'class-b': ['Camper van (Class B)', 'b', ''],
-    'class-b-plus': ['Class B+ motorhome', 'c', 'class-c'],
-    'destination': ['Destination trailer', 'tt', 'destination'],
-    'overland': ['Overland trailer', 'tt', 'travel-trailer']
-  };
-  var MOTOR = /^(class-|super-c)/;
+  var G = typeof window !== 'undefined' ? window.RVGear : require('./rvgear.js');
+  var TYPES = G.TYPES, commit = G.commit;
+  var MOTOR = /^(class-|super-c|toy-hauler-motor|bus)/;
 
   var MISS = 'We could not match any recalls to this make and model name. That does not mean your RV has none. ' +
     'The federal list may file it under a different name. Check your VIN with the maker.';
@@ -70,35 +57,21 @@
 
   var PLACE = { damp: 'you camp in damp weather', salt: 'you camp on the coast or salted roads',
     dust: 'you camp in dusty places', cold: 'you camp in freezing weather', heat: 'it is heating season',
-    ac: 'you are using the air conditioner', tank: 'you have a tank water heater',
-    tankless: 'you have a tankless water heater' };
-  var TYPEWORDS = ['tt', 'fw', 'th', 'popup', 'tc', 'b', 'c', 'a', 'pm', 'towable', 'motorhome', 'bumper',
-    'fifth', 'wheels', 'road', 'bigmotor'];
+    ac: '' };
 
-  function tagsFor(ty) {
-    var code = TYPES[ty][1], tags = {};
-    [code].concat((D.types[code] || '').split(' ')).forEach(function (t) { tags[t] = 1; });
-    if (ty === 'toy-hauler-bumper') tags.towable = tags.bumper = 1;
-    if (ty === 'toy-hauler-fifth') tags.towable = tags.fifth = tags.fw = 1;
-    return tags;
-  }
-
-  /* "a+b" needs both, "!x" means not x, a list of alternatives means any */
-  function has(tags, alt) {
-    return alt.split('+').every(function (t) { return t.charAt(0) === '!' ? !tags[t.slice(1)] : tags[t]; });
-  }
-
-  /* null when the job is for another type, '' when it always applies, else the condition */
-  function condition(step, tags) {
+  /* null when the job is for another RV, '' when it always applies, else the condition */
+  function condition(step, on) {
     if (!step.when || !step.when.length) return '';
     var best = null;
     for (var i = 0; i < step.when.length; i++) {
       var need = [], ok = true;
       step.when[i].split('+').forEach(function (t) {
-        if (t.charAt(0) === '!' || TYPEWORDS.indexOf(t) !== -1) { if (!has(tags, t)) ok = false; return; }
-        var extra = D.extras[t];
-        if (extra && extra[1] && !extra[1].split(' ').some(function (a) { return has(tags, a); })) ok = false;
-        need.push(PLACE[t] || 'you have ' + (extra ? extra[0] : t).toLowerCase());
+        var not = t.charAt(0) === '!', word = not ? t.slice(1) : t;
+        var known = G.WORDS.indexOf(word) !== -1 || Object.prototype.hasOwnProperty.call(G.IDS, word);
+        if (!known) { if (!not) need.push(PLACE[word] || 'you have ' + word); return; }
+        var v = on[word];
+        if (v === undefined) { if (!not) need.push('you have ' + G.SAYS[word]); else if (word === 'noheater') need.push('you have a water heater'); return; }
+        if ((not ? !v : !!v) === false) ok = false;
       });
       if (!ok) continue;
       if (!need.length) return '';
@@ -115,12 +88,13 @@
     return days;
   }
 
-  function upkeep(ty) {
-    var tags = tagsFor(ty), out = { core: [], more: [] };
+  function upkeep(ty, has) {
+    var on = G.tokens({ ty: ty, has: has }), out = { core: [], more: [] };
+    if (ty === 'toy-hauler-fifth') on.fw = 1;
     D.lists.forEach(function (list) {
       var core = [], more = [];
       list.steps.forEach(function (s) {
-        var iff = condition(s, tags);
+        var iff = condition(s, on);
         if (iff === null) return;
         (list.core.indexOf(s.id) !== -1 ? core : more).push({ id: s.id, key: list.id + '.' + s.id,
           text: s.text, link: s.link, iff: iff, days: every(s.text, list.days) });
@@ -158,14 +132,15 @@
   function planOf(rv) {
     return plansForType(rv).filter(function (p) { return p.fp === rv.fp; })[0] || null;
   }
-  function named(rv) { return rv.yr + ' ' + short(rv.mk) + ' ' + rv.md; }
+  function named(rv) { return rv.md ? rv.yr + ' ' + short(rv.mk) + ' ' + rv.md : TYPES[rv.ty][0]; }
 
-  /* what saving `next` would throw away, in words, or '' when it is the RV already saved */
+  /* what saving `next` would throw away, in words, or '' when nothing is lost */
   function replaces(rv, next, done) {
-    if (!rv || !next.mk || !next.md) return '';
-    if (next.mk === rv.mk && next.md === rv.md && (!next.yr || next.yr === rv.yr)) return '';
-    return 'You have a ' + named(rv) + ' saved. Saving this one replaces it' +
-      (done && Object.keys(done).length ? ' and clears the jobs you marked Done.' : '.');
+    var jobs = done && Object.keys(done).length;
+    if (!rv) return '';
+    var other = G.changed(rv, next) || (!!rv.yr && !!next.yr && rv.yr !== next.yr);
+    if (!other || (!rv.md && !jobs && !rv.has)) return '';
+    return 'You have a ' + named(rv) + ' saved. Saving this one replaces it' + (jobs ? ' and clears the jobs you marked Done.' : '.');
   }
 
   /* The figures are for one model year, and most RVs on the road are older than that. */
@@ -192,7 +167,7 @@
       dry: ['Dry weight (lb)', 'Unloaded weight (UVW)', 'Many labels do not print this one.']
     };
   }
-  function carKey(rv) { return [rv.mk, rv.md, rv.yr].join('|'); }
+  function carKey(rv) { return [rv.mk || '', rv.md || '', rv.yr || rv.ty].join('|'); }
 
   /* "7,500 lb" and "7.500" are 7500, an empty box is 0, anything else is null */
   function pounds(text) {
@@ -257,14 +232,20 @@
 
   /* ---------------- the RV itself, the calendar link and file ---------------- */
 
+  /* the type is required. Make, model and year are all three or none. */
   function valid(rv) {
     if (rv && rv.mk === 'Jayco' && rv.md === 'Grayhawk') rv.md = 'Greyhawk';   // saved before the spelling was fixed
-    if (!rv || !Object.prototype.hasOwnProperty.call(TYPES, rv.ty) || !/^(19|20)\d\d$/.test(rv.yr)) return null;
-    if (!D.models.some(function (m) { return m[0] === rv.mk && m[1] === rv.md; })) return null;
-    var out = { mk: rv.mk, md: rv.md, yr: rv.yr, ty: rv.ty };
-    if (rv.fp && planOf(rv)) out.fp = rv.fp;
-    if (rv.alt && /^[\w .,&+'()\/-]{1,60}$/.test(rv.alt)) out.alt = rv.alt;
+    if (!rv || !Object.prototype.hasOwnProperty.call(TYPES, rv.ty)) return null;
+    var out = { ty: rv.ty };
+    if (rv.mk || rv.md || rv.yr) {
+      if (!/^(19|20)\d\d$/.test(rv.yr) || !modelOf(rv)) return null;
+      out = { mk: rv.mk, md: rv.md, yr: rv.yr, ty: rv.ty };
+      if (rv.fp && planOf(rv)) out.fp = rv.fp;
+      if (rv.alt && /^[\w .,&+'()\/-]{1,60}$/.test(rv.alt)) out.alt = rv.alt;
+    }
     if (+rv.n === 2) out.n = 2;   // the second RV: its calendar reminders must not replace the first one's
+    var has = G.cleanHas(rv.has);
+    if (Object.keys(has).length) out.has = has;
     return out;
   }
 
@@ -281,6 +262,7 @@
     var from = raw && typeof raw.rv === 'object' && raw.rv, text = {};
     if (!from) return null;
     Object.keys(from).forEach(function (k) { if (/^(string|number)$/.test(typeof from[k])) text[k] = String(from[k]); });
+    text.has = from.has;
     var car = valid(text);
     if (!car) return null;
     var known = {}, done = {}, own = ownAny(raw.own);
@@ -302,26 +284,6 @@
   /* the RV with these fields changed and every other one kept */
   function amend(rv, fields) { return valid(Object.assign({}, rv, fields)); }
 
-  /* All of these keys or none. A key that held something is never removed, because a browser that
-     refuses every write would not let it back. Keys that are new go first, then the old values go
-     back in rounds: each that gets shorter makes room for the ones that get longer. */
-  function commit(values, box) {
-    var was = {}, k;
-    try { for (k in values) was[k] = box.getItem(k); } catch (e) { return false; }
-    try {
-      for (k in values) box.setItem(k, JSON.stringify(values[k]));
-      return true;
-    } catch (e) {
-      for (k in was) if (was[k] === null) box.removeItem(k);
-      Object.keys(was).forEach(function () {
-        for (k in was) {
-          if (was[k] === null || box.getItem(k) === was[k]) continue;
-          try { box.setItem(k, was[k]); } catch (e2) { /* no room yet: the next round tries again */ }
-        }
-      });
-      return false;
-    }
-  }
   /* a reminder opens the RV it is about: is that the second one? */
   function forSecond(link, first, other) {
     var hits = function (r) { return !!r && carKey(r) === carKey(link); };
@@ -363,8 +325,11 @@
   }
 
   function calendar(rv, today) {
-    var url = SITE + 'my-rv#rv=' + new URLSearchParams(valid(rv)).toString();
-    var name = rv.yr + ' ' + short(rv.mk) + ' ' + rv.md;
+    /* equipment never goes in a link: calendars sync to other people's servers */
+    var link = valid(rv);
+    delete link.has;
+    var url = SITE + 'my-rv#rv=' + new URLSearchParams(link).toString();
+    var name = named(rv);
     var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//OriginRV//My RV//EN'];
     D.lists.forEach(function (list) {
       var start = addDays(today, list.days);
@@ -415,7 +380,7 @@
     if (stored() === seen) return true;
     seen = stored();
     rv = valid(store.get('myrv'));
-    if (rv) showHome(); else showPicker();
+    if (rv) showHome(); else showEmpty();
     note('Your saved RVs changed in another tab, so this page was refreshed.' + (quiet === true ? '' : ' Try again.'));
     if (quiet !== true) window.scrollTo(0, 0);
     return false;
@@ -456,106 +421,63 @@
   function same(list) { return list.filter(function (v, i) { return list.indexOf(v) === i; }).sort(); }
   function pair(v) { return [v, v]; }
 
-  function makePicked() {
-    var mk = $('my-make').value;
-    fill($('my-model'), same(D.models.filter(function (m) { return m[0] === mk; })
-      .map(function (m) { return m[1]; })).map(pair), mk ? 'Choose a model' : 'Choose a make first');
-    modelPicked();
-  }
-  function modelPicked() {
-    var mk = $('my-make').value, md = $('my-model').value, segs = [], years = [];
-    D.models.forEach(function (m) { if (m[0] === mk && m[1] === md) segs = segs.concat(m[2]); });
-    for (var y = new Date().getFullYear() + 1; y >= 1973; y--) years.push([y, y]);
-    fill($('my-year'), md ? years : [], md ? 'Choose a year' : 'Choose a model first');
-    var types = Object.keys(TYPES).filter(function (t) {
-      return !segs.length || segs.indexOf(t.indexOf('toy-hauler') === 0 ? 'toy-hauler' : t) !== -1;
-    });
-    fill($('my-type'), md ? types.map(function (t) { return [t, TYPES[t][0]]; }) : [], 'Choose a type');
-    if (md && types.length === 1) $('my-type').value = types[0];
-    $('my-type-field').hidden = !md || types.length < 2;
-    var plans = md ? plansFor(mk, md) : [];
-    fill($('my-plan'), plans.map(planChoice), 'Skip this, or choose yours');
-    $('my-plan-field').hidden = !plans.length;
-    warn();
-  }
-  function warn() {
-    var text = replaces(rv, { mk: $('my-make').value, md: $('my-model').value, yr: $('my-year').value }, store.get('myrv-done'));
-    $('my-replace').textContent = text;
-    $('my-replace').hidden = !text || adding;
-    $('my-add').hidden = !adding && !(text && !second());
-  }
   function planChoice(p) {
     var length = p.cells[p.line.cols.indexOf('Length')];
     return [p.fp, p.name + (length ? ' (' + length + ')' : '')];
   }
-  /* Model I comes as a travel trailer and as a fifth wheel: the floorplan says which */
-  function planPicked() {
-    var p = plansFor($('my-make').value, $('my-model').value).filter(function (x) { return x.fp === $('my-plan').value; })[0];
-    if (p && typeFor(p.line.ty)) $('my-type').value = p.line.ty;
-  }
-  /* and a type that the chosen floorplan does not come in takes the floorplan away */
-  function typePicked() {
-    if (!planOf({ mk: $('my-make').value, md: $('my-model').value, ty: $('my-type').value, fp: $('my-plan').value })) $('my-plan').value = '';
-  }
-
-  /* start: what to fill in, from a specs page link or from the saved RV */
-  function showPicker(start, add) {
-    var from = add ? null : start || rv;
-    adding = !!add;
+  /* no RV yet: the button that starts one, and the backup loader */
+  function showEmpty() {
     note('');
-    $('my-save').hidden = adding;
-    $('my-load-row').hidden = !!rv;
-    /* a specs link to the RV already saved: keep what the link does not know */
-    if (start && rv && start.mk === rv.mk && start.md === rv.md) {
-      from = { mk: rv.mk, md: rv.md, yr: rv.yr, ty: start.ty || rv.ty, fp: start.fp || rv.fp };
-    }
-    $('my-h1').textContent = adding ? 'Which is your second RV?' : 'Which RV is yours?';
+    $('my-h1').textContent = 'Which RV is yours?';
     $('my-lede').hidden = false;
     $('my-home').hidden = true;
     $('my-pick').hidden = false;
-    $('my-cancel').hidden = !rv;
-    if (rv) $('my-h1').focus();
-    $('my-err').textContent = '';
-    fill($('my-make'), same(D.models.map(function (m) { return m[0]; })).map(pair), 'Choose a make');
-    if (from) $('my-make').value = from.mk;
-    makePicked();
-    if (!from) return;
-    $('my-model').value = from.md;
-    modelPicked();
-    if (from.yr) $('my-year').value = from.yr;
-    if (from.ty) $('my-type').value = from.ty;
-    $('my-plan').value = from.fp || '';
-    warn();
+    $('my-load-row').hidden = false;
   }
 
-  function save(add) {
+  /* the fill-out dialog. add: a second RV. start: what a specs page link filled in. */
+  function edit(step, add, start) {
     if (!fresh()) return;
-    var next = valid({ mk: $('my-make').value, md: $('my-model').value, yr: $('my-year').value,
-      ty: $('my-type').value, fp: $('my-plan').value });
-    if (!next) {
-      $('my-err').textContent = 'Choose a make, model, year' + ($('my-type-field').hidden ? '.' : ' and type.');
-      return;
-    }
-    var changed = !rv || rv.mk !== next.mk || rv.md !== next.md || rv.yr !== next.yr;
-    if (!add && rv && !changed && rv.alt) next.alt = rv.alt;
-    else if (modelOf(next)[5]) next = valid(Object.assign({ alt: modelOf(next)[5] }, next));
-    if (add) {
+    G.openFlow({ rv: add ? null : start || rv, step: step, done: 'Save and see My RV',
+      save: function (next) { save(next, add); } });
+  }
+
+  function save(next, add) {
+    if (!fresh()) return;
+    var moved = !rv || add || G.changed(rv, next) || rv.yr !== next.yr;
+    if (moved) delete next.alt;
+    next = valid(next);
+    if (!next) return;
+    var model = next.md && modelOf(next);
+    if (moved && model && model[5]) next = amend(next, { alt: model[5] });
+    delete next.n;
+    var asSecond = function () {
       if (rv.n !== 2) next.n = 2;
       if (put({ rv: next, done: {}, own: null }, mine())) arrive();
-      else $('my-err').textContent = 'This browser would not save a second RV.';
-      return;
-    }
-    if (rv && rv.n) next.n = rv.n;
-    var kept = write(rv && changed ? { myrv: next, 'myrv-done': {} } : { myrv: next });
-    if (!kept && valid(store.get('myrv'))) {
-      $('my-err').textContent = 'This browser would not save it. Your ' + named(rv) + ' is still here.';
-      return;
-    }
-    rv = next;
-    if (kept && !flags.day) flags.day = ymd(new Date());
-    if (kept) count('myrv_saved');
-    arrive();
-    $('my-unsaved').hidden = kept;
+      else tell('This browser would not save a second RV.');
+    };
+    if (add) { asSecond(); return; }
+    var lost = replaces(rv, next, store.get('myrv-done'));
+    var keepIt = function () {
+      if (rv && rv.n) next.n = rv.n;
+      var wipe = !!rv && (G.changed(rv, next) || (!!rv.yr && rv.yr !== next.yr));
+      var kept = write(wipe ? { myrv: next, 'myrv-done': {} } : { myrv: next });
+      if (!kept && valid(store.get('myrv'))) { note('This browser would not save it. Your ' + named(rv) + ' is still here.'); return; }
+      rv = next;
+      if (kept && !flags.day) flags.day = ymd(new Date());
+      if (kept) count('myrv_saved');
+      arrive();
+      $('my-unsaved').hidden = kept;
+    };
+    if (!lost) { keepIt(); return; }
+    ask(lost, 'Replace it', function () { if (fresh()) keepIt(); });
+    if (second()) return;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn btn-secondary';
+    b.textContent = 'Save as my second RV';
+    b.onclick = function () { if (fresh()) asSecond(); };
+    $('my-ask').querySelector('p:last-child').appendChild(b);
   }
   function arrive() {
     showHome();
@@ -573,7 +495,7 @@
   }
   function keepHtml(other) {
     return '<section class="panel" id="my-keep"><h2>Backup and second RV</h2>' +
-      '<p>A backup file holds your RV, its Done jobs and its label weights. Save one, send it to your other device, and load it there on this page.</p>' +
+      '<p>A backup file holds your RV, its equipment, Done jobs and label weights. Save one, send it to your other device, and load it there on this page.</p>' +
       '<p><button type="button" class="btn btn-secondary" data-backup>Save a backup file</button> ' +
         '<button type="button" class="btn btn-secondary" data-load>Load a backup file</button></p>' +
       '<p>' + (other ? 'Second RV saved: <b>' + esc(named(other.rv)) + '</b>. ' : '') + '<button type="button" class="btn btn-secondary" ' +
@@ -595,7 +517,7 @@
   }
   function askDrop() {
     if (!fresh()) return;
-    ask('Remove your ' + named(second().rv) + ', with its Done jobs and label weights?', 'Remove it', drop);
+    ask('Remove your ' + named(second().rv) + ', with its equipment, Done jobs and label weights?', 'Remove it', drop);
   }
   function drop() {
     if (!fresh()) return;
@@ -622,7 +544,7 @@
       };
       if (!rv) { load(); return; }
       ask('That file holds your ' + names(got.rvs) + (got.saved ? ', saved on ' + day(new Date(got.saved + 'T12:00')) : '') +
-        '. Loading it replaces everything saved here: your ' + names([mine()].concat(second() || [])) + ', with Done jobs and label weights.', 'Load the file', load);
+        '. Loading it replaces everything saved here: your ' + names([mine()].concat(second() || [])) + ', with equipment, Done jobs and label weights.', 'Load the file', load);
     }, function () { tell('This browser could not open that file. Nothing was changed.'); });
   }
 
@@ -802,9 +724,51 @@
     $('my-plan2').onchange = function () { document.querySelector('[data-plan]').disabled = !this.value; };
   }
 
+  /* what was said about one group of equipment, and what was not */
+  function summary(s) {
+    var on = G.typeWords(rv.ty), mine = rv.has || {}, have = [], open = [];
+    s.qs.forEach(function (q) {
+      var a = q.o.filter(function (o) { return G.fit(on, o[2]) !== 0; });
+      if (G.fit(on, q.when) === 0 || !a.length) return;
+      var yes = a.filter(function (o) { return mine[o[0]] === 1; });
+      if (!yes.length && !a.every(function (o) { return mine[o[0]] === 0; })) { open.push(q.id === 'propane' ? 'propane' : q.q.toLowerCase()); return; }
+      if (q.id === 'propane') have.push(yes.length ? 'propane' : 'no propane');
+      else yes.forEach(function (o) {
+        have.push(o[0] === 'notoilet' ? 'no toilet' : o[0] === 'noheater' ? 'no water heater'
+          : G.SAYS[o[0]].replace(/^an? /, ''));
+      });
+    });
+    var text = have.join(', ');
+    return { have: text.charAt(0).toUpperCase() + text.slice(1), open: open };
+  }
+  function equipmentHtml() {
+    var on = G.typeWords(rv.ty);
+    return '<section class="panel" id="my-gear"><h2>Equipment</h2><p>Your checklists and upkeep jobs go by this.</p>' +
+      G.STEPS.filter(function (s) {
+        return s.qs && s.qs.some(function (q) { return G.fit(on, q.when) !== 0 && q.o.some(function (o) { return G.fit(on, o[2]) !== 0; }); });
+      }).map(function (s) {
+        var m = summary(s);
+        return '<div class="eq"><h3>' + esc(s.name) + '</h3>' + (m.have || !m.open.length ? '<p>' + esc(m.have || 'None of the listed equipment') + '</p>' : '') +
+          (m.open.length ? '<p class="todo">Not filled in: ' + esc(m.open.join(', ')) + '</p>' : '') +
+          '<button type="button" class="btn btn-secondary btn-sm" data-edit="' + s.id + '" aria-label="' + (m.have ? 'Edit ' : 'Add ') + esc(s.name.toLowerCase()) + '">' +
+          (m.have ? 'Edit' : 'Add') + '</button></div>';
+      }).join('') + '</section>';
+  }
+  function listsHtml() {
+    var on = G.tokens(rv);
+    return '<section class="panel"><h2>Your checklists</h2><p>Cut down to the steps that fit this RV.</p>' +
+      D.counts.filter(function (c) { return c.not.indexOf(TYPES[rv.ty][1]) < 0; }).map(function (c) {
+        var all = Object.assign({}, on);
+        c.today.forEach(function (t) { all[t] = 0; });
+        c.on.forEach(function (t) { all[t] = 1; });
+        var n = c.rules.reduce(function (sum, r) { return sum + (G.fit(all, r[0]) === 0 ? 0 : r[1]); }, 0);
+        return row('checklists/' + c.id, c.label, n + ' steps');
+      }).join('') + row('checklists/', 'All checklists') + '</section>';
+  }
+
   function showHome() {
-    var t = TYPES[rv.ty], log = store.get('myrv-done') || {}, u = upkeep(rv.ty), other = second();
-    var model = modelOf(rv);
+    var t = TYPES[rv.ty], log = store.get('myrv-done') || {}, u = upkeep(rv.ty, rv.has), other = second();
+    var model = rv.md && modelOf(rv);
     var warranty = D.warranty[rv.mk];
     var rest = u.more.reduce(function (n, g) { return n + g.jobs.length; }, 0);
     note('');
@@ -818,19 +782,25 @@
       (other ? '<p id="my-swap"><button type="button" class="btn btn-secondary btn-block" data-swap>Switch to your ' + esc(named(other.rv)) + '</button></p>' : '') +
       '<p class="note-sm">Saved in this browser only. An iPhone may forget it after a week of browsing without a visit, so save a backup file at the end of this page.</p>' +
       '<p class="note-sm" id="my-unsaved" role="alert" hidden>This browser would not save it, so you will have to pick it again next time.</p>' +
-      '<section class="panel"><h2>Recalls</h2><div id="my-recalls" aria-live="polite"></div></section>' + specsHtml() +
+      equipmentHtml() + listsHtml() +
+      (model ? '<section class="panel"><h2>Recalls</h2><div id="my-recalls" aria-live="polite"></div></section>' + specsHtml()
+        : '<section class="panel"><h2>Recalls, specs and manual</h2><p>Add the make and model to see them here.</p>' +
+          '<p><button type="button" class="btn btn-secondary" data-edit="model">Add make and model</button></p>' +
+          row('tools/rv-recall-lookup', 'OriginRV recall lookup', 'Look up by VIN') +
+          row('manuals/', 'Manuals for your appliances', 'Converter, furnace, fridge, axles and more') + '</section>') +
       '<section class="panel"><h2>Upkeep</h2><p class="note-sm">Tap Done to see the next date. Your owner\'s manual wins where it differs.</p>' +
         jobsHtml(u.core, log) +
         (rest ? '<details class="myrv-more"><summary>More upkeep jobs</summary>' + jobsHtml(u.more, log) + '</details>' : '') +
         '<p><button type="button" class="btn btn-primary btn-block" data-ics>Add reminders to my calendar</button></p>' +
         '<p class="note-sm">Three repeating reminders. Each links back here with your RV.</p></section>' +
-      '<section class="panel"><h2>Manual</h2>' +
+      (model ? '<section class="panel"><h2>Manual</h2>' +
         '<p class="note-sm">Look for ' + esc(rv.md) + ', ' + esc(rv.yr) + (model[3] ? '. Years listed: ' + esc(model[3]) : '') + '.</p>' +
         /* link text names no make or model: nothing about the RV goes into a click count */
         (D.urls[model[4]] ? row(D.urls[model[4]], 'Maker\'s manual library', 'Opens the maker\'s site')
           : '<p class="note-sm">We have not found a manual online from this maker. Ask the maker or a dealer.</p>') +
         (warranty ? row(warranty, 'Warranty', 'Opens the maker\'s site') : '') +
-        row('manuals/', 'Manuals for your appliances', 'Converter, furnace, fridge, axles and more') + '</section>' + keepHtml(other);
+        row('manuals/', 'Manuals for your appliances', 'Converter, furnace, fridge, axles and more') + '</section>' : '') + keepHtml(other);
+    if (!model) return;
     fillPlans();
     loadRecalls();
   }
@@ -901,26 +871,20 @@
     if (spare) put(spare, null);
     var linked = takeLink();
 
-    $('my-make').onchange = makePicked;
-    $('my-model').onchange = modelPicked;
-    $('my-plan').onchange = planPicked;
-    $('my-type').onchange = typePicked;
-    $('my-year').onchange = warn;
-    $('my-save').onclick = function () { save(); };
-    $('my-add').onclick = function () { save(true); };
+    $('my-start').onclick = function () { edit('type'); };
     $('my-file').onchange = function () { loadBackup(this.files[0]); this.value = ''; };
-    $('my-cancel').onclick = function () { showHome(); $('my-h1').focus(); };
     root.addEventListener('click', function (e) {
       /* stop the site-wide outbound counter: a maker's address names the RV */
       if (e.target.closest('a[target="_blank"]')) e.stopPropagation();
       var b = e.target.closest('button');
       if (!b) return;
-      if (b.hasAttribute('data-change')) showPicker();
+      if (b.hasAttribute('data-change')) edit('type');
+      if (b.hasAttribute('data-edit')) edit(b.getAttribute('data-edit'));
       if (b.hasAttribute('data-retry')) loadRecalls();
       if (b.hasAttribute('data-ics')) download();
       if (b.hasAttribute('data-plan')) savePlan();
       if (b.hasAttribute('data-swap')) swap();
-      if (b.hasAttribute('data-add')) showPicker(null, true);
+      if (b.hasAttribute('data-add')) edit('type', true);
       if (b.hasAttribute('data-backup')) saveBackup();
       if (b.hasAttribute('data-load')) $('my-file').click();
       if (b.hasAttribute('data-drop')) askDrop();
@@ -950,7 +914,13 @@
     }
     var pick = fromSpecs(window.RV_PICK);
     seen = stored();
-    if (pick) showPicker(pick); else if (rv) showHome(); else showPicker();
+    if (rv) showHome(); else showEmpty();
+    if (pick) {
+      /* a specs link to the RV already saved keeps what the link does not know */
+      if (rv && rv.mk === pick.mk && rv.md === pick.md) pick = { mk: rv.mk, md: rv.md, yr: rv.yr, ty: pick.ty || rv.ty, fp: pick.fp || rv.fp, has: rv.has };
+      else pick.ty = pick.ty || (rv && rv.md === pick.md ? rv.ty : '');
+      edit('model', false, pick);
+    }
   }
 
   document.addEventListener('DOMContentLoaded', boot);

@@ -39,6 +39,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     gtag('config', 'G-G8X4MQ0P3X');
   </script>
 <meta name="robots" content="max-image-preview:large">
+<link rel="stylesheet" href="assets/css/rvgear.css?v=8ab5ee19">
 <style>
 #cl fieldset{border:0;padding:0;margin:0 0 18px}#cl legend{font-weight:600;padding:0;margin-bottom:6px}
 #cl fieldset label{display:inline-flex;gap:8px;align-items:center;margin:0 18px 6px 0;min-height:44px}
@@ -63,73 +64,36 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Your ticks stay on this device. Bookmark this page.</p>
  </div>
 <div class="sec prose">
- <div class="wrap narrow" id="cl">
+ <div class="wrap narrow" id="cl" data-list="leaving" data-not-for="pm">
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>One missed step can wreck the RV or hurt someone on the road.</b> Do the final walkaround yourself, every time, and do not let anyone rush it.</div>
-<fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="tt" data-tags="bumper towable wheels road" checked> Travel trailer, hybrid or teardrop</label>
-<label><input type="radio" name="type" value="fw" data-tags="fifth towable wheels road"> Fifth wheel</label>
-<label><input type="radio" name="type" value="th" data-tags="wheels road"> Toy hauler</label>
-<label><input type="radio" name="type" value="popup" data-tags="popup bumper towable wheels road"> Pop-up, A-frame or folding</label>
-<label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
-<label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
-<label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
-<label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
-<label><input type="radio" name="type" value="bus" data-tags="bus motorhome bigmotor wheels road"> Converted bus (skoolie, shuttle or coach)</label>
-<p>Park model owners: this list is for RVs that travel.</p>
-</fieldset>
+<div id="cl-rv"></div>
 <p data-when="bus">No one manual covers a converted bus. Go by the bus or chassis maker for the driving parts, and each appliance's own manual for the rest. Air brakes, exits and other bus jobs are on the <a class="link" href="checklists/bus">converted bus checklist</a>.</p>
-<fieldset data-when="th"><legend>What kind of toy hauler?</legend>
-<label><input type="radio" name="hitch" value="bumper" data-tags="towable" checked> Bumper pull</label>
-<label><input type="radio" name="hitch" value="fifth" data-tags="towable"> Fifth wheel</label>
-<label><input type="radio" name="hitch" value="thm" data-tags="motorhome bigmotor"> Motorhome with a garage</label>
-</fieldset>
-<fieldset><legend>Which toilet?</legend>
-<label><input type="radio" name="toilet" value="standard" checked> Standard or macerator</label>
-<label data-when="tt popup tc b c bus"><input type="radio" name="toilet" value="cassette"> Cassette or portable</label>
-<label><input type="radio" name="toilet" value="composting"> Composting</label>
-<label data-when="tt popup tc b bus"><input type="radio" name="toilet" value="notoilet"> None</label>
-</fieldset>
-<fieldset><legend>What is the road like?</legend>
-<label><input type="radio" name="route" value="flat" checked> Mostly flat</label>
-<label><input type="radio" name="route" value="mountain"> Mountain grades</label>
-</fieldset>
-<fieldset><legend>Does your RV have any of these?</legend>
-<label data-when="tt fw th popup tc c a bus"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
-<label><input type="checkbox" name="has-awning" value="awning"> Awning</label>
-<label data-when="motorhome bus"><input type="checkbox" name="has-autolevel" value="autolevel"> Powered leveling jacks</label>
-<label><input type="checkbox" name="has-tankheater" value="tankheater"> Water heater</label>
-<label data-when="!pm"><input type="checkbox" name="has-inverter" value="inverter"> Inverter</label>
-<label><input type="checkbox" name="has-propane" value="propane"> Propane</label>
-<label data-when="motorhome tc"><input type="checkbox" name="has-towcar" value="towcar"> A car you tow behind</label>
-<label data-when="bigmotor"><input type="checkbox" name="has-airbrake" value="airbrake"> Air brakes</label>
-<label data-when="!pm"><input type="checkbox" name="has-generator" value="generator"> Generator</label>
-<label data-when="tt fw th tc b c a"><input type="checkbox" name="has-dropbed" value="dropbed"> Drop-down or lift bed</label>
-<label data-when="tt fw th c a bus"><input type="checkbox" name="has-resfridge" value="resfridge"> Residential fridge</label>
-<label data-when="tt fw th c a bus"><input type="checkbox" name="has-laundry" value="laundry"> Washer, dryer or dishwasher</label>
-<label data-when="tt fw th+towable"><input type="checkbox" name="has-fishhouse" value="fishhouse"> Fish house or drop-down frame</label>
-<label data-when="tt"><input type="checkbox" name="has-tentends" value="tentends"> Fold-out tent ends</label>
-<label data-when="tc b"><input type="checkbox" name="has-canvas" value="canvas"> Pop-up roof</label>
-<label data-when="tc"><input type="checkbox" name="has-unloaded" value="unloaded"> I took the camper off the truck</label>
-</fieldset>
-<p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
-<section><h2>Start outside: cold checks and camp gear</h2>
+<fieldset class="q"><legend>What is the road like?</legend><div class="chips">
+<label class="chip"><input type="radio" name="route" value="flat" checked><span>Mostly flat</span></label>
+<label class="chip"><input type="radio" name="route" value="mountain"><span>Mountain grades</span></label>
+</div></fieldset>
+<fieldset class="q"><legend>Right now</legend><div class="chips">
+<label class="chip" data-when="tc"><input type="checkbox" name="has-unloaded" value="unloaded"><span>I took the camper off the truck</span></label>
+</div></fieldset>
+<div class="tally"><p role="status" id="cl-count"></p><button type="button" class="linkish" id="cl-hidden" hidden></button></div><progress id="cl-bar" value="0" max="1" aria-label="Steps done"></progress>
+<section data-group><h2>Start outside: cold checks and camp gear</h2>
 <div data-step data-when="mountain"><label><input type="checkbox" data-id="mtroute"> <span>Check the route for grade, length and width limits, and leave with more than half a tank of fuel</span></label><a class="link" href="guides/rv-trip-planner">Trip planner →</a></div>
 <div data-step><label><input type="checkbox" data-id="tires"> <span>Check cold tire pressure and look at lug nuts and tread</span></label><a class="link" href="tools/tire-pressure-by-load">Pressure by load →</a></div>
 <div data-step data-when="motorhome"><label><input type="checkbox" data-id="fluids"> <span>Check engine oil and coolant and look under for drips</span></label></div>
 <div data-step><label><input type="checkbox" data-id="gear"> <span>Stow chairs, mats and grill</span></label></div>
 <div data-step data-when="awning"><label><input type="checkbox" data-id="awning"> <span>Retract and lock awnings</span></label><a class="link" href="guides/rv-awning-not-working">Awning help →</a></div>
 </section>
-<section><h2>Inside: pack up and shut down</h2>
+<section data-group><h2>Inside: pack up and shut down</h2>
 <div data-step><label><input type="checkbox" data-id="stow"> <span>Put away all loose items</span></label></div>
 <div data-step><label><input type="checkbox" data-id="stove"> <span>Cover the stove, stow the table and lock the TV arm</span></label></div>
-<div data-step data-when="laundry"><label><input type="checkbox" data-id="laundry"> <span>Turn off the washer and dryer. Lock the dishwasher shut for travel</span></label></div>
+<div data-step data-when="washer dishwasher"><label><input type="checkbox" data-id="laundry"> <span>Turn off the washer and dryer. Lock the dishwasher shut for travel</span></label></div>
 <div data-step><label><input type="checkbox" data-id="antenna"> <span>Lower antennas and satellite dish</span></label></div>
 <div data-step data-when="dropbed"><label><input type="checkbox" data-id="dropbed"> <span>Raise the drop-down bed and lock it before driving</span></label></div>
-<div data-step data-when="tankheater"><label><input type="checkbox" data-id="heat"> <span>Turn off the water heater</span></label></div>
+<div data-step data-when="!noheater"><label><input type="checkbox" data-id="heat"> <span>Turn off the water heater</span></label></div>
 <div data-step><label><input type="checkbox" data-id="off"> <span>Turn off the air conditioner, furnace, fans and lights</span></label></div>
 <div data-step><label><input type="checkbox" data-id="windows"> <span>Close and latch windows, skylights and roof vents, and close blinds or curtains</span></label></div>
-<div data-step data-when="standard"><label><input type="checkbox" data-id="bowl"> <span>Flush, then leave the bowl empty or with a little water, whichever your manual says for travel</span></label><a class="link" href="guides/rv-sewer-smell">Sewer smell →</a></div>
+<div data-step data-when="standard macerator"><label><input type="checkbox" data-id="bowl"> <span>Flush, then leave the bowl empty or with a little water, whichever your manual says for travel</span></label><a class="link" href="guides/rv-sewer-smell">Sewer smell →</a></div>
 <div data-step data-when="composting"><label><input type="checkbox" data-id="toiletx"> <span>Close the toilet valve or cover and empty the liquid bottle</span></label></div>
 <div data-step><label><input type="checkbox" data-id="pump"> <span>Turn off the water pump</span></label></div>
 <div data-step><label><input type="checkbox" data-id="fridge"> <span>Set the fridge the way your manual says for travel</span></label><a class="link" href="guides/rv-refrigerator-not-cooling">Fridge help →</a></div>
@@ -142,9 +106,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="generator+towable"><label><input type="checkbox" data-id="genofft"> <span>Shut the generator off</span></label></div>
 <div data-step data-when="popup"><label><input type="checkbox" data-id="latchp"> <span>Last look inside before the roof comes down: latch every cabinet, drawer and fridge door</span></label></div>
 </section>
-<section><h2>Outside: unhook and close up</h2>
-<div data-step data-when="standard"><label><input type="checkbox" data-id="dump"> <span>Dump black first, then gray; close both valves</span></label><a class="link" href="guides/rv-black-tank">Tank help →</a></div>
-<div data-step data-when="standard"><label><input type="checkbox" data-id="sewstow"> <span>Rinse and stow the sewer hose, away from the drinking water hose</span></label></div>
+<section data-group><h2>Outside: unhook and close up</h2>
+<div data-step data-when="standard macerator"><label><input type="checkbox" data-id="dump"> <span>Dump black first, then gray; close both valves</span></label><a class="link" href="guides/rv-black-tank">Tank help →</a></div>
+<div data-step data-when="standard macerator"><label><input type="checkbox" data-id="sewstow"> <span>Rinse and stow the sewer hose, away from the drinking water hose</span></label></div>
 <div data-step data-when="cassette"><label><input type="checkbox" data-id="cassdump"> <span>Close the cassette blade, then empty the cassette at a dump station</span></label></div>
 <div data-step data-when="cassette composting notoilet"><label><input type="checkbox" data-id="graydump"> <span>If you have a gray tank, empty it at a dump station, close the valve, and rinse and stow the hose</span></label></div>
 <div data-step><label><input type="checkbox" data-id="waterx"> <span>Drain, disconnect and stow the water hose, regulator and filter</span></label></div>
@@ -154,9 +118,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="popup"><label><input type="checkbox" data-id="popsnow"> <span>Clear any snow off the roof before lowering it</span></label></div>
 <div data-step data-when="popup"><label><input type="checkbox" data-id="popclose"> <span>Clear the counters, put the flip-up kitchen in its travel position, and empty any storage hung from the roof. Stow the door, take out the bed braces, slide the bunks in and lock them. Lower the roof, tucking the canvas in as you go. Fasten every roof latch</span></label></div>
 <div data-step data-when="tentends"><label><input type="checkbox" data-id="tentends"> <span>Fold-out tent ends: sweep them out, dry the canvas if you can, then fold them in and latch them</span></label></div>
-<div data-step data-when="canvas+tc canvas+b"><label><input type="checkbox" data-id="poptop"> <span>Clear any snow off the pop-up roof, lower it, tuck in the fabric and fasten every latch</span></label></div>
+<div data-step data-when="poproof+tc poproof+b"><label><input type="checkbox" data-id="poptop"> <span>Clear any snow off the pop-up roof, lower it, tuck in the fabric and fasten every latch</span></label></div>
 </section>
-<section><h2>Get it ready to roll</h2>
+<section data-group><h2>Get it ready to roll</h2>
 <div data-step data-when="tc+unloaded"><label><input type="checkbox" data-id="tcload"> <span>Back under the camper on firm, level ground, plug it in and lower it squarely onto the bed</span></label></div>
 <div data-step data-when="tc"><label><input type="checkbox" data-id="tcties"> <span>Check the tie-downs and turnbuckles are tight and the jacks are fully up or removed</span></label></div>
 <div data-step data-when="bumper+!fishhouse"><label><input type="checkbox" data-id="stabup"> <span>Chock the wheels and raise the stabilizers. Leave the tongue jack down until you are hitched</span></label></div>
@@ -180,12 +144,12 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="road"><label><input type="checkbox" data-id="glass"> <span>Clean the windshield and lights and set the mirrors</span></label></div>
 <div data-step data-when="road"><label><input type="checkbox" data-id="lights"> <span>Test lights and turn signals</span></label></div>
 </section>
-<section><h2>Final walkaround</h2>
+<section data-group><h2>Final walkaround</h2>
 <div data-step><label><input type="checkbox" data-id="bays"> <span>Latch and lock every outside compartment</span></label></div>
 <div data-step><label><input type="checkbox" data-id="walk"> <span>Walk all the way around, look up at the roofline, and check the site for anything left</span></label><a class="link" href="guides/rv-pre-trip-walkaround">Walkaround →</a></div>
 <div data-step><label><input type="checkbox" data-id="count"> <span>Count people and pets, lock the entry door and buckle up</span></label></div>
 </section>
-<section><h2>On the road</h2>
+<section data-group><h2>On the road</h2>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="tbrakes"> <span>Test the trailer brakes</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="recheck"> <span>Stop after a few miles and recheck the hitch, latches, tires and straps</span></label></div>
 <div data-step data-when="motorhome"><label><input type="checkbox" data-id="recheckm"> <span>Stop after a few miles and recheck the latches and tires</span></label></div>
@@ -193,7 +157,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="tc"><label><input type="checkbox" data-id="rechecktc"> <span>Stop after a few miles and recheck the tie-downs, latches and tires</span></label></div>
 <div data-step data-when="towcar"><label><input type="checkbox" data-id="recheckcar"> <span>At that stop, recheck the towed car's hookup</span></label></div>
 </section>
-<section><h2>On mountain grades</h2>
+<section data-group><h2>On mountain grades</h2>
 <div data-step data-when="mountain"><label><input type="checkbox" data-id="mtdown"> <span>Slow down and shift to a lower gear before the descent starts. Do not ride the brakes</span></label><a class="link" href="guides/trailer-brake-adjustment">Trailer brakes →</a></div>
 <div data-step data-when="mountain"><label><input type="checkbox" data-id="mtup"> <span>On a long climb, shift down and watch the engine temperature. Turning off the AC eases the load</span></label><a class="link" href="guides/rv-engine-overheating">Engine overheating →</a></div>
 <div data-step data-when="mountain"><label><input type="checkbox" data-id="mthot"> <span>Brakes soft or smelling hot: pull over somewhere safe and let them cool for 10 to 20 minutes. If they still feel wrong, do not drive on</span></label></div>
@@ -215,39 +179,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <script src="assets/js/config.js?v=38019ac8"></script>
  <script src="assets/js/site.js?v=738d7183"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
-<script>(function(){
-var root=document.getElementById('cl'),KEY='orv-checklist-leaving',s={};
-try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
-all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
-function draw(){
- var on={};
- // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
- function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
- // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
- all('fieldset').forEach(function(f){
-  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
-  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
-  var radio=ins[0].type==='radio';
-  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
-  f.hidden=!shown||!open.length||(radio&&open.length<2);
-  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- });
- all('[data-step][data-when],li[data-when],p[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
- all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
- var steps=all('[data-step]').filter(function(el){return !el.hidden});
- var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
- document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';
- var bar=document.getElementById('cl-bar');bar.max=steps.length;bar.value=done;
-}
-function save(){all('input').forEach(function(i){s[i.dataset.id||i.name+':'+i.value]=i.checked});try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
-root.addEventListener('change',function(){save();draw()});
-var pics=document.getElementById('cl-pics');
-function shut(){return all('details').some(function(d){return !d.open&&!d.closest('[hidden]')})}
-if(pics){pics.addEventListener('click',function(){var open=shut();all('details').forEach(function(d){d.open=open})});
-all('details').forEach(function(d){d.addEventListener('toggle',function(){pics.textContent=shut()?'Show all pictures':'Hide all pictures'})})}
-document.getElementById('cl-reset').addEventListener('click',function(){all('[data-step] input').forEach(function(i){i.checked=false});save();draw()});
-draw();
-})();</script>
+<script src="assets/js/rvpics.js?v=b9cdd64d"></script>
+<script src="assets/js/rvgear.js?v=73d41f9d"></script>
+<script src="assets/js/checklist.js?v=11a72bea"></script>
 </body>
 </html>

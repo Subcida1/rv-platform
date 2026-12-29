@@ -39,6 +39,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     gtag('config', 'G-G8X4MQ0P3X');
   </script>
 <meta name="robots" content="max-image-preview:large">
+<link rel="stylesheet" href="assets/css/rvgear.css?v=8ab5ee19">
 <style>
 #cl fieldset{border:0;padding:0;margin:0 0 18px}#cl legend{font-weight:600;padding:0;margin-bottom:6px}
 #cl fieldset label{display:inline-flex;gap:8px;align-items:center;margin:0 18px 6px 0;min-height:44px}
@@ -63,41 +64,13 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Your ticks stay on this device. Bookmark this page.</p>
  </div>
 <div class="sec prose">
- <div class="wrap narrow" id="cl">
+ <div class="wrap narrow" id="cl" data-list="boondocking" data-not-for="pm">
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>A generator or propane heater can fill an RV with carbon monoxide.</b> Test the CO alarm first, keep exhaust away from windows, and never heat with a stove or grill.</div>
-<fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="tt" data-tags="bumper towable wheels road" checked> Travel trailer, hybrid or teardrop</label>
-<label><input type="radio" name="type" value="fw" data-tags="fifth towable wheels road"> Fifth wheel</label>
-<label><input type="radio" name="type" value="th" data-tags="wheels road"> Toy hauler</label>
-<label><input type="radio" name="type" value="popup" data-tags="popup bumper towable wheels road"> Pop-up, A-frame or folding</label>
-<label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
-<label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
-<label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
-<label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
-<label><input type="radio" name="type" value="bus" data-tags="bus motorhome bigmotor wheels road"> Converted bus (skoolie, shuttle or coach)</label>
-<p>Park model owners: this list is for RVs that travel.</p>
-</fieldset>
+<div id="cl-rv"></div>
 <p data-when="bus">No one manual covers a converted bus. Go by the bus or chassis maker for the driving parts, and each appliance's own manual for the rest. Air brakes, exits and other bus jobs are on the <a class="link" href="checklists/bus">converted bus checklist</a>.</p>
-<fieldset><legend>Which toilet?</legend>
-<label><input type="radio" name="toilet" value="standard" checked> Standard or macerator</label>
-<label data-when="tt popup tc b c bus"><input type="radio" name="toilet" value="cassette"> Cassette or portable</label>
-<label><input type="radio" name="toilet" value="composting"> Composting</label>
-<label data-when="tt popup tc b bus"><input type="radio" name="toilet" value="notoilet"> None</label>
-</fieldset>
-<fieldset><legend>Does your RV have any of these?</legend>
-<label><input type="checkbox" name="has-propane" value="propane"> Propane</label>
-<label data-when="!pm"><input type="checkbox" name="has-generator" value="generator"> Generator</label>
-<label data-when="!pm"><input type="checkbox" name="has-solar" value="solar"> Solar</label>
-<label data-when="!pm"><input type="checkbox" name="has-lithium" value="lithium"> Lithium battery</label>
-<label data-when="!pm"><input type="checkbox" name="has-absorption" value="absorption"> Propane or two-way fridge</label>
-<label data-when="!pm"><input type="checkbox" name="has-compressor" value="compressor"> 12V compressor fridge</label>
-<label data-when="!pm"><input type="checkbox" name="has-inverter" value="inverter"> Inverter</label>
-<label><input type="checkbox" name="has-unvented" value="unvented"> Portable propane heater</label>
-<label><input type="checkbox" name="has-pets" value="pets"> Pets on board</label>
-</fieldset>
-<p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
-<section><h2>Plan it</h2>
+<div class="tally"><p role="status" id="cl-count"></p><button type="button" class="linkish" id="cl-hidden" hidden></button></div><progress id="cl-bar" value="0" max="1" aria-label="Steps done"></progress>
+<section data-group><h2>Plan it</h2>
 <div data-step><label><input type="checkbox" data-id="practice"> <span>Do a practice night with no hookups close to home</span></label></div>
 <div data-step><label><input type="checkbox" data-id="rules"> <span>Ask the local land office about stay limits, permits and fire rules. On BLM land the limit is often 14 days in any 28</span></label></div>
 <div data-step><label><input type="checkbox" data-id="days"> <span>Work out how many days your water, waste tanks and battery will last</span></label><a class="link" href="tools/battery-runtime">Battery runtime →</a></div>
@@ -106,7 +79,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="weather"> <span>Check the forecast for storms, wind and flash floods</span></label></div>
 <div data-step><label><input type="checkbox" data-id="tell"> <span>Tell someone where you will be and when you will be back</span></label></div>
 </section>
-<section><h2>Before you leave</h2>
+<section data-group><h2>Before you leave</h2>
 <div data-step><label><input type="checkbox" data-id="battery"> <span>Charge the house battery fully</span></label><a class="link" href="guides/rv-battery-not-charging">Battery guide →</a></div>
 <div data-step><label><input type="checkbox" data-id="alarms"> <span>Test the smoke, CO and propane alarms</span></label><a class="link" href="guides/rv-propane-detector-beeping">Propane alarm →</a></div>
 <div data-step><label><input type="checkbox" data-id="spare"> <span>Check the spare tire, jack and recovery gear</span></label><a class="link" href="checklists/roadside">Roadside checklist →</a></div>
@@ -118,7 +91,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="propane"><label><input type="checkbox" data-id="propane"> <span>Fill the propane</span></label></div>
 <div data-step><label><input type="checkbox" data-id="fuel"> <span>Fill the fuel tank</span></label></div>
 </section>
-<section><h2>Pick your spot</h2>
+<section data-group><h2>Pick your spot</h2>
 <div data-step><label><input type="checkbox" data-id="used"> <span>Use a spot that has been camped on before, at least 200 feet from lakes and streams</span></label></div>
 <div data-step><label><input type="checkbox" data-id="high"> <span>Stay out of washes and low ground, and away from dead trees</span></label></div>
 <div data-step><label><input type="checkbox" data-id="out"> <span>Leave yourself a clear way to drive out</span></label></div>
@@ -126,9 +99,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="solar"><label><input type="checkbox" data-id="sun"> <span>Point the panels at open sky, out of the shade</span></label></div>
 <div data-step data-when="absorption"><label><input type="checkbox" data-id="level"> <span>Park level</span></label><a class="link" href="guides/rv-fridge-leveling">Fridge leveling →</a></div>
 </section>
-<section><h2>While you are there</h2>
+<section data-group><h2>While you are there</h2>
 <div data-step><label><input type="checkbox" data-id="watch"> <span>Check the battery and tank levels every day</span></label></div>
-<div data-step data-when="!lithium"><label><input type="checkbox" data-id="leadacid"> <span>Do not run a lead-acid battery flat. Recharge before half empty if you can</span></label><a class="link" href="guides/battery-winter-storage">Battery care →</a></div>
+<div data-step data-when="leadacid agm"><label><input type="checkbox" data-id="leadacid"> <span>Do not run a lead-acid battery flat. Recharge before half empty if you can</span></label><a class="link" href="guides/battery-winter-storage">Battery care →</a></div>
 <div data-step data-when="lithium"><label><input type="checkbox" data-id="lithium"> <span>Do not charge a lithium battery below its maker's temperature limit</span></label></div>
 <div data-step data-when="inverter"><label><input type="checkbox" data-id="inverter"> <span>Turn the inverter off when you are not using it</span></label></div>
 <div data-step data-when="compressor"><label><input type="checkbox" data-id="comp"> <span>Watch how much battery the 12V fridge uses</span></label><a class="link" href="tools/battery-runtime">Battery runtime →</a></div>
@@ -139,15 +112,15 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="food"> <span>Lock up food, trash and anything that smells. In bear country, follow the local rules</span></label></div>
 <div data-step data-when="pets"><label><input type="checkbox" data-id="pets"> <span>Keep pets leashed, and never leave them in a hot RV</span></label></div>
 </section>
-<section><h2>Waste</h2>
+<section data-group><h2>Waste</h2>
 <div data-step><label><input type="checkbox" data-id="gray"> <span>Never drain gray water on the ground unless the local office says you may</span></label></div>
-<div data-step data-when="standard"><label><input type="checkbox" data-id="dump"> <span>Take black and gray water to a dump station</span></label></div>
+<div data-step data-when="standard macerator"><label><input type="checkbox" data-id="dump"> <span>Take black and gray water to a dump station</span></label></div>
 <div data-step data-when="cassette"><label><input type="checkbox" data-id="cassdump"> <span>Empty the cassette only at a dump station or a toilet that allows it</span></label></div>
 <div data-step data-when="composting"><label><input type="checkbox" data-id="compost"> <span>Empty composting toilet waste only where local rules allow</span></label></div>
 <div data-step data-when="notoilet"><label><input type="checkbox" data-id="notoilet"> <span>Use a portable toilet or waste bags and pack it out. Bury waste only where allowed, 6 to 8 inches deep and 200 feet from water</span></label></div>
 <div data-step><label><input type="checkbox" data-id="pack"> <span>Pack out all trash and toilet paper</span></label></div>
 </section>
-<section><h2>Before you go home</h2>
+<section data-group><h2>Before you go home</h2>
 <div data-step><label><input type="checkbox" data-id="dumpstop"> <span>Plan a dump station and water stop on the way</span></label></div>
 <div data-step><label><input type="checkbox" data-id="walkout"> <span>Walk the way out first if it has rained</span></label></div>
 <div data-step><label><input type="checkbox" data-id="firecheck"> <span>Check the fire ring is cold to the touch</span></label></div>
@@ -164,7 +137,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <li><b>Battery monitor.</b> Shows what you really have left.</li>
 <li><b>Shovel and tire traction boards.</b> For soft ground.</li>
 <li><b>Satellite messenger.</b> For places with no cell signal.</li>
-<li data-when="standard"><b>Portable waste tank.</b> So you can dump without moving.</li>
+<li data-when="standard macerator"><b>Portable waste tank.</b> So you can dump without moving.</li>
 <li><b>Fire pan and bucket.</b> Where fires are allowed.</li>
 </ul>
 <p>Your owner's manual wins where it differs. Unhitching and leveling are in the <a href="checklists/arriving">campsite setup</a> list, and packing up is in <a href="checklists/leaving">leaving camp</a>. Freezing nights? See <a href="checklists/cold-living">cold weather living</a>.</p>
@@ -176,39 +149,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <script src="assets/js/config.js?v=38019ac8"></script>
  <script src="assets/js/site.js?v=738d7183"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
-<script>(function(){
-var root=document.getElementById('cl'),KEY='orv-checklist-boondocking',s={};
-try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
-all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
-function draw(){
- var on={};
- // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
- function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
- // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
- all('fieldset').forEach(function(f){
-  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
-  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
-  var radio=ins[0].type==='radio';
-  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
-  f.hidden=!shown||!open.length||(radio&&open.length<2);
-  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- });
- all('[data-step][data-when],li[data-when],p[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
- all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
- var steps=all('[data-step]').filter(function(el){return !el.hidden});
- var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
- document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';
- var bar=document.getElementById('cl-bar');bar.max=steps.length;bar.value=done;
-}
-function save(){all('input').forEach(function(i){s[i.dataset.id||i.name+':'+i.value]=i.checked});try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
-root.addEventListener('change',function(){save();draw()});
-var pics=document.getElementById('cl-pics');
-function shut(){return all('details').some(function(d){return !d.open&&!d.closest('[hidden]')})}
-if(pics){pics.addEventListener('click',function(){var open=shut();all('details').forEach(function(d){d.open=open})});
-all('details').forEach(function(d){d.addEventListener('toggle',function(){pics.textContent=shut()?'Show all pictures':'Hide all pictures'})})}
-document.getElementById('cl-reset').addEventListener('click',function(){all('[data-step] input').forEach(function(i){i.checked=false});save();draw()});
-draw();
-})();</script>
+<script src="assets/js/rvpics.js?v=b9cdd64d"></script>
+<script src="assets/js/rvgear.js?v=73d41f9d"></script>
+<script src="assets/js/checklist.js?v=11a72bea"></script>
 </body>
 </html>

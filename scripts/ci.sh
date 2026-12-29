@@ -96,7 +96,8 @@ step_always "profile sweep: reaps leftovers, spares live runs" \
                                                node scripts/test-chrome-profile.mjs
 
 # ---------------------------------------------------------------- 1. our own gates
-step "check-checklists.py: no checklist asks what a given RV type cannot have" python3 scripts/check-checklists.py
+step "check-checklists.py: the bus list asks nothing its RV cannot have" python3 scripts/check-checklists.py
+step "test-checklists.js: list rules match the shared equipment list" node scripts/test-checklists.js
 step "verify.py: the site's own checks"        python3 scripts/verify.py
 step_always "stage-site.py --check: every tracked file is published or named as left out" python3 scripts/stage-site.py --check
 step_always "verify-content.py: verdicts still match the pages they cover" \
