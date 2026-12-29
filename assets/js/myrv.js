@@ -923,7 +923,8 @@
     if (pick) {
       /* a specs link to the RV already saved keeps what the link does not know */
       if (rv && rv.mk === pick.mk && rv.md === pick.md) pick = { mk: rv.mk, md: rv.md, yr: rv.yr, ty: pick.ty || rv.ty, fp: pick.fp || rv.fp, has: rv.has };
-      else if (rv && !rv.md && (!pick.ty || TYPES[pick.ty][1] === TYPES[rv.ty][1])) {
+      else if (rv && !rv.md && (pick.ty ? TYPES[pick.ty][1] === TYPES[rv.ty][1] : /^toy-hauler/.test(rv.ty))) {
+        /* a blank pick.ty is a toy hauler line: only a saved toy hauler may fill it in */
         /* saved by type alone: adding the model keeps what was said about it */
         pick.ty = pick.ty || rv.ty; pick.has = rv.has; pick.n = rv.n;
       } else pick.ty = pick.ty || (rv && rv.md === pick.md ? rv.ty : '');
