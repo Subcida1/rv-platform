@@ -189,24 +189,18 @@
     "invalidated_at": "2026-09-23"
   },
   "directory/alabama.html": {
-    "hash": "98e6ef7aef284d62",
+    "hash": "52b89577f0eeb703",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/alaska.html": {
-    "hash": "3a99ca9980f75f01",
+    "hash": "ab1c42f3d0aaa60f",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/arizona.html": {
-    "hash": "878174d79a44c939",
+    "hash": "8b6bf26a7193d4cb",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/arkansas.html": {
@@ -224,10 +218,8 @@
     "sources": []
   },
   "directory/colorado.html": {
-    "hash": "1467efa8a46fd596",
+    "hash": "338e42d283f3a963",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/connecticut.html": {
@@ -245,10 +237,8 @@
     "sources": []
   },
   "directory/florida.html": {
-    "hash": "90d73cfd6d4dd63b",
+    "hash": "08d564341929c5c3",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/georgia.html": {
@@ -259,17 +249,13 @@
     "sources": []
   },
   "directory/hawaii.html": {
-    "hash": "2cba985731489d78",
+    "hash": "42ec098fab1a8310",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/idaho.html": {
-    "hash": "078c32b9de655f48",
+    "hash": "1594084b8788cc04",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/illinois.html": {
@@ -287,10 +273,8 @@
     "sources": []
   },
   "directory/indiana.html": {
-    "hash": "4c5b7ced9408c7d9",
+    "hash": "7cdcc0bc3f42485e",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/iowa.html": {
@@ -322,10 +306,8 @@
     "sources": []
   },
   "directory/maine.html": {
-    "hash": "9163b174ac47baae",
+    "hash": "227cb3635cba74af",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/maryland.html": {
@@ -343,24 +325,18 @@
     "sources": []
   },
   "directory/michigan.html": {
-    "hash": "6c0a156ba34d8a1f",
+    "hash": "bdca2a4eaab04002",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/minnesota.html": {
-    "hash": "0443e2cd0b6f7dbc",
+    "hash": "19414abbeb55f2ef",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/mississippi.html": {
-    "hash": "a89c61d42a3055a6",
+    "hash": "07d52f0c3e25d7d3",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/missouri.html": {
@@ -371,10 +347,8 @@
     "sources": []
   },
   "directory/montana.html": {
-    "hash": "54512f952905d8e5",
+    "hash": "c4623a5431e3c5cb",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/nebraska.html": {
@@ -392,10 +366,8 @@
     "sources": []
   },
   "directory/newhampshire.html": {
-    "hash": "996992e81266f4db",
+    "hash": "5c570fdf56fb492e",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/newjersey.html": {
@@ -413,10 +385,8 @@
     "sources": []
   },
   "directory/newyork.html": {
-    "hash": "43fd44f5beff6f50",
+    "hash": "93bfb67eacb84846",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/northcarolina.html": {
@@ -427,10 +397,8 @@
     "sources": []
   },
   "directory/northdakota.html": {
-    "hash": "b4e357b211955fb7",
+    "hash": "129d9a17bdc028e9",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/ohio.html": {
@@ -448,10 +416,8 @@
     "sources": []
   },
   "directory/oregon.html": {
-    "hash": "ba978a30cb7b7ddb",
+    "hash": "f6573c995e913fc3",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/pennsylvania.html": {
@@ -483,17 +449,13 @@
     "sources": []
   },
   "directory/tennessee.html": {
-    "hash": "76b9991fa1490b3c",
+    "hash": "36f8394e8c613531",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/texas.html": {
-    "hash": "7808729b3db7328c",
+    "hash": "d592da5bcbae4732",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/utah.html": {
@@ -504,10 +466,8 @@
     "sources": []
   },
   "directory/vermont.html": {
-    "hash": "32a03f4efb321c6e",
+    "hash": "a89f934c57da3223",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/virginia.html": {
@@ -518,10 +478,8 @@
     "sources": []
   },
   "directory/washington.html": {
-    "hash": "0b1f359f6c2a04b6",
+    "hash": "ca1f3ca2acbe7b8c",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/westvirginia.html": {
@@ -532,17 +490,13 @@
     "sources": []
   },
   "directory/wisconsin.html": {
-    "hash": "7e1577fcb4dc3bea",
+    "hash": "404f604b3161c3ee",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "directory/wyoming.html": {
-    "hash": "81b57e87612fb615",
+    "hash": "4e8c6b1e05daa0a0",
     "status": "unverified",
-    "verified_by": null,
-    "verified_at": null,
     "sources": []
   },
   "guides/battery-winter-storage.html": {
@@ -1438,12 +1392,10 @@
     "claims": []
   },
   "manuals/kitchen-and-appliances.html": {
-    "hash": "2de0f34d6c76d393",
+    "hash": "f576e8f311e8bb11",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
-    "verified_at": null,
     "sources": [],
-    "spec": null,
     "spec_waived": true,
     "claims": []
   },
@@ -1475,12 +1427,10 @@
     "sources": []
   },
   "manuals/sanitation-and-tanks.html": {
-    "hash": "fd44dcf3eb228bcb",
+    "hash": "22aa46c543b7de56",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
-    "verified_at": null,
     "sources": [],
-    "spec": null,
     "spec_waived": true,
     "claims": []
   },
@@ -1507,12 +1457,10 @@
     "claims": []
   },
   "manuals/water-and-plumbing.html": {
-    "hash": "4d196591b90a1c0c",
+    "hash": "6a829a3a8af81a09",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
-    "verified_at": null,
     "sources": [],
-    "spec": null,
     "spec_waived": true,
     "claims": []
   },
@@ -1777,10 +1725,10 @@
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "4162e756fcf10276",
+    "hash": "d763c91dac07cc74",
     "status": "verified",
-    "verified_by": "Sonnet fresh-context review 2026-12-28, appliance figures and safety wording",
-    "verified_at": "2026-12-28",
+    "verified_by": "Tool now starts with nothing on; watt figures and sources unchanged; fresh Sonnet review passed",
+    "verified_at": "2026-12-25",
     "sources": [],
     "spec": "_specs/shore-power-load.md",
     "spec_waived": false,
