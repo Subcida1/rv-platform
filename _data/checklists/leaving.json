@@ -13,108 +13,6 @@
  "after": "Your owner's manual wins where it differs. At the next site, use the <a href=\"checklists/arriving\">campsite setup checklist</a>. Something not working? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
-   "key": "type",
-   "label": "What do you have?",
-   "choices": [
-    [
-     "tt",
-     "Travel trailer, hybrid or teardrop",
-     "bumper towable wheels road"
-    ],
-    [
-     "fw",
-     "Fifth wheel",
-     "fifth towable wheels road"
-    ],
-    [
-     "th",
-     "Toy hauler",
-     "wheels road"
-    ],
-    [
-     "popup",
-     "Pop-up, A-frame or folding",
-     "popup bumper towable wheels road"
-    ],
-    [
-     "tc",
-     "Truck camper",
-     "road"
-    ],
-    [
-     "b",
-     "Camper van (Class B)",
-     "motorhome wheels road"
-    ],
-    [
-     "c",
-     "Class C, B+ or Super C",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "a",
-     "Class A",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "bus",
-     "Converted bus (skoolie, shuttle or coach)",
-     "bus motorhome bigmotor wheels road"
-    ]
-   ],
-   "note": "Park model owners: this list is for RVs that travel."
-  },
-  {
-   "key": "hitch",
-   "label": "What kind of toy hauler?",
-   "when": [
-    "th"
-   ],
-   "choices": [
-    [
-     "bumper",
-     "Bumper pull",
-     "towable"
-    ],
-    [
-     "fifth",
-     "Fifth wheel",
-     "towable"
-    ],
-    [
-     "thm",
-     "Motorhome with a garage",
-     "motorhome bigmotor"
-    ]
-   ]
-  },
-  {
-   "key": "toilet",
-   "label": "Which toilet?",
-   "choices": [
-    [
-     "standard",
-     "Standard or macerator"
-    ],
-    [
-     "cassette",
-     "Cassette or portable",
-     "",
-     "tt popup tc b c bus"
-    ],
-    [
-     "composting",
-     "Composting"
-    ],
-    [
-     "notoilet",
-     "None",
-     "",
-     "tt popup tc b bus"
-    ]
-   ]
-  },
-  {
    "key": "route",
    "label": "What is the road like?",
    "choices": [
@@ -130,78 +28,6 @@
   }
  ],
  "extras": [
-  [
-   "slides",
-   "Slide-outs",
-   "tt fw th popup tc c a bus"
-  ],
-  [
-   "awning",
-   "Awning"
-  ],
-  [
-   "autolevel",
-   "Powered leveling jacks",
-   "motorhome bus"
-  ],
-  [
-   "tankheater",
-   "Water heater"
-  ],
-  [
-   "inverter",
-   "Inverter",
-   "!pm"
-  ],
-  [
-   "propane",
-   "Propane"
-  ],
-  [
-   "towcar",
-   "A car you tow behind",
-   "motorhome tc"
-  ],
-  [
-   "airbrake",
-   "Air brakes",
-   "bigmotor"
-  ],
-  [
-   "generator",
-   "Generator",
-   "!pm"
-  ],
-  [
-   "dropbed",
-   "Drop-down or lift bed",
-   "tt fw th tc b c a"
-  ],
-  [
-   "resfridge",
-   "Residential fridge",
-   "tt fw th c a bus"
-  ],
-  [
-   "laundry",
-   "Washer, dryer or dishwasher",
-   "tt fw th c a bus"
-  ],
-  [
-   "fishhouse",
-   "Fish house or drop-down frame",
-   "tt fw th+towable"
-  ],
-  [
-   "tentends",
-   "Fold-out tent ends",
-   "tt"
-  ],
-  [
-   "canvas",
-   "Pop-up roof",
-   "tc b"
-  ],
   [
    "unloaded",
    "I took the camper off the truck",
@@ -295,7 +121,8 @@
      "id": "laundry",
      "text": "Turn off the washer and dryer. Lock the dishwasher shut for travel",
      "when": [
-      "laundry"
+      "washer",
+      "dishwasher"
      ]
     },
     {
@@ -313,7 +140,7 @@
      "id": "heat",
      "text": "Turn off the water heater",
      "when": [
-      "tankheater"
+      "!noheater"
      ]
     },
     {
@@ -328,7 +155,8 @@
      "id": "bowl",
      "text": "Flush, then leave the bowl empty or with a little water, whichever your manual says for travel",
      "when": [
-      "standard"
+      "standard",
+      "macerator"
      ],
      "link": [
       "guides/rv-sewer-smell",
@@ -429,7 +257,8 @@
      "id": "dump",
      "text": "Dump black first, then gray; close both valves",
      "when": [
-      "standard"
+      "standard",
+      "macerator"
      ],
      "link": [
       "guides/rv-black-tank",
@@ -441,7 +270,8 @@
      "id": "sewstow",
      "text": "Rinse and stow the sewer hose, away from the drinking water hose",
      "when": [
-      "standard"
+      "standard",
+      "macerator"
      ]
     },
     {
@@ -507,8 +337,8 @@
      "id": "poptop",
      "text": "Clear any snow off the pop-up roof, lower it, tuck in the fabric and fasten every latch",
      "when": [
-      "canvas+tc",
-      "canvas+b"
+      "poproof+tc",
+      "poproof+b"
      ]
     }
    ]
@@ -790,5 +620,8 @@
     }
    ]
   }
+ ],
+ "not_for": [
+  "pm"
  ]
 }

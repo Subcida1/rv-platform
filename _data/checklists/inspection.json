@@ -93,74 +93,7 @@
    ]
   }
  ],
- "extras": [
-  [
-   "slides",
-   "Slide-outs",
-   "tt fw th popup tc c a pm bus"
-  ],
-  [
-   "awning",
-   "Awning"
-  ],
-  [
-   "autolevel",
-   "Powered leveling jacks",
-   "tt fw th b c a bus"
-  ],
-  [
-   "propane",
-   "Propane"
-  ],
-  [
-   "tankheater",
-   "Tank water heater"
-  ],
-  [
-   "hydronic",
-   "Hydronic heat (Alde, Aqua-Hot)",
-   "tt fw tc b c a bus"
-  ],
-  [
-   "ac",
-   "Air conditioner"
-  ],
-  [
-   "absorption",
-   "Propane or two-way fridge",
-   "!pm"
-  ],
-  [
-   "generator",
-   "Generator",
-   "!pm"
-  ],
-  [
-   "solar",
-   "Solar",
-   "!pm"
-  ],
-  [
-   "inverter",
-   "Inverter",
-   "!pm"
-  ],
-  [
-   "airbrake",
-   "Air brakes",
-   "bigmotor"
-  ],
-  [
-   "fishhouse",
-   "Fish house or drop-down frame",
-   "tt fw th+towable"
-  ],
-  [
-   "canvas",
-   "Pop-up roof or tent ends",
-   "tc b tt"
-  ]
- ],
+ "extras": [],
  "gear": [
   {
    "item": "Flashlight, gloves and ladder",
@@ -420,15 +353,15 @@
      "id": "poproof",
      "text": "Raise and lower the roof. Check the lifts, latches and fabric",
      "when": [
-      "canvas+tc",
-      "canvas+b"
+      "poproof+tc",
+      "poproof+b"
      ]
     },
     {
      "id": "tentcheck",
      "text": "Open and close the tent ends. Check the canvas, supports and latches",
      "when": [
-      "canvas+tt"
+      "tentends+tt"
      ]
     },
     {
@@ -716,7 +649,8 @@
      "id": "hydronic",
      "text": "Run the hydronic heat and hot water. Check the fluid level, look for leaks and ask when the fluid was last changed",
      "when": [
-      "hydronic"
+      "alde",
+      "aquahot"
      ]
     }
    ]
@@ -812,5 +746,6 @@
   {
    "text": "Be ready to walk away from soft floors, wide wall bubbles, frame cracks, a strong mold smell or a title that does not match"
   }
- ]
+ ],
+ "buying": true
 }

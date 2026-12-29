@@ -95,11 +95,11 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
     const u = M.upkeep(ty);
     const core = u.core.flatMap((g) => g.jobs.map((j) => j.id));
     const all = core.concat(u.more.flatMap((g) => g.jobs.map((j) => j.id)));
-    assert(core.includes('alarms') && core.includes('hoses') && core.includes('tires'), ty + ' core list');
-    const motor = /^class-|super-c/.test(ty);
+    assert(core.includes('alarms') && (ty === 'park-model' || (core.includes('hoses') && core.includes('tires'))), ty + ' core list');
+    const motor = /^class-|super-c|toy-hauler-motor|^bus/.test(ty);
     const not = motor ? WRONG.towable : ty === 'truck-camper' ? WRONG.camper.concat(WRONG.motorhome) : WRONG.motorhome;
     for (const id of not) assert(!all.includes(id), `${id} listed for ${ty}`);
-    if (!motor && ty !== 'truck-camper') assert(core.includes('brakes') && core.includes('bearings'), ty + ' running gear');
+    if (!motor && ty !== 'truck-camper' && ty !== 'park-model') assert(core.includes('brakes') && core.includes('bearings'), ty + ' running gear');
     assert.strictEqual(new Set(u.core.concat(u.more).flatMap((g) => g.jobs.map((j) => j.key))).size, all.length);
     assert(u.core.every((g) => g.warn.length === 2), 'safety warnings come with the jobs');
   }
@@ -326,6 +326,32 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   vm.runInNewContext(early[1], box);
   assert.strictEqual(loc.hash, '', 'a specs page link leaves the address too');
   assert.strictEqual(box.RV_PICK, 'jayco-jay-flight/280BHS');
+
+  // equipment, and RVs saved by type alone
+  const gear = { propane: 1, generator: 0 };
+  for (const ty of ['pop-up', 'bus', 'park-model', 'toy-hauler-motor']) {
+    const bare = M.amend({ ty }, { has: gear });
+    assert.deepStrictEqual(bare, { ty, has: gear }, ty + ' saves by type alone');
+    const rec = M.record({ rv: bare, done: {}, own: null }, +now);
+    assert.deepStrictEqual(rec.rv, bare, 'equipment survives the record');
+    assert.deepStrictEqual(M.readBackup(M.backup([rec], now), +now).rvs[0].rv, bare, 'and the backup');
+    const cal = M.calendar(bare, now).replace(/\r\n /g, '');
+    assert(!/propane|generator|has/.test(cal.match(/URL:(\S+)/)[1]), 'no equipment in a link');
+    assert.deepStrictEqual(M.fromLink(cal.match(/#rv=(\S+)/)[1]), { ty });
+    assert(M.upkeep(ty, gear).core.length, ty + ' has upkeep jobs');
+  }
+  assert.strictEqual(M.amend({ ty: 'class-a', mk: 'Jayco' }, {}), null, 'make, model and year are all or none');
+  assert.strictEqual(M.amend({ ty: 'tent' }, {}), null);
+  assert.deepStrictEqual(M.amend(kodiak, { has: { junk: 1, propane: 'x' } }), kodiak, 'junk equipment is dropped');
+  assert(M.forSecond({ ty: 'bus' }, kodiak, { ty: 'bus' }) && !M.forSecond({ ty: 'bus' }, kodiak, { ty: 'pop-up' }));
+  // a no drops the job, a yes drops the condition, not said keeps it
+  const jobs = (has) => { const u = M.upkeep('travel-trailer', has); return u.core.concat(u.more).flatMap((g) => g.jobs); };
+  const gens = (has) => jobs(has).filter((j) => /generator/i.test(j.text));
+  assert(gens().length && gens().every((j) => /generator/.test(j.iff)));
+  assert.strictEqual(gens({ generator: 0 }).length, 0);
+  assert(gens({ generator: 1 }).every((j) => !/generator/.test(j.iff)));
+  assert.strictEqual(M.replaces({ ty: 'travel-trailer' }, had, {}), '', 'adding the model loses nothing');
+  assert(M.replaces({ ty: 'travel-trailer', has: gear }, { ty: 'fifth-wheel' }, {}));
 
   // counts carry an event name and nothing else
   const src = fs.readFileSync(path.join(root, 'assets/js/myrv.js'), 'utf8');

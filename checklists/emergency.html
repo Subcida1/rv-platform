@@ -39,6 +39,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     gtag('config', 'G-G8X4MQ0P3X');
   </script>
 <meta name="robots" content="max-image-preview:large">
+<link rel="stylesheet" href="assets/css/rvgear.css?v=4c8edcef">
 <style>
 #cl fieldset{border:0;padding:0;margin:0 0 18px}#cl legend{font-weight:600;padding:0;margin-bottom:6px}
 #cl fieldset label{display:inline-flex;gap:8px;align-items:center;margin:0 18px 6px 0;min-height:44px}
@@ -63,42 +64,19 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Your ticks stay on this device. Bookmark this page.</p>
  </div>
 <div class="sec prose">
- <div class="wrap narrow" id="cl">
+ <div class="wrap narrow" id="cl" data-list="emergency">
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>If you are told to leave, go now. An RV can be replaced.</b> For wildfire, the US Fire Administration says not to drive out with trailers or large vehicles like RVs. Never ride out a hurricane or tornado in an RV.</div>
-<fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="tt" data-tags="bumper towable wheels road" checked> Travel trailer, hybrid or teardrop</label>
-<label><input type="radio" name="type" value="fw" data-tags="fifth towable wheels road"> Fifth wheel</label>
-<label><input type="radio" name="type" value="th" data-tags="wheels road"> Toy hauler</label>
-<label><input type="radio" name="type" value="popup" data-tags="popup bumper towable wheels road"> Pop-up, A-frame or folding</label>
-<label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
-<label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
-<label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
-<label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
-<label><input type="radio" name="type" value="bus" data-tags="bus motorhome bigmotor wheels road"> Converted bus (skoolie, shuttle or coach)</label>
-<label><input type="radio" name="type" value="pm" data-tags="pm"> Park model</label>
-</fieldset>
+<div id="cl-rv"></div>
 <p data-when="bus">No one manual covers a converted bus. Go by the bus or chassis maker for the driving parts, and each appliance's own manual for the rest. Air brakes, exits and other bus jobs are on the <a class="link" href="checklists/bus">converted bus checklist</a>.</p>
-<fieldset data-when="th"><legend>What kind of toy hauler?</legend>
-<label><input type="radio" name="hitch" value="bumper" data-tags="towable" checked> Bumper pull</label>
-<label><input type="radio" name="hitch" value="fifth" data-tags="towable"> Fifth wheel</label>
-<label><input type="radio" name="hitch" value="thm" data-tags="motorhome bigmotor"> Motorhome with a garage</label>
-</fieldset>
-<fieldset><legend>What are you facing?</legend>
-<label><input type="radio" name="hazard" value="any" data-tags="wildfire flood wind" checked> Getting ready, show everything</label>
-<label><input type="radio" name="hazard" value="fire" data-tags="wildfire"> Wildfire</label>
-<label><input type="radio" name="hazard" value="water" data-tags="flood wind"> Flood or hurricane</label>
-<label><input type="radio" name="hazard" value="storm" data-tags="wind"> Tornado or thunderstorm</label>
-</fieldset>
-<fieldset><legend>Does your RV have any of these?</legend>
-<label><input type="checkbox" name="has-pets" value="pets"> Pets on board</label>
-<label data-when="tt fw th popup tc c a bus"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
-<label><input type="checkbox" name="has-awning" value="awning"> Awning</label>
-<label><input type="checkbox" name="has-propane" value="propane"> Propane</label>
-<label data-when="motorhome tc"><input type="checkbox" name="has-towcar" value="towcar"> A car you tow behind</label>
-</fieldset>
-<p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
-<section><h2>Get ready now</h2>
+<fieldset class="q"><legend>What are you facing?</legend><div class="chips">
+<label class="chip"><input type="radio" name="hazard" value="any" data-tags="wildfire flood wind" checked><span>Getting ready, show everything</span></label>
+<label class="chip"><input type="radio" name="hazard" value="fire" data-tags="wildfire"><span>Wildfire</span></label>
+<label class="chip"><input type="radio" name="hazard" value="water" data-tags="flood wind"><span>Flood or hurricane</span></label>
+<label class="chip"><input type="radio" name="hazard" value="storm" data-tags="wind"><span>Tornado or thunderstorm</span></label>
+</div></fieldset>
+<div class="tally"><p role="status" id="cl-count"></p><button type="button" class="linkish" id="cl-hidden" hidden></button></div><progress id="cl-bar" value="0" max="1" aria-label="Steps done"></progress>
+<section data-group><h2>Get ready now</h2>
 <div data-step><label><input type="checkbox" data-id="alerts"> <span>Turn on emergency alerts on your phone, and sign up for local ones each time you move</span></label></div>
 <div data-step><label><input type="checkbox" data-id="address"> <span>Write down your site number, the park address and the county name used in warnings</span></label></div>
 <div data-step><label><input type="checkbox" data-id="routes"> <span>Learn two ways out, and where you, and any pets, would sleep</span></label></div>
@@ -110,7 +88,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="flood"><label><input type="checkbox" data-id="ground"> <span>Camp on high ground, away from rivers, washes and shore</span></label></div>
 <div data-step><label><input type="checkbox" data-id="contact"> <span>Choose someone outside the area to check in with</span></label></div>
 </section>
-<section><h2>When to go</h2>
+<section data-group><h2>When to go</h2>
 <div data-step><label><input type="checkbox" data-id="early"> <span>Worried? Leave early. Do not wait for an order</span></label></div>
 <div data-step><label><input type="checkbox" data-id="order"> <span>Told to leave? Go right away. Skip the rest of the RV jobs</span></label></div>
 <div data-step data-when="wildfire+towable"><label><input type="checkbox" data-id="leaverv"> <span>Wildfire: leave the trailer behind and go in your tow vehicle. A stalled RV can block the road for everyone</span></label></div>
@@ -121,18 +99,18 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="wind"><label><input type="checkbox" data-id="tornado"> <span>Tornado watch with storms coming: go to a sturdy building now. Do not wait for the warning</span></label></div>
 <div data-step data-when="wind"><label><input type="checkbox" data-id="thunder"> <span>Thunder: go into a solid building or a hard-topped metal car or truck. Stay until 30 minutes after the last thunder</span></label></div>
 </section>
-<section><h2>Only if there is time</h2>
+<section data-group><h2>Only if there is time</h2>
 <div data-step><label><input type="checkbox" data-id="people"> <span>People, pets, medicine and the go bag go in the vehicle first. If you hear thunder, skip the outside jobs and get to shelter</span></label></div>
 <div data-step data-when="awning"><label><input type="checkbox" data-id="awning"> <span>Bring in the awning, and lock it</span></label></div>
 <div data-step><label><input type="checkbox" data-id="loose"> <span>Put away chairs, grills and anything that can blow or burn</span></label></div>
-<div data-step data-when="slides"><label><input type="checkbox" data-id="slides"> <span>Bring the slides in, if it is safe</span></label></div>
+<div data-step data-when="slides+!pm"><label><input type="checkbox" data-id="slides"> <span>Bring the slides in, if it is safe</span></label></div>
 <div data-step><label><input type="checkbox" data-id="closed"> <span>Close every window, vent and door</span></label></div>
 <div data-step data-when="flood+road"><label><input type="checkbox" data-id="tanks"> <span>Empty the waste tanks if you have hours to spare</span></label></div>
 <div data-step data-when="propane"><label><input type="checkbox" data-id="propane"> <span>Turn off appliances and close the propane valve at the tank</span></label></div>
 <div data-step><label><input type="checkbox" data-id="unplug"> <span>Turn off the pedestal breaker and unplug, only if you and the ground are dry and there is no thunder</span></label></div>
 <div data-step><label><input type="checkbox" data-id="photos"> <span>Take quick photos of the RV, inside and out</span></label></div>
 </section>
-<section><h2>On the way out</h2>
+<section data-group><h2>On the way out</h2>
 <div data-step data-when="towcar+motorhome"><label><input type="checkbox" data-id="towcar"> <span>Take the car, not the RV</span></label></div>
 <div data-step data-when="towcar+tc"><label><input type="checkbox" data-id="towcartc"> <span>Take the car, not the truck camper</span></label></div>
 <div data-step data-when="wildfire"><label><input type="checkbox" data-id="smoke"> <span>Keep the windows up with the air conditioning on recirculate</span></label></div>
@@ -141,7 +119,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="wind"><label><input type="checkbox" data-id="caught"> <span>Caught by a tornado: get to the closest sturdy building. A vehicle is not safe. No building: get down in a low spot, such as a ditch, and cover your head. Never shelter under a bridge</span></label></div>
 <div data-step><label><input type="checkbox" data-id="checkin"> <span>Tell your contact when you are safe</span></label></div>
 </section>
-<section><h2>Coming back</h2>
+<section data-group><h2>Coming back</h2>
 <div data-step><label><input type="checkbox" data-id="allclear"> <span>Wait until officials say it is safe to return</span></label></div>
 <div data-step><label><input type="checkbox" data-id="gas"> <span>Smell propane, or see a damaged tank? Stay out and call the fire department</span></label></div>
 <div data-step data-when="flood"><label><input type="checkbox" data-id="wet"> <span>Do not touch wet electrical gear or stand in water near it. Do not plug in an RV that has been in flood water</span></label></div>
@@ -171,39 +149,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <script src="assets/js/config.js?v=38019ac8"></script>
  <script src="assets/js/site.js?v=738d7183"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
-<script>(function(){
-var root=document.getElementById('cl'),KEY='orv-checklist-emergency',s={};
-try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
-all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
-function draw(){
- var on={};
- // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
- function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
- // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
- all('fieldset').forEach(function(f){
-  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
-  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
-  var radio=ins[0].type==='radio';
-  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
-  f.hidden=!shown||!open.length||(radio&&open.length<2);
-  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- });
- all('[data-step][data-when],li[data-when],p[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
- all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
- var steps=all('[data-step]').filter(function(el){return !el.hidden});
- var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
- document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';
- var bar=document.getElementById('cl-bar');bar.max=steps.length;bar.value=done;
-}
-function save(){all('input').forEach(function(i){s[i.dataset.id||i.name+':'+i.value]=i.checked});try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
-root.addEventListener('change',function(){save();draw()});
-var pics=document.getElementById('cl-pics');
-function shut(){return all('details').some(function(d){return !d.open&&!d.closest('[hidden]')})}
-if(pics){pics.addEventListener('click',function(){var open=shut();all('details').forEach(function(d){d.open=open})});
-all('details').forEach(function(d){d.addEventListener('toggle',function(){pics.textContent=shut()?'Show all pictures':'Hide all pictures'})})}
-document.getElementById('cl-reset').addEventListener('click',function(){all('[data-step] input').forEach(function(i){i.checked=false});save();draw()});
-draw();
-})();</script>
+<script src="assets/js/rvpics.js?v=b9cdd64d"></script>
+<script src="assets/js/rvgear.js?v=d99217a9"></script>
+<script src="assets/js/checklist.js?v=8acbd9e5"></script>
 </body>
 </html>

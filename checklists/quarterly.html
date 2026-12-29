@@ -39,6 +39,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     gtag('config', 'G-G8X4MQ0P3X');
   </script>
 <meta name="robots" content="max-image-preview:large">
+<link rel="stylesheet" href="assets/css/rvgear.css?v=4c8edcef">
 <style>
 #cl fieldset{border:0;padding:0;margin:0 0 18px}#cl legend{font-weight:600;padding:0;margin-bottom:6px}
 #cl fieldset label{display:inline-flex;gap:8px;align-items:center;margin:0 18px 6px 0;min-height:44px}
@@ -63,63 +64,42 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Your ticks stay on this device. Bookmark this page.</p>
  </div>
 <div class="sec prose">
- <div class="wrap narrow" id="cl">
+ <div class="wrap narrow" id="cl" data-list="quarterly">
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
 <b>A wet roof is slippery and a fall is serious.</b> Use a free-standing stepladder, and do not walk a roof that is not built for it.</div>
-<fieldset><legend>What do you have?</legend>
-<label><input type="radio" name="type" value="tt" data-tags="bumper towable wheels road" checked> Travel trailer, hybrid or teardrop</label>
-<label><input type="radio" name="type" value="fw" data-tags="fifth towable wheels road"> Fifth wheel</label>
-<label><input type="radio" name="type" value="th" data-tags="wheels road"> Toy hauler</label>
-<label><input type="radio" name="type" value="popup" data-tags="popup bumper towable wheels road"> Pop-up, A-frame or folding</label>
-<label><input type="radio" name="type" value="tc" data-tags="road"> Truck camper</label>
-<label><input type="radio" name="type" value="b" data-tags="motorhome wheels road"> Camper van (Class B)</label>
-<label><input type="radio" name="type" value="c" data-tags="motorhome bigmotor wheels road"> Class C, B+ or Super C</label>
-<label><input type="radio" name="type" value="a" data-tags="motorhome bigmotor wheels road"> Class A</label>
-<label><input type="radio" name="type" value="bus" data-tags="bus motorhome bigmotor wheels road"> Converted bus (skoolie, shuttle or coach)</label>
-<label><input type="radio" name="type" value="pm" data-tags="pm"> Park model</label>
-</fieldset>
+<div id="cl-rv"></div>
 <p data-when="bus">No one manual covers a converted bus. Go by the bus or chassis maker for the driving parts, and each appliance's own manual for the rest. Air brakes, exits and other bus jobs are on the <a class="link" href="checklists/bus">converted bus checklist</a>.</p>
-<fieldset data-when="th"><legend>What kind of toy hauler?</legend>
-<label><input type="radio" name="hitch" value="bumper" data-tags="towable" checked> Bumper pull</label>
-<label><input type="radio" name="hitch" value="fifth" data-tags="towable"> Fifth wheel</label>
-<label><input type="radio" name="hitch" value="thm" data-tags="motorhome bigmotor"> Motorhome with a garage</label>
-</fieldset>
-<fieldset><legend>Where is the RV?</legend>
-<label><input type="radio" name="place" value="mild" checked> Mild, dry or damp</label>
-<label><input type="radio" name="place" value="coast" data-tags="damp salt"> On the coast</label>
-<label data-when="!pm"><input type="radio" name="place" value="winterroad" data-tags="salt"> Salted winter roads</label>
-<label><input type="radio" name="place" value="desert" data-tags="dust"> Desert or dusty</label>
-</fieldset>
-<fieldset><legend>Does your RV have any of these?</legend>
-<label data-when="tt fw th popup tc c a pm bus"><input type="checkbox" name="has-slides" value="slides"> Slide-outs</label>
-<label data-when="tc b tt"><input type="checkbox" name="has-canvas" value="canvas"> Pop-up roof or tent ends</label>
-<label data-when="fw b c a bus"><input type="checkbox" name="has-aquahot" value="aquahot"> Aqua-Hot heating</label>
-</fieldset>
-<p role="status" id="cl-count"></p><progress id="cl-bar" value="0" max="1"></progress>
-<section><h2>Roof and seals</h2>
+<fieldset class="q"><legend>Where is the RV?</legend><div class="chips">
+<label class="chip"><input type="radio" name="place" value="mild" checked><span>Mild, dry or damp</span></label>
+<label class="chip"><input type="radio" name="place" value="coast" data-tags="damp salt"><span>On the coast</span></label>
+<label class="chip" data-when="!pm"><input type="radio" name="place" value="winterroad" data-tags="salt"><span>Salted winter roads</span></label>
+<label class="chip"><input type="radio" name="place" value="desert" data-tags="dust"><span>Desert or dusty</span></label>
+</div></fieldset>
+<div class="tally"><p role="status" id="cl-count"></p><button type="button" class="linkish" id="cl-hidden" hidden></button></div><progress id="cl-bar" value="0" max="1" aria-label="Steps done"></progress>
+<section data-group><h2>Roof and seals</h2>
 <div data-step><label><input type="checkbox" data-id="roof"> <span>Wash the roof with a non-abrasive cleaner and rinse the sides</span></label><a class="link" href="guides/rv-roof-inspection">Roof inspection →</a></div>
 <div data-step><label><input type="checkbox" data-id="seals"> <span>Inspect sealant on the roof, walls, doors and vents (at least every six months)</span></label><a class="link" href="guides/rv-roof-leak-repair">Sealing leaks →</a></div>
 <div data-step><label><input type="checkbox" data-id="vents"> <span>Check roof, fridge and tank vents for cracks and blockages (every six months)</span></label></div>
 <div data-step data-when="salt"><label><input type="checkbox" data-id="wax"> <span>Wax the outside in spring and fall, if your maker allows it</span></label></div>
 <div data-step data-when="dust"><label><input type="checkbox" data-id="acdust"> <span>Clean dust from the AC filter and the outside fridge and furnace vents</span></label></div>
 </section>
-<section><h2>Water</h2>
+<section data-group><h2>Water</h2>
 <div data-step data-when="aquahot"><label><input type="checkbox" data-id="aqbleach"> <span>Aqua-Hot: do not let bleach sit in its lines. Follow its own disinfecting instructions</span></label></div>
 <div data-step><label><input type="checkbox" data-id="sanitize"> <span>Remove the water filter, then sanitize and flush the fresh water system (every three months of use).</span></label><a class="link" href="guides/de-winterize-rv">How to sanitize →</a></div>
 <div data-step><label><input type="checkbox" data-id="filter"> <span>Replace the water filter cartridge (every six to 12 months)</span></label><a class="link" href="tools/rv-water-filter">Which filter fits →</a></div>
 </section>
-<section><h2>Running gear</h2>
+<section data-group><h2>Running gear</h2>
 <div data-step data-when="salt"><label><input type="checkbox" data-id="rust"> <span>With the wheels chocked, look for rust on the frame, steps and fittings. Never get under an RV held up by jacks</span></label><a class="link" href="guides/rv-frame-cracks">Frame cracks →</a></div>
 <div data-step data-when="salt+towable"><label><input type="checkbox" data-id="rusthitch"> <span>Look for rust on the hitch</span></label></div>
 <div data-step data-when="towable"><label><input type="checkbox" data-id="brakes"> <span>If it has trailer brakes, have a technician test and adjust them (every 3 months or 3,000 miles)</span></label><a class="link" href="directory/">Find a technician →</a></div>
 <div data-step data-when="tt fw th+towable"><label><input type="checkbox" data-id="flex"> <span>Tandem axles: grease the axle equalizer every 3,500 miles, if it has a fitting</span></label></div>
 <div data-step data-when="motorhome"><label><input type="checkbox" data-id="chassis"> <span>Check your chassis maker's schedule for oil, coolant and brakes</span></label><a class="link" href="guides/rv-chassis-battery-and-charging">Chassis battery →</a></div>
 </section>
-<section><h2>Doors</h2>
+<section data-group><h2>Doors</h2>
 <div data-step><label><input type="checkbox" data-id="locks"> <span>Spray the entry and baggage locks lightly with silicone (every six months)</span></label></div>
 <div data-step><label><input type="checkbox" data-id="hinges"> <span>Lubricate door hinges, steps and window latches as your manual names</span></label></div>
 <div data-step data-when="slides"><label><input type="checkbox" data-id="slideseals"> <span>Inspect and treat the slide seals</span></label><a class="link" href="guides/rv-slide-out-leaking">Slide seals →</a></div>
-<div data-step data-when="canvas popup"><label><input type="checkbox" data-id="bunks"> <span>Lubricate the bunk slides and lift parts</span></label></div>
+<div data-step data-when="poproof tentends popup"><label><input type="checkbox" data-id="bunks"> <span>Lubricate the bunk slides and lift parts</span></label></div>
 </section>
 <p><button type="button" class="btn btn-ghost" id="cl-reset">Clear all ticks</button></p>
 <h2>What you need</h2>
@@ -139,39 +119,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <script src="assets/js/config.js?v=38019ac8"></script>
  <script src="assets/js/site.js?v=738d7183"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
-<script>(function(){
-var root=document.getElementById('cl'),KEY='orv-checklist-quarterly',s={};
-try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
-all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
-function draw(){
- var on={};
- // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
- function fits(el){return !el.dataset.when||el.dataset.when.split(' ').some(function(w){return w.split('+').every(function(t){return t[0]==='!'?!on[t.slice(1)]:on[t]})})}
- // In page order, RV type first: a question or box that does not fit this RV is hidden and its answer ignored.
- all('fieldset').forEach(function(f){
-  var ins=Array.prototype.slice.call(f.querySelectorAll('input')),shown=fits(f),open=[];
-  ins.forEach(function(i){var l=i.parentNode;l.hidden=!fits(l);if(!l.hidden)open.push(i)});
-  var radio=ins[0].type==='radio';
-  if(radio&&open.length&&!open.some(function(i){return i.checked}))open[0].checked=true;
-  f.hidden=!shown||!open.length||(radio&&open.length<2);
-  if(shown)open.forEach(function(i){if(i.checked)[i.value].concat((i.dataset.tags||'').split(' ')).forEach(function(t){on[t]=1})});
- });
- all('[data-step][data-when],li[data-when],p[data-when],span[data-when]').forEach(function(el){el.hidden=!fits(el)});
- all('section').forEach(function(x){x.hidden=!x.querySelector('[data-step]:not([hidden])')});
- var steps=all('[data-step]').filter(function(el){return !el.hidden});
- var done=steps.filter(function(el){return el.querySelector('input').checked}).length;
- document.getElementById('cl-count').textContent=done+' of '+steps.length+' done';
- var bar=document.getElementById('cl-bar');bar.max=steps.length;bar.value=done;
-}
-function save(){all('input').forEach(function(i){s[i.dataset.id||i.name+':'+i.value]=i.checked});try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
-root.addEventListener('change',function(){save();draw()});
-var pics=document.getElementById('cl-pics');
-function shut(){return all('details').some(function(d){return !d.open&&!d.closest('[hidden]')})}
-if(pics){pics.addEventListener('click',function(){var open=shut();all('details').forEach(function(d){d.open=open})});
-all('details').forEach(function(d){d.addEventListener('toggle',function(){pics.textContent=shut()?'Show all pictures':'Hide all pictures'})})}
-document.getElementById('cl-reset').addEventListener('click',function(){all('[data-step] input').forEach(function(i){i.checked=false});save();draw()});
-draw();
-})();</script>
+<script src="assets/js/rvpics.js?v=b9cdd64d"></script>
+<script src="assets/js/rvgear.js?v=d99217a9"></script>
+<script src="assets/js/checklist.js?v=8acbd9e5"></script>
 </body>
 </html>

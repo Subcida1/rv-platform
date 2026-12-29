@@ -11,130 +11,8 @@
   "Test the CO alarm first, keep exhaust away from windows, and never heat with a stove or grill."
  ],
  "after": "Your owner's manual wins where it differs. Unhitching and leveling are in the <a href=\"checklists/arriving\">campsite setup</a> list, and packing up is in <a href=\"checklists/leaving\">leaving camp</a>. Freezing nights? See <a href=\"checklists/cold-living\">cold weather living</a>.",
- "options": [
-  {
-   "key": "type",
-   "label": "What do you have?",
-   "choices": [
-    [
-     "tt",
-     "Travel trailer, hybrid or teardrop",
-     "bumper towable wheels road"
-    ],
-    [
-     "fw",
-     "Fifth wheel",
-     "fifth towable wheels road"
-    ],
-    [
-     "th",
-     "Toy hauler",
-     "wheels road"
-    ],
-    [
-     "popup",
-     "Pop-up, A-frame or folding",
-     "popup bumper towable wheels road"
-    ],
-    [
-     "tc",
-     "Truck camper",
-     "road"
-    ],
-    [
-     "b",
-     "Camper van (Class B)",
-     "motorhome wheels road"
-    ],
-    [
-     "c",
-     "Class C, B+ or Super C",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "a",
-     "Class A",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "bus",
-     "Converted bus (skoolie, shuttle or coach)",
-     "bus motorhome bigmotor wheels road"
-    ]
-   ],
-   "note": "Park model owners: this list is for RVs that travel."
-  },
-  {
-   "key": "toilet",
-   "label": "Which toilet?",
-   "choices": [
-    [
-     "standard",
-     "Standard or macerator"
-    ],
-    [
-     "cassette",
-     "Cassette or portable",
-     "",
-     "tt popup tc b c bus"
-    ],
-    [
-     "composting",
-     "Composting"
-    ],
-    [
-     "notoilet",
-     "None",
-     "",
-     "tt popup tc b bus"
-    ]
-   ]
-  }
- ],
- "extras": [
-  [
-   "propane",
-   "Propane"
-  ],
-  [
-   "generator",
-   "Generator",
-   "!pm"
-  ],
-  [
-   "solar",
-   "Solar",
-   "!pm"
-  ],
-  [
-   "lithium",
-   "Lithium battery",
-   "!pm"
-  ],
-  [
-   "absorption",
-   "Propane or two-way fridge",
-   "!pm"
-  ],
-  [
-   "compressor",
-   "12V compressor fridge",
-   "!pm"
-  ],
-  [
-   "inverter",
-   "Inverter",
-   "!pm"
-  ],
-  [
-   "unvented",
-   "Portable propane heater"
-  ],
-  [
-   "pets",
-   "Pets on board"
-  ]
- ],
+ "options": [],
+ "extras": [],
  "gear": [
   {
    "item": "Drinking water jugs",
@@ -160,7 +38,8 @@
    "item": "Portable waste tank",
    "note": "So you can dump without moving.",
    "when": [
-    "standard"
+    "standard",
+    "macerator"
    ]
   },
   {
@@ -349,7 +228,8 @@
       "Battery care"
      ],
      "when": [
-      "!lithium"
+      "leadacid",
+      "agm"
      ]
     },
     {
@@ -434,7 +314,8 @@
      "id": "dump",
      "text": "Take black and gray water to a dump station",
      "when": [
-      "standard"
+      "standard",
+      "macerator"
      ]
     },
     {
@@ -491,5 +372,8 @@
   {
    "text": "Take short showers and catch the cold water in a jug"
   }
+ ],
+ "not_for": [
+  "pm"
  ]
 }

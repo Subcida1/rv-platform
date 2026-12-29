@@ -11,154 +11,8 @@
   "Test it only on a cool tank. Turn off all power before air conditioner work."
  ],
  "after": "Your owner's manual wins where it differs. Also see the <a href=\"checklists/monthly\">monthly</a> and <a href=\"checklists/quarterly\">quarterly</a> checklists, and keep a log: some makers ask for one on warranty claims. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
- "options": [
-  {
-   "key": "type",
-   "label": "What do you have?",
-   "choices": [
-    [
-     "tt",
-     "Travel trailer, hybrid or teardrop",
-     "bumper towable wheels road"
-    ],
-    [
-     "fw",
-     "Fifth wheel",
-     "fifth towable wheels road"
-    ],
-    [
-     "th",
-     "Toy hauler",
-     "wheels road"
-    ],
-    [
-     "popup",
-     "Pop-up, A-frame or folding",
-     "popup bumper towable wheels road"
-    ],
-    [
-     "tc",
-     "Truck camper",
-     "road"
-    ],
-    [
-     "b",
-     "Camper van (Class B)",
-     "motorhome wheels road"
-    ],
-    [
-     "c",
-     "Class C, B+ or Super C",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "a",
-     "Class A",
-     "motorhome bigmotor wheels road"
-    ],
-    [
-     "bus",
-     "Converted bus (skoolie, shuttle or coach)",
-     "bus motorhome bigmotor wheels road"
-    ],
-    [
-     "pm",
-     "Park model",
-     "pm"
-    ]
-   ]
-  },
-  {
-   "key": "hitch",
-   "label": "What kind of toy hauler?",
-   "when": [
-    "th"
-   ],
-   "choices": [
-    [
-     "bumper",
-     "Bumper pull",
-     "towable"
-    ],
-    [
-     "fifth",
-     "Fifth wheel",
-     "towable"
-    ],
-    [
-     "thm",
-     "Motorhome with a garage",
-     "motorhome bigmotor"
-    ]
-   ]
-  },
-  {
-   "key": "heater",
-   "label": "What kind of water heater?",
-   "choices": [
-    [
-     "tank",
-     "Tank"
-    ],
-    [
-     "tankless",
-     "Tankless or Truma"
-    ],
-    [
-     "noheater",
-     "None or hydronic",
-     "",
-     "tt fw popup tc b c a bus"
-    ]
-   ]
-  }
- ],
- "extras": [
-  [
-   "ac",
-   "Rooftop air conditioner"
-  ],
-  [
-   "awning",
-   "Awning"
-  ],
-  [
-   "canvas",
-   "Pop-up roof",
-   "tc b"
-  ],
-  [
-   "generator",
-   "Generator",
-   "!pm"
-  ],
-  [
-   "aquahot",
-   "Aqua-Hot heating",
-   "fw b c a bus"
-  ],
-  [
-   "alde",
-   "Alde heating",
-   "tt tc b c fw"
-  ],
-  [
-   "airbrake",
-   "Air brakes",
-   "bigmotor"
-  ],
-  [
-   "fishhouse",
-   "Fish house or drop-down frame",
-   "tt fw th+towable"
-  ],
-  [
-   "propane",
-   "Propane",
-   "",
-   "on"
-  ]
- ],
+ "options": [],
+ "extras": [],
  "gear": [
   {
    "item": "Roof sealant",
@@ -169,7 +23,7 @@
    "item": "Anode rod",
    "note": "Only if your tank heater uses one.",
    "when": [
-    "tank"
+    "tankheater"
    ]
   },
   {
@@ -249,7 +103,7 @@
       "Heater help"
      ],
      "when": [
-      "tank"
+      "tankheater"
      ]
     },
     {
@@ -260,7 +114,7 @@
       "Which anode rod"
      ],
      "when": [
-      "tank"
+      "tankheater"
      ],
      "aff": "anode rod"
     },
@@ -268,7 +122,7 @@
      "id": "flush",
      "text": "Flush the cool tank, refit the plug or rod, close the relief valve, turn the water on, and fill until a hot tap runs steady before turning the heater on",
      "when": [
-      "tank"
+      "tankheater"
      ],
      "aff": "flushing wand"
     },
@@ -280,7 +134,8 @@
       "Heater manuals"
      ],
      "when": [
-      "tankless"
+      "tankless",
+      "truma"
      ],
      "aff": "descaler"
     },
@@ -342,7 +197,7 @@
      "id": "lift",
      "text": "Have the lift system serviced, including its springs and cables",
      "when": [
-      "canvas",
+      "poproof",
       "popup"
      ]
     },
