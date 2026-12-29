@@ -17,9 +17,9 @@
     "claims": []
   },
   "checklists/arriving.html": {
-    "hash": "886349fb53d3d2d2",
+    "hash": "6f961807267a057d",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
+    "verified_by": "Checklist review 2026-12-29: added steps, departure order, emergency prep rename; fresh Sonnet review, findings fixed and passed",
     "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
@@ -27,9 +27,9 @@
     "claims": []
   },
   "checklists/boondocking.html": {
-    "hash": "56cb09cda2f4115d",
+    "hash": "72276cfd431901e2",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
+    "verified_by": "Checklist review 2026-12-29: added steps, departure order, emergency prep rename; fresh Sonnet review, findings fixed and passed",
     "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
@@ -54,9 +54,9 @@
     "claims": []
   },
   "checklists/delivery.html": {
-    "hash": "08ff1181ac32db42",
+    "hash": "e948b4347b0937a2",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
+    "verified_by": "Checklist review 2026-12-29: added steps, departure order, emergency prep rename; fresh Sonnet review, findings fixed and passed",
     "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
@@ -64,9 +64,9 @@
     "claims": []
   },
   "checklists/emergency.html": {
-    "hash": "e65cee965febcc57",
+    "hash": "50894a241fd1f332",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
+    "verified_by": "Checklist review 2026-12-29: added steps, departure order, emergency prep rename; fresh Sonnet review, findings fixed and passed",
     "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
@@ -74,9 +74,9 @@
     "claims": []
   },
   "checklists/index.html": {
-    "hash": "4ba43dfb7f68aeda",
+    "hash": "fcbf118e2e3468f8",
     "status": "verified",
-    "verified_by": "merged release 2026-12-29: fresh Sonnet review of merged wording against code, two small fixes applied",
+    "verified_by": "Checklist review 2026-12-29: added steps, departure order, emergency prep rename; fresh Sonnet review, findings fixed and passed",
     "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
@@ -84,9 +84,9 @@
     "claims": []
   },
   "checklists/inspection.html": {
-    "hash": "dd23b15122c0cf9e",
+    "hash": "1f721c0dac82efbf",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
+    "verified_by": "Checklist review 2026-12-29: added steps, departure order, emergency prep rename; fresh Sonnet review, findings fixed and passed",
     "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
@@ -94,9 +94,9 @@
     "claims": []
   },
   "checklists/leaving.html": {
-    "hash": "5123077d2ec56d82",
+    "hash": "786be810b437e86c",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
+    "verified_by": "Checklist review 2026-12-29: added steps, departure order, emergency prep rename; fresh Sonnet review, findings fixed and passed",
     "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
@@ -114,9 +114,9 @@
     "claims": []
   },
   "checklists/quarterly.html": {
-    "hash": "5070c4a9af8221cb",
+    "hash": "73b6780e6799cb3f",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
+    "verified_by": "Checklist review 2026-12-29: added steps, departure order, emergency prep rename; fresh Sonnet review, findings fixed and passed",
     "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
@@ -174,9 +174,9 @@
     "claims": []
   },
   "checklists/yearly.html": {
-    "hash": "1075cf4f27317ce5",
+    "hash": "ef5f1db8d7cd925a",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
+    "verified_by": "Checklist review 2026-12-29: added steps, departure order, emergency prep rename; fresh Sonnet review, findings fixed and passed",
     "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
