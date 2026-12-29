@@ -136,7 +136,7 @@
     },
     {
      "id": "fridgeon",
-     "text": "Ask for the fridge to be turned on the day before, so you can check that it gets cold"
+     "text": "Ask for the fridge to be turned on the day before, on electric power, so you can check that it gets cold"
     },
     {
      "id": "charged",
@@ -184,6 +184,10 @@
       "guides/rv-entry-door-wont-latch",
       "Entry door"
      ]
+    },
+    {
+     "id": "openall",
+     "text": "Open and close every window, blind and roof vent, and any skylight that opens"
     },
     {
      "id": "lights",
@@ -380,10 +384,6 @@
      "id": "outlets",
      "text": "Test every outlet, USB port, switch, light and fan",
      "aff": "outlet tester"
-    },
-    {
-     "id": "openall",
-     "text": "Open and close every window, blind, roof vent and skylight"
     },
     {
      "id": "charge",

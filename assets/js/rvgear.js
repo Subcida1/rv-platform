@@ -251,7 +251,7 @@
     if (window.RVData) return Promise.resolve(window.RVData.models);
     return waiting || (waiting = new Promise(function (ok, no) {
       var s = document.createElement('script');
-      s.src = window.RV_DATA_SRC || 'assets/js/myrvdata.js?v=1696ab7f';
+      s.src = window.RV_DATA_SRC || 'assets/js/myrvdata.js?v=1394076e';
       s.onload = function () { ok(window.RVData.models); };
       s.onerror = function () { waiting = null; s.remove(); no(); };
       document.head.appendChild(s);

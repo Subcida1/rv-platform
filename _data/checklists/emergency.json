@@ -1,7 +1,7 @@
 {
  "id": "emergency",
  "title": "RV emergency prep checklist",
- "desc": "Tick-off RV emergency prep checklist for wildfire, flood, hurricane and tornado: pack a go bag, know when to leave and come back safely.",
+ "desc": "Tick-off RV emergency prep checklist for wildfire, flood, hurricane and tornado: pack a go bag, know when to leave the RV behind and come back safely.",
  "back": [
   "guides/rv-hail-and-storm-safety",
   "Storm safety guide"
@@ -43,7 +43,7 @@
  "gear": [
   {
    "item": "Go bag",
-   "note": "Medicine, water, snacks, papers, chargers, cash, clothes and shoes.",
+   "note": "Medicine, water, snacks, papers, chargers, cash, clothes and shoes. Add a flashlight.",
    "when": []
   },
   {

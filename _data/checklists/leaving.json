@@ -1,7 +1,7 @@
 {
  "id": "leaving",
  "title": "RV departure checklist",
- "desc": "Tick-off RV departure checklist for leaving camp: secure the inside, dump tanks, unhook, retract slides, hitch up, then check tires and lights.",
+ "desc": "Tick-off RV departure checklist for leaving camp: secure the inside, bring in slides, dump tanks, unhook, hitch up, then check tires and lights.",
  "back": [
   "guides/rv-pre-trip-walkaround",
   "Pre-trip walkaround"
@@ -64,7 +64,7 @@
    "steps": [
     {
      "id": "routecheck",
-     "text": "Check the route for low clearances, weight limits and closures against your RV's height and weight, and plan your fuel stops",
+     "text": "Check the route for closures, and for height and weight limits your RV cannot meet. Plan your fuel stops",
      "when": [
       "road"
      ]
@@ -103,7 +103,7 @@
     },
     {
      "id": "gear",
-     "text": "Stow chairs and mats. Let the grill cool, disconnect its propane, then stow it"
+     "text": "Stow chairs and mats. Turn the grill off at its gas supply, let it cool, disconnect the propane, then stow it. Never carry a propane cylinder inside the RV"
     },
     {
      "id": "awning",
@@ -203,9 +203,9 @@
     },
     {
      "id": "toppers",
-     "text": "Before the slides come in, clear water and debris off the slide toppers",
+     "text": "If you have slide toppers, clear debris and pooled water off them before the slides come in, as your manual says. Work from a steady ladder, never on the slide roof",
      "when": [
-      "slides+awning"
+      "slides"
      ]
     },
     {
@@ -319,7 +319,7 @@
     },
     {
      "id": "dish",
-     "text": "Unplug and stow the TV cable and any satellite internet dish"
+     "text": "Unplug and stow the TV cable and any portable satellite dish"
     },
     {
      "id": "propane",
@@ -543,7 +543,7 @@
     },
     {
      "id": "racks",
-     "text": "Check that bike racks, cargo trays and anything on the ladder are strapped and locked"
+     "text": "Check that bike racks, cargo trays and anything on the ladder are within the maker's weight limit, strapped and locked"
     },
     {
      "id": "walk",

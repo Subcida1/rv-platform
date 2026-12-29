@@ -71,7 +71,7 @@
     },
     {
      "id": "extdate",
-     "text": "Check the fire extinguisher date, and service or replace it when due"
+     "text": "Check the fire extinguisher date, and service or replace it as its label says"
     },
     {
      "id": "cyl",
@@ -275,7 +275,7 @@
     },
     {
      "id": "burners",
-     "text": "Have the furnace and propane fridge checked, and their burners and vents cleaned",
+     "text": "If you have a propane furnace or propane fridge, have a technician check it and clean the burner and vent, as its manual says",
      "when": [
       "propane"
      ]
