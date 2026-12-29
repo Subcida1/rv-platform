@@ -46,6 +46,8 @@ assert.strictEqual(G.fit(G.tokens({ ty: 'class-b', has: { slides: 1 } }), ['slid
 assert.strictEqual(G.fit(G.tokens({ ty: 'class-a', has: { propane: 0, absorption: 1 } }), ['propane']), undefined);
 assert.strictEqual(G.why(G.tokens({ ty: 'travel-trailer' }), ['towcar'], {}).text, 'Not usual on your RV type');
 assert(/^You said no/.test(G.why(G.tokens({ ty: 'class-a', has: { towcar: 0 } }), ['towcar'], { towcar: 0 }).text));
+assert.strictEqual(G.why(G.tokens({ ty: 'travel-trailer', has: { notoilet: 0 } }), ['notoilet'], { notoilet: 0 }).text, 'You said it has a toilet');
+assert.strictEqual(G.maybe(G.tokens({ ty: 'travel-trailer' }), ['notoilet']).id, '');
 // the old lists offered these toilets to every type
 for (const ty of Object.keys(G.TYPES)) for (const t of ['cassette', 'composting', 'macerator'])
   assert.strictEqual(G.fit(G.tokens({ ty }), [t]), undefined, ty + ' ' + t);

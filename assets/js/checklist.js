@@ -118,7 +118,9 @@
         }
       } else if (f === undefined) {
         var m = G.maybe(on, rule);
-        if (m) {
+        if (m && m.id === 'propane' && mine && (mine.has || {}).propane === 0) {
+          html = 'Your fridge or heater uses propane. <button type="button" data-fill="type">Edit my RV</button>';
+        } else if (m) {
           html = mine && !buying && m.id ? 'Do you have ' + esc(said(m.id)) + '? <button type="button" data-yes="' + m.id + '" aria-label="Yes, I have ' + esc(said(m.id)) +
             '">Yes</button> <button type="button" data-no="' + m.id + '" aria-label="No, I do not have ' + esc(said(m.id)) + '">No</button>' : esc(m.text);
         }

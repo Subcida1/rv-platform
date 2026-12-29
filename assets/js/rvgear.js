@@ -178,7 +178,8 @@
     var keys = Object.keys(by), plain = keys.filter(function (k) { return k && !by[k][0]; });
     var text = plain.length ? 'If you have ' + orList(plain) : 'For ' + keys.filter(function (k) { return by[k][0]; })
       .map(function (k) { return orList(by[k]) + (k ? ' with ' + k : ''); }).join(', or ');
-    var one = found.length === 1 && !found[0].ty.length && found[0].eq.length === 1 ? found[0].eq[0] : '';
+    /* "do you have no toilet" cannot be answered yes or no */
+    var one = found.length === 1 && !found[0].ty.length && found[0].eq.length === 1 && found[0].eq[0] !== 'notoilet' ? found[0].eq[0] : '';
     return text === 'For ' ? null : { text: text, id: one };
   }
   /* for a hidden step: why it is hidden, and the one thing that would bring it back */
@@ -190,7 +191,9 @@
     eq = eq.filter(function (t, i) { return t !== '!noheater' && eq.indexOf(t) === i; });
     /* hidden by the type, not by anything the reader answered */
     if (eq.length && !eq.every(function (t) { return has && has[t] === 0; })) return { text: 'Not usual on your RV type', id: eq.length === 1 ? eq[0] : '' };
-    if (eq.length) return { text: 'You said no ' + orList(eq.map(function (t) { return says(t).replace(/^(an?|no) /, ''); })), id: eq.length === 1 ? eq[0] : '' };
+    var named = eq.filter(function (t) { return t !== 'notoilet'; });
+    if (eq.length && !named.length) return { text: 'You said it has a toilet', id: '' };
+    if (eq.length) return { text: 'You said no ' + orList(named.map(function (t) { return says(t).replace(/^(an?|no) /, ''); })), id: eq.length === 1 ? eq[0] : '' };
     return { text: ty.length ? 'For ' + orList(ty) : 'Does not fit your RV', id: '' };
   }
 
@@ -271,7 +274,7 @@
 
     function types() { return typeWords(rv.ty); }
     function opts(q) { var on = types(); return q.o.filter(function (x) { return fit(on, x[2]) !== 0 || rv.has[x[0]] === 1; }); }
-    function shown(q) { return fit(types(), q.when) !== 0 && opts(q).length > 0; }
+    function shown(q) { return opts(q).length > 0 && (fit(types(), q.when) !== 0 || q.o.some(function (x) { return rv.has[x[0]] === 1; })); }
     function steps() { return STEPS.filter(function (s) { return !s.qs || s.qs.some(shown); }); }
     function answered(q) {
       var a = opts(q);
@@ -288,11 +291,13 @@
     function setType(ty) {
       var was = last && TYPES[last][1], now = TYPES[ty][1];
       if (was && was !== now) {
-        kept[was] = { has: rv.has, mk: rv.mk, md: rv.md, yr: rv.yr };
+        kept[was] = { ty: last, has: rv.has, mk: rv.mk, md: rv.md, yr: rv.yr };
         var back = kept[now] || { has: {} };
         rv.has = back.has;
         ['mk', 'md', 'yr'].forEach(function (k) { if (back[k]) rv[k] = back[k]; else delete rv[k]; });
         unsure = {};
+        /* a tile names the first type of its kind: go back to the exact one */
+        if (back.ty && now !== 'th') ty = back.ty;
       }
       rv.ty = last = ty;
     }
@@ -319,7 +324,7 @@
     }
     function modelHtml() {
       var code = TYPES[rv.ty][1];
-      if (code === 'popup' || code === 'bus' || code === 'pm') return '<div class="panel"><p>We do not have makes and models for these yet. Your equipment still sorts every checklist, so carry on.</p></div>';
+      if (code === 'popup' || code === 'bus' || code === 'pm') return '<div class="panel"><p>We do not have makes and models for these yet. Your equipment still sorts your checklists, so carry on.</p></div>';
       if (failed) return '<div class="panel"><p>The list of makes and models did not load. You can add yours later on My RV.</p></div>';
       if (!list) return '<p>Loading makes and models.</p>';
       var ms = fits(), years = [];
@@ -397,10 +402,10 @@
     dlg.addEventListener('click', function (e) {
       var b = e.target.closest('button');
       if (!b) return;
-      if (b.hasAttribute('data-shut')) shut(!!b.closest('.rvf-foot'));
+      if (b.hasAttribute('data-shut')) shut(true);
       else if (b.dataset.go) go(b.dataset.go);
     });
-    dlg.addEventListener('cancel', function (e) { e.preventDefault(); shut(); });
+    dlg.addEventListener('cancel', function (e) { e.preventDefault(); shut(false); });
     dlg.addEventListener('change', function (e) {
       var i = e.target, v = i.value, car = i.getAttribute('data-car');
       complain('');

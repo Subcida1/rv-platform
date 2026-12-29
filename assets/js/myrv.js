@@ -733,8 +733,8 @@
   function summary(s) {
     var on = G.typeWords(rv.ty), mine = rv.has || {}, have = [], open = [];
     s.qs.forEach(function (q) {
-      var a = q.o.filter(function (o) { return G.fit(on, o[2]) !== 0; });
-      if (G.fit(on, q.when) === 0 || !a.length) return;
+      var a = q.o.filter(function (o) { return mine[o[0]] === 1 || (G.fit(on, q.when) !== 0 && G.fit(on, o[2]) !== 0); });
+      if (!a.length) return;
       var yes = a.filter(function (o) { return mine[o[0]] === 1; });
       if (!yes.length && !a.every(function (o) { return mine[o[0]] === 0; })) { open.push(q.id === 'propane' ? 'propane' : q.q.toLowerCase()); return; }
       if (q.id === 'propane') have.push(yes.length ? 'propane' : 'no propane');
@@ -750,7 +750,7 @@
     var on = G.typeWords(rv.ty);
     return '<section class="panel" id="my-gear"><h2>Equipment</h2><p>Your checklists and upkeep jobs go by this.</p>' +
       G.STEPS.filter(function (s) {
-        return s.qs && s.qs.some(function (q) { return G.fit(on, q.when) !== 0 && q.o.some(function (o) { return G.fit(on, o[2]) !== 0; }); });
+        return s.qs && s.qs.some(function (q) { return q.o.some(function (o) { return (rv.has || {})[o[0]] === 1 || (G.fit(on, q.when) !== 0 && G.fit(on, o[2]) !== 0); }); });
       }).map(function (s) {
         var m = summary(s);
         return '<div class="eq"><h3>' + esc(s.name) + '</h3>' + (m.have || !m.open.length ? '<p>' + esc(m.have || 'None of the listed equipment') + '</p>' : '') +
@@ -923,7 +923,10 @@
     if (pick) {
       /* a specs link to the RV already saved keeps what the link does not know */
       if (rv && rv.mk === pick.mk && rv.md === pick.md) pick = { mk: rv.mk, md: rv.md, yr: rv.yr, ty: pick.ty || rv.ty, fp: pick.fp || rv.fp, has: rv.has };
-      else pick.ty = pick.ty || (rv && rv.md === pick.md ? rv.ty : '');
+      else if (rv && !rv.md && (!pick.ty || TYPES[pick.ty][1] === TYPES[rv.ty][1])) {
+        /* saved by type alone: adding the model keeps what was said about it */
+        pick.ty = pick.ty || rv.ty; pick.has = rv.has; pick.n = rv.n;
+      } else pick.ty = pick.ty || (rv && rv.md === pick.md ? rv.ty : '');
       edit('model', false, pick);
     }
   }
