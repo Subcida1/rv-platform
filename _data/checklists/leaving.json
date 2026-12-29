@@ -60,11 +60,18 @@
  ],
  "groups": [
   {
-   "name": "Start outside: cold checks and camp gear",
+   "name": "Before you pack up",
    "steps": [
     {
+     "id": "routecheck",
+     "text": "Check the route for low clearances, weight limits and closures against your RV's height and weight, and plan your fuel stops",
+     "when": [
+      "road"
+     ]
+    },
+    {
      "id": "mtroute",
-     "text": "Check the route for grade, length and width limits, and leave with more than half a tank of fuel",
+     "text": "Mountain route: check grade, length and width limits, and leave with more than half a tank of fuel",
      "when": [
       "mountain"
      ],
@@ -72,7 +79,12 @@
       "guides/rv-trip-planner",
       "Trip planner"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "Start outside: cold checks and camp gear",
+   "steps": [
     {
      "id": "tires",
      "text": "Check cold tire pressure and look at lug nuts and tread",
@@ -91,7 +103,7 @@
     },
     {
      "id": "gear",
-     "text": "Stow chairs, mats and grill"
+     "text": "Stow chairs and mats. Let the grill cool, disconnect its propane, then stow it"
     },
     {
      "id": "awning",
@@ -111,7 +123,7 @@
    "steps": [
     {
      "id": "stow",
-     "text": "Put away all loose items"
+     "text": "Clear the counters, table and shower, and secure anything that can slide or fall"
     },
     {
      "id": "stove",
@@ -187,6 +199,13 @@
      "text": "Move the front seats forward before you run the slides in",
      "when": [
       "slides+motorhome"
+     ]
+    },
+    {
+     "id": "toppers",
+     "text": "Before the slides come in, clear water and debris off the slide toppers",
+     "when": [
+      "slides+awning"
      ]
     },
     {
@@ -299,17 +318,14 @@
      "text": "Pedestal breaker off, unplug, and stow the cord and surge protector"
     },
     {
+     "id": "dish",
+     "text": "Unplug and stow the TV cable and any satellite internet dish"
+    },
+    {
      "id": "propane",
      "text": "Close the propane valve at the tank. If your manual allows travel with it on, still shut it and all propane appliances off before refueling",
      "when": [
       "propane"
-     ]
-    },
-    {
-     "id": "toppers",
-     "text": "Check the slide toppers",
-     "when": [
-      "slides+awning"
      ]
     },
     {
@@ -524,6 +540,10 @@
     {
      "id": "bays",
      "text": "Latch and lock every outside compartment"
+    },
+    {
+     "id": "racks",
+     "text": "Check that bike racks, cargo trays and anything on the ladder are strapped and locked"
     },
     {
      "id": "walk",

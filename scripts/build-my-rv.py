@@ -100,7 +100,7 @@ def script(note, name, data):
 
 
 # The checklists My RV links with a step count, worked out with each day question at its first choice.
-PICKS = [("leaving", "Leaving camp"), ("spring", "Spring"), ("monthly", "Monthly"), ("emergency", "Get out fast")]
+PICKS = [("leaving", "Leaving camp"), ("spring", "Spring"), ("monthly", "Monthly"), ("emergency", "Emergency prep")]
 
 
 def counts(cid, label):

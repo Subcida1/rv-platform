@@ -70,6 +70,10 @@
      "aff": "smoke alarm"
     },
     {
+     "id": "extdate",
+     "text": "Check the fire extinguisher date, and service or replace it when due"
+    },
+    {
      "id": "cyl",
      "text": "Check cylinder dates. Requalify or replace expired ones (due every 5 to 12 years)",
      "when": [
@@ -268,6 +272,13 @@
       "awning"
      ],
      "aff": "silicone spray"
+    },
+    {
+     "id": "burners",
+     "text": "Have the furnace and propane fridge checked, and their burners and vents cleaned",
+     "when": [
+      "propane"
+     ]
     },
     {
      "id": "genservice",

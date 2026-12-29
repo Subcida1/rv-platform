@@ -84,6 +84,10 @@
      "text": "Check the road for clearance, soft spots, low branches and room to turn around. Scout it without the RV if you can"
     },
     {
+     "id": "offmaps",
+     "text": "Download offline maps, and know where you will have a phone signal"
+    },
+    {
      "id": "weather",
      "text": "Check the forecast for storms, wind and flash floods"
     },

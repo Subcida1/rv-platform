@@ -210,6 +210,13 @@
      "aff": "dry lubricant"
     },
     {
+     "id": "awningcheck",
+     "text": "Open the awning and look over the fabric, arms and hardware",
+     "when": [
+      "awning"
+     ]
+    },
+    {
      "id": "slideseals",
      "text": "Inspect and treat the slide seals",
      "when": [

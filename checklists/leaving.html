@@ -39,7 +39,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     gtag('config', 'G-G8X4MQ0P3X');
   </script>
 <meta name="robots" content="max-image-preview:large">
-<link rel="stylesheet" href="assets/css/rvgear.css?v=4c8edcef">
+<link rel="stylesheet" href="assets/css/rvgear.css?v=aa95bf84">
 <style>
 #cl fieldset{border:0;padding:0;margin:0 0 18px}#cl legend{font-weight:600;padding:0;margin-bottom:6px}
 #cl fieldset label{display:inline-flex;gap:8px;align-items:center;margin:0 18px 6px 0;min-height:44px}
@@ -77,15 +77,18 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <label class="chip" data-when="tc"><input type="checkbox" name="has-unloaded" value="unloaded"><span>I took the camper off the truck</span></label>
 </div></fieldset>
 <div class="tally"><p role="status" id="cl-count"></p><button type="button" class="linkish" id="cl-hidden" hidden></button></div><progress id="cl-bar" value="0" max="1" aria-label="Steps done"></progress>
+<section data-group><h2>Before you pack up</h2>
+<div data-step data-when="road"><label><input type="checkbox" data-id="routecheck"> <span>Check the route for low clearances, weight limits and closures against your RV's height and weight, and plan your fuel stops</span></label></div>
+<div data-step data-when="mountain"><label><input type="checkbox" data-id="mtroute"> <span>Mountain route: check grade, length and width limits, and leave with more than half a tank of fuel</span></label><a class="link" href="guides/rv-trip-planner">Trip planner →</a></div>
+</section>
 <section data-group><h2>Start outside: cold checks and camp gear</h2>
-<div data-step data-when="mountain"><label><input type="checkbox" data-id="mtroute"> <span>Check the route for grade, length and width limits, and leave with more than half a tank of fuel</span></label><a class="link" href="guides/rv-trip-planner">Trip planner →</a></div>
 <div data-step><label><input type="checkbox" data-id="tires"> <span>Check cold tire pressure and look at lug nuts and tread</span></label><a class="link" href="tools/tire-pressure-by-load">Pressure by load →</a></div>
 <div data-step data-when="motorhome"><label><input type="checkbox" data-id="fluids"> <span>Check engine oil and coolant and look under for drips</span></label></div>
-<div data-step><label><input type="checkbox" data-id="gear"> <span>Stow chairs, mats and grill</span></label></div>
+<div data-step><label><input type="checkbox" data-id="gear"> <span>Stow chairs and mats. Let the grill cool, disconnect its propane, then stow it</span></label></div>
 <div data-step data-when="awning"><label><input type="checkbox" data-id="awning"> <span>Retract and lock awnings</span></label><a class="link" href="guides/rv-awning-not-working">Awning help →</a></div>
 </section>
 <section data-group><h2>Inside: pack up and shut down</h2>
-<div data-step><label><input type="checkbox" data-id="stow"> <span>Put away all loose items</span></label></div>
+<div data-step><label><input type="checkbox" data-id="stow"> <span>Clear the counters, table and shower, and secure anything that can slide or fall</span></label></div>
 <div data-step><label><input type="checkbox" data-id="stove"> <span>Cover the stove, stow the table and lock the TV arm</span></label></div>
 <div data-step data-when="washer dishwasher"><label><input type="checkbox" data-id="laundry"> <span>Turn off the washer and dryer. Lock the dishwasher shut for travel</span></label></div>
 <div data-step><label><input type="checkbox" data-id="antenna"> <span>Lower antennas and satellite dish</span></label></div>
@@ -98,6 +101,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="pump"> <span>Turn off the water pump</span></label></div>
 <div data-step><label><input type="checkbox" data-id="fridge"> <span>Set the fridge the way your manual says for travel</span></label><a class="link" href="guides/rv-refrigerator-not-cooling">Fridge help →</a></div>
 <div data-step data-when="slides+motorhome"><label><input type="checkbox" data-id="seats"> <span>Move the front seats forward before you run the slides in</span></label></div>
+<div data-step data-when="slides+awning"><label><input type="checkbox" data-id="toppers"> <span>Before the slides come in, clear water and debris off the slide toppers</span></label></div>
 <div data-step data-when="slides"><label><input type="checkbox" data-id="slidesin"> <span>Clear the floor and slide roofs, and close the windows and cabinet doors in and around the slide room. After rain, let water run off the slide roof as your manual says. Run the slides in and check they are fully in</span></label><a class="link" href="guides/rv-slide-out-not-working">Slide help →</a></div>
 <div data-step data-when="slides"><label><input type="checkbox" data-id="schwintek"> <span>In-wall slides (Schwintek): keep holding the switch for a few seconds after the room stops, until the motors shut off</span></label></div>
 <div data-step data-when="inverter+!resfridge"><label><input type="checkbox" data-id="inverter"> <span>Set the inverter the way its manual says. Turn it off if nothing will be charging the battery</span></label><a class="link" href="guides/rv-battery-not-charging">Battery help →</a></div>
@@ -113,8 +117,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="cassette composting notoilet"><label><input type="checkbox" data-id="graydump"> <span>If you have a gray tank, empty it at a dump station, close the valve, and rinse and stow the hose</span></label></div>
 <div data-step><label><input type="checkbox" data-id="waterx"> <span>Drain, disconnect and stow the water hose, regulator and filter</span></label></div>
 <div data-step><label><input type="checkbox" data-id="unplug"> <span>Pedestal breaker off, unplug, and stow the cord and surge protector</span></label></div>
+<div data-step><label><input type="checkbox" data-id="dish"> <span>Unplug and stow the TV cable and any satellite internet dish</span></label></div>
 <div data-step data-when="propane"><label><input type="checkbox" data-id="propane"> <span>Close the propane valve at the tank. If your manual allows travel with it on, still shut it and all propane appliances off before refueling</span></label></div>
-<div data-step data-when="slides+awning"><label><input type="checkbox" data-id="toppers"> <span>Check the slide toppers</span></label></div>
 <div data-step data-when="popup"><label><input type="checkbox" data-id="popsnow"> <span>Clear any snow off the roof before lowering it</span></label></div>
 <div data-step data-when="popup"><label><input type="checkbox" data-id="popclose"> <span>Clear the counters, put the flip-up kitchen in its travel position, and empty any storage hung from the roof. Stow the door, take out the bed braces, slide the bunks in and lock them. Lower the roof, tucking the canvas in as you go. Fasten every roof latch</span></label></div>
 <div data-step data-when="tentends"><label><input type="checkbox" data-id="tentends"> <span>Fold-out tent ends: sweep them out, dry the canvas if you can, then fold them in and latch them</span></label></div>
@@ -146,6 +150,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </section>
 <section data-group><h2>Final walkaround</h2>
 <div data-step><label><input type="checkbox" data-id="bays"> <span>Latch and lock every outside compartment</span></label></div>
+<div data-step><label><input type="checkbox" data-id="racks"> <span>Check that bike racks, cargo trays and anything on the ladder are strapped and locked</span></label></div>
 <div data-step><label><input type="checkbox" data-id="walk"> <span>Walk all the way around, look up at the roofline, and check the site for anything left</span></label><a class="link" href="guides/rv-pre-trip-walkaround">Walkaround →</a></div>
 <div data-step><label><input type="checkbox" data-id="count"> <span>Count people and pets, lock the entry door and buckle up</span></label></div>
 </section>
@@ -180,7 +185,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <script src="assets/js/site.js?v=738d7183"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/rvpics.js?v=b9cdd64d"></script>
-<script src="assets/js/rvgear.js?v=d99217a9"></script>
+<script src="assets/js/rvgear.js?v=7b09d1f2"></script>
 <script src="assets/js/checklist.js?v=8acbd9e5"></script>
 </body>
 </html>
