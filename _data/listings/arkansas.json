@@ -151,12 +151,21 @@
         "checked": "https://www.morgansrvserviceandrepair.com/",
         "phone_quote": "(479) 567-5860",
         "coverage_quotes": [
-          "To ensure the highest safety standards for the River Valley, all professional maintenance and PDI services now include our 2-Page Technical Diagnostic Report."
+          "1806",
+          "Southeast",
+          "4th",
+          "Street,",
+          "Atkins,",
+          "Arkansas",
+          "72823,",
+          "United",
+          "States"
         ],
-        "type_quote": "We'll handle all your RV repairs and Seasonal needs such as Winterizing and De-winterizing.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We'll handle all your RV repairs and Seasonal needs such as Winterizing and De-winterizing."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -178,14 +187,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.arcustomrv.com/",
-        "phone_quote": "Call: 501-273-1880",
+        "phone_quote": "501-273-1880",
         "coverage_quotes": [
-          "Custom RV Services is the leading provider of RV, utility, cargo, and horse trailer repair services in Conway, Arkansas."
+          "352",
+          "Highway",
+          "65",
+          "N,",
+          "Conway,",
+          "AR",
+          "72032"
         ],
-        "type_quote": "RV REPAIRS & MAINTENANCE",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV REPAIRS & MAINTENANCE"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -217,12 +233,19 @@
         "checked": "https://rvtechnearme.com/",
         "phone_quote": "479-789-0610",
         "coverage_quotes": [
-          "This includes the cities of Springdale, Fayetteville, Rogers, Bentonville, Bella Vista, Garfield, Eureka Springs, Huntsville and the surrounding areas."
+          "23381",
+          "Hwy",
+          "303,",
+          "Hindsville,",
+          "Ar.",
+          "72738"
         ],
-        "type_quote": "RV Tech Near Me specializes in on-site RV repair and maintenance.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Tech Near Me specializes in on-site RV repair and maintenance."
+        },
         "emergency_quote": "EMERGENCY CALL 24/7",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -245,12 +268,22 @@
         "checked": "https://freemansrvservice.com/",
         "phone_quote": "(479) 824-3900",
         "coverage_quotes": [
-          "Serving all of NWA"
+          "10992",
+          "South",
+          "Wedington",
+          "Blacktop",
+          "Road,",
+          "Lincoln,",
+          "Arkansas",
+          "72744,",
+          "United",
+          "States"
         ],
-        "type_quote": "Founded in 2020, Freeman's RV Service has quickly become a trusted name in the RV service and repair in NWA.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Founded in 2020, Freeman's RV Service has quickly become a trusted name in the RV service and repair in NWA."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -275,12 +308,19 @@
         "checked": "https://www.ronsrvrepairnwa.com/service",
         "phone_quote": "(479) 365-7299",
         "coverage_quotes": [
-          "RV Service|NW Arkansas"
+          "4026",
+          "Wagon",
+          "Wheel",
+          "Road,",
+          "Springdale,",
+          "AR",
+          "72762"
         ],
-        "type_quote": "MASTER CERTIFIED RV SERVICE TECHNICIAN RVIA/RVDA",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "MASTER CERTIFIED RV SERVICE TECHNICIAN RVIA/RVDA"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -311,12 +351,20 @@
         "checked": "https://www.livingstoncampersales.com/rv-service",
         "phone_quote": "(501) 760-6647",
         "coverage_quotes": [
-          "Livingston Camper Sales is proud to provide quality service to the areas of Hot Springs, Little Rock, Texarkana, Benton/Bryant, Mena and El Dorado."
+          "3364",
+          "Albert",
+          "Pike",
+          "Rd",
+          "Hot",
+          "Springs,",
+          "AR",
+          "71913"
         ],
-        "type_quote": "Our Service Department is staffed with highly trained technicians dedicated to making sure your fifth wheel, travel trailer, or toy hauler stays in great working order for years to come.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our Service Department is staffed with highly trained technicians dedicated to making sure your fifth wheel, travel trailer, or toy hauler stays in great working order for years to come."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -353,12 +401,19 @@
         "checked": "https://www.razorbackcampersales.com/rv-service",
         "phone_quote": "(501) 767-3486",
         "coverage_quotes": [
-          "Come see why our service department continues to set Razorback Camper Sales apart from the competition in all of Arkansas including Hot Springs, Little Rock, Conway, Cabot, Mena, Fort Smith, Texarkana, Benton, Pine Bluff, Malvern, Arkadelphia, Searcy, Russellville and everywhere in between!"
+          "2320",
+          "Albert",
+          "Pike,",
+          "Hot",
+          "Springs,",
+          "AR",
+          "71913"
         ],
-        "type_quote": "The credibility of our service department at Razorback Camper Sales is absolutely astounding.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "The credibility of our service department at Razorback Camper Sales is absolutely astounding."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -383,12 +438,31 @@
         "checked": "https://www.taylor-rv-repair.com/",
         "phone_quote": "870-648-6468",
         "coverage_quotes": [
-          "This family ran business operates in Texarkana and a 150 mile radius into the surrounding 4-States area of Arkansas, Texas, Louisiana, and Oklahoma."
+          "operates",
+          "in",
+          "Texarkana",
+          "and",
+          "a",
+          "150",
+          "mile",
+          "radius",
+          "into",
+          "the",
+          "surrounding",
+          "4-States",
+          "area",
+          "of",
+          "Arkansas,",
+          "Texas,",
+          "Louisiana,",
+          "and",
+          "Oklahoma."
         ],
-        "type_quote": "Taylor Mobile RV Repair is a completely mobile service company with multiple trucks at the ready.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Taylor Mobile RV Repair is a completely mobile service company with multiple trucks at the ready."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -476,14 +550,28 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.rvdealerarkansas.com/rv-mobile-service-repair",
-        "phone_quote": "Please call 501-254-0839 to get an estimate or fill out the form on the right to receive a callback and schedule your service.",
+        "phone_quote": "501-254-0839",
         "coverage_quotes": [
-          "We proudly serve customers throughout Searcy, Cabot, Beebe, Conway, Jacksonville, Bald Knob, Heber Springs, Batesville, and the greater Central Arkansas area."
+          "Titan",
+          "Camper",
+          "Sales",
+          "provides",
+          "professional",
+          "mobile",
+          "RV",
+          "service",
+          "in",
+          "Searcy,",
+          "Arkansas",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "Titan Camper Sales provides professional mobile RV service in Searcy, Arkansas and surrounding areas, making it easy to keep your camper road-ready without bringing it to the dealership.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Titan Camper Sales provides professional mobile RV service in Searcy, Arkansas and surrounding areas, making it easy to keep your camper road-ready without bringing it to the dealership."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -521,14 +609,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.dalescampingcenter.com/rv-service",
-        "phone_quote": "call us at (870) 536-8300",
+        "phone_quote": "870-536-8300",
         "coverage_quotes": [
-          "Dale's Camping Center is proud to provide quality service to the areas of Pine Bluff, White Hall, Redfield, Sheridan, Rison, Monticello, Star City, Stuttgart, Warren, Fordyce, Woodlawn, Dumas, McGehee, Crossett, El Dorado, Lake Village and all of South Arkansas."
+          "3000",
+          "W.",
+          "Pullen",
+          "St.,",
+          "Pine",
+          "Bluff,",
+          "AR",
+          "71601"
         ],
-        "type_quote": "Our service department services all makes and models of RVs and our store is stocked with many parts and popular accessories.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our service department services all makes and models of RVs and our store is stocked with many parts and popular accessories."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -581,12 +677,18 @@
         "checked": "https://rvcollisioncenterar.com/",
         "phone_quote": "501.301.4451",
         "coverage_quotes": [
-          "Located in Conway, Arkansas, we’re proud to serve RV owners across the region."
+          "16",
+          "Drillers",
+          "Dr.,",
+          "Conway,",
+          "AR",
+          "72032"
         ],
-        "type_quote": "Since 1998, we’ve specialized in RV collision repair, custom painting, and more.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Since 1998, we’ve specialized in RV collision repair, custom painting, and more."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -642,14 +744,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.crabtreerv.com/rv-service",
-        "phone_quote": "call us at (479) 632-0829",
+        "phone_quote": "479-632-0829",
         "coverage_quotes": [
-          "Crabtree RV Center is proud to provide quality service to the areas of Fort Smith, Mulberry, Charleston, and Van Buren."
+          "225",
+          "Collum",
+          "Lane",
+          "West,",
+          "Alma,",
+          "AR",
+          "72921"
         ],
-        "type_quote": "Your RV, motorhome, travel trailer, fifth wheel, folding camper or toy hauler will always receive the best of care by our Master Craftsmen here at Crabtree RV Center.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Your RV, motorhome, travel trailer, fifth wheel, folding camper or toy hauler will always receive the best of care by our Master Craftsmen here at Crabtree RV Center."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -766,14 +875,27 @@
       "spec": "Saturday: Appointment Only",
       "evidence": {
         "checked": "https://ozrvs.com/",
-        "phone_quote": "Call Now (479) 633-7844",
+        "phone_quote": "(479) 633-7844",
         "coverage_quotes": [
-          "Serving Rogers, Bentonville, Bella Vista, Fayetteville, Springdale, Siloam Springs and Surrounding Areas."
+          "Serving",
+          "Rogers,",
+          "Bentonville,",
+          "Bella",
+          "Vista,",
+          "Fayetteville,",
+          "Springdale,",
+          "Siloam",
+          "Springs",
+          "and",
+          "Surrounding",
+          "Areas."
         ],
-        "type_quote": "NRVIA certified inspections and RVTAA registered mobile service: expert care for your RV wherever the road takes you.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "NRVIA certified inspections and RVTAA registered mobile service: expert care for your RV wherever the road takes you."
+        },
         "emergency_quote": "Emergency Service Available",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {

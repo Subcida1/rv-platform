@@ -18,12 +18,12 @@ window.RV_LISTINGS_ME = [
    "waterville",
    "kennebunk",
    "damariscotta"
-  ],  "region": "Midcoast & Southern Maine",  "spec": null,  "reg": "southern-maine",  "id": "biz-3f3ad5d955"
+  ],  "region": "Midcoast & Southern Maine",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-3f3ad5d955"
  },
  {  "n": "J&D RV Service, LLC",  "c": "Topsham, ME",  "p": "207-208-6442",  "u": "https://jdrvs.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "J&D RV Service, LLC is a mobile RV service located in Topsham, Maine, run by Joe Richards, a retired US Army veteran and RV technician certified by the RV Technicians Association of America. It works on most makes and models and travels throughout the State of Maine. Maintenance and repairs include water heaters, propane furnaces, roof inspection and resealing, absorption refrigerators, stuck slides and leveling systems, tire inspection and inflation, propane system leak testing, plumbing repairs, air conditioner cleaning and hydraulic systems. It is available Monday to Saturday 9 to 5 and for emergencies, and offers a discount to veterans and first responders.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": "topsham",  "areas": [],  "region": "The State of Maine",  "spec": null,  "reg": "southern-maine",  "id": "biz-bf5e917663"
+  ],  "base": "topsham",  "areas": [],  "region": "The State of Maine",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-bf5e917663"
  },
  {  "n": "Maine Mobile RV",  "c": "Brunswick, ME",  "p": "(207) 751-3134",  "u": "https://mainemobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Maine Mobile RV provides on-site service for RVs and motorhomes from small travel trailers to Class A motorhomes, whether a seasonal unit or stored at home. It performs routine maintenance, winterizations, repairs and inspections and says it is available year-round for winter service and projects, with winter service only when the unit is uncovered, accessible and powered. It serves Central, Southern and Mid coast Maine including the Lakes Region. It states it does not repair RV chassis, engine or generators, or make interior or exterior structural repairs.",  "g": [
    "mobile tech"
@@ -32,21 +32,21 @@ window.RV_LISTINGS_ME = [
    "saco",
    "freeport",
    "augusta"
-  ],  "region": "Central, Southern, and Mid coast Maine including the Lakes Region",  "spec": "we do not repair RV chassis, engine or generators, or make interior/exterior structural repairs",  "reg": "southern-maine",  "id": "biz-b75d18fc3b"
+  ],  "region": "Central, Southern, and Mid coast Maine including the Lakes Region",  "spec": "we do not repair RV chassis, engine or generators, or make interior/exterior structural repairs",  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-b75d18fc3b"
  },
  {  "n": "Pioneer Mobile RV Services LLC",  "c": "Southern Maine, ME",  "p": "(207) 200-6678",  "u": "https://www.pioneermobilervservices.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Pioneer Mobile RV Services LLC is a veteran-owned mobile RV repair business serving Southern Maine and describing itself as electrical experts. It brings RV repair to the customer's location and lets owners book a service slot online. It publishes an emergency phone number for urgent calls.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "Southern Maine",  "spec": null,  "reg": "southern-maine",  "id": "biz-16e9f8706f"
+  ],  "base": null,  "areas": [],  "region": "Southern Maine",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-16e9f8706f"
  },
  {  "n": "Hatch RV Service & Repair",  "c": "Chelsea, ME",  "p": "207-441-0692",  "u": "https://www.hatchrvservice.com/",  "t": "both",  "e": false,  "r": false,  "d": "Hatch RV Service & Repair is a family-owned mobile RV service and shop run by Troy Hatch, a certified RV technician trained at the National RV Training Academy. It offers general and seasonal maintenance, pre- and post-trip audits, owner education, system repairs and upgrades, fresh- and waste-water system care, and exterior audits and repairs. Its mobile service is primarily offered in Central Maine from May to October and in Clermont, Florida from December to March, and it also travels the continental United States. The Maine shop is at 720 River Road, Chelsea and is open May through October by appointment.",  "g": [
    "mobile tech",
    "service center"
-  ],  "base": "chelsea",  "areas": [],  "region": "Central Maine",  "spec": "Open May thru October by appointment.",  "reg": "southern-maine",  "id": "biz-69a0da48fa"
+  ],  "base": "chelsea",  "areas": [],  "region": "Central Maine",  "spec": "Open May to October by appointment. In the Clermont, Florida, area December to March.",  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-69a0da48fa"
  },
  {  "n": "Acadia Mobile Rv Services",  "c": "Bar Harbor, ME",  "p": "(207) 416-9104",  "u": "https://www.acadia-rv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Acadia Mobile RV Services offers on-site mobile RV repair based out of Bar Harbor, Maine and Acadia National Park. Its technician Chris trained at the National RV Training Academy and earned an RV Repair Technician Certificate. Services include electrical troubleshooting and repair of 12V DC and 120V AC systems, winterization and de-winterization, and A/C cleaning and optimization, along with plumbing, slide-outs and appliance repairs. Its Bar Harbor season runs May 2026 to October 2026, and it is near Hartsville, South Carolina until mid-April 2026.",  "g": [
    "mobile tech"
-  ],  "base": "bar harbor",  "areas": [],  "region": "Bar Harbor, Maine & Acadia National Park",  "spec": "Bar Harbor, Maine - May 2026 - Oct 2026!",  "reg": "downeast-maine",  "id": "biz-e3b010de2f"
+  ],  "base": "bar harbor",  "areas": [],  "region": "Bar Harbor, Maine & Acadia National Park",  "spec": "In Clearwater, Florida, for December and January. Back in Bar Harbor May to October.",  "reg": "downeast-maine",  "seen": "Dec 2026",  "id": "biz-e3b010de2f"
  },
  {  "n": "GiddyUp Mobile RV Services",  "c": "Portland, ME",  "p": "(207) 210-8655",  "u": "https://giddyuprv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV, motorhome and camper repair run by certified RV service technician Erik Boucher out of Portland. The site advertises mobile repair and installation of roof, awning, slideout, water-tank, air-conditioner, refrigerator, furnace, water-heater, plumbing, propane and electrical systems, positioning itself as a faster alternative to waiting weeks for a service-center appointment.",  "g": [
    "mobile tech",

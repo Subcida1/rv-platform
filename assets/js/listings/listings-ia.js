@@ -6,13 +6,13 @@ window.RV_LISTINGS_IA = [
    "mobile tech"
   ],  "base": "des moines",  "areas": [
    "des moines"
-  ],  "region": "Greater Des Moines",  "spec": "All MilTech RV services are mobile, non-structural repair, diagnostic, inspection and maintenance services. They list engine, transmission or drivetrain repair, collision or accident body repair, major structural reconstruction, full roof membrane replacement and major slide-room rebuilds as work they do not do.",  "reg": "des-moines-ia",  "id": "biz-94b01c2f70"
+  ],  "region": "Greater Des Moines",  "spec": "In Yuma, Arizona, until March 26, 2027. Back in Des Moines April 14, 2027. All MilTech RV services are mobile, non-structural repair, diagnostic, inspection and maintenance services. They list engine, transmission or drivetrain repair, collision or accident body repair, major structural reconstruction, full roof membrane replacement and major slide-room rebuilds as work they do not do.",  "reg": "des-moines-ia",  "seen": "Dec 2026",  "id": "biz-94b01c2f70"
  },
  {  "n": "Family First Mobile RV",  "c": "Des Moines, IA",  "p": "515-850-7757",  "u": "https://familyfirstmobilerv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Family First Mobile RV, LLC provides mobile RV repair in Des Moines and Central Iowa, traveling to the customer's home, campsite or storage lot. They service RV air conditioners, furnaces, water heaters, refrigerators, stoves, levelers, steps, plumbing, electrical, generators and slides, and also offer winterization, de-winterization and new-owner orientation. They describe themselves as 100% mobile and as campers who understand RV owners' needs.",  "g": [
    "mobile tech"
   ],  "base": "des moines",  "areas": [
    "des moines"
-  ],  "region": "Central Iowa",  "spec": "Services excluded: roof replacements, black tanks, residential refrigerators, engines, tires, axles and drivetrains, and most pop-up styles of campers.",  "reg": "des-moines-ia",  "id": "biz-876932197d"
+  ],  "region": "Central Iowa",  "spec": "The site lists a season of April 1 to November 15. Services excluded: roof replacements, black tanks, residential refrigerators, engines, tires, axles and drivetrains, and most pop-up styles of campers.",  "reg": "des-moines-ia",  "seen": "Dec 2026",  "id": "biz-876932197d"
  },
  {  "n": "Reynolds Mobile RV",  "c": "Marengo, IA",  "p": "(319) 936-1889",  "u": "https://reynoldsmobile.com/",  "t": "mobile",  "e": true,  "r": true,  "d": "Reynolds Mobile RV is based in Marengo and serves RV owners across the Iowa Corridor, bringing the shop to the campsite, driveway, storage lot or roadside. The owner and lead technician, Caleb Reynolds, works on all RV types from Class A motorhomes to pop-ups and says a real person answers day or night. Work includes 12V and 120V electrical, air conditioning, roof repair and replacement, slide-outs, plumbing, furnace and heat, and for Class A coaches generator and chassis work. The business states it is a repair business, not a lead service.",  "g": [
    "mobile tech",
@@ -28,33 +28,33 @@ window.RV_LISTINGS_IA = [
    "vinton",
    "grinnell",
    "mount pleasant"
-  ],  "region": "Iowa Corridor",  "spec": null,  "reg": "des-moines-ia",  "id": "biz-ba6a8fb845"
+  ],  "region": "Iowa Corridor",  "spec": null,  "reg": "des-moines-ia",  "seen": "Dec 2026",  "id": "biz-ba6a8fb845"
  },
  {  "n": "Master Certified RV Services",  "c": "Cedar Rapids, IA",  "p": "(319) 900-1222",  "u": "https://www.mcrvs.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Master Certified RV Services is a mobile RV repair business owned and operated by US Military Veteran Jim Pettry, serving Cedar Rapids and the surrounding area. Jim is a certified technician through the RV Technical Institute, the National RV Training Academy and the RVDA/RVIA. The business offers mobile repair for motorhomes, 5th wheels and travel trailers, covering roof leak repair, battery repair and replacement, air conditioning, water system maintenance, slide-out rooms, awnings, electrical repairs and water heaters.",  "g": [
    "mobile tech"
   ],  "base": "cedar rapids",  "areas": [
    "cedar rapids"
-  ],  "region": null,  "spec": null,  "reg": "east-ia",  "id": "biz-a1af286472"
+  ],  "region": null,  "spec": null,  "reg": "east-ia",  "seen": "Dec 2026",  "id": "biz-a1af286472"
  },
  {  "n": "Hawkeye Mobile RV Repair",  "c": "Sioux City, IA",  "p": "712-509-8530",  "u": "https://www.hawkeyemobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Hawkeye Mobile RV Repair is based in Sioux City and serves the surrounding area within 50 miles. The technician is RVTAA certified and insured and has more than 30 years of maintenance experience. Services include mobile RV repairs, maintenance, winterization and de-winterization, and inspections performed at the customer's location so the RV does not have to be moved or towed.",  "g": [
    "mobile tech"
   ],  "base": "sioux city",  "areas": [
    "sioux city"
-  ],  "region": null,  "spec": null,  "reg": "west-ia",  "id": "biz-513c46175c"
+  ],  "region": null,  "spec": null,  "reg": "west-ia",  "seen": "Dec 2026",  "id": "biz-513c46175c"
  },
  {  "n": "Welch's Mobile RV Repair",  "c": "Altoona, IA",  "p": "(515) 240-0020",  "u": "https://www.welchsrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Welch's Mobile RV Repair is a locally owned mobile business in Central Iowa that brings on-site RV and travel trailer repairs to campgrounds, storage facilities, homes and roadsides. Their services cover power and electrical systems, seasonal maintenance, heating, cooling and plumbing, structural and mechanical items such as awnings, slide-outs, leveling jacks, brakes and bearings, and emergency repairs. Technicians are certified through the RV Technical Institute, and the business states it is fully licensed and insured.",  "g": [
    "mobile tech"
   ],  "base": "altoona",  "areas": [
    "altoona",
    "des moines"
-  ],  "region": "Central Iowa",  "spec": null,  "reg": "des-moines-ia",  "id": "biz-ea3c91c6fc"
+  ],  "region": "Central Iowa",  "spec": null,  "reg": "des-moines-ia",  "seen": "Dec 2026",  "id": "biz-ea3c91c6fc"
  },
  {  "n": "RightNow Mobile RV Services",  "c": "Cedar Rapids, IA",  "p": "(319) 826-2070",  "u": "https://www.rightnowrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RightNow Mobile RV Services is a mobile RV repair business that serves its Iowa home base from April to October and works in the south during the winter months. The Iowa service area is Cedar Rapids, Iowa City, the Amanas and surrounding towns. The technician is a certified RVTAA technician who attended in-person training at the National RV Training Academy in Athens, Texas, and the business emphasizes fixing the RV on site rather than at a dealer.",  "g": [
    "mobile tech"
   ],  "base": "cedar rapids",  "areas": [
    "cedar rapids",
    "iowa city"
-  ],  "region": null,  "spec": null,  "reg": "east-ia",  "id": "biz-4e51806afd"
+  ],  "region": null,  "spec": "In Iowa April to October, and on the Texas coast in the winter.",  "reg": "east-ia",  "seen": "Dec 2026",  "id": "biz-4e51806afd"
  },
  {  "n": "Knapp Mobile RV Services",  "c": "Cedar Rapids, IA",  "p": "(319) 206-4396",  "u": "https://www.knapprv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Knapp Mobile RV Services performs onsite RV repair and maintenance for motorhomes, 5th wheels and travel trailers, and offers night and weekend appointments. They come to the RV for an extensive springtime maintenance checkup and cover services such as air conditioner service, wheel bearing service, brake adjustment, axle alignment, roof inspection, prevention and repair, waste tank hydro jetting, water heater maintenance, window seals, refrigerator maintenance, safety checks and awning replacement.",  "g": [
    "mobile tech"
@@ -66,25 +66,17 @@ window.RV_LISTINGS_IA = [
    "mobile tech"
   ],  "base": "glenwood",  "areas": [
    "glenwood"
-  ],  "region": null,  "spec": null,  "reg": "west-ia",  "id": "biz-c882c680be"
+  ],  "region": null,  "spec": null,  "reg": "west-ia",  "seen": "Dec 2026",  "id": "biz-c882c680be"
  },
  {  "n": "Raccoon Valley RV",  "c": "Beaver, IA",  "p": "641-999-1064",  "u": "https://raccoonvalleyrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Raccoon Valley RV offers mobile RV repair in West Central Iowa, with fully mobile service and factory trained technicians. The business keeps life rolling right where the RV is parked and aims to get customers back to camping. It is based at 101 Third Street in Beaver, Iowa.",  "g": [
    "mobile tech"
   ],  "base": "beaver",  "areas": [
    "beaver"
-  ],  "region": "West Central Iowa",  "spec": null,  "reg": "quad-cities-ia",  "id": "biz-38d7d60e2c"
- },
- {  "n": "That RV Guy Bill",  "c": "Muscatine, IA",  "p": "563-571-5934",  "u": "https://www.thatrvguybill.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "That RV Guy Bill is a mobile RV repair business whose home location is Muscatine, Iowa. Bill is an experienced mobile RV technician and an ASE Certified Mechanic who became a certified RV Technician, specializing in a wide range of repair services from routine maintenance to complex issues and is also equipped to handle warranty work. The business also services the Quad Cities, Iowa City, Burlington and surrounding communities, with a mileage fee possible beyond 25 miles.",  "g": [
-   "mobile tech"
-  ],  "base": "muscatine",  "areas": [
-   "muscatine",
-   "iowa city",
-   "burlington"
-  ],  "region": "Quad Cities",  "spec": "Home location is Muscatine, IA. Anything > 25 miles a mileage fee may apply.",  "reg": "east-ia",  "id": "biz-d9b7733284"
+  ],  "region": "West Central Iowa",  "spec": null,  "reg": "quad-cities-ia",  "seen": "Dec 2026",  "id": "biz-38d7d60e2c"
  },
  {  "n": "Jones RV Inspections and Repair",  "c": "Southeastern Iowa",  "p": "563-770-9192",  "u": "https://www.jonesrvinspectionsandrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Jones RV Inspections and Repair describes itself as the number one mobile RV service in Southeastern Iowa, offering on-site RV services. Beyond inspections for travel trailers, 5th wheels and Class A/C motorhomes with fluid analysis, the business performs general RV repairs including AC, furnace, water heater and absorption refrigerator repairs, and also offers RV cleaning. It states plainly which systems it does not work on.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Southeastern Iowa",  "spec": "We do not work on the following: RV Motors, RV Frames, RV Brakes, RV Bearing, RV Solar Systems, RV Generators",  "reg": "east-ia",  "id": "biz-85d51249a8"
+  ],  "base": null,  "areas": [],  "region": "Southeastern Iowa",  "spec": "We do not work on the following: RV Motors, RV Frames, RV Brakes, RV Bearing, RV Solar Systems, RV Generators",  "reg": "east-ia",  "seen": "Dec 2026",  "id": "biz-85d51249a8"
  },
  {  "n": "Good Life RV",  "c": "Bevington, IA",  "p": "(515) 462-9800",  "u": "https://www.glrv.com/service-and-maintenance",  "t": "center",  "e": false,  "r": false,  "d": "Good Life RV is an RV service and repair facility with locations in Bevington and Webster City, Iowa. The business advertises certified technicians and 40 bays across two locations, RVIA-certified technicians, and a body shop and detail bay on site. It handles body work, siding, roof repairs, slideout repairs and other major reconstructions in-house, and offers published seasonal inspection, HVAC, bearing and brake, holding tank and slide-out service packages.",  "g": [
    "service center",
@@ -92,26 +84,26 @@ window.RV_LISTINGS_IA = [
   ],  "base": "bevington",  "areas": [
    "bevington",
    "webster city"
-  ],  "region": "Central Iowa",  "spec": null,  "reg": "east-ia",  "id": "biz-f480be1358"
+  ],  "region": "Central Iowa",  "spec": null,  "reg": "east-ia",  "seen": "Dec 2026",  "id": "biz-f480be1358"
  },
  {  "n": "Cheyenne Camping Center",  "c": "Walcott, IA",  "p": "(563) 284-6868",  "u": "https://cheyennecampingcenter.com/service-and-repairs/rv-body-shop",  "t": "center",  "e": false,  "r": false,  "d": "Cheyenne Camping Center runs an RV body shop in Walcott, Iowa, handling collision repair, custom body paint, restoration and insurance claims. Its 47,500 sq. ft. purpose-built facility sits on 17 acres just off I-80 and includes a 45 foot paint booth, and its technicians are factory trained to repair all makes and models of RVs. Body repair services include collision repair, storm and hail damage, fiberglass and FRP wall delamination repair, part fabrication, paint matching and roof maintenance and replacement.",  "g": [
    "service center",
    "body shop"
   ],  "base": "walcott",  "areas": [
    "walcott"
-  ],  "region": null,  "spec": null,  "reg": "east-ia",  "id": "biz-08fe50eb5f"
+  ],  "region": null,  "spec": null,  "reg": "east-ia",  "seen": "Dec 2026",  "id": "biz-08fe50eb5f"
  },
  {  "n": "McKee RV",  "c": "Perry, IA",  "p": "888-509-1607",  "u": "https://www.mckeerv.com/des-moines-motorhome-service",  "t": "center",  "e": false,  "r": true,  "d": "The McKee RV Service Center in Perry provides maintenance and repair service for every RV category, including gas and diesel motorhomes, fifth wheels, travel trailers and bunk over cab motorhomes. The business states it services RVs regardless of whether they were bought from its dealership or another dealer. Services include appliances, slide-outs, awnings, roofs, oil changes, filter replacement, brake inspection and repair, fluid checks and tire inspection, as well as electrical system repair and engine work.",  "g": [
    "service center"
   ],  "base": "perry",  "areas": [
    "perry"
-  ],  "region": null,  "spec": null,  "reg": "des-moines-ia",  "id": "biz-e7e382006d"
+  ],  "region": null,  "spec": null,  "reg": "des-moines-ia",  "seen": "Dec 2026",  "id": "biz-e7e382006d"
  },
  {  "n": "ATC RV Center",  "c": "Cedar Rapids, IA",  "p": "319-363-0229",  "u": "https://www.atcrvcenter.com/service",  "t": "center",  "e": false,  "r": false,  "d": "ATC RV Center offers RV service and repair in Cedar Rapids, Iowa, and customers can bring the RV in or submit a service request. The business grew from a three-stall repair shop and today runs a full service auto and light duty repair shop, a heavy-duty truck and RV repair shop, a trailer and tanker repair shop, a collision center and a wash bay. Its service and parts center on 66th Avenue SW is open Monday to Friday from 7 AM to midnight with 24/7 emergency roadside assistance.",  "g": [
    "service center"
   ],  "base": "cedar rapids",  "areas": [
    "cedar rapids"
-  ],  "region": null,  "spec": null,  "reg": "east-ia",  "id": "biz-2c6885ed8a"
+  ],  "region": null,  "spec": null,  "reg": "east-ia",  "seen": "Dec 2026",  "id": "biz-2c6885ed8a"
  },
  {  "n": "Jasper's RV Center",  "c": "Hazleton, IA",  "p": "319-636-9191",  "u": "https://www.jaspersrv.com/service.html",  "t": "center",  "e": false,  "r": false,  "d": "Jasper's RV Center in Hazleton, Iowa, is an RV dealership with a team of RV technicians and a stocked parts and accessories line for motorhomes, fifth wheels and travel trailers. It offers roof repair, major RV appliance repairs, repair of damaged aluminum sidewalls, winterization and spring check-up services. The business says it is conveniently located near Waterloo, Cedar Rapids and Dubuque, Iowa.",  "g": [
    "service center"
@@ -120,7 +112,7 @@ window.RV_LISTINGS_IA = [
    "waterloo",
    "cedar rapids",
    "dubuque"
-  ],  "region": null,  "spec": null,  "reg": "north-ia",  "id": "biz-9a6234689d"
+  ],  "region": null,  "spec": null,  "reg": "north-ia",  "seen": "Dec 2026",  "id": "biz-9a6234689d"
  },
  {  "n": "Ketelsen RV",  "c": "Hiawatha, IA",  "p": "319-377-8244",  "u": "https://www.ketelsenrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Ketelsen RV has a fully equipped service department for general coach work, bodywork, hitches and wiring, accessory add-ons, detail and reconditioning. Technicians serve customers year round in twelve enclosed, oversized service bays. The business lists Iowa service locations in Hiawatha, Elk Run Heights, De Soto and DeWitt.",  "g": [
    "service center",
@@ -130,13 +122,13 @@ window.RV_LISTINGS_IA = [
    "elk run heights",
    "de soto",
    "dewitt"
-  ],  "region": null,  "spec": null,  "reg": "east-ia",  "id": "biz-a2c1e9e037"
+  ],  "region": null,  "spec": null,  "reg": "east-ia",  "seen": "Dec 2026",  "id": "biz-a2c1e9e037"
  },
  {  "n": "Lichtsinn RV",  "c": "Forest City, IA",  "p": "641-585-3213",  "u": "https://www.lichtsinn.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Lichtsinn RV operates an RV service department in Forest City, Iowa, with factory trained RVTI certified technicians who service motorhomes, travel trailers and fifth wheels. The dealership says it has recently expanded its service department to handle more service needs. It is located at 505 Highway 9 East in Forest City.",  "g": [
    "service center"
   ],  "base": "forest city",  "areas": [
    "forest city"
-  ],  "region": null,  "spec": null,  "reg": "north-ia",  "id": "biz-012eada549"
+  ],  "region": null,  "spec": null,  "reg": "north-ia",  "seen": "Dec 2026",  "id": "biz-012eada549"
  },
  {  "n": "Couler Valley RV",  "c": "Dubuque, IA",  "p": "563-583-5730",  "u": "https://www.coulervalleyrv.net/",  "t": "center",  "e": false,  "r": false,  "d": "Couler Valley RV is a family owned Dubuque, Iowa dealership in business for more than 35 years that takes care of RV service needs in a first class facility. It can accommodate problems with travel trailers, fifth wheels, folding campers, truck campers and motorhomes, from the smallest problem to a complete new roof. It honors all warranty work for the RVs it sells and provides insurance estimates at no charge.",  "g": [
    "service center"
@@ -148,13 +140,13 @@ window.RV_LISTINGS_IA = [
    "service center"
   ],  "base": "okoboji",  "areas": [
    "okoboji"
-  ],  "region": "Iowa Great Lakes Area",  "spec": null,  "reg": "north-ia",  "id": "biz-8b8efb92bc"
+  ],  "region": "Iowa Great Lakes Area",  "spec": null,  "reg": "north-ia",  "seen": "Dec 2026",  "id": "biz-8b8efb92bc"
  },
  {  "n": "Bob's RV Repair",  "c": "Sibley, IA",  "p": "712-539-8215",  "u": "https://www.bobrvrepair.com/about-us",  "t": "center",  "e": false,  "r": false,  "d": "Bob's RV Repair is run by Bob Schroder, who has been repairing RVs for almost 20 years after starting with a large northwest Iowa RV dealership in 1990. Since 2016 he has operated his own business, providing RV repair at reasonable prices. The shop is located at 1858 Highway 59 in Sibley, Iowa, and is open seven days a week from 8 a.m. to 8 p.m.",  "g": [
    "service center"
   ],  "base": "sibley",  "areas": [
    "sibley"
-  ],  "region": null,  "spec": null,  "reg": "west-ia",  "id": "biz-dd56a02738"
+  ],  "region": null,  "spec": null,  "reg": "west-ia",  "seen": "Dec 2026",  "id": "biz-dd56a02738"
  },
  {  "n": "Ames Hydraulics",  "c": "Ames, IA",  "p": "515-292-2599",  "u": "https://ameshydraulics.com/services/rv-camper-repair-iowa/",  "t": "center",  "e": false,  "r": true,  "d": "Ames Hydraulics is a mechanical, hydraulic and welding shop in Ames, Iowa that handles the mechanical side of RV and camper repair rather than dealer sales. Its RV work covers hydraulic leveling systems, slide-out repair, aluminum welding and frame repair, onboard generator repair, pumps and hoses, and trailer axle and running gear work. Owners from Ames, Des Moines, Ankeny, Boone, Nevada, Story City, Marshalltown, Fort Dodge and Cedar Falls can drop a camper at the shop on Highway 30 just off I-35.",  "g": [
    "service center",
@@ -169,7 +161,7 @@ window.RV_LISTINGS_IA = [
    "marshalltown",
    "fort dodge",
    "cedar falls"
-  ],  "region": "central Iowa",  "spec": "No full-time RV tech services (roof re-seal, sidewall delamination, cabinetry, upholstery, awnings, plumbing fixtures, propane appliance repair) and no 12V/inverter/converter/solar wiring troubleshooting.",  "reg": "des-moines-ia",  "id": "biz-c2ec506a16"
+  ],  "region": "central Iowa",  "spec": "No full-time RV tech services (roof re-seal, sidewall delamination, cabinetry, upholstery, awnings, plumbing fixtures, propane appliance repair) and no 12V/inverter/converter/solar wiring troubleshooting.",  "reg": "des-moines-ia",  "seen": "Dec 2026",  "id": "biz-c2ec506a16"
  },
  {  "n": "Campers Inn RV of Davenport",  "c": "Davenport, IA",  "p": "603-642-5555",  "u": "https://www.campersinn.com/davenport/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Campers Inn RV of Davenport offers complete RV service and maintenance capabilities in Davenport, Iowa. Its RVDA-RVIA certified technicians are trained to perform the full range of RV service needs including roofs, brakes, inspections, warranty work, and wheel and tire maintenance. The service list covers gas, diesel and generator oil changes, axle bearing packs, rubber roof maintenance, winterization, RV orientation, and system and appliance checks.",  "g": [
    "service center"
@@ -182,7 +174,7 @@ window.RV_LISTINGS_IA = [
    "body shop"
   ],  "base": "davenport",  "areas": [
    "davenport"
-  ],  "region": null,  "spec": null,  "reg": "quad-cities-ia",  "id": "biz-f9a0ed9392"
+  ],  "region": null,  "spec": null,  "reg": "quad-cities-ia",  "seen": "Dec 2026",  "id": "biz-f9a0ed9392"
  },
  {  "n": "Lazydays RV of Council Bluffs",  "c": "Council Bluffs, IA",  "p": "800-306-4016",  "u": "https://www.lazydays.com/iowa/council-bluffs/rv-service/rv-body-shop",  "t": "center",  "e": false,  "r": false,  "d": "Lazydays RV of Council Bluffs operates an RV body shop handling body, collision and paint repairs, servicing all motorhome and trailer RV brands regardless of the purchase point. Capabilities include 60-foot paint booths, body and collision repair, fiberglass repair and metalwork, part fabrication, roof repair and replacement, paint matching, and Diamond Shield and decal replacement. The shop accepts most RV insurance and takes both waiting-on-site and drop-off appointments.",  "g": [
    "service center",
@@ -198,7 +190,7 @@ window.RV_LISTINGS_IA = [
   ],  "base": "altoona",  "areas": [
    "altoona",
    "des moines"
-  ],  "region": null,  "spec": null,  "reg": "des-moines-ia",  "id": "biz-5db1e7a950"
+  ],  "region": null,  "spec": null,  "reg": "des-moines-ia",  "seen": "Dec 2026",  "id": "biz-5db1e7a950"
  },
  {  "n": "Jeff's RV",  "c": "Marion, IA",  "p": "319-551-5660",  "u": "https://www.jeffsrviowa.com/",  "t": "both",  "e": false,  "r": false,  "d": "Jeff's RV is a local RV repair, service and parts business serving Cedar Rapids, Marion and nearby areas of eastern Iowa, with over 30 years of hands-on experience. It works on all makes and models including fifth wheels, travel trailers and motor homes, and will also travel to provide on-site service to select areas of eastern Iowa. It is a full RV service and repair center that will work with most major insurance companies to provide estimates and repairs.",  "g": [
    "service center",
@@ -206,14 +198,14 @@ window.RV_LISTINGS_IA = [
   ],  "base": "marion",  "areas": [
    "marion",
    "cedar rapids"
-  ],  "region": "eastern Iowa",  "spec": null,  "reg": "east-ia",  "id": "biz-4a0f82e6b6"
+  ],  "region": "eastern Iowa",  "spec": null,  "reg": "east-ia",  "seen": "Dec 2026",  "id": "biz-4a0f82e6b6"
  },
  {  "n": "Bowling RVs",  "c": "Ottumwa, IA",  "p": "641-682-5497",  "u": "https://www.bowlingrvs.com/rv-service",  "t": "both",  "e": false,  "r": false,  "d": "Bowling RVs provides RV service and mobile repair from Ottumwa, Iowa, with certified technicians who work on motorhomes and travel trailers and offer both in-house and mobile service options. The Ottumwa-based service center handles routine maintenance, complex repairs, electrical diagnostics, roof inspections, oil changes, brake inspection and generator service. The mobile service unit comes to the customer's home, campground, storage lot or lake site for air conditioning and furnace repairs, water heater troubleshooting, plumbing and electrical issues, slide-out and awning repairs, de-winterization and preventive maintenance.",  "g": [
    "service center",
    "mobile tech"
   ],  "base": "ottumwa",  "areas": [
    "ottumwa"
-  ],  "region": "Southeast Iowa",  "spec": null,  "reg": "des-moines-ia",  "id": "biz-61472cdf87"
+  ],  "region": "Southeast Iowa",  "spec": null,  "reg": "des-moines-ia",  "seen": "Dec 2026",  "id": "biz-61472cdf87"
  },
  {  "n": "Buscher Bros RV",  "c": "Algona and north-central Iowa, IA",  "p": "515-295-3588",  "u": "https://www.buscherbrosrv.com/parts-and-service",  "t": "both",  "e": false,  "r": false,  "d": "Buscher Bros RV is a family-owned RV dealership in Algona, Iowa, in business since 1955. Its parts and service department handles RV repairs and has added a mobile RV repair van stocked with parts and tools to complete most common repairs at the campsite. The dealership sells travel trailers, fifth wheels, destination trailers and toy haulers.",  "g": [
    "rv dealer",
@@ -257,7 +249,7 @@ window.RV_LISTINGS_IA = [
    "warranty work",
    "appliances",
    "electrical"
-  ],  "base": "nora springs",  "areas": [],  "region": "north-ia",  "spec": "Warranty and extended warranty repair handled in house. Services motorhomes and trailers bought elsewhere.",  "reg": "north-ia",  "id": "biz-4008891041"
+  ],  "base": "nora springs",  "areas": [],  "region": "north-ia",  "spec": "Warranty and extended warranty repair handled in house. Services motorhomes and trailers bought elsewhere.",  "reg": "north-ia",  "seen": "Dec 2026",  "id": "biz-4008891041"
  },
  {  "n": "Small Town RV",  "c": "Mallard, IA",  "p": "712-425-3230",  "u": "https://www.smalltownrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Small Town RV is an RV dealership and repair shop on 112 Miller Street in Mallard, and it runs a mobile service that travels to the customer as well as an in-shop service department. The shop's listed work includes inspections, axle inspection, winterizing and general repair, and it stocks a parts counter carrying electrical components, plumbing supplies, roof vents, tow hitches, brake controllers and lighting for travel trailers and fifth wheels. It sells Coachmen Chaparral, Coachmen Northern Spirit and Forest River Wildwood Heritage Glen units and keeps a parts request form for parts it does not have on the shelf. Hours are Monday to Friday 8am to 5pm and Saturday 8am to noon, and it is open over the noon hour.",  "g": [
    "rv dealer",
@@ -266,12 +258,12 @@ window.RV_LISTINGS_IA = [
    "parts",
    "appliances",
    "maintenance"
-  ],  "base": "mallard",  "areas": [],  "region": "north-ia",  "spec": "Runs a mobile service that comes to the customer, alongside the shop in Mallard. Owns the Small Town Campground next door, which is not part of the repair business.",  "reg": "north-ia",  "id": "biz-f27e664f5d"
+  ],  "base": "mallard",  "areas": [],  "region": "north-ia",  "spec": "Runs a mobile service that comes to the customer, alongside the shop in Mallard. Owns the Small Town Campground next door, which is not part of the repair business.",  "reg": "north-ia",  "seen": "Dec 2026",  "id": "biz-f27e664f5d"
  },
  {  "n": "Reis Trailer",  "c": "Westside, IA",  "p": "712-673-4488",  "u": "https://www.reistrailer.com/",  "t": "center",  "e": false,  "r": false,  "d": "Reis Trailer is a family-owned trailer dealership and service shop on the west side of Crawford County, and its service department takes in campers and toyhaulers alongside horse, livestock, flat bed, boat, cargo and utility trailers. Repair and maintenance work is offered on all makes and models within that range, and the shop also carries a parts counter. It is the closest service counter to Denison and the surrounding Crawford County towns, an area with no other RV repair shop. Hours are Monday to Friday 9am to 6pm, with Saturday by appointment.",  "g": [
    "trailer service",
    "service center",
    "parts"
-  ],  "base": "westside",  "areas": [],  "region": "west-ia",  "spec": "Trailer dealership whose service department covers campers and toyhaulers as well as horse, livestock, flat bed, boat, cargo and utility trailers. Serves west central Iowa.",  "reg": "west-ia",  "id": "biz-201c6fcb9b"
+  ],  "base": "westside",  "areas": [],  "region": "west-ia",  "spec": "Trailer dealership whose service department covers campers and toyhaulers as well as horse, livestock, flat bed, boat, cargo and utility trailers. Serves west central Iowa.",  "reg": "west-ia",  "seen": "Dec 2026",  "id": "biz-201c6fcb9b"
  }
 ];

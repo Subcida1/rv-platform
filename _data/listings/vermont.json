@@ -85,13 +85,23 @@
         "checked": "https://rvtechadventures.com/",
         "phone_quote": "802-441-2077",
         "coverage_quotes": [
-          "spending summers in Southern Vermont and seeking warmer destinations during the winter months with my two golden retrievers.",
-          "Repair Service Area"
+          "Certified",
+          "NRVIA",
+          "mobile",
+          "RV",
+          "technician",
+          "serving",
+          "Vermont,",
+          "New",
+          "Hampshire,",
+          "and",
+          "Massachusetts."
         ],
-        "type_quote": "As a mobile technician, I come to you for repairs and maintenance - so you can spend more time exploring.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "As a mobile technician, I come to you for repairs and maintenance - so you can spend more time exploring."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "central-vt"
     },
@@ -115,12 +125,21 @@
         "checked": "https://bettercallpaulrvrepair.com/",
         "phone_quote": "802-487-7046",
         "coverage_quotes": [
-          "We serve a 50 mile radius around Irasburg, Vermont"
+          "We",
+          "serve",
+          "a",
+          "50",
+          "mile",
+          "radius",
+          "around",
+          "Irasburg,",
+          "Vermont"
         ],
-        "type_quote": "We specialize in onsite RV repairs for everything having to do with an RV.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in onsite RV repairs for everything having to do with an RV."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -144,12 +163,30 @@
         "checked": "https://www.vtroadandhome.com/",
         "phone_quote": "(802)-578-4595",
         "coverage_quotes": [
-          "Serving Chittenden, Grand Isle and Franklin counties, our friendly service and quick response is your guarantee of quality."
+          "Serving",
+          "Chittenden,",
+          "Grand",
+          "Isle",
+          "and",
+          "Franklin",
+          "counties,",
+          "our",
+          "friendly",
+          "service",
+          "and",
+          "quick",
+          "response",
+          "is",
+          "your",
+          "guarantee",
+          "of",
+          "quality."
         ],
-        "type_quote": "Vermont Road and Home is Vermont's premier mobile service for maintenance and repair of recreational vehicles and more!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Vermont Road and Home is Vermont's premier mobile service for maintenance and repair of recreational vehicles and more!"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "northern-vt"
     },
@@ -186,7 +223,7 @@
       "n": "Danny's RV Service & Inspection, LLC",
       "c": "White River Junction, VT",
       "p": "802-505-7272",
-      "u": "https://www.dannysrvservices.com/",
+      "u": null,
       "t": "mobile",
       "e": false,
       "r": false,
@@ -207,7 +244,8 @@
         "type_quote": "Danny’s RV Repair Service & Inspection, LLC is a fully insured MOBILE & GARAGE RV service company currently serving the extended White River Junction / Upper Valley, Vermont area.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "note": "Link removed 2026-12-26: the address only shows \"This Account has been suspended.\""
       }
     },
     {

@@ -135,12 +135,29 @@
         "checked": "https://linksrvservices.com/",
         "phone_quote": "443-859-5333",
         "coverage_quotes": [
-          "Smithfield, Selma, Kenly, Wilson, Goldsboro, Kinston, Mt Olive, Benson, Four Oaks, Clayton, Zebulon, and other surrounding areas."
+          "Smithfield,",
+          "Selma,",
+          "Kenly,",
+          "Wilson,",
+          "Goldsboro,",
+          "Kinston,",
+          "Mt",
+          "Olive,",
+          "Benson,",
+          "Four",
+          "Oaks,",
+          "Clayton,",
+          "Zebulon,",
+          "and",
+          "other",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "Mobile RV Repair done right.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV Repair done right."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -163,15 +180,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://selectrvservice.com/",
-        "phone_quote": "Give us a call! 910-304-5665",
+        "phone_quote": "910-304-5665",
         "coverage_quotes": [
-          "Select RV Service",
-          "Fayetteville, NC"
+          "Select",
+          "RV",
+          "Service",
+          "based",
+          "in",
+          "Fayetteville,",
+          "NC"
         ],
-        "type_quote": "We offer mobile RV repair and mobile RV service, coming directly to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer mobile RV repair and mobile RV service, coming directly to you."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -195,14 +218,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://harrellsauto.com/rv-repair-and-tires/",
-        "phone_quote": "Call (910) 483-7074 (9104837074) to plan maintenance",
+        "phone_quote": "(910) 483-7074",
         "coverage_quotes": [
-          "visit our RV and Fleet Repair Service Center at 1128 Gillespie St., Fayetteville, NC 28306"
+          "1128",
+          "Gillespie",
+          "St.,",
+          "Fayetteville,",
+          "NC",
+          "28306"
         ],
-        "type_quote": "Harrell’s Tire & Auto Service provides RV maintenance, repairs and tire service at our Gillespie Street facility in Fayetteville, NC.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Harrell’s Tire & Auto Service provides RV maintenance, repairs and tire service at our Gillespie Street facility in Fayetteville, NC."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -264,14 +293,26 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.guardiansofthejourney.com/",
-        "phone_quote": "Call or text (980) 399-4375 and we'll confirm right away.",
+        "phone_quote": "(980) 399-4375",
         "coverage_quotes": [
-          "Charlotte · Concord · Monroe · Indian Trail · Matthews · Mint Hill · Harrisburg · Huntersville · Waxhaw · Kannapolis"
+          "We",
+          "provide",
+          "certified",
+          "mobile",
+          "RV",
+          "repair",
+          "throughout",
+          "North",
+          "Carolina",
+          "and",
+          "South",
+          "Carolina."
         ],
-        "type_quote": "We're a veteran-owned, certified mobile RV repair service based in Indian Trail, NC",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We're a veteran-owned, certified mobile RV repair service based in Indian Trail, NC"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -303,12 +344,21 @@
         "checked": "https://mobilervrepaircharlotte.com/",
         "phone_quote": "704-970-6275",
         "coverage_quotes": [
-          "covering key cities and towns like Matthews, Mint Hill, Huntersville, Pineville, Concord, Indian Trail, and Gastonia in NC"
+          "Certified",
+          "RV",
+          "technicians",
+          "serving",
+          "Charlotte,",
+          "NC",
+          "&",
+          "SC"
         ],
-        "type_quote": "We're a mobile RV repair company based in Charlotte, proudly serving both North Carolina and South Carolina.",
-        "emergency_quote": "When your RV breaks down unexpectedly, we provide fast, on-site emergency repairs to get you back on the road without delay.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We're a mobile RV repair company based in Charlotte, proudly serving both North Carolina and South Carolina."
+        },
+        "emergency_quote": "Open 24/7; Emergency Service Available",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -365,12 +415,23 @@
         "checked": "https://www.robertsrvrepairnc.com/",
         "phone_quote": "(919) 704 6082",
         "coverage_quotes": [
-          "1712 Farrington Point Rd, Unit 2 Chapel Hill, NC 27517"
+          "1712",
+          "Farrington",
+          "Point",
+          "Rd,",
+          "Unit",
+          "2",
+          "Chapel",
+          "Hill,",
+          "NC",
+          "27517"
         ],
-        "type_quote": "From small fixes to major repairs, we’re here to take care of you like neighbors should.",
-        "emergency_quote": "All weekend calls are subject to unscheduled emergence service rates.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "From small fixes to major repairs, we’re here to take care of you like neighbors should."
+        },
+        "emergency_quote": "We charge $380 for all after hours Emergency Mobile service calls.",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -403,14 +464,23 @@
       "spec": null,
       "evidence": {
         "checked": "https://tarheelmobilervservice.com/",
-        "phone_quote": "Phone: 336-368-0190 Emergency: 336-403-0134",
+        "phone_quote": "336-368-0190",
         "coverage_quotes": [
-          "Serving Ararat, NC, Boonville, Dobson, East Bend, King, Mt Airy, Pilot Mountain, Pinnacle, Rural Hall, Tobaccoville, Westfield, Ararat, VA, Cana, and Claudville."
+          "111",
+          "W",
+          "52",
+          "Bypass,",
+          "Pilot",
+          "Mountain,",
+          "NC",
+          "27041"
         ],
-        "type_quote": "We provide all types of RV repair. No job is too little or too big!",
+        "licence": null,
+        "earlier": {
+          "type_quote": "We provide all types of RV repair. No job is too little or too big!"
+        },
         "emergency_quote": "24-Hour Emergency Service is Available",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -431,14 +501,25 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.centralncrvrepair.com/",
-        "phone_quote": "adam.overcash@centralncrvrepair.com (704) 798-3474 (7047983474)",
+        "phone_quote": "(704) 798-3474",
         "coverage_quotes": [
-          "WE SERVICE AREAS WITHIN A 50 MILE RADIUS FROM SALISBURY, NC."
+          "WE",
+          "SERVICE",
+          "AREAS",
+          "WITHIN",
+          "A",
+          "50",
+          "MILE",
+          "RADIUS",
+          "FROM",
+          "SALISBURY,",
+          "NC."
         ],
-        "type_quote": "Here at CentralNCRV we specialize in Mobile RV Repair designed for your convivence.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Here at CentralNCRV we specialize in Mobile RV Repair designed for your convivence."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -462,14 +543,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://piedmontrvcenter.com/mobile/",
-        "phone_quote": "Call Us Now +1 704-286-6985",
+        "phone_quote": "+1 704-286-6985",
         "coverage_quotes": [
-          "we are fully set up for mobile RV service throughout the Salisbury area and surrounding regions"
+          "throughout",
+          "the",
+          "Salisbury",
+          "area",
+          "and",
+          "surrounding",
+          "regions."
         ],
-        "type_quote": "At Piedmont RV Center, we are fully set up for mobile RV service throughout the Salisbury area and surrounding regions.",
-        "emergency_quote": "Available for both scheduled maintenance and emergency repairs",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At Piedmont RV Center, we are fully set up for mobile RV service throughout the Salisbury area and surrounding regions."
+        },
+        "emergency_quote": "Available 7 days a week for emergency service.",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -490,17 +579,25 @@
         "Salisbury"
       ],
       "region": null,
-      "spec": "there are instances where the specific part needed for your service may not be immediately available",
+      "spec": "Mobile service is paused for now while its truck is out of service. Call first.",
       "evidence": {
         "checked": "https://www.triple-r-rv.com/mobile-service",
-        "phone_quote": "support@triple-r-rv.com? (704) 267-3330 (7042673330)",
+        "phone_quote": "(704) 267-3330",
         "coverage_quotes": [
-          "255 Rock Hump Rd Salisbury, NC 28147"
+          "255",
+          "Rock",
+          "Hump",
+          "Rd",
+          "Salisbury,",
+          "NC",
+          "28147"
         ],
-        "type_quote": "We pride ourselves on being the most affordable mobile RV service in the area.",
-        "emergency_quote": "All appointments must be scheduled at least 72 hours in advance unless paying for the Emergency/After-Hours Labor Rate.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "emergency_quote": "All appointments must be scheduled at least 72 hours in advance unless paying for the Emergency/After-Hours Labor Rate."
+        },
+        "audited": "2026-12-26",
+        "type_quote": "RRR is temporarily suspending mobile service due to the service vehicle being out of commission."
       }
     },
     {
@@ -583,14 +680,29 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.nomadmobilervservices.com/sanford-nc",
-        "phone_quote": "Call Us (919-285-1403)",
+        "phone_quote": "919-285-1403",
         "coverage_quotes": [
-          "Nomad Mobile RV Services takes care of campers in and around the Sanford, NC area."
+          "Nomad",
+          "Mobile",
+          "RV",
+          "Services",
+          "takes",
+          "care",
+          "of",
+          "campers",
+          "in",
+          "and",
+          "around",
+          "the",
+          "Sanford,",
+          "NC",
+          "area."
         ],
-        "type_quote": "Our mobile RV repair service near Sanford, NC may be what you're looking for.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our mobile RV repair service near Sanford, NC may be what you're looking for."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -611,14 +723,27 @@
       "spec": null,
       "evidence": {
         "checked": "https://pathwayrvservices.com/",
-        "phone_quote": "Call or Text: 919-899-5578",
+        "phone_quote": "919-899-5578",
         "coverage_quotes": [
-          "our master certified technician comes to your location within a 30-mile service radius of Durham (6910 Fayetteville Rd, Durham, NC 27713), with extended service available for an additional fee"
+          "Serving",
+          "North",
+          "Carolina",
+          "in",
+          "Durham,",
+          "Apex,",
+          "Cary,",
+          "Chapel",
+          "Hill,",
+          "Raleigh,",
+          "Moncure,",
+          "and",
+          "More!"
         ],
-        "type_quote": "We specialize in on-site RV repairs, inspections, and maintenance to ensure your RV stays safe, comfortable, and road-ready.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in on-site RV repairs, inspections, and maintenance to ensure your RV stays safe, comfortable, and road-ready."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -680,14 +805,22 @@
       "spec": "Our services cover the chassis only; we do not service the “house” components (appliances, plumbing, living quarters, etc.).",
       "evidence": {
         "checked": "https://www.brisbonauto.com/airstream-repair-raleigh/",
-        "phone_quote": "6508 Mt Herman Road Raleigh, North Carolina 27617 | (984) 209-4595 (9842094595)",
+        "phone_quote": "(984) 209-4595",
         "coverage_quotes": [
-          "6508 Mt Herman Road Raleigh, North Carolina 27617"
+          "6508",
+          "Mt",
+          "Herman",
+          "Road",
+          "Raleigh,",
+          "North",
+          "Carolina",
+          "27617"
         ],
-        "type_quote": "Brisbon Automotive provides expert chassis repair and maintenance for all Airstream motorized RVs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Brisbon Automotive provides expert chassis repair and maintenance for all Airstream motorized RVs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -769,14 +902,21 @@
       "spec": "Some jobs need a lift or specialty equipment.",
       "evidence": {
         "checked": "https://www.onsitervrepairllc.com/",
-        "phone_quote": "(828) 337-9236 (+18283379236)",
+        "phone_quote": "(828) 337-9236",
         "coverage_quotes": [
-          "RV repair that comes to you: maintenance, inspections, and repairs at your campsite, driveway, or storage lot across Western North Carolina."
+          "The",
+          "listing",
+          "is",
+          "based",
+          "in",
+          "Hendersonville,",
+          "NC."
         ],
-        "type_quote": "On Site RV Repair LLC is a mobile RV repair service based in Hendersonville, North Carolina.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "On Site RV Repair LLC is a mobile RV repair service based in Hendersonville, North Carolina."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -860,14 +1000,26 @@
       "spec": null,
       "evidence": {
         "checked": "https://jasontemplinrvservice.com/",
-        "phone_quote": "980-253-1721 jasontemplinrvservice@gmail.com",
+        "phone_quote": "980-253-1721",
         "coverage_quotes": [
-          "Enjoy the convenience of mobile service or visit us at the crossroads of I-40 and I-77 in Statesville, NC."
+          "visit",
+          "us",
+          "at",
+          "the",
+          "crossroads",
+          "of",
+          "I-40",
+          "and",
+          "I-77",
+          "in",
+          "Statesville,",
+          "NC."
         ],
-        "type_quote": "Jason Templin RV Service is ready to help with your RV needs via mobile and in-shop service options.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Jason Templin RV Service is ready to help with your RV needs via mobile and in-shop service options."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -895,14 +1047,25 @@
       "spec": "Local and trusted! RV Mobile only, no store front, or shop!",
       "evidence": {
         "checked": "https://bplrv.services/",
-        "phone_quote": "Candler,NC\n\n(910) 465-2119 (9104652119)",
+        "phone_quote": "(910) 465-2119",
         "coverage_quotes": [
-          "Mobile RV Tech serving, ,Waynesville, Maggie Valley, Canton, Candler, Franklin, Ashevill Dependable, great prices on parts!"
+          "Mobile",
+          "RV",
+          "Tech",
+          "serving,",
+          ",Waynesville,",
+          "Maggie",
+          "Valley,",
+          "Canton,",
+          "Candler,",
+          "Franklin,",
+          "Ashevill"
         ],
-        "type_quote": "# BPL RV Service & Repairs Mobile RV Tech Electronic repairs",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "# BPL RV Service & Repairs Mobile RV Tech Electronic repairs"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -931,14 +1094,19 @@
       "spec": "I do not do awnings, drive train/engine work, tires/axels or structural repairs.",
       "evidence": {
         "checked": "https://www.owensrvandmarine.com/",
-        "phone_quote": "Randy Owens, Master RV Technician 828-332-1523",
+        "phone_quote": "828-332-1523",
         "coverage_quotes": [
-          "Serving Maggie Valley-Cherokee-Whittier-Sylva-Franklin-Bryson City-and Waynesville."
+          "Serving",
+          "Maggie",
+          "Valley-Cherokee-Whittier-Sylva-Franklin-Bryson",
+          "City-and",
+          "Waynesville."
         ],
-        "type_quote": "Owens Mobile RV Repair & Maintenance",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Owens Mobile RV Repair & Maintenance"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -962,14 +1130,29 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.traveltechrv.com/",
-        "phone_quote": "Call us today! (833) 434-9787 (8334349787)",
+        "phone_quote": "(833) 434-9787",
         "coverage_quotes": [
-          "17946 US-64, Murphy, NC 28906"
+          "Travel",
+          "Tech",
+          "provides",
+          "certified",
+          "RV",
+          "repair",
+          "in",
+          "Murphy,",
+          "Hayesville,",
+          "Blairsville,",
+          "Blue",
+          "Ridge,",
+          "and",
+          "surrounding",
+          "communities."
         ],
-        "type_quote": "Already have a trip booked in our coverage area? Great! We’re mobile and can get your repair done right, at your site!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Already have a trip booked in our coverage area? Great! We’re mobile and can get your repair done right, at your site!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -995,12 +1178,16 @@
         "checked": "https://www.leonardsrv.com/rv-roof-repairs",
         "phone_quote": "(828) 548-1933",
         "coverage_quotes": [
-          "Located in Canton, NC. Leonard's RV specializes in RV repairs, storage, rentals, and supplies."
+          "Located",
+          "in",
+          "Canton,",
+          "NC."
         ],
-        "type_quote": "Leonard's RV in Canton, NC, specializes in RV roof repairs to keep your travels on track.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Leonard's RV in Canton, NC, specializes in RV roof repairs to keep your travels on track."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1024,14 +1211,25 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.newrivertire.com/Auto-Repair/RV-Services",
-        "phone_quote": "(828) 262-3700 (+1(828) 262-3700)",
+        "phone_quote": "(828) 262-3700",
         "coverage_quotes": [
-          "We serve Boone, NC, Rutherwood, NC, Bamboo, NC, and surrounding areas."
+          "We",
+          "serve",
+          "Boone,",
+          "NC,",
+          "Rutherwood,",
+          "NC,",
+          "Bamboo,",
+          "NC,",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "At New River Tire, we specilaize in RV services.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At New River Tire, we specilaize in RV services."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1061,14 +1259,24 @@
       "spec": null,
       "evidence": {
         "checked": "https://obxrvrepair.com/",
-        "phone_quote": "(252) 573-5556 (+12525735556)",
+        "phone_quote": "(252) 573-5556",
         "coverage_quotes": [
-          "Serving Kitty Hawk, Nags Head, Kill Devil Hills, Manteo, Wanchese, Manns Harbor, Rodanthe · Free phone estimates · Emergency calls welcome"
+          "Based",
+          "in",
+          "Kitty",
+          "Hawk",
+          "and",
+          "serving",
+          "the",
+          "Outer",
+          "Banks."
         ],
-        "type_quote": "We come to your RV — appliances, slides, water, electrical, roof, and tires fixed on-site across the northern Outer Banks.",
-        "emergency_quote": "Emergency calls welcome, in season and out.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We come to your RV — appliances, slides, water, electrical, roof, and tires fixed on-site across the northern Outer Banks."
+        },
+        "emergency_quote": "Emergency calls welcome",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1095,20 +1303,32 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.route12rvrepair.com/",
-        "phone_quote": "Call 252-599-0808",
+        "phone_quote": "252-599-0808",
         "coverage_quotes": [
-          "Kitty Hawk, Salvo, Rodanthe, Waves, Buxton, Hatteras Island and Lower Currituck Mainland."
+          "Kitty",
+          "Hawk,",
+          "Salvo,",
+          "Rodanthe,",
+          "Waves,",
+          "Buxton,",
+          "Hatteras",
+          "Island",
+          "and",
+          "Lower",
+          "Currituck",
+          "Mainland."
         ],
-        "type_quote": "We offer RV repair, RV service, RV maintenance, mobile RV repair.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer RV repair, RV service, RV maintenance, mobile RV repair."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "outer-banks-nc"
     },
     {
       "n": "RVRX Mobile RV Repair LLC",
-      "c": "Holden Beach, NC",
+      "c": "Shallotte, NC",
       "p": "(910) 712-6623",
       "u": "https://rvrx.net/",
       "t": "mobile",
@@ -1118,7 +1338,7 @@
       "g": [
         "mobile tech"
       ],
-      "base": null,
+      "base": "Shallotte",
       "areas": [
         "Holden Beach",
         "Ocean Isle Beach",
@@ -1132,23 +1352,16 @@
       "spec": null,
       "evidence": {
         "checked": "https://rvrx.net/",
-        "phone_quote": "(910) 712-6623 (9107126623)",
+        "phone_quote": "(910) 712-6623",
         "coverage_quotes": [
-          "Mobile RV Repair Throughout Coastal Brunswick County",
-          "Holden Beach",
-          "Ocean Isle Beach",
-          "Shallotte",
-          "Sunset Beach",
-          "Calabash",
-          "Supply",
-          "Oak Island",
-          "Southport",
-          "Sunset Harbor"
+          "4504 Rounding Run Road SW, Shallotte NC 28470",
+          "We proudly provide mobile RV service throughout Coastal Brunswick County."
         ],
-        "type_quote": "Mobile RV repair that comes to you. Campgrounds • RV Resorts • Vacation Rentals • Homes",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV repair that comes to you. Campgrounds • RV Resorts • Vacation Rentals • Homes"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "coast-nc"
     },
@@ -1263,14 +1476,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://sunlitmobilerv.com/",
-        "phone_quote": "919-670-5505 (9196705505)",
+        "phone_quote": "919-670-5505",
         "coverage_quotes": [
-          "Serving Edenton and surrounding areas."
+          "Serving",
+          "Edenton",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "The technical knowledge and skills to build, test, inspect, repair, service and maintain recreational vehicles, systems, interior and exterior components.",
-        "emergency_quote": "Available Sundays Emergencies Only Please",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "The technical knowledge and skills to build, test, inspect, repair, service and maintain recreational vehicles, systems, interior and exterior components."
+        },
+        "emergency_quote": "Emergencies Only Please.",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1293,14 +1512,27 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.kgmobilerv.com/",
-        "phone_quote": "(843) 910-2162 kgmobilerv@gmail.com",
+        "phone_quote": "(843) 910-2162",
         "coverage_quotes": [
-          "KG’S Mobile RV Service and Repair LLC is based in Lilesvile North Carolina."
+          "KG’s",
+          "Mobile",
+          "RV",
+          "Service",
+          "and",
+          "Repair",
+          "LLC",
+          "is",
+          "based",
+          "in",
+          "Lilesvile",
+          "North",
+          "Carolina."
         ],
-        "type_quote": "We offer a wide range of mobile services to keep your RV ready so your family can enjoy that long needed vacation, or that Equine event you have been training so hard for.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer a wide range of mobile services to keep your RV ready so your family can enjoy that long needed vacation, or that Equine event you have been training so hard for."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1357,12 +1589,30 @@
         "checked": "https://gsorv.repair/",
         "phone_quote": "336-736-4480",
         "coverage_quotes": [
-          "Serving Alamance, Guilford counties and surrounding areas from Greensboro to Mebane all the way down to Siler City and everywhere in between."
+          "Serving",
+          "Alamance,",
+          "Guilford",
+          "counties",
+          "and",
+          "surrounding",
+          "areas",
+          "from",
+          "Greensboro",
+          "to",
+          "Mebane",
+          "all",
+          "the",
+          "way",
+          "down",
+          "to",
+          "Siler",
+          "City"
         ],
-        "type_quote": "We provide on-site trailer, horse trailer, RV, fifth wheel & camper repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We provide on-site trailer, horse trailer, RV, fifth wheel & camper repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1433,14 +1683,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.bluecompassrv.com/locations/north-carolina/greensboro/service",
-        "phone_quote": "8510 Norcross Rd, Greensboro, NC 27235 (336) 993-4518 (+13369934518)",
+        "phone_quote": "(336) 993-4518",
         "coverage_quotes": [
-          "8510 Norcross Rd, Greensboro, NC 27235"
+          "8510",
+          "Norcross",
+          "Rd,",
+          "Colfax,",
+          "NC",
+          "27235"
         ],
-        "type_quote": "Expert RV Service & Repair in Greensboro, North Carolina",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Expert RV Service & Repair in Greensboro, North Carolina"
+        },
+        "audited": "2026-12-26"
       }
     },
     {

@@ -61,24 +61,32 @@
       "t": "mobile",
       "e": false,
       "r": false,
-      "d": "Matt's Mobile RV Repair is a certified and registered RV mechanic offering mobile RV repairs for all makes and models in Rhode Island, Eastern Connecticut and Southern Massachusetts. Repairs include electrical, plumbing, appliances, roofing, exteriors and air conditioning, and it also handles leveling jacks, emergency slideout repairs, battery replacements, doors and windows. The site states it is closed for the season and will reopen in June of 2026.",
+      "d": "Matt's Mobile RV Repair is a certified and registered RV mechanic offering mobile RV repairs for all makes and models in Rhode Island, Eastern Connecticut and Southern Massachusetts. Repairs include electrical, plumbing, appliances, roofing, exteriors and air conditioning, and it also handles leveling jacks, emergency slideout repairs, battery replacements, doors and windows.",
       "g": [
         "mobile tech"
       ],
       "base": null,
       "areas": [],
       "region": "Rhode Island, Eastern Connecticut, and Southern Massachusetts",
-      "spec": "Closed for the season. Will Re-open in June of 2026",
+      "spec": "The site says closed for the season. Call first.",
       "evidence": {
         "checked": "https://mattsmobilervrepair.com/",
         "phone_quote": "401-443-6184",
         "coverage_quotes": [
-          "Matt's Mobile RV Repair offers certified and registered RV mechanic services in Rhode Island, Eastern Connecticut, and Southern Massachusetts."
+          "in",
+          "Rhode",
+          "Island,",
+          "Eastern",
+          "Connecticut,",
+          "and",
+          "Southern",
+          "Massachusetts"
         ],
-        "type_quote": "Certified and registered RV mechanic offering RV Repairs for all Makes and Models.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Certified and registered RV mechanic offering RV Repairs for all Makes and Models."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "rhode-island-ri"
     },
@@ -103,12 +111,23 @@
         "checked": "https://candorvrescue.com/",
         "phone_quote": "1(888) 694-8182",
         "coverage_quotes": [
-          "We offer a wide range of RV repairs on most systems."
+          "61",
+          "Sweet",
+          "Farm",
+          "Road,",
+          "Portsmouth,",
+          "Rhode",
+          "Island",
+          "02871,",
+          "United",
+          "States"
         ],
-        "type_quote": "At Can Do RV Rescue, LLC, we are driven to provide fair pricing, timely and thorough maintenance and repair services you need, when and where you need them.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "At Can Do RV Rescue, LLC, we are driven to provide fair pricing, timely and thorough maintenance and repair services you need, when and where you need them."
+        },
         "emergency_quote": "Available 24 hours for emergency service calls",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {

@@ -94,16 +94,32 @@
       "spec": "RV Refrigerators repair and service (no residential refrigerators)",
       "evidence": {
         "checked": "https://mobilervrepairtech.com/",
-        "phone_quote": "769-399-4388 (7693994388)",
+        "phone_quote": "769-399-4388",
         "coverage_quotes": [
-          "Jackson, MS - Meridian, MS - Gulfport, MS",
-          "Mobile RV Repair Tech is a mobile RV repair service company serving",
-          "Hattiesburg, MS"
+          "Mobile",
+          "RV",
+          "Repair",
+          "Tech",
+          "is",
+          "a",
+          "mobile",
+          "RV",
+          "repair",
+          "service",
+          "company",
+          "serving",
+          "Hattiesburg,",
+          "MS",
+          "and",
+          "the",
+          "surrounding",
+          "area."
         ],
-        "type_quote": "I work on all types of RVs and the systems that make them work.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "I work on all types of RVs and the systems that make them work."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -137,13 +153,26 @@
         "checked": "https://fixintorv.com/",
         "phone_quote": "228-234-1775",
         "coverage_quotes": [
-          "Gulfport, D'Iberville, Biloxi, Ocean Springs, Long Beach, Pass Christian, Bay St Louis, Waveland, Diamondhead, Wortham",
-          "we service all types of RV's along the Gulf Coast"
+          "Based",
+          "in",
+          "Gulfport,",
+          "MS,",
+          "we",
+          "service",
+          "all",
+          "types",
+          "of",
+          "RV's",
+          "along",
+          "the",
+          "Gulf",
+          "Coast."
         ],
-        "type_quote": "Fixin’ to RV is a certified, insured mobile RV technician service based in Gulfport, MS. We provide professional RV repairs, inspections, maintenance, training, and general support for all types of recreational vehicles.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Fixin’ to RV is a certified, insured mobile RV technician service based in Gulfport, MS. We provide professional RV repairs, inspections, maintenance, training, and general support for all types of recreational vehicles."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -171,12 +200,23 @@
         "checked": "https://www.nomadmobilervrepair.com/",
         "phone_quote": "228-327-1489",
         "coverage_quotes": [
-          "Providing service to Ocean Springs, Biloxi, Gulfport and surrounding areas."
+          "Providing",
+          "service",
+          "to",
+          "Ocean",
+          "Springs,",
+          "Biloxi,",
+          "Gulfport",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "We specialize in troubleshooting and repairing air conditioners, refrigerators, slide-outs, awnings, and leveling gear, along with water heaters and AC/DC electrical systems.",
-        "emergency_quote": "Our after-hours rate is $300 per hour. This ensures that, if available, a certified RV technician can respond to your emergency on-site outside of normal business hours.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in troubleshooting and repairing air conditioners, refrigerators, slide-outs, awnings, and leveling gear, along with water heaters and AC/DC electrical systems."
+        },
+        "emergency_quote": "can respond to your emergency on-site outside of normal business hours",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -199,15 +239,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.anthonysrvrepair.com/",
-        "phone_quote": "Tel: 225-328-9329 (+1-225-328-9329)",
+        "phone_quote": "225-328-9329",
         "coverage_quotes": [
-          "Serving the Greater Jackson Mississippi Area",
-          "We're an independent mobile RV repair business servicing Jackson, Mississippi, and the surrounding areas."
+          "Serving",
+          "the",
+          "Greater",
+          "Jackson",
+          "Mississippi",
+          "Area."
         ],
-        "type_quote": "We're an independent mobile RV repair business servicing Jackson, Mississippi, and the surrounding areas.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We're an independent mobile RV repair business servicing Jackson, Mississippi, and the surrounding areas."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -227,15 +272,22 @@
       "region": "Northern Mississippi",
       "spec": null,
       "evidence": {
-        "checked": "https://townandcountryrvservice.com/about-us/",
-        "phone_quote": "CALL US 662-890-1623 (6628901623)",
+        "checked": "https://townandcountryrvservice.com/contact-us-2/",
+        "phone_quote": "662-890-1623",
         "coverage_quotes": [
-          "Serving Northern Mississippi, we provide the same care and precision trusted by dealerships, delivered on your schedule."
+          "9755",
+          "College",
+          "Rd,",
+          "Olive",
+          "Branch,",
+          "MS",
+          "38654"
         ],
-        "type_quote": "Barry and Claudia Smith bring professional mobile RV service directly to your doorstep",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": "We’re fully licensed & insured in Mississippi, coordinate with every major warranty provider, and hold an A+ BBB rating since day one."
+        "licence": "We’re fully licensed & insured in Mississippi, coordinate with every major warranty provider, and hold an A+ BBB rating since day one.",
+        "earlier": {
+          "type_quote": "Barry and Claudia Smith bring professional mobile RV service directly to your doorstep"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -257,14 +309,31 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.pawpawsrvs.com/rv-service",
-        "phone_quote": "1-800-728-CAMP (2267) (800-728-2267)",
+        "phone_quote": "800-728-2267",
         "coverage_quotes": [
-          "Regardless if you live in Mississippi, or are just passing through, stop in and visit our RV Service center."
+          "Our",
+          "Service",
+          "center",
+          "is",
+          "located",
+          "in",
+          "Picayune,",
+          "Ms.,",
+          "just",
+          "minutes",
+          "from",
+          "New",
+          "Orleans",
+          "and",
+          "the",
+          "Gulf",
+          "Coast."
         ],
-        "type_quote": "Paw Paw's offers a wide variety of RV chassis and coach service work including exterior and interior repair and replacement.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Paw Paw's offers a wide variety of RV chassis and coach service work including exterior and interior repair and replacement."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -286,14 +355,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.countylinecampers.com/service-department",
-        "phone_quote": "Service: (228) 299-8898",
+        "phone_quote": "(228) 299-8898",
         "coverage_quotes": [
-          "We service all major RV brands and models, from Class A motorhomes to lightweight travel trailers."
+          "12131",
+          "Bernard",
+          "Parkway,",
+          "Gulfport,",
+          "MS",
+          "39503"
         ],
-        "type_quote": "Whether you own a motorhome, travel trailer, fifth wheel, or camper, our service center delivers trusted expertise with a personal touch.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Whether you own a motorhome, travel trailer, fifth wheel, or camper, our service center delivers trusted expertise with a personal touch."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -459,15 +534,25 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.freedomrvpower.com/",
-        "phone_quote": "6624240792",
+        "phone_quote": "662-424-0792",
         "coverage_quotes": [
-          "Servicing Red Bay, Al the Capital for RVs in the South.",
-          "We Will Come To You"
+          "Servicing",
+          "Red",
+          "Bay,",
+          "Al",
+          "the",
+          "Capital",
+          "for",
+          "RVs",
+          "in",
+          "the",
+          "South."
         ],
-        "type_quote": "Vast knowledge of the Spyder Multiplex System. Design, implementation, and troubleshooting related experience with Tiffin and Vanleigh product lines.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Vast knowledge of the Spyder Multiplex System. Design, implementation, and troubleshooting related experience with Tiffin and Vanleigh product lines."
+        },
+        "audited": "2026-12-26"
       }
     },
     {

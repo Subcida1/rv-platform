@@ -154,18 +154,31 @@
       "spec": "Seasonal: southwest Montana counties in summer, and Fort Peck, Malta, Glasgow, and the High Line in spring and fall.",
       "evidence": {
         "checked": "https://mtmobilervrepair.com/",
-        "phone_quote": "Call Now! (site contact telephone 480-495-9579)",
+        "phone_quote": "480-495-9579",
         "coverage_quotes": [
-          "Montana Mobile Tech is a mobile RV repair service based out of Virginia City, Montana, and is now in its 15th year of operation.",
-          "In the spring and fall, we service Fort Peck, Malta, Glasgow, and the High Line including the counties of Phillips, Valley, and Garfield.",
-          "During the summer months, we service Madison, Beaverhead, and Gallatin Counties which includes the towns of Ennis, McAllister, Norris, Harrison, Pony, Cameron, Virginia City, Alder, Sheridan, Twin Bridges, Dillon, West Yellowstone, Bozeman, Belgrade, Three Forks, and surrounding areas."
+          "Montana",
+          "Mobile",
+          "Tech",
+          "is",
+          "a",
+          "mobile",
+          "RV",
+          "repair",
+          "service",
+          "based",
+          "out",
+          "of",
+          "Virginia",
+          "City,",
+          "Montana"
         ],
-        "type_quote": "He has a fully stocked truck to repair RVs in a quick and efficient manner.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Repair: Montana Mobile R."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "He has a fully stocked truck to repair RVs in a quick and efficient manner.",
+          "mobile_quote": "Repair: Montana Mobile R.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -187,30 +200,43 @@
       "region": "Missoula & Bitterroot areas",
       "evidence": {
         "checked": "https://www.andersonmobilerv.com/",
-        "phone_quote": "Phone: 406-493-4153",
+        "phone_quote": "406-493-4153",
         "coverage_quotes": [
-          "We operate solely as a mobile service in the Missoula & Bitterroot areas.",
-          "Includes Missoula and the surrounding area."
+          "We",
+          "operate",
+          "solely",
+          "as",
+          "a",
+          "mobile",
+          "service",
+          "in",
+          "the",
+          "Missoula",
+          "&",
+          "Bitterroot",
+          "areas."
         ],
-        "type_quote": "Mobile service that comes to your location to fix problems on the house side of your RV.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Service Request Anderson Mobile RV Service & Repair Offering convenient, timely on-site repair for house-side RV and camper issues Contact Us Our Services Service Request Available Services HOURS OF OP"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Mobile service that comes to your location to fix problems on the house side of your RV.",
+          "mobile_quote": "Service Request Anderson Mobile RV Service & Repair Offering convenient, timely on-site repair for house-side RV and camper issues Contact Us Our Services Service Request Available Services HOURS OF OP",
+          "read": "2026-09-28"
+        }
       }
     },
     {
       "n": "Star 5 Service",
       "c": "Kalispell, MT",
-      "p": "(406) 607-2185",
+      "p": "(406) 607-8220",
       "u": "https://star5service.com/",
-      "t": "mobile",
+      "t": "both",
       "e": false,
       "r": true,
-      "d": "A family owned mobile RV repair and roadside assistance business based in Kalispell. The site says technicians come to you for trailer, fifth wheel, and Class A motorhome work, and it advertises roadside assistance for light mechanical in the heavy-duty space, with reviews describing bearing and brake drum repair. Regular hours are 8am to 5pm and after-hours service is available.",
+      "d": "A family owned RV repair and roadside assistance business in Kalispell with a shop at 125 Industrial Ct. The site says technicians come to you for trailer, fifth wheel, and Class A motorhome work, and it takes the same work at the shop. It also advertises 24/7 roadside help.",
       "g": [
         "mobile",
+        "center",
         "roadside"
       ],
       "base": "Kalispell",
@@ -222,17 +248,24 @@
       ],
       "evidence": {
         "checked": "https://star5service.com/",
-        "phone_quote": "Give us a call: (406) 607-2185",
+        "phone_quote": "RV & Truck Service (Shop, Mobile & 24/7 Roadside): (406) 607-8220",
         "coverage_quotes": [
-          "Service Areas - Kalispell, MT - Columbia Falls, MT - Whitefish, MT - West Glacier, MT"
+          "125",
+          "Industrial",
+          "Ct,",
+          "Kalispell,",
+          "MT",
+          "59901"
         ],
-        "type_quote": "Sit tight! We'll come to you as quickly as possible.",
-        "emergency_quote": null,
-        "roadside_quote": "Providing roadside assistance for light mechanical in the heavy-duty space.",
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Star 5 Service | Mobile RV Repair — Kalispell, MT | Mobile RV Repair & Roadside Assistance — Serving Kalispell, Whitefish, Columbia Falls & West Glacier Home Service Areas Kalispell Services We",
-        "r_quote": "&#8220;Light&#8221; Heavy-Duty Providing roadside assistance for light mechanical in the heavy-duty space."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Sit tight! We'll come to you as quickly as possible.",
+          "roadside_quote": "Providing roadside assistance for light mechanical in the heavy-duty space.",
+          "mobile_quote": "Star 5 Service | Mobile RV Repair — Kalispell, MT | Mobile RV Repair & Roadside Assistance — Serving Kalispell, Whitefish, Columbia Falls & West Glacier Home Service Areas Kalispell Services We",
+          "r_quote": "&#8220;Light&#8221; Heavy-Duty Providing roadside assistance for light mechanical in the heavy-duty space.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -254,14 +287,22 @@
         "checked": "https://paneromobilerv.com/",
         "phone_quote": "(406) 589-2303",
         "coverage_quotes": [
-          "Panero Mobile RV Service is a mobile RV repair service based out of Belgrade Montana. We service Gallatin Valley and the surrounding areas within 60 miles."
+          "Mobile",
+          "RV",
+          "Repair",
+          "based",
+          "out",
+          "of",
+          "Belgrade,",
+          "Montana"
         ],
-        "type_quote": "We have a fully stocked trailer equipped to repair your RV in an efficient and professional manner.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Panero Mobile RV Service Home Contact (406) 589-2303 About Us FAQ Home Contact (406) 589-2303 About Us FAQ Contact Us Today! (406) 589-2303 &uarr; Back to Top © Panero Mobile Rv Servi"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We have a fully stocked trailer equipped to repair your RV in an efficient and professional manner.",
+          "mobile_quote": "Panero Mobile RV Service Home Contact (406) 589-2303 About Us FAQ Home Contact (406) 589-2303 About Us FAQ Contact Us Today! (406) 589-2303 &uarr; Back to Top © Panero Mobile Rv Servi",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -286,17 +327,22 @@
       "region": "Northwestern Montana; Lincoln & Flathead County",
       "evidence": {
         "checked": "https://www.roadrunnerrv406.com/",
-        "phone_quote": "Phone / Text 406-303-9402",
+        "phone_quote": "406-303-9402",
         "coverage_quotes": [
-          "Professional mobile repair - we come to you, anywhere in Lincoln & Flathead County",
-          "From Libby to Kalispell, Whitefish to Polson"
+          "anywhere",
+          "in",
+          "Lincoln",
+          "&",
+          "Flathead",
+          "County"
         ],
-        "type_quote": "If it's on your RV, we work on it. No towing, no waiting weeks for a dealer appointment. We come to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Road Runner RV | Mobile Repair Service | Lincoln & Flathead County, MT Road Runner RV 406-303-9402 Northwestern Montana's Mobile RV Specialist Road Runner RV Professional mobile repair — we com"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "If it's on your RV, we work on it. No towing, no waiting weeks for a dealer appointment. We come to you.",
+          "mobile_quote": "Road Runner RV | Mobile Repair Service | Lincoln & Flathead County, MT Road Runner RV 406-303-9402 Northwestern Montana's Mobile RV Specialist Road Runner RV Professional mobile repair — we com",
+          "read": "2026-09-28"
+        }
       },
       "reg": "northwest-mt"
     },
@@ -317,16 +363,23 @@
       "region": "Greater Flathead Valley; Flathead Valley",
       "evidence": {
         "checked": "https://mtnpeakrvs.com/",
-        "phone_quote": "Phone: 1-409-FIX MY RV (409-349-6978)",
+        "phone_quote": "409-349-6978",
         "coverage_quotes": [
-          "Our Mobile Service Comes to You! Anywhere in the Flathead Valley and Surrounding Areas."
+          "in",
+          "the",
+          "Flathead",
+          "Valley",
+          "and",
+          "Surrounding",
+          "Areas."
         ],
-        "type_quote": "Mountain Peak Mobile RV Service brings expert, certified repair directly to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Service LLC &#8211; Mobile RV Service LLC Home About Services Contact Us get a quote Menu Welcome To Mountain Peak Mobile RV Service RV Trouble? Our Mobile Service Co"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Mountain Peak Mobile RV Service brings expert, certified repair directly to you.",
+          "mobile_quote": "Mobile RV Service LLC &#8211; Mobile RV Service LLC Home About Services Contact Us get a quote Menu Welcome To Mountain Peak Mobile RV Service RV Trouble? Our Mobile Service Co",
+          "read": "2026-09-28"
+        }
       },
       "reg": "northwest-mt"
     },
@@ -347,17 +400,23 @@
       "region": "Flathead Valley",
       "evidence": {
         "checked": "https://www.rockymountainrepairllc.com/",
-        "phone_quote": "Call us: (406) 253-9694",
+        "phone_quote": "(406) 253-9694",
         "coverage_quotes": [
-          "The Flathead's Best Mobile RV Repair",
-          "I am a fourth generation Flathead Valley native"
+          "Located",
+          "in",
+          "Kalispell,",
+          "MT;",
+          "Serves",
+          "the",
+          "Valley"
         ],
-        "type_quote": "Specializing In Mobile Repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Rocky Mountain Repair LLC top of page Call us: (406) 253-9694 Rocky Mountain Repair LLC The Flathead&#39;s Best Mobile RV Repair HOME REPAIRS STORE GALLERY CONTACT More Use tab to navigate through the menu items."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Specializing In Mobile Repair",
+          "mobile_quote": "--> Rocky Mountain Repair LLC top of page Call us: (406) 253-9694 Rocky Mountain Repair LLC The Flathead&#39;s Best Mobile RV Repair HOME REPAIRS STORE GALLERY CONTACT More Use tab to navigate through the menu items.",
+          "read": "2026-09-28"
+        }
       },
       "reg": "northwest-mt"
     },
@@ -385,16 +444,27 @@
         "checked": "https://millersmobilervrescue.com/",
         "phone_quote": "406-407-5651",
         "coverage_quotes": [
-          "Mobile RV repair serving the West Glacier, Coram, Columbia Falls Area",
-          "Miller's Mobile RV Rescue - Coram, MT, USA"
+          "Mobile",
+          "RV",
+          "repair",
+          "serving",
+          "the",
+          "West",
+          "Glacier,",
+          "Coram,",
+          "Columbia",
+          "Falls",
+          "Area"
         ],
-        "type_quote": "We come to you!",
-        "emergency_quote": "24/7 Availability for Emergency Calls",
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "com Hours Open today 08:00 am – 06:00 pm 24/7 Availability for Emergency Calls Get directions Raving Reviews from Our RVers Convenient online payment is available! We accept all credit and debit cards.",
-        "mobile_quote": "Expert-Certified Mobile RV Repair Services 406-407-5651 Miller&#x27;s Mobile RV Rescue Miller&#x27;s Mobile RV Rescue Miller&#x27;s Mobile RV Rescue Miller&#x27;s Mobile RV Rescue Your RV's Bes"
+        "earlier": {
+          "type_quote": "We come to you!",
+          "mobile_quote": "Expert-Certified Mobile RV Repair Services 406-407-5651 Miller&#x27;s Mobile RV Rescue Miller&#x27;s Mobile RV Rescue Miller&#x27;s Mobile RV Rescue Miller&#x27;s Mobile RV Rescue Your RV's Bes",
+          "read": "2026-09-28"
+        },
+        "emergency_quote": "24/7 Availability for Emergency Calls"
       }
     },
     {
@@ -414,17 +484,22 @@
         "Billings"
       ],
       "evidence": {
-        "checked": "https://www.mtrvrepair.com/",
-        "phone_quote": "Call Us 406-369-6398",
+        "checked": "https://www.mtrvrepair.com/contact",
+        "phone_quote": "406-369-6398",
         "coverage_quotes": [
-          "Mobile - We come to you. Shop space available as needed and for clients passing through town."
+          "Billings,",
+          "MT",
+          "(page",
+          "title",
+          "only)"
         ],
-        "type_quote": "We specialize in RV repair and maintenance services. AC, heat, plumbing, appliances, and slide repair just to name a few.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "By noon the next day he had sourced all replacement parts, including the axel, and was on site ready to work."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We specialize in RV repair and maintenance services. AC, heat, plumbing, appliances, and slide repair just to name a few.",
+          "mobile_quote": "By noon the next day he had sourced all replacement parts, including the axel, and was on site ready to work.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -447,16 +522,24 @@
         "checked": "https://martinsrvservicecenter.com/",
         "phone_quote": "406-453-0527",
         "coverage_quotes": [
-          "At Martin's Service Center, located in central Montana, we're here to keep your RV running smoothly.",
-          "Full-Service RV and Trailer Repair Center 1601 24th Ave S, Great Falls, MT 59405"
+          "1601",
+          "24th",
+          "Ave",
+          "S,",
+          "Great",
+          "Falls,",
+          "MT",
+          "59405"
         ],
-        "type_quote": "Trust our experts to take care of your chassis, body work, window repair, and other interior and exterior services.",
-        "emergency_quote": null,
-        "roadside_quote": "including paint and decal repair, suspension repair, fiberglass repair and metalwork, RV roof repairs, part fabrication, window repair and more",
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "r_quote": "Trust our experts to take care of your chassis, body work, window repair, and other interior and exterior services.",
-        "center_quote": "Home - Martin&#039;s RV Service Center About Us RV Maintenance &#038; Service RV Collision Repairs RV Roof &#038; AC Repair Contact Us Request an Appointment Map Privacy Policy Select Page Montana&#8217;s RV"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Trust our experts to take care of your chassis, body work, window repair, and other interior and exterior services.",
+          "roadside_quote": "including paint and decal repair, suspension repair, fiberglass repair and metalwork, RV roof repairs, part fabrication, window repair and more",
+          "center_quote": "Home - Martin&#039;s RV Service Center About Us RV Maintenance &#038; Service RV Collision Repairs RV Roof &#038; AC Repair Contact Us Request an Appointment Map Privacy Policy Select Page Montana&#8217;s RV",
+          "r_quote": "Trust our experts to take care of your chassis, body work, window repair, and other interior and exterior services.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -477,16 +560,30 @@
       ],
       "evidence": {
         "checked": "https://mobilerepairsrv.com/",
-        "phone_quote": "4066607042",
+        "phone_quote": "406-660-7042",
         "coverage_quotes": [
-          "Reliable mobile RV tech serving Dillon MT and surrounding areas, 7 days a week."
+          "Reliable",
+          "mobile",
+          "RV",
+          "tech",
+          "serving",
+          "Dillon",
+          "MT",
+          "and",
+          "surrounding",
+          "areas,",
+          "7",
+          "days",
+          "a",
+          "week."
         ],
-        "type_quote": "At Decker Services Mobile RV Repair, our mission is to provide top-notch mobile RV repair and maintenance services.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Maintenance & Repair Services 1-406-660-7042 Decker Services Mobile RV Repair Decker Services Mobile RV Repair Decker Services Mobile RV Repair Decker Services Mobile"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "At Decker Services Mobile RV Repair, our mission is to provide top-notch mobile RV repair and maintenance services.",
+          "mobile_quote": "Mobile RV Maintenance & Repair Services 1-406-660-7042 Decker Services Mobile RV Repair Decker Services Mobile RV Repair Decker Services Mobile RV Repair Decker Services Mobile",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -509,14 +606,25 @@
         "checked": "https://frmobilerv.com/",
         "phone_quote": "(214) 702-8191",
         "coverage_quotes": [
-          "On-site RV diagnostics, repairs, and preventive maintenance at campgrounds, RV parks, and private properties throughout West Yellowstone and surrounding areas."
+          "Certified,",
+          "veteran-owned",
+          "mobile",
+          "RV",
+          "repair",
+          "serving",
+          "West",
+          "Yellowstone",
+          "and",
+          "nearby",
+          "areas."
         ],
-        "type_quote": "We come to RV parks, campgrounds, private properties, and other accessible RV locations.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "First Response Mobile RV Repair | West Yellowstone, MT (214) 702-8191 Client Login Request Service Home Services RV Diagnostics & General Repair RV Air Conditioner Service RV Electrical Repai"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We come to RV parks, campgrounds, private properties, and other accessible RV locations.",
+          "mobile_quote": "First Response Mobile RV Repair | West Yellowstone, MT (214) 702-8191 Client Login Request Service Home Services RV Diagnostics & General Repair RV Air Conditioner Service RV Electrical Repai",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -536,16 +644,20 @@
       "region": "greater Mission Valley; Mission Valley",
       "evidence": {
         "checked": "https://www.doneritervmobilerepair.com/",
-        "phone_quote": "(406)565-1084",
+        "phone_quote": "406-565-1084",
         "coverage_quotes": [
-          "We have the ability to repair or replace any item in your recreational vehicle. From new to used parts, we can get you back on the road immediately. Serving the greater Mission Valley."
+          "Serving",
+          "all",
+          "of",
+          "Montana."
         ],
-        "type_quote": "Mobile - By appt only",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Done Rite RV Mobile Repair | Montana | RV Repair top of page 406-565-1084 rvrepairdonerite@gmail."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Mobile - By appt only",
+          "mobile_quote": "--> Done Rite RV Mobile Repair | Montana | RV Repair top of page 406-565-1084 rvrepairdonerite@gmail.",
+          "read": "2026-09-28"
+        }
       },
       "reg": "northwest-mt"
     },
@@ -568,16 +680,23 @@
       "region": "western Montana",
       "evidence": {
         "checked": "https://fishsmobile.com/",
-        "phone_quote": "(406) 490-3070",
+        "phone_quote": "406-490-3070",
         "coverage_quotes": [
-          "I am an RV service truck, based in Anaconda, working in the Western Montana area."
+          "720",
+          "West",
+          "5th",
+          "street",
+          "Anaconda",
+          "MT",
+          "59711"
         ],
-        "type_quote": "nrvta/rvtaa certified/insured repairs/maintenance",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Fish&#x27;s Mobile R."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "nrvta/rvtaa certified/insured repairs/maintenance",
+          "mobile_quote": "Fish&#x27;s Mobile R.",
+          "read": "2026-09-28"
+        }
       }
     },
     {

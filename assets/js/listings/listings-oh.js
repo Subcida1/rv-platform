@@ -9,19 +9,19 @@ window.RV_LISTINGS_OH = [
   ],  "base": null,  "areas": [
    "cincinnati",
    "dayton"
-  ],  "region": "Tri-State Metro",  "spec": null,  "reg": "southwest-oh",  "id": "biz-94efeb81c0"
+  ],  "region": "Tri-State Metro",  "spec": null,  "reg": "southwest-oh",  "seen": "Dec 2026",  "id": "biz-94efeb81c0"
  },
  {  "n": "RV Wings Mobile Services",  "c": "Salem, OH",  "p": "330.271.0545",  "u": "https://rvwingsmobileservices.com/contact",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Wings Mobile Services is a 100% mobile RV diagnostics, maintenance, and repair business operating an approximate 75 mile radius from its base in Salem, Ohio. It services travel trailers, fifth wheels, Class A through Super C motorhomes, park models, and similar units at the customer's house, campground, or storage unit. The owner is a certified RV technician who also handles generators, Aqua-Hot systems, and Truma systems.",  "g": [
    "mobile"
   ],  "base": "salem",  "areas": [
    "salem"
-  ],  "region": "Northeast Ohio and Western Pennsylvania",  "spec": "Approximate 75 mile radius from Salem, Ohio.",  "reg": "northeast-oh",  "id": "biz-637d994e2c"
+  ],  "region": "Northeast Ohio and Western Pennsylvania",  "spec": "Approximate 75 mile radius from Salem, Ohio.",  "reg": "northeast-oh",  "seen": "Dec 2026",  "id": "biz-637d994e2c"
  },
  {  "n": "Mighty M",  "c": "Alliance, OH",  "p": "234-334-8056",  "u": "https://www.mightymrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mighty M is a family-run mobile RV repair service based out of Alliance, Ohio, serving Northeastern Ohio and Western Pennsylvania. Its master certified technicians come to the customer's home, storage facility, or campground to service RVs, fifth wheels, trailers, motor homes, and campers. Work includes roof repair and reseals, body repair, appliances, electrical systems, water damage, and monthly and seasonal maintenance inspections.",  "g": [
    "mobile"
   ],  "base": "alliance",  "areas": [
    "alliance"
-  ],  "region": "Northeastern Ohio and Western Pennsylvania",  "spec": "Counties served: Stark, Summit, Portage, Mahoning, Carroll and Tuscarawas.",  "reg": "northeast-oh",  "id": "biz-5f311133e6"
+  ],  "region": "Northeastern Ohio and Western Pennsylvania",  "spec": "Counties served: Stark, Summit, Portage, Mahoning, Carroll and Tuscarawas.",  "reg": "northeast-oh",  "seen": "Dec 2026",  "id": "biz-5f311133e6"
  },
  {  "n": "Elite RV Repair",  "c": "Norton, OH",  "p": "(234) 217-8167",  "u": "https://www.elitervrepairohio.com/",  "t": "both",  "e": true,  "r": false,  "d": "Elite RV Repair offers mobile RV repair in Norton, Ohio, with repairs done at the customer's location or at its Norton repair facility. It handles electrical and plumbing repairs, appliances, roof and slide-out service, and winterizing, and takes on roof, structural, and collision work at the Norton shop. It serves Norton and the surrounding counties of Summit, Medina, Wayne, and Stark.",  "g": [
    "mobile",
@@ -29,39 +29,39 @@ window.RV_LISTINGS_OH = [
    "collision"
   ],  "base": "norton",  "areas": [
    "norton"
-  ],  "region": null,  "spec": null,  "reg": "northeast-oh",  "id": "biz-5158e141fc"
+  ],  "region": null,  "spec": null,  "reg": "northeast-oh",  "seen": "Dec 2026",  "id": "biz-5158e141fc"
  },
  {  "n": "Fractured RV",  "c": "Mount Vernon, OH",  "p": "330-529-9925",  "u": "https://www.fracturedrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Fractured RV is a mobile RV service company based out of Mount Vernon, Ohio, serving Knox, Richland and Ashland counties, Mohican and surrounding areas. It offers brakes and bearings, rubber roof repairs and maintenance, 12 volt and 110 volt electrical repair, LP repairs and installations, awnings, appliance repair, plumbing repairs, winterization, and pre and post purchase inspections.",  "g": [
    "mobile"
   ],  "base": "mount vernon",  "areas": [
    "mount vernon"
-  ],  "region": null,  "spec": null,  "reg": "central-oh",  "id": "biz-6faef5baeb"
+  ],  "region": null,  "spec": null,  "reg": "central-oh",  "seen": "Dec 2026",  "id": "biz-6faef5baeb"
  },
  {  "n": "RV There Yet?",  "c": "Statewide",  "p": "907-416-0313",  "u": "https://rvthereyetmobilerv.wixsite.com/rvthereyet",  "t": "mobile",  "e": true,  "r": false,  "d": "RV There Yet? is a mobile RV service and educational archive providing mobile RV repair services in the greater Ohio area, founded in 2022. The owner-operator is a mobile technician with over 10 years in the industry, and technicians train through RVTI, Lippert, Suburban and Aqua-Hot. It advertises 24/7 availability with emergency callouts, scheduled appointments, generator service, slide maintenance, and braking systems.",  "g": [
    "mobile",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "greater Ohio area",  "spec": null,  "reg": "central-oh",  "id": "biz-29ffd9b673"
+  ],  "base": null,  "areas": [],  "region": "greater Ohio area",  "spec": null,  "reg": "central-oh",  "seen": "Dec 2026",  "id": "biz-29ffd9b673"
  },
  {  "n": "JWK RV Repair & Maintenance",  "c": "Van Buren, OH",  "p": "419-890-9441",  "u": "https://www.jwkrvrepair.com/",  "t": "both",  "e": true,  "r": false,  "d": "JWK RV Repair & Maintenance is a mobile RV repair and maintenance business based in Van Buren, Ohio, performing work at the customer's campsite or wherever the RV is parked, plus more extensive repairs at its shop. Services include general maintenance, winterization and de-winterization, electrical, generator, refrigeration, plumbing, gas line repair, roof repairs, slide out repairs, and awning repairs. It was founded in 2024 by Wayne Karhoff and Jennifer Trumpy.",  "g": [
    "mobile",
    "service center"
   ],  "base": "van buren",  "areas": [
    "van buren"
-  ],  "region": null,  "spec": null,  "reg": "northwest-oh",  "id": "biz-188dd9173a"
+  ],  "region": null,  "spec": null,  "reg": "northwest-oh",  "seen": "Dec 2026",  "id": "biz-188dd9173a"
  },
  {  "n": "Midwest Camper Repair Co",  "c": "Edgerton, OH",  "p": "+ 1 419-799-1171",  "u": "https://midwestcamperrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Midwest Camper Repair Co. is a mobile RV repair business based in Edgerton, Ohio, serving a 30-mile radius from the Tri-State corner covering Northwest Ohio, Northeast Indiana, and Southern Michigan. It performs on-site repair to roofs and seals, 12V DC and 120V AC electrical systems, RV air conditioners and furnaces, plumbing, and slide-outs, and offers mobile winterization. It advertises that it performs 90% of repairs on-site at the customer's location.",  "g": [
    "mobile"
   ],  "base": "edgerton",  "areas": [
    "edgerton",
    "bryan"
-  ],  "region": "Northwest Ohio, Northeast Indiana, and Southern Michigan",  "spec": "30-mile radius from the Tri-State corner.",  "reg": "northwest-oh",  "id": "biz-5907fd48a2"
+  ],  "region": "Northwest Ohio, Northeast Indiana, and Southern Michigan",  "spec": "30-mile radius from the Tri-State corner.",  "reg": "northwest-oh",  "seen": "Dec 2026",  "id": "biz-5907fd48a2"
  },
  {  "n": "Stoneys RV",  "c": "Cambridge, OH",  "p": "740-421-4059",  "u": "https://www.stoneysrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Stoney's RV is an RV sales, service, and parts business located on State Route 40 just east of Cambridge, Ohio. It services travel trailers, fifth wheels, truck campers, hybrid expandable trailers, toy haulers, tent campers, utility trailers, and cargo trailers. It also runs a mobile service for local area campgrounds, and customers may drop units off at the dealership.",  "g": [
    "mobile",
    "service center"
   ],  "base": "cambridge",  "areas": [
    "cambridge"
-  ],  "region": null,  "spec": null,  "reg": "southeast-oh",  "id": "biz-097b03ffbc"
+  ],  "region": null,  "spec": null,  "reg": "southeast-oh",  "seen": "Dec 2026",  "id": "biz-097b03ffbc"
  },
  {  "n": "Craig Smith RV",  "c": "Galion, OH",  "p": "419-462-1746",  "u": "https://www.craigsmithrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Craig Smith RV Center is an RV dealership in Galion, Ohio with a full-service service department, genuine RV parts, and a body shop. Its site lists certified RV service and repairs by master mechanics and notes a state-of-the-art 10-bay service facility. It is centrally located for Columbus, Dayton, Cincinnati, Cleveland, and Toledo.",  "g": [
    "service center",
@@ -151,7 +151,7 @@ window.RV_LISTINGS_OH = [
  },
  {  "n": "Trusted RV Solutions",  "c": "Fairfield Township, OH",  "p": "513-200-1313",  "u": "https://trustedrvs.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Trusted RV Solutions is a mobile RV repair and inspection business based in Fairfield Township, Ohio, serving Southwest Ohio, Northern Kentucky, and Central Indiana. It provides new and used pre-purchase and ownership inspections, on-site repair for leaks, electrical, appliances, and seals, dealer warranty support, and tech installs. The owner, Paul Schmidt, is an NRVTA-trained, NRVIA-certified recreational vehicle inspector and an RVTAA Registered RV Service Technician.",  "g": [
    "mobile"
-  ],  "base": null,  "areas": [],  "region": "SW Ohio / N. Kentucky / Central Indiana",  "spec": null,  "reg": "southwest-oh",  "id": "biz-7bcdf9cd58"
+  ],  "base": null,  "areas": [],  "region": "SW Ohio / N. Kentucky / Central Indiana",  "spec": null,  "reg": "southwest-oh",  "seen": "Dec 2026",  "id": "biz-7bcdf9cd58"
  },
  {  "n": "Four Wide Storage",  "c": "Copley, OH",  "p": "(330) 730-7074",  "u": "https://www.fourwidestorage.com/rv-repair-shop/",  "t": "center",  "e": false,  "r": false,  "d": "Four Wide Storage runs an RV repair shop in Copley, Ohio, and is Forest River Preferred, one of the few independent shops in Summit County authorized to handle Forest River warranty repairs. Its services include slide-out diagnostics and repair, roof repair and resealing, axle services, brakes, air conditioning, plumbing, solar power installation, suspension upgrades, appliance repair, and leveling systems. RV owners from Akron, Copley, and across northeast Ohio have trusted the shop for over 10 years.",  "g": [
    "service center"
@@ -159,16 +159,16 @@ window.RV_LISTINGS_OH = [
    "akron"
   ],  "region": "northeast Ohio",  "spec": null,  "reg": "northeast-oh",  "id": "biz-fa0ab61604"
  },
- {  "n": "Dude's RV Services",  "c": "Statewide",  "p": "(740) 915-1719",  "u": "https://www.dudesrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Dude's RV Services is an on-site mobile RV repair business run by Dave Hofer, an NRVTA certified technician, who brings RV repairs to the customer's driveway, campground, or storage lot. It covers Licking, Franklin, Knox, Delaware, Coshocton, Muskingum, Perry, and Fairfield counties in Ohio. It advertises service at the customer's location with no towing required and nationally certified work.",  "g": [
+ {  "n": "Dude's RV Services",  "c": "Licking, Franklin, Delaware and nearby counties, OH",  "p": "(740) 915-1719",  "u": "https://www.dudesrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Dude's RV Services is an on-site mobile RV repair business run by Dave Hofer, an NRVTA certified technician, who brings RV repairs to the customer's driveway, campground, or storage lot. It covers Licking, Franklin, Knox, Delaware, Coshocton, Muskingum, Perry, and Fairfield counties in Ohio. It advertises service at the customer's location with no towing required and nationally certified work.",  "g": [
    "mobile"
-  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": "central-oh",  "id": "biz-2f2c5bfe94"
+  ],  "base": null,  "areas": [],  "region": "Licking, Franklin, Knox, Delaware, Coshocton, Muskingum, Perry and Fairfield counties",  "spec": "Closed for the winter. The site says it reopens March 15, 2027.",  "reg": "central-oh",  "seen": "Dec 2026",  "id": "biz-fd5702c0da"
  },
  {  "n": "Epling Rv Repair",  "c": "Zanesville, OH",  "p": "(304) 377-7805",  "u": "https://www.eplingrvrepair.com/contact",  "t": "both",  "e": false,  "r": false,  "d": "Epling RV Repair is a family-owned RV repair business with a shop off Route 40 in Zanesville, Ohio. It handles repairs from electrical to plumbing, annual maintenance checks on roof and slide seals, furnace and AC, and independent pre-purchase inspections. It serves central Ohio within an hour of Zanesville year-round and runs mobile jobs from its shop.",  "g": [
    "mobile",
    "service center"
   ],  "base": "zanesville",  "areas": [
    "zanesville"
-  ],  "region": "central Ohio",  "spec": "We serve central Ohio within an hour of Zanesville year-round.",  "reg": "southeast-oh",  "id": "biz-41499faa96"
+  ],  "region": "central Ohio",  "spec": "We serve central Ohio within an hour of Zanesville year-round.",  "reg": "southeast-oh",  "seen": "Dec 2026",  "id": "biz-41499faa96"
  },
  {  "n": "Premier Auto & RV Service",  "c": "Seville, OH",  "p": "330-723-9800",  "u": "https://www.premierautorv.com/",  "t": "center",  "e": false,  "r": true,  "d": "Premier Auto & RV Service is an RV and auto repair shop at 280 Center St in Seville, Ohio. It advertises complete RV repair along with drive train, electrical, engine work, front end services, heavy-duty services, internal engine services, suspension work, and trailer work. It handles RV engine trouble and drivetrain repair on domestic and import vehicles.",  "g": [
    "service center",
@@ -176,7 +176,7 @@ window.RV_LISTINGS_OH = [
    "drivetrain"
   ],  "base": "seville",  "areas": [
    "seville"
-  ],  "region": null,  "spec": null,  "reg": "northeast-oh",  "id": "biz-b60ae79d54"
+  ],  "region": null,  "spec": null,  "reg": "northeast-oh",  "seen": "Dec 2026",  "id": "biz-b60ae79d54"
  },
  {  "n": "RVisions RV",  "c": "Logan, OH",  "p": "+1-740-823-0132",  "u": "https://www.rvisionsrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "RVisions RV provides mobile repairs for all types and sizes of campers and RVs in the Hocking Hills area of Ohio. Its services include mechanical diagnostics, electrical system repair, interior and appliance repairs, and preventative maintenance. It is described as a family-owned small business serving Central Ohio on-site.",  "g": [
    "mobile"
@@ -187,14 +187,14 @@ window.RV_LISTINGS_OH = [
    "emergency"
   ],  "base": "delaware",  "areas": [
    "delaware"
-  ],  "region": "Central Ohio",  "spec": null,  "reg": "central-oh",  "id": "biz-a1378df85e"
+  ],  "region": "Central Ohio",  "spec": null,  "reg": "central-oh",  "seen": "Dec 2026",  "id": "biz-a1378df85e"
  },
  {  "n": "Kill RV Service",  "c": "Celina, OH",  "p": "567-890-7800",  "u": "https://killrv.com/parts-service-repair/",  "t": "both",  "e": false,  "r": false,  "d": "Kill RV Service is an RV service, parts, and sales business at 7199 Havemann Road in Celina, Ohio. It offers on-site and in-shop service work and will come to the customer if they do not want to bring the RV into the shop. Its services include full unit inspections, roof inspection, slide out maintenance, wheel bearing service, water heater service, air conditioner service, and all repairs including plumbing, electrical, heating and air, roofs, and slide rooms.",  "g": [
    "mobile",
    "service center"
   ],  "base": "celina",  "areas": [
    "celina"
-  ],  "region": "western Ohio",  "spec": null,  "reg": "southwest-oh",  "id": "biz-cf1c4018b8"
+  ],  "region": "western Ohio",  "spec": null,  "reg": "southwest-oh",  "seen": "Dec 2026",  "id": "biz-cf1c4018b8"
  },
  {  "n": "RoamWrench RV",  "c": "Springfield, OH",  "p": "(844) 440-ROAM",  "u": "https://roamwrench.com/",  "t": "center",  "e": false,  "r": false,  "d": "RoamWrench RV is a family-owned, full-service RV dealership and repair shop in Springfield, Ohio, offering RV sales, service, and rentals in one place. Its in-house shop handles roof leak repairs, electrical diagnostics, plumbing systems, and AC and heating service. It serves Springfield and Central Ohio and is a Gulf Stream Authorized Dealer.",  "g": [
    "service center"

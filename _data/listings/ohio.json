@@ -196,14 +196,20 @@
         "checked": "https://www.protech-rv.com/",
         "phone_quote": "513-505-5638",
         "coverage_quotes": [
-          "TRI-STATE METRO",
-          "Cincinnati OH",
-          "Dayton OH"
+          "6439",
+          "Flint",
+          "Trail",
+          "Oregonia",
+          "OH",
+          "45054"
         ],
-        "type_quote": "PROTECH MOBILE RV SERVICES ON-SITE REPAIR AND MAINTENANCE OREGONIA OHIO",
+        "licence": null,
+        "earlier": {
+          "type_quote": "PROTECH MOBILE RV SERVICES ON-SITE REPAIR AND MAINTENANCE OREGONIA OHIO",
+          "roadside_quote": "DIESEL CHASSIS SERVICE"
+        },
         "emergency_quote": "EMERGENCY SERVICE",
-        "roadside_quote": "DIESEL CHASSIS SERVICE",
-        "licence": null
+        "audited": "2026-12-26"
       },
       "reg": "southwest-oh"
     },
@@ -229,13 +235,29 @@
         "checked": "https://rvwingsmobileservices.com/contact",
         "phone_quote": "330.271.0545",
         "coverage_quotes": [
-          "We are 100% mobile and service an approximate 75 mile radius from our base in Salem, Ohio.",
-          "We service Northeast Ohio and Western Pennsylvania."
+          "We",
+          "are",
+          "100%",
+          "mobile",
+          "and",
+          "service",
+          "an",
+          "approximate",
+          "75",
+          "mile",
+          "radius",
+          "from",
+          "our",
+          "base",
+          "in",
+          "Salem,",
+          "Ohio."
         ],
-        "type_quote": "We are 100% mobile and service an approximate 75 mile radius from our base in Salem, Ohio.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are 100% mobile and service an approximate 75 mile radius from our base in Salem, Ohio."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -260,13 +282,26 @@
         "checked": "https://www.mightymrvservice.com/",
         "phone_quote": "234-334-8056",
         "coverage_quotes": [
-          "Mighty M currently services the following counties: Stark, Summit, Portage, Mahoning, Carroll and Tuscarawas.",
-          "Mighty M Mobile RV Service is owned and operated out of Alliance, OH and services the Northeastern Ohio and Western Pennsylvania area."
+          "Mighty",
+          "M",
+          "currently",
+          "services",
+          "the",
+          "following",
+          "counties:",
+          "Stark,",
+          "Summit,",
+          "Portage,",
+          "Mahoning,",
+          "Carroll",
+          "and",
+          "Tuscarawas."
         ],
-        "type_quote": "Mighty M is NE Ohio's most affordable Mobile RV repair service. We are a family run business, based out of Alliance, offering personal mobile services where WE COME TO YOU!!!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mighty M is NE Ohio's most affordable Mobile RV repair service. We are a family run business, based out of Alliance, offering personal mobile services where WE COME TO YOU!!!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -293,12 +328,20 @@
         "checked": "https://www.elitervrepairohio.com/",
         "phone_quote": "(234) 217-8167",
         "coverage_quotes": [
-          "If you’re in or around Norton (anywhere across Summit, Medina, Wayne and Stark counties), we’ll bring the repair to your door."
+          "5085",
+          "Wooster",
+          "Road",
+          "West,",
+          "Norton,",
+          "OH",
+          "44203"
         ],
-        "type_quote": "Mobile RV repair in Norton, Ohio. Fast, reliable RV repairs at your location or at our Norton repair facility.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV repair in Norton, Ohio. Fast, reliable RV repairs at your location or at our Norton repair facility."
+        },
         "emergency_quote": "Road call and emergency service when available",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -323,12 +366,22 @@
         "checked": "https://www.fracturedrv.com/",
         "phone_quote": "330-529-9925",
         "coverage_quotes": [
-          "Fractured RV is a mobile RV service company based out of Mount Vernon, OH serving Knox, Richland and Ashland counties, Mohican and surrounding areas."
+          "serving",
+          "Knox,",
+          "Richland",
+          "and",
+          "Ashland",
+          "counties,",
+          "Mohican",
+          "and",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "Fractured RV is a mobile RV service company based out of Mount Vernon, OH serving Knox, Richland and Ashland counties, Mohican and surrounding areas.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Fractured RV is a mobile RV service company based out of Mount Vernon, OH serving Knox, Richland and Ashland counties, Mohican and surrounding areas."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -352,12 +405,29 @@
         "checked": "https://rvthereyetmobilerv.wixsite.com/rvthereyet",
         "phone_quote": "907-416-0313",
         "coverage_quotes": [
-          "When Rvthereyet was founded in 2022 we set out to provide the finest mobile RV repair services in the greater Ohio area."
+          "we",
+          "set",
+          "out",
+          "to",
+          "provide",
+          "the",
+          "finest",
+          "mobile",
+          "RV",
+          "repair",
+          "services",
+          "in",
+          "the",
+          "greater",
+          "Ohio",
+          "area."
         ],
-        "type_quote": "Mobile RV Service and Educational Archives",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV Service and Educational Archives"
+        },
         "emergency_quote": "24/7 AVAILABILITY",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       },
       "reg": "central-oh"
     },
@@ -384,12 +454,18 @@
         "checked": "https://www.jwkrvrepair.com/",
         "phone_quote": "419-890-9441",
         "coverage_quotes": [
-          "Van Buren, OH 45889, USA"
+          "Van",
+          "Buren,",
+          "OH",
+          "45889,",
+          "USA"
         ],
-        "type_quote": "At JWK RV Repair & Maintenance, LLC, your satisfaction is our priority, whether we're performing routine maintenance or handling repairs at your campsite or wherever your home on wheels is parked.",
-        "emergency_quote": "Whether you need emergency repairs or routine maintenance, we’re here to serve you with honesty and professionalism.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At JWK RV Repair & Maintenance, LLC, your satisfaction is our priority, whether we're performing routine maintenance or handling repairs at your campsite or wherever your home on wheels is parked."
+        },
+        "emergency_quote": "Whether you need emergency repairs or routine maintenance",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -413,14 +489,30 @@
       "spec": "30-mile radius from the Tri-State corner.",
       "evidence": {
         "checked": "https://midwestcamperrepair.com/",
-        "phone_quote": "+ 1 419-799-1171",
+        "phone_quote": "419-799-1171",
         "coverage_quotes": [
-          "Midwest Camper Repair Co. proudly serves a 30-mile radius from the Tri-State corner, covering Northwest Ohio, Northeast Indiana, and Southern Michigan. From our home base in Edgerton, we provide rapid on-site RV repair to Bryan, OH, Angola, IN, and Hillsdale, MI."
+          "Based",
+          "in",
+          "Edgerton,",
+          "Ohio,",
+          "we",
+          "serve",
+          "the",
+          "surrounding",
+          "tri-state",
+          "area,",
+          "including",
+          "Bryan,",
+          "Defiance,",
+          "Angola,",
+          "and",
+          "Hillsdale."
         ],
-        "type_quote": "Midwest Camper Repair Co. proudly serves a 30-mile radius from the Tri-State corner, covering Northwest Ohio, Northeast Indiana, and Southern Michigan.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Midwest Camper Repair Co. proudly serves a 30-mile radius from the Tri-State corner, covering Northwest Ohio, Northeast Indiana, and Southern Michigan."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -446,12 +538,19 @@
         "checked": "https://www.stoneysrv.com/",
         "phone_quote": "740-421-4059",
         "coverage_quotes": [
-          "Stoney’s RV services travel trailers, fifth wheels, truck campers, hybrid expandable trailers, toy haulers, tent campers, utility trailers, and cargo trailers."
+          "11510",
+          "E",
+          "Pike",
+          "Road",
+          "Cambridge,",
+          "OH",
+          "43725"
         ],
-        "type_quote": "Stoney’s RV also has a mobile service for local area campgrounds.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Stoney’s RV also has a mobile service for local area campgrounds."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -778,13 +877,20 @@
         "checked": "https://trustedrvs.com/",
         "phone_quote": "513-200-1313",
         "coverage_quotes": [
-          "Serving SW Ohio, Northern Kentucky, and Central Indiana",
-          "Based in Fairfield Township, Ohio  -  serving the region"
+          "Serving",
+          "SW",
+          "Ohio,",
+          "Northern",
+          "Kentucky,",
+          "and",
+          "Central",
+          "Indiana"
         ],
-        "type_quote": "Mobile RV repair - Inspection - SW Ohio / N. Kentucky / Central Indiana",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV repair - Inspection - SW Ohio / N. Kentucky / Central Indiana"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "southwest-oh"
     },
@@ -821,7 +927,7 @@
     },
     {
       "n": "Dude's RV Services",
-      "c": "Statewide",
+      "c": "Licking, Franklin, Delaware and nearby counties, OH",
       "p": "(740) 915-1719",
       "u": "https://www.dudesrv.com/",
       "t": "mobile",
@@ -833,18 +939,19 @@
       ],
       "base": null,
       "areas": [],
-      "region": null,
-      "spec": null,
+      "region": "Licking, Franklin, Knox, Delaware, Coshocton, Muskingum, Perry and Fairfield counties",
+      "spec": "Closed for the winter. The site says it reopens March 15, 2027.",
       "evidence": {
         "checked": "https://www.dudesrv.com/",
         "phone_quote": "(740) 915-1719",
         "coverage_quotes": [
           "On-site RV repair service for Licking, Franklin, Knox, Delaware, Coshocton, Muskingum, Perry, and Fairfield counties."
         ],
-        "type_quote": "an NRVTA certified technician bringing expert RV repairs straight to your driveway, campground, or storage lot across Licking, Franklin, Knox, Delaware, Coshocton, Muskingum, Perry, and Fairfield counties.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "an NRVTA certified technician bringing expert RV repairs straight to your driveway, campground, or storage lot across Licking, Franklin, Knox, Delaware, Coshocton, Muskingum, Perry, and Fairfield counties."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "central-oh"
     },
@@ -871,13 +978,22 @@
         "checked": "https://www.eplingrvrepair.com/contact",
         "phone_quote": "(304) 377-7805",
         "coverage_quotes": [
-          "Shop Location: Zanesville, Ohio",
-          "We serve central Ohio within an hour of Zanesville year-round."
+          "We",
+          "serve",
+          "central",
+          "Ohio",
+          "within",
+          "an",
+          "hour",
+          "of",
+          "Zanesville",
+          "year-round."
         ],
-        "type_quote": "We serve central Ohio within an hour of Zanesville year-round.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We serve central Ohio within an hour of Zanesville year-round."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -904,12 +1020,19 @@
         "checked": "https://www.premierautorv.com/",
         "phone_quote": "330-723-9800",
         "coverage_quotes": [
-          "280 Center St Seville OH 44273"
+          "280",
+          "Center",
+          "St",
+          "Seville,",
+          "OH",
+          "44273"
         ],
-        "type_quote": "PROFESSIONAL RV & AUTO REPAIR IN Seville, OH",
-        "emergency_quote": null,
-        "roadside_quote": "Complete RV Repair, Drive Train, Electrical, Engine Work, Front End Services, General Fleet Services, Heavy-Duty Services, Internal Engine Services, Suspension Work, and Trailer Work",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "PROFESSIONAL RV & AUTO REPAIR IN Seville, OH",
+          "roadside_quote": "Complete RV Repair, Drive Train, Electrical, Engine Work, Front End Services, General Fleet Services, Heavy-Duty Services, Internal Engine Services, Suspension Work, and Trailer Work"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -961,13 +1084,22 @@
         "checked": "http://www.mobile-rv-repairs-inspections.com",
         "phone_quote": "804-919-4938",
         "coverage_quotes": [
-          "Delaware, OH, USA",
-          "Book your on-site winterization service today  -  we come to you anywhere in Central Ohio."
+          "Delaware,",
+          "OH,",
+          "USA;",
+          "On-site",
+          "repair",
+          "service",
+          "across",
+          "Central",
+          "Ohio."
         ],
-        "type_quote": "For expert mobile RV repairs, mobile RV winterizations, and thorough RV inspections, call us at 804-919-4938.",
-        "emergency_quote": "Sat - Sun: Emergency Hours (if not scheduled)",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "For expert mobile RV repairs, mobile RV winterizations, and thorough RV inspections, call us at 804-919-4938."
+        },
+        "emergency_quote": "After 7:00 PM — Emergency Hours",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -993,12 +1125,18 @@
         "checked": "https://killrv.com/parts-service-repair/",
         "phone_quote": "567-890-7800",
         "coverage_quotes": [
-          "We are well known in the campgrounds of western Ohio"
+          "7199",
+          "Havemann",
+          "Road,",
+          "Celina,",
+          "Ohio",
+          "45822"
         ],
-        "type_quote": "If you don’t want to bring your RV into our shop for repairs, we can come to you, on-site repairs available!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "If you don’t want to bring your RV into our shop for repairs, we can come to you, on-site repairs available!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {

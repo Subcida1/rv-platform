@@ -4,7 +4,7 @@
 window.RV_LISTINGS_MA = [
  {  "n": "MASS MOBILE RV SERVICE LLC.",  "c": "Eastern Massachusetts, MA",  "p": "781-413-1288",  "u": "https://massmobilervservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "MASS MOBILE RV SERVICE LLC. is a female and veteran owned mobile RV repair business servicing Eastern Massachusetts east of I-495 and Cape Cod. It brings the shop to the RV and handles electrical, plumbing, propane diagnostics and repair, heat and A/C repairs, refrigeration, winterizing and de-winterizing, routine maintenance, pre-delivery inspections, new owner orientations and roof damage repair. It is a certified distributor and installer for Blaze Cut automatic fire suppression systems, is fully licensed and insured, and states it does not perform exterior body damage repairs or interior cleaning.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Eastern Massachusetts (East of 495) and Cape Cod",  "spec": null,  "reg": "greater-boston-ma",  "id": "biz-845ff55109"
+  ],  "base": null,  "areas": [],  "region": "Eastern Massachusetts (East of 495) and Cape Cod",  "spec": "Closes for the season on December 1, except for emergencies.",  "reg": "greater-boston-ma",  "seen": "Dec 2026",  "id": "biz-845ff55109"
  },
  {  "n": "TRIC Mobile RV Repair",  "c": "Central Massachusetts, MA",  "p": "(508) 479-1144",  "u": "https://tricmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "TRIC Mobile RV Repair is a family-owned on-site RV service serving Central Massachusetts, Northern Rhode Island and Northern Connecticut. Owner and lead technician Ryan Hadley is an RVTI Certified Technician and an RV PRO Top 40 Under 40 recipient. Repairs cover water heaters, furnaces, trailer brakes and wheel bearings, appliances, roof leaks, awnings and plumbing, along with winterization, maintenance and Sealtech leak detection. It is the official on-site service provider for Dreamhaven RV and does warranty work for major RV warranty companies.",  "g": [
    "mobile tech"
@@ -12,15 +12,15 @@ window.RV_LISTINGS_MA = [
  },
  {  "n": "Mobile RV Repair Now, Inc.",  "c": "New Bedford, MA",  "p": "508-933-0425",  "u": "https://mobilervrepairnow.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV Repair Now, Inc. is an owner-operated mobile RV repair business based in New Bedford, Massachusetts, serving South Coast Massachusetts, Plymouth County, the Upper Cape and nearby Rhode Island. It focuses on roof leaks, roof repair and replacement, insurance damage documentation, plumbing, winterization and appliance service, along with water heater, furnace and refrigerator work. It states it does not offer major engine, chassis, transmission, generator rebuild, or hydraulic leveling jack repair.",  "g": [
    "mobile tech"
-  ],  "base": "new bedford",  "areas": [],  "region": "South Coast Massachusetts, Plymouth County, the Upper Cape and nearby Rhode Island",  "spec": "We do not offer major engine, chassis, transmission, generator rebuild, or hydraulic leveling jack repair.",  "reg": "southeastern-ma",  "id": "biz-5e50961220"
+  ],  "base": "new bedford",  "areas": [],  "region": "South Coast Massachusetts, Plymouth County, the Upper Cape and nearby Rhode Island",  "spec": "We do not offer major engine, chassis, transmission, generator rebuild, or hydraulic leveling jack repair.",  "reg": "southeastern-ma",  "seen": "Dec 2026",  "id": "biz-5e50961220"
  },
  {  "n": "RV Master Tech",  "c": "South Yarmouth, MA",  "p": "508-456-9515",  "u": "https://www.rvmastertech.net/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Master Tech is a Cape Cod-based mobile RV service owned and operated by Jason Fitzgerald, an RVTI Level 4 Master Certified Technician and RVTAA Master Certified Technician with over nine years of experience. It brings repair, maintenance and upgrades to the customer's home, campsite or storage lot, from winterizations, appliance repairs and system troubleshooting to full roof replacements and interior renovations. It also handles hydraulic and electronic leveling systems, slide room repair, solar, awnings, and hitch and base plate installation, and offers winter watch inspections.",  "g": [
    "mobile tech"
-  ],  "base": "south yarmouth",  "areas": [],  "region": "Cape Cod",  "spec": null,  "reg": "cape-cod-ma",  "id": "biz-3ff0499eb2"
+  ],  "base": "south yarmouth",  "areas": [],  "region": "Cape Cod",  "spec": null,  "reg": "cape-cod-ma",  "seen": "Dec 2026",  "id": "biz-3ff0499eb2"
  },
  {  "n": "On-Site Mobile RV Repair",  "c": "Massachusetts and Rhode Island, MA",  "p": "(774) 219-3363",  "u": "https://on-sitemobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "On-Site Mobile RV Repair is a mobile RV repair service covering Massachusetts and Rhode Island, driving a fully equipped service vehicle to the customer's campsite, storage lot or driveway. It handles rooftop AC units, furnaces, heat pumps and thermostats, fresh water systems, water heaters, pumps, holding tanks and winterization, roof and leak repair, inverters, converters, batteries and 12V/120V troubleshooting, and RV appliance repair. It also does hitching and tow setup, including fifth wheel hitches and brake controller installation, and fiberglass and body work.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Massachusetts and Rhode Island",  "spec": null,  "reg": "southeastern-ma",  "id": "biz-f4ca3b1ef9"
+  ],  "base": null,  "areas": [],  "region": "Massachusetts and Rhode Island",  "spec": null,  "reg": "southeastern-ma",  "seen": "Dec 2026",  "id": "biz-f4ca3b1ef9"
  },
  {  "n": "Clean Slate RV Repair",  "c": "Carver, MA",  "p": "(508) 333-3302",  "u": "https://cleanslatervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Clean Slate RV Repair is a mobile RV repair business based in Carver, Massachusetts, bringing on-site service across the South Shore, South Coast and Cape Cod. It handles furnace repair and upgrades, water heater service, absorption refrigerator repair, A/C cleaning and replacement, roof sealing, RV plumbing repair, 12V and 120V electrical work, and slideout servicing and repair. It is based in Carver and covers Plymouth, Bristol and Barnstable counties including Middleborough, Bourne, New Bedford, Fall River, Yarmouth and Sandwich.",  "g": [
    "mobile tech"
@@ -34,11 +34,11 @@ window.RV_LISTINGS_MA = [
    "fall river",
    "yarmouth",
    "sandwich"
-  ],  "region": "South Shore, South Coast & Cape Cod",  "spec": null,  "reg": "southeastern-ma",  "id": "biz-d54e803251"
+  ],  "region": "South Shore, South Coast & Cape Cod",  "spec": null,  "reg": "southeastern-ma",  "seen": "Dec 2026",  "id": "biz-d54e803251"
  },
  {  "n": "Route 44 RV Collision Center",  "c": "Lakeville, MA",  "p": "(508) 946-6026",  "u": "https://www.route44rvcollision.com/repairs-n-services",  "t": "center",  "e": false,  "r": false,  "d": "Route 44 RV Collision Center in Lakeville, Massachusetts is an RV collision repair and RV services shop with large, well-lit service bays and a spray booth for body and paint work. RV services include oil changes, wheel balancing, brake work, air-conditioning services, windshield replacement, reconditioning, generator repair and winterizing. It offers free insurance estimates after a collision and licensed collision and fiberglass repair with paint matching.",  "g": [
    "service center"
-  ],  "base": "lakeville",  "areas": [],  "region": null,  "spec": null,  "reg": "southeastern-ma",  "id": "biz-8e7f4d1ea2"
+  ],  "base": "lakeville",  "areas": [],  "region": null,  "spec": null,  "reg": "southeastern-ma",  "seen": "Dec 2026",  "id": "biz-8e7f4d1ea2"
  },
  {  "n": "Majors RV",  "c": "Bourne, MA",  "p": "(508) 759-2833",  "u": "https://www.majorsrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Major's RV is an RV parts, accessories and service center on MacArthur Boulevard in Bourne that has operated since 1974. Master certified technicians service most makes and models, including Class A, B and C motorhomes, and the shop accepts most RV insurance and extended warranty service plans. Its showroom stocks manufacturer-specific and special-order parts, hitches, lights, covers, plumbing, HVAC, electrical, bath, awnings and generators.",  "g": [
    "service center",
@@ -111,7 +111,7 @@ window.RV_LISTINGS_MA = [
    "chicopee",
    "holyoke",
    "west springfield"
-  ],  "region": "Pioneer Valley / Western Massachusetts",  "spec": null,  "reg": "western-ma",  "id": "biz-c5e3717c99"
+  ],  "region": "Pioneer Valley / Western Massachusetts",  "spec": null,  "reg": "western-ma",  "seen": "Dec 2026",  "id": "biz-c5e3717c99"
  },
  {  "n": "Wandering Days Mobile RV Maintenance & Repair",  "c": "Haverhill, MA",  "p": "603-583-1584",  "u": "https://wanderingdaysmobilervmaintenance-repair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Wandering Days Mobile RV Maintenance & Repair is a mobile RV service owned and operated by Aaron Day, an NRVTA-trained certified mobile RV technician based in Haverhill, Massachusetts. The business lists repair and maintenance work on axles, bearings and drums, flooring, leaf springs, water heaters, air conditioners, generators, heaters, leveling systems, refrigerators, roofs, slides and winter preparation. It publishes a service fee, an hourly rate and a winterizing flat rate and travels to the customer's location.",  "g": [
    "mobile tech",

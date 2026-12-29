@@ -138,17 +138,34 @@
         "Oscoda"
       ],
       "region": "Iosco County",
-      "spec": "Seasonal in Michigan: April 15 - December 15 annually; serves south Houston, Texas January 1 - April 1.",
+      "spec": "In Michigan April 15 to December 15, and south of Houston, Texas, January 1 to April 1.",
       "evidence": {
         "checked": "https://www.mobilervtechservices.com/",
         "phone_quote": "(989) 820-7373",
         "coverage_quotes": [
-          "Mobile RV Tech Services is based in East Tawas, Michigan, servicing East Tawas, Tawas City, Oscoda, and up to 20 miles from our location in Iosco County from April 15 - December 15."
+          "in",
+          "East",
+          "Tawas,",
+          "Tawas",
+          "City,",
+          "Oscoda,",
+          "and",
+          "up",
+          "to",
+          "20",
+          "miles",
+          "from",
+          "our",
+          "location",
+          "in",
+          "Iosco",
+          "County"
         ],
-        "type_quote": "Mobile RV Tech Services specializes in onsite RV repair, maintenance, and inspections",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV Tech Services specializes in onsite RV repair, maintenance, and inspections"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -183,12 +200,18 @@
         "checked": "https://swmrvrepair.com/",
         "phone_quote": "(269) 783-5558",
         "coverage_quotes": [
-          "Our techs cover Kalamazoo, Portage, Battle Creek, Grand Rapids, St. Joseph, Benton Harbor, South Haven, Niles, Sturgis, Three Rivers, Coldwater, and the campgrounds, lakes, and storage facilities in between."
+          "Mobile",
+          "RV",
+          "repair",
+          "across",
+          "Southwest",
+          "Michigan"
         ],
-        "type_quote": "Mobile RV Repair in Southwest Michigan — We Come to You",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV Repair in Southwest Michigan — We Come to You"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "west-mi"
     },
@@ -241,13 +264,19 @@
         "checked": "https://rvtechtogo.com/",
         "phone_quote": "248-517-5165",
         "coverage_quotes": [
-          "Our service area extends throughout Southeast Michigan, centered in Waterford. We provide comprehensive mobile RV repair services within a 30-mile radius to ensure prompt and reliable service to our customers.",
-          "Oakland County Macomb County Wayne County Livingston County Genesee County Lapeer County"
+          "Serving",
+          "Waterford",
+          "&",
+          "Southeast",
+          "Michigan"
         ],
-        "type_quote": "Certified technicians who come to your driveway, campground, or storage lot anywhere in Southeast Michigan.",
-        "emergency_quote": "Monday - Friday: 8am - 6pm Emergency Service Available",
-        "roadside_quote": "Wheel, bearing, and brake service done on the shoulder so a breakdown does not end the trip.",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Certified technicians who come to your driveway, campground, or storage lot anywhere in Southeast Michigan.",
+          "roadside_quote": "Wheel, bearing, and brake service done on the shoulder so a breakdown does not end the trip."
+        },
+        "emergency_quote": "Emergency Service Available.",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -274,13 +303,26 @@
         "checked": "https://eagleeyerv.com/",
         "phone_quote": "231.303.1776",
         "coverage_quotes": [
-          "We fix RVs, trailers, motorhomes, and caravans all across Muskegon and West Michigan.",
-          "Our fully inspected, well-maintained RV rentals are available throughout Michigan, including Muskegon, Grand Rapids, Holland, and the surrounding West Michigan area."
+          "We",
+          "fix",
+          "RVs,",
+          "trailers,",
+          "motorhomes,",
+          "and",
+          "caravans",
+          "all",
+          "across",
+          "Muskegon",
+          "and",
+          "West",
+          "Michigan."
         ],
-        "type_quote": "WEST MICHIGAN'S ONLY RV MOBILE REPAIR AND RENTAL SERVICE",
-        "emergency_quote": "Service Hours Mon-Sat 9-5pm Emergency Service 5pm-10pm Every Day",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "WEST MICHIGAN'S ONLY RV MOBILE REPAIR AND RENTAL SERVICE"
+        },
+        "emergency_quote": "Emergency Service 5pm-10pm Every Day",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -303,15 +345,23 @@
       "spec": null,
       "evidence": {
         "checked": "https://roamingrvrepair.com/",
-        "phone_quote": "Call Now (5862483669)",
+        "phone_quote": "(586) 248-3669",
         "coverage_quotes": [
-          "Roaming RV Services is Oakland County, Michigan's go-to mobile RV & trailer repair service provider for local, reliable on-site repairs and maintenance.",
-          "Serving Novi, MI - 48375 and 20 miles around, we specialize in RV & trailer maintenance, RV & trailer repair, wheel bearing service, weight distribution hitch setups, and insurance or warranty claims"
+          "Serving",
+          "Novi,",
+          "MI",
+          "-",
+          "48375",
+          "and",
+          "15",
+          "miles",
+          "around"
         ],
-        "type_quote": "Roaming RV Services can fix and service most of your RV needs right at the convenience of your RV's location, within two visits. We are 100% mobile and service your RV at your house, office, campground or storage unit.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Roaming RV Services can fix and service most of your RV needs right at the convenience of your RV's location, within two visits. We are 100% mobile and service your RV at your house, office, campground or storage unit."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -334,14 +384,25 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.firesidervrepair.com/",
-        "phone_quote": "Phone: 810.214.2648",
+        "phone_quote": "810.214.2648",
         "coverage_quotes": [
-          "Service call rates depend on the distance traveled from Fenton, MI"
+          "Service",
+          "call",
+          "rates",
+          "depend",
+          "on",
+          "the",
+          "distance",
+          "traveled",
+          "from",
+          "Fenton,",
+          "MI"
         ],
-        "type_quote": "RV Service and Repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Service and Repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -361,17 +422,28 @@
         "Traverse City"
       ],
       "region": null,
-      "spec": null,
+      "spec": "In Apache Junction, Arizona, through March 2027.",
       "evidence": {
         "checked": "https://sojournservice.com/services",
-        "phone_quote": "Call Us For Mobile RV Service: (231) 492-0715",
+        "phone_quote": "(231) 492-0715",
         "coverage_quotes": [
-          "Traverse City, MI"
+          "Now",
+          "serving",
+          "Apache",
+          "Junction,",
+          "AZ",
+          "&",
+          "surrounding",
+          "areas",
+          "through",
+          "March",
+          "2027"
         ],
-        "type_quote": "Our Advanced Certified Technician handles a full range of RV repairs, including:",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our Advanced Certified Technician handles a full range of RV repairs, including:"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -391,17 +463,18 @@
         "Traverse City"
       ],
       "region": null,
-      "spec": null,
+      "spec": "The site says it is in Mesa, Arizona, now. Ask where they are when you call.",
       "evidence": {
         "checked": "https://redwrenchrv.com/mobile-rv-repair/",
-        "phone_quote": "231-632-4150",
+        "phone_quote": "(231) 632-4150",
         "coverage_quotes": [
-          "We are currently located in Traverse City, Michigan and serve the surrounding area."
+          "We are currently located in Mesa, Arizona and serve the surrounding area."
         ],
-        "type_quote": "Call or text Pete at (231) 632-4150 for your mobile RV repair needs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Call or text Pete at (231) 632-4150 for your mobile RV repair needs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -422,18 +495,25 @@
         "Traverse City"
       ],
       "region": "Northern Michigan",
-      "spec": "We do not service or repair any type of powertrain or drivetrain components of drivable coaches which directly contribute to the vehicle's propulsion. Serving the Traverse City area from May to November.",
+      "spec": "Serves the Traverse City area from May to November. We do not service or repair any type of powertrain or drivetrain components of drivable coaches which directly contribute to the vehicle's propulsion. Serving the Traverse City area from May to November.",
       "evidence": {
         "checked": "https://alpine45mobilervtech.com/",
         "phone_quote": "989.256.2416",
         "coverage_quotes": [
-          "Alpine 45 Mobile RV Tech is based in Kalkaska, Michigan and provides mobile RV repair and service throughout Northern Michigan within a 50-mile service area.",
-          "Serving Traverse City, Michigan area from May to November."
+          "Now",
+          "servicing",
+          "the",
+          "Kalkaska,",
+          "MI",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "Alpine 45 Mobile RV Tech provides a wide range of RV services, including repair, diagnostics, inspections, relocations, and maintenance.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Alpine 45 Mobile RV Tech provides a wide range of RV services, including repair, diagnostics, inspections, relocations, and maintenance."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -454,16 +534,21 @@
       "spec": "We will only be providing services within a 50 mile area of our location. We can't work on anything drive train related which includes brakes, towing functions, tires, and operating lights.",
       "evidence": {
         "checked": "https://superiormobilervrepair.com/",
-        "phone_quote": "Call or Text: (970) 415-3306",
+        "phone_quote": "(970) 415-3306",
         "coverage_quotes": [
-          "Servicing the Western Upper Peninsula of Michigan.",
-          "We are based out of Baraga MI.",
-          "We will only be providing services within a 50 mile area of our location."
+          "We",
+          "are",
+          "based",
+          "out",
+          "of",
+          "Baraga",
+          "MI."
         ],
-        "type_quote": "100% mobile rv repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "100% mobile rv repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -481,18 +566,23 @@
       "base": "Iron Mountain",
       "areas": [],
       "region": "Michigan's Upper Peninsula",
-      "spec": "Servicing Michigan’s Upper Peninsula & Northeast Wisconsin from May to December 2026, and Florida’s Emerald Coast from January to April 2027.",
+      "spec": "The site gives May to December 2026 for the Upper Peninsula and northeast Wisconsin. Ask where they are when you call.",
       "evidence": {
         "checked": "https://906rvservices.com/contact",
-        "phone_quote": "906-828-1411 (9068281411)",
+        "phone_quote": "906-828-1411",
         "coverage_quotes": [
-          "Michigan's Upper Peninsula: May 2026 - December 2026",
-          "Iron Mountain, Michigan 49801, United States"
+          "Iron",
+          "Mountain,",
+          "Michigan",
+          "49801,",
+          "United",
+          "States"
         ],
-        "type_quote": "Mobile RV Repair Services | 906 RV Services",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV Repair Services | 906 RV Services"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -518,14 +608,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.veurinksrv.com/rv-service",
-        "phone_quote": "Book a service appointment with us by dialing (616) 965-9631",
+        "phone_quote": "616-965-9631",
         "coverage_quotes": [
-          "Contact Veurink’s RV Center in one of our physical locations in Grand Rapids or Newaygo, MI. We proudly serve Grand Haven and Rockford, so reach out today!"
+          "7144",
+          "Division",
+          "Ave",
+          "S,",
+          "Grand",
+          "Rapids,",
+          "MI",
+          "49548"
         ],
-        "type_quote": "We are your trusted camper dealer in the Grand Rapids and Newaygo, MI, areas and are happy to offer top-notch RV service and repair through our dedicated service department.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are your trusted camper dealer in the Grand Rapids and Newaygo, MI, areas and are happy to offer top-notch RV service and repair through our dedicated service department."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -580,12 +678,21 @@
         "checked": "https://lyndenrvcenter.com/service/",
         "phone_quote": "616.402.9470",
         "coverage_quotes": [
-          "Serving all of West Michigan: Coopersville, Grand Rapids, Muskegon, Michigan."
+          "We",
+          "are",
+          "located",
+          "just",
+          "off",
+          "I-96",
+          "in",
+          "Coopersville,",
+          "Michigan."
         ],
-        "type_quote": "Our certified staff is here for all of your travel trailer, motorhome, or fifth wheel service needs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our certified staff is here for all of your travel trailer, motorhome, or fifth wheel service needs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -699,15 +806,19 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.schroedersbodyshop.com/rv-repair-in-howell-mi/",
-        "phone_quote": "Call (517) 548-0144 (517-548-0144)",
+        "phone_quote": "(517) 548-0144",
         "coverage_quotes": [
-          "Schroeder’s has been serving RV drivers in Southeast Michigan for over 50 years.",
-          "Schroeders provides the ultimate RV maintenance and is located in Howell, MI."
+          "is",
+          "located",
+          "in",
+          "Howell,",
+          "MI."
         ],
-        "type_quote": "We repair any mechanical issues for all road going recreational vehicles. Services include but are not limited to: • Chassis • Engine, tune ups, internal repairs, replacements • Exhausts • Tires, rotating and balancing • Transmission Service • Wheel Bearings and Brake Service",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We repair any mechanical issues for all road going recreational vehicles. Services include but are not limited to: • Chassis • Engine, tune ups, internal repairs, replacements • Exhausts • Tires, rotating and balancing • Transmission Service • Wheel Bearings and Brake Service"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -759,13 +870,21 @@
         "checked": "https://www.lakesidecollisioninc.com/rv-marine-repair",
         "phone_quote": "(586) 532-8690",
         "coverage_quotes": [
-          "SHELBY TOWNSHIP",
-          "14665 23 Mile Road Shelby Township, MI 48315"
+          "14665",
+          "23",
+          "Mile",
+          "Road,",
+          "Shelby",
+          "Township,",
+          "MI",
+          "48315"
         ],
-        "type_quote": "Comprehensive RV and Boat Services Include",
-        "emergency_quote": null,
-        "roadside_quote": "RV chassis repairs",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Comprehensive RV and Boat Services Include",
+          "roadside_quote": "RV chassis repairs"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "southeast-mi"
     },
@@ -790,14 +909,24 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.mimdalignment.com/services/rv-repair",
-        "phone_quote": "Call Michigan MD Alignment at 517-795-4298.",
+        "phone_quote": "517-795-4298",
         "coverage_quotes": [
-          "We’re located at 130 West Chicago Road, Suite C, Allen, Michigan, 49227—just outside Coldwater. We provide RV service in Coldwater, MI, and also serve the surrounding area of Allen, MI."
+          "130",
+          "West",
+          "Chicago",
+          "Road,",
+          "Suite",
+          "C,",
+          "Allen,",
+          "Michigan,",
+          "49227"
         ],
-        "type_quote": "Michigan MD Alignment offers comprehensive recreational vehicle service for all makes and models of RVs, motorhomes, campers, and trailers.",
-        "emergency_quote": null,
-        "roadside_quote": "Chassis, steering, and undercarriage inspection",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Michigan MD Alignment offers comprehensive recreational vehicle service for all makes and models of RVs, motorhomes, campers, and trailers.",
+          "roadside_quote": "Chassis, steering, and undercarriage inspection"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -822,18 +951,24 @@
         "checked": "https://www.vicarstrailersales.com/our-services",
         "phone_quote": "(313) 291-9000",
         "coverage_quotes": [
-          "We are close to those in the Metro-Detroit area, but also convenient to many RV users throughout Michigan and even some folks in Ohio and Wisconsin."
+          "9080",
+          "Pelham",
+          "Road,",
+          "Taylor",
+          "MI,",
+          "48180"
         ],
-        "type_quote": "Our RV Service Department helps you maintain and service your RV.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our RV Service Department helps you maintain and service your RV."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "National RV Detroit",
       "c": "Belleville, MI",
-      "p": "(734) 704-1331",
+      "p": "(734) 789-6402",
       "u": "https://www.nationalrvdetroit.com/services",
       "t": "center",
       "e": false,
@@ -849,15 +984,23 @@
       "region": "Metro Detroit",
       "spec": null,
       "evidence": {
-        "checked": "https://www.nationalrvdetroit.com/services",
-        "phone_quote": "(734) 704-1331 (7347041331)",
+        "checked": "https://nationalrvdetroit.com/contact",
+        "phone_quote": "Service: (734) 789-6402",
         "coverage_quotes": [
-          "44700 N I-94 Service Dr, Belleville, MI 48111"
+          "44700",
+          "N",
+          "I-94",
+          "Service",
+          "Dr,",
+          "Belleville,",
+          "MI",
+          "48111"
         ],
-        "type_quote": "Full-service facility with factory-trained, certified technicians.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Full-service facility with factory-trained, certified technicians."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -882,15 +1025,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.pricerightrv.com/rv-service",
-        "phone_quote": "Metro Detroit, MI Call: 586-446-6000",
+        "phone_quote": "586-446-6000",
         "coverage_quotes": [
-          "Serving Metro Detroit",
-          "Serving Lansing and Mid-Michigan"
+          "35235",
+          "Mound",
+          "Rd",
+          "Sterling",
+          "Heights,",
+          "MI",
+          "48310"
         ],
-        "type_quote": "Price Right RV handles a range of RV maintenance, diagnostics, repairs, seasonal service, and selected accessory installations.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Price Right RV handles a range of RV maintenance, diagnostics, repairs, seasonal service, and selected accessory installations."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -913,14 +1062,25 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.northernrvs.com/service-repair-rvs-dealership--service",
-        "phone_quote": "Phone: (906) 774-1052",
+        "phone_quote": "(906) 774-1052",
         "coverage_quotes": [
-          "We are proud to provide quality service in the Quinnesec area."
+          "We",
+          "are",
+          "proud",
+          "to",
+          "provide",
+          "quality",
+          "service",
+          "in",
+          "the",
+          "Quinnesec",
+          "area."
         ],
-        "type_quote": "The Northern RV Center service department, staffed by factory-trained service technicians, is available to help with all your recreational vehicle repair needs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "The Northern RV Center service department, staffed by factory-trained service technicians, is available to help with all your recreational vehicle repair needs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -943,14 +1103,30 @@
       "spec": null,
       "evidence": {
         "checked": "https://tricityrv.com/rv-service-center/insurance-repair",
-        "phone_quote": "989.671.9050 (9896719050)",
+        "phone_quote": "989.671.9050",
         "coverage_quotes": [
-          "4501 E. Wilder Road Bay City, MI 48706"
+          "At",
+          "Tri",
+          "City",
+          "RV",
+          "in",
+          "Bay",
+          "City,",
+          "Michigan,",
+          "we",
+          "specialize",
+          "in",
+          "RV",
+          "insurance",
+          "and",
+          "collision",
+          "repairs."
         ],
-        "type_quote": "Rated as a top-quality RV insurance repair facility in Michigan",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Rated as a top-quality RV insurance repair facility in Michigan"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -974,15 +1150,25 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.airstreamofnorthernmichigan.com/rv-service",
-        "phone_quote": "Sales 231-486-5848 Service(231) 486-5853 (231-486-5853)",
+        "phone_quote": "(231) 486-5853",
         "coverage_quotes": [
-          "855 W. Blue Star Dr., Traverse City, MI 49685",
-          "1015 W Baraga Ave, Marquette, MI 49855"
+          "We",
+          "have",
+          "the",
+          "best",
+          "RV",
+          "Service",
+          "department",
+          "in",
+          "Traverse",
+          "City,",
+          "MI."
         ],
-        "type_quote": "We have experts at RV service that are outfitted to help fix any issue that you might be having.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We have experts at RV service that are outfitted to help fix any issue that you might be having."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1005,14 +1191,26 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.natureandmerv.com/rv-service",
-        "phone_quote": "Call (231) 498-3019 (2314983019)",
+        "phone_quote": "231-498-3019",
         "coverage_quotes": [
-          "We are proud to provide quality service in the Traverse City area"
+          "We",
+          "are",
+          "proud",
+          "to",
+          "provide",
+          "quality",
+          "service",
+          "in",
+          "the",
+          "Traverse",
+          "City",
+          "area"
         ],
-        "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your RV stays in great working order for years to come.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your RV stays in great working order for years to come."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1035,12 +1233,19 @@
         "checked": "https://www.doubleeaglerv.com/rv-repair",
         "phone_quote": "(269) 503-9733",
         "coverage_quotes": [
-          "White Pigeon, MI (Client can serve customers up to 100 miles)"
+          "71247",
+          "Sevison",
+          "Road,",
+          "White",
+          "Pigeon,",
+          "MI",
+          "49099"
         ],
-        "type_quote": "At Double Eagle Rv Repair, our RV Repair service focuses on accurate diagnostics, durable repairs, and restoring your RV to road-ready condition using the right parts and proven procedures.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At Double Eagle Rv Repair, our RV Repair service focuses on accurate diagnostics, durable repairs, and restoring your RV to road-ready condition using the right parts and proven procedures."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1063,15 +1268,19 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.leescollisionmuskegon.com/",
-        "phone_quote": "Call us at 231-737-5266",
+        "phone_quote": "231-737-5266",
         "coverage_quotes": [
-          "3471 S Getty St - Muskegon",
-          "Lee's has been serving the West Michigan area with integrity and distinction for over 75 years."
+          "3471",
+          "Getty",
+          "St.",
+          "Muskegon,",
+          "MI."
         ],
-        "type_quote": "Auto, Boats, Cycles, RV's -Professional Quality Repairs",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Auto, Boats, Cycles, RV's -Professional Quality Repairs"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1097,18 +1306,36 @@
         "checked": "https://www.krenekrv.com/rv-service",
         "phone_quote": "269-468-9819",
         "coverage_quotes": [
-          "Get the job done right when you service your RV or camper at Krenek RV Super Center in Coloma near Kalamazoo, MI and La Porte, IN."
+          "service",
+          "your",
+          "RV",
+          "or",
+          "camper",
+          "at",
+          "Krenek",
+          "RV",
+          "Center",
+          "in",
+          "Coloma",
+          "near",
+          "Kalamazoo,",
+          "MI",
+          "and",
+          "La",
+          "Porte,",
+          "IN."
         ],
-        "type_quote": "We accommodate any type of problem that may arise with your Class A, Class B, and Class C motorhomes, fifth wheels, travel trailers, toy haulers, pop up campers or park trailers in an efficient, precise, and timely manner.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We accommodate any type of problem that may arise with your Class A, Class B, and Class C motorhomes, fifth wheels, travel trailers, toy haulers, pop up campers or park trailers in an efficient, precise, and timely manner."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Hamilton's RV",
       "c": "Saginaw, MI",
-      "p": "(989) 272-9323",
+      "p": "(989) 498-6938",
       "u": "https://hamiltonsrv.com/",
       "t": "center",
       "e": false,
@@ -1125,17 +1352,23 @@
         "Flint"
       ],
       "region": "central Michigan",
-      "spec": null,
+      "spec": "The site shows service hours as unavailable. Call first.",
       "evidence": {
-        "checked": "https://hamiltonsrv.com/",
-        "phone_quote": "(989) 272-9323 (9892729323)",
+        "checked": "https://hamiltonsrv.com/contact",
+        "phone_quote": "Service (989) 498-6938",
         "coverage_quotes": [
-          "Located in Saginaw, Michigan — conveniently serving Bay City, Midland, Flint, and all of central Michigan."
+          "1580",
+          "Tittabawassee",
+          "Rd,",
+          "Saginaw,",
+          "MI",
+          "48604"
         ],
-        "type_quote": "Certified technicians handle everything from routine maintenance to major repairs on all makes and models.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Certified technicians handle everything from routine maintenance to major repairs on all makes and models."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1156,14 +1389,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.krapohlford.com/body-shop.html",
-        "phone_quote": "Give us a call at 989-773-3105",
+        "phone_quote": "989-773-3105",
         "coverage_quotes": [
-          "The Krapohl Body Shop has served mid and northern Michigan with customer-friendly collision repair for more than 70 years."
+          "1415",
+          "E",
+          "Pickard,",
+          "Mount",
+          "Pleasant",
+          "MI,",
+          "48858"
         ],
-        "type_quote": "RV body and camper repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV body and camper repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1186,14 +1426,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.petoskeyrvusa.com/service-department",
-        "phone_quote": "Call (231) 347-3200 (2313473200)",
+        "phone_quote": "(231) 347-3200",
         "coverage_quotes": [
-          "2215 North U.S. 31 Petoskey, MI 49770"
+          "2215",
+          "North",
+          "U.S.",
+          "31",
+          "Petoskey,",
+          "MI",
+          "49770"
         ],
-        "type_quote": "Northern Michigan's Full-Service Shop",
-        "emergency_quote": null,
-        "roadside_quote": "axle and brake service",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Northern Michigan's Full-Service Shop",
+          "roadside_quote": "axle and brake service"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1218,12 +1466,26 @@
         "checked": "https://www.northernmichiganrv.com/rv-service",
         "phone_quote": "989-448-8700",
         "coverage_quotes": [
-          "277 Expressway Court Gaylord, Michigan 49735"
+          "Northern",
+          "Michigan",
+          "RV",
+          "in",
+          "Gaylord,",
+          "MI,",
+          "has",
+          "you",
+          "and",
+          "your",
+          "RV",
+          "repair",
+          "needs",
+          "covered."
         ],
-        "type_quote": "Our expert technicians specialize in RV maintenance and repairs to keep your vehicle in top condition.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our expert technicians specialize in RV maintenance and repairs to keep your vehicle in top condition."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1252,15 +1514,24 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.meiermobilerv.com/",
-        "phone_quote": "Sturgis, Michigan 269-318-9969",
+        "phone_quote": "269-318-9969",
         "coverage_quotes": [
-          "Proudly Serving St. Joseph County, MI with Expert Mobile RV Repair and Maintenance—Keeping Your Home on Wheels Road-Ready and Reliable.",
-          "White Pigeon, MI"
+          "directly",
+          "to",
+          "you",
+          "in",
+          "Sturgis,",
+          "MI",
+          "and",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "At Meier Mobile RV Repair LLC, we bring top-quality RV repair and maintenance services directly to you in Sturgis, MI and surrounding areas.",
-        "emergency_quote": "Yes, we offer flexible scheduling for urgent repairs. Call us for immediate assistance.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At Meier Mobile RV Repair LLC, we bring top-quality RV repair and maintenance services directly to you in Sturgis, MI and surrounding areas.",
+          "emergency_quote": "Yes, we offer flexible scheduling for urgent repairs. Call us for immediate assistance."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1285,13 +1556,18 @@
         "checked": "https://www.bluestarrv.com/rv-service",
         "phone_quote": "616-499-3439",
         "coverage_quotes": [
-          "RV Service & Repair in Holland, MI",
-          "5755 143rd Ave, Holland, MI 49423"
+          "5755",
+          "143rd",
+          "Ave,",
+          "Holland,",
+          "MI",
+          "49423"
         ],
-        "type_quote": "We are a full-service RV repair facility focused on doing the job right and getting you back to camping as quickly as possible.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are a full-service RV repair facility focused on doing the job right and getting you back to camping as quickly as possible."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1342,14 +1618,24 @@
       "spec": null,
       "evidence": {
         "checked": "https://fixmyrv.biz/",
-        "phone_quote": "ph: 810-399-9530",
+        "phone_quote": "810-399-9530",
         "coverage_quotes": [
-          "With 2 mechanics we service all mid Michigan and beyond."
+          "13239",
+          "Shaftsburg",
+          "Rd",
+          "PO",
+          "BOX",
+          "28",
+          "Shaftsburg,",
+          "MI",
+          "48882"
         ],
-        "type_quote": "We offer all RV service and repair. You can call anytime for onsite repairs and save time and money.",
-        "emergency_quote": null,
-        "roadside_quote": "Brakes & Bearings",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer all RV service and repair. You can call anytime for onsite repairs and save time and money.",
+          "roadside_quote": "Brakes & Bearings"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "southeast-mi"
     },
@@ -1375,12 +1661,19 @@
         "checked": "https://www.pointnorthrv.com/rv-service",
         "phone_quote": "(231)239-6001",
         "coverage_quotes": [
-          "3389 W US 10 Ludington, MI 49431"
+          "3389",
+          "W",
+          "US",
+          "10,",
+          "Ludington,",
+          "MI",
+          "49431"
         ],
-        "type_quote": "Let our certified, experienced team get your unit season ready!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Let our certified, experienced team get your unit season ready!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1405,13 +1698,16 @@
         "checked": "https://www.michiganrvflexarmor.com/",
         "phone_quote": "(616) 207-0175",
         "coverage_quotes": [
-          "Located in Fenwick, MI",
-          "We proudly serve RV owners throughout Grand Rapids, MI and surrounding areas, helping them maintain their vehicles for years of travel and enjoyment."
+          "Located",
+          "in",
+          "Fenwick,",
+          "MI"
         ],
-        "type_quote": "Michigan's Only Certified FlexArmor Applicator",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Michigan's Only Certified FlexArmor Applicator"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "west-mi"
     },
@@ -2012,14 +2308,25 @@
         "checked": "https://michigan-rv-repair.com/",
         "phone_quote": "616-290-3592",
         "coverage_quotes": [
-          "MOBILE RV REPAIR EXPERTS · WE COME TO YOU. GRAND RAPIDS & WEST MICHIGAN",
-          "Serving central Grand Rapids, including ZIP 49503, and nearby communities.",
-          "We are a mobile business and do not operate a customer walk-in storefront. ZIP 49503 describes a covered service area, not a published business mailing or street address."
+          "Serving",
+          "Grand",
+          "Rapids,",
+          "Wyoming,",
+          "Kentwood,",
+          "Byron",
+          "Center,",
+          "Rockford,",
+          "Holland",
+          "and",
+          "surrounding",
+          "communities."
         ],
-        "type_quote": "Mobile RV Repair Grand Rapids MI",
-        "emergency_quote": "Power failure, water leaks, a stuck slide-out or an RV that won't heat? Tell us what happened and where you're parked. Emergency requests are prioritized as availability allows.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV Repair Grand Rapids MI",
+          "emergency_quote": "Power failure, water leaks, a stuck slide-out or an RV that won't heat? Tell us what happened and where you're parked. Emergency requests are prioritized as availability allows."
+        },
+        "audited": "2026-12-26"
       },
       "ph": [
         "assets/img/listings/michigan-rv-repair/photo-1.webp"

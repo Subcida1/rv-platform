@@ -72,14 +72,24 @@
       "spec": null,
       "evidence": {
         "checked": "https://kansasrvcenter.com/contact-us",
-        "phone_quote": "Service: 800-835-0676 (8008350676) Parts: 620-431-2088 (6204312088)",
+        "phone_quote": "800-835-0676",
         "coverage_quotes": [
-          "3939 South Ross Lane, Chanute, Kansas 66720, United States"
+          "Kansas",
+          "RV",
+          "Service",
+          "offers",
+          "top-notch",
+          "RV",
+          "repair",
+          "services",
+          "in",
+          "Chanute."
         ],
-        "type_quote": "Kansas RV Service Center",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Kansas RV Service Center"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -105,12 +115,17 @@
         "checked": "https://www.hartsrvcenter.com/",
         "phone_quote": "(785) 260-7799",
         "coverage_quotes": [
-          "Serving the Topeka Area"
+          "Serving",
+          "the",
+          "Topeka",
+          "Area"
         ],
-        "type_quote": "From tires to brakes, engines to interiors, inspections to sales, Harts RV Center in Topeka has you covered.",
-        "emergency_quote": null,
-        "roadside_quote": "Transmission, engine and filter service",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "From tires to brakes, engines to interiors, inspections to sales, Harts RV Center in Topeka has you covered.",
+          "roadside_quote": "Transmission, engine and filter service"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -133,12 +148,26 @@
         "checked": "https://heartlandrvinc.com/",
         "phone_quote": "(913) 845-3154",
         "coverage_quotes": [
-          "We are based in Leavenworth county serving Douglas, Jefferson, Leavenworth, Johnson, and Wyandotte counties."
+          "We",
+          "are",
+          "based",
+          "in",
+          "Leavenworth",
+          "county",
+          "serving",
+          "Douglas,",
+          "Jefferson,",
+          "Leavenworth,",
+          "Johnson,",
+          "and",
+          "Wyandotte",
+          "counties."
         ],
-        "type_quote": "We are a mobile repair service",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are a mobile repair service"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -168,12 +197,24 @@
         "checked": "https://theguysrv.com/",
         "phone_quote": "(316) 469-9840",
         "coverage_quotes": [
-          "Based in Sylvia, KS, The Guys RV provides reliable mobile RV repairs throughout Hutchinson, Wichita, Great Bend, McPherson, and Pratt. We happily travel to campgrounds, homes, and roadside locations within a 100-mile radius."
+          "Based",
+          "in",
+          "Sylvia,",
+          "KS",
+          "throughout",
+          "Hutchinson,",
+          "Wichita,",
+          "Great",
+          "Bend,",
+          "McPherson,",
+          "and",
+          "Pratt"
         ],
-        "type_quote": "Our mobile RV technicians will come directly to your location, assess the problem, and create a customized solution to get your RV operating smoothly again.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our mobile RV technicians will come directly to your location, assess the problem, and create a customized solution to get your RV operating smoothly again."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -197,12 +238,19 @@
         "checked": "https://www.mobilervserviceks.com/",
         "phone_quote": "785-748-1444",
         "coverage_quotes": [
-          "We offer 24 hour emergency service in Wyandotte, Johnson, Shawnee, Leavenworth, Douglas, Jefferson and Atchison counties."
+          "Po",
+          "box",
+          "211",
+          "Basehor,",
+          "Ks",
+          "66007"
         ],
-        "type_quote": "MOBILE RV REPAIR YOU CAN TRUST",
+        "licence": null,
+        "earlier": {
+          "type_quote": "MOBILE RV REPAIR YOU CAN TRUST"
+        },
         "emergency_quote": "We offer 24 hour emergency service in Wyandotte, Johnson, Shawnee, Leavenworth, Douglas, Jefferson and Atchison counties.",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -227,12 +275,27 @@
         "checked": "https://rvrepairmd.com/",
         "phone_quote": "785-764-4928",
         "coverage_quotes": [
-          "We offer our services In the Lawrence, Ks area and while traveling about the US."
+          "We",
+          "offer",
+          "our",
+          "services",
+          "In",
+          "the",
+          "Lawrence,",
+          "Ks",
+          "area",
+          "and",
+          "while",
+          "traveling",
+          "about",
+          "the",
+          "US."
         ],
-        "type_quote": "we now offer Mobile RV Tech Services for most of your RV repair needs",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "we now offer Mobile RV Tech Services for most of your RV repair needs"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -286,12 +349,26 @@
         "checked": "https://www.brandonsrvrepairplus.com/",
         "phone_quote": "1 (785) 925-5833",
         "coverage_quotes": [
-          "Based in Carbondale, KS, I travel to surrounding areas to your home or campground."
+          "Based",
+          "in",
+          "Carbondale,",
+          "KS,",
+          "I",
+          "travel",
+          "to",
+          "surrounding",
+          "areas",
+          "to",
+          "your",
+          "home",
+          "or",
+          "campground."
         ],
-        "type_quote": "Brandon's RV Repair Plus offers mobile repair for your home or RV",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Brandon's RV Repair Plus offers mobile repair for your home or RV"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -320,13 +397,22 @@
         "checked": "https://www.nollerservicecenter.com/rv-service-and-commercial-collision-in-topeka-ks",
         "phone_quote": "(785) 435-8761",
         "coverage_quotes": [
-          "The Noller RV Service & Commercial Collision location is ideal for those in:",
-          "And all of Northeast Kansas!"
+          "expert",
+          "RV",
+          "service",
+          "and",
+          "commercial",
+          "collision",
+          "repair",
+          "in",
+          "Topeka,",
+          "KS."
         ],
-        "type_quote": "From body and collision repair to custom paint and structural work, we have the tools and training to bring your vehicle back to life.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "From body and collision repair to custom paint and structural work, we have the tools and training to bring your vehicle back to life."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -352,12 +438,27 @@
         "checked": "https://centralbody.com/shawnee-ks-rv-repair/",
         "phone_quote": "(913) 444-2318",
         "coverage_quotes": [
-          "Our new Shawnee shop is conveniently located at 24105 W 43rd St, just off Shawnee Mission Parkway."
+          "Central",
+          "Body",
+          "is",
+          "proud",
+          "to",
+          "announce",
+          "the",
+          "opening",
+          "of",
+          "our",
+          "new",
+          "location",
+          "in",
+          "Shawnee,",
+          "Kansas!"
         ],
-        "type_quote": "We specialize in collision repair, fiberglass repair, painting, roof resealing, tire replacement, battery replacement, oil changes, generator service, light electrical repairs, trailer bearing re-packing and replacement, trailer brake repair and service, camper and RV roof a/c replacement, camper and RV slide-out repair and much more.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in collision repair, fiberglass repair, painting, roof resealing, tire replacement, battery replacement, oil changes, generator service, light electrical repairs, trailer bearing re-packing and replacement, trailer brake repair and service, camper and RV roof a/c replacement, camper and RV slide-out repair and much more."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -388,13 +489,19 @@
         "checked": "https://www.icscollisioncenter.com/rv-and-tour-bus",
         "phone_quote": "316-217-8115",
         "coverage_quotes": [
-          "Areas Serviced",
-          "Derby, Andover, Goddard, Haysville, Mulvane & Wichita"
+          "920",
+          "N",
+          "River",
+          "St.",
+          "Derby,",
+          "KS",
+          "67037"
         ],
-        "type_quote": "At ICS Collision Center, we specialize in restoring RVs, motorhomes, and buses to their prime condition following accidents, no matter the extent of the damage.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At ICS Collision Center, we specialize in restoring RVs, motorhomes, and buses to their prime condition following accidents, no matter the extent of the damage."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -420,12 +527,21 @@
         "checked": "https://www.lorensonind.com/repair-and-major-body-work",
         "phone_quote": "(785) 823-6036",
         "coverage_quotes": [
-          "RV Insurance Repairs & Body Work in Salina, KS"
+          "RV",
+          "Insurance",
+          "Repairs",
+          "&",
+          "Body",
+          "Work",
+          "in",
+          "Salina,",
+          "KS"
         ],
-        "type_quote": "We specialize in major body repairs, roof replacements, and complete restorations that ensure your vehicle returns to its former glory.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in major body repairs, roof replacements, and complete restorations that ensure your vehicle returns to its former glory."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -451,12 +567,20 @@
         "checked": "https://www.shoemakercollision.com/rv-repair-service",
         "phone_quote": "913-592-0095",
         "coverage_quotes": [
-          "We are Kansas City's premier auto collision and paint repair center, serving customers in a nine-county area including Anderson, Franklin, Miami, Douglas, Johnson, Leavenworth, and Wyandotte counties in Kansas, and Jackson and Cass counties in Missouri."
+          "19022",
+          "N",
+          "Madison",
+          "street",
+          "Spring",
+          "Hill,",
+          "KS",
+          "66083"
         ],
-        "type_quote": "We're also your one-stop shop for RV collision repair, handling everything from body damage to glass replacement and tinting.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We're also your one-stop shop for RV collision repair, handling everything from body damage to glass replacement and tinting."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -483,12 +607,23 @@
         "checked": "https://faithfulrv.com/",
         "phone_quote": "(913) 717-8444",
         "coverage_quotes": [
-          "Welcome to Faithful RV, your dependable, mobile RV repair service based in Kansas City."
+          "14100",
+          "Santa",
+          "Fe",
+          "Trail",
+          "Dr",
+          "Suite",
+          "108",
+          "Lenexa,",
+          "KS",
+          "66215"
         ],
-        "type_quote": "We specialize in the following RV repair services:",
-        "emergency_quote": "We also provide emergency services beyond our regular 7-5 hours from Monday to Friday.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in the following RV repair services:"
+        },
+        "emergency_quote": "After-hours emergency service is available upon request.",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -522,15 +657,30 @@
         "checked": "https://247mobilervrepair.godaddysites.com/",
         "phone_quote": "785-521-8730",
         "coverage_quotes": [
-          "Lenexa, KS, USA",
-          "Topeka, KS, USA",
-          "Lawrence, KS, USA",
-          "And all other surrounding areas!"
+          "Lenexa,",
+          "KS,",
+          "USA",
+          "Topeka,",
+          "KS,",
+          "USA",
+          "Lawrence,",
+          "KS,",
+          "USA",
+          "Kansas",
+          "City,",
+          "KS,",
+          "USA",
+          "And",
+          "all",
+          "other",
+          "surrounding",
+          "areas!"
         ],
-        "type_quote": "We are a full service mobile Rv repair shop",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are a full service mobile Rv repair shop"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -556,14 +706,21 @@
         "checked": "https://salinarv.com/",
         "phone_quote": "(785) 515-2110",
         "coverage_quotes": [
-          "1100 W. Grand Ave.",
-          "Building E",
-          "Salina, KS 67401"
+          "1100",
+          "W.",
+          "Grand",
+          "Ave.",
+          "Building",
+          "E",
+          "Salina,",
+          "KS",
+          "67401"
         ],
-        "type_quote": "Complete RV Service and Specialty RV Body Shop!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Complete RV Service and Specialty RV Body Shop!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -592,13 +749,29 @@
         "checked": "https://www.4seasonsrv.com/rv-service",
         "phone_quote": "785-598-2221",
         "coverage_quotes": [
-          "We proudly serve campers from Abilene, Wichita, Andover, Salina, Junction City, and surrounding communities throughout Central Kansas.",
-          "2502 Mink Rd Abilene, KS 67410 (Exit 281 on I-70)"
+          "We",
+          "proudly",
+          "serve",
+          "campers",
+          "from",
+          "Abilene,",
+          "Wichita,",
+          "Andover,",
+          "Salina,",
+          "Junction",
+          "City,",
+          "and",
+          "surrounding",
+          "communities",
+          "throughout",
+          "Central",
+          "Kansas."
         ],
-        "type_quote": "Keep your RV ready for every journey with professional RV service and repair from Four Seasons RV.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Keep your RV ready for every journey with professional RV service and repair from Four Seasons RV."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -623,13 +796,22 @@
         "checked": "https://rvpartsks.com/",
         "phone_quote": "620-663-5077",
         "coverage_quotes": [
-          "Discount RV Parts and Service is located in Hutchinson, KS and has been at this location for 35 years.",
-          "Discount RV Parts and Service 1000 Scott Blvd. Hutchinson, KS 67501"
+          "Discount",
+          "RV",
+          "Parts",
+          "and",
+          "Service",
+          "is",
+          "located",
+          "in",
+          "Hutchinson,",
+          "KS"
         ],
-        "type_quote": "We specialize in the sale of parts and service for RVs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in the sale of parts and service for RVs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -654,12 +836,22 @@
         "checked": "https://www.americanagandauto.com/commercial-rv-repair",
         "phone_quote": "(785) 545-3266",
         "coverage_quotes": [
-          "American AG & Auto, LLC (American AG & Auto), 612 N Center St Glen Elder, KS 67446 USA"
+          "612",
+          "N",
+          "Center",
+          "St",
+          "Glen",
+          "Elder,",
+          "KS",
+          "67446"
         ],
-        "type_quote": "Chassis repair and maintenance for engines, transmissions, brakes, suspension, and tires.",
-        "emergency_quote": "Emergency Repairs: Have an issue while traveling? Count on our team to get you back on the road quickly and safely.",
-        "roadside_quote": "Chassis repair and maintenance for engines, transmissions, brakes, suspension, and tires.",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Chassis repair and maintenance for engines, transmissions, brakes, suspension, and tires.",
+          "emergency_quote": "Emergency Repairs: Have an issue while traveling? Count on our team to get you back on the road quickly and safely.",
+          "roadside_quote": "Chassis repair and maintenance for engines, transmissions, brakes, suspension, and tires."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -684,12 +876,19 @@
         "checked": "https://www.toppersplusks.com/RV/RV-Service",
         "phone_quote": "(316) 942-2864",
         "coverage_quotes": [
-          "333 N West St. Wichita, KS 67203"
+          "333",
+          "N",
+          "West",
+          "St.",
+          "Wichita,",
+          "KS",
+          "67203"
         ],
-        "type_quote": "We specialize in top-notch RV air conditioner repair and replacement services to keep you comfortable no matter where your travels take you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in top-notch RV air conditioner repair and replacement services to keep you comfortable no matter where your travels take you."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -714,13 +913,30 @@
         "checked": "https://www.brogdenrv.com/",
         "phone_quote": "620-765-4483",
         "coverage_quotes": [
-          "411 East Fulton Street, Garden City, KS 67846",
-          "we're proud to be a leading destination in Western Kansas for new and used RVs"
+          "Conveniently",
+          "located",
+          "in",
+          "Garden",
+          "City,",
+          "we’re",
+          "just",
+          "a",
+          "short",
+          "drive",
+          "from",
+          "Dodge",
+          "City,",
+          "Hays,",
+          "and",
+          "even",
+          "Colorado",
+          "Springs."
         ],
-        "type_quote": "Service",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Service"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -745,12 +961,22 @@
         "checked": "https://www.gridlinerv.com/",
         "phone_quote": "785-410-3377",
         "coverage_quotes": [
-          "Junction City, Kansas & Surrounding Areas, Located Near Milford Lake"
+          "Junction",
+          "City,",
+          "Kansas",
+          "&",
+          "Surrounding",
+          "Areas,",
+          "Located",
+          "Near",
+          "Milford",
+          "Lake"
         ],
-        "type_quote": "We provide preventative maintenance, diagnostics, and cost effective Inspections and Repairs on RV Air Conditioners, Furnaces, Water Heaters, Refrigerators, Generators, Solar, and many more.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We provide preventative maintenance, diagnostics, and cost effective Inspections and Repairs on RV Air Conditioners, Furnaces, Water Heaters, Refrigerators, Generators, Solar, and many more."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -775,12 +1001,20 @@
         "checked": "https://www.azmobilerv.com/",
         "phone_quote": "(913) 294-2733",
         "coverage_quotes": [
-          "32747 Lone Star Rd, Paola, KS, 66071"
+          "32747",
+          "Lone",
+          "Star",
+          "Rd,",
+          "Paola,",
+          "KS",
+          "66071,",
+          "USA"
         ],
-        "type_quote": "We employ RVIA certified technicians, in fully stocked service vehicles, ready to be dispatched to your location for any kind of service.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We employ RVIA certified technicians, in fully stocked service vehicles, ready to be dispatched to your location for any kind of service."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -838,14 +1072,19 @@
         "checked": "https://rvroof.com/locations/junction-city-new-horizon-rv-corp/",
         "phone_quote": "(785) 434-9847",
         "coverage_quotes": [
-          "Address: 2401 Lacy Drive",
-          "Junction City,",
-          "Our Junction City location proudly serves RV owners in Manhattan, KS, Fort Riley, KS, Abilene, KS, and throughout Central Kansas."
+          "2401",
+          "Lacy",
+          "Drive,",
+          "Junction",
+          "City,",
+          "Kansas",
+          "66441"
         ],
-        "type_quote": "We offer a full range of RV roofing solutions, including:",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer a full range of RV roofing solutions, including:"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -870,13 +1109,17 @@
         "checked": "http://bearscamperandrvservices.com/",
         "phone_quote": "316-881-2702",
         "coverage_quotes": [
-          "2771 SE Hwy 54",
-          "El Dorado, KS 67042"
+          "Thank",
+          "you",
+          "Kansas",
+          "area",
+          "campers."
         ],
-        "type_quote": "Trust the experts at Bears Camper and RV Service LLC to provide top-quality repair services at an affordable price.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Trust the experts at Bears Camper and RV Service LLC to provide top-quality repair services at an affordable price."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -899,14 +1142,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://lolrvkc.com/rv-service-maintenance-and-repair-kansas-city/",
-        "phone_quote": "+1 (785) 224-7279",
+        "phone_quote": "(785) 224-7279",
         "coverage_quotes": [
-          "Trust us for prompt and efficient RV Mobile Repair in Kansas City."
+          "At",
+          "LOL",
+          "RV",
+          "in",
+          "Kansas",
+          "City"
         ],
-        "type_quote": "we offer reliable RV Mobile Repair services, bringing our expertise right to your doorstep",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "we offer reliable RV Mobile Repair services, bringing our expertise right to your doorstep"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -933,13 +1182,22 @@
         "checked": "https://www.bluecompassrv.com/locations/kansas/park-city/service",
         "phone_quote": "(316) 358-0008",
         "coverage_quotes": [
-          "8550 N Hartman Arena Drive, Park City, KS 67147",
-          "We're open Monday through Saturday. Call us at (316) 358-0008 or stop by Hartman Arena Drive and we'll get you on the schedule."
+          "8550",
+          "N",
+          "Hartman",
+          "Arena",
+          "Drive,",
+          "Park",
+          "City,",
+          "KS",
+          "67147"
         ],
-        "type_quote": "Expert RV Service & Repair in Park City, Kansas",
-        "emergency_quote": null,
-        "roadside_quote": "Expert diagnostics and repairs for all RV engine types and transmission systems.",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Expert RV Service & Repair in Park City, Kansas",
+          "roadside_quote": "Expert diagnostics and repairs for all RV engine types and transmission systems."
+        },
+        "audited": "2026-12-26"
       }
     }
   ]

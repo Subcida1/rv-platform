@@ -4,13 +4,13 @@
 window.RV_LISTINGS_WI = [
  {  "n": "Elite RV",  "c": "Central Wisconsin, WI",  "p": "(920) 979-2313",  "u": "https://www.elitervwi.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Elite RV describes itself as Central Wisconsin's premiere on-location camper repair service, with over 10 years of experience in camper repair and service. It works on travel trailers, park models, fifth wheels, toy haulers and RVs, and offers RV roof repair and replacement as well as custom repair, done on-site or in its shop when larger projects require it. It states that it provides professional mobile RV repairs, maintenance and inspections throughout central Wisconsin.",  "g": [
    "mobile tech"
-  ],  "base": null,  "areas": [],  "region": "Central Wisconsin",  "spec": null,  "reg": "central-wi",  "id": "biz-ed0665fa9f"
+  ],  "base": null,  "areas": [],  "region": "Central Wisconsin",  "spec": null,  "reg": "central-wi",  "seen": "Dec 2026",  "id": "biz-ed0665fa9f"
  },
  {  "n": "On Scene RV Service Llc",  "c": "Egg Harbor, WI",  "p": "1-888-606-7301",  "u": "https://www.onscenerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "On Scene RV Service LLC is a mobile RV service based in Egg Harbor that serves Door County and northeastern Kewaunee County, Wisconsin. It services and repairs fifth wheels, travel trailers, toy haulers and pop up campers, and can also repair and service non-motorized parts of motorhomes. It offers preventative maintenance, mobile RV washing and RV orientation walk-throughs, and says it is certified through the National RV Training Academy.",  "g": [
    "mobile tech"
   ],  "base": "egg harbor",  "areas": [
    "egg harbor"
-  ],  "region": "Door County",  "spec": null,  "reg": "northwoods-wi",  "id": "biz-aa9c9274b8"
+  ],  "region": "Door County",  "spec": "In Apache Junction, Arizona, now. Ask about Wisconsin dates when you call.",  "reg": "northwoods-wi",  "seen": "Dec 2026",  "id": "biz-aa9c9274b8"
  },
  {  "n": "Mobile Mike's RV Service & Repair",  "c": "Central/Southern Wisconsin, WI",  "p": "(608) 494-0516",  "u": "https://www.mobilemikesllc.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile Mike's RV Service & Repair is a family-owned mobile RV service whose certified technicians travel to the customer, with a service area it lists across central and southern Wisconsin. Its listed communities include Baraboo, Portage, Wisconsin Dells, Mauston, Montello, Nekoosa and Wautoma, among many others. It says it is fully insured and a BBB Accredited Business, and asks customers to call or text.",  "g": [
    "mobile tech"
@@ -25,66 +25,66 @@ window.RV_LISTINGS_WI = [
   ],  "region": "central/southern Wisconsin",  "spec": null,  "reg": [
    "central-wi",
    "south-central-wi"
-  ],  "id": "biz-7ad4b11a61"
+  ],  "seen": "Dec 2026",  "id": "biz-7ad4b11a61"
  },
  {  "n": "Mobile RV Rescue",  "c": "New Richmond, WI",  "p": "715-203-5102",  "u": "https://www.mobilervrescue.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV Rescue provides professional on-site RV repair and inspection services for travel trailers, fifth wheels and motorhomes, with no towing and no shop drop-offs. It operates primarily in Western Wisconsin and Eastern Minnesota from April to December, and seasonally in Apache Junction, Arizona from January to March. Services include electrical and battery systems, air conditioners and furnaces, plumbing and water heaters, slideouts and awnings, and solar consultations and installations.",  "g": [
    "mobile tech"
   ],  "base": "new richmond",  "areas": [
    "new richmond"
-  ],  "region": "Western Wisconsin & Eastern Minnesota",  "spec": null,  "reg": "west-wi",  "id": "biz-cc01d3fc88"
+  ],  "region": "Western Wisconsin & Eastern Minnesota",  "spec": "In Wisconsin April to December, and in Apache Junction, Arizona, January to March.",  "reg": "west-wi",  "seen": "Dec 2026",  "id": "biz-cc01d3fc88"
  },
  {  "n": "Integrity 1st RV Service",  "c": "Madison, WI",  "p": "(608) 925-2076",  "u": "https://integrity1strvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Integrity 1st RV Service is a veteran-owned mobile RV repair business that serves the greater Madison area. It brings the technician to the customer's home or campsite and offers testing, cleaning, repairs and replacement of A/C, furnace, generator, water heater, plumbing, leveling and stabilization systems, refrigeration and awnings, plus winterization and de-winterization. It works on Class A, B and C motorhomes, fifth wheels, travel trailers and horse trailers with living quarters.",  "g": [
    "mobile tech"
   ],  "base": null,  "areas": [
    "madison"
-  ],  "region": "greater Madison area",  "spec": null,  "reg": "south-central-wi",  "id": "biz-b1533f1ec6"
+  ],  "region": "greater Madison area",  "spec": null,  "reg": "south-central-wi",  "seen": "Dec 2026",  "id": "biz-b1533f1ec6"
  },
  {  "n": "Amundson RV Onsite Service and Repair",  "c": "Menomonie, WI",  "p": "715-556-9669",  "u": "https://amundsonrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Amundson RV Onsite Service and Repair provides on-site RV repair and service in Northwestern Wisconsin, working at the customer's home or campground. It lists repairs for leaks and sealant, LP systems, AC, refrigeration, furnace, water heater, roof inspection and sealing, roof replacements, electrical, plumbing and slide outs. It says it is an authorized service center for brands including Dometic, Coleman, Suburban, Solera, LCI, Norcold, Carefree, Atwood, Schwintek slides and Power Gear.",  "g": [
    "mobile tech"
   ],  "base": "menomonie",  "areas": [
    "menomonie"
-  ],  "region": "Northwestern Wisconsin",  "spec": "We are not able to transport campers from one campground to another.",  "reg": "west-wi",  "id": "biz-44314100d0"
+  ],  "region": "Northwestern Wisconsin",  "spec": "We are not able to transport campers from one campground to another.",  "reg": "west-wi",  "seen": "Dec 2026",  "id": "biz-44314100d0"
  },
  {  "n": "White Dogs RV Service",  "c": "Washburn, WI",  "p": "715-979-1204",  "u": "https://whitedogs.us/",  "t": "mobile",  "e": false,  "r": false,  "d": "White Dogs RV Service is a mobile RV service based in Washburn, Wisconsin, offering maintenance and repair, walk-throughs and education, consultations and RV inspections. It is run by Jim Park, who holds Certified NRVIA RV Inspector and Certified RVTAA RV Technician credentials. The site lists maintenance and repair among its services and notes the technician is an Aqua-Hot Service Technician.",  "g": [
    "mobile tech"
   ],  "base": "washburn",  "areas": [
    "washburn"
-  ],  "region": null,  "spec": null,  "reg": "northwoods-wi",  "id": "biz-c2dba90bf6"
+  ],  "region": null,  "spec": null,  "reg": "northwoods-wi",  "seen": "Dec 2026",  "id": "biz-c2dba90bf6"
  },
  {  "n": "Circle B RV and Trailer",  "c": "West Bend, WI",  "p": "262-208-5112",  "u": "https://www.circlebrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Circle B RV and Trailer, formerly The RV Guy LLC, is a family-owned RV and trailer repair business in West Bend serving southeastern Wisconsin. It offers in-shop services year round as well as mobile services, and lists roof maintenance and replacements, storm and accident repairs, electrical diagnosis and repair, slide system maintenance, awning repair, brakes, suspension, axles and bearings, appliance repair and plumbing. It says it works with the customer, insurance or warranty company.",  "g": [
    "mobile tech",
    "service center"
   ],  "base": "west bend",  "areas": [
    "west bend"
-  ],  "region": "SE Wisconsin",  "spec": null,  "reg": "southeast-wi",  "id": "biz-6dd6acf79a"
+  ],  "region": "SE Wisconsin",  "spec": null,  "reg": "southeast-wi",  "seen": "Dec 2026",  "id": "biz-6dd6acf79a"
  },
  {  "n": "Pauls Trailer and RV Center",  "c": "Greenleaf, WI",  "p": "920-864-3400",  "u": "https://www.ptrv.net/rv-dealer/repair",  "t": "both",  "e": false,  "r": false,  "d": "Pauls Trailer and RV Center describes itself as one of the largest and most trusted RV service centers in Northeast Wisconsin, delivering repairs, maintenance and diagnostics for all makes and models. Its technicians service travel trailers, campers, motorhomes and toy haulers, and it also offers mobile RV repair at a campground, storage facility or roadside. It serves Northeast Wisconsin and asks customers to complete a repair form or call to schedule.",  "g": [
    "mobile tech",
    "service center"
   ],  "base": "greenleaf",  "areas": [
    "greenleaf"
-  ],  "region": "Northeast Wisconsin",  "spec": null,  "reg": "central-wi",  "id": "biz-e2741c5505"
+  ],  "region": "Northeast Wisconsin",  "spec": null,  "reg": "central-wi",  "seen": "Dec 2026",  "id": "biz-e2741c5505"
  },
  {  "n": "Murphy's On-Site RV Repair",  "c": "Wisconsin Rapids, WI",  "p": "715-325-2950",  "u": "https://murphysonsite.com/",  "t": "both",  "e": false,  "r": false,  "d": "Murphy's On-Site RV Repair has served Central Wisconsin RV owners since 2006 with both shop service and field service from Wisconsin Rapids. It provides electrical and plumbing repairs, appliance troubleshooting, HVAC service, slide-out and leveling system fixes, roof maintenance and awning service, and offers spring start-up and winterization. It says it has 6 or more expert technicians and works on campers and travel trailers.",  "g": [
    "mobile tech",
    "service center"
   ],  "base": "wisconsin rapids",  "areas": [
    "wisconsin rapids"
-  ],  "region": "Central Wisconsin",  "spec": null,  "reg": "central-wi",  "id": "biz-94c9d10024"
+  ],  "region": "Central Wisconsin",  "spec": null,  "reg": "central-wi",  "seen": "Dec 2026",  "id": "biz-94c9d10024"
  },
  {  "n": "Link RV",  "c": "Minong, WI",  "p": "715-719-0829",  "u": "https://www.linkrvdirect.com/wisconsin-rvs/our-services",  "t": "both",  "e": false,  "r": false,  "d": "Link RV, also called Link RV Center in Minong, operates what it calls the largest RV service facility in Northern Wisconsin, with a 17,500 square foot work space that can lift motorhomes, travel trailers and fifth wheels. It works on diesel motorhomes and offers bumper-to-bumper service including diesel engine repair, appliances, electrical, heating and cooling, plumbing and roof work. It also runs a mobile service department with two work vans.",  "g": [
    "mobile tech",
    "service center"
   ],  "base": "minong",  "areas": [
    "minong"
-  ],  "region": "Northern Wisconsin",  "spec": null,  "reg": "northwoods-wi",  "id": "biz-c6cc62b00a"
+  ],  "region": "Northern Wisconsin",  "spec": null,  "reg": "northwoods-wi",  "seen": "Dec 2026",  "id": "biz-c6cc62b00a"
  },
  {  "n": "Greeneway RV",  "c": "Wisconsin Rapids, WI",  "p": "715-325-5170",  "u": "https://www.greenewayrv.com/wisconsin-rv-sales/service--repair",  "t": "both",  "e": false,  "r": false,  "d": "Greeneway RV is a family-owned Wisconsin Rapids RV dealer whose service and repair center is staffed by RVTI Certified Technicians. It offers a full range of repairs for campers, fifth-wheels, motorhomes, toy haulers and travel trailers, including work with insurance companies, warranty coverage and pre-trip inspections. It says it offers mobile repair service anywhere in the state of Wisconsin and has the most RVTI Certified Technicians under a single roof in Wisconsin.",  "g": [
    "mobile tech",
    "service center"
   ],  "base": "wisconsin rapids",  "areas": [
    "wisconsin rapids"
-  ],  "region": null,  "spec": null,  "reg": "central-wi",  "id": "biz-5726ddd614"
+  ],  "region": null,  "spec": null,  "reg": "central-wi",  "seen": "Dec 2026",  "id": "biz-5726ddd614"
  },
  {  "n": "Custom RV Services",  "c": "DeForest, WI",  "p": "(608) 241-1412",  "u": "https://www.customrvservices.com/body-repair-work",  "t": "center",  "e": false,  "r": false,  "d": "Custom RV Services is a full-service RV body work and repair company in DeForest, Wisconsin, that restores RVs after accidents or weather damage. It repairs hail damage, roofs, awnings, windows, windshields and glass, slide-outs and fiberglass, and can fabricate metal and compartment doors and door frames. It offers custom color matching, custom paint, decals and striping, and works with customers and their insurance companies.",  "g": [
    "body shop"
@@ -115,7 +115,7 @@ window.RV_LISTINGS_WI = [
   ],  "base": "eau claire",  "areas": [
    "eau claire",
    "chippewa falls"
-  ],  "region": null,  "spec": null,  "reg": "west-wi",  "id": "biz-20e45210f5"
+  ],  "region": null,  "spec": null,  "reg": "west-wi",  "seen": "Dec 2026",  "id": "biz-20e45210f5"
  },
  {  "n": "Eagle Country RV",  "c": "Eagle River, WI",  "p": "715-479-4401",  "u": "https://www.eaglecountryrv.com/service-department",  "t": "center",  "e": false,  "r": false,  "d": "Eagle Country RV is an RV dealership in Eagle River whose service department is staffed with trained technicians who keep motorhomes and trailers in working order. It says it has the equipment and experience to get a motorhome and trailer in prime shape, and serves the Eagle River area with travel trailers, fifth wheels and motorhomes. It asks customers to call 715-337-2437 to schedule service.",  "g": [
    "service center"
@@ -123,13 +123,13 @@ window.RV_LISTINGS_WI = [
    "eagle river"
   ],  "region": null,  "spec": null,  "reg": "northwoods-wi",  "id": "biz-598ed252c8"
  },
- {  "n": "Brickner's of Antigo RV Center",  "c": "Antigo, WI",  "p": "715-623-3935",  "u": "https://www.bricknersofantigorvcenter.com/rv-service",  "t": "both",  "e": false,  "r": false,  "d": "Brickner's of Antigo RV Center has a service department that services all makes and models and offers mobile service for convenience. Its listed work includes wheel bearing repacking, resealing of roof or body, appliance repair, electrical and plumbing repairs, extensive body repair with roofs, floors, walls and windows, awnings and hardware, flooring and cabinetry, winterization and de-winterization, roof repair and replacement, and A/C repair. It also notes Saturday repairs by appointment and that it is an authorized Blue Ox tow accessory dealer.",  "g": [
+ {  "n": "Brickner's of Antigo RV Center",  "c": "Antigo, WI",  "p": "800-770-3935",  "u": "https://www.bricknersofantigorvcenter.com/rv-service",  "t": "both",  "e": false,  "r": false,  "d": "Brickner's of Antigo RV Center has a service department that services all makes and models and offers mobile service for convenience. Its listed work includes wheel bearing repacking, resealing of roof or body, appliance repair, electrical and plumbing repairs, extensive body repair with roofs, floors, walls and windows, awnings and hardware, flooring and cabinetry, winterization and de-winterization, roof repair and replacement, and A/C repair. It also notes Saturday repairs by appointment and that it is an authorized Blue Ox tow accessory dealer.",  "g": [
    "mobile tech",
    "service center",
    "body shop"
   ],  "base": "antigo",  "areas": [
    "antigo"
-  ],  "region": null,  "spec": null,  "reg": "central-wi",  "id": "biz-d6a349ebd8"
+  ],  "region": null,  "spec": null,  "reg": "central-wi",  "seen": "Dec 2026",  "id": "biz-d6a349ebd8"
  },
  {  "n": "PleasureLand RV Center",  "c": "West Salem, WI",  "p": "608-786-2244",  "u": "https://www.pleasurelandrv.com/locations/west-salem-wi",  "t": "center",  "e": false,  "r": false,  "d": "PleasureLand RV Center's La Crosse location in West Salem has a full RV service center with multiple service bays and RVIA-certified technicians. Common services include maintenance, inspections, diagnostics, appliance repair, electrical repair, plumbing repair, hitch and towing equipment installation, and trailer tire mounting and balancing. It serves customers from La Crosse, Onalaska, Holmen, Sparta, Tomah, Winona, Rochester and Eau Claire.",  "g": [
    "service center"
@@ -148,7 +148,7 @@ window.RV_LISTINGS_WI = [
   ],  "base": "chippewa falls",  "areas": [
    "chippewa falls",
    "eau claire"
-  ],  "region": "Chippewa Valley",  "spec": "Markquart RV at Hallie does not complete chassis work on motorized RVs, but can refer customers to a maintenance center that does.",  "reg": "west-wi",  "id": "biz-fabb00e1f1"
+  ],  "region": "Chippewa Valley",  "spec": "Markquart RV at Hallie does not complete chassis work on motorized RVs, but can refer customers to a maintenance center that does.",  "reg": "west-wi",  "seen": "Dec 2026",  "id": "biz-fabb00e1f1"
  },
  {  "n": "Mr Fixit RV",  "c": "New Auburn, WI",  "p": "(715) 967-2266",  "u": "http://mrfixit-rv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Mr Fixit RV is a family-owned and operated RV business in New Auburn, in business for over 44 years. It offers complete interior and exterior rebuilds, a complete parts department with new and used parts, mobile service, and pick up and delivery. It also sells and rents used RVs and transports pontoons.",  "g": [
    "mobile tech",
@@ -169,7 +169,7 @@ window.RV_LISTINGS_WI = [
   ],  "base": "arkansaw",  "areas": [
    "arkansaw",
    "durand"
-  ],  "region": null,  "spec": "Dick’s RV does not complete chassis work for motorized RVs, but can refer customers to a maintenance center.",  "reg": "west-wi",  "id": "biz-9fabacdd53"
+  ],  "region": null,  "spec": "Dick’s RV does not complete chassis work for motorized RVs, but can refer customers to a maintenance center.",  "reg": "west-wi",  "seen": "Dec 2026",  "id": "biz-9fabacdd53"
  },
  {  "n": "Indian Shores RV, LLC",  "c": "Woodruff, WI",  "p": "715-356-2267",  "u": "https://www.indianshoresrv.com/contact-us",  "t": "center",  "e": false,  "r": false,  "d": "Indian Shores RV is an RV dealer in Woodruff, in the Minocqua area, with sales, service and parts departments. Its site offers new and used RVs and a service department, and it says it looks forward to helping customers maintain their RV. Its contact page lists the same number for sales and service at 715-356-2267.",  "g": [
    "service center"

@@ -144,12 +144,17 @@
         "checked": "https://certifiedrvsolutions.com/",
         "phone_quote": "706-502-3365",
         "coverage_quotes": [
-          "Based in Ellijay, Georgia, we serve RV owners across North Georgia, including Ellijay GA, Calhoun GA, Chattanooga TN, Dalton GA, Blue Ridge GA, Blairsville GA, and surrounding areas."
+          "Location:",
+          "Ellijay",
+          ",",
+          "GA"
         ],
-        "type_quote": "Certified RV Solutions provides professional mobile RV repair, maintenance, troubleshooting, and inspections throughout North Georgia and the Chattanooga area.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Certified RV Solutions provides professional mobile RV repair, maintenance, troubleshooting, and inspections throughout North Georgia and the Chattanooga area."
+        },
         "emergency_quote": "Emergency Service Available 24/7",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -179,12 +184,23 @@
         "checked": "https://www.jhoperv.com/",
         "phone_quote": "678-858-3447",
         "coverage_quotes": [
-          "We are a mobile repair service serving the area of North Georgia within approximately a 45-minute radius of Flowery Branch, North Georgia which includes Duluth, Suwanee, Buford, Norcross, Johns Creek, Lawrenceville and other areas in Georgia."
+          "within",
+          "a",
+          "30-mile",
+          "radius",
+          "of",
+          "Flowery",
+          "Branch,",
+          "GA",
+          "&",
+          "Lake",
+          "Lanier"
         ],
-        "type_quote": "We are a mobile repair service serving the area of North Georgia within approximately a 45-minute radius of Flowery Branch, North Georgia",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are a mobile repair service serving the area of North Georgia within approximately a 45-minute radius of Flowery Branch, North Georgia"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -215,12 +231,26 @@
         "checked": "https://rvrepairanywhere.com/",
         "phone_quote": "404-590-8203",
         "coverage_quotes": [
-          "Based out of Roswell, Georgia, our trip fee is $3.50 per mile to bring our mobile shop to you. Our service area includes: Atlanta Metro and Surrounding Areas, North Fulton County, Cumming, Dawsonville, Gainesville, Dahlonega, Buford, Ball Ground, Marietta, Gwinnett County, Dekalb County, Lumpkin County, Forsyth County, Lake Lanier and surrounding areas"
+          "Our",
+          "service",
+          "area",
+          "includes:",
+          "Atlanta",
+          "Metro",
+          "and",
+          "Surrounding",
+          "Areas,",
+          "North",
+          "Fulton",
+          "County,",
+          "Cumming,",
+          "Dawsonville"
         ],
-        "type_quote": "we bring certified and professional mobile RV repair services directly to you",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "we bring certified and professional mobile RV repair services directly to you"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -244,14 +274,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.totalrvsolutions.com/",
-        "phone_quote": "CALL US AT 706-383-3838",
+        "phone_quote": "(706) 383-3838",
         "coverage_quotes": [
-          "Serving Canton, Metro Atlanta & North Georgia"
+          "Serving",
+          "Canton,",
+          "Metro",
+          "Atlanta",
+          "&",
+          "North",
+          "Georgia"
         ],
-        "type_quote": "Total RV Solutions is a locally owned mobile RV repair business operated by Jason and Meg Brunette.",
-        "emergency_quote": "Emergency Services Available * After hours rates will apply",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Total RV Solutions is a locally owned mobile RV repair business operated by Jason and Meg Brunette."
+        },
+        "emergency_quote": "Emergency Services Available",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -274,12 +312,32 @@
         "checked": "https://rvmobilemasters.com/",
         "phone_quote": "470-382-0154",
         "coverage_quotes": [
-          "Atlanta and surrounding areas within a 75-mile radius"
+          "We",
+          "bring",
+          "tools",
+          "and",
+          "parts",
+          "to",
+          "your",
+          "campsite,",
+          "home,",
+          "or",
+          "storage",
+          "lot",
+          "anywhere",
+          "in",
+          "Atlanta",
+          "and",
+          "within",
+          "about",
+          "75",
+          "miles."
         ],
-        "type_quote": "We bring professional RV repairs and maintenance directly to your campsite, home, or storage facility.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We bring professional RV repairs and maintenance directly to your campsite, home, or storage facility."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -303,12 +361,29 @@
         "checked": "https://fullhookupmobilervservices.com/",
         "phone_quote": "678-200-2154",
         "coverage_quotes": [
-          "We are a mobile service based out of Cumming Georgia and service the North Georgia area."
+          "We",
+          "are",
+          "a",
+          "mobile",
+          "service",
+          "based",
+          "out",
+          "of",
+          "Cumming",
+          "Georgia",
+          "and",
+          "service",
+          "the",
+          "North",
+          "Georgia",
+          "area."
         ],
-        "type_quote": "RV Repair, Maintenance, and Upgrades are services offered from Full Hookup Mobile RV Services.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Repair, Maintenance, and Upgrades are services offered from Full Hookup Mobile RV Services."
+        },
         "emergency_quote": "24 Hour Emergency Services Available",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -331,12 +406,21 @@
         "checked": "https://rvmobiletech.net/",
         "phone_quote": "404-536-6928",
         "coverage_quotes": [
-          "We service the northeast Georgia area."
+          "We",
+          "service",
+          "a",
+          "50",
+          "mile",
+          "radius",
+          "from",
+          "Pendergrass",
+          "GA."
         ],
-        "type_quote": "RV Mobile Tech will come to your location to evaluate and repair or inspect your RV.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Mobile Tech will come to your location to evaluate and repair or inspect your RV."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -359,12 +443,16 @@
         "checked": "https://journeyrvservice.com/home",
         "phone_quote": "(678) 936-5905",
         "coverage_quotes": [
-          "Proudly serving North Georgia"
+          "Cleveland,",
+          "Georgia,",
+          "United",
+          "States"
         ],
-        "type_quote": "Journey RV Mobile Services - Serving North Georgia",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Journey RV Mobile Services - Serving North Georgia"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -396,13 +484,20 @@
         "checked": "https://www.rvtechandinspect.com/",
         "phone_quote": "(706) 897-0002",
         "coverage_quotes": [
-          "Blairsville, GA | Blue Ridge, GA | Hiawassee, GA | Young Harris, GA | Ellijay, GA | East Ellijay, GA",
-          "Our standard service area is 45 minutes from Blairsville or further out for an additional fee."
+          "281D",
+          "Young",
+          "Harris",
+          "St.",
+          "#515,",
+          "Blairsville,",
+          "GA",
+          "30512"
         ],
-        "type_quote": "your trusted mobile RV repair and inspection service in Blairsville, GA",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "your trusted mobile RV repair and inspection service in Blairsville, GA"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -434,14 +529,27 @@
       "spec": null,
       "evidence": {
         "checked": "https://atlmobilervrepair.com/",
-        "phone_quote": "404-678-8545",
+        "phone_quote": "(404) 678-8545",
         "coverage_quotes": [
-          "We provide on-site RV repair across Metro Atlanta and North Georgia, covering major cities, neighborhoods, and travel corridors including I-75, I-85, I-20, and I-285."
+          "from",
+          "Decatur",
+          "and",
+          "Marietta",
+          "out",
+          "to",
+          "Lawrenceville",
+          "and",
+          "up",
+          "I-75",
+          "to",
+          "Cartersville"
         ],
-        "type_quote": "ATL Mobile RV Repair provides affordable, on-site RV repair services in Atlanta and North Georgia.",
-        "emergency_quote": "Open 24/7; Emergency Service Available",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "ATL Mobile RV Repair provides affordable, on-site RV repair services in Atlanta and North Georgia."
+        },
+        "emergency_quote": "Phones Open 24 Hours, Every Day",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -464,12 +572,25 @@
         "checked": "https://onpointrv.org/",
         "phone_quote": "(678)789-4460",
         "coverage_quotes": [
-          "OnPoint RV provides expert mobile RV repair and maintenance services throughout North Georgia."
+          "OnPoint",
+          "RV",
+          "provides",
+          "expert",
+          "mobile",
+          "RV",
+          "repair",
+          "and",
+          "maintenance",
+          "services",
+          "throughout",
+          "North",
+          "Georgia."
         ],
-        "type_quote": "OnPoint RV provides expert mobile RV repair and maintenance services throughout North Georgia.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "OnPoint RV provides expert mobile RV repair and maintenance services throughout North Georgia."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "north-ga"
     },
@@ -493,12 +614,23 @@
         "checked": "https://www.northgamobilervrepair.com/",
         "phone_quote": "706-264-7711",
         "coverage_quotes": [
-          "Serving North Georgia with Top Quality RV Service wherever you are!"
+          "Serving",
+          "North",
+          "Georgia",
+          "with",
+          "Top",
+          "Quality",
+          "RV",
+          "Service",
+          "wherever",
+          "you",
+          "are!"
         ],
-        "type_quote": "With over 14 years of experience in the RV industry, we are ready to bring service to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "With over 14 years of experience in the RV industry, we are ready to bring service to you."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "north-ga"
     },
@@ -507,12 +639,13 @@
       "c": "Musella, GA",
       "p": "(478) 808-6069",
       "u": "https://rvtrailerservices.net/",
-      "t": "mobile",
+      "t": "both",
       "e": true,
       "r": false,
-      "d": "RV & Trailer Services, LLC is a mobile RV and trailer repair business based in Musella, Georgia. It brings 40 years of combined expertise directly to a campsite, driveway, or storage yard across Middle Georgia. The site lists subfloor rebuilding, roof replacements, electrical, plumbing, siding, and water heater work, along with trailer service and pre-purchase inspections.",
+      "d": "RV & Trailer Services, LLC is a mobile RV and trailer repair business based in Musella, Georgia. It brings 40 years of combined expertise directly to a campsite, driveway, or storage yard across Middle Georgia, and it also takes shop appointments in Musella. The site lists subfloor rebuilding, roof replacements, electrical, plumbing, siding, and water heater work, along with trailer service and pre-purchase inspections.",
       "g": [
         "mobile tech",
+        "service center",
         "emergency"
       ],
       "base": "Musella",
@@ -523,19 +656,21 @@
         "checked": "https://rvtrailerservices.net/",
         "phone_quote": "(478) 808-6069",
         "coverage_quotes": [
-          "RV & Trailer Services, LLC brings 40 years of combined expertise directly to your campsite, driveway, or storage yard across Middle Georgia."
+          "2893 Montpelier Station Rd / Musella, GA 31066",
+          "Emergency mobile service across Middle Georgia."
         ],
-        "type_quote": "Subfloor rebuilding, roof replacements, electrical, plumbing, siding, water heaters",
-        "emergency_quote": "Emergency & Mobile Dispatch",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {},
+        "emergency_quote": "Emergency mobile service across Middle Georgia.",
+        "audited": "2026-12-26",
+        "type_quote": "Available for mobile dispatch and shop appointments."
       }
     },
     {
       "n": "Diversified RV Service",
       "c": "Savannah, GA",
       "p": "706-308-4341",
-      "u": "https://www.diversifiedrvservice.com/",
+      "u": null,
       "t": "both",
       "e": false,
       "r": false,
@@ -556,13 +691,14 @@
         "type_quote": "At Diversified RV, we provide professional on-site RV repair and maintenance.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "note": "Link removed 2026-12-26: the domain registration has expired."
       }
     },
     {
       "n": "Reliable R.V Repair",
       "c": "Brunswick, GA",
-      "p": "(678) 873-5810",
+      "p": "(912) 342-0517",
       "u": "https://reliablervrepairga.com/",
       "t": "mobile",
       "e": false,
@@ -577,14 +713,16 @@
       "spec": null,
       "evidence": {
         "checked": "https://reliablervrepairga.com/",
-        "phone_quote": "(678) 873-5810",
+        "phone_quote": "(912) 342-0517",
         "coverage_quotes": [
-          "Based in Brunswick, GA, we bring top-tier mobile repair and washing services directly to RV owners across Brantley, Glynn, McIntosh, and Camden counties."
+          "Brunswick,",
+          "Georgia"
         ],
-        "type_quote": "we bring top-tier mobile repair and washing services directly to RV owners",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "we bring top-tier mobile repair and washing services directly to RV owners"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -607,12 +745,19 @@
         "checked": "https://www.afmrvs.com/rv-repair-statesboro-ga",
         "phone_quote": "(803) 662-5133",
         "coverage_quotes": [
-          "American Freedom RV Mobile Services LL provides dependable mobile RV repair services throughout Statesboro and surrounding areas."
+          "Service",
+          "Area:",
+          "Statesboro,",
+          "GA",
+          "+",
+          "Surrounding",
+          "Areas"
         ],
-        "type_quote": "American Freedom RV Mobile Services LL provides dependable mobile RV repair services throughout Statesboro and surrounding areas.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "American Freedom RV Mobile Services LL provides dependable mobile RV repair services throughout Statesboro and surrounding areas."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -635,12 +780,19 @@
         "checked": "https://hitchitchmobilervtech.com/",
         "phone_quote": "772-251-8630",
         "coverage_quotes": [
-          "Hitch Itch Mobile RV Tech - Hilton Head / Savannah"
+          "Servicing",
+          "Beaufort,",
+          "Bluffton,",
+          "Hilton",
+          "Head,",
+          "and",
+          "Savannah."
         ],
-        "type_quote": "We offer a wide range of RV services, including repairs on your rig, mobile rv tech, roadside hazard help, and generator troubleshooting.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer a wide range of RV services, including repairs on your rig, mobile rv tech, roadside hazard help, and generator troubleshooting."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "savannah-ga"
     },
@@ -704,13 +856,18 @@
         "checked": "https://www.southernrv.com/rv-service",
         "phone_quote": "770.477.0552",
         "coverage_quotes": [
-          "324 Industrial Blvd McDonough, GA 30253",
-          "Many customers come from Atlanta, McDonough, Cumming, Athens, Alpharetta, Gainesville, Marietta, Macon and the I-75 / I-85 corridors."
+          "324",
+          "Industrial",
+          "Blvd,",
+          "McDonough,",
+          "GA",
+          "30253"
         ],
-        "type_quote": "At Southern RV we service all classes of motorhomes, all campervans, travel trailers, fifth wheels, slide-in truck campers, pop-up folding campers and toy haulers.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At Southern RV we service all classes of motorhomes, all campervans, travel trailers, fifth wheels, slide-in truck campers, pop-up folding campers and toy haulers."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -733,12 +890,19 @@
         "checked": "https://highwayrvgeorgia.com/services/rv-service/",
         "phone_quote": "229-397-0311",
         "coverage_quotes": [
-          "Highway RV Georgia is Southwest Georgia and North Florida's go-to RV service center."
+          "650",
+          "3rd",
+          "St",
+          "NE",
+          "Cairo,",
+          "GA",
+          "39828"
         ],
-        "type_quote": "if it's an RV, we service it",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "if it's an RV, we service it"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -762,12 +926,18 @@
         "checked": "https://parcrv.com/services/",
         "phone_quote": "770.271.2799",
         "coverage_quotes": [
-          "Operating within a 50-mile radius of Lake Lanier, our mobile technicians handle everything from pre-season prep and electrical systems to leaks, slide-outs, and appliances."
+          "5780",
+          "Holiday",
+          "Road,",
+          "Buford,",
+          "GA",
+          "30518"
         ],
-        "type_quote": "ParcRV provides certified on-site and mobile service for RVs, boats, and trailers",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "ParcRV provides certified on-site and mobile service for RVs, boats, and trailers"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -791,12 +961,19 @@
         "checked": "https://www.rcixl.com/",
         "phone_quote": "(478) 293-4444",
         "coverage_quotes": [
-          "Visit Us: 807 Corder Rd, Warner Robins, GA 31088"
+          "807",
+          "Corder",
+          "Rd,",
+          "Warner",
+          "Robins,",
+          "GA",
+          "31088"
         ],
-        "type_quote": "We provide collision repair and maintenance services for RVs, fire trucks, HD trucks, busses, motorcoaches, trailers, utility vans and more!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We provide collision repair and maintenance services for RVs, fire trucks, HD trucks, busses, motorcoaches, trailers, utility vans and more!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -821,12 +998,21 @@
         "checked": "https://www.airdreamrvrepair.com/",
         "phone_quote": "706-224-1224",
         "coverage_quotes": [
-          "Nestled in NE Atlanta"
+          "3630",
+          "Explorer",
+          "Trail,",
+          "Bldg",
+          "B;",
+          "Oakwood,",
+          "GA",
+          "30566"
         ],
-        "type_quote": "We truly believe we are the best at RV repairs and perform them all",
-        "emergency_quote": null,
-        "roadside_quote": "frame welding repair, new axles",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We truly believe we are the best at RV repairs and perform them all",
+          "roadside_quote": "frame welding repair, new axles"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -848,14 +1034,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://reyesrvrepair.com/rv-repairs/",
-        "phone_quote": "(855)739-3700",
+        "phone_quote": "(855) 739-3700",
         "coverage_quotes": [
-          "2190 Jason Industrial Parkway Winston, GA 30134"
+          "2190",
+          "Jason",
+          "Industrial",
+          "Parkway,",
+          "Winston,",
+          "GA",
+          "30134"
         ],
-        "type_quote": "Our RVIA/RVDA certified technicians are trained in both diesel & gas engines.",
-        "emergency_quote": null,
-        "roadside_quote": "Our RVIA/RVDA certified technicians are trained in both diesel & gas engines.",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our RVIA/RVDA certified technicians are trained in both diesel & gas engines.",
+          "roadside_quote": "Our RVIA/RVDA certified technicians are trained in both diesel & gas engines."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -879,12 +1073,20 @@
         "checked": "https://www.rvsouth.com/rv-chassis-repair-in-georgia",
         "phone_quote": "229 206 1344",
         "coverage_quotes": [
-          "401 W Franklin St, Sylvester, GA 31791"
+          "401",
+          "W",
+          "Franklin",
+          "St,",
+          "Sylvester,",
+          "GA",
+          "31791"
         ],
-        "type_quote": "we specialize in RV chassis service and repair",
-        "emergency_quote": null,
-        "roadside_quote": "we specialize in RV chassis service and repair",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "we specialize in RV chassis service and repair",
+          "roadside_quote": "we specialize in RV chassis service and repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -907,12 +1109,20 @@
         "checked": "https://augustarv.net/",
         "phone_quote": "(706) 855-5220",
         "coverage_quotes": [
-          "located on the west side of Augusta, Georgia in Evans"
+          "801",
+          "Industrial",
+          "Park",
+          "Dr.",
+          "Evans,",
+          "GA",
+          "30809,",
+          "US"
         ],
-        "type_quote": "Augusta RV specializes in all types of camper repairs",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Augusta RV specializes in all types of camper repairs"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -938,12 +1148,18 @@
         "checked": "https://www.csracamperland.com/rv-service-department",
         "phone_quote": "(706) 863-6294",
         "coverage_quotes": [
-          "throughout the Augusta and Evans area"
+          "3844",
+          "Washington",
+          "Road",
+          "Martinez,",
+          "GA",
+          "30907"
         ],
-        "type_quote": "CSRA Camperland provides professional RV repair, maintenance, and upgrades for travel trailers, fifth wheels, motorhomes, and campers",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "CSRA Camperland provides professional RV repair, maintenance, and upgrades for travel trailers, fifth wheels, motorhomes, and campers"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -966,12 +1182,19 @@
         "checked": "https://www.newcastlerv.com/rv-service",
         "phone_quote": "912-264-5187",
         "coverage_quotes": [
-          "4718 New Jesup Highway, Brunswick, GA 31520"
+          "4718",
+          "New",
+          "Jesup",
+          "Highway,",
+          "Brunswick,",
+          "GA",
+          "31520"
         ],
-        "type_quote": "The Service Department at Newcastle RV strives to only provide you with the success in knowing you came to the best place for the job.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "The Service Department at Newcastle RV strives to only provide you with the success in knowing you came to the best place for the job."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -994,12 +1217,20 @@
         "checked": "https://www.daltonrv.net/service-repair-rvs-dealership--service",
         "phone_quote": "706.529.3300",
         "coverage_quotes": [
-          "801A East Walnut Ave. Dalton, GA 30721"
+          "801A",
+          "East",
+          "Walnut",
+          "Ave.",
+          "Dalton,",
+          "GA",
+          "(Georgia)",
+          "30721"
         ],
-        "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your RV stays in great working order for years to come.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your RV stays in great working order for years to come."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1020,14 +1251,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.valdostarv.com/",
-        "phone_quote": "(229) 561-9591",
+        "phone_quote": "229.561.9591",
         "coverage_quotes": [
-          "201 B J Miley Street, Hahira, GA"
+          "201",
+          "B",
+          "J",
+          "Miley",
+          "St,",
+          "Hahira,",
+          "GA",
+          "31632"
         ],
-        "type_quote": "We specialize in RV repair, storage, recreational vehicle roof repair, maintenance, and transport.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in RV repair, storage, recreational vehicle roof repair, maintenance, and transport."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1050,12 +1289,19 @@
         "checked": "https://www.threewaycampers.com/",
         "phone_quote": "770.422.9300",
         "coverage_quotes": [
-          "1400 Cobb Parkway N. Marietta, GA 30062"
+          "1400",
+          "Cobb",
+          "Parkway",
+          "N.,",
+          "Marietta,",
+          "GA",
+          "30062"
         ],
-        "type_quote": "Three Way Campers is a full-service RV Dealership that has been Family Owned and Operated since 1952.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Three Way Campers is a full-service RV Dealership that has been Family Owned and Operated since 1952."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1078,12 +1324,24 @@
         "checked": "https://www.northgarvrentals.com/rv-repairs",
         "phone_quote": "(678) 250-9277",
         "coverage_quotes": [
-          "North Georgia RV Rentals is a family-owned and operated company located in the heart of the beautiful North Georgia Mountains."
+          "serves",
+          "RV",
+          "owners",
+          "from",
+          "Cumming",
+          "and",
+          "throughout",
+          "the",
+          "surrounding",
+          "North",
+          "Georgia",
+          "area."
         ],
-        "type_quote": "North Georgia RV Rentals, your premier destination for top-notch RV repair services for all fifth wheels and campers",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "North Georgia RV Rentals, your premier destination for top-notch RV repair services for all fifth wheels and campers"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1106,12 +1364,19 @@
         "checked": "https://www.rvmobiletechnear.me/",
         "phone_quote": "770-276-6717",
         "coverage_quotes": [
-          "We are located in Gainesville, Georgia. 30501."
+          "We",
+          "are",
+          "located",
+          "in",
+          "Gainesville,",
+          "Georgia.",
+          "30501."
         ],
-        "type_quote": "We will be happy to help you with any problem you have with your RV.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We will be happy to help you with any problem you have with your RV."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1148,12 +1413,26 @@
         "checked": "https://triumphantrv.com/",
         "phone_quote": "(770) 519-2828",
         "coverage_quotes": [
-          "Certified, veteran-owned RV service for Gainesville, Lake Lanier, and all of North Georgia."
+          "Certified,",
+          "veteran-owned",
+          "RV",
+          "service",
+          "for",
+          "Gainesville,",
+          "Lake",
+          "Lanier,",
+          "and",
+          "all",
+          "of",
+          "North",
+          "Georgia."
         ],
-        "type_quote": "Mobile RV repair and maintenance that comes to you",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV repair and maintenance that comes to you"
+        },
         "emergency_quote": "Triumphant offers 24/7 emergency RV service across North Georgia",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {

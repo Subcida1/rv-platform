@@ -86,17 +86,29 @@
         "Des Moines"
       ],
       "region": "Greater Des Moines",
-      "spec": "All MilTech RV services are mobile, non-structural repair, diagnostic, inspection and maintenance services. They list engine, transmission or drivetrain repair, collision or accident body repair, major structural reconstruction, full roof membrane replacement and major slide-room rebuilds as work they do not do.",
+      "spec": "In Yuma, Arizona, until March 26, 2027. Back in Des Moines April 14, 2027. All MilTech RV services are mobile, non-structural repair, diagnostic, inspection and maintenance services. They list engine, transmission or drivetrain repair, collision or accident body repair, major structural reconstruction, full roof membrane replacement and major slide-room rebuilds as work they do not do.",
       "evidence": {
         "checked": "https://www.miltechrv.net/",
-        "phone_quote": "515-257-6021",
+        "phone_quote": "(515) 257-6021",
         "coverage_quotes": [
-          "Mobile RV diagnostics, repair, maintenance, tank cleaning and inspections throughout the Greater Des Moines area and surrounding communities."
+          "Serving",
+          "Yuma,",
+          "Fortuna",
+          "Foothills,",
+          "Wellton,",
+          "Somerton,",
+          "San",
+          "Luis",
+          "and",
+          "nearby",
+          "RV",
+          "communities."
         ],
-        "type_quote": "We provide mobile service at approved campgrounds, RV parks, resorts, residences, storage locations and other locations where mobile RV service is permitted.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We provide mobile service at approved campgrounds, RV parks, resorts, residences, storage locations and other locations where mobile RV service is permitted."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -116,17 +128,30 @@
         "Des Moines"
       ],
       "region": "Central Iowa",
-      "spec": "Services excluded: roof replacements, black tanks, residential refrigerators, engines, tires, axles and drivetrains, and most pop-up styles of campers.",
+      "spec": "The site lists a season of April 1 to November 15. Services excluded: roof replacements, black tanks, residential refrigerators, engines, tires, axles and drivetrains, and most pop-up styles of campers.",
       "evidence": {
         "checked": "https://familyfirstmobilerv.com/",
         "phone_quote": "515-850-7757",
         "coverage_quotes": [
-          "We proudly serve the greater Des Moines campgrounds and communities (see map)."
+          "We",
+          "proudly",
+          "serve",
+          "the",
+          "greater",
+          "Des",
+          "Moines",
+          "campgrounds",
+          "and",
+          "communities",
+          "(see",
+          "map)."
         ],
-        "type_quote": "We are 100% mobile and we travel to you!",
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are 100% mobile and we travel to you!"
+        },
         "emergency_quote": "After-hours / emergency service calls may also be available based on technician availability.",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -161,13 +186,15 @@
         "checked": "https://reynoldsmobile.com/",
         "phone_quote": "(319) 936-1889",
         "coverage_quotes": [
-          "Reynolds Mobile RV is based in Marengo and serves RV owners across the Iowa Corridor.",
-          "Generator and chassis work, house battery and inverter systems, slide-out motors and seals, roof reseal and re-roof, and full 12V/120V diagnostics."
+          "Marengo,",
+          "Iowa"
         ],
-        "type_quote": "Campsite, driveway, roadside, storage lot. I bring the shop to you.",
-        "emergency_quote": "I'm ready to help 24/7.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Campsite, driveway, roadside, storage lot. I bring the shop to you."
+        },
+        "emergency_quote": "24/7 mobile RV repair service that comes to you.",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -192,12 +219,17 @@
         "checked": "https://www.mcrvs.com/",
         "phone_quote": "(319) 900-1222",
         "coverage_quotes": [
-          "Jim, your Certified technician, brings years of expertise directly to your RV's location, handling everything from roof leaks and batteries to air conditioning and water system repairs."
+          "Serving",
+          "all",
+          "of",
+          "Eastern",
+          "Iowa."
         ],
-        "type_quote": "Mobile Service, we come to you!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile Service, we come to you!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -222,12 +254,28 @@
         "checked": "https://www.hawkeyemobilervrepair.com/",
         "phone_quote": "712-509-8530",
         "coverage_quotes": [
-          "We are based in Sioux City, IA and serve the surrounding area within 50 miles."
+          "We",
+          "are",
+          "based",
+          "in",
+          "Sioux",
+          "City,",
+          "IA",
+          "and",
+          "serve",
+          "the",
+          "surrounding",
+          "area",
+          "within",
+          "50",
+          "miles."
         ],
-        "type_quote": "Our expert technicians come directly to you, providing quick and reliable service to get your RV back on the road.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our expert technicians come directly to you, providing quick and reliable service to get your RV back on the road."
+        },
         "emergency_quote": "Limited Emergency Services Available After Hours/Weekends/Holidays Depending On Availability.",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -253,13 +301,21 @@
         "checked": "https://www.welchsrvrepair.com/",
         "phone_quote": "(515) 240-0020",
         "coverage_quotes": [
-          "Service Areas Within 50 Miles of Des Moines, Iowa",
-          "Whether you're at a campground, storage facility, or roadside, our expert team brings the repair shop to you, ensuring your RV is road-ready and safe for your next journey."
+          "2259",
+          "3rd",
+          "Ave",
+          "SW",
+          "/",
+          "Altoona,",
+          "IA",
+          "50009"
         ],
-        "type_quote": "Whether you're at a campground, storage facility, or roadside, our expert team brings the repair shop to you, ensuring your RV is road-ready and safe for your next journey.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Whether you're at a campground, storage facility, or roadside, our expert team brings the repair shop to you, ensuring your RV is road-ready and safe for your next journey."
+        },
         "emergency_quote": "Emergency services may be available on the weekends, depending on technician availability.",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -280,17 +336,31 @@
         "Iowa City"
       ],
       "region": null,
-      "spec": null,
+      "spec": "In Iowa April to October, and on the Texas coast in the winter.",
       "evidence": {
         "checked": "https://www.rightnowrvservices.com/",
         "phone_quote": "(319) 826-2070",
         "coverage_quotes": [
-          "From April-October we serve our home base in Iowa which is Cedar Rapids, Iowa City, Amanas, and surrounding towns."
+          "Currently",
+          "serving",
+          "Aransas",
+          "Pass,",
+          "Rockport,",
+          "Port",
+          "Aransas",
+          "and",
+          "surrounding",
+          "areas",
+          "of",
+          "the",
+          "coastal",
+          "bend."
         ],
-        "type_quote": "Get it fixed onsite.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Get it fixed onsite."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -342,15 +412,30 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "checked": "https://hahnsmobilervservice.com/contact",
+        "checked": "https://hahnsmobilervservice.com/",
         "phone_quote": "531-225-9930",
         "coverage_quotes": [
-          "Your Partner for Reliable RV Solutions"
+          "Mobile",
+          "RV",
+          "repair,",
+          "maintenance",
+          "and",
+          "inspections",
+          "located",
+          "in",
+          "Glenwood,",
+          "IA",
+          "51534.",
+          "We",
+          "come",
+          "to",
+          "You!"
         ],
-        "type_quote": "Contact Us (531-225-9930)",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Contact Us (531-225-9930)"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -375,44 +460,18 @@
         "checked": "https://raccoonvalleyrv.com/",
         "phone_quote": "641-999-1064",
         "coverage_quotes": [
-          "MOBILE RV REPAIR IN WEST CENTRAL IOWA"
+          "101",
+          "Third",
+          "Street",
+          "/",
+          "Beaver",
+          "Iowa"
         ],
-        "type_quote": "FULLY MOBILE SERVICE",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
-      }
-    },
-    {
-      "n": "That RV Guy Bill",
-      "c": "Muscatine, IA",
-      "p": "563-571-5934",
-      "u": "https://www.thatrvguybill.com/",
-      "t": "mobile",
-      "e": false,
-      "r": false,
-      "d": "That RV Guy Bill is a mobile RV repair business whose home location is Muscatine, Iowa. Bill is an experienced mobile RV technician and an ASE Certified Mechanic who became a certified RV Technician, specializing in a wide range of repair services from routine maintenance to complex issues and is also equipped to handle warranty work. The business also services the Quad Cities, Iowa City, Burlington and surrounding communities, with a mileage fee possible beyond 25 miles.",
-      "g": [
-        "mobile tech"
-      ],
-      "base": "Muscatine",
-      "areas": [
-        "Muscatine",
-        "Iowa City",
-        "Burlington"
-      ],
-      "region": "Quad Cities",
-      "spec": "Home location is Muscatine, IA. Anything > 25 miles a mileage fee may apply.",
-      "evidence": {
-        "checked": "https://www.thatrvguybill.com/",
-        "phone_quote": "563-571-5934",
-        "coverage_quotes": [
-          "Home location is Muscatine, IA. Anything > 25 miles a mileage fee may apply. Also servicing the following areas: Quad Cities, Iowa City, Burlington, and all surrounding communities."
-        ],
-        "type_quote": "Bill is an experienced mobile RV technician with a long history as a skilled mechanic.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "FULLY MOBILE SERVICE"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -435,12 +494,21 @@
         "checked": "https://www.jonesrvinspectionsandrepair.com/",
         "phone_quote": "563-770-9192",
         "coverage_quotes": [
-          "Your #1 Mobile RV services in Southeastern Iowa"
+          "Your",
+          "#1",
+          "Mobile",
+          "RV",
+          "services",
+          "in",
+          "Southeastern",
+          "Iowa"
         ],
-        "type_quote": "Your #1 Mobile RV services in Southeastern Iowa",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Your #1 Mobile RV services in Southeastern Iowa"
+        },
         "emergency_quote": "Emergency rates apply for After hours and weekends",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       },
       "reg": "east-ia"
     },
@@ -468,13 +536,19 @@
         "checked": "https://www.glrv.com/service-and-maintenance",
         "phone_quote": "(515) 462-9800",
         "coverage_quotes": [
-          "Des Moines (Bevington) · Webster City",
-          "Come see our certified technicians and 40 bays across two locations."
+          "602",
+          "EAST",
+          "HWY",
+          "92",
+          "BEVINGTON,",
+          "IA",
+          "50033"
         ],
-        "type_quote": "Come see our certified technicians and 40 bays across two locations.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Come see our certified technicians and 40 bays across two locations."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -497,15 +571,22 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "checked": "https://cheyennecampingcenter.com/service-and-repairs/rv-body-shop",
+        "checked": "https://cheyennecampingcenter.com/",
         "phone_quote": "(563) 284-6868",
         "coverage_quotes": [
-          "Our 47,500 sq. ft. purpose-built facility is located on 17 acres just off I-80 at Walcott Iowa and includes a 45’ paint booth."
+          "2960",
+          "N.",
+          "Plainview",
+          "Rd.,",
+          "Walcott,",
+          "IA",
+          "52773"
         ],
-        "type_quote": "Our body shop is designed to handle all of your collision repair, custom body paint, restoration and insurance claim needs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our body shop is designed to handle all of your collision repair, custom body paint, restoration and insurance claim needs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -530,12 +611,18 @@
         "checked": "https://www.mckeerv.com/des-moines-motorhome-service",
         "phone_quote": "888-509-1607",
         "coverage_quotes": [
-          "We can provide expert service for every RV category, including gas motorhomes, diesel motorhomes, fifth wheels, travel trailers and bunk over cab motorhomes."
+          "400",
+          "1st",
+          "Ave,",
+          "Perry,",
+          "IA",
+          "50220"
         ],
-        "type_quote": "When your motorhome needs service, visit the skilled service technicians at the McKee RV Service Center in Perry.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "When your motorhome needs service, visit the skilled service technicians at the McKee RV Service Center in Perry."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -560,13 +647,21 @@
         "checked": "https://www.atcrvcenter.com/service",
         "phone_quote": "319-363-0229",
         "coverage_quotes": [
-          "941 66th Ave., S.W. Cedar Rapids, IA 52404",
-          "Mon-Fri: 7AM - Midnight 24/7 Emergency Roadside Assistance"
+          "941",
+          "66th",
+          "Ave.,",
+          "S.W.,",
+          "Cedar",
+          "Rapids,",
+          "IA",
+          "52404"
         ],
-        "type_quote": "We have experts at RV service that are outfitted to help fix any issue that you might be having.",
-        "emergency_quote": null,
-        "roadside_quote": "24/7 Emergency Roadside Assistance",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We have experts at RV service that are outfitted to help fix any issue that you might be having.",
+          "roadside_quote": "24/7 Emergency Roadside Assistance"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -594,12 +689,19 @@
         "checked": "https://www.jaspersrv.com/service.html",
         "phone_quote": "319-636-9191",
         "coverage_quotes": [
-          "We are conveniently located near Waterloo, Cedar Rapids, and Dubuque, IA."
+          "1333",
+          "FONTANA",
+          "BLVD",
+          "|",
+          "HAZELTON,",
+          "IA",
+          "50641"
         ],
-        "type_quote": "As Iowa’s premier RV dealership, we’re committed to earning your trust.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "As Iowa’s premier RV dealership, we’re committed to earning your trust."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -628,12 +730,18 @@
         "checked": "https://www.ketelsenrv.com/rv-service",
         "phone_quote": "319-377-8244",
         "coverage_quotes": [
-          "Our friendly and experienced technicians are here to serve you year round in twelve enclosed, oversized service bays"
+          "1500",
+          "Ketelsen",
+          "Dr,",
+          "Hiawatha,",
+          "IA",
+          "52233"
         ],
-        "type_quote": "Ketelsen RV has a fully equipped Service Department for general coach work, bodywork, hitches and wiring, accessory add-ons, detail and reconditioning, and more.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Ketelsen RV has a fully equipped Service Department for general coach work, bodywork, hitches and wiring, accessory add-ons, detail and reconditioning, and more."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -658,12 +766,20 @@
         "checked": "https://www.lichtsinn.com/rv-service",
         "phone_quote": "641-585-3213",
         "coverage_quotes": [
-          "Lichtsinn RV 505 Highway 9 East Forest City, IA 50436"
+          "505",
+          "Highway",
+          "9",
+          "East,",
+          "Forest",
+          "City,",
+          "IA",
+          "50436"
         ],
-        "type_quote": "We have Factory Trained RVTI Certified Technicians to service your motorhome, travel trailer or fifth wheel.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We have Factory Trained RVTI Certified Technicians to service your motorhome, travel trailer or fifth wheel."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -718,12 +834,19 @@
         "checked": "https://www.smithsrv.com/rv-service",
         "phone_quote": "712-332-7323",
         "coverage_quotes": [
-          "Smith's RV is proud to provide quality service to the entire Iowa Great Lakes Area."
+          "1000",
+          "Lake",
+          "Shore",
+          "Drive,",
+          "Okoboji,",
+          "IA",
+          "51355"
         ],
-        "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your motorhome and trailer stays in great working order for years to come.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your motorhome and trailer stays in great working order for years to come."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -748,12 +871,18 @@
         "checked": "https://www.bobrvrepair.com/about-us",
         "phone_quote": "712-539-8215",
         "coverage_quotes": [
-          "Our Location — 1858 Highway 59 Sibley, IA 51249"
+          "1858",
+          "Highway",
+          "59,",
+          "Sibley,",
+          "IA",
+          "51249"
         ],
-        "type_quote": "Bob has been repairing RVs for almost 20 years.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Bob has been repairing RVs for almost 20 years."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -787,12 +916,18 @@
         "checked": "https://ameshydraulics.com/services/rv-camper-repair-iowa/",
         "phone_quote": "515-292-2599",
         "coverage_quotes": [
-          "Owners searching for RV repair near me in central Iowa — Ames, Des Moines, Ankeny, Boone, Nevada, Story City, Marshalltown, Fort Dodge, Cedar Falls — can drop a camper here on the same lot that handles our trailer and hydraulic work."
+          "210",
+          "Freel",
+          "Dr,",
+          "Ames,",
+          "IA",
+          "50010"
         ],
-        "type_quote": "Ames Hydraulics is a mechanical, hydraulic, and welding shop, and it turns out that’s exactly what most RV repair jobs actually need.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Ames Hydraulics is a mechanical, hydraulic, and welding shop, and it turns out that’s exactly what most RV repair jobs actually need."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -848,13 +983,18 @@
         "checked": "https://rv.campingworld.com/dealer/davenport-iowa/rv-service-repair",
         "phone_quote": "(888) 445-6159",
         "coverage_quotes": [
-          "14040 110th Ave.",
-          "Davenport, IA 52804-9515"
+          "14040",
+          "110th",
+          "Ave.",
+          "Davenport,",
+          "IA",
+          "52804-9515"
         ],
-        "type_quote": "We provide complete service and repair for all RV types.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We provide complete service and repair for all RV types."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -913,13 +1053,18 @@
         "checked": "https://www.bluecompassrv.com/locations/iowa/des-moines/service",
         "phone_quote": "(515) 280-1026",
         "coverage_quotes": [
-          "1400 Northridge Circle, Altoona, IA 50009",
-          "Expert diagnostics and repairs for all RV engine types and transmission systems."
+          "1400",
+          "Northridge",
+          "Circle,",
+          "Altoona,",
+          "IA",
+          "50009"
         ],
-        "type_quote": "Every RV that comes through gets a free multi-point inspection so nothing gets overlooked before it heads back out on the road.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Every RV that comes through gets a free multi-point inspection so nothing gets overlooked before it heads back out on the road."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -946,12 +1091,26 @@
         "checked": "https://www.jeffsrviowa.com/",
         "phone_quote": "319-551-5660",
         "coverage_quotes": [
-          "Local RV Repair, Service & Parts Serving Cedar Rapids, Marion & Nearby Areas"
+          "Jeff's",
+          "RV",
+          "provides",
+          "repair",
+          "service",
+          "&",
+          "parts",
+          "to",
+          "Cedar",
+          "Rapids,",
+          "Marion",
+          "and",
+          "surrounding",
+          "communities."
         ],
-        "type_quote": "Jeff's RV is also willing to travel and provide on-site service to select areas of eastern Iowa.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Jeff's RV is also willing to travel and provide on-site service to select areas of eastern Iowa."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -977,13 +1136,18 @@
         "checked": "https://www.bowlingrvs.com/rv-service",
         "phone_quote": "641-682-5497",
         "coverage_quotes": [
-          "Our Ottumwa-based service center offers a full range of RV repair and maintenance solutions.",
-          "Our team has over 66 years of experience serving RVers in Southeast Iowa, with trusted workmanship that’s warrantied and guaranteed."
+          "14270",
+          "Sycamore",
+          "Road,",
+          "Ottumwa,",
+          "IA",
+          "52501"
         ],
-        "type_quote": "At Bowling RVs, we're committed to keeping your RV in top condition - whether you bring it to us or we come to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At Bowling RVs, we're committed to keeping your RV in top condition - whether you bring it to us or we come to you."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1117,13 +1281,21 @@
       "evidence": {
         "checked": "https://www.walkertrailersales.com/rv-service-department",
         "phone_quote": "641-749-2321",
-        "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your RV stays in great working order for years to come.",
         "coverage_quotes": [
-          "We are proud to provide quality service in the Nora Springs area."
+          "1002",
+          "W",
+          "Congress",
+          "St,",
+          "Nora",
+          "Springs,",
+          "IA",
+          "50458"
         ],
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your RV stays in great working order for years to come."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1149,14 +1321,20 @@
       "spec": "Runs a mobile service that comes to the customer, alongside the shop in Mallard. Owns the Small Town Campground next door, which is not part of the repair business.",
       "evidence": {
         "checked": "https://www.smalltownrv.com/",
-        "phone_quote": "Call 712-425-3230",
-        "type_quote": "Small Town RV | New & Used RV's & Expert Repair",
+        "phone_quote": "712-425-3230",
         "coverage_quotes": [
-          "112 Miller Street Mallard, IA 50562"
+          "112",
+          "Miller",
+          "Street",
+          "Mallard,",
+          "IA",
+          "50562"
         ],
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Small Town RV | New & Used RV's & Expert Repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1180,13 +1358,19 @@
       "evidence": {
         "checked": "https://www.reistrailer.com/",
         "phone_quote": "712-673-4488",
-        "type_quote": "We are a full service trailer dealership in west central Iowa.",
         "coverage_quotes": [
-          "Our service department offers repair and maintenance on all makes and models of horse, livestock, campers, flat bed, boat, cargo, utility, and toyhauler trailers."
+          "1395",
+          "400th",
+          "Street,",
+          "Westside,",
+          "IA",
+          "51467"
         ],
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are a full service trailer dealership in west central Iowa."
+        },
+        "audited": "2026-12-26"
       }
     }
   ]

@@ -9,7 +9,7 @@ window.RV_LISTINGS_MS = [
    "jackson",
    "meridian",
    "gulfport"
-  ],  "region": null,  "spec": "RV Refrigerators repair and service (no residential refrigerators)",  "reg": "south-ms",  "id": "biz-54d2e09184"
+  ],  "region": null,  "spec": "RV Refrigerators repair and service (no residential refrigerators)",  "reg": "south-ms",  "seen": "Dec 2026",  "id": "biz-54d2e09184"
  },
  {  "n": "Fixin’ to RV LLC",  "c": "Gulfport, MS",  "p": "228-234-1775",  "u": "https://fixintorv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Fixin' to RV LLC is a certified, insured, veteran-owned mobile RV technician service based in Gulfport. It provides RV repairs, inspections, maintenance and training for all types of recreational vehicles, including motor homes and travel trailers, and reports having access to all military bases and campgrounds in the area. It lists Gulfport, D'Iberville, Biloxi, Ocean Springs, Long Beach, Pass Christian, Bay St Louis, Waveland, Diamondhead and Wortham as its coverage towns.",  "g": [
    "mobile tech"
@@ -24,7 +24,7 @@ window.RV_LISTINGS_MS = [
    "waveland",
    "diamondhead",
    "wortham"
-  ],  "region": "Gulf Coast",  "spec": null,  "reg": "coast-ms",  "id": "biz-8595fce8a1"
+  ],  "region": "Gulf Coast",  "spec": null,  "reg": "coast-ms",  "seen": "Dec 2026",  "id": "biz-8595fce8a1"
  },
  {  "n": "Nomad Mobile RV Repair",  "c": "Ocean Springs, MS",  "p": "228-327-1489",  "u": "https://www.nomadmobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Nomad Mobile RV Repair brings service to the customer's location rather than a shop. It specializes in troubleshooting and repairing air conditioners, refrigerators, slide-outs, awnings, leveling gear, water heaters and AC/DC electrical systems, using an NRVTA-certified technician. It charges a $75 service call, $150 per hour, and a $300 per hour after-hours emergency rate. It serves Ocean Springs, Biloxi and Gulfport and surrounding areas.",  "g": [
    "mobile tech",
@@ -33,27 +33,27 @@ window.RV_LISTINGS_MS = [
    "ocean springs",
    "biloxi",
    "gulfport"
-  ],  "region": null,  "spec": null,  "reg": "coast-ms",  "id": "biz-6b48baa72c"
+  ],  "region": null,  "spec": null,  "reg": "coast-ms",  "seen": "Dec 2026",  "id": "biz-6b48baa72c"
  },
  {  "n": "Anthony's Mobile RV Repair Service",  "c": "Jackson, MS",  "p": "225-328-9329",  "u": "https://www.anthonysrvrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Anthony's Mobile RV Repair Service is an independent mobile RV repair business serving Jackson and the surrounding area. It comes to the customer and handles mechanics, oil and filter service, breakdown service, tire and battery changes, electrical, hydraulics, slides, satellite, A/C and heating, water pumps, plumbing, sanitation, fresh and hot water, faucets and showers. It describes itself as locally owned and operated, carrying liability insurance, workers comp and bonding.",  "g": [
    "mobile tech"
   ],  "base": "jackson",  "areas": [
    "jackson"
-  ],  "region": null,  "spec": null,  "reg": "central-ms",  "id": "biz-487c5386aa"
+  ],  "region": null,  "spec": null,  "reg": "central-ms",  "seen": "Dec 2026",  "id": "biz-487c5386aa"
  },
  {  "n": "Town and Country Mobile RV Service",  "c": "Olive Branch, MS",  "p": "662-890-1623",  "u": "https://townandcountryrvservice.com/about-us/",  "t": "mobile",  "e": false,  "r": false,  "d": "Town and Country Mobile RV Service has been operating since 2004 out of Olive Branch and brings mobile RV service to the customer's doorstep with no shop visits required. Founders Barry and Claudia Smith have over 40 years of hands-on RV experience, and the business uses RVIA/RVDA certified technicians factory-trained on Dometic, Norcold, Coleman and Atwood. It is fully licensed and insured in Mississippi and serves Northern Mississippi.",  "g": [
    "mobile tech"
-  ],  "base": "olive branch",  "areas": [],  "region": "Northern Mississippi",  "spec": null,  "reg": "north-ms",  "id": "biz-1724cf062e"
+  ],  "base": "olive branch",  "areas": [],  "region": "Northern Mississippi",  "spec": null,  "reg": "north-ms",  "seen": "Dec 2026",  "id": "biz-1724cf062e"
  },
  {  "n": "Paw Paw's",  "c": "Picayune, MS",  "p": "800-728-2267",  "u": "https://www.pawpawsrvs.com/rv-service",  "t": "center",  "e": false,  "r": true,  "d": "Paw Paw's runs an RV service center in Picayune with 8 RV service bays, computerized diagnostic equipment and the Sealtech 430R rain leak detection system. It offers a wide variety of RV chassis and coach service work, including exterior and interior repair and replacement, mechanical, warranty and collision repairs, routine maintenance, electrical and plumbing, and warranty service for most major RV manufacturers. It explicitly serves customers regardless of where they bought their RV.",  "g": [
    "service center",
    "chassis"
-  ],  "base": "picayune",  "areas": [],  "region": "Mississippi",  "spec": null,  "reg": "south-ms",  "id": "biz-509c536685"
+  ],  "base": "picayune",  "areas": [],  "region": "Mississippi",  "spec": null,  "reg": "south-ms",  "seen": "Dec 2026",  "id": "biz-509c536685"
  },
  {  "n": "County Line Campers",  "c": "Gulfport, MS",  "p": "(228) 299-8898",  "u": "https://www.countylinecampers.com/service-department",  "t": "center",  "e": false,  "r": true,  "d": "County Line Campers operates an RV service center in Gulfport that works on motorhomes, travel trailers, fifth wheels and campers of all major brands. Its listed services include routine maintenance and inspections, brake inspection and repair, wheel bearings, system diagnostics, generator service, appliance repair, 12V and 120V electrical, plumbing and tanks, LP systems, slide-outs and awnings, roof repairs and sealing, and roof and exterior body repairs. It offers same-day service when available, accepts multi-brand warranty work, and says walk-ins are welcome.",  "g": [
    "service center",
    "chassis"
-  ],  "base": "gulfport",  "areas": [],  "region": null,  "spec": null,  "reg": "coast-ms",  "id": "biz-bc9316bb86"
+  ],  "base": "gulfport",  "areas": [],  "region": null,  "spec": null,  "reg": "coast-ms",  "seen": "Dec 2026",  "id": "biz-bc9316bb86"
  },
  {  "n": "S&S Apache",  "c": "Jackson, MS",  "p": "601-372-6426",  "u": "https://www.ssapache.com/service-department/",  "t": "center",  "e": false,  "r": false,  "d": "S&S Apache is an RV dealership in Jackson whose service department works on any style of RV and specializes in baseplate and towbar installation, fifth wheel hitches and major collision damage. It has a full-service paint and body shop and 20 service bays, and lists RV maintenance, collision repair, custom paint, roof repair, slide-out repair and awning repair and installation. It reports customers from all over Mississippi and into neighbouring states.",  "g": [
    "service center",
@@ -79,7 +79,7 @@ window.RV_LISTINGS_MS = [
  },
  {  "n": "Freedom Mobile RV Service LLC.",  "c": "Belmont, MS",  "p": "662-424-0792",  "u": "https://www.freedomrvpower.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Freedom Mobile RV Service is a mobile RV service based in Belmont that comes to the customer. It works on AC and DC electrical systems, electrical upgrades, solar panels, lithium batteries, water heaters and furnaces, and reports vast knowledge of the Spyder Multiplex System with design, implementation and troubleshooting experience on Tiffin and Vanleigh product lines. It lists its service focus as Red Bay, Alabama, the RV capital of the South.",  "g": [
    "mobile tech"
-  ],  "base": "belmont",  "areas": [],  "region": null,  "spec": null,  "reg": "northeast-ms",  "id": "biz-2394545b33"
+  ],  "base": "belmont",  "areas": [],  "region": null,  "spec": null,  "reg": "northeast-ms",  "seen": "Dec 2026",  "id": "biz-2394545b33"
  },
  {  "n": "MICHAEL'S RV CENTER, INC",  "c": "Columbia, MS",  "p": "601-736-0468",  "u": "https://michaelsrvcenter.com/",  "t": "center",  "e": false,  "r": false,  "d": "Michael's RV Center has operated at the same location in Columbia since 2001 and describes itself as having top notch service technicians and a full line of parts. It began as mobile service from the owner's home and grew into a full service RV facility. It invites customers to come see the facility for RV service and to check out its used RVs.",  "g": [
    "service center"

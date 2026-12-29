@@ -81,12 +81,18 @@
         "checked": "https://www.rythervguy.com/",
         "phone_quote": "651-283-5054",
         "coverage_quotes": [
-          "Mobile RV Technician Ryan (RY), proudly serving Minnesota and Florida, delivers reliable, professional RV services you can count on."
+          "proudly",
+          "serving",
+          "Minnesota",
+          "and",
+          "Florida"
         ],
-        "type_quote": "Trustworthy mobile RV technician servicing out of Minnesota and Florida.",
-        "emergency_quote": null,
-        "roadside_quote": "emergency roadside assistance",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Trustworthy mobile RV technician servicing out of Minnesota and Florida.",
+          "roadside_quote": "emergency roadside assistance"
+        },
+        "audited": "2026-12-26"
       },
       "reg": [
         "twin-cities-mn",
@@ -126,7 +132,7 @@
         "Blaine"
       ],
       "region": null,
-      "spec": "Seasonal: 6/8 - 10/15 Scandia, MN",
+      "spec": "The site now says it serves the Rio Grande Valley, Texas. Ask about Minnesota dates when you call.",
       "evidence": {
         "checked": "https://markhamrvservices.com/",
         "phone_quote": "651-416-0965",
@@ -163,12 +169,22 @@
         "checked": "https://www.adventurelundtotalrv.com/",
         "phone_quote": "701-610-1499",
         "coverage_quotes": [
-          "Serving the lakes country of Minnesota, North & South Dakota."
+          "Serving",
+          "the",
+          "lakes",
+          "country",
+          "of",
+          "Minnesota,",
+          "North",
+          "&",
+          "South",
+          "Dakota."
         ],
-        "type_quote": "AdventureLund Total RV offers mobile RV repair services you can count on.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "AdventureLund Total RV offers mobile RV repair services you can count on."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "lakes-mn"
     },
@@ -233,12 +249,17 @@
         "checked": "https://www.happycamperonsiterepair.com/",
         "phone_quote": "(763) 329-7252",
         "coverage_quotes": [
-          "Based in Ham Lake, MN, we’re passionate about delivering reliable service and making sure you’re fully satisfied every time."
+          "Based",
+          "in",
+          "Ham",
+          "Lake,",
+          "MN"
         ],
-        "type_quote": "Happy Camper Mobile RV Service",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Happy Camper Mobile RV Service"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -266,12 +287,22 @@
         "checked": "https://truemnhandyman.com/services",
         "phone_quote": "(763) 567-2699",
         "coverage_quotes": [
-          "Providing Bumper to Bumper Repair and Maintenance. Authorized for Extended Warranty & Insurance Claims"
+          "Mobile",
+          "RV",
+          "and",
+          "camper",
+          "repair,",
+          "maintenance,",
+          "and",
+          "inspections",
+          "across",
+          "Minnesota."
         ],
-        "type_quote": "On-site Mobile RV/Camper Services",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "On-site Mobile RV/Camper Services"
+        },
+        "audited": "2026-12-26"
       },
       "reg": [
         "twin-cities-mn",
@@ -312,12 +343,20 @@
         "checked": "https://www.hilltopcamper.com/rv-service/rv-service",
         "phone_quote": "320-763-7701",
         "coverage_quotes": [
-          "Hilltop Camper & RV provides expert RV repair, maintenance, diagnostics, and support across our Alexandria, Brainerd, Rochester, and Twin Cities locations."
+          "mobile",
+          "service",
+          "is",
+          "available",
+          "from",
+          "Alexandria",
+          "and",
+          "Brainerd."
         ],
-        "type_quote": "Yes, we offer mobile RV service from select locations including Alexandria and Brainerd.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Yes, we offer mobile RV service from select locations including Alexandria and Brainerd."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -346,12 +385,20 @@
         "checked": "https://www.bullyanrvs.com/rv-service",
         "phone_quote": "(218) 729-9111",
         "coverage_quotes": [
-          "4956 Miller Trunk Hwy. Duluth, MN 55811"
+          "4956",
+          "Miller",
+          "Trunk",
+          "Hwy",
+          "•",
+          "Duluth,",
+          "MN",
+          "55811"
         ],
-        "type_quote": "Our 24-bay service center is one of the largest in northern Minnesota",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our 24-bay service center is one of the largest in northern Minnesota"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -414,12 +461,26 @@
         "checked": "https://www.markquartrvramsey.com/rv-service",
         "phone_quote": "(763) 712-1393",
         "coverage_quotes": [
-          "7405 US-10 • Ramsey, MN 55303"
+          "We",
+          "offer",
+          "a",
+          "wide",
+          "variety",
+          "of",
+          "RV",
+          "services",
+          "and",
+          "repairs",
+          "at",
+          "our",
+          "Ramsey-based",
+          "dealership."
         ],
-        "type_quote": "Our mission is to provide quality service and repairs each time an RV rolls through our shop",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our mission is to provide quality service and repairs each time an RV rolls through our shop"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -445,18 +506,26 @@
         "checked": "https://www.woldsrvsales.com/rv-service",
         "phone_quote": "218-847-5471",
         "coverage_quotes": [
-          "2221 Highway 10 West Detroit Lakes MN 56501"
+          "2221",
+          "Highway",
+          "10",
+          "West,",
+          "Detroit",
+          "Lakes,",
+          "MN",
+          "56501"
         ],
-        "type_quote": "We service and repair all brands, makes and models. In our shop or on your site.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We service and repair all brands, makes and models. In our shop or on your site."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "PleasureLand RV",
       "c": "Brainerd, MN",
-      "p": "1-800-862-8603",
+      "p": "218-454-7800",
       "u": "https://www.pleasurelandrv.com/rv-parts-and-service",
       "t": "both",
       "e": false,
@@ -480,15 +549,16 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "checked": "https://www.pleasurelandrv.com/rv-parts-and-service",
-        "phone_quote": "1-800-862-8603",
+        "checked": "https://www.pleasurelandrv.com/contact-us",
+        "phone_quote": "Brainerd Mobile & Service Center: 218-454-7800",
         "coverage_quotes": [
-          "With one of the most complete RV service facilities in the U.S., PleasureLand gives you the expert service you need to handle your minor or major maintenance, warranty or repair needs to your satisfaction."
+          "17301 State Highway 371 N, Brainerd, MN 56401"
         ],
-        "type_quote": "Complete Body Shop Repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Complete Body Shop Repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -565,15 +635,22 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "checked": "https://allcamper.com/rv-body-repair-in-st-cloud-mn/",
+        "checked": "https://allcamper.com/",
         "phone_quote": "(320) 443-0163",
         "coverage_quotes": [
-          "At All Campers, we provide RV body repair in St. Cloud, MN for all types of campers and motorhomes."
+          "24010",
+          "Firehall",
+          "Lane,",
+          "St.",
+          "Cloud,",
+          "MN",
+          "56301"
         ],
-        "type_quote": "RV Collision Repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Collision Repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -603,12 +680,21 @@
         "checked": "https://www.rvsolutionsmn.com/services",
         "phone_quote": "(320) 760-1201",
         "coverage_quotes": [
-          "4172 County Rd 82 NW / Alexandria, MN 56308"
+          "4172",
+          "County",
+          "Rd",
+          "82",
+          "NW",
+          "/",
+          "Alexandria,",
+          "MN",
+          "56308"
         ],
-        "type_quote": "We work on nearly all makes and models of RVs, campers, 5th wheels, motorhomes, and camper vans.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We work on nearly all makes and models of RVs, campers, 5th wheels, motorhomes, and camper vans."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -637,12 +723,19 @@
         "checked": "https://www.shorelinerv.com/",
         "phone_quote": "(320) 634-6167",
         "coverage_quotes": [
-          "RV Service and Repair in Alexandria and the lakes area!"
+          "609",
+          "N",
+          "Nokomis",
+          "St,",
+          "Alexandria,",
+          "MN",
+          "56308"
         ],
-        "type_quote": "We specialize in providing mobile RV service, which means we come to you, ensuring convenient and hassle-free repairs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in providing mobile RV service, which means we come to you, ensuring convenient and hassle-free repairs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -667,12 +760,26 @@
         "checked": "https://rvroofrenewal.com/",
         "phone_quote": "(612) 516-5130",
         "coverage_quotes": [
-          "RV Roof Renewal repairs and restores RV roofs across Minnesota using commercial-grade roofing systems."
+          "We",
+          "come",
+          "to",
+          "your",
+          "home,",
+          "storage",
+          "lot,",
+          "or",
+          "campground",
+          "—",
+          "anywhere",
+          "in",
+          "Minnesota."
         ],
-        "type_quote": "RV Roof Repair Minnesota",
-        "emergency_quote": "24-Hour Emergency Service",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Roof Repair Minnesota",
+          "emergency_quote": "24-Hour Emergency Service"
+        },
+        "audited": "2026-12-26"
       },
       "reg": [
         "twin-cities-mn",
@@ -721,12 +828,19 @@
         "checked": "https://owatonnarvservices.com/",
         "phone_quote": "507-451-4479",
         "coverage_quotes": [
-          "We serve customers from all over southeastern Minnesota and northeastern Iowa, including Owatonna, Faribault, Waseca, Northfield, New Prague, Janesville, Albert Lea, Austin, Rochester, Cannon Falls, Kenyon, Ellendale, Clarks Grove, Blooming Prairie, Mason City and Clear Lake."
+          "1951",
+          "SE",
+          "38th",
+          "St.",
+          "Owatonna,",
+          "MN",
+          "55060"
         ],
-        "type_quote": "Owatonna RV Services is a service shop that has been owned and operated by Jeff and Julie Wanous since 1986.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Owatonna RV Services is a service shop that has been owned and operated by Jeff and Julie Wanous since 1986."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -820,12 +934,18 @@
         "checked": "https://www.rvrepairrenovation.com/",
         "phone_quote": "(507) 475-1574",
         "coverage_quotes": [
-          "Located in Southern Minnesota."
+          "8100",
+          "Northwest",
+          "21st",
+          "Ave.,",
+          "Medford,",
+          "MN"
         ],
-        "type_quote": "Water intrusion repair, structural restoration, and specialty projects for Class A Motorhomes, Motorcoaches and Institutional Fleet vehicles Across Southern MN.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Water intrusion repair, structural restoration, and specialty projects for Class A Motorhomes, Motorcoaches and Institutional Fleet vehicles Across Southern MN."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -916,12 +1036,27 @@
         "checked": "https://midwestrvrepair.com/",
         "phone_quote": "(507) 990-9594",
         "coverage_quotes": [
-          "If you need RV repair services in Rochester, Stewartville or Grand Meadow, MN, rely on the experts at Midwest RV Repair."
+          "We",
+          "provide",
+          "mobile",
+          "RV",
+          "repair",
+          "services",
+          "in",
+          "Stewartville,",
+          "Rochester,",
+          "Grand",
+          "Meadow,",
+          "MN",
+          "and",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "We'll travel to you to fix up your RV.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We'll travel to you to fix up your RV."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -950,12 +1085,18 @@
         "checked": "https://fourseasonsrvrepair.wixsite.com/home",
         "phone_quote": "(910) 650-1922",
         "coverage_quotes": [
-          "Rochester, MN, USA"
+          "Servicing",
+          "Rochester,",
+          "MN",
+          "and",
+          "Surrounding",
+          "Area"
         ],
-        "type_quote": "Available 7 days a week",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Available 7 days a week"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -985,12 +1126,22 @@
         "checked": "https://www.southsidetireandauto.com/rv-repair-and-service/",
         "phone_quote": "218-326-0363",
         "coverage_quotes": [
-          "RV Repair Experts in Grand Rapids, MN"
+          "Motorhome,",
+          "fifth",
+          "wheel",
+          "and",
+          "camper",
+          "repair",
+          "in",
+          "Grand",
+          "Rapids,",
+          "MN."
         ],
-        "type_quote": "We specialize in chassis work for engines and transmissions",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in chassis work for engines and transmissions"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1019,12 +1170,20 @@
         "checked": "https://www.jerrystransmissions.com/index.php/services/rv-service-repairs",
         "phone_quote": "(320) 395-2529",
         "coverage_quotes": [
-          "At Jerry's Transmission Service, Inc in Lester Prairie, we understand the importance of keeping your RV reliable and road-ready at all times."
+          "18448",
+          "County",
+          "Rd",
+          "9,",
+          "Lester",
+          "Prairie,",
+          "MN",
+          "55354"
         ],
-        "type_quote": "Gas or diesel, big or small, we repair and maintain brake systems, engines, transmissions, tires, suspensions, pumps, and electronics on all RVs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Gas or diesel, big or small, we repair and maintain brake systems, engines, transmissions, tires, suspensions, pumps, and electronics on all RVs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1052,12 +1211,19 @@
         "checked": "https://www.kecksrepair.com/services/rv-service-in-owatonna-mn",
         "phone_quote": "(507) 455-2679",
         "coverage_quotes": [
-          "Keck's Repair Inc, 7123 SW 82nd Ave, Owatonna, MN 55060, (507) 455-2679"
+          "7123",
+          "SW",
+          "82nd",
+          "Ave,",
+          "Owatonna,",
+          "MN",
+          "55060"
         ],
-        "type_quote": "Engine and drivetrain repairs",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Engine and drivetrain repairs"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1086,12 +1252,21 @@
         "checked": "https://kremerservices.net/contact/",
         "phone_quote": "651 - 455 - 1604",
         "coverage_quotes": [
-          "1095 50th St. E Inver Grove Heights, MN 55077"
+          "1095",
+          "50th",
+          "St.",
+          "E",
+          "Inver",
+          "Grove",
+          "Heights,",
+          "MN",
+          "55077"
         ],
-        "type_quote": "Contact",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Contact"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1150,12 +1325,17 @@
         "checked": "https://www.uprightrvllc.com/contact",
         "phone_quote": "320-630-7470",
         "coverage_quotes": [
-          "Serving Minnesota and surrounding areas."
+          "Serving",
+          "Minnesota",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "Whether you're looking for a thorough RV inspection or need expert repairs, you're in the right place.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Whether you're looking for a thorough RV inspection or need expert repairs, you're in the right place."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1177,15 +1357,24 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "checked": "https://brand.site/campsitervrepair/contact",
+        "checked": "https://brand.site/campsitervrepair",
         "phone_quote": "763-245-6570",
         "coverage_quotes": [
-          "Call, Text, or fill out the form above! 763-245-6570"
+          "Campsite",
+          "RV",
+          "Repair",
+          "is",
+          "based",
+          "out",
+          "of",
+          "Princeton",
+          "MN!"
         ],
-        "type_quote": "My Website",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "My Website"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1213,12 +1402,19 @@
         "checked": "https://www.experttruckandrv.com/",
         "phone_quote": "507-367-2333",
         "coverage_quotes": [
-          "Located at Buy RV Sell RV in Oronoco, MN"
+          "614",
+          "Vintage",
+          "Rd",
+          "NW",
+          "Oronoco,",
+          "MN",
+          "55960"
         ],
-        "type_quote": "RV Chassis Repair & Service",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Chassis Repair & Service"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1273,12 +1469,21 @@
         "checked": "https://www.suitewheelsrv.com/",
         "phone_quote": "(612) 968-2698",
         "coverage_quotes": [
-          "Fully Mobile RV Repair & Inspection Specialists Proudly serving the Twin Cities Metro Area and beyond!"
+          "Proudly",
+          "serving",
+          "the",
+          "Twin",
+          "Cities",
+          "Metro",
+          "Area",
+          "and",
+          "beyond!"
         ],
-        "type_quote": "We also service food trucks, mobile labs, ice houses, and horse trailers.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We also service food trucks, mobile labs, ice houses, and horse trailers."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "twin-cities-mn"
     }

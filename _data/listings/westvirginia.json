@@ -99,17 +99,22 @@
         "Martinsburg"
       ],
       "region": null,
-      "spec": "No warranty repairs, and no residential refrigerators or AquaHot.",
+      "spec": "Limited service November to March. No warranty repairs, and no residential refrigerators or AquaHot.",
       "evidence": {
         "checked": "https://rvroadtech.com/",
-        "phone_quote": "Text or call 304-207-8189",
+        "phone_quote": "304-207-8189",
         "coverage_quotes": [
-          "RV Road tech mobile rv repair Serving the MARTINSBURG, WINCHESTER Area"
+          "Serving",
+          "the",
+          "MARTINSBURG,",
+          "WINCHESTER",
+          "Area"
         ],
-        "type_quote": "RV Road Tech performs service work on:",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Road Tech performs service work on:"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -290,12 +295,20 @@
         "checked": "https://www.mountainhighrvshineandrepair.com/",
         "phone_quote": "1-681-327-4463",
         "coverage_quotes": [
-          "We specialize in premium mobile RV detailing and maintenance throughout Morgantown, Star City, Westover, and Cheat Lake."
+          "throughout",
+          "Morgantown,",
+          "Star",
+          "City,",
+          "Westover,",
+          "and",
+          "Cheat",
+          "Lake"
         ],
-        "type_quote": "pulling up to your driveway for expert mobile RV repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "pulling up to your driveway for expert mobile RV repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
