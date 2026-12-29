@@ -41,4 +41,12 @@ assert.deepStrictEqual(G.maybe(G.tokens({ ty: 'class-a' }), ['generator']), { te
 assert.strictEqual(G.maybe(G.tokens({ ty: 'class-a' }), ['standard', 'macerator']).id, '');
 assert.deepStrictEqual(G.answer({ tankheater: 1 }, 'alde', true).tankheater, 0);
 assert.deepStrictEqual(G.cleanHas({ propane: 1, junk: 1, awning: 'yes', tankheater: 1, alde: 1 }), { propane: 1 });
+// a yes beats the type, a propane appliance beats "no propane", and the reason given is true
+assert.strictEqual(G.fit(G.tokens({ ty: 'class-b', has: { slides: 1 } }), ['slides']), 1);
+assert.strictEqual(G.fit(G.tokens({ ty: 'class-a', has: { propane: 0, absorption: 1 } }), ['propane']), undefined);
+assert.strictEqual(G.why(G.tokens({ ty: 'travel-trailer' }), ['towcar'], {}).text, 'Not usual on your RV type');
+assert(/^You said no/.test(G.why(G.tokens({ ty: 'class-a', has: { towcar: 0 } }), ['towcar'], { towcar: 0 }).text));
+// the old lists offered these toilets to every type
+for (const ty of Object.keys(G.TYPES)) for (const t of ['cassette', 'composting', 'macerator'])
+  assert.strictEqual(G.fit(G.tokens({ ty }), [t]), undefined, ty + ' ' + t);
 console.log('checklists: rules match the equipment list');

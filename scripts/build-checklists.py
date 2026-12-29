@@ -55,7 +55,7 @@ def chip(kind, name, value, label, attrs="", gate=None):
 def questions(d):
     """The other lists: the saved RV (drawn by checklist.js), then only the questions about today."""
     o = [] if d.get("buying") else ['<div id="cl-rv"></div>']
-    if not d.get("buying") and "bus" not in d.get("not_for", []):
+    if "bus" not in d.get("not_for", []) and (not d.get("buying") or any(c[0] == "bus" for c in d["options"][0]["choices"])):
         o.append(BUS_NOTE)
     for q in d["options"]:
         o.append('<fieldset class="q"%s><legend>%s</legend><div class="chips">' % (when(q), E(q["label"])))

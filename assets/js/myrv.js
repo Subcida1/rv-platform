@@ -438,8 +438,13 @@
   /* the fill-out dialog. add: a second RV. start: what a specs page link filled in. */
   function edit(step, add, start) {
     if (!fresh()) return;
+    var opened = stored();
     G.openFlow({ rv: add ? null : start || rv, step: step, done: 'Save and see My RV',
-      save: function (next) { save(next, add); } });
+      save: function (next) {
+        /* a refresh may have run while the dialog was open, so compare with what it opened on */
+        if (stored() !== opened) { fresh(true); note('Your saved RVs changed in another tab, so nothing was saved. Try again.'); return; }
+        save(next, add);
+      } });
   }
 
   function save(next, add) {

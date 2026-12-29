@@ -37,12 +37,12 @@
 
   /* k: one = pick one, many = tap all you have, yn = yes or no. o: [id, label, which RVs can have it] */
   var STEPS = [
-    { id: 'type', name: 'RV type', h: 'What kind of RV is it?', p: 'This one answer does the most. It sorts trailers from motorhomes on every checklist.' },
+    { id: 'type', name: 'RV type', h: 'What kind of RV is it?', p: 'This one answer does the most. It sorts trailers from motorhomes on your checklists.' },
     { id: 'model', name: 'Make and model', h: 'Which one is it?', p: 'Optional. It names your RV here and brings up its recalls, specs and manual on My RV.' },
     { id: 'water', name: 'Water', h: 'Water and toilet', p: 'Skip anything you are not sure about. You can add it later.', qs: [
-      { id: 'toilet', q: 'Toilet', k: 'one', when: '!pm', o: [['standard', 'Standard'], ['macerator', 'Macerator'], ['cassette', 'Cassette or portable', 'tt popup tc b c bus'], ['composting', 'Composting'], ['notoilet', 'None', 'tt popup tc b bus']] },
+      { id: 'toilet', q: 'Toilet', k: 'one', o: [['standard', 'Standard'], ['macerator', 'Macerator'], ['cassette', 'Cassette or portable'], ['composting', 'Composting'], ['notoilet', 'None', 'tt popup tc b bus']] },
       { id: 'heater', q: 'Water heater', k: 'one', o: [['tankheater', 'Tank'], ['tankless', 'Tankless'], ['truma', 'Truma Combi', 'tt popup tc b c th a bus'], ['alde', 'Alde', 'tt tc b c fw'], ['aquahot', 'Aqua-Hot', 'fw b c a bus'], ['noheater', 'None', 'tt popup tc b bus']] },
-      { id: 'plumb', q: 'Also on the water lines', k: 'many', o: [['ice', 'Ice maker or water dispenser', 'tt fw th c a pm bus'], ['washer', 'Washer or dryer', 'tt fw th c a pm bus'], ['dishwasher', 'Dishwasher'], ['outkitchen', 'Outside kitchen'], ['flush', 'Black tank flush', 'tt fw th tc b c a bus'], ['tankpads', 'Tank heating pads', 'tt fw th tc b c a bus'], ['macpump', 'Macerator pump', '!pm']] }] },
+      { id: 'plumb', q: 'Also on the water lines', k: 'many', o: [['ice', 'Ice maker or water dispenser', 'tt fw th c a pm bus'], ['washer', 'Washer or dryer', 'tt fw th c a pm bus'], ['dishwasher', 'Dishwasher'], ['outkitchen', 'Outside kitchen'], ['flush', 'Black tank flush', 'tt fw th tc b c a bus'], ['tankpads', 'Tank heating pads', 'tt fw th tc b c a bus'], ['macpump', 'Macerator pump']] }] },
     { id: 'gas', name: 'Propane and appliances', h: 'Propane and appliances', p: 'Propane turns whole safety sections on or off, so it gets its own question.', qs: [
       { id: 'propane', q: 'Does it have propane?', k: 'yn', o: [['propane', 'Yes']] },
       { id: 'fridge', q: 'Fridge', k: 'one', when: '!pm', o: [['absorption', 'Propane or two-way'], ['compressor', '12V compressor'], ['resfridge', 'Residential', 'tt fw th c a bus']] },
@@ -60,7 +60,7 @@
     dishwasher: 'a dishwasher', outkitchen: 'an outside kitchen', flush: 'a black tank flush', tankpads: 'tank heating pads',
     macpump: 'a macerator pump', propane: 'propane', absorption: 'a propane or two-way fridge', compressor: 'a compressor fridge',
     resfridge: 'a residential fridge', ac: 'an air conditioner', unvented: 'a portable propane heater', dieselheat: 'a diesel air heater',
-    woodstove: 'a wood stove', leadacid: 'a lead-acid battery', agm: 'an AGM or gel battery', lithium: 'a lithium battery',
+    woodstove: 'a wood stove', leadacid: 'a flooded lead-acid battery', agm: 'an AGM or gel battery', lithium: 'a lithium battery',
     generator: 'a generator', solar: 'solar', inverter: 'an inverter', slides: 'slide-outs', awning: 'an awning',
     autolevel: 'powered leveling jacks', steps: 'power or folding steps', poproof: 'a pop-up roof', tentends: 'tent ends',
     dropbed: 'a drop-down bed', fishhouse: 'a drop-down frame', fuel: 'a fuel station', pets: 'pets on board',
@@ -118,9 +118,12 @@
     eachQ(function (q) {
       q.o.forEach(function (o) {
         var gone = fit(types, q.when) === 0 || fit(types, o[2]) === 0;
-        on[o[0]] = gone ? 0 : has[o[0]];
+        /* a yes beats the type: an unusual RV is still this person's RV */
+        on[o[0]] = gone && has[o[0]] !== 1 ? 0 : has[o[0]];
       });
     });
+    /* "no propane" beside a propane appliance cannot both be right: keep the propane steps */
+    if (on.propane === 0 && (on.absorption === 1 || on.unvented === 1)) on.propane = undefined;
     return on;
   }
 
@@ -179,12 +182,14 @@
     return text === 'For ' ? null : { text: text, id: one };
   }
   /* for a hidden step: why it is hidden, and the one thing that would bring it back */
-  function why(on, rule) {
+  function why(on, rule, has) {
     var found = parts(on, rule, 0), eq = [], ty = [];
     found.forEach(function (g) {
       if (!g.ty.length) eq = eq.concat(g.eq); else ty.push(KINDS[g.ty[0]]);
     });
     eq = eq.filter(function (t, i) { return t !== '!noheater' && eq.indexOf(t) === i; });
+    /* hidden by the type, not by anything the reader answered */
+    if (eq.length && !eq.every(function (t) { return has && has[t] === 0; })) return { text: 'Not usual on your RV type', id: eq.length === 1 ? eq[0] : '' };
     if (eq.length) return { text: 'You said no ' + orList(eq.map(function (t) { return says(t).replace(/^(an?|no) /, ''); })), id: eq.length === 1 ? eq[0] : '' };
     return { text: ty.length ? 'For ' + orList(ty) : 'Does not fit your RV', id: '' };
   }
@@ -265,7 +270,7 @@
     var body = dlg.querySelector('.rvf-body');
 
     function types() { return typeWords(rv.ty); }
-    function opts(q) { var on = types(); return q.o.filter(function (x) { return fit(on, x[2]) !== 0; }); }
+    function opts(q) { var on = types(); return q.o.filter(function (x) { return fit(on, x[2]) !== 0 || rv.has[x[0]] === 1; }); }
     function shown(q) { return fit(types(), q.when) !== 0 && opts(q).length > 0; }
     function steps() { return STEPS.filter(function (s) { return !s.qs || s.qs.some(shown); }); }
     function answered(q) {
@@ -279,9 +284,17 @@
     }
     /* partly filled make and model: say so and stay */
     function half() { return !!(rv.mk || rv.md || rv.yr) && !(rv.mk && rv.md && rv.yr); }
+    var last = rv.ty, kept = {}, touched = false;
     function setType(ty) {
-      if (rv.ty && TYPES[rv.ty][1] !== (TYPES[ty] || [])[1]) { rv.has = {}; delete rv.mk; delete rv.md; delete rv.yr; unsure = {}; }
-      rv.ty = ty;
+      var was = last && TYPES[last][1], now = TYPES[ty][1];
+      if (was && was !== now) {
+        kept[was] = { has: rv.has, mk: rv.mk, md: rv.md, yr: rv.yr };
+        var back = kept[now] || { has: {} };
+        rv.has = back.has;
+        ['mk', 'md', 'yr'].forEach(function (k) { if (back[k]) rv[k] = back[k]; else delete rv[k]; });
+        unsure = {};
+      }
+      rv.ty = last = ty;
     }
     function chip(type, name, val, label, on, quiet) {
       return '<label class="chip' + (quiet ? ' quiet' : '') + '"><input type="' + type + '" name="' + name + '" value="' + val + '"' +
@@ -369,10 +382,13 @@
       draw(true);
       if (step === 'model' && !list && !failed) models().then(function (m) { list = m; }, function () { failed = true; }).then(function () { if (dlg.isConnected && step === 'model') draw(); });
     }
-    function shut() {
+    function shut(finished) {
       dlg.close();
       dlg.remove();
-      if (half()) { delete rv.mk; delete rv.md; delete rv.yr; if (old && old.md && old.ty === rv.ty) { rv.mk = old.mk; rv.md = old.md; rv.yr = old.yr; } }
+      /* a guess from old ticks is saved only once the reader has touched or finished it */
+      if (o.guessed && !touched && !finished) return;
+      if (!rv.ty && last) rv.ty = last;
+      if (half()) { delete rv.mk; delete rv.md; delete rv.yr; if (old && old.yr && old.ty === rv.ty) { rv.mk = old.mk; rv.md = old.md; rv.yr = old.yr; } }
       rv.has = cleanHas(rv.has);
       if (!Object.keys(rv.has).length) delete rv.has;
       if (rv.ty) o.save(rv);
@@ -381,13 +397,14 @@
     dlg.addEventListener('click', function (e) {
       var b = e.target.closest('button');
       if (!b) return;
-      if (b.hasAttribute('data-shut')) shut();
+      if (b.hasAttribute('data-shut')) shut(!!b.closest('.rvf-foot'));
       else if (b.dataset.go) go(b.dataset.go);
     });
     dlg.addEventListener('cancel', function (e) { e.preventDefault(); shut(); });
     dlg.addEventListener('change', function (e) {
       var i = e.target, v = i.value, car = i.getAttribute('data-car');
       complain('');
+      touched = true;
       if (car) {
         rv[car] = v;
         if (car === 'mk') rv.md = rv.yr = '';

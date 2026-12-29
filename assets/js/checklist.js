@@ -79,13 +79,15 @@
     }
     if (!rv) {
       return '<section class="invite" aria-label="My RV"><h2>Make this list fit your RV</h2>' + pic('travel-trailer') +
-        '<p>Tell us what you have once. Every checklist then shows only the steps that apply.</p>' +
+        '<p>Tell us what you have once. Most checklists then hide the steps that do not fit.</p>' +
         '<button type="button" class="btn btn-primary" data-fill="type">Add my RV</button><p class="fine">No account. Saved in this browser.</p></section>';
     }
     return '<div class="mine">' + pic(G.TYPES[rv.ty][2]) + '<a href="my-rv"><b>' + esc(name(rv)) + '</b><span>' + esc(rv.md ? G.TYPES[rv.ty][0] : 'My RV') + '</span></a>' +
       '<button type="button" class="btn btn-secondary btn-sm" data-fill="type" aria-label="Edit my RV">Edit</button></div>' +
       (unsaved ? '<p class="note-sm" role="alert">This browser would not save it, so it lasts for this visit only.</p>' : '');
   }
+
+  function said(id) { return id === '!noheater' ? 'a water heater' : G.SAYS[id]; }
 
   function label(el, html) {
     var was = el.querySelector('.iff');
@@ -110,15 +112,15 @@
           hidden++;
           if (showHidden) {
             off = true;
-            var w = G.why(on, rule);
+            var w = G.why(on, rule, rv.has);
             html = esc(w.text) + (w.id ? ' <button type="button" data-yes="' + w.id + '">I do have this</button>' : ' <button type="button" data-fill="type">Edit my RV</button>');
           }
         }
       } else if (f === undefined) {
         var m = G.maybe(on, rule);
         if (m) {
-          html = mine && !buying && m.id ? 'Do you have ' + esc(m.id === '!noheater' ? 'a water heater' : G.SAYS[m.id]) + '? <button type="button" data-yes="' + m.id +
-            '">Yes</button> <button type="button" data-no="' + m.id + '">No</button>' : esc(m.text);
+          html = mine && !buying && m.id ? 'Do you have ' + esc(said(m.id)) + '? <button type="button" data-yes="' + m.id + '" aria-label="Yes, I have ' + esc(said(m.id)) +
+            '">Yes</button> <button type="button" data-no="' + m.id + '" aria-label="No, I do not have ' + esc(said(m.id)) + '">No</button>' : esc(m.text);
         }
       }
       el.hidden = f === 0 && !off;
@@ -164,7 +166,7 @@
         var p = k.split(':'), v = p[1];
         if (!old[k]) return;
         if (p[0] === 'has-' + v && SAME.split(' ').indexOf(v) >= 0 && !(v === 'propane' && /^(spring|winterize|yearly)$/.test(list))) rv.has[v] = 1;
-        if (p[0] === 'toilet' && /^(cassette|composting|notoilet)$/.test(v)) rv.has[v] = 1;
+        if (p[0] === 'toilet' && list !== 'arriving' && /^(cassette|composting|notoilet)$/.test(v)) rv.has[v] = 1;
         if (p[0] === 'type' && v !== 'tt' && TYPE_FOR[v]) rv.ty = TYPE_FOR[v];
       });
     });
@@ -176,11 +178,12 @@
     var n = steps.filter(function (el) { return G.fit(on, el.dataset.when) !== 0; }).length;
     return n + ' of ' + total + ' steps on this list fit your RV';
   }
-  function save(old, next) {
-    if (moved()) return;
+  function save(old, next, opened) {
+    /* another tab may have redrawn this page while the dialog was open, so compare with then */
+    if (raw() !== opened) { draw(); window.alert('Your saved RV changed in another tab, so nothing was saved. Try again.'); return; }
     var other = !!old && (G.changed(old, next) || (!!old.yr && !!next.yr && old.yr !== next.yr));
     var jobs = Object.keys(read('myrv-done') || {}).length;
-    if (other && (old.md || jobs) && !window.confirm('You have a ' + name(old) + ' saved. Saving this one replaces it' + (jobs ? ' and clears the jobs you marked Done.' : '.'))) return;
+    if (other && (old.md || old.has || jobs) && !window.confirm('You have a ' + name(old) + ' saved. Saving this one replaces it' + (jobs ? ' and clears the jobs you marked Done.' : '.'))) return;
     if (!old || other || old.mk !== next.mk || old.md !== next.md) {
       delete next.alt;
       delete next.fp;
@@ -190,9 +193,9 @@
     write(other ? { myrv: next, 'myrv-done': {} } : { myrv: next });
   }
   function fill() {
-    var old = saved();
-    G.openFlow({ rv: old || guess(), step: 'type', done: 'Show my checklist', count: counted,
-      save: function (next) { save(old, next); draw(); var at = root.querySelector('[data-fill]'); if (at) at.focus(); } });
+    var old = saved(), opened = raw();
+    G.openFlow({ rv: old || guess(), guessed: !old, step: 'type', done: 'Show my checklist', count: counted,
+      save: function (next) { save(old, next, opened); draw(); var at = root.querySelector('[data-fill]'); if (at) at.focus(); } });
   }
   function say(el, id, yes) {
     if (moved()) return;
