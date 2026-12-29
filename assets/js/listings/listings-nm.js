@@ -26,13 +26,13 @@ window.RV_LISTINGS_NM = [
    "bosque farms",
    "sandia park",
    "peralta"
-  ],  "region": "Central New Mexico",  "spec": "Shop visits are typically only necessary for major structural damage, full roof replacements, or chassis repairs requiring a lift.",  "reg": "albuquerque",  "seen": "Sep 2026",  "id": "biz-fdd8c7f1ed"
+  ],  "region": "Central New Mexico",  "spec": "Shop visits are typically only necessary for major structural damage, full roof replacements, or chassis repairs requiring a lift.",  "reg": "albuquerque",  "seen": "Dec 2026",  "id": "biz-fdd8c7f1ed"
  },
  {  "n": "Sean's RV Service & Repair",  "c": "Albuquerque, NM",  "p": "(505) 385-7369",  "u": "https://www.seansrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Sean's RV Service & Repair is a mobile RV repair business in Albuquerque with more than 25 years of experience. The site says the technician comes to you for electrical systems, plumbing, winterizing and de-winterizing, appliances, satellites, slide-outs, awnings, leveling systems and trailer axle service. Standard hours are Monday through Friday 8am to 5pm, with weekends closed.",  "g": [
    "mobile"
   ],  "base": "albuquerque",  "areas": [
    "albuquerque"
-  ],  "reg": "albuquerque",  "seen": "Sep 2026",  "id": "biz-e4e1287ed1"
+  ],  "reg": "albuquerque",  "seen": "Dec 2026",  "id": "biz-e4e1287ed1"
  },
  {  "n": "En Route RV Repair, LLC",  "c": "Albuquerque, NM",  "p": "575-973-2453",  "u": "https://enroutervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "En Route RV Repair is a mobile RV repair and service company in Albuquerque that comes to your location instead of you taking the RV to a dealer. Its certified technician handles mobile repair plus A/C cleaning, furnace checks, roof inspections, maintenance and orientation on RV upkeep. The site lists coverage in Albuquerque and surrounding towns including Bernalillo, Carnuel, Tijeras, Cedar Crest, Edgewood, Moriarty, Belen, Los Lunas, Sandia Park and Rio Rancho.",  "g": [
    "mobile"
@@ -48,7 +48,7 @@ window.RV_LISTINGS_NM = [
    "los lunas",
    "sandia park",
    "rio rancho"
-  ],  "region": "Albuquerque and surrounding areas",  "reg": "albuquerque",  "seen": "Sep 2026",  "id": "biz-ee3012eec4"
+  ],  "region": "Albuquerque and surrounding areas",  "reg": "albuquerque",  "seen": "Dec 2026",  "id": "biz-ee3012eec4"
  },
  {  "n": "Cary's RV Services, LLC",  "c": "Albuquerque, NM",  "p": "(505) 401-5397",  "u": "https://carysrvservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Cary's RV Services provides certified mobile RV repair and inspections in Albuquerque, Rio Rancho, Bernalillo and nearby areas. A Level 2 Certified RV Technician handles heating and AC repair, plumbing and water systems, electrical, roof and seal work, slide-out repairs and carpentry. The business is based at 14305 Central Ave NW in Albuquerque and posts a 90-day warranty on repairs.",  "g": [
    "mobile"
@@ -56,7 +56,7 @@ window.RV_LISTINGS_NM = [
    "albuquerque",
    "rio rancho",
    "bernalillo"
-  ],  "region": "nearby areas",  "spec": "Operates in Albuquerque and surrounding areas from March through November and in Yuma, Arizona from December through February.",  "reg": "albuquerque",  "seen": "Sep 2026",  "id": "biz-c472486aa4"
+  ],  "region": "nearby areas",  "spec": "Operates in Albuquerque and surrounding areas from March through November and in Yuma, Arizona from December through February.",  "reg": "albuquerque",  "seen": "Dec 2026",  "id": "biz-c472486aa4"
  },
  {  "n": "Good Sense RV & Motors",  "c": "Albuquerque, NM",  "p": "505-300-4100",  "u": "https://www.goodsenserv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Good Sense RV & Motors runs an RV service and repair department in Albuquerque staffed by RVIA Certified RV Technicians. The listed work includes a 45 point inspection, annual wheel service, electrical system inspection, water heater maintenance, furnace upkeep, water leak prevention, generator service, bearing and leaf spring repair, roof replacement and repair, winterization and hitch installation. The shop is at 12505 Central Ave NW and takes service on a first come first served basis.",  "g": [
    "center"
@@ -68,7 +68,7 @@ window.RV_LISTINGS_NM = [
    "mobile"
   ],  "base": "albuquerque",  "areas": [
    "albuquerque"
-  ],  "region": "surrounding areas",  "reg": "albuquerque",  "seen": "Sep 2026",  "id": "biz-ad55d3a043"
+  ],  "region": "surrounding areas",  "reg": "albuquerque",  "seen": "Dec 2026",  "id": "biz-ad55d3a043"
  },
  {  "n": "Rocky Mountain RV & Marine",  "c": "Albuquerque, NM",  "p": "505-292-7800",  "u": "https://www.rmrv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Rocky Mountain RV & Marine is an RV and marine service center at 12700 Central SE in Albuquerque. Its RVIA Certified and Master Certified technicians handle routine maintenance and complex repairs, and the facility has a 24 bay service center, a 54 foot paint booth and body shop capabilities. The site says it serves customers from Albuquerque, Rio Rancho, Santa Fe, Los Lunas and surrounding areas.",  "g": [
    "center"
@@ -95,21 +95,21 @@ window.RV_LISTINGS_NM = [
    "mobile"
   ],  "base": "las cruces",  "areas": [
    "las cruces"
-  ],  "region": "Southern New Mexico",  "reg": "south-nm",  "seen": "Sep 2026",  "id": "biz-a7faa33bf0"
+  ],  "region": "Southern New Mexico",  "reg": "south-nm",  "seen": "Dec 2026",  "id": "biz-a7faa33bf0"
  },
  {  "n": "The RV Wizards",  "c": "Ruidoso, NM",  "p": "888-789-9737",  "u": "https://www.thervwizards.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "The RV Wizards provides mobile RV repair and maintenance in Ruidoso, Alto and surrounding areas in Lincoln County. Technicians travel to your campsite or property for diagnostics, repair and preventative maintenance on motorhomes, travel trailers, fifth wheels and camper vans. The site says pricing depends on the service type and parts and that estimates are provided before work starts.",  "g": [
    "mobile"
   ],  "base": "ruidoso",  "areas": [
    "ruidoso",
    "alto"
-  ],  "region": "Lincoln County",  "reg": "south-nm",  "seen": "Sep 2026",  "id": "biz-0ef52ea4ea"
+  ],  "region": "Lincoln County",  "reg": "south-nm",  "seen": "Dec 2026",  "id": "biz-0ef52ea4ea"
  },
  {  "n": "Alamo RV & Truck Center",  "c": "Alamogordo, NM",  "p": "(575) 434-3783",  "u": "https://www.alamorvtruckcenter.com/",  "t": "both",  "e": false,  "r": false,  "d": "Alamo RV & Truck Center is an RV parts and service center at 7023 US-54 in Alamogordo. Its technicians handle major mechanical repairs, electrical repairs, collision damage repairs and insurance work, plus installations of custom systems, accessories and hitches. The shop also offers mobile RV repair in the Tularosa Basin and surrounding areas.",  "g": [
    "center",
    "mobile"
   ],  "base": "alamogordo",  "areas": [
    "alamogordo"
-  ],  "region": "Tularosa Basin",  "reg": "south-nm",  "seen": "Sep 2026",  "id": "biz-f89280cfc9"
+  ],  "region": "Tularosa Basin",  "reg": "south-nm",  "seen": "Dec 2026",  "id": "biz-f89280cfc9"
  },
  {  "n": "O'Neill RV Mobile Services",  "c": "Elephant Butte, NM",  "p": "575-744-5043",  "u": "http://www.oneillrv.itgo.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "O'Neill RV Mobile Services is a mobile RV repair business founded in 1997 by Rick O'Neill and based at 300 Rock Canyon Rd in Elephant Butte. The business says it specializes in the house side of the RV and serves most of Sierra County, including Elephant Butte, Truth or Consequences and Williamsburg, plus nearby communities. Hours are usually Monday through Saturday about 9 to 5 and the site advises calling before heading out.",  "g": [
    "mobile"
@@ -130,7 +130,7 @@ window.RV_LISTINGS_NM = [
    "mobile"
   ],  "base": "farmington",  "areas": [
    "farmington"
-  ],  "region": "Four Corners Area",  "reg": "four-corners",  "seen": "Sep 2026",  "id": "biz-76468e2527"
+  ],  "region": "Four Corners Area",  "reg": "four-corners",  "seen": "Dec 2026",  "id": "biz-76468e2527"
  },
  {  "n": "Main Trailer Sales, Inc",  "c": "Roswell, NM",  "p": "(575) 622-1751",  "u": "https://www.maintrailersalesinc.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Main Trailer Sales is an RV service and sales business in Roswell whose service staff have over 30 years of experience. It works on fifth wheels, toy haulers and travel trailers, with larger jobs such as body work or roof replacement usually handled during the off season. The site says it serves the areas of Acme, Dexter, Caprock and Picacho.",  "g": [
    "center"
@@ -172,29 +172,29 @@ window.RV_LISTINGS_NM = [
  {  "n": "Sundry RV Inspection & Repair",  "c": "Deming, NM",  "p": "(888) 787-0881",  "u": "https://www.sundryrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV inspection and repair business that travels to the customer, whether at a campground or roadside. The site states its service area is vast and that it is available in the customer's area, and it is certified by the RVTAA and NRVIA. Contact is by phone or text and email.",  "g": [
    "mobile tech",
    "RV repair"
-  ],  "base": "deming",  "areas": [],  "region": null,  "spec": null,  "reg": "south-nm",  "id": "biz-b8cd05795e"
+  ],  "base": "deming",  "areas": [],  "region": null,  "spec": null,  "reg": "south-nm",  "seen": "Dec 2026",  "id": "biz-b8cd05795e"
  },
  {  "n": "Action RV",  "c": "Bosque Farms, NM",  "p": "(505) 294-1654",  "u": "https://www.actionrv.com/services",  "t": "center",  "e": false,  "r": false,  "d": "RV and trailer repair shop in Bosque Farms, New Mexico. Services listed include maintenance and repair for Class A and C motorhomes, cargo and box trailers, gooseneck and bumper pull trailers, toy haulers, slide-in and utility trailers, RV and trailer chassis alignments, classic RV restorations, pre-purchase inspections, and RV wheels and tires. The business also builds custom interiors for specialty vehicles such as mobile command centers and tour buses.",  "g": [
    "RV repair",
    "trailer repair",
    "chassis alignment"
-  ],  "base": "bosque farms",  "areas": [],  "region": null,  "spec": null,  "reg": "albuquerque",  "id": "biz-6b294384b5"
+  ],  "base": "bosque farms",  "areas": [],  "region": null,  "spec": null,  "reg": "albuquerque",  "seen": "Dec 2026",  "id": "biz-6b294384b5"
  },
  {  "n": "Bison RV Center",  "c": "Clovis, NM",  "p": "(575) 762-7200",  "u": "https://bisonrv.com/about-us/",  "t": "center",  "e": false,  "r": false,  "d": "RV dealership and service center in Clovis, New Mexico, selling new and used RVs and stocking a large parts and accessories store. The site lists a service center, major repairs, tech support, L.P. gas and RV storage among its services. Repair work is handled at the Clovis shop and no mobile service is claimed.",  "g": [
    "RV repair",
    "RV service",
    "dealer service"
-  ],  "base": "clovis",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-nm",  "id": "biz-bd404bd9f7"
+  ],  "base": "clovis",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-nm",  "seen": "Dec 2026",  "id": "biz-bd404bd9f7"
  },
  {  "n": "A-One Collision",  "c": "Albuquerque, NM",  "p": "(505) 881-4661",  "u": "https://aonecollisionnm.com/services/rv-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Collision repair shop in Albuquerque, New Mexico, with a dedicated RV repair service. The site states that staff restore the interior and exterior of an RV, repair body damage, remove dents and dings, restore chipped paint, and fix damaged or worn exterior components. It services all RVs and offers estimates.",  "g": [
    "RV repair",
    "collision",
    "body work"
-  ],  "base": "albuquerque",  "areas": [],  "region": null,  "spec": null,  "reg": "albuquerque",  "id": "biz-f6aa51410c"
+  ],  "base": "albuquerque",  "areas": [],  "region": null,  "spec": null,  "reg": "albuquerque",  "seen": "Dec 2026",  "id": "biz-f6aa51410c"
  },
  {  "n": "Tony's RV Service",  "c": "Albuquerque, NM",  "p": "(505) 323-2080",  "u": "https://tonysrvservice.net/",  "t": "center",  "e": false,  "r": false,  "d": "RV repair shop in Albuquerque, New Mexico. The site presents the business as an RV repair shop and lists RV and trailer service at its shop on Wilmoore Drive Southeast. Contact and shop hours are published on the site.",  "g": [
    "RV repair",
    "RV service"
-  ],  "base": "albuquerque",  "areas": [],  "region": null,  "spec": null,  "reg": "albuquerque",  "id": "biz-9e0e169e5b"
+  ],  "base": "albuquerque",  "areas": [],  "region": null,  "spec": null,  "reg": "albuquerque",  "seen": "Dec 2026",  "id": "biz-9e0e169e5b"
  }
 ];

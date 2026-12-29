@@ -8,7 +8,7 @@ window.RV_LISTINGS_ND = [
    "bismarck",
    "minot",
    "williston"
-  ],  "region": "ND & Surrounding Areas",  "spec": "Travel mileage applies for long-distance service.",  "reg": "central-nd",  "id": "biz-1b726a4a16"
+  ],  "region": "ND & Surrounding Areas",  "spec": "The site says closed for the winter. Travel mileage applies for long-distance service.",  "reg": "central-nd",  "seen": "Dec 2026",  "id": "biz-1b726a4a16"
  },
  {  "n": "Dakota Recreation Repair",  "c": "Bismarck, ND",  "p": "701-319-1280",  "u": "https://www.dakotarecreationrepair.com/",  "t": "center",  "e": false,  "r": false,  "d": "Dakota Recreation Repair is a boat, camper and trailer repair center in Bismarck, North Dakota. The site describes restoring boats, pontoons, personal watercraft, campers, RVs and trailers, and it lists collision repair, storm damage, warranty work and restoration projects.",  "g": [
    "body and collision",
@@ -21,7 +21,7 @@ window.RV_LISTINGS_ND = [
    "mobile tech"
   ],  "base": "williston",  "areas": [
    "williston"
-  ],  "region": null,  "spec": "The team also travels in season, including to Mesa, Arizona. Ask where they are when you call.",  "reg": "west-nd",  "id": "biz-2eee0a3938"
+  ],  "region": null,  "spec": "The team also travels in season, including to Mesa, Arizona. Ask where they are when you call.",  "reg": "west-nd",  "seen": "Dec 2026",  "id": "biz-2eee0a3938"
  },
  {  "n": "Rugby Homes & RV Center",  "c": "Rugby, ND",  "p": "(701) 776-5878",  "u": "https://www.rugbyhomesandrvcenter.com/rv-repair-rugby-williston-fargo-north-dakota-service/",  "t": "center",  "e": false,  "r": false,  "d": "Rugby Homes & RV Center has an RV service department in Rugby, North Dakota, with a second service location in Williston. The site says its factory-trained technicians work on all makes and models regardless of where they were purchased and lists appliance repair, rubber roof installation, fiberglass repair, electrical diagnosis, metal replacement and hitch installation.",  "g": [
    "service center"
@@ -70,7 +70,7 @@ window.RV_LISTINGS_ND = [
    "fargo",
    "bismarck",
    "minot"
-  ],  "region": "all of North Dakota",  "spec": null,  "reg": "central-nd",  "id": "biz-6cfb82f33d"
+  ],  "region": "all of North Dakota",  "spec": null,  "reg": "central-nd",  "seen": "Dec 2026",  "id": "biz-6cfb82f33d"
  },
  {  "n": "Roughrider RVs",  "c": "Dickinson, ND",  "p": "(701) 483-9844",  "u": "https://www.roughriderrvs.net/rv-sales-service-parts",  "t": "center",  "e": false,  "r": false,  "d": "Roughrider RVs is a towable RV dealership in Dickinson, North Dakota with an in-house service department of three service bays. The site says it handles Forest River warranties, component warranties and customer-pay repairs on most towable RV brands.",  "g": [
    "service center"
@@ -125,7 +125,7 @@ window.RV_LISTINGS_ND = [
    "mobile tech"
   ],  "base": "davenport",  "areas": [
    "fargo"
-  ],  "region": "Fargo-Moorhead area",  "spec": null,  "reg": "east-nd",  "id": "biz-3e8488ffa7"
+  ],  "region": "Fargo-Moorhead area",  "spec": null,  "reg": "east-nd",  "seen": "Dec 2026",  "id": "biz-3e8488ffa7"
  },
  {  "n": "5 Star Mobile RV & Trailer Repair",  "c": "Fargo, ND",  "p": "(701) 866-4524",  "u": "https://www.5starrvandtrailer.com/",  "t": "both",  "e": true,  "r": true,  "d": "5 Star Mobile RV & Trailer Repair is a family-owned RV and trailer repair business in Fargo, North Dakota that does both mobile calls and shop work. The site lists slide out repair, electrical systems, plumbing, HVAC and climate, axle and suspension, roof and sealing, pre-purchase inspections and liquid propane systems. It says it serves a 100 mile radius of Fargo and also operates a shop in Fargo.",  "g": [
    "mobile tech",

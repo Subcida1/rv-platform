@@ -55,6 +55,11 @@
      "a",
      "Class A",
      "motorhome bigmotor wheels road"
+    ],
+    [
+     "bus",
+     "Converted bus (skoolie, shuttle or coach)",
+     "bus motorhome bigmotor wheels road"
     ]
    ],
    "note": "Park model owners: this list is for RVs that travel."
@@ -102,7 +107,7 @@
   [
    "slides",
    "Slide-outs",
-   "tt fw th popup tc c a"
+   "tt fw th popup tc c a bus"
   ]
  ],
  "gear": [
@@ -272,7 +277,7 @@
     },
     {
      "id": "apro",
-     "text": "Large motorhome or dual rear wheels: call a tire service",
+     "text": "Large motorhome, bus or dual rear wheels: call a tire service",
      "when": [
       "bigmotor"
      ]

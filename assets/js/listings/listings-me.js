@@ -18,12 +18,12 @@ window.RV_LISTINGS_ME = [
    "waterville",
    "kennebunk",
    "damariscotta"
-  ],  "region": "Midcoast & Southern Maine",  "spec": null,  "reg": "southern-maine",  "id": "biz-3f3ad5d955"
+  ],  "region": "Midcoast & Southern Maine",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-3f3ad5d955"
  },
  {  "n": "J&D RV Service, LLC",  "c": "Topsham, ME",  "p": "207-208-6442",  "u": "https://jdrvs.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "J&D RV Service, LLC is a mobile RV service located in Topsham, Maine, run by Joe Richards, a retired US Army veteran and RV technician certified by the RV Technicians Association of America. It works on most makes and models and travels throughout the State of Maine. Maintenance and repairs include water heaters, propane furnaces, roof inspection and resealing, absorption refrigerators, stuck slides and leveling systems, tire inspection and inflation, propane system leak testing, plumbing repairs, air conditioner cleaning and hydraulic systems. It is available Monday to Saturday 9 to 5 and for emergencies, and offers a discount to veterans and first responders.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": "topsham",  "areas": [],  "region": "The State of Maine",  "spec": null,  "reg": "southern-maine",  "id": "biz-bf5e917663"
+  ],  "base": "topsham",  "areas": [],  "region": "The State of Maine",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-bf5e917663"
  },
  {  "n": "Maine Mobile RV",  "c": "Brunswick, ME",  "p": "(207) 751-3134",  "u": "https://mainemobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Maine Mobile RV provides on-site service for RVs and motorhomes from small travel trailers to Class A motorhomes, whether a seasonal unit or stored at home. It performs routine maintenance, winterizations, repairs and inspections and says it is available year-round for winter service and projects, with winter service only when the unit is uncovered, accessible and powered. It serves Central, Southern and Mid coast Maine including the Lakes Region. It states it does not repair RV chassis, engine or generators, or make interior or exterior structural repairs.",  "g": [
    "mobile tech"
@@ -32,21 +32,21 @@ window.RV_LISTINGS_ME = [
    "saco",
    "freeport",
    "augusta"
-  ],  "region": "Central, Southern, and Mid coast Maine including the Lakes Region",  "spec": "we do not repair RV chassis, engine or generators, or make interior/exterior structural repairs",  "reg": "southern-maine",  "id": "biz-b75d18fc3b"
+  ],  "region": "Central, Southern, and Mid coast Maine including the Lakes Region",  "spec": "we do not repair RV chassis, engine or generators, or make interior/exterior structural repairs",  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-b75d18fc3b"
  },
  {  "n": "Pioneer Mobile RV Services LLC",  "c": "Southern Maine, ME",  "p": "(207) 200-6678",  "u": "https://www.pioneermobilervservices.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Pioneer Mobile RV Services LLC is a veteran-owned mobile RV repair business serving Southern Maine and describing itself as electrical experts. It brings RV repair to the customer's location and lets owners book a service slot online. It publishes an emergency phone number for urgent calls.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": null,  "areas": [],  "region": "Southern Maine",  "spec": null,  "reg": "southern-maine",  "id": "biz-16e9f8706f"
+  ],  "base": null,  "areas": [],  "region": "Southern Maine",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-16e9f8706f"
  },
  {  "n": "Hatch RV Service & Repair",  "c": "Chelsea, ME",  "p": "207-441-0692",  "u": "https://www.hatchrvservice.com/",  "t": "both",  "e": false,  "r": false,  "d": "Hatch RV Service & Repair is a family-owned mobile RV service and shop run by Troy Hatch, a certified RV technician trained at the National RV Training Academy. It offers general and seasonal maintenance, pre- and post-trip audits, owner education, system repairs and upgrades, fresh- and waste-water system care, and exterior audits and repairs. Its mobile service is primarily offered in Central Maine from May to October and in Clermont, Florida from December to March, and it also travels the continental United States. The Maine shop is at 720 River Road, Chelsea and is open May through October by appointment.",  "g": [
    "mobile tech",
    "service center"
-  ],  "base": "chelsea",  "areas": [],  "region": "Central Maine",  "spec": "Open May thru October by appointment.",  "reg": "southern-maine",  "id": "biz-69a0da48fa"
+  ],  "base": "chelsea",  "areas": [],  "region": "Central Maine",  "spec": "Open May to October by appointment. In the Clermont, Florida, area December to March.",  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-69a0da48fa"
  },
  {  "n": "Acadia Mobile Rv Services",  "c": "Bar Harbor, ME",  "p": "(207) 416-9104",  "u": "https://www.acadia-rv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Acadia Mobile RV Services offers on-site mobile RV repair based out of Bar Harbor, Maine and Acadia National Park. Its technician Chris trained at the National RV Training Academy and earned an RV Repair Technician Certificate. Services include electrical troubleshooting and repair of 12V DC and 120V AC systems, winterization and de-winterization, and A/C cleaning and optimization, along with plumbing, slide-outs and appliance repairs. Its Bar Harbor season runs May 2026 to October 2026, and it is near Hartsville, South Carolina until mid-April 2026.",  "g": [
    "mobile tech"
-  ],  "base": "bar harbor",  "areas": [],  "region": "Bar Harbor, Maine & Acadia National Park",  "spec": "Bar Harbor, Maine - May 2026 - Oct 2026!",  "reg": "downeast-maine",  "id": "biz-e3b010de2f"
+  ],  "base": "bar harbor",  "areas": [],  "region": "Bar Harbor, Maine & Acadia National Park",  "spec": "In Clearwater, Florida, for December and January. Back in Bar Harbor May to October.",  "reg": "downeast-maine",  "seen": "Dec 2026",  "id": "biz-e3b010de2f"
  },
  {  "n": "GiddyUp Mobile RV Services",  "c": "Portland, ME",  "p": "(207) 210-8655",  "u": "https://giddyuprv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mobile RV, motorhome and camper repair run by certified RV service technician Erik Boucher out of Portland. The site advertises mobile repair and installation of roof, awning, slideout, water-tank, air-conditioner, refrigerator, furnace, water-heater, plumbing, propane and electrical systems, positioning itself as a faster alternative to waiting weeks for a service-center appointment.",  "g": [
    "mobile tech",
@@ -54,7 +54,7 @@ window.RV_LISTINGS_ME = [
    "roof",
    "plumbing",
    "electrical"
-  ],  "base": "portland",  "areas": [],  "region": "Greater Portland / Cumberland County",  "spec": null,  "reg": "southern-maine",  "id": "biz-bd790bd473"
+  ],  "base": "portland",  "areas": [],  "region": "Greater Portland / Cumberland County",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-bd790bd473"
  },
  {  "n": "Seacoast RVs Inc",  "c": "Saco, ME",  "p": "(207) 282-3511",  "u": "https://www.seacoastrv.com/rv-service",  "t": "center",  "e": true,  "r": false,  "d": "Maine RV dealer in Saco (established 1996) whose factory-trained technicians run a full service department for motor homes, travel trailers and fifth wheels, from preventative maintenance to emergency service at the shop or at the campsite. It offers pickup and delivery of the RV to and from the service center, including long-distance moves.",  "g": [
    "service center",
@@ -64,7 +64,7 @@ window.RV_LISTINGS_ME = [
    "electrical"
   ],  "base": "saco",  "areas": [
    "biddeford"
-  ],  "region": "Southern Maine / York County",  "spec": null,  "reg": "southern-maine",  "id": "biz-c037d9fe10"
+  ],  "region": "Southern Maine / York County",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-c037d9fe10"
  },
  {  "n": "Trailhead RV Services",  "c": "Bar Harbor, ME",  "p": "(314) 435-7414",  "u": "https://www.trailheadrvservices.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Seasonal mobile RV repair business serving Mount Desert Island and the surrounding Downeast area (June 1 to October 31) with NRVTA/RVTAA-certified technicians who come to the customer's location. Services include electrical, plumbing, appliance repair and roof maintenance, with emergency response available.",  "g": [
    "mobile tech",
@@ -72,7 +72,7 @@ window.RV_LISTINGS_ME = [
    "appliances",
    "roof",
    "plumbing"
-  ],  "base": null,  "areas": [],  "region": "Mount Desert Island / Downeast",  "spec": null,  "reg": "downeast-maine",  "id": "biz-09ff541dbe"
+  ],  "base": null,  "areas": [],  "region": "Mount Desert Island / Downeast",  "spec": "Works June 1 to October 31. Ask about dates when you call.",  "reg": "downeast-maine",  "seen": "Dec 2026",  "id": "biz-09ff541dbe"
  },
  {  "n": "Helping Hand RV Repair",  "c": "Bar Harbor, ME",  "p": "740-604-0810",  "u": "https://www.helpinghandrvrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Mobile RV repair run by Steven Dixon, an electrical technician of 12+ years, who worked Bar Harbor and the surrounding area from May 21 to October 1, 2026. Services include preventative maintenance (ACs, water heaters, bearings), black/gray tank jetting, plumbing and electrical issues, emergency repairs, slide and awning work, and installations and replacements.",  "g": [
    "mobile tech",
@@ -80,7 +80,7 @@ window.RV_LISTINGS_ME = [
    "plumbing",
    "electrical",
    "appliances"
-  ],  "base": null,  "areas": [],  "region": "Mount Desert Island / Downeast",  "spec": "In Kingsland, Georgia, until April 1, 2027. Its site gives no 2027 dates for Maine yet, so call first.",  "reg": "downeast-maine",  "seen": "Dec 2026",  "id": "biz-a73443a55d"
+  ],  "base": null,  "areas": [],  "region": "Mount Desert Island / Downeast",  "spec": "In Kingsland, Georgia, until April 1, 2027. Its site gives no 2027 dates for Maine yet, so call first.",  "reg": "downeast-maine",  "id": "biz-a73443a55d"
  },
  {  "n": "Good Times Unlimited",  "c": "Farmington, ME",  "p": "207-778-3482",  "u": "https://goodtimesrvsales.com/rv-service-center",  "t": "center",  "e": false,  "r": false,  "d": "Family-run RV parts, accessory store and service department in Farmington (since 1978) with a drive-thru service bay. It handles most towable RV maintenance, aftermarket accessory installation and repairs (appliance, awning, axle, floor, metal siding, roof, electrical, hitch/brake, plumbing, winterizing), with motorhome service limited to appliances, roof and exterior sealants.",  "g": [
    "service center",
@@ -95,21 +95,21 @@ window.RV_LISTINGS_ME = [
    "dealer service",
    "appliances",
    "winterizing"
-  ],  "base": null,  "areas": [],  "region": "Bangor area / Penobscot County (Holden)",  "spec": null,  "reg": "north-maine",  "id": "biz-1425d7ba46"
+  ],  "base": null,  "areas": [],  "region": "Bangor area / Penobscot County (Holden)",  "spec": null,  "reg": "north-maine",  "seen": "Dec 2026",  "id": "biz-1425d7ba46"
  },
  {  "n": "SR1 RV",  "c": "Turner, ME",  "p": "(207) 224-8444",  "u": "https://www.sr1rv.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Employee-owned Maine RV dealership group (a division of SR1 Companies, formerly Scott's Recreation) with RV service at its Turner and Manchester stores. It staffs expert RV technicians and several indoor bays outfitted to fix most any issue, and takes service appointments through an online request form or by phone.",  "g": [
    "service center",
    "dealer service",
    "appliances",
    "roof"
-  ],  "base": null,  "areas": [],  "region": "Central Maine / Kennebec County (Turner & Manchester)",  "spec": null,  "reg": "central-maine",  "id": "biz-6aeea3e3b5"
+  ],  "base": null,  "areas": [],  "region": "Central Maine / Kennebec County (Turner & Manchester)",  "spec": null,  "reg": "central-maine",  "seen": "Dec 2026",  "id": "biz-6aeea3e3b5"
  },
  {  "n": "Call of the Wild RV Center",  "c": "Oxford, ME",  "p": "(207) 539-4410",  "u": "https://callofthewildrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Family-owned RV dealership in Oxford (since 1965) with a parts and service team that performs routine maintenance, seasonal service support and RV repairs, plus replacement parts. Its Customer for Life program includes priority service and annual inspection items performed at the dealership.",  "g": [
    "service center",
    "dealer service",
    "appliances",
    "roof"
-  ],  "base": null,  "areas": [],  "region": "Western Maine / Oxford County",  "spec": null,  "reg": "central-maine",  "id": "biz-523dd53087"
+  ],  "base": null,  "areas": [],  "region": "Western Maine / Oxford County",  "spec": null,  "reg": "central-maine",  "seen": "Dec 2026",  "id": "biz-523dd53087"
  },
  {  "n": "McCluskey's RV Center",  "c": "Presque Isle, ME",  "p": "(207) 762-1721",  "u": "http://www.mccluskeys.com/",  "t": "center",  "e": false,  "r": false,  "d": "Northern Maine's family-owned RV center on Houlton Road in Presque Isle (established 1946), selling a full line of RVs and supplying expert parts and service for a wide range of leading RV brands including Columbus, Cruise Lite, Sabre, Salem, Sierra, Vibe and Villa Estate.",  "g": [
    "service center",
@@ -124,9 +124,9 @@ window.RV_LISTINGS_ME = [
    "roof",
    "appliances",
    "electrical"
-  ],  "base": null,  "areas": [],  "region": "Southern Maine / York County (Lebanon)",  "spec": null,  "reg": "southern-maine",  "id": "biz-45f898029a"
+  ],  "base": null,  "areas": [],  "region": "Southern Maine / York County (Lebanon)",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-45f898029a"
  },
- {  "n": "Airstream of Scarborough",  "c": "Scarborough, ME",  "p": "207-510-2250",  "u": "https://www.airstreamofscarborough.com/",  "t": "center",  "e": false,  "r": false,  "d": "Airstream, Mercedes-Benz and Sprinter dealership on US Route 1 in Scarborough with a full service department. As an authorized Mercedes-Benz dealership it can service the RV portion of an Airstream as well as the chassis, electronics and powertrain, including warranty items.",  "g": [
+ {  "n": "Airstream of Scarborough",  "c": "Scarborough, ME",  "p": "207-510-2250",  "u": null,  "t": "center",  "e": false,  "r": false,  "d": "Airstream, Mercedes-Benz and Sprinter dealership on US Route 1 in Scarborough with a full service department. As an authorized Mercedes-Benz dealership it can service the RV portion of an Airstream as well as the chassis, electronics and powertrain, including warranty items.",  "g": [
    "service center",
    "dealer service",
    "chassis",
@@ -139,13 +139,13 @@ window.RV_LISTINGS_ME = [
    "chassis",
    "collision and body",
    "appliances"
-  ],  "base": "biddeford",  "areas": [],  "region": "Southern Maine / York County (Biddeford)",  "spec": null,  "reg": "southern-maine",  "id": "biz-9a9668e4f5"
+  ],  "base": "biddeford",  "areas": [],  "region": "Southern Maine / York County (Biddeford)",  "spec": null,  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-9a9668e4f5"
  },
  {  "n": "Mel's Mobile RV Repair",  "c": "Wells, ME",  "p": "877-635-7787",  "u": "https://melsmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Mel's Mobile RV Repair is an on-site RV repair business in the Wells, Maine area that performs work at the customer's home, campsite or storage unit. Services cover maintenance, repairs and upgrades including awnings, water heaters, furnaces, refrigerators and air conditioners. Appointments are by request and the page states it is heavily booked with delayed response times.",  "g": [
    "mobile tech",
    "RV repair",
    "appliance repair"
-  ],  "base": "wells",  "areas": [],  "region": null,  "spec": null,  "reg": "southern-maine",  "id": "biz-82100be2cf"
+  ],  "base": "wells",  "areas": [],  "region": null,  "spec": "In Wells April through November, and in Venice, Florida, in January and February.",  "reg": "southern-maine",  "seen": "Dec 2026",  "id": "biz-82100be2cf"
  },
  {  "n": "J&M Camper & Marine",  "c": "Augusta, ME",  "p": "207-623-4047",  "u": "https://www.jmcamper.com/Service/Service-Department",  "t": "center",  "e": false,  "r": false,  "d": "J&M Camper & Marine is an RV, boat and personal watercraft dealership in Augusta, Maine, described as a family business since 1967. Its service department takes recreational vehicle repair and service work through a service request form and by phone, and it also has a parts department. Repair work is done at the shop.",  "g": [
    "service center",
@@ -158,6 +158,6 @@ window.RV_LISTINGS_ME = [
    "dealer service",
    "mobile tech",
    "RV repair"
-  ],  "base": "bangor",  "areas": [],  "region": null,  "spec": null,  "reg": "north-maine",  "id": "biz-9ea58dc6a3"
+  ],  "base": "bangor",  "areas": [],  "region": null,  "spec": null,  "reg": "north-maine",  "seen": "Dec 2026",  "id": "biz-9ea58dc6a3"
  }
 ];

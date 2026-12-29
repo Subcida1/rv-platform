@@ -7,7 +7,7 @@
     tt: { q: 'Can my truck tow it?', tongue: 0.12, low: 0.10, high: 0.15 },
     fw: { q: 'Can my truck tow it?', tongue: 0.20, low: 0.15, high: 0.25 },
     tc: { q: 'Can my truck carry it?' },
-    mh: { q: 'Can my motorhome tow it?' }
+    mh: { q: 'Can my motorhome or bus tow it?' }
   };
 
   var FIELDS = {
@@ -149,7 +149,7 @@
     book: ['Owner’s manual', 'The towing table for your exact cab, engine and axle.', 'M10 12c8-4 16-4 22 2 6-6 14-6 22-2v40c-8-4-16-4-22 2-6-6-14-6-22-2zM32 14v40', 'M37 24h12v6H37z'],
     rv: ['Trailer labels', 'Front left side, or inside a cabinet. Dry weight counts full propane bottles. None listed? Use GVWR minus the cargo figure. Add-ons put on later count as gear.', 'M8 14h48v34H8zM16 48v8M48 48v8', 'M14 22h18v14H14z'],
     camper: ['Camper label', 'Usually on the rear or inside a cabinet. Labels differ on propane: if yours leaves it out, add it under water and gear.', 'M8 14h48v34H8zM16 48v8M48 48v8', 'M14 22h18v14H14z'],
-    coach: ['Motorhome label', 'Near the driver seat or inside a cabinet.', 'M14 6h30l8 16v36H14zM14 28h38', 'M20 34h16v12H20z'],
+    coach: ['Motorhome or bus label', 'Near the driver seat or inside a cabinet.', 'M14 6h30l8 16v36H14zM14 28h38', 'M20 34h16v12H20z'],
     scale: ['A scale, or your best guess', 'A truck scale gives the real figure. Water is 8.34 lb a gallon.', 'M6 46h52v8H6zM16 40l6-18h20l6 18z', 'M26 28h12v8H26z']
   };
 

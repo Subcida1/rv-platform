@@ -120,12 +120,19 @@
         "checked": "https://www.atyourservicervtech.com/",
         "phone_quote": "(603) 833-6081",
         "coverage_quotes": [
-          "Serving the greater Rochester, New Hampshire area!"
+          "Serving",
+          "the",
+          "greater",
+          "Rochester,",
+          "New",
+          "Hampshire",
+          "area!"
         ],
-        "type_quote": "Able to perform repairs and services at your campsite eliminating the downtime and inconvenience of taking your RV to the dealership or repair shop and waiting days or weeks.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Able to perform repairs and services at your campsite eliminating the downtime and inconvenience of taking your RV to the dealership or repair shop and waiting days or weeks."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -149,12 +156,23 @@
         "checked": "https://www.rlvanbuilds.com/mobile-rv-service",
         "phone_quote": "603-839-1028",
         "coverage_quotes": [
-          "a locally-owned RV services business that is on-the-go across New Hampshire and Maine"
+          "20",
+          "Commerce",
+          "Way,",
+          "Unit",
+          "2",
+          "&",
+          "3",
+          "Milton,",
+          "NH",
+          "03851"
         ],
-        "type_quote": "A Mobile RV service like Ron's Mobile RV Service, LLC, works on the \"house\" portion of any RV, camper, trailer, tow-behind, fifth wheel, class A, class B, or class C motorhome, or vehicle converted to be used as a camper.",
-        "emergency_quote": "Emergency RV Services Available",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "A Mobile RV service like Ron's Mobile RV Service, LLC, works on the \"house\" portion of any RV, camper, trailer, tow-behind, fifth wheel, class A, class B, or class C motorhome, or vehicle converted to be used as a camper."
+        },
+        "emergency_quote": "Call us for an emergency mobile RV service anytime.",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -177,12 +195,19 @@
         "checked": "https://www.bjbmobilerv.com/",
         "phone_quote": "603-553-7014",
         "coverage_quotes": [
-          "We are a family-owned business delivering honest and professional mobile RV repair and maintenance services to New Hampshire and surrounding areas."
+          "52",
+          "Kendall",
+          "Pond",
+          "Road,",
+          "Windham,",
+          "NH",
+          "03087"
         ],
-        "type_quote": "We come to you and keep you camping.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We come to you and keep you camping."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -234,12 +259,16 @@
         "checked": "https://rvcaremobile.com/",
         "phone_quote": "1 603 657 4260",
         "coverage_quotes": [
-          "fast convenient Mobile rv repairs covering all of NH 1 603 657 4260"
+          "covering",
+          "all",
+          "of",
+          "NH"
         ],
-        "type_quote": "We repair just about anything pertaining to an RV.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We repair just about anything pertaining to an RV."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -271,13 +300,26 @@
         "checked": "https://www.redmondservice.com/rvs/cummins-onan-power-generation",
         "phone_quote": "603-417-6743",
         "coverage_quotes": [
-          "Providing services in Maine, Massachusetts, Vermont & New Hampshire",
-          "Our service area includes Hudson, Nashua, Londonderry, Derry, Merrimack, Windham, and Pelham."
+          "our",
+          "shop",
+          "in",
+          "Hudson,",
+          "NH",
+          "&",
+          "via",
+          "mobile",
+          "service",
+          "to",
+          "the",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "Redmond Service Center serves as the premier New England dealership and service center for major brands like Spartan RV Chassis, and Cummins-Onan Mobile Power Generators.",
-        "emergency_quote": null,
-        "roadside_quote": "Call Redmond Service Center today for 24/7 roadside assistance and to schedule your truck or RV in for repair today!",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Redmond Service Center serves as the premier New England dealership and service center for major brands like Spartan RV Chassis, and Cummins-Onan Mobile Power Generators.",
+          "roadside_quote": "Call Redmond Service Center today for 24/7 roadside assistance and to schedule your truck or RV in for repair today!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -341,7 +383,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Litchfield NH"
-        ]
+        ],
+        "checked": "https://www.rvevolution.net/",
+        "audited": "2026-12-26"
       },
       "reg": "southern-nh"
     },
@@ -374,7 +418,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Airstream of New Hampshire is located in Nashua, making us a convenient destination for Airstream owners throughout the state and surrounding areas."
-        ]
+        ],
+        "checked": "https://www.airstreamofnewhampshire.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -407,7 +453,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Rte. 125 RV & Marine's RV service department can fix your camper and get you back to having fun."
-        ]
+        ],
+        "checked": "https://www.theroadiscalling.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -445,7 +493,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Based in Rochester, New Hampshire, we proudly serve RV owners across the Seacoast and Lakes Region."
-        ]
+        ],
+        "checked": "https://repairmyrvnow.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -539,12 +589,14 @@
       "spec": null,
       "evidence": {
         "phone_quote": "603-717-4519",
-        "type_quote": "Trust our experts to provide high-quality repair service for your motorhome or camper.",
+        "type_quote": "At our repair shop, we understand the importance of keeping your motorhome or camper in excellent condition.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "On-Site Service"
-        ]
+        ],
+        "checked": "https://www.allamericanrvnh.com/services-4",
+        "audited": "2026-12-26"
       },
       "reg": "southern-nh"
     },
@@ -579,7 +631,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "27 Dover Road Chichester, NH 03258"
-        ]
+        ],
+        "checked": "https://billsrvserviceinc.com/",
+        "audited": "2026-12-26"
       },
       "reg": "southern-nh"
     },
@@ -615,7 +669,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We handle everything from pre-season de-winterization to post-trip repairs, warranty work, appliance service, and slide-out adjustments."
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/new-hampshire/epsom/service",
+        "audited": "2026-12-26"
       },
       "reg": "southern-nh"
     },
@@ -649,7 +705,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "530 S Stark Hwy, Weare NH 03281"
-        ]
+        ],
+        "checked": "https://www.coldspringsrv.com/",
+        "audited": "2026-12-26"
       },
       "reg": "southern-nh"
     },
@@ -678,12 +736,14 @@
       "spec": null,
       "evidence": {
         "phone_quote": "Outdoor Sports Center 79 Manchester St. Concord, NH 03301 Phone: (603) 228-8600",
-        "type_quote": "General repair, but not mechanical work, is available on all travel trailers and pop-ups-even on motorhomes.",
+        "type_quote": "We like to think we are more than just RV s and Campers for sale in NH. Family-owned, Outdoor Sports Center, Inc. prides itself on delivering quality recreational vehicle products and service.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Outdoor Sports Center 79 Manchester St. Concord, NH 03301 Phone: (603) 228-8600"
-        ]
+        ],
+        "checked": "https://www.outdoorsportscenter.net/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -750,7 +810,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Gorham, NH 03581 (603) 723-4200"
-        ]
+        ],
+        "checked": "https://rvdoctornh.com/",
+        "audited": "2026-12-26"
       },
       "reg": "north-nh"
     },
@@ -785,7 +847,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Currently Located in Plymouth NH"
-        ]
+        ],
+        "checked": "https://www.roadtofreedomrv.com/",
+        "audited": "2026-12-26"
       },
       "reg": "lakes-nh"
     },

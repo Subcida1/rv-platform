@@ -57,6 +57,11 @@
      "motorhome bigmotor wheels road"
     ],
     [
+     "bus",
+     "Converted bus (skoolie, shuttle or coach)",
+     "bus motorhome bigmotor wheels road"
+    ],
+    [
      "pm",
      "Park model",
      "pm"
@@ -92,7 +97,7 @@
   [
    "slides",
    "Slide-outs",
-   "tt fw th popup tc c a pm"
+   "tt fw th popup tc c a pm bus"
   ],
   [
    "awning",
@@ -101,7 +106,7 @@
   [
    "autolevel",
    "Powered leveling jacks",
-   "tt fw th b c a"
+   "tt fw th b c a bus"
   ],
   [
    "propane",
@@ -114,7 +119,7 @@
   [
    "hydronic",
    "Hydronic heat (Alde, Aqua-Hot)",
-   "tt fw tc b c a"
+   "tt fw tc b c a bus"
   ],
   [
    "ac",
@@ -222,13 +227,35 @@
      "id": "recallsm",
      "text": "Check recalls for both the chassis and the RV body",
      "when": [
-      "motorhome"
+      "motorhome+!bus"
+     ]
+    },
+    {
+     "id": "recallsbus",
+     "text": "Check recalls for both the bus maker and the chassis maker",
+     "when": [
+      "bus"
+     ],
+     "link": [
+      "tools/rv-recall-lookup",
+      "Recall lookup"
      ]
     },
     {
      "id": "title",
      "text": "Check the title history for salvage, flood or lemon records",
      "aff": "vehicle history report"
+    },
+    {
+     "id": "titlebus",
+     "text": "Read what the title calls it: school bus, bus or motor home. Ask your state what it takes to change that before you buy",
+     "when": [
+      "bus"
+     ],
+     "link": [
+      "checklists/bus",
+      "Converted bus checklist"
+     ]
     },
     {
      "id": "records",
@@ -269,11 +296,22 @@
      "id": "label",
      "text": "Photograph the weight label and note how much cargo it can carry",
      "when": [
-      "road"
+      "road+!bus"
      ],
      "link": [
       "guides/rv-pin-weight-and-payload",
       "Weight and payload"
+     ]
+    },
+    {
+     "id": "labelbus",
+     "text": "Photograph the maker's weight label, usually near the driver's seat. Ask for a scale ticket too: what is left under the GVWR is all you can carry",
+     "when": [
+      "bus"
+     ],
+     "link": [
+      "tools/weight-calculator",
+      "Weigh it at a scale"
      ]
     }
    ]
@@ -303,6 +341,16 @@
      "link": [
       "guides/rv-delamination",
       "Delamination"
+     ],
+     "when": [
+      "!bus"
+     ]
+    },
+    {
+     "id": "wallsbus",
+     "text": "Look for rust holes along the floor edge, wheel wells and steps, and for stains under the windows",
+     "when": [
+      "bus"
      ]
     },
     {

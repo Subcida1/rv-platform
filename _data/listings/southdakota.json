@@ -52,18 +52,28 @@
         "Rapid City"
       ],
       "region": "Black Hills",
-      "spec": "All Systems Except Truma & AquaHot",
+      "spec": "In Lake Havasu City and Parker, Arizona, now. Ask about South Dakota dates when you call. All Systems Except Truma & AquaHot",
       "evidence": {
         "checked": "https://truenorthrvservice.com/",
-        "phone_quote": "South Dakota 605-777-0035",
+        "phone_quote": "605-777-0035",
         "coverage_quotes": [
-          "Currently Serving Rapid City, Black Hills, South Dakota & Surrounding Areas",
-          "Currently serving Rapid City and the Black Hills of South Dakota"
+          "Currently",
+          "Serving",
+          "Rapid",
+          "City,",
+          "Black",
+          "Hills,",
+          "South",
+          "Dakota",
+          "&",
+          "Surrounding",
+          "Areas"
         ],
-        "type_quote": "On-Site Mobile RV Repair & Maintenance",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "On-Site Mobile RV Repair & Maintenance"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -87,14 +97,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://westriverrvservices.com/",
-        "phone_quote": "605-863-2735 (6058632735)",
+        "phone_quote": "605-863-2735",
         "coverage_quotes": [
-          "7655 Black Hawk Rd, Black Hawk, SD 57718"
+          "7655",
+          "Black",
+          "Hawk",
+          "Rd,",
+          "Black",
+          "Hawk,",
+          "SD",
+          "57718"
         ],
-        "type_quote": "We are an RV repair service with experience in a variety of jobs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are an RV repair service with experience in a variety of jobs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -122,15 +140,18 @@
       "spec": null,
       "evidence": {
         "checked": "https://milesmobilervservice.com/camper-slide-out-repair/",
-        "phone_quote": "Call Today! 605-391-8840 (6053918840)",
+        "phone_quote": "605-391-8840",
         "coverage_quotes": [
-          "We proudly provide mobile RV and camper repair across South Dakota, including:",
-          "Location: Rapid City, SD 57701"
+          "Rapid",
+          "City,",
+          "SD",
+          "57701"
         ],
-        "type_quote": "Miles Mobile RV Service provides professional mobile RV and camper repair throughout South Dakota, delivering expert service directly to your location.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Miles Mobile RV Service provides professional mobile RV and camper repair throughout South Dakota, delivering expert service directly to your location."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -153,12 +174,19 @@
         "checked": "https://www.martysmobilervrepair.com/",
         "phone_quote": "(605) 858-5168",
         "coverage_quotes": [
-          "Serving the Black Hills, SD"
+          "Serving",
+          "the",
+          "Black",
+          "Hills",
+          "of",
+          "South",
+          "Dakota"
         ],
-        "type_quote": "We come to you!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We come to you!"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "black-hills-sd"
     },
@@ -220,15 +248,28 @@
       "spec": "SUMMER - South Dakota; WINTER - North Carolina (Raleigh area).",
       "evidence": {
         "checked": "https://greatadventurervri.com/",
-        "phone_quote": "CALL US: 570-994-5638",
+        "phone_quote": "570-994-5638",
         "coverage_quotes": [
-          "We provide mobile, on-site service in the Black Hills of South Dakota and Raleigh, North Carolina.",
-          "Custer, Hill City, Hot Springs, Keystone, Rapid City, Sturgis, Wall, Deadwood, Spearfish"
+          "Find",
+          "us",
+          "in",
+          "the",
+          "Black",
+          "Hills",
+          "in",
+          "summer",
+          "and",
+          "the",
+          "Raleigh",
+          "area",
+          "in",
+          "winter."
         ],
-        "type_quote": "Mobile RV Repairs, Maintenance, Inspections & Support - Done Right, On Site",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV Repairs, Maintenance, Inspections & Support - Done Right, On Site"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "black-hills-sd"
     },
@@ -283,14 +324,32 @@
       "spec": "Summer: Serving the Black Hills and surrounding areas. Winter: Serving North Central Texas from the Metroplex to Waco.",
       "evidence": {
         "checked": "https://philsrv.com/",
-        "phone_quote": "call or text 817-301-2808 (8173012808)",
+        "phone_quote": "817-301-2808",
         "coverage_quotes": [
-          "Serving the Black Hills and surrounding areas. Conveniently located in the Heart of the Hills near Hill City."
+          "Serving",
+          "the",
+          "Black",
+          "Hills",
+          "and",
+          "surrounding",
+          "areas.",
+          "Conveniently",
+          "located",
+          "in",
+          "the",
+          "Heart",
+          "of",
+          "the",
+          "Hills",
+          "near",
+          "Hill",
+          "City."
         ],
-        "type_quote": "We can do all sorts of repairs to your appliances, exterior, electronics and more.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We can do all sorts of repairs to your appliances, exterior, electronics and more."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -340,17 +399,19 @@
         "Spearfish"
       ],
       "region": "Black Hills",
-      "spec": "We are currently traveling to our winter location and will begin serving the Tucson, Arizona area beginning December 5, 2026.",
+      "spec": "In Tucson, Arizona, December 1 to March 31. Ask about Spearfish dates when you call.",
       "evidence": {
         "checked": "https://northstarmobilervservices.com/",
-        "phone_quote": "(605) 705-3335 (6057053335)",
+        "phone_quote": "(605) 705-3335",
         "coverage_quotes": [
-          "Thank you to everyone in the Spearfish and Black Hills area who trusted Northstar Mobile RV Services with your RV repairs this summer."
+          "Now Serving Tucson, Arizona!!"
         ],
-        "type_quote": "100% Mobile - We come to you to Diagnose and Repair your RV at your convenience.",
-        "emergency_quote": "We are there during those after hour emergencies or last minute RV issues.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "100% Mobile - We come to you to Diagnose and Repair your RV at your convenience.",
+          "emergency_quote": "We are there during those after hour emergencies or last minute RV issues."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -373,15 +434,23 @@
       "spec": null,
       "evidence": {
         "checked": "https://gkrvservice.com/",
-        "phone_quote": "(224) 944 4418",
+        "phone_quote": "224.944.4418",
         "coverage_quotes": [
-          "Mobile RV service and repairs, based in Custer and serving the Black Hills of South Dakota.",
-          "Mobile RV repair technician serving Custer and the Black Hills of South Dakota."
+          "Serving",
+          "Custer",
+          "&",
+          "the",
+          "Southern",
+          "Black",
+          "Hills,",
+          "South",
+          "Dakota"
         ],
-        "type_quote": "Mobile RV service that comes to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV service that comes to you."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -406,12 +475,24 @@
         "checked": "https://chadsmobilervservices.com/",
         "phone_quote": "(605) 228-3760",
         "coverage_quotes": [
-          "Currently providing services to the Lead, SD and Northern Black Hills areas."
+          "Currently",
+          "providing",
+          "services",
+          "to",
+          "the",
+          "Lead,",
+          "SD",
+          "and",
+          "Northern",
+          "Black",
+          "Hills",
+          "areas."
         ],
-        "type_quote": "Expert RV Maintenance Services",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Expert RV Maintenance Services"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -434,14 +515,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://donsmobilerv.com/",
-        "phone_quote": "605-660-8135 (606-660-8135)",
+        "phone_quote": "605-660-8135",
         "coverage_quotes": [
-          "We are dedicated to providing top-notch repair services for campers in and around the Yankton, SD area."
+          "campers",
+          "in",
+          "and",
+          "around",
+          "the",
+          "Yankton,",
+          "SD",
+          "area"
         ],
-        "type_quote": "We offer a wide range of repair services for campers in the Yankton, SD area.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer a wide range of repair services for campers in the Yankton, SD area."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -465,15 +554,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.midwestcampers.com/mobile-rv-service",
-        "phone_quote": "LET US COME TO YOU! CALL 605-689-3333",
+        "phone_quote": "605-689-3333",
         "coverage_quotes": [
-          "Gavin's Point Mobile RV Service offers not one, but TWO fully-stocked mobile RV service units, driven by certified mobile RV technicians, ready to be dispatched to your location for any kind of service.",
-          "feel free to bring your camper into our service facility at 3311 Debra Blvd. Yankton, SD."
+          "3311",
+          "Debra",
+          "Blvd,",
+          "Yankton,",
+          "SD",
+          "57078"
         ],
-        "type_quote": "We'll inspect and repair the following and then some: electrical systems, chassis/tire repair, water systems, appliance repair, slide out service, warranty repair, and more.",
-        "emergency_quote": null,
-        "roadside_quote": "electrical systems, chassis/tire repair, water systems, appliance repair, slide out service, warranty repair, and more",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We'll inspect and repair the following and then some: electrical systems, chassis/tire repair, water systems, appliance repair, slide out service, warranty repair, and more.",
+          "roadside_quote": "electrical systems, chassis/tire repair, water systems, appliance repair, slide out service, warranty repair, and more"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -496,47 +591,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://rvmobiledoc.com/contact/",
-        "phone_quote": "910-998-3600 or 910-859-5808",
+        "phone_quote": "910-998-3600",
         "coverage_quotes": [
-          "23756 Arena Drive",
-          "Rapid City, SD 57702"
+          "23756",
+          "Arena",
+          "Drive,",
+          "Rapid",
+          "City,",
+          "SD",
+          "57702"
         ],
-        "type_quote": "write or call us with your questions or comments",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "write or call us with your questions or comments"
+        },
+        "audited": "2026-12-26"
       }
-    },
-    {
-      "n": "Freedomtek Mobile RV Services",
-      "c": "Statewide",
-      "p": "605-646-3225",
-      "u": "https://freedomtekrv.com/",
-      "t": "mobile",
-      "e": false,
-      "r": false,
-      "d": "Freedomtek Mobile RV Services is a mobile RV repair business that brings repairs and maintenance directly to the customer at their location, so the RV does not have to be relocated. It describes certified professional RV repair services and handles repairs, services, upgrades and replacements on RV equipment including propane systems, plumbing and pumps, roof repair and sealing and tank cleaning. Booking is by phone, text or the website contact page, and it says it can typically reach an RV within a day or two.",
-      "g": [
-        "mobile rv technician"
-      ],
-      "base": null,
-      "areas": [],
-      "region": null,
-      "spec": null,
-      "evidence": {
-        "checked": "https://freedomtekrv.com/",
-        "phone_quote": "Call or Text: 605-646-3225",
-        "coverage_quotes": [],
-        "type_quote": "Mobile Repairs, Services, and Education for RV Owners",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
-      },
-      "reg": [
-        "black-hills-sd",
-        "east-river-sd",
-        "central-sd"
-      ]
     },
     {
       "n": "Anywhere RV Repair & Inspection LLC",
@@ -555,15 +625,18 @@
         "Rapid City"
       ],
       "region": null,
-      "spec": null,
+      "spec": "The site names both Rapid City and Mesa, Arizona. Ask where they are when you call.",
       "evidence": {
-        "checked": "https://www.anywhererv.net/about",
-        "phone_quote": "(605) 877-5004 (6058775004)",
-        "coverage_quotes": [],
-        "type_quote": "I am a RVTAA Certified RV Technician, and a NRVIA Certified RV Inspector, offering exceptional RV repair and maintenance services.",
+        "checked": "https://www.anywhererv.net/contact-3",
+        "phone_quote": "(605) 877-5004",
+        "coverage_quotes": [
+          "Currently in Rapid City, SD"
+        ],
+        "type_quote": "We would love to hear from you and help you with any of your RV repair needs. Calling or Texting is the best way to reach us, and we will work to get you back on the road as fast as we can!",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -766,15 +839,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.randrmobilehomeandrvrepair.com/",
-        "phone_quote": "Tel: 605-280-5919",
+        "phone_quote": "605-280-5919",
         "coverage_quotes": [
-          "Serving Pierre, SD and the Surrounding Areas 605-280-5919",
-          "Service Area: Pierre, SD and the surrounding areas"
+          "Serving",
+          "Pierre,",
+          "SD",
+          "and",
+          "the",
+          "Surrounding",
+          "Areas"
         ],
-        "type_quote": "We Fix It All on RVs and Motorhomes",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We Fix It All on RVs and Motorhomes"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -958,14 +1037,25 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.gpautorepair.com/About/A-and-D-Campers",
-        "phone_quote": "Phone: (605) 697-7859",
+        "phone_quote": "(605) 697-7859",
         "coverage_quotes": [
-          "515 32nd Ave Brookings, SD 57006"
+          "GP",
+          "Auto",
+          "Inc.",
+          "proudly",
+          "serves",
+          "the",
+          "local",
+          "Brookings,",
+          "SD",
+          "area."
         ],
-        "type_quote": "We have the equipment necessary, including a hoist, to service and repair your RV!",
-        "emergency_quote": null,
-        "roadside_quote": "Service of engine fluids",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We have the equipment necessary, including a hoist, to service and repair your RV!",
+          "roadside_quote": "Service of engine fluids"
+        },
+        "audited": "2026-12-26"
       }
     },
     {

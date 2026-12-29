@@ -204,12 +204,24 @@
         "checked": "https://nycrv.com/",
         "phone_quote": "(347) 549-9877",
         "coverage_quotes": [
-          "We service New York City, Nassau and part of Suffolk counties."
+          "We",
+          "service",
+          "New",
+          "York",
+          "City,",
+          "Nassau",
+          "and",
+          "part",
+          "of",
+          "Suffolk",
+          "counties."
         ],
-        "type_quote": "We're a Mobile Service. There's no shop. We come to you.",
-        "emergency_quote": "Emergency Service We offer same-day (4-hour) or next day (24 hours) emergency service.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We're a Mobile Service. There's no shop. We come to you."
+        },
+        "emergency_quote": "same-day (4-hour) or next day (24 hours) emergency service",
+        "audited": "2026-12-26"
       },
       "reg": "new-york-city-ny"
     },
@@ -228,18 +240,18 @@
       "base": "Lake George",
       "areas": [],
       "region": null,
-      "spec": "No towing.",
+      "spec": "In the Kissimmee and Clermont, Florida, area now. Ask about Lake George dates when you call.",
       "evidence": {
         "checked": "https://www.linnysmobilerv.com/",
         "phone_quote": "518-538-3674",
         "coverage_quotes": [
-          "Now booking Lake George, NY",
-          "Linny’s Mobile RV Repair comes directly to you"
+          "Mobile RV Repair in Kissimmee & Clermont, Florida"
         ],
-        "type_quote": "Fast, reliable RV repair at your location",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Fast, reliable RV repair at your location"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -296,13 +308,23 @@
         "checked": "https://www.518mobilervrepair.com/",
         "phone_quote": "(518) 420-7358",
         "coverage_quotes": [
-          "delivering outstanding repair services to the people of the North Country",
-          "As a leading Mobile RV Repair business in the North Country"
+          "delivering",
+          "outstanding",
+          "repair",
+          "services",
+          "to",
+          "the",
+          "people",
+          "of",
+          "the",
+          "North",
+          "Country"
         ],
-        "type_quote": "We started our Mobile RV Repair business",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We started our Mobile RV Repair business"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "north-country-ny"
     },
@@ -355,12 +377,29 @@
         "checked": "https://www.rvthereyetmobilecamperrepair.com/",
         "phone_quote": "(845) 239-9746",
         "coverage_quotes": [
-          "We service the greater Sullivan County NY area and also will go to Orange and Ulster Counties."
+          "We",
+          "service",
+          "the",
+          "greater",
+          "Sullivan",
+          "County",
+          "NY",
+          "area",
+          "and",
+          "also",
+          "will",
+          "go",
+          "to",
+          "Orange",
+          "and",
+          "Ulster",
+          "Counties."
         ],
-        "type_quote": "We are a mobile camper and RV repair service. We come to you!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are a mobile camper and RV repair service. We come to you!"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "hudson-valley-ny"
     },
@@ -382,13 +421,16 @@
       "region": "Along The Delaware, Where NY, NJ & PA Meet",
       "spec": null,
       "evidence": {
-        "checked": "https://www.riverrvrepair.com/contact",
+        "checked": "https://www.riverrvrepair.com/",
         "phone_quote": "(845) 807- 3443",
-        "coverage_quotes": [],
-        "type_quote": "Contact Info",
-        "emergency_quote": "24 Hour Emergency Services",
+        "coverage_quotes": [
+          "Based along the Delaware River where the tri-states meet, we specialize in mobile RV service and repair."
+        ],
+        "type_quote": "We handle a wide range of RV emergency services, repairs and maintenance, including AC, heat, hot water, slides, wiring and more, ensuring your RV is always in top condition. and ready to roll.",
+        "emergency_quote": "We handle a wide range of RV emergency services, repairs and maintenance, including AC, heat, hot water, slides, wiring and more, ensuring your RV is always in top condition. and ready to roll.",
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       },
       "reg": "hudson-valley-ny"
     },
@@ -412,20 +454,26 @@
         "checked": "https://capitalarearv.com/",
         "phone_quote": "518-698-5329",
         "coverage_quotes": [
-          "Serving Upstate New York",
-          "& Southern Vermont"
+          "Serving",
+          "Upstate",
+          "New",
+          "York",
+          "&",
+          "Southern",
+          "Vermont."
         ],
-        "type_quote": "Our certified RV technician can diagnose & repair your RV issue on-site",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our certified RV technician can diagnose & repair your RV issue on-site"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "hudson-valley-ny"
     },
     {
       "n": "DPOC Repair",
       "c": "Western New York",
-      "p": "(716) 339-7374",
+      "p": "(866) 883-8314",
       "u": "https://dpocrepair.com/",
       "t": "mobile",
       "e": false,
@@ -439,15 +487,22 @@
       "region": "Western New York",
       "spec": null,
       "evidence": {
-        "checked": "https://dpocrepair.com/",
-        "phone_quote": "(716) 339-7374",
+        "checked": "https://www.dpocrepair.com/contact",
+        "phone_quote": "(866) 883-8314",
         "coverage_quotes": [
-          "Service across all of Western New York"
+          "Service",
+          "across",
+          "all",
+          "of",
+          "Western",
+          "New",
+          "York."
         ],
-        "type_quote": "Expert Mobile RV Repair Services",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Expert Mobile RV Repair Services"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "western-ny"
     },
@@ -472,13 +527,24 @@
         "checked": "https://jeffsrvservice.com/",
         "phone_quote": "(607) 565-4590",
         "coverage_quotes": [
-          "We provide mobile service 50 miles in any direction from Waverly, NY.",
-          "119 William Donnelly Industrial Pkwy Waverly, NY 14892"
+          "We",
+          "provide",
+          "mobile",
+          "service",
+          "50",
+          "miles",
+          "in",
+          "any",
+          "direction",
+          "from",
+          "Waverly,",
+          "NY."
         ],
-        "type_quote": "Our mobile service came first because of the customers great need for it.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our mobile service came first because of the customers great need for it."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -496,17 +562,31 @@
       "base": null,
       "areas": [],
       "region": "Upstate NY",
-      "spec": "No need for towing.",
+      "spec": "In Baldwin County, Alabama, now. Ask about New York dates when you call.",
       "evidence": {
         "checked": "https://www.rightthererv.com/",
         "phone_quote": "607-244-1989",
         "coverage_quotes": [
-          "No need for towing-- we come to you!"
+          "Right",
+          "There",
+          "RV",
+          "Repair",
+          "provides",
+          "expert",
+          "mobile",
+          "repair",
+          "service",
+          "in",
+          "Upstate",
+          "and",
+          "Central",
+          "NY."
         ],
-        "type_quote": "Professional mobile RV repair and maintenance delivered directly to your RV",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Professional mobile RV repair and maintenance delivered directly to your RV"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "north-country-ny"
     },
@@ -591,12 +671,21 @@
         "checked": "https://hudsonvalleyrvrepairs.com/",
         "phone_quote": "(845) 532-0800",
         "coverage_quotes": [
-          "We are a recreational vehicle repair business nestled in the heart of the Hudson Valley."
+          "CURRENTLY",
+          "OFFERING",
+          "MOBILE",
+          "SERVICES",
+          "WITHIN",
+          "ULSTER",
+          "COUNTY"
         ],
-        "type_quote": "We are a recreational vehicle repair business nestled in the heart of the Hudson Valley. We offer a wide variety of services to suit all your repair wants and needs.",
-        "emergency_quote": "*emergency repairs",
-        "roadside_quote": "*all chassis issues",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are a recreational vehicle repair business nestled in the heart of the Hudson Valley. We offer a wide variety of services to suit all your repair wants and needs.",
+          "roadside_quote": "*all chassis issues"
+        },
+        "emergency_quote": "emergency repairs",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -623,8 +712,11 @@
         "emergency_quote": null,
         "roadside_quote": "24-hour Roadside Assistance",
         "coverage_quotes": [
-          "Serving Long Island and surrounding New York areas, we help RV owners bring new life to their vehicles with functional, stylish, and durable renovation solutions."
-        ]
+          "We are an RV service center located in Copiague, New York."
+        ],
+        "checked": "https://www.tristatervrepair.com/",
+        "audited": "2026-12-26",
+        "note": "Roadside line read on /about.html."
       }
     },
     {
@@ -650,7 +742,11 @@
         "type_quote": "At LIRVs, we make taking care of your RV simple by bringing our mobile service directly to you, eliminating the hassle of transportation and saving valuable time.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "11 Timber Ridge Dr, Coram, NY 11727"
+        ],
+        "checked": "https://lirvs.com/repairs",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -676,7 +772,11 @@
         "type_quote": "Please give our service and parts department a try!",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "147 Mastic Road, Mastic Beach, NY 11951"
+        ],
+        "checked": "https://grandamrv.com/service/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -700,13 +800,15 @@
       "evidence": {
         "phone_quote": "(631) 504-8618",
         "type_quote": "We are a mobile service dedicated to repairing, restoring, and beautifying your RV.",
-        "emergency_quote": "Sometimes we run into Emergencies and the RV isn't turning on at 8pm, not a problem.",
+        "emergency_quote": "- Emergency Servicing",
         "roadside_quote": null,
         "coverage_quotes": [
           "Servicing All of Eastern Long Island",
           "*Emergency Services",
           "24 hours, 7 days a week"
-        ]
+        ],
+        "checked": "https://www.thervroofdoctor.net/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -732,7 +834,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving Nassau & Suffolk Counties"
-        ]
+        ],
+        "checked": "https://sites.google.com/view/www-bluelinemobilervrepair-com/home",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -755,10 +859,14 @@
       "spec": null,
       "evidence": {
         "phone_quote": "(631) 563-1311",
-        "type_quote": "Now offering Mobile Service! Our team of trained technicians will come to your location for any RV/Camper Services or Repair Needs!",
+        "type_quote": "RV Repairs & Service",
         "emergency_quote": null,
         "roadside_quote": "Undercarriage parts- Bearings, seals, electric brakes, drums, etc.",
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "5260 Sunrise Highway Sayville, NY 11782"
+        ],
+        "checked": "https://deangelisrentals.com/repairs-and-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -784,9 +892,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Shipping & service support available from:",
           "Huntington, NY"
-        ]
+        ],
+        "checked": "https://stallionbus.com/parts-service/rv-services-departments",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -811,13 +920,24 @@
       "spec": null,
       "evidence": {
         "phone_quote": "914-406-6791",
-        "type_quote": "Count on us for mobile RV services in Danbury, CT or Patterson, NY",
-        "emergency_quote": "We're also available 24/7 for all our mobile RV services.",
-        "roadside_quote": null,
         "coverage_quotes": [
-          "WE SERVE THE PUTNAM, WESTCHESTER, DUTCHESS COUNTIES AND SURROUNDING AREAS",
-          "We serve Danbury, CT and White Plains, Middletown and Patterson, NY."
-        ]
+          "We",
+          "proudly",
+          "serve",
+          "the",
+          "Danbury,",
+          "CT",
+          "and",
+          "Patterson,",
+          "NY",
+          "areas"
+        ],
+        "earlier": {
+          "type_quote": "Count on us for mobile RV services in Danbury, CT or Patterson, NY"
+        },
+        "emergency_quote": "available 24/7 for all our mobile RV services",
+        "checked": "https://www.hvrvmedic.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -846,13 +966,14 @@
       "spec": null,
       "evidence": {
         "phone_quote": "(845)834-2118 (8458342118)",
-        "type_quote": "We offer 24/7 mobile service for RVs, trailers, and other service repairs",
-        "emergency_quote": "We offer 24/7 mobile service for RVs, trailers, and other service repairs",
-        "roadside_quote": "Fixing RV electrical problems, leaks, brake issues, and damaged parts to keep owners safe and avoid unexpected road breakdowns.",
+        "type_quote": "We operate a full RV repair shop offering everything from routine maintenance to collision repair.",
+        "emergency_quote": "If you break down on the road, our mobile team provides 24/7 emergency repairs across New York, New Jersey, and Connecticut.",
+        "roadside_quote": "If you break down on the road, our mobile team provides 24/7 emergency repairs across New York, New Jersey, and Connecticut.",
         "coverage_quotes": [
-          "An RV sitting broken in a driveway helps nobody. Hudson Automotive brings professional, shop-grade RV repairs directly to your location in Westchester.",
-          "We do. Our mobile team travels throughout Westchester, NY to perform complex structural repairs on-site, ensuring your rig remains stable and safe for all your road travels and campsite camping needs."
-        ]
+          "All of these services are done at our Highland, NY shop, except emergency mobile repairs, which come to you."
+        ],
+        "checked": "https://hudson-automotive.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -941,7 +1062,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Alpin Haus RV is proud to provide quality service to the Greater Capital District of New York (including Albany, Schenectady, Troy and Saratoga), Orange County and Middletown, New York, as well as Oak Ridge, New Jersey."
-        ]
+        ],
+        "checked": "https://www.alpinhausrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -972,7 +1095,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Customers in Ballston Spa, NY, Saratoga Springs, NY, Clifton Park, NY , and surrounding areas choose Rowland Street Garage for the best RV repair tire services available."
-        ]
+        ],
+        "checked": "https://www.rowlandstreetgarage.com/Auto-Repair/RV-Repairs",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1007,7 +1132,9 @@
         "coverage_quotes": [
           "The reputation of my business extends beyond the city limits up to a 40-mile radius, as many clients from surrounding counties trust us with their RV repairs.",
           "Contact us to book your RV repair at your convenience—on-site or mobile."
-        ]
+        ],
+        "checked": "https://briansrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1041,7 +1168,9 @@
         "coverage_quotes": [
           "Latham sits right in the middle of the Capital Region, which means our service bays see RVers from all directions.",
           "Blue Compass RV Albany is about 15 minutes north of the New York State Capitol via I-787."
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/new-york/albany/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1070,7 +1199,9 @@
         "coverage_quotes": [
           "We are equipped to repair most any make and model motor home or travel trailer whether it be big or small.",
           "Just a minute off I-90 Everett Road Exit 5."
-        ]
+        ],
+        "checked": "https://www.autorepairalbany.com/Albany-rv-repair-service.html",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1098,7 +1229,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Diederich's RV 12319 Rt. 9W West Coxsackie, NY 12192"
-        ]
+        ],
+        "checked": "https://thervmart.com/",
+        "audited": "2026-12-26"
       },
       "reg": "hudson-valley-ny"
     },
@@ -1150,13 +1283,15 @@
       "region": "Oneonta and the Leatherstocking region",
       "spec": null,
       "evidence": {
-        "phone_quote": "Service: 607-433-2366",
+        "phone_quote": "Call Us 607-433-2366",
         "type_quote": "If you need some work done on your RV, we at Leatherstocking RV are able to help get it back into working order so you can get back on the road.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Leatherstocking RV 5244 State Highway 23 Oneonta, NY 13820"
-        ]
+          "5244 State Highway 23 Oneonta, NY 13820"
+        ],
+        "checked": "https://www.leatherstockingrv.org/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1186,7 +1321,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are proud to provide quality service in the Norwich area."
-        ]
+        ],
+        "checked": "https://www.oliverscampers.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1238,7 +1375,11 @@
         "type_quote": "Gas or diesel, big or small, we repair and maintain brake systems, engines, transmissions, tires, suspensions, pumps, and electronics on all RVs.",
         "emergency_quote": "Emergency Repairs: Have an issue while traveling? Count on our team to get you back on the road quickly and safely.",
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "1278 Dryden Rd, Ithaca, NY"
+        ],
+        "checked": "https://autoworksithaca.com/services/rv-service-repairs",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1266,7 +1407,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "JB'S offers mobile service to a large portion of New York State. Western NY, Finger Lakes, Southern Tier, Central NY, and the surrounding areas."
-        ]
+        ],
+        "checked": "https://www.t-rexyrvcustoms.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1293,8 +1436,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "All Points Mobile RV Repair LLC is a small family owned and operated business located in Auburn NY."
-        ]
+          "With mobile service repairs and affordable rates, All Points Mobile RV Repair LLC has been helping customers maintain their RVs in the Syracuse and surrounding areas."
+        ],
+        "checked": "https://allpointsrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1324,7 +1469,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Seven O's RV is proud to provide quality service to the New York area."
-        ]
+        ],
+        "checked": "https://www.sevenos.com/rv-service",
+        "audited": "2026-12-26"
       },
       "reg": "north-country-ny"
     },
@@ -1379,11 +1526,15 @@
       "region": "Syracuse and central New York",
       "spec": null,
       "evidence": {
-        "phone_quote": "Store: 315-695-1130 Sales: 518-945-5467 Service: 315-695-1130 Email Us: sales@wilkinsrv.com",
+        "phone_quote": "Service/Parts 315-695-1130",
         "type_quote": "Who better to trust with servicing, diagnosing, and repairing your RV than a highly trained RV technician?",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Welcome to Wilkins RV in Syracuse, New York."
+        ],
+        "checked": "https://www.wilkinsrv.com/new-york/syracuse",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1434,7 +1585,7 @@
         "Rome"
       ],
       "region": "Syracuse, Utica and Rome",
-      "spec": null,
+      "spec": "The site gives no service area. Ask where they are when you call.",
       "evidence": {
         "phone_quote": "Phone: 315-525-5737",
         "type_quote": "Performed by Patrick, Co-Owner & Mobile RV Repair Technician With 30+ years of experience in RV and automotive repair, Patrick brings shop-level expertise directly to your site — no dealership trips required.",
@@ -1502,9 +1653,10 @@
         "emergency_quote": "Yes, we offer emergency repair services for breakdowns and urgent issues. Call our emergency line for after-hours assistance.",
         "roadside_quote": "Stay safe by pulling over in a secure location, and then call us for mobile repair assistance or towing recommendations.",
         "coverage_quotes": [
-          "At G-Fab Mechanical, we are dedicated to providing top-notch RV repair and maintenance services to clients in Grand Island, North Tonawanda, Buffalo, Amherst, NY, and the surrounding areas.",
           "35 Industrial Drive, North Tonawanda, NY 14120"
-        ]
+        ],
+        "checked": "https://www.gfabmechanicalwny.com/rv-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1531,14 +1683,16 @@
       "region": "Buffalo and western New York",
       "spec": null,
       "evidence": {
-        "phone_quote": "(716) 694-0188 ((716) 670-1611)",
+        "phone_quote": "(716) 694-0188",
         "type_quote": "At their North Tonawanda, NY service center (3122 Niagara Falls Blvd) and in the southtowns in Blasdell, NY, (4817 Lake Avenue) certified RV technicians provide a full range of maintenance and repair services—from motorhome work to tire and axle service, plus collision repair through their dedicated body shop.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Colton RV & Marine offers outstanding RV service supporting Buffalo, NY at both its North Tonawanda, NY Service and Lehigh Valley, PA Service locations.",
           "3122 Niagara Falls Boulevard North Tonawanda, NY 14120"
-        ]
+        ],
+        "checked": "https://www.coltonrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1573,7 +1727,9 @@
         "coverage_quotes": [
           "RV Service and Repairs Serving Niagara Falls, Rochester, Jamestown, Batavia & Western New York",
           "West Seneca sits right in the middle of Erie County, which means our service bays see RVers from every direction."
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/new-york/buffalo/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1599,45 +1755,12 @@
       "region": "Buffalo and western New York",
       "spec": null,
       "evidence": {
-        "phone_quote": "Call 716-389-0146 or contact us today for more information!",
-        "type_quote": "If you’ve been in an accident, our Lockport, NY collision shop provides expert RV repair to restore your vehicle to like-new condition:",
+        "phone_quote": null,
+        "type_quote": null,
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": [
-          "Whether it's a collision, deer hit, storm damage, or lease-end touch-up, we’re here to get your RV back in shape—serving Lockport, Niagara Falls, Buffalo, and all of Western New York."
-        ]
-      }
-    },
-    {
-      "n": "Mantelli RV",
-      "c": "Lockport, NY",
-      "p": "716-625-8877",
-      "u": "https://www.mantellirv.com/",
-      "t": "center",
-      "e": false,
-      "r": false,
-      "d": "Mantelli RV (Mantelli Trailer Sales, Inc.) is an RV dealership with a service department at 6865 South Transit Road in Lockport, New York, between Buffalo and Niagara Falls. Its trained technicians do electrical systems, appliance and accessory checks, refrigerator service, A/C service, furnace and water heater service, LP inspections, water system checks, winterization and de-winterization, annual maintenance inspections, wheel bearing packs and rubber roof preventative service. The family-owned dealership was founded in 1965 and focuses primarily on towables.",
-      "g": [
-        "dealer service dept",
-        "rv service center",
-        "maintenance"
-      ],
-      "base": "Lockport",
-      "areas": [
-        "Lockport",
-        "Buffalo",
-        "Niagara Falls"
-      ],
-      "region": "Buffalo and western New York",
-      "spec": null,
-      "evidence": {
-        "phone_quote": "Our Service Appointment Book is filling up quickly, so don't wait... make your appointment today! Give us a call (716-625-8877) or send us an email to get your date and time setup with Mike N., our Service Manager.",
-        "type_quote": "Mantelli Trailer Sales, Inc. believes that good service is the key to great success. Our customers depend on our Service Department to resolve their problems and get them back on the road.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "coverage_quotes": [
-          "The dealership is located in Lockport, New York, which is in the western region of the state, situated between Buffalo and Niagara Falls."
-        ]
+        "coverage_quotes": [],
+        "checked": "https://www.allcarsandrecreationwny.com/services/rv-collision"
       }
     },
     {
@@ -1672,7 +1795,9 @@
         "coverage_quotes": [
           "We offer mobile RV repair to Canandaigua, Geneva, Penn Yan, Victor, Waterloo",
           "Our service technicians travel up to 1 hour away from the shop and service call rates start at $350 + tax."
-        ]
+        ],
+        "checked": "https://www.flxrvgroup.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1706,7 +1831,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Standard service call rates include: Penn Yan, Geneva, Waterloo, Seneca Falls, Phelps, Canandaigua, Gorham, Potter, Dundee, Dresden, Reading, Watkins Glenn, Hector, Ovid, Lodi, Burdette, Odessa."
-        ]
+        ],
+        "checked": "https://www.flmobilerv.com/about",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1738,7 +1865,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are now located at: 5665 Tec Dr. Bldg 4 Suite 5 Avon, NY 14414"
-        ]
+        ],
+        "checked": "https://www.rvspecialistgroup.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1771,7 +1900,9 @@
         "coverage_quotes": [
           "111 S. Main St. Churchville, New York 14428",
           "Convenient for New York RV owners. We have multiple convenient locations across Central New York, so whether you're located near the Finger Lakes or Rochester, we make getting service much easier."
-        ]
+        ],
+        "checked": "https://www.wilkinsrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1804,7 +1935,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "7520 State Route 415 Bath, New York 14810"
-        ]
+        ],
+        "checked": "https://www.wilkinsrv.com/rv-service-bath-ny",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1837,7 +1970,9 @@
         "coverage_quotes": [
           "3342 State Rd. Caledonia, NY 14423",
           "Directions: Located just outside of town heading toward Avon off route 5."
-        ]
+        ],
+        "checked": "https://www.meyersrvsuperstores.com/rochester-ny",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1871,7 +2006,9 @@
         "coverage_quotes": [
           "5140 RT 31 West, Newark NY 14513",
           "We are proud to provide quality service in the Newark area."
-        ]
+        ],
+        "checked": "https://www.familyrvnewark.com/service-department",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1935,7 +2072,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "35 Deep Rock Rd, Rochester, NY 14624"
-        ]
+        ],
+        "checked": "https://arcroc.com/services/rv-and-bus-repair/",
+        "audited": "2026-12-26"
       }
     }
   ]

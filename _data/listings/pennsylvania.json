@@ -196,12 +196,20 @@
         "checked": "https://www.keystonervcenter.com/rv-service",
         "phone_quote": "717-550-8946",
         "coverage_quotes": [
-          "15799 S. Young Rd. Greencastle, PA 17225"
+          "15799",
+          "S.",
+          "Young",
+          "Rd.,",
+          "Greencastle,",
+          "PA",
+          "17225"
         ],
-        "type_quote": "12 Bay Service Department",
-        "emergency_quote": null,
-        "roadside_quote": "Trailer Chassis Repair",
-        "licence": "PA State Inspection station for ALL motorhomes, towables, and passenger vehicles"
+        "licence": "PA State Inspection station for ALL motorhomes, towables, and passenger vehicles",
+        "earlier": {
+          "type_quote": "12 Bay Service Department",
+          "roadside_quote": "Trailer Chassis Repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -255,13 +263,20 @@
         "checked": "https://www.juniatavalleyrv.com/rv-service",
         "phone_quote": "(877) 714-0415",
         "coverage_quotes": [
-          "285 Industrial Circle - Mifflintown, PA 17059",
-          "Our service van travels to campgrounds located in Juniata and surrounding counties"
+          "285",
+          "Industrial",
+          "Circle",
+          "-",
+          "Mifflintown,",
+          "PA",
+          "17059"
         ],
-        "type_quote": "We offer full-service RV repair, maintenance, and upgrades.",
-        "emergency_quote": null,
-        "roadside_quote": "Mechanical & Automotive Work - Brakes, bearings, axles, suspension, and general mechanical work.",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer full-service RV repair, maintenance, and upgrades.",
+          "roadside_quote": "Mechanical & Automotive Work - Brakes, bearings, axles, suspension, and general mechanical work."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -269,7 +284,7 @@
       "c": "Jacobus, PA",
       "p": "717-428-0328",
       "u": "https://www.johnsrvtc.com/",
-      "t": "both",
+      "t": "center",
       "e": false,
       "r": true,
       "d": "John's RV & Trailer Center in Jacobus is a full-service station that does all repairs on utility trailers, motor homes and travel trailers. From Class A motorhomes to utility trailers it handles electrical, solar, plumbing and structural issues, roof repairs and resealing, water systems, appliance maintenance, and chassis and running gear. It is an authorized State Inspection station and offers storage for motor homes and trailers.",
@@ -285,13 +300,14 @@
         "checked": "https://www.johnsrvtc.com/",
         "phone_quote": "717-428-0328",
         "coverage_quotes": [
-          "257 N Main Street Jacobus PA 17407",
-          "Local RV Repair in York County"
+          "257 N Main Street Jacobus PA 17407"
         ],
-        "type_quote": "We do all repairs on Utility Trailers, Motor Homes, and Travel Trailers",
-        "emergency_quote": null,
-        "roadside_quote": "Chassis & Running Gear",
-        "licence": "authorized State Inspection station"
+        "licence": "authorized State Inspection station",
+        "earlier": {
+          "type_quote": "We do all repairs on Utility Trailers, Motor Homes, and Travel Trailers",
+          "roadside_quote": "Chassis & Running Gear"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -315,13 +331,21 @@
         "checked": "https://www.rvemts.com/",
         "phone_quote": "484-978-3687",
         "coverage_quotes": [
-          "We are based out of",
-          "Reading, PA, USA"
+          "We",
+          "are",
+          "based",
+          "out",
+          "of",
+          "Reading,",
+          "PA,",
+          "USA"
         ],
-        "type_quote": "I decided to listen to our RV friends, the encouragement of my wife and children, and started RV EMTS!",
-        "emergency_quote": null,
-        "roadside_quote": "Brake & Suspension Service",
-        "licence": "Master Certified RV Technician"
+        "licence": "Master Certified RV Technician",
+        "earlier": {
+          "type_quote": "I decided to listen to our RV friends, the encouragement of my wife and children, and started RV EMTS!",
+          "roadside_quote": "Brake & Suspension Service"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -350,13 +374,20 @@
         "checked": "https://www.kerola.com/services/repair-services",
         "phone_quote": "(724) 962-4561",
         "coverage_quotes": [
-          "We serve camper owners throughout Hermitage, Greenville, Sharon, Mercer County and surrounding Western Pennsylvania communities.",
-          "3610 North Hermitage Road Transfer, PA 16154"
+          "3610",
+          "North",
+          "Hermitage",
+          "Road,",
+          "Transfer,",
+          "PA",
+          "16154"
         ],
-        "type_quote": "Kerola’s Campers provides camper and RV repair services from our full-service garage in Transfer, Pennsylvania.",
-        "emergency_quote": null,
-        "roadside_quote": "Brakes, Bearings & Tires – Full-service repair and replacement.",
-        "licence": "PA State Inspection"
+        "licence": "PA State Inspection",
+        "earlier": {
+          "type_quote": "Kerola’s Campers provides camper and RV repair services from our full-service garage in Transfer, Pennsylvania.",
+          "roadside_quote": "Brakes, Bearings & Tires – Full-service repair and replacement."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "pittsburgh-pa"
     },
@@ -386,13 +417,19 @@
         "checked": "https://www.wennerrv.com/contact",
         "phone_quote": "(814) 937-0814",
         "coverage_quotes": [
-          "We proudly serve Bellwood, Tyrone, Altoona, Holidaysburg, State College, and beyond.",
-          "624 N 13th Street Tyrone, PA 16686"
+          "624",
+          "N",
+          "13th",
+          "Street,",
+          "Tyrone,",
+          "PA",
+          "16686"
         ],
-        "type_quote": "We also offer mobile service throughout central and western Pennsylvania for a service fee.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": "Pennsylvania State DoT Inspection Station"
+        "licence": "Pennsylvania State DoT Inspection Station",
+        "earlier": {
+          "type_quote": "We also offer mobile service throughout central and western Pennsylvania for a service fee."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -448,13 +485,21 @@
         "checked": "https://www.precisionrvcare.com/Harrisburg-Lancaster-York.htm",
         "phone_quote": "610-750-9929",
         "coverage_quotes": [
-          "Precision RV Care proudly serves RV owners from Lancaster, Harrisburg, York, and surrounding Central Pennsylvania communities.",
-          "121 Redners Way Suite #101 Leesport PA 19533"
+          "All",
+          "service",
+          "is",
+          "completed",
+          "at",
+          "our",
+          "Leesport",
+          "facility."
         ],
-        "type_quote": "Pennsylvania's Finest RV",
-        "emergency_quote": null,
-        "roadside_quote": "Tire & Brake Replacements",
-        "licence": "PA State Inspections"
+        "licence": "PA State Inspections",
+        "earlier": {
+          "type_quote": "Pennsylvania's Finest RV",
+          "roadside_quote": "Tire & Brake Replacements"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -509,14 +554,19 @@
         "checked": "https://www.faithadventurerv.com/",
         "phone_quote": "717-778-4826",
         "coverage_quotes": [
-          "We offer mobile RV repair within a one-hour radius of our shop.",
-          "257 Mascot Rd",
-          "Ronks, PA 17572"
+          "995",
+          "Musser",
+          "School",
+          "Rd",
+          "Gordonville,",
+          "PA",
+          "17529"
         ],
-        "type_quote": "Our experienced techs work on all kinds of RVs, including motorhomes and travel trailers.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our experienced techs work on all kinds of RVs, including motorhomes and travel trailers."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -540,12 +590,30 @@
         "checked": "https://popsmobilervservice.com/",
         "phone_quote": "(717) 553-4550",
         "coverage_quotes": [
-          "we service all of Pennsylvania, as well as Northern Maryland and everywhere within a 75 mile radius from York, PA!"
+          "We",
+          "service",
+          "all",
+          "of",
+          "South-Central",
+          "PA",
+          "and",
+          "Northern",
+          "Maryland",
+          "within",
+          "a",
+          "75",
+          "mile",
+          "radius",
+          "of",
+          "York,",
+          "PA!"
         ],
-        "type_quote": "Pop’s Mobile RV Service is your premier choice for RV repair and service in York, Pennsylvania",
-        "emergency_quote": "Our reliable on-site emergency services get you back on the road swiftly and stress-free.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Pop’s Mobile RV Service is your premier choice for RV repair and service in York, Pennsylvania"
+        },
+        "emergency_quote": "24 Hr Emergency Service.",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -720,14 +788,23 @@
         "checked": "https://www.gerbersrvrepair.com/",
         "phone_quote": "814-285-0309",
         "coverage_quotes": [
-          "Bedford County, PA",
-          "Raystown Lake Area",
-          "Altoona, PA"
+          "Bedford",
+          "County,",
+          "PA;",
+          "Raystown",
+          "Lake",
+          "Area;",
+          "Altoona,",
+          "PA;",
+          "Others",
+          "by",
+          "appointment"
         ],
-        "type_quote": "Service at your campsite or in your driveway. we come to you",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Service at your campsite or in your driveway. we come to you"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "southcentral-pa"
     },
@@ -751,13 +828,29 @@
         "checked": "https://www.nicksrvservice.com/",
         "phone_quote": "724-900-6274",
         "coverage_quotes": [
-          "If your camper resides in the greater Pittsburgh region, we are the mobile repair shop for you!",
-          "Serving Western Pennsylvania"
+          "If",
+          "your",
+          "camper",
+          "resides",
+          "in",
+          "the",
+          "greater",
+          "Pittsburgh",
+          "region,",
+          "we",
+          "are",
+          "the",
+          "mobile",
+          "repair",
+          "shop",
+          "for",
+          "you!"
         ],
-        "type_quote": "Our expert mobile RV repairs, maintenance, and service ensure that your camper stays in prime condition wherever the road takes you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our expert mobile RV repairs, maintenance, and service ensure that your camper stays in prime condition wherever the road takes you."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "pittsburgh-pa"
     },
@@ -782,12 +875,19 @@
         "checked": "https://www.rvleaders.com/rv-service-and-repairs",
         "phone_quote": "724-523-0405",
         "coverage_quotes": [
-          "555 EDNA ROAD, ADAMSBURG, PA 15611"
+          "555",
+          "EDNA",
+          "ROAD,",
+          "ADAMSBURG,",
+          "PA",
+          "15611"
         ],
-        "type_quote": "Our goal is to help you when repairs or services are needed for your RV!",
-        "emergency_quote": null,
-        "roadside_quote": "Brake repair and replacement",
-        "licence": "State inspection"
+        "licence": "State inspection",
+        "earlier": {
+          "type_quote": "Our goal is to help you when repairs or services are needed for your RV!",
+          "roadside_quote": "Brake repair and replacement"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -834,7 +934,9 @@
           "Somerset County, PA Somerset Windber Central City",
           "Clearfield County, PA Clearfield Westover Irvona Coalport",
           "Indiana County, PA Indiana Penn Run Clymer"
-        ]
+        ],
+        "checked": "https://bwtrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -865,7 +967,9 @@
           "Based in Somerset County, Pennsylvania, Happy Camp Enterprises offers services in camping trailer repairs and custom projects of almost any size.",
           "All minor and major RV repairs, onsite or off",
           "Indoor/ outdoor storage"
-        ]
+        ],
+        "checked": "http://www.happycampenterprises.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -899,7 +1003,9 @@
           "Choose Laurel Highlands RV Services for all your RV repair and remodeling needs in Lemont Furnace, PA.",
           "210 Coolspring Jumonvill Rd, Hopwood, PA 15445",
           "We service all classes, makes, and models of motorcoaches for complete powertrain care."
-        ]
+        ],
+        "checked": "https://rvwaterdamagehopwood.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -929,10 +1035,11 @@
         "emergency_quote": null,
         "roadside_quote": "Brake & Axle Service",
         "coverage_quotes": [
-          "With full-service locations in both Selinsgrove and Bloomsburg, our certified technicians are here to handle everything from PA state inspections and roof and sealant checks to winterization, de-winterization, hitch work, and more.",
-          "Visit us at 2084 Route 522, Selinsgrove, PA 17870 or 560 Montour Blvd., Bloomsburg, PA 17815",
-          "We specialize in towable and motorized RV service"
-        ]
+          "We specialize in towable and motorized RV service",
+          "With a full-service location in Selinsgrove, our certified technicians are here to handle everything from PA state inspections and roof and sealant checks to winterization, de-winterization, hitch work, and more."
+        ],
+        "checked": "https://www.susqrv.com/rv-service-1/service-information",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -991,7 +1098,9 @@
           "Our experienced technicians provide comprehensive repair and maintenance services to quickly repair your RV and get you back on the road or to provide comprehensive maintenance to prevent issues.",
           "11 Hock Rd, Bloomsburg, PA 17815",
           "Our certified RV motorhome technicians are equipped to handle all major engine brands and models"
-        ]
+        ],
+        "checked": "https://bloomsburgtruck.com/rv-service-repair-bloomsburg-pa/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1014,14 +1123,11 @@
       "spec": "Roush CleanTech alternative fuel systems and Safety Vision surveillance",
       "evidence": {
         "phone_quote": "(570) 293-1966",
-        "type_quote": "Immaculate Kinetics provides RV and motorhome repair for customers throughout Central Pennsylvania.",
+        "type_quote": null,
         "emergency_quote": null,
-        "roadside_quote": "Our ASE-certified technicians handle the mechanical systems RV owners depend on most, including engine, transmission, brake, cooling, suspension, and other core service needs that keep coaches safe and road-ready.",
-        "coverage_quotes": [
-          "Immaculate Kinetics provides RV and motorhome repair for customers throughout Central Pennsylvania.",
-          "1966 Montour Blvd, Danville , PA 17821",
-          "Immaculate Kinetics is a locally owned Danville PA company that offers ASE Certified technicians in central PA and a wide range of commercial vehicle repair services"
-        ]
+        "roadside_quote": null,
+        "coverage_quotes": [],
+        "checked": "https://immaculatekinetics.com/Services/RV-and-Motorhome-Repair-and-Maintenance"
       }
     },
     {
@@ -1050,7 +1156,9 @@
         "coverage_quotes": [
           "Ritz-Trans Corporation of PA, Inc. Trucking and Auto Service 1001 Chestnut Street Mifflinburg, PA 17844",
           "We handle both gas and diesel RVs with the proper fluids and filters."
-        ]
+        ],
+        "checked": "https://ritz-transperformance.com/rvs-and-campers/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1078,9 +1186,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "3400 Bethlehem Pike Souderton, PA 18964",
-          "We also have nine service bays for everything from state inspections to tire replacement and major repairs."
-        ]
+          "3400 Bethlehem Pike Souderton, PA 18964"
+        ],
+        "checked": "https://www.ivccrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1106,7 +1215,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving Eastern Pennsylvania, New Jersey, and Delaware"
-        ]
+        ],
+        "checked": "https://ventureonrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1133,7 +1244,9 @@
         "coverage_quotes": [
           "Serving all of South Eastern Pennsylvania",
           "We are centrally located in South Eastern, PA. Within approximately a 90-minute radius we can service the following counties."
-        ]
+        ],
+        "checked": "https://www.rvhousecalls.com/",
+        "audited": "2026-12-26"
       },
       "reg": "southeast-pa"
     },
@@ -1161,7 +1274,9 @@
         "coverage_quotes": [
           "251 Welsh Pool Rd Exton, PA 19341",
           "Since 2017, we’ve been serving Philadelphia and Chester County, PA, as well as the neighboring areas and states within a 2-hour radius like State College, Delaware, New Jersey, New York, and Maryland."
-        ]
+        ],
+        "checked": "https://justgorv.com/rv-service-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1188,7 +1303,9 @@
         "coverage_quotes": [
           "We provide dependable RV Service throughout Boyertown, Pottstown, Gilberstville, Collegeville, Reading, and the surrounding areas",
           "Providing RV repair and Service throughout Montgomery, Berks, Bucks, Chester and Lehigh Counties"
-        ]
+        ],
+        "checked": "https://www.pineforgerv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1214,7 +1331,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "1651 Bethlehem Pike Route 309 | Hatfield, PA 19440"
-        ]
+        ],
+        "checked": "https://www.campersinn.com/philadelphia",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1240,7 +1359,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We work mostly in Berks, Lancaster, Lebanon, Schuylkill, Montgomery, and Chester Counties."
-        ]
+        ],
+        "checked": "https://www.readingerrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1266,13 +1387,15 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "All Seasons Family RV 2867 Nazareth Road Easton, PA 18045"
-        ]
+        ],
+        "checked": "https://www.allseasonsfamilyrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "PMR Mobile RV Service",
       "c": "Nazareth, PA",
-      "p": "610-440-0160",
+      "p": "(484) 387-0048",
       "u": "https://rvrepairprolv.com/",
       "t": "mobile",
       "e": false,
@@ -1288,13 +1411,15 @@
       "region": "Lehigh Valley",
       "spec": null,
       "evidence": {
-        "phone_quote": "610-440-0160",
+        "phone_quote": "(484) 387-0048",
         "type_quote": "We Repair All Makes And Models Of RVs",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Mobile RV Repair Service In The Lehigh Valley"
-        ]
+        ],
+        "audited": "2026-12-26",
+        "checked": "https://rvrepairprolv.com/"
       }
     },
     {
@@ -1373,7 +1498,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "489 Bushkill Plaza Lane Wind Gap, PA 18091"
-        ]
+        ],
+        "checked": "https://www.coltonrv.com/locations/lehigh-valley",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1404,7 +1531,9 @@
         "coverage_quotes": [
           "Lehigh Gorge RV Center provides RV service and repairs in White Haven, PA, serving customers throughout the Poconos including Hazleton, Jim Thorpe, and surrounding areas.",
           "Located in White Haven, PA, our 8,500-square-foot facility features five drive-through service bays, lift systems including a motorhome lift, and a fully stocked parts department."
-        ]
+        ],
+        "checked": "https://www.lehighgorgerv.com/service-center",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1441,7 +1570,9 @@
         "coverage_quotes": [
           "348 Interchange Road",
           "Kresgeville, PA 18333"
-        ]
+        ],
+        "checked": "https://kresgevilleautoservice.com/services/",
+        "audited": "2026-12-26"
       },
       "reg": "northeast-pa"
     },
@@ -1469,7 +1600,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We service the Pocono Mountains and the surrounding area."
-        ]
+        ],
+        "checked": "https://hdpmobilerv.tech/",
+        "audited": "2026-12-26"
       }
     }
   ]

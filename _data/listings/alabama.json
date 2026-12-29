@@ -105,15 +105,32 @@
       "spec": null,
       "evidence": {
         "checked": "https://mobile-rvtech.com/",
-        "phone_quote": "(567) 349-6978 (+15673496978)",
+        "phone_quote": "(567) 349-6978",
         "coverage_quotes": [
-          "Based in Mobile, Alabama, I serve RV owners across Mobile and Baldwin counties and the surrounding Gulf Coast.",
-          "Mobile Daphne Fairhope Spanish Fort Foley Gulf Shores Orange Beach Robertsdale Bay Minette Saraland Theodore Loxley"
+          "Based",
+          "in",
+          "Mobile,",
+          "Alabama,",
+          "I",
+          "serve",
+          "RV",
+          "owners",
+          "across",
+          "Mobile",
+          "and",
+          "Baldwin",
+          "counties",
+          "and",
+          "the",
+          "surrounding",
+          "Gulf",
+          "Coast."
         ],
-        "type_quote": "I troubleshoot and repair RVs on-site, which eliminates hauling your rig to a shop and leaving it for days or weeks.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "I troubleshoot and repair RVs on-site, which eliminates hauling your rig to a shop and leaving it for days or weeks."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -135,15 +152,33 @@
       "spec": null,
       "evidence": {
         "checked": "https://quickprorv.com/",
-        "phone_quote": "(205) 299-9423 (2052999423)",
+        "phone_quote": "(205) 299-9423",
         "coverage_quotes": [
-          "Welcome to Quick Pro RV, your trusted source for mobile RV repair services and RV inspections in Birmingham and throughout Central Alabama.",
-          "Quick Pro RV is a mobile RV repair company based in Birmingham, Alabama, serving all of Central Alabama."
+          "Quick",
+          "Pro",
+          "RV",
+          "is",
+          "a",
+          "mobile",
+          "RV",
+          "repair",
+          "company",
+          "based",
+          "in",
+          "Birmingham,",
+          "Alabama,",
+          "serving",
+          "all",
+          "of",
+          "Central",
+          "Alabama."
         ],
-        "type_quote": "From minor fixes to major issues, we repair electrical, plumbing, HVAC, and appliances",
-        "emergency_quote": "Hours: Available 24/7",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "From minor fixes to major issues, we repair electrical, plumbing, HVAC, and appliances"
+        },
+        "emergency_quote": "Available 24/7",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -183,15 +218,26 @@
       "spec": null,
       "evidence": {
         "checked": "https://alabamarvservice.com/",
-        "phone_quote": "Phone: (256) 571-9399 (+12565719399)",
+        "phone_quote": "(256) 571-9399",
         "coverage_quotes": [
-          "D&N RV Service is a family-owned RV repair shop in Guntersville, Alabama, serving North Central Alabama since 1993.",
-          "Albertville Boaz Arab Scottsboro Fort Payne Cullman Huntsville Decatur Gadsden Attalla Oneonta Grant Hampton Cove Owens Cross Roads New Hope Madison Athens"
+          "Our",
+          "RV",
+          "and",
+          "camper",
+          "repair",
+          "shop",
+          "is",
+          "centrally",
+          "located",
+          "in",
+          "Guntersville,",
+          "Alabama"
         ],
-        "type_quote": "The shop services RV air conditioning (roof, basement, and under-bunk), furnaces, Truma combi systems, Aqua-Hot and hydronic heating, refrigeration (LP absorption and compressor), tank-type and tankless RV water heaters, propane systems, plumbing, electrical, generators, slide-outs, leveling systems, roof, floor and wall structural work, suspension and brakes on towables, and solar and lithium battery integration.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "The shop services RV air conditioning (roof, basement, and under-bunk), furnaces, Truma combi systems, Aqua-Hot and hydronic heating, refrigeration (LP absorption and compressor), tank-type and tankless RV water heaters, propane systems, plumbing, electrical, generators, slide-outs, leveling systems, roof, floor and wall structural work, suspension and brakes on towables, and solar and lithium battery integration."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -236,12 +282,22 @@
         "checked": "https://mobilervrepairbirmingham.com/",
         "phone_quote": "205-855-0510",
         "coverage_quotes": [
-          "We proudly serve the entire Greater Birmingham Metro Area, providing fast, on-site mobile RV repair to homes, campgrounds, storage lots, and roadside locations across Central Alabama."
+          "We",
+          "proudly",
+          "serve",
+          "the",
+          "entire",
+          "Greater",
+          "Birmingham",
+          "Metro",
+          "Area"
         ],
-        "type_quote": "We repair RV brakes, axles, and suspension systems on-site for smooth, secure travel.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "We repair RV brakes, axles, and suspension systems on-site for smooth, secure travel."
+        },
         "emergency_quote": "Open 24/7; Emergency Service Available",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -262,15 +318,29 @@
       "spec": null,
       "evidence": {
         "checked": "https://ewingrvrepair.com/",
-        "phone_quote": "(251) 508-3102 (+12515083102)",
+        "phone_quote": "(251) 508-3102",
         "coverage_quotes": [
-          "Trusted RV Solutions in South Baldwin",
-          "Whether you need service at your home, campsite, or storage location, we bring expert mobile RV repair directly to you"
+          "provides",
+          "expert",
+          "RV",
+          "repair",
+          "services",
+          "for",
+          "all",
+          "recreational",
+          "vehicles",
+          "in",
+          "South",
+          "Baldwin",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "Our experienced technicians handle everything from electrical and plumbing repairs to roof sealing, appliance servicing, and preventative maintenance.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our experienced technicians handle everything from electrical and plumbing repairs to roof sealing, appliance servicing, and preventative maintenance."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "gulf-coast-al"
     },
@@ -292,15 +362,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.hallsrvsales.com/",
-        "phone_quote": "Local 256.894.6235 (+12568946235)",
+        "phone_quote": "256-894-6235",
         "coverage_quotes": [
-          "We are a family owned and operated RV dealership serving the Birmingham, Atlanta and Chattanooga areas.",
-          "9184 US Hwy 431 Albertville, AL 35950"
+          "9184",
+          "US",
+          "Hwy",
+          "431",
+          "Albertville,",
+          "AL",
+          "35950"
         ],
-        "type_quote": "We are proudly a full-service RV dealership offering RV sales, RV parts, RV service and RV financing.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are proudly a full-service RV dealership offering RV sales, RV parts, RV service and RV financing."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -325,21 +401,26 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.rvroadway.com/rv-service",
-        "phone_quote": "205-663-0046 (2056630046)",
+        "phone_quote": "205-663-0046",
         "coverage_quotes": [
-          "Calera, AL",
-          "Opelika, AL"
+          "1405",
+          "Highway",
+          "87,",
+          "Calera,",
+          "AL",
+          "35040"
         ],
-        "type_quote": "Our certified service department is your local partner for all RV maintenance and repair needs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our certified service department is your local partner for all RV maintenance and repair needs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Bama RV",
       "c": "Dothan, AL",
-      "p": "(334) 784-0644",
+      "p": "(334) 678-9510",
       "u": "https://www.bamarv.com/rv-service",
       "t": "center",
       "e": false,
@@ -363,15 +444,21 @@
       "region": null,
       "spec": "Q: Do you offer on-site service calls? A: No, we don't.",
       "evidence": {
-        "checked": "https://www.bamarv.com/rv-service",
-        "phone_quote": "Dothan Location:(334) 784-0644 (3347840644)",
+        "checked": "https://www.bamarv.com/contact",
+        "phone_quote": "(334) 678-9510 (Dothan)",
         "coverage_quotes": [
-          "With two convenient locations in Dothan and Opelika, we’re proud to extend our service to Ashford, Headland, Abbeville, Midland City, Fort Rucker, Enterprise, Ozark, and beyond."
+          "5276",
+          "Montgomery",
+          "Hwy,",
+          "Dothan,",
+          "AL",
+          "36303"
         ],
-        "type_quote": "We handle just about everything RV-related, including:",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We handle just about everything RV-related, including:"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -394,14 +481,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.bluecompassrv.com/locations/alabama/montgomery/service",
-        "phone_quote": "4504 Troy Hwy, Montgomery, AL 36116 (334) 288-0331 (+13342880331)",
+        "phone_quote": "(334) 288-0331",
         "coverage_quotes": [
-          "Central Alabama's RV community brings a specific kind of work to our service bay."
+          "4504",
+          "Troy",
+          "Hwy,",
+          "Montgomery,",
+          "AL",
+          "36116"
         ],
-        "type_quote": "We have diesel engine specialists on staff, genuine Tiffin parts in stock, and a team that has been working on motorhomes since this dealership opened in 1982.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We have diesel engine specialists on staff, genuine Tiffin parts in stock, and a team that has been working on motorhomes since this dealership opened in 1982."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -422,14 +515,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.clarksrvcenter.com/rv-service",
-        "phone_quote": "call us at (334) 290-2606",
+        "phone_quote": "334-290-2606",
         "coverage_quotes": [
-          "From roofs and appliances to slide-outs and awnings, we are here to help you with all your service needs."
+          "1824",
+          "Alabama",
+          "River",
+          "Parkway,",
+          "Millbrook,",
+          "AL",
+          "36054"
         ],
-        "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your Coachmen,Dutchmen, and Forest River stay in great working order for years to come.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our service department is staffed with highly trained technicians dedicated to making sure your Coachmen,Dutchmen, and Forest River stay in great working order for years to come."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -454,14 +554,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.bankstonmotorhomes.com/rv-service",
-        "phone_quote": "256-533-3100 (2565333100)",
+        "phone_quote": "256-533-3100",
         "coverage_quotes": [
-          "Visit us for RV service in Huntsville AL, RV service in Gadsden AL, and RV service in Ardmore TN."
+          "1707",
+          "Jordan",
+          "Ln",
+          "NW",
+          "Huntsville,",
+          "AL",
+          "35816"
         ],
-        "type_quote": "We service motorhomes, travel trailers, fifth wheels, and towable RVs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We service motorhomes, travel trailers, fifth wheels, and towable RVs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -482,14 +589,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.pdcbodyworks.com/",
-        "phone_quote": "334-598-1800",
+        "phone_quote": "(334) 598-1800",
         "coverage_quotes": [
-          "We are a family-owned and operated auto and RV collision repair shop located in Level Plains, AL."
+          "Our",
+          "Level",
+          "Plains",
+          "facility",
+          "can",
+          "accommodate",
+          "recreational",
+          "vehicles."
         ],
-        "type_quote": "Collectively we have over 75 years of experience in the auto, RV, and motorhome repair industry.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Collectively we have over 75 years of experience in the auto, RV, and motorhome repair industry."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -510,14 +625,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://doublebrv.com/",
-        "phone_quote": "Beau 1-(662)-279-3181 | Brad 1-(256)-412-0853",
+        "phone_quote": "1-(256)-412-0853",
         "coverage_quotes": [
-          "905 Gate St. NW Red Bay, AL 35582"
+          "905",
+          "Gate",
+          "St.",
+          "NW",
+          "Red",
+          "Bay,",
+          "AL",
+          "35582"
         ],
-        "type_quote": "We specialize in RV body, fender, and paint repair.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in RV body, fender, and paint repair."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -544,15 +667,33 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.kimbroughsrvrepair.com/",
-        "phone_quote": "256 - 381 - 0797",
+        "phone_quote": "256-381-0797",
         "coverage_quotes": [
-          "Florence - Decatur - Huntsville - Muscle Shoals - Tuscumbia - Sheffield and all of North Alabama",
-          "Our centralized location in Muscle Shoals, AL makes us accessible to all of Northwestern Alabama and its surrounding areas."
+          "Our",
+          "centralized",
+          "location",
+          "in",
+          "Muscle",
+          "Shoals,",
+          "AL",
+          "makes",
+          "us",
+          "accessible",
+          "to",
+          "all",
+          "of",
+          "Northwestern",
+          "Alabama",
+          "and",
+          "its",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "We are well equipped to handle the newest models of RV at Kimbroughs RV Repair.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are well equipped to handle the newest models of RV at Kimbroughs RV Repair."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -578,12 +719,19 @@
         "checked": "https://www.tnvalleyrv.com/chassis-services",
         "phone_quote": "(256) 257-0001",
         "coverage_quotes": [
-          "Tennessee Valley RV's state-of-the-art service center is located conveniently off I-565 in Madison, AL."
+          "located",
+          "conveniently",
+          "off",
+          "I-565",
+          "in",
+          "Madison,",
+          "AL"
         ],
-        "type_quote": "At Tennessee Valley RV, we offer a full range of chassis services designed to keep your motor home running smoothly.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At Tennessee Valley RV, we offer a full range of chassis services designed to keep your motor home running smoothly."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -605,14 +753,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.prattvillerv.com/Prattville-chassis-coach-systems.html",
-        "phone_quote": "334-365-5085 (3343655085)",
+        "phone_quote": "334-365-5085",
         "coverage_quotes": [
-          "1259-C South Memorial Dr Prattville, AL 36067"
+          "1259-C",
+          "South",
+          "Memorial",
+          "Dr",
+          "Prattville,",
+          "AL",
+          "36067"
         ],
-        "type_quote": "Brakes - New Brakes, Brake Controls, Towed Vehicle Braking Systems",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Brakes - New Brakes, Brake Controls, Towed Vehicle Braking Systems"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -632,15 +787,21 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "checked": "https://www.vinarvservicecenter.com/",
-        "phone_quote": "Michael Stone - (256)668-0224 (2566680224)",
+        "checked": "https://www.vinarvservicecenter.com/contact.html",
+        "phone_quote": "(256) 668-0224",
         "coverage_quotes": [
-          "Welcome to Vina RV Service Center. Our mission is to provide quality service to our customers."
+          "355",
+          "Industrial",
+          "Drive,",
+          "Vina,",
+          "AL",
+          "35593"
         ],
-        "type_quote": "We provide warranty work, in addition to our other services.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We provide warranty work, in addition to our other services."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -665,12 +826,18 @@
         "checked": "https://wheelsupmobilervrepairllc.jobbersites.com/",
         "phone_quote": "(256) 636-7759",
         "coverage_quotes": [
-          "Serving Cullman and the surrounding area"
+          "Serving",
+          "Cullman",
+          "and",
+          "the",
+          "surrounding",
+          "area"
         ],
-        "type_quote": "Mobile Rv Repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile Rv Repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -698,14 +865,24 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.certifiedrv.com/",
-        "phone_quote": "service@certifiedrv.com 850-320-8290",
+        "phone_quote": "850-320-8290",
         "coverage_quotes": [
-          "Serving Foley, Gulf Shores, Orange Beach & Alabama's Gulf Coast"
+          "Serving",
+          "Foley,",
+          "Gulf",
+          "Shores,",
+          "Orange",
+          "Beach",
+          "&",
+          "Alabama's",
+          "Gulf",
+          "Coast"
         ],
-        "type_quote": "Fast, reliable mobile RV repair for common and urgent issues including AC, electrical, plumbing, appliances, and more.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Fast, reliable mobile RV repair for common and urgent issues including AC, electrical, plumbing, appliances, and more."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -731,13 +908,21 @@
         "checked": "https://hackettsmobilervrepair.com/",
         "phone_quote": "251.504.0263",
         "coverage_quotes": [
-          "We come directly to you anywhere in Gulf Shores and Baldwin County",
-          "We proudly serve the Alabama gulf coast region"
+          "We",
+          "proudly",
+          "serve",
+          "the",
+          "Alabama",
+          "gulf",
+          "coast",
+          "region."
         ],
-        "type_quote": "Hacketts Mobile RV Repair, based in Gulf Shores, specializes in providing comprehensive RV maintenance and repair services.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Hacketts Mobile RV Repair, based in Gulf Shores, specializes in providing comprehensive RV maintenance and repair services."
+        },
         "emergency_quote": "24 Hour Emergency Service",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -762,14 +947,27 @@
       "spec": null,
       "evidence": {
         "checked": "https://captpetesmobilerv.com/",
-        "phone_quote": "CALL NOW! (+13056995199)",
+        "phone_quote": "305-699-5199",
         "coverage_quotes": [
-          "Servicing Gulf Shores, Foley, Orange Beach, Ft Morgan, Perdido key, and surrounding areas"
+          "Servicing",
+          "Gulf",
+          "Shores,",
+          "Foley,",
+          "Orange",
+          "Beach,",
+          "Ft",
+          "Morgan,",
+          "Perdido",
+          "key,",
+          "and",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "Have your RV diagnosed and repaired by a CERTIFIED NRVTA RV TECHNICIAN.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Have your RV diagnosed and repaired by a CERTIFIED NRVTA RV TECHNICIAN."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -804,12 +1002,27 @@
         "checked": "https://veteran-rv-repair.net/all-services",
         "phone_quote": "(205) 937-4689",
         "coverage_quotes": [
-          "We proudly serve RV owners across Birmingham and surrounding areas, covering all of Central Alabama. Our mobile and in-shop services reach customers throughout Jefferson, Shelby, Tuscaloosa, Chilton, Bibb, St. Clair, and Blount counties, and beyond. We regularly work in cities like Hoover, Bessemer, Pelham, Alabaster, Calera, Clanton, Trussville, Springville, and Tuscaloosa."
+          "We",
+          "proudly",
+          "serve",
+          "RV",
+          "owners",
+          "across",
+          "Birmingham",
+          "and",
+          "surrounding",
+          "areas,",
+          "covering",
+          "all",
+          "of",
+          "Central",
+          "Alabama."
         ],
-        "type_quote": "We offer comprehensive inspections and replacements for RV tires and braking systems, ensuring you have the stopping power and traction needed for the long haul.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer comprehensive inspections and replacements for RV tires and braking systems, ensuring you have the stopping power and traction needed for the long haul."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -830,14 +1043,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.alabamacampers.com/rv-service",
-        "phone_quote": "205-409-9016 (2054099016)",
+        "phone_quote": "205-409-9016",
         "coverage_quotes": [
-          "5126 McFarland Blvd E Tuscaloosa, AL 35405"
+          "RV",
+          "service",
+          "and",
+          "repair",
+          "in",
+          "Tuscaloosa,",
+          "AL."
         ],
-        "type_quote": "We have experts at RV service that are outfitted to help fix any issue that you might be having.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We have experts at RV service that are outfitted to help fix any issue that you might be having."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -860,15 +1080,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.251-solutions.com/services/slide-outs",
-        "phone_quote": "call us at 866-TEAM-251 (+1-866-832-6251)",
+        "phone_quote": "1-866-TEAM-251",
         "coverage_quotes": [
-          "RV Slide-Out Repair in Mobile",
-          "Our Mobile RV repair team can inspect slide-out systems for a variety of common concerns."
+          "2",
+          "mile",
+          "road",
+          "Irvington,",
+          "AL",
+          "36544"
         ],
-        "type_quote": "Our experienced technicians provide professional RV slide-out maintenance and repair in Mobile to help keep this important system operating safely and reliably.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our experienced technicians provide professional RV slide-out maintenance and repair in Mobile to help keep this important system operating safely and reliably."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -895,15 +1120,27 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.southeasterncampers.com/",
-        "phone_quote": "205-955-3054 Contact Email (Southeasterncampers@gmail.com)",
+        "phone_quote": "205-955-3054",
         "coverage_quotes": [
-          "Located in Thorsby, we proudly extend our services across Alabama, including Selma, Prattville, and surrounding areas.",
-          "Based in Thorsby, we proudly serve Alabama, including areas like Pelham, Chelsea, and beyond."
+          "We",
+          "are",
+          "based",
+          "in",
+          "Thorsby,",
+          "Alabama,",
+          "and",
+          "serve",
+          "Thorsby",
+          "and",
+          "the",
+          "surrounding",
+          "area"
         ],
-        "type_quote": "We understand the importance of keeping your RV roadworthy, especially when adventure calls. That’s why we offer fully mobile repair services, bringing our workshop right to your driveway or campsite.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We understand the importance of keeping your RV roadworthy, especially when adventure calls. That’s why we offer fully mobile repair services, bringing our workshop right to your driveway or campsite."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -925,15 +1162,21 @@
       "spec": "Express RV service is available for all customers other than for customer seeking warranty work that purchased outside the RV Connections group of dealers.",
       "evidence": {
         "checked": "https://www.rvconnections.com/rv-service-department-in-florida2",
-        "phone_quote": " (334) 678-5194 (+13346785194)",
+        "phone_quote": "(334) 678-5194",
         "coverage_quotes": [
-          "4218 South Oates St. Dothan, AL 36301",
-          "Provide outside service to general drive-in public and non-warranty customers."
+          "4218",
+          "South",
+          "Oates",
+          "St.",
+          "Dothan,",
+          "AL",
+          "36301"
         ],
-        "type_quote": "Whether you need routine maintenance, upgrades or repairs, you can trust our certified specialists to get you back on the road as soon as possible.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Whether you need routine maintenance, upgrades or repairs, you can trust our certified specialists to get you back on the road as soon as possible."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -957,14 +1200,23 @@
       "spec": null,
       "evidence": {
         "checked": "https://waymarkrvservice.com/",
-        "phone_quote": "(659)-226-9811 (6592269811)",
+        "phone_quote": "(659)-226-9811",
         "coverage_quotes": [
-          "RV Repair in Cullman, Alabama and Surrounding Areas"
+          "RV",
+          "Repair",
+          "in",
+          "Cullman,",
+          "Alabama",
+          "and",
+          "Surrounding",
+          "Areas"
         ],
-        "type_quote": "Waymark RV Service provides expert mobile RV repair you can count on.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Waymark RV Service provides expert mobile RV repair you can count on."
+        },
         "emergency_quote": "even for 24-hour emergency calls",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -989,12 +1241,18 @@
         "checked": "https://tonysrvsolutions.com/northeast-alabama/mobile-rv-repair-cullman",
         "phone_quote": "(256) 312-5974",
         "coverage_quotes": [
-          "1039 Lay Springs Road Gadsden, Alabama 35904"
+          "1039",
+          "Lay",
+          "Springs",
+          "RoadGadsden,",
+          "Alabama",
+          "35904"
         ],
-        "type_quote": "Convenient on-site maintenance and repairs for your RV wherever you are.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Convenient on-site maintenance and repairs for your RV wherever you are."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1051,7 +1309,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "To set up an appointment with our amazing technicians here at Campers Unlimited, feel free to stop by any of our locations in Gadsden, Oxford and Chattanooga or fill out the short form on our website."
-        ]
+        ],
+        "checked": "https://www.campersunlimited.net/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1073,13 +1333,15 @@
       "spec": "RV repair shop and dealer",
       "evidence": {
         "phone_quote": "256-590-1884",
-        "type_quote": "We handle all types of RV repairs from brakes and electrical systems to leaks and appliance issues.",
+        "type_quote": "At Daugherty Auto & RV, we deliver reliable RV repair and maintenance tailored to your needs.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Get back on the road quickly with expert repairs, maintenance, and specialty RV work—right here in Cullman, AL.",
           "As a Cullman-based business, we offer personalized service and support to our community and travelers alike."
-        ]
+        ],
+        "checked": "https://daughertyauto.com/rv-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1131,13 +1393,16 @@
       "region": "Central Alabama",
       "spec": "Mobile RV repair and remodeling",
       "evidence": {
-        "phone_quote": "(205) 421-0709",
+        "phone_quote": "Please Call Or Text: (205) 421-0709",
         "type_quote": "We Come To You! Serving West And Central Alabama.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "We Come To You! Serving West And Central Alabama. Also Serving Parts Of East Mississippi."
-        ]
+        ],
+        "checked": "https://www.anytimemobilerv.com/",
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact."
       }
     },
     {

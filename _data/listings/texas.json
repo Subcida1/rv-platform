@@ -584,16 +584,25 @@
         "checked": "https://elpasomobilervrepair.com/",
         "phone_quote": "915-990-3150",
         "coverage_quotes": [
-          "We provide mobile RV repair throughout El Paso County, TX and nearby portions of Doa Ana County, NM, diagnosing and repairing common RV system issues where your unit is currently parked.",
-          "Our coverage includes central and west El Paso, east side neighborhoods, and surrounding cities such as Horizon City, Socorro, Clint, San Elizario, Anthony, Canutillo, and Vinton, as well as Santa Teresa and Sunland Park in New Mexico."
+          "We",
+          "provide",
+          "mobile",
+          "RV",
+          "repair",
+          "throughout",
+          "El",
+          "Paso,",
+          "TX"
         ],
-        "type_quote": "Mobile RV repair in El Paso, TX | On-Site Service ... On-site diagnosis and repair for common RV system issues at your driveway, campground, or roadside location",
-        "emergency_quote": "Open 24/7; Emergency Service Available",
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "air in El Paso, TX | On-Site Service Home About Services RV Air Conditioner Repair RV Electrical System Repair RV Plumbing Repair RV Appliance Repair RV Roof Leak Repair Emergency RV Repair RV Water Heater Repair RV Awning Repair and Replacement RV Slide-Out Repair RV Generator Repair Pre-Trip RV Inspections Pre-Purchase RV Inspections RV Winteriz",
-        "mobile_quote": "Mobile RV Repair in El Paso, TX | On-Site Service Home About Services RV Air Conditioner Repair RV Electrical System Repair RV Plumbing Repair RV Appliance Repair RV Roof Leak"
+        "earlier": {
+          "type_quote": "Mobile RV repair in El Paso, TX | On-Site Service ... On-site diagnosis and repair for common RV system issues at your driveway, campground, or roadside location",
+          "emergency_quote": "Open 24/7; Emergency Service Available",
+          "mobile_quote": "Mobile RV Repair in El Paso, TX | On-Site Service Home About Services RV Air Conditioner Repair RV Electrical System Repair RV Plumbing Repair RV Appliance Repair RV Roof Leak",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -614,16 +623,20 @@
       ],
       "evidence": {
         "checked": "https://www.roadhouseri.com/",
-        "phone_quote": "Contact Us 915-740-5288 ... Contact (915) 740-5288",
+        "phone_quote": "915-740-5288",
         "coverage_quotes": [
-          "Address El Paso, TX 79907"
+          "El",
+          "Paso,",
+          "TX",
+          "79907"
         ],
-        "type_quote": "Road-House Mobile RV prides itself on bringing its services to you. Is your RV needing repairs? Give us a call and we bring our mobile service to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Rv | Road-house Mobile Rv Repair And Inspection | El Paso top of page Home About Services Repairs Inspections Walk Through Contact Us Reviews Events More Use tab to navigate through the menu i"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Road-House Mobile RV prides itself on bringing its services to you. Is your RV needing repairs? Give us a call and we bring our mobile service to you.",
+          "mobile_quote": "--> Rv | Road-house Mobile Rv Repair And Inspection | El Paso top of page Home About Services Repairs Inspections Walk Through Contact Us Reviews Events More Use tab to navigate through the menu i",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -644,16 +657,28 @@
       ],
       "evidence": {
         "checked": "https://www.rvmobileservice806.com/",
-        "phone_quote": "Call (806) 437-0896 (8064370896) to get started with a quote!",
+        "phone_quote": "(806) 437-0896",
         "coverage_quotes": [
-          "We love our RV family and the travelers that come through Amarillo."
+          "We",
+          "love",
+          "our",
+          "RV",
+          "family",
+          "and",
+          "the",
+          "travelers",
+          "that",
+          "come",
+          "through",
+          "Amarillo."
         ],
-        "type_quote": "RV Mobile Service! Travelers are a huge priority! ... Call or text for help!",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "RV MOBILE SERVICES LLC | RV REPAIRS 0 Skip to Content About Services FAQs Contact (806) 437-0896 Open Menu Close Menu About Services FAQs Contact (806) 437-0896 Open Menu Close Me"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "RV Mobile Service! Travelers are a huge priority! ... Call or text for help!",
+          "mobile_quote": "RV MOBILE SERVICES LLC | RV REPAIRS 0 Skip to Content About Services FAQs Contact (806) 437-0896 Open Menu Close Menu About Services FAQs Contact (806) 437-0896 Open Menu Close Me",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -723,19 +748,36 @@
         "Plainview"
       ],
       "region": "along Interstate 40 near the Amarillo, Texas area",
-      "spec": "I perform all repairs on Recreational Vehicles. (except engine work) I do minor repairs on Park Models and Mobile Homes.",
+      "spec": "In the Amarillo area April 15 to October 15, and in the Rio Grande Valley the rest of the year. I perform all repairs on Recreational Vehicles. (except engine work) I do minor repairs on Park Models and Mobile Homes.",
       "evidence": {
         "checked": "https://www.redroverrv.com/",
-        "phone_quote": "Call 1-806-731-2355 for mobile RV Repair service along Interstate 40, I-40, near the Amarillo, Texas area",
+        "phone_quote": "1-806-731-2355",
         "coverage_quotes": [
-          "1-806-731-2355 Call me for mobile RV Repair service along Interstate 40, I-40, near the Amarillo, Texas area including Bushland, Dumas, Dalhart, Vega, Clarendon, Hereford, Pampa and Plainview."
+          "The",
+          "rest",
+          "of",
+          "the",
+          "year",
+          "I",
+          "will",
+          "be",
+          "servicing",
+          "the",
+          "area",
+          "of",
+          "Amarillo,",
+          "TX",
+          "and",
+          "surrounding",
+          "towns."
         ],
-        "type_quote": "I do \"On Site\" RV repairs and RV Service. I perform all repairs on Recreational Vehicles.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "RV Service Center mobile service, Red Rover Mobile RV Service in Texas Call 1-806-731-2355 for mobile RV Repair service along Interstate 40, I-40, near the Amarillo , Texas area Slide Outs &star"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "I do \"On Site\" RV repairs and RV Service. I perform all repairs on Recreational Vehicles.",
+          "mobile_quote": "RV Service Center mobile service, Red Rover Mobile RV Service in Texas Call 1-806-731-2355 for mobile RV Repair service along Interstate 40, I-40, near the Amarillo , Texas area Slide Outs &star",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -800,15 +842,29 @@
         "checked": "https://www.travelersrvservice.com/",
         "phone_quote": "432.818.6905",
         "coverage_quotes": [
-          "Welcome to Travelers RV Services, your trusted partner for on-site mobile RV maintenance and repairs in the Midland, Odessa, Andrews, Stanton, Big Spring, Garden City, Monahans, Kemit, Pecos and surrounding areas."
+          "in",
+          "the",
+          "Midland,",
+          "Odessa,",
+          "Andrews,",
+          "Stanton,",
+          "Big",
+          "Spring,",
+          "Garden",
+          "City,",
+          "Monahans,",
+          "Kemit,",
+          "Pecos"
         ],
-        "type_quote": "MOBILE RV REPAIR IN MIDLAND & ODESSA, TX ... on-site mobile RV maintenance and repairs",
-        "emergency_quote": "Opening Hours Mon - Fri: 8am - 5pm On Call: Weekends & After Hours. Services ... Emergency Services",
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "CONTACT US Ready to Experience Exceptional RV Service? GET IN TOUCH Our Services - A/C Repair / Install - Preventive Maintenance - Inspections - Emergency Services - Appliance Install / Repair - RV Orientation - Generator Repair Opening Hours Mon - Fri: 8am - 5pm On Call: Weekends & After Hours Leave us a Review! Contact U",
-        "mobile_quote": "--> Mobile RV Repair Midland and Odessa TX | Travelers RV Service | Camper repair Mildnad Texas top of page Travelers RV Service LLC NRVTA Certified Technician Home Services Member"
+        "earlier": {
+          "type_quote": "MOBILE RV REPAIR IN MIDLAND & ODESSA, TX ... on-site mobile RV maintenance and repairs",
+          "emergency_quote": "Opening Hours Mon - Fri: 8am - 5pm On Call: Weekends & After Hours. Services ... Emergency Services",
+          "mobile_quote": "--> Mobile RV Repair Midland and Odessa TX | Travelers RV Service | Camper repair Mildnad Texas top of page Travelers RV Service LLC NRVTA Certified Technician Home Services Member",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -831,17 +887,28 @@
       ],
       "evidence": {
         "checked": "https://midlandrvrepair.com/rv-repair/",
-        "phone_quote": "RV Repair - (432) 302-6674",
+        "phone_quote": "(432) 302-6674",
         "coverage_quotes": [
-          "We offer motorhome repair services for Midland and Odessa residents, and we'd be happy to look at your trailer too."
+          "We",
+          "offer",
+          "motorhome",
+          "repair",
+          "services",
+          "for",
+          "Midland",
+          "and",
+          "Odessa",
+          "residents"
         ],
-        "type_quote": "RV Brake Repair ... Collision Repair ... It is wise to have your brakes repaired either every two years or every 12,000 miles.",
-        "emergency_quote": null,
-        "roadside_quote": "Has your RV broken down on the side of the road? We are just a phone call away. We provide emergency motorhome repair services for broken down RVs.",
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "r_quote": "RV Brake Repair It is wise to have your brakes repaired either every two years or every 12,000 miles.",
-        "mobile_quote": "Have a flat tire? We can take care of that too! Just give us a call, and we’ll send a mobile RV technician your way."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "RV Brake Repair ... Collision Repair ... It is wise to have your brakes repaired either every two years or every 12,000 miles.",
+          "roadside_quote": "Has your RV broken down on the side of the road? We are just a phone call away. We provide emergency motorhome repair services for broken down RVs.",
+          "mobile_quote": "Have a flat tire? We can take care of that too! Just give us a call, and we’ll send a mobile RV technician your way.",
+          "r_quote": "RV Brake Repair It is wise to have your brakes repaired either every two years or every 12,000 miles.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -865,18 +932,31 @@
       "region": "Permian Basin",
       "evidence": {
         "checked": "https://www.basinrv.com/",
-        "phone_quote": "Reach us at 432-310-5681 ... CALL OR TEXT 432-310-5681",
+        "phone_quote": "432-310-5681",
         "coverage_quotes": [
-          "Basin RV Repair serves Odessa and communities throughout the Permian Basin."
+          "9031",
+          "Helen",
+          "Ave.",
+          "Odessa,",
+          "TX",
+          "79766;",
+          "Serving",
+          "Odessa",
+          "&",
+          "the",
+          "Permian",
+          "Basin"
         ],
-        "type_quote": "Mobile RV Repair - we bring the professional shop directly to you! ... Shop Repairs: Major, heavy-duty jobs are done at our shop.",
-        "emergency_quote": "24-hour emergency roadside service available every day. ... Stuck on the road? We answer, day or night.",
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "--> Home | Basin RV Repair LLC top of page Mon&ndash;Sat 8am&ndash;7pm &middot; 24/7 Emergency Services 432-310-5681 Log In Home Services Shop Parts Ask A Tech USA RV Board Used RV Parts & Clearance Blog Contact FAQ Odessa, TX Welcome To Basin Rv Mobile/",
-        "mobile_quote": "t; 24/7 Emergency Services 432-310-5681 Log In Home Services Shop Parts Ask A Tech USA RV Board Used RV Parts & Clearance Blog Contact FAQ Odessa, TX Welcome To Basin Rv Mobile/Shop RV Repairs &mdash; we bring the professional shop directly to you! Or feel fee to drop your rig off at our location.",
-        "center_quote": "--> Home | Basin RV Repair LLC top of page Mon&ndash;Sat 8am&ndash;7pm &middot; 24/7 Emergency Services 432-310-5681 Log In Home Services Shop Parts Ask A Tech USA RV Board Used RV Parts & Clearance Blog Contact FAQ Odessa, TX Welcome To Basin Rv Mobile/Shop RV Repairs &mdash; we bring the professional shop dir"
+        "earlier": {
+          "type_quote": "Mobile RV Repair - we bring the professional shop directly to you! ... Shop Repairs: Major, heavy-duty jobs are done at our shop.",
+          "emergency_quote": "24-hour emergency roadside service available every day. ... Stuck on the road? We answer, day or night.",
+          "mobile_quote": "t; 24/7 Emergency Services 432-310-5681 Log In Home Services Shop Parts Ask A Tech USA RV Board Used RV Parts & Clearance Blog Contact FAQ Odessa, TX Welcome To Basin Rv Mobile/Shop RV Repairs &mdash; we bring the professional shop directly to you! Or feel fee to drop your rig off at our location.",
+          "center_quote": "--> Home | Basin RV Repair LLC top of page Mon&ndash;Sat 8am&ndash;7pm &middot; 24/7 Emergency Services 432-310-5681 Log In Home Services Shop Parts Ask A Tech USA RV Board Used RV Parts & Clearance Blog Contact FAQ Odessa, TX Welcome To Basin Rv Mobile/Shop RV Repairs &mdash; we bring the professional shop dir",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -929,16 +1009,25 @@
       "region": "the Big Country",
       "evidence": {
         "checked": "https://jtrvmobileservice.com/",
-        "phone_quote": "justin@jtrvmobileservice.com text or call (325) 665-5825",
+        "phone_quote": "(325) 665-5825",
         "coverage_quotes": [
-          "JT/RV is a veteran and family-owned and operated mobile RV service proudly serving the Abilene, TX community."
+          "Servicing",
+          "Abilene,",
+          "Texas",
+          "and",
+          "surrounding",
+          "30",
+          "mile",
+          "radius",
+          "area"
         ],
-        "type_quote": "We bring reliable, honest RV repair and maintenance directly to you ... We Come To You.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "JT/RV Mobile Service | Explore with Confidence &mdash; Schedule Service Today 0 Skip to Content Home Services Prices Warranties/Recalls About Us Call Open Menu Close Menu Home Servic"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We bring reliable, honest RV repair and maintenance directly to you ... We Come To You.",
+          "mobile_quote": "JT/RV Mobile Service | Explore with Confidence &mdash; Schedule Service Today 0 Skip to Content Home Services Prices Warranties/Recalls About Us Call Open Menu Close Menu Home Servic",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -961,16 +1050,22 @@
       "region": "Brown County, TX",
       "evidence": {
         "checked": "https://www.openroadrepair.com/",
-        "phone_quote": "Call us today at 325-203-2205 for a free quote or to schedule your service.",
+        "phone_quote": "325-203-2205",
         "coverage_quotes": [
-          "Serving Brown County, TX, and Beyond! Come and see us at our store located at 1004 Early Boulevard in Early, TX."
+          "1004",
+          "Early",
+          "Boulevard,",
+          "Early,",
+          "TX",
+          "76802"
         ],
-        "type_quote": "At Open Road Mobile RV Services, we bring expert RV repair right to your doorstep! ... our skilled technicians travel to you, ensuring your RV issues are professionally inspected and solutions provided on-site.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Open Road Mobile RV Services - Home Home Store HOURS About Contact Home Store HOURS About Contact menu close close close Home Store HOURS About Contact BUY ONLINE! Welcome to Open Road M"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "At Open Road Mobile RV Services, we bring expert RV repair right to your doorstep! ... our skilled technicians travel to you, ensuring your RV issues are professionally inspected and solutions provided on-site.",
+          "mobile_quote": "Open Road Mobile RV Services - Home Home Store HOURS About Contact Home Store HOURS About Contact menu close close close Home Store HOURS About Contact BUY ONLINE! Welcome to Open Road M",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -997,18 +1092,26 @@
       "region": "West Texas and the Permian Basin",
       "evidence": {
         "checked": "https://www.happycamperrvservice.com/",
-        "phone_quote": "Help Line: (325) 515-8842",
+        "phone_quote": "(325) 515-8842",
         "coverage_quotes": [
-          "We are your go-to source for high-quality RV repair services in the West Texas and Permian Basin area.",
-          "Snyder, TX (325) 515-8842 ... Ira, TX ... Hermleigh, TX ... Roby, TX ... Post, TX"
+          "3801",
+          "brickplant",
+          "rd,",
+          "Snyder,",
+          "TX,",
+          "United",
+          "States,",
+          "79549"
         ],
-        "type_quote": "On-Site Mobile RV Service - Professional mobile repairs at your location for ultimate convenience.",
-        "emergency_quote": "Our experienced mobile RV technicians provide fast, reliable repairs and 24/7 emergency service for all RV types.",
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "From routine maintenance to emergency services and major renovations, we ensure your RV stays safe, comfortable, and road-ready.",
-        "mobile_quote": "y Camper RV Repair | RV repair | Snyder, TX, USA top of page Home About Us Our Services Contact Us CONTACT US Welcome to Happy Camper RV Repair Your Trusted and Reliable Mobile RV Repair Experts At Happy Camper RV Repair, we provide on-site RV and camper repairs with speed, expertise, and care."
+        "earlier": {
+          "type_quote": "On-Site Mobile RV Service - Professional mobile repairs at your location for ultimate convenience.",
+          "emergency_quote": "Our experienced mobile RV technicians provide fast, reliable repairs and 24/7 emergency service for all RV types.",
+          "mobile_quote": "y Camper RV Repair | RV repair | Snyder, TX, USA top of page Home About Us Our Services Contact Us CONTACT US Welcome to Happy Camper RV Repair Your Trusted and Reliable Mobile RV Repair Experts At Happy Camper RV Repair, we provide on-site RV and camper repairs with speed, expertise, and care.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1072,17 +1175,29 @@
       "spec": "I do not offer emergency roadside assistance (tires/towing). I focus exclusively on on-site habitation and system repairs.",
       "evidence": {
         "checked": "https://callsmittyrv.com/",
-        "phone_quote": "Call Smitty Today: 210-504-6811",
+        "phone_quote": "210-504-6811",
         "coverage_quotes": [
-          "Call Smitty RV Service provides professional, reliable mobile RV repair across Junction, Texas, and the surrounding Kimble County area.",
-          "Based in the heart of the Hill Country, I cover a wide radius around Junction."
+          "I",
+          "travel",
+          "to",
+          "Junction,",
+          "Mason,",
+          "Kerrville",
+          "and",
+          "Fredericksburg",
+          "for",
+          "the",
+          "standard",
+          "dispatch",
+          "rate"
         ],
-        "type_quote": "On-Site Service: I come to my campsite, barn, or property ... I specialize in the \"living\" side of your RV.",
-        "emergency_quote": null,
-        "roadside_quote": null,
         "licence": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Home - Call Smitty RV Service Skip to content Call Smitty RV Service Call 210-504-6811 for mobile service Home Specials Services Contact About Hill Country Mobile RV Repair in Junction, TX Tap to Call Smitty Now Call Smitty RV Service Quick, a"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "On-Site Service: I come to my campsite, barn, or property ... I specialize in the \"living\" side of your RV.",
+          "mobile_quote": "Home - Call Smitty RV Service Skip to content Call Smitty RV Service Call 210-504-6811 for mobile service Home Specials Services Contact About Hill Country Mobile RV Repair in Junction, TX Tap to Call Smitty Now Call Smitty RV Service Quick, a",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1105,15 +1220,23 @@
       "region": "the Greater DFW Area",
       "evidence": {
         "checked": "https://rvtechmobileservices.com/",
-        "phone_quote": "Give us a call directly at 817-751-7667.",
+        "phone_quote": "817-751-7667",
         "coverage_quotes": [
-          "Serving the Greater DFW Area"
+          "1224",
+          "North",
+          "US",
+          "Highway",
+          "377",
+          "Roanoke,",
+          "Texas",
+          "76262"
         ],
-        "type_quote": "we specialize in on-site repairs for both new and used RVs, whether it's a motorhome, fifth wheel, travel trailer, job-site trailer, or a horse trailer with living quarters",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "RV Tech Mobile Services 10% Discount on Labor Rate for Seniors, Veterans, 1st Responders and Teachers 817-751-7667 Office 817-751-7667 Office Home Contact Us Serving the Greater DFW Ar"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "we specialize in on-site repairs for both new and used RVs, whether it's a motorhome, fifth wheel, travel trailer, job-site trailer, or a horse trailer with living quarters",
+          "mobile_quote": "RV Tech Mobile Services 10% Discount on Labor Rate for Seniors, Veterans, 1st Responders and Teachers 817-751-7667 Office 817-751-7667 Office Home Contact Us Serving the Greater DFW Ar",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1155,16 +1278,27 @@
         "checked": "https://www.primemobilervrepair.com/",
         "phone_quote": "(972) 829-5903",
         "coverage_quotes": [
-          "We are based out of Lewisville, Texas and serve the greater North Dallas-Fort Worth, Tx area.",
-          "Serving Lewisville and the entire Dallas-Fort Worth area"
+          "724",
+          "W",
+          "Main",
+          "Street",
+          "Ste",
+          "335A",
+          "-",
+          "110,",
+          "Lewisville,",
+          "Texas",
+          "75067"
         ],
-        "type_quote": "All service calls are performed by a RVTAA Certified Service Technician.",
-        "emergency_quote": "EMERGENCY GAINESVILLE, TX RV REPAIR - CALL OR TEXT FOR FASTER RESPONSE",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair DFW | RVTAA Certified Tech | Prime Mobile RV Repair 0 Skip to Content Home Mobile RV Services RV Repair RV Air Conditioner RV Water Heater RV Refrigerator RV F",
+        "audited": "2026-12-26",
         "correction": "2026-09-29: the audit reported no emergency language, and that was the audit's limit: this business runs a page per city (Allen, Argyle, Arlington and about thirty more) and each one says \"EMERGENCY <CITY> RV REPAIR - CALL OR TEXT FOR FASTER RESPONSE\". The tag stands and the claim is on the city pages, not the home page.",
-        "e_quote": "Emergency Services available - Call or Text for faster response We are based out of Lewisville, Texas and serve the greater North Dallas-Fort, Worth, Texas area."
+        "e_quote": "Emergency Services available - Call or Text for faster response We are based out of Lewisville, Texas and serve the greater North Dallas-Fort, Worth, Texas area.",
+        "earlier": {
+          "type_quote": "All service calls are performed by a RVTAA Certified Service Technician.",
+          "emergency_quote": "EMERGENCY GAINESVILLE, TX RV REPAIR - CALL OR TEXT FOR FASTER RESPONSE",
+          "mobile_quote": "Mobile RV Repair DFW | RVTAA Certified Tech | Prime Mobile RV Repair 0 Skip to Content Home Mobile RV Services RV Repair RV Air Conditioner RV Water Heater RV Refrigerator RV F",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1207,15 +1341,23 @@
         "checked": "https://jbrvmobilervrepair.com/",
         "phone_quote": "(940) 202-9488",
         "coverage_quotes": [
-          "We provide quality mobile RV repair and maintenance in the following North Texas cities",
-          "Fort Worth, Rowlette, Southlake, Trophy Club, Westlake"
+          "2268",
+          "Seaborn",
+          "Rd,",
+          "Ste",
+          "100",
+          "/",
+          "Ponder,",
+          "TX",
+          "76259"
         ],
-        "type_quote": "We also offer body work, collision and weather damage repair at our conveniently located RV repair shop in Ponder, TX, along with mobile boat repair for many smaller jobs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Boat & RV Repair: RV Body Shop, Mobile RV Repair & Boat Repair (940) 202-9488 Request Service Home Mobile RV Repairs ALL SERVICES Air Conditioner Battery Electrical Fridge &#038; Appliances Heater/Furnace Plu",
-        "center_quote": "Boat & RV Repair: RV Body Shop, Mobile RV Repair & Boat Repair (940) 202-9488 Request Service Home Mobile RV Repairs ALL SERVICES Air Conditioner Battery Electrical Fridge &#038; Appliances Heater/Fur"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We also offer body work, collision and weather damage repair at our conveniently located RV repair shop in Ponder, TX, along with mobile boat repair for many smaller jobs.",
+          "mobile_quote": "Boat & RV Repair: RV Body Shop, Mobile RV Repair & Boat Repair (940) 202-9488 Request Service Home Mobile RV Repairs ALL SERVICES Air Conditioner Battery Electrical Fridge &#038; Appliances Heater/Furnace Plu",
+          "center_quote": "Boat & RV Repair: RV Body Shop, Mobile RV Repair & Boat Repair (940) 202-9488 Request Service Home Mobile RV Repairs ALL SERVICES Air Conditioner Battery Electrical Fridge &#038; Appliances Heater/Fur",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1241,14 +1383,24 @@
         "checked": "https://patriotrvtech.com/",
         "phone_quote": "(682) 309-2725",
         "coverage_quotes": [
-          "Our Certified RV Technicians are dedicated to providing the highest quality Mobile RV Repair Service throughout Dallas / Fort Worth."
+          "5124",
+          "Saunders",
+          "Rd,",
+          "Ste",
+          "100,",
+          "Fort",
+          "Worth,",
+          "TX",
+          "76119"
         ],
-        "type_quote": "Patriot RV Tech is a 100% Veteran owned & operated Business. Our certified RV Technicians are dedicated to providing the highest quality mobile rv repair service possible!",
-        "emergency_quote": "24/7 Emergency Service",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "Patriot RV Tech - Dallas/Fort Worth Mobile RV Repair & RV Service 24/7 Open REQUEST A CALL BACK For Business: For Business inquiry fill our short feedback form or you can also send us an email and we’ll get in touch shortly, or Troll Free N",
-        "mobile_quote": "Patriot RV Tech - Dallas/Fort Worth Mobile RV Repair & RV Service 24/7 Open REQUEST A CALL BACK For Business: For Business inquiry fill our short feedback form or you can also send us an email and we’ll get in to"
+        "earlier": {
+          "type_quote": "Patriot RV Tech is a 100% Veteran owned & operated Business. Our certified RV Technicians are dedicated to providing the highest quality mobile rv repair service possible!",
+          "emergency_quote": "24/7 Emergency Service",
+          "mobile_quote": "Patriot RV Tech - Dallas/Fort Worth Mobile RV Repair & RV Service 24/7 Open REQUEST A CALL BACK For Business: For Business inquiry fill our short feedback form or you can also send us an email and we’ll get in to",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1303,17 +1455,27 @@
       "spec": "We DONT OFFER paint & body services or heavy chassis work on drivable RVs",
       "evidence": {
         "checked": "https://www.greenervservice.com/",
-        "phone_quote": "(945)-201-0199",
+        "phone_quote": "(945) 201-0199",
         "coverage_quotes": [
-          "Serving Dallas and surrounding areas with expert, on-site RV repairs",
-          "Dallas Fort Worth Arlington Irving Grand Prairie Plano Garland Mesquite Carrollton Frisco McKinney Denton Lewisville Richardson Allen"
+          "Serving",
+          "Dallas",
+          "and",
+          "surrounding",
+          "areas",
+          "with",
+          "expert,",
+          "on-site",
+          "RV",
+          "repairs"
         ],
-        "type_quote": "100% Mobile RV Service You Can Count On",
-        "emergency_quote": "SAT - SUN - CLOSED (EMERGENCY ONLY)",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "ill DeSoto Lancaster Duncanville Wylie Rowlett Rockwall Burleson Haltom City Southlake Colleyville Trophy Club Learn more Hours MON - FRI - 9AM - 5PM SAT - SUN - CLOSED (EMERGENCY ONLY) Contact (945)-201-0199 andrewgreene@greenervservice.",
-        "mobile_quote": "Greene RV Service Mobile Repair Experts in Dallas TX 0 Skip to Content Services About Contact Service Area Testimonials FAQs CONTACT US Open Menu Close Menu Services About Contact Service Area T"
+        "earlier": {
+          "type_quote": "100% Mobile RV Service You Can Count On",
+          "emergency_quote": "SAT - SUN - CLOSED (EMERGENCY ONLY)",
+          "mobile_quote": "Greene RV Service Mobile Repair Experts in Dallas TX 0 Skip to Content Services About Contact Service Area Testimonials FAQs CONTACT US Open Menu Close Menu Services About Contact Service Area T",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1341,17 +1503,22 @@
       "spec": "we do not install customer-supplied parts",
       "evidence": {
         "checked": "https://www.bluemoonrv.com/rv-services",
-        "phone_quote": "Call Us: 972-323-5050",
+        "phone_quote": "972-323-5050",
         "coverage_quotes": [
-          "Serving Carrollton, Lewisville, Plano, Frisco, Denton, and all of DFW.",
-          "we provide dependable in-shop and mobile RV service throughout DFW"
+          "1501",
+          "Halsey",
+          "Way,",
+          "Carrollton,",
+          "TX",
+          "75007"
         ],
-        "type_quote": "Blue Moon Mobile RV is a licensed and insured RV repair shop with mobile service based in Carrollton, Texas.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Blue Moon Mobile RV is a licensed and insured RV repair shop with mobile service based in Carrollton, Texas.",
-        "center_quote": "Blue Moon Mobile RV is a licensed and insured RV repair shop with mobile service based in Carrollton, Texas."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Blue Moon Mobile RV is a licensed and insured RV repair shop with mobile service based in Carrollton, Texas.",
+          "mobile_quote": "Blue Moon Mobile RV is a licensed and insured RV repair shop with mobile service based in Carrollton, Texas.",
+          "center_quote": "Blue Moon Mobile RV is a licensed and insured RV repair shop with mobile service based in Carrollton, Texas.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1448,15 +1615,22 @@
         "checked": "https://collincountyrvrepair.com/",
         "phone_quote": "(214) 560-3188",
         "coverage_quotes": [
-          "Located in McKinney, TX in Collin County",
-          "Based in Mckinney Texas just north of Dallas"
+          "Located",
+          "in",
+          "McKinney,",
+          "TX",
+          "in",
+          "Collin",
+          "County"
         ],
-        "type_quote": "We will come to you as a Mobile RV Repair service and can provide RV parts in a timely fashion",
-        "emergency_quote": "Emergency, After Hours - Hourly Rate",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "Emergency, After Hours - Hourly Rate Contact for details Please call for details.",
-        "mobile_quote": "RV Repair, Mobile RV Repair - Collincountyrvrepair - Dallas, Texas Mobile RV REPAIR Mobile RV REPAIR Mobile RV REPAIR Mobile RV REPAIR Located in McKinney, TX in Collin County Let our cer"
+        "earlier": {
+          "type_quote": "We will come to you as a Mobile RV Repair service and can provide RV parts in a timely fashion",
+          "emergency_quote": "Emergency, After Hours - Hourly Rate",
+          "mobile_quote": "RV Repair, Mobile RV Repair - Collincountyrvrepair - Dallas, Texas Mobile RV REPAIR Mobile RV REPAIR Mobile RV REPAIR Mobile RV REPAIR Located in McKinney, TX in Collin County Let our cer",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1550,14 +1724,21 @@
         "checked": "https://candidrv.com/services/",
         "phone_quote": "(972) 364-7765",
         "coverage_quotes": [
-          "Serving Lake Texoma & North Central Texas",
-          "Our mobile service area extends throughout Grayson County and surrounding regions"
+          "within",
+          "roughly",
+          "a",
+          "25-mile",
+          "radius",
+          "of",
+          "Whitesboro,",
+          "Texas"
         ],
-        "type_quote": "Candid RV is a premier, professional mobile RV repair service bringing expert on-site solutions directly to your home, campground, or storage facility within a 25-mile radius of Whitesboro.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair in Whitesboro, TX | Candid RV Mon - Fri: 7:00 AM - 6:00 PM Serving Lake Texoma & North Central Texas (972) 364-7765 Home About About Us Philosophy Reviews Why"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Candid RV is a premier, professional mobile RV repair service bringing expert on-site solutions directly to your home, campground, or storage facility within a 25-mile radius of Whitesboro.",
+          "mobile_quote": "Mobile RV Repair in Whitesboro, TX | Candid RV Mon - Fri: 7:00 AM - 6:00 PM Serving Lake Texoma & North Central Texas (972) 364-7765 Home About About Us Philosophy Reviews Why",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1577,15 +1758,25 @@
       "region": "Gordonville and its surrounding region",
       "evidence": {
         "checked": "https://maxsmobilervrepair.com/",
-        "phone_quote": "Call: 940-765-8256",
+        "phone_quote": "940-765-8256",
         "coverage_quotes": [
-          "providing prompt and professional service to RV owners in Gordonville and its surrounding region"
+          "service",
+          "to",
+          "RV",
+          "owners",
+          "in",
+          "Gordonville",
+          "and",
+          "its",
+          "surrounding",
+          "region."
         ],
-        "type_quote": "Max's Mobile RV repair is your best choice for all types of Mobile RV Repair & Maintenance",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Max&#x27;s Mobile RV Repair, LLC Home Services Message From The Owner Photo Gallery Service Area Contact Us More Home Services Message From The Owner Photo Gallery Service Area Contact Us"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Max's Mobile RV repair is your best choice for all types of Mobile RV Repair & Maintenance",
+          "mobile_quote": "Max&#x27;s Mobile RV Repair, LLC Home Services Message From The Owner Photo Gallery Service Area Contact Us More Home Services Message From The Owner Photo Gallery Service Area Contact Us",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1608,16 +1799,28 @@
       "region": "most of the East Texas area",
       "evidence": {
         "checked": "https://ghhrvservices.com/",
-        "phone_quote": "Call: (903) 780 1998 for an appointment",
+        "phone_quote": "(903) 780 1998",
         "coverage_quotes": [
-          "Based in Tyler, Texas, serving most of the East Texas area."
+          "Based",
+          "in",
+          "Tyler,",
+          "Texas,",
+          "serving",
+          "most",
+          "of",
+          "the",
+          "East",
+          "Texas",
+          "area."
         ],
-        "type_quote": "We do inspections, maintenance, RV repairs and service. We come to you for after hours and weekend appointments.",
-        "emergency_quote": "We come to you for after hours and weekend appointments.",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "We come to you for after hours and weekend appointments.",
-        "mobile_quote": "Mobile RV Repair Services Serving Tyler, TX and surrounding communities Home Services Contact About Home Services Contact About More Home Services Contact About Home Services C"
+        "earlier": {
+          "type_quote": "We do inspections, maintenance, RV repairs and service. We come to you for after hours and weekend appointments.",
+          "emergency_quote": "We come to you for after hours and weekend appointments.",
+          "mobile_quote": "Mobile RV Repair Services Serving Tyler, TX and surrounding communities Home Services Contact About Home Services Contact About More Home Services Contact About Home Services C",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1705,15 +1908,27 @@
       ],
       "evidence": {
         "checked": "https://www.texanmobilervservices.com/",
-        "phone_quote": "Call Today! 903-291-7212",
+        "phone_quote": "903-291-7212",
         "coverage_quotes": [
-          "Texan Mobile RV Services | Mobile RV Repair | Longview, TX, USA"
+          "Texan",
+          "Mobile",
+          "RV",
+          "Services",
+          "|",
+          "Mobile",
+          "RV",
+          "Repair",
+          "|",
+          "Longview,",
+          "TX,",
+          "USA"
         ],
-        "type_quote": "We come to you!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Texan Mobile RV Services | Mobile RV Repair | Longview, TX, USA top of page Welcome! Call Today! 903-291-7212 Home Services Contact We come to you! Texan Mobile RV Services is your g"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We come to you!",
+          "mobile_quote": "--> Texan Mobile RV Services | Mobile RV Repair | Longview, TX, USA top of page Welcome! Call Today! 903-291-7212 Home Services Contact We come to you! Texan Mobile RV Services is your g",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1739,15 +1954,22 @@
         "checked": "https://xpressmobilervsolutions.com/",
         "phone_quote": "903-254-8963",
         "coverage_quotes": [
-          "Serving Cherokee and surrounding counties in East Texas",
-          "30722 US Hwy 69N, Rusk, TX. 75785"
+          "30722",
+          "US",
+          "Hwy",
+          "69N,",
+          "Rusk,",
+          "TX.",
+          "75785"
         ],
-        "type_quote": "We are the leading provider of mobile RV repair services in East Texas.",
-        "emergency_quote": "Min charge for services outside of normal hours $250 *Immediate response and priority service during non-business hours.",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "Emergency/After Hours Min charge for services outside of normal hours $250 *Immediate response and priority service during non-business hours.",
-        "mobile_quote": "Mobile RV Repair East Texas | Xpress Mobile RV Solutions Services About Us Reviews Contact Us FAQ Get an appointment Book Now! Need Help? Call us! 903-254-8963 Welcome to Xpres"
+        "earlier": {
+          "type_quote": "We are the leading provider of mobile RV repair services in East Texas.",
+          "emergency_quote": "Min charge for services outside of normal hours $250 *Immediate response and priority service during non-business hours.",
+          "mobile_quote": "Mobile RV Repair East Texas | Xpress Mobile RV Solutions Services About Us Reviews Contact Us FAQ Get an appointment Book Now! Need Help? Call us! 903-254-8963 Welcome to Xpres",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1776,16 +1998,26 @@
       "spec": "typically serves within about 100 miles",
       "evidence": {
         "checked": "https://walterssolutions.com/",
-        "phone_quote": "Call or text: (936) 553-6813",
+        "phone_quote": "(936) 553-6813",
         "coverage_quotes": [
-          "Serving Nacogdoches, Lufkin, and a 100-mile radius with onsite RV repair.",
-          "Walter's Mobile Solutions is based in Nacogdoches, Texas and typically serves within about 100 miles."
+          "Serving",
+          "Nacogdoches,",
+          "Lufkin,",
+          "and",
+          "a",
+          "100-mile",
+          "radius",
+          "with",
+          "onsite",
+          "RV",
+          "repair."
         ],
-        "type_quote": "Mobile RV repair for 5th wheels, travel trailers, and motorhomes in Nacogdoches and surrounding East Texas areas",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Walter's Mobile Solutions | Mobile RV Repair in Nacogdoches, TX Walter's Mobile Solutions Mobile RV Repair • Nacogdoches, TX Services Service Area Schedule ☰ Services Service Area Sched"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Mobile RV repair for 5th wheels, travel trailers, and motorhomes in Nacogdoches and surrounding East Texas areas",
+          "mobile_quote": "Walter's Mobile Solutions | Mobile RV Repair in Nacogdoches, TX Walter's Mobile Solutions Mobile RV Repair • Nacogdoches, TX Services Service Area Schedule ☰ Services Service Area Sched",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1809,15 +2041,32 @@
       ],
       "evidence": {
         "checked": "https://smrvr.com/",
-        "phone_quote": "Call or text now (903-516-8107)",
+        "phone_quote": "903-516-8107",
         "coverage_quotes": [
-          "High Quality on-site RV Repair in Palestine, Tx Tyler, Tx Athens, Tx Jacksonville, TX and surrounding areas"
+          "High",
+          "Quality",
+          "on-site",
+          "RV",
+          "Repair",
+          "in",
+          "Palestine,",
+          "Tx",
+          "Tyler,",
+          "Tx",
+          "Athens,",
+          "Tx",
+          "Jacksonville,",
+          "TX",
+          "and",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "At Sojourner Mobile RV Repair, we strive to provide top-quality, on-site RV Repair to enhance your travel experience.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair - Quality Service at Your Location More Sign In Create Account My Account Signed in as: filler@godaddy."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "At Sojourner Mobile RV Repair, we strive to provide top-quality, on-site RV Repair to enhance your travel experience.",
+          "mobile_quote": "Mobile RV Repair - Quality Service at Your Location More Sign In Create Account My Account Signed in as: filler@godaddy.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1841,17 +2090,22 @@
       "region": "Northeast Texas",
       "evidence": {
         "checked": "https://butlerrvrepair.com/",
-        "phone_quote": "Call 817-583-4596",
+        "phone_quote": "817-583-4596",
         "coverage_quotes": [
-          "Butler RV Repair Serving Mount Pleasant to Texarkana",
-          "Serving Northeast Texas"
+          "Serving",
+          "Mount",
+          "Pleasant",
+          "to",
+          "Texarkana"
         ],
-        "type_quote": "Mobile RV services in northeast Texas",
-        "emergency_quote": "Emergency Call-Outs",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "ow Call 817-583-4596 Mobile RV services in northeast Texas Butler RV Repair Serving Mount Pleasant to Texarkana Serving Northeast Texas RV Maintenance Campground Service Emergency Call-Outs Certified in: AC & DC Electrical Propane Water systems Water heaters Air Conditioning Furnaces Exterior systems Owner/Technician: Bradly Butler 817-583-4596 in",
-        "mobile_quote": "Butler RV Repair &#8211; Serving Mount Pleasant to Texarkana Skip to content Menu On-Call RV Repair Call Now Call 817-583-4596 Mobile RV services in northeast Texas Butler RV Repair Serving Mount Pleasant to Texarkana Serving Northeast Texas RV Maintenance Campground Service Emergency Call-Outs Certifi"
+        "earlier": {
+          "type_quote": "Mobile RV services in northeast Texas",
+          "emergency_quote": "Emergency Call-Outs",
+          "mobile_quote": "Butler RV Repair &#8211; Serving Mount Pleasant to Texarkana Skip to content Menu On-Call RV Repair Call Now Call 817-583-4596 Mobile RV services in northeast Texas Butler RV Repair Serving Mount Pleasant to Texarkana Serving Northeast Texas RV Maintenance Campground Service Emergency Call-Outs Certifi",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1874,16 +2128,28 @@
       "spec": "operates in Texarkana and a 150 mile radius into the surrounding 4-States area of Arkansas, Texas, Louisiana, and Oklahoma",
       "evidence": {
         "checked": "https://www.taylor-rv-repair.com/",
-        "phone_quote": "just give Brad a call today 870-648-6468",
+        "phone_quote": "870-648-6468",
         "coverage_quotes": [
-          "This family ran business operates in Texarkana and a 150 mile radius into the surrounding 4-States area of Arkansas, Texas, Louisiana, and Oklahoma.",
-          "We service the entire 4-States Area"
+          "operates",
+          "in",
+          "Texarkana",
+          "and",
+          "a",
+          "150",
+          "mile",
+          "radius",
+          "into",
+          "the",
+          "surrounding",
+          "4-States",
+          "area"
         ],
-        "type_quote": "Taylor Mobile RV Repair is a completely mobile service company with multiple trucks at the ready.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Taylor Mobile RV Repair Home Contact Contact Brad Taylor Brad is the owner of Taylor Mobile RV Repair."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Taylor Mobile RV Repair is a completely mobile service company with multiple trucks at the ready.",
+          "mobile_quote": "Taylor Mobile RV Repair Home Contact Contact Brad Taylor Brad is the owner of Taylor Mobile RV Repair.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1906,16 +2172,24 @@
       "region": "McLennan and surrounding counties from Dallas to Austin",
       "evidence": {
         "checked": "https://www.relaxrvservice.com/services",
-        "phone_quote": "Tel: 254-495-7711",
+        "phone_quote": "(254) 495-7711",
         "coverage_quotes": [
-          "We are locally owned and operated in Central Texas and service McLennan and surrounding counties from Dallas to Austin."
+          "Serving:",
+          "Waco,",
+          "Hewitt,",
+          "Woodway,",
+          "Robinson,",
+          "Bellmead,",
+          "McGregor"
         ],
-        "type_quote": "we provide mobile RV repair and maintenance at your location",
-        "emergency_quote": "Emergency Hours - After 6 & Weekends",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "--> RV Repair & Maintenance Services Waco TX | Relax RV Service top of page Home RV Repair & Service RV AC Repair RV Roof Sealing RV Winterization Emergency RV Repair About Us Photo Gallery Contact Us More.",
-        "mobile_quote": "Call Us Today: (254) 495-7711 Mobile RV Repair & Maintenance Services in Waco, TX From AC cleaning and repair to water heaters, furnaces, plumbing, electrical systems, slide-outs, roof sealing, generators,"
+        "earlier": {
+          "type_quote": "we provide mobile RV repair and maintenance at your location",
+          "emergency_quote": "Emergency Hours - After 6 & Weekends",
+          "mobile_quote": "Call Us Today: (254) 495-7711 Mobile RV Repair & Maintenance Services in Waco, TX From AC cleaning and repair to water heaters, furnaces, plumbing, electrical systems, slide-outs, roof sealing, generators,",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1943,15 +2217,31 @@
       "region": "Central Texas",
       "evidence": {
         "checked": "https://bossbullrv.com/",
-        "phone_quote": "(512) 675-3887 (+15126753887) service@bossbullrv.com",
+        "phone_quote": "(512) 675-3887",
         "coverage_quotes": [
-          "We bring mobile RV repair to Austin, Round Rock, Georgetown, Cedar Park, Leander, Pflugerville, Marble Falls, and communities throughout Central Texas."
+          "We",
+          "bring",
+          "mobile",
+          "RV",
+          "repair",
+          "to",
+          "Austin,",
+          "Round",
+          "Rock,",
+          "Georgetown,",
+          "Cedar",
+          "Park,",
+          "Leander,",
+          "Pflugerville,",
+          "Marble",
+          "Falls"
         ],
-        "type_quote": "When your RV needs repair, we come to you. No towing. No shop.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair Near Me in Central Texas | Boss Bull Mobile RV Services Services Locations Brands FAQ Contact (512) 675-3887 Schedule an Appointment Services Locations Brands"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "When your RV needs repair, we come to you. No towing. No shop.",
+          "mobile_quote": "Mobile RV Repair Near Me in Central Texas | Boss Bull Mobile RV Services Services Locations Brands FAQ Contact (512) 675-3887 Schedule an Appointment Services Locations Brands",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -1983,27 +2273,25 @@
       ],
       "evidence": {
         "checked": "https://www.atxmobilervrepair.com/",
-        "phone_quote": "### Phone: (512)-667-2332",
+        "phone_quote": "(512)-667-2332",
         "coverage_quotes": [
-          "Service Area",
-          "Austin",
-          "Kyle",
-          "Buda",
-          "San Marcos",
-          "Del Valle",
-          "Lockhart",
-          "Manchaca",
-          "Oak Hill",
-          "Sunset Valley",
-          "Wimberley",
-          "Driftwood",
-          "Dripping Springs"
+          "professional",
+          "mobile",
+          "RV",
+          "service",
+          "in",
+          "the",
+          "surrounding",
+          "communities",
+          "of",
+          "Austin"
         ],
-        "type_quote": "I travel to your location and provide professional mobile RV service in the surrounding communities of Austin.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "ATX MOBILE RV REPAIR Skip to main content ATX MOBILE RV REPAIR ATX MOBILE RV REPAIR Welcome Services Testimonials About Me Welcome to ATX Mobile Rv Repair! I am an RVIA Master cert"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "I travel to your location and provide professional mobile RV service in the surrounding communities of Austin.",
+          "mobile_quote": "ATX MOBILE RV REPAIR Skip to main content ATX MOBILE RV REPAIR ATX MOBILE RV REPAIR Welcome Services Testimonials About Me Welcome to ATX Mobile Rv Repair! I am an RVIA Master cert",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2024,16 +2312,25 @@
       "region": "Austin and surrounding Hill Country",
       "evidence": {
         "checked": "https://www.headsuprv.com/",
-        "phone_quote": "CALL US NOW AT (512) 953-7000",
+        "phone_quote": "(512) 953-7000",
         "coverage_quotes": [
-          "We offer a wide range of mobile RV repair services to owners located in the Austin and surrounding Hill Country area."
+          "914",
+          "Pace",
+          "Bend",
+          "Rd",
+          "S,",
+          "Spicewood,",
+          "TX",
+          "78669"
         ],
-        "type_quote": "Fully Mobile RV Repair - We bring the tools, parts, and know-how directly to you.",
-        "emergency_quote": "After Hours $200 per technician",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "50 additional mile over 10 miles Hourly Rate $150 per technician After Hours $200 per technician No trip charge for follow ups *some exceptions apply SERVICES - Heads Up RV - what we do, pricing and where we go Home Services Shop Appointment Cont",
-        "mobile_quote": "Heads Up RV - Mobile RV Repair with Integrity Home Services Shop Appointment Contact Us Home Services Shop Appointment Contact Us NEW SERVICE! Keep your tanks fresh, clean & odor free! RV HO"
+        "earlier": {
+          "type_quote": "Fully Mobile RV Repair - We bring the tools, parts, and know-how directly to you.",
+          "emergency_quote": "After Hours $200 per technician",
+          "mobile_quote": "Heads Up RV - Mobile RV Repair with Integrity Home Services Shop Appointment Contact Us Home Services Shop Appointment Contact Us NEW SERVICE! Keep your tanks fresh, clean & odor free! RV HO",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2071,24 +2368,22 @@
         "checked": "https://rvstx.com/",
         "phone_quote": "512 259 1202",
         "coverage_quotes": [
-          "North Austin",
-          "West Lake",
-          "Sunset Valley",
-          "Bastrop",
-          "Elgin",
-          "Manor",
-          "Manchaca",
-          "Seguin",
-          "New Braunfels",
-          "Kyle",
-          "Buda"
+          "RV",
+          "Specialists",
+          "Locations:",
+          "North",
+          "Austin,",
+          "Austin,",
+          "South",
+          "Austin"
         ],
-        "type_quote": "We come to you in well-stocked, professional vans. ... A Workshop For Repairs When Necessary. Some jobs need to be done in a shop.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "ite Slide Out Repair Pricing Locations Leander Shop Austin North Austin South Austin San Antonio Denton Houston The Woodlands Fort Worth Request Service Blog Select Page Mobile RV & Trailer Repair Relax.",
-        "center_quote": "erter Repair Lithium Batteries Solar Leveling Repair Plumbing Repair Faucet Repair Toilet Repair Propane Roof Repair Satellite Slide Out Repair Pricing Locations Leander Shop Austin North Austin South Austin San Antonio Denton Houston The Woodlands Fort Worth Request Service Blog Select Page Mobile RV & Trailer Repair Relax."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We come to you in well-stocked, professional vans. ... A Workshop For Repairs When Necessary. Some jobs need to be done in a shop.",
+          "mobile_quote": "ite Slide Out Repair Pricing Locations Leander Shop Austin North Austin South Austin San Antonio Denton Houston The Woodlands Fort Worth Request Service Blog Select Page Mobile RV & Trailer Repair Relax.",
+          "center_quote": "erter Repair Lithium Batteries Solar Leveling Repair Plumbing Repair Faucet Repair Toilet Repair Propane Roof Repair Satellite Slide Out Repair Pricing Locations Leander Shop Austin North Austin South Austin San Antonio Denton Houston The Woodlands Fort Worth Request Service Blog Select Page Mobile RV & Trailer Repair Relax.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2114,15 +2409,19 @@
       "region": "Central Texas",
       "evidence": {
         "checked": "https://www.camperalexrv.com/",
-        "phone_quote": "Phone 512-271-2556 (5122712556)",
+        "phone_quote": "512-271-2556",
         "coverage_quotes": [
-          "We proudly serve all of Austin and surrounding areas including Leander, Round Rock, Georgetown, & Liberty Hill."
+          "Austin",
+          "&",
+          "Central",
+          "Texas"
         ],
-        "type_quote": "Mobile repair service in Austin and surrounding area",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Camper Alex Mobile RV Repair - Austin TX 0 Skip to Content RV Repair Home Maintenance Packages Our History Services RV Air Conditioning Service RV Awning Service RV Roof Repair RV Electric"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Mobile repair service in Austin and surrounding area",
+          "mobile_quote": "Camper Alex Mobile RV Repair - Austin TX 0 Skip to Content RV Repair Home Maintenance Packages Our History Services RV Air Conditioning Service RV Awning Service RV Roof Repair RV Electric",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2143,16 +2442,35 @@
       "region": "within 100 miles of Austin TX",
       "evidence": {
         "checked": "https://www.centraltexasmobilervservice.com/",
-        "phone_quote": "#### :512-829-1177 (5128291177)",
+        "phone_quote": "(512) 829-1177",
         "coverage_quotes": [
-          "We not only offer mobile rv repair services within 100 miles of Austin TX , but we can also provide mobile Emergency RV repairs so that your trip is not ruined."
+          "5720",
+          "Blue",
+          "Bluff",
+          "RD",
+          "Austin",
+          "TX",
+          "78724;",
+          "within",
+          "a",
+          "100",
+          "mile",
+          "radius",
+          "of",
+          "the",
+          "downtown",
+          "Austin",
+          "TX",
+          "area"
         ],
-        "type_quote": "You don't have to drive or tow your unit to your local RV dealer or shop; we will come to you!",
-        "emergency_quote": "Emergency Calls 24-7",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "f page Central Texas Mobile RV Service LLC :512-829-1177 5720 Blue Bluff RD Austin TX 78724 EMAIL US HERE HOME OUR SERVICES Mobile RV Services RV Upgrades RV Inspections EMERGENCY REPAIRS BY CLASS TYPE Motorhome Fifth Wheel Travel Trailer Toy Hauler Campers Other Repairs SERVICE RATES ABOUT US CONTACT US More Use tab to navigate through the menu i",
-        "mobile_quote": "--> 5138D21A724E0982A37D5C610D78790E Recreational vehicle repair | Central Texas Mobile RV Service | Austin top of page Central Texas Mobile RV Service LLC :512-829-1177 5720 Blue Bluff RD Austin TX 78724 EMAIL US HERE HOME OUR SERVICES Mobile RV Services R"
+        "earlier": {
+          "type_quote": "You don't have to drive or tow your unit to your local RV dealer or shop; we will come to you!",
+          "emergency_quote": "Emergency Calls 24-7",
+          "mobile_quote": "--> 5138D21A724E0982A37D5C610D78790E Recreational vehicle repair | Central Texas Mobile RV Service | Austin top of page Central Texas Mobile RV Service LLC :512-829-1177 5720 Blue Bluff RD Austin TX 78724 EMAIL US HERE HOME OUR SERVICES Mobile RV Services R",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2218,15 +2536,22 @@
       "region": "Hill Country",
       "evidence": {
         "checked": "https://swmobilerv.com/",
-        "phone_quote": "(210) 508-6015 (+12105086015)",
+        "phone_quote": "(210) 508-6015",
         "coverage_quotes": [
-          "Proudly serving: San Antonio TX, Boerne TX, New Braunfels TX, Helotes TX, Converse TX, Universal City TX, Schertz TX, Seguin TX, Kerrville TX, Lackland AFB and all surrounding Hill Country communities."
+          "Mobile",
+          "RV",
+          "repair",
+          "in",
+          "San",
+          "Antonio",
+          "TX."
         ],
-        "type_quote": "Fast, honest, on-site RV repair at your campsite, driveway, storage unit, or RV park. Serving all of San Antonio and surrounding areas. No towing required. ... In-Shop Service  -  By Appointment Only",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair San Antonio TX | (210) 508-6015"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Fast, honest, on-site RV repair at your campsite, driveway, storage unit, or RV park. Serving all of San Antonio and surrounding areas. No towing required. ... In-Shop Service  -  By Appointment Only",
+          "mobile_quote": "Mobile RV Repair San Antonio TX | (210) 508-6015",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2256,16 +2581,31 @@
       "region": "Texas Hill Country",
       "evidence": {
         "checked": "https://www.morenomobilerv.com/",
-        "phone_quote": "210-899-7720 (2108997720) Service@MorenoMobileRV.com",
+        "phone_quote": "210-899-7720",
         "coverage_quotes": [
-          "We serve the greater Texas Hill Country region including Spring Branch, Bulverde, Canyon Lake, New Braunfels, Boerne, Seguin, Fredericksburg, Kerrville, and surrounding areas."
+          "We",
+          "serve",
+          "the",
+          "greater",
+          "Texas",
+          "Hill",
+          "Country",
+          "region",
+          "including",
+          "Spring",
+          "Branch,",
+          "Bulverde,",
+          "Canyon",
+          "Lake"
         ],
-        "type_quote": "Whether you're camping at Canyon Lake, parked at your home in Spring Branch, or stuck roadside near Boerne, we come to you fully equipped to handle most repairs on the first visit.",
-        "emergency_quote": "Yes! We prioritize emergency calls for situations like loss of power, AC, or water. ... $250 Priority Dispatch & Diagnosis Immediate routing to rescue your trip.",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "--> Home | Moreno Mobile RV Repair San Antonio top of page Home Services Pricing FAQ About Emergency AC Repair More Use tab to navigate through the menu items.",
-        "mobile_quote": "--> Home | Moreno Mobile RV Repair San Antonio top of page Home Services Pricing FAQ About Emergency AC Repair More Use tab to navigate through the menu items."
+        "earlier": {
+          "type_quote": "Whether you're camping at Canyon Lake, parked at your home in Spring Branch, or stuck roadside near Boerne, we come to you fully equipped to handle most repairs on the first visit.",
+          "emergency_quote": "Yes! We prioritize emergency calls for situations like loss of power, AC, or water. ... $250 Priority Dispatch & Diagnosis Immediate routing to rescue your trip.",
+          "mobile_quote": "--> Home | Moreno Mobile RV Repair San Antonio top of page Home Services Pricing FAQ About Emergency AC Repair More Use tab to navigate through the menu items.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2321,16 +2661,22 @@
       ],
       "evidence": {
         "checked": "https://www.grantrvrepairandservicesllc.com/",
-        "phone_quote": "Phone: 830-243-8010 (8302438010) | 830-556-8787 (8305568787)",
+        "phone_quote": "830-243-8010",
         "coverage_quotes": [
-          "Address: 1448 Eastwood Drive Seguin, Texas 78155"
+          "1448",
+          "Eastwood",
+          "Drive,",
+          "Seguin,",
+          "Texas",
+          "78155"
         ],
-        "type_quote": "Get in touch with us today to book our RV Mobile or in shop repair services!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "--> Home - Grant RV Repair & Services LLC in Seguin, TX top of page GRANT RV REPAIR & SERVICES LLC Home Services Contact QUALITY WORK AT QUALITY PRICING Looking for mobile RV repair services? Book with Grant RV Repair & Services LLC today! You may also visit our RV repair shop in Seguin, Texas.",
-        "center_quote": "Services Contact QUALITY WORK AT QUALITY PRICING Looking for mobile RV repair services? Book with Grant RV Repair & Services LLC today! You may also visit our RV repair shop in Seguin, Texas."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Get in touch with us today to book our RV Mobile or in shop repair services!",
+          "mobile_quote": "--> Home - Grant RV Repair & Services LLC in Seguin, TX top of page GRANT RV REPAIR & SERVICES LLC Home Services Contact QUALITY WORK AT QUALITY PRICING Looking for mobile RV repair services? Book with Grant RV Repair & Services LLC today! You may also visit our RV repair shop in Seguin, Texas.",
+          "center_quote": "Services Contact QUALITY WORK AT QUALITY PRICING Looking for mobile RV repair services? Book with Grant RV Repair & Services LLC today! You may also visit our RV repair shop in Seguin, Texas.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2356,18 +2702,25 @@
       "region": "Texas Hill Country",
       "evidence": {
         "checked": "https://anrvservice.com/",
-        "phone_quote": "Call Us (830) 446-7710 (+18304467710)",
+        "phone_quote": "(830) 446-7710",
         "coverage_quotes": [
-          "A&N RV Service came right to our campsite in Boerne and fixed our water heater on the spot.",
-          "Our AC quit in Fredericksburg and A&N RV Service had it blowing cold again the same day.",
-          "Location: Comfort, TX 78013"
+          "Comfort,",
+          "TX",
+          "78013;",
+          "throughout",
+          "the",
+          "Texas",
+          "Hill",
+          "Country"
         ],
-        "type_quote": "Our certified technicians come directly to your location, whether you are at home, in a campground, or traveling across the region.",
-        "emergency_quote": "24/7 Emergency Repairs",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "chnicians 100% Customer Satisfaction More About Us Certified Repairs RV Types we Cover View All Services CLASS A MOTORHOMES CLASS C MOTORHOMES TRAVEL TRAILERS 5TH WHEELS 24/7 Emergency Repairs 5th Wheels Motorhomes Travel Trailers Contact A&N RV Service today to schedule your mobile RV repair or maintenance visit and experience the convenienc",
-        "mobile_quote": "A&N RV Service &#8211; Best Mobile RV Repair & Maintenance Service in the Texas Hill Country Skip to content Home About Us Services Gallery Pricing Contact Home About Us Services Gallery Pricing Contact A"
+        "earlier": {
+          "type_quote": "Our certified technicians come directly to your location, whether you are at home, in a campground, or traveling across the region.",
+          "emergency_quote": "24/7 Emergency Repairs",
+          "mobile_quote": "A&N RV Service &#8211; Best Mobile RV Repair & Maintenance Service in the Texas Hill Country Skip to content Home About Us Services Gallery Pricing Contact Home About Us Services Gallery Pricing Contact A",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2396,15 +2749,22 @@
       "region": "Texas Hill Country",
       "evidence": {
         "checked": "https://ammobilerv.com/",
-        "phone_quote": "Phone: (512) 550-9579 | Email: Admin@AMmobileRV.com",
+        "phone_quote": "(512) 550-9579",
         "coverage_quotes": [
-          "AM Mobile RV Service proudly serves the Texas Hill Country including Bandera, Kerrville, Hondo, Fredericksburg, Tarpley, Pipe Creek, Medina, and Comfort."
+          "covers",
+          "Bandera,",
+          "Kerrville,",
+          "Hondo,",
+          "Fredericksburg",
+          "and",
+          "Tarpley"
         ],
-        "type_quote": "We bring expert RV repair directly to your location  -  home, campground, or storage facility.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair Texas Hill Country | AM Mobile RV Mobile RV Repair in the Texas Hill Country Expert mobile RV repair in the Texas Hill Country that comes to you."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We bring expert RV repair directly to your location  -  home, campground, or storage facility.",
+          "mobile_quote": "Mobile RV Repair Texas Hill Country | AM Mobile RV Mobile RV Repair in the Texas Hill Country Expert mobile RV repair in the Texas Hill Country that comes to you.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2447,15 +2807,33 @@
       "region": "Central Texas",
       "evidence": {
         "checked": "https://www.amazingrvsolutions.com/",
-        "phone_quote": "(855) 642-1714 (+18556421714) info@amazingrvsolutions.com",
+        "phone_quote": "(855) 642-1714",
         "coverage_quotes": [
-          "Burnet, TX Marble Falls, TX Kingsland, TX Horseshoe Bay, TX Llano, TX Lampasas, TX Bertram, TX Spicewood, TX Georgetown, TX Leander, TX Cedar Park, TX Liberty Hill, TX Round Rock, TX Hutto, TX Elgin, TX Bastrop, TX Fredericksburg, TX Kerrville, TX Boerne, TX Bandera, TX San Antonio, TX Johnson City, TX"
+          "Based",
+          "in",
+          "Burnet",
+          "and",
+          "traveling",
+          "daily",
+          "throughout",
+          "the",
+          "Highland",
+          "Lakes,",
+          "greater",
+          "Austin,",
+          "the",
+          "Hill",
+          "Country,",
+          "and",
+          "San",
+          "Antonio"
         ],
-        "type_quote": "100% Mobile Service ... Based in Burnet and traveling daily throughout the Highland Lakes, greater Austin, the Hill Country, and San Antonio.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair in Burnet, TX | Amazing RV Solutions | Central Texas Skip to main content Burnet, TX & Central Texas Mon-Fri: 8:00 AM - 5:00 PM (855) 642-1714 info@amazingrvso"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "100% Mobile Service ... Based in Burnet and traveling daily throughout the Highland Lakes, greater Austin, the Hill Country, and San Antonio.",
+          "mobile_quote": "Mobile RV Repair in Burnet, TX | Amazing RV Solutions | Central Texas Skip to main content Burnet, TX & Central Texas Mon-Fri: 8:00 AM - 5:00 PM (855) 642-1714 info@amazingrvso",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2463,13 +2841,13 @@
       "c": "Burnet, TX",
       "p": "(512) 234-2826",
       "u": "https://www.ltssvcs.com/",
-      "t": "mobile",
-      "e": true,
+      "t": "center",
+      "e": false,
       "r": false,
-      "d": "LTS Luxury Coach Care is a locally and family-owned mobile RV repair business in Burnet, Texas serving Burnet, Marble Falls, Llano, Kingsland, and the surrounding Highland Lakes. Their NRVTA and RVTAA certified mechanics come to campsites, RV parks, or driveways and handle electrical, plumbing, generator, appliance, and Aqua-Hot and Oasis heating system work on brands including Entegra, Prevost, Fleetwood, Monaco, Tiffin, Newmar, and Winnebago. The site states they are available 24/7/365 for emergency mobile RV repairs.",
+      "d": "LTS Luxury Coach Care is a locally and family-owned RV repair shop in Burnet, Texas. Its NRVTA and RVTAA certified mechanics handle electrical, plumbing, generator, appliance, and Aqua-Hot and Oasis heating system work on brands including Entegra, Prevost, Fleetwood, Monaco, Tiffin, Newmar, and Winnebago.",
       "g": [
-        "t: mobile",
-        "e: true"
+        "service center",
+        "diesel coaches"
       ],
       "base": "Burnet",
       "areas": [
@@ -2493,7 +2871,8 @@
         "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
         "e_quote": "Trust LTS Luxury Coach Care to keep you cozy on every adventure! Learn More Learn More Emergency Mobile RV Repairs When unexpected issues arise, our emergency mobile RV repair service is just a phone call away.",
         "mobile_quote": "ving the Serving the Entire Highland Lakes Community and All Surrounding Areas Shop For Parts Request Appointment Call or Text Us (512) 234-2826 Home RV Repair & Service Mobile RV Repair RV Air Conditioning Services RV Appliance Repairs RV Awning & Slide Topper Repairs RV Batteries RV Electrical Repairs RV Leveling Jacks and Slide-Out Repairs R"
-      }
+      },
+      "spec": "The site now describes shop work in Burnet and no mobile service. Call first."
     },
     {
       "n": "Dan's Mobile RV Repair",
@@ -2516,15 +2895,20 @@
       ],
       "evidence": {
         "checked": "https://dansmobilervrepair.com/",
-        "phone_quote": "Corpus Christi, TX - 361-850-0318",
+        "phone_quote": "361-850-0318",
         "coverage_quotes": [
-          "We service Corpus Christi, TX and the surrounding area."
+          "Corpus",
+          "Christi,",
+          "Kingsville,",
+          "Rockport,",
+          "Robstown"
         ],
-        "type_quote": "We will send our certified repair specialist to your location. We can do all repairs to your RV on-site.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Dan’s Mobile RV Repair - Corpus Christi, Kingsville, Rockport, Robstown Mobile RV Repair, RV Plumbing, RV Remodels, RV Road Side Assistance Home Services RV Parks Contact Us ✕ SERVIC"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We will send our certified repair specialist to your location. We can do all repairs to your RV on-site.",
+          "mobile_quote": "Dan’s Mobile RV Repair - Corpus Christi, Kingsville, Rockport, Robstown Mobile RV Repair, RV Plumbing, RV Remodels, RV Road Side Assistance Home Services RV Parks Contact Us ✕ SERVIC",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2544,15 +2928,35 @@
       "region": "South Texas",
       "evidence": {
         "checked": "https://www.stxrvr.com/",
-        "phone_quote": "tel:361-205-1637 / 361-205-1637",
+        "phone_quote": "361-205-1637",
         "coverage_quotes": [
-          "We are a mobile RV repair company based out of Rockport, Texas and we service the surrounding South Texas areas."
+          "We",
+          "are",
+          "a",
+          "mobile",
+          "RV",
+          "repair",
+          "company",
+          "based",
+          "out",
+          "of",
+          "Rockport,",
+          "Texas",
+          "and",
+          "we",
+          "service",
+          "the",
+          "surrounding",
+          "South",
+          "Texas",
+          "areas."
         ],
-        "type_quote": "Your location, our destination. That means our business will come to you for complete RV repairs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "South Texas RV Repair, LLC Media Special-izations Photos Roof Job Slide Show About us About Me South Texas RV Repair A mobile company founded in 2019 - based out of Rockport Phone Call us! Email Email us! Google Business Google us! Hours of operation MON-FRI 8-6 WEEKENDS call for availabilty We"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Your location, our destination. That means our business will come to you for complete RV repairs.",
+          "mobile_quote": "South Texas RV Repair, LLC Media Special-izations Photos Roof Job Slide Show About us About Me South Texas RV Repair A mobile company founded in 2019 - based out of Rockport Phone Call us! Email Email us! Google Business Google us! Hours of operation MON-FRI 8-6 WEEKENDS call for availabilty We",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2579,17 +2983,22 @@
       "region": "South Texas",
       "evidence": {
         "checked": "https://acrvcenter.com/",
-        "phone_quote": "(361)779-9304 (3617799304)",
+        "phone_quote": "(361)779-9304",
         "coverage_quotes": [
-          "Areas include Port Aransas, Rockport, Aransas Pass, Fulton, Portland and Corpus Christi, Texas to name a few.",
-          "2035 SH-361 Port Aransas Texas 78373"
+          "2035",
+          "SH-361",
+          "Port",
+          "Aransas",
+          "Texas",
+          "78373"
         ],
-        "type_quote": "We offer on-site service Monday thru Friday with one of our three service trucks and do work Saturdays with limited service.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "We offer on-site service Monday thru Friday with one of our three service trucks and do work Saturdays with limited service.",
-        "center_quote": "Warranty&#x27;s Home Links Gallery Extended Warranty&#x27;s Contact Us (361) 779-9304 Contact Us (361) 779-9304 About ACRV Center ACRV Center is a full service RV repair facility serving all of South Texas area with Quality Service and the areas largest selection of parts for servicing your rv."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We offer on-site service Monday thru Friday with one of our three service trucks and do work Saturdays with limited service.",
+          "mobile_quote": "We offer on-site service Monday thru Friday with one of our three service trucks and do work Saturdays with limited service.",
+          "center_quote": "Warranty&#x27;s Home Links Gallery Extended Warranty&#x27;s Contact Us (361) 779-9304 Contact Us (361) 779-9304 About ACRV Center ACRV Center is a full service RV repair facility serving all of South Texas area with Quality Service and the areas largest selection of parts for servicing your rv.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2651,15 +3060,29 @@
       "region": "Texas Gulf Coast",
       "evidence": {
         "checked": "https://thervpro.com/",
-        "phone_quote": "Call / Text 361-333-1002",
+        "phone_quote": "361-333-1002",
         "coverage_quotes": [
-          "Whether you're parked at your campsite, storage lot, or driveway, I come to you in Port Lavaca, Victoria, Palacios, Seadrift, Port O'Connor, Edna, Bloomington, and all surrounding Texas Gulf Coast areas."
+          "Proudly",
+          "serving",
+          "Port",
+          "Lavaca,",
+          "Victoria,",
+          "Palacios,",
+          "Seadrift,",
+          "Port",
+          "O'Connor,",
+          "Edna,",
+          "Bloomington,",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "Mobile On-Site RV Service and Maintenance ... Most repairs can be completed at your campsite, home, or RV park without hauling your RV to a shop.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair | Port Lavaca & Victoria | The RV Pro | The RV Pro The RV Pro Mobile RV Repair & Diagnostics RV AC • Electrical • Plumbing • Roof Repair • Appliances • Solar &"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Mobile On-Site RV Service and Maintenance ... Most repairs can be completed at your campsite, home, or RV park without hauling your RV to a shop.",
+          "mobile_quote": "Mobile RV Repair | Port Lavaca & Victoria | The RV Pro | The RV Pro The RV Pro Mobile RV Repair & Diagnostics RV AC • Electrical • Plumbing • Roof Repair • Appliances • Solar &",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2686,16 +3109,22 @@
       "region": "Houston area",
       "evidence": {
         "checked": "https://roamingbearsrv.com/",
-        "phone_quote": "Phone : 281- 872- 9200",
+        "phone_quote": "281-872-9200",
         "coverage_quotes": [
-          "Serving Class A, Class C, fifth wheels, and travel trailers throughout the Houston area."
+          "16712",
+          "N",
+          "Freeway",
+          "Houston,",
+          "Texas",
+          "77090"
         ],
-        "type_quote": "we provide on-site mobile repair services for many issues. Call us to check availability and schedule a visit.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "epair We offer full service RV repair thru our service company Houston RV Services, We specialize in RV roof, RV insurance work, RV paint and body work, we also offer RV mobile repair.",
-        "center_quote": "How do I schedule a repair or maintenance appointment? You can schedule service by calling our shop or using the online booking form on our website."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "we provide on-site mobile repair services for many issues. Call us to check availability and schedule a visit.",
+          "mobile_quote": "epair We offer full service RV repair thru our service company Houston RV Services, We specialize in RV roof, RV insurance work, RV paint and body work, we also offer RV mobile repair.",
+          "center_quote": "How do I schedule a repair or maintenance appointment? You can schedule service by calling our shop or using the online booking form on our website.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2848,14 +3277,25 @@
         "checked": "https://extremervtech.com/",
         "phone_quote": "281-948-6272",
         "coverage_quotes": [
-          "Our base of operations are in Katy, Texas and we serve Houston and some surround county areas within 20 miles from our location.",
-          "We frequent the following areas and more: •HoustonKaty •Cypress •Sugarland •Pearland •Humble •Sealy •Hempstead •Alvin •Highlands •Columbus •Conroe •Woodlands"
+          "Our",
+          "base",
+          "of",
+          "operations",
+          "are",
+          "in",
+          "Katy,",
+          "Texas",
+          "and",
+          "we",
+          "serve",
+          "Houston"
         ],
-        "type_quote": "Mobile convenience -  we come to you!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "&bull; Fully insured! &bull; Over 10 years of expertise! &bull; Mobile convenience&mdash; we come to you! &bull; Warranty work&mdash; no problem! &bull; Insurance claims too! SERVICES WHAT WE DO We perform the following services and more."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Mobile convenience -  we come to you!",
+          "mobile_quote": "&bull; Fully insured! &bull; Over 10 years of expertise! &bull; Mobile convenience&mdash; we come to you! &bull; Warranty work&mdash; no problem! &bull; Insurance claims too! SERVICES WHAT WE DO We perform the following services and more.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2916,15 +3356,24 @@
       "region": "Conroe",
       "evidence": {
         "checked": "https://bearridgerv.com/",
-        "phone_quote": "CURRENT LOCATION FOR RV MOBILE REPAIR: Conroe, Texas *Appointment 713-906-9415*",
+        "phone_quote": "713-906-9415",
         "coverage_quotes": [
-          "CURRENT LOCATION FOR RV MOBILE REPAIR: Conroe, Texas"
+          "mobile",
+          "service",
+          "throughout",
+          "Tomball,",
+          "Conroe,",
+          "Montgomery,",
+          "and",
+          "surrounding",
+          "communities"
         ],
-        "type_quote": "Bear Ridge - RV Repair Conroe, TX, Mobile RV Repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Mobile RV Repair in Tomball, Montgomery, Magnolia, Cypress & Conroe, TX | Bear Ridge RV Home RV Repair Services Services RV AC Repair RV Water Heater Repair RV Furnace Repair R"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Bear Ridge - RV Repair Conroe, TX, Mobile RV Repair",
+          "mobile_quote": "Mobile RV Repair in Tomball, Montgomery, Magnolia, Cypress & Conroe, TX | Bear Ridge RV Home RV Repair Services Services RV AC Repair RV Water Heater Repair RV Furnace Repair R",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2950,16 +3399,28 @@
       "region": "Brazoria, Harris, Galveston and Fort Bend Counties",
       "evidence": {
         "checked": "https://www.prestigerv.net/",
-        "phone_quote": "Tel: 281-245-6057",
+        "phone_quote": "281-245-6057",
         "coverage_quotes": [
-          "We offer both Mobile RV Services primarily serving Brazoria, Harris, Galveston and Fort Bend Counties and Shop Services in Alvin, Texas by appointment."
+          "Mobile",
+          "RV",
+          "Services",
+          "primarily",
+          "serving",
+          "Brazoria,",
+          "Harris,",
+          "Galveston",
+          "and",
+          "Fort",
+          "Bend",
+          "Counties"
         ],
-        "type_quote": "Whether your RV is located in your driveway or elsewhere, Prestige RV Service will conveniently come to you! We also offer full shop services by appointment only.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Established Customers RV SERVICE Welcome to Prestige RV Service! We offer both Mobile RV Services primarily serving Brazoria, Harris, Galveston and Fort Bend Counties and Shop Services in Alvin, Texas by appointment.",
-        "center_quote": "stablished Customers RV SERVICE Welcome to Prestige RV Service! We offer both Mobile RV Services primarily serving Brazoria, Harris, Galveston and Fort Bend Counties and Shop Services in Alvin, Texas by appointment."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Whether your RV is located in your driveway or elsewhere, Prestige RV Service will conveniently come to you! We also offer full shop services by appointment only.",
+          "mobile_quote": "Established Customers RV SERVICE Welcome to Prestige RV Service! We offer both Mobile RV Services primarily serving Brazoria, Harris, Galveston and Fort Bend Counties and Shop Services in Alvin, Texas by appointment.",
+          "center_quote": "stablished Customers RV SERVICE Welcome to Prestige RV Service! We offer both Mobile RV Services primarily serving Brazoria, Harris, Galveston and Fort Bend Counties and Shop Services in Alvin, Texas by appointment.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -2983,15 +3444,22 @@
       "region": "Brazoria County",
       "evidence": {
         "checked": "https://ez-mobile-rv-repair.com/",
-        "phone_quote": "Call: 832-769-2719 (8327692719)",
+        "phone_quote": "832-769-2719",
         "coverage_quotes": [
-          "Mobile RV Repair | Freeport, Texas"
+          "Serving",
+          "Freeport,",
+          "TX",
+          "&",
+          "Its",
+          "Surrounding",
+          "Region!"
         ],
-        "type_quote": "Prompt & Professional Mobile RV Repair & Maintenance",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "EZ-Mobile-RV-Repair Home Services Photo Gallery Service Area Contact Us Home Services Photo Gallery Service Area Contact Us More Home Services Photo Gallery Service Area Contact U"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Prompt & Professional Mobile RV Repair & Maintenance",
+          "mobile_quote": "EZ-Mobile-RV-Repair Home Services Photo Gallery Service Area Contact Us Home Services Photo Gallery Service Area Contact Us More Home Services Photo Gallery Service Area Contact U",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -3020,14 +3488,23 @@
         "checked": "https://higherlevelrvservices.com/",
         "phone_quote": "979-800-6978",
         "coverage_quotes": [
-          "NRVTA Certified Technician providing expert mobile service and full-shop repairs in San Leon and surrounding areas."
+          "2529",
+          "E.",
+          "Bay",
+          "Shore",
+          "Dr",
+          "San",
+          "Leon,",
+          "TX",
+          "77539"
         ],
-        "type_quote": "Reliable RV Repairs: At Your Campsite or In Our Shop",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "content Services Service Packages Rates Inspections About HL Contact Blog Services Service Packages Rates Inspections About HL Contact Blog call now Reliable RV Repairs: At Your Campsite or In Our Shop NRVTA Certified Technician providing expert mobile service and full-shop repairs in San Leon and surrounding areas.",
-        "center_quote": "e Packages Rates Inspections About HL Contact Blog Services Service Packages Rates Inspections About HL Contact Blog call now Reliable RV Repairs: At Your Campsite or In Our Shop NRVTA Certified Technician providing expert mobile service and full-shop repairs in San Leon and surrounding areas."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Reliable RV Repairs: At Your Campsite or In Our Shop",
+          "mobile_quote": "content Services Service Packages Rates Inspections About HL Contact Blog Services Service Packages Rates Inspections About HL Contact Blog call now Reliable RV Repairs: At Your Campsite or In Our Shop NRVTA Certified Technician providing expert mobile service and full-shop repairs in San Leon and surrounding areas.",
+          "center_quote": "e Packages Rates Inspections About HL Contact Blog Services Service Packages Rates Inspections About HL Contact Blog call now Reliable RV Repairs: At Your Campsite or In Our Shop NRVTA Certified Technician providing expert mobile service and full-shop repairs in San Leon and surrounding areas.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -3055,16 +3532,30 @@
       "spec": "Emergency services for storm damage and separation while driving; help resolving insurance claims.",
       "evidence": {
         "checked": "https://www.galvestonrvroofing.com/",
-        "phone_quote": "Call or Text 24/7 409-241-0932",
+        "phone_quote": "409-241-0932",
         "coverage_quotes": [
-          "Serving Galveston, Harris & Brazoria Counties"
+          "402",
+          "26th",
+          "Street,",
+          "San",
+          "Leon,",
+          "TX,",
+          "USA;",
+          "Serving",
+          "Galveston,",
+          "Harris",
+          "&",
+          "Brazoria",
+          "Counties"
         ],
-        "type_quote": "We come directly to your location, saving you the hassle of moving or towing your RV.",
-        "emergency_quote": "✦ 24/7 Mobile RV Roof Repair ✦ ... Emergency services (storm damage, separation while driving).",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "ion, and Replacement Galveston RV Roofing, Where Quality Travels with You! &ldquo;Roof Damage? We will work to help resolve any and all insurance claims for you!!&rdquo; Emergency services (storm damage, separation while driving).",
-        "mobile_quote": "Get A Quote Conttact Us ✦ 24/7 Mobile RV Roof Repair ✦ Leak Detection & Waterproofing ✦ Full Roof Replacements ✦ Insurance Claim Assistance ✦ Serving Galveston, Harris & Brazoria Counties 25 Years Of experie"
+        "earlier": {
+          "type_quote": "We come directly to your location, saving you the hassle of moving or towing your RV.",
+          "emergency_quote": "✦ 24/7 Mobile RV Roof Repair ✦ ... Emergency services (storm damage, separation while driving).",
+          "mobile_quote": "Get A Quote Conttact Us ✦ 24/7 Mobile RV Roof Repair ✦ Leak Detection & Waterproofing ✦ Full Roof Replacements ✦ Insurance Claim Assistance ✦ Serving Galveston, Harris & Brazoria Counties 25 Years Of experie",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -3091,17 +3582,31 @@
       "region": "Golden Triangle & Surrounding Areas",
       "evidence": {
         "checked": "https://www.byronsrvrepairtx.com/",
-        "phone_quote": "Main Phone: (409) 794-2243",
+        "phone_quote": "(409) 794-2243",
         "coverage_quotes": [
-          "Serving Golden Triangle & Surrounding Areas"
+          "19733",
+          "FM",
+          "365,",
+          "Beaumont,",
+          "TX",
+          "77705;",
+          "Serving",
+          "Golden",
+          "Triangle",
+          "&",
+          "Surrounding",
+          "Areas"
         ],
-        "type_quote": "For your convenience, we offer mobile service calls.",
-        "emergency_quote": "Call us for 24/7 emergency services and roadside assistance.",
-        "roadside_quote": "From roadside services to general recreational repairs and recreational services, the certified technicians are standing by, ready to help you with your vehicle.",
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "Call us for 24/7 emergency services and roadside assistance.",
-        "mobile_quote": "& Surrounding Areas Home Recreational Service Recreational Repairs Request an Appointment Gallery Reviews About Contact RV Repairs and Services in Beaumont, TX We offer Mobile Service Calls Warranties Available We Do Insurance Work (409) 794-2243 Hours: Request an Appointment We Go the Extra Mile Get the 5-star service and repairs you need for",
-        "r_quote": "Call us for 24/7 emergency services and roadside assistance."
+        "earlier": {
+          "type_quote": "For your convenience, we offer mobile service calls.",
+          "emergency_quote": "Call us for 24/7 emergency services and roadside assistance.",
+          "roadside_quote": "From roadside services to general recreational repairs and recreational services, the certified technicians are standing by, ready to help you with your vehicle.",
+          "mobile_quote": "& Surrounding Areas Home Recreational Service Recreational Repairs Request an Appointment Gallery Reviews About Contact RV Repairs and Services in Beaumont, TX We offer Mobile Service Calls Warranties Available We Do Insurance Work (409) 794-2243 Hours: Request an Appointment We Go the Extra Mile Get the 5-star service and repairs you need for",
+          "r_quote": "Call us for 24/7 emergency services and roadside assistance.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -3161,16 +3666,27 @@
       "region": "Houston, Texas and surrounding areas",
       "evidence": {
         "checked": "https://cornerstonemobilervrepair.com/",
-        "phone_quote": "Or Give Us a Call At (281) 223-4491",
+        "phone_quote": "(281) 223-4491",
         "coverage_quotes": [
-          "Mobile RV repair services in Houston, Texas and surrounding areas"
+          "Mobile",
+          "RV",
+          "repair",
+          "services",
+          "in",
+          "Houston,",
+          "Texas",
+          "and",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "That's why Cornerstone Mobile RV Repair will come to you.",
-        "emergency_quote": "24 / 7 Emergency Service Our office hours are Mon-Fri 7am-6pm. After hours and weekends Emergency Service available.",
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
+        "audited": "2026-12-26",
         "e_quote": "04 Competitive Prices Call us for a quote! 05 24 / 7 Emergency Service Our office hours are Mon-Fri 7am-6pm.",
-        "mobile_quote": "Cornerstone mobile RV Repair &#8211; Mobile RV repair services in Houston, Texas and surrounding areas Skip to content Home Services Reviews Contact CALL: (281) 223-4491 Home Services Revi"
+        "earlier": {
+          "type_quote": "That's why Cornerstone Mobile RV Repair will come to you.",
+          "emergency_quote": "24 / 7 Emergency Service Our office hours are Mon-Fri 7am-6pm. After hours and weekends Emergency Service available.",
+          "mobile_quote": "Cornerstone mobile RV Repair &#8211; Mobile RV repair services in Houston, Texas and surrounding areas Skip to content Home Services Reviews Contact CALL: (281) 223-4491 Home Services Revi",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -3202,19 +3718,26 @@
         "Mont Belvieu"
       ],
       "region": "East Houston",
-      "spec": "Major repairs such as slide-out floor rebuilds, roof replacements, and blow-out damage with interior damage are scheduled at their shop facility.",
+      "spec": "Closing for good on December 31, 2026.",
       "evidence": {
         "checked": "https://cuttingedgervservice.com/",
-        "phone_quote": "281-576-0044 (2815760044)",
+        "phone_quote": "281-576-0044",
         "coverage_quotes": [
-          "Mobile Repair Services is available for the following areas: Wallisville, Anahuac, Liberty, Dayton, Crosby, Baytown, Cove, and Mont Belvieu."
+          "12535",
+          "I-10",
+          "East",
+          "Baytown,",
+          "TX",
+          "77523",
+          "US"
         ],
-        "type_quote": "Major RV Repairs such as: slide out floor rebuilds, roof replacements, and blow out damages that have interior damage, etc. will need to be scheduled at our shop facility.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "nal Roof Solutions for Your RV Needs RV Life Made simple Cutting Edge RV Service 12535 I-10 East Baytown, TX 77523 US 281-576-0044 281-576-0044 Home RV Service & Repairs Mobile RV Repair Valet Storage About Us More Home RV Service & Repairs Mobile RV Repair Valet Storage About Us Home RV Service & Repairs Mobile RV Repair Valet Storage About Us",
-        "center_quote": "RV SERVICE & REPAIRS Cutting Edge RV Service is a Full-Service Repair Facility, from the Tires to the Roof and everything in between."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Major RV Repairs such as: slide out floor rebuilds, roof replacements, and blow out damages that have interior damage, etc. will need to be scheduled at our shop facility.",
+          "mobile_quote": "nal Roof Solutions for Your RV Needs RV Life Made simple Cutting Edge RV Service 12535 I-10 East Baytown, TX 77523 US 281-576-0044 281-576-0044 Home RV Service & Repairs Mobile RV Repair Valet Storage About Us More Home RV Service & Repairs Mobile RV Repair Valet Storage About Us Home RV Service & Repairs Mobile RV Repair Valet Storage About Us",
+          "center_quote": "RV SERVICE & REPAIRS Cutting Edge RV Service is a Full-Service Repair Facility, from the Tires to the Roof and everything in between.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -3244,15 +3767,21 @@
       "region": "West Houston",
       "evidence": {
         "checked": "https://www.homeawaycamping.com/",
-        "phone_quote": "TAP TO CALL (832) 859-9850",
+        "phone_quote": "(832) 859-9850",
         "coverage_quotes": [
-          "We're locally owned and insured, serving Brookshire, Katy, Hempstead, and West Houston RV parks."
+          "2223",
+          "Creek",
+          "Road,",
+          "Brookshire,",
+          "Texas",
+          "77423"
         ],
-        "type_quote": "Brookshire's Mobile RV Experts",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Home HOMEAWAY CAMPING Home Mobile RV Repair and Service | Locations Brookshire Fulshear Hempstead Katy Sealy Waller Greater West Houston Richmond Rosenberg Sugar Land Cypress Tomball Spring Missouri City"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "Brookshire's Mobile RV Experts",
+          "mobile_quote": "Home HOMEAWAY CAMPING Home Mobile RV Repair and Service | Locations Brookshire Fulshear Hempstead Katy Sealy Waller Greater West Houston Richmond Rosenberg Sugar Land Cypress Tomball Spring Missouri City",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -3279,15 +3808,17 @@
       "region": "Tomball and surrounding",
       "evidence": {
         "checked": "https://fullhookupmobilervrepair.com/",
-        "phone_quote": "Call: 832-349-2716 (8323492716)",
+        "phone_quote": "832-349-2716",
         "coverage_quotes": [
-          "The Full Hook Up Mobile RV Repair | Tomball, TX"
+          "Tomball,",
+          "TX"
         ],
-        "type_quote": "We are a trusted local source for on-site repairs because we deliver on our promises of fast service and affordable rates.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Gallery Service Area Contact Us More Home Page Services Photo Gallery Service Area Contact Us Home Page Services Photo Gallery Service Area Contact Us Call: 832-349-2716 Mobile RV Repair & Services Mobile RV Repair & Services Mobile RV Repair & Services Mobile RV Repair & Services Certified & Insured RV Technician Call Now Call: 832-349-2716 Mo"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We are a trusted local source for on-site repairs because we deliver on our promises of fast service and affordable rates.",
+          "mobile_quote": "Gallery Service Area Contact Us More Home Page Services Photo Gallery Service Area Contact Us Home Page Services Photo Gallery Service Area Contact Us Call: 832-349-2716 Mobile RV Repair & Services Mobile RV Repair & Services Mobile RV Repair & Services Mobile RV Repair & Services Certified & Insured RV Technician Call Now Call: 832-349-2716 Mo",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -3349,15 +3880,28 @@
       "region": "Washington County and surrounding areas",
       "evidence": {
         "checked": "https://www.adventurervrepairs.com/",
-        "phone_quote": "979-277-4163 - Brandon Mitschke",
+        "phone_quote": "979-277-4163",
         "coverage_quotes": [
-          "We offer mobile service in the Washington County and surrounding areas."
+          "Brenham,",
+          "Texas,",
+          "United",
+          "States;",
+          "mobile",
+          "service",
+          "in",
+          "the",
+          "Washington",
+          "County",
+          "and",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "At Adventure Recreational Vehicle Repairs, we pride ourselves on providing our customers with prompt, quality, and convenient service.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "We offer mobile service in the Washington County and surrounding areas."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "At Adventure Recreational Vehicle Repairs, we pride ourselves on providing our customers with prompt, quality, and convenient service.",
+          "mobile_quote": "We offer mobile service in the Washington County and surrounding areas.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -3387,15 +3931,24 @@
       "region": "Sealy and surrounding",
       "evidence": {
         "checked": "https://waymakerrvservices.com/",
-        "phone_quote": "Just give us a call at 979-399-9800.",
+        "phone_quote": "979-399-9800",
         "coverage_quotes": [
-          "We service... Katy, Sealy, Columbus, Brookshire, and all places in between!"
+          "Katy,",
+          "Sealy,",
+          "Columbus,",
+          "Brookshire,",
+          "and",
+          "all",
+          "places",
+          "in",
+          "between!"
         ],
-        "type_quote": "We come to you when you need service or repairs. Campsite, home or on the road, we are here to help you keep on your Way!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Contact Us About Mobile RV Service and Repair We come to you when you need service or repairs."
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We come to you when you need service or repairs. Campsite, home or on the road, we are here to help you keep on your Way!",
+          "mobile_quote": "Contact Us About Mobile RV Service and Repair We come to you when you need service or repairs.",
+          "read": "2026-09-28"
+        }
       }
     },
     {
@@ -3457,24 +4010,30 @@
         "checked": "https://rvgod99.wixsite.com/website",
         "phone_quote": "(832) 763-8190",
         "coverage_quotes": [
-          "4714 TX-36, Rosenberg, TX 77471, USA"
+          "4714",
+          "TX-36,",
+          "Rosenberg,",
+          "TX",
+          "77471,",
+          "USA"
         ],
-        "type_quote": "We Come To You",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "audited": "2026-09-28 by scripts/audit-tags.py, reading the business's own site",
-        "mobile_quote": "Discount RV & Trailer Repair: Mobile Repair Solutions Get in Touch Home: Welcome Our Services Discount RV & Trailer Repair will do more than just fix your immediate RV issues! Our professional team will als"
+        "audited": "2026-12-26",
+        "earlier": {
+          "type_quote": "We Come To You",
+          "mobile_quote": "Discount RV & Trailer Repair: Mobile Repair Solutions Get in Touch Home: Welcome Our Services Discount RV & Trailer Repair will do more than just fix your immediate RV issues! Our professional team will als",
+          "read": "2026-09-28"
+        }
       }
     },
     {
       "n": "Heart of Texas RV Pros (HOT RV Pros)",
-      "c": "Temple, TX",
+      "c": "Rogers, TX",
       "p": "844-278-7767",
       "u": "https://hotrvpros.com/service/",
       "t": "both",
       "e": false,
       "r": false,
-      "d": "Heart of Texas RV Pros runs an RV service department at 4068 Paramount Parkway in Temple and also sends mobile service to customers around Central Texas. The shop repairs appliances, plumbing, electrical, hydraulic, integrated control and monitoring systems, slide outs, leveling systems, roofs, doors, awnings and exterior lighting, and it has a full paint and body shop with a full length paint booth. It also builds custom conversions and remodels, performs pre-purchase inspections, and works with insurance companies.",
+      "d": "Heart of Texas RV Pros runs an RV service department at 12102 US 190 in Rogers, east of Temple, and also sends mobile service to customers around Central Texas. The shop repairs appliances, plumbing, electrical, hydraulic, integrated control and monitoring systems, slide outs, leveling systems, roofs, doors, awnings and exterior lighting, and it has a full paint and body shop with a full length paint booth. It also builds custom conversions and remodels, performs pre-purchase inspections, and works with insurance companies.",
       "g": [
         "RV-specific",
         "in shop service",
@@ -3483,18 +4042,21 @@
         "insurance work",
         "remodeling"
       ],
-      "base": "Temple",
-      "areas": [],
+      "base": "Rogers",
+      "areas": [
+        "Temple"
+      ],
       "region": "Central Texas (Heart of Texas)",
       "evidence": {
         "checked": "https://hotrvpros.com/service/",
-        "phone_quote": "4068 Paramount Pkwy, Temple, TX 76502 / 844-278-7767",
+        "phone_quote": "844-278-7767",
         "coverage_quotes": [
-          "our RVs needing repairs and service on location in Central Texas (Heart of Texas)"
+          "12102 US 190 Rogers, TX 76569"
         ],
-        "type_quote": "In addition to our in-shop services, we also provide convenient mobile service, bringing our expertise directly to your location.",
-        "emergency_quote": null,
-        "roadside_quote": null
+        "earlier": {
+          "type_quote": "In addition to our in-shop services, we also provide convenient mobile service, bringing our expertise directly to your location."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -3533,14 +4095,27 @@
       "region": "Bell County",
       "evidence": {
         "checked": "https://www.lovefixinrv.com/",
-        "phone_quote": "(254) 551-7731 lovefixinrv@gmail.com",
+        "phone_quote": "(254) 551-7731",
         "coverage_quotes": [
-          "we come directly to your campsite, home driveway, or storage facility across Killeen, Harker Heights, Temple, Copperas Cove, and surrounding Central Texas communities",
-          "Our Service Areas: Bruceville, Kempner, Lorena, Florence, McGregor, Jarrell, The Grove, Gatesville, Bell County, Killeen, Belton, Morgan's Point Resort, Rogers, Salado, Temple"
+          "Serving",
+          "the",
+          "Harker",
+          "Heights",
+          "and",
+          "Killeen,",
+          "TX",
+          "area",
+          "with",
+          "mobile",
+          "RV",
+          "services",
+          "since",
+          "2024"
         ],
-        "type_quote": "provides mobile services in Harker Heights, Killeen, TX and the surrounding areas",
-        "emergency_quote": null,
-        "roadside_quote": null
+        "earlier": {
+          "type_quote": "provides mobile services in Harker Heights, Killeen, TX and the surrounding areas"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -3564,10 +4139,13 @@
       "evidence": {
         "checked": "https://compassconversions.com/",
         "phone_quote": "Schedule an appointment with us today by calling 254-771-9909",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Compass Conversions in Temple, Texas works hard to give all our clients top-tier service."
+        ],
         "type_quote": "Compass Conversions in Temple, Texas works hard to give all our clients top-tier service",
         "emergency_quote": null,
-        "roadside_quote": null
+        "roadside_quote": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -3590,13 +4168,27 @@
       ],
       "evidence": {
         "checked": "https://txrvmedic.com/contact-us/",
-        "phone_quote": "Belton, Texas / (817) 996-4290",
+        "phone_quote": "(817) 996-4290",
         "coverage_quotes": [
-          "Trusted Mobile RV Technician in Belton, TX"
+          "Belton,",
+          "Temple,",
+          "Salado,",
+          "Harker",
+          "Heights,",
+          "Killeen,",
+          "Copperas",
+          "Cove,",
+          "Troy,",
+          "Bruceville-Eddy,",
+          "Jarrell,",
+          "and",
+          "Surrounding",
+          "Areas."
         ],
-        "type_quote": "we provide fast, reliable service tailored to your needs with a mobile RV technician",
-        "emergency_quote": null,
-        "roadside_quote": null
+        "earlier": {
+          "type_quote": "we provide fast, reliable service tailored to your needs with a mobile RV technician"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -3620,13 +4212,26 @@
       ],
       "evidence": {
         "checked": "https://familyinspectionservices.com/",
-        "phone_quote": "Whitney, TX 76692 / (254) 580-3929 / talk2jasongray@gmail.com",
+        "phone_quote": "(254) 580-3929",
         "coverage_quotes": [
-          "We are your premier destination for all your recreational vehicle (RV) needs in Whitney, Texas, and the surrounding areas."
+          "75-mile",
+          "radius",
+          "across",
+          "Johnson,",
+          "Tarrant,",
+          "Hill,",
+          "Hood,",
+          "McLennan,",
+          "Somervell",
+          "and",
+          "Hamilton",
+          "counties"
         ],
-        "type_quote": "A few of our popular services include RV service, RV repair, and mobile RV repair.",
-        "emergency_quote": null,
-        "roadside_quote": "We are a locally owned and operated RV repair company that you can trust with all of your roadside assistance needs. Our technicians can diagnose the issue and repair it quickly, so you can get back on the road and drive safely."
+        "earlier": {
+          "type_quote": "A few of our popular services include RV service, RV repair, and mobile RV repair.",
+          "roadside_quote": "We are a locally owned and operated RV repair company that you can trust with all of your roadside assistance needs. Our technicians can diagnose the issue and repair it quickly, so you can get back on the road and drive safely."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -3735,13 +4340,20 @@
       "spec": "does not do engine or front-end work",
       "evidence": {
         "checked": "https://www.rvhero.com/",
-        "phone_quote": "Emergency Service: (254) 450-0488 / RV repair, 24/7 call (254) 495-5050",
+        "phone_quote": "(254) 495-5050",
         "coverage_quotes": [
-          "RV Hero Service & Repair offers expert RV maintenance and repairs in Elm Mott and mobile service within 50 miles of Waco."
+          "1064",
+          "N",
+          "McLennan",
+          "Dr,",
+          "Elm",
+          "Mott"
         ],
-        "type_quote": "offers expert in-shop and mobile RV repairs",
-        "emergency_quote": "Business Hours Mon - Sun: 24 Hour Service",
-        "roadside_quote": null
+        "earlier": {
+          "type_quote": "offers expert in-shop and mobile RV repairs",
+          "emergency_quote": "Business Hours Mon - Sun: 24 Hour Service"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -3769,23 +4381,27 @@
       "evidence": {
         "checked": "https://sanantoniomobilervrepair.com/",
         "type_quote": "We provide fast, convenient, and affordable RV repair across San Antonio and the Hill Country. Our 100% mobile service means no towing, no shop wait times",
-        "mobile_quote": "We come to your driveway, campground, storage lot, or roadside"
+        "mobile_quote": "We come to your driveway, campground, storage lot, or roadside",
+        "coverage_quotes": [
+          "Proudly serving San Antonio and the Hill Country."
+        ],
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Cypress RV Repair",
-      "c": "San Antonio, TX",
+      "c": "Bulverde, TX",
       "p": "210-935-1088",
       "u": "https://cypressrvrepair.com/",
       "t": "mobile",
       "e": false,
       "r": false,
-      "d": "Cypress RV Repair is a mobile RV repair and inspection business working out of San Antonio and covering the Hill Country towns north of it, including Bulverde, Spring Branch, Canyon Lake and New Braunfels. Its own site describes coming to the customer and lists interior and electrical repair among its services.",
+      "d": "Cypress RV Repair is a mobile RV repair and inspection business based in Bulverde and covering the Hill Country towns north of San Antonio, including Bulverde, Spring Branch, Canyon Lake and New Braunfels. Its own site describes coming to the customer and lists interior and electrical repair among its services.",
       "g": [
         "Mobile only",
         "Hill Country"
       ],
-      "base": "San Antonio",
+      "base": "Bulverde",
       "areas": [
         "Bulverde",
         "Spring Branch",
@@ -3795,11 +4411,15 @@
       "region": "San Antonio and the I-35 corridor",
       "evidence": {
         "checked": "https://cypressrvrepair.com/",
-        "type_quote": "Founded in 2024, Cypress RV Repair is a leading provider of high-quality mobile RV repair in San Antonio.",
-        "mobile_quote": "With Mobile RV repair and Inspection we come to you!",
         "coverage_quotes": [
-          "Servicing the Hill Country! Call Cypress RV for all your RV repairs."
-        ]
+          "Service to Bulverde, Spring Branch, Canyon Lake, New Braunfels and surrounding areas."
+        ],
+        "earlier": {
+          "type_quote": "Founded in 2024, Cypress RV Repair is a leading provider of high-quality mobile RV repair in San Antonio.",
+          "mobile_quote": "With Mobile RV repair and Inspection we come to you!"
+        },
+        "phone_quote": "(210) 935-1088",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -3852,10 +4472,32 @@
       "region": "San Antonio and the I-35 corridor",
       "evidence": {
         "checked": "https://www.niftyfiftyrv.com/",
-        "type_quote": "Nifty Fifty RV Services is your trusted partner for all your recreational vehicle repair needs in Central Texas and the Hill Country.",
         "coverage_quotes": [
-          "90-Day Service Warranty"
-        ]
+          "Serving",
+          "Central",
+          "Texas",
+          "and",
+          "the",
+          "Hill",
+          "Country;",
+          "San",
+          "Antonio,",
+          "New",
+          "Braunfels,",
+          "San",
+          "Marcos,",
+          "Seguin,",
+          "Boerne,",
+          "Blanco,",
+          "and",
+          "Canyon",
+          "Lake"
+        ],
+        "earlier": {
+          "type_quote": "Nifty Fifty RV Services is your trusted partner for all your recreational vehicle repair needs in Central Texas and the Hill Country."
+        },
+        "phone_quote": "(830) 217-6426",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -3886,7 +4528,11 @@
       "evidence": {
         "checked": "https://rgvrvrepair.com/",
         "type_quote": "RGV RV Repair brings detail-focused mobile RV service across the Rio Grande Valley. From diagnostics and appliance repair to roof leaks, slide-outs, electrical problems, and inspections,",
-        "mobile_quote": "RGV RV Repair brings detail-focused mobile RV service across the Rio Grande Valley."
+        "mobile_quote": "RGV RV Repair brings detail-focused mobile RV service across the Rio Grande Valley.",
+        "coverage_quotes": [
+          "Hidalgo County, Texas serving RV owners across the RGV."
+        ],
+        "audited": "2026-12-26"
       }
     },
     {
@@ -3944,10 +4590,21 @@
       "region": "McAllen, Harlingen and the Rio Grande Valley",
       "evidence": {
         "checked": "https://sierramobilerv.com/",
-        "type_quote": "We provide full-service RV air conditioner repair, routine maintenance, replacements, and new installations.",
         "coverage_quotes": [
-          "25 years serving the Rio Grande Valley"
-        ]
+          "800",
+          "E",
+          "Expressway",
+          "83,",
+          "La",
+          "Feria,",
+          "TX",
+          "78559"
+        ],
+        "earlier": {
+          "type_quote": "We provide full-service RV air conditioner repair, routine maintenance, replacements, and new installations."
+        },
+        "phone_quote": "(956) 266-3597",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -3977,8 +4634,12 @@
       "evidence": {
         "checked": "https://www.millersmobilervsolutions.com/",
         "coverage_quotes": [
-          "Serving South Texas"
-        ]
+          "Serving",
+          "South",
+          "Texas"
+        ],
+        "phone_quote": "(956)410-9712",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4006,11 +4667,23 @@
       "evidence": {
         "checked": "https://newbeginningsrv.com/home",
         "phone_quote": "720.341.9892",
-        "type_quote": "we specialize in providing top-notch mobile RV repair services to keep your adventures smooth and worry-free. Our skilled technicians come directly to your location",
-        "mobile_quote": "Our skilled technicians come directly to your location",
         "coverage_quotes": [
-          "different locations throughout the year"
-        ]
+          "Top",
+          "3",
+          "RV",
+          "Repair",
+          "&",
+          "Inspection",
+          "services",
+          "for",
+          "Hidalgo",
+          "County!"
+        ],
+        "earlier": {
+          "type_quote": "we specialize in providing top-notch mobile RV repair services to keep your adventures smooth and worry-free. Our skilled technicians come directly to your location",
+          "mobile_quote": "Our skilled technicians come directly to your location"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4039,7 +4712,9 @@
         "coverage_quotes": [
           "Houston RV repair offers a full variety of repairs for all motorhomes and travel trailers from bumper to bumper.",
           "We are a certified Norcold dealer Certified Crazy Roof Seal Dealer and an Onan certified repair facility."
-        ]
+        ],
+        "checked": "https://www.houstonrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4066,7 +4741,9 @@
         "coverage_quotes": [
           "Houston Mobile RV helps all kinds of clients within South Houston, Texas.",
           "This includes air conditioning, plumbing, awning, and electrical repair for your RV."
-        ]
+        ],
+        "checked": "https://www.houstonmobilerv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4087,14 +4764,15 @@
       "region": "Houston, TX",
       "spec": "RV repair and roof and water damage restoration",
       "evidence": {
-        "phone_quote": "Prefer to talk? Call or text (346) 320-4995 any time.",
-        "type_quote": "From roof leaks and water damage to mechanical repairs, detailing, remodeling, sales, and consignment  -  Big Star RVs helps Greater Houston RV owners service, restore, buy, and sell with confidence.",
+        "phone_quote": "Call Big Star(346) 320-4995",
+        "type_quote": "We buy, sell, trade and repair RVs. Mobile repairs at your location.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Big Star RVs proudly serves RV owners throughout Greater Houston and surrounding communities with repair, roof repair, water damage restoration, maintenance, sales, and consignment.",
-          "Big Star RVs serves RV owners across the Greater Houston area, including The Woodlands, Katy, Cypress, Spring, Conroe, Sugar Land, Pearland, Tomball, and League City."
-        ]
+          "11103 Telephone Rd. Houston, TX 77075"
+        ],
+        "checked": "https://bigstarrvs.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4122,7 +4800,9 @@
         "coverage_quotes": [
           "Top Choice RV has been in the RV industry for over a decade dealing with Motorhomes, Travel Trailer & 5th Wheels.",
           "4611 Spring Cypress Rd Spring, TX 77388"
-        ]
+        ],
+        "checked": "https://www.houstonrvservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4177,7 +4857,9 @@
         "coverage_quotes": [
           "O'Daniel's Garage has been in Baytown, Texas since 1989.",
           "We provide comprehensive auto and RV repair services to drivers in the Baytown area."
-        ]
+        ],
+        "checked": "https://odanielsgarageandrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4230,7 +4912,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Family-owned RV Repair Shop in Pearland, Texas"
-        ]
+        ],
+        "checked": "https://quality1strv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4257,7 +4941,9 @@
         "coverage_quotes": [
           "We come to you! Save time and effort by having repairs done at your location.",
           "From emergency repairs to routine maintenance, we've got you covered."
-        ]
+        ],
+        "checked": "https://www.certifiedrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4292,7 +4978,7 @@
       "n": "Katy RV Repair",
       "c": "Houston, TX",
       "p": "(713)819-6000",
-      "u": "https://katyrvrepair.com/",
+      "u": null,
       "t": "center",
       "e": false,
       "r": false,
@@ -4312,7 +4998,8 @@
         "coverage_quotes": [
           "We focus on quality, service, and getting your RV repaired fast.",
           "Be it a full diagnostic of your recreational vehicle prior to your big road trip or a professional service, We have the knowledge, experience, and commitment to excellence to provide you with the timely, effective, and cost-friendly RV services you desire, without breaking the bank."
-        ]
+        ],
+        "note": "Link removed 2026-12-26: the site shows only \"Website Suspended\"."
       }
     },
     {
@@ -4339,7 +5026,10 @@
         "coverage_quotes": [
           "About Atascocita Rv Sales Is Here To Help U Find That Perfect Rv In Your Budget You Have Bin Looking For We Sell New And Pre-Owned Rv's Motorhomes Fifth Wheels.",
           "3010 Atascocita Road, Humble TX 77396"
-        ]
+        ],
+        "checked": "https://atascocitarvsales.com/",
+        "audited": "2026-12-26",
+        "note": "Service line read on /service/."
       }
     },
     {
@@ -4361,12 +5051,13 @@
       "evidence": {
         "phone_quote": "(936) 641-4622 (9366414622)",
         "type_quote": "Professional mobile RV repair and maintenance services throughout Cleveland, Texas and Liberty County.",
-        "emergency_quote": "24/7 Emergency Service Available",
+        "emergency_quote": "Emergency Service Available",
         "roadside_quote": null,
         "coverage_quotes": [
-          "Our mobile RV repair service covers Liberty County and beyond, bringing professional expertise directly to your location.",
-          "Cleveland, TX Liberty County • Livingston • Splendora • Dayton"
-        ]
+          "Our mobile RV repair service covers Liberty County and beyond, bringing professional expertise directly to your location."
+        ],
+        "checked": "https://www.serenitypinesrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4394,7 +5085,9 @@
         "coverage_quotes": [
           "In addition to our full-service RV maintenance department, Ron Hoover RV in West Houston, TX proudly offers professional RV body shop and collision repair services.",
           "Our Katy location is fully equipped to handle everything from minor cosmetic repairs to major structural body work."
-        ]
+        ],
+        "checked": "https://www.ronhooverrvs.com/rv-service-parts-in-west-houston-tx",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4422,7 +5115,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Your diesel pusher, class a gas, class b, class c, travel trailers, 5th wheels, tent campers and toy haulers will always receive the best of care by our Master Craftsmen here at Vogt RV Centers."
-        ]
+        ],
+        "checked": "https://www.vogtrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4450,7 +5145,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We service all makes and models of RV's, not just the ones we sell."
-        ]
+        ],
+        "checked": "https://www.unitedrv.com/rv-services",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4479,7 +5176,9 @@
         "coverage_quotes": [
           "We Offer Mobile RV Services!",
           "Serving DFW and surrounding areas: Burleson, Glen Rose, Granbury, Fort Worth, Mansfield, Arlington, and everywhere close by!"
-        ]
+        ],
+        "checked": "https://www.dfwrvcenter.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4506,7 +5205,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our dealership offers a wide variety of new and used recreational vehicles, as well as parts and accessories."
-        ]
+        ],
+        "checked": "https://www.texasrvguys.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4534,7 +5235,9 @@
         "roadside_quote": "we come directly to your driveway, campground, or roadside anywhere across North Texas",
         "coverage_quotes": [
           "From Dallas, Plano, Garland, Irving, Richardson, and Mesquite to Carrollton, Grand Prairie, Arlington, Frisco, McKinney, Allen, and Rockwall, our team is always on the move, keeping North Texas RVers on the road."
-        ]
+        ],
+        "checked": "https://mobilervrepairofdallas.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4561,7 +5264,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "1025 S. Jupiter Rd. Garland, TX 75042"
-        ]
+        ],
+        "checked": "https://www.pdsmobilervservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4589,14 +5294,16 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Proudly based in Burleson, TX, and serving a wide 80-mile surrounding radius."
-        ]
+        ],
+        "checked": "https://ratliffsmobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "First Call Mobile RV Repair",
       "c": "Mansfield, TX",
       "p": "972-996-4600",
-      "u": "https://firstcallmobilervrepair.com/",
+      "u": null,
       "t": "both",
       "e": false,
       "r": false,
@@ -4616,7 +5323,10 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are the experts at RV Repair AND Mobile RV Repair!"
-        ]
+        ],
+        "checked": "https://firstcallmobilervrepair.com/",
+        "audited": "2026-12-26",
+        "note": "Link removed 2026-12-26: the site's home page carries a long block of gambling text and links. The phone number on it still matches."
       }
     },
     {
@@ -4642,7 +5352,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "2203 Tin Top Road Weatherford, TX 76087"
-        ]
+        ],
+        "checked": "https://www.rvworldweatherfordtx.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4664,40 +5376,48 @@
       "spec": "mobile RV repair",
       "evidence": {
         "phone_quote": "Phone : (682) 294-2267",
-        "type_quote": "Our passion for RV repair s and maintenance drives us to deliver exceptional services to the Weatherford, TX, community.",
+        "type_quote": "Our journey began with a passion for RVs and a commitment to providing exceptional service. We believe in honesty, transparency, and quality craftsmanship in every repair and maintenance service we offer.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Keeping Your RV Adventures on Track"
-        ]
+        ],
+        "checked": "https://blueskiesrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Wampler's RV Repair",
-      "c": "Terrell, TX",
+      "c": "Scurry, TX",
       "p": "469-595-9590",
       "u": "https://wamplersrvrepair.com/",
       "t": "center",
       "e": false,
       "r": false,
-      "d": "Family-owned RV repair shop on Amelia Way in Terrell, east of Dallas. With over 35 years of collision repair experience it handles collision repair, water damage, roof replacement, general maintenance, manufacturer-authorized appliance repair, electrical, plumbing, hydraulic leveling, slide-outs and awnings.",
+      "d": "Family-owned RV repair shop now based in Scurry, southeast of Dallas. With over 35 years of collision repair experience it handles collision repair, water damage, roof replacement, general maintenance, manufacturer-authorized appliance repair, electrical, plumbing, hydraulic leveling, slide-outs and awnings.",
       "g": [
         "rv service center",
         "bodywork"
       ],
-      "base": "Terrell",
-      "areas": [],
+      "base": null,
+      "areas": [
+        "Terrell"
+      ],
       "region": "Dallas-Fort Worth, TX",
-      "spec": "RV collision and general repair",
+      "spec": "RV collision and general repair. Moved from Terrell, so call for the address.",
       "evidence": {
-        "phone_quote": "Brad Wampler Owner: 469-595-9590 (4695959590)",
+        "phone_quote": "469-595-9590",
         "type_quote": "With over 35 years of collision repair experience, we can guarantee you'll be looking back to factory in no time.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "8007 Amelia Way, Terrell, Texas 75160, United States"
-        ]
-      }
+          "Now based out of Scurry, TX",
+          "Based out of Scurry, Texas"
+        ],
+        "checked": "https://wamplersrvrepair.com/",
+        "audited": "2026-12-26"
+      },
+      "reg": "dfw"
     },
     {
       "n": "BlueBonnet RV & Trailer Repair",
@@ -4719,12 +5439,14 @@
       "spec": "mobile RV and trailer repair",
       "evidence": {
         "phone_quote": "903-804-6600 (9038046600)",
-        "type_quote": "We’re a locally owned mobile service providing reliable RV and trailer repairs at your location  -  campgrounds, driveways, storage lots, and roadside.",
+        "type_quote": "The approximately 5,000-square-foot facility gives our team dedicated indoor workspace, four tall drive-in doors and room for RV staging, diagnostics and larger multi-day repairs.",
         "emergency_quote": null,
         "roadside_quote": "Roadside Assist",
         "coverage_quotes": [
-          "Service Area: Greater Dallas / Fort Worth area."
-        ]
+          "2420 SW McKinney St, Rice, TX 75155"
+        ],
+        "checked": "https://bluebonnetrvandtrailerrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4751,7 +5473,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "3812-A Eden Road South Kennedale, TX 76060"
-        ]
+        ],
+        "checked": "https://aactionrvrepairs.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4779,7 +5503,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We are located off of I-35 approximately 40 minutes south of either Forth Worth and Dallas and approximately one hour North of Waco, TX."
-        ]
+        ],
+        "checked": "https://www.crosscountryrvsolutions.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4806,7 +5532,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our central location in Alvarado provides easy access for RV owners throughout the Dallas-Fort Worth area and beyond."
-        ]
+        ],
+        "checked": "https://www.qualityrvsolutions.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4830,11 +5558,14 @@
       "evidence": {
         "phone_quote": "(972) 277-1230",
         "type_quote": "We are 100% mobile and service your RV at your house, campground or storage unit.",
-        "emergency_quote": "SwiftFix RV Services specializes in RV Repair, RV Maintenance, RV Underlighting, 24/7 Emergency RV Services, and Trailer Repairs.",
+        "emergency_quote": "24/7 Emergency services to get you back on the road.",
         "roadside_quote": null,
         "coverage_quotes": [
-          "We are located in McKinney, TX and service the surrounding areas such as Allen, Anna, Blue Ridge, Celina, Fairview, Farmersville, Frisco, Gunter, Lavon, Little Elm, Lucas, Melissa, Plano, Princeton, Prosper, The Colony, Van Alstyne, and Wylie."
-        ]
+          "McKINNEY MOBILE RV REPAIR SERVICES | We come fix your RV on-site in the DFW area"
+        ],
+        "checked": "https://www.swiftfixrv.com/",
+        "audited": "2026-12-26",
+        "note": "Emergency line read on /services."
       }
     },
     {
@@ -4862,7 +5593,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "11399 US-380 W, Krum, TX 76249"
-        ]
+        ],
+        "checked": "https://patriotsrvservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4889,7 +5622,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "2401 Worthington Dr Ste. 124 Denton, TX 76207"
-        ]
+        ],
+        "checked": "https://dfwrvroof.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4916,7 +5651,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We serve the entire DFW Metroplex including Garland, Plano, Richardson, Dallas, Rowlett and Rockwall with auto body and paint repairs."
-        ]
+        ],
+        "checked": "https://www.qualitycollisionrepaircenter.com/motor-coach-repair.html",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4943,7 +5680,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "RV Service in Sulphur Springs, Rockwall, Wylie, Rowlett and Greenville area"
-        ]
+        ],
+        "checked": "https://texasrvservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4971,7 +5710,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our shop at 124 Industrial Drive in Sherman is easy to reach from US-75 and serves RV owners from Denison, Whitesboro, Pottsboro, Bonham, Gainesville, and across the DFW metroplex."
-        ]
+        ],
+        "checked": "https://texomaclassics.com/services/rv-restoration",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -4999,34 +5740,38 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "2900 Frontier Park Circle Fort Worth, TX 76177"
-        ]
+        ],
+        "checked": "https://elitervpros.com/",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Good Ol' Boys RV Repair",
-      "c": "Benbrook, TX",
+      "c": "Burleson, TX",
       "p": "817-381-6394",
       "u": "https://goodolboysrv.com/",
       "t": "mobile",
       "e": false,
       "r": false,
-      "d": "Mobile RV repair business in the Benbrook and Burleson area southwest of Fort Worth. Trained technicians travel to the customer's location to perform on-site RV repairs.",
+      "d": "Mobile RV repair business in Burleson, southwest of Fort Worth. Trained technicians travel to the customer's location to perform on-site RV repairs.",
       "g": [
         "mobile tech",
         "rv repair"
       ],
-      "base": "Benbrook",
+      "base": "Burleson",
       "areas": [],
       "region": "Dallas-Fort Worth, TX",
       "spec": "mobile RV repair",
       "evidence": {
-        "phone_quote": "Call 817-381-6394 (8173816394) for mobile RV repair",
-        "type_quote": "Mobile RV repair that comes to you!",
+        "phone_quote": "Call or text 817-381-6394 for mobile RV repair",
+        "type_quote": "Fast, Reliable Mobile RV Repair That Comes to You!",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Trained techs come out to your location to get your RV in excellent condition!"
-        ]
+          "On site mobile RV Repair in Burleson, Ft Worth, Joshua, Alvarado and surrounding areas."
+        ],
+        "checked": "https://goodolboysrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5054,7 +5799,9 @@
         "roadside_quote": "RV Roadside Assistance",
         "coverage_quotes": [
           "We provide Mobile RV Repair and Services as well as RV Pre-Buy Inspections throughout the Dallas/Fort Worth Metroplex in the following cities:"
-        ]
+        ],
+        "checked": "https://mobilerepairspecialists.com/",
+        "audited": "2026-12-26"
       },
       "reg": "dfw"
     },
@@ -5082,7 +5829,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Quality RV repair, maintenance, inspections, and detailing services available."
-        ]
+        ],
+        "checked": "https://completervservices.com/",
+        "audited": "2026-12-26"
       },
       "reg": "dfw"
     },
@@ -5139,7 +5888,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We’ve been serving the greater Dallas Fort Worth area since 2005."
-        ]
+        ],
+        "checked": "https://allrvtexas.com/",
+        "audited": "2026-12-26"
       },
       "reg": "dfw"
     },
@@ -5167,7 +5918,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We proudly serve RV owners in Dallas, Fort Worth, Denton, and surrounding areas, working with most insurance and warranty providers."
-        ]
+        ],
+        "checked": "https://www.rvfixin.com/",
+        "audited": "2026-12-26"
       },
       "reg": "dfw"
     },
@@ -5191,13 +5944,14 @@
       "spec": "RV repair and service",
       "evidence": {
         "phone_quote": "GET BACK ON THE ROAD, FASTER! Call us 830-816-3883",
-        "type_quote": "Our complete recreational vehicle repair facility handles extended warranty and insurance claim work in-house.",
+        "type_quote": "Servicing: Motorhomes, Travel Trailers & Horsetrailers",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Don't put your Motorhome or RV repairs into just anyone's hands. Trust Boerne RV to to do the job right the first time.",
           "Contact Boerne RV for all of your next RV needs:"
-        ]
+        ],
+        "checked": "https://www.boernerv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5219,13 +5973,14 @@
       "spec": "mobile RV repair",
       "evidence": {
         "phone_quote": "210.879.2246",
-        "type_quote": "Proudly serving Boerne, San Antonio, and the surrounding Hill Country area.",
+        "type_quote": "No hauling. No dealership runaround. We come to your driveway, campsite, or storage lot and get your rig road-ready. Family-owned mobile RV repair across the Texas Hill Country.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Located in Boerne, Texas",
-          "Servicing most of the Texas Hill Country and San Antonio area"
-        ]
+          "Located in Boerne, Texas"
+        ],
+        "checked": "https://hcmrvs.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5254,7 +6009,9 @@
         "coverage_quotes": [
           "New Braunfels, Canyon Lake, Spring Branch, Seguin, Schertz, Austin, San Antonio, Marion, Wimberley, Bulverde",
           "Within 30 Miles of New Braunfels, TX"
-        ]
+        ],
+        "checked": "https://codysrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5311,7 +6068,9 @@
         "coverage_quotes": [
           "Serving San Antonio, Austin & Surrounding Areas",
           "RV Rescue Rangers is a proud veteran-owned and operated company based in New Braunfels, TX."
-        ]
+        ],
+        "checked": "https://thervrescuerangers.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5339,7 +6098,9 @@
         "coverage_quotes": [
           "Serving the Texas hill country's repair and service needs, including Canyon Lake, Fischer, Bulverde, Spring Branch, New Braunfels, Blanco, Wimberley, and the surrounding areas.",
           "We are fully licensed and insured to offer you on-site service wherever you are in the regions where we operate."
-        ]
+        ],
+        "checked": "https://www.carver-rv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5366,7 +6127,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Seguin, TX 4144 1-10 West Seguin, TX 78155"
-        ]
+        ],
+        "checked": "https://www.sanantoniorvs.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5393,7 +6156,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Seguin RV is proud to provide quality service to the areas of San Antonio, Victoria, Corpus Christi, Austin and McAllen."
-        ]
+        ],
+        "checked": "https://www.seguinrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5449,7 +6214,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Mobile RV Appliance Repair & Installation Services Available in the Texas Hill Country including San Antonio, New Braunfels, Seguin, San Marcos & South Austin."
-        ]
+        ],
+        "checked": "https://www.rvsoftexasservice.com/services.html",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5476,7 +6243,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Based in Fredericksburg, Texas, I offer top-notch services in RV repairs and maintenance to ensure your vehicle is always road-ready."
-        ]
+        ],
+        "checked": "https://www.rvserviceandrepairpros.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5503,7 +6272,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We serve Fredericksburg, Johnson City, Kerrville, Dripping Springs, and the greater Texas Hill Country  -  plus Sherwood Forest Faire in McDade, TX."
-        ]
+        ],
+        "checked": "https://www.rvemt.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5526,12 +6297,15 @@
       "spec": "mobile RV repair",
       "evidence": {
         "phone_quote": "Get in Touch Call: (830) 282-1191",
-        "type_quote": "We come to your location across the Texas Hill Country.",
+        "type_quote": "Regular RV maintenance service is what helps prevent those surprises – and gives you a...",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We offer mobile RV repair services to your location across Fredericksburg, Kerrville, Bandera, and the surrounding Hill Country."
-        ]
+          "Mobile RV Solutions - Mobile RV Repair serving Fredericksburg and Kerrville, Texas area"
+        ],
+        "checked": "https://mobilervsolutions.com/",
+        "audited": "2026-12-26",
+        "note": "Phone read on /about/."
       }
     },
     {
@@ -5552,13 +6326,16 @@
       "region": "San Antonio, TX",
       "spec": "mobile RV repair",
       "evidence": {
-        "phone_quote": "CALL OR TEXT (830-285-5894)",
+        "phone_quote": "830-285-5894",
         "type_quote": "At Kerrville RV Mobile Repair LLC, we bring top-tier RV maintenance and repair services directly to your campsite, driveway, or property.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving Kerrville and the Texas Hill Country for Over 31 Years"
-        ]
+        ],
+        "checked": "https://kerrvillervmobilerepair.com/",
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact."
       }
     },
     {
@@ -5586,7 +6363,9 @@
         "coverage_quotes": [
           "8810 N I-35, Georgetown, TX 78626",
           "The Greater Austin, TX Area"
-        ]
+        ],
+        "checked": "https://www.txrvservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5609,12 +6388,14 @@
       "spec": "full service RV repairs",
       "evidence": {
         "phone_quote": "Phone: 512-863-2030 (15128632030)",
-        "type_quote": "FULL SERVICE RV REPAIRS TO KEEP YOUR RIG IN TIP TOP SHAPE",
+        "type_quote": "Backed by 35+ years of RV service experience, our RVIA Master Certified Technicians deliver accurate, high-quality work.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "6540 West State Hwy 29 Georgetown, TX 78628"
-        ]
+        ],
+        "checked": "https://auersrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5636,13 +6417,15 @@
       "region": "Austin, TX",
       "spec": "RV service and repair",
       "evidence": {
-        "phone_quote": "512 886 9040 (512.886.9040)",
+        "phone_quote": "512 886 9040",
         "type_quote": "If it is on your RV, we can fix it.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
           "Serving customers from Austin, Round Rock, Cedar Park, Hutto, and Georgetown; we're proud to be central Texas #1 RV service & repair shop.."
-        ]
+        ],
+        "checked": "https://overlandrvs.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5670,7 +6453,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "On-site within 50 miles of Kyle, TX"
-        ]
+        ],
+        "checked": "https://www.impactrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5697,7 +6482,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We serve Williamson, Travis, Bastrop, Hays, Burnet, and Caldwell counties."
-        ]
+        ],
+        "checked": "https://www.driftersrvrescue.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5725,7 +6512,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Round Rock RV Mobile Repair is a reliable partner for extended service contracts and insurance providers, working closely with extended warranty companies and parts manufacturers to provide top-notch repairs without the need for a dealer visit."
-        ]
+        ],
+        "checked": "https://www.roundrockrvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5744,15 +6533,18 @@
       "base": "Round Rock",
       "areas": [],
       "region": "Austin, TX",
-      "spec": "mobile RV repair",
+      "spec": "Weekend appointments only.",
       "evidence": {
         "phone_quote": "512.766.6339",
         "type_quote": "We understand that your RV is more than just a vehicle; it's your ticket to adventure or your home.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "That's why we offer on-site repair and preventative maintenance services across Lago Vista, Cedar Park, Leander, Liberty Hill, Florence, Georgetown, Jarrell, Circleville, Hutto, Taylor, Round Rock, and North Austin."
-        ]
+          "That's why we offer on-site repair and preventative maintenance services across Lago Vista, Cedar Park, Leander, Liberty Hill, Florence, Georgetown, Jarrell, Circleville, Hutto, Taylor, Round Rock, and North Austin.",
+          "Weekend appointments only"
+        ],
+        "checked": "https://outboundrvservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5780,7 +6572,9 @@
         "roadside_quote": "We serve the entire Greater Austin metro and respond to roadside breakdowns along I-35, Highway 290, Highway 71, and surrounding roads throughout Central Texas.",
         "coverage_quotes": [
           "We serve all of Greater Austin, including Round Rock, Cedar Park, Leander, Georgetown, and the Texas Hill Country."
-        ]
+        ],
+        "checked": "https://mobilervrepairofaustin.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5806,9 +6600,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Bastrop, Cedar Creek, Elgin, Smithville, Austin, Round Rock, Cedar Park, Schulenburg, San Marcos, Lockhart and more.",
-          "By The Way Mobile RV Service offers mobile RV services and repairs in a 60 mile radius of Bastrop."
-        ]
+          "Bastrop, Cedar Creek, Elgin, Smithville, Austin, Round Rock, Cedar Park, Schulenburg, San Marcos, Lockhart and more."
+        ],
+        "checked": "https://bythewayrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5840,10 +6635,10 @@
       }
     },
     {
-      "n": "Stache Wagon Mobile RV Service",
+      "n": "T&J Mobile RV Repair (Stache Wagon)",
       "c": "Kyle, TX",
       "p": "737-265-3555",
-      "u": "https://stachewagon.com/",
+      "u": "https://tjmobilervservice.com/",
       "t": "mobile",
       "e": false,
       "r": false,
@@ -5859,40 +6654,45 @@
       "spec": "mobile RV repair",
       "evidence": {
         "phone_quote": "737-265-3555",
-        "type_quote": "At Stache Wagon Mobile RV Service, we bring expert RV repairs straight to your site - no towing, no hassle.",
+        "type_quote": "At T&J Mobile RV Repair, we bring expert RV repairs straight to your site—no towing, no hassle.",
         "emergency_quote": "After hours appointments available for emergencies even on holidays",
         "roadside_quote": null,
         "coverage_quotes": [
           "We proudly serve Hays County and areas within a 60-mile radius  -  and we’re happy to go beyond that for an additional travel fee."
-        ]
+        ],
+        "checked": "https://tjmobilervservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "1 Call RV Services, LLC",
-      "c": "Temple, TX",
-      "p": "254-727-7171",
+      "c": "Wilson County, TX",
+      "p": "830-360-6120",
       "u": "https://1callrvservices.com/",
       "t": "mobile",
       "e": false,
       "r": false,
-      "d": "Mobile RV repair and maintenance business at 9157 E FM436 Bldg J in Temple serving Bell County and beyond. It provides fast and affordable mobile repair for all types of recreational vehicles, campers, fifth wheel trailers and even horse trailers, with technicians who diagnose the problem and explain the process and cost, using high-quality parts and offering prompt service and affordable rates. Major credit cards are accepted.",
+      "d": "Mobile RV repair and maintenance business serving Wilson County and beyond. It works on all types of recreational vehicles, campers, fifth wheel trailers and horse trailers.",
       "g": [
         "mobile",
         "rv repair"
       ],
-      "base": "Temple",
+      "base": null,
       "areas": [],
-      "region": "Waco, TX",
-      "spec": "mobile RV repair",
+      "region": "San Antonio, TX",
+      "spec": null,
       "evidence": {
-        "phone_quote": "Call: 254-727-7171",
+        "phone_quote": "Call: 830-360-6120",
         "type_quote": "1 Call RV Services provides fast and affordable mobile repair and maintenance for all types of recreational vehicles, campers, 5th wheel trailers and even horse trailers.",
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "We Serve Communities Throughout Bell County & Beyond!"
-        ]
-      }
+          "We Serve Communities Throughout Wilson County & Beyond!"
+        ],
+        "checked": "https://1callrvservices.com/",
+        "audited": "2026-12-26"
+      },
+      "reg": "san-antonio"
     },
     {
       "n": "Lone Star RV Service Center",
@@ -5919,7 +6719,10 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Lone Star RV Service Center is located just 13 minutes west of I-35 on Highway 190 (I-14) at Harker Heights, TX."
-        ]
+        ],
+        "checked": "https://www.lonestarrvs.com/",
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact_us.html."
       }
     },
     {
@@ -5949,7 +6752,9 @@
         "coverage_quotes": [
           "Double T RV Service Inc. has been serving RV owners for over 20 years.",
           "Our shop is located near the Sunland Park Casino & Racetrack. Mobile service is also available."
-        ]
+        ],
+        "checked": "https://doubletrvservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -5987,7 +6792,9 @@
           "Serving El Paso, TX • Alamogordo, NM & surrounding areas",
           "Driveways, RV parks, storage lots and campgrounds across the El Paso area.",
           "Two locations covering West Texas and southern New Mexico."
-        ]
+        ],
+        "checked": "https://busybeemobilervrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -6016,7 +6823,9 @@
         "coverage_quotes": [
           "12221 Interstate 27 Canyon Dr Amarillo, TX 79119",
           "Map Us 12221 Interstate 27 Canyon Dr, Amarillo, TX 79119"
-        ]
+        ],
+        "checked": "https://www.centuryrvamarillo.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -6046,7 +6855,9 @@
         "coverage_quotes": [
           "Located in the heart of San Angelo, Texas, we serve the RV community with 50 years of combined experience and certified technicians.",
           "Monday - Friday 8:30am - 6:00pm"
-        ]
+        ],
+        "checked": "https://sanangelorvrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -6076,7 +6887,9 @@
         "coverage_quotes": [
           "I started Roamin' RV Repairs of Texas, a fully mobile RV repair service dedicated to serving the RVing community across Texas.",
           "We make it convenient for you to get the repairs you need without the hassle of towing your RV to a shop."
-        ]
+        ],
+        "checked": "https://www.roaminrvrepairstx.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -6117,10 +6930,11 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Currently serving the following locations in the Rio Grande Valley",
           "McAllen, Texas",
           "Fast & Affordable RV Repair Services For McAllen & Its Surrounding Area"
-        ]
+        ],
+        "checked": "https://rvrepairondemandtx.com/services",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -6156,7 +6970,9 @@
           "Now Serving Two Locations in Texas",
           "Rio Grande Valley:",
           "Brownsville , Harlingen, Los Fresnos, South Padre Island"
-        ]
+        ],
+        "checked": "https://calvaryrv.com/",
+        "audited": "2026-12-26"
       }
     }
   ]

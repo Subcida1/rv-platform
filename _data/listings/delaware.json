@@ -43,12 +43,20 @@
         "checked": "https://papasrvservice.com/",
         "phone_quote": "302-834-3400",
         "coverage_quotes": [
-          "Currently servicing the Top Half of Delaware, North Eastern Maryland, and Southern New Jersey ."
+          "1697",
+          "South",
+          "Dupont",
+          "Highway,",
+          "Saint",
+          "Georges,",
+          "DE,",
+          "USA"
         ],
-        "type_quote": "At Papa's RV Service, I am dedicated to providing top-notch service for all your RV needs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At Papa's RV Service, I am dedicated to providing top-notch service for all your RV needs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -76,12 +84,19 @@
         "checked": "https://thervshop.com/",
         "phone_quote": "(302) 656-5535",
         "coverage_quotes": [
-          "Our repair facility provides premium mobile RV repair services to Delaware, Pennsylvania, Maryland, and New Jersey!"
+          "3039",
+          "Bowlarama",
+          "Drive",
+          "New",
+          "Castle,",
+          "DE",
+          "19720"
         ],
-        "type_quote": "From mobile RV repair to full paint refinishing, we offer a comprehensive range of services, including A/C and appliance repair, awning and roof repair, electrical and plumbing work, generator service, suspension repair, and more.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "From mobile RV repair to full paint refinishing, we offer a comprehensive range of services, including A/C and appliance repair, awning and roof repair, electrical and plumbing work, generator service, suspension repair, and more."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -105,12 +120,18 @@
         "checked": "https://eastcoastcampers.com/service-parts/",
         "phone_quote": "302-927-0541",
         "coverage_quotes": [
-          "Our Mobile RV Medics can come to your location, and when you purchase a new RV from us, you’ll receive priority service at your site anywhere on the Eastern Shore!"
+          "35502",
+          "Parker",
+          "Road",
+          "Frankford,",
+          "DE",
+          "19945"
         ],
-        "type_quote": "At East Coast Campers and More, our team of service experts can repair and restore your RV, camper, or trailer to make your vehicle function better than ever before.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At East Coast Campers and More, our team of service experts can repair and restore your RV, camper, or trailer to make your vehicle function better than ever before."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -132,11 +153,14 @@
       "evidence": {
         "checked": "https://www.parkviewrv.com/rv-service",
         "phone_quote": "800-433-1348",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "5511 Dupont Pkwy. Smyrna, DE 19977"
+        ],
         "type_quote": "At Parkview RV Center we work hard to provide the best RV service in the area and our goal is the complete satisfaction of our customers.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -163,12 +187,18 @@
         "checked": "https://www.delmarvarvcenter.com/rv-service-dover-de",
         "phone_quote": "302-212-4299",
         "coverage_quotes": [
-          "With two Delaware locations serving customers across Delaware, Maryland, and Pennsylvania, Delmarva RV Center gives Dover-area owners a practical local option with broader support capacity."
+          "702",
+          "MILFORD-HARRINGTON",
+          "HWY",
+          "MILFORD,",
+          "DE",
+          "19963"
         ],
-        "type_quote": "Delmarva RV Center provides road-ready RV service and RV repair near Dover with factory-trained technicians, advanced diagnostics, and clear next steps.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Delmarva RV Center provides road-ready RV service and RV repair near Dover with factory-trained technicians, advanced diagnostics, and clear next steps."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -194,7 +224,11 @@
         "type_quote": "We've built our business on providing top quality RV service for many years.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "coverage_quotes": []
+        "coverage_quotes": [
+          "Clayton, DE 19938"
+        ],
+        "checked": "https://www.alexanderrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -224,7 +258,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Our Newark location proudly serves RV owners in Wilmington, DE, Middletown, DE, Elkton, MD, and throughout Northern Delaware."
-        ]
+        ],
+        "checked": "https://rvroof.com/locations/double-deuces-rv-roofing-newark/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -253,7 +289,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We provide complete service and repair for all RV types. Diagnostics, repairs, routine maintenance, warranty, and more — we identify and address common and unexpected RV maintenance needs. Contact us to set up an appointment."
-        ]
+        ],
+        "checked": "https://rv.campingworld.com/dealer/forestriver-milford-delaware/rv-service-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -325,7 +363,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We serve a 100-mile area in Castle County."
-        ]
+        ],
+        "checked": "https://hitchandtrailerpartsbear.com/",
+        "audited": "2026-12-26"
       }
     }
   ]

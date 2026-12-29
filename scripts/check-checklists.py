@@ -14,9 +14,12 @@ NEVER = {
     "motorhome": r"pin box|tongue jack|landing gear|recheck the hitch|trailer brakes",
     "tc": r"pin box|tongue jack|landing gear|recheck the hitch|front seats|air brake",
     "pm": r"towed car|car you tow|front seats|air brake|hitch|tongue jack|black tank",
+    # A step for every motorhome has to read right to a bus owner too.
+    "bus": r"pin box|tongue jack|landing gear|recheck the hitch|trailer brakes|motorhome(?!.*\bbus\b)",
 }
+BUSES = ("bus", "sb", "shuttle", "coach")
 PERSONA = [("tt", None), ("popup", None), ("fw", None), ("th", "bumper"), ("th", "fifth"), ("th", "thm"),
-           ("tc", None), ("b", None), ("c", None), ("a", None), ("pm", None)]
+           ("tc", None), ("b", None), ("c", None), ("a", None), ("pm", None)] + [(b, None) for b in ("bus", "sb", "shuttle", "coach")]
 
 
 def fits(rule, on):
@@ -83,7 +86,7 @@ def main():
             for k in keys:
                 if not any(len({shown(d, view(d, rv, kind, dict(p, **{k: c[0]}), every)[0])[0] for c in questions[k]}) > 1 for p in combos):
                     bad.append("%s: question '%s' changes nothing" % (who, k))
-            rx = NEVER.get("motorhome" if (kind == "thm" or rv in "a b c".split()) else kind or ("bumper" if rv in ("tt", "popup") else "fifth" if rv == "fw" else rv))
+            rx = NEVER.get("motorhome" if (kind == "thm" or rv in "a b c".split()) else "bus" if rv in BUSES else kind or ("bumper" if rv in ("tt", "popup") else "fifth" if rv == "fw" else rv))
             seen = {l for _, l in boxes} | {c[1] for k, cs in questions.items() if k not in ("type", "hitch") for c in cs}
             for p in combos:
                 for bg in (set(), every):

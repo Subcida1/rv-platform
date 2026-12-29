@@ -12,14 +12,14 @@ window.RV_LISTINGS_OK = [
    "norman",
    "midwest city",
    "bethany"
-  ],  "region": null,  "spec": null,  "reg": "okc-central",  "id": "biz-7f3406736c"
+  ],  "region": null,  "spec": null,  "reg": "okc-central",  "seen": "Dec 2026",  "id": "biz-7f3406736c"
  },
  {  "n": "SentryRV",  "c": "Oklahoma City, OK",  "p": "405-652-7270",  "u": "https://sentryrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Sentry RV Mobile Inspections and Service is a veteran-owned, owner-operated mobile RV operation performing repairs and NRVIA-certified inspections on site across Oklahoma. The site says it handles collision damage, complex systems repairs, diagnostics and maintenance, plus cooling and heating systems, water heaters, leaks, fresh water lines, brake checks, wheel bearings and hitch installs. It lists Oklahoma City and Norman with weekday hours and is closed weekends.",  "g": [
    "mobile tech"
   ],  "base": "oklahoma city",  "areas": [
    "oklahoma city",
    "norman"
-  ],  "region": null,  "spec": "Closed: Sat & Sun",  "reg": "okc-central",  "id": "biz-6b586df00a"
+  ],  "region": null,  "spec": "Closed: Sat & Sun",  "reg": "okc-central",  "seen": "Dec 2026",  "id": "biz-6b586df00a"
  },
  {  "n": "In His Service RV Repair",  "c": "Statewide",  "p": "405-833-8192",  "u": "https://ihsrvtech.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "In His Service RV Repair runs a mobile repair and maintenance department that travels to the customer's home, business or campsite. The site says its certified mobile technicians diagnose and repair AC units, furnaces, electrical, plumbing, water heaters, hydraulics, slides, awnings, roof leaks and leveling jacks. It states the business services RVs throughout Oklahoma and lists RVTAA and NRVTA certifications.",  "g": [
    "mobile tech"
@@ -30,11 +30,11 @@ window.RV_LISTINGS_OK = [
    "southwest-ok",
    "southeast-ok",
    "west-ok"
-  ],  "id": "biz-9b44ba031b"
+  ],  "seen": "Dec 2026",  "id": "biz-9b44ba031b"
  },
  {  "n": "Absolute Mobile RV",  "c": "Oklahoma City, OK",  "p": "405-363-0580",  "u": "https://absolutemobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Absolute Mobile RV Repair LLC is a mobile RV repair, service and maintenance company that mainly serves the greater Oklahoma City metro and is willing to travel statewide. The site lists diagnostics and inspections, plumbing, HVAC, electrical, generators and solar, hydronic heating, leveling systems, axle, suspension and brake services, appliances and LP, roof repair and replacement, awnings and slide rooms. It publishes a $3.00 per mile charge with a $50 minimum and a $150 per hour shop rate.",  "g": [
    "mobile tech"
-  ],  "base": "oklahoma city",  "areas": [],  "region": "Oklahoma",  "spec": "we are willing to travel statewide if the need arises",  "reg": "okc-central",  "id": "biz-ad2cf5cab4"
+  ],  "base": "oklahoma city",  "areas": [],  "region": "Oklahoma",  "spec": "we are willing to travel statewide if the need arises",  "reg": "okc-central",  "seen": "Dec 2026",  "id": "biz-ad2cf5cab4"
  },
  {  "n": "Precise Mobile RV Repair",  "c": "Statewide",  "p": "918-340-8869",  "u": "https://www.precisemobilervrepair.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Precise Mobile RV Repair is a family-owned mobile RV and trailer repair service that comes to the customer and performs on-site repairs day or night. The site says its RVTI-certified technicians repair appliances and awnings, leveling and stabilizers, electrical and lights, plumbing, brakes and axles, HVAC, roofing, satellite and solar, and handle winterizing and de-winterizing. It advertises same-day service and states coverage for all of Oklahoma and surrounding areas.",  "g": [
    "mobile tech",
@@ -46,7 +46,7 @@ window.RV_LISTINGS_OK = [
    "southwest-ok",
    "southeast-ok",
    "west-ok"
-  ],  "id": "biz-eebac121fb"
+  ],  "seen": "Dec 2026",  "id": "biz-eebac121fb"
  },
  {  "n": "Cavalry Mobile Services LLC",  "c": "Norman, OK",  "p": "918-694-0850",  "u": "https://cavalrymobileservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Cavalry Mobile Services LLC is a locally owned mobile RV repair company that travels to the customer's location anywhere in its Oklahoma service area. The site says it services horse trailers with living quarters, absorption refrigerators, RV AC and heat pump systems, roof repair and replacement, and pre-purchase inspections. It lists Norman, OKC, Moore and Purcell and notes that emergency availability is limited.",  "g": [
    "mobile tech"
@@ -68,7 +68,7 @@ window.RV_LISTINGS_OK = [
    "midwest city",
    "moore",
    "yukon"
-  ],  "region": null,  "spec": null,  "reg": "okc-central",  "id": "biz-aae3d853f6"
+  ],  "region": null,  "spec": null,  "reg": "okc-central",  "seen": "Dec 2026",  "id": "biz-aae3d853f6"
  },
  {  "n": "Switzer & Son Select RV Service & Sales",  "c": "Tulsa, OK",  "p": "(918) 299-3361",  "u": "https://switzerandsonservice.com/",  "t": "center",  "e": true,  "r": false,  "d": "Switzer & Son Select RV Service & Sales is a family-owned Tulsa RV repair shop with six indoor bays, sixteen powered outdoor spots and four full hook-up campsites where owners can stay while work is done. The site says the shop fixes motorhomes, fifth wheels and travel trailers and handles engine diagnostics, roof replacements, electrical problems, slide-out repairs, plumbing, collision work and custom upgrades. It advertises emergency repairs when you are stuck on the road.",  "g": [
    "service center",
@@ -82,7 +82,7 @@ window.RV_LISTINGS_OK = [
    "service center"
   ],  "base": "oklahoma city",  "areas": [
    "oklahoma city"
-  ],  "region": null,  "spec": null,  "reg": "okc-central",  "id": "biz-a4b0c2c4db"
+  ],  "region": null,  "spec": null,  "reg": "okc-central",  "seen": "Dec 2026",  "id": "biz-a4b0c2c4db"
  },
  {  "n": "Prestige RV Center",  "c": "Shawnee, OK",  "p": "(405) 275-3555",  "u": "https://www.prestigervcenter.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Prestige RV Center in Shawnee offers complete RV service and repair for all makes and models. The site says its master technicians handle repairs from roof to frame, electrical diagnosis, heating and cooling, slideouts, awnings, appliances, carpentry and annual preventative maintenance, covering travel trailers, toy haulers and fifth wheels up to Class A and C motorhomes. It honors warranty work and runs a staffed warranty department.",  "g": [
    "service center"
@@ -121,18 +121,18 @@ window.RV_LISTINGS_OK = [
    "stillwater",
    "yukon",
    "kingfisher"
-  ],  "region": null,  "spec": "We do NOT repair or service automotive or truck portions of your RV, including generators.",  "reg": "okc-central",  "id": "biz-5c8445f46a"
+  ],  "region": null,  "spec": "We do NOT repair or service automotive or truck portions of your RV, including generators.",  "reg": "okc-central",  "seen": "Dec 2026",  "id": "biz-5c8445f46a"
  },
  {  "n": "Affordable Service of Ardmore, Inc",  "c": "Ardmore, OK",  "p": "580-226-4716",  "u": "https://www.affsvc.com/about-4",  "t": "both",  "e": true,  "r": false,  "d": "Affordable Service of Ardmore, Inc is an RV mobile repair service that also runs an onsite shop for repairs, with over 20 years in the RV field. The site says it services all types of RVs including bumper pull, fifth wheel and motor homes and handles AC, furnace, electrical, slide-out, plumbing and jacks. It serves a 60 mile radius from Ardmore and offers after-hours service for an additional fee.",  "g": [
    "mobile tech",
    "service center",
    "emergency"
-  ],  "base": "ardmore",  "areas": [],  "region": "60 mile radius from Ardmore, OK",  "spec": "After Hours Service available. (Additional fee)",  "reg": "south-central-ok",  "id": "biz-897167c797"
+  ],  "base": "ardmore",  "areas": [],  "region": "60 mile radius from Ardmore, OK",  "spec": "After Hours Service available. (Additional fee)",  "reg": "south-central-ok",  "seen": "Dec 2026",  "id": "biz-897167c797"
  },
  {  "n": "RV Repair of Oklahoma, LLC",  "c": "Stratford, OK",  "p": "(405) 316-8097",  "u": "https://okrvrepair.com/",  "t": "both",  "e": false,  "r": false,  "d": "RV Repair of Oklahoma, LLC offers a fixed shop location in Stratford plus mobile services, established in Oklahoma in 2007. The site says it provides service and repair for most types of RVs whether towable, gas or diesel, including roof repair and replacement with Rhino Linings ECO, and works with extended service contracts and manufacturers. It is an authorized service center for Nexus RV.",  "g": [
    "mobile tech",
    "service center"
-  ],  "base": "stratford",  "areas": [],  "region": null,  "spec": null,  "reg": "south-central-ok",  "id": "biz-4637c4a7ed"
+  ],  "base": "stratford",  "areas": [],  "region": null,  "spec": null,  "reg": "south-central-ok",  "seen": "Dec 2026",  "id": "biz-4637c4a7ed"
  },
  {  "n": "RV Connection",  "c": "Lawton, OK",  "p": "580-248-5166",  "u": "https://www.gorvconnection.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "RV Connection is a full-service RV department in Lawton with RVDA/RVIA certified technicians and service writers, with over 30 years of experience. The site says it performs diagnostics and repairs on travel trailers, fifth wheels, toy haulers and the coach sections of horse trailers and motorhomes, plus inspections, hitch installation and fiberglass, paint, siding and roof repairs. It processes priority warranty work for Forest River, Keystone and KZ.",  "g": [
    "service center"
@@ -143,7 +143,7 @@ window.RV_LISTINGS_OK = [
  {  "n": "New Song Mobile RV Services",  "c": "McAlester, OK",  "p": "918-916-6456",  "u": "https://www.newsongrv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "New Song Mobile RV Services is a mobile RV operation run by an NRVIA-certified inspector and RVTAA-certified technician, offering mobile RV repairs, maintenance, inspections, solar consulting and installation, and generator repairs. The site says it is 100 percent mobile and will travel to the customer. It lists weekday hours with after-hours emergency service available.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": "mcalester",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-ok",  "id": "biz-80f5fb50c5"
+  ],  "base": "mcalester",  "areas": [],  "region": null,  "spec": null,  "reg": "southeast-ok",  "seen": "Dec 2026",  "id": "biz-80f5fb50c5"
  },
  {  "n": "CampInc",  "c": "McAlester, OK",  "p": "918-426-8008",  "u": "https://www.getyourcampon.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "CampInc in McAlester runs an RV service department that repairs RVs brought to its location on the George Nigh Expressway. The site says its experts are outfitted to fix any issue a customer might be having and invites owners to bring the RV by or submit a service request. Service hours are Monday to Saturday 9am to 5pm.",  "g": [
    "service center"
@@ -194,14 +194,14 @@ window.RV_LISTINGS_OK = [
    "choctaw",
    "newcastle",
    "shawnee"
-  ],  "region": null,  "spec": "Shop work is by appointment only",  "reg": "okc-central",  "id": "biz-1762028742"
+  ],  "region": null,  "spec": "Shop work is by appointment only",  "reg": "okc-central",  "seen": "Dec 2026",  "id": "biz-1762028742"
  },
  {  "n": "Bell Camper Sales",  "c": "Bartlesville, OK",  "p": "918-333-5333",  "u": "https://www.bellcampersales.com/safe-travel",  "t": "center",  "e": true,  "r": false,  "d": "Bell Camper Sales in Bartlesville runs a certified RV service department that services all camper makes and models and processes authorized warranty work for all major brands regardless of where the unit was bought. The site describes a safe haven for breakdowns on US-75: pull into the Bell RV Village campground overnight, secure a priority diagnostic spot for 7:30 AM, and get diagnosed and repaired in the morning. It says the gates are accessible for emergency arrivals.",  "g": [
    "service center",
    "emergency"
   ],  "base": "bartlesville",  "areas": [
    "bartlesville"
-  ],  "region": null,  "spec": null,  "reg": "tulsa-ne",  "id": "biz-cf695c63a5"
+  ],  "region": null,  "spec": null,  "reg": "tulsa-ne",  "seen": "Dec 2026",  "id": "biz-cf695c63a5"
  },
  {  "n": "Dixie RV Repair",  "c": "Spiro, OK",  "p": "918.564.5640",  "u": "https://www.dixiervrepair.com/about",  "t": "center",  "e": false,  "r": false,  "d": "Dixie RV Repair is owned by Andrew Stanger and began as a mobile service before transitioning into an established business headquartered in Spiro. The site says the owner has been involved in RV work for going on 12 years after working at two dealerships and a service center, and invites owners to call or email about their RV problem. It lists areas served that include Tulsa, Oklahoma City, Eufaula and Muskogee in Oklahoma.",  "g": [
    "service center"
@@ -220,11 +220,11 @@ window.RV_LISTINGS_OK = [
    "mobile tech",
    "service center",
    "emergency"
-  ],  "base": "grove",  "areas": [],  "region": "The Grand Lake, OK area",  "spec": null,  "reg": "tulsa-ne",  "id": "biz-a8be27ee9c"
+  ],  "base": "grove",  "areas": [],  "region": "The Grand Lake, OK area",  "spec": null,  "reg": "tulsa-ne",  "seen": "Dec 2026",  "id": "biz-a8be27ee9c"
  },
  {  "n": "Rob Roy RV Services",  "c": "Sulphur, OK",  "p": "580-368-0560",  "u": "http://robroyrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Rob Roy RV Services does mobile RV maintenance and repair work around the Arbuckle and Eufaula Lake regions, with service areas based in Sulphur and Crowder. The site says the owner became an RV repair technician by 2023 after six years living full time in an RV and offers a Happy Camper Club of seasonal and annual maintenance plans. It notes continued education on specialized hydronic systems, including Aqua-Hot and Oasis.",  "g": [
    "mobile tech"
-  ],  "base": "sulphur",  "areas": [],  "region": "Arbuckle & Eufaula Lake Regions",  "spec": null,  "reg": "south-central-ok",  "id": "biz-ee26f072d2"
+  ],  "base": "sulphur",  "areas": [],  "region": "Arbuckle & Eufaula Lake Regions",  "spec": null,  "reg": "south-central-ok",  "seen": "Dec 2026",  "id": "biz-ee26f072d2"
  },
  {  "n": "Up the Creek RV L.L.C",  "c": "Ponca City, OK",  "p": "(580) 749-5500",  "u": "https://upthecreekrv.godaddysites.com/",  "t": "center",  "e": false,  "r": false,  "d": "Up the Creek RV L.L.C is an RV parts and service business at 3855 West North Avenue in Ponca City. The site describes a licensed, insured, RVI certified RV tech and a vision of supplying RV parts and accessories for customers in the Ponca City area. It invites special orders with a price and availability quote.",  "g": [
    "service center"
@@ -245,7 +245,7 @@ window.RV_LISTINGS_OK = [
  {  "n": "Cabin Creek RV",  "c": "Vinita, OK",  "p": "(918) 256-8000",  "u": "https://cabincreekrv.com/",  "t": "both",  "e": false,  "r": false,  "d": "Cabin Creek RV in Vinita sells and consigns travel trailers, fifth wheel trailers, pop-up campers and motor homes and runs a mobile RV service around the Grand Lake area. The site says it also stocks RV parts and supplies and offers AGWS Extended Service Protection. It is located near Grand Lake O' the Cherokees in northeastern Oklahoma and takes after-hours appointments by request.",  "g": [
    "mobile tech",
    "service center"
-  ],  "base": "vinita",  "areas": [],  "region": "Grand Lake area",  "spec": null,  "reg": "tulsa-ne",  "id": "biz-c80e344031"
+  ],  "base": "vinita",  "areas": [],  "region": "Grand Lake area",  "spec": null,  "reg": "tulsa-ne",  "seen": "Dec 2026",  "id": "biz-c80e344031"
  },
  {  "n": "Route 66 RVs, Inc",  "c": "Claremore, OK",  "p": "918 283 7557",  "u": "https://www.route66rvs.com/rv-service/",  "t": "center",  "e": false,  "r": false,  "d": "Route 66 RVs, Inc in Claremore is an authorized RV dealer and service center that services all brands. The site says it offers complete RV parts, service and repair and lists authorized services including air conditioning and heating, roof, flooring and structural repair, plumbing and holding tanks, appliances, body work and interior repairs, electrical components, hail damage repairs, winterizing and hitch service. It employs certified technicians.",  "g": [
    "service center",
@@ -271,7 +271,7 @@ window.RV_LISTINGS_OK = [
   ],  "base": "tulsa",  "areas": [
    "tulsa",
    "sapulpa"
-  ],  "region": null,  "spec": "motorhome (excluding chassis)",  "reg": "tulsa-ne",  "id": "biz-0fb4724b1a"
+  ],  "region": null,  "spec": "motorhome (excluding chassis)",  "reg": "tulsa-ne",  "seen": "Dec 2026",  "id": "biz-0fb4724b1a"
  },
  {  "n": "RV Outlet Center",  "c": "Tulsa, OK",  "p": "(918) 407-9361",  "u": "https://www.rvoutletcenter.com/service-repair-rvs-dealership--service",  "t": "center",  "e": false,  "r": false,  "d": "RV Outlet Center operates an RV service and repairs department at its Tulsa dealership, staffed with technicians who work on motorhomes and trailers. The site says the shop has the equipment and experience to get an RV in prime shape and offers extended warranty work through CornerStone United. It states it provides quality service from its Tulsa dealership serving all of Oklahoma.",  "g": [
    "service center"
@@ -286,7 +286,7 @@ window.RV_LISTINGS_OK = [
  {  "n": "Metro Mobile RV. LLC",  "c": "Oklahoma City, OK",  "p": "1-405-474-8642",  "u": "http://www.metromobilerv.com/",  "t": "mobile",  "e": true,  "r": false,  "d": "Metro Mobile RV. LLC is an RV repair crew that comes to the customer in the OKC metro area. The site says its master RVDIA technician has over 19 years in service and 12 years of mobile RV repair experience and is factory trained in numerous RV brands and major appliance manufacturers. It lists complete system diagnostics, electrical problems, annual maintenance, pre-purchase inspections, appliance repair, wheel bearing packages and roof repair and maintenance, and publishes an emergency service line.",  "g": [
    "mobile tech",
    "emergency"
-  ],  "base": "oklahoma city",  "areas": [],  "region": "OKC METRO AREA",  "spec": null,  "reg": "okc-central",  "id": "biz-8844468bc2"
+  ],  "base": "oklahoma city",  "areas": [],  "region": "OKC METRO AREA",  "spec": null,  "reg": "okc-central",  "seen": "Dec 2026",  "id": "biz-8844468bc2"
  },
  {  "n": "Altus RV Center",  "c": "Altus, OK",  "p": "580-471-7065",  "u": "https://altusrvcenter.com/home/",  "t": "center",  "e": true,  "r": false,  "d": "Altus RV Center is an Altus RV dealer with a service department that provides maintenance, repair and upgrade services to keep an RV in peak condition. The site says Saturday service is by appointment and Sunday is closed, and offers after-hours appointments by phone. It notes the website is under construction but invites customers to contact it to learn more.",  "g": [
    "service center",
@@ -299,6 +299,6 @@ window.RV_LISTINGS_OK = [
    "mobile tech"
   ],  "base": "stillwater",  "areas": [
    "stillwater"
-  ],  "region": null,  "spec": null,  "reg": "okc-central",  "id": "biz-565f0332d3"
+  ],  "region": null,  "spec": null,  "reg": "okc-central",  "seen": "Dec 2026",  "id": "biz-565f0332d3"
  }
 ];

@@ -90,12 +90,17 @@
         "checked": "https://powersmobilerv.com/",
         "phone_quote": "402-204-3875",
         "coverage_quotes": [
-          "Omaha, Nebraska, United States"
+          "Omaha,",
+          "Nebraska,",
+          "United",
+          "States"
         ],
-        "type_quote": "We are certified to repair all major RV systems. From electrical, air conditioning, propane, water and anything else our customers may need help with. We will come to you and help you get your RV back in working order so you can get back to making memories!",
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are certified to repair all major RV systems. From electrical, air conditioning, propane, water and anything else our customers may need help with. We will come to you and help you get your RV back in working order so you can get back to making memories!"
+        },
         "emergency_quote": "After hours or emergency services are available.",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -120,15 +125,23 @@
       "spec": null,
       "evidence": {
         "checked": "https://omaharvrepair.com/",
-        "phone_quote": "402-517-0149 (4025170149)",
+        "phone_quote": "402-517-0149",
         "coverage_quotes": [
-          "We proudly serve the Omaha Metro and surrounding communities.",
-          "For more extensive repairs, we have a fully equipped shop located in Nickerson, NE, ready to handle all your RV needs."
+          "We",
+          "proudly",
+          "serve",
+          "the",
+          "Omaha",
+          "Metro",
+          "and",
+          "surrounding",
+          "communities."
         ],
-        "type_quote": "We come to your location — campsite, driveway, or storage facility.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We come to your location — campsite, driveway, or storage facility."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -160,12 +173,26 @@
         "checked": "https://www.rollingrabbitrvrepairs.com/",
         "phone_quote": "(531) 395 - 9135",
         "coverage_quotes": [
-          "Nebraska Service Areas: Omaha, La Vista, Papillion, Bellevue, Plattsmouth, Gretna, Millard, Elkhorn, and Ashland."
+          "We",
+          "proudly",
+          "serve",
+          "Omaha,",
+          "Council",
+          "Bluffs,",
+          "Papillion,",
+          "Gretna,",
+          "Bellevue,",
+          "Elkhorn,",
+          "Gretna,",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "Need a small repair while we're there? We handle common maintenance items like vent covers, roof vents, faucets, toilets, marker lights, water pumps, and other routine one-visit repairs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Need a small repair while we're there? We handle common maintenance items like vent covers, roof vents, faucets, toilets, marker lights, water pumps, and other routine one-visit repairs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -188,15 +215,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://floydsrvservice.com/",
-        "phone_quote": "531-800-2873 (+1-531-800-2873)",
+        "phone_quote": "531-800-2873",
         "coverage_quotes": [
-          "594 S. 17th St.",
-          "Blair, NE 68008"
+          "594",
+          "S.",
+          "17th",
+          "St.",
+          "Blair,",
+          "NE",
+          "68008"
         ],
-        "type_quote": "Certified RV technician providing professional diagnostics, repairs, and inspections — delivered on-site with precision and integrity.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Certified RV technician providing professional diagnostics, repairs, and inspections — delivered on-site with precision and integrity."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -219,14 +252,32 @@
       "spec": null,
       "evidence": {
         "checked": "https://sunriservsolar.com/",
-        "phone_quote": "(308) 520-1562 (3085201562)",
+        "phone_quote": "(308) 520-1562",
         "coverage_quotes": [
-          "We are a fully mobile RV repair service based in North Platte, Nebraska, proudly serving the surrounding areas."
+          "We",
+          "are",
+          "a",
+          "fully",
+          "mobile",
+          "RV",
+          "repair",
+          "service",
+          "based",
+          "in",
+          "North",
+          "Platte,",
+          "Nebraska,",
+          "proudly",
+          "serving",
+          "the",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "From appliance repairs and minor roof fixes to electrical and plumbing work, we come to you with the tools, parts, and expertise to get you back on the road quickly and safely.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "From appliance repairs and minor roof fixes to electrical and plumbing work, we come to you with the tools, parts, and expertise to get you back on the road quickly and safely."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -468,12 +519,24 @@
         "checked": "https://www.rveng.org/",
         "phone_quote": "308-224-1006",
         "coverage_quotes": [
-          "We are located at 1049 keystone-roscoe RD Ogallala NE If you are having trouble finding our shop just give us a call, and we will guide you to our location +1-308-224-1006"
+          "RV",
+          "Service",
+          "and",
+          "repair",
+          "at",
+          "lake",
+          "McConaughy",
+          "just",
+          "north",
+          "of",
+          "Ogallala,",
+          "NE."
         ],
-        "type_quote": "Our technicians have over 5 years of experience fixing all types of Rv's and campers We provide both mobile and shop based repairs",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our technicians have over 5 years of experience fixing all types of Rv's and campers We provide both mobile and shop based repairs"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -494,14 +557,19 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.smtrv.com/",
-        "phone_quote": "CALL or TEXT 402-417-6415",
+        "phone_quote": "402-417-6415",
         "coverage_quotes": [
-          "We primarily service Southeast Nebraska. SMT Mobile RV can diagnose, repair and service most of your RV needs right where your RV is located."
+          "We",
+          "primarily",
+          "service",
+          "Southeast",
+          "Nebraska."
         ],
-        "type_quote": "I am a professional RVTAA Certified RV Technician based in Southeast Nebraska. I offer expert mobile RV repair, top-notch maintenance and comprehensive services. I come to your location to efficiently repair your camper and get you back on the road quickly.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "I am a professional RVTAA Certified RV Technician based in Southeast Nebraska. I offer expert mobile RV repair, top-notch maintenance and comprehensive services. I come to your location to efficiently repair your camper and get you back on the road quickly."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "lincoln-ne"
     },
@@ -523,14 +591,23 @@
       "spec": null,
       "evidence": {
         "checked": "https://24hrrv.com/",
-        "phone_quote": "888-855-2465 (8888552465)",
+        "phone_quote": "888-855-2465",
         "coverage_quotes": [
-          "Our service area covers central-eastern Nebraska and surrounding areas"
+          "Our",
+          "service",
+          "area",
+          "spans",
+          "central-eastern",
+          "Nebraska",
+          "and",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "At 24 Hour RV, our goal is to provide convenient and reliable repair services right at your doorstep.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At 24 Hour RV, our goal is to provide convenient and reliable repair services right at your doorstep."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "central-ne"
     },
@@ -559,7 +636,9 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "Fair posted prices on every RV. Kearney, Nebraska."
-        ]
+        ],
+        "checked": "https://www.masonrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -587,14 +666,11 @@
       "spec": "certified RV and trailer repair",
       "evidence": {
         "phone_quote": "402-371-1818",
-        "type_quote": "We take pride in operating two of the largest service facilities in the Yankton, SD and Norfolk, NE areas, featuring certified RV and trailer repair technicians with extensive education and industry experience.",
+        "type_quote": null,
         "emergency_quote": null,
-        "roadside_quote": "Winterizations, spring dewinterizations, inspection and repairs of the following: electrical systems, chassis/tire repair, water systems, appliance repair, slide out service, warranty repair, and more.",
-        "coverage_quotes": [
-          "Located in Norfolk, Nebraska",
-          "Red 10 RV is conveniently located near the areas of O'Neill, Columbus, Sioux City, and Yankton.",
-          "Do you need your RV serviced? We provide both on-site RV Service as well as a Mobile RV Service where we come to you!"
-        ]
+        "roadside_quote": null,
+        "coverage_quotes": [],
+        "checked": "https://www.midwestcampers.com/red-ten"
       }
     },
     {
@@ -646,13 +722,16 @@
       "region": "Grand Island, NE",
       "spec": null,
       "evidence": {
-        "phone_quote": "B: (308)384-8514",
+        "phone_quote": "(308)384-8514",
         "type_quote": "With over 40 years of experience, we specialize in RV repair and maintenance, offering a wide range of services and products to keep your investment in top shape.",
         "emergency_quote": null,
         "roadside_quote": "Hitch and Trailer Services: Installation and repair of hitches, along with axle, brake, and wheel inspections.",
         "coverage_quotes": [
-          "Bob Stahla Homes 4030 E Us Hwy 30 Grand Island, NE 68801"
-        ]
+          "Bob Stahla Homes: Your Trusted RV Repair and Maintenance Experts Welcome to Bob Stahla Homes, your one-stop-shop for all your recreational vehicle needs in Grand Island, NE."
+        ],
+        "checked": "https://www.bobstahlahomes.net/rv-sales--service.html",
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact.html."
       }
     },
     {

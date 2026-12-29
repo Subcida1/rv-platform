@@ -6,14 +6,14 @@ window.RV_LISTINGS_SD = [
    "mobile rv technician"
   ],  "base": "rapid city",  "areas": [
    "rapid city"
-  ],  "region": "Black Hills",  "spec": "All Systems Except Truma & AquaHot",  "reg": "black-hills-sd",  "id": "biz-9e83794660"
+  ],  "region": "Black Hills",  "spec": "In Lake Havasu City and Parker, Arizona, now. Ask about South Dakota dates when you call. All Systems Except Truma & AquaHot",  "reg": "black-hills-sd",  "seen": "Dec 2026",  "id": "biz-9e83794660"
  },
  {  "n": "West River RV Services",  "c": "Black Hawk, SD",  "p": "605-863-2735",  "u": "https://westriverrvservices.com/",  "t": "both",  "e": false,  "r": false,  "d": "West River RV Services is an RV repair and service business at 7655 Black Hawk Rd in Black Hawk, South Dakota. It describes over 13 years of experience repairing campers and handles roofing, appliance repair, solar, plumbing, electrical and body repair as well as winterizations. It also offers mobile service and takes on hail damage estimates.",  "g": [
    "rv service center",
    "mobile rv technician"
   ],  "base": "black hawk",  "areas": [
    "black hawk"
-  ],  "region": null,  "spec": null,  "reg": "black-hills-sd",  "id": "biz-6e3b4e0856"
+  ],  "region": null,  "spec": null,  "reg": "black-hills-sd",  "seen": "Dec 2026",  "id": "biz-6e3b4e0856"
  },
  {  "n": "Miles Mobile RV Service",  "c": "Rapid City, SD",  "p": "605-391-8840",  "u": "https://milesmobilervservice.com/camper-slide-out-repair/",  "t": "mobile",  "e": false,  "r": false,  "d": "Miles Mobile RV Service provides professional mobile RV and camper repair throughout South Dakota, based in Rapid City. It advertises on-site service to motorhomes, travel trailers and campers so owners can stay at their campsite while repairs are completed. It lists coverage across the Black Hills including Deadwood, Sturgis, Spearfish, Hill City, Rapid City and Wall.",  "g": [
    "mobile rv technician"
@@ -24,11 +24,11 @@ window.RV_LISTINGS_SD = [
    "spearfish",
    "hill city",
    "wall"
-  ],  "region": "Black Hills",  "spec": null,  "reg": "black-hills-sd",  "id": "biz-00f928f2bf"
+  ],  "region": "Black Hills",  "spec": null,  "reg": "black-hills-sd",  "seen": "Dec 2026",  "id": "biz-00f928f2bf"
  },
  {  "n": "Marty's Mobile RV Repair",  "c": "Black Hills, SD",  "p": "(605) 858-5168",  "u": "https://www.martysmobilervrepair.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Marty's Mobile RV Repair is a mobile RV service that travels to customers across the Black Hills of South Dakota. It performs annual maintenance and repairs to stoves and ovens, refrigerators, water heaters, BAL and Schwintek slides, air conditioners, vents and skylights, heaters and furnaces and plumbing, plus winterization. It describes itself as a certified RV technician business that is licensed and insured and veteran owned and operated.",  "g": [
    "mobile rv technician"
-  ],  "base": null,  "areas": [],  "region": "Black Hills",  "spec": null,  "reg": "black-hills-sd",  "id": "biz-16104f0761"
+  ],  "base": null,  "areas": [],  "region": "Black Hills",  "spec": null,  "reg": "black-hills-sd",  "seen": "Dec 2026",  "id": "biz-16104f0761"
  },
  {  "n": "Black Hills RV Service",  "c": "Rapid City, SD",  "p": "(605) 342-7304",  "u": "https://www.blackhillsrvservice.com/",  "t": "both",  "e": false,  "r": false,  "d": "Black Hills RV Service is a family-owned RV dealer and repair business in Rapid City, South Dakota, with more than 16 years of experience. Its certified technicians handle roof, electrical, plumbing and appliance repair plus A/C and furnace service and winterization. The site also lists pre-owned RVs, trade-ins and consignment.",  "g": [
    "rv service center"
@@ -48,7 +48,7 @@ window.RV_LISTINGS_SD = [
    "wall",
    "deadwood",
    "spearfish"
-  ],  "region": "Black Hills",  "spec": "SUMMER - South Dakota; WINTER - North Carolina (Raleigh area).",  "reg": "black-hills-sd",  "id": "biz-d96e2e7627"
+  ],  "region": "Black Hills",  "spec": "SUMMER - South Dakota; WINTER - North Carolina (Raleigh area).",  "reg": "black-hills-sd",  "seen": "Dec 2026",  "id": "biz-d96e2e7627"
  },
  {  "n": "Progress RV",  "c": "Belle Fourche, SD",  "p": "605.723.1132",  "u": "https://www.progressrv.com/",  "t": "center",  "e": false,  "r": false,  "d": "Progress RV is an RV, horse trailer and utility trailer repair shop at 18731 US Hwy 85 in Belle Fourche, South Dakota. It describes itself as RV repair specialists doing structural repairs, complete overhauls and modernizations, and works on Class A, B and C motorhomes. It is an authorized repair and service center for Dometic, Norcold, Winegard, King, Lippert and Lakota Trailer Corporation and services Cummins-Onan, ECI Fuel Systems and Renogy systems.",  "g": [
    "rv service center",
@@ -61,7 +61,7 @@ window.RV_LISTINGS_SD = [
    "mobile rv technician"
   ],  "base": "hill city",  "areas": [
    "hill city"
-  ],  "region": "Black Hills",  "spec": "Summer: Serving the Black Hills and surrounding areas. Winter: Serving North Central Texas from the Metroplex to Waco.",  "reg": "black-hills-sd",  "id": "biz-1d10925806"
+  ],  "region": "Black Hills",  "spec": "Summer: Serving the Black Hills and surrounding areas. Winter: Serving North Central Texas from the Metroplex to Waco.",  "reg": "black-hills-sd",  "seen": "Dec 2026",  "id": "biz-1d10925806"
  },
  {  "n": "B&B RV Storage & Service, LLC",  "c": "Flandreau, SD",  "p": "605-864-6258",  "u": "https://bbrv.services/",  "t": "center",  "e": false,  "r": false,  "d": "B&B RV Storage & Service, LLC is an RV service and repair business at 609 Sutton St in Flandreau, South Dakota, between Sioux Falls and Brookings. It services campers and trailers with a certified technician who spent over 14 years in RV service at the former Spader's RV in Sioux Falls. It also offers storage for RVs, boats and other recreational vehicles up to 46 feet long.",  "g": [
    "rv service center"
@@ -73,52 +73,44 @@ window.RV_LISTINGS_SD = [
    "mobile rv technician"
   ],  "base": "spearfish",  "areas": [
    "spearfish"
-  ],  "region": "Black Hills",  "spec": "We are currently traveling to our winter location and will begin serving the Tucson, Arizona area beginning December 5, 2026.",  "reg": "black-hills-sd",  "id": "biz-d5ed14a562"
+  ],  "region": "Black Hills",  "spec": "In Tucson, Arizona, December 1 to March 31. Ask about Spearfish dates when you call.",  "reg": "black-hills-sd",  "seen": "Dec 2026",  "id": "biz-d5ed14a562"
  },
  {  "n": "GK RV Service and Repair",  "c": "Custer, SD",  "p": "(224) 944 4418",  "u": "https://gkrvservice.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "GK RV Service and Repair is a mobile RV service and repair business based in Custer and serving the Black Hills of South Dakota. It comes to the customer and handles battery and converter replacements, plumbing, brakes and wheel bearings, winterizing, upgrades, propane and water leak testing and predelivery inspections. It also does maintenance such as wheel bearing repacking, water heater flushing and brake checks.",  "g": [
    "mobile rv technician"
   ],  "base": "custer",  "areas": [
    "custer"
-  ],  "region": "Black Hills",  "spec": null,  "reg": "black-hills-sd",  "id": "biz-dc24972d4a"
+  ],  "region": "Black Hills",  "spec": null,  "reg": "black-hills-sd",  "seen": "Dec 2026",  "id": "biz-dc24972d4a"
  },
  {  "n": "Chad's Mobile RV Services",  "c": "Lead, SD",  "p": "(605) 228-3760",  "u": "https://chadsmobilervservices.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Chad's Mobile RV Services is a mobile RV maintenance and repair business whose technician is certified by the National RV Training Academy. It currently provides services to Lead, South Dakota and the Northern Black Hills area. Customers book RV service and reach the technician by phone.",  "g": [
    "mobile rv technician"
   ],  "base": "lead",  "areas": [
    "lead"
-  ],  "region": "Northern Black Hills",  "spec": null,  "reg": "black-hills-sd",  "id": "biz-632f5d827e"
+  ],  "region": "Northern Black Hills",  "spec": null,  "reg": "black-hills-sd",  "seen": "Dec 2026",  "id": "biz-632f5d827e"
  },
  {  "n": "Don's Mobile RV Repair, LLC",  "c": "Yankton, SD",  "p": "605-660-8135",  "u": "https://donsmobilerv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Don's Mobile RV Repair, LLC provides mobile RV repair services for campers in and around the Yankton, South Dakota area. It handles electrical and plumbing repairs as well as appliance, slide-out and roof repairs, and most services can be provided while the customer is camping. The business is veteran owned and operated.",  "g": [
    "mobile rv technician"
   ],  "base": "yankton",  "areas": [
    "yankton"
-  ],  "region": null,  "spec": null,  "reg": "east-river-sd",  "id": "biz-7bcb0c2e1c"
+  ],  "region": null,  "spec": null,  "reg": "east-river-sd",  "seen": "Dec 2026",  "id": "biz-7bcb0c2e1c"
  },
  {  "n": "Gavins Point Recreational Center",  "c": "Yankton, SD",  "p": "605-689-3333",  "u": "https://www.midwestcampers.com/mobile-rv-service",  "t": "both",  "e": false,  "r": true,  "d": "Gavins Point Recreational Center is an RV and trailer dealer in Yankton, South Dakota with a service facility and two mobile RV service units driven by certified mobile RV technicians. Its technicians inspect and repair electrical systems, chassis and tire, water systems, appliances, slide outs and warranty work, and can be dispatched to a home, storage lot or campsite. Customers can also bring their camper into the service facility at 3311 Debra Blvd in Yankton.",  "g": [
    "rv service center",
    "chassis/engine repair"
   ],  "base": "yankton",  "areas": [
    "yankton"
-  ],  "region": null,  "spec": null,  "reg": "east-river-sd",  "id": "biz-4984bcae7c"
+  ],  "region": null,  "spec": null,  "reg": "east-river-sd",  "seen": "Dec 2026",  "id": "biz-4984bcae7c"
  },
  {  "n": "RV Mobile Doc",  "c": "Rapid City, SD",  "p": "910-998-3600",  "u": "https://rvmobiledoc.com/contact/",  "t": "mobile",  "e": false,  "r": false,  "d": "RV Mobile Doc is a mobile RV maintenance and repair service based at 23756 Arena Drive in Rapid City, South Dakota. It brings its expertise directly to the customer and offers routine maintenance and emergency repairs. Its site describes a team of certified and experienced technicians serving the South Dakota RV community.",  "g": [
    "mobile rv technician"
   ],  "base": "rapid city",  "areas": [
    "rapid city"
-  ],  "region": null,  "spec": null,  "reg": "black-hills-sd",  "id": "biz-3e449fe943"
- },
- {  "n": "Freedomtek Mobile RV Services",  "c": "Statewide",  "p": "605-646-3225",  "u": "https://freedomtekrv.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Freedomtek Mobile RV Services is a mobile RV repair business that brings repairs and maintenance directly to the customer at their location, so the RV does not have to be relocated. It describes certified professional RV repair services and handles repairs, services, upgrades and replacements on RV equipment including propane systems, plumbing and pumps, roof repair and sealing and tank cleaning. Booking is by phone, text or the website contact page, and it says it can typically reach an RV within a day or two.",  "g": [
-   "mobile rv technician"
-  ],  "base": null,  "areas": [],  "region": null,  "spec": null,  "reg": [
-   "black-hills-sd",
-   "east-river-sd",
-   "central-sd"
-  ],  "id": "biz-3db3e46cb2"
+  ],  "region": null,  "spec": null,  "reg": "black-hills-sd",  "seen": "Dec 2026",  "id": "biz-3e449fe943"
  },
  {  "n": "Anywhere RV Repair & Inspection LLC",  "c": "Rapid City, SD",  "p": "(605) 877-5004",  "u": "https://www.anywhererv.net/about",  "t": "mobile",  "e": false,  "r": false,  "d": "Anywhere RV Repair & Inspection LLC is a mobile RV repair and inspection business run by owner Dan (Danno) Rezac, an RVTAA Certified RV Technician and NRVIA Certified RV Inspector. It offers RV repair and maintenance services and travels to the customer. The owner attended the National RV Training Academy for certification in RV repair and inspection in 2020.",  "g": [
    "mobile rv technician"
   ],  "base": "rapid city",  "areas": [
    "rapid city"
-  ],  "region": null,  "spec": null,  "reg": "black-hills-sd",  "id": "biz-031a6c0096"
+  ],  "region": null,  "spec": "The site names both Rapid City and Mesa, Arizona. Ask where they are when you call.",  "reg": "black-hills-sd",  "seen": "Dec 2026",  "id": "biz-031a6c0096"
  },
  {  "n": "Jerry's Camper & RV Center",  "c": "Lennox, SD",  "p": "(605) 647-4142",  "u": "https://www.jerrysrvs.com/rv-service",  "t": "center",  "e": false,  "r": false,  "d": "Jerry's Camper & RV Center is an RV dealer with a service department in Lennox, South Dakota, serving the state since 1979. Its factory-trained and certified technicians provide routine maintenance, inspections, major repairs and warranty work for motorhomes and trailers. It uses manufacturer-approved parts and offers transparent estimates and up-front pricing.",  "g": [
    "rv service center"
@@ -160,7 +152,7 @@ window.RV_LISTINGS_SD = [
    "mobile rv technician"
   ],  "base": "pierre",  "areas": [
    "pierre"
-  ],  "region": null,  "spec": null,  "reg": "central-sd",  "id": "biz-b2590e3e0e"
+  ],  "region": null,  "spec": null,  "reg": "central-sd",  "seen": "Dec 2026",  "id": "biz-b2590e3e0e"
  },
  {  "n": "Boxy's Paint & Body, Inc.",  "c": "Sioux Falls, SD",  "p": "(605) 543-5568",  "u": "https://boxys.net/specialty-vehicle-repair/",  "t": "center",  "e": false,  "r": false,  "d": "Boxy's Paint & Body, Inc. is a body shop at 25731 Cottonwood Ave in Sioux Falls, South Dakota, serving the area since 1989. It handles complete RV and camper body restoration including aluminum and fiberglass sidewall repair and replacement, roof damage from hail, tree impact and weather, custom color matching for factory RV paint schemes and decal replacement. It also assists with insurance claims for storm-damaged RVs.",  "g": [
    "rv body shop",
@@ -206,7 +198,7 @@ window.RV_LISTINGS_SD = [
    "chassis/engine repair"
   ],  "base": "brookings",  "areas": [
    "brookings"
-  ],  "region": null,  "spec": null,  "reg": "east-river-sd",  "id": "biz-cc3ad84f48"
+  ],  "region": null,  "spec": null,  "reg": "east-river-sd",  "seen": "Dec 2026",  "id": "biz-cc3ad84f48"
  },
  {  "n": "Kustomz Truck & Auto",  "c": "Rapid City, SD",  "p": "605-787-4179",  "u": "https://www.kustomztruckandauto.com/",  "t": "center",  "e": false,  "r": false,  "d": "Kustomz Truck & Auto is a locally owned body shop at 2660 Haines Avenue in Rapid City, South Dakota. Under its Marine & RV Services it lists gel coat, fiberglass and aluminum repair, and RV exterior repair and paint. It does body work on RVs and campers alongside cars, trucks and boats, and is a PPG Certified Collision Repair shop.",  "g": [
    "rv body shop",

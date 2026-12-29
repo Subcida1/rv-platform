@@ -57,6 +57,11 @@
      "motorhome bigmotor wheels road"
     ],
     [
+     "bus",
+     "Converted bus (skoolie, shuttle or coach)",
+     "bus motorhome bigmotor wheels road"
+    ],
+    [
      "pm",
      "Park model",
      "pm"
@@ -99,7 +104,7 @@
      "cassette",
      "Cassette or portable",
      "",
-     "tt popup tc b c"
+     "tt popup tc b c bus"
     ],
     [
      "composting",
@@ -109,7 +114,7 @@
      "notoilet",
      "None",
      "",
-     "tt popup tc b"
+     "tt popup tc b bus"
     ]
    ],
    "when": [
@@ -141,17 +146,17 @@
   [
    "tankpads",
    "Tank heating pads",
-   "tt fw th tc b c a"
+   "tt fw th tc b c a bus"
   ],
   [
    "truma",
    "Truma Combi heater",
-   "tt popup tc b c th a"
+   "tt popup tc b c th a bus"
   ],
   [
    "hydronic",
    "Hydronic heat (Alde, Aqua-Hot)",
-   "tt fw tc b c a"
+   "tt fw tc b c a bus"
   ],
   [
    "absorption",
@@ -175,6 +180,16 @@
    "canvas",
    "Pop-up roof",
    "tc b"
+  ],
+  [
+   "woodstove",
+   "Wood stove",
+   "bus"
+  ],
+  [
+   "dieselheat",
+   "Diesel air heater",
+   "bus"
   ]
  ],
  "gear": [
@@ -209,7 +224,8 @@
     "th",
     "c",
     "a",
-    "pm"
+    "pm",
+    "bus"
    ]
   },
   {
@@ -229,7 +245,17 @@
    "steps": [
     {
      "id": "limits",
-     "text": "Read the cold weather limits in your manual. A four-season label is not proof"
+     "text": "Read the cold weather limits in your manual. A four-season label is not proof",
+     "when": [
+      "!bus"
+     ]
+    },
+    {
+     "id": "limitsbus",
+     "text": "A bus has no cold weather rating. Check the limits in each appliance's manual, and find every pipe or tank with no heat around it",
+     "when": [
+      "bus"
+     ]
     },
     {
      "id": "alarms",
@@ -307,6 +333,20 @@
      "link": [
       "guides/rv-heating-off-grid",
       "Heating off grid"
+     ]
+    },
+    {
+     "id": "woodstove",
+     "text": "Wood stove: never leave it burning unattended, and never run it without working smoke and CO alarms. Inspect and clean the flue pipe regularly",
+     "when": [
+      "woodstove"
+     ]
+    },
+    {
+     "id": "dieselheat",
+     "text": "Diesel air heater: never run it in a closed garage or building, and switch it off before you refuel",
+     "when": [
+      "dieselheat"
      ]
     },
     {
@@ -435,7 +475,8 @@
       "th",
       "c",
       "a",
-      "pm"
+      "pm",
+      "bus"
      ]
     },
     {
@@ -447,7 +488,8 @@
       "th",
       "c",
       "a",
-      "pm"
+      "pm",
+      "bus"
      ]
     },
     {
@@ -584,7 +626,8 @@
     "popup",
     "tc",
     "c",
-    "a"
+    "a",
+    "bus"
    ]
   },
   {

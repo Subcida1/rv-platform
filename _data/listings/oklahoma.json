@@ -80,13 +80,25 @@
         "checked": "https://www.okcmobilervrepair.com/",
         "phone_quote": "405-719-2703",
         "coverage_quotes": [
-          "Whether you're parked along I-35, I-40, or I-44, or set up at a campground in Edmond, Norman, or Midwest City, we come to you.",
-          "Our service area includes Moore, Edmond, Norman, Midwest City, Bethany, and more"
+          "Our",
+          "service",
+          "area",
+          "includes",
+          "Moore,",
+          "Edmond,",
+          "Norman,",
+          "Midwest",
+          "City,",
+          "Bethany,",
+          "and",
+          "more"
         ],
-        "type_quote": "We diagnose and repair AC systems, electrical faults, plumbing leaks, slide-outs, roof seals, gas systems, and more on-site, with no towing required.",
-        "emergency_quote": "we offer emergency mobile RV repair across the Greater Oklahoma City area for urgent breakdowns and unexpected failures",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We diagnose and repair AC systems, electrical faults, plumbing leaks, slide-outs, roof seals, gas systems, and more on-site, with no towing required."
+        },
+        "emergency_quote": "we offer emergency mobile RV repair across the Greater Oklahoma City area",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -112,12 +124,23 @@
         "checked": "https://sentryrv.com/",
         "phone_quote": "405-652-7270",
         "coverage_quotes": [
-          "Repairs-performed on-site across Oklahoma"
+          "Veteran-owned,",
+          "owner-operated",
+          "mobile",
+          "RV",
+          "inspections",
+          "and",
+          "repairs",
+          "performed",
+          "on-site",
+          "across",
+          "Oklahoma."
         ],
-        "type_quote": "From collision damage to complex systems repairs, we handle it all.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "From collision damage to complex systems repairs, we handle it all."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -140,12 +163,30 @@
         "checked": "https://ihsrvtech.com/",
         "phone_quote": "405-833-8192",
         "coverage_quotes": [
-          "We are proudly repairing and maintaining RV’s throughout Oklahoma!"
+          "In",
+          "His",
+          "Service",
+          "RV",
+          "Repair",
+          "is",
+          "proud",
+          "to",
+          "service",
+          "and",
+          "maintain",
+          "RV’s",
+          "across",
+          "the",
+          "great",
+          "state",
+          "of",
+          "Oklahoma!"
         ],
-        "type_quote": "Our Certified Mobile RV Technicians can help you with the following RV issues and more – Awnings, Water line or pump issues, battery failure, roof leaks, hydraulic leveling jacks, slide-outs, air conditioning units, RV refrigerators, furnaces, water heaters, electronic, and electrical issues.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our Certified Mobile RV Technicians can help you with the following RV issues and more – Awnings, Water line or pump issues, battery failure, roof leaks, hydraulic leveling jacks, slide-outs, air conditioning units, RV refrigerators, furnaces, water heaters, electronic, and electrical issues."
+        },
+        "audited": "2026-12-26"
       },
       "reg": [
         "okc-central",
@@ -174,14 +215,33 @@
       "spec": "we are willing to travel statewide if the need arises",
       "evidence": {
         "checked": "https://absolutemobilerv.com/",
-        "phone_quote": "Call Us 405-363-0580",
+        "phone_quote": "405-363-0580",
         "coverage_quotes": [
-          "serving mainly the greater Oklahoma City Metro area"
+          "serving",
+          "mainly",
+          "the",
+          "greater",
+          "Oklahoma",
+          "City",
+          "Metro",
+          "area,",
+          "however",
+          "we",
+          "are",
+          "willing",
+          "to",
+          "travel",
+          "statewide",
+          "if",
+          "the",
+          "need",
+          "arises."
         ],
-        "type_quote": "We service all types of RVs and the systems that make them function properly.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We service all types of RVs and the systems that make them function properly."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -205,12 +265,26 @@
         "checked": "https://www.precisemobilervrepair.com/",
         "phone_quote": "918-340-8869",
         "coverage_quotes": [
-          "Providing Fast, Professional and Reliable service to all of Oklahoma and surrounding areas."
+          "Providing",
+          "Fast,",
+          "Professional",
+          "and",
+          "Reliable",
+          "service",
+          "to",
+          "all",
+          "of",
+          "Oklahoma",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "PRECISE MOBILE RV REPAIR is a family owned and operated mobile RV & trailer repair service.",
-        "emergency_quote": "We come to you and provide on-site repairs day or night!",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "PRECISE MOBILE RV REPAIR is a family owned and operated mobile RV & trailer repair service."
+        },
+        "emergency_quote": "emergency",
+        "audited": "2026-12-26"
       },
       "reg": [
         "okc-central",
@@ -281,14 +355,29 @@
       "spec": null,
       "evidence": {
         "checked": "https://brandonmobilervrepair.com/",
-        "phone_quote": null,
+        "phone_quote": "(405) 436 4469",
         "coverage_quotes": [
-          "Brandon Mobile RV Repair is the go-to destination for all your RV repair needs in Blanchard OK, OKC Metro and beyond."
+          "Brandon",
+          "Mobile",
+          "RV",
+          "Repair",
+          "LLC",
+          "is",
+          "proud",
+          "to",
+          "serve",
+          "Blanchard,",
+          "OK,",
+          "and",
+          "the",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "Brandon Mobile RV Repair LLC specializes in mobile RV repair services.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Brandon Mobile RV Repair LLC specializes in mobile RV repair services."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -344,11 +433,14 @@
       "evidence": {
         "checked": "https://www.aaarvcollisionandservice.com/",
         "phone_quote": "Call (405) 634-1429",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "10519 S. Sunnylane, Oklahoma City, OK 73160"
+        ],
         "type_quote": "Collision repair, service, and restoration.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -430,12 +522,22 @@
         "checked": "https://hotr-rv.com/",
         "phone_quote": "405-816-7985",
         "coverage_quotes": [
-          "oklahoma city, Tulsa, shawnee, ardmore, lawton, turner falls, bethany, bristow, broken arrow, chandler, chickasha, choctaw, del city, denison, edmond, el reno, guthrie, harrah, jones, langston, kingston, mcloud, midwest city, moore, mustang, newcastle, nichols hills, nicoma park, noble, norman, piedmont, purcell, spencer, tuttle, the village, warr acres, yukon, stillwater, kingfisher"
+          "Currently",
+          "servicing",
+          "the",
+          "Oklahoma",
+          "City",
+          "Metro,",
+          "and",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "Home On The Road RV Services offers On-Site Mobile RV Repair and maintenance both in Emergency situations and for scheduled maintenance or upgrades.",
-        "emergency_quote": "Home On The Road RV Services offers On-Site Mobile RV Repair and maintenance both in Emergency situations",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Home On The Road RV Services offers On-Site Mobile RV Repair and maintenance both in Emergency situations and for scheduled maintenance or upgrades."
+        },
+        "emergency_quote": "both in Emergency situations",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -458,14 +560,25 @@
       "spec": "After Hours Service available. (Additional fee)",
       "evidence": {
         "checked": "https://www.affsvc.com/about-4",
-        "phone_quote": "580-226-4716 office",
+        "phone_quote": "580-226-4716",
         "coverage_quotes": [
-          "We serve a 60 mile radius from Ardmore, OK."
+          "We",
+          "serve",
+          "a",
+          "60",
+          "mile",
+          "radius",
+          "from",
+          "Ardmore,",
+          "OK."
         ],
-        "type_quote": "Affordable Service of Ardmore, Inc is a RV mobile repair service and at our location we have an onsite shop to do repairs.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Affordable Service of Ardmore, Inc is a RV mobile repair service and at our location we have an onsite shop to do repairs.",
+          "roadside_quote": "We can also provide emergency roadside services on most situations."
+        },
         "emergency_quote": "We can also provide emergency roadside services on most situations.",
-        "roadside_quote": "We can also provide emergency roadside services on most situations.",
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -489,12 +602,20 @@
         "checked": "https://okrvrepair.com/",
         "phone_quote": "(405) 316-8097",
         "coverage_quotes": [
-          "We provide service and repair for most types of RV's, whether towable, gas or diesel."
+          "49920",
+          "E",
+          "County",
+          "Road",
+          "1610",
+          "Stratford,",
+          "OK",
+          "74872"
         ],
-        "type_quote": "We offer a fixed shop location as well as mobile services to cover your service needs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer a fixed shop location as well as mobile services to cover your service needs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -548,12 +669,14 @@
         "checked": "https://www.newsongrv.com/",
         "phone_quote": "918-916-6456",
         "coverage_quotes": [
-          "We are 100% mobile and will travel to you."
+          "McAlester"
         ],
-        "type_quote": "New Song Mobile RV Services is a provider of mobile RV repairs, RV maintenance and services, RV inspection services, solar consulting, solar installation, generator repairs and services, and more.",
+        "licence": null,
+        "earlier": {
+          "type_quote": "New Song Mobile RV Services is a provider of mobile RV repairs, RV maintenance and services, RV inspection services, solar consulting, solar installation, generator repairs and services, and more."
+        },
         "emergency_quote": "After Hours: Emergency Service Available",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -671,12 +794,27 @@
         "checked": "https://alliancervrepair.com/",
         "phone_quote": "(405) 724-6195",
         "coverage_quotes": [
-          "Fast, professional RV repair in Stillwater, Perkins, Glencoe, Ripley, Morrison, Guthrie and Payne County."
+          "Fast,",
+          "professional",
+          "RV",
+          "repair",
+          "in",
+          "Stillwater,",
+          "Perkins,",
+          "Glencoe,",
+          "Ripley,",
+          "Morrison,",
+          "Guthrie",
+          "and",
+          "Payne",
+          "County."
         ],
-        "type_quote": "We offer both mobile RV repair and shop-based repairs for travel trailers, fifth wheels, motorhomes, toy haulers and campers.",
-        "emergency_quote": "emergency and same-day service may be possible",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer both mobile RV repair and shop-based repairs for travel trailers, fifth wheels, motorhomes, toy haulers and campers."
+        },
+        "emergency_quote": "Depending on availability, emergency and same-day service may be possible.",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -701,11 +839,14 @@
       "evidence": {
         "checked": "https://www.bellcampersales.com/safe-travel",
         "phone_quote": "918-333-5333",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "1005 NE Washington Blvd, OK 74006-1218"
+        ],
         "type_quote": "Our certified technicians diagnose and repair your unit fast so you can get back to your adventure.",
         "emergency_quote": "Gates accessible for emergency arrivals",
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -767,12 +908,20 @@
         "checked": "https://www.grandrvsales.com/",
         "phone_quote": "(918) 786-3545",
         "coverage_quotes": [
-          "We are your one stop shop for everything RV in The Grand Lake, OK area."
+          "25412",
+          "HWY",
+          "59",
+          "N",
+          "Grove,",
+          "Oklahoma",
+          "74344"
         ],
-        "type_quote": "Shop -We offer shop repairs that range from simple to remodeling.",
-        "emergency_quote": "After Our normal business hours and have a RV EMERGENCY?",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Shop -We offer shop repairs that range from simple to remodeling."
+        },
+        "emergency_quote": "After Hours Emergency Mobile (580) 304-4372",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -793,14 +942,29 @@
       "spec": null,
       "evidence": {
         "checked": "http://robroyrv.com/",
-        "phone_quote": "580-368-0560 & 918-302-2248",
+        "phone_quote": "580-368-0560",
         "coverage_quotes": [
-          "We do mobile RV maintenance & repair work around the Arbuckle & Eufaula Lake Regions!"
+          "We",
+          "do",
+          "mobile",
+          "RV",
+          "maintenance",
+          "&",
+          "repair",
+          "work",
+          "around",
+          "the",
+          "Arbuckle",
+          "&",
+          "Eufaula",
+          "Lake",
+          "Regions!"
         ],
-        "type_quote": "We do mobile RV maintenance & repair work around the Arbuckle & Eufaula Lake Regions!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We do mobile RV maintenance & repair work around the Arbuckle & Eufaula Lake Regions!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -912,12 +1076,18 @@
         "checked": "https://cabincreekrv.com/",
         "phone_quote": "(918) 256-8000",
         "coverage_quotes": [
-          "Located near Grand Lake O' the Cherokees in northeastern Oklahoma."
+          "441915",
+          "E",
+          "Hwy",
+          "60",
+          "Vinita,",
+          "OK"
         ],
-        "type_quote": "We have MOBILE RV SERVICE around the Grand Lake area.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We have MOBILE RV SERVICE around the Grand Lake area."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1010,12 +1180,29 @@
         "checked": "https://www.camperlandok.com/mobile-rv-service-in-northeast-oklahoma",
         "phone_quote": "918-836-6606",
         "coverage_quotes": [
-          "Our on-site RV technician can come to you, by appointment, anywhere within 100 miles of Tulsa, Oklahoma."
+          "Our",
+          "on-site",
+          "RV",
+          "technician",
+          "can",
+          "come",
+          "to",
+          "you,",
+          "by",
+          "appointment,",
+          "anywhere",
+          "within",
+          "100",
+          "miles",
+          "of",
+          "Tulsa,",
+          "Oklahoma."
         ],
-        "type_quote": "Our mobile RV tech can service virtually any brand of travel trailer, fifth wheel, motorhome (excluding chassis) or other camper.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our mobile RV tech can service virtually any brand of travel trailer, fifth wheel, motorhome (excluding chassis) or other camper."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1094,15 +1281,19 @@
       "region": "OKC METRO AREA",
       "spec": null,
       "evidence": {
-        "checked": "http://www.metromobilerv.com/",
-        "phone_quote": "Call us: 1-405-474-8642",
+        "checked": "https://metromobilerv.wixsite.com/mysite",
+        "phone_quote": "1-405-474-8642",
         "coverage_quotes": [
-          "OKC METRO AREA"
+          "OKC",
+          "METRO",
+          "AREA"
         ],
-        "type_quote": "we are the RV repair crew that comes to YOU!",
+        "licence": null,
+        "earlier": {
+          "type_quote": "we are the RV repair crew that comes to YOU!"
+        },
         "emergency_quote": "EMERGENCY SERVICE",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1156,14 +1347,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://rvroofingrepairexperts.com/services",
-        "phone_quote": "Call 580-222-4688 For More Info Or To Request An Estimate!",
+        "phone_quote": "580-222-4688",
         "coverage_quotes": [
-          "RV Roofing Repair Experts | Stillwater, OK"
+          "Serving",
+          "RV",
+          "Owners",
+          "Throughout",
+          "Central",
+          "Oklahoma!"
         ],
-        "type_quote": "Roof Systems (Repair/Replace)",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Roof Systems (Repair/Replace)"
+        },
+        "audited": "2026-12-26"
       }
     }
   ]

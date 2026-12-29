@@ -94,16 +94,32 @@
       "spec": "RV Refrigerators repair and service (no residential refrigerators)",
       "evidence": {
         "checked": "https://mobilervrepairtech.com/",
-        "phone_quote": "769-399-4388 (7693994388)",
+        "phone_quote": "769-399-4388",
         "coverage_quotes": [
-          "Jackson, MS - Meridian, MS - Gulfport, MS",
-          "Mobile RV Repair Tech is a mobile RV repair service company serving",
-          "Hattiesburg, MS"
+          "Mobile",
+          "RV",
+          "Repair",
+          "Tech",
+          "is",
+          "a",
+          "mobile",
+          "RV",
+          "repair",
+          "service",
+          "company",
+          "serving",
+          "Hattiesburg,",
+          "MS",
+          "and",
+          "the",
+          "surrounding",
+          "area."
         ],
-        "type_quote": "I work on all types of RVs and the systems that make them work.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "I work on all types of RVs and the systems that make them work."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -137,13 +153,26 @@
         "checked": "https://fixintorv.com/",
         "phone_quote": "228-234-1775",
         "coverage_quotes": [
-          "Gulfport, D'Iberville, Biloxi, Ocean Springs, Long Beach, Pass Christian, Bay St Louis, Waveland, Diamondhead, Wortham",
-          "we service all types of RV's along the Gulf Coast"
+          "Based",
+          "in",
+          "Gulfport,",
+          "MS,",
+          "we",
+          "service",
+          "all",
+          "types",
+          "of",
+          "RV's",
+          "along",
+          "the",
+          "Gulf",
+          "Coast."
         ],
-        "type_quote": "Fixin’ to RV is a certified, insured mobile RV technician service based in Gulfport, MS. We provide professional RV repairs, inspections, maintenance, training, and general support for all types of recreational vehicles.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Fixin’ to RV is a certified, insured mobile RV technician service based in Gulfport, MS. We provide professional RV repairs, inspections, maintenance, training, and general support for all types of recreational vehicles."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -171,12 +200,23 @@
         "checked": "https://www.nomadmobilervrepair.com/",
         "phone_quote": "228-327-1489",
         "coverage_quotes": [
-          "Providing service to Ocean Springs, Biloxi, Gulfport and surrounding areas."
+          "Providing",
+          "service",
+          "to",
+          "Ocean",
+          "Springs,",
+          "Biloxi,",
+          "Gulfport",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "We specialize in troubleshooting and repairing air conditioners, refrigerators, slide-outs, awnings, and leveling gear, along with water heaters and AC/DC electrical systems.",
-        "emergency_quote": "Our after-hours rate is $300 per hour. This ensures that, if available, a certified RV technician can respond to your emergency on-site outside of normal business hours.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We specialize in troubleshooting and repairing air conditioners, refrigerators, slide-outs, awnings, and leveling gear, along with water heaters and AC/DC electrical systems."
+        },
+        "emergency_quote": "can respond to your emergency on-site outside of normal business hours",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -199,15 +239,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.anthonysrvrepair.com/",
-        "phone_quote": "Tel: 225-328-9329 (+1-225-328-9329)",
+        "phone_quote": "225-328-9329",
         "coverage_quotes": [
-          "Serving the Greater Jackson Mississippi Area",
-          "We're an independent mobile RV repair business servicing Jackson, Mississippi, and the surrounding areas."
+          "Serving",
+          "the",
+          "Greater",
+          "Jackson",
+          "Mississippi",
+          "Area."
         ],
-        "type_quote": "We're an independent mobile RV repair business servicing Jackson, Mississippi, and the surrounding areas.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We're an independent mobile RV repair business servicing Jackson, Mississippi, and the surrounding areas."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -227,15 +272,22 @@
       "region": "Northern Mississippi",
       "spec": null,
       "evidence": {
-        "checked": "https://townandcountryrvservice.com/about-us/",
-        "phone_quote": "CALL US 662-890-1623 (6628901623)",
+        "checked": "https://townandcountryrvservice.com/contact-us-2/",
+        "phone_quote": "662-890-1623",
         "coverage_quotes": [
-          "Serving Northern Mississippi, we provide the same care and precision trusted by dealerships, delivered on your schedule."
+          "9755",
+          "College",
+          "Rd,",
+          "Olive",
+          "Branch,",
+          "MS",
+          "38654"
         ],
-        "type_quote": "Barry and Claudia Smith bring professional mobile RV service directly to your doorstep",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": "We’re fully licensed & insured in Mississippi, coordinate with every major warranty provider, and hold an A+ BBB rating since day one."
+        "licence": "We’re fully licensed & insured in Mississippi, coordinate with every major warranty provider, and hold an A+ BBB rating since day one.",
+        "earlier": {
+          "type_quote": "Barry and Claudia Smith bring professional mobile RV service directly to your doorstep"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -257,14 +309,31 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.pawpawsrvs.com/rv-service",
-        "phone_quote": "1-800-728-CAMP (2267) (800-728-2267)",
+        "phone_quote": "800-728-2267",
         "coverage_quotes": [
-          "Regardless if you live in Mississippi, or are just passing through, stop in and visit our RV Service center."
+          "Our",
+          "Service",
+          "center",
+          "is",
+          "located",
+          "in",
+          "Picayune,",
+          "Ms.,",
+          "just",
+          "minutes",
+          "from",
+          "New",
+          "Orleans",
+          "and",
+          "the",
+          "Gulf",
+          "Coast."
         ],
-        "type_quote": "Paw Paw's offers a wide variety of RV chassis and coach service work including exterior and interior repair and replacement.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Paw Paw's offers a wide variety of RV chassis and coach service work including exterior and interior repair and replacement."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -286,14 +355,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.countylinecampers.com/service-department",
-        "phone_quote": "Service: (228) 299-8898",
+        "phone_quote": "(228) 299-8898",
         "coverage_quotes": [
-          "We service all major RV brands and models, from Class A motorhomes to lightweight travel trailers."
+          "12131",
+          "Bernard",
+          "Parkway,",
+          "Gulfport,",
+          "MS",
+          "39503"
         ],
-        "type_quote": "Whether you own a motorhome, travel trailer, fifth wheel, or camper, our service center delivers trusted expertise with a personal touch.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Whether you own a motorhome, travel trailer, fifth wheel, or camper, our service center delivers trusted expertise with a personal touch."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -344,11 +419,14 @@
       "evidence": {
         "checked": "https://lakeshorecustomrv.com/",
         "phone_quote": "6622731003",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "399 County Road 321, Iuka, Mississippi 38852, United States"
+        ],
         "type_quote": "Whether you're coming in for a new Safe T Plus, or new lights, we promise that you will be completely satisfied with your customization and repair work.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -370,11 +448,14 @@
       "evidence": {
         "checked": "https://rvprofinishes.com/",
         "phone_quote": "256.224.8447 (2562248447)",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Welcome to Pro Finishes, your premier body shop in Belmont, MS, specializing in RVs."
+        ],
         "type_quote": "Welcome to Pro Finishes, your premier body shop in Belmont, MS, specializing in RVs.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -425,11 +506,14 @@
       "evidence": {
         "checked": "https://davidsonrv.com/",
         "phone_quote": "256-436-7858 (2564367858)",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "3 Drive In Road Belmont Mississippi"
+        ],
         "type_quote": "Davidson RV provides a wide array of services to repair and customize your RV including, exterior, flooring, plumbing, awning, bathroom, appliance, electronics, and electrical repairs!",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -450,15 +534,25 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.freedomrvpower.com/",
-        "phone_quote": "6624240792",
+        "phone_quote": "662-424-0792",
         "coverage_quotes": [
-          "Servicing Red Bay, Al the Capital for RVs in the South.",
-          "We Will Come To You"
+          "Servicing",
+          "Red",
+          "Bay,",
+          "Al",
+          "the",
+          "Capital",
+          "for",
+          "RVs",
+          "in",
+          "the",
+          "South."
         ],
-        "type_quote": "Vast knowledge of the Spyder Multiplex System. Design, implementation, and troubleshooting related experience with Tiffin and Vanleigh product lines.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Vast knowledge of the Spyder Multiplex System. Design, implementation, and troubleshooting related experience with Tiffin and Vanleigh product lines."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -480,11 +574,14 @@
       "evidence": {
         "checked": "https://michaelsrvcenter.com/",
         "phone_quote": "Call us at 601-736-0468",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "1661 HWY 98 EAST COLUMBIA, MS 39429"
+        ],
         "type_quote": "We have a full line of parts and we provide top of the line service.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -517,7 +614,9 @@
         "coverage_quotes": [
           "Gray-Daniels Chevrolet 6060 I-55 NORTH JACKSON, MS 39211",
           "Your Gray-Daniels Chevrolet RV Repair & Service Specialists"
-        ]
+        ],
+        "checked": "https://www.graydanielschevy.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -581,7 +680,9 @@
         "coverage_quotes": [
           "11063 Highway 49 Gulfport, MS 39503",
           "We honor all warranty work and favor any recalls."
-        ]
+        ],
+        "checked": "https://www.airstreamofmississippi.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -620,7 +721,9 @@
         "coverage_quotes": [
           "Professional, on-site RV services designed to keep your rig clean, functional, and road-ready, without the hassle of leaving your site.",
           "We provide professional mobile RV services throughout the Mississippi Gulf Coast, including:"
-        ]
+        ],
+        "checked": "https://www.tankedservices.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -654,7 +757,10 @@
         "coverage_quotes": [
           "Serving East Central and South Mississippi",
           "We are Certified and active member of NRVIA as a Professional RV Inspector."
-        ]
+        ],
+        "checked": "https://magnoliastrv.com/",
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact."
       }
     },
     {
@@ -685,7 +791,9 @@
         "coverage_quotes": [
           "7696 US 49, Hattiesburg, MS 39402. We're located off I-59, Exit 67.",
           "Mississippi's #1 RV dealer  -  ranked by Stat Survey 2025  -  Great American RV SuperStores in Hattiesburg serves South Mississippi, the Gulf Coast, and the Pine Belt from our location off I-59 at Exit 67."
-        ]
+        ],
+        "checked": "https://greatamericanrv.com/locations/hattiesburg-ms",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -716,7 +824,9 @@
         "coverage_quotes": [
           "55 Wallace Drive, Belden, MS 38826. We're located off I-22, Exit 76.",
           "Great American RV SuperStores in Tupelo is the RV dealer North Mississippi and Northeast Mississippi have counted on for years."
-        ]
+        ],
+        "checked": "https://greatamericanrv.com/locations/tupelo-ms",
+        "audited": "2026-12-26"
       },
       "reg": "north-ms"
     },
@@ -746,9 +856,10 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "1511 HWY 72 W Corinth, MS 38834",
-          "Corinth RV Center is conveniently located near the areas of Booneville, Tupelo, Amory, Jackson, Columbus."
-        ]
+          "1511 HWY 72 W Corinth, MS 38834"
+        ],
+        "checked": "https://www.corinthrv.com/call-make-appointment-department-certified-rv-technician--service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -779,7 +890,9 @@
         "coverage_quotes": [
           "2615 S Frontage Rd Meridian, MS 39301",
           "2310 Hwy 45 N Meridian, MS 39301"
-        ]
+        ],
+        "checked": "https://www.camperkingdom.com/rv-service",
+        "audited": "2026-12-26"
       }
     }
   ]

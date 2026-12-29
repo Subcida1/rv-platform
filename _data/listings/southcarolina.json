@@ -70,14 +70,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.mobilervmedics.com/",
-        "phone_quote": "give us a call at 843-945-9477",
+        "phone_quote": "843-945-9477",
         "coverage_quotes": [
-          "We will gladly service most campgrounds along the Grand Strand from North Myrtle Beach to Litchfield Beach."
+          "5837",
+          "South",
+          "Kings",
+          "Highway,",
+          "Myrtle",
+          "Beach,",
+          "SC",
+          "29575"
         ],
-        "type_quote": "Our team of industry-certified technicians are available to perform a variety of repair and maintenance tasks right at your campsite.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our team of industry-certified technicians are available to perform a variety of repair and maintenance tasks right at your campsite."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -111,12 +119,30 @@
         "checked": "https://myrtlebeachmobilervrepair.com/",
         "phone_quote": "843-962-1002",
         "coverage_quotes": [
-          "Our service area includes Myrtle Beach, North Myrtle Beach, Surfside Beach, Garden City Beach, Murrells Inlet, Carolina Forest, Socastee, Conway, Little River, and Atlantic Beach."
+          "Our",
+          "service",
+          "area",
+          "includes",
+          "Myrtle",
+          "Beach,",
+          "North",
+          "Myrtle",
+          "Beach,",
+          "Surfside",
+          "Beach,",
+          "Garden",
+          "City",
+          "Beach,",
+          "Murrells",
+          "Inlet"
         ],
-        "type_quote": "With 100% mobile RV repair in Myrtle Beach, SC, we meet you wherever you’re parked",
-        "emergency_quote": "Absolutely. We provide emergency RV repair in Myrtle Beach for roadside breakdowns, urgent campground issues, and unexpected failures that can ruin a trip.",
-        "roadside_quote": "RV Brake, Axle & Suspension Repair",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "With 100% mobile RV repair in Myrtle Beach, SC, we meet you wherever you’re parked",
+          "emergency_quote": "Absolutely. We provide emergency RV repair in Myrtle Beach for roadside breakdowns, urgent campground issues, and unexpected failures that can ruin a trip.",
+          "roadside_quote": "RV Brake, Axle & Suspension Repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -138,11 +164,14 @@
       "evidence": {
         "checked": "https://rvrescuemb.com/",
         "phone_quote": "call us at (843) 267-6129",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "We offer a wide variety of services to repair your RV/Camper while you are in Myrtle Beach."
+        ],
         "type_quote": "RV Rescue Inc. is a mobile based RV company with over 20 years experience on all makes and models of travel trailers, 5th wheels and motorhomes.",
         "emergency_quote": "No matter what time of day or night we will come to your rescue.",
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -172,12 +201,20 @@
         "checked": "https://1choicerv.com/",
         "phone_quote": "(843) 532-2120",
         "coverage_quotes": [
-          "Serving the Charleston & Myrtle Beach Greater Area: Including James Island, Surfside, North Charleston, Summerville, Georgetown, West Ashley, Cross, Ravenel, Hollywood, etc."
+          "Serving",
+          "the",
+          "Charleston",
+          "&",
+          "Myrtle",
+          "Beach",
+          "Greater",
+          "Area"
         ],
-        "type_quote": "Let us come to YOU with our Mobile RV Service! We offer mobile RV maintenance, installation, and repairs.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Let us come to YOU with our Mobile RV Service! We offer mobile RV maintenance, installation, and repairs."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -200,12 +237,29 @@
         "checked": "https://www.rvrehabllc.com/",
         "phone_quote": "843-337-8911",
         "coverage_quotes": [
-          "We offer mobile onsite repair and maintenance services to the campgrounds in North Myrtle Beach, SC, listed on the Mobile Service Area page."
+          "We",
+          "offer",
+          "mobile",
+          "onsite",
+          "repair",
+          "and",
+          "maintenance",
+          "services",
+          "to",
+          "the",
+          "campgrounds",
+          "in",
+          "North",
+          "Myrtle",
+          "Beach,",
+          "SC"
         ],
-        "type_quote": "RV Rehab is a family owned and operated business with over 20 years' experience in construction, remodeling, and RV repair & restoration.",
-        "emergency_quote": "We have skilled technicians ready to protect your investment with quality service, emergency repairs, preventive maintenance, and inspections.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Rehab is a family owned and operated business with over 20 years' experience in construction, remodeling, and RV repair & restoration.",
+          "emergency_quote": "We have skilled technicians ready to protect your investment with quality service, emergency repairs, preventive maintenance, and inspections."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -234,14 +288,27 @@
       "spec": "Bish's RV Mobile Service is not approved to submit manufacturer warranty work for the customer and maybe deny warranty repairs because of this.",
       "evidence": {
         "checked": "https://www.bishs.com/mobile-rv-service-myrtle-beach-south-carolina",
-        "phone_quote": "give us a call at 843-286-5921",
+        "phone_quote": "843-286-5921",
         "coverage_quotes": [
-          "We are now serving the Myrtle Beach, South Carolina, and surrounding areas, or better known as the Grand Strand."
+          "We",
+          "are",
+          "now",
+          "serving",
+          "the",
+          "Myrtle",
+          "Beach,",
+          "South",
+          "Carolina,",
+          "and",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "We're an exclusive mobile RV repair fleet in the Myrtle Beach area which means better and faster service.",
-        "emergency_quote": "If a repair emergency comes up, call us to help!",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We're an exclusive mobile RV repair fleet in the Myrtle Beach area which means better and faster service.",
+          "emergency_quote": "If a repair emergency comes up, call us to help!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -263,14 +330,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.bluecompassrv.com/locations/south-carolina/north-myrtle-beach/service",
-        "phone_quote": "2049 Hwy 9 West, Longs, SC 29568 (843) 756-2222",
+        "phone_quote": "(843) 756-2222",
         "coverage_quotes": [
-          "Highway 9 West through Longs puts our service center right in the path of one of the busiest RV corridors on the South Carolina coast."
+          "2049",
+          "Hwy",
+          "9",
+          "West,",
+          "Longs,",
+          "SC",
+          "29568"
         ],
-        "type_quote": "We handle warranty work, collision repairs, appliance service, electrical and plumbing repairs, and full system diagnostics.",
-        "emergency_quote": null,
-        "roadside_quote": "Expert diagnostics and repairs for all RV engine types and transmission systems.",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We handle warranty work, collision repairs, appliance service, electrical and plumbing repairs, and full system diagnostics.",
+          "roadside_quote": "Expert diagnostics and repairs for all RV engine types and transmission systems."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "grand-strand-sc"
     },
@@ -293,14 +368,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.bluecompassrv.com/locations/south-carolina/charleston/service",
-        "phone_quote": "691 Treeland Dr, Ladson, SC 29456 (843) 900-2140",
+        "phone_quote": "(843) 900-2140",
         "coverage_quotes": [
-          "Customers come in from across the greater Charleston metro, from Summerville to Goose Creek, North Charleston, and Mount Pleasant, and from Savannah, Beaufort, and Hilton Head to the south."
+          "691",
+          "Treeland",
+          "Dr,",
+          "Ladson,",
+          "SC",
+          "29456"
         ],
-        "type_quote": "Our team handles the full range: warranty work, collision repairs, appliance service, roof maintenance, electrical and plumbing, generator work, and slide-out adjustments.",
-        "emergency_quote": null,
-        "roadside_quote": "Expert diagnostics and repairs for all RV engine types and transmission systems.",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our team handles the full range: warranty work, collision repairs, appliance service, roof maintenance, electrical and plumbing, generator work, and slide-out adjustments.",
+          "roadside_quote": "Expert diagnostics and repairs for all RV engine types and transmission systems."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -328,14 +410,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.bluecompassrv.com/locations/south-carolina/columbia/service",
-        "phone_quote": "165 Business Park Rd., Lexington, SC 29072 (800) 779-2957",
+        "phone_quote": "(800) 779-2957",
         "coverage_quotes": [
-          "Customers come in from Columbia, Augusta, Florence, Sumter, Camden, and throughout central South Carolina, all connecting through the same I-20 corridor that runs right past our door."
+          "165",
+          "Business",
+          "Park",
+          "Rd.,",
+          "Lexington,",
+          "SC",
+          "29072"
         ],
-        "type_quote": "Our certified technicians handle the full range of RV service work: warranty repairs, collision work, electrical and plumbing, generator service, roof maintenance, slide-out adjustments, and appliance replacement.",
-        "emergency_quote": null,
-        "roadside_quote": "Expert diagnostics and repairs for all RV engine types and transmission systems.",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our certified technicians handle the full range of RV service work: warranty repairs, collision work, electrical and plumbing, generator service, roof maintenance, slide-out adjustments, and appliance replacement.",
+          "roadside_quote": "Expert diagnostics and repairs for all RV engine types and transmission systems."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -360,14 +450,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.bluecompassrv.com/locations/south-carolina/spartanburg/service",
-        "phone_quote": "302 South Main Street, Duncan, SC 29334 (864) 433-0887",
+        "phone_quote": "(864) 433-0887",
         "coverage_quotes": [
-          "We're also a regular destination for local owners from Spartanburg, Greenville, and Cherokee counties who trust our team for everything from annual maintenance to warranty work and full repairs."
+          "302",
+          "South",
+          "Main",
+          "Street,",
+          "Duncan,",
+          "SC",
+          "29334"
         ],
-        "type_quote": "Our certified technicians know these patterns, and every RV that comes in gets a free multi-point inspection so nothing gets missed.",
-        "emergency_quote": null,
-        "roadside_quote": "Expert diagnostics and repairs for all RV engine types and transmission systems.",
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our certified technicians know these patterns, and every RV that comes in gets a free multi-point inspection so nothing gets missed.",
+          "roadside_quote": "Expert diagnostics and repairs for all RV engine types and transmission systems."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -390,12 +488,19 @@
         "checked": "https://dependablervrepair.com/",
         "phone_quote": "(843) 996-9822",
         "coverage_quotes": [
-          "Serving Summerville and surrounding Lowcountry communities."
+          "Serving",
+          "Summerville",
+          "and",
+          "surrounding",
+          "Lowcountry",
+          "communities."
         ],
-        "type_quote": "From quick diagnostics to complete component replacement, we come to you and get you back to camping sooner.",
-        "emergency_quote": "available 24/7",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "From quick diagnostics to complete component replacement, we come to you and get you back to camping sooner.",
+          "emergency_quote": "available 24/7"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -422,14 +527,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://rv-techpro.com/",
-        "phone_quote": "Call us 803-543-2464",
+        "phone_quote": "803-543-2464",
         "coverage_quotes": [
-          "Our certified technicians actively service Richland County, West Columbia, Cayce, Irmo, Chapin, and Blythewood."
+          "2829",
+          "Congaree",
+          "Road,",
+          "Gadsden,",
+          "South",
+          "Carolina",
+          "29052"
         ],
-        "type_quote": "That is why RV Tech Pro LLC provides rapid-deployment mobile RV services and comprehensive camper repairs across Columbia, SC, and the greater Midlands region.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "That is why RV Tech Pro LLC provides rapid-deployment mobile RV services and comprehensive camper repairs across Columbia, SC, and the greater Midlands region."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -451,11 +563,14 @@
       "evidence": {
         "checked": "https://tonysrv.com/",
         "phone_quote": "(803) 894-3071",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "130 Pond Branch Rd Lexington, SC 29073"
+        ],
         "type_quote": "We specialize in providing a wide range of services and parts for recreational vehicles (RVs).",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -478,11 +593,14 @@
       "evidence": {
         "checked": "https://universarv.com/",
         "phone_quote": "(864) 209-1189",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Greenville, SC 29605"
+        ],
         "type_quote": "URVS mobile technicians can handle many repairs on-site, but some issues require specialized equipment and facilities.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -503,14 +621,25 @@
       "spec": "Serving South Carolina in the summer and addressing RV air conditioning issues while traveling nationwide from September through April.",
       "evidence": {
         "checked": "https://doublekrvrepair.com/",
-        "phone_quote": "Call or text 803-513-1466",
+        "phone_quote": "803-513-1466",
         "coverage_quotes": [
-          "We proudly serve Sumter and the surrounding areas during the summer and travel with the RV community from September through April."
+          "We",
+          "proudly",
+          "serve",
+          "Sumter",
+          "and",
+          "the",
+          "surrounding",
+          "areas",
+          "during",
+          "the",
+          "summer"
         ],
-        "type_quote": "We bring professional RV repair directly to your campsite, home, storage facility, or wherever your RV is parked.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We bring professional RV repair directly to your campsite, home, storage facility, or wherever your RV is parked."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -533,12 +662,29 @@
         "checked": "https://carolinarvpros.com/",
         "phone_quote": "864-966-2251",
         "coverage_quotes": [
-          "We are based out of Greenville County, South Carolina, we also proudly service all surrounding counties."
+          "We",
+          "are",
+          "based",
+          "out",
+          "of",
+          "Greenville",
+          "County,",
+          "South",
+          "Carolina,",
+          "we",
+          "also",
+          "proudly",
+          "service",
+          "all",
+          "surrounding",
+          "counties."
         ],
-        "type_quote": "Carolina RV Pros is a certified mobile RV technician team of RV experts with over 30 years of Service & Repair experience on RV campers.",
-        "emergency_quote": "We are also available for emergency services after hours, please call for availability.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Carolina RV Pros is a certified mobile RV technician team of RV experts with over 30 years of Service & Repair experience on RV campers.",
+          "emergency_quote": "We are also available for emergency services after hours, please call for availability."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -559,14 +705,24 @@
       "spec": null,
       "evidence": {
         "checked": "https://cavurv.com/",
-        "phone_quote": "CALL (8648239369)",
+        "phone_quote": "(864) 823-9369",
         "coverage_quotes": [
-          "Mobile RV repair throughout the Upstate."
+          "We",
+          "serve",
+          "Greenville,",
+          "Greer,",
+          "Simpsonville,",
+          "Anderson,",
+          "Spartanburg,",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "CAVU RV (pronounced “KAH-voo”) is a veteran-owned mobile RV service covering everything from leaks to no-starts.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "CAVU RV (pronounced “KAH-voo”) is a veteran-owned mobile RV service covering everything from leaks to no-starts."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -595,12 +751,16 @@
         "checked": "https://mtnvalleyrvsolutions.com/",
         "phone_quote": "(864) 539-2166",
         "coverage_quotes": [
-          "Mobile RV repair technician serving Upstate South Carolina including Anderson County, Greenville, Spartanburg, Pickens County, Oconee County and North Georgia."
+          "Townville,",
+          "SC",
+          "29689"
         ],
-        "type_quote": "RVTAA certified diagnostics, repairs, solar installs, generator service, and horse trailer living quarters work across Upstate SC and North Georgia.",
-        "emergency_quote": "For RV emergencies outside normal business hours, submit this form and we will review it promptly and contact you directly to confirm availability.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RVTAA certified diagnostics, repairs, solar installs, generator service, and horse trailer living quarters work across Upstate SC and North Georgia.",
+          "emergency_quote": "For RV emergencies outside normal business hours, submit this form and we will review it promptly and contact you directly to confirm availability."
+        },
+        "audited": "2026-12-26"
       },
       "reg": "upstate-sc"
     },
@@ -660,12 +820,20 @@
         "checked": "https://upstatervsolutions.com/",
         "phone_quote": "(864) 502-0000",
         "coverage_quotes": [
-          "Our spacious facility in Pendleton, SC, provides peace of mind, ensuring your RV is safe and ready for your next adventure."
+          "6615",
+          "US",
+          "76,",
+          "Pendleton,",
+          "South",
+          "Carolina",
+          "29670"
         ],
-        "type_quote": "We offer comprehensive RV care, including on-site repairs and mobile service.",
-        "emergency_quote": "Available for after hour emergence service.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We offer comprehensive RV care, including on-site repairs and mobile service.",
+          "emergency_quote": "Available for after hour emergence service."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -686,14 +854,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.ohanarvservice.com/",
-        "phone_quote": "Call/Text or Email to book an appointment: 864-430-4106",
+        "phone_quote": "864-430-4106",
         "coverage_quotes": [
-          "We service most of Upstate South Carolina!"
+          "We",
+          "service",
+          "most",
+          "of",
+          "Upstate",
+          "South",
+          "Carolina!"
         ],
-        "type_quote": "Professional ON SITE RV REPAIRS! No hauling your RV to a shop, we come to you!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Professional ON SITE RV REPAIRS! No hauling your RV to a shop, we come to you!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -716,12 +891,19 @@
         "checked": "https://www.rampantrv.com/services",
         "phone_quote": "(803) 797-0951",
         "coverage_quotes": [
-          "Service calls start at $85 within 35 miles of our office, then increase based on $3 per mile distance past that."
+          "PO",
+          "Box",
+          "84176",
+          "Lexington",
+          "SC",
+          "29073"
         ],
-        "type_quote": "RV Repairs",
-        "emergency_quote": "Emergency/after-hour repairs & diagnostics will have a $175 immediate response service call fee",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Repairs",
+          "emergency_quote": "Emergency/after-hour repairs & diagnostics will have a $175 immediate response service call fee"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -741,13 +923,16 @@
       "region": "Mid-State SC & Charlotte, NC Areas",
       "spec": null,
       "evidence": {
-        "checked": "https://www.midstatervservice.com/contact",
-        "phone_quote": "service@midstatervservice.com ( (service@midstatervservice.com) 803-558-5590)",
-        "coverage_quotes": [],
-        "type_quote": "the RV service or repair you are requesting",
+        "checked": "https://www.midstatervservice.com/",
+        "phone_quote": "803-558-5590",
+        "coverage_quotes": [
+          "We travel within a 75 mile radius of Downtown Rock Hill."
+        ],
+        "type_quote": "Mid-State RV Service is your go to for mobile RV service, that delivers honest & quality RV repairs and maintenance.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -769,12 +954,15 @@
       "spec": null,
       "evidence": {
         "checked": "https://gregorysmarineandrv.com/rv-services/",
-        "phone_quote": "Phone(803) 329-5333",
-        "coverage_quotes": [],
+        "phone_quote": "(803) 329-5333",
+        "coverage_quotes": [
+          "3021 Mt Gallant Rd, Rock Hill, SC 29732"
+        ],
         "type_quote": "We service all makes and models of Recreational Vehicles.",
         "emergency_quote": null,
         "roadside_quote": "Service motor home transmissions & drive trains",
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -796,11 +984,14 @@
       "evidence": {
         "checked": "https://www.prorvcenter.com/rv-collision-and-refinishing",
         "phone_quote": "843) 270-2800",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "7960 Dorchester Rd STE C North Charleston, SC 29418"
+        ],
         "type_quote": "At Pro RV & Truck Center, we specialize in professional RV damage repair, handling everything from minor cosmetic issues to major collision repairs.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -822,11 +1013,14 @@
       "evidence": {
         "checked": "https://mptpaintanddetailing.com/rvs/rv-repair/",
         "phone_quote": "(843) 353-2659",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "stop by our shop near Murrells Inlet, SC"
+        ],
         "type_quote": "MPT Autobody provides top-notch RV repair services and stands behind our paintwork with a lifetime warranty.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -879,11 +1073,14 @@
       "evidence": {
         "checked": "https://www.lakesidervsales.com/rv-service",
         "phone_quote": "feel free to call us at (864) 231-7258",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "visit our dealership in Anderson, SC, near Greenville."
+        ],
         "type_quote": "Our RV service department is staffed with highly trained technicians dedicated to making sure your vehicle stays in great working order for years to come.",
         "emergency_quote": null,
         "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     },
     {
@@ -939,12 +1136,22 @@
         "checked": "https://versatilelinks.com/",
         "phone_quote": "(864) 301-4200",
         "coverage_quotes": [
-          "We have a new service center in Taylors, SC and we provide Mobile service to the upstate of South Carolina and western North Carolina."
+          "330",
+          "E",
+          "Warehouse",
+          "Ct,",
+          "Suite",
+          "E2,",
+          "Taylors,",
+          "SC",
+          "29687"
         ],
-        "type_quote": "We provide all repair services including Basement and Rooftop ACs, Furnace, all appliances,Slide-out, Leveling,awnings, Electrical, Plumbing and much more.",
-        "emergency_quote": "Our skilled technicians come to you, providing on-site repairs for any RV issue including emergencies, ensuring you’re back on the road in no time.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We provide all repair services including Basement and Rooftop ACs, Furnace, all appliances,Slide-out, Leveling,awnings, Electrical, Plumbing and much more.",
+          "emergency_quote": "Our skilled technicians come to you, providing on-site repairs for any RV issue including emergencies, ensuring you’re back on the road in no time."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -968,14 +1175,25 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.afmrvs.com/",
-        "phone_quote": "Phone : (803) 662-5133",
+        "phone_quote": "(803) 662-5133",
         "coverage_quotes": [
-          "Veteran-Owned • Serving GA & SC"
+          "Aiken,",
+          "SC,",
+          "Waynesboro",
+          "&",
+          "Statesboro,",
+          "GA,",
+          "plus",
+          "Walterboro",
+          "&",
+          "Orangeburg,",
+          "SC."
         ],
-        "type_quote": "At American Freedom RV Mobile Services LLC, we bring professional, trustworthy RV repair and maintenance directly to your driveway, campsite, or storage location.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At American Freedom RV Mobile Services LLC, we bring professional, trustworthy RV repair and maintenance directly to your driveway, campsite, or storage location."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1027,12 +1245,21 @@
         "checked": "https://hitchitchmobilervtech.com/",
         "phone_quote": "772-251-8630",
         "coverage_quotes": [
-          "Hitch Itch Mobile RV Tech - Hilton Head / Savannah"
+          "Serving",
+          "RV",
+          "owners",
+          "throughout",
+          "the",
+          "Lowcountry",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "Jason is dedicated to providing the highest quality RV service and repair to customers.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Jason is dedicated to providing the highest quality RV service and repair to customers."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1053,14 +1280,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://screpairpros.com/",
-        "phone_quote": "Contact (864) 494-9900",
+        "phone_quote": "(864) 494-9900",
         "coverage_quotes": [
-          "Proudly serving the Upstate, Lakelands, and Midland areas of South Carolina!"
+          "1512",
+          "Wilson",
+          "Road",
+          "Newberry,",
+          "SC",
+          "29108"
         ],
-        "type_quote": "the upstate’s MOBILE RV Repair Professionals.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "the upstate’s MOBILE RV Repair Professionals."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1110,11 +1343,14 @@
       "evidence": {
         "checked": "https://www.fcccrv.com/owners/factory-service/",
         "phone_quote": "103 Campus Drive Gaffney, SC 29341 855-253-0421",
-        "coverage_quotes": [],
+        "coverage_quotes": [
+          "Gaffney, SC 29341"
+        ],
         "type_quote": "The Freightliner Custom Chassis Factory Service Center houses our premier Oasis dealer with 6 service bays, 20 RV electrical hookups and dump stations, and factory-trained technicians.",
         "emergency_quote": null,
         "roadside_quote": "see how we build premium chassis right here in Gaffney.",
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26"
       }
     }
   ]

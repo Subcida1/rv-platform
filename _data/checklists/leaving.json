@@ -55,6 +55,11 @@
      "a",
      "Class A",
      "motorhome bigmotor wheels road"
+    ],
+    [
+     "bus",
+     "Converted bus (skoolie, shuttle or coach)",
+     "bus motorhome bigmotor wheels road"
     ]
    ],
    "note": "Park model owners: this list is for RVs that travel."
@@ -95,7 +100,7 @@
      "cassette",
      "Cassette or portable",
      "",
-     "tt popup tc b c"
+     "tt popup tc b c bus"
     ],
     [
      "composting",
@@ -105,7 +110,7 @@
      "notoilet",
      "None",
      "",
-     "tt popup tc b"
+     "tt popup tc b bus"
     ]
    ]
   },
@@ -128,7 +133,7 @@
   [
    "slides",
    "Slide-outs",
-   "tt fw th popup tc c a"
+   "tt fw th popup tc c a bus"
   ],
   [
    "awning",
@@ -137,7 +142,7 @@
   [
    "autolevel",
    "Powered leveling jacks",
-   "motorhome"
+   "motorhome bus"
   ],
   [
    "tankheater",
@@ -175,12 +180,12 @@
   [
    "resfridge",
    "Residential fridge",
-   "tt fw th c a"
+   "tt fw th c a bus"
   ],
   [
    "laundry",
    "Washer, dryer or dishwasher",
-   "tt fw th c a"
+   "tt fw th c a bus"
   ],
   [
    "fishhouse",
@@ -634,6 +639,17 @@
      "text": "Last walk through inside: nothing loose, and every cabinet, drawer, fridge and shower door latched",
      "when": [
       "!popup"
+     ]
+    },
+    {
+     "id": "busexits",
+     "text": "Unlock every emergency door, window and roof hatch, and keep the way to each one clear",
+     "when": [
+      "bus"
+     ],
+     "link": [
+      "checklists/bus",
+      "Converted bus checklist"
      ]
     },
     {

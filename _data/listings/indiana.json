@@ -124,16 +124,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://elkhartssi.com/",
-        "phone_quote": "Phone: 574-262-9499",
+        "phone_quote": "574-262-9499",
         "coverage_quotes": [
-          "We are located in Elkhart county. We can be found at:",
-          "Located in Elkhart, Indiana, the RV Capital of the World, we offer service at our shop and at a number of local campgrounds.",
-          "From your large diesel pusher to your smaller pop up camper."
+          "27895",
+          "CR",
+          "10,",
+          "Suite",
+          "B",
+          "Elkhart,",
+          "IN",
+          "46514"
         ],
-        "type_quote": "RV Repair Center",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Repair Center"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -157,15 +163,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://mastertechrv.com/",
-        "phone_quote": "Phone 866-895-4556",
+        "phone_quote": "866-895-4556",
         "coverage_quotes": [
-          "We are based in Elkhart, Indiana and service RV's across America (and Canada)",
-          "Yes, we do any service to any RV. If your RV needs something done, we can do it for you."
+          "4800",
+          "Beck",
+          "Drive",
+          "Suite",
+          "A",
+          "Elkhart,",
+          "IN",
+          "46516"
         ],
-        "type_quote": "We are America's #1 Bumper to Bumper Service, Collision & Renovation Center",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are America's #1 Bumper to Bumper Service, Collision & Renovation Center"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -192,15 +205,19 @@
         "checked": "https://www.myrvrescue.com/",
         "phone_quote": "574-612-2997",
         "coverage_quotes": [
-          "specializing in Cummins Onan generators and Cummins engines",
-          "We offer service and repair on gasoline and diesel engines.",
-          "servicing all chassis",
-          "Mobile service call fee $150"
+          "2509",
+          "Ada",
+          "Drive,",
+          "Elkhart,",
+          "IN,",
+          "46514",
+          "USA"
         ],
-        "type_quote": "### Engine & Chassis Service",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "### Engine & Chassis Service"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -220,19 +237,19 @@
         "Elkhart"
       ],
       "region": null,
-      "spec": null,
+      "spec": "Moved to 25250 CR 4, Elkhart.",
       "evidence": {
-        "checked": "https://hobsonrv.com/contact-us-%2Fhours",
-        "phone_quote": "(574)295-5893 (5742955893) / Hobsonrv.com",
+        "checked": "https://hobsonrv.com/",
+        "phone_quote": "(574)295-5893",
         "coverage_quotes": [
-          "Hobson RV Service - Your Authorized RV Service Center. Technician on site.",
-          "25250 County Road 4, Elkhart, Indiana 46514, United States",
-          "Service work by Appointment"
+          "Hobson RV Service has moved!",
+          "For all your RV repair needs in Elkhart, Indiana"
         ],
-        "type_quote": "Authorized RV Appliance Sales and Service Center Technician at Hobson RV Service Elkhart Indiana",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Authorized RV Appliance Sales and Service Center Technician at Hobson RV Service Elkhart Indiana"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -256,15 +273,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://hoosiercruiserrv.com/dreams/rv-service/",
-        "phone_quote": "574-238-6909 - Parts/Service",
+        "phone_quote": "574-238-6909 (Parts/Service); 574-215-5393 (General)",
         "coverage_quotes": [
-          "We are a full-service RV repair and service facility in Elkhart, Indiana.",
-          "Mobile services are available for select repairs. Larger jobs performed in our facility in Elkhart, Indiana."
+          "2749",
+          "Jami",
+          "Street,",
+          "Elkhart,",
+          "IN",
+          "46514"
         ],
-        "type_quote": "RV Service & Motorhome Repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Service & Motorhome Repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -287,15 +309,26 @@
       "spec": null,
       "evidence": {
         "checked": "https://rvleveling.com/pages/contact",
-        "phone_quote": "CALL or TEXT (574) 262-0225 (+15742620225)",
+        "phone_quote": "(574) 262-0225",
         "coverage_quotes": [
-          "Home of STUARTS SERVICE - HWH Master Service Center in Elkhart, Indiana.",
-          "2990 County Road 6 W Elkhart, IN 46514"
+          "Home",
+          "of",
+          "STUARTS",
+          "SERVICE",
+          "-",
+          "HWH",
+          "Master",
+          "Service",
+          "Center",
+          "in",
+          "Elkhart,",
+          "Indiana."
         ],
-        "type_quote": "Stuart's RV Leveling & Roofing",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Stuart's RV Leveling & Roofing"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -322,14 +355,21 @@
         "checked": "https://www.rvspecialistgoshen.com/",
         "phone_quote": "574-538-3700",
         "coverage_quotes": [
-          "We are a full service RV dealership located in the Elkhart area right in Goshen Indiana in the heart of the RV Capital of the world.",
-          "Need RV service or repairs? We offer RV service and repairs as well as RV parts and general RV maintenance",
-          "With a new state of the art facility and 6 full service bays, we are able to meet your RV service needs."
+          "we",
+          "service",
+          "many",
+          "customers",
+          "in",
+          "Southern",
+          "Michigan",
+          "as",
+          "well."
         ],
-        "type_quote": "Welcome to RV Specialist!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Welcome to RV Specialist!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -352,15 +392,23 @@
       "spec": "We do not currently offer a form of mobile service.",
       "evidence": {
         "checked": "https://tiararvsales.com/service",
-        "phone_quote": "Call or Text Us: 574-266-2136 (+1-574-266-2136)",
+        "phone_quote": "574-266-2136",
         "coverage_quotes": [
-          "In addition to our retail customers, we welcome commercial and insurance repairs.",
-          "We service all types of RV products and are an authorized warranty facility for Keystone RV, Forest River RV, and DRV."
+          "Most",
+          "repairs",
+          "are",
+          "performed",
+          "at",
+          "our",
+          "Elkhart",
+          "service",
+          "center"
         ],
-        "type_quote": "Professional RV service, maintenance and repairs",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Professional RV service, maintenance and repairs"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -416,15 +464,26 @@
       "spec": null,
       "evidence": {
         "checked": "https://crscustom.com/professional-collision-repair/",
-        "phone_quote": "Phone: (574) 674-6821",
+        "phone_quote": "(574) 674-6821",
         "coverage_quotes": [
-          "We are nationally recognized for our specialized services catering to RVs, buses, and semi-trucks.",
-          "Benefit from our expansive 33,000 square foot facility featuring two dedicated RV and truck paint booths."
+          "we’ll",
+          "journey",
+          "within",
+          "a",
+          "25-mile",
+          "radius",
+          "of",
+          "Osceola",
+          "for",
+          "free",
+          "on-the-spot",
+          "quotes"
         ],
-        "type_quote": "Expert Commercial & Recreational Vehicle Repairs",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Expert Commercial & Recreational Vehicle Repairs"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -448,15 +507,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://midwestcustompainting.com/",
-        "phone_quote": "Phone: (574) 564-6506",
+        "phone_quote": "(574) 564-6506",
         "coverage_quotes": [
-          "Complete RV Restoration & Custom Paint — Done Right in Elkhart, Indiana...the RV Capital of the World.",
-          "RV Collision RepairFull restoration after accidents — frame, panels, and paint."
+          "4101",
+          "Pine",
+          "Creek",
+          "Rd.",
+          "Elkhart,",
+          "IN",
+          "46516"
         ],
-        "type_quote": "RV Painting & Restoration Experts",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Painting & Restoration Experts"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -480,15 +545,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://allegiantrv.com/",
-        "phone_quote": "Call us at 574-825-3303",
+        "phone_quote": "574-825-3303",
         "coverage_quotes": [
-          "As an independent RV repair facility, we aren’t limited to only working with certain manufacturers.",
-          "We’re located right in Middlebury, Indiana. You can find us on Indiana 13, south of Interstates 80 and 90 at exit 107!"
+          "We're",
+          "located",
+          "right",
+          "in",
+          "Middlebury,",
+          "Indiana."
         ],
-        "type_quote": "DOES YOUR COACH NEED SERVICE? ALLEGIANT RV IS HERE TO HELP!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "DOES YOUR COACH NEED SERVICE? ALLEGIANT RV IS HERE TO HELP!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -511,15 +581,29 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.theoutpostrv.com/rv-service",
-        "phone_quote": "Sales 866.338.9845 (8663389845) Parts & Service 574.825.4611 (5748254611)",
+        "phone_quote": "574-825-4611",
         "coverage_quotes": [
-          "The Outpost RV 57756 Co Rd 37 IN 46540",
-          "Or, you can bring your RV by today and let us check it out ourselves."
+          "proudly",
+          "serves",
+          "Middlebury,",
+          "IN",
+          "near",
+          "Goshen,",
+          "Elkhart,",
+          "South",
+          "Bend,",
+          "Fort",
+          "Wayne,",
+          "Indiana,",
+          "and",
+          "Kalamazoo,",
+          "Michigan"
         ],
-        "type_quote": "RV Service in Middlebury, Indiana",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Service in Middlebury, Indiana"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -542,15 +626,19 @@
       "spec": null,
       "evidence": {
         "checked": "https://tristarrvservice.com/",
-        "phone_quote": "260-768-7873 (2607687873)",
+        "phone_quote": "260-768-7873",
         "coverage_quotes": [
-          "We offer full-service repair and maintenance solutions, including pre-purchase RV inspection, annual maintenance programs, repairs, upgrades and rebuild.",
-          "7715 N 900 W Shipshewana, IN 46565"
+          "Northern",
+          "Indiana",
+          "&",
+          "Southern",
+          "Michigan"
         ],
-        "type_quote": "RV Repair Shop in Shipshewana",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Repair Shop in Shipshewana"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -570,18 +658,20 @@
         "Shipshewana"
       ],
       "region": null,
-      "spec": null,
+      "spec": "The site says it is in Sarasota, Florida, January 15 to February 15.",
       "evidence": {
         "checked": "https://adventure-rv.net/",
-        "phone_quote": "CALL US 260-336 0540",
+        "phone_quote": "260-336-0540",
         "coverage_quotes": [
-          "615 N Van Buren St Shipshewana, IN 46565",
-          "We are the factory install Site for JC Refrigeration cooling system replacements and Dutch Aire Hvac Refrigerators ."
+          "Shipshewana,",
+          "IN",
+          "46565"
         ],
-        "type_quote": "Your destination for RV upgrades , Repairs and custom installations",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Your destination for RV upgrades , Repairs and custom installations"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -612,13 +702,18 @@
         "checked": "https://www.creechrv.com/",
         "phone_quote": "574-350-9249",
         "coverage_quotes": [
-          "We work on motorhomes, travel trailers, fifth wheels, and campers across Plymouth and Marshall County.",
-          "Yes, we provide mobile repair services for certain types of repairs to assist you when you're unable to bring your RV to our shop."
+          "campers",
+          "across",
+          "Plymouth",
+          "and",
+          "Marshall",
+          "County"
         ],
-        "type_quote": "Reliable and Affordable RV Repair & Maintenance Services",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Reliable and Affordable RV Repair & Maintenance Services"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -644,13 +739,19 @@
         "checked": "https://www.joeysrv.com/",
         "phone_quote": "(574) 858-6067",
         "coverage_quotes": [
-          "Joey's RV is a full service shop specializing in RV trailers, motor homes, horse trailers, cargo trailers, and food trucks.",
-          "We will come to you! If you are unable to come to our shop, Joey's RV offers mobile service and repair."
+          "409",
+          "E.",
+          "Main",
+          "St",
+          "Atwood,",
+          "IN",
+          "46502"
         ],
-        "type_quote": "Joey's RV Service is a full service shop, supply store, and mobile service facility.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Joey's RV Service is a full service shop, supply store, and mobile service facility."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -674,16 +775,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://ricksautobodyshop.com/auto-body-services/estimates/",
-        "phone_quote": "To request an in person estimate, call us at 574-287-3955.",
+        "phone_quote": "574-287-3955",
         "coverage_quotes": [
-          "MISHAWAKA",
-          "1714 E 12th St. Mishawaka, IN 46545",
-          "SOUTH BEND"
+          "1714",
+          "E",
+          "12th",
+          "St.",
+          "Mishawaka,",
+          "IN",
+          "46545"
         ],
-        "type_quote": "Estimates",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Estimates"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -706,15 +812,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.midwestrvonline.com/repair-your-motorhome-travel-trailer-fifth-wheel-or-fold-out-with-certified-technicians--service",
-        "phone_quote": "Please call our Service Department at (812) 299-5432 to schedule your service work.",
+        "phone_quote": "(812) 299-5432",
         "coverage_quotes": [
-          "Your motorhome, travel trailer, fifth wheel, toy hauler or fold out will always receive the best of care by our technicians here at Midwest RV.",
-          "We DO honor most extended service contracts."
+          "2101",
+          "East",
+          "Harlan",
+          "Drive",
+          "Terre",
+          "Haute,",
+          "Indiana",
+          "47802"
         ],
-        "type_quote": "Midwest RV Service Department",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Midwest RV Service Department"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -737,15 +850,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://blackburncollisioncenter.com/services/rv-and-boat-repair/",
-        "phone_quote": "Blackburn Collision Center 1245 North Eighth St Terre Haute, Indiana 47807 812-232-6258",
+        "phone_quote": "812-232-6258",
         "coverage_quotes": [
-          "Bring it to Blackburn Collision Center, where we have a team of trained technicians who can service and repair RVs and boats of all sizes.",
-          "1245 North Eighth St Terre Haute , Indiana 47807"
+          "1245",
+          "North",
+          "Eighth",
+          "St",
+          "Terre",
+          "Haute,",
+          "Indiana",
+          "47807"
         ],
-        "type_quote": "Complete RV and Boat Repair Solutions",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Complete RV and Boat Repair Solutions"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -769,15 +889,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://dylonsgarage.com/services/rv-service-repairs",
-        "phone_quote": "812-907-0243 12485 North Hogan Rd Aurora, IN 47001",
+        "phone_quote": "812-907-0243",
         "coverage_quotes": [
-          "Gas or diesel, big or small, we repair and maintain brake systems, engines, transmissions, tires, suspensions, pumps, and electronics on all RVs.",
-          "Heavy Duty RV Service Repairs: Clutch Repair & Replacement, Suspension Adjustment, Pump Replacement, Valve & Piston Maintenence, Diesel Engine Repair & Replacements"
+          "12485",
+          "North",
+          "Hogan",
+          "Rd,",
+          "Aurora,",
+          "IN",
+          "47001"
         ],
-        "type_quote": "RV - Motorhome Repairs & Service by Experienced Mechanics",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV - Motorhome Repairs & Service by Experienced Mechanics"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -801,16 +927,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.americanrvcenter.com/tri-state-rv-service",
-        "phone_quote": "812-867-5200",
+        "phone_quote": "(812) 867-5200",
         "coverage_quotes": [
-          "18-Bay Indoor Facility Climate-controlled, full-service repair center designed for year-round service.",
-          "We Service What We Don't Sell No matter where you bought it-we'll take care of it.",
-          "Transient customers can camp on-site for free during repairs"
+          "600",
+          "E",
+          "Baseline",
+          "Rd",
+          "Evansville,",
+          "IN",
+          "47725"
         ],
-        "type_quote": "Expert RV Service-Done Right, Done Fast",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Expert RV Service-Done Right, Done Fast"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -869,13 +1000,19 @@
         "checked": "https://shaun1penland.wixsite.com/srtmobilervrepair",
         "phone_quote": "(812) 241-8369",
         "coverage_quotes": [
-          "SRT Mobile is a company specializing in RV slide out floor replacements, roofing repairs and replacements, and welding.",
-          "With 6 years of experience, SRT Mobile RV Repair is happy to serve Wabash, IN and its surrounding areas."
+          "230",
+          "N.",
+          "4th",
+          "St.",
+          "Clinton,",
+          "Indiana",
+          "47842"
         ],
-        "type_quote": "SRT Mobile RV Repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "SRT Mobile RV Repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -900,13 +1037,19 @@
         "checked": "https://www.rapidrvrepairs.com/",
         "phone_quote": "317-762-4454",
         "coverage_quotes": [
-          "Serving the greater Indianapolis, IN area",
-          "Rapid RV Repair is a mobile RV repair company that services the Indianapolis, IN area and beyond."
+          "services",
+          "the",
+          "Indianapolis,",
+          "IN",
+          "area",
+          "and",
+          "beyond"
         ],
-        "type_quote": "We Come to You!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We Come to You!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -932,44 +1075,49 @@
         "checked": "https://askmslynn.com/",
         "phone_quote": "(317)879-9414",
         "coverage_quotes": [
-          "Will repair anything in the house section of your RV be it motorhome, 5th wheel, or travel trailer.",
-          "I come to you, so you do not have to"
+          "Ask",
+          "Ms.",
+          "Lynn,",
+          "LLC",
+          "of",
+          "Indianapolis,",
+          "Indiana"
         ],
-        "type_quote": "RVTAA and RVTI Certified Mobile RV Technician",
-        "emergency_quote": "for Sunday and after hour emergency calls",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RVTAA and RVTI Certified Mobile RV Technician"
+        },
+        "emergency_quote": "after hour emergency calls",
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Express RV Repair",
       "c": "Indianapolis, IN",
-      "p": "317-991-4922",
+      "p": "(317) 670-1218",
       "u": "https://expressrvrepair.com/",
-      "t": "center",
+      "t": "mobile",
       "e": false,
       "r": false,
       "d": "Express RV Repair provides RV repair to residents of Indianapolis and its surrounding counties. Its RVDA and RVIA certified technicians have over 30 years of combined experience in heating, air-conditioning, plumbing and electrical repair. It also performs pre-purchase inspections, noting that transmissions and engines are not included in its inspection service.",
       "g": [
-        "service center"
+        "mobile tech"
       ],
       "base": "Indianapolis",
       "areas": [
         "Indianapolis"
       ],
       "region": null,
-      "spec": "Transmissions and engines are not included in our inspection service; therefore, you will need to have a mechanic take a closer look.",
+      "spec": "The site takes texts at this number. Transmissions and engines are not included in our inspection service; therefore, you will need to have a mechanic take a closer look.",
       "evidence": {
         "checked": "https://expressrvrepair.com/",
-        "phone_quote": "317-991-4922 (+13179914922)",
+        "phone_quote": "(317) 670-1218",
         "coverage_quotes": [
-          "Express RV provides residents of Indianapolis and its surrounding counties with RV repair.",
-          "Experience Our RVDA and RVIA certified technicians have over 30 years of combined experience in the Heating, Air-conditioning, Plumbing, and Electrical repair."
+          "Expert mobile RV service in Indianapolis."
         ],
-        "type_quote": "RV REPAIR IN INDIANAPOLIS",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "audited": "2026-12-26",
+        "type_quote": "We bring the service bay to your location."
       }
     },
     {
@@ -1010,13 +1158,24 @@
         "checked": "https://www.rvgeek.com/",
         "phone_quote": "(888) 385-3882",
         "coverage_quotes": [
-          "New Serving - Greenfield and Central Indiana",
-          "Anderson Cambridge City Carthage Fishers Franklin Greensburg Greenwood Indianapolis Knightstown"
+          "Greenfield,",
+          "Indiana",
+          "(No",
+          "Physical",
+          "Location)",
+          "Now",
+          "Serving",
+          "-",
+          "Greenfield",
+          "and",
+          "Central",
+          "Indiana."
         ],
-        "type_quote": "RV Geek Mobile RV Services answer that! We bring expert repair and maintenance directly to you, at home or at a campsite.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Geek Mobile RV Services answer that! We bring expert repair and maintenance directly to you, at home or at a campsite."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1045,15 +1204,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.goodwinrv.com/",
-        "phone_quote": "Tel: 260-273-8007",
+        "phone_quote": "260-273-8007",
         "coverage_quotes": [
-          "Goodwin RV provides professional mobile RV repair and RV service in Bluffton, Indiana and surrounding areas, including but not limited too, Fort Wayne, Decatur, Huntington, Markle, and Berne.",
-          "We service travel trailers, fifth wheels, motorhomes, and horse trailers with living quarters."
+          "1541",
+          "Stogdill",
+          "Rd.",
+          "Bluffton,",
+          "IN",
+          "46714"
         ],
-        "type_quote": "Mobile RV Repair in Bluffton & Fort Wayne, Indiana",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Mobile RV Repair in Bluffton & Fort Wayne, Indiana"
+        },
         "emergency_quote": "After-Hours & Emergency Service",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1079,13 +1244,18 @@
         "checked": "https://www.victoryrvservicerepair.com/",
         "phone_quote": "765-201-0056",
         "coverage_quotes": [
-          "We provide the service of driving out to your location and fixing your problem on the spot!",
-          "We provide repairs in shop at our location based in Anderson, Indiana."
+          "600",
+          "Broadway",
+          "St.",
+          "Anderson",
+          "Indiana,",
+          "46012"
         ],
-        "type_quote": "victory RV is a full-service RV repair company that specializes in working on all major brands of recreational vehicles.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "victory RV is a full-service RV repair company that specializes in working on all major brands of recreational vehicles."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1110,13 +1280,22 @@
         "checked": "https://www.stellhornrv.com/rv-service",
         "phone_quote": "765-878-2267",
         "coverage_quotes": [
-          "From routine maintenance and warranty work to appliance repairs, roof service, electrical diagnostics, and major RV repairs, our certified technicians help keep you camping with confidence.",
-          "Yes, we service most travel trailers, fifth wheels, toy haulers, and motorhomes."
+          "We",
+          "have",
+          "the",
+          "best",
+          "RV",
+          "Service",
+          "department",
+          "in",
+          "Kokomo,",
+          "IN."
         ],
-        "type_quote": "RV Service & Repair in Kokomo, Indiana",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Service & Repair in Kokomo, Indiana"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1138,16 +1317,22 @@
       "region": null,
       "spec": null,
       "evidence": {
-        "checked": "https://www.yorkrvservice.com",
-        "phone_quote": "Ph:765-634-8652",
+        "checked": "https://www.yorkrvservice.com/contact-4",
+        "phone_quote": "765-634-8652",
         "coverage_quotes": [
-          "YORK RV SERVICE has the proper equipment and experience to locate, repair and/or replace the issue quickly and effectively.",
-          "Call us to take care of your Preventative Maintenance needs today."
+          "4203",
+          "E.",
+          "Jackson",
+          "St.",
+          "Muncie,",
+          "IN",
+          "47303"
         ],
-        "type_quote": "Rv Parts & Repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Rv Parts & Repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1169,15 +1354,26 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.sunriservindy.com/home",
-        "phone_quote": "To schedule an appointment call or text 765-393-5335",
+        "phone_quote": "765-393-5335",
         "coverage_quotes": [
-          "We offer mobile appointments for quick service, as well as our own property to bring your motorhome, 5th wheel, or camper trailer for major repairs.",
-          "With over two decades in the auto and RV service industry, Chad brings a vast knowledge of mechanical and RV coach repair to Indiana."
+          "brings",
+          "a",
+          "vast",
+          "knowledge",
+          "of",
+          "mechanical",
+          "and",
+          "RV",
+          "coach",
+          "repair",
+          "to",
+          "Indiana"
         ],
-        "type_quote": "Sunrise RV Service LLC",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Sunrise RV Service LLC"
+        },
+        "audited": "2026-12-26"
       },
       "reg": [
         "northern-in",
@@ -1210,13 +1406,31 @@
         "checked": "https://www.stagecoachrvsales.com/rv-service",
         "phone_quote": "765-460-5635",
         "coverage_quotes": [
-          "Stagecoach RV Sales is proud to be your Indiana RV service headquarters in Peru, serving Lafayette and Fort Wayne.",
-          "Whether you own a travel trailer or a motorhome, our technicians will be able to handle whatever it is that needs to be done."
+          "Stagecoach",
+          "RV",
+          "Sales",
+          "is",
+          "proud",
+          "to",
+          "be",
+          "your",
+          "Indiana",
+          "RV",
+          "service",
+          "headquarters",
+          "in",
+          "Peru,",
+          "serving",
+          "Lafayette",
+          "and",
+          "Fort",
+          "Wayne."
         ],
-        "type_quote": "RV Service in Peru, IN",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Service in Peru, IN"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1240,15 +1454,28 @@
       "spec": null,
       "evidence": {
         "checked": "https://keiserandsons.com/",
-        "phone_quote": "765-447-6060 (7654476060)",
+        "phone_quote": "765-447-6060",
         "coverage_quotes": [
-          "RV repair has been part of our family tradition since the early 1960s.",
-          "RV Collision & Damage Repair for Campers in Lafayette, Indiana"
+          "the",
+          "shop",
+          "serves",
+          "owners",
+          "from",
+          "Lafayette,",
+          "West",
+          "Lafayette,",
+          "and",
+          "the",
+          "surrounding",
+          "Tippecanoe",
+          "County",
+          "area."
         ],
-        "type_quote": "Keiser And Sons - RV Repair in Lafayette, Indiana Formerly JKB Campers",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Keiser And Sons - RV Repair in Lafayette, Indiana Formerly JKB Campers"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1274,16 +1501,22 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.quicknoutrvservices.com/",
-        "phone_quote": "(260) 333-2084 (+12603332084)",
+        "phone_quote": "(260) 333-2084",
         "coverage_quotes": [
-          "Quick-N-Out RV Services is a trusted mobile RV service company dedicated to keeping your RV safe, reliable, and road-ready",
-          "2309 Laforge Ln Auburn, IN 46706 United States",
-          "Auburn & DeKalb County, IN"
+          "2309",
+          "Laforge",
+          "Ln",
+          "Auburn,",
+          "IN",
+          "46706",
+          "United",
+          "States"
         ],
-        "type_quote": "Expert RV Repair & Maintenance in Auburn, IN",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Expert RV Repair & Maintenance in Auburn, IN"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1313,13 +1546,25 @@
         "checked": "http://www.daves-mobile-rv.com/",
         "phone_quote": "260-316-6924",
         "coverage_quotes": [
-          "Daves Mobile RV Repair is your trusted mobile RV repair service serving Angola, IN, and nearby areas.",
-          "Yes, we provide mobile RV repair services within a 50-mile radius of Angola, including nearby campgrounds and parks."
+          "your",
+          "trusted",
+          "mobile",
+          "RV",
+          "repair",
+          "service",
+          "serving",
+          "Angola,",
+          "IN,",
+          "and",
+          "nearby",
+          "areas"
         ],
-        "type_quote": "Trusted and Convenient Mobile RV Repair Services Proudly Serving All of Steuben County, IN",
+        "licence": null,
+        "earlier": {
+          "type_quote": "Trusted and Convenient Mobile RV Repair Services Proudly Serving All of Steuben County, IN"
+        },
         "emergency_quote": "Our emergency RV services respond quickly across Angola and nearby areas",
-        "roadside_quote": null,
-        "licence": null
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1344,13 +1589,31 @@
         "checked": "https://www.williamsonrv.com/",
         "phone_quote": "812-216-5640",
         "coverage_quotes": [
-          "At Williamson RV we can help you with any stage of your RV experience as we offer Sales, Service, and Rentals.",
-          "2706 N US 31, Seymour, IN 47274"
+          "Williamson",
+          "RV",
+          "in",
+          "Seymour,",
+          "Indiana",
+          "offers",
+          "new",
+          "and",
+          "used",
+          "RVs",
+          "for",
+          "sale",
+          "along",
+          "with",
+          "service,",
+          "parts,",
+          "rentals",
+          "and",
+          "storage."
         ],
-        "type_quote": "Sales, Service, and Rentals",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Sales, Service, and Rentals"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1373,15 +1636,24 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.showalterrv.com/rv-service",
-        "phone_quote": "574.773.2670 (574-773-2670)",
+        "phone_quote": "574.773.2670",
         "coverage_quotes": [
-          "If you need some work done on your RV, we at Showalter RV are able to help get it back into working order so you can get back on the road.",
-          "Sales: 2581 E Market Street Nappanee, IN 46550"
+          "We",
+          "have",
+          "the",
+          "best",
+          "RV",
+          "Service",
+          "department",
+          "in",
+          "Nappanee,",
+          "IN."
         ],
-        "type_quote": "RV Service in Nappanee, IN",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Service in Nappanee, IN"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1406,13 +1678,16 @@
         "checked": "https://fivestarrvrepair.com/",
         "phone_quote": "+1 (574) 238-1456",
         "coverage_quotes": [
-          "Located in Wakarusa, Indiana",
-          "Truck Bed Lifts, RV Repair, Airstream RV Repair, and RV Restoration."
+          "Located",
+          "in",
+          "Wakarusa,",
+          "Indiana"
         ],
-        "type_quote": "5 Star RV and Trailer Repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "5 Star RV and Trailer Repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1432,18 +1707,26 @@
         "Fort Wayne"
       ],
       "region": null,
-      "spec": "We do not service the chassis's on motorhomes.",
+      "spec": "The site says closed until May 1. Call first. We do not service the chassis's on motorhomes.",
       "evidence": {
         "checked": "https://gmanrv.com/",
         "phone_quote": "(260) 557-6935",
         "coverage_quotes": [
-          "Do to the economic problems I will be serving the Fort Wayne area only.",
-          "We travel to your location whether the unit is at a campground, at the house, or at a storage facility."
+          "I",
+          "will",
+          "be",
+          "serving",
+          "only",
+          "the",
+          "Fort",
+          "Wayne",
+          "area."
         ],
-        "type_quote": "Professional repair service that comes to you at your campsite or your home!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Professional repair service that comes to you at your campsite or your home!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1472,7 +1755,9 @@
         "coverage_quotes": [
           "Being campers, we are passionate about servicing the many varieties of RVs coming into our facility.",
           "Our shop can do new installs, apply paint protection, winterize and de-winterize, and wash your RV for that next road trip."
-        ]
+        ],
+        "checked": "https://inmotionrvservice.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1509,7 +1794,9 @@
           "As your locally-owned and operated RV repair shop, we ensure that your RV is operating smoothly.",
           "Smitty's Auto & RV is here to help get your RV back on the road.",
           "A Few of our Offerings :"
-        ]
+        ],
+        "checked": "https://www.smittys-autorv.com/rv-service-and-repair",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1541,7 +1828,9 @@
           "Certified RV technicians Same-day appointments available.",
           "Some warranty work accepted all RV makes/models serviced Mobile service options.",
           "10667 Andrade Dr. Zionsville, IN 46077"
-        ]
+        ],
+        "checked": "https://touchdownrv.com/rv-service-and-repair/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1570,7 +1859,9 @@
         "coverage_quotes": [
           "We repair roofs, sealants, seams, vents, and slide seals to prevent leaks and stop water intrusion before it becomes a major issue.",
           "Whether you need routine maintenance, appliance repair, electrical or plumbing help, roof and sealant work, or emergency services, we've got you covered."
-        ]
+        ],
+        "checked": "https://mattinthehatrv.com/rv-repair-services-2",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1599,7 +1890,9 @@
         "coverage_quotes": [
           "I'm able to do a lot of plumbing, electrical, and mechanical work.",
           "I also do a lot more, such as winterizing and dewinterizing, towing, and preventive maintenance."
-        ]
+        ],
+        "checked": "https://www.wildharervrepairllc.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1634,7 +1927,9 @@
           "Located in Whiteland, Indiana, we proudly serve RV owners across Central Indiana including Greenwood, Franklin, Whiteland, Martinsville, and beyond.",
           "We service ALL RVs.",
           "Whether it's a quick fix or a full system overhaul, we're here to help keep your RV adventures rolling."
-        ]
+        ],
+        "checked": "https://cindyrv.com/service/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1664,7 +1959,9 @@
           "We specialize in servicing motorhomes, fifth wheels, travel trailers, and toy haulers.",
           "Our services include preventive maintenance, repair, troubleshooting, brake, and electrical inspections, and upgrade installations.",
           "Family Owned and Operated Since 1951."
-        ]
+        ],
+        "checked": "https://alexandersllc.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1694,7 +1991,9 @@
         "coverage_quotes": [
           "At Fun Time Campers, we have over 100 years of combined experience in the RV repair industry",
           "Our factory-trained and certified mechanics can handle all of your needs from major collision repairs to minor door hinge replacements to routine maintenance."
-        ]
+        ],
+        "checked": "https://www.funtimecampers.com/service/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1729,7 +2028,9 @@
         "coverage_quotes": [
           "Our certified technicians work on all major brands and handle the full range of RV repair, from simple warranty jobs to frame inspections and complex structural work.",
           "Elmwood Ave sits at a practical crossroads for the south side of Indianapolis, which means we see RV owners from across the metro: people coming down from Carmel and Fishers, up from Greenwood and Franklin, and east from the suburbs toward Shelbyville."
-        ]
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/indiana/indianapolis/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1761,7 +2062,9 @@
           "Technicians from our on-site service center can provide the necessary TLC while you camp here, or they can perform mobile RV service at any central Indiana location.",
           "Our fully insured master technicians are equipped to do their work anywhere, presenting an expedient option for time-strapped RV owners.",
           "Family owned and operated since 1968"
-        ]
+        ],
+        "checked": "https://www.sandhcampground.com/rv-service/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1793,7 +2096,9 @@
           "We Offer both Mobile and In-Shop services to accommodate your needs and minimize downtime.",
           "Our mobile on-site service covers Northeast Indiana, Southern Michigan and Northwest Ohio where we bring the expertise and tools to you.",
           "Our shop is conveniently located on US-20 in LaGrange, IN."
-        ]
+        ],
+        "checked": "https://www.offmaprv.com/services",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1823,7 +2128,9 @@
           "We would love to Help you with your RV.",
           "Let our 60 plus years of RV Experience work for you!",
           "We can accommodate sidewall replacements, floors, and roofs."
-        ]
+        ],
+        "checked": "https://affinityrvgroup.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1852,7 +2159,9 @@
         "coverage_quotes": [
           "The Phoenix USA RV Service Center in Elkhart, Indiana provides expert maintenance and repair for Phoenix Cruiser and Phoenix TRX motorhomes, as well as select Class B+ and Class C RVs.",
           "Keep your Phoenix Cruiser or Phoenix TRX performing at its best with professional RV service backed by the same team that builds your coach."
-        ]
+        ],
+        "checked": "https://www.phoenixusarv.com/service-rvs-dealership--service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1885,10 +2194,11 @@
         "emergency_quote": null,
         "roadside_quote": null,
         "coverage_quotes": [
-          "Our service department is authorized in RV appliances, wiring, plumbing, carpentry, exterior repair, and drivability on most makes and models.",
           "Ben Davis RV has been a trusted Winnebago dealer for over 30 yrs",
           "Your trusted source for RV and Camper Sales in Auburn."
-        ]
+        ],
+        "checked": "https://www.bendavisrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1922,7 +2232,9 @@
         "coverage_quotes": [
           "4ZS RVS INC. is proud to provide quality service to Northern and Central Indiana, including Wabash, Fort Wayne, Kokomo, Indianapolis, and beyond.",
           "We have the equipment and experience to get your RV in prime shape and that means more road time for you."
-        ]
+        ],
+        "checked": "https://www.4zsrvs.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1953,7 +2265,9 @@
           "At Wild Harvest RV Sales, Service, and Rentals, we pride ourselves on being a one-stop destination for all your recreational vehicle needs, from essential repairs to exciting upgrades and add-ons.",
           "A family business that started with an idea turned into a 5 bay service facility.",
           "We Service All Makes & Models"
-        ]
+        ],
+        "checked": "https://wildharvestrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1973,7 +2287,7 @@
         "Michigan City"
       ],
       "region": "LaPorte County",
-      "spec": null,
+      "spec": "Closed for the winter. The site says it reopens April 1.",
       "evidence": {
         "phone_quote": "(219) 262-4016",
         "type_quote": "Rv Renovations and Repairs - RV Renovations, RV Repairs",
@@ -1983,7 +2297,9 @@
           "repairs? Yes! we do a lot of repairs",
           "Water rot, rubber roofs, flooring, plumbing, electrical, cabinetry, appliances, reseals , winterize , dewinterize , some side wall repairs, etc...",
           "All work is done by appointment, we only work on one coach at a time, so you'll know just when you'll drop it off and when it'll be done, no leaving your coach for months waiting ."
-        ]
+        ],
+        "checked": "https://rvrenovationsandrepair.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2016,7 +2332,9 @@
           "Lee's Country RV is proud to offer one of the best service departments in the central Indiana area for your Motorhome.",
           "We service everything you might need from winterizing to a major rebuild.",
           "For almost 20 years, our RVIA Certified technicians have been providing quality work and a commitment to RV service that sets only the highest standards for the RV industry."
-        ]
+        ],
+        "checked": "https://www.leescountryrv.com/rv-service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2051,9 +2369,10 @@
         "roadside_quote": null,
         "coverage_quotes": [
           "We're right between Fort Wayne and Warsaw on US-30, which means customers from Auburn, Angola, Huntington, and Wabash all have a direct route to our service bays.",
-          "Our team works on all major RV brands.",
-          "We're open Monday through Sunday."
-        ]
+          "Our team works on all major RV brands."
+        ],
+        "checked": "https://www.bluecompassrv.com/locations/indiana/fort-wayne/service",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2084,7 +2403,9 @@
           "Servicing Central Indiana within 100 miles of the Indianapolis area.",
           "Whether at your home or at a campsite, we make many on-site RV repairs.",
           "After almost 25 years of experience, we have the expertise in all types of motor homes, travel trailers and fifth wheels."
-        ]
+        ],
+        "checked": "https://www.wardsrv.com/",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2115,7 +2436,9 @@
         "coverage_quotes": [
           "We inspect and repair Fifth Wheel, Travel Trailer, Class A, Class B, and Class C recreational vehicles in the Indianapolis, Bloomington, and Evansville area.",
           "We provide services and repairs on all RV brands (including electrical, plumbing, appliances, interior and exterior repairs, and more)."
-        ]
+        ],
+        "checked": "https://thervtech.com/services",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -2152,7 +2475,10 @@
           "We offer extended area solutions for on-site RV Repair and RV Service.",
           "We offer Services on all types of recreational vehicles including: Class A, Class B, Class C, Fifth Wheels, and Travel Trailers.",
           "Our mobile RV repair is perfect for when you don't have the time or the resources to take your unit to a shop or leave it at a shop for an extended period of time."
-        ]
+        ],
+        "checked": "https://www.greatlakesrvservice.com/",
+        "audited": "2026-12-26",
+        "note": "Phone read on /contact-us."
       }
     }
   ]

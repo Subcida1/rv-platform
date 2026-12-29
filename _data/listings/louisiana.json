@@ -73,12 +73,26 @@
         "checked": "https://www.ateammobilervrepair.com/",
         "phone_quote": "(504) 417-0098",
         "coverage_quotes": [
-          "Servicing South LA & MS Gulf Coast"
+          "ATeam",
+          "Mobile",
+          "RV",
+          "Repair,",
+          "LLC.",
+          "is",
+          "a",
+          "Mobile",
+          "RV",
+          "Repair",
+          "Shop",
+          "in",
+          "Luling,",
+          "LA."
         ],
-        "type_quote": "We’re a Mobile RV Repair Shop that comes to your RV for repairs, maintenance, & service.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We’re a Mobile RV Repair Shop that comes to your RV for repairs, maintenance, & service."
+        },
+        "audited": "2026-12-26"
       },
       "reg": [
         "acadiana-la",
@@ -105,12 +119,22 @@
         "checked": "https://enroutervservices.com/",
         "phone_quote": "(337) 381-2024",
         "coverage_quotes": [
-          "We’ll dispatch to your driveway, campground site, or storage lot anywhere in Southwest Louisiana"
+          "En",
+          "Route",
+          "is",
+          "based",
+          "in",
+          "Sulphur",
+          "and",
+          "serves",
+          "Southwest",
+          "Louisiana"
         ],
-        "type_quote": "En Route RV Services is a family-owned mobile RV repair company serving Southwest Louisiana from a base in Sulphur, LA.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "En Route RV Services is a family-owned mobile RV repair company serving Southwest Louisiana from a base in Sulphur, LA."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -145,22 +169,17 @@
         "checked": "https://refugerv.com/",
         "phone_quote": "(318) 491-6365",
         "coverage_quotes": [
-          "Based in Glenmora, Louisiana, Refuge RV Repair & Care proudly serves RV owners across Central and South Louisiana.",
-          "Alexandria, Louisiana",
-          "Pineville, Louisiana",
-          "Baton Rouge, Louisiana",
-          "Lake Charles, Louisiana",
-          "Lafayette, Louisiana",
-          "Oakdale, Louisiana",
-          "Ville Platte, Louisiana",
-          "Mamou, Louisiana",
-          "Eunice, Louisiana",
-          "Opelousas, Louisiana"
+          "Based",
+          "in",
+          "Glenmora,",
+          "Louisiana"
         ],
-        "type_quote": "We are a mobile RV repair service company, that is 100% Veteran Owned.",
-        "emergency_quote": "📍 100-Mile Radius of Glenmora, LA (Emergency Service up to 150 miles)",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We are a mobile RV repair service company, that is 100% Veteran Owned."
+        },
+        "emergency_quote": "(Emergency Service up to 150 miles)",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -183,12 +202,19 @@
         "checked": "https://expertrvs.com/",
         "phone_quote": "(337)400-1988",
         "coverage_quotes": [
-          "Our mission is to provide RV owners in Acadiana and surrounding area top quality RV repairs on their preferred location for a hassle free experience."
+          "12996",
+          "Louisiana",
+          "Highway",
+          "92,",
+          "Maurice,",
+          "Louisiana",
+          "70555"
         ],
-        "type_quote": "Enjoy quality RV repairs without the hassle. We come to your location, any time, anywhere! Mobile RV Repair",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Enjoy quality RV repairs without the hassle. We come to your location, any time, anywhere! Mobile RV Repair"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -211,12 +237,22 @@
         "checked": "https://www.techrvllc.com/",
         "phone_quote": "337-288-4501",
         "coverage_quotes": [
-          "Serving Acadiana & Surrounding Areas - Located in Maurice, LA"
+          "Serving",
+          "Acadiana",
+          "&",
+          "Surrounding",
+          "Areas",
+          "-",
+          "Located",
+          "in",
+          "Maurice,",
+          "LA"
         ],
-        "type_quote": "Complete Repair Services for Your Recreational Vehicles",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Complete Repair Services for Your Recreational Vehicles"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -237,14 +273,26 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.rvrepairguy.com/about",
-        "phone_quote": "Call or text (318-317-1725)",
+        "phone_quote": "(318) 317-1725",
         "coverage_quotes": [
-          "serving the Toledo Bend Reservoir area and surrounding communities in Louisiana and East Texas"
+          "a",
+          "locally",
+          "owned",
+          "mobile",
+          "RV",
+          "repair",
+          "service",
+          "based",
+          "in",
+          "Union",
+          "Springs,",
+          "Louisiana"
         ],
-        "type_quote": "RV Repair Guy is a locally owned mobile RV repair service based in Union Springs, Louisiana",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Repair Guy is a locally owned mobile RV repair service based in Union Springs, Louisiana"
+        },
+        "audited": "2026-12-26"
       },
       "reg": "central-la"
     },
@@ -281,27 +329,19 @@
       "spec": null,
       "evidence": {
         "checked": "https://rvrepairshopla.com/",
-        "phone_quote": "Phone: (985) 510-0930",
+        "phone_quote": "(985) 510-0930",
         "coverage_quotes": [
-          "Hammond, LA",
-          "Covington, LA",
-          "Slidell, LA",
-          "Mandeville, LA",
-          "Denham Springs, LA",
-          "Zachary, LA",
-          "Baker, LA",
-          "Walker, LA",
-          "Amite, LA",
-          "Folsom, LA",
-          "Tickfaw, LA",
-          "Roseland, LA",
-          "Madisonville, LA",
-          "Port Vincent, LA"
+          "Serving",
+          "the",
+          "Ponchatoula,",
+          "LA",
+          "area"
         ],
-        "type_quote": "At Jake's Mobile RV, we specialize in keeping your recreational vehicles road-ready with dependable, mobile services.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At Jake's Mobile RV, we specialize in keeping your recreational vehicles road-ready with dependable, mobile services."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -326,12 +366,22 @@
         "checked": "https://onsitervguy.com/",
         "phone_quote": "337-313-2766",
         "coverage_quotes": [
-          "Serving all of Calcasieu Parish and the surrounding areas"
+          "Serving",
+          "all",
+          "of",
+          "Calcasieu",
+          "Parish",
+          "and",
+          "the",
+          "surrounding",
+          "areas"
         ],
-        "type_quote": "This includes repairs of engines and generators to ensure optimal performance on the road.",
-        "emergency_quote": "That's why we offer after-hours services specifically for emergency-related issues.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "This includes repairs of engines and generators to ensure optimal performance on the road."
+        },
+        "emergency_quote": "Available 24/7 for emergency services",
+        "audited": "2026-12-26"
       },
       "reg": "southwest-la"
     },
@@ -355,12 +405,18 @@
         "checked": "https://www.twinsrvrepair.com/",
         "phone_quote": "832-960-8175",
         "coverage_quotes": [
-          "Proudly serving all state of Louisiana"
+          "across",
+          "the",
+          "entire",
+          "state",
+          "of",
+          "Louisiana"
         ],
-        "type_quote": "No matter where you are in Louisiana, we bring our expertise directly to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "No matter where you are in Louisiana, we bring our expertise directly to you."
+        },
+        "audited": "2026-12-26"
       },
       "reg": [
         "northwest-la",
@@ -391,14 +447,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.rvrebuildspecialist.com/",
-        "phone_quote": "Call (337) 466-7042 to schedule an inspection or request mobile RV repair.",
+        "phone_quote": "(337) 466-7042",
         "coverage_quotes": [
-          "we serve RV owners across Acadia Parish, Evangeline Parish, and neighboring communities"
+          "4509",
+          "US-190,",
+          "Eunice,",
+          "LA",
+          "70535,",
+          "United",
+          "States"
         ],
-        "type_quote": "Located at 4509 US-190, Eunice, LA 70535, Rv Rebuild Specialist is your full-service RV repair and restoration partner.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Located at 4509 US-190, Eunice, LA 70535, Rv Rebuild Specialist is your full-service RV repair and restoration partner."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -421,12 +484,18 @@
         "checked": "https://leosrvservice.com/",
         "phone_quote": "225-772-4305",
         "coverage_quotes": [
-          "Leo's RV Service, LLC is a fully insured, local company, licensed to do business in Louisiana."
+          "licensed",
+          "to",
+          "do",
+          "business",
+          "in",
+          "Louisiana"
         ],
-        "type_quote": "Leo’s RV Service, LLC not only offers competent and timely service but also convenience. Our motto is “WE COME TO YOU”",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Leo’s RV Service, LLC not only offers competent and timely service but also convenience. Our motto is “WE COME TO YOU”"
+        },
+        "audited": "2026-12-26"
       },
       "reg": [
         "northwest-la",
@@ -455,14 +524,23 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.almrv.com/",
-        "phone_quote": "504-457-7518",
+        "phone_quote": "(504) 457-7518",
         "coverage_quotes": [
-          "Mobile service within about an hour of Norco."
+          "Serving",
+          "RV",
+          "owners",
+          "within",
+          "one",
+          "hour",
+          "of",
+          "Norco,",
+          "Louisiana."
         ],
-        "type_quote": "Certified mobile RV repair. We come to you.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Certified mobile RV repair. We come to you."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -512,14 +590,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://magnoliacamperrepair.com/mcr-home",
-        "phone_quote": "985-858-5000",
+        "phone_quote": "985.858.5000",
         "coverage_quotes": [
-          "Locally owned and Operated in Houma, LA"
+          "Locally",
+          "owned",
+          "and",
+          "Operated",
+          "in",
+          "Houma,",
+          "LA"
         ],
-        "type_quote": "Whether you are looking for camper, RV, or 5th Wheel repairs or routine maintenance, Magnolia Camper Repair is the local and affordable option!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Whether you are looking for camper, RV, or 5th Wheel repairs or routine maintenance, Magnolia Camper Repair is the local and affordable option!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -544,12 +629,31 @@
         "checked": "http://aallaboutrvs.com/",
         "phone_quote": "(337) 853-0638",
         "coverage_quotes": [
-          "Serving Lake Charles, LA and the Surrounding Areas"
+          "We",
+          "provide",
+          "reliable",
+          "mobile",
+          "RV",
+          "repair",
+          "and",
+          "maintenance",
+          "in",
+          "Lake",
+          "Charles,",
+          "Sulphur,",
+          "Westlake,",
+          "Moss",
+          "Bluff,",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "RV Electrical Repair • RV Roof Leak Repair • RV Engine Repair • Emergency RV Repair",
-        "emergency_quote": "Emergency RV repairs are handled promptly to get you back on the road quickly.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV Electrical Repair • RV Roof Leak Repair • RV Engine Repair • Emergency RV Repair"
+        },
+        "emergency_quote": "24/7 - Call Today!",
+        "audited": "2026-12-26"
       }
     },
     {
@@ -578,16 +682,22 @@
       "region": "SWLA",
       "spec": null,
       "evidence": {
-        "checked": "https://gulfgaterv.net/",
+        "checked": "https://gulfgaterv.net/contact",
         "phone_quote": "337-433-8967",
         "coverage_quotes": [
-          "Sulphur, LA Lake Charles Westlake Moss Bluff Carlyss Vinton Hackberry",
-          "Trusted RV Parts & Service Proudly Serving SWLA Since 2006"
+          "4753",
+          "East",
+          "Napoleon",
+          "Street,",
+          "Sulphur,",
+          "LA,",
+          "USA"
         ],
-        "type_quote": "Roof Repair & Replacement Slideout Repair A/C & Furnace Diagnostics Water Damage Repair Electrical & Plumbing Repair Awning Repair General RV Repair Mobile RV Service",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Roof Repair & Replacement Slideout Repair A/C & Furnace Diagnostics Water Damage Repair Electrical & Plumbing Repair Awning Repair General RV Repair Mobile RV Service"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -615,41 +725,51 @@
         "checked": "https://www.primeauxrv.com/rv-service",
         "phone_quote": "(337) 886-3330",
         "coverage_quotes": [
-          "We also accept outside service on all travel trailers and fifth wheels"
+          "4715",
+          "NW",
+          "Evangeline",
+          "TRWY,",
+          "Carencro,",
+          "LA",
+          "70520"
         ],
-        "type_quote": "- Brake and axle",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "- Brake and axle"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
       "n": "Gauthiers' RV Center",
-      "c": "Lafayette, LA",
+      "c": "Scott, LA",
       "p": "337-235-8547",
       "u": "https://www.gauthiersrv.com/service",
       "t": "center",
       "e": false,
       "r": false,
-      "d": "Gauthiers' RV Center runs an RV repair and service department in Lafayette with 11 service bays and a skilled team, handling fifth wheels, travel trailers, toy haulers and destination trailers. Work includes trailer hitch and 5th wheel hitch installation and adjustments, brake controller installation, collision and body repair, metal replacement and structure repair, roof replacement and maintenance, appliance and air conditioner repair, and 12V/110V wiring. It states plainly that it repairs Class C motorhomes coach only with no powertrain.",
+      "d": "Gauthiers' RV Center runs an RV repair and service department in Scott, just west of Lafayette, with 11 service bays and a skilled team, handling fifth wheels, travel trailers, toy haulers and destination trailers. Work includes trailer hitch and 5th wheel hitch installation and adjustments, brake controller installation, collision and body repair, metal replacement and structure repair, roof replacement and maintenance, appliance and air conditioner repair, and 12V/110V wiring. It states plainly that it repairs Class C motorhomes coach only with no powertrain.",
       "g": [
         "service center",
         "body/collision"
       ],
-      "base": "Lafayette",
-      "areas": [],
+      "base": "Scott",
+      "areas": [
+        "Lafayette"
+      ],
       "region": null,
       "spec": "We repair Class C Motorhomes (no powertrain/coach only), Fifth Wheels, Travel Trailers, Toy Haulers, Horse Trailers and Destination Trailers.",
       "evidence": {
         "checked": "https://www.gauthiersrv.com/service",
-        "phone_quote": "Call or Text: 337-235-8547",
+        "phone_quote": "337-235-8547",
         "coverage_quotes": [
-          "With 11 service bays and a highly skilled team, our Service Shop is well equipped to handle a variety of RV types, including fifth wheels, travel trailers, toy haulers, destination trailers and more."
+          "124 N Ambassador Caffery Pkwy Scott, LA 70583"
         ],
-        "type_quote": "We repair Class C Motorhomes (no powertrain/coach only), Fifth Wheels, Travel Trailers, Toy Haulers, Horse Trailers and Destination Trailers.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We repair Class C Motorhomes (no powertrain/coach only), Fifth Wheels, Travel Trailers, Toy Haulers, Horse Trailers and Destination Trailers."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -671,14 +791,24 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.courvellesrv.com/service",
-        "phone_quote": "Parts & Service: 337-678-6044",
+        "phone_quote": "337-678-6044",
         "coverage_quotes": [
-          "3629 I-49 S. Service Rd. | Opelousas, LA 70570"
+          "3629",
+          "I-49",
+          "S.",
+          "Service",
+          "Rd.",
+          "|",
+          "Opelousas,",
+          "LA",
+          "70570"
         ],
-        "type_quote": "We have a fully equipped service center to handle your job big or small.",
-        "emergency_quote": "After hours appointments available NOW! Call to schedule.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We have a fully equipped service center to handle your job big or small.",
+          "emergency_quote": "After hours appointments available NOW! Call to schedule."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -700,14 +830,31 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.bentsrv.com/rv-service",
-        "phone_quote": "BENT'S RV BOUTTE 14412 US-90 Boutte, LA 70039 985-200-8292",
+        "phone_quote": "985-200-8292",
         "coverage_quotes": [
-          "Whether you purchased your RV from us or not, we are here to serve you."
+          "Bent's",
+          "RV",
+          "offers",
+          "quality",
+          "RV",
+          "service",
+          "and",
+          "repair",
+          "to",
+          "customers",
+          "located",
+          "in",
+          "Boutte",
+          "and",
+          "near",
+          "Hammond,",
+          "Louisiana."
         ],
-        "type_quote": "We’re proud to offer nearly 30 service bays and a team of 20 repair professionals. Have serious body damage? We also have a body shop!",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "We’re proud to offer nearly 30 service bays and a team of 20 repair professionals. Have serious body damage? We also have a body shop!"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -735,12 +882,20 @@
         "checked": "https://berrylandcampers.com/collision-rv-repair",
         "phone_quote": "(985) 370-7001",
         "coverage_quotes": [
-          "Berryland Campers’ team of RV repair experts service Ponchatoula, New Orleans, Baton Rouge, South Louisiana, Mississippi, and Gulf Coast areas, and more."
+          "42775",
+          "Pleasant",
+          "Ridge",
+          "Road",
+          "Ext.,",
+          "Ponchatoula,",
+          "LA",
+          "70454"
         ],
-        "type_quote": "Berryland Campers specializes in comprehensive motorhome collision repair services.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Berryland Campers specializes in comprehensive motorhome collision repair services."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -771,12 +926,20 @@
         "checked": "https://thibstrailers.com/services/rv-service",
         "phone_quote": "337-873-4906",
         "coverage_quotes": [
-          "Lafayette Baton Rouge Lake Charles Alexandria New Iberia Opelousas Surrounding Areas"
+          "906",
+          "South",
+          "Fieldspan",
+          "Road",
+          "Duson,",
+          "LA",
+          "70529"
         ],
-        "type_quote": "At Thibs, we work on trailers, RVs, truck campers, and motorhome repair, whatever keeps your world moving.",
-        "emergency_quote": "Absolutely. Our mobile RV service is designed to address urgent issues promptly.",
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At Thibs, we work on trailers, RVs, truck campers, and motorhome repair, whatever keeps your world moving.",
+          "emergency_quote": "Absolutely. Our mobile RV service is designed to address urgent issues promptly."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -827,14 +990,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://rv-masters.com/",
-        "phone_quote": "Phone: (504) 466-3431",
+        "phone_quote": "(504) 466-3431",
         "coverage_quotes": [
-          "1041 E. Airline Hwy.Laplace, LA 70068"
+          "1041",
+          "E.",
+          "Airline",
+          "Hwy.,",
+          "Laplace,",
+          "LA",
+          "70068"
         ],
-        "type_quote": "At RV Masters, our certified technicians perform a wide variety of RV repair services.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "At RV Masters, our certified technicians perform a wide variety of RV repair services."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -924,14 +1094,20 @@
       "spec": null,
       "evidence": {
         "checked": "https://billyt.com/",
-        "phone_quote": "Phone: (337) 233-7494",
+        "phone_quote": "(337) 233-7494",
         "coverage_quotes": [
-          "We serve Scott, LA, and all surrounding areas."
+          "1721",
+          "Renaud",
+          "Drive,",
+          "Scott,",
+          "LA",
+          "70583"
         ],
-        "type_quote": "RV repair services | RV chassis upgrades | Shock absorbers for RVs",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "RV repair services | RV chassis upgrades | Shock absorbers for RVs"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -959,12 +1135,27 @@
         "checked": "https://selectrvandbusrepair.net/",
         "phone_quote": "(318) 641-8610",
         "coverage_quotes": [
-          "we proudly serve Alexandria, Pineville, Ball, and the surrounding areas."
+          "Conveniently",
+          "located",
+          "in",
+          "Ball,",
+          "Louisiana,",
+          "we",
+          "proudly",
+          "serve",
+          "Alexandria,",
+          "Pineville,",
+          "Ball,",
+          "and",
+          "the",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "Since 1991, we’ve been proud to provide expert repair services for all makes and models of buses, recreational vehicles, and motorhomes.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Since 1991, we’ve been proud to provide expert repair services for all makes and models of buses, recreational vehicles, and motorhomes."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -988,14 +1179,21 @@
       "spec": null,
       "evidence": {
         "checked": "https://www.cenlarv.com/rv-service",
-        "phone_quote": "Cenla RV Center - Alexandria 1916 North Bolton Avenue Alexandria, LA 71303 (318) 445-6981",
+        "phone_quote": "(318) 445-6981",
         "coverage_quotes": [
-          "Schedule service at Cenla RV Center in Alexandria and Monroe, LA"
+          "1916",
+          "North",
+          "Bolton",
+          "Avenue,",
+          "Alexandria,",
+          "LA",
+          "71303"
         ],
-        "type_quote": "Our online scheduler lets you reserve a convenient time for appliance service, battery maintenance, tire pressure checks, brake service, AC repairs, or any repair.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Our online scheduler lets you reserve a convenient time for appliance service, battery maintenance, tire pressure checks, brake service, AC repairs, or any repair."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1019,12 +1217,19 @@
         "checked": "https://www.millersrv.com/service-dept",
         "phone_quote": "(225) 275-2940",
         "coverage_quotes": [
-          "12912 Florida Blvd Baton Rouge, LA 70815"
+          "12912",
+          "Florida",
+          "Blvd",
+          "Baton",
+          "Rouge,",
+          "LA",
+          "70815"
         ],
-        "type_quote": "Keep your RV running smoothly with our comprehensive maintenance and repair services.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "Keep your RV running smoothly with our comprehensive maintenance and repair services."
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1046,14 +1251,26 @@
       "spec": null,
       "evidence": {
         "checked": "https://greatamericanrv.com/locations/hammond-la",
-        "phone_quote": "Service: (844) 642-4944",
+        "phone_quote": "(844) 642-4944",
         "coverage_quotes": [
-          "10241 Destination Drive, Hammond, LA 70403"
+          "Serving",
+          "Hammond,",
+          "Baton",
+          "Rouge,",
+          "New",
+          "Orleans,",
+          "Mandeville,",
+          "and",
+          "the",
+          "entire",
+          "I-12",
+          "corridor."
         ],
-        "type_quote": "a 54-bay service center staffed by RVTI-certified technicians",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "a 54-bay service center staffed by RVTI-certified technicians"
+        },
+        "audited": "2026-12-26"
       }
     },
     {
@@ -1077,40 +1294,18 @@
         "checked": "https://openroadrvservices.com/",
         "phone_quote": "(337) 794-4610",
         "coverage_quotes": [
-          "Openroad RV Services, LLC is a locally owned and operated RV repair company proudly serving Westlake, LA and surrounding areas."
+          "Serving",
+          "Westlake,",
+          "LA",
+          "and",
+          "surrounding",
+          "areas."
         ],
-        "type_quote": "From RV furnace repair and AC installation to plumbing, electrical diagnostics, roof repair, and full maintenance services, we handle every job with precision and attention to detail.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
-      }
-    },
-    {
-      "n": "All Things RV LLC",
-      "c": "Woodworth, LA",
-      "p": "(318) 321-3322",
-      "u": "https://atrv.net/",
-      "t": "mobile",
-      "e": false,
-      "r": false,
-      "d": "All Things RV LLC is a mobile RV repair and inspection business based in Woodworth, Louisiana. It schedules appointments to come to you rather than requiring you to bring the RV in, and it invites customers to leave contact information or call to arrange service.",
-      "g": [
-        "mobile tech"
-      ],
-      "base": "Woodworth",
-      "areas": [],
-      "region": null,
-      "spec": null,
-      "evidence": {
-        "checked": "https://atrv.net/",
-        "phone_quote": "(318) 321-3322",
-        "coverage_quotes": [
-          "All Things RV is a MOBILE RV Repair and Inspection Business in Woodworth, Louisiana."
-        ],
-        "type_quote": "All Things RV is a MOBILE RV Repair and Inspection Business in Woodworth, Louisiana.",
-        "emergency_quote": null,
-        "roadside_quote": null,
-        "licence": null
+        "licence": null,
+        "earlier": {
+          "type_quote": "From RV furnace repair and AC installation to plumbing, electrical diagnostics, roof repair, and full maintenance services, we handle every job with precision and attention to detail."
+        },
+        "audited": "2026-12-26"
       }
     }
   ]

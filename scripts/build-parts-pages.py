@@ -49,6 +49,7 @@ TYPE_LABEL = {
     "class-a": "Class A",
     "class-b": "Class B",
     "class-c": "Class C",
+    "bus": "Converted bus",
     "toy-hauler": "Toy hauler",
     "truck-camper": "Truck camper",
     "van": "Camper van",
@@ -366,7 +367,7 @@ def build():
     rv_chips = "".join(
         '<button type="button" data-rv="%s" aria-pressed="%s">%s</button>'
         % (v, "false" if v else "true", type_label(v) if v else "Any RV")
-        for v in ("", "class-a", "class-b", "class-c", "travel-trailer", "fifth-wheel", "pop-up",
+        for v in ("", "class-a", "class-b", "class-c", "bus", "travel-trailer", "fifth-wheel", "pop-up",
                   "truck-camper"))
     out.append('''<div class="wrap page-intro w-820 parts-intro">
 <h1>Every part of an RV</h1>

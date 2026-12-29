@@ -57,6 +57,11 @@
      "motorhome bigmotor wheels road"
     ],
     [
+     "bus",
+     "Converted bus (skoolie, shuttle or coach)",
+     "bus motorhome bigmotor wheels road"
+    ],
+    [
      "pm",
      "Park model",
      "pm"
@@ -99,7 +104,7 @@
   [
    "slides",
    "Slide-outs",
-   "tt fw th popup tc c a"
+   "tt fw th popup tc c a bus"
   ],
   [
    "generator",
@@ -122,7 +127,7 @@
   [
    "aquahot",
    "Aqua-Hot heating",
-   "fw b c a"
+   "fw b c a bus"
   ],
   [
    "alde",
