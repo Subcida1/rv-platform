@@ -16,6 +16,7 @@
 
   /* The shared list, plus the rows only solar needs. */
   var APPS = A.list(['fridge12', 'lights', 'furnace', 'vent', 'pump', 'phones', 'laptop']).concat([
+    { cat: 'Heat and cool', n: 'Air conditioner, 13,500 BTU', w4: [1250, 1250, 1250, 1250], h4: [0, 1, 5, 1], step: 0.5, inv: 1, on: 0, note: 'Hours the compressor runs' },
     { cat: 'Everyday', n: 'Propane fridge controls', w4: [18, 18, 18, 18], h4: [24, 24, 24, 24], step: 0, inv: 0, on: 0, note: '' },
     { cat: 'Yours', n: 'Inverter left switched on', w4: [0, 0, 0, 0], h4: [24, 24, 24, 24], step: 0.5, inv: 0, on: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
     { cat: 'Yours', n: 'Your own appliance', w4: [0, 0, 0, 0], h4: [1, 1, 1, 1], step: 0.5, inv: 1, on: 0, type: 1, own: 1, note: '' }
@@ -219,7 +220,7 @@
       '<div class="sz-row"><div><b>Charge controller</b><small>MPPT, 12 V system. Check the panels\' cold-weather open-circuit voltage stays under its limit.</small></div><strong>' + controller(p) + '</strong></div>';
 
     $('sz-tot').innerHTML = c.typed ? 'Using your own figure of <b>' + f(c.typed) + ' Wh</b> a day. Clear the box below to use the list again.' :
-      !day ? 'Nothing added yet.' : 'Adds up to <b>' + (f(low) === f(day) ? f(day) : f(low) + ' to ' + f(day)) + ' watt-hours (Wh)</b> a day' + (f(low) === f(day) ? '.' : ', depending on the season.');
+      !day ? 'Nothing added yet.' : A.SEASONS[S.season] + ' adds up to <b>' + f(use(SEASONS[S.season][1][0])) + ' watt-hours (Wh)</b> a day.' + (f(low) === f(day) ? '' : ' Over the year it runs ' + f(low) + ' to ' + f(day) + ' Wh.');
     $('sz-apps').className = c.typed ? 'sz-mute' : '';
     if (keep !== 'apps') $('sz-apps').innerHTML = appList();
     $('sz-edit').textContent = S.edit ? 'Done' : 'Edit watts';
@@ -240,7 +241,7 @@
   function act(btn) {
     var d = btn.getAttribute('data-act'), i = +btn.getAttribute('data-i'), a = S.apps[i];
     if (d === 'season') { S.season = i; pick(S.apps, i); }
-    else if (d === 'add') { a.on = 1; if (!a.h) a.h = window.RVAppliances.setHours(a, S.season, a.step); }
+    else if (d === 'add') { a.on = 1; if (!a.h4.some(Boolean)) a.h = window.RVAppliances.setHours(a, S.season, a.step); }
     else if (d === 'off') a.on = 0;
     else if (d === 'more' || d === 'less') {
       if (d === 'less' && !a.h) a.on = 0;
@@ -324,7 +325,7 @@
       list.hidden = false;
       input.setAttribute('aria-expanded', 'true');
     };
-    var pick = function (i) {
+    var choose = function (i) {   // not "pick": that name fills in the season's hours
       var it = items[i];
       if (!it) return;
       S.place = it.name; shown = it.name;
@@ -344,14 +345,14 @@
         if (!input.value.trim() || !window.RVSolarPlaces || input.value === shown) return;
         var hit = search(window.RVSolarPlaces, input.value, 8);
         var same = hit.filter(function (h) { return norm(h.name) === norm(input.value) || h.name === 'ZIP ' + input.value.trim(); })[0];
-        if (same) { items = [same]; pick(0); }
+        if (same) { items = [same]; choose(0); }
         else input.value = shown;
         clear.hidden = !input.value;
       }, 150);
     });
     input.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') { close(); return; }
-      if (e.key === 'Enter') { e.preventDefault(); if (!list.hidden) pick(active > -1 ? active : 0); return; }
+      if (e.key === 'Enter') { e.preventDefault(); if (!list.hidden) choose(active > -1 ? active : 0); return; }
       if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && !list.hidden && items.length) {
         e.preventDefault();
         if (list.children[active]) { list.children[active].classList.remove('on'); list.children[active].setAttribute('aria-selected', 'false'); }
@@ -364,7 +365,7 @@
     list.addEventListener('mousedown', function (e) { e.preventDefault(); });
     list.addEventListener('click', function (e) {
       var o = e.target.closest('.srch-opt[data-i]');
-      if (o) pick(+o.getAttribute('data-i'));
+      if (o) choose(+o.getAttribute('data-i'));
     });
     clear.addEventListener('click', function () { input.value = ''; clear.hidden = true; close(); input.focus(); });
   }

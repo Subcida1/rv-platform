@@ -52,5 +52,26 @@ check('wiring safety is on the page', /fuse or breaker/.test(page));
   check('an edit to your own row counts in every season', own.h4.join() === '8,8,8,8');
   check('an edit to a seasonal row changes that season only', seasonal.h4.join() === '4,3,8,3');
 }
+/* The page itself, on a stand-in DOM: a season button has to change the rows and the total. */
+{
+  const els = {}, clicks = {};
+  const el = id => els[id] || (els[id] = { id, value: '', innerHTML: '', style: {}, classList: { toggle() {} },
+    addEventListener(type, fn) { if (type === 'click') clicks[id] = fn; },
+    querySelectorAll: () => [], querySelector: () => null, getAttribute: () => null, setAttribute() {}, focus() {} });
+  const w = { window: { RV_SEASON: 0 }, document: { getElementById: el } };
+  vm.createContext(w);
+  for (const f of ['appliances.js', 'solarsizing.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'assets/js', f), 'utf8'), w);
+  const tap = (act, i) => { const b = { getAttribute: k => k === 'data-act' ? act : String(i) }; clicks.sz({ target: { closest: () => b } }); };
+  const row = name => (els['sz-apps'].innerHTML.split('<div class="sz-app">').find(r => r.includes('<b>' + name)) || '').match(/<output>(.*?)<\/output>/)?.[1];
+  const see = s => { tap('season', s); return [row('LED lights'), row('Furnace fan'), row('Roof vent fan'), els['sz-tot'].innerHTML]; };
+  const winter = see(0), summer = see(2);
+  check('winter rows', winter.slice(0, 3).join() === '6 hours,4 hours,1 hour');
+  check('summer rows', summer.slice(0, 3).join() === '3 hours,Off,8 hours');
+  check('the total names the season and changes', winter[3].startsWith('Winter') && summer[3].startsWith('Summer') && winter[3] !== summer[3]);
+  tap('season', 0); tap('add', S.APPS.findIndex(a => /^Air conditioner/.test(a.n)));
+  check('the air conditioner stays off in winter', row('Air conditioner') === 'Off');
+  tap('season', 2);
+  check('and runs in summer', row('Air conditioner') === '5 hours');
+}
 console.log(`solar-sizing test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

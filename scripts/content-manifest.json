@@ -1794,7 +1794,7 @@
     "invalidated_at": "2026-12-26"
   },
   "tools/solar-sizing.html": {
-    "hash": "8da1d1c041e6c3eb",
+    "hash": "aed73ba0ceb0e5ac",
     "status": "unverified",
     "verified_by": "Claude Opus fresh-context review subagent, 2026-12-23: vent fan runs all year; counts and text rechecked against code 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
