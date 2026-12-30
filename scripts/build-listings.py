@@ -443,6 +443,29 @@ def counts(rows):
     }
 
 
+def title_text(name, c):
+    """The state page title, from the same rows as the cards on the page.
+
+    "Providers", not "Shops", because many of them are mobile only, and parentheses because the
+    mobile ones are inside the total. A state with no mobile provider drops the parentheses.
+    """
+    title = "RV Repair in %s: %d Providers" % (name, c["total"])
+    if c["mobile"]:
+        title += " (%d Mobile)" % c["mobile"]
+    assert len(title) <= 60, "%s: title is %d characters, over 60" % (name, len(title))
+    return title
+
+
+def put_title(text, title, slug):
+    """Write the title into <title>, og:title and twitter:title, or stop: the three must agree."""
+    for pattern in (r"(<title>)[^<]*(</title>)",
+                    r'(<meta property="og:title" content=")[^"]*(")',
+                    r'(<meta name="twitter:title" content=")[^"]*(")'):
+        text, n = re.subn(pattern, lambda m: m.group(1) + esc(title) + m.group(2), text)
+        assert n == 1, "%s: expected one match for %s, found %d" % (slug, pattern, n)
+    return text
+
+
 def _join(parts, oxford=False):
     """'a', 'a and b', 'a, b and c' -- with an optional Oxford comma.
 
@@ -1137,6 +1160,10 @@ def build(kind):
         text = re.sub(r'(<body[^>]*?data-state-name=")[^"]*(")',
                       r"\g<1>" + data["name"] + r"\g<2>", text, count=1)
         assert 'data-state="%s"' % st in text, "%s: no data-state on <body>" % slug
+
+        # The counts in the title went stale on 21 pages (2026-12-29) because a separate script
+        # wrote them. They come from the rows here, so --check catches a stale one.
+        text = put_title(text, title_text(data["name"], out[(slug, "counts")]), slug)
 
         # the script tags, inside markers, written by nobody else
         text = replace_between(text, TAGS_START, TAGS_END, out[(slug, "script-tags")], "scripts")
