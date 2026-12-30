@@ -43,18 +43,6 @@ let failures = 0;
 const TOOLS = [
  ['tire-date',  'tools/tire-date-code.html',  {'#dot-code':'0308'},
   'dot-result', 'third week of 2008'],            // NHTSA's own worked example
- ['tire-none', 'tools/tire-pressure-by-load.html', {'#tpl-l0':'2000','#tpl-r0':'2000','#tpl-l1':'2000','#tpl-r1':'2000'},
-  'tpl-results', 'Pick your tire size'],          // own weights, tire never chosen: the example tire must not answer for them
- ['tire-psi',   'tools/tire-pressure-by-load.html', {'#tpl-size':'st225-75r15','#tpl-range':'E','#tpl-axles':'1','#tpl-l0':'2300','#tpl-r0':'2150'},
-  'tpl-results', '65 psi'],                       // Goodyear table: 2,300 lb + 10% = 2,530, first row at or above is 2,540 lb at 65 psi
- ['tire-over',  'tools/tire-pressure-by-load.html', {'[data-set="tpl-kind"][data-v="tt"]':{click:true},'#tpl-r0':'3100'},
-  'tpl-results', '270 lb too much'],              // ST225/75R15 E holds 2,830 lb at its 80 psi maximum
- ['tire-sticker', 'tools/tire-pressure-by-load.html', {'[data-set="tpl-range"][data-v="D"]':{click:true},'#tpl-r0':'2300','#tpl-placard':'80'},
-  'tpl-results', 'no safe number'],               // the sticker asks for 80 and load range D stops at 65
- ['tire-mh',   'tools/tire-pressure-by-load.html', {'[data-set="tpl-kind"][data-v="mh"]':{click:true},'[data-set="tpl-kind"][data-v="tt"]':{click:true}},
-  'tpl-results', 'no safe number'],               // to motorhome and back keeps the trailer's own entries
- ['tire-rear', 'tools/tire-pressure-by-load.html', {'[data-set="tpl-kind"][data-v="mh"]':{click:true},'#tpl-l0':'2800','#tpl-r0':'2800','#tpl-l1':'3600','#tpl-r1':'3600','#tpl-d1':'1','#tpl-size':'mh225-70r195','#tpl-range':'G'},
-  'tpl-results', '80 / 110 psi'],                 // the rear axle said one tire a side before the size was picked, and it stays that way
  ['breaker',    'tools/watts-to-amps.html', {'#e-watts':'2000'},
   'e-breakers', '15 amp breaker Too much'],       // 16.7 amps
  ['fuel-label', 'tools/fuel-cost.html', {'#f-distance':'2000'},

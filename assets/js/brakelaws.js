@@ -41,6 +41,38 @@
     return s.threshold;
   }
 
+  /* The picture of the weight line. Every state is drawn on the same 0 to 12,000 lb scale so two
+     states can be compared by eye. A threshold with two figures gets one bar for each, because
+     they measure different weights. It adds no rule of its own: the words come from the record. */
+  var SCALE_MAX = 12000;
+  function scale(s) {
+    var t = String(s.drawn || s.threshold || ''), re = /([\d,]+)\s*lb([^,]*)/g, m, out = '';
+    while ((m = re.exec(t))) {
+      var w = parseInt(m[1].replace(/,/g, ''), 10), x = Math.min(100, w / SCALE_MAX * 100);
+      var basis = m[2].trim(), lead = /over\s*$/.test(t.slice(0, m.index)) ? 'Over ' : '';
+      var label = lead + m[1] + ' lb' + (basis ? ' ' + basis : '');
+      out += '<div class="bl-scale" role="img" aria-label="Brakes required from the ' +
+        esc(label) + ' line up, on a scale of 0 to 12,000 lb"><i style="left:' + x + '%"></i><u style="left:' + x + '%"' +
+        (x < 30 ? ' class="l"' : x > 70 ? ' class="r"' : '') + '><span>' + esc(label.charAt(0).toUpperCase() + label.slice(1)) + '</span></u></div>';
+    }
+    if (out) {
+      var also = t.match(/,\s*or (heavier[^,]*)$/);
+      return '<div class="bl-fig">' + out + '<div class="bl-x"><span>0 lb</span><span>12,000 lb</span></div>' +
+        '<div class="bl-key"><span class="req">Brakes required, see conditions' + (also ? ' (also if ' + esc(also[1]) + ')' : '') +
+        '</span><span>Below the line, read the conditions</span></div>' +
+        (s.figNote ? '<p>' + esc(s.figNote) + '</p>' : '') + '</div>';
+    }
+    if (s.shape === 'speed') {
+      var mph = String(s.appliesTo).match(/(\d+)\s*mph/);
+      if (mph) return '<div class="bl-speed"><svg class="bl-sign" viewBox="0 0 56 56" role="img" aria-label="' + mph[1] + ' mph sign">' +
+        '<rect x="6" y="2" width="44" height="52" rx="6" fill="#fff" stroke="#0f172a" stroke-width="3"/>' +
+        '<text x="28" y="33" font-size="24" fill="#0f172a">' + mph[1] + '</text><text x="28" y="47" font-size="11" fill="#0f172a">MPH</text></svg>' +
+        'Above this speed: safety chains or brakes</div>';
+    }
+    return '<div class="bl-fig"><p>No weight line in the state\'s code. Brakes can still be required, so read the rule below.</p><div class="bl-scale none" role="img" aria-label="No weight line"></div>' +
+      '<div class="bl-x"><span>0 lb</span><span>12,000 lb</span></div></div>';
+  }
+
   /* THE SHAPE OF THE RULE, which is the page's actual finding: the states do not agree on the
      threshold and they do not agree on how to write it. Some state a requirement, some state an
      exception that reads backwards, one triggers on speed, one puts it in an inspection standard,
@@ -51,7 +83,7 @@
     exception: 'This state writes it as an exception, which reads backwards from a requirement: a trailer at or below that weight is exempt, and the exemption usually carries a condition.',
     performance: 'This state sets no trailer weight threshold at all. The rule is a stopping standard instead.',
     none: 'This state sets no trailer weight threshold in its own code.',
-    speed: 'This state triggers on speed rather than on weight.',
+    speed: 'This state writes it as a speed rule: what a trailer without brakes may do depends on how fast it is towed.',
     inspection: 'This state puts the threshold in its inspection standard rather than in an equipment mandate, so what a trailer fails is its inspection.',
   };
 
@@ -64,7 +96,7 @@
 
   function lowestWeight(s) {
     if (!s || !s.threshold) return null;
-    var m = String(s.threshold).match(/([\d,]+)\s*lb/);
+    var m = String(s.drawn || s.threshold).match(/([\d,]+)\s*lb/);
     return m ? parseInt(m[1].replace(/,/g, ''), 10) : null;
   }
 
@@ -85,7 +117,7 @@
       var s = byCode[route[i]];
       if (!s) continue;
       out += '<tr><td>' + String(i + 1) + '</td><td>' + esc(s.name) + '</td><td>' +
-        esc(thresholdLine(s)) + '</td><td><a href="' + esc(s.url) + '" target="_blank" ' +
+        esc(thresholdLine(s)) + (s.figNote ? '<br><small>' + esc(s.figNote) + '</small>' : '') + '</td><td><a href="' + esc(s.url) + '" target="_blank" ' +
         'rel="noopener">' + esc(s.section) + '</a></td></tr>';
       var w = lowestWeight(s);
       if (w !== null && (lowest === null || w < lowest)) { lowest = w; lowestState = s; }
@@ -93,7 +125,7 @@
     out += '</tbody></table></div>';
     if (lowestState) {
       out += '<p class="note-sm mb-10">The lowest weight figure on this route is <b>' +
-        esc(lowestState.name) + '</b> at ' + esc(lowestState.threshold) + '. The states measure ' +
+        esc(lowestState.name) + '</b> at ' + esc(lowestState.drawn || lowestState.threshold) + '. The states measure ' +
         'differently (gross weight, unladen weight, GVWR), so compare the rows rather than the ' +
         'numbers: a trailer that trips one state\u2019s unladen rule can sit under another\u2019s ' +
         'gross-weight one.</p>';
@@ -118,6 +150,7 @@
     out += '<h2 class="form-legend">' + esc(s.name) + '</h2>';
     out += '<div class="bl-answer"><b>' + esc(thresholdLine(s)) + '</b>' +
            '<span>' + esc(s.appliesTo) + '</span></div>';
+    out += scale(s);
     if (SHAPE[s.shape]) out += '<p class="note-sm mb-10">' + esc(SHAPE[s.shape]) + '</p>';
     if (s.extra) out += '<p class="note-sm mb-10">' + esc(s.extra) + '</p>';
     out += '<p class="note-sm mb-10"><b>' + esc(s.section) + '</b></p>';

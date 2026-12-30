@@ -531,7 +531,7 @@
      "id": "psi",
      "text": "Set cold tire pressure from the tire maker or certification label",
      "link": [
-      "tools/tire-pressure-by-load",
+      "guides/rv-tire-pressure-by-load",
       "Pressure by load"
      ],
      "aff": "tire gauge, inflator",

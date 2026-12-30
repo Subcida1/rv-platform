@@ -7,37 +7,26 @@
 (function () {
   'use strict';
   var INVERTER = 0.88;
-  var TYPES = {
-    flooded: { usable: 0.5, volts: 12 }, agm: { usable: 0.5, volts: 12 },
-    gel: { usable: 0.5, volts: 12 }, lithium: { usable: 0.8, volts: 12.8 }
-  };
+  var TYPES = { lead: { usable: 0.5, volts: 12 }, lithium: { usable: 0.8, volts: 12.8 } };
+  var A = window.RVAppliances;
+  var START = ['fridge12', 'lights', 'furnace', 'vent', 'pump', 'phones'];
   /* per = batteries in one string, step = how the count moves, ah = where the Ah box starts */
   var HOOKS = {
     one: { per: 1, step: 0, n: 1, ah: 100, label: '12 V' },
     side: { per: 1, step: 1, n: 2, ah: 100, label: '12 V' },
     chain: { per: 2, step: 2, n: 2, ah: 225, label: '6 V' }
   };
-  /* n name, w watts, h hours, on, step in hours (0 = all day), inv = wall outlet, big = short heavy load */
-  var APPS = [
-    { n: '12 V compressor fridge', w: 24, h: 24, on: 1, note: 'All-day average, our estimate' },
-    { n: 'Lights', w: 30, h: 4, on: 1, step: 0.5 },
-    { n: 'Furnace fan', w: 50, h: 8, on: 1, step: 0.5 },
-    { n: 'Vent fan', w: 30, h: 8, on: 1, step: 0.5 },
-    { n: 'Water pump', w: 80, h: 0.25, on: 1, step: 1 / 12 },
-    { n: 'Phones and USB', w: 25, h: 3, on: 1, step: 0.5 },
-    { n: 'Television', w: 100, h: 2, on: 0, step: 0.5, inv: 1 },
-    { n: 'Laptop', w: 65, h: 3, on: 0, step: 0.5, inv: 1 },
-    { n: 'Coffee maker', w: 1200, h: 1 / 6, on: 0, step: 1 / 6, inv: 1, big: 1 },
-    { n: 'Microwave', w: 1200, h: 1 / 6, on: 0, step: 1 / 12, inv: 1, big: 1 },
-    { n: 'Starlink, standard dish', w: 100, h: 24, on: 0, step: 0.5, inv: 1, note: 'Top of the 75 to 100 W average. Newer V5 dish: 35 to 50 W' },
-    { n: 'Starlink Mini', w: 40, h: 24, on: 0, step: 0.5, note: 'Top of 25 to 40 W, on a DC cord. Mini 2 averages 19 W' },
-    { n: 'CPAP with humidifier', w: 45, h: 8, on: 0, step: 0.5, note: 'Heated tube on a 12 V converter. Plain tube about 28 W, no humidifier 11 W' },
-    { n: 'Cell signal booster', w: 22, h: 24, on: 0, step: 0.5, note: 'Label rating' },
-    { n: 'Electric kettle', w: 1500, h: 1 / 12, on: 0, step: 1 / 12, inv: 1, big: 1 },
-    { n: 'Instant Pot, 6 qt', w: 1000, h: 0.5, on: 0, step: 0.5, inv: 1, big: 1 },
-    { n: 'Inverter left switched on', w: 0, h: 24, on: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
-    { n: 'Your own appliance', w: 0, h: 1, on: 0, step: 0.5, inv: 1, type: 1, own: 1 }
-  ];
+  /* The shared list, plus the two rows the reader fills in. */
+  function appsFor(season) {
+    var list = A.list(START);
+    list.push({ cat: 'Yours', n: 'Inverter left switched on', w4: [0, 0, 0, 0], h4: [24, 24, 24, 24], step: 0.5, inv: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
+      { cat: 'Yours', n: 'Your own appliance', w4: [0, 0, 0, 0], h4: [1, 1, 1, 1], step: 0.5, inv: 1, type: 1, own: 1, note: '' });
+    list.forEach(function (a) { a.name = a.n; a.big = a.inv && a.w4[0] >= 900 ? 1 : 0; });
+    pick(list, season);
+    return list;
+  }
+  /* Show one season: each row's watts and hours become that season's. */
+  function pick(list, s) { list.forEach(function (a) { a.w = a.w4[s]; a.h = a.h4[s]; }); }
 
   /* ---------- pure arithmetic, tested by scripts/test-battery-runtime.js ---------- */
   function bank(type, hook, n, ah) {
@@ -98,7 +87,7 @@
     return n === 2 ? 'One chain of two 6 V batteries' : n / 2 + ' chains of two 6 V batteries, side by side';
   }
 
-  window.RVBatteryRuntime = { APPS: APPS, HOOKS: HOOKS, bank: bank, appWh: appWh, dayWh: dayWh,
+  window.RVBatteryRuntime = { appsFor: appsFor, pick: pick, HOOKS: HOOKS, bank: bank, appWh: appWh, dayWh: dayWh,
     steadyAmps: steadyAmps, tooFast: tooFast, lasts: lasts, hrs: hrs, diagram: diagram, bankWords: bankWords };
 
   /* ---------- page ---------- */
@@ -108,14 +97,15 @@
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function number(v) { var m = /^(\d+(?:\.\d+)?|\.\d+)(?![ok])[a-z.]*$/i.exec(String(v).replace(/[,\s]/g, '')), n = m ? Number(m[1]) : 0; /* one whole number, never the first digits of a typo */ return n > 0 && isFinite(n) ? n : 0; }
 
-  var S = { type: 'agm', hook: 'one', n: { one: 1, side: 2, chain: 2 }, ah: 100, own: false, edit: false,
-    apps: APPS.map(function (a) { return Object.assign({}, a); }) };
+  var now = A.today();
+  var S = { type: 'lead', hook: 'one', n: { one: 1, side: 2, chain: 2 }, ah: 100, own: false, edit: false,
+    season: now, apps: appsFor(now) };
 
   function stepper(i, a) {
     var label = esc(a.n);
     if (!a.step) return '<div class="sz-step"><output>All day</output><button type="button" id="bt-p' + i + '" data-act="off" data-i="' + i + '" aria-label="Remove ' + label + '">&times;</button></div>';
-    return '<div class="sz-step"><button type="button" id="bt-m' + i + '" data-act="less" data-i="' + i + '" aria-label="Less time for ' + label + '">&minus;</button>' +
-      '<output>' + hrs(a.h) + '</output>' +
+    return '<div class="sz-step"><button type="button" id="bt-m' + i + '" data-act="less" data-i="' + i + '" aria-label="' + (a.h ? 'Less time for ' : 'Remove ') + label + '">' + (a.h ? '&minus;' : '&times;') + '</button>' +
+      '<output>' + (a.h ? hrs(a.h) : 'Off') + '</output>' +
       '<button type="button" id="bt-p' + i + '" data-act="more" data-i="' + i + '" aria-label="More time for ' + label + '">+</button></div>';
   }
   function subline(a) {
@@ -126,7 +116,7 @@
     var fields = '';
     if (a.type || S.edit) {
       fields = '<div class="sz-fields">' +
-        (a.own ? '<input type="text" id="bt-n' + i + '" data-field="n" data-i="' + i + '" placeholder="Name" aria-label="Name of your appliance" value="' + (a.n === APPS[i].n ? '' : esc(a.n)) + '">' : '') +
+        (a.own ? '<input type="text" id="bt-n' + i + '" data-field="n" data-i="' + i + '" placeholder="Name" aria-label="Name of your appliance" value="' + (a.n === a.name ? '' : esc(a.n)) + '">' : '') +
         '<label><input type="text" inputmode="decimal" id="bt-w' + i + '" data-field="w" data-i="' + i + '" value="' + (a.w || '') + '" placeholder="Watts" aria-label="Watts for ' + esc(a.n) + '"> W</label>' +
         (a.own ? '<div class="seg" role="group" aria-label="Where it plugs in">' + [['Outlet', 1], ['12 V', 0]].map(function (o) {
           var on = !!a.inv === !!o[1];
@@ -136,12 +126,13 @@
     return '<div class="sz-app"><div class="sz-name"><b>' + esc(a.n) + '</b><small>' + esc(subline(a)) + '</small></div>' + stepper(i, a) + fields + '</div>';
   }
   function appList() {
-    var on = '', off = '';
+    var on = '', off = {}, order = [];
     S.apps.forEach(function (a, i) {
-      if (a.on) on += appRow(a, i);
-      else off += '<button type="button" class="sz-chip" id="bt-p' + i + '" data-act="add" data-i="' + i + '" aria-label="Add ' + esc(a.n) + '"><span aria-hidden="true">+</span> ' + esc(a.n) + '</button>';
+      if (a.on) { on += appRow(a, i); return; }
+      if (!off[a.cat]) { off[a.cat] = ''; order.push(a.cat); }
+      off[a.cat] += '<button type="button" class="sz-chip" id="bt-p' + i + '" data-act="add" data-i="' + i + '" aria-label="Add ' + esc(a.n) + '"><span aria-hidden="true">+</span> ' + esc(a.n) + '</button>';
     });
-    return on + (off ? '<p class="sz-lab">Add more</p><div class="sz-chips">' + off + '</div>' : '');
+    return on + order.map(function (c) { return '<h3 class="sz-lab">Add: ' + c.toLowerCase() + '</h3><div class="sz-chips">' + off[c] + '</div>'; }).join('');
   }
 
   /* The battery in the answer: day blocks fill the part you can use, the rest stays in. */
@@ -172,10 +163,11 @@
     warn.innerHTML = (ready && tooFast(S.type, b, amps) ? '<p class="bt-note warn">Leaving out short heavy loads like a kettle or microwave, everything on at once pulls about ' + f(amps) + ' amps. At that rate a lead-acid bank this size delivers less than its label says, so expect a shorter time.</p>' : '') +
       (S.apps.some(function (a) { return a.on && (a.big || (a.inv && a.w >= 1000)); }) ? '<p class="bt-note">This figures energy only. It does not check that your inverter or battery can run a big load like a kettle or microwave.</p>' : '');
 
-    ['flooded', 'agm', 'gel', 'lithium'].forEach(function (k) { $('bt-t-' + k).setAttribute('aria-pressed', String(k === S.type)); });
+    ['lead', 'lithium'].forEach(function (k) { $('bt-t-' + k).setAttribute('aria-pressed', String(k === S.type)); });
     ['one', 'side', 'chain'].forEach(function (k) { $('bt-h-' + k).setAttribute('aria-pressed', String(k === S.hook)); });
     $('bt-use').textContent = lead ? 'You can use about 50% of a lead-acid battery. Going lower wears it out faster.' : 'You can use about 80% of a lithium battery.';
 
+    $('bt-season').innerHTML = A.picker(S.season);
     $('bt-count').hidden = !H.step;
     $('bt-n').textContent = n;
     $('bt-fewer').disabled = n <= 2;
@@ -207,12 +199,13 @@
     else if (d === 'hook') { S.hook = v; if (!S.own) S.ah = HOOKS[v].ah; }
     else if (d === 'count') S.n[S.hook] = Math.min(8, Math.max(2, S.n[S.hook] + HOOKS[S.hook].step * v));
     else if (d === 'ah') { S.ah = Math.max(5, S.ah + 5 * v); S.own = true; }
-    else if (d === 'add') { a.on = 1; a.h = a.h || a.step; }
+    else if (d === 'season') { S.season = i; pick(S.apps, i); }
+    else if (d === 'add') { a.on = 1; if (!a.h) a.h = window.RVAppliances.setHours(a, S.season, a.step); }
     else if (d === 'off') a.on = 0;
     else if (d === 'plug') a.inv = +v;
     else if (d === 'more' || d === 'less') {
-      a.h = Math.min(24, Math.max(0, Math.round((a.h + a.step * (d === 'more' ? 1 : -1)) * 60) / 60));
-      if (!a.h) a.on = 0;
+      if (d === 'less' && !a.h) a.on = 0;
+      a.h = window.RVAppliances.setHours(a, S.season, Math.min(24, Math.max(0, Math.round((a.h + a.step * (d === 'more' ? 1 : -1)) * 60) / 60)));
     } else if (d === 'edit') S.edit = !S.edit;
     else if (d === 'top') {
       $('bt-top').setAttribute('tabindex', '-1');
@@ -233,7 +226,7 @@
     var mine = JSON.parse(window.localStorage.getItem('orv-my-rv'));
     if (mine && number(mine.ah)) {
       S.ah = number(mine.ah); S.own = true; S.hook = 'one';
-      S.type = mine.chem === 'lead' ? 'agm' : 'lithium';
+      S.type = mine.chem === 'lead' ? 'lead' : 'lithium';
     }
   } catch (e) { /* storage blocked: keep the defaults */ }
 
@@ -247,8 +240,8 @@
     if (t.id === 'b-ah') { S.ah = number(t.value); S.own = S.ah > 0; draw('ah'); used(); }
     else if (field) {
       var i = +t.getAttribute('data-i'), a = S.apps[i], row = t.closest('.sz-app');
-      if (field === 'w') a.w = number(t.value);
-      else a.n = t.value.trim() || APPS[i].n;
+      if (field === 'w') { a.w = number(t.value); a.w4 = [a.w, a.w, a.w, a.w]; a.big = a.inv && a.w >= 900 ? 1 : 0; }
+      else a.n = t.value.trim() || a.name;
       draw('apps');            // leave the rows alone so focus and taps survive
       used();
       row.querySelector('.sz-name small').textContent = subline(a);

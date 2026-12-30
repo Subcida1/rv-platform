@@ -27,3 +27,5 @@
 .sp .sz-bar.warn{background:#8a5200}
 @media(prefers-reduced-motion:reduce){.sp-gauge i{transition:none}}
 @media print{.sp-app{break-inside:avoid}}
+.sp-group{margin:28px 0 8px;font-size:var(--fs-sm);font-weight:700}
+#e-appliances .sp-apps{margin-top:0}

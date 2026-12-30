@@ -510,7 +510,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "96f6a7d28492284a",
+    "hash": "d1595861f7bae6fd",
     "status": "unverified",
     "verified_by": "skirting guide: tile and section count, wording passed fresh Sonnet review 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -1075,6 +1075,13 @@
     "invalidated_by": "answer-first rewrite 2026-12-08 (lede, fix-pick symptom router, fix-steps). Facts, sources and anchors unchanged; needs re-verification",
     "invalidated_at": "2026-12-09"
   },
+  "guides/rv-tire-pressure-by-load.html": {
+    "hash": "0a690df5077fdc86",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
+  },
   "guides/rv-tire-replacement.html": {
     "hash": "938343c11e96f427",
     "status": "verified",
@@ -1294,7 +1301,7 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "d101547ca0eb6a86",
+    "hash": "8d3c4692a1bbbeca",
     "status": "unverified",
     "verified_by": "skirting guide: homepage section count matches its links 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -1416,7 +1423,7 @@
     "invalidated_at": "2026-09-26"
   },
   "manuals/towing-and-running-gear.html": {
-    "hash": "521ed6b3dc30c7d3",
+    "hash": "ed5c0cac4f531c73",
     "status": "unverified",
     "verified_by": "2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review. 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -1459,20 +1466,20 @@
     "sources": []
   },
   "tools/battery-runtime.html": {
-    "hash": "ccf2e88edd85ada5",
+    "hash": "07439c078c646f37",
     "status": "verified",
-    "verified_by": "Sonnet fresh-context review 2026-12-28 of the new appliance rows and safety wording; older figures not rechecked. No spec, waived as before",
-    "verified_at": "2026-12-28",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: season hours, shared appliance list, two battery types; math and wording checked; several maker sources would not load. No spec, waived as before",
+    "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/fuel-cost.html": {
-    "hash": "78fba467ba83e88e",
+    "hash": "43177445daa24a38",
     "status": "verified",
-    "verified_by": "fresh review findings fixed 2026-12-27, sources in _specs/checklist-bus.md, recheck of the diff pending",
-    "verified_at": "2026-12-27",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: new graphics; MPG and prices not rechecked",
+    "verified_at": "2026-12-29",
     "sources": [],
     "spec": "_specs/fuel-cost.md",
     "spec_waived": false,
@@ -1600,10 +1607,10 @@
     ]
   },
   "tools/index.html": {
-    "hash": "480e8a41a4376fe5",
+    "hash": "f71af792fe79b7f3",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet subagent review against SHURflo's chart, six findings fixed and rechecked, drafted by Claude Sonnet 5.6, 2026-12-23",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: tire pressure card removed; text diff only. No spec, waived as before",
+    "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1620,7 +1627,7 @@
     "claims": []
   },
   "tools/rv-appliance-board-finder.html": {
-    "hash": "57a2eef68a01e976",
+    "hash": "79546c48783d2508",
     "status": "unverified",
     "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
@@ -1650,10 +1657,10 @@
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "34868a954ea910b2",
+    "hash": "7bf05abb15787ccd",
     "status": "verified",
-    "verified_by": "fresh review findings fixed 2026-12-27, sources in _specs/checklist-bus.md, recheck of the diff pending",
-    "verified_at": "2026-12-27",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: new VIN drawings read in code; no text change. No spec, waived as before",
+    "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1692,9 +1699,9 @@
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "eca01d0b8b7ccafb",
+    "hash": "61e194c57542c1bd",
     "status": "verified",
-    "verified_by": "merged release 2026-12-29: fresh Sonnet review of merged wording against code",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: new appliances and wattages; findings fixed; some maker sources not opened",
     "verified_at": "2026-12-29",
     "sources": [],
     "spec": "_specs/shore-power-load.md",
@@ -1787,7 +1794,7 @@
     "invalidated_at": "2026-12-26"
   },
   "tools/solar-sizing.html": {
-    "hash": "b0199f367ff48825",
+    "hash": "8da1d1c041e6c3eb",
     "status": "unverified",
     "verified_by": "Claude Opus fresh-context review subagent, 2026-12-23: vent fan runs all year; counts and text rechecked against code 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -1797,40 +1804,30 @@
     "claims": []
   },
   "tools/state-trailer-brake-laws.html": {
-    "hash": "f1b6c26ba3d51cab",
+    "hash": "4499ba2829b2e9dc",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 independent source re-check 2026-12-21 after the Dec 17 safety fixes",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: new graphics checked against our data; route-figure finding fixed afterwards with a new test; state codes not reopened. No spec, waived as before",
+    "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/tire-date-code.html": {
-    "hash": "c2da03d079833e23",
+    "hash": "fb6215622221b294",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-26, three rounds, picture rebuild: wording checked against the page's own text and math, tools driven in a browser, all findings fixed; outside sources not reopened. No spec, waived as before",
-    "verified_at": "2026-12-26",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: one link sentence changed; nothing else rechecked. No spec, waived as before",
+    "verified_at": "2026-12-29",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": "0236e49d3d18ccd8"
   },
-  "tools/tire-pressure-by-load.html": {
-    "hash": "876a6d2bb838b470",
-    "status": "verified",
-    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
-    "verified_at": "2026-12-27",
-    "sources": [],
-    "spec": null,
-    "spec_waived": true,
-    "claims": []
-  },
   "tools/watts-to-amps.html": {
-    "hash": "1b833f8f0a755d5e",
+    "hash": "6a07e2c03cdf80f1",
     "status": "verified",
-    "verified_by": "multi-select appliances: fresh Sonnet review PASS 2026-12-28, its wording points applied",
-    "verified_at": "2026-12-28",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: new appliance list, bars removed; findings fixed; most maker specs not reopened",
+    "verified_at": "2026-12-29",
     "sources": [],
     "spec": "_specs/watts-to-amps.md",
     "spec_waived": false,
@@ -1926,10 +1923,10 @@
     ]
   },
   "tools/weight-calculator.html": {
-    "hash": "f99fef11f8349cba",
+    "hash": "de12a88c5b73dbdf",
     "status": "verified",
-    "verified_by": "bus choice added 2026-12-27, sources in _specs/checklist-bus.md, fresh review pending",
-    "verified_at": "2026-12-27",
+    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: old calculator restored; only our page HTML passed; text inside the vendored bundle has open issues reported to T and was not passed",
+    "verified_at": "2026-12-29",
     "sources": [],
     "spec": "_specs/weight-calculator.md",
     "spec_waived": false,

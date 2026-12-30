@@ -1,0 +1,1548 @@
+{
+"note": "Board replacements beyond Dinosaur's charts. Kept only rows whose model and replacement both appear on the cited page (2026-12-29).",
+"rows": [
+{
+"appliance": "water heater",
+"maker": "Suburban",
+"model_or_old": "SW4D",
+"replacement": "520814",
+"source_url": "https://cdn.shopify.com/s/files/1/0079/6101/8423/files/SW4_6D_DE_DM_DEM_parts_manual_2013.pdf",
+"source_type": "maker parts list (reseller-hosted)"
+},
+{
+"appliance": "water heater",
+"maker": "Suburban",
+"model_or_old": "SW6D",
+"replacement": "520814",
+"source_url": "https://cdn.shopify.com/s/files/1/0079/6101/8423/files/SW4_6D_DE_DM_DEM_parts_manual_2013.pdf",
+"source_type": "maker parts list (reseller-hosted)"
+},
+{
+"appliance": "water heater",
+"maker": "Suburban",
+"model_or_old": "SW6DE",
+"replacement": "520814",
+"source_url": "https://cdn.shopify.com/s/files/1/0079/6101/8423/files/SW4_6D_DE_DM_DEM_parts_manual_2013.pdf",
+"source_type": "maker parts list (reseller-hosted)"
+},
+{
+"appliance": "water heater",
+"maker": "Suburban",
+"model_or_old": "SW6DM",
+"replacement": "520814",
+"source_url": "https://cdn.shopify.com/s/files/1/0079/6101/8423/files/SW4_6D_DE_DM_DEM_parts_manual_2013.pdf",
+"source_type": "maker parts list (reseller-hosted)"
+},
+{
+"appliance": "water heater",
+"maker": "Suburban",
+"model_or_old": "SW6DEM",
+"replacement": "520814",
+"source_url": "https://cdn.shopify.com/s/files/1/0079/6101/8423/files/SW4_6D_DE_DM_DEM_parts_manual_2013.pdf",
+"source_type": "maker parts list (reseller-hosted)"
+},
+{
+"appliance": "water heater",
+"maker": "Suburban",
+"model_or_old": "SW10D",
+"replacement": "520814",
+"source_url": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/SW10D.pdf",
+"source_type": "maker parts list (RV maker-hosted)"
+},
+{
+"appliance": "water heater",
+"maker": "Suburban",
+"model_or_old": "SW10DE",
+"replacement": "520814",
+"source_url": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/SW10D.pdf",
+"source_type": "maker parts list (RV maker-hosted)"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "230483",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "230587",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "231328",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "231427",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "231741",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "233012",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "520741",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "520820",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "520871",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "DD-17DSI",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-12EF",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-12F",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-12FC",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-12L",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-12LE",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-12MEF",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-12S",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-12SE",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-16EF",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-16F",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-16FC",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-16L",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-16LE",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-16MEF",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-16S",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-16SE",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-16SEQ",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-16SQ",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-20L",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-20LE",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-20S",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-20SE",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-20SEQ",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-20SQ",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-20T",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-24M",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-24S",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-24SP",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-25K",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-30K",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-30M",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-30S",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-30SP",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-34S",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-34SP",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-35K",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-40",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-42S",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "NT-42T",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-20",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-20F",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-20FQ",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-20Q",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-25",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-25F",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-25FQ",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-25Q",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-30",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-30F",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-30FQ",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-30Q",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-35",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-35F",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-35FQ",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-35Q",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-42",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-42F",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-42FQ",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SF-42Q",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SFV-20",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SFV-25",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SFV-30",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SFV-35",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SFV-42",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SH-35",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SH-35F",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SH-42",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SH-42F",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Suburban",
+"model_or_old": "SHD2542",
+"replacement": "521099MC",
+"source_url": "https://pantherrvproducts.com/521099mc/",
+"source_type": "aftermarket (MC Enterprises)",
+"note": "12V only"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "7912-II",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "7916-II",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "7920-II",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "8012-II",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "FA7912D",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "FA7916D",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "FA7920D",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "HF8012D",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "DC8225",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "DC8232",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "DC8235",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "DC8241",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "FA76D",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "FA7615D",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "FA7825",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "FA7832",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "FA72",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "8500-I",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "8500-II",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "8500-III",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "8500-IV",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "8900-IDC",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "8900-IIDC",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "8900-IIIDC",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "AFSD12",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "AFSD16",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "AFSD20",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "AFMD20",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "AFMD25",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "AFMD30",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "AFMD35",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "DFMD20111",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "DFMD25111",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "DFMD30111",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "DFMD35111",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "DFSD12111",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "DFSD16111",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "furnace",
+"maker": "Atwood/Dometic",
+"model_or_old": "DFSD20111",
+"replacement": "31501MC",
+"source_url": "https://pantherrvproducts.com/31501mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "G6A-2E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "G6A-6E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "G6A-7E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "G6A-8E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "GH6-3E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "GH6-6E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "GH6-7E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "GH6-8E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "G10-1E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "G10-2E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "G10-3E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "GH10-1E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "GCH6-4E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "GCH6-6E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "GCH6-7E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "GC6A-7E",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "93257",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "93307",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "91420",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "91504",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "93865",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "91349",
+"replacement": "91363MC",
+"source_url": "https://pantherrvproducts.com/91363mc",
+"source_type": "aftermarket (MC Enterprises)"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "93257",
+"replacement": "91367",
+"source_url": "https://pantherrvproducts.com/91367",
+"source_type": "retailer (OEM part)",
+"note": "old edge-connector boards need adapter 92075"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "93307",
+"replacement": "91367",
+"source_url": "https://pantherrvproducts.com/91367",
+"source_type": "retailer (OEM part)",
+"note": "old edge-connector boards need adapter 92075"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "91420",
+"replacement": "91367",
+"source_url": "https://pantherrvproducts.com/91367",
+"source_type": "retailer (OEM part)",
+"note": "old edge-connector boards need adapter 92075"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "91504",
+"replacement": "91367",
+"source_url": "https://pantherrvproducts.com/91367",
+"source_type": "retailer (OEM part)",
+"note": "old edge-connector boards need adapter 92075"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "93865",
+"replacement": "91367",
+"source_url": "https://pantherrvproducts.com/91367",
+"source_type": "retailer (OEM part)",
+"note": "old edge-connector boards need adapter 92075"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "91349",
+"replacement": "91367",
+"source_url": "https://pantherrvproducts.com/91367",
+"source_type": "retailer (OEM part)",
+"note": "old edge-connector boards need adapter 92075"
+},
+{
+"appliance": "water heater",
+"maker": "Atwood/Dometic",
+"model_or_old": "93851",
+"replacement": "RP-1111",
+"source_url": "https://recpro.com/atwood-rv-water-heater-circuit-board-91365-replacement",
+"source_type": "aftermarket (RecPro)",
+"note": "page title says 91365, body says 93851; verify"
+},
+{
+"appliance": "water heater",
+"maker": "Girard",
+"model_or_old": "2GWH-8",
+"replacement": "2022107561",
+"source_url": "https://www.lippert.com/control-board-micro-processor-2gwh-8-2022107561",
+"source_type": "maker (Lippert)",
+"note": "same board, Lippert SKU"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "N611 (serial below 9056491)",
+"replacement": "621991001",
+"source_url": "https://rvfridgeguys.com/norcold-n6xx-power-boards/",
+"source_type": "retailer",
+"note": "page text prints 6212991001, its product link says 621991001"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "N611 (serial above 9056491)",
+"replacement": "628661",
+"source_url": "https://rvfridgeguys.com/norcold-n6xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "N621 (serial above 8970880)",
+"replacement": "628661",
+"source_url": "https://rvfridgeguys.com/norcold-n6xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "N641 (serial above 9044285)",
+"replacement": "628661",
+"source_url": "https://rvfridgeguys.com/norcold-n6xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "NX641",
+"replacement": "628661",
+"source_url": "https://rvfridgeguys.com/norcold-n6xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "NXA641",
+"replacement": "628661",
+"source_url": "https://rvfridgeguys.com/norcold-n6xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "N811 (serial below 9056491)",
+"replacement": "621991001",
+"source_url": "https://rvfridgeguys.com/norcold-n8xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "N811 (serial above 9056491)",
+"replacement": "628661",
+"source_url": "https://rvfridgeguys.com/norcold-n8xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "N821 (serial below 8970880)",
+"replacement": "632168001",
+"source_url": "https://rvfridgeguys.com/norcold-n8xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "N821 (serial above 8970880)",
+"replacement": "628661",
+"source_url": "https://rvfridgeguys.com/norcold-n8xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "N841 (serial below 9044285)",
+"replacement": "621269001",
+"source_url": "https://rvfridgeguys.com/norcold-n8xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "N841 (serial above 9044285)",
+"replacement": "628661",
+"source_url": "https://rvfridgeguys.com/norcold-n8xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "NX841",
+"replacement": "628661",
+"source_url": "https://rvfridgeguys.com/norcold-n8xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "NXA841",
+"replacement": "628661",
+"source_url": "https://rvfridgeguys.com/norcold-n8xx-power-boards/",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "Polar N7",
+"replacement": "639593",
+"source_url": "https://www.explosivepowersports.com/norcold-639593-rear-power-supply-board-for-polar-n7-n8-n10-models-639593",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "Polar N8",
+"replacement": "639593",
+"source_url": "https://www.explosivepowersports.com/norcold-639593-rear-power-supply-board-for-polar-n7-n8-n10-models-639593",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "Polar N10",
+"replacement": "639593",
+"source_url": "https://www.explosivepowersports.com/norcold-639593-rear-power-supply-board-for-polar-n7-n8-n10-models-639593",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "1200 (serial 0832171-8981138)",
+"replacement": "621271001",
+"source_url": "https://www.explosivepowersports.com/norcold-621271001-kit-power-board-for-1200-series-serial-0832171-to-8981138-621271001",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "1200 (serial 520961-832171)",
+"replacement": "633275",
+"source_url": "https://www.explosivepowersports.com/norcold-633275-refrigerator-power-board-kit-with-control-adapters-fits-1200-models-with-serial-number-between-520961-and-832171-633275",
+"source_type": "retailer"
+},
+{
+"appliance": "refrigerator",
+"maker": "Furrion",
+"model_or_old": "2022111964",
+"replacement": "2026066404",
+"source_url": "https://www.lippert.com/pcb-main-fcr16dcasa-control-board-new-2026066404",
+"source_type": "maker (Lippert)",
+"note": "main board for FCR16DCASA; page does not list fridge models"
+},
+{
+"appliance": "refrigerator",
+"maker": "Furrion",
+"model_or_old": "C-FCR16DCASA-031",
+"replacement": "2026066404",
+"source_url": "https://www.lippert.com/pcb-main-fcr16dcasa-control-board-new-2026066404",
+"source_type": "maker (Lippert)",
+"note": "main board for FCR16DCASA; page does not list fridge models"
+},
+{
+"appliance": "refrigerator",
+"maker": "Furrion",
+"model_or_old": "C-FCR10DCGTA-006",
+"replacement": "2021149633",
+"source_url": "https://www.lippert.com/rv-camping/appliances/refrigerators/replacement-parts",
+"source_type": "maker (Lippert)",
+"note": "compressor driver board; same board, Lippert SKU"
+},
+{
+"appliance": "refrigerator",
+"maker": "Everchill",
+"model_or_old": "258010002412-R134A",
+"replacement": "2022302130",
+"source_url": "https://www.lippert.com/12v-refer-parts-circuit-board-bcd-wd280andwd282-r134-258010002412-r134a-2022302130",
+"source_type": "maker (Lippert)",
+"note": "title mentions WD280/WD282; page has no fitment list"
+},
+{
+"appliance": "rooftop AC",
+"maker": "Dometic/Duo-Therm",
+"model_or_old": "3106996.022",
+"replacement": "3311924.000",
+"source_url": "https://www.rvpartscenter.com/product/roof-a-c-control-board-dometic-3311924-000/",
+"source_type": "retailer"
+},
+{
+"appliance": "rooftop AC",
+"maker": "Dometic",
+"model_or_old": "Blizzard NXT H541915",
+"replacement": "3313107.076",
+"source_url": "https://highskyrvparts.com/dometic-air-conditioner-control-board-3313107-076-24-2898",
+"source_type": "retailer",
+"note": "out of stock when read"
+},
+{
+"appliance": "rooftop AC",
+"maker": "Dometic",
+"model_or_old": "Penguin II 641915C",
+"replacement": "3313107.076",
+"source_url": "https://highskyrvparts.com/dometic-air-conditioner-control-board-3313107-076-24-2898",
+"source_type": "retailer",
+"note": "out of stock when read"
+},
+{
+"appliance": "rooftop AC",
+"maker": "Dometic",
+"model_or_old": "Penguin II 641916C",
+"replacement": "3313107.076",
+"source_url": "https://highskyrvparts.com/dometic-air-conditioner-control-board-3313107-076-24-2898",
+"source_type": "retailer",
+"note": "out of stock when read"
+}
+]
+}

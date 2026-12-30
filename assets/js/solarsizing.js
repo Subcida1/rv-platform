@@ -11,37 +11,28 @@
   var BANK = [{ label: 'Lithium', usable: 0.8, volts: 12.8 }, { label: 'Lead-acid', usable: 0.5, volts: 12.0 }];
   var LADDER = [10, 20, 30, 40, 50, 60, 80, 100];
   var MONTHS = 'January February March April May June July August September October November December'.split(' ');
-  var COLD = [0, 1, 2, 3, 9, 10, 11], ALL = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+  var ALL = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+  var A = window.RVAppliances;
 
-  /* n name, w watts, h hours, on, step in hours (0 = runs all day), m months it runs, note, inv = 120 V */
-  var APPS = [
-    { n: '12 V compressor fridge', w: 24, h: 24, on: 1, note: 'watts are an all-day average, not the label number' },
-    { n: 'LED lights', w: 30, h: 4, on: 1, step: 0.5 },
-    { n: 'Furnace fan', w: 50, h: 8, on: 1, step: 0.5, m: COLD, note: 'October to April' },
-    { n: 'Vent fan', w: 30, h: 8, on: 1, step: 0.5 },
-    { n: 'Water pump', w: 80, h: 0.25, on: 1, step: 1 / 12 },
-    { n: 'Phones and USB', w: 25, h: 3, on: 1, step: 0.5 },
-    { n: 'Laptop', w: 65, h: 3, on: 1, step: 0.5, inv: 1 },
-    { n: 'Television', w: 100, h: 2, on: 0, step: 0.5, inv: 1 },
-    { n: 'Coffee maker', w: 1200, h: 1 / 6, on: 0, step: 1 / 6, inv: 1 },
-    { n: 'Microwave', w: 1200, h: 1 / 6, on: 0, step: 1 / 12, inv: 1 },
-    { n: 'Starlink, standard dish', w: 100, h: 24, on: 0, step: 0.5, inv: 1, note: 'top of the 75 to 100 W average, the V5 dish is 35 to 50 W' },
-    { n: 'Starlink Mini', w: 40, h: 24, on: 0, step: 0.5, note: 'top of 25 to 40 W on a DC cord, the Mini 2 averages 19 W' },
-    { n: 'CPAP with humidifier', w: 45, h: 8, on: 0, step: 0.5, note: 'heated tube on a 12 V converter, plain tube about 28 W, no humidifier 11 W' },
-    { n: 'Cell signal booster', w: 22, h: 24, on: 0, step: 0.5, note: 'label rating' },
-    { n: 'Electric kettle', w: 1500, h: 1 / 12, on: 0, step: 1 / 12, inv: 1 },
-    { n: 'Instant Pot, 6 qt', w: 1000, h: 0.5, on: 0, step: 0.5, inv: 1 },
-    { n: 'Propane fridge controls', w: 18, h: 24, on: 0 },
-    { n: 'Inverter left switched on', w: 0, h: 24, on: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
-    { n: 'Your own appliance', w: 0, h: 1, on: 0, step: 0.5, inv: 1, type: 1, own: 1 }
-  ];
+  /* The shared list, plus the rows only solar needs. */
+  var APPS = A.list(['fridge12', 'lights', 'furnace', 'vent', 'pump', 'phones', 'laptop']).concat([
+    { cat: 'Everyday', n: 'Propane fridge controls', w4: [18, 18, 18, 18], h4: [24, 24, 24, 24], step: 0, inv: 0, on: 0, note: '' },
+    { cat: 'Yours', n: 'Inverter left switched on', w4: [0, 0, 0, 0], h4: [24, 24, 24, 24], step: 0.5, inv: 0, on: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
+    { cat: 'Yours', n: 'Your own appliance', w4: [0, 0, 0, 0], h4: [1, 1, 1, 1], step: 0.5, inv: 1, on: 0, type: 1, own: 1, note: '' }
+  ]);
+  function pick(list, s) { list.forEach(function (a) { a.w = a.w4[s]; a.h = a.h4[s]; }); }
+  APPS.forEach(function (a) { a.name = a.n; });
+  pick(APPS, 3);
 
   var SEASONS = [['Winter', [11, 0, 1]], ['Spring', [2, 3, 4]], ['Summer', [5, 6, 7]], ['Fall', [8, 9, 10]]];
 
   /* ---------- pure arithmetic, tested by scripts/test-solar-sizing.js ---------- */
   function appWh(a) { return a.w * a.h * (a.inv && !a.v12 ? 1 + LOSS : 1); }
   function dayUse(apps, m) {
-    return apps.reduce(function (t, a) { return t + (a.on && (!a.m || a.m.indexOf(m) > -1) ? appWh(a) : 0); }, 0);
+    var s = A.season(m);
+    return apps.reduce(function (t, a) {
+      return t + (a.on ? appWh(a.w4 ? { w: a.w4[s], h: a.h4[s], inv: a.inv, v12: a.v12 } : a) : 0);
+    }, 0);
   }
   /* A month with almost no sun (northern Alaska) cannot be sized for, so it is left out and named. */
   function panelsFor(months, use, sun) {
@@ -91,7 +82,7 @@
     return t % 60 ? Math.floor(t / 60) + ' hr ' + t % 60 + ' min' : t / 60 + (t === 60 ? ' hour' : ' hours');
   }
 
-  window.RVSolarSizing = { APPS: APPS, appWh: appWh, dayUse: dayUse, panelsFor: panelsFor, made: made,
+  window.RVSolarSizing = { pick: pick, APPS: APPS, appWh: appWh, dayUse: dayUse, panelsFor: panelsFor, made: made,
     bankAh: bankAh, controller: controller, search: search, norm: norm, hrs: hrs };
 
   /* ---------- page ---------- */
@@ -104,15 +95,16 @@
 
   var S = {
     place: 'Moab, UT', sun: [2.67, 3.56, 5.15, 6.5, 7.5, 8.3, 7.53, 6.68, 5.75, 4.34, 3.08, 2.32],
-    extra: null, days: 2, chem: 0, edit: false,
-    apps: APPS.map(function (a) { return Object.assign({}, a); })
+    extra: null, days: 2, chem: 0, edit: false, season: A.today(),
+    apps: APPS.map(function (a) { return Object.assign({}, a, { w4: a.w4.slice(), h4: a.h4.slice() }); })
   };
+  pick(S.apps, S.season);
 
   function stepper(i, a) {
     var label = esc(a.n);
     if (!a.step) return '<div class="sz-step"><output>All day</output><button type="button" id="sz-t' + i + '" data-act="off" data-i="' + i + '" aria-label="Remove ' + label + '">&times;</button></div>';
-    return '<div class="sz-step"><button type="button" id="sz-m' + i + '" data-act="less" data-i="' + i + '" aria-label="Less time for ' + label + '">&minus;</button>' +
-      '<output>' + hrs(a.h) + '</output>' +
+    return '<div class="sz-step"><button type="button" id="sz-m' + i + '" data-act="less" data-i="' + i + '" aria-label="' + (a.h ? 'Less time for ' : 'Remove ') + label + '">' + (a.h ? '&minus;' : '&times;') + '</button>' +
+      '<output>' + (a.h ? hrs(a.h) : 'Off') + '</output>' +
       '<button type="button" id="sz-t' + i + '" data-act="more" data-i="' + i + '" aria-label="More time for ' + label + '">+</button></div>';
   }
   function subline(a) {
@@ -125,7 +117,7 @@
     var fields = '';
     if (a.on && (a.type || S.edit)) {
       fields = '<div class="sz-fields">' +
-        (a.own ? '<input type="text" id="sz-n' + i + '" data-field="n" data-i="' + i + '" placeholder="Name" aria-label="Name of your appliance" value="' + (a.n === APPS[i].n ? '' : esc(a.n)) + '">' : '') +
+        (a.own ? '<input type="text" id="sz-n' + i + '" data-field="n" data-i="' + i + '" placeholder="Name" aria-label="Name of your appliance" value="' + (a.n === a.name ? '' : esc(a.n)) + '">' : '') +
         '<label><input type="text" inputmode="decimal" id="sz-w' + i + '" data-field="w" data-i="' + i + '" value="' + (a.w || '') + '" placeholder="watts" aria-label="Watts for ' + esc(a.n) + '"> W</label>' +
         (a.own ? '<label class="sz-check"><input type="checkbox" id="sz-v' + i + '" data-field="v12" data-i="' + i + '"' + (a.v12 ? ' checked' : '') + '> Runs on 12 V</label>' : '') +
         '</div>';
@@ -133,12 +125,13 @@
     return '<div class="sz-app"><div class="sz-name"><b>' + esc(a.n) + '</b><small>' + sub + '</small></div>' + stepper(i, a) + fields + '</div>';
   }
   function appList() {
-    var on = '', off = '';
+    var on = '', off = {}, order = [];
     S.apps.forEach(function (a, i) {
-      if (a.on) on += appRow(a, i);
-      else off += '<button type="button" class="sz-chip" id="sz-t' + i + '" data-act="add" data-i="' + i + '" aria-label="Add ' + esc(a.n) + '"><span aria-hidden="true">+</span> ' + esc(a.n) + '</button>';
+      if (a.on) { on += appRow(a, i); return; }
+      if (!off[a.cat]) { off[a.cat] = ''; order.push(a.cat); }
+      off[a.cat] += '<button type="button" class="sz-chip" id="sz-t' + i + '" data-act="add" data-i="' + i + '" aria-label="Add ' + esc(a.n) + '"><span aria-hidden="true">+</span> ' + esc(a.n) + '</button>';
     });
-    return on + (off ? '<p class="sz-lab">Add more</p><div class="sz-chips">' + off + '</div>' : '');
+    return on + order.map(function (c) { return '<h3 class="sz-lab">Add: ' + c.toLowerCase() + '</h3><div class="sz-chips">' + off[c] + '</div>'; }).join('');
   }
   function and(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
   /* "in December", "from November to February", or a count when the months are scattered */
@@ -209,9 +202,11 @@
       }).join('') + '</div>');
     $('sz-seas').innerHTML = SEASONS.map(function (s) {
       var n = wants(s[1]), none = n && s[1].every(function (m) { return S.sun[m] < 0.5; }), good = s[1].every(ok);
-      return '<li class="' + (good ? 'ok' : 'low') + '"><span>' + s[0] + '</span><b>' + (none ? '&ndash;' : n) + '</b><span>' + (none ? 'No sun' : n === 1 ? 'panel' : 'panels') + '</span>' +
+      return '<li class="' + (good ? 'ok' : 'low') + '">' + A.icon(SEASONS.indexOf(s)) + '<span>' + s[0] + '</span><b>' + (none ? '&ndash;' : n) + '</b><span>' + (none ? 'No sun' : n === 1 ? 'panel' : 'panels') + '</span>' +
         '<em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (!day ? '' : good ? 'M5 12.5l4.5 4.5L19 7.5' : 'M12 5v9M12 18.5v.5') + '"/></svg>' + (!day ? 'Nothing yet' : good ? 'Enough' : none ? 'Too dark' : n <= p ? 'Part dark' : 'Short') + '</em></li>';
     }).join('');
+
+    $('sz-season').innerHTML = A.picker(S.season);
 
     /* The shopping list */
     var roof = number(($('s-roof') || {}).value), area = p * SQFT, rn = $('sz-roof');
@@ -244,11 +239,12 @@
 
   function act(btn) {
     var d = btn.getAttribute('data-act'), i = +btn.getAttribute('data-i'), a = S.apps[i];
-    if (d === 'add') { a.on = 1; a.h = a.h || a.step; }
+    if (d === 'season') { S.season = i; pick(S.apps, i); }
+    else if (d === 'add') { a.on = 1; if (!a.h) a.h = window.RVAppliances.setHours(a, S.season, a.step); }
     else if (d === 'off') a.on = 0;
     else if (d === 'more' || d === 'less') {
-      a.h = Math.min(24, Math.max(0, Math.round((a.h + a.step * (d === 'more' ? 1 : -1)) * 60) / 60));
-      if (!a.h) a.on = 0;
+      if (d === 'less' && !a.h) a.on = 0;
+      a.h = window.RVAppliances.setHours(a, S.season, Math.min(24, Math.max(0, Math.round((a.h + a.step * (d === 'more' ? 1 : -1)) * 60) / 60)));
     } else if (d === 'pless' || d === 'pmore') {
       var c = current(), next = Math.max(1, c.p + (d === 'pmore' ? 1 : -1));
       S.extra = next === c.rec ? null : next;
@@ -286,8 +282,8 @@
       if (t.id === 's-wh' || t.id === 's-roof') { draw(); used(); }
       else if (field) {
         var a = S.apps[+t.getAttribute('data-i')];
-        if (field === 'w') a.w = number(t.value);
-        else if (field === 'n') a.n = t.value || APPS[+t.getAttribute('data-i')].n;
+        if (field === 'w') { a.w = number(t.value); a.w4 = [a.w, a.w, a.w, a.w]; }
+        else if (field === 'n') a.n = t.value || a.name;
         else a.v12 = t.checked;
         draw('apps');          // leave the rows alone so focus and taps survive
         used();

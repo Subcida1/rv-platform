@@ -75,7 +75,6 @@ ICONS = {
     "tire-date-code": "ic-tool-tire-date-code",
     "snow-load": "ic-tool-snow-load",
     "state-trailer-brake-laws": "ic-tool-state-trailer-brake-laws",
-    "tire-pressure-by-load": "ic-tool-tire-pressure-by-load",
 }
 
 # Category, for the filter bar. Measured demand put the calculators first, the
@@ -99,7 +98,6 @@ CATEGORY = {
     "state-trailer-brake-laws": ("towing", "Towing &amp; weight"),
     "rv-loan": ("planning", "Planning"),
     "rv-recall-lookup": ("finders", "Finders"),
-    "tire-pressure-by-load": ("tires-fuel", "Tires &amp; fuel"),
 }
 
 # The action verb, which is the card's scent. Falls back to the tool page's own
@@ -122,7 +120,6 @@ VERB = {
     "rv-water-pump-finder": "Find my pump",
     "rv-recall-lookup": "Check my unit",
     "state-trailer-brake-laws": "Look up my state",
-    "tire-pressure-by-load": "Open the calculator",
 }
 
 

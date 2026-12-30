@@ -411,7 +411,7 @@
       "wheels"
      ],
      "link": [
-      "tools/tire-pressure-by-load",
+      "guides/rv-tire-pressure-by-load",
       "Tire pressure by load"
      ],
      "aff": "tire covers"

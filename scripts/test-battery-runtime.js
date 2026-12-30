@@ -7,37 +7,38 @@ function check(name, cond) { if (cond) passed++; else { failed++; console.log('F
 const near = (a, b) => Math.abs(a - b) < 1e-6;
 const sb = { window: {}, console, document: { getElementById: () => null } };
 vm.createContext(sb);
-vm.runInContext(fs.readFileSync(path.join(ROOT, 'assets/js/batteryruntime.js'), 'utf8'), sb);
+for (const f of ['appliances.js', 'batteryruntime.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'assets/js', f), 'utf8'), sb);
 const B = sb.window.RVBatteryRuntime;
 
 // The bank
-let b = B.bank('agm', 'one', 1, 100);
+let b = B.bank('lead', 'one', 1, 100);
 check('one 100 Ah AGM: 1,200 Wh, 600 usable', b.wh === 1200 && b.usable === 600);
-check('caps and gel match AGM', ['flooded', 'gel'].every(t => B.bank(t, 'one', 1, 100).usable === 600));
 b = B.bank('lithium', 'one', 1, 100);
 check('one 100 Ah lithium: 1,280 Wh, 1,024 usable', near(b.wh, 1280) && near(b.usable, 1024) && b.volts === 12.8);
-b = B.bank('agm', 'side', 3, 100);
+b = B.bank('lead', 'side', 3, 100);
 check('three side by side add the Ah', b.ah === 300 && b.volts === 12 && b.usable === 1800);
-b = B.bank('flooded', 'chain', 2, 225);
+b = B.bank('lead', 'chain', 2, 225);
 check('a 6 V pair keeps the Ah: 225, not 450', b.ah === 225 && b.wh === 2700);
-b = B.bank('flooded', 'chain', 4, 225);
+b = B.bank('lead', 'chain', 4, 225);
 check('four 6 V are two pairs side by side', b.strings === 2 && b.ah === 450 && b.wh === 5400);
 
 // What you run
-const on = name => Object.assign({}, B.APPS.find(a => a.n === name), { on: 1 });
-check('starting list is 576+120+400+240+20+75 = 1,431 Wh', near(B.dayWh(B.APPS), 1431));
-check('an outlet item is divided by 0.88', near(B.appWh(on('Television')), 200 / 0.88));
+const on = name => Object.assign({}, B.appsFor(3).find(a => a.n === name), { on: 1 });
+const day = s => B.dayWh(B.appsFor(s));
+check('winter asks more of the bank than summer for the furnace', B.appsFor(0).find(a => a.n === 'Furnace fan').h === 4 && B.appsFor(2).find(a => a.n === 'Furnace fan').h === 0);
+check('fall starting list adds up', near(day(3), 35 * 24 + 30 * 4.5 + 85 * 1.5 + 30 * 3 + 80 * 0.25 + 25 * 3));
+check('an outlet item is divided by 0.88', near(B.appWh(on('Television, 40 to 50 inch')), 100 * 3 / 0.88));
 check('12 V items carry no inverter loss', B.appWh({ w: 60, h: 5 }) === 300);
-check('coffee maker 10 min', near(B.appWh(on('Coffee maker')), 200 / 0.88));
+check('coffee maker 10 min', near(B.appWh(on('Coffee maker')), 900 / 6 / 0.88));
 check('an inverter left on is idle watts, all day', B.appWh(Object.assign(on('Inverter left switched on'), { w: 10 })) === 240);
-check('steps T asked for', B.APPS.every(a => !a.step || near(a.step, { 'Water pump': 1 / 12, 'Coffee maker': 1 / 6, Microwave: 1 / 12, 'Electric kettle': 1 / 12 }[a.n] || 0.5)));
+check('steps T asked for', B.appsFor(3).every(a => !a.step || near(a.step, { 'Water pump': 1 / 12, 'Coffee maker': 1 / 6, Microwave: 1 / 12, 'Electric kettle': 1 / 12, 'Air fryer': 1 / 12, Blender: 1 / 12, 'Hand mixer': 1 / 12, 'Inkjet printer': 1 / 12 }[a.n] || 0.5)));
 
 // Lead-acid gives less when pulled fast: more amps than a tenth of the Ah
-const amps = B.steadyAmps(B.APPS, 12);
-check('starting list pulls 239 W / 12 V', near(amps, 239 / 12));
-check('two 100 Ah AGM: fine. One: warned', !B.tooFast('agm', B.bank('agm', 'side', 2, 100), amps) && B.tooFast('agm', B.bank('agm', 'one', 1, 100), amps));
+const amps = B.steadyAmps(B.appsFor(3), 12);
+check('starting list pulls 285 W / 12 V', near(amps, 285 / 12));
+check('three 100 Ah lead-acid: fine. One: warned', !B.tooFast('lead', B.bank('lead', 'side', 3, 100), amps) && B.tooFast('lead', B.bank('lead', 'one', 1, 100), amps));
 check('lithium is never warned', !B.tooFast('lithium', B.bank('lithium', 'one', 1, 20), amps));
-check('coffee maker and microwave stay out of it, a television counts', B.steadyAmps([on('Coffee maker'), on('Microwave')], 12) === 0 && near(B.steadyAmps([on('Television')], 12), 100 / 0.88 / 12));
+check('coffee maker and microwave stay out of it, a television counts', B.steadyAmps([on('Coffee maker'), on('Microwave')], 12) === 0 && near(B.steadyAmps([on('Television, 40 to 50 inch')], 12), 100 / 0.88 / 12));
 
 // Words
 const said = d => B.lasts(d).join(' ');
@@ -53,6 +54,6 @@ check('bank in words', B.bankWords('chain', 4) === '2 chains of two 6 V batterie
 
 const page = fs.readFileSync(path.join(ROOT, 'tools/battery-runtime.html'), 'utf8');
 check('the page cites its sources', ['Battle Born', 'Renogy', 'Dakota Lithium', 'Victron', 'Cummins', 'Ask The RV Engineer'].every(s => page.includes(s)));
-check('the answer ships in the page', /<b>10<\/b> <span>hours<\/span>/.test(page));
+check('the answer ships in the page', /<b>11<\/b> <span>hours<\/span>/.test(page));
 console.log(`battery-runtime test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);
