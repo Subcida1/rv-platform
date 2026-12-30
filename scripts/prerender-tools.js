@@ -29,15 +29,13 @@ const vm = require('vm');
 const ROOT = path.join(__dirname, '..');
 const TOOLS = [
   { page: 'tools/rv-anode-rod.html', scripts: ['assets/js/anoderod.js'], hosts: ['ar-form', 'ar-result'] },
-  { page: 'tools/solar-sizing.html', scripts: ['assets/js/config.js', 'assets/js/solarsizing.js'],
-    hosts: ['sz-answer', 'sz-say', 'sz-chart', 'sz-seas', 'sz-tot', 'sz-apps', 's-result'] },
-  { page: 'tools/battery-runtime.html', scripts: ['assets/js/config.js', 'assets/js/batteryruntime.js'],
-    hosts: ['bt-answer', 'bt-pic', 'bt-say', 'bt-draw', 'bt-bank', 'bt-tot', 'bt-apps'] },
+  { page: 'tools/solar-sizing.html', scripts: ['assets/js/config.js', 'assets/js/appliances.js', 'assets/js/solarsizing.js'],
+    hosts: ['sz-answer', 'sz-say', 'sz-chart', 'sz-seas', 'sz-tot', 'sz-apps', 's-result', 'sz-season'] },
+  { page: 'tools/battery-runtime.html', scripts: ['assets/js/config.js', 'assets/js/appliances.js', 'assets/js/batteryruntime.js'],
+    hosts: ['bt-answer', 'bt-pic', 'bt-say', 'bt-draw', 'bt-bank', 'bt-tot', 'bt-apps', 'bt-season'] },
   { page: 'tools/shore-power-load.html', scripts: ['assets/js/config.js', 'assets/js/powerload.js'],
     hosts: ['e-answer', 'e-gauge', 'e-say', 'e-appliances', 'e-result'] },
   { page: 'tools/tire-date-code.html', scripts: ['assets/js/viz.js', 'assets/js/tiredate.js'], hosts: ['dot-result', 'dot-wall'] },
-  { page: 'tools/tire-pressure-by-load.html', scripts: ['assets/js/viz.js', 'assets/js/tirepressure.js'],
-    hosts: ['tpl-results', 'tpl-sidewall', 'tpl-size', 'tpl-ranges', 'tpl-axle-fields'] },
   { page: 'tools/fuel-cost.html', scripts: ['assets/js/viz.js', 'assets/js/fuelcost.js'], hosts: ['fuel-result'] },
   { page: 'tools/snow-load.html', scripts: ['assets/js/viz.js', 'assets/js/snowload.js'], hosts: ['snow-result', 'snow-how'] },
   { page: 'tools/watts-to-amps.html', scripts: ['assets/js/viz.js', 'assets/js/wattsamps.js'], hosts: ['e-result', 'e-breakers', 'e-batt'] },
@@ -113,7 +111,7 @@ function run(tool) {
     localStorage: { getItem: () => null, setItem() {} }, location: { search: '', hash: '', pathname: '/' + tool.page },
     navigator: { userAgent: 'node' }, RV: {},
   };
-  const ctx = vm.createContext(Object.assign(window, { window, self: window, console }));
+  const ctx = vm.createContext(Object.assign(window, { window, self: window, console, RV_SEASON: 3 }));
   for (const s of tool.scripts) vm.runInContext(fs.readFileSync(path.join(ROOT, s), 'utf8'), ctx, { filename: s });
   ready.forEach(fn => fn());
 

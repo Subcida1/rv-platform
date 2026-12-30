@@ -210,7 +210,6 @@ function breadcrumbFor(rel, html) {
     'tools/rv-water-filter.html': 'Water filter',
     'tools/rv-water-pump-finder.html': 'Water pump finder',
     'tools/tire-date-code.html': 'Tire date code',
-    'tools/tire-pressure-by-load.html': 'Tire pressure by load',
     'tools/snow-load.html': 'Roof snow load',
     'tools/state-trailer-brake-laws.html': 'State brake laws'
   };

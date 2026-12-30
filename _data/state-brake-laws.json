@@ -343,6 +343,8 @@
   },
   {
    "code": "TN",
+   "drawn": "1,500 lb gross",
+   "figNote": "One axle needs brakes from 1,500 lb, all wheels from 3,000 lb.",
    "name": "Tennessee",
    "threshold": "3,000 lb gross",
    "shape": "requirement",
@@ -402,6 +404,7 @@
   },
   {
    "code": "NH",
+   "figNote": "A house trailer over 1,500 lb must have brakes too.",
    "name": "New Hampshire",
    "threshold": "3,000 lb gross",
    "shape": "exception",
@@ -496,6 +499,7 @@
   },
   {
    "code": "DE",
+   "figNote": "This applies above 10 mph.",
    "name": "Delaware",
    "threshold": "4,000 lb gross",
    "shape": "speed",

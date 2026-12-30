@@ -20,9 +20,21 @@
 .rc-rv{display:block;width:100%;max-width:360px;margin:0 auto 12px;fill:var(--surface);stroke:var(--text);stroke-width:2.5;stroke-linejoin:round}
 .rc-rv .rc-house{fill:var(--tint-bg)}
 .rc-rv .rc-chassis{fill:var(--warn-bg)}
-.rc-vin{display:flex;gap:14px;align-items:center;margin-bottom:10px}
-.rc-vin svg{width:120px;flex:none;fill:none;stroke:var(--text);stroke-width:2;stroke-linejoin:round}
-.rc-vin .rc-mark{stroke:#b42338;stroke-width:3}
+.rc-vin{display:grid;gap:10px 20px;align-items:center;padding:14px 0;border-top:1px solid var(--border);--rc-mark:#b42338}
+[data-mode=dark] .rc-vin{--rc-mark:#ff8a9a}
+@media(min-width:640px){.rc-vin{grid-template-columns:300px minmax(0,1fr)}}
+.rc-vin svg{display:block;width:100%;max-width:340px;height:auto;margin:0 auto;stroke:var(--text);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.rc-vin .body{fill:var(--surface)}.rc-vin .bus{fill:var(--warn-bg)}
+.rc-vin .stripe{fill:var(--brand);stroke:none}
+.rc-vin .glass{fill:var(--tint-bg)}
+.rc-vin .tire{fill:var(--text)}.rc-vin .hub{fill:var(--surface)}
+.rc-vin .frame,.rc-vin .line{fill:none}.rc-vin .frame{stroke-width:5}
+.rc-vin .ground{fill:none;stroke:var(--border-2);stroke-width:3}
+.rc-vin .rc-mark{fill:none;stroke:var(--rc-mark);stroke-width:4}
+.rc-vin .rc-dot{fill:var(--rc-mark);stroke:none}
+.rc-vin .lead{fill:none;stroke:var(--rc-mark);stroke-width:3}
+.rc-vin .tag rect{fill:var(--rc-mark);stroke:var(--surface);stroke-width:2}
+.rc-vin .tag text{fill:var(--surface);stroke:none;font:800 14px var(--font);text-anchor:middle;letter-spacing:.06em}
 .rc-vin p{margin:0;color:var(--text-2)}
 .rc-vin b{display:block;color:var(--text)}
 @media print{#rl-search{display:none}.rc-card{break-inside:avoid}}

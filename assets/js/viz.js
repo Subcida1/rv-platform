@@ -37,8 +37,11 @@
   function sidewall(id,words){return '<svg class="vz-side" viewBox="0 0 460 190" aria-hidden="true"><defs><path id="'+id+'" d="M58 200A172 136 0 0 1 402 200"/></defs><path d="M2 190A232 214 0 0 1 458 190z" fill="var(--vz-tire)" stroke="var(--text)" stroke-width="2"/><path d="M12 176A226 200 0 0 1 448 176" fill="none" stroke="#6b7985" stroke-width="7" stroke-dasharray="13 8"/><path d="M116 190A114 92 0 0 1 344 190z" fill="#c5ced3" stroke="#0f172a" stroke-width="2"/><path d="M168 190A62 46 0 0 1 292 190z" fill="#8b979f"/><text class="on-tire" font-size="28" text-anchor="middle"><textPath href="#'+id+'" startOffset="50%">'+words+'</textPath></text></svg>'}
   /* A trailer with this many inches on the roof. */
   function pic(d){var h=clamp(d,0,60)*1.25,y=108,x1=34,x2=300,s='';
-   if(h>0){var p='M'+(x1-4)+' '+(y+2)+'V'+(y-h*.75);for(var i=0;i<=6;i++){var x=x1+(x2-x1)*i/6;p+=(i?' S '+(x-22)+' '+(y-h-(i%2?2:-2)*Math.min(1,h/10))+' ':' Q '+(x1-4)+' '+(y-h)+' ')+(i?x+' '+(y-h+(i===6?h*.25:0)):(x1+14)+' '+(y-h))}
-    s='<path d="'+p+'V'+(y+2)+'z" fill="var(--vz-snow)" stroke="var(--text)" stroke-width="2" stroke-linejoin="round"/><path d="M322 '+y+'V'+(y-h)+'M315 '+y+'h14M315 '+(y-h)+'h14" stroke="var(--text)" stroke-width="2.5"/><text x="342" y="'+(y-h/2+5)+'">'+f(d,1)+' in</text>'}
+   /* The drift sits on the roof: both ends finish on the roof's own corners, never past the walls. */
+   if(h>0){var t=y-h,c=Math.min(h,14),a=x1+3+c,b=x2-12-c,w=Math.min(1,h/10),p='M35 111Q35 '+t+' '+a+' '+t;
+    for(var i=1;i<=6;i++){var x=a+(b-a)*i/6;p+=' S '+(x-(b-a)/12)+' '+(t-(i%2?2:-2)*w)+' '+x+' '+t}
+    p+='Q295 '+t+' 295 114Q292 108 286 108H42Q37 108 35 111';
+    s='<path d="'+p+'z" fill="var(--vz-snow)" stroke="var(--text)" stroke-width="2" stroke-linejoin="round"/><path d="M322 '+y+'V'+(y-h)+'M315 '+y+'h14M315 '+(y-h)+'h14" stroke="var(--text)" stroke-width="2.5"/><text x="342" y="'+(y-h/2+5)+'">'+f(d,1)+' in</text>'}
    return '<svg class="vz-snow" viewBox="0 30 400 214" role="img" aria-label="RV with '+f(d,1)+' inches of snow on the roof"><path d="M0 226q90-9 200-3t200-1v22H0z" fill="var(--vz-snow)"/>'+s+
    '<path class="rvl" d="M300 204h46v14"/><path class="rvb" d="M32 118q0-10 10-10h246q16 10 18 50v36q0 12-12 12H44q-12 0-12-12z"/><path class="rvs" d="M33 164h272v14H33z"/>'+win(52,126,52,28)+win(116,126,34,28)+win(224,126,40,28)+'<rect class="rvb" x="168" y="122" width="34" height="78" rx="4"/>'+win(175,130,20,24)+wh(112,212,16)+wh(150,212,16)+'</svg>'}
 

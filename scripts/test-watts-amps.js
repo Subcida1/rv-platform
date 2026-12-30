@@ -69,10 +69,10 @@ elements['e-watts'].fire('input');
 let html = elements['e-result'].innerHTML;
 check('three rows rendered', (html.match(/class="r"/g) || []).length === 3);
 check('names the figure it converted', html.indexOf('<b>1,500</b> <span>watts') !== -1);
-check('120 V row shows 12.5 amps', html.indexOf('<b>12.5 amps</b>120 volts') !== -1);
-check('240 V row shows 6.25 amps', html.indexOf('<b>6.25 amps</b>240 volts') !== -1);
-check('12 V row shows 125 amps', html.indexOf('<b>125 amps</b>12 volts') !== -1);
-check('the 12 V wire is drawn thickest', (function () { const h = [...html.matchAll(/<i style="height:([\d.]+)px/g)].map(m => +m[1]); return h.length === 3 && h[2] > h[0] && h[0] > h[1]; })());
+check('120 V row shows 12.5 amps', html.indexOf('<b>12.5 amps</b><strong>120 volts</strong>') !== -1);
+check('240 V row shows 6.25 amps', html.indexOf('<b>6.25 amps</b><strong>240 volts</strong>') !== -1);
+check('12 V row shows 125 amps', html.indexOf('<b>125 amps</b><strong>12 volts</strong>') !== -1);
+check('no wire bars, only the three answers', html.indexOf('<i style') === -1);
 check('the inverter draw and the fire warning are on the page', html.indexOf('142 amps') !== -1 && html.indexOf('fire risk') !== -1);
 
 // a big 12 V figure: the watts input prints grouped so it does not read as a serial number

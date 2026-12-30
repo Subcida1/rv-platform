@@ -291,6 +291,7 @@ step_nocss "a reference to our own content carries a link" \
                                                python3 scripts/check-crossrefs.py
 # ---------------------------------------------------------------- 2. behaviour
 step "weight calculator"                       node scripts/test-weight-calculator.js
+step "weight calculator, 100 real-world setups" node scripts/test-weight-calculator-cases.mjs
 # The state brake table is a reference, and the thing that makes it worth having is that every
 # threshold is quoted from the state's own code with the section named. A guessed limit is the one
 # failure it cannot afford, so the test is mostly about what the page is NOT allowed to print.
@@ -305,7 +306,6 @@ step_nocss "claim store SQL and helpers"            python3 scripts/test-claims.
 step_nocss "claim check without a phone call"        node scripts/test-claim-verify.mjs
 step_nocss "fuel cost calculator"                    node scripts/test-fuel-cost.js
 step_nocss "tire date decoder"                      node scripts/test-tire-date.js
-step_nocss "tire pressure by load"                  node scripts/test-tire-pressure.js
 step_nocss "toilet valve finder"                    node scripts/test-toilet-valve.js
 step_nocss "recall lookup"                          node scripts/test-recall-lookup.js
 step_nocss "converter finder"                        node scripts/test-converter-finder.js

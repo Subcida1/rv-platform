@@ -36,7 +36,11 @@ const vm = require('vm');
 
 const ROOT = path.resolve(__dirname, '..');
 
-const NOT_EXECUTED = new Set([]);
+/* The weight calculator is a built React bundle: this stubbed DOM cannot mount it. It is
+ * proved in a real browser by check-a11y.mjs. */
+const NOT_EXECUTED = new Set([
+  /^assets\/towsafe\/hosted-[\w-]+\.js$/,
+]);
 
 /* The globals each script captures at parse time, and what must already exist.
  * Read from the source: search.js line 115 is `var M = window.RVSearchMatch;` at the top

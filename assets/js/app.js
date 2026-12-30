@@ -17,7 +17,6 @@
     ['watts-to-amps', 'power', 'Watts to amps', 'Convert an appliance label', 'tool-watts-to-amps'],
     ['weight-calculator', 'road', 'Weight and towing', 'Can my truck pull it?', 'tool-weight-calculator'],
     ['tire-date-code', 'road', 'Tire date', 'How old are my tires?', 'tool-tire-date-code'],
-    ['tire-pressure-by-load', 'road', 'Tire pressure', 'What psi for my load?', 'tool-tire-pressure-by-load'],
     ['fuel-cost', 'road', 'Fuel cost', 'What will the trip cost?', 'tool-fuel-cost'],
     ['state-trailer-brake-laws', 'road', 'Brake laws', 'Do I need trailer brakes?', 'tool-state-trailer-brake-laws'],
     ['snow-load', 'road', 'Snow load', 'Is my roof carrying too much?', 'tool-snow-load'],

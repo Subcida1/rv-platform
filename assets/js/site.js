@@ -13,7 +13,7 @@
 
  /* Counts shown in the nav and footer. scripts/sync-counts.py writes this line
     from the data; do not edit the numbers by hand. */
- var COUNTS = {tools: 18, guides: 76, states: 50};
+ var COUNTS = {tools: 17, guides: 77, states: 50};
  window.RV_COUNTS = COUNTS;
 
  /* ---------- analytics ----------
@@ -244,7 +244,6 @@
  dropLink(rt.toolBattery, 'Battery Runtime', 'How long the bank lasts') +
  dropLink(rt.toolSnow, 'Roof Snow Load', "Snow's weight on the roof") +
  dropLink(rt.toolTireAge, 'Tire Date Code', 'The week a tire was made') +
- dropLink(rt.toolTirePressure, 'Tire Pressure by Load', 'Cold psi from scale weights') +
  '</div>' +
  '<div class="drop-col">' + dropHead('Parts and lookups') +
  dropLink(rt.toolToilet, 'Toilet Water Valve', 'The valve a freeze breaks') +
@@ -348,8 +347,7 @@ dropLink(rt.toolPump, 'Water Pump', 'Replace an old SHURflo') +
      ['Shore power load', rt.toolShorePower],
      ['Solar sizing', rt.toolSolar], ['RV loan', rt.toolLoan],
      ['Weight & towing', rt.calculator], ['Battery runtime', rt.toolBattery],
-     ['Roof snow load', rt.toolSnow], ['Tire date code', rt.toolTireAge],
-     ['Tire pressure by load', rt.toolTirePressure]]],
+     ['Roof snow load', rt.toolSnow], ['Tire date code', rt.toolTireAge]]],
     ['Parts and lookups', [['Toilet water valve', rt.toolToilet], ['Recall lookup', rt.toolRecall],
      ['Anode rod', rt.toolAnode], ['Converter and power center', rt.toolConverter],
      ['Appliance control board', rt.toolBoard], ['Water filter', rt.toolFilter], ['Water pump', rt.toolPump],

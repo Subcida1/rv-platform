@@ -16,6 +16,7 @@
     "with the same pair is a real 301 and is still the first choice where one exists."
   ],
   "redirects": [
+    {"from": "/tools/tire-pressure-by-load", "to": "/guides/rv-tire-pressure-by-load", "why": "T: tire pressure is a blog post, not a tool", "since": "2026-12-29"},
     {
       "from": "/tools/rv-fridge-board-finder",
       "to": "/tools/rv-appliance-board-finder",
