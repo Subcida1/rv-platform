@@ -154,6 +154,7 @@ const DECLARED = [
   // not the homepage's chip picker, whose centring was a deliberate choice on a
   // different surface. The gate caught it as UNDECLARED, which is what it is for:
   // an undeclared flex row is an alignment nobody decided.
+  { selector: 'div.tow-chips',                     align: 'left',   why: 'calculator quick-add buttons, left under the box they fill (added 2026-12-30)' },
   { selector: 'div.t-filters',                     align: 'left',   why: 'tools hub category filter rail; left-aligned by design (added 2026-11-13)' },
   // Declared 2026-11-14 with the parts index control rebuild. CENTER, because T asked for it in
   // those words -- "put the rest of the options on new lines, center them all" -- and because the
