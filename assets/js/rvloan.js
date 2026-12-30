@@ -47,14 +47,15 @@
    return V.top('Each month', value || 'Not yet', '', true) + V.say('', head, 'Nothing here is a loan offer.');
  }
 
- /* Every term side by side, on one scale, so the interest a long loan adds is something you can see. */
+ /* Every term side by side, on one scale, so the interest a long loan adds is something you can see.
+    The spoken detail is a description, not a label: a label would hide the figures printed on the bar. */
  function bars(price, down, apr, months) {
    var host = $('l-terms');
    if (!host) return;
    var all = TERMS.map(function (t) { return plan(price, down, apr, t * 12); }), top = Math.max.apply(null, all.map(function (x) { return x.total; })) || 1;
    host.innerHTML = TERMS.map(function (t, i) {
      var x = all[i];
-     return '<button type="button" data-set="l-term" data-v="' + t * 12 + '" aria-pressed="' + (months === t * 12) + '" aria-label="' + t + ' years, ' + money(x.monthly) + ' a month, ' + money(x.interest) + ' interest">' +
+     return '<button type="button" data-set="l-term" data-v="' + t * 12 + '" aria-pressed="' + (months === t * 12) + '" aria-description="' + t + ' years, ' + money(x.monthly) + ' a month, ' + money(x.interest) + ' interest">' +
        '<small>' + (x.interest >= 1000 ? '$' + V.f(x.interest / 1000) + 'k' : money(x.interest)) + '</small><span class="s"><i style="height:' + (x.interest / top * 100).toFixed(1) + '%"></i><i style="height:' + (x.principal / top * 100).toFixed(1) + '%"></i></span>' +
        '<b>' + money(x.monthly) + '</b><small>' + t + ' yr</small></button>';
    }).join('');

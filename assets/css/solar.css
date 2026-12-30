@@ -63,6 +63,8 @@ html[data-mode=dark] .sz{--sz-amber:#f5b13d}
 .sz .sz-step button:disabled{opacity:.4;cursor:default}
 .sz .sz-big{gap:10px}
 .sz .sz-big button{width:52px;height:52px;font-size:1.7rem;background:var(--tint-bg);border-color:var(--tint-edge);color:var(--tint-ink)}
+/* An all-day row has no minus button, so it holds that button's place: 44px and the 4px gap. */
+.sz-app .sz-step output:first-child{margin-left:48px}
 .sz-step output{min-width:66px;text-align:center;font-weight:600;font-size:var(--fs-sm);line-height:1.25}
 .sz-chips{display:flex;flex-wrap:wrap;gap:8px}
 .sz .sz-chip{min-height:44px;padding:8px 14px;border:1px solid var(--border-2);border-radius:999px;background:var(--surface);font-size:var(--fs-sm);font-weight:600}
