@@ -384,6 +384,10 @@ def validate(data, slug):
         # a profile shows five photos at most
         if len(row.get("ph") or []) > 5:
             bad.append("%s: more than 5 photos" % name)
+        # tags print on the card as written; "t: mobile" and "e: true" reached 42 Texas cards
+        for tag in row.get("g") or []:
+            if re.match(r"[a-z_]+: ", tag):
+                bad.append("%s: tag %r is a field name, not words for a reader" % (name, tag))
         for f in REQUIRED:
             if not str(row.get(f, "")).strip():
                 bad.append("%s: no %s" % (name, f))
