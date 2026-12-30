@@ -475,7 +475,8 @@ for (const rel of pages) {
       let ready = false;
       for (let t = 0; t < 30 && !ready; t++) {
         await new Promise((r) => setTimeout(r, 100));
-        try { ready = await evalJs('document.readyState === "complete"'); } catch { /* navigating */ }
+        // the old page is still "complete" until the new one commits, so check the address too
+        try { ready = await evalJs(`document.readyState === "complete" && location.pathname === ${JSON.stringify('/' + String(rel).replace(/^\.?\//, ''))}`); } catch { /* navigating */ }
       }
       await new Promise((r) => setTimeout(r, 250 + attempt * 400));
       try { res = await evalJs(PROBE); } catch (e) { lastErr = e; }
