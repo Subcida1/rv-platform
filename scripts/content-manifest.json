@@ -17,20 +17,20 @@
     "claims": []
   },
   "checklists/arriving.html": {
-    "hash": "886349fb53d3d2d2",
+    "hash": "5bf1b1fd5fd46acf",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Where your owner's manual says something different, follow the manual.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/arriving.json with build-checklists.py, then shell and stamps re-run. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "checklists/boondocking.html": {
-    "hash": "9fa33d7b1eabfc77",
+    "hash": "04bc4a700584628e",
     "status": "verified",
-    "verified_by": "Composting wording and slide toppers rule checked against code by a fresh Sonnet review, 2026-12-30",
-    "verified_at": "2026-12-30",
+    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Follow your owner's manual wherever it differs from this list.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/boondocking.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -44,20 +44,20 @@
     "sources": []
   },
   "checklists/cold-living.html": {
-    "hash": "7e6113d58f101322",
+    "hash": "3b24f77835c4394c",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'If your owner's manual says otherwise, do it the manual's way.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/cold-living.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "checklists/delivery.html": {
-    "hash": "08ff1181ac32db42",
+    "hash": "af277ac56ee3450b",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Your owner's manual comes first wherever it differs from this list.' Review round 1 flagged the first draft (manufacturer's instructions is a broader source than the owner's manual); fixed to the owner's manual and re-reviewed. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/delivery.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed in the final round.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -94,40 +94,40 @@
     "claims": []
   },
   "checklists/leaving.html": {
-    "hash": "a8ac2796cc67f307",
+    "hash": "0d6b12cad6d13ca8",
     "status": "verified",
-    "verified_by": "Composting wording and slide toppers rule checked against code by a fresh Sonnet review, 2026-12-30",
-    "verified_at": "2026-12-30",
+    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Where this list and your owner's manual don't match, go with the manual.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/leaving.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "checklists/monthly.html": {
-    "hash": "be242be498087859",
+    "hash": "d09cf7d3311aefd6",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Your owner's manual is the authority on any step where this list differs.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/monthly.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "checklists/quarterly.html": {
-    "hash": "5070c4a9af8221cb",
+    "hash": "5bc4dcc2c9bd7e1f",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'If your owner's manual differs from this list, go by the manual.' Review round 1 flagged the first draft (maker's specs does not cover the manual's procedures); fixed and re-reviewed. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/quarterly.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed in the final round.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "checklists/roadside.html": {
-    "hash": "a056a8a44680cefc",
+    "hash": "8a77c8810f56e05c",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Anything your owner's manual says differently is the step to follow.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/roadside.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -144,20 +144,20 @@
     "claims": []
   },
   "checklists/storage.html": {
-    "hash": "ca735f087c2af347",
+    "hash": "913c860e0b72cda2",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Your owner's manual overrides this list wherever the two differ.' An earlier draft was flagged for covering only steps; this version covers any difference and was re-reviewed. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/storage.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed in the final round.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "checklists/summer.html": {
-    "hash": "5e06499a28f8411b",
+    "hash": "ce9d23e30c1b6260",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Wherever your owner's manual gives a different step, use that step instead.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/summer.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -174,10 +174,10 @@
     "claims": []
   },
   "checklists/yearly.html": {
-    "hash": "1075cf4f27317ce5",
+    "hash": "608c8137bfcc416b",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Where your owner's manual and this list disagree, the manual is the one to follow.' Review round 1 flagged 'maker's manual' (could mean a component maker); fixed to your owner's manual and re-reviewed. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/yearly.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed in the final round.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -196,7 +196,7 @@
     "invalidated_at": "2026-09-23"
   },
   "directory/alabama.html": {
-    "hash": "d39aeafd57184fda",
+    "hash": "96ede271e7671aeb",
     "status": "unverified",
     "sources": []
   },
@@ -221,12 +221,12 @@
     "sources": []
   },
   "directory/colorado.html": {
-    "hash": "e5c8b75c3d2edc46",
+    "hash": "a3005c33b4d24424",
     "status": "unverified",
     "sources": []
   },
   "directory/connecticut.html": {
-    "hash": "2b0ae35b519b917d",
+    "hash": "4a1d68dc0ffe1c53",
     "status": "unverified",
     "sources": []
   },
@@ -238,17 +238,17 @@
     "sources": []
   },
   "directory/florida.html": {
-    "hash": "608745fce43ac35f",
+    "hash": "639df14056d0f100",
     "status": "unverified",
     "sources": []
   },
   "directory/georgia.html": {
-    "hash": "4fae67c05e4f6667",
+    "hash": "6759344b70371a14",
     "status": "unverified",
     "sources": []
   },
   "directory/hawaii.html": {
-    "hash": "2cba985731489d78",
+    "hash": "f58a2618d974e2b6",
     "status": "unverified",
     "sources": []
   },
@@ -265,17 +265,17 @@
     "sources": []
   },
   "directory/index.html": {
-    "hash": "14777c929c93b930",
+    "hash": "c200cf0620f79ae5",
     "status": "unverified",
     "sources": []
   },
   "directory/indiana.html": {
-    "hash": "7629c7321e8f65ea",
+    "hash": "4a47d8b108c0e55c",
     "status": "unverified",
     "sources": []
   },
   "directory/iowa.html": {
-    "hash": "4cb73c971ff05a70",
+    "hash": "536ab473f5e3088b",
     "status": "unverified",
     "sources": []
   },
@@ -292,12 +292,12 @@
     "sources": []
   },
   "directory/louisiana.html": {
-    "hash": "9599796cd98d42a8",
+    "hash": "4bfd7f313fc542a4",
     "status": "unverified",
     "sources": []
   },
   "directory/maine.html": {
-    "hash": "56343a0a8a46a3da",
+    "hash": "5d748af64c7bccf0",
     "status": "unverified",
     "sources": []
   },
@@ -329,12 +329,12 @@
     "sources": []
   },
   "directory/missouri.html": {
-    "hash": "073c3b13fea7028b",
+    "hash": "c4a0e5304b20c146",
     "status": "unverified",
     "sources": []
   },
   "directory/montana.html": {
-    "hash": "b263a75f219dfe6e",
+    "hash": "f6d88eccd65ea598",
     "status": "unverified",
     "sources": []
   },
@@ -370,7 +370,7 @@
     "sources": []
   },
   "directory/newyork.html": {
-    "hash": "a37c6809bccbc365",
+    "hash": "ec8079a77889604f",
     "status": "unverified",
     "sources": []
   },
@@ -385,7 +385,7 @@
     "sources": []
   },
   "directory/ohio.html": {
-    "hash": "9089b1d3615d8687",
+    "hash": "e8f085b8032b151e",
     "status": "unverified",
     "sources": []
   },
@@ -397,12 +397,12 @@
     "sources": []
   },
   "directory/oregon.html": {
-    "hash": "99dd7787a3989eee",
+    "hash": "a28d1ba97fdb1fa0",
     "status": "unverified",
     "sources": []
   },
   "directory/pennsylvania.html": {
-    "hash": "5e2dc56ceac5b86a",
+    "hash": "269d23c5b8a8632f",
     "status": "unverified",
     "sources": []
   },
@@ -419,22 +419,22 @@
     "sources": []
   },
   "directory/southdakota.html": {
-    "hash": "1879713a098b872c",
+    "hash": "e6506609c9cfb5c6",
     "status": "unverified",
     "sources": []
   },
   "directory/tennessee.html": {
-    "hash": "257d5d6577504d19",
+    "hash": "440957d3b1c2db63",
     "status": "unverified",
     "sources": []
   },
   "directory/texas.html": {
-    "hash": "fa702514ebac1e93",
+    "hash": "b538df111790e9cd",
     "status": "unverified",
     "sources": []
   },
   "directory/utah.html": {
-    "hash": "1456ae101e2dae44",
+    "hash": "48b8e0f0c3abc367",
     "status": "unverified",
     "sources": []
   },
@@ -444,12 +444,12 @@
     "sources": []
   },
   "directory/virginia.html": {
-    "hash": "9bf25c2d19dedb87",
+    "hash": "f721ff8bc9fee9ec",
     "status": "unverified",
     "sources": []
   },
   "directory/washington.html": {
-    "hash": "ad0c4159c80cc5c3",
+    "hash": "291d33cd4570f02b",
     "status": "unverified",
     "sources": []
   },
@@ -464,12 +464,12 @@
     "sources": []
   },
   "directory/wyoming.html": {
-    "hash": "54bcc48138b05d4c",
+    "hash": "85e4a51490342659",
     "status": "unverified",
     "sources": []
   },
   "guides/battery-winter-storage.html": {
-    "hash": "db4012a434df2cd1",
+    "hash": "f9908e669487b335",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -510,7 +510,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/index.html": {
-    "hash": "d1595861f7bae6fd",
+    "hash": "cf32e05b3b1de86c",
     "status": "unverified",
     "verified_by": "skirting guide: tile and section count, wording passed fresh Sonnet review 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -641,7 +641,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-condensation-inside.html": {
-    "hash": "f8d750ca9d12993d",
+    "hash": "4d9e43ec3703aa4a",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -818,7 +818,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-level-towing-setup.html": {
-    "hash": "8411f8e1cbce6cfb",
+    "hash": "5a317b94ef0e517f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1076,7 +1076,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-pressure-by-load.html": {
-    "hash": "0a690df5077fdc86",
+    "hash": "7a202674d30f0436",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1301,7 +1301,7 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "8d3c4692a1bbbeca",
+    "hash": "76cc35f4ff9e6356",
     "status": "unverified",
     "verified_by": "skirting guide: homepage section count matches its links 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -1411,7 +1411,7 @@
     "claims": []
   },
   "manuals/start-here.html": {
-    "hash": "cbcc216ec9c83d2e",
+    "hash": "e887a90f5f81534d",
     "status": "unverified",
     "verified_by": "CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed. 2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review.",
     "verified_at": null,
@@ -1607,9 +1607,9 @@
     ]
   },
   "tools/index.html": {
-    "hash": "9dbe696545be9e2c",
+    "hash": "e014044d9d88285c",
     "status": "verified",
-    "verified_by": "Fresh no-context Grid reviewer 2026-12-31 (two rounds): pure reorder of 17 identical tool cards with weight and recall first, ItemList 17 matching tool URLs, card-order comment corrected, 17/17 hrefs resolve, dash and word rules clean",
+    "verified_by": "Changed three card sentences. Fuel card: 'which wins over every preset' is now 'and it replaces every preset'. Arithmetic card: 'Your appliance's label wins.' is now 'Your appliance's label is the number to trust.' Appliance card: 'Your appliance's label wins.' is now 'Where your appliance's label differs, use the label.' Review round 1 flagged the appliance card's first draft (no override stated); fixed and re-reviewed. Unchanged: the rest of the page. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed in the final round.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -1699,10 +1699,10 @@
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "61e194c57542c1bd",
+    "hash": "7365daf4d62a9f9e",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: new appliances and wattages; findings fixed; some maker sources not opened",
-    "verified_at": "2026-12-29",
+    "verified_by": "Changed one sentence: 'The label on your own appliance wins, and the pedestal breaker is the source of truth.' is now 'Where the label on your own appliance differs, use the label, and the pedestal breaker is the source of truth.' Review round 1 flagged 'instead' (it implied using the label even where nothing differs); fixed and re-reviewed. Unchanged: the rest of the page. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed in the final round.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/shore-power-load.md",
     "spec_waived": false,
@@ -1824,10 +1824,10 @@
     "claims": "0236e49d3d18ccd8"
   },
   "tools/watts-to-amps.html": {
-    "hash": "6a07e2c03cdf80f1",
+    "hash": "8d75eb0e64c8170f",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: new appliance list, bars removed; findings fixed; most maker specs not reopened",
-    "verified_at": "2026-12-29",
+    "verified_by": "Changed one sentence: 'The label on your own appliance wins.' is now 'Go by the label on your own appliance.' Same rule, no new claims. Unchanged: the rest of the page. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/watts-to-amps.md",
     "spec_waived": false,

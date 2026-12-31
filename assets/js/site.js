@@ -516,7 +516,7 @@ function footLogoHTML() {
  '<a href="' + R(rt.guides) + '#winter-storage">Winter storage</a></div></div>' +
  '<div class="foot-col foot-dir">' + footHead('directory', 'Directory') + '<div class="foot-links" id="foot-l-directory"><a href="' + R(rt.directory) + '">Find RV service</a><a href="' + R(rt.directory) + '#claim">Add your business</a><a href="' + R(rt.directory) + '#seed">What a listing carries</a></div></div>' +
  '<div class="foot-col">' + footHead('manuals', 'Manuals') + '<div class="foot-links" id="foot-l-manuals"><a href="' + R(rt.manuals) + '">All RV manuals</a><a href="' + R(rt.manualsBrands) + '">Owner manuals by brand</a><a href="' + R(rt.manualsRecalls) + '">Recalls and bulletins</a><a href="' + R(rt.manualsPower) + '">Electrical manuals</a><a href="' + R(rt.manualsTowing) + '">Towing manuals</a><a href="' + R(rt.manualsKitchen) + '">Kitchen manuals</a></div></div>' +
- '<div class="foot-col foot-co">' + footHead('company', 'Company') + '<div class="foot-links" id="foot-l-company"><a href="' + R(rt.about) + '">About</a><a href="' + R(rt.contact) + '">Contact</a><a href="' + R(rt.privacy) + '">Privacy</a></div></div>' +
+ '<div class="foot-col foot-co">' + footHead('company', 'Company') + '<div class="foot-links" id="foot-l-company"><a href="' + R(rt.about) + '">About</a><a href="' + R(rt.contact) + '">Contact</a><a href="' + R(rt.privacy) + '">Privacy</a><a href="https://www.facebook.com/profile.php?id=61597856056801" rel="me noopener">Facebook</a></div></div>' +
  '</div></div>' +
  '<div class="wrap foot-bottom"><span>© 2026 ' + esc(CFG.brand.legal) + '. All rights reserved.</span>' +
  '<span class="foot-credit">Third-party photographs appear under the licenses credited beside each one, resized for display.</span>' +
