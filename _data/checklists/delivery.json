@@ -135,6 +135,10 @@
      "text": "Ask the dealer to have water, power, sewer and propane connected"
     },
     {
+     "id": "fridgeon",
+     "text": "Ask for the fridge to be turned on the day before, on electric power, so you can check that it gets cold"
+    },
+    {
      "id": "charged",
      "text": "Ask for the battery to be charged",
      "when": [
@@ -180,6 +184,10 @@
       "guides/rv-entry-door-wont-latch",
       "Entry door"
      ]
+    },
+    {
+     "id": "openall",
+     "text": "Open and close every window, blind and roof vent, and any skylight that opens"
     },
     {
      "id": "lights",

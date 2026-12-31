@@ -136,6 +136,11 @@
   /* identify(answers) -> { ask } | { result, ... }. Pure, so the test can walk it. */
   function identify(a) {
     a = a || {};
+    /* Non-pedal/non-lever answers can come from the owner's My RV equipment picks. None of
+       them take a valve from this mechanical-valve finder, and none get a guessed part. */
+    if (a.flush === 'composting') return { result: 'no-flush-valve', kind: 'composting' };
+    if (a.flush === 'cassette') return { result: 'no-flush-valve', kind: 'cassette' };
+    if (a.flush === 'notoilet') return { result: 'no-flush-valve', kind: 'notoilet' };
     if (!a.flush) return { ask: 'flush' };
     if (a.flush === 'electric') return { result: 'electric' };
     if (!a.brand) return { ask: 'brand' };
@@ -229,6 +234,19 @@
       return t;
     }
 
+    if (out.result === 'no-flush-valve') {
+      var msg = '';
+      if (out.kind === 'composting') {
+        msg = '<p class="body-15"><b>A composting toilet has no flush water valve.</b> It uses no water to flush, so there is no water valve in the supply line to replace.</p><p class="note-sm">Follow the toilet\'s own manual for any seal or waste-gate parts. This finder does not name a part for composting models.</p>';
+      } else if (out.kind === 'cassette') {
+        msg = '<p class="body-15"><b>This finder does not cover cassette toilets.</b> It covers standard Dometic and Thetford toilets with foot pedals or hand levers.</p><p class="body-15">Cassette fill and flush valves depend on the exact model. Read the model tag on the toilet and look up that model\'s parts sheet rather than ordering a pedal-toilet valve.</p>';
+      } else {
+        msg = '<p class="body-15"><b>Your My RV profile lists no toilet on this RV,</b> so there is no toilet valve to match.</p>';
+      }
+      return '<div class="panel panel-24">' + msg
+        + '<p class="tool-save"><button class="btn btn-secondary" type="button" data-tv="reset">Answer for a different toilet</button></p></div>';
+    }
+
     if (out.result === 'electric') {
       return '<div class="panel panel-24">'
            + '<p class="body-15">An electric flush toilet is a macerator, Dometic MasterFlush or Thetford Tecma, and it carries an electrically operated water valve wired to its control board. That valve is a different part from the mechanical one in a pedal toilet, and this tool stops at the mechanical valve.</p>'
@@ -250,6 +268,7 @@
     var out = document.getElementById('tv-result');
     if (!out) return;
     var answers = {};
+    var myrvHandle = null;
 
     function draw() {
       out.innerHTML = render(identify(answers));
@@ -259,18 +278,29 @@
       var b = e.target.closest ? e.target.closest('button[data-tv]') : null;
       if (!b) return;
       var key = b.getAttribute('data-tv');
-      if (key === 'reset') { answers = {}; draw(); return; }
+      if (key === 'reset') { answers = {}; draw(); if (myrvHandle) myrvHandle.markManual(); return; }
       answers[key] = b.getAttribute('data-tv-value');
       /* Going back to the flush question clears the answers that hang off it. */
       if (key === 'flush') { delete answers.brand; delete answers.dometic_valve;
                              delete answers.thetford_bowl; }
       if (key === 'brand') { delete answers.dometic_valve; delete answers.thetford_bowl; }
       draw();
+      if (myrvHandle) myrvHandle.markManual();
       if (!identify(answers).ask && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-toilet-valve', page: location.pathname });
       out.scrollIntoView({ block: 'nearest' });
     });
 
     draw();
+    if (window.RVToolMyRV && window.RVToolMyRV.attach) {
+      myrvHandle = window.RVToolMyRV.attach({
+        kind: 'toilet',
+        before: out,
+        onApply: function (auto) {
+          answers = auto && auto.flush ? { flush: auto.flush } : {};
+          draw();
+        }
+      });
+    }
   }
 
   if (typeof document !== 'undefined') {

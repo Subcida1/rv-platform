@@ -1,6 +1,6 @@
 /* OriginRV hero map, the drawing half. Runs in a background thread (a Web Worker),
  * so nothing here can hold up the page. hero-scene.js starts it and handles the
- * labels, clicks and theme.
+ * clicks and theme.
  *
  * The logo's arrow drives a faint wireframe map of the country, like an 80s
  * vector computer display. WebGL2, no library, no images. Coastlines and
@@ -109,21 +109,20 @@ float fogAt(float depth){
  float foot=smoothstep(uFoot-830.,uFoot+40.,p.y);
  return clamp(max(max(text,foot),depth),0.,1.);}`;
 /* The land: flat facets with their edges lit. Lines run teal on the plains to
-   magenta on the peaks. uWave is the ring of light an arrival sends out. */
+   magenta on the peaks. */
 const LAND_VS = HEAD + CAM + `
 in vec3 aPos;in vec2 aLit;uniform float uGrow;out vec3 vB;out vec2 vW;out float vH,vZ;flat out vec2 vL;
 void main(){int k=gl_VertexID%3;vB=vec3(k==0,k==1,k==2);vW=aPos.xz;vH=aPos.y/${RELIEF}.;vL=aLit;
  gl_Position=project(vec3(aPos.x,aPos.y*uGrow,aPos.z));vZ=gl_Position.w;}`;
 const LAND_FS = HEAD + FOG + `
 in vec3 vB;in vec2 vW;in float vH,vZ;flat in vec2 vL;                                    // vL: how lit the facet is, and its average height
-uniform sampler2D uMask;uniform float uFar;uniform vec4 uWave;out vec4 o;
+uniform sampler2D uMask;uniform float uFar;out vec4 o;
 void main(){
  vec2 uv=(vW-vec2(${X0}.,${Y0}.))/vec2(${MW}.,${MH}.);
  float land=smoothstep(.4,.6,texture(uMask,uv).r);
  vec3 w=fwidth(vB),e=1.-smoothstep(w*.55,w*1.5,vB);
  float line=max(max(e.y,e.z),e.x*smoothstep(.06,.2,vH));                 // e.x is the diagonal: only the mountains show theirs
  float peak=smoothstep(.16,.62,vH);
- float d=length(vW-uWave.xy)-uWave.z,wave=uWave.w*exp(-d*d/(d>0.?60.:900.));
  vec3 lo=mix(vec3(.30,.70,.69),vec3(.05,.42,.46),uNight),hi=mix(vec3(.80,.25,.62),vec3(1.,.28,.74),uNight);
  float rise=smoothstep(.05,.5,vL.y),hill=smoothstep(.015,.10,vL.y);
  vec3 day=mix(vec3(.875,.955,.945),mix(mix(vec3(.62,.82,.83),vec3(.80,.66,.88),rise),mix(vec3(.93,.985,.975),vec3(1.,.90,.97),rise),vL.x),hill);
@@ -131,10 +130,9 @@ void main(){
  vec3 fill=mix(day,dark,uNight);
  vec3 ink=mix(lo,hi,peak);float a=mix(.42,.95,smoothstep(.04,.4,vH));
  vec3 c=mix(fill,ink,line*a);
- c=mix(c,mix(vec3(.95,.62,.05),vec3(1.,.86,.45),uNight),wave*max(line,.14));
  float far=smoothstep(uFar*.55,uFar*1.1,vZ);
  vec2 q=min(uv,1.-uv)*vec2(${MW}.,${MH}.);float rim=1.-smoothstep(0.,160.,min(q.x,q.y));
- c=mix(uBg,c,mix(SEE,.7,wave));                                          // see-through: mostly page color
+ c=mix(uBg,c,SEE);                                          // see-through: mostly page color
  o=vec4(mix(uBg,mix(c,uBg,fogAt(max(far,rim))),land),1);}`;
 /* Coast and highways: each piece is a strip a fixed number of pixels wide. */
 const LINE_VS = HEAD + CAM + `
@@ -145,18 +143,17 @@ void main(){vec4 a=project(vec3(aA.x,aA.y*uGrow+.6,aA.z)),b=project(vec3(aB.x,aB
  vS=float(gl_VertexID&1)*2.-1.;bool end=gl_VertexID>1;vec4 p=end?b:a;vW=end?aB.xz:aA.xz;
  p.xy+=vec2(-d.y,d.x)*vS*uWide*2./uRes*p.w;p.z-=100./p.w;vZ=p.w;gl_Position=p;}`;
 const LINE_FS = HEAD + FOG + `
-in float vS,vZ;in vec2 vW;uniform vec3 uInk;uniform float uA,uFar;uniform vec4 uWave;out vec4 o;
+in float vS,vZ;in vec2 vW;uniform vec3 uInk;uniform float uA,uFar;out vec4 o;
 void main(){float s=min(abs(vS),1.),core=1.-smoothstep(.22,.42,s),halo=pow(1.-s,2.)*.5*uNight;
  float far=smoothstep(uFar*.55,uFar*1.1,vZ);
  vec2 q=min(vW-vec2(${X0}.,${Y0}.),vec2(${X0+MW}.,${Y0+MH}.)-vW);float rim=1.-smoothstep(0.,160.,min(q.x,q.y));
  float a=max(core,halo)*uA*(1.-fogAt(max(far,rim)));
- float d=length(vW-uWave.xy)-uWave.z,wave=uWave.w*exp(-d*d/(d>0.?60.:900.));      // the arrival wave lights these too
- a*=mix(SEE*1.25,1.,wave);o=vec4(mix(uInk,mix(vec3(.95,.62,.05),vec3(1.,.86,.45),uNight),wave)*a,a);}`;
+ a*=SEE*1.25;o=vec4(uInk*a,a);}`;
 /* cards sit on top of the map, so mark their area first and skip painting it */
 const HOLE_VS = HEAD + `in vec2 aPos;void main(){gl_Position=vec4(aPos,-.999,1);}`;
 const HOLE_FS = HEAD + `uniform vec3 uBg;out vec4 o;void main(){o=vec4(uBg,1);}`;
 
-/* flat marks on the ground: 0 trail, 1 road ahead, 2 ring, 3 glow under the arrow at night, 4 shadow */
+/* flat marks on the ground: 0 trail, 1 road ahead, 2 ring, 3 glow under the arrow at night, 4 shadow, 5 dot */
 const RIB_VS = HEAD + CAM + `
 in vec3 aPos;in vec2 aUV;out vec2 vUV;out float vZ;void main(){vUV=aUV;gl_Position=project(aPos);vZ=gl_Position.w;}`;
 const RIB_FS = HEAD + FOG + `
@@ -171,6 +168,7 @@ void main(){float a=0.;vec3 c=vec3(1);float s=abs(vUV.x);
   c=mix(vec3(0.,.36,.36),vec3(.75,.95,.92),uNight);}
  else if(uMode==2){float r=length(vUV);a=(1.-smoothstep(.0,.10,abs(r-uP*.88)))*(1.-uP);c=gold;}
  else if(uMode==3){float r=min(length(vUV),1.);a=(1.-r)*(1.-r)*.75*uNight;c=vec3(.12,.80,.76);}
+ else if(uMode==5){float r=length(vUV);a=1.-smoothstep(.7,1.,r);c=gold;}
  else{float r=length(vUV);a=(1.-smoothstep(.35,1.,r))*mix(.40,.6,uNight);c=vec3(.02,.13,.17);a*=uP;}
  float f=fogAt(0.);a*=1.-f;o=vec4(c*a,a*(uMode==0||uMode==3?mix(1.,.55,uNight):1.));}`;
 
@@ -352,17 +350,12 @@ function smooth(nodes, start){
   return out;
 }
 
-const stops = STOPS.map(s => { const p = pt(s[1], s[2]); return {name:s[0], n:nearest(p[0], p[1])[0], at:-1e9, slug:s[0].split(', ')[1].toLowerCase().replace(/ /g, '')}; });
+const stops = STOPS.map(s => { const p = pt(s[1], s[2]); return {name:s[0], n:nearest(p[0], p[1])[0], at:-1e9}; });
 
 /* ---------- the trip ---------- */
 const TRAIL = 360, SPEED = 21;                               // map px, map px per second
-let path = [], pos = 0, speed = 0, node = stops[0].n, wait = 0, dest = null, arrived = false, bank = 0, steered = false, ring = 1, ringAt = [0,0], heading = 0;
+let path = [], pos = 0, speed = 0, node = stops[0].n, wait = 0, dest = null, arrived = false, bank = 0, steered = false, heading = 0;
 let recent = new Set(), pointer = null;
-/* the named place at a road point, or the one it is near */
-function placeAt(n){
-  let b = null, bd = 34; for(const s of stops){ const d = Math.hypot(NX[s.n]-NX[n], NY[s.n]-NY[n]); if(d < bd){ bd = d; b = s; } }
-  return b && {name:(bd < 8 ? '' : 'Near ') + b.name, state:b.name.split(', ')[1], slug:b.slug};
-}
 function setRoute(target, fromHere){
   const cur = path.length ? path[Math.min(pos|0, path.length-1)] : null;
   const r = route(node, target, recent); if(!r || r.length < 2) return false;
@@ -370,7 +363,7 @@ function setRoute(target, fromHere){
   path = path.slice(0, (pos|0) + 1).concat(add);
   const cut = Math.max(0, (pos|0) - Math.ceil(TRAIL/STEP) - 4); path.splice(0, cut); pos -= cut;
   recent = new Set(r.slice(-14)); node = target;
-  dest = {...placeAt(target), x:NX[target], y:NY[target]}; arrived = false; steered = !!fromHere; return true;
+  dest = {x:NX[target], y:NY[target]}; arrived = false; steered = !!fromHere; return true;
 }
 function nextStop(now){
   let best = null, bs = 1e9;
@@ -455,7 +448,7 @@ function patch(x, y, h, r, ang, len, f){                      // a flat quad lai
   f(P, r, len);
 }
 let aimAt = null;                                            // the road point under the cursor
-let clock = 0, told = '';
+let clock = 0;
 
 /* The arrow alone gets real edge smoothing: drawn into a small patch, then laid on the map. */
 const msaa = gl.createFramebuffer(), flat = gl.createFramebuffer(), arrowTex = gl.createTexture(), smoothC = gl.createRenderbuffer(), smoothD = gl.createRenderbuffer();
@@ -493,13 +486,13 @@ function draw(){
   }
   gl.enable(gl.DEPTH_TEST); gl.disable(gl.BLEND);
   gl.useProgram(holeP.p); gl.uniform3fv(holeP.u.uBg, bg); gl.bindVertexArray(holeV.v); gl.drawArrays(gl.TRIANGLES, 0, holes);
-  const far = cam.d*2.1, wave = [ringAt[0], ringAt[1], ring*330, ring < 1 ? 1-ring : 0];
+  const far = cam.d*2.1;
   common(landP); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, maskTex); gl.uniform1i(landP.u.uMask, 0);
-  gl.uniform1f(landP.u.uGrow, grow); gl.uniform1f(landP.u.uFar, far); gl.uniform4fv(landP.u.uWave, wave);
+  gl.uniform1f(landP.u.uGrow, grow); gl.uniform1f(landP.u.uFar, far);
   gl.bindVertexArray(land.v); gl.drawArrays(gl.TRIANGLES, 0, land.n);
 
   gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false);
-  common(lineP); gl.uniform1f(lineP.u.uGrow, grow); gl.uniform1f(lineP.u.uFar, far); gl.uniform4fv(lineP.u.uWave, wave);
+  common(lineP); gl.uniform1f(lineP.u.uGrow, grow); gl.uniform1f(lineP.u.uFar, far);
   const stroke = (o, wide, a, day, dark) => { gl.uniform1f(lineP.u.uWide, wide*dpr); gl.uniform1f(lineP.u.uA, a);
     gl.uniform3fv(lineP.u.uInk, day.map((v, i) => mix(v, dark[i], night))); gl.bindVertexArray(o.v); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, o.n); };
   stroke(roads, 2.6, mix(.75, .7, night), [.02,.50,.50], [.16,.80,.78]);
@@ -512,19 +505,14 @@ function draw(){
   ribbon(pos-tl, pos, 1, 14*px, q => clamp(1-(pos-q)/tl, 0, 1));    flush(0, true);
   const disc = (x, y, k, mode, p1) => { patch(x, y, groundAt(x, y) + .5, size*k, 0, 0, (P, r) => {
     P(-r,-r,-1,-1); P(r,-r,1,-1); P(r,r,1,1); P(-r,-r,-1,-1); P(r,r,1,1); P(-r,r,-1,1); }); flush(mode, false, p1); };
-  if(aimAt) disc(aimAt.x, aimAt.y, .9 + .12*Math.sin(clock*5), 2, .12);
-  if(dest && !arrived) for(const k of [0, .5]){ const t = (clock*.55 + k) % 1; disc(dest.x, dest.y, 1.7, 2, t); }      // where it is heading
+  const mark = aimAt || (steered && !arrived && dest);      // one small dot: under the cursor, or where a click sent it
+  if(mark) disc(mark.x, mark.y, .3, 5);
   if(night > .01) disc(p[0], p[1], 3.4, 3, 0);
   disc(p[0]+.18*size, p[1]+.12*size, 1.25, 4, 1);
 
   gl.viewport(corner0[0], corner0[1], patchS, patchS);          // the smooth arrow, laid on top
   gl.useProgram(pasteP.p); gl.uniform2i(pasteP.u.uO, corner0[0], corner0[1]); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, arrowTex); gl.uniform1i(pasteP.u.uT, 0);
   gl.bindVertexArray(arrowMesh.v); gl.drawArrays(gl.TRIANGLES, 0, 3);
-
-  // tell the page where the labels go, only when something moved
-  const q = toScreen(dest.x, groundAt(dest.x, dest.y), dest.y), g = aimAt && toScreen(aimAt.x, groundAt(aimAt.x, aimAt.y), aimAt.y), near = v => Math.round(v*2)/2;
-  const say = {stop:{name:dest.name, state:dest.state, slug:dest.slug, here:arrived, x:near(q[0]), y:near(q[1]), scr:near(size/px), show:intro > .8}, aim:g && {name:aimAt.name, x:near(g[0]), y:near(g[1])}};
-  const key = JSON.stringify(say); if(key !== told){ told = key; postMessage(say); }
 }
 
 /* ---------- time ---------- */
@@ -535,10 +523,10 @@ function step(dt){
   if(intro > .55){
     const left = (path.length-1-pos)*STEP;
     if(arrived){ wait -= dt; if(wait <= 0) nextStop(clock); }
-    else if(left < .6){ arrived = true; wait = steered ? 7 : 4.2; ring = 0; ringAt = [dest.x, dest.y]; speed = 0; }
+    else if(left < .6){ arrived = true; wait = steered ? 7 : 4.2; speed = 0; }
     else { speed = Math.min(speed + dt*14, SPEED, 1.5 + left*1.1); pos = Math.min(path.length-1, pos + speed*dt/STEP); }
     }
-  ring = Math.min(1, ring + dt/2.4); grow = ease(intro);
+  grow = ease(intro);
   turn(1-Math.exp(-dt*4)); aimCamera(dt);
 }
 const logoSize = () => (W < 760 ? 24 : 28) * cam.d/1250;       // map units, so it stays one size on screen
@@ -569,17 +557,17 @@ function frame(t){
 }
 function still(){
   night = nightTo; bg = bgTo.slice();
-  if(calm){ intro = grow = 1; ring = 1; if(!arrived){ pos = path.length-1; arrived = true; const a = path[path.length-6], b = path[path.length-1]; heading = Math.atan2(b[1]-a[1], b[0]-a[0]); bank = 0; } camX = null; }
+  if(calm){ intro = grow = 1; if(!arrived){ pos = path.length-1; arrived = true; const a = path[path.length-6], b = path[path.length-1]; heading = Math.atan2(b[1]-a[1], b[0]-a[0]); bank = 0; } camX = null; }
   aimCamera(0); draw(); }
-function wake(){ if(!running()) aimAt = null; if(running()){ if(!raf){ last = 0; raf = requestAnimationFrame(frame); } } else still(); }
+function wake(){ if(!running()) point(-1); if(running()){ if(!raf){ last = 0; raf = requestAnimationFrame(frame); } } else still(); }
 cv.addEventListener('webglcontextlost', () => { go = false; postMessage({off:1}); });
 
 const roadAt = p => { const m = toMap(p[0], p[1]); if(!m) return -1; const [n, d] = nearest(m[0], m[1]); return d > 60 ? -1 : n; };
 /* preview where a click would send it */
 function point(n){
   const c = here(); if(n >= 0 && Math.hypot(NX[n]-c[0], NY[n]-c[1]) < 22) n = -1;      // already there
-  if(n < 0){ aimAt = null; return; }
-  if(!aimAt || aimAt.n !== n){ const w = placeAt(n); aimAt = {n, x:NX[n], y:NY[n], name:w ? w.name : 'Go here'}; }
+  if(!aimAt !== n < 0) postMessage({aim:n >= 0});           // the page shows a hand cursor
+  aimAt = n < 0 ? null : {x:NX[n], y:NY[n]};
 }
 const handlers = {
   layout(m){ layout(m); aimCamera(0); if(!running()) still(); else draw(); },
@@ -593,7 +581,7 @@ const handlers = {
     if(!running() || intro < .8) return;
     const n = roadAt(at); if(n < 0) return;
     const c = here(), was = [node, recent]; node = nearest(c[0], c[1])[0]; recent = new Set();
-    if(setRoute(n, true)){ point(-1); postMessage({went:1}); } else [node, recent] = was;
+    if(setRoute(n, true)) point(-1); else [node, recent] = was;
   }
 };
 bgTo = boot.theme.bg; bg = bgTo.slice(); night = nightTo = boot.theme.night; layout(boot.layout); view = boot.view; go = boot.run.go; calm = boot.run.calm;

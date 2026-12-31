@@ -288,8 +288,9 @@ for (const p of PAGES) {
     try {
       await send('Page.navigate', { url: `http://127.0.0.1:${HTTP}/${p}` });
       await sleep(1400);
-      // The tools hub folds its card grid behind a button on desktop; open it so those rows are still judged.
-      await evaluate(`document.querySelector('.desk-more[aria-expanded="false"]')?.click()`);
+      // The tools hub's desktop button now expands descriptions on the existing tiles and keeps the
+      // static card section folded (T, 2026-12-31). Unfold that section here too so div.t-filters is judged.
+      await evaluate(`document.querySelector('.desk-more[aria-expanded="false"]')?.click(); document.querySelector('.t-grid')?.closest('.sec')?.classList.remove('desk-folded')`);
       await sleep(200);
       const r = await evaluate(FIND);
       for (const row of r.result?.result?.value || []) found.push({ page: p, ...row });

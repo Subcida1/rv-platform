@@ -362,7 +362,7 @@ dropLink(rt.toolPump, 'Water Pump', 'Replace an old SHURflo') +
  mmGroup('Checklists', 'checklists/', [['All checklists', 'checklists/'],
    ['Leaving camp', 'checklists/leaving'], ['Arriving at camp', 'checklists/arriving'],
    ['Spring', 'checklists/spring'], ['Summer', 'checklists/summer'], ['Winterize', 'checklists/winterize'],
-   ['Monthly', 'checklists/monthly'], ['Every three months', 'checklists/quarterly'], ['Yearly', 'checklists/yearly'], ['Boondocking', 'checklists/boondocking'], ['Living in the cold', 'checklists/cold-living'], ['Storage', 'checklists/storage'], ['Used RV inspection', 'checklists/inspection'], ['New RV walkthrough', 'checklists/delivery'], ['Roadside', 'checklists/roadside'], ['Get out fast', 'checklists/emergency']]) +
+   ['Monthly', 'checklists/monthly'], ['Every three months', 'checklists/quarterly'], ['Yearly', 'checklists/yearly'], ['Boondocking', 'checklists/boondocking'], ['Living in the cold', 'checklists/cold-living'], ['Storage', 'checklists/storage'], ['Used RV inspection', 'checklists/inspection'], ['New RV walkthrough', 'checklists/delivery'], ['Roadside', 'checklists/roadside'], ['Emergency prep', 'checklists/emergency']]) +
  mmGroup('Manuals', rt.manuals, [['Electrical', rt.manualsPower],
    ['Towing and running gear', rt.manualsTowing], ['Kitchen and appliances', rt.manualsKitchen],
    ['Owner manuals by brand', rt.manualsBrands],

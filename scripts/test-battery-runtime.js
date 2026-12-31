@@ -25,8 +25,10 @@ check('four 6 V are two pairs side by side', b.strings === 2 && b.ah === 450 && 
 // What you run
 const on = name => Object.assign({}, B.appsFor(3).find(a => a.n === name), { on: 1 });
 const day = s => B.dayWh(B.appsFor(s));
-check('winter asks more of the bank than summer for the furnace', B.appsFor(0).find(a => a.n === 'Furnace fan').h === 4 && B.appsFor(2).find(a => a.n === 'Furnace fan').h === 0);
-check('fall starting list adds up', near(day(3), 35 * 24 + 30 * 4.5 + 85 * 1.5 + 30 * 3 + 80 * 0.25 + 25 * 3));
+check('winter asks more of the bank than summer for the furnace', B.appsFor(0).find(a => a.n === 'Furnace fan').h === 6 && B.appsFor(2).find(a => a.n === 'Furnace fan').h === 0);
+check('pump hours are 15, 15, 20 and 15 min by season', [0, 1, 2, 3].every((s, i) => near(B.appsFor(s).find(a => a.n === 'Water pump').h, [15, 15, 20, 15][i] / 60)));
+check('all four seasons give four different starting daily totals', new Set([0, 1, 2, 3].map(day)).size === 4);
+check('fall starting list adds up', near(day(3), 35 * 24 + 30 * 5 + 85 * 2.5 + 30 * 3 + 80 * 0.25 + 25 * 3));
 check('an outlet item is divided by 0.88', near(B.appWh(on('Television, 40 to 50 inch')), 100 * 3 / 0.88));
 check('12 V items carry no inverter loss', B.appWh({ w: 60, h: 5 }) === 300);
 check('coffee maker 10 min', near(B.appWh(on('Coffee maker')), 900 / 6 / 0.88));
@@ -54,6 +56,23 @@ check('bank in words', B.bankWords('chain', 4) === '2 chains of two 6 V batterie
 
 const page = fs.readFileSync(path.join(ROOT, 'tools/battery-runtime.html'), 'utf8');
 check('the page cites its sources', ['Battle Born', 'Renogy', 'Dakota Lithium', 'Victron', 'Cummins', 'Ask The RV Engineer'].every(s => page.includes(s)));
-check('the answer ships in the page', /<b>11<\/b> <span>hours<\/span>/.test(page));
+check('the answer ships in the page', /<b>10<\/b> <span>hours<\/span>/.test(page));
+
+/* The page itself on a stand-in DOM: season buttons must change rows, total and battery time. */
+{
+  const els = {}, clicks = {};
+  const el = id => els[id] || (els[id] = { id, value: '', innerHTML: '', textContent: '', style: {}, hidden: false,
+    disabled: false, className: '', classList: { toggle() {} }, addEventListener(type, fn) { if (type === 'click') clicks[id] = fn; },
+    querySelectorAll: () => [], querySelector: () => null, getAttribute: () => null, setAttribute() {}, focus() {} });
+  const w = { window: { RV_SEASON: 0, localStorage: { getItem: () => null } }, document: { getElementById: el } };
+  vm.createContext(w);
+  for (const f of ['appliances.js', 'batteryruntime.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'assets/js', f), 'utf8'), w);
+  const tap = (act, i) => { const b = { getAttribute: k => k === 'data-act' ? act : String(i) }; clicks.bt({ target: { closest: () => b } }); };
+  const row = name => (els['bt-apps'].innerHTML.split('<div class="sz-app">').find(r => r.includes('<b>' + name)) || '').match(/<output>(.*?)<\/output>/)?.[1];
+  const seen = [0, 1, 2, 3].map(s => { tap('season', s); return [row('LED lights'), row('Furnace fan'), els['bt-tot'].innerHTML, els['bt-answer'].innerHTML]; });
+  check('battery page: all four seasons show their own rows', seen.map(s => s[0] + '|' + s[1]).join() === '6 hours|6 hours,4 hr 30 min|2 hours,3 hours|Off,5 hours|2 hr 30 min');
+  check('battery page: total names the season and battery answer changes with season',
+    seen.every((s, i) => s[2].startsWith(['Winter', 'Spring', 'Summer', 'Fall'][i])) && new Set(seen.map(s => s[2])).size === 4 && seen[0][3] !== seen[2][3]);
+}
 console.log(`battery-runtime test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);
