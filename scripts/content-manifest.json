@@ -27,10 +27,10 @@
     "claims": []
   },
   "checklists/boondocking.html": {
-    "hash": "56cb09cda2f4115d",
+    "hash": "9fa33d7b1eabfc77",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Composting wording and slide toppers rule checked against code by a fresh Sonnet review, 2026-12-30",
+    "verified_at": "2026-12-30",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -94,10 +94,10 @@
     "claims": []
   },
   "checklists/leaving.html": {
-    "hash": "5123077d2ec56d82",
+    "hash": "a8ac2796cc67f307",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Composting wording and slide toppers rule checked against code by a fresh Sonnet review, 2026-12-30",
+    "verified_at": "2026-12-30",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1607,10 +1607,10 @@
     ]
   },
   "tools/index.html": {
-    "hash": "f71af792fe79b7f3",
+    "hash": "9dbe696545be9e2c",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: tire pressure card removed; text diff only. No spec, waived as before",
-    "verified_at": "2026-12-29",
+    "verified_by": "Fresh no-context Grid reviewer 2026-12-31 (two rounds): pure reorder of 17 identical tool cards with weight and recall first, ItemList 17 matching tool URLs, card-order comment corrected, 17/17 hrefs resolve, dash and word rules clean",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,

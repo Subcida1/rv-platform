@@ -252,7 +252,7 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   const code = fs.readFileSync(path.join(root, 'assets/js/myrv.js'), 'utf8').split('/* ---------------- the page ---------------- */')[1];
   const fns = code.split(/\n(?= {2}function )/).filter((f) => /^ {2}function /.test(f));
   const writers = fns.filter((f) => /\b(write|put)\(|store\.set\('myrv(-done|-own|-other)?'/.test(f.replace(/^.*\n/, ''))).map((f) => f.match(/function (\w+)/)[1]).sort();
-  assert.deepStrictEqual(writers, ['adopt', 'boot', 'drop', 'loadBackup', 'put', 'save', 'saveAlt', 'saveOwn', 'savePlan', 'swap', 'toggleJob']);
+  assert.deepStrictEqual(writers, ['adopt', 'boot', 'drop', 'loadBackup', 'put', 'save', 'saveAlt', 'saveGear', 'saveOwn', 'savePlan', 'swap', 'toggleJob']);
   for (const w of writers.filter((n) => !['adopt', 'boot', 'put'].includes(n))) {
     const body = fns.find((f) => f.includes('function ' + w + '('));
     assert(body.search(/!fresh\(\)/) > 0 && body.search(/!fresh\(\)/) < body.search(/\b(write|put)\(/), w + ' checks for another tab before it writes');
@@ -344,12 +344,12 @@ const xlr = { mk: 'Forest River towables', md: 'XLR', yr: '2022', ty: 'toy-haule
   assert.strictEqual(M.amend({ ty: 'tent' }, {}), null);
   assert.deepStrictEqual(M.amend(kodiak, { has: { junk: 1, propane: 'x' } }), kodiak, 'junk equipment is dropped');
   assert(M.forSecond({ ty: 'bus' }, kodiak, { ty: 'bus' }) && !M.forSecond({ ty: 'bus' }, kodiak, { ty: 'pop-up' }));
-  // a no drops the job, a yes drops the condition, not said keeps it
+  // equipment is off unless the RV has it (T, 2026-12-30): a yes brings the job, with no condition
   const jobs = (has) => { const u = M.upkeep('travel-trailer', has); return u.core.concat(u.more).flatMap((g) => g.jobs); };
   const gens = (has) => jobs(has).filter((j) => /generator/i.test(j.text));
-  assert(gens().length && gens().every((j) => /generator/.test(j.iff)));
+  assert.strictEqual(gens().length, 0);
   assert.strictEqual(gens({ generator: 0 }).length, 0);
-  assert(gens({ generator: 1 }).every((j) => !/generator/.test(j.iff)));
+  assert(gens({ generator: 1 }).length && gens({ generator: 1 }).every((j) => !/generator/.test(j.iff)));
   assert.strictEqual(M.replaces({ ty: 'travel-trailer' }, had, {}), '', 'adding the model loses nothing');
   assert(M.replaces({ ty: 'travel-trailer', has: gear }, { ty: 'fifth-wheel' }, {}));
 

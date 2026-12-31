@@ -28,6 +28,11 @@
     return rv.md ? rv.yr + ' ' + String(rv.mk).replace(/ (RV|towables)$/, '') + ' ' + rv.md : G.TYPES[rv.ty][0];
   }
 
+  /* answers given before there is a saved RV */
+  var STASH = 'myrv-has';
+  function stash() { return unsavedHas || G.cleanHas(read(STASH)); }
+  var unsavedHas = null;
+
   /* ---------------- ticks: the same key and ids as before, so old ticks stay ---------------- */
   var ticks = read(KEY) || {};
   function key(i) { return i.dataset.id || i.name + ':' + i.value; }
@@ -64,6 +69,20 @@
   }
   /* for a hidden step: is it the RV that rules it out, or only today's answers? */
   function byRv(rv, rule) { return G.fit(G.tokens(rv), rule) === 0; }
+  /* every equipment id a step on this page turns on */
+  var used = [];
+  all('[data-step][data-when]').forEach(function (el) {
+    el.dataset.when.split(/[ +]/).forEach(function (w) { if (w.charAt(0) !== '!' && G.IDS[w]) used.push(w); });
+  });
+  function card(rv, mine) {
+    var open = buying ? [] : G.asks(rv, used);
+    if (!open.length) return '';
+    return '<section class="ask" aria-label="Your equipment"><h2>Do you have any of these?</h2>' + open.map(function (id) {
+      var t = G.SAYS[id].replace(/^an? /, ''), name = t.charAt(0).toUpperCase() + t.slice(1);
+      return '<div><span>' + name + '</span><button type="button" class="btn btn-secondary btn-sm" data-yes="' + id + '" aria-label="Yes, ' + t + '">Yes</button>' +
+        '<button type="button" class="btn btn-secondary btn-sm" data-no="' + id + '" aria-label="No ' + t + '">No</button></div>';
+    }).join('') + '<p class="fine">Asked once. ' + (mine ? 'Change it any time on <a class="link" href="my-rv">My RV</a>.' : 'Add your RV to change it later.') + '</p></section>';
+  }
 
   function box(html) {
     var el = document.getElementById('cl-rv');
@@ -87,8 +106,6 @@
       (unsaved ? '<p class="note-sm" role="alert">This browser would not save it, so it lasts for this visit only.</p>' : '');
   }
 
-  function said(id) { return id === '!noheater' ? 'a water heater' : G.SAYS[id]; }
-
   function label(el, html) {
     var was = el.querySelector('.iff');
     if (was) { if (was.innerHTML === html) return; was.remove(); }
@@ -103,27 +120,23 @@
     seen = raw();
     var mine = saved(), skipped = null, rv = buying ? viewed() : mine;
     if (rv && !buying && notFor.indexOf(G.TYPES[rv.ty][1]) >= 0) { skipped = rv; rv = null; mine = null; }
-    var on = today(G.tokens(rv)), hidden = 0, done = 0, total = 0;
-    box(rvLine(buying ? null : mine, skipped));
+    var car = buying ? rv : rv || { has: stash() };
+    var on = today(G.tokens(car, buying)), hidden = 0, done = 0, total = 0;
+    box(rvLine(buying ? null : mine, skipped) + (skipped ? '' : card(car, mine)));
     all('[data-step]').forEach(function (el) {
       var rule = el.dataset.when, f = G.fit(on, rule), tick = el.querySelector('input'), off = false, html = '';
       if (f === 0) {
-        if (rv && !buying && byRv(rv, rule)) {
+        if (!buying && byRv(car, rule)) {
           hidden++;
           if (showHidden) {
             off = true;
-            var w = G.why(on, rule, rv.has);
+            var w = G.why(on, rule, car.has);
             html = esc(w.text) + (w.id ? ' <button type="button" data-yes="' + w.id + '">I do have this</button>' : ' <button type="button" data-fill="type">Edit my RV</button>');
           }
         }
       } else if (f === undefined) {
         var m = G.maybe(on, rule);
-        if (m && m.id === 'propane' && mine && (mine.has || {}).propane === 0) {
-          html = 'Your fridge or heater uses propane. <button type="button" data-fill="type">Edit my RV</button>';
-        } else if (m) {
-          html = mine && !buying && m.id ? 'Do you have ' + esc(said(m.id)) + '? <button type="button" data-yes="' + m.id + '" aria-label="Yes, I have ' + esc(said(m.id)) +
-            '">Yes</button> <button type="button" data-no="' + m.id + '" aria-label="No, I do not have ' + esc(said(m.id)) + '">No</button>' : esc(m.text);
-        }
+        if (m) html = esc(m.text);
       }
       el.hidden = f === 0 && !off;
       el.classList.toggle('off', off);
@@ -172,10 +185,12 @@
         if (p[0] === 'type' && v !== 'tt' && TYPE_FOR[v]) rv.ty = TYPE_FOR[v];
       });
     });
+    /* what was answered on a card beats an old tick */
+    rv.has = G.under(stash(), rv.has);
     return rv;
   }
   function counted(rv) {
-    var on = today(G.tokens(rv)), any = today(G.tokens(null)), steps = all('[data-step]');
+    var on = today(G.tokens(rv, buying)), any = today(G.tokens(null, true)), steps = all('[data-step]');
     var total = steps.filter(function (el) { return G.fit(any, el.dataset.when) !== 0; }).length;
     var n = steps.filter(function (el) { return G.fit(on, el.dataset.when) !== 0; }).length;
     return n + ' of ' + total + ' steps on this list fit your RV';
@@ -202,13 +217,15 @@
   function say(el, id, yes) {
     if (moved()) return;
     var rv = saved();
-    if (!rv) return;
     var no = id.charAt(0) === '!';
-    rv.has = G.answer(rv.has || {}, no ? id.slice(1) : id, no ? !yes : yes);
-    write({ myrv: rv });
+    var has = G.answer((rv ? rv.has : stash()) || {}, no ? id.slice(1) : id, no ? !yes : yes);
+    if (rv) { rv.has = has; write({ myrv: rv }); }
+    else { try { localStorage.setItem(STASH, JSON.stringify(has)); unsavedHas = null; } catch (e) { unsavedHas = has; } }
     draw();
-    var tick = el.querySelector('input[data-id]');
-    (el.hidden || tick.disabled ? document.getElementById('cl-hidden') : tick).focus({ preventScroll: true });
+    /* from the card: the next question, or the list */
+    var next = el ? el.querySelector('input[data-id]') : root.querySelector('.ask button') || root.querySelector('[data-step]:not([hidden]) input');
+    if (next && (next.disabled || next.closest('[hidden]'))) next = document.getElementById('cl-hidden');
+    if (next) next.focus({ preventScroll: true });
   }
 
   root.addEventListener('change', function () { keep(); draw(); });
