@@ -15,7 +15,7 @@
     "does": "the foam gasket that seals the AC to the roof opening, and the cover over the unit itself"
   },
   "air-suspension-and-helper-springs": {
-    "does": "air bags or added coils that sit inside or beside the existing springs, holding the load level"
+    "does": "air bags or added coils that work with the existing springs to hold the load level, without raising the weight the vehicle is rated to carry"
   },
   "air-system-compressor,-dryer,-governor": {
     "does": "the motorhome's onboard air plant that builds pressure for brakes and suspension and removes moisture before it reaches the tanks"
@@ -39,7 +39,7 @@
     "does": "an air conditioner mounted in a lower compartment, cooling the coach through ducts rather than a ceiling unit"
   },
   "battery-disconnect": {
-    "does": "the switch that cuts the house battery off from the coach's 12 volt circuits so nothing drains while parked"
+    "does": "the switch cutting power to most 12 volt circuits, sometimes the propane and carbon monoxide alarm too, so never stay or sleep inside with it off"
   },
   "bed-and-mattress": {
     "does": "the sleeping platform and the mattress on it, sometimes a bunk, a murphy bed or a tilting bed over storage"
@@ -48,7 +48,7 @@
     "does": "the service parts on a motorhome engine that carry power, move fluids and clean the air and fuel"
   },
   "bike-and-kayak-carriers": {
-    "does": "racks that mount on a hitch, bumper or ladder and hold bikes and kayaks outside the living space"
+    "does": "racks that hold bikes or kayaks outside, on a hitch receiver or other mount your RV maker allows, since some RV bumpers cannot carry one"
   },
   "body-panels-and-siding": {
     "does": "the outer fiberglass or aluminum skin fastened over the frame that forms the coach's walls and sheds weather"
@@ -60,13 +60,13 @@
     "does": "the load center with the household breakers, splitting incoming AC power into separate circuits through the coach"
   },
   "bumper-and-rear-rack": {
-    "does": "the bar across the back of the RV, often hollow to hold a sewer hose, with racks bolted on"
+    "does": "the bar across the back, often hollow to hold a sewer hose; check your manual, because not every bumper may carry a rack"
   },
   "cabinets,-drawers-and-latches": {
     "does": "the cabinet boxes, drawer slides, hinges, struts and latches that hold gear and stay shut on the road"
   },
   "ceiling-vents-and-hatch": {
-    "does": "the lid-covered openings in the ceiling, one of them hinged as an emergency exit"
+    "does": "the lid-covered ceiling openings, on some RVs an emergency exit; on many, the second way out is an exit window instead, so find yours"
   },
   "central-vacuum-and-cleaning": {
     "does": "a built-in vacuum with a hose port in the wall and a canister tucked in a compartment"
@@ -108,7 +108,7 @@
     "does": "the folding or powered stair treads that let you climb from the ground up through the entry door"
   },
   "extend-a-stay-and-external-supply": {
-    "does": "a tee and hose running propane to outdoor appliances or from a portable tank. Use listed fittings, keep the cylinder upright outside, and soap-test joints"
+    "does": "a tee and hose for an upright tank outside, or for outdoor appliances made for high-pressure propane only. Use listed fittings and soap-test joints"
   },
   "exterior-lighting": {
     "does": "the porch, scare and marker lamps on the outside walls and roof that light the ground and mark the coach's edges"
@@ -213,7 +213,7 @@
     "does": "the two-stage valve that takes tank pressure down to a steady low pressure the appliances can burn"
   },
   "propane-shutoff-valve": {
-    "does": "the hand valve on the cylinder that opens or closes the gas supply to the whole coach"
+    "does": "the hand valve on each cylinder or tank that opens or closes the gas supply, so with two cylinders, close both to shut off the gas"
   },
   "propane-supply-lines-and-fittings": {
     "does": "the copper tubing and rubber hoses, joined with flare fittings, that run gas from the regulator to each appliance"
@@ -276,7 +276,7 @@
     "does": "a small spring-loaded awning mounted above a slide-out that keeps rain and debris off its roof"
   },
   "smoke-and-co-detectors": {
-    "does": "the ceiling-mounted alarms that sound when smoke or carbon monoxide builds inside the coach"
+    "does": "the alarms for smoke, up high, and carbon monoxide, which some RVs combine with the propane alarm near the floor; leave each where its maker says"
   },
   "solar-charge-controller": {
     "does": "the box between the panels and the battery that sets the charge rate and keeps the battery from overcharging"
@@ -291,7 +291,7 @@
     "does": "the steering box, tie rods and drag link that turn the front wheels, set so the coach tracks straight"
   },
   "surge-protector-and-ems": {
-    "does": "a plug-in box at the pedestal or inlet that checks voltage and miswiring, then cuts power when it reads bad"
+    "does": "a surge protector absorbs power spikes, and some only show wiring faults on lights; an EMS also cuts the power when voltage or wiring is bad"
   },
   "suspension-and-shocks": {
     "does": "the springs, air bags and shocks that carry the body's weight and soak up the road between axle and frame"

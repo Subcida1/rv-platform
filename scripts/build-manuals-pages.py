@@ -1161,7 +1161,7 @@ def system_page(slug, title, desc, rows):
 
     links = []
     if slug == "kitchen-and-appliances":
-        links.append('<li>Check an absorption fridge, including Norcold and Dometic models, for a recall before you rely on it, because a recalled one can be a fire risk. Search the brand under Equipment on <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA&#39;s recall page</a>, and check the RV itself with the <a href="/tools/rv-recall-lookup">recall lookup</a>.</li>')
+        links.append('<li>Check an absorption fridge, including Norcold and Dometic models, for a recall before you rely on it, because a recalled one can be a fire risk. If yours is listed and was never repaired, turn it off and do not run it until the recall repair is done. Search the brand under Equipment on <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA&#39;s recall page</a>, and check the RV itself with the <a href="/tools/rv-recall-lookup">recall lookup</a>.</li>')
     else:
         links.append('<li>Check your RV&#39;s make and model with the <a href="/tools/rv-recall-lookup">recall lookup</a> for open safety recalls.</li>')
     for stem in related_for(slug):
@@ -1504,7 +1504,7 @@ RECALL_SECTIONS = [
 RECALL_NEXT = """
       <h2 class="man-h2" id="if-recalled">If your RV or its equipment is recalled</h2>
       <ul class="ticks">
-        <li><b>Follow the maker's interim advice first.</b> The notice says whether to stop using the part until it is fixed.</li>
+        <li><b>Follow the maker's interim advice first.</b> Look in the notice for whether to stop using the part until it is fixed.</li>
         <li><b>The fix is free.</b> The maker has to remedy the problem at no charge. That means a repair, a replacement or a refund.</li>
         <li><b>Call a dealer for the RV maker, or the equipment maker for its own part,</b> and give the campaign number.</li>
         <li><b>Already paid for the repair?</b> Ask the maker about reimbursement and send your receipts.</li>

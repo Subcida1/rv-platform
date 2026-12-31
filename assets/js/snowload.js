@@ -14,9 +14,9 @@
    Keystone rates the roofs on its towables at 30 pounds per square
    foot, and states that as about two feet of snow. That is a
    published equivalence rather than a guessed density: 30 divided by
-   24 is 1.25 pounds per square foot for every inch of settled snow.
-   It is ONE maker's figure for ONE class of roof, it describes snow
-   that has settled rather than fresh powder, and the page says both.
+   24 is 1.25 pounds per square foot for every inch of snow.
+   It is ONE maker's figure for ONE class of roof, and snow that has
+   sat all winter can weigh far more, so the heavy bar decides.
 
    THE TWO FIGURES, EACH FROM ITS OWN SOURCE:
      1.25 lb/sq ft per inch of snow   Keystone's 30 lb/sq ft at about two feet
@@ -37,12 +37,14 @@
  var REF_RATING = 30;       // Keystone's stated roof figure, used for scale when no rating is entered
  /* Dec 18, 2026: FEMA P-957 (Snow Load Safety Guide, 2013): one foot of fresh snow weighs from
     3 lb/ft2 when light and dry to 21 lb/ft2 when wet and heavy. 21 / 12 = 1.75 per inch, the top of
-    the range the depth result now shows next to Keystone's settled figure. */
- var PER_IN_WET = 21 / 12;
+    the range for FRESH snow.
+    Dec 31, 2026: old snow is heavier than that. USDA's snow survey says densities in late March or
+    early April are often 40% or more: 0.40 x 62.4 lb/ft3 = 25 lb/ft2 for each foot. The heavy bar uses 25. */
+ var PER_IN_WET = 25 / 12;
  var PER_IN_DRY = 3 / 12;   // the light end of the same FEMA range
  var ROOF_WIDTH = 8;        // feet: an assumption, said on the page. RVs run 8 to 8.5 wide
  var JAYCO_IN = 8;          // Jayco's towable manual: 8 inches or more of snow is excessive, a depth and not a weight
- var JAYCO_LOAD = JAYCO_IN * PER_IN_DEPTH; // the same 8 inches once settled, 10 lb/sq ft: the water box's early warning
+ var JAYCO_LOAD = JAYCO_IN * PER_IN_DEPTH; // the same 8 inches at Keystone's figure, 10 lb/sq ft: the water box's early warning
  var MAX_RATING = 100;      // lb/sq ft: an entry check. The highest published figure we found is 30
  var MAX_DEPTH = 120;       // inches: an entry check, a deeper figure is a typo
  var UNDER_MAX = 90;        // percent: at or under this, the load is safely inside the rating
@@ -152,12 +154,12 @@
    var feet = V.clamp(num(val('len')) || 28, 5, 60);
    var worst = r.wetLoad !== null ? r.wetLoad : r.load, cls, head, text;
    if (r.rating !== null) {
-     // The worse of the two readings decides: settled snow, or the same depth soaked.
+     // The worse of the two readings decides: Keystone's figure, or the same depth old or soaked.
      var most = Math.max(r.shown, r.wetShown || 0);
      cls = most > AT_MAX ? 'bad' : most > UNDER_MAX ? 'warn' : 'ok';
      head = cls === 'bad' ? 'Clear the snow' : cls === 'warn' ? 'Clear it soon' : 'Inside your roof\'s rating';
      text = 'That is ' + r.shown + ' percent of the ' + V.f(r.rating, 1) + ' lb/ft&sup2; you entered.' +
-       (r.wetShown !== null ? ' If the snow is wet, it is ' + r.wetShown + ' percent.' : '') + (cls === 'ok' ? ' Watch it if more snow is coming.' : '');
+       (r.wetShown !== null ? ' If the snow is old or wet, it is ' + r.wetShown + ' percent.' : '') + (cls === 'ok' ? ' Watch it if more snow is coming.' : '');
    } else {
      // No rating: never a green answer (Dec 26, 2026). No published figure says what an unrated roof can hold,
      // so a small load is reported plainly, with no color that reads as safe.
@@ -174,17 +176,17 @@
      return '<div class="r ' + k + '"><span>' + name + '<small>' + V.f(v, 1) + ' lb/ft&sup2;</small></span><div class="t"><i style="width:' + (v / mx * 100).toFixed(1) + '%"></i></div></div>';
    };
    host.innerHTML = '<div' + (water ? '' : ' class="vz-two"') + '><div>' + V.top('Your roof is holding about', lb(r.load, feet), 'lb') +
-     '<p class="sz-say">' + (r.wetLoad !== null ? 'Up to <strong>' + lb(r.wetLoad, feet) + ' lb</strong> if the snow is wet. ' : '') + 'That is the whole roof, ' + V.f(feet, 1) + ' feet long and about ' + ROOF_WIDTH + ' wide.</p>' +
+     '<p class="sz-say">' + (r.wetLoad !== null ? 'Up to <strong>' + lb(r.wetLoad, feet) + ' lb</strong> if the snow is old or wet. ' : '') + 'That is the whole roof, ' + V.f(feet, 1) + ' feet long and about ' + ROOF_WIDTH + ' wide.</p>' +
      V.say(cls, head, text) + '</div>' + (water ? '' : V.snow(r.qty)) + '</div>' +
      '<p class="vz-cap">' + V.f(r.qty, 1) + ' ' + (water ? r.unit : (r.qty === 1 ? 'inch' : 'inches') + ' of snow, by the kind of snow') + '</p>' +
      '<div class="vz-hbar"><div class="lims">' + limits.map(function (l) { return '<u style="left:' + (l[0] / mx * 100).toFixed(1) + '%"><span>' + l[1] + '</span></u>'; }).join('') + '</div>' +
-     (water ? bar('Your snow', r.load) : bar('Dry, fluffy', r.qty * PER_IN_DRY) + bar('Settled', r.load) + bar('Wet, heavy', r.wetLoad)) + '</div>' +
+     (water ? bar('Your snow', r.load) : bar('Dry, fluffy', r.qty * PER_IN_DRY) + bar('Keystone\'s figure', r.load) + bar('Old or wet, heavy', r.wetLoad)) + '</div>' +
      '<p class="note-sm">' + (r.rating !== null ? 'Dashed line: the rating you typed.'
-       : 'Dashed line: the ' + REF_RATING + ' pounds per square foot Keystone publishes for its own roofs. Jayco calls ' + JAYCO_IN + ' inches of snow or more excessive' + (water ? ', which is about ' + JAYCO_LOAD + ' pounds per square foot once it settles' : '') + '.') + '</p>';
+       : 'Dashed line: the ' + REF_RATING + ' pounds per square foot Keystone publishes for its own roofs. Jayco calls ' + JAYCO_IN + ' inches of snow or more excessive' + (water ? ', which is about ' + JAYCO_LOAD + ' pounds per square foot at Keystone\'s figure for snow' : '') + '.') + '</p>';
 
    if ($('snow-how')) $('snow-how').innerHTML = '<p class="note-sm">' + (water
      ? V.f(r.qty, 2) + ' ' + r.unit + ' x ' + PER_IN_WE + ', the Weather Service\'s pounds per square foot for each inch of water, = ' + V.f(r.load, 1) + ' lb/ft&sup2;.'
-     : 'Settled: ' + V.f(r.qty, 2) + ' ' + r.unit + ' x ' + PER_IN_DEPTH + ' = ' + V.f(r.load, 1) + ' lb/ft&sup2;. Keystone rates its towable roofs at 30 pounds per square foot and calls that about two feet of snow, which is 1.25 for each inch. Dry and wet are the two ends of FEMA\'s range for fresh snow, 3 to 21 pounds per square foot for each foot.') + '</p>' +
+     : 'Keystone\'s figure: ' + V.f(r.qty, 2) + ' ' + r.unit + ' x ' + PER_IN_DEPTH + ' = ' + V.f(r.load, 1) + ' lb/ft&sup2;. Keystone rates its towable roofs at 30 pounds per square foot and calls that about two feet of snow, which is 1.25 for each inch. Fresh snow runs 3 to 21 pounds a square foot for each foot (FEMA). Snow that has sat all winter can weigh 25 or more, worked out from USDA\'s water content of 40 percent or more, so the heavy bar uses 25.') + '</p>' +
      '<p class="note-sm">Total: ' + V.f(r.load, 1) + ' x ' + V.f(feet, 1) + ' feet x ' + ROOF_WIDTH + ' feet, rounded to the nearest 50 pounds.</p>' +
      '<p class="note-sm">Every figure is for a flat roof. A sloped one carries slightly less, so the flat number is the safe direction. This is a rough estimate, not a structural check.</p>';
    V.done(cls, head, lb(r.load, feet) + ' lb');

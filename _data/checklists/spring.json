@@ -164,7 +164,7 @@
     },
     {
      "id": "cord",
-     "text": "With the water heater switch off, check the shore cord and plug for burn marks, then plug in",
+     "text": "With the water heater switch off, check the shore cord and plug for burn marks. Turn the outlet's breaker off, plug in, then turn it back on",
      "link": [
       "guides/rv-outlets-not-working",
       "Outlet help"
@@ -251,6 +251,13 @@
      ]
     },
     {
+     "id": "trbleach",
+     "text": "Truma Combi: never let bleach into it. Bypass it before you sanitize, and flush the lines until the bleach smell is gone before you open it again. No bypass? Use no bleach, and follow Truma's own cleaning instructions",
+     "when": [
+      "truma"
+     ]
+    },
+    {
      "id": "sanitize",
      "text": "Sanitize the fresh tank and lines, then flush",
      "link": [
@@ -270,7 +277,7 @@
     },
     {
      "id": "heater",
-     "text": "Take the heater out of bypass and fill it until a hot tap runs a steady stream",
+     "text": "Take the heater out of bypass and fill it until a hot tap runs a steady stream, then keep it running 5 to 10 minutes. No smoking or flames near the tap: a heater that sat two weeks or more can hold hydrogen, which is extremely flammable",
      "link": [
       "guides/rv-water-heater-bypass-valve",
       "Bypass help"

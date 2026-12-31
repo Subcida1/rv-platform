@@ -52,13 +52,13 @@ const tankEntry = (() => {
   for (const [k, line] of Object.entries(SPECS)) {
     const wi = line.cols.indexOf('Water heater');
     if (wi < 0) continue;
-    const p = line.plans.find(p => p[1][wi] === 'Tank');
+    const p = line.plans.find(p => p[1][wi] === 'Tank' && (p[4] || line.yr));
     if (p) return { key: k, line, p };
   }
   return null;
 })();
-ok(!!tankEntry, 'at least one brochure floorplan lists Tank');
-const tankPlan = M.anodePlan({ mk: tankEntry.line.mk, md: tankEntry.line.md, yr: String(tankEntry.line.yr), fp: tankEntry.key + '/' + tankEntry.p[0], has: {} }, { specs: SPECS, defaults: DEFAULTS });
+ok(!!tankEntry, 'at least one brochure floorplan with a year lists Tank');
+const tankPlan = M.anodePlan({ mk: tankEntry.line.mk, md: tankEntry.line.md, yr: String(tankEntry.p[4] || tankEntry.line.yr), fp: tankEntry.key + '/' + tankEntry.p[0], has: {} }, { specs: SPECS, defaults: DEFAULTS });
 ok(tankPlan.auto === 'tank' && tankPlan.label.indexOf('name on its data plate') > -1, 'brochure Tank narrows to maker question and never guesses maker');
 
 const lineOnly = M.anodePlan({ mk: 'Jayco', md: 'Jay Flight', yr: '2027', fp: '', has: {} }, { specs: SPECS, defaults: DEFAULTS });
@@ -77,5 +77,62 @@ for (const [flag, flush] of [['macerator', 'electric'], ['composting', 'composti
 }
 ok(M.toiletPlan({ mk: 'A', has: { standard: 1 } }, {}).auto === null, 'standard toilet flag still asks flush and maker');
 ok(M.toiletPlan({ mk: 'Unknown', has: {} }, {}).auto === null, 'unknown toilet never guesses valve');
+
+// 4. A floorplan row answers only for its own year. My RV offers today's floorplans for older RVs too.
+for (const yr of ['2008', '2012', '2026', '']) {
+  const r = M.anodePlan({ mk: 'Airstream', md: 'Bambi', yr, fp: 'airstream-bambi/16RB', has: {} }, { specs: SPECS, defaults: DEFAULTS });
+  ok(r.auto === null && r.suggestTankless === true && /Is yours tankless\?$/.test(r.label),
+     'a saved year of "' + yr + '" with a 2027 tankless floorplan asks, never answers');
+}
+ok(/2027 brochure/.test(M.anodePlan({ mk: 'Airstream', md: 'Bambi', yr: '2008', fp: 'airstream-bambi/16RB', has: {} }, { specs: SPECS }).label) &&
+   /Yours is a 2008/.test(M.anodePlan({ mk: 'Airstream', md: 'Bambi', yr: '2008', fp: 'airstream-bambi/16RB', has: {} }, { specs: SPECS }).label),
+   'the question names both years');
+let autoOld = 0, autoOwn = 0, rows = 0;
+for (const [k, line] of Object.entries(SPECS)) {
+  const wi = line.cols.indexOf('Water heater');
+  if (wi < 0) continue;
+  for (const p of line.plans) {
+    if (p[1][wi] !== 'Tankless') continue;
+    rows++;
+    const own = String(p[4] || line.yr || '');
+    if (M.anodePlan({ mk: line.mk, md: line.md, yr: '2012', fp: k + '/' + p[0], has: {} }, { specs: SPECS, defaults: DEFAULTS }).auto) autoOld++;
+    if (own && M.anodePlan({ mk: line.mk, md: line.md, yr: own, fp: k + '/' + p[0], has: {} }, { specs: SPECS, defaults: DEFAULTS }).auto === 'tankless') autoOwn++;
+  }
+}
+ok(rows > 400 && autoOld === 0, 'no tankless floorplan auto-answers for a 2012 RV');
+ok(autoOwn > 400, 'a floorplan still answers for its own year');
+const oldTank = M.anodePlan({ mk: tankEntry.line.mk, md: tankEntry.line.md, yr: '2009', fp: tankEntry.key + '/' + tankEntry.p[0], has: {} }, { specs: SPECS, defaults: DEFAULTS });
+ok(oldTank.auto === null && oldTank.suggestTankless === true, 'a Tank floorplan from another year asks too');
+const noYear = M.anodePlan({ mk: 'Northwood', md: 'Arctic Fox NXT', yr: '2027', fp: 'northwood-arctic-fox-nxt/AF-22GT', has: {} }, { specs: SPECS });
+ok(noYear.auto === null && /gives no model year/.test(noYear.label), 'a floorplan with no year on file asks');
+ok(M.anodePlan({ mk: 'Airstream', md: 'Bambi', yr: '2008', fp: 'airstream-bambi/16RB', has: { tankheater: 1 } }, { specs: SPECS }).auto === 'tank', 'the owner\'s own pick still answers for any year');
+
+// 5. pageshow and storage must not wipe the reader's answers when the saved RV did not change.
+(function () {
+  const vm = require('vm'), fs = require('fs');
+  function el() {
+    return { className: '', id: '', hidden: false, innerHTML: '', h: {}, addEventListener(t, f) { this.h[t] = f; }, appendChild() {}, parentNode: null };
+  }
+  const saved = { myrv: JSON.stringify({ mk: 'Airstream', md: 'Bambi', yr: '2027', ty: 'travel-trailer', fp: '', has: { tankheater: 1 } }) };
+  const win = { h: {}, localStorage: fakeStore(saved), RVSpecs: SPECS, RVDefaults: DEFAULTS,
+    addEventListener(t, f) { this.h[t] = f; } };
+  const ctx = vm.createContext({ window: win, document: { createElement: el, head: el() }, console });
+  vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'assets', 'js', 'toolmyrv.js'), 'utf8'), ctx);
+  const before = el(); before.parentNode = { insertBefore() {} };
+  for (const kind of ['anode', 'toilet']) {
+    let applied = 0;
+    win.localStorage = fakeStore(saved);
+    const handle = win.RVToolMyRV.attach({ kind, before, onApply() { applied++; } });
+    const first = applied;
+    ok(first >= 1, kind + ': the saved RV fills the finder on load');
+    handle.markManual();                       // the reader answered something
+    win.h.pageshow({});
+    win.h.storage({ key: 'myrv' });
+    ok(applied === first, kind + ': pageshow and storage leave the reader\'s answers alone when the RV is the same');
+    win.localStorage = fakeStore({ myrv: JSON.stringify({ mk: 'Jayco', md: 'Jay Flight', yr: '2020', has: { tankless: 1 } }) });
+    win.h.pageshow({});
+    ok(applied > first, kind + ': a different saved RV still redraws');
+  }
+})();
 
 console.log('tool-myrv unit checks: ' + n + ' passed');

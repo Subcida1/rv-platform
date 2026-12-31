@@ -228,5 +228,23 @@ check('every table row links to the state it came from', (table.match(/href="htt
     /<b>Tennessee<\/b> at 1,500 lb gross/.test(out) && /One axle needs brakes/.test(out), out.slice(0, 300));
 })();
 
+/* Dec 31, 2026: the safety check found rows that let a light RV trailer look exempt. */
+(function () {
+  const r = run('CA');
+  r.add.value = 'CA'; r.addBtn.fire('click');
+  r.add.value = 'WI'; r.addBtn.fire('click');
+  check('a route through Wisconsin names it as the lowest line, at any weight',
+    /<b>Wisconsin<\/b> at any weight \(RV trailer\)/.test(r.routeResult.innerHTML), r.routeResult.innerHTML.slice(-400));
+  const n = run('CA');
+  n.add.value = 'OH'; n.addBtn.fire('click');
+  n.add.value = 'NH'; n.addBtn.fire('click');
+  check('a route through New Hampshire uses its 1,500 lb house trailer line',
+    /<b>New Hampshire<\/b> at over 1,500 lb/.test(n.routeResult.innerHTML));
+  const nh = run('NH').result;
+  check('New Hampshire draws both lines', (nh.match(/class="bl-scale"/g) || []).length === 2 && /Over 1,500 lb \(house trailer\)/.test(nh));
+  check('Wisconsin does not offer a trailer the 40 percent exemption', /A trailer cannot use it/.test(run('WI').result));
+  check('Texas states its breakaway rule', /at least 15 minutes/.test(run('TX').result) && !/no breakaway requirement/.test(run('TX').result));
+})();
+
 console.log(failed ? '\n' + failed + ' failure(s)' : '\nstate trailer brake laws: all checks passed');
 process.exit(failed ? 1 : 0);

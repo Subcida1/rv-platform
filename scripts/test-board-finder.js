@@ -62,7 +62,12 @@ check('all four charts are named as sources with a URL',
   const withRanges = DATA.dometic_by_model.filter((m) => m.ranges && m.ranges.length);
   check('some Dometic models carry more than one board by production range',
         withRanges.length > 0, String(withRanges.length));
-  const m = withRanges[0];
+  /* One range printed against two boards (NDR 1062) cannot be settled by the production number. */
+  const twice = (x) => x.ranges.some((p, i) => x.ranges.some((q, j) => j > i && p.prod === q.prod && p.board !== q.board));
+  const m = withRanges.find((x) => !twice(x));
+  const dup = T.find('NDR 1062');
+  check('two boards for one production range sends the reader to the old board',
+        /number printed on your old board/.test(T.render({ step: 'found', matches: dup.matches, query: 'NDR 1062' })));
   const html = T.render({ step: 'found', matches: [{
     kind: 'dometic-model', key: m.model, label: m.model, maker: 'Dometic', board: m.board,
     ranges: m.ranges, source: 'dometic' }] });
@@ -210,7 +215,13 @@ if (fs.existsSync(PAGE)) {
   const h = T.render({ step: 'found', matches: r.matches, query: 'DM2652' });
   check('a number-only match tells the reader to check the letters', /Check the letters/.test(h));
   check('every result carries the power-off and propane callout', /shut the propane off at the tank/.test(h));
-  check('a refrigerator result points to the recall lookup and the ammonia warning', /rv-recall-lookup/.test(h) && /ammonia/.test(h));
+  check('a refrigerator result points to the fire recalls and the ammonia warning', /rv-refrigerator-not-cooling#why-an/.test(h) && /ammonia/.test(h));
+  /* NHTSA 10E-049: the recalled Norcold models lead with the recall, found or not. */
+  ['Norcold 1200', '1201', 'N1210', '1211LR', '2005 Norcold 1200', 'Norcold refrigerator 1210'].forEach((q) => {
+    const n = T.find(q);
+    check(q + ' leads with the fire recall', /^<div[^>]*><span class="flag-h">Fire recall/.test(T.render({ step: n.matches.length ? 'found' : 'none', matches: n.matches, query: q })));
+  });
+  check('other fridges do not carry the Norcold recall', !/Fire recall</.test(h));
   const e = T.find('RM 2652');
   const he = T.render({ step: 'found', matches: e.matches.filter(m => m.match === 'exact'), query: 'RM 2652' });
   check('an exact match carries no check-the-letters line', !/Check the letters/.test(he));

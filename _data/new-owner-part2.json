@@ -147,7 +147,7 @@
       },
       {
        "kind": "p",
-       "html": "Bleach is the other common harm, and it damages your own equipment. Never use bleach to treat or sweeten a black or gray tank: it can severely and quickly damage valves, seals, and gaskets. Use an enzyme-based or bacterial-based product rather than bleach or a caustic, and note that the term biodegradable does not necessarily mean a product is safe for humans or the environment. Do not use chlorine or caustic chemicals such as bleach or drain openers in the toilet, because they damage the seals in the toilet and the dump valves. The fresh water tank is the exception, where a measured dose of plain bleach sanitizes the system and is then flushed out."
+       "html": "Bleach is the other common harm. <b>Never put bleach in the black tank or toilet.</b> It can react with urine, or with an acid toilet or drain cleaner, and give off toxic gas. Do not use it to treat a gray tank either: it can severely and quickly damage valves, seals, and gaskets. Use an enzyme-based or bacterial-based product rather than bleach or a caustic, and note that the term biodegradable does not necessarily mean a product is safe for humans or the environment. Drain openers and other caustics stay out of the toilet too, because they damage its seals and the dump valves. The fresh water tank is the exception, where a measured dose of plain bleach sanitizes the system and is then flushed out."
       },
       {
        "kind": "p",
@@ -159,7 +159,7 @@
       },
       {
        "kind": "p",
-       "html": "A wipe sold as flushable does not break down, and it is one of the fastest ways to clog a tank. Any paper that does not break down does not belong in the tank. Bleach, chlorine, and drain openers are also excluded, because they damage seals and dump valves, and formaldehyde additives should be avoided."
+       "html": "A wipe sold as flushable does not break down, and it is one of the fastest ways to clog a tank. Any paper that does not break down does not belong in the tank. Bleach, chlorine, drain openers and formaldehyde additives stay out as well."
       },
       {
        "kind": "callout",
@@ -174,19 +174,19 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "Dumping is a fixed sequence. Do it the same way every time and the hose stays clean and the valves keep working. The <a href=\"guides/rv-black-tank\">black tank guide</a> covers the whole job, including the chemicals and the flush."
+       "html": "Dumping is a fixed sequence. Do it the same way every time and the hose stays clean and the valves keep working. <b>Wear gloves, keep your face away from the opening, and no smoking or flames: sewer gas burns.</b> The <a href=\"guides/rv-black-tank\">black tank guide</a> covers the whole job, including the chemicals and the flush."
       },
       {
        "kind": "list",
        "items": [
-        "1. Connect and lock the sewer hose at both ends before you touch any valve.",
-        "2. Confirm both gate valves are closed. Crack the cap only when you are ready to attach the hose.",
+        "1. Check that both gate valves are closed. Then take the cap off slowly, standing to one side.",
+        "2. Connect and lock the sewer hose at both ends before you open any valve.",
         "3. Optional leak check before you start: crack the gray valve for a few seconds and close it, so a bad fitting shows up as gray water. The dump itself is always black first, then gray.",
         "4. Open the black valve fully and let it drain.",
         "5. If the RV has a black-tank flush, run it with the black valve open until the clear fitting runs clear.",
         "6. Close the black valve.",
         "7. Open the gray valve and let it run. This scours the hose.",
-        "8. Close the gray valve, disconnect, cap, and rinse the hose, and rinse it well away from any fresh-water tap."
+        "8. Close the gray valve, rinse and disconnect the hose, and cap the outlet. Rinse the hose well away from any fresh-water tap."
        ]
       },
       {
@@ -195,7 +195,7 @@
       },
       {
        "kind": "p",
-       "html": "When both tanks are empty, flush them with a freshwater rinse before you close the valves. Do not open a holding-tank gate valve when the protective cap is installed on the pipe. If you open a valve with the cap still on, you dump the tank into the cap and onto yourself."
+       "html": "Never have both valves open at once, or black water can back up into the gray tank. If you rinse a tank, do it while its own valve is open, then close that valve before you open the other. Do not open a holding-tank gate valve when the protective cap is installed on the pipe. If you open a valve with the cap still on, you dump the tank into the cap and onto yourself."
       },
       {
        "kind": "p",
@@ -273,7 +273,7 @@
       {
        "kind": "steps",
        "items": [
-        "Take out the water filter.",
+        "Take out the water filter. Check your manual first: some water heaters must be bypassed for this.",
         "For every 15 gallons of tank, mix <b>1/4 cup</b> of plain 5% to 6% household bleach into a gallon of water. A stronger jug needs less.",
         "Pour it in, fill the tank, and run every tap, hot and cold, until you smell bleach.",
         "Wait at least four hours. Drain, then flush until the smell is gone."
@@ -390,7 +390,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "There are two ways to winterize an RV, and both are in service of the same thing: getting every drop of water out of a system that will freeze and split. Which one suits your RV, how much antifreeze it takes, what pressure a blow-out runs at, and the order to work in are all in the <a href=\"guides/winterize-plumbing.html\">winterizing guide</a>, which is the full job. Use only non-toxic RV antifreeze, propylene glycol, and never automotive antifreeze in the water lines. If you blow the lines out, keep the air at 30 PSI or less, and under your RV's own rating. What follows is the shape of it."
+       "html": "There are two ways to winterize an RV, and both are in service of the same thing: getting every drop of water out of a system that will freeze and split. Which one suits your RV, how much antifreeze it takes, what pressure a blow-out runs at, and the order to work in are all in the <a href=\"guides/winterize-plumbing.html\">winterizing guide</a>, which is the full job. Use only non-toxic RV antifreeze, propylene glycol, and never automotive antifreeze in the water lines. If you blow the lines out, open every tap and low-point drain before you add air, and keep the air at 30 PSI or less, and under your RV's own rating. <b>Tankless heater?</b> Drain it the way its maker says first. On a Truma Combi or AquaGo, set its bypass before any antifreeze or air goes in. No bypass kit? Do not use either method until one is fitted. What follows is the shape of the job."
       },
       {
        "kind": "table",
@@ -419,7 +419,7 @@
       },
       {
        "kind": "callout",
-       "html": "Blow-out leaves a risk that antifreeze does not. The blow-out method can fail in freezing temperatures because it cannot always remove all the water from sensitive parts such as modern toilet water valves. The options rank as: blow-out risky, antifreeze good, a combination of antifreeze and blow-out best."
+       "html": "Blow-out leaves a risk that antifreeze does not. The blow-out method can fail in freezing temperatures because it cannot always remove all the water from sensitive parts such as modern toilet water valves."
       },
       {
        "kind": "callout",
@@ -478,7 +478,7 @@
         [
          "Tank heating pads only",
          "Electric pads warm the tanks",
-         "Weaker; needs shore power and does less in deep cold"
+         "Weaker; many need shore power and do less in deep cold"
         ],
         [
          "Dual-pane windows",
@@ -498,7 +498,7 @@
       },
       {
        "kind": "callout",
-       "html": "Heating pads alone are the weaker substitute. An enclosed, ducted underbelly uses the furnace you are already running. Tank heating pads need shore power and do less in deep cold. Many campers marketed as four-season RVs do not have enclosed underbellies."
+       "html": "Heating pads alone are the weaker substitute. An enclosed, ducted underbelly uses the furnace you are already running. Many tank heating pads need shore power, and they do less in deep cold. Many campers marketed as four-season RVs do not have enclosed underbellies."
       },
       {
        "kind": "p",

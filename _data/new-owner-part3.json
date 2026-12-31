@@ -151,7 +151,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "<b>Replace tires by age, even if the tread looks new: at 6 to 10 years, depending on the maker.</b>"
+       "html": "<b>Replace tires by age, even if the tread looks new: at 5 to 10 years, depending on the maker.</b>"
       },
       {
        "kind": "table",
@@ -160,6 +160,10 @@
         "Its limit"
        ],
        "rows": [
+        [
+         "Carlisle (trailer tires)",
+         "Consider it at 3, replace at 5"
+        ],
         [
          "Goodyear",
          "Replace at 6 years"
@@ -178,7 +182,7 @@
        "kind": "list",
        "items": [
         "<b>Read the age:</b> the last four digits of the DOT code. 0923 is the 9th week of 2023. It may be on the inner sidewall.",
-        "<b>Check every tire and the spare.</b> From year 5, have them inspected yearly.",
+        "<b>Check every tire and the spare.</b> From year 5, have them inspected yearly, or twice a year for Hankook trailer tires.",
         "<b>Replace sooner</b> for bulges, deep cracks or tread at 2/32 inch.",
         "<b>Never buy used tires.</b>"
        ]
@@ -200,7 +204,7 @@
       },
       {
        "kind": "p",
-       "html": "The method is the same at every maker. Determine the required pressure from the actual load on each individual tire. Set the pressure for the tire carrying the heaviest load, and set all tires on the axle to that same pressure. Weigh each axle end separately, then use the weight of the heaviest end to set the pressure for all tires on that axle."
+       "html": "Most makers use the same method. Carlisle, a trailer tire maker, does not: it says to keep its tires at the sidewall maximum. If your tire maker says that, use that number, but never go above the wheel's own limit. For the rest, determine the required pressure from the actual load on each individual tire. Set the pressure for the tire carrying the heaviest load, and set all tires on the axle to that same pressure. Weigh each axle end separately, then use the weight of the heaviest end to set the pressure for all tires on that axle."
       },
       {
        "kind": "list",
@@ -208,7 +212,7 @@
         "Find your exact tire size and its load and inflation table.",
         "Weigh the RV fully loaded: fuel, water, propane and cargo, as it will travel.",
         "Weigh each end of an axle separately. If you can, weigh each wheel position, the front left corner, front right corner and so on.",
-        "On each axle, take the heavier end and read across the table to the lowest cold pressure that supports that weight.",
+        "On each axle, take the heavier end and read across the table to the lowest cold pressure that supports that weight, but never go below the RV's placard.",
         "Set both tires on that axle to the same pressure.",
         "Never go above the maximum pressure stamped on the wheel, not just the tire.",
         "Check the pressures cold."
@@ -270,7 +274,7 @@
         "Clean the tires with soap and water first, then cover them from sunlight and ultraviolet rays.",
         "Store away from high ozone areas. Do not park next to electric generators, transformers or mercury vapor lamps.",
         "Put a barrier between the tire and the ground.",
-        "Goodyear says to inflate to operating pressure plus 25%, but not above the wheel rating, and to move the RV at least every three months to prevent flat spotting. Michelin's RV tire guide says to inflate to the maximum pressure on the sidewall for storage. Follow the maker of your tires, and reset to the placard pressure before you drive.",
+        "Goodyear's storage bulletin says to keep the recommended pressure and move the vehicle at least every three months. Michelin's RV tire guide says to inflate to the maximum pressure on the sidewall for storage. Follow the maker of your tires, and reset to your normal driving pressure before you drive.",
         "Do not use tire dressings that contain petroleum products, alcohol or silicones. They cause deterioration or cracking and accelerate the aging process."
        ]
       },
@@ -307,7 +311,7 @@
        "items": [
         "<b>Pressure hold test.</b> Pressurise the system, switch the pump off at the panel, and see whether pressure holds for 15 minutes. If it holds, the pump's check valve is the suspect rather than the plumbing. A typical 12 volt pump cuts off between 45 and 55 psi.",
         "<b>Paper towel tracing.</b> Wrap a single layer of paper towel around the supply and drain lines under the sinks, around the toilet and by the water heater. The wet one points to the leak.",
-        "<b>Watch shore water pressure.</b> Keep the pressure at the hydrant below about 65 psi, and use a real pressure regulator rather than a cheap restrictor.",
+        "<b>Watch shore water pressure.</b> Aim for 40 to 50 psi and never go above 60, and use a real pressure regulator rather than a cheap restrictor.",
         "<b>Check the known spots.</b> Vinyl to PEX junctions in the wet bay, faucet supply connections, water heater lines, the pump and its check valve, and the low point drains.",
         "<b>Fix clamps correctly.</b> A standard screw hose clamp does not compress a PEX joint evenly. Use the right clamp for the fitting, such as a stainless ear clamp or a copper crimp ring, and use a braided flex hose between the pump and the pipe to absorb vibration."
        ]
@@ -380,7 +384,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "Exterior cleaning is mostly about protecting the surface. Wash with a pH neutral or RV and marine grade soap and a soft brush or microfiber mitt. Wash the roof first so the runoff does not streak down the clean sidewalls. A common recommendation is to wash the full exterior about once a month, and the roof every three to four months."
+       "html": "Exterior cleaning is mostly about protecting the surface. Wash with a pH neutral or RV and marine grade soap and a soft brush or microfiber mitt. Wash the roof first so the runoff does not streak down the clean sidewalls. Work from a ladder unless your manual says the roof can be walked on. A common recommendation is to wash the full exterior about once a month, and the roof every three to four months."
       },
       {
        "kind": "list",
@@ -485,7 +489,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Braking.</b> More weight takes longer to stop, and a motorhome carries a lot of it. One thing that surprises new owners: the RV's service brakes are sized for the RV, not for whatever it is towing. The brakes are rated to operate at the gross vehicle weight rating (GVWR), not for the combined weight of RV and towed vehicle, and that figure is not the amount of weight the brakes alone can stop. That is why a towed vehicle needs its own supplemental braking system, The RV Industry Association puts the threshold at about 3,000 lb in most states."
+       "html": "<b>Braking.</b> More weight takes longer to stop, and a motorhome carries a lot of it. One thing that surprises new owners: the RV's service brakes are sized for the RV, not for whatever it is towing. The brakes are rated to operate at the gross vehicle weight rating (GVWR), not for the combined weight of RV and towed vehicle, and that figure is not the amount of weight the brakes alone can stop. That is why a towed vehicle needs its own supplemental braking system. The RV Industry Association puts the threshold at about 3,000 lb in most states."
       },
       {
        "kind": "p",
@@ -519,34 +523,51 @@
       {
        "kind": "list",
        "items": [
-        "Chock the trailer wheels, and leave the chocks in until the tug test.",
+        "Chock the trailer wheels, and leave the chocks in until the tug test. Then wind the stabilizers all the way up.",
         "Open the coupler latch before backing up, not after.",
         "Raise the tongue with the tongue jack so the coupler clears the ball, higher than you think you need.",
-        "Back the tow vehicle until the ball is under the coupler.",
-        "Lower the coupler onto the ball until it is fully seated, then close the coupler latch and fit the safety pin.",
+        "Back the tow vehicle until the ball is under the coupler, then put it in park with the parking brake on.",
+        "Lower the coupler onto the ball until it is fully seated, then close the coupler latch and fit the safety pin. <b>Test the lock:</b> raise the tongue jack until the back of the tow vehicle lifts about an inch. If the coupler comes off the ball instead, it is not locked, so lower it and start again.",
         "Install the weight distribution bars and sway control as the hitch maker directs, then lower the jack.",
-        "Retract the tongue jack fully, and be sure the stabilizer jacks are retracted.",
-        "Connect the breakaway cable to the tow vehicle.",
+        "Retract the tongue jack fully, and look again that every stabilizer is up.",
+        "Clip the breakaway cable to a permanent part of the tow vehicle, never the ball, the safety chains or a part that comes off.",
         "Cross the safety chains under the coupler and attach them to the tow vehicle.",
         "Plug in the trailer connector and test the lights, turn signals, brakes and running lights.",
-        "Take the chocks out, then do the tug test: with everything connected, pull forward gently, and the trailer must move with the tow vehicle. A trailer that stays behind is one whose coupler is not seated."
+        "Take the chocks out, then do the tug test: with everything connected, pull forward gently and stop. Put the tow vehicle in park with its parking brake on, then get out and look at the coupler again."
        ]
       },
       {
        "kind": "p",
-       "html": "The trailer must not move until the coupler is secured and locked, the chains are secured and the jacks are retracted. Leave your wheel chocks in place until you have completed the entire hitching procedure."
+       "html": "The trailer must not move until the coupler is secured and locked, the chains are secured and the jacks are retracted. Leave your wheel chocks in place until you have completed the entire hitching procedure. <b>Nobody rides in the trailer:</b> it has no seat belts and is not built to carry people. <b>Know your trailer tires' speed limit.</b> Most ST trailer tires are rated for 65 mph, and Carlisle says not to tow faster than 60."
       },
       {
        "kind": "p",
-       "html": "<b>Safety chains cross under the tongue.</b> Crossing them makes a cradle that catches the tongue if the coupler separates, instead of letting it drop to the pavement. Fasten the chains to the frame of the tow vehicle, not to the hitch or ball. Cross them under the hitch in an X pattern to keep the trailer from hitting the ground in case of a disconnection. Never attach safety chains to the hitch ball or any removable part of the hitch."
+       "html": "<b>Safety chains cross under the tongue.</b> Crossing them makes a cradle that catches the tongue if the coupler separates, instead of letting it drop to the pavement. Fasten the chains to the chain loops on the fixed receiver, or to the frame. Cross them under the hitch in an X pattern to keep the trailer from hitting the ground in case of a disconnection. Never attach safety chains to the hitch ball or any removable part of the hitch."
       },
       {
        "kind": "p",
-       "html": "<b>The breakaway cable is a separate connection.</b> Attach the breakaway cable as its own connection, not hooked to the safety chains. The breakaway switch pulls a pin and applies the trailer's own battery powered brakes if the trailer separates, so it only works if the cable is pulled, which it will not be if it is tied to the chains. The switch only works if the cable is attached to the towing vehicle's frame, not the safety chains; if the cable were attached to the chain, pulling the chain would not pull the cable. The switch also needs a charged trailer battery. To test it, pull the pin out of the switch by hand, then try to pull the trailer. If you feel a significant drag force, the brakes are activated. Re-insert the pin afterward."
+       "html": "<b>The breakaway cable is a separate connection.</b> Attach the breakaway cable as its own connection, not hooked to the safety chains. The breakaway switch pulls a pin and applies the trailer's own battery powered brakes if the trailer separates, so it only works if the cable is pulled, which it will not be if it is tied to the chains. The switch only works if the cable is attached to the towing vehicle's frame, not the safety chains; if the cable were attached to the chain, pulling the chain would not pull the cable. The switch also needs a charged trailer battery. To test it, unplug the trailer connector from the tow vehicle first, or the test can damage the brake controller. Then pull the pin out of the switch by hand and try to pull the trailer. If you feel a significant drag force, the brakes are activated. Push the pin back in and plug in again afterward."
       },
       {
        "kind": "p",
-       "html": "<b>Unhitching is the reverse.</b> Level the trailer, chock the wheels, reduce any sway bar tension, disconnect the chains and cables, raise the tongue jack to lift the coupler off the ball, remove the pin and slide the latch open, double check, then pull the tow vehicle forward. On a new trailer, check coupler tightness after towing 50 miles, and check that the lug nuts are tightened to the proper torque after the first 10, 25 and 50 miles of driving and before each tow thereafter."
+       "html": "<b>Unhitching, in order.</b> The chocks go in first, and the coupler latch is open before the jack lifts the trailer off the ball."
+      },
+      {
+       "kind": "steps",
+       "items": [
+        "Level the trailer side to side, with blocks or ramps under the wheels.",
+        "Put the tow vehicle in park with its parking brake on, and chock the trailer wheels on both sides.",
+        "Unplug the trailer connector, then unhook the safety chains and the breakaway cable.",
+        "Lower the tongue jack onto a block on firm ground.",
+        "If you have weight distribution bars, leave the coupler latched and raise the jack until the bars go loose. Take them off as the hitch maker directs, with your hands and face out of their path. Then lower the jack until the trailer's weight is back on the ball.",
+        "Take out the safety pin and open the coupler latch. If it is stuck, ease the jack up or down a little to take the pressure off.",
+        "Raise the jack until the coupler is clear above the ball. If the coupler stays on the ball and keeps lifting the tow vehicle, stop, lower it again and check the latch is open.",
+        "Check that nothing is still connected and nobody is between the two, then pull the tow vehicle forward slowly. Leave the chocks in."
+       ]
+      },
+      {
+       "kind": "p",
+       "html": "On a new trailer, check coupler tightness after towing 50 miles, and check that the lug nuts are tightened to the proper torque after the first 10, 25 and 50 miles of driving and before each tow thereafter."
       },
       {
        "kind": "p",
@@ -562,7 +583,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Loading.</b> Where the cargo sits sets the tongue weight. Two common rules are to load 60% of your cargo weight in front of the axle and 40% behind, and to put the heaviest items in first, centered and low. The hitch maker Equal-i-zer publishes a different split: <b>\"About 85 percent of the trailer's total weight should be positioned forward of the axle or axles, with no more than 15 percent behind\"</b>, and says it should not be confused with the 60/40 rule. Whatever the split, the outcome is the same: 10 to 15% tongue weight for a bumper pull, measured, not guessed. Heavy items should be placed low and as close to the axle positions as reasonable."
+       "html": "<b>Loading.</b> Where the cargo sits sets the tongue weight. Two common rules are to load 60% of your cargo weight in front of the axle and 40% behind, and to put the heaviest items in first, centered and low. Whatever the split, the outcome is the same: 10 to 15% tongue weight for a bumper pull, measured, not guessed. Heavy items should be placed low and as close to the axle positions as reasonable."
       },
       {
        "kind": "p",
@@ -570,7 +591,7 @@
       },
       {
        "kind": "p",
-       "html": "If sway starts, the response is specific. Take your foot off the accelerator and steer as little as possible to stay on the road, using small trim-like steering adjustments. Do not try to steer out of the sway; that only makes it worse. Do not apply the tow vehicle brakes to correct the sway. Applying the trailer brakes alone tends to straighten out the combination, especially going downhill. So the correction is the manual trailer brake lever, not the brake pedal and not the accelerator. Do not speed up to try to pull out of it, and avoid sudden lane changes."
+       "html": "If sway starts, the response is specific. Take your foot off the accelerator and steer as little as possible to stay on the road, using small trim-like steering adjustments. Do not try to steer out of the sway; that only makes it worse. Do not use the tow vehicle brakes to correct the sway unless you are about to hit something. Applying the trailer brakes alone tends to straighten out the combination, especially going downhill. So the correction is the manual trailer brake lever, applied gently, not the brake pedal and not the accelerator. Do not speed up to try to pull out of it, and avoid sudden lane changes."
       },
       {
        "kind": "p",
@@ -592,8 +613,28 @@
        "html": "A fifth wheel carries part of its weight over the tow vehicle's rear axle, on a king pin that sits in a hitch in the bed. That placement is why a fifth wheel is steadier than a bumper pull: the pivot point is over the axle rather than behind it, so the trailer tracks behind the truck more predictably and sways less. The trade off is height, which raises the center of gravity and brings the trailer closer to the cab, so clearance has to be checked."
       },
       {
+       "kind": "callout",
+       "html": "<b>Check that the jaws are locked, every time.</b> If they miss the king pin, the trailer can drop when you pull away. Your hitch maker's own steps come first; these follow Reese's and PullRite's.",
+       "flag": "injury"
+      },
+      {
+       "kind": "steps",
+       "items": [
+        "Keep the trailer wheels chocked and the landing gear down on firm ground. Put the truck in park with its parking brake on.",
+        "Look for a gap. The bottom of the trailer's pin box must sit on the hitch plate with no space between them. Do not put any part of your body under the trailer to look.",
+        "Shine a light on the jaws. They must be closed all the way around the king pin. Then pin the handle. If the handle will not close or the pin will not go in, it is not locked, so start again.",
+        "Plug in the power cable, clip the breakaway cable to a permanent part of the truck, and raise the tailgate.",
+        "With nobody between truck and trailer, release the truck's brake, apply the trailer brakes with the controller and try to pull forward slowly. The trailer should hold the truck back.",
+        "Put the truck back in park with its parking brake on. Only then raise the landing gear all the way, test the lights and take the chocks out."
+       ]
+      },
+      {
        "kind": "p",
-       "html": "<b>The lube plate.</b> A fifth wheel hitch can be greased, or a plastic lube plate can be used instead to avoid the mess. The plastic lube plate must not exceed 3/16 of an inch in thickness to ensure the hitch operates properly, and must be 12 inches in diameter or larger to properly distribute king pin weight. Without a lube plate, grease the skid plate and pivot pin, and add grease to the jaw fitting every 6 months."
+       "html": "<b>Unhitching a fifth wheel:</b> truck in park with its brake on, trailer wheels chocked, landing gear down on firm ground, tailgate down. Unplug the power and breakaway cables, take out the handle pin and pull the handle open. If it will not open, back the truck up slightly to take the pressure off, then set the brake again. Make sure nobody is between the two or in front of the truck, then drive away slowly. Leave the chocks in."
+      },
+      {
+       "kind": "p",
+       "html": "<b>The lube plate.</b> A fifth wheel hitch can be greased, or a plastic lube plate can be used instead to avoid the mess. Reese says the plate for its Elite hitches must be no thicker than 3/16 of an inch and at least 12 inches across. Other hitches differ, so use the plate your hitch maker lists. Without a lube plate, grease the skid plate and pivot pin, and add grease to the jaw fitting every 6 months."
       },
       {
        "kind": "p",
@@ -605,7 +646,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Where to go next.</b> What limits a fifth wheel is the pin weight rather than the trailer's total, and it is the number most often got wrong: <a href=\"guides/rv-pin-weight-and-payload.html\">pin weight and payload</a>. Total capacity is in <a href=\"guides/rv-towing-capacity.html\">towing capacity</a>, and hitching and reversing follow the same rules as any trailer in the <a href=\"guides/rv-towing-trailer.html\">towing guide</a>."
+       "html": "<b>Where to go next.</b> What limits a fifth wheel is the pin weight rather than the trailer's total, and it is the number most often got wrong: <a href=\"guides/rv-pin-weight-and-payload.html\">pin weight and payload</a>. Total capacity is in <a href=\"guides/rv-towing-capacity.html\">towing capacity</a>, and reversing follows the same rules as any trailer in the <a href=\"guides/rv-towing-trailer.html\">towing guide</a>."
       }
      ]
     },

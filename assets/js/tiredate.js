@@ -82,13 +82,14 @@
        read "Inside it" while the site's own tire guide says Goodyear replaces RV tires at six.
        The row now says what the two tire makers on this page publish: Michelin inspects yearly
        from five years and replaces at ten from the DOT date; Goodyear replaces RV tires at six
-       years in service (the DOT date when the in-service date is unknown). */
+       years in service (the DOT date when the in-service date is unknown). Carlisle, for trailer
+       tires: consider replacing after three years, replace after five in all cases (Dec 31, 2026). */
     if (wholeYears < 5) return { value: 'Under 5 years', cls: '',
-      note: 'No maker age limit yet. Check tread, cracks and bulges before each trip.' };
-    if (wholeYears < WINDOW_LOW) return { value: 'Inspect yearly', cls: 'warn',
-      note: 'Michelin: once tires have been in service five years, have a tire specialist inspect them at least once a year.' };
+      note: 'On a trailer, Carlisle says to consider replacing the tires after three years. Check tread, cracks and bulges before each trip.' };
+    if (wholeYears < WINDOW_LOW) return { value: 'Inspect or replace', cls: 'warn',
+      note: 'On a trailer, Carlisle says to replace the tires after five years in all cases. On a motorhome, Michelin says to have a tire specialist inspect them at least once a year from five years in service.' };
     if (wholeYears < WINDOW_HIGH) return { value: 'Replace soon', cls: 'warn',
-      note: 'Goodyear: replace RV tires six years after they went into service, or six years from this date if you do not know when. Michelin allows ten. Go by your own tire maker.' };
+      note: 'Goodyear: replace RV tires six years after they went into service, or six years from this date if you do not know when. Michelin allows ten. On a trailer, Carlisle says to replace the tires after five years in all cases. Go by your own tire maker.' };
     return { value: 'Replace now', cls: 'bad',
       note: 'Ten years or more from the DOT date. Michelin says replace it even if it looks serviceable and has tread left. Replace it before you drive on it.' };
   }
@@ -104,7 +105,7 @@
       'later, so ' + yy + ' becomes ' + decoded.year + '.';
     var s2 = 'Age is today minus that week of ' + decoded.year + ', which is ' + ageWords(age.whole) +
       '. The tool then places that age against the tire makers\' limits on this page: inspect yearly from 5 years, ' +
-      'Goodyear\'s ' + WINDOW_LOW + ' years for RV tires, and Michelin\'s ' + WINDOW_HIGH + ' years.';
+      'Goodyear\'s ' + WINDOW_LOW + ' years for RV tires, and Michelin\'s ' + WINDOW_HIGH + ' years. On a trailer, Carlisle says replace at 5.';
     return [s1, s2];
   }
 
@@ -149,7 +150,7 @@
     return '<div class="vz-age">' + (age === null ? '' : '<div class="p" style="left:' + x.toFixed(1) + '%;--sh:' + (x < 8 ? '-10%' : x > 90 ? '-90%' : '-50%') + '"><b>Your tire</b></div>') +
       '<div class="z">' + zone(5, 'Check each trip') + zone(1, '') + zone(4, 'Replace soon') + zone(3, 'Replace now') + '</div>' +
       '<div class="n">' + [0, 5, 6, 10].map(function (y) { return '<span style="left:' + (y ? (y / span * 100).toFixed(1) : 1) + '%">' + y + '</span>'; }).join('') + '<span class="yr">years</span></div></div>' +
-      '<p class="note-sm">Yellow, year 5: Michelin says have a tire specialist inspect it every year. Year 6: Goodyear\'s limit for RV tires. Year 10: Michelin\'s limit. Cracks or bulges mean replace it at any age.</p>';
+      '<p class="note-sm">Yellow, year 5: Michelin says have a tire specialist inspect it every year. Year 6: Goodyear\'s limit for RV tires. Year 10: Michelin\'s limit. On a trailer, Carlisle says to replace the tires after five years. Cracks or bulges mean replace it at any age.</p>';
   }
 
   function paint(raw, now) {

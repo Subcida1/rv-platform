@@ -63,7 +63,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <a href="/guides/rv-furnace-not-working#carbon-monoxide-the-hard-stop">Soot, yellow flame or gas smell</a>
 </nav>
 <div class="callout flag flag-injury"><span class="flag-h">Can injure you</span>
-<b>Soot on the vent, a yellow or lazy flame, a gas smell or a CO alarm: stop.</b> Do not run the furnace. Get out and follow <a href="/guides/rv-furnace-not-working#carbon-monoxide-the-hard-stop">the carbon monoxide steps</a>. If you smell gas, do not touch a switch or use a phone inside. Shut off the gas at the tank from outside if you can reach it safely, then move away and call 911.</div>
+<b>Soot on the vent, a yellow or lazy flame, a gas smell or a CO alarm: stop.</b> Do not run the furnace. Get out and follow <a href="/guides/rv-furnace-not-working#carbon-monoxide-the-hard-stop">the carbon monoxide steps</a>. If you smell gas, do not touch a switch or use a phone inside. Shut off the gas at the tank from outside if you can reach it safely, then move away and call 911. <b>Turn the furnace off before any refueling and while you drive or tow.</b> Suburban says so for all its gas furnaces.</div>
 <p><b>Did something else stop at the same time?</b> Go to <a href="guides/rv-two-appliances-stopped">two appliances stopped at once</a>. On a coach with a Comfort Control Center thermostat, the furnace is wired to the <a href="guides/rv-air-conditioner-not-cooling">roof air conditioner</a>'s control box, so a dead air conditioner control takes the furnace with it, and that is one fault rather than two. A furnace with its own wall thermostat is a separate fault.</p>
 <h2 id="nothing-happens-at-all-no-blower-no-click">Nothing happens: no blower, no click</h2>
 <p>The furnace is not being asked to run, or it has no power.</p>
@@ -96,7 +96,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <ol class="fix-steps">
 <li><b>Confirm the sensor is over the burner slots.</b> Clean the sensor and electrode with power and gas off.</li>
 <li><b>Check the sensor wire connections, then wire continuity.</b></li>
-<li><b>Measure microamps in series with the flame sensor.</b> Suburban wants at least 7 microamps within seven seconds of ignition; below that, it says to adjust the sensor and check the probe for carbon. Fenwal direct spark controls specify 0.7 microamps as the least that keeps them from locking out, so if the board keeps the burner lit, it is sensing the flame. Atwood publishes no number.</li>
+<li><b>Measure microamps in series with the flame sensor.</b> Suburban's service manual asks for at least 7 microamps only on its 24-volt furnaces with time delay. It gives no figure for its 12-volt RV furnaces, so do not call a sensor bad on one of those for reading under 7. Fenwal direct spark controls specify 0.7 microamps as the least that keeps them from locking out, so if the board keeps the burner lit, it is sensing the flame. Atwood publishes no number.</li>
 </ol>
 <p><b>Suburban alignment specs:</b> spark gap 1/8 inch; electrode tip 3/16 inch from the back of the burner lance and over the burner ports; on remote flame sense, about 1/4 inch from ground probe to sensor. Dimensions are given per drawing for local and remote sense.</p>
 <p><b>Suburban warns:</b> never run the furnace with the electrode wire disconnected or the assembly removed, and never let the spark reach the flame sensor portion. That damages the module board.</p>
@@ -145,7 +145,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <figure class="tight">
  <svg viewBox="0 0 880 262" width="100%" role="img" aria-label="The eight steps of the RV furnace ignition sequence in order, with the timing of each step" >
  <title>The RV furnace ignition sequence, step by step</title>
- <desc>Eight steps in order. One, the board checks for at least 9.5 volts. Two, the thermostat calls and the blower starts. Three, airflow is proven when the sail switch closes, with a 30 second window on the module boards. Four, a 15 second purge. Five, the gas valve opens and the ignitor fires for a 7 second trial. Six, the board confirms the flame, which Suburban puts at 7 microamps and the control makers put at 0.7. Seven, three failed attempts cause lockout. Eight, a 90 second post-purge when the thermostat is satisfied.</desc>
+ <desc>Eight steps in order. One, the board checks for at least 9.5 volts. Two, the thermostat calls and the blower starts. Three, airflow is proven when the sail switch closes, with a 30 second window on the module boards. Four, a 15 second purge. Five, the gas valve opens and the ignitor fires for a 7 second trial. Six, the board confirms the flame. Seven, three failed attempts cause lockout. Eight, a 90 second post-purge when the thermostat is satisfied.</desc>
  <defs><marker id="sq" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
 
  <!-- ROW 1 -->
@@ -186,7 +186,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <rect x="234" y="162" width="196" height="64" rx="10" fill="#ffffff" stroke="#f97316" stroke-width="2"/>
  <circle cx="258" cy="194" r="15" fill="#f97316"/><text x="258" y="199" font-family="Inter,sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">6</text>
  <text x="282" y="188" font-family="Inter,sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Flame confirmed</text>
- <text x="282" y="206" font-family="Inter,sans-serif" font-size="11.5" fill="#67748e">0.7 to 7 microamps</text>
+ <text x="282" y="206" font-family="Inter,sans-serif" font-size="11.5" fill="#67748e">flame sensed</text>
 
  <line x1="434" y1="194" x2="444" y2="194" stroke="#94a3b8" stroke-width="2" marker-end="url(#sq)"/>
 
@@ -230,7 +230,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <h3 id="s-6-flame-is-confirmed">6. Flame is confirmed</h3>
 <p>No flame sensed, and the board shuts off the gas.</p>
 <h3 id="s-7-retries-then-lockout">7. Retries, then lockout</h3>
-<p>On Suburban's fan control module board, a failed ignition shuts the gas valve at once and the blower runs 3 minutes before lockout; the 5-minute figure is for a limit switch circuit that stays open that long. Atwood's board locks out for one hour after three tries, and its hard lockout needs the thermostat cycled or power removed.</p>
+<p>On Suburban's fan control module board, three failed tries shut the gas valve and the blower runs on before lockout: 3 minutes in the service manual, 5 in the owner guide. A limit switch circuit that stays open for 5 minutes also locks it out. Atwood's board locks out for one hour after three tries, and its hard lockout needs the thermostat cycled or power removed.</p>
 <h3 id="s-8-post-purge">8. Post-purge</h3>
 <p>The blower running 90 seconds after the heat stops is normal.</p>
 </details>
@@ -241,7 +241,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <p><b>Suburban</b> publishes no standardized blink code table, and third-party tables contradict each other. Use your model's flow chart and the label on your unit. Older time-delay furnaces stay in lockout with the blower running until the thermostat is turned off; restart once the blower stops.</p>
 <p><b>Truma VarioHeat:</b> E2H or E16H flame not detected (most often a closed gas valve or blocked combustion air or exhaust), W27H blocked warm air outlet or circulated air intake, W29H imminent undervoltage.</p>
 <p><b>Truma Combi:</b> 17 hot water mode with an empty container, 18 blocked air outlet, 41 blocked electronics, 43 excess voltage, 44 undervoltage, 255 missing 12-volt supply or lost control panel connection.</p>
-<p><b>Furrion:</b> codes can only be read by a qualified RV service provider with a Furrion diagnostic PCB. Reset: thermostat off, wait 60 seconds, on to heat for more than 20 seconds, off, then on again within 20 seconds. Or remove power for about 5 minutes. If it still will not ignite after three attempts, contact a qualified service provider.</p>
+<p><b>Furrion:</b> codes can only be read by a qualified RV service provider with a Furrion diagnostic PCB. Reset: thermostat off, wait 60 seconds, on to heat, off again within 10 seconds, then on again within 10 seconds. Or remove power for about 5 minutes. Let the blower stop first, and wait 5 minutes between attempts. If it still will not ignite after three attempts, contact a qualified service provider.</p>
 </details>
 <details class="fix-more">
 <summary><h2 id="insects-and-nests-a-real-blockage-an-unlisted-cause">Insects and nests in the intake</h2></summary>
@@ -271,6 +271,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
  <h3 id="sources">Sources</h3>
  <ul>
   <li>Suburban furnace service and training manual, including the NT series manuals (Airxcel releases this literature to its service network; no maker copy is published to link)</li>
+  <li><a href="https://suburbanrv.com/files/product_documents/Furnace%20Manual/Suburban%20Furnace%20Operation%20Guide%204-26-22-FINAL.pdf" target="_blank" rel="noopener">Suburban, all gas furnaces operation guide (PDF)</a>: the furnace off for refueling and travel, and the 5 minute blower run at lockout.</li>
   <li>Atwood Hydro Flame furnace service manual, now Dometic, 2004 edition (Dometic publishes operating instructions for these units, not the service manual; no maker copy to link)</li>
   <li>Fenwal 35-60 series direct spark ignition controls, flame sensor current check (control maker's literature; no maker-hosted copy to link)</li>
   <li><a href="https://www.rego-europe.de/fileadmin/user_upload/literature/catalogues/LPG-Products/REGO_Catalogue_LPG-Products_L-500.pdf" target="_blank" rel="noopener">RegO, L-500 LP-Gas and NH3 equipment catalog</a>: how the spring-loaded excess flow valve closes on a flow surge, and why it does not provide a complete shut-off</li>

@@ -377,6 +377,14 @@
            + '<p class="body-15">' + esc(state.message) + '</p></div>';
     }
 
+    if (state.step === 'appliance') {
+      return '<div class="panel panel-24" role="alert"><h2 class="rc-h">This lookup checks RVs, not appliances</h2>'
+           + '<p class="body-15">Norcold 1200, 1201, 1210 and 1211 refrigerators, and some Dometic refrigerators, have fire recalls. '
+           + '<a class="link" href="/guides/rv-refrigerator-not-cooling#why-an-absorption-rv-fridge-must-stay-level">See which ones</a> before you run yours. '
+           + 'For any other appliance, search its name on <a class="link" href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA</a> '
+           + 'and with the Consumer Product Safety Commission.</p></div>';
+    }
+
     var d = state.decoded, list = state.campaigns, n = list.length, i;
     var who = [d.year, d.make, d.model].filter(function (x) { return !!x; }).join(' ');
     var h = d.kind === 'chassis' ? twoChecksHtml(d.year) : '';
@@ -398,6 +406,11 @@
           : 'The maker may file under a slightly different model name, so try your year, make and model in the box above.')
         + '</p>';
     }
+    /* NHTSA's own "do not drive" and "park outside" flags, worded as My RV words them. */
+    var must = '';
+    if (list.some(function (c) { return c.parkIt === true; })) must += ' Do not drive or tow it until the maker confirms your VIN is not included, or the repair is done.';
+    if (list.some(function (c) { return c.parkOutSide === true; })) must += ' Park it outside, away from buildings, until the maker confirms your VIN is not included, or the repair is done.';
+    if (must) h += '<div class="rc-warn" role="alert"><b>A recall here carries a federal warning.</b>' + must + '</div>';
     h += '<div class="rc-warn"><b>This does not mean yours is ' + (n ? 'included' : 'clear') + '.</b> '
        + esc(CAVEAT.modelIsNotVin) + '</div>';
     h += vinCheckHtml(state.maker);
@@ -415,6 +428,7 @@
     /* A RECALL IS DEALER WORK, AND THE READER MAY NOT HAVE A DEALER (quick wins #17, 2026-10-16).
        49 USC 30120(g) sets the age limits on the free repair. Only shown when there are recalls. */
     h += '<div class="panel panel-24"><h3>What to do</h3><ol>'
+       + '<li>Read the federal report for anything you must not do until it is fixed, such as driving it or using an appliance, and follow it.</li>'
        + '<li>Check your VIN with the maker.</li>'
        + '<li>Call a dealer and give them the campaign number.</li>'
        + '<li>Get it fixed. A recall is repaired by a dealer, and the fix is usually free to the owner. '
@@ -498,6 +512,9 @@
     }
     return { maker: null, aliases: [String(text).trim().toUpperCase()] };
   }
+
+  /* Appliance makers. NHTSA's vehicle list answers "nothing" for them, which reads as an all-clear. */
+  var APPLIANCE = /\b(norcold|dometic)/i;
 
   function boot() {
     var out = document.getElementById('rl-result');
@@ -654,6 +671,7 @@
       var q = parseQuery(input.value);
       ++typing; close(); hint.textContent = '';
       if (q.vin) { input.blur(); decode(q.vin); return; }
+      if (APPLIANCE.test(input.value)) { ++run; input.blur(); out.innerHTML = render({ step: 'appliance' }); return; }
       if (q.twoYears) { hint.textContent = 'Put the model year first, like 2020 Lance 1995.'; return; }
       if (!q.year || !q.make || !q.model) {
         hint.textContent = 'Type a model year, a make and a model, like 2021 Jayco Eagle. Or all 17 characters of your VIN.';

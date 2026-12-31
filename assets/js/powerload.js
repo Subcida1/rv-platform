@@ -127,9 +127,16 @@
   function verdict(service, indices) {
     var budget = SERVICES[service] || 3600, s = sumChecked(indices);
     var run = s.run, headroom = budget - run, longRun = Math.round(budget * 0.8);
+    var ac = indices.indexOf(0) > -1 || indices.indexOf(1) > -1;   // the two air conditioner rows
     var v = { budget: budget, run: run, start: s.start };
     if (!indices.length) {
       v.level = 'idle'; v.head = 'Nothing is on'; v.text = 'Tap what you want to run.';
+    } else if (service == 15 && ac) {
+      /* Dec 31, 2026: Coleman-Mach 1976-523 asks for a 20 amp breaker and 12 gauge wire for each air
+         conditioner. The running watts alone fit a 15 amp outlet, so the sum used to say it was fine. */
+      v.level = 'bad'; v.head = 'Not on a 15 amp outlet';
+      v.text = 'Coleman-Mach\'s 48000 series manual calls for a 20 amp breaker and 12 gauge wire for each air conditioner, and a unit that runs for hours can overheat a 15 amp outlet or cord.' +
+        (headroom < 0 ? ' These also draw ' + w(run) + ' W running, more than the ' + w(budget) + ' W it supplies.' : '');
     } else if (headroom < 0) {
       v.level = 'bad'; v.head = 'Too much. The breaker will trip.';
       v.text = 'These draw ' + w(run) + ' W running and your hookup supplies ' + w(budget) + ' W. Turn something off.';
@@ -148,21 +155,23 @@
         ' The labels on your breaker panel show which half is which.';
     } else if (budget - s.start < 0) {
       v.level = 'warn'; v.head = 'Careful at start-up';
-      v.text = 'Running, these fit with ' + w(headroom) + ' W to spare, but if they all start at once the surge asks for ' +
-        w(s.start) + ' W and the breaker can trip. Start them one at a time.' +
+      v.text = (indices.length === 1 ? 'Running, this fits with ' + w(headroom) + ' W to spare, but its start-up surge asks for ' +
+        w(s.start) + ' W and the breaker can trip.' : 'Running, these fit with ' + w(headroom) + ' W to spare, but if they all start at once the surge asks for ' +
+        w(s.start) + ' W and the breaker can trip. Start them one at a time.') +
         (run > longRun ? ' Running, they are also over 80 percent of the hookup: for hours at a time, keep under about ' + w(longRun) + ' W.' : '');
     } else if (run > longRun) {
       v.level = 'warn'; v.head = 'Close to the limit';
       v.text = 'These fit, with ' + w(headroom) + ' W to spare, but that is over 80 percent of the hookup. Fine for a ' +
-        'short run. For loads that run for hours, such as an air conditioner and the water heater, keep the total under ' +
+        'short run. For loads that run for hours, such as ' + (service == 15 ? 'a space heater' : 'an air conditioner and the water heater') + ', keep the total under ' +
         'about ' + w(longRun) + ' W, or the plug, cord and pedestal run hot.';
     } else {
       v.level = 'ok'; v.head = 'You are good';
-      v.text = w(budget - s.start) + ' W to spare, even if everything starts at once' +
-        (service == 50 ? ', and even on one leg.' : '.');
+      // An air conditioner's 2x start is a typical figure (Onan says 3 to 4 times), so no promise about it.
+      v.text = w(budget - s.start) + ' W to spare on typical figures' + (ac ? '' : ', even if everything starts at once') +
+        '.' + (service == 50 ? ' If it all sits on one ' + w(LEG) + ' W leg, that leg has ' + w(LEG - s.start) + ' W to spare.' : '') + (ac ? ' An older air conditioner can pull more when it starts.' : '');
     }
     // The hookup is only the first breaker: countertop outlets inside the RV often share one.
-    if (v.level !== 'idle' && v.level !== 'bad' && indices.filter(function (i) { return APPLIANCES[i][1] >= 1000; }).length > 1) {
+    if (v.level !== 'idle' && v.level !== 'bad' && indices.filter(function (i) { return APPLIANCES[i][1] >= 900; }).length > 1) {
       v.text += ' This checks the hookup only. Kitchen outlets often share one 15 or 20 amp breaker, so run big countertop appliances one at a time.';
     }
     return v;
@@ -186,7 +195,7 @@
     }).join('');
     // Over the limit the bar rescales, so the limit is drawn inside it. On 50 amp the 80 percent
     // rule applies to each half, which one combined bar cannot show, so no dashed line there.
-    var over = v.level === 'bad', two = state.service == 50;
+    var over = v.run > v.budget, two = state.service == 50;
     var mark = over ? '<u class="sp-limit" style="left:' + (v.budget / scale * 100).toFixed(2) + '%"></u>' : two ? '' : '<u></u>';
     var key = over ? 'Solid line: your limit.' : two ? 'For 3 hours or more, keep each half under 4,800 W.' :
       'Dashed line: stay left of it for anything running 3 hours or more.';

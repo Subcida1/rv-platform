@@ -95,7 +95,9 @@
   var route = [];
 
   function lowestWeight(s) {
-    if (!s || !s.threshold) return null;
+    if (!s) return null;
+    if (typeof s.lowest === 'number') return s.lowest;   // Wisconsin: an RV trailer needs brakes at any weight
+    if (!s.threshold) return null;
     var m = String(s.drawn || s.threshold).match(/([\d,]+)\s*lb/);
     return m ? parseInt(m[1].replace(/,/g, ''), 10) : null;
   }
@@ -125,7 +127,7 @@
     out += '</tbody></table></div>';
     if (lowestState) {
       out += '<p class="note-sm mb-10">The lowest weight figure on this route is <b>' +
-        esc(lowestState.name) + '</b> at ' + esc(lowestState.drawn || lowestState.threshold) + '. The states measure ' +
+        esc(lowestState.name) + '</b> at ' + esc(String(lowestState.drawn || lowestState.threshold).replace(/^Any /, 'any ')) + '. The states measure ' +
         'differently (gross weight, unladen weight, GVWR), so compare the rows rather than the ' +
         'numbers: a trailer that trips one state\u2019s unladen rule can sit under another\u2019s ' +
         'gross-weight one.</p>';

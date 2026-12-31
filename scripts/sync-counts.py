@@ -240,6 +240,12 @@ def sync_home_counters():
     # _data/listings, which is why this is its owner and build-listings is not.
     rewrite(re.compile(r'(data-count=")(\d+)(">)\d+(</div><div class="lbl">RV tools, all free</div>)'),
             int(C.claim_values()["tools-live"]), "tools")
+    # THE FIX-IT CARD, added 2026-12-31. It names seven topics and then "and N more", typed by hand,
+    # and still said 56 (63 in all) with 77 guides live. N is the total less the seven it names.
+    rx = re.compile(r'(Furnace, fridge, water heater, AC, 12 volt, slides, leaks and )\d+( more\.)')
+    if not rx.search(html):
+        raise SystemExit("FAIL  index.html: no 'and N more' guides line on the fix-it card")
+    html = rx.sub(lambda m: m.group(1) + str(total - 7) + m.group(2), html, count=1)
     page.write_text(html, encoding="utf-8")
 
 

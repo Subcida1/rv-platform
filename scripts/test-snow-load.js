@@ -111,12 +111,15 @@ check('in depth mode a stale water value does not change the answer: 24 inches i
 }
 
 /* THE RATING COMPARISON, all three directions. 24 inches is 30 lb/ft2. */
-L = load({ depth: '20', rating: '40' });   // settled 63 percent, wet 88
+L = load({ depth: '16', rating: '40' });   // Keystone's figure 50 percent, old or wet 83
 check('inside a rating, wet or not, reads inside', /Inside your roof's rating/.test(L.html), L.html.slice(0, 160));
-L = load({ depth: '24', rating: '40' });   // settled 75 percent, wet 105: the wet reading decides
-check('fine settled but over when wet says clear the snow', /<b>Clear the snow<\/b>/.test(L.html) && /it is 105 percent/.test(L.html));
-L = load({ depth: '16', rating: '30' });   // wet 28 against 30, the edge band (93)
+L = load({ depth: '24', rating: '40' });   // Keystone's figure 75 percent, old or wet 125: the heavy reading decides
+check('fine at the Keystone figure but over when old or wet says clear the snow', /<b>Clear the snow<\/b>/.test(L.html) && /old or wet, it is 125 percent/.test(L.html));
+L = load({ depth: '14', rating: '30' });   // old or wet 29.2 against 30, the edge band (97)
 check('at the edge when wet reads clear it soon', /<b>Clear it soon<\/b>/.test(L.html), L.html.slice(0, 160));
+/* Dec 31, 2026: at 21 lb/ft2 a foot these two came out green. Late-winter snow is 25 or more (USDA). */
+check('15 inches against a 30 rating says clear the snow', /<b>Clear the snow<\/b>/.test(load({ depth: '15', rating: '30' }).html));
+check('10 inches against a 20 rating says clear the snow', /<b>Clear the snow<\/b>/.test(load({ depth: '10', rating: '20' }).html));
 L = load({ depth: '30', rating: '30' });
 check('over the rating tells the reader to clear it', /<b>Clear the snow<\/b>/.test(L.html) && /That is 125 percent/.test(L.html));
 check('and links how to do it safely', /snow-load#clear/.test(L.html));
@@ -130,10 +133,10 @@ check('a shown 100 percent is the edge, not over', /That is 100 percent/.test(L.
   check('exactly 90 percent is still under', r.shown === 90 && r.verdict === 'UNDER THE RATING');
 }
 
-/* THE TOTAL IN POUNDS: load x length x 8 feet, to the nearest 50. 12 inches on 28 feet: 15 x 224 = 3,360; wet 21 x 224 = 4,704. */
+/* THE TOTAL IN POUNDS: load x length x 8 feet, to the nearest 50. 12 inches on 28 feet: 15 x 224 = 3,360; old or wet 25 x 224 = 5,600. */
 L = load({ depth: '12', len: '28' });
 check('12 inches on 28 feet is about 3,350 lb', /<b>3,350<\/b> <span>lb/.test(L.html), L.html.slice(0, 200));
-check('and up to 4,700 lb wet', /4,700 lb/.test(L.html));
+check('and up to 5,600 lb old or wet', /5,600 lb/.test(L.html));
 check('it says how big a roof it assumed', /28 feet long and about 8 wide/.test(L.html));
 
 /* NOTHING ENTERED IS NOT AN ERROR. */
@@ -159,7 +162,7 @@ check('no rating, 8 inches is not called light', !/say ok/.test(load({ depth: '8
 ['1', '4', '7', '7.9', '8', '14', '18'].forEach((d) => check('no rating, ' + d + ' inches is never green', !/sp-say ok/.test(load({ depth: d }).html)));
 ['0.5', '1.9', '2', '3.8', '6'].forEach((w) => check('no rating, ' + w + ' inches of water is never green', !/sp-say ok/.test(load({ mode: 'water', we: w }).html)));
 check('no rating, 7 inches says we cannot tell', /can't tell if your roof can hold this/.test(load({ depth: '7' }).html));
-/* 8 inches settled is 10 lb/ft2, which is 1.92 inches of water: the two boxes warn at the same load. */
+/* 8 inches at Keystone's figure is 10 lb/ft2, which is 1.92 inches of water: the two boxes warn at the same load. */
 check('water box warns at Jayco\'s load', /Clear it soon/.test(load({ mode: 'water', we: '2' }).html) && !/Clear it soon/.test(load({ mode: 'water', we: '1.9' }).html));
 ['30/40', '30-40', '3000', '0', 'abc'].forEach((g) => check('a rating typed as ' + g + ' is asked about, not used',
   /Check the roof rating/.test(load({ depth: '12', rating: g }).html) && !/sp-say ok/.test(load({ depth: '12', rating: g }).html)));
@@ -176,14 +179,14 @@ check('no rating names the Jayco depth', load({ depth: '8' }).html.indexOf('Jayc
 check('a typed non-number depth is named', load({ depth: 'abc' }).html.indexOf('Snow depth has to be a number') !== -1);
 check('an empty depth keeps the prompt', load({ depth: '' }).html.indexOf('Enter how deep') !== -1);
 
-// Dec 18, 2026: the wet-snow end of the range (FEMA P-957: 21 lb/ft2 per foot when wet and heavy).
+// The heavy end of the range: 25 lb/ft2 per foot, late-winter snow at 40 percent water (USDA). FEMA's 21 is fresh snow only.
 (function () {
   const api = load({ depth: '18', rating: '30' }).api;
   const r = api.compute({ mode: 'depth', depth: '18', rating: '30' });
-  check('18 inches: settled 22.5, wet about 31.5', Math.abs(r.load - 22.5) < 1e-9 && Math.abs(r.wetLoad - 31.5) < 1e-9);
-  check('18 inches wet is 105 percent of a 30 rating', r.wetShown === 105);
+  check('18 inches: Keystone 22.5, old or wet 37.5', Math.abs(r.load - 22.5) < 1e-9 && Math.abs(r.wetLoad - 37.5) < 1e-9);
+  check('18 inches old or wet is 125 percent of a 30 rating', r.wetShown === 125);
   const html = load({ depth: '18', rating: '30' }).html;
-  check('the wet-snow bar is on the page, past the rating', /class="r bad"><span>Wet, heavy/.test(html) && /<b>Clear the snow<\/b>/.test(html));
+  check('the wet-snow bar is on the page, past the rating', /class="r bad"><span>Old or wet, heavy/.test(html) && /<b>Clear the snow<\/b>/.test(html));
   const w = api.compute({ mode: 'water', we: '2' });
   check('water mode shows no wet row (the water figure is already exact)', w.wetLoad === null);
   const big = api.compute({ mode: 'depth', depth: '500' });
@@ -192,8 +195,8 @@ check('an empty depth keeps the prompt', load({ depth: '' }).html.indexOf('Enter
 })();
 
 /* NO RATING: advice, not a label (Dec 25, 2026). Jayco's depth, then Keystone's weight against the wet end. */
-check('14 inches with no rating says clear it soon', /Clear it soon/.test(load({ depth: '14' }).html));         // wet 24.5
-check('18 inches with no rating says clear the snow', /Clear the snow/.test(load({ depth: '18' }).html));       // wet 31.5
+check('14 inches with no rating says clear it soon', /Clear it soon/.test(load({ depth: '14' }).html));         // old or wet 29.2
+check('18 inches with no rating says clear the snow', /Clear the snow/.test(load({ depth: '18' }).html));       // old or wet 37.5
 check('and says the reader\'s own roof may be built for less', /Yours may be built for less/.test(load({ depth: '4' }).html));
 check('a typed rating is measured against, not the makers\' figures', !/Boxabl/.test(load({ depth: '18', rating: '40' }).html));
 

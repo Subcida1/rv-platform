@@ -196,15 +196,22 @@
       h += '<p class="body-15">The chart names no board for this model.</p>';
     }
 
+    if (r.kind === 'dometic-model') {
+      h += '<p class="body-15"><b>Read the number on the board in your fridge before you order.</b> Dinosaur says its chart is a guide only.</p>';
+    }
+    if (/P-711/i.test(JSON.stringify([r.board, r.ranges]))) {
+      h += '<p class="body-15">If someone fitted a Dometic Universal Power Board kit (3308741.002 or 3308742.000), the P-711 will '
+         + 'not work. Dinosaur says its 3850415.01 board will.</p>';
+    }
+
     if (r.jumper) {
       h += '<p class="body-15"><b>Set its jumper to ' + esc(r.jumper) + '.</b> This one board stands in for several '
          + 'Norcold boards, and the jumper is what matches it to yours.</p>';
     }
 
-    if (r.eyebrow) {
+    if (r.eyebrow && !/^\s*n\/?a\s*$/i.test(r.eyebrow)) {
       h += '<p class="body-15">The <b>eyebrow board</b> is <b>' + esc(r.eyebrow) + '</b>. It is a '
-         + 'separate part from the control board, and the two are usually replaced together because a '
-         + 'failed control board is often what killed the eyebrow.</p>';
+         + 'separate part from the control board. Check whether yours needs replacing too.</p>';
     }
     if (r.eyebrowLong || r.eyebrowShort) {
       h += '<p class="body-15">The eyebrow board comes in two lengths and the chart names both, '
@@ -215,7 +222,9 @@
     }
 
     if (r.ranges && r.ranges.length) {
-      h += '<p class="body-15">This model was built with more than one board, so the production number '
+      var same = r.ranges.some(function (x, i) { return r.ranges.some(function (y, j) { return j > i && y.prod === x.prod && y.board !== x.board; }); });
+      h += same ? '<p class="body-15">The chart lists more than one board for the same production numbers. Go by the number printed on your old board.</p><ul>'
+         : '<p class="body-15">This model was built with more than one board, so the production number '
          + 'decides which you need. That number is on the refrigerator\'s own rating plate, inside the '
          + 'door on most Dometic models.</p><ul>';
       for (var i = 0; i < r.ranges.length; i++) {
@@ -240,8 +249,8 @@
           + 'shut the propane off at the tank, unplug shore power and turn off the 12-volt supply. A control board '
           + 'carries 120 volts on many refrigerators.</p>';
     if (fridge) {
-      h += '<p class="body-15">Check your refrigerator for an open recall first with the '
-         + '<a href="/tools/rv-recall-lookup">recall lookup</a>. If you smell ammonia, switch the fridge off, '
+      h += '<p class="body-15">Check your refrigerator for a '
+         + '<a href="/guides/rv-refrigerator-not-cooling#why-an-absorption-rv-fridge-must-stay-level">fire recall</a> first. If it is recalled and was never repaired, turn it off and do not run it. If you smell ammonia, switch the fridge off, '
          + 'open the windows and doors and leave the RV. If you see yellow staining behind it, stop: that is the cooling unit, not the board, and the '
          + '<a href="/guides/rv-refrigerator-not-cooling#the-expensive-failure-the-ammonia-cooling-unit">refrigerator guide</a> '
          + 'says what to do.</p>';
@@ -249,11 +258,24 @@
     return h + '</div>';
   }
 
+  /* NHTSA 10E-049: Norcold 1200, 1201, 1210 and 1211 were recalled for fire, and the notice says not to
+     run one until it is repaired. Said first, before any board number. */
+  function recallHtml(query, matches) {
+    var hit = /(^|[^0-9A-Z]|NORCOLD|\bN)12(00|01|10|11)(?!\d)/i.test(String(query)) || (matches || []).some(function (m) {
+      return m.maker === 'Norcold' && /^N?12(00|01|10|11)(?!\d)/.test(norm(bare(m.label)));
+    });
+    return !hit ? '' : '<div class="callout flag flag-injury" role="alert"><span class="flag-h">Fire recall</span><p class="body-15">'
+      + 'Norcold 1200, 1201, 1210 and 1211 refrigerators with serial numbers from 315525 to 13088811 may be recalled, '
+      + 'depending on the cooling unit\u2019s own serial number. If yours was never repaired, turn it off, unplug it and do not run it. '
+      + 'Do not fit a board until the recall is checked. '
+      + '<a class="link" href="/guides/rv-refrigerator-not-cooling#why-an-absorption-rv-fridge-must-stay-level">What the recall says</a></p></div>';
+  }
+
   function render(state) {
     state = state || {};
 
     if (state.step === 'none') {
-      return '<div class="panel panel-24">'
+      return recallHtml(state.query) + '<div class="panel panel-24">'
          + '<h2 class="form-legend">No match. Try the number on the board itself</h2>'
          + '<p class="body-15">None of our lists have <b>' + esc(state.query) + '</b>. That is '
          + 'not the same as there being no replacement.</p><ul>'
@@ -268,7 +290,7 @@
     }
 
     if (state.step === 'found') {
-      var out = '';
+      var out = recallHtml('', state.matches);
       if (state.matches.length > 1) {
         out += '<div class="panel panel-24"><h2 class="form-legend">'
              + String(state.matches.length) + ' match that</h2>'

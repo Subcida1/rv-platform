@@ -282,6 +282,10 @@ if (fs.existsSync(CA)) {
   check('carbon monoxide and shock rank above crash',
         T.rank({ Consequence: 'carbon monoxide poisoning' }) < T.rank({ Consequence: 'a crash' })
         && T.rank({ Consequence: 'electric shock' }) < T.rank({ Consequence: 'a crash' }));
+  const flagged = (c) => T.render({ step: 'result', decoded: { make: 'Jayco', model: 'Eagle', year: '2021', kind: 'search' }, campaigns: [c] });
+  check('NHTSA do-not-drive and park-outside flags are shown', /Do not drive or tow it/.test(flagged({ parkIt: true })) && /Park it outside/.test(flagged({ parkOutSide: true })));
+  check('and not shown when NHTSA did not set them', !/federal warning/.test(flagged({ parkIt: false, parkOutSide: false })));
+  check('an appliance maker is not answered with an empty recall list', /not appliances/.test(T.render({ step: 'appliance' })));
   const wb = T.render({ step: 'result', decoded: { make: 'Winnebago', model: 'Minnie', year: '2021', kind: 'search' },
     maker: T.resolveMake('winnebago'), campaigns: [], complaints: [], partial: true });
   check('Winnebago sends the main button to NHTSA', />Check my VIN with NHTSA</.test(wb));

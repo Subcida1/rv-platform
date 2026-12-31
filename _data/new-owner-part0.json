@@ -12,7 +12,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "Level first, before the slide-outs move and before an absorption fridge runs. Fill the water heater before it is switched on. Keep the electrical load off while the shore cord goes in."
+       "html": "Level first, before the slide-outs move and before an absorption fridge runs, and chock the wheels before you unhitch. Fill the water heater before it is switched on, with no smoking or flames near the tap, because a heater that has sat can hold flammable hydrogen. Keep the electrical load off while the shore cord goes in. The order is in <a href=\"#first-night\">the first night</a>."
       }
      ]
     },
@@ -42,7 +42,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "The tire makers give different limits. Goodyear's service bulletin says to replace a tire after <b>6 years</b> in service, counted from the DOT date when you do not know when it went on. Michelin says inspect from five years and replace by ten. NHTSA describes manufacturer practice as six to ten."
+       "html": "The tire makers give different limits. Goodyear's service bulletin says to replace a tire after <b>6 years</b> in service, counted from the DOT date when you do not know when it went on. Michelin says inspect from five years and replace by ten. Carlisle says to replace trailer tires after five years in all cases. NHTSA describes manufacturer practice as six to ten."
       },
       {
        "kind": "callout",
@@ -83,7 +83,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "Weeks, not months. The detectors, the fridge control board, the radio memory and the thermostat all draw current continuously, and that is enough to flatten a parked battery in a few weeks. A battery disconnect switch or a trickle charger is the fix. See <a href=\"#two-electrical-systems\">the two electrical systems</a>."
+       "html": "Weeks, not months. The detectors, the fridge control board, the radio memory and the thermostat all draw current continuously, and that is enough to flatten a parked battery in a few weeks. A battery disconnect switch or a trickle charger is the fix. The switch can turn off the propane and carbon monoxide alarms too, so never stay or sleep in the RV with it off. See <a href=\"#two-electrical-systems\">the two electrical systems</a>."
       }
      ]
     },
@@ -105,7 +105,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "Yes, and it is what most owners do. Running the absorption fridge on propane while you drive is common practice, and the fridge is built to do it. What matters is knowing when it has to be off, because some places require it: the propane must be shut off at the tank before a tunnel, a ferry, a gas station, or anywhere a sign or an attendant asks for it, so the tank valve is worth knowing by touch before you get to one. The other half is habit rather than law: if you would rather not run propane on the road, the fridge holds its temperature for a few hours with the door kept shut, and you can switch it to 12 volts where the RV is wired for that. See <a href=\"#propane-system\">propane</a>."
+       "html": "Safer not to. The National Park Service, Jayco and Winnebago all say to shut the propane off at the tank before you drive. With the gas on, a crash or a blowout can be much worse. Jayco says a fridge can stay cold for eight hours with the gas off, so keep the door shut, or switch to 12 volts if yours has it. Many owners do travel with it on. If your manual allows that, turn the fridge off and shut the tank valve before a gas station, a tunnel, a ferry or anywhere a sign or an attendant asks. Turn the furnace and water heater off before you drive, every time. Never run a <a href=\"#appliances\">recalled fridge</a> before its repair. See <a href=\"#propane-system\">propane</a>."
       }
      ]
     },
@@ -182,7 +182,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "Yes, every time, and even on level ground. They go in before the stabilizers or the levelers rather than after, and a motorhome on its jacks is still chocked. See <a href=\"#first-night\">the first night</a>."
+       "html": "Yes, every time, and even on level ground. They go in before you unhitch, and before the stabilizers or the levelers rather than after, and a motorhome on its jacks is still chocked. See <a href=\"#first-night\">the first night</a>."
       }
      ]
     },
@@ -204,7 +204,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "Two ways, and both do the same job: getting every drop of water out of a system that will freeze and split. Either blow the lines out with air at 30 PSI or less, or fill them with non-toxic RV antifreeze, never automotive antifreeze. A winterizing job that stops halfway is what still freezes. See <a href=\"#winterizing\">winterizing</a>."
+       "html": "Two ways, and both do the same job: getting every drop of water out of a system that will freeze and split. Switch the water heater off on gas and electric and let the water cool, or it can scald you. Turn the water supply and pump off, then drain and bypass the heater. A Truma Combi or AquaGo must be bypassed before any air or antifreeze goes in. Then either open every tap and blow the lines out with air at 30 PSI or less, or fill them with non-toxic RV antifreeze, never automotive antifreeze. A winterizing job that stops halfway is what still freezes. See <a href=\"#winterizing\">winterizing</a>."
       }
      ]
     },
@@ -226,7 +226,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "Connect and lock the hose at both ends first. Then open the black valve and let it drain, open the gray to rinse the hose, and close both. Wear gloves, fit a clear elbow, and keep the sewer hose clear of anything that touches drinking water. See <a href=\"#dumping-order\">dumping in the right order</a>."
+       "html": "Check both valves are closed, then take the cap off and lock the hose on at both ends. Open the black valve, let it drain, and close it. Then open the gray to rinse the hose, and close it. No smoking or flames: sewer gas burns. Keep your face away from the open valve, wear gloves, fit a clear elbow, and keep the sewer hose clear of anything that touches drinking water. See <a href=\"#dumping-order\">dumping in the right order</a>."
       }
      ]
     },
@@ -292,7 +292,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "No. stabilizers steady the RV, they do not carry it. Level with a jack or the leveling system first, then bring the stabilizers down to stop the rocking. See <a href=\"#leveling-and-stabilizing\">leveling and stabilizing</a>."
+       "html": "No. Stabilizers steady the RV, they do not carry it. Level with a jack or the leveling system first, then bring the stabilizers down to stop the rocking. See <a href=\"#leveling-and-stabilizing\">leveling and stabilizing</a>."
       }
      ]
     },

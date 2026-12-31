@@ -356,7 +356,7 @@
     },
     {
      "id": "gen",
-     "text": "Check generator oil, test the CO alarm, and run it only where exhaust cannot reach windows",
+     "text": "Check generator oil, test the CO alarm, and run it only where exhaust cannot reach windows. A portable one goes at least 20 feet from any door, window or vent",
      "when": [
       "generator"
      ],

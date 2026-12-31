@@ -16,7 +16,7 @@
     /* Furnace blower cycles rather than running nonstop: about 6 hr of blower run time on a
        winter day, 2 hr in spring and 2.5 hr in fall (Nov nights cool early), none in summer.
        The pump runs a few seconds per tap, adding up to about 15 min a day (20 min in summer). */
-    ['Heat and cool', 'furnace', 'Furnace fan', 85, [6, 2, 0, 2.5], 0.5],
+    ['Heat and cool', 'furnace', 'Furnace fan', 85, [6, 2, 0, 2.5], 0.5, { note: 'Bigger furnaces draw 8 to 12 amps, about 100 to 140 W' }],
     ['Heat and cool', 'vent', 'Roof vent fan', 30, [1, 3, 8, 3], 0.5],
     ['Heat and cool', 'blanket', 'Electric blanket', 100, [6, 2, 0, 2], 0.5, { v: 120 }],
     ['Heat and cool', 'dehumMini', 'Mini dehumidifier', 40, [8, 4, 2, 4], 0.5, { v: 120 }],

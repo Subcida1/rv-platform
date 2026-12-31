@@ -61,12 +61,24 @@ v = RV.verdict(50, [4, 5, 6, 11]);
 check('5,900 W on 50A warns that one half would be over 80 percent', v.level === 'warn' && /80 percent/.test(v.text));
 v = RV.verdict(30, [1, 4]);
 check('surge warning keeps the 80 percent warning', /start at once/.test(v.text) && /80 percent/.test(v.text));
-check('both ACs alone on 50A still say even on one leg', RV.verdict(50, [0, 1]).text.indexOf('even on one leg') !== -1);
+check('both ACs alone on 50A name what one leg has left', /one 6,000 W leg, that leg has [\d,]+ W to spare/.test(RV.verdict(50, [0, 1]).text));
 check('close to the limit still warns about kitchen outlets', /share one 15 or 20 amp/.test(RV.verdict(30, [2, 4]).text));
 check('one big load has no outlet caution', !/share one/.test(RV.verdict(30, [12]).text));
 check('nothing on is idle', RV.verdict(30, []).level === 'idle');
 
+/* Dec 31, 2026: an air conditioner on a 15 amp outlet, and no promise about start-up. */
+[[0], [1], [0, 9]].forEach(on => {
+  v = RV.verdict(15, on);
+  check('air conditioner on 15A is refused: ' + on, v.level === 'bad' && v.head === 'Not on a 15 amp outlet' && /20 amp breaker and 12 gauge wire/.test(v.text));
+});
+check('other loads on 15A are judged by the sum', RV.verdict(15, [3]).level === 'ok' && RV.verdict(15, [2]).level === 'warn');
+check('an air conditioner gets no promise about starting at once', !/starts at once/.test(RV.verdict(30, [1, 7]).text) && /can pull more when it starts/.test(RV.verdict(30, [1, 7]).text));
+check('one item alone is not told to start one at a time', !/one at a time/.test(RV.verdict(20, [0]).text) && /breaker can trip/.test(RV.verdict(20, [0]).text));
+check('coffee maker and space heater get the shared breaker note', /share one 15 or 20 amp/.test(RV.verdict(30, [3, 5]).text));
+
 // what the page draws
+RV.set(15, [0]);
+check('an air conditioner on 15A draws a red bar with no limit passed', elements['e-gauge'].innerHTML.indexOf('sp-gauge bad') !== -1 && elements['e-gauge'].innerHTML.indexOf('-550') === -1 && elements['e-gauge'].innerHTML.indexOf('1,800 W limit') !== -1);
 RV.set(50, [0, 8]);
 check('50A draws no combined 80 percent line', elements['e-gauge'].innerHTML.indexOf('<u') === -1);
 RV.set(30, [0, 2, 4, 9]);

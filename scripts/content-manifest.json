@@ -17,9 +17,9 @@
     "claims": []
   },
   "checklists/arriving.html": {
-    "hash": "ae65b1f1264aa94b",
+    "hash": "7095c0e15cd7b138",
     "status": "verified",
-    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -27,9 +27,9 @@
     "claims": []
   },
   "checklists/boondocking.html": {
-    "hash": "836f0923c22c03c2",
+    "hash": "655df894b9b569cd",
     "status": "verified",
-    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -44,9 +44,9 @@
     "sources": []
   },
   "checklists/cold-living.html": {
-    "hash": "3b24f77835c4394c",
+    "hash": "63cfced2783678c3",
     "status": "verified",
-    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'If your owner's manual says otherwise, do it the manual's way.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/cold-living.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -54,9 +54,9 @@
     "claims": []
   },
   "checklists/delivery.html": {
-    "hash": "34d462417e92da4d",
+    "hash": "f598c9fe39fa4085",
     "status": "verified",
-    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -64,10 +64,10 @@
     "claims": []
   },
   "checklists/emergency.html": {
-    "hash": "50894a241fd1f332",
+    "hash": "b657850ef7699b90",
     "status": "verified",
-    "verified_by": "Checklist review 2026-12-29: added steps, departure order, emergency prep rename; fresh Sonnet review, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -84,19 +84,19 @@
     "claims": []
   },
   "checklists/inspection.html": {
-    "hash": "1f721c0dac82efbf",
+    "hash": "2cf8149bbf2a5f35",
     "status": "verified",
-    "verified_by": "Checklist review 2026-12-29: added steps, departure order, emergency prep rename; fresh Sonnet review, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "checklists/leaving.html": {
-    "hash": "dcfc7f68f77ff006",
+    "hash": "ab442ab614549f52",
     "status": "verified",
-    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -114,9 +114,9 @@
     "claims": []
   },
   "checklists/quarterly.html": {
-    "hash": "72200e43cd96a313",
+    "hash": "4c933b19b70ace36",
     "status": "verified",
-    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -124,9 +124,9 @@
     "claims": []
   },
   "checklists/roadside.html": {
-    "hash": "8a77c8810f56e05c",
+    "hash": "b735aa675f2ed678",
     "status": "verified",
-    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Anything your owner's manual says differently is the step to follow.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/roadside.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -134,19 +134,19 @@
     "claims": []
   },
   "checklists/spring.html": {
-    "hash": "3caa42343b2e52cd",
+    "hash": "88d20bab7bd416d0",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "checklists/storage.html": {
-    "hash": "913c860e0b72cda2",
+    "hash": "97b64c3ced2069d6",
     "status": "verified",
-    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Your owner's manual overrides this list wherever the two differ.' An earlier draft was flagged for covering only steps; this version covers any difference and was re-reviewed. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/storage.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed in the final round.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -154,9 +154,9 @@
     "claims": []
   },
   "checklists/summer.html": {
-    "hash": "ce9d23e30c1b6260",
+    "hash": "d3e3906a7663205d",
     "status": "verified",
-    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Wherever your owner's manual gives a different step, use that step instead.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/summer.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -164,19 +164,19 @@
     "claims": []
   },
   "checklists/winterize.html": {
-    "hash": "f533db445a62cb94",
+    "hash": "0d01fee993e6f0b5",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "checklists/yearly.html": {
-    "hash": "74fdf8a339cf5190",
+    "hash": "de82f87bfb64cd76",
     "status": "verified",
-    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -265,7 +265,7 @@
     "sources": []
   },
   "directory/index.html": {
-    "hash": "c200cf0620f79ae5",
+    "hash": "832a76b90a165125",
     "status": "unverified",
     "sources": []
   },
@@ -429,7 +429,7 @@
     "sources": []
   },
   "directory/texas.html": {
-    "hash": "b538df111790e9cd",
+    "hash": "8950e4ce303d6a37",
     "status": "unverified",
     "sources": []
   },
@@ -469,7 +469,7 @@
     "sources": []
   },
   "guides/battery-winter-storage.html": {
-    "hash": "f9908e669487b335",
+    "hash": "ce7040025bd9b435",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -481,10 +481,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/de-winterize-rv.html": {
-    "hash": "9efbd176dcf2d10a",
+    "hash": "864b2490da971ba3",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -520,7 +520,7 @@
     "claims": "a0146313ebc9d955"
   },
   "guides/roof-snow-load.html": {
-    "hash": "103f5ad746d1d3fa",
+    "hash": "3d7130757d246a49",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -564,7 +564,7 @@
     "claims": []
   },
   "guides/rv-awning-not-working.html": {
-    "hash": "2a39302828e4f3f2",
+    "hash": "30f847ea685ec748",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -576,7 +576,7 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-disconnect.html": {
-    "hash": "dba9d4c40e46d416",
+    "hash": "3dd540b64fd40e7d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -588,27 +588,27 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-not-charging.html": {
-    "hash": "e08ff62aa6fc08b6",
+    "hash": "0057474f4e52125b",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-25",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/rv-battery-not-charging.md",
     "spec_waived": false,
     "claims": "f2c9a068f6c16e27"
   },
   "guides/rv-black-tank-clogged.html": {
-    "hash": "f466cdfa38f52dcf",
+    "hash": "aa9814c6ceeef345",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/rv-black-tank-clogged.md",
     "spec_waived": false,
     "claims": []
   },
   "guides/rv-black-tank-routine.html": {
-    "hash": "25d446da8c5c263f",
+    "hash": "19c19486ec595442",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -620,7 +620,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-black-tank.html": {
-    "hash": "64fffa549a1002db",
+    "hash": "8a19f68d040ce7e4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -632,7 +632,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-chassis-battery-and-charging.html": {
-    "hash": "31829c1e46875d6a",
+    "hash": "c459c0346afe7262",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -641,7 +641,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-condensation-inside.html": {
-    "hash": "4d9e43ec3703aa4a",
+    "hash": "718e68409341db02",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -653,10 +653,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-converter-not-charging.html": {
-    "hash": "2a8478ea1159c234",
+    "hash": "5fe948918ea87b7a",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide writing pass, changed lines only, 3 findings fixed and rechecked",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/rv-converter-not-charging.md",
     "spec_waived": false,
@@ -675,7 +675,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-driving-motorhome.html": {
-    "hash": "983557224fc583a5",
+    "hash": "ae91e79c8c8ef9f0",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -687,7 +687,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-engine-overheating.html": {
-    "hash": "eecdede7bfe44b25",
+    "hash": "c7c431224b448cfa",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -720,7 +720,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-frame-cracks.html": {
-    "hash": "287a3fc2774bc011",
+    "hash": "c6451d142af8b962",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -729,7 +729,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-fridge-leveling.html": {
-    "hash": "20569fb366baebcf",
+    "hash": "a22e782719cd560f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -741,7 +741,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-furnace-carbon-monoxide.html": {
-    "hash": "60e76b6dd3e564a8",
+    "hash": "eac308aa9846bd8c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -753,10 +753,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-furnace-not-working.html": {
-    "hash": "5239e1a8a0edb54a",
+    "hash": "b1ca413fa2e7dc98",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/rv-furnace-not-working.md",
     "spec_waived": false,
@@ -799,17 +799,17 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-hail-and-storm-safety.html": {
-    "hash": "1313b618bef1826d",
+    "hash": "e633a72345f1c9ba",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 source check 2026-12-21 of the claims PR 54 could not read from the cloud: Jayco Alante and Keystone manuals (incl. service table), ready.gov tornadoes and floods. Everything else per the PR 54 fresh-context review. No spec, waived",
-    "verified_at": "2026-12-21",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "guides/rv-heating-off-grid.html": {
-    "hash": "cb909a52eea75a06",
+    "hash": "455be6679cd29a1c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -818,7 +818,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-level-towing-setup.html": {
-    "hash": "5a317b94ef0e517f",
+    "hash": "e27c1eac6bfb6b69",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -839,7 +839,7 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-lights-not-working.html": {
-    "hash": "f378424ba3ae44dd",
+    "hash": "d7624c07cba947a2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -851,7 +851,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-lithium-battery-not-charging.html": {
-    "hash": "32648ff09b6d3901",
+    "hash": "42f6e8a4a229cdc8",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -860,7 +860,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-macerator-toilet.html": {
-    "hash": "f14c9f2aa46eeb1e",
+    "hash": "14041fb7adb3bac0",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -872,10 +872,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-maintenance-schedule.html": {
-    "hash": "6ded837b1548cc33",
+    "hash": "75c4f8468fb07ae1",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -889,7 +889,7 @@
     "sources": []
   },
   "guides/rv-outlets-not-working.html": {
-    "hash": "8793e7ec4e622145",
+    "hash": "e6b00d1ce2970137",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -913,7 +913,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pre-trip-walkaround.html": {
-    "hash": "1f4b2b8bcc14367e",
+    "hash": "befc1a15b2a466ee",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -925,7 +925,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-detector-beeping.html": {
-    "hash": "d0d0c2aa5900eb87",
+    "hash": "48394046aa06ecbd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -937,10 +937,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-furnace-wont-light.html": {
-    "hash": "80bd3371309852ec",
+    "hash": "85fdcd58331383e4",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -957,7 +957,7 @@
     "claims": []
   },
   "guides/rv-propane-tank-wont-fill.html": {
-    "hash": "e802d974eebf0132",
+    "hash": "967016f6cc851064",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -969,7 +969,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-refrigerator-not-cooling.html": {
-    "hash": "608586a333926cbf",
+    "hash": "50a326fb0e8727f1",
     "status": "unverified",
     "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
@@ -999,7 +999,7 @@
     "claims": "39cbfa3d61716c6a"
   },
   "guides/rv-sewer-smell.html": {
-    "hash": "6e4fa41ec39b802e",
+    "hash": "b63811fb48815ad5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1011,7 +1011,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-skirting.html": {
-    "hash": "8bec7f104be1c741",
+    "hash": "ac4ecb7a1a68d46d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1023,10 +1023,10 @@
     "invalidated_at": "2026-12-26"
   },
   "guides/rv-slide-out-leaking.html": {
-    "hash": "cd55ac878e9cb36f",
+    "hash": "227b101a56f08a5a",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1043,7 +1043,7 @@
     "claims": "8557baaf9b567d43"
   },
   "guides/rv-solar-basics.html": {
-    "hash": "d3bc8c143f2879e7",
+    "hash": "6600594b8f38b63c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1076,24 +1076,24 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-pressure-by-load.html": {
-    "hash": "7a202674d30f0436",
+    "hash": "b8649581361c68e5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "938343c11e96f427",
+    "hash": "e836fa0367347052",
     "status": "verified",
-    "verified_by": "PR 131 check fixes: recall agencies, tire deadline, manual rows and tire guide title, read against NHTSA, 49 USC 30120, CPSC, Propex and Parallax pages",
-    "verified_at": "2026-12-26",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): changed lines read and corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/rv-tire-replacement.md",
     "spec_waived": false,
     "claims": "12f7a8379a3ca6a4"
   },
   "guides/rv-toilet-not-flushing.html": {
-    "hash": "cc55b34c189e1861",
+    "hash": "b9d4077d86f2906a",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1117,7 +1117,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-trailer.html": {
-    "hash": "7edcd918791d1a9e",
+    "hash": "b4d1e858cc9e4648",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1129,7 +1129,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-trailer-wheel-bearings.html": {
-    "hash": "9ef8d86ec804b76b",
+    "hash": "9b328227c5444201",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1141,7 +1141,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-trip-planner.html": {
-    "hash": "92cc01b633d8b0cc",
+    "hash": "b9bc4bf841c20e28",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1165,7 +1165,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-anode-rod.html": {
-    "hash": "4ea65427c4b50cd2",
+    "hash": "86909a4ab469fcaf",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1187,10 +1187,10 @@
     "claims": []
   },
   "guides/rv-water-heater-not-heating.html": {
-    "hash": "2535823976fd8823",
+    "hash": "3d6824fe9d5a60f2",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. After that PASS, anode rod was reworded to the anode in two places, same meaning",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
     "spec_waived": false,
@@ -1204,7 +1204,7 @@
     "sources": []
   },
   "guides/rv-water-pressure.html": {
-    "hash": "a5517809ddc239db",
+    "hash": "a4ef60957f158ee4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1213,10 +1213,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-pump-wont-prime.html": {
-    "hash": "43db7ec81b7019c7",
+    "hash": "ab1f857fe65d3aa9",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-25",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1230,14 +1230,14 @@
     "sources": []
   },
   "guides/rv-window-insulation.html": {
-    "hash": "7b958fe6f6d6a014",
+    "hash": "843ff7a46adc51c4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "guides/rv-window-leaking.html": {
-    "hash": "d75a690b1e0edd50",
+    "hash": "9a5d8e675ef464e9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1249,17 +1249,17 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/spring-rv-checklist.html": {
-    "hash": "4194b4d4793ae1a6",
+    "hash": "091b10de79361b64",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "guides/tires-winter.html": {
-    "hash": "296d492a0d116b53",
+    "hash": "649b4ef6b77b646a",
     "status": "unverified",
     "verified_by": "Fresh Claude Opus 5.5 review 2026-12-26 of the one added source line, checked against the Carlisle PDF: PASS 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -1279,7 +1279,7 @@
     "claims": []
   },
   "guides/trailer-brakes-required.html": {
-    "hash": "07ed7247b6aadc70",
+    "hash": "7d934b1f7d8c057b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1291,17 +1291,17 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/winterize-plumbing.html": {
-    "hash": "9b188a21748a0695",
+    "hash": "c65b5fa80b780406",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-25",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/winterize-plumbing.md",
     "spec_waived": false,
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "76cc35f4ff9e6356",
+    "hash": "0f91f43da89feda0",
     "status": "unverified",
     "verified_by": "skirting guide: homepage section count matches its links 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -1368,7 +1368,7 @@
     "claims": []
   },
   "manuals/kitchen-and-appliances.html": {
-    "hash": "2de0f34d6c76d393",
+    "hash": "11b03aa7942c79ff",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "sources": [],
@@ -1386,7 +1386,7 @@
     "claims": []
   },
   "manuals/recalls.html": {
-    "hash": "e101cbd5acb12aab",
+    "hash": "4ddb49bf85182a21",
     "status": "unverified",
     "verified_by": "2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review.",
     "verified_at": null,
@@ -1396,7 +1396,7 @@
     "claims": []
   },
   "manuals/rv-specs.html": {
-    "hash": "0e166dc69773cb7d",
+    "hash": "92bce13da7b7ebd3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1411,7 +1411,7 @@
     "claims": []
   },
   "manuals/start-here.html": {
-    "hash": "e887a90f5f81534d",
+    "hash": "3d62f8fd83a2c04f",
     "status": "unverified",
     "verified_by": "CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed. 2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review.",
     "verified_at": null,
@@ -1451,7 +1451,7 @@
     "claims": []
   },
   "parts/index.html": {
-    "hash": "2d1f4ef9a0bdc2a5",
+    "hash": "2d3d0e7ccb37477e",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "sources": [],
@@ -1466,9 +1466,9 @@
     "sources": []
   },
   "tools/battery-runtime.html": {
-    "hash": "deb9644e96e6cf3d",
+    "hash": "7934560477c5d95a",
     "status": "verified",
-    "verified_by": "Fresh-context review of final copy and JS behavior by Grid subagent sa-1-290c8417 2026-12-31: PASS on final note text; prerender and dash checks pass. Spec waived as before.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -1617,7 +1617,7 @@
     "claims": []
   },
   "tools/rv-anode-rod.html": {
-    "hash": "545dd7393d01e62f",
+    "hash": "1f5efc27b5324f99",
     "status": "unverified",
     "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the change, PASS after re-check. One wording fix only. No spec, waived as before 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
@@ -1627,7 +1627,7 @@
     "claims": []
   },
   "tools/rv-appliance-board-finder.html": {
-    "hash": "79546c48783d2508",
+    "hash": "b88132f008acb6fa",
     "status": "unverified",
     "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
@@ -1637,10 +1637,10 @@
     "claims": []
   },
   "tools/rv-converter-finder.html": {
-    "hash": "474f2aba597bc1c3",
+    "hash": "48a1ec0f50f3487f",
     "status": "verified",
-    "verified_by": "Claude Opus subagent review of the predictive search change (two passes, fixes applied; then clear button added for valid markup), drafted by Claude Sonnet 5.6, 2026-12-23",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1657,10 +1657,10 @@
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "7bf05abb15787ccd",
+    "hash": "f02908b71819bc76",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: new VIN drawings read in code; no text change. No spec, waived as before",
-    "verified_at": "2026-12-29",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1699,9 +1699,9 @@
     "claims": []
   },
   "tools/shore-power-load.html": {
-    "hash": "7365daf4d62a9f9e",
+    "hash": "d6308ebd8dc96db0",
     "status": "verified",
-    "verified_by": "Changed one sentence: 'The label on your own appliance wins, and the pedestal breaker is the source of truth.' is now 'Where the label on your own appliance differs, use the label, and the pedestal breaker is the source of truth.' Review round 1 flagged 'instead' (it implied using the label even where nothing differs); fixed and re-reviewed. Unchanged: the rest of the page. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed in the final round.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/shore-power-load.md",
@@ -1782,7 +1782,7 @@
     ]
   },
   "tools/snow-load.html": {
-    "hash": "34dd8b6d01a2b21b",
+    "hash": "d9baa74b35e76edd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1794,9 +1794,9 @@
     "invalidated_at": "2026-12-26"
   },
   "tools/solar-sizing.html": {
-    "hash": "3a3729b164b5a6ca",
+    "hash": "4db0b1b88798b4c9",
     "status": "verified",
-    "verified_by": "Fresh-context review of final copy and JS behavior by Grid subagent sa-0-5a6c019a 2026-12-31: PASS after 3 wording/en-dash fixes; prerender, solar unit tests, cross-check, stamps and dash checks pass. Spec waived as before.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -1804,20 +1804,20 @@
     "claims": []
   },
   "tools/state-trailer-brake-laws.html": {
-    "hash": "4499ba2829b2e9dc",
+    "hash": "c30fa4f15277b574",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: new graphics checked against our data; route-figure finding fixed afterwards with a new test; state codes not reopened. No spec, waived as before",
-    "verified_at": "2026-12-29",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/tire-date-code.html": {
-    "hash": "fb6215622221b294",
+    "hash": "aac45fafee4c69a4",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: one link sentence changed; nothing else rechecked. No spec, waived as before",
-    "verified_at": "2026-12-29",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,

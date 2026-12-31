@@ -369,14 +369,14 @@
     },
     {
      "id": "ramp",
-     "text": "Toy hauler patio: with the RV level and any stabilizers down, attach and clip both ramp cables, set any support legs, and latch the side step and railings before anyone goes on it. Stay under the patio weight limit in your manual",
+     "text": "Toy hauler patio: with the RV level and any stabilizers down, attach and clip both ramp cables, set any support legs, and latch the side step and railings before anyone goes on it. Stay under the patio weight limit in your manual. Nobody sleeps in the garage with toys in it",
      "when": [
       "th"
      ]
     },
     {
      "id": "genexh",
-     "text": "If you run the generator, keep its exhaust away from windows and neighbors, with CO alarms working",
+     "text": "If you run the generator, keep its exhaust away from windows and neighbors, with CO alarms working. A portable one goes at least 20 feet from any door, window or vent",
      "when": [
       "generator"
      ]
