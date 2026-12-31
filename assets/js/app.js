@@ -10,25 +10,27 @@
   var body = document.body;
 
   // slug, group, name, the question it answers, icon
+  /* Main checks first (weight and recall), then the rest grouped by category tag. food-storage is a
+     guide now (/guides/food-storage), not one of the 17 tools: linking it here sent readers through a
+     redirect and listed 18 links under "tools". */
   var TOOLS = [
+    ['weight-calculator', 'road', 'Weight and towing', 'Can my truck pull it?', 'tool-weight-calculator'],
+    ['rv-recall-lookup', 'part', 'Recall check', 'Is my RV recalled?', 'tool-rv-recall-lookup'],
+    ['tire-date-code', 'road', 'Tire date', 'How old are my tires?', 'tool-tire-date-code'],
     ['battery-runtime', 'power', 'Battery runtime', 'How long will my battery last?', 'tool-battery-runtime'],
     ['shore-power-load', 'power', 'Shore power', 'What can I run at once?', 'tool-shore-power-load'],
     ['solar-sizing', 'power', 'Solar sizing', 'How many panels do I need?', 'tool-solar-sizing'],
     ['watts-to-amps', 'power', 'Watts to amps', 'Convert an appliance label', 'tool-watts-to-amps'],
-    ['weight-calculator', 'road', 'Weight and towing', 'Can my truck pull it?', 'tool-weight-calculator'],
-    ['tire-date-code', 'road', 'Tire date', 'How old are my tires?', 'tool-tire-date-code'],
     ['fuel-cost', 'road', 'Fuel cost', 'What will the trip cost?', 'tool-fuel-cost'],
     ['state-trailer-brake-laws', 'road', 'Brake laws', 'Do I need trailer brakes?', 'tool-state-trailer-brake-laws'],
     ['snow-load', 'road', 'Snow load', 'Is my roof carrying too much?', 'tool-snow-load'],
     ['rv-loan', 'road', 'RV loan', 'What is the monthly payment?', 'tool-rv-loan'],
-    ['rv-recall-lookup', 'part', 'Recall check', 'Is my RV recalled?', 'tool-rv-recall-lookup'],
     ['rv-anode-rod', 'part', 'Anode rod', 'Does my water heater take one?', 'tool-rv-anode-rod'],
     ['rv-toilet-valve', 'part', 'Toilet valve', 'Find the replacement valve', 'tool-rv-toilet-valve'],
     ['rv-water-filter', 'part', 'Water filter', 'Which filter fits?', 'tool-rv-water-filter'],
     ['rv-water-pump-finder', 'part', 'Water pump', 'Replace a SHURflo pump', 'tool-rv-water-pump-finder'],
     ['rv-converter-finder', 'part', 'Converter', 'Replace an old model', 'tool-rv-converter-finder'],
-    ['rv-appliance-board-finder', 'part', 'Control board', 'Fridge or generator board', 'tool-rv-appliance-board-finder'],
-    ['food-storage', 'part', 'Food storage', 'Where food goes in the galley', 'tool-food-storage']
+    ['rv-appliance-board-finder', 'part', 'Control board', 'Fridge or generator board', 'tool-rv-appliance-board-finder']
   ];
   var HOOKUP = { 15: 1800, 20: 2400, 30: 3600, 50: 12000 };
 
@@ -75,13 +77,24 @@
     // name, running watts, starting watts (the figures in powerload.js)
     var LOADS = [['Air conditioner', 1250, 2500, true], ['Microwave', 1200, 1200, true], ['Coffee maker', 1200, 1200],
       ['Water heater', 1400, 1400], ['Space heater', 1500, 1500], ['Hair dryer', 1500, 1500]];
-    var groups = [['Power', 'power'], ['Road and towing', 'road'], ['Parts, water and food', 'part']];
-    var home = el('<div class="desk"><div class="desk-top"><h2>RV tools</h2><input type="search" placeholder="Find a tool" aria-label="Find a tool"></div>' +
-      '<div class="desk-quick">' +
+    var catNames = { power: 'Power', road: 'Road and towing', part: 'Parts & water' };
+    function hero(cls, slug2, icn, eyebrow, title, pitch, cta) {
+      return '<a class="desk-hero ' + cls + '" href="/tools/' + slug2 + '"><span class="desk-ic">' + icon(icn) + '</span>' +
+        '<span class="desk-hero-in"><small>' + eyebrow + '</small><b>' + title + '</b><span class="desk-hero-p">' + pitch + '</span></span>' +
+        '<span class="desk-hero-go">' + cta + ' <i aria-hidden="true">&rsaquo;</i></span></a>';
+    }
+    var home = el('<div class="desk"><div class="desk-top"><div><h2>RV tools</h2><p class="desk-lede">Every tool runs free in your browser. No account, no paywall.</p></div><input type="search" placeholder="Find a tool by name or part" aria-label="Find a tool"></div>' +
+      '<div class="desk-main">' +
+      hero('desk-hero-recall', 'rv-recall-lookup', 'tool-rv-recall-lookup', 'Main tool: safety recalls', 'Recall Check', 'Is your RV under recall? Check NHTSA recalls by VIN, or by year, make and model.', 'Check recalls') +
+      hero('desk-hero-weight', 'weight-calculator', 'tool-weight-calculator', 'Towing and payload', 'Weight &amp; Towing Calculator', 'Can your truck pull it? See payload, GVWR, tow rating and combined weight against your setup on one drawing.', 'Run the check') +
+      '</div>' +
+      '<div class="desk-quick-sec"><h3 class="desk-sub-h">Quick calculators</h3><div class="desk-quick">' +
       '<section class="desk-w" data-w="tire">' + head('tool-tire-date-code', 'Tire date', 'tire-date-code') +
-        '<div class="desk-in"><label class="desk-dot">Last four digits of the DOT code<input inputmode="numeric" maxlength="4" autocomplete="off" data-name="dot" value="1024"></label></div></section>' +
+        '<div class="desk-in"><label class="desk-dot">Last four digits of the DOT code<input inputmode="numeric" maxlength="4" autocomplete="off" data-name="dot" value="1024"></label>' +
+        '<div class="desk-presets"><button type="button" data-age="2">Try 2-year-old</button><button type="button" data-age="6">Try 6-year-old</button></div>' +
+        '<p class="desk-tip">First two digits are the week, last two the year. Most makers recommend replacing by year 6.</p></div></section>' +
       '<section class="desk-w" data-w="battery">' + head('tool-battery-runtime', 'Battery runtime', 'battery-runtime') +
-        '<div class="desk-in">' + seg('chem', 'Battery type', [['li', 'Lithium'], ['la', 'Lead-acid']], 'li') + field('ah', 'Amp-hours', 100) + field('watts', 'Watts running', 60) + '</div></section>' +
+        '<div class="desk-in">' + seg('chem', 'Battery type', [['li', 'Lithium'], ['la', 'Lead-acid']], 'li') + field('ah', 'Amp-hours', 100) + field('watts', 'Watts running', 60) + '<p class="desk-tip">Lithium counts 80% of rated amp-hours as usable, lead-acid half.</p></div></section>' +
       '<section class="desk-w" data-w="shore">' + head('tool-shore-power-load', 'Shore power', 'shore-power-load') +
         '<div class="desk-in">' + seg('hook', 'Hookup', [['15', '15 A'], ['20', '20 A'], ['30', '30 A'], ['50', '50 A']], '30') +
         '<div class="desk-loads">' + LOADS.map(function (l) {
@@ -90,12 +103,15 @@
       '<section class="desk-w" data-w="loan">' + head('tool-rv-loan', 'RV loan', 'rv-loan') +
         '<div class="desk-in">' + field('price', 'Price', 45000) + field('down', 'Down payment', 9000) + field('apr', 'APR %', 8) +
         seg('years', 'Term', [['5', '5 yr'], ['10', '10 yr'], ['15', '15 yr']], '5') + '</div></section>' +
-      '</div><div class="desk-all">' + groups.map(function (g) {
-        return '<div><h3>' + g[0] + '</h3>' + TOOLS.filter(function (t) { return t[1] === g[1]; }).map(function (t) {
-          return '<a href="/tools/' + t[0] + '"><span class="desk-ic">' + icon(t[4]) + '</span><span><b>' + t[2] + '</b><small>' + t[3] + '</small></span></a>';
-        }).join('') + '</div>';
-      }).join('') + '</div><p class="desk-none" hidden>No tool matches that. Try a part name, like "valve".</p>' +
-      '<button type="button" class="desk-more" aria-expanded="false">Show what each tool does</button></div>');
+      '</div></div>' +
+      '<div class="desk-browse"><h3 class="desk-sub-h">All 17 tools</h3><div class="desk-cats" role="group" aria-label="Filter tools by group">' +
+      [['all', 'All'], ['power', 'Power'], ['road', 'Road and towing'], ['part', 'Parts & water']].map(function (c, i) {
+        return '<button type="button" data-cat="' + c[0] + '" aria-pressed="' + (i === 0) + '">' + c[1] + '</button>';
+      }).join('') + '</div></div>' +
+      '<div class="desk-all">' + TOOLS.map(function (t) {
+        return '<a href="/tools/' + t[0] + '" data-cat="' + t[1] + '"><span class="desk-ic">' + icon(t[4]) + '</span><span class="desk-all-txt"><b>' + t[2] + '</b><small>' + t[3] + '</small></span><span class="desk-tag">' + (t[0] === 'rv-recall-lookup' ? 'Safety' : catNames[t[1]]) + '</span></a>';
+      }).join('') + '<a class="desk-all-next" href="/guides/"><span class="desk-all-txt"><b>Need the how-to steps?</b><small>Every guide, grouped by system</small></span><span class="desk-next-go">Browse guides &rarr;</span></a></div><p class="desk-none" hidden>No tool matches that. Try a part name, like "valve".</p>' +
+      '<div class="desk-more-row"><button type="button" class="desk-more" aria-expanded="false">Show what each tool does</button></div></div>');
 
     function card(name) { return $('[data-w="' + name + '"]', home); }
     function val(name) { return $('[data-name="' + name + '"]', home).value; }
@@ -138,13 +154,24 @@
     }
     function answer() { tire(); battery(); shore(); loan(); }
 
-    var search = $('.desk-top input', home);
+    var search = $('.desk-top input', home), cat = 'all';
+    function applyFilter() {
+      var q = search.value.trim().toLowerCase(), n = 0;
+      $$('.desk-all a:not(.desk-all-next)', home).forEach(function (a) {
+        var okCat = cat === 'all' || a.getAttribute('data-cat') === cat;
+        var okQ = !q || a.textContent.toLowerCase().indexOf(q) >= 0;
+        a.hidden = !(okCat && okQ);
+        if (!a.hidden) n++;
+      });
+      $('.desk-all-next', home).hidden = cat !== 'all' || !!q;
+      $('.desk-quick-sec', home).hidden = !!q;
+      $('.desk-main', home).hidden = !!q;
+      $('.desk-browse', home).hidden = !!q;
+      $('.desk-none', home).hidden = n > 0;
+    }
     home.addEventListener('input', function (e) {
       if (e.target !== search) return answer();
-      var q = search.value.trim().toLowerCase(), n = 0;
-      $$('.desk-all a', home).forEach(function (a) { a.hidden = a.textContent.toLowerCase().indexOf(q) < 0; if (!a.hidden) n++; });
-      $('.desk-quick', home).hidden = !!q;
-      $('.desk-none', home).hidden = n > 0;
+      applyFilter();
     });
     var more = $('.desk-more', home);
     function showAll(open) {
@@ -155,6 +182,18 @@
     home.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
       if (b === more) return showAll(more.getAttribute('aria-expanded') !== 'true');
+      if (b.parentNode.classList.contains('desk-cats')) {
+        cat = b.getAttribute('data-cat');
+        $$('button', b.parentNode).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        applyFilter();
+        return;
+      }
+      if (b.parentNode.classList.contains('desk-presets')) {
+        var d = new Date(), yr = (d.getFullYear() - +b.getAttribute('data-age')) % 100;
+        $('[data-name="dot"]', home).value = '10' + (yr < 10 ? '0' : '') + yr;
+        tire();
+        return;
+      }
       var group = b.parentNode;
       if (group.classList.contains('desk-loads')) b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true'));
       else $$('button', group).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
@@ -344,6 +383,7 @@
       '<div class="app-mine-card"><img src="' + photo + 'motorhome-camp.jpg" alt="" fetchpriority="high"><div class="app-mine-card-in"><h3>Your RV</h3><p></p><div class="app-stats">' +
       '<a href="/tools/battery-runtime"><b class="app-run"></b><span>battery runtime at 60 W</span></a>' +
       '<a href="/tools/shore-power-load"><b class="app-watts"></b><span class="app-watts-of"></span></a></div></div></div>' +
+      '<a class="app-recall" href="/tools/rv-recall-lookup"><i>' + icon('tool-rv-recall-lookup') + '</i><span><b>Recall check</b><small>Is your RV recalled? Check NHTSA by VIN or make and model.</small></span><em aria-hidden="true">&rsaquo;</em></a>' +
       '<h3 class="app-h">Before you roll out</h3><div class="app-rail">' +
       tile('weight-calculator', 'towing', 'Weight and towing', 'Check the truck can pull it') +
       tile('tire-date-code', 'tire-code', 'Tire date', 'Read the 4 digits on the sidewall') +
