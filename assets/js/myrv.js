@@ -851,7 +851,7 @@
           '<p><button type="button" class="btn btn-secondary" data-edit="model">Add make and model</button></p>' +
           row('tools/rv-recall-lookup', 'OriginRV recall lookup', 'Look up by VIN') +
           row('manuals/', 'Manuals for your appliances', 'Converter, furnace, fridge, axles and more') + '</section>') +
-      '<section class="panel"><h2>Upkeep</h2><p class="note-sm">Tap Done to see the next date. Your owner\'s manual wins where it differs.</p>' +
+      '<section class="panel"><h2>Upkeep</h2><p class="note-sm">Tap Done to see the next date. Where your owner\'s manual says something different, follow the manual.</p>' +
         jobsHtml(u.core, log) +
         (rest ? '<details class="myrv-more"><summary>More upkeep jobs</summary>' + jobsHtml(u.more, log) + '</details>' : '') +
         '<p><button type="button" class="btn btn-primary btn-block" data-ics>Add reminders to my calendar</button></p>' +
