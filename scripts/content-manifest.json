@@ -1279,7 +1279,7 @@
     "claims": []
   },
   "guides/trailer-brakes-required.html": {
-    "hash": "08113abda77470b4",
+    "hash": "7d934b1f7d8c057b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1368,7 +1368,7 @@
     "claims": []
   },
   "manuals/kitchen-and-appliances.html": {
-    "hash": "2de0f34d6c76d393",
+    "hash": "11b03aa7942c79ff",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "sources": [],
@@ -1386,7 +1386,7 @@
     "claims": []
   },
   "manuals/recalls.html": {
-    "hash": "e101cbd5acb12aab",
+    "hash": "06c7ce96133a6028",
     "status": "unverified",
     "verified_by": "2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review.",
     "verified_at": null,
@@ -1411,7 +1411,7 @@
     "claims": []
   },
   "manuals/start-here.html": {
-    "hash": "e887a90f5f81534d",
+    "hash": "2cb2361c08c58ac8",
     "status": "unverified",
     "verified_by": "CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed. 2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review.",
     "verified_at": null,
@@ -1451,7 +1451,7 @@
     "claims": []
   },
   "parts/index.html": {
-    "hash": "2d1f4ef9a0bdc2a5",
+    "hash": "70c3b39b5245d655",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "sources": [],

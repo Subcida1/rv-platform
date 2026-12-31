@@ -32,7 +32,7 @@
    "threshold": "3,000 lb gross",
    "shape": "requirement",
    "appliesTo": "a trailer or semitrailer of that gross weight or more, with brakes on all wheels",
-   "extra": "A horse trailer of two horses or less is excepted, as are farm trailers that are not commercial vehicles.",
+   "extra": "A horse trailer of two horses or less is excepted from the all-wheels rule only, not from the 3,000 lb rule quoted here, so treat brakes as required at that weight. Some farm trailers that are not commercial vehicles are excepted from both.",
    "section": "Colorado Revised Statutes 42-4-223",
    "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-42.pdf",
    "quote": "Every trailer or semitrailer of a gross weight of three thousand pounds or more, when operated upon a highway, shall be equipped with brakes adequate to control the movement of and to stop and to hold such vehicle and so designed as to be applied by the driver of the towing motor vehicle from the cab, and said brakes shall be so designed and connected that in case of an accidental breakaway of the towed vehicle the brakes shall be automatically applied.",
@@ -204,11 +204,11 @@
    "name": "Oregon",
    "threshold": null,
    "shape": "performance",
-   "appliesTo": "no trailer weight threshold at all: the rule is a stopping standard, 25 feet from 20 mph below 8,000 lb registration weight and 35 feet at or above it",
-   "extra": "Brakes are not required, but any safety equipment the trailer came with, brakes included, has to be kept in good working order.",
+   "appliesTo": "no trailer weight threshold at all: the rule is a stopping standard. A tow vehicle and trailer together must stop from 20 mph within 35 feet, and the brakes must be able to control, stop and hold the combination",
+   "extra": "The trailer itself does not have to have brakes, but any safety equipment it came with, brakes included, has to be kept in good working order.",
    "section": "Oregon Revised Statutes 815.125",
    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors815.html",
-   "quote": "Vehicles with a registration weight of less than 8,000 pounds must be able to brake from a speed of 20 miles per hour to a stop within 25 feet.",
+   "quote": "Vehicles with a registration weight of 8,000 pounds or more and combinations of vehicles must be able to brake from a speed from 20 miles per hour to a stop within 35 feet.",
    "breakaway": null
   },
   {
@@ -346,7 +346,7 @@
    "section": "Va. Code 46.2-1070",
    "url": "https://law.lis.virginia.gov/vacodefull/title46.2/chapter10/article9/",
    "quote": "Every semitrailer, trailer, or separate vehicle attached by a drawbar, chain, or coupling to a towing vehicle other than a farm tractor or a vehicle not required to obtain a registration certificate and having an actual gross weight of 3,000 pounds or more, shall be equipped with brakes controlled or operated by the driver of the towing vehicle, which shall conform to the specifications set forth in § 46.2-1067 and shall be of a type approved by the Superintendent.",
-   "breakaway": "Required above 3,000 lb on trailers built after January 1, 1964, by the state's safety-inspection regulation rather than the code section: applied automatically on breakaway and remaining fully applied for at least 15 minutes."
+   "breakaway": "Required at 3,000 lb actual gross weight or more on trailers built after January 1, 1964, by the state's safety-inspection regulation rather than the code section: applied automatically on breakaway and remaining fully applied for at least 15 minutes."
   },
   {
    "code": "TN",
@@ -372,7 +372,7 @@
    "section": "Ala. Admin. Code r. 760-X-1-.09",
    "url": "https://admincode.legislature.state.al.us/administrative-code/760-X-1-.09",
    "quote": "Trailers, Semi-Trailers, or Pole Trailers of a gross weight not exceeding 3,000 pounds, provided that: (i) The total weight on and including the wheels of the trailer or trailers shall not exceed 40 percent of the gross weight of the towing vehicle when connected to the trailer or trailers, and (ii) The combination of vehicles, consisting of the towing vehicle and its total towed load, is capable of complying with the performance requirements of this rule.",
-   "breakaway": "Required above 3,000 lb: applied automatically and promptly, and remaining applied for at least fifteen minutes."
+   "breakaway": "Required above 3,000 lb on trailers built after January 1, 1972: applied automatically and promptly, and remaining applied for at least fifteen minutes."
   },
   {
    "code": "LA",
@@ -549,7 +549,7 @@
    "threshold": "3,000 lb gross",
    "shape": "inspection",
    "appliesTo": "a trailer over 3,000 lb gross must fail its periodic inspection if it has no brakes worked from the tow vehicle, so the threshold sits in the inspection standard rather than in an equipment mandate",
-   "extra": "The same chapter sets a separate list for trailers of 3,000 lb or less, which does not include brakes.",
+   "extra": "The same chapter sets a separate list for trailers of 3,000 lb or less, which does not include brakes. Honolulu's and Hawaii County's own traffic codes go further, so treat brakes as required from 3,000 lb. Below that, check the trailer's weight against the tow vehicle's: brakes can be required over 40 percent in Hawaii County and 50 percent in Honolulu.",
    "section": "Hawaii Administrative Rules 19-133.2-40",
    "url": "https://hidot.hawaii.gov/administration/files/2025/07/HAR_19_133_2_Periodic_Inspection_of_Vehicles_remediated.pdf",
    "quote": "Trailers with a gross weight greater than 3, 000 pounds must fail inspection if they do not have the following: ... (8) Brakes that are actuated from the tow vehicle, and in the event of a breakaway, the brakes must self-actuate;",

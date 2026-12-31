@@ -193,7 +193,7 @@
       },
       {
        "kind": "callout",
-       "html": "<b>Carbon monoxide:</b> keep generator exhaust pointed away from your RV and your neighbor's, and test the CO alarm. See <a href=\"#safety\">stay safe</a>.",
+       "html": "<b>Carbon monoxide:</b> keep generator exhaust pointed away from your RV and your neighbor's, and test the CO alarm. A portable generator goes at least 20 feet from any door, window or vent. See <a href=\"#safety\">stay safe</a>.",
        "flag": "injury"
       },
       {
@@ -209,6 +209,11 @@
        "kind": "src",
        "label": "National Park Service, Big Bend campground rules",
        "url": "https://www.nps.gov/bibe/planyourvisit/campground_rules.htm"
+      },
+      {
+       "kind": "src",
+       "label": "CPSC, portable generator safety alert",
+       "url": "https://www.cpsc.gov/s3fs-public/Portable-Generator-Safety-Alert-2017_5123.pdf"
       }
      ]
     }
@@ -375,7 +380,7 @@
       },
       {
        "kind": "p",
-       "html": "The order and the steps are in <a href=\"#dumping-order\">dumping your tanks</a>."
+       "html": "No smoking or flames: sewer gas burns. The order and the steps are in <a href=\"#dumping-order\">dumping your tanks</a>."
       },
       {
        "kind": "src",
@@ -386,6 +391,11 @@
        "kind": "src",
        "label": "San Diego County, RV dump stations",
        "url": "https://www.sandiegocounty.gov/dpw/rv"
+      },
+      {
+       "kind": "src",
+       "label": "OSHA, hydrogen sulfide fact sheet",
+       "url": "https://www.osha.gov/sites/default/files/publications/HYDROGEN_SULFIDE_FACT.pdf"
       }
      ]
     }
@@ -635,7 +645,7 @@
       },
       {
        "kind": "callout",
-       "html": "<b>Never drive into water over the road.</b> Six inches of fast water can knock an adult down. A foot can carry away most cars, and two feet can carry off SUVs and trucks. Turn around.",
+       "html": "<b>Never drive into water over the road.</b> Six inches of fast water can knock an adult down. A foot can carry away most cars, and two feet can carry off SUVs and trucks. Turn around. <b>Never touch the pedestal, the shore cord or anything electrical if it is wet or you are standing in water.</b>",
        "flag": "injury"
       },
       {
@@ -651,6 +661,11 @@
        "kind": "src",
        "label": "National Weather Service, flood safety",
        "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown"
+      },
+      {
+       "kind": "src",
+       "label": "Ready.gov, floods",
+       "url": "https://www.ready.gov/floods"
       },
       {
        "kind": "src",

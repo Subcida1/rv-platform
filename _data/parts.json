@@ -857,7 +857,7 @@
           "id": "gooseneck-adapter",
           "n": "Gooseneck adapter",
           "aka": "gooseneck conversion|gooseneck coupler|gooseneck ball",
-          "does": "lets a fifth wheel ride on a gooseneck ball instead of a fifth-wheel hitch",
+          "does": "lets a fifth wheel ride on a gooseneck ball instead of a fifth-wheel hitch; KZ says it can damage the frame and voids the frame warranty, so check with your RV maker first",
           "fails": [
             "adapter loosens",
             "stress cracks at the pin box",
@@ -954,7 +954,7 @@
           "id": "air-suspension-and-helper-springs",
           "n": "Air suspension and helper springs",
           "aka": "air bags|sumo springs|helper springs",
-          "does": "air bags or added coils that sit inside or beside the existing springs, holding the load level",
+          "does": "air bags or added coils at the existing springs that hold the load level, without raising the weight the vehicle is rated to carry",
           "fails": [
             "air leak",
             "bag rupture",
@@ -1192,7 +1192,7 @@
           "id": "surge-protector-and-ems",
           "n": "Surge protector and EMS",
           "aka": "EMS|surge guard|electrical management",
-          "does": "a plug-in box at the pedestal or inlet that checks voltage and miswiring, then cuts power when it reads bad",
+          "does": "a surge protector absorbs power spikes; an EMS also checks voltage and wiring and cuts power when it reads bad, which plain surge protectors do not",
           "fails": [
             "nuisance shutdowns",
             "low voltage trip",
@@ -1491,7 +1491,7 @@
           "id": "battery-disconnect",
           "n": "Battery disconnect",
           "aka": "kill switch|battery switch|isolator switch",
-          "does": "the switch that cuts the house battery off from the coach's 12 volt circuits so nothing drains while parked",
+          "does": "the switch cutting power to most 12 volt circuits, sometimes the propane and carbon monoxide alarm too, so never stay or sleep inside with it off",
           "fails": [
             "left on and draining",
             "corroded lugs",
@@ -1928,7 +1928,7 @@
           "id": "portable-generator",
           "n": "Portable generator",
           "aka": "inverter generator|Honda EU2200|Firman|Westinghouse",
-          "does": "powers your gear away from a pedestal without running the coach's built-in generator",
+          "does": "powers your gear away from a pedestal without the coach's built-in generator, and runs outside only, at least 20 feet from any door, window or vent, with a working carbon monoxide alarm",
           "fails": [
             "hard starting after storage",
             "carburettor gum",
@@ -2496,7 +2496,7 @@
           "id": "water-heater-element-and-thermostat",
           "n": "Water heater element and thermostat",
           "aka": "heating element|thermostat|ECO|T&P valve|relief valve|drain plug",
-          "does": "the electric side of a tank water heater, and its safety valves",
+          "does": "the electric heating element and thermostat of a tank water heater, with its two safety parts, the ECO switch that stops overheating and the pressure relief valve; never bypass or plug either one",
           "fails": [
             "element burned out on a dry tank",
             "thermostat stuck and scalding",
@@ -3881,7 +3881,7 @@
           "id": "heat-pump-and-heat-strip",
           "n": "Heat pump and heat strip",
           "aka": "heat pump|heat strip|reverse cycle",
-          "does": "heats as well as cools, down to a cutoff each maker sets: Coleman-Mach shuts down near freezing, and Dometic locks out at 30 F and resumes at 35 F",
+          "does": "heats as well as cools, down to a cutoff each maker sets: Coleman-Mach shuts down near freezing, and Dometic locks out below 30 F, where some of its thermostats give no heat until you switch to the furnace",
           "fails": [
             "no heat below the maker's cutoff",
             "reversing valve",
@@ -3924,6 +3924,11 @@
                 "claim": "does",
                 "quote": "Auxiliary heat operation will be activated when the measured temperature of the outdoor temperature sensor is less than 30 °F (-1 °C). ... Auxiliary heat operation will be de-activated and the heat pump operation will resume when the temperature of the outdoor temperature sensor is higher than 35 °F (2 °C).",
                 "source": "https://media.dometic.com/externalassets/thermostat-control-box-ccc2_64755.pdf"
+              },
+              {
+                "claim": "does",
+                "quote": "Fan will remain ON if fan setting is set to Low or High, however compressor will not run and there will be no heat function below 30ºF.",
+                "source": "https://forestriverinc.com/files/Component-Manuals/Heating%20-%20Air%20Conditioning/Dometic%20-%20Thermostat%20Model%203316410.XXX%20Operating%20Instructions.pdf"
               },
               {
                 "claim": "does",
@@ -4049,7 +4054,7 @@
           "id": "ceiling-vents-and-hatch",
           "n": "Ceiling vents and hatch",
           "aka": "roof vent|vent lid|escape hatch|vent cover",
-          "does": "the lid-covered openings in the ceiling, one of them hinged as an emergency exit",
+          "does": "the lid-covered ceiling openings, on some RVs an emergency exit; on many, the second way out is an exit window instead, so find yours",
           "fails": [
             "lid cracked by UV",
             "hinge broken",
@@ -4173,7 +4178,7 @@
           "id": "smoke-and-co-detectors",
           "n": "Smoke and CO detectors",
           "aka": "smoke alarm|carbon monoxide detector|CO alarm",
-          "does": "the ceiling-mounted alarms that sound when smoke or carbon monoxide builds inside the coach",
+          "does": "the alarms for smoke, up high, and carbon monoxide, which some RVs combine with the propane alarm near the floor; leave each where its maker says",
           "fails": [
             "chirping at end of life",
             "false alarms from cooking",
@@ -4998,7 +5003,7 @@
           "id": "bumper-and-rear-rack",
           "n": "Bumper and rear rack",
           "aka": "rear bumper|bumper hitch|bike rack",
-          "does": "the bar across the back of the RV, often hollow to hold a sewer hose, with racks bolted on",
+          "does": "the bar across the back, often hollow to hold a sewer hose, which some makers say must not carry a rack, so check your manual",
           "fails": [
             "bumper pulled from the frame by a loaded rack",
             "rust",
@@ -5368,7 +5373,7 @@
           "id": "bike-and-kayak-carriers",
           "n": "Bike and kayak carriers",
           "aka": "bike rack|kayak rack|hitch rack|roof rack",
-          "does": "racks that mount on a hitch, bumper or ladder and hold bikes and kayaks outside the living space",
+          "does": "racks that hold bikes or kayaks outside, on a hitch receiver or other mount your RV maker allows, since some RV bumpers cannot carry one",
           "fails": [
             "bumper-mounted rack pulling the bumper off",
             "hitch rack over the tongue weight limit",
@@ -6311,7 +6316,7 @@
           "id": "fire-extinguisher",
           "n": "Fire extinguisher",
           "aka": "rv fire extinguisher|dry chemical|foam",
-          "does": "first line of defense against a galley or engine fire",
+          "does": "puts out a small fire once everyone is out and your own way out is clear; for anything bigger, stay out and call 911",
           "fails": [
             "expired",
             "discharged",
@@ -6966,7 +6971,7 @@
           "id": "propane-shutoff-valve",
           "n": "Propane shutoff valve",
           "aka": "tank valve|service valve|manual shutoff",
-          "does": "the hand valve on the cylinder that opens or closes the gas supply to the whole coach",
+          "does": "the hand valve on each cylinder or tank that opens or closes the gas supply, so with two cylinders, close both to shut off the gas",
           "fails": [
             "stiff from age",
             "weeping at the stem",
@@ -7078,7 +7083,7 @@
           "id": "extend-a-stay-and-external-supply",
           "n": "Extend-a-stay and external supply",
           "aka": "extend a stay|portable tank kit|stay longer|fire pit|BBQ hookup",
-          "does": "a tee and hose running propane to outdoor appliances or from a portable tank. Use listed fittings, keep the cylinder upright outside, and soap-test joints",
+          "does": "a tee and hose for an upright tank outside, or for outdoor appliances made for high-pressure propane only. Use listed fittings and soap-test joints",
           "fails": [
             "leaking tee",
             "left connected while driving",
