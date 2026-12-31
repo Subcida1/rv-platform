@@ -1192,7 +1192,7 @@
           "id": "surge-protector-and-ems",
           "n": "Surge protector and EMS",
           "aka": "EMS|surge guard|electrical management",
-          "does": "a plug-in box at the pedestal or inlet that checks voltage and miswiring, then cuts power when it reads bad. An autoformer is a different box: it raises low voltage",
+          "does": "a plug-in box at the pedestal or inlet that checks voltage and miswiring, then cuts power when it reads bad",
           "fails": [
             "nuisance shutdowns",
             "low voltage trip",
