@@ -147,7 +147,7 @@
     },
     {
      "id": "composting",
-     "text": "Start with an empty liquid bottle and fresh composting material",
+     "text": "Composting toilet: start with an empty liquid bottle and fresh composting material",
      "when": [
       "composting"
      ]

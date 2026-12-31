@@ -193,6 +193,24 @@
   var profile = null;
   try { profile = JSON.parse(localStorage.getItem('orv-my-rv')); } catch (e) {}
   var rv = { ah: (profile && profile.ah) || '100', chem: (profile && profile.chem) || 'lifepo4', hook: (profile && profile.hook) || '30' };
+  /* the battery type is one answer, shared with /my-rv and the checklists (rvgear.js) */
+  function gear() {
+    try {
+      var car = JSON.parse(localStorage.getItem('myrv'));
+      return car ? car.has || {} : JSON.parse(localStorage.getItem('myrv-has')) || {};
+    } catch (e) { return {}; }
+  }
+  var known = gear(), chemKnown = known.lithium === 1 || known.leadacid === 1 || known.agm === 1 || known.lithium === 0;
+  if (chemKnown) rv.chem = known.lithium === 1 ? 'lifepo4' : 'lead';
+  function keepChem(chem) {
+    var has = gear(), lithium = chem === 'lifepo4';
+    has.lithium = lithium ? 1 : 0;
+    if (lithium) has.leadacid = has.agm = 0;
+    else if (has.agm !== 1) has.leadacid = 1;
+    var car = JSON.parse(localStorage.getItem('myrv'));
+    if (car) { car.has = has; localStorage.setItem('myrv', JSON.stringify(car)); }
+    else localStorage.setItem('myrv-has', JSON.stringify(has));
+  }
 
   var toastTimer;
   function toast(text) {
@@ -266,14 +284,14 @@
 
   // My RV fills a tool only when the reader saved one.
   function prefill() {
-    if (!profile) return;
+    if (!profile && !chemKnown) return;
     if (slug === 'battery-runtime') {
       var ah = $('#b-ah');
-      if (ah && !ah.value) { ah.value = rv.ah; ah.dispatchEvent(new Event('input', { bubbles: true })); }
+      if (profile && ah && !ah.value) { ah.value = rv.ah; ah.dispatchEvent(new Event('input', { bubbles: true })); }
       var chem = $('#b-chem-seg [data-chem="' + rv.chem + '"]');
       if (chem) chem.click();
     }
-    if (slug === 'shore-power-load') {
+    if (profile && slug === 'shore-power-load') {
       var svc = $('#e-service');
       if (svc) { svc.value = rv.hook; svc.dispatchEvent(new Event('change', { bubbles: true })); }
     }
@@ -391,7 +409,7 @@
         var ah = parseFloat($('input', mine).value);
         if (!(ah > 0)) { toast('Amp-hours has to be a number above zero'); return; }
         rv.ah = String(ah); profile = { ah: rv.ah, chem: rv.chem, hook: rv.hook };
-        try { localStorage.setItem('orv-my-rv', JSON.stringify(profile)); } catch (err) { toast('This browser would not save it'); return; }
+        try { localStorage.setItem('orv-my-rv', JSON.stringify(profile)); keepChem(rv.chem); } catch (err) { toast('This browser would not save it'); return; }
         card(); toast('Saved');
       }
     });

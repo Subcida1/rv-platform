@@ -51,7 +51,7 @@
       { id: 'battery', q: 'House battery', k: 'one', when: '!pm', o: [['leadacid', 'Flooded lead-acid'], ['agm', 'AGM or gel'], ['lithium', 'Lithium']] },
       { id: 'source', q: 'Power gear', k: 'many', o: [['generator', 'Generator'], ['solar', 'Solar', '!pm'], ['inverter', 'Inverter', '!pm']] }] },
     { id: 'body', name: 'Outside and travel', h: 'Outside and travel', p: 'The moving parts, and what comes along.', qs: [
-      { id: 'outside', q: 'On the outside', k: 'many', o: [['slides', 'Slide-outs', 'tt fw th popup tc c a pm bus'], ['awning', 'Awning'], ['autolevel', 'Powered leveling jacks', 'tt fw th b c a bus'], ['steps', 'Power or folding steps', '!pm'], ['poproof', 'Pop-up roof', 'tc b'], ['tentends', 'Fold-out tent ends', 'tt'], ['dropbed', 'Drop-down or lift bed', 'tt fw th tc b c a'], ['fishhouse', 'Fish house or drop-down frame', 'tt fw th+towable'], ['fuel', 'Toy hauler fuel station', 'th']] },
+      { id: 'outside', q: 'On the outside', k: 'many', o: [['slides', 'Slide-outs', 'tt fw th popup tc c a pm bus'], ['toppers', 'Slide toppers', 'tt fw th popup tc c a pm bus'], ['awning', 'Awning'], ['autolevel', 'Powered leveling jacks', 'tt fw th b c a bus'], ['steps', 'Power or folding steps', '!pm'], ['poproof', 'Pop-up roof', 'tc b'], ['tentends', 'Fold-out tent ends', 'tt'], ['dropbed', 'Drop-down or lift bed', 'tt fw th tc b c a'], ['fishhouse', 'Fish house or drop-down frame', 'tt fw th+towable'], ['fuel', 'Toy hauler fuel station', 'th']] },
       { id: 'along', q: 'On the road', k: 'many', o: [['pets', 'Pets on board'], ['towcar', 'A car you tow behind', 'motorhome tc'], ['airbrake', 'Air brakes', 'bigmotor']] }] }];
 
   var SAYS = { standard: 'a standard toilet', macerator: 'a macerator toilet', cassette: 'a cassette toilet', composting: 'a composting toilet',
@@ -61,7 +61,7 @@
     macpump: 'a macerator pump', propane: 'propane', absorption: 'a propane or two-way fridge', compressor: 'a compressor fridge',
     resfridge: 'a residential fridge', ac: 'an air conditioner', unvented: 'a portable propane heater', dieselheat: 'a diesel air heater',
     woodstove: 'a wood stove', leadacid: 'a flooded lead-acid battery', agm: 'an AGM or gel battery', lithium: 'a lithium battery',
-    generator: 'a generator', solar: 'solar', inverter: 'an inverter', slides: 'slide-outs', awning: 'an awning',
+    generator: 'a generator', solar: 'solar', inverter: 'an inverter', slides: 'slide-outs', toppers: 'slide toppers', awning: 'an awning',
     autolevel: 'powered leveling jacks', steps: 'power or folding steps', poproof: 'a pop-up roof', tentends: 'tent ends',
     dropbed: 'a drop-down bed', fishhouse: 'a drop-down frame', fuel: 'a fuel station', pets: 'pets on board',
     towcar: 'a car you tow behind', airbrake: 'air brakes' };
@@ -112,9 +112,81 @@
     (code + ' ' + TAGS[code] + ' ' + (HITCH[ty] || '')).split(' ').forEach(function (w) { if (w) on[w] = 1; });
     return on;
   }
-  /* every type word and equipment id, for one RV. rv may be null. */
-  function tokens(rv) {
-    var on = typeWords(rv && rv.ty), types = Object.assign({}, on), has = (rv && rv.has) || {};
+  /* T, 2026-12-30: equipment is off unless the RV has it. ON is what almost every RV leaves the factory
+     with. ASK is off too, but too common to guess, so the checklists ask once. A model that differs
+     from the usual is listed in rvdefaults.js. */
+  var ON = 'standard tankheater propane absorption ac awning steps leadacid'.split(' ');
+  var ASK = 'slides toppers composting solar lithium generator airbrake towcar'.split(' ');
+  /* asked once we know it is a motorhome; with no RV saved their steps stay, marked "If you have" */
+  var MOTOR_ONLY = ['airbrake', 'towcar'];
+  /* carbon monoxide: this one stays on the lists until the reader says No */
+  var SHOW = ['unvented'];
+  function goneFor(types, id) {
+    var q = IDS[id], o = q.o.filter(function (x) { return x[0] === id; })[0];
+    return fit(types, q.when) === 0 || fit(types, o[2]) === 0;
+  }
+  function modelHas(rv) {
+    var out = {}, all = (typeof window !== 'undefined' && window.RVDefaults) || [];
+    all.forEach(function (d) {
+      if (rv && d.mk === rv.mk && d.md === rv.md && +rv.yr >= d.from && +rv.yr <= d.to) Object.assign(out, d.has);
+    });
+    return out;
+  }
+  /* every equipment id as this RV starts out, before anything the reader said */
+  function defaults(rv) {
+    var types = typeWords(rv && rv.ty), model = modelHas(rv), out = {};
+    eachQ(function (q) {
+      /* a model that names one of a pick-one question takes the usual choice's place */
+      var named = q.k === 'one' && q.o.some(function (o) { return model[o[0]] === 1; });
+      q.o.forEach(function (o) {
+        var id = o[0];
+        if (goneFor(types, id)) out[id] = 0;
+        else if (model[id] !== undefined) out[id] = model[id];
+        else if (SHOW.indexOf(id) >= 0 || (!types.tt && types.tt !== 0 && MOTOR_ONLY.indexOf(id) >= 0)) return;
+        else out[id] = !named && ON.indexOf(id) >= 0 ? 1 : 0;
+      });
+    });
+    return out;
+  }
+  /* answers given before the RV was saved go under what was said since */
+  function under(said, early) {
+    var out = Object.assign({}, said);
+    Object.keys(early || {}).forEach(function (id) {
+      var q = IDS[id];
+      if (!q || out[id] !== undefined) return;
+      if (q.k === 'one' && early[id] === 1 && q.o.some(function (o) { return out[o[0]] === 1; })) return;
+      out[id] = early[id];
+    });
+    return noSlides(out);
+  }
+  /* what the RV is taken to have: what was said, and the usual for the rest */
+  function assumed(rv) {
+    var said = (rv && rv.has) || {}, out = defaults(rv);
+    eachQ(function (q) {
+      if (q.k === 'one' && q.o.some(function (o) { return said[o[0]] === 1; })) q.o.forEach(function (o) { out[o[0]] = 0; });
+    });
+    if (said.propane === 0) out.absorption = 0;
+    if (said.resfridge === 1) out.inverter = 1;
+    Object.assign(out, said);
+    if (out.slides === 0) out.toppers = 0;
+    return out;
+  }
+  /* the equipment still worth asking about, out of the ids a page uses */
+  function asks(rv, used) {
+    var said = (rv && rv.has) || {}, types = typeWords(rv && rv.ty), now = assumed(rv);
+    return ASK.filter(function (id) {
+      if (said[id] !== undefined || now[id] === 1 || goneFor(types, id)) return false;
+      if (id === 'toppers' && now.slides !== 1) return false;
+      if (MOTOR_ONLY.indexOf(id) >= 0 && types.motorhome !== 1) return false;
+      /* toppers come up wherever slides do */
+      return used.indexOf(id) >= 0 || (id === 'toppers' && used.indexOf('slides') >= 0);
+    });
+  }
+
+  /* every type word and equipment id, for one RV. rv may be null. open: leave what was not said unknown,
+     for the lists about an RV the reader does not own. */
+  function tokens(rv, open) {
+    var on = typeWords(rv && rv.ty), types = Object.assign({}, on), has = open ? (rv && rv.has) || {} : assumed(rv);
     eachQ(function (q) {
       q.o.forEach(function (o) {
         var gone = fit(types, q.when) === 0 || fit(types, o[2]) === 0;
@@ -135,13 +207,20 @@
       if (q.k === 'one' && yes.length > 1) return;
       q.o.forEach(function (o) { if (has[o[0]] === 0 || has[o[0]] === 1) out[o[0]] = has[o[0]]; });
     });
-    return out;
+    return noSlides(out);
   }
   /* one answer from a Yes or No button. A pick-one question has only one yes. */
   function answer(has, id, yes) {
     var out = Object.assign({}, has), q = IDS[id];
     if (yes && q.k === 'one') q.o.forEach(function (o) { out[o[0]] = 0; });
     out[id] = yes ? 1 : 0;
+    /* toppers sit on slide-outs, so having them says both */
+    if (yes && id === 'toppers') out.slides = 1;
+    return noSlides(out);
+  }
+  /* no slide-outs means no slide toppers: the tick comes off with it */
+  function noSlides(out) {
+    if (out.slides === 0 && out.toppers === 1) delete out.toppers;
     return out;
   }
 
@@ -189,8 +268,11 @@
       if (!g.ty.length) eq = eq.concat(g.eq); else ty.push(KINDS[g.ty[0]]);
     });
     eq = eq.filter(function (t, i) { return t !== '!noheater' && eq.indexOf(t) === i; });
-    /* hidden by the type, not by anything the reader answered */
-    if (eq.length && !eq.every(function (t) { return has && has[t] === 0; })) return { text: 'Not usual on your RV type', id: eq.length === 1 ? eq[0] : '' };
+    /* hidden by the type or by the usual setup, not by anything the reader answered */
+    if (eq.length && !eq.every(function (t) { return has && has[t] === 0; })) {
+      var gone = eq.every(function (t) { return IDS[t] && goneFor(on, t); });
+      return { text: gone ? 'Not usual on your RV type' : 'Not in your equipment', id: eq.length === 1 ? eq[0] : '' };
+    }
     var named = eq.filter(function (t) { return t !== 'notoilet'; });
     if (eq.length && !named.length) return { text: 'You said it has a toilet', id: '' };
     if (eq.length) return { text: 'You said no ' + orList(named.map(function (t) { return says(t).replace(/^(an?|no) /, ''); })), id: eq.length === 1 ? eq[0] : '' };
@@ -229,7 +311,7 @@
   }
 
   var api = { TYPES: TYPES, TILES: TILES, KITS: KITS, STEPS: STEPS, SAYS: SAYS, WORDS: WORDS, IDS: IDS, fit: fit,
-    typeWords: typeWords, tokens: tokens, cleanHas: cleanHas, answer: answer, maybe: maybe, why: why, commit: commit,
+    typeWords: typeWords, tokens: tokens, defaults: defaults, assumed: assumed, under: under, asks: asks, ON: ON, ASK: ASK, cleanHas: cleanHas, answer: answer, maybe: maybe, why: why, commit: commit,
     changed: changed };
 
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
@@ -251,7 +333,7 @@
     if (window.RVData) return Promise.resolve(window.RVData.models);
     return waiting || (waiting = new Promise(function (ok, no) {
       var s = document.createElement('script');
-      s.src = window.RV_DATA_SRC || 'assets/js/myrvdata.js?v=86b0fa4f';
+      s.src = window.RV_DATA_SRC || 'assets/js/myrvdata.js?v=1a7e82e2';
       s.onload = function () { ok(window.RVData.models); };
       s.onerror = function () { waiting = null; s.remove(); no(); };
       document.head.appendChild(s);
@@ -337,9 +419,10 @@
       return s.qs.filter(shown).map(function (q) {
         var a = opts(q), none = answered(q) && !a.some(function (x) { return rv.has[x[0]] === 1; });
         var h = '<fieldset class="q"><legend>' + esc(q.q) + '</legend>' + (q.k === 'many' ? '<p class="hint">Tap all you have. The rest count as no.</p>' : '') + '<div class="chips">';
-        if (q.k === 'many') h += a.map(function (x) { return chip('checkbox', q.id, x[0], x[1], rv.has[x[0]] === 1); }).join('') + chip('checkbox', q.id, '-none', 'None of these', none, true);
+        var usual = defaults(rv), text = function (x) { return x[1] + (q.k !== 'yn' && usual[x[0]] === 1 ? ' (default)' : ''); };
+        if (q.k === 'many') h += a.map(function (x) { return chip('checkbox', q.id, x[0], text(x), rv.has[x[0]] === 1 || (rv.has[x[0]] === undefined && usual[x[0]] === 1)); }).join('') + chip('checkbox', q.id, '-none', 'None of these', none, true);
         else {
-          h += a.map(function (x) { return chip('radio', q.id, x[0], x[1], rv.has[x[0]] === 1); }).join('');
+          h += a.map(function (x) { return chip('radio', q.id, x[0], text(x), rv.has[x[0]] === 1); }).join('');
           if (q.k === 'yn') h += chip('radio', q.id, '-no', 'No', rv.has[a[0][0]] === 0);
           h += chip('radio', q.id, '-un', 'Not sure', unsure[q.id] && !answered(q), true);
         }
@@ -437,9 +520,9 @@
         else if (none) a.forEach(function (x) { if (i.checked) rv.has[x[0]] = 0; else delete rv.has[x[0]]; });
         else if (q.k !== 'many') rv.has = answer(rv.has, v, true);
         else {
-          a.forEach(function (x) { if (rv.has[x[0]] === undefined) rv.has[x[0]] = 0; });
+          var usual = defaults(rv);
+          a.forEach(function (x) { if (rv.has[x[0]] === undefined && usual[x[0]] !== 1) rv.has[x[0]] = 0; });
           rv.has[v] = i.checked ? 1 : 0;
-          if (!a.some(function (x) { return rv.has[x[0]] === 1; })) a.forEach(function (x) { delete rv.has[x[0]]; });
         }
       }
       draw();
