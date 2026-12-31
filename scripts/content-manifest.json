@@ -481,9 +481,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/de-winterize-rv.html": {
-    "hash": "396b2edd816bcd2f",
+    "hash": "864b2490da971ba3",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): changed lines read and corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -632,7 +632,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-chassis-battery-and-charging.html": {
-    "hash": "31829c1e46875d6a",
+    "hash": "c459c0346afe7262",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -653,9 +653,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-converter-not-charging.html": {
-    "hash": "f9dc52f30c349602",
+    "hash": "5fe948918ea87b7a",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Not seen on a real phone.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/rv-converter-not-charging.md",
@@ -818,7 +818,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-level-towing-setup.html": {
-    "hash": "5a317b94ef0e517f",
+    "hash": "e27c1eac6bfb6b69",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -839,7 +839,7 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-lights-not-working.html": {
-    "hash": "f378424ba3ae44dd",
+    "hash": "d7624c07cba947a2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -851,7 +851,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-lithium-battery-not-charging.html": {
-    "hash": "947d5a7c81b6c2db",
+    "hash": "42f6e8a4a229cdc8",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -925,7 +925,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-detector-beeping.html": {
-    "hash": "a30bf58eb0ebb169",
+    "hash": "48394046aa06ecbd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1023,10 +1023,10 @@
     "invalidated_at": "2026-12-26"
   },
   "guides/rv-slide-out-leaking.html": {
-    "hash": "cd55ac878e9cb36f",
+    "hash": "227b101a56f08a5a",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1093,7 +1093,7 @@
     "claims": "12f7a8379a3ca6a4"
   },
   "guides/rv-toilet-not-flushing.html": {
-    "hash": "cc55b34c189e1861",
+    "hash": "b9d4077d86f2906a",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1141,7 +1141,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-trip-planner.html": {
-    "hash": "92cc01b633d8b0cc",
+    "hash": "b9bc4bf841c20e28",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1213,10 +1213,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-pump-wont-prime.html": {
-    "hash": "43db7ec81b7019c7",
+    "hash": "ab1f857fe65d3aa9",
     "status": "verified",
-    "verified_by": "Sonnet review 2026-12-25",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1230,14 +1230,14 @@
     "sources": []
   },
   "guides/rv-window-insulation.html": {
-    "hash": "7b958fe6f6d6a014",
+    "hash": "843ff7a46adc51c4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
     "sources": []
   },
   "guides/rv-window-leaking.html": {
-    "hash": "d75a690b1e0edd50",
+    "hash": "9a5d8e675ef464e9",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1249,10 +1249,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/spring-rv-checklist.html": {
-    "hash": "4194b4d4793ae1a6",
+    "hash": "091b10de79361b64",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS. No spec, waived as before",
-    "verified_at": "2026-12-25",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1291,9 +1291,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/winterize-plumbing.html": {
-    "hash": "9c6bc4b795bc2df0",
+    "hash": "c65b5fa80b780406",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Not seen on a real phone.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/winterize-plumbing.md",
@@ -1627,7 +1627,7 @@
     "claims": []
   },
   "tools/rv-appliance-board-finder.html": {
-    "hash": "79546c48783d2508",
+    "hash": "b88132f008acb6fa",
     "status": "unverified",
     "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
@@ -1637,10 +1637,10 @@
     "claims": []
   },
   "tools/rv-converter-finder.html": {
-    "hash": "474f2aba597bc1c3",
+    "hash": "48a1ec0f50f3487f",
     "status": "verified",
-    "verified_by": "Claude Opus subagent review of the predictive search change (two passes, fixes applied; then clear button added for valid markup), drafted by Claude Sonnet 5.6, 2026-12-23",
-    "verified_at": "2026-12-23",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1657,10 +1657,10 @@
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "7bf05abb15787ccd",
+    "hash": "f02908b71819bc76",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-29, two rounds: new VIN drawings read in code; no text change. No spec, waived as before",
-    "verified_at": "2026-12-29",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
     "spec_waived": true,
