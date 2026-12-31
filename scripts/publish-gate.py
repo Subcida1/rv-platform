@@ -11,9 +11,10 @@ needs two comments, each starting on the comment's first line and posted from th
   T yes: "exact words", chat "name", version <commit>
   Checked: PASS, version <commit>, by "chat that checked", built by "chat that wrote it"
 
-The newest of each kind counts, so "T no: ..." or "Checked: FAIL, ..." stops it again. What landed on
-main must be line for line what was at <commit>: a later edit needs both comments again, while merging
-an untouched main into the pull request does not. After adding a missing comment, re-run the job.
+The newest of each kind counts. Any comment that starts "T no" or "Checked:" without a well-formed PASS
+stops it again. Merging <commit> into main must give exactly what landed: a later edit needs both
+comments again, while merging an untouched main into the pull request does not. After adding a missing
+comment, re-run the job.
 
 This stops honest mistakes. It is not a lock: every agent posts from the same GitHub account, so one
 that lies could write both lines.
@@ -21,7 +22,8 @@ that lies could write both lines.
 import html, json, os, pathlib, re, subprocess, sys, tempfile, time, urllib.request
 
 YES = re.compile(r'T (yes): ".+", chat "[^"]+", version ([0-9a-f]{7,40})\b')
-NO = re.compile(r'T (no):')
+NO = re.compile(r'T (?:said |says )?no\b', re.I)
+SIGNED = re.compile(r'^(?:\[[\w-]+\]\s*)?')   # posts on the board start with [name]
 CHECKED = re.compile(r'Checked: (PASS|FAIL), version ([0-9a-f]{7,40}), by "([^"]+)", built by "([^"]+)"')
 CHECKS = ('checks (browser)', 'checks (pages)', 'checks (rest)')
 
@@ -45,28 +47,24 @@ def api(path):
     return json.loads(run('gh', 'api', path).stdout)
 
 
-def change(a, b):
-    """The edit from a to b: every changed line and its surroundings, without line numbers or whole-file
-    versions, which move when main edits another part of the same file. Binary files count whole."""
-    diff = run('git', 'diff', '--binary', '--full-index', '--no-renames', '--no-ext-diff', a, b).stdout
-    parts = re.split(rb'(?m)^(?=diff --git )', diff)
-    return [p if b'\nGIT binary patch\n' in p else re.sub(rb'(?m)^(index |@@ -).*\n', lambda m: m[1], p) for p in parts]
-
-
 def read(comments, owner):
     """The newest word from T and the newest check: (yes, version), (verdict, version, by, built by)."""
     said = checked = None
     for c in sorted(comments, key=lambda c: c['created_at']):
         if (c.get('user') or {}).get('login') != owner:
             continue
-        first = (c['body'] or '').split('\n')[0].strip()
+        first = (c['body'] or '').strip().split('\n')[0].replace('*', '')
+        first = SIGNED.sub('', first).strip()
         if m := YES.match(first):
             said = m.groups()
         elif NO.match(first):
             said = ('no', '')
         elif m := CHECKED.match(first):
             checked = m.groups()
-        elif first.startswith(('Checked:', 'T yes:')):
+        elif first.lower().startswith('checked:'):
+            checked = ('FAIL', '', '', '')
+            print(f"  not in the agreed form, so counted as a FAIL: {first[:120]}")
+        elif first.lower().startswith('t yes'):
             print(f"  ignored, not in the agreed form: {first[:120]}")
     return said, checked
 
@@ -83,7 +81,7 @@ def problems(said, checked, covers):
     if not checked:
         out.append('no "Checked: PASS" comment')
     elif checked[0] == 'FAIL':
-        out.append('the newest check says FAIL')
+        out.append('the newest check is a FAIL')
     elif checked[2].strip().lower() == checked[3].strip().lower():
         out.append('it was checked by the chat that wrote it')
     elif not covers(checked[1]):
@@ -92,16 +90,13 @@ def problems(said, checked, covers):
 
 
 def covers_landing(merge, head):
-    landed = change(f'{merge}^1', merge)
-
+    """Does merging that version into main, as main was, give exactly what landed?"""
     def covers(version):
         p = subprocess.run(['git', 'rev-parse', '--verify', '--quiet', version + '^{commit}'], capture_output=True, text=True)
-        full = p.stdout.strip()
-        if p.returncode or not is_ancestor(full, head):
+        if p.returncode or not is_ancestor(p.stdout.strip(), head):
             return False
-        if git('rev-parse', f'{full}^{{tree}}') == git('rev-parse', f'{merge}^{{tree}}'):
-            return True   # the whole site is the checked version
-        return change(git('merge-base', full, f'{merge}^1'), full) == landed
+        merged = run('git', 'merge-tree', '--write-tree', f'{merge}^1', p.stdout.strip(), ok=(0, 1))
+        return merged.returncode == 0 and merged.stdout.decode().strip() == git('rev-parse', f'{merge}^{{tree}}')
     return covers
 
 
@@ -130,7 +125,7 @@ def gate(live, sha):
             print('  nothing from it is in this version')
             continue
         if not pulls:
-            bad.append(f'{name}: no pull request')
+            bad.append(f'{name}: no pull request of its own. Undo it with a pull request, then merge it the normal way')
             continue
         number, head = pulls[0]['number'], pulls[0]['head']['sha']
         if not is_ancestor(head, merge):   # a squash leaves the checked commits outside main
@@ -221,6 +216,17 @@ def landing_selftest():
             assert not late(checked), 'a picture swapped after the check'
             assert late(git('rev-parse', 'edited')), 'the swapped picture, checked'
             assert not late(git('rev-parse', 'main')), 'a version that is not in the pull request'
+            git('checkout', '-qb', 'near', 'pr~1')
+            near = commit(page=edit(5))
+            git('checkout', '-qb', 'm4', 'main')   # main edited line 2, this one line 5
+            assert covers_landing(merge('m4', 'near'), near)(near), 'two edits close together'
+            cards = [b'card\n', b'text\n'] * 20
+            git('checkout', '-qb', 'base', 'main')
+            commit(page=b''.join(cards))
+            git('checkout', '-qb', 'cards')
+            third = commit(page=edit(15, cards))
+            moved = commit(page=edit(25, cards))
+            assert not covers_landing(merge('base', 'cards'), moved)(third), 'an edit moved to another card'
             assert not late('1234567'), 'a version that does not exist'
         finally:
             os.chdir(before)
@@ -246,6 +252,12 @@ def selftest():
         ([c(yes), c(ok.replace('"Fresh"', '"main"'))], False),
         ([c(yes.replace(A, B)), c(ok)], False),
         ([c(yes), c(ok.replace(A[:9], B[:9]))], False),
+        ([c('[ares] ' + yes), c('**[duet]** ' + ok)], True),
+        ([c(yes), c(ok), c('[ares] T no, wait')], False),
+        ([c(yes), c(ok), c('**T NO:** wait')], False),
+        ([c(yes), c(ok), c('T said no')], False),
+        ([c(yes), c(ok), c('Checked: FAIL. Broken link')], False),
+        ([c(yes), c(ok), c('T noticed a typo on another page')], True),
         ([c('> ' + yes), c('Quoting: ' + ok)], False),
         ([c('T yes, push it'), c(ok)], False),
     ]
