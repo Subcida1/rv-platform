@@ -401,6 +401,10 @@
      "aff": "moisture meter"
     },
     {
+     "id": "meter",
+     "text": "Use a moisture meter if you can: around windows and vents, near slides and under sinks. Compare spots on the same wall. Metal can fool it"
+    },
+    {
      "id": "pests",
      "text": "Look for droppings, nests and chewed wires"
     },
@@ -734,6 +738,10 @@
     {
      "id": "unseen",
      "text": "Write down anything you could not test, and price it as if it does not work"
+    },
+    {
+     "id": "proinsp",
+     "text": "For a costly RV, pay an independent inspector the seller did not pick, before you hand over money"
     },
     {
      "id": "written",

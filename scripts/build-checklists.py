@@ -172,11 +172,11 @@ PAGE_SCRIPTS = ('<script src="assets/js/rvpics.js"></script>\n<script src="asset
                 '<script src="assets/js/checklist.js"></script>')
 
 HUB = [("Travel days", [("leaving", "Leaving camp", "Secure, unhook, hitch and check"), ("arriving", "Arriving at camp", "Level, chock and hook up"), ("boondocking", "Boondocking", "Water, power and waste with no hookups")]),
-       ("By season", [("spring", "Spring", "Wake it up after storage"), ("summer", "Summer", "Heat, power, tires and pets"), ("winterize", "Winterize", "Drain and protect before a freeze"), ("cold-living", "Living in the cold", "Stay warm and unfrozen while you use it")]),
+       ("Weather and seasons", [("spring", "Spring", "Wake it up after storage"), ("summer", "Summer", "Heat, power, tires and pets"), ("winterize", "Winterize", "Drain and protect before a freeze"), ("cold-living", "Living in the cold", "Stay warm and unfrozen while you use it")]),
        ("Upkeep", [("monthly", "Monthly", "Alarms, battery, outlets"), ("quarterly", "Every three months", "Seals, locks and moving parts"), ("yearly", "Yearly", "Roof, propane, tires and bearings"), ("storage", "Storage", "Put it away and bring it back")]),
        ("Buying", [("inspection", "Used RV inspection", "Check it before you pay"), ("delivery", "New RV walkthrough", "Make the dealer show everything")]),
        ("Skoolies and converted buses", [("bus", "Converted bus", "Driving, buying, building, upkeep and campsites")]),
-       ("When things go wrong", [("roadside", "Roadside", "Kit, flat tires and breakdowns"), ("emergency", "Get out fast", "Storm, flood and wildfire")])]
+       ("When things go wrong", [("roadside", "Roadside", "Kit, flat tires and breakdowns"), ("emergency", "Emergency prep", "Go bag, storm, flood and wildfire")])]
 
 HUB_SCRIPT = """<script>(function(){
 var m=new Date().getMonth(),n=m>=2&&m<=4?['spring','Right now: spring','Wake up your RV','Check it over before the first trip.']:m>=5&&m<=7?['summer','Right now: summer','Beat the heat','Cooling, power, tires and pets.']:null;
