@@ -86,8 +86,21 @@
   /* Answer the questions in any order, and land on a result. No answer at all asks the
    * first question, which is the one that splits the whole job in two. PURE: no DOM, so
    * the test drives it directly and the running echo can call it too. */
+  /* Tankless has no storage tank, so there is no sacrificial rod to fit. No rod part numbers
+   * are ever shown here. Maintenance is descaling: Suburban's own On Demand manual (ST-42 / ST-60,
+   * PDF checked 200 and text-read 2026-12-31) says to drain and flush the heat exchanger with an
+   * approved descaling solution once a year and never mentions an anode rod. */
+  var TANKLESS = {
+    parts: [],
+    sources: [
+      { title: 'Suburban On Demand operation and maintenance manual (ST-42, ST-60)',
+        url: 'https://library.suburbanrv.com/wp-content/uploads/2024/04/206212-1_ODWH-ST42-60-User-Manual-RNew-04-16-2024.pdf' }
+    ]
+  };
+
   function identify(answers) {
     var a = answers || {};
+    if (!a.brand && a.tank === 'tankless') return { result: 'tankless', tank: 'tankless' };
     if (!a.brand) return { ask: 'brand' };
     if (a.brand === 'suburban') return { result: 'rod', tank: 'suburban' };
     if (a.brand === 'aluminum') return { result: 'none', tank: 'aluminum' };
@@ -103,6 +116,7 @@
   function echoLine(answers) {
     var out = identify(answers);
     if (out.ask) return '';
+    if (out.result === 'tankless') return 'This is a tankless water heater: it takes no anode rod.';
     if (out.result === 'rod') return 'This looks like a Suburban tank: it takes an anode rod.';
     if (out.result === 'none') return 'This looks like an Atwood or Dometic tank: it takes no anode rod.';
     return 'The fitting is the tell, and these answers do not settle it yet.';
@@ -112,6 +126,7 @@
    * stays visible above the live one instead of vanishing. */
   function readback(answers) {
     var parts = [];
+    if (answers.tank === 'tankless') parts.push('Water heater: Tankless');
     if (answers.brand) parts.push('Name on the heater: ' + labelFor('brand', answers.brand));
     if (answers.fitting) parts.push('Drain fitting: ' + labelFor('fitting', answers.fitting));
     if (!parts.length) return '';
@@ -203,9 +218,21 @@
       sourceLine('aluminum') + '</details>';
   }
 
+  function renderTankless() {
+    var s = TANKLESS.sources[0];
+    return '<div class="w-total"><span>Your water heater takes</span><b>No anode rod</b>' +
+      '<small>A tankless (on-demand) water heater heats water as it flows through and has no storage tank for a sacrificial rod to protect.</small></div>' +
+      '<div class="v-row"><div class="v-dot"></div><div class="v-txt"><b>Nothing to buy here</b><span>No tank anode rod and no drain plug rod swap. Do not add an aftermarket anode device</span></div><div class="v-val">None</div></div>' +
+      '<div class="v-row"><div class="v-dot"></div><div class="v-txt"><b>What it wants instead</b><span>Descale the heat exchanger on the maker\'s schedule. Suburban\'s on-demand manual calls for draining and flushing it with an approved descaling solution once a year</span></div><div class="v-val">Flush</div></div>' +
+      '<p class="w-disclaimer">Your My RV profile supplies the tankless pick. Follow the manual for your own heater brand for its descaling interval and cleaner.</p>' +
+      '<p class="note-sm">Source: <a class="link" href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>. It gives the annual descaling step and has no anode rod procedure.</p>' +
+      '<p class="tool-save"><button class="btn btn-secondary" type="button" data-ar-reset="tank">My heater has a tank</button></p>';
+  }
+
   function render(outcome) {
     var o = outcome || {};
     if (o.ask) return renderQuestion(o.ask);
+    if (o.result === 'tankless') return renderTankless();
     if (o.result === 'rod') return renderRod();
     if (o.result === 'none') return renderNone();
     return renderUnclear();
@@ -233,10 +260,12 @@
    * of a live question, so the read-back stays editable rather than looking finished. */
   function doneBlock(answers) {
     var keys = [];
+    if (answers.tank) keys.push('tank');
     if (answers.brand) keys.push('brand');
     if (answers.fitting) keys.push('fitting');
     var btns = keys.map(function (k) {
-      return '<button class="btn btn-secondary btn-sm" type="button" data-ar-reset="' + esc(k) + '">Change: ' + esc(k === 'brand' ? 'name on the heater' : 'drain fitting') + '</button>';
+      var label = k === 'tank' ? 'water heater type' : (k === 'brand' ? 'name on the heater' : 'drain fitting');
+      return '<button class="btn btn-secondary btn-sm" type="button" data-ar-reset="' + esc(k) + '">Change: ' + esc(label) + '</button>';
     }).join(' ');
     return '<div class="panel panel-24"><h2 class="form-legend">That is everything I need</h2>' +
       '<p class="note-sm mb-10">Change a pick below and the answer updates.</p>' +
@@ -262,30 +291,55 @@
       if (!formHost || !outHost) return;
       var answers = {};
       var hosts = { form: formHost, out: outHost };
+      var myrvHandle = null;
       draw(hosts, answers);
-      formHost.addEventListener('click', function (e) {
+      function onFormClick(e) {
         var t = e.target;
         var reset = t.closest ? t.closest('[data-ar-reset]') : null;
         if (reset) {
           delete answers[reset.getAttribute('data-ar-reset')];
           draw(hosts, answers);
+          if (myrvHandle) myrvHandle.markManual();
           return;
         }
         var btn = t.closest ? t.closest('[data-ar]') : null;
         if (!btn) return;
         answers[btn.getAttribute('data-ar')] = btn.getAttribute('data-ar-value');
+        if (btn.getAttribute('data-ar') === 'brand' || btn.getAttribute('data-ar') === 'fitting') delete answers.tank;
         var done = !draw(hosts, answers).ask;
+        if (myrvHandle) myrvHandle.markManual();
         if (done && window.RV && window.RV.track) window.RV.track('tool_result', { tool: 'rv-anode-rod', page: location.pathname });
+      }
+      formHost.addEventListener('click', onFormClick);
+      /* "My heater has a tank" sits in the answer panel so phone readers do not have to
+         scroll back up to the form column to undo a profile pick. */
+      outHost.addEventListener('click', function (e) {
+        var reset = e.target.closest ? e.target.closest('[data-ar-reset]') : null;
+        if (!reset) return;
+        delete answers[reset.getAttribute('data-ar-reset')];
+        draw(hosts, answers);
+        if (myrvHandle) myrvHandle.markManual();
       });
+      if (window.RVToolMyRV && window.RVToolMyRV.attach) {
+        var mountBefore = formHost.parentNode && formHost.parentNode.classList && formHost.parentNode.classList.contains('wc-layout') ? formHost.parentNode : formHost;
+        myrvHandle = window.RVToolMyRV.attach({
+          kind: 'anode',
+          before: mountBefore,
+          onApply: function (auto) {
+            answers = auto === 'tankless' ? { tank: 'tankless' } : {};
+            draw(hosts, answers);
+          }
+        });
+      }
     });
   }
 
   if (typeof module !== 'undefined' && module.exports) {
     module.exports = {
-      TANKS: TANKS, QUESTIONS: QUESTIONS,
+      TANKS: TANKS, TANKLESS: TANKLESS, QUESTIONS: QUESTIONS,
       identify: identify, render: render, run: run,
       echoLine: echoLine, readback: readback, draw: draw,
-      renderQuestion: renderQuestion, idleBlock: idleBlock
+      renderQuestion: renderQuestion, renderTankless: renderTankless, idleBlock: idleBlock
     };
   }
 })();

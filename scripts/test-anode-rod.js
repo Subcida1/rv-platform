@@ -163,5 +163,15 @@ if (fs.existsSync(PAGE)) {
         !aluMention || !/233514|233516/.test(aluMention[0]));
 }
 
+// My RV tankless prefill outcome: a real "no rod" answer, never a tank-rod number.
+check('tankless answer identifies without a brand', T.identify({ tank: 'tankless' }).result === 'tankless');
+check('an explicit heater brand beats the tankless prefill', T.identify({ tank: 'tankless', brand: 'suburban' }).result === 'rod');
+const tlHtml = T.render(T.identify({ tank: 'tankless' }));
+check('tankless render says no anode rod and prints no Suburban part numbers',
+      /No anode rod/.test(tlHtml) && !/233514|233516/.test(tlHtml));
+check('tankless render links the maker on-demand manual and offers a way back to tank answers',
+      tlHtml.indexOf(T.TANKLESS.sources[0].url) > -1 && /data-ar-reset="tank"/.test(tlHtml));
+check('tankless answer track names no part', T.TANKLESS.parts.length === 0);
+
 console.log(failed ? '\n' + failed + ' failure(s)' : '\nAnode rod finder: all checks passed');
 process.exit(failed ? 1 : 0);

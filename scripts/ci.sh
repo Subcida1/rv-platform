@@ -44,7 +44,7 @@ run_step() {                    # run_step <scope|always> <label> <command...>
   # Anything not named here lands in "rest", so a new step can never fall between slices.
   local shard=rest
   case "$*" in
-    *check-a11y*|*check-link-visibility*|*check-alignment*|*check-heading-space*|*check-word-spacing*|*test-tool-seasons-bars*) shard=browser ;;
+    *check-a11y*|*check-link-visibility*|*check-alignment*|*check-heading-space*|*check-word-spacing*|*test-tool-seasons-bars*|*test-tool-myrv-cards*) shard=browser ;;
     *scripts/verify.py*|*vnu-jar*|*html-validate*|*build-coords*|*build-places*|csscheck) shard=pages ;;
   esac
   [ -n "${CI_SHARD:-}" ] && [ "$CI_SHARD" != "$shard" ] && return
@@ -328,6 +328,8 @@ step_nocss "shore power load check"                  node scripts/test-power-loa
 # percent, or dropping the list's write into the daily watt-hours box, each fails
 # and names the case.
 step_nocss "solar sizing calculator"                 node scripts/test-solar-sizing.js
+step_nocss "My RV prefill plan rules"                  node scripts/test-tool-myrv.js
+step_own "My RV prefill and tools hub cards (browser)" node scripts/test-tool-myrv-cards.mjs
 step_own "tool season buttons and bottom answer bars (browser)" node scripts/test-tool-seasons-bars.mjs
 step_own "accessibility (axe)"                    node scripts/check-a11y.mjs
 # THE LINK-VISIBILITY RULE. T, 2026-10-14, reading the weight calculator: "We have a link in the

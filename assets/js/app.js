@@ -81,6 +81,15 @@
     var LOADS = [['Air conditioner', 1250, 2500, true], ['Microwave', 1200, 1200, true], ['Coffee maker', 1200, 1200],
       ['Water heater', 1400, 1400], ['Space heater', 1500, 1500], ['Hair dryer', 1500, 1500]];
     var catNames = { power: 'Power', road: 'Road and towing', part: 'Parts & water' };
+    /* Full card descriptions live in the static HTML cards for crawlers and no-JS readers.
+       Copy them onto the matching tiles here so "Show what each tool does" expands those
+       tiles in place instead of unhiding a second, duplicate grid lower on the page. */
+    var copyBySlug = {};
+    $$('.t-grid .t-card', full).forEach(function (card) {
+      var key = (card.getAttribute('href') || '').split('/').pop();
+      var copy = $('.t-copy', card);
+      if (key && copy) copyBySlug[key] = copy.innerHTML;
+    });
     function hero(cls, slug2, icn, eyebrow, title, pitch, cta) {
       return '<a class="desk-hero ' + cls + '" href="/tools/' + slug2 + '"><span class="desk-ic">' + icon(icn) + '</span>' +
         '<span class="desk-hero-in"><small>' + eyebrow + '</small><b>' + title + '</b><span class="desk-hero-p">' + pitch + '</span></span>' +
@@ -112,7 +121,7 @@
         return '<button type="button" data-cat="' + c[0] + '" aria-pressed="' + (i === 0) + '">' + c[1] + '</button>';
       }).join('') + '</div></div>' +
       '<div class="desk-all">' + TOOLS.map(function (t) {
-        return '<a href="/tools/' + t[0] + '" data-cat="' + t[1] + '"><span class="desk-ic">' + icon(t[4]) + '</span><span class="desk-all-txt"><b>' + t[2] + '</b><small>' + t[3] + '</small></span><span class="desk-tag">' + (t[0] === 'rv-recall-lookup' ? 'Safety' : catNames[t[1]]) + '</span></a>';
+        return '<a href="/tools/' + t[0] + '" data-cat="' + t[1] + '"><span class="desk-ic">' + icon(t[4]) + '</span><span class="desk-all-txt"><b>' + t[2] + '</b><small>' + t[3] + '</small><span class="desk-all-copy">' + (copyBySlug[t[0]] || '') + '</span></span><span class="desk-tag">' + (t[0] === 'rv-recall-lookup' ? 'Safety' : catNames[t[1]]) + '</span></a>';
       }).join('') + '<a class="desk-all-next" href="/guides/"><span class="desk-all-txt"><b>Need the how-to steps?</b><small>Every guide, grouped by system</small></span><span class="desk-next-go">Browse guides &rarr;</span></a></div><p class="desk-none" hidden>No tool matches that. Try a part name, like "valve".</p>' +
       '<div class="desk-more-row"><button type="button" class="desk-more" aria-expanded="false">Show what each tool does</button></div></div>');
 
@@ -178,7 +187,7 @@
     });
     var more = $('.desk-more', home);
     function showAll(open) {
-      full.classList.toggle('desk-folded', !open);
+      $('.desk-all', home).classList.toggle('is-open', open);
       more.setAttribute('aria-expanded', String(open));
       more.textContent = open ? 'Hide the descriptions' : 'Show what each tool does';
     }
@@ -203,10 +212,16 @@
       answer();
     });
     document.documentElement.classList.add('has-desk');
+    full.classList.add('desk-folded');
     main.insertBefore(home, main.firstChild);
-    // A link to one card (/tools/#tool-fuel-cost) still lands on it.
-    showAll(/^#tool-/.test(location.hash));
-    if (/^#tool-/.test(location.hash)) $(location.hash, main) && $(location.hash, main).scrollIntoView();
+    // A link to one card (/tools/#tool-fuel-cost) still lands on that card up top.
+    if (/^#tool-/.test(location.hash)) {
+      var targetSlug = location.hash.slice(6), hit = null;
+      $$('.desk-all a', home).forEach(function (a) {
+        if ((a.getAttribute('href') || '').split('/').pop() === targetSlug) hit = a;
+      });
+      if (hit) hit.scrollIntoView();
+    }
     answer();
   }
 
