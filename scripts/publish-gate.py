@@ -11,10 +11,10 @@ needs two comments, each starting on the comment's first line and posted from th
   T yes: "exact words", chat "name", version <commit>
   Checked: PASS, version <commit>, by "chat that checked", built by "chat that wrote it"
 
-The newest of each kind counts. Any comment that starts "T no" or "Checked:" without a well-formed PASS
-stops it again. Merging <commit> into main must give exactly what landed: a later edit needs both
-comments again, while merging an untouched main into the pull request does not. After adding a missing
-comment, re-run the job.
+The newest of each kind counts. A comment that starts "T no", "T said", "T wait" or the like, or
+"Checked" without a well-formed PASS, stops it again; posting the right comment after it clears that.
+Merging <commit> into main must give exactly what landed: a later edit needs both comments again, while
+merging an untouched main into the pull request does not. After adding a missing comment, re-run the job.
 
 This stops honest mistakes. It is not a lock: every agent posts from the same GitHub account, so one
 that lies could write both lines.
@@ -22,8 +22,8 @@ that lies could write both lines.
 import html, json, os, pathlib, re, subprocess, sys, tempfile, time, urllib.request
 
 YES = re.compile(r'T (yes): ".+", chat "[^"]+", version ([0-9a-f]{7,40})\b')
-NO = re.compile(r'T (?:said |says )?no\b', re.I)
-SIGNED = re.compile(r'^(?:\[[\w-]+\]\s*)?')   # posts on the board start with [name]
+NO = re.compile(r'T\b[\s:,]*(?:no|said|says|stop|wait|hold)\b', re.I)
+LEAD = re.compile(r'^(?:\[[\w-]+\]|[\s#_`-])+')   # [name], as posts on the board start, or a heading or list mark
 CHECKED = re.compile(r'Checked: (PASS|FAIL), version ([0-9a-f]{7,40}), by "([^"]+)", built by "([^"]+)"')
 CHECKS = ('checks (browser)', 'checks (pages)', 'checks (rest)')
 
@@ -54,14 +54,14 @@ def read(comments, owner):
         if (c.get('user') or {}).get('login') != owner:
             continue
         first = (c['body'] or '').strip().split('\n')[0].replace('*', '')
-        first = SIGNED.sub('', first).strip()
+        first = LEAD.sub('', first).strip()
         if m := YES.match(first):
             said = m.groups()
         elif NO.match(first):
             said = ('no', '')
         elif m := CHECKED.match(first):
             checked = m.groups()
-        elif first.lower().startswith('checked:'):
+        elif re.match(r'checked\b', first, re.I):
             checked = ('FAIL', '', '', '')
             print(f"  not in the agreed form, so counted as a FAIL: {first[:120]}")
         elif first.lower().startswith('t yes'):
@@ -233,6 +233,9 @@ def landing_selftest():
 
 
 def selftest():
+    for name in [n for n in os.environ if n.startswith('GIT_')]:
+        del os.environ[name]   # a hook sets these, and they would point the tests at the real repository
+
     def c(body, who='o', at=[0]):
         at[0] += 1
         return {'body': body, 'user': {'login': who}, 'created_at': f'{at[0]:04}'}
@@ -257,6 +260,10 @@ def selftest():
         ([c(yes), c(ok), c('**T NO:** wait')], False),
         ([c(yes), c(ok), c('T said no')], False),
         ([c(yes), c(ok), c('Checked: FAIL. Broken link')], False),
+        *[([c(yes), c(ok), c(stop)], False) for stop in (
+            '## Checked: FAIL', '- Checked: FAIL', 'Checked FAIL', '`Checked: FAIL`', 'T: no', 'T said "no"',
+            'T says stop', '[ares] - T wait', '\n\n### [duet] T hold')],
+        ([c(yes), c(ok), c('Checked FAIL'), c('T: no'), c(yes), c(ok)], True),
         ([c(yes), c(ok), c('T noticed a typo on another page')], True),
         ([c('> ' + yes), c('Quoting: ' + ok)], False),
         ([c('T yes, push it'), c(ok)], False),
