@@ -5,8 +5,14 @@ name: Deploy to Pages
 # POST /pages/builds errored too. The site is prebuilt static HTML committed to the repo, so
 # there is nothing to compile here - this just publishes the tree.
 
-# A push publishes only after the `checks` workflow passes on it. workflow_dispatch is the
-# manual override.
+# A push publishes only after the `checks` workflow passes on it and scripts/publish-gate.py finds,
+# on every pull request since the live version, T's yes and a passing check by a chat that did not
+# write it. That replaces the Approve tap (T, 2026-12-31: "I'm not doing that anymore, and we need
+# to get it verified"). A stopped publish leaves the live site as it was: add the missing comment and
+# re-run the job. workflow_dispatch goes through the same gate.
+#
+# The github-pages environment must allow deployments from `main` only. Without that, a workflow on
+# any branch could name the environment and publish around this file.
 on:
   workflow_run:
     workflows: [checks]
@@ -16,8 +22,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 # One deploy at a time; queue a newer one rather than cancelling a running deploy, so a push
 # mid-deploy still lands.
@@ -25,15 +29,50 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+env:
+  SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+
 jobs:
-  deploy:
+  gate:
     if: >-
       github.event_name == 'workflow_dispatch' ||
       (github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.event == 'push')
     runs-on: ubuntu-latest
-    env:
-      SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+    permissions:
+      contents: read
+      checks: read
+      issues: read
+      pull-requests: read
+    outputs:
+      live: ${{ steps.live.outputs.live }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.SHA }}
+          fetch-depth: 0
+
+      # Asks GitHub's own server, as the last deploy step does.
+      - name: Which version is live
+        id: live
+        run: |
+          set -euo pipefail
+          live=$(curl -sf --retry 5 --retry-all-errors --resolve originrv.com:443:185.199.108.153 "https://originrv.com/version.txt?$GITHUB_RUN_ID")
+          echo "live=$live" | tee -a "$GITHUB_OUTPUT"
+
+      - name: T said yes and a fresh check passed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIVE: ${{ steps.live.outputs.live }}
+        run: python3 scripts/publish-gate.py gate "$LIVE" "$SHA"
+
+  deploy:
+    needs: gate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -122,3 +161,16 @@ jobs:
           done
           echo "GitHub serves '$got', Cloudflare was sent $SHA"
           exit 1
+
+  look:
+    needs: [gate, deploy]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.SHA }}
+          fetch-depth: 0
+      - name: The pages that changed open on the live site
+        env:
+          LIVE: ${{ needs.gate.outputs.live }}
+        run: python3 scripts/publish-gate.py live "$LIVE" "$SHA"

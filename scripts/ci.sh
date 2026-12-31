@@ -92,6 +92,8 @@ trap sweep_profiles EXIT INT TERM
 step_always "review dates: machine-only commits do not move them" \
                                                python3 scripts/test-pagedates.py
 step_always "ci cache: reruns whatever changed" python3 scripts/test-ci-cache.py
+step_always "publish gate: no yes, no fresh check or a later edit stops a publish" \
+                                               python3 scripts/publish-gate.py --selftest
 step_always "profile sweep: reaps leftovers, spares live runs" \
                                                node scripts/test-chrome-profile.mjs
 
