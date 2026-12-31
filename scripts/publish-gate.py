@@ -6,8 +6,8 @@
   publish-gate.py --selftest
 
 LIVE is the version visitors have now, SHA the one waiting. On every pull request merged between them,
-the two newest comments from the owner's account must be these, in either order. The first line has to
-match exactly; details can follow under it. Inside the words, write any quote marks as '.
+the two newest comments from the owner's account must be these, in either order (reviews and notes on
+single lines count as comments). The first line has to match exactly; details can follow under it. Inside the words, write any quote marks as '.
 
   T yes: "exact words", chat "name", version <commit>
   Checked: PASS, version <commit>, by "chat that checked", built by "chat that wrote it"
@@ -71,6 +71,21 @@ def problems(comments, owner, covers):
     return out
 
 
+def everything_said(repo, number):
+    """Comments, reviews and notes on single lines: GitHub keeps the three apart."""
+    said = []
+    for later, path in enumerate(('issues/{}/comments', 'pulls/{}/reviews', 'pulls/{}/comments')):
+        page = 1
+        while True:
+            got = api(f'repos/{repo}/{path.format(number)}?per_page=100&page={page}')
+            # In the same second, a review or a line note counts as the later one.
+            said += [{**c, 'created_at': c.get('created_at') or c.get('submitted_at') or '', 'id': (later, c['id'])} for c in got]
+            if len(got) < 100:
+                break
+            page += 1
+    return said
+
+
 def covers_landing(merge, head):
     """Does merging that version into main, as main was, give exactly what landed?"""
     def covers(version):
@@ -112,13 +127,7 @@ def gate(live, sha):
         number, head = pulls[0]['number'], pulls[0]['head']['sha']
         if not is_ancestor(head, merge):   # a squash leaves the checked commits outside main
             git('fetch', '--quiet', 'origin', f'refs/pull/{number}/head')
-        comments, page = [], 1
-        while True:
-            got = api(f'repos/{repo}/issues/{number}/comments?per_page=100&page={page}')
-            comments += got
-            if len(got) < 100:
-                break
-            page += 1
+        comments = everything_said(repo, number)
         why = problems(comments, owner, covers_landing(merge, head))
         print('  ' + ('; '.join(why) or 'T said yes and a fresh check passed'))
         bad += [f'{name}: {w}' for w in why]
@@ -213,6 +222,25 @@ def landing_selftest():
             os.chdir(before)
 
 
+def reviews_selftest():
+    """A stop left as a review, or past the first page of comments, is still the newest word."""
+    global api
+    real, owner = api, {'login': 'o'}
+    def fake(path):
+        kind, page = path.split('?')[0].rsplit('/', 1)[-1], int(path.rsplit('=', 1)[1])
+        if kind == 'reviews':
+            return [{'id': 1, 'user': owner, 'body': 'stop', 'submitted_at': '2'}]
+        if 'pulls/' in path:
+            return []
+        return [{'id': page * 1000 + i, 'user': owner, 'body': 'x', 'created_at': '1'} for i in range(100 if page == 1 else 3)]
+    api = fake
+    try:
+        said = everything_said('o/r', 5)
+    finally:
+        api = real
+    assert len(said) == 104 and max(said, key=lambda c: (c['created_at'], c['id']))['body'] == 'stop'
+
+
 def selftest():
     for name in [n for n in os.environ if n.startswith('GIT_')]:
         del os.environ[name]   # a hook sets these, and they would point the tests at the real repository
@@ -245,6 +273,7 @@ def selftest():
                                                f'T yes: "Push 61?" T said "no", chat "Main", version {A}')],
     ]
     landing_selftest()
+    reviews_selftest()
     wrong = [i for i, (cs, want) in enumerate(cases) if (not problems(cs, 'o', A.startswith)) != want]
     if wrong:
         raise SystemExit(f'publish-gate selftest: wrong answer on cases {wrong}')
