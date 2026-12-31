@@ -17,9 +17,9 @@
     "claims": []
   },
   "checklists/arriving.html": {
-    "hash": "5bf1b1fd5fd46acf",
+    "hash": "ae65b1f1264aa94b",
     "status": "verified",
-    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Where your owner's manual says something different, follow the manual.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/arriving.json with build-checklists.py, then shell and stamps re-run. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -27,9 +27,9 @@
     "claims": []
   },
   "checklists/boondocking.html": {
-    "hash": "04bc4a700584628e",
+    "hash": "836f0923c22c03c2",
     "status": "verified",
-    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Follow your owner's manual wherever it differs from this list.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/boondocking.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -54,9 +54,9 @@
     "claims": []
   },
   "checklists/delivery.html": {
-    "hash": "af277ac56ee3450b",
+    "hash": "34d462417e92da4d",
     "status": "verified",
-    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Your owner's manual comes first wherever it differs from this list.' Review round 1 flagged the first draft (manufacturer's instructions is a broader source than the owner's manual); fixed to the owner's manual and re-reviewed. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/delivery.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed in the final round.",
+    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -94,9 +94,9 @@
     "claims": []
   },
   "checklists/leaving.html": {
-    "hash": "0d6b12cad6d13ca8",
+    "hash": "dcfc7f68f77ff006",
     "status": "verified",
-    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Where this list and your owner's manual don't match, go with the manual.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/leaving.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
+    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -114,9 +114,9 @@
     "claims": []
   },
   "checklists/quarterly.html": {
-    "hash": "5bc4dcc2c9bd7e1f",
+    "hash": "72200e43cd96a313",
     "status": "verified",
-    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'If your owner's manual differs from this list, go by the manual.' Review round 1 flagged the first draft (maker's specs does not cover the manual's procedures); fixed and re-reviewed. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/quarterly.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed in the final round.",
+    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -174,9 +174,9 @@
     "claims": []
   },
   "checklists/yearly.html": {
-    "hash": "608c8137bfcc416b",
+    "hash": "74fdf8a339cf5190",
     "status": "verified",
-    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Where your owner's manual and this list disagree, the manual is the one to follow.' Review round 1 flagged 'maker's manual' (could mean a component maker); fixed to your owner's manual and re-reviewed. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/yearly.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed in the final round.",
+    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
