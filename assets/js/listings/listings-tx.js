@@ -701,24 +701,6 @@ window.RV_LISTINGS_TX = [
    "houston"
   ],  "region": "Houston, Texas and surrounding areas",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-045f219a79"
  },
- {  "n": "Cutting Edge RV Service",  "c": "Baytown",  "p": "281-576-0044",  "u": "https://cuttingedgervservice.com/",  "t": "both",  "e": false,  "r": false,  "d": "Cutting Edge RV Service is based at 12535 Interstate 10 East in Baytown and runs mobile repair vans stocked with RV parts alongside its shop. Mobile service reaches Wallisville, Anahuac, Liberty, Dayton, Crosby, Baytown, Cove and Mont Belvieu. Vans carry air conditioners, water heaters, refrigerators, microwaves, furnaces, leveling systems, slide-out motors and tanks.",  "g": [
-   "RV repair",
-   "mobile RV repair",
-   "air conditioning",
-   "water heaters",
-   "leveling systems",
-   "roof caulking"
-  ],  "base": "baytown",  "areas": [
-   "wallisville",
-   "anahuac",
-   "liberty",
-   "dayton",
-   "crosby",
-   "baytown",
-   "cove",
-   "mont belvieu"
-  ],  "region": "East Houston",  "spec": "Closing for good on December 31, 2026.",  "reg": "gulf-coast",  "seen": "Dec 2026",  "id": "biz-e28c96e4a9"
- },
  {  "n": "Homeaway Camping",  "c": "Brookshire",  "p": "(832) 859-9850",  "u": "https://www.homeawaycamping.com/",  "t": "mobile",  "e": false,  "r": false,  "d": "Homeaway Camping is a mobile RV repair service working out of the Brookshire and Katy area west of Houston. Certified technician Phillip Williams holds NRVTA Level 1 and RVTAA certifications plus Lippert factory training. The site lists roof inspection and sealing, awnings and slide-outs, HVAC, propane and water heater service, tank sanitation, battery, converter and generator maintenance, electrical, brakes and appliances.",  "g": [
    "RV repair",
    "mobile RV repair",
