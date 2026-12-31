@@ -10,7 +10,7 @@
   "One missed step can wreck the RV or hurt someone on the road.",
   "Do the final walkaround yourself, every time, and do not let anyone rush it."
  ],
- "after": "Your owner's manual wins where it differs. At the next site, use the <a href=\"checklists/arriving\">campsite setup checklist</a>. Something not working? <a href=\"/directory/\">Find an RV technician</a>.",
+ "after": "Where this list and your owner's manual don't match, go with the manual. At the next site, use the <a href=\"checklists/arriving\">campsite setup checklist</a>. Something not working? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
    "key": "route",
@@ -165,7 +165,7 @@
     },
     {
      "id": "toiletx",
-     "text": "Close the toilet valve or cover and empty the liquid bottle",
+     "text": "Composting toilet: close the valve or cover and empty the liquid bottle",
      "when": [
       "composting"
      ]
@@ -309,7 +309,7 @@
      "id": "toppers",
      "text": "Check the slide toppers",
      "when": [
-      "slides+awning"
+      "toppers"
      ]
     },
     {

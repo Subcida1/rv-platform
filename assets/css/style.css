@@ -1786,7 +1786,8 @@ footer a:hover{color:var(--text-inv)}
      rule placed earlier in this block has equal specificity and loses to it, so About
      and Contact stayed visible at 390px, the strip ran 509px wide against a 390px
      viewport, and the day/night icon was pushed off the right edge. Order is the whole
-     fix: the hide comes after the show. */
+     fix: the hide comes after the show.
+     My RV sits in the same group, so this rule hides it on a phone too; the burger menu carries it. */
   .util-r a{display:none}
   /* The switch gets the same treatment as the links it sits among: 44px tall, and side
      padding so the icon is not a 14px sliver on a 360px row. It is a button, so the
@@ -3425,6 +3426,15 @@ figure:has(svg[role="img"]){overflow-x:auto;overflow-y:hidden}
    text spilling out and its border wrapping per line. Caught by T from a screenshot,
    and by measuring the element rather than by reading the markup. */
 .man-pinned{display:block;padding-top:22px;padding-bottom:22px;padding-left:22px;padding-right:22px;border-color:var(--tint-edge);border-left:4px solid var(--brand);background:var(--tint-bg)}
+.guide-features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch;margin-bottom:22px}
+.guide-features>.card{display:flex;flex-direction:column;margin:0;height:100%}
+.guide-latest{background:var(--surface)}
+.guide-latest-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px;height:26px;margin:0}
+.guide-features>.card>.man-pinned-tag{display:flex;align-items:center;height:26px;margin:0}
+.guide-latest-badge{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--brand);color:var(--text-inv);font-size:var(--fs-xs);font-weight:800;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.guide-latest-date{font-size:var(--fs-sm);color:var(--text-2);font-weight:600;white-space:nowrap}
+.guide-features>.card .guide-go{margin-top:auto;padding-top:12px}
+@media (max-width:820px){.guide-features{grid-template-columns:minmax(0,1fr)}}
 /* 12px: it is uppercase and letter-spaced, which costs it legibility, so it sat
    under the audit's 12px floor on guides/index.html and manuals/index.html. */
 .man-pinned-tag{font-size: var(--fs-xs);font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--tint-ink)}

@@ -88,8 +88,8 @@
     return days;
   }
 
-  function upkeep(ty, has) {
-    var on = G.tokens({ ty: ty, has: has }), out = { core: [], more: [] };
+  function upkeep(ty, has, car) {
+    var on = G.tokens(Object.assign({}, car, { ty: ty, has: has })), out = { core: [], more: [] };
     if (ty === 'toy-hauler-fifth') on.fw = 1;
     D.lists.forEach(function (list) {
       var core = [], more = [];
@@ -456,6 +456,7 @@
     var model = next.md && modelOf(next);
     if (moved && model && model[5]) next = amend(next, { alt: model[5] });
     delete next.n;
+    if (!rv) next = withEarly(next);
     var asSecond = function () {
       if (rv.n !== 2) next.n = 2;
       if (put({ rv: next, done: {}, own: null }, mine())) arrive();
@@ -483,6 +484,11 @@
     b.textContent = 'Save as my second RV';
     b.onclick = function () { if (fresh()) asSecond(); };
     $('my-ask').querySelector('p:last-child').appendChild(b);
+  }
+  /* equipment answered on a checklist before there was a saved RV */
+  function withEarly(car) {
+    var has = G.under(car.has, G.cleanHas(store.get('myrv-has')));
+    return Object.keys(has).length ? Object.assign({}, car, { has: has }) : car;
   }
   function arrive() {
     showHome();
@@ -729,36 +735,88 @@
     $('my-plan2').onchange = function () { document.querySelector('[data-plan]').disabled = !this.value; };
   }
 
-  /* what was said about one group of equipment, and what was not */
-  function summary(s) {
-    var on = G.typeWords(rv.ty), mine = rv.has || {}, have = [], open = [];
-    s.qs.forEach(function (q) {
-      var a = q.o.filter(function (o) { return mine[o[0]] === 1 || (G.fit(on, q.when) !== 0 && G.fit(on, o[2]) !== 0); });
-      if (!a.length) return;
-      var yes = a.filter(function (o) { return mine[o[0]] === 1; });
-      if (!yes.length && !a.every(function (o) { return mine[o[0]] === 0; })) { open.push(q.id === 'propane' ? 'propane' : q.q.toLowerCase()); return; }
-      if (q.id === 'propane') have.push(yes.length ? 'propane' : 'no propane');
-      else yes.forEach(function (o) {
-        have.push(o[0] === 'notoilet' ? 'no toilet' : o[0] === 'noheater' ? 'no water heater'
-          : G.SAYS[o[0]].replace(/^an? /, ''));
-      });
-    });
-    var text = have.join(', ');
-    return { have: text.charAt(0).toUpperCase() + text.slice(1), open: open };
-  }
+  /* ---------------- equipment: what this RV has, changed right here ---------------- */
+
+  /* kept in view without opening the full list */
+  var COMMON = 'propane ac awning steps slides toppers solar generator'.split(' ');
+  function cap(id) { var t = G.SAYS[id].replace(/^an? /, ''); return t.charAt(0).toUpperCase() + t.slice(1); }
   function equipmentHtml() {
-    var on = G.typeWords(rv.ty);
-    return '<section class="panel" id="my-gear"><h2>Equipment</h2><p>Your checklists and upkeep jobs go by this.</p>' +
-      G.STEPS.filter(function (s) {
-        return s.qs && s.qs.some(function (q) { return q.o.some(function (o) { return (rv.has || {})[o[0]] === 1 || (G.fit(on, q.when) !== 0 && G.fit(on, o[2]) !== 0); }); });
-      }).map(function (s) {
-        var m = summary(s);
-        return '<div class="eq"><h3>' + esc(s.name) + '</h3>' + (m.have || !m.open.length ? '<p>' + esc(m.have || 'None of the listed equipment') + '</p>' : '') +
-          (m.open.length ? '<p class="todo">Not filled in: ' + esc(m.open.join(', ')) + '</p>' : '') +
-          '<button type="button" class="btn btn-secondary btn-sm" data-edit="' + s.id + '" aria-label="' + (m.have ? 'Edit ' : 'Add ') + esc(s.name.toLowerCase()) + '">' +
-          (m.have ? 'Edit' : 'Add') + '</button></div>';
-      }).join('') + '</section>';
+    var on = G.typeWords(rv.ty), now = G.assumed(rv), usual = G.defaults(rv), all = 0;
+    function gone(q, o) { return (G.fit(on, q.when) === 0 || G.fit(on, o[2]) === 0) && now[o[0]] !== 1; }
+    var groups = G.STEPS.filter(function (s) { return s.qs; }).map(function (s) {
+      var rows = s.qs.map(function (q) {
+        var opts = q.o.filter(function (o) { return !gone(q, o); });
+        if (q.k === 'one') {
+          if (!opts.length) return '';
+          var none = !opts.some(function (o) { return now[o[0]] === 1; });
+          return '<label class="eq-row"><span>' + esc(q.q) + '</span><select data-pick="' + q.id + '">' +
+            (none ? '<option value="" selected>Not set</option>' : '') + opts.map(function (o) {
+              return '<option value="' + o[0] + '"' + (now[o[0]] === 1 ? ' selected' : '') + '>' + esc(o[1]) + (usual[o[0]] === 1 ? ' (default)' : '') + '</option>';
+            }).join('') + '</select></label>';
+        }
+        return opts.filter(function (o) {
+          if (o[0] === 'toppers') return now.slides === 1;
+          return COMMON.indexOf(o[0]) >= 0 || now[o[0]] === 1;
+        }).map(function (o) {
+          return '<label class="eq-row"><span>' + cap(o[0]) + (usual[o[0]] === 1 ? '<small>Default</small>' : '') + '</span>' +
+            '<input type="checkbox" role="switch" data-has="' + o[0] + '"' + (now[o[0]] === 1 ? ' checked' : '') + '></label>';
+        }).join('');
+      }).join('');
+      return rows && '<div class="eq"><h3>' + esc(s.name) + '</h3>' + rows + '</div>';
+    }).join('');
+    var list = G.STEPS.filter(function (s) { return s.qs; }).map(function (s) {
+      return '<h3>' + esc(s.name) + '</h3>' + s.qs.map(function (q) {
+        return q.o.map(function (o) {
+          var has = now[o[0]] === 1, name = cap(o[0]);
+          all++;
+          return '<div class="eq-row"><span>' + name + (usual[o[0]] === 1 ? '<small>Default</small>' : '') + '</span>' +
+            '<button type="button" class="eq-add" data-eq="' + o[0] + '" aria-pressed="' + has + '" aria-label="' + (has ? 'Remove ' : 'Add ') + esc(name.toLowerCase()) + '">' +
+            (has ? '\u2713' : '+') + '</button></div>';
+        }).join('');
+      }).join('');
+    }).join('');
+    return '<section class="panel" id="my-gear"><h2>Equipment</h2><p>Your checklists and upkeep jobs go by this. It starts with the usual setup, so change what is different.</p>' +
+      groups + '<details class="eq-all"><summary>All ' + all + ' items</summary>' + list + '</details></section>';
   }
+
+  function saveGear(has) {
+    if (!fresh()) return;
+    var next = Object.assign({}, rv, { has: G.cleanHas(has) });
+    var open = document.querySelector('.eq-all').open, at = document.activeElement, y = window.scrollY;
+    var find = at.dataset.pick ? '[data-pick="' + at.dataset.pick + '"]' : at.dataset.has ? '[data-has="' + at.dataset.has + '"]' : '[data-eq="' + at.dataset.eq + '"]';
+    if (!write({ myrv: next })) { note('This browser would not save that change.'); return; }
+    rv = next;
+    showHome();
+    document.querySelector('.eq-all').open = open;
+    window.scrollTo(0, y);
+    var again = document.querySelector('#my-gear ' + find);
+    if (again) again.focus({ preventScroll: true });
+  }
+  /* one tap on the full list */
+  function tapGear(id) {
+    if (!fresh()) return;
+    var had = G.assumed(rv)[id] === 1, has = Object.assign({}, rv.has), q = G.IDS[id];
+    if (q.k !== 'one') {
+      has[id] = had ? 0 : 1;
+      if (id === 'toppers' && !had) has.slides = 1;
+    } else if (!had) has = G.answer(has, id, true);
+    else {
+      /* taking one off puts the usual choice back */
+      q.o.forEach(function (o) { delete has[o[0]]; });
+      has[id] = 0;
+    }
+    saveGear(has);
+  }
+  function pickGear(el) {
+    if (!fresh()) return;
+    var has = Object.assign({}, rv.has), id = el.dataset.has;
+    if (id) {
+      has[id] = el.checked ? 1 : 0;
+    } else if (el.value) has = G.answer(has, el.value, true);
+    else return;
+    saveGear(has);
+  }
+
   function listsHtml() {
     var on = G.tokens(rv);
     return '<section class="panel"><h2>Your checklists</h2><p>Cut down to the steps that fit this RV.</p>' +
@@ -772,7 +830,7 @@
   }
 
   function showHome() {
-    var t = TYPES[rv.ty], log = store.get('myrv-done') || {}, u = upkeep(rv.ty, rv.has), other = second();
+    var t = TYPES[rv.ty], log = store.get('myrv-done') || {}, u = upkeep(rv.ty, rv.has, rv), other = second();
     var model = rv.md && modelOf(rv);
     var warranty = D.warranty[rv.mk];
     var rest = u.more.reduce(function (n, g) { return n + g.jobs.length; }, 0);
@@ -793,7 +851,7 @@
           '<p><button type="button" class="btn btn-secondary" data-edit="model">Add make and model</button></p>' +
           row('tools/rv-recall-lookup', 'OriginRV recall lookup', 'Look up by VIN') +
           row('manuals/', 'Manuals for your appliances', 'Converter, furnace, fridge, axles and more') + '</section>') +
-      '<section class="panel"><h2>Upkeep</h2><p class="note-sm">Tap Done to see the next date. Your owner\'s manual wins where it differs.</p>' +
+      '<section class="panel"><h2>Upkeep</h2><p class="note-sm">Tap Done to see the next date. Where your owner\'s manual says something different, follow the manual.</p>' +
         jobsHtml(u.core, log) +
         (rest ? '<details class="myrv-more"><summary>More upkeep jobs</summary>' + jobsHtml(u.more, log) + '</details>' : '') +
         '<p><button type="button" class="btn btn-primary btn-block" data-ics>Add reminders to my calendar</button></p>' +
@@ -844,7 +902,7 @@
 
   /* a reminder's link brings back an RV the phone forgot */
   function adopt(link) {
-    rv = link;
+    rv = withEarly(link);
     if (write({ myrv: rv })) {
       flags.myrv_saved = 1;
       flags.day = flags.day || ymd(new Date());
@@ -899,7 +957,9 @@
       if (b.hasAttribute('data-own-save')) saveOwn();
       if (b.hasAttribute('data-own-cancel')) drawSpecs();
       if (b.hasAttribute('data-job')) toggleJob(b);
+      if (b.hasAttribute('data-eq')) tapGear(b.dataset.eq);
     });
+    root.addEventListener('change', function (e) { if (e.target.dataset.has || e.target.dataset.pick) pickGear(e.target); });
 
     root.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' && /^own-/.test(e.target.id)) saveOwn();

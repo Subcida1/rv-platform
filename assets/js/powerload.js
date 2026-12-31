@@ -209,7 +209,7 @@
     $('e-result').innerHTML = (state.on.length ? '<ul class="sp-list">' + state.on.map(function (i) {
       return '<li><b>' + esc(APPLIANCES[i][0]) + '</b><span>' + w(APPLIANCES[i][1]) + ' W</span><small>' + esc(APPLIANCES[i][3]) + '</small></li>';
     }).join('') + '</ul>' : '<p class="note-sm">Nothing is on yet.</p>') +
-      '<p class="note-sm">Typical published figures. The label on your own appliance wins, and the pedestal breaker is the source of truth.</p>';
+      '<p class="note-sm">Typical published figures. Where the label on your own appliance differs, use the label, and the pedestal breaker is the source of truth.</p>';
 
     var bar = $('e-bar');
     bar.className = 'sz-bar ' + v.level;

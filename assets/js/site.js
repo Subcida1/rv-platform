@@ -184,7 +184,7 @@
     nothing to keep it company. T, 2026-10-05: "better utilize it... the contact
     is in a weird spot". It now carries the two things a top strip is for -- fast
     paths to the busiest destinations on the left, and the secondary "company"
-    pages paired together on the right.
+    pages on the right, with the My RV link beside them.
     The "Find a tech" label became "Find RV service", which is the same phrase the
     homepage CTA already uses, so the directory is named one way everywhere. */
  /* ONE MENU, EVERY THING (2026-11-02). The five dropdowns named a fraction of what the site
@@ -216,7 +216,7 @@
    button, so it belongs with the other site-wide links rather than in the row
    of things a reader clicks to go somewhere. The RV tools button is back where
    it was. */
-'<div class="util-r"><a href="' + R(rt.about) + '">About</a><a href="' + R(rt.contact) + '">Contact</a>' +
+'<div class="util-r"><a href="' + R(rt.about) + '">About</a><a href="' + R(rt.contact) + '">Contact</a><a href="' + R(rt.myRv) + '">My RV</a>' +
 '<button type="button" class="mode-toggle" data-mode-toggle aria-pressed="false" aria-label="Switch to night mode" title="Night mode">' +
 '<svg class="mode-icon mode-icon-sun" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 2v2.2M10 15.8V18M2 10h2.2M15.8 10H18M4.3 4.3l1.6 1.6M14.1 14.1l1.6 1.6M15.7 4.3l-1.6 1.6M5.9 14.1l-1.6 1.6"/></svg>' +
 '<svg class="mode-icon mode-icon-moon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 12.4A6.8 6.8 0 0 1 7.6 3.5a6.8 6.8 0 1 0 8.9 8.9Z"/></svg>' +
@@ -387,6 +387,7 @@ dropLink(rt.toolPump, 'Water Pump', 'Replace an old SHURflo') +
     and it carries the mode; labelModeButton still guards the .mm-mode-state and
     .js-mm-mode-text spans, so their absence is a no-op there. */
  '<a class="mm-top" href="' + R(rt.contact) + '">Contact</a>' +
+ '<a class="mm-top" href="' + R(rt.myRv) + '">My RV</a>' +
  '</div></nav>';
  }
 
@@ -515,7 +516,7 @@ function footLogoHTML() {
  '<a href="' + R(rt.guides) + '#winter-storage">Winter storage</a></div></div>' +
  '<div class="foot-col foot-dir">' + footHead('directory', 'Directory') + '<div class="foot-links" id="foot-l-directory"><a href="' + R(rt.directory) + '">Find RV service</a><a href="' + R(rt.directory) + '#claim">Add your business</a><a href="' + R(rt.directory) + '#seed">What a listing carries</a></div></div>' +
  '<div class="foot-col">' + footHead('manuals', 'Manuals') + '<div class="foot-links" id="foot-l-manuals"><a href="' + R(rt.manuals) + '">All RV manuals</a><a href="' + R(rt.manualsBrands) + '">Owner manuals by brand</a><a href="' + R(rt.manualsRecalls) + '">Recalls and bulletins</a><a href="' + R(rt.manualsPower) + '">Electrical manuals</a><a href="' + R(rt.manualsTowing) + '">Towing manuals</a><a href="' + R(rt.manualsKitchen) + '">Kitchen manuals</a></div></div>' +
- '<div class="foot-col foot-co">' + footHead('company', 'Company') + '<div class="foot-links" id="foot-l-company"><a href="' + R(rt.about) + '">About</a><a href="' + R(rt.contact) + '">Contact</a><a href="' + R(rt.privacy) + '">Privacy</a></div></div>' +
+ '<div class="foot-col foot-co">' + footHead('company', 'Company') + '<div class="foot-links" id="foot-l-company"><a href="' + R(rt.about) + '">About</a><a href="' + R(rt.contact) + '">Contact</a><a href="' + R(rt.privacy) + '">Privacy</a><a href="https://www.facebook.com/profile.php?id=61597856056801" rel="me noopener">Facebook</a></div></div>' +
  '</div></div>' +
  '<div class="wrap foot-bottom"><span>© 2026 ' + esc(CFG.brand.legal) + '. All rights reserved.</span>' +
  '<span class="foot-credit">Third-party photographs appear under the licenses credited beside each one, resized for display.</span>' +

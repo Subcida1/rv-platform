@@ -32,43 +32,84 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
   .desk [hidden]{display:none}
   .desk-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:18px}
   .desk-top h2{margin:0;font-size:var(--fs-2xl);letter-spacing:-.02em}
+  .desk-lede{margin:4px 0 0;font-size:var(--fs-sm);color:var(--text-2)}
   .desk-top input{width:360px;max-width:100%;height:46px;padding:0 18px;border:1px solid var(--border-2);border-radius:23px;background:var(--surface);color:var(--text);font:inherit}
-  .desk-quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .desk-sub-h{margin:0;font-size:var(--fs-lg);letter-spacing:-.01em}
+  /* The two main tools get their own feature band above the quick widgets. Recall Check carries the
+     stronger brand treatment so it reads as a main tool, not one row in a list (T, 2026-12-31). */
+  .desk-main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:26px}
+  .desk-hero{display:flex;align-items:center;gap:16px;padding:20px 22px;border:1px solid var(--tint-edge);border-left:5px solid var(--brand);border-radius:18px;background:var(--surface);color:var(--text);text-decoration:none;box-shadow:var(--shadow-sm)}
+  .desk-hero:hover{border-color:var(--brand);background:var(--tint-bg);transform:translateY(-1px)}
+  .desk-hero-recall{background:var(--tint-bg);border-color:var(--tint-edge);border-left-color:var(--brand)}
+  .desk-hero-recall:hover{box-shadow:var(--shadow)}
+  .desk-hero-recall .desk-ic{background:var(--surface);border:1px solid var(--tint-edge)}
+  .desk-hero-weight .desk-hero-go{background:var(--surface);color:var(--link-strong);box-shadow:inset 0 0 0 1.5px var(--brand)}
+  .desk-hero .desk-ic{width:56px;height:56px;border-radius:14px}
+  .desk-hero .desk-ic svg{width:36px;height:36px;fill:none;stroke:currentColor}
+  .desk-hero-in{flex:1;min-width:0}
+  .desk-hero-in small{display:block;font-size:var(--fs-xs);font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--tint-ink)}
+  .desk-hero-in b{display:block;margin-top:3px;font-size:var(--fs-xl);line-height:1.2;letter-spacing:-.015em;color:var(--text)}
+  .desk-hero-p{display:block;margin-top:5px;font-size:var(--fs-sm);line-height:1.45;color:var(--text-2)}
+  .desk-hero-go{flex:none;display:inline-flex;align-items:center;gap:4px;padding:9px 14px;border-radius:999px;background:var(--brand);color:var(--text-inv);font-size:var(--fs-sm);font-weight:700;white-space:nowrap}
+  .desk-hero-go i{font-style:normal;font-size:18px;line-height:1}
+  .desk-quick-sec{margin-bottom:28px}
+  .desk-quick-sec .desk-sub-h{margin-bottom:12px}
+  .desk-quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
   .desk-w{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border-2);border-radius:18px;background:var(--surface)}
   .desk-w header{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--border)}
   .desk-w h3{flex:1;margin:0;font-size:var(--fs-base)}
   .desk-w header a{font-size:var(--fs-sm);font-weight:600;color:var(--link-strong)}
   .desk-ic{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--tint-bg);color:var(--tint-ink)}
   .desk-ic svg{width:28px;height:28px;fill:none;stroke:currentColor}
-  .desk-out{min-height:96px;padding:14px;background:var(--tint-bg)}
+  .desk-out{min-height:116px;padding:14px;background:var(--tint-bg);display:flex;flex-direction:column;justify-content:center}
   .desk-out b{display:block;font-size:var(--fs-2xl);line-height:1.2;color:var(--text);font-variant-numeric:tabular-nums}
   .desk-out span{display:block;margin-top:4px;font-size:var(--fs-sm);color:var(--text-2)}
   .desk-out[data-state="warn"]{background:var(--warn-bg)}
   .desk-out[data-state="warn"] span{color:var(--warn)}
   .desk-out[data-state="bad"]{background:var(--danger-bg)}
   .desk-out[data-state="bad"] b,.desk-out[data-state="bad"] span{color:var(--danger)}
-  .desk-in{display:flex;flex-direction:column;gap:9px;padding:12px 14px 14px}
+  .desk-in{flex:1;display:flex;flex-direction:column;gap:10px;padding:12px 14px 14px}
   .desk-in label{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;font-size:var(--fs-sm);color:var(--text-2)}
   .desk-in label input{width:110px;height:38px;padding:0 10px;border:1px solid var(--border-2);border-radius:9px;background:var(--surface);color:var(--text);font:inherit;text-align:right}
   .desk-in label.desk-dot{flex-direction:column;align-items:stretch}
   .desk-in label.desk-dot input{order:-1;width:100%;height:58px;text-align:center;font-size:var(--fs-2xl);font-weight:700;letter-spacing:.4em}
+  .desk-presets{display:flex;justify-content:space-between;gap:6px}
+  .desk-presets button{flex:1;min-height:34px;border:1px solid var(--border-2);border-radius:17px;background:var(--surface);color:var(--link-strong);font:inherit;font-size:var(--fs-xs);font-weight:600;cursor:pointer}
+  .desk-presets button:hover{border-color:var(--brand);background:var(--tint-bg)}
+  .desk-tip{margin:auto 0 0;font-size:var(--fs-xs);line-height:1.5;color:var(--text-2)}
   .desk-seg{display:flex;gap:3px;padding:3px;border-radius:10px;background:var(--bg-3)}
   .desk-seg button{flex:1;height:32px;border:0;border-radius:8px;background:none;color:var(--text);font:inherit;font-size:var(--fs-sm);font-weight:600;cursor:pointer}
   .desk-seg button[aria-pressed="true"]{background:var(--surface);box-shadow:0 0 0 2px var(--brand)}
-  .desk-loads{display:flex;flex-wrap:wrap;gap:6px}
-  .desk-loads button{padding:6px 10px;border:1px solid var(--border-2);border-radius:16px;background:var(--surface);color:var(--text);font:inherit;font-size:var(--fs-xs);cursor:pointer}
+  .desk-loads{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .desk-loads button{min-height:32px;padding:6px 9px;border:1px solid var(--border-2);border-radius:9px;background:var(--surface);color:var(--text);font:inherit;font-size:var(--fs-xs);line-height:1.2;text-align:left;cursor:pointer}
   .desk-loads button[aria-pressed="true"]{border-color:var(--brand);background:var(--brand);color:var(--text-inv)}
-  .desk-all{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px;align-items:start}
-  .desk-all h3{margin:0 0 8px;font-size:var(--fs-base)}
-  .desk-all a{display:flex;align-items:center;gap:12px;margin-bottom:6px;padding:9px 12px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--text);text-decoration:none}
-  .desk-all a:hover{border-color:var(--brand);background:var(--tint-bg)}
-  .desk-all b{display:block;font-size:var(--fs-sm)}
-  .desk-all small{display:block;font-size:var(--fs-xs);color:var(--text-2)}
-  .desk-more{display:block;margin:22px 0 0;min-height:44px;padding:0 20px;border:1px solid var(--border-2);border-radius:22px;background:var(--surface);color:var(--link-strong);font:inherit;font-weight:600;cursor:pointer}
-  .desk-none{color:var(--text-2)}
+  /* One even grid for every tool instead of three uneven columns with empty stair-step space. */
+  .desk-browse{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+  .desk-cats{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:6px}
+  .desk-cats button{min-height:38px;padding:0 14px;border:1px solid var(--border-2);border-radius:19px;background:var(--surface);color:var(--text-2);font:inherit;font-size:var(--fs-sm);font-weight:600;cursor:pointer}
+  .desk-cats button:hover{border-color:var(--brand);color:var(--text)}
+  .desk-cats button[aria-pressed="true"]{border-color:var(--brand);background:var(--brand);color:var(--text-inv)}
+  .desk-all{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .desk-all a{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:14px;border:1px solid var(--border);border-radius:14px;background:var(--surface);color:var(--text);text-decoration:none}
+  .desk-all a:hover{border-color:var(--brand);background:var(--tint-bg);transform:translateY(-1px)}
+  .desk-all-txt b{display:block;font-size:var(--fs-base);line-height:1.25}
+  .desk-all-txt small{display:block;margin-top:4px;font-size:var(--fs-sm);line-height:1.4;color:var(--text-2)}
+  .desk-tag{margin-top:auto;padding:3px 9px;border-radius:999px;background:var(--bg-3);font-size:var(--fs-xs);color:var(--text-2)}
+  .desk-more-row{display:flex;justify-content:center}
+  .desk-more{display:block;margin:22px 0 0;min-height:44px;padding:0 22px;border:1px solid var(--border-2);border-radius:22px;background:var(--surface);color:var(--link-strong);font:inherit;font-weight:600;cursor:pointer}
+  .desk-more:hover{border-color:var(--brand);background:var(--tint-bg)}
+  .desk-all a.desk-all-next{justify-content:center;background:var(--tint-bg);border-style:dashed;border-color:var(--tint-edge)}
+  .desk-all a.desk-all-next:hover{border-color:var(--brand)}
+  .desk-next-go{color:var(--link-strong);font-size:var(--fs-sm);font-weight:700}
+  .desk-none{margin-top:16px;color:var(--text-2)}
 }
-@media screen and (min-width:601px) and (max-width:1100px){.desk-quick{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media screen and (min-width:601px) and (max-width:900px){.desk-all{grid-template-columns:minmax(0,1fr)}}
+@media screen and (min-width:601px) and (max-width:1100px){
+  .desk-quick{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .desk-all{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .desk-main{grid-template-columns:minmax(0,1fr)}
+}
+@media screen and (min-width:601px) and (max-width:780px){.desk-all{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media screen and (min-width:601px) and (max-width:900px){.desk-hero{flex-wrap:wrap}}
 
 @media screen and (max-width:600px){
   /* Page changes slide in place of a white flash, where the browser supports it. */
@@ -168,6 +209,13 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
   html.app .app-chips{display:flex;gap:8px;overflow-x:auto;padding:0 16px 12px;scrollbar-width:none}
   html.app .app-chips button{flex:none;min-height:40px;padding:0 15px;border:1px solid var(--border-2);border-radius:12px;background:var(--surface);color:var(--text);font:inherit;font-size:var(--fs-sm);font-weight:600}
   html.app .app-chips button[aria-pressed="true"]{border-color:var(--brand);background:var(--tint-bg);color:var(--tint-ink)}
+  html.app .app-recall{display:flex;align-items:center;gap:14px;margin:10px 16px 0;padding:14px 16px;border:1px solid var(--tint-edge);border-left:4px solid var(--brand);border-radius:20px;background:var(--tint-bg);color:var(--text);text-decoration:none}
+  html.app .app-recall i{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--surface);color:var(--tint-ink)}
+  html.app .app-recall svg{width:28px;height:28px;fill:none;stroke:currentColor}
+  html.app .app-recall span{flex:1;min-width:0}
+  html.app .app-recall b{display:block;font-size:var(--fs-lg);line-height:1.2}
+  html.app .app-recall small{display:block;margin-top:3px;font-size:var(--fs-sm);line-height:1.35;color:var(--text-2)}
+  html.app .app-recall em{font-style:normal;font-size:24px;color:var(--link-strong)}
   html.app .app-list{margin:0 16px 24px;padding:0;overflow:hidden;list-style:none;border-radius:22px;background:var(--surface)}
   html.app .app-list li{margin:0}
   html.app .app-list a{display:flex;align-items:center;gap:14px;min-height:68px;padding:10px 14px;color:var(--text);text-decoration:none}

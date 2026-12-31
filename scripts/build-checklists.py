@@ -131,6 +131,12 @@ var root=document.getElementById('cl'),KEY='orv-checklist-%s',s={};
 try{s=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 function all(q){return Array.prototype.slice.call(root.querySelectorAll(q))}
 all('input').forEach(function(i){var k=i.dataset.id||i.name+':'+i.value;if(k in s)i.checked=s[k]});
+// Air brakes, propane, wood stove and diesel heater are the same answers My RV and the other lists use.
+var SHARED=['airbrake','propane','woodstove','dieselheat'];
+function gear(){try{var c=JSON.parse(localStorage.getItem('myrv'));return{car:c,has:(c?c.has:JSON.parse(localStorage.getItem('myrv-has')))||{}}}catch(e){return{car:null,has:{}}}}
+function fromGear(){var h=gear().has;SHARED.forEach(function(id){var i=root.querySelector('input[name="has-'+id+'"]');if(i&&(h[id]===0||h[id]===1))i.checked=!!h[id]})}
+function toGear(i){var id=i.value,g=gear();if(i.name!=='has-'+id||SHARED.indexOf(id)<0)return;g.has[id]=i.checked?1:0;try{if(g.car){g.car.has=g.has;localStorage.setItem('myrv',JSON.stringify(g.car))}else localStorage.setItem('myrv-has',JSON.stringify(g.has))}catch(e){}}
+fromGear();
 function draw(){
  var on={};
  // A rule is a list of alternatives; "a+b" needs both, "!a" means not.
@@ -152,7 +158,8 @@ function draw(){
  var bar=document.getElementById('cl-bar');bar.max=steps.length;bar.value=done;
 }
 function save(){all('input').forEach(function(i){s[i.dataset.id||i.name+':'+i.value]=i.checked});try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
-root.addEventListener('change',function(){save();draw()});
+root.addEventListener('change',function(e){toGear(e.target);save();draw()});
+window.addEventListener('pageshow',function(){fromGear();draw()});
 var pics=document.getElementById('cl-pics');
 function shut(){return all('details').some(function(d){return !d.open&&!d.closest('[hidden]')})}
 if(pics){pics.addEventListener('click',function(){var open=shut();all('details').forEach(function(d){d.open=open})});
@@ -161,7 +168,7 @@ document.getElementById('cl-reset').addEventListener('click',function(){all('[da
 draw();
 })();</script>"""
 
-PAGE_SCRIPTS = ('<script src="assets/js/rvpics.js"></script>\n<script src="assets/js/rvgear.js"></script>\n'
+PAGE_SCRIPTS = ('<script src="assets/js/rvpics.js"></script>\n<script src="assets/js/rvdefaults.js"></script>\n<script src="assets/js/rvgear.js"></script>\n'
                 '<script src="assets/js/checklist.js"></script>')
 
 HUB = [("Travel days", [("leaving", "Leaving camp", "Secure, unhook, hitch and check"), ("arriving", "Arriving at camp", "Level, chock and hook up"), ("boondocking", "Boondocking", "Water, power and waste with no hookups")]),

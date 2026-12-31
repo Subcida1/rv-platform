@@ -1,0 +1,1296 @@
+[
+ {
+  "mk": "Forest River RV",
+  "md": "Berkshire",
+  "from": 2018,
+  "to": 2018,
+  "has": {
+   "slides": 1,
+   "generator": 1,
+   "inverter": 1,
+   "tankless": 1,
+   "resfridge": 1,
+   "autolevel": 1,
+   "airbrake": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2018/2018berkshirebrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Berkshire",
+  "from": 2019,
+  "to": 2019,
+  "has": {
+   "slides": 1,
+   "generator": 1,
+   "inverter": 1,
+   "tankless": 1,
+   "resfridge": 1,
+   "autolevel": 1,
+   "airbrake": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2019/2019berkshirebrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Berkshire",
+  "from": 2020,
+  "to": 2020,
+  "has": {
+   "generator": 1,
+   "inverter": 1,
+   "tankless": 1,
+   "resfridge": 1,
+   "autolevel": 1,
+   "airbrake": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2020/2020berkshirebrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Berkshire",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "generator": 1,
+   "inverter": 1,
+   "resfridge": 1,
+   "autolevel": 1,
+   "airbrake": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2026/2026berkshirebrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Charleston",
+  "from": 2025,
+  "to": 2025,
+  "has": {
+   "slides": 1,
+   "solar": 1,
+   "generator": 1,
+   "inverter": 1,
+   "tankless": 1,
+   "resfridge": 1,
+   "autolevel": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2025/2025charlestonflyer.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "FR3",
+  "from": 2018,
+  "to": 2018,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2018/2018fr3flyer.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "FR3",
+  "from": 2019,
+  "to": 2019,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2019/2019fr3flyer.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "FR3",
+  "from": 2020,
+  "to": 2020,
+  "has": {
+   "generator": 1,
+   "slides": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2020/2020fr3brochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "FR3",
+  "from": 2025,
+  "to": 2025,
+  "has": {
+   "solar": 1,
+   "lithium": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2025/2025fr3flyer.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester",
+  "from": 2018,
+  "to": 2018,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2018/2018foresterbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester",
+  "from": 2019,
+  "to": 2019,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2019/2019foresterbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester",
+  "from": 2020,
+  "to": 2020,
+  "has": {
+   "generator": 1,
+   "compressor": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2020/2020foresterbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2026/2026foresterflyer.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester LE",
+  "from": 2018,
+  "to": 2018,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2018/2018foresterbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester LE",
+  "from": 2019,
+  "to": 2019,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2019/2019foresterbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester LE",
+  "from": 2020,
+  "to": 2020,
+  "has": {
+   "generator": 1,
+   "compressor": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2020/2020foresterbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester MBS",
+  "from": 2018,
+  "to": 2018,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2018/2018foresterbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester MBS",
+  "from": 2019,
+  "to": 2019,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2019/2019foresterbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester MBS",
+  "from": 2020,
+  "to": 2020,
+  "has": {
+   "generator": 1,
+   "compressor": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2020/2020foresterbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester Transit Series",
+  "from": 2018,
+  "to": 2018,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2018/2018foresterbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester Transit Series",
+  "from": 2019,
+  "to": 2019,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2019/2019foresterbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Forester Transit Series",
+  "from": 2020,
+  "to": 2020,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2020/2020foresterbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Solera",
+  "from": 2022,
+  "to": 2022,
+  "has": {
+   "solar": 1,
+   "generator": 1,
+   "compressor": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2022/2022solerabrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Solera",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "generator": 1,
+   "compressor": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2026/2026-solera-flyer.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker",
+  "from": 2018,
+  "to": 2018,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2018/2018sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker",
+  "from": 2019,
+  "to": 2019,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2019/2019sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker",
+  "from": 2020,
+  "to": 2020,
+  "has": {
+   "generator": 1,
+   "compressor": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2020/2020sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2026/2026sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker LE",
+  "from": 2018,
+  "to": 2018,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2018/2018sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker LE",
+  "from": 2019,
+  "to": 2019,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2019/2019sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker LE",
+  "from": 2020,
+  "to": 2020,
+  "has": {
+   "generator": 1,
+   "compressor": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2020/2020sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker MBS",
+  "from": 2018,
+  "to": 2018,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2018/2018sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker MBS",
+  "from": 2019,
+  "to": 2019,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2019/2019sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker MBS",
+  "from": 2020,
+  "to": 2020,
+  "has": {
+   "generator": 1,
+   "compressor": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2020/2020sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker Transit Series",
+  "from": 2018,
+  "to": 2018,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2018/2018sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker Transit Series",
+  "from": 2019,
+  "to": 2019,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2019/2019sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River RV",
+  "md": "Sunseeker Transit Series",
+  "from": 2020,
+  "to": 2020,
+  "has": {
+   "generator": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2020/2020sunseekerbrochure.pdf"
+ },
+ {
+  "mk": "Forest River towables",
+  "md": "Cedar Creek",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "slides": 1,
+   "solar": 1,
+   "resfridge": 1,
+   "tankless": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2026/2026cedarcreekbrochure.pdf"
+ },
+ {
+  "mk": "Forest River towables",
+  "md": "Flagstaff Shamrock",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2026/2026flagstaffttbrochure.pdf"
+ },
+ {
+  "mk": "Forest River towables",
+  "md": "Riverstone",
+  "from": 2025,
+  "to": 2025,
+  "has": {
+   "slides": 1,
+   "solar": 1,
+   "inverter": 1,
+   "tankless": 1,
+   "autolevel": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2025/2025riverstonebrochure.pdf"
+ },
+ {
+  "mk": "Forest River towables",
+  "md": "Rockwood Roo",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1
+  },
+  "src": "https://forestriverinc.com/brochures/2026/2026rockwoodttbrochure.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Imagine",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Imagine%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Imagine AIM",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Imagine%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Influence",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "autolevel": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Influence%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Lineage Series E",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "generator": 1,
+   "inverter": 1,
+   "lithium": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/motorized/lineage-series-e"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Lineage Series F",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "inverter": 1,
+   "generator": 1,
+   "lithium": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Lineage%20Class%20C%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Lineage Series M",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "inverter": 1,
+   "generator": 1,
+   "lithium": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Lineage%20Class%20C%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Lineage Series VP",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "lithium": 1,
+   "inverter": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/motorized/lineage-series-vp/lvp1"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Lineage Series VT",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "lithium": 1,
+   "inverter": 1,
+   "compressor": 1,
+   "solar": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Lineage%20Class%20B%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Momentum",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "autolevel": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Momentum%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Momentum G-Class",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "autolevel": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Momentum%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Momentum G-Class Travel Trailer",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Momentum%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Momentum MAV",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Momentum%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Momentum MAV Fifth Wheel",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "compressor": 1,
+   "tankless": 1,
+   "autolevel": 1
+  },
+  "src": "https://www.granddesignrv.com/toy-haulers/momentum-mav-fifth-wheels"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Reflection",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "autolevel": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Reflection%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Reflection 100 Series",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "autolevel": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Reflection%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Reflection 150 Series",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "autolevel": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Reflection%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Serenova",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/travel-trailers/serenova/150hl"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Solitude",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "autolevel": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Solitude%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Grand Design RV",
+  "md": "Transcend",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.granddesignrv.com/content/dam/grand-design-rv/en/master-files/collateral/brochures/brochure-pdfs/Transcend%20Brochure.pdf.coredownload.pdf"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Alante",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "generator": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.jayco.com/rvs/class-a-motorhomes/2027-alante/27a/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Eagle",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "solar": 1,
+   "tankless": 1
+  },
+  "src": "https://www.jayco.com/rvs/fifth-wheels/2027-eagle-fifth-wheels/25RKC/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Eagle SLE",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.jayco.com/rvs/fifth-wheels/2027-eagle-sle-fifth-wheels/24MLE/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Greyhawk",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "generator": 1,
+   "solar": 1,
+   "inverter": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.jayco.com/rvs/class-c-motorhomes/2027-greyhawk/27u/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Jay Feather",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.jayco.com/rvs/travel-trailers/2027-jay-feather/18rbf/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Jay Feather Air",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.jayco.com/rvs/travel-trailers/2027-jay-feather-air/15mrb/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Jay Feather Air SL",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.jayco.com/rvs/travel-trailers/2027-jay-feather-air-sl/13ldsl/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Jay Flight",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "tankless": 1
+  },
+  "src": "https://www.jayco.com/rvs/travel-trailers/2027-jay-flight/130bh/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Jay Flight Bungalow",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "tankless": 1,
+   "resfridge": 1
+  },
+  "src": "https://www.jayco.com/rvs/destination-travel-trailer/2027-jay-flight-bungalow/401flts/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Melbourne",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "generator": 1,
+   "compressor": 1
+  },
+  "src": "https://www.jayco.com/rvs/class-c-motorhomes/2027-melbourne/24l/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "North Point",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "solar": 1,
+   "inverter": 1,
+   "tankless": 1,
+   "compressor": 1,
+   "autolevel": 1
+  },
+  "src": "https://www.jayco.com/rvs/fifth-wheels/2027-north-point/310rlts/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Pinnacle",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "solar": 1,
+   "inverter": 1,
+   "tankless": 1,
+   "resfridge": 1,
+   "autolevel": 1
+  },
+  "src": "https://www.jayco.com/rvs/fifth-wheels/2027-pinnacle/32rlts/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Precept",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "generator": 1,
+   "solar": 1,
+   "inverter": 1,
+   "tankless": 1,
+   "resfridge": 1
+  },
+  "src": "https://www.jayco.com/rvs/class-a-motorhomes/2027-precept/31ul/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Redhawk",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "generator": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.jayco.com/rvs/class-c-motorhomes/2027-redhawk/24b/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Seismic",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.jayco.com/rvs/toy-haulers/2027-seismic/359/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Seneca",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "generator": 1,
+   "solar": 1,
+   "tankless": 1,
+   "resfridge": 1
+  },
+  "src": "https://www.jayco.com/rvs/class-c-motorhomes/2027-seneca/33j/"
+ },
+ {
+  "mk": "Jayco",
+  "md": "Solstice",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "generator": 1,
+   "solar": 1,
+   "inverter": 1,
+   "compressor": 1
+  },
+  "src": "https://www.jayco.com/rvs/class-b-motorhomes/2027-solstice/21l/"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Alpine",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "tankless": 1,
+   "resfridge": 1,
+   "autolevel": 1
+  },
+  "src": "https://www.keystonerv.com/product/alpine/luxury-fifth-wheels/floorplans/3100RE"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Arcadia",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "tankless": 1,
+   "compressor": 1,
+   "autolevel": 1
+  },
+  "src": "https://www.keystonerv.com/product/arcadia/premium-fifth-wheels/floorplans/3260RL"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Avalanche",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "tankless": 1,
+   "autolevel": 1
+  },
+  "src": "https://www.keystonerv.com/product/alpine-avalanche-edition/luxury-fifth-wheels/floorplans/321RL"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Bullet",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "tankless": 1
+  },
+  "src": "https://www.keystonerv.com/product/bullet-classic/comfort-travel-trailers/floorplans/16BHC"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Bullet Crossfire",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "tankless": 1
+  },
+  "src": "https://www.keystonerv.com/product/bullet-crossfire/comfort-travel-trailers/floorplans/208MKS"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Carbon",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.keystonerv.com/product/carbon/toy-hauler-fifth-wheels/floorplans/310"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Cougar",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "compressor": 1
+  },
+  "src": "https://www.keystonerv.com/product/cougar-half-ton/luxury-travel-trailers/floorplans/21LBK"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Cougar Half-Ton",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.keystonerv.com/product/cougar-half-ton/luxury-travel-trailers/floorplans/21LBK"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Fuzion",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "generator": 1,
+   "tankless": 1
+  },
+  "src": "https://www.keystonerv.com/product/fuzion/toy-hauler-fifth-wheels/floorplans/373"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Hideout",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "tankless": 1
+  },
+  "src": "https://www.keystonerv.com/product/hideout-destination/comfort-travel-trailers/floorplans/360DLFT"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Impact",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.keystonerv.com/product/impact/toy-hauler-fifth-wheels/floorplans/337"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Montana",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.keystonerv.com/product/montana/luxury-fifth-wheels/floorplans/3100RL"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Montana High Country",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.keystonerv.com/product/montana-high-country/luxury-fifth-wheels/floorplans/290RL"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Passport",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "tankless": 1
+  },
+  "src": "https://www.keystonerv.com/product/passport-classic/comfort-travel-trailers/floorplans/160BHC"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Passport Super Lite",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "tankless": 1
+  },
+  "src": "https://www.keystonerv.com/product/passport-sl/comfort-travel-trailers/floorplans/2080MK"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Raptor",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "generator": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.keystonerv.com/product/raptor/toy-hauler-fifth-wheels/floorplans/352"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Reign",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.keystonerv.com/product/reign/premium-travel-trailers/floorplans/13RK"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Springdale",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.keystonerv.com/product/springdale-destination/comfort-travel-trailers/floorplans/3600DLFT"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Sprinter",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.keystonerv.com/product/sprinter/premium-fifth-wheels/floorplans/2900MLS"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Sprout",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.keystonerv.com/product/sprout/premium-travel-trailers/floorplans/13RKS"
+ },
+ {
+  "mk": "Keystone RV",
+  "md": "Walkabout",
+  "from": 2027,
+  "to": 2027,
+  "has": {
+   "slides": 1,
+   "compressor": 1
+  },
+  "src": "https://www.keystonerv.com/product/walkabout/luxury-travel-trailers/floorplans/221FROST"
+ },
+ {
+  "mk": "Winnebago",
+  "md": "Adventurer",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "generator": 1,
+   "inverter": 1,
+   "resfridge": 1,
+   "autolevel": 1,
+   "macerator": 1
+  },
+  "src": "https://www.winnebago.com/models/product/specifications?ProductID=PROD747"
+ },
+ {
+  "mk": "Winnebago",
+  "md": "EKKO",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "generator": 1,
+   "lithium": 1,
+   "inverter": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.winnebago.com/models/product/specifications?ProductID=PROD750"
+ },
+ {
+  "mk": "Winnebago",
+  "md": "Micro Minnie",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.winnebago.com/models/product/specifications?ProductID=PROD741"
+ },
+ {
+  "mk": "Winnebago",
+  "md": "Navion",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "inverter": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.winnebago.com/models/product/specifications?ProductID=PROD732"
+ },
+ {
+  "mk": "Winnebago",
+  "md": "Revel",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "lithium": 1,
+   "inverter": 1,
+   "compressor": 1
+  },
+  "src": "https://www.winnebago.com/models/product/specifications?ProductID=PROD742"
+ },
+ {
+  "mk": "Winnebago",
+  "md": "Revel Sport",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "inverter": 1,
+   "compressor": 1
+  },
+  "src": "https://www.winnebago.com/models/product/specifications?ProductID=PROD734"
+ },
+ {
+  "mk": "Winnebago",
+  "md": "Solis",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "compressor": 1
+  },
+  "src": "https://www.winnebago.com/models/product/specifications?ProductID=PROD738"
+ },
+ {
+  "mk": "Winnebago",
+  "md": "Solis Pocket",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "compressor": 1
+  },
+  "src": "https://www.winnebago.com/models/product/specifications?ProductID=PROD739"
+ },
+ {
+  "mk": "Winnebago",
+  "md": "Sunflyer",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "generator": 1,
+   "inverter": 1,
+   "compressor": 1
+  },
+  "src": "https://www.winnebago.com/models/product/specifications?ProductID=PROD744"
+ },
+ {
+  "mk": "Winnebago",
+  "md": "Travato",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1
+  },
+  "src": "https://www.winnebago.com/models/product/specifications?ProductID=PROD754"
+ },
+ {
+  "mk": "Winnebago",
+  "md": "View",
+  "from": 2026,
+  "to": 2026,
+  "has": {
+   "solar": 1,
+   "inverter": 1,
+   "tankless": 1,
+   "compressor": 1
+  },
+  "src": "https://www.winnebago.com/models/product/specifications?ProductID=PROD731"
+ }
+]
