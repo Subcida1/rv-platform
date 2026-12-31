@@ -412,5 +412,20 @@ window.RV_LISTINGS_GA = [
   ],  "base": "americus",  "areas": [
    "americus"
   ],  "region": "Columbus, Albany and the southwest",  "spec": "RV dealership service department",  "reg": "southwest-ga",  "seen": "Dec 2026",  "id": "biz-e5b616bfe5"
+ },
+ {  "areas": [
+   "woodstock",
+   "canton",
+   "acworth",
+   "cumming",
+   "jasper"
+  ],  "base": "woodstock",  "c": "Woodstock, GA",  "d": "Mobile RV Geek provides on-site RV diagnostics, maintenance and repair by appointment, based in Woodstock, Georgia. Technician Jared Hall holds the RVTAA Registered RV Service Technician credential and completed NRVTA's hands-on RV Fundamentals course. Services include electrical, battery, converter and inverter diagnostics, air conditioners, furnaces, water heaters, refrigerators, winterization and freshwater system sanitation. Routine visits are within about 30 driving miles of Woodstock, on routes that don't go through Atlanta. Weiss Lake visits are scheduled separately. After-hours visits depend on availability; this is not a 24/7 service.",  "g": [
+   "mobile tech",
+   "electrical",
+   "appliances",
+   "air conditioning",
+   "water heaters",
+   "winterization"
+  ],  "n": "Mobile RV Geek",  "own": true,  "p": "404-938-3679",  "reg": "atlanta-ga",  "region": "Atlanta and the northern suburbs",  "t": "mobile",  "u": "https://mobilervgeek.com/",  "seen": "Dec 2026",  "id": "biz-052d9b9858"
  }
 ];
