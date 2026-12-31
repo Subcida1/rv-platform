@@ -165,7 +165,7 @@
     },
     {
      "id": "toiletx",
-     "text": "Close the toilet valve or cover and empty the liquid bottle",
+     "text": "Composting toilet: close the valve or cover and empty the liquid bottle",
      "when": [
       "composting"
      ]
@@ -309,7 +309,7 @@
      "id": "toppers",
      "text": "Check the slide toppers",
      "when": [
-      "slides+awning"
+      "toppers"
      ]
     },
     {
