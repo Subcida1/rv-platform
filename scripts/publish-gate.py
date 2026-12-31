@@ -5,26 +5,24 @@
   publish-gate.py live LIVE SHA    after publishing: do the pages that changed open?
   publish-gate.py --selftest
 
-LIVE is the version visitors have now, SHA the one waiting. Every pull request merged between them
-needs two comments, each starting on the comment's first line and posted from the owner's account:
+LIVE is the version visitors have now, SHA the one waiting. On every pull request merged between them,
+the two newest comments from the owner's account must be these, in either order. The first line has to
+match exactly; details can follow under it. Inside the words, write any quote marks as '.
 
   T yes: "exact words", chat "name", version <commit>
   Checked: PASS, version <commit>, by "chat that checked", built by "chat that wrote it"
 
-The newest of each kind counts. A comment that starts "T no", "T said", "T wait" or the like, or
-"Checked" without a well-formed PASS, stops it again; posting the right comment after it clears that.
-Merging <commit> into main must give exactly what landed: a later edit needs both comments again, while
-merging an untouched main into the pull request does not. After adding a missing comment, re-run the job.
+Anything else said after them stops the publish, whatever its wording. If it was harmless, post the two
+again. Merging <commit> into main must give exactly what landed: a later edit needs a new yes and a new
+check, while merging an untouched main into the pull request does not. Then re-run the job.
 
 This stops honest mistakes. It is not a lock: every agent posts from the same GitHub account, so one
 that lies could write both lines.
 """
 import html, json, os, pathlib, re, subprocess, sys, tempfile, time, urllib.request
 
-YES = re.compile(r'T (yes): ".+", chat "[^"]+", version ([0-9a-f]{7,40})\b')
-NO = re.compile(r'T\b[\s:,]*(?:no|said|says|stop|wait|hold)\b', re.I)
-LEAD = re.compile(r'^(?:\[[\w-]+\]|[\s#_`-])+')   # [name], as posts on the board start, or a heading or list mark
-CHECKED = re.compile(r'Checked: (PASS|FAIL), version ([0-9a-f]{7,40}), by "([^"]+)", built by "([^"]+)"')
+YES = re.compile(r'T yes: "[^"]+", chat "[^"]+", version ([0-9a-f]{7,40})')
+PASS = re.compile(r'Checked: PASS, version ([0-9a-f]{7,40}), by "([^"]+)", built by "([^"]+)"')
 CHECKS = ('checks (browser)', 'checks (pages)', 'checks (rest)')
 
 
@@ -47,45 +45,29 @@ def api(path):
     return json.loads(run('gh', 'api', path).stdout)
 
 
-def read(comments, owner):
-    """The newest word from T and the newest check: (yes, version), (verdict, version, by, built by)."""
-    said = checked = None
-    for c in sorted(comments, key=lambda c: c['created_at']):
+def problems(comments, owner, covers):
+    """Why this pull request may not publish. covers(version) says if that version is what landed."""
+    yes = passed = None
+    for c in sorted(comments, key=lambda c: (c['created_at'], c['id']), reverse=True):
         if (c.get('user') or {}).get('login') != owner:
             continue
-        first = (c['body'] or '').strip().split('\n')[0].replace('*', '')
-        first = LEAD.sub('', first).strip()
-        if m := YES.match(first):
-            said = m.groups()
-        elif NO.match(first):
-            said = ('no', '')
-        elif m := CHECKED.match(first):
-            checked = m.groups()
-        elif re.match(r'checked\b', first, re.I):
-            checked = ('FAIL', '', '', '')
-            print(f"  not in the agreed form, so counted as a FAIL: {first[:120]}")
-        elif first.lower().startswith('t yes'):
-            print(f"  ignored, not in the agreed form: {first[:120]}")
-    return said, checked
-
-
-def problems(said, checked, covers):
-    """Why this pull request may not publish. covers(version) says if that version is what landed."""
-    out = []
-    if not said:
-        out.append('no "T yes:" comment')
-    elif said[0] == 'no':
-        out.append('T said no')
-    elif not covers(said[1]):
-        out.append(f"T's yes is for {said[1][:9]}, and something else landed")
-    if not checked:
-        out.append('no "Checked: PASS" comment')
-    elif checked[0] == 'FAIL':
-        out.append('the newest check is a FAIL')
-    elif checked[2].strip().lower() == checked[3].strip().lower():
+        first = (c['body'] or '').split('\n')[0].strip()
+        if m := YES.fullmatch(first):
+            yes = yes or m
+        elif m := PASS.fullmatch(first):
+            passed = passed or m
+        else:
+            missing = ' and '.join(n for n, m in (('"T yes:"', yes), ('"Checked: PASS"', passed)) if not m)
+            return [f'no {missing} comment after this one: "{first[:100]}"']
+        if yes and passed:
+            break
+    out = [f'no {n} comment' for n, m in (('"T yes:"', yes), ('"Checked: PASS"', passed)) if not m]
+    if yes and not covers(yes[1]):
+        out.append(f"T's yes is for {yes[1][:9]}, and something else landed")
+    if passed and not covers(passed[1]):
+        out.append(f'the check is for {passed[1][:9]}, and something else landed')
+    if passed and passed[2].strip().lower() == passed[3].strip().lower():
         out.append('it was checked by the chat that wrote it')
-    elif not covers(checked[1]):
-        out.append(f"the check is for {checked[1][:9]}, and something else landed")
     return out
 
 
@@ -137,9 +119,8 @@ def gate(live, sha):
             if len(got) < 100:
                 break
             page += 1
-        said, checked = read(comments, owner)
-        why = problems(said, checked, covers_landing(merge, head))
-        print('  ' + ('; '.join(why) if why else f'T yes, and checked by "{checked[2]}"'))
+        why = problems(comments, owner, covers_landing(merge, head))
+        print('  ' + ('; '.join(why) or 'T said yes and a fresh check passed'))
         bad += [f'{name}: {w}' for w in why]
     if bad:
         raise SystemExit('\nNOT PUBLISHED. The live site has not changed.\n- ' + '\n- '.join(bad))
@@ -238,38 +219,33 @@ def selftest():
 
     def c(body, who='o', at=[0]):
         at[0] += 1
-        return {'body': body, 'user': {'login': who}, 'created_at': f'{at[0]:04}'}
+        return {'body': body, 'user': {'login': who}, 'created_at': 'same second', 'id': at[0]}
     A, B = 'a' * 40, 'b' * 40
-    yes = f'T yes: "Push 61, it\'s "good"", chat "Main", version {A}'
-    ok = f'Checked: PASS, version {A[:9]}, by "Fresh", built by "Main"\n\nDetails.'
+    yes = f'T yes: "Push 61, it\'s good", chat "Main", version {A}'
+    ok = f'Checked: PASS, version {A[:9]}, by "Fresh", built by "Main"'
     cases = [   # comments, may publish
         ([c(yes), c(ok)], True),
+        ([c(ok + '\n\nDetails.'), c(yes + '\n\nA note.')], True),
+        ([c('An earlier remark'), c(yes), c(ok), c(ok)], True),
+        ([c(yes), c(ok), c('Checked: FAIL'), c(yes), c(ok)], True),
+        ([c(yes), c(ok), c('T no', 'stranger')], True),
+        ([c(yes, 'stranger'), c(ok, 'stranger')], False),
+        ([], False),
         ([c(yes)], False),
         ([c(ok)], False),
-        ([], False),
-        ([c(yes, 'stranger'), c(ok, 'stranger')], False),
-        ([c(yes), c(ok), c('T no: "wait"')], False),
-        ([c('T no: "wait"'), c(yes), c(ok)], True),
-        ([c(yes), c(ok), c(ok.replace('PASS', 'FAIL'))], False),
-        ([c(yes), c(ok.replace('PASS', 'FAIL')), c(ok)], True),
+        ([c(yes), c('T no'), c(ok)], False),
         ([c(yes), c(ok.replace('"Fresh"', '"main"'))], False),
         ([c(yes.replace(A, B)), c(ok)], False),
         ([c(yes), c(ok.replace(A[:9], B[:9]))], False),
-        ([c('[ares] ' + yes), c('**[duet]** ' + ok)], True),
-        ([c(yes), c(ok), c('[ares] T no, wait')], False),
-        ([c(yes), c(ok), c('**T NO:** wait')], False),
-        ([c(yes), c(ok), c('T said no')], False),
-        ([c(yes), c(ok), c('Checked: FAIL. Broken link')], False),
         *[([c(yes), c(ok), c(stop)], False) for stop in (
-            '## Checked: FAIL', '- Checked: FAIL', 'Checked FAIL', '`Checked: FAIL`', 'T: no', 'T said "no"',
-            'T says stop', '[ares] - T wait', '\n\n### [duet] T hold')],
-        ([c(yes), c(ok), c('Checked FAIL'), c('T: no'), c(yes), c(ok)], True),
-        ([c(yes), c(ok), c('T noticed a typo on another page')], True),
-        ([c('> ' + yes), c('Quoting: ' + ok)], False),
-        ([c('T yes, push it'), c(ok)], False),
+            'T no: "wait"', 'Checked: FAIL, broken link', 'Re-checked: FAIL', '[duet]\nChecked: FAIL', "T: don't publish",
+            'Hold on', '', '> ' + ok, ok.replace('PASS', 'FAIL'))],
+        *[([c(yes), c(bad)], False) for bad in (ok + ' WITHDRAWN', '[void] ' + ok, ok.lower())],
+        *[([c(ok), c(bad)], False) for bad in (yes + '0' * 9, yes + '. Withdrawn', '[void] ' + yes, 'T yes, push it',
+                                               f'T yes: "Push 61?" T said "no", chat "Main", version {A}')],
     ]
     landing_selftest()
-    wrong = [i for i, (cs, want) in enumerate(cases) if (not problems(*read(cs, 'o'), lambda v: A.startswith(v))) != want]
+    wrong = [i for i, (cs, want) in enumerate(cases) if (not problems(cs, 'o', A.startswith)) != want]
     if wrong:
         raise SystemExit(f'publish-gate selftest: wrong answer on cases {wrong}')
     print(f'publish-gate selftest: {len(cases)} cases right')
