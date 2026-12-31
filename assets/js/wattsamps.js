@@ -92,14 +92,12 @@
 
   function trim(n) { return V.f(n, 2); }
 
-  // One wire per voltage, drawn as thick as the current in it.
+  // One card per voltage: the plug picture, the answer, and where that voltage is.
   function rowsFor(watts, amps) {
-    var most = watts !== null ? watts / 12 : amps;
     return VOLTS.map(function (v) {
       var a = watts !== null ? watts / v[0] : amps;
       return '<div class="r"><svg class="vz-l" viewBox="0 0 90 84" aria-hidden="true">' + v[2] + '</svg>' +
-        '<div class="c"><i style="height:' + V.clamp(a * 40 / Math.max(most, 150), 2, 40).toFixed(1) + 'px"></i></div>' +
-        '<div><b>' + (watts !== null ? trim(a) + ' amps' : trim(amps * v[0]) + ' watts') + '</b>' + v[0] + ' volts. ' + v[1] + '</div></div>';
+        '<div><b>' + (watts !== null ? trim(a) + ' amps' : trim(amps * v[0]) + ' watts') + '</b><strong>' + v[0] + ' volts</strong>' + v[1] + '</div></div>';
     }).join('');
   }
 

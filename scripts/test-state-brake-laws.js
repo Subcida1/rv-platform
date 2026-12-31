@@ -219,5 +219,14 @@ check('every table row links to the state it came from', (table.match(/href="htt
     /2 states on this route/.test(r.routeResult.innerHTML));
 })();
 
+(function () {
+  const r = run('CA');
+  r.add.value = 'OH'; r.addBtn.fire('click');
+  r.add.value = 'TN'; r.addBtn.fire('click');
+  const out = r.routeResult.innerHTML;
+  check('a route names Tennessee at its one-axle figure',
+    /<b>Tennessee<\/b> at 1,500 lb gross/.test(out) && /One axle needs brakes/.test(out), out.slice(0, 300));
+})();
+
 console.log(failed ? '\n' + failed + ' failure(s)' : '\nstate trailer brake laws: all checks passed');
 process.exit(failed ? 1 : 0);

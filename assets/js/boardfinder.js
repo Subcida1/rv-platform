@@ -18,6 +18,9 @@
   'use strict';
 
   var DATA = (typeof window !== 'undefined' && window.RV_DINOSAUR) || {};
+  var MORE = (typeof window !== 'undefined' && window.RV_MOREBOARDS) || { sources: [], rows: [] };
+  /* The part of the name before a serial note, so "N611 (serial above 9056491)" is found as N611. */
+  function bare(s) { return String(s).replace(/\s*\(.*$/, ''); }
 
   function norm(s) {
     return String(s == null ? '' : s).toUpperCase().replace(/[^A-Z0-9]/g, '');
@@ -53,6 +56,11 @@
       r = DATA.norcold[i];
       INDEX.push({ kind: 'norcold-model', key: r.model, label: r.model, maker: 'Norcold',
                    board: r.control, eyebrow: r.eyebrow, ranges: [], source: 'norcold' });
+    }
+    for (i = 0; i < MORE.rows.length; i++) {
+      r = MORE.rows[i];
+      INDEX.push({ kind: 'more', key: bare(r[2]), label: r[2], maker: r[1], appliance: r[0],
+                   board: r[3], ranges: [], from: MORE.sources[r[4]] });
     }
     for (i = 0; i < (DATA.norcold_by_part || []).length; i++) {
       r = DATA.norcold_by_part[i];
@@ -101,7 +109,7 @@
     for (j = 0; j < byCore.length; j++) out.push(tag(byCore[j], 'number'));
     var seen = {}, uniq = [];
     for (j = 0; j < out.length; j++) {
-      var key = out[j].kind + '|' + out[j].key;
+      var key = out[j].kind + '|' + out[j].label + '|' + out[j].board;
       if (seen[key]) continue;
       seen[key] = 1; uniq.push(out[j]);
     }
@@ -125,7 +133,7 @@
     find(text).matches.forEach(function (m) {
       if (seen[norm(m.label)] || out.length === 12) return;
       seen[norm(m.label)] = 1;
-      out.push({ value: m.label, label: m.label, sub: KIND[m.kind] });
+      out.push({ value: bare(m.label), label: m.label, sub: m.kind === 'more' ? m.maker + ' ' + m.appliance : KIND[m.kind] });
     });
     return out;
   }
@@ -148,6 +156,15 @@
   }
 
   function recordHtml(r) {
+    if (r.kind === 'more') {
+      var type = r.from[1], who = /^maker/.test(type) ? 'a parts list from the maker' : /^aftermarket/.test(type) ? 'an aftermarket board maker' : 'a parts seller';
+      return '<div class="panel panel-24"><h2 class="form-legend">' + esc(r.maker + ' ' + r.label) + '</h2>'
+        + '<p class="body-15">' + esc(r.appliance.charAt(0).toUpperCase() + r.appliance.slice(1)) + ' control board.</p>'
+        + (r.match === 'number' && r.query ? '<p class="body-15"><b>Check the letters.</b> You typed <b>' + esc(r.query) + '</b>. Confirm your rating plate says <b>' + esc(r.label) + '</b> before you order.</p>' : '')
+        + '<p class="body-15"><b>' + esc(r.board) + '</b> is listed as the replacement.</p>'
+        + (r.board === '91367' ? '<p class="body-15">Older edge-connector boards also need the 92075 adapter.</p>' : '')
+        + '<p class="note-sm">From ' + who + ': <a class="link" href="' + esc(r.from[0]) + '" target="_blank" rel="noopener">see the listing</a>. Match your part number and serial number there before you buy.</p></div>';
+    }
     var h = '<div class="panel panel-24">';
     var label = r.kind === 'ignitor-part' ? r.label : (r.maker + ' ' + r.label);
     h += '<h2 class="form-legend">' + esc(label) + '</h2>';
@@ -217,7 +234,7 @@
   function beforeHtml(matches) {
     var fridge = false;
     for (var i = 0; i < matches.length; i++) {
-      if (/dometic-model|norcold-model|norcold-part|servel-model|dometic-part/.test(matches[i].kind)) fridge = true;
+      if (/dometic-model|norcold-model|norcold-part|servel-model|dometic-part/.test(matches[i].kind) || matches[i].appliance === 'refrigerator') fridge = true;
     }
     var h = '<div class="callout flag flag-injury"><span class="flag-h">Can injure you</span><p class="body-15"><b>Before you open the appliance up:</b> switch it off, '
           + 'shut the propane off at the tank, unplug shore power and turn off the 12-volt supply. A control board '
@@ -238,9 +255,9 @@
     if (state.step === 'none') {
       return '<div class="panel panel-24">'
          + '<h2 class="form-legend">No match. Try the number on the board itself</h2>'
-         + '<p class="body-15">None of Dinosaur\'s four charts list <b>' + esc(state.query) + '</b>. That is '
+         + '<p class="body-15">None of our lists have <b>' + esc(state.query) + '</b>. That is '
          + 'not the same as there being no replacement.</p><ul>'
-         + '<li><b>Newer Norcold refrigerators</b> are not listed by model. Turn the power and propane off, '
+         + '<li><b>Norcold refrigerators:</b> if the model is not found, turn the power and propane off, '
          + 'find the control board on the back of the refrigerator, and type the number printed on it, like '
          + '<b>621267</b>.</li>'
          + '<li><b>Dometic:</b> check the model on the rating plate inside the door, like <b>RM 2652</b>.</li>'

@@ -10,7 +10,7 @@
   "Electrical and roof work can hurt you.",
   "Turn off the breaker before you open any appliance."
  ],
- "after": "Your owner's manual wins where it differs. Also see the <a href=\"checklists/winterize\">winterizing</a> and <a href=\"checklists/spring\">spring</a> checklists, and keep a log: some makers ask for one on warranty claims. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
+ "after": "Your owner's manual is the authority on any step where this list differs. Also see the <a href=\"checklists/winterize\">winterizing</a> and <a href=\"checklists/spring\">spring</a> checklists, and keep a log: some makers ask for one on warranty claims. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
    "key": "place",
@@ -187,7 +187,7 @@
      "id": "tires",
      "text": "Check tire pressure cold, spare included (weekly while in use)",
      "link": [
-      "tools/tire-pressure-by-load",
+      "guides/rv-tire-pressure-by-load",
       "Pressure by load"
      ],
      "aff": "tire gauge, inflator",

@@ -246,19 +246,27 @@
    return V.top('Fuel for this trip', 'Not yet', '', true) + V.say('', head, text);
  }
 
- /* The road: the RV at the start, a pump at each stop, the flag at the end. Pumps stand at the
-    thirsty end, the most stops the trip can need. Past 12 they shrink to dots. */
- function road(r, miles, type) {
-   var stops = r.stopsHigh || 0, pumps = '';
-   for (var i = 1; i <= Math.min(stops, 40); i++) {
-     var x = V.clamp(r.rangeLow * i / miles, 0, 1).toFixed(3);
-     pumps += '<div class="st" style="left:calc(75px + (100% - 120px)*' + x + ')">' +
-       (stops <= 12 ? V.PUMP : '<svg viewBox="0 0 34 46"><circle cx="17" cy="40" r="5" fill="var(--bt-red)"/></svg>') +
-       (stops <= 5 ? V.f(r.rangeLow * i) : '&#160;') + '</div>';
+ var PUMP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V5a1 1 0 0 1 1-1h7a1 1 0 0 1 1 1v15M3.5 20h12M7 8h5M14 11h2a1.5 1.5 0 0 1 1.5 1.5V16a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg>';
+ var FLAG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h12l-3 4 3 4H6"/></svg>';
+
+ /* The route: start, each fuel stop, arrival. Down the page on a phone, across it on a wide screen.
+    Stops are at the thirsty end, the most the trip can need. Past 5, the middle ones fold into one. */
+ function route(r, miles, type) {
+   var stops = r.stopsHigh || 0, items = '';
+   var li = function (cls, mark, head, sub) { return '<li class="' + cls + '"><span class="fc-dot">' + mark + '</span><div><small>' + sub + '</small>' + head + '</div></li>'; };
+   var stop = function (i) { return li('st', PUMP, 'Mile ' + V.f(r.rangeLow * i), 'Fuel stop ' + i); };
+   for (var i = 1; i <= stops; i++) {
+     if (stops <= 5 || i <= 3 || i === stops) items += stop(i);
+     else if (i === 4) items += li('more', '&#8943;', stops - 4 + ' more', stops === 5 ? 'stop' : 'stops');
    }
-   return '<div class="vz-road" role="img" aria-label="' + (r.usable ? stopsText(r.stopsLow, r.stopsHigh) + ' on ' : '') + V.f(miles) + ' miles"><div class="lane"></div>' + pumps +
-     V.rv(PICTURE[type] || 'a', 'veh') + '<div class="beg">Start</div><div class="end">' + V.FLAG + V.f(miles) + ' mi</div></div>';
+   return '<ol class="fc-route" aria-label="' + (r.usable ? stopsText(r.stopsLow, r.stopsHigh) + ' on ' : '') + V.f(miles) + ' miles">' +
+     li('beg', V.rv(PICTURE[type] || 'a'), 'Start', 'Mile 0') + items + li('end', FLAG, 'Mile ' + V.f(miles), 'Arrive') + '</ol>';
  }
+
+ /* A fuel gauge: the quarter you keep in red, the rest is what you burn between stops. */
+ var GAUGE = '<svg class="fc-gauge" viewBox="-14 0 228 112" aria-hidden="true">' +
+   '<path class="keep" d="M20 100A80 80 0 0 1 43.4 43.4"/><path class="burn" d="M43.4 43.4A80 80 0 0 1 180 100"/>' +
+   '<path class="needle" d="M100 100L57 57"/><circle cx="100" cy="100" r="8"/><text x="-12" y="105">E</text><text x="204" y="105">F</text></svg>';
 
  function update() {
    var host = $('fuel-result');
@@ -299,14 +307,14 @@
    /* The budget line is the top of the printed range, never a padded figure of its own. */
    var html = V.top('Fuel for this trip', figure) + (r.isRange
      ? V.say('ok', 'Budget ' + money(r.high), 'That is ' + whole(r.lo) + ' miles per gallon, the thirsty end of what is typical for ' + TYPE_PHRASE[type] + '. ' + milesText(r.galLow) + ' to ' + milesText(r.galHigh) + perGal)
-     : V.say('ok', 'At your ' + whole(r.lo) + ' miles per gallon', milesText(r.galHigh) + perGal)) + road(r, miles, type);
+     : V.say('ok', 'At your ' + whole(r.lo) + ' miles per gallon', milesText(r.galHigh) + perGal)) + route(r, miles, type);
 
    /* The fuel stop block: only when the reader gave a tank size, because the page will not guess one. */
    if (r.stopCost !== undefined) {
      html += '<div class="vz-two"><div><p class="vz-cap">' + stopsText(r.stopsLow, r.stopsHigh) + (r.stopsHigh ? ', about ' + money(r.stopCost) + ' each' : '') + '</p><p class="sz-say">' +
-       (r.stopsHigh ? 'Every ' + (r.isRange ? milesText(r.rangeLow) + ' to ' + milesText(r.rangeHigh) : milesText(r.rangeLow)) + ' miles.' + (r.isRange ? ' The pumps on the road are at the thirsty end.' : '')
+       (r.stopsHigh ? 'Every ' + (r.isRange ? milesText(r.rangeLow) + ' to ' + milesText(r.rangeHigh) : milesText(r.rangeLow)) + ' miles.' + (r.isRange ? ' The stops shown are at the thirsty end.' : '')
          : 'One tank gets you there with a quarter left.') +
-       '</p></div><div class="vz-tank"><p class="vz-cap">Your ' + whole(r.tank) + ' gallon tank</p><div class="bt-shell"><div class="bt-fill" style="width:75%"><i style="width:100%">Burn ' + milesText(r.usable) + ' gal, then fill up</i></div><div class="bt-keep">Keep a quarter</div></div></div></div>';
+       '</p></div><div class="fc-tank">' + GAUGE + '<div><p class="vz-cap">Your ' + whole(r.tank) + ' gallon tank</p><ul><li class="burn">Burn ' + milesText(r.usable) + ' gal, then fill up</li><li class="keep">Keep a quarter</li></ul></div></div></div>';
    }
    host.innerHTML = html + '<p class="note-sm">Driving fuel only. Speed, wind, hills and load move the real figure.</p>';
    V.done('ok', r.isRange ? 'Fuel for this trip, budget the high end' : 'Fuel for this trip', figure);

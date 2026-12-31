@@ -43,25 +43,13 @@ let failures = 0;
 const TOOLS = [
  ['tire-date',  'tools/tire-date-code.html',  {'#dot-code':'0308'},
   'dot-result', 'third week of 2008'],            // NHTSA's own worked example
- ['tire-none', 'tools/tire-pressure-by-load.html', {'#tpl-l0':'2000','#tpl-r0':'2000','#tpl-l1':'2000','#tpl-r1':'2000'},
-  'tpl-results', 'Pick your tire size'],          // own weights, tire never chosen: the example tire must not answer for them
- ['tire-psi',   'tools/tire-pressure-by-load.html', {'#tpl-size':'st225-75r15','#tpl-range':'E','#tpl-axles':'1','#tpl-l0':'2300','#tpl-r0':'2150'},
-  'tpl-results', '65 psi'],                       // Goodyear table: 2,300 lb + 10% = 2,530, first row at or above is 2,540 lb at 65 psi
- ['tire-over',  'tools/tire-pressure-by-load.html', {'[data-set="tpl-kind"][data-v="tt"]':{click:true},'#tpl-r0':'3100'},
-  'tpl-results', '270 lb too much'],              // ST225/75R15 E holds 2,830 lb at its 80 psi maximum
- ['tire-sticker', 'tools/tire-pressure-by-load.html', {'[data-set="tpl-range"][data-v="D"]':{click:true},'#tpl-r0':'2300','#tpl-placard':'80'},
-  'tpl-results', 'no safe number'],               // the sticker asks for 80 and load range D stops at 65
- ['tire-mh',   'tools/tire-pressure-by-load.html', {'[data-set="tpl-kind"][data-v="mh"]':{click:true},'[data-set="tpl-kind"][data-v="tt"]':{click:true}},
-  'tpl-results', 'no safe number'],               // to motorhome and back keeps the trailer's own entries
- ['tire-rear', 'tools/tire-pressure-by-load.html', {'[data-set="tpl-kind"][data-v="mh"]':{click:true},'#tpl-l0':'2800','#tpl-r0':'2800','#tpl-l1':'3600','#tpl-r1':'3600','#tpl-d1':'1','#tpl-size':'mh225-70r195','#tpl-range':'G'},
-  'tpl-results', '80 / 110 psi'],                 // the rear axle said one tire a side before the size was picked, and it stays that way
  ['breaker',    'tools/watts-to-amps.html', {'#e-watts':'2000'},
   'e-breakers', '15 amp breaker Too much'],       // 16.7 amps
  ['fuel-label', 'tools/fuel-cost.html', {'#f-distance':'2000'},
   'vz-ex', 'Still example numbers: fuel price, tank size and RV type.'],
  ['battery',    'tools/battery-runtime.html', {'#bt-t-lithium':{click:true},'#bt-h-one':{click:true},'#b-ah':'300'},
   'bt-answer', '2.1 days'],                       // 300 Ah x 12.8 V x 80% = 3,072 Wh; the starting list is 576+120+400+240+20+75 = 1,431 Wh a day
- ['shore-power', 'tools/shore-power-load.html', {'[data-plug="15"]':{click:true},'#e-a2':{click:true}},
+ ['shore-power', 'tools/shore-power-load.html', {'[data-plug="15"]':{click:true},'#e-a0':{click:true},'#e-a8':{click:true},'#e-a2':{click:true}},
   'e-say', 'Too much'],                           // AC 1,250 + fridge 500 + microwave 1,200 = 2,950 W on a 1,800 W outlet
  ['fuel-cost',  'tools/fuel-cost.html',       {'#f-distance':'300','#f-mpg':'10','#f-price':'4'},
   'fuel-result', '$120'],                         // 300mi / 10mpg x $4

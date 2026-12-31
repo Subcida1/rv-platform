@@ -63,6 +63,8 @@ html[data-mode=dark] .sz{--sz-amber:#f5b13d}
 .sz .sz-step button:disabled{opacity:.4;cursor:default}
 .sz .sz-big{gap:10px}
 .sz .sz-big button{width:52px;height:52px;font-size:1.7rem;background:var(--tint-bg);border-color:var(--tint-edge);color:var(--tint-ink)}
+/* An all-day row has no minus button, so it holds that button's place: 44px and the 4px gap. */
+.sz-app .sz-step output:first-child{margin-left:48px}
 .sz-step output{min-width:66px;text-align:center;font-weight:600;font-size:var(--fs-sm);line-height:1.25}
 .sz-chips{display:flex;flex-wrap:wrap;gap:8px}
 .sz .sz-chip{min-height:44px;padding:8px 14px;border:1px solid var(--border-2);border-radius:999px;background:var(--surface);font-size:var(--fs-sm);font-weight:600}
@@ -95,3 +97,10 @@ html.has-dock .sz .sz-bar{bottom:calc(82px + env(safe-area-inset-bottom))}
 .sz #s-clear[hidden]{display:none}
 @media(max-width:359px){.sz-bars b{font-size:10px;letter-spacing:-.02em}.sz #sz-seas li em{font-size:11px}.sz #sz-seas li svg{display:none}}
 .sz h3.sz-lab{margin:28px 0 10px}
+
+/* Season picker and season icons */
+.szn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:12px 0 4px}
+.sz .szn button{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:60px;padding:8px 2px;border:1px solid var(--border-2);border-radius:12px;background:var(--surface);font-size:var(--fs-sm);font-weight:700}
+.sz .szn button[aria-pressed=true]{border-color:var(--b1);background:var(--tint-bg);box-shadow:inset 0 0 0 2px var(--b1)}
+.szn-ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sz .sz-seas .szn-ic{width:26px;height:26px;stroke-width:1.8;margin-bottom:2px}

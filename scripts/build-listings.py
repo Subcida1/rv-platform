@@ -384,6 +384,10 @@ def validate(data, slug):
         # a profile shows five photos at most
         if len(row.get("ph") or []) > 5:
             bad.append("%s: more than 5 photos" % name)
+        # tags print on the card as written; "t: mobile" and "e: true" reached 42 Texas cards
+        for tag in row.get("g") or []:
+            if re.match(r"[a-z_]+: ", tag):
+                bad.append("%s: tag %r is a field name, not words for a reader" % (name, tag))
         for f in REQUIRED:
             if not str(row.get(f, "")).strip():
                 bad.append("%s: no %s" % (name, f))
@@ -437,6 +441,29 @@ def counts(rows):
         "road": sum(1 for r in rows if r.get("r")),
         "emerg": sum(1 for r in rows if r.get("e")),
     }
+
+
+def title_text(name, c):
+    """The state page title, from the same rows as the cards on the page.
+
+    "Providers", not "Shops", because many of them are mobile only, and parentheses because the
+    mobile ones are inside the total. A state with no mobile provider drops the parentheses.
+    """
+    title = "RV Repair in %s: %d Providers" % (name, c["total"])
+    if c["mobile"]:
+        title += " (%d Mobile)" % c["mobile"]
+    assert len(title) <= 60, "%s: title is %d characters, over 60" % (name, len(title))
+    return title
+
+
+def put_title(text, title, slug):
+    """Write the title into <title>, og:title and twitter:title, or stop: the three must agree."""
+    for pattern in (r"(<title>)[^<]*(</title>)",
+                    r'(<meta property="og:title" content=")[^"]*(")',
+                    r'(<meta name="twitter:title" content=")[^"]*(")'):
+        text, n = re.subn(pattern, lambda m: m.group(1) + esc(title) + m.group(2), text)
+        assert n == 1, "%s: expected one match for %s, found %d" % (slug, pattern, n)
+    return text
 
 
 def _join(parts, oxford=False):
@@ -1133,6 +1160,10 @@ def build(kind):
         text = re.sub(r'(<body[^>]*?data-state-name=")[^"]*(")',
                       r"\g<1>" + data["name"] + r"\g<2>", text, count=1)
         assert 'data-state="%s"' % st in text, "%s: no data-state on <body>" % slug
+
+        # The counts in the title went stale on 23 pages (2026-12-29) because a separate script
+        # wrote them. They come from the rows here, so --check catches a stale one.
+        text = put_title(text, title_text(data["name"], out[(slug, "counts")]), slug)
 
         # the script tags, inside markers, written by nobody else
         text = replace_between(text, TAGS_START, TAGS_END, out[(slug, "script-tags")], "scripts")

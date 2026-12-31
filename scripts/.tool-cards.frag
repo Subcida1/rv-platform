@@ -3,7 +3,7 @@
           <span class="t-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/img/icons/sprite.svg#ic-fuel"/></svg></span>
           <div class="t-hd"><h3 class="t-name">Fuel Cost Calculator</h3><span class="t-verb">Open the calculator<span class="t-arrow" aria-hidden="true">&rsaquo;</span></span></div>
         </div>
-        <div class="t-copy">Miles, MPG, and the price at the pump give what the trip costs, with the planning cushion already added. Any vehicle works: RV types use their real-world MPG range, and cars, SUVs, pickups and motorcycles use the Energy Department average for that kind of vehicle. Your own measured MPG wins over every preset.</div>
+        <div class="t-copy">Miles, MPG, and the price at the pump give what the trip costs, with the planning cushion already added. Any vehicle works: RV types use their real-world MPG range, and cars, SUVs, pickups and motorcycles use the Energy Department average for that kind of vehicle. Your own measured MPG replaces every preset.</div>
         <div class="t-spec">
         <p class="t-spec-l"><b>$552</b> trip fuel, middle</p>
         <p class="t-spec-l">Best case: $477 at 11 MPG &middot; Worst case: $656 at 8 MPG</p>
@@ -23,7 +23,7 @@
         <p class="t-spec-l">Volts: 120 V &middot; Watts: 1,500 W</p>
         <p class="t-spec-l">30-amp service: 3,600 W</p>
         </div>
-        <p class="t-note">Typical figures from Cummins' own chart. Your appliance's label wins.</p>
+        <p class="t-note">Typical figures from Cummins' own chart. Where your appliance's label differs, use the label.</p>
         <div class="t-go" aria-hidden="true">Electrical<span class="t-chev">&rsaquo;</span></div>
       </a>
       <a class="t-card" id="tool-solar-sizing" href="tools/solar-sizing" data-cat="electrical">

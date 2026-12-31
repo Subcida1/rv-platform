@@ -10,7 +10,7 @@
   "Never light an appliance or start a generator with its vent or exhaust still covered.",
   "Tag anything you cover, plug or shut off, so the next person knows."
  ],
- "after": "Your owner's manual wins where it differs. Winterized it? Bring it back with the <a href=\"checklists/spring\">spring checklist</a>. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
+ "after": "Your owner's manual overrides this list wherever the two differ. Winterized it? Bring it back with the <a href=\"checklists/spring\">spring checklist</a>. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
    "key": "place",
@@ -411,7 +411,7 @@
       "wheels"
      ],
      "link": [
-      "tools/tire-pressure-by-load",
+      "guides/rv-tire-pressure-by-load",
       "Tire pressure by load"
      ],
      "aff": "tire covers"

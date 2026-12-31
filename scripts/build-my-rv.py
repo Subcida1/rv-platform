@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets" / "js" / "myrvdata.js"
 OUT_SPECS = ROOT / "assets" / "js" / "myrvspecs.js"
+OUT_DEFAULTS = OUT_SPECS.with_name("rvdefaults.js")
 sys.path.insert(0, str(ROOT / "scripts"))
 import rv_specs as S  # noqa: E402
 
@@ -90,6 +91,27 @@ def specs(models, urls):
     return lines
 
 
+def defaults(lines):
+    """Where a model differs from the usual setup. Two sources: a spec sheet whose floorplans all agree
+    on the fridge or water heater, for that model year only, and _data/rv/defaults.json, each entry
+    read off the maker's own page or brochure."""
+    out = []
+    words = {"Fridge": {"12 volt": "compressor", "Residential": "resfridge"}, "Water heater": {"Tankless": "tankless"}}
+    for line in lines.values():
+        has = {}
+        for col, ids in words.items():
+            if col not in line["cols"] or not line["yr"]:
+                continue
+            i = line["cols"].index(col)
+            said = {p[1][i] for p in line["plans"]}
+            if len(said) == 1 and next(iter(said)) in ids:
+                has[ids[next(iter(said))]] = 1
+        if has:
+            out.append({"mk": line["mk"], "md": line["md"], "from": line["yr"], "to": line["yr"], "has": has})
+    out += load("rv/defaults.json")
+    return sorted(out, key=lambda d: (d["mk"], d["md"], d["from"]))
+
+
 def script(note, name, data):
     body = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     for bad in ("\u2014", "\u2013", "\u00b7", "\u2012", "\u2015"):
@@ -151,7 +173,8 @@ def build():
         "counts": [counts(cid, label) for cid, label in PICKS],
     }
     return {OUT: script("_data/manuals.json, _data/checklists and _data/rv/specs", "RVData", data),
-            OUT_SPECS: script("_data/rv/specs", "RVSpecs", spec_lines)}
+            OUT_SPECS: script("_data/rv/specs", "RVSpecs", spec_lines),
+            OUT_DEFAULTS: script("_data/rv/specs and _data/rv/defaults.json", "RVDefaults", defaults(spec_lines))}
 
 
 if __name__ == "__main__":

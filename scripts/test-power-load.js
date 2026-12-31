@@ -39,13 +39,13 @@ check('20A = 2400W', RV.budgetFor(20) === 2400);
 check('30A = 3600W', RV.budgetFor(30) === 3600);
 check('50A = 12000W', RV.budgetFor(50) === 12000);
 
-// appliance sums: A/C 13.5k (1250/2500) + microwave (1200/1200) + water heater (1400/1400)
+// appliance sums: A/C 13.5k (1250/2500) + microwave (1500/1500) + water heater (1400/1400)
 let s = RV.sumChecked([0, 2, 4]);
-check('run sum 1250+1200+1400', s.run === 3850);
-check('start sum uses max(start,run)', s.start === 2500 + 1200 + 1400);
+check('run sum 1250+1500+1400', s.run === 4150);
+check('start sum uses max(start,run)', s.start === 2500 + 1500 + 1400);
 
 let v = RV.verdict(30, [0, 2, 4]);
-check('3,850 W on 30A is bad', v.level === 'bad' && v.budget === 3600 && v.run === 3850);
+check('4,150 W on 30A is bad', v.level === 'bad' && v.budget === 3600 && v.run === 4150);
 check('same load fits 50A', RV.verdict(50, [0, 2, 4]).level === 'ok');
 v = RV.verdict(30, [0, 5]);
 check('surge case warns', v.level === 'warn' && /start at once/.test(v.text));
@@ -54,7 +54,7 @@ check('2,900 W on 30A (over 80 percent) warns for long runs', v.level === 'warn'
 v = RV.verdict(50, [0, 1, 4, 5, 6]);
 check('7,150 W on 50A warns that it needs both legs', v.level === 'warn' && /both legs/.test(v.text));
 check('50A leg size is exported', RV.LEG_WATTS === 6000);
-v = RV.verdict(50, [0, 1, 8]);
+v = RV.verdict(50, [0, 1, 15]);
 check('ACs and fridge on 50A: start is over one leg', v.start > RV.LEG_WATTS && v.run <= RV.LEG_WATTS);
 check('ACs and fridge on 50A: warns, start may not fit one half', v.level === 'warn' && /one at a time/.test(v.text));
 v = RV.verdict(50, [4, 5, 6, 11]);
@@ -62,7 +62,7 @@ check('5,900 W on 50A warns that one half would be over 80 percent', v.level ===
 v = RV.verdict(30, [1, 4]);
 check('surge warning keeps the 80 percent warning', /start at once/.test(v.text) && /80 percent/.test(v.text));
 check('both ACs alone on 50A still say even on one leg', RV.verdict(50, [0, 1]).text.indexOf('even on one leg') !== -1);
-check('close to the limit still warns about kitchen outlets', /share one 15 or 20 amp/.test(RV.verdict(30, [2, 3, 10]).text));
+check('close to the limit still warns about kitchen outlets', /share one 15 or 20 amp/.test(RV.verdict(30, [2, 4]).text));
 check('one big load has no outlet caution', !/share one/.test(RV.verdict(30, [12]).text));
 check('nothing on is idle', RV.verdict(30, []).level === 'idle');
 
@@ -70,10 +70,10 @@ check('nothing on is idle', RV.verdict(30, []).level === 'idle');
 RV.set(50, [0, 8]);
 check('50A draws no combined 80 percent line', elements['e-gauge'].innerHTML.indexOf('<u') === -1);
 RV.set(30, [0, 2, 4, 9]);
-check('over the limit draws the limit inside the bar', elements['e-gauge'].innerHTML.indexOf('sp-limit') !== -1 && elements['e-gauge'].innerHTML.indexOf('350 W over') !== -1);
+check('over the limit draws the limit inside the bar', elements['e-gauge'].innerHTML.indexOf('sp-limit') !== -1 && elements['e-gauge'].innerHTML.indexOf('650 W over') !== -1);
 RV.set(30, [0, 8]);
-check('AC and fridge on 30A', elements['e-answer'].innerHTML.indexOf('1,750') !== -1 && elements['e-say'].innerHTML.indexOf('You are good') !== -1);
-RV.set(15, [0, 2]);
+check('AC and fridge on 30A', elements['e-answer'].innerHTML.indexOf('1,550') !== -1 && elements['e-say'].innerHTML.indexOf('You are good') !== -1);
+RV.set(15, [0, 3]);
 check('over budget draws the bad gauge and bar', elements['e-gauge'].innerHTML.indexOf('sp-gauge bad') !== -1 && elements['e-bar'].className === 'sz-bar bad');
 check('every number lists its source', elements['e-result'].innerHTML.indexOf('Ask The RV Engineer') !== -1 && elements['e-result'].innerHTML.indexOf('Cummins') !== -1);
 

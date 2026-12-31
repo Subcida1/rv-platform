@@ -121,7 +121,7 @@ check('all four charts are named as sources with a URL',
   check('a no-match says so rather than failing', /No match/.test(none));
   check('  and does not claim there is no replacement',
         /not the same as there being no replacement/.test(none));
-  check('  and says all four charts were searched', /None of Dinosaur's four charts/.test(none));
+  check('  and says our lists were searched', /None of our lists/.test(none));
   check('  and sends the reader to the number printed on the board', /number printed on it/.test(none));
   check('  and does not claim a chart was left unread', !/not read/i.test(none));
 

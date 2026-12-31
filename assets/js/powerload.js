@@ -34,19 +34,37 @@
   var APPLIANCES = [
     ['13,500 BTU air conditioner', 1250, 1250 * AC_START_MULTIPLE, 'Ask The RV Engineer: 1,250 W running, starting 2x'],
     ['15,000 BTU air conditioner', 1500, 1500 * AC_START_MULTIPLE, 'Ask The RV Engineer: 1,500 W running, starting 2x'],
-    ['Microwave', 1200, 0, 'Cummins: 750-1,500 W; a 900 W microwave draws about 1,200'],
-    ['Coffee maker', 1200, 0, 'Cummins: 900-1,200 W'],
+    ['Microwave', 1500, 0, 'Published charts: 1,100 to 2,000 W drawn from the outlet'],
+    ['Coffee maker', 900, 0, 'Cummins: 900-1,200 W'],
     ['Electric water heater, 6 gal', 1400, 0, 'Ask The RV Engineer: 1,400 W on electric'],
     ['Space heater', 1500, 0, 'Cummins: 750-1,500 W; most run at the top of the range'],
     ['Hair dryer', 1500, 0, 'Cummins: 1,200-1,875 W'],
-    ['Converter, charging batteries', 1000, 0, 'Cummins: 500-1,000 W; Ask The RV Engineer: up to 1,500 W'],
-    ['RV refrigerator, on electric', 500, 1000, 'Cummins: 400-1,000 W running; Ask The RV Engineer: absorption fridges start 2x-3x'],
+    ['Converter, charging batteries', 500, 0, 'Typical charging, our estimate. A 60 amp unit can draw 1,000 W at full output (Progressive Dynamics)'],
+    ['RV absorption fridge, on electric', 300, 0, 'Norcold service manual: 300 W, about 2.5 A'],
     ['Television', 100, 0, 'Cummins: 43-600 W'],
     ['Toaster', 1100, 0, 'Cummins: 800-1,400 W'],
     ['Induction cooktop, one burner', 1500, 0, 'Ask The RV Engineer: 1,200-1,800 W'],
     ['Electric kettle', 1500, 0, 'Hamilton Beach 1.7 L kettle: 1,500 W'],
     ['Instant Pot, 6 qt', 1000, 0, 'Instant Pot Duo Plus manual: 1,000 W'],
-    ['Starlink, standard dish', 100, 0, 'Starlink spec sheet: 75-100 W average']
+    ['Starlink, standard dish', 100, 0, 'Starlink spec sheet: 75-100 W average'],
+    ['Residential refrigerator', 180, 900, 'Eugene Water and Electric Board chart: 150 to 250 W running. Starting watts are our estimate'],
+    ['Air fryer', 1500, 0, 'Published wattage chart: 1,500 W'],
+    ['Blender', 350, 850, 'Published wattage charts: 300 to 400 W, about 850 W to start'],
+    ['Hand mixer', 250, 0, 'Hamilton Beach hand mixer: 250 W peak rating'],
+    ['Electric blanket', 100, 0, 'Eugene Water and Electric Board chart'],
+    ['Dehumidifier, 22 pint', 260, 0, 'Frigidaire 22 pint spec: 3.5 A'],
+    ['Mini dehumidifier', 40, 0, 'HouseFresh measured a small Pro Breeze at about 40 W'],
+    ['Tank heater pad', 200, 0, 'Ultra Heat 120 V 12 by 24 inch pad: 202 W'],
+    ['Heated water hose, 25 ft', 150, 0, 'Our estimate from Pirit hose figures: 90 W at 12 ft, 500 W at 100 ft'],
+    ['Laptop', 60, 0, 'Our estimate'],
+    ['Desktop computer', 150, 0, 'Published chart: office tower and monitor, 100 to 400 W'],
+    ['Gaming computer', 400, 0, 'Our estimate inside a published 200 to 800 W range'],
+    ['Extra monitor', 30, 0, 'Eugene Water and Electric Board chart: 20 to 150 W'],
+    ['Inkjet printer', 60, 0, 'Eugene Water and Electric Board chart: 45 to 120 W'],
+    ['PlayStation 5', 210, 0, 'Sony energy disclosure: about 200 to 220 W in a game'],
+    ['Xbox Series X', 155, 0, 'Microsoft lab baseline: 154 W in a game'],
+    ['Xbox Series S', 75, 0, 'Microsoft lab baseline: 74 W in a game'],
+    ['Nintendo Switch 2', 19, 0, 'Our estimate for docked play']
   ];
 
   var ICONS = {
@@ -63,12 +81,27 @@
     hob: '<rect x="6" y="18" width="48" height="26" rx="4"/><circle cx="30" cy="31" r="9"/><circle cx="30" cy="31" r="4"/>',
     kt: '<path d="M18 20h22l3 30H15zM40 24h8v14h-6M22 20l3-6h8l3 6M15 24l-8-6"/>',
     pot: '<rect x="14" y="20" width="32" height="30" rx="6"/><path d="M10 20h40M24 20v-6h12v6M24 36h12"/>',
-    dish: '<path d="M10 14h40l-6 22H16zM30 36v14M20 50h20"/>'
+    dish: '<path d="M10 14h40l-6 22H16zM30 36v14M20 50h20"/>',
+    af: '<rect x="14" y="8" width="32" height="42" rx="10"/><path d="M14 26h32M26 36h8M24 16h12"/>',
+    bl: '<path d="M20 8h22l-3 28H23zM23 36h16l3 16H20zM42 14h6l-2 12h-6M31 45v.1"/>',
+    mx: '<path d="M12 14h30a8 8 0 0 1 0 16H20zM24 30v18M36 30v18M20 48h8M32 48h8"/>',
+    bk: '<rect x="10" y="10" width="40" height="36" rx="6"/><path d="M10 22h40M20 30c0 4 4 4 4 8M34 30c0 4 4 4 4 8"/>',
+    dh: '<rect x="14" y="6" width="32" height="46" rx="6"/><path d="M22 14h16M22 20h16M30 30c-7 8-6 14 0 14s7-6 0-14z"/>',
+    pd: '<rect x="8" y="16" width="44" height="28" rx="4"/><path d="M16 36c4-18 8 6 12-6s8 14 16-6"/>',
+    hs: '<path d="M8 44c0-20 16-20 22-12s22 8 22-12M8 44v8M52 20v-8M4 52h8M48 12h8"/>',
+    lp: '<path d="M14 14h32v24H14zM6 46h48l-8-8H14z"/>',
+    pc: '<rect x="5" y="12" width="34" height="26" rx="3"/><path d="M14 48h16M22 38v10"/><rect x="44" y="8" width="11" height="40" rx="2"/><path d="M49.5 15v.1"/>',
+    pr: '<path d="M16 22V8h28v14M10 22h40v20H10zM18 34h24v18H18z"/>',
+    pad: '<rect x="8" y="18" width="44" height="24" rx="12"/><path d="M16 30h10M21 25v10M39 27v.1M44 33v.1"/>'
   };
   // Same order as APPLIANCES: [icon, short name for the gauge]
   var LOOKS = [['ac', 'AC'], ['ac', 'AC'], ['mw', 'Microwave'], ['cof', 'Coffee'], ['wh', 'Water'], ['heat', 'Heater'],
     ['hair', 'Dryer'], ['chg', 'Charger'], ['fr', 'Fridge'], ['tv', 'TV'], ['to', 'Toaster'], ['hob', 'Cooktop'],
-    ['kt', 'Kettle'], ['pot', 'Pot'], ['dish', 'Starlink']];
+    ['kt', 'Kettle'], ['pot', 'Pot'], ['dish', 'Starlink'],
+    ['fr', 'Fridge'], ['af', 'Air fryer'], ['bl', 'Blender'], ['mx', 'Mixer'], ['bk', 'Blanket'], ['dh', 'Dehum'], ['dh', 'Mini dehum'], ['pd', 'Tank pad'], ['hs', 'Hose'], ['lp', 'Laptop'], ['pc', 'Desktop'], ['pc', 'Gaming PC'], ['tv', 'Monitor'], ['pr', 'Printer'], ['pad', 'PS5'], ['pad', 'Xbox X'], ['pad', 'Xbox S'], ['pad', 'Switch 2']];
+  /* Headings over the tiles. Each number is a row in APPLIANCES. */
+  var GROUPS = [['Heat and cool', [0, 1, 5, 19, 20, 21, 22, 23]], ['Kitchen', [2, 3, 8, 15, 10, 11, 12, 13, 16, 17, 18]],
+    ['Water and power', [4, 7, 6]], ['Work and fun', [9, 24, 25, 26, 27, 28, 29, 30, 31, 32, 14]]];
   var LEG = 6000;
 
   function $(id) { return document.getElementById(id); }
@@ -125,7 +158,7 @@
         'about ' + w(longRun) + ' W, or the plug, cord and pedestal run hot.';
     } else {
       v.level = 'ok'; v.head = 'You are good';
-      v.text = w(headroom) + ' W to spare, even if everything starts at once' +
+      v.text = w(budget - s.start) + ' W to spare, even if everything starts at once' +
         (service == 50 ? ', and even on one leg.' : '.');
     }
     // The hookup is only the first breaker: countertop outlets inside the RV often share one.
@@ -164,16 +197,19 @@
 
     $('e-say').innerHTML = '<p class="sp-say ' + v.level + '"><b>' + esc(v.head) + '</b>' + esc(v.text) + '</p>';
 
-    $('e-appliances').innerHTML = APPLIANCES.map(function (a, i) {
-      return '<button type="button" class="sp-app" data-app="' + i + '" id="e-a' + i + '" aria-pressed="' + (state.on.indexOf(i) > -1) + '">' +
-        '<svg viewBox="0 0 60 56" aria-hidden="true">' + ICONS[LOOKS[i][0]] + '</svg><b>' + esc(a[0]) + '</b><small>' + w(a[1]) + ' W' +
-        (a[2] ? ', starts near ' + w(a[2]) : '') + '</small></button>';
+    $('e-appliances').innerHTML = GROUPS.map(function (g) {
+      return '<h3 class="sp-group">' + g[0] + '</h3><div class="sp-apps">' + g[1].map(function (i) {
+        var a = APPLIANCES[i];
+        return '<button type="button" class="sp-app" data-app="' + i + '" id="e-a' + i + '" aria-pressed="' + (state.on.indexOf(i) > -1) + '">' +
+          '<svg viewBox="0 0 60 56" aria-hidden="true">' + ICONS[LOOKS[i][0]] + '</svg><b>' + esc(a[0]) + '</b><small>' + w(a[1]) + ' W' +
+          (a[2] ? ', starts near ' + w(a[2]) : '') + '</small></button>';
+      }).join('') + '</div>';
     }).join('');
 
     $('e-result').innerHTML = (state.on.length ? '<ul class="sp-list">' + state.on.map(function (i) {
       return '<li><b>' + esc(APPLIANCES[i][0]) + '</b><span>' + w(APPLIANCES[i][1]) + ' W</span><small>' + esc(APPLIANCES[i][3]) + '</small></li>';
     }).join('') + '</ul>' : '<p class="note-sm">Nothing is on yet.</p>') +
-      '<p class="note-sm">Typical published figures. The label on your own appliance wins, and the pedestal breaker is the source of truth.</p>';
+      '<p class="note-sm">Typical published figures. Where the label on your own appliance differs, use the label, and the pedestal breaker is the source of truth.</p>';
 
     var bar = $('e-bar');
     bar.className = 'sz-bar ' + v.level;

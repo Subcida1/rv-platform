@@ -10,7 +10,7 @@
   "A generator or propane heater can fill an RV with carbon monoxide.",
   "Test the CO alarm first, keep exhaust away from windows, and never heat with a stove or grill."
  ],
- "after": "Your owner's manual wins where it differs. Unhitching and leveling are in the <a href=\"checklists/arriving\">campsite setup</a> list, and packing up is in <a href=\"checklists/leaving\">leaving camp</a>. Freezing nights? See <a href=\"checklists/cold-living\">cold weather living</a>.",
+ "after": "Follow your owner's manual wherever it differs from this list. Unhitching and leveling are in the <a href=\"checklists/arriving\">campsite setup</a> list, and packing up is in <a href=\"checklists/leaving\">leaving camp</a>. Freezing nights? See <a href=\"checklists/cold-living\">cold weather living</a>.",
  "options": [],
  "extras": [],
  "gear": [
@@ -151,7 +151,7 @@
     },
     {
      "id": "composting",
-     "text": "Start with an empty liquid bottle and fresh composting material",
+     "text": "Composting toilet: start with an empty liquid bottle and fresh composting material",
      "when": [
       "composting"
      ]

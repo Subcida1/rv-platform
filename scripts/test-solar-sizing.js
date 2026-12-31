@@ -6,7 +6,7 @@ let passed = 0, failed = 0;
 function check(name, cond) { if (cond) passed++; else { failed++; console.log('FAIL: ' + name); } }
 const sb = { window: {}, console, document: { getElementById: () => null } };
 vm.createContext(sb);
-for (const f of ['solarsizing.js', 'solarplaces.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'assets/js', f), 'utf8'), sb);
+for (const f of ['appliances.js', 'solarsizing.js', 'solarplaces.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'assets/js', f), 'utf8'), sb);
 const S = sb.window.RVSolarSizing, D = sb.window.RVSolarPlaces;
 
 const flat = Array(12).fill(5);
@@ -20,10 +20,10 @@ check('lithium bank 2400 Wh, 2 days', S.bankAh(2400, 2, 0) === 470);
 check('lead-acid bank 2400 Wh, 2 days', S.bankAh(2400, 2, 1) === 800);
 check('controller sizes', S.controller(1) === '20 A' && S.controller(4) === '80 A' && S.controller(5) === '100 A' && S.controller(8) === '2 x 100 A');
 check('120 V adds 15 percent, 12 V does not', Math.abs(S.appWh({ w: 100, h: 4, inv: 1 }) - 460) < 1e-9 && S.appWh({ w: 100, h: 4, inv: 1, v12: true }) === 400);
-const apps = [{ w: 50, h: 8, on: 1, m: [0] }, { w: 30, h: 4, on: 1 }, { w: 99, h: 9, on: 0 }];
-check('seasonal items only count in their months', S.dayUse(apps, 0) === 520 && S.dayUse(apps, 6) === 120);
-check('vent fan counts all year', !S.APPS.find(a => a.n === 'Vent fan').m);
-check('steps T asked for', ['LED lights', 'Furnace fan', 'Vent fan'].every(n => S.APPS.find(a => a.n === n).step === 0.5) && S.APPS.find(a => a.n === 'Coffee maker').step === 1 / 6);
+const apps = [{ w4: [50, 0, 0, 0], h4: [8, 0, 0, 0], on: 1 }, { w: 30, h: 4, on: 1 }, { w: 99, h: 9, on: 0 }];
+check('seasonal items only count in their season', S.dayUse(apps, 0) === 520 && S.dayUse(apps, 6) === 120);
+check('furnace off in summer, vent fan on all year', S.APPS.find(a => a.n === 'Furnace fan').h4[2] === 0 && S.APPS.find(a => a.n === 'Roof vent fan').h4.every(h => h > 0));
+check('steps T asked for', ['LED lights', 'Furnace fan', 'Roof vent fan'].every(n => S.APPS.find(a => a.n === n).step === 0.5) && S.APPS.find(a => a.n === 'Coffee maker').step === 1 / 6);
 check('time words', S.hrs(1 / 6) === '10 min' && S.hrs(1) === '1 hour' && S.hrs(1.5) === '1 hr 30 min' && S.hrs(4) === '4 hours');
 
 const names = q => S.search(D, q, 8).map(r => r.name);
@@ -40,5 +40,17 @@ check('every place and ZIP has twelve real months', D.sun.every(m => m.length ==
 const page = fs.readFileSync(path.join(ROOT, 'tools/solar-sizing.html'), 'utf8');
 check('the page cites its sources', /NASA POWER/.test(page) && /Cummins/.test(page) && /Ask The RV Engineer/.test(page));
 check('wiring safety is on the page', /fuse or breaker/.test(page));
+{
+  const w = {};
+  require('vm').runInNewContext(require('fs').readFileSync(require('path').join(__dirname, '../assets/js/appliances.js'), 'utf8'), { window: w });
+  const set = w.RVAppliances.setHours;
+  const own = { cat: 'Yours', h4: [1, 1, 1, 1] }, seasonal = { cat: 'Work', h4: [4, 3, 3, 3] };
+  set(own, 2, 8); set(seasonal, 2, 8);
+  const lap = { cat: 'Work', h4: [4, 3, 3, 3] };
+  set(lap, 0, 3); set(lap, 0, 2.5);
+  check('a seasonal row stays seasonal after its hours match', lap.h4.join() === '2.5,3,3,3');
+  check('an edit to your own row counts in every season', own.h4.join() === '8,8,8,8');
+  check('an edit to a seasonal row changes that season only', seasonal.h4.join() === '4,3,8,3');
+}
 console.log(`solar-sizing test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);
