@@ -4866,9 +4866,14 @@ html[data-theme="dark"] .hero h1 .hl{color:var(--b2)}
    the keyboard or the mouse-down reads as a static panel, which is exactly the
    "not quite finished" a dense grid is prone to.
    ============================================================ */
-.t-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-4)}
-@media(max-width:1000px){.t-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.t-grid{grid-template-columns:minmax(0,1fr)}}
+/* Flex rows, not grid tracks: full rows still span the container width so their cards sit on
+   the exact same 3 (or 2, or 1) columns, while an incomplete last row (two cards on 17 tools at
+   3 columns) centers instead of hugging the left edge (T, 2026-12-31). flex-shrink 1 lets four
+   or three subpixel-rounded boxes share a row without wrapping early. */
+.t-grid{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:var(--space-4)}
+.t-grid > .t-card{flex:0 1 calc((100% - 2 * var(--space-4)) / 3)}
+@media(max-width:1000px){.t-grid > .t-card{flex-basis:calc((100% - var(--space-4)) / 2)}}
+@media(max-width:640px){.t-grid > .t-card{flex-basis:100%}}
 
 .t-card{position:relative;display:flex;flex-direction:column;gap:0;
   padding:var(--space-4);border:1px solid var(--border);border-radius:var(--radius);
@@ -5744,3 +5749,14 @@ a.myrv-row::after{content:"";flex:none;width:8px;height:8px;border:solid var(--t
 @media (max-width:1180px){.hero-pause{right:var(--space-3)}}
 /* a step darker than --text-2: it sits on the map's haze, not on plain page color */
 .hero-scene-on .sub{color:color-mix(in srgb,var(--text) 70%,var(--text-2))}
+
+/* My RV prefill banner on finders (toolmyrv.js): compact tinted strip above the tool, never
+   inside a two-column form grid. */
+.myrv-fill{margin-bottom:var(--space-4);padding:var(--space-4);border:1px solid var(--border);border-left:4px solid var(--brand);border-radius:var(--radius);background:var(--tint-bg);font-size:var(--fs-sm);line-height:var(--lh-body);color:var(--text)}
+.myrv-fill[hidden]{display:none}
+.myrv-fill p{margin:0}
+.myrv-fill .myrv-fill-body{margin-top:var(--space-1)}
+.myrv-fill .myrv-fill-src{margin-top:var(--space-1)}
+.myrv-fill .myrv-fill-edit{margin-left:var(--space-2);font-weight:400}
+.myrv-fill-acts{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-3)}
+.myrv-fill-acts .btn{min-height:44px}
