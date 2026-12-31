@@ -10,7 +10,7 @@
   "Heat in a closed RV can kill a pet or a person fast.",
   "Never leave anyone relying on air conditioning without a backup and a temperature alarm. Confusion, fainting or very hot skin in the heat: call 911."
  ],
- "after": "Your owner's manual wins where it differs. Also see the <a href=\"checklists/monthly\">monthly</a> and <a href=\"checklists/quarterly\">quarterly</a> checklists. AC still not keeping up? <a href=\"/directory/\">Find an RV technician</a>.",
+ "after": "Wherever your owner's manual gives a different step, use that step instead. Also see the <a href=\"checklists/monthly\">monthly</a> and <a href=\"checklists/quarterly\">quarterly</a> checklists. AC still not keeping up? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [
   {
    "key": "place",

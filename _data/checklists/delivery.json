@@ -10,7 +10,7 @@
   "Do not sign or drive away until every fault is written down.",
   "Light nothing until the dealer shows you the propane passed a leak test."
  ],
- "after": "Your owner's manual wins where it differs. Buying a converted bus? Use the <a href=\"checklists/bus\">converted bus checklist</a>. Buying used? Use the <a href=\"checklists/inspection\">used RV inspection</a>.",
+ "after": "Your owner's manual comes first wherever it differs from this list. Buying a converted bus? Use the <a href=\"checklists/bus\">converted bus checklist</a>. Buying used? Use the <a href=\"checklists/inspection\">used RV inspection</a>.",
  "options": [
   {
    "key": "type",
