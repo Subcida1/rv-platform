@@ -1161,7 +1161,7 @@ def build(kind):
                       r"\g<1>" + data["name"] + r"\g<2>", text, count=1)
         assert 'data-state="%s"' % st in text, "%s: no data-state on <body>" % slug
 
-        # The counts in the title went stale on 21 pages (2026-12-29) because a separate script
+        # The counts in the title went stale on 23 pages (2026-12-29) because a separate script
         # wrote them. They come from the rows here, so --check catches a stale one.
         text = put_title(text, title_text(data["name"], out[(slug, "counts")]), slug)
 
