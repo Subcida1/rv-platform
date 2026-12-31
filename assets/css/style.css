@@ -1786,7 +1786,8 @@ footer a:hover{color:var(--text-inv)}
      rule placed earlier in this block has equal specificity and loses to it, so About
      and Contact stayed visible at 390px, the strip ran 509px wide against a 390px
      viewport, and the day/night icon was pushed off the right edge. Order is the whole
-     fix: the hide comes after the show. */
+     fix: the hide comes after the show.
+     My RV sits in the same group, so this rule hides it on a phone too; the burger menu carries it. */
   .util-r a{display:none}
   /* The switch gets the same treatment as the links it sits among: 44px tall, and side
      padding so the icon is not a 14px sliver on a 360px row. It is a button, so the
