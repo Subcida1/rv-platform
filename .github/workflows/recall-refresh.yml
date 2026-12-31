@@ -3,7 +3,7 @@
 # assets/js/brandhub.js hides the list once it is 14 days old, so weekly leaves room for one
 # failed run. A bad or missing answer stops the job (build-brand-hub.py --refresh): nothing is
 # written and the checked date does not move. A good answer becomes a pull request. Nothing
-# goes live until it is merged and the Pages run is approved.
+# goes live until it is merged and passes scripts/publish-gate.py.
 #
 # Needs: Settings > Actions > General > "Allow GitHub Actions to create and approve pull
 # requests". Without it the branch is pushed but no pull request opens, and this run fails.

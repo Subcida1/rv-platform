@@ -5,8 +5,17 @@ name: Deploy to Pages
 # POST /pages/builds errored too. The site is prebuilt static HTML committed to the repo, so
 # there is nothing to compile here - this just publishes the tree.
 
-# A push publishes only after the `checks` workflow passes on it. workflow_dispatch is the
-# manual override.
+# A push publishes only after the `checks` workflow passes on it and scripts/publish-gate.py finds,
+# on every pull request since the live version, T's yes and a passing check by a chat that did not
+# write it. That replaces the Approve tap (T, 2026-12-31: "I'm not doing that anymore, and we need
+# to get it verified"). A stopped publish leaves the live site as it was: add the missing comment and
+# re-run the job. workflow_dispatch goes through the same gate.
+#
+# The gate sits inside the deploy job on purpose: in a job of its own, "Re-run failed jobs" on an old
+# run would reuse its earlier pass.
+#
+# The github-pages environment must allow deployments from `main` only. Without that, a workflow on
+# any branch could name the environment and publish around this file.
 on:
   workflow_run:
     workflows: [checks]
@@ -16,6 +25,9 @@ on:
 
 permissions:
   contents: read
+  checks: read
+  issues: read
+  pull-requests: read
   pages: write
   id-token: write
 
@@ -42,6 +54,21 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          fetch-depth: 0
+
+      # Asks GitHub's own server, as the last deploy step does.
+      - name: Which version is live
+        id: live
+        run: |
+          set -euo pipefail
+          live=$(curl -sf --retry 5 --retry-all-errors --resolve originrv.com:443:185.199.108.153 "https://originrv.com/version.txt?$GITHUB_RUN_ID$GITHUB_RUN_ATTEMPT")
+          echo "live=$live" | tee -a "$GITHUB_OUTPUT"
+
+      - name: T said yes and a fresh check passed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIVE: ${{ steps.live.outputs.live }}
+        run: python3 scripts/publish-gate.py gate "$LIVE" "$SHA"
 
       # One staged copy feeds both hosts. scripts/stage-site.py publishes only what it lists and
       # fails on any file nobody has classified. The folder sits outside the checkout because
@@ -122,3 +149,8 @@ jobs:
           done
           echo "GitHub serves '$got', Cloudflare was sent $SHA"
           exit 1
+
+      - name: The pages that changed open on the live site
+        env:
+          LIVE: ${{ steps.live.outputs.live }}
+        run: python3 scripts/publish-gate.py live "$LIVE" "$SHA"
