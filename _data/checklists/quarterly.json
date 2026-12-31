@@ -210,6 +210,13 @@
      "aff": "dry lubricant"
     },
     {
+     "id": "awningcheck",
+     "text": "On a calm, dry day, with people clear, open the awning and look over the fabric, arms and hardware. Do not take the arms or roller apart: the springs are under tension",
+     "when": [
+      "awning"
+     ]
+    },
+    {
      "id": "slideseals",
      "text": "Inspect and treat the slide seals",
      "when": [

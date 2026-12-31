@@ -89,8 +89,12 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
   .desk-cats button{min-height:38px;padding:0 14px;border:1px solid var(--border-2);border-radius:19px;background:var(--surface);color:var(--text-2);font:inherit;font-size:var(--fs-sm);font-weight:600;cursor:pointer}
   .desk-cats button:hover{border-color:var(--brand);color:var(--text)}
   .desk-cats button[aria-pressed="true"]{border-color:var(--brand);background:var(--brand);color:var(--text-inv)}
-  .desk-all{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-  .desk-all a{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:14px;border:1px solid var(--border);border-radius:14px;background:var(--surface);color:var(--text);text-decoration:none}
+  /* Last row centers when a row is short (18 links in 4 columns leaves 2 on the bottom row). */
+  .desk-all{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:12px}
+  .desk-all a{position:relative;flex:0 1 calc((100% - 36px) / 4);min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:14px;border:1px solid var(--border);border-radius:14px;background:var(--surface);color:var(--text);text-decoration:none}
+  .desk-all-copy{display:none;font-size:var(--fs-sm);line-height:var(--lh-body);color:var(--text-2)}
+  .desk-all.is-open a:not(.desk-all-next) small{display:none}
+  .desk-all.is-open .desk-all-copy{display:block}
   .desk-all a:hover{border-color:var(--brand);background:var(--tint-bg);transform:translateY(-1px)}
   .desk-all-txt b{display:block;font-size:var(--fs-base);line-height:1.25}
   .desk-all-txt small{display:block;margin-top:4px;font-size:var(--fs-sm);line-height:1.4;color:var(--text-2)}
@@ -105,10 +109,10 @@ html.has-dock .app-dock{position:fixed;left:0;right:0;bottom:0;z-index:300;displ
 }
 @media screen and (min-width:601px) and (max-width:1100px){
   .desk-quick{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .desk-all{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .desk-all a{flex-basis:calc((100% - 24px) / 3)}
   .desk-main{grid-template-columns:minmax(0,1fr)}
 }
-@media screen and (min-width:601px) and (max-width:780px){.desk-all{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media screen and (min-width:601px) and (max-width:780px){.desk-all a{flex-basis:calc((100% - 12px) / 2)}}
 @media screen and (min-width:601px) and (max-width:900px){.desk-hero{flex-wrap:wrap}}
 
 @media screen and (max-width:600px){

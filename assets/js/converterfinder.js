@@ -511,6 +511,21 @@
       if (what === 'try') { input.value = b.getAttribute('data-q'); run(input.value); }
       if (what === 'box' || what === 'panel') { last.box = what; show(last); }
     });
+
+    /* My RV gives us the RV, not its converter model. Say so and leave the model box to the
+       reader rather than filling it with the RV's make or guessing a cross-reference. */
+    if (window.RVToolMyRV && window.RVToolMyRV.attach) {
+      var lbl = document.querySelector('label[for="cf-model"]');
+      var h2 = lbl && lbl.closest ? lbl.closest('h2') : null;
+      window.RVToolMyRV.attach({
+        kind: 'converter',
+        before: h2 || box,
+        onFocus: function () {
+          input.scrollIntoView({ block: 'center' });
+          input.focus();
+        }
+      });
+    }
   }
 
   if (typeof document !== 'undefined') {

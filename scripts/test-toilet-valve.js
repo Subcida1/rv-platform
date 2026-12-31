@@ -146,5 +146,16 @@ if (fs.existsSync(PAGE)) {
         unknown.join(', '));
 }
 
+// My RV equipment answers that never map to a pedal/hand-lever kit.
+const allKitParts = Object.values(T.FAMILIES).map((f) => String(f.part));
+['composting', 'cassette', 'notoilet'].forEach((fl) => {
+  const out = T.identify({ flush: fl });
+  const h = T.render(out);
+  check(fl + ' from My RV lands on the non-valve answer, not a kit',
+        out.result === 'no-flush-valve' && allKitParts.every((p) => h.indexOf(p) === -1) && /data-tv="reset"/.test(h));
+});
+check('macerator prefill via electric flush lands on the honest electric result',
+      T.identify({ flush: 'electric' }).result === 'electric' && T.render(T.identify({ flush: 'electric' })).indexOf('385311641') === -1);
+
 console.log(failed ? '\n' + failed + ' failure(s)' : '\nToilet valve finder: all checks passed');
 process.exit(failed ? 1 : 0);

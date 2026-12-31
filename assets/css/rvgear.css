@@ -114,3 +114,6 @@
 .rvf .field{margin-bottom:16px}
 .invite .fine a{color:inherit}
 #cl .chip input:checked+span{text-decoration:none;opacity:1}
+
+/* help links on a checklist must read as links */
+[data-list] .link{color:var(--b1);text-underline-offset:3px}

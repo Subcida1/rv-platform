@@ -150,7 +150,7 @@ def pages():
         ("checklists/inspection.html", "Used RV inspection checklist", "checklist inspection"),
         ("checklists/delivery.html", "New RV walkthrough checklist", "checklist delivery"),
         ("checklists/roadside.html", "Roadside checklist", "checklist roadside"),
-        ("checklists/emergency.html", "Get out fast checklist", "checklist emergency"),
+        ("checklists/emergency.html", "Emergency prep checklist", "checklist emergency"),
         ("checklists/yearly.html", "RV annual checklist", "checklist yearly"),
 
     ]:
