@@ -90,6 +90,11 @@ check('wiring safety is on the page', /fuse or breaker/.test(page));
   check('air conditioner keeps its summer hours when revisited', row('Air conditioner') === '5 hours');
   tap('season', 0);
   check('air conditioner winter edit is remembered after visiting summer', row('Air conditioner') === '30 min');
+  /* Dec 31, 2026: the size counts summer hours, so the winter row has to say so. */
+  const acRow = () => els['sz-apps'].innerHTML.split('<div class="sz-app">').find(r => r.includes('<b>Air conditioner'));
+  check('air conditioner row in winter names the summer hours that set the size', /The size counts 5 hours a day in summer/.test(acRow()));
+  tap('season', 2);
+  check('and says nothing extra in summer', !/The size counts/.test(acRow()));
 }
 console.log(`solar-sizing test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

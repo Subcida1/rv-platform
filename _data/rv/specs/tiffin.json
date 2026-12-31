@@ -68,7 +68,7 @@
       "id": "tiffin-motorhomes-allegro-bay",
       "brand": "Tiffin Motorhomes",
       "model": "Allegro Bay",
-      "type": "class-a",
+      "type": "class-c",
       "model_year": 2027,
       "name_confirmed": true,
       "lineup_url": "https://tiffinmotorhomes.com/wp-content/uploads/2026/02/MY27-Allegro-Bay-Specifications-6.25.pdf",
@@ -143,7 +143,7 @@
           "notes": "Motorhome: GCWR 45,000 lb, hitch 12,000 lb, maximum trailer weight 12,000 lb, fuel 100 gal. Figures from the MY27 spec sheet PDF; the sheet prints no model year inside it (MY27 is in the file name) and several dated versions of the sheet are posted, so this one may not be the newest. Dry weight and cargo capacity not printed. Length is approximate and excludes mirrors and rear ladder. Refrigerator and Aqua-Hot are from the sheet's general features, not per floorplan; Aqua-Hot is a hydronic heat exchanger, so no water heater type is kept. LP capacity not printed. Sleeps printed as 3 to 4 depending on furniture and dinette options; the top figure is kept."
         }
       ],
-      "notes": "Lineup URL is the MY27 spec sheet PDF; the floorplan list is complete per that sheet. No Tiffin web lineup page was read. Front-engine diesel on Freightliner S2RV."
+      "notes": "Lineup URL is the MY27 spec sheet PDF; the floorplan list is complete per that sheet. Front-engine diesel on Freightliner S2RV. Class: the sheet prints none; tiffinmotorhomes.com/models/allegro-bay/ (read 2026-12-31) titles it \"2027 Allegro Bay | Super C\" and lists it under CLASS C."
     },
     {
       "id": "tiffin-motorhomes-allegro-red",

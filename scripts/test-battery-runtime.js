@@ -56,6 +56,8 @@ check('bank in words', B.bankWords('chain', 4) === '2 chains of two 6 V batterie
 
 const page = fs.readFileSync(path.join(ROOT, 'tools/battery-runtime.html'), 'utf8');
 check('the page cites its sources', ['Battle Born', 'Renogy', 'Dakota Lithium', 'Victron', 'Cummins', 'Ask The RV Engineer'].every(s => page.includes(s)));
+check('the page gives Battle Born\'s 32 degree charge limit, not the heated model\'s 25', /not take a charge under 32&deg;F/.test(page) && !/25&deg;F/.test(page));
+check('the page says winter hours are for mild cold', /Winter hours are for mild cold/.test(page));
 check('the answer ships in the page', /<b>10<\/b> <span>hours<\/span>/.test(page));
 
 /* The page itself on a stand-in DOM: season buttons must change rows, total and battery time. */

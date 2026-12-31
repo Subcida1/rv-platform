@@ -265,7 +265,7 @@
     "sources": []
   },
   "directory/index.html": {
-    "hash": "c200cf0620f79ae5",
+    "hash": "832a76b90a165125",
     "status": "unverified",
     "sources": []
   },
@@ -429,7 +429,7 @@
     "sources": []
   },
   "directory/texas.html": {
-    "hash": "b538df111790e9cd",
+    "hash": "8950e4ce303d6a37",
     "status": "unverified",
     "sources": []
   },
@@ -469,7 +469,7 @@
     "sources": []
   },
   "guides/battery-winter-storage.html": {
-    "hash": "f9908e669487b335",
+    "hash": "ce7040025bd9b435",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -520,7 +520,7 @@
     "claims": "a0146313ebc9d955"
   },
   "guides/roof-snow-load.html": {
-    "hash": "103f5ad746d1d3fa",
+    "hash": "d60c19fb9db4958e",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -564,7 +564,7 @@
     "claims": []
   },
   "guides/rv-awning-not-working.html": {
-    "hash": "2a39302828e4f3f2",
+    "hash": "94baac5f10e8e1ba",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -576,7 +576,7 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-disconnect.html": {
-    "hash": "dba9d4c40e46d416",
+    "hash": "3dd540b64fd40e7d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -608,7 +608,7 @@
     "claims": []
   },
   "guides/rv-black-tank-routine.html": {
-    "hash": "25d446da8c5c263f",
+    "hash": "19c19486ec595442",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -620,7 +620,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-black-tank.html": {
-    "hash": "64fffa549a1002db",
+    "hash": "8a19f68d040ce7e4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -641,7 +641,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-condensation-inside.html": {
-    "hash": "4d9e43ec3703aa4a",
+    "hash": "b866689bc21262c4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -675,7 +675,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-driving-motorhome.html": {
-    "hash": "983557224fc583a5",
+    "hash": "ae91e79c8c8ef9f0",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -687,7 +687,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-engine-overheating.html": {
-    "hash": "eecdede7bfe44b25",
+    "hash": "c7c431224b448cfa",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -720,7 +720,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-frame-cracks.html": {
-    "hash": "287a3fc2774bc011",
+    "hash": "c6451d142af8b962",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -729,7 +729,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-fridge-leveling.html": {
-    "hash": "20569fb366baebcf",
+    "hash": "f0d987300cb84eda",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -741,7 +741,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-furnace-carbon-monoxide.html": {
-    "hash": "60e76b6dd3e564a8",
+    "hash": "eac308aa9846bd8c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -809,7 +809,7 @@
     "claims": []
   },
   "guides/rv-heating-off-grid.html": {
-    "hash": "cb909a52eea75a06",
+    "hash": "455be6679cd29a1c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -851,7 +851,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-lithium-battery-not-charging.html": {
-    "hash": "32648ff09b6d3901",
+    "hash": "95ca89c3a8992677",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -860,7 +860,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-macerator-toilet.html": {
-    "hash": "f14c9f2aa46eeb1e",
+    "hash": "14041fb7adb3bac0",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -889,7 +889,7 @@
     "sources": []
   },
   "guides/rv-outlets-not-working.html": {
-    "hash": "8793e7ec4e622145",
+    "hash": "e6b00d1ce2970137",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -913,7 +913,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pre-trip-walkaround.html": {
-    "hash": "1f4b2b8bcc14367e",
+    "hash": "befc1a15b2a466ee",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -925,7 +925,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-detector-beeping.html": {
-    "hash": "d0d0c2aa5900eb87",
+    "hash": "a30bf58eb0ebb169",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -957,7 +957,7 @@
     "claims": []
   },
   "guides/rv-propane-tank-wont-fill.html": {
-    "hash": "e802d974eebf0132",
+    "hash": "967016f6cc851064",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -969,7 +969,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-refrigerator-not-cooling.html": {
-    "hash": "608586a333926cbf",
+    "hash": "4d1d6876f1e99d25",
     "status": "unverified",
     "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
@@ -999,7 +999,7 @@
     "claims": "39cbfa3d61716c6a"
   },
   "guides/rv-sewer-smell.html": {
-    "hash": "6e4fa41ec39b802e",
+    "hash": "b63811fb48815ad5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1011,7 +1011,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-skirting.html": {
-    "hash": "8bec7f104be1c741",
+    "hash": "2270a4c591f7b26a",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1043,7 +1043,7 @@
     "claims": "8557baaf9b567d43"
   },
   "guides/rv-solar-basics.html": {
-    "hash": "d3bc8c143f2879e7",
+    "hash": "6600594b8f38b63c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1076,7 +1076,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-pressure-by-load.html": {
-    "hash": "7a202674d30f0436",
+    "hash": "02357003f1b4cb8c",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1117,7 +1117,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-trailer.html": {
-    "hash": "7edcd918791d1a9e",
+    "hash": "b4d1e858cc9e4648",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1129,7 +1129,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-trailer-wheel-bearings.html": {
-    "hash": "9ef8d86ec804b76b",
+    "hash": "f76a4717ff26bdf2",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1165,7 +1165,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-water-heater-anode-rod.html": {
-    "hash": "4ea65427c4b50cd2",
+    "hash": "86909a4ab469fcaf",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1204,7 +1204,7 @@
     "sources": []
   },
   "guides/rv-water-pressure.html": {
-    "hash": "a5517809ddc239db",
+    "hash": "a4ef60957f158ee4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1279,7 +1279,7 @@
     "claims": []
   },
   "guides/trailer-brakes-required.html": {
-    "hash": "07ed7247b6aadc70",
+    "hash": "08113abda77470b4",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1301,7 +1301,7 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "76cc35f4ff9e6356",
+    "hash": "0f91f43da89feda0",
     "status": "unverified",
     "verified_by": "skirting guide: homepage section count matches its links 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -1396,7 +1396,7 @@
     "claims": []
   },
   "manuals/rv-specs.html": {
-    "hash": "0e166dc69773cb7d",
+    "hash": "92bce13da7b7ebd3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1617,7 +1617,7 @@
     "claims": []
   },
   "tools/rv-anode-rod.html": {
-    "hash": "545dd7393d01e62f",
+    "hash": "1f5efc27b5324f99",
     "status": "unverified",
     "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the change, PASS after re-check. One wording fix only. No spec, waived as before 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
@@ -1782,7 +1782,7 @@
     ]
   },
   "tools/snow-load.html": {
-    "hash": "34dd8b6d01a2b21b",
+    "hash": "7cccfbbff0b879b3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,

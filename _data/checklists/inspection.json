@@ -385,7 +385,7 @@
    "steps": [
     {
      "id": "smell",
-     "text": "Smell for mold, sewage and propane. If you smell propane, get out, shut it off at the tank and stop there"
+     "text": "Smell for mold, sewage and propane. If you smell propane, get out first, touch no switches or flames, shut the tank valve only if you safely can, and call 911 from outside"
     },
     {
      "id": "floor",
@@ -446,7 +446,7 @@
     },
     {
      "id": "shore",
-     "text": "With the water heater switch off, look at the cord and plug for burn marks, then plug in. Check that the battery voltage climbs, so you know the charger works",
+     "text": "With the water heater switch off, look at the cord and plug for burn marks. Turn the outlet's breaker off, plug in, then turn it back on. Check that the battery voltage climbs, so you know the charger works",
      "link": [
       "guides/rv-converter-not-charging",
       "Converter guide"
@@ -458,7 +458,7 @@
     },
     {
      "id": "shorepm",
-     "text": "With the water heater switch off, look at the cord and plug for burn marks, then plug in",
+     "text": "With the water heater switch off, look at the cord and plug for burn marks. Turn the outlet's breaker off, plug in, then turn it back on",
      "when": [
       "pm"
      ]
@@ -578,7 +578,7 @@
     },
     {
      "id": "whfill",
-     "text": "Run a hot tap until it flows steadily, so the water heater is full before anyone turns it on",
+     "text": "Run a hot tap until it flows steadily, so the water heater is full before anyone turns it on. No smoking or flames near the tap: a heater that sat can hold hydrogen, which is extremely flammable",
      "when": [
       "tankheater"
      ]

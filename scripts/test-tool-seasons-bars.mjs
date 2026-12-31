@@ -275,7 +275,7 @@ try {
     return {
       hidden: bar.hidden, display: getComputedStyle(bar).display,
       barBottom: Math.round(br.bottom * 10) / 10, barTop: Math.round(br.top * 10) / 10, barH: Math.round(br.height),
-      footTop: Math.round(fr.top * 10) / 10, anchorBottom: Math.round(ar.bottom * 10) / 10, vh: window.innerHeight,
+      footTop: Math.round(fr.top * 10) / 10, lineBottom: Math.round(document.querySelector('.page-foot').getBoundingClientRect().bottom * 10) / 10, anchorBottom: Math.round(ar.bottom * 10) / 10, vh: window.innerHeight,
       dockTop: dockR ? Math.round(dockR.top * 10) / 10 : null,
     };
   })()`;
@@ -332,6 +332,7 @@ try {
           Math.abs(footStop.barBottom - footStop.footTop) <= 2 &&
           (footStop.dockTop === null || footStop.barBottom <= footStop.dockTop + 2),
         footStop);
+      check(tag + ': the "Something wrong here" line sits clear above the bar', footStop.lineBottom <= footStop.barTop + 1, footStop);
     }
   }
 

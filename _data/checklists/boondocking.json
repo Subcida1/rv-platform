@@ -270,7 +270,7 @@
     },
     {
      "id": "gen",
-     "text": "Run the generator outside only, exhaust away from every window, yours and your neighbors'. Follow quiet hours",
+     "text": "Run the generator outside only, exhaust away from every window, yours and your neighbors'. A portable one goes at least 20 feet from any door, window or vent. Follow quiet hours",
      "when": [
       "generator"
      ],

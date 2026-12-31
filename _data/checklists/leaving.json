@@ -399,7 +399,7 @@
     },
     {
      "id": "bumper",
-     "text": "With the trailer chocked, lower the coupler onto the ball, latch and pin it, then lift slightly with the jack to check it holds. Connect the breakaway cable, crossed safety chains and plug, fit any weight distribution bars, then raise the jack fully",
+     "text": "With the trailer chocked, lower the coupler onto the ball, latch and pin it, then lift slightly with the jack to check it holds. Clip the breakaway cable to a permanent part of the tow vehicle, never the ball or a part that comes off. Connect the crossed safety chains and plug, fit any weight distribution bars, then raise the jack fully",
      "when": [
       "bumper"
      ],
@@ -410,7 +410,7 @@
     },
     {
      "id": "fw",
-     "text": "With the trailer chocked, set the pin box slightly below the hitch plate and back in until the jaws close. Put the truck in park with the brake on, check there is no gap, latch the handle, and connect the power and breakaway cables. With the landing gear still down and nobody between truck and trailer, apply the trailer brakes and pull forward gently. If it holds, raise the gear and close the tailgate",
+     "text": "With the trailer chocked, set the pin box slightly below the hitch plate and back in until the jaws close. Put the truck in park with the brake on, check there is no gap, latch the handle, and plug in the power cable. Clip the breakaway cable to the truck itself, never to a part that comes off. With the landing gear still down and nobody between truck and trailer, apply the trailer brakes and pull forward gently. If it holds, raise the gear and close the tailgate",
      "when": [
       "fifth"
      ],
@@ -421,7 +421,7 @@
     },
     {
      "id": "toys",
-     "text": "Toy hauler: load only when hitched and chocked, with the rear stabilizers lowered again. Stow the patio rails and raise and pin the bed first. Strap toys and fuel cans to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open",
+     "text": "Toy hauler: load only when hitched and chocked, with the rear stabilizers lowered again. Stow the patio rails and raise and pin the bed first. Strap toys to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open. Never carry fuel cans inside, and nobody rides or sleeps in the garage with toys in it",
      "when": [
       "th+towable"
      ],
@@ -429,7 +429,7 @@
     },
     {
      "id": "toysm",
-     "text": "Load only when chocked, with any rear stabilizers lowered again. Stow the patio rails and raise and pin the bed first. Strap toys and fuel cans to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open",
+     "text": "Load only when chocked, with any rear stabilizers lowered again. Stow the patio rails and raise and pin the bed first. Strap toys to solid tie-downs, close fuel valves, shut off and lock the fuel station, and leave the garage vents open. Never carry fuel cans inside, and nobody rides or sleeps in the garage with toys in it",
      "when": [
       "th+motorhome"
      ]
@@ -554,6 +554,13 @@
      ]
     },
     {
+     "id": "norider",
+     "text": "Nobody rides in the trailer",
+     "when": [
+      "towable"
+     ]
+    },
+    {
      "id": "count",
      "text": "Count people and pets, lock the entry door and buckle up"
     }
@@ -633,7 +640,7 @@
     },
     {
      "id": "mthot",
-     "text": "Brakes soft or smelling hot: pull over somewhere safe and let them cool for 10 to 20 minutes. If they still feel wrong, do not drive on",
+     "text": "Brakes soft or smelling hot: pull over somewhere safe and let them cool fully. If they still feel wrong, do not drive on",
      "when": [
       "mountain"
      ]

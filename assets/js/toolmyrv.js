@@ -16,6 +16,8 @@
  *   - Model-line defaults in rvdefaults.js can come from one floorplan in the line. So a
  *     line-level tankless entry OFFERS a one-tap choice and never applies it automatically.
  *     Only the reader's own pick (rv.has) or an exact floorplan spec row (rv.fp) auto-answers.
+ *   - An older RV with a saved floorplan. My RV offers today's floorplans for every year, so a floorplan
+ *     row answers only when the saved year is that row's own year. Otherwise it asks (Dec 31, 2026).
  */
 (function () {
   'use strict';
@@ -101,7 +103,7 @@
     if (!plan || !Array.isArray(line.cols)) return null;
     var wi = line.cols.indexOf('Water heater');
     var src = typeof plan[2] === 'string' && /^https?:\/\//.test(plan[2]) ? plan[2] : '';
-    return { wh: wi >= 0 && plan[1] ? String(plan[1][wi] || '') : '', src: src };
+    return { wh: wi >= 0 && plan[1] ? String(plan[1][wi] || '') : '', src: src, yr: String(plan[4] || line.yr || '') };
   }
 
   /* Model-line defaults from rvdefaults.js. Used for suggestions and a brochure link, never
@@ -128,6 +130,11 @@
     }
     if (h === 'noheater') return { auto: null, label: 'You marked no water heater in My RV. You can still use the finder below for another RV.', src: '' };
     var fp = floorplanSpec(rv, data.specs);
+    if (fp && (fp.wh === 'Tankless' || fp.wh === 'Tank') && (!fp.yr || fp.yr !== String(rv.yr || ''))) {
+      return { auto: null, suggestTankless: true, label: 'The ' + (fp.yr ? fp.yr + ' ' : '') + 'brochure lists a ' + fp.wh.toLowerCase() +
+        ' water heater for this floorplan. ' + (!fp.yr ? 'It gives no model year, so yours can be different.' :
+          rv.yr ? 'Yours is a ' + rv.yr + ', so it can be different.' : 'We do not have the year of yours, so it can be different.') + ' Is yours tankless?', src: fp.src };
+    }
     if (fp && fp.wh === 'Tankless') return { auto: 'tankless', label: 'The brochure spec for this floorplan lists a tankless water heater, which takes no anode rod.', src: fp.src };
     if (fp && fp.wh === 'Tank') return { auto: 'tank', label: 'The brochure spec for this floorplan lists a tank water heater. Pick the name on its data plate below.', src: fp.src };
     var md = modelDefaults(rv, data.defaults);
@@ -272,7 +279,7 @@
         apply();
       }
       if (!window.RVDefaults) loadData('assets/js/rvdefaults.js?v=72ee1a16', 'RVDefaults', later);
-      if (!window.RVSpecs) loadData('assets/js/myrvspecs.js?v=40bcf5c9', 'RVSpecs', later);
+      if (!window.RVSpecs) loadData('assets/js/myrvspecs.js?v=bf06a841', 'RVSpecs', later);
     }
 
     function markManual() {
@@ -296,8 +303,10 @@
       if (typeof opts.onBannerAction === 'function') opts.onBannerAction(act, effectiveAuto(), state);
     });
 
-    window.addEventListener('storage', function (e) { if (!e.key || e.key === 'myrv' || e.key === 'myrv-has') refresh(true); });
-    window.addEventListener('pageshow', function () { refresh(true); });
+    /* Browsers fire pageshow after every load, not only on Back. Redraw only when the saved RV itself
+       changed, or the reader's own answers are wiped. */
+    window.addEventListener('storage', function (e) { if (!e.key || e.key === 'myrv' || e.key === 'myrv-has') refresh(false); });
+    window.addEventListener('pageshow', function () { refresh(false); });
     refresh(true);
     return api;
   }

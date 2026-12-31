@@ -243,7 +243,7 @@
     },
     {
      "id": "tankless-af",
-     "text": "Pump antifreeze through the tankless heater only with a bypass kit, and never if your RV maker says not to",
+     "text": "Truma Combi or AquaGo: drain it, then set its bypass before any antifreeze goes in. No bypass kit? Do not pump antifreeze. Other tankless heaters: do what the maker says",
      "when": [
       "tankless+antifreeze",
       "truma+antifreeze"
@@ -251,8 +251,9 @@
     },
     {
      "id": "tankless-air",
-     "text": "Truma: never put air through it",
+     "text": "Truma Combi or AquaGo: drain it and set its bypass, so no air goes through it. Truma advises against high-pressure air. Other tankless heaters: do what the maker says",
      "when": [
+      "tankless+air",
       "truma+air"
      ]
     },

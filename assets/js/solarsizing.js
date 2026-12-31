@@ -16,7 +16,7 @@
 
   /* The shared list, plus the rows only solar needs. */
   var APPS = A.list(['fridge12', 'lights', 'furnace', 'vent', 'pump', 'phones', 'laptop']).concat([
-    { cat: 'Heat and cool', n: 'Air conditioner, 13,500 BTU', w4: [1250, 1250, 1250, 1250], h4: [0, 1, 5, 1], step: 0.5, inv: 1, on: 0, note: 'Hours the compressor runs' },
+    { cat: 'Heat and cool', n: 'Air conditioner, 13,500 BTU', w4: [1250, 1250, 1250, 1250], h4: [0, 1, 5, 1], step: 0.5, inv: 1, on: 0, summer: 1, note: 'Hours the compressor runs' },
     { cat: 'Everyday', n: 'Propane fridge controls', w4: [18, 18, 18, 18], h4: [24, 24, 24, 24], step: 0, inv: 0, on: 0, note: '' },
     { cat: 'Yours', n: 'Inverter left switched on', w4: [0, 0, 0, 0], h4: [24, 24, 24, 24], step: 0.5, inv: 0, on: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
     { cat: 'Yours', n: 'Your own appliance', w4: [0, 0, 0, 0], h4: [1, 1, 1, 1], step: 0.5, inv: 1, on: 0, type: 1, own: 1, note: '' }
@@ -111,6 +111,9 @@
   function subline(a) {
     var sub = a.on && a.w ? f(appWh(a)) + ' Wh a day' : a.w ? a.w + ' W' : '';
     if (a.note) sub += (sub ? ', ' : '') + a.note;
+    /* The sizing reads the hardest month, so an air conditioner added in winter is still sized for
+       its summer hours. Say so on the row, or the answer jumps with no reason on screen. */
+    if (a.summer && a.on && S.season !== 2 && a.h4[2] > a.h) sub += '. The size counts ' + hrs(a.h4[2]) + ' a day in summer. Tap Summer to change that';
     return sub;
   }
   function appRow(a, i) {

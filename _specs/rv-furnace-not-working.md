@@ -118,7 +118,7 @@ number one in the defect list.
 | C6 | step 3, the sail switch window is 30 seconds | Suburban service manual | READ |
 | C7 | step 4, pre-purge about 15 seconds (Atwood 15 to 17) | Suburban and Atwood service manuals | SOURCED |
 | C8 | step 5, 7 seconds of ignition time (Atwood about 6) | Suburban service manual | READ |
-| C9 | step 6, at least 7 microamps within 7 seconds | Suburban service manual | READ |
+| C9 | at least 7 microamps within 7 seconds, **only for Suburban's 24-volt time-delay furnaces**; no figure is given for the 12-volt RV furnaces (corrected 2026-12-31) | Suburban service manual, 24-volt ignition section | READ |
 | C10 | step 7, three failed attempts then lockout, "Suburban runs the blower for 5 minutes and then shuts down in lockout" | **the 5 minutes belongs to a different condition.** The same document says failed ignition gives "blower will run for 3 minutes and then shutdown in lockout mode", and that 5 minutes is the limit-switch-open condition | WRONG |
 | C11 | step 7, Atwood soft lockout times out after one hour, hard lockout needs the thermostat cycled | Atwood consumer manual | SOURCED |
 | C12 | step 8, 90 second post-purge | Suburban service manual | SOURCED |
@@ -176,7 +176,7 @@ number one in the defect list.
   figure verifiable; it does not make it citable.** So both entries stay unlinked and the wording becomes
   true instead of apologetic: no *maker* copy is published, and Airxcel's own service literature is
   released to its service network. **What the reading bought is verification, not links**: the 9.5-volt
-  board check, the 30-second sail switch window, 7 microamps in 7 seconds, the 12 to 18 second delay, the
+  board check, the 30-second sail switch window, 7 microamps in 7 seconds (24-volt time-delay section only), the 12 to 18 second delay, the
   75 percent rpm gate, the 10.5 to 13.5 volt range, the 11 and 14 inches of water column, the mud dauber
   instruction and the soot warning are all verbatim in the documents, and two errors surfaced that no
   search would have found (C10's minutes, and D11's board families).
@@ -318,6 +318,11 @@ is a burner the board is sensing. Swapping seven for 0.7 would have meant overri
 on a reviewer's assertion, which is the same error in the other direction; printing both removes the trap
 the reviewer identified without pretending to know which document is in error. **This is a maker
 document against a control datasheet, and the page shows the disagreement rather than resolving it.**
+
+**Corrected 2026-12-31.** Both Suburban documents were reopened. The seven microamps sits only in the section
+headed for *"24 VOLT ELECTRONIC IGNITION GAS FURNACES WITH TIME DELAY"*. The 12-volt sections give no
+microamp figure. The page now limits the figure to the 24-volt furnaces and says so; the diagram label and
+description no longer carry a number. Fenwal's 0.7 stays.
 
 **The other nine:**
 

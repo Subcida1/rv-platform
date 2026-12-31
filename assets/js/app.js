@@ -309,6 +309,9 @@
     var dockEls = $$('.app-dock, .app-tabs');
     var headEls = $$('nav.main, .app-bar');
     var footer = document.getElementById('site-footer') || document.querySelector('footer');
+    /* The last line of every calculator ("Something wrong here?") sits right above the footer, where the
+       bar parks. Leave room for the bar under it, or the line can never be read or tapped. */
+    var last = document.querySelector('.page-foot'), room = 0;
     var ticking = false;
     function dockLift(vh) {
       var lift = 0;
@@ -335,6 +338,7 @@
       bars.forEach(function (bar) {
         var anchor = document.getElementById(bar.id.slice(0, -4) + '-top');
         var bh = bar.offsetHeight || 56;
+        if (last && bh + 12 > room) { room = bh + 12; last.style.marginBottom = room + 'px'; }
         var bottom = Math.max(base, footRise);
         /* Once the reader is deep inside the footer (its top edge is higher than the bar can
            rise), let go rather than floating over the footer links or the Back to top band. */
