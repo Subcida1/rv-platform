@@ -121,6 +121,7 @@ window.RV_CONFIG = {
  manualsTowing: 'manuals/towing-and-running-gear',
  manualsSanitation: 'manuals/sanitation-and-tanks',
  manualsChassis: 'manuals/chassis-and-drivetrain',
+ myRv: 'my-rv',
  about: 'about',
  contact: 'contact',
  privacy: 'privacy',
