@@ -578,7 +578,7 @@
     },
     {
      "id": "whfill",
-     "text": "Run a hot tap until it flows steadily, so the water heater is full before anyone turns it on. No smoking or flames near the tap: a heater that sat can hold hydrogen, which is extremely flammable",
+     "text": "Run a hot tap until it flows steadily, then 5 to 10 minutes more, before anyone turns the water heater on. No smoking or flames near the tap: a heater that sat can hold hydrogen, which is extremely flammable",
      "when": [
       "tankheater"
      ]

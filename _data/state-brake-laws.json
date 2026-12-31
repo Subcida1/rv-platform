@@ -127,7 +127,8 @@
    "section": "RSMo 307.170",
    "url": "https://revisor.mo.gov/main/OneSection.aspx?section=307.170",
    "quote": "Brakes: All motor vehicles, except motorcycles, shall be provided at all times with two sets of adequate brakes, kept in good working order, and motorcycles shall be provided with one set of adequate brakes kept in good working order.",
-   "breakaway": null
+   "breakaway": null,
+   "figNote": "This does not mean you can tow without brakes. Read Missouri's own answer above."
   },
   {
    "code": "MT",
@@ -227,13 +228,14 @@
    "name": "Utah",
    "threshold": null,
    "shape": "performance",
-   "appliesTo": "no trailer weight threshold: the rule is a stopping standard, forty feet from 20 mph on a level dry hard surface, for a vehicle or combination",
-   "extra": "Utah's Department of Public Safety also adopts federal brake rules, 49 CFR 393.40 to 393.50, as the state's braking standards (rule R714-300-3). Those call for brakes on all wheels, and let a trailer of 3,000 lb or less go without only if its axle weight is no more than 40 percent of the tow vehicle's. The rule does not say whether it reaches a private RV, so treat brakes as required.",
+   "appliesTo": "no trailer weight threshold: the rule is a stopping standard, forty feet from 20 mph on a level dry hard surface, for a vehicle or combination. The state also adopts federal brake rules, so treat brakes as required",
+   "extra": "Utah's Department of Public Safety also adopts the 1996 edition of the federal brake rules, 49 CFR 393.40 to 393.50, as the state's braking standards (rule R714-300-3). Those call for brakes on all wheels, and let a trailer of 3,000 lb or less go without only if its axle weight is no more than 40 percent of the tow vehicle's. The rule does not say whether it reaches a private RV, so treat brakes as required.",
    "section": "Utah Code 41-6a-1623",
    "url": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6A-S1623.html",
    "quote": "A motor vehicle and a combination of vehicles shall have a service braking system which will stop the motor vehicle or combination of vehicles within: (a) 40 feet from an initial speed of 20 miles per hour on a level, dry, smooth, hard surface; or (b) a shorter distance as may be specified by the department in accordance with federal standards.",
    "breakaway": "The federal rules Utah adopts by rule R714-300-3 call for brakes that apply on their own if the trailer breaks away and stay on for at least 15 minutes. The rule does not say whether it reaches a private RV, so treat this as required.",
-   "breakawayUrl": "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R714-300-3"
+   "breakawayUrl": "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R714-300-3",
+   "figNote": "Treat brakes as required. Utah also adopts federal brake rules."
   },
   {
    "code": "WA",

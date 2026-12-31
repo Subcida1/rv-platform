@@ -135,7 +135,7 @@
       /* Dec 31, 2026: Coleman-Mach 1976-523 asks for a 20 amp breaker and 12 gauge wire for each air
          conditioner. The running watts alone fit a 15 amp outlet, so the sum used to say it was fine. */
       v.level = 'bad'; v.head = 'Not on a 15 amp outlet';
-      v.text = 'Coleman-Mach calls for a 20 amp breaker and 12 gauge wire for each air conditioner, and a unit that runs for hours can overheat a 15 amp outlet or cord.' +
+      v.text = 'Coleman-Mach\'s 48000 series manual calls for a 20 amp breaker and 12 gauge wire for each air conditioner, and a unit that runs for hours can overheat a 15 amp outlet or cord.' +
         (headroom < 0 ? ' These also draw ' + w(run) + ' W running, more than the ' + w(budget) + ' W it supplies.' : '');
     } else if (headroom < 0) {
       v.level = 'bad'; v.head = 'Too much. The breaker will trip.';
@@ -162,13 +162,13 @@
     } else if (run > longRun) {
       v.level = 'warn'; v.head = 'Close to the limit';
       v.text = 'These fit, with ' + w(headroom) + ' W to spare, but that is over 80 percent of the hookup. Fine for a ' +
-        'short run. For loads that run for hours, such as an air conditioner and the water heater, keep the total under ' +
+        'short run. For loads that run for hours, such as ' + (service == 15 ? 'a space heater' : 'an air conditioner and the water heater') + ', keep the total under ' +
         'about ' + w(longRun) + ' W, or the plug, cord and pedestal run hot.';
     } else {
       v.level = 'ok'; v.head = 'You are good';
       // An air conditioner's 2x start is a typical figure (Onan says 3 to 4 times), so no promise about it.
       v.text = w(budget - s.start) + ' W to spare on typical figures' + (ac ? '' : ', even if everything starts at once') +
-        (service == 50 ? ', and even on one leg.' : '.') + (ac ? ' An older air conditioner can pull more when it starts.' : '');
+        '.' + (service == 50 ? ' If it all sits on one ' + w(LEG) + ' W leg, that leg has ' + w(LEG - s.start) + ' W to spare.' : '') + (ac ? ' An older air conditioner can pull more when it starts.' : '');
     }
     // The hookup is only the first breaker: countertop outlets inside the RV often share one.
     if (v.level !== 'idle' && v.level !== 'bad' && indices.filter(function (i) { return APPLIANCES[i][1] >= 900; }).length > 1) {

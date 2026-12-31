@@ -520,7 +520,7 @@
     "claims": "a0146313ebc9d955"
   },
   "guides/roof-snow-load.html": {
-    "hash": "d60c19fb9db4958e",
+    "hash": "3d7130757d246a49",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -564,7 +564,7 @@
     "claims": []
   },
   "guides/rv-awning-not-working.html": {
-    "hash": "94baac5f10e8e1ba",
+    "hash": "30f847ea685ec748",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -641,7 +641,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-condensation-inside.html": {
-    "hash": "b866689bc21262c4",
+    "hash": "718e68409341db02",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -729,7 +729,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-fridge-leveling.html": {
-    "hash": "f0d987300cb84eda",
+    "hash": "ad44bc0109d5540f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -851,7 +851,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-lithium-battery-not-charging.html": {
-    "hash": "95ca89c3a8992677",
+    "hash": "947d5a7c81b6c2db",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -969,7 +969,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-refrigerator-not-cooling.html": {
-    "hash": "4d1d6876f1e99d25",
+    "hash": "ac43243eb0d9ad0b",
     "status": "unverified",
     "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
@@ -1011,7 +1011,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-skirting.html": {
-    "hash": "2270a4c591f7b26a",
+    "hash": "ac4ecb7a1a68d46d",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1076,7 +1076,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-tire-pressure-by-load.html": {
-    "hash": "02357003f1b4cb8c",
+    "hash": "b8649581361c68e5",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1129,7 +1129,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-trailer-wheel-bearings.html": {
-    "hash": "f76a4717ff26bdf2",
+    "hash": "dc70d847b8d6f0e6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1782,7 +1782,7 @@
     ]
   },
   "tools/snow-load.html": {
-    "hash": "7cccfbbff0b879b3",
+    "hash": "d9baa74b35e76edd",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,

@@ -154,7 +154,7 @@
     },
     {
      "id": "electric",
-     "text": "Use an electric heater only as extra: 1,500 watts or less, on low or medium, never high. Plug it straight into a wall outlet, keep it at least 3 feet from bedding and anything else that can burn, and turn it off when you leave or sleep. Running it on high for long with other appliances can damage your shore power cord or electrical system",
+     "text": "Use an electric heater only as extra: 1,500 watts or less, on low or medium, never high. Plug it straight into a wall outlet, keep it at least 3 feet from bedding and anything else that can burn, never leave it alone, and turn it off when you sleep. Running it on high for long with other appliances can damage your shore power cord or electrical system",
      "link": [
       "tools/shore-power-load",
       "Shore power load"

@@ -349,14 +349,14 @@
     },
     {
      "id": "pro",
-     "text": "If it was hit, burned or flooded, have the brakes, wiring and propane checked before you use or move it",
+     "text": "If it was hit, burned or flooded, have the brakes, wiring and propane checked before you use or move it. Gas control valves, breakers, GFCIs and fuses that were under water must be replaced, even if they still work",
      "when": [
       "road"
      ]
     },
     {
      "id": "propm",
-     "text": "If it was hit, burned or flooded, have the wiring and propane checked before you use it",
+     "text": "If it was hit, burned or flooded, have the wiring and propane checked before you use it. Gas control valves, breakers, GFCIs and fuses that were under water must be replaced, even if they still work",
      "when": [
       "pm"
      ]
