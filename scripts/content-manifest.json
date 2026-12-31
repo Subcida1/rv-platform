@@ -27,10 +27,10 @@
     "claims": []
   },
   "checklists/boondocking.html": {
-    "hash": "56cb09cda2f4115d",
+    "hash": "9fa33d7b1eabfc77",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Composting wording and slide toppers rule checked against code by a fresh Sonnet review, 2026-12-30",
+    "verified_at": "2026-12-30",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -94,10 +94,10 @@
     "claims": []
   },
   "checklists/leaving.html": {
-    "hash": "5123077d2ec56d82",
+    "hash": "a8ac2796cc67f307",
     "status": "verified",
-    "verified_by": "My RV on the checklists: fresh Sonnet review of changed wording against code, 2026-12-29, findings fixed and passed",
-    "verified_at": "2026-12-29",
+    "verified_by": "Composting wording and slide toppers rule checked against code by a fresh Sonnet review, 2026-12-30",
+    "verified_at": "2026-12-30",
     "sources": [],
     "spec": null,
     "spec_waived": true,
