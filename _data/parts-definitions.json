@@ -15,7 +15,7 @@
     "does": "the foam gasket that seals the AC to the roof opening, and the cover over the unit itself"
   },
   "air-suspension-and-helper-springs": {
-    "does": "air bags or added coils at the existing springs that hold the load level, without raising the weight the vehicle is rated to carry"
+    "does": "air bags or added coils that work with the existing springs to hold the load level, without raising the weight the vehicle is rated to carry"
   },
   "air-system-compressor,-dryer,-governor": {
     "does": "the motorhome's onboard air plant that builds pressure for brakes and suspension and removes moisture before it reaches the tanks"
@@ -60,7 +60,7 @@
     "does": "the load center with the household breakers, splitting incoming AC power into separate circuits through the coach"
   },
   "bumper-and-rear-rack": {
-    "does": "the bar across the back, often hollow to hold a sewer hose, which some makers say must not carry a rack, so check your manual"
+    "does": "the bar across the back, often hollow to hold a sewer hose; check your manual, because not every bumper may carry a rack"
   },
   "cabinets,-drawers-and-latches": {
     "does": "the cabinet boxes, drawer slides, hinges, struts and latches that hold gear and stay shut on the road"
@@ -291,7 +291,7 @@
     "does": "the steering box, tie rods and drag link that turn the front wheels, set so the coach tracks straight"
   },
   "surge-protector-and-ems": {
-    "does": "a surge protector absorbs power spikes; an EMS also checks voltage and wiring and cuts power when it reads bad, which plain surge protectors do not"
+    "does": "a surge protector absorbs power spikes, and some only show wiring faults on lights; an EMS also cuts the power when voltage or wiring is bad"
   },
   "suspension-and-shocks": {
     "does": "the springs, air bags and shocks that carry the body's weight and soak up the road between axle and frame"

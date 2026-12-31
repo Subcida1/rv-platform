@@ -954,7 +954,7 @@
           "id": "air-suspension-and-helper-springs",
           "n": "Air suspension and helper springs",
           "aka": "air bags|sumo springs|helper springs",
-          "does": "air bags or added coils at the existing springs that hold the load level, without raising the weight the vehicle is rated to carry",
+          "does": "air bags or added coils that work with the existing springs to hold the load level, without raising the weight the vehicle is rated to carry",
           "fails": [
             "air leak",
             "bag rupture",
@@ -1192,7 +1192,7 @@
           "id": "surge-protector-and-ems",
           "n": "Surge protector and EMS",
           "aka": "EMS|surge guard|electrical management",
-          "does": "a surge protector absorbs power spikes; an EMS also checks voltage and wiring and cuts power when it reads bad, which plain surge protectors do not",
+          "does": "a surge protector absorbs power spikes, and some only show wiring faults on lights; an EMS also cuts the power when voltage or wiring is bad",
           "fails": [
             "nuisance shutdowns",
             "low voltage trip",
@@ -5003,7 +5003,7 @@
           "id": "bumper-and-rear-rack",
           "n": "Bumper and rear rack",
           "aka": "rear bumper|bumper hitch|bike rack",
-          "does": "the bar across the back, often hollow to hold a sewer hose, which some makers say must not carry a rack, so check your manual",
+          "does": "the bar across the back, often hollow to hold a sewer hose; check your manual, because not every bumper may carry a rack",
           "fails": [
             "bumper pulled from the frame by a loaded rack",
             "rust",
@@ -6316,7 +6316,7 @@
           "id": "fire-extinguisher",
           "n": "Fire extinguisher",
           "aka": "rv fire extinguisher|dry chemical|foam",
-          "does": "puts out a small fire once everyone is out and your own way out is clear; for anything bigger, stay out and call 911",
+          "does": "puts out a small fire once everyone is out, 911 is called and your own way out is clear; for anything bigger, stay out",
           "fails": [
             "expired",
             "discharged",

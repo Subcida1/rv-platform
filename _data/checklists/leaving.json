@@ -274,7 +274,7 @@
    "steps": [
     {
      "id": "dump",
-     "text": "Dump black first, then gray; close both valves",
+     "text": "Dump black and close its valve, then dump gray and close that one",
      "when": [
       "standard",
       "macerator"

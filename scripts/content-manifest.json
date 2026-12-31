@@ -54,9 +54,9 @@
     "claims": []
   },
   "checklists/delivery.html": {
-    "hash": "34d462417e92da4d",
+    "hash": "f598c9fe39fa4085",
     "status": "verified",
-    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -94,9 +94,9 @@
     "claims": []
   },
   "checklists/leaving.html": {
-    "hash": "cfe08924486d4a10",
+    "hash": "ab442ab614549f52",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -114,9 +114,9 @@
     "claims": []
   },
   "checklists/quarterly.html": {
-    "hash": "72200e43cd96a313",
+    "hash": "4c933b19b70ace36",
     "status": "verified",
-    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -134,9 +134,9 @@
     "claims": []
   },
   "checklists/spring.html": {
-    "hash": "2e3569b7b47c266f",
+    "hash": "88d20bab7bd416d0",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -144,9 +144,9 @@
     "claims": []
   },
   "checklists/storage.html": {
-    "hash": "7e58b12df9b27409",
+    "hash": "97b64c3ced2069d6",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -174,9 +174,9 @@
     "claims": []
   },
   "checklists/yearly.html": {
-    "hash": "74fdf8a339cf5190",
+    "hash": "de82f87bfb64cd76",
     "status": "verified",
-    "verified_by": "Fresh Sonnet subagent, no drafting context: reviewed changed words against origin/main for accuracy, safety, step order and help links. Passed, no edits.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -481,9 +481,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/de-winterize-rv.html": {
-    "hash": "0e0e455cb3ffbc23",
+    "hash": "396b2edd816bcd2f",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): changed lines read and corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,
@@ -1083,9 +1083,9 @@
     "sources": []
   },
   "guides/rv-tire-replacement.html": {
-    "hash": "4c04a9e13dbb031c",
+    "hash": "e836fa0367347052",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Not seen on a real phone.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): changed lines read and corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/rv-tire-replacement.md",
@@ -1259,7 +1259,7 @@
     "claims": []
   },
   "guides/tires-winter.html": {
-    "hash": "296d492a0d116b53",
+    "hash": "649b4ef6b77b646a",
     "status": "unverified",
     "verified_by": "Fresh Claude Opus 5.5 review 2026-12-26 of the one added source line, checked against the Carlisle PDF: PASS 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -1386,7 +1386,7 @@
     "claims": []
   },
   "manuals/recalls.html": {
-    "hash": "06c7ce96133a6028",
+    "hash": "4ddb49bf85182a21",
     "status": "unverified",
     "verified_by": "2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review.",
     "verified_at": null,
@@ -1411,7 +1411,7 @@
     "claims": []
   },
   "manuals/start-here.html": {
-    "hash": "2cb2361c08c58ac8",
+    "hash": "3d62f8fd83a2c04f",
     "status": "unverified",
     "verified_by": "CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed. 2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review.",
     "verified_at": null,
@@ -1451,7 +1451,7 @@
     "claims": []
   },
   "parts/index.html": {
-    "hash": "70c3b39b5245d655",
+    "hash": "2d3d0e7ccb37477e",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "sources": [],
@@ -1804,9 +1804,9 @@
     "claims": []
   },
   "tools/state-trailer-brake-laws.html": {
-    "hash": "840199da2c2b3838",
+    "hash": "c30fa4f15277b574",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": null,

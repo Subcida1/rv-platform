@@ -274,7 +274,7 @@
         "Clean the tires with soap and water first, then cover them from sunlight and ultraviolet rays.",
         "Store away from high ozone areas. Do not park next to electric generators, transformers or mercury vapor lamps.",
         "Put a barrier between the tire and the ground.",
-        "Goodyear's storage bulletin says to keep the recommended pressure and move the vehicle at least every three months. Michelin's RV tire guide says to inflate to the maximum pressure on the sidewall for storage. Follow the maker of your tires, and reset to the placard pressure before you drive.",
+        "Goodyear's storage bulletin says to keep the recommended pressure and move the vehicle at least every three months. Michelin's RV tire guide says to inflate to the maximum pressure on the sidewall for storage. Follow the maker of your tires, and reset to your normal driving pressure before you drive.",
         "Do not use tire dressings that contain petroleum products, alcohol or silicones. They cause deterioration or cracking and accelerate the aging process."
        ]
       },
@@ -489,7 +489,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Braking.</b> More weight takes longer to stop, and a motorhome carries a lot of it. One thing that surprises new owners: the RV's service brakes are sized for the RV, not for whatever it is towing. The brakes are rated to operate at the gross vehicle weight rating (GVWR), not for the combined weight of RV and towed vehicle, and that figure is not the amount of weight the brakes alone can stop. That is why a towed vehicle needs its own supplemental braking system, The RV Industry Association puts the threshold at about 3,000 lb in most states."
+       "html": "<b>Braking.</b> More weight takes longer to stop, and a motorhome carries a lot of it. One thing that surprises new owners: the RV's service brakes are sized for the RV, not for whatever it is towing. The brakes are rated to operate at the gross vehicle weight rating (GVWR), not for the combined weight of RV and towed vehicle, and that figure is not the amount of weight the brakes alone can stop. That is why a towed vehicle needs its own supplemental braking system. The RV Industry Association puts the threshold at about 3,000 lb in most states."
       },
       {
        "kind": "p",
@@ -523,17 +523,17 @@
       {
        "kind": "list",
        "items": [
-        "Chock the trailer wheels, and leave the chocks in until the tug test.",
+        "Chock the trailer wheels, and leave the chocks in until the tug test. Then wind the stabilizers all the way up.",
         "Open the coupler latch before backing up, not after.",
         "Raise the tongue with the tongue jack so the coupler clears the ball, higher than you think you need.",
         "Back the tow vehicle until the ball is under the coupler, then put it in park with the parking brake on.",
         "Lower the coupler onto the ball until it is fully seated, then close the coupler latch and fit the safety pin. <b>Test the lock:</b> raise the tongue jack until the back of the tow vehicle lifts about an inch. If the coupler comes off the ball instead, it is not locked, so lower it and start again.",
         "Install the weight distribution bars and sway control as the hitch maker directs, then lower the jack.",
-        "Retract the tongue jack fully, and be sure the stabilizer jacks are retracted.",
+        "Retract the tongue jack fully, and look again that every stabilizer is up.",
         "Clip the breakaway cable to a permanent part of the tow vehicle, never the ball, the safety chains or a part that comes off.",
         "Cross the safety chains under the coupler and attach them to the tow vehicle.",
         "Plug in the trailer connector and test the lights, turn signals, brakes and running lights.",
-        "Take the chocks out, then do the tug test: with everything connected, pull forward gently and stop, then get out and look at the coupler again."
+        "Take the chocks out, then do the tug test: with everything connected, pull forward gently and stop. Put the tow vehicle in park with its parking brake on, then get out and look at the coupler again."
        ]
       },
       {
@@ -625,7 +625,7 @@
         "Shine a light on the jaws. They must be closed all the way around the king pin. Then pin the handle. If the handle will not close or the pin will not go in, it is not locked, so start again.",
         "Plug in the power cable, clip the breakaway cable to a permanent part of the truck, and raise the tailgate.",
         "With nobody between truck and trailer, release the truck's brake, apply the trailer brakes with the controller and try to pull forward slowly. The trailer should hold the truck back.",
-        "Only then raise the landing gear all the way, test the lights and take the chocks out."
+        "Put the truck back in park with its parking brake on. Only then raise the landing gear all the way, test the lights and take the chocks out."
        ]
       },
       {

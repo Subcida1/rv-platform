@@ -251,6 +251,13 @@
      ]
     },
     {
+     "id": "trbleach",
+     "text": "Truma Combi: never let bleach into it. Bypass it before you sanitize, and flush the lines until the bleach smell is gone before you open it again. No bypass? Use no bleach, and follow Truma's own cleaning instructions",
+     "when": [
+      "truma"
+     ]
+    },
+    {
      "id": "sanitize",
      "text": "Sanitize the fresh tank and lines, then flush",
      "link": [

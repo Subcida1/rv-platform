@@ -549,7 +549,7 @@
    "threshold": "3,000 lb gross",
    "shape": "inspection",
    "appliesTo": "a trailer over 3,000 lb gross must fail its periodic inspection if it has no brakes worked from the tow vehicle, so the threshold sits in the inspection standard rather than in an equipment mandate",
-   "extra": "The same chapter sets a separate list for trailers of 3,000 lb or less, which does not include brakes. Honolulu's and Hawaii County's own traffic codes go further, so treat brakes as required from 3,000 lb. Below that, check the trailer's weight against the tow vehicle's: brakes can be required over 40 percent in Hawaii County and 50 percent in Honolulu.",
+   "extra": "The same chapter sets a separate list for trailers of 3,000 lb or less, which does not include brakes. Honolulu's and Hawaii County's own traffic codes go further, so treat brakes as required from 3,000 lb. Below that, check the trailer's weight against the tow vehicle's: brakes can be required over 40 percent in Hawaii County and from 50 percent in Honolulu.",
    "section": "Hawaii Administrative Rules 19-133.2-40",
    "url": "https://hidot.hawaii.gov/administration/files/2025/07/HAR_19_133_2_Periodic_Inspection_of_Vehicles_remediated.pdf",
    "quote": "Trailers with a gross weight greater than 3, 000 pounds must fail inspection if they do not have the following: ... (8) Brakes that are actuated from the tow vehicle, and in the event of a breakaway, the brakes must self-actuate;",

@@ -21,7 +21,7 @@
         "<b>Park, then level side to side.</b> On a travel trailer or a fifth wheel, that is done with blocks or ramps under the wheels, while it is still hitched.",
         "<b>Set the parking brake.</b> With a trailer, put the tow vehicle in park with its parking brake on. On a motorhome, set the brake before the jacks go down or a slide moves: it is what keeps the RV from rolling while the jacks are taking weight. Whether the engine runs or is off depends on the system: Lippert's Level-Up needs it running, and Jayco's Alante manual wants it off. Follow yours, and never run an engine in an enclosed space.",
         "<b>Chock the wheels, before you unhitch or touch a jack.</b> Chock them even on level ground, and put them in before the stabilizers or the levelers rather than after. The tongue jack lifts a trailer off the ball, and then the chocks are what stops it rolling. A motorhome on its jacks is still chocked.",
-        "<b>Then unhitch a trailer, and level front to back.</b> Follow the <a href=\"#towing-trailer\">unhitching steps</a> in order, then use the tongue jack or the landing gear for front to back. On a motorhome, run the leveling system, hydraulic or air, in the order the maker gives, so read that page of the manual before the first time you use it. Most makers want the RV level before a slide-out moves. Check your manual.",
+        "<b>Then unhitch a trailer, and level front to back.</b> Follow the <a href=\"#towing-trailer\">trailer unhitching steps</a>, or the <a href=\"#fifth-wheel\">fifth wheel ones</a>, in order. Then use the tongue jack or the landing gear for front to back. On a motorhome, run the leveling system, hydraulic or air, in the order the maker gives, so read that page of the manual before the first time you use it. Most makers want the RV level before a slide-out moves. Check your manual.",
         "<b>Look at the pedestal, then test it.</b> A pedestal that is scorched, cracked or loose is one to report rather than use. Turn its breaker off, plug in your EMS (a protector that tests the power), turn the breaker on and wait for a pass, then turn the breaker off again.",
         "<b>Make the power connection with the pedestal breaker off.</b> The RV end of the cord goes in first, then the pedestal end, and the breaker goes on last. Running off a generator instead of a hookup: start the generator first, check the breaker on the generator itself, then switch the RV over to it.",
         "<b>Check the RV's own breaker panel</b> for anything tripped, and switch the converter on if it has its own switch.",
@@ -54,7 +54,7 @@
         "<b>Tires.</b> Check pressure against the figure on the RV's placard, not the number on the sidewall, and look for cuts and bulges. Carlisle is one exception: it says to keep its trailer tires at the sidewall maximum. Two age facts matter. The build date is the last four digits of the DOT code: the first two digits are the week from 01 to 52, and the last two are the year. A tire can be too old while still looking new, so replace a tire that has reached your tire maker's own age figure, even if it looks serviceable and has not reached the treadwear limit. Michelin says to have RV tires inspected every year once they have been in service five years, and to replace any tire ten years from its DOT date, spares included. For trailer tires, Carlisle says to replace them after five years in all cases. Check tread depth with a coin: a tire is unsafe when the minimum tread depth reaches 2/32 inch, the distance between the top of Lincoln's head and the edge on a penny.",
         "<b>Height.</b> Know the tallest point of the RV before you drive anywhere, because an awning, an antenna and an air conditioner all add to it. Measure from the ground all the way to the top of the highest object on the RV, then post that number on your dashboard so you do not forget it.",
         "<b>The hitch or the coupling.</b> Towing: check the coupler is latched and pinned, the safety chains are crossed and on, and the breakaway cable is clipped to a permanent part of the tow vehicle, never the ball. On a fifth wheel, check that <a href=\"#fifth-wheel\">the jaws are locked</a>. Then test the lights. Nobody rides in a trailer or fifth wheel while it moves. For a bumper-pull trailer, the tongue weight wants to be roughly 10 to 15 percent of the loaded trailer weight. A fifth wheel carries more on its pin: Lance gives 20 to 25 percent. Load the heavy items low and near the axles, and keep them out of the back. Never load heavy items in the back of the trailer or on the back bumper.",
-        "<b>Everything that folds, slides or latches.</b> Awning in, antenna down, steps up, slide-outs in, roof vents closed, compartment doors latched. Use a checklist every time you arrive at or leave a campsite, because it is easy to forget simple things like unplugging power cords or lowering the TV antenna.",
+        "<b>Everything that folds, slides or latches.</b> Awning in, antenna down, steps up, slide-outs in, <b>all jacks and stabilizers fully up</b>, roof vents closed, compartment doors latched, cord and hoses stowed. Wheel chocks come out last, with the parking brake on. Use a checklist every time you arrive at or leave a campsite, because it is easy to forget simple things like unplugging power cords or lowering the TV antenna.",
         "<b>Propane while moving.</b> Shut the propane off at the tank before you drive, with the furnace and water heater off. If you want the fridge on, read <a href=\"#q-fridge-propane-driving\">this first</a>."
        ]
       },
@@ -117,7 +117,7 @@
         "At a dump station with a smooth inlet, a rubber donut, sometimes called a sewer doughnut or hose adapter, makes the hose fit snugly against the station inlet. Some campgrounds require one.",
         "If you want a leak check before you start, crack the gray valve for a few seconds and close it again, so a bad fitting shows up as gray water rather than black. That is a check, not the dump: when you dump, black still goes first and gray follows it.",
         "Weight the elbow with a rock or a brick so the hose cannot kick loose. Most dump stations have a rock nearby for exactly this purpose.",
-        "Dump black, then gray, then close both valves.",
+        "Dump black and close its valve. Then dump gray and close that one.",
         "Precharge the empty tank so it does not start dry. After dumping, add 5 to 10 gallons of water and treatment chemical before using it again.",
         "Never rinse, set down or store the sewer hose near a fresh-water tap, and never let it touch the hose you drink from. Cross-contamination is the one mistake on this list that can make you ill rather than just cost you money."
        ]
@@ -227,7 +227,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>What charges the 12-volt system.</b> The battery is not charged by one thing, and a battery that will not hold its charge usually means one of them has stopped. On shore power it is the converter, and the generator charges it the same way, because the generator feeds the converter. Solar is another source where it is fitted. On a motorhome the engine alternator charges the house battery while you drive on most models, through an isolator or a combiner. That is common but not universal, so check your own manual. On a travel trailer the 7-pin cord carries a charge line from the tow vehicle, and Scamp's owner's manual lists the tow vehicle as a charge source that will <b>\"begin charging your house battery.\"</b> Scamp's manual adds that the result depends on the tow vehicle's wiring and its output, so treat it as a trickle charge rather than a recharge: <b>\"the charging of the trailer batteries via this method is best considered trickle or maintenance.\"</b> An electric tongue jack runs on 12 volts as well, so a flat battery takes the jack with it."
+       "html": "<b>What charges the 12-volt system.</b> The battery is not charged by one thing, and a battery that will not hold its charge usually means one of them has stopped. On shore power it is the converter, and the generator charges it the same way, because the generator feeds the converter. Solar is another source where it is fitted. On a motorhome the engine alternator charges the house battery while you drive on most models, through an isolator or a combiner. That is common but not universal, so check your own manual. On a travel trailer the 7-pin cord carries a charge line from the tow vehicle, and Scamp's owner's manual lists the tow vehicle as a charge source that will <b>\"begin charging your house battery.\"</b> Scamp's manual adds that the result depends on the tow vehicle's wiring and its output. So treat it as a trickle charge rather than a recharge. Off Grid Trailers, another maker, says so directly: <b>\"the charging of the trailer batteries via this method is best considered trickle or maintenance.\"</b> An electric tongue jack runs on 12 volts as well, so a flat battery takes the jack with it."
       },
       {
        "kind": "callout",
@@ -307,7 +307,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Test it before the cord goes in.</b> Use a surge protector that has diagnostics built in. The breaker is off while you plug the tester in, on while it reads, and off again before the cord goes in. Three green lights mean the tester found none of the faults it can see; they are not a clearance, because the fault described below is invisible to it. On a fail, do not connect: move the RV to another pedestal, or have the fault corrected. A pedestal that is scorched, cracked or loose is one to report rather than use."
+       "html": "<b>Test it before the cord goes in.</b> Use an EMS, a surge protector that also checks voltage and wiring and cuts the power when either is bad. The breaker is off while you plug the EMS or tester in, on while it reads, and off again before the cord goes in. Three green lights mean the tester found none of the faults it can see; they are not a clearance, because the fault described below is invisible to it. On a fail, do not connect: move the RV to another pedestal, or have the fault corrected. A pedestal that is scorched, cracked or loose is one to report rather than use."
       },
       {
        "kind": "steps",
@@ -335,7 +335,7 @@
       },
       {
        "kind": "callout",
-       "html": "<b>Surge protector or EMS: these are not the same device.</b> A basic surge protector absorbs power spikes and does nothing else. It does not check wiring faults, voltage or ground. An EMS monitors voltage continuously, protects against surges and spikes, and detects open ground, open neutral and reverse polarity. When it finds a problem it disconnects the RV before damage happens. The thresholds most units publish are a cut-out below 102 to 104 volts or above 132 to 136 volts, depending on the maker, with power restored automatically once the voltage settles."
+       "html": "<b>Surge protector or EMS: these are not the same device.</b> A basic surge protector absorbs power spikes. Some also show wiring faults on lights, but they leave the power on. An EMS monitors voltage continuously, protects against surges and spikes, and detects open ground, open neutral and reverse polarity. When it finds a problem it disconnects the RV before damage happens. The thresholds most units publish are a cut-out below 102 to 104 volts or above 132 to 136 volts, depending on the maker, with power restored automatically once the voltage settles."
       },
       {
        "kind": "callout",
@@ -407,7 +407,7 @@
       },
       {
        "kind": "p",
-       "html": "The reason to smell low is a property of the gas: propane vapor is heavier than air and may collect initially at floor levels, so a check of the RV means checking the low spots first. When the supply goes back on, open the main valve slowly, which lets the tank's excess-flow device settle rather than trip. <b>Before you drive, shut the propane off at the tank, and turn the furnace and water heater off.</b> Some owners travel with the fridge on propane: read <a href=\"#q-fridge-propane-driving\">what to know first</a>."
+       "html": "<b>Do not go back in to look for the leak, and leave the gas off until a technician has found and fixed it.</b> Propane is heavier than air, so it collects near the floor first. Any time you turn the gas on, open the main valve slowly, which lets the tank's excess-flow device settle rather than trip. <b>Before you drive, shut the propane off at the tank, and turn the furnace and water heater off.</b> Some owners travel with the fridge on propane: read <a href=\"#q-fridge-propane-driving\">what to know first</a>."
       },
       {
        "kind": "callout",
@@ -495,7 +495,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "A slide-out runs on 12-volt motors, so it wants a healthy battery or another source of 12-volt power while it moves. On a motorhome that usually means the engine running: the ignition key must be in the on or run position to operate the slideout rooms, and the park brake must be applied for the rooms to run. Keep the engine running while extending or retracting the slideout rooms so the engine alternator can provide maximum power for proper operation of the slideout mechanisms. Ample voltage can also come from attaching the RV to shore power or turning on the generator. On a trailer there is no engine, so the slide runs off the house battery, or off the tow vehicle through the 7-way cord if the battery is low."
+       "html": "A slide-out runs on 12-volt motors, so it wants a healthy battery or another source of 12-volt power while it moves. On a motorhome that usually means the engine running: the ignition key must be in the on or run position to operate the slideout rooms, and the park brake must be applied for the rooms to run. Keep the engine running while extending or retracting the slideout rooms so the engine alternator can provide maximum power for proper operation of the slideout mechanisms. Ample voltage can also come from attaching the RV to shore power or turning on the generator. On a trailer there is no engine, so the slide runs off the house battery. If it is low, plug in or charge it first."
       },
       {
        "kind": "p",

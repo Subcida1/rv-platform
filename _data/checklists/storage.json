@@ -531,6 +531,13 @@
      ]
     },
     {
+     "id": "btruma",
+     "text": "Truma Combi: never let bleach into it. Bypass it before you sanitize, and flush the lines until the bleach smell is gone before you open it again. No bypass? Use no bleach, and follow Truma's own cleaning instructions",
+     "when": [
+      "truma"
+     ]
+    },
+    {
      "id": "bplug",
      "text": "Refit the water heater plug or rod and close the relief valve",
      "when": [

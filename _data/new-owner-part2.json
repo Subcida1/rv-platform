@@ -179,14 +179,14 @@
       {
        "kind": "list",
        "items": [
-        "1. Connect and lock the sewer hose at both ends before you touch any valve.",
-        "2. Confirm both gate valves are closed. Crack the cap only when you are ready to attach the hose.",
+        "1. Check that both gate valves are closed. Then take the cap off slowly, standing to one side.",
+        "2. Connect and lock the sewer hose at both ends before you open any valve.",
         "3. Optional leak check before you start: crack the gray valve for a few seconds and close it, so a bad fitting shows up as gray water. The dump itself is always black first, then gray.",
         "4. Open the black valve fully and let it drain.",
         "5. If the RV has a black-tank flush, run it with the black valve open until the clear fitting runs clear.",
         "6. Close the black valve.",
         "7. Open the gray valve and let it run. This scours the hose.",
-        "8. Close the gray valve, disconnect, cap, and rinse the hose, and rinse it well away from any fresh-water tap."
+        "8. Close the gray valve, rinse and disconnect the hose, and cap the outlet. Rinse the hose well away from any fresh-water tap."
        ]
       },
       {
@@ -195,7 +195,7 @@
       },
       {
        "kind": "p",
-       "html": "When both tanks are empty, flush them with a freshwater rinse before you close the valves. Do not open a holding-tank gate valve when the protective cap is installed on the pipe. If you open a valve with the cap still on, you dump the tank into the cap and onto yourself."
+       "html": "Never have both valves open at once, or black water can back up into the gray tank. If you rinse a tank, do it while its own valve is open, then close that valve before you open the other. Do not open a holding-tank gate valve when the protective cap is installed on the pipe. If you open a valve with the cap still on, you dump the tank into the cap and onto yourself."
       },
       {
        "kind": "p",
