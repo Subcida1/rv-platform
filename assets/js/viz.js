@@ -122,13 +122,7 @@
       if (!b.isConnected) { b = root.querySelector('[data-set="' + id + '"][data-v="' + v + '"]'); if (b) b.focus({ preventScroll: true }); }
     });
     sync();
-    if (window.IntersectionObserver && $('vz-bar')) {
-      var seen = {}, eye = new window.IntersectionObserver(function (es) {
-        es.forEach(function (x) { seen[x.target.id] = x.isIntersecting; });
-        $('vz-bar').hidden = seen['vz-top'] || !seen.vz;
-      });
-      eye.observe(root); eye.observe($('vz-top'));
-    }
+    /* The bottom answer bar is shown, hidden and stopped above the footer by app.js. */
   }
   if (document.addEventListener) document.addEventListener('DOMContentLoaded', wire);
 

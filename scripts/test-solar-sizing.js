@@ -64,14 +64,32 @@ check('wiring safety is on the page', /fuse or breaker/.test(page));
   const tap = (act, i) => { const b = { getAttribute: k => k === 'data-act' ? act : String(i) }; clicks.sz({ target: { closest: () => b } }); };
   const row = name => (els['sz-apps'].innerHTML.split('<div class="sz-app">').find(r => r.includes('<b>' + name)) || '').match(/<output>(.*?)<\/output>/)?.[1];
   const see = s => { tap('season', s); return [row('LED lights'), row('Furnace fan'), row('Roof vent fan'), els['sz-tot'].innerHTML]; };
-  const winter = see(0), summer = see(2);
-  check('winter rows', winter.slice(0, 3).join() === '6 hours,4 hours,1 hour');
+  const winter = see(0), spring = see(1), summer = see(2), fall = see(3);
+  check('winter rows', winter.slice(0, 3).join() === '6 hours,6 hours,1 hour');
+  check('spring rows', spring.slice(0, 3).join() === '4 hr 30 min,2 hours,3 hours');
   check('summer rows', summer.slice(0, 3).join() === '3 hours,Off,8 hours');
-  check('the total names the season and changes', winter[3].startsWith('Winter') && summer[3].startsWith('Summer') && winter[3] !== summer[3]);
-  tap('season', 0); tap('add', S.APPS.findIndex(a => /^Air conditioner/.test(a.n)));
-  check('the air conditioner stays off in winter', row('Air conditioner') === 'Off');
+  check('fall rows', fall.slice(0, 3).join() === '5 hours,2 hr 30 min,3 hours');
+  check('every season button gives its own hours and total', new Set([winter[3], spring[3], summer[3], fall[3]]).size === 4 &&
+    winter[3].startsWith('Winter') && spring[3].startsWith('Spring') && summer[3].startsWith('Summer') && fall[3].startsWith('Fall'));
+  check('chosen season is marked in the four-season summary', (els['sz-seas'].innerHTML.match(/is-sel/g) || []).length === 1 && els['sz-seas'].innerHTML.includes('aria-current="true"'));
+  check('water pump hours are 15, 15, 20 and 15 min by season', (() => {
+    const want = ['15 min', '15 min', '20 min', '15 min'];
+    return [0, 1, 2, 3].every(s => { tap('season', s); return row('Water pump') === want[s]; });
+  })());
+  /* Editing a seasonal row moves that season's stepper only; switching away and back keeps it. */
+  tap('season', 0);
+  const lessBtn = { getAttribute: k => k === 'data-act' ? 'less' : String(S.APPS.findIndex(a => a.n === 'Furnace fan')) };
+  clicks.sz({ target: { closest: () => lessBtn } });   // 6 h -> 5.5 h in winter
+  const afterEdit = see(2);
+  const backWinter = see(0);
+  check('season stepper edit stays in its own season', afterEdit[1] === 'Off' && backWinter[1] === '5 hr 30 min');
+  /* Adding a chip whose current-season default is 0 gives one step in that season, never an Off row. */
+  tap('add', S.APPS.findIndex(a => /^Air conditioner/.test(a.n)));
+  check('air conditioner added in winter starts with one step, not Off', row('Air conditioner') === '30 min');
   tap('season', 2);
-  check('and runs in summer', row('Air conditioner') === '5 hours');
+  check('air conditioner keeps its summer hours when revisited', row('Air conditioner') === '5 hours');
+  tap('season', 0);
+  check('air conditioner winter edit is remembered after visiting summer', row('Air conditioner') === '30 min');
 }
 console.log(`solar-sizing test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

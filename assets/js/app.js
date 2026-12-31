@@ -47,6 +47,9 @@
   function icon(n) { return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="' + SPRITE + '#ic-' + n + '"/></svg>'; }
 
   if (tool) switcher();
+  /* Runs on desktop too, so it must come before the phone-only return just below. */
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', answerBars);
+  else answerBars();
   if (!phone.matches) {
     if (!tool && !slug) desk();
     // A window narrowed or a tablet rotated into phone width gets the app on reload.
@@ -276,6 +279,71 @@
   setTab('tools');
 
   if (tool) toolPage(); else if (!slug) hub();
+
+  /* ---------------- bottom answer bar, shared by every calculator that has one ----------------
+     Eight pages carry a fixed button.sz-bar (solar, battery runtime, shore power, and the five
+     viz calculators). Each used to hide as soon as its whole tool card scrolled away, so the bar
+     vanished partway down the page. Now one controller keeps it up from when the inline answer
+     leaves the screen all the way down, and stops it right above the footer (whose first band is
+     Back to top) and above the fixed bottom tool dock. */
+  function answerBars() {
+    var bars = $$('button.sz-bar').filter(function (b) {
+      return getComputedStyle(b).position === 'fixed' && b.id.indexOf('-bar') === b.id.length - 4;
+    });
+    if (!bars.length) return;
+    var dockEls = $$('.app-dock, .app-tabs');
+    var headEls = $$('nav.main, .app-bar');
+    var footer = document.getElementById('site-footer') || document.querySelector('footer');
+    var ticking = false;
+    function dockLift(vh) {
+      var lift = 0;
+      dockEls.forEach(function (d) {
+        var cs = getComputedStyle(d);
+        if (cs.position !== 'fixed' || cs.display === 'none' || cs.visibility === 'hidden') return;
+        var r = d.getBoundingClientRect();
+        if (r.height <= 0 || r.width < window.innerWidth * 0.8 || r.bottom < vh - 2 || r.top >= vh) return;
+        lift = Math.max(lift, vh - r.top);
+      });
+      return lift;
+    }
+    function update() {
+      ticking = false;
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      var base = dockLift(vh), footRise = footer ? Math.max(0, vh - footer.getBoundingClientRect().top) : 0;
+      var topEdge = 0;
+      headEls.forEach(function (h) {
+        var cs = getComputedStyle(h);
+        if ((cs.position !== 'sticky' && cs.position !== 'fixed') || cs.display === 'none' || cs.visibility === 'hidden') return;
+        var r = h.getBoundingClientRect();
+        if (r.height > 0 && r.top < vh && r.bottom > 0) topEdge = Math.max(topEdge, Math.min(r.bottom, 160));
+      });
+      bars.forEach(function (bar) {
+        var anchor = document.getElementById(bar.id.slice(0, -4) + '-top');
+        var bh = bar.offsetHeight || 56;
+        var bottom = Math.max(base, footRise);
+        /* Once the reader is deep inside the footer (its top edge is higher than the bar can
+           rise), let go rather than floating over the footer links or the Back to top band. */
+        var overFooter = bottom > vh - bh - 24;
+        bar.style.bottom = Math.round(Math.min(bottom, vh - bh)) + 'px';
+        if (!anchor) { bar.hidden = overFooter; return; }
+        var ar = anchor.getBoundingClientRect();
+        bar.hidden = overFooter || (ar.bottom > topEdge + 8 && ar.top < vh - 24);
+      });
+    }
+    function schedule() {
+      if (ticking) return;
+      ticking = true;
+      (window.requestAnimationFrame || function (fn) { return setTimeout(fn, 16); })(update);
+    }
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
+    window.addEventListener('load', schedule);
+    document.addEventListener('input', schedule);
+    document.addEventListener('click', function () { setTimeout(schedule, 50); });
+    if (window.ResizeObserver) new window.ResizeObserver(schedule).observe(document.body);
+    update();
+    schedule();
+  }
   // The tools home is a different page on a wide screen and holds nothing typed, so it reloads. A tool
   // page keeps what was typed and only hides the phone pieces (app.css).
   if (!tool && phone.addEventListener) phone.addEventListener('change', function (e) { if (!e.matches) location.reload(); });

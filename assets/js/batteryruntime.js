@@ -178,7 +178,7 @@
       (b.strings > 1 ? b.strings + (H.per === 2 ? ' chains' : ' batteries') + ' x ' + trim(S.ah) + ' Ah. ' : '') +
       'That holds ' + f(b.wh) + ' watt-hours (Wh), and you can use about ' + f(b.usable) + '.</span>' : '');
 
-    $('bt-tot').innerHTML = day ? 'Adds up to <b>' + f(day) + ' watt-hours (Wh)</b> a day.' : 'Nothing added yet.';
+    $('bt-tot').innerHTML = day ? A.SEASONS[S.season] + ' adds up to <b>' + f(day) + ' watt-hours (Wh)</b> a day.' : 'Nothing added yet.';
     if (keep !== 'apps') $('bt-apps').innerHTML = appList();
     $('bt-edit').textContent = S.edit ? 'Done' : 'Edit watts';
     $('bt-edit').setAttribute('aria-pressed', String(S.edit));
@@ -251,12 +251,5 @@
 
   draw();
 
-  /* The bar repeats the answer while the tool is on screen but the answer itself is not. */
-  if (window.IntersectionObserver) {
-    var seen = {}, eye = new window.IntersectionObserver(function (es) {
-      es.forEach(function (e) { seen[e.target.id] = e.isIntersecting; });
-      $('bt-bar').hidden = seen['bt-top'] || !seen.bt;
-    });
-    eye.observe($('bt-top')); eye.observe(tool);
-  }
+  /* The bottom answer bar is handled with the other calculators in app.js. */
 })();

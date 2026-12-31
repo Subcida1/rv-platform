@@ -235,13 +235,7 @@
   });
   draw();
 
-  if (window.IntersectionObserver && tool) {
-    var seen = {}, eye = new window.IntersectionObserver(function (es) {
-      es.forEach(function (x) { seen[x.target.id] = x.isIntersecting; });
-      $('e-bar').hidden = seen['e-top'] || !seen.sp;
-    });
-    eye.observe(tool); eye.observe($('e-top'));
-  }
+  /* The bottom answer bar is handled with the other calculators in app.js. */
 
   // test hooks
   window.RVShoreLoad = {

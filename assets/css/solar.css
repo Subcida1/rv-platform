@@ -47,6 +47,7 @@ html[data-mode=dark] .sz{--sz-amber:#f5b13d}
 .sz-seas{list-style:none;margin:0;padding:0}
 .sz-seas li{display:grid;justify-items:center;border-radius:14px;padding:10px 2px;background:var(--tint-bg);font-size:var(--fs-sm);line-height:1.3;color:var(--text)}
 .sz-seas li.low{background:var(--sz-low-bg)}
+.sz-seas li.is-sel{box-shadow:inset 0 0 0 2px var(--brand)}
 .sz-seas li>span:first-child{font-weight:700}
 .sz-seas b{font-size:1.75rem;line-height:1.15;font-weight:800}
 .sz-seas em{display:inline-flex;align-items:center;gap:3px;margin-top:6px;font-style:normal;font-size:var(--fs-xs);font-weight:700;color:var(--tint-ink)}

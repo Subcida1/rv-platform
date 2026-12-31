@@ -201,9 +201,10 @@
           return '<div class="' + (ok(m) ? 'ok' : 'low') + '"><span class="sz-col"><i style="height:' + (day ? made(p, S.sun[m]) / top * 100 : 0).toFixed(1) + '%"></i><u style="bottom:' + (need(m) / top * 100).toFixed(1) + '%"></u></span><b>' + MONTHS[m].slice(0, 3) + '</b></div>';
         }).join('') + '</div>';
       }).join('') + '</div>');
-    $('sz-seas').innerHTML = SEASONS.map(function (s) {
+    $('sz-seas').innerHTML = SEASONS.map(function (s, si) {
       var n = wants(s[1]), none = n && s[1].every(function (m) { return S.sun[m] < 0.5; }), good = s[1].every(ok);
-      return '<li class="' + (good ? 'ok' : 'low') + '">' + A.icon(SEASONS.indexOf(s)) + '<span>' + s[0] + '</span><b>' + (none ? '&ndash;' : n) + '</b><span>' + (none ? 'No sun' : n === 1 ? 'panel' : 'panels') + '</span>' +
+      var cur = si === S.season;
+      return '<li class="' + (good ? 'ok' : 'low') + (cur ? ' is-sel' : '') + '"' + (cur ? ' aria-current="true"' : '') + '>' + A.icon(si) + '<span>' + s[0] + '</span><b>' + (none ? '-' : n) + '</b><span>' + (none ? 'No sun' : n === 1 ? 'panel' : 'panels') + '</span>' +
         '<em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (!day ? '' : good ? 'M5 12.5l4.5 4.5L19 7.5' : 'M12 5v9M12 18.5v.5') + '"/></svg>' + (!day ? 'Nothing yet' : good ? 'Enough' : none ? 'Too dark' : n <= p ? 'Part dark' : 'Short') + '</em></li>';
     }).join('');
 
@@ -241,7 +242,7 @@
   function act(btn) {
     var d = btn.getAttribute('data-act'), i = +btn.getAttribute('data-i'), a = S.apps[i];
     if (d === 'season') { S.season = i; pick(S.apps, i); }
-    else if (d === 'add') { a.on = 1; if (!a.h4.some(Boolean)) a.h = window.RVAppliances.setHours(a, S.season, a.step); }
+    else if (d === 'add') { a.on = 1; if (!a.h) a.h = window.RVAppliances.setHours(a, S.season, a.step || 0.5); }
     else if (d === 'off') a.on = 0;
     else if (d === 'more' || d === 'less') {
       if (d === 'less' && !a.h) a.on = 0;
@@ -372,13 +373,6 @@
 
   draw();
 
-  /* The bar repeats the answer while the tool is on screen but the answer itself is not. */
-  var barBox = $('sz-bar');
-  if (barBox && window.IntersectionObserver) {
-    var seen = {}, eye = new window.IntersectionObserver(function (es) {
-      es.forEach(function (e) { seen[e.target.id] = e.isIntersecting; });
-      barBox.hidden = seen['sz-top'] || !seen.sz;
-    });
-    eye.observe($('sz-top')); eye.observe(tool);
-  }
+  /* The bottom answer bar is shown, hidden and stopped above the footer by app.js, so all
+     eight calculator pages behave the same and it never covers the footer or Back to top. */
 })();

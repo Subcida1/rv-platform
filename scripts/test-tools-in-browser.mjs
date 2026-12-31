@@ -47,8 +47,8 @@ const TOOLS = [
   'e-breakers', '15 amp breaker Too much'],       // 16.7 amps
  ['fuel-label', 'tools/fuel-cost.html', {'#f-distance':'2000'},
   'vz-ex', 'Still example numbers: fuel price, tank size and RV type.'],
- ['battery',    'tools/battery-runtime.html', {'#bt-t-lithium':{click:true},'#bt-h-one':{click:true},'#b-ah':'300'},
-  'bt-answer', '2.1 days'],                       // 300 Ah x 12.8 V x 80% = 3,072 Wh; the starting list is 576+120+400+240+20+75 = 1,431 Wh a day
+ ['battery',    'tools/battery-runtime.html', {'#szn-3':{click:true},'#bt-t-lithium':{click:true},'#bt-h-one':{click:true},'#b-ah':'300'},
+  'bt-answer', '2.2 days'],                       // Fall pinned via its button: 3,072 Wh / (840+150+212.5+90+20+75 = 1,387.5 Wh) = 2.21 days
  ['shore-power', 'tools/shore-power-load.html', {'[data-plug="15"]':{click:true},'#e-a0':{click:true},'#e-a8':{click:true},'#e-a2':{click:true}},
   'e-say', 'Too much'],                           // AC 1,250 + fridge 500 + microwave 1,200 = 2,950 W on a 1,800 W outlet
  ['fuel-cost',  'tools/fuel-cost.html',       {'#f-distance':'300','#f-mpg':'10','#f-price':'4'},
