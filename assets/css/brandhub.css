@@ -86,12 +86,12 @@
 .bh-cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;font-variant-numeric:tabular-nums}
 .bh-cmp th{font-size:12px;font-weight:400;color:var(--text-2);text-align:right;padding:0 2px 6px;white-space:nowrap}
 .bh-cmp td{text-align:right;border-top:1px solid var(--border-2);padding:9px 2px;height:44px;white-space:nowrap}
-.bh-cmp th:first-child,.bh-cmp td:first-child{text-align:left;padding-left:8px}
+.bh-cmp th:first-child,.bh-cmp td:first-child{text-align:left;padding-left:8px;white-space:normal;overflow-wrap:anywhere}
 .bh-cmp tr[data-j]{cursor:pointer}
 .bh-cmp tr[data-j]:hover td,.bh-cmp tr.on td{background:var(--tint-bg)}
 .bh-cmp tr.on td{font-weight:700;border-top-color:var(--brand)}
 .bh-cmp tr.on td:first-child{box-shadow:inset 4px 0 var(--brand)}
-.bh-cmp button{font:inherit;font-weight:700;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.bh-cmp button{font:inherit;font-weight:700;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
 .bh-cmp small{display:inline-block;width:11px;font-size:9px;text-align:right;vertical-align:middle}
 .bh-cmp i{font-style:normal;font-size:11px;color:var(--text-2)}
 .bh-up{color:var(--brand)}.bh-down{color:var(--warn)}
