@@ -1,0 +1,13 @@
+<!doctype html><html lang="en" data-mode="light"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/assets/css/style.css"><link rel="stylesheet" href="m.css"><title>Boondock Mockup B</title><main><h1>How Long Can You Boondock?</h1><p>See what runs out first.</p><p class="note">Layout mockup with rough estimates. <button class="btn" id="ex">Fill An Example</button></p>
+<section class="card ans"><div id="head" aria-live="polite"></div><div class="tanks" id="tanks"></div><label for="day" id="dl">Day 0</label><input id="day" type="range" min="0" max="14" value="0"></section>
+<div class="cols"><div id="crew"></div><div id="sel"></div></div></main>
+<script src="calc.js"></script><script>
+let cur='fresh';
+function render(){const r=run(),d=+day.value;dl.textContent='Drag To See Day '+d;
+head.innerHTML=r.length?'<p>You Can Stay About</p><b>'+fmt(r[0].days)+'</b>':'<p>Enter the number of people, then tap a tank.</p>';
+tanks.innerHTML=Object.keys(NAMES).map(k=>{const x=r.find(v=>v.k===k),used=x?Math.min(1,d/x.days):0,full=(k==='gray'||k==='black')?used:x?1-used:0;
+return '<button class="tank'+(x&&r[0]===x?' first':'')+'" data-t="'+k+'" aria-pressed="'+(k===cur)+'"><div class="shell"><i style="height:'+full*100+'%"></i></div>'+NAMES[k]+'<br><b style="font-size:.8rem;display:inline;color:inherit">'+(x?fmt(x.days):'Add')+'</b></button>'}).join('')}
+function draw(){crew.innerHTML=group('crew');sel.innerHTML=group(cur);render()}
+day.addEventListener('input',render);
+tanks.addEventListener('click',e=>{const t=e.target.closest('[data-t]');if(t){cur=t.dataset.t;draw()}});
+wire(render,draw)</script>
