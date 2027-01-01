@@ -32,13 +32,13 @@ def published(path):
     if top in SKIP_FOLDERS or suffix == '.py':
         return False
     # Below the top, a hidden, underscored or workshop name is never published by accident.
-    if any(part.startswith(('.', '_')) or part in ('data', 'scripts', 'workers') for part in path.split('/')):
+    if path != 'assets/data/rv-compare.json' and any(part.startswith(('.', '_')) or part in ('data', 'scripts', 'workers') for part in path.split('/')):
         return None
     if top in PAGE_FOLDERS:
         return True if suffix == '.html' else None
     if top == 'assets':
-        if suffix == '.json':   # only the map outlines are data we mean to publish
-            return True if path.startswith('assets/geo/') else None
+        if suffix == '.json':   # only the map outlines and the RV spec figures are meant to publish
+            return True if path.startswith('assets/geo/') or path == 'assets/data/rv-compare.json' else None
         return True if suffix in ASSET_TYPES or name == 'CREDITS.md' else None
     return None
 
