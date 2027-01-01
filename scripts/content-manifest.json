@@ -839,7 +839,7 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-lights-not-working.html": {
-    "hash": "d7624c07cba947a2",
+    "hash": "0b9d3c731a05cbca",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -947,10 +947,10 @@
     "claims": "7633b08b24580839"
   },
   "guides/rv-propane-leak-test.html": {
-    "hash": "3357f188a3645f54",
+    "hash": "aafece0c82b6f41e",
     "status": "verified",
-    "verified_by": "Claude Sonnet 5.6 source check 2026-12-21 of the claims PR 54 could not read from the cloud: Jayco Alante and Keystone manuals (incl. service table), ready.gov tornadoes and floods. Everything else per the PR 54 fresh-context review. No spec, waived",
-    "verified_at": "2026-12-21",
+    "verified_by": "independent Opus 5.6 review 2027-01-01, no drafting context, opened the Dometic, Midea and WFCO sources: gas-smell box now says get out and call 911 first, nothing sends anyone back inside",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1230,7 +1230,7 @@
     "sources": []
   },
   "guides/rv-window-insulation.html": {
-    "hash": "843ff7a46adc51c4",
+    "hash": "82d412edf173a5a7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
