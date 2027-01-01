@@ -308,9 +308,22 @@ def page(data):
             % (esc(m["u"]), esc(m["n"]), years(m["y"])) for m in items)
         groups.append('<details data-type="%s"><summary>%s <span class="bh-small">%d models</span></summary>'
                       '<ul class="bh-models">%s</ul></details>' % (key, label, len(items), links))
+    # three recalls show, the rest fold, so the list does not bury what follows it
+    ten = "".join(recall(data, i) for i in latest[:3])
+    if latest[3:]:
+        ten += '<details class="bh-more"><summary>Show %d more</summary>%s</details>' % (
+            len(latest[3:]), "".join(recall(data, i) for i in latest[3:]))
     bars = "".join(
         '<div class="bh-bar">%s<div><span>%s<b>%d</b></span><i style="width:%d%%"></i></div></div>'
         % (hazard(k), DANGERS[k], n, round(n * 100 / tally[0][1])) for k, n in tally)
+    rows = [("/tools/rv-recall-lookup", "Recall Lookup", "By VIN or model. Your dealer can confirm by VIN", "")]
+    rows += [("/manuals/rv-specs#" + S.slug(m["brand"]), "Length, weight and tanks",
+              "%s floorplans" % esc(m["brand"]), m["brand"]) for m in S.for_company("Forest River")]
+    rows += [("/manuals/", "Appliance manuals", "Fridge, furnace, water heater", ""),
+             (data["warranty"], "Warranty", "Find your version on Forest River's site", ""),
+             ("/directory/", "Find a tech", "Mobile techs and repair shops", "")]
+    nexts = "".join('<a class="bh-row" href="%s"%s><b>%s</b><span>%s</span></a>'
+                    % (u, ' data-brand="%s"' % esc(b) if b else "", t, d) for u, t, d, b in rows)
     boot = {"checked": data["checked"], "types": TYPES,
             "models": [[m["n"], m["t"], m["b"], m["y"], m["u"], m["r"], m["f"], m["fr"]]
                        for m in data["models"]],
@@ -320,27 +333,29 @@ def page(data):
   <div class="wrap page-intro">
     <div class="man-crumb"><a href="manuals/index.html">RV Manuals</a></div>
     <h1 class="dir-title man-title">Forest River owner manuals</h1>
-    <p class="man-lede">Forest River posts owner manuals online. Pick your RV type, then your
-    model, to open the {since} and newer manuals. We also show the recalls that name that model line.</p>
+    <p class="man-lede">Owner manuals for {since} and newer Forest River RVs, with recalls since 2023.</p>
     <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on {reviewed_long}.</p>
   </div>
 
   <div class="sec pad-10-60 bh">
     <div class="wrap">
       <div id="bh-finder" hidden>
-        <div id="bh-types" role="group" aria-label="RV type"></div>
         <div class="bh-pick">
           <label for="bh-q">Your model</label>
           <input id="bh-q" type="text" role="combobox" aria-expanded="false" aria-controls="bh-list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type a model name">
           <ul id="bh-list" role="listbox" aria-label="Models" hidden></ul>
+          <p id="bh-count" class="bh-small" aria-live="polite" hidden></p>
         </div>
         <p class="bh-small">Not there? <a class="link" href="https://forestriverinc.help/">Search Forest River's manual site</a>.</p>
         <div id="bh-mine" aria-live="polite"></div>
+        <template id="bh-next">{nexts}</template>
       </div>
+
+      <div id="bh-rest">
 
       <h2 class="man-h2">Every model, by RV type</h2>
       <p class="man-status">Coachmen, Dynamax, East to West, Palomino, Prime Time and Shasta are Forest River too, so their models are here. Most links open the newest manual on Forest River's site, where older years are picked. A few older lines open the site's model picker instead.</p>
-      <div>{groups}</div>
+      <div class="bh-all">{groups}</div>
 {specs}
       <h2 class="man-h2">Older than {since}, and warranty</h2>
       <p class="man-status">The model links here start at {since}. For an older RV, search <a class="link" href="https://forestriverinc.help/">Forest River's manual site</a> or call Forest River with your VIN and ask for the manual, and look up each appliance by its own label: <a class="link" href="/manuals/">fridge, furnace and water heater makers keep their own manuals</a>.</p>
@@ -356,20 +371,22 @@ def page(data):
         <p class="man-status">This list is copied automatically from federal recall data. The recall details are the government's wording, shortened, and we do not check each one. Not seeing your RV here does not mean it is clear. Check by VIN.</p>
         <noscript><p class="man-status">This list was read on {checked_feed}. If that was more than two weeks ago, check the <a class="link" href="https://www.nhtsa.gov/recalls">federal recall site</a>.</p></noscript>
         {latest_feed}
-        <h2 class="man-h2">What those {total_feed} recalls warn about</h2>
+        <details class="bh-more"><summary>What those {total_feed} recalls warn about</summary>
         <p class="man-status">Sorted automatically by the main danger named.</p>
         <div>{bars_feed}</div>
+        </details>
       </div>
       <p id="bh-stale" class="man-status" hidden>Our copy of the recall list is out of date, so it is hidden. <a class="link" href="https://www.nhtsa.gov/recalls">Check the federal recall site</a>.</p>
 
       <h2 class="man-h2">Where to go next</h2>
       <p class="man-status">Your dealer or Forest River does recall and warranty work. For everything else, <a class="link" href="/directory/">find a mobile tech or repair shop</a>. Own a different make? See <a class="link" href="/manuals/brands">manuals for every brand</a>.</p>
+      </div>
     </div>
   </div>
 """.format(since=since, groups="".join(groups), specs=specs_section("Forest River"), warranty=data["warranty"],
            checked=data["checked"], reviewed_long=day(reviewed),
            checked_feed=feed(day(data["checked"])), total_feed=feed(total),
-           latest_feed=feed("".join(recall(data, i) for i in latest)), bars_feed=feed(bars))
+           latest_feed=feed(ten), bars_feed=feed(bars), nexts=nexts)
     head = M.head(title, desc, url, schemas).replace(
         'href="assets/css/style.css">', 'href="assets/css/style.css">\n  <link rel="stylesheet" href="assets/css/brandhub.css">')
     foot = M.foot("assets/js/brandhub.js").replace(
