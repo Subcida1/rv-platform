@@ -97,6 +97,16 @@ check('a paste of "DOT 0308" still decodes', (function () {
   return d && d.week === 3 && d.year === 2008;
 })());
 
+/* Jan 1, 2027: a plant code's digit joined a three-digit 1990s date, and a tire from before 2000 read as two
+   years old, in green. Only the last group is the date. */
+['U2LL LMLR 424', 'DOT U2LL LMLR 424', 'DOTU2LLLMLR424', 'A2 425', '2 424', 'U2LL LMLR', 'DOT 1B2 424'].forEach(function (x) {
+  check('"' + x + '" is not read as a four-digit date', T.decode(x) === null, JSON.stringify(T.decode(x)));
+});
+['U2LL LMLR 3511', 'DOT U2LL LMLR 3511', 'DOTU2LLLMLR3511', 'DOT 1B2 3511', 'wk 35 11', '35 11', '35/11', '3511.'].forEach(function (x) {
+  const d = T.decode(x);
+  check('"' + x + '" reads as week 35 of 2011', d && d.week === 35 && d.year === 2011, JSON.stringify(d));
+});
+
 // The page must load the script it depends on, or the tool is a dead form.
 const PAGE = path.join(ROOT, 'tools/tire-date-code.html');
 check('the tool page exists', fs.existsSync(PAGE));

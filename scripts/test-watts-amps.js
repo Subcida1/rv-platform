@@ -148,6 +148,50 @@ check('typing amps clears the watts box', elements['e-watts'].value === '');
 check('amps typed after a watts figure names the amps',
   elements['e-result'].innerHTML.indexOf('<b>30</b> <span>amps') !== -1);
 
+/* Jan 1, 2027: what a label copied into a box means. */
+const boxes = (w, a) => { elements['e-watts'].value = w; elements['e-amps'].value = a || ''; return [RV.read('e-watts').v, RV.read('e-amps').v]; };
+[['1500', 1500], ['1,500 W', 1500], ['1.5kW', 1500], ['1.5 k', 1500], ['12V 60W', 60], ['60 watts at 12 volts', 60], ['500 mW', 0.5], ['1500 VA', 1500], ['-5', -5], ['.5', 0.5]].forEach(c =>
+  check('watts typed as ' + c[0], boxes(c[0])[0] === c[1]));
+[['e-watts', '2.4 kWh'], ['e-watts', '13,500 BTU'], ['e-amps', '100Ah']].forEach(c => {
+  elements['e-watts'].value = ''; elements['e-amps'].value = '';
+  elements[c[0]].value = c[1]; elements[c[0]].fire('input');
+  check(c[1] + ' is the wrong unit, not an answer', /That is not (watts|amps)/.test(elements['e-result'].innerHTML));
+});
+[['500mA', 0.5], ['500 milliamps', 0.5], ['12.5 A', 12.5], ['120V 10A', 10], ['30', 30]].forEach(c =>
+  check('amps typed as ' + c[0], boxes('', c[0])[1] === c[1]));
+['1500-1800', '1500 x 2', '7A', '120V'].forEach(x => { elements['e-amps'].value = ''; elements['e-watts'].value = x; elements['e-watts'].fire('input');
+  check('watts typed as ' + x + ' are asked about, not converted', /Type (one number|the watts)/.test(elements['e-result'].innerHTML) && !/class="r"/.test(elements['e-result'].innerHTML)); });
+
+/* One battery figure across the tools: 1,024 Wh from 100 Ah of lithium, 600 from lead-acid, 0.88 for the inverter. */
+{
+  const b = { window: {}, console, document: { getElementById: () => null } };
+  vm.createContext(b);
+  ['appliances.js', 'batteryruntime.js'].forEach(f => vm.runInContext(fs.readFileSync(path.join(ROOT, 'assets/js', f), 'utf8'), b));
+  const B = b.window.RVBatteryRuntime;
+  check('battery figures match the battery runtime tool', Math.abs(B.bank('lithium', 'one', 1, 100).usable - RV.LITHIUM_WH) < 1e-6 && B.bank('lead', 'one', 1, 100).usable === RV.LEAD_WH && b.window.RVAppliances.INVERTER === RV.INVERTER_EFF);
+}
+
+/* The page with its tiles: the air conditioner and the battery line. */
+{
+  const el2 = {}, clicks = [];
+  const tile = (name, w, h) => { const t = { attrs: { 'data-v': w, 'data-h': h, 'aria-pressed': 'false' }, querySelector: () => ({ textContent: name }), getAttribute: k => k in t.attrs ? t.attrs[k] : null, hasAttribute: k => k in t.attrs,
+    setAttribute: (k, v) => { t.attrs[k] = v; }, addEventListener: (e, fn) => { t.click = fn; } }; return t; };
+  const ac = tile('Air conditioner', '1250', '4'), dish = tile('Starlink dish', '100', '24');
+  const d = { getElementById: id => /^e-(watts|amps|result|batt|hours|hl|breakers)$/.test(id) ? el2[id] || (el2[id] = makeEl(id)) : null, querySelectorAll: s => /data-h/.test(s) ? [ac, dish] : [] };
+  const s2 = { window: {}, console, document: d };
+  vm.createContext(s2);
+  d.getElementById('e-hours').value = '24'; d.getElementById('e-watts');
+  vm.runInContext(code, s2);
+  const show = () => el2['e-watts'].fire('change');
+  ac.click(); show();
+  const bars = el2['e-breakers'].innerHTML.split('<div><p>');
+  check('an air conditioner on 15 amps is refused, like the shore power tool', /15 amp breaker<\/b><span>Not for an air conditioner, 10\.4 A/.test(bars[1]) && /sp-gauge bad/.test(bars[1]) && /Fine/.test(bars[2]));
+  check('and the answer says why', /Do not run an air conditioner from a 15 amp outlet\. Coleman-Mach/.test(el2['e-result'].innerHTML));
+  ac.click(); dish.click(); show();
+  check('a dish for a day is 2.7 lithium batteries, as battery runtime counts it', /2\.7 lithium batteries of 100 Ah, using 80 percent of each/.test(el2['e-batt'].innerHTML) && /about 1\.7 times the bank/.test(el2['e-batt'].innerHTML));
+  check('with no air conditioner 15 amps is fine', /15 amp breaker<\/b><span>Fine/.test(el2['e-breakers'].innerHTML));
+}
+
 /* The split is real: this engine and this page must carry no budget code.
    If a future edit drags the appliance list or a service budget back in here,
    the two pages stop answering one question each and these fail. */

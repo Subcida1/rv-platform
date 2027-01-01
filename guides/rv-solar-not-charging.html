@@ -79,7 +79,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <li><b>Measure the controller's battery terminals.</b> Probe the terminals, not the lugs. In sun it should track the battery up through bulk and absorption. At or below resting battery voltage, with the array delivering into the controller, means the controller is not passing power.</li>
 <li><b>Compare with the voltage at the battery.</b> Good output at the controller but lower voltage at the bank means the wire between them, often fixed with a thicker or shorter cable. Victron's wiring guidance calls more than 2.5 percent voltage drop unacceptable anywhere in a system. On long runs it shows up as a system that works but never performs to its rating.</li>
 <li><b>Only if the input showed nothing, test the panel by itself.</b> Cover the panels with a blanket or cardboard first, then disconnect them at the controller's solar input first, never at the battery side while the panels are connected. Uncover them once nothing is connected, then measure open circuit voltage in sun against the panel's label. Much lower than the label points to the panel, not the wiring. Do not short the panel to measure its current. A DC clamp meter on the working circuit shows what it is really delivering.</li>
-<li><b>Reconnect battery first, panel second.</b> Take apart in reverse: panel off first. Renogy, Go Power and Zamp's current install guides all give this order. Renogy says a panel on a controller with no battery exposes it to full open-circuit voltage and can damage it. A unit that senses system voltage automatically can also end up set for the wrong one.</li>
+<li><b>Reconnect battery first, panel second.</b> Renogy, Go Power's GP-PWM-10-SQ guide and Zamp's SCC102 guide connect the battery first. Follow your own controller's manual. Take apart in reverse: panel off first. That part is OriginRV's view. Renogy says a panel on a controller with no battery exposes it to full open-circuit voltage and can damage it. A unit that senses system voltage automatically can also end up set for the wrong one.</li>
 </ol>
 <figure>
  <svg viewBox="0 0 880 330" width="100%" role="img" aria-label="A solar charging path running from the panel through a charge controller to the battery, shown in parallel with the separate converter charging path from shore power" >
@@ -148,7 +148,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <li><b>Absorption:</b> the slow last 20 percent, at a held voltage until current tapers off.</li>
 <li><b>Float:</b> a lower maintenance voltage at full charge.</li>
 </ul>
-<p><b>The real test:</b> does the battery reach full over a sunny day, with the controller going through bulk, absorption and then float? Go Power's GP-PWM-10 manual gives 14.4 volts bulk and absorption and 13.7 float for flooded and AGM, and that controller has no lithium setting.</p>
+<p><b>The real test:</b> does the battery reach full over a sunny day, with the controller going through bulk, absorption and then float? Go Power's GP-PWM-10 manual gives 14.4 volts bulk and absorption and 13.7 float for flooded and AGM, and that controller has no lithium setting. The GP-PWM-10-SQ is a different controller with its own figures.</p>
 
 <h2 id="the-settings-that-decide-whether-it-charges">The settings that decide whether it charges</h2>
 <p>Match the controller to your battery maker's figures. A preset may not match.</p>
@@ -194,8 +194,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <ul>
 <li>Victron says LiFePO4 does not need to be fully charged.</li>
 <li>Battle Born says it can operate safely without reaching 100 percent every cycle, but recommends a full absorption charge about once a week.</li>
-<li>Relion says being left partly charged does no damage, and a single-stage profile reaches about 95 percent, which it calls sufficient.</li>
-<li>LiTime says keep it between 20 and 80 percent, and that holding at 100 percent speeds wear.</li>
+<li>Relion says being left partly charged does no damage, and a single-stage profile reaches about 97 percent, which it calls sufficient.</li>
+<li>LiTime says keep it between 20 and 80 percent, and that holding at 100 percent speeds wear. It also says this matters less for LiFePO4 than for other lithium types.</li>
 <li>Epoch says stopping short of 100 percent usually means absorption voltage is set too low, or the app's estimate has drifted. Check the voltage setting to tell undercharging from a deliberate limit.</li>
 </ul>
 <p><b>Tail current</b> is the low current below which the charger ends absorption and switches to float. Victron's solar controllers default to 1 amp, and 0 amps on the LiFePO4 setting in the table above. Its battery monitor resets to full when voltage stays above the charged voltage setting and current below the tail current (default 4 percent of capacity) for the charged detection time (default 3 minutes).</p>
@@ -256,6 +256,9 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
   <li><a href="https://www.renogy.com/blogs/learn-center/connecting-the-battery-before-solar-panels" target="_blank" rel="noopener">Renogy, connecting the battery before the solar panels, for the open-circuit-voltage damage and the controller's need for a battery reference</a></li>
   <li><a href="https://www.renogy.com/blogs/learn-center/charge-controller-troubleshooting-guide" target="_blank" rel="noopener">Renogy, charge controller troubleshooting guide</a></li>
    <li><a href="https://gopowersolar.com/wp-content/uploads/Documents/PDF/manual_GP_PWM_10.pdf" target="_blank" rel="noopener">Go Power, GP-PWM-10 solar controller manual (PDF)</a></li>
+  <li><a href="https://gopowersolar.com/?p=3049" target="_blank" rel="noopener">Go Power, GP-PWM-10-SQ product page, for that controller's own charge figures</a></li>
+  <li><a href="https://www.coastalclimatecontrol.com/images/PDF/ReLiON/Relion_Charging_Instructions_v3.pdf" target="_blank" rel="noopener">Relion, charging instructions, for the single-stage profile reaching about 97 percent (PDF, dealer copy)</a></li>
+  <li><a href="https://www.litime.com/blogs/tips-and-tricks/the-20-80-rule-for-batteries" target="_blank" rel="noopener">LiTime, the 20 to 80 rule for batteries, for the charge range and the note on LiFePO4</a></li>
   <li><a href="https://www.victronenergy.com/media/pg/Lithium_Battery_Smart/en/operation.html" target="_blank" rel="noopener">Victron Energy, Lithium Battery Smart operation, for the absorption and float voltages, the absorption time, and disabling temperature compensation</a></li>
   <li><a href="https://www.victronenergy.com/upload/documents/Manual-Lithium-iron-phosphate-%28LiFePO4%29-battery-EN-NL-FR-DE-ES-A5.pdf" target="_blank" rel="noopener">Victron Energy, lithium iron phosphate battery manual, for the statement that an LFP battery does not need to be fully charged (PDF)</a></li>
   <li><a href="https://www.victronenergy.com/media/pg/Manual_BlueSolar_MPPT_75-10_up_to_100-20/en/operation.html" target="_blank" rel="noopener">Victron Energy, MPPT solar charger manual, for the default absorption and float settings, the tail current, and the equalization warning</a></li>

@@ -16,7 +16,7 @@
  "gear": [
   {
    "item": "Surge protector or EMS",
-   "note": "Checks the pedestal and guards against bad power.",
+   "note": "An EMS checks the pedestal and cuts bad power. A plain surge protector only stops spikes.",
    "when": []
   },
   {
@@ -201,7 +201,7 @@
    "steps": [
     {
      "id": "ems",
-     "text": "With the pedestal breaker off, plug in the surge protector or EMS (a protector that also checks the power). Turn the breaker on and check it shows no faults",
+     "text": "With the pedestal breaker off, plug in the EMS or surge protector. Turn the breaker on and check it shows no faults. An EMS blocks bad power. A plain surge protector does not, so if it shows a fault, turn the breaker off and do not plug in",
      "aff": "surge protector, EMS"
     },
     {
@@ -342,7 +342,7 @@
     },
     {
      "id": "heater",
-     "text": "Run a hot tap until water flows steadily, then turn the water heater on",
+     "text": "First use since winter? Do the spring checklist first. No smoking or flames near the hot tap: a heater that sat two weeks or more can hold hydrogen, which is extremely flammable. With the heater still off, run a hot tap until water flows steadily, then 5 to 10 minutes more if it sat that long. Then turn the heater on",
      "when": [
       "tankheater"
      ],

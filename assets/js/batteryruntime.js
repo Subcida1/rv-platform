@@ -6,9 +6,9 @@
    The /tools/ front page repeats this bank arithmetic in app.js: change them together. */
 (function () {
   'use strict';
-  var INVERTER = 0.88;
-  var TYPES = { lead: { usable: 0.5, volts: 12 }, lithium: { usable: 0.8, volts: 12.8 } };
   var A = window.RVAppliances;
+  var INVERTER = A.INVERTER;
+  var TYPES = { lead: { usable: 0.5, volts: 12 }, lithium: { usable: 0.8, volts: 12.8 } };
   var START = ['fridge12', 'lights', 'furnace', 'vent', 'pump', 'phones'];
   /* per = batteries in one string, step = how the count moves, ah = where the Ah box starts */
   var HOOKS = {
@@ -42,9 +42,9 @@
   }
   function tooFast(type, b, amps) { return type !== 'lithium' && amps > b.ah / 10; }
   function trim(n) { return n.toLocaleString('en-US', { maximumFractionDigits: 1 }); }
-  /* Days, or hours and minutes under a day. Those round down, so 23.8 hours never reads as a full day. */
+  /* Days, or hours and minutes under a day. All of them round down, so 1.96 days never reads as 2. */
   function lasts(days) {
-    if (days >= 1) { var d = trim(days < 10 ? days : Math.round(days)); return [d, d === '1' ? 'day' : 'days']; }
+    if (days >= 1) { var d = trim(days < 10 ? Math.floor(days * 10 + 1e-9) / 10 : Math.floor(days + 1e-9)); return [d, d === '1' ? 'day' : 'days']; }
     var h = days * 24;
     if (h < 1) { var m = Math.floor(h * 60); return m < 1 ? ['Under 1', 'minute'] : [String(m), m === 1 ? 'minute' : 'minutes']; }
     var s = trim(h < 10 ? Math.floor(h * 10) / 10 : Math.floor(h));
@@ -97,6 +97,10 @@
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function number(v) { var m = /^(\d+(?:\.\d+)?|\.\d+)(?![ok])[a-z.]*$/i.exec(String(v).replace(/[,\s]/g, '')), n = m ? Number(m[1]) : 0; /* one whole number, never the first digits of a typo */ return n > 0 && isFinite(n) ? n : 0; }
 
+  /* The Ah box. A label also prints watt-hours, and 1280Wh read as 1,280 Ah said five days for a ten hour battery. */
+  function isWh(v) { return /w/i.test(String(v)); }
+  function readAh(v) { return isWh(v) ? 0 : number(v); }
+
   var now = A.today();
   var S = { type: 'lead', hook: 'one', n: { one: 1, side: 2, chain: 2 }, ah: 100, own: false, edit: false,
     season: now, apps: appsFor(now) };
@@ -109,7 +113,7 @@
       '<button type="button" id="bt-p' + i + '" data-act="more" data-i="' + i + '" aria-label="More time for ' + label + '">+</button></div>';
   }
   function subline(a) {
-    var sub = a.w ? trim(a.w) + ' W' + (a.inv ? ' on an outlet' : '') + ', ' + f(appWh(a)) + ' Wh a day' : a.own ? 'Type its watts' : '';
+    var sub = a.bad ? 'Type one number in watts, like 150. Not counted yet' : a.w ? trim(a.w) + ' W' + (a.inv ? ' on an outlet' : '') + ', ' + f(appWh(a)) + ' Wh a day' : a.own ? 'Type its watts' : '';
     return sub + (a.note ? (sub ? '. ' : '') + a.note : '');
   }
   function appRow(a, i) {
@@ -152,7 +156,7 @@
   function draw(keep) {
     var H = HOOKS[S.hook], n = S.n[S.hook], b = bank(S.type, S.hook, n, S.ah), lead = S.type !== 'lithium';
     var day = dayWh(S.apps), ready = day > 0 && S.ah > 0, days = ready ? b.usable / day : 0, t = ready ? lasts(days) : null;
-    var time = t ? t.join(' ') : '', ask = !S.ah ? 'Type the Ah printed on your battery and your answer shows here.' : 'Add something you run and your answer shows here.';
+    var time = t ? t.join(' ') : '', ask = S.wh ? 'That is watt-hours. Type the Ah number.' : !S.ah ? 'Type the Ah printed on your battery and your answer shows here.' : 'Add something you run and your answer shows here.';
 
     $('bt-answer').innerHTML = '<div class="sz-num"><p>Your battery lasts about</p>' + (t ? '<b>' + t[0] + '</b> <span>' + t[1] + '</span>' : '<b>0</b> <span>days</span>') + '</div>';
     $('bt-say').innerHTML = !ready ? '<b class="low">' + ask + '</b>' :
@@ -160,7 +164,7 @@
     $('bt-pic').innerHTML = picture(b, day, days, time);
 
     var amps = steadyAmps(S.apps, b.volts), warn = $('bt-warn');
-    warn.innerHTML = (ready && tooFast(S.type, b, amps) ? '<p class="bt-note warn">Leaving out short heavy loads like a kettle or microwave, everything on at once pulls about ' + f(amps) + ' amps. At that rate a lead-acid bank this size delivers less than its label says, so expect a shorter time.</p>' : '') +
+    warn.innerHTML = (S.ah > 600 ? '<p class="bt-note warn">' + trim(S.ah) + ' Ah is a lot for one battery. If the label says Wh, that is watt-hours: type the Ah number instead.</p>' : '') + (ready && tooFast(S.type, b, amps) ? '<p class="bt-note warn">Leaving out short heavy loads like a kettle or microwave, everything on at once pulls about ' + f(amps) + ' amps. At that rate a lead-acid bank this size delivers less than its label says, so expect a shorter time.</p>' : '') +
       (S.apps.some(function (a) { return a.on && (a.big || (a.inv && a.w >= 1000)); }) ? '<p class="bt-note">This figures energy only. It does not check that your inverter or battery can run a big load like a kettle or microwave.</p>' : '');
 
     ['lead', 'lithium'].forEach(function (k) { $('bt-t-' + k).setAttribute('aria-pressed', String(k === S.type)); });
@@ -196,9 +200,9 @@
   function act(btn) {
     var d = btn.getAttribute('data-act'), i = +btn.getAttribute('data-i'), v = btn.getAttribute('data-v'), a = S.apps[i];
     if (d === 'type') S.type = v;
-    else if (d === 'hook') { S.hook = v; if (!S.own) S.ah = HOOKS[v].ah; }
+    else if (d === 'hook') { S.hook = v; if (!S.own) { S.ah = HOOKS[v].ah; S.wh = false; } }
     else if (d === 'count') S.n[S.hook] = Math.min(8, Math.max(2, S.n[S.hook] + HOOKS[S.hook].step * v));
-    else if (d === 'ah') { S.ah = Math.max(5, S.ah + 5 * v); S.own = true; }
+    else if (d === 'ah') { S.wh = false; S.ah = Math.max(5, S.ah + 5 * v); S.own = true; }
     else if (d === 'season') { S.season = i; pick(S.apps, i); }
     else if (d === 'add') { a.on = 1; if (!a.h) a.h = window.RVAppliances.setHours(a, S.season, a.step); }
     else if (d === 'off') a.on = 0;
@@ -224,8 +228,8 @@
   /* A battery saved under My RV on the tools page is the whole 12 V bank. */
   try {
     var mine = JSON.parse(window.localStorage.getItem('orv-my-rv'));
-    if (mine && number(mine.ah)) {
-      S.ah = number(mine.ah); S.own = true; S.hook = 'one';
+    if (mine && readAh(mine.ah)) {
+      S.ah = readAh(mine.ah); S.own = true; S.hook = 'one';
       S.type = mine.chem === 'lead' ? 'lead' : 'lithium';
     }
   } catch (e) { /* storage blocked: keep the defaults */ }
@@ -237,10 +241,10 @@
   });
   tool.addEventListener('input', function (e) {
     var t = e.target, field = t.getAttribute('data-field');
-    if (t.id === 'b-ah') { S.ah = number(t.value); S.own = S.ah > 0; draw('ah'); used(); }
+    if (t.id === 'b-ah') { S.wh = isWh(t.value); S.ah = readAh(t.value); S.own = S.ah > 0; draw('ah'); used(); }
     else if (field) {
       var i = +t.getAttribute('data-i'), a = S.apps[i], row = t.closest('.sz-app');
-      if (field === 'w') { a.w = number(t.value); a.w4 = [a.w, a.w, a.w, a.w]; a.big = a.inv && a.w >= 900 ? 1 : 0; }
+      if (field === 'w') { a.w = A.read(t.value, 'w'); a.bad = isNaN(a.w); a.w = a.w || 0; a.w4 = [a.w, a.w, a.w, a.w]; a.big = a.inv && a.w >= 900 ? 1 : 0; }
       else a.n = t.value.trim() || a.name;
       draw('apps');            // leave the rows alone so focus and taps survive
       used();

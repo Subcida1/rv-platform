@@ -78,7 +78,7 @@
       return '<label>' + label + '<input inputmode="decimal" autocomplete="off" data-name="' + name + '" value="' + value + '"></label>';
     }
     // name, running watts, starting watts (the figures in powerload.js)
-    var LOADS = [['Air conditioner', 1250, 2500, true], ['Microwave', 1200, 1200, true], ['Coffee maker', 1200, 1200],
+    var LOADS = [['Air conditioner', 1250, 5000, true], ['Microwave', 1500, 1500, true], ['Coffee maker', 900, 900],
       ['Water heater', 1400, 1400], ['Space heater', 1500, 1500], ['Hair dryer', 1500, 1500]];
     var catNames = { power: 'Power', road: 'Road and towing', part: 'Parts & water' };
     /* Full card descriptions live in the static HTML cards for crawlers and no-JS readers.
@@ -127,7 +127,14 @@
 
     function card(name) { return $('[data-w="' + name + '"]', home); }
     function val(name) { return $('[data-name="' + name + '"]', home).value; }
-    function num(name) { return parseFloat(val(name).replace(/[$,\s]/g, '')); }
+    /* "45k" is 45,000 and "1.2kW" is 1,200. A unit that does not belong in the box is no answer. */
+    function num(name) {
+      var t = val(name).toLowerCase().replace(/[$,\s]/g, '').replace('kilowatt', 'kwatt');
+      var m = /^(-?(?:\d+(?:\.\d+)?|\.\d+))(k?)([a-z%.-]*)$/.exec(t);
+      var unit = { ah: /^(ah|amp-?hours?)?\.?$/, watts: /^(w|watts?)?\.?$/, apr: /^%?$/ }[name] || /^(%|dollars?)?$/;
+      if (!m || !unit.test(m[3]) || (m[2] && (name === 'ah' || name === 'apr'))) return NaN;
+      return m[1] * (m[2] ? 1000 : 1);
+    }
     function pick(name) { return $('[data-name="' + name + '"] [aria-pressed="true"]', home).getAttribute('data-v'); }
     function say(w, big, small, state) {
       var out = $('.desk-out', card(w));
@@ -138,11 +145,12 @@
     function dollars(n, places) { return '$' + n.toLocaleString('en-US', { minimumFractionDigits: places, maximumFractionDigits: places }); }
 
     function tire() {
-      var d = val('dot').replace(/\D/g, ''), week = +d.slice(0, 2), year = 2000 + +d.slice(2);
+      /* With letters typed, only the last run of digits is the date: "DOT U2LL LMLR 424" is a 1990s tire, not 2424. */
+      var t = val('dot'), d = /[a-z]/i.test(t) ? (/(\d+)\s*$/.exec(t) || ['', ''])[1] : t.replace(/\D/g, ''), week = +d.slice(0, 2), year = 2000 + +d.slice(2);
       if (d.length !== 4 || week < 1 || week > 53) return say('tire', 'No date yet', 'Week, then year: four digits');
       var age = Math.floor((Date.now() - new Date(year, 0, 1 + (week - 1) * 7).getTime()) / (365.2425 * 864e5));
       if (age < 0) return say('tire', 'Check the code', 'That week has not happened yet', 'bad');
-      say('tire', age < 1 ? 'Under a year' : age === 1 ? '1 year old' : age + ' years old', 'Made in week ' + week + ' of ' + year, age >= 6 ? 'warn' : '');
+      say('tire', age < 1 ? 'Under a year' : age === 1 ? '1 year old' : age + ' years old', 'Made in week ' + week + ' of ' + year, age >= 10 ? 'bad' : age >= 5 ? 'warn' : '');
     }
     function battery() {
       var wh = num('ah') * (pick('chem') === 'li' ? 12.8 * 0.8 : 12 * 0.5), load = num('watts');
@@ -152,13 +160,19 @@
     function shore() {
       var cap = HOOKUP[pick('hook')], run = 0, start = 0;
       $$('.desk-loads [aria-pressed="true"]', home).forEach(function (b) { run += +b.getAttribute('data-run'); start += +b.getAttribute('data-start'); });
+      // Only the air conditioner has a start above its running watts. Same rules as powerload.js.
+      var ac = start > run, alone = ac && run === 1250, leg = cap === 12000 ? 6000 : cap;
+      if (cap === 1800 && ac) return say('shore', 'Not on 15 amps', 'An air conditioner needs at least a 20 amp breaker.', 'bad');
       if (run > cap) return say('shore', whole(run - cap) + ' W over', 'The breaker trips. Turn something off.', 'bad');
-      if (start > cap) return say('shore', whole(cap - run) + ' W left', 'Starting surge is ' + whole(start) + ' W: stagger the starts', 'warn');
+      if (run > leg) return say('shore', 'Only if split', 'Each half of a 50 amp cord carries 6,000 W. Spread these across both.', 'warn');
+      if (start > leg - (ac ? 300 : 0) && !(alone && cap >= 3600)) return say('shore', whole(cap - run) + ' W left', alone ? 'Starting it can pull ' + whole(start) + ' W: keep everything else off' : 'Starting surge can reach ' + whole(start) + ' W: start the air conditioner first', 'warn');
+      if (run > leg * 0.8) return say('shore', whole(cap - run) + ' W left', 'Fine for a short run. For hours at a time, keep it under ' + whole(leg * 0.8) + ' W.', 'warn');
       say('shore', whole(cap - run) + ' W left', whole(run) + ' of ' + whole(cap) + ' W running');
     }
     function loan() {
-      var price = num('price'), apr = num('apr'), down = num('down') || 0, months = +pick('years') * 12;
-      if (!(price > 0 && apr >= 0)) return say('loan', 'No answer yet', 'Enter a price and a rate');
+      var price = num('price'), apr = num('apr'), typed = val('down').trim(), down = typed ? num('down') : 0, months = +pick('years') * 12;
+      if (/%/.test(typed)) down = price * down / 100;
+      if (!(price > 0 && apr >= 0 && apr <= 100 && down >= 0)) return say('loan', 'No answer yet', 'Check the price, down payment and rate');
       var owed = price - down, r = apr / 1200;
       if (owed <= 0) return say('loan', 'Nothing to borrow', 'The down payment covers the price');
       var m = r > 0 ? owed * r * Math.pow(1 + r, months) / (Math.pow(1 + r, months) - 1) : owed / months;
