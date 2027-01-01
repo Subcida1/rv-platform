@@ -1607,10 +1607,10 @@
     ]
   },
   "tools/index.html": {
-    "hash": "e014044d9d88285c",
+    "hash": "4a5de07386e91657",
     "status": "verified",
-    "verified_by": "Changed three card sentences. Fuel card: 'which wins over every preset' is now 'and it replaces every preset'. Arithmetic card: 'Your appliance's label wins.' is now 'Your appliance's label is the number to trust.' Appliance card: 'Your appliance's label wins.' is now 'Where your appliance's label differs, use the label.' Review round 1 flagged the appliance card's first draft (no override stated); fixed and re-reviewed. Unchanged: the rest of the page. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed in the final round.",
-    "verified_at": "2026-12-31",
+    "verified_by": "Fresh separate check of PR 178, 2027-01-01, found the stale shore power figures; corrected to powerload.js and tested. Recheck follows. Not seen on a real phone.",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
