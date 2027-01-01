@@ -1187,9 +1187,9 @@
     "claims": []
   },
   "guides/rv-water-heater-not-heating.html": {
-    "hash": "3d6824fe9d5a60f2",
+    "hash": "dc7328b121ee80d2",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Not seen on a real phone.",
+    "verified_by": "Fresh Claude (Sonnet) check, no drafting context: added F unit confirmed in the Atwood service manual",
     "verified_at": "2026-12-31",
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
