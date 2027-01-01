@@ -40,6 +40,9 @@ python3 scripts/sync-state-bands.py
 step "build-parts-pages.py: the parts hub and its cards"
 python3 scripts/build-parts-pages.py
 
+step "build-manuals.py: the data the manuals search reads"
+python3 scripts/build-manuals.py
+
 step "build-manuals-pages.py: the manuals pages"
 python3 scripts/build-manuals-pages.py
 
