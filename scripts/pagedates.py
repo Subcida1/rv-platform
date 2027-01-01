@@ -64,7 +64,7 @@ def substantive(rel, parent, sha):
         # loads a changed CSS, JS or image file. Nothing a reader reads changed, so nothing was
         # reviewed, and counting it moved "Last reviewed" on pages nobody had opened.
         # `?v=0` is the placeholder a merge leaves until the stamps are rebuilt (2027-01-01: it had
-        # moved "Last reviewed" on 40 pages whose words had not changed).
+        # moved "Last reviewed" on 28 pages whose words had not changed).
         s = re.sub(r"\?v=(?:[0-9a-f]{8}|0)\b", "", s)
         # 5. THE ROBOTS TAG (2026-12-23). Nothing a reader can see.
         s = re.sub(r'<meta name="robots"[^>]*>', "", s)
