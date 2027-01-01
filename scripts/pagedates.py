@@ -63,7 +63,9 @@ def substantive(rel, parent, sha):
         # 4. ASSET CACHE STAMPS (2026-12-21). stamp_assets.py rewrites `?v=<hash>` on every page that
         # loads a changed CSS, JS or image file. Nothing a reader reads changed, so nothing was
         # reviewed, and counting it moved "Last reviewed" on pages nobody had opened.
-        s = re.sub(r"\?v=[0-9a-f]{8}", "", s)
+        # `?v=0` is the placeholder a merge leaves until the stamps are rebuilt (2027-01-01: it had
+        # moved "Last reviewed" on 40 pages whose words had not changed).
+        s = re.sub(r"\?v=(?:[0-9a-f]{8}|0)\b", "", s)
         # 5. THE ROBOTS TAG (2026-12-23). Nothing a reader can see.
         s = re.sub(r'<meta name="robots"[^>]*>', "", s)
         # 6. WEEKLY RECALL REFRESH. Federal values a robot filled in; nobody reviewed anything.
