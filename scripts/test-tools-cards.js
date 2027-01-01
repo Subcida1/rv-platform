@@ -49,6 +49,11 @@ for (const plug of ['15', '20', '30', '50']) {
 }
 is('load sets compared', seen, 252);
 
+// The plain card that search engines and readers without scripts get: same figures as the full tool.
+const plain30 = full.verdict(30, [0, 2]), w = (n) => n.toLocaleString('en-US') + ' W';
+const html = read('tools/index.html');
+for (const s of ['<b>' + w(plain30.budget - plain30.run) + '</b> left', 'draw ' + w(plain30.run) + ' of the ' + w(plain30.budget), 'up to ' + w(plain30.start)]) is('plain shore card says ' + s, html.includes(s), true);
+
 // Battery: lithium, 100 amp-hours, unless said otherwise.
 const hours = (ah, watts) => { inputs.ah = ah; inputs.watts = watts; picks.chem = 'li'; api.battery(); return out.battery.big; };
 is('100 Ah, 60 W', hours('100', '60'), '17.1 hours');

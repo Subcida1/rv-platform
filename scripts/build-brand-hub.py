@@ -17,6 +17,7 @@ The recall list goes stale. assets/js/brandhub.js hides it once "checked" is ove
 old, on the reader's own clock, so no publish is ever blocked by it.
 """
 import datetime
+import hashlib
 import importlib.util
 import json
 import re
@@ -33,6 +34,7 @@ DATA = HUBS / "forest-river.json"
 SOURCE = "https://data.transportation.gov/%s/6axg-epim.json"
 PAGE = ROOT / "manuals/forest-river.html"
 BOOT = ROOT / "assets/js/brandhub-data.js"
+SPECS = ROOT / "assets/data/rv-compare.json"  # written by scripts/import-rv-compare.py
 
 sys.path.insert(0, str(ROOT / "scripts"))
 spec = importlib.util.spec_from_file_location("manpages", ROOT / "scripts/build-manuals-pages.py")
@@ -245,6 +247,28 @@ def refresh(path):
     print("%s: %d recalls, checked %s" % (path.stem, len(recalls), data["checked"]))
 
 
+def spec_line(model, catalog, alone):
+    """"brand|line (year)" in the specs file for this model, or None. Only a name that matches
+    one line and shares its RV type, so no line borrows another's figures. Dealers file toy
+    haulers by hitch and leave some older lines untyped: those count only when the name is
+    "alone", listed once on this page."""
+    norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
+    short = lambda s: norm(re.sub(r"\b(Camping Trailers?|Truck Camper|Series|Edition)\b|\(\d+\)$", "", s))
+    full = lambda s: norm(re.sub(r"\(\d+\)$", "", s))
+    lines = catalog.get(model["b"], {})
+    names = [model["n"]]
+    if model["n"] in ("Alpha Wolf", "Arctic Wolf"):
+        names.append("Cherokee " + model["n"])
+    for same in (full, short):
+        hit = [k for k, plans in lines.items() if same(k) in [same(n) for n in names] and any(
+            p[2] == model["t"] or alone and (p[2] is None or model["t"] == "toy-hauler"
+                                             and p[2] in ("travel-trailer", "fifth-wheel"))
+            for p in plans)]
+        if len(hit) == 1:
+            return model["b"] + "|" + hit[0]
+    return None
+
+
 def day(iso):
     d = datetime.date.fromisoformat(iso)
     return "%s %d, %d" % (d.strftime("%b"), d.day, d.year)
@@ -353,8 +377,12 @@ def page(data):
              ("/directory/", "Find a tech", "Mobile techs and repair shops", "")]
     nexts = "".join('<a class="bh-row" href="%s"%s><b>%s</b><span>%s</span></a>'
                     % (u, ' data-brand="%s"' % esc(b) if b else "", t, d) for u, t, d, b in rows)
+    raw = SPECS.read_text(encoding="utf-8")
+    catalog = json.loads(raw)["all"]
+    listed = Counter((m["b"], m["n"]) for m in data["models"])
     boot = {"checked": data["checked"], "types": TYPES,
-            "models": [[m["n"], m["t"], m["b"], m["y"], m["u"], m["r"], m["f"], m["fr"]]
+            "specs": "assets/data/rv-compare.json?v=" + hashlib.sha256(raw.encode()).hexdigest()[:8],
+            "models": [[m["n"], m["t"], m["b"], m["y"], m["u"], m["r"], m["f"], m["fr"], spec_line(m, catalog, listed[m["b"], m["n"]] == 1)]
                        for m in data["models"]],
             "recalls": {i: recall(data, i)
                         for m in data["models"] for i in m["r"] + m["fr"]}}
@@ -378,12 +406,23 @@ def page(data):
         <p class="bh-small">Not there? <a class="link" href="https://forestriverinc.help/">Search Forest River's manual site</a>.</p>
         <div id="bh-mine" aria-live="polite"></div>
         <template id="bh-next">{nexts}</template>
+        <template id="bh-spec">
+          <h2 class="man-h2">Specs and floor plans</h2>
+          <p class="bh-small">Forest River's websites don't allow automated collection, so the Forest River figures here come from dealers and brochure archives, not from Forest River. Figures are for the model year shown, and other years can differ. Check the label on the RV before you tow or load it.</p>
+          <div class="bh-chips" role="group" aria-label="Floor plan"></div>
+          <div class="bh-cols">
+            <div class="bh-card bh-acts"><div class="js-mount"></div></div>
+            <div><div class="bh-card bh-acts"><h3 class="js-plans-h">All floor plans</h3><p class="bh-small">Tap any row to select it. <b class="bh-up">&#9650;</b> means more than the selected one, <b class="bh-down">&#9660;</b> means less. Loaded max is the most it should weigh with everything in it.</p><table class="bh-cmp"></table></div>
+            <a class="btn btn-primary bh-floor" href="manuals/forest-river" target="_blank" rel="noopener">See the floor plan</a></div>
+          </div>
+        </template>
       </div>
 
       <div id="bh-rest">
 
       <h2 class="man-h2">Every model, by RV type</h2>
       <p class="man-status">Coachmen, Dynamax, East to West, Palomino, Prime Time and Shasta are Forest River too, so their models are here. Most links open the newest manual on Forest River's site, where older years are picked. A few older lines open the site's model picker instead.</p>
+      <div id="bh-tiles" hidden></div>
       <div class="bh-all">{groups}</div>
 {specs}
       <h2 class="man-h2">Older than {since}, and warranty</h2>
@@ -419,7 +458,7 @@ def page(data):
     head = M.head(title, desc, url, schemas).replace(
         'href="assets/css/style.css">', 'href="assets/css/style.css">\n  <link rel="stylesheet" href="assets/css/brandhub.css">')
     foot = M.foot("assets/js/brandhub.js").replace(
-        '<script src="assets/js/brandhub.js">', '<script src="assets/js/brandhub-data.js"></script>\n  <script src="assets/js/brandhub.js">')
+        '<script src="assets/js/brandhub.js">', '<script src="assets/js/brandhub-data.js"></script>\n  <script src="assets/js/rvcompare.js"></script>\n  <script src="assets/js/brandhub.js">')
     text = head + body + foot
     text = M.C.qualify_fragments_in_html(M.C.pretty_urls_in_html(M.stamp_html(text)), PAGE)
     for ch in ("\u2014", "\u2013", "\u00b7"):

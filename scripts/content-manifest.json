@@ -1338,9 +1338,9 @@
     "claims": []
   },
   "manuals/forest-river.html": {
-    "hash": "e060b0394cb575f9",
+    "hash": "46c8d800507b310c",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2027-01-01, no drafting context: sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Two changes joined 2027-01-01: PR 179's page (fresh Sonnet re-check PASS) and the stop-use recall advice and search fixes (fresh Claude review). Each side's text unchanged by the join. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
