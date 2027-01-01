@@ -1,7 +1,0 @@
-<!doctype html><html lang="en" data-mode="light"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/assets/css/style.css"><link rel="stylesheet" href="m.css"><title>Boondock Mockup A</title><main><h1>How Long Can You Boondock?</h1><p>See what runs out first.</p><p class="note">Layout mockup with rough estimates. <button class="btn" id="ex">Fill An Example</button></p>
-<div class="cols"><section class="card ans" id="ans" aria-live="polite"></section><div id="in"></div></div></main>
-<script src="calc.js"></script><script>
-function render(){const r=run();ans.innerHTML=!r.length?'<p>Enter the number of people and at least one tank or battery.</p>'
-:'<p>You Can Stay About</p><b>'+fmt(r[0].days)+'</b><p>'+(r[0].days<30?NAMES[r[0].k]+' runs out first.':'Nothing runs out within a month.')+'</p>'+r.map((x,i)=>'<div class="row'+(i?'':' first')+'"><span>'+NAMES[x.k]+'</span><div class="bar"><i style="width:'+Math.min(100,x.days/14*100)+'%"></i></div><span>'+fmt(x.days)+'</span></div>').join('')}
-function draw(){document.getElementById('in').innerHTML=Object.keys(FIELDS).map(group).join('');render()}
-wire(render,draw)</script>

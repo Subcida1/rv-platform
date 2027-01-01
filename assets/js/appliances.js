@@ -76,7 +76,29 @@
       return '<button type="button" id="szn-' + s + '" data-act="season" data-i="' + s + '" aria-pressed="' + (s === on) + '">' + icon(s) + n + '</button>';
     }).join('');
   }
+  /* One saved setup for the power tools. Saved only after the reader changes something. */
+  var KEY = 'orv-setup';
+  function read() { try { return JSON.parse(root.localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
+  function save(part, list) {
+    var s = Object.assign(read(), part);
+    s.apps = s.apps || {};
+    (list || []).forEach(function (a) {
+      if (a.id) s.apps[a.id] = { on: a.on, w4: a.w4, h4: a.h4, inv: a.inv, v12: a.v12, n: a.n, cat: a.cat };
+    });
+    try { root.localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { /* storage blocked */ }
+  }
+  function load(list) {
+    var s = read(), apps = s.apps || {};
+    list.forEach(function (a) {
+      var v = a.id && apps[a.id];
+      if (v) { a.on = v.on; a.w4 = v.w4.slice(); a.h4 = v.h4.slice(); a.inv = v.inv; a.v12 = v.v12; a.n = v.n; }
+    });
+    return s;
+  }
   root.RVAppliances = {
+    read: read,
+    save: save,
+    load: load,
     setHours: setHours,
     icon: icon,
     picker: picker,

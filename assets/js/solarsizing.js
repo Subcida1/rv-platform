@@ -16,10 +16,10 @@
 
   /* The shared list, plus the rows only solar needs. */
   var APPS = A.list(['fridge12', 'lights', 'furnace', 'vent', 'pump', 'phones', 'laptop']).concat([
-    { cat: 'Heat and cool', n: 'Air conditioner, 13,500 BTU', w4: [1250, 1250, 1250, 1250], h4: [0, 1, 5, 1], step: 0.5, inv: 1, on: 0, summer: 1, note: 'Hours the compressor runs' },
-    { cat: 'Everyday', n: 'Propane fridge controls', w4: [18, 18, 18, 18], h4: [24, 24, 24, 24], step: 0, inv: 0, on: 0, note: '' },
-    { cat: 'Yours', n: 'Inverter left switched on', w4: [0, 0, 0, 0], h4: [24, 24, 24, 24], step: 0.5, inv: 0, on: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
-    { cat: 'Yours', n: 'Your own appliance', w4: [0, 0, 0, 0], h4: [1, 1, 1, 1], step: 0.5, inv: 1, on: 0, type: 1, own: 1, note: '' }
+    { id: 'ac', cat: 'Heat and cool', n: 'Air conditioner, 13,500 BTU', w4: [1250, 1250, 1250, 1250], h4: [0, 1, 5, 1], step: 0.5, inv: 1, on: 0, summer: 1, note: 'Hours the compressor runs' },
+    { id: 'propfridge', cat: 'Everyday', n: 'Propane fridge controls', w4: [18, 18, 18, 18], h4: [24, 24, 24, 24], step: 0, inv: 0, on: 0, note: '' },
+    { id: 'inverter', cat: 'Yours', n: 'Inverter left switched on', w4: [0, 0, 0, 0], h4: [24, 24, 24, 24], step: 0.5, inv: 0, on: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
+    { id: 'own', cat: 'Yours', n: 'Your own appliance', w4: [0, 0, 0, 0], h4: [1, 1, 1, 1], step: 0.5, inv: 1, on: 0, type: 1, own: 1, note: '' }
   ]);
   function pick(list, s) { list.forEach(function (a) { a.w = a.w4[s]; a.h = a.h4[s]; }); }
   APPS.forEach(function (a) { a.name = a.n; });
@@ -99,7 +99,11 @@
     extra: null, days: 2, chem: 0, edit: false, season: A.today(),
     apps: APPS.map(function (a) { return Object.assign({}, a, { w4: a.w4.slice(), h4: a.h4.slice() }); })
   };
+  var saved = A.load(S.apps);
+  if (saved.season !== undefined) S.season = saved.season;
   pick(S.apps, S.season);
+  if (saved.sun) { S.place = saved.sun.place; S.sun = saved.sun.hours; S.extra = saved.sun.extra; }
+  function keep() { A.save({ season: S.season, sun: { place: S.place, hours: S.sun, extra: S.extra, panels: current().p } }, S.apps); }
 
   function stepper(i, a) {
     var label = esc(a.n);
@@ -264,7 +268,7 @@
     else if (d === 'chem') { S.chem = i; press('s-chem', btn); }
     var id = btn.id;
     draw();
-    if (d !== 'edit') used();
+    if (d !== 'edit') { used(); keep(); }
     var el = id && ($(id) || (d === 'preset' ? $('sz-pm') : a && $('sz-t' + i)));
     if (el && el.focus) el.focus({ preventScroll: true });
   }
@@ -284,7 +288,7 @@
     });
     tool.addEventListener('input', function (e) {
       var t = e.target, field = t.getAttribute && t.getAttribute('data-field');
-      if (t.id === 's-wh' || t.id === 's-roof') { draw(); used(); }
+      if (t.id === 's-wh' || t.id === 's-roof') { draw(); used(); keep(); }
       else if (field) {
         var a = S.apps[+t.getAttribute('data-i')];
         if (field === 'w') { a.w = number(t.value); a.w4 = [a.w, a.w, a.w, a.w]; }
@@ -292,6 +296,7 @@
         else a.v12 = t.checked;
         draw('apps');          // leave the rows alone so focus and taps survive
         used();
+        keep();
         var row = t.closest('.sz-app'), small = row && row.querySelector('.sz-name small');
         if (small) small.textContent = subline(a);
         if (field === 'n') row.querySelector('.sz-name b').textContent = a.n;
@@ -337,7 +342,7 @@
       S.extra = null;
       input.value = it.name;
       $('s-place-now').textContent = 'Showing the answer for ' + it.name + '.';
-      close(); input.blur(); draw(); used();
+      close(); input.blur(); draw(); used(); keep();
     };
     input.addEventListener('focus', function () { load(); input.select(); });
     input.addEventListener('input', open);
@@ -374,6 +379,7 @@
     clear.addEventListener('click', function () { input.value = ''; clear.hidden = true; close(); input.focus(); });
   }
 
+  if (saved.sun) { var box = $('s-place'); if (box) box.value = S.place; $('s-place-now').textContent = 'Showing the answer for ' + S.place + '.'; }
   draw();
 
   /* The bottom answer bar is shown, hidden and stopped above the footer by app.js, so all

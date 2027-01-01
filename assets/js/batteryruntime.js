@@ -19,8 +19,8 @@
   /* The shared list, plus the two rows the reader fills in. */
   function appsFor(season) {
     var list = A.list(START);
-    list.push({ cat: 'Yours', n: 'Inverter left switched on', w4: [0, 0, 0, 0], h4: [24, 24, 24, 24], step: 0.5, inv: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
-      { cat: 'Yours', n: 'Your own appliance', w4: [0, 0, 0, 0], h4: [1, 1, 1, 1], step: 0.5, inv: 1, type: 1, own: 1, note: '' });
+    list.push({ id: 'inverter', cat: 'Yours', n: 'Inverter left switched on', w4: [0, 0, 0, 0], h4: [24, 24, 24, 24], step: 0.5, inv: 0, type: 1, note: 'Type the idle watts from its spec sheet' },
+      { id: 'own', cat: 'Yours', n: 'Your own appliance', w4: [0, 0, 0, 0], h4: [1, 1, 1, 1], step: 0.5, inv: 1, type: 1, own: 1, note: '' });
     list.forEach(function (a) { a.name = a.n; a.big = a.inv && a.w4[0] >= 900 ? 1 : 0; });
     pick(list, season);
     return list;
@@ -215,7 +215,7 @@
     }
     var id = btn.id;
     draw();
-    if (d !== 'edit') used();
+    if (d !== 'edit') { used(); keep(); }
     var el = id && ($(id) || $('bt-p' + i));
     if (el && el.disabled) el = $(id === 'bt-more' ? 'bt-fewer' : 'bt-more');
     if (el && el.focus) el.focus({ preventScroll: true });
@@ -230,6 +230,13 @@
     }
   } catch (e) { /* storage blocked: keep the defaults */ }
 
+  var saved = A.load(S.apps);
+  if (saved.season !== undefined) S.season = saved.season;
+  pick(S.apps, S.season);
+  S.apps.forEach(function (a) { a.big = a.inv && a.w >= 900 ? 1 : 0; });
+  if (saved.bank) Object.assign(S, saved.bank);
+  function keep() { A.save({ season: S.season, bank: { ah: S.ah, type: S.type, hook: S.hook, n: S.n, own: S.own } }, S.apps); }
+
   var tool = $('bt');
   tool.addEventListener('click', function (e) {
     var btn = e.target.closest && e.target.closest('button[data-act]');
@@ -237,13 +244,14 @@
   });
   tool.addEventListener('input', function (e) {
     var t = e.target, field = t.getAttribute('data-field');
-    if (t.id === 'b-ah') { S.ah = number(t.value); S.own = S.ah > 0; draw('ah'); used(); }
+    if (t.id === 'b-ah') { S.ah = number(t.value); S.own = S.ah > 0; draw('ah'); used(); keep(); }
     else if (field) {
       var i = +t.getAttribute('data-i'), a = S.apps[i], row = t.closest('.sz-app');
       if (field === 'w') { a.w = number(t.value); a.w4 = [a.w, a.w, a.w, a.w]; a.big = a.inv && a.w >= 900 ? 1 : 0; }
       else a.n = t.value.trim() || a.name;
       draw('apps');            // leave the rows alone so focus and taps survive
       used();
+      keep();
       row.querySelector('.sz-name small').textContent = subline(a);
       row.querySelector('.sz-name b').textContent = a.n;
     }
