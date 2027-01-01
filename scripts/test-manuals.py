@@ -10,6 +10,7 @@ land on to notice.
 
 Run: python3 scripts/test-manuals.py
 """
+import json
 import sys
 from pathlib import Path
 
@@ -169,7 +170,23 @@ for name, want, rx, text in PATTERNS:
     print("       matched=%s, wanted=%s" % (got, want))
     fails += 0 if ok else 1
 
-total = len(CASES) + len(BRAND_CASES) + 1 + len(PATTERNS)
+# The search box on /manuals/ reads its own copy of the data. On 2027-01-01 the pages had new links
+# and the search still gave the dead ones, because nothing rebuilt or compared that copy.
+ROOT = Path(__file__).resolve().parent.parent
+def urls(o):
+    if isinstance(o, dict):
+        return {(o["brand"], o["url"])} if o.get("brand") and "url" in o else set().union(*map(urls, o.values()))
+    return set().union(*map(urls, o)) if isinstance(o, list) else set()
+want = urls(json.loads((ROOT / "_data/manuals.json").read_text(encoding="utf-8")))
+js = (ROOT / "assets/js/manuals/all.js").read_text(encoding="utf-8")
+got = urls(json.loads(js.split("window.RV_MANUALS_ALL = ", 1)[1].rstrip().rstrip(";")))
+ok = want == got
+print("\n  %-4s the manuals search carries the same links as _data/manuals.json" % ("ok" if ok else "FAIL"))
+if not ok:
+    print("       run python3 scripts/build-manuals.py. Differs on:", sorted(want ^ got, key=str)[:6])
+fails += 0 if ok else 1
+
+total = len(CASES) + len(BRAND_CASES) + 2 + len(PATTERNS)
 print("\n" + "=" * 92)
 print("ALL %d RULE ASSERTIONS PASSED" % total if not fails
       else "%d ASSERTION FAILURES of %d" % (fails, total))
