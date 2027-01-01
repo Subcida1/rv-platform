@@ -98,15 +98,15 @@ P['destination']={v:'0 0 530 176',s:ac(176,13,48,11)+ac(372,13,48,11)
 +mk(13,40)+mk(459,128)+mk(120,16)}}
 // Tent camper, Flagstaff MAC 164MT open: 8' box, 17'2" with the beds out.
 {const canvas='#e6eaec';
-P['tent-camper']={v:'0 14 262 130',s:l('M20 71L70 112M222 71L176 112',GR,2.5)
+P['tent-camper']={v:'0 28 262 116',s:l('M20 85L70 112M222 85L176 112',GR,2.5)
 +tongue(176,48,109,141)
-+p('M70 34H66L26 44L14 49V68H70Z',canvas)+p('M176 34H180L226 40L246 48V68H176Z',canvas)
++'<g transform="translate(0 14)">'+p('M70 34H66L26 44L14 49V68H70Z',canvas)+p('M176 34H180L226 40L246 48V68H176Z',canvas)
 +p('M30 48L62 40V62H21V54Z','#46535b',CH)+p('M184 40L228 45L238 51V62H184Z','#46535b',CH)+l('M45 44V62M206 43V62',canvas,2)
-+b(10,66,62,7,K)+b(174,66,76,7,K)
-+p('M70 34H176V92H70Z',canvas)+gl(78,42,30,26,1)+gl(112,42,16,26,1)+gl(150,42,20,26,1)+l('M93 42v26M160 42v26',canvas,1.5)
-+p('M66 34V27Q66 22 74 22H172Q180 22 180 27V34Z',W)+b(66,31,114,4,K,0,'none')+ac(104,22,30,8)
++b(10,66,62,7,K)+b(174,66,76,7,K)+'</g>'
++p('M70 48H176V92H70Z',canvas)+gl(78,55,30,22,1)+gl(112,55,16,22,1)+gl(150,55,20,22,1)+l('M93 55v22M160 55v22',canvas,1.5)
++'<g transform="translate(0 14)">'+p('M66 34V27Q66 22 74 22H172Q180 22 180 27V34Z',W)+b(66,31,114,4,K,0,'none')+ac(104,22,30,8)+'</g>'
 +b(70,88,106,34,W)+b(70,112,106,10,K)+q('M70 98H176V105H70Z',TL)+l('M70 108H176',TL,2)+l('M88 88V112M156 88V112',LN)
-+b(130,38,20,82,W,1,CH)+gl(134,44,12,24,3)+b(145,74,2,7,CH,0,'none')+b(130,122,20,2,CH,0,'none')
++b(130,52,20,68,W,1,CH)+gl(134,57,12,22,3)+b(145,84,2,7,CH,0,'none')+b(130,122,20,2,CH,0,'none')
 +hatch(76,103,9,7)+jack(76,122,141)+jack(170,122,141)
 +p('M84 122q1-15 15-15t15 15Z',K,'none')+wheel(99,129,12,5)+mk(71,116)+mk(170,92)}}
 // Truck camper, Palomino Backpack hard side (13'1") on a crew cab pickup.
@@ -165,25 +165,32 @@ const models=D.models.map(([n,t,b,y,u,r,f,fr])=>({n,t,b,y,u,r,f,fr}));
 const T=D.types.filter(([k])=>models.some(x=>x.t===k));
 const label=k=>T.find(a=>a[0]===k)[1],norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
-let type=T[0][0],cur=null,hits=[],at=0;
-const inp=$('bh-q'),ul=$('bh-list');
+let cur=null,hits=[],at=0;
+// An address for each model, so Back and a shared link work. Some names repeat across types and brands.
+const seen={};
+models.forEach(x=>{const k='m-'+[x.n,x.t,x.b].map(norm).join('-');seen[k]=(seen[k]||0)+1;x.k=seen[k]>1?k+'-'+seen[k]:k;});
+const inp=$('bh-q'),ul=$('bh-list'),more=$('bh-count');
 const find=typed=>{const words=typed.toLowerCase().split(/\s+/).map(norm).filter(Boolean);
-  if(!words.length)return models.filter(x=>x.t===type);
   const all=words.join('');
   return models.filter(x=>{const h=norm(x.n+x.b+label(x.t));return words.every(w=>h.includes(w))})
-    .sort((a,b)=>norm(b.n).startsWith(all)-norm(a.n).startsWith(all)||(b.t===type)-(a.t===type));};
+    .sort((a,b)=>norm(b.n).startsWith(all)-norm(a.n).startsWith(all));};
 const mark=()=>{[...ul.children].forEach((li,i)=>li.classList.toggle('on',i===at));const li=$('bh-o'+at);
   if(!li)return inp.removeAttribute('aria-activedescendant');inp.setAttribute('aria-activedescendant','bh-o'+at);
-  if(li.offsetTop<ul.scrollTop||li.offsetTop+li.offsetHeight>ul.scrollTop+ul.clientHeight)ul.scrollTop=li.offsetTop-6;};
-const show=typed=>{hits=find(typed);at=typed?0:Math.max(0,hits.indexOf(cur));
-  ul.innerHTML=hits.map((x,i)=>`<li role="option" id="bh-o${i}" data-i="${i}" aria-selected="${x===cur}">${esc(x.n)}<small>${esc(x.b)}, ${label(x.t).toLowerCase()}, ${x.y.replace('-',' to ')}</small></li>`).join('')||'<li role="presentation">No match. Try fewer letters.</li>';
-  ul.hidden=false;inp.setAttribute('aria-expanded','true');mark();};
-const shut=()=>{ul.hidden=true;inp.setAttribute('aria-expanded','false');inp.removeAttribute('aria-activedescendant');inp.value=cur?cur.n:'';};
+  li.scrollIntoView({block:'nearest'});};
+// A row with only family recalls says so, because no badge would read as none.
+const badge=x=>{const n=x.r.length||x.fr.length;return n?`<em>${n} ${x.r.length?'':'family '}recall${n>1?'s':''}</em>`:'';};
+// Typing shows matches in place of everything under the box.
+const close=()=>{ul.hidden=true;more.hidden=true;inp.setAttribute('aria-expanded','false');inp.setAttribute('aria-activedescendant','');$('bh-rest').hidden=!!cur;$('bh-mine').hidden=!cur;};
+const show=typed=>{const all=find(typed);hits=all.slice(0,8);at=0;
+  ul.innerHTML=hits.map((x,i)=>`<li role="option" id="bh-o${i}" data-i="${i}" aria-selected="${x===cur}"><span><b>${esc(x.n)}</b><small>${esc(x.b)}, ${label(x.t).toLowerCase()}, ${x.y.replace('-',' to ')}</small></span>${stale?'':badge(x)}<i aria-hidden="true">&#8250;</i></li>`).join('')||'<li role="presentation">No match. Try fewer letters.</li>';
+  more.textContent=all.length>8?`${all.length-8} more. Keep typing.`:'';more.hidden=!more.textContent;
+  ul.hidden=false;inp.setAttribute('aria-expanded','true');$('bh-rest').hidden=true;$('bh-mine').hidden=true;mark();};
+const shut=()=>{close();inp.value=cur?cur.n:'';};
 const draw=()=>{
-  $('bh-types').innerHTML=T.map(([k,n])=>`<button type="button" data-t="${k}" aria-pressed="${k===type}">${pic(k)}${n}</button>`).join('');
   inp.value=cur?cur.n:'';
   const g=$('bh-mine');
   g.hidden=!cur;
+  $('bh-rest').hidden=!!cur;
   if(!cur)return;
   const x=cur,y=x.y.split('-'),last=y[y.length-1],direct=x.u.includes('/guide/');
   let recalls=`<p class="bh-small">Our recall list is out of date, so it is hidden. <a class="link" href="https://www.nhtsa.gov/recalls">Check the federal recall site</a>.</p>`;
@@ -196,21 +203,37 @@ const draw=()=>{
   }
   // the same recall can also be in the latest-ten list below, so drop the ids here
   recalls=recalls.replace(/ id="r-[^"]*"/g,'');
-  g.innerHTML=`<div class="bh-scene"><h2>${esc(x.n)}</h2><p>${x.b===x.n?'':esc(x.b)+'. '}Manuals for ${y.length>1?y[0]+' to '+last:y[0]}</p>${pic(x.t,label(x.t))}<p class="bh-from">Drawing shows the type, not your exact model</p></div>
+  const next=[...$('bh-next').content.children].filter(a=>!a.dataset.brand||a.dataset.brand===x.b).map(a=>a.outerHTML).join('');
+  g.innerHTML=`<p class="bh-back"><button type="button" class="link">Change model</button></p>
+    <div class="bh-card"><div class="bh-scene"><h2>${esc(x.n)}</h2><p>${x.b===x.n?'':esc(x.b)+'. '}Manuals for ${y.length>1?y[0]+' to '+last:y[0]}</p>${pic(x.t,label(x.t))}<p class="bh-from">Drawing shows the type, not your exact model</p></div>
     <div class="bh-acts"><a class="btn btn-primary" href="${esc(x.u)}" target="_blank" rel="noopener">${direct?'Open':'Find'} the ${esc(x.n)} Manual</a>
-    <p class="bh-small">${direct?`Opens the ${last} manual on Forest River's site. No sign-up.`:`Opens Forest River's manual site. Pick ${last}, then your model.`}</p>${recalls}</div>`;
+    <p class="bh-small">${direct?`Opens the ${last} manual on Forest River's site. No sign-up.`:`Opens Forest River's manual site. Pick ${last}, then your model.`}</p></div></div>
+    <h2 class="man-h2">Recalls</h2><p class="bh-small">Recall repairs are usually free, though very old units can be excluded. Your dealer or Forest River does them.</p><div class="bh-card bh-acts">${recalls}</div>
+    <h2 class="man-h2">More for your RV</h2><div class="bh-card">${next}</div>`;
 };
-const pick=i=>{const x=hits[i];if(!x)return;cur=x;type=x.t;shut();inp.blur();draw();
-  if(window.gtag)window.gtag('event','tool_result',{tool:'forest-river-manuals'});};
-inp.onfocus=()=>{show('');inp.select();};
-inp.onclick=()=>{if(ul.hidden){show('');inp.select();}};
-inp.oninput=()=>show(inp.value);
-inp.onblur=shut;
-inp.onkeydown=e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(ul.hidden)return show('');at=Math.min(hits.length-1,Math.max(0,at+(e.key==='ArrowDown'?1:-1)));mark();}
+// The address says which model is open.
+const route=()=>{cur=models.find(x=>x.k===location.hash.slice(1))||null;close();draw();};
+const go=x=>{const here=location.pathname+location.search;
+  history.scrollRestoration='manual';
+  history.replaceState({y:scrollY,q:cur?'':inp.value},'');
+  history.pushState(null,'',x?here+'#'+x.k:here);route();
+  if(x&&window.gtag)window.gtag('event','tool_result',{tool:'forest-river-manuals'});};
+const pick=i=>{const x=hits[i];if(!x)return;inp.blur();go(x);};
+inp.onfocus=()=>inp.select();
+inp.oninput=()=>inp.value.trim()?show(inp.value):close();
+// Leaving the box keeps typed matches on screen, so scrolling a phone keyboard away loses nothing.
+inp.onblur=()=>{if(cur&&!inp.value.trim())shut();};
+inp.onkeydown=e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(ul.hidden){if(inp.value.trim())show(inp.value);return;}at=Math.min(hits.length-1,Math.max(0,at+(e.key==='ArrowDown'?1:-1)));mark();}
   else if(e.key==='Enter'&&!ul.hidden){e.preventDefault();pick(at);}else if(e.key==='Escape')shut();};
 ul.onmousedown=e=>e.preventDefault();
 ul.onclick=e=>{const li=e.target.closest('[data-i]');if(li)pick(+li.dataset.i);};
-$('bh-types').onclick=e=>{const b=e.target.closest('button');if(!b)return;type=b.dataset.t;cur=null;draw();inp.focus({preventScroll:true});};
+$('bh-mine').addEventListener('click',e=>{if(e.target.closest('.bh-back button')){go(null);inp.focus({preventScroll:true});}});
+// A plain click in the full list opens the model here; a new-tab click still follows the link.
+document.querySelector('.bh-all').addEventListener('click',e=>{const a=e.target.closest('.bh-models a');
+  if(!a||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  const x=models.find(m=>m.u===a.getAttribute('href')&&m.n===a.textContent&&m.t===a.closest('details').dataset.type);
+  if(!x)return;e.preventDefault();go(x);$('bh-finder').scrollIntoView();});
+addEventListener('popstate',e=>{route();const s=e.state;if(!s){if(cur)$('bh-finder').scrollIntoView();return;}if(s.q&&!cur){inp.value=s.q;show(s.q);}scrollTo({top:s.y,behavior:'instant'});});
 $('bh-finder').hidden=false;
-draw();
+route();
 })();
