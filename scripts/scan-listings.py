@@ -40,12 +40,35 @@ import argparse
 import importlib.util
 import json
 import pathlib
+import re
 import sys
+import urllib.request
+import urllib.robotparser
 from datetime import datetime, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-STATE = ROOT / "_log" / "listings-scan.json"
-REPORT = ROOT / "_log" / "reports" / "listings-scan-latest.json"
+# Kept outside the repo: it is public, and a guess that a shop closed is not something to publish.
+HOME = pathlib.Path.home() / ".local" / "state" / "originrv-scan"
+STATE = HOME / "listings-scan.json"
+REPORT = HOME / "latest.json"
+
+# ONE NOTICE IS ENOUGH: the shop's own page says it is over.
+CLOSED = re.compile(
+    r"permanently closed|closed permanently|closed (our|its|their) doors|closed for good|"
+    r"(we are|we have|is|has) (now |officially )?(gone )?out of business|going out of business|"
+    r"no longer (in business|operating|open for business)|"
+    r"(we|business) (have|has) (now |officially )?(closed|retired)\b|"
+    r"as of [A-Z][a-z]+ \d{1,2},? \d{4},? we (are|will be) closed", re.I)
+CLOSING = re.compile(
+    r"\bis closing\b(?! (early|at|on [a-z]+days))|closing (our|its|their) doors|closing for good|"
+    r"we (will be|are) closing (permanently|the (shop|business|store))", re.I)
+# A break, not an end. Checked first, because these use the same words.
+SEASON = re.compile(
+    r"for the (season|winter|summer|holidays?)|re-?open|will return|see you (in|next)|vacation|"
+    r"holiday|(until|through|thru) [A-Z][a-z]+ \d|[A-Z][a-z]+ \d{1,2}(, \d{4})? ?(-|\u2013|to) ?[A-Z]", re.I)
+# The site itself is gone. This says nothing about the shop.
+GONE = re.compile(r"website (has been )?suspended|account (has been )?suspended|"
+                  r"domain (name |registration )?has expired", re.I)
 
 
 def load_audit_tags():
@@ -64,7 +87,7 @@ def all_listings():
         d = json.loads(f.read_text(encoding="utf-8"))
         for b in d.get("listings", []):
             out.append({"state": d.get("state") or f.stem, "n": b.get("n"),
-                        "c": b.get("c"), "u": b.get("u")})
+                        "c": b.get("c"), "u": b.get("u"), "p": b.get("p")})
     return out
 
 
@@ -88,7 +111,66 @@ def key_of(rec):
     return "%s|%s|%s" % (rec.get("state"), rec.get("n"), rec.get("c"))
 
 
-def judge(mod, url):
+def sentence(text, m):
+    """The words around a match, so a person can judge it."""
+    a = max(text.rfind(c, 0, m.start()) for c in ".!?\n") + 1
+    ends = [i for i in (text.find(c, m.end()) for c in ".!?\n") if i >= 0]
+    return " ".join(text[max(a, m.start() - 120):min(ends + [m.end() + 120])].split())
+
+
+def read_text(mod, text, phone):
+    """What a page that loaded says about the shop."""
+    if mod.PARKED.search(text[:4000]) or GONE.search(text[:4000]):
+        return "dead", "the site is parked, suspended or expired"
+    for verdict, pattern in (("closed", CLOSED), ("closing", CLOSING)):
+        for m in pattern.finditer(text):
+            words = sentence(text, m)
+            if not SEASON.search(words):
+                return verdict, words
+    digits = re.sub(r"\D", "", phone or "")[-10:]
+    if len(digits) == 10 and digits not in re.sub(r"\D", "", text):
+        return "phone-gone", "our number %s is not on the page read" % phone
+    return "ok", ""
+
+
+def robots_allow(url, ua, cache={}):
+    host = "/".join(url.split("/")[:3])
+    if host not in cache:
+        # Not rp.read(): it asks as Python, servers refuse that, and a refusal reads as "no robots".
+        try:
+            req = urllib.request.Request(host + "/robots.txt", headers={"User-Agent": ua})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                rp = urllib.robotparser.RobotFileParser()
+                rp.parse(r.read().decode("utf-8", "replace").splitlines())
+        except Exception:
+            rp = None
+        cache[host] = rp
+    return cache[host] is None or cache[host].can_fetch(ua, url)
+
+
+def record(old, verdict, why, now):
+    """The new state, keeping when this same verdict was first seen and how often since."""
+    same = old.get("verdict") == verdict
+    return {"checked": now, "verdict": verdict, "why": why,
+            "since": old.get("since") if same else now,
+            "times": old.get("times", 0) + 1 if same else 1}
+
+
+def worth_showing(v):
+    """One odd read is noise. This is what goes in front of a person."""
+    if v["verdict"] in ("closed", "closing"):
+        return True
+    if not v.get("since"):
+        return False
+    days = (datetime.fromisoformat(v["checked"]) - datetime.fromisoformat(v["since"])).days
+    if v["verdict"] == "dead":
+        return v["times"] >= 3 and days >= 14
+    if v["verdict"] == "phone-gone":
+        return v["times"] >= 2 and days >= 7
+    return False
+
+
+def judge(mod, url, phone=None):
     """One verdict for one listing. Never raises: a scan that dies on one bad URL would leave the
     rest unchecked and the state file half-written."""
     if not url or not url.startswith("http"):
@@ -96,17 +178,35 @@ def judge(mod, url):
     # fetch_site RETURNS (text, error), NOT (html, status). Checked before the first run rather
     # than discovered by a scan that reported every listing as fine because None was truthy
     # somewhere it should not have been.
+    if not robots_allow(url, mod.UA):
+        return "blocked", "the site asks robots not to read it"
     try:
         text, err = mod.fetch_site(url)
     except Exception as e:
-        return "unreachable", "%s: %s" % (type(e).__name__, str(e)[:80])
-    if err:
-        return "unreachable", str(err)[:110]
-    if not text:
-        return "unreachable", "fetched an empty body"
-    if mod.PARKED.search(text[:4000]):
-        return "parked", "the domain now serves a for-sale or parked page"
-    return "ok", "%d bytes" % len(text)
+        err, text = "%s: %s" % (type(e).__name__, e), None
+    if err or not text:
+        why = str(err or "fetched an empty body")[:110]
+        # A refusal is a living server, so it never counts against the shop.
+        if re.search(r"HTTP Error (401|403|406|429|503)|CERTIFICATE|SSL|page read as", why, re.I):
+            return "blocked", why
+        return "dead", why
+    verdict, why = read_text(mod, text, phone)
+    if verdict == "phone-gone":
+        # Many sites keep the number only in a call link, which the visible text does not carry.
+        if re.sub(r"\D", "", phone)[-10:] in re.sub(r"[-. ()+]", "", source(url, mod.UA)):
+            return "ok", ""
+        if len(text) < 500:
+            return "blocked", "the page is too thin to read without running it"
+    return verdict, why
+
+
+def source(url, ua):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": ua}),
+                                    timeout=25) as r:
+            return r.read().decode("utf-8", "replace")
+    except Exception:
+        return ""
 
 
 def main():
@@ -127,11 +227,11 @@ def main():
 
     if a.status:
         done = [k for k, v in state.items() if v.get("checked")]
-        bad = [k for k, v in state.items() if v.get("verdict") not in (None, "ok")]
+        bad = [k for k, v in state.items() if v.get("checked") and worth_showing(v)]
         print("listings        : %d" % len(listings))
         print("checked at least once: %d" % len(done))
         print("never checked   : %d" % (len(listings) - len(done)))
-        print("not ok          : %d" % len(bad))
+        print("worth a look    : %d" % len(bad))
         for k in bad[:15]:
             print("   %-12s %s" % (state[k].get("verdict"), k))
         return 0
@@ -143,23 +243,28 @@ def main():
     print("checking %d of %d listings (%d never checked)"
           % (len(todo), len(listings), sum(1 for r in listings if not state[key_of(r)]["checked"])))
     mod = load_audit_tags()
-    found = []
+    if todo and not mod.fetch_site("https://example.com/")[0]:
+        print("Our own internet looks down. Nothing recorded.")
+        return 1
+    found, unread = [], 0
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     for rec in todo:
-        verdict, why = judge(mod, rec.get("u"))
+        verdict, why = judge(mod, rec.get("u"), rec.get("p"))
         k = key_of(rec)
-        state[k].update({"checked": now, "verdict": verdict, "why": why})
-        if verdict != "ok":
+        state[k] = record(state[k], verdict, why, now)
+        unread += verdict in ("blocked", "no-url")
+        if verdict not in ("ok", "blocked", "no-url"):
+            print("  %-12s %-38s %s" % (verdict, (rec["n"] or "")[:38], (rec["u"] or "")[:52]))
+        if worth_showing(state[k]):
             found.append({"state": rec["state"], "n": rec["n"], "c": rec["c"],
                           "u": rec["u"], "verdict": verdict, "why": why})
-            print("  %-12s %-38s %s" % (verdict, (rec["n"] or "")[:38], (rec["u"] or "")[:52]))
 
     save_state(state)
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(json.dumps({"checked_at": now, "checked": len(todo),
-                                  "not_ok": found}, indent=1) + "\n", encoding="utf-8")
-    print("\n%d checked, %d not ok. Report: %s"
-          % (len(todo), len(found), REPORT.relative_to(ROOT)))
+                                  "unread": unread, "worth_a_look": found}, indent=1) + "\n", encoding="utf-8")
+    print("\n%d checked, %d worth a look, %d could not be read. Report: %s"
+          % (len(todo), len(found), unread, REPORT))
     if a.report:
         for f in found:
             print("  %s -- %s (%s): %s" % (f["n"], f["verdict"], f["c"], f["why"]))
