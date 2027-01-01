@@ -947,9 +947,9 @@
     "claims": "7633b08b24580839"
   },
   "guides/rv-propane-leak-test.html": {
-    "hash": "f79de5163ca84f49",
+    "hash": "4b3c257f6a2e433d",
     "status": "verified",
-    "verified_by": "independent Opus 5.6 reviews 2027-01-01, no drafting context, opened the Dometic, Jayco and Safe-T-Alert sources: gas-smell box and alarm paragraph both say get out and call 911 first",
+    "verified_by": "independent Opus 5.6 review 2027-01-01, no drafting context: smell-with-no-bubble line now sends the reader to the gas smell steps first, agrees with the 911 box and the rest of the page",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
@@ -1105,7 +1105,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-towing-capacity.html": {
-    "hash": "c74819f6d8fcd007",
+    "hash": "fa5dcee5291d0795",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1657,10 +1657,10 @@
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "f02908b71819bc76",
+    "hash": "d3e671ad14c36b7d",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
-    "verified_at": "2026-12-31",
+    "verified_by": "independent Opus 5.6 review 2027-01-01, no drafting context: dead NHTSA VIN FAQ link replaced with the NHTSA recall handout, opened and matched to its wording",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
