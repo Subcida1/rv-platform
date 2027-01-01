@@ -947,9 +947,9 @@
     "claims": "7633b08b24580839"
   },
   "guides/rv-propane-leak-test.html": {
-    "hash": "aafece0c82b6f41e",
+    "hash": "f79de5163ca84f49",
     "status": "verified",
-    "verified_by": "independent Opus 5.6 review 2027-01-01, no drafting context, opened the Dometic, Midea and WFCO sources: gas-smell box now says get out and call 911 first, nothing sends anyone back inside",
+    "verified_by": "independent Opus 5.6 reviews 2027-01-01, no drafting context, opened the Dometic, Jayco and Safe-T-Alert sources: gas-smell box and alarm paragraph both say get out and call 911 first",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
