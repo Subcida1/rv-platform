@@ -160,8 +160,9 @@ P['class-b']={v:'0 2 308 160',s:ac(70,24,52,11)+b(150,19,40,5,SI,2)+p(body)
 +p('M276 84Q290 86 291 98L278 96Z','#e9d9a2',LN)+b(286,106,8,12,CH,1,'none')+b(232,72,8,14,K,3,'none')+b(10,108,8,20,CH,1,'none')+b(100,130,100,5,CH,2,'none')
 +p('M40 130q2-22 26-22t26 22Z',K,'none')+p('M222 130q2-22 26-22t26 22Z',K,'none')+wheel(66,137,20,8)+wheel(248,137,20,8)+mk(16,40)+mk(16,96)}}
 P.none={v:'0 0 156 76',s:'<rect x="22" y="14" width="106" height="48" rx="6" fill="none" stroke="#7f939b" stroke-width="2" stroke-dasharray="6 5"/><path d="M66 32q0-9 9-9t9 8q0 6-9 9v4m0 6v2" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round"/>'};
+const TILE={'travel-trailer':'Travel trailers','fifth-wheel':'Fifth wheels','toy-hauler':'Toy haulers',destination:'Destination trailers','tent-camper':'Tent campers','truck-camper':'Truck campers','class-a':'Class A','class-b':'Camper vans','class-c':'Class C'};
 const pic=(t,label)=>`<svg class="bh-rv" viewBox="${P[t].v}" ${label?`role="img" aria-label="${label}"`:'aria-hidden="true"'}>${P[t].s}</svg>`;
-const models=D.models.map(([n,t,b,y,u,r,f,fr])=>({n,t,b,y,u,r,f,fr}));
+const models=D.models.map(([n,t,b,y,u,r,f,fr,s])=>({n,t,b,y,u,r,f,fr,s}));
 const T=D.types.filter(([k])=>models.some(x=>x.t===k));
 const label=k=>T.find(a=>a[0]===k)[1],norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
@@ -186,7 +187,7 @@ const show=typed=>{const all=find(typed);hits=all.slice(0,8);at=0;
   more.textContent=all.length>8?`${all.length-8} more. Keep typing.`:'';more.hidden=!more.textContent;
   ul.hidden=false;inp.setAttribute('aria-expanded','true');$('bh-rest').hidden=true;$('bh-mine').hidden=true;mark();};
 const shut=()=>{close();inp.value=cur?cur.n:'';};
-const draw=()=>{
+const draw=want=>{
   inp.value=cur?cur.n:'';
   const g=$('bh-mine');
   g.hidden=!cur;
@@ -208,11 +209,40 @@ const draw=()=>{
     <div class="bh-card"><div class="bh-scene"><h2>${esc(x.n)}</h2><p>${x.b===x.n?'':esc(x.b)+'. '}Manuals for ${y.length>1?y[0]+' to '+last:y[0]}</p>${pic(x.t,label(x.t))}<p class="bh-from">Drawing shows the type, not your exact model</p></div>
     <div class="bh-acts"><a class="btn btn-primary" href="${esc(x.u)}" target="_blank" rel="noopener">${direct?'Open':'Find'} the ${esc(x.n)} Manual</a>
     <p class="bh-small">${direct?`Opens the ${last} manual on Forest River's site. No sign-up.`:`Opens Forest River's manual site. Pick ${last}, then your model.`}</p></div></div>
+    <div class="bh-specs"></div>
     <h2 class="man-h2">Recalls</h2><p class="bh-small">Recall repairs are usually free, though very old units can be excluded. Your dealer or Forest River does them.</p><div class="bh-card bh-acts">${recalls}</div>
     <h2 class="man-h2">More for your RV</h2><div class="bh-card">${next}</div>`;
+  if(x.s&&window.RVCompare)showSpecs(x,g.querySelector('.bh-specs'),want);
 };
-// The address says which model is open.
-const route=()=>{cur=models.find(x=>x.k===location.hash.slice(1))||null;close();draw();};
+// Specs, floor plans and compare. The figures load the first time a model with specs opens.
+let specs=null;
+const load=()=>specs||(specs=fetch(D.specs).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(j=>window.RVCompare.load(j,P)).catch(e=>{specs=null;throw e}));
+const feet=i=>`${Math.floor(i/12)} ft ${i%12} in`,lbs=v=>v.toLocaleString('en-US')+' lb';
+const showSpecs=(x,box,want)=>load().then(()=>{
+  const C=window.RVCompare,plans=C.line(x.s,x.t);
+  plans.forEach(p=>p.type=p.type||x.t);
+  if(cur!==x||!plans.length)return;
+  box.replaceChildren($('bh-spec').content.cloneNode(true));
+  const q=s=>box.querySelector(s),chips=q('.bh-chips'),table=q('.bh-cmp'),floor=q('.bh-floor');
+  let i=Math.max(0,plans.findIndex(p=>p.plan===want.get('plan'))),ctl=null;
+  const cols=[['Length',p=>p.len,feet],['Loaded max',p=>p.gvwr,lbs]];
+  if(!/^(class-|truck-camper)/.test(x.t))cols.push([/^(fifth|toy)/.test(x.t)?'Pin':'Hitch',p=>p.hitch,lbs]);
+  q('.js-plans-h').textContent=`All ${x.n} floor plans, ${plans[0].model.match(/\d{4}/)?.[0]||'newest year listed'}`;
+  const draw2=()=>{const f=plans[i],host=new URL(f.source).hostname.replace('www.','');
+    chips.innerHTML=plans.map((p,j)=>`<button type="button" aria-pressed="${i===j}" data-j="${j}">${esc(p.plan)}</button>`).join('');
+    table.innerHTML=`<tr><th>Plan</th>${cols.map(c=>`<th>${c[0]}</th>`).join('')}</tr>`+plans.map((p,j)=>`<tr data-j="${j}"${i===j?' class="on"':''}><td><button type="button" aria-pressed="${i===j}">${esc(p.plan)}</button></td>${cols.map(([,get,fmt])=>{const v=get(p),w=get(f),d=v!=null&&w!=null?v-w:0;return`<td>${v==null?'<i>Not sourced</i>':fmt(v)}<small class="${d>0?'bh-up':'bh-down'}">${d>0?'&#9650;':d<0?'&#9660;':''}</small></td>`}).join('')}</tr>`).join('');
+    floor.href=f.source;floor.innerHTML=`${host==='recreationalvehicles.info'?'Open the brochure archive listing':`See the ${esc(f.plan)} floor plan`} &#8599;<small>Opens ${esc(host)} in a new tab</small>`;
+    ctl?.setA(f.key);};
+  const select=j=>{i=j;draw2();};
+  chips.onclick=e=>{const t=e.target.closest('[data-j]');if(t){select(+t.dataset.j);chips.children[i].focus({preventScroll:true});}};
+  table.onclick=e=>{const t=e.target.closest('[data-j]');if(t){select(+t.dataset.j);table.querySelector(`tr[data-j="${i}"] button`).focus({preventScroll:true});}};
+  draw2();
+  const share=(a,b)=>new URL(location.pathname+'#'+x.k+'&plan='+encodeURIComponent(C.RV[a].plan)+'&b='+encodeURIComponent(b||''),location.href).href;
+  ctl=C.mount(q('.js-mount'),{a:plans[i].key,b:want.get('b'),share});
+}).catch(()=>{if(cur===x)box.innerHTML='<p class="bh-small">Specs did not load. Reload the page to try again.</p>';});
+// The address says which model is open, and for a shared link the floor plan and second RV.
+const route=()=>{const [key,...rest]=location.hash.slice(1).split('&');
+  cur=models.find(x=>x.k===key)||null;close();draw(new Map(rest.map(r=>r.split('=').map(v=>decodeURIComponent(v.replace(/\+/g,' '))))));};
 const go=x=>{const here=location.pathname+location.search;
   history.scrollRestoration='manual';
   history.replaceState({y:scrollY,q:cur?'':inp.value},'');
@@ -234,6 +264,12 @@ document.querySelector('.bh-all').addEventListener('click',e=>{const a=e.target.
   const x=models.find(m=>m.u===a.getAttribute('href')&&m.n===a.textContent&&m.t===a.closest('details').dataset.type);
   if(!x)return;e.preventDefault();go(x);$('bh-finder').scrollIntoView();});
 addEventListener('popstate',e=>{route();const s=e.state;if(!s){if(cur)$('bh-finder').scrollIntoView();return;}if(s.q&&!cur){inp.value=s.q;show(s.q);}scrollTo({top:s.y,behavior:'instant'});});
+// A tile per RV type opens that part of the full list.
+const tiles=$('bh-tiles');
+tiles.innerHTML=T.map(([k])=>`<button type="button" data-t="${k}">${pic(k)}<b>${TILE[k]||label(k)}</b><span>${models.filter(x=>x.t===k).length} models</span></button>`).join('');
+tiles.onclick=e=>{const t=e.target.closest('button');if(!t)return;const d=document.querySelector(`.bh-all [data-type="${t.dataset.t}"]`);
+  document.querySelectorAll('.bh-all>details').forEach(o=>o.open=o===d);d.scrollIntoView({behavior:'smooth',block:'start'});d.querySelector('summary').focus({preventScroll:true});};
+tiles.hidden=false;
 $('bh-finder').hidden=false;
 route();
 })();

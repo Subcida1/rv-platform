@@ -1338,10 +1338,10 @@
     "claims": []
   },
   "manuals/forest-river.html": {
-    "hash": "f1b1d4424dd6a39b",
+    "hash": "c4bbc5f86fd06e00",
     "status": "verified",
-    "verified_by": "Search-first layout: new intro, lookup row, family recall badges, recall repair line. Fresh no-context Sonnet review, findings fixed, re-check PASS (2026-12-31). Other visible text unchanged",
-    "verified_at": "2026-12-31",
+    "verified_by": "Specs, floor plan links and compare tool added. Fresh no-context Sonnet review FAIL, findings fixed, re-check PASS (2027-01-01).",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
