@@ -43,9 +43,16 @@
   };
   /* The letters before the first digit: DFSD12111 and DFSADH12111 share a number, not a board. */
   function lead(s) {
-    /* Only the word holding the number: "Atwood DFSD12111" has the letters DFSD. */
-    var word = String(s).split(/\s+/).filter(function (w) { return /\d{3}/.test(w.replace(/[^A-Za-z0-9]/g, '')); })[0];
-    return (norm(word).match(/^[A-Z]*/) || [''])[0];
+    /* Only the word holding the number: "Atwood DFSD12111" has the letters DFSD. A short letter word
+       just before a bare number belongs to it ("N 300"), unless it is an everyday word. */
+    var words = String(s).split(/\s+/).map(norm).filter(Boolean);
+    for (var i = 0; i < words.length; i++) {
+      if (!/\d{3}/.test(words[i])) continue;
+      var own = words[i].match(/^[A-Z]*/)[0], before = words[i - 1] || '';
+      if (own || !/^[A-Z]{1,6}$/.test(before)) return own;
+      return /^(ONAN|ATWOOD|GIRARD|FRIDGE|WATER|HEATER|PART|MODEL|BOARD|NUMBER|NUM|NO|MY|THE|RV|AC|FOR|IS|A)$/.test(before) ? '' : before;
+    }
+    return '';
   }
 
   /* "Norcold 1210" and "Dometic RM2652" are how people write it; the charts hold the number alone. */
