@@ -82,7 +82,8 @@ FIXES={**dict.fromkeys(('1477430928_brc_pdf.pdf','1477430912_brc_pdf.pdf'),  # T
                        {'23b':{'length_in':292.5,'gray_gal':36},
                         '25k':{'length_in':314.5,'fresh_gal':50,'gray_gal':37,'black_gal':36},
                         '29a':{'length_in':369.5}}),
-       '2017-Venture-RV-SportTrek-Travel-Trailers-Toy-Haulers-Brochure.pdf':{'st327vik':{'gvwr_lb':9600}}}
+       '2017-Venture-RV-SportTrek-Travel-Trailers-Toy-Haulers-Brochure.pdf':{'st327vik':{'gvwr_lb':9600}},
+       '2015-american-heritage.pdf':dict.fromkeys(('45a','45n','45t'),{'type':'class-a'})}
 
 def maker_figures(row):
     """Fix one floor plan row in place."""
@@ -96,4 +97,5 @@ def maker_figures(row):
         x.get('v',{}).pop('tow_rating_lb',None)
         if tow: x['tow_rating_lb']=tow
         else: x.pop('tow_rating_lb',None)
+    if doc==RT and plan=='zion srt': x['awning_ft']=12  # catalog had 13
     return row
