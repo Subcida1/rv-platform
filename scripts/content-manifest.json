@@ -1657,9 +1657,9 @@
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "8b62998dd105149f",
+    "hash": "c6db28b979908b26",
     "status": "verified",
-    "verified_by": "claude 2027-01-02: sentences reworded and model suggestions added, no new claims",
+    "verified_by": "independent Sonnet 5.6 review 2027-01-02, no drafting context: PASS after fixes, changed sentences and live NHTSA searches checked",
     "verified_at": "2027-01-02",
     "sources": [],
     "spec": null,

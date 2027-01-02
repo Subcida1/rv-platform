@@ -107,6 +107,7 @@
 
   var CAVEAT = {
     modelIsNotVin: 'Recalls apply to certain VINs only, so check your VIN to know if yours is included.',
+    noneFound: 'A recall may be filed under another name, so check your VIN.',
     motorhome: 'Your VIN belongs to the chassis, so these are the chassis maker\u2019s recalls. The coach, the house part, is filed separately under the RV maker.'
   };
 
@@ -306,16 +307,20 @@
     return out.sort(function (a, b) { return b.score - a.score; });
   }
 
-  /* Recalls are filed by model, so "Passport 2890 RL" finds nothing. The longest filed name that
-     begins what was typed, or '' when the typed name is filed as it is or none begins it. */
-  function baseModel(typed, filed) {
-    var words = String(typed || '').split(' ').filter(Boolean);
-    var have = (filed || []).map(norm);
-    for (var n = words.length; n > 0; n--) {
-      var part = words.slice(0, n).join(' ');
-      if (have.indexOf(norm(part)) !== -1) return n === words.length ? '' : part;
-    }
-    return '';
+  /* A recall may be filed under a shorter name than the one typed: "Passport 2890 RL" under
+     Passport, "Cougar Half-Ton" under Cougar. Every pair is followed by its shorter model names,
+     marked with a third item, and all of them are asked. */
+  function withShorter(pairs) {
+    var out = pairs.slice(), seen = {};
+    pairs.forEach(function (p) { seen[p[0] + '|' + norm(p[1])] = 1; });
+    pairs.forEach(function (p) {
+      var words = String(p[1]).split(' ').filter(Boolean);
+      for (var n = words.length - 1; n > 0; n--) {
+        var part = words.slice(0, n).join(' '), k = p[0] + '|' + norm(part);
+        if (!seen[k]) { seen[k] = 1; out.push([p[0], part, true]); }
+      }
+    });
+    return out;
   }
 
   /* ---------------- rendering ---------------- */
@@ -427,7 +432,8 @@
 
     h += '<div class="panel panel-24 rc-sum"><h2 class="rc-h">' + esc(who || 'Your RV')
        + (d.kind === 'chassis' ? ' chassis' : '') + '</h2>';
-    if (d.left) h += '<p class="note-sm">Recalls are filed by model, so this searched ' + esc(d.model) + ' and left off ' + esc(d.left) + '.</p>';
+    if (d.shorter && d.shorter.length) h += '<p class="note-sm">Includes recalls filed under ' + esc(d.shorter.join(' and '))
+      + ', a shorter name than the one you typed.</p>';
     h += n ? '<p class="rc-count"><b>' + n + '</b> ' + (n === 1 ? 'recall' : 'recalls') + ' filed</p>'
            : '<p class="rc-count">No recalls came back for that ' + (d.kind === 'search' ? 'name as typed' : 'VIN\u2019s make and model') + '.</p>';
     if (state.flagged) h += '<div class="rc-warn">The federal decoder flagged this VIN. Check every character before you trust this list.</div>';
@@ -449,7 +455,7 @@
     if (list.some(function (c) { return c.parkOutSide === true; })) must += ' Park it outside, away from buildings, until the maker confirms your VIN is not included, or the repair is done.';
     if (must) h += '<div class="rc-warn" role="alert"><b>A recall here carries a federal warning.</b>' + must + '</div>';
     h += '<div class="rc-warn"><b>This does not mean yours is ' + (n ? 'included' : 'clear') + '.</b> '
-       + esc(CAVEAT.modelIsNotVin) + '</div>';
+       + esc(n ? CAVEAT.modelIsNotVin : CAVEAT.noneFound) + '</div>';
     h += vinCheckHtml(state.maker);
     if (state.complaints && state.complaints.length) {
       h += '<p class="note-sm">' + state.complaints.length + ' owner complaints are also on file. '
@@ -502,18 +508,26 @@
     return Promise.all(pairs.map(function (p) {
       return list(recallUrl(p[0], p[1], year)).catch(function (e) { failed = e; return []; });
     })).then(function (lists) {
-      var seen = {}, campaigns = [];
-      lists.forEach(function (l) {
+      /* typed names come first in `pairs`, so anything new after them came from a shorter name */
+      var seen = {}, campaigns = [], shorter = [];
+      lists.forEach(function (l, i) {
         l.forEach(function (c) {
-          if (!seen[c.NHTSACampaignNumber]) { seen[c.NHTSACampaignNumber] = 1; campaigns.push(c); }
+          if (seen[c.NHTSACampaignNumber]) return;
+          seen[c.NHTSACampaignNumber] = 1; campaigns.push(c);
+          if (pairs[i][2] && shorter.indexOf(pairs[i][1]) === -1) shorter.push(pairs[i][1]);
         });
       });
       if (failed && !campaigns.length) throw failed;
       return Promise.all(pairs.map(function (p) {
         return list(complaintUrl(p[0], p[1], year)).catch(function () { return []; });
       })).then(function (c) {
-        return { campaigns: campaigns, partial: !!failed,
-          complaints: c.reduce(function (a, b) { return a.concat(b); }, []) };
+        var had = {};
+        return { campaigns: campaigns, partial: !!failed, shorter: shorter,
+          complaints: c.reduce(function (a, b) { return a.concat(b); }, []).filter(function (x) {
+            if (!x.odiNumber) return true;
+            if (had[x.odiNumber]) return false;
+            return (had[x.odiNumber] = true);
+          }) };
       });
     });
   }
@@ -595,21 +609,12 @@
     function search(q) {
       var mine = ++run;
       working();
-      modelsFor(q.make, q.year).then(function (filed) {
-        /* NHTSA's model list misses names it holds recalls for (2018 Passport), so ours count too */
-        var ourNames = (window.RV_MODELS || []).filter(function (r) {
-          var m = resolveMake(r[0]);
-          return q.maker ? m && m.id === q.maker.id : norm(r[0]) === norm(q.make);
-        }).map(function (r) { return r[1]; });
-        var model = q.model, left = '', base = baseModel(model, filed.concat(ourNames));
-        if (base) { left = model.slice(base.length).trim(); model = base; }
-        var asked = { year: q.year, maker: q.maker, make: q.make, model: model };
-        return askAll(pairsFor(asked), q.year).then(function (res) {
-          if (mine !== run) return;
-          show({ step: 'result',
-            decoded: { make: q.maker ? q.maker.name : titleCase(q.make), model: titleCase(model), year: q.year, kind: 'search', left: left },
-            maker: q.maker, campaigns: res.campaigns, complaints: res.complaints, partial: res.partial }, '');
-        });
+      askAll(withShorter(pairsFor(q)), q.year).then(function (res) {
+        if (mine !== run) return;
+        show({ step: 'result',
+          decoded: { make: q.maker ? q.maker.name : titleCase(q.make), model: titleCase(q.model), year: q.year, kind: 'search',
+            shorter: res.shorter.map(titleCase) },
+          maker: q.maker, campaigns: res.campaigns, complaints: res.complaints, partial: res.partial }, '');
       }).catch(failed(mine));
     }
 
@@ -804,7 +809,7 @@
       makesUrl: makesUrl, decodeUrl: decodeUrl, formatCampaign: formatCampaign,
       rank: rank, statusLine: statusLine, askAll: askAll, pairsFor: pairsFor, niceDate: niceDate, partName: partName, parseQuery: parseQuery, campaignHtml: campaignHtml,
       vinLooksSane: vinLooksSane, render: render, canadaHtml: canadaHtml,
-      matchModels: matchModels, baseModel: baseModel,
+      matchModels: matchModels, withShorter: withShorter,
       MAKERS: MAKERS, TAGS: TAGS, CAVEAT: CAVEAT
     };
   }

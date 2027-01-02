@@ -314,7 +314,9 @@ const first = t => { const r = require(path.join(ROOT, 'assets/js/recalllookup.j
 check('a floorplan after the name still suggests the model', first('2018 Keystone Passport 2890 RL') === 'Keystone Passport');
 check('a model name alone is suggested', first('passp') === 'Keystone Passport');
 check('the longest full name wins', first('keystone montana high country 381') === 'Keystone Montana High Country');
-const base = require(path.join(ROOT, 'assets/js/recalllookup.js')).baseModel;
-check('a floorplan is left off the search', base('Passport 2890 RL', ['PASSPORT']) === 'Passport');
-check('a filed name is searched as typed', base('Passport', ['PASSPORT']) === '');
+const shorter = require(path.join(ROOT, 'assets/js/recalllookup.js')).withShorter;
+const names = p => shorter(p).map(x => x[1]).join('|');
+check('a floorplan number is also searched without it', names([['KEYSTONE', 'Passport 2890 RL']]) === 'Passport 2890 RL|Passport 2890|Passport');
+check('a sub-line is also searched under the shorter name', names([['KEYSTONE', 'Cougar Half-Ton']]) === 'Cougar Half-Ton|Cougar');
+check('a one-word model is searched once', names([['KEYSTONE', 'Passport']]) === 'Passport');
 

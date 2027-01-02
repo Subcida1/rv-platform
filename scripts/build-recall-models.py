@@ -27,7 +27,8 @@ def main():
         brand = {"Gulf Stream Coach": "Gulf Stream", "Monaco Coach": "Monaco"}.get(brand, brand)
         model = re.sub(r"\s*\([^)]*\)", "", r["model"])
         model = re.sub(r"( (Travel Trailer|Fifth Wheel|Toy Hauler))+$", "", model).strip()
-        if model:
+        # a few manual records are whole categories, not a model a reader owns
+        if model and not re.search(r"towables|motorhome|class [abc]\b|^(fifth wheel|toy hauler|travel trailer|travel trailers|truck campers)$", model, re.I):
             seen.setdefault((key(brand), key(model)), [brand, model])
 
     out = sorted(seen.values(), key=lambda p: (p[0].lower(), p[1].lower()))
