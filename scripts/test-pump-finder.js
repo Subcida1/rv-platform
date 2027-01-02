@@ -25,4 +25,18 @@ assert.deepStrictEqual(T.find('2'), {});
 assert.ok(T.render(T.find('4008-101-E65')).includes('replacement number'));
 assert.ok(T.render(T.find('4008-101-A65')).includes('4008-101-E65'));
 assert.ok(!T.render(T.find('<img src=x>')).includes('<img'));
-console.log('  ok   water pump finder: ' + T.ROWS.length + ' rows');
+assert.deepStrictEqual(T.MODELS, DATA.models.map((m) => [m.model, m.maker, m.volts, m.gpm, m.psi, m.source]));
+const page = require('fs').readFileSync(path.join(ROOT, 'tools/rv-water-pump-finder.html'), 'utf8');
+T.MODELS.forEach((m) => {
+  assert.strictEqual(T.find(m[1] + ' ' + m[0]).model, m, m[0]);
+  assert.ok(!T.ROWS.some((r) => r[0] === m[0] || r[1] === m[0]), 'not a chart number: ' + m[0]);
+  assert.ok(T.render(T.find(m[0])).includes('We found no ' + m[1] + ' chart'), m[0]);
+  assert.ok(page.includes(m[5]), 'source listed on the page: ' + m[5]);
+});
+['lippert flow max 689052', 'PN689052', 'P/N689052'].forEach((s) => assert.strictEqual(T.find(s).model[0], '689052', s));
+// every number circled on a drawn label gets an answer
+(page.match(/class="ring">[^<]+/g) || []).forEach((s) => {
+  const r = T.find(s.slice(13));
+  assert.ok(r.row || r.model || r.remco3200, s);
+});
+console.log('  ok   water pump finder: ' + T.ROWS.length + ' chart rows, ' + T.MODELS.length + ' other models');

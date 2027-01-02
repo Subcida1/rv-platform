@@ -1451,7 +1451,7 @@
     "claims": []
   },
   "parts/index.html": {
-    "hash": "2d3d0e7ccb37477e",
+    "hash": "0d1a40bf676c59a3",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "sources": [],
@@ -1607,10 +1607,10 @@
     ]
   },
   "tools/index.html": {
-    "hash": "4a5de07386e91657",
+    "hash": "72e2efc4617f585c",
     "status": "verified",
-    "verified_by": "Fresh separate check of PR 178, 2027-01-01, found the stale shore power figures; corrected to powerload.js and tested. Recheck follows. Not seen on a real phone.",
-    "verified_at": "2027-01-01",
+    "verified_by": "fresh Sonnet 5.6 review 2027-01-02: pump numbers checked against maker documents, PASS",
+    "verified_at": "2027-01-02",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1689,10 +1689,10 @@
     "claims": []
   },
   "tools/rv-water-pump-finder.html": {
-    "hash": "d5ff238bbe9c14fa",
+    "hash": "f9d5aaf1baf89b82",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet subagent review against SHURflo's chart, six findings fixed and rechecked, drafted by Claude Sonnet 5.6, 2026-12-23",
-    "verified_at": "2026-12-23",
+    "verified_by": "fresh Sonnet 5.6 review 2027-01-02: pump numbers checked against maker documents, PASS",
+    "verified_at": "2027-01-02",
     "sources": [],
     "spec": null,
     "spec_waived": true,

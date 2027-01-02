@@ -1,0 +1,9 @@
+/* Pump motors behind the label drawings on the water pump finder. Colours copy real pumps, so they are literal. */
+.cs-b .cs-metal.motor{border-radius:40px;padding:18px 22px;border-color:#000;background:linear-gradient(180deg,#5c626b,#1b1d21 42%,#050607)}
+.cs-b .cs-metal.motor.silver{border-color:#8f979f;background:linear-gradient(180deg,#f3f4f6,#c3c8ce 45%,#858d96)}
+.cs-b .cs-metal.motor .cs-paper{min-height:0;text-align:center}
+.cs-b .cs-paper .tag{margin-left:auto;margin-right:auto}
+.cs-b .brandbar{background:#111;color:#fff;font-size:21px;font-weight:800;font-style:italic;padding:6px;border-radius:3px;margin-bottom:12px}
+.cs-b .brandbar.red{background:#d5202b}
+.cs-b .cs-paper.yellow{background:#ffd60a;border-color:#c9a800}
+.cs-b .brandbar.flow{color:#ffd60a;font-size:25px}

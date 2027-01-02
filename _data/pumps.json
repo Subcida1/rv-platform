@@ -146,5 +146,128 @@
    "kind": "owner",
    "owner_part": ""
   }
+ ],
+ "models_note": "Pumps by other makers, each from the linked maker document (two Flojet manuals are copies hosted by a distributor and an RV maker). These identify a pump; none of them says what replaces it.",
+ "models": [
+  {
+   "model": "R3526144",
+   "maker": "Flojet",
+   "volts": "12",
+   "gpm": "2.9",
+   "psi": "50",
+   "source": "https://www.depcopump.com/datasheets/flojet/R3526-Series_IOM_Manual.pdf"
+  },
+  {
+   "model": "03526-144",
+   "maker": "Flojet",
+   "volts": "12",
+   "gpm": "2.9",
+   "psi": "50",
+   "source": "https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/110044.pdf"
+  },
+  {
+   "model": "R3626344",
+   "maker": "Flojet",
+   "volts": "24",
+   "gpm": "2.9",
+   "psi": "40",
+   "source": "https://www.depcopump.com/datasheets/flojet/R3526-Series_IOM_Manual.pdf"
+  },
+  {
+   "model": "R3426144",
+   "maker": "Flojet",
+   "volts": "12",
+   "gpm": "2.9",
+   "psi": "25",
+   "source": "https://www.depcopump.com/datasheets/flojet/R3526-Series_IOM_Manual.pdf"
+  },
+  {
+   "model": "R3426344",
+   "maker": "Flojet",
+   "volts": "24",
+   "gpm": "2.9",
+   "psi": "25",
+   "source": "https://www.depcopump.com/datasheets/flojet/R3526-Series_IOM_Manual.pdf"
+  },
+  {
+   "model": "R3426148",
+   "maker": "Flojet",
+   "volts": "12",
+   "gpm": "2.0",
+   "psi": "25",
+   "source": "https://www.depcopump.com/datasheets/flojet/R3526-Series_IOM_Manual.pdf"
+  },
+  {
+   "model": "R3426348",
+   "maker": "Flojet",
+   "volts": "24",
+   "gpm": "2.0",
+   "psi": "25",
+   "source": "https://www.depcopump.com/datasheets/flojet/R3526-Series_IOM_Manual.pdf"
+  },
+  {
+   "model": "R3426504A",
+   "maker": "Flojet",
+   "volts": "12",
+   "gpm": "1.4",
+   "psi": "30",
+   "source": "https://www.xylem.com/siteassets/brand/flojet/resources/technical-brochure/flojet-rv-water-pump-r3426504a-datasheet.pdf"
+  },
+  {
+   "model": "3214-1C4-82L",
+   "maker": "Remco",
+   "volts": "12",
+   "gpm": "3.2",
+   "psi": "45",
+   "source": "https://remcoindustries.com/wp-content/uploads/2021/10/3214-1C4-82L-Spec-Sheet.pdf"
+  },
+  {
+   "model": "90-3214-1C4-82L-SB",
+   "maker": "Remco",
+   "volts": "12",
+   "gpm": "3.2",
+   "psi": "45",
+   "source": "https://remcoindustries.com/wp-content/uploads/2021/10/3214-1C4-82L-Spec-Sheet.pdf"
+  },
+  {
+   "model": "3214-1C4-731A",
+   "maker": "Remco",
+   "volts": "24",
+   "gpm": "3.2",
+   "psi": "45",
+   "source": "https://remcoindustries.com/wp-content/uploads/2021/10/3214-1C4-731A-Spec-Sheet.pdf"
+  },
+  {
+   "model": "3214-1C4-731A-B",
+   "maker": "Remco",
+   "volts": "24",
+   "gpm": "3.2",
+   "psi": "45",
+   "source": "https://remcoindustries.com/wp-content/uploads/2021/10/3214-1C4-731A-Spec-Sheet.pdf"
+  },
+  {
+   "model": "689052",
+   "maker": "Lippert",
+   "volts": "12",
+   "gpm": "3.2",
+   "psi": "45",
+   "source": "https://cdn.shopify.com/s/files/1/0461/7758/3255/files/LIPERTE00001_147.pdf"
+  },
+  {
+   "model": "DS-01233-D",
+   "maker": "Lippert",
+   "volts": "12",
+   "gpm": "3.2",
+   "psi": "45",
+   "source": "https://cdn.shopify.com/s/files/1/0461/7758/3255/files/LIPERTE00001_147.pdf"
+  },
+  {
+   "model": "689054",
+   "maker": "Lippert",
+   "volts": "115",
+   "gpm": "",
+   "psi": "",
+   "source": "https://cdn.shopify.com/s/files/1/0461/7758/3255/files/LIPERTE00001_147.pdf"
+  }
  ]
 }
