@@ -535,3 +535,17 @@
     module.exports = { norm: norm, core: core, find: find, predict: predict, grouped: grouped, render: render, DATA: DATA };
   }
 })();
+
+/* Sticker pictures: the maker chips show one label at a time. */
+(function () {
+  if (typeof document === 'undefined' || !document.querySelectorAll) return;
+  Array.prototype.forEach.call(document.querySelectorAll('[data-pickset]'), function (set) {
+    var at = set.getAttribute('data-pickset'), buttons = set.querySelectorAll('button');
+    Array.prototype.forEach.call(buttons, function (b) {
+      b.addEventListener('click', function () {
+        Array.prototype.forEach.call(buttons, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        Array.prototype.forEach.call(document.querySelectorAll('[' + at + ']'), function (e) { e.hidden = e.getAttribute(at) !== b.value; });
+      });
+    });
+  });
+})();
