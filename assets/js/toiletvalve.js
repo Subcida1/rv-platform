@@ -32,7 +32,7 @@
     },
     'dometic-traveler-vacuflush': {
       pics: ['dometic-pedal'],
-      label: 'dometic-label',
+      label: 'dometic-label-vf',
       maker: 'Dometic',
       name: 'Dometic and SeaLand Traveler, Traveler Lite, EcoVac and VacuFlush toilets',
       part: '385314349',
@@ -88,7 +88,6 @@
       sourceNote: 'Thetford\u2019s parts lists for the Style Plus and the Style Lite both give 34100.'
     },
     'thetford-bravura': {
-      pics: ['thetford-bravura'],
       label: 'thetford-tag',
       maker: 'Thetford',
       name: 'Thetford Aqua-Magic Bravura',
@@ -105,20 +104,20 @@
   /* Drawings, made for this site from the makers’ documents each caption links. */
   var PICS = {
     'dometic-base': [300, 'Side view of a Dometic toilet: water valve on the base beside the flush pedal, water line screwed into it, model label below the valve', 'Dometic 300, 310 and 320: valve on the base, model label under it. Drawn from the <a class="link" href="https://media.dometic.com/externalassets/dometic-300_9108765624_78798.pdf" target="_blank" rel="noopener">300 series manual</a>.'],
-    'dometic-valve': [240, 'A Dometic 300 series water valve: white plastic, a threaded inlet and a round freeze damage indicator window', 'The 300, 310 and 320 valve. White stress marks in the window mean it froze.'],
+    'dometic-valve': [240, 'A Dometic 300 series water valve: plastic, a threaded inlet and a round freeze damage indicator window', 'The 300, 310 and 320 valve. White stress marks in the window mean it froze.'],
     'dometic-pedal': [300, 'Flush pedal with its side cover pulled off, showing the water valve held in by two screws', 'Traveler and VacuFlush kind: the valve is inside the foot pedal, behind a cover. Drawn from the <a class="link" href="https://media.dometic.com/externalassets/dometic-vacuflush-5006-_9108554828_64827.pdf" target="_blank" rel="noopener">VacuFlush 5000 manual</a>; other models may differ in shape.'],
     'dometic-label': [184, 'Dometic model label showing Model, PNC, Item and Serial numbers with barcodes', 'Dometic&#39;s sample label. The numbers are made up; yours will differ.'],
+    'dometic-label-vf': [184, 'Dometic model label showing Model, PNC, Item and Serial numbers with barcodes', 'Dometic&#39;s sample label from the 300 series manual; the numbers are made up. On tall VacuFlush models the label is on the base, under the pedestal cover (<a class="link" href="https://media.dometic.com/externalassets/dometic-vacuflush-5006-_9108554828_64827.pdf" target="_blank" rel="noopener">VacuFlush 5000 manual</a>).', 'dometic-label'],
     'thetford-module': [300, 'Thetford Aqua-Magic V and VI water module standing upright, supply line screwed into the bottom and a link rod running to the lever arm', 'Aqua-Magic V and VI water module, drawn from the <a class="link" href="https://www.thetford.com/app/uploads/2024/10/31715C_SK_AM5AM6Bravura_water-module-31705.pdf" target="_blank" rel="noopener">kit sheet</a>.'],
     'thetford-pedal-off': [284, 'Thetford Residence or Style II with the pedal removed, showing the round water valve cartridge and its retainer tab, the waste ball drive arm and the return spring', 'Residence and Style II with the pedal off, drawn from the <a class="link" href="https://www.thetford.com/app/uploads/2024/10/42109%5FSK%5FWaterValve%5FStyleII%5FRes%5F42049C-1.pdf" target="_blank" rel="noopener">kit sheet</a>.'],
     'thetford-drive-arm': [214, 'Thetford Style Plus and Style Lite water valve with its drive arm', 'The shape of 34100, from the <a class="link" href="https://www.thetford.com/app/uploads/2024/10/PL_AMStylePlus_RevE_11042025.pdf" target="_blank" rel="noopener">Style Plus parts list</a>.'],
-    'thetford-bravura': [262, 'Thetford Bravura water module assembly', 'The shape of 31113, from the <a class="link" href="https://www.thetford.com/app/uploads/2024/10/PL_Bravura_RevE_11042025.pdf" target="_blank" rel="noopener">Bravura parts list</a>.'],
     'thetford-tag': [262, 'A toilet marked with the two places a Thetford data tag can be: on the back, or on some models on the base', 'Where <a class="link" href="https://www.thetford.com/us/faq/where-can-i-locate-the-serial-number-for-my-toilet/" target="_blank" rel="noopener">Thetford says the data tag is</a>. It can be a tight fit to reach. The toilet shape here is generic.']
   };
 
   function pics(ids) {
     return '<div class="tv-pics">' + ids.map(function (id) {
       var p = PICS[id];
-      return '<figure class="tv-pic"><img src="assets/img/toilet-valve/' + id + '.svg" width="360" height="' + p[0]
+      return '<figure class="tv-pic"><img src="assets/img/toilet-valve/' + (p[3] || id) + '.svg" width="360" height="' + p[0]
         + '" alt="' + p[1] + '"><figcaption>' + p[2] + '</figcaption></figure>';
     }).join('') + '</div>';
   }
