@@ -125,6 +125,7 @@ window.RV_CONFIG = {
  about: 'about',
  contact: 'contact',
  privacy: 'privacy',
+ terms: 'terms',
  signin: 'signin.html'
  }
 };

@@ -1465,6 +1465,13 @@
     "verified_at": null,
     "sources": []
   },
+  "terms.html": {
+    "hash": "249205bcc60bfcf5",
+    "status": "unverified",
+    "verified_by": null,
+    "verified_at": null,
+    "sources": []
+  },
   "tools/battery-runtime.html": {
     "hash": "7934560477c5d95a",
     "status": "verified",

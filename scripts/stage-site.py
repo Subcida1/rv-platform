@@ -11,7 +11,7 @@ import pathlib, shutil, subprocess, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 # Published. Root files by name; folders by the file types they may hold.
-ROOT_FILES = {'404.html', 'about.html', 'contact.html', 'index.html', 'my-rv.html', 'privacy.html',
+ROOT_FILES = {'404.html', 'about.html', 'contact.html', 'index.html', 'my-rv.html', 'privacy.html', 'terms.html',
               'favicon.ico', 'robots.txt', 'sitemap.xml', 'site.webmanifest',
               '9da3b864f99bd5ff574e8a0ed53a0e4f.txt'}   # IndexNow ownership key
 PAGE_FOLDERS = {'checklists', 'claim', 'directory', 'guides', 'manuals', 'parts', 'tools'}

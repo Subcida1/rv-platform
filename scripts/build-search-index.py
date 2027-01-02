@@ -128,6 +128,7 @@ def pages():
         ("my-rv.html", "My RV", "my rv save model recalls upkeep maintenance manual reminders"),
         ("about.html", "About OriginRV", "about who contact originrv"),
         ("contact.html", "Contact", "contact email question feedback"),
+        ("terms.html", "Terms of service", "terms of service conditions liability disclaimer"),
         # signin.html is skipped on purpose: it is a disabled placeholder and
         # CFG.showSignin keeps it out of the nav too. Add it back with the flag.
         ("guides/index.html", "All RV guides", "all guides index list"),

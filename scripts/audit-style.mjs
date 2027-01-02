@@ -35,7 +35,7 @@ const ALL = process.argv.includes('--all');
 const SAMPLE = [
   '/', '/guides/', '/guides/rv-black-tank', '/guides/rv-maintenance-schedule',
   '/tools/', '/tools/weight-calculator', '/directory/', '/directory/oregon',
-  '/manuals/', '/manuals/start-here', '/parts/', '/about', '/contact', '/privacy',
+  '/manuals/', '/manuals/start-here', '/parts/', '/about', '/contact', '/privacy', '/terms',
 ];
 
 let pages = SAMPLE;
