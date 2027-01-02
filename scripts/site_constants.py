@@ -476,3 +476,19 @@ def names_in(text):
     """States the text names in words. Weaker: 'Idaho Springs' is a town in Colorado and
     'Washington' is a county in Oregon, so a name on its own is reported, never fatal."""
     return {STATE_NAMES[n] for n in _STATE_NAME_RE.findall((text or "").lower())}
+
+
+def sync_group_counts(home, gidx):
+    """Return (home, guides index) with every guide-group count set to the links it stands for."""
+    links = lambda s: len(set(re.findall(r'href="/?guides/([a-z0-9-]+)"', s)))
+    per = {}
+    def sec(m):
+        per[m.group(1)] = links(m.group(0))
+        return re.sub(r'(class="parts-n">)\d+', lambda k: k.group(1) + str(per[m.group(1)]), m.group(0), count=1)
+    gidx = re.sub(r'<details class="parts-sys guide-sys" id="([^"]+)".*?</details>', sec, gidx, flags=re.S)
+    home = re.sub(r'<details class="gi-group".*?</details>',
+                  lambda m: re.sub(r'(class="gi-n">)\d+', lambda k: k.group(1) + str(links(m.group(0))), m.group(0), count=1),
+                  home, flags=re.S)
+    home = re.sub(r'(<a class="sys-card" href="guides/#([^"]+)">.*?class="sys-n">)\d+',
+                  lambda m: m.group(1) + str(per[m.group(2)]), home, flags=re.S)
+    return home, gidx

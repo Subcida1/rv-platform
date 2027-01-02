@@ -5608,7 +5608,7 @@
         {
           "id": "cooktop-and-oven",
           "n": "Cooktop and oven",
-          "aka": "rv stove|range|Graystone|Atwood stove|induction cooktop|sealed burner",
+          "aka": "rv stove|range|Greystone|Graystone|Atwood stove|induction cooktop|sealed burner",
           "does": "cooks with propane, on the burners or in the oven",
           "fails": [
             "burner will not light",
@@ -5638,7 +5638,7 @@
           },
           "makers": [
             {
-              "brand": "Graystone",
+              "brand": "Greystone",
               "url": "https://support.lci1.com/greystone-ranges"
             },
             {
@@ -5656,7 +5656,7 @@
         {
           "id": "microwave-and-convection",
           "n": "Microwave and convection",
-          "aka": "rv microwave|convection microwave|Graystone microwave",
+          "aka": "rv microwave|convection microwave|Greystone microwave|Graystone microwave",
           "does": "a microwave that also runs a convection fan, browning and baking like an oven when set to that mode",
           "fails": [
             "dead on inverter power",
