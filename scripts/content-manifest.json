@@ -1637,9 +1637,9 @@
     "claims": []
   },
   "tools/rv-converter-finder.html": {
-    "hash": "f6842340fb971e9e",
+    "hash": "7b077d80bd417b7b",
     "status": "verified",
-    "verified_by": "Fresh Opus review 2027-01-02, no drafting context: sticker pictures and captions checked against their sources, four corrected and rechecked. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Opus review 2027-01-02, no drafting context: sticker pictures and captions checked against their sources, label change rechecked. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2027-01-02",
     "sources": [],
     "spec": null,
