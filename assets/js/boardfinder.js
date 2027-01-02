@@ -204,7 +204,13 @@
          + 'not work. Dinosaur says its 3850415.01 board will.</p>';
     }
 
-    if (r.jumper) {
+    /* Jan 1, 2027: for this one number Dinosaur's web chart and its board instruction sheet give different
+       jumpers, and the board runs the gas valve. Neither is printed as the answer. */
+    if (r.kind === 'norcold-part' && r.label === '619361') {
+      h += '<p class="body-15"><b>Call Dinosaur before you set the jumper or turn on the gas.</b> Its papers disagree on this one: '
+         + 'the web chart says <b>621270</b>, and the <a class="link" href="https://images.camperid.com/dinosaur-electronics/items/pdf/6212xx-instruction-sheet.pdf" target="_blank" rel="noopener">instruction sheet for the board</a> '
+         + 'says position <b>67</b>, which is 621267. This board runs the gas valve, and the sheet says the jumper must match the board you are replacing.</p>';
+    } else if (r.jumper) {
       h += '<p class="body-15"><b>Set its jumper to ' + esc(r.jumper) + '.</b> This one board stands in for several '
          + 'Norcold boards, and the jumper is what matches it to yours.</p>';
     }

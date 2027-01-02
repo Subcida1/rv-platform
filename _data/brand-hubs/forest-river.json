@@ -17,6 +17,7 @@
   "26V608000": "Sofa can block the bunkroom door",
   "26V586000": "Outside griddle can be stowed with gas on",
   "25V681000": "Sewer gas can get inside",
+  "25V021000": "Carbon monoxide may enter the RV",
   "25V538000": "Breakaway brake switch wired wrong"
  },
  "models": [
