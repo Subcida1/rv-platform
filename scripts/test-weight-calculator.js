@@ -93,9 +93,9 @@ if (jsRef) {
   }
 }
 
-/* 5. TWO GAPS IN THE LIVE ENGINE ARE WARNED ABOUT ON THE PAGE. This runs the bundle's own arithmetic.
-   If the warning goes while a gap is still there, readers get a green answer that is wrong. If a new
-   bundle closes a gap, this fails too: take that line out of the page's "Before you start" box. */
+/* 5. TWO FIXED FAULTS STAY FIXED (board #101). This runs the published bundle's own arithmetic:
+   a motorhome's water once went on the towed car, and a ticked tank with no size once counted as
+   zero. Both read SAFE when they were not. */
 if (jsRef) {
   const src = fs.readFileSync(path.join(ROOT, jsRef[1].replace(/^\//, '')), 'utf8');
   const ratings = /[\w$]+=8\.34,[\w$]+=[\w$]+,[\w$]+=\{tt:\{tonguePct/.exec(src);
@@ -104,15 +104,17 @@ if (jsRef) {
   check('the engine can be read out of the bundle', !!(ratings && engine && end > 0));
   if (ratings && engine && end > 0) {
     const run = new Function('var ' + src.slice(ratings.index, end + 1) + ';return ' + engine[1])();
-    const box = (/id="before-you-start">([\s\S]*?)<\/div>/.exec(page) || ['', ''])[1];
-    const base = { towRating: 5000, payloadCap: 4500, curb: 21500, truckGVWR: 26000, gcwr: 33000, uvw: 3500, gvwr: 5300,
-      uvwSource: 'sticker', propaneLb: 0, tongueMeasured: 0, freshGal: 0, grayFull: false, grayGal: 0, blackFull: false,
-      blackGal: 0, cargoTrailer: 0, passengers: 1800, type: 'ma', mhTowed: 'flat', axles: 2, axleRating: 0 };
-    const waterMissing = run({ ...base, freshGal: 100 }).truckGross === run(base).truckGross;
-    const sizeMissing = run({ ...base, grayFull: true }).enough === true;
-    check('a motorhome\'s own water: gap and warning match', waterMissing === /People and gear: 8\.34 pounds a gallon/.test(box), 'gap=' + waterMissing);
-    check('a full tank with no size: gap and warning match', sizeMissing === /counts as zero/.test(box), 'gap=' + sizeMissing);
-    check('the warning comes before the calculator', page.indexOf('id="before-you-start"') < page.indexOf('id="towsafe-app"'));
+    const mh = { towRating: 10000, payloadCap: 4500, curb: 21500, truckGVWR: 26000, gcwr: 33000, uvw: 3500, gvwr: 10000,
+      uvwSource: 'sticker', propaneLb: 0, tongueMeasured: 0, freshGal: 90, grayFull: true, grayGal: 50, blackFull: true,
+      blackGal: 50, cargoTrailer: 0, passengers: 1800, type: 'ma', mhTowed: 'flat', axles: 2, axleRating: 0 };
+    const r = run(mh);
+    check('a motorhome\'s own water counts on the motorhome, not the towed car',
+          Math.round(r.truckGross) === 24885 && Math.round(r.loaded) === 3500 && r.verdict === 'CAREFUL',
+          [r.truckGross, r.loaded, r.verdict].join(' '));
+    const t = run({ ...mh, towRating: 6000, payloadCap: 2000, curb: 5000, truckGVWR: 7000, gcwr: 12000, uvw: 4400,
+      gvwr: 5000, passengers: 300, type: 'tt', axles: 0, freshGal: 0, grayGal: 0, blackGal: 0 });
+    check('a ticked tank with no size withholds the verdict',
+          t.enough === false && t.missing.filter(m => /tank size/.test(m)).length === 2, JSON.stringify(t.missing));
   }
 }
 
