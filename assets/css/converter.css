@@ -41,3 +41,7 @@
 .cs-b .hz{display:inline-block;font:800 10px/1 Arial;color:#17202e;padding:4px 6px;background:#ffd52e;border-radius:2px;margin-top:10px}.cs-b .hz.r{background:#e4572e;color:#fff;margin-right:6px}
 @media(max-width:400px){.cs-b .ring{padding:2px 7px}}
 .cs-grid2{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
+.cs-entry{margin:0 0 4px}
+.cs-here{display:block;margin:0 0 8px;font-size:17px;font-weight:800;color:var(--brand-deep)}
+.cs-entry .search-bar{border:3px solid var(--brand);box-shadow:0 0 0 4px var(--tint-bg),var(--shadow)}
+.cs-entry .search-bar:focus-within{box-shadow:0 0 0 6px var(--tint-bg),var(--shadow)}
