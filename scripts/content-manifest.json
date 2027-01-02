@@ -1301,7 +1301,7 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "0f91f43da89feda0",
+    "hash": "10e4921470afc844",
     "status": "unverified",
     "verified_by": "skirting guide: homepage section count matches its links 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -1451,7 +1451,7 @@
     "claims": []
   },
   "parts/index.html": {
-    "hash": "2d3d0e7ccb37477e",
+    "hash": "473b224dca9029ef",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "sources": [],

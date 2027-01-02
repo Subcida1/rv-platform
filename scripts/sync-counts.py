@@ -246,6 +246,9 @@ def sync_home_counters():
     if not rx.search(html):
         raise SystemExit("FAIL  index.html: no 'and N more' guides line on the fix-it card")
     html = rx.sub(lambda m: m.group(1) + str(total - 7) + m.group(2), html, count=1)
+    gpage = ROOT / "guides" / "index.html"
+    html, gidx = C.sync_group_counts(html, gpage.read_text(encoding="utf-8"))
+    gpage.write_text(gidx, encoding="utf-8")
     page.write_text(html, encoding="utf-8")
 
 
