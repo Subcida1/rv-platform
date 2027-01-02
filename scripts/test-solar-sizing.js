@@ -19,12 +19,19 @@ check('made: 2 x 200 x 0.77 x 5', Math.abs(S.made(2, 5) - 1540) < 1e-9);
 check('lithium bank 2400 Wh, 2 days', S.bankAh(2400, 2, 0) === 470);
 check('lead-acid bank 2400 Wh, 2 days', S.bankAh(2400, 2, 1) === 800);
 check('controller sizes', S.controller(1) === '20 A' && S.controller(4) === '80 A' && S.controller(5) === '100 A' && S.controller(8) === '2 x 100 A');
-check('120 V adds 15 percent, 12 V does not', Math.abs(S.appWh({ w: 100, h: 4, inv: 1 }) - 460) < 1e-9 && S.appWh({ w: 100, h: 4, inv: 1, v12: true }) === 400);
+check('one 100 A controller may do up to 1,450 W, and the row says why it shows two', /1,400 W \/ 12 V = 117 A\. One may do/.test(S.controllerWhy(7)) && !/may do/.test(S.controllerWhy(8)) && S.controllerWhy(6) === '');
+check('120 V is divided by 0.88, the battery tool\'s figure, 12 V is not', Math.abs(S.appWh({ w: 100, h: 4, inv: 1 }) - 400 / 0.88) < 1e-9 && sb.window.RVAppliances.INVERTER === 0.88 && S.appWh({ w: 100, h: 4, inv: 1, v12: true }) === 400);
 const apps = [{ w4: [50, 0, 0, 0], h4: [8, 0, 0, 0], on: 1 }, { w: 30, h: 4, on: 1 }, { w: 99, h: 9, on: 0 }];
 check('seasonal items only count in their season', S.dayUse(apps, 0) === 520 && S.dayUse(apps, 6) === 120);
 check('furnace off in summer, vent fan on all year', S.APPS.find(a => a.n === 'Furnace fan').h4[2] === 0 && S.APPS.find(a => a.n === 'Roof vent fan').h4.every(h => h > 0));
 check('steps T asked for', ['LED lights', 'Furnace fan', 'Roof vent fan'].every(n => S.APPS.find(a => a.n === n).step === 0.5) && S.APPS.find(a => a.n === 'Coffee maker').step === 1 / 6);
 check('time words', S.hrs(1 / 6) === '10 min' && S.hrs(1) === '1 hour' && S.hrs(1.5) === '1 hr 30 min' && S.hrs(4) === '4 hours');
+
+/* Jan 1, 2027: a figure the box could not read was dropped without a word. */
+const rd = sb.window.RVAppliances.read;
+check('watt-hours with units are read', ['2400', '2,400', '2.4 kWh', '2400 Wh/day', '2400Wh a day', '2400 watt-hours'].every(x => rd(x, 'wh') === 2400));
+check('watts with units are read', rd('1.2kW', 'w') === 1200 && rd('60 W', 'w') === 60 && rd('60 watts', 'w') === 60 && rd('', 'w') === 0);
+check('what is not one number is flagged, never counted as zero or its first digits', ['2400-3000', 'abc', '-5'].every(x => isNaN(rd(x, 'wh'))) && ['7A', '100-150', '12V', '2 kWh'].every(x => isNaN(rd(x, 'w'))));
 
 const names = q => S.search(D, q, 8).map(r => r.name);
 check('town by name', names('klamath, ca')[0] === 'Klamath, CA');
@@ -39,6 +46,7 @@ check('Klamath sun is NASA POWER Dec 1.47, Jun 6.90', klamath[11] === 147 && kla
 check('every place and ZIP has twelve real months', D.sun.every(m => m.length === 12 && m.every(v => v >= 0 && v < 1200)) && D.places.every(p => D.sun[p[1]]) && D.zips.length % 8 === 0);
 const page = fs.readFileSync(path.join(ROOT, 'tools/solar-sizing.html'), 'utf8');
 check('the page cites its sources', /NASA POWER/.test(page) && /Cummins/.test(page) && /Ask The RV Engineer/.test(page));
+check('the page says how the inverter and controller are figured', /divided by 0\.88/.test(page) && !/add 15 percent for the inverter/.test(page) && /Renogy lists 1,300 watts and Victron 1,450/.test(page) && /id="s-wh-note"/.test(page));
 check('wiring safety is on the page', /fuse or breaker/.test(page));
 {
   const w = {};
@@ -95,6 +103,10 @@ check('wiring safety is on the page', /fuse or breaker/.test(page));
   check('air conditioner row in winter names the summer hours that set the size', /The size counts 5 hours a day in summer/.test(acRow()));
   tap('season', 2);
   check('and says nothing extra in summer', !/The size counts/.test(acRow()));
+  els['s-wh'].value = '2400-3000'; tap('season', 3);
+  check('a typed daily figure that cannot be read is named', /Type one number, like 2400/.test(els['s-wh-note'].textContent) && /Fall adds up/.test(els['sz-tot'].innerHTML));
+  els['s-wh'].value = '2.4 kWh'; tap('season', 3);
+  check('2.4 kWh is used', els['s-wh-note'].textContent === '' && /2,400 Wh/.test(els['sz-tot'].innerHTML));
 }
 console.log(`solar-sizing test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

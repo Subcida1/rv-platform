@@ -44,7 +44,8 @@ check('coffee maker and microwave stay out of it, a television counts', B.steady
 
 // Words
 const said = d => B.lasts(d).join(' ');
-check('days', said(1200 / 1191) === '1 day' && said(1.5) === '1.5 days' && said(1.96) === '2 days' && said(12.4) === '12 days');
+check('days', said(1200 / 1191) === '1 day' && said(1.5) === '1.5 days' && said(1.1) === '1.1 days' && said(2) === '2 days');
+check('days round down too', said(1.96) === '1.9 days' && said(9.97) === '9.9 days' && said(12.9) === '12 days' && said(1.04) === '1 day');
 check('hours under a day, rounded down', said(0.5) === '12 hours' && said(23.8 / 24) === '23 hours' && said(7.55 / 24) === '7.5 hours' && said(1 / 24) === '1 hour');
 check('minutes under an hour', said(0.5 / 24) === '30 minutes');
 check('time words', B.hrs(1 / 6) === '10 min' && B.hrs(1.5) === '1 hr 30 min' && B.hrs(4) === '4 hours');
@@ -62,9 +63,9 @@ check('the answer ships in the page', /<b>10<\/b> <span>hours<\/span>/.test(page
 
 /* The page itself on a stand-in DOM: season buttons must change rows, total and battery time. */
 {
-  const els = {}, clicks = {};
+  const els = {}, clicks = {}, typing = {};
   const el = id => els[id] || (els[id] = { id, value: '', innerHTML: '', textContent: '', style: {}, hidden: false,
-    disabled: false, className: '', classList: { toggle() {} }, addEventListener(type, fn) { if (type === 'click') clicks[id] = fn; },
+    disabled: false, className: '', classList: { toggle() {} }, addEventListener(type, fn) { if (type === 'click') clicks[id] = fn; else if (type === 'input') typing[id] = fn; },
     querySelectorAll: () => [], querySelector: () => null, getAttribute: () => null, setAttribute() {}, focus() {} });
   const w = { window: { RV_SEASON: 0, localStorage: { getItem: () => null } }, document: { getElementById: el } };
   vm.createContext(w);
@@ -75,6 +76,22 @@ check('the answer ships in the page', /<b>10<\/b> <span>hours<\/span>/.test(page
   check('battery page: all four seasons show their own rows', seen.map(s => s[0] + '|' + s[1]).join() === '6 hours|6 hours,4 hr 30 min|2 hours,3 hours|Off,5 hours|2 hr 30 min');
   check('battery page: total names the season and battery answer changes with season',
     seen.every((s, i) => s[2].startsWith(['Winter', 'Spring', 'Summer', 'Fall'][i])) && new Set(seen.map(s => s[2])).size === 4 && seen[0][3] !== seen[2][3]);
+  /* Jan 1, 2027: 1280Wh was read as 1,280 Ah, and 1.2kW or 100-150 counted as nothing without a word. */
+  const typeAh = v => typing.bt({ target: { id: 'b-ah', value: v, getAttribute: () => null } });
+  typeAh('1280Wh');
+  check('watt-hours in the Ah box get no answer', /That is watt-hours\. Type the Ah number/.test(els['bt-say'].innerHTML) && /<b>0<\/b>/.test(els['bt-answer'].innerHTML));
+  typeAh('1280');
+  check('a very big Ah number is asked about', /1,280 Ah is a lot for one battery/.test(els['bt-warn'].innerHTML));
+  typeAh('100Ah');
+  check('100Ah is read', /600 Wh/.test(els['bt-say'].innerHTML) && !/a lot for one battery/.test(els['bt-warn'].innerHTML));
+  const own = B.appsFor(3).findIndex(a => a.n === 'Your own appliance'), small = {}, title = {};
+  const rowStub = { querySelector: s => /small/.test(s) ? small : title };
+  const typeW = v => typing.bt({ target: { id: '', value: v, getAttribute: k => k === 'data-field' ? 'w' : String(own), closest: () => rowStub } });
+  tap('add', own);
+  typeW('1.2kW');
+  check('1.2kW is 1,200 watts', /^1,200 W/.test(small.textContent));
+  typeW('100-150');
+  check('a range in the watts box is named, not counted as zero in silence', /Type one number in watts/.test(small.textContent));
 }
 console.log(`battery-runtime test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

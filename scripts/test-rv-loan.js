@@ -97,5 +97,12 @@ check('the opening loan is labeled an example', /id="vz-ex"[^>]*>Example/.test(p
   check('bad entry named: ' + c[0], elements['l-result'].innerHTML.indexOf(c[2]) !== -1);
 });
 
+/* Jan 1, 2027: 45k read as $45, 20% down as $20, and a huge rate printed $NaN. */
+const loan = (p, d, a) => { elements['l-price'].value = p; elements['l-down'].value = d; elements['l-rate'].value = a; elements['l-term'].value = '120'; elements['l-price'].fire('input'); return elements['l-result'].innerHTML; };
+check('45k is 45,000', loan('45k', '9k', '7.68').indexOf('$430.72') !== -1);
+check('20% down is a share of the price', loan('45000', '20%', '7.68').indexOf('$430.72') !== -1);
+['7 3/4', '50000', '101'].forEach(a => { const h = loan('45000', '9000', a); check('a rate of ' + a + ' is asked about', /Check the rate/.test(h) && !/NaN/.test(h)); });
+check('no NaN at the highest rate it takes', !/NaN/.test(loan('45000', '0', '100') + elements['l-terms'].innerHTML));
+
 console.log(`rv-loan test: ${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

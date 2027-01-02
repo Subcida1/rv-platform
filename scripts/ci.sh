@@ -310,6 +310,9 @@ step_nocss "fuel cost calculator"                    node scripts/test-fuel-cost
 step_nocss "tire date decoder"                      node scripts/test-tire-date.js
 step_nocss "toilet valve finder"                    node scripts/test-toilet-valve.js
 step_nocss "recall lookup"                          node scripts/test-recall-lookup.js
+step_nocss "quick calculators on the tools page"     node scripts/test-tools-cards.js
+step_nocss "Forest River page search and recalls"   node scripts/test-brandhub.js
+step_nocss "Forest River page builder"              python3 scripts/test-brand-hub.py
 step_nocss "converter finder"                        node scripts/test-converter-finder.js
 step_nocss "water pump finder"                       node scripts/test-pump-finder.js
 step_nocss "fridge board finder"                     node scripts/test-board-finder.js

@@ -26,6 +26,8 @@
 
   var byCode = {};
   DATA.states.forEach(function (s) { byCode[s.code] = s; });
+  var nameOf = {};
+  DATA.allStates.forEach(function (pair) { nameOf[pair[0]] = pair[1]; });
 
   function esc(s) {
     return String(s == null ? '' : s)
@@ -114,10 +116,16 @@
       (route.length === 1 ? ' state' : ' states') + ' on this route</h3>';
     out += '<div class="table-scroll"><table class="man-table"><thead><tr><th>In order</th>' +
       '<th>State</th><th>Threshold</th><th>The section</th></tr></thead><tbody>';
-    var lowest = null, lowestState = null;
+    var lowest = null, lowestState = null, unread = [];
     for (var i = 0; i < route.length; i++) {
       var s = byCode[route[i]];
-      if (!s) continue;
+      /* A state with no entry keeps its row and says so. It used to drop out of the table without a word,
+         and the lowest figure read as if every state had been counted. */
+      if (!s) {
+        unread.push(nameOf[route[i]] || route[i]);
+        out += '<tr><td>' + String(i + 1) + '</td><td>' + esc(nameOf[route[i]] || route[i]) + '</td><td colspan="2">Not covered yet. Check its own code before you go.</td></tr>';
+        continue;
+      }
       out += '<tr><td>' + String(i + 1) + '</td><td>' + esc(s.name) + '</td><td>' +
         esc(thresholdLine(s)) + (s.figNote ? '<br><small>' + esc(s.figNote) + '</small>' : '') + '</td><td><a href="' + esc(s.url) + '" target="_blank" ' +
         'rel="noopener">' + esc(s.section) + '</a></td></tr>';
@@ -131,6 +139,10 @@
         'differently (gross weight, unladen weight, GVWR), so compare the rows rather than the ' +
         'numbers: a trailer that trips one state\u2019s unladen rule can sit under another\u2019s ' +
         'gross-weight one.</p>';
+    }
+    if (unread.length) {
+      out += '<p class="note-sm mb-10"><b>' + esc(unread.join(' and ')) + '</b> ' + (unread.length === 1 ? 'is' : 'are') +
+        ' not counted here, and could need brakes at a lower weight.</p>';
     }
     out += '</div>';
     host.innerHTML = out;
@@ -209,7 +221,7 @@
       var paintChips = function () {
         chips.innerHTML = route.map(function (code) {
           var s = byCode[code];
-          var name = s ? s.name : code;
+          var name = s ? s.name : nameOf[code] || code;
           return '<span class="bl-chip">' + esc(name) + ' <button type="button" data-bl-rm="' +
             esc(code) + '" aria-label="Remove ' + esc(name) + '">x</button></span>';
         }).join('');

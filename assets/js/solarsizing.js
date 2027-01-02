@@ -3,12 +3,14 @@
    0.77 system loss (NREL PVWatts default), plus 25 percent (Battle Born: add 20 to 30), in whole
    200 W panels. A month counts as enough only when it clears that same 25 percent. Sun is NASA POWER 2001-2025 on a flat surface (solarplaces.js).
    Battery: daily Wh x days without sun / usable share / volts (lithium 80% at 12.8, lead-acid 50% at 12.0).
-   Controller: array watts / 12 V, rounded up to a shelf size. 120 V items add 15 percent inverter loss.
+   Controller: array watts / 12 V, rounded up to a shelf size. 120 V items are divided by the shared 0.88 for inverter loss.
    Appliance watts: Ask The RV Engineer (12 V) and Cummins (120 V); newer items from their makers, all cited on the page. */
 (function () {
   'use strict';
-  var DERATE = 0.77, MARGIN = 0.25, LOSS = 0.15, PANEL = 200, SQFT = 12, DCDC_WH_PER_H = 384;
+  var DERATE = 0.77, MARGIN = 0.25, PANEL = 200, SQFT = 12, DCDC_WH_PER_H = 384;
   var BANK = [{ label: 'Lithium', usable: 0.8, volts: 12.8 }, { label: 'Lead-acid', usable: 0.5, volts: 12.0 }];
+  /* Watts one 100 A controller takes on a 12-volt battery at most: Victron's 150/100 lists 1,450, Renogy's Rover 1,300. */
+  var ONE_100A = 1450;
   var LADDER = [10, 20, 30, 40, 50, 60, 80, 100];
   var MONTHS = 'January February March April May June July August September October November December'.split(' ');
   var ALL = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
@@ -28,7 +30,7 @@
   var SEASONS = [['Winter', [11, 0, 1]], ['Spring', [2, 3, 4]], ['Summer', [5, 6, 7]], ['Fall', [8, 9, 10]]];
 
   /* ---------- pure arithmetic, tested by scripts/test-solar-sizing.js ---------- */
-  function appWh(a) { return a.w * a.h * (a.inv && !a.v12 ? 1 + LOSS : 1); }
+  function appWh(a) { return a.w * a.h * (a.inv && !a.v12 ? 1 / A.INVERTER : 1); }
   function dayUse(apps, m) {
     var s = A.season(m);
     return apps.reduce(function (t, a) {
@@ -47,6 +49,12 @@
     var amps = panels * PANEL / 12;
     for (var i = 0; i < LADDER.length; i++) if (LADDER[i] >= amps) return LADDER[i] + ' A';
     return Math.ceil(amps / 100) + ' x 100 A';
+  }
+  /* Why the row shows more than one: dividing by 12 volts is the careful way, and a maker may rate one higher. */
+  function controllerWhy(panels) {
+    var watts = panels * PANEL, amps = watts / 12;
+    if (amps <= 100) return '';
+    return ' ' + watts.toLocaleString('en-US') + ' W / 12 V = ' + Math.round(amps) + ' A.' + (watts <= ONE_100A ? ' One may do. See How this is figured.' : '');
   }
   function norm(s) {
     return String(s || '').normalize('NFD').replace(/[\u0300-\u036f'\u2018\u2019]/g, '').toLowerCase()
@@ -84,7 +92,7 @@
   }
 
   window.RVSolarSizing = { pick: pick, APPS: APPS, appWh: appWh, dayUse: dayUse, panelsFor: panelsFor, made: made,
-    bankAh: bankAh, controller: controller, search: search, norm: norm, hrs: hrs };
+    bankAh: bankAh, controller: controller, controllerWhy: controllerWhy, search: search, norm: norm, hrs: hrs };
 
   /* ---------- page ---------- */
   function $(id) { return document.getElementById(id); }
@@ -109,6 +117,7 @@
       '<button type="button" id="sz-t' + i + '" data-act="more" data-i="' + i + '" aria-label="More time for ' + label + '">+</button></div>';
   }
   function subline(a) {
+    if (a.bad) return 'Type one number in watts, like 150. Not counted yet';
     var sub = a.on && a.w ? f(appWh(a)) + ' Wh a day' : a.w ? a.w + ' W' : '';
     if (a.note) sub += (sub ? ', ' : '') + a.note;
     /* The sizing reads the hardest month, so an air conditioner added in winter is still sized for
@@ -146,10 +155,11 @@
     return ms.length < 4 ? 'in ' + and(ms.map(function (m) { return MONTHS[m]; })) : 'in ' + ms.length + ' months';
   }
   function current() {
-    var typed = number(($('s-wh') || {}).value);
+    var typed = A.read(($('s-wh') || {}).value, 'wh'), bad = isNaN(typed);
+    typed = typed || 0;
     var use = function (m) { return typed || dayUse(S.apps, m); };
     var rec = panelsFor(ALL, use, S.sun);
-    return { typed: typed, use: use, rec: rec, p: S.extra === null ? rec : S.extra };
+    return { typed: typed, bad: bad, use: use, rec: rec, p: S.extra === null ? rec : S.extra };
   }
   /* Swap the chart in, then let each bar slide from its old height to the new one. */
   function slide(host, html) {
@@ -221,10 +231,11 @@
     $('s-result').innerHTML = !day ? '<p class="sz-note">Add something you run to see what to buy.</p>' :
       '<div class="sz-row"><div><b>Solar panels</b><small>200 W each, ' + f(p * PANEL) + ' W in all. Takes about ' + area + ' sq ft of roof.</small></div><strong>' + pl(p) + '</strong></div>' +
       '<div class="sz-row"><div><b>Battery bank</b><small>' + BANK[S.chem].label + ', lasts ' + S.days + (S.days === 1 ? ' day' : ' days') + ' with no sun.</small></div><strong>' + f(ah) + ' Ah</strong></div>' +
-      '<div class="sz-row"><div><b>Charge controller</b><small>MPPT, 12 V system. Check the panels\' cold-weather open-circuit voltage stays under its limit.</small></div><strong>' + controller(p) + '</strong></div>';
+      '<div class="sz-row"><div><b>Charge controller</b><small>MPPT, 12 V system. Check the panels\' cold-weather open-circuit voltage stays under its limit.' + controllerWhy(p) + '</small></div><strong>' + controller(p) + '</strong></div>';
 
     $('sz-tot').innerHTML = c.typed ? 'Using your own figure of <b>' + f(c.typed) + ' Wh</b> a day. Clear the box below to use the list again.' :
       !day ? 'Nothing added yet.' : A.SEASONS[S.season] + ' adds up to <b>' + f(use(SEASONS[S.season][1][0])) + ' watt-hours (Wh)</b> a day.' + (f(low) === f(day) ? '' : ' Over the year it runs ' + f(low) + ' to ' + f(day) + ' Wh.');
+    if ($('s-wh-note')) $('s-wh-note').textContent = c.bad ? 'Type one number, like 2400. Until then the answer uses the list above.' : '';
     $('sz-apps').className = c.typed ? 'sz-mute' : '';
     if (keep !== 'apps') $('sz-apps').innerHTML = appList();
     $('sz-edit').textContent = S.edit ? 'Done' : 'Edit watts';
@@ -287,7 +298,7 @@
       if (t.id === 's-wh' || t.id === 's-roof') { draw(); used(); }
       else if (field) {
         var a = S.apps[+t.getAttribute('data-i')];
-        if (field === 'w') { a.w = number(t.value); a.w4 = [a.w, a.w, a.w, a.w]; }
+        if (field === 'w') { a.w = A.read(t.value, 'w'); a.bad = isNaN(a.w); a.w = a.w || 0; a.w4 = [a.w, a.w, a.w, a.w]; }
         else if (field === 'n') a.n = t.value || a.name;
         else a.v12 = t.checked;
         draw('apps');          // leave the rows alone so focus and taps survive

@@ -104,7 +104,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>The protector is separate from the RV, and it sits in the middle.</b> A portable inline unit goes into the pedestal and the RV's cord goes into it, which is the arrangement to buy: a unit mounted behind the wall protects the outlet but not the cord, and the cord is what sits on the wet ground. What it is really doing is not absorbing lightning. It reads the pedestal's voltage and wiring and refuses to pass current when the ground is open, the neutral is open, the polarity is reversed, or the voltage is outside range. Those are the faults a campground pedestal actually develops, and none of them is visible by looking at it. Progressive Industries is one widely used maker of the portable kind. The <a href=\"#shore-power\">shore power section</a> below covers what each reading means."
+       "html": "<b>The protector is separate from the RV, and it sits in the middle.</b> A portable inline unit goes into the pedestal and the RV's cord goes into it, which is the arrangement to buy: a unit mounted behind the wall protects the outlet but not the cord, and the cord is what sits on the wet ground. Buy an EMS, not a plain surge protector, which only absorbs spikes. An EMS reads the pedestal's voltage and wiring and refuses to pass current when the ground is open, the neutral is open, the polarity is reversed, or the voltage is outside range. Those are the faults a campground pedestal actually develops, and none of them is visible by looking at it. Progressive Industries is one widely used maker of the portable kind. The <a href=\"#shore-power\">shore power section</a> below covers what each reading means."
       },
       {
        "kind": "p",
@@ -118,7 +118,7 @@
         "If you want a leak check before you start, crack the gray valve for a few seconds and close it again, so a bad fitting shows up as gray water rather than black. That is a check, not the dump: when you dump, black still goes first and gray follows it.",
         "Weight the elbow with a rock or a brick so the hose cannot kick loose. Most dump stations have a rock nearby for exactly this purpose.",
         "Dump black and close its valve. Then dump gray and close that one.",
-        "Precharge the empty tank so it does not start dry. After dumping, add 5 to 10 gallons of water and treatment chemical before using it again.",
+        "Precharge the empty tank so it does not start dry. After dumping, add about 5 gallons of water and the treatment chemical before using it again.",
         "Never rinse, set down or store the sewer hose near a fresh-water tap, and never let it touch the hose you drink from. Cross-contamination is the one mistake on this list that can make you ill rather than just cost you money."
        ]
       },
@@ -369,7 +369,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Always use a water pressure regulator on city water.</b> Aim for 40 to 50 psi and never go above 60. Fit it at the spigot, so it protects the hose too."
+       "html": "<b>Always use a water pressure regulator on city water.</b> Aim for 40 to 50 psi, and never above your RV maker's limit. Winnebago says 50. If you have a Truma Combi heater, its limit is 40.6. Fit it at the spigot, so it protects the hose too."
       },
       {
        "kind": "list",
@@ -495,7 +495,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "A slide-out runs on 12-volt motors, so it wants a healthy battery or another source of 12-volt power while it moves. On a motorhome that usually means the engine running: the ignition key must be in the on or run position to operate the slideout rooms, and the park brake must be applied for the rooms to run. Keep the engine running while extending or retracting the slideout rooms so the engine alternator can provide maximum power for proper operation of the slideout mechanisms. Ample voltage can also come from attaching the RV to shore power or turning on the generator. On a trailer there is no engine, so the slide runs off the house battery. If it is low, plug in or charge it first."
+       "html": "A slide-out runs on 12-volt motors, so it wants a healthy battery or another source of 12-volt power while it moves. On a motorhome, set the park brake first. Then follow your own manual, because slide systems differ: Lippert's in-wall (Schwintek) system wants the ignition off, while its SlimRack system wants the engine or generator running, or the RV plugged in to shore power. Never run an engine in an enclosed space. On a trailer there is no engine, so the slide runs off the house battery. If it is low, plug in or charge it first."
       },
       {
        "kind": "p",

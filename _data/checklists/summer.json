@@ -47,7 +47,7 @@
  "gear": [
   {
    "item": "Surge protector or EMS",
-   "note": "Low campground voltage is common on hot days.",
+   "note": "Only an EMS cuts off low voltage, which is common on hot days.",
    "when": []
   },
   {
