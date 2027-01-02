@@ -236,15 +236,16 @@ const showSpecs=(x,box,want)=>load().then(()=>{
   const cols=[['Length',p=>p.len,feet],['Loaded max',p=>p.gvwr,lbs]];
   if(!/^(class-|truck-camper)/.test(x.t))cols.push([/^(fifth|toy)/.test(x.t)?'Pin':'Hitch',p=>p.hitch,lbs]);
   q('.js-plans-h').textContent=`All ${x.n} floor plans, ${plans[0].model.match(/\d{4}/)?.[0]||'newest year listed'}`;
+  const wide=()=>{table.classList.remove('bh-tall');const c=table.parentElement,s=getComputedStyle(c);table.classList.toggle('bh-tall',table.offsetWidth>c.clientWidth-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight)+1);};
   const draw2=()=>{const f=plans[i],host=new URL(f.source).hostname.replace('www.','');
     chips.innerHTML=plans.map((p,j)=>`<button type="button" aria-pressed="${i===j}" data-j="${j}">${esc(p.plan)}</button>`).join('');
     table.innerHTML=`<tr><th>Plan</th>${cols.map(c=>`<th>${c[0]}</th>`).join('')}</tr>`+plans.map((p,j)=>`<tr data-j="${j}"${i===j?' class="on"':''}><td><button type="button" aria-pressed="${i===j}">${esc(p.plan)}</button></td>${cols.map(([,get,fmt])=>{const v=get(p),w=get(f),d=v!=null&&w!=null?v-w:0;return`<td>${v==null?'<i>Not sourced</i>':fmt(v)}<small class="${d>0?'bh-up':'bh-down'}">${d>0?'&#9650;':d<0?'&#9660;':''}</small></td>`}).join('')}</tr>`).join('');
     floor.href=f.source;floor.innerHTML=`${host==='recreationalvehicles.info'?'Open the brochure archive listing':`See the ${esc(f.plan)} floor plan`} &#8599;<small>Opens ${esc(host)} in a new tab</small>`;
-    ctl?.setA(f.key);};
+    wide();ctl?.setA(f.key);};
   const select=j=>{i=j;draw2();};
   chips.onclick=e=>{const t=e.target.closest('[data-j]');if(t){select(+t.dataset.j);chips.children[i].focus({preventScroll:true});}};
   table.onclick=e=>{const t=e.target.closest('[data-j]');if(t){select(+t.dataset.j);table.querySelector(`tr[data-j="${i}"] button`).focus({preventScroll:true});}};
-  draw2();
+  draw2();new ResizeObserver(wide).observe(table.parentElement);
   const share=(a,b)=>new URL(location.pathname+'#'+x.k+'&plan='+encodeURIComponent(C.RV[a].plan)+'&b='+encodeURIComponent(b||''),location.href).href;
   ctl=C.mount(q('.js-mount'),{a:plans[i].key,b:want.get('b'),share});
 }).catch(()=>{if(cur===x)box.innerHTML='<p class="bh-small">Specs did not load. Reload the page to try again.</p>';});
