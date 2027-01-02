@@ -26,6 +26,22 @@
     return String(s == null ? '' : s).toUpperCase().replace(/[^A-Z0-9]/g, '');
   }
 
+  /* Limits a buyer must see beside a part number. Keyed by the row label. */
+  var BETWEEN = 'Only for the serial numbers in the title. Between 8,970,880 and 9,126,825 sellers disagree: '
+    + 'ask the seller to check your serial before you order.';
+  var NOTES = {
+    'N621 (serial 9126825 and up)': BETWEEN,
+    'N821 (serial 9126825 and up)': BETWEEN,
+    'N621 (serial above 8970880)': BETWEEN,
+    'N641 (serial above 9044285)': 'Only for serial numbers above 9044285. Below that, sellers list a 6212XX board, and its jumper must match your old board number.',
+    '1200 (serial 8981139 and up)': 'Gas/electric models. All-electric models need serial 9098172 or higher.',
+    'Polar N7': 'Two-way (gas and 120V) Polar models only, not the 12V ones.',
+    'Polar N8': 'Two-way (gas and 120V) Polar models only, not the 12V ones.',
+    'Polar N10': 'Two-way (gas and 120V) Polar models only, not the 12V ones.'
+  };
+  /* The letters before the first digit: DFSD12111 and DFSADH12111 share a number, not a board. */
+  function lead(s) { return (norm(s).match(/^[A-Z]*/) || [''])[0]; }
+
   /* "Norcold 1210" and "Dometic RM2652" are how people write it; the charts hold the number alone. */
   function strip(s) {
     return String(s == null ? '' : s).replace(/\b(dometic|norcold|onan|servel|dinosaur|model|board|part)\b/gi, ' ').trim();
@@ -93,9 +109,11 @@
     var exact = [], prefix = [], byCore = [], rows = index();
     for (var i = 0; i < rows.length; i++) {
       var r = rows[i], k = norm(r.key);
-      if (k === q) { exact.push(r); continue; }
+      if (k === q || k === 'POLAR' + q) { exact.push(r); continue; }
       if (k.indexOf(q) === 0) { prefix.push(r); continue; }
-      if (qc && qc.length >= 3 && core(r.key) === qc) byCore.push(r);
+      // N300 is not the Onan part 300-xxxx, and a parts-list row needs the same starting letters.
+      if (qc && qc.length >= 3 && core(r.key) === qc && !(lead(bare) && !lead(r.key) && r.kind === 'onan-part')
+          && !(r.kind === 'more' && lead(bare) && lead(r.key) && lead(bare) !== lead(r.key))) byCore.push(r);
     }
     /* Dec 18, 2026: each match carries how it matched, so a near match (DM2652 shown as RM 2652)
        says so instead of passing silently as the reader's own model. */
@@ -162,6 +180,7 @@
         + '<p class="body-15">' + esc(r.appliance.charAt(0).toUpperCase() + r.appliance.slice(1)) + ' control board.</p>'
         + (r.match === 'number' && r.query ? '<p class="body-15"><b>Check the letters.</b> You typed <b>' + esc(r.query) + '</b>. Confirm your rating plate says <b>' + esc(r.label) + '</b> before you order.</p>' : '')
         + '<p class="body-15"><b>' + esc(r.board) + '</b> is listed as the replacement.</p>'
+        + (NOTES[r.label] ? '<p class="body-15"><b>' + esc(NOTES[r.label]) + '</b></p>' : '')
         + (r.board === '91367' ? '<p class="body-15">Older edge-connector boards also need the 92075 adapter.</p>' : '')
         + '<p class="note-sm">From ' + who + ': <a class="link" href="' + esc(r.from[0]) + '" target="_blank" rel="noopener">see the listing</a>. Match your part number and serial number there before you buy.</p></div>';
     }
@@ -196,6 +215,10 @@
       h += '<p class="body-15">The chart names no board for this model.</p>';
     }
 
+    if (r.kind === 'norcold-model' && /\*\s*$/.test(r.label)) {
+      h += '<p class="body-15"><b>The factory recall must be done on this refrigerator</b>, says Dinosaur. '
+         + 'Check that it was before you order a board.</p>';
+    }
     if (r.kind === 'dometic-model') {
       h += '<p class="body-15"><b>Read the number on the board in your fridge before you order.</b> Dinosaur says its chart is a guide only.</p>';
     }

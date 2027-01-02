@@ -1340,9 +1340,9 @@
 {
 "appliance": "refrigerator",
 "maker": "Norcold",
-"model_or_old": "N621 (serial above 8970880)",
+"model_or_old": "N621 (serial 9126825 and up)",
 "replacement": "628661",
-"source_url": "https://rvfridgeguys.com/norcold-n6xx-power-boards/",
+"source_url": "https://rvfridgeguys.com/norcold-power-board-628661-50723-new-style-board-fits-most-models/",
 "source_type": "retailer"
 },
 {
@@ -1396,9 +1396,9 @@
 {
 "appliance": "refrigerator",
 "maker": "Norcold",
-"model_or_old": "N821 (serial above 8970880)",
+"model_or_old": "N821 (serial 9126825 and up)",
 "replacement": "628661",
-"source_url": "https://rvfridgeguys.com/norcold-n8xx-power-boards/",
+"source_url": "https://rvfridgeguys.com/norcold-power-board-628661-50723-new-style-board-fits-most-models/",
 "source_type": "retailer"
 },
 {
@@ -1543,6 +1543,14 @@
 "source_url": "https://highskyrvparts.com/dometic-air-conditioner-control-board-3313107-076-24-2898",
 "source_type": "retailer",
 "note": "out of stock when read"
+},
+{
+"appliance": "refrigerator",
+"maker": "Norcold",
+"model_or_old": "1200 (serial 8981139 and up)",
+"replacement": "628661",
+"source_url": "https://rvfridgeguys.com/norcold-power-board-628661-50723-new-style-board-fits-most-models/",
+"source_type": "retailer"
 }
 ]
 }
