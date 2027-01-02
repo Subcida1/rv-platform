@@ -562,7 +562,7 @@
     },
     {
      "id": "bleak",
-     "text": "Open the propane slowly and have it leak tested. If you are not sure how, have a technician do it. Any bubble or other sign of a leak: close the valve, light nothing and call a technician. If you smell propane, get out first, touch no switches or flames, shut the tank valve only if you safely can, and call 911 from outside",
+     "text": "Open the propane slowly and have it leak tested. If you are not sure how, have a technician do it. Any bubble or other sign of a leak: close the valve, light nothing and call a technician. If you smell propane, get out first, touch no switches or flames, and call 911 from outside. Shut the tank valve only if you can reach it safely from outside. Stay out until it is checked",
      "when": [
       "propane"
      ],
