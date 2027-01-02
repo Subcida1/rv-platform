@@ -12,6 +12,11 @@
       "why": "The Forest River model name 'Cherokee Grey Wolf'. A maker's model name is not our spelling to change."
     },
     {
+      "path": "assets/js/rv-models.js",
+      "word": "grey",
+      "why": "The Forest River model name 'Cherokee Grey Wolf'. A maker's model name is not our spelling to change."
+    },
+    {
       "path": "assets/js/myrvdata.js",
       "word": "grey",
       "why": "Generated from _data/manuals.json: the Forest River model name 'Cherokee Grey Wolf'. A maker's model name is not our spelling to change."
