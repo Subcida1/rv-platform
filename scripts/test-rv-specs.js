@@ -15,8 +15,8 @@ const bad = [];
 const lines = {};
 for (const m of html.matchAll(/<details class="rs-line" id="([^"]+)" data-t="[^"]+" data-s="([^"]+)">([\s\S]*?)<\/details>/g)) {
   const cols = [...m[3].matchAll(/<th scope="col">([^<]+)/g)].map((x) => x[1]).slice(1);
-  const rows = [...m[3].matchAll(/<tr><th scope="row"><a class="link" href="([^"]+)"[^>]*>([^<]+)<\/a>.*?<\/th>(.*?)<\/tr>/g)]
-    .map((r) => ({ src: r[1], plan: r[2], cell: Object.fromEntries([...r[3].matchAll(/<td>(.*?)<\/td>/g)].map((c, i) => [cols[i], c[1]])) }));
+  const rows = [...m[3].matchAll(/<tr><th scope="row"><a class="link" href="([^"]+)"[^>]*>([^<]+)<\/a>(.*?)<\/th>(.*?)<\/tr>/g)]
+    .map((r) => ({ src: r[1], plan: r[2], kind: (/<small class="rs-kind">([^<]+)/.exec(r[3]) || ['', ''])[1], cell: Object.fromEntries([...r[4].matchAll(/<td>(.*?)<\/td>/g)].map((c, i) => [cols[i], c[1]])) }));
   lines[m[1]] = { text: m[2], rows };
 }
 const dir = path.join(root, '_data/rv/specs');
@@ -32,6 +32,7 @@ for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.json'))) {
         const shown = (row.cell[col] || '').replace(/[,*]/g, '');
         if (v == null ? /\d/.test(shown) : parseFloat(shown) !== v) bad.push(name + ' ' + col + ': page "' + shown + '", data ' + v);
       };
+      if (!row.kind !== !(p.type && p.type !== model.type)) bad.push(name + ' type: page "' + row.kind + '", data ' + p.type);
       same('GVWR (lb)', p.gvwr_lb);
       same('Dry weight (lb)', p.dry_weight_lb);
       same('Shipping weight (lb)', p.shipping_weight_lb);
@@ -47,10 +48,13 @@ if (shown !== plans) bad.push('page shows ' + shown + ' floorplans, data has ' +
 // what a reader types finds what they meant
 const find = (q) => {
   const words = q.toLowerCase().split(/\s+/).filter(Boolean);
-  return Object.entries(lines).flatMap(([id, l]) => l.rows.filter((r) => fits(words, l.text, r.plan.toLowerCase())).map((r) => id + '/' + r.plan));
+  return Object.entries(lines).flatMap(([id, l]) => l.rows.filter((r) => fits(words, l.text, (r.plan + ' ' + r.kind).toLowerCase().trim())).map((r) => id + '/' + r.plan));
 };
 for (const [q, want] of [['280bhs', 'jayco-jay-flight/280BHS'], ['Jay Flight 280', 'jayco-jay-flight/280BHS'], ['jayco 280 bhs', 'jayco-jay-flight/280BHS']])
   if (!find(q).includes(want)) bad.push('"' + q + '" does not find ' + want);
+// a toy hauler in a travel trailer line is found by those words, without the rest of its line
+if (find('jay flight toy hauler').join() !== 'jayco-jay-flight/265TH') bad.push('"jay flight toy hauler" finds ' + (find('jay flight toy hauler').join() || 'nothing'));
+if (find('alta toy hauler').join() !== 'east-to-west-alta/2400KTH,east-to-west-alta/2870KTH') bad.push('"alta toy hauler" finds ' + (find('alta toy hauler').join() || 'nothing'));
 // a class search shows that class only, and a company search shows its brands
 const only = (q, ok) => {
   const ids = [...new Set(find(q).map((x) => x.split('/')[0]))];

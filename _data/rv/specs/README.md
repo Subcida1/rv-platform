@@ -54,6 +54,7 @@ named in `notes` with its own URL.
 | field | meaning |
 |---|---|
 | floorplan | the maker's floorplan code, as printed |
+| type | only where the maker calls this one floorplan another type than its line, such as a toy hauler in a travel trailer line |
 | src, read | the page the figures came from, and the date it was read |
 | length_overall | exterior length as printed (text, e.g. `31' 1"`) |
 | length_in | the same in inches (number) |

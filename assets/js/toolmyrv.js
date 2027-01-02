@@ -279,7 +279,7 @@
         apply();
       }
       if (!window.RVDefaults) loadData('assets/js/rvdefaults.js?v=72ee1a16', 'RVDefaults', later);
-      if (!window.RVSpecs) loadData('assets/js/myrvspecs.js?v=bf06a841', 'RVSpecs', later);
+      if (!window.RVSpecs) loadData('assets/js/myrvspecs.js?v=427b5995', 'RVSpecs', later);
     }
 
     function markManual() {

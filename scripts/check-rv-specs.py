@@ -28,6 +28,7 @@ for path in sorted(glob.glob("_data/rv/specs/*.json")):
         if m.get("type") not in TYPES: errs.append(f"{name} {m.get('model')}: type {m.get('type')}")
         for p in m["floorplans"]:
             tag = f"{name} {m.get('model')} {p.get('floorplan')}"
+            if p.get("type", m.get("type")) not in TYPES: errs.append(f"{tag}: type {p.get('type')}")
             host = urlparse(p.get("src", "")).hostname or ""
             if not p.get("src", "").startswith("https://") or (dom and not (host == dom or host.endswith("." + dom))):
                 errs.append(f"{tag}: source not on {dom}")
