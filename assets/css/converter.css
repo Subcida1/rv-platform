@@ -1,0 +1,43 @@
+/* Sticker pictures on the converter finder. Label colours copy real stickers, so they are literal. */
+.cs-warn{margin:12px 0 16px;padding:12px 16px;line-height:1.5}
+.cs-paper{position:relative;box-sizing:border-box;background:#fcfbf7;color:#17202e;border:1px solid #d5d8dc;border-radius:6px;padding:16px;font-family:Arial,Helvetica,sans-serif;line-height:1.3;color-scheme:light}
+.cs-paper p{margin:0;color:inherit}
+.cs-b .b{display:block;height:6px;border-radius:2px;background:#cfd5dd;margin:5px 0 0}
+.cs-row{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;color:#4d5867;margin-top:9px}
+.cs-row .b{margin:0;height:7px}
+.cs-code{display:block;width:150px;height:20px;background:repeating-linear-gradient(90deg,#17202e 0 2px,#0000 2px 4px,#17202e 4px 5px,#0000 5px 9px)}
+.cs-serial{display:flex;align-items:center;justify-content:space-between;gap:12px;box-sizing:border-box;background:#fcfbf7;color:#17202e;border:1px solid #d5d8dc;border-radius:4px;padding:8px 12px;font:700 11px/1.3 Arial,Helvetica,sans-serif}
+.cs-serial .cs-code{width:110px;height:16px;margin-top:4px}
+.cs-serial em{font-style:normal;color:#5d6878;font-size:12px;font-weight:700}
+.cs-metal{box-sizing:border-box;background:linear-gradient(160deg,#c9ced4,#a9b0b8);border:1px solid #8f979f;border-radius:10px;padding:16px;display:grid;gap:12px}
+.cs-seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:14px;background:var(--surface-2);border:1px solid var(--border);margin:0 0 14px}
+.cs-seg button{min-height:44px;border:0;border-radius:10px;background:none;color:var(--text-2);font:600 15px/1.2 inherit;font-family:inherit;cursor:pointer;padding:6px}
+.cs-seg button[aria-pressed=true]{background:var(--surface);color:var(--brand-deep);box-shadow:inset 0 0 0 1.5px var(--brand)}
+.cs-seg button:focus-visible,.cs-chips button:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+[data-kind][hidden],[data-mk][hidden]{display:none!important}
+
+.cs-b{margin:22px 0 24px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);padding:18px 16px;box-shadow:var(--shadow)}
+.cs-b h3{margin:0 0 2px}
+.cs-b>.muted{margin:0 0 12px}
+.cs-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.cs-chips button{min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--border-2);background:var(--surface);color:var(--text-2);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.cs-chips button[aria-pressed=true]{background:var(--tint-bg);border-color:var(--brand);color:var(--brand-deep);box-shadow:inset 0 0 0 1px var(--brand)}
+.cs-stage{max-width:440px;margin:0 auto}
+.cs-b .cs-metal .cs-paper{min-height:212px;padding:14px;box-shadow:0 1px 3px rgba(0,0,0,.3);border-radius:3px}
+.cs-cap{margin:12px auto 0;text-align:center;max-width:400px;font-size:var(--fs-md);line-height:1.5;color:var(--text-2)}
+.cs-cap b{display:block;color:var(--text)}
+.cs-cap a{font-size:var(--fs-sm)}
+.cs-b .ring{display:inline-block;border:3px solid #0d9488;border-radius:8px;background:#effcf9;padding:2px 9px;margin:0 2px;color:#17202e;font-weight:800;white-space:nowrap}
+.cs-b .tag{display:table;background:#0f766e;color:#fff;font:700 12px/1 Arial,Helvetica,sans-serif;padding:6px 10px;border-radius:999px;margin-top:7px;position:relative}
+.cs-b .tag:before{content:"";position:absolute;left:50%;top:-4px;width:9px;height:9px;margin-left:-5px;background:#0f766e;transform:rotate(45deg)}
+.cs-b .c{text-align:center}.cs-b .c .tag{margin-left:auto;margin-right:auto}
+.cs-b .f{font-size:12.5px;font-weight:700}
+.cs-b .two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px;font-size:11px;font-weight:700}
+.cs-b .dark{background:#16181c!important;color:#fff!important;border-color:#000!important}.cs-b .dark .b{background:#4a505a}.cs-b .dark .o{color:#ff9d3c}
+.cs-b .dark .ring{background:#0c2b2a;border-color:#2dd4bf;color:#ff9d3c}
+.cs-b .iota{background:#f0f6fb!important;border:3px solid #2e6da8!important}
+.cs-b .panel-sc{background:#343a42;border-color:#20252b;grid-template-columns:minmax(0,1fr) 62px;gap:8px;padding:14px}
+.cs-b .brk{display:grid;gap:5px}.cs-b .brk i{background:#59616c;border:1px solid #1d2229;border-radius:3px;position:relative}.cs-b .brk i:after{content:"";position:absolute;right:8px;top:50%;width:16px;height:10px;margin-top:-5px;background:#d6dade;border-radius:2px}
+.cs-b .hz{display:inline-block;font:800 10px/1 Arial;color:#17202e;padding:4px 6px;background:#ffd52e;border-radius:2px;margin-top:10px}.cs-b .hz.r{background:#e4572e;color:#fff;margin-right:6px}
+@media(max-width:400px){.cs-b .ring{padding:2px 7px}}
+.cs-grid2{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
