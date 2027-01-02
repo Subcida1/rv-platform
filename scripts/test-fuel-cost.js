@@ -342,6 +342,12 @@ check('page names the quarter tank reserve', page.indexOf('quarter tank as the r
 check('page does not claim a 15 percent cushion', page.indexOf('15 percent') === -1);
 check('page states the estimate caveat', page.indexOf('it covers driving fuel only') !== -1);
 
+/* Jan 1, 2027: an MPG of 0, -9 or abc was dropped and the typical range used in its place. */
+['0', '-9', 'abc'].forEach(x => {
+  check('an MPG of ' + x + ' is named, not replaced by the range', render('1200', '4', x, 'classc-gas', '').indexOf('Miles per gallon has to be a number above zero') !== -1);
+  check('a tank of ' + x + ' is named', render('1200', '4', '', 'classc-gas', x).indexOf('Fuel tank size has to be a number above zero') !== -1);
+});
+check('a blank MPG still uses the range', render('1200', '4', '', 'classc-gas', '').indexOf('Budget') !== -1);
 check('a typed non-number distance is named', render('abc', '3.89', '10', '', '').indexOf('Miles has to be') !== -1);
 check('a negative fuel price is named', render('1200', '-2', '10', '', '').indexOf('Fuel price has to be') !== -1);
 

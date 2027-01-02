@@ -33,14 +33,20 @@
     'N621 (serial 9126825 and up)': BETWEEN,
     'N821 (serial 9126825 and up)': BETWEEN,
     'N621 (serial above 8970880)': BETWEEN,
-    'N641 (serial above 9044285)': 'Only for serial numbers above 9044285. Below that, sellers list a 6212XX board, and its jumper must match your old board number.',
+    'N641 (2-way from 9044286, 3-way from 8938728)': 'Older than that, sellers list a 6212XX board, and its jumper must match your old board number.',
+    'N841 (2-way from 9044286, 3-way from 8938728)': 'Check whether yours is 2-way or 3-way: the serial limit differs.',
+    'N841 (serial below 9044285)': '3-way models from serial 8938728 take 628661 instead.',
     '1200 (serial 8981139 and up)': 'Gas/electric models. All-electric models need serial 9098172 or higher.',
-    'Polar N7': 'Two-way (gas and 120V) Polar models only, not the 12V ones.',
-    'Polar N8': 'Two-way (gas and 120V) Polar models only, not the 12V ones.',
-    'Polar N10': 'Two-way (gas and 120V) Polar models only, not the 12V ones.'
+    'Polar N7': 'Gas models (2-way or 3-way), not the 12V-only DC models.',
+    'Polar N8': 'Gas models (2-way or 3-way), not the 12V-only DC models.',
+    'Polar N10': 'Gas models (2-way or 3-way), not the 12V-only DC models.'
   };
   /* The letters before the first digit: DFSD12111 and DFSADH12111 share a number, not a board. */
-  function lead(s) { return (norm(s).match(/^[A-Z]*/) || [''])[0]; }
+  function lead(s) {
+    /* Only the word holding the number: "Atwood DFSD12111" has the letters DFSD. */
+    var word = String(s).split(/\s+/).filter(function (w) { return /\d{3}/.test(w.replace(/[^A-Za-z0-9]/g, '')); })[0];
+    return (norm(word).match(/^[A-Z]*/) || [''])[0];
+  }
 
   /* "Norcold 1210" and "Dometic RM2652" are how people write it; the charts hold the number alone. */
   function strip(s) {
@@ -227,7 +233,13 @@
          + 'not work. Dinosaur says its 3850415.01 board will.</p>';
     }
 
-    if (r.jumper) {
+    /* Jan 1, 2027: for this one number Dinosaur's web chart and its board instruction sheet give different
+       jumpers, and the board runs the gas valve. Neither is printed as the answer. */
+    if (r.kind === 'norcold-part' && r.label === '619361') {
+      h += '<p class="body-15"><b>Call Dinosaur before you set the jumper or turn on the gas.</b> Its papers disagree on this one: '
+         + 'the web chart says <b>621270</b>, and the <a class="link" href="https://images.camperid.com/dinosaur-electronics/items/pdf/6212xx-instruction-sheet.pdf" target="_blank" rel="noopener">instruction sheet for the board</a> '
+         + 'says position <b>67</b>, which is 621267. This board runs the gas valve, and the sheet says the jumper must match the board you are replacing.</p>';
+    } else if (r.jumper) {
       h += '<p class="body-15"><b>Set its jumper to ' + esc(r.jumper) + '.</b> This one board stands in for several '
          + 'Norcold boards, and the jumper is what matches it to yours.</p>';
     }

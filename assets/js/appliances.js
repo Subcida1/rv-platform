@@ -76,7 +76,20 @@
       return '<button type="button" id="szn-' + s + '" data-act="season" data-i="' + s + '" aria-pressed="' + (s === on) + '">' + icon(s) + n + '</button>';
     }).join('');
   }
+  /* A typed power figure. unit is 'w' or 'wh'. k counts as thousands. 0 when the box is blank, NaN when it
+     holds something that is not one number, so a tool can say so instead of counting nothing. */
+  function read(v, unit) {
+    var t = String(v == null ? '' : v).toLowerCase().replace(/[,\s]/g, '');
+    if (!t) return 0;
+    var m = (unit === 'wh' ? /^(\d+(?:\.\d+)?|\.\d+)(k?)(?:wh|watt-?hours?)?(?:(?:\/|per|a)day)?\.?$/
+      : /^(\d+(?:\.\d+)?|\.\d+)(k?)(?:w|watts?)?\.?$/).exec(t.replace('kilowatt', 'kwatt'));
+    return m ? Number(m[1]) * (m[2] ? 1000 : 1) : NaN;
+  }
   root.RVAppliances = {
+    /* One inverter figure for the battery and solar tools. Victron's small 12-volt inverters peak at 87 to 92
+       percent. watts-to-amps keeps the same 0.88 in wattsamps.js, and its test compares the two. */
+    INVERTER: 0.88,
+    read: read,
     setHours: setHours,
     icon: icon,
     picker: picker,

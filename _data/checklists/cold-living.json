@@ -8,7 +8,7 @@
  ],
  "warn": [
   "Carbon monoxide and fire kill people trying to stay warm.",
-  "Never heat with a stove, grill or outdoor heater. If a CO alarm sounds, get everyone outside and call 911. If you smell propane, get out first, touch no switches or flames, shut the tank valve only if you safely can, and call 911 from outside."
+  "Never heat with a stove, grill or outdoor heater. If a CO alarm sounds, get everyone outside and call 911. If you smell propane, get out first, touch no switches or flames, and call 911 from outside. Shut the tank valve only if you can reach it safely from outside. Stay out until it is checked."
  ],
  "after": "If your owner's manual says otherwise, do it the manual's way. Pipes already froze? Start with <a href=\"guides/freeze-damage-triage\">freeze damage triage</a>. Leaving it empty? Use the <a href=\"checklists/winterize\">winterizing checklist</a>. No heat? <a href=\"/directory/\">Find an RV technician</a>.",
  "options": [

@@ -19,9 +19,12 @@
  function num(id) {
    var el = $(id);
    if (!el) return null;
-   var v = parseFloat(String(el.value).replace(/[^0-9.\-]/g, ''));
-   return isNaN(v) ? null : v;
+   var raw = String(el.value), v = parseFloat(raw.replace(/[^0-9.\-]/g, ''));
+   if (isNaN(v)) return null;
+   // "45k" is $45,000. It used to read as $45. Jan 1, 2027.
+   return /\d\s*k\b/i.test(raw) ? v * 1000 : v;
  }
+ var MAX_APR = 100;   // an entry check: "7 3/4" reads as 734
  function money(n) {
    return '$' + Math.round(n).toLocaleString('en-US');
  }
@@ -42,9 +45,9 @@
    return { principal: P, monthly: m, total: m * months, interest: m * months - P };
  }
 
- function notYet(head, value) {
+ function notYet(head, value, text) {
    V.done('', head);
-   return V.top('Each month', value || 'Not yet', '', true) + V.say('', head, 'Nothing here is a loan offer.');
+   return V.top('Each month', value || 'Not yet', '', true) + V.say('', head, text || 'Nothing here is a loan offer.');
  }
 
  /* Every term side by side, on one scale, so the interest a long loan adds is something you can see.
@@ -65,7 +68,10 @@
    var host = $('l-result');
    if (!host) return;
    var price = num('l-price');
-   var downNum = num('l-down'), down = downNum || 0;
+   var downNum = num('l-down');
+   // "20%" down is a share of the price, not $20.
+   if (downNum !== null && /%/.test(String($('l-down').value))) downNum = (price || 0) * downNum / 100;
+   var down = downNum || 0;
    var apr = num('l-rate');
    var termEl = $('l-term');
    var months = termEl ? parseInt(termEl.value, 10) : 60;
@@ -76,8 +82,9 @@
    if (typed('l-price') && !(price > 0)) bad = 'RV price has to be a number above zero';
    else if (typed('l-down') && !(downNum !== null && downNum >= 0)) bad = 'Down payment has to be a number, zero or higher';
    else if (typed('l-rate') && !(apr !== null && apr >= 0)) bad = 'APR has to be a number, zero or higher';
+   else if (apr > MAX_APR) bad = 'Check the rate';
    else if (!(price > 0) || apr === null) bad = 'Enter the price and a rate';
-   if (bad) { host.innerHTML = notYet(bad); if ($('l-terms')) $('l-terms').innerHTML = ''; return; }
+   if (bad) { host.innerHTML = notYet(bad, '', bad === 'Check the rate' ? 'Type it like 7.75. Enter ' + MAX_APR + ' percent or less.' : ''); if ($('l-terms')) $('l-terms').innerHTML = ''; return; }
 
    bars(price, down, apr, months);
    var x = plan(price, down, apr, months);

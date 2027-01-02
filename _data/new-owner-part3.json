@@ -52,7 +52,7 @@
         ],
         [
          "Every 3 months",
-         "Inspect and clean slide-out seals; clean the roof; flush the underside",
+         "Inspect and clean slide-out seals; clean the roof; flush the underside; sanitize the fresh water system if it is in use",
          "Owner or pro"
         ],
         [
@@ -67,7 +67,7 @@
         ],
         [
          "Annually",
-         "Wheel bearings, brake inspection, LPG pressure test, water heater flush and anode, sanitize the fresh water system, lubricate locks and hinges, full professional tire inspection",
+         "Wheel bearings, brake inspection, LPG pressure test, water heater flush and anode, lubricate locks and hinges, full professional tire inspection",
          "Pro"
         ]
        ],
@@ -311,7 +311,7 @@
        "items": [
         "<b>Pressure hold test.</b> Pressurise the system, switch the pump off at the panel, and see whether pressure holds for 15 minutes. If it holds, the pump's check valve is the suspect rather than the plumbing. A typical 12 volt pump cuts off between 45 and 55 psi.",
         "<b>Paper towel tracing.</b> Wrap a single layer of paper towel around the supply and drain lines under the sinks, around the toilet and by the water heater. The wet one points to the leak.",
-        "<b>Watch shore water pressure.</b> Aim for 40 to 50 psi and never go above 60, and use a real pressure regulator rather than a cheap restrictor.",
+        "<b>Watch shore water pressure.</b> Aim for 40 to 50 psi, and never above your RV maker's limit. Winnebago says 50. Use a real pressure regulator rather than a cheap restrictor.",
         "<b>Check the known spots.</b> Vinyl to PEX junctions in the wet bay, faucet supply connections, water heater lines, the pump and its check valve, and the low point drains.",
         "<b>Fix clamps correctly.</b> A standard screw hose clamp does not compress a PEX joint evenly. Use the right clamp for the fitting, such as a stainless ear clamp or a copper crimp ring, and use a braided flex hose between the pump and the pipe to absorb vibration."
        ]
@@ -410,7 +410,7 @@
         "Clean the roof and check the lap sealant for cracks and voids at each cleaning.",
         "Do not use petroleum based or silicone products on a rubber or TPO roof.",
         "Do not pressure wash an awning: a pressure washer can delaminate vinyl fabric and damage seams. Let it dry fully in the extended position before rolling it up.",
-        "On acrylic awning fabric, avoid bleach, which breaks down acrylic fibers over time, and avoid petroleum-based solvents."
+        "On awning fabric, use only the cleaning mix your awning maker gives, rinse it well and do not use solvents. See <a href=\"guides/rv-awning-cleaning\">awning cleaning</a>."
        ]
       },
       {
@@ -489,7 +489,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Braking.</b> More weight takes longer to stop, and a motorhome carries a lot of it. One thing that surprises new owners: the RV's service brakes are sized for the RV, not for whatever it is towing. The brakes are rated to operate at the gross vehicle weight rating (GVWR), not for the combined weight of RV and towed vehicle, and that figure is not the amount of weight the brakes alone can stop. That is why a towed vehicle needs its own supplemental braking system. The RV Industry Association puts the threshold at about 3,000 lb in most states."
+       "html": "<b>Braking.</b> More weight takes longer to stop, and a motorhome carries a lot of it. One thing that surprises new owners: the RV's service brakes are sized for the RV, not for whatever it is towing. The brakes are rated to operate at the gross vehicle weight rating (GVWR), not for the combined weight of RV and towed vehicle, and that figure is not the amount of weight the brakes alone can stop. That is why a towed vehicle needs its own supplemental braking system. Go by your chassis maker's limit: Ford says any towed vehicle over 1,500 lb loaded needs its own working brakes. State rules differ too, so check the states you will drive in."
       },
       {
        "kind": "p",
@@ -546,7 +546,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>The breakaway cable is a separate connection.</b> Attach the breakaway cable as its own connection, not hooked to the safety chains. The breakaway switch pulls a pin and applies the trailer's own battery powered brakes if the trailer separates, so it only works if the cable is pulled, which it will not be if it is tied to the chains. The switch only works if the cable is attached to the towing vehicle's frame, not the safety chains; if the cable were attached to the chain, pulling the chain would not pull the cable. The switch also needs a charged trailer battery. To test it, unplug the trailer connector from the tow vehicle first, or the test can damage the brake controller. Then pull the pin out of the switch by hand and try to pull the trailer. If you feel a significant drag force, the brakes are activated. Push the pin back in and plug in again afterward."
+       "html": "<b>The breakaway cable is a separate connection.</b> Attach the breakaway cable as its own connection, not hooked to the safety chains. The breakaway switch pulls a pin and applies the trailer's own battery powered brakes if the trailer separates, so it only works if the cable is pulled, which it will not be if it is tied to the chains. The switch only works if the cable is attached to the towing vehicle's frame, not the safety chains; if the cable were attached to the chain, pulling the chain would not pull the cable. The switch also needs a charged trailer battery. To test it, stay hitched with the tow vehicle in park and its brake on. Unplug the trailer connector from the tow vehicle first, or the test can damage the brake controller. Then pull the pin out of the switch by hand. With nobody near the wheels or the hitch, try to pull the trailer forward gently. If you feel a significant drag force, the brakes are activated. Park again, push the pin back in and plug in again before you drive."
       },
       {
        "kind": "p",

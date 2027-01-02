@@ -29,7 +29,7 @@
         "<b>Water next.</b> Connect the drinking-water hose through a pressure regulator, then open a cold tap inside and let it run to push the air out of the lines. Do not walk away from a tank that is filling.",
         "<b>Fill the water heater before it is switched on.</b> Set its winter bypass valves back to normal. <b>If the heater sat for two weeks or more, hydrogen gas can build up in it, and hydrogen is extremely flammable.</b> Keep smoke and open flame away from the tap. Open a hot tap until the flow is steady, with no spitting or sputtering, then let it run 5 to 10 minutes more before you use any electrical appliance on the hot water system. A tap can run through the bypass while the tank is dry, so with the heater off and cool, lift the relief valve lever and check that water comes out. Only then does the electric element or the burner get switched on.",
         "<b>Check the detectors.</b> The propane and carbon-monoxide alarms run on the 12-volt system, so they should be working off the house battery from the moment you arrive, not only once the RV is plugged in. Press each test button before you open the propane.",
-        "<b>Propane last.</b> Open the main valve slowly. If you smell gas, touch no switch, get everyone out, and shut the tank valve only if you safely can. Call for help from outside. The <a href=\"#propane-system\">propane section</a> covers the rest."
+        "<b>Propane last.</b> Open the main valve slowly. If you smell gas, get everyone out first, touch no switch or flame, and call 911 from a safe distance outside. Shut the tank valve only if you can reach it safely from outside. The <a href=\"#propane-system\">propane section</a> covers the rest."
        ]
       },
       {
@@ -104,7 +104,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>The protector is separate from the RV, and it sits in the middle.</b> A portable inline unit goes into the pedestal and the RV's cord goes into it, which is the arrangement to buy: a unit mounted behind the wall protects the outlet but not the cord, and the cord is what sits on the wet ground. What it is really doing is not absorbing lightning. It reads the pedestal's voltage and wiring and refuses to pass current when the ground is open, the neutral is open, the polarity is reversed, or the voltage is outside range. Those are the faults a campground pedestal actually develops, and none of them is visible by looking at it. Progressive Industries is one widely used maker of the portable kind. The <a href=\"#shore-power\">shore power section</a> below covers what each reading means."
+       "html": "<b>The protector is separate from the RV, and it sits in the middle.</b> A portable inline unit goes into the pedestal and the RV's cord goes into it, which is the arrangement to buy: a unit mounted behind the wall protects the outlet but not the cord, and the cord is what sits on the wet ground. Buy an EMS, not a plain surge protector, which only absorbs spikes. An EMS reads the pedestal's voltage and wiring and refuses to pass current when the ground is open, the neutral is open, the polarity is reversed, or the voltage is outside range. Those are the faults a campground pedestal actually develops, and none of them is visible by looking at it. Progressive Industries is one widely used maker of the portable kind. The <a href=\"#shore-power\">shore power section</a> below covers what each reading means."
       },
       {
        "kind": "p",
@@ -118,7 +118,7 @@
         "If you want a leak check before you start, crack the gray valve for a few seconds and close it again, so a bad fitting shows up as gray water rather than black. That is a check, not the dump: when you dump, black still goes first and gray follows it.",
         "Weight the elbow with a rock or a brick so the hose cannot kick loose. Most dump stations have a rock nearby for exactly this purpose.",
         "Dump black and close its valve. Then dump gray and close that one.",
-        "Precharge the empty tank so it does not start dry. After dumping, add 5 to 10 gallons of water and treatment chemical before using it again.",
+        "Precharge the empty tank so it does not start dry. After dumping, add about 5 gallons of water and the treatment chemical before using it again.",
         "Never rinse, set down or store the sewer hose near a fresh-water tap, and never let it touch the hose you drink from. Cross-contamination is the one mistake on this list that can make you ill rather than just cost you money."
        ]
       },
@@ -369,7 +369,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Always use a water pressure regulator on city water.</b> Aim for 40 to 50 psi and never go above 60. Fit it at the spigot, so it protects the hose too."
+       "html": "<b>Always use a water pressure regulator on city water.</b> Aim for 40 to 50 psi, and never above your RV maker's limit. Winnebago says 50. If you have a Truma Combi heater, its limit is 40.6. Fit it at the spigot, so it protects the hose too."
       },
       {
        "kind": "list",
@@ -399,10 +399,10 @@
       {
        "kind": "list",
        "items": [
-        "Put out any flame, and do not operate a switch, a light, an appliance or a phone that could spark.",
-        "Get everyone out of the RV immediately.",
-        "Shut the gas off at the tank only if you can do it safely.",
-        "Leave the area and call for help."
+        "Get everyone out of the RV first.",
+        "On the way, do not touch a switch, a light, an appliance, a flame or a phone that could spark.",
+        "Call 911 from a safe distance outside.",
+        "Shut the gas off at the tank only if you can do it safely from outside."
        ]
       },
       {
@@ -495,7 +495,7 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "A slide-out runs on 12-volt motors, so it wants a healthy battery or another source of 12-volt power while it moves. On a motorhome that usually means the engine running: the ignition key must be in the on or run position to operate the slideout rooms, and the park brake must be applied for the rooms to run. Keep the engine running while extending or retracting the slideout rooms so the engine alternator can provide maximum power for proper operation of the slideout mechanisms. Ample voltage can also come from attaching the RV to shore power or turning on the generator. On a trailer there is no engine, so the slide runs off the house battery. If it is low, plug in or charge it first."
+       "html": "A slide-out runs on 12-volt motors, so it wants a healthy battery or another source of 12-volt power while it moves. On a motorhome, set the park brake first. Then follow your own manual, because slide systems differ: Lippert's in-wall (Schwintek) system wants the ignition off, while its SlimRack system wants the engine or generator running, or the RV plugged in to shore power. Never run an engine in an enclosed space. On a trailer there is no engine, so the slide runs off the house battery. If it is low, plug in or charge it first."
       },
       {
        "kind": "p",

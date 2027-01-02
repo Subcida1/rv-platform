@@ -228,6 +228,24 @@ check('every table row links to the state it came from', (table.match(/href="htt
     /<b>Tennessee<\/b> at 1,500 lb gross/.test(out) && /One axle needs brakes/.test(out), out.slice(0, 300));
 })();
 
+/* Jan 1, 2027: a state with no entry used to vanish from the route, and the lowest line read as if it counted. */
+(function () {
+  const missing = DATA.coverage.missing[0];
+  if (!missing) return;
+  const name = DATA.allStates.find(p => p[0] === missing)[1];
+  const r = run('CA');
+  r.add.value = 'AL'; r.addBtn.fire('click');
+  r.add.value = missing; r.addBtn.fire('click');
+  r.add.value = 'LA'; r.addBtn.fire('click');
+  const out = r.routeResult.innerHTML;
+  check('a route keeps a row for a state with no entry', (out.match(/<tr><td>/g) || []).length === 3 && out.indexOf('<td>' + name + '</td><td colspan="2">Not covered yet') !== -1, out.slice(0, 400));
+  check('  and says it is not counted in the lowest line', out.indexOf('<b>' + name + '</b> is not counted here') !== -1);
+  check('  and its chip carries the name, not the code', r.chips.innerHTML.indexOf(name) !== -1);
+  const one = run('CA');
+  one.add.value = missing; one.addBtn.fire('click');
+  check('a route of that state alone is not an empty table', /Not covered yet/.test(one.routeResult.innerHTML));
+})();
+
 /* Dec 31, 2026: the safety check found rows that let a light RV trailer look exempt. */
 (function () {
   const r = run('CA');

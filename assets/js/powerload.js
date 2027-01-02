@@ -11,10 +11,12 @@
 
   The appliance figures come from Cummins' "common power
   requirements" chart and Ask The RV Engineer's amp-draw tables,
-  with starting watts where the source publishes them. Ask The RV
-  Engineer prints "Starting watts 2x!" on both air conditioner
-  rows, so AC_START_MULTIPLE is 2 and both air conditioner start
-  figures are running watts times it.
+  with starting watts where the source publishes them. An air
+  conditioner's start is the one the makers put higher: Onan's
+  HGLCA manual (A079E225) says "3-4 times" the running watts and
+  Coleman-Mach 2.5. Ask The RV Engineer's 2x was used until Jan 1,
+  2027. AC_START_MULTIPLE is 4, the careful end, and both air
+  conditioner start figures are running watts times it.
 
   The multiplier, the two air conditioner rows and the surge
   paragraph on tools/shore-power-load.html are ONE fact. If you
@@ -26,14 +28,15 @@
 
   var SERVICES = { 15: 1800, 20: 2400, 30: 3600, 50: 12000 };
 
-  // Ask The RV Engineer: "Starting watts 2x!" on both air
-  // conditioner rows. Both start figures below use this.
-  var AC_START_MULTIPLE = 2;
+  // Onan: "can draw 3-4 times" the running watts. Both start figures below use the top of that.
+  var AC_START_MULTIPLE = 4;
+  // An answer with less than this to spare at start-up is not green.
+  var MIN_SPARE = 300;
 
   // [label, runningW, startW, source note]
   var APPLIANCES = [
-    ['13,500 BTU air conditioner', 1250, 1250 * AC_START_MULTIPLE, 'Ask The RV Engineer: 1,250 W running, starting 2x'],
-    ['15,000 BTU air conditioner', 1500, 1500 * AC_START_MULTIPLE, 'Ask The RV Engineer: 1,500 W running, starting 2x'],
+    ['13,500 BTU air conditioner', 1250, 1250 * AC_START_MULTIPLE, 'Ask The RV Engineer: 1,250 W running. Onan: 3 to 4 times that to start'],
+    ['15,000 BTU air conditioner', 1500, 1500 * AC_START_MULTIPLE, 'Ask The RV Engineer: 1,500 W running. Onan: 3 to 4 times that to start'],
     ['Microwave', 1500, 0, 'Published charts: 1,100 to 2,000 W drawn from the outlet'],
     ['Coffee maker', 900, 0, 'Cummins: 900-1,200 W'],
     ['Electric water heater, 6 gal', 1400, 0, 'Ask The RV Engineer: 1,400 W on electric'],
@@ -128,6 +131,7 @@
     var budget = SERVICES[service] || 3600, s = sumChecked(indices);
     var run = s.run, headroom = budget - run, longRun = Math.round(budget * 0.8);
     var ac = indices.indexOf(0) > -1 || indices.indexOf(1) > -1;   // the two air conditioner rows
+    var acs = indices.filter(function (i) { return i < 2; }).length, alone = ac && indices.length === 1;
     var v = { budget: budget, run: run, start: s.start };
     if (!indices.length) {
       v.level = 'idle'; v.head = 'Nothing is on'; v.text = 'Tap what you want to run.';
@@ -145,19 +149,25 @@
       v.text = 'The total fits 12,000 W, but it is more than one 6,000 W leg carries, so it only works if ' +
         'these loads are split across both legs. Each air conditioner and big appliance is wired to one leg: ' +
         'if two big ones share a leg, that leg\'s breaker trips. The labels on your breaker panel show which is which.';
-    } else if (service == 50 && (s.start > LEG || run > LEG * 0.8)) {
+    } else if (service == 50 && !alone && (s.start > LEG - (ac ? MIN_SPARE : 0) || run > LEG * 0.8)) {
       // shortcut: the page cannot know the wiring, so it warns on the worst case (all on one leg).
       v.level = 'warn'; v.head = 'Depends which half';
       v.text = 'A 50-amp hookup is two halves of 6,000 W each. If these all sit on one half, ' +
-        (s.start > LEG ? 'starting them at once asks for ' + w(s.start) + ' W and can trip its breaker. Start them one at a time.' +
+        (s.start > LEG - (ac ? MIN_SPARE : 0) ? 'starting them at once can ask for ' + w(s.start) + ' W' + (s.start > LEG ? ' and can trip its breaker.' : ', which leaves almost nothing spare.') + ' Start them one at a time.' +
             (run > LEG * 0.8 ? ' Running, they are also over 80 percent of it, too much for hours at a time.' : '')
           : 'they are over 80 percent of it, too much for hours at a time.') +
         ' The labels on your breaker panel show which half is which.';
-    } else if (budget - s.start < 0) {
+    } else if (alone && service >= 30) {
+      /* One unit by itself on 30 amps is how most RVs with one air conditioner run, and Coleman-Mach puts each
+         unit on a 20 amp time delay breaker, so the surge alone does not turn this yellow. */
+      v.level = 'ok'; v.head = 'You are good';
+      v.text = w(headroom) + ' W to spare while it runs. To start, it can ask for up to ' + w(s.start) +
+        ' W for a few seconds (Onan says 3 to 4 times its running watts), so start it before you turn on anything else big.';
+    } else if (budget - s.start < (ac ? MIN_SPARE : 0)) {
       v.level = 'warn'; v.head = 'Careful at start-up';
-      v.text = (indices.length === 1 ? 'Running, this fits with ' + w(headroom) + ' W to spare, but its start-up surge asks for ' +
-        w(s.start) + ' W and the breaker can trip.' : 'Running, these fit with ' + w(headroom) + ' W to spare, but if they all start at once the surge asks for ' +
-        w(s.start) + ' W and the breaker can trip. Start them one at a time.') +
+      v.text = (indices.length === 1 ? 'Running, this fits with ' + w(headroom) + ' W to spare, but its start-up surge can reach ' +
+        w(s.start) + ' W and the breaker can trip.' : 'Running, these fit with ' + w(headroom) + ' W to spare, but if they all start at once the surge can reach ' +
+        w(s.start) + ' W and the breaker can trip. ' + (acs === 1 ? 'Start the air conditioner first, then the rest. It starts again each time it cycles, so leave it room.' : 'Start them one at a time.')) +
         (run > longRun ? ' Running, they are also over 80 percent of the hookup: for hours at a time, keep under about ' + w(longRun) + ' W.' : '');
     } else if (run > longRun) {
       v.level = 'warn'; v.head = 'Close to the limit';
@@ -166,9 +176,9 @@
         'about ' + w(longRun) + ' W, or the plug, cord and pedestal run hot.';
     } else {
       v.level = 'ok'; v.head = 'You are good';
-      // An air conditioner's 2x start is a typical figure (Onan says 3 to 4 times), so no promise about it.
+      // No promise about an air conditioner starting along with everything else.
       v.text = w(budget - s.start) + ' W to spare on typical figures' + (ac ? '' : ', even if everything starts at once') +
-        '.' + (service == 50 ? ' If it all sits on one ' + w(LEG) + ' W leg, that leg has ' + w(LEG - s.start) + ' W to spare.' : '') + (ac ? ' An older air conditioner can pull more when it starts.' : '');
+        '.' + (service == 50 ? ' If it all sits on one ' + w(LEG) + ' W leg, that leg has ' + w(LEG - s.start) + ' W to spare.' : '') + (ac ? ' Start the air conditioner first.' : '');
     }
     // The hookup is only the first breaker: countertop outlets inside the RV often share one.
     if (v.level !== 'idle' && v.level !== 'bad' && indices.filter(function (i) { return APPLIANCES[i][1] >= 900; }).length > 1) {
@@ -211,7 +221,7 @@
         var a = APPLIANCES[i];
         return '<button type="button" class="sp-app" data-app="' + i + '" id="e-a' + i + '" aria-pressed="' + (state.on.indexOf(i) > -1) + '">' +
           '<svg viewBox="0 0 60 56" aria-hidden="true">' + ICONS[LOOKS[i][0]] + '</svg><b>' + esc(a[0]) + '</b><small>' + w(a[1]) + ' W' +
-          (a[2] ? ', starts near ' + w(a[2]) : '') + '</small></button>';
+          (a[2] ? ', start up to ' + w(a[2]) : '') + '</small></button>';
       }).join('') + '</div>';
     }).join('');
 

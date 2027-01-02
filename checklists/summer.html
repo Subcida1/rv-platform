@@ -87,6 +87,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step><label><input type="checkbox" data-id="covers"> <span>Cover windows, skylights and unused roof vents, but never the fridge or plumbing vents. Cook outside when you can</span></label></div>
 </section>
 <section data-group><h2>Fridge and food</h2>
+<div data-step><label><input type="checkbox" data-id="fridgerecall"> <span>If the fridge runs on propane, check its model and serial number for a recall before you start it. Some recalled fridges can start a fire. Leave it off if a recall was not repaired, if you cannot tell, or if it has yellow stains or an ammonia smell</span></label><a class="link" href="guides/rv-refrigerator-not-cooling">Fridge recalls →</a></div>
 <div data-step><label><input type="checkbox" data-id="precool"> <span>Cool the fridge a day before loading it</span></label><a class="link" href="guides/food-storage">Food storage →</a></div>
 <div data-step data-when="absorption"><label><input type="checkbox" data-id="absorb"> <span>Keep the fridge level and its outside vents clear</span></label><a class="link" href="guides/rv-fridge-leveling">Fridge leveling →</a></div>
 <div data-step data-when="compressor"><label><input type="checkbox" data-id="comp"> <span>Off grid, watch how much battery the fridge uses</span></label><a class="link" href="tools/battery-runtime">Battery runtime →</a></div>
@@ -128,13 +129,19 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </ul>
 <h2>What you need</h2>
 <ul>
-<li><b>Surge protector or EMS.</b> Low campground voltage is common on hot days.</li>
+<li><b>Surge protector or EMS.</b> Only an EMS cuts off low voltage, which is common on hot days.</li>
 <li><b>Window and vent shades.</b> Cuts heat before the AC has to.</li>
 <li data-when="absorption"><b>Fridge vent fan.</b> Helps a propane or two-way fridge in heat.</li>
 <li data-when="road"><b>Tire pressure gauge or TPMS.</b> Heat is hard on tires.</li>
 <li data-when="pets"><b>Temperature monitor.</b> One that alerts your phone.</li>
 </ul>
 <p>Wherever your owner's manual gives a different step, use that step instead. Also see the <a href="checklists/monthly">monthly</a> and <a href="checklists/quarterly">quarterly</a> checklists. AC still not keeping up? <a href="/directory/">Find an RV technician</a>.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a class="link" href="https://static.nhtsa.gov/odi/rcl/2010/RCONL-10V584-0123.pdf" target="_blank" rel="noopener">Gulf Stream recall letter 10V584, on file with NHTSA, Norcold 1200 series fridges</a>: a recalled fridge stays off until it is repaired</li>
+<li><a class="link" href="https://static.nhtsa.gov/odi/rcl/2008/RCONL-08V325-6202.pdf" target="_blank" rel="noopener">Keystone recall letter 08V325, on file with NHTSA, Dometic fridges</a>: never on propane before the repair, and off at once with yellow residue or an ammonia smell</li>
+<li><a class="link" href="https://www.thetford.com/us/recall-information/" target="_blank" rel="noopener">Norcold, recall information</a>: the recalled models and how to check yours</li>
+</ul>
  </div>
  </div>
 </main>
@@ -145,7 +152,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/js/rvpics.js?v=b9cdd64d"></script>
 <script src="assets/js/rvdefaults.js?v=72ee1a16"></script>
-<script src="assets/js/rvgear.js?v=ed529231"></script>
+<script src="assets/js/rvgear.js?v=b0555758"></script>
 <script src="assets/js/checklist.js?v=6b331ea4"></script>
 </body>
 </html>
