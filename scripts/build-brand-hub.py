@@ -59,6 +59,18 @@ ORDINARY = {"Acclaim", "Alta", "Beyond", "Encore", "Euro", "Force", "Fury", "Imp
 # on the manual site under Forest River, so the brand field cannot be used.
 PALOMINO = ("Backpack", "PaloMini", "Puma", "Real-Lite", "Revolve", "Rogue", "SolAire")
 WARNINGS = (("do_not_drive", "Do not drive it"), ("fire_risk_when_parked", "Fire risk while parked: keep it outside and away from buildings"))
+# What an owner must do until the repair, in the recall's own words. A maker can give this
+# advice without the federal "do not drive" flag. Broad on purpose: a line shown in error costs
+# a second, and one left folded away can hurt someone. Tested by scripts/test-brand-hub.py.
+STOP_USE = re.compile(
+    r"\b(?:do not|don't|not to|should not|must not|never|stop|avoid|refrain from|discontinue|cease)"
+    r"(?:\W+\w+){0,3}?\W+(?:us(?:e|ing)|driv(?:e|ing)|tow(?:ing)?|operat(?:e|ing)|light(?:ing)?|"
+    r"connect(?:ing)?|plug(?:ging)?|charg(?:e|ing)|occupy(?:ing)?|sleep(?:ing)?|travel(?:ing)?|"
+    r"park(?:ing)?|rid(?:e|ing)|turn(?:ing)?|open(?:ing)?|fill(?:ing)?|run(?:ning)?)\b", re.I)
+TOLD = re.compile(
+    r"\b(?:owners?|drivers?|customers?|consumers?|occupants?)\b.*?\b(?:advised|urged|instructed|warned|told|asked|should|must)\b"
+    r"(?!\W+(?:to\W+)?(?:contact|call|visit|schedule|take|bring|return)\b)", re.I)
+PARK = re.compile(r"^(?!(?:dealers?|forest river) will\b).*\b(?:park|keep|store|leave)\b.*\b(?:outside|outdoors|away from|unplugged|disconnected)\b", re.I)
 HOTLINES = {"888-327-4236", "800-424-9153"}
 DANGERS = {"Fire": "Fire or gas explosion", "Crash": "Crash",
            "Fall or hit": "Falls and other injuries", "Bad air": "Sewer gas or carbon monoxide",
@@ -74,6 +86,21 @@ def danger(consequence):
         if any(w in c for w in words):
             return name
     return "Fall or hit"
+
+
+def stop_advice(text):
+    """The sentences that tell an owner to stop using something, or what to do until the repair."""
+    return [s for s in re.split(r"(?<=[.!?])\s+", text.strip())
+            if STOP_USE.search(s) or TOLD.search(s) or PARK.search(s)]
+
+
+def advice(r):
+    """Lines that must show on a closed recall card."""
+    return r.get("warn", []) + stop_advice(r["fix"])
+
+
+def advice_first(data, ids):
+    return sorted(ids, key=lambda i: not advice(data["recalls"][i]))
 
 
 def forms(name):
@@ -169,7 +196,7 @@ def refresh(path):
         action = x["corrective_action"].strip()
         fix = re.split(r"(?:Interim )?Owner notification|Owners may|Interim", action)[0].strip()
         # the cut drops mailing details; keep everything if it would drop advice too
-        if not fix or re.search(r"(?i)\bdo not\b|\bnot to\b|\badvised\b|\bstop\b|\bshould\b", action[len(fix):]):
+        if not fix or re.search(r"(?i)\bdo not\b|\bnot to\b|\badvised\b|\bstop\b|\bshould\b", action[len(fix):]) or stop_advice(action[len(fix):]):
             fix = action
         warn = [label for field, label in WARNINGS if str(x.get(field, "")).lower() == "yes"]
         recalls[x["nhtsa_id"]] = {
@@ -272,7 +299,7 @@ def recall(data, rid):
             '</div></details>').format(
                 id=rid, ic=hazard(r["danger"]), title=esc(plain(data["titles"].get(rid, r["subject"]))),
                 date=day(r["date"]), count="{:,} RVs".format(r["count"]) if r["count"] else "number of RVs not given",
-                warn="".join('<b class="bh-small bh-warn">%s</b>' % esc(w) for w in r.get("warn", [])), which=esc(plain(which)),
+                warn="".join('<b class="bh-small bh-warn">%s</b>' % esc(plain(w)) for w in advice(r)), which=esc(plain(which)),
                 risk=esc(plain(r["risk"])), fix=esc(plain(r["fix"])), call=call)
 
 
@@ -308,7 +335,8 @@ def specs_section(company):
 
 def page(data):
     recalls = data["recalls"]
-    latest = list(recalls)[:10]
+    latest = advice_first(data, list(recalls)[:10])
+    open_now = max(3, sum(bool(advice(recalls[i])) for i in latest))
     tally = Counter(r["danger"] for r in recalls.values()).most_common()
     total = len(recalls)
     since = min(m["y"][:4] for m in data["models"])
@@ -332,11 +360,12 @@ def page(data):
             % (esc(m["u"]), esc(m["n"]), years(m["y"])) for m in items)
         groups.append('<details data-type="%s"><summary>%s <span class="bh-small">%d models</span></summary>'
                       '<ul class="bh-models">%s</ul></details>' % (key, label, len(items), links))
-    # three recalls show, the rest fold, so the list does not bury what follows it
-    ten = "".join(recall(data, i) for i in latest[:3])
-    if latest[3:]:
+    # three recalls show, the rest fold, so the list does not bury what follows it. Ones with
+    # advice to follow until the repair come first and never fold.
+    ten = "".join(recall(data, i) for i in latest[:open_now])
+    if latest[open_now:]:
         ten += '<details class="bh-more"><summary>Show %d more</summary>%s</details>' % (
-            len(latest[3:]), "".join(recall(data, i) for i in latest[3:]))
+            len(latest[open_now:]), "".join(recall(data, i) for i in latest[open_now:]))
     bars = "".join(
         '<div class="bh-bar">%s<div><span>%s<b>%d</b></span><i style="width:%d%%"></i></div></div>'
         % (hazard(k), DANGERS[k], n, round(n * 100 / tally[0][1])) for k, n in tally)

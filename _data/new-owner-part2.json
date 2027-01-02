@@ -268,12 +268,12 @@
       },
       {
        "kind": "p",
-       "html": "<b>Sanitize once a year and after storage.</b>"
+       "html": "<b>Sanitize when the RV is new, after storage, and about every three months of use.</b>"
       },
       {
        "kind": "steps",
        "items": [
-        "Take out the water filter. Check your manual first: some water heaters must be bypassed for this.",
+        "Take out the water filter. Check your manual first: some water heaters must be bypassed for this. Never let bleach into a Truma Combi or sit in an Aqua-Hot.",
         "For every 15 gallons of tank, mix <b>1/4 cup</b> of plain 5% to 6% household bleach into a gallon of water. A stronger jug needs less.",
         "Pour it in, fill the tank, and run every tap, hot and cold, until you smell bleach.",
         "Wait at least four hours. Drain, then flush until the smell is gone."
@@ -306,7 +306,7 @@
       },
       {
        "kind": "p",
-       "html": "<b>Always use a water pressure regulator on city water.</b> Aim for 40 to 50 psi and never go above 60. Fit it at the spigot, so it protects the hose too."
+       "html": "<b>Always use a water pressure regulator on city water.</b> Aim for 40 to 50 psi, and never above your RV maker's limit. Winnebago says 50. If you have a Truma Combi heater, its limit is 40.6. Fit it at the spigot, so it protects the hose too."
       },
       {
        "kind": "p",

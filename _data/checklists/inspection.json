@@ -389,7 +389,7 @@
    "steps": [
     {
      "id": "smell",
-     "text": "Smell for mold, sewage and propane. If you smell propane, get out first, touch no switches or flames, shut the tank valve only if you safely can, and call 911 from outside"
+     "text": "Smell for mold, sewage and propane. If you smell propane, get out first, touch no switches or flames, and call 911 from outside. Shut the tank valve only if you can reach it safely from outside. Stay out until it is checked"
     },
     {
      "id": "floor",
@@ -610,7 +610,7 @@
     },
     {
      "id": "leak",
-     "text": "Get a propane leak test from a qualified technician or your inspector. Light nothing until it passes. If you smell propane, get out and stay out",
+     "text": "Get a propane leak test from a qualified technician or your inspector. Light nothing until it passes. If you smell propane, get out first, touch no switches or flames, and call 911 from outside. Stay out until it is checked",
      "when": [
       "propane"
      ],

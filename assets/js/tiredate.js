@@ -40,16 +40,27 @@
     return WEEK_WORDS[n] || ('week ' + n);
   }
 
+  /* The digits that can be a date: the last group only. Jan 1, 2027: a plant code such as U2LL used to
+     lend its digit to a three-digit 1990s date, so "U2LL LMLR 424" read as week 24 of 2024, in green.
+     A date typed in two halves ("35 11") still counts. */
+  function dateDigits(raw) {
+    var text = String(raw == null ? '' : raw).trim();
+    var halves = /(?:^|[^\da-z])(\d\d)[^\da-z]+(\d\d)[^\da-z]*$/i.exec(text);
+    if (halves) return halves[1] + halves[2];
+    /* "35/2023" has the year written in full. Its last four digits are the year, not a date, so every digit
+       goes back and the page asks for the code as it is on the tire. */
+    var fullYear = /(?:^|[^\da-z])(\d{1,2})[^\da-z]+((?:19|20)\d\d)[^\da-z]*$/i.exec(text);
+    if (fullYear) return fullYear[1] + fullYear[2];
+    var last = /(\d+)[^\da-z]*$/i.exec(text);
+    return last ? last[1] : '';
+  }
+
   /* Decode four digits into a week and a year. Returns null when the input cannot be
    * four digits, because the honest answer to bad input is to say so. The raw string is
    * kept intact first: "0308" must never pass through parseInt or Number, or the leading
    * zero is lost and it looks like a three-digit pre-2000 code. */
   function decode(raw) {
-    var text = String(raw == null ? '' : raw).trim();
-    /* A whole code copied off the sidewall starts DOT, and its plant code can hold digits:
-       the date is the four digits at the very end. */
-    var whole = /^DOT\b.*?(\d{4})$/i.exec(text);
-    var s = whole ? whole[1] : text.replace(/\D/g, '');
+    var s = dateDigits(raw);
     if (s.length !== 4) return null;
     var week = parseInt(s.slice(0, 2), 10);
     var yy = parseInt(s.slice(2, 4), 10);
@@ -160,10 +171,11 @@
     if (wall) wall.innerHTML = V.sidewall('dot-arc', 'DOT&#160;U2LL&#160;LMLR&#160;<tspan class="yl">' + (digits.slice(0, 2) || 'WW') + '</tspan><tspan class="bl">' + (digits.slice(2) || 'YY') + '</tspan>');
 
     if (r.state !== 'ok') {
-      var typed = String(raw == null ? '' : raw).replace(/\D/g, ''), msg, more = '';
+      var typed = dateDigits(raw), msg, more = '';
       if (r.state === 'future') { msg = 'That reads as ' + r.year + ', which has not happened yet'; more = 'Check the four digits.'; }
       else if (typed.length === 0) { msg = 'Type the last four digits'; more = 'The age appears here as you type.'; }
       else if (typed.length < 4) { msg = 'Four digits needed'; more = 'Only three on the tire? It was made before 2000. Replace it before you drive on it.'; }
+      else if (typed.length > 4) { msg = 'Type only the last four digits'; more = 'They are the last group on the code.'; }
       else { msg = 'That does not read as a date code'; more = 'The first two digits are the week, 01 to 53. The last two are the year.'; }
       host.innerHTML = V.top('Tire age', 'Not yet', '', true) + V.say('', msg, more) + ageBar(null);
       if (read) read.innerHTML = '';

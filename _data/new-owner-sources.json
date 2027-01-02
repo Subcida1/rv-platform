@@ -62,9 +62,9 @@
    "provenance": "fetch-confirmed"
   },
   {
-   "label": "RV Industry Association",
-   "url": "https://www.rvia.org/system/files/media/file/Trailer%20Brake%20Requirements.pdf",
-   "provenance": "fetch-confirmed"
+   "label": "Ford, 2021 motorhome chassis owner's manual (separate brakes on towed vehicles over 1,500 pounds)",
+   "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Motorhome-Owners-Manual-version-1_om_EN-US_11_2020.pdf",
+   "provenance": "seen-in-search"
   },
   {
    "label": "RV Technician Library",
@@ -1366,6 +1366,51 @@
    "label": "Ready.gov, floods",
    "url": "https://www.ready.gov/floods",
    "provenance": "fetched 2026-12-31"
+  },
+  {
+   "label": "Lippert in-wall slide-out owner's manual (ignition off)",
+   "url": "https://lci-support-doc.s3.amazonaws.com/manuals/slideouts/in-wall/ccd-0001602.pdf",
+   "provenance": "fetched 2027-01-01"
+  },
+  {
+   "label": "Lippert SlimRack slide-out owner's manual (engine, generator or shore power)",
+   "url": "https://lci-support-doc.s3.amazonaws.com/manuals/slideouts/ccd-0001459.pdf",
+   "provenance": "fetched 2027-01-01"
+  },
+  {
+   "label": "Winnebago Solis operator manual, 2026 (50 psi water pressure)",
+   "url": "https://www.winnebago.com/Files/Files/Winnebago/Resources/OperatorManuals/Operator%202026/26Solis_Pocket-2601251020.pdf",
+   "provenance": "fetched 2027-01-01"
+  },
+  {
+   "label": "Truma Combi operating instructions (water pressure limit, no chlorine)",
+   "url": "https://forestriverinc.com/files/Component-Manuals/Appliance/Truma%20-%20Water%20Heater%20Model%20Combi%20Operating%20Instructions.pdf",
+   "provenance": "fetched 2027-01-01"
+  },
+  {
+   "label": "Dometic 8700 awning manual (fabric cleaning)",
+   "url": "https://media.dometic.com/externalassets/dometic-8700-awning-_114820.pdf",
+   "provenance": "fetched 2027-01-01"
+  },
+  {
+   "label": "Sunbrella, cleaning shade fabrics",
+   "url": "https://www.sunbrella.com/clean-sunbrella-shade-fabrics",
+   "provenance": "fetched 2027-01-01"
+  },
+  {
+   "label": "CDC, how to clean up after rodents",
+   "url": "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html",
+   "provenance": "fetched 2027-01-01"
+  },
+  {
+   "label": "Propane Education &amp; Research Council, safety guide for propane users",
+   "url": "https://propane.com/safety/safety-guide-for-propane-users/",
+   "provenance": "fetched 2027-01-01"
+  },
+  {
+   "label": "NFPA, educational messages desk reference",
+   "url": "https://www.nfpa.org/-/media/project/storefront/catalog/files/home-fire-safety/emac/educationalmessagesdeskreference.pdf",
+   "provenance": "fetched 2027-01-01"
   }
  ]
 }

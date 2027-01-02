@@ -93,5 +93,28 @@ if (jsRef) {
   }
 }
 
+/* 5. TWO GAPS IN THE LIVE ENGINE ARE WARNED ABOUT ON THE PAGE. This runs the bundle's own arithmetic.
+   If the warning goes while a gap is still there, readers get a green answer that is wrong. If a new
+   bundle closes a gap, this fails too: take that line out of the page's "Before you start" box. */
+if (jsRef) {
+  const src = fs.readFileSync(path.join(ROOT, jsRef[1].replace(/^\//, '')), 'utf8');
+  const ratings = /[\w$]+=8\.34,[\w$]+=[\w$]+,[\w$]+=\{tt:\{tonguePct/.exec(src);
+  const engine = /function ([\w$]+)\([\w$]+\)\{const [\w$]+=[^;]{0,400}?"motorhome":"truck"/.exec(src);
+  const end = engine ? src.indexOf('}var ', src.indexOf('totalNote:', src.indexOf('fixFirst:', src.indexOf('return{...', engine.index)))) : -1;
+  check('the engine can be read out of the bundle', !!(ratings && engine && end > 0));
+  if (ratings && engine && end > 0) {
+    const run = new Function('var ' + src.slice(ratings.index, end + 1) + ';return ' + engine[1])();
+    const box = (/id="before-you-start">([\s\S]*?)<\/div>/.exec(page) || ['', ''])[1];
+    const base = { towRating: 5000, payloadCap: 4500, curb: 21500, truckGVWR: 26000, gcwr: 33000, uvw: 3500, gvwr: 5300,
+      uvwSource: 'sticker', propaneLb: 0, tongueMeasured: 0, freshGal: 0, grayFull: false, grayGal: 0, blackFull: false,
+      blackGal: 0, cargoTrailer: 0, passengers: 1800, type: 'ma', mhTowed: 'flat', axles: 2, axleRating: 0 };
+    const waterMissing = run({ ...base, freshGal: 100 }).truckGross === run(base).truckGross;
+    const sizeMissing = run({ ...base, grayFull: true }).enough === true;
+    check('a motorhome\'s own water: gap and warning match', waterMissing === /People and gear: 8\.34 pounds a gallon/.test(box), 'gap=' + waterMissing);
+    check('a full tank with no size: gap and warning match', sizeMissing === /counts as zero/.test(box), 'gap=' + sizeMissing);
+    check('the warning comes before the calculator', page.indexOf('id="before-you-start"') < page.indexOf('id="towsafe-app"'));
+  }
+}
+
 console.log(failed ? '\n' + failed + ' failure(s)' : '\nweight calculator: all checks passed');
 process.exit(failed ? 1 : 0);

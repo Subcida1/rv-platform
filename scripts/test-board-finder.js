@@ -201,6 +201,10 @@ if (fs.existsSync(PAGE)) {
   const h = T.render({ step: 'found', matches: r.matches, query: '619360' });
   check('  and the answer prints the jumper position', /Set its jumper to 621269/.test(h));
   check('  with the refrigerator warnings', /ammonia/.test(h));
+  /* Jan 1, 2027: Dinosaur's chart and its board sheet disagree on this one, so no jumper is given as the answer. */
+  const two = T.render({ step: 'found', matches: T.find('619361').matches, query: '619361' });
+  check('619361 is told to call Dinosaur, and no jumper is set for it', /Call Dinosaur before you set the jumper or turn on the gas/.test(two) && !/Set its jumper to/.test(two) && /621270/.test(two) && /621267/.test(two));
+  check('  and its neighbor still gets its jumper', /Set its jumper to 621267/.test(T.render({ step: 'found', matches: T.find('619353').matches, query: '619353' })));
   check('a maker name in the search does not break it',
         T.find('Dometic RM 2652').matches.length === T.find('RM 2652').matches.length
         && T.find('Norcold 619360').matches.length === r.matches.length);

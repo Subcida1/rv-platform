@@ -284,12 +284,16 @@
    /* An RV type the reader never picked says nothing about their own figure. */
    syncAux(type, V.isExample('f-type') && own > 0 ? null : range, own, own !== null && own > 0);
 
+   /* A typed MPG or tank size that is not above zero is named. It used to be dropped for the typical range
+      without a word. */
+   if (typed('f-mpg') && !(own > 0)) { host.innerHTML = notYet('Miles per gallon has to be a number above zero', 'Or clear the box to use the typical range.'); return; }
+   if (typed('f-tank') && !(tank > 0)) { host.innerHTML = notYet('Fuel tank size has to be a number above zero', 'Or clear the box to leave out the fuel stops.'); return; }
+
    var r = calc(miles, price, own, type, tank);
    if (!r.ok) {
      if (r.reason === 'bounds') host.innerHTML = notYet('Check the miles per gallon', 'Enter a number between ' + MPG_MIN + ' and ' + MPG_MAX + '.');
      else if (r.reason === 'tank_bounds') host.innerHTML = notYet('Check the fuel tank size', 'Enter gallons between ' + TANK_MIN + ' and ' + TANK_MAX + '.');
-     else if (r.reason === 'mpg') host.innerHTML = typed('f-mpg') ? notYet('Miles per gallon has to be a number above zero')
-       : notYet('Pick what you are driving', 'Or type your own miles per gallon.');
+     else if (r.reason === 'mpg') host.innerHTML = notYet('Pick what you are driving', 'Or type your own miles per gallon.');
      /* A typed entry that cannot be used is named; otherwise name what is absent. */
      else if (typed('f-distance') && !(miles > 0)) host.innerHTML = notYet('Miles has to be a number above zero');
      else if (typed('f-price') && !(price > 0)) host.innerHTML = notYet('Fuel price has to be a number above zero');

@@ -7,7 +7,7 @@
   "Full spring guide"
  ],
  "warn": [
-  "Look for damage and have the propane leak tested before you light anything. If you smell propane, get out first, touch no switches or flames, shut the tank valve only if you safely can, and call 911 from outside.",
+  "Look for damage and have the propane leak tested before you light anything. If you smell propane, get out first, touch no switches or flames, and call 911 from outside. Shut the tank valve only if you can reach it safely from outside. Stay out until it is checked.",
   "If a carbon monoxide alarm sounds, get everyone outside and call 911."
  ],
  "after": "Full detail is in <a href=\"guides/de-winterize-rv\">how to de-winterize an RV</a>. Heading out? Read <a href=\"guides/rv-trip-planner\">the trip planner</a>. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
@@ -389,10 +389,18 @@
     },
     {
      "id": "wh",
-     "text": "Turn on the water heater only once it is full",
+     "text": "Turn on the water heater only once it is full. A tap can run while the tank is empty, so with the heater off and cool, lift the relief valve lever and check that water comes out",
      "link": [
       "guides/rv-water-heater-not-heating",
       "Not heating"
+     ]
+    },
+    {
+     "id": "fridgerecall",
+     "text": "If the fridge runs on propane, check its model and serial number for a recall before you start it. Some recalled fridges can start a fire. Leave it off if a recall was not repaired, if you cannot tell, or if it has yellow stains or an ammonia smell",
+     "link": [
+      "guides/rv-refrigerator-not-cooling",
+      "Fridge recalls"
      ]
     },
     {
@@ -524,7 +532,7 @@
    "steps": [
     {
      "id": "age",
-     "text": "Read every tire date code, spare included. Goodyear says replace at six years",
+     "text": "Read every tire date code, spare included. Goodyear says replace at six years, Carlisle at five for its trailer tires",
      "link": [
       "tools/tire-date-code",
       "Decode the date"
@@ -604,14 +612,14 @@
     },
     {
      "id": "carlights",
-     "text": "Check the tow hitch and the towed car's lights",
+     "text": "Check the tow hitch, and the towed car's lights and brake",
      "when": [
       "towcar"
      ]
     },
     {
      "id": "brakes",
-     "text": "Electric trailer brakes: unplug the trailer cord from the tow vehicle, pull the breakaway pin and check the brakes hold against a gentle pull. Refit the pin, plug back in, then test the brakes at walking pace",
+     "text": "Electric trailer brakes, hitched, wheel chocks out, with the tow vehicle in park: unplug the trailer cord from the tow vehicle and pull the breakaway pin. With nobody near the wheels or hitch, release the tow vehicle's brake and ease forward gently: the trailer brakes should hold. Park again. Put the pin back, plug back in, then test the brakes at walking pace",
      "link": [
       "guides/trailer-brakes-required",
       "Brake rules"
@@ -674,5 +682,22 @@
     }
    ]
   }
+ ],
+ "sources": [
+  [
+   "https://static.nhtsa.gov/odi/rcl/2010/RCONL-10V584-0123.pdf",
+   "Gulf Stream recall letter 10V584, on file with NHTSA, Norcold 1200 series fridges",
+   "a recalled fridge stays off until it is repaired"
+  ],
+  [
+   "https://static.nhtsa.gov/odi/rcl/2008/RCONL-08V325-6202.pdf",
+   "Keystone recall letter 08V325, on file with NHTSA, Dometic fridges",
+   "never on propane before the repair, and off at once with yellow residue or an ammonia smell"
+  ],
+  [
+   "https://www.thetford.com/us/recall-information/",
+   "Norcold, recall information",
+   "the recalled models and how to check yours"
+  ]
  ]
 }
