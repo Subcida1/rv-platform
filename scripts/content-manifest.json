@@ -809,7 +809,7 @@
     "claims": []
   },
   "guides/rv-heating-off-grid.html": {
-    "hash": "455be6679cd29a1c",
+    "hash": "06a2243b333c5678",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -913,7 +913,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-pre-trip-walkaround.html": {
-    "hash": "befc1a15b2a466ee",
+    "hash": "0d51827d19294016",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -925,7 +925,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-detector-beeping.html": {
-    "hash": "abbc3c39b0d00e6c",
+    "hash": "ff33d5e474f09e83",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -957,7 +957,7 @@
     "claims": []
   },
   "guides/rv-propane-tank-wont-fill.html": {
-    "hash": "967016f6cc851064",
+    "hash": "f49b7e6a58c44901",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -969,7 +969,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-refrigerator-not-cooling.html": {
-    "hash": "32ca3b2e6e3ba902",
+    "hash": "f65807710a3ad678",
     "status": "unverified",
     "verified_by": "Fresh Claude Sonnet 5.6 review 2026-12-25 of the guide second read, changed lines only, all findings fixed and rechecked PASS 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
@@ -999,7 +999,7 @@
     "claims": "39cbfa3d61716c6a"
   },
   "guides/rv-sewer-smell.html": {
-    "hash": "b63811fb48815ad5",
+    "hash": "9530fc5740064f9b",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1011,7 +1011,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-skirting.html": {
-    "hash": "ac4ecb7a1a68d46d",
+    "hash": "d285db6379811db3",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1153,7 +1153,7 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-two-appliances-stopped.html": {
-    "hash": "5336b8c5d5962e77",
+    "hash": "55bba22365ac55a7",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1411,7 +1411,7 @@
     "claims": []
   },
   "manuals/start-here.html": {
-    "hash": "c20d24407a15d979",
+    "hash": "c585d50d4404a794",
     "status": "unverified",
     "verified_by": "CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed. 2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review.",
     "verified_at": null,

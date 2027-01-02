@@ -29,7 +29,7 @@
         "<b>Water next.</b> Connect the drinking-water hose through a pressure regulator, then open a cold tap inside and let it run to push the air out of the lines. Do not walk away from a tank that is filling.",
         "<b>Fill the water heater before it is switched on.</b> Set its winter bypass valves back to normal. <b>If the heater sat for two weeks or more, hydrogen gas can build up in it, and hydrogen is extremely flammable.</b> Keep smoke and open flame away from the tap. Open a hot tap until the flow is steady, with no spitting or sputtering, then let it run 5 to 10 minutes more before you use any electrical appliance on the hot water system. A tap can run through the bypass while the tank is dry, so with the heater off and cool, lift the relief valve lever and check that water comes out. Only then does the electric element or the burner get switched on.",
         "<b>Check the detectors.</b> The propane and carbon-monoxide alarms run on the 12-volt system, so they should be working off the house battery from the moment you arrive, not only once the RV is plugged in. Press each test button before you open the propane.",
-        "<b>Propane last.</b> Open the main valve slowly. If you smell gas, touch no switch, get everyone out, and shut the tank valve only if you safely can. Call for help from outside. The <a href=\"#propane-system\">propane section</a> covers the rest."
+        "<b>Propane last.</b> Open the main valve slowly. If you smell gas, get everyone out first, touch no switch or flame, and call 911 from a safe distance outside. Shut the tank valve only if you can reach it safely from outside. The <a href=\"#propane-system\">propane section</a> covers the rest."
        ]
       },
       {
@@ -399,10 +399,10 @@
       {
        "kind": "list",
        "items": [
-        "Put out any flame, and do not operate a switch, a light, an appliance or a phone that could spark.",
-        "Get everyone out of the RV immediately.",
-        "Shut the gas off at the tank only if you can do it safely.",
-        "Leave the area and call for help."
+        "Get everyone out of the RV first.",
+        "On the way, do not touch a switch, a light, an appliance, a flame or a phone that could spark.",
+        "Call 911 from a safe distance outside.",
+        "Shut the gas off at the tank only if you can do it safely from outside."
        ]
       },
       {
