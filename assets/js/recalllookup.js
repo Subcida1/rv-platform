@@ -106,7 +106,7 @@
   ];
 
   var CAVEAT = {
-    modelIsNotVin: 'A recall covers certain VINs. Only a VIN check can say if yours is one. Treat this as a screen, not as a clearance.',
+    modelIsNotVin: 'Recalls apply to certain VINs only, so check your VIN to know if yours is included.',
     motorhome: 'Your VIN belongs to the chassis, so these are the chassis maker\u2019s recalls. The coach, the house part, is filed separately under the RV maker.'
   };
 
@@ -282,6 +282,42 @@
     return { year: year, maker: null, make: words[0] || '', model: words.slice(1).join(' ') };
   }
 
+  /* The names that fit what is typed so far, from [make, model] rows. Every typed word must start a
+     word of the name, or the whole model name must already be typed, so a floorplan number after
+     it ("Passport 2890 RL") still finds Passport. Longest full match first. */
+  function matchModels(text, rows) {
+    var typed = String(text || '').toUpperCase().split(/\s+/).map(norm)
+      .filter(function (w) { return w && !/^(19|20)\d\d$/.test(w) && w !== 'RV'; });
+    if (!typed.length) return [];
+    var line = ' ' + typed.join(' ') + ' ';
+    function words(s) { return s.toUpperCase().split(/\s+/).map(norm).filter(Boolean); }
+    var out = [];
+    (rows || []).forEach(function (r) {
+      var model = words(r[1]), all = words(r[0]).concat(model);
+      var whole = line.indexOf(' ' + model.join(' ') + ' ') !== -1
+        && (typed.indexOf(words(r[0])[0]) !== -1 || model.join('').length > 3);
+      var starts = typed.every(function (t) {
+        return all.some(function (w) { return w.indexOf(t) === 0; });
+      });
+      if (!whole && !starts) return;
+      var made = typed.indexOf(words(r[0])[0]) !== -1;
+      out.push({ make: r[0], model: r[1], score: (whole ? 1000 + model.join('').length : 0) + (made ? 500 : 0) });
+    });
+    return out.sort(function (a, b) { return b.score - a.score; });
+  }
+
+  /* Recalls are filed by model, so "Passport 2890 RL" finds nothing. The longest filed name that
+     begins what was typed, or '' when the typed name is filed as it is or none begins it. */
+  function baseModel(typed, filed) {
+    var words = String(typed || '').split(' ').filter(Boolean);
+    var have = (filed || []).map(norm);
+    for (var n = words.length; n > 0; n--) {
+      var part = words.slice(0, n).join(' ');
+      if (have.indexOf(norm(part)) !== -1) return n === words.length ? '' : part;
+    }
+    return '';
+  }
+
   /* ---------------- rendering ---------------- */
 
   function icon(id) {
@@ -391,6 +427,7 @@
 
     h += '<div class="panel panel-24 rc-sum"><h2 class="rc-h">' + esc(who || 'Your RV')
        + (d.kind === 'chassis' ? ' chassis' : '') + '</h2>';
+    if (d.left) h += '<p class="note-sm">Recalls are filed by model, so this searched ' + esc(d.model) + ' and left off ' + esc(d.left) + '.</p>';
     h += n ? '<p class="rc-count"><b>' + n + '</b> ' + (n === 1 ? 'recall' : 'recalls') + ' filed</p>'
            : '<p class="rc-count">No recalls came back for that ' + (d.kind === 'search' ? 'name as typed' : 'VIN\u2019s make and model') + '.</p>';
     if (state.flagged) h += '<div class="rc-warn">The federal decoder flagged this VIN. Check every character before you trust this list.</div>';
@@ -402,7 +439,7 @@
     }
     if (!n) {
       h += '<p class="body-15">' + (d.kind === 'search'
-          ? 'A misspelling or a floorplan number gives the same empty answer. Check the spelling against your title and leave off the floorplan number.'
+          ? 'A misspelled name gives the same empty answer, so check the spelling against your title.'
           : 'The maker may file under a slightly different model name, so try your year, make and model in the box above.')
         + '</p>';
     }
@@ -558,11 +595,21 @@
     function search(q) {
       var mine = ++run;
       working();
-      askAll(pairsFor(q), q.year).then(function (res) {
-        if (mine !== run) return;
-        show({ step: 'result',
-          decoded: { make: q.maker ? q.maker.name : titleCase(q.make), model: titleCase(q.model), year: q.year, kind: 'search' },
-          maker: q.maker, campaigns: res.campaigns, complaints: res.complaints, partial: res.partial }, '');
+      modelsFor(q.make, q.year).then(function (filed) {
+        /* NHTSA's model list misses names it holds recalls for (2018 Passport), so ours count too */
+        var ourNames = (window.RV_MODELS || []).filter(function (r) {
+          var m = resolveMake(r[0]);
+          return q.maker ? m && m.id === q.maker.id : norm(r[0]) === norm(q.make);
+        }).map(function (r) { return r[1]; });
+        var model = q.model, left = '', base = baseModel(model, filed.concat(ourNames));
+        if (base) { left = model.slice(base.length).trim(); model = base; }
+        var asked = { year: q.year, maker: q.maker, make: q.make, model: model };
+        return askAll(pairsFor(asked), q.year).then(function (res) {
+          if (mine !== run) return;
+          show({ step: 'result',
+            decoded: { make: q.maker ? q.maker.name : titleCase(q.make), model: titleCase(model), year: q.year, kind: 'search', left: left },
+            maker: q.maker, campaigns: res.campaigns, complaints: res.complaints, partial: res.partial }, '');
+        });
       }).catch(failed(mine));
     }
 
@@ -635,25 +682,37 @@
       if (bare.length > 7 && bare.indexOf(' ') === -1 && /\d/.test(bare) && /[a-z]/i.test(bare)) {
         close(); hint.textContent = 'VIN: ' + bare.length + ' of 17 characters.'; return;
       }
-      if (!q.make) { close(); if (q.year) hint.textContent = 'Now type the make.'; return; }
+      if (!q.make) { close(); if (q.year) hint.textContent = 'Now type the make or model.'; return; }
       var year = q.year ? q.year + ' ' : '';
-      if (!q.maker || (!q.model && !/ $/.test(text) && !q.year)) {
-        var want = norm(q.make + q.model);
-        open(MAKERS.filter(function (m) { return norm(m.name).indexOf(want) === 0; })
-          .map(function (m) { return { label: year + m.name, fill: year + m.name + ' ' }; }));
-        if (options.length || !q.year || !q.model) return;
-      }
-      if (!q.year) { close(); hint.textContent = 'Add the model year, like 2021.'; return; }
+      var ours = matchModels(text, window.RV_MODELS).map(function (r) {
+        var full = year + r.make + ' ' + r.model;
+        var maker = resolveMake(r.make) || { name: r.make, nhtsa: [r.make.toUpperCase()] };
+        return { label: full, fill: full + (q.year ? '' : ' '), needYear: !q.year,
+          q: q.year ? { year: q.year, maker: maker, make: maker.name, model: r.model } : null };
+      });
+      var want = norm(q.make + q.model);
+      var makes = MAKERS.filter(function (m) { return !q.model && norm(m.name).indexOf(want) === 0; })
+        .map(function (m) { return { label: year + m.name, fill: year + m.name + ' ' }; });
+      open(makes.slice(0, 2).concat(ours));
+      if (!q.year || !q.maker) return;
       var key = q.year + ' ' + q.make;
       if (!models[key]) models[key] = modelsFor(q.make, q.year);
       models[key].then(function (list) {
         if (!list.length) delete models[key]; /* a failed fetch is asked again */
-        if (mine !== typing) return;
+        if (mine !== typing || active >= 0) return;
         var have = norm(q.model);
-        open(list.filter(function (m) { return norm(m).indexOf(have) !== -1; }).map(function (m) {
+        var filed = list.filter(function (m) {
+          return norm(m).indexOf(have) !== -1 || (have.indexOf(norm(m)) === 0 && norm(m).length > 2);
+        }).map(function (m) {
           var full = year + q.make + ' ' + titleCase(m);
           return { label: full, fill: full, q: { year: q.year, maker: q.maker, make: q.make, model: m } };
-        }));
+        });
+        var seen = {};
+        filed.forEach(function (o) { seen[norm(o.q.model)] = 1; });
+        var rest = ours.filter(function (o) { return !(o.q.maker.id === q.maker.id && seen[norm(o.q.model)]); });
+        /* filed names first; typed past a name, the longest is the closest */
+        if (have) filed.sort(function (a, b) { return b.q.model.length - a.q.model.length; });
+        open(filed.concat(rest));
       });
     }
 
@@ -663,6 +722,7 @@
       close();
       if (o.q) { ++typing; input.blur(); search(o.q); return; }
       input.focus();
+      if (o.needYear) { ++typing; hint.textContent = 'Add the model year, like 2021.'; return; }
       suggest();
       if (!parseQuery(o.fill).year) hint.textContent = 'Add the model year, like 2021.';
     }
@@ -744,6 +804,7 @@
       makesUrl: makesUrl, decodeUrl: decodeUrl, formatCampaign: formatCampaign,
       rank: rank, statusLine: statusLine, askAll: askAll, pairsFor: pairsFor, niceDate: niceDate, partName: partName, parseQuery: parseQuery, campaignHtml: campaignHtml,
       vinLooksSane: vinLooksSane, render: render, canadaHtml: canadaHtml,
+      matchModels: matchModels, baseModel: baseModel,
       MAKERS: MAKERS, TAGS: TAGS, CAVEAT: CAVEAT
     };
   }

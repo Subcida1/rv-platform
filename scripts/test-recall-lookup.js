@@ -140,7 +140,7 @@ check('a lower-case VIN passes', T.vinLooksSane('1fdxe4fs0kdc00000'));
   check('a chassis result says the VIN is the chassis, not the coach',
         chassis.indexOf('chassis') !== -1 && chassis.indexOf('coach') !== -1);
   check('  and it carries the campaign number', chassis.indexOf('19V123000') !== -1);
-  check('  and it refuses to call the unit clear', /screen, not as a clearance/i.test(chassis));
+  check('  and it refuses to call the unit clear', /does not mean yours is/i.test(chassis));
 
   const none = T.render({ step: 'result',
     decoded: { make: 'Jayco', model: 'X', year: '2020', kind: 'towable' }, maker: null,
@@ -309,3 +309,12 @@ if (fs.existsSync(CA)) {
   console.log(failed ? '\n' + failed + ' failure(s)' : '\nRecall lookup: all checks passed');
   process.exit(failed ? 1 : 0);
 })();
+const rows = [['Keystone', 'Passport'], ['Keystone', 'Montana'], ['Keystone', 'Montana High Country'], ['Jayco', 'Eagle']];
+const first = t => { const r = require(path.join(ROOT, 'assets/js/recalllookup.js')).matchModels(t, rows)[0]; return r ? r.make + ' ' + r.model : ''; };
+check('a floorplan after the name still suggests the model', first('2018 Keystone Passport 2890 RL') === 'Keystone Passport');
+check('a model name alone is suggested', first('passp') === 'Keystone Passport');
+check('the longest full name wins', first('keystone montana high country 381') === 'Keystone Montana High Country');
+const base = require(path.join(ROOT, 'assets/js/recalllookup.js')).baseModel;
+check('a floorplan is left off the search', base('Passport 2890 RL', ['PASSPORT']) === 'Passport');
+check('a filed name is searched as typed', base('Passport', ['PASSPORT']) === '');
+

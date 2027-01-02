@@ -49,6 +49,9 @@ python3 scripts/build-manuals-pages.py
 step "build-brand-hub.py: the Forest River page"
 python3 scripts/build-brand-hub.py
 
+step "build-recall-models.py: the recall lookup's suggestions"
+python3 scripts/build-recall-models.py
+
 step "build-spec-page.py: the RV specs page"
 python3 scripts/build-spec-page.py
 

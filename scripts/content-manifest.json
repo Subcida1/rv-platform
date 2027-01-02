@@ -1657,10 +1657,10 @@
     "claims": []
   },
   "tools/rv-recall-lookup.html": {
-    "hash": "d3e671ad14c36b7d",
+    "hash": "8b62998dd105149f",
     "status": "verified",
-    "verified_by": "independent Opus 5.6 review 2027-01-01, no drafting context: dead NHTSA VIN FAQ link replaced with the NHTSA recall handout, opened and matched to its wording",
-    "verified_at": "2027-01-01",
+    "verified_by": "claude 2027-01-02: sentences reworded and model suggestions added, no new claims",
+    "verified_at": "2027-01-02",
     "sources": [],
     "spec": null,
     "spec_waived": true,
