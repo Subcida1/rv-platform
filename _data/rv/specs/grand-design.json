@@ -1063,14 +1063,14 @@
         {
           "floorplan": "382WB",
           "src": "https://www.granddesignrv.com/fifth-wheels/solitude/382wb",
-          "read": "2026-12-26",
+          "read": "2027-01-01",
           "length_overall": "41' 4\"",
           "length_in": 496,
           "dry_weight_lb": 15800,
           "gvwr_lb": 19000,
           "hitch_weight_lb": 3052,
           "cargo_lb": null,
-          "fresh_gal": 81,
+          "fresh_gal": 83,
           "gray_gal": 106,
           "black_gal": 53,
           "lp": "60",
@@ -1080,7 +1080,7 @@
           "water_heater_type": "tankless",
           "sleeps": 6,
           "chassis": null,
-          "notes": "Hitch figure is the pin weight. LPG field prints the number with no unit. No cargo capacity printed on the page. Fridge type not stated. Fetch tool served a stored copy of the page dated 2026-10-07."
+          "notes": "Hitch figure is the pin weight. LPG field prints the number with no unit. No cargo capacity printed on the page. Fridge type not stated."
         },
         {
           "floorplan": "388MBS",
@@ -1129,7 +1129,7 @@
         {
           "floorplan": "391DL",
           "src": "https://www.granddesignrv.com/fifth-wheels/solitude/391dl",
-          "read": "2026-12-26",
+          "read": "2027-01-01",
           "length_overall": "42' 5\"",
           "length_in": 509,
           "dry_weight_lb": 15500,
@@ -1146,7 +1146,7 @@
           "water_heater_type": "tankless",
           "sleeps": 6,
           "chassis": null,
-          "notes": "Lineup marks this floorplan dealer stock only. Hitch figure is the pin weight. LPG field prints the number with no unit. No cargo capacity printed on the page. Standard features list a Black 20 Cu Ft. French Door Refer with no type stated. Formatted sleeps field reads N/A; raw field gives 6. Fetch tool served a stored copy of the page dated 2026-10-31."
+          "notes": "Lineup marks this floorplan dealer stock only. Hitch figure is the pin weight. LPG field prints the number with no unit. No cargo capacity printed on the page. Standard features list a Black 20 Cu Ft. French Door Refer with no type stated. Formatted sleeps field reads N/A; raw field gives 6."
         },
         {
           "floorplan": "394RO",

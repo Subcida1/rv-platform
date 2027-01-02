@@ -194,6 +194,8 @@ def line_html(line, brand, owner=""):
     for p, row in rows:
         other = re.search(r"shows model year (\d{4})", p.get("notes") or "")
         tag = " <small>%s</small>" % other.group(1) if other and int(other.group(1)) != year else ""
+        if p.get("type", line["type"]) != line["type"]:  # a toy hauler sold inside a travel trailer line
+            tag += ' <small class="rs-kind">%s</small>' % LABEL[p["type"]]
         body.append('<tr><th scope="row"><a class="link" href="%s" target="_blank" rel="noopener">%s</a>%s%s</th>%s</tr>' % (
             esc(p["src"]), esc(p["floorplan"]), ("*" if doubt(line, p) else "") + ("\u2020" if p in old else ""), tag,
             "".join("<td>%s</td>" % esc(row[c]) for c in columns)))

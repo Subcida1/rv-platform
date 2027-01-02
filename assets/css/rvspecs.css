@@ -26,6 +26,7 @@
 .rs-table thead th:first-child{z-index:2;background:var(--tint-bg)}
 .rs-table tbody th a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 .rs-table small{font-weight:400;color:var(--text-2)}
+.rs-table .rs-kind{display:block;line-height:1.2}
 .rs-table tbody tr:hover>*{background:var(--tint-bg)}
 .rs-line [hidden],#rs-list [hidden]{display:none}
 .rs-key{max-width:720px;margin:0;padding-left:var(--space-5)}
