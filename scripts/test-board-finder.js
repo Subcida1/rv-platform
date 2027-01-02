@@ -27,6 +27,7 @@ function check(name, cond, detail) {
 const sandbox = { module: { exports: {} }, console: console, window: {} };
 sandbox.window = sandbox;
 vm.runInNewContext(MIRROR, sandbox);
+vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'assets/js/moreboards.js'), 'utf8'), sandbox);
 vm.runInNewContext(SRC, sandbox);
 const T = sandbox.module.exports;
 const W = sandbox.RV_DINOSAUR;
