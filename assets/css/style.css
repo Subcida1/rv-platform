@@ -1285,7 +1285,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;gap
 .start-here-p{margin-top:10px;color:var(--text-2);font-size: var(--fs-lg);line-height:1.6;max-width:640px}
 @media(max-width:720px){
   .start-here{padding:24px 20px}
-  .start-here .btn{width:100%;justify-content:center;white-space:normal}
+  .start-here .btn{width:100%;justify-content:center;white-space:normal;flex-wrap:wrap}
 }
 
 /* ================= SECTIONS ================= */
