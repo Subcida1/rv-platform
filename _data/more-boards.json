@@ -1583,28 +1583,28 @@
 "appliance": "air conditioner",
 "maker": "Coleman-Mach",
 "model_or_old": "6795-320",
-"replacement": "6636A3209",
+"replacement": "6535C320",
 "source_url": "https://library.coleman-mach.com/wp-content/uploads/2023/04/1976-344.pdf",
 "source_type": "maker instructions (Coleman-Mach)",
-"note": "The new board is wired differently: follow Coleman-Mach's instructions. A later Coleman-Mach sheet (1976-532) gives kit 6535C3209 for 6795 and 6636 units: check with a dealer which is current."
+"note": "The new board is wired differently: follow Coleman-Mach's instructions. Coleman-Mach sheets give two kit numbers for it: 6636A3209 (sheet 1976-344) and 6535C3209 (the later sheet 1976-532). Ask a dealer which is current before you order."
 },
 {
 "appliance": "air conditioner",
 "maker": "Coleman-Mach",
 "model_or_old": "6795A320",
-"replacement": "6636A3209",
+"replacement": "6535C320",
 "source_url": "https://library.coleman-mach.com/wp-content/uploads/2023/04/1976-344.pdf",
 "source_type": "maker instructions (Coleman-Mach)",
-"note": "The new board is wired differently: follow Coleman-Mach's instructions. A later Coleman-Mach sheet (1976-532) gives kit 6535C3209 for 6795 and 6636 units: check with a dealer which is current."
+"note": "The new board is wired differently: follow Coleman-Mach's instructions. Coleman-Mach sheets give two kit numbers for it: 6636A3209 (sheet 1976-344) and 6535C3209 (the later sheet 1976-532). Ask a dealer which is current before you order."
 },
 {
 "appliance": "air conditioner",
 "maker": "Coleman-Mach",
 "model_or_old": "6636-320",
-"replacement": "6636A3209",
+"replacement": "6535C320",
 "source_url": "https://library.coleman-mach.com/wp-content/uploads/2023/04/1976-344.pdf",
 "source_type": "maker instructions (Coleman-Mach)",
-"note": "The new board is wired differently: follow Coleman-Mach's instructions. A later Coleman-Mach sheet (1976-532) gives kit 6535C3209 for 6795 and 6636 units: check with a dealer which is current."
+"note": "The new board is wired differently: follow Coleman-Mach's instructions. Coleman-Mach sheets give two kit numbers for it: 6636A3209 (sheet 1976-344) and 6535C3209 (the later sheet 1976-532). Ask a dealer which is current before you order."
 },
 {
 "appliance": "refrigerator",

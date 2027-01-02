@@ -245,7 +245,7 @@ check('DFSADH12111 is not DFSD12111', T.find('DFSADH12111').matches.length === 0
 
 // Maker pages only: new 12V fridge and air conditioner boards.
 [['BCD-455WTE-B-04H', '2022451391'], ['FCR16DCASA', '2022128891'], ['FCR16DCASA', '2026066404'],
- ['6535A320', '6535C3209'], ['6636-320', '6636A3209']].forEach(([q, board]) => {
+ ['6535A320', '6535C3209'], ['6636-320', '6535C320']].forEach(([q, board]) => {
   const m = T.find(q).matches.filter((x) => x.board === board);
   check(q + ' answers ' + board, m.length === 1);
   check(q + ' ' + board + ' shows its warning or note', /<p class="body-15"><b>(The new|This is|12-volt)/.test(T.render({ step: 'found', matches: m, query: q })));

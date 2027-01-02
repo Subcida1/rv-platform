@@ -43,9 +43,9 @@
     '6535-320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. Older sheets give kit 6536C3209 for 6536 heat pumps and 6538C3209 for 6537 and 6538 heat pumps, so check your unit model first.',
     '6535A320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. Older sheets give kit 6536C3209 for 6536 heat pumps and 6538C3209 for 6537 and 6538 heat pumps, so check your unit model first.',
     '6535B320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. Older sheets give kit 6536C3209 for 6536 heat pumps and 6538C3209 for 6537 and 6538 heat pumps, so check your unit model first.',
-    '6795-320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. A later Coleman-Mach sheet (1976-532) gives kit 6535C3209 for 6795 and 6636 units: check with a dealer which is current.',
-    '6795A320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. A later Coleman-Mach sheet (1976-532) gives kit 6535C3209 for 6795 and 6636 units: check with a dealer which is current.',
-    '6636-320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. A later Coleman-Mach sheet (1976-532) gives kit 6535C3209 for 6795 and 6636 units: check with a dealer which is current.',
+    '6795-320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. Coleman-Mach sheets give two kit numbers for it: 6636A3209 (sheet 1976-344) and 6535C3209 (the later sheet 1976-532). Ask a dealer which is current before you order.',
+    '6795A320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. Coleman-Mach sheets give two kit numbers for it: 6636A3209 (sheet 1976-344) and 6535C3209 (the later sheet 1976-532). Ask a dealer which is current before you order.',
+    '6636-320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. Coleman-Mach sheets give two kit numbers for it: 6636A3209 (sheet 1976-344) and 6535C3209 (the later sheet 1976-532). Ask a dealer which is current before you order.',
     'BCD-455WTE-B-04H': '12-volt fridge circuit board.',
     'FCR16DCASA|2022128891': 'This is the compressor driver board, not the main control board (2026066404). Check which one failed.',
     'FCR16DCASA|2026066404': 'This is the main control board, not the compressor driver board (2022128891). Check which one failed.'
