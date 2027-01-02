@@ -39,7 +39,16 @@
     '1200 (serial 8981139 and up)': 'Gas/electric models. All-electric models need serial 9098172 or higher.',
     'Polar N7': 'Gas models (2-way or 3-way), not the 12V-only DC models.',
     'Polar N8': 'Gas models (2-way or 3-way), not the 12V-only DC models.',
-    'Polar N10': 'Gas models (2-way or 3-way), not the 12V-only DC models.'
+    'Polar N10': 'Gas models (2-way or 3-way), not the 12V-only DC models.',
+    '6535-320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. Older sheets give kit 6536C3209 for 6536 heat pumps and 6538C3209 for 6537 and 6538 heat pumps, so check your unit model first.',
+    '6535A320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. Older sheets give kit 6536C3209 for 6536 heat pumps and 6538C3209 for 6537 and 6538 heat pumps, so check your unit model first.',
+    '6535B320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. Older sheets give kit 6536C3209 for 6536 heat pumps and 6538C3209 for 6537 and 6538 heat pumps, so check your unit model first.',
+    '6795-320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. A later Coleman-Mach sheet (1976-532) gives kit 6535C3209 for 6795 and 6636 units: check with a dealer which is current.',
+    '6795A320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. A later Coleman-Mach sheet (1976-532) gives kit 6535C3209 for 6795 and 6636 units: check with a dealer which is current.',
+    '6636-320': 'The new board is wired differently: follow Coleman-Mach\'s instructions. A later Coleman-Mach sheet (1976-532) gives kit 6535C3209 for 6795 and 6636 units: check with a dealer which is current.',
+    'BCD-455WTE-B-04H': '12-volt fridge circuit board.',
+    'FCR16DCASA|2022128891': 'This is the compressor driver board, not the main control board (2026066404). Check which one failed.',
+    'FCR16DCASA|2026066404': 'This is the main control board, not the compressor driver board (2022128891). Check which one failed.'
   };
   /* The letters before the first digit: DFSD12111 and DFSADH12111 share a number, not a board. */
   function lead(s) {
@@ -188,12 +197,13 @@
 
   function recordHtml(r) {
     if (r.kind === 'more') {
-      var type = r.from[1], who = /^maker/.test(type) ? 'a parts list from the maker' : /^aftermarket/.test(type) ? 'an aftermarket board maker' : 'a parts seller';
+      var note = NOTES[r.label + '|' + r.board] || NOTES[r.label];
+      var type = r.from[1], who = /^maker instructions/.test(type) ? 'the maker\'s instructions' : /^maker/.test(type) ? 'a parts list from the maker' : /^aftermarket/.test(type) ? 'an aftermarket board maker' : 'a parts seller';
       return '<div class="panel panel-24"><h2 class="form-legend">' + esc(r.maker + ' ' + r.label) + '</h2>'
         + '<p class="body-15">' + esc(r.appliance.charAt(0).toUpperCase() + r.appliance.slice(1)) + ' control board.</p>'
         + (r.match === 'number' && r.query ? '<p class="body-15"><b>Check the letters.</b> You typed <b>' + esc(r.query) + '</b>. Confirm your rating plate says <b>' + esc(r.label) + '</b> before you order.</p>' : '')
         + '<p class="body-15"><b>' + esc(r.board) + '</b> is listed as the replacement.</p>'
-        + (NOTES[r.label] ? '<p class="body-15"><b>' + esc(NOTES[r.label]) + '</b></p>' : '')
+        + (note ? '<p class="body-15"><b>' + esc(note) + '</b></p>' : '')
         + (r.board === '91367' ? '<p class="body-15">Older edge-connector boards also need the 92075 adapter.</p>' : '')
         + '<p class="note-sm">From ' + who + ': <a class="link" href="' + esc(r.from[0]) + '" target="_blank" rel="noopener">see the listing</a>. Match your part number and serial number there before you buy.</p></div>';
     }

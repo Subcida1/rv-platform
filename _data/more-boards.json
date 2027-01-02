@@ -1551,6 +1551,87 @@
 "replacement": "628661",
 "source_url": "https://rvfridgeguys.com/norcold-power-board-628661-50723-new-style-board-fits-most-models/",
 "source_type": "retailer"
+},
+{
+"appliance": "air conditioner",
+"maker": "Coleman-Mach",
+"model_or_old": "6535-320",
+"replacement": "6535C3209",
+"source_url": "https://library.coleman-mach.com/wp-content/uploads/2023/04/1976-532.pdf",
+"source_type": "maker instructions (Coleman-Mach)",
+"note": "The new board is wired differently: follow Coleman-Mach's instructions. Older sheets give kit 6536C3209 for 6536 heat pumps and 6538C3209 for 6537 and 6538 heat pumps, so check your unit model first."
+},
+{
+"appliance": "air conditioner",
+"maker": "Coleman-Mach",
+"model_or_old": "6535A320",
+"replacement": "6535C3209",
+"source_url": "https://library.coleman-mach.com/wp-content/uploads/2023/04/1976-532.pdf",
+"source_type": "maker instructions (Coleman-Mach)",
+"note": "The new board is wired differently: follow Coleman-Mach's instructions. Older sheets give kit 6536C3209 for 6536 heat pumps and 6538C3209 for 6537 and 6538 heat pumps, so check your unit model first."
+},
+{
+"appliance": "air conditioner",
+"maker": "Coleman-Mach",
+"model_or_old": "6535B320",
+"replacement": "6535C3209",
+"source_url": "https://library.coleman-mach.com/wp-content/uploads/2023/04/1976-532.pdf",
+"source_type": "maker instructions (Coleman-Mach)",
+"note": "The new board is wired differently: follow Coleman-Mach's instructions. Older sheets give kit 6536C3209 for 6536 heat pumps and 6538C3209 for 6537 and 6538 heat pumps, so check your unit model first."
+},
+{
+"appliance": "air conditioner",
+"maker": "Coleman-Mach",
+"model_or_old": "6795-320",
+"replacement": "6636A3209",
+"source_url": "https://library.coleman-mach.com/wp-content/uploads/2023/04/1976-344.pdf",
+"source_type": "maker instructions (Coleman-Mach)",
+"note": "The new board is wired differently: follow Coleman-Mach's instructions. A later Coleman-Mach sheet (1976-532) gives kit 6535C3209 for 6795 and 6636 units: check with a dealer which is current."
+},
+{
+"appliance": "air conditioner",
+"maker": "Coleman-Mach",
+"model_or_old": "6795A320",
+"replacement": "6636A3209",
+"source_url": "https://library.coleman-mach.com/wp-content/uploads/2023/04/1976-344.pdf",
+"source_type": "maker instructions (Coleman-Mach)",
+"note": "The new board is wired differently: follow Coleman-Mach's instructions. A later Coleman-Mach sheet (1976-532) gives kit 6535C3209 for 6795 and 6636 units: check with a dealer which is current."
+},
+{
+"appliance": "air conditioner",
+"maker": "Coleman-Mach",
+"model_or_old": "6636-320",
+"replacement": "6636A3209",
+"source_url": "https://library.coleman-mach.com/wp-content/uploads/2023/04/1976-344.pdf",
+"source_type": "maker instructions (Coleman-Mach)",
+"note": "The new board is wired differently: follow Coleman-Mach's instructions. A later Coleman-Mach sheet (1976-532) gives kit 6535C3209 for 6795 and 6636 units: check with a dealer which is current."
+},
+{
+"appliance": "refrigerator",
+"maker": "Everchill",
+"model_or_old": "BCD-455WTE-B-04H",
+"replacement": "2022451391",
+"source_url": "https://furrion.com/products/12v-refer-parts-circuit-board-bcd-455-2022451391",
+"source_type": "maker (Furrion)",
+"note": "12-volt fridge circuit board."
+},
+{
+"appliance": "refrigerator",
+"maker": "Furrion",
+"model_or_old": "FCR16DCASA",
+"replacement": "2022128891",
+"source_url": "https://furrion.com/products/furrion-16-cuft-dc-refrigerator-compressor-driver-board-c-fcr16dcasa-060-2022128891",
+"source_type": "maker (Furrion)",
+"note": "This is the compressor driver board, not the main control board (2026066404). Check which one failed."
+},
+{
+"appliance": "refrigerator",
+"maker": "Furrion",
+"model_or_old": "FCR16DCASA",
+"replacement": "2026066404",
+"source_url": "https://www.lippert.com/pcb-main-fcr16dcasa-control-board-new-2026066404",
+"source_type": "maker (Lippert)",
+"note": "This is the main control board, not the compressor driver board (2022128891). Check which one failed."
 }
 ]
 }
