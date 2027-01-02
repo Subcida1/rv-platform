@@ -27,6 +27,7 @@ function check(name, cond, detail) {
 const sandbox = { module: { exports: {} }, console: console, window: {} };
 sandbox.window = sandbox;
 vm.runInNewContext(MIRROR, sandbox);
+vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'assets/js/moreboards.js'), 'utf8'), sandbox);
 vm.runInNewContext(SRC, sandbox);
 const T = sandbox.module.exports;
 const W = sandbox.RV_DINOSAUR;
@@ -230,6 +231,17 @@ if (fs.existsSync(PAGE)) {
   const he = T.render({ step: 'found', matches: e.matches.filter(m => m.match === 'exact'), query: 'RM 2652' });
   check('an exact match carries no check-the-letters line', !/Check the letters/.test(he));
 })();
+
+// A maker or appliance word must not hide the model's row, and different letters are a different part.
+['Atwood DFSD12111', 'Suburban SHD2542', 'Norcold refrigerator N621', 'fridge N821'].forEach((q) => {
+  check(q + ' still finds its board', T.find(q).matches.length > 0);
+});
+check('Norcold N 300 is not an Onan part', T.find('Norcold N 300').matches.length === 0);
+check('DFSADH 12111 is not DFSD12111', T.find('DFSADH 12111').matches.length === 0);
+check('Onan 300-3056 still answers', T.find('Onan 300-3056').matches.length > 0);
+check('Onan genset 300-3056 still answers', T.find('Onan genset 300-3056').matches.length > 0);
+check('N300 is not an Onan part', T.find('N300').matches.length === 0);
+check('DFSADH12111 is not DFSD12111', T.find('DFSADH12111').matches.length === 0);
 
 console.log(failed ? '\n' + failed + ' failure(s)' : '\nBoard finder: all checks passed');
 process.exit(failed ? 1 : 0);
