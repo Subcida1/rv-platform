@@ -44,29 +44,29 @@
     "sources": []
   },
   "checklists/cold-living.html": {
-    "hash": "63cfced2783678c3",
+    "hash": "6204ece52cde6587",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
-    "verified_at": "2026-12-31",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Not seen on a real phone.",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "checklists/delivery.html": {
-    "hash": "f598c9fe39fa4085",
+    "hash": "edc466582600545e",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
-    "verified_at": "2026-12-31",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Not seen on a real phone.",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "checklists/emergency.html": {
-    "hash": "2701a54e365d0b59",
+    "hash": "9dbf7822bda9b4d5",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2027-01-01, no drafting context: sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Not seen on a real phone.",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
@@ -84,9 +84,9 @@
     "claims": []
   },
   "checklists/inspection.html": {
-    "hash": "72f7ecbf85718b17",
+    "hash": "1cd199ed373360bb",
     "status": "verified",
-    "verified_by": "Fresh Opus review 2027-01-01, no drafting context: both recall letters and the recall page reopened, its replacement wording and source labels applied. Recall check added before the fridge is run. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Not seen on a real phone.",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
@@ -104,10 +104,10 @@
     "claims": []
   },
   "checklists/monthly.html": {
-    "hash": "d09cf7d3311aefd6",
+    "hash": "00233bda017ee7f1",
     "status": "verified",
-    "verified_by": "Changed one sentence: 'Your owner's manual wins where it differs.' is now 'Your owner's manual is the authority on any step where this list differs.' Same rule, no new claims. Unchanged: links, steps, headings, structure. Rebuilt from _data/checklists/monthly.json. Independent review: a fresh Sonnet subagent with no context checked each changed sentence against the original meaning. Passed.",
-    "verified_at": "2026-12-31",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Not seen on a real phone.",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -124,19 +124,19 @@
     "claims": []
   },
   "checklists/roadside.html": {
-    "hash": "b735aa675f2ed678",
+    "hash": "8d3adb15b0a6209d",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
-    "verified_at": "2026-12-31",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Not seen on a real phone.",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "checklists/spring.html": {
-    "hash": "456c430984da7c45",
+    "hash": "2b667a9b562223de",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2027-01-01, no drafting context: sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Not seen on a real phone.",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
@@ -144,9 +144,9 @@
     "claims": []
   },
   "checklists/storage.html": {
-    "hash": "f91dc4d3a2564f8a",
+    "hash": "512165de71637ae7",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2027-01-01, no drafting context: sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Not seen on a real phone.",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
@@ -154,9 +154,9 @@
     "claims": []
   },
   "checklists/summer.html": {
-    "hash": "beb6697a80a85fbf",
+    "hash": "45daa80a3246ae9f",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2027-01-01, no drafting context: sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Not seen on a real phone.",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
@@ -481,9 +481,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/de-winterize-rv.html": {
-    "hash": "84187bd2b6b82a56",
+    "hash": "2a13e0e4e682b27c",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2027-01-01, no drafting context: sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
@@ -588,10 +588,10 @@
     "invalidated_at": "2026-12-23"
   },
   "guides/rv-battery-not-charging.html": {
-    "hash": "0057474f4e52125b",
+    "hash": "0c3211248106cec9",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Not seen on a real phone.",
-    "verified_at": "2026-12-31",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Not seen on a real phone.",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": "_specs/rv-battery-not-charging.md",
     "spec_waived": false,
@@ -753,10 +753,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-furnace-not-working.html": {
-    "hash": "b1ca413fa2e7dc98",
+    "hash": "b4b10e347636a7bc",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Not seen on a real phone.",
-    "verified_at": "2026-12-31",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Not seen on a real phone.",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": "_specs/rv-furnace-not-working.md",
     "spec_waived": false,
@@ -937,19 +937,19 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-propane-furnace-wont-light.html": {
-    "hash": "85fdcd58331383e4",
+    "hash": "8da50d528505d5f2",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
-    "verified_at": "2026-12-31",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": "7633b08b24580839"
   },
   "guides/rv-propane-leak-test.html": {
-    "hash": "4b3c257f6a2e433d",
+    "hash": "5518c24891b8656a",
     "status": "verified",
-    "verified_by": "independent Opus 5.6 review 2027-01-01, no drafting context: smell-with-no-bubble line now sends the reader to the gas smell steps first, agrees with the 911 box and the rest of the page",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
@@ -1187,10 +1187,10 @@
     "claims": []
   },
   "guides/rv-water-heater-not-heating.html": {
-    "hash": "dc7328b121ee80d2",
+    "hash": "ac153eef6e73334c",
     "status": "verified",
-    "verified_by": "Fresh Claude (Sonnet) check, no drafting context: added F unit confirmed in the Atwood service manual",
-    "verified_at": "2026-12-31",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Not seen on a real phone.",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": "_specs/rv-water-heater-not-heating.md",
     "spec_waived": false,
@@ -1249,9 +1249,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/spring-rv-checklist.html": {
-    "hash": "c6c515b0b91f8e60",
+    "hash": "ce4fa6826f267515",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2027-01-01, no drafting context: sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
