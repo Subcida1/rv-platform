@@ -414,6 +414,9 @@ for label, actual in (("RV troubleshooting guides", len(guide_files)),
         bad.append("index.html renders %s for %s but the counter animates to %s -- a reader "
                    "without JavaScript sees the rendered one (run scripts/sync-counts.py)"
                    % (m.group(2), label, m.group(1)))
+_g = (ROOT / "guides" / "index.html").read_text(encoding="utf-8")
+if C.sync_group_counts(idx, _g) != (idx, _g):
+    bad.append("a guide-group count does not match its links (run scripts/sync-counts.py)")
 print("  clean" if not bad else "\n".join("  " + b for b in bad))
 if bad:
     fails.append("homepage figures")
