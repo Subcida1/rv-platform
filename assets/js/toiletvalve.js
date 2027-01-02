@@ -213,7 +213,7 @@
     rows += '<div class="w-total"><span>Part number</span><b>' + esc(f.part) + '</b><small>' + esc(f.maker) + ' ' + esc(f.partName.toLowerCase()) + '</small></div>';
     rows += '<p class="body-15"><b>' + esc(f.maker) + '</b>. ' + esc(f.name) + '.</p>';
     rows += '<p class="body-15"><b>Fits</b>: ' + esc(f.models) + '.</p>';
-    rows += pics(f.pics);
+    rows += f.pics ? pics(f.pics) : '';
     if (f.valvePlace) rows += '<p class="body-15"><b>The valve sits</b> ' + esc(f.valvePlace) + '.</p>';
     rows += '<p class="note-sm">Source: <a class="link" href="' + esc(f.sourceUrl)
           + '" target="_blank" rel="noopener">' + esc(f.sourceTitle) + '</a>. '
