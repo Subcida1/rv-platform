@@ -469,7 +469,7 @@
     "sources": []
   },
   "guides/battery-winter-storage.html": {
-    "hash": "9521fee675a173f8",
+    "hash": "5649080c4d37f8c6",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -481,9 +481,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/de-winterize-rv.html": {
-    "hash": "2a13e0e4e682b27c",
+    "hash": "4e3b8b03aaa7a17f",
     "status": "verified",
-    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, two passes, all must-fix items applied and rechecked: one view line for the page's own advice. Spec waived as before.",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
@@ -799,10 +799,10 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/rv-hail-and-storm-safety.html": {
-    "hash": "e633a72345f1c9ba",
+    "hash": "b26205faef1589b8",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
-    "verified_at": "2026-12-31",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, two passes, all must-fix items applied and rechecked: surge protector and lightning wording checked against the National Weather Service page. Spec waived as before.",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1249,9 +1249,9 @@
     "invalidated_at": "2026-12-09"
   },
   "guides/spring-rv-checklist.html": {
-    "hash": "ce4fa6826f267515",
+    "hash": "4b4aa9853451bf79",
     "status": "verified",
-    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, three passes: gas smell order and 911 wording checked against propane.com and NFPA 19.7.2, fridge recall step against the recall letters, all corrections applied word for word. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, two passes, all must-fix items applied and rechecked: one view line and when to call a technician; gas steps as reviewed before. Spec waived as before.",
     "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
@@ -1301,7 +1301,7 @@
     "claims": "2c668bd9cf981fe7"
   },
   "index.html": {
-    "hash": "0f91f43da89feda0",
+    "hash": "10e4921470afc844",
     "status": "unverified",
     "verified_by": "skirting guide: homepage section count matches its links 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed.",
     "verified_at": null,
@@ -1451,7 +1451,7 @@
     "claims": []
   },
   "parts/index.html": {
-    "hash": "2d3d0e7ccb37477e",
+    "hash": "473b224dca9029ef",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "sources": [],
@@ -1647,10 +1647,10 @@
     "claims": []
   },
   "tools/rv-loan.html": {
-    "hash": "8fc1c3fe76ea1eb4",
+    "hash": "31fbc0482c25d902",
     "status": "verified",
-    "verified_by": "Fresh no-context Claude Sonnet 5.6 reviewer 2026-12-26, three rounds, picture rebuild: wording checked against the page's own text and math, tools driven in a browser, all findings fixed; outside sources not reopened. No spec, waived as before",
-    "verified_at": "2026-12-26",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context, two passes, all must-fix items applied and rechecked: every rate row checked against LendingTree's page; slider in a live browser not tested. Spec waived as before.",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
@@ -1667,7 +1667,7 @@
     "claims": []
   },
   "tools/rv-toilet-valve.html": {
-    "hash": "6b7b34edcd32347f",
+    "hash": "d026334bef90638f",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1679,10 +1679,10 @@
     "invalidated_at": "2026-12-26"
   },
   "tools/rv-water-filter.html": {
-    "hash": "8b497ad39c98d605",
-    "status": "unverified",
-    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
-    "verified_at": null,
+    "hash": "3d4ad6a760eade6d",
+    "status": "verified",
+    "verified_by": "fresh Sonnet review: water filter drawings checked against cited sources, PASS",
+    "verified_at": "2027-01-02",
     "sources": [],
     "spec": null,
     "spec_waived": true,
