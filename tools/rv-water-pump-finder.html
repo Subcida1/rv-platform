@@ -4,17 +4,19 @@
  <base href="/"> <!-- must stay first: every other URL on the page resolves against this -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="canonical" href="https://originrv.com/tools/rv-water-pump-finder">
-  <title>SHURflo RV Water Pump Replacement Finder</title>
-  <meta name="description" content="Type the number on your old SHURflo RV water pump to see what SHURflo's own conversion chart lists to replace it, including factory part numbers.">
+  <title>RV Water Pump Identifier and Replacement Finder</title>
+  <meta name="description" content="Find the model number on your SHURflo, Flojet, Remco or Lippert RV water pump label. See its specs, and what SHURflo lists to replace its own.">
   <link rel="stylesheet" href="assets/css/style.css?v=9af99578">
   <link rel="stylesheet" href="assets/css/app.css?v=7d5a3f04">
+  <link rel="stylesheet" href="assets/css/converter.css?v=999cf5ea">
+  <link rel="stylesheet" href="assets/css/pump.css?v=c3797670">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
   <link rel="manifest" href="site.webmanifest">
 <meta property="og:type" content="article">
-<meta property="og:title" content="SHURflo RV Water Pump Replacement Finder">
-<meta property="og:description" content="Type the number on your old SHURflo RV water pump to see what SHURflo's own conversion chart lists to replace it, including factory part numbers.">
+<meta property="og:title" content="RV Water Pump Identifier and Replacement Finder">
+<meta property="og:description" content="Find the model number on your SHURflo, Flojet, Remco or Lippert RV water pump label. See its specs, and what SHURflo lists to replace its own.">
 <meta property="og:url" content="https://originrv.com/tools/rv-water-pump-finder">
 <meta property="og:site_name" content="OriginRV">
 <meta property="og:image" content="https://originrv.com/assets/img/brand/og-default.png">
@@ -24,9 +26,9 @@
 <meta name="twitter:image" content="https://originrv.com/assets/img/brand/og-default.png">
 <meta name="twitter:image:alt" content="OriginRV">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SHURflo RV Water Pump Replacement Finder">
-<meta name="twitter:description" content="Type the number on your old SHURflo RV water pump to see what SHURflo's own conversion chart lists to replace it, including factory part numbers.">
-<script type="application/ld+json">{"dateModified":"2026-12-23","@context": "https://schema.org", "@type": "WebApplication", "name": "SHURflo RV Water Pump Replacement Finder", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/rv-water-pump-finder", "description": "Type the number on your old SHURflo RV water pump to see what SHURflo's own conversion chart lists to replace it, including factory part numbers.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
+<meta name="twitter:title" content="RV Water Pump Identifier and Replacement Finder">
+<meta name="twitter:description" content="Find the model number on your SHURflo, Flojet, Remco or Lippert RV water pump label. See its specs, and what SHURflo lists to replace its own.">
+<script type="application/ld+json">{"dateModified":"2027-01-02","@context": "https://schema.org", "@type": "WebApplication", "name": "RV Water Pump Identifier and Replacement Finder", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://originrv.com/tools/rv-water-pump-finder", "description": "Find the model number on your SHURflo, Flojet, Remco or Lippert RV water pump label. See its specs, and what SHURflo lists to replace its own.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "OriginRV", "url": "https://originrv.com/"}}</script>
 <meta name="theme-color" content="#008080" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14b8a6" media="(prefers-color-scheme: dark)">
 <script>(function(){try{var m=localStorage.getItem('rv-mode');
@@ -49,8 +51,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 
 <main id="main">
  <div class="wrap page-intro">
-  <h1 class="lg">SHURflo water pump finder</h1>
-  <p class="lede wide">Type the number on your old pump. See what SHURflo lists to replace it.</p>
+  <h1 class="lg">RV water pump finder</h1>
+  <p class="lede wide">Type the number off your old pump. See which pump it is, and what SHURflo lists to replace its own.</p>
  </div>
 
  <div class="sec pad-30">
@@ -58,14 +60,21 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
    <div class="prose">
 
     <h2 class="form-legend"><label for="pf-model">What pump do you have?</label></h2>
-    <p id="pf-model-help" class="muted">Use the model number on the pump's label.</p>
+    <p id="pf-model-help" class="muted">Type the model number off the pump's label. Not sure which number? See the pictures below.</p>
+    <div class="cs-entry">
+    <label class="cs-here" for="pf-model">Type Your Number Here <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17M5 13l7 7 7-7"/></svg></label>
     <div class="search">
      <div class="search-bar">
       <input id="pf-model" name="pf-model" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Like 2088-422-444" aria-describedby="pf-model-help">
      </div>
     </div>
+    </div>
     <div id="pf-result" aria-live="polite"></div>
     <p class="note-sm mb-10">What you type stays on your device.</p>
+
+    <section class="cs-b" aria-labelledby="cs-h"><h3 id="cs-h">What the Label Looks Like</h3><p class="muted">Pick the name on your pump. These are simple drawings, so yours may differ.</p>
+    <div class="cs-chips" data-pickset="data-mk" role="group" aria-label="Pump maker"><button type="button" value="0" aria-pressed="true">SHURflo</button><button type="button" value="1" aria-pressed="false">Flojet</button><button type="button" value="2" aria-pressed="false">Remco</button><button type="button" value="3" aria-pressed="false">Lippert Flow Max</button></div>
+    <div class="cs-stage"><div data-mk="0"><div class="cs-metal motor silver"><div class="cs-paper"><div class="brandbar">SHURflo</div><p style="font-size:17px;font-weight:800"><span class="ring">2088-422-444</span><span class="tag">This is your number</span></p><i class="b" style="width:84%;margin:6px auto 0"></i><i class="b" style="width:66%;margin:5px auto 0"></i></div></div><p class="cs-cap"><b>On the Motor Label</b>SHURflo's manual points to the model number on the motor name plate. Its pictures do not show where, so look for a number shaped like this one. <a class="link" href="https://www.forestriverinc.com/brochures/0000/0000WaterPumpShurfloManual.pdf" target="_blank" rel="noopener">Source: SHURflo pump manual</a></p></div><div data-mk="1" hidden><div class="cs-metal motor"><div class="cs-paper"><div class="brandbar">FLOJET</div><p class="f">PUMP MODEL</p><p style="font-size:17px;font-weight:800;margin-top:6px">MOD : <span class="ring">03526-144</span><span class="tag">This is your number</span></p><p class="f" style="margin-top:10px">S/N : 12345678 <span style="color:#a3261b">(not this one)</span></p><p class="f" style="margin-top:6px">VOLTS &nbsp; AMPS &nbsp; FLOW &nbsp; PRESS</p></div></div><p class="cs-cap"><b>On the Motor, After MOD</b>The S/N line is the serial number. <a class="link" href="https://www.xylem.com/siteassets/brand/flojet/resources/manual/user-guide---triplex-automatic-water-system-pump-3426-3526-3626-models.pdf" target="_blank" rel="noopener">Source: Flojet user guide, cover photo</a></p></div><div data-mk="2" hidden><div class="cs-metal motor"><div class="cs-paper"><div class="brandbar red">REMCO</div><p class="f">POWER RV</p><p class="f" style="font-style:italic">3200 SERIES</p><p style="font-size:17px;font-weight:800;margin-top:6px"><span class="ring">3200-XXX-XXX</span><span class="tag">This is your number</span></p><i class="b" style="width:84%;margin:6px auto 0"></i><i class="b" style="width:66%;margin:5px auto 0"></i></div></div><p class="cs-cap"><b>On the Motor, Under 3200 Series</b>Remco's picture shows a number starting 3200. <a class="link" href="https://remcoindustries.com/wp-content/uploads/2021/10/3214-1C4-82L-Spec-Sheet.pdf" target="_blank" rel="noopener">Source: Remco spec sheet, pump photo</a></p></div><div data-mk="3" hidden><div class="cs-metal motor"><div class="cs-paper yellow"><div class="brandbar flow">Flow Max</div><p class="f">Voltage: 12VDC &nbsp; Fuse: 10 AMP</p><p style="font-size:17px;font-weight:800;margin-top:8px"><span class="ring">DS-01233-D</span><span class="tag">This is your number</span></p></div></div><p class="cs-cap"><b>On the Yellow Motor Label</b>Look for the number that starts with DS. Lippert also sells this pump as part 689052. <a class="link" href="https://cdn.shopify.com/s/files/1/0461/7758/3255/files/LIPERTINST00030.pdf" target="_blank" rel="noopener">Source: Lippert Flow Max manual</a></p></div></div></section>
 
     <h2>Before you take the old pump out</h2>
     <p>Turn off the pump switch and disconnect its power. Pull its fuse, or for a 115-volt pump, unplug it or turn off its breaker. Shut off and disconnect city water. Close the tank shutoff valve, or drain the tank. Then open a faucet to let the pressure off, and keep a bucket and towel under the fittings.</p>
@@ -78,7 +87,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
     </ul>
 
     <h2>What this does not do</h2>
-    <p>SHURflo's chart was last revised in June 2015 and lists only 20 old numbers. It covers SHURflo fresh water pumps, not other brands. A number that is missing may still have a replacement.</p>
+    <p>Of the makers we checked, only SHURflo publishes a chart from old pump numbers to new ones. That chart was last revised in June 2015, lists only 20 old numbers and covers only SHURflo. A number that is missing may still have a replacement.</p>
+    <p>For Flojet, Remco and Lippert numbers you get the maker's specs to shop with, not a replacement. Remco says its 3200 RV Series is a direct replacement in most RVs, and Lippert says Flow Max fits any OEM pump. Neither lists which old pumps that means, so check the volts, fittings and mounting holes yourself.</p>
     <p>It also does not tell you whether the pump is the problem. If it runs but moves no water, start with <a class="link" href="/guides/rv-water-pump-wont-prime">the water pump priming guide</a>.</p>
 
     <h2>Where to go next</h2>
@@ -88,10 +98,20 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
      <h3>Sources</h3>
      <ul>
       <li><a href="https://www.pentair.com/content/dam/extranet/spray-specialty/product-related/hypro_shurflo/shurflo/RV-Pump-Conversion-Chart.pdf" target="_blank" rel="noopener">SHURflo, RV Pump Conversion Chart, revised June 19, 2015</a>: every old number and replacement on this page, and the instruction that owners with a factory number buy the aftermarket part</li>
+      <li><a href="https://www.forestriverinc.com/brochures/0000/0000WaterPumpShurfloManual.pdf" target="_blank" rel="noopener">SHURflo, RV pump manual (PDF)</a>: the model number and date of manufacture are on the motor name plate</li>
+      <li><a href="https://www.xylem.com/siteassets/brand/flojet/resources/manual/user-guide---triplex-automatic-water-system-pump-3426-3526-3626-models.pdf" target="_blank" rel="noopener">Flojet, Triplex water system pump user guide (PDF)</a>: where the model number sits on the label</li>
+      <li><a href="https://www.depcopump.com/datasheets/flojet/R3526-Series_IOM_Manual.pdf" target="_blank" rel="noopener">Flojet, R3526 series manual, distributor copy (PDF)</a>: volts, flow and pressure for the R3426, R3526 and R3626 models</li>
+      <li><a href="https://newpar.newmarcorp.com/instance1Env99NEWMAR/html/images/110044.pdf" target="_blank" rel="noopener">Flojet, 3426 / 3526 / 3626 manual, Newmar copy (PDF)</a>: the specs for 03526-144</li>
+      <li><a href="https://www.xylem.com/siteassets/brand/flojet/resources/technical-brochure/flojet-rv-water-pump-r3426504a-datasheet.pdf" target="_blank" rel="noopener">Flojet, R3426504A data sheet (PDF)</a>: the specs for that model</li>
+      <li><a href="https://remcoindustries.com/wp-content/uploads/2021/10/3214-1C4-82L-Spec-Sheet.pdf" target="_blank" rel="noopener">Remco, 3214-1C4-82L spec sheet (PDF)</a>: the 12 volt pump and its label</li>
+      <li><a href="https://remcoindustries.com/wp-content/uploads/2021/10/3214-1C4-731A-Spec-Sheet.pdf" target="_blank" rel="noopener">Remco, 3214-1C4-731A spec sheet (PDF)</a>: the 24 volt pump</li>
+      <li><a href="https://remcoindustries.com/pump-products/rv-pumps/3200-rv-series/" target="_blank" rel="noopener">Remco, 3200 RV Series</a>: the direct replacement statement</li>
+      <li><a href="https://cdn.shopify.com/s/files/1/0461/7758/3255/files/LIPERTINST00030.pdf" target="_blank" rel="noopener">Lippert, Flow Max manual (PDF)</a>: model DS-01233-D and part 689052</li>
+      <li><a href="https://cdn.shopify.com/s/files/1/0461/7758/3255/files/LIPERTE00001_147.pdf" target="_blank" rel="noopener">Lippert, Flow Max sheet (PDF)</a>: part numbers, flow, pressure and the fits any OEM pump statement</li>
      </ul>
     </div>
 
-    <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Dec 23, 2026.</p>
+    <p class="reviewed">By <a class="link" href="/about">OriginRV</a>. Last reviewed on Jan 2, 2027.</p>
 
    </div>
   </div>
@@ -103,7 +123,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div id="site-footer" role="contentinfo"><!-- footer:start --><a class="to-top" href="/tools/rv-water-pump-finder#top" onclick="return RV.toTop()">Back to top</a><div class="foot-top"><div class="wrap"><div class="foot-grid"><div class="foot-brand"><a class="logo foot-logo" href="/"><img class="logo-word" src="/assets/img/brand/lockup-960.png?v=66e21c21" alt="OriginRV" width="960" height="270"></a><p>Every mile of the RV life, one toolkit.</p></div><div class="foot-col"><p class="foot-h"><span class="foot-h-t">Tools</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-tools" onclick="RV.toggleFoot(this)">Tools<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-tools"><a href="/tools/fuel-cost">Fuel cost calculator</a><a href="/tools/watts-to-amps">Watts to amps</a><a href="/tools/solar-sizing">Solar sizing</a><a href="/tools/battery-runtime">Battery runtime</a><a href="/tools/weight-calculator">Weight &amp; towing</a><a href="/tools/rv-loan">RV loan</a><a href="/tools/rv-recall-lookup">Recall lookup</a><a href="/tools/tire-date-code">Tire date code</a><a href="/tools/">All 17 tools</a></div></div><div class="foot-col"><p class="foot-h"><span class="foot-h-t">Guides</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-guides" onclick="RV.toggleFoot(this)">Guides<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-guides"><a href="/guides/">All guides</a><a href="/guides/#electrical-and-charging">Electrical and charging</a><a href="/guides/#heat-cool-and-appliances">Heating, cooling and appliances</a><a href="/guides/#water-and-plumbing">Water and plumbing</a><a href="/guides/#body-slides-and-jacks">Body, slides and jacks</a><a href="/guides/#tires-towing-and-weight">Tires, towing and weight</a><a href="/guides/#winter-storage">Winter storage</a></div></div><div class="foot-col foot-dir"><p class="foot-h"><span class="foot-h-t">Directory</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-directory" onclick="RV.toggleFoot(this)">Directory<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-directory"><a href="/directory/">Find RV service</a><a href="/directory/#claim">Add your business</a><a href="/directory/#seed">What a listing carries</a></div></div><div class="foot-col"><p class="foot-h"><span class="foot-h-t">Manuals</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-manuals" onclick="RV.toggleFoot(this)">Manuals<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-manuals"><a href="/manuals/">All RV manuals</a><a href="/manuals/brands">Owner manuals by brand</a><a href="/manuals/recalls">Recalls and bulletins</a><a href="/manuals/power-and-electrical">Electrical manuals</a><a href="/manuals/towing-and-running-gear">Towing manuals</a><a href="/manuals/kitchen-and-appliances">Kitchen manuals</a></div></div><div class="foot-col foot-co"><p class="foot-h"><span class="foot-h-t">Company</span><button type="button" class="foot-tog" aria-expanded="false" aria-controls="foot-l-company" onclick="RV.toggleFoot(this)">Company<span class="mm-chev" aria-hidden="true"></span></button></p><div class="foot-links" id="foot-l-company"><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="https://www.facebook.com/profile.php?id=61597856056801" rel="me noopener">Facebook</a></div></div></div></div><div class="wrap foot-bottom"><span>© 2026 OriginRV. All rights reserved.</span><span class="foot-credit">Third-party photographs appear under the licenses credited beside each one, resized for display.</span><span class="legal"><a href="/">Home</a><a href="/directory/">Directory</a><a href="/guides/">Guides</a><a href="/privacy">Privacy</a></span></div></div><!-- footer:end --></div>
 <script src="assets/js/config.js?v=1c357ef7"></script>
 <script src="assets/js/site.js?v=1e8d8669"></script>
-<script src="assets/js/pumpfinder.js?v=7703b839"></script>
+<script src="assets/js/pumpfinder.js?v=0fbae0c2"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -1451,7 +1451,7 @@
     "claims": []
   },
   "parts/index.html": {
-    "hash": "473b224dca9029ef",
+    "hash": "e48602be7235f81e",
     "status": "unverified",
     "verified_by": "2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "sources": [],
@@ -1607,17 +1607,17 @@
     ]
   },
   "tools/index.html": {
-    "hash": "4a5de07386e91657",
+    "hash": "72e2efc4617f585c",
     "status": "verified",
-    "verified_by": "Fresh separate check of PR 178, 2027-01-01, found the stale shore power figures; corrected to powerload.js and tested. Recheck follows. Not seen on a real phone.",
-    "verified_at": "2027-01-01",
+    "verified_by": "fresh Sonnet 5.6 review 2027-01-02: pump numbers checked against maker documents, PASS",
+    "verified_at": "2027-01-02",
     "sources": [],
     "spec": null,
     "spec_waived": true,
     "claims": []
   },
   "tools/rv-anode-rod.html": {
-    "hash": "1f5efc27b5324f99",
+    "hash": "61e14ae4581b612a",
     "status": "unverified",
     "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the change, PASS after re-check. One wording fix only. No spec, waived as before 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
     "verified_at": null,
@@ -1667,7 +1667,7 @@
     "claims": []
   },
   "tools/rv-toilet-valve.html": {
-    "hash": "d026334bef90638f",
+    "hash": "693f2f9744314989",
     "status": "unverified",
     "verified_by": null,
     "verified_at": null,
@@ -1689,10 +1689,10 @@
     "claims": []
   },
   "tools/rv-water-pump-finder.html": {
-    "hash": "d5ff238bbe9c14fa",
+    "hash": "f9d5aaf1baf89b82",
     "status": "verified",
-    "verified_by": "Fresh Claude Sonnet subagent review against SHURflo's chart, six findings fixed and rechecked, drafted by Claude Sonnet 5.6, 2026-12-23",
-    "verified_at": "2026-12-23",
+    "verified_by": "fresh Sonnet 5.6 review 2027-01-02: pump numbers checked against maker documents, PASS",
+    "verified_at": "2027-01-02",
     "sources": [],
     "spec": null,
     "spec_waived": true,
