@@ -65,7 +65,7 @@
         {
           "floorplan": "2400KTH",
           "src": "https://www.easttowestrv.com/alta/2400KTH/15616",
-          "read": "2026-12-26",
+          "read": "2027-01-01",
           "length_overall": "28' 1\"",
           "length_in": 337,
           "dry_weight_lb": 7343,
@@ -82,12 +82,13 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "Toy hauler. UVW used as dry weight. GVWR is not printed on this page. Fridge from the Luxe Decor Package and water heater from the Advantage Equipment Package, both marked Mandatory; the same package also lists a High Output On-Demand Tankless Water Heater."
+          "notes": "Toy hauler. UVW used as dry weight. GVWR is not printed on this page. Fridge from the Luxe Decor Package and water heater from the Advantage Equipment Package, both marked Mandatory; the same package also lists a High Output On-Demand Tankless Water Heater.",
+          "type": "toy-hauler"
         },
         {
           "floorplan": "2870KTH",
           "src": "https://www.easttowestrv.com/alta/2870KTH/15617",
-          "read": "2026-12-26",
+          "read": "2027-01-01",
           "length_overall": "33' 1\"",
           "length_in": 397,
           "dry_weight_lb": 8633,
@@ -104,21 +105,22 @@
           "water_heater_type": "tankless",
           "sleeps": null,
           "chassis": null,
-          "notes": "KTH plan; see line notes on toy haulers. UVW used as dry weight. GVWR is not printed on this page. Fridge from the Luxe Decor Package and water heater from the Advantage Equipment Package, both marked Mandatory; the same package also lists a High Output On-Demand Tankless Water Heater."
+          "notes": "Toy hauler. UVW used as dry weight. GVWR is not printed on this page. Fridge from the Luxe Decor Package and water heater from the Advantage Equipment Package, both marked Mandatory; the same package also lists a High Output On-Demand Tankless Water Heater.",
+          "type": "toy-hauler"
         },
         {
           "floorplan": "3250KXT",
-          "src": "https://www.easttowestrv.com/alta",
-          "read": "2026-12-26",
+          "src": "https://www.easttowestrv.com/alta/3250KXT/15605",
+          "read": "2027-01-01",
           "length_overall": "38' 5\"",
           "length_in": 461,
           "dry_weight_lb": 10334,
           "gvwr_lb": null,
           "hitch_weight_lb": 1195,
           "cargo_lb": 1366,
-          "fresh_gal": null,
-          "gray_gal": null,
-          "black_gal": null,
+          "fresh_gal": 55,
+          "gray_gal": 60,
+          "black_gal": 30,
           "lp": null,
           "fridge": null,
           "fridge_type": null,
@@ -126,7 +128,7 @@
           "water_heater_type": null,
           "sleeps": null,
           "chassis": null,
-          "notes": "Figures (hitch, UVW, CCC, length) from the lineup page; the floorplan page https://www.easttowestrv.com/alta/3250KXT/15605 was not read, so tanks and GVWR are not filled. The 2400KTH page groups 3250KXT with the KTH plans in its Alta Power Package note."
+          "notes": "UVW used as dry weight. GVWR is not printed on this page. The page calls it a travel trailer, though the 2400KTH page groups it with the KTH plans in its Alta Power Package note."
         },
         {
           "floorplan": "1885RB",
