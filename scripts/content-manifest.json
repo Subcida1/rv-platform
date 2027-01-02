@@ -1637,10 +1637,10 @@
     "claims": []
   },
   "tools/rv-converter-finder.html": {
-    "hash": "48a1ec0f50f3487f",
+    "hash": "f6842340fb971e9e",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for changed lines, corrections applied. Spec waived as before. Not seen on a real phone.",
-    "verified_at": "2026-12-31",
+    "verified_by": "Fresh Opus review 2027-01-02, no drafting context: sticker pictures and captions checked against their sources, four corrected and rechecked. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2027-01-02",
     "sources": [],
     "spec": null,
     "spec_waived": true,
