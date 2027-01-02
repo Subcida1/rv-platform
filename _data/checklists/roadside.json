@@ -143,7 +143,7 @@
     },
     {
      "id": "gas",
-     "text": "Smell propane: no flames, no switches. Get out, and close the tank valve if you can reach it safely",
+     "text": "Smell propane: get everyone out first, touch no switches or flames, and call 911 from a safe distance. Close the tank valve only if you can reach it safely",
      "when": [
       "propane"
      ]

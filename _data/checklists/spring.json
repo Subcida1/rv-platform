@@ -7,7 +7,7 @@
   "Full spring guide"
  ],
  "warn": [
-  "Look for damage and have the propane leak tested before you light anything. If you smell propane, get out first, touch no switches or flames, shut the tank valve only if you safely can, and call 911 from outside.",
+  "Look for damage and have the propane leak tested before you light anything. If you smell propane, get out first, touch no switches or flames, and call 911 from outside. Shut the tank valve only if you can reach it safely from outside. Stay out until it is checked.",
   "If a carbon monoxide alarm sounds, get everyone outside and call 911."
  ],
  "after": "Full detail is in <a href=\"guides/de-winterize-rv\">how to de-winterize an RV</a>. Heading out? Read <a href=\"guides/rv-trip-planner\">the trip planner</a>. Want it done for you? <a href=\"/directory/\">Find an RV technician</a>.",
@@ -396,6 +396,14 @@
      ]
     },
     {
+     "id": "fridgerecall",
+     "text": "If the fridge runs on propane, check its model and serial number for a recall before you start it. Some recalled fridges can start a fire. Leave it off if a recall was not repaired, if you cannot tell, or if it has yellow stains or an ammonia smell",
+     "link": [
+      "guides/rv-refrigerator-not-cooling",
+      "Fridge recalls"
+     ]
+    },
+    {
      "id": "fridge",
      "text": "Run the fridge a day ahead on each power source",
      "link": [
@@ -674,5 +682,22 @@
     }
    ]
   }
+ ],
+ "sources": [
+  [
+   "https://static.nhtsa.gov/odi/rcl/2010/RCONL-10V584-0123.pdf",
+   "Gulf Stream recall letter 10V584, on file with NHTSA, Norcold 1200 series fridges",
+   "a recalled fridge stays off until it is repaired"
+  ],
+  [
+   "https://static.nhtsa.gov/odi/rcl/2008/RCONL-08V325-6202.pdf",
+   "Keystone recall letter 08V325, on file with NHTSA, Dometic fridges",
+   "never on propane before the repair, and off at once with yellow residue or an ammonia smell"
+  ],
+  [
+   "https://www.thetford.com/us/recall-information/",
+   "Norcold, recall information",
+   "the recalled models and how to check yours"
+  ]
  ]
 }
