@@ -204,7 +204,7 @@
       },
       {
        "kind": "p",
-       "html": "Most makers use the same method. Carlisle, a trailer tire maker, does not: it says to keep its tires at the sidewall maximum. If your tire maker says that, use that number, but never go above the wheel's own limit. For the rest, determine the required pressure from the actual load on each individual tire. Set the pressure for the tire carrying the heaviest load, and set all tires on the axle to that same pressure. Weigh each axle end separately, then use the weight of the heaviest end to set the pressure for all tires on that axle."
+       "html": "Most makers use the same method. Carlisle, a trailer tire maker, does not: it says to keep its tires at the sidewall maximum. If your tire maker says that, use that number, but never go above the wheel's own limit. For the rest, if you are going into more detail with scale weights, work from the actual load on each individual tire. Set the pressure for the tire carrying the heaviest load, and set all tires on the axle to that same pressure. Weigh each axle end separately, then use the weight of the heaviest end to set the pressure for all tires on that axle."
       },
       {
        "kind": "list",
