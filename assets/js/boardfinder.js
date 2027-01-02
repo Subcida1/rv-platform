@@ -435,3 +435,15 @@
     module.exports = { norm: norm, core: core, find: find, predict: predict, render: render, index: index, DATA: DATA };
   }
 })();
+
+/* Plate pictures: the appliance chips show one drawing at a time. */
+(function () {
+  if (typeof document === 'undefined' || !document.querySelectorAll) return;
+  var buttons = document.querySelectorAll('[data-pickset="data-ap"] button');
+  Array.prototype.forEach.call(buttons, function (b) {
+    b.addEventListener('click', function () {
+      Array.prototype.forEach.call(buttons, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      Array.prototype.forEach.call(document.querySelectorAll('[data-ap]'), function (e) { e.hidden = e.getAttribute('data-ap') !== b.value; });
+    });
+  });
+})();
