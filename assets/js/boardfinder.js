@@ -125,7 +125,7 @@
       if (k === q || k === 'POLAR' + q) { exact.push(r); continue; }
       if (k.indexOf(q) === 0) { prefix.push(r); continue; }
       // N300 is not the Onan part 300-xxxx, and a parts-list row needs the same starting letters.
-      if (qc && qc.length >= 3 && core(r.key) === qc && !(lead(bare) && !lead(r.key) && r.kind === 'onan-part')
+      if (qc && qc.length >= 3 && core(r.key) === qc && !(lead(bare) && !lead(r.key) && r.kind === 'onan-part' && !/onan/i.test(query))
           && !(r.kind === 'more' && lead(bare) && lead(r.key) && lead(bare) !== lead(r.key))) byCore.push(r);
     }
     /* Dec 18, 2026: each match carries how it matched, so a near match (DM2652 shown as RM 2652)

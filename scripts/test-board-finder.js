@@ -239,6 +239,7 @@ if (fs.existsSync(PAGE)) {
 check('Norcold N 300 is not an Onan part', T.find('Norcold N 300').matches.length === 0);
 check('DFSADH 12111 is not DFSD12111', T.find('DFSADH 12111').matches.length === 0);
 check('Onan 300-3056 still answers', T.find('Onan 300-3056').matches.length > 0);
+check('Onan genset 300-3056 still answers', T.find('Onan genset 300-3056').matches.length > 0);
 check('N300 is not an Onan part', T.find('N300').matches.length === 0);
 check('DFSADH12111 is not DFSD12111', T.find('DFSADH12111').matches.length === 0);
 
