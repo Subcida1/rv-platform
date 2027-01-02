@@ -135,6 +135,14 @@
      "text": "Ask the dealer to have water, power, sewer and propane connected"
     },
     {
+     "id": "fridgerecall",
+     "text": "If the fridge also runs on propane, ask the dealer to check its model and serial number for a recall before they start it. Some recalled fridges can start a fire. It stays off until any recall is repaired",
+     "link": [
+      "guides/rv-refrigerator-not-cooling",
+      "Fridge recalls"
+     ]
+    },
+    {
      "id": "fridgeon",
      "text": "Ask for the fridge to be turned on the day before, on electric power, so you can check that it gets cold"
     },
@@ -594,5 +602,22 @@
   }
  ],
  "after_road": "Next: use the <a href=\"checklists/arriving\">campsite setup</a> and <a href=\"checklists/leaving\">leaving camp</a> checklists on a short first trip close to home.",
- "buying": true
+ "buying": true,
+ "sources": [
+  [
+   "https://static.nhtsa.gov/odi/rcl/2010/RCONL-10V584-0123.pdf",
+   "Gulf Stream recall letter 10V584, on file with NHTSA, Norcold 1200 series fridges",
+   "a recalled fridge stays off until it is repaired"
+  ],
+  [
+   "https://static.nhtsa.gov/odi/rcl/2008/RCONL-08V325-6202.pdf",
+   "Keystone recall letter 08V325, on file with NHTSA, Dometic fridges",
+   "never on propane before the repair, and off at once with yellow residue or an ammonia smell"
+  ],
+  [
+   "https://www.thetford.com/us/recall-information/",
+   "Norcold, recall information",
+   "the recalled models and how to check yours"
+  ]
+ ]
 }
