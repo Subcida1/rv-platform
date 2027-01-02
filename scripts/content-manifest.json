@@ -1679,10 +1679,10 @@
     "invalidated_at": "2026-12-26"
   },
   "tools/rv-water-filter.html": {
-    "hash": "8b497ad39c98d605",
-    "status": "unverified",
-    "verified_by": "Fresh no-context Claude Opus 5.6 reviewer, not the author: read the diff, checked every new figure against the opened source documents, ran the tools in a browser, re-checked its eight findings after the fixes. PASS. No spec, waived as before 2026-12-26 second review round: a few more lines changed by the session that wrote them, each source opened. A fresh check is still owed. 2026-12-26 leftover items: a few lines changed by the session that wrote them. A fresh check is still owed.",
-    "verified_at": null,
+    "hash": "3d4ad6a760eade6d",
+    "status": "verified",
+    "verified_by": "fresh Sonnet review: water filter drawings checked against cited sources, PASS",
+    "verified_at": "2027-01-02",
     "sources": [],
     "spec": null,
     "spec_waived": true,
