@@ -84,10 +84,10 @@
     "claims": []
   },
   "checklists/inspection.html": {
-    "hash": "2cf8149bbf2a5f35",
+    "hash": "72f7ecbf85718b17",
     "status": "verified",
-    "verified_by": "Fresh Claude review 2026-12-31, no drafting context (PR 173): sources reopened for each changed line, corrections applied word for word. Spec waived as before. Not seen on a real phone.",
-    "verified_at": "2026-12-31",
+    "verified_by": "Fresh Opus review 2027-01-01, no drafting context: both recall letters and the recall page reopened, its replacement wording and source labels applied. Recall check added before the fridge is run. Spec waived as before. Not seen on a real phone.",
+    "verified_at": "2027-01-01",
     "sources": [],
     "spec": null,
     "spec_waived": true,
