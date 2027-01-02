@@ -40,6 +40,8 @@
 
   // The figure the battery runtime tool uses for an inverter (assets/js/batteryruntime.js).
   var INVERTER_EFF = 0.88;
+  // What one 100 Ah battery gives there: lithium 12.8 V x 80 percent, lead-acid 12 V x 50 percent.
+  var LITHIUM_WH = 1024, LEAD_WH = 600;
   // A load that runs three hours or more stays under this share of the breaker (NFPA 70, cited on the page).
   var LONG_RUN = 80;
 
@@ -49,16 +51,22 @@
 
   var V = window.RVViz;
   function $(id) { return document.getElementById(id); }
-  function num(id) {
-    var el = $(id);
-    if (!el) return null;
-    var raw = String(el.value);
-    var v = parseFloat(raw.replace(/[^0-9.\-]/g, ''));
-    if (isNaN(v)) return null;
-    // "1.5kW" or "1.5 k" is kilowatts: read it as 1,500 watts, not 1.5. Dec 18, 2026.
-    if (id === 'e-watts' && /\d\s*k/i.test(raw)) v = v * 1000;
-    return v;
+  // One box as { v: the number or null, why: what to say when it cannot be read }. A figure copied off a label
+  // carries units: "1.5kW" is 1,500 watts, "500mA" is half an amp, and "12V 60W" is 60 watts, not 1,260. Two
+  // figures in the box's own unit ("1500-1800") are asked about, never read as the low one. Jan 1, 2027.
+  function read(id) {
+    var el = $(id), isW = id === 'e-watts', raw = el ? String(el.value) : '', all = [], m;
+    if (/\d\s*(k\s*|kilo)?(wh|watt-?\s?h|ah\b|amp-?\s?h|btu)/i.test(raw)) return { v: null, why: 'That is not ' + (isW ? 'watts' : 'amps') + '. Use the ' + (isW ? 'W or watts' : 'A or amps') + ' number on the label.' };
+    var text = raw.replace(/(\d)[,\s](?=\d{3}(?!\d))/g, '$1').replace(/milli\s*(?=amp|watt)/ig, 'm').replace(/kilo\s*(?=watt)/ig, 'k').replace(/(\d\s*k?)va\b/ig, '$1w');
+    var re = /(\d+(?:\.\d+)?|\.\d+)\s*(k|m(?=(?:a|amps?|w|watts?)\b))?\s*([wav])?/ig;
+    while ((m = re.exec(text))) all.push({ v: parseFloat(m[1]) * (/k/i.test(m[2] || '') ? 1000 : m[2] ? 0.001 : 1), u: (m[3] || '').toLowerCase() });
+    if (!all.length) return { v: null, why: '' };
+    var own = all.filter(function (x) { return x.u === (isW ? 'w' : 'a'); });
+    if (!own.length) own = all.filter(function (x) { return !x.u; });
+    if (own.length !== 1) return { v: null, why: own.length ? 'Type one number. For a range, use the higher one.' : 'Type the ' + (isW ? 'watts' : 'amps') + ' in this box, like ' + (isW ? '1500.' : '12.5.') };
+    return { v: /^\s*-/.test(text) ? -own[0].v : own[0].v, why: '' };
   }
+  function num(id) { return read(id).v; }
   // A reader's own figure is never replaced: the panel names which
   // one it converted, and only that one is converted. The two boxes
   // are cleared against each other on input so the reader cannot
@@ -71,6 +79,8 @@
   // in mind. A page that says "clear one" while refusing an answer
   // is guessing; this says which.
   function refusal(watts, amps) {
+    var why = read('e-watts').why || read('e-amps').why;
+    if (why) return why;
     if (watts !== null && amps !== null) {
       var stale = (lastTyped === 'e-watts') ? 'the amps box' : 'the watts box';
       return 'Both boxes have a number. Clear ' + stale + ', so the page knows which way to convert.';
@@ -104,14 +114,18 @@
   /* Dec 18, 2026: a converter that prints 125 amps at 12 volts and says nothing about what that
      current needs is the unsafe half of the answer. Only when watts were given. */
   var CORD = 'never an extension cord or power strip.';
+  // The running watts of an air conditioner fit a 15 amp breaker, so the sum alone said "Fine". The shore power
+  // tool refuses it, and so does this one.
+  function hasAc() { return chosen.some(function (i) { return i.id === 'air-conditioner'; }); }
+  var NO_AC = 'Do not run an air conditioner from a 15 amp outlet. Coleman-Mach\'s 48000 series manual calls for a 20 amp breaker. ';
   function outletWarning(watts) {
-    var a = watts / 120, out = '';
+    var a = watts / 120, out = hasAc() ? NO_AC : '';
     if (chosen.length < 2) {
-      if (a <= 12) return '';
-      return 'Over 12 amps at 120 volts: plug it straight into a wall outlet, ' + CORD + (a > 15 ? ' Too much for a 15 amp outlet.' : ' Too much to run for hours on a 15 amp outlet.');
+      if (a <= 12) return out;
+      return out + 'Over 12 amps at 120 volts: plug it straight into a wall outlet, ' + CORD + (a > 15 ? ' Too much for a 15 amp outlet.' : ' Too much to run for hours on a 15 amp outlet.');
     }
     var big = chosen.filter(function (i) { return i.w / 120 > 12; }).map(function (i) { return i.name; });
-    if (big.length) out = big.join(' and ') + ': over 12 amps ' + (big.length > 1 ? 'each' : 'on its own') + '. Plug ' + (big.length > 1 ? 'each' : 'it') + ' straight into a wall outlet, ' + CORD + ' ';
+    if (big.length) out += big.join(' and ') + ': over 12 amps ' + (big.length > 1 ? 'each' : 'on its own') + '. Plug ' + (big.length > 1 ? 'each' : 'it') + ' straight into a wall outlet, ' + CORD + ' ';
     if (a > 30) out += 'Together that is more than a 30 amp hookup can supply. On 30 amps, run fewer at once, and never run it all through one cord or power strip. <a class="link" href="/tools/shore-power-load">What your hookup can run</a>';
     else if (a > 15) out += 'Together that is too much for a 15 amp circuit. Split it between circuits, and never run it all through one cord or power strip.';
     else if (a > 12) out += 'Together that is too much to run for hours on a 15 amp circuit. Split it between circuits, and never run it all through one cord or power strip.';
@@ -149,9 +163,12 @@
     if (watts === null) { host.innerHTML = ''; return; }
     var t = chosen.length ? total(chosen) : total([{ w: watts, h: one, dc: false }]);
     var loss = !t.dc ? 'Includes inverter loss.' : t.dc === chosen.length ? 'Counted with the maker\'s DC adapter, so no inverter loss.' : 'Items with a DC adapter skip the inverter loss. The rest include it.';
+    // Counted like the battery runtime tool: a 100 Ah lithium battery gives 80 percent of 1,280 Wh, and the same
+    // size in lead-acid half of 1,200. Rounded up, because a battery short is the costly mistake.
+    var li = t.ah * 12 / LITHIUM_WH;
     host.innerHTML = V.top('', V.f(t.ah), 'amp-hours a day') + '<p class="note-sm">' + V.f(t.wh) + ' watt-hours. ' +
-      (t.ah < 100 ? 'About ' + V.f(Math.max(1, t.ah)) + '% of one 100 Ah lithium battery.' : 'That is ' + V.f(t.ah / 100, 1) + ' lithium batteries of 100 Ah.') +
-      ' Lead-acid needs about twice the bank. ' + loss +
+      (li <= 1 ? 'About ' + Math.ceil(li * 100 - 1e-9) + '% of what one 100 Ah lithium battery gives.' : 'That is ' + V.f(Math.ceil(li * 10 - 1e-9) / 10, 1) + ' lithium batteries of 100 Ah, using 80 percent of each.') +
+      ' Lead-acid needs about ' + V.f(LITHIUM_WH / LEAD_WH, 1) + ' times the bank. ' + loss +
       (fromAmps ? ' This counts your amps as 120-volt amps. For a 12-volt device, type its watts.' : '') + '</p>';
   }
 
@@ -159,8 +176,8 @@
     var host = $('e-breakers');
     if (!host) return;
     host.innerHTML = a === null ? '' : [15, 20, 30].map(function (b) {
-      var p = a / b * 100, k = p > 100 ? 'bad' : p > LONG_RUN ? 'warn' : 'ok';
-      return '<div><p><b>' + b + ' amp breaker</b><span>' + (k === 'bad' ? 'Too much' : k === 'warn' ? 'Short runs only' : 'Fine') + ', ' + V.f(a, 1) + ' A</span></p>' +
+      var p = a / b * 100, noAc = b === 15 && hasAc(), k = noAc || p > 100 ? 'bad' : p > LONG_RUN ? 'warn' : 'ok';
+      return '<div><p><b>' + b + ' amp breaker</b><span>' + (noAc ? 'Not for an air conditioner' : k === 'bad' ? 'Too much' : k === 'warn' ? 'Short runs only' : 'Fine') + ', ' + V.f(a, 1) + ' A</span></p>' +
         '<div class="sp-gauge ' + k + '" aria-hidden="true"><i style="width:' + Math.min(100, p).toFixed(1) + '%"></i><u></u></div></div>';
     }).join('');
   }
@@ -329,6 +346,10 @@
   window.RVWattsAmps = {
     compute: function (watts, volts) { return watts / volts; },
     total: total,
+    read: read,
+    INVERTER_EFF: INVERTER_EFF,
+    LITHIUM_WH: LITHIUM_WH,
+    LEAD_WH: LEAD_WH,
     VOLTS: VOLTS,
     MAX_WATTS: MAX_WATTS,
     MAX_AMPS: MAX_AMPS

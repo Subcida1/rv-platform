@@ -389,7 +389,7 @@
     },
     {
      "id": "wh",
-     "text": "Turn on the water heater only once it is full",
+     "text": "Turn on the water heater only once it is full. A tap can run while the tank is empty, so with the heater off and cool, lift the relief valve lever and check that water comes out",
      "link": [
       "guides/rv-water-heater-not-heating",
       "Not heating"
@@ -524,7 +524,7 @@
    "steps": [
     {
      "id": "age",
-     "text": "Read every tire date code, spare included. Goodyear says replace at six years",
+     "text": "Read every tire date code, spare included. Goodyear says replace at six years, Carlisle at five for its trailer tires",
      "link": [
       "tools/tire-date-code",
       "Decode the date"
@@ -604,14 +604,14 @@
     },
     {
      "id": "carlights",
-     "text": "Check the tow hitch and the towed car's lights",
+     "text": "Check the tow hitch, and the towed car's lights and brake",
      "when": [
       "towcar"
      ]
     },
     {
      "id": "brakes",
-     "text": "Electric trailer brakes: unplug the trailer cord from the tow vehicle, pull the breakaway pin and check the brakes hold against a gentle pull. Refit the pin, plug back in, then test the brakes at walking pace",
+     "text": "Electric trailer brakes, hitched, wheel chocks out, with the tow vehicle in park: unplug the trailer cord from the tow vehicle and pull the breakaway pin. With nobody near the wheels or hitch, release the tow vehicle's brake and ease forward gently: the trailer brakes should hold. Park again. Put the pin back, plug back in, then test the brakes at walking pace",
      "link": [
       "guides/trailer-brakes-required",
       "Brake rules"

@@ -171,10 +171,16 @@ let cur=null,hits=[],at=0;
 const seen={};
 models.forEach(x=>{const k='m-'+[x.n,x.t,x.b].map(norm).join('-');seen[k]=(seen[k]||0)+1;x.k=seen[k]>1?k+'-'+seen[k]:k;});
 const inp=$('bh-q'),ul=$('bh-list'),more=$('bh-count');
-const find=typed=>{const words=typed.toLowerCase().split(/\s+/).map(norm).filter(Boolean);
-  const all=words.join('');
-  return models.filter(x=>{const h=norm(x.n+x.b+label(x.t));return words.every(w=>h.includes(w))})
-    .sort((a,b)=>norm(b.n).startsWith(all)-norm(a.n).startsWith(all));};
+// What people type around a model name: a year, "class b" for a camper van, 5th, gray, a floorplan.
+const plain=s=>s.toLowerCase().replace(/\bgr[ae]y/g,'gray').replace(/\b5th\b/g,'fifth');
+const text=x=>norm(x.n)+' '+norm(plain(x.n))+' '+norm(x.b)+' '+norm(label(x.t))+(x.t==='class-b'?' classb':'');
+const find=typed=>{const words=plain(typed).replace(/\bclass[\s-]*([abc])(?![a-z0-9])/g,' class$1 ').replace(/\b(?:19|20)\d\d\b/g,' ')
+    .split(/\s+/).map(norm).filter(w=>w&&w!=='rv'&&w!=='rvs');
+  const look=ws=>{const all=ws.join('');return ws.length?models.filter(x=>{const h=text(x);return ws.every(w=>h.includes(w))})
+    .sort((a,b)=>norm(plain(b.n)).startsWith(all)-norm(plain(a.n)).startsWith(all)):[];};
+  const all=look(words);
+  // Nothing by every word: leave out the ones with a number in them, which are floorplans.
+  return all.length?all:look(words.filter(w=>!/\d/.test(w)));};
 const mark=()=>{[...ul.children].forEach((li,i)=>li.classList.toggle('on',i===at));const li=$('bh-o'+at);
   if(!li)return inp.removeAttribute('aria-activedescendant');inp.setAttribute('aria-activedescendant','bh-o'+at);
   li.scrollIntoView({block:'nearest'});};
@@ -183,7 +189,7 @@ const badge=x=>{const n=x.r.length||x.fr.length;return n?`<em>${n} ${x.r.length?
 // Typing shows matches in place of everything under the box.
 const close=()=>{ul.hidden=true;more.hidden=true;inp.setAttribute('aria-expanded','false');inp.setAttribute('aria-activedescendant','');$('bh-rest').hidden=!!cur;$('bh-mine').hidden=!cur;};
 const show=typed=>{const all=find(typed);hits=all.slice(0,8);at=0;
-  ul.innerHTML=hits.map((x,i)=>`<li role="option" id="bh-o${i}" data-i="${i}" aria-selected="${x===cur}"><span><b>${esc(x.n)}</b><small>${esc(x.b)}, ${label(x.t).toLowerCase()}, ${x.y.replace('-',' to ')}</small></span>${stale?'':badge(x)}<i aria-hidden="true">&#8250;</i></li>`).join('')||'<li role="presentation">No match. Try fewer letters.</li>';
+  ul.innerHTML=hits.map((x,i)=>`<li role="option" id="bh-o${i}" data-i="${i}" aria-selected="${x===cur}"><span><b>${esc(x.n)}</b><small>${esc(x.b)}, ${label(x.t).toLowerCase()}, ${x.y.replace('-',' to ')}</small></span>${stale?'':badge(x)}<i aria-hidden="true">&#8250;</i></li>`).join('')||'<li role="presentation">No match. Try only the model name, like Salem.</li>';
   more.textContent=all.length>8?`${all.length-8} more. Keep typing.`:'';more.hidden=!more.textContent;
   ul.hidden=false;inp.setAttribute('aria-expanded','true');$('bh-rest').hidden=true;$('bh-mine').hidden=true;mark();};
 const shut=()=>{close();inp.value=cur?cur.n:'';};
@@ -197,7 +203,9 @@ const draw=want=>{
   let recalls=`<p class="bh-small">Our recall list is out of date, so it is hidden. <a class="link" href="https://www.nhtsa.gov/recalls">Check the federal recall site</a>.</p>`;
   if(!stale){
     const n=x.r.length,m=x.fr.length;
-    const fold=ids=>ids.slice(0,3).map(i=>D.recalls[i]).join('')+(ids.length>3?`<details class="bh-more"><summary>Show ${ids.length-3} more</summary>${ids.slice(3).map(i=>D.recalls[i]).join('')}</details>`:'');
+    // Recalls with advice to follow until the repair (bh-warn, set by the builder) come first and never fold.
+    const fold=all=>{const urgent=i=>D.recalls[i].includes('bh-warn'),now=all.filter(urgent),ids=[...now,...all.filter(i=>!urgent(i))],n=Math.max(3,now.length),cards=a=>a.map(i=>D.recalls[i]).join('');
+      return cards(ids.slice(0,n))+(ids.length>n?`<details class="bh-more"><summary>Show ${ids.length-n} more</summary>${cards(ids.slice(n))}</details>`:'');};
     recalls=`<h3>${n?`${n} recall${n>1?'s':''} since 2023 name${n>1?'':'s'} this line`:'We found no recall since 2023 naming this model'}</h3>
       <p class="bh-small">Reports use different names and cover only some units, so this is not an all-clear. Recalls before 2023, and ones filed by parts or chassis makers, are not listed. Ask Forest River or your dealer to check your VIN. <a class="link" href="/tools/rv-recall-lookup">Look up recalls</a>.</p>${fold(x.r)}
       ${m?`<h3>${m} ${n?'more ':''}name${m>1?'':'s'} the ${esc(x.f)} family</h3><p class="bh-small">These may or may not include your model.</p>${fold(x.fr)}`:''}`;
@@ -207,8 +215,8 @@ const draw=want=>{
   const next=[...$('bh-next').content.children].filter(a=>!a.dataset.brand||a.dataset.brand===x.b).map(a=>a.outerHTML).join('');
   g.innerHTML=`<p class="bh-back"><button type="button" class="link">Change model</button></p>
     <div class="bh-card"><div class="bh-scene"><h2>${esc(x.n)}</h2><p>${x.b===x.n?'':esc(x.b)+'. '}Manuals for ${y.length>1?y[0]+' to '+last:y[0]}</p>${pic(x.t,label(x.t))}<p class="bh-from">Drawing shows the type, not your exact model</p></div>
-    <div class="bh-acts"><a class="btn btn-primary" href="${esc(x.u)}" target="_blank" rel="noopener">${direct?'Open':'Find'} the ${esc(x.n)} Manual</a>
-    <p class="bh-small">${direct?`Opens the ${last} manual on Forest River's site. No sign-up.`:`Opens Forest River's manual site. Pick ${last}, then your model.`}</p></div></div>
+    <div class="bh-acts"><a class="btn btn-primary" href="${esc(x.u)}" target="_blank" rel="noopener">${direct?'Open the '+last:'Find the'} ${esc(x.n)} Manual</a>
+    <p class="bh-small">${direct?`Opens the ${last} manual on Forest River's site. No sign-up.${y.length>1?' Is yours older? Pick your year on <a class="link" href="https://forestriverinc.help/">Forest River\'s manual site</a>.':''}`:`Opens Forest River's manual site. Pick ${x.t.startsWith('class')?'Motorized':'Towable'} RVs, then ${y.length>1?'your year':last} and your model.`}</p></div></div>
     <div class="bh-specs"></div>
     <h2 class="man-h2">Recalls</h2><p class="bh-small">Recall repairs are usually free, though very old units can be excluded. Your dealer or Forest River does them.</p><div class="bh-card bh-acts">${recalls}</div>
     <h2 class="man-h2">More for your RV</h2><div class="bh-card">${next}</div>`;

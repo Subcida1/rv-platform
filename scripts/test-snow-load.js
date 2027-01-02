@@ -125,9 +125,12 @@ check('over the rating tells the reader to clear it', /<b>Clear the snow<\/b>/.t
 check('and links how to do it safely', /snow-load#clear/.test(L.html));
 
 /* ROUNDING vs VERDICT. The verdict is chosen from the SAME rounded number the reader sees. Water mode
-   has no wet reading, so it shows the edges cleanly: 5.79 inches of water is 30.1, 100.4 percent of 30. */
+   has no wet reading, so it shows the edges cleanly. Jan 1, 2027: a share rounds up. 5.79 inches of water is
+   30.1, 100.4 percent of 30, and it used to show as 100 and "Clear it soon". */
 L = load({ mode: 'water', we: '5.79', rating: '30' });
-check('a shown 100 percent is the edge, not over', /That is 100 percent/.test(L.html) && /<b>Clear it soon<\/b>/.test(L.html), L.html.slice(0, 160));
+check('100.4 percent is over, and never shows as 100', /That is 101 percent/.test(L.html) && /<b>Clear the snow<\/b>/.test(L.html), L.html.slice(0, 160));
+L = load({ depth: '14.4', rating: '30' });   // old or wet is exactly 30
+check('a shown 100 percent is the edge, not over', /old or wet, it is 100 percent/.test(L.html) && /<b>Clear it soon<\/b>/.test(L.html), L.html.slice(0, 260));
 {
   const r = L.api.compute({ mode: 'depth', depth: '21.6', rating: '30' });
   check('exactly 90 percent is still under', r.shown === 90 && r.verdict === 'UNDER THE RATING');
@@ -138,6 +141,30 @@ L = load({ depth: '12', len: '28' });
 check('12 inches on 28 feet is about 3,350 lb', /<b>3,350<\/b> <span>lb/.test(L.html), L.html.slice(0, 200));
 check('and up to 5,600 lb old or wet', /5,600 lb/.test(L.html));
 check('it says how big a roof it assumed', /28 feet long and about 8 wide/.test(L.html));
+
+/* LENGTH: 28'6" used to read as 286 and was cut to 60 feet. */
+check('28 feet 6 inches is read as 28.5', ["28'6\"", "28' 6\"", '28 ft 6 in', '28.5'].every(x => /28\.5 feet long/.test(load({ depth: '12', len: x }).html)));
+check('a length it cannot read or use is asked about', ['286', 'abc', '3', '28-6'].every(x => /Check the RV length/.test(load({ depth: '12', len: x }).html)));
+check('a blank length is the 28 foot example', /28 feet long/.test(load({ depth: '12', len: '' }).html));
+
+/* ICE (Jan 1, 2027). FEMA: a little under 5 lb/ft2 an inch. 8 inches of snow over 2 of ice on a 20 rating came out green. */
+L = load({ depth: '8', ice: '2', rating: '20' });
+check('8 inches of snow over 2 of ice is past a 20 rating', /<b>Clear the snow<\/b>/.test(L.html) && /old or wet, it is 134 percent/.test(L.html), L.html.slice(0, 400));
+check('and the ice sum is shown', /Ice: 2 x 5 = 10 lb/.test(L.how));
+L = load({ depth: '', ice: '2' });
+check('2 inches of ice alone, no rating, warns as Jayco does', /<b>Clear it soon<\/b>/.test(L.html) && /2 inches of ice</.test(L.html) && !/inches of snow over/.test(L.html));
+check('and it is not compared with the makers', !/less snow than/.test(L.html) && !/less snow than/.test(load({ depth: '3', ice: '1' }).html));
+L = load({ depth: '2' });
+check('2 inches with no ice typed says it counts snow only', /less snow than Jayco and Keystone/.test(L.html) && /counts snow only/.test(L.html));
+check('a green answer says it counts snow only', /sp-say ok/.test(load({ depth: '4', rating: '30' }).html) && /counts snow only/.test(load({ depth: '4', rating: '30' }).html));
+check('ice counts in the water box too', Math.abs(L.api.compute({ mode: 'water', we: '1', ice: '1' }).load - 10.2) < 1e-9);
+['2 ft', '1-2', 'abc', '-1', '30', '1/2'].forEach(x => check('ice typed as ' + x + ' is asked about', /Check the ice/.test(load({ depth: '4', ice: x, rating: '30' }).html)));
+check('ice does not rescue a depth it cannot read', /Snow depth has to be a number/.test(load({ depth: 'abc', ice: '1' }).html));
+{
+  const page = fs.readFileSync(path.join(ROOT, 'tools/snow-load.html'), 'utf8');
+  check('the page has the ice box and names both Jayco manuals', /id="ice"/.test(page) && /pop-up camping trailers gives no depth/.test(page));
+  check('Keystone\'s figure carries its manual year', /Keystone's 2026 (owner's )?manual/.test(page) && !/Keystone rates the roofs/.test(page));
+}
 
 /* NOTHING ENTERED IS NOT AN ERROR. */
 L = load({ depth: '', we: '' });
@@ -199,6 +226,9 @@ check('14 inches with no rating says clear it soon', /Clear it soon/.test(load({
 check('18 inches with no rating says clear the snow', /Clear the snow/.test(load({ depth: '18' }).html));       // old or wet 37.5
 check('and says the reader\'s own roof may be built for less', /Yours may be built for less/.test(load({ depth: '4' }).html));
 check('a typed rating is measured against, not the makers\' figures', !/Boxabl/.test(load({ depth: '18', rating: '40' }).html));
+
+const iceOnly = load({ depth: '', ice: '1', rating: '30' }).html;
+check('ice with no snow says nothing about old or wet snow, and never to chop it', !/If the snow is old/.test(iceOnly) && /Never chop or chip/.test(iceOnly));
 
 console.log('\n' + (failed ? failed + ' failure(s)' : 'snow load calculator: all checks passed'));
 process.exit(failed ? 1 : 0);

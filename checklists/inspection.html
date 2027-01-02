@@ -87,7 +87,8 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 </div></fieldset>
 <div class="tally"><p role="status" id="cl-count"></p><button type="button" class="linkish" id="cl-hidden" hidden></button></div><progress id="cl-bar" value="0" max="1" aria-label="Steps done"></progress>
 <section data-group><h2>Before you go</h2>
-<div data-step><label><input type="checkbox" data-id="hookups"> <span>Ask the seller to have water, power and propane ready, the battery charged, and the generator and water heater cold. Ask them to start the fridge on shore power the day before</span></label></div>
+<div data-step><label><input type="checkbox" data-id="hookups"> <span>Ask the seller to have water, power and propane ready, the battery charged, and the generator and water heater cold</span></label></div>
+<div data-step><label><input type="checkbox" data-id="fridgeon"> <span>If the fridge also runs on propane, get its model and serial number and check for a recall first. Some recalled fridges can start a fire. Leave it off if it has a recall that was not repaired, if you cannot tell, or if it has yellow stains or an ammonia smell. Otherwise, ask the seller to start it on shore power the day before</span></label></div>
 <div data-step data-when="motorhome"><label><input type="checkbox" data-id="coldeng"> <span>Ask for the engine to be cold too</span></label></div>
 <div data-step data-when="road"><label><input type="checkbox" data-id="recalls"> <span>Look up recalls by VIN</span></label><a class="link" href="tools/rv-recall-lookup">Recall lookup →</a></div>
 <div data-step data-when="motorhome+!bus"><label><input type="checkbox" data-id="recallsm"> <span>Check recalls for both the chassis and the RV body</span></label></div>
@@ -158,7 +159,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <div data-step data-when="propane"><label><input type="checkbox" data-id="burner"> <span>Only after it passes: light the stove, then the furnace. Look for soot outside at the furnace vent</span></label><a class="link" href="guides/rv-furnace-carbon-monoxide">Furnace and CO →</a></div>
 <div data-step><label><input type="checkbox" data-id="wh"> <span>Run the water heater on every power source it has</span></label><a class="link" href="guides/rv-water-heater-not-heating">Water heater →</a></div>
 <div data-step data-when="absorption"><label><input type="checkbox" data-id="absorb"> <span>Look at the back of the fridge for yellow stains and smell for ammonia before you test it further. Either one means the cooling unit has failed: switch it off, close the propane at the tank, and air the RV out</span></label></div>
-<div data-step><label><input type="checkbox" data-id="fridge"> <span>Run the fridge on every power source it has</span></label><a class="link" href="guides/rv-refrigerator-not-cooling">Fridge guide →</a></div>
+<div data-step><label><input type="checkbox" data-id="fridge"> <span>Run the fridge on every power source it has. Leave a propane fridge off if it has a recall that was not repaired, if you cannot tell, or if it has yellow stains or an ammonia smell</span></label><a class="link" href="guides/rv-refrigerator-not-cooling">Fridge guide →</a></div>
 <div data-step data-when="alde aquahot"><label><input type="checkbox" data-id="hydronic"> <span>Run the hydronic heat and hot water. Check the fluid level, look for leaks and ask when the fluid was last changed</span></label></div>
 </section>
 <section data-group><h2>Drive or tow it</h2>
@@ -191,6 +192,12 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <li data-when="wheels"><b>Tire gauge.</b> Check the tires cold.</li>
 </ul>
 <p>For a costly RV, pay an independent inspector as well, one the seller did not pick. <a href="/directory/">Find an RV technician</a>. Buying new? Use the <a href="checklists/delivery">new RV walkthrough</a>.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a class="link" href="https://static.nhtsa.gov/odi/rcl/2010/RCONL-10V584-0123.pdf" target="_blank" rel="noopener">Gulf Stream recall letter 10V584, on file with NHTSA, Norcold 1200 series fridges</a>: a recalled fridge stays off until it is repaired</li>
+<li><a class="link" href="https://static.nhtsa.gov/odi/rcl/2008/RCONL-08V325-6202.pdf" target="_blank" rel="noopener">Keystone recall letter 08V325, on file with NHTSA, Dometic fridges</a>: never on propane before the repair, and off at once with yellow residue or an ammonia smell</li>
+<li><a class="link" href="https://www.thetford.com/us/recall-information/" target="_blank" rel="noopener">Norcold, recall information</a>: the recalled models and how to check yours</li>
+</ul>
  </div>
  </div>
 </main>
