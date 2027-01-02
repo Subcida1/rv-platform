@@ -136,7 +136,11 @@
    "steps": [
     {
      "id": "hookups",
-     "text": "Ask the seller to have water, power and propane ready, the battery charged, and the generator and water heater cold. Ask them to start the fridge on shore power the day before"
+     "text": "Ask the seller to have water, power and propane ready, the battery charged, and the generator and water heater cold"
+    },
+    {
+     "id": "fridgeon",
+     "text": "If the fridge also runs on propane, get its model and serial number and check for a recall first. Some recalled fridges can start a fire. Leave it off if it has a recall that was not repaired, if you cannot tell, or if it has yellow stains or an ammonia smell. Otherwise, ask the seller to start it on shore power the day before"
     },
     {
      "id": "coldeng",
@@ -643,7 +647,7 @@
     },
     {
      "id": "fridge",
-     "text": "Run the fridge on every power source it has",
+     "text": "Run the fridge on every power source it has. Leave a propane fridge off if it has a recall that was not repaired, if you cannot tell, or if it has yellow stains or an ammonia smell",
      "link": [
       "guides/rv-refrigerator-not-cooling",
       "Fridge guide"
@@ -749,6 +753,11 @@
     }
    ]
   }
+ ],
+ "sources": [
+  ["https://static.nhtsa.gov/odi/rcl/2010/RCONL-10V584-0123.pdf", "Gulf Stream recall letter 10V584, on file with NHTSA, Norcold 1200 series fridges", "a recalled fridge stays off until it is repaired"],
+  ["https://static.nhtsa.gov/odi/rcl/2008/RCONL-08V325-6202.pdf", "Keystone recall letter 08V325, on file with NHTSA, Dometic fridges", "never on propane before the repair, and off at once with yellow residue or an ammonia smell"],
+  ["https://www.thetford.com/us/recall-information/", "Norcold, recall information", "the recalled models and how to check yours"]
  ],
  "tips": [
   {
