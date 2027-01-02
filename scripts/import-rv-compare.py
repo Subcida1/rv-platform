@@ -135,6 +135,7 @@ for (b,l),rs in sorted(rows.items()):
                 if dry and gvwr and cargo and dry+cargo>gvwr+50:
                     v[2]=v[3]=None;marks.pop('gvwr_lb',None);marks.pop('cargo_lb',None)
                 plans[f['floorplan']]=[f['floorplan'],f['source'],r['type']]+v+[tidy({**extra(f),**layout(f),'v':marks})]
+                verify.maker_figures(plans[f['floorplan']])
     if plans:
         name=f'{l} ({y})' if y else l
         out.setdefault(b,{})[name]=list(plans.values()); n+=len(plans)
