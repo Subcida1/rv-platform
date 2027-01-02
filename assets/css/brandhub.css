@@ -91,7 +91,9 @@
 .bh-tall td{padding-top:34px}
 .bh-tall th:first-child,.bh-tall td:first-child{width:0;max-width:0;vertical-align:top;padding-top:9px}
 .bh-tall th:first-child{padding-top:0}
-@media(max-width:359px){.bh-tall{font-size:13px}.bh-tall small{width:9px;font-size:8px}}
+@media(max-width:359px){.bh-tall{font-size:13px}.bh-tall th{font-size:11px}.bh-tall td{padding-left:1px;padding-right:1px}.bh-tall td:first-child{padding-left:8px}.bh-cmp.bh-tall small{width:9px;font-size:8px}.bh-cmp.bh-tall i{font-size:10px}}
+/* Measured with every row bold, as a selected row is, so tapping a row never switches the layout. */
+.bh-size td{font-weight:700}
 .bh-cmp tr[data-j]{cursor:pointer}
 .bh-cmp tr[data-j]:hover td,.bh-cmp tr.on td{background:var(--tint-bg)}
 .bh-cmp tr.on td{font-weight:700;border-top-color:var(--brand)}
