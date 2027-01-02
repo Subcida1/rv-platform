@@ -329,7 +329,7 @@
         {
           "floorplan": "265TH",
           "src": "https://www.jayco.com/rvs/travel-trailers/2027-jay-flight/265th/",
-          "read": "2026-12-26",
+          "read": "2027-01-01",
           "length_overall": "30' 4\"",
           "length_in": 364,
           "dry_weight_lb": 5260,
@@ -346,7 +346,8 @@
           "water_heater_type": "tankless",
           "sleeps": 4,
           "chassis": null,
-          "notes": "Toy hauler floorplan within the Jay Flight line. Weight is the page's Unloaded Vehicle Weight. LP is the spec table's Propane Unit (lbs). Fridge is from the mandatory Customer Value Package list, not the spec table."
+          "notes": "Toy hauler floorplan within the Jay Flight line. Weight is the page's Unloaded Vehicle Weight. LP is the spec table's Propane Unit (lbs). Fridge is from the mandatory Customer Value Package list, not the spec table.",
+          "type": "toy-hauler"
         },
         {
           "floorplan": "180LKW",

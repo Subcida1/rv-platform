@@ -414,6 +414,9 @@ for label, actual in (("RV troubleshooting guides", len(guide_files)),
         bad.append("index.html renders %s for %s but the counter animates to %s -- a reader "
                    "without JavaScript sees the rendered one (run scripts/sync-counts.py)"
                    % (m.group(2), label, m.group(1)))
+_g = (ROOT / "guides" / "index.html").read_text(encoding="utf-8")
+if C.sync_group_counts(idx, _g) != (idx, _g):
+    bad.append("a guide-group count does not match its links (run scripts/sync-counts.py)")
 print("  clean" if not bad else "\n".join("  " + b for b in bad))
 if bad:
     fails.append("homepage figures")
@@ -1307,7 +1310,7 @@ print("\n=== every class used in a page has a rule, or a js- prefix ===")
 # A class with no rule is either a typo, a leftover, or a script hook. The js- prefix
 # marks the third case, so this check needs no exception list. It has already caught
 # one real bug: a utility used in markup that was never defined in the stylesheet.
-css = "".join((ROOT / "assets" / "css" / n).read_text(encoding="utf-8") for n in ("style.css", "solar.css", "battery.css", "shore.css", "viz.css", "recall.css", "brandhub.css", "rvspecs.css", "rvgear.css", "converter.css", "pump.css"))
+css = "".join((ROOT / "assets" / "css" / n).read_text(encoding="utf-8") for n in ("style.css", "solar.css", "battery.css", "shore.css", "viz.css", "recall.css", "brandhub.css", "rvspecs.css", "rvgear.css", "converter.css", "pump.css", "boardfinder.css", "toiletvalve.css", "anoderod.css", "waterfilter.css"))
 defined = set(re.findall(r"\.([a-zA-Z][\w-]*)", css))
 orphans = {}
 for page in pages:

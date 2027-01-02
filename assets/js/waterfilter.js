@@ -76,6 +76,7 @@
       ]
     },
     diameter: {
+      art: '<svg class="wf-q" viewBox="0 0 330 130" role="img" aria-label="A narrow cartridge 2.5 inches across and a wide one 4.5 inches across"><rect class="wf-cart" x="55" y="16" width="34" height="70" rx="3"/><ellipse class="wf-black" cx="72" cy="16" rx="17" ry="5"/><path class="wf-dim" d="M55 100H89M55 94v12M89 94v12"/><text x="72" y="122">2.5 in across</text><rect class="wf-cart" x="189" y="16" width="62" height="70" rx="3"/><ellipse class="wf-black" cx="220" cy="16" rx="31" ry="5"/><path class="wf-dim" d="M189 100H251M189 94v12M251 94v12"/><text x="220" y="122">4.5 in across</text></svg>',
       legend: 'How wide is the old cartridge?',
       note: 'Measure across the body, not the end cap. This is the measurement the format is built on.',
       options: [
@@ -84,6 +85,7 @@
       ]
     },
     length: {
+      art: '<svg class="wf-q" viewBox="0 0 330 160" role="img" aria-label="Cartridges 5, 10 and 20 inches long, measured end to end"><rect class="wf-cart" x="50" y="106" width="28" height="28" rx="3"/><ellipse class="wf-black" cx="64" cy="106" rx="14" ry="5"/><path class="wf-dim" d="M92 106V134M86 106h12M86 134h12"/><text x="70" y="154">5 in</text><rect class="wf-cart" x="145" y="78" width="28" height="56" rx="3"/><ellipse class="wf-black" cx="159" cy="78" rx="14" ry="5"/><path class="wf-dim" d="M187 78V134M181 78h12M181 134h12"/><text x="165" y="154">10 in</text><rect class="wf-cart" x="240" y="22" width="28" height="112" rx="3"/><ellipse class="wf-black" cx="254" cy="22" rx="14" ry="5"/><path class="wf-dim" d="M282 22V134M276 22h12M276 134h12"/><text x="260" y="154">20 in</text></svg>',
       legend: 'How long is the old cartridge?',
       note: 'Measure the body end to end. A nominal 10 inch cartridge is usually about 9 7/8 inches, because the housing end caps and the O-ring take the difference.',
       options: [
@@ -209,6 +211,7 @@
     return '<div class="panel panel-24">\n' +
       '      <h2 class="form-legend">' + esc(q.legend) + '</h2>\n' +
       '      <p class="note-sm mb-10">' + esc(q.note) + '</p>\n' +
+      (q.art ? '      ' + q.art + '\n' : '') +
       '      <div class="flex gap sp-10 flex-wrap">\n       ' + buttons + '\n      </div>\n' +
       '     </div>';
   }

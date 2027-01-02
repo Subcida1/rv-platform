@@ -12,8 +12,10 @@
       return { el: line, text: line.getAttribute('data-s'), type: line.getAttribute('data-t'),
         rows: [].slice.call(line.querySelectorAll('tbody tr')).map(function (row) {
           /* the line's model year, or the row's own where that floorplan is another year */
-          var own = row.querySelector('th small'), at = own || line.querySelector('.rs-small');
-          return { el: row, text: row.querySelector('a').textContent.toLowerCase(),
+          var own = row.querySelector('th small:not(.rs-kind)'), at = own || line.querySelector('.rs-small');
+          /* a toy hauler inside a travel trailer line: found under both types, and by the words */
+          var kind = row.querySelector('.rs-kind'), words = kind ? kind.textContent.toLowerCase() : '';
+          return { el: row, text: (row.querySelector('a').textContent.toLowerCase() + ' ' + words).trim(), type: words.replace(' ', '-'),
             year: (/\b20\d\d\b/.exec(at.textContent) || [''])[0] };
         }) };
     }) };
@@ -50,7 +52,7 @@
   function known(words) {
     return words.filter(function (w) {
       return w.length > 1 && makers.some(function (m) {
-        return m.lines.some(function (l) { return (!type || l.type === type) && fits([w], l.text, ''); });
+        return m.lines.some(function (l) { return (!type || l.type === type || l.rows.some(function (r) { return r.type === type; })) && fits([w], l.text, ''); });
       });
     });
   }
@@ -76,10 +78,10 @@
     makers.forEach(function (maker) {
       var any = false;
       maker.lines.forEach(function (line) {
-        var right = !type || line.type === type;
         var shown = 0;
         line.rows.forEach(function (row) {
           /* "2027 jay flight": the year is not part of a floorplan's name */
+          var right = !type || line.type === type || row.type === type;
           var hit = right && fits(words.filter(function (w) { return w !== row.year; }), line.text, row.text);
           row.el.hidden = !hit;
           if (hit) shown++;
