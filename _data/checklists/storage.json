@@ -579,8 +579,8 @@
      "id": "fridgerecall",
      "text": "If the fridge runs on propane, check its model and serial number for a recall before you start it. Some recalled fridges can start a fire. Leave it off if a recall was not repaired, if you cannot tell, or if it has yellow stains or an ammonia smell",
      "link": [
-      "tools/rv-recall-lookup",
-      "Recall lookup"
+      "guides/rv-refrigerator-not-cooling",
+      "Fridge recalls"
      ]
     },
     {

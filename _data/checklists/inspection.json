@@ -610,7 +610,7 @@
     },
     {
      "id": "leak",
-     "text": "Get a propane leak test from a qualified technician or your inspector. Light nothing until it passes. If you smell propane, get out first, touch no switches or flames, and call 911 from outside",
+     "text": "Get a propane leak test from a qualified technician or your inspector. Light nothing until it passes. If you smell propane, get out first, touch no switches or flames, and call 911 from outside. Stay out until it is checked",
      "when": [
       "propane"
      ],
