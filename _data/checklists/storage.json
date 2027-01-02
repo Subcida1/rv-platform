@@ -576,6 +576,14 @@
      "text": "Keep the water heater's gas and power off. If it is in bypass, set the valves back to normal. No smoking or flames near the hot tap: a tank heater that sat two weeks or more can hold hydrogen, which is extremely flammable. Run a hot tap until it is steady, then 5 to 10 minutes more. A tap can run while the tank is empty, so with a tank heater off and cool, lift the relief valve lever and check that water comes out. Only then turn it on"
     },
     {
+     "id": "fridgerecall",
+     "text": "If the fridge runs on propane, check its model and serial number for a recall before you start it. Some recalled fridges can start a fire. Leave it off if a recall was not repaired, if you cannot tell, or if it has yellow stains or an ammonia smell",
+     "link": [
+      "tools/rv-recall-lookup",
+      "Recall lookup"
+     ]
+    },
+    {
      "id": "bapp",
      "text": "Then run the fridge, furnace and other appliances, a day before you need them"
     },
@@ -592,5 +600,22 @@
     }
    ]
   }
+ ],
+ "sources": [
+  [
+   "https://static.nhtsa.gov/odi/rcl/2010/RCONL-10V584-0123.pdf",
+   "Gulf Stream recall letter 10V584, on file with NHTSA, Norcold 1200 series fridges",
+   "a recalled fridge stays off until it is repaired"
+  ],
+  [
+   "https://static.nhtsa.gov/odi/rcl/2008/RCONL-08V325-6202.pdf",
+   "Keystone recall letter 08V325, on file with NHTSA, Dometic fridges",
+   "never on propane before the repair, and off at once with yellow residue or an ammonia smell"
+  ],
+  [
+   "https://www.thetford.com/us/recall-information/",
+   "Norcold, recall information",
+   "the recalled models and how to check yours"
+  ]
  ]
 }
