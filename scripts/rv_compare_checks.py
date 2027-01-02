@@ -58,3 +58,42 @@ def judge(field, by_site):
     if len(values) > 1:  # dealers likely copy one maker feed, so dealers alone count for less
         return "ok" if any(m for _, m in by_site.values()) else "dealers"
     return "maker" if next(iter(by_site.values()))[1] else "one"
+
+
+# "Can tow" is the maker's maximum towing figure, never a hitch rating: a Roadtrek with a
+# 3,500 lb hitch tows at most 1,675. So a figure shows only if its source document is listed
+# here. A number replaces what the catalog holds; True keeps it. Anything unlisted is blank.
+RT='RT_Premium_Brochure_Final_Web-Condensed-1.pdf'
+TOW={RT:{'pivot':1662,'pivot slumber':1742,'zion':1675,'zion slumber':1706,'zion srt':1663},
+     'RT-PLAY_SERIES_2025_Brochure_digital-compressed.pdf':dict.fromkeys(('play','play slumber','play srt'),2150),
+     # Tiffin "Maximum Trailer Weight"
+     'MY27-Allegro-Bay-Specifications-8.25.pdf':True,'MY26-Breeze-Specifications.pdf':True,
+     'MY27-Allegro-RED-Specifications-8.13.pdf':True,'MY27-Phaeton-Specifications-11.19.pdf':True,
+     'MY27-Phaeton-RTH-Specifications-11.19.pdf':True,'MY27-Zephyr-Specifications-12.9.pdf':True,
+     'MY26-Byway-Specifications_1.14.26.pdf':3200,  # its hitch rating is 5,000
+     # Renegade "towing capacity"
+     **dict.fromkeys(('5-Explorer_SalesSheets_MY27.pdf','Explorer_TS_SalesSheets_MY27-New.pdf','2027-renegade-valencia.pdf',
+                      'Veracruz_SalesSheets_MY27.pdf','2027-renegade-verona.pdf','4-VeronaLE_SalesSheets_MY27.pdf',
+                      '2027-renegade-xl.pdf'),True)}
+
+# Catalog misreadings, checked against the maker's brochure: document -> plan -> column -> figure.
+ROW=('floorplan','source','type','length_in','dry_weight_lb','gvwr_lb','cargo_lb','hitch_weight_lb','fresh_gal','gray_gal','black_gal','sleeps')
+FIXES={**dict.fromkeys(('1477430928_brc_pdf.pdf','1477430912_brc_pdf.pdf'),  # Tioga Ranger and Montara 2015
+                       {'23b':{'length_in':292.5,'gray_gal':36},
+                        '25k':{'length_in':314.5,'fresh_gal':50,'gray_gal':37,'black_gal':36},
+                        '29a':{'length_in':369.5}}),
+       '2017-Venture-RV-SportTrek-Travel-Trailers-Toy-Haulers-Brochure.pdf':{'st327vik':{'gvwr_lb':9600}}}
+
+def maker_figures(row):
+    """Fix one floor plan row in place."""
+    x=row[-1]
+    doc,plan=row[1].rsplit('/',1)[-1],str(row[0]).lower()
+    for k,v in FIXES.get(doc,{}).get(plan,{}).items():
+        row[ROW.index(k)]=v;x.get('v',{}).pop(k,None)
+    tow=TOW.get(doc)
+    if isinstance(tow,dict): tow=tow.get(plan)
+    if tow is not True:
+        x.get('v',{}).pop('tow_rating_lb',None)
+        if tow: x['tow_rating_lb']=tow
+        else: x.pop('tow_rating_lb',None)
+    return row
