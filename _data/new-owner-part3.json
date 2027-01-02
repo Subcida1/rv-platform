@@ -200,11 +200,11 @@
      "blocks": [
       {
        "kind": "p",
-       "html": "The pressure printed on the sidewall is a ceiling, not the pressure you run. RV tires are inflated to match the actual weight the tire carries, and that pressure is read from a load and inflation table. The right pressure depends on how much your fully loaded RV or trailer weighs."
+       "html": "Set your tires cold to the RV's tire sticker and you are generally good, as long as they match the size and load range on the sticker and nothing is over its weight rating. The pressure printed on the sidewall is a ceiling, not the pressure you run. To go further, weigh the fully loaded RV and read your tire maker's load and inflation table."
       },
       {
        "kind": "p",
-       "html": "Most makers use the same method. Carlisle, a trailer tire maker, does not: it says to keep its tires at the sidewall maximum. If your tire maker says that, use that number, but never go above the wheel's own limit. For the rest, determine the required pressure from the actual load on each individual tire. Set the pressure for the tire carrying the heaviest load, and set all tires on the axle to that same pressure. Weigh each axle end separately, then use the weight of the heaviest end to set the pressure for all tires on that axle."
+       "html": "Most makers use the same method. Carlisle, a trailer tire maker, does not: it says to keep its tires at the sidewall maximum. If your tire maker says that, use that number, but never go above the wheel's own limit. With other makers, if you want to go further with scale weights, work from the actual load on each tire. Set the pressure for the tire carrying the heaviest load, and set all tires on the axle to that same pressure. Weigh each axle end separately, then use the weight of the heaviest end to set the pressure for all tires on that axle."
       },
       {
        "kind": "list",

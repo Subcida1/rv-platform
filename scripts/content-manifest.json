@@ -1411,9 +1411,9 @@
     "claims": []
   },
   "manuals/start-here.html": {
-    "hash": "c585d50d4404a794",
+    "hash": "0ea3c64aebca76e3",
     "status": "unverified",
-    "verified_by": "CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed. 2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review.",
+    "verified_by": "CHANGED 2026-09-28: one sentence was attributed. It read \"The manual's limit is 30 PSI maximum\", an unnamed authority for a specific number, and read against the Furrion figure on the water-heater guide it looked like a contradiction. The number is Jayco's, which the winterising guide already says ('Jayco caps its system at 30 psi ... while Winnebago publishes 35 to 50 psi'), and the sentence now names Jayco and says the ceiling is the plumbing's rather than one number for every RV. The change was made in the page's generator, scripts/build-manuals-pages.py, and the page regenerated. No other text changed. 2026-12-26 PR 131: only the changed lines were checked, by a fresh session, against NHTSA, 49 USC 30120, CPSC, Propex, Parallax and Airstream. Not a full page review. 2027-01-02 PR 191: PASS on the changed tire pressure lines only (mistake 11 and the inflation section), by a fresh session, against the tire guide and the Carlisle trailer tire sheet. Not a full page review. Same day, second fresh session: PASS on the reworded sentence \"With other makers, if you want to go further with scale weights, work from the actual load on each tire\", read against the tire pressure by load and tire replacement guides.",
     "verified_at": null,
     "sources": [],
     "spec": "_specs/start-here.md",
