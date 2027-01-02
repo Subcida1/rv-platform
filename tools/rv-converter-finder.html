@@ -8,6 +8,7 @@
   <meta name="description" content="Find what replaces your old RV converter or power center. Type the number on its label to see what the makers list, with a link to each source.">
   <link rel="stylesheet" href="assets/css/style.css?v=9af99578">
   <link rel="stylesheet" href="assets/css/app.css?v=7d5a3f04">
+  <link rel="stylesheet" href="assets/css/converter.css?v=999cf5ea">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png?v=ab1a0f2b">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/brand/favicon-16.png?v=20b6778a">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png?v=b2fefd75">
@@ -58,7 +59,10 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
    <div class="prose">
 
     <h2 class="form-legend"><label for="cf-model">What converter do you have?</label></h2>
-    <p id="cf-model-help" class="muted">The number is on a sticker on the converter, often behind the breaker panel or under the bed. Before you open anything, unplug shore power, turn off the generator and any inverter, and disconnect the battery.</p>
+    <p class="muted" style="margin-bottom:0">Type the model number off its sticker. Not sure which number? See the pictures below.</p>
+    <div class="callout flag flag-injury cs-warn" id="cf-model-help"><span class="flag-h">Before you open anything</span>Unplug shore power, turn off the generator and any inverter, and disconnect the battery.</div>
+    <div class="cs-entry">
+    <label class="cs-here" for="cf-model">Type Your Number Here <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17M5 13l7 7 7-7"/></svg></label>
     <div class="search" id="cf-search">
      <div class="search-bar">
       <input id="cf-model" name="cf-model" type="text" inputmode="search" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="cf-list" aria-autocomplete="list" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Type the model, like 9200" aria-describedby="cf-model-help">
@@ -67,7 +71,25 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
      </div>
      <div class="srch-drop" id="cf-list" role="listbox" aria-label="Matching models" hidden></div>
     </div>
+    </div>
     <div id="cf-result" aria-live="polite"></div>
+    <section class="cs-b" aria-labelledby="cs-h"><h3 id="cs-h">What the Sticker Looks Like</h3><p class="muted">Pick the name on your converter.</p>
+    <div class="cs-chips" data-pickset="data-mk" role="group" aria-label="Converter maker"><button type="button" value="0" aria-pressed="true">WFCO Box</button><button type="button" value="1" aria-pressed="false">WFCO Panel</button><button type="button" value="2" aria-pressed="false">Progressive Dynamics</button><button type="button" value="5" aria-pressed="false">Iota</button><button type="button" value="3" aria-pressed="false">Parallax / Magnetek</button><button type="button" value="4" aria-pressed="false">PowerMax</button></div>
+    <div class="cs-stage"><div data-mk="0"><div class="cs-metal"><div class="cs-paper"><p style="font-size:13.5px;font-weight:800;white-space:nowrap">WFCO 75AMP POWER CONVERTER</p>
+<p style="font-size:17px;font-weight:800;margin-top:8px">MODEL : <span style="display:inline-block;vertical-align:top;margin-top:-5px"><span class="ring">WF-9875</span><span class="tag">This is your number</span></span></p>
+<p class="f" style="margin-top:8px">INPUT: 105 - 130VAC, 1300W</p><p class="f" style="margin-top:3px">OUTPUT: 13.6VDC 75AMP</p>
+<div class="two"><div>CAUTION<i class="b" style="width:95%"></i><i class="b" style="width:88%"></i><i class="b" style="width:70%"></i></div><div>WARNING<i class="b" style="width:90%"></i><i class="b" style="width:96%"></i><i class="b" style="width:60%"></i></div></div></div><div class="cs-serial"><div>SERIAL NUMBER<span class="cs-code"></span></div><em>Not this one</em></div></div><p class="cs-cap"><b>On Top of the Box</b>The serial number is on its own barcode sticker. <a class="link" href="https://forestriverinc.com/files/Component-Manuals/Electrical/WFCO%20-%20Power%20Converter%20Model%20WF-9800%20Series%20Operator's%20Manual.pdf" target="_blank" rel="noopener">Source: WFCO WF-9800 manual</a></p></div><div data-mk="1" hidden><div class="cs-metal panel-sc"><div class="cs-paper"><div class="c"><p style="font-size:15px;font-weight:800">WFCO</p><p style="font-size:12px;font-weight:700">Power Converter with Distribution Panel</p>
+<p style="font-size:14px;font-weight:800;margin-top:7px">Model <span class="ring">WF-8955PEC</span></p><span class="tag">This is your number</span></div>
+<p style="font-size:11px;font-weight:700;margin-top:12px">ELECTRICAL RATINGS</p><i class="b" style="width:92%"></i><i class="b" style="width:86%"></i><i class="b" style="width:78%"></i>
+<div class="cs-grid2"><i class="b" style="width:100%"></i><i class="b" style="width:100%"></i><i class="b" style="width:100%"></i></div><span class="hz r">WARNING</span><span class="hz">CAUTION</span></div><div class="brk"><i></i><i></i><i></i><i></i><i></i></div></div><p class="cs-cap"><b>Behind the Door, Next to the Breakers</b>Open the panel door. Do not take the panel apart. <a class="link" href="https://forestriverinc.com/files/Component-Manuals/Electrical/WFCO%20-%20Power%20Converter%20Model%20WF-8900%20Series%20Operator%20Manual.pdf" target="_blank" rel="noopener">Source: WFCO WF-8900 manual</a></p></div><div data-mk="2" hidden><div class="cs-metal"><div class="cs-paper"><div class="c"><i class="b" style="width:0%"></i><i class="b" style="width:60%;margin:2px auto 9px"></i>
+<p style="font-size:16px;font-weight:800">Model <span class="ring">PD9260</span></p><span class="tag">This is your number</span></div>
+<div style="border:1px solid #9aa3ae;padding:4px 8px 9px;margin-top:11px"><i class="b" style="width:70%"></i><i class="b" style="width:94%"></i><i class="b" style="width:86%"></i></div>
+<div class="two"><div>CAUTION:<i class="b" style="width:95%"></i><i class="b" style="width:88%"></i><i class="b" style="width:70%"></i></div><div>ATTENTION:<i class="b" style="width:90%"></i><i class="b" style="width:96%"></i><i class="b" style="width:60%"></i></div></div><p class="c" style="font-size:11px;font-weight:700;margin-top:10px">Progressive Dynamics, Inc.</p></div></div><p class="cs-cap"><b>On Top of the Box</b>Look for the word Model. <a class="link" href="https://www.progressivedyn.com/wp-content/uploads/Support/manuals/PD9300/PD9300-Manual-English.pdf" target="_blank" rel="noopener">Source: Progressive Dynamics PD9300 manual</a></p></div><div data-mk="3" hidden><div class="cs-metal panel-sc" style="grid-template-columns:1fr"><div class="cs-paper" style="min-height:0">
+<p style="font-size:17px;font-weight:800;margin-top:10px">Model <span style="display:inline-block;vertical-align:top;margin-top:-5px"><span class="ring">7345</span><span class="tag">This is your number</span></span></p><i class="b" style="width:0%"></i><i class="b" style="width:84%"></i><i class="b" style="width:92%"></i><i class="b" style="width:60%"></i></div></div><p class="cs-cap"><b>Power Center: Inside the Upper Door, on the Left</b>This is a simple drawing, so yours may look different. Look for the word Model. <a class="link" href="https://www.hayseed.net/~jpk5lad/RV%20Information/MagnaTek%20Pwr%20Converter/RV%20Binder1.pdf" target="_blank" rel="noopener">Source: Parallax service letter</a></p></div><div data-mk="4" hidden><div class="cs-metal" style="background:#2a2d33;border-color:#111"><div class="cs-paper dark"><p class="o" style="font-size:19px;font-weight:800">PowerMax</p><p style="font-size:10.5px;font-weight:700">POWER CONVERTER CHARGER</p>
+<p style="font-size:17px;font-weight:800;margin-top:11px">Model: <span style="display:inline-block;vertical-align:top;margin-top:-5px"><span class="ring">PM3-55</span><span class="tag">This is your number</span></span></p>
+<i class="b" style="width:0%"></i><i class="b" style="width:66%"></i><i class="b" style="width:58%"></i><div style="border:1px solid #70757e;padding:0 9px 10px;margin-top:12px"><span class="hz">WARNING</span><i class="b" style="width:94%"></i><i class="b" style="width:88%"></i><i class="b" style="width:60%"></i></div></div></div><p class="cs-cap"><b>On Top of the Box</b>The model is the orange number after the word Model. Drawn from a PM3-55LK. If yours ends in LK, our charts do not list it, so ask PowerMax. <a class="link" href="https://www.solar-electric.com/powermax-pm3-55lk-12v-55a-ac-to-dc-converter-charger.html" target="_blank" rel="noopener">Source: product photo</a></p></div><div data-mk="5" hidden><div class="cs-metal"><div class="cs-paper iota"><div style="display:flex;justify-content:space-between;align-items:flex-start"><p style="font-size:19px;font-weight:800;color:#2e6da8">IOTA</p><div class="c"><span class="ring" style="font-size:21px;font-style:italic;color:#1f5f9c">DLS-45</span><span class="tag">This is your number</span><p style="font-size:11px;font-weight:700;margin-top:6px">SERIES M</p></div></div>
+<p class="f" style="margin-top:4px">Input Voltage &nbsp;108-132 VAC</p><p class="f" style="margin-top:3px">Output Volts &nbsp;13.4 VDC</p><p class="f" style="margin-top:3px">Output Amps &nbsp;45 AMPS</p>
+<div class="two"><div>WARNING<i class="b" style="width:95%"></i><i class="b" style="width:88%"></i></div><div>AVERTISSEMENT<i class="b" style="width:90%"></i><i class="b" style="width:96%"></i></div></div></div></div><p class="cs-cap"><b>On Top of the Box</b>The model is the big number in the top right corner. <a class="link" href="https://cdn.shopify.com/s/files/1/0322/0783/1175/files/IOTA_DLS.pdf" target="_blank" rel="noopener">Source: Iota DLS manual</a></p></div></div></section>
     <p class="note-sm mb-10">Every part number comes from a maker, with a link to where they say it. What you type stays on your device.</p>
     <p class="tool-save"><button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">Print or save as PDF</button></p>
 
@@ -136,7 +158,7 @@ document.documentElement.setAttribute('data-mode',m);}catch(e){}})();</script>
 <script src="assets/js/site.js?v=1e8d8669"></script>
 <script src="assets/js/converters.js?v=081f596e"></script>
 <script src="assets/js/toolmyrv.js?v=8d4be04f"></script>
-<script src="assets/js/converterfinder.js?v=9c676f66"></script>
+<script src="assets/js/converterfinder.js?v=e9d314b8"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3727183603b6402b9249de33fa381acd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
