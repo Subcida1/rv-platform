@@ -1923,9 +1923,9 @@
     ]
   },
   "tools/weight-calculator.html": {
-    "hash": "de12a88c5b73dbdf",
+    "hash": "85d7e49d774b851d",
     "status": "verified",
-    "verified_by": "Fresh Claude subagent review 2027-01-02, no drafting context: box removed, motorhome water and tank size tested in the built page at phone size. Spec waived as before. Not seen on a real phone.",
+    "verified_by": "Fresh Claude subagent review 2027-01-02, no drafting context: wording changes, layout matched old build at phone size, weight test. Spec waived as before. Not seen on a real phone.",
     "verified_at": "2027-01-02",
     "sources": [],
     "spec": "_specs/weight-calculator.md",
