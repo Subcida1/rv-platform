@@ -47,6 +47,10 @@
     var text = String(raw == null ? '' : raw).trim();
     var halves = /(?:^|[^\da-z])(\d\d)[^\da-z]+(\d\d)[^\da-z]*$/i.exec(text);
     if (halves) return halves[1] + halves[2];
+    /* "35/2023" has the year written in full. Its last four digits are the year, not a date, so every digit
+       goes back and the page asks for the code as it is on the tire. */
+    var fullYear = /(?:^|[^\da-z])(\d{1,2})[^\da-z]+((?:19|20)\d\d)[^\da-z]*$/i.exec(text);
+    if (fullYear) return fullYear[1] + fullYear[2];
     var last = /(\d+)[^\da-z]*$/i.exec(text);
     return last ? last[1] : '';
   }
